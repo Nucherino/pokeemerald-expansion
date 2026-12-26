@@ -125,3 +125,19 @@
 - [11:39, 8 badges, RustboroCity_PokemonCenter_1F] [Rustboro Gym, 12:00ish] Roxanne rematch won (auto). Vouch 4/4. Quest now: cross Victory Road to Ever Grande City, challenge League. Team: Beartic x2 (L62), Abomasnow x2 (L58-59), Glaceon L60, Lapras L57. Stock Revives/potions at League shop.
 - [11:40, 8 badges, Route128] (auto) Caught: CLOYSTER:58. Party: BEARTIC:62 BEARTIC:62 ABOMASNOW:58 ABOMASNOW:59 GLACEON:60 LAPRAS:57.
 - [11:49, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:20, 8 badges, EverGrandeCity_PokemonLeague_1F] [EverGrandeCity_PokemonLeague_1F] Crossed Victory Road (Crabominable wild KO'd before catch, not caught). Beat Vito, May rival (Skarmory team). Healed. Bought 5 Revive, 4 Full Restore. Next: challenge Elite Four / Champion in League.
+- [12:21, 8 badges, VictoryRoad_B2F] (auto) Caught: DEWGONG:61. Party: GLACEON:64 BEARTIC:67 ABOMASNOW:62 ABOMASNOW:64 LAPRAS:60 BEARTIC:67.
+- [12:28, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: BEARTIC:68 BEARTIC:68 ABOMASNOW:63 ABOMASNOW:64 LAPRAS:60 GLACEON:64. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:32, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:32, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: BEARTIC:68 BEARTIC:68 ABOMASNOW:63 ABOMASNOW:64 LAPRAS:60 GLACEON:65. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:35, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:35, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: BEARTIC:69 BEARTIC:69 ABOMASNOW:64 ABOMASNOW:65 LAPRAS:61 GLACEON:65. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [12:37, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: BEARTIC:70 BEARTIC:69 ABOMASNOW:64 ABOMASNOW:65 LAPRAS:61 GLACEON:66. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [12:38, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:38, 8 badges, EverGrandeCity_GlaciasRoom] [12:40, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA (4 turns). Elite Four 3 of 4 beaten. Next: Champion (Wallace/Steven-style room) in League. Party healed.
+- [12:38, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: BEARTIC:70 BEARTIC:70 ABOMASNOW:64 ABOMASNOW:66 LAPRAS:61 GLACEON:66. Theirs: SHELGON:67 ALTARIA:67 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [12:41, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:41, 8 badges, EverGrandeCity_DrakesRoom] [12:45, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE (12 turns). Elite Four all beaten. Next: CHAMPION in the next room. Team healed.
+- [12:42, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: BEARTIC:71 BEARTIC:71 ABOMASNOW:65 ABOMASNOW:66 LAPRAS:62 GLACEON:67. Theirs: WAILORD:62 TENTACRUEL:62 LUDICOLO:63 WHISCASH:64 MILOTIC:65 GYARADOS:68.
+- [12:45, 8 badges, EverGrandeCity_HallOfFame] [12:50, 8 badges, Hall of Fame] Became League Champion (beat Wallace, 15 turns auto). Hall of Fame reached, credits rolling. Whole Elite Four run went with ice-type team (Beartic x2 lead).
+- [12:46, 8 badges, LittlerootTown_BrendansHouse_2F] [12:47, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER. Became Champion (beat Wallace), Hall of Fame reached, credits done, reloaded save via Continue. Final party: Beartic x2 L71, Abomasnow L66-67, Lapras L62, Glaceon L67.

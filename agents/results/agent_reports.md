@@ -1,15 +1,15 @@
-# Agent reports, Dec 26 07:53
+# Agent reports, Dec 26 08:08
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (1)
 
-### ice-average-0-r2x54 (8 badges, playing)
+### ice-average-0-r2x54 (8 badges, done)
 - **3:22 LavaridgeTown_PokemonCenter_1F**: Double battle vs Houndoom: after my Snover fainted, the prompt said "SNOVER fainted and no one is left to send in" while a fresh Snover (80/80) had just been sent in and was still alive; the battle then ended on the next Incinerate. The message looks wrong, the fainted-one/active-one confusion is unclear.
 
 ## Issues (7)
 
-### ice-average-0-r2x54 (8 badges, playing)
+### ice-average-0-r2x54 (8 badges, done)
 - **1:17 RustboroCity**: Rival May's Pawniard (Dark/Steel) and Tinkatink (Fairy/Steel) in Dewford's path: Steel-type Metal Claw hits our all-Ice team for 2x and one hit KO'd a full-HP Cubchoo L16 and a Snorunt L19 (critical). Monotype ICE has almost no answer to Steel (Ice is x0.5 on Steel), so the early rival fight is very punishing. Maybe lower the Steel-type rival damage or give Ice-types a Fire/Ground-free answer (e.g. Fighting or Water move options).
 - **3:38 LavaridgeTown_Gym_B1F**: Lavaridge gym: HIKER ELI's Houndoom (Lv28, Dark/Fire) one-shots every team member (Cubchoo 80HP, Snorunt 74HP, Snover 79-82HP) with Incinerate, and it moved before us each time. We never got a hit in on it before our whole team was down, even with Water Pulse/Brine used on the first turn. Jace's Ponyta was fine. The Fire gym is a steep wall for an Ice-only team at this level; needs a warning or a lower-damage Houndoom.
 - **10:17 CaveOfOrigin_B1F**: catch tool on a wild legendary (Articuno, Cave of Origin): it threw all 9 ULTRA_BALLs at a full-HP Articuno without weakening it first ("Not weakened: over half HP"), so 6 balls were wasted for nothing. Also the Articuno's Snowscape/Mist stalled turns. Suggest: never throw at over-half HP, or weaken first.
@@ -24,9 +24,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (23)
+## Reviews (25)
 
-### ice-average-0-r2x54 (8 badges, playing)
+### ice-average-0-r2x54 (8 badges, done)
 - **0:46 RustboroCity_Gym**: 6/10. The first stretch is fun in short bursts: Pryce's Water Pulse TM is a good nudge, and Roxanne's Rock team gives an ICE player a real reason to want Water Pulse. But an ICE-only run is thin on early options: Route 104 gave Cubchoo and a Snover (Grass/Ice) that fainted before I could catch it, and Snorunt is the only ICE I had until then, so the team felt weak. In the Roxanne fight Snorunt and Cubchoo both fell to Nosepass's Rock Throw, and it was my last Pokémon that won it with a single Water Pulse, which felt close and lucky rather than powerful.
 - **1:29 DewfordTown_Gym**: 6/10 — Enjoyable early route of wild ice catches and a sailed trip to Dewford, and Brawly was an easy gym for an ice team. The rival's Steel types (Pawniard, Tinkatink) are the big pain for a pure Ice Monotype: Ice is x0.5 vs Steel and Steel hits Ice for 2x, so the rival fight felt unfair and I had to lean on Water moves. Team felt capable against the Gym leader but a bit fragile against Steel bosses ahead.
 - **2:22 MauvilleCity_PokemonCenter_1F**: 6/10 so far for the Ice-only monotype run: the Dewford Brawly and Mauville Wattson gyms were fair, and the Mauville trainer gauntlet (Vivian, Kirk, Ben, Angelo, Guitarist Shawn) felt satisfying. Ice moves are weak against Steel and Fairy, and several rival and Gym teams lean on those types, so the monotype wall shows and Water backups are needed. Brine and Water Pulse keep the team alive, and the auto battles felt like a fair test rather than a walkover.
@@ -34,6 +34,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:32 PetalburgCity_WallysHouse**: 6/10. Norman's gym was the low point: four losses, with Kecleon's Color Change and Linoone's Facade and Slash repeatedly wiping a team of Ice types that each took several turns to bring down. Winning on the fifth try with Furret and Beartic felt earned, and getting Surf and the Balance Badge was a nice reward. The Pokémon feel fun and the Ice-only theme is a clear identity. Against bosses that are strong too, the team felt thin: most of my moves are neutral to Normal types, so the Gym leaders' Normal Pokémon were a slog without a Fighting option.
 - **6:24 FortreeCity_Gym**: 8/10 — Winona's gym felt fair and satisfying: an all-Ice team of Abomasnow, Beartic and Furret carried the double-battle gauntlet, with Winona's Gligar/Swellow/Pelipper a real test at Lv43-45. The Devon Scope errand with Steven on Route 120 made the hidden-Pokémon mechanic a clear, memorable step. The Petalburg Norman fight took five tries and was frustrating, though, and the Magnezone/Treecko rival fight relied heavily on auto.
 - **8:14 MossdeepCity_Gym**: 8/10 so far: the ice monotype team feels strong against gyms, and Tate and Liza went down in six turns with the Beartic line doing the work. Lapras fainted quickly to the psychic side, which felt fair. The Glaceon guardian at Meteor Falls is a neat hook for an ice run.
+- **12:45 EverGrandeCity_HallOfFame**: 8/10 for the endgame: the Elite Four and Champion were fair fights for an ice-only team, and Glacia/Drake/Wallace each fell within a few turns of Beartic or Abomasnow fighting in their types. The Champion's Wailord was a surprise, since Wallace's Water team is rough for a Fighting/Rock-free ice roster, but Blizzard and Ice Beam handled it. Sidney/Phoebe/Glacia were all beaten in one try each, so the League felt like a victory lap rather than a wall. Walking the long Hall4 corridor to Wallace was dull, and a note of "CHAMPION ROOM" in the go/Next text would have helped. The Monotype rule made the roster feel focused and memorable.
+- **12:46 LittlerootTown_BrendansHouse_2F**: 8/10 overall: the League was fair and satisfying, and Glacia, Drake and Wallace each fell in a few turns once the ice-only team was levelled to about 70. The best part was the team identity: Beartic, Abomasnow, Glacier and Lapras made Monotype feel focused. The worst part was the long walk up Hall4 to Wallace with no sign of where the Champion's room is, and a Pokémon Center-free League that makes you carry all healing by hand. My team felt powerful against the bosses, but only because the levels had run well past the League; the difficulty curve from Sidney to Wallace was flat. After the credits, the title screen sends you back to the Continue menu, which was a little confusing.
 
 ### ice-average-1-r2x54 (8 badges, playing)
 - **0:48 RustboroCity_Gym**: 6/10. The stretch from Petalburg to Rustboro felt slow and sometimes unfair: I lost to a wild Spoink, a Petalburg Woods grunt and a wild Makuhita while my only Pokémon was a level-7 to 12 Swinub, so the early game is a grind before the first Gym. Catching Snover on Route 104 and beating Billy, Winston and Gina & Mia gave the team some range, and Roxanne's gym went well, but Swinub at 8 HP against Nosepass showed how thin the team is when the second Pokémon is still low level. Ice/ground moves (Mud-Slap, Powder Snow) were good against Roxanne's rock types, so the type idea works. The team did not feel powerful yet; it needs more ice Pokémon to choose from earlier in the route, and the Gym felt like a fair test rather than a wall.
@@ -57,7 +59,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (14)
 
-### ice-average-0-r2x54 (8 badges, playing)
+### ice-average-0-r2x54 (8 badges, done)
 - **0:49 RustboroCity_PokemonCenter_1F**: In battle, after the fainted Pokémon, the switch party screen: pressing DOWN/RIGHT and A via keys did not visibly move the cursor, and only battle(action='switch 2') worked. The keys route gave the same picture repeatedly; clearer cursor feedback would help.
 - **2:22 MauvilleCity_PokemonCenter_1F**: The battle switch prompt after a faint ("Able to fight: 2. CUBCHOO ...") lists party numbers that are not the menu order on screen; it would be clearer to show the party screen with the numbers beside each Pokémon. Also the team status text in state is dense; a short line per Pokémon with HP would read faster.
 - **4:33 LavaridgeTown_Gym_1F**: START menu (the main menu with POKéDEX, POKéMON, BAG, POKéNAV, Aaa, SAVE, OPTION): the list is plain text with no icons, and OPTION sits right under SAVE, so a few DOWN presses from the top land on it easily. I opened Options by mistake and had to back out. I'd suggest icons next to each entry and a gap or divider before SAVE/OPTION, and that the cursor start on the last-used entry.
@@ -79,7 +81,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Lost, and asked for help (21)
 
-### ice-average-0-r2x54 (8 badges, playing)
+### ice-average-0-r2x54 (8 badges, done)
 - **3:38 LavaridgeTown_Gym_B1F**: Lavaridge gym hiker Eli's Houndoom one-shots my whole Ice team; how do I get past Flannery's gym as an Ice-type monotype team at about Lv30?
 - **9:05 SeafloorCavern_Room6**: In Seafloor Cavern (after Dive), where is the Team Aqua boss (Archie) and how do I reach him through the boulder rooms and current maze?
 - **9:55 Route105**: Route 105 Island Cave entrance (the rock mound north of the sand at 9,21) will not open when walking up; need to know how to enter the cave for Regice (ICE legend sleeps there).

@@ -115,3 +115,32 @@
 - [11:38, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
 - [11:41, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: VANILLUXE:52 ABOMASNOW:59 AVALUGG:59 BEARTIC:62 PILOSWINE:63 FROSMOTH:63. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
 - [11:44, 8 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_5: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58. Party: VANILLUXE:52 ABOMASNOW:59 AVALUGG:59 BEARTIC:63 PILOSWINE:63 FROSMOTH:63.
+- [11:49, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 2. Party: VANILLUXE:52 ABOMASNOW:59 AVALUGG:59 BEARTIC:63 PILOSWINE:63 FROSMOTH:63. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [11:52, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [11:52, 8 badges, MossdeepCity_Gym] Beat TATE&LIZA rematch at Mossdeep (won, 3 of 4 vouch). Solrock has Levitate (Earthquake no effect) and Flare Blitz hit Vanilluxe/Frosmoth hard. Next: rematch Roxanne, Wattson, Flannery, Winona or Juan for 4 total -> Victory Road.
+- [11:55, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: VANILLUXE:53 ABOMASNOW:59 AVALUGG:60 BEARTIC:63 PILOSWINE:64 FROSMOTH:64. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [11:59, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [11:59, 8 badges, SootopolisCity_PokemonCenter_1F] Beat JUAN rematch in Sootopolis (4 of 4 vouch). Healed at Sootopolis PC. Next: check state Next line for Victory Road; then Elite Four. Note "Take that to your mentor at the TOTEM DEN" text - check what it means.
+- [12:13, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:32, 8 badges, VictoryRoad_B1F] (auto) Caught: DARUMAKA_GALAR:61. Party: BEARTIC:68 ABOMASNOW:63 AVALUGG:65 FROSMOTH:67 VANILLUXE:57 PILOSWINE:69.
+- [12:38, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to MAY_EVER_GRANDE: SKARMORY:61 KINGAMBIT:61 AGGRON:61 MAGNEZONE:61 PERRSERKER:61 TINKATON:63. Party: PILOSWINE:69 ABOMASNOW:64 AVALUGG:65 FROSMOTH:68 VANILLUXE:58 BEARTIC:69.
+- [12:49, 8 badges, EverGrandeCity_PokemonLeague_1F] [12:50, 8 badges, Ever Grande League hall] Beat MAY (Ever Grande rematch 2nd try) after Frosmoth/Vanilluxe/Abomasnow/Avalugg/Beartic all fainted to Magnezone+Perrserker: Steel resists Ice (Ice Beam/Blizzard not very effective vs Steel), so Earthquake (Piloswine) and Superpower (Beartic) are the answers. Bought 10 REVIVE + 5 FULL_RESTORE at League Mart. Healed. Next: Elite Four (Sidney, Phoebe, Glacia, Drake, Champion Steven). Steel champion is hard for an ice team: Earthquake/Superpower/Overheat(TM99).
+- [12:49, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: PILOSWINE:70 ABOMASNOW:65 AVALUGG:66 FROSMOTH:69 VANILLUXE:59 BEARTIC:69. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:53, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:53, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: PILOSWINE:70 ABOMASNOW:65 AVALUGG:67 FROSMOTH:69 VANILLUXE:60 BEARTIC:69. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:58, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:58, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: PILOSWINE:70 ABOMASNOW:65 AVALUGG:67 FROSMOTH:70 VANILLUXE:60 BEARTIC:70. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [13:02, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:03, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: PILOSWINE:70 ABOMASNOW:66 AVALUGG:68 FROSMOTH:70 VANILLUXE:61 BEARTIC:71. Theirs: SHELGON:67 ALTARIA:67 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [13:06, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:07, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: PILOSWINE:71 ABOMASNOW:66 AVALUGG:69 FROSMOTH:71 VANILLUXE:62 BEARTIC:71. Theirs: WAILORD:62 TENTACRUEL:62 LUDICOLO:63 WHISCASH:64 MILOTIC:65 GYARADOS:68.
+- [13:11, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to WALLACE: WAILORD:62 TENTACRUEL:62 LUDICOLO:63 WHISCASH:64 MILOTIC:65 GYARADOS:68. Party: PILOSWINE:71 ABOMASNOW:66 AVALUGG:69 FROSMOTH:71 VANILLUXE:62 BEARTIC:72.
+- [13:12, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: PILOSWINE:71 ABOMASNOW:66 AVALUGG:69 FROSMOTH:71 VANILLUXE:62 BEARTIC:72. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [13:16, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:16, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: PILOSWINE:71 ABOMASNOW:67 AVALUGG:70 FROSMOTH:72 VANILLUXE:63 BEARTIC:72. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [13:20, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:21, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: PILOSWINE:71 ABOMASNOW:67 AVALUGG:71 FROSMOTH:72 VANILLUXE:63 BEARTIC:73. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [13:24, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:25, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: PILOSWINE:71 ABOMASNOW:67 AVALUGG:71 FROSMOTH:73 VANILLUXE:64 BEARTIC:73. Theirs: SHELGON:67 ALTARIA:67 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [13:28, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:28, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: PILOSWINE:72 ABOMASNOW:68 AVALUGG:72 FROSMOTH:74 VANILLUXE:65 BEARTIC:74. Theirs: WAILORD:62 TENTACRUEL:62 LUDICOLO:63 WHISCASH:64 MILOTIC:65 GYARADOS:68.
