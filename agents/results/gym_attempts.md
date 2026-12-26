@@ -16,13 +16,14 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 2.0 | 5.0 |
 | JUAN | 3 | 2 | 1.7 | 2.3 | 15.7 |
 | WATTSON rematch | 3 | 3 | 1.3 | 7.7 | 8.7 |
-| FLANNERY rematch | 2 | 1 | 1.0 | 12.0 | 0.0 |
+| FLANNERY rematch | 3 | 1 | 2.0 | 9.5 | 0.5 |
 | ROXANNE rematch | 2 | 1 | 1.5 | 11.0 | 0.5 |
 | NORMAN rematch | 1 | 0 | - | - | - |
 | BRAWLY rematch | 2 | 1 | 1.5 | 11.5 | 0.0 |
-| SIDNEY | 1 | 1 | 1.0 | 8.0 | 5.0 |
-| PHOEBE | 1 | 1 | 1.0 | 7.0 | 0.0 |
-| GLACIA | 1 | 1 | 1.0 | 7.0 | 0.0 |
+| WINONA rematch | 1 | 1 | 1.0 | 11.0 | 0.0 |
+| SIDNEY | 2 | 2 | 2.0 | 8.0 | 7.5 |
+| PHOEBE | 2 | 1 | 2.0 | 7.0 | 0.0 |
+| GLACIA | 2 | 1 | 1.0 | 7.0 | 0.0 |
 | DRAKE | 1 | 1 | 1.0 | 5.0 | 0.0 |
 | WALLACE | 1 | 1 | 1.0 | 6.0 | 0.0 |
 
@@ -67,6 +68,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON rematch, try 2: won** (+5 above; before: 0 wild, 0 trainers, -1 min)
   - SCOLIPEDE:61 DUSTOX:62 CENTISKORCH:60 MASQUERAIN:63 VESPIQUEN:59 PINSIR:59
   - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: lost** (+5 above; before: 0 wild, 0 trainers, 2 min)
+  - MASQUERAIN:63 DUSTOX:62 CENTISKORCH:60 SCOLIPEDE:61 VESPIQUEN:59 PINSIR:59
+  - against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **FLANNERY rematch, try 2: lost** (+6 above; before: 0 wild, 0 trainers, 2 min)
+  - MASQUERAIN:64 DUSTOX:62 CENTISKORCH:60 SCOLIPEDE:62 VESPIQUEN:60 PINSIR:59
+  - against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **FLANNERY rematch, try 3: won** (+7 above; before: 1 wild, 0 trainers, 6 min)
+  - MASQUERAIN:65 DUSTOX:63 CENTISKORCH:61 SCOLIPEDE:62 VESPIQUEN:60 PINSIR:59
+  - against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
 
 ## bug-average-1-all54
 
@@ -130,6 +140,30 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY rematch, try 4: lost** (+11 above; before: 1 wild, 11 trainers, 17 min)
   - CHARJABUG:69 ARMALDO:58 BEAUTIFLY:65 VESPIQUEN:62 PHEROMOSA:55 GOLISOPOD:60
   - against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WINONA rematch, try 1: won** (+11 above; before: 0 wild, 0 trainers, 4 min)
+  - CHARJABUG:69 ARMALDO:58 BEAUTIFLY:65 VESPIQUEN:62 PHEROMOSA:55 GOLISOPOD:60
+  - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **SIDNEY, try 1: won** (+7 above; before: 10 wild, 14 trainers, 43 min)
+  - CHARJABUG:75 ARMALDO:65 VESPIQUEN:66 GOLISOPOD:65 PINSIR:60 BEAUTIFLY:69
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: lost** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - CHARJABUG:75 ARMALDO:66 VESPIQUEN:67 GOLISOPOD:66 PINSIR:61 BEAUTIFLY:70
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **SIDNEY, try 2: won** (+7 above; before: 0 wild, 0 trainers, 2 min)
+  - CHARJABUG:75 ARMALDO:67 VESPIQUEN:67 GOLISOPOD:66 PINSIR:61 BEAUTIFLY:70
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+7 above; before: 0 wild, 0 trainers, 6 min)
+  - CHARJABUG:76 ARMALDO:69 VESPIQUEN:68 GOLISOPOD:67 PINSIR:62 BEAUTIFLY:71
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE_MEGA:69
+- **GLACIA, try 1: lost** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - CHARJABUG:76 ARMALDO:69 VESPIQUEN:68 GOLISOPOD:67 PINSIR:62 BEAUTIFLY:71
+  - against ABOMASNOW:66 MAMOSWINE:66 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69
+- **SIDNEY, try 3: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - CHARJABUG:76 ARMALDO:70 VESPIQUEN:68 GOLISOPOD:68 PINSIR:62 BEAUTIFLY:71
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 3: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - CHARJABUG:76 ARMALDO:70 VESPIQUEN:69 GOLISOPOD:68 PINSIR:63 BEAUTIFLY:71
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
 
 ## bug-average-2-all54
 

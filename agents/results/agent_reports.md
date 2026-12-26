@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 00:54
+# Agent reports, Dec 26 01:09
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -72,7 +72,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:00 LavaridgeTown_Gym_1F**: Party screen (START > POKéMON): the cards are readable, but fainted Pokémon show "0/93" in the same small grey text as healthy HP, with only a faint red FNT tag, so it is easy to miss who is down. Change: a bold red FAINT label or a full-width HP bar for fainted Pokémon, and a clearer cursor highlight for the Pokémon being moved.
 - **8:52 SootopolisCity_Gym_1F**: The Gym Leader battle intro and the post-badge text run as one long block of text in a small box, which is hard to follow because the message rolls on with no way to tell how much is left. A slower scroll or a clearer 'next' arrow would help, and the Juan post-badge speech about the three legendaries and the League could be split into shorter pages.
 
-## Lost, and asked for help (28)
+## Lost, and asked for help (29)
 
 ### bug-average-0-all54 (8 badges, playing)
 - **0:49 PetalburgCity_Gym**: How do I reach Dewford Town to challenge Brawly: Mr. Briney's house on Route 104 is empty and no boat is offered yet.
@@ -97,6 +97,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:32 Underwater_SootopolisCity**: Next says dive on Route 126 into Sootopolis City and find Wallace in the Cave of Origin, but the Cave of Origin is not reachable by go, and the underwater exits from Route 126 only lead to a small pool at Sootopolis. Where is the entrance to the Cave of Origin?
 - **8:29 SootopolisCity_PokemonCenter_1F**: Victory Road is gated behind facing 3 legendary Pokemon and beating 4 Gym leaders again; the quest log says the LEGENDS entry lists where they are, but I can't find it. Where are the legendaries and which Gym leaders need rematches?
 - **8:57 Underwater_MarineCave**: Legend 2 of 3 for Victory Road: Weather Institute says rain over Route 105 and dive at the dark water; I dove to Underwater_Route105 and the Marine Cave at (17,66) is a dead-end pocket with no Pokémon. Where is the legendary?
+- **11:31 VictoryRoad_1F**: After beating Wally's rematch the route in Victory Road to the Pokemon League loops back to Ever Grande City; the Pokemon League path seems blocked, and Wally_VR_2 is not where it should be.
 
 ### bug-average-2-all54 (8 badges, done)
 - **1:20 SlateportCity_SternsShipyard_2F**: Devon's goods: Captain Stern is not in Stern's Shipyard (only scientists and Dock there). Where is Captain Stern now?

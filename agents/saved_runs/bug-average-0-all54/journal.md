@@ -87,3 +87,11 @@
 - [10:09, 8 badges, TerraCave_End] 10:09 Legends 3/3 done (caught Slither Wing in PC box via Route115 storm cave TerraCave: boss Maxie then legend at 17,26). Now only 4 gym rematches needed (0/4). Plan: Wattson (Mauville), Flannery (Lavaridge), Tate&Liza (Mossdeep), Juan (Sootopolis) etc. Party full; Slither Wing in PC box.
 - [10:10, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: SCOLIPEDE:61 DUSTOX:62 CENTISKORCH:59 MASQUERAIN:63 VESPIQUEN:59 PINSIR:58. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
 - [10:14, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:14, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: SCOLIPEDE:61 DUSTOX:62 CENTISKORCH:60 MASQUERAIN:63 VESPIQUEN:59 PINSIR:59. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:14, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:14, 8 badges, MauvilleCity_Gym] [10:14] Wattson rematch beat (1/4 gym rematches). Next: Flannery (Lavaridge), Tate&Liza (Mossdeep), Juan (Sootopolis), Winona etc. Use `go` to each gym; they are bosses so heal first and use auto.
+- [10:17, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: MASQUERAIN:63 DUSTOX:62 CENTISKORCH:60 SCOLIPEDE:61 VESPIQUEN:59 PINSIR:59. Theirs: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:22, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to FLANNERY_5: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58. Party: MASQUERAIN:64 DUSTOX:62 CENTISKORCH:60 SCOLIPEDE:62 VESPIQUEN:60 PINSIR:59.
+- [10:24, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 2. Party: MASQUERAIN:64 DUSTOX:62 CENTISKORCH:60 SCOLIPEDE:62 VESPIQUEN:60 PINSIR:59. Theirs: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:28, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to FLANNERY_5: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58. Party: MASQUERAIN:64 DUSTOX:63 CENTISKORCH:61 SCOLIPEDE:62 VESPIQUEN:60 PINSIR:59.
+- [10:33, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 3. Party: MASQUERAIN:64 DUSTOX:63 CENTISKORCH:61 SCOLIPEDE:62 VESPIQUEN:60 PINSIR:59. Theirs: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
