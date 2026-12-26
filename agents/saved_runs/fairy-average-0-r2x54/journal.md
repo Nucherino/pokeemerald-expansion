@@ -1,0 +1,13 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FAIRY, starter TOGEPI:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: CLEFFA:4. Party: TOGEPI:6 CLEFFA:4.
+- [0:08, 0 badges, Route103] Start: chose TOGEPI (Fairy). Beat May on Route 103, got Pokedex, Dexnav, 5 balls, Exp Share from Birch's lab. Caught CLEFFA (Fairy) on Route 103. Next: Petalburg Gym (father Norman), then Route 104. Fairy-type team plan.
+- [0:14, 0 badges, PetalburgCity_Gym] Beat Allen on Route 102 (Togepi now Lv9, Cleffa Lv6). Healed in Petalburg. Watched Wally's catch tutorial (he got Ralts). Norman says: don't battle yet, go to Rustboro for Roxanne (first badge). Next: Route 104 -> Rustboro Gym. Fairy team: keep Togepi leading; catch more Fairy types (Ralts/Gardevoir line, Snubbull, Clefairy, Jigglypuff, Mawile not fairy-pure).
+- [0:20, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to CINDY_1: ZIGZAGOON:7. Party: CLEFFA:9 TOGEPI:9.
+- [0:27, 0 badges, PetalburgWoods] (auto) Caught: SNUBBULL:7. Party: TOGEPI:11 CLEFFA:10 SNUBBULL:7.
+- [0:42, 0 badges, RustboroCity_PokemonCenter_1F] [0:42, Rustboro Center] Party: SNUBBULL L14 (Ice Fang, Fire Fang, Draining Kiss, Bite), TOGEPI L14, CLEFAIRY L13. Healed. Next: Roxanne's gym (Rock; Fire Fang/Ice Fang good).
+- [0:46, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SNUBBULL:14 TOGEPI:14 CLEFAIRY:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:48, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:48, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SNUBBULL:15 TOGEPI:15 CLEFAIRY:14.
+- [0:48, 1 badges, RustboroCity_Gym] [Rustboro Gym] Beat Roxanne (Stone Badge 1), got TM06 Rock Tomb. Team: Snubbull L14, Togepi L14, Clefairy L13. Next: Route 104 north / Rustboro -> Dewford/Mauville path; Devon Corp; Aqua/Magma stuff later. Catch more Fairy types; Clefairy line.
+- [1:13, 1 badges, RustboroCity_PokemonCenter_1F] [1:10] Got POKENAV, Devon Parts delivered to Devon (Rustboro). Beat May rival (Beedrill, Ivysaur) on Route 104 Briney's cottage. Party: Clefairy L17, Togepi L18, Snubbull L19. Next: Briney boat to Dewford, Brawly gym. Bugs/poison dangerous to Fairy types.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: CLEFAIRY:17 TOGEPI:18 SNUBBULL:19. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.

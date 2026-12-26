@@ -1,0 +1,1 @@
+- [0:59, 1 badges, Route116] Team Aqua stole Devon goods and the thief fled east through Rusturf Tunnel, but the tunnel's breakable rocks need Rock Smash (badge 3), so I cannot reach Verdanturf. Is there another way east, or do I just need more badges first?

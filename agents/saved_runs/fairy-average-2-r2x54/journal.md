@@ -1,0 +1,17 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FAIRY, starter FIDOUGH:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: CLEFFA:4. Party: FIDOUGH:8 CLEFFA:4.
+- [0:10, 0 badges, Route103] Monotype FAIRY run. Starter Fidough (L5->7). Got Pokedex, Exp Share, 5 balls from May (rival beaten on Route 103). Caught Cleffa (Fairy) on Route 103. Next: Petalburg, Dad's gym (Norman). Catch Fairy types (Snubbull, Cleffa, Azurill etc.) as found.
+- [0:16, 0 badges, PetalburgCity_Gym] [Petalburg Gym] Norman refuses a battle until 4 badges (no gym fight here). Healed at Petalburg Center. Team: Fidough L10, Cleffa L7. Heading to Rustboro (Roxanne), need to level up first.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: FIDOUGH:14 CLEFAIRY:11. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: FIDOUGH:15 CLEFAIRY:12.
+- [0:30, 1 badges, RustboroCity_Gym] [Rustboro Gym] Beat Roxanne, Stone Badge (1). Got TM06 Rock Tomb. Team: Fidough L14, Clefairy L11. Next: Route 104/Petalburg area then Dewford? Check state for next story step.
+- [1:02, 1 badges, RustboroCity_PokemonCenter_1F] [0:59, 1 badge, Route116] Run taken over. Fidough L18, Clefairy L16 (low HP, healing). Next: deliver Devon's Goods to Rustboro (Mr. Stone's errand), then sailor to Dewford.
+- [1:04, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_MUDKIP: BEEDRILL:15 IVYSAUR:17. Party: FIDOUGH:18 CLEFAIRY:17.
+- [1:04, 1 badges, RustboroCity_PokemonCenter_1F] [1:04, 1 badge, Rustboro Center] LOST to rival MAY on Route 116/Rustboro (Beedrill L15 + Ivysaur L17). Fidough L18 + Clefairy L17 were too few; Poison resists Fairy moves (Play Rough weak vs Poison). Need more Fairy catches and levels before continuing. Mr. Briney (Route 104 cottage) is next story step.
+- [1:10, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: FIDOUGH:19 CLEFAIRY:18. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: FIDOUGH:20 CLEFAIRY:18.
+- [1:12, 2 badges, DewfordTown_PokemonCenter_1F] [1:12, 2 badges, DewfordTown] Run taken over. Badges: Stone, Knuckle (Brawly). Team: Fidough L20, Clefairy L18 only. Next: deliver Mr. Stone's letter to Steven in Granite Cave (Route 106). Need more Fairy catches (team is only 2).
+- [1:16, 2 badges, GraniteCave_1F] (auto) Caught: SWIRLIX:16. Party: FIDOUGH:20 CLEFAIRY:19 SWIRLIX:16.
+- [1:18, 2 badges, GraniteCave_B1F] (auto) Caught: MIME_JR:17. Party: FIDOUGH:21 CLEFAIRY:20 SWIRLIX:16 MIME_JR:17.

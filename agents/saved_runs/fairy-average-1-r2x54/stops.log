@@ -1,0 +1,1 @@
+loop 3767 RustboroCity {'index': 0, 'local': 255, 'x': 12, 'y': 16, 'elevation': 3, 'facing': 1, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='RustboroCity_DevonCorp_2F' target=('maps', {'RustboroCity_DevonCorp_2F'}, 'RustboroCity_DevonCorp_2F') party=[('FLABEBE_RED', 44), ('SNUBBULL', 50), ('RALTS', 33), ('CLEFAIRY', 47)]

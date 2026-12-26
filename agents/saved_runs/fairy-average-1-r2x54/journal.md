@@ -1,0 +1,21 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FAIRY, starter FLABEBE_RED:5. In Prof. Birch's lab in Littleroot.
+- [0:05, 0 badges, Route103] Started run fairy-average-1-r2x54 as FAIRY monotype. Starter: Flabebe L5 (Vine Whip, Tackle). Heading to Route 103 for the rival, then back to Birch's lab.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TORCHIC: BULBASAUR:3. Party: FLABEBE_RED:5.
+- [0:11, 0 badges, OldaleTown_PokemonCenter_1F] Got Pokedex, 5 Poke Balls, Exp Share from Birch/May. Lost first rival fight to May's Bulbasaur (Flabebe Tackle too slow; Growl drops Atk), won the rematch after buying TM20 Draining Kiss (Oldale Mart, 1000y). NOTE: Draining Kiss is resisted by Grass/Poison, so use Tackle vs grass. TM20 still shows in bag after teaching (maybe a bug). Next: Petalburg Gym (father Norman).
+- [0:16, 0 badges, Route102] (auto) Caught: POOCHYENA:4. Party: FLABEBE_RED:8.
+- [0:17, 0 badges, Route102] (auto) Caught: SNUBBULL:4. Party: FLABEBE_RED:9 SNUBBULL:4.
+- [0:20, 0 badges, Route102] (auto) Caught: RALTS:5. Party: FLABEBE_RED:9 SNUBBULL:6 RALTS:5.
+- [0:23, 0 badges, Route104] (auto) Caught: CLEFFA:6. Party: FLABEBE_RED:10 SNUBBULL:8 RALTS:6 CLEFFA:6.
+- [0:30, 0 badges, RustboroCity_PokemonCenter_1F] [Rustboro arrived] Team: Flabebe L12 (Vine Whip, Tackle, Draining Kiss, Fairy Wind), Snubbull L10, Ralts L9, Cleffa L9 (caught Route 104). Great Ball + 7 Poke Balls. Next: Roxanne gym.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: FLABEBE_RED:13 SNUBBULL:12 RALTS:10 CLEFFA:11. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:36, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: FLABEBE_RED:13 SNUBBULL:13 RALTS:10 CLEFAIRY:12.
+- [0:57, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: FLABEBE_RED:15 SNUBBULL:16 RALTS:14 CLEFAIRY:15. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:59, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:59, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: FLABEBE_RED:16 SNUBBULL:17 RALTS:14 CLEFAIRY:15.
+- [1:00, 1 badges, RustboroCity_Gym] [Badge 1 STONE, Rustboro] Beat Roxanne (Geodude, Amaura, Nosepass). Flabebe Razor Leaf (grass x4 vs Rock/Ground) carried; Snubbull Thunder Fang finished Nosepass. Got TM06 Rock Tomb. Reviewed 8/10. Healed in Rustboro. Next: Devon/Dewford gyms; keep Flabebe and Snubbull leveling.
+- [1:15, 1 badges, DewfordTown] [1:14, 1 badge, DewfordTown] Sailed with Mr Briney from Route 104 to Dewford (Yes to ride). Team: Flabebe L17, Snubbull L18, Ralts L15, Clefairy L16. Next: Brawly gym (Fighting: fairy is good). Letter for Steven.
+- [1:19, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: FLABEBE_RED:18 SNUBBULL:18 RALTS:16 CLEFAIRY:18. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:21, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19. Party: FLABEBE_RED:18 SNUBBULL:18 RALTS:16 CLEFAIRY:18.
+- [1:21, 1 badges, DewfordTown_PokemonCenter_1F] [1:20, 1 badge, DewfordTown PC] LOST to BRAWLY (Scraggy, Croagunk L17, Machop, Makuhita). Croagunk POISON/FIGHTING Venoshock is 2x on every fairy and outspeeds all of ours; one hit does ~30 and KOs. Flabebe/Snubbull/Clefairy/Ralts all died. Plan: level to ~Lv22 then rematch (Fairy Wind/Draining Kiss on Croagunk; consider Sing to sleep it). Team healed.
+- [1:25, 1 badges, GraniteCave_1F] (auto) Caught: SWIRLIX:15. Party: FLOETTE_RED:19 SNUBBULL:19 RALTS:17 CLEFAIRY:18 SWIRLIX:15.
+- [1:26, 1 badges, GraniteCave_1F] (auto) Caught: CUTIEFLY:15. Party: FLOETTE_RED:19 SNUBBULL:19 RALTS:17 CLEFAIRY:18 SWIRLIX:15 CUTIEFLY:15.
