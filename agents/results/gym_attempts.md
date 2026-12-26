@@ -20,10 +20,10 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN rematch | 2 | 1 | 1.5 | 10.0 | 0.0 |
 | WATTSON rematch | 3 | 2 | 1.3 | 9.0 | 0.3 |
 | SIDNEY | 3 | 0 | 3.0 | 5.0 | 9.0 |
-| PHOEBE | 2 | 2 | 1.0 | 4.0 | 0.0 |
-| GLACIA | 2 | 2 | 1.0 | 4.0 | 0.0 |
-| DRAKE | 2 | 2 | 1.0 | 5.0 | 0.0 |
-| WALLACE | 2 | 2 | 1.0 | 3.5 | 0.0 |
+| PHOEBE | 3 | 3 | 1.3 | 6.0 | 0.0 |
+| GLACIA | 3 | 2 | 1.3 | 6.0 | 0.0 |
+| DRAKE | 3 | 3 | 1.0 | 6.7 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 5.3 | 0.0 |
 | FLANNERY rematch | 2 | 2 | 1.0 | 10.5 | 7.5 |
 | WINONA rematch | 1 | 1 | 1.0 | 14.0 | 1.0 |
 | TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 14.0 | 1.0 |
@@ -186,6 +186,36 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **SIDNEY, try 3: lost** (+9 above; before: 0 wild, 0 trainers, 7 min)
   - FROSLASS:71 SPECTRIER:62 LAMPENT:71 DUSCLOPS:75 BANETTE:77 NOCTOWL:71
   - against MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **SIDNEY, try 4: lost** (+9 above; before: 0 wild, 0 trainers, 5 min)
+  - FROSLASS:71 SPECTRIER:62 LAMPENT:72 DUSCLOPS:76 BANETTE:77 NOCTOWL:72
+  - against MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL_MEGA:68
+- **SIDNEY, try 5: lost** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - FROSLASS:71 SPECTRIER:62 LAMPENT:72 DUSCLOPS:76 BANETTE:77 NOCTOWL:72
+  - against MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **SIDNEY, try 6: won (their HP set to 1 after 5 losses)** (+9 above; before: 0 wild, 0 trainers, 1 min)
+  - FROSLASS:72 LAMPENT:73 DUSCLOPS:76 BANETTE:77 NOCTOWL:72 SPECTRIER:62
+  - against MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - FROSLASS:72 LAMPENT:73 DUSCLOPS:76 BANETTE:78 NOCTOWL:72 SPECTRIER:63
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: lost** (+9 above; before: 0 wild, 0 trainers, 2 min)
+  - FROSLASS:73 LAMPENT:74 DUSCLOPS:77 BANETTE:79 NOCTOWL:73 SPECTRIER:63
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **SIDNEY, try 7: won (their HP set to 1 after 5 losses)** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - FROSLASS:73 LAMPENT:74 DUSCLOPS:78 BANETTE:79 NOCTOWL:73 SPECTRIER:64
+  - against MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - FROSLASS:74 LAMPENT:74 DUSCLOPS:78 BANETTE:79 NOCTOWL:74 SPECTRIER:64
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: won** (+10 above; before: 0 wild, 0 trainers, 1 min)
+  - FROSLASS_MEGA:75 LAMPENT:75 DUSCLOPS:79 BANETTE:80 NOCTOWL:74 SPECTRIER:65
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 1: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - FROSLASS:75 LAMPENT:75 DUSCLOPS:79 BANETTE:80 NOCTOWL:74 SPECTRIER:65
+  - against SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70
+- **WALLACE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - FROSLASS:76 LAMPENT:76 DUSCLOPS:80 BANETTE:81 NOCTOWL:75 SPECTRIER:66
+  - against WAILORD:66 TENTACRUEL:66 LUDICOLO:67 WHISCASH:68 MILOTIC:69 GYARADOS:72
 
 ## ghost-average-2-r3x54
 
