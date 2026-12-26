@@ -76,3 +76,15 @@
 - [9:41, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
 - [9:44, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: LUCARIO:65 HARIYAMA:59 MACHAMP:61 PANGORO:58 CRABRAWLER:61 SCRAFTY:59. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
 - [9:47, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:19, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:37, 8 badges, EverGrandeCity_PokemonLeague_1F] [10:30, 8 badges, EverGrandeCity_PokemonLeague_1F] Victory Road cleared (Wally, Hope, Samuel, Shannon, Julie, Felix, Dianne, Owen, Caroline, Halle, Mitchell, Edgar, Quincy, Katelynn, May rival). Healed, bought 6 Revive, 5 Full Restore, 5 Max Potion. Next: Elite Four + Champion (Steven). Party: LUCARIO L72, HARIYAMA L63, MACHAMP L66, PANGORO L64, CRABRAWLER L67, SCRAFTY L65.
+- [10:38, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: LUCARIO:73 HARIYAMA:63 MACHAMP:66 PANGORO:64 CRABRAWLER:68 SCRAFTY:66. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [10:40, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:41, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: LUCARIO:73 HARIYAMA:64 MACHAMP:67 PANGORO:65 CRABRAWLER:69 SCRAFTY:67. Theirs: DUSCLOPS:62 COFAGRIGUS:62 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [10:44, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:44, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: LUCARIO:73 HARIYAMA:64 MACHAMP:67 PANGORO:66 CRABRAWLER:69 SCRAFTY:67. Theirs: ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [10:47, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:48, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: LUCARIO:74 HARIYAMA:65 MACHAMP:68 PANGORO:66 CRABRAWLER:70 SCRAFTY:68. Theirs: SHELGON:62 ALTARIA:62 DRAGONAIR:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67.
+- [10:51, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:51, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: LUCARIO:74 HARIYAMA:65 MACHAMP:69 PANGORO:67 CRABRAWLER:71 SCRAFTY:69. Theirs: WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70.
+- [10:59, 8 badges, EverGrandeCity_HallOfFame] [Final, 10:59 play time] Run complete: all 8 badges, Champion reached in EverGrandeCity_HallOfFame. Team: Lucario L74, Hariyama L66, Machamp L69, Pangoro L68, Crabrawler L71, Scrafty L70. Elite Four, Champion Wallace and Drake all beaten first try. Bug/issue noted: VictoryRoad_B1F boulders were removed by the tool rather than pushed. RUN OVER reached.

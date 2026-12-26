@@ -19,10 +19,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE rematch | 2 | 2 | 1.0 | 6.5 | 0.0 |
 | WATTSON rematch | 2 | 2 | 1.0 | 6.5 | 4.5 |
 | FLANNERY rematch | 2 | 2 | 1.0 | 7.0 | 0.0 |
+| SIDNEY | 2 | 2 | 1.0 | 5.0 | 11.5 |
+| PHOEBE | 2 | 2 | 1.0 | 4.0 | 0.0 |
+| GLACIA | 2 | 2 | 1.0 | 2.5 | 0.0 |
+| DRAKE | 2 | 2 | 1.0 | 7.5 | 0.0 |
+| WALLACE | 2 | 2 | 1.0 | 4.5 | 0.0 |
 | NORMAN rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
-| WINONA rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
-| TATE_AND_LIZA rematch | 2 | 1 | 1.0 | 9.0 | 0.0 |
-| JUAN rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
+| WINONA rematch | 2 | 1 | 1.0 | 8.0 | 0.0 |
+| TATE_AND_LIZA rematch | 2 | 1 | 2.0 | 6.0 | 6.0 |
+| JUAN rematch | 2 | 2 | 1.0 | 6.0 | 0.0 |
 
 ## fighting-average-0-r3x54
 
@@ -71,6 +76,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 2 min)
   - LUCARIO:65 HARIYAMA:59 MACHAMP:61 PANGORO:58 CRABRAWLER:61 SCRAFTY:59
   - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **SIDNEY, try 1: won** (+5 above; before: 9 wild, 18 trainers, 50 min)
+  - LUCARIO:73 HARIYAMA:63 MACHAMP:66 PANGORO:64 CRABRAWLER:68 SCRAFTY:66
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - LUCARIO:73 HARIYAMA:64 MACHAMP:67 PANGORO:65 CRABRAWLER:69 SCRAFTY:67
+  - against DUSCLOPS:62 COFAGRIGUS:62 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - LUCARIO:73 HARIYAMA:64 MACHAMP:67 PANGORO:66 CRABRAWLER:69 SCRAFTY:67
+  - against ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - LUCARIO:74 HARIYAMA:65 MACHAMP:68 PANGORO:66 CRABRAWLER:70 SCRAFTY:68
+  - against SHELGON:62 ALTARIA:62 DRAGONAIR:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67
+- **WALLACE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - LUCARIO:74 HARIYAMA:65 MACHAMP:69 PANGORO:67 CRABRAWLER:71 SCRAFTY:69
+  - against WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70
 
 ## fighting-average-1-r3x54
 
@@ -143,6 +163,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 1 min)
   - PRIMEAPE:67 HITMONLEE:65 RIOLU:61 CONKELDURR:65 MACHAMP:66 TERRAKION:57
   - against LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **SIDNEY, try 1: won** (+5 above; before: 14 wild, 14 trainers, 47 min)
+  - MACHAMP:71 RIOLU:66 PRIMEAPE:73 CONKELDURR:70 TERRAKION:61 HITMONLEE:70
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - MACHAMP:72 RIOLU:66 PRIMEAPE:73 CONKELDURR:71 TERRAKION:61 HITMONLEE:71
+  - against DUSCLOPS:62 COFAGRIGUS:62 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - MACHAMP:72 LUCARIO:67 PRIMEAPE:74 CONKELDURR:71 TERRAKION:62 HITMONLEE:71
+  - against ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - MACHAMP:73 LUCARIO:68 PRIMEAPE:75 CONKELDURR:72 TERRAKION:62 HITMONLEE:72
+  - against SHELGON:62 ALTARIA:62 DRAGONAIR:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67
+- **WALLACE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - MACHAMP:73 LUCARIO:68 PRIMEAPE:75 CONKELDURR:72 TERRAKION:63 HITMONLEE:72
+  - against WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70
 
 ## fighting-average-2-r3x54
 
@@ -188,3 +223,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA rematch, try 2: lost** (+3 above; before: 0 wild, 0 trainers, 4 min)
   - HARIYAMA:61 MACHAMP:61 THROH:59 MEDICHAM:59 EMBOAR_MEGA:59 MIENSHAO:58
   - against CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **TATE_AND_LIZA rematch, try 3: won** (+3 above; before: 0 wild, 1 trainers, 10 min)
+  - MIENSHAO:58 MACHAMP:61 THROH:60 MEDICHAM:60 EMBOAR:60 HARIYAMA:61
+  - against CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **JUAN rematch, try 1: won** (+3 above; before: 0 wild, 0 trainers, 3 min)
+  - MIENSHAO:58 MACHAMP:61 THROH:60 MEDICHAM:60 EMBOAR:60 HARIYAMA:61
+  - against LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **WINONA rematch, try 1: lost** (+5 above; before: 4 wild, 0 trainers, 10 min)
+  - HARIYAMA:61 MACHAMP:63 THROH:61 MEDICHAM:62 EMBOAR:61 MIENSHAO:59
+  - against JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **WINONA rematch, try 2: lost** (+5 above; before: 0 wild, 0 trainers, 3 min)
+  - EMBOAR:61 MACHAMP:63 THROH:62 MEDICHAM:62 HARIYAMA:61 MIENSHAO:60
+  - against JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
