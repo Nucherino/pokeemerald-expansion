@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Open (26)
+## Open (29)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -28,10 +28,13 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [UI-019](UI-019-pokedex-list-mostly-rows-the-type-s-own.md) | ui | Pokedex list: mostly '----------' rows, the type's own kinds are hard to find | 5 | normal | **yes** |
 | [UI-020](UI-020-battle-how-well-a-move-works-shows-only.md) | ui | Battle: how well a move works shows only as a small arrow for the chosen move | 5 | normal | **yes** |
 | [UI-022](UI-022-trainer-card-empty-badge-slots-look-like.md) | ui | Trainer Card: empty badge slots look like stray numbers, progress is not stated | 5 | normal | **yes** |
+| [SPR-004](SPR-004-alternatives-for-the-looks-of-dugtrio-be.md) | sprites | Alternatives for the looks of Dugtrio, Beartic, Dusclops, Mightyena | 2 | normal | **yes** |
+| [SPR-005](SPR-005-alternatives-for-the-looks-of-abomasnow.md) | sprites | Alternatives for the looks of Abomasnow, Cyclizar, Goodra, Granbull | 2 | normal | **yes** |
+| [SPR-006](SPR-006-alternatives-for-the-looks-of-roggenrola.md) | sprites | Alternatives for the looks of Roggenrola, Arbok, Poliwhirl, Dubwool | 2 | normal | **yes** |
+| [SPR-007](SPR-007-alternatives-for-the-looks-of-noctowl-az.md) | sprites | Alternatives for the looks of Noctowl, Azumarill, Banette, Emolga | 2 | normal | **yes** |
+| [SPR-008](SPR-008-alternatives-for-the-looks-of-nidorina-l.md) | sprites | Alternatives for the looks of Nidorina, Liepard, Grumpig, Machamp | 2 | normal | **yes** |
+| [SPR-009](SPR-009-alternatives-for-the-looks-of-golduck-sn.md) | sprites | Alternatives for the looks of Golduck, Snover, Coalossal, Avalugg | 2 | normal | **yes** |
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
-| [SPR-004](SPR-004-alternatives-for-the-looks-of-dugtrio-be.md) | sprites | Alternatives for the looks of Dugtrio, Beartic, Dusclops, Mightyena | 1 | normal | **yes** |
-| [SPR-005](SPR-005-alternatives-for-the-looks-of-abomasnow.md) | sprites | Alternatives for the looks of Abomasnow, Cyclizar, Goodra, Granbull | 1 | normal | **yes** |
-| [SPR-006](SPR-006-alternatives-for-the-looks-of-roggenrola.md) | sprites | Alternatives for the looks of Roggenrola, Arbok, Poliwhirl, Dubwool | 1 | normal | **yes** |
 
 ## Done (103)
 
