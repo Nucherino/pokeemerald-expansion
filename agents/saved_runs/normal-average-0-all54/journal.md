@@ -55,3 +55,5 @@
 - [6:42, 6 badges, MagmaHideout_2F_1R] (auto) Caught: STOUTLAND:42. Party: SNORLAX:44 LOPUNNY:45 SWELLOW:46 DUBWOOL:43 PYROAR:43 GREEDENT:45.
 - [6:46, 6 badges, Route119] (auto) Caught: ZANGOOSE:42. Party: PYROAR:43 LOPUNNY:45 SWELLOW:47 DUBWOOL:43 SNORLAX:44 GREEDENT:45.
 - [6:48, 6 badges, MauvilleCity_PokemonCenter_1F] [6:50, 6 badges, Mauville PC] Cleared Magma Hideout (Jagged Pass). Caught Stoutland L42 and Zangoose L42 (both Normal; in PC box1). Bought 20 Great Balls at Mauville Mart. Mossdeep blocked by Team Aqua (Wailmer at Lilycove water, 'come back after Team Aqua hideout'). Next: find Aqua hideout.
+- [6:48, 6 badges, MauvilleCity_PokemonCenter_1F] [run takeover 4, 6 badges, MauvilleCity PC] Taking over the run. Party: Pyroar L43, Lopunny L45, Swellow L47, Dubwool L43, Snorlax L44, Greedent L45. Next per state: Mossdeep sea blocked by Team Aqua; checking route.
+- [7:42, 6 badges, MossdeepCity_PokemonCenter_1F] [run takeover 5, 6 badges, Mossdeep PC] Cleared Aqua Hideout (Lilycove cove) grunts + Matt; Team Aqua route cleared, Mossdeep reachable. Healed. Next: Mossdeep Gym (Tate & Liza, Psychic) for badge 7.

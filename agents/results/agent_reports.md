@@ -1,4 +1,4 @@
-# Agent reports, Dec 25 23:55
+# Agent reports, Dec 26 00:10
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -12,12 +12,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (1)
 
-### normal-average-1-all54 (6 badges, playing)
+### normal-average-1-all54 (7 badges, playing)
 - **1:39 SlateportCity_PokemonCenter_1F**: Rival MAY on Route 110 (Lucario L21 with Aura Sphere, Machop L19, Makuhita L19) is a wall for an all-Normal monotype team: Fighting moves are 2x on every Normal type, and Lucario one-shot Herdier, Buneary and Wooloo in turn. Rival was reached at about L21-24 with no warning; a level-up path or a Fighting-resistant option before it would help.
 
 ## Ideas (0)
 
-## Reviews (14)
+## Reviews (15)
 
 ### normal-average-0-all54 (6 badges, playing)
 - **1:12 RustboroCity_Gym**: Score 4. Fun: Roxanne's gym fight was a satisfying turn-around after losing to Tommy and Marc three times; Double Kick (Fighting) carried the Rock gym and the Exp Share spread XP well. Dragged: losing repeatedly to the Rustboro double battles with no clear hint that all-Normal is weak to Rock, and a long walk-and-train loop to reach level 17. Confusing: nothing major, but the gym's double battle order ("foe 1"/"foe 2" targeting) is not obvious. Team/type: Normal is neutral to most things but a mono-Normal team has no super-effective hits, so it depends on a few learned moves (Double Kick, Rock Tomb) and on leveling; Munchlax and Wooloo carried, Taillow is a useful Flying-type backup.
@@ -27,11 +27,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:31 PetalburgCity_WallysHouse**: 8/10 Norman's gym is a long maze of trainers, and Norman's story talk before the fight is a warm moment (Dad as leader, the Normal-only stubbornness line). The gym itself tires the team a lot, so you have to walk out and heal mid-gym, which takes time but is fair. Getting Facade, Surf and the Balance Badge here felt like a good payoff for the single-type challenge. Normal monotype works, though a few team members (Greedent, Dubwool) lean on a lot of TMs.
 - **6:12 FortreeCity_Gym**: 8/10. The stretch from Lavaridge through Petalburg to Fortree was fun: Flannery, Norman and Winona each brought a different feel, and the Gym trainers before Winona made the fight feel earned. Winona's team (Dodrio, Swellow, Tropius, Pelipper, Skarmory, Swablu) hit hard, and I had to rotate my Pokémon, so the battle asked for real choices. The team felt powerful against bosses; Thunderbolt on Snorlax and Flamethrower on Pyroar carried a lot of fights. What dragged a little was the long walk back to a Pokémon Center between Gym fights, and Lopunny's HP looked lower than I expected right after a heal.
 
-### normal-average-1-all54 (6 badges, playing)
+### normal-average-1-all54 (7 badges, playing)
 - **0:48 RustboroCity_Gym**: Roxanne was a fair first gym for an all-Normal team: a double-battle warm-up with Tommy and Marc first, then a short fight. The early Route 104 wild Pokémon (Buneary, Wooloo) were fun to catch as Normal types. Norman refusing a Lv13 challenge with a "come back stronger" line felt like a sudden gate with no hint of the level needed.
 - **1:14 DewfordTown_Gym**: Two badges in, with an all-Normal team of Herdier, Buneary and Wooloo. Normal-only is a fun constraint: Normal moves are neutral against Fighting gym leaders, so Brawly and Roxanne were beaten on levels rather than type tricks. Team Aqua's thief chase on Route 116 and Rusturf Tunnel was a nice short story beat. The gym trainers on the way to Brawly hit hard for a level-18 team (Herdier went to 12 HP), so a Pokémon Center stop before the leader is needed. Overall it reads well so far, with the Normal-only restriction making the early game feel different.
 - **2:16 MauvilleCity_Gym**: Third badge, Dynamo. The all-Normal challenge is fun: Wally's rival fight and Wattson's gym (with the rigged doors) both worked well. Trainer fights on Route 110 and the Mauville gym were quick to clear with auto. Gym gave a fair challenge for a team that trained up on the way. The Normal-type constraint leaves a lot of options thin in the Pokémon I can catch, but the catching is rewarding.
 - **4:12 PetalburgCity_WallysHouse**: 6/10: the Normal-only idea holds up so far, and the team stays varied (Stoutland, Staraptor, Lopunny, Dubwool, Kecleon, Minccino) with fights that feel earned. Flannery's gym was a fair fight at this level, and Norman's gym mixes its own teams with a surprising Slaking. The Petalburg gym's maze of doors (the Defense Room sign, then the Berke and Alexia rooms) is a slog with a confusing layout, and nothing hints which door leads on. Long walks between towns with no bike or Surf until late get tedious. Badge 5 (Balance) is a satisfying milestone.
+- **7:53 MossdeepCity_Gym**: 6/10 so far. Mossdeep's gym is fun to clear, with the twins' doubles and the Psychic trainers, but it is a long maze where `go` keeps walking back and forth between trainers, and the battles drag. A Normal-type monotype makes the Psychic gym easy: Stoutland's Crunch and Dubwool's Double-Edge carry it. The Aqua and Magma hideouts were the best moments of this stretch. Mind Badge (7) came at L52.
 
 ### normal-average-2-all54 (6 badges, playing)
 - **0:42 RustboroCity_Gym**: Score 4 out of 5. Fun: the Roxanne fight was clean and readable, and the Exp. Share keeps the whole party levelling. Dragged: the Oldale Josh and Tommy rematches (Geodude/Dwebble at level 10-11 beat a level 11 Teddiursa twice) meant a lot of walking back to the Pokémon Center. Confusing: nothing major, though the Normal-only team means Rock and Steel foes are awkward to beat. Team: Teddiursa carries the run with Payback; Wooloo is a weak second and needs training. Type felt fine, with Normal's Rock and Steel weaknesses the main pinch.
@@ -46,7 +47,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:59 DewfordTown_Gym**: Start menu: the list is clear, but the menu is cramped in the top-right corner and the QUESTS hint at top-left is small and easy to miss. Consider a labelled header or bigger text for the current screen name. Otherwise fine.
 - **2:47 MauvilleCity_Gym**: The Pokédex text for Galar-region species (Skwovet) is shown in a Hoenn game; hard to tell from the screen whether the species is meant to exist. Also the move-learn prompt ('keys A on the move... or B keeps the old four') is hard to follow; a plain Yes/No to forget a move would be clearer.
 
-## Lost, and asked for help (10)
+## Lost, and asked for help (11)
 
 ### normal-average-0-all54 (6 badges, playing)
 - **0:07 Route103**: On Route 103 the rival (Prof. Birch's child, a boy) is there but when I talk to him he only says "My POKéMON is staggeringly tired… I should have brought a POTION…" and never starts a battle; he keeps walking around. How do I trigger the rival battle?
@@ -56,10 +57,11 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:52 LilycoveCity**: Team Aqua's WAILMER blocks the water route to Mossdeep at Lilycove (76,12); the notes say come back after Team Aqua's hideout, but I don't know where the Aqua hideout is or how to reach it.
 - **6:59 SlateportCity**: Slateport Harbor: walking left from the harbor door toward the submarine does not start Team Aqua's scene, and Captain Stern is not at his post with a crowd. What triggers the Team Aqua scene or the crowd, and what is the next step?
 
-### normal-average-1-all54 (6 badges, playing)
+### normal-average-1-all54 (7 badges, playing)
 - **1:29 SlateportCity_SternsShipyard_2F**: Dock asks me to find Captain Stern to deliver Devon Goods, but Stern is not in Stern's Shipyard 1F or 2F. Where is he?
 - **3:05 Route112**: Route 112 leads to Lavaridge Town (Flannery's gym), but go says the way is blocked by Team Magma grunts at Jagged Pass and that Maxie must be beaten at the top of Mt Chimney first; I can't see how to reach Lavaridge from here (arrow tiles on the west side of Route 112).
 - **6:30 LilycoveCity**: Route to Mossdeep is blocked by a Team Aqua Wailmer in the water at (76,12) in Lilycove; the game says come back after Team Aqua's hideout. Where is the Aqua hideout and how do I reach it?
+- **8:17 Underwater_Route128**: Seafloor Cavern under Route 128 is a tiny dead end with only Team Aqua's submarine ("SUBMARINE EXPLORER 1") and the quest still says dive to the Seafloor Cavern; Sootopolis Gym door is closed. What do I do next?
 
 ### normal-average-2-all54 (6 badges, playing)
 - **1:50 SlateportCity**: DOCK says CAPT. STERN went off somewhere to do work, but Stern is not in Stern's Shipyard or on the Slateport map I can see. Where is Captain Stern?

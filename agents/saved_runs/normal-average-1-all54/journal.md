@@ -51,3 +51,8 @@
 - [6:14, 6 badges, FortreeCity_Gym] [6:14, 6 badges, FortreeCity_Gym] Took over run. Won Winona (Feather Badge). Party: Staraptor L45, Stoutland L47, Dubwool L44, Lopunny L44, Greedent L39, Minccino L44. Next: Mt. Pyre (off Route 122) summit, then Mossdeep route.
 - [6:45, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [7:10, 6 badges, LavaridgeTown_PokemonCenter_1F] [6:55, 6 badges, MagmaHideout_4F] Beat Tabitha and Maxie in Magma Hideout (Maxie team Mightyena/Weezing/Crobat/Camerupt L38-40). Party L42-50. Used revives/hypers to patch during the fight. Next: Jagged Pass / Mt Chimney area, then Mossdeep route (Surf).
+- [7:30, 6 badges, AquaHideout_B2F] [take-over 7:30, 6 badges, AquaHideout_B2F] Took over run from notes. Party: Staraptor L49, Stoutland L50, Dubwool L48, Lopunny L49, Greedent L43, Minccino L47. Next: Team Aqua hideout (B2F, probably Archie/Aqua boss), then Mossdeep gym (7th badge).
+- [7:50, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: STOUTLAND:52 DUBWOOL:50 GREEDENT:45 STARAPTOR:50 MINCCINO:49 LOPUNNY:50. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:52, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:52, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: STOUTLAND:53 DUBWOOL:51 GREEDENT:46 STARAPTOR:51 MINCCINO:50 LOPUNNY:51.
+- [7:53, 7 badges, MossdeepCity_Gym] [7:52, 7 badges, MossdeepCity_Gym] Won Tate&Liza (Mind Badge). Got TM45 Calm Mind. Party: Stoutland L52, Dubwool L50, Greedent L45, Staraptor L50, Minccino L49, Lopunny L50. Next: Mossdeep route / Sootopolis / Victory Road (Ever Grande).

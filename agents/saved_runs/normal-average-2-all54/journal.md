@@ -48,3 +48,4 @@
 - [6:03, 6 badges, LavaridgeTown_PokemonCenter_1F] Run taken over at 6 badges, Fortree. Team: Ursaring L46 (poisoned), Lopunny 44, Dubwool 43, Swellow 44, Oinkologne 43, Persian 43. Next: Jagged Pass (Team Magma), then Mossdeep route.
 - [6:03, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:43, 6 badges, MagmaHideout_4F] Jagged Pass Magma Hideout cleared: Tabitha and Maxie beaten (Maxie team Mightyena/Weezing/Crobat/Camerupt ~L40). Next: Capt. Stern at Slateport harbor (Mossdeep route).
+- [7:02, 6 badges, AquaHideout_B2F] [7:02, 6 badges, AquaHideout_B2F] Lilycove Aqua Hideout cleared (Matt beaten, ~L38 team Golbat/Muk/Mightyena/Wailmer/Sharpedo). Heading to Mossdeep (twins' gym, badge 7). Team: Ursaring 48, Swellow 48, Lopunny 46, Dubwool 46, Persian 46, Oinkologne 45.

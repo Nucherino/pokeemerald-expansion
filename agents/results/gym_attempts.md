@@ -13,6 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 2 | 1.3 | -1.3 | 13.7 |
 | NORMAN | 3 | 3 | 1.0 | 1.7 | 1.7 |
 | WINONA | 3 | 3 | 1.0 | -1.3 | 9.7 |
+| TATE_AND_LIZA | 2 | 1 | 1.0 | 2.0 | 2.0 |
 
 ## normal-average-0-all54
 
@@ -64,6 +65,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+1 above; before: 16 wild, 50 trainers, 117 min)
   - STARAPTOR:45 STOUTLAND:46 DUBWOOL:43 LOPUNNY:44 GREEDENT:38 MINCCINO:44
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+2 above; before: 2 wild, 42 trainers, 96 min)
+  - STOUTLAND:52 DUBWOOL:50 GREEDENT:45 STARAPTOR:50 MINCCINO:49 LOPUNNY:50
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## normal-average-2-all54
 
@@ -88,3 +92,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-4 above; before: 7 wild, 40 trainers, 79 min)
   - URSARING:41 LOPUNNY:41 DUBWOOL:40 SWELLOW:41 OINKOLOGNE_F:40 PERSIAN:40
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: lost** (+0 above; before: 5 wild, 46 trainers, 118 min)
+  - SWELLOW:50 LOPUNNY:48 DUBWOOL:47 PERSIAN:47 OINKOLOGNE_F:47 URSARING:50
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
