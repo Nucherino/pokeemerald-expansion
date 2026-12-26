@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 06:36
+# Agent reports, Dec 26 06:52
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -6,29 +6,30 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (4)
 
-### water-average-0-r2x54 (6 badges, playing)
+### water-average-0-r2x54 (7 badges, playing)
 - **3:46 LavaridgeTown_Gym_1F**: Lavaridge Gym: Torkoal's Solar Beam in harsh sunlight (sun set by Torkoal itself, Ability Drought or its own move) skips the charge turn and one-shot a full-health Palpitoad. A Water monotype has no Grass-resisting type, so Water team needs something to shrug off grass attacks. Consider a clearer warning that Flannery's team sets sun, or less sunlight-boosted damage.
 
-### water-average-1-r2x54 (7 badges, playing)
+### water-average-1-r2x54 (8 badges, playing)
 - **2:37 LavaridgeTown_Gym_1F**: Flannery's Turtonator used Solar Beam with no charge turn in sunlight, so it hit the same turn it was chosen. That one-turn kill on Feraligatr and Azumarill felt unfair with no warning, and Turtonator's sun setup and Torkoal's Drought were not shown before the fight. Also Masquerain's 'Air Slash' learn prompt went straight to 'did not learn' with no visible choice when I pressed buttons.
 - **6:54 SkyPillar_Top**: At Sky Pillar top, walking up to the wild PALKIA and throwing a Master Ball only said 'The awakened PALKIA set off…' and Palkia vanished with no battle or catch; the legendary is lost (or scripted to come later) with no clear message. Maybe the game should say whether Palkia is catchable now or later.
 
-### water-average-2-r2x54 (7 badges, playing)
+### water-average-2-r2x54 (8 badges, playing)
 - **1:29 SlateportCity_PokemonCenter_1F**: Train on Route 110: one wild battle left Psyduck and Wingull at 0 HP (fainted) with no message explaining it, and Psyduck's Zen Headbutt did only ~3% to Morelull (Lv15) while Giga Drain kept hitting Water types for super-effective damage. Monotype Water teams have no answer to Grass foes on this route, so the May rival fight feels unwinnable below about Lv28.
 
 ## Ideas (0)
 
-## Reviews (18)
+## Reviews (19)
 
-### water-average-0-r2x54 (6 badges, playing)
+### water-average-0-r2x54 (7 badges, playing)
 - **0:53 RustboroCity_Gym**: 8/10: the first stretch felt focused and fun, with a clear first gym and a satisfying win over Roxanne using Water Pulse on Nosepass. Water-type options early are decent (Squirtle, Poliwag, and Water Pulse TM12 from the Rustboro Mart is a great pickup), and the routes give Water Gun and Pulse a real role. The monotype rule makes catching feel meaningful, since every water Pokémon found is a real choice. Poliwag dropping to 8/35 HP after one Rock Throw shows the team is still thin, so the gym felt fair but tight at level 14 against level 13 rock types.
 - **1:24 DewfordTown_PokemonCenter_1F**: 8/10 after badge 2: the water-only rule makes the early team feel distinct, and catching Marill, Psyduck, Poliwag and Wingull on Route 104's grass was a satisfying loop. Brawly was beatable with a team of level 14-19 water types, though Wartortle took heavy damage in the gym's trainer run. Clearing the gym's trainers before the leader is a good pacing. I'd like a clearer hint on where water types can be found without Surf.
 - **2:07 MauvilleCity_PokemonCenter_1F**: 6/10 (3 badges so far). Water-only team is a fun, distinctive challenge: Poliwhirl, Azumarill and Wartortle carry well through Dewford and Mauville, and the Gym's rigged doors and trainers were a fun touch. Weak spot: the team is wide open to electric and grass, so the Wattson fight relied on a few Mud Shot users and took 19 turns, with several Pokémon fainting along the way. Healing trips between fights were frequent, which made the run feel grindy.
 - **3:46 LavaridgeTown_Gym_1F**: 6/10 for the stretch from Badge 3 to Badge 4. The Fire-type Gym was the high point: a close, tactical fight where Azumarill's Aqua Tail carried it. The low point was Flannery's team with sun: Torkoal's Solar Beam, boosted by harsh sunlight, one-shot full-health Poliwhirl and Palpitoad, because every Water type is weak to Grass, so a Water-only team has no answer to a sun-boosted grass attack. Three losses to the same Gym before it was won made the trip feel grindy. Still, the Water team felt powerful once it got going: Azumarill and Wartortle hit hard against the Fire and Ground types, and the Exp. Share kept the back row levelled.
 - **3:56 PetalburgCity_WallysHouse**: 8/10 for Petalburg. Norman's Gym was a satisfying father-and-son story beat, ending with the Balance Badge, Surf and a gift for helping Wally. The gym trainers went quickly, but Norman's team was nearly a wipe for a Water team: five of six party members fainted over a 31-turn auto battle, so the boss felt strong. Water types hold up well, though the Normal and Fighting threats are harder than the Fire Gym was. It was fun to see the story around Wally and Norman, and the Surf reward feels like a real payoff.
 - **4:48 FortreeCity_Gym**: 8/10. Winona's gym was a satisfying fight: her Skarmory, Pelipper and Swablu each needed a real plan, and a Water team with Azumarill's Ice Beam and Play Rough carried it. The stretch from Lavaridge to Fortree was fun but the Flannery fight took several retries before the team's levels caught up. Winona's team felt strong, and my team felt powerful enough once Azumarill was at the front; Super Potions in battle were what kept it alive against confusion and Aerial Ace. Move-learn prompts interrupt battles a lot, which drags a little.
+- **6:26 MossdeepCity_Gym**: 8/10. The stretch from Fortree through Mossdeep was enjoyable: Magma Hideout on Jagged Pass, Surf routes, and boss fights that asked for thinking rather than just levels. Tate&Liza were a tough double battle (Gardevoir, Solrock, Lunatone and Grumpig's Confuse Ray kept my Azumarill confused), and switching to Seismitoad (Ground, immune to Thunderbolt) and Goldduck (Psychic resists Psychic) turned it around. The team felt powerful but strained: a Water-only roster has few answers to Psychic/Rock. Auto mode lost the first try because it does not switch on type matchups, so manual play mattered.
 
-### water-average-1-r2x54 (7 badges, playing)
+### water-average-1-r2x54 (8 badges, playing)
 - **0:31 RustboroCity_Gym**: 8/10 for the first gym: Roxanne's team (Lileep, Geodude, Nosepass) was beatable after a short grind, and the Water-vs-Rock matchup felt rewarding once Totodile was levelled. Fair challenge with a clear reason to train between attempts. A first loss to a leader at L11-13 with an L14 team felt harsher than expected, and the early wild levels look a bit low for the gyms.
 - **1:38 MauvilleCity_Gym**: 8/10. Badge 3 (Dynamo) felt earned: Wattson's electric team hit hard, and a lead Croconaw with Liquidation swept it, while my first attempt with Wingull and Masquerain in front lost. The Mauville gym trainers (Vivian, Kirk, Ben, Angelo) are a real gauntlet for an L24 team, and an electric-weak party needs care. Monotype water is fun because each catch changes the team's shape, but the pool of water types on the way is thin, so the team leans on one or two strong Pokémon. Pelipper and Masquerain look good, and the Dynamo Badge reward (Fly, Rock Smash) is welcome.
 - **2:37 LavaridgeTown_Gym_1F**: 8/10. Badge 4 (Flannery) was a fun fight: a sun-team Turtonator with Solar Beam hitting instantly in harsh sunlight wiped my Azumarill, Feraligatr and Pelipper in a row, which felt tense and rewarding to claw back from. Water types are a satisfying monotype identity and the evolutions (Croconaw to Feraligatr, Krabby to Kingler, Wingull to Pelipper) felt earned. The stretch dragged a little in the grind for catches and the Mauville/Route 110 back-and-forth. My team felt powerful but fragile: Azumarill and Feraligatr both died to one sun-boosted Solar Beam, so Fire and sun teams are a real threat to a water-only roster. Boss weather is a clever twist that rewards reading the battle.
@@ -36,7 +37,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:10 FortreeCity_Gym**: 8/10 - Water monotype is a fun and fairly strong route: Azumarill, Feraligatr and Kingler carried most gyms, and the team felt powerful against Flannery and Norman. Winona's gym was a long slog (33 turns, three fainted, Dodrio/Skarmory/Tropius at Lv43) and her Flying team is tough when most of your team is Water/Bug with weak answers to Flying and Ice. Clear badge-order hints would help, since the Fortree gym was described as blocked earlier. Fly and the Pokémon Centers make the back-and-forth painless.
 - **5:38 MossdeepCity_PokemonCenter_1F**: 8/10. The stretch from Fortree to Mossdeep was fun: Magma Hideout, the Mt. Pyre summit, the Aqua hideout in Lilycove and the twin gym all came one after another, and the Water-type team (Feraligatr, Azumarill, Kingler, Pelipper, Masquerain, Araquanid) felt strong and varied. Tate and Liza's double battle was hard: Feraligatr fell asleep and was KO'd early, Azumarill went down to a Gardevoir Thunderbolt, and it took Kingler and Araquanid to finish. Some of the middle stretch (long Route 120 to Mossdeep walks, repeated Team Aqua/Magma rooms) dragged a little, but the boss fights kept it interesting.
 
-### water-average-2-r2x54 (7 badges, playing)
+### water-average-2-r2x54 (8 badges, playing)
 - **0:27 RustboroCity_Gym**: 8/10. The opening is charming: Wally's catching lesson, my father's gym scene, and Water types feel like a real theme. Route 104 trainers came one after another and were quick, so the walk was steady rather than dragging. Roxanne's gym was fair: her Lileep, Geodude and Nosepass all fell to Water moves, though Mudkip took a beating and fainted, so the team felt capable but not overpowered. The monotype limits are noticeable: Electric and Grass threats will be hard, and my only real option is to keep levelling and catching more Water types.
 - **1:54 MauvilleCity_Gym**: 6/10. The monotype water team works well through Dewford and Mauville, and the Wally/Wattson fights were fun, but a Water team has no answer to Grass or Electric and May's Bayleef and Giga Drain kept beating my Pokémon one at a time. Gym leaders were beatable with auto-battle once levels were up, and trainers on Routes 110 and the Mauville gym were a fair test. The Dowsing Machine and Volt Switch gifts are neat. Team felt strong enough against bosses but fragile against Grass rivals.
 - **3:03 LavaridgeTown_Gym_1F**: 6/10. The Lavaridge stretch was fun in bursts: Flannery's Vulpix, Turtonator and Torkoal made a real sun-team threat, and winning with Pelipper's Drizzle flipping the weather felt clever. But the monotype water team is fragile here: Sunny Day from Torkoal/Turtonator halves all our water attacks, and Solar Beam fires instantly in sun and one-shots Floatzel and Kingler, so we lost four Pokémon in one gym. It felt less like a powerful team and more like we were punished for our type, with few counters beyond Marshtomp's Ground moves and a lucky Drizzle.
@@ -44,32 +45,40 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:56 FortreeCity_Gym**: 8/10 - Fortree is a fun gym idea: hidden trainers that only show up after Steven's Devon Scope gives a real sense of puzzle, and the Route 120 Steven scene is a nice moment. But the water team was nearly wiped by Winona's flying team (five of six fainted, won on turn 31 of auto), and the gym's doubles were long grinds (36 turns for one pair). The boss felt strong against a water team, but the back-and-forth to the Pokémon Center made it slow.
 - **6:49 MossdeepCity_Gym**: 8/10. The Mossdeep Gym was fun: the hidden trainers' doubles are a good test, and the twins' double battle with Claydol, Xatu, Grumpig, Gardevoir, Lunatone and Solrock felt like a real finale for the team. Water-only is a strong constraint and the team felt powerful for most of it, though the Psychic-heavy trainers here hit Floatzel and Pelipper hard and forced a second heal. The gym also gave a clear hint about the next trial at Meteor Falls, which keeps the story moving well.
 
-## Screens and menus (9)
+## Screens and menus (10)
 
-### water-average-0-r2x54 (6 badges, playing)
+### water-average-0-r2x54 (7 badges, playing)
 - **0:53 RustboroCity_Gym**: Pokémon summary screen (POKéMON > choose > SUMMARY, page 1 "POKéMON INFO"): the name line under the sprite reads "Squirtle /Squirtle" (nickname line and species line look duplicated, so it is unclear which is the nickname). The top-right "A RENAME" hint is the only prompt, and pressing A (which a player does to go to the next page) jumps into the nickname keyboard with no clear way out: B does nothing visible, and the only exit I found was START (accepting the name). Change: show the page arrows or "R/L for more" hints, show only one name line (e.g. nickname with species in small text), and make B always return to the summary from the rename keyboard, with a visible BACK.
 - **2:07 MauvilleCity_PokemonCenter_1F**: The `state` quest line, "Next: Earn your third BADGE. WATTSON'S GYM is in MAUVILLE CITY", still showed after the badge was won (at the Gym, before the heal). Making it update straight after the badge would stop the player checking the wrong goal.
 - **3:46 LavaridgeTown_Gym_1F**: Pokédex info page (Squirtle, INFO tab): the "Weak to" line sits below the sprite, outside the white card, in small text that is hard to read against the background. The description box covers the bottom of the screen, so the weakness is easy to miss. Change: put the type and weakness chips inside the card next to the type badge, with a clear "Weakness" label, so it reads as a summary rather than a footnote.
+- **6:26 MossdeepCity_Gym**: Not yet looked at the PC boxes in this session; the battle screens were clear. The move-replace prompt was read out as text ("use keys A on the move to forget...") with no on-screen list of which slot to forget, which was confusing when Hydro Pump was learned.
 
-### water-average-1-r2x54 (7 badges, playing)
+### water-average-1-r2x54 (8 badges, playing)
 - **2:38 LavaridgeTown_PokemonCenter_1F**: Pokédex list screen: the list shows 0024 to 0026 as bare '-----------' placeholders with no hint whether they are unseen or uncaught, and the header 'Water caught 11/155' is cramped at the top. Suggest a clearer status per entry (seen/caught icon, greyed silhouette), and a filter for Water types only, since this is a monotype run. The on-screen help line (A INFO, SELECT SEARCH, START MENU) is readable and fine.
 - **3:03 PetalburgCity_WallysHouse**: After the Norman battle, the reward text ('Obtained the TM34 Facade', 'Obtained the HM03 Surf') arrived as a long run of separate messages and the Vs. Seeker and TM item notices stacked up, which made it hard to tell what I had got without opening the bag. A one-line summary of items received at the end of a gym would be clearer.
 - **4:10 FortreeCity_Gym**: The battle screen after a gym fight lists the party with HP shown as 0/111 for fainted Pokémon, but the Pokémon Center heal and PC box are only reachable by flying; the team list in state is clear, nothing else to change for now.
 
-### water-average-2-r2x54 (7 badges, playing)
+### water-average-2-r2x54 (8 badges, playing)
 - **3:03 LavaridgeTown_Gym_1F**: Start menu: the list is plain text with a tiny cursor and no hints of what each entry holds; the Pokénav entry and the trainer name entry 'Aaa' sit in the same list, so it is unclear what 'Aaa' means (it is the player's name, not a menu). Make the entries clearer with icons or a short label, e.g. the trainer's name shown as a card at the top with badges and time, and order the list as Pokédex, Pokémon, Bag, Pokénav, Save, Options together.
 - **4:01 PetalburgCity_WallysHouse**: Party screen (START > POKéMON, then the action menu on one Pokémon): the status badge reads "SLP" on Swampert, Floatzel and Goldduck, who are awake, so it looks like they are asleep. The action menu mixes greyed-out entries (SUMMARY, SWITCH, ITEM, CANCEL) with blue ones (Rock Smash, Fly, Flash) with no clear meaning, so it is hard to tell what is usable. Change: show only real status icons (none when healthy), and label field moves as a separate group or grey them out when no Badge or Pokémon can use them.
 - **6:49 MossdeepCity_Gym**: The Pokémon status line shows HP as 'about 100%' for foes in battle, which is vague; showing exact HP bars or numbers for foes would help plan Pokémon swaps. This was seen during the Mossdeep twins double battle.
 
-## Lost, and asked for help (6)
+## Lost, and asked for help (11)
 
-### water-average-1-r2x54 (7 badges, playing)
+### water-average-0-r2x54 (7 badges, playing)
+- **7:15 SeafloorCavern_Room6**: In Seafloor Cavern (Room6, a water-current maze), which way leads on to Archie and Kyogre? The door at the top middle and the boulders on Room2 are unclear.
+
+### water-average-1-r2x54 (8 badges, playing)
 - **0:31 RustboroCity_PokemonCenter_1F**: Next says 'There is trouble in RUSTBORO CITY. Walk by ROXANNE's GYM before you set off for DEWFORD TOWN.' Not sure where to go next.
 - **1:09 SlateportCity_PokemonCenter_1F**: Devon goods must go to Captain Stern; the Next line says ask the Dock in Stern's Shipyard in Slateport. I need to find the dock person.
 - **5:02 Route134**: Next says CAPT. STERN needs you at the HARBOR in SLATEPORT CITY, but I cannot find him on the Slateport map, Sterns Shipyard 1F, or Route 134.
 - **6:57 SootopolisCity**: Sootopolis City: the way to Juan's Gym is blocked (go says it goes round in a loop); I can't find the Gym door after the Kyogre event.
+- **7:40 DewfordTown_PokemonCenter_1F**: Where do the remaining legendary Pokémon wait for Victory Road (need 2 more faced), and how do I reach them?
+- **7:45 DewfordTown_PokemonCenter_1F**: The Dewford Gym Leader Brawly gave a Bottle Cap and said to take it to my mentor at the TOTEM DEN; where is the Totem Den and how do I get the four gym vouchers for the League?
 
-### water-average-2-r2x54 (7 badges, playing)
+### water-average-2-r2x54 (8 badges, playing)
 - **1:08 SlateportCity_OceanicMuseum_2F**: State says CAPT. STERN is upstairs in Slateport's Oceanic Museum, but the museum's 2F is empty and the Shipyard 1F only has a scientist; where is Captain Stern to hand over Devon Goods?
 - **5:26 MtPyre_Summit**: At Mt. Pyre summit, Archie is standing there with the old man and expert about the stolen Blue and Red Orb; I can't find what triggers the next story step. Mossdeep is blocked by Team Aqua's Wailmer at Lilycove (76,12).
+- **8:49 SootopolisCity_Gym_1F**: Victory Road needs 3 legendary Pokémon faced and 4 gym leaders rematched; which legendaries are where, and how do I face them?
+- **9:14 TerraCave_End**: In Terra Cave End I walked the bottom row from x=17 to x=9 and no Groudon appeared; where exactly does the legendary wait?
 

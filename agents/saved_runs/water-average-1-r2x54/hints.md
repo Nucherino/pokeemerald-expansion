@@ -1,3 +1,6 @@
 - [0:31, 1 badges, RustboroCity_PokemonCenter_1F] Next says 'There is trouble in RUSTBORO CITY. Walk by ROXANNE's GYM before you set off for DEWFORD TOWN.' Not sure where to go next.
 - [1:09, 2 badges, SlateportCity_PokemonCenter_1F] Devon goods must go to Captain Stern; the Next line says ask the Dock in Stern's Shipyard in Slateport. I need to find the dock person.
 - [5:02, 6 badges, Route134] Next says CAPT. STERN needs you at the HARBOR in SLATEPORT CITY, but I cannot find him on the Slateport map, Sterns Shipyard 1F, or Route 134.
+- [6:57, 7 badges, SootopolisCity] Sootopolis City: the way to Juan's Gym is blocked (go says it goes round in a loop); I can't find the Gym door after the Kyogre event.
+- [7:40, 8 badges, DewfordTown_PokemonCenter_1F] Where do the remaining legendary Pokémon wait for Victory Road (need 2 more faced), and how do I reach them?
+- [7:45, 8 badges, DewfordTown_PokemonCenter_1F] The Dewford Gym Leader Brawly gave a Bottle Cap and said to take it to my mentor at the TOTEM DEN; where is the Totem Den and how do I get the four gym vouchers for the League?
