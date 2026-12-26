@@ -9,7 +9,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-029](TLS-029-catch-throws-at-full-hp-or-not-at-all-af.md) | tools | `catch` throws at full HP, or not at all after a knock-out, without saying why it did not weaken | 8 | normal |  |
 | [TLS-035](TLS-035-a-drawn-boss-fight-is-not-counted-as-a-l.md) | tools | A drawn boss fight is not counted as a loss in the run's books | 1 | small |  |
 
-## Open (42)
+## Open (50)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -31,11 +31,19 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-014](BAL-014-some-types-are-much-harder-than-others-a.md) | balance | Some types are much harder than others at single early Gyms | 30 | normal | **yes** |
 | [TLS-044](TLS-044-go-to-terracave-end-loops-from-route-118.md) | tools | `go(to="TerraCave_End")` loops from Route 118 while the storm is on another route | 30 | normal |  |
 | [BAL-006](BAL-006-roxanne-and-brawly-one-level-lower.md) | balance | Roxanne and Brawly one level lower | 28 | small | **yes** |
+| [ANI-010](ANI-010-bite-a-half-second-snap-with-thin-white.md) | animation | Bite: a half-second snap with thin white teeth | 23 | normal | **yes** |
+| [ANI-015](ANI-015-rock-tomb-a-flat-red-x-covers-the-target.md) | animation | Rock Tomb: a flat red X covers the target for most of a second | 22 | normal | **yes** |
 | [TLS-048](TLS-048-replies-tell-of-screens-and-questions-th.md) | tools | Replies tell of screens and questions that are not there: a "move screen" after the credits, "Do what with this PKMN?" after `fly` | 22 | small |  |
 | [TLS-036](TLS-036-heal-names-the-last-center-it-tried-not.md) | tools | heal names the last Center it tried, not the one it chose, when the way fails | 21 | small |  |
 | [UI-009](UI-009-start-menu-quests-in-the-list-the-card-c.md) | ui | Start menu: the quest log hides on SELECT, the Trainer Card is listed under your name | 20 | small | **yes** |
+| [ANI-009](ANI-009-rock-slide-small-pebbles-hover-round-the.md) | animation | Rock Slide: small pebbles hover round the target and nothing lands | 16 | normal | **yes** |
+| [ANI-014](ANI-014-night-slash-and-air-slash-a-tiny-claw-ma.md) | animation | Night Slash and Air Slash: a tiny claw mark in a long fade | 16 | normal | **yes** |
 | [TLS-050](TLS-050-capt-stern-shows-as-scientist-1-trainer.md) | tools | Capt. Stern shows as "scientist 1: trainer GRUNT_MUSEUM_1" and the delivery scene's lines are dropped | 15 | small |  |
+| [ANI-012](ANI-012-aerial-ace-the-slash-is-a-hair-thin-line.md) | animation | Aerial Ace: the slash is a hair-thin line, then a second of nothing | 14 | normal | **yes** |
+| [ANI-011](ANI-011-take-down-a-90-power-tackle-that-is-one.md) | animation | Take Down: a 90-power tackle that is one small star | 13 | normal | **yes** |
+| [ANI-013](ANI-013-dragon-pulse-and-water-pulse-the-same-th.md) | animation | Dragon Pulse and Water Pulse: the same thin rings, no hit at the end | 12 | normal | **yes** |
 | [TLS-031](TLS-031-buy-answers-bought-0-tmxx-for-0-when-you.md) | tools | `buy` answers 'Bought 0 TMxx for 0' when you already own the TM | 11 | small |  |
+| [ANI-016](ANI-016-moonblast-the-screen-is-blank-pale-blue.md) | animation | Moonblast: the screen is blank pale blue for 40 frames over the hit | 10 | normal |  |
 | [TLS-047](TLS-047-the-hint-s-tile-25-8-is-taken-on-whateve.md) | tools | The hint's tile "25,8" is taken on whatever map you are in | 10 | small |  |
 | [UI-018](UI-018-bag-the-other-pockets-are-only-tiny-unla.md) | ui | Bag: the other pockets are only tiny unlabelled icons | 7 | normal | **yes** |
 | [UI-021](UI-021-town-map-nothing-shows-where-to-go-next.md) | ui | Town map: nothing shows where to go next, and your own spot is easy to miss | 6 | normal | **yes** |
