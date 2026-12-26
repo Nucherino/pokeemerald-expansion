@@ -13,6 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 2 | 1.7 | 1.3 | 13.0 |
 | NORMAN | 3 | 2 | 2.3 | 1.3 | 0.0 |
 | WINONA | 3 | 2 | 1.7 | -3.3 | 3.7 |
+| TATE_AND_LIZA | 3 | 2 | 1.3 | -0.3 | 9.7 |
 
 ## poison-average-0-r3x54
 
@@ -46,6 +47,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-4 above; before: 4 wild, 30 trainers, 90 min)
   - BEEDRILL:38 VENUSAUR:41 NIDORINA:39 WEEZING:36 NIDORINA:39 ARBOK:39
   - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (-2 above; before: 2 wild, 34 trainers, 85 min)
+  - NIDORINA:47 VENUSAUR:49 DRAGALGE:42 BEEDRILL:44 ARBOK:45 NIDORINA:46
+  - against CHIMECHO:46 GIRAFARIG:46 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
 
 ## poison-average-1-r3x54
 
@@ -73,6 +77,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 3: won** (-3 above; before: 0 wild, 9 trainers, 16 min)
   - TOXICROAK:42 NIDORINO:42 NIDORINA:40 SKUNTANK:40 ARBOK:39 NIDOQUEEN:41
   - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: lost** (-1 above; before: 9 wild, 40 trainers, 93 min)
+  - NIDOQUEEN:50 NIDORINO:49 NIDORINA:47 SKUNTANK:47 ARBOK:48 TOXICROAK:49
+  - against CHIMECHO:46 GIRAFARIG:46 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **TATE_AND_LIZA, try 2: won** (+2 above; before: 12 wild, 0 trainers, 12 min)
+  - NIDOQUEEN:53 NIDORINO:50 SKUNTANK:49 ARBOK:50 TOXICROAK:50 MUK_ALOLA:43
+  - against CHIMECHO:46 GIRAFARIG:46 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
 
 ## poison-average-2-r3x54
 
@@ -106,3 +116,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-3 above; before: 4 wild, 32 trainers, 60 min)
   - TOXICROAK:41 NIDORINA:42 TOXAPEX:40 VENOMOTH:39 ARBOK:42 GLOOM:39
   - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (-1 above; before: 6 wild, 38 trainers, 103 min)
+  - ARBOK:50 NIDORINA:49 VENOMOTH:47 GLOOM:46 MUK_ALOLA:44 TOXICROAK:45
+  - against CHIMECHO:46 GIRAFARIG:46 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51

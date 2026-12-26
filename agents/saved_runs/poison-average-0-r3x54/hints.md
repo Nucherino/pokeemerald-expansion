@@ -1,0 +1,1 @@
+- [7:39, 7 badges, SootopolisCity_PokemonCenter_1F] In Sootopolis City, the Gym door is shut and the quest says to find WALLACE in the CAVE OF ORIGIN after diving on Route 126; I cannot find a way to the Cave of Origin from the city on foot or Surf.
