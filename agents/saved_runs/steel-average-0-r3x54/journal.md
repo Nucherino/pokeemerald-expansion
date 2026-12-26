@@ -43,3 +43,8 @@
 - [4:18, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [4:18, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: TINKATON:38 DUGTRIO_ALOLA:37 PAWNIARD:37 SKARMORY:37 PERRSERKER:37 FERROSEED:35.
 - [4:19, 5 badges, PetalburgCity_WallysHouse] [Petalburg] Won BALANCE badge (5) from Norman. Got HM03 Surf, TM34 Facade, Vs. Seeker. Tinkatuff evolved to TINKATON (L38, Gigaton Hammer). Dugtrio learned Dig. Reviews filed (8/10). Next: Surf routes / 6th badge (Winona? check state). Team: Tinkaton L38, Dugtrio L36, Pawniard L36, Skarmory L36, Perrserker L36, Ferroseed L34 (fainted earlier, healed).
+- [5:32, 5 badges, Route119] Resumed session at Route119 Weather Institute 2F, 5 badges, play time 5:31. Team: Skarmory L40, Dugtrio Alola L40, Bisharp L40, Ferroseed L38, Perrserker L41, Tinkaton L42. Next story: Fortree gym blocked by something unseen; Steven on Route 120 can help.
+- [5:50, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: TINKATON:45 DUGTRIO_ALOLA:43 BISHARP:41 FERROSEED:39 PERRSERKER:43 SKARMORY:42. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:53, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:53, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: TINKATON:46 DUGTRIO_ALOLA:43 BISHARP:42 FERROTHORN:40 PERRSERKER:43 SKARMORY:43.
+- [5:54, 6 badges, FortreeCity_Gym] [5:50, 6 badges (Feather from Winona). Team: Tinkaton L46, Dugtrio Alola L43, Bisharp L42, Ferrothorn L40 (evolved), Perrserker L43, Skarmory L43. Got HM02 Fly (May), Devon Scope (Steven, Route120), TM92 Brave Bird. Reviews filed (8/10) and PokéNav UI filed. Next: 7th badge (Mind/Mossdeep?) - check state.

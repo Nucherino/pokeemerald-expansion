@@ -45,3 +45,9 @@
 - [4:35, 5 badges, Route119] (auto) Caught: HONEDGE:32. Party: MAGNETON:36 KLANG:36 BRONZONG:33 LAIRON:33 PAWNIARD:35 PERRSERKER:35.
 - [4:51, 5 badges, Route119] [2:xx-ish, 5 badges, Route119 Institute] Route 119 Weather Institute cleared (Team Aqua, Shelly). Got Castform (sent to PC, not Steel). Caught Honedge (PC box1). Aron evolved Lairon, Bronzor evolved Bronzong. Next: Steven on Route 120 (Fortree gym blocked by something unseen). Party: Perrserker 36, Klang 37, Bronzong 35, Magneton 38, Pawniard 36, Lairon 34.
 - [4:54, 5 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_MUDKIP: FLETCHINDER:32 BRAIXEN:32 ORICORIO_BAILE:32 CHARMELEON:34. Party: PERRSERKER:36 KLANG:37 BRONZONG:35 MAGNETON:39 PAWNIARD:36 LAIRON:34.
+- [5:26, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: BRONZONG:37 KLINKLANG:41 BISHARP:39 MAGNETON:42 PERRSERKER:39 LAIRON:37. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:31, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:31, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: BRONZONG:37 KLINKLANG:41 BISHARP:39 MAGNETON:43 PERRSERKER:39 LAIRON:38.
+- [5:32, 6 badges, FortreeCity_PokemonCenter_1F] [5:30, 6 badges, FortreeCity_PokemonCenter] Badge 6 (Feather, Winona) won with auto; team fainted hard (5 of 6 down) but won. Got TM92 Brave Bird. Party: Bronzong 37, Klinklang 41, Bisharp 39, Magneton 42, Perrserker 39, Lairon 37. Next: Victory Road / Sootopolis / Mt Pyre per story, Steven on Route 120 earlier.
+- [5:51, 6 badges, MtPyre_1F] (auto) Caught: PROBOPASS:40. Party: PERRSERKER:41 KLINKLANG:43 BISHARP:41 MAGNETON:44 LAIRON:41 BRONZONG:39.
+- [6:12, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
