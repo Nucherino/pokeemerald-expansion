@@ -1,0 +1,19 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ELECTRIC, starter PIKACHU:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_ProfessorBirchsLab] Started as Pikachu (electric monotype run). Beat May on Route 103 (she has Drilbur, Ground: Electric does nothing to it, use Quick Attack). Got Pokedex, Exp Share, 5 Poke Balls. Next: Petalburg Gym (Dad, Norman) then Route 104.
+- [0:22, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOSH: GEODUDE:11. Party: PIKACHU:12.
+- [0:24, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: ELECTRIKE:8. Party: PIKACHU:12.
+- [0:28, 0 badges, Route104] (auto) Caught: ELECTRIKE:8. Party: PIKACHU:13 ELECTRIKE:8.
+- [0:28, 0 badges, Route104] Caught ELECTRIKE L8 on Route 104 (team: Pikachu L13, Electrike L8). Next: Rustboro Gym (Roxanne). Note Geodude is Rock/Ground so Electric does nothing to it; use Quick Attack/Electrike's moves. Looking for more electric catches (Voltorb, Magnemite, Pichu, Plusle/Minun).
+- [0:29, 0 badges, Route104] (auto) Caught: JOLTIK:8. Party: PIKACHU:13 ELECTRIKE:8 JOLTIK:8.
+- [0:51, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: JOLTIK:15 PIKACHU:15 ELECTRIKE:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:54, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:54, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: JOLTIK:15 PIKACHU:16 ELECTRIKE:14.
+- [1:11, 1 badges, DewfordTown] Rustboro: beat Roxanne (badge 1 Stone). Got Devon Parts back from Team Aqua grunt in Rusturf Tunnel, delivered to Devon Corp (got Pokenav, Great Ball, Letter). Briney's cottage on Route104 is entered at door (17,50) on Route104 map; Briney wanders in the small house (not stationary); talk via go(expert)+interact. Sailed to Dewford. Team: Joltik L18, Pikachu L17, Electrike L16. Next: Dewford Brawly gym; mentor at Dewford PokeCenter gives TM.
+- [1:11, 1 badges, DewfordTown_PokemonCenter_1F] Took over the run at Dewford Pokemon Center (1 badge). Team: Joltik L18, Pikachu L17, Electrike L16. Next: Brawly gym in Dewford (Fighting, so Electric is neutral; Joltik's Bug moves help vs Fighting/Poison-free). Consider a few more levels first.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: ELECTRIKE:17 PIKACHU:18 JOLTIK:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:18, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: ELECTRIKE:17 PIKACHU:18 JOLTIK:19.
+- [1:39, 1 badges, PetalburgCity_PokemonCenter_1F] Lost to Brawly once (Meditite/Mienfoo/Machop/Makuhita all Fighting, Electric is neutral; need levels ~L22+). Bought 10 Potion, 10 Poke Ball, Thunder Stone (Pikachu now Raichu L20), TM01 Swift (Joltik). Training on Route 104 from Petalburg center. Raichu gets worn quickly; alternate leads.
+- [1:52, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: RAICHU:21 ELECTRIKE:20 JOLTIK:22. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:53, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:53, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: RAICHU:22 ELECTRIKE:20 JOLTIK:22.
+- [1:54, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won vs Brawly at Joltik L22, Raichu L21, Electrike L20. Next: Route 105/Mauville route toward Wattson (Mauville). Got TM44 Bulk Up. Money ~11k. Buy more Potions before gyms.

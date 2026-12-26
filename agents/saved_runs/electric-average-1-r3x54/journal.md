@@ -1,0 +1,16 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ELECTRIC, starter SHINX:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TORCHIC: DRILBUR:3. Party: SHINX:6.
+- [0:11, 0 badges, LittlerootTown_ProfessorBirchsLab] Started with Shinx (Electric, starter). Lost once to rival May's Drilbur at Lv6 (Ground immune to Electric; Shinx ran out of HP). Trained to Lv9 on Route 103, beat May, got Pokedex, DexNav, Exp Share, 5 Poke Balls. Plan: catch every Electric-type (monotype rule), go to Petalburg Gym next (Norman, Normal).
+- [0:12, 0 badges, Route101] (auto) Caught: JOLTIK:5. Party: SHINX:10 JOLTIK:5.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: LUXIO:15 JOLTIK:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: LUXIO:15 JOLTIK:13.
+- [0:35, 1 badges, RustboroCity_Gym] [Rustboro] Badge 1 (Stone) won vs Roxanne with Luxio (Bite/Thunder Shock). Joltik fainted to Rock Tomb. Got TM06 Rock Tomb. Next: Route 104/Petalburg, catch Electric types, then Dewford/Gym 2 (Wattson is Electric, Mauville).
+- [0:42, 1 badges, Route116] (auto) Caught: ELECTRIKE:13. Party: LUXIO:18 JOLTIK:15 ELECTRIKE:13.
+- [1:05, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: DIGLETT:16 DRILBUR:18. Party: LUXIO:18 JOLTIK:16 ELECTRIKE:14.
+- [1:27, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: LUXIO:22 JOLTIK:19 ELECTRIKE:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:29, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:29, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: LUXIO:22 JOLTIK:19 ELECTRIKE:18.
+- [1:29, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won vs Brawly with Luxio (auto). Party: LUXIO L22, JOLTIK L19, ELECTRIKE L18. Got TM44 Bulk Up. Next: Mossdeep/Route 104 letter to Steven?, then Wattson (Mauville, Electric gym). Keep catching Electric types.
+- [1:35, 2 badges, GraniteCave_B1F] (auto) Caught: MORPEKO_FULL_BELLY:19. Party: ELECTRIKE:19 JOLTIK:20 LUXIO:23 MORPEKO_FULL_BELLY:19.
+- [1:36, 2 badges, GraniteCave_B2F] (auto) Caught: BLITZLE:19. Party: ELECTRIKE:20 JOLTIK:20 LUXIO:23 MORPEKO_FULL_BELLY:19 BLITZLE:19.

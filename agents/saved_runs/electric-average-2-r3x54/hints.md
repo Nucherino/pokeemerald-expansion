@@ -1,0 +1,1 @@
+- [1:39, 1 badges, RusturfTunnel] Team Aqua thief chase east on Route 116: the Rusturf Tunnel path east is blocked by breakable rocks (needs Rock Smash, Badge 3), and go says no way to Verdanturf. Where do I go next?

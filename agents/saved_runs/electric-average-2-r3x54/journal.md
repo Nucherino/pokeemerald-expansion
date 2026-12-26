@@ -1,0 +1,16 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ELECTRIC, starter MAREEP:5. In Prof. Birch's lab in Littleroot.
+- [0:10, 0 badges, Route103] (auto) Caught: ELECTRIKE:4. Party: MAREEP:8 ELECTRIKE:4.
+- [0:10, 0 badges, Route103] Start: Mareep (starter, Electric). Got Pokedex, Dexnav, Exp Share, 5 balls from May. Beat May on Route 103 (Drilbur). Caught Electrike on Route 103. Next: Norman's Petalburg Gym (father). Electric-only team: Electrike, Joltik (Bug/Electric), Mareep line, Pachirisu etc. Use ball sparingly.
+- [0:17, 0 badges, PetalburgCity_Gym] Talked to Norman (Petalburg Gym, no battle yet). Wally caught Electrike via tutorial (Wally has Zigzagoon+Ralts? ). Party: Mareep L11 (learned Cotton Spore), Electrike L7. Heading to Rustboro for Roxanne.
+- [0:26, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to JAMES_1: NINCADA:6 NINCADA:6. Party: MAREEP:13 ELECTRIKE:9.
+- [0:26, 0 badges, OldaleTown_PokemonCenter_1F] Lost to JAMES_1 on Route104 (2x Nincada Bug/Ground: Electric is IMMUNE to Ground, Thunder moves useless; had to rely on Tackle). Lesson: catch Normal/any non-Electric? NO - only electric types allowed; need Electric attackers vs Ground = weak. Rematch James later with Electrike Tackle. Heading to Rustboro (Roxanne).
+- [0:32, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to JAMES_1: NINCADA:6 NINCADA:6. Party: MAREEP:13 ELECTRIKE:9.
+- [0:35, 0 badges, PetalburgWoods] Beat JAMES on Route104 with Electrike Tackle (Potion mid-fight). Electric can't hurt Ground (Nincada). Team: Mareep L13, Electrike L10. Next: Rustboro Gym (Roxanne).
+- [0:44, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: MAREEP:14 ELECTRIKE:11.
+- [0:44, 0 badges, RustboroCity_PokemonCenter_1F] Lost to TOMMY (2 Geodude, Rustboro Gym area double battle) with Mareep L14 + Electrike L11. Electric can't touch Geodude (Ground immune). Healed at Rustboro PC. Plan: train team up to ~Lv18, catch more Electric/Normal-useful Pokemon, then Roxanne.
+- [1:12, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: FLAAFFY:19 ELECTRIKE:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:15, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:15, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: FLAAFFY:19 ELECTRIKE:14.
+- [1:16, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1 (Stone) beaten: Flaaffy L19 (Mareep evolved), Electrike L14. Team thin: only 2 Pokemon, need catches of Electric types (Voltorb, Plusle, Minun, Joltik etc). Next story: Team Aqua stole Devon goods, chase east on Route 116. Then Dewford (Brawly) probably. TM06 Rock Tomb in bag.
+- [1:20, 1 badges, Route116] (auto) Caught: JOLTIK:15. Party: FLAAFFY:19 ELECTRIKE:15 JOLTIK:15.
+- [1:40, 1 badges, RustboroCity_DevonCorp_3F] [1:40, 1 badge, DevonCorp_3F] Returned Devon goods (got Letter, PokéNav, Great Ball). Team: Flaaffy L20, Electrike L16, Joltik L16 (caught on Route116). Rusturf Tunnel east is blocked by breakable rocks (needs Rock Smash/Badge 3). Next: Mr Briney boat to Dewford (Route104_MrBrineysHouse), then Brawly. Need more Electric catches.

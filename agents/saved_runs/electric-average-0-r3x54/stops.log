@@ -1,0 +1,1 @@
+loop 3350 RustboroCity_DevonCorp_1F {'index': 0, 'local': 255, 'x': 6, 'y': 8, 'elevation': 3, 'facing': 2, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='RustboroCity_DevonCorp_3F' target=('maps', {'RustboroCity_DevonCorp_3F'}, 'RustboroCity_DevonCorp_3F') party=[('JOLTIK', 43), ('PIKACHU', 39), ('ELECTRIKE', 36)]
