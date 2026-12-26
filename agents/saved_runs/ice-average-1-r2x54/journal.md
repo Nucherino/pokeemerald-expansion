@@ -19,3 +19,12 @@
 - [2:04, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SNOVER:20 CUBCHOO:20 SWINUB:20. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
 - [2:06, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15. Party: SNOVER:20 CUBCHOO:20 SWINUB:20.
 - [2:07, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: SNOVER:20 CUBCHOO:20 SWINUB:20. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [2:07, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: SNOVER:20 CUBCHOO:20 SWINUB:20. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [2:09, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [2:09, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SNOVER:20 CUBCHOO:20 SWINUB:20.
+- [2:11, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 (Knuckle, Brawly) won at 2:10 with Swinub/Snover after Cubchoo fell to Makuhita. Healed and saved at Dewford PC. Team: Snover L20, Swinub L20, Cubchoo L20. Reviews filed (6/10), Start-menu 'Aaa' label UI bug filed. Next: Wattson in Mauville (Route 110 / Mauville). Need more Ice/Ground-friendly bulk; consider catching a Pokemon of type ICE to replace Cubchoo.
+- [2:28, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: ARON:17 PAWNIARD:17 TINKATINK:19. Party: SNOVER:23 CUBCHOO:22 SWINUB:22.
+- [2:28, 2 badges, DewfordTown_PokemonCenter_1F] [2:28, 2 badges, DewfordTown_PokemonCenter_1F] Lost to MAY (rival, Route110 after Stern event) with Aron (Steel/Rock) + Pawniard (Dark/Steel, Brick Break KOs Ice/Ground Swinub). Whited out to Dewford PC, lost ~¥550. Team: Snover L23, Cubchoo L22, Swinub L22 (all ice, no 4th member). Ice is bad vs Steel. NEED: more Pokemon of ICE type (catch Snorunt/Spheal/Vanillite etc.) and a Steel-counter. Next: Wattson Mauville.
+- [2:28, 2 badges, DewfordTown_PokemonCenter_1F] [2:28] Took over at Dewford PC after losing to May on Route 110 (Aron + Pawniard). Team Snover L23, Cubchoo L22, Swinub L22, all Ice-type. Plan: train a bit, catch Ice types, then Wattson in Mauville (Electric; Ice neutral, Swinub immune).
+- [2:41, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: VANILLITE:21 EISCUE_ICE:21 SNOVER:23. Party: SWINUB:23 CUBCHOO:24 SNOVER:24.
+- [2:46, 2 badges, Route110] (auto) Caught: SNOM:21. Party: SNOVER:25 CUBCHOO:24 SWINUB:23 SNOM:21.

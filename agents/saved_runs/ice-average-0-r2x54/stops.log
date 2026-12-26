@@ -1,0 +1,1 @@
+noway 11043 Route112 {'index': 0, 'local': 255, 'x': 39, 'y': 8, 'elevation': 3, 'facing': 3, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='LavaridgeTown' target=('maps', {'LavaridgeTown'}, 'LavaridgeTown') party=[('SNORUNT', 70), ('CUBCHOO', 78), ('SNOVER', 77), ('SNOVER', 77), ('CUBCHOO', 79), ('SNOVER', 24)]
