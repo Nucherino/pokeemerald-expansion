@@ -1,1 +1,3 @@
 - [8:53, 7 badges, SeafloorCavern_Room7] Quest log still says DIVE on Route 128 to reach Seafloor Cavern, though we are already inside the cavern; where do Team Aqua (Archie) and the story go next?
+- [10:41, 8 badges, Route127] Where is the dark patch to DIVE on Route 134 that opens the sealed ruins (Desert Ruins, Island Cave) for the Legends?
+- [10:42, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokemon faced; the quest log LEGENDS entry says where they wait, and I need to know where the legendaries are for the Monotype Rock run.

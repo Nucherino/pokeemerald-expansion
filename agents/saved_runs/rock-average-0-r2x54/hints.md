@@ -2,3 +2,4 @@
 - [1:01, 1 badges, Route116] After beating Roxanne, the quest says chase the Team Aqua thief east along Route 116, but Verdanturf and Mauville are unreachable; I can't see the way east.
 - [6:06, 6 badges, SlateportCity_SternsShipyard_1F] Quest says Captain Stern needs me at the harbor in Slateport City, but I can't find him in Stern's Shipyard (1F and 2F) or on Route 134/109; where is he?
 - [8:13, 7 badges, SeafloorCavern_Room5] In Seafloor Cavern (Team Aqua hideout, after Dive) I cannot find the way to the Aqua boss (Archie); the rooms are boulder puzzles and breakable rocks, and I have no Rock Smash.
+- [8:26, 7 badges, Route126] After the Rayquaza scene in Sootopolis (Groudon and Kyogre calmed or fighting), where is the way to the Cave of Origin and Wallace: I dove on Route 126 and surfaced in Sootopolis but no path to the Cave of Origin is found.

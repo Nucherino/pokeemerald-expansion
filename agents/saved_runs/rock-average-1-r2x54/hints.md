@@ -1,1 +1,4 @@
 - [8:29, 8 badges, CaveOfOrigin_1F] Cave of Origin in Sootopolis: the legend (Groudon) is not reachable; the cave's floors look sealed. Where is the way to the legend, and does the story need the Red/Blue Orb or something first?
+- [8:31, 8 badges, SootopolisCity_PokemonCenter_1F] Where the 3 legendary Pokémon wait for Victory Road: the Next line says 1 of 3 faced; the notes say Route 119 weather and Kyogre asleep in SeafloorCavern Room 9. Which legend is next and where is it?
+- [8:56, 8 badges, Route134] Where is the dark patch on Route 134 to DIVE (for the sealed ruins key), and what does it give?
+- [8:59, 8 badges, Route111] Route 111 Desert Ruins entrance: the door above the rock mountain at (29,87) seems blocked; the quest says Regirock-type legend sleeps in the Desert Ruins. How do I get in?
