@@ -2,7 +2,7 @@
 id: TLS-059
 team: tools
 title: `go(to="TerraCave_End")` still loops from Route 118 (TLS-044 did not hold)
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 4
@@ -19,3 +19,5 @@ Reproduce from the run's saved states with the storm it had, and see which mouth
 
 ## Log
 - tools lead, r2x54: counted over the 48 games' session replies (both rounds); code read, nothing run in the game.
+- coder: cause, Route 118's file has two storm mouths and the plan took whichever was nearer; the west one, (9, 6), is where the totem stands. Only the open storm's mouth is walked into now (land routes; underwater maps as before). Reproduced from bug-average-0 bug-10.sav with the storm written in (loop before, TerraCave_End after). A case in check_routes.
+- coder: checks on t/TLS-053: check_play.py, check_server.py, check_harness.py, docs_check.py all passed.

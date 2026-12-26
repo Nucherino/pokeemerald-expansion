@@ -2,7 +2,7 @@
 id: TLS-054
 team: tools
 title: `go` to the three sealed ruins says "going round in a loop" instead of that they are shut
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 42
@@ -19,3 +19,5 @@ Add the three doors to maps.py SHUT while FLAG_REGI_DOORS_OPENED (0xE4) is unset
 
 ## Log
 - tools lead, r2x54: counted over the 48 games' session replies (both rounds); code read, nothing run in the game.
+- coder: the ruins' doors and the Sealed Chamber's wall are in `maps.SHUT`, with a reply saying SEALED, what opens them here and that they are optional (`maps.WALLS`). `go` now finds the chamber: Route 134's currents (at map edges too), no surfacing from the underwater map except at its one spot, no trainer sweep on Routes 132 to 134 in passing. In a lab copy (8 Badges): flew and arrived in one call, DIG was offered by a Pokémon that never learned it, and the chamber wall, the far door and all three ruins' puzzles opened by the steps in `maps.WALLS`. So any team with 8 Badges can do it; the reply that a team cannot was not needed. Not done: `go` does not work the puzzles itself; braille boxes still read as garble in `interact`. `story.py` unchanged.
+- coder: checks on t/TLS-053: check_play.py, check_server.py, check_harness.py, docs_check.py all passed.

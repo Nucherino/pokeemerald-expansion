@@ -2,13 +2,13 @@
 id: TLS-053
 team: tools
 title: go(to="ARCHIE") says "not out now" in the Seafloor Cavern (TLS-039 did not hold)
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 42
 found_by: tools lead
 evidence: "Archie is not out now" 152 replies in 42 r2x54 games, most in SeafloorCavern rooms; calls from reaching the cavern to beating Archie: median 23.5 in all54, 77 in r2x54 (2625 -> 5272 calls); travel.py villain(); MossdeepCity_SpaceCenter_2F/scripts.inc:328; mentor.c:584
-tokens: 28752
+tokens: 211168
 ---
 
 ## What
@@ -19,3 +19,5 @@ Do not rest the condition on flag 0x75: use a flag that stays (HM Dive received,
 
 ## Log
 - tools lead, r2x54: counted over the 48 games' session replies (both rounds); code read, nothing run in the game.
+- coder: cause, `villain()` waited on FLAG_DEFEATED_MAGMA_SPACE_CENTER (0x75), which the rival's call clears; Archie's cavern now goes by HM Dive received, Maxie's Space Center by VAR_MOSSDEEP_CITY_STATE < 3. Not reproduced from a player's save: flags written into a lab copy, where `go(to="ARCHIE")` walked from the entrance to Room9 (17, 42) and Archie's battle. check_routes now clears 0x75 and sets 0x7B.
+- coder: checks on t/TLS-053: check_play.py, check_server.py, check_harness.py, docs_check.py all passed.

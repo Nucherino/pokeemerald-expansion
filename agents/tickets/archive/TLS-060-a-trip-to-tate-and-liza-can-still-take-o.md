@@ -2,7 +2,7 @@
 id: TLS-060
 team: tools
 title: A trip to Tate and Liza can still take over two minutes (TLS-038 left over)
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 13
@@ -19,3 +19,5 @@ Let mossdeep() and its search look at the deadline and hand back. Check the time
 
 ## Log
 - tools lead, r2x54: counted over the 48 games' session replies (both rounds); code read, nothing run in the game.
+- coder: `walking.search` (Mossdeep Gym's room search) stops at the call's deadline, after 10 s at least, and the next `go` carries it on. From grass-average-0 all54 bug-8, `go(to="TATE")` took 90 s, 90 s and 20 s, then stood beside them. The route planner itself is not cut inside one plan. A case in check_routes (search on its own, not a resumed trip).
+- coder: checks on t/TLS-053: check_play.py, check_server.py, check_harness.py, docs_check.py all passed.

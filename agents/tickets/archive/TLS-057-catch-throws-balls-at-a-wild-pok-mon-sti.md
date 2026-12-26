@@ -2,7 +2,7 @@
 id: TLS-057
 team: tools
 title: `catch` throws Balls at a wild Pokémon still over half HP instead of stopping first
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 48
@@ -19,3 +19,5 @@ With a reason not to weaken, stop before the first Ball and give the reason; thr
 
 ## Log
 - tools lead, r2x54: counted over the 48 games' session replies (both rounds); code read, nothing run in the game.
+- coder: `catch` now throws no Ball where it cannot weaken: it says why and leaves the battle on. New argument `weaken=false` throws at it as it is (the Master Ball needs no asking). check_weaken and check_bag follow.
+- coder: checks on t/TLS-053: check_play.py, check_server.py, check_harness.py, docs_check.py all passed.

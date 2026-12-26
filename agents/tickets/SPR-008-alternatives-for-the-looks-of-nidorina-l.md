@@ -29,3 +29,16 @@ Draw, for each Pokemon, the picture now and two or three alternatives, as for SP
 
 
 ## Log
+
+- 2026-12-26: sheets drawn, nothing in the game. Looks are data in `app/dev_scripts/monotype_sprite_looks.py`
+  (entries for these twelve of SPR-007 to 009); the sheets are in the session's scratchpad (`r2/sprites2/`), not in
+  git. Checks: `--sheet` runs for all 24 entries, the first twelve sheets come out pixel for pixel as before, `--apply`
+  on copies reads back equal to the sheets for all 70 looks, `tests/docs_check.py` passes. Not built, not seen in the
+  emulator, shiny colours not looked at, no second front frame looked at (no new touch is on a front). Recolours show
+  on the front too. Waiting for the owner's pick.
+- Nidorina: A (best) deeper blue, darker spots; B more poison spots and dark spike tips (the spots read as noise);
+  C strong light and shade in today's teal.
+- Liepard: A four gold rosettes (modest); B lit edge and brighter eye (gains little); C (best) deep plum, rosettes and
+  lit edge (the front turns a brighter violet). Little of it is in the back picture.
+- Grumpig: A (best: keeps its colour) deep shade and bright top; B plum, hot pink tail; C both. Shade and colour only.
+- Machamp: A blue skin, muscles cut in; B warm tan-grey skin; C (best) A with a champion's belt across the back.

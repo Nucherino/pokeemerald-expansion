@@ -24,20 +24,27 @@ module that uses `gba` (the server) also goes into `PARTS` there.
 | `screen.py` | `Game` on the screen: text, menus, and running on to the next decision |
 | `books.py` | `Game` on the run's books: album, journal, `battles.csv`, `status.json`, the stuck rule |
 | `story.py` | the quest log's line, the longer hints, what a Gym Leader's rematch needs, and who stands behind a picture the game chooses at run time |
-| `replies.py` | what every tool that acts answers, and the news a reply must carry (a Pokémon joined, an item received or handed over, money) |
+| `replies.py` | what every tool that acts answers, and the news a reply must carry (a Pokémon joined, an item received or handed over, money, a Mega Evolution; once a run, what to do with the Mega Stone) |
 | `menus.py` | battle boxes, START menu, bag, party screen (`party_cursor`: two columns of three, a tag battle in one line), PC boxes |
 | `walking.py` | `walk_to`, `steps`; field moves, the Mach Bike up muddy slopes, floor switches, rooms with a puzzle |
 | `travel.py` | `go`, `sweep` |
-| `battles.py` | `battle`, the automatic battler, new moves |
+| `battles.py` | `battle` (`"fight N mega"` Mega Evolves), the automatic battler (Mega Evolves at the first turn it can), new moves |
 | `wild.py` | `train`, `catch` |
 | `services.py` | `buy`, `heal`, `save`, `fly` |
-| `team.py` | `pc`, `lead`, `use_item` |
+| `team.py` | `pc`, `lead`, `use_item` (on a Pokémon, or to hold with `hold=True`; `item="take"` takes back) |
 | `talking.py` | `interact`, `advance`, `answer`, `keys` |
 | `looking.py` | `state`, `look`, `todo`, `type_chart` |
 | `notes.py` | `bug`, `hint`, `note`, `notes` |
 | `startup.py` | how a playthrough's run begins or goes on |
 
 A trip, `train` or an automatic battle hands back after about 90 seconds (`CALL_SECONDS`), saying to call again:
-Claude Code moves a call that takes 2 minutes to the background, and the next ones would hang behind it.
+Claude Code moves a call that takes 2 minutes to the background, and the next ones would hang behind it. This holds
+inside a room's search too (`walking.search`, Mossdeep's Gym): the next `go` carries the search on where it stopped.
+
+`catch` weakens a wild Pokémon before it throws. Where that isn't safe or no attack can do it, it throws no Ball and
+says why; `catch(weaken=false)` throws at it as it is.
+
+`go` says what bars a shut road where the tools know it (`maps.SHUT`, `maps.WALLS`): a story door, someone who stands
+somewhere the map's file doesn't have them, the sealed ruins and the Sealed Chamber's wall.
 
 The checks for these files are in `tests/play` (`check_harness.py`, `check_play.py`, `check_server.py`).

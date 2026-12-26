@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
-"""Monotype: other looks for twelve Pokemon's battle pictures (tickets SPR-004, SPR-005, SPR-006).
+"""Monotype: other looks for single Pokemon's battle pictures (tickets SPR-004 to SPR-009).
 
 Each look is data below: a few colours of normal.pal, and where a recolour is not enough, a few pixel touches.
 
-    python3 app/dev_scripts/monotype_sprite_looks.py --sheet OUT [species ...]   comparison sheets and overview.png
+    python3 app/dev_scripts/monotype_sprite_looks.py --sheet OUT [species ...]   comparison sheets; overview.png of
+                                                                                 all, or of the two or more named
     python3 app/dev_scripts/monotype_sprite_looks.py --apply SPECIES VARIANT     write one look into the game
 
 The sheet draws what the game draws: the palette through monotype_rich_palettes.py (as the build does), 5 bits a
 channel, and on the back the rim of src/monotype/rim.c, on the real tall grass background. The front has
 no rim, as in the summary. No battle boxes, and no screen filter.
 
---apply writes normal.pal and the touched pictures. shiny.pal is only given a value for a colour slot the look
-starts to use (a copy of the shiny colour named in "shiny"), but the touches show on shiny ones too, since the
-pictures are shared. Apply to a clean tree: the touches are written for today's pixels.
+--apply writes normal.pal and the touched pictures (a female's own pictures take the same touches). shiny.pal is
+only given a value for a colour slot the look starts to use (a copy of the shiny colour named in "shiny"), but the
+touches show on shiny ones too, since the pictures are shared. Apply to a clean tree: the touches are written for today's pixels.
 
 Needs Pillow. The build does not run this.
 """
@@ -72,6 +73,48 @@ CREST = [
     ("line", 5, "9", [(29, 4), (32, 6)]),
     ("line", 5, "9", [(32, 2), (35, 4)]),
     ("line", 5, "9", [(38, 2), (39, 4)]),
+]
+
+# Noctowl: a feather tip, its dark lower edge with light above it
+FEATHER = ["7....7", "27..72", ".2772.", "..22.."]
+NOCTOWL_FEATHERS = stamps(FEATHER, (24, 27), (31, 27), (38, 27), (20, 32), (27, 32), (34, 32), (41, 32),
+                          (24, 37), (31, 37), (38, 37), (27, 42), (34, 42))
+# Azumarill: a water bubble with a white glint, and the white spot the front wears on its belly
+BUBBLE = [".333.", "39..3", "3...3", "3..33", ".333."]
+BUBBLE_SMALL = [".33.", "39.3", ".33."]
+BUBBLE_BIG = ["..333..", ".3999.3", "39....3", "39....3", "3.....3", ".3...3.", "..333.."]
+SPOT = [".BB.", "B99B", "B99B", ".BB."]
+# Banette: a seam sewn down the back of the hood
+STITCH = ["6...6", ".666."]
+# Nidorina: a poison spot
+TOXIN = [".66.", "6456", "6556", ".66."]
+# Liepard: a gold rosette with a dark middle
+ROSETTE = [".999.", "92229", "92229", "72227", ".777."]
+
+# Emolga: a light edge on the fur, and the yellow membrane along both sides
+EMOLGA_EDGE = [
+    ("line", 2, "13", [(19, 25), (19, 17), (21, 15), (25, 15)]),
+    ("line", 2, "13", [(36, 24), (35, 22), (36, 18), (39, 14), (43, 13)]),
+    ("line", 2, "13", [(23, 37), (20, 33), (20, 28), (23, 26)]),
+    ("line", 2, "13", [(21, 28), (21, 33)]),
+    ("line", 2, "13", [(9, 45), (12, 42), (17, 45)]),
+    ("line", 2, "13", [(48, 40), (51, 38), (52, 39)]),
+]
+EMOLGA_MEMBRANE = [
+    ("poly", 9, "13", [(21, 30), (23, 34), (23, 39), (20, 43), (15, 47), (8, 47), (9, 44), (14, 44), (18, 41), (20, 36)]),
+    ("line", 5, "9", [(21, 35), (20, 40), (17, 43), (12, 45)]),
+    ("line", 4, "13", [(22, 30), (24, 34), (24, 40), (21, 44), (17, 47)]),
+    ("poly", 9, "13", [(45, 30), (43, 34), (43, 39), (46, 43), (50, 47), (53, 47), (53, 44), (49, 41), (46, 36)]),
+    ("line", 5, "9", [(45, 35), (46, 40), (49, 43), (52, 45)]),
+    ("line", 4, "13", [(44, 30), (42, 34), (42, 40), (45, 44), (48, 47)]),
+]
+
+# Grumpig: a lit upper left and a shaded right side
+GRUMPIG_ROUND = [
+    ("poly", 10, "6", [(46, 28), (50, 30), (46, 36), (40, 42), (39, 50), (37, 61), (26, 61), (31, 55), (33, 46), (37, 38), (43, 33)]),
+    ("poly", 8, "6", [(27, 21), (31, 19), (30, 26), (27, 32), (23, 38), (20, 42), (21, 34), (24, 27)]),
+    ("line", 9, "8", [(27, 23), (25, 28), (23, 33)]),
+    ("line", 10, "6", [(28, 44), (26, 50), (27, 56)]),
 ]
 
 LOOKS = {
@@ -338,6 +381,221 @@ LOOKS = {
          "palette": {7: (248, 240, 208), 8: (248, 224, 176), 10: (232, 196, 144), 5: (176, 128, 96)},
          "back": "FLEECE"},
     ]},
+    "noctowl": {"name": "Noctowl", "type": "FLYING", "best": "A", "variants": [
+        {"key": "A", "label": "rows of feathers, warmer brown",
+         "palette": {1: (184, 112, 56), 7: (240, 176, 104), 2: (88, 48, 32), 4: (120, 72, 48)},
+         "back": NOCTOWL_FEATHERS},
+        {"key": "B", "label": "a dark speckled cap, barred tail",
+         "palette": {1: (184, 136, 80), 4: (112, 72, 56), 2: (72, 40, 32)},
+         "back": [
+             ("poly", 4, "17", [(19, 30), (22, 25), (28, 22), (39, 21), (46, 24), (49, 30), (48, 37), (45, 34), (42, 38), (38, 34),
+                                (34, 39), (30, 34), (26, 38), (23, 33), (19, 36)]),
+             ("line", 2, "1", [(19, 37), (23, 34), (26, 39), (30, 35), (34, 40), (38, 35), (42, 39), (45, 35), (48, 38)]),
+         ] + stamps(["77", "7."], (26, 26), (34, 24), (41, 27), (30, 30), (38, 30), (22, 30), (45, 31))
+         + [
+             ("line", 2, "1", [(27, 51), (32, 53), (37, 51)]),
+             ("line", 2, "1", [(27, 52), (32, 54), (37, 52)]),
+             ("line", 2, "1", [(27, 56), (32, 58), (37, 56)]),
+             ("line", 2, "1", [(27, 57), (32, 59), (37, 57)]),
+             ("line", 7, "1", [(27, 49), (32, 51), (37, 49)]),
+             ("line", 7, "1", [(27, 54), (32, 56), (37, 54)]),
+         ]},
+        {"key": "C", "label": "mahogany, lit left edge, deep shade",
+         "palette": {1: (152, 80, 48), 7: (240, 168, 88), 4: (104, 56, 48), 2: (72, 32, 32), 6: (48, 24, 24),
+                     5: (240, 192, 48), 3: (255, 248, 184)},
+         "back": [
+             ("poly", 7, "1", [(18, 30), (23, 25), (30, 23), (26, 27), (22, 32), (21, 39), (23, 44), (18, 38)]),
+             ("poly", 4, "1", [(49, 27), (49, 38), (45, 44), (39, 47), (37, 58), (34, 58), (35, 45), (42, 40), (46, 34)]),
+         ]},
+    ]},
+    "azumarill": {"name": "Azumarill", "type": "WATER", "best": "A", "variants": [
+        {"key": "A", "label": "wet gloss and a deep shadow side",
+         "palette": {1: (8, 40, 104), 2: (16, 104, 192), 3: (104, 184, 248)},
+         "back": [
+             ("poly", 1, "28", [(44, 32), (46, 37), (46, 48), (42, 52), (33, 54), (23, 52), (32, 51), (39, 47), (43, 41)]),
+             ("poly", 3, "2", [(19, 42), (21, 36), (25, 32), (31, 30), (37, 31), (31, 33), (26, 36), (23, 41), (22, 45)]),
+             ("line", 9, "3", [(22, 38), (24, 35), (27, 33)]),
+             ("px", 9, "23", [(21, 41), (30, 32), (31, 32), (30, 33)]),
+             ("line", 9, "3", [(31, 6), (31, 13)]),
+             ("line", 9, "3", [(13, 16), (15, 13)]),
+         ]},
+        {"key": "B", "label": "bubbles and white spots, as on its front",
+         "palette": {},
+         "back": stamps(BUBBLE_BIG, (20, 34), (36, 39)) + stamps(BUBBLE, (33, 29), (27, 44))
+         + stamps(BUBBLE_SMALL, (29, 37), (42, 33), (33, 4), (14, 14)) + stamps(SPOT, (16, 47), (23, 50), (36, 50), (43, 46))},
+        {"key": "C", "label": "brighter aqua-blue, white rim of light",
+         "palette": {1: (8, 56, 128), 2: (8, 136, 216), 3: (112, 216, 255), 8: (48, 176, 240), 13: (232, 240, 255)},
+         "back": [
+             ("line", 3, "2", [(17, 45), (17, 39), (19, 35), (23, 31), (28, 29)]),
+             ("line", 3, "2", [(18, 45), (18, 39), (20, 36), (23, 33)]),
+             ("line", 3, "2", [(12, 24), (15, 28), (20, 29)]),
+             ("line", 3, "2", [(44, 43), (50, 42), (57, 43)]),
+         ]},
+    ]},
+    "banette": {"name": "Banette", "type": "GHOST", "best": "B", "variants": [
+        {"key": "A", "label": "violet body, lit edge on the hood",
+         "palette": {1: (80, 64, 112), 2: (48, 32, 80), 4: (136, 112, 200)},
+         "back": [
+             ("poly", 4, "1", [(17, 42), (16, 28), (19, 18), (25, 12), (28, 5), (30, 3), (29, 10), (24, 17), (21, 25), (20, 36)]),
+             ("line", 6, "4", [(17, 27), (19, 20), (22, 16), (26, 12), (28, 7), (30, 4)]),
+             ("line", 4, "1", [(15, 44), (8, 46), (3, 45)]),
+             ("line", 4, "1", [(31, 45), (29, 52), (28, 57)]),
+         ]},
+        {"key": "B", "label": "glowing eye, the gold zipper wraps round",
+         "palette": {1: (80, 68, 100), 7: (232, 24, 80), 10: (255, 112, 176), 11: (96, 56, 0), 12: (200, 144, 8),
+                     13: (248, 200, 40), 14: (152, 104, 16), 15: (255, 240, 128)},
+         "back": "ZIPPER"},
+        {"key": "C", "label": "near-black doll with a sewn seam",
+         "palette": {1: (56, 48, 72), 2: (32, 24, 48), 4: (112, 96, 152), 6: (184, 168, 216)},
+         "back": [("line", 6, "124", [(32, 4), (32, 14), (31, 22), (29, 30), (27, 35)])]
+         + stamps(["66666"], (30, 8), (30, 13), (29, 18), (28, 23), (27, 28), (25, 33))},
+    ]},
+    "emolga": {"name": "Emolga", "type": "ELECTRIC", "best": "B", "variants": [
+        {"key": "A", "label": "blue-black fur with a light edge",
+         "palette": {1: (56, 64, 112), 3: (32, 40, 80), 2: (88, 104, 160)},
+         "back": EMOLGA_EDGE},
+        {"key": "B", "label": "the yellow gliding membrane shows",
+         "palette": {},
+         "back": EMOLGA_MEMBRANE},
+        {"key": "C", "label": "both, and yellow in both ears",
+         "palette": {1: (56, 64, 112), 3: (32, 40, 80), 2: (88, 104, 160)},
+         "back": EMOLGA_EDGE + EMOLGA_MEMBRANE + [
+             ("poly", 5, "123", [(21, 17), (24, 17), (27, 20), (28, 24), (25, 23), (22, 20)]),
+             ("line", 9, "5", [(22, 18), (25, 20), (27, 23)]),
+         ]},
+    ]},
+    "nidorina": {"name": "Nidorina", "type": "POISON", "best": "A", "variants": [
+        {"key": "A", "label": "deeper blue, darker spots",
+         "palette": {11: (168, 216, 248), 12: (88, 160, 216), 13: (56, 112, 184), 14: (32, 56, 112),
+                     4: (80, 104, 240), 5: (40, 56, 176), 6: (24, 24, 104)},
+         "back": []},
+        {"key": "B", "label": "A, and more poison spots, dark spikes",
+         "palette": {11: (168, 216, 248), 12: (96, 168, 216), 13: (56, 112, 184), 14: (32, 56, 112),
+                     4: (112, 96, 232), 5: (64, 48, 168), 6: (40, 16, 96)},
+         "back": stamps(TOXIN, (19, 37), (29, 50), (45, 52), (14, 53), (25, 24))
+         + stamps(["66", "66"], (27, 40), (17, 46), (40, 49), (22, 17))
+         + [("px", 6, "BCD", [(7, 17), (8, 17), (9, 17), (15, 9), (16, 9), (17, 9), (15, 10), (28, 6), (29, 6), (28, 7),
+                              (32, 6), (33, 6), (33, 7)])]},
+        {"key": "C", "label": "strong light and shade on the body",
+         "palette": {11: (200, 240, 248), 12: (112, 184, 208), 13: (64, 128, 176), 14: (40, 72, 112)},
+         "back": [
+             ("poly", 13, "C", [(14, 21), (22, 29), (30, 30), (26, 31), (19, 28)]),
+             ("poly", 13, "C", [(11, 39), (17, 44), (26, 47), (38, 45), (47, 41), (55, 36), (54, 41), (45, 48), (34, 52), (22, 52), (14, 46)]),
+             ("poly", 13, "C", [(6, 51), (12, 55), (22, 57), (34, 55), (43, 56), (49, 53), (49, 59), (6, 59)]),
+             ("poly", 11, "C", [(24, 36), (30, 34), (40, 34), (46, 36), (38, 38), (30, 39), (24, 42)]),
+         ]},
+    ]},
+    "liepard": {"name": "Liepard", "type": "DARK", "best": "C", "variants": [
+        {"key": "A", "label": "golden rosettes on the neck and back",
+         "palette": {7: (232, 176, 24), 9: (255, 232, 96)},
+         "back": stamps(ROSETTE, (29, 34), (24, 45), (15, 47), (33, 22))},
+        {"key": "B", "label": "lit edge along the neck, brighter eye",
+         "palette": {3: (168, 128, 208), 1: (88, 56, 120), 7: (240, 184, 24), 11: (16, 168, 88), 14: (64, 255, 144),
+                     8: (176, 144, 8)},
+         "back": [
+             ("line", 3, "1", [(25, 25), (26, 35), (25, 40), (22, 43), (18, 47), (13, 50), (8, 53)]),
+             ("line", 3, "1", [(26, 26), (27, 35), (26, 40), (23, 44), (19, 48), (15, 50)]),
+             ("line", 3, "1", [(22, 13), (24, 17), (25, 23)]),
+             ("line", 3, "1", [(46, 10), (43, 13), (42, 16)]),
+         ]},
+        {"key": "C", "label": "deep plum fur, rosettes and lit edge",
+         "palette": {1: (64, 32, 104), 2: (32, 16, 56), 3: (152, 96, 200), 7: (240, 184, 24), 9: (255, 232, 96)},
+         "back": stamps(ROSETTE, (29, 34), (24, 45), (15, 47), (33, 22))
+         + [("line", 3, "1", [(25, 25), (26, 35), (25, 40), (22, 43), (18, 47), (13, 50), (8, 53)]),
+            ("line", 3, "1", [(22, 13), (24, 17), (25, 23)])]},
+    ]},
+    "grumpig": {"name": "Grumpig", "type": "PSYCHIC", "best": "A", "variants": [
+        {"key": "A", "label": "round: deep shade and a bright top",
+         "palette": {10: (112, 56, 128), 6: (184, 88, 168), 8: (216, 128, 208), 9: (240, 176, 232)},
+         "back": GRUMPIG_ROUND},
+        {"key": "B", "label": "rich plum, hot pink tail, glossy black",
+         "palette": {6: (152, 56, 152), 9: (240, 144, 232), 8: (200, 96, 200), 10: (88, 40, 112),
+                     11: (240, 48, 88), 13: (255, 128, 152), 7: (144, 16, 64), 1: (40, 32, 56), 3: (80, 72, 112),
+                     5: (128, 120, 168)},
+         "back": [
+             ("line", 5, "1", [(43, 43), (48, 41), (54, 42), (59, 45)]),
+             ("line", 3, "1", [(44, 45), (50, 43), (56, 45)]),
+             ("line", 12, "13", [(52, 41), (55, 42)]),
+         ]},
+        {"key": "C", "label": "both: rich colours and the round shade",
+         "palette": {6: (168, 64, 160), 9: (248, 168, 232), 8: (208, 112, 200), 10: (88, 32, 112),
+                     11: (240, 48, 88), 13: (255, 128, 152), 7: (144, 16, 64), 1: (40, 32, 56), 3: (80, 72, 112),
+                     5: (128, 120, 168)},
+         "back": GRUMPIG_ROUND},
+    ]},
+    "machamp": {"name": "Machamp", "type": "FIGHTING", "best": "C", "variants": [
+        {"key": "A", "label": "blue skin, muscles cut in",
+         "palette": {3: (48, 64, 128), 4: (96, 128, 192), 5: (136, 176, 232), 6: (192, 224, 255)},
+         "back": "MUSCLE"},
+        {"key": "B", "label": "warm tan-grey skin, muscles cut in",
+         "palette": {3: (112, 64, 64), 4: (176, 128, 112), 5: (216, 176, 144), 6: (248, 224, 192),
+                     2: (96, 56, 72)},
+         "back": "MUSCLE"},
+        {"key": "C", "label": "A, and a champion's gold belt",
+         "palette": {3: (48, 64, 128), 4: (96, 128, 192), 5: (136, 176, 232), 6: (192, 224, 255)},
+         "back": "MUSCLE+BELT"},
+    ]},
+    "golduck": {"name": "Golduck", "type": "WATER", "best": "B", "variants": [
+        {"key": "A", "label": "richer blue, light down the spines",
+         "palette": {13: (64, 96, 192), 12: (104, 160, 232), 11: (184, 224, 255), 14: (32, 56, 120)},
+         "back": "SPINE"},
+        {"key": "B", "label": "A, and the red gem glints",
+         "palette": {13: (64, 96, 192), 12: (104, 160, 232), 11: (184, 224, 255), 14: (32, 56, 120),
+                     4: (248, 24, 40), 5: (144, 0, 16), 3: (255, 136, 136)},
+         "back": [("stamp", 43, 22, [".FF.", "F14F", "F44F", "F45F", ".FF."])], "after": "SPINE"},
+        {"key": "C", "label": "teal-blue, shaded side, yellow claws up",
+         "palette": {13: (64, 128, 184), 12: (120, 192, 232), 14: (24, 72, 112), 7: (248, 232, 72),
+                     6: (255, 255, 168), 9: (168, 128, 0)},
+         "back": [
+             ("poly", 14, "D", [(43, 22), (43, 28), (38, 36), (36, 44), (38, 56), (45, 61), (32, 61), (30, 48), (32, 38), (38, 30)]),
+             ("poly", 12, "D", [(23, 22), (27, 17), (33, 16), (28, 20), (25, 26), (24, 31)]),
+         ]},
+    ]},
+    "snover": {"name": "Snover", "type": "ICE", "best": "A", "variants": [
+        {"key": "A", "label": "white snow cap, stronger green",
+         "palette": {8: (24, 120, 88), 7: (72, 184, 112), 6: (16, 72, 64), 5: (200, 224, 248)},
+         "back": "CAP"},
+        {"key": "B", "label": "frosty blue coat, bright green",
+         "palette": {1: (152, 184, 232), 2: (88, 120, 192), 5: (208, 232, 255), 8: (16, 136, 96),
+                     7: (88, 208, 120), 6: (8, 80, 72)},
+         "back": []},
+        {"key": "C", "label": "pine fronds at the foot, warm bark",
+         "palette": {8: (32, 128, 72), 7: (112, 208, 96), 6: (16, 80, 56), 11: (144, 88, 56), 10: (96, 56, 40)},
+         "back": [
+             ("poly", 3, "125", [(29, 14), (32, 8), (35, 13), (36, 18), (33, 16), (31, 19), (30, 15), (27, 18)]),
+             ("poly", 8, "15", [(10, 52), (11, 45), (14, 49), (17, 41), (18, 48), (22, 44), (20, 52), (14, 55)]),
+             ("poly", 8, "135", [(50, 54), (44, 50), (47, 49), (43, 43), (49, 46), (49, 41), (53, 47), (54, 53)]),
+             ("line", 7, "8", [(12, 52), (11, 46)]),
+             ("line", 7, "8", [(15, 52), (17, 43)]),
+             ("line", 7, "8", [(19, 51), (21, 46)]),
+             ("line", 7, "8", [(50, 51), (45, 45)]),
+             ("line", 7, "8", [(52, 50), (50, 43)]),
+         ]},
+    ]},
+    "coalossal": {"name": "Coalossal", "type": "ROCK", "best": "B", "variants": [
+        {"key": "A", "label": "ember seams glowing through",
+         "palette": {10: (176, 40, 24), 11: (255, 80, 32), 12: (255, 184, 64)},
+         "back": "SEAMS"},
+        {"key": "B", "label": "lit coal blocks and glowing seams",
+         "palette": {10: (176, 40, 24), 11: (255, 80, 32), 12: (255, 184, 64), 4: (48, 40, 48), 2: (128, 112, 120),
+                     3: (88, 72, 80)},
+         "back": "BLOCKS+SEAMS"},
+        {"key": "C", "label": "slate-grey lit blocks, no glow added",
+         "palette": {4: (56, 52, 64), 1: (24, 20, 32), 2: (152, 144, 152), 3: (104, 96, 112), 7: (120, 120, 112),
+                     14: (152, 152, 136)},
+         "back": "BLOCKS"},
+    ]},
+    "avalugg": {"name": "Avalugg", "type": "ICE", "best": "C", "variants": [
+        {"key": "A", "label": "deep blue ice shadows, dark outline",
+         "palette": {2: (168, 216, 248), 3: (80, 152, 224), 4: (40, 88, 168), 13: (16, 24, 72)},
+         "back": []},
+        {"key": "B", "label": "sharp white facets cut into the slope",
+         "palette": {},
+         "back": "FACETS"},
+        {"key": "C", "label": "both: deep blue and white facets",
+         "palette": {2: (168, 216, 248), 3: (80, 152, 224), 4: (40, 88, 168), 13: (16, 24, 72)},
+         "back": "FACETS"},
+    ]},
 }
 
 
@@ -402,7 +660,111 @@ def fleece(pix):
                 pix[y + dy][x + dx] = index
 
 
-RULES = {"SNOW": [snow], "SPIKES": [spikes], "SNOW+SPIKES": [snow, spikes], "UNDER4": [under4], "FLEECE": [fleece], "DARKNOSE": [dark_nose]}
+def lines(pix, index, over, *paths):
+    """One pixel lines, as a list of ops would draw them."""
+    pix[:] = touch(pix, [("line", index, over, path) for path in paths])
+
+
+def muscle(pix):
+    """Machamp's back: the spine, the shoulder blades and the arm muscles, each a dark cut with light beside it."""
+    lines(pix, 3, "45", [(31, 25), (29, 31), (27, 38), (25, 46), (25, 55)],
+          [(29, 31), (24, 29), (19, 30), (16, 33)], [(29, 32), (33, 36), (38, 37), (42, 35)],
+          [(8, 40), (11, 43), (13, 48), (13, 52)], [(27, 45), (31, 49), (38, 51), (43, 49)])
+    lines(pix, 5, "4", [(30, 27), (28, 32), (26, 39), (24, 46)], [(27, 29), (22, 28), (18, 29)],
+          [(30, 35), (33, 38), (38, 39), (42, 37)], [(7, 38), (10, 40), (12, 43)], [(46, 39), (49, 37), (54, 38)])
+
+
+def belt(pix):
+    """Machamp's black belt with a gold plate, across the bottom of the back."""
+    for x in range(64):
+        for y in range(48, 56):
+            if pix[y][x] in (3, 4, 5, 6) and 12 <= x <= 40:
+                pix[y][x] = 9 if y in (49, 54) else 1
+    pix[:] = touch(pix, [("stamp", 20, 48, [".1111111.", "17BBBBB71", "1BAAAAAB1", "1BA999AB1", "1BA9D9AB1",
+                                          "1BA999AB1", "17AAAAA71", ".1111111."])])
+
+
+def spine(pix):
+    """Golduck's back: a lit ridge of small plates down the spine, and light along the crest points."""
+    pix[:] = touch(pix, [("poly", 12, "D", [(x, y), (x + 1, y), (x, y + h), (x - 1, y + h), (x - 2, y + 2)])
+                         for x, y, h in ((33, 17, 5), (33, 25, 5), (32, 33, 4), (31, 40, 4), (31, 47, 3), (30, 53, 3))])
+    lines(pix, 12, "D", [(26, 14), (29, 18), (31, 19)], [(43, 15), (40, 18), (36, 20)], [(17, 14), (20, 17), (24, 19)])
+
+
+def cap(pix):
+    """Snover's cone as snow: white where the light falls (the right), pale blue to the left, a ragged lower edge."""
+    edge = [30, 31, 33, 35, 33, 31, 30, 30, 31, 33, 35, 34, 32, 30, 30, 32, 34, 35, 33, 31]
+    for y in range(37):
+        for x in range(64):
+            if pix[y][x] in (1, 2, 5) and y <= edge[x % len(edge)]:
+                light = x - 32 + (20 - y) * 0.3
+                if pix[y][x] == 2:                        # the drawn creases stay, lighter
+                    pix[y][x] = 1 if light < 0 else 5
+                else:
+                    pix[y][x] = 3 if light > -7 else 5
+
+
+COAL = ((29, 15, 9), (38, 22, 8), (23, 24, 9), (28, 37, 10), (40, 29, 7), (17, 33, 8), (42, 42, 10), (14, 46, 9),
+        (30, 50, 8), (49, 50, 7))
+
+
+def seams(pix):
+    """Coalossal: the fire inside shows in the joints under and beside the coal blocks."""
+    for n, (x, y, w) in enumerate(COAL):
+        joint = [(x - 1, y + 5), (x + 1, y + 7), (x + w // 2, y + 8), (x + w - 1, y + 7), (x + w + 1, y + 4)]
+        lines(pix, 10, "123469A", joint)
+        lines(pix, 11, "12346A", joint[1:4] if n % 2 else joint[2:])
+        x1, y1 = joint[2]
+        if 0 <= y1 < 64 and pix[y1][x1] == 11:
+            pix[y1][x1] = 12
+    for path in ([(34, 20), (32, 24), (34, 29), (32, 35)], [(38, 36), (40, 40), (39, 45)], [(24, 40), (26, 45), (24, 50)]):
+        lines(pix, 11, "12346A", path)
+
+
+def blocks(pix):
+    """Coalossal: the heap as separate coal blocks, each lit on top and on its right."""
+    for x, y, w in COAL:
+        pix[:] = touch(pix, [("poly", 3, "146", [(x, y + 2), (x + 2, y), (x + w - 2, y), (x + w, y + 3), (x + w - 2, y + 2),
+                                                 (x + 3, y + 2), (x + 1, y + 4)]),
+                             ("line", 2, "3", [(x + 2, y), (x + w - 2, y), (x + w, y + 3)]),
+                             ("line", 1, "46", [(x + 1, y + 7), (x + w - 1, y + 7), (x + w + 1, y + 4)])])
+
+
+def facets(pix):
+    """Avalugg's slope: cut ice, long shade planes with a white edge along each."""
+    pix[:] = touch(pix, [
+        ("poly", 3, "12", [(16, 41), (22, 37), (20, 44), (10, 50), (6, 50)]),
+        ("poly", 3, "12", [(29, 32), (36, 26), (32, 35), (24, 43), (23, 40)]),
+        ("poly", 3, "12", [(42, 19), (47, 17), (44, 23), (37, 29), (38, 25)]),
+        ("poly", 4, "3", [(19, 41), (12, 49), (20, 44)]),
+        ("poly", 4, "3", [(32, 32), (26, 40), (32, 36)]),
+        ("poly", 4, "3", [(45, 20), (40, 27), (44, 23)]),
+        ("line", 1, "234", [(23, 37), (21, 44), (14, 50)]),
+        ("line", 1, "234", [(37, 26), (33, 35), (27, 42)]),
+        ("line", 1, "234", [(48, 17), (45, 23), (40, 28)]),
+        ("line", 4, "3", [(8, 51), (30, 51)]),
+    ])
+
+
+def zipper(pix):
+    """Banette: the mouth's zipper carried round the back of the head, two rows of teeth and a pull, and the eye."""
+    path = [(52, 30), (49, 32), (46, 34), (42, 35), (38, 36), (34, 37), (30, 36), (26, 36), (22, 35), (19, 34)]
+    mask = Image.new("1", (64, 64))
+    ImageDraw.Draw(mask).line(path, fill=1)
+    for x in range(64):
+        for y in range(64):
+            if mask.getpixel((x, y)):
+                for dy, index in ((-2, 11), (-1, 13 if x % 3 != 2 else 11), (0, 11), (1, 12 if x % 3 != 0 else 11), (2, 11)):
+                    if pix[y + dy][x]:
+                        pix[y + dy][x] = index
+    pix[:] = touch(pix, [("stamp", 14, 32, [".BBBB.", "BFFDDB", "BFBBDB", ".BDDB.", "..BB..", "..BDB.", "..BFB.", "..BBB."]),
+                         ("stamp", 48, 21, ["..77..", ".7AA7.", "7A99A7", "7A9AA7", ".7AA7.", "..77.."])])
+
+
+RULES = {"SNOW": [snow], "SPIKES": [spikes], "SNOW+SPIKES": [snow, spikes], "UNDER4": [under4], "FLEECE": [fleece], "DARKNOSE": [dark_nose],
+         "MUSCLE": [muscle], "MUSCLE+BELT": [muscle, belt], "SPINE": [spine], "CAP": [cap], "SEAMS": [seams],
+         "BLOCKS": [blocks], "BLOCKS+SEAMS": [blocks, seams], "FACETS": [facets],
+         "ZIPPER": [zipper]}
 
 
 def near(x, y, reach):
@@ -445,6 +807,13 @@ def touch(rows, ops):
     return pix
 
 
+def back_of(rows, variant):
+    """The back picture of a look: the rule named in "after" first, then the look's own "back"."""
+    if "after" in variant:
+        rows = touch(rows, variant["after"])
+    return touch(rows, variant.get("back", []))
+
+
 # --- a species and its looks ------------------------------------------------
 def files(species):
     folder = rich.GFX / species
@@ -470,9 +839,9 @@ def made(species, key):
     for index, colour in variant["palette"].items():
         pal[index] = colour
     front = touch(rich.pixels(front_file), variant.get("front", []))
-    back = touch(rich.pixels(back_file), variant.get("back", []))
+    back = back_of(rich.pixels(back_file), variant)
 
-    pictures = [front, back] + [rich.pixels(p) for p in (folder / "anim_frontf.png",) if p.exists()]
+    pictures = [front, back] + [rich.pixels(p) for p in (folder / "anim_frontf.png", folder / "backf.png") if p.exists()]
     today = {i for p in (front_file, back_file) for row in rich.pixels(p) for i in row}
     for index in {i for rows in pictures for row in rows for i in row} - today:
         # a slot the pictures start to use must have a colour of this look and, for shiny ones, a named one
@@ -653,9 +1022,9 @@ def sheet(species):
     return img
 
 
-def overview():
+def overview(names):
     cell_w, cell_h = 216 * 2 + 40, 192 + 110
-    species = list(LOOKS)
+    species = list(names or LOOKS)
     img = Image.new("RGB", (cell_w * 4 + EDGE, cell_h * ((len(species) + 3) // 4) + EDGE), PAPER)
     draw = ImageDraw.Draw(img)
     for n, name in enumerate(species):
@@ -673,8 +1042,8 @@ def sheets(out, names):
     for name in names or LOOKS:
         sheet(name).save(out / f"{name}.png")
         print(out / f"{name}.png")
-    if not names:
-        overview().save(out / "overview.png")
+    if len(names) != 1:
+        overview(names).save(out / "overview.png")
         print(out / "overview.png")
 
 
@@ -710,7 +1079,14 @@ def apply(species, key):
     shiny += [(0, 0, 0)] * (size - len(shiny))
     for index, like in variant.get("shiny", {}).items():
         shiny[index] = shiny[like]
-    for path, rows, ops in ((front_file, front, "front"), (back_file, back, "back")):
+    pictures = [(front_file, front, "front"), (back_file, back, "back")]
+    # a female with pictures of her own takes the same touches
+    female_front, female_back = folder / "anim_frontf.png", folder / "backf.png"
+    if female_front.exists():
+        pictures.append((female_front, touch(rich.pixels(female_front), variant.get("front", [])), "front"))
+    if female_back.exists():
+        pictures.append((female_back, back_of(rich.pixels(female_back), variant), "back"))
+    for path, rows, ops in pictures:
         if ops in variant:
             write_png(path, rows, pal[:size])
             print("wrote", path)

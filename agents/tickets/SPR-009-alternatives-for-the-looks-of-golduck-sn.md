@@ -29,3 +29,17 @@ Draw, for each Pokemon, the picture now and two or three alternatives, as for SP
 
 
 ## Log
+
+- 2026-12-26: sheets drawn, nothing in the game. Looks are data in `app/dev_scripts/monotype_sprite_looks.py`
+  (entries for these twelve of SPR-007 to 009); the sheets are in the session's scratchpad (`r2/sprites2/`), not in
+  git. Checks: `--sheet` runs for all 24 entries, the first twelve sheets come out pixel for pixel as before, `--apply`
+  on copies reads back equal to the sheets for all 70 looks, `tests/docs_check.py` passes. Not built, not seen in the
+  emulator, shiny colours not looked at, no second front frame looked at (no new touch is on a front). Recolours show
+  on the front too. Waiting for the owner's pick.
+- Golduck: A richer blue, lit spine; B (best) A and the red gem at the head's edge (only a few pixels, can read as a
+  dot); C teal-blue with a shaded side.
+- Snover: A (best) white snow cap, stronger green; B frosty blue coat; C pine fronds at the foot (weak). The female has
+  her own back picture: `--apply` now writes the same touches into it (checked by picture).
+- Coalossal: A ember seams; B (best) lit coal blocks and glowing seams; C slate-grey blocks, no glow.
+- Avalugg: A deep blue ice; B white facets (subtle); C (best) both. Only a small wedge of it is in the back picture, so
+  it gains less than the others.
