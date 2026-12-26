@@ -22,7 +22,7 @@ def train(name: str, move: int = 0, battles: int = 10, until_level: int = 0) -> 
     deadline = time.monotonic() + CALL_SECONDS
     for _ in range(max(1, min(battles, 30))):
         if time.monotonic() > deadline:
-            why = f" Stopped: {CALL_SECONDS // 60} minutes are up. Call it again to go on."
+            why = " Stopped: this call's time is up. Call it again to go on."
             break
         mine = g.party()[0]
         first = first or f"{mine['name']} Lv{mine['level']}"
