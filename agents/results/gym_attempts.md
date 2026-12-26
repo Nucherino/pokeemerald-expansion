@@ -23,8 +23,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN rematch | 3 | 3 | 1.0 | 8.3 | 0.3 |
 | WINONA rematch | 2 | 2 | 1.0 | 7.5 | 3.0 |
 | TATE_AND_LIZA rematch | 2 | 2 | 1.0 | 11.5 | 7.0 |
-| SIDNEY | 3 | 3 | 1.0 | 3.7 | 9.0 |
-| PHOEBE | 3 | 3 | 1.0 | 3.7 | 0.0 |
+| SIDNEY | 3 | 3 | 1.3 | 4.3 | 9.0 |
+| PHOEBE | 3 | 3 | 1.3 | 4.0 | 0.0 |
 | GLACIA | 3 | 2 | 1.0 | 1.0 | 0.0 |
 | DRAKE | 2 | 2 | 1.0 | 1.0 | 0.0 |
 | WALLACE | 2 | 2 | 1.0 | 6.0 | 0.0 |
@@ -106,6 +106,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **GLACIA, try 1: lost** (+3 above; before: 0 wild, 0 trainers, 0 min)
   - GLALIE:73 GLACEON:71 AVALUGG:74 BEARTIC:74 ABOMASNOW:67 ABOMASNOW:67
   - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **SIDNEY, try 2: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - GLALIE:73 GLACEON:71 AVALUGG:74 BEARTIC:75 ABOMASNOW:67 ABOMASNOW:67
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - GLALIE:74 GLACEON:72 AVALUGG:75 BEARTIC:75 ABOMASNOW:68 ABOMASNOW:68
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
 
 ## ice-average-1-all54
 
