@@ -20,7 +20,8 @@ the League (check_rematch), `buy` and `heal` in the League's hall
 stands behind a picture the game chooses at run time: a guardian and your rival (check_pictures), who
 may come in: `switch` in a single battle, against twins and in STEVEN's tag battle (check_switch), and last where
 `go` must end up: a tile by map, who is there now, a storm's cave, shut doors, the Seafloor Cavern, Petalburg Gym
-and the League's rival (check_routes). About fifteen minutes.
+and the League's rival (check_routes), and names, `buy` away from a counter, a walking trainer and what the replies
+say (check_tools). About fifteen minutes.
 Run it after changing play_tools.py, play/, harness.lua or mcp_server.py."""
 
 import asyncio
@@ -805,6 +806,125 @@ def check_routes() -> None:
           "past the League's rival; Sootopolis's shut doors are said to be shut")
 
 
+def check_tools() -> None:
+    """Nine faults of the tools themselves (TLS-031 to 036, 045, 046, 052), on the cable car's save with badges, flags, the
+    bag and the money written into memory."""
+    from play import travel
+    from play.common import ITEM_IDS, TRAINER_IDS, VAR_IDS
+    from play.story import next_step
+    from play.travel import find
+    run = "check-tools"
+    tools, call, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
+
+    def flag(number, value: bool = True) -> None:
+        number = FLAG_IDS["FLAG_" + number] if isinstance(number, str) else number
+        at = g.save1() + g.flags_at + number // 8
+        g.e.write(at, bytes([g.u8(at) & ~(1 << number % 8) | value << number % 8]))
+
+    def var(name: str, value: int) -> None:
+        g.e.write(g.save1() + g.vars_at + 2 * (VAR_IDS[name] - 0x4000), struct.pack("<H", value))
+
+    def refused(tool: str, expect: str, **arguments) -> str:
+        try:
+            tools[tool](name=run, **arguments)
+        except Exception as error:
+            assert expect in str(error), f"{tool} {arguments}: wanted {expect!r}, got:\n{error}"
+            return str(error)
+        raise AssertionError(f"{tool} {arguments} was not refused with {expect!r}")
+
+    def money(amount: int) -> None:
+        g.e.write(g.save1() + g.money_at, struct.pack("<I", amount ^ g.u32(g.save2() + g.key_at)))
+
+    flag("HAS_MATCH_CALL", False)  # no phone calls, wild Pokémon or trainers: nothing stops a walk
+    g.e.write(g.at["sWildEncountersDisabled"], b"\x01")
+    g.e.write(g.save1() + g.flags_at + g.trainer_flags // 8, b"\xff" * 100)
+    var("VAR_REPEL_STEP_COUNT", 0x3FFF)
+    for town in range(16):  # everywhere visited, to fly there
+        flag(g.badge_flag + 8 + town)
+
+    # The Badges by name (TLS-032), and the quest log's LEGENDS entry said to be one (TLS-052)
+    call("state", "Badges 5 (Stone, Knuckle, Dynamo, Heat, Balance), ¥")
+    for i in range(5, 8):
+        flag(g.badge_flag + i)
+    for number in (0x41, 0x1BB, 0x1BC, 0x1BD, 0x1BE, 0x1BF, 0x45, 0x864):  # no legend faced, the League shut
+        flag(number, False)
+    assert "LEGENDS entry (`keys` \"START\", QUESTS" in next_step(g), next_step(g)
+    for i in range(5, 8):
+        flag(g.badge_flag + i, False)
+
+    # A trainer who walks round a room is met (TLS-033: "beside them, facing them" from across the room, and nothing)
+    var("VAR_JAGGED_PASS_STATE", 2)
+    flag("HIDE_JAGGED_PASS_MAGMA_GUARD")
+    call("go", "You are on MagmaHideout_2F_1R.", to="MagmaHideout_2F_1R", fight=False)
+    grunt = g.trainer_flags + TRAINER_IDS["GRUNT_MAGMA_HIDEOUT_5"]
+    for wait in (7, 53, 101):  # at different points of their round
+        flag(grunt)
+        call("go", "You can move. MagmaHideout_2F_1R (19, 19)", to="19,19", fight=False)
+        flag(grunt, False)
+        g.e.command(f"wait {wait}")
+        call("go", "GRUNT_MAGMA_HIDEOUT_5 is beaten.", to="GRUNT_MAGMA_HIDEOUT_5")
+
+    # Names as the game, the replies and the players write them (TLS-046); the rival where the story has them (TLS-034)
+    assert find(g, "Captain Stern")[3] == "CaptStern", find(g, "Captain Stern")
+    assert find(g, "LAVARIDGE CITY")[1] == {"LavaridgeTown"}, find(g, "LAVARIDGE CITY")
+    assert find(g, "WALLY_VR_1")[1] == "VictoryRoad_1F", find(g, "WALLY_VR_1")
+    assert find(g, "MAY_EVER_GRANDE")[1] == "EverGrandeCity", find(g, "MAY_EVER_GRANDE")
+    assert find(g, "mentor")[1].endswith("_PokemonCenter_1F"), find(g, "mentor")
+    reply = refused("go", "Close: MagmaHideout_", to="MagmaHideout_B1F")
+    assert "todo" not in reply + tools["go"].__doc__, reply
+    var("VAR_ROUTE110_STATE", 0)  # the fight on Route 110 still to come: `go` sailed to May's house
+    assert find(g, "MAY")[:3] == ("tile", "Route110", (34, 56)), find(g, "MAY")
+    var("VAR_ROUTE110_STATE", 1)
+    flag(0x37A)  # Team Aqua has left the Weather Institute: the fight on Route 119 is next
+    var("VAR_ROUTE119_STATE", 0)
+    assert find(g, "MAY")[:2] == ("tile", "Route119"), find(g, "MAY")
+    var("VAR_ROUTE119_STATE", 1)
+    refused("go", "MAY waits nowhere now", to="MAY")
+    flag(0x37A, False)
+
+    # `buy` away from a counter walks to the town's shop, or names the nearest (TLS-045)
+    call("go", "You are on MtChimney.", to="MtChimney")  # out of the cave, to fly (wild Pokémon are back in it)
+    call("fly", "You flew to OLDALE", to="Oldale")
+    call("go", "You are on OldaleTown_PokemonCenter_1F.", to="OldaleTown_PokemonCenter_1F", fight=False)
+    money(20000)
+    call("buy", "(Walked to OldaleTown_Mart.)\nThis clerk sells: ", item="?")
+    # ...and says why it sells nothing (TLS-031: "Bought 0 TM01 for ¥0")
+    call("buy", "Bought 1 TM01 for ¥", item="TM01")
+    call("buy", "Nothing bought: you already have TM01 Swift", item="TM01")
+    call("buy", "One is all there is to buy", item="TM15", quantity=4)
+    money(10)
+    call("buy", "Can't buy 1 POTION: it costs ¥200 and you have ¥10.", item="POTION")
+    call("go", "You are on OldaleTown.", to="OldaleTown", fight=False)
+    call("fly", "You flew to DEWFORD", to="Dewford")
+    refused("buy", 'Dewford Town has no shop. The nearest: go(to="', item="POKE_BALL")
+
+    # `heal` that cannot get there says why of the Center it chose, not of the last one it tried (TLS-036)
+    walk, asked = travel.go, []
+    g.status["maps"] = ["PetalburgCity_PokemonCenter_1F", "RustboroCity_PokemonCenter_1F", "SlateportCity_PokemonCenter_1F"]
+
+    def shut(name: str, to: str, fight: bool = True) -> str:
+        asked.append(to)
+        return f"Something blocks the way to {to}: MAXIE at (1, 1) on MtChimney. Beat them.\nYou can move."
+
+    travel.go = shut
+    try:
+        reply = tools["heal"](name=run)
+    finally:
+        travel.go = walk
+    assert "blocks the way to Pokemon Center: MAXIE" in reply and len(asked) == 2, (reply, asked)
+
+    # The WAILMER's line does not send players to the hideout (TLS-052)
+    flag("TEAM_AQUA_ESCAPED_IN_SUBMARINE", False)
+    from play.services import TOWNS
+    for town in TOWNS[TOWNS.index("MOSSDEEP_CITY"):] + ["PACIFIDLOG_TOWN"]:  # not to fly past them
+        flag(g.badge_flag + 8 + TOWNS.index(town), False)
+    call("fly", "You flew to LILYCOVE", to="Lilycove")
+    call("go", "not the hideout first", to="Route124", fight=False)
+    call("stop", "Stopped")
+    print("ok: badges by name, a walking trainer met, names and the rival, `buy` from anywhere and why not, `heal`'s reason, "
+          "the WAILMER's line")
+
+
 async def main() -> None:
     check_planner()
     server = StdioServerParameters(command="uv", args=["run", "--quiet", "agents/mcp/mcp_server.py"],
@@ -1258,4 +1378,5 @@ check_muddy_slope()
 check_pictures()
 check_switch()
 check_routes()
+check_tools()
 check_replies()

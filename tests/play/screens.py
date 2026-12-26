@@ -253,12 +253,14 @@ class Screens(Run):
     def status(self) -> None:
         """The party with a paralysed, a poisoned and a fainted Pokémon."""
         party = self.emu.symbols["gParties"]
+        kept = self.emu.read(party, 6 * gba.POKEMON_SIZE)  # put back: a fainted one can't be chosen for `choose`'s battle
         for mon, (status, hp) in {1: (0x40, None), 2: (0x08, None), 3: (0, 0)}.items():
             self.emu.write(party + mon * gba.POKEMON_SIZE + 80, status.to_bytes(4, "little"))
             if hp is not None:
                 self.emu.write(party + mon * gba.POKEMON_SIZE + 86, hp.to_bytes(2, "little"))
         self.menu("POKéMON"); self.shot("status-party")
         self.back()
+        self.emu.write(party, kept)
 
     def mart(self) -> None:
         for name, y in (("items", 3), ("tms", 2)):

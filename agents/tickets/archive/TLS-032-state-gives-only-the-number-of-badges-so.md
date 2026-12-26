@@ -2,7 +2,7 @@
 id: TLS-032
 team: tools
 title: `state` gives only the number of Badges, so new sessions think one is missing
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 2
@@ -19,3 +19,4 @@ Name them: 'Badges 3 (Stone, Knuckle, Dynamo)'.
 
 ## Log
 - Checked against the run's journal and battles.csv.
+- Fix: `state` prints "Badges 3 (Stone, Knuckle, Dynamo)". Step in check_play.py `check_tools`.

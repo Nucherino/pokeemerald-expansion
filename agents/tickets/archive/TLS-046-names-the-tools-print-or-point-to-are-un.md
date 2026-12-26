@@ -2,7 +2,7 @@
 id: TLS-046
 team: tools
 title: Names the tools print or point to are unknown to `go`, and `todo` is named but hidden
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 47
@@ -19,3 +19,4 @@ Drop `todo` from the replies (say `state` and `look`). Accept the common forms: 
 
 ## Log
 - tools lead, all54: counted over the 52 collected runs' session replies and stops.log; no code run.
+- Fix: `go` takes "Captain Stern", "Lavaridge City", WALLY_VR_1, the rival's labels, "elite four" and "mentor" from anywhere; an unknown name lists the closest ones; `todo` is gone from the replies and `go`'s help. "Team Aqua"/"Team Magma" still name nothing: the reply adds the quest log's next step. Step in check_play.py `check_tools`.

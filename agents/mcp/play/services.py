@@ -5,9 +5,10 @@ import json
 import re
 import struct
 import time
+from functools import lru_cache
 
 from .common import FLAG_IDS, ITEM_IDS, ITEM_NAMES, REPO, item_text, source, squash
-from .maps import LEAGUE, LEAGUE_HALL, OUTDOORS, Area, area, centers, is_center, journey
+from .maps import LEAGUE, LEAGUE_HALL, OUTDOORS, Area, area, centers, is_center, journey, nearest
 from .game import game
 from .replies import report
 from .menus import party_pick, start_menu
@@ -51,30 +52,89 @@ def shop_clerks(a: Area) -> dict[int, list[str]]:
     return clerks
 
 
+@lru_cache(maxsize=None)
+def shops() -> dict[str, set[str]]:
+    """{map: the plain names of all that is ever sold on it} for every map with a shop: each list its script can show
+    (a Mart's grows with the story), and the TM clerk's."""
+    found = {}
+    for folder in journey():
+        clerks = shop_clerks(area(folder))
+        if clerks:
+            path = f"data/maps/{folder}/scripts.inc"
+            script = source(path) if (REPO / path).exists() else ""
+            lists = re.findall(r"^\tpokemart (\w+)", script, re.M)
+            listed = [i for label in lists for block in re.findall(rf"^{label}::?.*\n((?:\t\.2byte.*\n)+)", script, re.M)
+                      for i in re.findall(r"ITEM_(\w+)", block)]
+            stock = {plain(i) for i in listed + [i for theirs in clerks.values() for i in theirs]}
+            if stock:  # (the Cycling Road's gates have a "mart employee" who sells nothing)
+                found[folder] = stock
+    return found
+
+
+def shop_for(g, item: str, names: set[str]) -> str:
+    """For `buy` away from a counter: the map of this town's shop that sells `item`, a Mart before others. Where the town
+    has none, a ToolError that names the nearest."""
+    folder = g.map_folder()
+    if folder != LEAGUE_HALL and (folder in LEAGUE or re.fullmatch(r"EverGrandeCity_Hall\d", folder)):
+        raise gba.ToolError("There is no shop past the League's door.")
+    anything = names & {"", "?"}
+    machines = bool(names & {"TM", "TMS"})
+    selling = {f for f, stock in shops().items()
+               if (anything or names & stock or machines and any(i.startswith("TM") for i in stock))
+               and (f != LEAGUE_HALL or hall_open(g))}
+    town = folder.split("_")[0]
+    mine = sorted((f for f in selling if f.split("_")[0] == town), key=lambda f: (not f.endswith("_Mart"), f != folder, f))
+    if mine:
+        return mine[0]
+    what = f"No shop in {town_name(folder)} sells {item}." if any(f.split("_")[0] == town for f in shops()) else f"{town_name(folder)} has no shop."
+    me = g.player()
+    start, arrived = (me["x"], me["y"], me["elevation"], me["surfing"]), lambda b, came: b.folder in selling
+    # (else as the crow goes: from Dewford only Mr. Briney's boat leads to a Mart, and no plan knows the boat)
+    there = (nearest(folder, start, set(), g.can(), set(flyable(g)), arrived)[0] or
+             nearest(folder, start, set(), g.can() | {"CUTTABLE_TREE", "BREAKABLE_ROCK", "SURF", "DIVE", "WATERFALL"}, set(), arrived)[0])
+    raise gba.ToolError(f'{what} The nearest: go(to="{there}"), then `buy`.' if there else f"{what} No shop sells it.")
+
+
 def buy(name: str, item: str, quantity: int = 1):
-    """Buy from a shop on the map you are in (a Poké Mart, the Pokémon League's hall, Lilycove's Department Store,
-    Lavaridge's herb shop, Slateport's stalls): walks to the counter, asks to BUY, picks the item and the number,
+    """Buy from a shop: a Poké Mart, the Pokémon League's hall, Lilycove's Department Store, Lavaridge's herb shop,
+    Slateport's stalls. Walks to the town's shop if you are not in it, asks to BUY, picks the item and the number,
     pays, and leaves the counter. item "?" lists what this shop sells and the prices.
     item: a name as the list shows it ("POTION", "POKE_BALL", "TM05"). Money is in `state`."""
     g = game(name)
     if not ready(g):
         return report(g, *g.advance())
+    want = plain(re.sub(r"^(TM_?\d+)\b.*", r"\1", item.strip().upper()))  # ("TM05 Mud Shot": the number)
+    machine, note = bool(re.fullmatch(r"TM\d+", want)), ""
+    if machine:  # sold once: "Bought 0 TM12 for ¥0" read as a clerk that does not work
+        held = next((i for items in g.bag().values() for i, _ in items if plain(ITEM_NAMES.get(i, "")) == want), None)
+        if held is not None:
+            return f"Nothing bought: you already have {item_text(held)}, and a TM is never used up (`use_item`)." + g.poll()
+        if quantity > 1:
+            quantity, note = 1, " One is all there is to buy: a TM is never used up."
+    # Who has it on their list (a Department Store's floor has two counters; a script names a TM by its move)
+    names = {want} | {"TM" + plain(item_text(i).partition(" ")[2]) for n, i in ITEM_IDS.items() if plain(n) == want and re.match(r"TM\d", n)}
     a = area(g.map_folder())
     entries = a.json.get("object_events", [])
     shown = {o["local"]: o for o in g.objects() if o["here"]}
-    # In a building, the whole room: the League's clerk is off screen from its door. Outdoors, only a stall in view.
+    # In a building, the whole room: the League's clerk is off screen from its door. Outdoors, a stall in view, or the one that sells it.
     clerks = {n: stock for n, stock in shop_clerks(a).items()
-              if n in shown or a.json.get("map_type") == "MAP_TYPE_INDOOR" and not (entries[n - 1]["flag"] in FLAG_IDS and g.flag(FLAG_IDS[entries[n - 1]["flag"]]))}
+              if n in shown or (a.json.get("map_type") == "MAP_TYPE_INDOOR" or names & set(map(plain, stock)))
+              and not (entries[n - 1]["flag"] in FLAG_IDS and g.flag(FLAG_IDS[entries[n - 1]["flag"]]))}
     # The second clerk in most Marts sells TMs and evolution stones; `buy` only ever spoke to the first (Dec 22).
     tms = [n for n in clerks if "TMClerk" in entries[n - 1]["script"]]
-    want = plain(re.sub(r"^(TM_?\d+)\b.*", r"\1", item.strip().upper()))  # ("TM05 Mud Shot": the number)
     special = want in ("TM", "TMS") or want in TM_CLERK
-    # Who has it on their list (a Department Store's floor has two counters; a script names a TM by its move)
-    names = {want} | {"TM" + plain(item_text(i).partition(" ")[2]) for n, i in ITEM_IDS.items() if plain(n) == want and re.match(r"TM\d", n)}
     sellers = [n for n, stock in clerks.items() if names & set(map(plain, stock))]
     clerk = (sellers or (tms if special and tms else [n for n in clerks if n not in tms] or list(clerks)) or [None])[0]
     if clerk is None:
-        raise gba.ToolError('There is no shop clerk here. go(to="Mart") first.')
+        from .travel import go  # (as in `heal`)
+        shop = shop_for(g, item.strip(), names)
+        if shop == g.map_folder():
+            raise gba.ToolError(f"No clerk is at the counter on {shop} now.")
+        reply = go(name, shop)
+        if not free(g) or g.map_folder() != shop:  # a fight, a question or the clock on the way
+            return reply.replace("Call `go` again.", "Call `buy` again.")
+        done = buy(name, item, quantity)
+        return [f"(Walked to {shop}.)\n" + done[0], *done[1:]] if isinstance(done, list) else f"(Walked to {shop}.)\n{done}"
     at = shown.get(clerk) or entries[clerk - 1]
     walk_xy(g, at["x"], at["y"])
     g.e.command("press A 4 12")
@@ -103,7 +163,8 @@ def buy(name: str, item: str, quantity: int = 1):
 
     result = ""
     if row is None or quantity < 1 or prices[stock[row]] * quantity > g.money():
-        result = ("" if item.strip().upper() in ("?", "TM", "TMS", "TM?") else f"Can't buy {quantity} {item}: " + ("not sold here.\n" if row is None else f"you have ¥{g.money()}.\n"))
+        why_not = "not sold here." if row is None or quantity < 1 else f"it costs ¥{prices[stock[row]] * quantity} and you have ¥{g.money()}."
+        result = "" if item.strip().upper() in ("?", "TM", "TMS", "TM?") else f"Can't buy {quantity} {item}: {why_not}\n"
         result += "This clerk sells: " + ", ".join(map(ware, stock)) + f". You have ¥{g.money()}."
         if any(who is not None for who in learners.values()):
             result += " In brackets: who in your party can learn the TM."
@@ -136,7 +197,8 @@ def buy(name: str, item: str, quantity: int = 1):
                 break
             g.e.command("press A 4 12")
         got = sum(n for items in g.bag().values() for i, n in items if i == stock[row]) - before
-        result = f"Bought {got} {ITEM_NAMES.get(stock[row])} for ¥{got * prices[stock[row]]}. You have ¥{g.money()} left."
+        result = (f"Bought {got} {ITEM_NAMES.get(stock[row])} for ¥{got * prices[stock[row]]}. You have ¥{g.money()} left.{note}" if got else
+                  f"Nothing bought: the shop would not sell {item_text(stock[row])} (yours already, in the bag or the PC, or no room for it). You have ¥{g.money()}.")
         if got and learners[stock[row]] == []:
             result += f" Nobody in your party can learn {item_text(stock[row])}."
     back_to_the_map(g)
@@ -177,6 +239,12 @@ def nearest_centers(g) -> list[tuple[str, str]]:
     return [(center, towns[center] if flies else "") for center, flies in ranked]
 
 
+def shut_at(reply) -> tuple | None:
+    """(who or what, the map) that a reply of `go` says shuts the way, or None."""
+    found = re.search(r"(?:No way to|blocks the way to) [^:\n]*: (.*?) on (\w+)\.", str(reply))
+    return found and found.groups()
+
+
 def heal(name: str) -> str:
     """Go to a Pokémon Center, have the nurse heal your party, and save the game. The Center is the one with the
     shortest way there and back to where you are, on foot or by `fly`; the reply names its town. The Pokémon
@@ -196,7 +264,7 @@ def heal(name: str) -> str:
         if not is_center(g.map_folder()) or place == "nurse":
             was, g.healing = getattr(g, "healing", False), True
             try:
-                reply = go(name, place)
+                reply = chosen = go(name, place)
             finally:
                 g.healing = was
             if "(Flew to " in str(reply):
@@ -215,7 +283,11 @@ def heal(name: str) -> str:
                     reply = go(name, known)
                 finally:
                     g.healing = was
+                if shut_at(reply) and shut_at(reply) == shut_at(chosen):
+                    break  # the same one shuts this way too: the others are behind them as well
             if not free(g) or not is_center(g.map_folder()):
+                if shut_at(reply):  # why the chosen Center is out of reach, not the last one tried (TLS-036)
+                    reply = chosen.split("\nYou can move.")[0] + "\n" + report(g, *g.advance())
                 return reply.replace("Call `go` again.", "Call `heal` again.")  # (the walk there was cut for time)
     g.e.command("press A 4 12")
     why, said = g.advance()

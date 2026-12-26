@@ -2,7 +2,7 @@
 id: TLS-034
 team: tools
 title: `go(to="MAY")` sailed to May's house instead of the rival who had just beaten the player
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 1
@@ -19,3 +19,5 @@ When a rival battle is still to be fought, 'MAY'/'BRENDAN' should mean that spot
 
 ## Log
 - From the report; not run.
+- Not put right by the route-finder tickets: "MAY" matched the map name MaysHouse.
+- Fix: the rival's name (and MAY_ROUTE_110 and the like) means where the story has them now (`story.rival_now`); where none waits, the reply says so and gives the house and the quest log's next step. Step in check_play.py `check_tools` (Route 110 and Route 119). Not walked to and fought.

@@ -2,7 +2,7 @@
 id: TLS-036
 team: tools
 title: heal names the last Center it tried, not the one it chose, when the way fails
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 21
@@ -19,3 +19,5 @@ tokens: 0
 
 ## Log
 - tools lead, all54: in 20 runs a heal or go from MagmaHideout_4F (Maxie still there) tried every Center in turn, each looping (stops.log), passed 120 s, then named PetalburgCity_PokemonCenter_1F (bug-average-1 talk lines 1112-1117). Trying one Center and naming Maxie would fix both.
+- Cause: each fallback Center's reply replaced the chosen one's.
+- Fix: `heal` gives the chosen Center's reason, and stops trying once a second Center names the same blocker (two tries, not all of them). Step in check_play.py `check_tools`, with `go` replaced by one that is always blocked; not run from MagmaHideout_4F itself.
