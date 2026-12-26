@@ -4,7 +4,7 @@ Needs common; mixed into Game (game.py)."""
 
 import struct
 
-from .common import ITEM_NAMES, MOVE_NAMES, TM_MOVES, decode
+from .common import ITEM_IDS, ITEM_NAMES, MEGA_STONES, MOVE_NAMES, TM_MOVES, decode, is_mega
 
 gba = None  # mcp_server, set by play_tools.register()
 
@@ -278,6 +278,24 @@ class ReadsPokemon:
             return f" trapped ({MOVE_NAMES.get(second & 0x3FF, 'a binding move').replace('_', ' ').title()})"
         return " trapped (can't switch or run)" if second >> 26 & 1 else ""
 
+    def mega_refusal(self, battler: int) -> str:
+        """"" if the Pokémon that is out as this battler of yours can Mega Evolve this turn, else why not: what the game
+        asks (CanMegaEvolve, src/battle_util.c): the Mega Ring, the stone of its species held, no Mega yet this battle."""
+        if ITEM_IDS["MEGA_RING"] not in [item for item, _ in self.bag()["Key Items"]]:
+            return "you have no MEGA RING yet (the second trial gives it)"
+        party = self.party()
+        # (a Mega that fainted is its old form again, so what was seen is kept for the battle)
+        self.mega_used |= any(is_mega(m["name"]) for m in party)
+        if self.mega_used:
+            return "one Pokémon of yours has Mega Evolved in this battle already"
+        if not any(pp for _, pp in self.battler(battler)["moves"]):  # Struggle: no move list opens, so no START
+            return "no move has PP left"
+        name, slot = self.battler(battler)["name"], self.u8(self.at["gBattlerPartyIndexes"] + battler)
+        item = ITEM_NAMES.get(party[slot]["item"], "") if slot < len(party) else ""
+        if name not in MEGA_STONES.get(item, ()):
+            return f"{name} holds no Mega Stone of its own"
+        return ""
+
     def battle_text(self, short: bool = False) -> str:
         """The battle as the screen shows it: your Pokémon in full, the foe's name, level, types and HP bar."""
         count = self.u8(self.at["gBattlersCount"])
@@ -294,6 +312,8 @@ class ReadsPokemon:
                 lines.append(f"  Foe: {b['name']} Lv{b['level']} [{'/'.join(b['types'])}] HP about {max(1, round(100 * b['hp'] / max(1, b['max_hp'])))}%{self.status_text(b['status'])}")
             else:
                 lines.append(f"  Yours: {b['name']} Lv{b['level']} [{'/'.join(b['types'])}] HP {b['hp']}/{b['max_hp']}{self.status_text(b['status'])}{self.held(index)}" +
+                             (" (can Mega Evolve: fight N mega)" if b["hp"] and index in self.own_battlers() and (count == 2 or index == asking)
+                              and not self.mega_refusal(index) else "") +
                              ("\n      " + ", ".join(f"{i}. {self.move_text(m, pp).split(' (')[0]} PP {pp}" for i, (m, pp) in enumerate(b["moves"], 1))  # every turn's reply: names only; `state` has the rest
                               if short else "".join(f"\n      {i}. {self.move_text(m, pp)}" for i, (m, pp) in enumerate(b["moves"], 1))))
         return "\n".join(lines)
