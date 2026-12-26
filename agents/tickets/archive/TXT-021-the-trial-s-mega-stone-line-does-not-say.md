@@ -2,7 +2,7 @@
 id: TXT-021
 team: text
 title: The trial's Mega Stone line does not say to hold the stone or how to Mega Evolve
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 17
@@ -23,3 +23,5 @@ Common_Text_TrialDone2 (START to be checked in the game before building):
 'One guardian is left.$'
 
 ## Log
+- 2026-12-26 coder: 'The stone answers the ring: have {MON} hold it, and in battle press START when you pick a move. // One guardian is left.' (`Common_Text_TrialDone2`, now global for the test). START checked in the code: `HandleInputChooseMove` in battle_controller_player.c arms the gimmick on START_BUTTON. The quest log's trial entry and the reward box do not mention the stone, so they are unchanged. STORY.md item 14. Test: 'the second trial's last words say how to Mega Evolve the guardian' (every type's second guardian). Pictures from the story check (BUG, Pinsir) looked at. UI-025 (the trigger's missing label) is untouched.
+- Checks on the batch: `make -j2` built; `make check -j2` 5751 passed, 0 failed, exit 0; smoke 55/55; `story_check.py -j 2 BUG FIRE WATER` 3/3 clean; `docs_check.py` 0 missing. Not run: `check_server.py`, `check_play.py` (no tool changed).

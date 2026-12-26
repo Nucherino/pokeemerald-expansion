@@ -1280,7 +1280,8 @@ TEST("Monotype: the next step names the place and the way, at the points of the 
                                 FLAG_MET_ARCHIE_METEOR_FALLS, FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY, FLAG_RECEIVED_RED_OR_BLUE_ORB,
                                 FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT, FLAG_RECEIVED_HM_DIVE, FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN,
                                 FLAG_WALLACE_GOES_TO_SKY_PILLAR, FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE,
-                                FLAG_MET_TEAM_AQUA_HARBOR, FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, FLAG_STEVEN_GUIDES_TO_CAVE_OF_ORIGIN};
+                                FLAG_MET_TEAM_AQUA_HARBOR, FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, FLAG_STEVEN_GUIDES_TO_CAVE_OF_ORIGIN,
+                                FLAG_HIDE_ROUTE_119_TEAM_AQUA};
 
     for (u32 i = 0; i < ARRAY_COUNT(flags); i++)
         FlagClear(flags[i]);
@@ -1314,6 +1315,9 @@ TEST("Monotype: the next step names the place and the way, at the points of the 
     EXPECT(NextStepSays(COMPOUND_STRING("shuts the road")));
     FlagSet(FLAG_MET_ARCHIE_METEOR_FALLS);
     EXPECT(NextStepSays(COMPOUND_STRING("CABLE CAR on ROUTE 112")));
+
+    SetBadges(5);
+    EXPECT(NextStepSays(COMPOUND_STRING("SHELLY is on its top floor")));          // who to beat, and where (TXT-023)
 
     SetBadges(6);
     FlagSet(FLAG_RECEIVED_RED_OR_BLUE_ORB);
@@ -1369,6 +1373,37 @@ TEST("Monotype: LEGENDS says how the sealed ruins open, as long as they are shut
     EXPECT(TextContains(gStringVar4, COMPOUND_STRING("Sealed ruins hide others.")));
     EXPECT(!TextContains(gStringVar4, COMPOUND_STRING("ROUTE 134")));
     FlagClear(FLAG_REGI_DOORS_OPENED);
+}
+
+// Players got the MEGA RING and never used it: the stone must be held, and START arms it (TXT-021).
+TEST("Monotype: the second trial's last words say how to Mega Evolve the guardian")
+{
+    extern const u8 Common_Text_TrialDone2[];
+
+    for (enum Type type = TYPE_NORMAL; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (type == TYPE_MYSTERY || type == TYPE_STELLAR)
+            continue;
+        StringCopy(gStringVar1, GetSpeciesName(GetMonotypeTrialInfo(type, 1, 1)));
+        EXPECT(TextFits(Common_Text_TrialDone2));
+        EXPECT(TextContains(gStringVar4, COMPOUND_STRING("hold it")));
+        EXPECT(TextContains(gStringVar4, COMPOUND_STRING("press START when you pick a move")));
+    }
+}
+
+// "Set off" read as if it had vanished: the line says where the scene goes on (TXT-022).
+TEST("Monotype: the awakened legendary's line says where it went, for every type's legendary")
+{
+    extern const u8 SkyPillar_Top_Text_RayquazaFlewOff[];
+
+    for (enum Type type = TYPE_NORMAL; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (type == TYPE_MYSTERY || type == TYPE_STELLAR)
+            continue;
+        StringCopy(gStringVar1, GetSpeciesName(gMonotypeLegendaries[type]));
+        EXPECT(TextFits(SkyPillar_Top_Text_RayquazaFlewOff));
+        EXPECT(TextContains(gStringVar4, COMPOUND_STRING("for SOOTOPOLIS CITY")));
+    }
 }
 
 // "That" was the BOTTLE CAP, and players did not know where the DEN is (TXT-020).

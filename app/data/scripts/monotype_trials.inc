@@ -152,9 +152,10 @@ Common_Text_TrialDone1:
 	.string "Your mentor will call when the next\l"
 	.string "one stirs.$"
 
-Common_Text_TrialDone2:
-	.string "The stone answers the ring: in\n"
-	.string "battle, {STR_VAR_1} can Mega Evolve.\p"
+Common_Text_TrialDone2::
+	.string "The stone answers the ring: have\n"
+	.string "{STR_VAR_1} hold it, and in battle\l"
+	.string "press START when you pick a move.\p"
 	.string "One guardian is left.$"
 
 Common_Text_TrialDone3:

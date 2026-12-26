@@ -188,8 +188,9 @@ SkyPillar_Top_Movement_CameraPanDown:
 	walk_slow_down
 	step_end
 
-SkyPillar_Top_Text_RayquazaFlewOff:
-	.string "The awakened {STR_VAR_1} set off…$"
+SkyPillar_Top_Text_RayquazaFlewOff::
+	.string "The awakened {STR_VAR_1} is headed\n"
+	.string "for SOOTOPOLIS CITY!$"
 
 
 @ Monotype: the legendary only answers a Trainer who has passed the three trials.
