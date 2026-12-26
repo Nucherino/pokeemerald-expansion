@@ -1,0 +1,359 @@
+sheet,number,run,picture,map,played,label
+front-01.png,1,fire-average-0-r2x54,0001.png,Route101,0:00,CHARMANDER against a wild ZIGZAGOON
+front-01.png,2,fire-average-0-r2x54,0026.png,Route103,0:05,CHARMANDER against a wild VULPIX
+front-01.png,3,fire-average-0-r2x54,0036.png,Route103,0:06,"CHARMANDER against MAY_ROUTE_103_TREECKO, NACLI"
+front-01.png,4,fire-average-0-r2x54,0109.png,Route102,0:10,"CHARMANDER against CALVIN_1, POOCHYENA"
+front-01.png,5,fire-average-0-r2x54,0111.png,Route102,0:10,"CHARMANDER against RICK, WURMPLE"
+front-01.png,6,fire-average-0-r2x54,0113.png,Route102,0:11,"CHARMANDER against ALLEN, TAILLOW"
+front-01.png,7,fire-average-0-r2x54,0116.png,Route102,0:12,"CHARMANDER against TIANA, SHROOMISH"
+front-01.png,8,fire-average-0-r2x54,0175.png,Route104,0:14,"CHARMANDER against DARIAN, MAGIKARP"
+front-01.png,9,fire-average-0-r2x54,0206.png,PetalburgWoods,0:17,"CHARMANDER against JAMES_1, NINCADA"
+front-01.png,10,fire-average-0-r2x54,0211.png,Route104,0:19,"CHARMANDER against GINA_AND_MIA_1, SEEDOT"
+front-01.png,11,fire-average-0-r2x54,0216.png,RustboroCity_Gym,0:20,"CHARMANDER against JOSH, GEODUDE"
+front-01.png,12,fire-average-0-r2x54,0220.png,RustboroCity_Gym,0:21,"CHARMANDER against TOMMY, DWEBBLE"
+front-01.png,13,fire-average-0-r2x54,0229.png,Route104,0:22,CHARMANDER against a wild GROWLITHE
+front-01.png,14,fire-average-0-r2x54,0231.png,Route104,0:25,CHARMANDER against a wild DIGLETT
+front-01.png,15,fire-average-0-r2x54,0232.png,Route104,0:25,CHARMANDER against a wild DROWZEE
+front-01.png,16,fire-average-0-r2x54,0233.png,Route104,0:26,CHARMANDER against a wild EKANS
+front-01.png,17,fire-average-0-r2x54,0238.png,Route104,0:29,VULPIX against a wild MARILL
+front-01.png,18,fire-average-0-r2x54,0250.png,RustboroCity_Gym,0:35,"CHARMELEON against ROXANNE_1, NOSEPASS"
+front-01.png,19,fire-average-0-r2x54,0255.png,Route104,0:38,"VULPIX against HALEY_1, LOTAD"
+front-01.png,20,fire-average-0-r2x54,0257.png,Route104,0:47,GROWLITHE against a wild SANDSHREW
+front-02.png,1,fire-average-0-r2x54,0258.png,Route104,0:51,CHARMELEON against a wild RALTS
+front-02.png,2,fire-average-0-r2x54,0259.png,RustboroCity_Gym,0:54,"CHARMELEON against ROXANNE_1, AMAURA"
+front-02.png,3,fire-average-0-r2x54,0283.png,Route116,0:58,"CHARMELEON against JOEY, MACHOP"
+front-02.png,4,fire-average-0-r2x54,0322.png,RusturfTunnel,1:05,CHARMELEON against a wild WHISMUR
+front-02.png,5,fire-average-0-r2x54,0387.png,RustboroCity,1:08,"CHARMELEON against MAY_RUSTBORO_TREECKO, ROGGENROLA"
+front-02.png,6,fire-average-0-r2x54,0419.png,DewfordTown_Gym,1:12,"CHARMELEON against LAURA, MIENFOO"
+front-02.png,7,fire-average-0-r2x54,0422.png,DewfordTown_Gym,1:12,"CHARMELEON against LILITH, CRABRAWLER"
+front-02.png,8,fire-average-0-r2x54,0425.png,DewfordTown_Gym,1:13,"CHARMELEON against JOCELYN, MEDITITE"
+front-02.png,9,fire-average-0-r2x54,0427.png,DewfordTown_Gym,1:14,"CHARMELEON against CRISTIAN, MAKUHITA"
+front-02.png,10,fire-average-0-r2x54,0437.png,DewfordTown_Gym,1:16,"CHARMELEON against BRAWLY_1, HAWLUCHA"
+front-02.png,11,fire-average-0-r2x54,0445.png,Route104,1:22,GROWLITHE against a wild WINGULL
+front-02.png,12,fire-average-0-r2x54,0446.png,Route104,1:23,CHARMELEON against a wild NIDORAN_F
+front-02.png,13,fire-average-0-r2x54,0447.png,Route104,1:26,CHARMELEON against a wild ELECTRIKE
+front-02.png,14,fire-average-0-r2x54,0466.png,Route106,1:48,"CHARMELEON against NED, TENTACOOL"
+front-02.png,15,fire-average-0-r2x54,0472.png,GraniteCave_1F,1:50,CHARMELEON against a wild BRAIXEN
+front-02.png,16,fire-average-0-r2x54,0506.png,Route109,1:55,"CHARMELEON against LOLA_1, AZURILL"
+front-02.png,17,fire-average-0-r2x54,0546.png,SlateportCity_OceanicMuseum_2F,1:58,"CHARMELEON against GRUNT_MUSEUM_1, CARVANHA"
+front-02.png,18,fire-average-0-r2x54,0549.png,SlateportCity_OceanicMuseum_2F,1:58,"CHARMELEON against GRUNT_MUSEUM_2, ZUBAT"
+front-02.png,19,fire-average-0-r2x54,0607.png,Route110,2:00,"CHARMELEON against ISABEL_1, PLUSLE"
+front-02.png,20,fire-average-0-r2x54,0608.png,Route110,2:01,"CHARMELEON against ISABEL_1, MINUN"
+front-03.png,1,fire-average-0-r2x54,0613.png,Route110,2:01,"CHARMELEON against TIMMY, ARON"
+front-03.png,2,fire-average-0-r2x54,0618.png,Route110,2:02,"CHARMELEON against MAY_ROUTE_110_TREECKO, ROLYCOLY"
+front-03.png,3,fire-average-0-r2x54,0630.png,Route110,2:05,"CHARMELEON against ALYSSA, MAGNEMITE"
+front-03.png,4,fire-average-0-r2x54,0632.png,Route110,2:06,"CHARMELEON against EDWARD, ABRA"
+front-03.png,5,fire-average-0-r2x54,0634.png,Route110,2:06,"CHARMELEON against DALE, WAILMER"
+front-03.png,6,fire-average-0-r2x54,0636.png,Route110,2:07,"CHARMELEON against EDWIN_1, LOMBRE"
+front-03.png,7,fire-average-0-r2x54,0637.png,Route110,2:08,"CHARMELEON against EDWIN_1, NUZLEAF"
+front-03.png,8,fire-average-0-r2x54,0641.png,Route110,2:08,"CHARMELEON against JOSEPH, VOLTORB"
+front-03.png,9,fire-average-0-r2x54,0643.png,Route110,2:09,CHARMELEON against a wild IMPIDIMP
+front-03.png,10,fire-average-0-r2x54,0644.png,Route110,2:09,CHARMELEON against a wild DARUMAKA
+front-03.png,11,fire-average-0-r2x54,0664.png,MauvilleCity,2:11,"CHARMELEON against WALLY_MAUVILLE, LITLEO"
+front-03.png,12,fire-average-0-r2x54,0665.png,MauvilleCity,2:12,"CHARMELEON against WALLY_MAUVILLE, NINETALES"
+front-03.png,13,fire-average-0-r2x54,0674.png,Route110,2:15,CHARMELEON against a wild GULPIN
+front-03.png,14,fire-average-0-r2x54,0709.png,MauvilleCity_Gym,2:25,"DARUMAKA against BEN, LINOONE"
+front-03.png,15,fire-average-0-r2x54,0711.png,MauvilleCity_Gym,2:26,"DARUMAKA against ANGELO, ILLUMISE"
+front-03.png,16,fire-average-0-r2x54,0712.png,MauvilleCity_Gym,2:26,"DARUMAKA against ANGELO, VOLBEAT"
+front-03.png,17,fire-average-0-r2x54,0724.png,MauvilleCity_Gym,2:31,"VULPIX against WATTSON_1, MANECTRIC"
+front-03.png,18,fire-average-0-r2x54,0725.png,MauvilleCity_Gym,2:31,"CHARMELEON against WATTSON_1, MAGNETON"
+front-03.png,19,fire-average-0-r2x54,0751.png,Route111,2:34,"VULPIX against CELINA, ROSELIA"
+front-03.png,20,fire-average-0-r2x54,0755.png,Route111,2:35,"VULPIX against HAYDEN, NUMEL"
+front-04.png,1,fire-average-0-r2x54,0784.png,Route112,2:41,"CHARMELEON against BRYANT, SLUGMA"
+front-04.png,2,fire-average-0-r2x54,0785.png,Route112,2:42,CHARMELEON against a wild SIZZLIPEDE
+front-04.png,3,fire-average-0-r2x54,0789.png,FieryPath,2:44,GROWLITHE against a wild FLETCHINDER
+front-04.png,4,fire-average-0-r2x54,0791.png,FieryPath,2:46,VULPIX against a wild HOUNDOOM
+front-04.png,5,fire-average-0-r2x54,0803.png,Route113,2:50,"DARUMAKA against LUNG, KOFFING"
+front-04.png,6,fire-average-0-r2x54,0804.png,Route113,2:50,"FLETCHINDER against LUNG, NINJASK"
+front-04.png,7,fire-average-0-r2x54,0806.png,Route113,2:51,"DARUMAKA against LAWRENCE, BALTOY"
+front-04.png,8,fire-average-0-r2x54,0808.png,Route113,2:52,"DARUMAKA against JAYLEN, TRAPINCH"
+front-04.png,9,fire-average-0-r2x54,0814.png,Route113,2:53,"DARUMAKA against TORI_AND_TIA, SPINDA"
+front-04.png,10,fire-average-0-r2x54,0820.png,Route113,2:55,"DARUMAKA against COBY, SKARMORY"
+front-04.png,11,fire-average-0-r2x54,0821.png,Route113,2:56,"CHARMELEON against COBY, SWELLOW"
+front-04.png,12,fire-average-0-r2x54,0831.png,Route114,2:58,"CHARMELEON against NOLAN, BARBOACH"
+front-04.png,13,fire-average-0-r2x54,0834.png,Route114,2:58,"CHARMELEON against CLAUDE, GOLDEEN"
+front-04.png,14,fire-average-0-r2x54,0877.png,MeteorFalls_1F_1R,3:04,CHARMELEON against a wild CLOBBOPUS
+front-04.png,15,fire-average-0-r2x54,0882.png,MeteorFalls_1F_1R,3:07,CHARMELEON against a wild SEVIPER
+front-04.png,16,fire-average-0-r2x54,0901.png,MtChimney,3:18,"FLETCHINDER against TABITHA_MT_CHIMNEY, MIGHTYENA"
+front-04.png,17,fire-average-0-r2x54,0902.png,MtChimney,3:18,"FLETCHINDER against TABITHA_MT_CHIMNEY, GOLBAT"
+front-04.png,18,fire-average-0-r2x54,0928.png,MtChimney,3:23,"CHARMELEON against MAXIE_MT_CHIMNEY, CAMERUPT"
+front-04.png,19,fire-average-0-r2x54,0946.png,JaggedPass,3:27,"CHARMELEON against DIANA_1, SWABLU"
+front-04.png,20,fire-average-0-r2x54,0947.png,JaggedPass,3:28,"CHARMELEON against DIANA_1, ODDISH"
+front-05.png,1,fire-average-0-r2x54,0961.png,LavaridgeTown_Gym_B1F,3:29,"CHARMELEON against JACE, PONYTA"
+front-05.png,2,fire-average-0-r2x54,0963.png,LavaridgeTown_Gym_1F,3:31,"CHARMELEON against GERALD, KECLEON"
+front-05.png,3,fire-average-0-r2x54,0977.png,LavaridgeTown_Gym_1F,3:40,"DARUMAKA against FLANNERY_1, TORKOAL"
+front-05.png,4,fire-average-0-r2x54,1014.png,PetalburgCity_Gym,3:49,"CHARIZARD against ALEXIA, WIGGLYTUFF"
+front-05.png,5,fire-average-0-r2x54,1019.png,PetalburgCity_Gym,3:49,"CHARIZARD against JODY, ZANGOOSE"
+front-05.png,6,fire-average-0-r2x54,1032.png,PetalburgCity_Gym,3:50,"CHARIZARD against NORMAN_1, SLAKING"
+front-05.png,7,fire-average-0-r2x54,1033.png,PetalburgCity_Gym,3:52,"CHARIZARD against NORMAN_1, VIGOROTH"
+front-05.png,8,fire-average-0-r2x54,1101.png,Route119,3:59,"CHARIZARD against TAYLOR, DUSTOX"
+front-05.png,9,fire-average-0-r2x54,1102.png,Route119,4:00,"CHARIZARD against TAYLOR, CASCOON"
+front-05.png,10,fire-average-0-r2x54,1103.png,Route119,4:01,CHARIZARD against a wild MAGMAR
+front-05.png,11,fire-average-0-r2x54,1107.png,Route119,4:02,"CHARIZARD against CATHERINE_1, GLOOM"
+front-05.png,12,fire-average-0-r2x54,1113.png,Route119,4:04,"CHARIZARD against JACKSON_1, BRELOOM"
+front-05.png,13,fire-average-0-r2x54,1123.png,Route119,4:07,"CHARIZARD against HUGH, TROPIUS"
+front-05.png,14,fire-average-0-r2x54,1134.png,Route119,4:12,"CHARIZARD against DONALD, BEAUTIFLY"
+front-05.png,15,fire-average-0-r2x54,1135.png,Route119,4:12,"CHARIZARD against DONALD, SILCOON"
+front-05.png,16,fire-average-0-r2x54,1136.png,Route119,4:13,CHARIZARD against a wild COMFEY
+front-05.png,17,fire-average-0-r2x54,1151.png,Route119_WeatherInstitute_2F,4:17,"CHARIZARD against SHELLY_WEATHER_INSTITUTE, GRIMER"
+front-05.png,18,fire-average-0-r2x54,1152.png,Route119_WeatherInstitute_2F,4:17,"CHARIZARD against SHELLY_WEATHER_INSTITUTE, SHARPEDO"
+front-05.png,19,fire-average-0-r2x54,1174.png,Route119,4:19,"CHARIZARD against MAY_ROUTE_119_TREECKO, GIGALITH"
+front-05.png,20,fire-average-0-r2x54,1176.png,Route119,4:20,"VULPIX against MAY_ROUTE_119_TREECKO, NACLSTACK"
+front-06.png,1,fire-average-0-r2x54,1178.png,Route119,4:23,CHARIZARD against a wild ORICORIO_BAILE
+front-06.png,2,fire-average-0-r2x54,1192.png,Route119,4:31,CHARIZARD against a wild ELGYEM
+front-06.png,3,fire-average-0-r2x54,1193.png,Route119,4:34,"CHARIZARD against MAY_ROUTE_119_TREECKO, CARKOL"
+front-06.png,4,fire-average-0-r2x54,1247.png,Route120,4:46,"CHARIZARD against COLIN, NATU"
+front-06.png,5,fire-average-0-r2x54,1253.png,Route120,4:49,"CHARIZARD against ANGELICA, CASTFORM_RAINY"
+front-06.png,6,fire-average-0-r2x54,1257.png,Route120,4:50,"CHARIZARD against JENNIFER, SABLEYE"
+front-06.png,7,fire-average-0-r2x54,1264.png,Route120,4:56,"TALONFLAME against CHIP, SANDSLASH"
+front-06.png,8,fire-average-0-r2x54,1268.png,Route120,4:58,"CHARIZARD against JEFFREY_1, SURSKIT"
+front-06.png,9,fire-average-0-r2x54,1284.png,FortreeCity_Gym,5:01,"CHARIZARD against JARED, DODRIO"
+front-06.png,10,fire-average-0-r2x54,1289.png,FortreeCity_Gym,5:06,"CHARIZARD against FLINT, XATU"
+front-06.png,11,fire-average-0-r2x54,1300.png,FortreeCity_Gym,5:13,"CHARIZARD against WINONA_1, PELIPPER"
+front-06.png,12,fire-average-0-r2x54,1321.png,Route121,5:16,"CHARIZARD against TAMMY, DUSKULL"
+front-06.png,13,fire-average-0-r2x54,1322.png,Route121,5:16,"CHARIZARD against TAMMY, SHUPPET"
+front-06.png,14,fire-average-0-r2x54,1336.png,Route121,5:21,"CHARIZARD against VANESSA, PIKACHU"
+front-06.png,15,fire-average-0-r2x54,1339.png,Route121,5:22,"CHARIZARD against MARCEL, SHIFTRY"
+front-06.png,16,fire-average-0-r2x54,1342.png,Route121,5:22,"CHARIZARD against CRISTIN_1, LOUDRED"
+front-06.png,17,fire-average-0-r2x54,1353.png,MtPyre_Exterior,5:24,CHARIZARD against a wild RAPIDASH
+front-06.png,18,fire-average-0-r2x54,1402.png,MagmaHideout_1F,5:36,TALONFLAME against a wild DELPHOX
+front-06.png,19,fire-average-0-r2x54,1413.png,MagmaHideout_2F_1R,5:39,RAPIDASH against a wild ROTOM_HEAT
+front-06.png,20,fire-average-0-r2x54,1414.png,MagmaHideout_2F_1R,5:41,GROWLITHE against a wild CHARCADET
+front-07.png,1,fire-average-0-r2x54,1421.png,MagmaHideout_2F_1R,5:44,GROWLITHE against a wild PYROAR
+front-07.png,2,fire-average-0-r2x54,1442.png,MagmaHideout_4F,5:49,"CHARIZARD against TABITHA_MAGMA_HIDEOUT, WEEZING"
+front-07.png,3,fire-average-0-r2x54,1443.png,MagmaHideout_4F,5:50,"CHARIZARD against TABITHA_MAGMA_HIDEOUT, CACTURNE"
+front-07.png,4,fire-average-0-r2x54,1462.png,MagmaHideout_4F,5:53,"CHARIZARD against MAXIE_MAGMA_HIDEOUT, CROBAT"
+front-07.png,5,fire-average-0-r2x54,1472.png,MagmaHideout_1F,5:54,VULPIX against a wild MEOWTH_GALAR
+front-07.png,6,fire-average-0-r2x54,1537.png,AquaHideout_B2F,6:04,"CHARIZARD against MATT, MUK"
+front-07.png,7,fire-average-0-r2x54,1550.png,Route124,6:06,"GROWLITHE against DECLAN, GYARADOS"
+front-07.png,8,fire-average-0-r2x54,1557.png,Route124,6:08,"RAPIDASH against LILA_AND_ROY_1, CHINCHOU"
+front-07.png,9,fire-average-0-r2x54,1574.png,MossdeepCity_Gym,6:11,"CHARIZARD against PRESTON, GALLADE"
+front-07.png,10,fire-average-0-r2x54,1577.png,MossdeepCity_Gym,6:13,"CHARIZARD against CLIFFORD, BRONZONG"
+front-07.png,11,fire-average-0-r2x54,1579.png,MossdeepCity_Gym,6:14,"CHARIZARD against MACEY, SIGILYPH"
+front-07.png,12,fire-average-0-r2x54,1581.png,MossdeepCity_Gym,6:15,"CHARIZARD against NICHOLAS, SLOWKING"
+front-07.png,13,fire-average-0-r2x54,1585.png,MossdeepCity_Gym,6:16,"CHARIZARD against VIRGIL, GARDEVOIR"
+front-07.png,14,fire-average-0-r2x54,1589.png,MossdeepCity_Gym,6:18,"CHARIZARD against HANNAH, ESPEON"
+front-07.png,15,fire-average-0-r2x54,1599.png,MossdeepCity_Gym,6:27,"CHARIZARD against TATE_AND_LIZA_1, CLAYDOL"
+front-07.png,16,fire-average-0-r2x54,1600.png,MossdeepCity_Gym,6:29,"DARMANITAN_STANDARD against TATE_AND_LIZA_1, LUNATONE"
+front-07.png,17,fire-average-0-r2x54,1601.png,MossdeepCity_Gym,6:30,"DARMANITAN_STANDARD against TATE_AND_LIZA_1, SOLROCK"
+front-07.png,18,fire-average-0-r2x54,1636.png,MossdeepCity_SpaceCenter_2F,6:38,"DARMANITAN_STANDARD against MAXIE_MOSSDEEP, CAMERUPT_MEGA"
+front-07.png,19,fire-average-0-r2x54,1689.png,SeafloorCavern_Room3,6:44,"CHARIZARD against SHELLY_SEAFLOOR_CAVERN, WHISCASH"
+front-07.png,20,fire-average-0-r2x54,1696.png,Route127,6:51,"CHARIZARD against HENRY, TENTACRUEL"
+front-08.png,1,fire-average-0-r2x54,1699.png,Route127,6:52,"CHARIZARD against CAMDEN, STARYU"
+front-08.png,2,fire-average-0-r2x54,1711.png,Route128,6:54,"CHARIZARD against ALEXA, AZUMARILL"
+front-08.png,3,fire-average-0-r2x54,1713.png,Route128,6:56,CHARIZARD against a wild LUVDISC
+front-08.png,4,fire-average-0-r2x54,1720.png,Route128,6:58,"CHARIZARD against CARLEE, SEAKING"
+front-08.png,5,fire-average-0-r2x54,1727.png,Route127,6:59,"CHARIZARD against KOJI_1, MACHOKE"
+front-08.png,6,fire-average-0-r2x54,1730.png,SeafloorCavern_Room1,7:01,CHARIZARD against a wild TURTONATOR
+front-08.png,7,fire-average-0-r2x54,1736.png,SeafloorCavern_Room2,7:04,CHARIZARD against a wild TYRUNT
+front-08.png,8,fire-average-0-r2x54,1742.png,SeafloorCavern_Room4,7:12,CHARIZARD against a wild MAROWAK_ALOLA
+front-08.png,9,fire-average-0-r2x54,1754.png,SeafloorCavern_Room1,7:19,CHARIZARD against a wild INFERNAPE
+front-08.png,10,fire-average-0-r2x54,1769.png,SeafloorCavern_Room9,7:27,"CHARIZARD against ARCHIE, SHARPEDO_MEGA"
+front-08.png,11,fire-average-0-r2x54,1831.png,Route126,7:29,"CHARIZARD against NIKKI, SPHEAL"
+front-08.png,12,fire-average-0-r2x54,1911.png,FieryPath,7:41,RAPIDASH against a wild TALONFLAME
+front-08.png,13,fire-average-0-r2x54,1928.png,Route120,7:42,RAPIDASH against a wild PONYTA_GALAR
+front-08.png,14,fire-average-0-r2x54,1929.png,Route120,7:43,RAPIDASH against a wild SKELEDIRGE
+front-08.png,15,fire-average-0-r2x54,1933.png,Route120,7:45,GROWLITHE against a wild MAGBY
+front-08.png,16,fire-average-0-r2x54,1941.png,ScorchedSlab,7:47,GROWLITHE against a wild SCOVILLAIN
+front-08.png,17,fire-average-0-r2x54,1959.png,MagmaHideout_1F,7:50,GROWLITHE against a wild SALAZZLE
+front-08.png,18,fire-average-0-r2x54,2046.png,SootopolisCity_Gym_B1F,8:13,"CHARIZARD against CONNIE, LANTURN"
+front-08.png,19,fire-average-0-r2x54,2058.png,SootopolisCity_Gym_1F,8:15,"CHARIZARD against JUAN_1, CORSOLA"
+front-08.png,20,fire-average-0-r2x54,2059.png,SootopolisCity_Gym_1F,8:16,"TALONFLAME against JUAN_1, KINGDRA"
+front-09.png,1,fire-average-0-r2x54,2064.png,SeafloorCavern_Room1,8:31,VULPIX against a wild BLAZIKEN
+front-09.png,2,fire-average-0-r2x54,2067.png,SeafloorCavern_Room1,8:35,DARMANITAN_STANDARD against a wild ESPURR
+front-09.png,3,fire-average-0-r2x54,2068.png,SeafloorCavern_Room1,8:35,DARMANITAN_STANDARD against a wild TYPHLOSION
+front-09.png,4,fire-average-0-r2x54,2074.png,SootopolisCity_Gym_1F,8:39,"SCOVILLAIN against JUAN_1, GOREBYSS"
+front-09.png,5,fire-average-0-r2x54,2075.png,SootopolisCity_Gym_1F,8:40,"CHARIZARD against JUAN_1, WALREIN"
+front-09.png,6,fire-average-0-r2x54,2118.png,Route111,8:49,SCOVILLAIN against a wild GROWLITHE_HISUI
+front-09.png,7,fire-average-0-r2x54,2119.png,Route111,8:51,RAPIDASH against a wild COALOSSAL
+front-09.png,8,fire-average-0-r2x54,2141.png,Route108,9:06,"DARMANITAN_STANDARD against TARA, HORSEA"
+front-09.png,9,fire-average-0-r2x54,2160.png,CaveOfOrigin_B1F,9:31,CHARIZARD against a wild ENTEI
+front-09.png,10,fire-average-0-r2x54,2167.png,SootopolisCity_Gym_1F,9:37,"DARMANITAN_STANDARD against JUAN_5, POLITOED"
+front-09.png,11,fire-average-0-r2x54,2169.png,SootopolisCity_Gym_1F,9:41,"DARMANITAN_STANDARD against JUAN_5, HUNTAIL"
+front-09.png,12,fire-average-0-r2x54,2180.png,LavaridgeTown_Gym_1F,9:47,"CHARIZARD against FLANNERY_5, MAGCARGO"
+front-09.png,13,fire-average-0-r2x54,2181.png,LavaridgeTown_Gym_1F,9:48,"DARMANITAN_STANDARD against FLANNERY_5, ARCANINE"
+front-09.png,14,fire-average-0-r2x54,2186.png,Route119,9:58,CHARIZARD against a wild LAMPENT
+front-09.png,15,fire-average-0-r2x54,2220.png,MarineCave_End,10:12,ENTEI against a wild VOLCANION
+front-09.png,16,fire-average-0-r2x54,2259.png,Route117,10:19,"ENTEI against DYLAN_1, DODUO"
+front-09.png,17,fire-average-0-r2x54,2271.png,Route117,10:23,"ENTEI against LYDIA_1, SKITTY"
+front-09.png,18,fire-average-0-r2x54,2275.png,Route117,10:24,ENTEI against a wild CENTISKORCH
+front-09.png,19,fire-average-0-r2x54,2296.png,Route115,10:28,"ENTEI against MARLENE, SPOINK"
+front-09.png,20,fire-average-0-r2x54,2306.png,Route115,10:31,"ENTEI against TIMOTHY_1, HARIYAMA"
+front-10.png,1,fire-average-0-r2x54,2318.png,TerraCave_Entrance,10:37,"TALONFLAME against GRUNT_SPOT_1, RHYDON"
+front-10.png,2,fire-average-0-r2x54,2321.png,TerraCave_Entrance,10:40,"CHARIZARD against GRUNT_SPOT_2, MAGMORTAR"
+front-10.png,3,fire-average-0-r2x54,2337.png,TerraCave_End,10:44,CHARIZARD against a wild HEATRAN
+front-10.png,4,fire-average-0-r2x54,2342.png,RustboroCity_Gym,10:45,"CHARIZARD against ROXANNE_5, GOLEM"
+front-10.png,5,fire-average-0-r2x54,2343.png,RustboroCity_Gym,10:46,"CHARIZARD against ROXANNE_5, OMASTAR"
+front-10.png,6,fire-average-0-r2x54,2344.png,RustboroCity_Gym,10:47,"DARMANITAN_STANDARD against ROXANNE_5, KABUTOPS"
+front-10.png,7,fire-average-0-r2x54,2345.png,RustboroCity_Gym,10:47,"DARMANITAN_STANDARD against ROXANNE_5, AERODACTYL"
+front-10.png,8,fire-average-0-r2x54,2346.png,RustboroCity_Gym,10:48,"TALONFLAME against ROXANNE_5, AURORUS"
+front-10.png,9,fire-average-0-r2x54,2347.png,RustboroCity_Gym,10:49,"TALONFLAME against ROXANNE_5, PROBOPASS"
+front-10.png,10,fire-average-0-r2x54,2366.png,MauvilleCity_Gym,10:56,"CHARIZARD against WATTSON_5, ELECTRODE"
+front-10.png,11,fire-average-0-r2x54,2367.png,MauvilleCity_Gym,10:56,"CHARIZARD against WATTSON_5, AMPHAROS"
+front-10.png,12,fire-average-0-r2x54,2368.png,MauvilleCity_Gym,10:56,"CHARIZARD against WATTSON_5, RAICHU"
+front-10.png,13,fire-average-0-r2x54,2369.png,MauvilleCity_Gym,10:57,"CHARIZARD against WATTSON_5, MAGNEZONE"
+front-10.png,14,fire-average-0-r2x54,2387.png,VictoryRoad_1F,11:08,CHARIZARD against a wild TYPHLOSION_HISUI
+front-10.png,15,fire-average-0-r2x54,2399.png,VictoryRoad_1F,11:11,"TALONFLAME against WALLY_VR_1, CINDERACE"
+front-10.png,16,fire-average-0-r2x54,2400.png,VictoryRoad_1F,11:14,"ENTEI against WALLY_VR_1, DELPHOX_MEGA"
+front-10.png,17,fire-average-0-r2x54,2420.png,VictoryRoad_B1F,11:18,"DARMANITAN_STANDARD against SAMUEL, KADABRA"
+front-10.png,18,fire-average-0-r2x54,2421.png,VictoryRoad_B1F,11:18,"DARMANITAN_STANDARD against SAMUEL, MAWILE"
+front-10.png,19,fire-average-0-r2x54,2427.png,VictoryRoad_B1F,11:23,"DARMANITAN_STANDARD against HALLE, ABSOL"
+front-10.png,20,fire-average-0-r2x54,2434.png,VictoryRoad_1F,11:32,ENTEI against a wild PANSEAR
+front-11.png,1,fire-average-0-r2x54,2445.png,EverGrandeCity,11:36,"SCOVILLAIN against MAY_EVER_GRANDE, RHYPERIOR"
+front-11.png,2,fire-average-0-r2x54,2446.png,EverGrandeCity,11:37,"ENTEI against MAY_EVER_GRANDE, AGGRON"
+front-11.png,3,fire-average-0-r2x54,2447.png,EverGrandeCity,11:37,"ENTEI against MAY_EVER_GRANDE, AGGRON_MEGA"
+front-11.png,4,fire-average-0-r2x54,2450.png,VictoryRoad_B1F,11:42,ENTEI against a wild GRAVELER
+front-11.png,5,fire-average-0-r2x54,2451.png,VictoryRoad_B2F,11:42,ENTEI against a wild TAUROS_PALDEA_BLAZE
+front-11.png,6,fire-average-0-r2x54,2452.png,VictoryRoad_B2F,11:44,ENTEI against a wild BASTIODON
+front-11.png,7,fire-average-0-r2x54,2453.png,EverGrandeCity,11:50,"SCOVILLAIN against MAY_EVER_GRANDE, GARGANACL"
+front-11.png,8,fire-average-0-r2x54,2477.png,EverGrandeCity_SidneysRoom,11:53,"DARMANITAN_STANDARD against SIDNEY, CRAWDAUNT"
+front-11.png,9,fire-average-0-r2x54,2492.png,EverGrandeCity_PhoebesRoom,11:56,"ENTEI against PHOEBE, DUSCLOPS"
+front-11.png,10,fire-average-0-r2x54,2493.png,EverGrandeCity_PhoebesRoom,11:56,"ENTEI against PHOEBE, DUSKNOIR"
+front-11.png,11,fire-average-0-r2x54,2494.png,EverGrandeCity_PhoebesRoom,11:57,"CHARIZARD against PHOEBE, MISMAGIUS"
+front-11.png,12,fire-average-0-r2x54,2495.png,EverGrandeCity_PhoebesRoom,11:58,"RAPIDASH against PHOEBE, DRIFBLIM"
+front-11.png,13,fire-average-0-r2x54,2496.png,EverGrandeCity_PhoebesRoom,11:59,"DARMANITAN_STANDARD against PHOEBE, BANETTE"
+front-11.png,14,fire-average-0-r2x54,2511.png,EverGrandeCity_GlaciasRoom,12:00,"ENTEI against GLACIA, DEWGONG"
+front-11.png,15,fire-average-0-r2x54,2512.png,EverGrandeCity_GlaciasRoom,12:00,"SCOVILLAIN against GLACIA, CLOYSTER"
+front-11.png,16,fire-average-0-r2x54,2513.png,EverGrandeCity_GlaciasRoom,12:01,"CHARIZARD against GLACIA, LAPRAS"
+front-11.png,17,fire-average-0-r2x54,2514.png,EverGrandeCity_GlaciasRoom,12:02,"DARMANITAN_STANDARD against GLACIA, GLALIE_MEGA"
+front-11.png,18,fire-average-0-r2x54,2528.png,EverGrandeCity_DrakesRoom,12:04,"ENTEI against DRAKE, DRAMPA"
+front-11.png,19,fire-average-0-r2x54,2529.png,EverGrandeCity_DrakesRoom,12:05,"DARMANITAN_STANDARD against DRAKE, DRAGONITE"
+front-11.png,20,fire-average-0-r2x54,2530.png,EverGrandeCity_DrakesRoom,12:05,"DARMANITAN_STANDARD against DRAKE, DRUDDIGON"
+front-12.png,1,fire-average-0-r2x54,2531.png,EverGrandeCity_DrakesRoom,12:06,"RAPIDASH against DRAKE, APPLETUN"
+front-12.png,2,fire-average-0-r2x54,2532.png,EverGrandeCity_DrakesRoom,12:07,"RAPIDASH against DRAKE, DRAGONAIR"
+front-12.png,3,fire-average-0-r2x54,2556.png,EverGrandeCity_ChampionsRoom,12:09,"SCOVILLAIN against WALLACE, LUDICOLO"
+front-12.png,4,fire-average-0-r2x54,2557.png,EverGrandeCity_ChampionsRoom,12:10,"CHARIZARD against WALLACE, MILOTIC"
+front-12.png,5,fire-average-1-r2x54,0487.png,GraniteCave_B1F,2:09,VULPIX against a wild CUBONE
+front-12.png,6,fire-average-1-r2x54,0489.png,GraniteCave_B1F,2:10,QUILAVA against a wild MUDBRAY
+front-12.png,7,fire-average-1-r2x54,0833.png,Route113,3:21,QUILAVA against a wild MASCHIFF
+front-12.png,8,fire-average-1-r2x54,1012.png,Route112,4:08,FLETCHINDER against a wild BELLSPROUT
+front-12.png,9,fire-average-1-r2x54,1016.png,MeteorFalls_1F_1R,4:13,FLETCHINDER against a wild SILICOBRA
+front-12.png,10,fire-average-1-r2x54,1187.png,Route119,4:52,PANSEAR against a wild SCYTHER
+front-12.png,11,fire-average-1-r2x54,1378.png,Route120,6:01,DELPHOX against a wild INCINEROAR
+front-12.png,12,fire-average-1-r2x54,1381.png,Route120,6:02,DELPHOX against a wild GLIGAR
+front-12.png,13,fire-average-1-r2x54,1384.png,Route120,6:05,TYPHLOSION against a wild SNEASEL
+front-12.png,14,fire-average-1-r2x54,1442.png,MtPyre_1F,6:27,TURTONATOR against a wild CHIMECHO
+front-12.png,15,fire-average-1-r2x54,1503.png,MagmaHideout_2F_2R,6:39,TURTONATOR against a wild RHYHORN
+front-12.png,16,fire-average-1-r2x54,1519.png,MagmaHideout_2F_1R,6:54,TYPHLOSION against a wild MANKEY
+front-12.png,17,fire-average-1-r2x54,1696.png,MossdeepCity_Gym,8:04,"DELPHOX against TATE_AND_LIZA_1, GRUMPIG"
+front-12.png,18,fire-average-1-r2x54,1985.png,CaveOfOrigin_1F,9:17,DELPHOX against a wild EMBOAR
+front-12.png,19,fire-average-1-r2x54,2162.png,SootopolisCity_Gym_1F,9:56,"DELPHOX against JUAN_1, CLAMPERL"
+front-12.png,20,fire-average-1-r2x54,2205.png,Route111,10:20,NINETALES against a wild HEATMOR
+front-13.png,1,fire-average-1-r2x54,2335.png,DewfordTown_Gym,11:25,"ENTEI against BRAWLY_5, MEDICHAM"
+front-13.png,2,fire-average-1-r2x54,2336.png,DewfordTown_Gym,11:25,"ENTEI against BRAWLY_5, MACHAMP"
+front-13.png,3,fire-average-1-r2x54,2337.png,DewfordTown_Gym,11:26,"DELPHOX against BRAWLY_5, HITMONLEE"
+front-13.png,4,fire-average-1-r2x54,2338.png,DewfordTown_Gym,11:26,"DELPHOX against BRAWLY_5, HITMONTOP"
+front-13.png,5,fire-average-1-r2x54,2370.png,MauvilleCity_Gym,11:35,"TYPHLOSION against WATTSON_5, ELECTIVIRE"
+front-13.png,6,fire-average-1-r2x54,2413.png,VictoryRoad_1F,11:49,DELPHOX against a wild LAIRON
+front-13.png,7,fire-average-1-r2x54,2426.png,VictoryRoad_B2F,11:54,"DELPHOX against OWEN, WAILORD"
+front-13.png,8,fire-average-1-r2x54,2480.png,EverGrandeCity_SidneysRoom,12:20,"NINETALES against SIDNEY, ABSOL_MEGA"
+front-13.png,9,fire-average-1-r2x54,2536.png,EverGrandeCity_PhoebesRoom,12:37,"TYPHLOSION against PHOEBE, BANETTE_MEGA"
+front-13.png,10,fire-average-1-r2x54,2554.png,EverGrandeCity_GlaciasRoom,12:43,"TURTONATOR against GLACIA, FROSLASS"
+front-13.png,11,fire-average-1-r2x54,2555.png,EverGrandeCity_GlaciasRoom,12:43,"TURTONATOR against GLACIA, GLALIE"
+front-13.png,12,fire-average-1-r2x54,2575.png,EverGrandeCity_DrakesRoom,12:48,"TYPHLOSION against DRAKE, SALAMENCE"
+front-13.png,13,fire-average-1-r2x54,2576.png,EverGrandeCity_DrakesRoom,12:48,"TYPHLOSION against DRAKE, SALAMENCE_MEGA"
+front-13.png,14,fire-average-1-r2x54,2601.png,EverGrandeCity_ChampionsRoom,12:52,"TYPHLOSION against WALLACE, GYARADOS_MEGA"
+front-13.png,15,fire-average-2-r2x54,0760.png,Route112,2:09,BRAIXEN against a wild DUNSPARCE
+front-13.png,16,fire-average-2-r2x54,1388.png,MtPyre_2F,5:44,"VULPIX against DEZ_AND_LUKE, DELCATTY"
+front-13.png,17,fire-average-2-r2x54,1723.png,Route110,7:58,TALONFLAME against a wild DARMANITAN_STANDARD
+front-13.png,18,fire-average-2-r2x54,2306.png,PetalburgCity_Gym,11:26,"TALONFLAME against NORMAN_5, TAUROS"
+front-13.png,19,fire-average-2-r2x54,2307.png,PetalburgCity_Gym,11:27,"BLAZIKEN against NORMAN_5, KANGASKHAN"
+front-13.png,20,fire-average-2-r2x54,2308.png,PetalburgCity_Gym,11:27,"BLAZIKEN against NORMAN_5, BLISSEY"
+front-14.png,1,fire-average-2-r2x54,2316.png,FortreeCity_Gym,11:35,"DELPHOX against WINONA_5, ALTARIA"
+back-01.png,1,fire-average-0-r2x54,0237.png,Route104,0:27,VULPIX against a wild VULPIX
+back-01.png,2,fire-average-0-r2x54,0240.png,Route104,0:29,GROWLITHE against a wild MARILL
+back-01.png,3,fire-average-0-r2x54,0249.png,RustboroCity_Gym,0:34,"CHARMELEON against ROXANNE_1, GEODUDE"
+back-01.png,4,fire-average-0-r2x54,0666.png,MauvilleCity,2:12,"DARUMAKA against WALLY_MAUVILLE, NINETALES"
+back-01.png,5,fire-average-0-r2x54,1175.png,Route119,4:19,"DARMANITAN_STANDARD against MAY_ROUTE_119_TREECKO, GIGALITH"
+back-01.png,6,fire-average-0-r2x54,1177.png,Route119,4:21,"TALONFLAME against MAY_ROUTE_119_TREECKO, NACLSTACK"
+back-01.png,7,fire-average-0-r2x54,2073.png,SootopolisCity_Gym_1F,8:38,"SCOVILLAIN against JUAN_1, CORSOLA"
+back-01.png,8,fire-average-0-r2x54,2168.png,SootopolisCity_Gym_1F,9:38,"ENTEI against JUAN_5, KINGDRA"
+back-01.png,9,fire-average-1-r2x54,0001.png,Route101,0:00,CYNDAQUIL against a wild ZIGZAGOON
+back-01.png,10,fire-average-1-r2x54,0277.png,Route116,1:05,QUILAVA against a wild SEEDOT
+back-01.png,11,fire-average-1-r2x54,0740.png,MauvilleCity_Gym,2:57,"BRAIXEN against ANGELO, ILLUMISE"
+back-01.png,12,fire-average-1-r2x54,1026.png,LavaridgeTown_Gym_1F,4:19,"PANSEAR against FLANNERY_1, NUMEL"
+back-01.png,13,fire-average-1-r2x54,1058.png,LavaridgeTown_Gym_1F,4:29,"NINETALES against FLANNERY_1, CAMERUPT"
+back-01.png,14,fire-average-1-r2x54,1059.png,LavaridgeTown_Gym_1F,4:30,"ARCANINE against FLANNERY_1, NUMEL"
+back-01.png,15,fire-average-1-r2x54,1061.png,LavaridgeTown_Gym_1F,4:32,"TURTONATOR against FLANNERY_1, TORKOAL"
+back-01.png,16,fire-average-1-r2x54,1112.png,PetalburgCity_Gym,4:38,"TYPHLOSION against NORMAN_1, SPINDA"
+back-01.png,17,fire-average-1-r2x54,1239.png,Route119_WeatherInstitute_2F,5:13,"DELPHOX against SHELLY_WEATHER_INSTITUTE, GOLBAT"
+back-01.png,18,fire-average-1-r2x54,2030.png,Route120,9:24,MAROWAK_ALOLA against a wild GLIGAR
+back-01.png,19,fire-average-2-r2x54,0001.png,Route101,0:00,TORCHIC against a wild ZIGZAGOON
+back-01.png,20,fire-average-2-r2x54,0238.png,Route104,0:34,COMBUSKEN against a wild POOCHYENA
+back-02.png,1,fire-average-2-r2x54,0834.png,Route114,2:40,"SLUGMA against NANCY, MARILL"
+back-02.png,2,fire-average-2-r2x54,1069.png,Route104,4:11,BLAZIKEN against a wild GROWLITHE
+back-02.png,3,fire-average-2-r2x54,1283.png,FortreeCity_Gym,5:11,"MAGCARGO against WINONA_1, PELIPPER"
+back-02.png,4,fire-average-2-r2x54,1471.png,MagmaHideout_4F,6:05,"CINDERACE against TABITHA_MAGMA_HIDEOUT, MIGHTYENA"
+back-02.png,5,fire-average-2-r2x54,2083.png,SootopolisCity_Gym_1F,9:26,"ROTOM_HEAT against JUAN_1, KINGDRA"
+evolve-01.png,1,fire-average-0-r2x54,0241.png,RustboroCity_Gym,0:33,Congratulations! Your Charmander evolved into Charmeleon!
+evolve-01.png,2,fire-average-0-r2x54,1010.png,PetalburgCity_Gym,3:48,Congratulations! Your Charmeleon evolved into Charizard!
+evolve-01.png,3,fire-average-0-r2x54,1104.png,Route119,4:02,Congratulations! Your Darumaka evolved into Darmanitan!
+evolve-01.png,4,fire-average-0-r2x54,1137.png,Route119,4:13,Congratulations! Your Fletchinder evolved into Talonflame!
+evolve-01.png,5,fire-average-1-r2x54,0173.png,Route102,0:44,Congratulations! Your Cyndaquil evolved into Quilava!
+evolve-01.png,6,fire-average-1-r2x54,1042.png,FallarborTown_Mart,4:22,Congratulations! Your Growlithe evolved into Arcanine!
+evolve-01.png,7,fire-average-1-r2x54,1043.png,FallarborTown_Mart,4:23,Congratulations! Your Vulpix evolved into Ninetales!
+evolve-01.png,8,fire-average-1-r2x54,1099.png,PetalburgCity_Gym,4:36,Congratulations! Your Quilava evolved into Typhlosion!
+evolve-01.png,9,fire-average-1-r2x54,1218.png,Route119,5:07,Congratulations! Your Braixen evolved into Delphox!
+evolve-01.png,10,fire-average-2-r2x54,0237.png,Route104,0:34,Congratulations! Your Torchic evolved into Combusken!
+evolve-01.png,11,fire-average-2-r2x54,1068.png,Route104,4:11,Congratulations! Your Combusken evolved into Blaziken!
+evolve-01.png,12,fire-average-2-r2x54,1273.png,FortreeCity_Gym,5:07,Congratulations! Your Slugma evolved into Magcargo!
+dex-01.png,1,fire-average-0-r2x54,0086.png,Route103,0:08,"The Pokédex page of a new catch, VULPIX"
+dex-01.png,2,fire-average-0-r2x54,0230.png,Route104,0:24,"The Pokédex page of a new catch, GROWLITHE"
+dex-01.png,3,fire-average-0-r2x54,0645.png,Route110,2:10,"The Pokédex page of a new catch, DARUMAKA"
+dex-01.png,4,fire-average-0-r2x54,0790.png,FieryPath,2:45,"The Pokédex page of a new catch, FLETCHINDER"
+dex-01.png,5,fire-average-0-r2x54,1355.png,MtPyre_Exterior,5:25,"The Pokédex page of a new catch, RAPIDASH"
+dex-01.png,6,fire-average-0-r2x54,1415.png,MagmaHideout_2F_1R,5:41,"The Pokédex page of a new catch, CHARCADET"
+dex-01.png,7,fire-average-0-r2x54,1738.png,SeafloorCavern_Room5,7:07,"The Pokédex page of a new catch, HOUNDOOM"
+dex-01.png,8,fire-average-0-r2x54,1739.png,SeafloorCavern_Room5,7:11,"The Pokédex page of a new catch, TURTONATOR"
+dex-01.png,9,fire-average-0-r2x54,1743.png,SeafloorCavern_Room4,7:13,"The Pokédex page of a new catch, MAROWAK_ALOLA"
+dex-01.png,10,fire-average-0-r2x54,1755.png,SeafloorCavern_Room1,7:20,"The Pokédex page of a new catch, INFERNAPE"
+dex-01.png,11,fire-average-0-r2x54,1934.png,Route120,7:46,"The Pokédex page of a new catch, MAGBY"
+dex-01.png,12,fire-average-0-r2x54,2066.png,SeafloorCavern_Room1,8:33,"The Pokédex page of a new catch, BLAZIKEN"
+dex-01.png,13,fire-average-0-r2x54,2123.png,Route111,8:58,"The Pokédex page of a new catch, ORICORIO_BAILE"
+dex-01.png,14,fire-average-0-r2x54,2161.png,CaveOfOrigin_B1F,9:32,"The Pokédex page of a new catch, ENTEI"
+dex-01.png,15,fire-average-0-r2x54,2182.png,Route111,9:53,"The Pokédex page of a new catch, COALOSSAL"
+dex-01.png,16,fire-average-0-r2x54,2184.png,Route119,9:56,"The Pokédex page of a new catch, MAGMAR"
+dex-01.png,17,fire-average-0-r2x54,2187.png,Route119,9:59,"The Pokédex page of a new catch, LAMPENT"
+dex-01.png,18,fire-average-0-r2x54,2221.png,MarineCave_End,10:13,"The Pokédex page of a new catch, VOLCANION"
+dex-01.png,19,fire-average-0-r2x54,2276.png,Route117,10:24,"The Pokédex page of a new catch, CENTISKORCH"
+dex-01.png,20,fire-average-1-r2x54,0683.png,Route110,2:48,"The Pokédex page of a new catch, BRAIXEN"
+dex-02.png,1,fire-average-1-r2x54,1015.png,JaggedPass,4:11,"The Pokédex page of a new catch, PANSEAR"
+dex-02.png,2,fire-average-1-r2x54,1044.png,Route112,4:25,"The Pokédex page of a new catch, LITLEO"
+dex-02.png,3,fire-average-1-r2x54,1379.png,Route120,6:01,"The Pokédex page of a new catch, INCINEROAR"
+dex-02.png,4,fire-average-1-r2x54,1517.png,MagmaHideout_2F_1R,6:45,"The Pokédex page of a new catch, PYROAR"
+dex-02.png,5,fire-average-1-r2x54,1518.png,MagmaHideout_2F_1R,6:54,"The Pokédex page of a new catch, TORKOAL"
+dex-02.png,6,fire-average-1-r2x54,1522.png,MagmaHideout_2F_1R,6:59,"The Pokédex page of a new catch, PONYTA"
+dex-02.png,7,fire-average-2-r2x54,0821.png,Route113,2:35,"The Pokédex page of a new catch, SLUGMA"
+dex-02.png,8,fire-average-2-r2x54,1377.png,MtPyre_1F,5:41,"The Pokédex page of a new catch, CINDERACE"
+dex-02.png,9,fire-average-2-r2x54,1452.png,MagmaHideout_2F_1R,5:59,"The Pokédex page of a new catch, ROTOM_HEAT"
+boss-01.png,1,fire-average-0-r2x54,0248.png,RustboroCity_Gym,0:34,"VULPIX against ROXANNE_1, GEODUDE"
+boss-01.png,2,fire-average-0-r2x54,0436.png,DewfordTown_Gym,1:16,"GROWLITHE against BRAWLY_1, MEDITITE"
+boss-01.png,3,fire-average-0-r2x54,0663.png,MauvilleCity,2:11,"CHARMELEON against WALLY_MAUVILLE, BRAIXEN"
+boss-01.png,4,fire-average-0-r2x54,0723.png,MauvilleCity_Gym,2:30,"VULPIX against WATTSON_1, VOLTORB"
+boss-01.png,5,fire-average-0-r2x54,0927.png,MtChimney,3:21,"CHARMELEON against MAXIE_MT_CHIMNEY, MIGHTYENA"
+boss-01.png,6,fire-average-0-r2x54,0976.png,LavaridgeTown_Gym_1F,3:32,"CHARMELEON against FLANNERY_1, PONYTA"
+boss-01.png,7,fire-average-0-r2x54,1031.png,PetalburgCity_Gym,3:50,"CHARIZARD against NORMAN_1, SPINDA"
+boss-01.png,8,fire-average-0-r2x54,1173.png,Route119,4:18,"CHARIZARD against MAY_ROUTE_119_TREECKO, ARON"
+boss-01.png,9,fire-average-0-r2x54,1299.png,FortreeCity_Gym,5:12,"CHARIZARD against WINONA_1, DODRIO"
+boss-01.png,10,fire-average-0-r2x54,1461.png,MagmaHideout_4F,5:52,"RAPIDASH against MAXIE_MAGMA_HIDEOUT, MIGHTYENA"
+boss-01.png,11,fire-average-0-r2x54,1634.png,MossdeepCity_SpaceCenter_2F,6:37,"CHARIZARD against MAXIE_MOSSDEEP, MIGHTYENA"
+boss-01.png,12,fire-average-0-r2x54,1768.png,SeafloorCavern_Room9,7:25,"CHARIZARD against ARCHIE, MIGHTYENA"
+boss-01.png,13,fire-average-0-r2x54,2166.png,SootopolisCity_Gym_1F,9:35,"RAPIDASH against JUAN_5, CORSOLA"
+boss-01.png,14,fire-average-0-r2x54,2179.png,LavaridgeTown_Gym_1F,9:46,"CHARIZARD against FLANNERY_5, RAPIDASH"
+boss-01.png,15,fire-average-0-r2x54,2213.png,MarineCave_End,10:08,"RAPIDASH against ARCHIE_MARINE_CAVE, GRIMER"
+boss-01.png,16,fire-average-0-r2x54,2330.png,TerraCave_End,10:41,"CHARIZARD against MAXIE_TERRA_CAVE, MIGHTYENA"
+boss-01.png,17,fire-average-0-r2x54,2398.png,VictoryRoad_1F,11:09,"ENTEI against WALLY_VR_1, TYPHLOSION_HISUI"
+boss-01.png,18,fire-average-0-r2x54,2444.png,EverGrandeCity,11:33,"ENTEI against MAY_EVER_GRANDE, LUNATONE"
+boss-01.png,19,fire-average-0-r2x54,2476.png,EverGrandeCity_SidneysRoom,11:52,"ENTEI against SIDNEY, MIGHTYENA"
+boss-01.png,20,fire-average-0-r2x54,2555.png,EverGrandeCity_ChampionsRoom,12:08,"ENTEI against WALLACE, GOREBYSS"
+boss-02.png,1,fire-average-1-r2x54,0034.png,Route103,0:05,"CYNDAQUIL against MAY_ROUTE_103_TORCHIC, NACLI"
+boss-02.png,2,fire-average-1-r2x54,0406.png,RustboroCity,1:52,"QUILAVA against MAY_RUSTBORO_TORCHIC, ROGGENROLA"
+boss-02.png,3,fire-average-1-r2x54,0629.png,Route110,2:24,"QUILAVA against MAY_ROUTE_110_TORCHIC, ROLYCOLY"
+boss-02.png,4,fire-average-1-r2x54,1260.png,Route119,5:14,"NINETALES against MAY_ROUTE_119_TORCHIC, ARON"
+boss-02.png,5,fire-average-2-r2x54,0034.png,Route103,0:05,"TORCHIC against MAY_ROUTE_103_MUDKIP, NACLI"
+boss-02.png,6,fire-average-2-r2x54,0397.png,RustboroCity,0:57,"COMBUSKEN against MAY_RUSTBORO_MUDKIP, ROGGENROLA"
+boss-02.png,7,fire-average-2-r2x54,0633.png,Route110,1:45,"COMBUSKEN against MAY_ROUTE_110_MUDKIP, ROLYCOLY"
+boss-02.png,8,fire-average-2-r2x54,1207.png,Route119,4:48,"GROWLITHE against MAY_ROUTE_119_MUDKIP, ARON"
+boss-02.png,9,fire-average-2-r2x54,2315.png,FortreeCity_Gym,11:33,"TALONFLAME against WINONA_5, DODRIO"
+boss-02.png,10,fire-average-2-r2x54,2324.png,MossdeepCity_Gym,11:41,"TALONFLAME against TATE_AND_LIZA_5, CLAYDOL"
+levelup-01.png,1,fire-average-0-r2x54,0027.png,Route103,0:05,The level-up box

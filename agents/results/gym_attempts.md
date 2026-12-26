@@ -15,18 +15,19 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 2 | 1.3 | -0.7 | 9.3 |
 | TATE_AND_LIZA | 3 | 1 | 2.3 | 2.3 | 12.0 |
 | JUAN | 3 | 0 | 2.7 | 4.0 | 21.0 |
-| JUAN rematch | 1 | 0 | 2.0 | 6.0 | 7.0 |
+| JUAN rematch | 2 | 1 | 1.5 | 9.0 | 3.5 |
 | FLANNERY rematch | 3 | 2 | 1.3 | 9.7 | 0.0 |
 | ROXANNE rematch | 3 | 1 | 1.7 | 8.7 | 2.3 |
 | WATTSON rematch | 3 | 3 | 1.0 | 9.0 | 0.0 |
-| SIDNEY | 2 | 1 | 2.0 | 4.5 | 7.5 |
-| PHOEBE | 2 | 2 | 1.0 | 4.0 | 0.0 |
-| GLACIA | 2 | 2 | 1.0 | 2.5 | 0.0 |
-| DRAKE | 2 | 2 | 1.0 | 4.0 | 0.0 |
-| WALLACE | 2 | 2 | 1.0 | 4.0 | 0.0 |
+| SIDNEY | 3 | 2 | 1.7 | 5.0 | 6.0 |
+| PHOEBE | 3 | 3 | 1.0 | 4.3 | 0.0 |
+| GLACIA | 3 | 3 | 1.0 | 2.7 | 0.0 |
+| DRAKE | 3 | 3 | 1.0 | 4.0 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 4.0 | 0.0 |
 | BRAWLY rematch | 2 | 2 | 1.0 | 6.0 | 10.0 |
 | NORMAN rematch | 1 | 1 | 1.0 | 10.0 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 11.0 | 0.0 |
+| TATE_AND_LIZA rematch | 1 | 0 | 2.0 | 12.0 | 0.0 |
 
 ## fire-average-0-r2x54
 
@@ -267,3 +268,27 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA rematch, try 1: won** (+11 above; before: 0 wild, 0 trainers, 3 min)
   - TALONFLAME:60 SCOVILLAIN:61 VULPIX:65 DELPHOX:69 ENTEI:57 BLAZIKEN:65
   - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **TATE_AND_LIZA rematch, try 1: lost** (+11 above; before: 0 wild, 0 trainers, 4 min)
+  - TALONFLAME:60 SCOVILLAIN:61 VULPIX:65 DELPHOX:69 ENTEI:58 BLAZIKEN:65
+  - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **TATE_AND_LIZA rematch, try 2: won** (+12 above; before: 0 wild, 0 trainers, 2 min)
+  - ENTEI:58 SCOVILLAIN:61 VULPIX:66 DELPHOX:70 TALONFLAME:60 BLAZIKEN:66
+  - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **JUAN rematch, try 1: won** (+12 above; before: 0 wild, 0 trainers, 2 min)
+  - ENTEI:59 SCOVILLAIN:61 VULPIX:66 DELPHOX:70 TALONFLAME:60 BLAZIKEN:66
+  - against CORSOLA:56 HUNTAIL:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **SIDNEY, try 1: won** (+6 above; before: 3 wild, 15 trainers, 41 min)
+  - DELPHOX:74 SCOVILLAIN:65 ENTEI:62 TALONFLAME:66 VULPIX:69 BLAZIKEN:70
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - DELPHOX:74 SCOVILLAIN:66 ENTEI:63 TALONFLAME:66 VULPIX:70 BLAZIKEN:71
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - DELPHOX:74 SCOVILLAIN:66 ENTEI:63 TALONFLAME:67 VULPIX:70 BLAZIKEN:72
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - DELPHOX:74 SCOVILLAIN:67 ENTEI:64 TALONFLAME:68 VULPIX:71 BLAZIKEN:72
+  - against DRAMPA:63 APPLETUN:63 DRAGONAIR:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70
+- **WALLACE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - DELPHOX:75 SCOVILLAIN:67 ENTEI:64 TALONFLAME:68 VULPIX:71 BLAZIKEN:73
+  - against GOREBYSS:63 DEWGONG:63 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71

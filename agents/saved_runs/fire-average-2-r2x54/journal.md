@@ -121,3 +121,34 @@
 - [11:18, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
 - [11:20, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: TALONFLAME:59 SCOVILLAIN:59 VULPIX:64 DELPHOX:68 ENTEI:56 BLAZIKEN:63. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
 - [11:25, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:25, 8 badges, LavaridgeTown_PokemonCenter_1F] [Session resumed] 8 badges, won Flannery rematch in Lavaridge. Remaining plan: rematches Norman (Petalburg), Winona (Fortree), Tate&Liza (Mossdeep), Juan (Sootopolis), then Victory Road and League. Stock Revives/Full Restores before League.
+- [11:26, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: TALONFLAME:60 SCOVILLAIN:60 VULPIX:64 DELPHOX:68 ENTEI:56 BLAZIKEN:64. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [11:29, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [11:33, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: TALONFLAME:60 SCOVILLAIN:61 VULPIX:65 DELPHOX:69 ENTEI:57 BLAZIKEN:65. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [11:36, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [11:39, 8 badges, MossdeepCity_Gym] Beat Norman (Petalburg) and Winona (Fortree) rematches. Walking to Tate&Liza (Mossdeep) next, then Juan (Sootopolis).
+- [11:41, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: TALONFLAME:60 SCOVILLAIN:61 VULPIX:65 DELPHOX:69 ENTEI:58 BLAZIKEN:65. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [11:45, 8 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_5: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58. Party: TALONFLAME:60 SCOVILLAIN:61 VULPIX:66 DELPHOX:70 ENTEI:58 BLAZIKEN:66.
+- [11:47, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 2. Party: ENTEI:58 SCOVILLAIN:61 VULPIX:66 DELPHOX:70 TALONFLAME:60 BLAZIKEN:66. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [11:50, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [11:51, 8 badges, MossdeepCity_PokemonCenter_1F] Beat Tate&Liza rematch (Mossdeep) after a loss: lead Entei+Blaziken; Claydol Earthquake KOs fire/grass (Scovillain), Lunatone Power Gem KOs Talonflame (rock 2x vs flying/fire). Next: Juan in Sootopolis.
+- [11:53, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: ENTEI:59 SCOVILLAIN:61 VULPIX:66 DELPHOX:70 TALONFLAME:60 BLAZIKEN:66. Theirs: CORSOLA:56 HUNTAIL:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [11:56, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [11:57, 8 badges, SootopolisCity_PokemonCenter_1F] [11:57, 8 badges, SootopolisCity_PokemonCenter_1F] Beat Juan rematch (Sootopolis) with Entei/Scovillain/Delphox fainting; team healed. Next: Victory Road and Pokemon League at Ever Grande City. Have REVIVE x3, FULL_HEAL x3, SUPER_POTION x11, ELIXIR x2.
+- [12:08, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:37, 8 badges, EverGrandeCity_PokemonLeague_1F] [12:37, 8 badges, EverGrandeCity_PokemonLeague_1F] Beat rival May at Ever Grande gate (team was nearly wiped: Delphox/Scovillain/Entei/Vulpix/Blaziken fainted, healed). Bought REVIVE x7 (now x10), FULL_RESTORE x5, MAX_POTION x5. Next: Elite Four behind the door, then Champion. No shop past the door.
+- [12:37, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: DELPHOX:74 SCOVILLAIN:65 ENTEI:62 TALONFLAME:66 VULPIX:69 BLAZIKEN:70. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:39, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:40, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: DELPHOX:74 SCOVILLAIN:66 ENTEI:63 TALONFLAME:66 VULPIX:70 BLAZIKEN:71. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:42, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:43, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: DELPHOX:74 SCOVILLAIN:66 ENTEI:63 TALONFLAME:67 VULPIX:70 BLAZIKEN:72. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [12:43, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: DELPHOX:74 SCOVILLAIN:66 ENTEI:63 TALONFLAME:67 VULPIX:70 BLAZIKEN:72. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [12:47, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:47, 8 badges, EverGrandeCity_GlaciasRoom] [12:45, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Beat GLACIA in 18 turns, team healed. Elite Four 3 of 4 done. Next: Drake (Dragon room) then Champion Wallace/Steven.
+- [12:47, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: DELPHOX:74 SCOVILLAIN:67 ENTEI:64 TALONFLAME:68 VULPIX:71 BLAZIKEN:72. Theirs: DRAMPA:63 APPLETUN:63 DRAGONAIR:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70.
+- [12:52, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:52, 8 badges, EverGrandeCity_DrakesRoom] [12:52, 8 badges, EverGrandeCity_DrakesRoom] (auto) Beat DRAKE in 22 turns, team healed. Elite Four all 4 done. Next: Champion (Wallace/Steven) in the hall beyond.
+- [12:52, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: DELPHOX:75 SCOVILLAIN:67 ENTEI:64 TALONFLAME:68 VULPIX:71 BLAZIKEN:73. Theirs: GOREBYSS:63 DEWGONG:63 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71.
+- [12:56, 8 badges, EverGrandeCity_HallOfFame] [12:58, Hall of Fame] Beat WALLACE, Champion of the League (auto, 17 turns). Hall of Fame recorded (IDNo 53499). Credits rolling; continuing to press through until the tool reports RUN OVER.
+- [12:56, 8 badges, EverGrandeCity_HallOfFame] [13:00, EverGrandeCity_HallOfFame] Run goal reached: Hall of Fame entered as League Champion, 8 badges, full Elite Four + Champion beaten (Glacia, Drake, Wallace all auto). Credits rolled and returned to title screen. Game saved at Hall of Fame. Final review filed (8/10).
+- [12:57, 8 badges, LittlerootTown_BrendansHouse_2F] [13:01, LittlerootTown_BrendansHouse_2F] RUN OVER. Hall of Fame reached as League Champion with 8 badges. Final review filed. No stop tool was available, so the run ended here.
