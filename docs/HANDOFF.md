@@ -104,9 +104,8 @@ is lost, carry on from here:
   players could not Mega Evolve in rounds 1 and 2 (no tool gave a stone to hold or picked Mega in battle), so those
   rounds' late win rates are players without a Mega. All 17 round-3 machines were told to take the tool fixes
   (17 messages delivered at about 11:25 UTC; a game gets them at its next session).
-- Round 2 is complete (54 games, 53 with 8 Badges). Round 3: 49 of 51 games finished and collected by 13:40 UTC,
-  all with 8 Badges; `water-average-0-r3x54` and `electric-average-2-r3x54` were still playing (their machines report
-  by themselves; to collect one: fetch `claude/r3x54-TYPE`, copy its `agents/saved_runs/TYPE-average-N-r3x54`
+- Round 2 is complete (54 games, 53 with 8 Badges). Round 3 is complete too (51 games, all with 8 Badges). To collect
+  a machine's games (they report by themselves when done; remove `agents/runs/NAME` first if it was restored before): fetch `claude/r3x54-TYPE`, copy its `agents/saved_runs/TYPE-average-N-r3x54`
   without `sessions/` into `agents/saved_runs`, the `sessions/` into `agents/runs/NAME.sessions`, its
   `agents/results/album` into `agents/results/album_r3/TYPE`, then `backup.py restore`, `bosses.py r3x54 --no-fetch`,
   `playthrough.py --report`, `moves.py r3x54`). The second tool batch (`TLS-061`, most of
@@ -128,9 +127,8 @@ is lost, carry on from here:
   `t/ANI-013`, the Mega sequence on `t/ANI-024`, five more moves on `t/ANI-025` (the last two both stand on
   `t/ANI-013` and both touch `app/README.md` and `battle_anim_scripts.s`); all are backed up on the session branch.
 - In work when this was written: the wording batch `TXT-021` to `TXT-023` on `t/TXT-021`; tool fixes `TLS-064`,
-  `TLS-068`, `TLS-067`, `TLS-066`, `TLS-071` on `t/TLS-064`; one game of round 3 still playing
-  (`electric-average-2-r3x54`, 7 Badges at 14:25 UTC; collect it as above, and remove `agents/runs/NAME` before
-  `backup.py restore`, which leaves a folder that is there already).
+  `TLS-068`, `TLS-067`, `TLS-066`, `TLS-071` on `t/TLS-064`. Round 3 is complete: 51 games, all with 8 Badges, collected by 16:10 UTC (the last one stood three game
+  hours at New Mauville's locked door, the fault of `TLS-071`, and got through by itself).
 - GitHub's checks do not run: Actions is switched off for the repository (the API says so; no run since Dec 25,
   23:22 UTC, and the two before it were red on the document check, put right in `tests/docs_check.py`). Switching
   it on is the owner's; until then the checks are run by hand here before `dev` goes to `master`.

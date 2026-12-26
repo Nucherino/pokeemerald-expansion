@@ -69,18 +69,18 @@ Per type: each species with the number of trainer battles it stood in the party 
 
 | species | trainer battles | final teams |
 |---|---|---|
-| MANECTRIC | 540 | 3 |
-| EMOLGA | 503 | 2 |
-| GALVANTULA | 371 | 3 |
+| EMOLGA | 541 | 2 |
+| MANECTRIC | 540 | 2 |
+| GALVANTULA | 409 | 3 |
 | JOLTIK | 289 | 0 |
+| LUXRAY | 243 | 2 |
 | RAICHU | 231 | 1 |
 | BOLTUND | 222 | 1 |
-| LUXRAY | 205 | 2 |
+| MINUN | 210 | 1 |
 | TADBULB | 201 | 0 |
-| MINUN | 172 | 1 |
+| AMPHAROS | 172 | 1 |
 | ZEBSTRIKA | 167 | 1 |
 | MORPEKO_FULL_BELLY | 148 | 0 |
-| AMPHAROS | 134 | 1 |
 | ELECTRIKE | 126 | 0 |
 | TYNAMO | 91 | 0 |
 | LUXIO | 64 | 0 |
