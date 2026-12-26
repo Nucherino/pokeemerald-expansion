@@ -1,3 +1,4 @@
 - [1:45, 1 badges, Route116] After beating Roxanne, Team Aqua stole Devon's goods and the thief fled east along Route 116, but the road east (door at 65,10 and Verdanturf/Route 117) says it needs a field move I don't have. Where does the story go next?
 - [7:25, 6 badges, MtChimney] Quest log says TEAM MAGMA hides on JAGGED PASS below MT. CHIMNEY and to go there, but I already walked Jagged Pass and beat its trainers; not sure where the hideout entrance or the event is.
 - [7:28, 6 badges, MtChimney] Notes say Team Magma hides on Jagged Pass below Mt. Chimney, but the sweep found no Magma trainers and the sea to Mossdeep is still blocked by Team Aqua's Wailmer. Where exactly do I find Team Magma?
+- [9:13, 7 badges, Underwater_SeafloorCavern] Seafloor Cavern (reached by Dive on Route 128): the way north is blocked by a row of 'rival brendan' sprites / the TEAM AQUA submarine at the top of the small pool; interacting only says it is the submarine. How do I get past?

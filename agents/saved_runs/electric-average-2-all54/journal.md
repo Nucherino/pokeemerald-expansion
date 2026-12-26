@@ -63,3 +63,11 @@
 - [8:57, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [8:57, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: AMPHAROS:52 DEDENNE:50 GALVANTULA:50 TADBULB:48 MANECTRIC:48 BOLTUND:54.
 - [8:58, 7 badges, MossdeepCity_PokemonCenter_1F] [Mossdeep Gym] Mind Badge (7 badges) won vs Tate&Liza (auto, 22 turns). Team all healthy after PC heal. Next: Mossdeep story / Sootopolis or Victory Road per state. Team: Boltund L54, Amph L52, Dedenne L50, Galvantula L50, Tadbulb L48, Manectric L48.
+- [9:07, 7 badges, MossdeepCity_PokemonCenter_1F] [Mossdeep Space Center] Helped Steven vs Maxie (Team Magma defeated, Groudon fuel abandoned). Boltund now L55 (learned Play Rough, replaced Dig). Lost Boltund in fight, healed. Next: Steven's house in Mossdeep for gift.
+- [9:14, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [9:32, 7 badges, MossdeepCity_PokemonCenter_1F] [9:32, Mossdeep] Seafloor Cavern done: Archie beaten (auto). Steven gave HM08 Dive. Next: Dive Route 126 -> Sootopolis, Wallace in Cave of Origin. Note: `go` to SeafloorCavern_Room9 pushed/removed boulders and got stuck fighting; watch for it.
+- [9:41, 7 badges, Underwater_Route126] (auto) Caught: CHINCHOU:26. Party: TADBULB:50 DEDENNE:53 GALVANTULA:52 AMPHAROS:55 MANECTRIC:50 BOLTUND:57.
+- [9:43, 7 badges, SootopolisCity_PokemonCenter_1F] [9:43, 7 badges, SootopolisCity_PokemonCenter_1F] Reached Sootopolis by Dive via Route 126 (healed, saved). Caught Chinchou (Electric/Water, in PC BOX1). Next: find Wallace in Cave of Origin (Sootopolis area).
+- [9:46, 7 badges, CaveOfOrigin_B1F] [9:46, 7 badges, CaveOfOrigin_B1F] Wallace met (answered quiz: said Sky Pillar). Trials: 0 of 3. Next: Rotom waiting on Route 110 (trial 1). Sootopolis gym locked (Juan) until story progresses.
+- [9:48, 7 badges, CaveOfOrigin_1F] (auto) Caught: PIKACHU:49. Party: MANECTRIC:51 DEDENNE:53 GALVANTULA:52 AMPHAROS:55 TADBULB:51 BOLTUND:57.
+- [10:12, 7 badges, Route110] [10:20] Trial 1 passed (Rotom, got Zap Plate + Master Ball; Rotom in PC). Trial 2: Eelektross at New Mauville (Route 110 area). Keep Master Ball for legends.

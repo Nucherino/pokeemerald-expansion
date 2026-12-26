@@ -1,8 +1,11 @@
-# Agent reports, Dec 26 00:09
+# Agent reports, Dec 26 00:24
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (0)
+## Bugs (1)
+
+### electric-average-2-all54 (7 badges, playing)
+- **9:43 SootopolisCity_PokemonCenter_1F**: In the Sootopolis Pokémon Center the mentor speaks as "LT. SURGE" (a Kanto gym leader name, not in Hoenn) and says "Good luck!" with a TM66 Energy Ball; the name looks like a text mix-up.
 
 ## Issues (7)
 
@@ -61,10 +64,11 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:40 RustboroCity_Gym**: Start menu (the list POKéDEX, POKéMON, BAG, Aaa, SAVE, OPTION): the cursor stays where it was last time, so a blind "START + DOWN + A" opened OPTION and a later press went to SAVE instead of POKéMON. The labels are also unclear: "Aaa" is the trainer card but nothing says so. Change: label it "TRAINER" or "CARD", and put the cursor on POKéMON or show a short icon beside each entry. The party screen itself is clear: HP bars, status tags and the "Choose a POKéMON" line read well.
 - **6:39 FortreeCity_Gym**: Start menu: SAVE and OPTION sit right under POKéNAV and Aaa, with no label on the QUESTS entry; it only opens with SELECT inside the menu, and I pressed A on SAVE by accident and got a save prompt. Suggest a visible QUESTS entry in the list, and a Yes/No default of NO on the save prompt.
 
-## Lost, and asked for help (14)
+## Lost, and asked for help (17)
 
 ### electric-average-0-all54 (7 badges, playing)
 - **5:22 PetalburgCity_PokemonCenter_1F**: Norman's Petalburg gym: Spinda, Vigoroth, Kecleon, Linoone, Slaking. Our all-electric team lost. What is the best way to beat Slaking and Kecleon?
+- **9:33 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern, four rival Brendan-looking objects sit in a row on the shore at y=4 (they are the submarine, interact says SUBMARINE EXPLORER 1); the water pool is enclosed and no Team Aqua trainer is visible. How do I proceed?
 
 ### electric-average-1-all54 (7 badges, playing)
 - **0:06 Route103**: Next says meet Prof Birch's child on Route 103 north of Oldale, but no rival appears at the places I walked (north grass, Oldale side, near the boy 1 and the wild Electrike). Where exactly does the rival trigger?
@@ -76,6 +80,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:05 Route109**: Petalburg Gym door (7,105) is blocked when I walk up to it; Norman's gym won't open. Quest log says 'Earn your fifth BADGE. Your father's GYM is in PETALBURG.' What story step unlocks it?
 - **6:40 RustboroCity_PokemonCenter_1F**: The quest log says TEAM AQUA has taken over the WEATHER INSTITUTE on ROUTE 119, but I cleared its 1F grunts and the Next line has not changed. I need to know what the next story step is.
 - **9:11 Underwater_Route128**: Seafloor Cavern (Underwater_SeafloorCavern) is a tiny pool with a submarine (four 'rival brendan' sprites in a row) blocking the only way; the quest log still says to dive to Seafloor Cavern. How do I progress?
+- **10:11 Route110**: New Mauville: the door from NewMauville_Entrance to NewMauville_Inside says 'The door is locked' and there is no way on foot or Surf; how is it opened to reach Eelektross and the Sky Pillar trials?
+- **10:14 MauvilleCity**: Wattson is not in Mauville Gym (went to 5,2 inside, nobody) nor in Mauville City outside; where is Wattson standing so I can get the BASEMENT KEY for New Mauville's locked door?
 
 ### electric-average-2-all54 (7 badges, playing)
 - **1:45 Route116**: After beating Roxanne, Team Aqua stole Devon's goods and the thief fled east along Route 116, but the road east (door at 65,10 and Verdanturf/Route 117) says it needs a field move I don't have. Where does the story go next?

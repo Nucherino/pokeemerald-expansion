@@ -51,3 +51,7 @@
 - [8:59, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [8:59, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: BOLTUND:55 LUXRAY:54 MANECTRIC:47 ROTOM:50 AMPHAROS:47 DEDENNE:53.
 - [9:00, 7 badges, MossdeepCity_Gym] Badge 7 (Mind) won vs Tate & Liza in Mossdeep Gym. Got TM45 Calm Mind. Party: Boltund L55, Luxray L54, Rotom L50 (Discharge replaced Thunder Wave), Manectric, Ampharos, Dedenne. Next: Captain Stern at Slateport harbor / Mossdeep sea route; PC ui report pending (open PC boxes in a Pokemon Center).
+- [9:08, 7 badges, MossdeepCity_SpaceCenter_2F] [9:10, 7 badges, MossdeepCity_SpaceCenter_2F] Helped Steven vs Maxie/Tabitha at Space Center (Maxie retreated, Steven gives thanks; he lives on the island in Mossdeep). Rotom carried (Levitate = Ground immune). Next: Steven's gift at his house, then Captain Stern / sea route.
+- [9:09, 7 badges, MossdeepCity_StevensHouse] [9:10] Got HM08 Dive from Steven (Mossdeep house). Healed at Mossdeep Center. Next: Sootopolis Gym (badge 8) via Surf routes.
+- [9:13, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [9:32, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).

@@ -1,1 +1,2 @@
 - [5:22, 4 badges, PetalburgCity_PokemonCenter_1F] Norman's Petalburg gym: Spinda, Vigoroth, Kecleon, Linoone, Slaking. Our all-electric team lost. What is the best way to beat Slaking and Kecleon?
+- [9:33, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern, four rival Brendan-looking objects sit in a row on the shore at y=4 (they are the submarine, interact says SUBMARINE EXPLORER 1); the water pool is enclosed and no Team Aqua trainer is visible. How do I proceed?
