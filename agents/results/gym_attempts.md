@@ -14,6 +14,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 2 | 1.7 | 0.7 | 15.7 |
 | WINONA | 3 | 1 | 1.7 | 2.0 | 14.7 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 1.0 | 4.3 |
+| JUAN | 3 | 2 | 1.0 | -0.5 | 8.0 |
 
 ## bug-average-0-r3x54
 
@@ -41,6 +42,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-3 above; before: 3 wild, 30 trainers, 67 min)
   - CRUSTLE:42 SCOLIPEDE:47 BUTTERFREE:46 MASQUERAIN:45 VESPIQUEN:47 BEAUTIFLY:45
   - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (-5 above; before: 6 wild, 24 trainers, 64 min)
+  - CRUSTLE:47 SCOLIPEDE:52 BUTTERFREE:52 MASQUERAIN:50 VESPIQUEN:52 BEAUTIFLY:50
+  - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
 
 ## bug-average-1-r3x54
 
@@ -74,6 +78,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+4 above; before: 5 wild, 46 trainers, 88 min)
   - DUSTOX:54 DUSTOX:51 BUTTERFREE:49 CHARJABUG:51 BEAUTIFLY:50 MASQUERAIN:50
   - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+4 above; before: 10 wild, 31 trainers, 83 min)
+  - DUSTOX:56 BUTTERFREE:55 CHARJABUG:56 BEAUTIFLY:55 DUSTOX:61 PINSIR:56
+  - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
 
 ## bug-average-2-r3x54
 
@@ -104,3 +111,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+2 above; before: 5 wild, 29 trainers, 70 min)
   - MASQUERAIN:52 SCOLIPEDE:42 BUTTERFREE:48 BUTTERFREE:48 VOLCARONA:46 CHARJABUG:45
   - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: lost** (+0 above; before: 7 wild, 29 trainers, 74 min)
+  - ARMALDO:52 BUTTERFREE:52 MASQUERAIN:57 VOLCARONA:51 BUTTERFREE:52 PINSIR:50
+  - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57

@@ -1,15 +1,21 @@
-# Agent reports, Dec 26 11:35
+# Agent reports, Dec 26 11:50
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (1)
+## Bugs (2)
 
-### bug-average-0-r3x54 (7 badges, playing)
+### bug-average-0-r3x54 (8 badges, playing)
 - **3:08 PetalburgCity_PokemonCenter_1F**: Petalburg Gym is soft-locked as far as I can see: the Gym guide says the doors open when you beat the waiting trainers, but the entrance room's two doors (left SPEED ROOM at 1,105 and right ACCURACY ROOM at 7,105) stay locked, and the trainers (MARY, RANDALL, PARKER, ALEXIA, GEORGE, JODY, BERKE) are out of reach, so Norman can't be reached. I tried the open room, talked to the man there (no battle), and tried both doors. Mentor Bugsy's Bug Buzz TM was taken first.
 
-## Issues (2)
+### bug-average-2-r3x54 (7 badges, playing)
+- **7:48 SkyPillar_Top**: At the top of Sky Pillar (SkyPillar_Top) a wild GENESECT stood at about (14,7). I used catch with a Master Ball; the message said "The awakened GENESECT set off..." and it vanished from the map with no battle and no ball thrown. The quest log now says "The storm is not over". Tried: walked back up to the spot, no Genesect visible. Unclear whether it is meant to return or is lost.
 
-### bug-average-1-r3x54 (7 badges, playing)
+## Issues (3)
+
+### bug-average-0-r3x54 (8 badges, playing)
+- **6:44 MossdeepCity_PokemonCenter_1F**: Wallace's Sky Pillar trial guardian, the wild Armaldo (Lv50, shown as "aura flared", in Mossdeep City at (51,16) in the rain), is far stronger than its level. Its Crush Claw did 106 damage to a 153 HP Masquerain, and one Rock Blast one-shot a full-HP Beautifly (139 HP) and a 156 HP Vespiquen went down in about 2 hits. It also uses Protect every other turn, so a Flying sweep takes many turns. Four Flying-type attackers all fell with Armaldo at about 60-85%. Please check its stats or the trial scaling; right now the trial is a wall for a team of Lv46-51 bugs.
+
+### bug-average-1-r3x54 (8 badges, playing)
 - **0:43 PetalburgCity_PokemonCenter_1F**: Roxanne's Gym as a Bug monotype: Rock Throw is 2x on every Bug Pokémon and Bug moves are resisted by Rock/Ground, so Geodude-Nosepass-Amaura wiped four Bug mons (Grubbin, Butterfree, Dustox, Surskit) with no fair counter. Only Water Gun / Mud Slap really hurt. Maybe show an earlier path to a Ground or Water Bug (Nincada, Surskit) or ease Amaura's Rock Throw.
 
 ### bug-average-2-r3x54 (7 badges, playing)
@@ -17,9 +23,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (18)
+## Reviews (20)
 
-### bug-average-0-r3x54 (7 badges, playing)
+### bug-average-0-r3x54 (8 badges, playing)
 - **1:04 RustboroCity_Gym**: 6/10. The Bug-only rule makes every rock and ground foe a real threat: Roxanne's Rock Throw and Rock Tomb hit our Bug/Poison and Bug/Psychic team for double damage, and I lost a Venipede to a Nosepass it should have outlasted. Winning took Butterfree's Psybeam, then Dustox's Confusion, which felt good, but only after switching out of several bad trades. The team looks nice (Butterfree, Dustox, Beautifly) and the Stone Badge boost is welcome, though our mid-level Bug moves are thin against Rock, so the Gym felt like a puzzle of switching rather than a fight we could simply win. The Petalburg Pokémon Center and the Route 104 trainers were a fair pace, and the Exp. Share kept the whole team levelling together.
 - **1:27 DewfordTown_Gym**: 6/10. The early Bug monotype is fun: Venipede, Dustox and Butterfree carry you well, and the Exp. Share keeps the whole team levelling. Brawly's gym was easy at about L19 with Flying and Psychic moves, so the second badge felt light next to the Rustboro fight. May's Corvisquire at Rustboro hit hard (Pluck took out Beautifly and Venipede in two turns), which felt fair for a rival but made the Flying-type rival a tough spike. The boat trip to Dewford through Briney's house was a little confusing to find (he moves about the house, so you must chase him).
 - **2:08 MauvilleCity_Gym**: 8/10 for the Dynamo Badge: the all-Bug team is strong enough that the gyms are won by type and level, and Wattson's rigged-door gym with its trainers was a fun detour. The Mauville gym trainers hit hard enough that two of my Pokémon fainted before the leader, so a heal before the trainer line matters. Wally's and May's rival fights are good story beats, and Bugsy's Totem Den and Petalburg Woods guardian give a sense of a wider world. The one thing I'd like is a clearer hint of which trainers on a gym route will hit hard.
@@ -27,14 +33,16 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:17 PetalburgCity_WallysHouse**: 8/10. The bug-only run is a real pleasure: Butterfree, Dustox, Scolipede, Beautifly, Vespiquen and Masquerain look distinct and feel like a team, and Wattson's and Flannery's gyms were fun puzzles with good variety. The stretch from Route 111 to Lavaridge dragged a little: several trainers in a row (Jace's Ponyta, Eli's Houndoom, Gerald's Kecleon) wiped Butterfree and Dustox, so I had to back off and heal, and the grind to keep up with leaders who carry Normal/Fire coverage was slow. Norman's team (Spinda, Vigoroth, Kecleon, Linoone, Slaking) was long: 27 turns and four of my six fainted, so the boss felt strong but fair. The team felt powerful when levelled up, though Bug-types struggle against Normal and Fire coverage in mid-game; Wally's Surf HM and the Balance Badge came as a satisfying payoff.
 - **4:37 FortreeCity_Gym**: 8/10. Since the last badge: the Route 119 rival fight and Winona's gym were tense and rewarding, and the Feather Badge plus Brave Bird feel like a real payoff. Dragging points were the repeated losses to May and Winona, which are hard to see coming for a Bug team, and the long grinding to level 40+ before the gym. The team felt powerful against Winona once I used the right type coverage: Rock Tomb, Rock Slide and Power Gem beat her Flying/Water Pokémon, while Bug moves are resisted by Flying and Water. Bug-type variety is thin against Flying bosses, so the Monotype rules make the Fortree gym harder than it should be.
 - **5:48 MossdeepCity_Gym**: 8/10 for the Mossdeep twins: Tate and Liza's Psychic team (Claydol, Medicham, Grumpig, Gardevoir, Lunatone, Solrock) hit hard, and as a Bug player the Psychic matchups are the team's weak spot, so the fight felt like a real test rather than a walk. The double battle with the mind-reading gimmick is a fun touch. Healing at the Mossdeep Center right before the leaders made the difference; the team felt powerful but not invincible against the bosses.
+- **6:58 SootopolisCity_PokemonCenter_1F**: 6/10 for the Hoenn stretch so far: the story beats (Maxie and Archie once the weather settles, Wallace's trial and HM Waterfall, Juan's gym with the Rain Badge and Hydro Pump) land well and Sootopolis feels earned. Juan's gym was a real fight: Lanturn L54 and a team of L54-57 water types knocked out four of my six Bug-types, so a Bug-only team lags the level curve here and I had to lean on auto. The legendary-trial requirement for the League is a fair extra hurdle, but the Sky Pillar guardian Armaldo, which only a Master Ball could pass, felt like a wall rather than a challenge. Fun and coherent overall, and the monotype constraint still rewards play, but the mid-late difficulty spikes hurt.
 
-### bug-average-1-r3x54 (7 badges, playing)
+### bug-average-1-r3x54 (8 badges, playing)
 - **1:11 RustboroCity_Gym**: 8/10: the first stretch was fun. Catching bug wilds in Petalburg Woods (Silcoon, Cascoon, Nincada) and watching them evolve kept the team growing, and the monotype pool felt varied enough. Roxanne's team was beatable with Water Pulse, and the gym felt like a real test: the Rock types hit hard, so the team felt strong only once I had water coverage and a few levels. Dragging moments: Surskit (fragile, low HP) kept fainting in the woods and I had to heal back and forth to Petalburg. Confusing: grinding is slow without a second item stock, and the Rock Tomb TM is hard to use for bug types.
 - **2:08 MauvilleCity_Gym**: 8/10. Monotype bug team is fun: Butterfree, Beautifly, Dustox and Masquerain all feel strong and the levels climb quickly from wild and trainer fights. The Mauville gym with its rigged doors and puzzle trainers was a nice change of pace. Team Aqua at the Oceanic Museum and Archie's speech gave the story some weight. Bosses felt manageable with a team of six bug types, though Dustox needed a Pokémon Center visit after each boss fight. Repeated double battles with trainers were a bit of a slog.
 - **3:02 LavaridgeTown_Gym_1F**: 6/10 for the Heat Badge fight: Flannery's team (Magby, Vulpix, Numel, Slugma, Torkoal L35) is brutal for an all-bug team, and five of six of mine fainted before it fell, so it felt more like attrition than skill. Still, the bug-type matchup puzzles are fun, and the route from Fallarbor to Lavaridge with trainers and the Mt Chimney Team Magma stop gave good story rhythm. Maxie was an easy win while Flannery was much harder, so the boss difficulty feels uneven. Fire gyms need Water/Rock coverage that a pure-bug team only partly has, and it's a shame a Fire/Bug catch (Sizzlipede) had to sit in the PC because the party was full.
 - **4:07 PetalburgCity_WallysHouse**: 8/10. The bug-only challenge gives a real identity to the run: Dustox, Butterfree, Masquerain and Beautifly are all fun to build around, and Overheat/Surf/Bug Buzz feel like a proper team. Dragging parts: the grind between Lavaridge and Petalburg, where a Norman rematch failed twice because our bugs were too low level, and the trainer-card/Options hunt for info. Norman's team (Slaking with Facade, Kecleon, Linoone with Belly Drum) was the hardest fight so far; it felt fair once we brought the team up to 38-40 and used X items turn by turn. The team felt powerful enough, but bug-types with few strong STAB moves (Bug Buzz PP runs out fast) make bosses a grind of PP management.
 - **5:20 FortreeCity_Gym**: 8/10. The Route 119-120 stretch was fun: Team Aqua and Magma beats, the Steven Devon Scope reveal, May's rival fight, and a Winona fight that felt like a real test. Our bugs are strong against Winona's Flying types only with Electric/Rock backup, so the Feather Badge was a close one (3 Pokémon fainted). The team felt powerful: Dustox and Masquerain carry it, and Brave Bird/Bug Buzz/Giga Drain give variety. Things that dragged: the trainer walk-through on Route 120 and the many trainer lines that cost a lot of time, and the Castform gift that went straight to PC as a non-bug (a waste of a trade slot for the story).
 - **6:50 MossdeepCity_Gym**: 8/10 for the Mind Badge: the twin double battle was fun, the Psychic gym's trainers gave good variety, and our all-Bug team hit hard enough that the leaders went down in 8 turns. Dustox ran short on PP (Bug Buzz down to 2-3), so a PP Up or Max Ether before gyms is a must. Bosses felt fair for a team at L50+; the maze-sweep layout makes the gym long but readable. The heal tool walked me away from a boss mid-approach, which was confusing, though the state stayed fine.
+- **8:20 SootopolisCity_PokemonCenter_1F**: 8/10 for the Hoenn route so far with an all-Bug team: the Sky Pillar trials (Vespiquen, Pinsir, Armaldo) are a fun, distinct side quest and each guardian feels like a real boss. The story beats (Maxie/Archie at Space Center, Seafloor Cavern, Wallace at Cave of Origin) keep the momentum up. Juan's gym was a good test: Lanturn/Whiscash/Walrein/Kingdra ran through a bug team, but four of six fainted, so it is a tough fight for a type-restricted team. Armaldo's Protect alternation and Rock Blast made the third trial the hardest fight so far, and a Master Ball was the only sure way through it. Overall fun and well-paced, though the Sootopolis gate and legendary requirements are not clearly signposted.
 
 ### bug-average-2-r3x54 (7 badges, playing)
 - **1:48 DewfordTown_Gym**: 8/10 Bug-only team felt strong early: Psybeam and Gust carry well, and the Dewford Gym trainers fell in 1-4 turns. The Rustboro Rock Tomb loss at L13 was a fair lesson, and the Route 116 wild catches gave a quick roster. Brawly was easy with Psychic and Flying types, which suggests Badge 2 comes a bit under-levelled for this stage. The story flow (Briney boat, letter delivery, POKéNAV call) felt pleasant and was clear.
@@ -45,12 +53,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (7)
 
-### bug-average-0-r3x54 (7 badges, playing)
+### bug-average-0-r3x54 (8 badges, playing)
 - **1:04 RustboroCity_Gym**: Start menu: the Trainer Card entry is labelled with the player's name ("Aaa") instead of "TRAINER" or "CARD", so a new player can't tell what it opens. There is no DexNav entry here, only POKéDEX, so the screen I was asked to check isn't where the brief says. Change: label it "TRAINER CARD" and add the QUESTS hint, which is already shown at the top-left, as a plain menu item.
 - **3:17 PetalburgCity_WallysHouse**: Start menu: the list is clear and readable, but the "Aaa" entry (the trainer card) gives no hint of what it opens, so I had to guess; a label like "Trainer" or the trainer's icon would help. The QUESTS hint pops up at the top-left in a separate small box that overlaps nothing but is easy to miss; showing it as a labelled menu entry would be clearer. Otherwise the layout is clean and the white and dark text matches the style.
 - **4:37 FortreeCity_Gym**: Start menu: the entry for the Trainer Card is labelled with the player's name ("Aaa") instead of "TRAINER" or "CARD", so it is easy to miss what it opens. The list is also plain text with no icons, and the Quests entry only shows as a hint in the top-left corner. Change: label the entry "TRAINER" or "CARD" and add small icons (Pokédex, Pokémon, Bag, etc.) so the menu scans faster.
 
-### bug-average-1-r3x54 (7 badges, playing)
+### bug-average-1-r3x54 (8 badges, playing)
 - **2:08 MauvilleCity_Gym**: In the gym and the Mauville entrance, the trainer dialogue and "Dustox and Dustox" battle intros are long; the battle menu lists moves with PP but not type effectiveness. A quick type-advantage hint on the move menu would help a monotype player choose faster.
 - **4:07 PetalburgCity_WallysHouse**: Start menu: the trainer card is opened by the player's own name ("Aaa") sitting between POKéNAV and SAVE, so nothing says TRAINER or CARD and a player has to guess. The cursor also lands in odd places (DOWN x4 from SAVE opened the bag). Change: label the entry "TRAINER" or "CARD" with a small icon, and keep the cursor on the last item used. The PokéNav screen itself reads well: clear tabs, a short description line at the bottom.
 
@@ -58,9 +66,19 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:22 FortreeCity_Gym**: Move-learn screen during battle: when a Pokémon wants a new move, the prompt says to use `keys` with A on the move to forget, DOWN to move the cursor, and 'the fifth line is the new move', which is hard to see from the screen. The game should show the list of current moves plus the new move on screen with the cursor visible, and a clear 'Forget / Don't learn' prompt, like the modern Emerald move screen but with a highlight on the new move.
 - **6:36 MossdeepCity_Gym**: The Pokémon party/summary screen gives no quick sense of which Pokémon are fainted versus low; a clearer HP bar colour or a fainted marker in the battle-select list would save time when picking who to heal or switch in.
 
-## Lost, and asked for help (2)
+## Lost, and asked for help (8)
 
-### bug-average-0-r3x54 (7 badges, playing)
+### bug-average-0-r3x54 (8 badges, playing)
 - **3:07 PetalburgCity_Gym**: Petalburg Gym: the locked doors at the bottom room (speed room and accuracy room doors) stay shut and the trainers MARY, RANDALL, PARKER, ALEXIA, GEORGE, JODY, BERKE are out of reach, so Norman cannot be reached.
 - **6:10 Underwater_SeafloorCavern**: Underwater_SeafloorCavern: a small dead-end underwater room with the stolen Aqua submarine hull blocking the top; I dove from Route 128 (Dive) and cannot find how to pass the hull or where Team Aqua's entrance is.
+- **6:44 MossdeepCity_PokemonCenter_1F**: Wallace's Sky Pillar trial guardian Armaldo in Mossdeep City (wild, in rain, aura flared) one-shots my Flying Pokemon; how do I beat it, or is it meant to be a trial to skip with a different team?
+- **6:50 SootopolisCity_PokemonCenter_1F**: After the Sky Pillar Genesect scene, the quest log says go back to Sootopolis City for the storm; I am not sure what to do there next.
+- **7:12 SkyPillar_1F**: Sky Pillar top floors have cracked floors that need a MACH BIKE at full speed; where do I get a Mach Bike in this hack?
+
+### bug-average-1-r3x54 (8 badges, playing)
+- **8:03 MossdeepCity_SpaceCenter_1F**: Where is the Armaldo guardian for the Sky Pillar trial (quest says ARMALDO waiting in MossdeepCity)? I checked the Mossdeep town map, Space Center 1F; no obvious Armaldo person.
+- **8:25 CaveOfOrigin_B1F**: Where is the legendary Pokémon in the Cave of Origin (Sootopolis) B1F? The quest log says one rests there, but I see no Pokémon on the B1F map after Wallace's quiz.
+
+### bug-average-2-r3x54 (7 badges, playing)
+- **7:30 MossdeepCity_SpaceCenter_1F**: Wallace says the Armaldo trial guardian is waiting in Mossdeep City, but I cannot find an Armaldo in Mossdeep (Pokemon Center, Space Center, city streets checked). Where exactly is the Armaldo guardian?
 

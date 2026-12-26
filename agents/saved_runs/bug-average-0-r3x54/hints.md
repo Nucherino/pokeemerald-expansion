@@ -1,2 +1,5 @@
 - [3:07, 4 badges, PetalburgCity_Gym] Petalburg Gym: the locked doors at the bottom room (speed room and accuracy room doors) stay shut and the trainers MARY, RANDALL, PARKER, ALEXIA, GEORGE, JODY, BERKE are out of reach, so Norman cannot be reached.
 - [6:10, 7 badges, Underwater_SeafloorCavern] Underwater_SeafloorCavern: a small dead-end underwater room with the stolen Aqua submarine hull blocking the top; I dove from Route 128 (Dive) and cannot find how to pass the hull or where Team Aqua's entrance is.
+- [6:44, 7 badges, MossdeepCity_PokemonCenter_1F] Wallace's Sky Pillar trial guardian Armaldo in Mossdeep City (wild, in rain, aura flared) one-shots my Flying Pokemon; how do I beat it, or is it meant to be a trial to skip with a different team?
+- [6:50, 7 badges, SootopolisCity_PokemonCenter_1F] After the Sky Pillar Genesect scene, the quest log says go back to Sootopolis City for the storm; I am not sure what to do there next.
+- [7:12, 8 badges, SkyPillar_1F] Sky Pillar top floors have cracked floors that need a MACH BIKE at full speed; where do I get a Mach Bike in this hack?
