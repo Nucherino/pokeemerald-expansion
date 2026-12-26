@@ -13,7 +13,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 0 | 3.0 | 1.3 | 15.7 |
 | NORMAN | 3 | 2 | 1.7 | 2.7 | 12.3 |
 | WINONA | 3 | 2 | 1.3 | -0.7 | 9.3 |
-| TATE_AND_LIZA | 3 | 1 | 1.0 | 2.0 | 5.0 |
+| TATE_AND_LIZA | 3 | 1 | 2.3 | 2.3 | 12.0 |
+| JUAN | 1 | 0 | 2.0 | 5.0 | 47.0 |
 
 ## fire-average-0-r2x54
 
@@ -50,6 +51,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+2 above; before: 5 wild, 31 trainers, 72 min)
   - CHARIZARD:53 VULPIX:47 DARMANITAN_STANDARD:45 TALONFLAME:45 RAPIDASH:45 GROWLITHE:43
   - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **JUAN, try 1: lost** (+4 above; before: 14 wild, 26 trainers, 102 min)
+  - CHARIZARD:60 VULPIX:51 DARMANITAN_STANDARD:52 TALONFLAME:51 RAPIDASH:52 GROWLITHE:50
+  - against CORSOLA:48 CLAMPERL:46 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **JUAN, try 2: won** (+5 above; before: 33 wild, 0 trainers, 20 min)
+  - DARMANITAN_STANDARD:54 TALONFLAME:52 GROWLITHE:52 CHARIZARD:61 RAPIDASH:53 SCOVILLAIN:51
+  - against CORSOLA:48 CLAMPERL:46 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
 
 ## fire-average-1-r2x54
 
@@ -85,6 +92,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 - **TATE_AND_LIZA, try 1: lost** (+1 above; before: 13 wild, 33 trainers, 111 min)
   - DELPHOX:49 NINETALES:49 TURTONATOR:46 ARCANINE:46 PANSEAR:44 TYPHLOSION:52
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **TATE_AND_LIZA, try 2: won** (+1 above; before: 0 wild, 0 trainers, 9 min)
+  - DELPHOX:49 NINETALES:50 TURTONATOR:47 ARCANINE:46 TYPHLOSION:52 PANSEAR:45
   - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
 
 ## fire-average-2-r2x54
@@ -130,4 +140,10 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
 - **TATE_AND_LIZA, try 2: lost** (-1 above; before: 4 wild, 0 trainers, 8 min)
   - VULPIX:49 GROWLITHE:44 DELPHOX:50 BLAZIKEN:50 TALONFLAME:46 CINDERACE:45
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **TATE_AND_LIZA, try 3: lost** (+2 above; before: 2 wild, 34 trainers, 47 min)
+  - TALONFLAME:50 GROWLITHE:47 DELPHOX:53 BLAZIKEN:52 VULPIX:52 CINDERACE:48
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **TATE_AND_LIZA, try 4: won** (+4 above; before: 9 wild, 0 trainers, 16 min)
+  - DELPHOX:55 GROWLITHE:49 TALONFLAME:51 BLAZIKEN:53 VULPIX:53 CINDERACE:50
   - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51

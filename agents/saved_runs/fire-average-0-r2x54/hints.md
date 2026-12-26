@@ -1,0 +1,2 @@
+- [7:39, 7 badges, Underwater_SootopolisCity] Quest says find WALLACE in the CAVE OF ORIGIN, but no route from Sootopolis City reaches it; Sootopolis gym is shut and the underwater Sootopolis map is a dead end. Where is the Cave of Origin entrance?
+- [8:09, 7 badges, SootopolisCity] In Sootopolis City the Gym door (31,32) sits on a shore across water; go can't route there and no Pokemon knows Surf. Which badge or step lets me Surf there (Juan's Rain Badge?) and is the gym reachable another way?
