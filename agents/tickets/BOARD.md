@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Open (54)
+## Open (57)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -40,6 +40,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-020](ANI-020-power-gem-the-gems-never-visibly-hit-and.md) | animation | Power Gem: the gems never visibly hit, and the target does not react | 13 | normal | **yes** |
 | [ANI-023](ANI-023-zen-headbutt-two-seconds-of-a-purple-bal.md) | animation | Zen Headbutt: two seconds of a purple ball sitting on the user | 13 | normal | **yes** |
 | [TLS-060](TLS-060-a-trip-to-tate-and-liza-can-still-take-o.md) | tools | A trip to Tate and Liza can still take over two minutes (TLS-038 left over) | 13 | small |  |
+| [TLS-062](TLS-062-small-faults-of-the-players-tools-from-r.md) | tools | Small faults of the players' tools from round 2: catch with no name takes any type, braille signs print as garbage, dropped or doubled battle lines | 12 | normal |  |
 | [TXT-015](TXT-015-team-aqua-s-thief-next-step-does-not-say.md) | text | TEAM AQUA's thief: Next Step does not say he is inside Rusturf Tunnel | 12 | small |  |
 | [TXT-017](TXT-017-next-step-does-not-say-where-aqua-s-hide.md) | text | Next Step does not say where Aqua's hideout is, or that the WAILMER leaves by itself | 12 | small |  |
 | [UI-019](UI-019-pokedex-list-mostly-rows-the-type-s-own.md) | ui | Pokedex list: mostly '----------' rows, the type's own kinds are hard to find | 12 | normal | **yes** |
@@ -50,6 +51,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-016](TXT-016-next-step-does-not-say-where-the-harbor.md) | text | Next Step does not say where the HARBOR is | 9 | small |  |
 | [UI-024](UI-024-town-map-no-key-to-its-marks-and-only-th.md) | ui | Town map: no key to its marks, and only the place under the cursor is named | 8 | normal | **yes** |
 | [TLS-058](TLS-058-go-does-not-know-the-totem-den-which-the.md) | tools | `go` does not know the TOTEM DEN, which the game's own text names (TLS-046 left over) | 5 | small |  |
+| [TLS-061](TLS-061-four-round-1-fixes-showed-their-old-faul.md) | tools | Four round-1 fixes showed their old fault again late in round 2: Bought 0 TM, heal flies far, a wandering grunt, go(MAY) to her house | 5 | normal |  |
 | [TXT-020](TXT-020-after-a-rematch-take-that-to-your-mentor.md) | text | After a rematch, 'take that to your mentor at the TOTEM DEN' does not say where it is | 5 | small |  |
 | [UI-010](UI-010-grey-out-fly-and-flash-in-the-party-menu.md) | ui | Grey out Fly and Flash in the party menu where they can't be used | 5 | small | **yes** |
 | [TLS-059](TLS-059-go-to-terracave-end-still-loops-from-rou.md) | tools | `go(to="TerraCave_End")` still loops from Route 118 (TLS-044 did not hold) | 4 | small |  |
@@ -59,6 +61,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [SPR-007](SPR-007-alternatives-for-the-looks-of-noctowl-az.md) | sprites | Alternatives for the looks of Noctowl, Azumarill, Banette, Emolga | 2 | normal | **yes** |
 | [SPR-008](SPR-008-alternatives-for-the-looks-of-nidorina-l.md) | sprites | Alternatives for the looks of Nidorina, Liepard, Grumpig, Machamp | 2 | normal | **yes** |
 | [SPR-009](SPR-009-alternatives-for-the-looks-of-golduck-sn.md) | sprites | Alternatives for the looks of Golduck, Snover, Coalossal, Avalugg | 2 | normal | **yes** |
+| [BUG-010](BUG-010-a-wild-pokemon-on-victory-road-shares-th.md) | bugs | A wild Pokemon on Victory Road shares the player's tile and no battle starts | 1 | normal |  |
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
 
 ## Done (103)

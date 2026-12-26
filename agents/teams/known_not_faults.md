@@ -27,3 +27,18 @@ Checked in the round of 54 games (Dec 26):
 - Mega Glalie's Body Slam super effective on Venusaur (Refrigerate). Ghost not very effective on Pawniard (Dark/Steel). A wild Hoothoot that is Ghost/Flying: the hack's retype.
 - "Only New Game" on the title screen after the credits: the SELECT shortcut's screen; START gives Continue, and both saves are whole.
 - "Ten Ultra Balls bought in Mossdeep vanished" (steel): the player threw all ten at a wild Steelix in the session before; the next session did not know.
+
+Checked in round 2 (tag r2x54, Dec 26):
+
+- "Heat (or Stone) Badge missing, Roxanne already beaten": both games had won the Stone Badge earlier; three Badges included it.
+- The Desert Ruins, Island Cave and Ancient Tomb doors shut: the Sealed Chamber opens them (8 Badges, Dig on its wall, two Pokémon; any Pokémon offers Dig). The hint is `TXT-014`, the route finder `TLS-054`.
+- "No one is left to send in" in a double battle while Pokémon are alive: the others had fainted, or the line names a second Pokémon of the same kind.
+- "Made it ineffective!": Flash Fire meeting a second fire move. Earthquake "doesn't affect" a wild Glalie: it has Levitate in this hack.
+- "My whole party was at 0 HP and the rival attacked": some were still standing. May's Route 119 fight starts as you walk past, healed or not.
+- "Winona, I... I lost!" before Winona is fought: a Gym trainer's defeat line. "Let me borrow your (name)": Emerald's line.
+- Wally's catching lesson: the party reads as a Zigzagoon, and the Pokémon he catches is not yours.
+- A nickname of many A's: the player pressed A on the naming screen.
+- A catch taking another Pokémon than the one in view: `catch` without a name goes for the nearest wild one.
+- "Money: -¥..." after a loss: the tool's line for money lost.
+- Two Aqua grunts in the Aqua Hideout who will not fight, and the Wailmer east of Lilycove (drawn in the map, so `look` lists no one): story gates.
+- "Come back tomorrow" but another rematch works at once: once a day is per Leader.
