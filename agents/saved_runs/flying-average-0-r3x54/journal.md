@@ -96,3 +96,18 @@
 - [9:12, 8 badges, Route111] Mistake: used the LAST MASTER BALL on a wild Mandibuzz (weaken=false) by accident. Don't Master Ball non-legends. Legend 3 of 3 must be caught with a normal ball after weakening (or the Regi trio via ball). Mandibuzz is in PC Box1.
 - [9:31, 8 badges, LavaridgeTown_PokemonCenter_1F] [9:31, 8 badges, DesertRuins] Fought wild Moltres Lv51 (legend 3). Not caught: Brave Bird KO'd it (fainted) after Roost healed it; Great Balls were never thrown at a weakened target. Quest now says Victory Road opens (3 legends counted). Next: Ever Grande City, Victory Road, then League. Heal at Pokemon Center first. Master Balls: 0 left (one used by accident on Mandibuzz).
 - [9:39, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to WALLY_VR_1: ORICORIO_BAILE:62 KILOWATTREL:62 SWELLOW:62 SWABLU:62 CRAMORANT:62 NOCTOWL:64. Party: CORVIKNIGHT:66 NOCTOWL:64 NOIVERN:62 HAWLUCHA:64 PIDGEOT:60 TOGEKISS:63.
+- [9:47, 8 badges, VictoryRoad_1F] [9:50, Victory Road] Lost Staraptor catch: used repeat=5 Pound with Togekiss and it fainted before a ball was thrown. Use catch() after weakening by single attacks, not repeat. Now heading to League hall (Mart for revives).
+- [9:47, 8 badges, VictoryRoad_1F] (auto) Caught: SQUAWKABILLY_GREEN:61. Party: HAWLUCHA:65 NOCTOWL:65 NOIVERN:63 CORVIKNIGHT:67 PIDGEOT:61 TOGEKISS:64.
+- [9:48, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:49, 8 badges, VictoryRoad_B1F] (auto) Caught: GLIGAR:61. Party: HAWLUCHA:65 NOCTOWL:65 NOIVERN:63 CORVIKNIGHT:67 PIDGEOT:61 TOGEKISS:64.
+- [10:11, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: NOCTOWL:68 PIDGEOT:64 NOIVERN:66 CORVIKNIGHT:69 HAWLUCHA:66 TOGEKISS:66. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [10:15, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:15, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: NOCTOWL:68 PIDGEOT:64 NOIVERN:67 CORVIKNIGHT:69 HAWLUCHA:67 TOGEKISS:67. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [10:19, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:20, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: NOCTOWL:68 PIDGEOT:65 NOIVERN:68 CORVIKNIGHT:70 HAWLUCHA:67 TOGEKISS:68. Theirs: BEARTIC:58 DELIBIRD:58 CLOYSTER:61 WALREIN:62 LAPRAS:62 GLALIE:65.
+- [10:22, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:23, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: NOCTOWL:69 PIDGEOT:65 NOIVERN:68 CORVIKNIGHT:70 HAWLUCHA:68 TOGEKISS:68. Theirs: DRAMPA:64 APPLETUN:64 DRAGONAIR:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71.
+- [10:26, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:27, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: NOCTOWL:69 PIDGEOT:66 NOIVERN:69 CORVIKNIGHT:71 HAWLUCHA:69 TOGEKISS:69. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71.
+- [10:30, 8 badges, EverGrandeCity_HallOfFame] [10:31, 8 badges, EverGrandeCity_HallOfFame] Took over the run. Champion reached: credits rolled after the Hall of Fame, game returned to the title screen. Party: NOCTOWL 70, PIDGEOT 66, NOIVERN 69, CORVIKNIGHT 71, HAWLUCHA 69, TOGEKISS 70. Next: continue from the saved game; postgame (rematches, Battle Frontier) is optional.
+- [10:31, 8 badges, LittlerootTown_BrendansHouse_2F] [10:31, RUN OVER] Champion reached in the Hall of Fame; credits rolled and the run's goal was met. Last session note: the game resumes at Brendan's house after the credits, which is normal Emerald behaviour.

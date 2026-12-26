@@ -1,18 +1,19 @@
-# Agent reports, Dec 26 12:35
+# Agent reports, Dec 26 12:42
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (2)
+## Bugs (3)
 
-### flying-average-0-r3x54 (8 badges, playing)
+### flying-average-0-r3x54 (8 badges, done)
 - **8:50 SealedChamber_InnerRoom**: In SEALED CHAMBER INNER ROOM, facing the back wall and pressing A, the message shows as garbled characters ("ÊÉëàì ÂçÛÌà +ÀÉßçëÎわ ßÀàì...") before the readable line "It sounded as if a door opened somewhere far away." Also, using DIG from the outer room's menu asked to escape to UNDERWATER (it moved me to 9,3 and didn't open the wall).
+- **10:11 EverGrandeCity_PokemonLeague_1F**: During a walk on Victory Road/Ever Grande, the message "Pidgeot has Mega Evolved into Mega Pidgeot!" appeared about six times in a row, and it re-triggered after each fight, with Pidgeot never fainted or changing form in between. Looks like the Mega event repeats every battle or step instead of once per battle.
 
 ### flying-average-1-r3x54 (8 badges, done)
 - **0:13 PetalburgCity_PokemonCenter_1F**: During Wally's catching tutorial in Petalburg Gym (Route 102 battle), I threw a Poké Ball at the wild Hoothoot and got "Gotcha! Hoothoot was caught!" but afterwards the Hoothoot is in neither my party (only Gligar and Hawlucha) nor the Pokémon Center PC. The Pokémon seems to have vanished.
 
 ## Issues (6)
 
-### flying-average-0-r3x54 (8 badges, playing)
+### flying-average-0-r3x54 (8 badges, done)
 - **6:29 MossdeepCity_PokemonCenter_1F**: Seafloor Cavern Room1: the tool said the boulders were a puzzle and took them off the map, so the push puzzle was skipped (Room1 and Room9 were reached without pushing). Worth checking the boulder room still works for a player who pushes them by hand.
 - **8:05 PetalburgCity_PokemonCenter_1F**: Roxanne's rematch (Rustboro) is very hard for an all-Flying team: five of six are Rock-based, Omastar's Ice Beam KOd Hawlucha in one hit (4x), and Aerodactyl's Stone Edge crits took out Noivern, Togekiss and Pidgeot. Our TMs Earthquake, Hydro Pump and Phantom Force are all 'not compatible' with every team member, so the only good counters are Steel Wing and Flying Press. Two losses in a row; consider a Ground/Water-capable flyer option or an easier rematch.
 
@@ -26,9 +27,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (22)
+## Reviews (23)
 
-### flying-average-0-r3x54 (8 badges, playing)
+### flying-average-0-r3x54 (8 badges, done)
 - **0:39 RustboroCity_Gym**: 6/10: Getting the Stone Badge felt good, but Roxanne's Nosepass and Dwebble made a Flying-only team feel weak. Rock types resist Flying and Rock Throw hits Flying 2x, so Hoothoot died to one hit and Hawlucha (Fighting/Flying) had no real Fighting move to use. The team felt strong only when Water Gun was in play. Exp Share spread the XP nicely and the healing trips in Rustboro were easy.
 - **1:16 DewfordTown_Gym**: 6/10 — Badge 2 (Knuckle, Brawly). The Flying-type challenge is fun: Flying moves hit the Fighting gym team super effectively, and the Gym trainers fell fast. The Dewford stretch felt a bit thin for a monotype run: we only have four Pokémon (Hawlucha, Hoothoot, Corvisquire, Wingull) and the flying line is small, so the team relies on a few moves. The Briney boat ride worked smoothly and the story beats (Dad call on the PokéNav) were nice. Team felt fine vs Brawly, which was not a hard boss at these levels.
 - **1:56 MauvilleCity_Gym**: 8/10: Route 110 to Mauville went quickly, with Briney, Brawly and Wattson giving three clear, readable fights. The Electric gym was a good test: Flying types are doubly weak to Electric, so Wattson's Electrike and Manectric paralyzed and hit my Hawlucha hard, and I had to rotate Pelipper, Noibat and Noctowl to find the right answers. The team felt powerful against bosses because Air Cutter, Air Slash and Extrasensory gave real coverage, though Noibat's paralysis and the rain-boosted Water Gun were both swingy. Wally's story battle in Mauville was a nice touch, and Wingull's evolution into Pelipper arrived at a good moment.
@@ -36,6 +37,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:25 PetalburgCity_WallysHouse**: 8/10. Flying-only is a fun, distinctive challenge, and wild Pokémon give big Exp so the team climbs quickly. Norman's team was a real wall on two losses, but a Fighting move (Hawlucha's Brick Break) that is super effective on all-Normal Norman made the rematch feel fair once I understood it. The Gym's Normal team hit hard (Slaking's Yawn and Facade), so the team felt strong but needed a clear counter idea. The Mart's stock (X items, Super Potion) was fine but thin for a rich player with ¥60k.
 - **5:53 MossdeepCity_Gym**: 8/10 for the Mossdeep gym: the trainers strung out before the twins are a long Psychic gauntlet (Slowking, Gardevoir, Espeon, Medicham), and Psychic hits flying types for big damage, so a monotype flyer team loses HP fast and needs a heal between rooms. The twins' double battle was a tough, satisfying fight, and Calm Mind plus the Mind Badge make a good reward. The heal-and-return loop works well, though the walk back to the Center is long.
 - **7:22 SootopolisCity_PokemonCenter_1F**: 8/10 Juan's gym was a fun, theatrical boss fight with a clear flying-themed troupe, and getting the Rain Badge after Wallace's HM handover felt like a satisfying climax. Togekiss and Corviknight both fainted against Juan's six (Crawdaunt through Kingdra, all around Lv51-54), so the gym leaders still hit hard for a flying-only team, though the auto battle carried it. The League's new requirement (three legendaries plus four Gym Leaders vouching at a rematch) is a nice story hook but is announced only in passing as a line of dialogue, so it's easy to miss.
+- **10:31 LittlerootTown_BrendansHouse_2F**: 8/10. The best part was the Elite Four and Champion run: Sidney, Phoebe, Glacia, Drake and Wallace all fell in one or two tries to a flying team at levels 65 to 71, so the team felt strong against bosses that are strong too. The worst part was the ending: the credits take dozens of button presses to get through, and the save then resumes in Brendan's house in Littleroot rather than at the Hall of Fame, which is confusing. The team's variety (Noctowl, Pidgeot, Noivern, Corviknight, Hawlucha, Togekiss) kept the Flying monotype from feeling samey, and the hall-of-fame ending itself was satisfying.
 
 ### flying-average-1-r3x54 (8 badges, done)
 - **2:27 LavaridgeTown_PokemonCenter_1F**: 8/10 after four badges. The flying-only restriction makes each gym feel like a real choice, and Gligar plus the Hawluchas carry well. Flannery was harder than expected: three of six Pokémon fainted under auto play, so Fire types hit the flyers harder than the type chart suggests. Messages like "Hawlucha did not learn Taunt" repeat during battles and clutter the screen. Maxie's team was an easy fight and the Magma storyline on Mt Chimney was a nice moment.
@@ -58,7 +60,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (11)
 
-### flying-average-0-r3x54 (8 badges, playing)
+### flying-average-0-r3x54 (8 badges, done)
 - **0:39 RustboroCity_Gym**: START menu: the entries read POKéDEX, POKéMON, BAG, then "Aaa" (the trainer name) with no clear label, then SAVE and OPTION. The trainer entry looks like a placeholder; the name or a PLAYER/TRAINER card label would be clearer. The Quests entry only shows as a hint at the top-left when SELECT is pressed, so a player can miss it.
 - **1:16 DewfordTown_Gym**: I haven't yet looked at the party/summary screen this session; will file a UI note when I next open the party screen. (Placeholder: no screen opened yet.)
 - **1:56 MauvilleCity_Gym**: The move-replace screen after a level-up ("Should another move be forgotten...") gives no visible list of the four moves with PP or power, so I had to guess the cursor position (DOWN moves it, A forgets) and then saw the result only after the fact. Show the four current moves with their power and type beside the new move, and a clear "Forget which move?" prompt, so the choice can be made on the screen itself.
@@ -77,7 +79,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Lost, and asked for help (13)
 
-### flying-average-0-r3x54 (8 badges, playing)
+### flying-average-0-r3x54 (8 badges, done)
 - **6:13 SeafloorCavern_Entrance**: At Seafloor Cavern (underwater, reached by Dive from Route 128) there is only a small room with the stolen submarine hull blocking the top; the quest log still says to find Team Aqua at the Seafloor Cavern. Where do I go next?
 - **6:39 CaveOfOrigin_B1F**: Wallace asks where LUGIA is (choices: Cave of Origin, Mt. Pyre, Sky Pillar, Don't remember) and keeps repeating the question; I don't know which place to pick to move the story on.
 - **8:59 DesertRuins**: Desert Ruins on Route 111: the door north at (8,20) is blocked by a sealed inscription; how do I reach the sleeping Regirock (legend #3)?

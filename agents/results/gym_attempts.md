@@ -21,12 +21,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | BRAWLY rematch | 3 | 3 | 1.0 | 7.7 | 0.0 |
 | FLANNERY rematch | 3 | 2 | 1.0 | 6.5 | 9.0 |
 | WINONA rematch | 3 | 2 | 1.0 | 4.0 | 3.5 |
+| SIDNEY | 3 | 3 | 1.7 | 3.7 | 10.7 |
+| PHOEBE | 3 | 3 | 1.7 | 3.3 | 0.0 |
+| GLACIA | 3 | 3 | 1.3 | 7.7 | 0.0 |
+| DRAKE | 3 | 2 | 1.3 | 2.0 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 2.7 | 0.0 |
 | WATTSON rematch | 2 | 2 | 1.0 | 7.0 | 3.0 |
-| SIDNEY | 2 | 2 | 2.0 | 5.0 | 7.5 |
-| PHOEBE | 2 | 2 | 2.0 | 5.0 | 0.0 |
-| GLACIA | 2 | 2 | 1.5 | 9.0 | 0.0 |
-| DRAKE | 2 | 1 | 1.5 | 3.5 | 0.0 |
-| WALLACE | 2 | 2 | 1.0 | 4.0 | 0.0 |
 | JUAN rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
 
 ## flying-average-0-r3x54
@@ -82,6 +82,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA rematch, try 1: won** (+5 above; before: 0 wild, 0 trainers, 1 min)
   - CORVIKNIGHT:63 NOCTOWL:61 NOIVERN:59 HAWLUCHA:60 PIDGEOT:57 TOGEKISS:60
   - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **SIDNEY, try 1: won** (+1 above; before: 17 wild, 27 trainers, 110 min)
+  - NOCTOWL:68 PIDGEOT:64 NOIVERN:66 CORVIKNIGHT:69 HAWLUCHA:66 TOGEKISS:66
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+0 above; before: 0 wild, 0 trainers, 0 min)
+  - NOCTOWL:68 PIDGEOT:64 NOIVERN:67 CORVIKNIGHT:69 HAWLUCHA:67 TOGEKISS:67
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - NOCTOWL:68 PIDGEOT:65 NOIVERN:68 CORVIKNIGHT:70 HAWLUCHA:67 TOGEKISS:68
+  - against BEARTIC:58 DELIBIRD:58 CLOYSTER:61 WALREIN:62 LAPRAS:62 GLALIE:65
+- **DRAKE, try 1: won** (-1 above; before: 0 wild, 0 trainers, 0 min)
+  - NOCTOWL:69 PIDGEOT:65 NOIVERN:68 CORVIKNIGHT:70 HAWLUCHA:68 TOGEKISS:68
+  - against DRAMPA:64 APPLETUN:64 DRAGONAIR:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71
+- **WALLACE, try 1: won** (+0 above; before: 0 wild, 0 trainers, 0 min)
+  - NOCTOWL:69 PIDGEOT:66 NOIVERN:69 CORVIKNIGHT:71 HAWLUCHA:69 TOGEKISS:69
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71
 
 ## flying-average-1-r3x54
 
