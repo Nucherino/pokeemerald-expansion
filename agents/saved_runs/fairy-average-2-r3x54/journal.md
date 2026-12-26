@@ -49,3 +49,17 @@
 - [4:45, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 3. Party: GRANBULL:40 MIME_JR:36 GARDEVOIR:35 CLEFAIRY:39 MORGREM:33 DACHSBUN:37. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
 - [4:46, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35. Party: GRANBULL:40 MIME_JR:36 GARDEVOIR:35 CLEFAIRY:39 MORGREM:33 DACHSBUN:37.
 - [4:55, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 4. Party: GRANBULL:40 MIME_JR:37 GARDEVOIR:35 CLEFAIRY:39 DACHSBUN:37 KLEFKI:28. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [4:56, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 4. Party: GRANBULL:40 MIME_JR:37 GARDEVOIR:35 CLEFAIRY:39 DACHSBUN:37 KLEFKI:28. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [4:59, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:59, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GRANBULL:41 MIME_JR:37 GARDEVOIR:35 CLEFAIRY:40 DACHSBUN:38 KLEFKI:30.
+- [5:00, 5 badges, PetalburgCity_WallysHouse] [4:58+, 5 badges, PetalburgCity_WallysHouse] Beat Norman (try 5) with Dachsbun, Gym auto finished. Got BALANCE BADGE (5), Vs. Seeker, TM34 Facade, HM03 Surf. Dachsbun learned Double-Edge (replaced Covet), Clefairy learned Cosmic Power (replaced Sing). Next: heal, then Surf routes / Rustboro-Fortree-Mossdeep path; check state's Next for the next gym (Wattson/Mauville line or Surf-blocked routes).
+- [5:06, 5 badges, Route118] (auto) Caught: MORGREM:34. Party: GRANBULL:42 MIME_JR:38 GARDEVOIR:36 CLEFAIRY:40 DACHSBUN:38 KLEFKI:31.
+- [5:39, 5 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to FABIAN: MANECTRIC:26. Party: KLEFKI:35 MIME_JR:40 GARDEVOIR:38 CLEFAIRY:43 DACHSBUN:40 GRANBULL:44.
+- [6:13, 5 badges, Route120] (auto) Caught: TOGEPI:34. Party: GRANBULL:46 MIME_JR:42 GARDEVOIR:39 CLEFAIRY:45 DACHSBUN:42 KLEFKI:40.
+- [6:30, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GRANBULL:49 MIME_JR:44 GARDEVOIR:41 CLEFAIRY:47 DACHSBUN:44 KLEFKI:42. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [6:36, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:36, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GRANBULL:49 MIME_JR:45 GARDEVOIR:42 CLEFAIRY:48 DACHSBUN:45 KLEFKI:42.
+- [6:37, 6 badges, FortreeCity_Gym] [Fortree] Badge 6 (Feather) won vs Winona with Granbull/Clefairy/Dachsbun/Klefki; Mime Jr. learned Dazzling Gleam, Gardevoir Psychic, Brave Bird TM92 obtained. Next: Badge 7 (Mind/Rain/Relic), Mauville/Lavaridge area route. Keep team healed before bosses; Winona took 39 turns.
+- [6:41, 6 badges, Route120] (auto) Caught: NINETALES_ALOLA:42. Party: GRANBULL:49 MIME_JR:45 GARDEVOIR:42 CLEFAIRY:48 DACHSBUN:45 KLEFKI:42.
+- [6:50, 6 badges, Route121] (auto) Caught: SPRITZEE:42. Party: GRANBULL:51 MIME_JR:46 GARDEVOIR:42 CLEFAIRY:49 DACHSBUN:46 KLEFKI:43.
+- [6:58, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

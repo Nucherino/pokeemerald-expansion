@@ -12,6 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 2 | 1.7 | 3.3 | 5.3 |
 | FLANNERY | 3 | 1 | 1.7 | 0.7 | 4.7 |
 | NORMAN | 3 | 0 | 4.0 | 5.7 | 46.0 |
+| WINONA | 3 | 2 | 2.0 | 3.3 | 7.7 |
 
 ## fairy-average-0-r3x54
 
@@ -48,6 +49,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 4: won** (+5 above; before: 0 wild, 0 trainers, 5 min)
   - GARDEVOIR:35 GRANBULL:39 CLEFAIRY:40 SWIRLIX:36 TOGETIC:39 AZUMARILL:39
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: lost** (+0 above; before: 6 wild, 25 trainers, 50 min)
+  - AZUMARILL:44 GRANBULL:45 CLEFAIRY:45 SWIRLIX:40 TOGETIC:44 GARDEVOIR:40
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 2: lost** (+1 above; before: 0 wild, 0 trainers, 2 min)
+  - TOGETIC:45 GRANBULL:46 CLEFAIRY:45 SWIRLIX:41 AZUMARILL:45 GARDEVOIR:41
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 3: lost** (+1 above; before: 0 wild, 0 trainers, 3 min)
+  - TOGETIC:46 GRANBULL:46 CLEFAIRY:46 SWIRLIX:41 AZUMARILL:45 GARDEVOIR:41
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 4: won** (+2 above; before: 0 wild, 0 trainers, 5 min)
+  - GRANBULL:46 TOGETIC:47 CLEFAIRY:46 SWIRLIX:42 AZUMARILL:46 GARDEVOIR:42
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## fairy-average-1-r3x54
 
@@ -81,6 +94,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 4: won** (+7 above; before: 7 wild, 0 trainers, 14 min)
   - AZUMARILL:42 GRANBULL:39 FLOETTE_RED:36 MIME_JR:37 CLEFAIRY:40 MORGREM:35
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (+4 above; before: 12 wild, 50 trainers, 106 min)
+  - CLEFAIRY:48 GRANBULL:47 FLOETTE_RED:43 AZUMARILL:49 GRIMMSNARL:42 MIME_JR:44
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## fairy-average-2-r3x54
 
@@ -117,3 +133,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 4: won** (+5 above; before: 2 wild, 1 trainers, 10 min)
   - GRANBULL:40 MIME_JR:37 GARDEVOIR:35 CLEFAIRY:39 DACHSBUN:37 KLEFKI:28
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (+4 above; before: 5 wild, 59 trainers, 90 min)
+  - GRANBULL:49 MIME_JR:44 GARDEVOIR:41 CLEFAIRY:47 DACHSBUN:44 KLEFKI:42
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45

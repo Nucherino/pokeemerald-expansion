@@ -47,3 +47,14 @@
 - [4:22, 4 badges, MauvilleCity_Mart] [Mauville] Healed. Bought 5 Great Balls, 3 X_Attack, 5 Super Potion, TM81 Play Rough (taught Granbull, replaced Ice Fang), TM80 Psychic (taught Mime Jr, replaced Role Play). Plan: train ~L42-45 then manual rematch vs Norman (Linoone Belly Drum is the threat; use X_Attack, Hydro Pump on Slaking). Money 47418.
 - [4:27, 4 badges, PetalburgCity_Mart] [Petalburg] Healed. TMs are reusable here (TM76 wasn't used up). Bought TM76 Dazzling Gleam: taught to Floette (replaced Fairy Wind) and Clefairy (replaced Sweet Kiss). Party moves: Granbull Play Rough/Water Pulse/Draining Kiss/Rock Tomb; Mime Jr Psybeam/Encore/Confusion/Psychic. Next: manual rematch vs Norman.
 - [4:28, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 4. Party: AZUMARILL:41 GRANBULL:38 FLOETTE_RED:35 MIME_JR:36 CLEFAIRY:39 MORGREM:34. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [4:31, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 4. Party: AZUMARILL:42 GRANBULL:39 FLOETTE_RED:36 MIME_JR:37 CLEFAIRY:40 MORGREM:35. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [4:31, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:31, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: AZUMARILL:42 GRANBULL:39 FLOETTE_RED:36 MIME_JR:37 CLEFAIRY:40 MORGREM:35.
+- [4:32, 5 badges, PetalburgCity_PokemonCenter_1F] [Petalburg, 5 badges] Beat Norman at the 2nd/5th try and got the BALANCE BADGE, HM03 Surf, Vs. Seeker, TM34 Facade. Quest: Team Aqua has taken over the Weather Institute on Route 119. Team: AZUMARILL 42 (lead), GRANBULL 39, FLOETTE_RED 36, MIME_JR 37, CLEFAIRY 40, MORGREM 35. Review and UI reports filed.
+- [4:45, 5 badges, Route110] (auto) Caught: TINKATUFF:34. Party: AZUMARILL:42 GRANBULL:39 FLOETTE_RED:36 MIME_JR:37 CLEFAIRY:40 MORGREM:36.
+- [6:18, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: CLEFAIRY:48 GRANBULL:47 FLOETTE_RED:43 AZUMARILL:49 GRIMMSNARL:42 MIME_JR:44. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [6:22, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:22, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: CLEFAIRY:48 GRANBULL:48 FLOETTE_RED:44 AZUMARILL:49 GRIMMSNARL:42 MIME_JR:45.
+- [6:23, 6 badges, FortreeCity_Gym] [Fortree, 6 badges] Beat Winona (Feather Badge), got TM92 Brave Bird. Morgrem evolved into GRIMMSNARL (Assurance replaced by Spirit Break). Team: Clefairy L48, Granbull L47, Floette L43, Azumarill L49, Grimmsnarl L41+, Mime Jr L44. Next: Victory Road / Mt Pyre? check Next in state.
+- [6:53, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:11, 6 badges, Route120] (auto) Caught: COTTONEE:42. Party: CLEFAIRY:52 GRANBULL:52 FLOETTE_RED:47 AZUMARILL:53 GRIMMSNARL:45 MIME_JR:49.
