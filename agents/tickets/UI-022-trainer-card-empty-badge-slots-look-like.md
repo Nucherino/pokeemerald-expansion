@@ -18,3 +18,7 @@ tokens: 0
 Three options to draw: (A) plain dim badge shapes in the empty slots and 'BADGES 2/8'; (B) the Gym's type colour as a dim chip in each empty slot, filled by the badge when won; (C) as A, plus the six party icons on the card.
 
 ## Log
+- Dec 26: options drawn (sheet UI-022.png, a card with 2 Badges). A: dim badge shapes and 'BADGES 2/8'. B: a dim chip
+  with the Gym's type and three letters in each empty slot, and the count. C: A plus the six party icons; there is no
+  free room, so the icons take the trainer picture's place (the owner should know that). Suggested: C, this ticket says
+  the owner wants the team shown off; B if the trainer picture stays. Guess: A normal, B normal, C hard.

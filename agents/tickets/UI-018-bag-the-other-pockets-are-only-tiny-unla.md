@@ -18,3 +18,8 @@ tokens: 0
 Three options to draw: (A) a taller icon row with larger, coloured icons, the current one on a filled tab; (B) the names of the neighbouring pockets small beside the arrows, e.g. 'ITEMS < BALLS > TMs'; (C) a row of five short word tabs (ITEM, BALL, TM, BERRY, KEY) with the current one filled in the type's colour.
 
 ## Log
+- Dec 26: options drawn (sheet UI-018.png). A: 13 px tab row with coloured icons; the bag's picture moves down 2 px
+  (needs spare colours in the Bag's palette, not checked). B: the icon row gives way to the two neighbours' names under
+  the arrows; names beside the arrows on the title line do not fit. C: five word tabs, ITEM BALL TM BERRY KEY, across
+  the left column. Suggested: C, all five pockets are named at once. Drawn on the Balls pocket only; the TM pocket's
+  party icons were not mocked. Guess: A normal, B small, C normal.

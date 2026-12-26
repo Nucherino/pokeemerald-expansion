@@ -18,3 +18,9 @@ tokens: 0
 Three options to draw: (A) a small dot or chip in the type's colour on the rows of your type, the list otherwise as it is; (B) the list opens showing only your type's kinds (unseen ones as number and '???'), another key shows all; (C) as now, plus a progress bar for your type's kinds under the header.
 
 ## Log
+- Dec 26: correction: rows of your type already differ, their numbers are printed in the type's colour
+  (IsMonotypeSpecies, CreateMonDexNum in app/src/pokedex.c), unseen ones too. Players did not report noticing it.
+  Options drawn (sheet UI-019.png). A: those numbers on a filled chip. B: only your type listed, unseen as '???', L
+  shows all; the footer has to be closed up to fit 'L ALL' beside R DEXNAV, and L pages the list when the button mode
+  is LR, so the key needs a choice. C: the header's lower edge becomes a 42/155 bar. Suggested: A, cheap and visible;
+  B answers more but is a much bigger change. Guess: A small, B hard, C small.

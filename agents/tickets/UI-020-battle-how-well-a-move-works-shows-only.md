@@ -18,3 +18,8 @@ tokens: 0
 Three options to draw: (A) each of the four moves in its type's colour; (B) a small up, down or cross mark beside all four move names; (C) the selected move's box says 'SUPER', 'WEAK' or 'NO EFFECT' in a coloured chip where the arrow is.
 
 ## Log
+- Dec 26: options drawn (sheet UI-020.png, a wild Golduck against four chosen moves). A: each move on a chip of its
+  type's colour, the chosen one framed with a cursor. B: an up or down mark left of each name, a cross for no effect,
+  nothing for normal. C: a word chip in place of 'PP' and the arrow (the PP count stays): SUPER, WEAK, and IMMUNE,
+  because 'NO EFFECT' does not fit there. Suggested: B, all four moves can be compared without moving the cursor. Not
+  looked at: double battles, where the mark depends on the target. Guess: A normal, B normal, C small.
