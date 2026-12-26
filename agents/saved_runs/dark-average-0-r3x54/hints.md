@@ -1,0 +1,1 @@
+- [7:15, 6 badges, LilycoveCity_PokemonCenter_1F] Where is the sea cave of Team Aqua's boss beyond Lilycove? I have Surf but do not know which sea route or spot to go to.
