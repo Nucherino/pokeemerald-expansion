@@ -2,7 +2,7 @@
 id: TXT-007
 team: text
 title: Dock does not say Capt. Stern is at the Museum
-status: open
+status: building
 needs_owner: no
 size: small
 seen: 34

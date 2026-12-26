@@ -2,7 +2,7 @@
 id: TXT-010
 team: text
 title: Next Step does not say how the Magma hideout on Jagged Pass opens
-status: open
+status: building
 needs_owner: no
 size: small
 seen: 19

@@ -2,7 +2,7 @@
 id: TXT-008
 team: text
 title: After Sky Pillar the log does not say where to go or stand
-status: open
+status: building
 needs_owner: no
 size: small
 seen: 27

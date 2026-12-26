@@ -2,7 +2,7 @@
 id: TXT-005
 team: text
 title: The quest log points to LEGENDS, which is off the screen
-status: open
+status: building
 needs_owner: no
 size: small
 seen: 52

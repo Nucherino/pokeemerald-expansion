@@ -2,7 +2,7 @@
 id: TXT-011
 team: text
 title: Petalburg Gym's locked doors do not say what opens them
-status: open
+status: building
 needs_owner: no
 size: small
 seen: 18

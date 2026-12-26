@@ -2,7 +2,7 @@
 id: TXT-006
 team: text
 title: The quest log does not say Magma shuts the road to Lavaridge
-status: open
+status: building
 needs_owner: no
 size: small
 seen: 52

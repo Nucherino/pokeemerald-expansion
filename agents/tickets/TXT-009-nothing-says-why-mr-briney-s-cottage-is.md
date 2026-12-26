@@ -2,7 +2,7 @@
 id: TXT-009
 team: text
 title: Nothing says why Mr. Briney's cottage is empty
-status: open
+status: building
 needs_owner: no
 size: small
 seen: 20
