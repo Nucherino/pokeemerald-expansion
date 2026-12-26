@@ -1,10 +1,10 @@
-# Agent reports, Dec 26 12:20
+# Agent reports, Dec 26 12:35
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (7)
 
-### rock-average-0-r3x54 (8 badges, playing)
+### rock-average-0-r3x54 (8 badges, done)
 - **2:45 LavaridgeTown**: Repeated message "Graveler did not learn Stealth Rock." (and "Naclstack did not learn Recover.") appears after battles, even though the team never tried to learn those moves. It reads like a leftover learnset line with no choice shown; the player can't tell what happened. Could be a level-up move prompt that auto-skips with wrong text.
 
 ### rock-average-1-r3x54 (8 badges, done)
@@ -19,7 +19,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (9)
 
-### rock-average-0-r3x54 (8 badges, playing)
+### rock-average-0-r3x54 (8 badges, done)
 - **4:07 PetalburgCity_Mart**: Norman's Petalburg gym team (Girafarig, Bibarel, Kecleon, Linoone, Slaking L32-35) beat a party of Rock types at L36-37 twice, with no heal between the five battles. Rock moves are neutral against all of them, so it is a plain stat race; Slaking and Bibarel do most of the damage.
 - **5:24 DewfordTown_PokemonCenter_1F**: Wild/trainer Magnezone (Lv32, Electric/Steel) showed 'It doesn't affect the opposing Magnezone' against Earthquake, though Ground is 4x on Electric/Steel in the chart. The immunity (likely an ability) is never shown to the player, so it reads like a bug; Magnezone's ability should be visible or the move should land. Also in May's Route 119 battle her team (Magnezone, Pawniard, Lairon, Tinkatuff) is all Steel, which hits every Rock type super effectively; a monotype Rock player has almost no answer except Ground and Fighting moves.
 
@@ -36,9 +36,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (25)
+## Reviews (26)
 
-### rock-average-0-r3x54 (8 badges, playing)
+### rock-average-0-r3x54 (8 badges, done)
 - **0:38 RustboroCity_Gym**: 8/10. The first Badge came quickly and the rock-only team (Nacli and Geodude) felt fun and workable against Roxanne's rock team, with Rock Tomb as a nice TM reward. Going to the Pokémon Center between a rival-trainer fight and the gym leader was smooth. The early Geodude-heavy team handled Roxanne's Geodude, Nosepass and Archen without trouble, so the boss felt fair rather than hard.
 - **1:04 DewfordTown_Gym**: 8/10. The stretch from Rustboro to Dewford was fun: catching a team of Geodude on Route 116 and watching them level up fast made the Rock monotype feel like a real plan. Dragging parts were the walk through Dewford's trainers (five in a row on the way to the gym) that left the team at low HP, forcing a second trip to the Pokémon Center. Rock is a sturdy but narrow pool, so the team felt powerful against Brawly's Fighting types, though it leaned on Geodude's Rock Throw and Smack Down more than variety. Brawly was fair for L18-19 Geodude and Nacli: the battle was won in 13 turns and the team survived.
 - **1:50 MauvilleCity_Gym**: 8/10 Badge 3 (Dynamo): Rock/Ground line carries well; Wattson's Electric team did nothing to Graveler (Ground immune), and the gym's rigged doors are a fun gimmick. The Mauville run was a long chain of trainers (Isabel, Timmy, Edwin, Dale, Alyssa, Edward, Vivian, Kirk, Ben, Angelo, Shawn) that wore the party down twice before the leader, so a Pokémon Center mid-gym would help. Wally and May's rival fights happen in quick succession, which feels good. Story beats (Team Aqua at the museum, Archie's speech) landed well.
@@ -47,6 +47,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:14 FortreeCity_Gym**: 8/10. The stretch from Petalburg through Dewford, Route 119 and Fortree was fun: Golem evolutions with Earthquake and Rock Slide felt like a real monotype build, and the Feather Badge fight felt earned. It dragged a little in the long Golem grinding before Norman and in the back-and-forth on Route 119, where Steel types and Magnet Rise made Earthquake useless until I found a workaround. The team did feel powerful against bosses, but only with healing and X items; Winona's team left all six of my Pokémon at or near 1 HP, and I had to use Super Potions mid-fight to finish. Brave Bird as a reward TM is a nice touch, but a monotype Rock team gets little use from it.
 - **8:13 MossdeepCity_Gym**: 8/10. The Rock/Ground monotype makes the Gym fights feel like a steady grind: Golem with Earthquake and Iron Head carried most of the team, and the Mind Badge fight was a satisfying payoff after two losses. What dragged was the level gap and the long Psychic-type double battle, where Lunatone and Solrock's Levitate makes Ground moves whiff until you use Smack Down, and that is only learned from losing first. The Golems look and feel powerful, though a monotype with only Rock and Ground moves leaves little room against Psychic and Fairy teams, so Steel moves from TMs were the real fix.
 - **10:09 SootopolisCity_Gym_1F**: 8/10. Rock monotype feels powerful: Golems, Garganacl, Rampardos and Tyranitar carried Juan's water-psychic team with auto-play, and the Sky Pillar and Sootopolis story beats make the late game feel epic. The Sky Pillar trials (Stonjourner, Aerodactyl, Tyranitar) were a nice quest chain. Downsides: the Diancie encounter on Sky Pillar top gives no clear warning and the Master Ball was used up when it fled; the League's new requirement (three legendaries plus gym leader vouching) is only hinted at by Juan, so it's easy to miss.
+- **12:27 LittlerootTown_BrendansHouse_2F**: 8/10. A Rock-only monotype run with 8 badges and a team of Golems, Garganacl, Tyranitar and Rampardos reached the Champion's room, and the Elite Four and Champion were each won on the first try, so the late game felt well tuned for the type. The best part was the monotype constraint: it forced rock-type catches like Terrakion and the Victory Road wild Rock types, and the team built around Golem's Stone Edge and Earthquake felt distinct. The worst part was that the Elite Four felt too easy once the team reached level 70+, with little pressure before the Champion. Victory Road boulders were taken off the map by the tool rather than pushed, which felt like a puzzle skipped. The team felt very powerful against strong bosses, and the Elite Four never needed more than one attempt.
 
 ### rock-average-1-r3x54 (8 badges, done)
 - **1:05 RustboroCity_Gym**: 6/10 After the Stone Badge: the Rock monotype is fun to build around (Roggenrola's Everstone and Mud Slap, Geodude's Bulldoze carried the fight), but the early routes offer few Rock types, so the team stayed at three Pokémon for a long stretch. Roxanne's gym felt fair once my team was around level 17, and Ground moves were clearly the right answer to her Rock-type team. The early Rockruff-only stretch (Josh's Geodude beat me in 3 turns) was harsh, with nothing to catch before Route 116. Training on Route 116 wild Pokémon worked well and felt rewarding.
@@ -71,7 +72,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (18)
 
-### rock-average-0-r3x54 (8 badges, playing)
+### rock-average-0-r3x54 (8 badges, done)
 - **0:38 RustboroCity_Gym**: The party screen during the Tommy fight showed Nacli at 0/44 HP with only a small red FNT tag, easy to miss versus the other Pokémon's HP bars; a clearer fainted label or greyed card would help when choosing a replacement.
 - **1:21 SlateportCity_Mart**: The Mart's stock is not on any screen I can open: keys only shows the overworld, so the shop list comes back as one line of text. Also, when I caught a Klawf with a full party, the message only said it was transferred to SOMEONE'S PC, not that the team was full, so the player may not know where to find it. Change: show the Mart's list as a picture with prices, and say 'Team full: sent to PC box 1' when a catch goes to storage.
 - **2:54 LavaridgeTown_Gym_1F**: Party full message: when the party is 6, each new catch goes straight to the PC with only "Your party is full" and no prompt to swap. Better: a prompt after each catch asking whether to swap one of the team in (the swap menu is hard to find via START > POKéMON). Also the level-up learn prompt seems to print "did not learn X" text without showing a choice, which looks like a glitch.

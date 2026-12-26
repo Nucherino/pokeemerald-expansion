@@ -98,3 +98,15 @@
 - [11:24, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: RAMPARDOS:58 GARGANACL:64 GOLEM:66 TYRANITAR:56 GOLEM:66 GOLEM:63. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
 - [11:28, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
 - [11:29, 8 badges, PetalburgCity_PokemonCenter_1F] [11:29, 8 badges, Petalburg] All 4 gym leaders rematched (Flannery, Wattson, Roxanne, Norman) + 3 legends faced (Terrakion caught in PC box1). Next: Victory Road -> Ever Grande League. Party: RAMP58 GARG64 GOLEM66 TYR57 GOLEM66 GOLEM64. Optional: Wattson's favour (New Mauville generator, Basement Key in bag).
+- [11:45, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:05, 8 badges, EverGrandeCity_PokemonLeague_1F] Reached Ever Grande League. Beat Victory Road trainers, Wally, May rival. Healed at league nurse. Bought 10 Max Potion, 6 Revive, 4 Full Restore. Next: Elite Four (heal before each). Lairon/Cradily wild ROCK types skipped (party full).
+- [12:05, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GOLEM:70 GARGANACL:68 TYRANITAR:60 GOLEM:70 GOLEM:69 RAMPARDOS:63. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:08, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:09, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GOLEM:70 GARGANACL:68 TYRANITAR:61 GOLEM:70 GOLEM:69 RAMPARDOS:63. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:13, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:14, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GOLEM:71 GARGANACL:69 TYRANITAR:61 GOLEM:71 GOLEM:70 RAMPARDOS:64. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [12:17, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:17, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GOLEM:71 GARGANACL:70 TYRANITAR:62 GOLEM:71 GOLEM:70 RAMPARDOS:64. Theirs: SHELGON:67 ALTARIA:67 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [12:21, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:21, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GOLEM:72 GARGANACL:70 TYRANITAR:62 GOLEM:72 GOLEM:71 RAMPARDOS:65. Theirs: GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [12:27, 8 badges, LittlerootTown_BrendansHouse_2F] [12:27, 8 badges, LittlerootTown_BrendansHouse_2F] Champion reached: Elite Four (Sidney, Phoebe, Glacia, Drake) and Champion Wallace all won on try 1. Run over per the RUN OVER message in state. Final party: GOLEM L72/73 x3, GARGANACL L71, TYRANITAR L62, RAMPARDOS L65.
