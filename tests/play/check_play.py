@@ -18,7 +18,8 @@ the League (check_rematch), `buy` and `heal` in the League's hall
 (saves/league.sav), Strength boulders (saves/victory-road.sav) and `catch` with only Master Balls left
 (check_faults), a storm's cave up a muddy slope, without and with the Mach Bike (check_muddy_slope), who
 stands behind a picture the game chooses at run time: a guardian and your rival (check_pictures), who
-may come in: `switch` in a single battle, against twins and in STEVEN's tag battle (check_switch), and last where
+may come in: `switch` in a single battle, against twins and in STEVEN's tag battle (check_switch), held items
+given and taken and a Mega Evolution, on saves/league.sav (check_mega), and where
 `go` must end up: a tile by map, who is there now, a storm's cave, shut doors, the Seafloor Cavern, Petalburg Gym
 and the League's rival (check_routes), and names, `buy` away from a counter, a walking trainer and what the replies
 say (check_tools). About fifteen minutes.
@@ -37,7 +38,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "agents" / "mcp"))
 sys.path.append(str(Path(__file__).resolve().parents[2] / "agents" / "players"))  # bosses.py, the tracker
 import play_tools
-from play.common import FLAG_IDS, MOVE_NAMES
+from play.common import FLAG_IDS, ITEM_NAMES, MOVE_NAMES
 
 from mcp import ClientSession, StdioServerParameters
 from mcp.client.stdio import stdio_client
@@ -1276,6 +1277,70 @@ def check_switch() -> None:
     print("ok: switch refuses the one out and the fainted, sends in the number asked for in STEVEN's tag battle, says when no one is left")
 
 
+def check_mega() -> None:
+    """The Mega Evolution a player has from the second trial on (TLS-063): the one-time line on what to do with the
+    stone, `use_item` giving and taking held items, "fight N mega" and `battle` "auto" Mega Evolving. On the League's
+    save, which has the Mega Ring, STEELIXITE in the bag and a STEELIX in the PC; a wild battle on Victory Road."""
+    run = "check-mega"
+    tools, call, g = continued(run, REPO / "agents/mcp/saves/league.sav")
+
+    def no(expect: str, tool: str, **arguments) -> None:
+        try:
+            reply = tools[tool](name=run, **arguments)
+        except Exception as error:
+            assert expect in str(error), f"{tool} {arguments}: wanted {expect!r}, got {error}"
+        else:
+            raise AssertionError(f"{tool} {arguments}: wanted a refusal with {expect!r}, got:\n{reply}")
+
+    g.status.pop("mega_told", None)  # (said by the advance that `continued` made)
+    call("advance", "nobody holds your STEELIXITE: it is for STEELIX, not in your team now (`pc`)")
+    reply = tools["advance"](name=run)
+    assert "MEGA RING" not in reply, f"said twice:\n{reply}"
+    call("pc", "6. STEELIX", take_out="STEELIX", put_in=5)
+    no("STEELIXITE only works on STEELIX: DUGTRIO can't use it", "use_item", item="STEELIXITE", pokemon=1)
+    call("use_item", "STEELIX now holds SOFT_SAND.", item="SOFT_SAND", pokemon=6, hold=True)
+    no('already holds SOFT_SAND: use_item(item="take", pokemon=6)', "use_item", item="STEELIXITE", pokemon=6)
+    call("use_item", "Took SOFT_SAND back from STEELIX", item="take", pokemon=6)
+    no("STEELIX holds nothing.", "use_item", item="take", pokemon=6)
+    call("use_item", "STEELIX now holds STEELIXITE.", item="STEELIXITE", pokemon=6)  # a Mega Stone needs no hold=True
+    assert ITEM_NAMES[g.party()[5]["item"]] == "STEELIXITE", g.party()[5]
+    call("lead", "Order now: 1. STEELIX", pokemon=6)
+    call("go", "You are on VictoryRoad_1F", to="Victory Road", fight=False)
+    meet_wild(tools, g, run)
+
+    def rig(hp: int) -> None:
+        """A foe that only Splashes, with `hp` HP."""
+        uncatchable(g, 150)
+        for field in (g.bm_hp, g.bm_max_hp):
+            g.e.write(g.at["gBattleMons"] + g.battle_mon_size + field, struct.pack("<H", hp))
+
+    rig(999)
+    start = g.e.folder / "states" / "mega.ss"
+    g.e.command(f"savestate {start}")
+
+    def again(hp: int = 999) -> None:
+        g.e.command(f"loadstate {start}")
+        g.e.command("wait 10")
+        g.fight, g.battle = False, None
+        tools["advance"](name=run)
+        rig(hp)
+
+    again()
+    call("state", "(can Mega Evolve: fight N mega)")
+    reply = tools["battle"](name=run, action="fight 3 mega")
+    assert "Steelix has Mega Evolved into Mega Steelix!" in reply and "Yours: STEELIX_MEGA" in reply and "can Mega" not in reply, reply
+    assert g.battler(0)["name"] == "STEELIX_MEGA", g.battler(0)
+    no("has Mega Evolved in this battle already", "battle", action="fight 3 mega")
+    again()  # `repeat` goes on after the Mega Evolution: it is the same Pokémon
+    pp = g.battler(0)["moves"][2][1]
+    call("battle", "Mega Evolved", action="fight 3 mega", repeat=3)
+    assert g.battler(0)["moves"][2][1] == pp - 3, (pp, g.battler(0)["moves"])
+    again(hp=1)
+    call("battle", "Steelix has Mega Evolved into Mega Steelix!", action="auto")
+    call("stop", "Stopped")
+    print("ok: held items are given and taken, the stone's line is said once, `fight N mega` and `auto` Mega Evolve")
+
+
 def check_replies() -> None:
     """What a reply says when the game is not waiting on the player, or on a plain screen (TLS-038, 041, 048 to 051),
     on the cable car's save. The scripted scene is written into a link buffer nothing else uses."""
@@ -1385,3 +1450,4 @@ check_switch()
 check_routes()
 check_tools()
 check_replies()
+check_mega()

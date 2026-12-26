@@ -38,6 +38,11 @@ def counted(path: str, prefix: str) -> dict[int, str]:
 MOVE_NAMES = counted("include/constants/moves.h", "MOVE_")
 ITEM_NAMES = numbered("include/constants/items.h", r"^\s+ITEM_(\w+) = (\d+),")
 ITEM_IDS = {name: number for number, name in ITEM_NAMES.items()}
+# Who each Mega Stone is for, by the names of the item and the species: {"VENUSAURITE": {"VENUSAUR"}, ...}
+MEGA_STONES: dict[str, set[str]] = {}
+for _species, _stone in re.findall(r"FORM_CHANGE_BATTLE_MEGA_EVOLUTION_ITEM,\s*SPECIES_(\w+?)_MEGA(?:_[XYZ])?,\s*ITEM_(\w+)",
+                                   source("src/data/pokemon/form_change_tables.h")):
+    MEGA_STONES.setdefault(_stone, set()).add({"FLOETTE": "FLOETTE_ETERNAL", "ZYGARDE": "ZYGARDE_COMPLETE"}.get(_species, _species))
 TRAINER_NAMES = numbered("include/constants/opponents.h", r"^#define TRAINER_(\w+)\s+(\d+)")
 TRAINER_IDS = {name: number for number, name in TRAINER_NAMES.items()}
 _groups = json.loads(source("data/maps/map_groups.json"))
@@ -94,6 +99,11 @@ def item_text(item: int) -> str:
 
 def clock(seconds: int) -> str:
     return f"{seconds // 3600}:{seconds % 3600 // 60:02d}"
+
+
+def is_mega(species: str) -> bool:
+    """Is this species' name that of a Mega form? (VENUSAUR_MEGA, CHARIZARD_MEGA_X; not MEGANIUM or YANMEGA)"""
+    return bool(re.search(r"_MEGA(_[XYZ])?$", species))
 
 
 def squash(text: str) -> str:

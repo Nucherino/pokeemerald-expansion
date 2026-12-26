@@ -51,6 +51,7 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
         self.news: list[str] = []  # what the game told that no reply has carried yet (screen.is_news)
         self.page, self.fight, self.roster = ("", 0), False, []
         self.picked: tuple[int, int, int] | None = None  # (turn, battler, party number) of the last switch (bench)
+        self.mega_used = False  # a Pokémon of yours has Mega Evolved in this battle (mega_refusal)
         status = emulator.folder / "status.json"
         self.status = json.loads(status.read_text()) if status.exists() else {
             "state": "playing", "badges": 0, "trainers": 0, "maps": [], "playtime": 0, "progress_at": 0, "losses": {}, "battles": 0}

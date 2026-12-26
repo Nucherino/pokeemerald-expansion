@@ -2,7 +2,7 @@
 And what a reply must not leave out (with_news): what the game told on the way, and what changed without a word.
 Needs common and Game."""
 
-from .common import ITEM_NAMES, decode, item_text, squash
+from .common import ITEM_IDS, ITEM_NAMES, MEGA_STONES, decode, item_text, squash
 from .game import Game
 
 
@@ -11,6 +11,28 @@ def holdings(g: Game) -> tuple[int, set[int]] | None:
     if g.screen() not in ("CB2_Overworld", "BattleMainCB2"):
         return None
     return g.money(), {item for item, _ in g.bag()["Key Items"]}
+
+
+def mega_hint(g: Game) -> str:
+    """Once a run, when the Mega Ring is yours and your Mega Stone still lies in the bag: what to do with them.
+    (Two rounds of 54 games never Mega Evolved: nothing in the tools said the word, TLS-063.)"""
+    # (only when you can move: in the middle of the trial's scene the guardian that may use the stone has not joined yet)
+    if g.status.get("mega_told") or g.in_battle() or g.screen() != "CB2_Overworld" or g.locked():
+        return ""
+    bag = g.bag()
+    stone = next((ITEM_NAMES[i] for i, _ in bag["Items"] if ITEM_NAMES.get(i) in MEGA_STONES), "")
+    if not stone or ITEM_IDS["MEGA_RING"] not in [i for i, _ in bag["Key Items"]]:
+        return ""
+    g.status["mega_told"] = True  # (poll writes status.json)
+    species = " or ".join(sorted(MEGA_STONES[stone]))
+    number, mon = next(((n, m) for n, m in enumerate(g.party(), 1) if not m["egg"] and m["name"] in MEGA_STONES[stone]), (0, None))
+    if not mon:
+        give = f'it is for {species}, not in your team now (`pc`); then use_item(item="{stone}", pokemon=N) gives it'
+    else:
+        first = f'use_item(item="take", pokemon={number}), then ' if mon["item"] else ""
+        give = f'{first}use_item(item="{stone}", pokemon={number}) gives it to your {species}'
+    return (f"You have the MEGA RING, and nobody holds your {stone}: {give}. Then Mega Evolve in boss fights: "
+            'battle(action="fight N mega"); "auto" does it by itself.')
 
 
 def with_news(g: Game, before: tuple[int, set[int]] | None, reply: str) -> str:
@@ -28,6 +50,8 @@ def with_news(g: Game, before: tuple[int, set[int]] | None, reply: str) -> str:
         money = after[0] - before[0]
         if money and "¥" not in reply:  # one sum, not a line a trainer
             heard.append(f"Money: {'+' if money > 0 else '-'}¥{abs(money)}.")
+    if after and (hint := mega_hint(g)):
+        heard.append(hint)
     return "\n".join([reply.rstrip("\n")] + heard) if heard else reply
 
 
@@ -35,7 +59,8 @@ def report(g: Game, why: str, said: list[str]) -> str:
     """What every action tool returns: the text that went by, why the game stopped, and what it waits for."""
     # The last few boxes, without the one-word ones (a cry's name). Each arrives whole: its end is often what to do, and
     # a box cut mid-sentence was filed as broken dialogue (TLS-025).
-    heard = [t for t in said if " " in t or len(t) >= 20][-6:]
+    heard = [t for t in said if " " in t or len(t) >= 20]
+    heard = [t for t in heard[:-6] if "Mega Ev" in t or "Mega Ring" in t] + heard[-6:]  # a Mega comes first in its turn
     lines = [f'"{text}"' for text in heard]
     able = lambda: ", ".join(f"{i}. {m['name']} Lv{m['level']} HP {m['hp']}/{m['max_hp']}" for i, m in g.bench()) or "none"
     if why.startswith("battle") and "YesNo" in why and g.asks_use_next():
