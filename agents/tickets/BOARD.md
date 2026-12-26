@@ -21,7 +21,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-030](ANI-030-hits-you-can-feel-music-that-turns.md) | animation | Hits you can feel, music that turns | 1 | normal | **yes** |
 | [TXT-026](TXT-026-the-one-that-beat-you-a-lost-boss-fight.md) | text | The one that beat you: a lost boss fight leaves nothing behind on the next try | 1 | normal | **yes** |
 
-## Open (8)
+## Open (10)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -31,6 +31,8 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-062](TLS-062-small-faults-of-the-players-tools-from-r.md) | tools | Small faults of the players' tools from round 2: catch with no name takes any type, braille signs print as garbage, dropped or doubled battle lines | 12 | normal |  |
 | [TLS-068](TLS-068-go-hands-back-still-on-the-way-again-and.md) | tools | `go` hands back 'Still on the way' again and again with no sign of where it is (TLS-060 left over) | 9 | normal |  |
 | [TLS-070](TLS-070-an-explorer-walks-across-hoenn-to-the-re.md) | tools | An explorer walks across Hoenn to the rematches: should it fly when no unbeaten trainer is on the way? | 9 | small | **yes** |
+| [TLS-073](TLS-073-the-tools-check-fails-by-chance-a-wild-p.md) | tools | The tools check fails by chance: a wild Pokémon walks into a trip that is meant to be undisturbed, or a wild fight ends early | 4 | small |  |
+| [BUG-012](BUG-012-a-repel-may-not-keep-away-the-wild-pok-m.md) | bugs | A Repel may not keep away the wild Pokémon that walk about, when their level was raised to the team's | 2 | small |  |
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
 | [UI-027](UI-027-your-aura-grows-with-your-badges.md) | ui | Your aura grows with your Badges | 1 | normal | **yes** |
 

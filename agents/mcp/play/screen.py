@@ -176,9 +176,13 @@ class ReadsScreen:
                 said[-1] = text  # the same box, caught half printed the first time
             elif text:
                 said.append(text)
-            if text and is_news(text, decode(self.e.read(self.save2(), 8))):
-                self.news = self.news[-59:] + [text]  # kept for the reply, however much is said after it (replies.with_news)
             battle, screen = self.in_battle(), self.screen()
+            if not battle:
+                self.fight_news.clear()
+            if text and is_news(text, decode(self.e.read(self.save2(), 8))) and text not in self.fight_news:
+                self.news = self.news[-59:] + [text]  # kept for the reply, however much is said after it (replies.with_news)
+                if battle:  # the Mega Evolution sequence puts its line up twice: once a fight is enough
+                    self.fight_news.add(text)
             if text and not battle:  # the field's lines, kept for the automatic battler: what is said after a fight (TLS-050)
                 if self.field and text.startswith(self.field[-1]):
                     self.field[-1] = text

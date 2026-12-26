@@ -52,6 +52,7 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
         self.stalled = None  # ((label, map, x, y), how many calls in a row `go` handed back from there without a step)
         self.field: list[str] = []  # the field's last lines (screen.advance)
         self.news: list[str] = []  # what the game told that no reply has carried yet (screen.is_news)
+        self.fight_news: set[str] = set()  # the news lines of the fight going on, so that none is kept twice
         self.page, self.fight, self.roster = ("", 0), False, []
         self.picked: tuple[int, int, int] | None = None  # (turn, battler, party number) of the last switch (bench)
         self.mega_used = False  # a Pokémon of yours has Mega Evolved in this battle (mega_refusal)

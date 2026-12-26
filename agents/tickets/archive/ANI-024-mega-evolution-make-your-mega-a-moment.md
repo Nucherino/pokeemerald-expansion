@@ -49,3 +49,4 @@ For the owner, pictures first. The reveal should be the peak: a burst and a scre
   199 frames as before; 16 approved moves as long as their proposals recorded, Zen Headbutt (none recorded) 241;
   Venusaur's Mega 240 frames, looked at. Not looked at: the foe's side, the foe's Mega, doubles by eye. Pictures kept
   outside the repository.
+- Dec 26, after the merge into dev: the new sequence puts the line "X has Mega Evolved into Mega X!" up twice, and the players' tools kept it twice ("Steelix Mega Evolved in 2 of these fights" after one fight; `check_play.py` failed in check_mega). The tools now keep a news line once a fight (`agents/mcp/play/screen.py`, `fight_news`).
