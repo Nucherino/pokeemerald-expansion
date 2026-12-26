@@ -1,2 +1,21 @@
 - [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GROUND, starter HIPPOPOTAS:5. In Prof. Birch's lab in Littleroot.
 - [0:08, 0 badges, Route101] (auto) Caught: SANDSHREW:3. Party: HIPPOPOTAS:5 SANDSHREW:3.
+- [0:13, 0 badges, PetalburgCity_Gym] [Petalburg Gym] Norman is right here; team is underlevelled (Hippopotas L7, Sandshrew L5). Plan: train on Route 102/104 to ~L12-14 before challenging Norman.
+- [0:19, 0 badges, Route102] (auto) Caught: DIGLETT:4. Party: HIPPOPOTAS:8 SANDSHREW:7 DIGLETT:4.
+- [0:44, 0 badges, PetalburgCity_PokemonCenter_1F] [Route 102] Trained team: HIPPOPOTAS L13, DIGLETT L13 (caught on Route 102), SANDSHREW L12. Healed in Petalburg. Next: challenge Norman at Petalburg Gym.
+- [0:45, 0 badges, PetalburgCity_Gym] [Petalburg Gym] Norman refuses a battle until 4 badges (dialogue: 'challenge me when you show me four GYM BADGES'). Gym skipped for now; go to Roxanne in Rustboro.
+- [0:56, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SANDSHREW:14 DIGLETT:13 HIPPOPOTAS:14. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:57, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:57, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SANDSHREW:14 DIGLETT:14 HIPPOPOTAS:14.
+- [0:57, 1 badges, RustboroCity_Gym] [Rustboro, 1 badge: STONE] Beat Roxanne with auto (team Hippo L14, Sandshrew L14, Diglett L13). Got TM06 Rock Tomb. Next: Dewford/Mauville route; Norman later needs 4 badges.
+- [1:01, 1 badges, Route116] (auto) Caught: NINCADA:11. Party: SANDSHREW:15 DIGLETT:14 HIPPOPOTAS:14 NINCADA:11.
+- [1:18, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: MAREANIE:14 WARTORTLE:16. Party: HIPPOPOTAS:16 DIGLETT:16 SANDSHREW:16 NINCADA:12.
+- [1:19, 1 badges, RustboroCity_PokemonCenter_1F] [1:19, 1 badge, RustboroCity_PokemonCenter_1F] Lost to rival MAY in Rustboro Devon Corp (I set battle to auto; she had Mareanie L14 + Wartortle L16, lost 8 turns). Healed. Lesson: battle rival turn by turn at full HP. Got POKENAV, Great Ball. Next: Briney boat to Dewford, Brawly.
+- [1:28, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NINCADA:13 DIGLETT:16 HIPPOPOTAS:17 SANDSHREW:18. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:31, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:31, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NINCADA:14 DIGLETT:17 HIPPOPOTAS:18 SANDSHREW:18.
+- [1:32, 2 badges, DewfordTown_PokemonCenter_1F] [1:30, 2 badges, DewfordTown] Badge 2 KNUCKLE won (Brawly). Team: Hippo L18, Diglett L17, Sandshrew L18, Nincada L14. Brawly's Makuhita nearly wiped us; Force Palm is strong. Next: Wattson at Mauville (Electric, Ground immune). Route via Slateport/Route 110. Norman needs 4 badges.
+- [1:37, 2 badges, GraniteCave_1F] (auto) Caught: CUBONE:14. Party: HIPPOPOTAS:18 DIGLETT:18 SANDSHREW:19 NINCADA:15 CUBONE:14.
+- [1:48, 2 badges, SlateportCity_OceanicMuseum_2F] Slateport: Devon goods delivered to Capt Stern (Oceanic Museum 2F) after beating Aqua grunt; Archie seen. Next: Route 110 north to Mauville, Wattson gym (Electric; ground immune). Team: Hippo L20, Sandshrew L20, Diglett L19, Nincada L16, Cubone L16.
+- [1:54, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: PSYDUCK:15 MAREANIE:15 WARTORTLE:17. Party: NINCADA:17 DIGLETT:19 SANDSHREW:21 HIPPOPOTAS:20 CUBONE:18.
+- [1:56, 2 badges, Route110] (auto) Caught: DIGLETT_ALOLA:17. Party: HIPPOPOTAS:21 DIGLETT:19 SANDSHREW:21 NINCADA:18 CUBONE:18 DIGLETT_ALOLA:17.

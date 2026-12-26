@@ -1,0 +1,23 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GROUND, starter DRILBUR:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Started with Drilbur (pure GROUND) at Birch's lab. Beat rival May on Route 103 (she has Squirtle), got Pokedex, Exp Share, 5 Poke Balls. Plan: see Norman in Petalburg, catch ground-type Pokemon only (Geodude, Sandshrew, Diglett, Marshtomp-type not pure). Need a team of 6 ground types.
+- [0:24, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: DRILBUR:12.
+- [0:33, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: SANDSHREW:10. Party: DRILBUR:14.
+- [0:35, 0 badges, Route116] (auto) Caught: SANDSHREW:10. Party: DRILBUR:14 SANDSHREW:10.
+- [0:36, 0 badges, Route116] (auto) Caught: DIGLETT:10. Party: DRILBUR:14 SANDSHREW:10 DIGLETT:10.
+- [0:37, 0 badges, RustboroCity_PokemonCenter_1F] Resumed at Route116 with DRILBUR L14, SANDSHREW L10, DIGLETT L10 (all pure GROUND). Plan: heal, train a bit on the way, then Roxanne's Rustboro gym (Ground is strong vs Rock).
+- [0:44, 0 badges, Route116] (auto) Caught: NINCADA:11. Party: DRILBUR:16 SANDSHREW:13 DIGLETT:13 NINCADA:11.
+- [0:45, 0 badges, RustboroCity_PokemonCenter_1F] Caught NINCADA L11 (Bug/Ground; counts as ground). Note: do NOT evolve into Ninjask (Bug/Flying) unless it's okay with monotype rule; Shedinja also not ground. Team: DRILBUR 16, SANDSHREW 13, DIGLETT 13, NINCADA 11. Heading to Roxanne next.
+- [0:48, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DRILBUR:16 SANDSHREW:13 DIGLETT:13 NINCADA:11. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:49, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:49, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DRILBUR:16 SANDSHREW:14 DIGLETT:13 NINCADA:12.
+- [0:49, 1 badges, RustboroCity_Gym] Badge 1 (Stone Badge) won vs Roxanne with Drilbur L16 + Ground team (auto). Got TM06 Rock Tomb. Next: Dewford/Mauville/Petalburg path to Wattson/Flannery etc. Check state for next step.
+- [1:14, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: MAREANIE:14 WARTORTLE:16. Party: DRILBUR:18 SANDSHREW:15 DIGLETT:15 NINCADA:13.
+- [1:14, 1 badges, RustboroCity_PokemonCenter_1F] Lost rival May rematch in Rustboro (Mareanie + Wartortle L16; Water is 2x vs Ground). Team: DRILBUR 18, SANDSHREW 15, DIGLETT 15, NINCADA 13. Have POKENAV, Devon Parts/Letter delivered to Mr Stone. Next: train to ~L20, then Dewford (Brawly), Water foes are the threat. Note: I used auto for the rival; play it manually next time.
+- [1:31, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SANDSHREW:18 DRILBUR:19 DIGLETT:18 NINCADA:15. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:33, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:33, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SANDSHREW:19 DRILBUR:19 DIGLETT:18 NINCADA:16.
+- [1:33, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won vs Brawly at Dewford with Sandshrew L18 (auto). Team: Drilbur 19, Sandshrew 18, Diglett 18, Nincada 15; Exp Share held. Next: Wattson (Mauville, Electric - Ground is immune to Electric, good) or Flannery/Winona routes; Water types are the risk. Letter for Steven still undelivered (Dewford/Briney mention).
+- [1:36, 2 badges, GraniteCave_B1F] (auto) Caught: MUDBRAY:15. Party: SANDSHREW:20 DRILBUR:19 DIGLETT:18 NINCADA:16 MUDBRAY:15.
+- [1:38, 2 badges, GraniteCave_StevensRoom] (auto) Caught: CUBONE:16. Party: SANDSHREW:20 DRILBUR:20 DIGLETT:19 NINCADA:17 MUDBRAY:15 CUBONE:16.
+- [1:48, 2 badges, SlateportCity_PokemonCenter_1F] [1:47, 2 badges, Slateport Museum] Delivered Devon Parts to Capt Stern (Team Aqua grunt + Archie showed up, we won vs grunt; Archie left). Team: Diglett 20, Drilbur 21, Nincada 17, Sandshrew 21, Mudbray 17, Cubone 17. Next: Wattson, Mauville Gym (Electric - Ground immune).
+- [2:10, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: CUBONE:23 DRILBUR:25 SANDSLASH:25 DIGLETT:24 MUDBRAY:24. Theirs: CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25.

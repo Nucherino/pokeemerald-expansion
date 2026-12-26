@@ -1,0 +1,2 @@
+- [1:46, 2 badges, SlateportCity_SternsShipyard_1F] Devon's goods are for Captain Stern, but Stern is not in Stern's Shipyard in Slateport City. Where is he, and who is Dock?
+- [1:46, 2 badges, SlateportCity_OceanicMuseum_2F] In Oceanic Museum 2F I cannot find Captain Stern; only a scientist is visible. Is Stern hidden or inside the room behind the Aqua grunts on 1F?

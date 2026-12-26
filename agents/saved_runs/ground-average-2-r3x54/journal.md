@@ -1,0 +1,18 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GROUND, starter SANDILE:5. In Prof. Birch's lab in Littleroot.
+- [0:18, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to LYLE: WURMPLE:3 WURMPLE:3 WURMPLE:3 WURMPLE:3. Party: SANDILE:12.
+- [0:20, 0 badges, Route104] (auto) Caught: DIGLETT:8. Party: SANDILE:12 DIGLETT:8.
+- [0:29, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: SANDILE:14 DIGLETT:10.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SANDILE:14 DIGLETT:11. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SANDILE:14 DIGLETT:11. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:34, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: LILEEP:11 GEODUDE:10 NOSEPASS:13. Party: SANDILE:14 DIGLETT:11.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: SANDILE:14 DIGLETT:11. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:37, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SANDILE:15 DIGLETT:13.
+- [0:39, 1 badges, RustboroCity_PokemonCenter_1F] Took over at Rustboro after Badge 1 (Stone). Team: SANDILE L15, DIGLETT L13. Next: Team Aqua thief on Route 116, then Devon's goods. Plan: catch more Ground-types, keep team levelled.
+- [0:42, 1 badges, Route116] (auto) Caught: SANDSHREW:11. Party: DIGLETT:14 SANDILE:15 SANDSHREW:11.
+- [1:00, 1 badges, RustboroCity_DevonCorp_3F] Got Devon Parts back, delivered to Mr Stone (Devon Corp Rustboro), received POKENAV and LETTER. Team: SANDILE L18, DIGLETT L15, SANDSHREW L14. Next: Mr Briney boat to Dewford (Brawly gym). Team Aqua/Magma active.
+- [1:03, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_MUDKIP: MAREANIE:14 WARTORTLE:16. Party: SANDSHREW:14 DIGLETT:15 SANDILE:18.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: DIGLETT:16 SANDILE:18 SANDSHREW:16. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:20, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: DIGLETT:16 SANDILE:19 SANDSHREW:16.
+- [1:25, 1 badges, GraniteCave_1F] (auto) Caught: CUBONE:16. Party: SANDILE:20 DIGLETT:17 SANDSHREW:17 CUBONE:16.
+- [1:32, 1 badges, GraniteCave_1F] (auto) Caught: GEODUDE:16. Party: CUBONE:18 DIGLETT:18 SANDILE:21 SANDSHREW:19 GEODUDE:16.
