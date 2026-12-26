@@ -136,3 +136,5 @@
 - [11:43, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
 - [11:44, 8 badges, EverGrandeCity_DrakesRoom] Beat Sidney, Phoebe, Glacia, Drake (2nd try) with Gloom Moonblast, Nidorina Ice Beam, Arbok Gunk Shot. Drake's Flygon Earthquake 2x on all poison mons (~190-220 dmg) is the main threat. Next: Champion (Wallace).
 - [11:44, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GLOOM:65 NIDORINA:70 MUK_ALOLA:68 TOXICROAK:71 ARBOK:75 VENOMOTH:70. Theirs: WAILORD:68 TENTACRUEL:68 LUDICOLO:69 SEAKING:69 MILOTIC:71 GYARADOS:74.
+- [11:48, 8 badges, EverGrandeCity_HallOfFame] [11:49, 8 badges, EverGrandeCity_HallOfFame] Beat WALLACE and reached the HALL OF FAME (credits played). Team: GLOOM L66, NIDORINA L71, MUK_ALOLA L69, TOXICROAK L72, ARBOK L76, VENOMOTH L71. Post-game: Wally and Gym Leader rematches remain optional; keep playing until a tool says RUN OVER.
+- [11:48, 8 badges, LittlerootTown_BrendansHouse_2F] [RUN OVER] Champion of the Pokémon League with 8 badges, Hall of Fame reached at 11:48 play time. Team: Gloom, Nidorina, Muk-Alola, Toxicroak, Arbok, Venomoth. Post-game Wally and Gym rematches were not played.
