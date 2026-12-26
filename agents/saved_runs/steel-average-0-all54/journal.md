@@ -71,3 +71,9 @@
 - [8:53, 7 badges, SeafloorCavern_Room1] [8:53, 7 badges, SeafloorCavern_Room1] Took over in Seafloor Cavern Room1. Perrserker 21/162 and Klinklang 38/160 are low; heal soon. Goal: beat Team Aqua in the cavern, then Victory Road / Ever Grande.
 - [9:00, 7 badges, MossdeepCity_PokemonCenter_1F] [9:0, 7 badges] Archie beaten in Seafloor Cavern (Room9 -> 17,42). Got Thrash for Perrserker. Next: heal, Dive Route 126 to Sootopolis, Steven, Wallace (Cave of Origin); Klefki trial at RusturfTunnel (go to 'guardian'). Note: no Ultra Balls in bag despite purchase; only 1 Premier Ball; Steelix escaped.
 - [9:12, 7 badges, CaveOfOrigin_1F] [9:12, 7 badges, CaveOfOrigin_1F] Took over at Cave of Origin (5,12). Team: Perrserker L54, Kingambit L55/L53, Tinkaton L56, Bronzong L53, Klinklang L57. Next: Wallace here, then Ever Grande (Victory Road).
+- [10:04, 7 badges, NewMauville_Entrance] [10:04, 7 badges, NewMauville_Entrance] Took over. Team: Perrserker L58, Kingambit L57/L55, Tinkaton L57, Bronzong L55, Klinklang L59, all healthy. Next: Sky Pillar trials (3 trials), first Aggron in NewMauville_Inside.
+- [10:04, 7 badges, NewMauville_Entrance] (auto) Caught: FERROTHORN:49. Party: PERRSERKER:58 KINGAMBIT:57 KINGAMBIT:55 TINKATON:57 BRONZONG:56 KLINKLANG:59.
+- [10:05, 7 badges, NewMauville_Entrance] (auto) Caught: MAGNEMITE:29. Party: PERRSERKER:58 KINGAMBIT:57 KINGAMBIT:55 TINKATON:57 BRONZONG:56 KLINKLANG:59.
+- [10:06, 7 badges, NewMauville_Entrance] (auto) Caught: COPPERAJAH:49. Party: PERRSERKER:58 KINGAMBIT:57 KINGAMBIT:55 TINKATON:57 BRONZONG:56 KLINKLANG:59.
+- [10:07, 7 badges, NewMauville_Entrance] (auto) Caught: TOGEDEMARU:49. Party: PERRSERKER:58 KINGAMBIT:57 KINGAMBIT:56 TINKATON:58 BRONZONG:56 KLINKLANG:59.
+- [10:19, 7 badges, NewMauville_Entrance] (auto) Caught: SKARMORY:49. Party: PERRSERKER:59 KINGAMBIT:58 KINGAMBIT:56 TINKATON:58 BRONZONG:56 KLINKLANG:59.

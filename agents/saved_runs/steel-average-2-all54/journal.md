@@ -88,3 +88,18 @@
 - [10:45, 8 badges, CaveOfOrigin_B1F] (auto) Caught: COBALION:50. Party: MAGNEZONE:65 PERRSERKER:59 KINGAMBIT:58 KLINKLANG:59 AGGRON:56 METAGROSS:57.
 - [10:46, 8 badges, CaveOfOrigin_1F] (auto) Caught: DOUBLADE:61. Party: MAGNEZONE:65 PERRSERKER:59 KINGAMBIT:58 KLINKLANG:59 AGGRON:57 METAGROSS:57.
 - [11:11, 8 badges, MarineCave_End] [11:11, 8 badges, MarineCave_End] Legend 2/3 done: Celesteela (Marine Cave, wild, fainted to Spark; counts as faced). Premier Ball missed. Victory Road still needs 1 more legend + 4 Gym Leader rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan). Scientist: Route119_WeatherInstitute_2F, then go(to='storm').
+- [11:36, 8 badges, Route115] [11:40, 8 badges, Route115] Took over again (steel-average-2-all54, STEEL). Party: MAGNEZONE L69, PERRSERKER L62, KINGAMBIT L61, KLINKLANG L62, AGGRON L59, METAGROSS L59. Victory Road needs 1 more legend + 4 gym leader rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liz, Juan). Plan: rematch leaders starting nearest.
+- [11:37, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: MAGNEZONE:69 PERRSERKER:62 KINGAMBIT:61 KLINKLANG:62 AGGRON:59 METAGROSS:59. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [11:39, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [11:46, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: MAGNEZONE:70 PERRSERKER:62 KINGAMBIT:62 KLINKLANG:63 AGGRON:59 METAGROSS:60. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [11:50, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [12:08, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: MAGNEZONE:71 PERRSERKER:63 KINGAMBIT:63 KLINKLANG:64 AGGRON:60 METAGROSS:60. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [12:11, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [12:14, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: MAGNEZONE:71 PERRSERKER:64 KINGAMBIT:63 KLINKLANG:64 AGGRON:60 METAGROSS:61. Theirs: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [12:17, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [12:21, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: MAGNEZONE:71 PERRSERKER:65 KINGAMBIT:64 KLINKLANG:65 AGGRON:61 METAGROSS:61. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [12:25, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [12:30, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: MAGNEZONE:72 PERRSERKER:65 KINGAMBIT:65 KLINKLANG:65 AGGRON:61 METAGROSS:62. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [12:31, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [12:42, 8 badges, TerraCave_End] (auto) Caught: HEATRAN:54. Party: METAGROSS:63 PERRSERKER:67 KINGAMBIT:66 KLINKLANG:67 AGGRON:62 MAGNEZONE:73.
+- [12:42, 8 badges, TerraCave_End] [12:42, 8 badges, TerraCave_End] Caught HEATRAN L54 (Master Ball, legend 3/3 via storm cave, Maxie boss beaten) -> sent to PC BOX1. Victory Road now open. Next: Ever Grande City, Victory Road, Elite Four. Party: MAGNEZONE L73, PERRSERKER L67, KINGAMBIT L66, KLINKLANG L67, AGGRON L62, METAGROSS L63.

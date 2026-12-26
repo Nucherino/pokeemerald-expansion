@@ -10,3 +10,4 @@
 - [10:41, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road is gated: state says it opens after facing 3 legendary Pokemon and beating 4 gym leaders again (0 of 3, 0 of 4). Where are the legendaries, and where are the leader rematches?
 - [10:58, 8 badges, EverGrandeCity] Victory Road is closed: it needs 3 legendary Pokemon faced (only 1 done) and 4 Gym Leader rematches. Where are the other legendary Pokemon and what is the quest order?
 - [11:34, 8 badges, Route118] On Route 118 a Doublade stood at the door (9,6) to TerraCave; I beat it but the door tile still blocks walking up from (9,7). What blocks it?
+- [12:34, 8 badges, Route121] Victory Road needs one more legendary Pokémon faced (2 of 3 done: Celesteela in Marine Cave, and an earlier one). I cannot tell from the quest log which legend is left or where it is.

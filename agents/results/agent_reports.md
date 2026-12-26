@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 01:40
+# Agent reports, Dec 26 01:55
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -67,7 +67,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **2:00 DewfordTown_Gym**: Battle move menu: the move list shows PP and type only in small text, and the type-effectiveness of each move against the foe is not shown, so it is easy to pick a stat move like Hone Claws in a fight. A short effectiveness hint next to each move would help.
 - **8:38 MossdeepCity_Gym**: Battle switch/choice menus in double battles are confusing: after choosing 'switch 3' the game asked what the active Pokémon would do instead of sending the new one in, and 'switch KINGAMBIT' errored saying it was already coming in. A clearer prompt would name the slot and the incoming Pokémon, and a summary of which switch is queued would help. I did not open the summary pages in this session.
 
-## Lost, and asked for help (27)
+## Lost, and asked for help (29)
 
 ### steel-average-0-all54 (7 badges, playing)
 - **0:53 Route104_MrBrineysHouse**: Devon's goods are returned; the quest says to deliver the letter to a sailor who goes to Dewford, but Mr. Briney's boat / sailor isn't visible at Route104_MrBrineysHouse. Where is the boat to Dewford?
@@ -87,6 +87,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:46 NewMauville_Entrance**: New Mauville entrance door is locked ("The door is locked") and the Aggron trial inside is unreachable from Mauville or Entrance; I have 7 badges and need the Aggron trial for the Sky Pillar.
 - **10:24 SkyPillar_Top**: On the top floor of Sky Pillar, a wall maze; the way north is closed after a Dialga scene ('The awakened DIALGA set off'). Where do I go next?
 - **10:43 CaveOfOrigin_B1F**: Victory Road needs 3 legendary Pokemon faced (Legends faced 0 of 3), the log names an entry LEGENDS; I am in Cave of Origin B1F, a closed room with no visible exit, and do not know where the legendaries are.
+- **11:22 Underwater_MarineCave**: Weather Institute scientist says rain over Route 125 and to SURF there and DIVE at the dark water to find the legend; I reached Underwater_MarineCave (a tiny dead-end cave behind a door at 22,10 on Underwater_Route125) and nothing appears. Where does the third legend (Kyogre) show up?
 
 ### steel-average-2-all54 (8 badges, playing)
 - **2:15 SlateportCity_OceanicMuseum_2F**: Captain Stern is not in the Slateport Oceanic Museum where the quest log says; I can't find him. Where is he and where do the Devon Goods go?
@@ -101,4 +102,5 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:41 SootopolisCity_PokemonCenter_1F**: Victory Road is gated: state says it opens after facing 3 legendary Pokemon and beating 4 gym leaders again (0 of 3, 0 of 4). Where are the legendaries, and where are the leader rematches?
 - **10:58 EverGrandeCity**: Victory Road is closed: it needs 3 legendary Pokemon faced (only 1 done) and 4 Gym Leader rematches. Where are the other legendary Pokemon and what is the quest order?
 - **11:34 Route118**: On Route 118 a Doublade stood at the door (9,6) to TerraCave; I beat it but the door tile still blocks walking up from (9,7). What blocks it?
+- **12:34 Route121**: Victory Road needs one more legendary Pokémon faced (2 of 3 done: Celesteela in Marine Cave, and an earlier one). I cannot tell from the quest log which legend is left or where it is.
 
