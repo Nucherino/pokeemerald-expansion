@@ -7,3 +7,4 @@
 - [10:38, 8 badges, Route134] Where exactly is the dark patch on Route 134 to DIVE into (for the Desert Ruins seal)? I cannot see it on look.
 - [10:47, 8 badges, Route105] Legend sealed doors (Island Cave on Route 105, Desert Ruins on Route 111) are blocked: something blocks the door. Where is the dive spot/key that opens them, and what is the dark patch on Route 105 and 134?
 - [10:52, 8 badges, Route105] Island Cave on Route 105: the cave door at the foot of the rock (9,20) will not open; walking up from (9,21) is blocked. What opens it?
+- [11:03, 8 badges, Route120] Route 120 Ancient Tomb door at (7,55) is blocked by an unseeable something; Devon Scope had no effect the second time, interact gives no prompt
