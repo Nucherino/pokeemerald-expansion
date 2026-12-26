@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 07:07
+# Agent reports, Dec 26 07:22
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -17,12 +17,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:56 MauvilleCity_PokemonCenter_1F**: Route 110 wild Sizzlipede (Fire/Bug) knocked our lead Swinub (Ice/Ground, L29, 77 HP) to 0 HP in one battle while train was running; Ice team has no good answer to Fire, so auto-training there is a trap. Maybe the Fire-type wild encounters on Route 110 are too hard for an Ice-only team at L29.
 - **5:09 LavaridgeTown_PokemonCenter_1F**: Flannery's Torkoal is very hard for an Ice-only team: its Lava Plume is 4x against Grass/Ice and sun makes it hit harder, and the gym leader uses a Hyper Potion mid-fight, undoing ~40% of the damage. Ice types at L33 get KO'd in one or two hits, so a fourth badge needs a Rock/Water answer or many more levels.
 
-### ice-average-2-r2x54 (7 badges, playing)
+### ice-average-2-r2x54 (8 badges, playing)
 - **3:12 PetalburgCity_PokemonCenter_1F**: Norman's gym team (Spinda, Vigoroth, Kecleon, Linoone, Slaking) is all NORMAL type, so every ICE move hits neutral and there is no super-effective answer in a monotype ice team; a Lv31-35 team at Lv30-34 lost 26-turn battle. Gym difficulty spike with no note in-game that a Fighting/another move type is needed; maybe offer a TM (e.g. Focus Punch/Secret Power) or a clearer warning.
 
 ## Ideas (0)
 
-## Reviews (19)
+## Reviews (20)
 
 ### ice-average-0-r2x54 (7 badges, playing)
 - **0:46 RustboroCity_Gym**: 6/10. The first stretch is fun in short bursts: Pryce's Water Pulse TM is a good nudge, and Roxanne's Rock team gives an ICE player a real reason to want Water Pulse. But an ICE-only run is thin on early options: Route 104 gave Cubchoo and a Snover (Grass/Ice) that fainted before I could catch it, and Snorunt is the only ICE I had until then, so the team felt weak. In the Roxanne fight Snorunt and Cubchoo both fell to Nosepass's Rock Throw, and it was my last Pokémon that won it with a single Water Pulse, which felt close and lucky rather than powerful.
@@ -41,15 +41,16 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:14 PetalburgCity_WallysHouse**: 6/10 for the Balance Badge run so far: a monotype Ice team is a fun, distinctive challenge, and Dad's gym story beats (Vs. Seeker, Surf from Norman) land well. Against Norman's all-Normal team, though, Ice is only neutral and our STAB barely hurts, so the fight came down to Slaking's HP and a lot of turns (19), and I lost the first attempt with a lead that was too weak. Wild grass and Route 104 give almost no XP at Lv37-40 (Lv15 Nidoran gave 56 XP to a 37), so training to keep up with bosses is slow and tedious. The Pokémon Center heal plus gift TM and HM made the rematch feel rewarding.
 - **7:24 FortreeCity_Gym**: 8/10 so far: the Team Aqua/Magma set-pieces, May's rivalry and the Devon Scope/Steven gate are fun, and the Ice monotype feels strong once Beartic, Abomasnow and Avalugg get Blizzard and Brick Break coverage. Bosses like Norman, May and Winona were fair but took real team rebuilding; the main threat is Steel and Fairy types (Magnezone, Tinkatuff) that punish ice moves. Winona and the Fortree gym trainers fell easily once the team was at 40+, and wild levels climb fast, which makes training easy but routes feel trivial.
 
-### ice-average-2-r2x54 (7 badges, playing)
+### ice-average-2-r2x54 (8 badges, playing)
 - **0:28 RustboroCity_Gym**: 6/10. Route 102 to Rustboro is a fair stretch: catching Snover and Cubchoo gives some variety, and Roxanne's gym is a clear goal. But the monotype constraint hurts hard early: Snover is GRASS/ICE, so pure ICE options are very thin, and the team is levelling slowly against Roxanne's Rock types, where Ice moves only do neutral damage. Nosepass's Rock Throw two-shots my ICE Pokémon, so the fight felt tight and a bit luck-based. Boss battles feel like they need a Water or Grass backup from a single-type pool, which makes the gym feel harder than it should be.
 - **1:16 DewfordTown_PokemonCenter_1F**: 8/10 so far: a monotype ICE run is a real challenge, and Brawly's team (L12-15) felt beatable with Sealeo L22 while the Dewford trainers on the walk in were tougher than the Leader. Training on Route 104 worked well, though every battle ends with a Pokémon at low HP, so training is slow and needs a Pokémon Center trip every few battles. The gym and TM44 reward are fine. More ice-friendly wild Pokémon on early routes would help keep the team's levels up.
 - **1:55 MauvilleCity_PokemonCenter_1F**: 8/10 so far (3 badges). Ice-only is a fun constraint: Sealeo, Cubchoo, Snover and wild Bergmite carry the team, and the rival and Gym trainers keep it interesting. Wattson's gym has rigged doors that are fun, but his team (Voltorb, Magneton, Electrike, Manectric L19-22) hit the team hard; I lost two mons in a row to it. Ice-only team is short of variety so far; catching more of the type matters early.
 - **4:07 PetalburgCity_WallysHouse**: 6/10. Badge 5 (Norman) was the hardest fight so far: his Slaking's Yawn and Facade, and Linoone's Belly Drum followed by crit Headbutts, took out whole Pokémon in one or two turns, and I lost twice before winning with turn-by-turn play. Kecleon's Color Change turned my Ice Beam into a resisted move mid-fight, which was a surprise. Fun parts: the Sealeo to Walrein evolution, the Mt Chimney cable car, and Flannery's gym. An ice-only team feels strong against the Normal-type gym, but every foe is Normal so the moves that matter are just STAB, and Walrein/Glaceon carried it.
 - **5:00 FortreeCity_Gym**: 8/10. Beating Winona with an all-ice team felt good: Pelipper and Swablu fall fast to Ice, and Beartic's Icicle Crash finished the gym. The Norman fight was the lowpoint: Slaking and Linoone punished a too-low team for several tries, and the wall was a level gap rather than a clever puzzle. Winona's Hyper Potion use on Pelipper stalled a long fight and felt a bit unfair when Aurora Beam only chipped. Our Ice team looks good and feels powerful once the levels catch up, and the Fly and Surf HMs arrive at a useful pace. Many trainers and the Exp Share keep the whole party levelling together, which makes the run less grindy.
 - **6:48 MossdeepCity_Gym**: 8/10. The ice-only team is fun, and Winona and Tate & Liza are real puzzles about which ice move hits two foes and when to swap Pokémon. Tate & Liza were hard: Hypnosis and Confuse Ray put two of my Pokémon to sleep or confusion, and I had no sleep cure in the bag, so a cheap sleep-cure item in a Mart would help. The team feels powerful against bosses, though some mid-game Pokémon are thin on bulk. The double-battle foe list in the fight screen was clear enough to plan around.
+- **8:18 SootopolisCity_PokemonCenter_1F**: 8/10. The all-Ice team is strong and fun against a nicely themed Hoenn story, with the Sea Floor Cavern, the Sky Pillar and the Mt Pyre/Shoal trials giving real variety. Juan's Gym was a tough, enjoyable fight: his team of Lanturn, Mantine, Gorebyss, Whiscash, Walrein and Kingdra took most of my party to 0 HP even with type advantage, so the team felt strong but not overpowered. The post-Badge requirement (three legendaries plus four Gym Leader rematches before Victory Road) is a welcome late-game gate, though it asks for a lot of back-and-forth travel. Some scenes repeat dialogue and I had to hunt for NPCs (Wallace blocking the Gym door), which slowed things down.
 
-## Screens and menus (13)
+## Screens and menus (14)
 
 ### ice-average-0-r2x54 (7 badges, playing)
 - **0:49 RustboroCity_PokemonCenter_1F**: In battle, after the fainted Pokémon, the switch party screen: pressing DOWN/RIGHT and A via keys did not visibly move the cursor, and only battle(action='switch 2') worked. The keys route gave the same picture repeatedly; clearer cursor feedback would help.
@@ -64,24 +65,29 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:43 LavaridgeTown_Gym_1F**: The move-learn prompt on level up: pressing A on the 'new move' slot silently replaced Dig (a key TM-learned move) with Amnesia, and the prompt says 'Should another move be forgotten' with no clear visible list or confirmation. I had no way to tell which slot was which. Want: a clear list of the four current moves plus the new one, with a Yes/No confirm 'Forget Dig?' before the move is lost.
 - **7:24 FortreeCity_Gym**: The battle report does not say why a move "doesn't affect" a foe (Levitate ability on Magnezone), so Ground moves seem to fail for no visible reason. Showing the ability or a short note about the immunity would help.
 
-### ice-average-2-r2x54 (7 badges, playing)
+### ice-average-2-r2x54 (8 badges, playing)
 - **0:28 RustboroCity_Gym**: Battle screen: the move list after 'What will X do?' shows only names and PP, while the type/power/accuracy info is hidden in the state readout. A small type and power label next to each move in the battle menu would save guessing which attack is super effective. Not a major issue, but it would help a new player.
 - **1:16 DewfordTown_PokemonCenter_1F**: Using items outside battle (use_item on a Potion) leaves the menu showing "Choose a POKéMON." after each use, so it is unclear whether the item menu has closed. A clearer "Used on X" line and the menu closing back to the field would help.
 - **3:02 LavaridgeTown_Gym_1F**: Cable car at Route 112 / Mt Chimney: interacting gives "ready to go down/up" in a Yes/No box, and the ride is a long cutscene that needs many WAIT presses. Less waiting would help, and the station name shown in the state (MtChimney_CableCarStation) does not say which end is top or bottom.
 - **5:00 FortreeCity_Gym**: PokéNav > HOENN MAP (full view): the map is small and low-contrast, with the town names in a small box at the bottom, and it is hard to tell at a glance where you are or which route is which. Water and land are both pale blue-green, and the sea routes look like the land ones. Suggested change: a flashing marker on the current town, a larger name label, and a colour key for routes, badge-locked areas and visited towns.
+- **8:18 SootopolisCity_PokemonCenter_1F**: The battle menu offers no clear indication when Mega Evolution is available for Abomasnow (with Abomasite and Mega Ring in the bag), so the player has to guess where the option is. Please show a Mega button or label on the battle menu when the Mega Ring and a matching stone are present.
 
-## Lost, and asked for help (7)
+## Lost, and asked for help (11)
 
 ### ice-average-0-r2x54 (7 badges, playing)
 - **3:38 LavaridgeTown_Gym_B1F**: Lavaridge gym hiker Eli's Houndoom one-shots my whole Ice team; how do I get past Flannery's gym as an Ice-type monotype team at about Lv30?
+- **9:05 SeafloorCavern_Room6**: In Seafloor Cavern (after Dive), where is the Team Aqua boss (Archie) and how do I reach him through the boulder rooms and current maze?
 
 ### ice-average-1-r2x54 (7 badges, playing)
 - **1:05 RustboroCity_PokemonCenter_1F**: Where can I catch more ICE-type Pokémon (Snorunt, Spheal, Sealeo, Snover, Swinub) in Hoenn before Dewford? Team is weak to Steel rivals (MAY's Pawniard beat me).
 - **4:26 LavaridgeTown_PokemonCenter_1F**: Flannery's Fire gym as an all-Ice monotype team: which Ice-type Pokemon or moves beat Fire types, and where to catch them before Lavaridge gym?
 - **5:30 Route112**: Flannery's gym in Lavaridge: her Torkoal (sun-boosted Lava Plume) and Numel/Slugma/Magby/Vulpix keep beating my all-ice team. What is the best way to build the team to beat her?
 - **7:47 JaggedPass**: Where is the Team Magma hideout entrance now that I have the Magma Emblem, and how do I get to Mossdeep by sea?
+- **9:41 SeafloorCavern_Room6**: In Seafloor Cavern (Team Aqua hideout under the sea), I cannot find the Team Aqua boss; the rooms are mazes with boulders and currents. Where do I go next?
 
-### ice-average-2-r2x54 (7 badges, playing)
+### ice-average-2-r2x54 (8 badges, playing)
 - **0:35 Route116**: Route 116 to Verdanturf is blocked for me; Devon's goods thief (Team Aqua) is said to be to the east, and the go tool says no way to Verdanturf without a field move.
 - **6:05 LilycoveCity**: In Lilycove a Team Aqua Wailmer blocks the sea at (76,12) and the Aqua member says leap out of the water, but nothing happens when I talk to them; I cannot reach Mossdeep by Surf.
+- **8:24 CaveOfOrigin_B1F**: Cave of Origin in Sootopolis: the legendary inside is not reachable from B1F; where do I find the legendary to face for the Victory Road legends requirement?
+- **9:27 Route120**: Island Cave on Route 105 (Regice) entrance is blocked when walking up into the cave door at (9,20) from the sandbar; Legends text says the ruins are opened by DIVE on Route 134 at a dark patch. Where exactly is the dive spot on Route 134?
 

@@ -1,1 +1,2 @@
 - [3:38, 3 badges, LavaridgeTown_Gym_B1F] Lavaridge gym hiker Eli's Houndoom one-shots my whole Ice team; how do I get past Flannery's gym as an Ice-type monotype team at about Lv30?
+- [9:05, 7 badges, SeafloorCavern_Room6] In Seafloor Cavern (after Dive), where is the Team Aqua boss (Archie) and how do I reach him through the boulder rooms and current maze?

@@ -14,6 +14,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 0 | 3.3 | 3.3 | 41.3 |
 | WINONA | 3 | 3 | 1.0 | -1.3 | 3.3 |
 | TATE_AND_LIZA | 3 | 2 | 1.3 | -0.7 | 3.7 |
+| JUAN | 1 | 1 | 1.0 | 1.0 | 15.0 |
 
 ## ice-average-0-r2x54
 
@@ -125,3 +126,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 2: won** (-1 above; before: 0 wild, 0 trainers, 2 min)
   - GLACEON:49 ABOMASNOW:45 BEARTIC:48 WALREIN:50 AVALUGG:47 JYNX:46
   - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **JUAN, try 1: won** (+1 above; before: 15 wild, 34 trainers, 83 min)
+  - GLACEON:55 ABOMASNOW:51 BEARTIC:55 WALREIN:57 JYNX:52 AVALUGG:53
+  - against LANTURN:53 MANTINE:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56

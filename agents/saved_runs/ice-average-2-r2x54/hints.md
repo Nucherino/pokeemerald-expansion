@@ -1,2 +1,4 @@
 - [0:35, 1 badges, Route116] Route 116 to Verdanturf is blocked for me; Devon's goods thief (Team Aqua) is said to be to the east, and the go tool says no way to Verdanturf without a field move.
 - [6:05, 6 badges, LilycoveCity] In Lilycove a Team Aqua Wailmer blocks the sea at (76,12) and the Aqua member says leap out of the water, but nothing happens when I talk to them; I cannot reach Mossdeep by Surf.
+- [8:24, 8 badges, CaveOfOrigin_B1F] Cave of Origin in Sootopolis: the legendary inside is not reachable from B1F; where do I find the legendary to face for the Victory Road legends requirement?
+- [9:27, 8 badges, Route120] Island Cave on Route 105 (Regice) entrance is blocked when walking up into the cave door at (9,20) from the sandbar; Legends text says the ruins are opened by DIVE on Route 134 at a dark patch. Where exactly is the dive spot on Route 134?
