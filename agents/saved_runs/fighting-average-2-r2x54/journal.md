@@ -1,0 +1,13 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIGHTING, starter MIENFOO:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: MACHOP:4. Party: MIENFOO:9 MACHOP:4.
+- [0:24, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MIENFOO:14 MACHOP:13. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: MIENFOO:14 MACHOP:14.
+- [0:26, 1 badges, RustboroCity_Gym] Stone Badge (Roxanne) won via auto; Mienfoo L14 and Machop L13 in party, 4 Poke Balls + 1 Great Ball. Healed at Rustboro Center. Next: Rustboro -> Dewford/Mauville route toward Dewford Gym (Brawly, Fighting is weak to... Brawly is Fighting so use Machop carefully? Machop is Fighting: Brawly is a Fighting type gym, so expect low effectiveness; catch Flying/Psychic-free non-fighting not allowed; consider Rock Tomb/ Low Sweep). Need more Fighting Pokémon: catch any Fighting-type in view.
+- [0:54, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_MUDKIP: WIGGLYTUFF:17 TOGEPI:19. Party: MACHOP:17 MIENFOO:17.
+- [1:02, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MIENFOO:18 MACHOP:18. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:04, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: MIENFOO:18 MACHOP:18.
+- [1:09, 1 badges, Route104] (auto) Caught: MAKUHITA:15. Party: MACHOP:19 MIENFOO:18 MAKUHITA:15.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: MACHOP:20 MIENFOO:19 MAKUHITA:16. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:17, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:17, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MACHOP:20 MIENFOO:19 MAKUHITA:17.

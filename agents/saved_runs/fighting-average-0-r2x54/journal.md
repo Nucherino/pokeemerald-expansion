@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIGHTING, starter RIOLU:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Started fighting-average-0-r2x54 (monotype FIGHTING). Starter Riolu (now L7). Got Pokedex, Dexnav, Exp Share, 5 Poke Balls from Birch's lab. Beat May on Route 103. Next: see Dad at Petalburg Gym (west of Oldale). Need to catch fighting types (Makuhita seen on Route 103 wild).
+- [0:09, 0 badges, Route103] (auto) Caught: MACHOP:3. Party: RIOLU:8 MACHOP:3.
+- [0:23, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MACHOP:13 RIOLU:14. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: MACHOP:14 RIOLU:15.
+- [0:25, 1 badges, RustboroCity_PokemonCenter_1F] Stone Badge (Roxanne) won with Machop+Riolu auto. Team: Riolu L14, Machop L13. Healed in Rustboro. Next: Dad said go to other gyms; Next quest line: Rustboro gym done -> likely Devon/Wattson (Mauville). Only 3 Poke Balls + 1 Great Ball; catch more Fighting types (Makuhita, Mankey, Hariyama etc.).
+- [0:34, 1 badges, RustboroCity_PokemonCenter_1F] [Session resume] Healed at Rustboro PC. Team: Machop L17, Riolu L17 (2 only). Badge 1 (Stone). Next: Team Aqua stole Devon's goods on Route 116; heading east there. Need more fighting-type catches (have 3 Poke Balls + 1 Great Ball).
+- [0:35, 1 badges, Route116] (auto) Caught: MACHOP:13. Party: MACHOP:17 RIOLU:17 MACHOP:13.
+- [0:41, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: WIGGLYTUFF:17 TOGEPI:19. Party: RIOLU:18 MACHOP:19 MACHOP:13.
+- [0:41, 1 badges, RustboroCity_PokemonCenter_1F] Lost to MAY at Route104 cottage (Wigglytuff L17 + Togepi L19) in auto. Riolu has no fighting move yet (Quick Attack/Feint/Metal Claw/Endure). Machop L19 is the best attacker (Low Kick, Low Sweep). Got Pokenav, Great Ball. Next: Briney to Dewford (Brawly gym). Need leveling + fighting catches.
+- [0:49, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MACHOP:19 MACHOP:15 RIOLU:19. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [0:51, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: MACHOP:19 MACHOP:16 RIOLU:19.
+- [0:55, 1 badges, Route104] (auto) Caught: MAKUHITA:16. Party: MACHOP:20 MACHOP:17 RIOLU:19 MAKUHITA:16.
+- [0:57, 1 badges, PetalburgCity_Mart] Lost to BRAWLY (Dewford) at L19 team via auto (14 turns). Brawly team: Meditite14, Mienfoo14, Machop14, Makuhita17. Caught MAKUHITA L16 on Route104. Bought 15 balls, TM23 Brick Break (Machop now has it, Revenge forgotten). Now training on Route 104 to L22+ before rematch; Dewford reachable via Briney's boat from Route104 house.
+- [1:10, 1 badges, PetalburgCity_PokemonCenter_1F] [Resume 1:10, Petalburg PC] Party: Machop L22, Machop L20, Riolu L21, Makuhita L19. Badge 1. Plan: train on Route 104 to ~L24 then Brawly (Dewford) via Briney/route. Brawly team is all Fighting-type, so Dark (Knock Off) and Ground/Rock/Flying-neutral moves matter; Fighting moves are weak vs them.
+- [1:20, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: MACHOP:23 MAKUHITA:20 RIOLU:22 MACHOP:21. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MACHOP:24 MAKUHITA:20 RIOLU:22 MACHOP:21.
+- [1:23, 2 badges, DewfordTown_PokemonCenter_1F] [Dewford, 2 badges] Won Knuckle Badge vs Brawly with Machop L21 finishing (Makuhita fainted to Force Palm). TM44 Bulk Up obtained. Lesson: Knock Off is NOT very effective vs Fighting types (Dark 0.5x); Fighting vs Fighting/Psychic is 0.5x in this hack. Next: check state Next line; Wattson (Mauville) or Devon goods on Route 116/Mauville.

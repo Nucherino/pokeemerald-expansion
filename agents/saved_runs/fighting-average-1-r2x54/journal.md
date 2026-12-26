@@ -1,0 +1,22 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIGHTING, starter TIMBURR:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: MACHOP:3. Party: TIMBURR:7 MACHOP:3.
+- [0:08, 0 badges, Route103] Monotype FIGHTING run. Starter Timburr (L5). Got Pokedex, Exp Share, 5 balls from May after beating her on Route 103 (May has Togepi). Caught Machop on Route 103 (L3). Next: see Dad at Petalburg Gym, then Route 104. Catch every fighting type (Mankey, Makuhita, Meditite, Hariyama path etc).
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MACHOP:13 TIMBURR:13. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: MACHOP:14 TIMBURR:14.
+- [0:28, 1 badges, RustboroCity_PokemonCenter_1F] [0:27, 1 badge STONE, Rustboro PokeCenter] Beat Roxanne (Archen, Nosepass), got Stone Badge + TM06 Rock Tomb. Team: Machop L14 (Focus Band), Timburr L14. Exp Share on. Next: Rustboro 'trouble' event, then Route 104 / Dewford side; catch every Fighting type (Mankey, Makuhita, Meditite...). Note: avoid pressing START by accident into OPTION (it was opened by my key sequence; backed out with B).
+- [0:36, 1 badges, Route116] (auto) Caught: MAKUHITA:13. Party: TIMBURR:16 MACHOP:17 MAKUHITA:13.
+- [0:41, 1 badges, RustboroCity_DevonCorp_3F] [0:41, 1 badge, Rustboro DevonCorp] Recovered Devon Parts from Aqua grunt in Rusturf Tunnel; got Pokenav and Letter from Mr Stone. Party: Timburr L17, Machop L17 (Focus Band, Exp Share), Makuhita L14. Next: Mr Briney boat to Dewford (Brawly gym). Catch fighting types (Mankey, Meditite, etc.).
+- [0:44, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: WIGGLYTUFF:17 TOGEPI:19. Party: TIMBURR:17 MACHOP:19 MAKUHITA:14.
+- [0:57, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MAKUHITA:17 TIMBURR:18 MACHOP:20. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [0:59, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [0:59, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MAKUHITA:17 TIMBURR:19 MACHOP:21.
+- [1:00, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle, Brawly, Dewford) won with auto. Party Machop L20, Timburr L18, Makuhita L17 (Exp Share). Got TM44 Bulk Up. Next: Steven letter? then Mauville/Wally route; catch more Fighting types (Mankey, Meditite caught? no, Meditite not yet mine).
+- [1:07, 2 badges, GraniteCave_1F] (auto) Caught: TYROGUE:18. Party: MAKUHITA:19 TIMBURR:21 MACHOP:22 TYROGUE:18.
+- [1:08, 2 badges, GraniteCave_1F] (auto) Caught: MANKEY:18. Party: MAKUHITA:19 TIMBURR:21 MACHOP:22 TYROGUE:18 MANKEY:18.
+- [1:19, 2 badges, SlateportCity_PokemonCenter_1F] Resumed at Slateport (2 badges). Team: Machop L24 (Focus Band), Timburr L22, Makuhita L21, Tyrogue L19, Mankey L19; Exp Share. Plan: Mauville Wattson gym (badge 3), keep catching Fighting types.
+- [1:25, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: CUTIEFLY:17 WIGGLYTUFF:17 TOGEPI:19. Party: MACHOP:25 TIMBURR:24 HITMONCHAN:20 MAKUHITA:22 MANKEY:20.
+- [1:25, 2 badges, SlateportCity_PokemonCenter_1F] LOSS to May Route110 (Cutiefly/Togepi/Wigglytuff, Fairy-heavy; Fighting weak to Fairy). Healed at Slateport PC. Team: Machop L25 (Focus Band), Timburr L24, Hitmonchan L20, Makuhita L22, Mankey L20. Next: train/catch then retry; need Rock Slide / Rock Tomb / Bulk Up use, and more Pokémon ~L25.
+- [1:27, 2 badges, Route110] (auto) Caught: LEDIAN:21. Party: MACHOP:25 TIMBURR:24 HITMONCHAN:21 MAKUHITA:22 MANKEY:21 LEDIAN:21.
+- [1:28, 2 badges, Route110] (auto) Caught: MEDITITE:21. Party: MACHOP:25 GURDURR:25 HITMONCHAN:21 MAKUHITA:22 MANKEY:21 LEDIAN:21.
+- [1:30, 2 badges, Route110] Bought TM37 Rock Slide (taught Makuhita), 5 Super Potion. Caught Ledian L21 (Bug/Fighting) and Meditite L21 (in PC box1; party full). Timburr evolved to Gurdurr L25. Party: Machop L25, Gurdurr L25, Hitmonchan L21, Makuhita L22, Mankey L21, Ledian L21. Next: train on Route 110 to ~L27, then retry May rematch / Mauville Wattson.

@@ -1,0 +1,1 @@
+- [0:56, 1 badges, Route104_MrBrineysHouse] Mr. Briney's cottage on Route 104 has only a Wingull (PEEKO) and an expert NPC; I can't find Mr. Briney to get the boat to Dewford. Where is he?
