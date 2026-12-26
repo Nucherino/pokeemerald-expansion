@@ -36,3 +36,6 @@
 - [3:48, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:48, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MUDSDALE:33 EXCADRILL:33 DIGGERSBY:31 SANDSLASH:33 DUGTRIO:32 MAROWAK:33.
 - [3:49, 5 badges, PetalburgCity_WallysHouse] [Petalburg] Badge 5 (Balance) won vs Norman with auto. Got HM03 Surf, Vs Seeker, TM34 Facade. Party: Mudsdale 33, Excadrill 33, Diggersby 31, Sandslash 32, Dugtrio 31, Marowak 32. Next: Winona/Fortree gym (Flying, Ground immune vs Flying - careful), Rustboro Stone already done. Check state Next.
+- [5:10, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: EXCADRILL:41 SANDSLASH:40 MAROWAK:38 DIGGERSBY:38 MUDSDALE:40 DUGTRIO:38. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:16, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42. Party: EXCADRILL:41 SANDSLASH:40 MAROWAK:39 DIGGERSBY:38 MUDSDALE:40 DUGTRIO:39.
+- [5:23, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: DUGTRIO:39 SANDSLASH:40 MAROWAK:39 DIGGERSBY:38 MUDSDALE:40 EXCADRILL:41. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.

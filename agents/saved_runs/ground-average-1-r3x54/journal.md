@@ -31,3 +31,15 @@
 - [3:40, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:40, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: MAROWAK:30 DUGTRIO:30 HIPPOPOTAS:30 DUGTRIO_ALOLA:29 SANDSLASH:33.
 - [3:41, 4 badges, LavaridgeTown_Gym_1F] [3:30ish, 4 badges, Lavaridge] Badge 4 HEAT (Flannery) won with auto: Marowak/Dugtrio/Hippo/Dugtrio-Alola/Sandslash. Team Magma/Maxie at Mt Chimney beaten. Next: Fortree / route onward toward Ever Grande via Route 119 etc. Heal often; Sandslash was low before Flannery.
+- [3:47, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: SANDSLASH:33 DUGTRIO:31 HIPPOPOTAS:31 DUGTRIO_ALOLA:30 MAROWAK:30. Theirs: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:52, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:52, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: SANDSLASH:33 DUGTRIO:32 HIPPOPOTAS:31 DUGTRIO_ALOLA:30 MAROWAK:31.
+- [3:53, 5 badges, PetalburgCity_WallysHouse] [Petalburg, 5 badges] Beat Norman (Balance Badge) with auto after healing. Got HM03 Surf, Vs Seeker, TM34 Facade. Team: Marowak L30, Dugtrio L31, Hippo L31, Dugtrio-Alola L30, Sandslash L33. Next: Route 104 / Rustboro-Dewford-Mossdeep area; Surf now usable for water routes. Heal before each gym.
+- [4:46, 5 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_TORCHIC: LAPRAS:29 MAREANIE:29 PSYDUCK:29 WARTORTLE:31. Party: MAROWAK:36 SANDSLASH:38 HIPPOWDON:34 DUGTRIO:36 DUGTRIO_ALOLA:34.
+- [5:22, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DUGTRIO_ALOLA:37 DUGTRIO:39 HIPPOWDON:37 SANDSLASH:40 MAROWAK:38. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:28, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42. Party: DUGTRIO_ALOLA:38 DUGTRIO:39 HIPPOWDON:38 SANDSLASH:40 MAROWAK:39.
+- [5:31, 5 badges, Route120] (auto) Caught: NIDOQUEEN:34. Party: DUGTRIO_ALOLA:38 DUGTRIO:39 HIPPOWDON:38 SANDSLASH:40 MAROWAK:39 NIDOQUEEN:34.
+- [5:35, 5 badges, Route120] (auto) Caught: DIGGERSBY:34. Party: DUGTRIO_ALOLA:39 DUGTRIO:40 HIPPOWDON:38 SANDSLASH:41 MAROWAK:39 NIDOQUEEN:34.
+- [5:37, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: DUGTRIO_ALOLA:39 DUGTRIO:40 HIPPOWDON:38 SANDSLASH:41 MAROWAK:39 NIDOQUEEN:34. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:44, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:44, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DUGTRIO_ALOLA:40 DUGTRIO:41 HIPPOWDON:39 SANDSLASH:42 MAROWAK:40 NIDOQUEEN:35.
