@@ -1,0 +1,1 @@
+- [10:58, 8 badges, CaveOfOrigin_1F] Cave of Origin: which legendary waits there now (the third legend for Victory Road), and where in the cave is it?
