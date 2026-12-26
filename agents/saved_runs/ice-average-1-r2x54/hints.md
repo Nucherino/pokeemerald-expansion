@@ -1,2 +1,3 @@
 - [1:05, 1 badges, RustboroCity_PokemonCenter_1F] Where can I catch more ICE-type Pokémon (Snorunt, Spheal, Sealeo, Snover, Swinub) in Hoenn before Dewford? Team is weak to Steel rivals (MAY's Pawniard beat me).
 - [4:26, 3 badges, LavaridgeTown_PokemonCenter_1F] Flannery's Fire gym as an all-Ice monotype team: which Ice-type Pokemon or moves beat Fire types, and where to catch them before Lavaridge gym?
+- [5:30, 3 badges, Route112] Flannery's gym in Lavaridge: her Torkoal (sun-boosted Lava Plume) and Numel/Slugma/Magby/Vulpix keep beating my all-ice team. What is the best way to build the team to beat her?

@@ -1,1 +1,2 @@
 - [0:35, 1 badges, Route116] Route 116 to Verdanturf is blocked for me; Devon's goods thief (Team Aqua) is said to be to the east, and the go tool says no way to Verdanturf without a field move.
+- [6:05, 6 badges, LilycoveCity] In Lilycove a Team Aqua Wailmer blocks the sea at (76,12) and the Aqua member says leap out of the water, but nothing happens when I talk to them; I cannot reach Mossdeep by Surf.

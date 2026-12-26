@@ -45,3 +45,10 @@
 - [4:15, 5 badges, Route118] (auto) Caught: JYNX:34. Party: BERGMITE:35 SNOVER:34 CUBCHOO:35 GLACEON:36 WALREIN:39 JYNX:34.
 - [4:46, 5 badges, Route120] [4:50, 5 badges] Got HM02 Fly (May, Weather Inst), Devon Scope (Steven, Route120). Bergmite->Avalugg, Cubchoo->Beartic. Team: Walrein L41, Avalugg L38, Beartic L38, Glaceon L39, Jynx L36, Snover L36. Next: Fortree Gym (Winona, flying - ice is strong). Healed at Fortree PC.
 - [4:57, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GLACEON:41 SNOVER:37 BEARTIC:40 JYNX:38 WALREIN:43 AVALUGG:39. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [4:59, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GLACEON:42 SNOVER:37 BEARTIC:40 JYNX:38 WALREIN:44 AVALUGG:40. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:00, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:00, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GLACEON:42 SNOVER:37 BEARTIC:41 JYNX:39 WALREIN:44 AVALUGG:40.
+- [5:00, 6 badges, FortreeCity_Gym] [run takeover, Fortree] Badge 6 won (Feather Badge, Winona). Got TM92 Brave Bird. Beartic L41 is strong (Icicle Crash). Team: Walrein L44, Avalugg, Beartic, Glaceon, Jynx, Snover. Filed review 8/10 and PokéNav map UI note. Next: Mossdeep / Sootopolis route.
+- [5:28, 6 badges, MtPyre_Summit] [run takeover, Mt Pyre summit] Got Magma Emblem from Archie (Red Orb taken by Archie/Magma). Snover evolved to Abomasnow. Lost a wild Lapras (ice type!) by knocking it out before catching it: always catch first. Next: Mt Chimney cable car, Jagged Pass, Magma hideout, then Mossdeep.
+- [5:33, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:01, 6 badges, SlateportCity_PokemonCenter_1F] [run takeover, Lavaridge PokeCenter] 6 badges. Team: Glaceon L46, Abomasnow L42, Beartic L45, Walrein L48, Avalugg L44, Jynx L43. Next per quest log: Slateport harbor (Capt. Stern) to unblock sea to Mossdeep.

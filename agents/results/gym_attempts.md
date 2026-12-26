@@ -10,8 +10,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 3 | 1.0 | 0.7 | 16.3 |
 | BRAWLY | 3 | 2 | 1.3 | 5.7 | 33.3 |
 | WATTSON | 3 | 2 | 1.3 | 4.0 | 6.3 |
-| FLANNERY | 2 | 1 | 1.5 | -0.5 | 22.0 |
-| NORMAN | 1 | 0 | 3.0 | 3.0 | 49.0 |
+| FLANNERY | 3 | 1 | 2.0 | 0.7 | 34.3 |
+| NORMAN | 3 | 0 | 4.0 | 2.5 | 42.5 |
 | WINONA | 1 | 1 | 1.0 | -1.0 | 5.0 |
 
 ## ice-average-0-r2x54
@@ -31,6 +31,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 2: won** (+0 above; before: 17 wild, 0 trainers, 24 min)
   - SNORUNT:33 CUBCHOO:33 SNOVER:32 CUBCHOO:33 SNOVER:31 FURRET:30
   - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: lost** (-1 above; before: 0 wild, 2 trainers, 4 min)
+  - SNOVER:32 CUBCHOO:33 SNOVER:32 CUBCHOO:34 FURRET:31 SNORUNT:33
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 2: lost** (+1 above; before: 36 wild, 1 trainers, 28 min)
+  - FURRET:33 CUBCHOO:36 CUBCHOO:35 SNOVER:33 SNOVER:34 SNORUNT:35
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 3: lost** (+1 above; before: 0 wild, 0 trainers, 3 min)
+  - CUBCHOO:36 FURRET:34 CUBCHOO:35 SNOVER:33 SNOVER:35 SNORUNT:35
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 4: lost** (+1 above; before: 0 wild, 0 trainers, 3 min)
+  - CUBCHOO:36 FURRET:35 CUBCHOO:35 SNOVER:33 SNOVER:35 SNORUNT:35
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 5: won** (+2 above; before: 0 wild, 0 trainers, 2 min)
+  - BEARTIC:37 FURRET:35 CUBCHOO:36 SNOVER:34 SNOVER:36 GLALIE:36
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
 
 ## ice-average-1-r2x54
 
@@ -49,6 +64,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 2: won** (+4 above; before: 0 wild, 0 trainers, 2 min)
   - CUBCHOO:26 SNOVER:26 SWINUB:25 SNOM:24
   - against VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22
+- **FLANNERY, try 1: lost** (-2 above; before: 9 wild, 38 trainers, 85 min)
+  - SNOVER:31 SWINUB:31 CUBCHOO:31 SNOM:31
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 2: lost** (+0 above; before: 20 wild, 0 trainers, 28 min)
+  - PILOSWINE:33 SNOVER:33 CUBCHOO:33 SNOM:33 BERGMITE:29 VANILLITE:28
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 3: won** (+3 above; before: 30 wild, 2 trainers, 31 min)
+  - PILOSWINE:36 SNOVER:35 CUBCHOO:36 SNOM:36 BERGMITE:32 VANILLITE:31
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: lost** (+2 above; before: 0 wild, 2 trainers, 6 min)
+  - BERGMITE:33 SNOVER:36 CUBCHOO:36 SNOM:36 VANILLITE:32 PILOSWINE:37
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
 
 ## ice-average-2-r2x54
 
