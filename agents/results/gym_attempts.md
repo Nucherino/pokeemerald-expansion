@@ -20,13 +20,13 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY rematch | 3 | 3 | 1.0 | 7.0 | 0.0 |
 | WINONA rematch | 2 | 2 | 1.0 | 8.0 | 0.0 |
 | WATTSON rematch | 3 | 3 | 1.0 | 6.7 | 0.7 |
+| SIDNEY | 3 | 3 | 1.3 | 3.7 | 8.7 |
+| PHOEBE | 3 | 3 | 1.3 | 2.7 | 0.0 |
+| GLACIA | 3 | 3 | 1.3 | 1.7 | 0.0 |
+| DRAKE | 3 | 3 | 1.3 | 1.0 | 0.0 |
+| WALLACE | 3 | 2 | 1.3 | 6.0 | 0.0 |
 | TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 4.0 | 9.0 |
 | NORMAN rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
-| SIDNEY | 1 | 1 | 1.0 | 5.0 | 7.0 |
-| PHOEBE | 1 | 1 | 1.0 | 4.0 | 0.0 |
-| GLACIA | 1 | 1 | 1.0 | 3.0 | 0.0 |
-| DRAKE | 1 | 1 | 1.0 | 2.0 | 0.0 |
-| WALLACE | 1 | 1 | 1.0 | 7.0 | 0.0 |
 
 ## ice-average-0-r3x54
 
@@ -87,6 +87,36 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 4 min)
   - BEARTIC:65 ABOMASNOW:59 CRYOGONAL:60 GLALIE:63 GLACEON:61 FROSMOTH:63
   - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **SIDNEY, try 1: won** (+2 above; before: 12 wild, 16 trainers, 69 min)
+  - BEARTIC:70 FROSMOTH:70 GLALIE:68 GLACEON:67 ABOMASNOW:64 VANILLUXE:64
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - BEARTIC:70 FROSMOTH:70 GLALIE:69 GLACEON:68 ABOMASNOW:64 VANILLUXE:64
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+0 above; before: 0 wild, 0 trainers, 0 min)
+  - BEARTIC:71 FROSMOTH:71 GLALIE:69 GLACEON:69 ABOMASNOW:65 VANILLUXE:65
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (+0 above; before: 0 wild, 0 trainers, 0 min)
+  - BEARTIC:71 FROSMOTH:72 GLALIE:70 GLACEON:69 ABOMASNOW:65 VANILLUXE:65
+  - against SHELGON:67 ALTARIA:67 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **WALLACE, try 1: lost** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - BEARTIC:72 FROSMOTH:72 GLALIE:71 GLACEON:70 ABOMASNOW:66 VANILLUXE:66
+  - against WAILORD:62 TENTACRUEL:62 LUDICOLO:63 WHISCASH:64 MILOTIC:65 GYARADOS:68
+- **SIDNEY, try 2: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - BEARTIC:72 FROSMOTH:73 GLALIE:71 GLACEON:71 ABOMASNOW:66 VANILLUXE:66
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - BEARTIC:72 FROSMOTH:73 GLALIE:71 GLACEON:71 ABOMASNOW:66 VANILLUXE:67
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - BEARTIC:73 FROSMOTH:74 GLALIE:72 GLACEON:72 ABOMASNOW:67 VANILLUXE:67
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 2: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - BEARTIC:74 FROSMOTH:74 GLALIE:72 GLACEON:72 ABOMASNOW:67 VANILLUXE:67
+  - against SHELGON:67 ALTARIA:67 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **WALLACE, try 2: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - BEARTIC:75 FROSMOTH:75 GLALIE:73 GLACEON:73 ABOMASNOW:68 VANILLUXE:68
+  - against WAILORD:62 TENTACRUEL:62 LUDICOLO:63 WHISCASH:64 MILOTIC:65 GYARADOS:68
 
 ## ice-average-1-r3x54
 
@@ -132,6 +162,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 1 min)
   - CRABOMINABLE:61 BEARTIC:64 BEARTIC:63 ABOMASNOW:59 PILOSWINE:63 CRYOGONAL:62
   - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **SIDNEY, try 1: won** (+1 above; before: 7 wild, 14 trainers, 47 min)
+  - ABOMASNOW:63 BEARTIC:69 PILOSWINE:68 CRYOGONAL:67 CRABOMINABLE:67 BEARTIC:68
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+0 above; before: 0 wild, 0 trainers, 0 min)
+  - ABOMASNOW:63 BEARTIC:69 PILOSWINE:68 CRYOGONAL:68 CRABOMINABLE:67 BEARTIC:69
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (-1 above; before: 0 wild, 0 trainers, 2 min)
+  - ABOMASNOW:64 BEARTIC:70 PILOSWINE:69 CRYOGONAL:69 CRABOMINABLE:68 BEARTIC:69
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (-1 above; before: 0 wild, 0 trainers, 0 min)
+  - ABOMASNOW:64 BEARTIC:71 PILOSWINE:70 CRYOGONAL:69 CRABOMINABLE:68 BEARTIC:70
+  - against SHELGON:67 ALTARIA:67 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **WALLACE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - ABOMASNOW:65 BEARTIC:72 PILOSWINE:70 CRYOGONAL:70 CRABOMINABLE:69 BEARTIC:71
+  - against WAILORD:62 TENTACRUEL:62 LUDICOLO:63 WHISCASH:64 MILOTIC:65 GYARADOS:68
 
 ## ice-average-2-r3x54
 
