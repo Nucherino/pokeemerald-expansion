@@ -6,3 +6,4 @@
 - [8:22, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern (after diving from Route 128) the only way forward is a submarine blocking the north side of a small water pocket; I can't get past it. What should I do to reach Archie / Kyogre?
 - [8:55, 7 badges, SootopolisCity_PokemonCenter_1F] In Sootopolis City the Gym entrance is blocked by Archie standing at (31,33), and the quest says to dive on Route 126 and find Wallace in the Cave of Origin; go() finds no path to the Cave of Origin from here.
 - [10:36, 8 badges, EverGrandeCity] Victory Road is closed: the League wants three Hoenn legendary Pokémon faced first. Where are they and how do I find them in this hack?
+- [11:24, 8 badges, Underwater_MarineCave] Marine cave underwater on Route 125 is a dead-end pocket with no legendary visible; where is the third legendary (rain/Kyogre) for the Victory Road gate?

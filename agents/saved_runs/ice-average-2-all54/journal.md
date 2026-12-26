@@ -93,3 +93,17 @@
 - [10:44, 8 badges, TerraCave_End] [10:45, 8 badges] Caught GLASTRIER (Terra Cave, Route115 storm legend 2/3) via Master Ball; sent to PC box1 (party full). Got Mach Bike from Rydel. Next: Weather Institute 2F scientist for next storm (Marine Cave / Kyogre), then Victory Road needs 4 gym rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan).
 - [10:59, 8 badges, MarineCave_End] (auto) Caught: IRON_BUNDLE:55. Party: WALREIN:65 BEARTIC:62 VANILLUXE:56 GLACEON:61 BEARTIC:60 BEARTIC:60.
 - [10:59, 8 badges, MarineCave_End] [11:00, 8 badges] Legends 3/3 done: GLASTRIER (PC box1) and IRON_BUNDLE (PC box1) caught w/ Master Ball; Archie/Maxie bosses beaten. Victory Road now needs 4 gym leader rematches (0/4). Plan: Winona (Fortree), Wattson (Mauville), Flannery, Norman etc.
+- [11:04, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: WALREIN:65 BEARTIC:62 VANILLUXE:56 GLACEON:61 BEARTIC:60 BEARTIC:60. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [11:07, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [11:07, 8 badges, FortreeCity_Gym] [11:10, 8 badges, FortreeCity_Gym] Beat Winona rematch (1/4). Next: Wattson (Mauville), Flannery (Lavaridge), Norman (Petalburg). Walrein L65 carries.
+- [11:24, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: BEARTIC:61 BEARTIC:62 VANILLUXE:57 GLACEON:62 WALREIN:65 BEARTIC:61. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [11:27, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [11:27, 8 badges, MauvilleCity_Gym] [11:30, 8 badges, MauvilleCity_Gym] Beat Wattson rematch (2/4). Got BASEMENT KEY (Wattson's Favor: New Mauville, surf from Route110). Next: Flannery (Lavaridge), Norman (Petalburg), then Tate&Liza (Mossdeep), Juan (Sootopolis). Note: go to Route118 hung repeatedly (4min timeouts); healed at MauvilleCity PC.
+- [11:30, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: BEARTIC:61 BEARTIC:63 VANILLUXE:58 GLACEON:62 WALREIN:66 BEARTIC:62. Theirs: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [11:32, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:33, 8 badges, LavaridgeTown_Gym_1F] [11:40, 8 badges, LavaridgeTown_Gym] Beat Flannery rematch (3/4). Next: Norman (Petalburg Gym), then Tate&Liza (Mossdeep), Juan (Sootopolis).
+- [11:36, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: BEARTIC:63 BEARTIC:63 VANILLUXE:58 GLACEON:63 WALREIN:66 BEARTIC:62. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [11:40, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [11:41, 8 badges, PetalburgCity_PokemonCenter_1F] [11:42, 8 badges, PetalburgCity_Gym] Beat Norman rematch (4/4). State now says Victory Road open: next Ever Grande City, stock revives at league hall mart, then Victory Road and League. Party: Beartic L63/64/62, Vanilluxe L59, Glaceon L64, Walrein L66.
+- [11:52, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: BEARTIC:63 BEARTIC:64 VANILLUXE:59 GLACEON:64 WALREIN:67 BEARTIC:62. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [11:55, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.

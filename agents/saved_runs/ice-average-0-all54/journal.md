@@ -98,3 +98,12 @@
 - [10:53, 8 badges, Route120] (auto) Caught: ARCTOZOLT:58. Party: ABOMASNOW:56 GLACEON:56 AVALUGG:57 BEARTIC:58 GLALIE:62 ABOMASNOW:55.
 - [10:57, 8 badges, Route114] [10:58, 8 badges, Route114] Took over run. Legends 1/3 done (Articuno). Heading to Route119 WeatherInstitute_2F for the storm-cave legends, then the 8 rematch gym leaders. Party: Abomasnow L56, Glaceon L56, Avalugg L57, Beartic L58, Glalie L62, Abomasnow L55.
 - [11:15, 8 badges, TerraCave_End] (auto) Caught: GLASTRIER:54. Party: ABOMASNOW:57 GLACEON:58 AVALUGG:59 BEARTIC:60 GLALIE:63 ABOMASNOW:56.
+- [11:38, 8 badges, MarineCave_End] (auto) Caught: IRON_BUNDLE:55. Party: AVALUGG:60 GLACEON:59 GLALIE:64 BEARTIC:62 ABOMASNOW:58 ABOMASNOW:58.
+- [11:38, 8 badges, MarineCave_End] [11:35, 8 badges] Legend 3/3 caught: IRON_BUNDLE (Master Ball, in PC box1). Marine cave end at Route125 storm. Next: 4 gym leader rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza) then Victory Road. Party: Avalugg L60, Glaceon L59, Glalie L64, Beartic L62, Abomasnow L58 x2.
+- [11:43, 8 badges, Route121] [11:45, 8 badges, Route121] Took over. Baxcalibur (wild) beaten by Avalugg Icicle Crash. Legends 3/3 done. Next: rematch gym leaders (ROXANNE, BRAWLY, WATTSON, FLANNERY, NORMAN, WINONA, TATE&LIZA) -> Victory Road. Starting with Roxanne in Rustboro.
+- [11:46, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: AVALUGG:61 GLACEON:59 GLALIE:65 BEARTIC:62 ABOMASNOW:58 ABOMASNOW:58. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [11:49, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [11:57, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: AVALUGG:62 GLACEON:60 GLALIE:65 BEARTIC:63 ABOMASNOW:59 ABOMASNOW:59. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [12:01, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to BRAWLY_5: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58. Party: AVALUGG:62 GLACEON:60 GLALIE:66 BEARTIC:63 ABOMASNOW:59 ABOMASNOW:59.
+- [12:02, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 2. Party: GLALIE:66 GLACEON:60 AVALUGG:62 BEARTIC:63 ABOMASNOW:59 ABOMASNOW:59. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [12:06, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to BRAWLY_5: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58. Party: GLALIE:66 GLACEON:61 AVALUGG:62 BEARTIC:64 ABOMASNOW:60 ABOMASNOW:59.

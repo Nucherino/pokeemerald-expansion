@@ -16,11 +16,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 2.0 | 4.3 |
 | JUAN | 3 | 3 | 1.0 | 3.3 | 21.3 |
 | JUAN rematch | 1 | 1 | 1.0 | 2.0 | 0.0 |
-| WATTSON rematch | 1 | 1 | 1.0 | 7.0 | 14.0 |
-| FLANNERY rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
-| NORMAN rematch | 1 | 1 | 1.0 | 9.0 | 1.0 |
-| ROXANNE rematch | 1 | 1 | 1.0 | 10.0 | 1.0 |
+| ROXANNE rematch | 2 | 2 | 1.0 | 8.5 | 5.5 |
+| BRAWLY rematch | 1 | 0 | - | - | - |
+| WATTSON rematch | 2 | 2 | 1.0 | 7.0 | 7.0 |
+| FLANNERY rematch | 2 | 2 | 1.0 | 8.0 | 0.0 |
+| NORMAN rematch | 2 | 2 | 1.0 | 8.5 | 0.5 |
+| SIDNEY | 1 | 1 | 1.0 | 3.0 | 9.0 |
+| PHOEBE | 1 | 1 | 1.0 | 3.0 | 0.0 |
+| GLACIA | 1 | 1 | 1.0 | 1.0 | 0.0 |
+| DRAKE | 1 | 1 | 1.0 | 1.0 | 0.0 |
+| WALLACE | 1 | 1 | 1.0 | 6.0 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 7.0 | 6.0 |
+| TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 9.0 | 1.0 |
 
 ## ice-average-0-all54
 
@@ -60,6 +67,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN rematch, try 1: won** (+2 above; before: 0 wild, 0 trainers, 4 min)
   - ABOMASNOW:54 GLACEON:55 AVALUGG:56 BEARTIC:56 ABOMASNOW:54 GLALIE:60
   - against LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **ROXANNE rematch, try 1: won** (+7 above; before: 10 wild, 9 trainers, 63 min)
+  - AVALUGG:61 GLACEON:59 GLALIE:65 BEARTIC:62 ABOMASNOW:58 ABOMASNOW:58
+  - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: lost** (+7 above; before: 0 wild, 5 trainers, 7 min)
+  - AVALUGG:62 GLACEON:60 GLALIE:65 BEARTIC:63 ABOMASNOW:59 ABOMASNOW:59
+  - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **BRAWLY rematch, try 2: lost** (+8 above; before: 0 wild, 0 trainers, 1 min)
+  - GLALIE:66 GLACEON:60 AVALUGG:62 BEARTIC:63 ABOMASNOW:59 ABOMASNOW:59
+  - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **BRAWLY rematch, try 3: lost** (+8 above; before: 0 wild, 0 trainers, 2 min)
+  - GLALIE:66 GLACEON:61 AVALUGG:62 BEARTIC:64 ABOMASNOW:60 ABOMASNOW:59
+  - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
 
 ## ice-average-1-all54
 
@@ -120,6 +139,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE rematch, try 1: won** (+10 above; before: 1 wild, 0 trainers, 3 min)
   - VANILLUXE:59 FURRET:63 GLACEON:63 BEARTIC:65 PILOSWINE:68 ABOMASNOW:59
   - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **SIDNEY, try 1: won** (+3 above; before: 9 wild, 11 trainers, 48 min)
+  - BEARTIC:69 FURRET:67 GLACEON:67 PILOSWINE:71 VANILLUXE:63 ABOMASNOW:63
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - BEARTIC:69 FURRET:68 GLACEON:68 PILOSWINE:72 VANILLUXE:64 ABOMASNOW:63
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - BEARTIC:69 FURRET:68 GLACEON:69 PILOSWINE:72 VANILLUXE:65 ABOMASNOW:64
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - BEARTIC:70 FURRET:69 GLACEON:69 PILOSWINE:73 VANILLUXE:65 ABOMASNOW:65
+  - against SHELGON:67 ALTARIA:67 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **WALLACE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - BEARTIC:71 FURRET:70 GLACEON:70 PILOSWINE:74 VANILLUXE:66 ABOMASNOW:65
+  - against WAILORD:62 TENTACRUEL:62 LUDICOLO:63 WHISCASH:64 MILOTIC:65 GYARADOS:68
 
 ## ice-average-2-all54
 
@@ -159,3 +193,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA rematch, try 1: won** (+7 above; before: 6 wild, 16 trainers, 62 min)
   - WALREIN:65 BEARTIC:62 VANILLUXE:56 GLACEON:61 BEARTIC:60 BEARTIC:60
   - against GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **WATTSON rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 16 min)
+  - BEARTIC:61 BEARTIC:62 VANILLUXE:57 GLACEON:62 WALREIN:65 BEARTIC:61
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 3 min)
+  - BEARTIC:61 BEARTIC:63 VANILLUXE:58 GLACEON:62 WALREIN:66 BEARTIC:62
+  - against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **NORMAN rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 3 min)
+  - BEARTIC:63 BEARTIC:63 VANILLUXE:58 GLACEON:63 WALREIN:66 BEARTIC:62
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **TATE_AND_LIZA rematch, try 1: won** (+9 above; before: 1 wild, 1 trainers, 12 min)
+  - BEARTIC:63 BEARTIC:64 VANILLUXE:59 GLACEON:64 WALREIN:67 BEARTIC:62
+  - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58

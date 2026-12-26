@@ -114,3 +114,15 @@
 - [12:44, 8 badges, EverGrandeCity_PokemonCenter_1F] [12:45, 8 badges, Ever Grande City] Victory Road cleared (Wally boss auto-won). Healed at EGC Center. Next: Pokemon League (Sidney, Phoebe, Glacia, Drake, Wallace). Team ~L61-69. Note Vanilluxe Ice Beam PP shows 0 after use.
 - [12:45, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
 - [12:58, 8 badges, EverGrandeCity_PokemonCenter_1F] [12:59, 8 badges, EverGrandeCity] Resumed run. Healed at EGC Center. Next: Pokemon League (Sidney, Phoebe, Glacia, Drake, Wallace). Party Beartic L68, Furret 66, Glaceon 66, Piloswine 71, Vanilluxe 62, Abomasnow 62. Stocked 10 Revives.
+- [13:13, 8 badges, EverGrandeCity_PokemonLeague_1F] [EGC Pokemon League] Rival (May) beaten in EGC; healed at League nurse. Beartic lost to Perrserker Iron Head (Superpower good vs Kingambit/Aggron). Magnezone has Levitate (Earthquake missed). Next: Sidney, Phoebe, Glacia, Drake, Wallace.
+- [13:14, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: BEARTIC:69 FURRET:67 GLACEON:67 PILOSWINE:71 VANILLUXE:63 ABOMASNOW:63. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [13:17, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:17, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: BEARTIC:69 FURRET:68 GLACEON:68 PILOSWINE:72 VANILLUXE:64 ABOMASNOW:63. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [13:20, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:21, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: BEARTIC:69 FURRET:68 GLACEON:69 PILOSWINE:72 VANILLUXE:65 ABOMASNOW:64. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [13:24, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:24, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: BEARTIC:70 FURRET:69 GLACEON:69 PILOSWINE:73 VANILLUXE:65 ABOMASNOW:65. Theirs: SHELGON:67 ALTARIA:67 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [13:26, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:26, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: BEARTIC:71 FURRET:70 GLACEON:70 PILOSWINE:74 VANILLUXE:66 ABOMASNOW:65. Theirs: WAILORD:62 TENTACRUEL:62 LUDICOLO:63 WHISCASH:64 MILOTIC:65 GYARADOS:68.
+- [13:30, 8 badges, EverGrandeCity_HallOfFame] [13:33, 8 badges, EverGrandeCity_HallOfFame] Champion reached: Sidney, Phoebe, Glacia, Drake, Wallace all beaten on first try with ice team (Beartic L72, Furret 70, Glaceon 70, Piloswine 74, Vanilluxe 66, Abomasnow 66). Hall of Fame credits rolled to the title intro. Story complete; next is the end of the run.
+- [13:31, 8 badges, LittlerootTown_BrendansHouse_2F] [13:35, 8 badges, Littleroot after Continue] RUN OVER: goal reached (Hall of Fame). Ice team, League cleared first try against Sidney, Phoebe, Glacia, Drake, Wallace. Final review filed.
