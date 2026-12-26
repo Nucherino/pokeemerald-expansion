@@ -91,3 +91,18 @@
 - [11:40, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: KLAWF:64 RAMPARDOS:65 GOLEM:68 ROGGENROLA:65 TYRANITAR:61 GIGALITH:62. Theirs: CORSOLA:56 HUNTAIL:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
 - [11:44, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
 - [11:44, 8 badges, SootopolisCity_Gym_1F] [Sootopolis] Beat Juan rematch: 4 of 4 vouches done. Next state: Victory Road in Ever Grande City, then League. Stock revives at League mart.
+- [11:55, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:20, 8 badges, EverGrandeCity_PokemonLeague_1F] [11:65, 8 badges, EverGrandeCity_PokemonLeague_1F] Beat Wally, Victory Road trainers, rival May. Healed at League nurse. Bought 6 Revive, 6 Full Restore, 6 Max Potion. Next: Elite Four then Champion. Party: Tyranitar L63, Rampardos L70, Golem L72, Gigalith L64, Klawf L67, Roggenrola L68.
+- [12:20, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: TYRANITAR:63 RAMPARDOS:70 GOLEM:73 GIGALITH:65 KLAWF:67 ROGGENROLA:69. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:24, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:24, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: TYRANITAR:63 RAMPARDOS:70 GOLEM:73 GIGALITH:66 KLAWF:68 ROGGENROLA:69. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:28, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:28, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TYRANITAR:63 RAMPARDOS:71 GOLEM:74 GIGALITH:67 KLAWF:69 ROGGENROLA:70. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [12:32, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:33, 8 badges, EverGrandeCity_GlaciasRoom] [12:35, 8 badges, EverGrandeCity_GlaciasRoom] Beat Glacia (auto, Elite Four 3 of 4). Team fully healed by the League. Next: Drake, then Champion.
+- [12:33, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: TYRANITAR:64 RAMPARDOS:72 GOLEM:74 GIGALITH:67 KLAWF:69 ROGGENROLA:71. Theirs: SHELGON:67 ALTARIA:67 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [12:36, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:37, 8 badges, EverGrandeCity_DrakesRoom] [12:40, 8 badges, EverGrandeCity_DrakesRoom] Beat Drake (auto, Elite Four 4 of 4). Healed for champion. Next: Champion.
+- [12:37, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: TYRANITAR:64 RAMPARDOS:73 GOLEM:75 GIGALITH:68 KLAWF:70 ROGGENROLA:71. Theirs: GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [12:41, 8 badges, EverGrandeCity_HallOfFame] [12:43, 8 badges, EverGrandeCity_HallOfFame] CHAMPION reached. Beat Sidney, Phoebe, Glacia, Drake, Wallace (auto). Hall of Fame and credits played through. Run goal (Hall of Fame) done; post-game rematches remain optional.
+- [12:41, 8 badges, LittlerootTown_BrendansHouse_2F] Run complete: Hall of Fame reached, 8 badges, Champion beaten (Sidney, Phoebe, Glacia, Drake, Wallace all won). Team: Tyranitar 64, Rampardos 73, Golem 75, Gigalith 69, Klawf 70, Roggenrola 71, all Rock. Final review filed (8/10). Run over.

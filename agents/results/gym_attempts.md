@@ -19,12 +19,13 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON rematch | 3 | 3 | 1.0 | 6.7 | 0.3 |
 | ROXANNE rematch | 2 | 2 | 1.0 | 6.0 | 0.0 |
 | NORMAN rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
-| SIDNEY | 2 | 2 | 1.0 | 1.5 | 3.0 |
-| PHOEBE | 2 | 2 | 1.0 | 0.5 | 0.0 |
-| GLACIA | 2 | 2 | 1.0 | -1.0 | 0.0 |
-| DRAKE | 2 | 2 | 1.0 | -2.0 | 0.0 |
-| WALLACE | 2 | 2 | 1.0 | 1.0 | 0.0 |
-| JUAN rematch | 1 | 1 | 1.0 | -1.0 | 0.0 |
+| SIDNEY | 3 | 3 | 1.0 | 2.7 | 3.0 |
+| PHOEBE | 3 | 3 | 1.0 | 1.7 | 0.0 |
+| GLACIA | 3 | 3 | 1.0 | 0.3 | 0.0 |
+| DRAKE | 3 | 3 | 1.0 | -0.7 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 2.3 | 0.0 |
+| JUAN rematch | 2 | 2 | 1.0 | 4.5 | 0.0 |
+| TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
 
 ## rock-average-0-r3x54
 
@@ -214,3 +215,24 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 1 min)
   - KLAWF:64 RAMPARDOS:63 GOLEM:66 ROGGENROLA:64 TYRANITAR:59 GIGALITH:60
   - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **TATE_AND_LIZA rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 13 min)
+  - KLAWF:64 RAMPARDOS:64 GOLEM:67 ROGGENROLA:65 TYRANITAR:60 GIGALITH:61
+  - against CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **JUAN rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 2 min)
+  - KLAWF:64 RAMPARDOS:65 GOLEM:68 ROGGENROLA:65 TYRANITAR:61 GIGALITH:62
+  - against CORSOLA:56 HUNTAIL:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **SIDNEY, try 1: won** (+5 above; before: 3 wild, 15 trainers, 36 min)
+  - TYRANITAR:63 RAMPARDOS:70 GOLEM:73 GIGALITH:65 KLAWF:67 ROGGENROLA:69
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - TYRANITAR:63 RAMPARDOS:70 GOLEM:73 GIGALITH:66 KLAWF:68 ROGGENROLA:69
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - TYRANITAR:63 RAMPARDOS:71 GOLEM:74 GIGALITH:67 KLAWF:69 ROGGENROLA:70
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - TYRANITAR:64 RAMPARDOS:72 GOLEM:74 GIGALITH:67 KLAWF:69 ROGGENROLA:71
+  - against SHELGON:67 ALTARIA:67 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **WALLACE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - TYRANITAR:64 RAMPARDOS:73 GOLEM:75 GIGALITH:68 KLAWF:70 ROGGENROLA:71
+  - against GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70

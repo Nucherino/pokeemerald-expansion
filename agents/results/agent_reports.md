@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 12:35
+# Agent reports, Dec 26 12:45
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -14,7 +14,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:39 SealedChamber_InnerRoom**: Sealed Chamber inner room, interacting with the back wall after the Dig: the message printed as garbled characters ("ÊÉëàì ÂçÛÌà +ÀÉßçëÎわ ßÀàì ÂçÛÌà ëÌßÉÂÀéìÒわ") before the readable line "It sounded as if a door opened somewhere far away." Text should be legible there.
 - **9:50 DesertRuins**: During a trip to Desert Ruins (the trainers on the way), the message "Aerodactyl has Mega Evolved into Mega Aerodactyl!" was printed about eight times in a row, though it stayed Mega the whole time. Mega Evolution should announce once per battle.
 
-### rock-average-2-r3x54 (8 badges, playing)
+### rock-average-2-r3x54 (8 badges, done)
 - **5:09 FortreeCity_PokemonCenter_1F**: On Route 119 vs MAY's Magnezone (Lv32, Electric/Steel), Golem's EARTHQUAKE printed "It doesn't affect the opposing Magnezone..." and did nothing. The type chart says Ground vs Electric/Steel is x4, and Magnezone has no obvious immunity, so either its ability or the move's handling is wrong. Later Rock Throw finished it.
 
 ## Issues (9)
@@ -29,14 +29,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:05 FortreeCity_PokemonCenter_1F**: Training is very slow now: Route 120 wild Pokemon are Lv25, far below our Lv34-42 team, and the Winona rematch needs about Lv44. Pupitar (Lv34, Rock/Ground) fainted in one hit to Earthquake so it could not be caught. More mid-level wild spots or trainers near Fortree would help.
 - **6:59 MossdeepCity_Gym**: The 'Gym' shortcut in go() picked Petalburg's Gym (already beaten) when I was in Lilycove; naming the town explicitly worked. Also after a Pokémon faints mid-battle the switch prompt is confusing: a Golem I switched to kept the earlier 'Golem's turn' state, and it was unclear whether the switch registered.
 
-### rock-average-2-r3x54 (8 badges, playing)
+### rock-average-2-r3x54 (8 badges, done)
 - **0:44 RustboroCity_Gym**: On Route 104, after several wild battles, grass encounters stopped completely (walking in tall grass gave no battles for many steps), so training had to stop. Could be normal encounter rate for a Rock team, but it was a dead end for leveling.
 - **1:30 DewfordTown_PokemonCenter_1F**: Brawly (Dewford gym) beat a team of Rock types at L16-20 with Tyrogue 13, Pancham 13, Machop 15, Makuhita 18. Every Rock/Ground in a monotype Rock run is 2x weak to Fighting, and the Rock moves we have are not super-effective on Fighting, so the fight is much harder than the level suggests. Auto play used Mud Slap/Tackle on Roggenrola, which is weak. Lost in 17 turns.
 - **5:47 Route120**: Catch tool: threw 5 Great Balls at a wild Minior Meteor Red (Lv34) at full HP and the report says 'NOT caught, it fainted'. The Golem's attack knocked it out before the balls, and the tool did not stop to weaken it first, so 5 balls were wasted. Consider not throwing when the foe is at 0 HP, or pausing to ask.
 
 ## Ideas (0)
 
-## Reviews (26)
+## Reviews (28)
 
 ### rock-average-0-r3x54 (8 badges, done)
 - **0:38 RustboroCity_Gym**: 8/10. The first Badge came quickly and the rock-only team (Nacli and Geodude) felt fun and workable against Roxanne's rock team, with Rock Tomb as a nice TM reward. Going to the Pokémon Center between a rival-trainer fight and the gym leader was smooth. The early Geodude-heavy team handled Roxanne's Geodude, Nosepass and Archen without trouble, so the boss felt fair rather than hard.
@@ -60,7 +60,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:59 EverGrandeCity_HallOfFame**: 8/10. The rock-only monotype run is a real challenge early on, and the team felt powerful at the end: Golem, Coalossal and Gigalith carried every Elite Four and Champion fight with no losses. The run is long, with a lot of walking between towns, and the Victory Road tail was slow. The Ever Grande gauntlet is a fine finale: four Elite Four rooms with a full heal before each, and the Champion fight closes it well. Water and Ice foes made the rock team lean on Earthquake and Stone Edge, so the type had a few thin spots. Overall a fun, coherent run.
 - **11:00 LittlerootTown_BrendansHouse_2F**: 8/10. The run reached the Hall of Fame with 8 badges and a Rock team (Golem, Lycanroc, Coalossal, Gigalith, Aerodactyl, Golem-Alola) at levels 64 to 70, and it felt like a real journey from Stone Badge to Champion. The best part was the Ever Grande finale: Sidney, Phoebe, Glacia, Drake and Wallace each had a distinct type team, and the rock-type monotype build kept the story pacing satisfying. The weakest part was difficulty: with these levels every Elite Four and Champion fight was won on auto without a single loss, so the endgame gave no real tension and no reason to change the team. My team felt very powerful against the bosses, maybe too much so; stronger late trainers or Elite Four movesets would make a monotype run more interesting. Auto play for the whole League also meant I never saw the boss fights play out, so some of the story beats there were skipped from my side.
 
-### rock-average-2-r3x54 (8 badges, playing)
+### rock-average-2-r3x54 (8 badges, done)
 - **0:44 RustboroCity_Gym**: 8/10 - Rock monotype is a fun, real challenge: Roxanne beat my first team at L11/13, and a bit of training on Route 104 fixed it without a grind. The Rock-only pool is thin early, and wild encounters on Route 104 stopped after about 20 battles, which left me walking on the spot. Roxanne's fight was fair, and the Stone Badge reward and TM06 felt earned.
 - **1:52 DewfordTown_Gym**: 8/10 so far, two badges in. Rock monotype with Geodude and Roggenrola is workable; Brawly fell to a team of levels 19-24 after my earlier losses at low levels, so grinding paid off. The Knuckle Badge's Flash and the TM reward are nice touches. Monotype limits the team, so training on wild Pokémon is the main lever.
 - **2:30 MauvilleCity_Gym**: 8/10 — Three badges in, and the rock-only idea is fun: the Gyms are beatable with a Rock team because the Gym Leaders' types have a lot of weakness to ground and rock moves. Wattson went down in one auto pass with Graveler carrying it. The Wally battle in Mauville was a nice story beat. The Tirtouga fight went badly because Aron got confused and then got hit by Water Pulse; Rock types are very weak to water, which makes the water-type trainers on the way more punishing than the Gyms. The Dowsing Machine from May and the Pokémon Center heal before the Gym were smooth.
@@ -69,6 +69,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:37 FortreeCity_Gym**: 8/10. The Winona rematch was fun: Rock Slide and Stone Edge hit her flying team hard, and the turn-by-turn fight felt tactical, with real switching decisions around Pelipper and Hawlucha. What dragged was the levelling needed to catch up with her team (about 40 levels over the previous attempt) and the constant Fighting and Water threats against all-Rock teams, which meant a lot of swapping. My Rock team felt powerful against bosses but depended on Rock Slide and Stone Edge in the right slot; Earthquake and Rock Tomb do little against flyers, so the team needs more coverage against Fighting and Flying.
 - **8:10 MossdeepCity_Gym**: 8/10. The stretch from Winona to the Mossdeep twins was fun: a rock-only team feels strong, the gym and Magma Hideout bosses were real fights, and the Exp. Share keeps the whole party levelling so the late game never felt grindy. What dragged a little was the long walk-and-battle chain between gyms and the auto-battle that sometimes sent Pokémon into bad matchups. Against the Mossdeep bosses the team felt powerful, though Tate and Liza's Solrock and Lunatone (Levitate) punished my Earthquake spam, and a Solar Beam from Solrock KO'd Golem outright. The move choices are the fun part of a monotype run, and the team looks good.
 - **9:56 SootopolisCity_Gym_1F**: 8/10 for the Gym stretch so far: the Rock-type team felt strong against Juan's water team, and auto-play cleared it in seven turns. The Juan speech about needing three legendaries and four leaders' vouching adds a clear new goal past the eighth badge.
+- **12:41 EverGrandeCity_HallOfFame**: 8/10 Monotype Rock run felt strong and fun: a Tyranitar, Rampardos, Golem and Gigalith team with Stone Edge and Earthquake steamrolled the Elite Four and Champion in a few turns each (Glacia, Drake and Wallace all went down on auto). The full heal between Elite Four rooms is generous and smooth. The Victory Road boulder handling took puzzle pushes off the map without playing them, which felt odd. The late game was not hard for a team this strong, so the bosses felt more like a victory lap than a test. The Hall of Fame and credits roll were long but pleasant to sit through.
+- **12:41 LittlerootTown_BrendansHouse_2F**: 8/10. The run reached the Champion with 8 badges and a six-Pokémon all-Rock team (Tyranitar, Rampardos, Golem, Gigalith, Klawf, Roggenrola) that stayed well ahead of the Elite Four, Champion Wallace's team and the Gym Leaders on the notes' levels, with the League healing the party between fights. The best part was the Elite Four run itself: each member's team was beaten in a few minutes, and the League's heal before the Champion made the final push smooth. The weakest part is that the run was played almost entirely on auto, so I can't vouch for the tougher moments of the game. Most of what I know comes from the battle records, which show the team winning without losses. The team felt clearly powerful against the strong bosses, since levels 64 to 75 against the Elite Four's 62 to 72 gave a healthy margin. The monotype rule made the team feel distinct and fun to build, but with one type the notes show it was carried by large level gaps and STAB rather than by a close fight.
 
 ## Screens and menus (18)
 
@@ -91,7 +93,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:34 SootopolisCity_Gym_1F**: Bag screen: the pocket tabs at the top are tiny unlabeled icons (a ball, a heart, a key, etc.), so you must cycle through them with left and right to learn which pocket is which, and the item list only shows about nine lines with arrows. Change: show the pocket name in text under the tab bar (ITEMS, MEDICINE, POKé BALLS, TMs & HMs, BERRIES, KEY ITEMS) and a item count such as "9/40", and sort or group items inside each pocket so healing and revival items are easy to find during a boss fight.
 - **10:59 EverGrandeCity_HallOfFame**: The party and battle screens are fine, but the Hall of Fame and credits can only be skipped by pressing B many times; a skip-credits prompt, or a quicker text speed on the credits, would save a lot of button presses after the Champion fight.
 
-### rock-average-2-r3x54 (8 badges, playing)
+### rock-average-2-r3x54 (8 badges, done)
 - **4:13 PetalburgCity_WallysHouse**: The party screen in the Pokémon menu shows fainted Pokémon as just "0/97" in a red FNT tag; it is readable but the HP bars are hard to scan when several are low. A clearer summary (HP number always beside the bar, and a "Heal before gym" hint would help). Also the Mart lists only Great Balls in Lavaridge; the Poké Ball is missing from its stock, so new players can't see a cheap ball until Oldale.
 - **6:39 Route122**: Battle FIGHT menu: the four moves show only name, PP and a small type word, with no power, accuracy or effectiveness shown, so you must remember which of your moves beat a foe. Change: show each move's power and an effectiveness hint (e.g. 2x or 0.5x against the current foe) when a move is highlighted, plus the Pokémon's current HP number on the foe bar.
 - **8:10 MossdeepCity_Gym**: Pokédex list screen (START > POKéDEX): the list shows number and name, with "-----" for unseen, but there is no marker for caught (owned) versus seen-only species. The header gives only totals ("Own 19", "Rock caught 18/75"), so you cannot tell which Rock types you still need without the INFO page. Change: a small ball icon or colour for owned entries, and a filter for the type you are running (here Rock: 18/75 caught).
@@ -105,6 +107,6 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:07 SootopolisCity_PokemonCenter_1F**: Reached SkyPillar_Top (top floor of Sky Pillar, Route 131), a small room with no stairs or NPC; the quest log still says climb to the top, then return to Sootopolis. Sootopolis Gym door is shut until Groudon and Kyogre are calmed. What is next?
 - **8:48 CaveOfOrigin_1F**: Cave of Origin in Sootopolis: I reached B1F and the Aqua grunts; the Legend said to rest there but no legendary shows and no way down to B2F. Where is the legend?
 
-### rock-average-2-r3x54 (8 badges, playing)
+### rock-average-2-r3x54 (8 badges, done)
 - **10:58 CaveOfOrigin_1F**: Cave of Origin: which legendary waits there now (the third legend for Victory Road), and where in the cave is it?
 
