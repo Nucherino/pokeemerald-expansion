@@ -8,7 +8,7 @@ size: normal
 seen: 47
 found_by: tools-lead
 evidence: r3x54: 64 looks from the cave's mouth (radius covering y=13) listed nobody at (9,13), 45+ games; 16 'legend in the Cave of Origin' help requests in 16 games; looking.py look() lists g.objects() (spawned) only
-tokens: 0
+tokens: 304810
 ---
 
 ## What
