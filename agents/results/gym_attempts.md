@@ -12,6 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 2 | 1.7 | 3.3 | 8.7 |
 | FLANNERY | 3 | 0 | 2.3 | 1.7 | 10.0 |
 | NORMAN | 3 | 1 | 2.3 | 3.3 | 4.3 |
+| WINONA | 3 | 1 | 1.5 | 1.5 | 10.5 |
 
 ## fairy-average-0-r2x54
 
@@ -48,6 +49,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 4: won** (+5 above; before: 13 wild, 0 trainers, 9 min)
   - GRANBULL:40 TOGETIC:37 CLEFAIRY:39 SWIRLIX:34 CLEFAIRY:36 AZUMARILL:39
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (+2 above; before: 9 wild, 33 trainers, 86 min)
+  - GRANBULL:46 TOGETIC:44 CLEFAIRY:46 SWIRLIX:40 AZUMARILL:47 CLEFAIRY:43
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## fairy-average-1-r2x54
 
@@ -75,6 +79,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+2 above; before: 0 wild, 2 trainers, 4 min)
   - CLEFAIRY:35 FLOETTE_RED:33 GARDEVOIR:30 RIBOMBEE:31 SWIRLIX:32 GRANBULL:37
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: lost** (+0 above; before: 6 wild, 24 trainers, 87 min)
+  - SWIRLIX:39 FLOETTE_RED:41 GARDEVOIR:36 GRANBULL:45 CLEFAIRY:43 RIBOMBEE:38
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 2: won** (+1 above; before: 6 wild, 9 trainers, 18 min)
+  - CLEFAIRY:45 FLOETTE_RED:43 GARDEVOIR:38 GRANBULL:46 SWIRLIX:40 RIBOMBEE:39
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## fairy-average-2-r2x54
 
@@ -105,3 +115,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 2: won** (+3 above; before: 0 wild, 4 trainers, 8 min)
   - MISDREAVUS:33 CLEFAIRY:38 SWIRLIX:34 MIME_JR:34 MORGREM:33 DACHSBUN:38
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: lost** (-2 above; before: 5 wild, 26 trainers, 67 min)
+  - MIME_JR:41 CLEFAIRY:43 SWIRLIX:39 MORGREM:38 DACHSBUN:43 MISDREAVUS:39
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 2: lost** (+1 above; before: 3 wild, 17 trainers, 32 min)
+  - DACHSBUN:45 CLEFAIRY:46 SWIRLIX:41 MISDREAVUS:42 NINETALES:36 MIME_JR:43
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 3: lost** (+1 above; before: 0 wild, 0 trainers, 3 min)
+  - DACHSBUN:46 CLEFAIRY:46 SWIRLIX:42 MISDREAVUS:43 NINETALES:38 MIME_JR:44
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
