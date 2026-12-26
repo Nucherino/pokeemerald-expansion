@@ -2,6 +2,7 @@
 #include "config/battle.h"
 #include "constants/battle.h"
 #include "constants/battle_anim.h"
+#include "constants/monotype_anim.h"
 #include "constants/rgb.h"
 #include "constants/songs.h"
 #include "constants/sound.h"
@@ -1363,21 +1364,34 @@ DarkPulseParticle:
 	return
 
 gBattleAnimMove_NightSlash::
-	createvisualtask AnimTask_BlendNightSlash, 2, ANIM_TARGET, 2, 0, 8, 1
-	simple_palette_blend unused_subpriority_offset=0, selector=F_PAL_BG, delay=3, initial_blend_y=0, target_blend_y=12, color=RGB_BLACK
-	waitforvisualfinish
-	createsprite gNightSlashLeftSpriteTemplate, ANIM_TARGET, 2, 1, -8, 0
+	@ night falls, black claws rake both ways, a held breath, and the cuts open
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 0, 13, RGB(5, 0, 9)
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_ATTACKER, 0, 0, 11, RGB(3, 0, 6)
+	createvisualtask AnimTask_MonotypeMoveMon, 2, ANIM_TARGET, MONO_NIGHT_SLASH_FOE
+	delay 9
+	createvisualtask AnimTask_MonotypeNightClaws, 2, 0
 	playsewithpan SE_M_RAZOR_WIND, SOUND_PAN_TARGET
-	delay 4
-	createsprite gNightSlashLeftSpriteTemplate, ANIM_TARGET, 2, 1, 8, 0
-	createvisualtask AnimTask_ShakeMon2, 2, ANIM_TARGET, 2, 0, 8, 1
-	delay 40
-	createsprite gNightSlashRightSpriteTemplate, ANIM_TARGET, 2, 1, -8, 0
-	createsprite gNightSlashRightSpriteTemplate, ANIM_TARGET, 2, 1, 8, 0
-	createvisualtask AnimTask_ShakeMon2, 2, ANIM_TARGET, 4, 0, 18, 1
+	delay 3
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 0, 8, 0, RGB(27, 8, 31)
+	delay 7
+	createvisualtask AnimTask_MonotypeNightClaws, 2, 1
 	playsewithpan SE_M_RAZOR_WIND, SOUND_PAN_TARGET
-	waitforvisualfinish
-	simple_palette_blend unused_subpriority_offset=0, selector=F_PAL_BG, delay=3, initial_blend_y=12, target_blend_y=0, color=RGB_BLACK
+	delay 3
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 0, 8, 0, RGB(27, 8, 31)
+	delay 10
+	@ the foe stands there as a shadow
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 0, 16, 16, RGB(1, 0, 3)
+	delay 9
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 0, 16, 0, RGB(31, 26, 31)
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 8, 13, RGB(14, 0, 16)
+	create_basic_hitsplat_sprite ANIM_TARGET, 4, x=0, y=0, relative_to=ANIM_TARGET, animation=0
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=-20, y=-14, relative_to=ANIM_TARGET, animation=2
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=20, y=14, relative_to=ANIM_TARGET, animation=2
+	shake_battle_platforms x_offset=6, y_offset=0, shakes=7, delay=1
+	playsewithpan SE_M_VITAL_THROW2, SOUND_PAN_TARGET
+	delay 18
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 13, 0, RGB(5, 0, 9)
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_ATTACKER, 0, 11, 0, RGB(3, 0, 6)
 	waitforvisualfinish
 	end
 
@@ -1478,15 +1492,32 @@ gBattleAnimMove_SeedBomb::
 	end
 
 gBattleAnimMove_AirSlash::
-	call SetSkyBg
-	createsprite gSlashSliceSpriteTemplate, ANIM_TARGET, 2, 1, -8, 0
-	playsewithpan SE_M_RAZOR_WIND, SOUND_PAN_TARGET
-	delay 4
-	createsprite gSlashSliceSpriteTemplate, ANIM_TARGET, 2, 1, 8, 0
-	createvisualtask AnimTask_ShakeMon2, 2, ANIM_TARGET, 4, 0, 18, 1
-	playsewithpan SE_M_RAZOR_WIND, SOUND_PAN_TARGET
+	@ blades of wind: two small, then a great one that throws the foe back
+	setalpha 11, 9
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 0, 11, RGB(3, 11, 21)
+	createvisualtask AnimTask_MonotypeMoveMon, 2, ANIM_TARGET, MONO_AIR_SLASH_FOE
+	delay 8
+	createsprite gMonotypeBladeSpriteTemplate, ANIM_ATTACKER, 2, -10, 135, 10
+	playsewithpan SE_M_RAZOR_WIND2, SOUND_PAN_ATTACKER
+	delay 8
+	createsprite gMonotypeBladeSpriteTemplate, ANIM_ATTACKER, 2, 12, 135, 10
+	playsewithpan SE_M_RAZOR_WIND2, SOUND_PAN_ATTACKER
+	delay 2
+	playsewithpan SE_M_CUT, SOUND_PAN_TARGET
+	delay 6
+	createsprite gMonotypeBladeSpriteTemplate, ANIM_ATTACKER, 2, 0, 200, 10
+	playsewithpan SE_M_RAZOR_WIND, SOUND_PAN_ATTACKER
+	delay 2
+	playsewithpan SE_M_CUT, SOUND_PAN_TARGET
+	delay 9
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG | F_PAL_TARGET, 0, 15, 0, RGB_WHITE
+	create_basic_hitsplat_sprite ANIM_TARGET, 4, x=-14, y=-14, relative_to=ANIM_TARGET, animation=1
+	create_basic_hitsplat_sprite ANIM_TARGET, 4, x=14, y=14, relative_to=ANIM_TARGET, animation=1
+	shake_battle_platforms x_offset=5, y_offset=0, shakes=6, delay=1
+	playsewithpan SE_M_DOUBLE_SLAP, SOUND_PAN_TARGET
+	delay 18
 	waitforvisualfinish
-	call UnsetBackground
+	blendoff
 	end
 
 gBattleAnimMove_XScissor::
@@ -1532,31 +1563,34 @@ gBattleAnimMove_BugBuzz::
 	end
 
 gBattleAnimMove_DragonPulse::
-	monbg ANIM_TARGET
-	setalpha 12, 8
-	simple_palette_blend selector=F_PAL_BG, delay=1, initial_blend_y=0, target_blend_y=7, color=RGB_BLACK
+	@ the pulse takes a dragon's shape, flies into the foe and goes off
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 0, 13, RGB(4, 0, 9)
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_ATTACKER, 0, 0, 11, RGB(18, 8, 31)
+	createvisualtask AnimTask_MonotypeMindMoveMon, 2, ANIM_ATTACKER, MONO_MIND_DRAKE_USER
+	createvisualtask AnimTask_MonotypeMindMoveMon, 2, ANIM_TARGET, MONO_MIND_DRAKE_FOE
+	playsewithpan SE_M_DRAGON_RAGE, SOUND_PAN_ATTACKER
+	delay 10
+	createvisualtask AnimTask_MonotypeDrake, 2
+	delay 14
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_ATTACKER, 0, 11, 0, RGB(18, 8, 31)
+	playsewithpan SE_M_HYPER_BEAM, SOUND_PAN_ATTACKER
+	delay 14
+	@ it goes off
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 0, 16, 0, RGB(30, 26, 31)
+	createvisualtask AnimTask_MonotypeFlash, 10, 12, 16, RGB(30, 26, 31), 13, RGB(4, 0, 9)
+	createvisualtask AnimTask_MonotypeVioletBurst, 2, 0, 0, 200
+	createvisualtask AnimTask_MonotypePulseRings, 2
+	shake_battle_platforms x_offset=7, y_offset=4, shakes=10, delay=1
+	playsewithpan SE_M_EXPLOSION, SOUND_PAN_TARGET
+	delay 5
+	createvisualtask AnimTask_MonotypeVioletBurst, 2, -22, 10, 140
+	delay 5
+	createvisualtask AnimTask_MonotypeVioletBurst, 2, 20, -14, 140
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 0, 12, 0, RGB(18, 8, 31)
+	delay 20
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 13, 0, RGB(4, 0, 9)
 	waitforvisualfinish
-	playsewithpan SE_M_PSYBEAM, SOUND_PAN_ATTACKER
-	createsoundtask SoundTask_LoopSEAdjustPanning, SE_M_PSYBEAM2, SOUND_PAN_ATTACKER, SOUND_PAN_TARGET, 3, 4, 0, 15
-	call DragonPulseParticle
-	call DragonPulseParticle
-	createvisualtask AnimTask_SwayMon, ANIM_TARGET, 0, 6, 2048, 4, ANIM_TARGET
-	blend_color_cycle selector=F_PAL_TARGET, delay=2, num_blends=2, initial_blend_y=0, target_blend_y=12, color=RGB(30, 10, 13)
-	call DragonPulseParticle
-	call DragonPulseParticle
-	call DragonPulseParticle
-	call DragonPulseParticle
-	call DragonPulseParticle
-	call DragonPulseParticle
-	call DragonPulseParticle
-	call DragonPulseParticle
-	call DragonPulseParticle
-	waitforvisualfinish
-	delay 1
-	simple_palette_blend selector=F_PAL_BG, delay=1, initial_blend_y=7, target_blend_y=0, color=RGB_BLACK
-	waitforvisualfinish
-	blendoff
-	clearmonbg ANIM_TARGET
+	stopsound
 	end
 DragonPulseParticle:
 	createsprite gDragonPulseSpriteTemplate, ANIM_TARGET, 2, 16, 0, 0, 0, 13, 0
@@ -1587,25 +1621,26 @@ gBattleAnimMove_DragonRush::
 	blendoff
 	end
 
-gBattleAnimMove_PowerGem:: @ Copy of Hidden Power with background blackened
-	simple_palette_blend unused_subpriority_offset=5, selector=F_PAL_BG, delay=1, initial_blend_y=0, target_blend_y=7, color=RGB_BLACK
+gBattleAnimMove_PowerGem::
+	@ jewels set round the user, shot one after another, and broken on the foe
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 0, 13, RGB(2, 0, 6)
+	createvisualtask AnimTask_MonotypeMindMoveMon, 2, ANIM_TARGET, MONO_MIND_GEM_FOE
+	createvisualtask AnimTask_MonotypeGems, 2
+	playsewithpan SE_SHINY, SOUND_PAN_ATTACKER
+	delay 16
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_ATTACKER, 0, 9, 0, RGB_WHITE
+	delay 36
+	@ the last one lands: all of it goes off
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 0, 16, 0, RGB_WHITE
+	createvisualtask AnimTask_MonotypeFlash, 10, 12, 16, RGB_WHITE, 13, RGB(2, 0, 6)
+	createvisualtask AnimTask_MonotypeGemBurst, 2
+	create_basic_hitsplat_sprite ANIM_TARGET, 4, x=0, y=0, relative_to=ANIM_TARGET, animation=0
+	shake_battle_platforms x_offset=6, y_offset=3, shakes=9, delay=1
+	playsewithpan SE_M_BRICK_BREAK, SOUND_PAN_TARGET
+	delay 18
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 13, 0, RGB(2, 0, 6)
 	waitforvisualfinish
-	playsewithpan SE_M_TAKE_DOWN, SOUND_PAN_ATTACKER
-	createvisualtask AnimTask_ScaleMonAndRestore, 5, -7, -7, 11, ANIM_ATTACKER, 0
-	waitforvisualfinish
-	delay 30
-	createvisualtask AnimTask_BlendMonInAndOut, 5, ANIM_ATTACKER, RGB_WHITE, 12, 5, 1
-	delay 4
-	createvisualtask AnimTask_ScaleMonAndRestore, 5, -7, -7, 11, ANIM_ATTACKER, 0
-	playsewithpan SE_M_REVERSAL, SOUND_PAN_ATTACKER
-	create_particle_ring sprite=gPowerGemOrbSpriteTemplate, anim_battler=ANIM_ATTACKER
-	delay 52
-	setarg 7, -1
-	playsewithpan SE_M_REFLECT, SOUND_PAN_ATTACKER
-	createvisualtask AnimTask_ScaleMonAndRestore, 5, -7, -7, 11, ANIM_ATTACKER, 0
-	create_scattered_particle_ring sprite=gPowerGemOrbScatterSpriteTemplate, anim_battler=ANIM_TARGET
-	simple_palette_blend unused_subpriority_offset=5, selector=F_PAL_BG, delay=1, initial_blend_y=7, target_blend_y=0, color=RGB_BLACK
-	waitforvisualfinish
+	stopsound
 	end
 
 gBattleAnimMove_DrainPunch::
@@ -2105,32 +2140,41 @@ gBattleAnimMove_PsychoCut::
 	end
 
 gBattleAnimMove_ZenHeadbutt::
-	monbg ANIM_ATTACKER
-	setalpha 12, 8
-	simple_palette_blend selector=F_PAL_BG, delay=2, initial_blend_y=0, target_blend_y=4, color=RGB_BLACK
-	waitforvisualfinish
-	createsprite gZenHeadbuttSpriteTemplate, ANIM_ATTACKER, 2, 0
-	delay 18
-	playsewithpan SE_M_MORNING_SUN, SOUND_PAN_ATTACKER
-	waitforvisualfinish
-	delay 2
+	@ a still moment, the light on the forehead, and one blow
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 0, 12, RGB(2, 3, 13)
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_ATTACKER, 0, 0, 7, RGB(25, 28, 31)
+	createvisualtask AnimTask_MonotypeMindMoveMon, 2, ANIM_ATTACKER, MONO_MIND_ZEN_USER
+	createvisualtask AnimTask_MonotypeMindMoveMon, 2, ANIM_TARGET, MONO_MIND_ZEN_FOE
+	setalpha 7, 14
+	createvisualtask AnimTask_MonotypeRing, 2, 0, 170, 20, 13, MONO_RING_ZEN
+	createvisualtask AnimTask_MonotypeForehead, 2, 34
+	playsewithpan SE_M_DETECT, SOUND_PAN_ATTACKER
+	delay 9
+	createvisualtask AnimTask_MonotypeRing, 2, 0, 140, 20, 9, MONO_RING_ZEN
+	delay 11
+	createvisualtask AnimTask_TraceMonBlended, 2, ANIM_ATTACKER, 1, 6, 4
 	playsewithpan SE_M_HEADBUTT, SOUND_PAN_ATTACKER
-	createsprite gBowMonSpriteTemplate, ANIM_ATTACKER, 1, 0
-	playsewithpan SE_M_HEADBUTT, SOUND_PAN_ATTACKER
+	delay 5
+	@ contact
+	setalpha 15, 3
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 0, 16, 0, RGB(24, 28, 31)
+	createvisualtask AnimTask_MonotypeFlash, 10, 12, 16, RGB(24, 28, 31), 12, RGB(2, 3, 13)
+	create_basic_hitsplat_sprite ANIM_TARGET, 4, x=0, y=-4, relative_to=ANIM_TARGET, animation=0
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=-16, y=14, relative_to=ANIM_TARGET, animation=2
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=16, y=-18, relative_to=ANIM_TARGET, animation=2
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_ATTACKER, 0, 7, 0, RGB(25, 28, 31)
+	createvisualtask AnimTask_MonotypeRing, 2, 3, 40, 200, 11, MONO_RING_ZEN
+	createvisualtask AnimTask_MonotypeSquashMon, 2, ANIM_TARGET, 0
+	createvisualtask AnimTask_MonotypeGlints, 2, ANIM_TARGET, 30
+	shake_battle_platforms x_offset=7, y_offset=0, shakes=8, delay=1
+	playsewithpan SE_M_MEGA_KICK2, SOUND_PAN_TARGET
+	delay 5
+	createvisualtask AnimTask_MonotypeRing, 2, 3, 40, 180, 11, MONO_RING_ZEN
+	delay 16
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 12, 0, RGB(2, 3, 13)
 	waitforvisualfinish
-	delay 2
-	createsprite gBowMonSpriteTemplate, ANIM_ATTACKER, 1, 1
-	waitforvisualfinish
-	createvisualtask AnimTask_ShakeMonInPlace, 2, ANIM_ATTACKER, 2, 0, 4, 1
-	createvisualtask AnimTask_ShakeMon, 2, ANIM_TARGET, 5, 0, 6, 1
-	createsprite gBowMonSpriteTemplate, ANIM_ATTACKER, 1, 2
-	createsprite gAquaTailHitSpriteTemplate, ANIM_TARGET, 3, 0, 0, 1, 1
-	playsewithpan SE_M_VITAL_THROW2, SOUND_PAN_TARGET
-	waitforvisualfinish
-	simple_palette_blend selector=F_PAL_BG, delay=4, initial_blend_y=4, target_blend_y=0, color=RGB_BLACK
-	clearmonbg ANIM_ATTACKER
 	blendoff
-	delay 1
+	stopsound
 	end
 
 gBattleAnimMove_MirrorShot::
@@ -4737,17 +4781,36 @@ gBattleAnimMove_Quash::
 	end
 
 gBattleAnimMove_Acrobatics::
-	monbg ANIM_TARGET
-	setalpha 12, 8
-	playsewithpan SE_M_FLY, SOUND_PAN_ATTACKER
-	createsprite gFlyBallUpSpriteTemplate, ANIM_ATTACKER, 2, 0, 0, 13, 336
-	waitforvisualfinish
-	call SetSkyBg
-	call AcrobaticsSlashes
-	waitforvisualfinish
-	clearmonbg ANIM_TARGET
+	@ a turn, gone, three loops through the foe and a drop on its head
+	setalpha 11, 9
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 0, 10, RGB(13, 10, 27)
+	createvisualtask AnimTask_MonotypeTwirl, 2, 14, 2, 14
+	createvisualtask AnimTask_MonotypeMoveMon, 2, ANIM_TARGET, MONO_ACROBATICS_FOE
+	playsewithpan SE_M_DOUBLE_TEAM, SOUND_PAN_ATTACKER
+	delay 14
+	invisible ANIM_ATTACKER
+	createsprite gMonotypeSwoopSpriteTemplate, ANIM_TARGET, 2, 0
+	playsewithpan SE_M_JUMP_KICK, SOUND_PAN_ATTACKER
+	delay 10
+	createsprite gMonotypeSwoopSpriteTemplate, ANIM_TARGET, 2, 1
+	playsewithpan SE_M_JUMP_KICK, SOUND_PAN_TARGET
+	delay 10
+	createsprite gMonotypeSwoopSpriteTemplate, ANIM_TARGET, 2, 2
+	playsewithpan SE_M_JUMP_KICK, SOUND_PAN_TARGET
+	delay 13
+	createsprite gMonotypeSwoopSpriteTemplate, ANIM_TARGET, 2, 3
+	playsewithpan SE_M_RAZOR_WIND, SOUND_PAN_TARGET
+	delay 11
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG | F_PAL_TARGET, 0, 14, 0, RGB_WHITE
+	createvisualtask AnimTask_MonotypeFeathers, 2
+	createvisualtask AnimTask_MonotypeSquashMon, 2, ANIM_TARGET, 1
+	createvisualtask AnimTask_MonotypeDust, 2, ANIM_TARGET
+	shake_battle_platforms x_offset=0, y_offset=7, shakes=7, delay=1
+	delay 14
 	visible ANIM_ATTACKER
-	call UnsetBackground
+	createvisualtask AnimTask_MonotypeTwirl, 2, 10, 1, 10
+	waitforvisualfinish
+	blendoff
 	end
 
 AcrobaticsSlashes:
@@ -19512,24 +19575,36 @@ gBattleAnimMove_IcicleSpear::
 	end
 
 gBattleAnimMove_TakeDown::
-	monbg ANIM_DEF_PARTNER
+	@ a body slam with the whole weight behind it, and the user pays for it
 	setalpha 12, 8
-	createvisualtask AnimTask_WindUpLunge, 5, ANIM_ATTACKER, -24, 8, 23, 10, 40, 10
-	delay 35
-	complex_palette_blend selector=F_PAL_BG | F_PAL_BATTLERS, delay=3, num_blends=1, color1=RGB_BLACK, blend_y1=10, color2=RGB_BLACK, blend_y2=0
-	create_basic_hitsplat_sprite ANIM_ATTACKER, 4, x=-10, y=0, relative_to=ANIM_TARGET, animation=0
+	createvisualtask AnimTask_MonotypeMoveMon, 2, ANIM_ATTACKER, MONO_TAKE_DOWN_USER
+	createvisualtask AnimTask_MonotypeMoveMon, 2, ANIM_TARGET, MONO_TAKE_DOWN_FOE
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 0, 6, RGB_BLACK
+	playsewithpan SE_M_HEADBUTT, SOUND_PAN_ATTACKER
+	delay 16
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_ATTACKER, 0, 9, 0, RGB_WHITE
+	createvisualtask AnimTask_MonotypeDust, 2, ANIM_ATTACKER
+	createvisualtask AnimTask_TraceMonBlended, 2, ANIM_ATTACKER, 1, 7, 4
+	delay 6
+	@ contact
+	invert_screen_color scenery=1
+	create_basic_hitsplat_sprite ANIM_TARGET, 4, x=0, y=0, relative_to=ANIM_TARGET, animation=0
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=-22, y=14, relative_to=ANIM_TARGET, animation=1
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=22, y=-14, relative_to=ANIM_TARGET, animation=1
+	shake_battle_platforms x_offset=6, y_offset=3, shakes=8, delay=1
+	createvisualtask AnimTask_MonotypeSquashMon, 2, ANIM_TARGET, 0
+	createvisualtask AnimTask_MonotypeDust, 2, ANIM_TARGET
 	playsewithpan SE_M_MEGA_KICK2, SOUND_PAN_TARGET
-	delay 1
-	createsprite gSlideMonToOffsetSpriteTemplate, ANIM_ATTACKER, 2, ANIM_TARGET, -16, 0, 0, 4
+	delay 4
+	invert_screen_color scenery=1
+	delay 7
+	@ the recoil
+	create_basic_hitsplat_sprite ANIM_ATTACKER, 4, x=0, y=-8, relative_to=ANIM_ATTACKER, animation=2
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_ATTACKER, 0, 11, 0, RGB_RED
+	playsewithpan SE_M_VITAL_THROW, SOUND_PAN_ATTACKER
+	delay 10
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 6, 0, RGB_BLACK
 	waitforvisualfinish
-	createvisualtask AnimTask_ShakeMonInPlace, 2, ANIM_TARGET, 4, 0, 12, 1
-	waitforvisualfinish
-	delay 2
-	createsprite gSlideMonToOriginalPosSpriteTemplate, ANIM_ATTACKER, 2, 0, 0, 5
-	delay 3
-	createsprite gSlideMonToOriginalPosSpriteTemplate, ANIM_ATTACKER, 2, 1, 0, 7
-	waitforvisualfinish
-	clearmonbg ANIM_DEF_PARTNER
 	blendoff
 	end
 
@@ -20818,55 +20893,35 @@ gBattleAnimMove_RockThrow::
 	waitforvisualfinish
 	end
 
+@ Monotype (ANI-009): an avalanche in place of the swarm of pebbles. Three waves come down the slope on each foe,
+@ then one great rock each. The sprites and tasks are in src/monotype/battle_anim.c.
 gBattleAnimMove_RockSlide::
-	monbg ANIM_DEF_PARTNER
-	shake_mon_or_platform velocity=7, shake_timer=1, shake_duration=11, type=SHAKE_BG_Y
-	createsprite gFallingRockSpriteTemplate, ANIM_TARGET, 2, -5, 1, -5, 1
-	playsewithpan SE_M_ROCK_THROW, SOUND_PAN_TARGET
-	delay 2
-	createsprite gFallingRockSpriteTemplate, ANIM_TARGET, 2, 5, 0, 6, 1
-	playsewithpan SE_M_ROCK_THROW, SOUND_PAN_TARGET
-	delay 2
-	createsprite gFallingRockSpriteTemplate, ANIM_TARGET, 2, 19, 1, 10, 1
-	playsewithpan SE_M_ROCK_THROW, SOUND_PAN_TARGET
-	delay 2
-	createsprite gFallingRockSpriteTemplate, ANIM_TARGET, 2, -23, 2, -10, 1
-	playsewithpan SE_M_ROCK_THROW, SOUND_PAN_TARGET
-	createvisualtask AnimTask_ShakeMon, 2, ANIM_TARGET, 0, 5, 50, 1
-	createvisualtask AnimTask_ShakeMon, 2, ANIM_DEF_PARTNER, 0, 5, 50, 1
-	delay 2
-	call RockSlideRocks
-	call RockSlideRocks
+	simple_palette_blend selector=F_PAL_BG, delay=0, initial_blend_y=0, target_blend_y=7, color=RGB(8, 3, 0)
+	shake_battle_platforms x_offset=0, y_offset=2, shakes=14, delay=1
+	createvisualtask AnimTask_MonotypeRockSlide, 2
+	delay 14
+	createvisualtask AnimTask_ShakeMon2, 2, ANIM_TARGET, 3, 0, 14, 1
+	createvisualtask AnimTask_ShakeMon2, 2, ANIM_DEF_PARTNER, 3, 0, 14, 1
+	delay 33
+	createsprite gMonotypeBoulderSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, 4, 11, 16
+	createsprite gMonotypeBoulderSpriteTemplate, ANIM_TARGET, 2, ANIM_DEF_PARTNER, 4, 11, 16
+	delay 11
+	playsewithpan SE_M_STRENGTH, SOUND_PAN_TARGET
+	invert_screen_color scenery=1
+	shake_battle_platforms x_offset=0, y_offset=6, shakes=7, delay=1
+	createvisualtask AnimTask_MonotypeSquashMon, 2, ANIM_TARGET, 1
+	createvisualtask AnimTask_MonotypeSquashMon, 2, ANIM_DEF_PARTNER, 1
+	delay 4
+	invert_screen_color scenery=1
+	delay 14
+	createvisualtask AnimTask_ShakeMon2, 2, ANIM_TARGET, 5, 0, 6, 1
+	createvisualtask AnimTask_ShakeMon2, 2, ANIM_DEF_PARTNER, 5, 0, 6, 1
+	simple_palette_blend selector=F_PAL_BG, delay=0, initial_blend_y=7, target_blend_y=0, color=RGB(8, 3, 0)
 	waitforvisualfinish
-	clearmonbg ANIM_DEF_PARTNER
+	@ without this the game waits for the crash's tail with a still screen
+	delay 2
+	stopsound
 	end
-
-RockSlideRocks:
-	createsprite gFallingRockSpriteTemplate, ANIM_TARGET, 2, -20, 0, -10, 1
-	playsewithpan SE_M_ROCK_THROW, SOUND_PAN_TARGET
-	delay 2
-	createsprite gFallingRockSpriteTemplate, ANIM_TARGET, 2, 28, 1, 10, 1
-	playsewithpan SE_M_ROCK_THROW, SOUND_PAN_TARGET
-	delay 2
-	createsprite gFallingRockSpriteTemplate, ANIM_TARGET, 2, -10, 1, -5, 1
-	playsewithpan SE_M_ROCK_THROW, SOUND_PAN_TARGET
-	delay 2
-	createsprite gFallingRockSpriteTemplate, ANIM_TARGET, 2, 10, 0, 6, 1
-	playsewithpan SE_M_ROCK_THROW, SOUND_PAN_TARGET
-	delay 2
-	createsprite gFallingRockSpriteTemplate, ANIM_TARGET, 2, 24, 1, 10, 1
-	playsewithpan SE_M_ROCK_THROW, SOUND_PAN_TARGET
-	delay 2
-	createsprite gFallingRockSpriteTemplate, ANIM_TARGET, 2, -32, 2, -10, 1
-	playsewithpan SE_M_ROCK_THROW, SOUND_PAN_TARGET
-	delay 2
-	createsprite gFallingRockSpriteTemplate, ANIM_TARGET, 2, -20, 0, -10, 1
-	playsewithpan SE_M_ROCK_THROW, SOUND_PAN_TARGET
-	delay 2
-	createsprite gFallingRockSpriteTemplate, ANIM_TARGET, 2, 30, 2, 10, 1
-	playsewithpan SE_M_ROCK_THROW, SOUND_PAN_TARGET
-	delay 2
-	return
 
 gBattleAnimMove_Thief::
 	monbg ANIM_TARGET
@@ -22378,25 +22433,25 @@ BrickBreakNormal:
 	call BrickBreakCommon1
 	call BrickBreakCommon2
 BrickBreakEnd:
-	simple_palette_blend selector=F_PAL_BG, delay=2, initial_blend_y=6, target_blend_y=0, color=RGB_BLACK
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 8, 0, RGB(8, 0, 0)
 	waitforvisualfinish
-	clearmonbg ANIM_TARGET
+	blendoff
+	stopsound
 	end
 BrickBreakShatteredWall:
 	call BrickBreakCommon1
-	createsprite gBrickBreakWallSpriteTemplate, ANIM_ATTACKER, 3, ANIM_TARGET, 0, 0, 90, 10
+	@ it shakes and breaks as the hand lands
+	createsprite gBrickBreakWallSpriteTemplate, ANIM_ATTACKER, 3, ANIM_TARGET, 0, 0, 47, 10
 	call BrickBreakCommon2
 	call BreakScreens
-	waitforvisualfinish
+	delay 12
 	goto BrickBreakEnd
 
 BrickBreakCommon1:
-	monbg ANIM_TARGET
 	setalpha 12, 8
-	createsprite gHorizontalLungeSpriteTemplate, ANIM_ATTACKER, 2, 3, 8
-	delay 4
+	createvisualtask AnimTask_MonotypeMoveMon, 2, ANIM_TARGET, MONO_BRICK_BREAK_FOE
+	createsprite gHorizontalLungeSpriteTemplate, ANIM_ATTACKER, 2, 4, 6
 	return
-
 BreakScreens:
 	createsprite gBrickBreakWallShardSpriteTemplate, ANIM_ATTACKER, 2, ANIM_TARGET, 0, -8, -12
 	createsprite gBrickBreakWallShardSpriteTemplate, ANIM_ATTACKER, 2, ANIM_TARGET, 1, 8, -12
@@ -22405,23 +22460,32 @@ BreakScreens:
 	playsewithpan SE_M_BRICK_BREAK, SOUND_PAN_TARGET
 	return
 
+@ two quick jabs, then the hand goes up and comes down through it
 BrickBreakCommon2:
-	delay 1
-	create_basic_hitsplat_sprite ANIM_ATTACKER, 3, x=-18, y=-18, relative_to=ANIM_TARGET, animation=1
-	playsewithpan SE_M_VITAL_THROW, SOUND_PAN_TARGET
-	delay 20
-	createsprite gHorizontalLungeSpriteTemplate, ANIM_ATTACKER, 2, 3, 8
 	delay 5
-	create_basic_hitsplat_sprite ANIM_ATTACKER, 3, x=18, y=18, relative_to=ANIM_TARGET, animation=1
+	create_basic_hitsplat_sprite ANIM_ATTACKER, 3, x=-18, y=-12, relative_to=ANIM_TARGET, animation=1
 	playsewithpan SE_M_VITAL_THROW, SOUND_PAN_TARGET
-	delay 20
-	createvisualtask AnimTask_WindUpLunge, 2, ANIM_ATTACKER, -24, 0, 24, 10, 24, 3
-	simple_palette_blend selector=F_PAL_BG, delay=2, initial_blend_y=0, target_blend_y=6, color=RGB_BLACK
-	delay 37
-	create_basic_hitsplat_sprite ANIM_ATTACKER, 3, x=0, y=0, relative_to=ANIM_TARGET, animation=1
-	create_fist_sprite ANIM_ATTACKER, 4, x=0, y=0, duration=10, initPosition=1
-	playsewithpan SE_M_VITAL_THROW2, SOUND_PAN_TARGET
-	waitforvisualfinish
+	delay 4
+	createsprite gHorizontalLungeSpriteTemplate, ANIM_ATTACKER, 2, 4, 6
+	delay 5
+	create_basic_hitsplat_sprite ANIM_ATTACKER, 3, x=18, y=14, relative_to=ANIM_TARGET, animation=1
+	playsewithpan SE_M_VITAL_THROW, SOUND_PAN_TARGET
+	delay 6
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 0, 8, RGB(8, 0, 0)
+	createsprite gMonotypeChopSpriteTemplate, ANIM_TARGET, 2, 19, 11
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_ATTACKER, 2, 0, 9, RGB_RED
+	playsewithpan SE_M_HARDEN, SOUND_PAN_ATTACKER
+	delay 24
+	@ through it
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_ATTACKER, 0, 9, 0, RGB_RED
+	invert_screen_color scenery=1
+	create_basic_hitsplat_sprite ANIM_TARGET, 4, x=0, y=0, relative_to=ANIM_TARGET, animation=0
+	createvisualtask AnimTask_MonotypeBricks, 2
+	shake_battle_platforms x_offset=0, y_offset=7, shakes=8, delay=1
+	createvisualtask AnimTask_MonotypeSquashMon, 2, ANIM_TARGET, 1
+	playsewithpan SE_M_BRICK_BREAK, SOUND_PAN_TARGET
+	delay 4
+	invert_screen_color scenery=1
 	return
 
 gBattleAnimMove_Yawn::
@@ -22975,19 +23039,37 @@ gBattleAnimMove_Extrasensory::
 	end
 
 gBattleAnimMove_AerialAce::
-	monbg ANIM_TARGET
+	@ gone before it is seen, and back across the foe: the swallow's two cuts
 	setalpha 12, 8
-	createvisualtask AnimTask_TranslateMonEllipticalRespectSide, 2, ANIM_ATTACKER, 24, 6, 1, 5
-	createvisualtask AnimTask_TraceMonBlended, 2, 0, 4, 7, 3
-	createsprite gCuttingSliceSpriteTemplate, ANIM_ATTACKER, 2, 40, -32, 0
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 0, 10, RGB(8, 19, 31)
+	createvisualtask AnimTask_MonotypeMoveMon, 2, ANIM_ATTACKER, MONO_AERIAL_ACE_USER_OUT
+	createvisualtask AnimTask_MonotypeMoveMon, 2, ANIM_TARGET, MONO_AERIAL_ACE_FOE
+	createvisualtask AnimTask_TraceMonBlended, 2, ANIM_ATTACKER, 1, 4, 3
 	playsewithpan SE_M_RAZOR_WIND2, SOUND_PAN_ATTACKER
 	delay 5
-	createvisualtask AnimTask_ShakeMon, 2, ANIM_TARGET, 0, 3, 10, 1
-	complex_palette_blend selector=F_PAL_BG | F_PAL_BATTLERS, delay=3, num_blends=1, color1=RGB_BLACK, blend_y1=10, color2=RGB_BLACK, blend_y2=0
+	invisible ANIM_ATTACKER
+	createvisualtask AnimTask_MonotypeSpeedLines, 2, 10
+	delay 3
+	createvisualtask AnimTask_MonotypeAceSlash, 2, 0
 	playsewithpan SE_M_RAZOR_WIND, SOUND_PAN_TARGET
+	delay 3
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=-4, y=8, relative_to=ANIM_TARGET, animation=2
+	playsewithpan SE_M_CUT, SOUND_PAN_TARGET
+	delay 4
+	createvisualtask AnimTask_MonotypeAceSlash, 2, 1
+	playsewithpan SE_M_RAZOR_WIND, SOUND_PAN_TARGET
+	delay 3
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG | F_PAL_TARGET, 0, 13, 0, RGB_WHITE
+	create_basic_hitsplat_sprite ANIM_TARGET, 4, x=0, y=-6, relative_to=ANIM_TARGET, animation=0
+	createvisualtask AnimTask_MonotypeFeathers, 2
+	shake_battle_platforms x_offset=0, y_offset=5, shakes=6, delay=1
+	playsewithpan SE_M_DOUBLE_SLAP, SOUND_PAN_TARGET
+	delay 6
+	visible ANIM_ATTACKER
+	createvisualtask AnimTask_MonotypeMoveMon, 2, ANIM_ATTACKER, MONO_AERIAL_ACE_USER_BACK
 	waitforvisualfinish
-	clearmonbg ANIM_TARGET
 	blendoff
+	stopsound
 	end
 
 gBattleAnimMove_IronDefense::
@@ -23338,20 +23420,48 @@ gBattleAnimMove_Confusion::
 	end
 
 gBattleAnimMove_Psychic::
-	monbg ANIM_DEF_PARTNER
-	call SetPsychicBackground
-	setalpha 8, 8
-	createvisualtask AnimTask_ShakeMon2, 2, ANIM_ATTACKER, 1, 0, 10, 1
-	blend_color_cycle selector=F_PAL_ATTACKER, delay=0, num_blends=2, initial_blend_y=0, target_blend_y=8, color=RGB(31, 23, 0)
+	@ the mind takes hold: rings close on the foe, lift it, crush it twice and let go all at once
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 0, 12, RGB(7, 0, 13)
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_ATTACKER, 0, 13, 0, RGB(31, 18, 31)
+	createvisualtask AnimTask_MonotypeMindMoveMon, 2, ANIM_TARGET, MONO_MIND_PSYCHIC_FOE
+	createvisualtask AnimTask_MonotypeGlints, 2, ANIM_ATTACKER, 20
+	playsewithpan SE_M_SUPERSONIC, SOUND_PAN_ATTACKER
+	delay 3
+	createvisualtask AnimTask_MonotypeRing, 2, 1, 190, 40, 15, MONO_RING_PSYCHIC
+	delay 7
+	createvisualtask AnimTask_MonotypeRing, 2, 1, 190, 40, 15, MONO_RING_PSYCHIC
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 1, 0, 9, RGB(25, 4, 31)
+	delay 7
+	createvisualtask AnimTask_MonotypeRing, 2, 1, 190, 40, 15, MONO_RING_PSYCHIC
+	playsewithpan SE_M_PSYBEAM2, SOUND_PAN_TARGET
+	delay 15
+	@ crushed: thin, then flat
+	createvisualtask AnimTask_MonotypeSquashMon, 2, ANIM_TARGET, 0
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 0, 16, 9, RGB(30, 17, 31)
+	createvisualtask AnimTask_MonotypeRing, 2, 1, 110, 25, 9, MONO_RING_PSYCHIC
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=-14, y=-8, relative_to=ANIM_TARGET, animation=2
+	playsewithpan SE_M_VITAL_THROW, SOUND_PAN_TARGET
+	delay 14
+	createvisualtask AnimTask_MonotypeSquashMon, 2, ANIM_TARGET, 1
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 0, 16, 9, RGB(30, 17, 31)
+	createvisualtask AnimTask_MonotypeRing, 2, 1, 110, 25, 9, MONO_RING_PSYCHIC
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=14, y=8, relative_to=ANIM_TARGET, animation=2
+	playsewithpan SE_M_VITAL_THROW, SOUND_PAN_TARGET
+	delay 11
+	@ and thrown down
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG | F_PAL_TARGET, 0, 15, 0, RGB(31, 26, 31)
+	createvisualtask AnimTask_MonotypeRing, 2, 1, 40, 200, 13, MONO_RING_PSYCHIC
+	createvisualtask AnimTask_MonotypeMindBurst, 2
+	create_basic_hitsplat_sprite ANIM_TARGET, 4, x=0, y=0, relative_to=ANIM_TARGET, animation=0
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=-20, y=12, relative_to=ANIM_TARGET, animation=2
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=20, y=-12, relative_to=ANIM_TARGET, animation=2
+	shake_battle_platforms x_offset=0, y_offset=7, shakes=8, delay=1
+	playsewithpan SE_M_MEGA_KICK2, SOUND_PAN_TARGET
+	delay 5
+	createvisualtask AnimTask_MonotypeRing, 2, 2, 40, 200, 13, MONO_RING_PSYCHIC
+	delay 18
 	waitforvisualfinish
-	loopsewithpan SE_M_SUPERSONIC, SOUND_PAN_TARGET, 10, 3
-	createvisualtask AnimTask_ShakeMon, 2, ANIM_TARGET, 5, 0, 15, 1
-	createvisualtask AnimTask_ScaleMonAndRestore, 5, -6, -6, 15, ANIM_TARGET, 1
-	waitforvisualfinish
-	clearmonbg ANIM_DEF_PARTNER
-	blendoff
-	delay 1
-	call UnsetBackground
+	stopsound
 	end
 
 gBattleAnimMove_FutureSight::
@@ -23884,17 +23994,24 @@ gBattleAnimMove_RainDance::
 	waitforvisualfinish
 	end
 
+@ Monotype (ANI-010): the jaws hang open, snap shut on a darkened field and hold on, in place of the thin half-second
+@ snap. CreateBite below is still what other moves call.
 gBattleAnimMove_Bite::
-	monbg ANIM_TARGET
-	setalpha 12, 8
-	call CreateBite
+	@ blend tasks, not simple_palette_blend: that one drops a new fade while the last still runs
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 4, 10, RGB_BLACK
+	createsprite gMonotypeJawSpriteTemplate, ANIM_TARGET, 2, -1
+	createsprite gMonotypeJawSpriteTemplate, ANIM_TARGET, 2, 1
+	playsewithpan SE_M_BITE, SOUND_PAN_TARGET
+	delay 6
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 0, 12, 0, RGB_WHITE
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=-20, y=0, relative_to=ANIM_TARGET, animation=1
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=20, y=0, relative_to=ANIM_TARGET, animation=1
+	shake_battle_platforms x_offset=4, y_offset=0, shakes=5, delay=1
+	createvisualtask AnimTask_ShakeMon2, 2, ANIM_TARGET, 3, 0, 6, 1
+	createvisualtask AnimTask_MonotypeSquashMon, 2, ANIM_TARGET, 0
 	delay 10
-	create_basic_hitsplat_sprite ANIM_ATTACKER, 2, x=0, y=0, relative_to=ANIM_TARGET, animation=2
-	createvisualtask AnimTask_ShakeMon, 5, ANIM_TARGET, 0, 4, 7, 1
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 10, 0, RGB_BLACK
 	waitforvisualfinish
-	clearmonbg ANIM_TARGET
-	blendoff
-	delay 1
 	end
 
 CreateBite:
@@ -25674,25 +25791,42 @@ gBattleAnimMove_Wrap::
 	goto BindWrap
 
 gBattleAnimMove_Psybeam::
+	@ one solid beam: it gathers, shoots out, pushes the foe and bursts
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 0, 11, RGB(3, 0, 9)
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_ATTACKER, 0, 0, 7, RGB(31, 20, 31)
+	createvisualtask AnimTask_MonotypeMindMoveMon, 2, ANIM_TARGET, MONO_MIND_PSYBEAM_FOE
+	createvisualtask AnimTask_MonotypeOrb, 2, 0, 40, 200, 14
 	playsewithpan SE_M_PSYBEAM, SOUND_PAN_ATTACKER
-	call SetPsychicBackground
-	createsoundtask SoundTask_LoopSEAdjustPanning, SE_M_PSYBEAM2, SOUND_PAN_ATTACKER, SOUND_PAN_TARGET, 3, 4, 0, 15
-	call PsybeamRings
-	call PsybeamRings
-	createvisualtask AnimTask_SwayMon, 5, 0, 6, 2048, 4, ANIM_TARGET
-	blend_color_cycle selector=F_PAL_TARGET, delay=2, num_blends=2, initial_blend_y=0, target_blend_y=12, color=RGB(31, 18, 31)
-	call PsybeamRings
-	call PsybeamRings
-	call PsybeamRings
-	call PsybeamRings
-	call PsybeamRings
-	call PsybeamRings
-	call PsybeamRings
-	call PsybeamRings
-	call PsybeamRings
+	delay 12
+	createvisualtask AnimTask_MonotypeBeam, 2, 26
+	createvisualtask AnimTask_MonotypeOrb, 2, 0, 200, 150, 30
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_ATTACKER, 0, 7, 0, RGB(31, 20, 31)
+	createsoundtask SoundTask_LoopSEAdjustPanning, SE_M_PSYBEAM2, SOUND_PAN_ATTACKER, SOUND_PAN_TARGET, 3, 3, 0, 9
+	delay 5
+	@ it lands
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 0, 13, 0, RGB_WHITE
+	createvisualtask AnimTask_MonotypeFlash, 10, 10, 14, RGB_WHITE, 11, RGB(3, 0, 9)
+	create_basic_hitsplat_sprite ANIM_TARGET, 4, x=0, y=0, relative_to=ANIM_TARGET, animation=0
+	createvisualtask AnimTask_MonotypeOrb, 2, 1, 120, 200, 24
+	createvisualtask AnimTask_MonotypeRing, 2, 1, 30, 150, 11, MONO_RING_BEAM
+	shake_battle_platforms x_offset=3, y_offset=0, shakes=12, delay=1
+	delay 13
+	createvisualtask AnimTask_MonotypeRing, 2, 1, 30, 150, 11, MONO_RING_BEAM
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 0, 10, 0, RGB(31, 12, 28)
+	delay 9
+	@ the last surge
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 0, 14, 0, RGB(31, 24, 31)
+	createvisualtask AnimTask_MonotypeFlash, 10, 10, 14, RGB(31, 24, 31), 11, RGB(3, 0, 9)
+	create_basic_hitsplat_sprite ANIM_TARGET, 4, x=0, y=0, relative_to=ANIM_TARGET, animation=0
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=-18, y=-14, relative_to=ANIM_TARGET, animation=2
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=18, y=14, relative_to=ANIM_TARGET, animation=2
+	createvisualtask AnimTask_MonotypeRing, 2, 1, 50, 200, 13, MONO_RING_BEAM
+	shake_battle_platforms x_offset=6, y_offset=0, shakes=7, delay=1
+	playsewithpan SE_M_VITAL_THROW2, SOUND_PAN_TARGET
+	delay 16
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 8, 0, RGB(3, 0, 9)
 	waitforvisualfinish
-	delay 1
-	call UnsetBackground
+	stopsound
 	end
 PsybeamRings:
 	createsprite gGoldRingSpriteTemplate, ANIM_TARGET, 2, 16, 0, 0, 0, 13, 0
@@ -27223,28 +27357,36 @@ DragonClawFireSpiral:
 	end
 
 gBattleAnimMove_MudShot::
-	monbg ANIM_DEF_PARTNER
-	splitbgprio ANIM_TARGET
-	setalpha 12, 8
-	createvisualtask AnimTask_ShakeMon, 5, ANIM_ATTACKER, 0, 2, 46, 1
-	delay 6
-	createvisualtask AnimTask_StartSinAnimTimer, 5, 100
-	panse SE_M_WHIRLPOOL, SOUND_PAN_ATTACKER, SOUND_PAN_TARGET, +1, 0
-	call MudShotOrbs
-	call MudShotOrbs
-	call MudShotOrbs
-	createvisualtask AnimTask_ShakeMon, 5, ANIM_TARGET, 3, 0, 43, 1
-	call MudShotOrbs
-	call MudShotOrbs
-	call MudShotOrbs
-	call MudShotOrbs
-	call MudShotOrbs
-	call MudShotOrbs
-	call MudShotOrbs
-	call MudShotOrbs
+	@ three lumps of mud that stick, the last a great one that weighs the foe down
+	createvisualtask AnimTask_MonotypeMindMoveMon, 2, ANIM_ATTACKER, MONO_MIND_MUD_USER
+	createvisualtask AnimTask_MonotypeMindMoveMon, 2, ANIM_TARGET, MONO_MIND_MUD_FOE
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 0, 6, RGB(9, 4, 0)
+	delay 4
+	createvisualtask AnimTask_MonotypeMudGob, 2, -12, -6, 150
+	playsewithpan SE_M_DIG, SOUND_PAN_ATTACKER
+	delay 9
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 0, 3, 5, RGB(12, 6, 1)
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=-12, y=-6, relative_to=ANIM_TARGET, animation=2
+	delay 1
+	createvisualtask AnimTask_MonotypeMudGob, 2, 13, 5, 150
+	delay 9
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 0, 5, 8, RGB(12, 6, 1)
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=13, y=5, relative_to=ANIM_TARGET, animation=2
+	delay 3
+	createvisualtask AnimTask_MonotypeMudGob, 2, 0, 0, 200
+	playsewithpan SE_M_DIG, SOUND_PAN_ATTACKER
+	delay 9
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 0, 8, 11, RGB(12, 6, 1)
+	createvisualtask AnimTask_MonotypeSquashMon, 2, ANIM_TARGET, 1
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=-20, y=10, relative_to=ANIM_TARGET, animation=2
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=18, y=-14, relative_to=ANIM_TARGET, animation=2
+	create_basic_hitsplat_sprite ANIM_TARGET, 4, x=0, y=0, relative_to=ANIM_TARGET, animation=1
+	shake_battle_platforms x_offset=0, y_offset=6, shakes=8, delay=1
+	delay 24
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 1, 11, 0, RGB(12, 6, 1)
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 6, 0, RGB(9, 4, 0)
 	waitforvisualfinish
-	clearmonbg ANIM_DEF_PARTNER
-	blendoff
+	stopsound
 	end
 MudShotOrbs:
 	createsprite gMudShotOrbSpriteTemplate, ANIM_ATTACKER, 3, 10, 10, 0, 16
@@ -27642,33 +27784,25 @@ gBattleAnimMove_BlastBurn::
 	blendoff
 	end
 
+@ Monotype (ANI-015): two walls of stone break out of the ground and shut on the target, in place of the pile of
+@ pebbles with a red X over it.
 gBattleAnimMove_RockTomb::
-	shake_battle_platforms x_offset=2, y_offset=0, shakes=10, delay=1
-	waitforvisualfinish
-	createsprite gRockTombRockSpriteTemplate, ANIM_TARGET, 2, 20, 12, 64, 114, 0
-	delay 8
-	shake_battle_platforms x_offset=0, y_offset=2, shakes=3, delay=1
+	simple_palette_blend selector=F_PAL_BG, delay=0, initial_blend_y=0, target_blend_y=8, color=RGB_BLACK
+	shake_battle_platforms x_offset=2, y_offset=0, shakes=8, delay=1
 	playsewithpan SE_M_STRENGTH, SOUND_PAN_TARGET
-	delay 8
-	createsprite gRockTombRockSpriteTemplate, ANIM_TARGET, 2, -20, 12, 64, 98, 0
-	delay 8
-	shake_battle_platforms x_offset=0, y_offset=2, shakes=3, delay=1
+	createvisualtask AnimTask_MonotypeLoadTombSlabs, 2
+	createsprite gMonotypeTombSlabSpriteTemplate, ANIM_TARGET, 2, -1, 24, 66
+	createsprite gMonotypeTombSlabSpriteTemplate, ANIM_TARGET, 2, 1, 24, 66
+	delay 28
+	playsewithpan SE_M_ROCK_THROW, SOUND_PAN_TARGET
+	simple_palette_blend selector=F_PAL_BG | F_PAL_TARGET, delay=0, initial_blend_y=14, target_blend_y=0, color=RGB_WHITE
+	shake_battle_platforms x_offset=5, y_offset=0, shakes=7, delay=1
+	createvisualtask AnimTask_MonotypeSquashMon, 2, ANIM_TARGET, 0
+	createvisualtask AnimTask_ShakeMon2, 2, ANIM_TARGET, 3, 0, 8, 1
+	delay 36
 	playsewithpan SE_M_STRENGTH, SOUND_PAN_TARGET
-	delay 8
-	createsprite gRockTombRockSpriteTemplate, ANIM_TARGET, 66, 3, 6, 64, 82, 0
-	delay 8
-	shake_battle_platforms x_offset=0, y_offset=2, shakes=3, delay=1
-	playsewithpan SE_M_STRENGTH, SOUND_PAN_TARGET
-	delay 8
-	createsprite gRockTombRockSpriteTemplate, ANIM_TARGET, 2, -3, 13, 64, 66, 0
-	delay 8
-	shake_battle_platforms x_offset=0, y_offset=2, shakes=3, delay=1
-	playsewithpan SE_M_STRENGTH, SOUND_PAN_TARGET
-	delay 24
-	playsewithpan SE_M_HYPER_BEAM, SOUND_PAN_TARGET
-	createsprite gRedXSpriteTemplate, ANIM_TARGET, 5, ANIM_TARGET, 50
-	createvisualtask AnimTask_ShakeMon, 5, ANIM_TARGET, 3, 0, 20, 1
-	shake_battle_platforms x_offset=2, y_offset=0, shakes=10, delay=1
+	shake_battle_platforms x_offset=0, y_offset=4, shakes=5, delay=1
+	createvisualtask AnimTask_ShakeMon2, 2, ANIM_TARGET, 5, 0, 8, 1
 	waitforvisualfinish
 	end
 
@@ -27982,32 +28116,36 @@ gBattleAnimMove_MagicCoat::
 	end
 
 gBattleAnimMove_WaterPulse::
-	monbg ANIM_TARGET
-	splitbgprio ANIM_TARGET
+	@ a ball of water, lobbed: it bursts in a column and the pulses run out along the ground
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 0, 8, RGB(0, 9, 22)
+	createvisualtask AnimTask_MonotypeMindMoveMon, 2, ANIM_TARGET, MONO_MIND_WATER_FOE
+	createvisualtask AnimTask_MonotypeWaterBall, 2
 	playsewithpan SE_M_BUBBLE3, SOUND_PAN_ATTACKER
-	simple_palette_blend selector=F_PAL_BG, delay=0, initial_blend_y=0, target_blend_y=7, color=RGB(0, 25, 28)
+	delay 14
+	playsewithpan SE_M_BUBBLE, SOUND_PAN_ATTACKER
+	delay 14
+	@ splash
+	createvisualtask AnimTask_MonotypeWaterBurst, 2
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 0, 13, 0, RGB(22, 30, 31)
+	createvisualtask AnimTask_MonotypeFlash, 10, 10, 13, RGB(22, 30, 31), 8, RGB(0, 9, 22)
+	create_basic_hitsplat_sprite ANIM_TARGET, 4, x=0, y=0, relative_to=ANIM_TARGET, animation=1
+	shake_battle_platforms x_offset=0, y_offset=5, shakes=7, delay=1
+	playsewithpan SE_M_CRABHAMMER, SOUND_PAN_TARGET
+	delay 5
+	@ one pulse, two, three
+	createvisualtask AnimTask_MonotypeRing, 2, 2, 30, 200, 16, MONO_RING_WATER
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 0, 11, 0, RGB(4, 18, 31)
 	delay 10
-	createsprite gWaterPulseBubbleSpriteTemplate, ANIM_ATTACKER, 66, 100, 100, 8, 1, 20, 40, 0
-	createsprite gWaterPulseBubbleSpriteTemplate, ANIM_ATTACKER, 66, 20, 100, 16, 2, 10, 35, 1
-	createsprite gWaterPulseBubbleSpriteTemplate, ANIM_ATTACKER, 66, 200, 80, 8, 1, 40, 20, 0
-	createsprite gWaterPulseBubbleSpriteTemplate, ANIM_ATTACKER, 66, 80, 60, 10, 3, 20, 50, 0
-	createsprite gWaterPulseBubbleSpriteTemplate, ANIM_ATTACKER, 66, 140, 100, 16, 1, 20, 30, 1
+	createvisualtask AnimTask_MonotypeRing, 2, 2, 30, 200, 16, MONO_RING_WATER
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 0, 11, 0, RGB(4, 18, 31)
 	playsewithpan SE_M_BUBBLE3, SOUND_PAN_TARGET
+	delay 10
+	createvisualtask AnimTask_MonotypeRing, 2, 2, 30, 200, 16, MONO_RING_WATER
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 0, 11, 0, RGB(4, 18, 31)
+	delay 10
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 8, 0, RGB(0, 9, 22)
 	waitforvisualfinish
-	playsewithpan SE_M_GIGA_DRAIN, SOUND_PAN_ATTACKER
-	createsprite gWaterPulseRingSpriteTemplate, ANIM_TARGET, 2, 0, 0, 40, 15
-	delay 5
-	playsewithpan SE_M_GIGA_DRAIN, SOUND_PAN_ATTACKER
-	createsprite gWaterPulseRingSpriteTemplate, ANIM_TARGET, 2, 0, 0, 40, 15
-	delay 5
-	playsewithpan SE_M_GIGA_DRAIN, SOUND_PAN_ATTACKER
-	createsprite gWaterPulseRingSpriteTemplate, ANIM_TARGET, 2, 0, 0, 40, 15
-	delay 13
-	createvisualtask AnimTask_ShakeMon, 2, ANIM_TARGET, 0, 8, 18, 1
-	waitforvisualfinish
-	simple_palette_blend selector=F_PAL_BG, delay=1, initial_blend_y=7, target_blend_y=0, color=RGB(0, 25, 28)
-	waitforvisualfinish
-	clearmonbg ANIM_DEF_PARTNER
+	stopsound
 	end
 
 gBattleAnimMove_PsychoBoost::

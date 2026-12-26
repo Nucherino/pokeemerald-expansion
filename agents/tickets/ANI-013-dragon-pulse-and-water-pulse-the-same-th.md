@@ -24,3 +24,21 @@ Show each alternative to the owner as a sheet and GIF next to today's (`uv run t
 ## Log
 - Round 2 (r2x54): Dragon Pulse 89 uses in 7 games, Water Pulse 118 in 12.
 - Round 3 (r3x54): Water Pulse 132 uses in 16 games, Dragon Pulse 69 in 5. `seen` is now the games of all three rounds together.
+- Proposals on branch `t/ANI-013`, **not to be merged without the owner's yes**, move by move. Dragon Pulse: a dark
+  violet field, the user glows, a great pale dragon (the game's drake picture) grows before it and flies into the foe
+  leaving rings, a violet flash and three explosions, rings spread, platforms jolt, the foe is thrown back. Water
+  Pulse: a ball of water swells and is lobbed, a column of water and flying drops on the foe, then three ripples run
+  out along the ground while the foe flashes blue and rocks.
+- Frames, announcement to the end of the HP bar: Dragon Pulse 305 before, 275 now (foe side 339, 309); Water Pulse
+  313 before, 245 now (foe side 349, 281).
+- Weak: the drake is a large flat shape that hides much of the middle for a third of a second, and it is the picture
+  Devastating Drake and Dragon Ascent use; the explosions overlap into a busy violet knot. Water Pulse's ripples are
+  thin lines, and on your own side the splash sits low, partly behind your Pokémon's back.
+- Not script only: tasks and sprites are in `app/src/monotype/battle_anim.c` (block "Beam, pulse and mind moves"),
+  the game's own pictures, recoloured and scaled in code; no new art or sounds. Looked at: sheets before and after,
+  both sides, Dragonite and Ampharos only. Sprite cycles per line counted from OAM each frame, both sides: none over
+  the GBA's 1210. Not looked at: doubles by eye (only the leak tests), contests, other backgrounds, other back
+  sprites, real hardware. Not heard. Side by side (player's side): the session's `r2/report/site/img/ani-dragon_pulse.gif` and `ani-water_pulse.gif`.
+- Checks for the batch of seven: "Move Animations" tests narrowed to the seven moves and switched on, 11/11
+  (narrowing reverted); full `make check -j4` exit 0, 5747 passed of 6185, none failed; smoke 55/55; docs check 0
+  missing paths.

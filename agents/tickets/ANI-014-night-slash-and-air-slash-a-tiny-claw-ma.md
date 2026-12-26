@@ -24,3 +24,16 @@ Show each alternative to the owner as a sheet and GIF next to today's (`uv run t
 ## Log
 - Round 2 (r2x54): Night Slash 26 uses in 3 games, Air Slash 84 in 15.
 - Round 3 (r3x54): Air Slash 113 uses in 11 games, Night Slash 107 in 9. `seen` is now the games of all three rounds together.
+- Proposals on branch `t/ANI-011`, **not to be merged without the owner's yes**. Night Slash: night falls (violet
+  black), three black claws with a violet edge rake one way and then the other, the foe stands as a black shadow for
+  a moment, then the cuts open (white-violet flash, splats, platforms). Air Slash: the field turns deep blue, two
+  white blades of wind and then a great one fly from the user into the foe, which is thrown back in a white flash.
+- Frames: Night Slash 323 before, 253 now (foe side 359, 289); Air Slash 271 before, 227 now (foe side 309, 265).
+- Weak: the burst uses the game's yellow hit splats in both; Night Slash's field is quite dark for your own
+  Pokémon too; Air Slash lost the scrolling sky (it cost 80 frames of fading).
+- Not script only: sprites and tasks are in `app/src/monotype/battle_anim.c` (block "Contact and slash moves"),
+  the game's own pictures, recoloured and scaled in code; no new art or sounds. Looked at: sheets before and after,
+  both sides, Dragonite and Ampharos only. Not looked at: doubles by eye (only the leak tests), contests, other
+  backgrounds, other back sprites. Not heard. Pictures in the session's `r2/aniA/`; side by side `ani-night_slash` and `ani-air_slash.gif`.
+- Checks for the batch: "Move Animations" tests narrowed to the six moves and switched on, 11/11 (narrowing
+  reverted); smoke 55/55; docs check 0 missing; full `make check -j4` exit 0, 5747 passed of 6185, none failed.

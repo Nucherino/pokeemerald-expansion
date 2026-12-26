@@ -24,3 +24,17 @@ Show each alternative to the owner as a sheet and GIF next to today's (`uv run t
 
 ## Log
 - Round 3 (r3x54): Rock Slide 128 uses in 16 games. `seen` is now the games of all three rounds together.
+- Proposal on branch `t/ANI-009`, **not to be merged without the owner's yes**. One version, a mix of B and A: the
+  field turns brown, three waves of big tumbling rocks come down the slope with hit flashes, then one great boulder
+  lands on each foe (screen colours invert for a moment, platforms jolt, the target is flattened) and breaks apart.
+- Not script only: rocks, boulder and shards are sprites and a task in `app/src/monotype/battle_anim.c`. No new art or
+  sounds: the game's small rocks, its big rock (recoloured in code from olive to the small rocks' browns), its hit splat.
+- Frames, announcement to the end of the HP bar: 295 before, 267 now; foe side 331 before, 303 now. The HP boxes come
+  back at frame 218 (245 before). `stopsound` at the end cuts the tail of the crash (not heard).
+- Looked at: sheets before and after, both sides, and a double battle from both sides (both foes are hit, nothing
+  stays on screen). Not looked at: contests, other battle backgrounds.
+- Checks: `make -j2`; "Move Animations" tests narrowed to this move and switched on for the run, 11/11 (singles and
+  doubles, both sides), then reverted; `uv run tests/play/smoke.py` 55/55. Full `make check -j2`: exit 0, 5746 passed of 6184, no failures
+  (18 known failing, 18 assumptions failed, 393 to do).
+- Pictures in `/tmp/claude-0/s/907139168822/scratchpad/r2/ani/`: `rock_slide-compare.png`, `rock_slide-before|after[-foe].png|gif`,
+  `rock_slide-doubles-after[-foe].png|gif`.
