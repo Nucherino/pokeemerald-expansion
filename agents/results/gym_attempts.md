@@ -11,7 +11,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | BRAWLY | 3 | 3 | 1.0 | 1.0 | 2.3 |
 | WATTSON | 3 | 3 | 1.0 | 3.0 | 4.3 |
 | FLANNERY | 3 | 3 | 1.0 | -1.7 | 6.0 |
-| NORMAN | 3 | 1 | 1.5 | 2.0 | 13.0 |
+| NORMAN | 3 | 1 | 2.0 | 2.0 | 13.7 |
+| WINONA | 3 | 3 | 1.0 | -0.3 | 4.3 |
 
 ## flying-average-0-r3x54
 
@@ -33,6 +34,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 2: lost** (+0 above; before: 0 wild, 0 trainers, 0 min)
   - NOCTOWL:33 HAWLUCHA:34 NOIBAT:32 PELIPPER:33 CORVISQUIRE:33 COMBEE:33
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 3: won** (+2 above; before: 15 wild, 0 trainers, 12 min)
+  - HAWLUCHA:36 NOCTOWL:36 NOIBAT:34 PELIPPER:35 CORVISQUIRE:35 COMBEE:35
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-2 above; before: 2 wild, 26 trainers, 53 min)
+  - HAWLUCHA:41 NOCTOWL:40 PELIPPER:40 COMBEE:40 CORVIKNIGHT:41 NOIBAT:38
+  - against DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
 
 ## flying-average-1-r3x54
 
@@ -51,6 +58,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+3 above; before: 1 wild, 15 trainers, 20 min)
   - JUMPLUFF:33 HAWLUCHA:33 SWELLOW:33 HAWLUCHA:33 NOCTOWL:33 GLIGAR:37
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+1 above; before: 2 wild, 36 trainers, 72 min)
+  - GLIGAR:44 HAWLUCHA:41 SWELLOW:40 HAWLUCHA:39 NOCTOWL:39 JUMPLUFF:38
+  - against DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
 
 ## flying-average-2-r3x54
 
@@ -72,3 +82,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 2: won** (+1 above; before: 25 wild, 0 trainers, 16 min)
   - STARAPTOR:35 NOCTOWL:35 HAWLUCHA:35 NOIBAT:32 NINJASK:31 SWELLOW:35
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+0 above; before: 9 wild, 31 trainers, 83 min)
+  - SWELLOW:42 NOCTOWL:42 NINJASK:37 NOIBAT:37 STARAPTOR:43 HAWLUCHA:40
+  - against DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43

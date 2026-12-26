@@ -28,3 +28,12 @@
 - [2:52, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: STARAVIA:33 NOCTOWL:32 HAWLUCHA:32 NOIBAT:29 NINJASK:28 SWELLOW:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
 - [2:57, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: STARAVIA:33 NOCTOWL:33 HAWLUCHA:33 NOIBAT:29 NINJASK:29 SWELLOW:32.
 - [2:57, 4 badges, PetalburgCity_PokemonCenter_1F] LOST to Norman (Petalburg Gym) at party L32-33: Spinda30 Vigoroth30 Kecleon31 Linoone32 Slaking34. Slaking/Normal hits hard; flying is neutral vs Normal. Need levels: train on Route 104 before rematch. Money dropped to negative after loss (blackout cost).
+- [3:13, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: STARAPTOR:35 NOCTOWL:35 HAWLUCHA:35 NOIBAT:32 NINJASK:31 SWELLOW:35. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:15, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:15, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: STARAPTOR:36 NOCTOWL:36 HAWLUCHA:35 NOIBAT:33 NINJASK:32 SWELLOW:36.
+- [3:17, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 (Balance) won vs Norman, Petalburg, at ~L35 team. Staraptor learned Close Combat (Normal-killer). Got HM03 Surf, TM34 Facade, Vs Seeker. Team: Staraptor L35, Noctowl L35, Hawlucha L35, Swellow L35, Noibat L32, Ninjask L31. Next: Fortree Winona (Flying gym) or Mossdeep/Sootopolis via Surf.
+- [4:40, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SWELLOW:42 NOCTOWL:42 NINJASK:37 NOIBAT:37 STARAPTOR:43 HAWLUCHA:40. Theirs: DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43.
+- [4:44, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:44, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SWELLOW:42 NOCTOWL:43 NINJASK:38 NOIBAT:37 STARAPTOR:44 HAWLUCHA:40.
+- [4:44, 6 badges, FortreeCity_Gym] Badge 6 (Feather) won vs Winona, Fortree. TM92 Brave Bird got. Team: Noctowl L43 (Moonblast learned), Staraptor L44, Swellow L42, Hawlucha L40, Noibat L37, Ninjask L38. Next: Mossdeep / Sootopolis route (Wattson-type badge 7 etc.). Check state.
+- [5:13, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

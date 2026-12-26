@@ -1,0 +1,1 @@
+- [4:08, 5 badges, Route119_WeatherInstitute_1F] Team Aqua has taken over the Weather Institute on Route 119; the grunts there are beaten but the quest log still says it. Where is the Aqua leader or the next story step?

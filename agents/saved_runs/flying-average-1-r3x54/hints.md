@@ -1,0 +1,1 @@
+- [4:44, 6 badges, LavaridgeTown_PokemonCenter_1F] Where is the Team Magma hideout after Mt. Pyre: the quest says ride the cable car up Mt. Chimney, walk down Jagged Pass, and the Magma Emblem opens the hideout where Maxie is on its lowest floor. Where do I go?

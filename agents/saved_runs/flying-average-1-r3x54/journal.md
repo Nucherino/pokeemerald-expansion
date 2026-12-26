@@ -35,3 +35,11 @@
 - [2:50, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [2:50, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: JUMPLUFF:33 HAWLUCHA:34 SWELLOW:34 HAWLUCHA:33 NOCTOWL:34 GLIGAR:38.
 - [2:51, 5 badges, PetalburgCity_PokemonCenter_1F] [2:51, 5 badges, PetalburgCity] BADGE 5: Balance Badge from Norman; got Surf HM03, TM34 Facade. Team: Gligar L38, Hawlucha L34 x2, Swellow L34, Noctowl L34, Jumpluff L33. Ducklett (Water/Flying) caught but in PC box. Next: Team Aqua at Weather Institute Route 119.
+- [3:43, 5 badges, Route119] Took over at 3:43. Team Aqua at Weather Institute (Route 119) cleared; got Castform (sent to PC box1, declined nickname). Next: Steven on Route 120 / Fortree gym blocked ("something unseen"). Party L36-43, Gligar L43 is the carry. Ducklett in PC.
+- [4:03, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GLIGAR:44 HAWLUCHA:41 SWELLOW:40 HAWLUCHA:39 NOCTOWL:39 JUMPLUFF:38. Theirs: DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43.
+- [4:08, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:08, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GLIGAR:44 HAWLUCHA:42 SWELLOW:41 HAWLUCHA:39 NOCTOWL:39 JUMPLUFF:39.
+- [4:10, 6 badges, FortreeCity_Mart] [Badge 6 Feather Badge from Winona, Fortree] Party: Gligar L44, Hawlucha L42, Swellow L41, Hawlucha L39, Noctowl L39, Jumpluff L39. Got TM92 Brave Bird. Bought 5 Super Potion at Fortree Mart. Reviews and UI filed. Next: Victory Road / Ever Grande; check state Next.
+- [4:49, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [4:55, 6 badges, MagmaHideout_2F_1R] (auto) Caught: STARAPTOR:42. Party: HAWLUCHA:42 HAWLUCHA:46 SWELLOW:45 NOCTOWL:44 JUMPLUFF:43 GLIGAR:48.
+- [5:04, 6 badges, MagmaHideout_4F] [5:03, 6 badges, MagmaHideout_4F] Beat MAXIE (Mightyena, Crobat, Camerupt, Weezing) auto, no losses. Party: Jumpluff L44, Hawlucha L48, Swellow L46, Noctowl L45, Hawlucha L43, Gligar L49. Next: Mossdeep via Mt Chimney cable car / Jagged Pass; then Steven/Victory Road/Ever Grande.
