@@ -2,7 +2,7 @@
 id: TLS-052
 team: tools
 title: Hints: the Wailmer line sends players to the hideout too early; state never says the quest log has a LEGENDS entry
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 1
@@ -18,3 +18,4 @@ tokens: 0
 
 
 ## Log
+- Fix: the WAILMER's line says the grunts leave after the last of several story steps, not to start with the hideout; the Legends next step names the quest log's LEGENDS entry and how to reach it. Steps in check_play.py `check_tools`.
