@@ -69,3 +69,11 @@
 - [7:06, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [7:20, 6 badges, MagmaHideout_4F] Run taken over at MagmaHideout_4F, 6 badges, 7:18 play time. Team: Sceptile49, Tsareena44, Ludicolo48, Roselia48, Gloom49, Jumpluff47. Next: reach Maxie on lowest hideout floor (MagmaHideout), then cable car / Jagged Pass to Mossdeep.
 - [7:23, 6 badges, MagmaHideout_1F] (auto) Caught: ROTOM_MOW:42. Party: LUDICOLO:48 ROSELIA:48 TSAREENA:48 GLOOM:50 JUMPLUFF:47 SCEPTILE:49.
+- [8:09, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SCEPTILE:51 ROSELIA:50 TSAREENA:50 GLOOM:51 JUMPLUFF:49 LUDICOLO:51. Theirs: CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51.
+- [8:11, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [8:11, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SCEPTILE:53 ROSELIA:50 TSAREENA:51 GLOOM:52 JUMPLUFF:50 LUDICOLO:52.
+- [8:12, 7 badges, MossdeepCity_Gym] [7:55, 7 badges, Mossdeep City] Got MIND BADGE from Tate & Liza (Mossdeep gym). Party: Sceptile51 Ludicolo50 Tsareena50 Gloom51 Jumpluff48 Roselia50. Next: Petalburg Woods Breloom guardian on Route 104 (Erika's errand), Mossdeep Steven/Space Center path; Aqua boss in a cave under the sea near Lilycove still unbeaten.
+- [8:21, 7 badges, MossdeepCity_StevensHouse] [8:21, 7 badges, Steven's House Mossdeep] Beat Magma at Space Center with Steven (Maxie/Tabitha retreated). Got HM08 Dive from Steven. Team: Sceptile53 Ludicolo53 Tsareena51 Gloom52 Jumpluff50 Roselia51. Next: Route 128 dive to Seafloor Cavern (Aqua), then Sootopolis/Victory Road.
+- [8:31, 7 badges, Underwater_SeafloorCavern] Run taken over at Underwater_SeafloorCavern, 7 badges (Mind from Tate&Liza), 8:31 play time. Team: Sceptile L55 (47 HP), Tsareena52, Gloom53, Jumpluff51, Roselia51, Ludicolo54. Next: Aqua leader in Seafloor Cavern, then Magma/Aqua finale, Victory Road.
+- [8:43, 7 badges, SeafloorCavern_Room1] (auto) Caught: VENUSAUR:49. Party: GLOOM:53 ROSELIA:52 TSAREENA:52 SCEPTILE:55 JUMPLUFF:52 LUDICOLO:55.
+- [8:44, 7 badges, SeafloorCavern_Room1] (auto) Caught: GOGOAT:49. Party: GLOOM:54 ROSELIA:52 TSAREENA:52 SCEPTILE:55 JUMPLUFF:52 LUDICOLO:55.

@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 2 | 1.3 | 2.3 | 6.7 |
 | NORMAN | 3 | 2 | 1.0 | 3.0 | 0.5 |
 | WINONA | 3 | 1 | 2.7 | -0.7 | 21.7 |
-| TATE_AND_LIZA | 1 | 0 | - | - | - |
+| TATE_AND_LIZA | 2 | 1 | 1.0 | 0.0 | 9.0 |
 
 ## grass-average-0-r3x54
 
@@ -40,6 +40,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
 - **TATE_AND_LIZA, try 1: lost** (-1 above; before: 6 wild, 39 trainers, 103 min)
   - GOGOAT:45 MEGANIUM:50 GLOOM:48 GLOOM:47 ROSELIA:46 BRELOOM:43
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **TATE_AND_LIZA, try 2: lost** (+0 above; before: 2 wild, 0 trainers, 6 min)
+  - GOGOAT:46 MEGANIUM:51 GLOOM:49 GLOOM:48 ROSELIA:47 BRELOOM:43
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **TATE_AND_LIZA, try 3: lost** (+3 above; before: 31 wild, 7 trainers, 56 min)
+  - MEGANIUM:54 GLOOM:51 RILLABOOM:45 GOGOAT:49 DHELMISE:46 VENUSAUR:48
   - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
 
 ## grass-average-1-r3x54
@@ -74,6 +80,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 5: won** (+1 above; before: 11 wild, 2 trainers, 17 min)
   - SCEPTILE:44 ROSELIA:43 LUDICOLO:43 GLOOM:45 TSAREENA:44 JUMPLUFF:43
   - against SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **TATE_AND_LIZA, try 1: won** (+0 above; before: 9 wild, 46 trainers, 104 min)
+  - SCEPTILE:51 ROSELIA:50 TSAREENA:50 GLOOM:51 JUMPLUFF:49 LUDICOLO:51
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
 
 ## grass-average-2-r3x54
 

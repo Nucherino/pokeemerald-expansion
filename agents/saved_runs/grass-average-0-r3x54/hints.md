@@ -1,1 +1,3 @@
 - [2:13, 2 badges, MauvilleCity_PokemonCenter_1F] Wally blocks the Mauville gym: his Grass/Ghost Sinistcha one-shots my grass team; how do I beat Wattson's gym as an all-grass team?
+- [7:24, 6 badges, Route124] Mossdeep Gym (Tate and Liza, Psychic) is too hard for my all-Grass team (lost 3 times; Psychic hits 2x). Where is good land grass to level up to about 55, and do I need a Ghost/other answer?
+- [7:36, 6 badges, FortreeCity_Mart] Where are wild Pokemon around level 45-50 to train grass team before Mossdeep twins gym (Tate and Liza, Psychic); Route 119 wild is only Lv42.

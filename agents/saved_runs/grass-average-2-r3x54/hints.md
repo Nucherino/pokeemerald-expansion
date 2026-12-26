@@ -1,1 +1,2 @@
 - [4:12, 3 badges, MeteorFalls_1F_1R] Team Magma crew at Meteor Falls: where is the story after Fallarbor and Meteor Falls, and how do I get past the water here without Surf?
+- [8:49, 6 badges, LilycoveCity] Team Aqua Wailmer blocks the sea to Mossdeep in Lilycove cove; the grunt says get lost and won't battle. Unclear whether the hideout's remaining grunts or Archie must be beaten first, and how to reach GRUNT_AQUA_HIDEOUT_3.
