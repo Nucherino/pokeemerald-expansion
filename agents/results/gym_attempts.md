@@ -14,7 +14,13 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 3 | 1.0 | 0.0 | 0.0 |
 | WINONA | 3 | 2 | 1.7 | -1.3 | 11.7 |
 | TATE_AND_LIZA | 2 | 1 | 1.5 | -1.0 | 5.5 |
-| JUAN | 1 | 1 | 1.0 | 1.0 | 12.0 |
+| JUAN | 2 | 2 | 1.0 | 1.0 | 16.0 |
+| ROXANNE rematch | 1 | 1 | 1.0 | 2.0 | 4.0 |
+| BRAWLY rematch | 1 | 1 | 1.0 | 3.0 | 0.0 |
+| WATTSON rematch | 1 | 0 | 3.0 | 4.0 | 3.0 |
+| FLANNERY rematch | 1 | 1 | 1.0 | 5.0 | 0.0 |
+| NORMAN rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
+| SIDNEY | 1 | 1 | 1.0 | 0.0 | 8.0 |
 
 ## flying-average-0-r2x54
 
@@ -39,6 +45,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-2 above; before: 6 wild, 38 trainers, 124 min)
   - CORVIKNIGHT:46 NOCTOWL:46 SWELLOW:47 HAWLUCHA:45 PELIPPER:45 NOCTOWL:47
   - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: won** (+1 above; before: 20 wild, 30 trainers, 106 min)
+  - CORVIKNIGHT:54 NOCTOWL:53 SWELLOW:53 TOGETIC:50 NOCTOWL:55 HAWLUCHA:53
+  - against CRAWDAUNT:53 LUDICOLO:53 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
 
 ## flying-average-1-r2x54
 
@@ -96,3 +105,27 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+1 above; before: 12 wild, 24 trainers, 77 min)
   - JUMPLUFF:55 HAWLUCHA:54 STARAPTOR:52 SWELLOW:53 NOCTOWL:53 SKARMORY:52
   - against CRAWDAUNT:53 LUDICOLO:53 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
+- **ROXANNE rematch, try 1: won** (+2 above; before: 4 wild, 17 trainers, 54 min)
+  - NOCTOWL:59 HAWLUCHA:59 STARAPTOR:58 JUMPLUFF:60 SKARMORY:55 SWELLOW:58
+  - against ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+3 above; before: 0 wild, 0 trainers, 1 min)
+  - SWELLOW:59 HAWLUCHA:60 STARAPTOR:59 JUMPLUFF:61 SKARMORY:55 NOCTOWL:60
+  - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **WATTSON rematch, try 1: lost** (+3 above; before: 0 wild, 0 trainers, 1 min)
+  - SKARMORY:56 HAWLUCHA:61 STARAPTOR:60 JUMPLUFF:61 SWELLOW:59 NOCTOWL:60
+  - against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **WATTSON rematch, try 2: lost** (+4 above; before: 0 wild, 0 trainers, 2 min)
+  - LANDORUS_INCARNATE:56 HAWLUCHA:61 STARAPTOR:60 JUMPLUFF:62 NOCTOWL:60 SKARMORY:56
+  - against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **WATTSON rematch, try 3: won** (+4 above; before: 3 wild, 0 trainers, 11 min)
+  - SKARMORY:56 HAWLUCHA:61 STARAPTOR:60 JUMPLUFF:62 NOCTOWL:61 LANDORUS_INCARNATE:56
+  - against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+5 above; before: 0 wild, 0 trainers, 1 min)
+  - SKARMORY:57 HAWLUCHA:62 STARAPTOR:61 JUMPLUFF:63 NOCTOWL:62 LANDORUS_INCARNATE:56
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **NORMAN rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - SKARMORY:57 HAWLUCHA:62 STARAPTOR:61 JUMPLUFF:64 NOCTOWL:63 LANDORUS_INCARNATE:57
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **SIDNEY, try 1: won** (+0 above; before: 8 wild, 9 trainers, 39 min)
+  - LANDORUS_INCARNATE:60 HAWLUCHA:67 STARAPTOR:66 JUMPLUFF:68 NOCTOWL:67 SKARMORY:58
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68

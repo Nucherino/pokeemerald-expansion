@@ -4,3 +4,7 @@
 - [5:01, 6 badges, AquaHideout_1F] In Team Aqua's hideout on Lilycove (AquaHideout_1F), two Aqua grunts stand in the only corridor at (13,11) and (14,11); talking to them only repeats 'Are you a TEAM MAGMA grunt?' and they never battle or move, so I cannot pass.
 - [5:56, 6 badges, SlateportCity] Captain Stern is not in the Slateport shipyard or harbor when we arrive; the quest says he needs us at the harbor in Slateport City to reach Mossdeep. Where is he and what triggers it?
 - [7:46, 7 badges, Underwater_Route128] Next says find Wallace in the Cave of Origin after diving on Route 126 into Sootopolis City, but no path to the Cave of Origin appears from Sootopolis, Route 126 or the underwater routes I checked.
+- [8:31, 8 badges, CaveOfOrigin_1F] Legends quest says one legendary rests in the CAVE OF ORIGIN in Sootopolis, but the cave's 1F and B1F show no legendary and no way deeper; where is it?
+- [8:44, 8 badges, Route111] Route 111 Desert Ruins door (29,87) will not open: pressing UP from below it says something blocks the way; Regirock is said to sleep in the Desert Ruins.
+- [9:18, 8 badges, Route111] Route 111 Desert Ruins door at (29,87) directly north of me will not open; steps up are blocked and go reports a loop. Regirock is the legend there.
+- [9:35, 8 badges, Route105] Where is the dark patch to DIVE on Route 134 that opens the sealed ruins/Island Cave for the Regi legendaries? I can't see it on the map view.

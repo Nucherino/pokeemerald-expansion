@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 06:51
+# Agent reports, Dec 26 07:06
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -20,9 +20,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (20)
+## Reviews (21)
 
-### flying-average-0-r2x54 (7 badges, playing)
+### flying-average-0-r2x54 (8 badges, playing)
 - **1:06 RustboroCity_Gym**: 6/10 — Stone Badge taken. The Flying monotype is a real challenge: Rock gyms punish flying moves, and Tommy's Geodude with Rock Polish + Rollout one-shot my Lv17 team, so the early gym felt like a wall until I caught Hawlucha (Fighting/Flying) and Wingull (Water/Flying, Water Gun is 4x on Geodude). Roxanne's team was fine once the team was Lv18-20; the fights rewarded catching varied flying types. Felt a bit grindy waiting for levels on Route 104 where wilds are Lv11 only.
 - **2:15 MauvilleCity_Gym**: 8/10. Wattson's gym is fun: the door-trap puzzles are a cute detour, and the Flying-only team felt strong enough against his Joltik, Charjabug, Electrike and Manectric, though Electric hits Flying 2x so the Hawlucha fainted. Leveling via the EXP Share kept us ahead of the gym's levels without grinding. The story beats (Steven's letter, Team Aqua thief) are clear, and the Pokémon Center heal and save are convenient. Monotype Flying variety is still thin, so the team leans on Air Slash and Aerial Ace.
 - **3:17 LavaridgeTown_Gym_1F**: 8/10 for badges 1-4 so far with a flying-only team: Brawly, Wattson and Maxie were beatable with auto, and the story keeps pace with the team. Flannery was the hardest so far: three of six fainted at L31 against a L33 Ponyta, Camerupt, Numel, Slugma and Torkoal, so the gym needed a bit more levelling than the curve suggests. Cable car and Mt Chimney routing felt clear, and the Team Magma beats came with good dialogue. Flying-type identity is a fun constraint, and the Monotype rules make each catch feel meaningful.
@@ -47,10 +47,11 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:51 FortreeCity_PokemonCenter_1F**: 6/10 after Feather Badge: the flying team is fun to build and the Fortree gauntlet of trainers is a good test. Winona's team (Dodrio, Skarmory, Tropius, Pelipper, Swellow at L39-43) pushed us hard and nearly wiped a team about 2-3 levels under, which felt tough but fair. Catching Flying and Bug types on the way keeps the team interesting, though the Cramorant that Dived out of reach was frustrating. Still short on balls: only 5 Ultra Balls and 2 Poke Balls left, and the pace of ball shops is slow.
 - **6:37 MossdeepCity_Gym**: 8/10. Badge 7 (Tate and Liza) was a tense, fun double battle: Psychic bosses with Confuse Ray, Light Screen and Thunderbolt on Gardevoir made every turn matter, and beating them felt earned. My flying team (Jumpluff, Hawlucha, Staraptor, Swellow, Noctowl, Combee) felt powerful enough once levelled to L47-50, but the first attempt was lost, so the gym wants a level or two more than the trainers around it suggest. Confuse Ray on my Jumpluff and Hawlucha was the biggest swing; Hawlucha at 28 HP was left in too long. Route and trainer pacing since Lilycove was good, with the Team Aqua and Magma hideouts giving steady fights. Grinding for six team members is still the main work, and the Exp Share spreads it well.
 - **8:00 SootopolisCity_PokemonCenter_1F**: 8/10 for the Monotype run so far: the flying-type route through Mt Chimney, the Sky Pillar trials and Sootopolis felt like a real journey, and the Lugia/Wallace moments landed well. Juan's gym was a big fight though: an auto battle fainted 5 of my 6 Pokémon against a Water/Dark team, which felt steep for a gym that should be a warm-up. The story gates (Gym door shut until Groudon/Kyogre settle, then the Cave of Origin and three legendaries demanded before the League) are clear, and the NPC dialogue explained what to do next.
+- **9:28 MauvilleCity_PokemonCenter_1F**: 6/10 so far: the monotype flying team is fun to build and the rematches feel earned, but Wattson's electric team swept four of my flyers in one fight. Flying-type double weaknesses to Electric make it a grind until Landorus or Giga Drain luck turns it. Two Full Restores on the leader made the fight drag longer than it should.
 
-## Screens and menus (11)
+## Screens and menus (12)
 
-### flying-average-0-r2x54 (7 badges, playing)
+### flying-average-0-r2x54 (8 badges, playing)
 - **2:15 MauvilleCity_Gym**: The Wattson gym's door-trap puzzles give no visible hint about which doors are rigged, so the path reads as trial and error. A clearer switch or indicator would help.
 
 ### flying-average-1-r2x54 (6 badges, stuck)
@@ -66,16 +67,21 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:51 FortreeCity_PokemonCenter_1F**: Party screen after a Pokémon Center heal: the fainted HP shows as 0/xxx in grey tones, and the header 'Choose POKéMON or CANCEL' stays on screen while it is only a status view. It is hard to tell at a glance which Pokémon need healing; a clear 'healed' marker would help.
 - **6:37 MossdeepCity_Gym**: PokéNav Hoenn map: the full-view map is readable, but the town-name box at the bottom covers part of the map, and the fly/town markers are small red and blue shapes with no legend, so you cannot tell which dots are visited towns, gyms or Pokémon Centers. Change: a small legend in the corner (visited town, gym, centre) and a cursor that highlights the town's name on the map itself.
 - **8:00 SootopolisCity_PokemonCenter_1F**: The Sky Pillar top: after I walked up from the entrance, the quest log still said 'climb to its top' even while I stood on the SkyPillar_Top map; the Lugia event only triggered when I walked north through the open area. Nothing on screen says where the top is, so the quest line is misleading. Show the next waypoint (e.g. 'walk north to the summit') or update it when you arrive on the floor.
+- **9:45 EverGrandeCity_PokemonCenter_1F**: In battle the item menu lists MAX_ELIXIR as if it heals HP; it only restores PP, and a Max Elixir on a 47/193 Hawlucha just restored one move's PP and let the foe kill it. Items named by effect (e.g. 'Max Elixir: restores PP') would avoid this.
 
-## Lost, and asked for help (14)
+## Lost, and asked for help (18)
 
-### flying-average-0-r2x54 (7 badges, playing)
+### flying-average-0-r2x54 (8 badges, playing)
 - **1:49 SlateportCity_OceanicMuseum_1F**: Captain Stern was said to be at the Oceanic Museum in Slateport, but the museum is full of Team Aqua members and I can't find him; how do I get to Captain Stern to deliver Devon Goods?
 - **4:51 JaggedPass**: Team Magma hideout location after the Magma Emblem: state says Magma Emblem opens it via Jagged Pass, but Mossdeep sea route is blocked by Team Aqua Wailmer in Lilycove; I do not see a hideout entrance on Jagged Pass map.
 - **4:55 MtChimney**: Where is the Team Magma hideout entrance: I'm on Jagged Pass (30x46 map, doors only to Route112 and Mt Chimney cable car), the Mt Chimney guardian trial is done, and no route leads north or west from Jagged Pass by foot.
 - **5:01 AquaHideout_1F**: In Team Aqua's hideout on Lilycove (AquaHideout_1F), two Aqua grunts stand in the only corridor at (13,11) and (14,11); talking to them only repeats 'Are you a TEAM MAGMA grunt?' and they never battle or move, so I cannot pass.
 - **5:56 SlateportCity**: Captain Stern is not in the Slateport shipyard or harbor when we arrive; the quest says he needs us at the harbor in Slateport City to reach Mossdeep. Where is he and what triggers it?
 - **7:46 Underwater_Route128**: Next says find Wallace in the Cave of Origin after diving on Route 126 into Sootopolis City, but no path to the Cave of Origin appears from Sootopolis, Route 126 or the underwater routes I checked.
+- **8:31 CaveOfOrigin_1F**: Legends quest says one legendary rests in the CAVE OF ORIGIN in Sootopolis, but the cave's 1F and B1F show no legendary and no way deeper; where is it?
+- **8:44 Route111**: Route 111 Desert Ruins door (29,87) will not open: pressing UP from below it says something blocks the way; Regirock is said to sleep in the Desert Ruins.
+- **9:18 Route111**: Route 111 Desert Ruins door at (29,87) directly north of me will not open; steps up are blocked and go reports a loop. Regirock is the legend there.
+- **9:35 Route105**: Where is the dark patch to DIVE on Route 134 that opens the sealed ruins/Island Cave for the Regi legendaries? I can't see it on the map view.
 
 ### flying-average-1-r2x54 (6 badges, stuck)
 - **0:50 RusturfTunnel**: Rusturf Tunnel east exit is blocked by breakable rocks; quest says chase Team Aqua thief east along Route 116 to Verdanturf. What to do next?
