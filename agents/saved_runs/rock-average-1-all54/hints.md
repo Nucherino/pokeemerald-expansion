@@ -2,3 +2,4 @@
 - [8:18, 7 badges, SootopolisCity] Sootopolis City Gym door is closed ("The door is closed.") and the travel tool says the way is blocked; what opens the Sootopolis Gym and what is the story step after Seafloor Cavern?
 - [9:47, 8 badges, EverGrandeCity] Victory Road is closed: Next says it opens after facing 3 legendary Pokemon and beating 4 gym leaders again, but it does not say which legendaries or where, and lists 8 leaders. Where are the legendaries?
 - [10:09, 8 badges, MauvilleCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokemon faced and 4 gym leaders beaten again; I have faced 1 legend so far. Where are the other legendary Pokemon and what is the rematch order?
+- [12:43, 8 badges, VictoryRoad_B1F] After beating 8 Gyms and healing in Ever Grande City, the walk to the Pokemon League says there is a blocker and the route loops; I cannot see where the League entrance is reached from.

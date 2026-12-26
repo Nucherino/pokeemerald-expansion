@@ -19,11 +19,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY rematch | 3 | 3 | 1.0 | 9.3 | 0.3 |
 | WINONA rematch | 2 | 2 | 1.0 | 9.5 | 0.0 |
 | NORMAN rematch | 3 | 3 | 1.0 | 10.7 | 0.0 |
-| SIDNEY | 2 | 2 | 1.0 | 8.0 | 12.5 |
-| PHOEBE | 2 | 2 | 1.0 | 7.5 | 0.0 |
-| GLACIA | 2 | 2 | 1.0 | 6.0 | 0.0 |
-| DRAKE | 2 | 2 | 1.0 | 5.5 | 0.0 |
-| WALLACE | 2 | 2 | 1.0 | 8.5 | 0.0 |
+| SIDNEY | 3 | 3 | 1.0 | 7.0 | 10.3 |
+| PHOEBE | 3 | 3 | 1.0 | 6.3 | 0.0 |
+| GLACIA | 3 | 3 | 1.0 | 4.7 | 0.0 |
+| DRAKE | 3 | 3 | 1.0 | 4.3 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 7.3 | 0.0 |
 | ROXANNE rematch | 2 | 1 | 1.5 | 9.5 | 0.5 |
 | BRAWLY rematch | 1 | 0 | 3.0 | 7.0 | 0.0 |
 | TATE_AND_LIZA rematch | 1 | 0 | 2.0 | 10.0 | 8.0 |
@@ -154,6 +154,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN rematch, try 1: won** (+11 above; before: 0 wild, 0 trainers, 3 min)
   - LYCANROC_MIDDAY:68 ROGGENROLA:68 GIGALITH:69 TYRANTRUM:58 COALOSSAL:65 GOLEM:68
   - against CORSOLA:56 HUNTAIL:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **SIDNEY, try 1: won** (+5 above; before: 6 wild, 17 trainers, 38 min)
+  - GIGALITH:73 ROGGENROLA:72 GOLEM:72 COALOSSAL:70 LYCANROC_MIDDAY:72 TYRANTRUM:63
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - GIGALITH:73 ROGGENROLA:73 GOLEM:72 COALOSSAL:70 LYCANROC_MIDDAY:72 TYRANTRUM:63
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - GIGALITH:73 ROGGENROLA:73 GOLEM:73 COALOSSAL:71 LYCANROC_MIDDAY:73 TYRANTRUM:64
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - GIGALITH:74 ROGGENROLA:74 GOLEM:73 COALOSSAL:71 LYCANROC_MIDDAY:73 TYRANTRUM:64
+  - against SHELGON:67 ALTARIA:67 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **WALLACE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - GIGALITH:75 ROGGENROLA:74 GOLEM:74 COALOSSAL:72 LYCANROC_MIDDAY:74 TYRANTRUM:65
+  - against GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70
 
 ## rock-average-2-all54
 

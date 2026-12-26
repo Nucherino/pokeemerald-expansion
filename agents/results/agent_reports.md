@@ -1,10 +1,10 @@
-# Agent reports, Dec 26 01:39
+# Agent reports, Dec 26 01:47
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (6)
 
-### rock-average-1-all54 (8 badges, playing)
+### rock-average-1-all54 (8 badges, done)
 - **0:54 RustboroCity_Gym**: After Roxanne's badge, the Badges count in state still said 0 until the text was dismissed; also the Rock Throw learn prompt auto-replaced a move without my choosing (Rock Polish was forgotten) when I pressed DOWN DOWN A. Not a blocker, just confusing.
 - **4:39 Route110**: Route 110 wild GRAVELER_ALOLA (Rock/Electric) used Stealth Rock every turn in battle and it "failed" each time, and the message even reads "The wild Graveler" while it is listed as Graveler Alola. Also the party screen during the trip showed several Pokémon at 0/HP FNT after the walk, though the party line said they were healed.
 - **5:32 Route119**: Route 119 Weather Institute area, rain: Golem (Rock/Ground, L40) used Earthquake on wild-trainer Magnezone (Electric/Steel, L32) and the game printed "It doesn't affect the opposing Magnezone..." though the type chart says Ground vs Electric/Steel is x4. Possibly a Levitate-like ability or a hack change; Golem then fainted to Signal Beam.
@@ -24,7 +24,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (26)
+## Reviews (28)
 
 ### rock-average-0-all54 (8 badges, done)
 - **0:36 RustboroCity_Gym**: Score 4. Roxanne's gym was a fair first test: a rock-only team with Mud Shot (ground) hitting Rock types for super effective damage felt clever and rewarding. The Exp. Share spread XP well and the early Roggenrola/Geodude caught on Route 116 gave a real team quickly. The team is all Rock, so the type's identity (Rock Tomb, Rock Throw, Mud Shot coverage) is fun, but I'll need to watch for flying and water coverage later. Early Rock Throw vs Archen felt a bit slow to kill; nothing else dragged.
@@ -37,7 +37,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **13:03 EverGrandeCity_HallOfFame**: 8/10 as a monotype Rock run: the Rock/Ground and Rock/Fire partners carried the whole Elite Four with almost no trouble, and the Golem/Solrock core felt strong from the middle of the game. Catching Terrakion, Lycanroc and Shuckle in Victory Road gave a satisfying team. The Elite Four was easy for a team this levelled, so it felt more like a victory lap than a challenge. Walking up the Hall4 corridor walked me straight into Wallace with no warning, which was a little abrupt. The Ever Grande PC and League nurse were a good stop before the Four.
 - **13:04 LittlerootTown_BrendansHouse_2F**: 8/10. The best part was building an all-Rock team (Golem, Solrock, Geodude, Coalossal, Roggenrola, Garganacl) that carried the whole run, and the Lycanroc and Shuckle catches fit the theme well. The worst part is that the Elite Four and Champion fell to the same team in one short stretch with no losses, so the late game felt more like a formality than a challenge. My part of this run was mostly the auto-played battles, so I can't speak to each fight's details. The team felt very powerful against the bosses, maybe too powerful for the Elite Four.
 
-### rock-average-1-all54 (8 badges, playing)
+### rock-average-1-all54 (8 badges, done)
 - **0:54 RustboroCity_Gym**: Score 4. Fun: the Roxanne fight is a clean monotype puzzle; Bulldoze vs Archen (Flying) was a nice trap to learn from, and the Exp Share keeps a team of mixed rock levels moving. Dragged: long wild-grinding on Route 104 to get the team to L13; each heal trip cost several calls and our lone L9 Rockruff fainted to Billy's Zigzagoon+Seedot, which felt cheap for a starter. Confusing: the notes said Petalburg Gym was next but the game said Roxanne, and the Badge count stayed at 0 until the dialog was dismissed. Team: rock-only is workable with Ground Geodude plus Rock Throw/Rollout; the pool of Rock types early is thin so catching whatever shows up matters.
 - **2:07 DewfordTown_Gym**: Badge 2 (Brawly). Monotype Rock is hard against Brawly's all-Fighting team: our Rock moves do neutral damage and Fighting hits Rock 2x, so the first loss was from being too low (L17-18). Training in Granite Cave (wild Rock types: Rolycoly, Klawf, Geodude, Roggenrola) worked well and the Exp Share spread the levels. The Rock-only catch rule means few Ball/catch options, so two Poke Balls are a tight budget.
 - **2:44 MauvilleCity_Gym**: Three badges in: the rock-only run is viable, since Electric can't touch Graveler and Rock types shrug off most gym teams, though the lack of a Rock-typed Pokémon in the early routes made the first Brawly loss hard. Wattson's door traps in the gym are a fun touch. Route 110 is a long stretch of trainers that eats Poké Balls and healing, and the Poké Ball supply is thin until you reach a Mart. Overall the story feels paced well and the monotype constraint gives a clear identity.
@@ -45,6 +45,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:06 FortreeCity_Gym**: 6/10 for this stretch. Fun to run an all-rock team with a clear type plan: Rock Slide and Earthquake hit hard through most of the Hoenn routes. Winona's gym was a long 18-turn grind for a team that had to heal in between, and the gym's trainers chained into each other. Story hook for Fortree (Steven's Devon Scope revealing the hidden Pokémon) felt good and clear. Long walks between healing spots slowed things down.
 - **7:50 MossdeepCity_PokemonCenter_1F**: 6/10 so far: the Mossdeep gym double battles with Psychic trainers were a fun test for an all-rock team, and the Mind Badge fight went smoothly. Rock types carry well through mid-game, but Psychic and Fighting-heavy gyms feel like the same challenge repeated. The Monotype rule makes team building a real puzzle, which I enjoy.
 - **9:45 SootopolisCity_Gym_1F**: 8/10 Juan's gym: a fun, short fight, the rock team handled Corsola and the rest with ease. Seafloor Cavern and the Sky Pillar trials (Stonjourner, Aerodactyl, Tyranitar) gave the run a real story. Badges and rock catches felt rewarding. Would like more rock-type options earlier (fewer ground-type gyms to lean on Golem).
+- **13:05 EverGrandeCity_HallOfFame**: 8/10 A Rock-only run through the Elite Four and Champion was satisfying: the single-type constraint made every Gym and League fight feel like a real team-building puzzle, and Gigalith/Golem/Coalossal carried most battles. The Elite Four was mostly one-sided with a good team, so the final stretch felt more like a formality than a climax. The doubles Earthquake friendly-fire lesson (Tate & Liza) was a fair but harsh surprise. Finishing the credits and returning to the title screen worked cleanly.
+- **13:06 LittlerootTown_BrendansHouse_2F**: 8/10 Best: the Rock monotype makes each Gym and the League feel like a real build puzzle, and the Golem/Gigalith/Coalossal core carried almost everything, with the Elite Four and Champion going down cleanly once the team sat around level 73-75. Worst: the Elite Four and Champion felt like a formality, and the doubles Earthquake friendly-fire trap (it hit my own ally and KO'd Lycanroc and Coalossal) was a surprise rather than a lesson. The team felt powerful against the strong bosses; the only real pressure came from the rematch against Tate & Liza. The run ends with the credits, then the save reloads at the Hall of Fame state (8 badges, 13:06), which works.
 
 ### rock-average-2-all54 (8 badges, done)
 - **1:02 RustboroCity_Gym**: First badge (Stone Badge, Roxanne) after a loss and about 15 minutes of training. The Rock-only team works, and Cranidos' Rock Smash and Take Down carry, but the gym trainers are tough for a level-11 team and Cranidos ended up at 0 HP before the boss. Roxanne's pre-fight sets are easy to beat once you are around level 15.
@@ -65,13 +67,13 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:37 MossdeepCity_Gym**: START menu: the Trainer Card entry is labelled with the player's name ("Aaa") instead of "TRAINER" or "CARD", so it is hard to find. Change: label it "TRAINER CARD" (or add a small icon), and keep the menu list as it is otherwise; the white card style is readable.
 - **7:45 MossdeepCity_SpaceCenter_2F**: Steven's ally-battle team pick (Choose a POKéMON, 'You pick who fights') is unclear: after choosing two Pokémon the cursor is not shown on CONFIRM, a stray A opens the summary/info screen, and a DOWN+A press pops a 'Cancel the battle?' box. Show a visible CONFIRM cursor and a plain 'Choose 2' counter.
 
-### rock-average-1-all54 (8 badges, playing)
+### rock-average-1-all54 (8 badges, done)
 - **4:28 PetalburgCity_WallysHouse**: QUESTS screen (START > QUESTS via SELECT): every entry carries a NEW tag, even ones read long ago, and "Done 0" stays at 0 after five badges, so the list reads as if nothing is finished. Only one line of the Next Step text is visible at a time and the list scrolls off-screen with no count of pages. Change: clear NEW once an entry is opened, show a done tick per finished quest, and keep the list header count in step.
 
 ### rock-average-2-all54 (8 badges, done)
 - **1:58 DewfordTown_PokemonCenter_1F**: Pokémon summary screen (START > POKéMON > pick a Pokémon > SUMMARY), pages Info, Skills, Battle Moves. Mostly clear with white cards and type badges, but the header on the Battle Moves page crowds 'START RELEARN' into the top bar so it reads as one smear, and the Skills page shows a stray line of garbled Japanese-looking text ('ラ20 ラ19 ラ18') at the top when you first open it. The IVs are behind an extra A press with no hint on screen. Change: give the page-title bar room for its button hints, remove the stray text, and show a small 'A: IVs' label on the Skills page so the hidden page is discoverable.
 
-## Lost, and asked for help (19)
+## Lost, and asked for help (20)
 
 ### rock-average-0-all54 (8 badges, done)
 - **1:34 SlateportCity_SternsShipyard_1F**: Captain Stern is not in Stern's Shipyard in Slateport; the dock says he went off somewhere with work to do. Where do I find him to deliver Devon Goods?
@@ -84,11 +86,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:19 Route127**: Victory Road requires facing 3 legendary Pokémon and rematching 4 Gym Leaders, but the quest log only says 1 of 3 legends faced and doesn't name which legends or where they are.
 - **11:24 PetalburgCity_Gym**: Victory Road needs 3 legendary Pokemon faced; quest log says 2 of 3 done but does not name where the remaining legend is.
 
-### rock-average-1-all54 (8 badges, playing)
+### rock-average-1-all54 (8 badges, done)
 - **6:25 LilycoveCity**: Team Aqua's Wailmer blocks the sea route from Lilycove to Mossdeep at (76,12) and says come back after Team Aqua's hideout; the quest log only says climb Mt Pyre summit, which I did. Where is the Aqua hideout and what triggers this?
 - **8:18 SootopolisCity**: Sootopolis City Gym door is closed ("The door is closed.") and the travel tool says the way is blocked; what opens the Sootopolis Gym and what is the story step after Seafloor Cavern?
 - **9:47 EverGrandeCity**: Victory Road is closed: Next says it opens after facing 3 legendary Pokemon and beating 4 gym leaders again, but it does not say which legendaries or where, and lists 8 leaders. Where are the legendaries?
 - **10:09 MauvilleCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokemon faced and 4 gym leaders beaten again; I have faced 1 legend so far. Where are the other legendary Pokemon and what is the rematch order?
+- **12:43 VictoryRoad_B1F**: After beating 8 Gyms and healing in Ever Grande City, the walk to the Pokemon League says there is a blocker and the route loops; I cannot see where the League entrance is reached from.
 
 ### rock-average-2-all54 (8 badges, done)
 - **1:04 Route104_MrBrineysHouse**: After Roxanne's Stone Badge, Dewford, Slateport and Mauville all need a field move (Surf) or a boat ride from Mr. Briney; I cannot find how to continue on foot from Rustboro. Where does the story go next?
