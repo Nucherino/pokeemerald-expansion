@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 12:34
+# Agent reports, Dec 26 12:49
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -70,12 +70,13 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:30 MossdeepCity_PokemonCenter_1F**: The Mossdeep Gym's entrance is hard to read: several doors and a Trick House layout with statues make it unclear which door leads to the leaders. The quest line said 'the twins' GYM is in MOSSDEEP CITY' with no pointer to the right door.
 - **10:00 SootopolisCity_Gym_1F**: Victory Road gate status in the Next line of state: it lists the legends still to face and the leaders to rematch in one long run-on sentence. Clearer: split into a checklist, e.g. "Legends 0/3" then each legend with its location, and "Leaders 0/4" with the four names ticked off as beaten.
 
-## Lost, and asked for help (5)
+## Lost, and asked for help (6)
 
 ### water-average-0-r3x54 (8 badges, playing)
 - **6:31 LilycoveCity**: Team Aqua hides in the Lilycove cove; I cannot get my Pokemon onto the water there to Surf to their cave. Walking east into the cove water from the shore does nothing.
 - **9:05 SkyPillar_Top**: Palkia appeared at the top of Sky Pillar (Route 131) and 'set off' without a battle when I walked up to it with the Master Ball; the quest now says the storm is not over, go back to Sootopolis. How do I get to fight/catch Palkia?
 - **9:34 CaveOfOrigin_B1F**: Cave of Origin in Sootopolis (B1F) has no visible legendary and no route down to B2F on foot; where does the Cave of Origin legend wait and how do I reach it?
+- **10:46 ScorchedSlab**: Quest log LEGENDS says one Regi-type legend sleeps in the ANCIENT TOMB on ROUTE 120 and the ruins are opened by diving on ROUTE 134. I found only Scorched Slab (one item ball, TM47, a small pool room) on Route 120. Where is the Ancient Tomb entrance and how do I open it?
 
 ### water-average-1-r3x54 (8 badges, done)
 - **7:49 Route134**: Route 134 dive spot: where exactly is the dark patch to DIVE in the sea, which opens the sealed ruins (Legends quest)? Dive menu does not appear next to the water on Route 134.

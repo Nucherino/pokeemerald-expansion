@@ -90,3 +90,11 @@
 - [10:07, 8 badges, Route118] (auto) Caught: SHELLDER:61. Party: SEISMITOAD:60 GOLDUCK:59 PELIPPER:60 AZUMARILL:59 BLASTOISE:65 SUICUNE:53.
 - [10:10, 8 badges, Route119] (auto) Caught: QWILFISH:61. Party: SEISMITOAD:60 GOLDUCK:59 PELIPPER:60 AZUMARILL:59 BLASTOISE:65 SUICUNE:53.
 - [10:21, 8 badges, MarineCave_End] [10:21] Legends faced 2 of 3: Suicune (Cave of Origin) and Kyogre (Marine Cave End via storm dark patch on Route 127, Weather Institute 2F hint). Mistake: Kyogre fainted during a 'fight' repeat before the Ultra Ball; use catch with weaken=true for legends. Remaining legend: check quest log Legends page (Groudon? other storm cave, desert ruins R111 Regirock, island cave R105 Regice, ancient tomb R120 Registeel, sealed chamber R134 dive). Then rematch 4 gym leaders.
+- [10:37, 8 badges, Route120] Lesson: fight repeat=2 KO'd Dracovish (Water/Dragon, wild on Route 119) and Veluza (Final Gambit) before any Ball. Use catch(weaken=true) for any water-type of ours to catch. Legends now: Suicune + Kyogre done; need one more: Groudon (Terra cave, storm) or Regis (ruins). Sealed ruins need Sealed Chamber on Route 134 with 8 badges.
+- [10:39, 8 badges, Route120] (auto) Caught: DRACOVISH:61. Party: SUICUNE:54 GOLDUCK:61 PELIPPER:61 AZUMARILL:61 SEISMITOAD:61 BLASTOISE:66.
+- [10:41, 8 badges, Route119_WeatherInstitute_2F] [10:41] Legends: 2 of 6 faced; need any 3. Remaining options: Regis (Regice Route105 Island Cave, Regirock Route111 Desert Ruins, Registeel Route120 Ancient Tomb; ruins opened by DIVE on Route 134), or Groudon (storm cave). Heading for Route 120 Ancient Tomb first.
+- [10:42, 8 badges, Route119] (auto) Caught: KRABBY:27. Party: SUICUNE:54 GOLDUCK:61 PELIPPER:61 AZUMARILL:61 SEISMITOAD:61 BLASTOISE:66.
+- [10:44, 8 badges, Route120] (auto) Caught: INTELEON:61. Party: SUICUNE:54 GOLDUCK:61 PELIPPER:61 AZUMARILL:61 SEISMITOAD:61 BLASTOISE:66.
+- [10:46, 8 badges, Route120] (auto) Caught: GOLDEEN:32. Party: SUICUNE:54 GOLDUCK:61 PELIPPER:61 AZUMARILL:61 SEISMITOAD:61 BLASTOISE:66.
+- [10:47, 8 badges, Route120] (auto) Caught: QUAGSIRE:61. Party: SUICUNE:55 GOLDUCK:61 PELIPPER:61 AZUMARILL:61 SEISMITOAD:61 BLASTOISE:66.
+- [11:03, 8 badges, Route118] (auto) Caught: BARRASKEWDA:61. Party: SUICUNE:55 GOLDUCK:62 PELIPPER:62 AZUMARILL:62 SEISMITOAD:62 BLASTOISE:67.
