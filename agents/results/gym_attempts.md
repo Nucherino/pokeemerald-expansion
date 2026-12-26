@@ -10,6 +10,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 2 | 1.3 | 0.7 | 13.0 |
 | BRAWLY | 3 | 1 | 1.7 | 4.3 | 42.3 |
 | WATTSON | 3 | 1 | 1.7 | 2.7 | 11.0 |
+| FLANNERY | 3 | 2 | 1.7 | 0.7 | 16.3 |
+| NORMAN | 3 | 3 | 1.0 | -0.7 | 0.0 |
+| WINONA | 1 | 1 | 1.0 | -2.0 | 7.0 |
 
 ## steel-average-0-r2x54
 
@@ -28,6 +31,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 2: won** (+4 above; before: 8 wild, 0 trainers, 8 min)
   - PAWNIARD:27 BRONZOR:27 TINKATUFF:29 ARON:26 MEOWTH_GALAR:26 DIGLETT_ALOLA:23
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+1 above; before: 10 wild, 33 trainers, 78 min)
+  - TINKATUFF:34 BRONZOR:32 DUGTRIO_ALOLA:31 PERRSERKER:31 PAWNIARD:32 ARON:31
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+0 above; before: 0 wild, 5 trainers, 9 min)
+  - TINKATUFF:35 BRONZONG:33 DUGTRIO_ALOLA:32 PERRSERKER:32 PAWNIARD:33 LAIRON:32
+  - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
 
 ## steel-average-1-r2x54
 
@@ -43,6 +52,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+1 above; before: 0 wild, 16 trainers, 36 min)
   - HONEDGE:26 PAWNIARD:25 PAWNIARD:24 SKARMORY:22 BRONZOR:23 PAWNIARD:25
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (-2 above; before: 12 wild, 40 trainers, 94 min)
+  - HONEDGE:31 PAWNIARD:31 PAWNIARD:31 SKARMORY:29 BRONZOR:30 PAWNIARD:30
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 2: lost** (+0 above; before: 6 wild, 3 trainers, 11 min)
+  - PAWNIARD:31 PAWNIARD:32 PAWNIARD:32 SKARMORY:30 BRONZOR:31 HONEDGE:33
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 3: won** (+2 above; before: 17 wild, 0 trainers, 19 min)
+  - PAWNIARD:35 SKARMORY:32 PAWNIARD:34 PAWNIARD:34 BRONZONG:33 DOUBLADE:35
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+0 above; before: 0 wild, 3 trainers, 4 min)
+  - DOUBLADE:35 SKARMORY:33 PAWNIARD:34 PAWNIARD:35 BRONZONG:34 PAWNIARD:35
+  - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
 
 ## steel-average-2-r2x54
 
@@ -61,3 +82,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 2: won** (+3 above; before: 12 wild, 3 trainers, 17 min)
   - PAWNIARD:28 DIGLETT_ALOLA:23 KLINK:28 BRONZOR:26 ARON:26 MAGNEMITE:28
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-1 above; before: 4 wild, 34 trainers, 63 min)
+  - KLANG:32 DUGTRIO_ALOLA:30 MAGNETON:31 ARON:30 PAWNIARD:32 BRONZOR:30
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (-2 above; before: 0 wild, 2 trainers, 4 min)
+  - KLANG:33 DUGTRIO_ALOLA:31 MAGNETON:32 ARON:31 PAWNIARD:33 BRONZOR:31
+  - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (-2 above; before: 7 wild, 46 trainers, 83 min)
+  - BRONZONG:39 DUGTRIO_ALOLA:40 MAGNETON:43 KLINKLANG:43 BISHARP:40 LAIRON:38
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45

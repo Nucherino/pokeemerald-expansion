@@ -27,3 +27,22 @@
 - [1:58, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HONEDGE:26 PAWNIARD:25 PAWNIARD:25 SKARMORY:23 BRONZOR:24 PAWNIARD:25.
 - [1:59, 3 badges, MauvilleCity_PokemonCenter_1F] [Mauville] Won DYNAMO BADGE (3 badges) vs Wattson with auto after healing. Got TM41 Volt Switch. Team: Honedge L26, Pawniard L25 x3, Bronzor L24, Skarmory L23. Wally rival beaten at Mauville gym door (Togedemaru Thief hurts Honedge). Next: Route 116/Rustboro area for Roxanne (Rock). Consider TM Iron Head / Rock Tomb already in bag; Bronzor and Skarmory good for Rock gym? Rock is weak to steel... steel resists rock. Keep leveling.
 - [2:56, 3 badges, MeteorFalls_1F_1R] (auto) Caught: SHIELDON:26. Party: PAWNIARD:30 PAWNIARD:29 PAWNIARD:29 SKARMORY:27 BRONZOR:29 HONEDGE:30.
+- [3:21, 3 badges, MauvilleCity_PokemonCenter_1F] [3:20, 3 badges, MauvilleCity_PokemonCenter_1F] Beat Team Magma's Maxie on Mt Chimney (auto; Honedge and Bronzor fainted, healed in Mauville). Skarmory learned Steel Wing. Next: Lavaridge Gym (Flannery).
+- [3:33, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: HONEDGE:31 PAWNIARD:31 PAWNIARD:31 SKARMORY:29 BRONZOR:30 PAWNIARD:30. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:37, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: HONEDGE:32 PAWNIARD:31 PAWNIARD:32 SKARMORY:29 BRONZOR:30 PAWNIARD:30.
+- [3:47, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: PAWNIARD:31 PAWNIARD:32 PAWNIARD:32 SKARMORY:30 BRONZOR:31 HONEDGE:33. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:48, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: PAWNIARD:31 PAWNIARD:32 PAWNIARD:32 SKARMORY:30 BRONZOR:31 HONEDGE:33. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:51, 3 badges, LavaridgeTown_Gym_1F] Lost Flannery gym try 3 (Magby/Vulpix/Numel/Slugma/Torkoal L33 with sun). All Steel/Dark team takes 2x from Fire, Lava Plume one-shots most. Plan: heal, grind levels to ~35+, look for Rock Tomb/Rock or Water/Ground coverage (TM06 Rock Tomb is in bag; try to teach a Pawniard/Bronzor), maybe catch a Ground/Rock-type? (only Steel monotype allowed). Honedge died to one Slugma Lava Plume.
+- [3:51, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: PAWNIARD:31 PAWNIARD:32 PAWNIARD:32 SKARMORY:30 BRONZOR:31 HONEDGE:33.
+- [3:54, 3 badges, Route112] (auto) Caught: KLEFKI:29. Party: PAWNIARD:32 PAWNIARD:32 PAWNIARD:33 SKARMORY:30 BRONZOR:32 HONEDGE:33.
+- [3:57, 3 badges, Route112] (auto) Caught: CUFANT:29. Party: PAWNIARD:33 PAWNIARD:32 PAWNIARD:32 SKARMORY:31 BRONZOR:32 HONEDGE:33.
+- [3:58, 3 badges, Route112] (auto) Caught: PERRSERKER:29. Party: SKARMORY:31 PAWNIARD:33 PAWNIARD:32 PAWNIARD:33 BRONZOR:32 HONEDGE:34.
+- [4:02, 3 badges, Route112] (auto) Caught: FERROSEED:30. Party: PAWNIARD:33 SKARMORY:31 PAWNIARD:33 PAWNIARD:34 BRONZONG:33 HONEDGE:34.
+- [4:10, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 3. Party: PAWNIARD:35 SKARMORY:32 PAWNIARD:34 PAWNIARD:34 BRONZONG:33 DOUBLADE:35. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [4:12, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:12, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: PAWNIARD:35 SKARMORY:32 PAWNIARD:34 PAWNIARD:35 BRONZONG:33 DOUBLADE:35.
+- [4:14, 4 badges, LavaridgeTown_PokemonCenter_1F] [4:14, 4 badges, LavaridgeTown_PokemonCenter_1F] Won HEAT BADGE vs Flannery (auto, after grinding Route 112 to ~L33-35). Caught Ferroseed (in PC box1). Team: Pawniard L35 x2, Pawniard L34, Skarmory L32, Bronzong L33, Doublade L35. Next: Petalburg Gym (Norman, father). Review filed.
+- [4:17, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DOUBLADE:35 SKARMORY:33 PAWNIARD:34 PAWNIARD:35 BRONZONG:34 PAWNIARD:35. Theirs: GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35.
+- [4:20, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:20, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DOUBLADE:36 SKARMORY:34 PAWNIARD:35 PAWNIARD:36 BRONZONG:35 PAWNIARD:36.
+- [4:22, 5 badges, PetalburgCity_PokemonCenter_1F] [4:30, 5 badges, PetalburgCity] Won BALANCE BADGE vs Norman (auto). Got HM03 Surf, Vs Seeker, TM34 Facade. Party: Doublade L36, Skarmory L34, Pawniard L35/36 x3, Bronzong L35. Next: follow quest log.
