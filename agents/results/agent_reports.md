@@ -1,16 +1,17 @@
-# Agent reports, Dec 26 12:21
+# Agent reports, Dec 26 12:36
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (0)
 
-## Issues (5)
+## Issues (6)
 
 ### steel-average-0-r3x54 (8 badges, playing)
 - **3:49 LavaridgeTown_Gym_1F**: Lavaridge Gym: Torkoal under sun (Overheat/Lava Plume) is nearly unbeatable for a Steel-type team with sun-boosted STAB and 2x weakness on Steel/Flying. There is no counter for sun in the early game (no weather-setting or Fire-resist Steel option) so the boss is a coin flip for a monotype team.
 
 ### steel-average-1-r3x54 (8 badges, playing)
 - **5:21 DewfordTown_PokemonCenter_1F**: Lost to the May rival on Route 119 (Fletchinder/Braixen/Oricorio/Charmeleon, all Fire, L32-34) with a 6-Steel team at L37-39. Steel is weak to Fire, so every Fire attack hit 2x (Fire Blast one-shot Doublade, Klefki, Bronzong). Rival battles appear with no warning, and there is no way to see the next foe's type before choosing a Pokémon. Steel-monotype runs need Rock/Steel or Ground-type options (Aron/Aggron) early to survive Fire rivals.
+- **11:27 LavaridgeTown_Gym_1F**: Flannery's rematch is brutal for an all-Steel team: Camerupt's Eruption one-shot a full-HP Steelix (170 HP) at Lv56, Arcanine's Close Combat took 210 HP off Kingambit, and Magcargo's Overheat one-shot Bronzong (137 HP) and Metagross. Flannery also used Full Restore three times in one fight, so the Magcargo/Torkoal chain is nearly unwinnable with a Steel party. Lost the rematch with 4 of 6 fainted; a steel-type monotype needs a Water/Ground answer to Fire gyms before this one.
 
 ### steel-average-2-r3x54 (8 badges, done)
 - **2:22 MauvilleCity_PokemonCenter_1F**: Mauville Gym (Wattson, Electric): in a Steel-only team, Electric moves hit every Steel of ours neutrally, and our Steel/Rock/Dark moves hit Electric types at 0.5x or 1x, so there is no super-effective answer; we lost at L24-27 to Voltorb/Magneton/Electrike/Manectric in 27 turns. Steel-only players need a Ground or extra-levels path, or the gym should be noted as a hard check.
