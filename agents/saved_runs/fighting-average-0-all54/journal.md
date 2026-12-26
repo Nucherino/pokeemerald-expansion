@@ -79,3 +79,34 @@
 - [9:40, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
 - [9:41, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: HAWLUCHA:60 LEDIAN:65 MACHAMP:62 EMBOAR:60 PRIMEAPE:62 LUCARIO:65. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
 - [9:43, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:51, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: HAWLUCHA:62 LEDIAN:66 MACHAMP:63 EMBOAR:61 PRIMEAPE:63 LUCARIO:65. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:55, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [10:00, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: HAWLUCHA:62 LEDIAN:66 MACHAMP:64 EMBOAR:61 PRIMEAPE:64 LUCARIO:65. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:03, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:04, 8 badges, LavaridgeTown_PokemonCenter_1F] [10:04, 8 badges, LavaridgeTown_PokemonCenter] Gym rematches done: Roxanne, Wattson, Brawly, Flannery (all 4 requirements met, Victory Road open). Team: Hawlucha L62, Ledian L67, Machamp L64, Emboar L62, Primeape L65, Lucario L66. Next: Victory Road -> Ever Grande City league, buy revives first.
+- [10:06, 8 badges, Route120] (auto) Caught: FALINKS:61. Party: HAWLUCHA:62 LEDIAN:67 MACHAMP:64 EMBOAR:62 PRIMEAPE:65 LUCARIO:66.
+- [10:24, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:47, 8 badges, EverGrandeCity_PokemonLeague_1F] [10:50, 8 badges, EverGrandeCity_PokemonLeague_1F] Reached League hall after Victory Road (rival May beaten at the door). Healed. Team: Lucario L68, Ledian L71, Primeape L70, Emboar L65, Machamp L68, Hawlucha L65. 8 Revives, 6 Hyper Potions. Next: Elite Four.
+- [10:48, 8 badges, EverGrandeCity_PokemonLeague_1F] Taking over at League hall (EverGrandeCity_PokemonLeague_1F), 8 badges, 8 Revives, 6 Hyper Potions. Healing, then Elite Four behind the door. Team: Lucario L69, Ledian L71, Primeape L71, Emboar L66, Machamp L69, Hawlucha L65.
+- [10:48, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: LUCARIO:69 LEDIAN:71 PRIMEAPE:71 EMBOAR:66 MACHAMP:69 HAWLUCHA:65. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [10:50, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:51, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: LUCARIO:69 LEDIAN:72 PRIMEAPE:72 EMBOAR:66 MACHAMP:69 HAWLUCHA:66. Theirs: DUSCLOPS:62 COFAGRIGUS:62 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [10:55, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to PHOEBE: DUSCLOPS:62 COFAGRIGUS:62 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69. Party: LUCARIO:69 LEDIAN:72 PRIMEAPE:72 EMBOAR:67 MACHAMP:70 HAWLUCHA:66.
+- [10:57, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: LUCARIO:69 LEDIAN:72 PRIMEAPE:72 EMBOAR:67 MACHAMP:70 HAWLUCHA:66. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:00, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:00, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: LUCARIO:69 LEDIAN:73 PRIMEAPE:73 EMBOAR:67 MACHAMP:70 HAWLUCHA:66. Theirs: DUSCLOPS:62 COFAGRIGUS:62 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:04, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: LUCARIO:70 LEDIAN:73 PRIMEAPE:73 EMBOAR:67 MACHAMP:70 HAWLUCHA:66. Theirs: DUSCLOPS:62 COFAGRIGUS:62 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:06, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to PHOEBE: DUSCLOPS:62 COFAGRIGUS:62 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69. Party: LUCARIO:70 LEDIAN:73 PRIMEAPE:73 EMBOAR:67 MACHAMP:71 HAWLUCHA:66.
+- [11:06, 8 badges, EverGrandeCity_PokemonLeague_1F] Lost to PHOEBE again (auto). Her team is Ghost-heavy: Fighting/Normal moves are IMMUNE on Ghost types (Close Combat, Brick Break, Double-Edge, Extreme Speed do nothing). Use Lucario METEOR_MASH (Steel, 2x vs Mismagius), Emboar HEAD_SMASH (Rock, 2x vs Drifblim), Flare Blitz, Hawlucha SKY_ATTACK, Ledian AIR_SLASH, Primeape EARTHQUAKE. Do NOT use auto vs Phoebe; play turn by turn.
+- [11:06, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: LUCARIO:70 LEDIAN:73 PRIMEAPE:73 EMBOAR:67 MACHAMP:71 HAWLUCHA:66. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:09, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:10, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 3. Party: LUCARIO:71 LEDIAN:74 PRIMEAPE:74 EMBOAR:67 MACHAMP:71 HAWLUCHA:67. Theirs: DUSCLOPS:62 COFAGRIGUS:62 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:13, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:14, 8 badges, EverGrandeCity_PhoebesRoom] Beat ELITE FOUR PHOEBE (manual play, Meteor Mash/Head Smash/Sky Attack/Earthquake). Team healed for next room. Next: GLACIA, then DRAKE, then Champion Wallace. Lucario low HP tends to be hit by Earthquake (Dusknoir) - Hawlucha/Ledian take ground-free hits.
+- [11:14, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: LUCARIO:72 LEDIAN:74 PRIMEAPE:74 EMBOAR:68 MACHAMP:72 HAWLUCHA:68. Theirs: ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [11:17, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:17, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: LUCARIO:72 LEDIAN:75 PRIMEAPE:75 EMBOAR:68 MACHAMP:72 HAWLUCHA:69. Theirs: SHELGON:62 ALTARIA:62 DRAGONAIR:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67.
+- [11:20, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:20, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: LUCARIO:73 LEDIAN:75 PRIMEAPE:76 EMBOAR:69 MACHAMP:73 HAWLUCHA:69. Theirs: WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70.
+- [11:25, 8 badges, EverGrandeCity_HallOfFame] [Hall of Fame reached, 8 badges, play time ~11:27] Champion beaten via Wallace-side run (auto + manual Elite Four). Credits rolling; passing through them with B.
+- [11:26, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER. Reached Hall of Fame with 8 badges (play time ~11:27). After credits the save was reported corrupted and an old save (start of game, Brendan's house) loaded. Filed bug about this and the review.

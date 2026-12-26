@@ -75,3 +75,17 @@
 - [10:07, 8 badges, SootopolisCity_Gym_1F] [Sootopolis, 8 badges] Beat Juan (Rain Badge, TM95 Hydro Pump). Party: Kommo-o L56, Hariyama 56, Medicham 58, Mienshao 58, Machamp 54, Hawlucha 55. Next per state: Victory Road opens after facing 3 legendary Pokemon and beating 4 gym leaders again (0/3 legends, 0/4 leader rematches). Check the LEGENDS entry in the log.
 - [10:22, 8 badges, SootopolisCity_PokemonCenter_1F] [Sootopolis PC, 8 badges] Legend 1/3 done: Zapdos Galar (Cave of Origin B1F, 9,13) KO'd. Next legends via Route119 Weather Institute 2F (WeatherScientist) for a storm -> TerraCave / MarineCave. Also 4 gym rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan) — Juan rematch is in Sootopolis gym right here. Party L55-59 all healed.
 - [10:23, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: MACHAMP:56 HARIYAMA:57 MEDICHAM:59 MIENSHAO:59 KOMMO_O:56 HAWLUCHA:56. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [10:23, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: MACHAMP:56 HARIYAMA:57 MEDICHAM:59 MIENSHAO:59 KOMMO_O:56 HAWLUCHA:56. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [10:27, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [10:27, 8 badges, SootopolisCity_PokemonCenter_1F] [10:27, 8 badges, Sootopolis PC] Juan rematch won (leaders again 1/4). Healed. Next: Legend 2/3 and 3/3, plus rematches Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza. Check state Next for legends location.
+- [10:31, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: MACHAMP:56 HARIYAMA:58 MEDICHAM:60 MIENSHAO:60 KOMMO_O:57 HAWLUCHA:57. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:34, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:40, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: MIENSHAO:60 HARIYAMA:58 MEDICHAM:61 MACHAMP:56 KOMMO_O:57 HAWLUCHA:57. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [10:43, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [10:47, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: HAWLUCHA:58 HARIYAMA:59 MEDICHAM:62 MACHAMP:57 KOMMO_O:57 MIENSHAO:60. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:50, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:52, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: MEDICHAM:63 HARIYAMA:59 HAWLUCHA:58 MACHAMP:58 KOMMO_O:58 MIENSHAO:60. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:55, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:06, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: MIENSHAO:61 HARIYAMA:60 HAWLUCHA:59 MACHAMP:59 KOMMO_O:58 MEDICHAM:63. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [11:08, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [11:09, 8 badges, PetalburgCity_PokemonCenter_1F] [11:09, 8 badges, Petalburg PC] Leader rematches done: Juan, Roxanne, Brawly, Wattson, Flannery, Norman (6, enough). Remaining: legends 2/3 and 3/3 (Zapdos done). Plan: Route119 Weather Institute 2F WeatherScientist for storm -> TerraCave/MarineCave legends. Then Victory Road.

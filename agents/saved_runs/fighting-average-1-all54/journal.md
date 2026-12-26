@@ -94,3 +94,20 @@
 - [9:56, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: MACHAMP:64 HAWLUCHA:60 CRABRAWLER:64 HARIYAMA:60 SCRAFTY:61 CONKELDURR:67. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
 - [9:59, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
 - [10:00, 8 badges, RustboroCity_PokemonCenter_1F] [10:05] Roxanne rematch WON (Machamp lead died to Gigalith EQ; Conkeldurr finished). Quest log now says: cross Victory Road in Ever Grande, challenge League. Healed at Rustboro PC. Vouch text from Roxanne is confusing (filed issue).
+- [10:13, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:35, 8 badges, VictoryRoad_B1F] (auto) Caught: BLAZIKEN:61. Party: SCRAFTY:66 HAWLUCHA:64 CRABRAWLER:69 HARIYAMA:63 CONKELDURR:71 MACHAMP:68.
+- [10:47, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: CONKELDURR:72 HAWLUCHA:64 CRABRAWLER:69 HARIYAMA:64 MACHAMP:68 SCRAFTY:66. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [10:49, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:50, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: CONKELDURR:72 HAWLUCHA:65 CRABRAWLER:70 HARIYAMA:65 MACHAMP:69 SCRAFTY:67. Theirs: DUSCLOPS:62 COFAGRIGUS:62 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [10:52, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: CONKELDURR:72 HAWLUCHA:65 CRABRAWLER:70 HARIYAMA:65 MACHAMP:69 SCRAFTY:67. Theirs: DUSCLOPS:62 COFAGRIGUS:62 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [10:55, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:56, 8 badges, EverGrandeCity_PhoebesRoom] [10:5x, 8 badges, EverGrandeCity_PhoebesRoom] Beat ELITE FOUR PHOEBE (2/4 incl. Sidney). Team healed. Scrafty got Mummy after Dusknoir/Banette; Max Revive used on Scrafty. Ghost-heavy E4: Fighting moves do nothing vs Ghost/Fairy; use Dark (Scrafty Crunch), Rock (Stone Edge), Water (Crabhammer) and Ground (Headlong Rush). Items left: REVIVE x2, Super Potion x7, few Hyper.
+- [10:56, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: CONKELDURR:72 HAWLUCHA:65 CRABRAWLER:71 HARIYAMA:65 MACHAMP:69 SCRAFTY:68. Theirs: ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [10:59, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:59, 8 badges, EverGrandeCity_GlaciasRoom] [11:0x, 8 badges, EverGrandeCity_GlaciasRoom] Beat ELITE FOUR GLACIA (3/4). Team healed. Glalie mega-evolves (Body Slam one-shot Crabrawler). Next: DRAKE then Champion.
+- [10:59, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: CONKELDURR:73 HAWLUCHA:66 CRABRAWLER:71 HARIYAMA:66 MACHAMP:70 SCRAFTY:68. Theirs: SHELGON:62 ALTARIA:62 DRAGONAIR:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67.
+- [11:03, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:03, 8 badges, EverGrandeCity_DrakesRoom] [11:03] Took over run. Beat Drake, 4/4 Elite Four done. Healed. Next: Wallace (Champion). Party CONKELDURR L74, HAWLUCHA 66, CRABRAWLER 72, HARIYAMA 67, MACHAMP 71, SCRAFTY 69.
+- [11:03, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: CONKELDURR:74 HAWLUCHA:66 CRABRAWLER:72 HARIYAMA:67 MACHAMP:71 SCRAFTY:69. Theirs: WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70.
+- [11:06, 8 badges, EverGrandeCity_HallOfFame] [11:07] CHAMPION reached: beat Wallace (Wailord/Tentacruel/Ludicolo/Whiscash/Milotic/Gyarados). Hall of Fame done. Title screen now; CONTINUE available. Run goal met.
+- [11:07, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER at 11:07. Champion reached with the Fighting team (8 badges, Hall of Fame cleared).
