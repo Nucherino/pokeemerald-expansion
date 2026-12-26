@@ -146,3 +146,33 @@
 - [14:54, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: SERPERIOR:69 DHELMISE:67 SCEPTILE:77 VILEPLUME:75 TREVENANT:71 VENUSAUR:67. Theirs: BEARTIC:61 DELIBIRD:61 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
 - [14:59, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: BEARTIC:61 DELIBIRD:61 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68. Party: SERPERIOR:70 DHELMISE:68 SCEPTILE:77 VILEPLUME:75 TREVENANT:71 VENUSAUR:68.
 - [15:00, 8 badges, EverGrandeCity_PokemonLeague_1F] [Jul 26, 8 badges, PokemonLeague_1F] Lost to GLACIA 2nd time (team had no Ice answers; Icicle Spear/Ice Beam/Ice Shard hit 200+ and always go first). Bought 15 FULL_RESTORE + 10 HYPER_POTION at League shop. Taught Sceptile ROCK_SLIDE (dropped Giga Drain) and Venusaur EARTHQUAKE (dropped Body Slam). Plan: restart League at Sidney, fight Glacia turn by turn: send Sceptile/Venusaur/Vileplume (Grass moves 2x vs Water/Ice/Rock), heal with FULL_RESTORE when low.
+- [15:01, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: SERPERIOR:70 DHELMISE:68 SCEPTILE:77 VILEPLUME:75 TREVENANT:71 VENUSAUR:68. Theirs: MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [15:05, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [15:06, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SERPERIOR:70 DHELMISE:68 SCEPTILE:77 VILEPLUME:75 TREVENANT:71 VENUSAUR:68. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [15:09, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [15:10, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 3. Party: SERPERIOR:70 DHELMISE:69 SCEPTILE:78 VILEPLUME:76 TREVENANT:72 VENUSAUR:69. Theirs: BEARTIC:61 DELIBIRD:61 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
+- [15:14, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: BEARTIC:61 DELIBIRD:61 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68. Party: SERPERIOR:70 DHELMISE:69 SCEPTILE:78 VILEPLUME:76 TREVENANT:72 VENUSAUR:69.
+- [15:15, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: SERPERIOR:70 DHELMISE:69 SCEPTILE:78 VILEPLUME:76 TREVENANT:72 VENUSAUR:69. Theirs: MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [15:19, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [15:19, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SERPERIOR:70 DHELMISE:69 SCEPTILE:78 VILEPLUME:76 TREVENANT:73 VENUSAUR:70. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [15:23, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [15:24, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 4. Party: SERPERIOR:71 DHELMISE:70 SCEPTILE:79 VILEPLUME:77 TREVENANT:73 VENUSAUR:70. Theirs: BEARTIC:61 DELIBIRD:61 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
+- [15:29, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [15:29, 8 badges, EverGrandeCity_GlaciasRoom] [15:30, 8 badges] Beat GLACIA on try 4 (Trevenant/Dhelmise/Venusaur ate Ice; Cloyster's Spikes chip on every switch-in). Team now: Serperior, Dhelmise, Sceptile, Vileplume, Trevenant, Venusaur. Next: DRAKE. Bag has 8 FULL_RESTORE, 12 HYPER_POTION left. Glacia's Lapras out-speeds all of ours.
+- [15:30, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: SERPERIOR:71 DHELMISE:70 SCEPTILE:79 VILEPLUME:77 TREVENANT:74 VENUSAUR:70. Theirs: SHELGON:64 ALTARIA:64 DRAGONAIR:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69.
+- [15:33, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [15:34, 8 badges, EverGrandeCity_DrakesRoom] [15:34] Beat DRAKE (auto, 17 turns). Next: WALLACE the Champion. Team healthy: Serperior 72, Dhelmise 70, Sceptile 79, Vileplume 77, Trevenant 74, Venusaur 71.
+- [15:34, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: SERPERIOR:72 DHELMISE:70 SCEPTILE:79 VILEPLUME:77 TREVENANT:74 VENUSAUR:71. Theirs: WAILORD:68 TENTACRUEL:68 LUDICOLO:69 WHISCASH:70 MILOTIC:71 GYARADOS:74.
+- [15:38, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to WALLACE: WAILORD:68 TENTACRUEL:68 LUDICOLO:69 WHISCASH:70 MILOTIC:71 GYARADOS:74. Party: SERPERIOR:72 DHELMISE:71 SCEPTILE:79 VILEPLUME:78 TREVENANT:75 VENUSAUR:71.
+- [15:39, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: SCEPTILE:79 DHELMISE:71 SERPERIOR:72 VILEPLUME:78 TREVENANT:75 VENUSAUR:71. Theirs: MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [15:43, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [15:43, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SCEPTILE:80 DHELMISE:71 SERPERIOR:72 VILEPLUME:78 TREVENANT:75 VENUSAUR:71. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [15:45, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [15:46, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 4. Party: SCEPTILE:80 DHELMISE:72 SERPERIOR:73 VILEPLUME:78 TREVENANT:75 VENUSAUR:72. Theirs: BEARTIC:61 DELIBIRD:61 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
+- [15:49, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [15:50, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: SCEPTILE:81 DHELMISE:72 SERPERIOR:73 VILEPLUME:79 TREVENANT:76 VENUSAUR:72. Theirs: SHELGON:64 ALTARIA:64 DRAGONAIR:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69.
+- [15:54, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [15:54, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 3. Party: SCEPTILE:81 DHELMISE:72 SERPERIOR:74 VILEPLUME:79 TREVENANT:76 VENUSAUR:72. Theirs: WAILORD:68 TENTACRUEL:68 LUDICOLO:69 WHISCASH:70 MILOTIC:71 GYARADOS:74.
+- [15:57, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 3. Party: SCEPTILE:81 DHELMISE:73 SERPERIOR:74 VILEPLUME:80 TREVENANT:77 VENUSAUR:73. Theirs: WAILORD:68 TENTACRUEL:68 LUDICOLO:69 WHISCASH:70 MILOTIC:71 GYARADOS:74.
+- [15:58, 8 badges, map 225.0] [16:00, Hall of Fame reached] Beat WALLACE on try 3 (lost Serperior to Mega Gyarados Ice Fang crit; Trevenant Wood Hammer finished Mega Gyarados). Hall of Fame and credits seen. Game is complete.
+- [15:59, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached on Wallace try 3 (8 badges, play time ~16:00). Review filed (8/10). Save intact: title shows CONTINUE with 8 badges.

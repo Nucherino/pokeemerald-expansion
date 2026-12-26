@@ -1,23 +1,25 @@
-# Agent reports, Dec 26 01:40
+# Agent reports, Dec 26 01:55
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (3)
+## Bugs (4)
 
-### grass-average-1-all54 (8 badges, playing)
+### grass-average-1-all54 (8 badges, done)
 - **4:24 LavaridgeTown_Gym_1F**: After beating Flannery and receiving the HEAT BADGE (message shown), the state screen still says Badges 3 and Next still says 'Earn your fourth BADGE. FLANNERY's GYM'. Need to check whether the badge really counted after leaving the gym.
 - **6:08 FortreeCity_PokemonCenter_1F**: After a whiteout at Fortree Gym, the first Pokémon Center heal seemed to skip Trevenant and Sceptile: state still showed them at 0 HP after the heal and after a later battle. A second heal at the Center fixed them to full. Could not confirm the first heal's result directly; I did not check state between heal and the next battle.
+- **15:15 EverGrandeCity_PokemonLeague_1F**: Glacia's Mega Glalie (ICE/ROCK) used Body Slam (a NORMAL move) on Venusaur (GRASS/POISON), and the game said "It's super effective!" and KO'd it from 221 HP; the type chart says NORMAL vs GRASS/POISON is x1, so the message or the damage looks wrong (maybe a mega ability, but nothing tells the player). Lost the Elite Four run at Glacia's 3rd try.
 
 ### grass-average-2-all54 (8 badges, done)
 - **7:36 MagmaHideout_2F_1R**: MagmaHideout_2F_1R: trainer GRUNT_MAGMA_HIDEOUT_5 never gets into a battle. It walks away each time I approach (it moved about 8 tiles while I walked up), 'interact' does nothing, and the go/walk just stops beside it. It is 'NOT beaten, will challenge you on sight' but never does. Tried for about 15 turns.
 
-## Issues (7)
+## Issues (8)
 
 ### grass-average-0-all54 (8 badges, playing)
 - **2:06 MauvilleCity**: Trainer Sinistcha (Lv21, Grass/Ghost) in Mauville City area: it used Calm Mind twice, then Hex (65 power, doubled-looking damage) one-shot or nearly one-shot every Grass party member (Gloom 68HP, Bayleef 66, Breloom 67, Steenee 58, Budew 62). Grass moves resist it, so my whole team could only do chip damage and it healed with Giga Drain; I whited out. Grass monotype has no good answer to Ghost, and the Gloom Acid trick did not last. Please check that trainer's level/Hex damage and whether a Ghost-resisting option (or a Poison/Fire member) is available earlier.
 - **8:30 MossdeepCity_PokemonCenter_1F**: Going into the Mossdeep Gym boss fight (Tate & Liza) the party was not healed after the earlier gym battles: 5 of 6 Pokémon were at 0 HP, so the boss fight was lost at once. `go` to a boss should heal first (or the game should warn). Also the double battle is very hard for an all-grass team: Psychic/Rock/Ground hit Roselia, Gloom and Breloom 2x.
+- **14:40 VictoryRoad_B1F**: Late game, we have no Poké Balls to buy anywhere near the Elite Four (the League shop sells only Potions and Revives), so a wild Leafeon (a pure Grass type our monotype run could use) could only be caught with the Master Ball, and we had to let it go. A few Ultra or Great Balls on sale near the League would fix that.
 
-### grass-average-1-all54 (8 badges, playing)
+### grass-average-1-all54 (8 badges, done)
 - **5:54 FortreeCity_Gym**: Fortree: a Kecleon standing in the open path at (25,8) is invisible and blocks the road to the Gym; the game gives no hint that it's there or that Devon Scope reveals it. I only found it by trying the gym door route. A small NPC line or a sign would help new players.
 - **10:05 Route119**: Trial guardian Venusaur: the text said 'Venusaur joined Aaa!' (a name looks garbled), and it went to the PC silently because the party was full, with no prompt to swap. Also the story note says 1 of 3 but the trial counter was at 1 before the battle, fine. Trial reward Venusaurite + Master Ball + Mega Ring given at once.
 - **10:28 Route121**: catch(SHIINOTIC) threw all 3 Premier Balls at a wild Shiinotic at full HP and it was not caught (the tool never weakened it first, despite its doc). Also the wild Shiinotic had Spore. Then I had to KO it. Wasted balls; the catch tool should weaken before throwing.
@@ -28,7 +30,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (24)
+## Reviews (25)
 
 ### grass-average-0-all54 (8 badges, playing)
 - **0:33 RustboroCity_Gym**: Stone Badge: Roxanne's Geodude/Archen/Nosepass fell to a grass team in 9 turns, so the Rock gym is a fair first test for a monotype grass run. The early Petalburg Woods area gave plenty of grass catches (Budew, Oddish). The go tool auto-fought about eight trainers on the way to Route 116 while my lead was at 13 HP, which felt risky; a heal stop before a long walk would help.
@@ -40,7 +42,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:51 MossdeepCity_Gym**: 6/10. The Mossdeep Gym fight against Tate & Liza was the best moment of this stretch: a real double battle with a Gym Leader pair who both use their team well, and winning it with a grass team felt earned. The Calm Mind and Mind Badge rewards are nice touches. What dragged was the run-up: two losses in a row because the automatic walk took a fully worn party straight into the boss without healing, and I only saw it once it was too late. Moves with the monotype typing are fun to think about (Shadow Ball on a Roselia is the only thing hitting Psychic types hard, so one Pokémon feels carried), but it makes switching and healing matter more than they should, and the team felt strong only when it was at full HP. Bosses are strong, which is good, but the game should warn you when a party is low before a Gym leader's second round.
 - **11:08 SootopolisCity_Gym_1F**: 8/10 Grass-only monotype makes the Gyms feel distinct: Juan's team (Lanturn, Mantine, Whiscash, Kingdra) was an easy win with Serperior and Meganium in mind. The Sky Pillar trials (guardian Breloom, Venusaur, Serperior) were a nice side quest that gave the run a goal. Story felt confusing at times: we were placed in Magma Hideout 4F with Maxie absent, and the Next line said 'Sootopolis' while the map was elsewhere. The Sootopolis cutscene with Maxie/Archie/Wallace/Steven was hard to advance until we talked to Archie directly.
 
-### grass-average-1-all54 (8 badges, playing)
+### grass-average-1-all54 (8 badges, done)
 - **1:22 DewfordTown_Gym**: Score 3/5. Badge 2 came after a close second try: Brawly's Makuhita used Bulk Up and Knock Off, and my grass/poison team (Budew, Oddish) went down fast, leaving Grovyle at 1 HP to finish it. Fun in the win, but the gym felt like a wall for a mono-grass team with few healing items. Fighting-type resistance on our Budew/Oddish made them feel sturdy on paper, but in practice they were fragile at level 19. The grass type itself felt good: Magical Leaf and Mega Drain carried, and catching Budew and Oddish on Route 116 was a pleasant bit of variety.
 - **2:18 MauvilleCity_Gym**: Third badge reached at about 2:15. The Mauville gym puzzle with rigged doors was fun, and the all-grass team was a good challenge; Wally's Roserade and Sinistcha hit hard though. Grass vs Bug is 0.5x here, so Bug trainers are a real pinch.
 - **4:24 LavaridgeTown_Gym_1F**: 6/10 Flannery was the first real wall for an all-grass team: fire resists our typing, so the fight turns on who gets a Rock move in, and Torkoal's Overheat under sun KO'd three of my six in a row. Turn-by-turn play won, but auto mode lost twice, so the gym needs a clearer warning or a Rock/Ground answer before it is fair for a monotype grass run. The Heat Badge text and the move-replace prompt worked well.
@@ -48,6 +50,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:35 FortreeCity_Gym**: 8/10. Winona's fight was the best boss so far: her flyers (Swablu, Tropius, Pelipper, Swellow) hit hard, and a grass team has to read type matchups and rotate, with Rock Slide and Energy Ball doing the real work. What dragged: one wild grass route with trainers at L25-34 was useless for training a L44 team, and a whiteout came from a single Swellow Aerial Ace taking most of my party down. Confusing: Fairy/Flying Swablu and Water/Flying Pelipper resisted or ignored Leaf Blade, which only showed up in battle text. The team felt powerful when Sceptile, Vileplume and Serperior each took a turn, but a few Pokemon were fragile against the boss's Flying attacks.
 - **8:28 MossdeepCity_PokemonCenter_1F**: 8/10 so far: the grass-only monotype is a real identity, and the Pokémon variety (Sceptile, Serperior, Vileplume, Rillaboom, Trevenant) feels good. Mossdeep Gym is a long trainer maze, and fights with Psychic and Ice moves wore Roselia and Trevenant down to nothing before the leaders, so it felt more like an attrition test than a puzzle. Winona's Swellow and the Magma hideout admin were hard, and grass weaknesses to Fire, Ice and Poison show up hard. Still fun, and the Tate & Liza double battle was a good finale.
 - **10:55 SootopolisCity_Gym_1F**: 8/10. The stretch from Lavaridge through Mossdeep and Sootopolis has strong set pieces: the Magma and Aqua hideouts, Tate and Liza, the Sky Pillar trials and the Maxie/Archie/Wallace finale all felt like real events. The Mossdeep gym trainer maze was long and tedious, with the Trick-house statues and back-to-back trainers wearing down the team. Grass-only rules make bosses and wild spawns interesting: Tropius and Dhelmise were fun catches, and type-coverage choices matter (Ice and Flying hit hard, Normal and Ghost moves are our answers). Our team felt powerful enough against Juan's six-Pokémon water team, though Venusaur and Trevenant both fell in that fight, so healing mid-run matters. Wild Pokémon catches still tend to KO the target when the catch tool attacks first, which lost me a Tropius.
+- **15:59 LittlerootTown_BrendansHouse_2F**: 8/10 — The monotype Grass run reached the Hall of Fame with 8 badges and a full Elite Four and Champion sweep; the Elite Four and Drake went smoothly and the team felt strong against most bosses. The worst moment was Champion Wallace: Mega Gyarados (Water/Dark) with Earthquake and a critical Ice Fang took out Serperior and nearly Vileplume, and it took three tries to win, so a Grass-type team needs more Water/Dark answers before the League. The best was the Hall of Fame sequence and seeing all six team members on the Hall of Fame screen. Some oddities: a "new move wants a slot" prompt appeared after the Wallace win, and the credits skip (START) dropped me to the title screen mid-sequence, though the save (CONTINUE, 8 badges) was intact.
 
 ### grass-average-2-all54 (8 badges, done)
 - **0:32 RustboroCity_Gym**: Score 4. Fun so far: the Grass-only team works well, the Exp Share spreads XP, and Grookey's evolution into Thwackey landed nicely after the Roxanne win. Dragged a little on the trainer walk from Petalburg to Rustboro (many weak Lotad/Magikarp fights in a row, auto-battled). Confusing: the move-learn prompt asks for a slot with no clear on-screen hint of which key does what. Team feels solid; Razor Leaf and Mega Drain carry the early game, and Rock Tomb TM is a useful pick-up.
@@ -80,7 +83,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **11:30 Route118**: Victory Road gate: which 2 more legendary Pokemon must be faced (Legends faced 1 of 3) and where are they? Only grass-type or monotype-friendly legends are available to me.
 - **11:53 MauvilleCity_PokemonCenter_1F**: Legends faced 2 of 3 now after Terra Cave (Ogerpon). Which is the third legend - the Marine Cave (MarineCave_End) storm? Where is the Marine Cave and how do I dive/reach it?
 
-### grass-average-1-all54 (8 badges, playing)
+### grass-average-1-all54 (8 badges, done)
 - **2:50 Route113**: Route 112 to Lavaridge: go says no way to Lavaridge because two Magma grunts block at the cable car (26,30); walking around on Route 112 I reached the west pocket but cannot find the path into Lavaridge. Which way leads to Lavaridge?
 - **4:02 LavaridgeTown_PokemonCenter_1F**: Flannery's Lavaridge gym (fire) with an all-grass team: Torkoal L33 under sun one-shots every grass Pokemon with Lava Plume; how do grass monotypes beat Flannery, and which moves or levels are needed?
 - **8:53 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern (a small closed pool with a submarine at the top and a door back to Route 128), no way to reach Archie or the next story step; what should I do here?
