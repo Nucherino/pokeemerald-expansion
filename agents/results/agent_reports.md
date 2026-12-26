@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 06:51
+# Agent reports, Dec 26 07:07
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -7,7 +7,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### steel-average-1-r2x54 (7 badges, playing)
 - **1:29 SlateportCity**: Quest says DEVON GOODS go to CAPT. STERN. DOCK (Slateport Shipyard 1F) says Stern is at the OCEANIC MUSEUM. After the Team Aqua fight in the museum (got DEVON_PARTS key item), Stern is not visible on museum 1F or 2F, nor in Slateport shipyard or town. Talked to all people. Quest log still says to deliver Devon Goods to Stern, so the step seems stuck.
 
-## Issues (6)
+## Issues (7)
 
 ### steel-average-0-r2x54 (7 badges, playing)
 - **0:09 LittlerootTown_ProfessorBirchsLab**: Type chart in this hack makes FAIRY x0.5 against STEEL (Fairy Wind 'not very effective' vs wild Klink). Tinkatink is Fairy/Steel, so its Fairy moves are weak against the very Steel types a Steel-only team meets; the starter's STAB pair fights itself. Consider making Fairy neutral or super-effective vs Steel, or give a Steel starter a Steel move early.
@@ -20,6 +20,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **2:20 MauvilleCity_PokemonCenter_1F**: Wally's Mauville battle after Edward's double battle: auto played 30 turns and reported "Beat WALLY" but my whole party (Aron, Magnemite, Klink, Bronzor, Pawniard) ended at 0 HP with Meowth at 2 HP, so the win was close and the auto play took long. Not a crash, just a worrying near-wipe on a rival with Togedemaru; a Pokémon Center stop before the Gym would be wise.
 - **2:34 MauvilleCity_PokemonCenter_1F**: Wattson's gym: his team (Voltorb, Magneton, Electrike, Manectric L22-25) is Electric; in this hack Electric vs Steel is neutral (type_chart says x1), so the steel team gets no resistance and we have no Ground answer; the fight was a 32-turn loss. Gym feels like a level check, but the type plan is unclear to a steel-only player.
 - **6:11 MagmaHideout_1F**: catch() weakens wild Pokemon too far: Lucario (47% HP after one hit) and Tinkaton (39%) both fainted on the next attack before a ball could be thrown, so two rare Steel-types were lost. A rule like 'stop attacking once the foe is under 50% and throw' would keep them.
+- **8:49 MossdeepCity_PokemonCenter_1F**: Mossdeep Sky Pillar trial 3 (guardian Metagross, a wild-style battle at Mossdeep City, shown as 'Aura flared', Lv53) hits far harder than its level suggests: a 'not very effective' Psychic KO'd a full-HP Dugtrio-Alola (107 HP, L50) in one turn, and a Meteor Mash took 90 HP from Klinklang and 162 from Kingambit. Our steel team (Klinklang L58, Kingambit L56, Magneton L55) was out-damaged and needed 4 switches and the Kingambit/Metagross turns to win. No warning that the guardian is this strong; a stronger hint or a level check would help.
 
 ## Ideas (0)
 
@@ -68,12 +69,18 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:01 LavaridgeTown_Gym_1F**: The party status in the battle menu (state readout) shows move power as 1 for Magneton's Gyro Ball and Electro Ball, which reads like a bug. Show the real base power, or the variable-power note, so the choice is clear.
 - **5:40 FortreeCity_Gym**: PokéNav > HOENN MAP (full view): the map shows only small dots and icons for towns, and the name box at the bottom is the only label, so you cannot tell which dot is a Gym, a Pokémon Center or where you are without zooming. Change: label the towns on the full map (or mark your current position and the next Gym) and keep the zoom as it is.
 
-## Lost, and asked for help (3)
+## Lost, and asked for help (7)
+
+### steel-average-0-r2x54 (7 badges, playing)
+- **8:19 SeafloorCavern_Room7**: In Seafloor Cavern (Team Aqua hideout under the sea), the quest log still says to dive on Route 128, and I can't find Archie / Kyogre; which room holds the Archie/Kyogre fight and how do I reach it?
+- **8:45 Route110**: Jasmine says the Aggron guardian is at New Mauville on Route 110, but the New Mauville entrance door inside is locked ('The door is locked') and I cannot find the Aggron.
 
 ### steel-average-1-r2x54 (7 badges, playing)
 - **1:29 SlateportCity_SternsShipyard_1F**: Quest says deliver DEVON GOODS to CAPT. STERN, who Dock says is at the OCEANIC MUSEUM, but Stern is not visible in the museum 1F or 2F after the Team Aqua fight; where is Captain Stern?
 - **6:09 LilycoveCity**: Mossdeep route is blocked by a Team Aqua Wailmer in the water at Lilycove, and the quest log says to clear Team Aqua's hideout first; I can't find where that hideout is or what opens it.
+- **7:41 RusturfTunnel**: The quest log says KLEFKI is waiting in RusturfTunnel for the Sky Pillar trials, but I see no Klefki on the map.
 
 ### steel-average-2-r2x54 (7 badges, playing)
 - **7:56 SeafloorCavern_Room5**: In Seafloor Cavern (rooms 1-7 explored, boulders and grunts beaten), I cannot find Archie or the way to the deep room where Kyogre is; the quest log only says dive to Seafloor Cavern.
+- **8:30 NewMauville_Entrance**: New Mauville's entrance door is locked and the quest log says Aggron is waiting in NewMauville_Inside for the Sky Pillar trials; I don't know how to get in.
 

@@ -1,0 +1,2 @@
+- [8:19, 7 badges, SeafloorCavern_Room7] In Seafloor Cavern (Team Aqua hideout under the sea), the quest log still says to dive on Route 128, and I can't find Archie / Kyogre; which room holds the Archie/Kyogre fight and how do I reach it?
+- [8:45, 7 badges, Route110] Jasmine says the Aggron guardian is at New Mauville on Route 110, but the New Mauville entrance door inside is locked ('The door is locked') and I cannot find the Aggron.

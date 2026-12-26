@@ -1,1 +1,2 @@
 - [7:56, 7 badges, SeafloorCavern_Room5] In Seafloor Cavern (rooms 1-7 explored, boulders and grunts beaten), I cannot find Archie or the way to the deep room where Kyogre is; the quest log only says dive to Seafloor Cavern.
+- [8:30, 7 badges, NewMauville_Entrance] New Mauville's entrance door is locked and the quest log says Aggron is waiting in NewMauville_Inside for the Sky Pillar trials; I don't know how to get in.
