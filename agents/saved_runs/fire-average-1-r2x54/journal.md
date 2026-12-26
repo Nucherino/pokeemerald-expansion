@@ -1,0 +1,16 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIRE, starter CYNDAQUIL:5. In Prof. Birch's lab in Littleroot.
+- [0:05, 0 badges, Route103] Run fire-average-1-r2x54 started. Starter: CYNDAQUIL L5 (fire). Heading to Route 103 to meet the rival, then back to Birch's lab.
+- [0:08, 0 badges, Route103] (auto) Caught: GROWLITHE:3. Party: CYNDAQUIL:7 GROWLITHE:3.
+- [0:08, 0 badges, Route103] Caught GROWLITHE (fire) on Route 103. Team: CYNDAQUIL L7, GROWLITHE L3. Got Pokedex, 5 balls, Exp Share. Next: Petalburg Gym (Norman, normal type).
+- [0:34, 0 badges, PetalburgCity_Gym] [0:34, 0 badges, PetalburgCity_Gym entrance] Wally's scripted battle on Route 102 done (he caught his Vulpix-less Ralts line; not ours). Party now CYNDAQUIL L9, GROWLITHE L5, EXP_SHARE, 4 Poke Balls. Next: Norman's Gym in Petalburg. Team is underleveled, train before Norman.
+- [0:36, 0 badges, Route102] (auto) Caught: VULPIX:6. Party: CYNDAQUIL:10 GROWLITHE:6 VULPIX:6.
+- [0:59, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: GROWLITHE:13 QUILAVA:15 VULPIX:13.
+- [1:12, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: QUILAVA:17 GROWLITHE:15 VULPIX:14. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [1:13, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: QUILAVA:17 GROWLITHE:15 VULPIX:14. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [1:15, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 AMAURA:12 NOSEPASS:14. Party: QUILAVA:17 GROWLITHE:15 VULPIX:14.
+- [1:16, 0 badges, RustboroCity_PokemonCenter_1F] [1:16, 0 badges, RustboroCity_PokemonCenter_1F] Lost to ROXANNE_1 (Geodude L11 + Nosepass L14). Rock resists fire and normal, so our fire team has no super-effective hits. Growlithe Bite (dark-type in this hack, neutral) was the best. Plan: train up to ~L20 on wild Pokemon (Route 104/116), catch more fire types, and buy Potions/Super Potions before retrying. Fire Stones for Growlithe/Vulpix if found.
+- [1:40, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: QUILAVA:19 GROWLITHE:18 VULPIX:17. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [1:41, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: QUILAVA:19 GROWLITHE:18 VULPIX:17. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [1:42, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:42, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: QUILAVA:19 GROWLITHE:18 VULPIX:17.
+- [1:42, 1 badges, RustboroCity_Gym] Badge 1 (Stone, Roxanne) won at 1:41 with Growlithe L18 doing the work (Bite and Flame Wheel), after two losses. Team: Quilava L19, Growlithe L18, Vulpix L17. Rock Tomb TM06 obtained. Review filed (6/10). Next gym per quest log.

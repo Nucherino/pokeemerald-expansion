@@ -1,0 +1,25 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIRE, starter TORCHIC:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Start: chose Torchic (FIRE monotype run). Beat May on Route 103 (she used Nacli), got Pokedex, Dexnav, Exp Share, 5 Poke Balls. Torchic L6. Next: Petalburg gym (father Norman) before Route 104. Plan: catch only FIRE types for team of six.
+- [0:20, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOSH: GEODUDE:11. Party: TORCHIC:13.
+- [0:21, 0 badges, RustboroCity_PokemonCenter_1F] Lost to Josh (Geodude L11) in Rustboro Gym before Roxanne: Fire is x0.5 vs Rock/Ground. Torchic L13 needs levels (or Scratch/Quick Attack) first. Training on routes before retry.
+- [0:25, 0 badges, Route104] Fire types resist Ember (Growlithe). Weaken Fire-type wilds with SCRATCH/QUICK_ATTACK, not Ember; throw ball while HP is above a third. Missed a Growlithe L9 on Route 104 by fainting it.
+- [0:29, 0 badges, Route104] (auto) Caught: DIGLETT:10. Party: TORCHIC:15 VULPIX:10.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: COMBUSKEN:17 VULPIX:13. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:44, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 AMAURA:12 NOSEPASS:14. Party: COMBUSKEN:17 VULPIX:13.
+- [0:45, 0 badges, RustboroCity_Mart] Lost to Roxanne (Geodude+Rock Tomb+Potion). Bought TM02 Low Sweep (Fighting, 2x vs Rock) for Combusken (now Fire/Fighting L17), 5 Super Potions, 5 Poke Balls. Vulpix caught L13. Retrying Roxanne. Money ~2500.
+- [0:46, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: COMBUSKEN:17 VULPIX:13. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: COMBUSKEN:17 VULPIX:14.
+- [0:48, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1 (Stone, Roxanne) won with Combusken L17 Low Sweep (Geodude/Nosepass/Amaura). Party: Combusken L17 (Fire/Fighting), Vulpix L14. Have TM06 Rock Tomb. Next story: Team Aqua stole Devon's goods, chase thief east on Route 116. Only 2 Pokémon; need more Fire catches (Growlithe, Vulpix, Ponyta, Magmar-line etc.) before Brawly/Wattson. Note: PC box UI was not reachable easily in Rustboro Center (A on the machine opened the region map instead).
+- [1:02, 1 badges, Route104_MrBrineysHouse] [0:49 resumed session, 1 badge, Route104_MrBrineysHouse] Took over run. Party: Combusken L19 (Fire/Fighting), Vulpix L17. Only 2 Pokemon, need fire types for team of six. Next: Briney sails to Dewford for Brawly.
+- [1:08, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: COMBUSKEN:20 VULPIX:18. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:10, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18. Party: COMBUSKEN:21 VULPIX:18.
+- [1:10, 1 badges, DewfordTown_PokemonCenter_1F] [Dewford] Lost to Brawly (Meditite16, Hawlucha16, Machop15, Makuhita18) with Combusken L20 + Vulpix L18 only. Need more team members (fire types) and levels before retry. Fire is neutral vs Fighting. Plan: find fire types (Route 111/112 area?) and train on Route 106.
+- [1:18, 1 badges, Route104] [Route104] Wild Vulpix fainted (fire vs fire = ineffective; Quick Attack works best). Lesson: weaken wild fire types with Quick Attack/Normal moves and keep HP above 1/3 before throwing balls. Fire-type wilds so far: Vulpix, Growlithe on Route 104. Route 107/106 have no grass. Route 108/111 need Surf/Rock Smash.
+- [1:20, 1 badges, Route104] (auto) Caught: GROWLITHE:16. Party: COMBUSKEN:22 VULPIX:19 GROWLITHE:16.
+- [1:20, 1 badges, Route104] Caught Growlithe L16 on Route104. Team: Combusken L22, Vulpix L19, Growlithe L16. Plan: train a bit, find more fire/flying/water/ground types, then retry Brawly (Fighting team: Meditite, Hawlucha, Machop, Makuhita).
+- [1:30, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: VULPIX:20 GROWLITHE:17 COMBUSKEN:23. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:31, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:31, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: VULPIX:20 GROWLITHE:17 COMBUSKEN:23.
+- [1:32, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 (Knuckle, Brawly) won with Combusken L23 carrying; Vulpix and Growlithe fainted. Got TM44 Bulk Up. Team: Combusken L23, Vulpix L20, Growlithe L17. Next: Mauville/Wattson route, keep catching fire types, need 6 fire types.
+- [1:34, 2 badges, GraniteCave_StevensRoom] (auto) Caught: BRAIXEN:19. Party: VULPIX:20 GROWLITHE:18 COMBUSKEN:24 BRAIXEN:19.
