@@ -5,7 +5,9 @@
 #include "palette.h"
 #include "sound.h"
 #include "task.h"
+#include "trig.h"
 #include "constants/battle_anim.h"
+#include "constants/monotype_anim.h"
 #include "constants/rgb.h"
 #include "constants/songs.h"
 
@@ -666,7 +668,7 @@ void AnimTask_MonotypeSquashMon(u8 taskId)
 {
     enum BattlerId battler;
 
-    if (!GetRockTarget(gBattleAnimArgs[0], &battler))
+    if (!GetRockTarget(gBattleAnimArgs[0], &battler) || GetAnimBattlerSpriteId(gBattleAnimArgs[0]) == SPRITE_NONE)
     {
         DestroyAnimVisualTask(taskId);
         return;
@@ -674,4 +676,765 @@ void AnimTask_MonotypeSquashMon(u8 taskId)
     PrepareAffineAnimInTaskData(&gTasks[taskId], GetAnimBattlerSpriteId(gBattleAnimArgs[0]),
                                 gBattleAnimArgs[1] == 0 ? sAffineAnim_Squeeze : sAffineAnim_Flatten);
     gTasks[taskId].func = AnimTask_MonotypeSquashStep;
+}
+
+// Contact and slash moves
+
+// Take Down, Aerial Ace, Night Slash, Air Slash, Brick Break and Acrobatics. The game's own pictures, recoloured
+// and scaled here; the battlers are moved, flashed and squeezed. No new art.
+
+// A battler's way through a move: each step goes from where the last one ended to (x, y) in so many frames,
+// shaking sideways by `shake` pixels. For the user, x counts in 64ths of the way to the target; for the target, x is
+// pixels away from the user. A back sprite never goes up: its cut edge would show.
+struct MonotypeMonKey
+{
+    u8 frames;
+    s8 x;
+    s8 y;
+    u8 shake;
+};
+
+static const struct MonotypeMonKey sTakeDownUser[] =
+{
+    { 8, -13,  0, 0}, // draws back
+    { 9, -14,  0, 2}, // and trembles
+    { 5,  64,  0, 0}, // the charge
+    { 6,  64,  0, 0},
+    { 8,  20, -12, 0}, // thrown back by its own blow
+    { 4,  18,  0, 4},
+    { 8,  18,  0, 1},
+    { 8,   0,  0, 0},
+    {0},
+};
+static const struct MonotypeMonKey sTakeDownFoe[] =
+{
+    {22,  0,  0, 0},
+    { 3, 24, -8, 0},
+    { 5, 26, -6, 5},
+    { 6, 20,  0, 4},
+    { 8, 16,  0, 2},
+    {10,  0,  0, 0},
+    {0},
+};
+static const struct MonotypeMonKey sNightSlashFoe[] =
+{
+    { 9,  0,  0, 0},
+    {10,  0,  0, 3}, // first claws
+    {10,  0,  0, 3}, // second
+    { 9,  0,  0, 0}, // nothing moves before the cuts open
+    { 3, 18, -6, 0},
+    { 8, 18, -4, 5},
+    { 8, 10,  0, 2},
+    { 8,  0,  0, 0},
+    {0},
+};
+static const struct MonotypeMonKey sAirSlashFoe[] =
+{
+    {18,  0,  0, 0},
+    { 2,  7,  0, 0},
+    { 6,  4,  0, 2},
+    { 2, 12,  0, 0},
+    { 6,  9,  0, 3},
+    { 3, 24, -6, 0},
+    { 7, 24, -4, 5},
+    { 8, 14,  0, 2},
+    { 8,  0,  0, 0},
+    {0},
+};
+static const struct MonotypeMonKey sAerialAceUserOut[] =
+{
+    { 2, -8,  0, 0},
+    { 4, 56,  0, 0},
+    {0},
+};
+static const struct MonotypeMonKey sAerialAceUserBack[] =
+{
+    { 1, 32,  0, 0},
+    { 5,  0,  0, 0},
+    {0},
+};
+static const struct MonotypeMonKey sAerialAceFoe[] =
+{
+    {10,  0,  0, 0},
+    { 3,  4, 10, 0}, // cut down
+    { 4,  4,  8, 3},
+    { 3, 14, -16, 0}, // and thrown up by the way back
+    { 7, 16, -12, 4},
+    { 6, 10,  4, 2},
+    { 6,  0,  0, 0},
+    {0},
+};
+static const struct MonotypeMonKey sAcrobaticsFoe[] =
+{
+    {23,  0,   0, 0},
+    { 2,  8,  -8, 0}, // hit from below
+    { 8,  2,   0, 2},
+    { 2, -12,  4, 0}, // from beyond
+    { 8, -3,   0, 2},
+    { 2, 10,   6, 0}, // from above the user's side
+    {11,  0,   0, 2},
+    { 3,  0,  12, 0}, // and the drop
+    { 9,  0,  10, 5},
+    { 4,  0,  -4, 0},
+    { 6,  0,   0, 0},
+    {0},
+};
+static const struct MonotypeMonKey sBrickBreakFoe[] =
+{
+    { 5,  0,  0, 0},
+    { 2, 10,  0, 0}, // first jab
+    { 7,  0,  0, 0},
+    { 2, 12,  0, 0}, // second
+    { 6,  0,  0, 0},
+    {22,  0,  0, 0}, // the hand is up
+    { 2,  0, 12, 0},
+    {10,  0, 10, 5},
+    { 6,  4,  4, 2},
+    { 8,  0,  0, 0},
+    {0},
+};
+
+static const struct MonotypeMonKey *const sMonPaths[] =
+{
+    [MONO_TAKE_DOWN_USER]       = sTakeDownUser,
+    [MONO_TAKE_DOWN_FOE]        = sTakeDownFoe,
+    [MONO_NIGHT_SLASH_FOE]      = sNightSlashFoe,
+    [MONO_AIR_SLASH_FOE]        = sAirSlashFoe,
+    [MONO_AERIAL_ACE_USER_OUT]  = sAerialAceUserOut,
+    [MONO_AERIAL_ACE_USER_BACK] = sAerialAceUserBack,
+    [MONO_AERIAL_ACE_FOE]       = sAerialAceFoe,
+    [MONO_ACROBATICS_FOE]       = sAcrobaticsFoe,
+    [MONO_BRICK_BREAK_FOE]      = sBrickBreakFoe,
+};
+
+#define tPath    data[0]
+#define tBattler data[1]
+#define tKey     data[2]
+#define tFrame   data[3]
+#define tFromX   data[4]
+#define tFromY   data[5]
+#define tSprite  data[6]
+
+// How far the user goes to touch the target.
+static void GetReach(s32 *reachX, s32 *reachY)
+{
+    s32 x = GetBattlerSpriteCoord(gBattleAnimTarget, BATTLER_COORD_X_2) - GetBattlerSpriteCoord(gBattleAnimAttacker, BATTLER_COORD_X_2);
+    s32 y = GetBattlerSpriteCoord(gBattleAnimTarget, BATTLER_COORD_Y_PIC_OFFSET) - GetBattlerSpriteCoord(gBattleAnimAttacker, BATTLER_COORD_Y_PIC_OFFSET);
+
+    // A front sprite comes down on its target: further would hide it.
+    if (IsOnPlayerSide(gBattleAnimAttacker))
+        x = min(x - 20, 86);
+    else
+        x = max(x + 32, -72);
+    *reachX = x;
+    *reachY = y > 0 ? y * 2 / 3 : 0;
+}
+
+static void AnimTask_MonotypeMoveMonStep(u8 taskId)
+{
+    s16 *data = gTasks[taskId].data;
+    const struct MonotypeMonKey *key = &sMonPaths[tPath][tKey];
+    struct Sprite *sprite = &gSprites[tSprite];
+    enum BattlerId battler = tBattler == ANIM_ATTACKER ? gBattleAnimAttacker : gBattleAnimTarget;
+    s32 toX, toY, x, y;
+
+    if (key->frames == 0)
+    {
+        sprite->x2 = 0;
+        sprite->y2 = 0;
+        DestroyAnimVisualTask(taskId);
+        return;
+    }
+    if (tBattler == ANIM_ATTACKER)
+    {
+        s32 reachX, reachY;
+
+        GetReach(&reachX, &reachY);
+        toX = reachX * key->x / 64;
+        toY = (key->x > 0 ? reachY * key->x / 64 : 0) + key->y;
+    }
+    else
+    {
+        toX = -DirectionToAttacker() * key->x;
+        toY = key->y;
+    }
+    if (IsOnPlayerSide(battler) && toY < 0)
+        toY = 0;
+
+    tFrame++;
+    x = tFromX + (toX - tFromX) * tFrame / key->frames;
+    y = tFromY + (toY - tFromY) * tFrame / key->frames;
+    if (key->shake)
+        x += (tFrame & 2) ? key->shake : -key->shake;
+    sprite->x2 = x;
+    sprite->y2 = y;
+    if (tFrame >= key->frames)
+    {
+        tFromX = toX;
+        tFromY = toY;
+        tFrame = 0;
+        tKey++;
+    }
+}
+
+// args: ANIM_ATTACKER or ANIM_TARGET, one of the paths above
+void AnimTask_MonotypeMoveMon(u8 taskId)
+{
+    s16 *data = gTasks[taskId].data;
+
+    tBattler = gBattleAnimArgs[0];
+    tPath = gBattleAnimArgs[1];
+    tSprite = GetAnimBattlerSpriteId(gBattleAnimArgs[0]);
+    if (tSprite == SPRITE_NONE) // nobody drawn there, as in a contest
+    {
+        DestroyAnimVisualTask(taskId);
+        return;
+    }
+    tKey = 0;
+    tFrame = 0;
+    tFromX = gSprites[tSprite].x2;
+    tFromY = gSprites[tSprite].y2;
+    gTasks[taskId].func = AnimTask_MonotypeMoveMonStep;
+}
+
+#undef tPath
+#undef tBattler
+#undef tKey
+#undef tFrame
+#undef tFromX
+#undef tFromY
+
+#define tTimer   data[0]
+#define tFrames  data[1]
+#define tTurns   data[2]
+#define tHop     data[3]
+
+// The user turns on its own axis, as a dancer does; a front sprite also hops. The sprite is narrowed and mirrored,
+// never tipped, so that a back sprite's cut edge stays where it is.
+static void AnimTask_MonotypeTwirlStep(u8 taskId)
+{
+    s16 *data = gTasks[taskId].data;
+    s32 cosine;
+
+    tTimer++;
+    if (tTimer >= tFrames)
+    {
+        ResetSpriteRotScale(tSprite);
+        gSprites[tSprite].y2 = 0;
+        DestroyAnimVisualTask(taskId);
+        return;
+    }
+    cosine = Cos((tTimer * 256 * tTurns / tFrames) & 0xFF, 256);
+    if (cosine >= 0 && cosine < 40)
+        cosine = 40;
+    else if (cosine < 0 && cosine > -40)
+        cosine = -40;
+    SetSpriteRotScale(tSprite, 0x10000 / cosine, 0x100, 0);
+    if (!IsOnPlayerSide(gBattleAnimAttacker))
+        gSprites[tSprite].y2 = -Sin(tTimer * 128 / tFrames, tHop);
+}
+
+// args: frames, turns, height of the hop
+void AnimTask_MonotypeTwirl(u8 taskId)
+{
+    s16 *data = gTasks[taskId].data;
+
+    tTimer = 0;
+    tFrames = gBattleAnimArgs[0];
+    tTurns = gBattleAnimArgs[1];
+    tHop = gBattleAnimArgs[2];
+    tSprite = GetAnimBattlerSpriteId(ANIM_ATTACKER);
+    if (tSprite == SPRITE_NONE)
+    {
+        DestroyAnimVisualTask(taskId);
+        return;
+    }
+    PrepareBattlerSpriteForRotScale(tSprite, ST_OAM_OBJ_NORMAL);
+    gTasks[taskId].func = AnimTask_MonotypeTwirlStep;
+}
+
+#undef tTimer
+#undef tFrames
+#undef tTurns
+#undef tHop
+#undef tSprite
+
+// Pictures: cut here out of the game's sheets by frame.
+static const union AnimCmd sAnim_MonoStill[] = {ANIMCMD_FRAME(0, 1), ANIMCMD_END};
+static const union AnimCmd *const sAnims_MonoStill[] = {sAnim_MonoStill};
+// The long line at the foot of the speed lines' picture.
+static const struct OamData sOamMonoLine = {.shape = SPRITE_SHAPE(32x8), .size = SPRITE_SIZE(32x8)};
+static const union AnimCmd sAnim_MonoLine[] = {ANIMCMD_FRAME(12, 1), ANIMCMD_END};
+static const union AnimCmd *const sAnims_MonoLine[] = {sAnim_MonoLine};
+
+// Claws and the big slash: four pictures of 32x32, from a spark to the whole cut.
+static const union AnimCmd sAnim_MonoClaw[] =
+{
+    ANIMCMD_FRAME(16, 2),
+    ANIMCMD_FRAME(32, 2),
+    ANIMCMD_FRAME(48, 9),
+    ANIMCMD_END,
+};
+static const union AnimCmd *const sAnims_MonoClaw[] = {sAnim_MonoClaw};
+
+static const union AnimCmd sAnim_MonoSlash[] =
+{
+    ANIMCMD_FRAME(16, 3),
+    ANIMCMD_FRAME(32, 6),
+    ANIMCMD_FRAME(48, 5),
+    ANIMCMD_END,
+};
+static const union AnimCmd *const sAnims_MonoSlash[] = {sAnim_MonoSlash};
+
+static const union AnimCmd sAnim_MonoPuff[] =
+{
+    ANIMCMD_FRAME(4, 4),
+    ANIMCMD_FRAME(8, 6),
+    ANIMCMD_FRAME(4, 4),
+    ANIMCMD_FRAME(0, 8),
+    ANIMCMD_END,
+};
+static const union AnimCmd *const sAnims_MonoPuff[] = {sAnim_MonoPuff};
+
+static void AnimMonotypeParticle(struct Sprite *sprite);
+static void AnimMonotypeBlade(struct Sprite *sprite);
+static void AnimMonotypeSwoop(struct Sprite *sprite);
+static void AnimMonotypeChop(struct Sprite *sprite);
+
+#define MONO_TEMPLATE(name, tag, oamData, animTable, func)  \
+    static const struct SpriteTemplate name =               \
+    {                                                       \
+        .tileTag = tag,                                     \
+        .paletteTag = tag,                                  \
+        .oam = &oamData,                                    \
+        .anims = animTable,                                 \
+        .callback = func,                                   \
+    }
+
+MONO_TEMPLATE(sNightClawTemplate, ANIM_TAG_CLAW_SLASH_2, gOamData_AffineDouble_ObjNormal_32x32, sAnims_MonoClaw, AnimMonotypeParticle);
+MONO_TEMPLATE(sAceSlashTemplate, ANIM_TAG_SLASH, gOamData_AffineDouble_ObjNormal_32x32, sAnims_MonoSlash, AnimMonotypeParticle);
+MONO_TEMPLATE(sStreakTemplate, ANIM_TAG_WHITE_STREAK, sOamMonoLine, sAnims_MonoLine, AnimMonotypeParticle);
+MONO_TEMPLATE(sPuffTemplate, ANIM_TAG_SPEED_DUST, gOamData_AffineOff_ObjNormal_16x16, sAnims_MonoPuff, AnimMonotypeParticle);
+MONO_TEMPLATE(sFeatherTemplate, ANIM_TAG_WHITE_FEATHER, gOamData_AffineOff_ObjNormal_32x32, sAnims_MonoStill, AnimMonotypeParticle);
+MONO_TEMPLATE(sBladeGhostTemplate, ANIM_TAG_PSYCHO_CUT, gOamData_AffineDouble_ObjNormal_32x32, sAnims_MonoStill, AnimMonotypeParticle);
+
+const struct SpriteTemplate gMonotypeBladeSpriteTemplate =
+{
+    .tileTag = ANIM_TAG_PSYCHO_CUT,
+    .paletteTag = ANIM_TAG_PSYCHO_CUT,
+    .oam = &gOamData_AffineDouble_ObjNormal_32x32,
+    .anims = sAnims_MonoStill,
+    .callback = AnimMonotypeBlade,
+};
+
+const struct SpriteTemplate gMonotypeSwoopSpriteTemplate =
+{
+    .tileTag = ANIM_TAG_PSYCHO_CUT,
+    .paletteTag = ANIM_TAG_PSYCHO_CUT,
+    .oam = &gOamData_AffineDouble_ObjNormal_32x32,
+    .anims = sAnims_MonoStill,
+    .callback = AnimMonotypeSwoop,
+};
+
+const struct SpriteTemplate gMonotypeChopSpriteTemplate =
+{
+    .tileTag = ANIM_TAG_CHOP,
+    .paletteTag = ANIM_TAG_CHOP,
+    .oam = &gOamData_AffineDouble_ObjNormal_32x32,
+    .anims = sAnims_MonoStill,
+    .callback = AnimMonotypeChop,
+};
+
+// The claws black with a violet edge (the picture's own colours are fire's).
+static const u16 sNightClawPalette[16] =
+{
+    RGB_BLACK, RGB_BLACK, RGB_BLACK, RGB(27, 12, 31), RGB(20, 3, 27), RGB(11, 0, 17), RGB(1, 0, 2), RGB_BLACK,
+    RGB(31, 27, 31),
+};
+// The wind blade, white with a pale blue back.
+static const u16 sWindPalette[16] = {RGB_BLACK, RGB(31, 31, 31), RGB(20, 28, 31), RGB(9, 18, 30)};
+// Aerial Ace's cut: white in the middle, sky blue outside.
+static const u16 sAceSlashPalette[16] =
+{
+    RGB_BLACK, RGB(31, 31, 31), RGB(31, 31, 31), RGB(31, 31, 31), RGB(29, 31, 31), RGB(27, 31, 31), RGB(23, 30, 31),
+    RGB(17, 27, 31), RGB(12, 23, 31), RGB(8, 18, 31), RGB(6, 14, 29), RGB(4, 10, 26), RGB(3, 7, 20),
+};
+// The chopping hand, the colour of the Fighting type.
+static const u16 sChopPalette[16] = {RGB_BLACK, RGB_BLACK, RGB(23, 7, 3), RGB(31, 29, 24)};
+// The small rocks' picture as broken brick.
+static const u16 sBrickPalette[16] =
+{
+    RGB_BLACK, RGB(31, 24, 18), RGB(30, 20, 13), RGB(29, 17, 10), RGB(27, 14, 8), RGB(25, 12, 6), RGB(22, 9, 5),
+    RGB(19, 7, 4), RGB(16, 5, 3), RGB(12, 3, 2), RGB(8, 2, 1),
+};
+
+#define sTimer      data[0]
+#define sLife       data[1]
+#define sVelocityX  data[2] // 16ths of a pixel
+#define sVelocityY  data[3]
+#define sPosX       data[4]
+#define sPosY       data[5]
+#define sGravity    data[6]
+
+// Flies, maybe falls, flickers out.
+static void AnimMonotypeParticle(struct Sprite *sprite)
+{
+    sprite->sVelocityY += sprite->sGravity;
+    sprite->sPosX += sprite->sVelocityX;
+    sprite->sPosY += sprite->sVelocityY;
+    sprite->x = sprite->sPosX / 16;
+    sprite->y = sprite->sPosY / 16;
+    sprite->sTimer++;
+    if (sprite->sTimer > sprite->sLife - 5)
+        sprite->invisible = sprite->sTimer & 1;
+    if (sprite->sTimer >= sprite->sLife)
+        DestroyAnimSprite(sprite);
+}
+
+static struct Sprite *CreateParticle(const struct SpriteTemplate *template, s32 x, s32 y, s32 velocityX, s32 velocityY,
+                                     s32 gravity, u32 life)
+{
+    struct Sprite *sprite = CreateRockSprite(template, x, y, 2);
+
+    if (sprite == NULL)
+        return NULL;
+    sprite->sLife = life;
+    sprite->sVelocityX = velocityX;
+    sprite->sVelocityY = velocityY;
+    sprite->sGravity = gravity;
+    sprite->sPosX = x * 16;
+    sprite->sPosY = y * 16;
+    return sprite;
+}
+
+static void Recolor(struct Sprite *sprite, const u16 *palette)
+{
+    LoadPalette(palette, OBJ_PLTT_ID(sprite->oam.paletteNum), PLTT_SIZE_4BPP);
+}
+
+// Size in percent and a turn in 256ths of a circle; a negative width mirrors the picture.
+static void SizeAndTurn(struct Sprite *sprite, s32 widthPercent, s32 heightPercent, u32 turn)
+{
+    TrySetSpriteRotScale(sprite, TRUE, 0x100 * 100 / widthPercent, 0x100 * 100 / heightPercent, (turn & 0xFF) << 8);
+}
+
+#undef sTimer
+#undef sLife
+#undef sVelocityX
+#undef sVelocityY
+#undef sPosX
+#undef sPosY
+#undef sGravity
+
+static void GetTargetMiddle(s32 *x, s32 *y)
+{
+    *x = GetBattlerSpriteCoord(gBattleAnimTarget, BATTLER_COORD_X_2);
+    *y = GetBattlerSpriteCoord(gBattleAnimTarget, BATTLER_COORD_Y_PIC_OFFSET);
+    // Your own Pokémon's feet are behind the text box: what strikes it strikes higher.
+    if (IsOnPlayerSide(gBattleAnimTarget))
+        *y -= 10;
+}
+
+// Night Slash: three claws at once, side by side, raked across the target.
+// args: 0 from the upper right to the lower left, 1 the other way
+void AnimTask_MonotypeNightClaws(u8 taskId)
+{
+    s32 x, y, i;
+    s32 side = gBattleAnimArgs[0] ? -1 : 1;
+
+    GetTargetMiddle(&x, &y);
+    for (i = -1; i <= 1; i++)
+    {
+        struct Sprite *sprite = CreateParticle(&sNightClawTemplate, x + side * (10 + i * 13), y - 10 + i * 9,
+                                               -side * 24, 24, 0, i == 0 ? 17 : 15);
+
+        if (sprite == NULL)
+            continue;
+        Recolor(sprite, sNightClawPalette);
+        SizeAndTurn(sprite, side * (i == 0 ? 165 : 135), i == 0 ? 190 : 155, side > 0 ? 224 : 32);
+    }
+    DestroyAnimVisualTask(taskId);
+}
+
+// Air Slash: one blade of wind, from the user into the target. It leaves copies behind and cuts where it lands.
+// args: y from the middle of the target, size in percent, frames of flight
+#define sTimer      data[0]
+#define sDuration   data[1]
+#define sStartX     data[2]
+#define sStartY     data[3]
+#define sEndX       data[4]
+#define sEndY       data[5]
+#define sSize       data[6]
+#define sTurn       data[7]
+
+static void AnimMonotypeBlade(struct Sprite *sprite)
+{
+    s32 t;
+
+    if (sprite->sDuration == 0)
+    {
+        sprite->sSize = gBattleAnimArgs[1];
+        sprite->sDuration = gBattleAnimArgs[2];
+        sprite->sStartX = GetBattlerSpriteCoord(gBattleAnimAttacker, BATTLER_COORD_X_2) - DirectionToAttacker() * 20;
+        sprite->sStartY = GetBattlerSpriteCoord(gBattleAnimAttacker, BATTLER_COORD_Y_PIC_OFFSET) - 8;
+        sprite->sEndX = GetBattlerSpriteCoord(gBattleAnimTarget, BATTLER_COORD_X_2);
+        sprite->sEndY = GetBattlerSpriteCoord(gBattleAnimTarget, BATTLER_COORD_Y_PIC_OFFSET) + gBattleAnimArgs[0];
+        // The crescent's picture bulges upwards: turn the bulge the way it flies.
+        sprite->sTurn = IsOnPlayerSide(gBattleAnimAttacker) ? 208 : 80;
+        sprite->x = sprite->sStartX;
+        sprite->y = sprite->sStartY;
+        sprite->oam.priority = ROCK_OAM_PRIORITY;
+        sprite->subpriority = 2;
+        Recolor(sprite, sWindPalette);
+        SizeAndTurn(sprite, sprite->sSize, sprite->sSize, sprite->sTurn);
+        return;
+    }
+
+    t = ++sprite->sTimer;
+    sprite->x = sprite->sStartX + (sprite->sEndX - sprite->sStartX) * t / sprite->sDuration;
+    sprite->y = sprite->sStartY + (sprite->sEndY - sprite->sStartY) * t / sprite->sDuration;
+    if ((t & 1) == 0 && t < sprite->sDuration)
+    {
+        struct Sprite *ghost = CreateParticle(&sBladeGhostTemplate, sprite->x, sprite->y, 0, 0, 0, 7);
+
+        if (ghost != NULL)
+        {
+            ghost->subpriority = 3;
+            SizeAndTurn(ghost, sprite->sSize * 3 / 4, sprite->sSize / 2, sprite->sTurn);
+        }
+    }
+    if (t >= sprite->sDuration)
+    {
+        CreateHitSplat(sprite->x, sprite->y, sprite->sSize > 170 ? 0 : 2);
+        DestroyAnimSprite(sprite);
+    }
+}
+
+#undef sTimer
+#undef sDuration
+#undef sStartX
+#undef sStartY
+#undef sEndX
+#undef sEndY
+#undef sSize
+#undef sTurn
+
+// Aerial Ace: one great cut, down (0) or back up (1): the two make a V with the target in it.
+void AnimTask_MonotypeAceSlash(u8 taskId)
+{
+    s32 x, y, direction;
+    struct Sprite *sprite;
+    bool32 up = gBattleAnimArgs[0];
+
+    GetTargetMiddle(&x, &y);
+    direction = -DirectionToAttacker(); // the way the user flies
+    sprite = CreateParticle(&sAceSlashTemplate, x + direction * (up ? 10 : -14), y + (up ? -2 : -6),
+                            direction * 48, up ? -48 : 48, 0, 16);
+    if (sprite != NULL)
+    {
+        Recolor(sprite, sAceSlashPalette);
+        // The picture's cut runs from the upper right to the lower left.
+        SizeAndTurn(sprite, (up == (direction > 0)) ? 200 : -200, 200, 0);
+    }
+    DestroyAnimVisualTask(taskId);
+}
+
+// Speed lines across the field, the way the user flies.
+void AnimTask_MonotypeSpeedLines(u8 taskId)
+{
+    static const u8 sHeights[] = {24, 76, 44, 96, 12, 60, 88, 32};
+    s32 time = gTasks[taskId].data[0]++;
+
+    if (time == 0)
+        gTasks[taskId].data[1] = gBattleAnimArgs[0];
+    if ((time & 1) == 0)
+    {
+        s32 direction = -DirectionToAttacker();
+
+        CreateParticle(&sStreakTemplate, direction > 0 ? -16 : 256, sHeights[(time / 2) % ARRAY_COUNT(sHeights)],
+                       direction * 22 * 16, 0, 0, 16);
+    }
+    if (time >= gTasks[taskId].data[1])
+        DestroyAnimVisualTask(taskId);
+}
+
+// Feathers knocked loose round the target.
+void AnimTask_MonotypeFeathers(u8 taskId)
+{
+    static const s8 sFeathers[][2] = {{-58, -34}, {50, -52}, {-30, -64}, {62, -14}};
+    s32 x, y;
+    u32 i;
+
+    GetTargetMiddle(&x, &y);
+    for (i = 0; i < ARRAY_COUNT(sFeathers); i++)
+    {
+        struct Sprite *sprite = CreateParticle(&sFeatherTemplate, x, y, sFeathers[i][0], sFeathers[i][1], 4, 13);
+
+        if (sprite != NULL)
+            sprite->hFlip = sFeathers[i][0] < 0;
+    }
+    DestroyAnimVisualTask(taskId);
+}
+
+// Dust kicked up at a battler's feet. args: ANIM_ATTACKER or ANIM_TARGET
+void AnimTask_MonotypeDust(u8 taskId)
+{
+    enum BattlerId battler = gBattleAnimArgs[0] == ANIM_ATTACKER ? gBattleAnimAttacker : gBattleAnimTarget;
+    s32 x = GetBattlerSpriteCoord(battler, BATTLER_COORD_X_2);
+    s32 y = min(GetBattlerSpriteCoordAttr(battler, BATTLER_COORD_ATTR_BOTTOM), 104);
+    s32 i;
+
+    for (i = -3; i <= 3; i++)
+    {
+        if (i != 0)
+            CreateParticle(&sPuffTemplate, x + i * 8, y - 2 * (i & 1), i * 20, -10 - (i & 1) * 8, 1, 20);
+    }
+    DestroyAnimVisualTask(taskId);
+}
+
+// Acrobatics: a spinning blade of air that loops round and strikes, leaving puffs along its curve.
+// args: which loop
+#define sTimer      data[0]
+#define sPath       data[1]
+#define sState      data[2]
+
+#define SWOOP_FRAMES 10
+
+static void AnimMonotypeSwoop(struct Sprite *sprite)
+{
+    // From, round, to: pixels from the middle of the target, x counted away from the user.
+    static const s8 sLoops[][6] =
+    {
+        {-96,  30,  -20,  70,   -8,  12},
+        { 60, -10,   40, -74,    8,  -6},
+        {-90, -20,  -10, -80,  -10,  -4},
+        { -8, -90,   56, -76,    0,   4},
+    };
+    const s8 *loop;
+    s32 x, y, away, t, u, v;
+
+    if (sprite->sState == 0)
+    {
+        sprite->sPath = gBattleAnimArgs[0];
+        sprite->sState = 1;
+        sprite->oam.priority = ROCK_OAM_PRIORITY;
+        sprite->subpriority = 2;
+        sprite->invisible = TRUE;
+        return;
+    }
+    loop = sLoops[sprite->sPath];
+    GetTargetMiddle(&x, &y);
+    away = -DirectionToAttacker();
+    t = ++sprite->sTimer;
+    u = t * 256 / SWOOP_FRAMES;
+    v = 256 - u;
+    sprite->x = x + away * ((v * v * loop[0] + 2 * u * v * loop[2] + u * u * loop[4]) >> 16);
+    sprite->y = y + ((v * v * loop[1] + 2 * u * v * loop[3] + u * u * loop[5]) >> 16);
+    sprite->invisible = FALSE;
+    Recolor(sprite, sWindPalette);
+    SizeAndTurn(sprite, sprite->sPath == 3 ? 190 : 135, sprite->sPath == 3 ? 190 : 135, t * 40);
+    if (t < SWOOP_FRAMES)
+    {
+        struct Sprite *puff = CreateParticle(&sPuffTemplate, sprite->x, sprite->y, 0, 0, 0, 9);
+
+        if (puff != NULL)
+            puff->subpriority = 3;
+    }
+    else
+    {
+        CreateHitSplat(sprite->x, sprite->y, sprite->sPath == 3 ? 0 : 1);
+        PlaySoundOnTarget(sprite->sPath == 3 ? SE_M_MEGA_KICK2 : SE_M_DOUBLE_SLAP);
+        DestroyAnimSprite(sprite);
+    }
+}
+
+#undef sTimer
+#undef sPath
+#undef sState
+
+// Brick Break: a great hand is raised over the target, shakes there, and comes down.
+// args: frames it is held, frames it stays on the target
+#define sTimer      data[0]
+#define sHold       data[1]
+#define sStay       data[2]
+#define sTopY       data[3]
+#define sHitY       data[4]
+
+#define CHOP_FALL_FRAMES 4
+
+static void AnimMonotypeChop(struct Sprite *sprite)
+{
+    s32 t, x, y, direction;
+
+    if (sprite->sHold == 0)
+    {
+        sprite->sHold = gBattleAnimArgs[0];
+        sprite->sStay = gBattleAnimArgs[1];
+        GetTargetMiddle(&x, &y);
+        direction = -DirectionToAttacker();
+        sprite->x = x - direction * 6;
+        sprite->sTopY = max(y - 44, 30);
+        sprite->sHitY = y - 6;
+        sprite->y = sprite->sTopY;
+        sprite->oam.priority = ROCK_OAM_PRIORITY;
+        sprite->subpriority = 2;
+        Recolor(sprite, sChopPalette);
+        SizeAndTurn(sprite, direction * 110, 110, 0);
+        return;
+    }
+
+    direction = -DirectionToAttacker();
+    t = ++sprite->sTimer;
+    if (t <= sprite->sHold)
+    {
+        // Grows while it is raised, then trembles.
+        s32 size = t < 12 ? 110 + t * 8 : 200;
+
+        SizeAndTurn(sprite, direction * size, size, direction * (t < 12 ? -t * 3 : -36));
+        sprite->x2 = t > 12 ? ((t & 2) ? 1 : -1) : 0;
+    }
+    else if (t <= sprite->sHold + CHOP_FALL_FRAMES)
+    {
+        s32 step = t - sprite->sHold;
+
+        sprite->x2 = 0;
+        sprite->y = sprite->sTopY + (sprite->sHitY - sprite->sTopY) * step * step / (CHOP_FALL_FRAMES * CHOP_FALL_FRAMES);
+        SizeAndTurn(sprite, direction * 200, 200, direction * (-36 + step * 12));
+    }
+    else
+    {
+        sprite->sTimer = t;
+        if (t > sprite->sHold + CHOP_FALL_FRAMES + sprite->sStay - 6)
+            sprite->invisible = t & 1;
+        if (t >= sprite->sHold + CHOP_FALL_FRAMES + sprite->sStay)
+            DestroyAnimSprite(sprite);
+    }
+}
+
+#undef sTimer
+#undef sHold
+#undef sStay
+#undef sTopY
+#undef sHitY
+
+// Broken brick bursts out of the target.
+void AnimTask_MonotypeBricks(u8 taskId)
+{
+    static const s8 sPieces[][3] = // velocity x, velocity y (16ths), size
+    {
+        {-56, -40, 1}, { 56, -44, 1}, {-32, -72, 2}, { 34, -68, 2}, {-68, -12, 2},
+        { 68, -16, 2}, {-14, -84, 3}, { 16, -80, 3}, {-44, -58, 3}, { 46, -56, 3},
+    };
+    s32 x, y;
+    u32 i;
+
+    GetTargetMiddle(&x, &y);
+    for (i = 0; i < ARRAY_COUNT(sPieces); i++)
+    {
+        struct Sprite *shard = CreateRockShard(x + sPieces[i][0] / 6, y - 4, sPieces[i][0], sPieces[i][1], sPieces[i][2]);
+
+        if (shard != NULL)
+            Recolor(shard, sBrickPalette);
+    }
+    DestroyAnimVisualTask(taskId);
 }

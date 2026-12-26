@@ -22,3 +22,16 @@ B. Keep the sky, shorten the fades, put hit splashes and target shake on the sla
 Show each alternative to the owner as a sheet and GIF next to today's (`uv run tests/play/anim_sheet.py MOVE`, both sides). Script only (`app/data/battle_anim_scripts.s`), no new art, sounds or C code; end every blend and background as it started. Nothing is changed in the game before the owner picks.
 
 ## Log
+
+- Proposal on branch `t/ANI-011`, **not to be merged without the owner's yes**. The user spins on the spot and is
+  gone; a tumbling crescent of air loops into the foe three times, leaving a curl of puffs, each with a splat and a
+  knock; a great one drops from above (white flash, flattened, feathers, dust); the user spins back in.
+- Frames: 359 before, 263 now; foe side 391 before, 297 now.
+- Weak: the user itself does not somersault (a back sprite turned over shows its cut edge): the spin and the looping
+  crescent stand for the flips. The crescent is the shape Air Slash uses, told apart by the looping path.
+- Not script only: sprites and tasks are in `app/src/monotype/battle_anim.c` (block "Contact and slash moves"),
+  the game's own pictures, recoloured and scaled in code; no new art or sounds. Looked at: sheets before and after,
+  both sides, Dragonite and Ampharos only. Not looked at: doubles by eye (only the leak tests), contests, other
+  backgrounds, other back sprites. Not heard. Pictures in the session's `r2/aniA/`; side by side `ani-acrobatics.gif`.
+- Checks for the batch: "Move Animations" tests narrowed to the six moves and switched on, 11/11 (narrowing
+  reverted); smoke 55/55; docs check 0 missing; full `make check -j4` exit 0, 5747 passed of 6185, none failed.
