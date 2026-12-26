@@ -15,3 +15,24 @@
 - [1:29, 2 badges, GraniteCave_StevensRoom] [1:30, 2 badges, GraniteCave_StevensRoom] Delivered Mr Stone's letter to Steven; got TM55 Poison Jab. Team: Ekans L19, Nidorina L20, Mareanie L20 (only 3 members, need more poison catches). Next: heal, catch poison types, then Mauville/Petalburg gyms.
 - [1:30, 2 badges, PetalburgCity_Gym] [1:31, 2 badges, PetalburgCity_Gym] Norman says gym doors open at 4 badges, so skip him for now. Next gym plan: Wattson (Mauville) then Flannery (Lavaridge). Still need more poison catches (team of 3).
 - [1:46, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: SLOWBRO_GALAR:15 SPOINK:15 ALAKAZAM:17. Party: ARBOK:22 NIDORINA:22 MAREANIE:22.
+- [1:50, 2 badges, SlateportCity_PokemonCenter_1F] [1:50, 2 badges, Route110] Beat MAY rival on Route 110 (Slowbro/Spoink/Alakazam). Got Dowsing Machine and ¥1200. Team: Arbok L23, Nidorina L23 (fainted, healing), Mareanie L23. Next: heal, catch more poison types (team of 3), then Wattson in Mauville.
+- [1:51, 2 badges, Route110] (auto) Caught: ODDISH:20. Party: ARBOK:24 NIDORINA:23 MAREANIE:23 ODDISH:20.
+- [2:08, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GLOOM:25 NIDORINA:26 MAREANIE:25 ARBOK:26. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:11, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:11, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GLOOM:25 NIDORINA:26 MAREANIE:26 ARBOK:27.
+- [2:12, 3 badges, MauvilleCity_Gym] [2:10, 3 badges, MauvilleCity_Gym] Beat Wattson (Dynamo Badge), got TM41 Volt Switch. Team: Arbok L26, Nidorina L26, Mareanie L25, Gloom L25. Next: Toxicroak guardian at Petalburg Woods, Totem Den on Route 118 (3 badges), then Flannery in Lavaridge. Need 2 more poison-type catches.
+- [2:15, 3 badges, PetalburgWoods] (auto) Caught: TOXICROAK:26. Party: GLOOM:26 NIDORINA:26 MAREANIE:26 ARBOK:27 TOXICROAK:26.
+- [2:16, 3 badges, RustboroCity_PokemonCenter_1F] Run resumed at 2:16 playtime, 3 badges (Stone, Knuckle, Dynamo). Team: Gloom L26, Nidorina L26, Mareanie L26, Arbok L27, Toxicroak L26. Healing at Petalburg Woods, then heading toward Lavaridge via Fiery Path / Fallarbor (Team Magma blocking).
+- [2:47, 3 badges, Route114] (auto) Caught: VENONAT:26. Party: ARBOK:30 NIDORINA:29 MAREANIE:29 GLOOM:29 TOXICROAK:28 VENONAT:26.
+- [2:48, 3 badges, FallarborTown_PokemonCenter_1F] Caught VENONAT L26 on Route 114 (6 members now: Arbok, Nidorina, Mareanie, Gloom, Toxicroak, Venonat). Heading to Meteor Falls / Lavaridge for Flannery. Need 4 badges to open Petalburg gym doors per Norman.
+- [3:00, 3 badges, MeteorFalls_1F_1R] (auto) Caught: DUSTOX:27. Party: ARBOK:31 NIDORINA:30 MAREANIE:29 GLOOM:30 TOXICROAK:29 VENONAT:26.
+- [3:23, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GLOOM:31 NIDORINA:31 MAREANIE:31 VENONAT:28 TOXICROAK:30 ARBOK:32. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
+- [3:27, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:27, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GLOOM:31 NIDORINA:32 MAREANIE:31 VENONAT:28 TOXICROAK:31 ARBOK:33.
+- [3:28, 4 badges, LavaridgeTown_PokemonCenter_1F] [~3:25, 4 badges, LavaridgeTown] Beat Maxie at Mt Chimney top (auto, won). Beat Flannery (Heat Badge, TM99 Overheat). Team: Arbok L32, Nidorina L31, Mareanie L31, Gloom L31, Toxicroak L30, Venonat L28. Flannery nearly wiped the team (5 fainted), so heal before the next gym. Next: Norman in Petalburg (4 badges opens the gym doors per Norman), then Winona/Fortree, Sootopolis etc.
+- [3:37, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: ARBOK:33 NIDORINA:33 MAREANIE:31 VENONAT:29 TOXICROAK:31 GLOOM:32. Theirs: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:41, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34. Party: ARBOK:34 NIDORINA:34 MAREANIE:32 VENONAT:30 TOXICROAK:33 GLOOM:33.
+- [3:42, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: ARBOK:34 NIDORINA:34 MAREANIE:32 VENONAT:30 TOXICROAK:33 GLOOM:33. Theirs: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:44, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: ARBOK:34 NIDORINA:34 MAREANIE:32 VENONAT:30 TOXICROAK:33 GLOOM:33. Theirs: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:46, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34. Party: ARBOK:34 NIDORINA:34 MAREANIE:33 VENONAT:30 TOXICROAK:33 GLOOM:33.
+- [3:47, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 3. Party: TOXICROAK:33 NIDORINA:34 MAREANIE:33 VENONAT:30 ARBOK:34 GLOOM:33. Theirs: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34.
