@@ -1,34 +1,42 @@
-# Agent reports, Dec 26 11:52
+# Agent reports, Dec 26 12:07
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (0)
+## Bugs (1)
 
-## Issues (2)
+### dark-average-2-r3x54 (8 badges, playing)
+- **7:44 SkyPillar_3F**: During a long walk (go to SkyPillar_Top, Route 107/108 trainer gauntlet) the message "Sharpedo has Mega Evolved into Mega Sharpedo!" printed 11 times in a row, and Sharpedo was already mega from earlier. Only cosmetic as far as I saw, but the message spam is odd.
 
-### dark-average-0-r3x54 (6 badges, playing)
+## Issues (3)
+
+### dark-average-0-r3x54 (7 badges, playing)
 - **2:30 PetalburgCity_PokemonCenter_1F**: May's Lucario (L21, Fighting/Steel) on Route 110 one-shots every Dark-type at L23-27 with Aura Sphere (Dark is 0.5x on Fighting/Steel, and our Fighting-weak Dark mons get 2x). Three losses in a row for a Dark monotype with no Fire or Ground answer before Houndour evolves; the rival fight is a hard wall for this type.
 - **6:12 FortreeCity_PokemonCenter_1F**: Train on Route 120: the lead Thievul (L46) went down to 1/141 HP although train stops 'under half HP'; it only stopped after the HP was at 1. Also, a monotype Dark team has no Electric or Rock TM it can learn (Volt Switch, Rock Tomb refused by all six), which makes Winona's all-Flying gym very hard to answer.
 
+### dark-average-2-r3x54 (8 badges, playing)
+- **7:54 SootopolisCity**: On the top floor of the Sky Pillar, a sleeping Yveltal (the Dark-type legendary) is in view at the centre. Walking up to it: it 'set off' and vanished with no battle, no chance to catch, and no message saying where it went. Would be clearer if it either started a battle or the game said it flew away.
+
 ## Ideas (0)
 
-## Reviews (17)
+## Reviews (20)
 
-### dark-average-0-r3x54 (6 badges, playing)
+### dark-average-0-r3x54 (7 badges, playing)
 - **0:49 RustboroCity_Gym**: 6/10. Early game is fun for a Dark-only run: catching Nickit and Purrloin on Route 104 felt rewarding, and Mud Shot from Karen's TM05 was a timely fix against Roxanne's rock team. The Dark roster is thin early, so the team was only three Pokémon at the Gym and grinding wild fights on Route 104 wore the party down fast (Houndour and Purrloin both fainted from ordinary wild battles at L13-14). Roxanne went down cleanly to Houndour with Mud Shot, but my team felt only just enough for a Gym leader; more early Dark catches would make the first Gym feel less like a coin flip.
 - **1:54 DewfordTown_Gym**: 8/10: Badge 2 (Knuckle) went well with an all-Dark team; the Brawly fight felt earned after two earlier losses. Dark types are fun to play and the Thievul/Mightyena/Liepard/Houndour lineup looks good. Dull parts: long Route 104 and cave grinding with few Balls, and early Dark catches are sparse. The team felt powerful enough once around level 20-23, but the Fighting-type gyms are rough for a Dark team.
 - **2:53 MauvilleCity_Gym**: 8/10 for the Dark-monotype run so far: Dark types are fun to build around (Thievul's Thief and Knock Off, Houndoom's Incinerate), and the Mauville gym's door puzzles are a nice touch. The bosses hit hard against a Dark team: Fighting and Bug/Fairy types resist or punish us, so May's Lucario and Makuhita were a wall until a Fire type showed up. Dark types were scarce on Route 104, so catching a balanced Dark team takes a lot of wandering. Wattson's team was easy once Thievul was healed, and the Dynamo Badge's Fly is welcome.
 - **4:01 LavaridgeTown_PokemonCenter_1F**: 6/10 — Badge 4 (Heat) with a Dark-only team: Flannery's Fire team fell to Thievul and Houndoom, but it was a close 19-turn fight where several of my Pokémon fainted, so the gym felt tight rather than satisfying. The Dark-only restriction makes each catch matter, but dark types are scarce on the early routes, so the team is thin. The gym leader's line ("A team of only DARK types! ... That takes spirit!") is a nice acknowledgment of the self-imposed challenge.
 - **4:30 PetalburgCity_WallysHouse**: 8/10 - The Norman fight was the high point: Slaking's Facade and Linoone's Facade hit like trucks, Kecleon changed type mid-fight, and the Yawn/sleep swings made every turn matter, so winning with a patched-together team felt earned. Dragging parts: three losses to Norman on auto mode cost money and time, since auto threw away turns I could have managed. The team felt powerful against normal-type bosses, but being all Dark means many moves are neutral to Normal foes, so raw damage and HP decide fights more than type advantage. Wally's Surf gift and the Balance Badge scene were a nice touch.
 - **6:19 FortreeCity_PokemonCenter_1F**: 6/10 so far, after the Feather Badge: Winona was a hard wall (three losses) because a monotype Dark team has no good answer to an all-Flying team, so it felt like grinding levels more than solving a puzzle. Once the team reached L43-48 the win came from raw levels and Dark moves on Swellow and Pelipper, which was satisfying. Bosses feel strong against a monotype team, and the Route 119 May fight showed the same pattern.
+- **8:03 MossdeepCity_Gym**: 8/10 for the run so far: the Gym fights (Winona, Tate & Liza) are fun, and Dark carries well against Psychic and Flying teams. Winona was a real wall at L42-45 until we levelled up, which felt fair but grindy. The Mossdeep Gym is a Trick House-style maze whose trainers only come into reach one room at a time, so the `go` tool needed many calls to reach the leaders. Our team felt strong against these bosses once levelled, though the story hint where the Team Aqua boss went is vague.
 
-### dark-average-1-r3x54 (6 badges, playing)
+### dark-average-1-r3x54 (7 badges, playing)
 - **1:53 RustboroCity_Gym**: 6/10. Roxanne's Geodude, Amaura and Nosepass hit hard for a team of only Dark types, so I had to grind on Route 116 (Dark resists nothing in the Rock gym), and the first attempt was a clean loss. The wild battles on Route 116 wear the party down quickly, which makes grinding slow and needs repeated Pokémon Center trips. Once leveled, the fight is fun and the Stone Badge reward feels good. A monotype run needs more Dark-type options early (there seem to be few before Rustboro), so the challenge feels more like a grind than a puzzle. The Pokémon Center and Gym heal flow is smooth.
 - **4:45 LavaridgeTown_PokemonCenter_1F**: 8/10 (Heat Badge, Flannery). The Dark-only idea is fun: the team has a clear identity, Dark moves carry most fights, and catching Sableye, Bombirdier and Morpeko adds variety. Mid-game gym leaders feel tough but fair, and the Team Magma/Aqua story keeps the road moving. Against Fighting types like the Machop/Makuhita/Lucario rival, the all-Dark team gets hit hard and needs a Flying or Sableye-type answer; that felt like a real wall. The Flannery fight with a 2-type fire team was a relief after that, and Zoroark evolving mid-run was a nice moment.
 - **5:30 PetalburgCity_WallysHouse**: 8/10 for Badges 1-5 so far: a Dark-only team really feels like its own game, and the Dark types have held up well in most fights, with Zoroark and Murkrow carrying much of it. Norman's team was tough but fair: Dark moves are neutral to Normal, so the fight was a grind (26 turns) rather than a sweep, and we had to heal twice before it. George's Miltank (43 turns, three of my Pokémon fainted) felt more like a slog than a challenge. The Petalburg gym-path trainers are a lot of XP for the level, which made the walk through fun. Surf and Strength handed out in Wally's house is a nice reward.
 - **7:23 FortreeCity_Gym**: 8/10. Beating Winona with a dark-only team was a real fight: after two losses, the win came from switching in fresh Pokémon, using Sucker Punch and Air Slash, and letting Murkrow clean up flyers that resist little of Dark. What was fun: Liepard and Murkrow carrying on after the others fell, and the Exp. Share spreading XP so the bench stayed close in level. What dragged: a dark team has no super-effective hits on flyers, so Winona's six flyers force long grinds and TM buys. Confusing: the battle prompt asked for a replacement for Sableye before I'd chosen anything, and a Super Potion from the bag would not register in battle. The team felt powerful against bosses once it had Fire Fang, Flamethrower, Ice Fang and Air Slash, but the dark-typed roster is thin against Winona's flying coverage.
+- **9:04 MossdeepCity_Gym**: 8/10. The dark-only monotype is a fun constraint: Sableye, Thievul, Zoroark and Murkrow carry real power, and Winona's flyer team felt like a proper wall that needed a rethink (TM63, Fire Fang, Air Slash) rather than brute force. Mossdeep's twins were a satisfying double battle, with Gardevoir, Grumpig, Lunatone and Solrock all going down to Dark and Ghost hits. The grind to level 46+ before Winona dragged a bit, and Grumpig's Confuse Ray plus Shadow Ball chip damage made some turns tense. Overall the team felt powerful against strong bosses once the moves were set, and the reward TMs (Calm Mind, Brave Bird) are welcome.
 
-### dark-average-2-r3x54 (7 badges, playing)
+### dark-average-2-r3x54 (8 badges, playing)
 - **0:26 RustboroCity_Gym**: 6/10. Stone Badge came fast: Roxanne's Geodude, Amaura and Nosepass all fell to Scraggy's Low Kick, which felt good but also too easy for a first gym since the Fighting type does double damage to all three. Fun part was the Scraggy leveling itself through the Exp Share; dragging part was the early route stretch of mostly one-move fights. The team is thin right now (only 2 Pokémon, Dark/Fighting Scraggy and Poochyena), so Dark-only choices feel narrow, and I can't yet say whether they stay strong against bosses that are tougher than Roxanne.
 - **1:22 DewfordTown_Gym**: 6/10. Monotype Dark is a fun, distinct challenge: catching Poochyena, Nickit, Purrloin and Scraggy and watching them evolve (Mightyena, Thievul) gives real attachment, and the route structure gives good wild training. But the team felt weak against Brawly: Dark moves are resisted by Fighting (Assurance, Bite, Snarl all "not very effective"), so the gym was won only with Scraggy's Normal-type Facade, and a Machop's Low Sweep (2x on Dark) one-shot Thievul in two hits. Dark-type trainers' options for Fighting-gym bosses feel thin; more Normal/Dark-neutral options or a Dark TM earlier would help.
 - **2:20 MauvilleCity_PokemonCenter_1F**: 8/10 for this badge. Wattson's gym was a fun, dense fight: his Voltorb, Magneton and Manectric hit hard and the door traps were a good joke. Dark types have no weakness to Electric, so the monotype team felt powerful here, though Fighting and Steel foes like Lucario and Makuhita were the real threat earlier. The 22-turn fight wore out most of the party, which felt tense in a good way.
@@ -36,27 +44,32 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:55 PetalburgCity_WallysHouse**: 8/10. The Dark-only monotype is a fun constraint: Mightyena, Thievul, Scraggy and Mabosstiff carry the fights, and the type chart rewards clever picks (Fighting and Dark moves vs Normal and Psychic). Norman's team (Spinda, Vigoroth, Kecleon, Linoone, Slaking) was beaten with auto in 14 turns, but Slaking and Kecleon make a long fight that felt grindy. Dark-type trainers on the road are mostly easy, so the team feels strong, but the middle of the game asks for a lot of levelling by hand. Dad's gift of Surf right after the Gym was a nice touch.
 - **5:00 FortreeCity_Gym**: 8/10. Winona's six-Pokémon team (Dodrio, Skarmory, Swablu, Tropius, Pelipper, Swellow) was a real fight: 27 turns on auto and four of my six fainted, so the Gym pushes the team hard. Dark moves are neutral against all of them, which made the Flying-type gauntlet a slog rather than an unfair wall. The Weather Institute and Route 119 trainers are good value for XP. Surf and Fly came with the story at the right moments.
 - **6:29 MossdeepCity_Gym**: 8/10 for the Mossdeep twins: a fun, mostly smooth Gym run for a Dark-type monotype. Dark's resistances carried the team through Psychic and Fighting leaders (Espeon, Medicham, Claydol) with little trouble, and the double-battle format made the fights feel livelier. The Hannah/Sylvia pair before the Gym was a good warm-up. The team felt powerful, though the twins' Psychic and Fighting Pokemon hit hard enough that I was down to two or three healthy members at the end. Reaching Mossdeep has been a long slog with lots of backtracking, and the Aqua/Magma hideout sections felt padded.
+- **7:58 SootopolisCity_Gym_1F**: 8/10 — Eight badges in, the Monotype run feels coherent: a Dark team with Mightyena, Thievul, Scrafty and Morpeko carried most fights, and the type coverage (Sucker Punch, Knock Off, Foul Play, Crunch) made Psychic and Ghost bosses feel winnable. Story beats came in a good order (Maxie/Archie finale, Sky Pillar trials, Waterfall gift). The weak spots: the Sky Pillar top's Yveltal vanished with no fight or message, and the quest log lagged behind what had happened. Juan's gym was a fun finish, and his speech about the League wanting three legendaries and four leaders' vouching makes the next goal clear.
 
-## Screens and menus (7)
+## Screens and menus (10)
 
-### dark-average-0-r3x54 (6 badges, playing)
+### dark-average-0-r3x54 (7 badges, playing)
 - **0:49 RustboroCity_Gym**: Start menu (party screen opened from POKéMON): the menu lists POKéDEX, POKéMON, BAG, then "Aaa" (the player's name, meaning the Trainer card), then SAVE and OPTION. The player's name in place of a label "Trainer card" is unclear, and the cursor keeps its last position between openings so a fixed key sequence opens the wrong screen (Bag, then Pokédex). The party card is also very sparse: it shows only HP bars and levels, no status or moves. Change: label the item "TRAINER" or "CARD", and in the party screen show the selected Pokémon's status and HP number larger so it is readable at a glance.
+- **8:03 MossdeepCity_Gym**: The Trick House-style Mossdeep Gym: trainers are invisible until you walk into their room and the `state` list "not beaten here: no way to them from this spot now" does not say where to go. A map hint or a marker for the next room would make this clearer.
 
-### dark-average-1-r3x54 (6 badges, playing)
+### dark-average-1-r3x54 (7 badges, playing)
 - **4:44 LavaridgeTown_Gym_1F**: The PC box screen (Storage System) and the Pokémon Center heal/swap flow are hard to tell apart: after a swap the game says "Nothing changed" when the take_out name is off, and the box lists only show names, not levels or types. A summary of each boxed Pokémon's level and type on the list would save many trips.
 - **5:30 PetalburgCity_WallysHouse**: The Pokémon party screen shows HP only as a bar with no numbers in the summary; it would help to show current/max HP next to each name so you can see at a glance who needs a heal before a gym.
 - **7:23 FortreeCity_Gym**: Battle screen: when a Pokémon faints, the game asks for a replacement with no reminder of the choice, and a Super Potion chosen from the bag in battle reports 'it would have no effect' even on a Pokémon with missing HP; the bag/pokemon menu in battle is not clearly reachable from the battle command. Change: show the list of replacements with HP and let items be used in battle from the bag with the target's HP shown.
+- **9:04 MossdeepCity_Gym**: Trainer card (START > player name): it is readable, but the badge row is cramped and the empty eighth slot shows a tiny "8" that is hard to read; the TIME value (9 05) has no unit, so hours and minutes are unclear. A modern touch would be a Dark-type coloured header bar, the time as "9h 05m", and the badges with their names on hover or a count like "7/8 badges".
 
-### dark-average-2-r3x54 (7 badges, playing)
+### dark-average-2-r3x54 (8 badges, playing)
 - **0:26 RustboroCity_Gym**: Start menu: there is no PokéNav or Map entry, so the map has to be found some other way, and the entry labelled "Aaa" is the player's name (the trainer card) with no hint of what it opens. Suggest a clear "TRAINER" or "CARD" label, and a MAP entry on the start menu, since this is hard to find on a first visit.
 - **1:22 DewfordTown_Gym**: Trainer card screen: clear and readable (badges, money, Pokédex, time all legible). Only confusion: in the START menu the trainer card entry is labelled with the player's name ("Aaa") instead of "TRAINER CARD", so it has to be guessed; label it "TRAINER" or "CARD". Also the card shows money as a ₽ symbol while the rest of the game's text uses ¥ in places.
 - **3:43 LavaridgeTown_Gym_1F**: Party/summary screen: I could not see at a glance which move was about to be replaced when a Pokémon learns a new move during training, and the move that was forgotten (Rock Tomb on Scraggy) was not shown. A clear "Replace which move?" prompt, or a log line naming the forgotten move, would help.
+- **7:58 SootopolisCity_Gym_1F**: The `state` quest line ('Next') lagged behind the story: after reaching the Sky Pillar top it still said 'climb to its top', and after the Sootopolis finale it still said 'talk to them both' after I had. It would help if the quest line updated right after each event, and if the Battle Bag/Pokémon screens had clearer names for the TM/HM pocket.
 
-## Lost, and asked for help (2)
+## Lost, and asked for help (3)
 
-### dark-average-0-r3x54 (6 badges, playing)
+### dark-average-0-r3x54 (7 badges, playing)
 - **7:15 LilycoveCity_PokemonCenter_1F**: Where is the sea cave of Team Aqua's boss beyond Lilycove? I have Surf but do not know which sea route or spot to go to.
 
-### dark-average-2-r3x54 (7 badges, playing)
+### dark-average-2-r3x54 (8 badges, playing)
 - **7:23 RusturfTunnel**: Sky Pillar requires passing three trials (0 of 3). Where are the three trials and what do they ask?
+- **8:07 CaveOfOrigin_B1F**: Quest says Legends: one legendary rests in the Cave of Origin in Sootopolis City, but I am on CaveOfOrigin_B1F and cannot find it or reach CaveOfOrigin_B2F on foot. Where is it and what opens the way?
 

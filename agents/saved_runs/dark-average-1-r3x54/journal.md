@@ -58,3 +58,9 @@
 - [7:22, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LIEPARD:41 MURKROW:43 SABLEYE:40 ZOROARK:45 MIGHTYENA:40 THIEVUL:44.
 - [7:23, 6 badges, FortreeCity_Gym] [7:30, 6 badges, FortreeCity_Gym] Beat WINONA (Feather Badge, TM92 Brave Bird). Won with Liepard (Knock Off, Sucker Punch) falling to Skarmory, then Murkrow Air Slash/Foul Play cleaning up Pelipper and Swablu. Next: story and remaining route/gyms (Mossdeep/Sootopolis area), keep levels up, Brave Bird for Murkrow/Zoroark.
 - [7:59, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [8:59, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: MIGHTYENA:48 MURKROW:49 SABLEYE:46 ZOROARK:50 LIEPARD:47 THIEVUL:51. Theirs: CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52.
+- [9:01, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: MIGHTYENA:48 MURKROW:49 SABLEYE:47 ZOROARK:50 LIEPARD:47 THIEVUL:51. Theirs: CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52.
+- [9:04, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [9:04, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: MIGHTYENA:48 MURKROW:49 SABLEYE:48 ZOROARK:51 LIEPARD:48 THIEVUL:53.
+- [9:05, 7 badges, MossdeepCity_Gym] [Mossdeep Gym, 9:05] Badge 7 (Mind) won vs Tate&Liza. Team: Sableye L48 (Foul Play, Shadow Ball, Knock Off, Power Gem), Thievul L52, Zoroark L51, Murkrow L49, Liepard L47, Mightyena L48. Next: the story (Rustboro Tunnel/Drapion guardian at Route 116 via Karen; Rusturf), then Sootopolis/Victory Road for the 8th badge.
+- [9:13, 7 badges, MossdeepCity_SpaceCenter_2F] Space Center: Steven joined vs Maxie/Tabitha, won (auto). Steven says come see him at home in Mossdeep for a gift. Next: story. Note: party pick screen for ally was confusing (battle started with ally's Sableye/Metang via A presses).

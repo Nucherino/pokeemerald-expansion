@@ -13,7 +13,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 2 | 1.7 | 0.0 | 9.0 |
 | NORMAN | 3 | 2 | 1.7 | 0.3 | 0.0 |
 | WINONA | 3 | 1 | 2.3 | 0.0 | 7.7 |
-| TATE_AND_LIZA | 1 | 1 | 1.0 | -4.0 | 7.0 |
+| TATE_AND_LIZA | 3 | 3 | 1.0 | 0.0 | 6.3 |
+| JUAN | 1 | 1 | 1.0 | -2.0 | 6.0 |
 
 ## dark-average-0-r3x54
 
@@ -53,6 +54,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 3: won** (+4 above; before: 12 wild, 6 trainers, 25 min)
   - THIEVUL:48 LIEPARD:43 THIEVUL:42 HOUNDOOM:40 RATTATA_ALOLA:43 MIGHTYENA:41
   - against DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **TATE_AND_LIZA, try 1: won** (+5 above; before: 9 wild, 57 trainers, 101 min)
+  - THIEVUL:57 LIEPARD:52 HOUNDOOM:48 MIGHTYENA:50 RATTATA_ALOLA:51 THIEVUL:50
+  - against CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
 
 ## dark-average-1-r3x54
 
@@ -83,6 +87,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 3: won** (+0 above; before: 1 wild, 1 trainers, 13 min)
   - LIEPARD:41 MURKROW:42 SABLEYE:40 ZOROARK:44 MIGHTYENA:40 THIEVUL:44
   - against DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **TATE_AND_LIZA, try 1: won** (-1 above; before: 3 wild, 43 trainers, 98 min)
+  - MIGHTYENA:48 MURKROW:49 SABLEYE:47 ZOROARK:50 LIEPARD:47 THIEVUL:51
+  - against CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
 
 ## dark-average-2-r3x54
 
@@ -116,3 +123,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-4 above; before: 7 wild, 33 trainers, 84 min)
   - MORPEKO_FULL_BELLY:47 MIGHTYENA:48 THIEVUL:47 MIGHTYENA:45 MABOSSTIFF:46 SCRAFTY:47
   - against CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: won** (-2 above; before: 6 wild, 42 trainers, 86 min)
+  - SHARPEDO:52 MIGHTYENA:54 THIEVUL:53 MIGHTYENA:51 MORPEKO_FULL_BELLY:52 SCRAFTY:54
+  - against CRAWDAUNT:55 LUDICOLO:55 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
