@@ -84,3 +84,4 @@
 - [11:23, 7 badges, Route110] (auto) Caught: TADBULB:49. Party: MANECTRIC:57 DEDENNE:57 EMOLGA:56 PIKACHU:56 ZEBSTRIKA:58 GALVANTULA:61.
 - [11:43, 7 badges, NewMauville_Entrance] (auto) Caught: EELEKTRIK:49. Party: MANECTRIC:58 DEDENNE:58 EMOLGA:57 PIKACHU:57 ZEBSTRIKA:59 GALVANTULA:62.
 - [11:59, 7 badges, MauvilleCity_PokemonCenter_1F] [take-over, 11:58, 7 badges, NewMauville_Entrance] Party: Zebstrika L59, Dedenne L58, Emolga L57, Pikachu L58, Manectric L59, Galvantula L62. Sky Pillar trials 1 of 3 done. Next: Eelektross guardian in New Mauville (trial 2), then 3rd trial, then Sky Pillar / Wallace.
+- [12:15, 7 badges, Underwater_Route126] (auto) Caught: CHINCHOU:26. Party: ZEBSTRIKA:60 DEDENNE:58 EMOLGA:57 PIKACHU:58 MANECTRIC:59 GALVANTULA:62.
