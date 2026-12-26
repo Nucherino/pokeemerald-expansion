@@ -31,3 +31,18 @@
 - [3:10, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [3:10, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GRANBULL:29 MIME_JR:27 DACHSBUN:28 KIRLIA:26 CLEFAIRY:27 IMPIDIMP:25.
 - [3:11, 3 badges, MauvilleCity_Gym] [3:10, 3 badges, MauvilleCity_Gym] Won Wattson (Dynamo Badge) after 2 losses. Lesson: Steel (Magneton) resists Fairy moves; need Fire/Dark. Granbull Fire Fang was the right answer, I wasted turns on Fairy moves. Clefairy Sing helped. TM41 Volt Switch received. Review and UI filed.
+- [3:11, 3 badges, MauvilleCity_PokemonCenter_1F] [3:11, 3 badges] Healed in Mauville. Won Wattson. Next: follow Magma crew via Fiery Path to Fallarbor, then Meteor Falls. Gym leaders: Granbull (Fire Fang) is key vs steel.
+- [3:37, 3 badges, Route114] (auto) Caught: KLEFKI:28. Party: GRANBULL:32 MIME_JR:30 DACHSBUN:30 CLEFAIRY:30 IMPIDIMP:28 KIRLIA:28.
+- [3:42, 3 badges, MeteorFalls_1F_1R] (auto) Caught: SHIINOTIC:29. Party: GRANBULL:33 MIME_JR:30 DACHSBUN:31 CLEFAIRY:31 IMPIDIMP:28 KIRLIA:28.
+- [4:01, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GRANBULL:35 MIME_JR:32 DACHSBUN:32 CLEFAIRY:32 IMPIDIMP:30 GARDEVOIR:30. Theirs: VULPIX:33 TURTONATOR:34 NUMEL:30 SLUGMA:30 TORKOAL:34.
+- [4:04, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:04, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GRANBULL:35 MIME_JR:32 DACHSBUN:33 CLEFAIRY:33 IMPIDIMP:30 GARDEVOIR:30.
+- [4:05, 4 badges, LavaridgeTown_PokemonCenter_1F] [4:05, 4 badges, Lavaridge] Heat Badge from Flannery (auto-ish, Granbull Rock Tomb via TM06 replaced Draining Kiss). Kirlia evolved to Gardevoir. Team Magma on Mt Chimney: Maxie beaten. Next: Petalburg Gym (Norman). Klefki and Shiinotic are in PC box1 (team full). Note: go() said no route to Lavaridge until Maxie beaten at Mt Chimney summit.
+- [4:09, 4 badges, PetalburgCity_PokemonCenter_1F] [4:09, 4 badges, PetalburgCity_PokemonCenter_1F] Took over run. Party: GRANBULL:36 DACHSBUN:33 MIME_JR:33 CLEFAIRY:34 GARDEVOIR:31 IMPIDIMP:30. Next: Petalburg Gym (Norman, boss) for badge 5.
+- [4:10, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: IMPIDIMP:30 MIME_JR:33 DACHSBUN:33 CLEFAIRY:34 GARDEVOIR:31 GRANBULL:36. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [4:14, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35. Party: IMPIDIMP:30 MIME_JR:33 DACHSBUN:33 CLEFAIRY:35 GARDEVOIR:31 GRANBULL:37.
+- [4:21, 4 badges, Route104] (auto) Caught: MARILL:17. Party: DACHSBUN:34 MIME_JR:34 GARDEVOIR:32 CLEFAIRY:36 IMPIDIMP:31 GRANBULL:38.
+- [4:30, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: GRANBULL:38 MIME_JR:35 GARDEVOIR:33 CLEFAIRY:36 MORGREM:32 DACHSBUN:35. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [4:34, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: GRANBULL:39 MIME_JR:35 GARDEVOIR:33 CLEFAIRY:37 MORGREM:32 DACHSBUN:36. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [4:35, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35. Party: GRANBULL:39 MIME_JR:35 GARDEVOIR:33 CLEFAIRY:37 MORGREM:32 DACHSBUN:36.
+- [4:41, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 3. Party: GRANBULL:39 MIME_JR:36 GARDEVOIR:34 CLEFAIRY:38 MORGREM:33 DACHSBUN:36. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
