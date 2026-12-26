@@ -16,10 +16,10 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 0.0 | 6.3 |
 | JUAN | 3 | 1 | 1.7 | 2.7 | 11.7 |
 | ROXANNE rematch | 2 | 2 | 1.0 | 8.0 | 3.5 |
-| BRAWLY rematch | 1 | 0 | - | - | - |
+| BRAWLY rematch | 1 | 0 | 4.0 | 11.0 | 7.0 |
+| WATTSON rematch | 2 | 2 | 1.0 | 8.0 | 0.0 |
+| FLANNERY rematch | 2 | 0 | 3.0 | 8.5 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 4.0 | 12.0 |
-| FLANNERY rematch | 1 | 0 | 2.0 | 4.0 | 0.0 |
-| WATTSON rematch | 1 | 1 | 1.0 | 5.0 | 0.0 |
 | SIDNEY | 1 | 0 | 3.0 | 2.0 | 2.0 |
 | PHOEBE | 1 | 1 | 1.0 | 2.0 | 0.0 |
 | GLACIA | 1 | 1 | 1.0 | 1.0 | 0.0 |
@@ -82,6 +82,27 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY rematch, try 2: lost** (+11 above; before: 0 wild, 0 trainers, 2 min)
   - TING_LU:55 HOUNDOOM:58 THIEVUL:63 CHIEN_PAO:57 LIEPARD:61 THIEVUL:69
   - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **BRAWLY rematch, try 3: lost** (+11 above; before: 0 wild, 0 trainers, 2 min)
+  - BOMBIRDIER:61 THIEVUL:63 CHIEN_PAO:57 LIEPARD:61 HOUNDOOM:58 THIEVUL:69
+  - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **BRAWLY rematch, try 4: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - BOMBIRDIER:61 THIEVUL:63 CHIEN_PAO:58 LIEPARD:62 HOUNDOOM:59 THIEVUL:69
+  - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **WATTSON rematch, try 1: won** (+11 above; before: 0 wild, 0 trainers, 1 min)
+  - BOMBIRDIER:61 THIEVUL:64 CHIEN_PAO:58 LIEPARD:62 HOUNDOOM:59 THIEVUL:69
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: lost** (+12 above; before: 0 wild, 0 trainers, 1 min)
+  - BOMBIRDIER:61 THIEVUL:65 CHIEN_PAO:58 LIEPARD:63 HOUNDOOM:60 THIEVUL:70
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **FLANNERY rematch, try 2: lost** (+12 above; before: 0 wild, 0 trainers, 1 min)
+  - BOMBIRDIER:61 THIEVUL:65 CHIEN_PAO:59 LIEPARD:64 HOUNDOOM:60 THIEVUL:70
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **FLANNERY rematch, try 3: lost** (+12 above; before: 0 wild, 0 trainers, 3 min)
+  - BOMBIRDIER:61 THIEVUL:66 CHIEN_PAO:59 LIEPARD:64 HOUNDOOM:60 THIEVUL:70
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **FLANNERY rematch, try 4: won** (+13 above; before: 0 wild, 0 trainers, 5 min)
+  - BOMBIRDIER:61 THIEVUL:67 CHIEN_PAO:59 LIEPARD:64 HOUNDOOM:61 THIEVUL:71
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
 
 ## dark-average-1-r3x54
 

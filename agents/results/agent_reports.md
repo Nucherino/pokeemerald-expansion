@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 12:37
+# Agent reports, Dec 26 12:52
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -7,19 +7,20 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### dark-average-2-r3x54 (8 badges, done)
 - **7:44 SkyPillar_3F**: During a long walk (go to SkyPillar_Top, Route 107/108 trainer gauntlet) the message "Sharpedo has Mega Evolved into Mega Sharpedo!" printed 11 times in a row, and Sharpedo was already mega from earlier. Only cosmetic as far as I saw, but the message spam is odd.
 
-## Issues (4)
+## Issues (5)
 
 ### dark-average-0-r3x54 (8 badges, playing)
 - **2:30 PetalburgCity_PokemonCenter_1F**: May's Lucario (L21, Fighting/Steel) on Route 110 one-shots every Dark-type at L23-27 with Aura Sphere (Dark is 0.5x on Fighting/Steel, and our Fighting-weak Dark mons get 2x). Three losses in a row for a Dark monotype with no Fire or Ground answer before Houndour evolves; the rival fight is a hard wall for this type.
 - **6:12 FortreeCity_PokemonCenter_1F**: Train on Route 120: the lead Thievul (L46) went down to 1/141 HP although train stops 'under half HP'; it only stopped after the HP was at 1. Also, a monotype Dark team has no Electric or Rock TM it can learn (Volt Switch, Rock Tomb refused by all six), which makes Winona's all-Flying gym very hard to answer.
 - **10:54 MauvilleCity_PokemonCenter_1F**: Brawly's rematch (Dewford) is brutal for a pure DARK team: Fighting hits Dark types 2x (Dark moves are resisted by Fighting), and Medicham, Mienshao, Machamp and Hitmonlee each KO'd a 170-210 HP Thievul/Chien-Pao/Liepard in one or two Close Combat/Earthquake hits, even at a level 56-62 gap in our favour. Tough but fair as a counter, yet a dark-only team has almost no neutral-or-better answer to Fighting (Brave Bird is not learnable by Thievul, Overheat not by Ting-Lu), so the monotype rule leaves little room to build a counter.
+- **11:08 DewfordTown_Gym**: Brawly rematch is very hard for an all-Dark team: Dark is resisted by Fighting, and Fighting hits every Dark type (incl. Dark/Fire, Dark/Ice) for 2x. Brawly's pure-Fighting team one-shot Liepard (173 HP), Houndoom (185 HP) and Chien-Pao with Close Combat at only Lv56-58. Only Flying (Brave Bird, 2x) and Fairy (Play Rough) hit well. Won at last with Bombirdier lead, then Liepard, Houndoom, Chien-Pao, Thievul. Consider a Flying or Fairy option for Dark players before the rematch, or softer Fighting moves on Brawly.
 
 ### dark-average-2-r3x54 (8 badges, done)
 - **7:54 SootopolisCity**: On the top floor of the Sky Pillar, a sleeping Yveltal (the Dark-type legendary) is in view at the centre. Walking up to it: it 'set off' and vanished with no battle, no chance to catch, and no message saying where it went. Would be clearer if it either started a battle or the game said it flew away.
 
 ## Ideas (0)
 
-## Reviews (24)
+## Reviews (25)
 
 ### dark-average-0-r3x54 (8 badges, playing)
 - **0:49 RustboroCity_Gym**: 6/10. Early game is fun for a Dark-only run: catching Nickit and Purrloin on Route 104 felt rewarding, and Mud Shot from Karen's TM05 was a timely fix against Roxanne's rock team. The Dark roster is thin early, so the team was only three Pokémon at the Gym and grinding wild fights on Route 104 wore the party down fast (Houndour and Purrloin both fainted from ordinary wild battles at L13-14). Roxanne went down cleanly to Houndour with Mud Shot, but my team felt only just enough for a Gym leader; more early Dark catches would make the first Gym feel less like a coin flip.
@@ -30,6 +31,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:19 FortreeCity_PokemonCenter_1F**: 6/10 so far, after the Feather Badge: Winona was a hard wall (three losses) because a monotype Dark team has no good answer to an all-Flying team, so it felt like grinding levels more than solving a puzzle. Once the team reached L43-48 the win came from raw levels and Dark moves on Swellow and Pelipper, which was satisfying. Bosses feel strong against a monotype team, and the Route 119 May fight showed the same pattern.
 - **8:03 MossdeepCity_Gym**: 8/10 for the run so far: the Gym fights (Winona, Tate & Liza) are fun, and Dark carries well against Psychic and Flying teams. Winona was a real wall at L42-45 until we levelled up, which felt fair but grindy. The Mossdeep Gym is a Trick House-style maze whose trainers only come into reach one room at a time, so the `go` tool needed many calls to reach the leaders. Our team felt strong against these bosses once levelled, though the story hint where the Team Aqua boss went is vague.
 - **9:16 SootopolisCity_Gym_1F**: 8/10. The Sootopolis gauntlet is fun: Juan's team (Crawdaunt, Ludicolo, Gorebyss, Whiscash, Walrein, Kingdra) is strong and rewards good type/move play, and Foul Play on a Dark lead felt powerful. The long stretch of trials, Team Magma/Aqua chases and PC juggling was a bit dragging, and swapping party members through the PC after every trial got tedious. My Dark team felt capable against bosses, though Thievul needed several Hyper Potions mid-fight against Walrein's Ice Beam.
+- **11:39 LavaridgeTown_PokemonCenter_1F**: 8/10 so far with 8 badges: the Dark-only monotype team is fun and rewarding once it works, but Flannery's team is a real wall. Full Restore spam on Magcargo and Shell Trap/Hyper Voice on Turtonator meant four attempts, and a Fire leader makes Dark-type teams feel stalled. The fight is winnable with rotation, and Chien-Pao's Icicle Crash felt powerful against Turtonator.
 
 ### dark-average-1-r3x54 (8 badges, playing)
 - **1:53 RustboroCity_Gym**: 6/10. Roxanne's Geodude, Amaura and Nosepass hit hard for a team of only Dark types, so I had to grind on Route 116 (Dark resists nothing in the Rock gym), and the first attempt was a clean loss. The wild battles on Route 116 wear the party down quickly, which makes grinding slow and needs repeated Pokémon Center trips. Once leveled, the fight is fun and the Stone Badge reward feels good. A monotype run needs more Dark-type options early (there seem to be few before Rustboro), so the challenge feels more like a grind than a puzzle. The Pokémon Center and Gym heal flow is smooth.
