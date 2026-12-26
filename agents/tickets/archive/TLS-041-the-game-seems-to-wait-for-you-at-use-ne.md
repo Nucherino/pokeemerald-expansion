@@ -2,7 +2,7 @@
 id: TLS-041
 team: tools
 title: "The game seems to wait for you" at "Use next Pokemon?" and during story scenes
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 52
@@ -19,3 +19,5 @@ After `battle`, answer "Use next Pokemon?" with Yes as `prompt` does for auto, s
 
 ## Log
 - tools lead, all54: counted over the 52 collected runs' session replies and stops.log; no code run.
+- coder: cause. The wild battle's "Use next Pokémon?" box is the battle script's `yesnobox` (no task asks for it), and field scenes longer than 900 silent frames (Maxie waking Groudon, Steven's walk) counted as waiting.
+- coder: done. `advance` reports the box as a Yes/No; the report says `battle` "switch N" sends one in and "run" flees, and both now work from it. A running field script gets 2700 frames. check_play.py: check_faint and check_replies.

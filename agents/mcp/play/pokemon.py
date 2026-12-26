@@ -268,6 +268,16 @@ class ReadsPokemon:
     def controller(self, battler: int) -> str:
         return self.functions.get(self.u32(self.at["gBattlerControllerFuncs"] + 4 * battler) & ~1, "?")
 
+    def held(self, battler: int) -> str:
+        """Why the game won't let this Pokémon switch out: " trapped (Sand Tomb)" and the like, else "". Read off the bits
+        of struct Volatiles (include/pokemon.h), which follow status1: wrapped, wrappedMove, escapePrevention, root."""
+        first, second, _, fourth = struct.unpack("<4I", self.e.read(self.at["gBattleMons"] + battler * self.battle_mon_size + self.bm_status + 4, 16))
+        if fourth >> 2 & 1:
+            return " rooted (Ingrain)"
+        if first >> 21 & 1:
+            return f" trapped ({MOVE_NAMES.get(second & 0x3FF, 'a binding move').replace('_', ' ').title()})"
+        return " trapped (can't switch or run)" if second >> 26 & 1 else ""
+
     def battle_text(self, short: bool = False) -> str:
         """The battle as the screen shows it: your Pokémon in full, the foe's name, level, types and HP bar."""
         count = self.u8(self.at["gBattlersCount"])
@@ -283,7 +293,7 @@ class ReadsPokemon:
             if index % 2:  # the foe: a player sees a bar, not a number
                 lines.append(f"  Foe: {b['name']} Lv{b['level']} [{'/'.join(b['types'])}] HP about {max(1, round(100 * b['hp'] / max(1, b['max_hp'])))}%{self.status_text(b['status'])}")
             else:
-                lines.append(f"  Yours: {b['name']} Lv{b['level']} [{'/'.join(b['types'])}] HP {b['hp']}/{b['max_hp']}{self.status_text(b['status'])}" +
+                lines.append(f"  Yours: {b['name']} Lv{b['level']} [{'/'.join(b['types'])}] HP {b['hp']}/{b['max_hp']}{self.status_text(b['status'])}{self.held(index)}" +
                              ("\n      " + ", ".join(f"{i}. {self.move_text(m, pp).split(' (')[0]} PP {pp}" for i, (m, pp) in enumerate(b["moves"], 1))  # every turn's reply: names only; `state` has the rest
                               if short else "".join(f"\n      {i}. {self.move_text(m, pp)}" for i, (m, pp) in enumerate(b["moves"], 1))))
         return "\n".join(lines)

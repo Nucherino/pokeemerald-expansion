@@ -111,6 +111,9 @@ def check_cable_car() -> None:
             g.e.write(at, bytes([g.u8(at) & ~(1 << flag % 8) | value << flag % 8]))
 
     maxie(False)
+    from play.services import TOWNS
+    visited = g.badge_flag + 8 + TOWNS.index("LAVARIDGE_TOWN")  # not a town to fly to, or `go` flies there (TLS-038)
+    g.e.write(g.save1() + g.flags_at + visited // 8, bytes([g.u8(g.save1() + g.flags_at + visited // 8) & ~(1 << visited % 8)]))
     call("look", "(6, 6) the cable car's attendant")
     call("go", "No way to Lavaridge Town", to="Lavaridge Town")  # it went "round in a loop" between the door and outside
     call("go", "You are on Route112", to="Route 112", fight=False)  # the ride down, saying Yes
@@ -1059,12 +1062,19 @@ def check_switch() -> None:
     no("DRAGONAIR is out already. Can come in: 2. SLIGGOO, 3. NOIBAT", "switch 1")
     call("battle", "What will Sliggoo do?", action="switch 2")
 
+    state("start.ss")  # "Use next Pokémon?" answered No: a flight (it can fail, and then the game asks again)
+    call("go", "You are on Route112", to="Route 112", fight=False)
+    meet_wild(tools, g, run)
+    g.e.write(uncatchable(g, 201) + g.bm_hp, struct.pack("<H", 1))
+    call("battle", "Use next Pokémon?", action="fight 1")
+    reply = tools["battle"](name=run, action="run")
+    assert "You can move" in reply or "Use next Pokémon?" in reply, reply
+
     state("start.ss")  # after a faint, one against one
     call("go", "You are on Route112", to="Route 112", fight=False)
     meet_wild(tools, g, run)
     g.e.write(uncatchable(g, 201) + g.bm_hp, struct.pack("<H", 1))  # MOVE_SANDSTORM takes the last HP
-    call("battle", "Use next", action="fight 1")
-    call("keys", "Able to fight: 2. SLIGGOO", sequence="A", look=False)
+    call("battle", 'Use next Pokémon? battle(action="switch N") sends one in', action="fight 1")  # was "seems to wait" (TLS-041)
     no("That one has fainted. Can come in: 2. SLIGGOO", "switch 1")
     # the send-in line changes with the foe's HP ("Go! X!", "You're in charge, X!"): only the name is expected
     call("battle", "Sliggoo!", action="switch 2")
@@ -1146,6 +1156,87 @@ def check_switch() -> None:
     print("ok: switch refuses the one out and the fainted, sends in the number asked for in STEVEN's tag battle, says when no one is left")
 
 
+def check_replies() -> None:
+    """What a reply says when the game is not waiting on the player, or on a plain screen (TLS-038, 041, 048 to 051),
+    on the cable car's save. The scripted scene is written into a link buffer nothing else uses."""
+    from play.common import CHARS
+    from play.replies import report
+    from play.story import next_step
+    run = "check-replies"
+    tools, call, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
+
+    def scene(script: bytes, text: str = "") -> None:
+        """Start a field script; `{text}` in it stands for the address of a message."""
+        at = g.at["gBlockRecvBuffer"]
+        codes = {char: code for code, char in reversed(list(CHARS.items()))}
+        g.e.write(at + 64, bytes(codes[char] for char in text) + b"\xff")
+        g.e.write(at, script.replace(b"{text}", struct.pack("<I", at + 64)))
+        context = g.at["sGlobalScriptContext"]
+        g.e.write(context + 8, struct.pack("<I", at))  # scriptPtr
+        g.e.write(context + 1, b"\x01")  # SCRIPT_MODE_BYTECODE
+        g.e.write(g.at["sGlobalScriptContextStatus"], b"\x00")
+        g.e.write(g.at["sLockFieldControls"], b"\x01")
+
+    # TLS-041: a scene that says nothing for 25 seconds is played on, not "the game seems to wait for you".
+    scene(bytes([0x69, 0x28]) + struct.pack("<H", 1500) + bytes([0x6B, 0x02]))  # lockall, delay, releaseall, end
+    call("advance", "You can move")
+    # TLS-050: what is said after a fight the automatic battler ends is in the reply.
+    scene(bytes([0x69, 0xB6]) + struct.pack("<HBHHBH", 263, 2, 0, 0, 0, 0)  # setwildbattle: a Lv2 Zigzagoon
+          + bytes([0xB7, 0x0F, 0]) + b"{text}" + bytes([0x09, 4, 0x6B, 0x02]),  # dowildbattle, msgbox
+          "THE SCENE GOES ON AFTER THE FIGHT.")
+    call("advance", "What will")
+    call("battle", '"THE SCENE GOES ON AFTER THE FIGHT."', action="auto")
+
+    # TLS-048: MainCB2 is the title screen too, and the party screen's own line is not part of a flight.
+    assert "move screen" not in report(g, "screen: MainCB2", [])
+    # TLS-038: a far place is flown to first; a call whose time is up says so, and the next one goes on.
+    call("go", "You are on Route112", to="Route 112", fight=False)
+    from play.common import FLAG_IDS
+    number = FLAG_IDS["FLAG_HAS_MATCH_CALL"]  # no phone calls on the way
+    g.e.write(g.save1() + g.flags_at + number // 8, bytes([g.u8(g.save1() + g.flags_at + number // 8) & ~(1 << number % 8)]))
+    seconds, play_tools.CALL_SECONDS = play_tools.CALL_SECONDS, 0
+    call("go", "Still on the way to NORMAN: this call's time is up. Call `go` again.", to="NORMAN", fight=False)
+    play_tools.CALL_SECONDS = seconds
+    reply = tools["go"](name=run, to="NORMAN", fight=False)
+    assert "(Flew to PETALBURG" in reply and "facing them" in reply, reply
+    assert "Do what with" not in reply, reply
+
+    # TLS-051: the battle report says what holds yours in.
+    call("go", "You are on PetalburgCity", to="Petalburg", fight=False)
+    call("go", "You are on Route102", to="Route 102", fight=False)
+    meet_wild(tools, g, run)
+    mine = uncatchable(g, 328)  # MOVE_SAND_TOMB
+    foe = g.at["gBattleMons"] + g.battle_mon_size
+    g.e.write(foe + 2, struct.pack("<H", 1))  # its Attack
+    for _ in range(8):  # it can miss
+        reply = tools["battle"](name=run, action="fight 1")
+        if "trapped (Sand Tomb)" in reply:
+            break
+        g.e.write(mine + g.bm_hp, struct.pack("<H", g.battler(0)["max_hp"]))
+        g.e.write(foe + g.bm_hp, struct.pack("<H", g.battler(1)["max_hp"]))
+    assert "trapped (Sand Tomb)" in reply, reply
+    call("battle", "trapped (Sand Tomb)", action="switch 2")
+
+    # TLS-049: nothing plays on inside `heal`'s refusal in the League, and the beaten Champion is not named as next.
+    g.map_folder = lambda: "EverGrandeCity_ChampionsRoom"
+    g.e.write(g.at["sLockFieldControls"], b"\x01")
+    call("heal", "a scene or a battle is running")
+    from play.common import TRAINER_IDS
+    for number in [*range(g.badge_flag, g.badge_flag + 8), *range(0x4FB, 0x4FF), g.trainer_flags + TRAINER_IDS["WALLACE"]]:
+        at = g.save1() + g.flags_at + number // 8
+        g.e.write(at, bytes([g.u8(at) | 1 << number % 8]))
+    assert "WALLACE is beaten" in next_step(g), next_step(g)
+    del g.map_folder
+    call("stop", "Stopped")
+
+    # TLS-050: a grunt a story script fights is not the name of the one you talk to.
+    museum, pass_ = play_tools.area("SlateportCity_OceanicMuseum_2F").trainers, play_tools.area("JaggedPass").trainers
+    assert not any("CaptStern" in label for label in museum), museum
+    assert "GRUNT_JAGGED_PASS" in pass_.values(), pass_
+    print("ok: scenes play on, their lines are kept, far trips fly first and hand back in time, and replies name no screen, "
+          "trainer or fight that is not there")
+
+
 asyncio.run(main())
 with tempfile.TemporaryDirectory() as folder:  # a copy of the save made at Oldale's Center above (`start` empties its folder)
     check_bag(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
@@ -1167,3 +1258,4 @@ check_muddy_slope()
 check_pictures()
 check_switch()
 check_routes()
+check_replies()

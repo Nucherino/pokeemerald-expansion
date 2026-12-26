@@ -150,7 +150,9 @@ fewest tokens. The user asked whether to rent more machines and whether Sonnet a
 
 ## Traps
 
-- A cloud container cuts tool calls off after 60 seconds (`MCP_TOOL_TIMEOUT`); `playthrough.py` raises it.
+- A cloud container cuts tool calls off after 60 seconds (`MCP_TOOL_TIMEOUT`) and, where it sets
+  `CLAUDE_AUTO_BACKGROUND_TASKS`, moves one that takes 2 minutes to the background, with the next calls stuck behind
+  it. `playthrough.py` changes both for its players (`CLIENT_ENV`); other clients of the tools need the same.
 - Never rebuild the ROM while emulators run. Two emulators and one test at a time is what 4 cores carry well.
 - `check_play.py` takes about 8 minutes, `check_server.py` 1; GitHub runs both on every push.
 - To try a tool: `agents/players/lab.py` (its first lines say how), on a copy of a run whose name ends in `-lab`.

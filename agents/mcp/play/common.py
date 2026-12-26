@@ -67,7 +67,9 @@ def decode(data: bytes) -> str:
 
 
 OUTCOMES = {1: "won", 2: "lost", 3: "drew", 4: "ran", 5: "teleported", 6: "foe fled", 7: "caught"}
-CALL_SECONDS = 240  # fight_trainers and train hand back after this: 30-minute calls (Dec 17) got sessions killed
+# A trip or `train` hands back after this, to be called again: the client moves a call to the background at 120 s and
+# the next ones hang behind it (TLS-038), and 30-minute calls (Dec 17) got sessions killed.
+CALL_SECONDS = 90
 UNTIL_BADGES = int(os.environ.get("PLAY_UNTIL_BADGES", "9"))  # a trial run ends at this many badges (playthrough.py --until)
 ASK_HINTS = os.environ.get("PLAY_HINTS") == "ask"  # the story's hints only through `hint`, which writes down where one was needed
 # Gym Leaders, the League, the rival, Wally and the villains' bosses: `fight_trainers` leaves them to the player.
