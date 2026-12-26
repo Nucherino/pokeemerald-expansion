@@ -1,4 +1,4 @@
-# Agent reports, Dec 25 23:55
+# Agent reports, Dec 26 00:10
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -17,7 +17,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (14)
+## Reviews (15)
 
 ### fire-average-0-all54 (6 badges, playing)
 - **0:54 RustboroCity_Gym**: Score 4 of 5. The Roxanne fight is fun but a hard wall for a fire-only team: Rock Tomb crit one-shot my Charmander at L14, and the fire-vs-rock resistance means you must grind levels first. Grinding on Route 116 was fine until the wild Pokemon fell to Lv9-11, after which training gave almost nothing. Fire-only team: Charmeleon, Vulpix and Growlithe felt good, Incinerate and Fire Fang are satisfying. Dragon Breath was my best attack vs rock, which surprised me and felt like a nice fire-type workaround.
@@ -34,12 +34,13 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:51 PetalburgCity_WallysHouse**: 8/10 (5 badges, fire-only run). Fire-only is a fun constraint: Flannery's and Norman's teams gave varied fights and the fire roster (Ninetales, Arcanine, Typhlosion, Braixen, Centiskorch) feels strong enough through Hoenn's midgame. Petalburg Gym is a long maze of trainer rooms with 'DEFENSE ROOM' doors that you pass by a yes/no sign; it felt tedious and wore Arcanine down to 0 HP before the leader. Walking back to the Center from Petalburg's gym is a long trek that could be a warp. Overheat from Flannery's TM is a nice boost to hit hard with Arcanine.
 - **6:21 FortreeCity_Gym**: 6/10 so far is a fair mark for the Feather Badge stretch: fire-only team carries well through most trainers, gyms are fun to plan, but the early-mid game leans on Auto battles and the trainer count between towns makes long walks feel repetitive. Weather Institute and Steven's hidden Pokémon scene were good moments.
 
-### fire-average-2-all54 (5 badges, playing)
+### fire-average-2-all54 (6 badges, playing)
 - **1:58 DewfordTown_PokemonCenter_1F**: Score 4. Fun: the fire-only team feels distinct, and Brawly's fight was tense, with Combusken scraping a win at 6 HP. Dragging: Route 104 and Petalburg Woods give very little XP, so getting levels means long grinds in hard woods. Confusing: Norman's doors are locked until 4 badges, and it is not obvious how far the next gym is. Team: Combusken is the MVP, while Vulpix and Growlithe drop fast to Fighting and Rock moves.
 - **2:58 MauvilleCity_PokemonCenter_1F**: Wattson's gym was a fun trip: the trainer door traps were a nice touch, and the Mauville gym trainers were quick fights for a fire team. The rival Wally fight was the hard part, since his Ninetales (Fire/Fairy) shrugs off almost all of a Fire team's moves, and the lesson only came after several losses. Bug and Dark moves do little against Fairy, which is not clear until you try them.
 - **5:49 PetalburgCity_WallysHouse**: 6/10. Fire-only Gym fights are fun when the matchups line up, and Overheat/Flame Wheel felt punchy once we had levels. Norman's whole team is Normal-type, so a monotype Fire team hits every one neutrally and the gym felt like a wall (the auto run lost 20 turns in). Wild Pokémon on Route 104 are Lv25-27, so there is no useful training near Petalburg at Lv35+, and the team had to lean on trainers and manual play. The team looked good and varied (Blaziken, Darmanitan, Pyroar, Centiskorch), but Fighting or Normal-cover moves for Normal bosses would be needed to feel powerful there.
+- **7:21 FortreeCity_Gym**: 8/10: the stretch from Petalburg through Balance badge, Mt Chimney, Lavaridge and Fortree was fun. Team evolutions (Blaziken, Pyroar, Darmanitan) felt satisfying, and the Fire-only pool still has strong moves like Overheat and Brave Bird. Norman was rough on the first two tries (losses to Slaking and Linoone), so the gym leaders are tuned to a level you have to grind toward; a small grind, not a dull one. Winona was a fair fight with the team at L40-44, and the team felt powerful enough, though Oricorio's Flying moves are weak against Winona's flyers so Blaziken and Darmanitan carried it.
 
-## Screens and menus (6)
+## Screens and menus (7)
 
 ### fire-average-0-all54 (6 badges, playing)
 - **0:54 RustboroCity_Gym**: START menu: the entry labelled with the player's name ("Aaa") is the trainer card, but a name in place of a label is unclear. The PokéNav/map entry the playtest asked for is not in this menu at all (only POKéDEX, POKéMON, BAG, name, SAVE, OPTION), so finding the map means hunting. Change: label it "TRAINER" or "CARD", and add a MAP entry (or show the current town map there).
@@ -50,21 +51,23 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:16 RustboroCity_Gym**: Start menu (START button): the entries are POKéDEX, POKéMON, BAG, "Aaa", SAVE, OPTION. The "Aaa" entry is the trainer card, but it is labelled with the player's name, so a new player can't tell what it does. There is no map entry at all (no PokéNav yet), so the map is hard to find: the requested map view isn't reachable from here. Change: label it "TRAINER" or show a card icon, and add a MAP entry (or a small map button) so the town and route layout is one press away.
 - **2:04 DewfordTown_Gym**: Trainer card (START > Aaa): clear and readable, white card with the type colour, money, Pokédex count and time all easy to find. Small nit: the eight badge slots are empty outlined boxes with small numbers 3 to 8, and the play time is shown as "2 04" with a gap, which reads as hours and minutes only by guesswork. Clearer: show time as "2:04" and label the badge row with the gym names or a "Badges 2/8" count.
 
-### fire-average-2-all54 (5 badges, playing)
+### fire-average-2-all54 (6 badges, playing)
 - **1:58 DewfordTown_PokemonCenter_1F**: Quest log (START > QUESTS, or SELECT on the start menu): the list shows a NEW tag on every entry and the page says "Open 5 / Done 0", so it is hard to tell which quests are new and which are old. The description box is small and the list is dark text on pale orange, which is hard to read. The change I want: drop the NEW tag on every row, show only a single new-marker on changed quests, and give the description box more room with the quest title in it. Also, the in-game hint says START > QUESTS, but the menu only shows SELECT at the top left, so the hint and the screen disagree.
+- **7:21 FortreeCity_Gym**: Start menu (opened with START): the menu entries are plain text and the POKéNAV, POKéDEX and SAVE rows sit close together with no icons, so it is easy to press one too many times. Its readable as it is; a small icon per row or a highlighted current row would make it quicker to scan.
 
-## Lost, and asked for help (8)
+## Lost, and asked for help (9)
 
 ### fire-average-0-all54 (6 badges, playing)
 - **2:55 MeteorFalls_1F_1R**: Lavaridge is blocked by two Magma grunts at Route 112 before the cable car, and Meteor Falls B1F and Fortree need Surf or Waterfall. What is the next story step after Mauville with 3 badges?
 - **6:48 MtChimney**: Team Magma's hideout on Jagged Pass below Mt. Chimney: I cannot find where Team Magma is now, and the road to Mossdeep is blocked.
+- **7:13 LilycoveCity**: Team Aqua's WAILMER blocks the water at (76,12) in Lilycove City and says to come back after Team Aqua's hideout; I can't find the hideout or a way past the Wailmer.
 
 ### fire-average-1-all54 (6 badges, playing)
 - **1:17 Route104_MrBrineysHouse**: How do I get from Rustboro / Route 104 to Dewford Town before I have Surf? Mr. Briney's house on Route 104 is empty.
 - **2:17 SlateportCity_SternsShipyard_1F**: Devon Goods for Captain Stern: Dock says Stern went off somewhere to do work; I don't know where he is in Slateport or nearby.
 - **6:50 JaggedPass**: Next says Team Magma hides on Jagged Pass below Mt Chimney, but I see no Magma grunts on the map after sweeping; where exactly are they?
 
-### fire-average-2-all54 (5 badges, playing)
+### fire-average-2-all54 (6 badges, playing)
 - **1:07 Route116**: Team Aqua stole Devon's goods and the quest says chase the thief east along Route 116, but I can't find the thief or a way east to Verdanturf; the Route 116 explorer finds only dead ends and doors (Rusturf Tunnel at both ends).
 - **1:29 Route104**: Fire monotype run at Route 104 with Combusken L19, Growlithe L17, Vulpix L18 and Brawly's team of Fighting types next in Dewford. Which fire-type Pokemon can be caught before Dewford, and where is the best place to level up?
 - **2:08 SlateportCity_OceanicMuseum_1F**: Next says CAPT. STERN is in Slateport's Oceanic Museum with Devon's goods, but I searched both museum floors after Aqua fled and found no Stern. Where does he appear?

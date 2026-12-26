@@ -53,3 +53,5 @@
 - [6:34, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:34, 6 badges, MagmaHideout_1F] (auto) Caught: PONYTA:39. Party: CHARIZARD:49 VULPIX:44 CENTISKORCH:42 GROWLITHE:40 GROWLITHE:41 DELPHOX:44.
 - [6:47, 6 badges, LavaridgeTown_PokemonCenter_1F] Wild RAPIDASH L42 (Fire/Fairy) on MagmaHideout: Fire Spin + Stomp hurt a lot; Delphox dropped 109->31 in one call. Caught nothing (fainted after Dig+Slash; balls wasted). Lesson: throw balls at low HP before the KO. Healed in Lavaridge. Next: Jagged Pass / Team Magma, then Mossdeep.
+- [6:59, 6 badges, LavaridgeTown_PokemonCenter_1F] [6:58, 6 badges, MagmaHideout_4F] Took over. Team: Charizard L50, Vulpix L46, Centiskorch L44, Growlithe L41/L43, Delphox L46 (healing). Balls: only PREMIER_BALL, need to buy Poke Balls at Mart. Next: Captain Stern at Slateport harbor, then Mossdeep route (Surf). Wild Rapidash lesson: throw balls at low HP.
+- [7:09, 6 badges, Route119] (auto) Caught: ORICORIO_BAILE:42. Party: CHARIZARD:51 VULPIX:46 CENTISKORCH:44 GROWLITHE:42 GROWLITHE:43 DELPHOX:47.

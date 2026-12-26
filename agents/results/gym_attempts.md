@@ -12,7 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 3 | 1.0 | 3.7 | 8.0 |
 | FLANNERY | 3 | 3 | 1.0 | 2.3 | 16.0 |
 | NORMAN | 3 | 1 | 1.7 | 3.0 | 5.3 |
-| WINONA | 2 | 2 | 1.0 | -0.5 | 9.0 |
+| WINONA | 3 | 3 | 1.0 | -0.7 | 8.3 |
 
 ## fire-average-0-all54
 
@@ -94,3 +94,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 2: won** (+4 above; before: 13 wild, 0 trainers, 6 min)
   - PYROAR:35 VULPIX:34 BLAZIKEN:38 CENTISKORCH:35 ORICORIO_BAILE:30 DARMANITAN_STANDARD:35
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-1 above; before: 7 wild, 38 trainers, 88 min)
+  - ORICORIO_BAILE:39 VULPIX:43 BLAZIKEN:44 DARMANITAN_STANDARD:42 PYROAR:40 CENTISKORCH:42
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
