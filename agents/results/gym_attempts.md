@@ -19,11 +19,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON rematch | 3 | 3 | 1.0 | 6.7 | 0.7 |
 | WINONA rematch | 1 | 1 | 1.0 | 4.0 | 0.0 |
 | TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 4.0 | 0.0 |
-| SIDNEY | 1 | 1 | 2.0 | 3.0 | 8.0 |
-| PHOEBE | 1 | 1 | 2.0 | 2.0 | 0.0 |
-| GLACIA | 1 | 1 | 2.0 | 5.0 | 0.0 |
-| DRAKE | 1 | 0 | 2.0 | 2.0 | 0.0 |
-| WALLACE | 1 | 1 | 1.0 | 2.0 | 0.0 |
+| SIDNEY | 3 | 3 | 2.0 | 3.7 | 7.0 |
+| PHOEBE | 3 | 2 | 2.0 | 3.0 | 0.0 |
+| GLACIA | 3 | 3 | 1.7 | 6.0 | 0.0 |
+| DRAKE | 3 | 1 | 1.7 | 3.0 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 3.0 | 0.0 |
 | ROXANNE rematch | 2 | 1 | 2.0 | 7.0 | 0.5 |
 | NORMAN rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
 | JUAN rematch | 1 | 1 | 1.0 | 6.0 | 7.0 |
@@ -165,6 +165,27 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 1 min)
   - FARIGIRAF:61 SWELLOW:66 STOUTLAND:66 DUBWOOL:66 KANGASKHAN:59 LOPUNNY:64
   - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **SIDNEY, try 1: won** (+1 above; before: 5 wild, 16 trainers, 38 min)
+  - LOPUNNY:67 SWELLOW:69 FARIGIRAF:65 STOUTLAND:69 DUBWOOL:69 KANGASKHAN:63
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: lost** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - LOPUNNY:67 SWELLOW:70 FARIGIRAF:65 STOUTLAND:70 DUBWOOL:70 KANGASKHAN:63
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **SIDNEY, try 2: won** (+2 above; before: 0 wild, 0 trainers, 1 min)
+  - LOPUNNY:67 SWELLOW:70 FARIGIRAF:66 STOUTLAND:70 DUBWOOL:70 KANGASKHAN:64
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+2 above; before: 0 wild, 0 trainers, 5 min)
+  - LOPUNNY:67 SWELLOW:70 FARIGIRAF:66 STOUTLAND:71 DUBWOOL:70 KANGASKHAN:65
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - LOPUNNY:67 SWELLOW:70 FARIGIRAF:66 STOUTLAND:72 DUBWOOL:71 KANGASKHAN:65
+  - against DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE:67
+- **DRAKE, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - LOPUNNY:68 SWELLOW:71 FARIGIRAF:67 STOUTLAND:72 DUBWOOL:71 KANGASKHAN:65
+  - against SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70
+- **WALLACE, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - LOPUNNY:68 SWELLOW:72 FARIGIRAF:68 STOUTLAND:73 DUBWOOL:72 KANGASKHAN:66
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71
 
 ## normal-average-2-r2x54
 
@@ -219,3 +240,30 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 1 min)
   - LOPUNNY:62 LINOONE:62 URSARING:67 SWELLOW:63 KANGASKHAN:61 DUBWOOL:63
   - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **SIDNEY, try 1: won** (+4 above; before: 8 wild, 16 trainers, 60 min)
+  - LOPUNNY:68 LINOONE:68 DUBWOOL:68 SWELLOW:67 KANGASKHAN:65 URSARING:72
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 10 min)
+  - LOPUNNY:69 LINOONE:69 DUBWOOL:69 SWELLOW:68 KANGASKHAN:66 URSARING:73
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - URSARING:73 LINOONE:69 DUBWOOL:70 SWELLOW:69 KANGASKHAN:67 LOPUNNY:69
+  - against DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE:67
+- **DRAKE, try 1: lost** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - URSARING:73 LINOONE:70 DUBWOOL:70 SWELLOW:69 KANGASKHAN:67 LOPUNNY:70
+  - against SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70
+- **SIDNEY, try 2: won** (+6 above; before: 0 wild, 0 trainers, 1 min)
+  - URSARING:74 LINOONE:70 DUBWOOL:71 SWELLOW:70 KANGASKHAN:68 LOPUNNY:70
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - URSARING:74 LINOONE:71 DUBWOOL:71 SWELLOW:70 KANGASKHAN:68 LOPUNNY:71
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - URSARING:75 LINOONE:71 DUBWOOL:72 SWELLOW:71 KANGASKHAN:69 LOPUNNY:71
+  - against DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE:67
+- **DRAKE, try 2: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - URSARING:75 LINOONE:72 DUBWOOL:72 SWELLOW:71 KANGASKHAN:69 LOPUNNY:72
+  - against SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70
+- **WALLACE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - URSARING:76 LINOONE:73 DUBWOOL:73 SWELLOW:72 KANGASKHAN:70 LOPUNNY:72
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71
