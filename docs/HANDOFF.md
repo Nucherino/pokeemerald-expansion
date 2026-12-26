@@ -118,11 +118,19 @@ is lost, carry on from here:
   more moves (`ANI-024` to `ANI-029`), and the balance digest `agents/results/balance_r3x54.md` (three rounds
   pooled by kind of player). Drawn and on `dev`: sprite options for 32 Pokémon in `monotype_sprite_looks.py`, the
   option sheets of eleven screens in `app/dev_scripts/monotype_ui_options.py`.
-- In work when this was written: animation proposals (never on `dev` before the owner's yes): 16 moves on
-  `t/ANI-009`, `t/ANI-011`, `t/ANI-013` (backed up on the session branch), the Mega sequence on `t/ANI-024`, five
-  more moves on `t/ANI-025` (both on top of `t/ANI-013`); the wording batch `TXT-021` to `TXT-023` on `t/TXT-021`;
-  a second pass of ideas. Next: the tool tickets (`TLS-064`, `TLS-068`, `TLS-067` first), then the owner's one
-  report (three rounds' numbers, every option sheet and clip, the ideas), then the owner's picks.
+- Given to the owner on Dec 26, 15:00 UTC: one report page (private, "Monotype: three rounds, your picks") with
+  the three rounds' numbers, eight balance picks, eleven screen sheets, sprite options for 32 Pokémon, 23 clips
+  (16 moves, the Mega sequence for both sides, five more moves), one wording pick and 17 ideas. **Waiting for the
+  owner's picks; nothing of it is built.** Its builder lives in the session's scratch folder, not in the repository.
+  The finding to keep in mind: the early game is short of Pokémon, not of levels (first tries at Roxanne: 49% with
+  one or two Pokémon, 72% with three, 84% with four or more, at the same level; `agents/results/bosses_*.csv`).
+- Animation proposals are never on `dev` before the owner's yes: 16 moves on `t/ANI-009`, `t/ANI-011`,
+  `t/ANI-013`, the Mega sequence on `t/ANI-024`, five more moves on `t/ANI-025` (the last two both stand on
+  `t/ANI-013` and both touch `app/README.md` and `battle_anim_scripts.s`); all are backed up on the session branch.
+- In work when this was written: the wording batch `TXT-021` to `TXT-023` on `t/TXT-021`; tool fixes `TLS-064`,
+  `TLS-068`, `TLS-067`, `TLS-066`, `TLS-071` on `t/TLS-064`; one game of round 3 still playing
+  (`electric-average-2-r3x54`, 7 Badges at 14:25 UTC; collect it as above, and remove `agents/runs/NAME` before
+  `backup.py restore`, which leaves a folder that is there already).
 - GitHub's checks do not run: Actions is switched off for the repository (the API says so; no run since Dec 25,
   23:22 UTC, and the two before it were red on the document check, put right in `tests/docs_check.py`). Switching
   it on is the owner's; until then the checks are run by hand here before `dev` goes to `master`.
