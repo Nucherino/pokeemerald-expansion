@@ -42,3 +42,12 @@
 - [3:50, 5 badges, PetalburgCity_WallysHouse] [Petalburg, 5 badges] Beat Norman (Balance Badge) with auto. Got Surf (HM03), Facade TM34, Vs Seeker. Team: Hariyama L34, Machoke L34, Mienfoo L35 (Drain Punch), Throh L32, Meditite L30 (caught Route 111, Fighting/Psychic). Next: Surf routes, then Rustboro/Dewford/Fortree gyms for badges 6-8; Victory Road later.
 - [4:42, 5 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to SHELLY_WEATHER_INSTITUTE: GRIMER:30 GOLBAT:30 MIGHTYENA:30 SHARPEDO:31. Party: MIENSHAO:39 MACHAMP:39 THROH:36 HARIYAMA:39 MEDITITE:36.
 - [5:11, 5 badges, Route120] (auto) Caught: TAUROS_PALDEA_COMBAT:34. Party: MIENSHAO:41 MACHAMP:41 THROH:38 HARIYAMA:40 MEDICHAM:39 TAUROS_PALDEA_COMBAT:34.
+- [5:12, 5 badges, FortreeCity_PokemonCenter_1F] [5:12, 5 badges, FortreeCity_PokemonCenter] Resumed run. Team: Mienshao L41, Machamp L41, Throh L38, Hariyama L40, Medicham L39, Tauros Paldea L34. Healed. Next: Winona gym (Fortree, badge 6).
+- [5:25, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: TAUROS_PALDEA_COMBAT:34 MACHAMP:43 THROH:39 HARIYAMA:41 MEDICHAM:41 MIENSHAO:42. Theirs: JUMPLUFF:38 CHATOT:38 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43.
+- [5:29, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:29, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: TAUROS_PALDEA_COMBAT:36 MACHAMP:43 THROH:40 HARIYAMA:43 MEDICHAM:42 MIENSHAO:42.
+- [5:30, 6 badges, FortreeCity_Gym] [5:30, 6 badges, FortreeCity_Gym] Won Winona (Feather Badge), got TM92 Brave Bird. Team: Machamp L43, Hariyama L43 (low HP), Throh L40, Medicham L42, Mienshao L42, Tauros L36 (learned Raging Bull). Next: Mossdeep via sea (Route 122/Mt Pyre per Next line).
+- [6:05, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:06, 6 badges, MagmaHideout_1F] (auto) Caught: POLIWRATH:42. Party: HARIYAMA:46 MACHAMP:46 THROH:43 MIENSHAO:46 MEDICHAM:44 TAUROS_PALDEA_COMBAT:37.
+- [6:31, 6 badges, SlateportCity_Mart] [6:31, 6 badges, SlateportCity_Harbor] Resumed. Team: Mienshao L47, Machamp L48, Throh L44, Medicham L46, Tauros L38, Hariyama L47. Buying balls, then Lilycove (Team Aqua cove, Surf).
+- [6:50, 6 badges, LilycoveCity_PokemonCenter_1F] [7:00, 6 badges, LilycoveCity_PokemonCenter] Cleared Team Aqua hideout (Matt beat Mienshao with auto, fine after heal). Boss (Archie) left by sea to a sea cave. Next: surf the sea beyond Lilycove to find the cave, beat boss, then Mossdeep.

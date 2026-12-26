@@ -12,7 +12,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 2 | 1.3 | 2.0 | 3.7 |
 | FLANNERY | 3 | 2 | 1.3 | -1.3 | 5.3 |
 | NORMAN | 3 | 3 | 1.0 | -0.3 | 1.7 |
-| WINONA | 2 | 2 | 1.0 | 0.0 | 4.0 |
+| WINONA | 3 | 3 | 1.0 | 0.0 | 3.7 |
+| TATE_AND_LIZA | 1 | 1 | 1.0 | 3.0 | 4.0 |
 
 ## fighting-average-0-r3x54
 
@@ -40,6 +41,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+1 above; before: 4 wild, 43 trainers, 87 min)
   - CRABRAWLER:41 LUCARIO:44 MACHAMP:41 SCRAGGY:38 HARIYAMA:40 PANGORO:38
   - against JUMPLUFF:38 CHATOT:38 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
+- **TATE_AND_LIZA, try 1: won** (+3 above; before: 4 wild, 54 trainers, 97 min)
+  - PANGORO:46 LUCARIO:52 MACHAMP:48 HARIYAMA:47 CRABRAWLER:47 SCRAFTY:49
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 
 ## fighting-average-1-r3x54
 
@@ -94,3 +98,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+0 above; before: 4 wild, 15 trainers, 24 min)
   - HARIYAMA:34 MACHOKE:34 MIENFOO:35 THROH:32 MEDITITE:30
   - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (+0 above; before: 3 wild, 49 trainers, 95 min)
+  - TAUROS_PALDEA_COMBAT:34 MACHAMP:43 THROH:39 HARIYAMA:41 MEDICHAM:41 MIENSHAO:42
+  - against JUMPLUFF:38 CHATOT:38 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43

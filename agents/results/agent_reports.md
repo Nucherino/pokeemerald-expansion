@@ -1,26 +1,31 @@
-# Agent reports, Dec 26 11:18
+# Agent reports, Dec 26 11:33
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (0)
 
-## Issues (2)
+## Issues (4)
 
-### fighting-average-2-r3x54 (5 badges, playing)
+### fighting-average-0-r3x54 (7 badges, playing)
+- **6:06 Route120**: catch(pokemon=TAUROS_PALDEA_BLAZE, balls=6) on Route 120 threw all 6 Balls at a wild Tauros still at over half HP ('not weakened') instead of stopping before the throws; the Tauros then was KO'd by my next attack. Stopping before throwing when not weakened would save Balls.
+- **7:11 DewfordTown_PokemonCenter_1F**: Granite Cave guardian Hawlucha (Fighting/Flying, Lv51) is far stronger than its level suggests: one Flying Press KO'd Lucario Lv55 (154 HP), Machamp Lv51 (177 HP) and Scrafty and Pangoro too, and it heals with Roost. Fighting moves are resisted by its Flying half, so a Monotype Fighting team has almost no answer; only Lucario's Steel move was even close. A guardian this hard before the 8th badge, with no Flying or Rock resource, felt unfair; it was won only by Crabrawler landing the last hit.
+
+### fighting-average-2-r3x54 (6 badges, playing)
 - **1:12 RustboroCity_PokemonCenter_1F**: Rival MAY's Wigglytuff (Lv17, Normal/Fairy) with Play Rough one-shot each of my Lv19-20 Fighting types (Machop, Makuhita, Mienfoo) in one hit each: a 3-Pokemon team lost without a single hit landing on the Wigglytuff. Fighting is 0.5x vs Fairy, so a monotype Fighting run has almost no answer to the Fairy rival at this point in the story. Maybe a rival at this stage should not be a near-unbeatable type counter, or the Fairy types should be more balanced, or the level scaling should be gentler.
 - **2:20 Route112**: catch(pokemon=LEDIAN) threw all 5 Balls at a full-HP wild Ledian (it reported 'Not weakened: THROH under half HP' only after the throws), so the whole stock was gone and the Ledian was lost to it. It should stop and say why before throwing when the target is not weakened.
 
 ## Ideas (0)
 
-## Reviews (16)
+## Reviews (18)
 
-### fighting-average-0-r3x54 (6 badges, playing)
+### fighting-average-0-r3x54 (7 badges, playing)
 - **0:28 RustboroCity_Gym**: 6/10 for this stretch: the first Gym was a fair, readable fight with a clear type lesson (Fighting into Rock, Steel Metal Claw into Rock). Fun moments: the Wally scene and Riolu's Metal Claw turning a 1-HP scare into a KO. Dragging: the team is only three Fighting types and few Fighting Pokémon appear on the routes, so the team feels thin. Confusing: a Zigzagoon appeared in my party during the Wally scene and then vanished, and Makuhita forgot Tackle on a level-up without a clear choice. Roxanne was a fair boss for a team at Lv13-15, and Force Palm and Metal Claw made the team feel powerful against Rock.
 - **1:31 DewfordTown_Gym**: 6/10. Brawly's all-Fighting gym is a fair test for a monotype team: his Meditite used Fake Out, Detect and Super Potion, and I had to grind from L19 to about L23 before winning, which felt like a chore with no clear route to the next gym. Routes 104 and 106 are small, and the Route 106 has no grass, so training meant walking back and forth to Petalburg's Pokémon Center several times. The Fighting team felt decent against Normal and Rock, but a lot of my moves are resisted by Fighting and Dark, which is easy to forget (Knock Off did little to Brawly's Machop). Petalburg's dad gate at 4 badges is clear, but it means the hunt for the next two badges is open-ended.
 - **2:08 MauvilleCity_Gym**: 8/10. Winning Wattson's gym felt good once I rotated Hariyama, Lucario and Machop instead of letting auto play it, and the Exp. Share spread XP so the whole team stayed near the level curve. The Fighting roster is fun: Hariyama, Lucario and Machop look strong and their moves are satisfying to use. Electric trainers hit hard against a single-type Fighting team, so the gym needed real switching and some luck with paralysis. Grinding to level 22 to 25 before the gym was tedious, and the trainers on the route before it were sparse. Overall the team felt powerful against bosses once it reached the mid-20s, but it needed careful play against Electric.
 - **3:01 Route111**: 8/10 Pokémon Emerald Monotype (Fighting) is fun: the fighting-only team feels distinct, and Flannery's Fire team is a satisfying counter. Team Magma's Maxie fight on Mt. Chimney was an easy win, and the path from Route 112 through Jagged Pass is well-paced with trainers along the way. Some tedium: heal at a Pokémon Center sometimes flies you to a different town than you are in, which is confusing. Wattson was a hard Electric fight; the Fighting team felt strong once levels caught up.
 - **3:27 PetalburgCity_WallysHouse**: 8/10 Badge 4 to 5 stretch: fun to see the fighting team climb (Lucario, Machoke, Hariyama, Pangoro all feel strong), and Norman's Normal team was a satisfying fight with Hariyama carrying most of it. Dragging parts: the walk from Lavaridge to Petalburg takes you through many trainers in a row, and the Pokémon Center heal often flies you to a different town than you are in, which is confusing. The Fighting team feels powerful against strong bosses once levelled; Norman's Slaking and Linoone were handled by the team without items.
 - **4:58 FortreeCity_Gym**: 8/10. Badge 6 (Feather) with a Fighting-only team: Lucario, Machamp, Hariyama and Pangoro carried most fights, and Stone Edge/Brave Bird-type coverage was needed against the Flying gym. The Weather Institute and Route 119-120 trainer gauntlet is long but the Devon Scope/Steven invisible-Pokemon gate is a nice touch. Bosses felt fair but Winona's flyers forced a lot of switching; Pangoro fainted twice to Fortree trainers (Jared's Dodrio team went 18 turns). Overall fun and the story beats are clear.
+- **6:39 MossdeepCity_Gym**: 8/10 so far. Monotype Fighting makes the team feel strong: Lucario and Hariyama carry most gyms, and the bosses have been beatable with auto play. Tate and Liza were a fair double battle that ended in 16 turns, and Pangoro went down while the others held. The routine of wild grinds and trainer fights gets long, and some gyms feel like type-check exercises.
 
 ### fighting-average-1-r3x54 (6 badges, playing)
 - **0:34 RustboroCity_Gym**: 8/10 The Roxanne fight was a clean, quick win: Fighting against a Rock team felt right and the Stone Badge came with its TM Rock Tomb. Roxanne's dialogue about "the book" is charming. The team of Timburr and Machop-line felt capable against the Gym leader, though the first attempt at her earlier (lost at Timburr L14) shows the early game asks for a little grinding. Route 116 catches gave good variety for a monotype.
@@ -30,15 +35,16 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:30 PetalburgCity_WallysHouse**: 8/10. Norman's gym was a fair fight: Girafarig, Bibarel, Kecleon, Linoone and Slaking at L32-35 went down to a team of L31-34 Fighting types without much trouble, and the Dad-and-son story beats (Wally's thanks, the Facade TM, Surf) make the gym feel like an event. Fighting types feel powerful against Normal-heavy gyms, which is the game's whole point, though Hariyama and Gurdurr carry most of the work while Hitmonlee and the Machokes faint easily. The badge hunt pace is good, and the Mt Chimney and Flannery sequence felt like a satisfying climb.
 - **5:00 FortreeCity_Gym**: 6/10 for the Feather Badge: a fun, long climb where every Fighting-type Pokemon feels strong against ordinary trainers and bosses, but the Fighting weakness to Flying and Fairy makes the middle of the game a grind. Winona's team of Jumpluff, Chatot, Swablu, Tropius, Pelipper and Swellow took four of my six down, so Fighting-only coverage needs Rock Tomb, Rock Slide, and Brave Bird-type answers to be fair. Losing to May on Route 119 with a tired team (no heal between trainers) was my own fault, but the long trainer chains with no Center nearby make it easy to get worn down. The evolutions (Machoke to Machamp, Gurdurr to Conkeldurr) and the Devon Scope / Steven quest felt rewarding.
 
-### fighting-average-2-r3x54 (5 badges, playing)
+### fighting-average-2-r3x54 (6 badges, playing)
 - **0:39 RustboroCity_Gym**: 6/10. Catching Fighting types on Route 116 (Makuhita, Machop) and building a team felt good, and Roxanne's Rock team is a fun matchup where Mud Shot and Reversal really pay off. But the early game is punishing for a single-type team: Mienfoo and Makuhita go down to ordinary wild Machop and Geodude, the Mart's TMs are the only real fix (Mud Shot for Makuhita was crucial), and the only Fighting-type pool I saw so far is thin. Bosses felt beatable with a level-up and the right move, though the team does not feel powerful yet; it wins by hitting the right type rather than by overwhelming.
 - **1:22 DewfordTown_Gym**: 6/10. Fighting-only team is a real challenge: Psychic and Fairy types (Spoink, Wigglytuff, Togepi-line) wreck the party, and a Potion barely outpaces a Force Palm, so fights often come down to one Revenge hit. Brawly's team was strong for this stage and my Mienfoo was already down before the last Machop won it, which felt tense but fair. Rustboro and Dewford were fun, but the team has too few answers to Psychic/Fairy and the wild-encounter losses repeated. Team felt powerful only when Revenge or Low Sweep connected; the moves that are Fighting-type have few good coverage options before Hitmontop/Hariyama-level evolutions.
 - **2:11 MauvilleCity_Gym**: 6/10 Fighting monotype is fun to build around: Hariyama, Machop and Mienfoo carry the early game and the Exp. Share spreads levels well. The Fairy and Psychic matchups (Cutiefly/Wigglytuff on Route 110) hurt badly, and Wattson's gym with its door traps and mixed trainer teams is a slog. Bosses feel fair but tough; a Ground or Flying answer in the team would help a lot.
 - **3:50 PetalburgCity_WallysHouse**: 8/10 for the Balance Badge fight: Norman's team (Girafarig, Bibarel, Kecleon, Linoone, Slaking) is a fair Normal-type test, and a Fighting team with Hariyama at L34 handled it on auto, though Hariyama fainted. Fighting-only team building is interesting, but Fairy and Psychic matchups keep forcing rebuilds; the Pokémon Center heals and the Fly travel made getting around smooth. The father-son scene and the Surf reward are a nice touch.
+- **5:30 FortreeCity_Gym**: 8/10 for the stretch from Petalburg to Fortree: Surf, the Balance Badge, Dewford and Route 120 gave good variety, and the Fighting team (Machamp, Hariyama, Throh, Mienshao, Medicham) felt strong against most trainers. Winona was a fair fight: Flying types and Sunny Day made it tense, Hariyama's Rock Tomb carried it, but Machamp went down to one Aerial Ace from Swellow, so Flying bosses hit hard for a Fighting team. What dragged were the long double-battle trainers on the way (Jared, Flint, Humberto) where Tauros kept fainting, and switching a lot because Fighting has no answer to Flying. Fighting types need better Flying coverage (Rock or Electric TMs) earlier in the game.
 
 ## Screens and menus (11)
 
-### fighting-average-0-r3x54 (6 badges, playing)
+### fighting-average-0-r3x54 (7 badges, playing)
 - **0:28 RustboroCity_Gym**: The move-learn screen: when a Pokémon already knows four moves, the "Should another move be forgotten" prompt does not show clearly which move will be forgotten. Makuhita forgot Tackle when I pressed A on the default line, with no chance to see the four moves. Change: show the four current moves with their PP and the new move on one card, with the cursor on the one to replace, so the choice is visible before confirming.
 - **1:31 DewfordTown_Gym**: Quest log (START > SELECT): it works, but the list shows "NEW" tags on all five entries and the full text only appears under the list after moving the cursor, so it takes several presses to read a quest. The one change I want: show the current quest's description at once and drop the NEW tag once it has been read. Also the quest is opened with SELECT from the start menu, which is not listed anywhere in the menu itself, so a "QUESTS" entry in the START menu would help.
 - **2:08 MauvilleCity_Gym**: Pokédex list screen: it lists every species in national order, with unseen ones shown as bare dashes, so finding the Fighting-type entries takes scrolling through all of them. The header "Seen 58 Own 6 Fighting caught 6/79" is useful but small. The change I want: a type filter or a Fighting-only list at the top, with the caught count shown more prominently, since in a monotype run that count is the main goal.
@@ -51,13 +57,13 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:21 LavaridgeTown_PokemonCenter_1F**: The battle report after a gym win shows the whole party as fainted (0/HP) in one line with no warning. A clearer party summary before auto-battles would help, and a reminder to heal before the next challenge.
 - **5:00 FortreeCity_Gym**: The battle report prints moves like "ROCK_SLIDE/ROC/75/8" and "FIG/1" for status moves with no clear meaning of the numbers. A readable line such as "Rock Slide (Rock, 75 power, 8 PP)" would make choosing counters much faster.
 
-### fighting-average-2-r3x54 (5 badges, playing)
+### fighting-average-2-r3x54 (6 badges, playing)
 - **0:39 RustboroCity_Gym**: The move-forget prompt after a level-up (Force Palm) asks a yes/no about replacing a move, but the slot to forget is not shown clearly: you have to guess which slot the cursor is on and navigate with DOWN before A. A line showing the four current moves with their numbers right in the prompt would make it clearer. The TM use screen ("Makuhita wants to learn...") works well.
 - **3:50 PetalburgCity_WallysHouse**: The Pokémon summary screen shows moves as abbreviations with type and power in tiny text, and the party list in state is hard to scan at a glance. A clearer move list with the type colour and a PP bar would help.
 
 ## Lost, and asked for help (2)
 
-### fighting-average-0-r3x54 (6 badges, playing)
+### fighting-average-0-r3x54 (7 badges, playing)
 - **0:05 Route103**: After choosing the starter, the game says to meet Prof. Birch's child on Route 103 north of Oldale, but I walked the whole route and only found a boy with a tired Pokémon. Where exactly does the child appear?
 
 ### fighting-average-1-r3x54 (6 badges, playing)
