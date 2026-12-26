@@ -33,3 +33,21 @@
 - [2:56, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:56, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DUBWOOL:26 LINOONE:26 BUNEARY:26 TEDDIURSA:26 STARAVIA:25 SWELLOW:26.
 - [2:57, 3 badges, MauvilleCity_Gym] [2:50] Badge 3 (Dynamo) won vs Wattson with auto (Dubwool carried after heal). Got TM41 Volt Switch. Wally rival fight done in Mauville. Next: Whitney's quest (Furfrou guardian Route 117 maybe), Route 118 totem den optional, then Roxanne Rustboro? Check state for Next. Team needs healing after gym; Teddiursa fainted in gym.
+- [3:50, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: URSARING:31 LINOONE:31 DUBWOOL:31 SWELLOW:31 STARAVIA:29 BUNEARY:31. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:54, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35. Party: URSARING:31 LINOONE:31 DUBWOOL:31 SWELLOW:31 STARAVIA:30 BUNEARY:31.
+- [3:54, 3 badges, LavaridgeTown_PokemonCenter_1F] Lost to FLANNERY (Ponyta33, Camerupt33, Numel31, Slugma31, Torkoal35) on auto. Team L31 ~ (Ursaring L31, Linoone L31, Dubwool L31, Swellow L31, Staravia L30, Buneary L31). Healed at Lavaridge PC. Plan: train a few levels on wild mons (Route 112 / Jagged Pass) to ~L34-35, then rematch Flannery with turn-by-turn battle. Mt Chimney Maxie beaten (3 Magma trainers left out of reach).
+- [3:55, 3 badges, Route112] (auto) Caught: LITLEO:27. Party: URSARING:32 LINOONE:31 DUBWOOL:31 SWELLOW:31 STARAVIA:30 BUNEARY:31.
+- [4:00, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: URSARING:32 LINOONE:31 DUBWOOL:31 SWELLOW:31 STARAVIA:30 BUNEARY:32. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [4:00, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: URSARING:32 LINOONE:31 DUBWOOL:31 SWELLOW:31 STARAVIA:30 BUNEARY:32. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [4:01, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:01, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: URSARING:33 LINOONE:32 DUBWOOL:32 SWELLOW:32 STARAVIA:31 BUNEARY:32.
+- [4:02, 4 badges, LavaridgeTown_Gym_1F] [4 badges] Beat Flannery (Heat Badge, TM99 Overheat). Team ~L31-33: Ursaring L33, Linoone 32, Dubwool 32, Swellow 32, Staravia 31, Buneary 32, Litleo caught. Next: Roxanne in Rustboro (Stone Badge already held; Winona/Norman later). Heal at Lavaridge PC first if needed.
+- [4:07, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: URSARING:34 LINOONE:32 DUBWOOL:32 SWELLOW:32 STARAVIA:32 LOPUNNY:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:11, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:11, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: URSARING:34 LINOONE:33 DUBWOOL:32 SWELLOW:33 STARAVIA:33 LOPUNNY:34.
+- [4:12, 5 badges, PetalburgCity_WallysHouse] [5 badges, Balance from Norman, Petalburg] Beat Norman (Spinda30, Vigoroth30, Kecleon31, Linoone32, Slaking34) on auto; team got wrecked (Ursaring, Linoone, Dubwool, Lopunny fainted) so heal before further fights. Got HM03 Surf, Vs Seeker, TM34 Facade. Next: heal, then Winona in Fortree (Badge 6), Surf Route 128/134 area when needed.
+- [4:46, 5 badges, Route120] (auto) Caught: KECLEON:30. Party: URSARING:39 LINOONE:36 DUBWOOL:36 SWELLOW:37 STARAPTOR:36 LOPUNNY:37.
+- [4:57, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: URSARING:40 LINOONE:38 DUBWOOL:37 SWELLOW:38 STARAPTOR:37 LOPUNNY:38. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:03, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45. Party: URSARING:41 LINOONE:38 DUBWOOL:37 SWELLOW:38 STARAPTOR:38 LOPUNNY:38.
+- [5:04, 5 badges, Route120] (auto) Caught: GREEDENT:34. Party: URSARING:41 LINOONE:38 DUBWOOL:37 SWELLOW:38 STARAPTOR:38 LOPUNNY:38.
+- [5:11, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: LOPUNNY:39 LINOONE:39 DUBWOOL:38 SWELLOW:39 STARAPTOR:39 URSARING:42. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.

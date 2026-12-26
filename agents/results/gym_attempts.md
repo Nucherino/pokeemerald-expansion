@@ -10,7 +10,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 3 | 1.0 | 3.7 | 25.0 |
 | BRAWLY | 3 | 2 | 1.7 | 1.7 | 10.0 |
 | WATTSON | 3 | 3 | 1.0 | 2.3 | 13.3 |
-| FLANNERY | 2 | 2 | 1.0 | -2.0 | 4.5 |
+| FLANNERY | 3 | 2 | 1.3 | -2.3 | 4.7 |
+| NORMAN | 3 | 2 | 2.0 | 1.3 | 3.7 |
+| WINONA | 2 | 1 | 1.0 | -2.0 | 5.0 |
 
 ## normal-average-0-r2x54
 
@@ -32,6 +34,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (-4 above; before: 2 wild, 37 trainers, 55 min)
   - STARAVIA:31 DUBWOOL:31 LOUDRED:31 OINKOLOGNE_F:31 SNORLAX:30 BUNEARY:30
   - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: lost** (-1 above; before: 0 wild, 3 trainers, 5 min)
+  - LOUDRED:32 DUBWOOL:33 OINKOLOGNE_F:31 BUNEARY:31 SNORLAX:31 STARAVIA:31
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 2: lost** (-1 above; before: 6 wild, 1 trainers, 8 min)
+  - LOUDRED:33 DUBWOOL:33 OINKOLOGNE_F:32 BUNEARY:33 SNORLAX:32 STARAVIA:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 3: lost** (+0 above; before: 0 wild, 0 trainers, 2 min)
+  - LOUDRED:33 DUBWOOL:34 OINKOLOGNE_F:32 BUNEARY:34 SNORLAX:32 STARAVIA:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 4: won** (+2 above; before: 5 wild, 0 trainers, 8 min)
+  - DUBWOOL:36 LOUDRED:33 OINKOLOGNE_F:34 LOPUNNY:35 SNORLAX:34 STARAVIA:34
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## normal-average-1-r2x54
 
@@ -47,6 +61,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (+0 above; before: 7 wild, 37 trainers, 67 min)
   - FURFROU_NATURAL:33 SWELLOW:33 DUBWOOL:32 BUNEARY:32 DUBWOOL:33 STOUTLAND:35
   - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: won** (+2 above; before: 0 wild, 3 trainers, 3 min)
+  - FURFROU_NATURAL:34 SWELLOW:34 DUBWOOL:32 BUNEARY:33 DUBWOOL:34 STOUTLAND:36
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-2 above; before: 5 wild, 32 trainers, 68 min)
+  - DUBWOOL:38 SWELLOW:41 BUNEARY:41 STOUTLAND:43 DUBWOOL:40 FURFROU_NATURAL:40
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## normal-average-2-r2x54
 
@@ -59,3 +79,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+1 above; before: 6 wild, 19 trainers, 46 min)
   - DUBWOOL:26 LINOONE:25 BUNEARY:26 TEDDIURSA:25 STARAVIA:24 SWELLOW:26
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (-4 above; before: 3 wild, 34 trainers, 53 min)
+  - URSARING:31 LINOONE:31 DUBWOOL:31 SWELLOW:31 STARAVIA:29 BUNEARY:31
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **FLANNERY, try 2: won** (-3 above; before: 2 wild, 2 trainers, 6 min)
+  - URSARING:32 LINOONE:31 DUBWOOL:31 SWELLOW:31 STARAVIA:30 BUNEARY:32
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: won** (+0 above; before: 0 wild, 3 trainers, 5 min)
+  - URSARING:34 LINOONE:32 DUBWOOL:32 SWELLOW:32 STARAVIA:32 LOPUNNY:33
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: lost** (-5 above; before: 6 wild, 19 trainers, 45 min)
+  - URSARING:40 LINOONE:38 DUBWOOL:37 SWELLOW:38 STARAPTOR:37 LOPUNNY:38
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45

@@ -30,3 +30,24 @@
 - [2:49, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:49, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: BUNEARY:26 DUBWOOL:27 LOUDRED:27 STARAVIA:26 OINKOLOGNE_F:26 SNORLAX:26.
 - [2:50, 3 badges, MauvilleCity_Gym] [3 badges, Mauville] Beat Wattson (auto) with Dubwool/Loudred/Buneary etc., got DYNAMO badge + TM41 Volt Switch. Party ~L26-27 (Snorlax L26, Dubwool 27, Loudred 27, Staravia 26, Oinkologne 26, Buneary 26). Next: Totem Den on Route 118 (Whitney quest), Furfrou guardian Route 117 later.
+- [3:44, 3 badges, LavaridgeTown_PokemonCenter_1F] Resumed at Lavaridge Gym (Flannery, badge 4). 3 badges. Party ~L30-31. Plan: heal, fight Flannery with auto.
+- [3:45, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: STARAVIA:31 DUBWOOL:31 LOUDRED:31 OINKOLOGNE_F:31 SNORLAX:30 BUNEARY:30. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: STARAVIA:31 DUBWOOL:32 LOUDRED:32 OINKOLOGNE_F:31 SNORLAX:30 BUNEARY:31.
+- [3:50, 4 badges, LavaridgeTown_PokemonCenter_1F] Badge 4 HEAT (Flannery) won with auto; 5 of 6 fainted in fight (Ponyta/Camerupt/Torkoal L33-35), needed heal. Got TM99 Overheat. Next: Whitney/Totem Den route 118 quest, then Norman. Consider more levelling.
+- [3:55, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: LOUDRED:32 DUBWOOL:33 OINKOLOGNE_F:31 BUNEARY:31 SNORLAX:31 STARAVIA:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:00, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: LOUDRED:32 DUBWOOL:33 OINKOLOGNE_F:31 BUNEARY:33 SNORLAX:31 STARAVIA:31.
+- [4:00, 4 badges, PetalburgCity_PokemonCenter_1F] Lost to NORMAN (Petalburg Gym) in auto: Spinda30 Vigoroth30 Kecleon31 Linoone32 Slaking34. Party L31-33. Need more levels (~L36+) before retry. Taught Facade to Snorlax.
+- [4:02, 4 badges, Route104] (auto) Caught: TAILLOW:21. Party: LOUDRED:32 DUBWOOL:33 OINKOLOGNE_F:31 BUNEARY:33 SNORLAX:31 STARAVIA:31.
+- [4:08, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: LOUDRED:33 DUBWOOL:33 OINKOLOGNE_F:32 BUNEARY:33 SNORLAX:32 STARAVIA:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:12, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: LOUDRED:33 DUBWOOL:34 OINKOLOGNE_F:32 BUNEARY:34 SNORLAX:32 STARAVIA:32.
+- [4:13, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 3. Party: LOUDRED:33 DUBWOOL:34 OINKOLOGNE_F:32 BUNEARY:34 SNORLAX:32 STARAVIA:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:15, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 3. Party: LOUDRED:33 DUBWOOL:34 OINKOLOGNE_F:32 BUNEARY:34 SNORLAX:32 STARAVIA:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:17, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: LOUDRED:33 DUBWOOL:35 OINKOLOGNE_F:32 BUNEARY:34 SNORLAX:33 STARAVIA:33.
+- [4:17, 4 badges, PetalburgCity_PokemonCenter_1F] [4:20, 4 badges, PetalburgCity_PokemonCenter_1F] Lost 3rd time to NORMAN (auto, Slaking 34 finished it). Party L32-35 healed. Plan: train levels on Route 104 (EXP Share on) to ~L37, then manual battle with X items (X Attack/X Speed) rather than auto.
+- [4:22, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 4. Party: DUBWOOL:35 LOUDRED:33 OINKOLOGNE_F:32 LOPUNNY:35 SNORLAX:33 STARAVIA:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:26, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 4. Party: DUBWOOL:36 LOUDRED:33 OINKOLOGNE_F:34 LOPUNNY:35 SNORLAX:34 STARAVIA:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:26, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [4:26, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: DUBWOOL:36 LOUDRED:34 OINKOLOGNE_F:34 LOPUNNY:36 SNORLAX:34 STARAPTOR:34.
+- [4:28, 5 badges, PetalburgCity_PokemonCenter_1F] [4:28, 5 badges, PetalburgCity] Badge 5 BALANCE (Norman) won in auto attempt 4 plus manual finish. Got TM34 Facade, HM03 Surf, Vs Seeker. Team: Dubwool 36, Loudred 34, Oinkologne 34, Lopunny 36, Snorlax 34, Staraptor 34 (Staravia evolved). Next: Route 119 Team Aqua at Weather Institute; Route 117 Furfrou guardian (Whitney's totem quest). Hint: 6-badge era needs more levels.
+- [5:18, 5 badges, Route119] (auto) Caught: PERSIAN:34. Party: STARAPTOR:37 LOUDRED:37 OINKOLOGNE_F:36 LOPUNNY:38 DUBWOOL:39 SNORLAX:37.
