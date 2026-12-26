@@ -18,16 +18,16 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE rematch | 1 | 1 | 1.0 | 8.0 | 5.0 |
 | BRAWLY rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
 | WATTSON rematch | 3 | 3 | 1.0 | 8.0 | 2.0 |
+| FLANNERY rematch | 2 | 2 | 1.0 | 8.0 | 0.5 |
+| SIDNEY | 3 | 3 | 2.0 | 5.7 | 10.3 |
+| PHOEBE | 3 | 1 | 2.0 | 4.7 | 0.0 |
 | TATE_AND_LIZA rematch | 2 | 2 | 1.0 | 7.0 | 5.5 |
 | WINONA rematch | 2 | 2 | 1.0 | 7.5 | 0.0 |
 | NORMAN rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
-| SIDNEY | 2 | 2 | 1.5 | 5.0 | 10.0 |
-| PHOEBE | 2 | 1 | 1.5 | 4.0 | 0.0 |
-| GLACIA | 2 | 2 | 1.0 | 6.5 | 0.0 |
-| DRAKE | 2 | 2 | 1.0 | 6.0 | 0.0 |
+| GLACIA | 2 | 2 | 1.5 | 7.5 | 0.0 |
+| DRAKE | 2 | 2 | 1.5 | 7.0 | 0.0 |
+| WALLACE | 2 | 1 | 1.5 | 4.5 | 0.0 |
 | JUAN rematch | 1 | 0 | - | - | - |
-| FLANNERY rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
-| WALLACE | 1 | 0 | - | - | - |
 
 ## dragon-average-0-r2x54
 
@@ -94,6 +94,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 1 min)
   - ZYGARDE_50:55 HUNTAIL:64 GARCHOMP:62 DRAGONITE:65 GOODRA:62 NOIVERN:67
   - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+9 above; before: 1 wild, 0 trainers, 15 min)
+  - ZYGARDE_50:55 HUNTAIL:64 GARCHOMP:62 DRAGONITE:66 GOODRA:63 NOIVERN:67
+  - against MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **SIDNEY, try 1: won** (+4 above; before: 11 wild, 15 trainers, 52 min)
+  - GARCHOMP:66 NOIVERN:72 ZYGARDE_50:60 DRAGONITE:70 GOODRA:68 HUNTAIL:69
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: lost** (+4 above; before: 0 wild, 0 trainers, 1 min)
+  - GARCHOMP:67 NOIVERN:73 ZYGARDE_50:61 DRAGONITE:70 GOODRA:68 HUNTAIL:70
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **SIDNEY, try 2: won** (+5 above; before: 0 wild, 0 trainers, 1 min)
+  - GARCHOMP:67 NOIVERN:73 ZYGARDE_50:61 DRAGONITE:70 GOODRA:68 HUNTAIL:70
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+4 above; before: 0 wild, 0 trainers, 1 min)
+  - GARCHOMP:68 NOIVERN:73 ZYGARDE_50:62 DRAGONITE:71 GOODRA:69 HUNTAIL:71
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
 
 ## dragon-average-1-r2x54
 
@@ -151,6 +166,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **DRAKE, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
   - DRUDDIGON:75 SALAMENCE:68 GARCHOMP:68 CYCLIZAR:72 DRAGAPULT:63 NOIVERN:71
   - against SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 DRAGONITE:65 SALAMENCE:68
+- **WALLACE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - DRUDDIGON:75 SALAMENCE:69 GARCHOMP:68 CYCLIZAR:72 DRAGAPULT:64 NOIVERN:72
+  - against SWAMPERT:68 PELIPPER:68 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71
 
 ## dragon-average-2-r2x54
 
@@ -228,4 +246,19 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 DRAGONITE:65 SALAMENCE:68
 - **WALLACE, try 1: lost** (+3 above; before: 0 wild, 0 trainers, 0 min)
   - NOIVERN:74 GOODRA:70 HAXORUS:71 TURTONATOR:68 FLYGON:65 GARCHOMP:63
+  - against SWAMPERT:68 PELIPPER:68 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71
+- **SIDNEY, try 3: won** (+6 above; before: 0 wild, 0 trainers, 1 min)
+  - GOODRA:71 NOIVERN:74 HAXORUS:72 TURTONATOR:69 FLYGON:66 GARCHOMP:63
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 3: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - GOODRA:71 NOIVERN:74 HAXORUS:72 TURTONATOR:69 FLYGON:66 GARCHOMP:63
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - GOODRA:71 NOIVERN:75 HAXORUS:73 TURTONATOR:70 FLYGON:67 GARCHOMP:64
+  - against BEARTIC:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE:67
+- **DRAKE, try 2: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - GOODRA:72 NOIVERN:75 HAXORUS:73 TURTONATOR:70 FLYGON:67 GARCHOMP:64
+  - against SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 DRAGONITE:65 SALAMENCE:68
+- **WALLACE, try 2: won** (+5 above; before: 0 wild, 0 trainers, 1 min)
+  - GOODRA:73 NOIVERN:76 HAXORUS:74 TURTONATOR:71 FLYGON:68 GARCHOMP:65
   - against SWAMPERT:68 PELIPPER:68 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71

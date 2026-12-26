@@ -105,3 +105,17 @@
 - [12:08, 8 badges, VictoryRoad_B2F] (auto) Caught: SERPERIOR:61. Party: DRUDDIGON:73 NOIVERN:69 SALAMENCE:66 GARCHOMP:66 CYCLIZAR:69 DRAGAPULT:61.
 - [12:19, 8 badges, EverGrandeCity] [12:xx, 8 badges, EverGrandeCity] Beat rival MAY at League door (Druddigon KO'd by Darmanitan-G Icicle Crash; Garchomp Flamethrower swept Darmanitan/Jynx/Furret; Mega Froslass Ice Beam one-shot Garchomp; Cyclizar finished). Caught SERPERIOR (in PC box1). Bought 6 REVIVE + 6 SUPER_POTION at Lavaridge Mart. Party: Druddigon L74 (fainted), Salamence 67, Garchomp 66 (fainted), Cyclizar 70, Dragapult 62, Noivern 70. Next: Elite Four. Ice/Dragon threat: use Flamethrower on ice types.
 - [12:20, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: DRUDDIGON:74 SALAMENCE:67 GARCHOMP:66 CYCLIZAR:70 DRAGAPULT:62 NOIVERN:70. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:22, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: DRUDDIGON:74 SALAMENCE:67 GARCHOMP:67 CYCLIZAR:70 DRAGAPULT:62 NOIVERN:70. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:22, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:23, 8 badges, EverGrandeCity_SidneysRoom] [12:25, 8 badges, SidneysRoom] Beat SIDNEY (auto, 3 turns). Team fully healed. Next: Elite Four (Phoebe etc.). Party: Druddigon L74, Salamence L67, Garchomp L67, Cyclizar L70, Dragapult L63, Noivern L70.
+- [12:23, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: DRUDDIGON:74 SALAMENCE:67 GARCHOMP:67 CYCLIZAR:70 DRAGAPULT:63 NOIVERN:70. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:27, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:27, 8 badges, EverGrandeCity_PhoebesRoom] [12:30] Beat PHOEBE (auto, 14 turns), party fully healed. Next: GLACIA (Ice types, watch out for Ice moves on Dragon/Flying team) then DRAKE then Champion WALLACE.
+- [12:27, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: DRUDDIGON:74 SALAMENCE:68 GARCHOMP:67 CYCLIZAR:71 DRAGAPULT:63 NOIVERN:71. Theirs: BEARTIC:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE:67.
+- [12:31, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:31, 8 badges, EverGrandeCity_GlaciasRoom] [12:36] Beat GLACIA (auto, 19 turns), healed. Next: DRAKE (Dragon types) then Champion WALLACE.
+- [12:31, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: DRUDDIGON:75 SALAMENCE:68 GARCHOMP:68 CYCLIZAR:72 DRAGAPULT:63 NOIVERN:71. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 DRAGONITE:65 SALAMENCE:68.
+- [12:34, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:34, 8 badges, EverGrandeCity_DrakesRoom] [12:41] Beat DRAKE (auto, 6 turns), healed. Next: Champion WALLACE (water team, likely Milotic/Ludicolo/Kingdra etc).
+- [12:34, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: DRUDDIGON:75 SALAMENCE:69 GARCHOMP:68 CYCLIZAR:72 DRAGAPULT:64 NOIVERN:72. Theirs: SWAMPERT:68 PELIPPER:68 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [12:38, 8 badges, EverGrandeCity_HallOfFame] [12:39] HALL OF FAME reached. Beat WALLACE (auto, 10 turns, Swampert/Pelipper/Ludicolo/Whiscash/Milotic/Gyarados). Credits done; now in EverGrandeCity_HallOfFame, Next: postgame (rematches with Wally and Gym leaders). Final party: Druddigon L76, Salamence L69, Garchomp L69, Cyclizar L73, Dragapult L64, Noivern L73. Review filed (8/10).

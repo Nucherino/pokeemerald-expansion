@@ -119,3 +119,25 @@
 - [11:55, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
 - [11:55, 8 badges, EverGrandeCity_PhoebesRoom] [11:58] Beat ELITE FOUR SIDNEY (auto) and PHOEBE (turn-by-turn; her team is Ghost/Fairy Mismagius which shuts out Dragon, Dusknoir Ice Punch 4x on Garchomp). Team healed after each win. Next: GLACIA (Ice) then DRAKE, then CHAMPION Wallace/Steven. Ice is the big threat to Dragon/Ground types; use Flying/Normal/Fire vs ice. Lost Garchomp, Haxorus, Goodra low, Noivern low; use Full Restore/Revive from bag between rooms.
 - [11:55, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: NOIVERN:73 GOODRA:69 HAXORUS:71 TURTONATOR:67 FLYGON:64 GARCHOMP:62. Theirs: BEARTIC:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE:67.
+- [11:56, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: NOIVERN:73 GOODRA:69 HAXORUS:71 TURTONATOR:67 FLYGON:64 GARCHOMP:62. Theirs: BEARTIC:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE:67.
+- [11:59, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:00, 8 badges, EverGrandeCity_GlaciasRoom] Beat GLACIA (Elite 3). Lost Haxorus, Flygon, Turtonator, Garchomp, Noivern to her Ice team; Goodra finished with Full Restore + Dragon Pulse. Next: DRAKE, then Champion. Use Full Restore (x5 left) mid-battle on Goodra; switch in fresh mons before Ice coverage.
+- [12:00, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: NOIVERN:73 GOODRA:70 HAXORUS:71 TURTONATOR:67 FLYGON:65 GARCHOMP:62. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 DRAGONITE:65 SALAMENCE:68.
+- [12:02, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:02, 8 badges, EverGrandeCity_DrakesRoom] Beat DRAKE (auto, 9 turns, healed). Next: CHAMPION.
+- [12:02, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: NOIVERN:74 GOODRA:70 HAXORUS:71 TURTONATOR:68 FLYGON:65 GARCHOMP:63. Theirs: SWAMPERT:68 PELIPPER:68 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [12:07, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to WALLACE: SWAMPERT:68 PELIPPER:68 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71. Party: NOIVERN:74 GOODRA:71 HAXORUS:72 TURTONATOR:69 FLYGON:66 GARCHOMP:63.
+- [12:08, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GOODRA:71 NOIVERN:74 HAXORUS:72 TURTONATOR:69 FLYGON:66 GARCHOMP:63. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:10, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:11, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: GOODRA:71 NOIVERN:74 HAXORUS:72 TURTONATOR:69 FLYGON:66 GARCHOMP:63. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:11, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: GOODRA:71 NOIVERN:74 HAXORUS:72 TURTONATOR:69 FLYGON:66 GARCHOMP:63. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:14, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:14, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GOODRA:71 NOIVERN:75 HAXORUS:73 TURTONATOR:70 FLYGON:67 GARCHOMP:64. Theirs: BEARTIC:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE:67.
+- [12:18, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:19, 8 badges, EverGrandeCity_GlaciasRoom] Beat GLACIA (Elite 4 #3) this try. Cloyster Icicle Spear (crit, multi-hit) one-shot Flygon from full and Garchomp after Surf; Full Restore used on Turtonator and Haxorus. Walrein Ice Beam is brutal vs Dragon mons. Next: DRAKE, then WALLACE (champion, beat us last try).
+- [12:19, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GOODRA:72 NOIVERN:75 HAXORUS:73 TURTONATOR:70 FLYGON:67 GARCHOMP:64. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 DRAGONITE:65 SALAMENCE:68.
+- [12:22, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:22, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: GOODRA:72 NOIVERN:76 HAXORUS:74 TURTONATOR:71 FLYGON:68 GARCHOMP:65. Theirs: SWAMPERT:68 PELIPPER:68 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [12:24, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: GOODRA:73 NOIVERN:76 HAXORUS:74 TURTONATOR:71 FLYGON:68 GARCHOMP:65. Theirs: SWAMPERT:68 PELIPPER:68 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [12:26, 8 badges, EverGrandeCity_HallOfFame] Beat WALLACE on try 2 and became LEAGUE CHAMPION, Hall of Fame reached at 12:27 play time, credits seen. Final team: Goodra 73, Noivern 76, Haxorus 74, Turtonator 71, Flygon 68, Garchomp 65. Late: Flygon was one-shot by Milotic's Ice Beam at full HP (216) (Ice is 2x on Dragon); Noivern got Ice-Beamed to 1 HP by Ludicolo.
+- [12:27, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached (12:27), beat Wallace on try 2. Game returned to Brendan's house after credits. Final bug report and review filed.
