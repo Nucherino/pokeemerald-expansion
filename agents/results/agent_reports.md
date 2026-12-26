@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 01:39
+# Agent reports, Dec 26 01:44
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -10,7 +10,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (4)
 
-### bug-average-0-all54 (8 badges, playing)
+### bug-average-0-all54 (8 badges, done)
 - **1:38 SlateportCity_OceanicMuseum_2F**: Devon goods: the quest log still said to deliver them to Capt. Stern, and Dock in Stern's Shipyard said Stern had gone off somewhere. Stern was not on Shipyard 1F/2F or in the Oceanic Museum; the Devon Parts went away after beating the Team Aqua grunt in the Museum 2F (it was then 'handed over'), with no clear sign of Stern. A clearer hint where Stern is (or that the parts were delivered) would help.
 - **8:14 MossdeepCity**: The Armaldo trial in Mossdeep City (talked to ARMALDO, a wild-style encounter at L55, raining, its aura flared, Attack boosted) wiped my whole team of L53-57 Pokémon. Its Crush Claw, X-Scissor and Rock Blast did 100+ damage per hit: Pinsir (153 HP) died after one hit from 67 HP, Centiskorch (187 HP) and Dustox (149 HP, from full) died to Rock Blast in one turn. It is a Rock/Bug type, so a Bug-only team is weak to Rock 2x; nothing on my team could resist it, and the trial gives no way to see its strength first. Suggest a level/stat check or a warning before the fight, or a guardian that matches the team's level.
 
@@ -20,9 +20,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (27)
+## Reviews (29)
 
-### bug-average-0-all54 (8 badges, playing)
+### bug-average-0-all54 (8 badges, done)
 - **0:48 RustboroCity_Gym**: Score 4. Fun: the bug-only team is a real puzzle, and watching Wurmple become Cascoon and Dustox, and Metapod become Butterfree, is satisfying; Bugsy's Mud Shot gift felt like a considerate hand-up for a type that is weak to Rock. Dragged: wild grass on Route 104 keeps knocking my lead out in one or two battles, so training means constant trips back to the Rustboro Center. Confusing: the Venipede's Poison moves were nearly useless against Geodude and nothing in the game warned me before the first gym loss, and the Exp Share spreads XP thinly. Team and type: Bug felt viable but tight; Surskit (Water Gun/Mud Shot) and Dustox (Confusion) carried the gym, and I want more Water and Ground options before the next gym.
 - **1:21 DewfordTown_Gym**: Score 3/5. Badge 2 (Brawly) was a close, satisfying fight: he had Scraggy, Machop, Croagunk, Makuhita, and Makuhita's Knock Off plus Dustox's low HP made it a grind of Potions. The Bug type works through Gust and Psybeam but feels thin: Fighting, Dark and Poison foes resist or hit back hard, and Bug moves get few answers. Dewford's gym trainers were quick to clear and the Exp Share keeps the team levelling. Traveling by boat from Route 104 felt smooth; the story beats (Devon goods, May) are fine.
 - **2:10 MauvilleCity_Gym**: Score 4. Fun to build a bug team around Butterfree and Dustox, and the Wattson fight rewarded a turn-by-turn plan. Dragged: Manectric's Thunder Wave and Howl plus Wattson's Super Potions made the fight long, and Electric's 2x on Bug/Water Masquerain (one Shock Wave KO) felt harsh. Confusing: nothing signposts that Ground is the only answer to Electric, and only Masquerain can learn Mud Shot from TM05. Type: bug is solid, but a monotype with no Ground or Rock coverage for Electric gym leaders needs a clearer hint or an extra option.
@@ -31,6 +31,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:06 FortreeCity_Gym**: 8/10. Fortree's Winona was a real fight: her Flying and Fairy/Flying team punishes bug types, so I lost once and had to rethink the team, and that felt fair. Centiskorch (Fire/Bug) and Butterfree carried well once I had Overheat, Flame Wheel and Air Slash in the team. The Exp Share spread levels nicely, so the back half of the party stayed usable. The bug-only team has a thin spot against Flying and Steel, which makes the Gyms feel like a puzzle, and I liked that. Winona's Brave Bird TM is a good reward.
 - **6:49 MossdeepCity_Gym**: 8/10. The Mossdeep and Fortree stretch felt rewarding for a Bug player: Psychic-type gyms and Winona's flyers were fair fights once the team was levelled, and the Bug team looks distinct. Dragging parts were long walks between Gyms and the Maxie/Aqua side trips. Confusing: the Winona rematch needed the team rebuilt around Flying-resistant moves, and Rock Tomb/Brave Bird coverage was hard to find. The team felt powerful against bosses of level 46-50, with Dustox and Centiskorch carrying the fights.
 - **8:58 SootopolisCity_Gym_1F**: 8/10 Juan's gym was a fair fight with a nice Sootopolis atmosphere, and the badge-only Surf/Waterfall rules make travel smooth. The route to the gym was the rough part: the go tool looped and dove me through an underwater map, and I had to find Wallace and Steven by hand at the gym door. The monotype-bug team had a few tough moments (Armaldo trial wiped the team), but the training loop on Route 119 made it recoverable.
+- **12:29 EverGrandeCity_HallOfFame**: 8/10 for a monotype Bug run: the Bug type gives a varied team (Pinsir, Vespiquen, Scolipede, Masquerain, Dustox, Centiskorch) and the Elite Four and Champion are a real test. The Champion Wallace's team is very water-heavy, so Bug/Fire mons get punished by Water Spout and Ice Beam while Earthquake, Venoshock and Lunge carry the fight. Mega Gyarados with Hyper Beam and Crunch was the hardest moment; Bug-only coverage against Water/Flying left us reaching for Full Restores. Mid-game coverage (Rock and Ground for Flying) felt thin for a Bug-only team, and the Earthquake Immunity to Flying types is a trap. Overall smooth and fun.
+- **12:29 LittlerootTown_BrendansHouse_2F**: 8/10. Best: the all-Bug team made the whole run feel like a real plan, and the Elite Four and Champion fights (Sidney, Phoebe, Glacia, Drake, Wallace) were tense but winnable with a mix of Bug, Poison and Fire moves. Worst: the late game was a grind of close calls: Drake's Mega Salamence nearly swept, and Wallace's Wailord and Mega Gyarados cost us Scolipede. Yes, the team felt powerful against the strong bosses, though only just at the end, and it leaned on Dustox's Venoshock and Masquerain's Bug Buzz to finish fights.
 
 ### bug-average-1-all54 (8 badges, done)
 - **0:44 RustboroCity_Gym**: Score 3 of 5. Fun: the Bug line is charming to build (Grubbin's Mud Shot/Mud Slap felt like the right answer to rock, and Exp Share spreads XP nicely). Dragged: Roxanne's gym was a grind for a bug team, since Gust and Harden are nearly useless against rock and Nosepass's Defense wall ate my Confusion and Tackle. Confusing: nothing in the Gym or the town says that Bug is weak to Rock and resisted by Fighting-type alternatives, so I learned the matchup only by losing HP. Team felt: Grubbin carried the early game, Butterfree/Dustox learned random status and psychic moves that were hard to use well; the new-move prompts made me pick a slot blind. Badge reward and the TM06 gift were nice.
@@ -57,7 +59,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (11)
 
-### bug-average-0-all54 (8 badges, playing)
+### bug-average-0-all54 (8 badges, done)
 - **1:21 DewfordTown_Gym**: Battle move-learn screen: when a Pokémon wants a 5th move, the screen says "Should another move be forgotten" but gives no on-screen list of the four current moves with power/type; I had to press DOWN and A blindly to pick which move to forget. Showing the four moves plus the new one with a cursor and a Yes/No prompt would be clearer.
 - **3:25 LavaridgeTown_Gym_1F**: Start menu: the list is plain and clear, but the entries have no hint of what they hold, and the move-learn prompt is hard to use: the game asks which move to forget, and the only way is to count DOWN presses blind, with no list of the current four moves and their PP shown on that screen. Suggest showing the four current moves with a cursor and a short description of the new move before the choice.
 - **5:06 FortreeCity_Gym**: Pokémon summary screen (START > POKéMON > pick Pokémon > SUMMARY), the pages Profile, Skills and Battle Moves. The Skills page showed a stray line of Japanese katakana text ("ラ87 111 103") where a label should be, which looks garbled. On the Battle Moves page the PP text is cramped ("PP20/20", "PP10/10" with no space), and the Profile page repeats the species name under the nickname ("Dustox /Dustox"). Change: fix the stray text, add a space after PP, and show the species name only once; the rest reads well with the type colours.
@@ -76,7 +78,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Lost, and asked for help (29)
 
-### bug-average-0-all54 (8 badges, playing)
+### bug-average-0-all54 (8 badges, done)
 - **0:49 PetalburgCity_Gym**: How do I reach Dewford Town to challenge Brawly: Mr. Briney's house on Route 104 is empty and no boat is offered yet.
 - **1:35 SlateportCity**: Devon goods must go to Captain Stern, but Dock at Stern's Shipyard says Stern went off somewhere; I searched Shipyard 1F and 2F and Slateport City's people and cannot find Stern.
 - **7:05 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern the way north is blocked by four 'rival brendan' sprites that are really the Submarine Explorer hull; interacting only says it is the stolen submarine. Where is Archie / how do I continue the Team Aqua story here?

@@ -20,14 +20,14 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 7.0 | 1.0 |
 | JUAN rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
 | SIDNEY | 3 | 3 | 3.0 | 8.0 | 8.7 |
-| PHOEBE | 3 | 2 | 2.7 | 6.3 | 0.0 |
-| GLACIA | 3 | 2 | 2.0 | 6.7 | 0.0 |
-| DRAKE | 3 | 1 | 1.5 | 7.5 | 0.0 |
+| PHOEBE | 3 | 2 | 3.0 | 7.0 | 0.0 |
+| GLACIA | 3 | 2 | 2.3 | 7.7 | 0.0 |
+| DRAKE | 3 | 1 | 1.7 | 5.7 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 6.0 | 0.0 |
 | ROXANNE rematch | 2 | 1 | 1.5 | 11.0 | 0.5 |
 | NORMAN rematch | 1 | 0 | - | - | - |
 | BRAWLY rematch | 2 | 1 | 1.5 | 11.5 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 11.0 | 0.0 |
-| WALLACE | 2 | 2 | 1.0 | 8.0 | 0.0 |
 
 ## bug-average-0-all54
 
@@ -100,6 +100,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **SIDNEY, try 2: won** (+4 above; before: 0 wild, 0 trainers, 1 min)
   - SCOLIPEDE:69 VESPIQUEN:66 CENTISKORCH:68 PINSIR:62 MASQUERAIN:72 DUSTOX:71
   - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - SCOLIPEDE:69 VESPIQUEN:67 CENTISKORCH:68 PINSIR:63 MASQUERAIN:72 DUSTOX:71
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - SCOLIPEDE:69 VESPIQUEN:68 CENTISKORCH:68 PINSIR:63 MASQUERAIN:73 DUSTOX:71
+  - against ABOMASNOW:66 MAMOSWINE:66 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69
+- **DRAKE, try 2: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - SCOLIPEDE:70 VESPIQUEN:68 CENTISKORCH:68 PINSIR:64 MASQUERAIN:74 DUSTOX:72
+  - against DRAMPA:65 APPLETUN:65 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **WALLACE, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - SCOLIPEDE:70 VESPIQUEN:69 CENTISKORCH:69 PINSIR:64 MASQUERAIN:74 DUSTOX:73
+  - against WAILORD:66 TENTACRUEL:66 LUDICOLO:67 SEAKING:67 MILOTIC:69 GYARADOS:72
 
 ## bug-average-1-all54
 
