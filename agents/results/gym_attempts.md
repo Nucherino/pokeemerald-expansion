@@ -17,14 +17,16 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | JUAN | 3 | 2 | 1.7 | 2.3 | 15.7 |
 | WATTSON rematch | 3 | 3 | 1.3 | 7.7 | 8.7 |
 | FLANNERY rematch | 3 | 1 | 2.0 | 9.5 | 0.5 |
+| TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 7.0 | 1.0 |
+| JUAN rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
+| SIDNEY | 3 | 3 | 3.0 | 8.0 | 8.7 |
+| PHOEBE | 3 | 2 | 2.7 | 6.3 | 0.0 |
+| GLACIA | 3 | 2 | 2.0 | 6.7 | 0.0 |
+| DRAKE | 3 | 1 | 1.5 | 7.5 | 0.0 |
 | ROXANNE rematch | 2 | 1 | 1.5 | 11.0 | 0.5 |
 | NORMAN rematch | 1 | 0 | - | - | - |
 | BRAWLY rematch | 2 | 1 | 1.5 | 11.5 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 11.0 | 0.0 |
-| SIDNEY | 2 | 2 | 3.5 | 10.0 | 9.0 |
-| PHOEBE | 2 | 1 | 3.5 | 9.0 | 0.0 |
-| GLACIA | 2 | 1 | 2.5 | 9.5 | 0.0 |
-| DRAKE | 2 | 1 | 1.5 | 7.5 | 0.0 |
 | WALLACE | 2 | 2 | 1.0 | 8.0 | 0.0 |
 
 ## bug-average-0-all54
@@ -77,6 +79,27 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY rematch, try 3: won** (+7 above; before: 1 wild, 0 trainers, 6 min)
   - MASQUERAIN:65 DUSTOX:63 CENTISKORCH:61 SCOLIPEDE:62 VESPIQUEN:60 PINSIR:59
   - against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **TATE_AND_LIZA rematch, try 1: won** (+7 above; before: 1 wild, 0 trainers, 14 min)
+  - MASQUERAIN:65 DUSTOX:63 CENTISKORCH:62 SCOLIPEDE:62 VESPIQUEN:61 PINSIR:59
+  - against CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **JUAN rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 3 min)
+  - MASQUERAIN:66 DUSTOX:64 CENTISKORCH:63 SCOLIPEDE:63 VESPIQUEN:61 PINSIR:60
+  - against LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **SIDNEY, try 1: won** (+1 above; before: 8 wild, 15 trainers, 44 min)
+  - PINSIR:62 VESPIQUEN:64 CENTISKORCH:66 SCOLIPEDE:67 MASQUERAIN:69 DUSTOX:69
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - PINSIR:62 VESPIQUEN:65 CENTISKORCH:66 SCOLIPEDE:68 MASQUERAIN:70 DUSTOX:69
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - PINSIR:62 VESPIQUEN:65 CENTISKORCH:66 SCOLIPEDE:68 MASQUERAIN:70 DUSTOX:70
+  - against ABOMASNOW:66 MAMOSWINE:66 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69
+- **DRAKE, try 1: lost** (-1 above; before: 0 wild, 0 trainers, 0 min)
+  - PINSIR:62 VESPIQUEN:66 CENTISKORCH:67 SCOLIPEDE:69 MASQUERAIN:71 DUSTOX:70
+  - against DRAMPA:65 APPLETUN:65 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **SIDNEY, try 2: won** (+4 above; before: 0 wild, 0 trainers, 1 min)
+  - SCOLIPEDE:69 VESPIQUEN:66 CENTISKORCH:68 PINSIR:62 MASQUERAIN:72 DUSTOX:71
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
 
 ## bug-average-1-all54
 

@@ -95,3 +95,20 @@
 - [10:24, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 2. Party: MASQUERAIN:64 DUSTOX:62 CENTISKORCH:60 SCOLIPEDE:62 VESPIQUEN:60 PINSIR:59. Theirs: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
 - [10:28, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to FLANNERY_5: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58. Party: MASQUERAIN:64 DUSTOX:63 CENTISKORCH:61 SCOLIPEDE:62 VESPIQUEN:60 PINSIR:59.
 - [10:33, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 3. Party: MASQUERAIN:64 DUSTOX:63 CENTISKORCH:61 SCOLIPEDE:62 VESPIQUEN:60 PINSIR:59. Theirs: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:36, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 3. Party: MASQUERAIN:65 DUSTOX:63 CENTISKORCH:61 SCOLIPEDE:62 VESPIQUEN:60 PINSIR:59. Theirs: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:37, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:38, 8 badges, LavaridgeTown_Gym_1F] [10:36] Beat FLANNERY_5 rematch on try 3 (1 Lavaridge done; gym rematches 2/4 incl. Wattson). Next: Tate&Liza (Mossdeep), Juan (Sootopolis), Winona, Norman, etc. Heal first each time.
+- [10:41, 8 badges, Route118] (auto) Caught: VIVILLON_ICY_SNOW:61. Party: MASQUERAIN:65 DUSTOX:63 CENTISKORCH:62 SCOLIPEDE:62 VESPIQUEN:61 PINSIR:59.
+- [10:52, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: MASQUERAIN:65 DUSTOX:63 CENTISKORCH:62 SCOLIPEDE:62 VESPIQUEN:61 PINSIR:59. Theirs: CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [10:55, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [10:55, 8 badges, MossdeepCity_Gym] [10:55] Beat TATE&LIZA rematch (auto, 14 turns, easy). Gym rematches now 3 of 4 (Wattson, Flannery, Tate&Liza... Juan in Sootopolis next, then ROXANNE/BRAWLY/NORMAN/WINONA in Next list). Vivillon Icy Snow caught and sitting in PC BOX1 (party full).
+- [10:58, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: MASQUERAIN:66 DUSTOX:64 CENTISKORCH:63 SCOLIPEDE:63 VESPIQUEN:61 PINSIR:60. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [11:02, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [11:02, 8 badges, SootopolisCity_Gym_1F] [11:02] All 4 gym rematches done (Wattson, Flannery, Tate&Liza, Juan). VICTORY ROAD unlocked. Next: Ever Grande City -> Victory Road -> League. Heal before going; buy Revives/Ultra balls at League Mart.
+- [11:10, 8 badges, VictoryRoad_1F] [11:10] Resumed run at VictoryRoad_1F, 8 badges, party: PINSIR L61, DUSTOX L65, CENTISKORCH L64, SCOLIPEDE L64, VESPIQUEN L62, MASQUERAIN L67. In a wild battle vs Wormadam Plant at start. Next: Ever Grande City -> Victory Road -> League. Heal, buy Revives at League Mart.
+- [11:11, 8 badges, VictoryRoad_1F] (auto) Caught: FORRETRESS:61. Party: PINSIR:61 DUSTOX:66 CENTISKORCH:64 SCOLIPEDE:65 VESPIQUEN:62 MASQUERAIN:67.
+- [11:14, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:29, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to KATELYNN: GARDEVOIR:55 SLAKING:55. Party: DUSTOX:68 VESPIQUEN:63 CENTISKORCH:65 SCOLIPEDE:67 MASQUERAIN:68 PINSIR:61.
+- [11:45, 8 badges, EverGrandeCity_PokemonLeague_1F] [11:45] In Pokemon League hall (EverGrandeCity_PokemonLeague_1F), healed. Bought 6 REVIVE, 6 FULL_RESTORE, 4 ULTRA_BALL. Beat Katelynn/Quincy/Edgar on Victory Road, rival (labelled BRENDAN_EVER_GRANDE, but speaks as MAY, Swellow/Jumpluff/Swanna/Talonflame/Noivern/Corviknight) in Ever Grande City. Forretress L61 caught (in PC BOX1). Next: Elite Four (Sidney, Phoebe, Glacia, Drake, Champion Wallace).
+- [11:46, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: PINSIR:62 VESPIQUEN:64 CENTISKORCH:66 SCOLIPEDE:67 MASQUERAIN:69 DUSTOX:69. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:49, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
