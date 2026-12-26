@@ -32,3 +32,12 @@
 - [3:06, 3 badges, MauvilleCity_PokemonCenter_1F] Team Magma Mt Chimney: Maxie beaten (auto, Boldore dropped to 1HP). Healed at Mauville. Next: Lavaridge Gym (Flannery, badge 4). Team: Graveler x2 L31, Cranidos L27, Aerodactyl L30, Boldore L31, Binacle L27.
 - [3:08, 3 badges, Route112] (auto) Caught: CARBINK:27. Party: GRAVELER:31 GRAVELER:31 CRANIDOS:27 AERODACTYL:30 BINACLE:27 BOLDORE:31.
 - [3:09, 3 badges, Route112] (auto) Caught: LUNATONE:27. Party: GRAVELER:32 GRAVELER:31 CRANIDOS:27 AERODACTYL:31 BINACLE:27 BOLDORE:31.
+- [3:21, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: BINACLE:28 GRAVELER:31 CRANIDOS:28 AERODACTYL:31 GRAVELER:32 BOLDORE:32. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:24, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:24, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: BINACLE:28 GRAVELER:32 CRANIDOS:28 AERODACTYL:32 GRAVELER:33 BOLDORE:32.
+- [3:24, 4 badges, LavaridgeTown_Gym_1F] [badge 4 Heat, Flannery, Lavaridge] Won auto (13 turns). Lost Binacle and Boldore. Got TM99 Overheat. Next: Petalburg (Norman, needs 4 badges -> now ok). Team: Graveler x2 L31-32, Cranidos L27, Aerodactyl L30, Boldore L32, Binacle L28, Carbink L27, Lunatone L27.
+- [3:29, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: BINACLE:29 GRAVELER:32 CRANIDOS:29 AERODACTYL:32 BOLDORE:33 GRAVELER:33. Theirs: GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35.
+- [3:34, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:34, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: BINACLE:29 GRAVELER:34 RAMPARDOS:30 AERODACTYL:32 BOLDORE:33 GRAVELER:34.
+- [3:36, 5 badges, PetalburgCity_WallysHouse] [badge 5 Balance, Norman, Petalburg] Won auto (28 turns, lost 5 Pokémon). Got HM03 Surf, TM34 Facade, Vs Seeker. Cranidos evolved to Rampardos. Next: Route 104 / Rustboro (Roxanne, rock gym - good matchup? Rock vs Rock is neutral; Roxanne is Rock, so use Water/Grass/Ground: Graveler is Ground? careful). Team: Rampardos, Graveler x2 L32-33, Aerodactyl L32, Boldore L33, Binacle L29.
+- [6:26, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GIGALITH:42 BINACLE:37 AERODACTYL:40 GOLEM:41 GOLEM:41 RAMPARDOS:38. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.

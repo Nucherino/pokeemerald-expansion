@@ -12,7 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 3 | 1.0 | 3.0 | 4.7 |
 | FLANNERY | 3 | 3 | 1.0 | -0.3 | 9.0 |
 | NORMAN | 3 | 2 | 1.3 | -0.3 | 5.3 |
-| WINONA | 1 | 1 | 1.0 | -3.0 | 3.0 |
+| WINONA | 3 | 3 | 1.0 | -2.0 | 15.7 |
 
 ## rock-average-0-r2x54
 
@@ -58,6 +58,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (-2 above; before: 0 wild, 3 trainers, 5 min)
   - LYCANROC_MIDDAY:32 ROGGENROLA:32 GRAVELER:32 GRAVELER:31 ROGGENROLA:32 GRAVELER:33
   - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (+0 above; before: 19 wild, 54 trainers, 122 min)
+  - LYCANROC_MIDDAY:45 ROGGENROLA:45 BASTIODON:32 GOLEM:41 RAMPARDOS:38 GOLEM:42
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## rock-average-2-r2x54
 
@@ -76,3 +79,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (-2 above; before: 0 wild, 3 trainers, 5 min)
   - BINACLE:29 GRAVELER:32 CRANIDOS:29 AERODACTYL:32 BOLDORE:33 GRAVELER:33
   - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (-3 above; before: 25 wild, 27 trainers, 174 min)
+  - GIGALITH:42 BINACLE:38 AERODACTYL:40 GOLEM:41 GOLEM:42 RAMPARDOS:39
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
