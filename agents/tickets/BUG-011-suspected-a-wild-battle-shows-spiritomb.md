@@ -1,0 +1,23 @@
+---
+id: BUG-011
+team: bugs
+title: Suspected: a wild battle shows Spiritomb's picture and box while its text and data are Rotom
+status: open
+needs_owner: no
+size: normal
+seen: 1
+found_by: bugs-lead
+evidence: ghost-average-1-r3x54, Route 121, 8:02 (its bugs.md and session talk); not reproduced; no picture of the battle kept
+tokens: 236252
+---
+
+## What
+One player on Route 121 (6 Badges) saw a wild battle whose picture and name box were Spiritomb's, while the battle text and the party-screen data said ROTOM Lv42 (Electric/Ghost); it then printed "The wild Rotom fainted!". It is not known whether the game drew the wrong Pokémon or the players' tool mixed up two encounters in a row (its own replies named both, both Lv42). Not reproduced.
+
+
+## Proposed change
+First establish whether it happens: on Route 121 walk into visible wild Pokémon in quick succession (Rotom and Spiritomb are both in the Ghost list, app/src/monotype/data/wild_lists.h) and take a picture at each battle start. If the picture and the data ever differ, fix that; if not, close as a tool fault.
+
+
+## Log
+- bugs lead, r3x54: read the session's replies (catch SPIRITOMB found none; catch ROTOM answered "Ran against a wild SPIRITOMB" and then "ROTOM Lv42 ... the battle is still on"). The report's own picture is of the field, after the battle.

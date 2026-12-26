@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Open (53)
+## Open (63)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -19,35 +19,44 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-010](ANI-010-bite-a-half-second-snap-with-thin-white.md) | animation | Bite: a half-second snap with thin white teeth | 66 | normal | **yes** |
 | [TXT-012](TXT-012-lost-boss-fights-give-no-hint-what-to-br.md) | text | Lost boss fights give no hint what to bring | 61 | normal | **yes** |
 | [ANI-009](ANI-009-rock-slide-small-pebbles-hover-round-the.md) | animation | Rock Slide: small pebbles hover round the target and nothing lands | 53 | normal | **yes** |
+| [TLS-064](TLS-064-look-does-not-list-the-legendary-in-the.md) | tools | `look` does not list the legendary in the Cave of Origin until the player is near it | 47 | normal |  |
 | [ANI-017](ANI-017-psychic-a-90-power-move-where-nothing-st.md) | animation | Psychic: a 90-power move where nothing strikes the target | 46 | normal | **yes** |
 | [ANI-014](ANI-014-night-slash-and-air-slash-a-tiny-claw-ma.md) | animation | Night Slash and Air Slash: a tiny claw mark in a long fade | 42 | normal | **yes** |
 | [ANI-012](ANI-012-aerial-ace-the-slash-is-a-hair-thin-line.md) | animation | Aerial Ace: the slash is a hair-thin line, then a second of nothing | 41 | normal | **yes** |
 | [ANI-013](ANI-013-dragon-pulse-and-water-pulse-the-same-th.md) | animation | Dragon Pulse and Water Pulse: the same thin rings, no hit at the end | 40 | normal | **yes** |
+| [TLS-069](TLS-069-catch-still-throws-its-balls-at-a-wild-p.md) | tools | `catch` still throws its Balls at a wild Pokémon over half HP after a weakening hit failed (TLS-057 left over) | 38 | small |  |
 | [ANI-018](ANI-018-psybeam-thin-yellow-hoops-and-no-hit-at.md) | animation | Psybeam: thin yellow hoops and no hit at the end | 35 | normal | **yes** |
 | [ANI-011](ANI-011-take-down-a-90-power-tackle-that-is-one.md) | animation | Take Down: a 90-power tackle that is one small star | 34 | normal | **yes** |
 | [ANI-024](ANI-024-mega-evolution-make-your-mega-a-moment.md) | animation | Mega Evolution: make your Mega a moment | 34 | hard | **yes** |
 | [ANI-019](ANI-019-brick-break-three-little-taps-and-a-smal.md) | animation | Brick Break: three little taps and a small grey fist in a long dim | 33 | normal | **yes** |
 | [ANI-022](ANI-022-mud-shot-pale-see-through-dots-that-bare.md) | animation | Mud Shot: pale see-through dots that barely show | 33 | normal | **yes** |
+| [TLS-066](TLS-066-trips-report-one-has-mega-evolved-line-p.md) | tools | Trips report one 'has Mega Evolved' line per fight with no fight beside it, and players report a looping message | 33 | small |  |
 | [ANI-025](ANI-025-moonblast-the-orb-arrives-and-nothing-ha.md) | animation | Moonblast: the orb arrives and nothing happens | 30 | normal | **yes** |
 | [ANI-027](ANI-027-knock-off-a-small-yellow-scratch-above-t.md) | animation | Knock Off: a small yellow scratch above the target's head | 29 | small | **yes** |
 | [UI-020](UI-020-battle-how-well-a-move-works-shows-only.md) | ui | Battle: how well a move works shows only as a small arrow for the chosen move | 27 | normal | **yes** |
 | [ANI-028](ANI-028-bug-buzz-the-sound-waves-stay-on-the-use.md) | animation | Bug Buzz: the sound waves stay on the user and never reach the target | 24 | normal | **yes** |
+| [TLS-072](TLS-072-the-move-forget-question-reaches-players.md) | tools | The move-forget question reaches players as text only, with no way to see which move goes | 23 | small |  |
 | [UI-018](UI-018-bag-the-other-pockets-are-only-tiny-unla.md) | ui | Bag: the other pockets are only tiny unlabelled icons | 23 | normal | **yes** |
 | [ANI-020](ANI-020-power-gem-the-gems-never-visibly-hit-and.md) | animation | Power Gem: the gems never visibly hit, and the target does not react | 21 | normal | **yes** |
 | [ANI-021](ANI-021-acrobatics-hair-thin-scratch-lines-for-o.md) | animation | Acrobatics: hair-thin scratch lines for over a second | 20 | normal | **yes** |
 | [UI-019](UI-019-pokedex-list-mostly-rows-the-type-s-own.md) | ui | Pokedex list: mostly '----------' rows, the type's own kinds are hard to find | 20 | normal | **yes** |
 | [ANI-023](ANI-023-zen-headbutt-two-seconds-of-a-purple-bal.md) | animation | Zen Headbutt: two seconds of a purple ball sitting on the user | 19 | normal | **yes** |
 | [ANI-029](ANI-029-spark-a-tackle-that-is-one-tiny-star.md) | animation | Spark: a tackle that is one tiny star | 18 | small | **yes** |
+| [TLS-065](TLS-065-the-mega-hint-is-said-once-a-stone-whose.md) | tools | The Mega hint is said once: a stone whose Pokémon joins later is never given, and nothing speaks of it at a boss | 17 | normal |  |
 | [TXT-021](TXT-021-the-trial-s-mega-stone-line-does-not-say.md) | text | The trial's Mega Stone line does not say to hold the stone or how to Mega Evolve | 17 | small |  |
 | [ANI-026](ANI-026-foul-play-two-thin-pink-rings-and-no-blo.md) | animation | Foul Play: two thin pink rings and no blow | 15 | normal | **yes** |
 | [UI-021](UI-021-town-map-nothing-shows-where-to-go-next.md) | ui | Town map: nothing shows where to go next, and your own spot is easy to miss | 15 | normal | **yes** |
 | [UI-023](UI-023-quest-log-the-header-reads-done-0-after.md) | ui | Quest log: the header reads 'Done 0' after Badges and the Hall of Fame | 15 | small | **yes** |
+| [TLS-071](TLS-071-state-s-next-line-leaves-out-the-quest-l.md) | tools | `state`'s Next line leaves out the quest log's where-it-stands and 'WATTSON has the key' sentences | 14 | small |  |
 | [UI-022](UI-022-trainer-card-empty-badge-slots-look-like.md) | ui | Trainer Card: empty badge slots look like stray numbers, progress is not stated | 14 | normal | **yes** |
 | [SPR-010](SPR-010-alternatives-for-the-looks-of-golem-grav.md) | sprites | Alternatives for the looks of Golem, Graveler, Noibat, Shuppet | 12 | normal | **yes** |
 | [TLS-062](TLS-062-small-faults-of-the-players-tools-from-r.md) | tools | Small faults of the players' tools from round 2: catch with no name takes any type, braille signs print as garbage, dropped or doubled battle lines | 12 | normal |  |
 | [TXT-022](TXT-022-the-awakened-set-off-does-not-say-where.md) | text | 'The awakened ... set off' does not say where the legendary went | 11 | small |  |
 | [UI-024](UI-024-town-map-no-key-to-its-marks-and-only-th.md) | ui | Town map: no key to its marks, and only the place under the cursor is named | 11 | normal | **yes** |
 | [SPR-011](SPR-011-alternatives-for-the-looks-of-duskull-cu.md) | sprites | Alternatives for the looks of Duskull, Cubchoo, Swellow, Perrserker | 9 | normal | **yes** |
+| [TLS-068](TLS-068-go-hands-back-still-on-the-way-again-and.md) | tools | `go` hands back 'Still on the way' again and again with no sign of where it is (TLS-060 left over) | 9 | normal |  |
+| [TLS-070](TLS-070-an-explorer-walks-across-hoenn-to-the-re.md) | tools | An explorer walks across Hoenn to the rematches: should it fly when no unbeaten trainer is on the way? | 9 | small | **yes** |
+| [TLS-067](TLS-067-go-through-rusturf-tunnel-stops-at-23-4.md) | tools | `go` through Rusturf Tunnel stops at (23, 4) by the breakable rocks again and again, or gives up after 60 legs | 7 | normal |  |
 | [UI-010](UI-010-grey-out-fly-and-flash-in-the-party-menu.md) | ui | Grey out Fly and Flash in the party menu where they can't be used | 5 | small | **yes** |
 | [UI-026](UI-026-pokedex-info-page-the-weak-to-line-is-sm.md) | ui | Pokedex info page: the 'Weak to' line is small and crowded into the lower left | 5 | normal | **yes** |
 | [SPR-004](SPR-004-alternatives-for-the-looks-of-dugtrio-be.md) | sprites | Alternatives for the looks of Dugtrio, Beartic, Dusclops, Mightyena | 3 | normal | **yes** |
@@ -57,6 +66,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [SPR-008](SPR-008-alternatives-for-the-looks-of-nidorina-l.md) | sprites | Alternatives for the looks of Nidorina, Liepard, Grumpig, Machamp | 3 | normal | **yes** |
 | [SPR-009](SPR-009-alternatives-for-the-looks-of-golduck-sn.md) | sprites | Alternatives for the looks of Golduck, Snover, Coalossal, Avalugg | 3 | normal | **yes** |
 | [TXT-023](TXT-023-next-step-at-the-weather-institute-does.md) | text | Next Step at the Weather Institute does not say Team Aqua's boss is upstairs | 3 | small |  |
+| [BUG-011](BUG-011-suspected-a-wild-battle-shows-spiritomb.md) | bugs | Suspected: a wild battle shows Spiritomb's picture and box while its text and data are Rotom | 1 | normal |  |
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
 | [UI-025](UI-025-battle-nothing-says-that-start-arms-mega.md) | ui | Battle: nothing says that START arms Mega Evolution, and the trigger has no label | 1 | small | **yes** |
 

@@ -42,3 +42,15 @@ Checked in round 2 (tag r2x54, Dec 26):
 - "Money: -¥..." after a loss: the tool's line for money lost.
 - Two Aqua grunts in the Aqua Hideout who will not fight, and the Wailmer east of Lilycove (drawn in the map, so `look` lists no one): story gates.
 - "Come back tomorrow" but another rematch works at once: once a day is per Leader.
+
+Checked in round 3 (tag r3x54, Dec 26):
+
+- "Go! Moltres!" or another party Pokémon's name over Zoroark: its Illusion (checked from the save: the sprite is the other's too).
+- Katelynn and Quincy on Victory Road 1F "will not fight": the player stood on the bridge over them.
+- A caught Pokémon "lost levels" in the PC (Rotom Lv61, then Lv55): two of the same kind, the Trial's guardian and the later catch.
+- "The opposing Amaura fainted!" after a Geodude: Amaura had come in after Geodude; the tool's reply left out the lines between.
+- Petalburg Gym's room doors "locked": the same game walked through them a session later.
+- A switch refused against a wild Drednaw: Jaw Lock. Ground moves missing Magnezone is Magnet Rise again.
+- Wild encounters on Route 104 "stopped": 24 battles in a row from that game's save.
+- Desert Ruins "Rock Smash does nothing": walk left 2 and down 2 from the braille, then use it (Emerald's puzzle). Garbled braille was the tool's (fixed).
+- Ghost super effective on Psychic, and WALLACE (not Steven) as Champion: Emerald's own.

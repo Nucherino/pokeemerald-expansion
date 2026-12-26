@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Monotype: other looks for single Pokemon's battle pictures (tickets SPR-004 to SPR-009).
+"""Monotype: other looks for single Pokemon's battle pictures (tickets SPR-004 to SPR-011).
 
 Each look is data below: a few colours of normal.pal, and where a recolour is not enough, a few pixel touches.
 
@@ -116,6 +116,28 @@ GRUMPIG_ROUND = [
     ("line", 9, "8", [(27, 23), (25, 28), (23, 33)]),
     ("line", 10, "6", [(28, 44), (26, 50), (27, 56)]),
 ]
+
+# Graveler: the rock faces standing out of its flat back, and the cracks between them
+GRAVEL_FACES = [
+    [(18, 39), (26, 34), (33, 34), (30, 38), (31, 40), (23, 42)],
+    [(40, 36), (44, 36), (52, 39), (55, 43), (49, 42), (45, 44), (39, 40)],
+    [(7, 41), (14, 40), (12, 43), (15, 46), (9, 51), (6, 45)],
+    [(24, 45), (33, 43), (38, 47), (30, 48), (26, 52), (21, 49)],
+    [(44, 48), (50, 46), (58, 49), (60, 52), (48, 52)],
+    [(10, 23), (18, 21), (22, 25), (17, 25), (13, 30)],
+]
+GRAVEL_CRACKS = [
+    [(34, 35), (37, 38), (36, 42), (39, 45), (38, 49), (41, 53)],
+    [(36, 42), (32, 41)],
+    [(17, 43), (20, 45), (18, 49), (19, 53)],
+    [(55, 43), (58, 44), (60, 47)],
+    [(30, 49), (33, 50), (34, 53)],
+    [(20, 17), (23, 19), (26, 19), (28, 22)],
+    [(6, 36), (10, 39), (14, 39)],
+]
+# Cubchoo: a four-pointed glint
+GLINT = ["..9..", "..9..", "99D99", "..9..", "..9.."]
+GLINT_SMALL = [".9.", "9D9", ".9."]
 
 LOOKS = {
     "dugtrio": {"name": "Dugtrio", "type": "GROUND", "best": "B", "variants": [
@@ -596,6 +618,217 @@ LOOKS = {
          "palette": {2: (168, 216, 248), 3: (80, 152, 224), 4: (40, 88, 168), 13: (16, 24, 72)},
          "back": "FACETS"},
     ]},
+    "golem": {"name": "Golem", "type": "GROUND", "best": "A", "variants": [
+        {"key": "A", "label": "lit plates, deeper olive",
+         "palette": {6: (200, 216, 104), 7: (152, 168, 56), 8: (104, 120, 32), 9: (64, 76, 16)},
+         "back": "PLATES"},
+        {"key": "B", "label": "grey mountain stone, lit plates",
+         "palette": {6: (200, 200, 184), 7: (152, 152, 136), 8: (104, 104, 96), 9: (56, 56, 56)},
+         "back": "PLATES"},
+        {"key": "C", "label": "earth-brown shell, lit plates",
+         "palette": {6: (208, 160, 128), 7: (160, 112, 88), 8: (112, 72, 56), 9: (64, 40, 32)},
+         "back": "PLATES"},
+    ]},
+    "graveler": {"name": "Graveler", "type": "GROUND", "best": "B", "variants": [
+        {"key": "A", "label": "rock faces standing out, more contrast",
+         "palette": {2: (56, 48, 32), 3: (104, 104, 80), 4: (144, 136, 112), 5: (184, 184, 152)},
+         "back": "FACES"},
+        {"key": "B", "label": "A in a warm brown-grey",
+         "palette": {2: (72, 48, 40), 3: (120, 96, 80), 4: (160, 136, 112), 5: (200, 176, 152),
+                     6: (232, 216, 184)},
+         "back": "FACES"},
+        {"key": "C", "label": "slate stone lit from the left, cracked",
+         "palette": {2: (52, 52, 60), 3: (100, 100, 108), 4: (144, 144, 148), 5: (188, 188, 188),
+                     6: (224, 224, 216)},
+         "back": [
+             ("poly", 4, "3", [(5, 40), (16, 38), (24, 36), (33, 34), (26, 39), (19, 42), (13, 47), (11, 53),
+                               (9, 49), (5, 43)]),
+             ("poly", 2, "3", [(61, 46), (62, 53), (30, 53), (42, 51), (52, 48)]),
+             ("line", 1, "2345", [(35, 34), (37, 39), (34, 43), (37, 47), (35, 53)]),
+             ("line", 4, "34", [(34, 35), (36, 39), (33, 43), (36, 47), (34, 52)]),
+             ("line", 1, "2345", [(37, 43), (43, 45), (47, 43), (53, 45), (58, 44)]),
+             ("line", 4, "34", [(43, 46), (47, 44), (53, 46)]),
+             ("line", 1, "2345", [(33, 43), (26, 46), (21, 45), (16, 49), (15, 53)]),
+             ("line", 4, "34", [(26, 47), (21, 46), (17, 49)]),
+             ("line", 1, "2345", [(19, 22), (16, 26), (18, 30), (14, 33)]),
+             ("line", 4, "34", [(18, 22), (15, 26), (17, 30)]),
+         ]},
+    ]},
+    "noibat": {"name": "Noibat", "type": "DRAGON", "best": "B", "variants": [
+        {"key": "A", "label": "brighter violet, a lit edge on the ears",
+         "palette": {1: (80, 24, 96), 4: (136, 48, 168), 2: (184, 88, 208), 5: (216, 144, 232),
+                     7: (240, 200, 255)},
+         "back": "EARLIGHT"},
+        {"key": "B", "label": "the inner ears, as its front wears them",
+         "palette": {4: (112, 48, 136), 2: (168, 80, 168), 5: (216, 128, 192), 7: (248, 184, 224)},
+         "back": [
+             ("poly", 2, "14", [(12, 12), (17, 15), (22, 19), (25, 24), (25, 30), (21, 31), (17, 26), (14, 19)]),
+             ("poly", 5, "2", [(14, 15), (19, 18), (23, 23), (23, 28), (20, 28), (17, 23), (15, 18)]),
+             ("line", 7, "5", [(16, 17), (19, 20), (22, 24), (22, 27)]),
+             ("poly", 2, "14", [(36, 7), (40, 13), (43, 19), (43, 26), (39, 31), (34, 29), (32, 23), (33, 15)]),
+             ("poly", 5, "2", [(36, 11), (39, 15), (41, 20), (41, 25), (38, 28), (35, 26), (34, 22), (34, 16)]),
+             ("line", 7, "5", [(36, 13), (38, 17), (39, 21), (39, 25)]),
+         ]},
+        {"key": "C", "label": "deep violet, pink edge light, pale neck fur",
+         "palette": {1: (48, 16, 72), 4: (88, 32, 128), 2: (136, 56, 168), 5: (232, 136, 224),
+                     7: (255, 200, 248), 8: (120, 96, 144), 12: (48, 40, 64), 13: (24, 16, 40)},
+         "back": [
+             ("line", 5, "124", [(9, 9), (12, 12), (12, 14), (14, 16), (14, 21), (15, 24), (16, 27), (18, 30),
+                                 (19, 31)]),
+             ("line", 5, "124", [(35, 2), (35, 6), (34, 9), (34, 13), (32, 15), (31, 18), (30, 21), (29, 26),
+                                 (29, 29)]),
+             # lighter fur low on the neck, with a ragged upper edge
+             ("poly", 8, "C", [(21, 42), (24, 45), (26, 42), (29, 46), (32, 43), (35, 47), (38, 43), (40, 46),
+                               (43, 44), (43, 56), (21, 56)]),
+         ]},
+    ]},
+    "shuppet": {"name": "Shuppet", "type": "GHOST", "best": "B", "variants": [
+        {"key": "A", "label": "round: deep shade and a lit rim",
+         "palette": {1: (104, 80, 160), 5: (64, 48, 120), 7: (32, 24, 72), 4: (152, 128, 208),
+                     6: (120, 104, 176), 3: (208, 200, 255)},
+         "back": [
+             ("poly", 5, "1", [(55, 26), (53, 34), (49, 40), (44, 45), (38, 48), (24, 50), (28, 45), (35, 43),
+                               (42, 39), (47, 33), (50, 26)]),
+             ("poly", 4, "16", [(20, 37), (19, 31), (21, 26), (25, 23), (32, 22), (40, 22), (33, 24), (27, 27),
+                                (24, 30), (22, 34)]),
+             ("line", 3, "4", [(21, 30), (23, 26), (26, 24), (32, 23)]),
+             ("line", 3, "46", [(42, 9), (39, 15), (33, 19), (28, 20)]),
+         ]},
+        {"key": "B", "label": "glowing eye and horn tip, darker violet",
+         "palette": {1: (80, 56, 128), 6: (112, 88, 160), 4: (144, 120, 192), 8: (32, 168, 216),
+                     10: (96, 232, 255), 11: (232, 255, 255)},
+         "back": [
+             ("poly", 5, "1", [(55, 26), (53, 34), (49, 40), (44, 45), (38, 48), (24, 50), (28, 45), (35, 43),
+                               (42, 39), (47, 33), (50, 26)]),
+             ("stamp", 47, 28, ["..2222.", ".288882", "28AAAA8", "28ABBA8", "28ABBA8", "28AAAA8", "28AAA82",
+                                ".28882.", "..222.."]),
+             ("stamp", 40, 3, ["..8..", ".8A8.", "8ABA8", ".8A8.", "..8.."]),
+         ]},
+        {"key": "C", "label": "cursed wisps rising from the hem",
+         "palette": {1: (96, 64, 136), 6: (152, 104, 216), 4: (168, 136, 224), 5: (64, 40, 104)},
+         "back": [
+             ("poly", 6, "12", [(13, 55), (12, 50), (15, 45), (14, 49), (17, 52), (16, 56)]),
+             ("poly", 6, "12", [(23, 55), (20, 50), (21, 45), (25, 40), (23, 45), (24, 48), (27, 51), (26, 55)]),
+             ("poly", 6, "12", [(34, 57), (32, 52), (36, 45), (35, 50), (38, 53), (37, 57)]),
+             ("poly", 6, "12", [(44, 57), (43, 54), (45, 50), (45, 53), (47, 56)]),
+             ("line", 4, "6", [(14, 54), (14, 52)]),
+             ("line", 4, "6", [(24, 54), (22, 50), (23, 45)]),
+             ("line", 4, "6", [(35, 55), (34, 52), (35, 49)]),
+             ("px", 4, "12", [(18, 41), (19, 39), (30, 47), (31, 45), (41, 49), (27, 37)]),
+         ]},
+    ]},
+    "duskull": {"name": "Duskull", "type": "GHOST", "best": "B", "variants": [
+        {"key": "A", "label": "cool violet-grey body, white bone",
+         "palette": {1: (112, 96, 144), 2: (48, 36, 72), 3: (80, 64, 112), 4: (152, 136, 184),
+                     6: (255, 255, 248), 7: (232, 224, 216), 9: (168, 152, 176)},
+         "back": []},
+        {"key": "B", "label": "A, and the skull mask with its red eye",
+         "palette": {1: (112, 96, 144), 2: (48, 36, 72), 3: (80, 64, 112), 4: (152, 136, 184),
+                     6: (255, 255, 248), 7: (232, 224, 216), 9: (168, 152, 176), 11: (255, 40, 24),
+                     13: (255, 144, 48), 12: (168, 16, 64)},
+         "back": [
+             ("poly", 7, "1235", [(39, 23), (43, 24), (45, 27), (46, 32), (45, 37), (46, 41), (48, 44), (43, 43),
+                                  (39, 40), (37, 35), (36, 28)]),
+             ("line", 5, "1235", [(39, 22), (36, 25), (35, 29), (36, 36), (39, 41), (43, 44), (48, 45)]),
+             ("line", 6, "7", [(40, 24), (43, 25), (44, 28), (45, 32)]),
+             ("line", 9, "7", [(38, 34), (40, 39), (43, 42), (47, 43)]),
+             ("stamp", 39, 28, [".555.", "5CBC5", "5BDB5", "5CBC5", ".555."]),
+             ("line", 5, "79", [(42, 36), (45, 36)]),
+             ("line", 5, "79", [(43, 39), (43, 40)]),
+         ]},
+        {"key": "C", "label": "near-black body under violet ghost light",
+         "palette": {1: (72, 56, 112), 2: (24, 16, 48), 3: (40, 32, 64), 4: (168, 128, 240),
+                     6: (248, 248, 255), 7: (216, 208, 240), 9: (136, 112, 184)},
+         "back": "GHOSTLIGHT"},
+    ]},
+    "cubchoo": {"name": "Cubchoo", "type": "ICE", "best": "A", "variants": [
+        {"key": "A", "label": "deep blue shade, dark outline",
+         "palette": {1: (64, 136, 216), 2: (24, 48, 112), 3: (152, 224, 255), 6: (40, 88, 168), 4: (8, 16, 48),
+                     8: (32, 40, 72), 12: (168, 184, 224)},
+         "back": [
+             ("poly", 6, "1", [(17, 33), (20, 37), (27, 40), (34, 40), (39, 37), (39, 40), (34, 43), (27, 43),
+                               (21, 41)]),
+             ("poly", 6, "1", [(15, 22), (17, 25), (18, 30), (17, 33), (16, 28), (14, 25)]),
+             ("poly", 6, "1", [(42, 23), (41, 27), (38, 31), (37, 36), (40, 32), (43, 28)]),
+             ("line", 6, "13", [(20, 20), (21, 23), (25, 25)]),
+             ("line", 3, "1", [(20, 29), (22, 27), (26, 26), (30, 26)]),
+         ]},
+        {"key": "B", "label": "a bright icicle and frosty glints",
+         "palette": {14: (32, 232, 248), 13: (248, 255, 255), 2: (32, 72, 136)},
+         "back": [("line", 9, "E", [(45, 33), (45, 41)]), ("line", 13, "E", [(46, 37), (46, 47)])]
+         + stamps(GLINT, (43, 40), (19, 19)) + stamps(GLINT_SMALL, (44, 31))},
+        {"key": "C", "label": "a frosted head, specks of snow",
+         "palette": {1: (80, 144, 216), 3: (184, 240, 255), 13: (240, 250, 255), 6: (56, 104, 176)},
+         "back": [
+             ("poly", 3, "1", [(14, 19), (43, 19), (43, 29), (40, 27), (37, 31), (34, 27), (30, 30), (27, 26),
+                               (23, 31), (20, 27), (17, 30), (14, 25)]),
+             ("line", 13, "3", [(22, 19), (27, 17), (32, 17), (36, 19)]),
+             ("line", 13, "3", [(23, 20), (27, 18), (31, 18)]),
+             ("line", 6, "1", [(17, 34), (22, 39), (28, 41), (34, 39), (39, 35)]),
+             ("px", 13, "136", [(19, 34), (25, 35), (32, 33), (37, 36), (22, 44), (30, 45), (41, 25), (29, 23)]),
+         ]},
+    ]},
+    "swellow": {"name": "Swellow", "type": "FLYING", "best": "A", "variants": [
+        {"key": "A", "label": "rows of lit blue feathers, bright red",
+         "palette": {1: (24, 24, 72), 5: (32, 56, 120), 4: (80, 136, 224), 3: (208, 32, 64), 2: (248, 96, 112),
+                     6: (112, 16, 48)},
+         "after": "FEATHERS",
+         "back": [
+             ("line", 4, "5", [(31, 17), (37, 14), (43, 14)]),
+             ("line", 4, "5", [(16, 20), (21, 21), (27, 22), (32, 21)]),
+             ("line", 4, "5", [(23, 16), (29, 16), (33, 13), (38, 11)]),
+         ]},
+        {"key": "B", "label": "glossy wing: a lit sweep and deep shade",
+         "palette": {1: (16, 16, 56), 4: (88, 128, 208), 10: (184, 208, 255), 3: (200, 32, 64)},
+         "back": [
+             ("poly", 4, "5", [(17, 50), (19, 43), (24, 38), (30, 35), (35, 34), (30, 39), (25, 43), (22, 49),
+                               (21, 56)]),
+             ("line", 10, "4", [(20, 46), (23, 41), (27, 38), (32, 35)]),
+             ("poly", 4, "5", [(32, 16), (37, 13), (43, 13), (46, 15), (41, 15), (36, 17)]),
+             ("line", 10, "45", [(37, 12), (42, 12)]),
+             ("poly", 1, "5", [(46, 24), (44, 32), (45, 40), (47, 48), (46, 57), (35, 57), (40, 50), (39, 40),
+                               (41, 31)]),
+             ("line", 1, "5", [(22, 57), (28, 47), (37, 40)]),
+             ("line", 1, "5", [(30, 57), (33, 50), (39, 45)]),
+         ]},
+        {"key": "C", "label": "royal blue and scarlet, colours only",
+         "palette": {1: (24, 40, 112), 5: (40, 80, 176), 4: (88, 152, 240), 3: (232, 24, 48), 2: (255, 112, 112),
+                     6: (128, 8, 40), 11: (255, 184, 32)},
+         "back": []},
+    ]},
+    "perrserker": {"name": "Perrserker", "type": "STEEL", "best": "A", "variants": [
+        {"key": "A", "label": "steel shine on the horns and the cap",
+         "palette": {1: (88, 112, 128), 2: (192, 216, 232), 5: (136, 160, 168)},
+         "back": [
+             # the horns: a white glint down each
+             ("line", 10, "25", [(57, 7), (56, 10), (54, 12), (53, 16), (53, 20)]),
+             ("line", 10, "25", [(56, 7), (55, 9), (53, 12), (52, 16)]),
+             ("line", 10, "25", [(10, 12), (12, 14), (13, 17), (13, 20)]),
+             ("stamp", 55, 4, [".A.", "AAA", ".A."]),
+             # the cap: a band of light over its top, broken like polished metal
+             ("poly", 5, "67", [(23, 20), (27, 17), (32, 16), (38, 16), (43, 18), (38, 18), (32, 19), (27, 20),
+                                (24, 23)]),
+             ("line", 2, "567", [(27, 18), (31, 17), (35, 17)]),
+             ("line", 5, "67", [(46, 20), (49, 22), (51, 25)]),
+             ("stamp", 25, 17, ["..A..", ".2A2.", "AAAAA", ".2A2.", "..A.."]),
+         ]},
+        {"key": "B", "label": "warmer, deeper ruff with lit tufts",
+         "palette": {1: (104, 84, 72), 2: (224, 208, 184), 5: (168, 148, 124), 11: (176, 160, 136),
+                     12: (80, 48, 40), 13: (136, 88, 64), 14: (192, 144, 104)},
+         "back": "RUFF"},
+        {"key": "C", "label": "a riveted blue-steel helmet",
+         "palette": {4: (24, 28, 40), 7: (48, 64, 96), 6: (88, 112, 152), 1: (88, 108, 128), 2: (208, 232, 248),
+                     5: (144, 164, 184)},
+         "back": [
+             ("line", 10, "25", [(57, 7), (56, 10), (54, 12), (53, 16), (53, 20)]),
+             ("line", 10, "25", [(10, 12), (12, 14), (13, 17), (13, 20)]),
+             ("poly", 6, "7", [(21, 21), (26, 17), (32, 16), (40, 16), (34, 18), (28, 20), (23, 25)]),
+             ("line", 2, "67", [(25, 19), (29, 17), (34, 17)]),
+             # the helmet's rim band and its rivets
+             ("line", 4, "567", [(17, 27), (24, 28), (33, 29), (43, 28), (52, 27)]),
+             ("line", 5, "67", [(17, 28), (24, 29), (33, 30), (43, 29), (52, 28)]),
+         ] + stamps(["2A", "54"], (19, 24), (27, 25), (35, 26), (43, 25), (50, 23))},
+    ]},
 }
 
 
@@ -761,7 +994,91 @@ def zipper(pix):
                          ("stamp", 48, 21, ["..77..", ".7AA7.", "7A99A7", "7A9AA7", ".7AA7.", "..77.."])])
 
 
-RULES = {"SNOW": [snow], "SPIKES": [spikes], "SNOW+SPIKES": [snow, spikes], "UNDER4": [under4], "FLEECE": [fleece], "DARKNOSE": [dark_nose],
+def plates(pix):
+    """Golem's shell: each plate lit along its top and left seam and shaded along its bottom and right one."""
+    old = [row[:64] for row in pix[:64]]
+    tones = [6, 7, 8, 9]
+    at = lambda x, y: old[y][x] if 0 <= x < 64 and 0 <= y < 64 else 0
+    seam = lambda x, y: at(x, y) in (0, 15)
+    for y in range(64):
+        for x in range(64):
+            if old[y][x] in (6, 7, 8):
+                n = tones.index(old[y][x])
+                if seam(x, y - 1):
+                    n -= 2
+                elif seam(x - 1, y) or seam(x, y - 2) or seam(x - 1, y - 1):
+                    n -= 1
+                elif seam(x, y + 1) or seam(x + 1, y) or seam(x, y + 2):
+                    n += 1
+                pix[y][x] = tones[max(0, min(3, n))]
+
+
+def faces(pix):
+    """Graveler: rock faces (light, a lighter upper left edge, a shadow below) and the cracks between them."""
+    for points in GRAVEL_FACES:
+        mask = Image.new("1", (64, 64))
+        ImageDraw.Draw(mask).polygon(points, fill=1, outline=1)
+        inside = {(x, y) for y in range(64) for x in range(64) if mask.getpixel((x, y))}
+        for x, y in inside:
+            if pix[y][x] in (3, 4):
+                pix[y][x] = 5 if (x, y - 1) not in inside else 4
+        for x, y in inside:
+            for dx, dy, index in ((0, 1, 1), (1, 0, 2), (0, 2, 2), (1, 1, 2)):
+                if (x + dx, y + dy) not in inside and pix[y + dy][x + dx] == 3:
+                    pix[y + dy][x + dx] = index
+    for path in GRAVEL_CRACKS:
+        lines(pix, 2, "34", path)
+
+
+def lit_edge(pix, index, over, edge, steps):
+    """Paint `index` on the pixels of `over` that have an edge colour at one of the steps (dx, dy) from them."""
+    old = [row[:64] for row in pix[:64]]
+    for y in range(64):
+        for x in range(64):
+            if old[y][x] in over and any(0 <= x + dx < 64 and 0 <= y + dy < 64 and old[y + dy][x + dx] in edge
+                                         for dx, dy in steps):
+                pix[y][x] = index
+
+
+def ear_light(pix):
+    """Noibat's back: a lit edge up the left side of both ears and over their tops."""
+    head = [row[:] for row in pix[32:]]                                       # the neck and body stay as they are
+    lit_edge(pix, 5, (4, 2), (0, 1, 3), ((-1, 0), (-2, 0), (0, -1)))
+    pix[32:] = head
+
+
+def ghost_light(pix):
+    """Duskull's back: a violet light round the upper left of the body, and on the top of each fold."""
+    lit_edge(pix, 4, (1, 2, 3), (0, 5), ((-1, 0), (0, -1), (-2, 0), (0, -2)))
+
+
+RUFF_LOCKS = ((15, 35), (21, 37), (27, 34), (33, 37), (39, 35), (45, 37), (51, 36), (18, 41), (30, 42), (42, 42),
+              (24, 44), (36, 45), (48, 43))
+
+
+def ruff(pix):
+    """Perrserker's ruff: hanging locks of fur, each a light strand with its shadow beside it."""
+    for x, y in RUFF_LOCKS:
+        lines(pix, 2, "5", [(x, y), (x + 1, y + 2), (x + 1, y + 4)])
+        lines(pix, 1, "5", [(x + 1, y), (x + 2, y + 2), (x + 2, y + 4)])
+    lit_edge(pix, 2, (5,), (0, 3), ((-1, 0), (0, -1)))
+
+
+SWALLOW_FEATHERS = ((31, 25), (41, 26), (27, 32), (37, 33), (45, 34), (20, 39), (31, 40), (41, 41), (17, 47), (26, 47),
+                    (36, 48), (44, 49), (31, 54))
+
+
+def feathers(pix):
+    """Swellow's back: rows of feather tips, lit, each with its shadow below; only the plain blue takes them."""
+    for x, y in SWALLOW_FEATHERS:
+        lines(pix, 4, "5", [(x, y), (x + 1, y + 2), (x + 3, y + 3), (x + 5, y + 2), (x + 6, y)])
+        lines(pix, 1, "5", [(x, y + 1), (x + 1, y + 3), (x + 3, y + 4), (x + 5, y + 3), (x + 6, y + 1)])
+
+
+RULES = {"PLATES": [plates], "FACES": [faces], "EARLIGHT": [ear_light], "GHOSTLIGHT": [ghost_light], "RUFF": [ruff],
+         "FEATHERS": [feathers],
+         "SNOW": [snow], "SPIKES": [spikes], "SNOW+SPIKES": [snow, spikes], "UNDER4": [under4], "FLEECE": [fleece], 
+         "DARKNOSE": [dark_nose],
          "MUSCLE": [muscle], "MUSCLE+BELT": [muscle, belt], "SPINE": [spine], "CAP": [cap], "SEAMS": [seams],
          "BLOCKS": [blocks], "BLOCKS+SEAMS": [blocks, seams], "FACETS": [facets],
          "ZIPPER": [zipper]}
