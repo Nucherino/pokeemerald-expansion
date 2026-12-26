@@ -2,7 +2,7 @@
 id: TXT-018
 team: text
 title: Seafloor Cavern: Next Step does not say to surface by the sunken submarine
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 14
@@ -30,3 +30,5 @@ While the player is on a SeafloorCavern_* map:
 
 
 ## Log
+- 2026-12-26 coder: both lines as proposed. Inside is MAPSEC_SEAFLOOR_CAVERN (entrance and rooms, not the underwater room), by IsInSeafloorCavern() in mentor.c, which story.py's next_step reads too. Checked: the whole underwater room with the submarine can be surfaced from. Test added, both places.
+- Checks on the batch: `make -j4` built; `make check -j4` 5749 passed, 0 failed, exit 0; smoke 55/55; `story_check.py WATER -j 1` 1/1 clean; `check_server.py` and `check_play.py` passed (`check_faint` failed once on a loaded machine and passed on both reruns); `docs_check.py` 0 missing.

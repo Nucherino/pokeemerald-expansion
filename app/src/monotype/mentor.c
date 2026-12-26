@@ -516,6 +516,12 @@ static void TitleCase(u8 *text)
     }
 }
 
+// Its rooms, not the underwater one with the submarine.
+static bool32 IsInSeafloorCavern(void)
+{
+    return gMapHeader.regionMapSectionId == MAPSEC_SEAFLOOR_CAVERN;
+}
+
 // The entry's title goes to gStringVar1 and what to do next to gStringVar4.
 u32 BufferMonotypeQuestEntry(u32 quest)
 {
@@ -543,7 +549,7 @@ u32 BufferMonotypeQuestEntry(u32 quest)
             text = COMPOUND_STRING("Your father runs PETALBURG's GYM,\nwest of OLDALE TOWN. Go in and see\lhim before you leave for ROUTE 104.");
         else if (badges == 1 && FlagGet(FLAG_DEVON_GOODS_STOLEN) && !FlagGet(FLAG_RECOVERED_DEVON_GOODS))
             // MR. BRINEY sails only after this (a run waited at his boat for half an hour)
-            text = COMPOUND_STRING("TEAM AQUA stole DEVON's GOODS.\nChase the thief east along ROUTE 116.");
+            text = COMPOUND_STRING("TEAM AQUA stole DEVON's GOODS.\nThe thief ran east along ROUTE 116,\linto RUSTURF TUNNEL.");
         else if (badges == 1 && FlagGet(FLAG_RECOVERED_DEVON_GOODS) && !FlagGet(FLAG_RECEIVED_POKENAV))
             text = COMPOUND_STRING("Take DEVON's GOODS to RUSTBORO CITY.\nMR. STONE of DEVON CORP. knows a\lsailor who goes to DEWFORD TOWN.");
         // MR. BRINEY is at home only after DEVON's errand, which starts on the street just west of ROXANNE's GYM (players
@@ -577,17 +583,23 @@ u32 BufferMonotypeQuestEntry(u32 quest)
             text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nRide the CABLE CAR up MT. CHIMNEY\land walk down JAGGED PASS. Your\lMAGMA EMBLEM opens the hideout:\lstop MAXIE on its lowest floor.");  // (a run left after the first floor, TXT-013)
         // FLAG_MET_TEAM_AQUA_HARBOR: the scene itself. (Stern's own flag is set only after the hideout: the log never moved on.)
         else if (badges == 6 && !FlagGet(FLAG_MET_TEAM_AQUA_HARBOR))
-            text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nCAPT. STERN needs you at the\lHARBOR in SLATEPORT CITY.");
+            text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nCAPT. STERN needs you at the\lHARBOR, the big building in the\lnorth-east of SLATEPORT CITY.");
         else if (badges == 6 && !FlagGet(FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE))
-            text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nTEAM AQUA hides in the cove of\lLILYCOVE CITY. SURF to its cave.");
+            text = COMPOUND_STRING("TEAM AQUA's WAILMER bars the sea to\nMOSSDEEP until you beat their\lhideout, a cave in the north-east\lof LILYCOVE CITY. SURF there.");
         // A grunt bars the cavern's door until both are done (Dec 23: four runs of four stood there, three for good).
         // The variable, not FLAG_DEFEATED_MAGMA_SPACE_CENTER: the rival's call soon after clears that flag again.
         else if (badges == 7 && VarGet(VAR_MOSSDEEP_CITY_STATE) < 3)
             text = COMPOUND_STRING("TEAM MAGMA is raiding the SPACE\nCENTER in MOSSDEEP CITY. STEVEN is\lupstairs. Join him against MAXIE.");
         else if (badges == 7 && !FlagGet(FLAG_RECEIVED_HM_DIVE))
             text = COMPOUND_STRING("STEVEN has something for you at his\nhouse in MOSSDEEP CITY.");
+        else if (badges == 7 && !FlagGet(FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN) && IsInSeafloorCavern())
+            text = COMPOUND_STRING("ARCHIE is deep in this cave. Go on\nto its farthest room.");
+        // The dive ends in a small room with the stolen submarine and nothing else: nothing there says to come up.
         else if (badges == 7 && !FlagGet(FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN))
-            text = COMPOUND_STRING("TEAM AQUA went under the sea. DIVE\non ROUTE 128, south of MOSSDEEP,\lto reach the SEAFLOOR CAVERN.");
+            text = COMPOUND_STRING("TEAM AQUA went under the sea. DIVE\non ROUTE 128, south of MOSSDEEP,\land come up beside the sunken sub:\lthe SEAFLOOR CAVERN is there.");
+        // The CAVE OF ORIGIN can't be entered until STEVEN has walked the player there.
+        else if (badges == 7 && !FlagGet(FLAG_WALLACE_GOES_TO_SKY_PILLAR) && !FlagGet(FLAG_STEVEN_GUIDES_TO_CAVE_OF_ORIGIN))
+            text = COMPOUND_STRING("The weather has gone mad. DIVE on\nROUTE 126 into SOOTOPOLIS CITY.\lTalk to STEVEN there: he takes you\lto the CAVE OF ORIGIN and WALLACE.");
         else if (badges == 7 && !FlagGet(FLAG_WALLACE_GOES_TO_SKY_PILLAR))
             text = COMPOUND_STRING("The weather has gone mad. DIVE on\nROUTE 126 into SOOTOPOLIS CITY and\lfind WALLACE in the CAVE OF ORIGIN.");
         else if (badges == 7 && !FlagGet(FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE) && VarGet(VAR_SKY_PILLAR_STATE) == 1)
@@ -807,15 +819,18 @@ u32 BufferMonotypeQuestEntry(u32 quest)
             StringAppend(gStringVar4, COMPOUND_STRING("\lThe one on ROUTE 115 lies above a\lmuddy slope: take the MACH BIKE."));
         if (!IsMonotypeSpotCleared(MONOTYPE_SPOT_DESERT_RUINS) || !IsMonotypeSpotCleared(MONOTYPE_SPOT_ISLAND_CAVE)
          || !IsMonotypeSpotCleared(MONOTYPE_SPOT_ANCIENT_TOMB))
+        {
             StringAppend(gStringVar4, COMPOUND_STRING("\lSealed ruins hide others."));
+            // Their doors are shut rock with no message, and the way to open them is a long one.
+            if (!FlagGet(FLAG_REGI_DOORS_OPENED))
+                StringAppend(gStringVar4, COMPOUND_STRING(" Their\ldoors stay shut until you DIVE in\lthe calm water amid the currents\lin ROUTE 134's south-east, swim to\lthe far end and come up by the\ldots. Use DIG at the far wall,\lthen, with two POKéMON, read the\lback wall of the room beyond."));
+        }
         if (!IsMonotypeSpotCleared(MONOTYPE_SPOT_DESERT_RUINS))
             StringAppend(gStringVar4, COMPOUND_STRING("\lOne sleeps in the DESERT RUINS on\lROUTE 111."));
         if (!IsMonotypeSpotCleared(MONOTYPE_SPOT_ISLAND_CAVE))
             StringAppend(gStringVar4, COMPOUND_STRING("\lOne sleeps in the ISLAND CAVE on\lROUTE 105."));
         if (!IsMonotypeSpotCleared(MONOTYPE_SPOT_ANCIENT_TOMB))
             StringAppend(gStringVar4, COMPOUND_STRING("\lOne sleeps in the ANCIENT TOMB on\lROUTE 120."));
-        if (!FlagGet(FLAG_REGI_DOORS_OPENED))
-            StringAppend(gStringVar4, COMPOUND_STRING("\lWhat opens the ruins is under the\lsea: DIVE on ROUTE 134."));
         return state;
     case QUEST_DEN:
         if (GetMonotypeDenState() == 0)

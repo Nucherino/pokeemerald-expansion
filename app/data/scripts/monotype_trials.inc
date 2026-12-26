@@ -405,9 +405,10 @@ Common_Text_GymRematchAllWon:
 	.string "The GYM LEADERS agreed: whoever loses\l"
 	.string "to you last hands you this.$"
 
-Common_Text_GymRematchTomorrow:
-	.string "Take that to your mentor at the TOTEM\n"
-	.string "DEN. Come back tomorrow for another!$"
+Common_Text_GymRematchTomorrow::
+	.string "At the TOTEM DEN on ROUTE 118, your\n"
+	.string "mentor can train a POKéMON with it.\p"
+	.string "Come back tomorrow for another!$"
 
 Common_Text_VsSeekerExplain:
 	.string "Use the VS. SEEKER on a ROUTE, and\n"

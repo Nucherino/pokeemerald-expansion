@@ -2,7 +2,7 @@
 id: TXT-019
 team: text
 title: Next Step does not say STEVEN takes you to WALLACE
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 15
@@ -27,3 +27,5 @@ After it, keep today's line.
 
 
 ## Log
+- 2026-12-26 coder: while FLAG_STEVEN_GUIDES_TO_CAVE_OF_ORIGIN is unset: 'The weather has gone mad. DIVE on ROUTE 126 into SOOTOPOLIS CITY. Talk to STEVEN there: he takes you to the CAVE OF ORIGIN and WALLACE.' Reworded from 'takes you to WALLACE in the CAVE': his walk ends at the cave's entrance, Wallace is further in. Test added, before and after the flag.
+- Checks on the batch: `make -j4` built; `make check -j4` 5749 passed, 0 failed, exit 0; smoke 55/55; `story_check.py WATER -j 1` 1/1 clean; `check_server.py` and `check_play.py` passed (`check_faint` failed once on a loaded machine and passed on both reruns); `docs_check.py` 0 missing.
