@@ -12,7 +12,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 3 | 1.0 | 1.7 | 2.7 |
 | FLANNERY | 3 | 2 | 1.7 | -0.3 | 19.0 |
 | NORMAN | 3 | 0 | 4.3 | 3.7 | 34.0 |
-| WINONA | 1 | 1 | 1.0 | -1.0 | 4.0 |
+| WINONA | 3 | 3 | 1.0 | 2.3 | 9.7 |
+| TATE_AND_LIZA | 1 | 1 | 1.0 | -1.0 | 1.0 |
 
 ## ghost-average-0-r3x54
 
@@ -55,6 +56,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-1 above; before: 4 wild, 28 trainers, 56 min)
   - CURSOLA:43 DUSCLOPS:44 BANETTE:42 DRIFBLIM:40 NOCTOWL:42 GENGAR:44
   - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (-1 above; before: 1 wild, 38 trainers, 79 min)
+  - CURSOLA:49 DUSCLOPS:51 BANETTE:49 NOCTOWL:47 DRIFBLIM:45 GENGAR:50
+  - against CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
 
 ## ghost-average-1-r3x54
 
@@ -88,6 +92,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 3: won** (+3 above; before: 0 wild, 0 trainers, 1 min)
   - NOCTOWL:33 DUSCLOPS:37 POLTCHAGEIST_COUNTERFEIT:33 COFAGRIGUS:34 LAMPENT:38 BANETTE:37
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (+6 above; before: 12 wild, 48 trainers, 178 min)
+  - BANETTE:51 DUSCLOPS:47 POLTCHAGEIST_COUNTERFEIT:42 COFAGRIGUS:43 LAMPENT:46 NOCTOWL:42
+  - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## ghost-average-2-r3x54
 
@@ -121,3 +128,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 5: won** (+4 above; before: 0 wild, 0 trainers, 2 min)
   - HOUNDSTONE:37 BANETTE:39 BRAMBLIN:36 CORSOLA_GALAR:37 DRIFBLIM:34 TREVENANT:35
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (+2 above; before: 13 wild, 26 trainers, 138 min)
+  - HOUNDSTONE:45 BANETTE:47 BRAMBLIN:43 CURSOLA:44 TREVENANT:42 DRIFBLIM:41
+  - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
