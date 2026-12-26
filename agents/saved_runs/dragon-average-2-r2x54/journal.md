@@ -49,3 +49,11 @@
 - [4:17, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [4:17, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: CYCLIZAR:40 NOIBAT:36 SLIGGOO:35 TURTONATOR:36 APPLIN:34 AXEW:35.
 - [4:18, 5 badges, PetalburgCity_PokemonCenter_1F] [4:18, 5 badges (Balance, Norman, Petalburg) — PetalburgCity_PokemonCenter_1F] Won Norman by hand (Sliggoo Dragon Pulse, then Axew/Turtonator); Wally's house gave HM03 Surf. Team: Cyclizar L40, Noibat L36, Sliggoo L35, Turtonator L36 (TM99 Overheat replaced by Flamethrower), Applin L34, Axew L35. Healed. Next: Team Aqua at Weather Institute (Route 119), then Mauville gym (Wattson). Review and ui filed for badge 5.
+- [4:48, 5 badges, FortreeCity_PokemonCenter_1F] [4:48, 5 badges, Route120] Taking over run. Badges: Stone, Knuckle, Dynamo, Heat, Balance. Next: Fortree gym blocked; find STEVEN on Route 120 for the way. Party: Axew L37, Noibat L38, Sliggoo L37, Turtonator L38, Applin L37, Cyclizar L43 (low HP, healing first).
+- [5:14, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SLIGGOO:40 NOIVERN:41 CYCLIZAR:44 TURTONATOR:41 APPLIN:39 FRAXURE:38. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:19, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:19, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SLIGGOO:40 NOIVERN:42 CYCLIZAR:45 TURTONATOR:41 APPLIN:40 FRAXURE:39.
+- [5:19, 6 badges, FortreeCity_Gym] Badge 6 (Feather, Winona) won in Fortree gym via auto. Got TM92 Brave Bird. Cyclizar learned Dragon Pulse. Next: Heal at Fortree PC, then Mossdeep/Victory Road path per 'Next'. Check state for next step.
+- [5:42, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:15, 6 badges, MagmaHideout_4F] [6:12, 6 badges, MagmaHideout_4F] Beat MAXIE (Mightyena, Weezing, Crobat, Camerupt) by hand; Sliggoo Water Pulse finished Camerupt. Noivern L46 and Sliggoo L43 are carrying. Next: heal, then Mt Chimney cable car / Jagged Pass toward Mossdeep.
+- [6:19, 6 badges, AquaHideout_B1F] Took over at 6:19, 6 badges, in AquaHideout_B1F (Lilycove cove). Team: Noivern L46, Cyclizar L47, Turtonator L44, Sliggoo L43, Fraxure L41, Applin L43. Goal: Surf past the Aqua cave to Mossdeep, then Victory Road/Ever Grande path.

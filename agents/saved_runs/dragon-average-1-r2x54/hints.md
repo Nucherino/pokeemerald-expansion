@@ -1,0 +1,1 @@
+- [6:06, 6 badges, SlateportCity_SternsShipyard_1F] Where is Captain Stern at the Slateport harbor? The quest log says he needs me at the harbor, but I only see a scientist in Stern's Shipyard 1F.

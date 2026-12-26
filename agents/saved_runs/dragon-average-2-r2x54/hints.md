@@ -1,0 +1,1 @@
+- [6:22, 6 badges, LilycoveCity] In LilycoveCity the sea route east to Mossdeep (Route124) is blocked by an invisible Team Aqua Wailmer at (76,12) that cannot be seen or battled; the Aqua member at (73,15) just says leap out of the water and never challenges. How do I get past?

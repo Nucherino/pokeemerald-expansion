@@ -40,3 +40,15 @@
 - [3:43, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:43, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DRUDDIGON:33 NOIBAT:32 SHELGON:32 CYCLIZAR:35 SLIGGOO:32 TURTONATOR:29.
 - [3:44, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Balance, Norman) won at ~3:50. Got HM03 Surf, TM34 Facade, Vs Seeker. Team: Druddigon L33, Cyclizar L34, Noibat L31, Shelgon L31, Sliggoo L32, Turtonator L29. Next: Victory Road / Rustboro etc. Check state Next.
+- [4:50, 5 badges, FortreeCity_PokemonCenter_1F] Took over at 4:50 play time, 5 badges (Surf, Fly available). At FortreeCity_Gym about to face WINONA (badge 6). Team: Sliggoo L37, Druddigon L39, Noibat L37, Turtonator L37, Shelgon L37, Cyclizar L41. Healing before boss.
+- [4:52, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SLIGGOO:37 DRUDDIGON:39 NOIBAT:37 TURTONATOR:37 SHELGON:37 CYCLIZAR:41. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [4:56, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45. Party: SLIGGOO:37 DRUDDIGON:40 NOIBAT:38 TURTONATOR:37 SHELGON:37 CYCLIZAR:41.
+- [4:58, 5 badges, FortreeCity_PokemonCenter_1F] Lost to WINONA (Dodrio43 Skarmory43 Swablu41 Tropius41 Pelipper42 Swellow45) with auto. Taught Rock Tomb to Druddigon (replaced Dragon Tail) and Shelgon (replaced Dragon Breath); Overheat to Turtonator (replaced Body Slam). Volt Switch not learnable by team. Grinding levels on Route 120 before rematch.
+- [5:11, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: CYCLIZAR:42 DRUDDIGON:41 NOIBAT:39 TURTONATOR:38 SHELGON:38 SLIGGOO:38. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:17, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:17, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: CYCLIZAR:42 DRUDDIGON:42 NOIVERN:41 TURTONATOR:40 SHELGON:39 SLIGGOO:39.
+- [5:17, 6 badges, FortreeCity_Gym] [5:17, 6 badges, FortreeCity_Gym] Took over. Badge 6 (Winona) won. Team: Cyclizar L42, Druddigon L42, Noivern L41, Turtonator L40, Shelgon L39, Sliggoo L39. Next: climb Mt. Pyre summit off Route 122 to unblock sea to Mossdeep.
+- [5:38, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:05, 6 badges, MagmaHideout_1F] (auto) Caught: SLIGGOO_HISUI:41. Party: SLIGGOO:41 DRUDDIGON:45 NOIVERN:44 CYCLIZAR:45 SHELGON:41 TURTONATOR:42.
+- [6:06, 6 badges, LavaridgeTown_PokemonCenter_1F] Beat Maxie (MagmaHideout_4F) with auto; revived Noivern/Turtonator with Revive items first. Caught wild SLIGGOO_HISUI (Dragon/Steel) at Magma Hideout, it is in PC box1. Healed in Lavaridge. Next: Capt Stern at Slateport harbor, then sea to Mossdeep.
+- [6:17, 6 badges, LilycoveCity_PokemonCenter_1F] Beat Team Aqua hideout (Matt, auto). Archie fled to sea cave (Kyogre). Healed at Lilycove. Next: Mossdeep Gym (Tate & Liza) for badge 7.
