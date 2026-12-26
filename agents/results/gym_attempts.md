@@ -13,6 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 2 | 1.3 | 1.0 | 17.3 |
 | NORMAN | 3 | 3 | 1.0 | 0.3 | 0.7 |
 | WINONA | 3 | 2 | 1.3 | -1.3 | 10.0 |
+| TATE_AND_LIZA | 2 | 2 | 1.0 | 0.0 | 10.0 |
 
 ## steel-average-0-all54
 
@@ -43,6 +44,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (-1 above; before: 10 wild, 7 trainers, 26 min)
   - KLINKLANG:44 BISHARP:42 BISHARP:43 BRONZONG:42 TINKATON:44 PERRSERKER:42
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+0 above; before: 7 wild, 38 trainers, 94 min)
+  - KLINKLANG:52 KINGAMBIT:49 KINGAMBIT:49 TINKATON:52 PERRSERKER:49 BRONZONG:50
+  - against CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
 
 ## steel-average-1-all54
 
@@ -73,6 +77,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-1 above; before: 5 wild, 41 trainers, 74 min)
   - COPPERAJAH:40 BISHARP:44 KLEFKI:41 KLINKLANG:43 DOUBLADE:44 FERROTHORN:41
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+0 above; before: 13 wild, 45 trainers, 109 min)
+  - TINKATON:46 KINGAMBIT:52 KLEFKI:49 DOUBLADE:51 KLINKLANG:52 LUCARIO:48
+  - against CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
 
 ## steel-average-2-all54
 

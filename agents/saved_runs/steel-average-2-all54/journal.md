@@ -54,3 +54,11 @@
 - [5:44, 5 badges, MauvilleCity_PokemonCenter_1F] [5:35, 5 badges] Caught TOGEDEMARU L32 (in PC box1, team full). Used GREAT_BALL (no ULTRA_BALL). Heading to Route 119 / Weather Institute (Team Aqua) with Surf now.
 - [6:05, 5 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_MUDKIP: FLETCHINDER:32 BRAIXEN:32 ORICORIO_BAILE:32 CHARMELEON:34. Party: KLANG:38 PERRSERKER:38 PAWNIARD:37 MAGNETON:38 WORMADAM_TRASH:36 BRONZONG:36.
 - [6:06, 5 badges, MauvilleCity_PokemonCenter_1F] [6:10, 5 badges, Mauville] Lost to MAY rival on Route119 (Fire team: Braixen, Oricorio, Fletchinder, Charmeleon). Blackout to Mauville. Taught TM06 Rock Tomb to Bronzong (replaced Payback). Swapped Wormadam for Togedemaru L32 (from PC). Plan: rematch May on Route 119 (Rock Tomb, Discharge/Spark vs flyers), then Fortree gym blocker via Steven on Route 120.
+- [6:11, 5 badges, Route119] Beat May rematch on Route 119 (auto, 8 turns). Got HM02 Fly. Pawniard evolved to Bisharp. Next: Fortree gym blocked, Steven on Route 120 helps. Heading to Fortree via Route 119/120.
+- [6:37, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: MAGNETON:43 PERRSERKER:42 BISHARP:40 BRONZONG:39 KLINKLANG:41 TOGEDEMARU:36. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [6:42, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:42, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: MAGNETON:43 PERRSERKER:42 BISHARP:41 BRONZONG:39 KLINKLANG:42 TOGEDEMARU:37.
+- [6:43, 6 badges, FortreeCity_Gym] Badge 6 FEATHER won vs Winona (auto, 31 turns). Got TM92 Brave Bird. Team: Magneton L43, Perrserker L42, Bisharp L40, Bronzong L39, Klinklang L41, Togedemaru L36. Next: Mossdeep/Lilycove via Surf; Badges 7 & 8 remaining.
+- [7:00, 6 badges, Route121] (auto) Caught: DUGTRIO_ALOLA:41. Party: TOGEDEMARU:40 PERRSERKER:44 BISHARP:43 BRONZONG:41 MAGNETON:45 KLINKLANG:44.
+- [7:14, 6 badges, LilycoveCity_PokemonCenter_1F] [7:15, 6 badges, Lilycove PC] Healed. Mt Pyre summit: Archie took Red Orb, got Magma Emblem. Next: Jagged Pass below Mt Chimney (Team Magma). Missed catching Scizor (fainted it with Zing Zap — use a ball at low HP next time).
+- [7:40, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

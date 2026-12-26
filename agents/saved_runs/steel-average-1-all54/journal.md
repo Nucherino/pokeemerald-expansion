@@ -57,3 +57,9 @@
 - [6:34, 6 badges, MtPyre_1F] (auto) Caught: LUCARIO:42. Party: KLINKLANG:46 KINGAMBIT:46 KLEFKI:44 DOUBLADE:47 FERROTHORN:43 COPPERAJAH:41.
 - [6:39, 6 badges, MtPyre_Exterior] (auto) Caught: TINKATON:42. Party: KLINKLANG:46 KINGAMBIT:46 KLEFKI:44 DOUBLADE:47 FERROTHORN:44 LUCARIO:42.
 - [6:59, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:19, 6 badges, MagmaHideout_4F] [~7:20, 6 badges, MagmaHideout_4F] Beat MAXIE (Magma Hideout) with Klinklang finishing. Camerupt (Maxie's) hits very hard: Lava Plume 2x on Steel took ~116 from Doubladé. Lesson: Stone Edge/Close Combat needed vs Fire/Ground; keep Lucario healthy. Next: Jagged Pass / Mossdeep route.
+- [7:38, 6 badges, AquaHideout_B2F] [7:38, 6 badges, AquaHideout_B2F] Took over run. Party: Lucario L46, Kingambit L50, Klefki L48, Doubladе L50, Tinkaton L45, Klinklang L50. Next gym: Mossdeep (twins). Checking Aqua Hideout state first.
+- [7:58, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: TINKATON:46 KINGAMBIT:52 KLEFKI:49 DOUBLADE:51 KLINKLANG:52 LUCARIO:48. Theirs: CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52.
+- [8:00, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [8:00, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: TINKATON:46 KINGAMBIT:53 KLEFKI:50 DOUBLADE:52 KLINKLANG:52 LUCARIO:49.
+- [8:01, 7 badges, MossdeepCity_Gym] [~8:00, 7 badges, MossdeepCity_Gym] Won MIND BADGE from Tate&Liza (auto, Claydol/Xatu/Grumpig/Gardevoir/Lunatone/Solrock). Got TM45 Calm Mind. Party: Tinkaton L46, Kingambit L52, Klefki L49, Doubladé L51, Klinklang L52, Lucario L48. Next: Sootopolis / Victory Road per state.

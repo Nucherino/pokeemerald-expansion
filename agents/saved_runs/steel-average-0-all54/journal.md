@@ -58,3 +58,4 @@
 - [7:08, 6 badges, LavaridgeTown_PokemonCenter_1F] Took over at 6:58, 6 badges, MagmaHideout_1F. Team: Bronzong L46, Kingambit L45 x2, Tinkaton L48, Perrserker L45, Klinklang L46. Next: Team Magma on Jagged Pass below Mt. Chimney; sea route to Mossdeep blocked until then.
 - [7:12, 6 badges, MagmaHideout_2F_1R] (auto) Caught: PROBOPASS:42. Party: BRONZONG:46 KINGAMBIT:45 KINGAMBIT:46 TINKATON:48 PERRSERKER:46 KLINKLANG:47.
 - [7:25, 6 badges, SlateportCity_Harbor] [7:25] Magma Hideout cleared, Maxie beaten (6 badges). Caught nothing new (Probopass is in PC box1, Metang fainted). Team Aqua took Stern's submarine; next: Lilycove cove cave via Surf (Team Aqua).
+- [7:50, 6 badges, MossdeepCity_PokemonCenter_1F] [7:44, 6 badges, Mossdeep PokemonCenter] Team Aqua hideout cleared (Matt beaten), sea route through Route124 done. Healed at Mossdeep. Next: Mossdeep Gym (twins, Badge 7). Team: Klinklang L50, Kingambit x2 L48, Tinkaton L51, Perrserker L48, Bronzong L49.
