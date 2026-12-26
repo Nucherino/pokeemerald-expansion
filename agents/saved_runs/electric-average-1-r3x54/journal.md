@@ -60,3 +60,6 @@
 - [8:36, 7 badges, Route110] (auto) Caught: PLUSLE:49. Party: ZEBSTRIKA:53 GALVANTULA:55 LUXRAY:55 EMOLGA:51 MANECTRIC:51 MORPEKO_FULL_BELLY:51.
 - [8:42, 7 badges, NewMauville_Entrance] (auto) Caught: KILOWATTREL:49. Party: ZEBSTRIKA:53 GALVANTULA:55 LUXRAY:55 EMOLGA:51 MANECTRIC:51 MORPEKO_FULL_BELLY:52.
 - [8:46, 7 badges, NewMauville_Entrance] (auto) Caught: EELEKTRIK:49. Party: ZEBSTRIKA:54 GALVANTULA:55 LUXRAY:55 EMOLGA:51 MANECTRIC:51 MORPEKO_FULL_BELLY:52.
+- [9:07, 7 badges, NewMauville_Inside] [8:55] Sky Pillar trial 2 passed (Eelektross, NewMauville; Basement Key from Wattson opens entrance). Got Eelektrossite + Mega Ring. Trial 3 = Magnezone guardian at Mossdeep City (Lt Surge message). Plan: teach TM86 Earthquake (Magnezone has no Levitate) to Luxray or Galvantula, then fight it. Eelektross in PC.
+- [9:08, 7 badges, MossdeepCity] (auto) Caught: MAGNEZONE:54. Party: ZEBSTRIKA:56 GALVANTULA:57 LUXRAY:57 EMOLGA:53 MANECTRIC:52 MORPEKO_FULL_BELLY:53.
+- [9:09, 7 badges, MossdeepCity] [9:10] All three Sky Pillar trials passed (Rotom, Eelektross, Magnezone caught with Master Ball). Next: climb Sky Pillar (door on Route 131, east of Pacifidlog): go SkyPillar_Top then 14,8.
