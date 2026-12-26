@@ -1,3 +1,5 @@
 - [1:29, 2 badges, SlateportCity_Harbor] After Dock gave me Devon Goods for Captain Stern, Stern is not in the Slateport Shipyard, Harbor or city. Where is Captain Stern?
 - [6:06, 6 badges, MtChimney] Next says Team Magma hides on Jagged Pass below Mt Chimney, but I cannot find their hideout entrance on Jagged Pass (only trainers and a cave door into Mt Chimney).
 - [6:43, 6 badges, SlateportCity_Harbor] At Slateport harbor, Captain Stern keeps repeating the same line about Team Aqua stealing the Submarine Explorer 1 and the quest log says he needs me at the harbor; I can't find the next step to reach Mossdeep by sea.
+- [8:11, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern, the submarine (four Brendan-looking objects at the top, row y=4) blocks the only way north at (6,5); interacting only says TEAM AQUA went ashore here. Where do I go next?
+- [9:04, 7 badges, SootopolisCity] In Sootopolis City, Archie and Maxie stand at the Gym door (31,33) and repeat the same line 'KYOGRE! ... It's no good!' whenever talked to, and the Gym door is blocked; what should trigger the next step (Steven, Wallace, or the Gym)?

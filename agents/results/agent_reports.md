@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 00:10
+# Agent reports, Dec 26 00:25
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -12,12 +12,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### fairy-average-1-all54 (7 badges, playing)
 - **1:31 SlateportCity_OceanicMuseum_2F**: Capt. Stern's errand: Dock said Stern went off somewhere; the Shipyard, Harbor and city were empty of him. He was only in the Oceanic Museum 2F (Team Aqua grunt there), which nothing pointed to. A hint in the quest log or a look-for note would save a long search.
 
-### fairy-average-2-all54 (6 badges, playing)
+### fairy-average-2-all54 (7 badges, playing)
 - **3:39 MeteorFalls_1F_1R**: Wild Misdreavus (Ghost/Fairy, Lv31): catch(pokemon=MISDREAVUS, ball=GREAT_BALL) threw all 3 Great Balls at full HP and missed, and the Misdreavus's Mean Look trapped my team; the catch tool did not weaken it first. Then my attack KO'd it by accident. Consider weakening before throwing or a clearer message about the ball count.
 
 ## Ideas (0)
 
-## Reviews (20)
+## Reviews (21)
 
 ### fairy-average-0-all54 (7 badges, playing)
 - **0:57 RustboroCity_Gym**: Score 3 of 5. The first badge came after a lot of losses: the rival fight on Route 103, Petalburg Woods grunts, James, and Winston in the Petalburg Center all sent me back, and the Fairy-only pool is thin early, so Togepi carried most fights at low level. Fun moments: Togepi learning Life Dew and Draining Kiss, and catching Cleffa in Petalburg Woods. It dragged in the stretch from Petalburg to Rustboro, where a few wild Poochyena fights were close to losing. Confusing: it was not clear which early trainers were worth fighting. The fairy type feels good with Sweet Kiss and Draining Kiss, but Pound and Rock-type matchups make the Roxanne fight slow.
@@ -37,13 +37,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:45 FortreeCity_Gym**: 6/10. Winona's Flying gym was a real test: the first attempt lost to her Skarmory, Pelipper and Swellow, and the rematch worked once Granbull's Rock Slide and a fuller bench were in place. The Monotype fairy team is fun to build with TMs (Play Rough, Psychic, Thunderbolt, Rock Slide), but the choice of coverage is narrow, and Rock Slide with 3 PP is a tight resource. The bosses hit hard relative to the wild levels around Route 120, so grinding for the gym was needed. Story stretch between badges felt long, with a lot of walking to reach the next gym.
 - **7:52 MossdeepCity_Gym**: 8/10. The Mossdeep gym double battle against Tate and Liza was a real fight: Claydol, Xatu, Grumpig, Gardevoir, Lunatone and Solrock hit hard, and my first try was a loss, so the boss felt strong. The Fairy/Psychic monotype team is fun to build around, and Rapidash-Galar, Floette and Granbull felt powerful with the right moves. The stretch dragged a little on the long walks between Route 117, Verdanturf and Mossdeep, and it was not always clear which TM suits which Pokemon. Overall it kept me playing.
 
-### fairy-average-2-all54 (6 badges, playing)
+### fairy-average-2-all54 (7 badges, playing)
 - **0:32 RustboroCity_Gym**: Score 4/5. Fun: the Fairy monotype is a fresh challenge and the Exp Share keeps the team climbing; Roxanne's rock team felt fair. Dragged: long 16-turn fights with weak Draining Kiss PP, and Fidough fainted in the gym, so the team needed a heal. Confusing: the early road order (Petalburg, Route 104, Rustboro) was not clear to me from the log. Team: Fidough and Snubbull are carrying; I need more Fairy catches and a better damage move before Wattson and beyond.
 - **1:18 DewfordTown_Gym**: Score 4/5. Fun: the Monotype fairy team works well against Brawly's fighting types, and Draining Kiss and Play Rough feel strong; the Exp Share spreads levels nicely. Dragged: the walk back and forth between Rustboro, Petalburg and Dewford, plus the sailing, feels long with no quick way across. Confusing: the Exp Share messages and the 'move wants a slot' prompt for Fidough's Work Up were easy to misread. Team: fairy types are fun but Croagunk's Venoshock is brutal against them, so the team needs bulk and a couple of Water or Steel options.
 - **1:55 MauvilleCity_Gym**: Score 4/5. Fun: the fairy team (Azumarill, Granbull, Dachsbun, Clefairy) feels strong and characterful, and the Dewford rematch and Wattson's Dynamo Badge came together nicely. Dragged: the first gym attempt was a loss to Voltorb/Magneton/Electrike/Manectric, and the stretch between Slateport and Mauville needed grinding. Confusing: nothing major, though it's easy to forget which Pokémon are weak to Electric (most of my team is). Team and type: Fairy is great offensively (Dragon, Fighting, Dark immunity) but Electric and Poison hit hard; I'd like more fairy-type options before Route 117.
 - **4:05 LavaridgeTown_Gym_1F**: 8/10. The Fairy-only team is a fun constraint: Granbull, Azumarill, Clefairy and Rapidash each feel distinct, and catching new Fairy-types (Shiinotic, Klefki, Morgrem) keeps the team changing. The Mauville/Wattson gate and Flannery's long multi-Pokémon fight (Vulpix, Turtonator, Numel, Slugma, Torkoal in one battle) were a real test, and the team felt strong enough but needed healing. Dragging parts: the Magma grunts blocking Route 112 with no clear way past, and wild Seviper's Poison Jab hitting hard on my Fairy team. Confusing: the story gates (Route 112, cable car) are not signposted clearly. Overall the Fairy monotype is a good, playable identity.
 - **4:26 PetalburgCity_WallysHouse**: 6/10. Norman's Petalburg gym is a fun maze of rooms (Defense Room etc.) with a clear reward, and the Balance Badge plus Surf feels like a real milestone. Norman's Slaking team took 26 turns but was winnable with a Hyper Potion mid-way; the Fairy team still felt strong enough against Normal bosses. Dragging: the gym's door puzzle (sign doors not obvious, the gym leader room only reachable through each room) and the long healing trips. Confusing: the sign-door interaction ("Do you want to go through?") is easy to miss on the map, so I had to look twice.
 - **5:58 FortreeCity_Gym**: 8/10. The stretch from Route 120 to Fortree was fun: the Fairy team feels good with Granbull, Dachsbun and Azumarill, and each gym asks for a different answer. Winona's all-flying team was a fair wall: my first attempt lost in 6 turns because most of my moves were neutral to flyers. Rock Tomb (TM06) and Overheat from TMs turned it around, and Azumarill's Bubble Beam finished it since Swablu is Fairy/Flying. The team felt powerful, but bosses are close to my level, so a loss costs real money and time. The TM "forget" prompt is easy to misuse: I gave up Ice Fang by accident, because the move it deletes is not clear before confirming.
+- **7:33 MossdeepCity_Gym**: 8/10. The Mossdeep gym stretch was fun: the psychic trainers along the way (Nicholas's Slowking, Virgil's Gardevoir, Hannah's Espeon) gave real variety, and the twins' double battle with Claydol, Xatu and then Lunatone and Solrock felt like a proper finale. It dragged a little on the walk through trainers and the tool's long walks between them (go took several minutes of waiting), and the gym's layout with its trick-house statues was hard to read from the map. The Fairy team felt powerful against these bosses, but Dachsbun and Rapidash both fainted at the end, so the twins are a serious test for a team that has not been healed in between.
 
 ## Screens and menus (9)
 
@@ -56,28 +57,32 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:46 FortreeCity_Mart**: Shop BUY list (Fortree Mart): the layout is clear, with the item name and price on the left, a description and "In Bag" count on the right, and a pink header with the wallet. Small issue: only about seven items fit, and there is no scroll bar or "more below" cue, so the clerk's full list is easy to miss (Hyper Potion, Revive and Super Repel sit below the fold). Also the quantity prompt doesn't show the total cost before confirming. A scroll indicator and a total-price line in the quantity box would make it clearer.
 - **7:52 MossdeepCity_Gym**: PokéNav HOENN MAP full view: the map is readable, but the town names only show when the cursor is on them, and the fly and town markers are small and look alike, so it is hard to tell which towns I have visited. A change: label every visited town on the map and mark the Pokémon Centers and gyms with distinct icons.
 
-### fairy-average-2-all54 (6 badges, playing)
+### fairy-average-2-all54 (7 badges, playing)
 - **0:32 RustboroCity_Gym**: Party screen (START > POKéMON): clear as it is. Each card shows type tags, level, HP bar with numbers, and a red FNT tag for a fainted one; the held item is shown too. Nothing to change, though the move list on the summary is hard to reach from it without many presses.
 - **1:18 DewfordTown_Gym**: START menu: the list is clear, but the menu has no labels for the party and bag counts, and the 'QUESTS' hint sits in a tiny box at top-left that is easy to miss. A small summary line (current location, badges, time) under the menu, and a larger font for the options, would make it more modern and easier to read at a glance.
 - **1:55 MauvilleCity_Gym**: Party screen (START > POKéMON, the 'Choose a POKéMON' cards): it looks clean, with type and status tags and HP bars that read well. The small grey 'Lv' and HP numbers are hard to read next to the bars, and the empty slots are just blank boxes. I'd make the level and HP numbers larger and show the HP as 'current/max' on one line.
 - **4:26 PetalburgCity_PokemonCenter_1F**: Party screen (START > POKéMON, then A on a Pokémon): the 'Choose a POKéMON' list stays open after a bag or Pokémon action and I could not tell if the item was used; B presses dropped me back into the start menu with no clear confirmation. Change: show a short 'Used X on Y' line and close the chooser automatically, and mark fainted members with a clearer grey card. Also the summary page was hard to reach because the start menu opens on BAG each time.
 
-## Lost, and asked for help (11)
+## Lost, and asked for help (15)
 
 ### fairy-average-0-all54 (7 badges, playing)
 - **7:08 LilycoveCity**: Team Aqua hides in the cove of Lilycove City; where exactly is the way by Surf to their cave from Lilycove (Next line says SURF to its cave)?
 - **8:06 Underwater_SeafloorCavern**: After the Seafloor Cavern (Team Aqua submarine, Dive from Route 128), the quest log still says to dive to the Seafloor Cavern; where is Archie / Team Aqua's next step, and how do I reach it?
 - **8:17 SootopolisCity**: Sootopolis Gym door is closed and the quest log still says to dive on Route 128 for Seafloor Cavern; where does the story go next (Team Aqua/Kyogre) and when does the gym open?
+- **9:07 MauvilleCity_Mart**: Where is the Rapidash Galar guardian of the Sky Pillar trial on Route 117? I walked the route and did not see it.
 
 ### fairy-average-1-all54 (7 badges, playing)
 - **1:29 SlateportCity_Harbor**: After Dock gave me Devon Goods for Captain Stern, Stern is not in the Slateport Shipyard, Harbor or city. Where is Captain Stern?
 - **6:06 MtChimney**: Next says Team Magma hides on Jagged Pass below Mt Chimney, but I cannot find their hideout entrance on Jagged Pass (only trainers and a cave door into Mt Chimney).
 - **6:43 SlateportCity_Harbor**: At Slateport harbor, Captain Stern keeps repeating the same line about Team Aqua stealing the Submarine Explorer 1 and the quest log says he needs me at the harbor; I can't find the next step to reach Mossdeep by sea.
 - **8:11 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern, the submarine (four Brendan-looking objects at the top, row y=4) blocks the only way north at (6,5); interacting only says TEAM AQUA went ashore here. Where do I go next?
+- **9:04 SootopolisCity**: In Sootopolis City, Archie and Maxie stand at the Gym door (31,33) and repeat the same line 'KYOGRE! ... It's no good!' whenever talked to, and the Gym door is blocked; what should trigger the next step (Steven, Wallace, or the Gym)?
 
-### fairy-average-2-all54 (6 badges, playing)
+### fairy-average-2-all54 (7 badges, playing)
 - **1:27 SlateportCity_SternsShipyard_2F**: Captain Stern, who was sent the Devon parcel from Dock in Slateport Stern's Shipyard, is not in the shipyard; where is he?
 - **2:52 Route104**: Only 3 badges. Lavaridge road is blocked by two Magma grunts on Route 112 (story), Fortree needs a tree cut or water crossed, and Petalburg Norman needs 4 badges. Where do I get Cut or Surf, or what is the next story step?
 - **3:25 PetalburgWoods**: Route to Fortree / Route 119 from Petalburg Woods: go keeps giving up at PetalburgWoods (26,23) after 60 legs; Lavaridge road blocked by Magma grunts at Route112 (26,30); Petalburg Gym needs 4 badges.
 - **3:29 FallarborTown_PokemonCenter_1F**: Two Magma grunts block the cable car on Route 112 to Lavaridge, and the game says to come back after Team Magma at Meteor Falls. Where does the story go next?
+- **7:47 Underwater_SeafloorCavern**: Arrived in Underwater_SeafloorCavern via Dive on Route 128; the small cave holds only a submarine with rival-like sprites and no exit besides the dive door. Where does the story go next (Team Aqua, Kyogre)?
+- **8:03 SootopolisCity_PokemonCenter_1F**: In Sootopolis City, the Cave of Origin is not reachable on foot. Quest says: DIVE on Route 126 into Sootopolis then find Wallace in the Cave of Origin. Where is the Cave of Origin entrance and how do I get there?
 

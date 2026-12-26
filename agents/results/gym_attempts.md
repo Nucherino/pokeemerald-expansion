@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 2 | 2.0 | 3.0 | 17.3 |
 | NORMAN | 3 | 3 | 1.0 | 3.3 | 1.0 |
 | WINONA | 3 | 0 | 2.0 | 1.0 | 8.3 |
-| TATE_AND_LIZA | 2 | 1 | 1.5 | 2.5 | 14.0 |
+| TATE_AND_LIZA | 3 | 2 | 1.3 | 2.3 | 11.7 |
 
 ## fairy-average-0-all54
 
@@ -116,3 +116,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (+2 above; before: 0 wild, 10 trainers, 16 min)
   - GRANBULL:47 DACHSBUN:44 CLEFAIRY:45 AZUMARILL:43 MORGREM:41 RAPIDASH_GALAR:43
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+2 above; before: 7 wild, 34 trainers, 91 min)
+  - RAPIDASH_GALAR:50 DACHSBUN:50 CLEFAIRY:51 AZUMARILL:51 GRIMMSNARL:46 GRANBULL:54
+  - against CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52

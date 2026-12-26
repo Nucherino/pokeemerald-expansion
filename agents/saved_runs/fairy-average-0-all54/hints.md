@@ -1,2 +1,4 @@
 - [7:08, 6 badges, LilycoveCity] Team Aqua hides in the cove of Lilycove City; where exactly is the way by Surf to their cave from Lilycove (Next line says SURF to its cave)?
 - [8:06, 7 badges, Underwater_SeafloorCavern] After the Seafloor Cavern (Team Aqua submarine, Dive from Route 128), the quest log still says to dive to the Seafloor Cavern; where is Archie / Team Aqua's next step, and how do I reach it?
+- [8:17, 7 badges, SootopolisCity] Sootopolis Gym door is closed and the quest log still says to dive on Route 128 for Seafloor Cavern; where does the story go next (Team Aqua/Kyogre) and when does the gym open?
+- [9:07, 7 badges, MauvilleCity_Mart] Where is the Rapidash Galar guardian of the Sky Pillar trial on Route 117? I walked the route and did not see it.
