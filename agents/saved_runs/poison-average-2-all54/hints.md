@@ -8,3 +8,4 @@
 - [12:56, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road needs three Hoenn legendary Pokémon faced; the state says "Legends faced: 0 of 3" and points to a LEGENDS entry in the log. Where are Groudon, Kyogre and Rayquaza in this hack, and how do I reach them?
 - [13:06, 8 badges, Route126] Where are the three legendary Pokémon to face before Victory Road opens (1 of 3 faced so far), and which of the 4 leaders to rematch first?
 - [13:43, 8 badges, MauvilleCity_PokemonCenter_1F] Which legendary Pokémon must I face next to open Victory Road (Legends faced 2 of 3)? The state's LEGENDS entry does not say clearly where the third one is.
+- [14:49, 8 badges, VictoryRoad_B2F] Going to Pokemon League from Ever Grande City: the route through Victory Road B2F and B1F loops back to Ever Grande City; I can't find the way out to the League.

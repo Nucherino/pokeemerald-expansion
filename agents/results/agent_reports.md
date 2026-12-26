@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 01:26
+# Agent reports, Dec 26 01:37
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -23,14 +23,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:33 RustboroCity_Gym**: Roxanne's gym is a wall for a pure poison team: Geodude (Rock/Ground), Amaura (Rock/Ice) and Nosepass (Rock) resist POISON, FLYING and NORMAL moves (x0.5 or x0.25), and Ekans' Bite only hits neutrally, so Nidorino L19 / Nidorina L16 / Ekans L15 can barely scratch Nosepass L14 (it Hardens each turn). Nothing in the first gym area teaches a neutral or super-effective attack for poison types, so the first badge needs a grind far beyond the story pace, or a non-poison catch. Consider a Gym-specific hint or a poison-friendly move in Roxanne's team.
 - **14:50 gInitialMainCB2**: After the credits, the game returned to the title screen and `state` reads 'Badges 0, Next: Meet PROF. BIRCH's child on ROUTE 103', which looks like a fresh start. I did not start a new game. The save from the Hall of Fame should still be the one the run continues from, so a reader of `state` could be misled.
 
-### poison-average-2-all54 (8 badges, playing)
+### poison-average-2-all54 (8 badges, done)
 - **5:18 RustboroCity_PokemonCenter_1F**: Golbat was mid-evolution ('Golbat is evolving!') after the Toxicroak trial, and when I pressed B on the move-learn prompt the evolution seemed to be cancelled: it is still Golbat L34 afterwards. Nothing on screen warned that B would stop the evolution, so a player pressing B to skip text can lose an evolution. Suggest the evolution cannot be cancelled, or the text says 'Press B to stop evolving'.
 - **6:27 MauvilleCity_PokemonCenter_1F**: The heal stop at Mauville was routed as a walk toward Fortree: go/heal sent me into the May rival fight on Route 119 with five Pokémon still fainted, and nothing warned me the rival battle was coming. Maybe heal should heal first when the party is fainted, or the rival should not start while most of the party is down.
 - **6:55 FortreeCity_PokemonCenter_1F**: Winona's gym is all Flying-types at L40-45 vs my poison team at L36-41; a monotype Poison run has few good answers to Flying (neutral everywhere). Only Rock Tomb/Ice/Electric/Rock help, and Flying-types resist Poison's Bug-less coverage. Would like the Fortree gym leader to be beatable by a Poison team with more levelling or a TM hint.
 
 ## Ideas (0)
 
-## Reviews (25)
+## Reviews (26)
 
 ### poison-average-0-all54 (8 badges, done)
 - **0:50 RustboroCity_Gym**: First Badge after a loss: the lost fight was fair because Roxanne's Rock team resists Poison, so I had to train up and rely on Ivysaur's Grass moves. Janine's Water Pulse TM was a nice touch, though it only fit Nidoran, which felt limited for a Poison-only run. Route 116's wild and trainer battles were easy to train on and gave a good level climb. The Poison-only restriction makes Rock and Ground gyms the main test, so it reads as a fun challenge.
@@ -53,7 +53,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **14:50 gInitialMainCB2**: 8/10 The Monotype idea is fun: the poison team (Nidorina, Toxicroak, Grafaiai, Toxapex, Toxtricity, Arbok) carried the whole run and the Elite Four and Wallace fell without a single loss. The late game was easy with this team since Glacia, Drake and Wallace went to auto in one or two calls each, so the final stretch felt more like a formality than a challenge. The Hall of Fame and credits sequence was long to sit through, but it is well made. The route from Victory Road to the League hall and the free Revives and Full Restores at the League mart are welcome.
 - **14:51 LittlerootTown_BrendansHouse_2F**: 8/10 Best: the monotype poison team felt powerful from start to finish, and Nidorina, Toxicroak, Grafaiai, Toxapex, Toxtricity and Arbok swept the Elite Four and Champion Wallace with no losses. Worst: the end felt too easy, since the bosses fell to auto play in a call or two each, and the long Hall of Fame and credits were slow. The League mart's Revives and Full Restores and the free Revive stock were a nice touch. The team was strong enough against the strong bosses that the challenge came from the earlier routes and caves, not the League.
 
-### poison-average-2-all54 (8 badges, playing)
+### poison-average-2-all54 (8 badges, done)
 - **1:37 RustboroCity_Gym**: Score 3/5. Fun: Ekans with Mud Shot against Roxanne's rock team was a satisfying payoff, and the Exp Share spreads XP nicely. Dragged: wild Pokémon on Route 116 are Lv11 and give almost nothing once the team is 18+, so levelling means long heal-and-train loops; the Pokémon Centre trips are the main time sink. Confusing: a monotype Poison team has almost no answer to Rock, Ground or Steel, and the only good move (Mud Shot) came from a TM05 that I had to find by luck; a Water move for Mareanie would have helped. Team: Ekans and Nidorina feel fragile in the early game (Nidorina dies to any hit) and only Mareanie has real HP.
 - **2:11 DewfordTown_Gym**: Brawly's gym was a fair step up: the gym trainers before him (Laura, Lilith, Jocelyn, Cristian, Takao) went down quickly and Brawly's Meditite, Hawluncha and Machop fell to Mareanie's Peck and Venoshock with some help from Ekans. Poison as a monotype makes you lean on Mud Shot and Peck for coverage, which keeps the choices interesting. Healing between the gym and Dewford's Center was a short walk, which is nice. The one thing that felt rough was that Ekans and Mareanie were near empty by the end, so a second Pokémon Center trip would help.
 - **2:51 MauvilleCity_Gym**: Score 4 of 5. Fun: poison types are a fun, distinct team to build, and Wattson's Electric gym is winnable with Mud Shot and a bit of planning. Dragged: the battles get long and the Mud Shot PP runs out fast, and a Water/Poison Mareanie dies to one Spark. Confusing: the NPC dialogue after the badge runs long and the Pokénav/TM messages stack up in one wall of text. Team feels solid with Arbok and Nidorina; Ekans-line and Poison Jab on Mareanie would like more pure-poison TMs.
@@ -62,6 +62,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:16 FortreeCity_Gym**: 8/10. The stretch from Petalburg to Fortree was a good run: Norman, Mauville, Route 119 and Winona each felt like a real step up, and winning Winona with a poison team that was patched up mid-fight was satisfying. The Route 119 May rival fight dragged and punished a team that had already been worn down by the Weather Institute, so the lesson came the hard way. Our Poison types did well against Winona's Grass/Flying and Fairy/Flying Pokémon, though Water/Flying Pelipper and confusion from our own moves made it tense. The team felt powerful enough, but I wanted a clearer sense of which fights needed a full heal beforehand.
 - **10:00 MossdeepCity_Gym**: 6/10 for this stretch. Beating Tate & Liza with Muk Alola and Skuntank leading on Dark moves (Crunch, Knock Off, Dark Pulse, all 2x on their Psychic team) was a satisfying turnaround after three losses. Training was the dull part: Route 118 wilds are L26-31, Route 124 has no tall grass (only Surf), so getting a Dark counter from L38 to L45 meant lots of walking and healing. Team felt powerful once the Dark types were in front, and the boss team is clearly built to punish a wrong lead. Nidorina/Toxapex lost to Psychic in one hit, which made the Poison-only lineup feel fragile.
 - **12:55 SootopolisCity_Gym_1F**: 6/10. The Sootopolis Juan fight was the high point and the hardest: his all-Water team with Ground and Psychic coverage hit our all-Poison party hard, and it took four tries before a single Toxapex with Max Potions and Poison Jab could finish it. Healing mid-battle with Max and Hyper Potions was the only thing that made the last try work, which felt more like a resource puzzle than a team-building one. The stretch dragged when the same Juan losses repeated from the Gym entrance, and the team felt strong on paper but fragile against bosses with type coverage. Toxapex carried the fight, so Monotype variety is thin in the late game; a poison-only team needs more Dark, Steel or Ground options to answer Water bosses.
+- **15:51 LittlerootTown_BrendansHouse_2F**: 8/10. Best: the Elite Four and Champion run felt earned, with Sidney, Phoebe and Glacia each beaten in a few minutes and Drake lost once and won on the second try. Worst: Drake's team (Salamence, Dragonite, Flygon) out-levels a poison team, so the first attempt was a plain loss and the rematch depended on a lucky Gunk Shot. Strong bosses were a fair test: the team of Arbok, Toxapex, Muk-Alola, Gengar, Toxtricity and Fezandipiti was powerful but needed careful switching against dragons. This review is from the run's notes and final state; I did not play these battles myself in this session.
 
 ## Screens and menus (7)
 
@@ -72,13 +73,13 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:53 RustboroCity_PokemonCenter_1F**: Battle report and the state list: Pokémon with 0 HP show "0/39" with no fainted marker, and the TM list says "TMs: TM06 Rock Tomb" with no hint of whether a Pokémon can learn it. The Rock Tomb TM-learn screen should show the party's learnable list so you do not have to guess. Otherwise the party and move lists read clearly.
 - **8:42 MossdeepCity_Gym**: Start menu: the entry labelled "Aaa" is the trainer card, but the label is just the player's name, so it's not clear what it opens. Consider "TRAINER" or "CARD" there. The DexNav isn't in this menu at all, so I couldn't find it where the prompt said. The menu is otherwise readable, but it could use icons and a bigger text size.
 
-### poison-average-2-all54 (8 badges, playing)
+### poison-average-2-all54 (8 badges, done)
 - **1:37 RustboroCity_Gym**: The START menu (POKéDEX, POKéMON, BAG, Aaa, SAVE, OPTION) has no map entry, and there is no PokéNav in the bag that I could find, so the map is hard to reach. The trainer entry just says "Aaa" (the player name shows as a placeholder). A visible MAP entry and the player's real name here would make it clearer.
 - **2:51 MauvilleCity_Gym**: START menu: the list is clear, but the menu gives no hint of which entry is the quest log (it sits on SELECT, shown only as a small tag in the corner). Add a labelled QUESTS entry, or a one-line caption under the menu for the highlighted item, so a new player doesn't have to guess what SELECT does. Otherwise the white cards and dark text look fine.
 - **7:16 FortreeCity_Gym**: Bag screen (START > BAG): the pocket tabs across the top are small unlabelled icons, so you must move the cursor across them to learn which pocket is Items, Balls, TMs or Key Items. Change: show the pocket name under or beside the selected tab (e.g. "ITEMS", "BALLS", "TMs & HMs", "KEY ITEMS"). Otherwise the list, the item count and the description box read clearly.
 - **10:17 MossdeepCity_StevensHouse**: Double-battle party pick before a Steven fight: the 'Choose a POKéMON' screen is unclear. After picking the first Pokémon, the cursor/selection did not visibly move where expected, and the confirm step is only hinted (A on CONFIRM at the bottom bar); the prompt text does not say which button confirms. Clearer: show 'A: select B: cancel START: confirm' on screen, and mark the chosen Pokémon with a number.
 
-## Lost, and asked for help (26)
+## Lost, and asked for help (27)
 
 ### poison-average-0-all54 (8 badges, done)
 - **6:50 Route134**: Next says CAPT. STERN needs me at the HARBOR in SLATEPORT CITY, but I can't find him in Slateport or the Shipyard (only a scientist and a sailor talk); where exactly is the harbor and how do I get the sea route to Mossdeep?
@@ -100,7 +101,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **13:20 Route119_WeatherInstitute_2F**: WeatherScientist upstairs at Route119 Weather Institute only says the rain on Route 125 is recorded and cuts off mid-sentence; how do I ask him for a storm? Underwater_MarineCave behind the Route 125 dive spot is a 3-tile dead end.
 - **13:40 MauvilleCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokemon faced; state says 2 of 3 done but my notes do not say which legends I met or where the last one is.
 
-### poison-average-2-all54 (8 badges, playing)
+### poison-average-2-all54 (8 badges, done)
 - **1:56 Route116**: After Roxanne (badge 1), the story says chase the Team Aqua thief east along Route 116. The Rusturf Tunnel's east part is walled off by breakable rocks (Rock Smash needed) and the east door (65,10) says Cut/field move needed; I can't find the way to Verdanturf.
 - **2:23 SlateportCity_SternsShipyard_2F**: Dock says Captain Stern went off somewhere to do work; I checked Stern's Shipyard 1F and 2F in Slateport and he is not there. Where is Captain Stern to deliver Devon Goods?
 - **10:30 Underwater_SeafloorCavern**: Seafloor Cavern: after diving from Route 128 I'm in a tiny water pool with a submarine (sprites named rival brendan) blocking the north; the quest log still says to dive on Route 128. What is the next step to reach Team Aqua?
@@ -111,4 +112,5 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **12:56 SootopolisCity_PokemonCenter_1F**: Victory Road needs three Hoenn legendary Pokémon faced; the state says "Legends faced: 0 of 3" and points to a LEGENDS entry in the log. Where are Groudon, Kyogre and Rayquaza in this hack, and how do I reach them?
 - **13:06 Route126**: Where are the three legendary Pokémon to face before Victory Road opens (1 of 3 faced so far), and which of the 4 leaders to rematch first?
 - **13:43 MauvilleCity_PokemonCenter_1F**: Which legendary Pokémon must I face next to open Victory Road (Legends faced 2 of 3)? The state's LEGENDS entry does not say clearly where the third one is.
+- **14:49 VictoryRoad_B2F**: Going to Pokemon League from Ever Grande City: the route through Victory Road B2F and B1F loops back to Ever Grande City; I can't find the way out to the League.
 

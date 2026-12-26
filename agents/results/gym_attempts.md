@@ -21,11 +21,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE rematch | 3 | 1 | 2.0 | 9.0 | 0.0 |
 | BRAWLY rematch | 2 | 2 | 1.0 | 6.0 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 8.0 | 2.0 |
-| SIDNEY | 2 | 2 | 1.0 | 3.0 | 18.0 |
-| PHOEBE | 2 | 2 | 1.0 | 3.0 | 0.0 |
-| GLACIA | 2 | 2 | 1.0 | 4.0 | 0.0 |
-| DRAKE | 2 | 2 | 1.0 | 5.5 | 0.0 |
-| WALLACE | 2 | 2 | 1.0 | -1.0 | 0.0 |
+| SIDNEY | 3 | 3 | 1.3 | 4.7 | 16.7 |
+| PHOEBE | 3 | 3 | 1.3 | 4.7 | 0.0 |
+| GLACIA | 3 | 3 | 1.3 | 5.7 | 0.0 |
+| DRAKE | 3 | 2 | 1.3 | 7.3 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 0.7 | 0.0 |
 | JUAN rematch | 1 | 0 | 2.0 | 1.0 | 0.0 |
 
 ## poison-average-0-all54
@@ -240,3 +240,30 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE rematch, try 1: won** (+11 above; before: 0 wild, 0 trainers, 1 min)
   - TOXAPEX:66 ARBOK:69 TOXTRICITY_AMPED:61 FEZANDIPITI:56 GENGAR:61 MUK_ALOLA:60
   - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **SIDNEY, try 1: won** (+6 above; before: 14 wild, 18 trainers, 63 min)
+  - FEZANDIPITI:61 MUK_ALOLA:65 ARBOK:74 GENGAR:65 TOXAPEX:70 TOXTRICITY_AMPED:67
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - FEZANDIPITI:61 MUK_ALOLA:66 ARBOK:75 GENGAR:66 TOXAPEX:71 TOXTRICITY_AMPED:67
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - FEZANDIPITI:61 MUK_ALOLA:66 ARBOK:75 GENGAR:66 TOXAPEX:71 TOXTRICITY_AMPED:68
+  - against DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68
+- **DRAKE, try 1: lost** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - FEZANDIPITI:61 MUK_ALOLA:67 ARBOK:76 GENGAR:67 TOXAPEX:72 TOXTRICITY_AMPED:68
+  - against SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67
+- **SIDNEY, try 2: won** (+8 above; before: 0 wild, 0 trainers, 1 min)
+  - FEZANDIPITI:61 MUK_ALOLA:68 ARBOK:76 GENGAR:67 TOXAPEX:72 TOXTRICITY_AMPED:69
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - FEZANDIPITI:61 MUK_ALOLA:68 ARBOK:77 GENGAR:68 TOXAPEX:73 TOXTRICITY_AMPED:69
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - FEZANDIPITI:62 MUK_ALOLA:69 ARBOK:77 GENGAR:68 TOXAPEX:73 TOXTRICITY_AMPED:69
+  - against DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68
+- **DRAKE, try 2: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - TOXAPEX:74 MUK_ALOLA:69 ARBOK:78 GENGAR:69 FEZANDIPITI:62 TOXTRICITY_AMPED:70
+  - against SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67
+- **WALLACE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - TOXAPEX:74 MUK_ALOLA:70 ARBOK:78 GENGAR:69 FEZANDIPITI:62 TOXTRICITY_AMPED:71
+  - against WAILORD:68 TENTACRUEL:68 LUDICOLO:69 SEAKING:69 MILOTIC:71 GYARADOS:74

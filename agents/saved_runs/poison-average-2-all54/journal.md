@@ -112,3 +112,31 @@
 - [14:04, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: TOXAPEX:66 ARBOK:69 TOXTRICITY_AMPED:61 FEZANDIPITI:56 GENGAR:61 MUK_ALOLA:60. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
 - [14:08, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
 - [14:09, 8 badges, RustboroCity_PokemonCenter_1F] [13:45-14:10] Maxie beaten at Terra Cave; Okidogi (poison/fighting, wild, Terra Cave) fainted by accident (not caught). Legends now 3 of 3. Rematches won: WATTSON, FLANNERY, NORMAN, ROXANNE (4 of 4). Next: VICTORY ROAD -> Ever Grande City, then League. Healed in Rustboro. Party: TOXAPEX 66, ARBOK 69, TOXTRICITY 61, FEZANDIPITI 56, GENGAR 62, MUK_ALOLA 60. Have Revives x3, Hyper Potion x3, Max Potion x3.
+- [14:16, 8 badges, EverGrandeCity_PokemonCenter_1F] [14:16, 8 badges, EverGrandeCity_PokemonCenter] Healed and saved before Victory Road and the League. Team: Toxapex 67, Arbok 69, Toxtricity-Amped 61, Fezandipiti 56, Gengar 62, Muk-Alola 60. Plan: Victory Road, then League (buy revives, stock potions first).
+- [14:22, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [14:56, 8 badges, MossdeepCity_Mart] [14:58] Bought 10 REVIVE, 5 ULTRA_BALL, 5 HYPER_POTION at Mossdeep Mart (go Mart picked Mossdeep). Fezandipiti fainted to Hariyama in VR_1F (auto); healed at Ever Grande PC. Next: finish Victory Road, then League.
+- [14:59, 8 badges, Route128] (auto) Caught: QWILFISH_HISUI:61. Party: FEZANDIPITI:60 MUK_ALOLA:64 ARBOK:73 GENGAR:64 TOXAPEX:70 TOXTRICITY_AMPED:65.
+- [15:01, 8 badges, VictoryRoad_B1F] (auto) Caught: VAROOM:40. Party: FEZANDIPITI:60 MUK_ALOLA:64 ARBOK:73 GENGAR:64 TOXAPEX:70 TOXTRICITY_AMPED:65.
+- [15:04, 8 badges, VictoryRoad_B1F] (auto) Caught: GOLBAT:61. Party: FEZANDIPITI:60 MUK_ALOLA:64 ARBOK:73 GENGAR:64 TOXAPEX:70 TOXTRICITY_AMPED:66.
+- [15:05, 8 badges, VictoryRoad_B1F] (auto) Caught: NIDORINO:61. Party: FEZANDIPITI:60 MUK_ALOLA:64 ARBOK:73 GENGAR:64 TOXAPEX:70 TOXTRICITY_AMPED:66.
+- [15:06, 8 badges, VictoryRoad_B1F] (auto) Caught: SCOLIPEDE:61. Party: FEZANDIPITI:60 MUK_ALOLA:64 ARBOK:73 GENGAR:65 TOXAPEX:70 TOXTRICITY_AMPED:66.
+- [15:11, 8 badges, EverGrandeCity_PokemonLeague_1F] [15:12] Beat rival-ish MAY at Ever Grande (Alakazam Mega, Gengar Sucker Punch KO'd it). Healed at League nurse, bought 8 FULL_RESTORE, 5 REVIVE, 6 MAX_POTION. Next: Elite Four behind door in League hall (no shop past it). Team: Fezandipiti 61, Muk-Alola 65, Arbok 74, Gengar 65, Toxapex 70, Toxtricity-Amped 67.
+- [15:11, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: FEZANDIPITI:61 MUK_ALOLA:65 ARBOK:74 GENGAR:65 TOXAPEX:70 TOXTRICITY_AMPED:67. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [15:14, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [15:15, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: FEZANDIPITI:61 MUK_ALOLA:66 ARBOK:75 GENGAR:66 TOXAPEX:71 TOXTRICITY_AMPED:67. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [15:19, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [15:19, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: FEZANDIPITI:61 MUK_ALOLA:66 ARBOK:75 GENGAR:66 TOXAPEX:71 TOXTRICITY_AMPED:68. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
+- [15:24, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [15:24, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: FEZANDIPITI:61 MUK_ALOLA:67 ARBOK:76 GENGAR:67 TOXAPEX:72 TOXTRICITY_AMPED:68. Theirs: SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67.
+- [15:28, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67. Party: FEZANDIPITI:61 MUK_ALOLA:68 ARBOK:76 GENGAR:67 TOXAPEX:72 TOXTRICITY_AMPED:69.
+- [15:30, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: FEZANDIPITI:61 MUK_ALOLA:68 ARBOK:76 GENGAR:67 TOXAPEX:72 TOXTRICITY_AMPED:69. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [15:33, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [15:34, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: FEZANDIPITI:61 MUK_ALOLA:68 ARBOK:77 GENGAR:68 TOXAPEX:73 TOXTRICITY_AMPED:69. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [15:38, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [15:39, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: FEZANDIPITI:62 MUK_ALOLA:69 ARBOK:77 GENGAR:68 TOXAPEX:73 TOXTRICITY_AMPED:69. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
+- [15:42, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [15:43, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: TOXAPEX:74 MUK_ALOLA:69 ARBOK:78 GENGAR:69 FEZANDIPITI:62 TOXTRICITY_AMPED:70. Theirs: SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67.
+- [15:46, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [15:47, 8 badges, EverGrandeCity_DrakesRoom] [15:50, 8 badges] Beat ELITE FOUR DRAKE (Arbok Gunk Shot finished; Salamence Mega with Earthquake killed Muk). Next: CHAMPION. Party: Arbok L78, Toxapex lost (fainted, may be revived), Gengar 52HP, Muk fainted in battle. Use REVIVE/hyper potions from bag before champion if needed.
+- [15:47, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: TOXAPEX:74 MUK_ALOLA:70 ARBOK:78 GENGAR:69 FEZANDIPITI:62 TOXTRICITY_AMPED:71. Theirs: WAILORD:68 TENTACRUEL:68 LUDICOLO:69 SEAKING:69 MILOTIC:71 GYARADOS:74.
+- [15:51, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER reached at Brendan's house after 8 badges and Elite Four Drake won; Champion Wallace was the last step per notes. Party at end: Toxapex L75, Muk-Alola L70, Arbok L79, Gengar L70, Fezandipiti L63, Toxtricity-Amped L71. Plenty of Revives, Full Restores and Hyper Potions left. Review filed.
