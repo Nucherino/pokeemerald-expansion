@@ -75,6 +75,10 @@ def check_planner() -> None:
     assert trip("MossdeepCity", (28, 17, 5, False), "EverGrandeCity_PokemonCenter_1F", all_moves)[-2:] == ["EverGrandeCity", "EverGrandeCity_PokemonCenter_1F"]  # the waterfall
     assert trip("MossdeepCity", (28, 17, 5, False), "EverGrandeCity_PokemonCenter_1F", all_moves - {"WATERFALL"}) == ["no way"]
     assert trip("MossdeepCity", (28, 17, 5, False), "SootopolisCity_Gym_1F", all_moves)[-4:] == ["Underwater_Route126", "Underwater_SootopolisCity", "SootopolisCity", "SootopolisCity_Gym_1F"]  # Dive
+    # A wild Pokémon on Victory Road's bridge, right over a player who passes under it: the way goes round to its level (BUG-010).
+    bridge, tile = play_tools.area("VictoryRoad_B2F"), (35, 19)
+    path, face, exact = bridge.route(tile, 3, tile, False, {tile}, set(), all_moves, level=4)
+    assert exact and path and face, (path, face, exact)
 
 
 def continued(run: str, save: Path) -> tuple:

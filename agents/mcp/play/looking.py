@@ -4,7 +4,7 @@ Needs common, maps, walking, story and Game."""
 import struct
 
 from .common import ASK_HINTS, ITEM_NAMES, MAP_IDS, MOVE_NAMES, clock, item_text
-from .maps import LEAGUE_HALL, area, journey, storm
+from .maps import LEAGUE_HALL, area, journey, same_level, storm
 from .game import game
 from .story import gym_tip, next_step, prop, shows, story
 from .walking import in_the_way
@@ -80,6 +80,8 @@ def look(name: str, radius: int = 8) -> str:
             what = ("your Pokémon, following you (you can walk through it)" if o["local"] >= 0xFE else
                     f"a wild {gba.SPECIES_NAMES.get(o['wild'], '?')} [{'/'.join(g.e.types_of(o['wild']))}]: go(to=\"{gba.SPECIES_NAMES.get(o['wild'], '?')}\") walks into it to battle it"
                     if o["wild"] else "someone on the next map")
+            if o["wild"] and not same_level(me["elevation"], o["elevation"]):
+                what = what.replace(": go(", ", on another level than you (a bridge or a raised path: you pass each other here): go(")
         else:
             what = entry["graphics_id"].removeprefix("OBJ_EVENT_GFX_").replace("_", " ").lower()
             what = prop(entry) or what

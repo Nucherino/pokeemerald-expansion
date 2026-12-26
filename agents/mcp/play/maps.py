@@ -16,6 +16,11 @@ from .common import MAP_IDS, OPPOSITE, REPO, STEPS, _groups, source
 CURRENTS = {"MB_EASTWARD_CURRENT": (1, 0), "MB_WESTWARD_CURRENT": (-1, 0), "MB_NORTHWARD_CURRENT": (0, -1), "MB_SOUTHWARD_CURRENT": (0, 1)}
 
 
+def same_level(a: int, b: int) -> bool:
+    """Whether two that stand at these levels meet (AreElevationsCompatible; 0, on stairs, meets every level)."""
+    return not a or not b or a == b
+
+
 def ice_path(ice: set, start: tuple, end: tuple) -> str | None:
     """The steps of a walk over every tile of `ice` once, from start to end (Juan's Gym: floors of 7, 19 and 38 tiles).
     Depth first; a branch is dropped as soon as the tiles left are no longer in one piece with the end among them."""
@@ -380,12 +385,15 @@ class Area:
             place = came[place][0]
         return steps
 
-    def beside(self, came: dict, target: tuple[int, int]):
+    def beside(self, came: dict, target: tuple[int, int], level: int = 0):
         """The nearest place from which target is reached: on it (""), or next to it or across a counter from it
-        (the way to face) when it can't be stood on. None if there is none."""
-        stand = {(n[0], n[1]) for n in came}
+        (the way to face) when it can't be stood on. None if there is none. level: only places on this level
+        (what stands at the target is on it; 0: any), so not from under the bridge it stands on."""
+        stand = {(n[0], n[1]) for n in came if same_level(n[2], level)}
         for place in came:
             x, y = place[0], place[1]
+            if not same_level(place[2], level):
+                continue
             if (x, y) == target:
                 return place, ""
             if place[3] and self.inside(*target) and not self.water(*target):
@@ -397,11 +405,11 @@ class Area:
                     return place, letter
         return None
 
-    def route(self, start: tuple[int, int], elevation: int, target: tuple[int, int], surfing: bool, taken: set, avoid: set, can: frozenset = frozenset()):
+    def route(self, start: tuple[int, int], elevation: int, target: tuple[int, int], surfing: bool, taken: set, avoid: set, can: frozenset = frozenset(), level: int = 0):
         """(steps, the way to face at the end, True) to target or to a tile beside it. If it can't be reached:
         (steps, "", False) to the reachable tile nearest to it."""
         came = self.reach(start, elevation, surfing, taken, avoid, can)
-        found = self.beside(came, target)
+        found = self.beside(came, target, level)
         if found:
             return self.steps_to(came, found[0]), found[1], True
         nearest = min(came, key=lambda n: abs(n[0] - target[0]) + abs(n[1] - target[1]))
