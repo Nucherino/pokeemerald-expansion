@@ -62,3 +62,10 @@
 - [5:59, 5 badges, MauvilleCity_Mart] Taught Ice Fang (TM29) to Mightyena (replaced Leer) and Thievul (replaced Thief); Icy Wind (TM16) to Murkrow (replaced Gust) for Winona's flyers. Volt Switch and Rock Tomb are not learnable by any of our 6 (checked all). Bought 10 Poke Balls.
 - [6:03, 5 badges, Route119] (auto) Caught: GRIMER_ALOLA:34. Party: MIGHTYENA:43 HOUNDOOM:37 LIEPARD:40 THIEVUL:42 MURKROW:41 ZOROARK:37.
 - [6:05, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 3. Party: MIGHTYENA:43 HOUNDOOM:37 LIEPARD:40 THIEVUL:42 MURKROW:41 ZOROARK:37. Theirs: DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44.
+- [6:08, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 3. Party: MIGHTYENA:44 HOUNDOOM:37 LIEPARD:40 THIEVUL:43 MURKROW:42 ZOROARK:38. Theirs: DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44.
+- [6:09, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:09, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: MIGHTYENA:44 HOUNDOOM:38 LIEPARD:41 THIEVUL:44 MURKROW:42 ZOROARK:38.
+- [6:10, 6 badges, FortreeCity_Gym] [6:10, 6 BADGES (Feather), FortreeCity_Gym] Beat Winona on try 4: Murkrow Icy Wind took Pelipper, Houndoom Fire Fang finished Swablu. Got TM92 Brave Bird. Next: Mt. Pyre (off Route 122) summit, then sea to Mossdeep. Team: Mightyena L44, Houndoom L38, Liepard L41, Thievul L44, Murkrow L42, Zoroark L38 - most are low HP, heal at Fortree Center first.
+- [6:39, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:26, 6 badges, LavaridgeTown_PokemonCenter_1F] Beat MAXIE at Magma Hideout 4F (team: Zoroark L42, Houndoom L43, Liepard L45, Thievul L48, Mightyena L48, Murkrow L45). Healed at Lavaridge. Next: Capt. Stern at Slateport harbor, then sea to Mossdeep.
+- [7:34, 6 badges, LilycoveCity_PokemonCenter_1F] Beat Magma Hideout (Maxie) and Aqua Hideout (Matt, Lilycove cove). Aqua boss left by sea. Next: Mossdeep City gym (twins). Team Zoroark L42, Houndoom L44, Liepard L45, Thievul L48, Mightyena L48, Murkrow L46.
