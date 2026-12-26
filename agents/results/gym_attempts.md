@@ -19,13 +19,14 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE rematch | 3 | 3 | 1.0 | 8.7 | 0.0 |
 | NORMAN rematch | 2 | 1 | 1.5 | 10.0 | 0.0 |
 | WATTSON rematch | 3 | 2 | 1.3 | 9.0 | 0.3 |
-| SIDNEY | 2 | 0 | 3.0 | 5.0 | 9.0 |
+| SIDNEY | 3 | 0 | 3.0 | 5.0 | 9.0 |
 | PHOEBE | 2 | 2 | 1.0 | 4.0 | 0.0 |
 | GLACIA | 2 | 2 | 1.0 | 4.0 | 0.0 |
 | DRAKE | 2 | 2 | 1.0 | 5.0 | 0.0 |
 | WALLACE | 2 | 2 | 1.0 | 3.5 | 0.0 |
 | FLANNERY rematch | 2 | 2 | 1.0 | 10.5 | 7.5 |
 | WINONA rematch | 1 | 1 | 1.0 | 14.0 | 1.0 |
+| TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 14.0 | 1.0 |
 
 ## ghost-average-0-r3x54
 
@@ -173,6 +174,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA rematch, try 1: won** (+14 above; before: 1 wild, 0 trainers, 9 min)
   - SPECTRIER:58 NOCTOWL:66 LAMPENT:66 BANETTE:72 FROSLASS:65 DUSCLOPS:69
   - against JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **TATE_AND_LIZA rematch, try 1: won** (+14 above; before: 1 wild, 0 trainers, 6 min)
+  - SPECTRIER:58 NOCTOWL:67 LAMPENT:66 BANETTE:72 FROSLASS:66 DUSCLOPS:69
+  - against CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **SIDNEY, try 1: lost** (+8 above; before: 6 wild, 17 trainers, 46 min)
+  - FROSLASS:70 SPECTRIER:61 LAMPENT:70 DUSCLOPS:74 BANETTE:76 NOCTOWL:71
+  - against MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **SIDNEY, try 2: lost** (+8 above; before: 0 wild, 0 trainers, 1 min)
+  - FROSLASS:70 SPECTRIER:61 LAMPENT:71 DUSCLOPS:74 BANETTE:76 NOCTOWL:71
+  - against MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **SIDNEY, try 3: lost** (+9 above; before: 0 wild, 0 trainers, 7 min)
+  - FROSLASS:71 SPECTRIER:62 LAMPENT:71 DUSCLOPS:75 BANETTE:77 NOCTOWL:71
+  - against MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
 
 ## ghost-average-2-r3x54
 
