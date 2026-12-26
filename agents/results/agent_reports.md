@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 01:25
+# Agent reports, Dec 26 01:40
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -23,7 +23,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (21)
+## Reviews (23)
 
 ### fire-average-0-all54 (8 badges, playing)
 - **0:54 RustboroCity_Gym**: Score 4 of 5. The Roxanne fight is fun but a hard wall for a fire-only team: Rock Tomb crit one-shot my Charmander at L14, and the fire-vs-rock resistance means you must grind levels first. Grinding on Route 116 was fine until the wild Pokemon fell to Lv9-11, after which training gave almost nothing. Fire-only team: Charmeleon, Vulpix and Growlithe felt good, Incinerate and Fire Fang are satisfying. Dragon Breath was my best attack vs rock, which surprised me and felt like a nice fire-type workaround.
@@ -44,13 +44,15 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:04 MossdeepCity_Gym**: 8/10. The Mossdeep stretch was a lot of fun: the twins' gym runs a long gauntlet of psychic trainers (Clifford/Kathleen, Nicholas, Virgil/Nate, Hannah/Sylvia) and then a double battle against Tate & Liza, and it felt like a real climax with the team carrying through. The fire-only team feels powerful against most bosses, with Typhlosion and Arcanine carrying the fights, and the sun from Solrock was a nice touch. What dragged: the psychic types (Slowking's Slack Off, Grumpig's Power Gem, Claydol's Earthquake) wear down fire teams, so each fight needed a lot of swapping. The main confusion was in double battles: the switch command sometimes queued on the wrong Pokémon, and I had to re-issue it.
 - **10:17 SootopolisCity_Gym_1F**: 8/10. The Sootopolis gym was the most fun fight so far: Juan's Water team (Kingdra's Surf and Ice Beam, Walrein's Surf) really pushes a fire-only team, and beating it took real thought about switches. Fire-type coverage is thin against Water, so Grass (Scovillain) and Dragon (Salazzle) carried the fight, which felt right for a monotype run. Dull parts were the repeated losses to the same leader team with no hint of what to bring, and the Pokémon Center trips in between. The team felt powerful against bosses but needed a lot of luck with Surf rolls. Typhlosion's TM options (Energy Ball, Thunderbolt refused) limited my fixes, so more Grass/Electric TM access for fire types would help.
 
-### fire-average-2-all54 (8 badges, playing)
+### fire-average-2-all54 (8 badges, done)
 - **1:58 DewfordTown_PokemonCenter_1F**: Score 4. Fun: the fire-only team feels distinct, and Brawly's fight was tense, with Combusken scraping a win at 6 HP. Dragging: Route 104 and Petalburg Woods give very little XP, so getting levels means long grinds in hard woods. Confusing: Norman's doors are locked until 4 badges, and it is not obvious how far the next gym is. Team: Combusken is the MVP, while Vulpix and Growlithe drop fast to Fighting and Rock moves.
 - **2:58 MauvilleCity_PokemonCenter_1F**: Wattson's gym was a fun trip: the trainer door traps were a nice touch, and the Mauville gym trainers were quick fights for a fire team. The rival Wally fight was the hard part, since his Ninetales (Fire/Fairy) shrugs off almost all of a Fire team's moves, and the lesson only came after several losses. Bug and Dark moves do little against Fairy, which is not clear until you try them.
 - **5:49 PetalburgCity_WallysHouse**: 6/10. Fire-only Gym fights are fun when the matchups line up, and Overheat/Flame Wheel felt punchy once we had levels. Norman's whole team is Normal-type, so a monotype Fire team hits every one neutrally and the gym felt like a wall (the auto run lost 20 turns in). Wild Pokémon on Route 104 are Lv25-27, so there is no useful training near Petalburg at Lv35+, and the team had to lean on trainers and manual play. The team looked good and varied (Blaziken, Darmanitan, Pyroar, Centiskorch), but Fighting or Normal-cover moves for Normal bosses would be needed to feel powerful there.
 - **7:21 FortreeCity_Gym**: 8/10: the stretch from Petalburg through Balance badge, Mt Chimney, Lavaridge and Fortree was fun. Team evolutions (Blaziken, Pyroar, Darmanitan) felt satisfying, and the Fire-only pool still has strong moves like Overheat and Brave Bird. Norman was rough on the first two tries (losses to Slaking and Linoone), so the gym leaders are tuned to a level you have to grind toward; a small grind, not a dull one. Winona was a fair fight with the team at L40-44, and the team felt powerful enough, though Oricorio's Flying moves are weak against Winona's flyers so Blaziken and Darmanitan carried it.
 - **10:03 MossdeepCity_Gym**: 8/10. Mossdeep's twins were a fun fight: Gardevoir, Grumpig, Lunatone and Solrock hit hard, and the Sun from Solrock helped my Fire moves, which felt like a real tactical swing. Fire-only team felt powerful: Centiskorch, Blaziken and Pyroar carried, though Blaziken's Fighting side is weak into Psychic/Rock double-types, so I leaned on Dark and Bug coverage. Centiskorch's Fire Lash learned at Lv53 was a nice reward. Nothing dragged in this stretch.
 - **11:40 SootopolisCity_Gym_1F**: 8/10 for the Rain Badge: Juan's Gym is a fun, atmospheric hall, and Fire-only play works well because Grass moves (Scovillain) and Ground (Earthquake from TM86) cover the Water types. The Sky Pillar sequence was confusing: the quest log still said to climb the tower after I had already reached the top, and the real trigger (walk to the sleeping figure at 14,8) was only found with a hint. The post-game is now a grind (Victory Road needs 3 legends and 4 rematches), which feels long compared to the story.
+- **14:34 EverGrandeCity_HallOfFame**: 8/10 The monotype fire team carried the whole late game: once the levels climbed past 70, the Elite Four and Champion fell to auto play without drama. The Wallace rematch was the only real wall, since his water team takes half damage from fire, and it needed a rerun of the Elite Four plus a few extra levels to get past. Walking the League after losing (back to Sidney, then the rest) is long but gives the run a satisfying final push. The Hall of Fame and credits sequence worked cleanly.
+- **14:34 LittlerootTown_BrendansHouse_2F**: 8/10 Best: the fire team held up through the whole Elite Four and Champion gauntlet, and Sidney, Phoebe, Glacia and Drake each fell in a few turns once the team was around level 70. Worst: Wallace's water team (Gorebyss, Dewgong, Ludicolo, Seaking, Milotic, Gyarados) walls a fire team, so the first attempt was lost and needed a full rerun with extra levels. Against the strong bosses the team felt powerful, though Wallace only fell after the rerun. The credits and save to Continue (8 badges, 14:34) worked cleanly.
 
 ## Screens and menus (9)
 
@@ -65,11 +67,11 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **2:04 DewfordTown_Gym**: Trainer card (START > Aaa): clear and readable, white card with the type colour, money, Pokédex count and time all easy to find. Small nit: the eight badge slots are empty outlined boxes with small numbers 3 to 8, and the play time is shown as "2 04" with a gap, which reads as hours and minutes only by guesswork. Clearer: show time as "2:04" and label the badge row with the gym names or a "Badges 2/8" count.
 - **10:17 SootopolisCity_Gym_1F**: In battle, the ITEM menu asks for a party number, but the numbers the battle menu shows are not the party slots; using HYPER_POTION "1" while Centiskorch (party 2) was out healed Scovillain (party 1) instead, and Centiskorch fainted. Change: when using an item in battle, target the Pokémon in battle by default or show the party order with the names beside the number.
 
-### fire-average-2-all54 (8 badges, playing)
+### fire-average-2-all54 (8 badges, done)
 - **1:58 DewfordTown_PokemonCenter_1F**: Quest log (START > QUESTS, or SELECT on the start menu): the list shows a NEW tag on every entry and the page says "Open 5 / Done 0", so it is hard to tell which quests are new and which are old. The description box is small and the list is dark text on pale orange, which is hard to read. The change I want: drop the NEW tag on every row, show only a single new-marker on changed quests, and give the description box more room with the quest title in it. Also, the in-game hint says START > QUESTS, but the menu only shows SELECT at the top left, so the hint and the screen disagree.
 - **7:21 FortreeCity_Gym**: Start menu (opened with START): the menu entries are plain text and the POKéNAV, POKéDEX and SAVE rows sit close together with no icons, so it is easy to press one too many times. Its readable as it is; a small icon per row or a highlighted current row would make it quicker to scan.
 
-## Lost, and asked for help (27)
+## Lost, and asked for help (28)
 
 ### fire-average-0-all54 (8 badges, playing)
 - **2:55 MeteorFalls_1F_1R**: Lavaridge is blocked by two Magma grunts at Route 112 before the cable car, and Meteor Falls B1F and Fortree need Surf or Waterfall. What is the next story step after Mauville with 3 badges?
@@ -91,8 +93,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:18 SootopolisCity_PokemonCenter_1F**: Victory Road needs 3 Hoenn legendaries faced (state says Legends faced 0 of 3) and 4 gym-leader rematches; I don't see where the legendary encounters are triggered or what the LEGENDS entry in the log lists.
 - **11:19 FortreeCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokemon faced; I have faced 1 of 3. Which legendaries are left to face in this hack and where are they?
 - **11:22 FortreeCity_PokemonCenter_1F**: Victory Road opens after facing 3 legendary Pokemon; I have faced 1 of 3. Where are the other legendaries and which ones are they in this hack?
+- **13:16 EverGrandeCity**: In Ever Grande City, go says there is no way on foot to the Pokemon League; the walk loops back. Which path leads north to the Pokemon League entrance?
 
-### fire-average-2-all54 (8 badges, playing)
+### fire-average-2-all54 (8 badges, done)
 - **1:07 Route116**: Team Aqua stole Devon's goods and the quest says chase the thief east along Route 116, but I can't find the thief or a way east to Verdanturf; the Route 116 explorer finds only dead ends and doors (Rusturf Tunnel at both ends).
 - **1:29 Route104**: Fire monotype run at Route 104 with Combusken L19, Growlithe L17, Vulpix L18 and Brawly's team of Fighting types next in Dewford. Which fire-type Pokemon can be caught before Dewford, and where is the best place to level up?
 - **2:08 SlateportCity_OceanicMuseum_1F**: Next says CAPT. STERN is in Slateport's Oceanic Museum with Devon's goods, but I searched both museum floors after Aqua fled and found no Stern. Where does he appear?

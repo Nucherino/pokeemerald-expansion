@@ -5,3 +5,4 @@
 - [10:18, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road needs 3 Hoenn legendaries faced (state says Legends faced 0 of 3) and 4 gym-leader rematches; I don't see where the legendary encounters are triggered or what the LEGENDS entry in the log lists.
 - [11:19, 8 badges, FortreeCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokemon faced; I have faced 1 of 3. Which legendaries are left to face in this hack and where are they?
 - [11:22, 8 badges, FortreeCity_PokemonCenter_1F] Victory Road opens after facing 3 legendary Pokemon; I have faced 1 of 3. Where are the other legendaries and which ones are they in this hack?
+- [13:16, 8 badges, EverGrandeCity] In Ever Grande City, go says there is no way on foot to the Pokemon League; the walk loops back. Which path leads north to the Pokemon League entrance?
