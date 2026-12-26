@@ -78,3 +78,10 @@
 - [13:21, 7 badges, MagmaHideout_1F] (auto) Caught: RUNERIGUS:49. Party: STEELIX:56 SANDSLASH:57 HIPPOWDON:54 DUGTRIO:56 DUGTRIO:57 MAROWAK:57.
 - [13:23, 7 badges, MagmaHideout_1F] (auto) Caught: GEODUDE:29. Party: MAROWAK:57 SANDSLASH:58 HIPPOWDON:54 DUGTRIO:57 DUGTRIO:57 STEELIX:56.
 - [13:28, 7 badges, Route124] (auto) Caught: GASTRODON_WEST:49. Party: MAROWAK:57 SANDSLASH:58 HIPPOWDON:54 DUGTRIO:57 DUGTRIO:57 STEELIX:56.
+- [13:38, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: DUGTRIO:57 SANDSLASH:58 HIPPOWDON:54 DUGTRIO:57 MAROWAK:57 STEELIX:56. Theirs: CORSOLA:49 CLAMPERL:47 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57.
+- [13:42, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [13:42, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: DUGTRIO:58 SANDSLASH:59 HIPPOWDON:55 DUGTRIO:58 MAROWAK:58 STEELIX:57.
+- [13:42, 8 badges, SootopolisCity_Gym_1F] [Sootopolis] Juan beaten (8th badge, Rain). Got TM95 Hydro Pump. Team: Dugtrio x2, Sandslash, Hippowdon, Marowak, Steelix (+ PC Mudsdale, Garchomp). Next: Ever Grande / Pokemon League (Elite Four, Champion).
+- [13:49, 8 badges, CaveOfOrigin_1F] [CaveOfOrigin_1F] Lesson: wild Swampert (Water/Ground, Lv55) fainted to my attacks before I threw balls; catch only with ball when at low HP, never attack. Lost the chance. Next: heal, Cave of Origin legend at 9,13 on B1F.
+- [13:51, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SANDY_SHOCKS:50. Party: DUGTRIO:59 SANDSLASH:59 HIPPOWDON:56 STEELIX:57 MAROWAK:59 DUGTRIO:58.
+- [13:51, 8 badges, CaveOfOrigin_B1F] [CaveOfOrigin_B1F] Caught SANDY_SHOCKS (Master Ball) -> in PC box1. Legends 1/3. Next: Route119_WeatherInstitute_2F, WeatherScientist -> storm cave for legend 2 & 3 (TerraCave / MarineCave). Then 4 gym leader rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan) — need 4.

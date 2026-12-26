@@ -12,7 +12,7 @@ from pathlib import Path
 from .common import FLAG_IDS, ITEM_IDS, ITEM_NAMES, MAP_FOLDERS, TRAINER_IDS, TRAINER_NAMES
 from .maps import DYNAMIC, GYM_DOORS, LOCKED, SHUT, SKY_CRACKED, area, storm
 from .pokemon import ReadsPokemon
-from .screen import ReadsScreen
+from .screen import TEXT_BYTES, ReadsScreen
 from .books import KeepsBooks
 
 gba = None  # mcp_server, set by play_tools.register()
@@ -42,7 +42,7 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
         self.item_size = (after - self.at["gItemsInfo"]) // (max(ITEM_NAMES) + 1)
         self.battle: dict | None = None  # the battle being fought, for battles.csv
         # The last text seen in the field and in battle, so each box is reported once.
-        self.said = {name: self.e.read(self.at[name], 400).split(b"\xff")[0] for name in ("gStringVar4", "gDisplayedStringBattle")}
+        self.said = {name: self.e.read(self.at[name], TEXT_BYTES).split(b"\xff")[0] for name in ("gStringVar4", "gDisplayedStringBattle")}
         album = emulator.folder / "album" / "album.csv"
         self.seen = {row["key"] for row in csv.DictReader(open(album)) if row["key"]} if album.exists() else set()
         self.fresh: list[tuple[str, Path]] = []  # pictures the player has not been shown yet
