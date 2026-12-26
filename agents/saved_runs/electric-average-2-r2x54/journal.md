@@ -16,3 +16,6 @@
 - [1:32, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: ELECTRIKE:18 JOLTIK:19 FLAAFFY:21. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
 - [1:33, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:33, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: ELECTRIKE:18 JOLTIK:19 FLAAFFY:21.
+- [1:34, 2 badges, DewfordTown_PokemonCenter_1F] [1:34, 2 badges, DewfordTown] Resumed. Electrike was fainted (0 HP) so healing first at Dewford PC. Next: deliver Mr. Stone's letter to Steven in Granite Cave (Route 106), then Norman's gym (Petalburg) / Wattson later.
+- [1:37, 2 badges, GraniteCave_B1F] (auto) Caught: EMOLGA:18. Party: ELECTRIKE:19 JOLTIK:20 FLAAFFY:22 EMOLGA:18.
+- [1:50, 2 badges, SlateportCity_PokemonCenter_1F] [1:50, 2 badges, Route110] Delivered Devon parts to Stern (Slateport museum). Beat May rival on Route 110 (she has Nincada/Diglett/Drilbur, Ground types immune to Electric: use Emolga Flying, Bug/Normal moves). Team: Flaaffy L24, Joltik L22, Electrike L20, Emolga L20 (Charge learned). Next: Wattson gym Mauville (Electric-type gym probably; check).

@@ -11,3 +11,13 @@
 - [0:50, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: LUXIO:19 JOLTIK:16.
 - [0:50, 1 badges, RustboroCity_Gym] Badge 1 (Stone Badge) won vs Roxanne at Rustboro, Luxio L19 (Shinx evolved) + Joltik L16. Got TM06 Rock Tomb. Bought 5 Potions. Next: Route 104 wild Lv11 too weak to train; go on to Dewford/Mauville or Petalburg gym later (Norman needs 4 badges). Catch more Electric types: Electrike seen on Route 104 (weaken it before throwing balls).
 - [1:18, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: LUXIO:21 JOLTIK:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:19, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: LUXIO:21 JOLTIK:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: LUXIO:21 JOLTIK:19.
+- [1:21, 2 badges, DewfordTown_PokemonCenter_1F] [1:25, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won vs Brawly with Luxio L21 + Joltik L19 (Mienfoo Fighting hard; Super Potion healed it). Got TM44 Bulk Up. Next: heal, then toward Mauville (Wattson is Electric, so bring Ground/Rock answers: TM06 Rock Tomb in bag) and catch more Electric types.
+- [1:30, 2 badges, SlateportCity_OceanicMuseum_2F] [1:30, 2 badges, Slateport Museum 2F] Gave Devon Parts to Stern (Museum). Team: Luxio L23, Joltik L20 only. Next: Mauville Wattson (3rd badge). Need more Electric catches (Voltorb/Magnemite/Pikachu etc.) before Wattson.
+- [1:35, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: NINCADA:20 DIGLETT:20 DRILBUR:22. Party: LUXIO:24 JOLTIK:21.
+- [1:37, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: NINCADA:20 DIGLETT:20 DRILBUR:22. Party: LUXIO:24 JOLTIK:22.
+- [1:39, 2 badges, Route110] (auto) Caught: DEDENNE:20. Party: LUXIO:25 JOLTIK:22 DEDENNE:20.
+- [1:41, 2 badges, Route110] (auto) Caught: EMOLGA:21. Party: LUXIO:25 JOLTIK:23 DEDENNE:20 EMOLGA:21.
+- [1:42, 2 badges, SlateportCity_PokemonCenter_1F] [1:41, 2 badges] Lost rematch to May (Nincada/Diglett/Drilbur Ground team) on Route 110: Electric useless vs Ground. Caught DEDENNE (Electric/Fairy, Route 110 grass) and EMOLGA (Electric/Flying, Route 110, immune to Ground!). Team: Luxio25 Joltik23 Dedenne20 Emolga21. Mentor in Mauville PokeCenter has TM for Wattson. Next: Mauville, Wattson.

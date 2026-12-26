@@ -1,0 +1,1 @@
+- [1:38, 2 badges, DewfordTown_PokemonCenter_1F] Electric-type wild Pokémon to catch in Hoenn before Wattson (Mauville), e.g. Electrike/Voltorb/Magnemite locations; rival May's Ground team beats Electric team.

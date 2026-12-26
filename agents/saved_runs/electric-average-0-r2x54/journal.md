@@ -12,3 +12,10 @@
 - [1:17, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [1:17, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: JOLTIK:15 PIKACHU:18 ELECTRIKE:16.
 - [1:18, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1 STONE (Roxanne) won at ~1:20. Team: Pikachu L18 (Thunder Shock, Electro Ball, Swift), Electrike L16 (learned Shock Wave, forgot Howl), Joltik L14. Got TM06 Rock Tomb. Healed and saved in Rustboro Pokemon Center. Next: Route 104/116 and Dewford/Mauville path toward Wattson (Mauville, Electric). Need more Electric catches (Magnemite, Voltorb, Pichu, Shinx, Electabuzz line). Start menu: DexNav not found in menu; "Aaa" = trainer card. Do not touch OPTION.
+- [1:40, 1 badges, DewfordTown] [1:40, 1 badge, DewfordTown] Sailed with Briney from Route104 to Dewford. Beat May on Rustboro side (Diglett/Drilbur ground: Electric useless vs Ground, Pikachu lost to Drilbur fast). Team: Electrike L17, Pikachu L18, Joltik L18. Next: Dewford Gym (Brawly, Fighting) and deliver letter.
+- [1:44, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: JOLTIK:18 PIKACHU:19 ELECTRIKE:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:47, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: JOLTIK:18 PIKACHU:19 ELECTRIKE:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:47, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:47, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: JOLTIK:19 PIKACHU:19 ELECTRIKE:18.
+- [1:48, 2 badges, DewfordTown_PokemonCenter_1F] [1:48, 2 badges, DewfordTown_PokemonCenter_1F] Won KNUCKLE badge vs Brawly (Joltik L19 Electroweb carried after Pikachu/Electrike fainted). Got TM44 Bulk Up. Team: Joltik L19, Pikachu L19, Electrike L18 (3 mons only). Need 3 more Electric/your-type catches. Next: Steven's letter via Granite Cave (Route 106), then Mossdeep/Slateport. Filed review 6/10. UI review of PC not yet done (couldn't reach PC screen in Dewford center).
+- [1:51, 2 badges, GraniteCave_B1F] (auto) Caught: EMOLGA:15. Party: JOLTIK:20 PIKACHU:20 ELECTRIKE:18 EMOLGA:15.
