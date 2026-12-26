@@ -4,3 +4,4 @@
 - [3:49, 3 badges, Route112] Route 112: how do I get from Route 112 to Lavaridge Town (west side ledges block, go says Magma grunts and Maxie gate on Mt Chimney / Jagged Pass)?
 - [7:19, 6 badges, LilycoveCity] Route 124 to Mossdeep is blocked by a Team Aqua Wailmer at Lilycove (message: come back after Team Aqua's hideout). Where is the Team Aqua hideout / what story step opens the sea route?
 - [7:42, 6 badges, MtChimney] Next step says Team Magma hides on Jagged Pass below Mt. Chimney, but I see no Magma grunts there; where exactly do I find them to continue to Mossdeep?
+- [8:40, 6 badges, LilycoveCity] Mossdeep sea route is blocked by a Team Aqua Wailmer trainer at (76,12) in Lilycove cove, 'come back after Team Aqua's hideout'; I beat the grunts in AquaHideout_B1F and the trainer at (73,15) only says 'get lost' when talked to. Where is the rest of the Aqua hideout story?

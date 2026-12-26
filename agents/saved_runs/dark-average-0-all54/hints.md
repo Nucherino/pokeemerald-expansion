@@ -1,2 +1,3 @@
 - [2:07, 2 badges, SlateportCity_SternsShipyard_1F] Capt. Stern went off somewhere after DOCK asked me to find him with Devon's goods; I don't know where he is in Slateport.
 - [2:23, 2 badges, DewfordTown_PokemonCenter_1F] May's Lucario on Route 110 beats our all-Dark team (Dark is resisted by Fighting/Steel; Aura Sphere is super effective on Dark). Is there a better way to get past her or a trainer to train on before the Mauville gym?
+- [8:41, 7 badges, Underwater_SeafloorCavern] Seafloor Cavern on Route 128 is a tiny dead end holding only Team Aqua's submarine (four sprites labelled rival brendan, which are the sub). The quest line still says to dive there. Where is Archie / Team Aqua now?

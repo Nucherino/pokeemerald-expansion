@@ -64,3 +64,7 @@
 - [7:43, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [7:44, 6 badges, MagmaHideout_1F] (auto) Caught: ZWEILOUS:42. Party: LIEPARD:48 MURKROW:45 ZOROARK:47 MIGHTYENA:46 THIEVUL:48 THIEVUL:50.
 - [8:27, 6 badges, SlateportCity] [7:44 Took over at MagmaHideout_1F. Team: Thievul49-51, Murkrow45, Zoroark48, Mightyena48, Liepard48. Next: Capt Stern at Slateport harbor, then sea to Mossdeep.]
+- [8:39, 6 badges, AquaHideout_B1F] Took over at AquaHideout_B1F (play 8:39), 6 badges. Team: Thievul51/49, Zoroark49, Mightyena48, Liepard49 (85/136), Murkrow45. Next per state: Team Aqua in Lilycove cove, surf to cave, then sea to Mossdeep.
+- [8:50, 6 badges, VerdanturfTown_PokemonCenter_1F] [8:50, 6 badges, RusturfTunnel] Won Island-trial guardian Drapion (Trial 1 of 3, got Dread Plate + Master Ball). Drapion went to PC (party full). Next trial: Sharpedo at Abandoned Ship (Route 108) per Karen's call. Drapion is Poison/Dark (Dark moves resisted by it; Foul Play worked).
+- [8:55, 6 badges, DewfordTown_PokemonCenter_1F] [8:56, 6 badges, AbandonedShip_Deck] Trial 2 passed (Sharpedo guardian, Dark-type trial; Sharpedo hit very hard, lost Zoroark+Thievul52 to it; Foul Play from Thievul50 won). Got Mega Ring + Sharpedonite + Master Ball. Sharpedo joined but went to PC (party full). One guardian left (trial 3). Consider swapping team in PC.
+- [9:00, 6 badges, Route120] (auto) Caught: MUK_ALOLA:42. Party: LIEPARD:50 ZOROARK:49 MIGHTYENA:49 THIEVUL:50 THIEVUL:52 SHARPEDO:49.

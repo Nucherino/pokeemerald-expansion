@@ -67,3 +67,9 @@
 - [7:12, 6 badges, MagmaHideout_1F] (auto) Caught: STUNKY:33. Party: OBSTAGOON:45 LIEPARD:46 THIEVUL:46 MIGHTYENA:47 MIGHTYENA:46 HOUNDOOM:43.
 - [7:35, 6 badges, SlateportCity_Harbor] Beat Team Magma: Tabitha (Magma Hideout) and Maxie (Magma Hideout 4F, won on auto, Mightyena/Houndoom L45-48 fine). Archie fled from Slateport harbor (Capt Stern's submarine stolen). Next: Surf to Team Aqua cave in Lilycove cove, then Mossdeep. Team at L45-48, 6 badges.
 - [7:40, 6 badges, Route119] (auto) Caught: SNEASEL:42. Party: MIGHTYENA:48 LIEPARD:47 THIEVUL:48 OBSTAGOON:46 MIGHTYENA:48 HOUNDOOM:45.
+- [8:15, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: MIGHTYENA:51 LIEPARD:51 THIEVUL:51 OBSTAGOON:49 HOUNDOOM:47 MIGHTYENA:50. Theirs: CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52.
+- [8:18, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [8:18, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: MIGHTYENA:53 LIEPARD:52 THIEVUL:53 OBSTAGOON:49 HOUNDOOM:48 MIGHTYENA:51.
+- [8:29, 7 badges, MossdeepCity_StevensHouse] [8:29, 7 badges, Mossdeep] Healed. Beat Team Magma grunts at Space Center; Steven+Maxie/Tabitha double battle won (auto; Liepard fainted in it, healed). Got HM08 Dive from Steven. Next: Dive on Route 128 to Seafloor Cavern (Team Aqua). Team L50-53, Liepard/Thievul/Mightyena strong.
+- [8:42, 7 badges, SeafloorCavern_Room1] (auto) Caught: UMBREON:49. Party: MIGHTYENA:54 LIEPARD:53 THIEVUL:54 OBSTAGOON:51 HOUNDOOM:49 MIGHTYENA:53.
+- [8:44, 7 badges, SeafloorCavern_Room1] (auto) Caught: ARIADOS:49. Party: HOUNDOOM:49 LIEPARD:53 THIEVUL:54 OBSTAGOON:51 MIGHTYENA:55 MIGHTYENA:53.
