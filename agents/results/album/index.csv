@@ -1,0 +1,378 @@
+sheet,number,run,picture,map,played,label
+front-01.png,1,psychic-average-0-all54,0001.png,Route101,0:00,ABRA against a wild ZIGZAGOON
+front-01.png,2,psychic-average-0-all54,0028.png,Route103,0:05,ABRA against a wild DROWZEE
+front-01.png,3,psychic-average-0-all54,0030.png,Route103,0:06,ABRA against a wild DIGLETT
+front-01.png,4,psychic-average-0-all54,0031.png,Route103,0:07,ABRA against a wild EKANS
+front-01.png,5,psychic-average-0-all54,0039.png,Route103,0:08,"ABRA against MAY_ROUTE_103_TREECKO, GASTLY"
+front-01.png,6,psychic-average-0-all54,0091.png,Route102,0:09,"ABRA against CALVIN_1, POOCHYENA"
+front-01.png,7,psychic-average-0-all54,0093.png,Route102,0:10,"ABRA against RICK, WURMPLE"
+front-01.png,8,psychic-average-0-all54,0095.png,Route102,0:11,"ABRA against ALLEN, TAILLOW"
+front-01.png,9,psychic-average-0-all54,0098.png,Route102,0:11,"ABRA against TIANA, SHROOMISH"
+front-01.png,10,psychic-average-0-all54,0100.png,Route102,0:12,ABRA against a wild SPOINK
+front-01.png,11,psychic-average-0-all54,0118.png,Route102,0:17,ABRA against a wild SEEDOT
+front-01.png,12,psychic-average-0-all54,0119.png,Route102,0:18,ABRA against a wild ELECTRIKE
+front-01.png,13,psychic-average-0-all54,0120.png,Route102,0:18,ABRA against a wild SANDSHREW
+front-01.png,14,psychic-average-0-all54,0121.png,Route102,0:18,ABRA against a wild CLEFFA
+front-01.png,15,psychic-average-0-all54,0127.png,Route102,0:23,SPOINK against a wild NINCADA
+front-01.png,16,psychic-average-0-all54,0185.png,Route104,0:29,"SPOINK against DARIAN, MAGIKARP"
+front-01.png,17,psychic-average-0-all54,0217.png,PetalburgWoods,0:33,SPOINK against a wild NIDORAN_F
+front-01.png,18,psychic-average-0-all54,0233.png,RustboroCity_Gym,0:36,"SPOINK against JOSH, GEODUDE"
+front-01.png,19,psychic-average-0-all54,0237.png,RustboroCity_Gym,0:37,"SPOINK against TOMMY, DWEBBLE"
+front-01.png,20,psychic-average-0-all54,0247.png,RustboroCity_Gym,0:39,"SPOINK against ROXANNE_1, AMAURA"
+front-02.png,1,psychic-average-0-all54,0248.png,RustboroCity_Gym,0:40,"SPOINK against ROXANNE_1, NOSEPASS"
+front-02.png,2,psychic-average-0-all54,0266.png,Route116,0:49,"SPOINK against JOEY, MACHOP"
+front-02.png,3,psychic-average-0-all54,0281.png,Route116,0:52,"KADABRA against JANICE, MARILL"
+front-02.png,4,psychic-average-0-all54,0285.png,Route116,0:53,"KADABRA against SARAH, LOTAD"
+front-02.png,5,psychic-average-0-all54,0295.png,RusturfTunnel,0:56,KADABRA against a wild MAKUHITA
+front-02.png,6,psychic-average-0-all54,0378.png,RustboroCity,1:02,"KADABRA against MAY_RUSTBORO_TREECKO, BRAMBLIN"
+front-02.png,7,psychic-average-0-all54,0419.png,DewfordTown_Gym,1:06,"KADABRA against LAURA, MIENFOO"
+front-02.png,8,psychic-average-0-all54,0422.png,DewfordTown_Gym,1:07,"KADABRA against LILITH, CRABRAWLER"
+front-02.png,9,psychic-average-0-all54,0425.png,DewfordTown_Gym,1:08,"KADABRA against JOCELYN, MEDITITE"
+front-02.png,10,psychic-average-0-all54,0450.png,Route106,1:13,"KADABRA against NED, TENTACOOL"
+front-02.png,11,psychic-average-0-all54,0456.png,GraniteCave_1F,1:14,KADABRA against a wild GOTHITA
+front-02.png,12,psychic-average-0-all54,0460.png,GraniteCave_B1F,1:16,KADABRA against a wild MIME_JR
+front-02.png,13,psychic-average-0-all54,0462.png,GraniteCave_B1F,1:17,KADABRA against a wild SMOOCHUM
+front-02.png,14,psychic-average-0-all54,0464.png,GraniteCave_B1F,1:18,KADABRA against a wild ABRA
+front-02.png,15,psychic-average-0-all54,0465.png,GraniteCave_B1F,1:18,KADABRA against a wild ARON
+front-02.png,16,psychic-average-0-all54,0466.png,GraniteCave_B1F,1:19,KADABRA against a wild MUDBRAY
+front-02.png,17,psychic-average-0-all54,0501.png,Route109,1:21,"KADABRA against HUEY, WINGULL"
+front-02.png,18,psychic-average-0-all54,0507.png,Route109,1:23,"KADABRA against LOLA_1, AZURILL"
+front-02.png,19,psychic-average-0-all54,0551.png,SlateportCity_OceanicMuseum_2F,1:26,"KADABRA against GRUNT_MUSEUM_1, CARVANHA"
+front-02.png,20,psychic-average-0-all54,0554.png,SlateportCity_OceanicMuseum_2F,1:26,"KADABRA against GRUNT_MUSEUM_2, ZUBAT"
+front-03.png,1,psychic-average-0-all54,0605.png,Route110,1:29,"KADABRA against ISABEL_1, PLUSLE"
+front-03.png,2,psychic-average-0-all54,0606.png,Route110,1:29,"KADABRA against ISABEL_1, MINUN"
+front-03.png,3,psychic-average-0-all54,0616.png,Route110,1:33,"MIME_JR against MAY_ROUTE_110_TREECKO, SHUPPET"
+front-03.png,4,psychic-average-0-all54,0633.png,Route110,1:39,"MIME_JR against ALYSSA, MAGNEMITE"
+front-03.png,5,psychic-average-0-all54,0636.png,Route110,1:41,"KADABRA against DALE, WAILMER"
+front-03.png,6,psychic-average-0-all54,0638.png,Route110,1:42,"KADABRA against EDWIN_1, LOMBRE"
+front-03.png,7,psychic-average-0-all54,0639.png,Route110,1:43,"KADABRA against EDWIN_1, NUZLEAF"
+front-03.png,8,psychic-average-0-all54,0661.png,MauvilleCity,1:45,"KADABRA against WALLY_MAUVILLE, BUTTERFREE"
+front-03.png,9,psychic-average-0-all54,0662.png,MauvilleCity,1:46,"DROWZEE against WALLY_MAUVILLE, GALLADE"
+front-03.png,10,psychic-average-0-all54,0663.png,MauvilleCity,1:47,"SPOINK against WALLY_MAUVILLE, SLOWBRO_GALAR"
+front-03.png,11,psychic-average-0-all54,0683.png,Route110,2:06,"BUTTERFREE against JOSEPH, VOLTORB"
+front-03.png,12,psychic-average-0-all54,0684.png,Route110,2:06,BUTTERFREE against a wild ODDISH
+front-03.png,13,psychic-average-0-all54,0708.png,MauvilleCity_Gym,2:15,"SPOINK against BEN, LINOONE"
+front-03.png,14,psychic-average-0-all54,0709.png,MauvilleCity_Gym,2:15,"SPOINK against BEN, GULPIN"
+front-03.png,15,psychic-average-0-all54,0711.png,MauvilleCity_Gym,2:16,"KADABRA against ANGELO, ILLUMISE"
+front-03.png,16,psychic-average-0-all54,0712.png,MauvilleCity_Gym,2:17,"KADABRA against ANGELO, VOLBEAT"
+front-03.png,17,psychic-average-0-all54,0725.png,MauvilleCity_Gym,2:21,"BUTTERFREE against WATTSON_1, MANECTRIC"
+front-03.png,18,psychic-average-0-all54,0727.png,MauvilleCity_Gym,2:24,"HYPNO against WATTSON_1, MAGNETON"
+front-03.png,19,psychic-average-0-all54,0753.png,Route117,2:27,"BUTTERFREE against ISAAC_1, WHISMUR"
+front-03.png,20,psychic-average-0-all54,0757.png,Route117,2:29,"BUTTERFREE against MARIA_1, DODUO"
+front-04.png,1,psychic-average-0-all54,0762.png,Route117,2:29,"BUTTERFREE against DEREK, DUSTOX"
+front-04.png,2,psychic-average-0-all54,0763.png,Route117,2:29,"BUTTERFREE against DEREK, BEAUTIFLY"
+front-04.png,3,psychic-average-0-all54,0765.png,Route117,2:30,"BUTTERFREE against BRANDI, RALTS"
+front-04.png,4,psychic-average-0-all54,0769.png,Route117,2:31,"BUTTERFREE against LYDIA_1, GOLDEEN"
+front-04.png,5,psychic-average-0-all54,0770.png,Route117,2:31,"BUTTERFREE against LYDIA_1, SKITTY"
+front-04.png,6,psychic-average-0-all54,0771.png,Route117,2:32,"BUTTERFREE against LYDIA_1, ROSELIA"
+front-04.png,7,psychic-average-0-all54,0812.png,Route111,2:41,"BUTTERFREE against HAYDEN, NUMEL"
+front-04.png,8,psychic-average-0-all54,0832.png,Route112,2:46,"BUTTERFREE against BRYANT, SLUGMA"
+front-04.png,9,psychic-average-0-all54,0833.png,Route112,2:47,BUTTERFREE against a wild INKAY
+front-04.png,10,psychic-average-0-all54,0851.png,Route113,2:58,"SMOOCHUM against LUNG, KOFFING"
+front-04.png,11,psychic-average-0-all54,0852.png,Route113,2:58,"SMOOCHUM against LUNG, NINJASK"
+front-04.png,12,psychic-average-0-all54,0854.png,Route113,2:59,"SMOOCHUM against LAWRENCE, BALTOY"
+front-04.png,13,psychic-average-0-all54,0856.png,Route113,3:01,"BUTTERFREE against JAYLEN, TRAPINCH"
+front-04.png,14,psychic-average-0-all54,0857.png,Route113,3:01,BUTTERFREE against a wild LUNATONE
+front-04.png,15,psychic-average-0-all54,0863.png,Route113,3:05,"KADABRA against TORI_AND_TIA, SPINDA"
+front-04.png,16,psychic-average-0-all54,0877.png,Route114,3:12,"SMOOCHUM against NOLAN, BARBOACH"
+front-04.png,17,psychic-average-0-all54,0899.png,Route114,3:19,KADABRA against a wild RABSCA
+front-04.png,18,psychic-average-0-all54,0927.png,MeteorFalls_1F_1R,3:22,KADABRA against a wild ESPEON
+front-04.png,19,psychic-average-0-all54,0958.png,MtChimney,3:31,"KADABRA against TABITHA_MT_CHIMNEY, MIGHTYENA"
+front-04.png,20,psychic-average-0-all54,0959.png,MtChimney,3:32,"GRUMPIG against TABITHA_MT_CHIMNEY, GOLBAT"
+front-05.png,1,psychic-average-0-all54,0980.png,MtChimney,3:34,"GRUMPIG against MAXIE_MT_CHIMNEY, CAMERUPT"
+front-05.png,2,psychic-average-0-all54,1000.png,JaggedPass,3:40,"KADABRA against DIANA_1, SWABLU"
+front-05.png,3,psychic-average-0-all54,1013.png,LavaridgeTown_Gym_B1F,3:41,"KADABRA against JACE, PONYTA"
+front-05.png,4,psychic-average-0-all54,1015.png,LavaridgeTown_Gym_1F,3:42,"ESPEON against GERALD, KECLEON"
+front-05.png,5,psychic-average-0-all54,1029.png,LavaridgeTown_Gym_1F,3:47,"HYPNO against FLANNERY_1, TORKOAL"
+front-05.png,6,psychic-average-0-all54,1059.png,Route111,3:52,JYNX against a wild GLIMMET
+front-05.png,7,psychic-average-0-all54,1061.png,Route111,3:53,"JYNX against BRYAN, SANDSLASH"
+front-05.png,8,psychic-average-0-all54,1080.png,PetalburgCity_Gym,4:00,"ESPEON against MARY, DELCATTY"
+front-05.png,9,psychic-average-0-all54,1085.png,PetalburgCity_Gym,4:00,"ESPEON against RANDALL, SWELLOW"
+front-05.png,10,psychic-average-0-all54,1091.png,PetalburgCity_Gym,4:03,"ESPEON against ALEXIA, WIGGLYTUFF"
+front-05.png,11,psychic-average-0-all54,1096.png,PetalburgCity_Gym,4:04,"ESPEON against BERKE, VIGOROTH"
+front-05.png,12,psychic-average-0-all54,1109.png,PetalburgCity_Gym,4:05,"ESPEON against NORMAN_1, SLAKING"
+front-05.png,13,psychic-average-0-all54,1110.png,PetalburgCity_Gym,4:08,"JYNX against NORMAN_1, LOUDRED"
+front-05.png,14,psychic-average-0-all54,1170.png,Route110,4:17,ESPEON against a wild PELIPPER
+front-05.png,15,psychic-average-0-all54,1198.png,Route119,4:25,"JYNX against TAYLOR, CASCOON"
+front-05.png,16,psychic-average-0-all54,1204.png,Route119,4:27,"JYNX against CATHERINE_1, GLOOM"
+front-05.png,17,psychic-average-0-all54,1210.png,Route119,4:28,"JYNX against JACKSON_1, BRELOOM"
+front-05.png,18,psychic-average-0-all54,1215.png,Route119,4:29,JYNX against a wild GLIGAR
+front-05.png,19,psychic-average-0-all54,1221.png,Route119,4:31,"JYNX against HUGH, TROPIUS"
+front-05.png,20,psychic-average-0-all54,1232.png,Route119,4:36,"ALAKAZAM against BRENT, SURSKIT"
+front-06.png,1,psychic-average-0-all54,1234.png,Route119,4:37,"ALAKAZAM against DONALD, SILCOON"
+front-06.png,2,psychic-average-0-all54,1250.png,Route108,4:53,ALAKAZAM against a wild BRUXISH
+front-06.png,3,psychic-average-0-all54,1252.png,Route108,4:53,"ALAKAZAM against TARA, HORSEA"
+front-06.png,4,psychic-average-0-all54,1258.png,Route108,4:55,"ALAKAZAM against JEROME, TENTACRUEL"
+front-06.png,5,psychic-average-0-all54,1266.png,Route109,4:59,"ALAKAZAM against ELIJAH, SKARMORY"
+front-06.png,6,psychic-average-0-all54,1270.png,Route110,5:06,ESPEON against a wild GOTHORITA
+front-06.png,7,psychic-average-0-all54,1285.png,Route119_WeatherInstitute_2F,5:11,"ESPEON against SHELLY_WEATHER_INSTITUTE, GRIMER"
+front-06.png,8,psychic-average-0-all54,1286.png,Route119_WeatherInstitute_2F,5:11,"ESPEON against SHELLY_WEATHER_INSTITUTE, SHARPEDO"
+front-06.png,9,psychic-average-0-all54,1309.png,Route119,5:12,"HYPNO against MAY_ROUTE_119_TREECKO, DREEPY"
+front-06.png,10,psychic-average-0-all54,1310.png,Route119,5:13,"HYPNO against MAY_ROUTE_119_TREECKO, BRAMBLEGHAST"
+front-06.png,11,psychic-average-0-all54,1311.png,Route119,5:14,"HYPNO against MAY_ROUTE_119_TREECKO, GENGAR"
+front-06.png,12,psychic-average-0-all54,1355.png,Route120,5:17,"ESPEON against COLIN, NATU"
+front-06.png,13,psychic-average-0-all54,1361.png,Route120,5:19,"ESPEON against ANGELICA, CASTFORM_RAINY"
+front-06.png,14,psychic-average-0-all54,1365.png,Route120,5:20,"ESPEON against JENNIFER, SABLEYE"
+front-06.png,15,psychic-average-0-all54,1379.png,FortreeCity_Gym,5:25,"ALAKAZAM against JARED, DODRIO"
+front-06.png,16,psychic-average-0-all54,1384.png,FortreeCity_Gym,5:29,"ALAKAZAM against FLINT, XATU"
+front-06.png,17,psychic-average-0-all54,1394.png,FortreeCity_Gym,5:34,"ALAKAZAM against WINONA_1, JUMPLUFF"
+front-06.png,18,psychic-average-0-all54,1395.png,FortreeCity_Gym,5:35,"ALAKAZAM against WINONA_1, CHATOT"
+front-06.png,19,psychic-average-0-all54,1430.png,Route121,5:45,"ALAKAZAM against TAMMY, DUSKULL"
+front-06.png,20,psychic-average-0-all54,1434.png,Route121,5:46,"ALAKAZAM against JESSICA_1, SEVIPER"
+front-07.png,1,psychic-average-0-all54,1446.png,Route121,5:51,"ALAKAZAM against MARCEL, SHIFTRY"
+front-07.png,2,psychic-average-0-all54,1448.png,Route121,5:52,"ALAKAZAM against VANESSA, PIKACHU"
+front-07.png,3,psychic-average-0-all54,1462.png,Route122,5:57,ESPEON against a wild VELUZA
+front-07.png,4,psychic-average-0-all54,1500.png,Route123,6:09,"JYNX against CAMERON_1, SOLROCK"
+front-07.png,5,psychic-average-0-all54,1509.png,Route123,6:11,"JYNX against ED, ZANGOOSE"
+front-07.png,6,psychic-average-0-all54,1513.png,Route123,6:12,"ESPEON against WENDY, MAWILE"
+front-07.png,7,psychic-average-0-all54,1522.png,Route123,6:14,"ESPEON against JACKI_1, KADABRA"
+front-07.png,8,psychic-average-0-all54,1528.png,Route123,6:17,"ESPEON against JAZMYN, ABSOL"
+front-07.png,9,psychic-average-0-all54,1530.png,Route123,6:17,"ESPEON against DAVIS, PINSIR"
+front-07.png,10,psychic-average-0-all54,1548.png,MagmaHideout_1F,6:23,ESPEON against a wild STUNFISK
+front-07.png,11,psychic-average-0-all54,1555.png,MagmaHideout_1F,6:25,GRUMPIG against a wild SLOWBRO
+front-07.png,12,psychic-average-0-all54,1556.png,MagmaHideout_1F,6:26,GRUMPIG against a wild GRAVELER
+front-07.png,13,psychic-average-0-all54,1571.png,MagmaHideout_2F_2R,6:32,GRUMPIG against a wild HATTERENE
+front-07.png,14,psychic-average-0-all54,1577.png,MagmaHideout_2F_1R,6:36,GRUMPIG against a wild ORBEETLE
+front-07.png,15,psychic-average-0-all54,1579.png,MagmaHideout_2F_1R,6:37,GRUMPIG against a wild ARMAROUGE
+front-07.png,16,psychic-average-0-all54,1580.png,MagmaHideout_2F_1R,6:38,GRUMPIG against a wild CHARCADET
+front-07.png,17,psychic-average-0-all54,1582.png,MagmaHideout_2F_1R,6:39,GRUMPIG against a wild AERODACTYL
+front-07.png,18,psychic-average-0-all54,1600.png,MagmaHideout_4F,6:46,"ESPEON against TABITHA_MAGMA_HIDEOUT, CACTURNE"
+front-07.png,19,psychic-average-0-all54,1601.png,MagmaHideout_4F,6:50,"GRUMPIG against TABITHA_MAGMA_HIDEOUT, WEEZING"
+front-07.png,20,psychic-average-0-all54,1617.png,MagmaHideout_4F,6:54,"GRUMPIG against MAXIE_MAGMA_HIDEOUT, CROBAT"
+front-08.png,1,psychic-average-0-all54,1659.png,Route119,7:03,JYNX against a wild HAWLUCHA
+front-08.png,2,psychic-average-0-all54,1690.png,AquaHideout_B2F,7:14,"BUTTERFREE against MATT, MUK"
+front-08.png,3,psychic-average-0-all54,1703.png,Route124,7:16,"GRUMPIG against DECLAN, GYARADOS"
+front-08.png,4,psychic-average-0-all54,1707.png,Route124,7:16,"GRUMPIG against LILA_AND_ROY_1, CHINCHOU"
+front-08.png,5,psychic-average-0-all54,1710.png,Route124,7:17,GRUMPIG against a wild STARYU
+front-08.png,6,psychic-average-0-all54,1730.png,MossdeepCity_Gym,7:23,"GRUMPIG against CLIFFORD, BRONZONG"
+front-08.png,7,psychic-average-0-all54,1732.png,MossdeepCity_Gym,7:25,"GRUMPIG against MACEY, SIGILYPH"
+front-08.png,8,psychic-average-0-all54,1734.png,MossdeepCity_Gym,7:25,"GRUMPIG against NICHOLAS, SLOWKING"
+front-08.png,9,psychic-average-0-all54,1738.png,MossdeepCity_Gym,7:27,"GRUMPIG against VIRGIL, GARDEVOIR"
+front-08.png,10,psychic-average-0-all54,1751.png,MossdeepCity_Gym,7:38,"GRUMPIG against TATE_AND_LIZA_1, CLAYDOL"
+front-08.png,11,psychic-average-0-all54,1786.png,MossdeepCity_SpaceCenter_2F,7:49,"GRUMPIG against MAXIE_MOSSDEEP, CAMERUPT_MEGA"
+front-08.png,12,psychic-average-0-all54,1836.png,Route127,7:56,"GRUMPIG against KOJI_1, MACHOKE"
+front-08.png,13,psychic-average-0-all54,1852.png,Route128,7:59,"GRUMPIG against ALEXA, AZUMARILL"
+front-08.png,14,psychic-average-0-all54,1864.png,Route128,8:03,"GRUMPIG against CARLEE, SEAKING"
+front-08.png,15,psychic-average-0-all54,1881.png,SeafloorCavern_Room1,8:05,GRUMPIG against a wild METAGROSS
+front-08.png,16,psychic-average-0-all54,1899.png,SeafloorCavern_Room3,8:10,"GRUMPIG against SHELLY_SEAFLOOR_CAVERN, WHISCASH"
+front-08.png,17,psychic-average-0-all54,1906.png,SeafloorCavern_Room1,8:16,GRUMPIG against a wild SLOWPOKE_GALAR
+front-08.png,18,psychic-average-0-all54,1922.png,SeafloorCavern_Room9,8:19,"GRUMPIG against ARCHIE, SHARPEDO_MEGA"
+front-08.png,19,psychic-average-0-all54,1988.png,Route126,8:23,"GRUMPIG against NIKKI, SPHEAL"
+front-08.png,20,psychic-average-0-all54,1991.png,Route126,8:24,"GRUMPIG against SIENNA, LUVDISC"
+front-09.png,1,psychic-average-0-all54,2021.png,CaveOfOrigin_1F,8:28,GRUMPIG against a wild REUNICLUS
+front-09.png,2,psychic-average-0-all54,2046.png,MtPyre_Summit,8:31,GRUMPIG against a wild CHIMECHO
+front-09.png,3,psychic-average-0-all54,2064.png,MossdeepCity,8:35,GRUMPIG against a wild WYRDEER
+front-09.png,4,psychic-average-0-all54,2161.png,SootopolisCity_Gym_1F,8:55,"GRUMPIG against JUAN_1, CRAWDAUNT"
+front-09.png,5,psychic-average-0-all54,2162.png,SootopolisCity_Gym_1F,8:57,"ESPEON against JUAN_1, GOREBYSS"
+front-09.png,6,psychic-average-0-all54,2163.png,SootopolisCity_Gym_1F,8:57,"ESPEON against JUAN_1, KINGDRA"
+front-09.png,7,psychic-average-0-all54,2165.png,SootopolisCity_Gym_1F,8:58,"ALAKAZAM against JUAN_1, WALREIN"
+front-09.png,8,psychic-average-0-all54,2167.png,SootopolisCity_Gym_1F,8:59,"ESPEON against JUAN_1, LUDICOLO"
+front-09.png,9,psychic-average-0-all54,2216.png,CaveOfOrigin_1F,9:12,"WYRDEER against GRUNT_SPOT_12, HUNTAIL"
+front-09.png,10,psychic-average-0-all54,2217.png,CaveOfOrigin_B1F,9:16,ALAKAZAM against a wild LATIAS
+front-09.png,11,psychic-average-0-all54,2220.png,CaveOfOrigin_1F,9:16,ALAKAZAM against a wild WOOBAT
+front-09.png,12,psychic-average-0-all54,2232.png,MeteorFalls_1F_1R,9:29,ALAKAZAM against a wild SHIELDON
+front-09.png,13,psychic-average-0-all54,2239.png,TerraCave_Entrance,9:32,"LATIAS against GRUNT_SPOT_1, HOUNDOOM"
+front-09.png,14,psychic-average-0-all54,2240.png,TerraCave_Entrance,9:33,"GRUMPIG against GRUNT_SPOT_1, RHYDON"
+front-09.png,15,psychic-average-0-all54,2242.png,Route118,9:35,ESPEON against a wild RAPIDASH_GALAR
+front-09.png,16,psychic-average-0-all54,2249.png,TerraCave_Entrance,9:38,"ESPEON against GRUNT_SPOT_2, MAGMORTAR"
+front-09.png,17,psychic-average-0-all54,2250.png,TerraCave_Entrance,9:39,"LATIAS against GRUNT_SPOT_2, MAGCARGO"
+front-09.png,18,psychic-average-0-all54,2268.png,TerraCave_End,9:49,ALAKAZAM against a wild DEOXYS_NORMAL
+front-09.png,19,psychic-average-0-all54,2272.png,Route119,9:53,GRUMPIG against a wild BEHEEYEM
+front-09.png,20,psychic-average-0-all54,2275.png,Route119,9:56,"GRUMPIG against CHRIS, FEEBAS"
+front-10.png,1,psychic-average-0-all54,2318.png,MarineCave_End,10:16,ALAKAZAM against a wild CRESSELIA
+front-10.png,2,psychic-average-0-all54,2339.png,MauvilleCity_Gym,10:20,"ALAKAZAM against WATTSON_5, ELECTRODE"
+front-10.png,3,psychic-average-0-all54,2340.png,MauvilleCity_Gym,10:20,"ALAKAZAM against WATTSON_5, MAGNEZONE"
+front-10.png,4,psychic-average-0-all54,2341.png,MauvilleCity_Gym,10:22,"HYPNO against WATTSON_5, ELECTIVIRE"
+front-10.png,5,psychic-average-0-all54,2342.png,MauvilleCity_Gym,10:22,"HYPNO against WATTSON_5, AMPHAROS"
+front-10.png,6,psychic-average-0-all54,2343.png,MauvilleCity_Gym,10:23,"GRUMPIG against WATTSON_5, RAICHU"
+front-10.png,7,psychic-average-0-all54,2352.png,LavaridgeTown_Gym_1F,10:27,"LATIAS against FLANNERY_5, RAPIDASH"
+front-10.png,8,psychic-average-0-all54,2353.png,LavaridgeTown_Gym_1F,10:27,"LATIAS against FLANNERY_5, TURTONATOR"
+front-10.png,9,psychic-average-0-all54,2354.png,LavaridgeTown_Gym_1F,10:28,"ESPEON against FLANNERY_5, ARCANINE"
+front-10.png,10,psychic-average-0-all54,2364.png,PetalburgCity_Gym,10:36,"ALAKAZAM against NORMAN_5, EXPLOUD"
+front-10.png,11,psychic-average-0-all54,2365.png,PetalburgCity_Gym,10:36,"ALAKAZAM against NORMAN_5, BLISSEY"
+front-10.png,12,psychic-average-0-all54,2372.png,RustboroCity_Gym,10:40,"LATIAS against ROXANNE_5, GOLEM"
+front-10.png,13,psychic-average-0-all54,2373.png,RustboroCity_Gym,10:42,"ALAKAZAM against ROXANNE_5, KABUTOPS"
+front-10.png,14,psychic-average-0-all54,2374.png,RustboroCity_Gym,10:43,"ALAKAZAM against ROXANNE_5, AURORUS"
+front-10.png,15,psychic-average-0-all54,2375.png,RustboroCity_Gym,10:43,"ALAKAZAM against ROXANNE_5, OMASTAR"
+front-10.png,16,psychic-average-0-all54,2376.png,RustboroCity_Gym,10:43,"GRUMPIG against ROXANNE_5, PROBOPASS"
+front-10.png,17,psychic-average-0-all54,2385.png,DewfordTown_Gym,10:47,"CHIMECHO against BRAWLY_5, MEDICHAM"
+front-10.png,18,psychic-average-0-all54,2386.png,DewfordTown_Gym,10:48,"CHIMECHO against BRAWLY_5, HITMONLEE"
+front-10.png,19,psychic-average-0-all54,2387.png,DewfordTown_Gym,10:48,"CHIMECHO against BRAWLY_5, MACHAMP"
+front-10.png,20,psychic-average-0-all54,2388.png,DewfordTown_Gym,10:49,"CHIMECHO against BRAWLY_5, MIENSHAO"
+front-11.png,1,psychic-average-0-all54,2389.png,DewfordTown_Gym,10:49,"ESPEON against BRAWLY_5, HITMONTOP"
+front-11.png,2,psychic-average-0-all54,2390.png,DewfordTown_Gym,10:50,"HYPNO against BRAWLY_5, HARIYAMA"
+front-11.png,3,psychic-average-0-all54,2393.png,Route124,10:57,CHIMECHO against a wild SLOWPOKE
+front-11.png,4,psychic-average-0-all54,2415.png,VictoryRoad_1F,11:11,"ALAKAZAM against WALLY_VR_1, GARDEVOIR_MEGA"
+front-11.png,5,psychic-average-0-all54,2422.png,VictoryRoad_B1F,11:16,GRUMPIG against a wild LAIRON
+front-11.png,6,psychic-average-0-all54,2423.png,VictoryRoad_B1F,11:17,GRUMPIG against a wild DELPHOX
+front-11.png,7,psychic-average-0-all54,2427.png,VictoryRoad_B1F,11:21,ALAKAZAM against a wild PONYTA_GALAR
+front-11.png,8,psychic-average-0-all54,2432.png,VictoryRoad_B2F,11:25,"GRUMPIG against JULIE, NINETALES"
+front-11.png,9,psychic-average-0-all54,2437.png,VictoryRoad_B2F,11:27,"DELPHOX against DIANNE, LANTURN"
+front-11.png,10,psychic-average-0-all54,2439.png,VictoryRoad_B2F,11:28,"LATIAS against OWEN, WAILORD"
+front-11.png,11,psychic-average-0-all54,2446.png,VictoryRoad_B1F,11:34,LATIAS against a wild BASTIODON
+front-11.png,12,psychic-average-0-all54,2465.png,EverGrandeCity,11:53,"LATIAS against MAY_EVER_GRANDE, TREVENANT"
+front-11.png,13,psychic-average-0-all54,2466.png,EverGrandeCity,11:53,"LATIAS against MAY_EVER_GRANDE, DRAGAPULT"
+front-11.png,14,psychic-average-0-all54,2467.png,EverGrandeCity,11:54,"DELPHOX against MAY_EVER_GRANDE, COFAGRIGUS"
+front-11.png,15,psychic-average-0-all54,2468.png,EverGrandeCity,11:55,"DELPHOX against MAY_EVER_GRANDE, BANETTE"
+front-11.png,16,psychic-average-0-all54,2492.png,EverGrandeCity_SidneysRoom,11:59,"DELPHOX against SIDNEY, LIEPARD"
+front-11.png,17,psychic-average-0-all54,2493.png,EverGrandeCity_SidneysRoom,11:59,"DELPHOX against SIDNEY, SKUNTANK"
+front-11.png,18,psychic-average-0-all54,2494.png,EverGrandeCity_SidneysRoom,12:01,"ALAKAZAM against SIDNEY, ABSOL_MEGA"
+front-11.png,19,psychic-average-0-all54,2565.png,EverGrandeCity_PhoebesRoom,12:32,"ALAKAZAM against PHOEBE, DUSCLOPS"
+front-11.png,20,psychic-average-0-all54,2566.png,EverGrandeCity_PhoebesRoom,12:32,"ALAKAZAM against PHOEBE, DUSKNOIR"
+front-12.png,1,psychic-average-0-all54,2567.png,EverGrandeCity_PhoebesRoom,12:33,"HYPNO against PHOEBE, MISMAGIUS"
+front-12.png,2,psychic-average-0-all54,2568.png,EverGrandeCity_PhoebesRoom,12:33,"HYPNO against PHOEBE, DRIFBLIM"
+front-12.png,3,psychic-average-0-all54,2569.png,EverGrandeCity_PhoebesRoom,12:34,"ESPEON against PHOEBE, BANETTE_MEGA"
+front-12.png,4,psychic-average-0-all54,2583.png,EverGrandeCity_GlaciasRoom,12:36,"ALAKAZAM against GLACIA, DEWGONG"
+front-12.png,5,psychic-average-0-all54,2584.png,EverGrandeCity_GlaciasRoom,12:36,"ALAKAZAM against GLACIA, CLOYSTER"
+front-12.png,6,psychic-average-0-all54,2585.png,EverGrandeCity_GlaciasRoom,12:36,"ALAKAZAM against GLACIA, FROSLASS"
+front-12.png,7,psychic-average-0-all54,2586.png,EverGrandeCity_GlaciasRoom,12:37,"ALAKAZAM against GLACIA, LAPRAS"
+front-12.png,8,psychic-average-0-all54,2587.png,EverGrandeCity_GlaciasRoom,12:38,"ALAKAZAM against GLACIA, GLALIE"
+front-12.png,9,psychic-average-0-all54,2588.png,EverGrandeCity_GlaciasRoom,12:38,"ALAKAZAM against GLACIA, GLALIE_MEGA"
+front-12.png,10,psychic-average-0-all54,2602.png,EverGrandeCity_DrakesRoom,12:39,"ALAKAZAM against DRAKE, SHELGON"
+front-12.png,11,psychic-average-0-all54,2603.png,EverGrandeCity_DrakesRoom,12:39,"ALAKAZAM against DRAKE, FLYGON"
+front-12.png,12,psychic-average-0-all54,2604.png,EverGrandeCity_DrakesRoom,12:39,"ALAKAZAM against DRAKE, DRAGONITE"
+front-12.png,13,psychic-average-0-all54,2605.png,EverGrandeCity_DrakesRoom,12:40,"DELPHOX against DRAKE, ALTARIA"
+front-12.png,14,psychic-average-0-all54,2606.png,EverGrandeCity_DrakesRoom,12:41,"DELPHOX against DRAKE, DRUDDIGON"
+front-12.png,15,psychic-average-0-all54,2607.png,EverGrandeCity_DrakesRoom,12:42,"HYPNO against DRAKE, SALAMENCE"
+front-12.png,16,psychic-average-0-all54,2608.png,EverGrandeCity_DrakesRoom,12:42,"GRUMPIG against DRAKE, SALAMENCE_MEGA"
+front-12.png,17,psychic-average-0-all54,2628.png,EverGrandeCity_ChampionsRoom,12:59,"GRUMPIG against WALLACE, MILOTIC"
+front-12.png,18,psychic-average-0-all54,2629.png,EverGrandeCity_ChampionsRoom,13:01,"HYPNO against WALLACE, GYARADOS_MEGA"
+front-12.png,19,psychic-average-1-all54,0191.png,Route104,0:23,HATENNA against a wild GROWLITHE
+front-12.png,20,psychic-average-1-all54,0337.png,RusturfTunnel,1:07,HATENNA against a wild KLINK
+front-13.png,1,psychic-average-1-all54,0462.png,Route104,1:31,DROWZEE against a wild VULPIX
+front-13.png,2,psychic-average-1-all54,0711.png,Route110,2:41,DROWZEE against a wild IMPIDIMP
+front-13.png,3,psychic-average-1-all54,0718.png,Route110,2:51,HYPNO against a wild FOMANTIS
+front-13.png,4,psychic-average-1-all54,0871.png,FieryPath,3:45,HATTREM against a wild CUFANT
+front-13.png,5,psychic-average-1-all54,0877.png,RusturfTunnel,3:51,HYPNO against a wild ROGGENROLA
+front-13.png,6,psychic-average-1-all54,0879.png,RusturfTunnel,4:07,HYPNO against a wild GOOMY
+front-13.png,7,psychic-average-1-all54,1084.png,Route111,5:00,HYPNO against a wild GOLETT
+front-13.png,8,psychic-average-1-all54,1238.png,Route119,5:39,GOTHORITA against a wild ELGYEM
+front-13.png,9,psychic-average-1-all54,1239.png,Route119,5:39,GOTHORITA against a wild ELEKID
+front-13.png,10,psychic-average-1-all54,1474.png,MtPyre_1F,6:36,GARDEVOIR against a wild MURKROW
+front-13.png,11,psychic-average-1-all54,1586.png,Route110,7:03,GARDEVOIR against a wild KRABBY
+front-13.png,12,psychic-average-1-all54,1865.png,SeafloorCavern_Room1,8:24,GARDEVOIR against a wild CLOBBOPUS
+front-13.png,13,psychic-average-1-all54,1977.png,CaveOfOrigin_1F,8:38,GRUMPIG against a wild SNEASEL
+front-13.png,14,psychic-average-1-all54,2045.png,MtPyre_1F,8:56,GRUMPIG against a wild EXEGGCUTE
+front-13.png,15,psychic-average-1-all54,2046.png,MtPyre_1F,8:57,GRUMPIG against a wild ALAKAZAM
+front-13.png,16,psychic-average-1-all54,2128.png,MagmaHideout_2F_1R,9:30,GRUMPIG against a wild DONPHAN
+front-13.png,17,psychic-average-1-all54,2129.png,Route119,9:32,GRUMPIG against a wild JYNX
+front-13.png,18,psychic-average-1-all54,2222.png,Route102,10:05,GARDEVOIR against a wild GRUMPIG
+front-13.png,19,psychic-average-1-all54,2355.png,Route120,11:37,GRUMPIG against a wild ORANGURU
+front-13.png,20,psychic-average-1-all54,2501.png,VictoryRoad_1F,12:52,GARDEVOIR against a wild BRAVIARY_HISUI
+front-14.png,1,psychic-average-2-all54,0447.png,GraniteCave_1F,0:53,RALTS against a wild KLAWF
+front-14.png,2,psychic-average-2-all54,0449.png,GraniteCave_1F,0:54,DUOSION against a wild ESPURR
+front-14.png,3,psychic-average-2-all54,0613.png,Route110,1:13,SPOINK against a wild DARUMAKA
+front-14.png,4,psychic-average-2-all54,0685.png,Route110,1:43,DUOSION against a wild SIZZLIPEDE
+front-14.png,5,psychic-average-2-all54,0692.png,Route110,1:55,SPOINK against a wild DIGLETT_ALOLA
+front-14.png,6,psychic-average-2-all54,0845.png,Route114,2:37,DUOSION against a wild MALAMAR
+front-14.png,7,psychic-average-2-all54,1082.png,PetalburgCity_Gym,3:31,"GRUMPIG against GEORGE, MILTANK"
+front-14.png,8,psychic-average-2-all54,1189.png,Route118,3:51,GRUMPIG against a wild MUNNA
+front-14.png,9,psychic-average-2-all54,2445.png,VictoryRoad_1F,10:22,GARDEVOIR against a wild VAROOM
+front-14.png,10,psychic-average-2-all54,2490.png,EverGrandeCity,10:57,"REUNICLUS against MAY_EVER_GRANDE, GENGAR_MEGA"
+back-01.png,1,psychic-average-0-all54,0125.png,Route102,0:20,DROWZEE against a wild DROWZEE
+back-01.png,2,psychic-average-0-all54,0273.png,Route116,0:51,"KADABRA against CLARK, GEODUDE"
+back-01.png,3,psychic-average-0-all54,0611.png,Route110,1:31,"SMOOCHUM against TIMMY, ARON"
+back-01.png,4,psychic-average-0-all54,0617.png,Route110,1:34,"GOTHITA against MAY_ROUTE_110_TREECKO, SHUPPET"
+back-01.png,5,psychic-average-0-all54,0682.png,Route110,2:05,"BUTTERFREE against JOSEPH, ELECTRIKE"
+back-01.png,6,psychic-average-0-all54,0726.png,MauvilleCity_Gym,2:24,"HYPNO against WATTSON_1, MANECTRIC"
+back-01.png,7,psychic-average-0-all54,0939.png,FieryPath,3:27,ESPEON against a wild RABSCA
+back-01.png,8,psychic-average-0-all54,0940.png,FieryPath,3:28,GRUMPIG against a wild RABSCA
+back-01.png,9,psychic-average-0-all54,1016.png,LavaridgeTown_Gym_1F,3:43,"JYNX against GERALD, KECLEON"
+back-01.png,10,psychic-average-0-all54,1227.png,Route119_WeatherInstitute_1F,4:32,"ALAKAZAM against GRUNT_WEATHER_INST_1, ZUBAT"
+back-01.png,11,psychic-average-0-all54,2164.png,SootopolisCity_Gym_1F,8:57,"WYRDEER against JUAN_1, KINGDRA"
+back-01.png,12,psychic-average-0-all54,2166.png,SootopolisCity_Gym_1F,8:58,"CHIMECHO against JUAN_1, WALREIN"
+back-01.png,13,psychic-average-0-all54,2238.png,TerraCave_Entrance,9:32,"LATIAS against GRUNT_SPOT_1, MIGHTYENA"
+back-01.png,14,psychic-average-0-all54,2436.png,VictoryRoad_B2F,11:27,"DELPHOX against DIANNE, CLAYDOL"
+back-01.png,15,psychic-average-1-all54,0001.png,Route101,0:00,HATENNA against a wild ZIGZAGOON
+back-01.png,16,psychic-average-1-all54,0336.png,RusturfTunnel,1:06,RALTS against a wild POOCHYENA
+back-01.png,17,psychic-average-1-all54,0464.png,Route104,1:42,HATTREM against a wild NIDORAN_F
+back-01.png,18,psychic-average-1-all54,0587.png,SlateportCity_OceanicMuseum_2F,2:18,"KIRLIA against GRUNT_MUSEUM_1, CARVANHA"
+back-01.png,19,psychic-average-1-all54,0985.png,MtChimney,4:41,"GARDEVOIR against TABITHA_MT_CHIMNEY, MIGHTYENA"
+back-01.png,20,psychic-average-1-all54,0989.png,Route111,4:43,GOTHORITA against a wild GEODUDE
+back-02.png,1,psychic-average-1-all54,1345.png,Route120,5:59,"HATTERENE against JENNIFER, SABLEYE"
+back-02.png,2,psychic-average-1-all54,1422.png,Route121,6:23,"GOTHITELLE against MYLES, MAKUHITA"
+back-02.png,3,psychic-average-1-all54,2278.png,TerraCave_Entrance,10:54,"VELUZA against GRUNT_SPOT_1, HOUNDOOM"
+back-02.png,4,psychic-average-2-all54,0001.png,Route101,0:00,SOLOSIS against a wild ZIGZAGOON
+back-02.png,5,psychic-average-2-all54,0525.png,SlateportCity_OceanicMuseum_2F,1:02,"ESPURR against GRUNT_MUSEUM_1, CARVANHA"
+back-02.png,6,psychic-average-2-all54,0649.png,MauvilleCity,1:22,"SLOWPOKE_GALAR against WALLY_MAUVILLE, BUTTERFREE"
+back-02.png,7,psychic-average-2-all54,0714.png,MauvilleCity_Gym,2:03,"MEDITITE against BEN, LINOONE"
+back-02.png,8,psychic-average-2-all54,1072.png,PetalburgCity_Gym,3:28,"MEOWSTIC_M against PARKER, SPINDA"
+back-02.png,9,psychic-average-2-all54,1328.png,FortreeCity_Gym,4:20,"REUNICLUS against JARED, SKARMORY"
+back-02.png,10,psychic-average-2-all54,1347.png,FortreeCity_Gym,4:34,"MEDICHAM against WINONA_1, CHATOT"
+back-02.png,11,psychic-average-2-all54,2396.png,TerraCave_Entrance,9:51,"CRESSELIA against GRUNT_SPOT_2, WEEZING"
+evolve-01.png,1,psychic-average-0-all54,0238.png,RustboroCity_Gym,0:38,Congratulations! Your Abra evolved into Kadabra!
+evolve-01.png,2,psychic-average-0-all54,0714.png,MauvilleCity_Gym,2:19,Congratulations! Your Drowzee evolved into Hypno!
+evolve-01.png,3,psychic-average-0-all54,0928.png,MeteorFalls_1F_1R,3:23,Congratulations! Your Spoink evolved into Grumpig!
+evolve-01.png,4,psychic-average-0-all54,0929.png,MeteorFalls_1F_1R,3:23,Congratulations! Your Smoochum evolved into Jynx!
+evolve-01.png,5,psychic-average-0-all54,1200.png,Route119,4:26,Congratulations! Your Kadabra evolved into Alakazam!
+evolve-01.png,6,psychic-average-1-all54,0463.png,Route104,1:37,Congratulations! Your Hatenna evolved into Hattrem!
+evolve-01.png,7,psychic-average-1-all54,0522.png,GraniteCave_1F,2:11,Congratulations! Your Ralts evolved into Kirlia!
+evolve-01.png,8,psychic-average-1-all54,0974.png,MtChimney,4:40,Congratulations! Your Kirlia evolved into Gardevoir!
+evolve-01.png,9,psychic-average-1-all54,0987.png,MtChimney,4:42,Congratulations! Your Gothita evolved into Gothorita!
+evolve-01.png,10,psychic-average-1-all54,1263.png,Route119_WeatherInstitute_2F,5:47,Congratulations! Your Hattrem evolved into Hatterene!
+evolve-01.png,11,psychic-average-1-all54,1388.png,FortreeCity_Gym,6:17,Congratulations! Your Gothorita evolved into Gothitelle!
+evolve-01.png,12,psychic-average-2-all54,0407.png,DewfordTown_Gym,0:43,Congratulations! Your Solosis evolved into Duosion!
+evolve-01.png,13,psychic-average-2-all54,0691.png,Route110,1:54,Congratulations! Your Espurr evolved into Meowstic!
+evolve-01.png,14,psychic-average-2-all54,1267.png,Route119,4:11,Congratulations! Your Duosion evolved into Reuniclus!
+evolve-01.png,15,psychic-average-2-all54,1297.png,Route120,4:15,Congratulations! Your Meditite evolved into Medicham!
+dex-01.png,1,psychic-average-0-all54,0102.png,Route102,0:12,"The Pokédex page of a new catch, SPOINK"
+dex-01.png,2,psychic-average-0-all54,0117.png,Route102,0:15,"The Pokédex page of a new catch, DROWZEE"
+dex-01.png,3,psychic-average-0-all54,0458.png,GraniteCave_1F,1:15,"The Pokédex page of a new catch, GOTHITA"
+dex-01.png,4,psychic-average-0-all54,0461.png,GraniteCave_B1F,1:16,"The Pokédex page of a new catch, MIME_JR"
+dex-01.png,5,psychic-average-0-all54,0463.png,GraniteCave_B1F,1:17,"The Pokédex page of a new catch, SMOOCHUM"
+dex-01.png,6,psychic-average-0-all54,0671.png,Route110,2:02,"The Pokédex page of a new catch, BUTTERFREE"
+dex-01.png,7,psychic-average-0-all54,0685.png,Route110,2:07,"The Pokédex page of a new catch, MEDITITE"
+dex-01.png,8,psychic-average-0-all54,0835.png,Route112,2:49,"The Pokédex page of a new catch, INKAY"
+dex-01.png,9,psychic-average-0-all54,1271.png,Route110,5:06,"The Pokédex page of a new catch, GOTHORITA"
+dex-01.png,10,psychic-average-0-all54,1572.png,MagmaHideout_2F_2R,6:33,"The Pokédex page of a new catch, HATTERENE"
+dex-01.png,11,psychic-average-0-all54,1578.png,MagmaHideout_2F_1R,6:36,"The Pokédex page of a new catch, ORBEETLE"
+dex-01.png,12,psychic-average-0-all54,1882.png,SeafloorCavern_Room1,8:07,"The Pokédex page of a new catch, METAGROSS"
+dex-01.png,13,psychic-average-0-all54,1907.png,SeafloorCavern_Room1,8:17,"The Pokédex page of a new catch, SLOWPOKE_GALAR"
+dex-01.png,14,psychic-average-0-all54,2022.png,CaveOfOrigin_1F,8:28,"The Pokédex page of a new catch, REUNICLUS"
+dex-01.png,15,psychic-average-0-all54,2113.png,SkyPillar_3F,8:49,"The Pokédex page of a new catch, LUNATONE"
+dex-01.png,16,psychic-average-0-all54,2119.png,Route131,8:51,"The Pokédex page of a new catch, VELUZA"
+dex-01.png,17,psychic-average-0-all54,2219.png,CaveOfOrigin_B1F,9:16,"The Pokédex page of a new catch, LATIAS"
+dex-01.png,18,psychic-average-0-all54,2221.png,CaveOfOrigin_1F,9:17,"The Pokédex page of a new catch, WOOBAT"
+dex-01.png,19,psychic-average-0-all54,2243.png,Route118,9:36,"The Pokédex page of a new catch, RAPIDASH_GALAR"
+dex-01.png,20,psychic-average-0-all54,2269.png,TerraCave_End,9:50,"The Pokédex page of a new catch, DEOXYS_NORMAL"
+dex-02.png,1,psychic-average-0-all54,2271.png,Route119,9:52,"The Pokédex page of a new catch, BRONZONG"
+dex-02.png,2,psychic-average-0-all54,2319.png,MarineCave_End,10:17,"The Pokédex page of a new catch, CRESSELIA"
+dex-02.png,3,psychic-average-0-all54,2424.png,VictoryRoad_B1F,11:18,"The Pokédex page of a new catch, DELPHOX"
+dex-02.png,4,psychic-average-0-all54,2428.png,VictoryRoad_B1F,11:22,"The Pokédex page of a new catch, PONYTA_GALAR"
+dex-02.png,5,psychic-average-1-all54,0267.png,Route104,0:47,"The Pokédex page of a new catch, RALTS"
+dex-02.png,6,psychic-average-1-all54,0493.png,GraniteCave_B1F,2:08,"The Pokédex page of a new catch, ABRA"
+dex-02.png,7,psychic-average-1-all54,1324.png,Route120,5:55,"The Pokédex page of a new catch, KECLEON"
+dex-02.png,8,psychic-average-2-all54,0451.png,GraniteCave_1F,0:55,"The Pokédex page of a new catch, ESPURR"
+dex-02.png,9,psychic-average-2-all54,0847.png,Route114,2:37,"The Pokédex page of a new catch, MALAMAR"
+dex-02.png,10,psychic-average-2-all54,1191.png,Route118,3:52,"The Pokédex page of a new catch, MUNNA"
+dex-02.png,11,psychic-average-2-all54,1556.png,MagmaHideout_2F_1R,5:37,"The Pokédex page of a new catch, SLOWBRO"
+dex-02.png,12,psychic-average-2-all54,1641.png,Route120,6:10,"The Pokédex page of a new catch, ALAKAZAM"
+dex-02.png,13,psychic-average-2-all54,1715.png,MeteorFalls_1F_1R,6:32,"The Pokédex page of a new catch, ESPEON"
+dex-02.png,14,psychic-average-2-all54,2089.png,Route127,8:00,"The Pokédex page of a new catch, BRUXISH"
+dex-02.png,15,psychic-average-2-all54,2235.png,Route120,8:33,"The Pokédex page of a new catch, BEHEEYEM"
+boss-01.png,1,psychic-average-0-all54,0246.png,RustboroCity_Gym,0:39,"SPOINK against ROXANNE_1, GEODUDE"
+boss-01.png,2,psychic-average-0-all54,0436.png,DewfordTown_Gym,1:11,"KADABRA against BRAWLY_1, MEDITITE"
+boss-01.png,3,psychic-average-0-all54,0724.png,MauvilleCity_Gym,2:21,"BUTTERFREE against WATTSON_1, VOLTORB"
+boss-01.png,4,psychic-average-0-all54,0979.png,MtChimney,3:33,"KADABRA against MAXIE_MT_CHIMNEY, MIGHTYENA"
+boss-01.png,5,psychic-average-0-all54,1028.png,LavaridgeTown_Gym_1F,3:45,"JYNX against FLANNERY_1, PONYTA"
+boss-01.png,6,psychic-average-0-all54,1108.png,PetalburgCity_Gym,4:05,"ESPEON against NORMAN_1, DELCATTY"
+boss-01.png,7,psychic-average-0-all54,1616.png,MagmaHideout_4F,6:54,"GRUMPIG against MAXIE_MAGMA_HIDEOUT, MIGHTYENA"
+boss-01.png,8,psychic-average-0-all54,1784.png,MossdeepCity_SpaceCenter_2F,7:47,"ALAKAZAM against MAXIE_MOSSDEEP, MIGHTYENA"
+boss-01.png,9,psychic-average-0-all54,1921.png,SeafloorCavern_Room9,8:18,"GRUMPIG against ARCHIE, MIGHTYENA"
+boss-01.png,10,psychic-average-0-all54,2261.png,TerraCave_End,9:42,"GRUMPIG against MAXIE_TERRA_CAVE, MIGHTYENA"
+boss-01.png,11,psychic-average-0-all54,2311.png,MarineCave_End,10:14,"ALAKAZAM against ARCHIE_MARINE_CAVE, GRIMER"
+boss-01.png,12,psychic-average-0-all54,2363.png,PetalburgCity_Gym,10:34,"GRUMPIG against NORMAN_5, DELCATTY"
+boss-01.png,13,psychic-average-0-all54,2414.png,VictoryRoad_1F,11:04,"ALAKAZAM against WALLY_VR_1, SLOWKING"
+boss-01.png,14,psychic-average-0-all54,2491.png,EverGrandeCity_SidneysRoom,11:57,"LATIAS against SIDNEY, MIGHTYENA"
+boss-01.png,15,psychic-average-0-all54,2627.png,EverGrandeCity_ChampionsRoom,12:58,"ALAKAZAM against WALLACE, WAILORD"
+boss-01.png,16,psychic-average-1-all54,0034.png,Route103,0:05,"HATENNA against MAY_ROUTE_103_TORCHIC, GASTLY"
+boss-01.png,17,psychic-average-1-all54,0402.png,RustboroCity,1:10,"DROWZEE against MAY_RUSTBORO_TORCHIC, BRAMBLIN"
+boss-01.png,18,psychic-average-1-all54,0652.png,Route110,2:24,"SPOINK against MAY_ROUTE_110_TORCHIC, SHUPPET"
+boss-01.png,19,psychic-average-1-all54,1284.png,Route119,5:48,"GRUMPIG against MAY_ROUTE_119_TORCHIC, DREEPY"
+boss-01.png,20,psychic-average-1-all54,2351.png,FortreeCity_Gym,11:33,"GARDEVOIR against WINONA_5, JUMPLUFF"
+boss-02.png,1,psychic-average-1-all54,2361.png,MossdeepCity_Gym,11:45,"GARDEVOIR against TATE_AND_LIZA_5, CLAYDOL"
+boss-02.png,2,psychic-average-2-all54,0035.png,Route103,0:05,"SOLOSIS against MAY_ROUTE_103_MUDKIP, GASTLY"
+boss-02.png,3,psychic-average-2-all54,0374.png,RustboroCity,0:39,"SPOINK against MAY_RUSTBORO_MUDKIP, BRAMBLIN"
+boss-02.png,4,psychic-average-2-all54,0589.png,Route110,1:07,"SPOINK against MAY_ROUTE_110_MUDKIP, SHUPPET"
+boss-02.png,5,psychic-average-2-all54,1264.png,Route119,4:09,"SLOWPOKE_GALAR against MAY_ROUTE_119_MUDKIP, DREEPY"
+levelup-01.png,1,psychic-average-0-all54,0029.png,Route103,0:05,The level-up box
