@@ -1,3 +1,4 @@
 - [1:10, 1 badges, Route116] Team Aqua stole Devon's goods on Route 116 and the thief ran east; I can't find the path east or to Verdanturf from Route 116 (the tree or the tunnel is blocked).
 - [5:34, 6 badges, LilycoveCity_PokemonCenter_1F] Team Aqua's Wailmer blocks the sea route from Lilycove to Mossdeep; where is Team Aqua's hideout and how do I get there after the Magma hideout?
 - [6:15, 6 badges, Route134] Quest says Capt. Stern needs me at the HARBOR in Slateport City, but I can't find him in the city or the shipyard; where is he?
+- [7:00, 7 badges, Underwater_SeafloorCavern] Reached Seafloor Cavern via dive on Route 128; only a stolen submarine hull is here and no Archie or Aqua boss. Where does the story go next (Team Aqua, Kyogre, Sootopolis)?

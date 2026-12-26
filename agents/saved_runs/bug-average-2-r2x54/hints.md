@@ -1,3 +1,5 @@
 - [0:11, 0 badges, PetalburgCity_Gym] Petalburg Gym leader Norman is ahead; I have Larvesta L8 and Caterpie L4 and need to know whether to train before challenging him.
 - [0:48, 0 badges, RustboroCity_PokemonCenter_1F] Monotype Bug run: Roxanne (Rock) beat my Bug team; which Bug-type Pokemon or Ground/Water move do I need to get before the Rustboro Gym rematch?
 - [1:37, 1 badges, Route116] Route 116 chase of the thief who stole Devon's goods (Team Aqua): which way east is blocked on Route 116 from Rustboro side, and is there a tree to cut?
+- [7:52, 8 badges, SootopolisCity_PokemonCenter_1F] Where do the three legendary Pokemon wait for the Victory Road challenge (Legends faced 0 of 3), and where is Victory Road entrance after the Sootopolis Gym?
+- [8:45, 8 badges, Route105] Island Cave on Route 105 (door at 9,20) is blocked when I walk up to it on the sand island; the rain is falling. Which storm/rain or item opens it?
