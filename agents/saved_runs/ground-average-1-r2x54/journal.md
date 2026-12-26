@@ -22,3 +22,15 @@
 - [1:51, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SANDSLASH:27 HIPPOPOTAS:23 DIGLETT:25 DIGLETT:25 CUBONE:23.
 - [1:52, 3 badges, MauvilleCity_Gym] [Mauville] Badge 3 (Dynamo) from Wattson; Wally beaten at Mauville (he blocks gym door until beaten). Party: Sandslash L26, Hippopotas L22, Diglett L23, Diglett L24, Cubone L22. Next: Badge 4 (Fortree/Rydel? check state), Route 110/111 trainers; Lost once to Wally with low HP team - heal before rivals.
 - [2:55, 3 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: WORMADAM_SANDY:26. Party: DUGTRIO:27 HIPPOPOTAS:25 DUGTRIO:27 CUBONE:26 SANDSLASH:30.
+- [3:15, 3 badges, FallarborTown_PokemonCenter_1F] [2:58, 3 badges] Team Magma blocks Route 112; went via Fallarbor/Route 114 to Meteor Falls. Cubone evolved to Marowak L28. Next: Team Magma at Meteor Falls, then Lavaridge gym (Flannery, badge 4).
+- [3:37, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: SANDSLASH:32 HIPPOPOTAS:29 DUGTRIO:30 DUGTRIO:30 MAROWAK:30. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:40, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:40, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: SANDSLASH:33 HIPPOPOTAS:29 DUGTRIO:31 DUGTRIO:31 MAROWAK:31.
+- [3:40, 4 badges, LavaridgeTown_Gym_1F] [3:35, 4 badges] Heat Badge from Flannery (Lavaridge). Beat Maxie at Mt Chimney. Next: Team Magma/Aqua continues; then Fortree gym (Winona? check Next), Route 120s, Petalburg/Rustboro gyms done? Check state.
+- [3:45, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MAROWAK:32 HIPPOPOTAS:29 DUGTRIO:31 DUGTRIO:32 SANDSLASH:33. Theirs: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:50, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:50, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MAROWAK:32 HIPPOPOTAS:29 DUGTRIO:32 DUGTRIO:33 SANDSLASH:34.
+- [3:52, 5 badges, PetalburgCity_PokemonCenter_1F] Took over run at 5 badges (Petalburg). Party Marowak L32, Hippopotas L29, Dugtrio L32, Dugtrio L33, Sandslash L34. Next goal: Team Aqua at Weather Institute (Route 119), then Fortree/Winona gym.
+- [4:05, 5 badges, Route119] (auto) Caught: GLIGAR:32. Party: SANDSLASH:36 HIPPOPOTAS:31 DUGTRIO:34 DUGTRIO:34 MAROWAK:34 GLIGAR:32.
+- [5:18, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GLIGAR:40 HIPPOWDON:36 MAROWAK:39 SANDSLASH:41 DUGTRIO:39 DUGTRIO:38. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:22, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42. Party: GLIGAR:40 HIPPOWDON:37 MAROWAK:40 SANDSLASH:41 DUGTRIO:39 DUGTRIO:39.

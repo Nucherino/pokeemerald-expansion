@@ -10,8 +10,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 3 | 1.0 | 1.3 | 18.3 |
 | BRAWLY | 3 | 2 | 1.3 | 3.0 | 16.3 |
 | WATTSON | 3 | 3 | 1.0 | 1.0 | 4.3 |
-| FLANNERY | 2 | 2 | 1.0 | -4.0 | 5.5 |
-| NORMAN | 1 | 1 | 1.0 | -1.0 | 1.0 |
+| FLANNERY | 3 | 3 | 1.0 | -3.7 | 8.3 |
+| NORMAN | 3 | 3 | 1.0 | -1.3 | 0.3 |
+| WINONA | 3 | 1 | 1.0 | -1.0 | 10.0 |
 
 ## ground-average-0-r2x54
 
@@ -27,6 +28,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (-5 above; before: 4 wild, 32 trainers, 47 min)
   - MUDSDALE:30 DRILBUR:29 GRAVELER:30 SANDSLASH:30 MAROWAK:29 DUGTRIO:30
   - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: won** (-2 above; before: 0 wild, 11 trainers, 20 min)
+  - MUDSDALE:32 EXCADRILL:31 GRAVELER:32 SANDSLASH:32 MAROWAK:30 DUGTRIO:32
+  - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: lost** (-3 above; before: 4 wild, 27 trainers, 62 min)
+  - SANDSLASH:37 EXCADRILL:39 GRAVELER:37 MAROWAK:36 DUGTRIO:38 MUDSDALE:38
+  - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## ground-average-1-r2x54
 
@@ -39,6 +46,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+1 above; before: 2 wild, 17 trainers, 37 min)
   - SANDSLASH:26 HIPPOPOTAS:22 DIGLETT:24 DIGLETT:24 CUBONE:22
   - against CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-3 above; before: 14 wild, 38 trainers, 105 min)
+  - SANDSLASH:32 HIPPOPOTAS:29 DUGTRIO:30 DUGTRIO:30 MAROWAK:30
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: won** (-1 above; before: 0 wild, 3 trainers, 5 min)
+  - MAROWAK:32 HIPPOPOTAS:29 DUGTRIO:31 DUGTRIO:32 SANDSLASH:33
+  - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: lost** (-1 above; before: 2 wild, 48 trainers, 86 min)
+  - GLIGAR:40 HIPPOWDON:36 MAROWAK:39 SANDSLASH:41 DUGTRIO:39 DUGTRIO:38
+  - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## ground-average-2-r2x54
 
@@ -60,3 +76,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (-1 above; before: 1 wild, 9 trainers, 16 min)
   - MAROWAK:32 SANDSLASH:33 KROKOROK:33 WORMADAM_SANDY:31 MUDSDALE:33 GRAVELER:32
   - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-1 above; before: 10 wild, 37 trainers, 117 min)
+  - GOLEM:39 SANDSLASH:41 WORMADAM_SANDY:38 KROOKODILE:40 MAROWAK:37 MUDSDALE:40
+  - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
