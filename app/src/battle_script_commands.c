@@ -3635,6 +3635,8 @@ static void Cmd_getmoneyreward(void)
         }
         if (!IsEnoughMoney(&gSaveBlock1Ptr->money, money))
             money = GetMoney(&gSaveBlock1Ptr->money);
+        if (IsMonotypeBossBattle()) // Monotype: a lost boss fight costs no money
+            money = 0;
         RemoveMoney(&gSaveBlock1Ptr->money, money);
     }
 
@@ -7669,6 +7671,17 @@ void BS_JumpIfNoWhiteOut(void)
     NATIVE_ARGS(const u8 *jumpInstr);
 
     if (FlagGet(B_FLAG_NO_WHITEOUT))
+        gBattlescriptCurrInstr = cmd->jumpInstr;
+    else
+        gBattlescriptCurrInstr = cmd->nextInstr;
+}
+
+// Monotype: no line about money after a boss took none.
+void BS_JumpIfMonotypeBoss(void)
+{
+    NATIVE_ARGS(const u8 *jumpInstr);
+
+    if (IsMonotypeBossBattle())
         gBattlescriptCurrInstr = cmd->jumpInstr;
     else
         gBattlescriptCurrInstr = cmd->nextInstr;

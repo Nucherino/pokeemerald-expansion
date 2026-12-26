@@ -156,3 +156,166 @@ Common_EventScript_MentorBagFull:
 Common_Text_MentorGoodbye:
 	.string "{STR_VAR_1}: I'll see you down the\n"
 	.string "road, {PLAYER}.$"
+
+@ After a lost Gym fight (src/monotype/loss.c) the mentor stands in the Center where you wake: the Leader's type and
+@ strongest level, the Pokemon that felled the most of yours, one answer you have, and a way back to the Gym's door.
+@ The answers are enum MonotypeLossAnswer.
+.set LOSS_ANSWER_PARTY, 0
+.set LOSS_ANSWER_PC, 1
+.set LOSS_ANSWER_TM_GIVE, 2
+.set LOSS_ANSWER_TM_TEACH, 3
+.set LOSS_ANSWER_TRAIN, 4
+
+Common_EventScript_MonotypeLossTalk::
+	specialvar VAR_RESULT, SetUpMonotypeLossTalk
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_LossTalkEnd
+	applymovement LOCALID_MONOTYPE_LOSS_MENTOR, Common_Movement_WalkInPlaceFasterRight
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
+	waitmovement 0
+	special BufferMonotypeLossBoss
+	msgbox Common_Text_LossBoss
+	specialvar VAR_RESULT, BufferMonotypeLossFoe
+	call_if_ne VAR_RESULT, 0, Common_EventScript_LossFoe
+	call_if_eq VAR_RESULT, 0, Common_EventScript_LossAce
+	specialvar VAR_RESULT, BufferMonotypeLossAnswer
+	copyvar VAR_0x8008, VAR_RESULT
+	call_if_eq VAR_0x8008, LOSS_ANSWER_PARTY, Common_EventScript_LossParty
+	call_if_eq VAR_0x8008, LOSS_ANSWER_PC, Common_EventScript_LossPC
+	call_if_eq VAR_0x8008, LOSS_ANSWER_TM_GIVE, Common_EventScript_LossTmGive
+	call_if_eq VAR_0x8008, LOSS_ANSWER_TM_TEACH, Common_EventScript_LossTmTeach
+	call_if_eq VAR_0x8008, LOSS_ANSWER_TRAIN, Common_EventScript_LossTrain
+	special ClearMonotypeLossTalk
+	msgbox Common_Text_LossAskBack, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, Common_EventScript_LossBack
+	msgbox Common_Text_LossStay
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_MONOTYPE_LOSS_MENTOR
+	fadescreen FADE_FROM_BLACK
+Common_EventScript_LossTalkEnd:
+	return
+
+@ to the door of the Gym (VAR_0x8004), one step outside
+Common_EventScript_LossBack:
+	switch VAR_0x8004
+	case 1, Common_EventScript_LossBackDewford
+	case 2, Common_EventScript_LossBackMauville
+	case 3, Common_EventScript_LossBackLavaridge
+	case 4, Common_EventScript_LossBackPetalburg
+	case 5, Common_EventScript_LossBackFortree
+	case 6, Common_EventScript_LossBackMossdeep
+	case 7, Common_EventScript_LossBackSootopolis
+	warp MAP_RUSTBORO_CITY, 27, 20
+	goto Common_EventScript_LossBackEnd
+
+Common_EventScript_LossBackDewford:
+	warp MAP_DEWFORD_TOWN, 8, 18
+	goto Common_EventScript_LossBackEnd
+
+Common_EventScript_LossBackMauville:
+	warp MAP_MAUVILLE_CITY, 8, 6
+	goto Common_EventScript_LossBackEnd
+
+Common_EventScript_LossBackLavaridge:
+	warp MAP_LAVARIDGE_TOWN, 5, 16
+	goto Common_EventScript_LossBackEnd
+
+Common_EventScript_LossBackPetalburg:
+	warp MAP_PETALBURG_CITY, 15, 9
+	goto Common_EventScript_LossBackEnd
+
+Common_EventScript_LossBackFortree:
+	warp MAP_FORTREE_CITY, 22, 12
+	goto Common_EventScript_LossBackEnd
+
+Common_EventScript_LossBackMossdeep:
+	warp MAP_MOSSDEEP_CITY, 38, 10
+	goto Common_EventScript_LossBackEnd
+
+Common_EventScript_LossBackSootopolis:
+	warp MAP_SOOTOPOLIS_CITY, 31, 33
+Common_EventScript_LossBackEnd:
+	waitstate
+	releaseall
+	end
+
+Common_EventScript_LossFoe:
+	msgbox Common_Text_LossFoe
+	return
+
+Common_EventScript_LossAce:
+	msgbox Common_Text_LossAce
+	return
+
+Common_EventScript_LossParty:
+	msgbox Common_Text_LossParty
+	return
+
+Common_EventScript_LossPC:
+	msgbox Common_Text_LossPC
+	return
+
+Common_EventScript_LossTmGive:
+	msgbox Common_Text_LossTmGive
+	giveitem VAR_0x8005
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_LossTalkEnd
+	special SetMonotypeGymTipGiven
+	return
+
+Common_EventScript_LossTmTeach:
+	msgbox Common_Text_LossTmTeach
+	return
+
+Common_EventScript_LossTrain:
+	msgbox Common_Text_LossTrain
+	return
+
+Common_Text_LossBoss::
+	.string "{STR_VAR_1}: {STR_VAR_2}'s team\n"
+	.string "is {STR_VAR_3}-type.$"
+
+Common_Text_LossFoe::
+	.string "Aim for Lv {STR_VAR_1} before you\n"
+	.string "go back.\p"
+	.string "Their {STR_VAR_2} took down\n"
+	.string "{STR_VAR_3} of yours.$"
+
+Common_Text_LossAce::
+	.string "Aim for Lv {STR_VAR_1} before you\n"
+	.string "go back.\p"
+	.string "Watch out for their\n"
+	.string "{STR_VAR_2}.$"
+
+Common_Text_LossParty::
+	.string "Your {STR_VAR_1} has\n"
+	.string "{STR_VAR_2}: start with it.$"
+
+Common_Text_LossPC::
+	.string "Your {STR_VAR_1} in the PC has\n"
+	.string "{STR_VAR_2}: bring it along.$"
+
+Common_Text_LossTmGive::
+	.string "Take this. {STR_VAR_2} is the\n"
+	.string "answer I have for you.$"
+
+Common_Text_LossTmTeach::
+	.string "Teach my {STR_VAR_2} TM\n"
+	.string "to your {STR_VAR_1}.$"
+
+Common_Text_LossTrain::
+	.string "No trick for this one. Train up\n"
+	.string "to Lv {STR_VAR_1}, then try again.$"
+
+Common_Text_LossAskBack::
+	.string "Straight back to the LEADER?$"
+
+Common_Text_LossStay::
+	.string "Take your time, then.$"
+
+@ The Gym guide, before the first try (VAR_0x8004: the Gym).
+Common_EventScript_GymGuideLevel::
+	special BufferMonotypeGymAce
+	msgbox Common_Text_GymGuideLevel
+	return
+
+Common_Text_GymGuideLevel::
+	.string "Their strongest is Lv {STR_VAR_1}.$"

@@ -103,6 +103,8 @@ FortreeCity_Gym_EventScript_GymGuide::
 	faceplayer
 	goto_if_set FLAG_DEFEATED_FORTREE_GYM, FortreeCity_Gym_EventScript_GymGuidePostVictory
 	msgbox FortreeCity_Gym_Text_GymGuideAdvice, MSGBOX_DEFAULT
+	setvar VAR_0x8004, 5
+	call Common_EventScript_GymGuideLevel @ Monotype: the level to beat
 	release
 	end
 

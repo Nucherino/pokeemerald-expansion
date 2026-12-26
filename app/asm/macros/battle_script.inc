@@ -1575,6 +1575,12 @@
 	.4byte \jumpInstr
 	.endm
 
+	@ Monotype: jumps if the trainer is a boss (monotype/loss.c)
+	.macro jumpifmonotypeboss jumpInstr:req
+	callnative BS_JumpIfMonotypeBoss
+	.4byte \jumpInstr
+	.endm
+
 	.macro tryboosterenergy onFieldStatus:req
 	callnative BS_TryBoosterEnergy
 	.byte \onFieldStatus

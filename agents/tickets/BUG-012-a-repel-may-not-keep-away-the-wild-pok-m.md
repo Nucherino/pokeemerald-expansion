@@ -2,7 +2,7 @@
 id: BUG-012
 team: bugs
 title: A Repel may not keep away the wild Pokémon that walk about, when their level was raised to the team's
-status: open
+status: approved
 needs_owner: no
 size: small
 seen: 2

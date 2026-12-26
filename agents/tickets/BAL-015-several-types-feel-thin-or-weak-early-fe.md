@@ -41,3 +41,4 @@ None of these options was simulated or played. Numbers: agents/results/balance_a
     Egg, guardian, legendary or rare table. The unit test "no family is given twice" must cover the early kinds too.
   - Tried in the simulator together with BAL-006 (Roxanne and Brawly two levels lower); the numbers go to the owner
     before it reaches dev.
+- Dec 26, the owner on Ice's early Snover doubling the second guardian Abomasnow: "I would change the early Snover if possible otherwise it's fine." Vanillite moves up in its place; Snover leaves Ice's grass.

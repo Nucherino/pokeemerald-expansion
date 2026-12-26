@@ -59,6 +59,8 @@ LEGENDARIES = dict(re.findall(r"\[TYPE_(\w+)\]\s*=\s*SPECIES_(\w+),",
 TRIALS = {t: [(m1, s1), (m2, s2), (m3, s3)] for t, m1, s1, m2, s2, m3, s3 in re.findall(
     r"\[TYPE_(\w+)\]\s*= TRIALS\((\w+), (\w+), \w+, (\w+), (\w+), \w+, (\w+), (\w+)\)", source("src/monotype/trials.c"))}
 STRUGGLE = int(re.search(r"MOVE_STRUGGLE = (\d+),", source("include/constants/moves.h")).group(1))
+SPLASH = int(re.search(r"MOVE_SPLASH = (\d+),", source("include/constants/moves.h")).group(1))
+VAR_MONOTYPE_GYM_TIPS, VAR_MONOTYPE_BEATEN_BY_1 = 0x40A1, 0x40F7
 SUICIDE_MOVES = {int(n) for n in re.findall(r"MOVE_(?:SELF_DESTRUCT|EXPLOSION|MISTY_EXPLOSION|FINAL_GAMBIT|MIND_BLOWN|STEEL_BEAM) = (\d+),", source("include/constants/moves.h"))}
 TRAINER_IDS = {name: int(number) for name, number in re.findall(r"#define TRAINER_(\w+)\s+(\d+)", source("include/constants/opponents.h"))}
 BOSS_NAMES = ("ROXANNE_1 BRAWLY_1 WATTSON_1 TABITHA_MT_CHIMNEY MAXIE_MT_CHIMNEY FLANNERY_1 NORMAN_1 SHELLY_WEATHER_INSTITUTE "
@@ -203,10 +205,12 @@ class Run:
         self.emu = gba.launch(f"story-{type_name.lower()}", str(gba.SAVES / "route101-bag.sav"))
         self.shots, self.problems, self.sheet = 0, [], []
         self.sturdy = False  # from the Lv91 lead on
+        self.losing = False  # the next fight is to be lost
         info = self.emu.symbols["gMonotypeHarnessInfo"] - gba.ROM_START
         self.warp_destination = WARP_DESTINATION
         (self.vars_at, self.flags_at, self.badge_flag, self.object_size, self.coords_at,
-         self.battle_mon_size, self.dex_at, self.boxes_at, self.box_mon_size) = struct.unpack_from("<9H", self.emu.rom, info)
+         self.battle_mon_size, self.dex_at, self.boxes_at, self.box_mon_size, self.money_at) = struct.unpack_from("<10H", self.emu.rom, info)
+        self.key_at = struct.unpack_from("<H", self.emu.rom, info + 2 * 16)[0]
 
     # --- the emulator ---
     def press(self, buttons: str, times: int = 1, hold: int = 4, release: int = 8) -> None:
@@ -308,7 +312,14 @@ class Run:
                     self.last_state = state
                     self.shot("state", keep=False)
                     print(self.type, "state", step, self.shots, "attacker/current/chosen/locked", state, file=sys.stderr)
-            for battler in range(4) if self.sturdy else ():  # the test is of the scenes, so the fights are fixed:
+            for battler in range(4) if self.losing else ():  # to lose: yours at 1 HP and doing nothing, theirs always hitting
+                mon = self.emu.symbols["gBattleMons"] + battler * self.battle_mon_size
+                if struct.unpack("<H", self.emu.read(mon + 42, 2))[0] > 0:
+                    if battler % 2 == 0:
+                        self.emu.write(mon + 42, struct.pack("<H", 1))
+                    self.emu.write(mon + 12, struct.pack("<4H", *[STRUGGLE if battler % 2 else SPLASH] * 4))
+                    self.emu.write(mon + 37, bytes([20] * 4))
+            for battler in range(4) if self.sturdy and not self.losing else ():  # the test is of the scenes, so the fights are fixed:
                 mon = self.emu.symbols["gBattleMons"] + battler * self.battle_mon_size  # struct BattlePokemon: moves 12, pp 37, hp 42, maxHP 46
                 hp = struct.unpack("<H", self.emu.read(mon + 42, 2))[0]
                 if battler % 2 == 0 and hp > 0:  # the player's side can't faint and has Struggle, which hits every type,
@@ -327,8 +338,8 @@ class Run:
                 ranked = sorted((i for i in range(4) if pp[i] and moves[i] not in SUICIDE_MOVES and self.move_power(moves[i])),
                                 key=lambda i: -self.move_power(moves[i]))
                 best = ranked[turn // 3 % len(ranked)] if ranked else 0  # the next one down every third turn: the foe may be immune
-                if self.sturdy:
-                    best = 0  # Struggle
+                if self.sturdy or self.losing:
+                    best = 0  # Struggle, or Splash
                 turn += battler == 0
                 if DEBUG_LOG:
                     print(self.type, "move", step, battler, moves, list(pp), "pick", best, file=sys.stderr)
@@ -1318,6 +1329,111 @@ class Run:
             self.press("B", release=20)
         self.finish_scene(label)
 
+    def money(self) -> int:
+        word = lambda block, at: struct.unpack("<I", self.emu.read(self.u32(block) + at, 4))[0]
+        return word("gSaveBlock1Ptr", self.money_at) ^ word("gSaveBlock2Ptr", self.key_at)
+
+    def map(self) -> tuple[int, int]:
+        return tuple(self.emu.read(self.u32("gSaveBlock1Ptr") + 4, 2))  # location: map group, number
+
+    def lose(self, label: str) -> bool:
+        """Lose the battle that is starting (with only the lead: nobody to send out next) and read what follows up to
+        a YES/NO question or the end of it. TRUE at a question."""
+        self.losing = True
+        self.fight()
+        self.losing = False
+        seen = 0
+        for i in range(120):
+            self.emu.command("wait 60")
+            if "Task_HandleYesNoInput" in self.tasks():
+                self.emu.command("wait 30")
+                self.shot(f"{label}-ask")
+                return True
+            if self.screen() == "CB2_Overworld" and self.emu.read(FIELD_LOCK, 1)[0] == 0:
+                seen += 1
+                if seen == 3:
+                    return False
+                continue
+            self.shot(f"{label}-{i:03d}")
+            self.press("B", release=20)
+        self.problems.append(f"{label}: the scene never ended ({self.screen()})")
+        return False
+
+    def defeats(self) -> None:
+        """A lost Gym fight: the mentor in the Center, no money gone, and back to the Gym's door (or not). A lost
+        rival fight in Rustboro: the rival is still there, and can be fought."""
+        kept = self.emu.read(self.emu.symbols["gParties"], 6 * gba.POKEMON_SIZE)
+        count = self.emu.read(self.emu.symbols["gPartiesCount"], 1)
+        self.emu.write(self.emu.symbols["gParties"] + gba.POKEMON_SIZE, bytes(5 * gba.POKEMON_SIZE))
+        self.emu.write(self.emu.symbols["gPartiesCount"], b"\x01")
+        for badge in range(8):
+            self.set_flag(self.badge_flag + badge, False)
+        for answer in ("yes", "no"):
+            label = f"lost-{answer}"
+            self.var(VAR_MONOTYPE_GYM_TIPS, 0)
+            self.set_flag(0x500 + TRAINER_IDS["ROXANNE_1"], False)
+            self.warp("RUSTBORO_CITY_POKEMON_CENTER_1F")  # where a whiteout wakes from here on
+            if answer == "yes":
+                self.emu.write(self.emu.symbols["gStringVar4"], b"\xff")
+                self.talk(f"{label}-guide", "RustboroCity_Gym", (3, 18), 8)
+                said = decode(self.emu.read(self.emu.symbols["gStringVar4"], 200))
+                if "strongestislv" not in squash(said):
+                    self.problems.append(f"{label}: the Gym guide did not say the level: {said!r}")
+            money = self.money()
+            folder, (bx, by) = BOSSES["ROXANNE_1"]
+            self.warp("RUSTBORO_CITY_GYM", (bx, by + 1))
+            self.emu.command("wait 60")
+            self.press("UP", hold=2, release=12); self.press("A", release=30)
+            for _ in range(60):
+                if self.screen() == "BattleMainCB2":
+                    break
+                self.emu.command("wait 50")
+                self.press("B", release=20)
+            else:
+                self.problems.append(f"{label}: no battle started")
+                break
+            if not self.lose(label):
+                self.problems.append(f"{label}: no mentor asking after the loss")
+                break
+            if self.money() != money:
+                self.problems.append(f"{label}: the loss cost money ({money} to {self.money()})")
+            if not self.var(VAR_MONOTYPE_BEATEN_BY_1):
+                self.problems.append(f"{label}: the Pokemon that won was not kept")
+            self.press("A" if answer == "yes" else "B", release=30)
+            self.emu.command("wait 120")
+            self.finish_scene(label)
+            self.shot(f"{label}-room")
+            where, spot = (MAPS["RUSTBORO_CITY"], (27, 20)) if answer == "yes" else (MAPS["RUSTBORO_CITY_POKEMON_CENTER_1F"], None)
+            if self.map() != where or spot and self.position() != spot:
+                self.problems.append(f"{label}: ended on map {self.map()} at {self.position()}")
+
+        flags = flag_ids("FLAG_DEFEATED_RIVAL_RUSTBORO", "FLAG_MET_RIVAL_RUSTBORO", "FLAG_HIDE_RUSTBORO_CITY_RIVAL",
+                         "FLAG_RECEIVED_POKENAV", "FLAG_VISITED_DEWFORD_TOWN")
+        for name, flag in flags.items():
+            self.set_flag(flag, name == "FLAG_RECEIVED_POKENAV")
+        self.var(0x405A, 7)  # VAR_RUSTBORO_CITY_STATE: the rival waits
+        money = self.money()
+        if not self.talk("rival-lost", "RustboroCity", (16, 50), 30, until="BattleMainCB2"):
+            return
+        self.lose("rival-lost")
+        if self.money() != money:
+            self.problems.append(f"rival: the loss cost money ({money} to {self.money()})")
+        if self.flag(flags["FLAG_DEFEATED_RIVAL_RUSTBORO"]):
+            self.problems.append("rival: a lost fight counted as won")
+        self.emu.write(self.emu.symbols["gParties"], kept)
+        self.emu.write(self.emu.symbols["gPartiesCount"], count)
+        self.warp("ROUTE104_MR_BRINEYS_HOUSE")  # past this house the rival used to be gone
+        if self.flag(flags["FLAG_HIDE_RUSTBORO_CITY_RIVAL"]):
+            self.problems.append("rival: gone from Rustboro before the fight was won")
+        if not self.talk("rival-again", "RustboroCity", (16, 50), 30, until="BattleMainCB2"):
+            return
+        self.fight()
+        self.finish_scene("rival-again")
+        if not self.flag(flags["FLAG_DEFEATED_RIVAL_RUSTBORO"]):
+            self.problems.append("rival: the second fight did not count")
+        for badge in range(8):
+            self.set_flag(self.badge_flag + badge)
+
     def contact_sheet(self) -> None:
         """All kept screenshots on one page, 6 across, text boxes only for the dialogue."""
         seen, tiles = None, []
@@ -1363,6 +1479,8 @@ def run(type_name: str, functions, move_power, scenes: str) -> list[str]:
             case.systems()
         if "l" in scenes:
             case.league_road()
+        if "d" in scenes:
+            case.defeats()
         snapshot = case.emu.folder / "before-bosses.state"  # Wallace's win ends in the credits: New Game+ starts from here
         case.emu.command(f"savestate {snapshot}")
         if "b" in scenes:
@@ -1393,7 +1511,7 @@ def move_power_reader(rom: bytes, symbols: dict[str, int]):
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("-j", type=int, default=12, help="emulators at once")
-    parser.add_argument("--scenes", default="mqtsprxlbn", help="n: New Game+ (last), m: mentor scenes, q: quest log, t: trials, s: Sky Pillar, p: people (story pass), x: systems (totem den, exchange), l: the road to the League (official, legendary spots, Maxie and Archie), r: rival and Wally, b: boss lines")
+    parser.add_argument("--scenes", default="mqtsprxldbn", help="n: New Game+ (last), m: mentor scenes, q: quest log, t: trials, s: Sky Pillar, p: people (story pass), x: systems (totem den, exchange), l: the road to the League (official, legendary spots, Maxie and Archie), r: rival and Wally, d: lost fights (the mentor, Rustboro again), b: boss lines")
     parser.add_argument("--bosses", nargs="*", default=[], help="only these bosses, e.g. FLANNERY_1")
     parser.add_argument("types", nargs="*", help="only these types")
     args = parser.parse_args()

@@ -1600,6 +1600,7 @@ static void HandleBattleVariantEndParty(void)
 static void CB2_EndTrainerBattle(void)
 {
     HandleBattleVariantEndParty();
+    MonotypeEndTrainerBattle(IsPlayerDefeated(gBattleOutcome)); // Monotype: what a lost Gym fight leaves behind
 
     gIsDebugBattle = FALSE;
     if (FollowerNPCIsBattlePartner())

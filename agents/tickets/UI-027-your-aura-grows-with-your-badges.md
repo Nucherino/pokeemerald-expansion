@@ -8,7 +8,7 @@ size: normal
 seen: 1
 found_by: the ideas pass after round 3
 evidence: the three-round report, Ideas
-tokens: 0
+tokens: 243002
 ---
 
 ## What
@@ -19,3 +19,6 @@ Idea I7: today's rim up to Badge 2, brighter as you send out from Badge 3, a slo
 
 ## Log
 - Dec 26, the owner's picks from the three-round report: yes to I7. A new look is the owner's to choose: three versions as pictures first.
+- Dec 26: three versions drawn on battle pictures of a Fire team and shown to the owner: A Glow (the same rim; a flash at send-out from Badge 3, a slow red-to-gold pulse from 6; palette only), B Halo (a second ring from Badge 3, light running outward from 6; drawn into the picture with a second palette colour), C Flames (a flare at send-out, standing flames from 6; an extra sprite per own Pokémon and a shape per type). "Master of Electric" and "Master of Fighting" are 18 characters, too long for the card: "<Type> Master" fits every type. Not drawn: dark backgrounds, other types' colours, doubles. Waiting for the owner's pick.
+- Dec 26, the owner on the three versions: "I like the flames but maybe toned down, we can do glow for badges 1-5 then the toned down flames for 6-8 but I would need to see how the other types look first. Draw them." A second sheet is being drawn for all 18 types: the rim as today to Badge 2, version A's glow for Badges 3-5, a toned-down effect of the type's own from Badge 6.
+- Dec 26: the second sheet, drawn for all 18 types on battle pictures and shown to the owner: soft orbs (Normal), heat lines (Fighting), wind streaks (Flying), stingers (Poison), dust (Ground), floating stones (Rock), fireflies (Bug), wisps (Ghost), nuts (Steel), small flames (Fire), rising drops (Water), leaves (Grass), little bolts (Electric), rings (Psychic), frost crystals (Ice), scales (Dragon), clouds (Dark), stars and hearts (Fairy). Weakest: Steel and Bug; Poison and Dark sit close to a status's look. To build: 4 to 9 small sprites per own Pokémon, 2 to 4 pictures per type, one shared sprite palette, hidden during moves. Not drawn: doubles. Names: "<Type> Rookie / Expert / Master" (15 characters at most). Open with the owner: the size, whether the glow starts at Badge 1 or 3, and the slow glow added to the middle stage.

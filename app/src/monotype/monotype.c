@@ -605,39 +605,79 @@ bool32 IsMonotypeGymRematch(const struct Trainer *trainer)
     return FALSE;
 }
 
+// Which of a boss's listed Pokémon (row `row` of sMonotypeBosses) it sends against `type`.
+static void PickBossParty(u32 row, const struct Trainer *trainer, u32 type, u32 *monIndices, u32 monsCount)
+{
+    for (u32 slot = 0; slot < monsCount; slot++)
+        monIndices[slot] = slot;
+    for (u32 pair = 0; pair < ARRAY_COUNT(sMonotypeBosses[row].pairTypes); pair++)
+    {
+        u32 first = trainer->partySize + 2 * pair;
+
+        if ((sMonotypeBosses[row].pairTypes[pair] & (1 << type)) && first + 1 < trainer->poolSize && monsCount >= 2)
+        {
+            monIndices[0] = first;
+            monIndices[1] = first + 1;
+            break;
+        }
+    }
+    for (u32 j = 0; j < ARRAY_COUNT(sMonotypeSwaps); j++)
+    {
+        if (sMonotypeSwaps[j].trainerId == sMonotypeBosses[row].trainerId && (sMonotypeSwaps[j].types & (1 << type))
+         && sMonotypeSwaps[j].slot < monsCount && trainer->poolSize > trainer->partySize + sMonotypeSwaps[j].spare) // (the test build lists no spares)
+            monIndices[sMonotypeSwaps[j].slot] = trainer->poolSize - 1 - sMonotypeSwaps[j].spare;
+    }
+}
+
 // For a tailored boss, fills in which of its listed Pokémon it sends against your type and returns TRUE.
 // These bosses never use expansion's random trainer pools: the extra Pokémon in their lists are the pairs.
 bool32 GetMonotypeBossParty(const struct Trainer *trainer, u32 *monIndices, u32 monsCount)
 {
-    u32 type = GetMonotype();
-
     for (u32 i = 0; i < ARRAY_COUNT(sMonotypeBosses); i++)
     {
         if (trainer != GetTrainerStructFromId(sMonotypeBosses[i].trainerId)
          && (sMonotypeBosses[i].rematchId == TRAINER_NONE || trainer != GetTrainerStructFromId(sMonotypeBosses[i].rematchId)))
             continue;
-        for (u32 slot = 0; slot < monsCount; slot++)
-            monIndices[slot] = slot;
-        for (u32 pair = 0; pair < ARRAY_COUNT(sMonotypeBosses[i].pairTypes); pair++)
-        {
-            u32 first = trainer->partySize + 2 * pair;
-
-            if ((sMonotypeBosses[i].pairTypes[pair] & (1 << type)) && first + 1 < trainer->poolSize && monsCount >= 2)
-            {
-                monIndices[0] = first;
-                monIndices[1] = first + 1;
-                break;
-            }
-        }
-        for (u32 j = 0; j < ARRAY_COUNT(sMonotypeSwaps); j++)
-        {
-            if (trainer == GetTrainerStructFromId(sMonotypeSwaps[j].trainerId) && (sMonotypeSwaps[j].types & (1 << type))
-             && sMonotypeSwaps[j].slot < monsCount && trainer->poolSize > trainer->partySize + sMonotypeSwaps[j].spare) // (the test build lists no spares)
-                monIndices[sMonotypeSwaps[j].slot] = trainer->poolSize - 1 - sMonotypeSwaps[j].spare;
-        }
+        PickBossParty(i, trainer, GetMonotype(), monIndices, monsCount);
         return TRUE;
     }
     return FALSE;
+}
+
+// The Gym (0 to 7) whose Leader's first fight this trainer is, or -1: not for a rematch or anyone else.
+s32 GetMonotypeGym(u32 trainerId)
+{
+    for (u32 gym = 0; gym < NUM_BADGES; gym++)
+    {
+        if (sMonotypeBosses[gym].trainerId == trainerId)
+            return gym;
+    }
+    return -1;
+}
+
+u32 GetMonotypeGymTrainerId(u32 gym)
+{
+    return sMonotypeBosses[gym].trainerId;
+}
+
+// The strongest Pokémon the Leader of `gym` sends against your type (`trainer` is their team): its level, and in
+// `species` what it is.
+u32 GetMonotypeGymAceLevel(u32 gym, const struct Trainer *trainer, enum Species *species)
+{
+    u32 type = GetMonotype(), level = 0, monIndices[PARTY_SIZE];
+    u32 count = min(trainer->partySize, PARTY_SIZE);
+    s32 shift = type < NUMBER_OF_MON_TYPES ? ((sMonotypeBosses[gym].levelUpTypes >> type) & 1) + sGymLevelShifts[gym][type] : 0;
+
+    PickBossParty(gym, trainer, type, monIndices, count);
+    for (u32 i = 0; i < count; i++)
+    {
+        if (trainer->party[monIndices[i]].lvl >= level)
+        {
+            level = trainer->party[monIndices[i]].lvl;
+            *species = trainer->party[monIndices[i]].species;
+        }
+    }
+    return level + shift;
 }
 
 static enum Species GetMonotypeLegendary(void)

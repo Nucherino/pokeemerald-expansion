@@ -176,7 +176,7 @@ RIVAL = {
   "HiLetsRegister": "{RIVAL}: {PLAYER}. Is that a POKéNAV with MATCH CALL?|Hand it over. I'm putting my number in.|I want to know where you are on the day I'm ready to beat you.|… … … … … …",
   "PassedBrineyWantToBattle": "{RIVAL}: By the way, I passed MR. BRINEY in PETALBURG WOODS.|He must be headed home to his cottage by the sea.|Anyway. Remember what I said on ROUTE 103? I've rebuilt my whole team since then.|So battle me. Unless you're scared?",
   "MayOhHaventRaisedPokemonEnough/BrendanNoConfidenceInPokemon": "{RIVAL}: What, scared?|I knew it. Come find me when your POKéMON are ready to lose.",
-  "WantToBattle": "{RIVAL}: Changed your mind?\nReady to battle?",
+  "WantToBattle": "{RIVAL}: Back for more?\nReady to battle?",
   "MayImNotGoingToLose/BrendanIWontGoEasy": "{RIVAL}: Good. One BADGE doesn't make you a TRAINER, {PLAYER}!",
   "Defeat": "What?!\nBut I planned for everything!",
   "MrBrineyHint": "{RIVAL}: Need a way to DEWFORD? MR. BRINEY has a boat. Go and ask him.",

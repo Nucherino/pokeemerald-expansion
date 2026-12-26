@@ -1127,6 +1127,8 @@ PetalburgCity_Gym_EventScript_GymGuide::
 	faceplayer
 	goto_if_set FLAG_DEFEATED_PETALBURG_GYM, PetalburgCity_Gym_EventScript_GymGuidePostVictory
 	msgbox PetalburgCity_Gym_Text_GymGuideAdvice, MSGBOX_DEFAULT
+	setvar VAR_0x8004, 4
+	call Common_EventScript_GymGuideLevel @ Monotype: the level to beat
 	release
 	end
 

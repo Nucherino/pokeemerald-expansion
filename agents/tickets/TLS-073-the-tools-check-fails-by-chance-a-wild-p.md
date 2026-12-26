@@ -2,7 +2,7 @@
 id: TLS-073
 team: tools
 title: The tools check fails by chance: a wild Pokémon walks into a trip that is meant to be undisturbed, or a wild fight ends early
-status: open
+status: approved
 needs_owner: no
 size: small
 seen: 4

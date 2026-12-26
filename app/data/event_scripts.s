@@ -663,6 +663,7 @@ EventScript_AfterWhiteOutHeal::
 	call_if_set FLAG_DEFEATED_RUSTBORO_GYM, EventScript_AfterWhiteOutHealMsg
 	applymovement VAR_LAST_TALKED, Movement_PkmnCenterNurse_Bow
 	waitmovement 0
+	call Common_EventScript_MonotypeLossTalk @ Monotype: the mentor, after a lost Gym fight
 	fadedefaultbgm
 	releaseall
 	end

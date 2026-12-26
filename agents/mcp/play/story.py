@@ -154,7 +154,17 @@ def gym_tip(g: Game) -> str:
     if gym >= 8 or g.badges() < gym or struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * 0xA1, 2))[0] >> gym & 1:  # VAR_MONOTYPE_GYM_TIPS
         return ""
     return (f" Before that Gym: your mentor waits inside {GYM_TOWNS[gym]}'s Pokémon Center with a TM that is good against it"
-            " (walk in, `look`, `interact` with them, then teach the TM with `use_item`).")
+            " (walk in, `look`, `interact` with them, then teach the TM with `use_item`). If you lose to a Leader it costs no money, and your mentor"
+            " speaks to you where you wake: \"Straight back to the LEADER?\", answered Yes, puts you at the Gym's door.")
+
+
+def rival_waits(g: Game) -> str:
+    """A rival fight in Rustboro not yet won, after the story has gone past it: it can still be had (nothing needs it)."""
+    if (g.flag(FLAG_IDS["FLAG_MET_RIVAL_RUSTBORO"]) and not g.flag(FLAG_IDS["FLAG_DEFEATED_RIVAL_RUSTBORO"])
+            and not g.flag(FLAG_IDS["FLAG_HIDE_RUSTBORO_CITY_RIVAL"]) and g.flag(0x871)):  # FLAG_VISITED_DEWFORD_TOWN
+        return (f" Your rival {rival_name(g)} still waits in Rustboro City for the fight you haven't won: go(to=\"RustboroCity 16,50\") and"
+                " `interact` if you want it (the story does not need it).")
+    return ""
 
 
 LEADER_NAMES = ("ROXANNE", "BRAWLY", "WATTSON", "FLANNERY", "NORMAN", "WINONA", "TATE_AND_LIZA", "JUAN")
@@ -303,6 +313,7 @@ def story(g: Game) -> str:
     if site and site[0] == "NewMauville_Inside" and not g.flag(0xD0):  # FLAG_GOT_BASEMENT_KEY_FROM_WATTSON (Electric and Steel waited at the door)
         quest += (" New Mauville's door is locked: first go(to=\"MauvilleCity\"), and once there go(to=\"Wattson\") (he stands outside) and `interact`: "
                   "he gives the BASEMENT KEY. At the door answer Yes.")
+    quest += rival_waits(g)
     if not left:
         return quest
     after = " After it: " + "; then ".join(left[1:]) + "." if left[1:] else ""

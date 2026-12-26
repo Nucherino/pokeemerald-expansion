@@ -61,6 +61,11 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 ## Systems
 - **Mentor**: six scenes with gifts, a phone call for each trial, a TM against each Gym in that town's Center
   (`app/dev_scripts/monotype_gym_tms.py`), Hyper Training at the Totem Den.
+- **A loss teaches** (owner, Dec 26): the Gym's guide says the Leader's strongest level before the first try. After a
+  lost Gym fight the mentor speaks in the Center (type, level, the Pokémon that felled the most, one answer the player
+  has) and offers the way back to the Gym's door (`app/src/monotype/loss.c`, lines in
+  `app/data/scripts/monotype_mentor.inc`). The species that felled the most is kept per Gym until that Leader is
+  beaten (`VAR_MONOTYPE_BEATEN_BY_1` to `_8`, 0x40F7 to 0x40FE).
 - **Three trials** (Badges 3, 5, 7): guardian, relic, Master Ball. A guardian meets the player at the party's average level (25, 36 or
   46 at least) with perfect IVs, and joins like that (it joins the party, so no high fixed level). Its aura counts only in the
   battle: +1 to +2 a stat at the first trial, +2 to +3 at the second and third (1 or 2 hits felled them before).
@@ -96,6 +101,8 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 - **Options**: battle speed. The Frame setting is gone (one frame).
 
 ## Bosses and balance
+- **A lost boss fight costs no money** (owner, Dec 26): Leaders, the rival, Wally, the villains' leaders and admins,
+  the League (by trainer class, `IsMonotypeBossClass`). The rival's Rustboro fight can be had again until won.
 - **Gyms** keep their type; team sizes 3/4/4/5/5/6/6/6. Three spare pairs per Gym; the player's type decides
   which pair fills the first two slots (`sMonotypeBosses`). Some whole teams are a level higher against types
   that won over 90%.

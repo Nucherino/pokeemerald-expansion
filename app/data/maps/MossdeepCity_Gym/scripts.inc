@@ -274,6 +274,8 @@ MossdeepCity_Gym_EventScript_GymGuide::
 	faceplayer
 	goto_if_set FLAG_DEFEATED_MOSSDEEP_GYM, MossdeepCity_Gym_EventScript_GymGuidePostVictory
 	msgbox MossdeepCity_Gym_Text_GymGuideAdvice, MSGBOX_DEFAULT
+	setvar VAR_0x8004, 6
+	call Common_EventScript_GymGuideLevel @ Monotype: the level to beat
 	release
 	end
 

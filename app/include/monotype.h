@@ -124,6 +124,32 @@ bool32 IsMonotypeGymRematch(const struct Trainer *trainer);
 void GiveMonotypeRematchMoves(struct Pokemon *party, const struct Trainer *trainer, u32 count);
 bool32 GetMonotypeBossParty(const struct Trainer *trainer, u32 *monIndices, u32 monsCount);
 s32 GetMonotypeBossLevelShift(const struct Trainer *trainer);
+s32 GetMonotypeGym(u32 trainerId);
+u32 GetMonotypeGymTrainerId(u32 gym);
+u32 GetMonotypeGymAceLevel(u32 gym, const struct Trainer *trainer, enum Species *species);
+// monotype/loss.c: what happens after a lost fight
+enum MonotypeLossAnswer // the mentor's answer to the Pokémon that felled yours; also in data/scripts/monotype_mentor.inc
+{
+    MONOTYPE_ANSWER_PARTY,    // someone in the party knows a super effective move
+    MONOTYPE_ANSWER_PC,       // someone in the PC does
+    MONOTYPE_ANSWER_TM_GIVE,  // nobody: his TM for the Gym, not yet given
+    MONOTYPE_ANSWER_TM_TEACH, // his TM, given, that someone could still learn
+    MONOTYPE_ANSWER_TRAIN,    // nothing but levels
+};
+void MonotypeResetKnockouts(void);
+void MonotypeCountFaint(enum BattlerId battler);
+u32 GetMonotypeKnockouts(u32 partyIndex);
+void MonotypeEndTrainerBattle(bool32 lost);
+bool32 IsMonotypeBossClass(u32 trainerClass);
+bool32 IsMonotypeBossBattle(void);
+u32 GetMonotypeBeatenBy(u32 gym);
+bool32 IsMonotypeLossTalkWaiting(void);
+void MonotypeShowLossMentor(bool32 atHome);
+enum MonotypeLossAnswer BufferMonotypeLossAnswerFor(u32 gym, enum Species foe, enum Ability ability);
+// monotype/mentor.c
+const u8 *GetMonotypeGymLeaderName(u32 gym);
+u32 GetMonotypeMentorGfx(u32 type);
+u32 GetMonotypeGymTmChoice(u32 type, u32 gym, u32 i);
 // monotype/teams.c
 u32 MonotypeBuildTeam(struct Pokemon *party, u32 type, u32 badges, u32 level, u32 partySize, u32 style, bool32 items, u32 seed);
 u32 MonotypeBuildPlayerTeam(struct Pokemon *party, u32 type, u32 badges, u32 level, u32 partySize, u32 style, bool32 items, u32 seed, bool32 carry, u32 sure);

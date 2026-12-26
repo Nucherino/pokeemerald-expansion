@@ -2695,3 +2695,161 @@ TEST("Monotype: START MEGA stands on the trigger only while a Mega Evolution is 
     FreeAllSpritePalettes();
     TRY_FREE_AND_SET_NULL(gBattleStruct);
 }
+
+TEST("Monotype: a lost Gym fight keeps the Pokemon that felled the most of yours until the Leader is beaten")
+{
+    ZeroMonData(&gParties[B_TRAINER_OPPONENT_A][2]);
+    CreateMon(&gParties[B_TRAINER_OPPONENT_A][0], SPECIES_GEODUDE, 12, 0, OTID_STRUCT_PLAYER_ID);
+    CreateMon(&gParties[B_TRAINER_OPPONENT_A][1], SPECIES_NOSEPASS, 15, 0, OTID_STRUCT_PLAYER_ID);
+    gBattleTypeFlags = BATTLE_TYPE_TRAINER;
+    gBattlersCount = 2;
+    gBattlerPositions[0] = B_POSITION_PLAYER_LEFT;
+    gBattlerPositions[1] = B_POSITION_OPPONENT_LEFT;
+    TRAINER_BATTLE_PARAM.opponentA = TRAINER_ROXANNE_1;
+    VarSet(VAR_MONOTYPE_BEATEN_BY_1, SPECIES_NONE);
+
+    MonotypeResetKnockouts();
+    gBattlerAttacker = 1;
+    gBattlerPartyIndexes[1] = 0;
+    MonotypeCountFaint(0);
+    MonotypeCountFaint(0);
+    gBattlerPartyIndexes[1] = 1;
+    MonotypeCountFaint(0);
+    gBattlerAttacker = 0; // recoil or poison: the one in front of it
+    MonotypeCountFaint(0);
+    EXPECT_EQ(GetMonotypeKnockouts(0), 2);
+    EXPECT_EQ(GetMonotypeKnockouts(1), 2);
+    MonotypeEndTrainerBattle(TRUE);
+    EXPECT_EQ(GetMonotypeBeatenBy(0), SPECIES_NOSEPASS); // of equals, the stronger
+    EXPECT(IsMonotypeLossTalkWaiting());
+
+    MonotypeResetKnockouts();
+    gBattlerAttacker = 1;
+    gBattlerPartyIndexes[1] = 0;
+    MonotypeCountFaint(0);
+    MonotypeEndTrainerBattle(TRUE);
+    EXPECT_EQ(GetMonotypeBeatenBy(0), SPECIES_GEODUDE);
+
+    TRAINER_BATTLE_PARAM.opponentA = TRAINER_CALVIN_1; // another fight leaves it alone
+    MonotypeEndTrainerBattle(FALSE);
+    EXPECT_EQ(GetMonotypeBeatenBy(0), SPECIES_GEODUDE);
+    TRAINER_BATTLE_PARAM.opponentA = TRAINER_ROXANNE_1;
+    MonotypeEndTrainerBattle(FALSE);
+    EXPECT_EQ(GetMonotypeBeatenBy(0), SPECIES_NONE);
+    EXPECT(!IsMonotypeLossTalkWaiting());
+}
+
+TEST("Monotype: after a lost Gym fight the mentor names a move you have, or his TM, or a level")
+{
+    u16 moves[] = {MOVE_WATER_GUN, MOVE_TACKLE};
+
+    ResetPokemonStorageSystem();
+    ZeroPlayerPartyMons();
+    VarSet(VAR_MONOTYPE, TYPE_WATER);
+    VarSet(VAR_MONOTYPE_GYM_TIPS, 0);
+    CreatePartyMon(0, SPECIES_MUDKIP);
+    SetMonMoveSlot(&gParties[B_TRAINER_PLAYER][0], moves[0], 0);
+    EXPECT_EQ(BufferMonotypeLossAnswerFor(0, SPECIES_GEODUDE, ABILITY_STURDY), MONOTYPE_ANSWER_PARTY);
+    EXPECT_EQ(gSpecialVar_0x8006, MOVE_WATER_GUN);
+    // an ability that takes the move is no answer
+    EXPECT_NE(BufferMonotypeLossAnswerFor(0, SPECIES_GEODUDE, ABILITY_WATER_ABSORB), MONOTYPE_ANSWER_PARTY);
+
+    // nobody in the party: someone in the PC
+    for (u32 i = 0; i < MAX_MON_MOVES; i++)
+        SetMonMoveSlot(&gParties[B_TRAINER_PLAYER][0], i == 0 ? moves[1] : MOVE_NONE, i);
+    CreatePartyMon(1, SPECIES_PSYDUCK);
+    SetMonMoveSlot(&gParties[B_TRAINER_PLAYER][1], moves[0], 0);
+    CopyMonToPC(&gParties[B_TRAINER_PLAYER][1]);
+    ZeroMonData(&gParties[B_TRAINER_PLAYER][1]);
+    EXPECT_EQ(BufferMonotypeLossAnswerFor(0, SPECIES_GEODUDE, ABILITY_STURDY), MONOTYPE_ANSWER_PC);
+
+    // no move anywhere: the TM, while he still has it to give
+    ResetPokemonStorageSystem();
+    EXPECT_EQ(BufferMonotypeLossAnswerFor(0, SPECIES_GEODUDE, ABILITY_STURDY), MONOTYPE_ANSWER_TM_GIVE);
+    EXPECT_EQ(gSpecialVar_0x8005, GetMonotypeGymTm(TYPE_WATER, 0));
+    // given: teach it to whoever can learn it
+    AddBagItem(gSpecialVar_0x8005, 1);
+    VarSet(VAR_MONOTYPE_GYM_TIPS, 1);
+    EXPECT_EQ(BufferMonotypeLossAnswerFor(0, SPECIES_GEODUDE, ABILITY_STURDY), MONOTYPE_ANSWER_TM_TEACH);
+    ZeroPlayerPartyMons();
+    EXPECT_EQ(BufferMonotypeLossAnswerFor(0, SPECIES_GEODUDE, ABILITY_STURDY), MONOTYPE_ANSWER_TRAIN);
+    VarSet(VAR_MONOTYPE_GYM_TIPS, 0);
+}
+
+TEST("Monotype: the level to beat is the Leader's strongest against your type")
+{
+    const struct Trainer *roxanne = &sGameTrainers[DIFFICULTY_NORMAL][TRAINER_ROXANNE_1];
+    enum Species species = SPECIES_NONE;
+
+    VarSet(VAR_MONOTYPE, TYPE_WATER);
+    EXPECT_EQ(GetMonotypeGymAceLevel(0, roxanne, &species), 13);
+    EXPECT_EQ(species, SPECIES_NOSEPASS);
+    VarSet(VAR_MONOTYPE, TYPE_FIRE); // a level higher against Fire
+    EXPECT_EQ(GetMonotypeGymAceLevel(0, roxanne, &species), 14);
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
+TEST("Monotype: losing to a boss costs no money, to anyone else it does")
+{
+    static const u16 bosses[] = {TRAINER_ROXANNE_1, TRAINER_MAY_RUSTBORO_TREECKO, TRAINER_WALLY_VR_1, TRAINER_MAXIE_MOSSDEEP,
+                                 TRAINER_TABITHA_MOSSDEEP, TRAINER_SHELLY_WEATHER_INSTITUTE, TRAINER_SIDNEY, TRAINER_WALLACE};
+    static const u16 others[] = {TRAINER_CALVIN_1, TRAINER_GRUNT_PETALBURG_WOODS};
+
+    for (u32 i = 0; i < ARRAY_COUNT(bosses); i++)
+        EXPECT(IsMonotypeBossClass(sGameTrainers[DIFFICULTY_NORMAL][bosses[i]].trainerClass));
+    for (u32 i = 0; i < ARRAY_COUNT(others); i++)
+        EXPECT(!IsMonotypeBossClass(sGameTrainers[DIFFICULTY_NORMAL][others[i]].trainerClass));
+    gBattleTypeFlags = 0; // a wild battle
+    EXPECT(!IsMonotypeBossBattle());
+}
+
+TEST("Monotype: every line the mentor says after a loss fits, for every Gym and type")
+{
+    void BufferMonotypeLossBoss(void);
+    extern const u8 Common_Text_LossBoss[], Common_Text_LossFoe[], Common_Text_LossAce[], Common_Text_LossParty[], Common_Text_LossPC[];
+    extern const u8 Common_Text_LossTmGive[], Common_Text_LossTmTeach[], Common_Text_LossTrain[], Common_Text_LossAskBack[];
+    extern const u8 Common_Text_LossStay[], Common_Text_GymGuideLevel[];
+    static const u8 *const sTexts[] = {Common_Text_LossFoe, Common_Text_LossAce, Common_Text_LossParty, Common_Text_LossPC,
+                                       Common_Text_LossTmGive, Common_Text_LossTmTeach, Common_Text_LossTrain,
+                                       Common_Text_LossAskBack, Common_Text_LossStay, Common_Text_GymGuideLevel};
+    u32 species = SPECIES_NONE, move = MOVE_NONE, speciesWidth = 0, moveWidth = 0;
+
+    for (u32 type = TYPE_NORMAL; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (GetMonotypeMentorName(type) == NULL)
+            continue;
+        VarSet(VAR_MONOTYPE, type);
+        for (gSpecialVar_0x8004 = 0; gSpecialVar_0x8004 < NUM_BADGES; gSpecialVar_0x8004++)
+        {
+            BufferMonotypeLossBoss();
+            EXPECT(TextFits(Common_Text_LossBoss));
+        }
+    }
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+    for (u32 i = 1; i < NUM_SPECIES; i++)
+    {
+        u32 width = IsSpeciesEnabled(i) ? GetStringWidth(FONT_NORMAL, GetSpeciesName(i), 0) : 0;
+
+        if (width > speciesWidth)
+            speciesWidth = width, species = i;
+    }
+    for (u32 i = 1; i < MOVES_COUNT; i++)
+    {
+        u32 width = GetStringWidth(FONT_NORMAL, GetMoveName(i), 0);
+
+        if (width > moveWidth)
+            moveWidth = width, move = i;
+    }
+    // The longest names where each line puts them; a line with a level has it in STR_VAR_1.
+    for (u32 i = 0; i < ARRAY_COUNT(sTexts); i++)
+    {
+        bool32 level = sTexts[i] == Common_Text_LossFoe || sTexts[i] == Common_Text_LossAce || sTexts[i] == Common_Text_LossTrain
+                    || sTexts[i] == Common_Text_GymGuideLevel;
+        bool32 foe = sTexts[i] == Common_Text_LossFoe || sTexts[i] == Common_Text_LossAce;
+
+        StringCopy(gStringVar1, level ? COMPOUND_STRING("100") : GetSpeciesName(species));
+        StringCopy(gStringVar2, foe ? GetSpeciesName(species) : GetMoveName(move));
+        StringCopy(gStringVar3, COMPOUND_STRING("three"));
+        EXPECT(TextFits(sTexts[i]));
+    }
+}

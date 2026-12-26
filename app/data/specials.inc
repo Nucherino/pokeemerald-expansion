@@ -660,6 +660,12 @@ gSpecials::
 	def_special SetUpMonotypeMentor
 	def_special BufferMonotypeMentorOwedGift
 	def_special SetUpMonotypeGymTip
+	def_special SetUpMonotypeLossTalk
+	def_special BufferMonotypeLossBoss
+	def_special BufferMonotypeGymAce
+	def_special BufferMonotypeLossFoe
+	def_special BufferMonotypeLossAnswer
+	def_special ClearMonotypeLossTalk
 	def_special IsMonotypeReplay
 	def_special StartMonotypeNewGamePlus
 	def_special BufferMonotypeGymTip

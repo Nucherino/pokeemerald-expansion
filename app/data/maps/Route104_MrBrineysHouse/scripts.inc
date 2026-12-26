@@ -8,8 +8,13 @@ Route104_MrBrineysHouse_OnTransition:
 	call_if_set FLAG_RECEIVED_POKENAV, Route104_MrBrineysHouse_EventScript_HideRustboroRival
 	end
 
+@ Monotype: a lost fight in Rustboro can be had again, so a rival you met and haven't beaten stays there.
 Route104_MrBrineysHouse_EventScript_HideRustboroRival::
+	goto_if_unset FLAG_MET_RIVAL_RUSTBORO, Route104_MrBrineysHouse_EventScript_HideRustboroRivalNow
+	goto_if_unset FLAG_DEFEATED_RIVAL_RUSTBORO, Route104_MrBrineysHouse_EventScript_KeepRustboroRival
+Route104_MrBrineysHouse_EventScript_HideRustboroRivalNow::
 	setflag FLAG_HIDE_RUSTBORO_CITY_RIVAL
+Route104_MrBrineysHouse_EventScript_KeepRustboroRival::
 	return
 
 Route104_MrBrineysHouse_EventScript_SetBrineyPeekoPos::
@@ -77,7 +82,7 @@ Route104_MrBrineysHouse_EventScript_SailToDewford::
 	setflag FLAG_HIDE_BRINEYS_HOUSE_PEEKO
 	setvar VAR_RUSTBORO_CITY_STATE, 8
 	setvar VAR_ROUTE104_STATE, 2
-	setflag FLAG_HIDE_RUSTBORO_CITY_RIVAL
+	call Route104_MrBrineysHouse_EventScript_HideRustboroRival
 	setflag FLAG_HIDE_ROUTE_104_RIVAL
 	warp MAP_ROUTE104, 13, 51
 	waitstate

@@ -36,11 +36,17 @@ all of it for the 18 types (scene letters in brackets below).
 7. **Routes 101 to 104, Petalburg Woods, Route 116.** Two kinds of the player's type are in the grass.
 8. **Rustboro Center, before the Gym.** The mentor waits with a TM that is good against Roxanne. The same happens
    in every Gym town's Center until that Badge is won (eight TMs, picked per type by
-   `app/dev_scripts/monotype_gym_tms.py`). [x]
+   `app/dev_scripts/monotype_gym_tms.py`). [x] In the Gym, the guide by the door adds "Their strongest is Lv N."
+   to his advice (every Gym). **A lost Gym fight:** the mentor is in the Center where the player wakes and, after the
+   Nurse, gives the Leader's type and strongest level, the Pokémon that felled the most of the player's, and one
+   answer: a super effective move someone in the party or PC knows; else the TM for that Gym (handed over, or
+   "teach it" if it is already in the Bag and someone can still learn it); else train up to the level. Then
+   "Straight back to the LEADER?": Yes puts the player outside the Gym's door. [d]
 
 ## Badges 1 to 4
 9. **Rustboro.** Mentor scene 2 after Badge 1 (the type's held item; says that field moves need only the Badge).
-   Rival fight 2. A type quest in the Center (three different Pokémon of the type: 5 Great Balls). [m r p]
+   Rival fight 2: lost or declined, the rival waits at the same spot until beaten once, however far the story has
+   gone; beaten after the player has reached Dewford, the rival leaves (no boat hint). [d] A type quest in the Center (three different Pokémon of the type: 5 Great Balls). [m r p]
 10. **Devon goods.** As Emerald; the "goods recovered" flag is set with the item. The quest log's Next Step names
     the trouble in Rustboro (by Roxanne's Gym, where the theft starts), the chase into Rusturf Tunnel, Mr. Stone (and the sailor he
     knows), Briney's boat from his cottage on Route 104, Steven's letter in Granite Cave after Badge 2 (Briney sails to
@@ -136,8 +142,11 @@ all of it for the 18 types (scene letters in brackets below).
 - **Emerald's four in-game trades** ask for an early catch of the type and give one found later.
 - **Quest log**: QUESTS in the start menu (SELECT there opens it too). **DexNav**: R on the Pokédex list.
 - **Field moves** need only their Badge; no Pokémon has to learn an HM.
+- **A lost boss fight costs no money:** Gym Leaders, the rival, Wally, the villains' leaders and admins, the League.
+  Every other loss costs what it does in the base game.
 
 ## What the agents' tools know (`agents/mcp/play/story.py`)
 `state` prints the quest log's Next Step and adds: the story steps still in the way (`story`), the mentor's TM
-before the next Gym (`gym_tip`), the open trial, and after Badge 8 the League's two counts with how to reach the
+before the next Gym (`gym_tip`, which also says what follows a lost Gym fight), a Rustboro rival fight still
+waiting (`rival_waits`), the open trial, and after Badge 8 the League's two counts with how to reach the
 spots, the grunts and the rematches. `fly` works from Badge 3. Change this file and those hints together.

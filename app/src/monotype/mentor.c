@@ -114,8 +114,8 @@ static u32 GetMentorScene(u32 site)
 // Special, on entering a Center (VAR_0x8004: which one): TRUE if the mentor is waiting there, with their sprite set.
 bool8 SetUpMonotypeMentor(void)
 {
-    if (GetMentorScene(gSpecialVar_0x8004) == MENTOR_SCENES)
-        return FALSE;
+    if (GetMentorScene(gSpecialVar_0x8004) == MENTOR_SCENES || IsMonotypeLossTalkWaiting())
+        return FALSE; // after a lost Gym fight he comes to the player instead (loss.c)
     VarSet(VAR_OBJ_GFX_ID_4, sMentors[VarGet(VAR_MONOTYPE)].gfx);
     return TRUE;
 }
@@ -209,6 +209,23 @@ static const u8 *const sGymLeaders[NUM_BADGES] =
     COMPOUND_STRING("NORMAN"), COMPOUND_STRING("WINONA"), COMPOUND_STRING("TATE AND LIZA"), COMPOUND_STRING("JUAN"),
 };
 
+// For the mentor's corner after a loss (loss.c).
+const u8 *GetMonotypeGymLeaderName(u32 gym)
+{
+    return sGymLeaders[gym];
+}
+
+u32 GetMonotypeMentorGfx(u32 type)
+{
+    return sMentors[type].gfx;
+}
+
+// The `i`th of the TMs the mentor has for this Gym: the one handed over is among them.
+u32 GetMonotypeGymTmChoice(u32 type, u32 gym, u32 i)
+{
+    return i < MONOTYPE_TM_CHOICES ? sGymTms[type][gym][i] : ITEM_NONE;
+}
+
 // The first of the TMs that someone in the party can still learn and that the player doesn't own; then the first
 // that isn't owned (agents: a team that could not learn the one TM had no use for the gift; Dec 24: nor had
 // a player who had bought it).
@@ -248,7 +265,7 @@ bool8 SetUpMonotypeGymTip(void)
     for (u32 i = 0; i < NUM_BADGES; i++)
         badges += FlagGet(FLAG_BADGE01_GET + i);
     if (type >= NUMBER_OF_MON_TYPES || sMentors[type].name == NULL || gym >= NUM_BADGES || badges < gym
-     || FlagGet(FLAG_BADGE01_GET + gym) || (VarGet(VAR_MONOTYPE_GYM_TIPS) & (1 << gym)))
+     || FlagGet(FLAG_BADGE01_GET + gym) || (VarGet(VAR_MONOTYPE_GYM_TIPS) & (1 << gym)) || IsMonotypeLossTalkWaiting())
         return FALSE;
     VarSet(VAR_OBJ_GFX_ID_4, sMentors[type].gfx);
     return TRUE;

@@ -18,6 +18,7 @@
 #include "battle_main.h"
 #include "battle_stat_change.h"
 #include "config_changes.h"
+#include "monotype.h"
 #include "constants/battle.h"
 #include "move.h"
 #include "party_menu.h"
@@ -11402,6 +11403,7 @@ void SetValuesOnFaint(enum BattlerId battler)
     if (IsOnPlayerSide(battler))
     {
         gHitMarker |= HITMARKER_PLAYER_FAINTED;
+        MonotypeCountFaint(battler); // Monotype: which foe felled it, for the mentor after a lost Gym fight
         if (gBattleResults.playerFaintCounter < 255)
             gBattleResults.playerFaintCounter++;
         AdjustFriendshipOnBattleFaint(battler);

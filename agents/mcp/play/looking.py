@@ -78,6 +78,7 @@ def look(name: str, radius: int = 8) -> str:
         entry = entries[o["local"] - 1] if 1 <= o["local"] <= len(entries) and o["here"] else None
         if entry is None:
             what = ("your Pokémon, following you (you can walk through it)" if o["local"] >= 0xFE else
+                    "your mentor, here about the Gym fight you lost" if o["local"] == 200 else  # LOCALID_MONOTYPE_LOSS_MENTOR
                     f"a wild {gba.SPECIES_NAMES.get(o['wild'], '?')} [{'/'.join(g.e.types_of(o['wild']))}]: go(to=\"{gba.SPECIES_NAMES.get(o['wild'], '?')}\") walks into it to battle it"
                     if o["wild"] else "someone on the next map")
             if o["wild"] and not same_level(me["elevation"], o["elevation"]):

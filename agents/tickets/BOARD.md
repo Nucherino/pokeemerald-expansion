@@ -13,15 +13,15 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-006](BAL-006-roxanne-and-brawly-one-level-lower.md) | balance | Roxanne and Brawly one level lower | 77 | small | **yes** |
 | [BAL-015](BAL-015-several-types-feel-thin-or-weak-early-fe.md) | balance | Several types feel thin or weak early: few catches and few moves of their type | 76 | hard | **yes** |
 | [BAL-014](BAL-014-some-types-are-much-harder-than-others-a.md) | balance | Some types are much harder than others at single early Gyms | 68 | normal | **yes** |
-| [TXT-012](TXT-012-lost-boss-fights-give-no-hint-what-to-br.md) | text | Lost boss fights give no hint what to bring | 61 | normal | **yes** |
 | [BAL-016](BAL-016-maxie-at-the-space-center-and-archie-in.md) | balance | Maxie at the Space Center and Archie in the Seafloor Cavern are beaten every time by players 8 to 11 levels above them | 50 | normal | **yes** |
 | [TXT-024](TXT-024-bosses-speak-in-the-fight-and-every-lead.md) | text | Bosses speak in the fight, and every Leader, the rival and the villains' bosses get the VS screen | 17 | hard | **yes** |
 | [TXT-025](TXT-025-after-the-second-trial-nobody-makes-the.md) | text | After the second trial nobody makes the player try their Mega: 17 of 50 players never Mega Evolved | 17 | normal | **yes** |
-| [BAL-017](BAL-017-a-loss-to-a-boss-takes-money-and-may-in.md) | balance | A loss to a boss takes money, and May in Rustboro cannot be fought again | 6 | small | **yes** |
+| [TLS-073](TLS-073-the-tools-check-fails-by-chance-a-wild-p.md) | tools | The tools check fails by chance: a wild Pokémon walks into a trip that is meant to be undisturbed, or a wild fight ends early | 4 | small |  |
+| [BUG-012](BUG-012-a-repel-may-not-keep-away-the-wild-pok-m.md) | bugs | A Repel may not keep away the wild Pokémon that walk about, when their level was raised to the team's | 2 | small |  |
 | [ANI-030](ANI-030-hits-you-can-feel-music-that-turns.md) | animation | Hits you can feel, music that turns | 1 | normal | **yes** |
 | [TXT-026](TXT-026-the-one-that-beat-you-a-lost-boss-fight.md) | text | The one that beat you: a lost boss fight leaves nothing behind on the next try | 1 | normal | **yes** |
 
-## Open (10)
+## Open (8)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -31,18 +31,17 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-062](TLS-062-small-faults-of-the-players-tools-from-r.md) | tools | Small faults of the players' tools from round 2: catch with no name takes any type, braille signs print as garbage, dropped or doubled battle lines | 12 | normal |  |
 | [TLS-068](TLS-068-go-hands-back-still-on-the-way-again-and.md) | tools | `go` hands back 'Still on the way' again and again with no sign of where it is (TLS-060 left over) | 9 | normal |  |
 | [TLS-070](TLS-070-an-explorer-walks-across-hoenn-to-the-re.md) | tools | An explorer walks across Hoenn to the rematches: should it fly when no unbeaten trainer is on the way? | 9 | small | **yes** |
-| [TLS-073](TLS-073-the-tools-check-fails-by-chance-a-wild-p.md) | tools | The tools check fails by chance: a wild Pokémon walks into a trip that is meant to be undisturbed, or a wild fight ends early | 4 | small |  |
-| [BUG-012](BUG-012-a-repel-may-not-keep-away-the-wild-pok-m.md) | bugs | A Repel may not keep away the wild Pokémon that walk about, when their level was raised to the team's | 2 | small |  |
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
 | [UI-027](UI-027-your-aura-grows-with-your-badges.md) | ui | Your aura grows with your Badges | 1 | normal | **yes** |
 
-## Done (155)
+## Done (157)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [UI-009](archive/UI-009-start-menu-quests-in-the-list-the-card-c.md) | ui | Start menu: the quest log hides on SELECT, the Trainer Card is listed under your name | 79 | small | **yes** |
 | [ANI-015](archive/ANI-015-rock-tomb-a-flat-red-x-covers-the-target.md) | animation | Rock Tomb: a flat red X covers the target for most of a second | 69 | normal | **yes** |
 | [ANI-010](archive/ANI-010-bite-a-half-second-snap-with-thin-white.md) | animation | Bite: a half-second snap with thin white teeth | 66 | normal | **yes** |
+| [TXT-012](archive/TXT-012-lost-boss-fights-give-no-hint-what-to-br.md) | text | Lost boss fights give no hint what to bring | 61 | normal | **yes** |
 | [TXT-014](archive/TXT-014-the-legends-entry-does-not-say-how-the-s.md) | text | The LEGENDS entry does not say how the sealed ruins open | 60 | small |  |
 | [ANI-009](archive/ANI-009-rock-slide-small-pebbles-hover-round-the.md) | animation | Rock Slide: small pebbles hover round the target and nothing lands | 53 | normal | **yes** |
 | [TLS-038](archive/TLS-038-tool-calls-longer-than-2-minutes-go-to-t.md) | tools | Tool calls longer than 2 minutes go to the background, and the next calls hang behind them | 52 | normal |  |
@@ -115,6 +114,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-020](archive/TXT-020-after-a-rematch-take-that-to-your-mentor.md) | text | After a rematch, 'take that to your mentor at the TOTEM DEN' does not say where it is | 8 | small |  |
 | [TLS-025](archive/TLS-025-long-messages-are-cut-at-217-characters.md) | tools | Long messages are cut at 217 characters in every tool reply | 7 | small |  |
 | [TLS-067](archive/TLS-067-go-through-rusturf-tunnel-stops-at-23-4.md) | tools | `go` through Rusturf Tunnel stops at (23, 4) by the breakable rocks again and again, or gives up after 60 legs | 7 | normal |  |
+| [BAL-017](archive/BAL-017-a-loss-to-a-boss-takes-money-and-may-in.md) | balance | A loss to a boss takes money, and May in Rustboro cannot be fought again | 6 | small | **yes** |
 | [TLS-020](archive/TLS-020-boulders-go-says-strength-is-needed-when.md) | tools | Boulders: go says Strength is needed when the player has it | 6 | small |  |
 | [TLS-021](archive/TLS-021-state-says-next-next-at-the-league-and-k.md) | tools | state says 'Next: Next:' at the League and keeps 'ELITE FOUR 0 of 4' after the credits | 5 | small |  |
 | [TLS-027](archive/TLS-027-battle-auto-does-not-say-who-fainted-so.md) | tools | `battle` auto does not say who fainted, so a won fight reads as a display bug | 5 | small |  |

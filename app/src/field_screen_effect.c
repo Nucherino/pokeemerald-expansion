@@ -36,6 +36,7 @@
 #include "string_util.h"
 #include "task.h"
 #include "text.h"
+#include "monotype.h"
 #include "constants/event_object_movement.h"
 #include "constants/event_objects.h"
 #include "constants/heal_locations.h"
@@ -1458,6 +1459,7 @@ static void Task_RushInjuredPokemonToCenter(u8 taskId)
         ClearWindowTilemap(windowId);
         CopyWindowToVram(windowId, COPYWIN_MAP);
         RemoveWindow(windowId);
+        MonotypeShowLossMentor(gTasks[taskId].tIsPlayerHouse); // Monotype: there after a lost Gym fight
         FadeInFromBlack();
         gTasks[taskId].tState = WHITEOUT_CUTSCENE_HEAL_SCRIPT;
         break;

@@ -251,6 +251,8 @@ DewfordTown_Gym_EventScript_GymGuide::
 	faceplayer
 	goto_if_set FLAG_DEFEATED_DEWFORD_GYM, DewfordTown_Gym_EventScript_GymGuidePostVictory
 	msgbox DewfordTown_Gym_Text_GymGuideAdvice, MSGBOX_DEFAULT
+	setvar VAR_0x8004, 1
+	call Common_EventScript_GymGuideLevel @ Monotype: the level to beat
 	release
 	end
 

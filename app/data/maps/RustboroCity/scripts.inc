@@ -867,8 +867,18 @@ RustboroCity_EventScript_BattleMay::
 	end
 
 RustboroCity_EventScript_MayBrineyHint::
+	goto_if_set FLAG_VISITED_DEWFORD_TOWN, RustboroCity_EventScript_RivalLeaves @ beaten late: the hint is old
 	msgbox RustboroCity_Text_MayMrBrineyHint, MSGBOX_DEFAULT
 	call_if_eq VAR_0x8008, 0, RustboroCity_EventScript_RestoreBgm
+	releaseall
+	end
+
+@ Monotype: the fight was had again after the player sailed on; beaten, the rival goes.
+RustboroCity_EventScript_RivalLeaves::
+	call_if_eq VAR_0x8008, 0, RustboroCity_EventScript_RestoreBgm
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_RUSTBORO_RIVAL
+	fadescreen FADE_FROM_BLACK
 	releaseall
 	end
 
@@ -933,6 +943,7 @@ RustboroCity_EventScript_BattleBrendan::
 	end
 
 RustboroCity_EventScript_BrendanBrineyHint::
+	goto_if_set FLAG_VISITED_DEWFORD_TOWN, RustboroCity_EventScript_RivalLeaves @ beaten late: the hint is old
 	msgbox RustboroCity_Text_BrendanMrBrineyHint, MSGBOX_DEFAULT
 	call_if_eq VAR_0x8008, 0, RustboroCity_EventScript_RestoreBgm
 	releaseall
@@ -1159,7 +1170,7 @@ RustboroCity_Text_MayOhHaventRaisedPokemonEnough:
 	.string "POKéMON are ready to lose.$"
 
 RustboroCity_Text_MayWantToBattle:
-	.string "{RIVAL}: Changed your mind?\n"
+	.string "{RIVAL}: Back for more?\n"
 	.string "Ready to battle?$"
 
 RustboroCity_Text_MayImNotGoingToLose:
@@ -1205,7 +1216,7 @@ RustboroCity_Text_BrendanNoConfidenceInPokemon:
 	.string "POKéMON are ready to lose.$"
 
 RustboroCity_Text_BrendanWantToBattle:
-	.string "{RIVAL}: Changed your mind?\n"
+	.string "{RIVAL}: Back for more?\n"
 	.string "Ready to battle?$"
 
 RustboroCity_Text_BrendanIWontGoEasy:

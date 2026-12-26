@@ -66,6 +66,7 @@
 #include "wild_encounter.h"
 #include "window.h"
 #include "monotype_sim.h"
+#include "monotype.h"
 #include "constants/abilities.h"
 #include "constants/battle_ai.h"
 #include "constants/battle_move_effects.h"
@@ -2774,6 +2775,7 @@ static void BattleStartClearSetData(void)
     memset(&gSideStatuses, 0, sizeof(gSideStatuses));
     memset(&gSideTimers, 0, sizeof(gSideTimers));
     memset(&gBattleResults, 0, sizeof(gBattleResults));
+    MonotypeResetKnockouts(); // Monotype: counted per foe, for the mentor after a lost Gym fight
     ClearSetBScriptingStruct();
 
     for (i = 0; i < MAX_BATTLERS_COUNT; i++)
