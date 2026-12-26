@@ -9,7 +9,10 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 |---|---|---|---|---|---|
 | ROXANNE | 3 | 2 | 1.3 | 0.7 | 9.0 |
 | BRAWLY | 3 | 2 | 1.3 | 4.3 | 35.0 |
-| WATTSON | 2 | 2 | 1.0 | 1.5 | 5.5 |
+| WATTSON | 3 | 3 | 1.0 | 1.7 | 7.0 |
+| FLANNERY | 3 | 1 | 2.0 | -1.0 | 5.0 |
+| NORMAN | 2 | 2 | 1.0 | -1.0 | 0.0 |
+| WINONA | 1 | 0 | - | - | - |
 
 ## dark-average-0-r2x54
 
@@ -25,6 +28,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+2 above; before: 10 wild, 19 trainers, 48 min)
   - LIEPARD:26 MIGHTYENA:26 MURKROW:25 THIEVUL:27 HOUNDOOM:26 LIEPARD:26
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (-2 above; before: 4 wild, 34 trainers, 58 min)
+  - LIEPARD:30 MIGHTYENA:31 MURKROW:30 THIEVUL:31 LIEPARD:30 HOUNDOOM:30
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 2: lost** (-1 above; before: 0 wild, 0 trainers, 2 min)
+  - HOUNDOOM:30 MIGHTYENA:31 MURKROW:30 THIEVUL:32 LIEPARD:31 LIEPARD:30
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 3: won** (-1 above; before: 0 wild, 0 trainers, 1 min)
+  - HOUNDOOM:31 MIGHTYENA:32 MURKROW:30 THIEVUL:32 LIEPARD:31 LIEPARD:30
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (-1 above; before: 0 wild, 7 trainers, 19 min)
+  - HOUNDOOM:32 MIGHTYENA:33 MURKROW:32 THIEVUL:33 LIEPARD:33 LIEPARD:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## dark-average-1-r2x54
 
@@ -40,6 +55,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+1 above; before: 1 wild, 18 trainers, 46 min)
   - LINOONE_GALAR:26 ZORUA:26 LIEPARD:25 THIEVUL:26 MIGHTYENA:25 RATTATA_ALOLA:25
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-1 above; before: 6 wild, 33 trainers, 66 min)
+  - MIGHTYENA:31 ZOROARK:32 LIEPARD:30 THIEVUL:32 LINOONE_GALAR:32 RATTATA_ALOLA:31
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (-1 above; before: 0 wild, 3 trainers, 4 min)
+  - LINOONE_GALAR:33 ZOROARK:33 LIEPARD:31 THIEVUL:33 MIGHTYENA:32 RATTATA_ALOLA:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: lost** (-3 above; before: 2 wild, 44 trainers, 89 min)
+  - LIEPARD:38 ZOROARK:41 OBSTAGOON:39 RATTATA_ALOLA:37 THIEVUL:40 MIGHTYENA:40
+  - against DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
 
 ## dark-average-2-r2x54
 
@@ -49,3 +73,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+5 above; before: 44 wild, 19 trainers, 78 min)
   - SCRAGGY:22 THIEVUL:20 LIEPARD:20 PURRLOIN:18
   - against MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17
+- **WATTSON, try 1: won** (+2 above; before: 10 wild, 20 trainers, 108 min)
+  - LIEPARD:26 THIEVUL:27 STUNKY:25 LIEPARD:26 MIGHTYENA:23 SCRAGGY:27
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (-1 above; before: 5 wild, 34 trainers, 52 min)
+  - SCRAGGY:31 THIEVUL:32 STUNKY:29 LIEPARD:30 MIGHTYENA:30 LIEPARD:30
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 2: won** (-1 above; before: 0 wild, 0 trainers, 2 min)
+  - SCRAGGY:31 THIEVUL:32 STUNKY:30 LIEPARD:30 MIGHTYENA:31 LIEPARD:31
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33

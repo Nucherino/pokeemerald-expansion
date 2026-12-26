@@ -28,3 +28,11 @@
 - [2:27, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: LINOONE_GALAR:26 ZORUA:27 LIEPARD:25 THIEVUL:27 MIGHTYENA:26 RATTATA_ALOLA:25.
 - [2:27, 3 badges, MauvilleCity_Gym] [2:30, 3 badges, MauvilleCity_Gym] Beat Wattson (Dynamo Badge, TM41 Volt Switch). Team: Linoone Galar L26, Zorua L26, Liepard L25, Thievul L26, Mightyena L25, Rattata Alola L25 (Sucker Punch). Next: Route 116 Rusturf Tunnel (Drapion guardian, Devon/Roxanne quests), Route 118 Totem Den, then Fortree/Roxanne? Check state Next.
 - [2:51, 3 badges, Route114] (auto) Caught: SEVIPER:25. Party: MIGHTYENA:29 ZORUA:29 LIEPARD:27 THIEVUL:29 RATTATA_ALOLA:28 LINOONE_GALAR:29.
+- [3:34, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: MIGHTYENA:31 ZOROARK:32 LIEPARD:30 THIEVUL:32 LINOONE_GALAR:32 RATTATA_ALOLA:31. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:37, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:37, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: MIGHTYENA:32 ZOROARK:33 LIEPARD:31 THIEVUL:33 LINOONE_GALAR:32 RATTATA_ALOLA:31.
+- [3:37, 4 badges, LavaridgeTown_Gym_1F] [~3:30, 4 badges, LavaridgeTown_Gym] Beat Maxie (MtChimney), Flannery (Heat Badge, TM99 Overheat). Team: Mightyena L31, Zoroark L32, Liepard L30, Thievul L32, Linoone Galar L32, Rattata Alola L31 (Double-Edge). Next: Mt Chimney remaining trainers optional; then Fortree Gym (Winona? no - Fortree is Norman? Check state) toward Badge 5.
+- [3:42, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: LINOONE_GALAR:33 ZOROARK:33 LIEPARD:31 THIEVUL:33 MIGHTYENA:32 RATTATA_ALOLA:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:46, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:46, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: LINOONE_GALAR:33 ZOROARK:34 LIEPARD:32 THIEVUL:33 MIGHTYENA:33 RATTATA_ALOLA:32.
+- [3:48, 5 badges, PetalburgCity_PokemonCenter_1F] [~3:48, 5 badges, PetalburgCity_PokemonCenter] Beat Flannery (Heat), Norman (Balance Badge, HM03 Surf, TM34 Facade). Team: Linoone Galar L33, Zoroark L34, Liepard L32, Thievul L33, Mightyena L33, Rattata Alola L32. Next: Team Aqua at Weather Institute Route 119, then Rustboro/Dewford... Need more Dark catches (Sableye, Murkrow, Sneasel, Poochyena).

@@ -32,3 +32,18 @@
 - [2:37, 3 badges, MauvilleCity_Gym] 3 badges (Dynamo) at ~2:35. Beat Wally rival in Mauville, Wattson gym done (Liepard/Thievul fainted vs Manectric). Next: Rustboro? Check state. Quests: Rusturf Tunnel guardian Drapion on Route 116 (Drapion is Poison/Dark - bad for us, Dark-type vs Poison ok but Dark vs Dark resist), Totem Den on Route 118 with 3 badges.
 - [2:50, 3 badges, FieryPath] (auto) Caught: SEVIPER:24. Party: LIEPARD:27 MIGHTYENA:28 MURKROW:27 THIEVUL:28 HOUNDOOM:27 LIEPARD:27.
 - [2:52, 3 badges, Route112] (auto) Caught: MASCHIFF:24. Party: HOUNDOOM:27 MIGHTYENA:28 MURKROW:27 THIEVUL:28 LIEPARD:27 LIEPARD:27.
+- [3:35, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: LIEPARD:30 MIGHTYENA:31 MURKROW:30 THIEVUL:31 LIEPARD:30 HOUNDOOM:30. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:38, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: LIEPARD:30 MIGHTYENA:31 MURKROW:30 THIEVUL:32 LIEPARD:31 HOUNDOOM:30.
+- [3:40, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: HOUNDOOM:30 MIGHTYENA:31 MURKROW:30 THIEVUL:32 LIEPARD:31 LIEPARD:30. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:44, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: HOUNDOOM:31 MIGHTYENA:32 MURKROW:30 THIEVUL:32 LIEPARD:31 LIEPARD:30.
+- [3:45, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 3. Party: HOUNDOOM:31 MIGHTYENA:32 MURKROW:30 THIEVUL:32 LIEPARD:31 LIEPARD:30. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: HOUNDOOM:31 MIGHTYENA:32 MURKROW:31 THIEVUL:33 LIEPARD:32 LIEPARD:31.
+- [3:50, 4 badges, LavaridgeTown_PokemonCenter_1F] [run resumed, 3:50] Badge 4 (Flannery) won. Team: Houndoom L31, Mightyena L32, Murkrow L31, Thievul L33 (White Herb), Liepard L32 x2. Next: Petalburg Gym (Norman, badge 5). Heal done at Lavaridge.
+- [4:03, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to GEORGE: MILTANK:30. Party: THIEVUL:33 MIGHTYENA:33 MURKROW:32 LIEPARD:31 LIEPARD:32 HOUNDOOM:31.
+- [4:09, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HOUNDOOM:32 MIGHTYENA:33 MURKROW:32 THIEVUL:33 LIEPARD:33 LIEPARD:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:14, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:14, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HOUNDOOM:32 MIGHTYENA:34 MURKROW:32 THIEVUL:34 LIEPARD:33 LIEPARD:32.
+- [4:15, 5 badges, PetalburgCity_WallysHouse] [4:10, 5 badges (Balance, Norman, Petalburg)] Got Surf HM03 and TM34 Facade from Norman. Lost once to George (Miltank L30) when party was worn; won after heal. Party all fainted in Norman fight then healed at Petalburg Center. Next: Rustboro? check Next in state. Still need Rusturf tunnel / Drapion route and Surf routes.
+- [4:43, 5 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_TREECKO: GRAPPLOCT:27 HARIYAMA:27 MACHOP:27 LUCARIO:29. Party: HOUNDOOM:33 MIGHTYENA:36 LIEPARD:35 THIEVUL:36 LIEPARD:34 MURKROW:36.
+- [4:50, 5 badges, Route119] (auto) Caught: ZOROARK:33. Party: MURKROW:36 MIGHTYENA:37 LIEPARD:36 THIEVUL:37 LIEPARD:35 HOUNDOOM:33.
