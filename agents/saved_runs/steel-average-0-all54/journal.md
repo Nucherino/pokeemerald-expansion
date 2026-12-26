@@ -97,3 +97,28 @@
 - [12:52, 8 badges, MauvilleCity_PokemonCenter_1F] [12:55, 8 badges, MauvilleCity_PokemonCenter_1F] Legend 3 of 3 done: HEATRAN caught (Master Ball, TerraCave_End 17,22; in PC BOX1). Legends now: Cobalion, Celesteela, Heatran all in PC. Party: Klinklang 69, Kingambit 67, Kingambit 65, Tinkaton 67, Metagross 64, Bronzong 64 (healed). Totem Kingambit Route118 beaten. Next: Victory Road needs 4 gym-leader rematches: Roxanne, Brawly, Wattson, Flannery (plus Norman, Winona, Tate&Liza, Juan listed in quest log). Route119 entry; Mauville is near Wattson.
 - [12:53, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: KLINKLANG:69 KINGAMBIT:67 KINGAMBIT:65 TINKATON:67 METAGROSS:64 BRONZONG:64. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
 - [12:55, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [12:59, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: KLINKLANG:69 KINGAMBIT:67 KINGAMBIT:66 TINKATON:67 METAGROSS:65 BRONZONG:65. Theirs: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [13:01, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [13:02, 8 badges, LavaridgeTown_PokemonCenter_1F] Beat Flannery rematch at Lavaridge (auto, Klinklang+Bronzong fainted, healed). Rematch leaders left: Roxanne, Brawly, Norman, Winona, Tate&Liza, Juan(done). Next: pick nearest.
+- [13:07, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: KLINKLANG:69 KINGAMBIT:68 KINGAMBIT:66 TINKATON:67 METAGROSS:65 BRONZONG:65. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [13:09, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [13:10, 8 badges, FortreeCity_PokemonCenter_1F] Winona rematch beaten (3 of 4 leaders). Left: Roxanne, Brawly, Norman, Tate&Liza, Juan(done). Need 4 total incl Wattson+Flannery+Winona so one more.
+- [13:14, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: KLINKLANG:69 KINGAMBIT:68 KINGAMBIT:67 TINKATON:68 METAGROSS:65 BRONZONG:66. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [13:18, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [13:18, 8 badges, PetalburgCity_PokemonCenter_1F] 4 gym rematches done (Juan, Flannery, Winona, Norman, Wattson earlier). Legends 3 done. Now heading to Victory Road / Ever Grande City. Party L67-70, all steel-types.
+- [13:30, 8 badges, VictoryRoad_1F] (auto) Caught: MAWILE:61. Party: BRONZONG:67 KINGAMBIT:69 KINGAMBIT:67 TINKATON:69 METAGROSS:66 KLINKLANG:70.
+- [13:36, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [14:03, 8 badges, EverGrandeCity_PokemonLeague_1F] [13:59, 8 badges, EverGrandeCity_PokemonLeague_1F] Beat MAY rival at Ever Grande (auto; Klinklang+Bronzong fainted, healed). Bought 5 REVIVE, 6 HYPER_POTION at League mart. Next: Elite Four via League.
+- [14:04, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: KLINKLANG:73 KINGAMBIT:72 KINGAMBIT:71 TINKATON:72 METAGROSS:68 BRONZONG:69. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [14:06, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [14:07, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KLINKLANG:73 KINGAMBIT:73 KINGAMBIT:72 TINKATON:72 METAGROSS:69 BRONZONG:69. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [14:10, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [14:10, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: KLINKLANG:74 KINGAMBIT:74 KINGAMBIT:73 TINKATON:73 METAGROSS:69 BRONZONG:70. Theirs: ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [14:14, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [14:15, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: KLINKLANG:74 KINGAMBIT:74 KINGAMBIT:73 TINKATON:73 METAGROSS:69 BRONZONG:70. Theirs: SHELGON:67 ALTARIA:67 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [14:19, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [14:19, 8 badges, EverGrandeCity_DrakesRoom] [14:12] Elite Four Sidney, Phoebe, Glacia, Drake all beaten by auto (team healed after each). Next: Champion WALLACE. Then Hall of Fame.
+- [14:19, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: KLINKLANG:74 KINGAMBIT:75 KINGAMBIT:74 TINKATON:73 METAGROSS:70 BRONZONG:71. Theirs: GOREBYSS:65 RELICANTH:65 LUDICOLO:68 SEAKING:68 MILOTIC:70 GYARADOS:73.
+- [14:24, 8 badges, EverGrandeCity_HallOfFame] [14:25, 8 badges, EverGrandeCity_ChampionsRoom] Champion WALLACE beaten (auto) and the Hall of Fame screen played through: Klinklang, Kingambit x2, Tinkaton, Metagross, Bronzong all recorded. Run reached the Hall of Fame.
+- [14:24, 8 badges, EverGrandeCity_HallOfFame] [14:26, 8 badges, EverGrandeCity_HallOfFame] Champion reached: Wallace beaten, Hall of Fame done. State says "You are the CHAMPION", rematches open for Wally and Gym Leaders. Team: Klinklang 75, Kingambit 75 & 74, Tinkaton 74, Metagross 70, Bronzong 72. Next: check for any post-game remaining content, then review.
+- [14:24, 8 badges, LittlerootTown_BrendansHouse_2F] [RUN OVER] Steel-average-0-all54 reached the Hall of Fame and the credits played through (play time 14:24, 8 badges, champion). After the credits the game returns to the title; Continue loads the save in the Littleroot Brendan's house 2F. Nothing left to do.

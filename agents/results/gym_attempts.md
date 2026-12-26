@@ -19,13 +19,13 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY rematch | 3 | 2 | 1.3 | 11.7 | 0.0 |
 | WINONA rematch | 2 | 2 | 1.0 | 12.5 | 0.0 |
 | NORMAN rematch | 2 | 2 | 1.0 | 12.0 | 0.0 |
+| SIDNEY | 3 | 2 | 1.3 | 6.3 | 8.0 |
+| PHOEBE | 3 | 3 | 1.0 | 5.7 | 0.0 |
+| GLACIA | 3 | 3 | 1.0 | 4.7 | 0.0 |
+| DRAKE | 3 | 3 | 1.0 | 3.7 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 3.7 | 0.0 |
 | ROXANNE rematch | 2 | 2 | 1.0 | 11.5 | 4.5 |
 | BRAWLY rematch | 2 | 2 | 1.0 | 12.0 | 0.5 |
-| SIDNEY | 2 | 1 | 1.5 | 7.0 | 9.0 |
-| PHOEBE | 2 | 2 | 1.0 | 6.5 | 0.0 |
-| GLACIA | 2 | 2 | 1.0 | 5.5 | 0.0 |
-| DRAKE | 2 | 2 | 1.0 | 4.5 | 0.0 |
-| WALLACE | 2 | 2 | 1.0 | 4.5 | 0.0 |
 
 ## steel-average-0-all54
 
@@ -74,6 +74,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN rematch, try 1: won** (+11 above; before: 0 wild, 0 trainers, 4 min)
   - KLINKLANG:69 KINGAMBIT:68 KINGAMBIT:67 TINKATON:68 METAGROSS:65 BRONZONG:66
   - against GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **SIDNEY, try 1: won** (+5 above; before: 6 wild, 16 trainers, 46 min)
+  - KLINKLANG:73 KINGAMBIT:72 KINGAMBIT:71 TINKATON:72 METAGROSS:68 BRONZONG:69
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - KLINKLANG:73 KINGAMBIT:73 KINGAMBIT:72 TINKATON:72 METAGROSS:69 BRONZONG:69
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - KLINKLANG:74 KINGAMBIT:74 KINGAMBIT:73 TINKATON:73 METAGROSS:69 BRONZONG:70
+  - against ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - KLINKLANG:74 KINGAMBIT:74 KINGAMBIT:73 TINKATON:73 METAGROSS:69 BRONZONG:70
+  - against SHELGON:67 ALTARIA:67 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **WALLACE, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - KLINKLANG:74 KINGAMBIT:75 KINGAMBIT:74 TINKATON:73 METAGROSS:70 BRONZONG:71
+  - against GOREBYSS:65 RELICANTH:65 LUDICOLO:68 SEAKING:68 MILOTIC:70 GYARADOS:73
 
 ## steel-average-1-all54
 
