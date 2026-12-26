@@ -15,6 +15,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 1 | 2.7 | -0.7 | 21.7 |
 | TATE_AND_LIZA | 3 | 2 | 2.3 | 1.7 | 20.0 |
 | JUAN | 3 | 3 | 1.0 | 1.0 | 13.7 |
+| FLANNERY rematch | 1 | 1 | 1.0 | 3.0 | 4.0 |
 
 ## grass-average-0-r3x54
 
@@ -129,3 +130,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (-1 above; before: 13 wild, 20 trainers, 80 min)
   - LURANTIS:51 SERPERIOR:55 GLOOM:54 GOGOAT:52 RILLABOOM:56 GLOOM:56
   - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **FLANNERY rematch, try 1: won** (+3 above; before: 4 wild, 14 trainers, 49 min)
+  - GLOOM:59 SERPERIOR:59 VIRIZION:52 GLOOM:60 RILLABOOM:61 GOGOAT:58
+  - against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
