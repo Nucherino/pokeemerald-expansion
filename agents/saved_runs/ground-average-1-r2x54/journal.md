@@ -80,3 +80,18 @@
 - [9:59, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [9:59, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GARCHOMP:57 HIPPOWDON:56 GASTRODON_WEST:56 STEELIX:57 SANDSLASH:61 MUDSDALE:52.
 - [9:59, 8 badges, SootopolisCity_Gym_1F] Badge 8 (Rain, Juan) won with Garchomp Earthquake spam. Team: Garchomp 57, Hippowdon 56, Gastrodon 56, Steelix 57, Sandslash 61, Mudsdale 52 (swapped in for Excadrill). PC has Golurk 49, Nidoqueen 49, Marowak, Dugtrio x2, Runerigus, Stunfisk-Galar, Gligar, Excadrill. Next: Ever Grande, Victory Road/legendary trio (Cave of Origin), Gym leaders vouch rematch.
+- [10:38, 8 badges, TerraCave_Entrance] Legend 1 (Groudon-type?) sits in TERRA CAVE (route 115 north, needs Mach Bike; got from Rydel in Mauville). Drought on route 115 = this cave. Team Magma grunts inside are L52 and strong; 3 of 6 fainted.
+- [10:43, 8 badges, TerraCave_End] Defeated Groudon (Legend 2 of 3) in Terra Cave with Gastrodon Muddy Water (2x). Mudsdale fainted, Garchomp low. Next: heal, then find third legend (check QUESTS > LEGENDS).
+- [10:59, 8 badges, MarineCave_End] Legends done (3/3 met): Groudon (Terra Cave), Archie's Marine Cave boss beaten, Zygarde wild encounter in Marine cave. Now Gym rematches 0 of 4: starting with TATE_AND_LIZA in Mossdeep, then Juan, Norman, Winona etc. Team healthy at Mossdeep PC.
+- [11:00, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: MUDSDALE:56 HIPPOWDON:61 GASTRODON_WEST:60 STEELIX:61 SANDSLASH:64 GARCHOMP:62. Theirs: DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [11:03, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [11:04, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: MUDSDALE:56 HIPPOWDON:61 GASTRODON_WEST:61 STEELIX:61 SANDSLASH:65 GARCHOMP:62. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [11:08, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [11:19, 8 badges, NewMauville_Inside] (auto) Caught: DIGGERSBY:61. Party: GARCHOMP:63 HIPPOWDON:62 GASTRODON_WEST:62 STEELIX:61 SANDSLASH:66 MUDSDALE:57.
+- [11:21, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GARCHOMP:63 HIPPOWDON:62 GASTRODON_WEST:62 STEELIX:61 SANDSLASH:66 MUDSDALE:57. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [11:22, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [11:24, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: GARCHOMP:64 HIPPOWDON:63 GASTRODON_WEST:63 STEELIX:62 SANDSLASH:66 MUDSDALE:57. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [11:26, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:27, 8 badges, LavaridgeTown_Gym_1F] [11:27, 8 badges, LavaridgeTown_Gym] Gym rematches done: Wattson, Flannery won (vouched 4 of 4 with Norman, Roxanne earlier). Victory Road open. Next: heal, stock REVIVES at League hall, then Victory Road -> Ever Grande -> Elite Four. Party: Garchomp L64, Hippowdon 63, Gastrodon 63, Steelix 62, Sandslash 67, Mudsdale 58.
+- [11:35, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:00, 8 badges, VictoryRoad_B1F] (auto) Caught: STUNFISK:61. Party: GARCHOMP:67 HIPPOWDON:67 MUDSDALE:62 STEELIX:65 GASTRODON_WEST:66 SANDSLASH:70.
