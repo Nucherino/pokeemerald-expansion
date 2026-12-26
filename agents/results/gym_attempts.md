@@ -14,6 +14,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 2 | 1.0 | 3.0 | 0.5 |
 | WINONA | 3 | 3 | 1.0 | -0.3 | 5.3 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 2.3 | 10.0 |
+| JUAN | 1 | 1 | 1.0 | 4.0 | 24.0 |
 
 ## ghost-average-0-all54
 
@@ -44,6 +45,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+2 above; before: 7 wild, 46 trainers, 108 min)
   - GENGAR:52 DUSCLOPS:53 BANETTE:53 CURSOLA:51 DUSCLOPS:54 PALOSSAND:44
   - against CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: won** (+4 above; before: 24 wild, 55 trainers, 136 min)
+  - MIMIKYU_DISGUISED:59 DUSCLOPS:61 BANETTE:60 CURSOLA:59 GENGAR:60 DUSCLOPS:61
+  - against CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
 
 ## ghost-average-1-all54
 
