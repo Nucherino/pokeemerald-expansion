@@ -2,7 +2,7 @@
 id: ANI-010
 team: animation
 title: Bite: a half-second snap with thin white teeth
-status: approved
+status: done
 needs_owner: yes
 size: normal
 seen: 66

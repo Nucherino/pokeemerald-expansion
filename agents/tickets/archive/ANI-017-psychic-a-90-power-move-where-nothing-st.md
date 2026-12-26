@@ -2,7 +2,7 @@
 id: ANI-017
 team: animation
 title: Psychic: a 90-power move where nothing strikes the target
-status: approved
+status: done
 needs_owner: yes
 size: normal
 seen: 46

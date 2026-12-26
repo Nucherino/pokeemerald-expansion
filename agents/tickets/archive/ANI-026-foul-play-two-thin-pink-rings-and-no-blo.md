@@ -2,7 +2,7 @@
 id: ANI-026
 team: animation
 title: Foul Play: two thin pink rings and no blow
-status: approved
+status: done
 needs_owner: yes
 size: normal
 seen: 15

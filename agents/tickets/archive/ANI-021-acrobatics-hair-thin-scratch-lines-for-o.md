@@ -2,7 +2,7 @@
 id: ANI-021
 team: animation
 title: Acrobatics: hair-thin scratch lines for over a second
-status: approved
+status: done
 needs_owner: yes
 size: normal
 seen: 20

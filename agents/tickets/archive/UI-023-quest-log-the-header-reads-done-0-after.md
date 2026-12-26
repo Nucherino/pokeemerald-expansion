@@ -2,7 +2,7 @@
 id: UI-023
 team: ui
 title: Quest log: the header reads 'Done 0' after Badges and the Hall of Fame
-status: approved
+status: done
 needs_owner: yes
 size: small
 seen: 15

@@ -2,7 +2,7 @@
 id: UI-025
 team: ui
 title: Battle: nothing says that START arms Mega Evolution, and the trigger has no label
-status: approved
+status: done
 needs_owner: yes
 size: small
 seen: 1

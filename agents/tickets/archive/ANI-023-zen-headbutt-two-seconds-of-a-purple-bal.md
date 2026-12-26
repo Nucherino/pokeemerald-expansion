@@ -2,7 +2,7 @@
 id: ANI-023
 team: animation
 title: Zen Headbutt: two seconds of a purple ball sitting on the user
-status: approved
+status: done
 needs_owner: yes
 size: normal
 seen: 19

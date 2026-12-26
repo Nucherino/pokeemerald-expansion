@@ -2,7 +2,7 @@
 id: SPR-005
 team: sprites
 title: Alternatives for the looks of Abomasnow, Cyclizar, Goodra, Granbull
-status: approved
+status: done
 needs_owner: yes
 size: normal
 seen: 3

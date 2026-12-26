@@ -2,13 +2,13 @@
 id: UI-009
 team: ui
 title: Start menu: the quest log hides on SELECT, the Trainer Card is listed under your name
-status: approved
+status: done
 needs_owner: yes
 size: small
 seen: 79
 found_by: the look after 18 finished games (Dec 24)
 evidence: git history: IDEAS.md at e6375810e8
-tokens: 253676
+tokens: 588977
 ---
 
 ## What

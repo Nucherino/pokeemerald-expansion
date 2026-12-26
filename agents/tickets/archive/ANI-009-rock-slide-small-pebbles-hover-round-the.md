@@ -2,7 +2,7 @@
 id: ANI-009
 team: animation
 title: Rock Slide: small pebbles hover round the target and nothing lands
-status: approved
+status: done
 needs_owner: yes
 size: normal
 seen: 53

@@ -2,7 +2,7 @@
 id: ANI-018
 team: animation
 title: Psybeam: thin yellow hoops and no hit at the end
-status: approved
+status: done
 needs_owner: yes
 size: normal
 seen: 35

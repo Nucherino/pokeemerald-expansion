@@ -2,7 +2,7 @@
 id: SPR-004
 team: sprites
 title: Alternatives for the looks of Dugtrio, Beartic, Dusclops, Mightyena
-status: approved
+status: done
 needs_owner: yes
 size: normal
 seen: 3

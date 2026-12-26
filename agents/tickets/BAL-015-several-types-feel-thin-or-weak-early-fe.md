@@ -8,7 +8,7 @@ size: hard
 seen: 76
 found_by: balance lead
 evidence: agents/results/balance_all54.md, agents/results/bosses_all54.csv, agents/results/balance_r3x54.md
-tokens: 0
+tokens: 253178
 ---
 
 ## What

@@ -2,7 +2,7 @@
 id: ANI-014
 team: animation
 title: Night Slash and Air Slash: a tiny claw mark in a long fade
-status: approved
+status: done
 needs_owner: yes
 size: normal
 seen: 42

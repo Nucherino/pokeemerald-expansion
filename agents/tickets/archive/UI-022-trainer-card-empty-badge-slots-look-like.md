@@ -2,7 +2,7 @@
 id: UI-022
 team: ui
 title: Trainer Card: empty badge slots look like stray numbers, progress is not stated
-status: approved
+status: done
 needs_owner: yes
 size: normal
 seen: 14

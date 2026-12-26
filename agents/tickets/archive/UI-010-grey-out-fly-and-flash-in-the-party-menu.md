@@ -2,7 +2,7 @@
 id: UI-010
 team: ui
 title: Grey out Fly and Flash in the party menu where they can't be used
-status: approved
+status: done
 needs_owner: yes
 size: small
 seen: 5

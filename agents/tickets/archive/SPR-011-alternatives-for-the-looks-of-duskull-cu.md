@@ -2,7 +2,7 @@
 id: SPR-011
 team: sprites
 title: Alternatives for the looks of Duskull, Cubchoo, Swellow, Perrserker
-status: approved
+status: done
 needs_owner: yes
 size: normal
 seen: 9

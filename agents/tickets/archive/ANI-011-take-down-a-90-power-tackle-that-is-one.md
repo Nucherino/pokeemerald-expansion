@@ -2,7 +2,7 @@
 id: ANI-011
 team: animation
 title: Take Down: a 90-power tackle that is one small star
-status: approved
+status: done
 needs_owner: yes
 size: normal
 seen: 34

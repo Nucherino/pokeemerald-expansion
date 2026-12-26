@@ -2,7 +2,7 @@
 id: SPR-010
 team: sprites
 title: Alternatives for the looks of Golem, Graveler, Noibat, Shuppet
-status: approved
+status: done
 needs_owner: yes
 size: normal
 seen: 12

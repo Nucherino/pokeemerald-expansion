@@ -2,7 +2,7 @@
 id: ANI-015
 team: animation
 title: Rock Tomb: a flat red X covers the target for most of a second
-status: approved
+status: done
 needs_owner: yes
 size: normal
 seen: 69

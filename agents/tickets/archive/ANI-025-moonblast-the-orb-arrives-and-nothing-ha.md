@@ -2,7 +2,7 @@
 id: ANI-025
 team: animation
 title: Moonblast: the orb arrives and nothing happens
-status: approved
+status: done
 needs_owner: yes
 size: normal
 seen: 30

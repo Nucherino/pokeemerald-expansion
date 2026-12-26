@@ -2,13 +2,13 @@
 id: UI-019
 team: ui
 title: Pokedex list: mostly '----------' rows, the type's own kinds are hard to find
-status: approved
+status: done
 needs_owner: yes
 size: normal
 seen: 20
 found_by: ui lead
 evidence: agents/results/agent_reports.md 'Screens and menus' (fairy-0, fairy-1, fighting-2, flying-0, steel-1); screens.py dex-list-1.png
-tokens: 0
+tokens: 362662
 ---
 
 ## What

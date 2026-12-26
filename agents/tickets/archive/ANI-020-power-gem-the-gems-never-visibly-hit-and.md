@@ -2,7 +2,7 @@
 id: ANI-020
 team: animation
 title: Power Gem: the gems never visibly hit, and the target does not react
-status: approved
+status: done
 needs_owner: yes
 size: normal
 seen: 21

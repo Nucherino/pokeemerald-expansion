@@ -2,7 +2,7 @@
 id: ANI-028
 team: animation
 title: Bug Buzz: the sound waves stay on the user and never reach the target
-status: approved
+status: done
 needs_owner: yes
 size: normal
 seen: 24

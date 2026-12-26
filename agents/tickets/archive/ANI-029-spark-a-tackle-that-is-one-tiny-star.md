@@ -2,7 +2,7 @@
 id: ANI-029
 team: animation
 title: Spark: a tackle that is one tiny star
-status: approved
+status: done
 needs_owner: yes
 size: small
 seen: 18

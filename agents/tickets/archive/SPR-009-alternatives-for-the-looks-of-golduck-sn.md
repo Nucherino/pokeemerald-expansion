@@ -2,7 +2,7 @@
 id: SPR-009
 team: sprites
 title: Alternatives for the looks of Golduck, Snover, Coalossal, Avalugg
-status: approved
+status: done
 needs_owner: yes
 size: normal
 seen: 3

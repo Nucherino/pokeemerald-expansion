@@ -2,7 +2,7 @@
 id: ANI-013
 team: animation
 title: Dragon Pulse and Water Pulse: the same thin rings, no hit at the end
-status: approved
+status: done
 needs_owner: yes
 size: normal
 seen: 40
