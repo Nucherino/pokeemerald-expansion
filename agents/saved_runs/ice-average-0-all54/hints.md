@@ -7,3 +7,5 @@
 - [8:55, 7 badges, SootopolisCity_PokemonCenter_1F] In Sootopolis City the Gym entrance is blocked by Archie standing at (31,33), and the quest says to dive on Route 126 and find Wallace in the Cave of Origin; go() finds no path to the Cave of Origin from here.
 - [10:36, 8 badges, EverGrandeCity] Victory Road is closed: the League wants three Hoenn legendary Pokémon faced first. Where are they and how do I find them in this hack?
 - [11:24, 8 badges, Underwater_MarineCave] Marine cave underwater on Route 125 is a dead-end pocket with no legendary visible; where is the third legendary (rain/Kyogre) for the Victory Road gate?
+- [14:23, 8 badges, VictoryRoad_1F] Victory Road (Ever Grande) to the Pokemon League: the route is blocked by a boulder at the junction on VictoryRoad_B1F (boulder pushed to a corridor, breakable rock beside it, no Rock Smash); which way through to the League?
+- [14:49, 8 badges, EverGrandeCity] Victory Road in Ever Grande City: go() keeps looping between the 1F and B1F/B2F boulder rooms and never reaches the Pokemon League; I broke the Rock Smash rock on B1F but the way north is still blocked by boulders at (20,5) and (21,4).

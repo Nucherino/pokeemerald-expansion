@@ -17,17 +17,17 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | JUAN | 3 | 3 | 1.0 | 3.3 | 21.3 |
 | JUAN rematch | 1 | 1 | 1.0 | 2.0 | 0.0 |
 | ROXANNE rematch | 2 | 2 | 1.0 | 8.5 | 5.5 |
-| BRAWLY rematch | 1 | 0 | - | - | - |
+| BRAWLY rematch | 1 | 0 | 4.0 | 14.0 | 0.0 |
 | WATTSON rematch | 3 | 3 | 1.0 | 7.3 | 4.7 |
 | FLANNERY rematch | 3 | 3 | 1.0 | 8.0 | 0.0 |
 | NORMAN rematch | 3 | 3 | 1.0 | 8.3 | 0.3 |
 | WINONA rematch | 2 | 2 | 1.0 | 7.5 | 3.0 |
-| SIDNEY | 2 | 2 | 1.0 | 3.0 | 8.5 |
-| PHOEBE | 2 | 2 | 1.0 | 3.0 | 0.0 |
-| GLACIA | 2 | 2 | 1.0 | 1.0 | 0.0 |
+| TATE_AND_LIZA rematch | 2 | 2 | 1.0 | 11.5 | 7.0 |
+| SIDNEY | 3 | 3 | 1.0 | 3.7 | 9.0 |
+| PHOEBE | 3 | 3 | 1.0 | 3.7 | 0.0 |
+| GLACIA | 3 | 2 | 1.0 | 1.0 | 0.0 |
 | DRAKE | 2 | 2 | 1.0 | 1.0 | 0.0 |
 | WALLACE | 2 | 2 | 1.0 | 6.0 | 0.0 |
-| TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 9.0 | 1.0 |
 
 ## ice-average-0-all54
 
@@ -91,6 +91,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 7 min)
   - ABOMASNOW:61 GLACEON:63 AVALUGG:65 BEARTIC:66 GLALIE:66 ABOMASNOW:61
   - against GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **TATE_AND_LIZA rematch, try 1: won** (+14 above; before: 13 wild, 16 trainers, 63 min)
+  - GLALIE:72 GLACEON:67 AVALUGG:70 BEARTIC:71 ABOMASNOW:64 ABOMASNOW:65
+  - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **BRAWLY rematch, try 4: won** (+14 above; before: 0 wild, 5 trainers, 9 min)
+  - GLALIE:72 GLACEON:68 AVALUGG:71 BEARTIC:71 ABOMASNOW:64 ABOMASNOW:66
+  - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **SIDNEY, try 1: won** (+5 above; before: 10 wild, 2 trainers, 44 min)
+  - GLALIE:73 GLACEON:70 AVALUGG:73 BEARTIC:73 ABOMASNOW:66 ABOMASNOW:67
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - GLALIE:73 GLACEON:71 AVALUGG:73 BEARTIC:74 ABOMASNOW:67 ABOMASNOW:67
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: lost** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - GLALIE:73 GLACEON:71 AVALUGG:74 BEARTIC:74 ABOMASNOW:67 ABOMASNOW:67
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
 
 ## ice-average-1-all54
 

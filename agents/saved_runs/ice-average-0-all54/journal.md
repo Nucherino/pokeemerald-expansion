@@ -126,3 +126,10 @@
 - [12:52, 8 badges, FortreeCity_PokemonCenter_1F] [13:00] Winona rematch WON (auto, 8 turns). Next: TATE&LIZA (Mossdeep), BRAWLY last (Dewford).
 - [13:08, 8 badges, EverGrandeCity_PokemonCenter_1F] Lapras wild (not ice-pure) fought, fainted; not caught (wasted balls: catch tool threw at full-HP Lapras — weaken first). Beat Wally VR rematch-style boss (auto). Healed at Ever Grande PC. Next: League hall shop (buy revives), Elite Four.
 - [13:09, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [13:55, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: GLALIE:72 GLACEON:67 AVALUGG:70 BEARTIC:71 ABOMASNOW:64 ABOMASNOW:65. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [13:57, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [13:58, 8 badges, MossdeepCity_PokemonCenter_1F] [13:58, 8 badges, Mossdeep PC] Tate&Liza rematch WON (auto, 10 turns, Glalie fainted). Healed. Next: BRAWLY rematch (Dewford) per old plan, then Ever Grande League (hall shop revives, Elite Four). Note: go(to="Mart") took us to Mossdeep, not nearest-by-plan; check location.
+- [14:07, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 4. Party: GLALIE:72 GLACEON:68 AVALUGG:71 BEARTIC:71 ABOMASNOW:64 ABOMASNOW:66. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [14:11, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [14:11, 8 badges, DewfordTown_PokemonCenter_1F] [14:10, 8 badges, Dewford PC] Brawly rematch WON (auto, 13 turns, 3 fainted). Healed. All rematches done (Tate&Liza, Brawly). Next: Ever Grande City -> Victory Road -> Pokemon League (buy revives/full restores in League hall first), then Elite Four.
+- [14:28, 8 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_EVER_GRANDE: SKARMORY:61 KINGAMBIT:61 AGGRON:61 MAGNEZONE:61 PERRSERKER:61 TINKATON:63. Party: GLALIE:72 GLACEON:69 AVALUGG:72 BEARTIC:72 ABOMASNOW:65 ABOMASNOW:66.
