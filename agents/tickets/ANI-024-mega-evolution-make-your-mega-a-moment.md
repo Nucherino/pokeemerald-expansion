@@ -8,7 +8,7 @@ size: hard
 seen: 34
 found_by: animation-lead
 evidence: sheets /tmp/claude-0/s/907139168822/scratchpad/r3/leads/anim/mega-venusaur.png and /tmp/claude-0/s/907139168822/scratchpad/r3/leads/anim/mega-gardevoir.png, made with /tmp/claude-0/s/907139168822/scratchpad/r3/leads/anim/mega.py (a Mega Stone held, the Ring in the bag, START on the move list); seen = r3x54 games with a player's Mega
-tokens: 220069
+tokens: 529363
 ---
 
 ## What
