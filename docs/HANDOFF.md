@@ -85,10 +85,24 @@ is lost, carry on from here:
   tickets, a pick for every balance ticket (both rounds weighed, and what players of Pokémon games generally say),
   every screen option drawn, sprite options, and a before-and-after GIF for each animation ticket. The page is built
   in the scratchpad (`r2/report/build.py`, not in the repository) and goes out as a private artifact.
+- Round 3 (`r3x54`) was started on Dec 26 at 10:32 UTC from master `7ad8ef41e6`, on the owner's word ("run the
+  round 3 for more tickets while the Normal type from round 2 runs, just skip the Normal type"): 17 cloud sessions
+  titled `r3x54 TYPE: three starters`, tag `r3x54`, branches `claude/r3x54-TYPE`, 51 games, started with
+  `TRAVEL=mixed` (25 explorers, 26 flyers; `playthrough.travel`, recorded in each game's `status.json`). Each
+  machine reports to this session by itself when its three games end (about three hours). It does not hold the
+  wording batch `TXT-014` to `020` (a game change, not on master at the start); tool fixes that land later are sent
+  to the machines as in round 2 (`git checkout origin/master -- agents/mcp/play agents/mcp/play_tools.py
+  agents/players/playthrough.py`, no rebuild).
+- The owner's word after that (Dec 26): when all the games are in, the tickets filed and the art options drawn, one
+  report to choose from in the morning; and fresh ideas beyond tuning, for "slight difficulty and a powerful
+  feeling". Two agents wrote those: what players say about Pokémon games (thin: search summaries only) and 24
+  ideas with costs (top five: bosses that speak in the fight, the ace's and your last Pokémon's flare, the mentor
+  after a loss, an aura that grows with Badges, double experience after a boss loss). Both are in the scratchpad
+  (`r2/ideas/`) and go into the page; none is built without the owner's yes.
 - In work when this was written: coders on `t/TXT-014` (the seven wording tickets), `t/TLS-053` (seven tool
   tickets) and `t/ANI-011` (new versions of six moves, on top of `t/ANI-009`); still to start: the other seven
-  moves (`ANI-013`, `017`, `018`, `020`, `022`, `023`), sprite options for `SPR-007` to `009`, `TLS-055` as a
-  switch for the fleet (explorer or flyer per game), `TLS-061`, `TLS-062`, `BUG-010`.
+  moves (`ANI-013`, `017`, `018`, `020`, `022`, `023`), sprite options for `SPR-007` to `009`, `TLS-061`,
+  `TLS-062`, `BUG-010`. `TLS-055` is built as the fleet's `TRAVEL` setting.
 - GitHub's checks do not run: Actions is switched off for the repository (the API says so; no run since Dec 25,
   23:22 UTC, and the two before it were red on the document check, put right in `tests/docs_check.py`). Switching
   it on is the owner's; until then the checks are run by hand here before `dev` goes to `master`.
