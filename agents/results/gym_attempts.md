@@ -18,16 +18,16 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | TATE_AND_LIZA rematch | 2 | 2 | 1.0 | 7.5 | 3.5 |
 | JUAN rematch | 2 | 2 | 1.0 | 8.0 | 3.0 |
 | WINONA rematch | 2 | 2 | 1.0 | 9.0 | 0.0 |
-| NORMAN rematch | 1 | 0 | - | - | - |
+| NORMAN rematch | 2 | 1 | 1.0 | 11.0 | 0.0 |
 | BRAWLY rematch | 1 | 1 | 1.0 | 11.0 | 0.0 |
-| SIDNEY | 2 | 1 | 5.0 | 8.0 | 7.0 |
-| PHOEBE | 2 | 2 | 2.5 | 8.0 | 0.0 |
-| GLACIA | 2 | 1 | 2.5 | 7.0 | 0.0 |
-| DRAKE | 2 | 1 | 1.5 | 8.0 | 0.0 |
-| WALLACE | 2 | 2 | 1.0 | 6.0 | 0.0 |
+| SIDNEY | 3 | 2 | 3.5 | 8.5 | 8.0 |
+| PHOEBE | 3 | 3 | 2.3 | 8.0 | 0.0 |
+| GLACIA | 3 | 1 | 2.3 | 7.3 | 0.0 |
+| DRAKE | 3 | 2 | 1.3 | 8.0 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 6.7 | 0.0 |
 | FLANNERY rematch | 1 | 1 | 1.0 | 7.0 | 2.0 |
 | WATTSON rematch | 1 | 1 | 1.0 | 11.0 | 3.0 |
-| ROXANNE rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
+| ROXANNE rematch | 2 | 2 | 1.0 | 10.5 | 0.0 |
 
 ## ghost-average-0-r2x54
 
@@ -190,6 +190,36 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON rematch, try 1: won** (+11 above; before: 3 wild, 10 trainers, 42 min)
   - DUSCLOPS:69 MIMIKYU_DISGUISED:63 BANETTE:69 DUSCLOPS:65 TREVENANT:59 DECIDUEYE:62
   - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **NORMAN rematch, try 1: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - DUSCLOPS:69 MIMIKYU_DISGUISED:64 BANETTE:69 DUSCLOPS:66 TREVENANT:60 DECIDUEYE:63
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **ROXANNE rematch, try 1: won** (+12 above; before: 0 wild, 0 trainers, 0 min)
+  - DUSCLOPS:70 MIMIKYU_DISGUISED:64 BANETTE:70 DUSCLOPS:67 TREVENANT:60 DECIDUEYE:63
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **SIDNEY, try 1: won** (+7 above; before: 9 wild, 15 trainers, 46 min)
+  - TREVENANT:65 MIMIKYU_DISGUISED:69 BANETTE:75 DECIDUEYE:68 DUSCLOPS:73 DUSCLOPS:75
+  - against MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - TREVENANT:65 MIMIKYU_DISGUISED:69 BANETTE:76 DECIDUEYE:68 DUSCLOPS:73 DUSCLOPS:75
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: lost** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - TREVENANT:65 MIMIKYU_DISGUISED:70 BANETTE:76 DECIDUEYE:68 DUSCLOPS:74 DUSCLOPS:75
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **SIDNEY, try 2: won** (+9 above; before: 0 wild, 0 trainers, 1 min)
+  - TREVENANT:66 MIMIKYU_DISGUISED:70 BANETTE:77 DECIDUEYE:69 DUSCLOPS:74 DUSCLOPS:76
+  - against MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - TREVENANT:66 MIMIKYU_DISGUISED:71 BANETTE:77 DECIDUEYE:69 DUSCLOPS:75 DUSCLOPS:76
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - TREVENANT:66 MIMIKYU_DISGUISED:72 BANETTE:78 DECIDUEYE:69 DUSCLOPS:75 DUSCLOPS:76
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 1: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - TREVENANT:66 MIMIKYU_DISGUISED:72 BANETTE:78 DECIDUEYE:70 DUSCLOPS:76 DUSCLOPS:77
+  - against SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70
+- **WALLACE, try 1: won** (+8 above; before: 0 wild, 0 trainers, 4 min)
+  - TREVENANT:67 MIMIKYU_DISGUISED:73 BANETTE:80 DECIDUEYE:71 DUSCLOPS:77 DUSCLOPS:78
+  - against WAILORD:66 TENTACRUEL:66 LUDICOLO:67 WHISCASH:68 MILOTIC:69 GYARADOS_MEGA:72
 
 ## ghost-average-2-r2x54
 
