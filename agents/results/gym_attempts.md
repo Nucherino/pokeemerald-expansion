@@ -11,7 +11,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | BRAWLY | 3 | 2 | 1.7 | 5.0 | 15.0 |
 | WATTSON | 3 | 3 | 1.0 | 1.7 | 5.0 |
 | FLANNERY | 3 | 2 | 1.7 | 1.3 | 13.0 |
-| NORMAN | 2 | 1 | 1.0 | 1.0 | 0.0 |
+| NORMAN | 3 | 2 | 2.3 | 1.3 | 0.0 |
+| WINONA | 3 | 2 | 1.7 | -3.3 | 3.7 |
 
 ## poison-average-0-r3x54
 
@@ -39,6 +40,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 3: won** (+2 above; before: 11 wild, 3 trainers, 16 min)
   - NIDORINA:34 VENUSAUR:34 NIDORINA:33 ARBOK:33 BEEDRILL:32 KOFFING:29
   - against PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32
+- **NORMAN, try 1: won** (+1 above; before: 0 wild, 3 trainers, 4 min)
+  - BEEDRILL:33 VENUSAUR:35 NIDORINA:34 ARBOK:34 KOFFING:29 NIDORINA:34
+  - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-4 above; before: 4 wild, 30 trainers, 90 min)
+  - BEEDRILL:38 VENUSAUR:41 NIDORINA:39 WEEZING:36 NIDORINA:39 ARBOK:39
+  - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## poison-average-1-r3x54
 
@@ -57,6 +64,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+1 above; before: 0 wild, 10 trainers, 13 min)
   - ARBOK:34 NIDORINO:35 NIDORINA:33 STUNKY:31 NIDOQUEEN:34 TOXICROAK:35
   - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: lost** (-5 above; before: 3 wild, 27 trainers, 52 min)
+  - NIDOQUEEN:39 NIDORINO:40 NIDORINA:38 SKUNTANK:37 ARBOK:37 TOXICROAK:40
+  - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 2: lost** (-4 above; before: 0 wild, 0 trainers, 3 min)
+  - NIDOQUEEN:40 NIDORINO:41 NIDORINA:39 SKUNTANK:38 ARBOK:38 TOXICROAK:41
+  - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 3: won** (-3 above; before: 0 wild, 9 trainers, 16 min)
+  - TOXICROAK:42 NIDORINO:42 NIDORINA:40 SKUNTANK:40 ARBOK:39 NIDOQUEEN:41
+  - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## poison-average-2-r3x54
 
@@ -81,3 +97,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 3: lost** (+1 above; before: 0 wild, 0 trainers, 6 min)
   - TOXICROAK:33 NIDORINA:35 MAREANIE:33 VENOMOTH:31 ARBOK:35 GLOOM:34
   - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 4: lost** (+2 above; before: 0 wild, 0 trainers, 2 min)
+  - TOXICROAK:34 NIDORINA:35 MAREANIE:34 VENOMOTH:32 ARBOK:36 GLOOM:34
+  - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 5: won** (+2 above; before: 0 wild, 0 trainers, 2 min)
+  - TOXICROAK:35 NIDORINA:35 MAREANIE:35 VENOMOTH:33 ARBOK:36 GLOOM:35
+  - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-3 above; before: 4 wild, 32 trainers, 60 min)
+  - TOXICROAK:41 NIDORINA:42 TOXAPEX:40 VENOMOTH:39 ARBOK:42 GLOOM:39
+  - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
