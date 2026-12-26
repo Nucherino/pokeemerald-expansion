@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 01:25
+# Agent reports, Dec 26 01:40
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -8,7 +8,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:24 LavaridgeTown_Gym_1F**: After beating Flannery and receiving the HEAT BADGE (message shown), the state screen still says Badges 3 and Next still says 'Earn your fourth BADGE. FLANNERY's GYM'. Need to check whether the badge really counted after leaving the gym.
 - **6:08 FortreeCity_PokemonCenter_1F**: After a whiteout at Fortree Gym, the first Pokémon Center heal seemed to skip Trevenant and Sceptile: state still showed them at 0 HP after the heal and after a later battle. A second heal at the Center fixed them to full. Could not confirm the first heal's result directly; I did not check state between heal and the next battle.
 
-### grass-average-2-all54 (8 badges, playing)
+### grass-average-2-all54 (8 badges, done)
 - **7:36 MagmaHideout_2F_1R**: MagmaHideout_2F_1R: trainer GRUNT_MAGMA_HIDEOUT_5 never gets into a battle. It walks away each time I approach (it moved about 8 tiles while I walked up), 'interact' does nothing, and the go/walk just stops beside it. It is 'NOT beaten, will challenge you on sight' but never does. Tried for about 15 turns.
 
 ## Issues (7)
@@ -23,12 +23,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:28 Route121**: catch(SHIINOTIC) threw all 3 Premier Balls at a wild Shiinotic at full HP and it was not caught (the tool never weakened it first, despite its doc). Also the wild Shiinotic had Spore. Then I had to KO it. Wasted balls; the catch tool should weaken before throwing.
 - **13:18 EverGrandeCity_PokemonCenter_1F**: Wally's Victory Road team (Sawsbuck Spring) is almost unbeatable for an all-grass party: Grass moves show 'It doesn't affect the opposing Sawsbuck' (apparently Sap Sipper-style immunity, and each absorbed hit raises its Attack), while its Play Rough and Seed Bomb hit very hard. Lost 2 of 5 tries at Victory Road; no Grass move does anything to it, and there is no clear hint that the ability makes it immune.
 
-### grass-average-2-all54 (8 badges, playing)
+### grass-average-2-all54 (8 badges, done)
 - **2:23 MauvilleCity_PokemonCenter_1F**: Wattson's gym for a Grass-only team: Emolga (Electric/Flying, Lv22) takes Grass moves at 0.5x and its Aerial Ace hits Grass for 2x and Fighting for 4x, so Breloom, Roselia, Gloom and Nuzleaf each fell in one or two hits. Stun Spore does nothing to an Electric type ("It doesn't affect the opposing Emolga"), so the one status answer a Grass team has is gone. Not a bug, but a hard wall for the monotype; a little more Lv or a Dark/Fire option would help.
 
 ## Ideas (0)
 
-## Reviews (22)
+## Reviews (24)
 
 ### grass-average-0-all54 (8 badges, playing)
 - **0:33 RustboroCity_Gym**: Stone Badge: Roxanne's Geodude/Archen/Nosepass fell to a grass team in 9 turns, so the Rock gym is a fair first test for a monotype grass run. The early Petalburg Woods area gave plenty of grass catches (Budew, Oddish). The go tool auto-fought about eight trainers on the way to Route 116 while my lead was at 13 HP, which felt risky; a heal stop before a long walk would help.
@@ -49,7 +49,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:28 MossdeepCity_PokemonCenter_1F**: 8/10 so far: the grass-only monotype is a real identity, and the Pokémon variety (Sceptile, Serperior, Vileplume, Rillaboom, Trevenant) feels good. Mossdeep Gym is a long trainer maze, and fights with Psychic and Ice moves wore Roselia and Trevenant down to nothing before the leaders, so it felt more like an attrition test than a puzzle. Winona's Swellow and the Magma hideout admin were hard, and grass weaknesses to Fire, Ice and Poison show up hard. Still fun, and the Tate & Liza double battle was a good finale.
 - **10:55 SootopolisCity_Gym_1F**: 8/10. The stretch from Lavaridge through Mossdeep and Sootopolis has strong set pieces: the Magma and Aqua hideouts, Tate and Liza, the Sky Pillar trials and the Maxie/Archie/Wallace finale all felt like real events. The Mossdeep gym trainer maze was long and tedious, with the Trick-house statues and back-to-back trainers wearing down the team. Grass-only rules make bosses and wild spawns interesting: Tropius and Dhelmise were fun catches, and type-coverage choices matter (Ice and Flying hit hard, Normal and Ghost moves are our answers). Our team felt powerful enough against Juan's six-Pokémon water team, though Venusaur and Trevenant both fell in that fight, so healing mid-run matters. Wild Pokémon catches still tend to KO the target when the catch tool attacks first, which lost me a Tropius.
 
-### grass-average-2-all54 (8 badges, playing)
+### grass-average-2-all54 (8 badges, done)
 - **0:32 RustboroCity_Gym**: Score 4. Fun so far: the Grass-only team works well, the Exp Share spreads XP, and Grookey's evolution into Thwackey landed nicely after the Roxanne win. Dragged a little on the trainer walk from Petalburg to Rustboro (many weak Lotad/Magikarp fights in a row, auto-battled). Confusing: the move-learn prompt asks for a slot with no clear on-screen hint of which key does what. Team feels solid; Razor Leaf and Mega Drain carry the early game, and Rock Tomb TM is a useful pick-up.
 - **1:43 DewfordTown_Gym**: Score 4. The Grass-only run is fun: Oddish/Budew/Seedot lines give a good mix and evolutions (Gloom, Nuzleaf) feel rewarding, and the Exp Share keeps the bench levelled. Dragging part: wild grass spawns in Petalburg Woods are too weak after about L21, so training to catch up with Brawly's team needed long heal-trips back and forth. Confusing: the first Brawly loss came from auto-battle, which pushed a fainted-looking team in without warning; a turn-by-turn fight is needed for gyms. Type feel: Fighting-type gym leaders are awkward for grass/poison (Machop's Low Sweep hits hard and Razor Leaf misses).
 - **2:31 MauvilleCity_Gym**: Score 3/5. Wattson's gym was a real fight: Emolga's Aerial Ace hits every grass type hard and Manectric's Fire Fang and Ice Fang covered our whole team, so it felt like a tense, close win rather than a gentle one. Turn-by-turn play mattered a lot; auto lost the first time. Being a grass monotype, the Electric Pokémon are fine, but Flying and Fire moves make the gym feel like a wall. Team felt good once we used Super Potions to keep the Gloom alive; grass types with Giga Drain carried the fight.
@@ -57,13 +57,15 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:49 FortreeCity_Gym**: 8/10. Winona's gym was the most fun fight so far: a flying team where Rock moves and a sleeping Swellow felt like real puzzle-solving. It dragged a little because four losses came from the same flying wall, and nothing on the earlier routes warns that Grass types are badly exposed to Flying (Aerial Ace hit Breloom for 4x and KO'd it from full). The Grass-only team felt powerful against grass bosses but thin against the Winona flyers, so an earlier Rock or Flying option would help a monotype run. Sensible switching and the Exp. Share kept the bench in shape.
 - **8:48 MossdeepCity_PokemonCenter_1F**: 8/10 - Mossdeep's twin gym is a fun, busy fight: a maze of psychic trainers and a double battle with Tate & Liza whose Psychic/Ground/Rock team punishes Grass/Poison well. The monotype idea is strong, but the Gloom/Roselia line is hit 4x by Psychic so a one-type team gets narrow. Nuzleaf (Dark, immune to Psychic) carried the gym. The gym trainers made the walk long, but the boss felt earned.
 - **10:45 SootopolisCity_Gym_1F**: 8/10. Badge 8 (Rain) from Juan was a fun, quick fight: the all-Grass team had clear type advantages and the boss team was strong but beatable. The Sky Pillar guardian trials gave the stretch a nice shape, and getting Waterfall, Dive and the Sootopolis finale felt like a real ending. What dragged: long walks between towns and wild Pokémon grinding for levels, plus the PC-swap system for a full team. What confused me: the Zarude encounter on Sky Pillar vanished when I threw a Master Ball, with no battle and no clear reason. The team felt powerful against bosses; Rillaboom, Gloom and Nuzleaf carried most fights.
+- **14:18 EverGrandeCity_HallOfFame**: 8/10. The monotype Grass run was satisfying: Grass types are strong enough to carry the Elite Four and Champion, and the Hall of Fame and credits played out cleanly. The Ever Grande gauntlet (rival May with a Scolipede/Golisopod team at level 62-64, then the Elite Four) is hard for a team around level 67-70 and felt like the real test. Wallace's team (Wailord, Tentacruel, Ludicolo, Whiscash, Milotic, Gyarados) went down easily to Grass moves, so the Champion was easier than the League before him. Sidney, Phoebe, Glacia and Drake were each beaten in one try by the auto policy. Two small things: the Hall of Fame sprite sequence is long to skip through with repeated A presses, and the tool had to press through several fanfares after the credits.
+- **14:19 LittlerootTown_BrendansHouse_2F**: 8/10. Best: the Grass-only team (Rillaboom, Lurantis, Breloom, Nuzleaf, Gloom, Roselia) felt strong from Ever Grande on, and the Champion's Water team fell fast to Grass moves. Worst: the rival May at Ever Grande (Golisopod, Scolipede, Ariados at level 62-64) was a real wall, and the League's room-to-room healing only comes from the bag. The team felt powerful against the Elite Four and Wallace, and the sprite and credits sequence after the Hall of Fame was long to skip.
 
 ## Screens and menus (3)
 
 ### grass-average-0-all54 (8 badges, playing)
 - **8:51 MossdeepCity_PokemonCenter_1F**: Pokémon summary screens (START > POKéMON > pick one > SUMMARY), pages INFO, SKILLS and BATTLE MOVES. The pages are clear in colour, but the first frame of INFO is dim and hard to read until it finishes fading in, and on SKILLS the stat values (SP.ATK 79, SP.DEF 120, SPEED 112) sit tight against the right edge of their boxes while the box beside them is empty. The message line on SKILLS showed a stray Japanese-looking string ("ラ79 120 112") instead of a name or a sentence. On BATTLE MOVES, "(START) RELEARN" is squeezed into the header bar with no spacing. Change: show the stat values with a little margin, one line of readable text under the stat block, and drop the stray string so the page reads like a modern card.
 
-### grass-average-2-all54 (8 badges, playing)
+### grass-average-2-all54 (8 badges, done)
 - **2:31 MauvilleCity_Gym**: Battle menu for the item list: the Super Potion/item choice has no party slot shown, so I had to know the party number by heart to use it mid-fight. Showing the target name (e.g. 'Nuzleaf') in the item submenu would make emergency healing clearer.
 - **6:50 FortreeCity_PokemonCenter_1F**: The party screen (opened from the Pokémon Center heal prompt, "Choose a POKéMON") is cramped: the HP bars are thin and grey, and the fainted status is a small red "FNT" tag next to a "0/113" number that is hard to read at a glance. Change: show the current/max HP as a clear number and bar in a brighter colour, and give the fainted state a full-width label so it reads at a glance.
 
@@ -87,7 +89,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **12:13 Underwater_Route129**: Where is the next legendary Pokemon (Kyogre/Groudon/Rayquaza) for the Victory Road gate: Weather Institute scientist mentions rain on Route 129 and diving at dark water, but the underwater area at Route 129 shows nothing.
 - **12:53 Route118**: Which legendary Pokémon is the third one needed for Victory Road, and where is it? Notes say Virizion and Kartana were caught; the Next line says 2 of 3 legends faced.
 
-### grass-average-2-all54 (8 badges, playing)
+### grass-average-2-all54 (8 badges, done)
 - **2:00 SlateportCity**: Where is Captain Stern to deliver the Devon goods parcel in Slateport? Dock says he went off somewhere; I checked the Shipyard, Dock, a scientist and a sailor.
 - **2:10 MauvilleCity_PokemonCenter_1F**: Mentor in Mauville Pokemon Center with TM for Wattson - which one? Just confirming the mentor step.
 - **7:21 MtChimney**: Next step says Team Magma hides on Jagged Pass below Mt Chimney, but I walked Jagged Pass and Mt Chimney's trainers and saw no Magma grunt; where exactly do they appear?

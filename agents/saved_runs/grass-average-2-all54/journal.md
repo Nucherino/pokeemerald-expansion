@@ -126,3 +126,19 @@
 - [12:40, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
 - [12:40, 8 badges, RustboroCity_PokemonCenter_1F] Gym rematches done: Wattson, Flannery (Lavaridge), Norman (Petalburg), Roxanne (Rustboro) = 4 of 4. Victory Road now open. Next: head to Ever Grande City / Victory Road and the League. Team: Rillaboom 68, Gloom 66, Roselia 64, Nuzleaf 64, Lurantis 60, Breloom 61. Bottle caps x4 picked up from rematches.
 - [12:51, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to WALLY_VR_1: SAWSBUCK_SPRING:57 GOGOAT:57 SINISTCHA_UNREMARKABLE:57 ARBOLIVA:57 GOURGEIST_AVERAGE:57 ROSERADE:59. Party: BRELOOM:61 GLOOM:67 ROSELIA:65 LURANTIS:61 RILLABOOM:68 NUZLEAF:65.
+- [13:05, 8 badges, EverGrandeCity_PokemonCenter_1F] [Ever Grande City PC] Beat WALLY_VR_1 on Victory Road, healed. Team: Rillaboom 69, Gloom 67, Roselia 65, Nuzleaf 65, Lurantis 62, Breloom 62. Next: stock up at league shop, then Pokemon League. Wild Decidueye Hisui fled/fainted (not caught, no balls).
+- [13:06, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [13:40, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to MAY_EVER_GRANDE: GOLISOPOD:62 LEDIAN:62 BEEDRILL:62 NINJASK:62 ARIADOS:62 SCOLIPEDE:64. Party: ROSELIA:69 BRELOOM:64 LURANTIS:66 NUZLEAF:67 RILLABOOM:72 GLOOM:69.
+- [13:45, 8 badges, EverGrandeCity_PokemonCenter_1F] [13:44, 8 badges, EverGrandeCity_PokemonCenter_1F] Healed after May loss at Ever Grande. Team: Rillaboom 72, Gloom 69, Roselia 69, Nuzleaf 67, Lurantis 66, Breloom 64. Next: stock up REVIVES/potions at league shop, then Pokemon League.
+- [13:58, 8 badges, EverGrandeCity_PokemonLeague_1F] [13:58, 8 badges, EverGrandeCity_PokemonLeague_1F] Beat rival MAY (Ever Grande, blocks League path) and healed. Bought 10 FULL_RESTORE, 10 MAX_POTION, 5 ULTRA_BALL. Next: Elite Four via Pokemon League.
+- [13:59, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: ROSELIA:69 BRELOOM:65 LURANTIS:67 NUZLEAF:68 RILLABOOM:73 GLOOM:70. Theirs: MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [14:01, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [14:02, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: ROSELIA:69 BRELOOM:65 LURANTIS:68 NUZLEAF:68 RILLABOOM:74 GLOOM:70. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [14:05, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [14:06, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: ROSELIA:69 BRELOOM:66 LURANTIS:69 NUZLEAF:68 RILLABOOM:74 GLOOM:71. Theirs: BEARTIC:61 DELIBIRD:61 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
+- [14:09, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [14:10, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: ROSELIA:70 BRELOOM:66 LURANTIS:69 NUZLEAF:69 RILLABOOM:75 GLOOM:71. Theirs: SHELGON:64 ALTARIA:64 DRAGONAIR:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69.
+- [14:14, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [14:15, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: ROSELIA:70 BRELOOM:67 LURANTIS:69 NUZLEAF:69 RILLABOOM:75 GLOOM:71. Theirs: WAILORD:68 TENTACRUEL:68 LUDICOLO:69 WHISCASH:70 MILOTIC:71 GYARADOS:74.
+- [14:18, 8 badges, EverGrandeCity_HallOfFame] [14:20, 8 badges, Hall of Fame] Beat WALLACE (auto, 11 turns) after Elite Four; Hall of Fame reached and credits rolling. Team at the end: Roselia 70, Breloom 67, Lurantis 69, Nuzleaf 69, Rillaboom 75, Gloom 71.
+- [14:19, 8 badges, LittlerootTown_BrendansHouse_2F] [14:20] RUN OVER: Hall of Fame reached with 8 badges, Elite Four and Champion Wallace beaten (auto). Run ends back at the title/continue save in Brendan's house.
