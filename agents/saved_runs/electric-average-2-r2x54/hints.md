@@ -1,2 +1,4 @@
 - [1:16, 1 badges, Route116] Team Aqua stole Devon's goods and I can't find the thief; Route 116 east and Verdanturf are blocked for me. Where do I go next?
 - [4:46, 5 badges, FortreeCity_PokemonCenter_1F] Winona's Fortree Gym team (Gligar L43 Ground/Flying immune to Electric, Hawlucha, Swablu, Tropius, Pelipper, Swellow). What is the best way to get past her with an all-Electric team: which Pokémon to train or catch, and which moves to teach?
+- [6:54, 7 badges, MossdeepCity_StevensHouse] Steven said to visit his home on Mossdeep island for a gift, but inside Steven's house in Mossdeep he only talks about the underwater cavern. Where is the gift, and where does the story go next after Team Magma and Team Aqua?
+- [7:23, 7 badges, Route128] Quest says dive on Route 126 into Sootopolis and find Wallace in the Cave of Origin; I can't find the Cave of Origin or Wallace from Sootopolis or Route 128 - where is the way?

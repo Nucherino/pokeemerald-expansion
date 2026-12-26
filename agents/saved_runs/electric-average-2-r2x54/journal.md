@@ -73,3 +73,8 @@
 - [6:32, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [6:32, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GALVANTULA:48 AMPHAROS:51 MANECTRIC:46 KILOWATTREL:47 BOLTUND:50 EMOLGA:48.
 - [6:33, 7 badges, MossdeepCity_PokemonCenter_1F] [6:35, 7 badges, MossdeepCity_PokemonCenter_1F] Won Mossdeep gym vs Tate&Liza on try 3 -> MIND BADGE + TM45 Calm Mind. Healed. Next: Team Magma raiding Space Center in Mossdeep (Steven upstairs), then Maxie. Electric team struggles with Psychic/Fairy; Calm Mind/Bulk Up/Facade options in TMs.
+- [6:43, 7 badges, MossdeepCity_PokemonCenter_1F] Space Center Mossdeep: helped Steven vs Maxie + Tabitha (double). Team Magma retreated. Steven says visit his home on Mossdeep island for a gift. Kilowattrel learned Discharge. Next: Steven's house, then Maxie's leftover / Victory Road / Sootopolis? Check state.
+- [6:53, 7 badges, SeafloorCavern_Room1] (auto) Caught: TOGEDEMARU:48. Party: EMOLGA:49 AMPHAROS:52 MANECTRIC:46 KILOWATTREL:48 BOLTUND:51 GALVANTULA:50.
+- [7:00, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:09, 7 badges, SeafloorCavern_Room1] (auto) Caught: RAICHU_ALOLA:49. Party: KILOWATTREL:50 AMPHAROS:54 MANECTRIC:48 EMOLGA:50 BOLTUND:52 GALVANTULA:51.
+- [7:14, 7 badges, Route128] [6:55, 7 badges] Seafloor Cavern: beat Archie (auto). Caught Togedemaru (in PC), Raichu-Alola (PC). Emolga learned Discharge, Manectric now Wild Charge (replaced Bite). Healed at Mossdeep PC. Steven's house has no gift (only talk). Next: Route 126 dive -> Sootopolis, Steven; Wallace at Cave of Origin; Rotom guardian on Route 110 (go to "guardian").

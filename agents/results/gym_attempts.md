@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 1 | 2.3 | 1.0 | 15.0 |
 | NORMAN | 3 | 2 | 1.7 | 2.0 | 15.7 |
 | WINONA | 3 | 1 | 1.7 | -0.7 | 10.0 |
-| TATE_AND_LIZA | 1 | 0 | 2.0 | 1.0 | 8.0 |
+| TATE_AND_LIZA | 3 | 2 | 1.3 | 1.3 | 6.3 |
 
 ## electric-average-0-r2x54
 
@@ -47,6 +47,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (-3 above; before: 9 wild, 0 trainers, 14 min)
   - EMOLGA:42 VOLBEAT:41 GALVANTULA:42 PIKACHU:40 TADBULB:38 MANECTRIC:40
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+0 above; before: 6 wild, 26 trainers, 89 min)
+  - EMOLGA:50 VOLBEAT:49 GALVANTULA:48 PIKACHU:46 MANECTRIC:45 AMPHAROS:44
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## electric-average-1-r2x54
 
@@ -77,6 +80,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+2 above; before: 4 wild, 32 trainers, 64 min)
   - LUXRAY:47 DEDENNE:43 PACHIRISU:41 BOLTUND:42 ZEBSTRIKA:40 PAWMO:40
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+3 above; before: 5 wild, 37 trainers, 90 min)
+  - PAWMOT:47 DEDENNE:48 BOLTUND:48 ZEBSTRIKA:46 LUXRAY:53 AMPHAROS:45
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## electric-average-2-r2x54
 
