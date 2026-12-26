@@ -20,10 +20,10 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE rematch | 3 | 3 | 1.0 | 7.0 | 0.0 |
 | NORMAN rematch | 3 | 3 | 1.0 | 7.3 | 0.7 |
 | SIDNEY | 3 | 3 | 2.3 | 5.0 | 12.3 |
-| PHOEBE | 3 | 1 | 2.0 | 3.3 | 0.0 |
-| GLACIA | 3 | 2 | 1.0 | 5.5 | 0.0 |
-| DRAKE | 1 | 1 | 1.0 | 3.0 | 0.0 |
-| WALLACE | 1 | 1 | 1.0 | 2.0 | 0.0 |
+| PHOEBE | 3 | 1 | 2.3 | 4.0 | 0.0 |
+| GLACIA | 3 | 2 | 1.3 | 6.7 | 0.0 |
+| DRAKE | 3 | 3 | 1.0 | 4.0 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 3.3 | 0.0 |
 | JUAN rematch | 1 | 1 | 1.0 | -1.0 | 0.0 |
 | BRAWLY rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
@@ -100,6 +100,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **GLACIA, try 1: won** (+6 above; before: 0 wild, 0 trainers, 3 min)
   - SNORLAX:71 LOPUNNY:73 GREEDENT:73 KANGASKHAN:68 SWELLOW:71 ZOROARK_HISUI:65
   - against DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE_MEGA:67
+- **DRAKE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - SNORLAX:71 LOPUNNY:73 GREEDENT:73 KANGASKHAN:68 SWELLOW:71 ZOROARK_HISUI:65
+  - against SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70
+- **WALLACE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - SNORLAX:71 LOPUNNY:73 GREEDENT:74 KANGASKHAN:69 SWELLOW:72 ZOROARK_HISUI:65
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71
 
 ## normal-average-1-all54
 
@@ -241,3 +247,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **SIDNEY, try 4: won** (+7 above; before: 0 wild, 0 trainers, 3 min)
   - URSARING:75 PERSIAN:71 SWELLOW:73 DUBWOOL:72 OINKOLOGNE_F:73 LOPUNNY:74
   - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL_MEGA:68
+- **PHOEBE, try 4: won** (+6 above; before: 0 wild, 0 trainers, 6 min)
+  - URSARING:75 PERSIAN:72 SWELLOW:73 DUBWOOL:72 OINKOLOGNE_F:73 LOPUNNY:75
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE_MEGA:69
+- **GLACIA, try 2: won** (+9 above; before: 0 wild, 0 trainers, 3 min)
+  - URSARING:76 PERSIAN:73 SWELLOW:73 DUBWOOL:73 OINKOLOGNE_F:74 LOPUNNY:75
+  - against DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE_MEGA:67
+- **DRAKE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - URSARING:76 PERSIAN:73 SWELLOW:73 DUBWOOL:73 OINKOLOGNE_F:74 LOPUNNY:75
+  - against SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70
+- **WALLACE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - URSARING:76 PERSIAN:73 SWELLOW:74 DUBWOOL:74 OINKOLOGNE_F:74 LOPUNNY:76
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71

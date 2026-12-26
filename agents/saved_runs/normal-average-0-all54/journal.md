@@ -126,3 +126,12 @@
 - [13:33, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
 - [13:34, 8 badges, EverGrandeCity_PhoebesRoom] Beat PHOEBE (Elite Four 2 of 4) turn by turn: Greedent Earthquake vs Sableye, Swellow Brave Bird KO'd Mismagius (Earthquake immune via Levitate), Lopunny Thunderbolt vs Drifblim, Kangaskhan Outrage vs Dusknoir, Snorlax Thunderbolt finished Mega Banette. Next: Glacia, Drake, Champion. Use Full Restore on confused/low mons.
 - [13:34, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: SNORLAX:70 LOPUNNY:72 GREEDENT:73 KANGASKHAN:68 SWELLOW:71 ZOROARK_HISUI:64. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE:67.
+- [13:37, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: SNORLAX:71 LOPUNNY:73 GREEDENT:73 KANGASKHAN:68 SWELLOW:71 ZOROARK_HISUI:65. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE_MEGA:67.
+- [13:37, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:37, 8 badges, EverGrandeCity_GlaciasRoom] [13:40] Beat GLACIA (Elite Four 3 of 4) with Lopunny Quick Attack finishing Glalie Mega after Greedent fell. Team fully healed. Next: Champion room (Wallace/Steven next in League).
+- [13:38, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: SNORLAX:71 LOPUNNY:73 GREEDENT:73 KANGASKHAN:68 SWELLOW:71 ZOROARK_HISUI:65. Theirs: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70.
+- [13:41, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:42, 8 badges, EverGrandeCity_DrakesRoom] [13:50] Beat DRAKE (Elite Four 4 of 4) on auto, 16 turns. Next: Champion (Steven/Wallace) in the Hall of Fame room. Heal before walking on.
+- [13:42, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: SNORLAX:71 LOPUNNY:73 GREEDENT:74 KANGASKHAN:69 SWELLOW:72 ZOROARK_HISUI:65. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71.
+- [13:46, 8 badges, LittlerootTown_BrendansHouse_2F] [13:46] Run goal reached: Hall of Fame done (Champion Wallace beaten on auto after Drake). Game saved; Continue returns to the bedroom at LittlerootTown. RUN OVER.
+- [13:46, 8 badges, LittlerootTown_BrendansHouse_2F] [13:46] Run goal reached: Hall of Fame done (Champion Wallace beaten on auto after Drake). Game saved; Continue returns to the bedroom at LittlerootTown. RUN OVER.
