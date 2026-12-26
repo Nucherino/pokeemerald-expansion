@@ -1,0 +1,1 @@
+- [10:05, 8 badges, CaveOfOrigin_1F] Quest log LEGENDS says one legendary rests in the Cave of Origin in Sootopolis City, but CaveOfOrigin_1F and B1F show no legend, and the B1F maze has no water or visible path onward. Where exactly is it?

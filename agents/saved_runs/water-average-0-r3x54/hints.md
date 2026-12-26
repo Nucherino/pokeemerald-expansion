@@ -1,0 +1,4 @@
+- [6:31, 6 badges, LilycoveCity] Team Aqua hides in the Lilycove cove; I cannot get my Pokemon onto the water there to Surf to their cave. Walking east into the cove water from the shore does nothing.
+- [9:05, 7 badges, SkyPillar_Top] Palkia appeared at the top of Sky Pillar (Route 131) and 'set off' without a battle when I walked up to it with the Master Ball; the quest now says the storm is not over, go back to Sootopolis. How do I get to fight/catch Palkia?
+- [9:34, 8 badges, CaveOfOrigin_B1F] Cave of Origin in Sootopolis (B1F) has no visible legendary and no route down to B2F on foot; where does the Cave of Origin legend wait and how do I reach it?
+- [10:46, 8 badges, ScorchedSlab] Quest log LEGENDS says one Regi-type legend sleeps in the ANCIENT TOMB on ROUTE 120 and the ruins are opened by diving on ROUTE 134. I found only Scorched Slab (one item ball, TM47, a small pool room) on Route 120. Where is the Ancient Tomb entrance and how do I open it?

@@ -1,0 +1,1 @@
+- [9:05, 7 badges, NewMauville_Entrance] NewMauville_Entrance door is locked, so the Eelektross trial inside (Sky Pillar trial 2) cannot be reached. How do I open it?
