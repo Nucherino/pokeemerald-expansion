@@ -2,14 +2,13 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Open (10)
+## Open (9)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [TLS-029](TLS-029-catch-throws-at-full-hp-or-not-at-all-af.md) | tools | `catch` throws at full HP, or not at all after a knock-out, without saying why it did not weaken | 8 | normal |  |
 | [TLS-031](TLS-031-buy-answers-bought-0-tmxx-for-0-when-you.md) | tools | `buy` answers 'Bought 0 TMxx for 0' when you already own the TM | 3 | small |  |
 | [TLS-032](TLS-032-state-gives-only-the-number-of-badges-so.md) | tools | `state` gives only the number of Badges, so new sessions think one is missing | 2 | small |  |
-| [BUG-009](BUG-009-after-the-hall-of-fame-one-save-slot-was.md) | bugs | After the Hall of Fame one save slot was damaged: 'The save file is corrupted' | 1 | hard |  |
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
 | [TLS-024](TLS-024-screens-py-the-status-screens-leave-a-po.md) | tools | screens.py: the status screens leave a Pokémon fainted, so two later pictures are wrong | 1 | small |  |
 | [TLS-033](TLS-033-go-interact-cannot-reach-a-trainer-who-w.md) | tools | `go`/`interact` cannot reach a trainer who walks a route (Magma Hideout) | 1 | normal |  |
@@ -17,7 +16,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-035](TLS-035-a-drawn-boss-fight-is-not-counted-as-a-l.md) | tools | A drawn boss fight is not counted as a loss in the run's books | 1 | small |  |
 | [TLS-036](TLS-036-heal-names-the-last-center-it-tried-not.md) | tools | heal names the last Center it tried, not the one it chose, when the way fails | 1 | small |  |
 
-## Done (66)
+## Done (67)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -69,6 +68,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BUG-006](archive/BUG-006-assert-screen-cannot-start-overworld-wil.md) | bugs | Assert screen 'cannot start overworld wild encounter' while surfing on Victory Road | 1 | normal |  |
 | [BUG-007](archive/BUG-007-norman-s-rematch-may-skip-its-once-a-day.md) | bugs | Norman's rematch may skip its once-a-day flag (read in the script, not played) | 1 | small |  |
 | [BUG-008](archive/BUG-008-the-hall-of-fame-freezes-with-an-egg-in.md) | bugs | The Hall of Fame freezes with an Egg in the party | 1 | small |  |
+| [BUG-009](archive/BUG-009-after-the-hall-of-fame-one-save-slot-was.md) | bugs | After the Hall of Fame one save slot was damaged: 'The save file is corrupted' | 1 | hard |  |
 | [DOC-001](archive/DOC-001-the-hack-s-code-in-its-own-folder-tables.md) | docs | The hack's code in its own folder, tables apart from rules | 1 | hard |  |
 | [SPR-001](archive/SPR-001-a-cooler-look-for-the-team-s-sprites-thr.md) | sprites | A cooler look for the team's sprites: three samples, the owner picks | 1 | normal | **yes** |
 | [SPR-002](archive/SPR-002-richer-colours-for-every-pokemon-by-one.md) | sprites | Richer colours for every Pokemon by one rule (the owner's pick B) | 1 | normal |  |
