@@ -61,3 +61,6 @@
 - [8:16, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [8:28, 6 badges, MagmaHideout_1F] (auto) Caught: PONYTA:39. Party: PYROAR:47 DARMANITAN_STANDARD:47 ORICORIO_BAILE:43 CENTISKORCH:49 BLAZIKEN:48 VULPIX:48.
 - [9:22, 6 badges, Route119] (auto) Caught: MAGMAR:42. Party: PYROAR:49 DARMANITAN_STANDARD:48 ORICORIO_BAILE:44 CENTISKORCH:50 BLAZIKEN:50 VULPIX:49.
+- [9:44, 6 badges, MossdeepCity_PokemonCenter_1F] [Lilycove->Mossdeep] Cleared Team Aqua hideout (Matt beaten). Boss went to sea cave (Surf from Lilycove/Mossdeep side). Healed in Mossdeep. Next: Mossdeep Gym (Twins, Psychic). Team: Pyroar L50, Darmanitan L49, Oricorio L45, Centiskorch L51, Blaziken L51, Vulpix L50.
+- [9:46, 6 badges, MossdeepCity_PokemonCenter_1F] [9:46, 6 badges, Mossdeep] Resumed run. Healed. Next: Mossdeep Gym twins (Tate and Liza, Psychic). Fire team Pyroar L51, Darmanitan L50, Oricorio L46, Centiskorch L51, Blaziken L51, Vulpix L50.
+- [9:59, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: PYROAR:52 DARMANITAN_STANDARD:51 ORICORIO_BAILE:47 CENTISKORCH:52 BLAZIKEN:52 VULPIX:51. Theirs: CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51.

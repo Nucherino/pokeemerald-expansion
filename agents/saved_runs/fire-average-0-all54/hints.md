@@ -1,3 +1,4 @@
 - [2:55, 3 badges, MeteorFalls_1F_1R] Lavaridge is blocked by two Magma grunts at Route 112 before the cable car, and Meteor Falls B1F and Fortree need Surf or Waterfall. What is the next story step after Mauville with 3 badges?
 - [6:48, 6 badges, MtChimney] Team Magma's hideout on Jagged Pass below Mt. Chimney: I cannot find where Team Magma is now, and the road to Mossdeep is blocked.
 - [7:13, 6 badges, LilycoveCity] Team Aqua's WAILMER blocks the water at (76,12) in Lilycove City and says to come back after Team Aqua's hideout; I can't find the hideout or a way past the Wailmer.
+- [8:34, 7 badges, Underwater_SeafloorCavern] In the Seafloor Cavern (Underwater_SeafloorCavern) after diving from Route 128, the tiny water area is blocked by a Team Aqua submarine (SUBMARINE EXPLORER 1) and walls; no way forward is shown. What is the next step to reach Archie / Team Aqua?
