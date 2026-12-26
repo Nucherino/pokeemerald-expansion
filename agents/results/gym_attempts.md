@@ -17,14 +17,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | JUAN | 3 | 2 | 2.3 | 2.7 | 11.3 |
 | FLANNERY rematch | 3 | 2 | 1.3 | 6.7 | 6.7 |
 | WATTSON rematch | 3 | 2 | 1.3 | 7.3 | 1.0 |
-| WINONA rematch | 1 | 0 | - | - | - |
-| NORMAN rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
-| ROXANNE rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
-| SIDNEY | 1 | 1 | 2.0 | 6.0 | 8.0 |
-| PHOEBE | 1 | 1 | 2.0 | 5.0 | 0.0 |
-| GLACIA | 1 | 0 | 2.0 | 4.0 | 0.0 |
-| DRAKE | 1 | 1 | 1.0 | 7.0 | 0.0 |
-| WALLACE | 1 | 1 | 1.0 | 5.0 | 0.0 |
+| WINONA rematch | 1 | 0 | 2.0 | 11.0 | 0.0 |
+| ROXANNE rematch | 2 | 1 | 1.5 | 9.0 | 0.0 |
+| NORMAN rematch | 2 | 2 | 1.0 | 7.5 | 2.5 |
+| SIDNEY | 2 | 2 | 1.5 | 5.5 | 7.0 |
+| PHOEBE | 2 | 2 | 1.5 | 4.5 | 0.0 |
+| GLACIA | 2 | 1 | 1.5 | 3.5 | 0.0 |
+| DRAKE | 2 | 2 | 1.0 | 6.0 | 0.0 |
+| WALLACE | 2 | 2 | 1.0 | 4.5 | 0.0 |
+| JUAN rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
 
 ## dark-average-0-r2x54
 
@@ -91,6 +92,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA rematch, try 1: lost** (+10 above; before: 0 wild, 0 trainers, 1 min)
   - SHARPEDO:56 HOUNDOOM:60 ZOROARK:59 THIEVUL:68 LIEPARD:62 MIGHTYENA:63
   - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **WINONA rematch, try 2: won** (+11 above; before: 0 wild, 0 trainers, 8 min)
+  - MIGHTYENA:64 HOUNDOOM:60 ZOROARK:59 THIEVUL:69 LIEPARD:62 SHARPEDO:56
+  - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **ROXANNE rematch, try 1: lost** (+11 above; before: 0 wild, 0 trainers, 3 min)
+  - MIGHTYENA:64 HOUNDOOM:60 ZOROARK:59 THIEVUL:69 LIEPARD:63 SHARPEDO:56
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **ROXANNE rematch, try 2: won** (+12 above; before: 0 wild, 0 trainers, 4 min)
+  - MIGHTYENA:65 HOUNDOOM:61 ZOROARK:61 THIEVUL:70 LIEPARD:63 SHARPEDO:57
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
 
 ## dark-average-1-r2x54
 
@@ -208,3 +218,24 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
   - LIEPARD:59 THIEVUL:65 SKUNTANK:60 DRAPION:58 SCRAFTY:63 GRENINJA:60
   - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **NORMAN rematch, try 1: won** (+9 above; before: 5 wild, 3 trainers, 15 min)
+  - DRAPION:59 THIEVUL:67 SKUNTANK:61 GRENINJA:61 SCRAFTY:64 LIEPARD:60
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **JUAN rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 3 min)
+  - DRAPION:59 THIEVUL:67 SKUNTANK:62 GRENINJA:61 SCRAFTY:65 LIEPARD:61
+  - against CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **SIDNEY, try 1: won** (+5 above; before: 6 wild, 17 trainers, 45 min)
+  - DRAPION:62 THIEVUL:73 SKUNTANK:69 SCRAFTY:71 LIEPARD:67 GRENINJA:66
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - DRAPION:62 THIEVUL:73 SKUNTANK:69 SCRAFTY:72 LIEPARD:68 GRENINJA:66
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - DRAPION:62 THIEVUL:74 SKUNTANK:70 SCRAFTY:72 LIEPARD:68 GRENINJA:67
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - DRAPION:63 THIEVUL:74 SKUNTANK:71 SCRAFTY:73 LIEPARD:69 GRENINJA:67
+  - against SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69
+- **WALLACE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - DRAPION:63 THIEVUL:75 SKUNTANK:71 SCRAFTY:73 LIEPARD:70 GRENINJA:68
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71
