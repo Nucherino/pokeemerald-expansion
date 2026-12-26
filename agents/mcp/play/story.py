@@ -266,6 +266,7 @@ def story(g: Game) -> str:
                     "(on land a cave mouth, at sea a dark patch to DIVE into); inside, a boss fights you before the legendary: in the last room walk along "
                     "its bottom row (go(to=\"TerraCave_End 17,26\"), or go(to=\"MarineCave_End 9,26\")), the legendary wakes as you pass. " + weather +
                     "Surf and Dive work with the Badges alone, for a team of any type: no Pokémon has to learn them (the HMs can't be taught and are not needed). "
+                    "(Three more sleep in the sealed ruins; the quest log's LEGENDS entry says how their doors open, but go has no route into the Sealed Chamber.) "
                     "Two Team Magma or Aqua grunts stand at each of the six spots (Lv48-54): fight them, they are the experience for the League. "
                     + ("(2) The four Gym Leader rematches are won: nothing more to do there." if vouch >= 4 else
                        f"(2) Win four Gym Leader rematches: {vouch} of 4 so far. Go into a Gym you have beaten, go(to=\"<the Leader>\"), `interact`, answer Yes "
@@ -357,7 +358,8 @@ def next_step(g: Game) -> str:
     if badges == 8 and clear:
         return champion
     names = {"badges": badges, "trials": var(0x9B), "type": 0, "TYPE_NONE": -1, "VAR_SOOTOPOLIS_CITY_STATE": 0x405E, "VAR_PETALBURG_CITY_STATE": 0x4057, "VAR_MOSSDEEP_CITY_STATE": 0x405D,
-             "VAR_SKY_PILLAR_STATE": 0x40CA, "FLAG_SYS_POKEDEX_GET": 0x861, "FLAG_VISITED_DEWFORD_TOWN": 0x871, "FlagGet": g.flag, "VarGet": var} | FLAG_IDS
+             "VAR_SKY_PILLAR_STATE": 0x40CA, "FLAG_SYS_POKEDEX_GET": 0x861, "FLAG_VISITED_DEWFORD_TOWN": 0x871, "FlagGet": g.flag, "VarGet": var,
+             "IsInSeafloorCavern": lambda: here.startswith("SeafloorCavern_")} | FLAG_IDS
     for test, text in NEXT_STEPS:
         if eval(test, {"__builtins__": {}}, names):
             site = trial(g) if "{STR_VAR_3}" in text else None
