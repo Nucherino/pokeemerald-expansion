@@ -10,9 +10,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 2 | 1.3 | 5.7 | 43.7 |
 | BRAWLY | 3 | 3 | 1.0 | 2.3 | 3.0 |
 | WATTSON | 3 | 1 | 1.7 | 3.3 | 14.7 |
-| FLANNERY | 3 | 1 | 2.0 | 0.5 | 9.0 |
-| NORMAN | 2 | 1 | 1.0 | 0.0 | 0.0 |
-| WINONA | 1 | 0 | - | - | - |
+| FLANNERY | 3 | 1 | 2.3 | 1.0 | 15.0 |
+| NORMAN | 3 | 2 | 1.7 | 2.0 | 15.7 |
+| WINONA | 3 | 1 | 1.5 | 0.5 | 9.5 |
 
 ## electric-average-0-r2x54
 
@@ -34,6 +34,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 2: lost** (+0 above; before: 0 wild, 0 trainers, 2 min)
   - PIKACHU:33 JOLTIK:33 EMOLGA:33 MANECTRIC:32 TADBULB:29 VOLBEAT:30
   - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 3: won** (+2 above; before: 22 wild, 3 trainers, 32 min)
+  - TADBULB:32 JOLTIK:35 EMOLGA:35 MANECTRIC:34 PIKACHU:35 VOLBEAT:32
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+1 above; before: 0 wild, 3 trainers, 5 min)
+  - MANECTRIC:34 JOLTIK:35 EMOLGA:36 VOLBEAT:33 PIKACHU:35 TADBULB:32
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: lost** (-4 above; before: 2 wild, 33 trainers, 53 min)
+  - VOLBEAT:39 GALVANTULA:40 EMOLGA:41 PIKACHU:39 TADBULB:36 MANECTRIC:39
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## electric-average-1-r2x54
 
@@ -58,6 +67,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 2: lost** (+2 above; before: 31 wild, 2 trainers, 49 min)
   - LUXRAY:37 JOLTIK:34 DEDENNE:36 PACHIRISU:33 BOLTUND:32 ZEBSTRIKA:32
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 3: won** (+5 above; before: 16 wild, 0 trainers, 17 min)
+  - LUXRAY:40 DEDENNE:38 PACHIRISU:35 BOLTUND:35 ZEBSTRIKA:34 PAWMO:34
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (+2 above; before: 4 wild, 32 trainers, 64 min)
+  - LUXRAY:47 DEDENNE:43 PACHIRISU:41 BOLTUND:42 ZEBSTRIKA:40 PAWMO:40
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## electric-average-2-r2x54
 
@@ -87,4 +102,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
 - **WINONA, try 1: lost** (-4 above; before: 2 wild, 23 trainers, 45 min)
   - AMPHAROS:41 GALVANTULA:38 MANECTRIC:36 KILOWATTREL:38 BOLTUND:39 EMOLGA:39
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 2: won** (-1 above; before: 13 wild, 9 trainers, 25 min)
+  - EMOLGA:41 AMPHAROS:44 MANECTRIC:38 KILOWATTREL:40 BOLTUND:41 GALVANTULA:40
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45

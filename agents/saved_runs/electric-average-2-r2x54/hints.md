@@ -1,1 +1,2 @@
 - [1:16, 1 badges, Route116] Team Aqua stole Devon's goods and I can't find the thief; Route 116 east and Verdanturf are blocked for me. Where do I go next?
+- [4:46, 5 badges, FortreeCity_PokemonCenter_1F] Winona's Fortree Gym team (Gligar L43 Ground/Flying immune to Electric, Hawlucha, Swablu, Tropius, Pelipper, Swellow). What is the best way to get past her with an all-Electric team: which Pokémon to train or catch, and which moves to teach?

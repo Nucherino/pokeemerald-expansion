@@ -1,1 +1,2 @@
 - [1:33, 1 badges, RusturfTunnel] Rusturf Tunnel east end is blocked by two breakable rocks at (24,4)-(24,5) with no way around, and the story says chase Team Aqua east along Route 116 to Verdanturf. Is there another way past, or is Rock Smash (Badge 3) required here?
+- [5:34, 5 badges, Route119] Fortree Gym is blocked by something unseen; the quest says STEVEN on Route 120 can help. What do I need to do?
