@@ -1,0 +1,4 @@
+- [8:05, 7 badges, Underwater_SeafloorCavern] Seafloor Cavern underwater: after diving on Route 128 I reached a tiny underwater pocket with the stolen submarine hull and no one to talk to; where does the story go next?
+- [8:19, 7 badges, SootopolisCity] After the Rayquaza scene at Sootopolis, where is the Cave of Origin entrance to find Wallace, and how is it reached (surf or dive)?
+- [8:25, 7 badges, SootopolisCity] Next says dive on Route 126 into Sootopolis City and find Wallace in the Cave of Origin, but Sootopolis is flooded and the Gym door is shut; I can't find the way to the Cave of Origin.
+- [9:11, 8 badges, CaveOfOrigin_1F] Legends quest says one legend rests in the Cave of Origin, but in CaveOfOrigin_B1F and 1F I see no legendary Pokemon to fight; where is Groudon and how do I reach it?
