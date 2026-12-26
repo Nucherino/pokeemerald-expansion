@@ -54,3 +54,13 @@
 - [5:39, 6 badges, Route121] (auto) Caught: TOXTRICITY_AMPED:42. Party: ARBOK:45 VENUSAUR:46 ARBOK:44 VENOMOTH:44 GRAFAIAI:46 NIDORINA:47.
 - [5:45, 6 badges, MtPyre_Summit] [5:46, 6 badges, MtPyre_Summit] Got Magma Emblem from Archie (Red Orb taken by Archie). Caught TOXTRICITY_AMPED (in PC box1). Next: cable car on Mt Chimney, Jagged Pass, Magma hideout; Mossdeep sea route blocked by Team Aqua WAILMER at Lilycove.
 - [5:49, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:02, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ARBOK:50 VENUSAUR:51 ARBOK:48 GRAFAIAI:49 VENOMOTH:47 NIDORINA:50. Theirs: CHIMECHO:46 GIRAFARIG:46 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51.
+- [7:04, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:04, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: ARBOK:51 VENUSAUR:52 ARBOK:48 GRAFAIAI:50 VENOMOTH:48 NIDORINA:51.
+- [7:05, 7 badges, MossdeepCity_Gym] [Mossdeep] MIND BADGE (7th? no: 7 badges now) won vs TATE&LIZA (auto, 10 turns). Got TM45 Calm Mind. Next story: Janine's message - guardian Toxicroak at Petalburg Woods (Route 104) guards something; beat or catch it.
+- [7:05, 7 badges, MossdeepCity_PokemonCenter_1F] [Mossdeep, 7 badges] MIND BADGE won vs Tate&Liza (auto). TM45 Calm Mind got. Next: Team Magma raiding Mossdeep Space Center (Steven upstairs, Maxie). Then Toxicroak guardian at Petalburg Woods per Janine's message.
+- [7:14, 7 badges, MossdeepCity_StevensHouse] [Mossdeep, 7 badges, 7:14] MIND badge won (auto). Team Magma at Space Center beaten with Steven (Maxie gave up). Got HM08 Dive from Steven. Next: dive on Route 128 to Seafloor Cavern (Team Aqua). Then Petalburg Woods Toxicroak guardian (Janine msg). Team all healthy L49-53.
+- [7:19, 7 badges, Route127] (auto) Caught: DRAGALGE:49. Party: ARBOK:53 VENUSAUR:53 ARBOK:49 GRAFAIAI:50 VENOMOTH:49 NIDORINA:51.
+- [7:25, 7 badges, SeafloorCavern_Room1] (auto) Caught: NIDORINO:49. Party: ARBOK:53 VENUSAUR:53 ARBOK:50 GRAFAIAI:51 VENOMOTH:49 NIDORINA:52.
+- [7:26, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:45, 7 badges, CaveOfOrigin_B1F] [7:50, 7 badges] Seafloor Cavern/Archie done, Sootopolis: Janine gave TM66 Energy Ball (taught to Venusaur). Steven + Wallace done (Sky Pillar). Need 3 guardian trials before Sky Pillar; first Toxicroak at Petalburg Woods (go to 'guardian'). Sootopolis Gym shut until Kyogre/Groudon calmed.

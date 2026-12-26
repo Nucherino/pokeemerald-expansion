@@ -13,6 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 1 | 2.0 | 2.3 | 21.7 |
 | NORMAN | 3 | 2 | 1.3 | 3.0 | 26.0 |
 | WINONA | 3 | 2 | 1.3 | -2.3 | 4.7 |
+| TATE_AND_LIZA | 3 | 1 | 2.0 | 0.3 | 14.3 |
 
 ## poison-average-0-r2x54
 
@@ -43,6 +44,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+0 above; before: 10 wild, 30 trainers, 55 min)
   - GRAFAIAI:44 VENUSAUR:45 ARBOK:43 VENOMOTH:42 ARBOK:42 NIDORINA:45
   - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+0 above; before: 7 wild, 27 trainers, 98 min)
+  - ARBOK:50 VENUSAUR:51 ARBOK:48 GRAFAIAI:49 VENOMOTH:47 NIDORINA:50
+  - against CHIMECHO:46 GIRAFARIG:46 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
 
 ## poison-average-1-r2x54
 
@@ -73,6 +77,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (-2 above; before: 0 wild, 0 trainers, 5 min)
   - VENOMOTH:41 SCOLIPEDE:41 DUSTOX:40 ARBOK:43 NIDORINA:41 NIDORINO:41
   - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: lost** (-2 above; before: 6 wild, 28 trainers, 71 min)
+  - VENOMOTH:49 SCOLIPEDE:48 ARBOK:49 DUSTOX:46 DRAGALGE:45 TOXTRICITY_LOW_KEY:45
+  - against CHIMECHO:46 GIRAFARIG:46 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **TATE_AND_LIZA, try 2: won** (+1 above; before: 6 wild, 10 trainers, 22 min)
+  - ARBOK:52 SCOLIPEDE:50 VENOMOTH:50 DUSTOX:48 DRAGALGE:47 TOXTRICITY_LOW_KEY:46
+  - against CHIMECHO:46 GIRAFARIG:46 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
 
 ## poison-average-2-r2x54
 
@@ -97,3 +107,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-5 above; before: 1 wild, 17 trainers, 34 min)
   - TOXICROAK:38 NIDORINA:40 FOONGUS:36 ARBOK:38 ARBOK:39 CROBAT:40
   - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: lost** (-3 above; before: 15 wild, 38 trainers, 130 min)
+  - ARBOK:48 NIDORINA:48 AMOONGUSS:44 TOXTRICITY_AMPED:41 TOXICROAK:45 CROBAT:48
+  - against CHIMECHO:46 GIRAFARIG:46 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **TATE_AND_LIZA, try 2: lost** (-2 above; before: 5 wild, 6 trainers, 16 min)
+  - ARBOK:49 NIDORINA:49 AMOONGUSS:47 TOXICROAK:47 CROBAT:49 DRAGALGE:43
+  - against CHIMECHO:46 GIRAFARIG:46 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **TATE_AND_LIZA, try 3: won** (+0 above; before: 4 wild, 6 trainers, 16 min)
+  - ARBOK:51 NIDORINA:49 AMOONGUSS:48 TOXICROAK:47 CROBAT:50 QWILFISH:42
+  - against CHIMECHO:46 GIRAFARIG:46 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51

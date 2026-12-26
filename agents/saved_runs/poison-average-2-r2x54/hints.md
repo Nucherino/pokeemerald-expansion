@@ -1,1 +1,2 @@
 - [3:59, 4 badges, PetalburgCity_Gym] Petalburg Gym: NORMAN is not reachable on foot from the Gym entrance; the quest says 'Your father's GYM is in PETALBURG'. Unclear what story step opens the road to Norman.
+- [6:43, 6 badges, Route124] Team Aqua's boss fled to a cave under the sea after Slateport; the quest says to surf to its cave from Lilycove, but I can't find the cave entrance on Route 124 (only a Dive spot, which needs Badge 7).

@@ -1,1 +1,3 @@
 - [1:03, 1 badges, Route116] After Team Aqua stole Devon's goods on Route 116, I cannot find the thief to chase: where exactly does the story send me next on Route 116?
+- [7:24, 7 badges, Underwater_SeafloorCavern] In Seafloor Cavern (reached by diving on Route 128) I only see a dead-end room with the stolen submarine hull; not sure where Team Aqua's plot goes next.
+- [7:44, 7 badges, SootopolisCity_PokemonCenter_1F] In Sootopolis City, the Cave of Origin and Wallace are not reachable by walking or surfing from the Pokémon Center; I'm not sure which way to go.
