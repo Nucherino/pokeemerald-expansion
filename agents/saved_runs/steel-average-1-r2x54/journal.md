@@ -72,3 +72,6 @@
 - [7:47, 7 badges, NewMauville_Entrance] (auto) Caught: ARON:31. Party: KINGAMBIT:57 SKARMORY:49 KINGAMBIT:53 KINGAMBIT:52 BRONZONG:51 DOUBLADE:51.
 - [7:49, 7 badges, NewMauville_Entrance] (auto) Caught: COPPERAJAH:49. Party: KINGAMBIT:57 SKARMORY:49 KINGAMBIT:53 KINGAMBIT:53 BRONZONG:51 DOUBLADE:51.
 - [7:54, 7 badges, NewMauville_Entrance] (auto) Caught: DUGTRIO_ALOLA:49. Party: KINGAMBIT:57 SKARMORY:49 KINGAMBIT:53 KINGAMBIT:53 BRONZONG:51 DOUBLADE:51.
+- [8:07, 7 badges, NewMauville_Entrance] Taking over the run at NewMauville_Entrance, 7 badges, play time 8:07. Party: Kingambit L59, Skarmory L50, Kingambit L54 x2, Bronzong L52, Doublade L53. Next: trial 2 Aggron in NewMauville_Inside, then trial 3 guard; Sky Pillar.
+- [8:09, 7 badges, NewMauville_Entrance] (auto) Caught: MAGNEMITE:29. Party: KINGAMBIT:59 SKARMORY:50 KINGAMBIT:54 KINGAMBIT:54 BRONZONG:53 DOUBLADE:53.
+- [8:12, 7 badges, NewMauville_Entrance] (auto) Caught: TOGEDEMARU:49. Party: DOUBLADE:53 SKARMORY:51 KINGAMBIT:55 KINGAMBIT:54 BRONZONG:53 KINGAMBIT:59.
