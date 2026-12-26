@@ -13,6 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 0 | 2.7 | -0.3 | 18.0 |
 | NORMAN | 3 | 0 | 2.3 | 1.3 | 27.7 |
 | WINONA | 3 | 3 | 1.0 | -1.3 | 7.3 |
+| TATE_AND_LIZA | 2 | 2 | 1.0 | 2.0 | 5.5 |
 
 ## ice-average-0-all54
 
@@ -43,6 +44,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-3 above; before: 7 wild, 43 trainers, 86 min)
   - MINUN:42 SNOVER:37 AVALUGG:39 BEARTIC:39 GLALIE:42 ABOMASNOW:40
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+0 above; before: 6 wild, 52 trainers, 101 min)
+  - GLALIE:51 ABOMASNOW:46 AVALUGG:48 BEARTIC:48 ABOMASNOW:48 MINUN:49
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
 
 ## ice-average-1-all54
 
@@ -115,3 +119,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+0 above; before: 5 wild, 32 trainers, 63 min)
   - WALREIN:45 BEARTIC:43 VANILLISH:38 BEARTIC:42 BEARTIC:41 GLACEON:42
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+4 above; before: 5 wild, 44 trainers, 96 min)
+  - WALREIN:55 BEARTIC:50 VANILLUXE:45 BEARTIC:49 BEARTIC:49 GLACEON:48
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51

@@ -72,3 +72,5 @@
 - [7:48, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [7:48, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ABOMASNOW:41 FURRET:44 VANILLUXE:40 BEARTIC:45 GLACEON:42 PILOSWINE:45.
 - [7:49, 6 badges, FortreeCity_Gym] [7:50, 6 badges, FortreeCity_Gym] BADGE 6 (FEATHER) won vs Winona: Abomasnow, then Beartic sweeps (Blizzard/Icicle Crash). Got TM92 Brave Bird. Vanillish evolved to Vanilluxe. Reviews & UI filed. Next: Mossdeep Gym (Tate & Liza, Psychic), then Sootopolis.
+- [8:27, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [8:57, 6 badges, LilycoveCity_PokemonCenter_1F] [8:30, 6 badges, LilycoveCity_PokemonCenter_1F] Beat Aqua Hideout B2F (Matt, Muk). Healed. Next: go to the Lilycove cove (Aqua cave, Surf) to chase Archie, then Mossdeep Gym (Tate & Liza).
