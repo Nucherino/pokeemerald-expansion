@@ -51,3 +51,13 @@
 - [5:03, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45. Party: URSARING:41 LINOONE:38 DUBWOOL:37 SWELLOW:38 STARAPTOR:38 LOPUNNY:38.
 - [5:04, 5 badges, Route120] (auto) Caught: GREEDENT:34. Party: URSARING:41 LINOONE:38 DUBWOOL:37 SWELLOW:38 STARAPTOR:38 LOPUNNY:38.
 - [5:11, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: LOPUNNY:39 LINOONE:39 DUBWOOL:38 SWELLOW:39 STARAPTOR:39 URSARING:42. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:17, 5 badges, FortreeCity_PokemonCenter_1F] Took over at 5:16 play time. 5 badges. Lost twice to Winona (Dodrio43, Skarmory43, Swablu41, Tropius41, Pelipper42, Swellow45). Team ~L38-42. Plan: heal, train on Route 120 to ~L43+, then retry Winona. Have Ursaring L42 best; Volt Switch (TM41) and Rock Tomb (TM06) are useful vs her flyers.
+- [5:27, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: STARAPTOR:40 LINOONE:40 DUBWOOL:39 SWELLOW:40 LOPUNNY:41 URSARING:43. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:33, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: STARAPTOR:40 LINOONE:41 DUBWOOL:40 SWELLOW:41 LOPUNNY:41 URSARING:43. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:33, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:33, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: STARAPTOR:40 LINOONE:41 DUBWOOL:40 SWELLOW:41 LOPUNNY:41 URSARING:43.
+- [5:34, 6 badges, FortreeCity_Gym] [5:35, 6 badges, FortreeCity_Gym] Beat Winona on auto (try 3) with Staraptor/Linoone/Dubwool/Swellow/Lopunny/Ursaring ~L40-43. Got Feather Badge + TM92 Brave Bird. Next: Mt. Pyre/Sootopolis path, Wally/Rustboro etc per quest log. Heal before next fight.
+- [5:38, 6 badges, Route120] (auto) Caught: KOMALA:39. Party: STARAPTOR:41 LINOONE:41 DUBWOOL:40 SWELLOW:41 LOPUNNY:42 URSARING:44.
+- [5:47, 6 badges, MtPyre_1F] (auto) Caught: BRAVIARY:40. Party: URSARING:45 LINOONE:42 DUBWOOL:41 SWELLOW:42 LOPUNNY:43 STARAPTOR:42.
+- [6:03, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:24, 6 badges, LavaridgeTown_PokemonCenter_1F] [6:25, 6 badges, MagmaHideout_4F] Beat Maxie (Mightyena38, Weezing38, Crobat39, Camerupt40) after Tabitha. Party L40-47, Ursaring L47 best. Used Revives/Hyper potions in hideout. Next: check quest log, probably Aqua hideout / Mossdeep.

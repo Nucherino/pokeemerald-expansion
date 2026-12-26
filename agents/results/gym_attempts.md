@@ -12,7 +12,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 3 | 1.0 | 2.3 | 13.3 |
 | FLANNERY | 3 | 2 | 1.3 | -2.3 | 4.7 |
 | NORMAN | 3 | 2 | 2.0 | 1.3 | 3.7 |
-| WINONA | 2 | 1 | 1.0 | -2.0 | 5.0 |
+| WINONA | 3 | 2 | 1.3 | -2.0 | 8.3 |
+| TATE_AND_LIZA | 1 | 1 | 1.0 | -1.0 | 2.0 |
 
 ## normal-average-0-r2x54
 
@@ -46,6 +47,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 4: won** (+2 above; before: 5 wild, 0 trainers, 8 min)
   - DUBWOOL:36 LOUDRED:33 OINKOLOGNE_F:34 LOPUNNY:35 SNORLAX:34 STARAVIA:34
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-2 above; before: 9 wild, 42 trainers, 116 min)
+  - DUBWOOL:43 EXPLOUD:40 OINKOLOGNE_F:40 LOPUNNY:42 SNORLAX:42 STARAPTOR:40
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## normal-average-1-r2x54
 
@@ -67,6 +71,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-2 above; before: 5 wild, 32 trainers, 68 min)
   - DUBWOOL:38 SWELLOW:41 BUNEARY:41 STOUTLAND:43 DUBWOOL:40 FURFROU_NATURAL:40
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (-1 above; before: 2 wild, 35 trainers, 78 min)
+  - FURFROU_NATURAL:46 SWELLOW:48 LOPUNNY:46 STOUTLAND:49 DUBWOOL:46 DUBWOOL:45
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## normal-average-2-r2x54
 
@@ -90,4 +97,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 - **WINONA, try 1: lost** (-5 above; before: 6 wild, 19 trainers, 45 min)
   - URSARING:40 LINOONE:38 DUBWOOL:37 SWELLOW:38 STARAPTOR:37 LOPUNNY:38
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 2: won** (-2 above; before: 5 wild, 8 trainers, 29 min)
+  - STARAPTOR:40 LINOONE:41 DUBWOOL:40 SWELLOW:41 LOPUNNY:41 URSARING:43
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45

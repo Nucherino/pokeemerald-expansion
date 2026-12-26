@@ -51,3 +51,12 @@
 - [4:26, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: DUBWOOL:36 LOUDRED:34 OINKOLOGNE_F:34 LOPUNNY:36 SNORLAX:34 STARAPTOR:34.
 - [4:28, 5 badges, PetalburgCity_PokemonCenter_1F] [4:28, 5 badges, PetalburgCity] Badge 5 BALANCE (Norman) won in auto attempt 4 plus manual finish. Got TM34 Facade, HM03 Surf, Vs Seeker. Team: Dubwool 36, Loudred 34, Oinkologne 34, Lopunny 36, Snorlax 34, Staraptor 34 (Staravia evolved). Next: Route 119 Team Aqua at Weather Institute; Route 117 Furfrou guardian (Whitney's totem quest). Hint: 6-badge era needs more levels.
 - [5:18, 5 badges, Route119] (auto) Caught: PERSIAN:34. Party: STARAPTOR:37 LOUDRED:37 OINKOLOGNE_F:36 LOPUNNY:38 DUBWOOL:39 SNORLAX:37.
+- [6:07, 5 badges, Route120] (auto) Caught: KECLEON:30. Party: STARAPTOR:39 LOUDRED:39 OINKOLOGNE_F:39 LOPUNNY:41 SNORLAX:41 DUBWOOL:42.
+- [6:08, 5 badges, FortreeCity_PokemonCenter_1F] Badge 5 done. Got HM02 Fly (from May), Devon Scope (Steven), Kecleon caught (in PC), Castform gift in PC. Healed in Fortree. Next: Fortree Gym (Winona). Team: Staraptor39 Loudred39 Oinkologne39 Lopunny41 Snorlax41 Dubwool42. Lesson: wild Stoutland/Kecleon KO'd easily by Snorlax; catch with weakening via Dubwool tackle worked.
+- [6:22, 5 badges, FortreeCity_PokemonCenter_1F] [6:22, 5 badges, FortreeCity_Gym] Taking over run. Team: Dubwool43 Explould40 Oinkologne40 Lopunny42 Snorlax42 Staraptor40. Healed. Next: challenge Winona (Fortree Gym), she is Flying-type.
+- [6:23, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DUBWOOL:43 EXPLOUD:40 OINKOLOGNE_F:40 LOPUNNY:42 SNORLAX:42 STARAPTOR:40. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [6:29, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:29, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DUBWOOL:44 EXPLOUD:40 OINKOLOGNE_F:41 LOPUNNY:43 SNORLAX:43 STARAPTOR:41.
+- [6:30, 6 badges, FortreeCity_PokemonCenter_1F] [6:30, 6 badges, FortreeCity_Gym] Took over run. Won Badge 6 (Feather, Winona). Team: Dubwool44 Explould40 Oinkologne41 Lopunny43 Snorlax43 Staraptor41. Next: Mt. Pyre summit (Route 122), then Mossdeep via Surf.
+- [6:49, 6 badges, Route121] (auto) Caught: STOUTLAND:41. Party: SNORLAX:45 EXPLOUD:43 OINKOLOGNE_F:43 LOPUNNY:45 STARAPTOR:44 DUBWOOL:44.
+- [7:05, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

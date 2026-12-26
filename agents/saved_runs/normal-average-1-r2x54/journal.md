@@ -40,3 +40,14 @@
 - [3:38, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: FURFROU_NATURAL:34 SWELLOW:35 DUBWOOL:33 BUNEARY:34 DUBWOOL:34 STOUTLAND:37.
 - [3:39, 5 badges, PetalburgCity_WallysHouse] [3:45, 5 badges, WallysHouse] Badge 5 (Balance, Norman) won with auto. Got HM03 Surf, TM34 Facade, Vs Seeker. Next: Rustboro? Check quest line; Surf route to Dewford/Slateport/Victory Road etc.
 - [4:20, 5 badges, Route119] [4:20, 5 badges, Route119 WeatherInst] Beat Team Aqua at Weather Institute (Shelly). Got Castform (in PC box1; Normal-type base). Next: Fortree Gym (Winona), then Mt Pyre/Team Magma stuff done? Check state.
+- [4:47, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DUBWOOL:38 SWELLOW:41 BUNEARY:41 STOUTLAND:43 DUBWOOL:40 FURFROU_NATURAL:40. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [4:52, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:52, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DUBWOOL:38 SWELLOW:42 BUNEARY:41 STOUTLAND:44 DUBWOOL:41 FURFROU_NATURAL:41.
+- [4:53, 6 badges, FortreeCity_Gym] [Fortree] Won Feather Badge (6 badges: Stone, Knuckle, Dynamo, Heat, Balance, Feather) vs Winona with auto; got TM92 Brave Bird. Healed at Fortree PC first. Team: Dubwool L38, Swellow L41, Buneary L41, Stoutland L43, Dubwool L40, Furfrou L40. Next: Mauville/Victory Road route; check state for the quest line.
+- [5:16, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:20, 6 badges, MagmaHideout_2F_1R] (auto) Caught: CYCLIZAR:41. Party: FURFROU_NATURAL:43 SWELLOW:44 BUNEARY:43 DUBWOOL:43 STOUTLAND:46 DUBWOOL:41.
+- [5:37, 6 badges, LavaridgeTown_PokemonCenter_1F] [Lavaridge 5:37] Badge 6 Feather (Winona) done. Mt Pyre summit: Archie gave MAGMA EMBLEM. Magma Hideout (Jagged Pass) cleared: Tabitha + Maxie beaten (auto, many fainted). Caught CYCLIZAR (Dragon/Normal, in PC box1). Buneary evolved to LOPUNNY. Next: Captain Stern at Slateport harbor (sea to Mossdeep). Team: Furfrou L44, Swellow L45, Lopunny L44, Dubwool L43, Stoutland L47, Dubwool L42.
+- [6:11, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: FURFROU_NATURAL:46 SWELLOW:48 LOPUNNY:46 STOUTLAND:49 DUBWOOL:46 DUBWOOL:45. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:16, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:16, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: FURFROU_NATURAL:47 SWELLOW:48 LOPUNNY:47 STOUTLAND:51 DUBWOOL:48 DUBWOOL:45.
+- [6:16, 7 badges, MossdeepCity_Gym] [Mossdeep 6:30] Badge 7 Mind (Tate&Liza) won with auto. Got TM45 Calm Mind. Next: Whitney's call: Kangaskhan guardian on Route 120 (trial). Surf/Dive open. Team Aqua boss went undersea (Lilycove cove / sea).
