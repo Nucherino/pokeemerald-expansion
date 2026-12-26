@@ -1,8 +1,8 @@
-# Agent reports, Dec 26 12:37
+# Agent reports, Dec 26 12:52
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (5)
+## Bugs (6)
 
 ### ice-average-0-r3x54 (8 badges, playing)
 - **5:44 Route119**: Rival MAY's MAGNEZONE (Electric/Steel, Route 119) says 'It doesn't affect the opposing Magnezone' when Glaceon uses MUD_SHOT (Ground). The type chart says GROUND vs ELECTRIC/STEEL is x4, so this immunity looks wrong (maybe a hidden ability or a bug). It happened twice; Mud Shot was the only answer I had to Magnezone.
@@ -11,9 +11,10 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **0:35 RustboroCity_PokemonCenter_1F**: When Swinub learned Ice Fang and Mud Shot from TMs in the Rustboro Mart, the "learned over" messages printed twice each, and a stray line "Swinub did not learn Ice Shard." appeared during the Route 116 walk after the Pokémon Center, which makes no sense (no Ice Shard was offered).
 - **6:45 Route119**: Vs MAY's Magnezone (Electric/Steel, Route 119 rival fight, rain): Piloswine's Mud Shot twice said "It doesn't affect the opposing Magnezone..." though Ground should be x4 vs Electric/Steel (type chart says x4). Possibly an ability or a type error on Magnezone; Piloswine then fainted to Flash Cannon.
 
-### ice-average-2-r3x54 (8 badges, playing)
+### ice-average-2-r3x54 (8 badges, done)
 - **9:30 SealedChamber_InnerRoom**: Sealed Chamber inner room: interacting with the back wall (after Dig into it) shows garbled, unreadable text ("ÊÉëàì ÂçÛÌà +ÀÉßçëÎわ ..."), then 'It sounded as if a door opened somewhere far away.' The text should be readable English.
 - **9:37 IslandCave**: IslandCave (Route 105 sealed inner wall, tile 8,20 area): interacting with the shut inner wall shows garbled text (random symbols like "àìÀご ÂßçàÌ ìç ìÒÌ") instead of a readable message.
+- **11:20 EverGrandeCity_HallOfFame**: Ever Grande City: state listed "Trainers not beaten here: BRENDAN_EVER_GRANDE", but go(to=BRENDAN_EVER_GRANDE) said the rival stands there and nobody is there now. Either the trainer entry is stale or Brendan never appears there; the state line is misleading.
 
 ## Issues (10)
 
@@ -30,12 +31,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:11 FieryPath**: Wild Crabominable (L24, Fighting/Ice) on Route 112/Fiery Path area: Brick Break one-shots every Ice team member (Snover 72hp, Cubchoo 71hp, Swinub 71hp) as super effective; it also uses Protect repeatedly. It fainted before I could throw a ball, so it was not catchable. Fine as a challenge, but for a monotype Ice player there is no safe way to take it on at this level.
 - **3:57 LavaridgeTown_PokemonCenter_1F**: Flannery (Lavaridge Gym): an all-Ice team has no answer to Fire. Magby, Vulpix, Slugma, then Torkoal L33 in sun: Slugma's Lava Plume and Torkoal's Solar Beam/Lava Plume one-shot Cubchoo and Swinub, and Snover's Grass/Ice takes 4x. Only Brine/Water Pulse/Rock Tomb/Mud Shot do damage. Gym leader level jumps (Torkoal 33 vs our 28-30) with no warning; a nearby trainer route or Mart item to counter would help.
 
-### ice-average-2-r3x54 (8 badges, playing)
+### ice-average-2-r3x54 (8 badges, done)
 - **4:55 Route119**: Weather Institute: after beating Team Aqua, the Castform gift went straight to the PC box (party was full-free? no: it said it was transferred to PC), and the Castform is not ICE type so it's useless to a monotype run. Minor: a gift you can't use or see unless you open the PC.
 
 ## Ideas (0)
 
-## Reviews (23)
+## Reviews (25)
 
 ### ice-average-0-r3x54 (8 badges, playing)
 - **0:44 RustboroCity_Gym**: 6/10. The first stretch was fun to plan around a type, and Snover's Grass/Ice typing gave a real choice, but the ICE-only team felt weak against Roxanne: Snorunt went down to one Rock Throw and Cubchoo was nearly finished by one too. Grinding on Route 104 was slow (3-4 wild battles per heal, each Pokémon fainting), so getting from L11 to L14 took a lot of walking and healing. The Exp. Share made levelling easier and the team did come back to beat Roxanne once they were a few levels up. Team felt powerful only once they were ahead of the gym's levels; the bosses are tuned to make ICE feel like it needs grinding.
@@ -56,7 +57,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:42 MossdeepCity_Gym**: 8/10 Badge 7 (Mind) with the all-ice team: the twins' double battle was a good fight, and Tate & Liza's Claydol/Xatu/Lunatone/Solrock fell to Beartic's Superpower and Blizzard without much trouble. The map is fun, but the Mossdeep gym's statue maze and the Route 124 trainers were hard to track, and `go` fought through them while Piloswine sat at 1 HP. The team felt strong against bosses; the weak spot is HP upkeep between fights, not the bosses themselves.
 - **10:40 SootopolisCity_PokemonCenter_1F**: 8/10 for the Rain Badge stretch with an all-Ice team: Juan's troupe of Water/Electric and Water types is a satisfying, themed fight, and the 6-Pokémon ICE roster made it feel earned. The pace of the story gate is clear: Wallace's Waterfall HM, then Juan's Rain Badge, then the rule that you must face three legendaries and rematch four Gym Leaders before Victory Road. Our team overpowered Juan in 20 turns, so the boss felt a bit easy for a monotype run, but the quest log (LEGENDS, LEADERS counters) makes the remaining steps easy to follow. Good fun; the Lapras catch attempts were the most frustrating part because a single hit could faint it before the ball.
 
-### ice-average-2-r3x54 (8 badges, playing)
+### ice-average-2-r3x54 (8 badges, done)
 - **0:41 RustboroCity_Gym**: 6/10. The first gym was a real wall: with only one Lv15 Spheal, Roxanne's Nosepass (Rock Throw does 2x to Ice and about 18 damage) beat me, and the Pokemon Center heal loop plus training on Route 104 took a while. Finding Snover and Cubchoo on Route 104 gave a satisfying team-building moment, and Powder Snow chipping Nosepass down while hail fell was a nice touch. The fight felt tight rather than unfair once I had three Pokemon, but a single-type team that starts with one Pokemon leans heavily on Potions and luck early on.
 - **1:10 DewfordTown_PokemonCenter_1F**: 8/10 so far: the Gym leaders are fun and the ICE type feels rewarding against Fighting types, and Brawly went down to my ice team. Trainer fights are fine, but the auto-battle left Sealeo and Cubchoo at 0 HP after a 16-turn win, which felt close and costly for a level 12-15 gym team. The Knuckle Badge explanation is clear and the TM gift is a nice touch. Overall the game feels well paced so far.
 - **2:02 MauvilleCity_PokemonCenter_1F**: 8/10 for the Dynamo Badge fight: Wattson's Electric and Steel team was a real test for an all-Ice party, and Sealeo and Cubchoo both fainted, so the win felt earned. The rigged doors are a fun gimmick, and the trainer chain before the leader kept the pace up. The slow part is finding Ice-type catches, since the party leans on a few Pokémon and battles drag when the matchups are poor.
@@ -65,6 +66,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:16 FortreeCity_Gym**: 6/10. Ice-type monotype is a satisfying challenge: the team carries through most gyms, and the Fortree trainers (Swellow, Noctowl, Tropius, Hawlucha) forced real team choices. Petalburg's Norman was a long grind (4 tries) because Slaking's Facade one-shots and sleep chains from Kecleon/Linoone punish you, which felt more cheap than hard. Winona's team at level 41-45 is strong, and losing Beartic and Furret mid-fight made it tense in a good way. Learning Blizzard over Slash on the fly was a nice surprise, but there's no way to see what a move will replace before it happens. Pacing from gym to gym felt fair once the levels caught up.
 - **7:04 MossdeepCity_Gym**: 8/10. The Mossdeep double battle against Tate and Liza was a real fight: their psychic team hit hard, my ice team had to rotate, and the fight turned on type choices (Surf hitting both foes, Close Combat and Superpower against psychic and rock). Winning with a team of ice types that is mostly ice-coloured felt good, and the Exp Share kept the back row growing. What dragged was the level grind: the wild Pokémon on Route 123 were far too weak to train a Lv52 team, so I had to use trainers and rematches instead. Moves like Brick Break and Drain Punch are refused by several of my Pokémon with no clear reason shown, which made building coverage feel guessy. Bosses felt fair but needed luck with status (Confuse Ray hurt Beartic badly).
 - **8:19 SootopolisCity_Gym_1F**: 8/10. The monotype ice run is a fun constraint: Walrein, Beartic, Glaceon and Crabominable carried most fights, and building around ice coverage gave real choices. Juan's gym was a good finish, with the Rain Badge and a clear setup for the legendary trials. Mid-game was a grind: Tate and Liza beat me once at about level 47 while I was underleveled, so I farmed wild Pokemon to catch up. The Juan fight ran 25 turns and four of six fainted, so the late game is tight for a monotype team.
+- **11:20 EverGrandeCity_HallOfFame**: 8/10. An all-Ice monotype run felt powerful from Victory Road to the Champion: the Elite Four and Wallace fell to Lapras, Glaceon, Walrein, Beartic, Crabominable and Dewgong at around level 60-76. The Elite Four are themed well (Sidney's Dark team, Phoebe's Ghosts, Glacia's Ice, Drake's Dragons), and the Ice-vs-Dragon and Ice-vs-Flying matchups paid off as the type chart promises. The Hall of Fame and credits were long but satisfying, and each Elite Four room healing you keeps the pace up. The weak point was that the final stretch rarely needed careful play, so the challenge came mainly from Victory Road and the Gym rematches.
+- **11:21 LittlerootTown_BrendansHouse_2F**: 8/10. The run was smooth: eight badges, the Elite Four and Champion Wallace all cleared, and the Hall of Fame reached at 11:21 play time, with the heal and save points where they should be. The best part was the Ice-type team (Lapras, Glaceon, Walrein, Crabominable, Beartic, Dewgong) carrying a monotype challenge through to the end. The worst part was difficulty: the bosses' teams sat around level 62-72 while mine were often 5-10 levels higher, so the Elite Four and Champion never felt like a real wall and auto-battle handled them with little input. Against the strong bosses the team felt powerful, but the post-game rematches need higher levels or new trainers to stay interesting.
 
 ## Screens and menus (13)
 
@@ -80,7 +83,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:42 MossdeepCity_Gym**: The party list in state shows HP as raw numbers with no warning when a Pokemon is near fainting; a 'low HP' flag would help when deciding whether to heal before a trainer. Also the trainers-not-beaten line ('no way to them from this spot now') is confusing because it lists trainers on other maps as if they were pending here.
 - **10:40 SootopolisCity_PokemonCenter_1F**: The Pokémon catch flow: when a wild Pokémon is weakened, there is no visible HP warning, so a strong attack can faint it before the Ball is thrown (happened twice with Lapras). Suggest a 'Catch now' prompt or a confirmation before attacking a wild target you intend to catch.
 
-### ice-average-2-r3x54 (8 badges, playing)
+### ice-average-2-r3x54 (8 badges, done)
 - **0:41 RustboroCity_Gym**: QUESTS screen (START, QUESTS). Every entry carries a NEW tag, and 'Next Step' still says to walk by Roxanne's Gym after I had just beaten her, so the log does not say what to do next. Suggest clearing the NEW tag once read and having Next Step name the concrete goal (e.g. 'Go to DEWFORD TOWN via Route 104/Petalburg'); the list text is also cramped in a small box.
 - **1:10 DewfordTown_PokemonCenter_1F**: The battle-end messages come quickly after a win; the Fainted list in the auto report reads as if my Pokémon died even though the battle was won. A clearer post-battle summary (HP left, fainted or not) would help.
 - **4:22 PetalburgCity_WallysHouse**: PokéNav > HOENN MAP (full view): the map is clear, but town and route names only appear when the cursor lands on a spot, so finding where a town is means moving the cursor around. Show the name of the current town and the nearest fly points in a fixed label, and mark the fly-capable towns with a distinct icon, so the map answers "where can I go" at a glance. Other screens (main menu, Condition, Match Call) are clean and readable as they are.
@@ -103,7 +106,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:26 SkyPillar_Top**: At the Sky Pillar top (SkyPillar_Top) after Wallace says Kyurem is farther up; I can't find the next event or the way further up after the Sky Pillar climb.
 - **11:06 CaveOfOrigin_1F**: Which of the six legendary Pokémon are reachable now and where exactly is the legend in the Cave of Origin (only B1F and 1F visible)? Also is Sky Pillar (Route 131) the way to Rayquaza or Kyurem, and what does the Sealed Chamber back wall need?
 
-### ice-average-2-r3x54 (8 badges, playing)
+### ice-average-2-r3x54 (8 badges, done)
 - **5:47 MtChimney**: Where is the Magma Hideout entrance after the cable car: Jagged Pass shows no door to it, and Maxie is not reachable by foot from there.
 - **7:21 Underwater_SeafloorCavern**: Seafloor Cavern underwater room at Route 128 has only a submarine hull and water; where is the way into the Team Aqua hideout / Seafloor Cavern proper?
 - **8:56 Route105**: Where is the entrance to the Island Cave on Route 105 (Regice)? go says no way on foot or by Surf, and Route 105 shows no cave door.

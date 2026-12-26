@@ -92,3 +92,18 @@
 - [10:47, 8 badges, Route127] [10:50, 8 badges, Route127] Caught LAPRAS:55 (in PC, party full). Party: Beartic L57, Beartic L59, Crabominable L55, Abomasnow L53 (Abomasite), Cryogonal L55, Piloswine L59 (was at 0 HP, healing next). Next: find the 3 legendaries (quest log LEGENDS), rematch 4 gym leaders, Victory Road.
 - [10:50, 8 badges, Route130] (auto) Caught: CLOYSTER:55. Party: BEARTIC:58 BEARTIC:59 CRABOMINABLE:55 ABOMASNOW:54 CRYOGONAL:55 PILOSWINE:59.
 - [11:07, 8 badges, CaveOfOrigin_B1F] [10:55, 8 badges] Articuno (Cave of Origin B1F) beaten, legends 1 of 3 (fainted, not caught). Next: Weather Institute Route 119 (WeatherScientist 2F) for storm -> Terra/Marine cave legends, then rematch 4 gym leaders.
+- [11:39, 8 badges, MarineCave_End] (auto) Caught: IRON_BUNDLE:55. Party: CRABOMINABLE:59 BEARTIC:62 BEARTIC:62 ABOMASNOW:57 PILOSWINE:61 CRYOGONAL:60.
+- [11:41, 8 badges, MossdeepCity_PokemonCenter_1F] [Legends faced 3 of 6: enough, Victory Road now needs only the 4 gym leader rematches.] Caught IRON_BUNDLE (wild in Marine Cave end, went to PC). Beat Archie at Marine Cave. Healed in Mossdeep PC. Next: rematch 4 leaders: Tate&Liza (Mossdeep), Wattson, Flannery, Winona, Norman, Roxanne, Brawly, Juan (done? no, Juan first listed as still to face).
+- [11:43, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: CRABOMINABLE:59 BEARTIC:62 BEARTIC:62 ABOMASNOW:57 PILOSWINE:61 CRYOGONAL:60. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [11:47, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [11:49, 8 badges, Route121] (auto) Caught: CETODDLE:59. Party: CRABOMINABLE:60 BEARTIC:63 BEARTIC:62 ABOMASNOW:58 PILOSWINE:61 CRYOGONAL:61.
+- [11:54, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: CRABOMINABLE:60 BEARTIC:63 BEARTIC:62 ABOMASNOW:58 PILOSWINE:62 CRYOGONAL:61. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [11:56, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [11:59, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: CRABOMINABLE:61 BEARTIC:64 BEARTIC:63 ABOMASNOW:59 PILOSWINE:63 CRYOGONAL:61. Theirs: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [12:02, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [12:04, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: CRABOMINABLE:61 BEARTIC:64 BEARTIC:63 ABOMASNOW:59 PILOSWINE:63 CRYOGONAL:62. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [12:07, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [12:08, 8 badges, RustboroCity_PokemonCenter_1F] Rematches done: Tate&Liza, Wattson, Flannery, Roxanne (4 vouches). Wattson's New Mauville generator errand (Basement Key) not done yet. Next: Ever Grande via Victory Road, then League. Party L60-65, all healed at Rustboro PC.
+- [12:11, 8 badges, Route120] (auto) Caught: DELIBIRD:61. Party: CRABOMINABLE:62 BEARTIC:65 BEARTIC:64 ABOMASNOW:60 PILOSWINE:64 CRYOGONAL:63.
+- [12:24, 8 badges, VictoryRoad_1F] (auto) Caught: WALREIN:61. Party: CRABOMINABLE:63 BEARTIC:66 BEARTIC:65 ABOMASNOW:61 PILOSWINE:65 CRYOGONAL:64.
+- [12:26, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
