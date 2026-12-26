@@ -47,10 +47,13 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
         self.seen = {row["key"] for row in csv.DictReader(open(album)) if row["key"]} if album.exists() else set()
         self.fresh: list[tuple[str, Path]] = []  # pictures the player has not been shown yet
         self.deadline = float("inf")  # when the tool call that is running should hand back (play_tools.telling)
+        self.unfinished = None  # a search of a room cut short by that (walking.search)
+        self.pending = None  # ...and the trip it belongs to (travel.go)
         self.field: list[str] = []  # the field's last lines (screen.advance)
         self.news: list[str] = []  # what the game told that no reply has carried yet (screen.is_news)
         self.page, self.fight, self.roster = ("", 0), False, []
         self.picked: tuple[int, int, int] | None = None  # (turn, battler, party number) of the last switch (bench)
+        self.mega_used = False  # a Pokémon of yours has Mega Evolved in this battle (mega_refusal)
         status = emulator.folder / "status.json"
         self.status = json.loads(status.read_text()) if status.exists() else {
             "state": "playing", "badges": 0, "trainers": 0, "maps": [], "playtime": 0, "progress_at": 0, "losses": {}, "battles": 0}
@@ -78,7 +81,7 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
             if flag == "CAVE_OF_ORIGIN":  # VAR_SOOTOPOLIS_CITY_STATE 6: the old man is back before the door
                 opened = self.badges() >= 8 or struct.unpack("<H", self.e.read(self.save1() + self.vars_at + 2 * 0x5E, 2))[0] < 6
             else:
-                opened = self.flag(FLAG_IDS[flag])
+                opened = self.flag(flag if isinstance(flag, int) else FLAG_IDS[flag])
             closed.setdefault(folder, set()).update(set() if opened else tiles)
         for folder, shut in closed.items():
             road = area(folder)

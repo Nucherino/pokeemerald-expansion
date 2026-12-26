@@ -30,3 +30,14 @@
 - [2:26, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SWINUB:25 SNOVER:24 CUBCHOO:25 SNOVER:23 CUBCHOO:25 SNOVER:24.
 - [2:27, 3 badges, MauvilleCity_Gym] [Badge 3 Dynamo, Mauville Gym] Won vs Wattson (Voltorb/Magneton/Electrike/Manectric). Swinub (Ice/Ground) immune to Electric; swapped Swinub at 7 HP to Snover (Grass/Ice resists Electric). Party around L24-25. Next: Route 118 / Meteor Falls Glaceon guardian (Pryce quest), then Wattson's TM41 obtained. Next story: Pryce Totem Den / Meteor Falls, then Fortree (Winona) for badge 4.
 - [2:27, 3 badges, MauvilleCity_PokemonCenter_1F] [3 badges, Mauville] Badge 3 Dynamo won. Healing, then heading to Fallarbor via Fiery Path (Team Magma), then Meteor Falls Glaceon guardian on Route 114 (Pryce quest).
+- [3:33, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to JACE: PONYTA:28. Party: SNOVER:27 SNOVER:28 CUBCHOO:29 CUBCHOO:28 SWINUB:28 SNOVER:28.
+- [3:36, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to JACE: PONYTA:28. Party: SNOVER:27 SNOVER:28 CUBCHOO:29 CUBCHOO:28 SWINUB:28 SNOVER:28.
+- [3:40, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to ELI: HOUNDOOM:28. Party: SNOVER:28 SNOVER:28 CUBCHOO:30 CUBCHOO:28 SWINUB:28 SNOVER:27.
+- [3:43, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to ELI: HOUNDOOM:28. Party: SNOVER:28 SNOVER:28 CUBCHOO:30 CUBCHOO:28 SWINUB:28 SNOVER:27.
+- [3:53, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: CUBCHOO:30 SNOVER:28 SNOVER:28 CUBCHOO:29 SWINUB:28 SNOVER:28. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:56, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: CUBCHOO:30 SNOVER:28 SNOVER:28 CUBCHOO:29 SWINUB:28 SNOVER:28.
+- [3:59, 3 badges, FieryPath] (auto) Caught: CRABOMINABLE:26. Party: CUBCHOO:30 SNOVER:28 SNOVER:28 CUBCHOO:29 SWINUB:28 SNOVER:28.
+- [4:06, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: CRABOMINABLE:26 SNOVER:29 CUBCHOO:29 SWINUB:29 CUBCHOO:30 BERGMITE:18. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [4:10, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: CRABOMINABLE:26 SNOVER:29 CUBCHOO:29 SWINUB:29 CUBCHOO:30 BERGMITE:18.
+- [4:10, 3 badges, LavaridgeTown_PokemonCenter_1F] [3:45ish, Lavaridge PC] Lost to FLANNERY (Magby/Vulpix/Slugma down; Torkoal L33 with White Herb + Lava Plume one-shots every ice mon; Sunny Day weakens water). Plan: train Crabominable (Rock Tomb 2x vs fire) and the team to ~L33+ on Route 112/Fiery Path wilds, then rematch. Bergmite L18 needs levels.
+- [4:16, 3 badges, LavaridgeTown_PokemonCenter_1F] [Route 112, 3 badges] Took over the run. Lost to Flannery (Torkoal L33 is the problem). Plan: heal, train the team on Route 112 / Fiery Path to about L33, then rematch Flannery at Lavaridge Gym.

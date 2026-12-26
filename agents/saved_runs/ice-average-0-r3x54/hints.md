@@ -1,0 +1,1 @@
+- [3:55, 3 badges, LavaridgeTown_PokemonCenter_1F] Flannery's Torkoal (Fire, Solar Beam/Lava Plume in sun) one-shots every ice Pokemon in Lavaridge gym; which ice-type (or Ice/Ground, Ice/Water) can I catch or teach a Rock/Ground/Water move to beat her?
