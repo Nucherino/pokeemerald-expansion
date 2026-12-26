@@ -33,3 +33,16 @@
 - [2:47, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:47, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: KADABRA:28 HYPNO:27 GOTHITA:26 SPOINK:30 SPOINK:29 MEDITITE:25.
 - [2:48, 3 badges, MauvilleCity_PokemonCenter_1F] [2:50, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 (Dynamo, Wattson) won, TM41 Volt Switch. Healed. Team: Spoink L30, Spoink L29, Hypno L27, Kadabra L28, Gothita L26, Meditite L25. Note: Psychic is resisted by Steel (Magnemite) and Dark. Next: Team Magma road to Lavaridge / Fiery Path / Fallarbor; Meteor Falls Espeon guardian (Route 114). Consider catching a Gothita/Psychic-type and keeping Rock Tomb/Power Gem for Rock/Ground coverage.
+- [3:33, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: KADABRA:30 HYPNO:31 GOTHITA:31 GRUMPIG:34 GRUMPIG:33 MEDITITE:31. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:36, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:36, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: KADABRA:30 HYPNO:32 GOTHITA:31 GRUMPIG:34 GRUMPIG:34 MEDITITE:31.
+- [3:37, 4 badges, LavaridgeTown_Gym_1F] Badge 4 (Heat, Flannery) won at Lavaridge after Maxie beaten at Mt Chimney (Team Magma). Team: Hypno L32, Grumpig L34 x2, Gothita L31, Kadabra L30, Meditite L31. Healing needed after gym; next: Fortree/Route 120+ toward Badge 5 (Winona in Fortree? check). Note Psychic weak to Bug/Ghost/Dark; Golbat Bite hurts.
+- [3:58, 4 badges, RusturfTunnel] (auto) Caught: RALTS:19. Party: GOTHORITA:33 HYPNO:33 GRUMPIG:35 GRUMPIG:35 KADABRA:32 MEDITITE:32.
+- [4:04, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MEDITITE:33 HYPNO:33 GRUMPIG:36 GRUMPIG:35 KADABRA:32 GOTHORITA:33. Theirs: DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33.
+- [4:08, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33. Party: MEDITITE:33 HYPNO:34 GRUMPIG:36 GRUMPIG:35 KADABRA:32 GOTHORITA:33.
+- [4:09, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: GRUMPIG:36 HYPNO:34 MEDITITE:33 GRUMPIG:35 KADABRA:32 GOTHORITA:33. Theirs: DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33.
+- [4:11, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: GRUMPIG:36 HYPNO:34 MEDITITE:33 GRUMPIG:35 KADABRA:32 GOTHORITA:33. Theirs: DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33.
+- [4:14, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33. Party: GRUMPIG:36 HYPNO:34 MEDITITE:33 GRUMPIG:35 KADABRA:32 GOTHORITA:33.
+- [4:17, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 3. Party: GRUMPIG:37 HYPNO:34 MEDITITE:33 GRUMPIG:36 KADABRA:32 GOTHORITA:34. Theirs: DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33.
+- [4:22, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:22, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GRUMPIG:37 HYPNO:35 MEDITITE:33 GRUMPIG:37 KADABRA:33 GOTHORITA:34.

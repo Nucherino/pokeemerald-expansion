@@ -38,3 +38,17 @@
 - [3:14, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [3:14, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GOTHITA:28 SPOINK:29 HYPNO:29 MIME_JR:29 BUTTERFREE:27 DUOSION:31.
 - [3:15, 3 badges, MauvilleCity_Gym] [Mauville, 3 badges (Dynamo)] Beat Wally rematch at gym door (Galade L20, Butterfree, Slowbro-Galar) and Wattson (Voltorb, Manectric, Magneton). Got TM41 Volt Switch. Next: Route 114 Meteor Falls (Espeon guardian, Sabrina's quest) or Fortree/Route 119 towards Gym 4 (Winona?). Team: Duosion L31, Hypno L29, Spoink L29, Mime Jr L28, Gothita L28, Butterfree L26. Heal before bosses; Spoink went down fast to Magneton paralysis.
+- [3:53, 3 badges, MeteorFalls_1F_1R] (auto) Caught: SMOOCHUM:29. Party: GOTHORITA:32 GRUMPIG:32 HYPNO:31 DUOSION:33 BUTTERFREE:30 MIME_JR:32.
+- [3:53, 3 badges, MeteorFalls_1F_1R] Meteor Falls 1F reached 3:50. Caught SMOOCHUM (in PC box, party full). Team: Gothorita L32 (evolved), Grumpig L32, Hypno L31, Duosion L33, Butterfree L30, Mime Jr L32. Moon Stone in bag. Next: Route 112 cable car / Lavaridge gym (Flannery). Team Magma on Mt Chimney.
+- [3:54, 3 badges, MeteorFalls_1F_1R] (auto) Caught: BRONZOR:29. Party: MIME_JR:32 GRUMPIG:32 HYPNO:31 DUOSION:34 BUTTERFREE:30 GOTHORITA:32.
+- [3:55, 3 badges, MeteorFalls_1F_1R] (auto) Caught: WYNAUT:20. Party: MIME_JR:32 GRUMPIG:32 HYPNO:31 DUOSION:34 BUTTERFREE:30 GOTHORITA:32.
+- [4:16, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: BUTTERFREE:32 GRUMPIG:34 HYPNO:33 DUOSION:35 MIME_JR:34 GOTHORITA:34. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [4:19, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:19, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: BUTTERFREE:32 GRUMPIG:34 HYPNO:34 DUOSION:35 MIME_JR:35 GOTHORITA:34.
+- [4:20, 4 badges, LavaridgeTown_PokemonCenter_1F] Badge 4 (Heat, Flannery) won at Lavaridge. Mt Chimney cleared via Maxie. Team ~L32-35: Butterfree, Grumpig, Hypno, Duosion, Mime Jr, Gothorita. Next: Fortree / Route 119 toward Gym, or Route 120s. Consider catching more psychic-type and training; Wally/Wattson done.
+- [4:40, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MIME_JR:36 GRUMPIG:36 HYPNO:35 REUNICLUS:36 GOTHORITA:35 BUTTERFREE:34. Theirs: DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33.
+- [4:45, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:45, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MIME_JR:36 GRUMPIG:37 HYPNO:35 REUNICLUS:36 GOTHORITA:35 BUTTERFREE:34.
+- [4:46, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 (Balance, Norman) won at Petalburg; Norman's Delcatty/Slaking fight took most of the team down (36 turns) but won. Team L35-37: Grumpig, Hypno, Reuniclus, Mime Jr, Gothorita, Butterfree. Have Surf (HM03) now. Next: Team Aqua at Route 119 Weather Institute, then Fortree / Gym.
+- [5:01, 5 badges, Route118] (auto) Caught: MUNNA:33. Party: MIME_JR:37 GRUMPIG:37 HYPNO:36 REUNICLUS:37 GOTHORITA:36 BUTTERFREE:35.
+- [5:01, 5 badges, Route118] (auto) Caught: SLOWPOKE_GALAR:33. Party: MIME_JR:37 GRUMPIG:37 HYPNO:36 REUNICLUS:37 GOTHORITA:36 BUTTERFREE:35.

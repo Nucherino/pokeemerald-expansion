@@ -24,3 +24,22 @@
 - [2:41, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HATTREM:25 KIRLIA:25 HYPNO:27 SPOINK:28 GOTHITA:26 SMOOCHUM:25.
 - [2:42, 3 badges, MauvilleCity_PokemonCenter_1F] [2:42, 3 badges, MauvilleCity_Gym] Badge 3 (Wattson) won. Party: HATTREM L25, KIRLIA L25, HYPNO L27, SPOINK L28, GOTHITA L26, SMOOCHUM L25. Next: Lavaridge gym (Flannery), road via Fiery Path / Fallarbor blocked by Team Magma; go around by Meteor Falls route.
 - [2:52, 3 badges, FieryPath] (auto) Caught: LUNATONE:25. Party: HATTREM:26 KIRLIA:25 HYPNO:28 SPOINK:29 GOTHITA:27 SMOOCHUM:26.
+- [3:43, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GOTHITA:31 KIRLIA:29 HYPNO:31 GRUMPIG:33 SMOOCHUM:29 HATTREM:29. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:46, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:46, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GOTHITA:31 GARDEVOIR:30 HYPNO:32 GRUMPIG:34 SMOOCHUM:29 HATTREM:30.
+- [3:48, 4 badges, LavaridgeTown_PokemonCenter_1F] [3:48, 4 badges, LavaridgeTown_PokemonCenter] Beat Maxie at Mt Chimney, Flannery (Heat Badge 4, got TM99 Overheat, Go-Goggles). Team: Gothita L31, Gardevoir L30 (ex-Kirlia), Hypno L32, Grumpig L34, Smoochum L29, Hattrem L30. Next: Norman, Petalburg Gym (5th badge). Lesson: Wally's Gallade/Galar Slowbro need Dark/Ghost.
+- [3:57, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GRUMPIG:35 GARDEVOIR:31 HATTREM:30 JYNX:30 GOTHITA:31 HYPNO:33. Theirs: DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33.
+- [4:01, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33. Party: GRUMPIG:35 GARDEVOIR:31 HATTREM:31 JYNX:30 GOTHITA:31 HYPNO:34.
+- [4:02, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: GRUMPIG:35 GARDEVOIR:31 HATTREM:31 JYNX:30 GOTHITA:31 HYPNO:34. Theirs: DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33.
+- [4:04, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: GRUMPIG:36 GARDEVOIR:31 HATTREM:31 JYNX:30 GOTHITA:32 HYPNO:34. Theirs: DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33.
+- [4:06, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33. Party: GRUMPIG:36 GARDEVOIR:31 HATTREM:32 JYNX:31 GOTHORITA:32 HYPNO:34.
+- [4:08, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 3. Party: GRUMPIG:36 GARDEVOIR:31 HATTREM:32 JYNX:31 GOTHORITA:32 HYPNO:34. Theirs: DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33.
+- [4:09, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 3. Party: GRUMPIG:36 GARDEVOIR:31 HATTREM:32 JYNX:31 GOTHORITA:32 HYPNO:34. Theirs: DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33.
+- [4:11, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:11, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GRUMPIG:37 GARDEVOIR:32 HATTREM:32 JYNX:31 GOTHORITA:33 HYPNO:35.
+- [4:13, 5 badges, PetalburgCity_PokemonCenter_1F] [4:12, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Balance, Norman) won after 3 tries; Surf HM03 and Vs. Seeker received. Party: Grumpig L37, Gardevoir L32, Hattrem L32, Jynx L31, Gothorita L33, Hypno L35. Next: Team Aqua at Weather Institute on Route 119, then Surf routes toward Rustboro/Dewford/Mossdeep gyms. Gardevoir has Color Change via Kecleon trace (ability Trace): ghost typing is temporary.
+- [4:18, 5 badges, Route118] (auto) Caught: SLOWPOKE_GALAR:33. Party: GRUMPIG:38 GARDEVOIR:33 HATTREM:33 JYNX:32 GOTHORITA:34 HYPNO:35.
+- [4:59, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GRUMPIG:43 HYPNO:41 HATTERENE:37 JYNX:37 GOTHORITA:38 GARDEVOIR:38. Theirs: JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [4:59, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GRUMPIG:43 HYPNO:41 HATTERENE:37 JYNX:37 GOTHORITA:38 GARDEVOIR:38. Theirs: JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:04, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:04, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GRUMPIG:43 HYPNO:41 HATTERENE:37 JYNX:38 GOTHORITA:39 GARDEVOIR:38.
