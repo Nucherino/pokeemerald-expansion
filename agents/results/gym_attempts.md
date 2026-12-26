@@ -13,6 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 3 | 1.0 | -0.3 | 9.0 |
 | NORMAN | 3 | 2 | 1.3 | -0.3 | 5.3 |
 | WINONA | 3 | 3 | 1.0 | -2.0 | 15.7 |
+| TATE_AND_LIZA | 3 | 1 | 1.0 | 1.0 | 1.0 |
 
 ## rock-average-0-r2x54
 
@@ -40,6 +41,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-3 above; before: 3 wild, 31 trainers, 63 min)
   - STONJOURNER:40 GARGANACL:41 ROGGENROLA:42 GOLEM:42 COALOSSAL:39 LAIRON:37
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: lost** (-3 above; before: 7 wild, 38 trainers, 100 min)
+  - AGGRON:44 GARGANACL:49 ROGGENROLA:49 GOLEM:49 STONJOURNER:45 COALOSSAL:46
+  - against CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **TATE_AND_LIZA, try 2: lost** (-2 above; before: 0 wild, 0 trainers, 4 min)
+  - AGGRON:45 GARGANACL:50 ROGGENROLA:49 GOLEM:50 STONJOURNER:46 COALOSSAL:47
+  - against CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **TATE_AND_LIZA, try 3: lost** (+0 above; before: 7 wild, 4 trainers, 18 min)
+  - AGGRON:46 ROGGENROLA:51 GOLEM:52 COALOSSAL:48 GARGANACL:52 KLEAVOR:43
+  - against CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
 
 ## rock-average-1-r2x54
 
@@ -61,6 +71,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+0 above; before: 19 wild, 54 trainers, 122 min)
   - LYCANROC_MIDDAY:45 ROGGENROLA:45 BASTIODON:32 GOLEM:41 RAMPARDOS:38 GOLEM:42
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+1 above; before: 1 wild, 30 trainers, 57 min)
+  - LYCANROC_MIDDAY:53 ROGGENROLA:52 BASTIODON:41 GOLEM:47 RAMPARDOS:45 GOLEM:49
+  - against CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
 
 ## rock-average-2-r2x54
 
@@ -82,3 +95,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-3 above; before: 25 wild, 27 trainers, 174 min)
   - GIGALITH:42 BINACLE:38 AERODACTYL:40 GOLEM:41 GOLEM:42 RAMPARDOS:39
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: lost** (-3 above; before: 5 wild, 43 trainers, 92 min)
+  - GOLEM:49 BARBARACLE:44 AERODACTYL:46 RAMPARDOS:47 GIGALITH:49 GOLEM:49
+  - against CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52

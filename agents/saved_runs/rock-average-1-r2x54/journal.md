@@ -56,3 +56,10 @@
 - [5:41, 6 badges, FortreeCity_Gym] [Fortree Gym] Badge 6 FEATHER won (Winona, auto). Got TM92 Brave Bird. Team: Lycanroc L45, Roggenrola L44, Bastiodon L32, Golem L41, Rampardos L38, Golem L42. Next: Rustboro? No: Next per state is the sixth badge done; move toward Mossdeep/Victory Road (Badge 7 Mind? check state). Magnezone issue still open.
 - [6:00, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:09, 6 badges, MagmaHideout_4F] [6:10, 6 badges, MagmaHideout_4F] Beat Tabitha and Maxie (Magma Hideout). Golem fainted in Maxie fight. Next: head to Mossdeep via Mt Chimney cable car / Jagged Pass per state. Team: Lycanroc L49, Roggenrola L47, Bastiodon L36, Golem L45, Golem L44, Rampardos L41.
+- [6:36, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: LYCANROC_MIDDAY:52 ROGGENROLA:51 BASTIODON:40 GOLEM:47 RAMPARDOS:44 GOLEM:48. Theirs: CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52.
+- [6:39, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: LYCANROC_MIDDAY:53 ROGGENROLA:52 BASTIODON:41 GOLEM:47 RAMPARDOS:45 GOLEM:49. Theirs: CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52.
+- [6:39, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:40, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: LYCANROC_MIDDAY:53 ROGGENROLA:52 BASTIODON:42 GOLEM:48 RAMPARDOS:46 GOLEM:50.
+- [6:40, 7 badges, MossdeepCity_Gym] Won Tate&Liza, Mind Badge (7 badges) at Mossdeep Gym. Team: Lycanroc L53, Roggenrola ~L52, Bastiodon L42, Golem L50, Rampardos L46, Golem L49. Next: Victory Road / Elite Four at Ever Grande. Consider Stone Edge/Earthquake coverage vs Psychic/Flying.
+- [7:09, 7 badges, SeafloorCavern_Room5] (auto) Boulders in SeafloorCavern_Room5 were in the way and the tool took them off the map (the pushes are not played).
+- [7:13, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
