@@ -16,3 +16,8 @@
 - [1:16, 2 badges, GraniteCave_1F] (auto) Caught: CUBONE:14. Party: SANDSHREW:18 HIPPOPOTAS:17 DIGLETT:15 DIGLETT:18 CUBONE:14.
 - [1:17, 2 badges, DewfordTown_PokemonCenter_1F] Session resumed at GraniteCave_StevensRoom, 2 badges, play time 1:17. Next story: Devon's Goods to Captain Stern in Slateport shipyard. Then Mauville Gym (Wattson).
 - [1:25, 2 badges, SlateportCity_OceanicMuseum_1F] Slateport: Devon Parts handed over (story moved on; Stern not found in museum, quest now says Wattson gym). Heading to Mauville Gym. Team: Cubone L16, Hippopotas L18, Diglett L17, Diglett L19, Sandshrew L20.
+- [1:39, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: CUBONE:18 MUDBRAY:18 SANDSHREW:20. Party: SANDSLASH:24 HIPPOPOTAS:19 DIGLETT:21 DIGLETT:22 CUBONE:19.
+- [1:50, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SANDSLASH:26 HIPPOPOTAS:22 DIGLETT:24 DIGLETT:24 CUBONE:22. Theirs: CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25.
+- [1:51, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:51, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SANDSLASH:27 HIPPOPOTAS:23 DIGLETT:25 DIGLETT:25 CUBONE:23.
+- [1:52, 3 badges, MauvilleCity_Gym] [Mauville] Badge 3 (Dynamo) from Wattson; Wally beaten at Mauville (he blocks gym door until beaten). Party: Sandslash L26, Hippopotas L22, Diglett L23, Diglett L24, Cubone L22. Next: Badge 4 (Fortree/Rydel? check state), Route 110/111 trainers; Lost once to Wally with low HP team - heal before rivals.

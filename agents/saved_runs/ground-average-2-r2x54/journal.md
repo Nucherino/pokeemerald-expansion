@@ -17,3 +17,12 @@
 - [1:40, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:40, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SANDILE:24 SANDSLASH:22 MUDBRAY:21 CUBONE:20 GEODUDE:21.
 - [1:41, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle, Brawly) won at ~1:20. Team: Sandile L24, Sandslash L22, Mudbray L20, Cubone L20, Geodude L21. Next: Wattson in Mauville (Route 110/111 may need Rock Smash/Surf; check go). Poochyena in PC.
+- [2:06, 2 badges, MauvilleCity_PokemonCenter_1F] [2:06, 2 badges, MauvilleCity PC] Took over run. Won vs Wally (Route 110 area) after Sandile fainted to poison/Brick Break. Team healed: Sandile L26, Sandslash L25, Mudbray L24, Cubone L24, Geodude L24. Next: Wattson at Mauville Gym (Electric; ground is immune). Poochyena in PC.
+- [2:13, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GRAVELER:26 SANDSLASH:26 MUDBRAY:25 CUBONE:25 SANDILE:27. Theirs: CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25.
+- [2:15, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:15, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GRAVELER:26 SANDSLASH:26 MUDBRAY:26 CUBONE:25 SANDILE:28.
+- [2:16, 3 badges, MauvilleCity_PokemonCenter_1F] [2:20, 3 badges, MauvilleCity PC] Won DYNAMO badge (Wattson, auto) and TM41 Volt Switch. Team: Graveler L26, Sandslash L26, Mudbray L26, Cubone L25, Sandile L28. Next: TEAM MAGMA blocks road to Lavaridge; follow via Fiery Path to Fallarbor, Meteor Falls (Route 114). Cubone/Sandshrew line good, Sandile has Crunch now. Review filed.
+- [2:25, 3 badges, FieryPath] (auto) Caught: WORMADAM_SANDY:25. Party: KROKOROK:29 SANDSLASH:27 MUDBRAY:26 CUBONE:26 GRAVELER:26 WORMADAM_SANDY:25.
+- [2:28, 3 badges, Route112] (auto) Caught: DUNSPARCE:25. Party: KROKOROK:30 SANDSLASH:27 MUDBRAY:27 CUBONE:27 GRAVELER:26 WORMADAM_SANDY:25.
+- [2:42, 3 badges, FallarborTown_Mart] [2:41, 3 badges, FallarborTown Mart] Caught Wormadam Sandy (L25), Dunsparce (went to PC, box1). Bought 10 Great Balls, 5 Super Potion, 3 Antidote. TM23 Brick Break on Sandslash, TM43 Swords Dance on Cubone. Team: Graveler 27, Sandslash 28, Cubone 27, Krokorok 30, Wormadam Sandy 26, Mudbray 28. Next: Meteor Falls (Route 114), then Lavaridge after Magma.
+- [2:56, 3 badges, MeteorFalls_1F_1R] (auto) Caught: DIGGERSBY:27. Party: MAROWAK:28 SANDSLASH:29 KROKOROK:31 WORMADAM_SANDY:27 GRAVELER:28 MUDBRAY:29.

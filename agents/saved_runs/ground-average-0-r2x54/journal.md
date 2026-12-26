@@ -8,3 +8,10 @@
 - [1:03, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [1:03, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SANDSHREW:16 DIGLETT:15 DRILBUR:17.
 - [1:04, 1 badges, RustboroCity_Gym] Beat Roxanne in Rustboro: STONE BADGE (1/8). Team: Sandshrew L16, Diglett L15, Drilbur L17. Got TM06 Rock Tomb. Next: Devon/Route 104 area, then Dewford/Aqua-Magma stuff; Norman rematch later for Balance Badge.
+- [1:28, 1 badges, Route104_MrBrineysHouse] Took over at Route 104 / Mr Briney's house with 1 badge (Stone). Team: Drilbur L18, Diglett L17 (paralyzed, heal), Sandshrew L17. Only 3 Pokemon; need to catch more ground types (Geodude, Onix, Sandshrew, Diglett, Marowak etc.) before Dewford gym.
+- [1:35, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SANDSHREW:18 DRILBUR:19 DIGLETT:18. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:38, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:38, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SANDSHREW:18 DRILBUR:19 DIGLETT:18.
+- [1:38, 2 badges, DewfordTown_Gym] Badge 2 KNUCKLE from Brawly (Dewford). Team: Drilbur L19, Sandshrew L18, Diglett L18. Got TM44 Bulk Up. Next: catch more Ground types (Route 111 desert: Trapinch/Sandshrew/Diglett; Route 113 Geodude), then Wattson (Mauville) and Norman rematch later.
+- [1:57, 2 badges, GraniteCave_1F] (auto) Caught: GEODUDE:16. Party: SANDSHREW:20 DRILBUR:20 DIGLETT:19 GEODUDE:16.
+- [1:59, 2 badges, GraniteCave_1F] (auto) Caught: ROLYCOLY:16. Party: SANDSHREW:21 DRILBUR:20 DIGLETT:19 GEODUDE:16 CUBONE:16.
