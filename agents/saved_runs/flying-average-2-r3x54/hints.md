@@ -1,0 +1,6 @@
+- [4:08, 5 badges, Route119_WeatherInstitute_1F] Team Aqua has taken over the Weather Institute on Route 119; the grunts there are beaten but the quest log still says it. Where is the Aqua leader or the next story step?
+- [6:52, 7 badges, SootopolisCity] Next says dive into Sootopolis City and find Wallace in the Cave of Origin, but I am surfing at sea off Sootopolis and go says no way to Cave of Origin. What is the way in?
+- [7:32, 7 badges, SootopolisCity] After Wallace at the top of Sky Pillar the quest log still says climb Sky Pillar to its top and return to Sootopolis; the top room shows no Rayquaza or next event. What is the next step for the story?
+- [7:35, 7 badges, SootopolisCity] Reached the top of the Sky Pillar (SkyPillar_Top) but nothing happened; the Sootopolis Gym door stays shut until Groudon and Kyogre are calmed. What triggers the next step?
+- [7:52, 8 badges, CaveOfOrigin_B1F] Legends quest: 'One rests in the CAVE OF ORIGIN in SOOTOPOLIS CITY' but Cave of Origin B1F shows no legendary and B2F is unreachable. Where is the legend that sleeps there, and how is it triggered?
+- [8:06, 8 badges, TerraCave_End] Which legendary is the third one left to face for Victory Road (2 of 3 done: Tornadus and Landorus), and where does it wait?

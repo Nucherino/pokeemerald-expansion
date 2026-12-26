@@ -1,0 +1,96 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FLYING, starter STARLY:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Start: starter Starly (Normal/Flying, monotype FLYING run). Beat rival MAY on Route 103 (her Pikachu). Got Pokedex, Dexnav, Exp Share, 5 Poke Balls. Next: Petalburg Gym (father, Norman), then Route 104.
+- [0:16, 0 badges, PetalburgWoods] (auto) Caught: HOOTHOOT:9. Party: STARLY:13 HOOTHOOT:9.
+- [0:28, 0 badges, Route116] (auto) Caught: HAWLUCHA:11. Party: STARAVIA:16 HOOTHOOT:13 HAWLUCHA:11.
+- [0:36, 0 badges, Route116] (auto) Caught: TAILLOW:11. Party: STARAVIA:18 HOOTHOOT:14 HAWLUCHA:13 TAILLOW:11.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: STARAVIA:20 HOOTHOOT:16 HAWLUCHA:15 TAILLOW:15. Theirs: ANORITH:9 DWEBBLE:9 NOSEPASS:14.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: STARAVIA:20 HOOTHOOT:16 HAWLUCHA:15 TAILLOW:15.
+- [0:48, 1 badges, RustboroCity_PokemonCenter_1F] Session resumed at Rustboro Gym after Badge 1 (Stone). Staravia was at 0 HP; healing. Next story: trouble in Rustboro City, then Dewford.
+- [0:56, 1 badges, RustboroCity_DevonCorp_3F] Rescued Devon Parts from Team Aqua grunt in Rusturf Tunnel (Mr Briney's Peeko also returned). Got Pokenav, Letter, Great Ball from Devon Corp. Next: Dewford via sailor/Surf. Team: Staravia 21, Hoothoot 18 (Air Slash), Hawlucha 18, Taillow 18.
+- [1:05, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HAWLUCHA:19 HOOTHOOT:18 TAILLOW:19 STARAVIA:21. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:06, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:06, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HAWLUCHA:19 HOOTHOOT:19 TAILLOW:19 STARAVIA:21.
+- [1:06, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won vs Brawly in Dewford. Team: Hawlucha 19, Hoothoot 18 (Air Slash), Taillow 19, Staravia 21. Caught nothing new since Route 116. Electric moves (Raichu from May) are dangerous for flying types. Next: Steven's letter? (LETTER key item), then Mossdeep/Slateport; check state Next.
+- [1:14, 2 badges, SlateportCity_PokemonCenter_1F] Hoothoot evolved into NOCTOWL L20 on Route 109 sail. Now in Slateport, healing, then Devon's goods for Capt. Stern at Stern's Shipyard.
+- [1:18, 2 badges, SlateportCity_OceanicMuseum_2F] Devon Goods delivered to Capt Stern in Oceanic Museum 2F (Aqua grunts blocked museum; beaten). Now 2 badges, heading to Mauville Gym (Wattson, electric). Team: Hawlucha L22, Noctowl L20, Taillow L21 (Aerial Ace), Staravia L23. Use Rock Tomb TM06 vs electric? type check needed.
+- [1:42, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HAWLUCHA:25 NOCTOWL:25 STARAVIA:26 SWELLOW:25. Theirs: JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24.
+- [1:44, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:44, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HAWLUCHA:26 NOCTOWL:25 STARAVIA:27 SWELLOW:26.
+- [1:45, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo) won vs Wattson in Mauville; TM41 Volt Switch got. Team: Hawlucha L25, Noctowl L25 (Extrasensory), Staravia L26, Swellow L25 (ex-Taillow). Lost a Wingull catch on Route 110 (weakened too far, Wingull fainted). Next: MT. CHIMNEY Skarmory guardian (Falkner) and Totem Den on Route 118 with 3 badges.
+- [2:13, 3 badges, MeteorFalls_1F_1R] (auto) Caught: NINJASK:26. Party: SWELLOW:29 NOCTOWL:29 HAWLUCHA:29 STARAVIA:30 NINJASK:26.
+- [2:16, 3 badges, MeteorFalls_1F_1R] (auto) Caught: NOIBAT:26. Party: NINJASK:26 NOCTOWL:29 HAWLUCHA:29 STARAVIA:30 SWELLOW:29 NOIBAT:26.
+- [2:23, 3 badges, FieryPath] Fearow (Normal/Flying) wild on Fiery Path, KO'd by accident before catch (auto-attack via repeat). Hack chart: FIGHTING is weak to FLYING (x2), so Hawlucha (Fighting/Flying) takes 2x from flying moves. Ninjask fainted in Sophie fight on Route 112 (needs Center heal). Now heading Mt Chimney, Team Magma.
+- [2:43, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: SWELLOW:31 NOCTOWL:31 HAWLUCHA:31 NOIBAT:28 NINJASK:27 STARAVIA:32. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [2:47, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:47, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: SWELLOW:32 NOCTOWL:32 HAWLUCHA:32 NOIBAT:28 NINJASK:27 STARAVIA:32.
+- [2:47, 4 badges, LavaridgeTown_Gym_1F] [Heat Badge 4 won vs Flannery, Lavaridge. TM99 Overheat got. Team: Swellow, Noctowl, Hawlucha, Noibat, Ninjask, Staravia L32 (fainted, heal). Team Magma Maxie beaten on Mt Chimney. Next: Mossdeep/Sootopolis route, or Winona in Fortree? Check state.]
+- [2:52, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: STARAVIA:33 NOCTOWL:32 HAWLUCHA:32 NOIBAT:29 NINJASK:28 SWELLOW:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [2:57, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: STARAVIA:33 NOCTOWL:33 HAWLUCHA:33 NOIBAT:29 NINJASK:29 SWELLOW:32.
+- [2:57, 4 badges, PetalburgCity_PokemonCenter_1F] LOST to Norman (Petalburg Gym) at party L32-33: Spinda30 Vigoroth30 Kecleon31 Linoone32 Slaking34. Slaking/Normal hits hard; flying is neutral vs Normal. Need levels: train on Route 104 before rematch. Money dropped to negative after loss (blackout cost).
+- [3:13, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: STARAPTOR:35 NOCTOWL:35 HAWLUCHA:35 NOIBAT:32 NINJASK:31 SWELLOW:35. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:15, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:15, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: STARAPTOR:36 NOCTOWL:36 HAWLUCHA:35 NOIBAT:33 NINJASK:32 SWELLOW:36.
+- [3:17, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 (Balance) won vs Norman, Petalburg, at ~L35 team. Staraptor learned Close Combat (Normal-killer). Got HM03 Surf, TM34 Facade, Vs Seeker. Team: Staraptor L35, Noctowl L35, Hawlucha L35, Swellow L35, Noibat L32, Ninjask L31. Next: Fortree Winona (Flying gym) or Mossdeep/Sootopolis via Surf.
+- [4:40, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SWELLOW:42 NOCTOWL:42 NINJASK:37 NOIBAT:37 STARAPTOR:43 HAWLUCHA:40. Theirs: DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43.
+- [4:44, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:44, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SWELLOW:42 NOCTOWL:43 NINJASK:38 NOIBAT:37 STARAPTOR:44 HAWLUCHA:40.
+- [4:44, 6 badges, FortreeCity_Gym] Badge 6 (Feather) won vs Winona, Fortree. TM92 Brave Bird got. Team: Noctowl L43 (Moonblast learned), Staraptor L44, Swellow L42, Hawlucha L40, Noibat L37, Ninjask L38. Next: Mossdeep / Sootopolis route (Wattson-type badge 7 etc.). Check state.
+- [5:13, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:57, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: STARAPTOR:49 NOCTOWL:50 NOIVERN:43 HAWLUCHA:47 NINJASK:44 SWELLOW:48. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:03, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:03, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: STARAPTOR:50 NOCTOWL:50 NOIVERN:44 HAWLUCHA:47 NINJASK:45 SWELLOW:49.
+- [6:04, 7 badges, MossdeepCity_PokemonCenter_1F] [Mossdeep] Badge 7 (Mind) won vs Tate&Liza (Claydol, Xatu, Grumpig, Gardevoir, Lunatone, Solrock ~L45-49). Gym has many trainers between; the team needed two heals. Team ~L43-50: Staraptor L49 (Brave Bird), Noctowl L50, Noivern L43, Hawlucha L47, Ninjask L44, Swellow L48. Got TM45 Calm Mind, Dive. Next: check Next line in state; likely Sootopolis / Wattson area.
+- [6:13, 7 badges, MossdeepCity_StevensHouse] [Mossdeep, 6:13, 7 badges] Helped Steven vs Maxie at Space Center (won, Maxie retreated). Got HM08 Dive from Steven. Next: Dive on Route 128 to Seafloor Cavern (Aqua). Team: Staraptor L51, Noctowl L51, Swellow L49, Hawlucha L48, Noivern L44, Ninjask L46. Only 1 Premier Ball - buy Poke Balls at Mossdeep Mart.
+- [6:34, 7 badges, SeafloorCavern_Room1] (auto) Caught: EMOLGA:48. Party: STARAPTOR:52 NOCTOWL:52 NOIVERN:45 HAWLUCHA:49 NINJASK:48 SWELLOW:51.
+- [6:35, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [6:44, 7 badges, MossdeepCity_PokemonCenter_1F] [6:44, 7 badges, MossdeepCity_PokemonCenter_1F] Beat Archie at Seafloor Cavern (Shelly fainted Staraptor earlier; Archie won with auto). Caught EMOLGA L48 (went to PC, box BOX1 - party was full). Team: Noctowl L54, Staraptor L53, Swellow L52, Hawlucha L50, Noivern L46, Ninjask L48. Next: Dive on Route 126 into Sootopolis, find Wallace in Cave of Origin. Hyper Potions x5 left.
+- [6:58, 7 badges, CaveOfOrigin_B1F] [6:58, 7 badges, CaveOfOrigin_B1F] Wallace talked (answered Sky Pillar). 0/3 trials. Next: guardian Skarmory at MtChimney (go(to="guardian")). Team: Hawlucha L51, Noctowl L54, Noivern L47, Ninjask L49, Staraptor L54, Swellow L53. Wild Oricorio Baile (Fire/Flying) L49 in Cave of Origin fainted to a Swellow hit before I could catch it (battle did not weaken-check).
+- [7:18, 7 badges, PacifidlogTown] (auto) Caught: TOGEKISS:53. Party: PIDGEOT:52 NOCTOWL:56 NOIVERN:48 STARAPTOR:55 SWELLOW:54 HAWLUCHA:52.
+- [7:18, 7 badges, PacifidlogTown] [7:17, 7 badges, PacifidlogTown] Caught TOGEKISS L53 (wild, Pacifidlog; in BOX1 since party full). Passed 3 of 3 Sky Pillar trials, got Poke Flute + Master Ball. Party: Pidgeot L52 (Pidgeotite, healed needed), Noctowl L56, Noivern L48, Staraptor L55, Swellow L54, Hawlucha L52. Next: Sky Pillar / Rayquaza flow.
+- [7:22, 7 badges, SkyPillar_3F] (auto) Caught: GLIGAR:49. Party: PIDGEOT:52 NOCTOWL:56 NOIVERN:48 STARAPTOR:55 SWELLOW:54 HAWLUCHA:52.
+- [7:35, 7 badges, SkyPillar_5F] (auto) Caught: BEAUTIFLY:49. Party: HAWLUCHA:52 NOCTOWL:56 NOIVERN:49 STARAPTOR:55 SWELLOW:54 PIDGEOT:53.
+- [7:40, 7 badges, SootopolisCity] [7:40, 7 badges, SootopolisCity] Sky Pillar top visited (Lugia scene via Reed fight at 14,8). Maxie/Archie talked; Groudon/Kyogre gone. Next: Juan's Gym in Sootopolis (8th badge). Team: Noctowl L56, Hawlucha L53, Staraptor L55, Swellow L54, Pidgeot L53 (Pidgeotite), Noivern L49. Beautifly L49 in BOX1.
+- [7:40, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: HAWLUCHA:53 NOCTOWL:56 NOIVERN:49 STARAPTOR:55 SWELLOW:54 PIDGEOT:53. Theirs: CRAWDAUNT:53 LUDICOLO:53 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54.
+- [7:44, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:44, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: HAWLUCHA:53 NOCTOWL:57 NOIVERN:50 STARAPTOR:56 SWELLOW:55 PIDGEOT:53.
+- [7:52, 8 badges, CaveOfOrigin_B1F] (auto) Caught: TORNADUS_INCARNATE:50. Party: HAWLUCHA:55 NOCTOWL:58 NOIVERN:51 STARAPTOR:58 SWELLOW:56 PIDGEOT:55.
+- [7:53, 8 badges, CaveOfOrigin_B1F] [7:50, 8 badges, Sootopolis] Badge 8 done (Juan). Caught legend TORNADUS (Master Ball, in BOX1; cave of origin B1F 9,13). Legends 1 of 3. Next: Weather Institute Route119 -> storm cave legends; sealed ruins later. Then 4 leader rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan).
+- [8:05, 8 badges, TerraCave_End] (auto) Caught: LANDORUS_INCARNATE:54. Party: HAWLUCHA:56 NOCTOWL:59 NOIVERN:52 STARAPTOR:59 SWELLOW:58 PIDGEOT:55.
+- [8:10, 8 badges, Route120] (auto) Caught: SCYTHER:55. Party: HAWLUCHA:56 NOCTOWL:59 NOIVERN:52 STARAPTOR:59 SWELLOW:58 PIDGEOT:56.
+- [8:13, 8 badges, Route124] (auto) Caught: PELIPPER:55. Party: PIDGEOT:56 NOCTOWL:59 NOIVERN:52 STARAPTOR:59 SWELLOW:58 HAWLUCHA:56.
+- [8:34, 8 badges, MarineCave_End] (auto) Caught: ARTICUNO:55. Party: SWELLOW:60 NOCTOWL:61 PIDGEOT:57 STARAPTOR:61 NOIVERN:54 HAWLUCHA:57.
+- [8:34, 8 badges, MarineCave_End] [8:34, 8 badges, MarineCave_End] Legends 3 of 3 done (Tornadus, Landorus, Articuno via Master Ball). Grunts/Archie beaten. Now: 4 Gym leader rematches (0/4). Plan: Winona (Fortree), Tate&Liza (Mauville), Wattson, Flannery, Norman, Juan, Roxanne, Brawly. Team: Swellow L60, Noctowl L61, Pidgeot L57 (Pidgeotite), Staraptor L61, Noivern L54, Hawlucha L57. Balls low: GREAT x6, PREMIER x2. Mega Pidgeot auto-evolves in battle. Wild Scyther, Pelipper, Mantine (fainted), Articuno(caught in PC).
+- [8:38, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: SWELLOW:60 NOCTOWL:61 PIDGEOT:57 STARAPTOR:61 NOIVERN:54 HAWLUCHA:57. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [8:40, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [8:43, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: SWELLOW:60 NOCTOWL:62 PIDGEOT:57 STARAPTOR:62 NOIVERN:55 HAWLUCHA:57. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [8:46, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [8:47, 8 badges, MossdeepCity_PokemonCenter_1F] [8:46, 8 badges, MossdeepCity_Gym] Tate&Liza rematch won (leader rematches 2 of 4: Winona, Tate&Liza). Still to do: Wattson, Flannery, Norman, Juan, Roxanne, Brawly. Note: rematch text says 'come back tomorrow' and 'GYM LEADERS who vouch: 2, asks for four'. Next: Wattson in Mauville.
+- [8:58, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: HAWLUCHA:58 NOCTOWL:64 PIDGEOT:58 STARAPTOR:63 NOIVERN:57 SWELLOW:61. Theirs: GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:02, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:03, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: HAWLUCHA:58 NOCTOWL:64 PIDGEOT:59 STARAPTOR:64 NOIVERN:57 SWELLOW:61. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:07, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:08, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: HAWLUCHA:59 NOCTOWL:65 PIDGEOT:60 STARAPTOR:64 NOIVERN:57 SWELLOW:61. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:11, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:12, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: HAWLUCHA:60 NOCTOWL:66 PIDGEOT:60 STARAPTOR:65 NOIVERN:58 SWELLOW:62. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [9:16, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [9:17, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: HAWLUCHA:60 NOCTOWL:66 PIDGEOT:61 STARAPTOR:65 NOIVERN:59 SWELLOW:63. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:19, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:21, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: HAWLUCHA:61 NOCTOWL:67 PIDGEOT:61 STARAPTOR:66 NOIVERN:59 SWELLOW:63. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:23, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:23, 8 badges, DewfordTown_Gym] [9:23, 8 badges, DewfordTown_Gym] All 8 gym leader rematches done (Wattson, Flannery, Norman, Juan, Roxanne, Brawly this session; 8/8 vouches). Next: Victory Road in Ever Grande, then Pokemon League. Buy revives at League Mart. Team: Hawlucha L62, Noctowl L67, Pidgeot L62, Staraptor L66, Noivern L60, Swellow L64. Gold Bottle Cap obtained from Brawly.
+- [9:30, 8 badges, VictoryRoad_1F] (auto) Caught: DRIFBLIM:61. Party: PIDGEOT:63 NOCTOWL:68 HAWLUCHA:62 STARAPTOR:67 NOIVERN:60 SWELLOW:64.
+- [9:32, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:42, 8 badges, EverGrandeCity_PokemonCenter_1F] [9:45, 8 badges, Ever Grande City PC] Passed Victory Road; Hisuian Braviary KO'd (not caught). Bought 6 Revive + 5 Super Potion at Lavaridge Mart (Revive is ¥2000 there). Healed at Ever Grande PC. Next: League (Elite Four). Note: go("EVER GRANDE CITY") flew to Lavaridge once, then to Ever Grande.
+- [10:10, 8 badges, EverGrandeCity_PokemonLeague_1F] [10:12, 8 badges, League hall] Passed Victory Road (trainers cleared), beat rival MAY_EVER_GRANDE (auto), healed. Bought 4 more Revives (9 total). Team: Swellow 67, Noctowl 71, Pidgeot 66 (mega), Hawlucha 67, Staraptor 71, Noivern 65. Next: Elite Four behind the door in this hall. Balls: none left (all Great/Premier/Ultra thrown at Corviknight/Golbat/Swanna and missed) — buy Poke Balls at a Mart if needed.
+- [10:11, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: SWELLOW:67 NOCTOWL:71 PIDGEOT:66 HAWLUCHA:67 STARAPTOR:71 NOIVERN:65. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [10:13, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:14, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SWELLOW:67 NOCTOWL:72 PIDGEOT:66 HAWLUCHA:68 STARAPTOR:71 NOIVERN:66. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [10:18, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:18, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: SWELLOW:67 NOCTOWL:72 PIDGEOT:67 HAWLUCHA:68 STARAPTOR:72 NOIVERN:66. Theirs: BEARTIC:58 DELIBIRD:58 CLOYSTER:61 WALREIN:62 LAPRAS:62 GLALIE:65.
+- [10:21, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:21, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: SWELLOW:67 NOCTOWL:73 PIDGEOT:67 HAWLUCHA:69 STARAPTOR:72 NOIVERN:67. Theirs: DRAMPA:64 APPLETUN:64 DRAGONAIR:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71.
+- [10:25, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:25, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: SWELLOW:67 NOCTOWL:73 PIDGEOT:68 HAWLUCHA:70 STARAPTOR:73 NOIVERN:68. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71.
+- [10:29, 8 badges, EverGrandeCity_HallOfFame] Elite Four + Champion Wallace beaten with auto battles (Sidney, Phoebe, Glacia, Drake, Wallace). Hall of Fame reached; credits rolling. Team: Swellow 67, Noctowl 73, Pidgeot 68 (mega), Hawlucha 70, Staraptor 73, Noivern 68.
+- [10:30, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER. Champion reached in Hall of Fame (Elite Four: Sidney, Phoebe, Glacia, Drake, Champion Wallace all won with auto). Final team: Swellow 67, Noctowl 74, Pidgeot 68 (mega), Hawlucha 70, Staraptor 73, Noivern 68. Reviews filed.
