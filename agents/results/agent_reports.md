@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 14:19
+# Agent reports, Dec 26 14:34
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -85,7 +85,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:08 PetalburgCity_WallysHouse**: The Pokemon party/summary text in battle shows Ampharos HP as "0/123" for a fainted Pokemon and an unlabeled number that looks like an HP or EXP value; the state listing is hard to read at a glance. Label the field clearly, e.g. "HP 0/123" or "EXP 0/123".
 - **8:08 MossdeepCity_Gym**: Pokédex INFO page (Pikachu entry): the type and weakness information is cramped and hard to read. The "ELECTRIC" label is squeezed into a thin strip, the small empty box beside it is unclear, and "Weak to Ground" sits in small text at the bottom-left outside the panel, so you can't see all weaknesses at a glance. Change: show the type as coloured chips (like the party screen) with a clear "Weak to" row of chips, and put the weaknesses inside the info panel. The list page also shows unseen numbers as "-----------" with no hint they are unknown, and it says "Seen 151 Own 14 Electric caught 13/70" in one tight header line; a two-line header with a clear "Electric caught" counter would read better.
 
-## Lost, and asked for help (9)
+## Lost, and asked for help (10)
 
 ### electric-average-0-r3x54 (8 badges, done)
 - **1:10 Route104**: Mr. Briney's boat is at Route 104 on the water, south of the shore, and I can't reach or talk to Briney to get the ride to Dewford Town; the cottage at Route 104 has no Briney in it.
@@ -101,4 +101,5 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:39 RusturfTunnel**: Team Aqua thief chase east on Route 116: the Rusturf Tunnel path east is blocked by breakable rocks (needs Rock Smash, Badge 3), and go says no way to Verdanturf. Where do I go next?
 - **2:19 SlateportCity_PokemonCenter_1F**: Rival May on Route 110 (Nincada, Diglett, Drilbur with Swords Dance) beats an all-Electric monotype team at Lv21-26; electric moves do nothing to Ground and Drilbur's Rock Slide hits Flying. What level or team is needed, and is there a way around her?
 - **8:34 Underwater_Route128**: Underwater Route 128 (dived from Route 128): where is the entrance to the Seafloor Cavern? I found only the submarine hull room (door at 38,26) and dead-end underwater pockets.
+- **12:33 NewMauville_Entrance**: NewMauville_Entrance door (north, above the room) says 'The door is locked' and the Eelektross trial in NewMauville_Inside is the next step; the wild Pokemon in the entrance room keep interrupting every walk.
 
