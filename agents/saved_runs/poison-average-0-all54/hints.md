@@ -1,2 +1,3 @@
 - [6:50, 6 badges, Route134] Next says CAPT. STERN needs me at the HARBOR in SLATEPORT CITY, but I can't find him in Slateport or the Shipyard (only a scientist and a sailor talk); where exactly is the harbor and how do I get the sea route to Mossdeep?
 - [6:51, 6 badges, SlateportCity] Captain Stern (Slateport Harbor) is not in Stern's Shipyard; where do I find him to get the sea route to Mossdeep?
+- [7:49, 7 badges, Underwater_SeafloorCavern] In Seafloor Cavern (Underwater_SeafloorCavern) after diving on Route 128, the only area is a small pool with a submarine (labelled as four rival Brendan sprites at the top, 5-8,4) blocking the way north; interacting only shows the submarine text. What triggers the next step, and does the sub need something first?

@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 2 | 1.7 | 1.3 | 11.7 |
 | NORMAN | 3 | 3 | 1.0 | 1.3 | 1.3 |
 | WINONA | 3 | 2 | 1.3 | -2.3 | 9.3 |
-| TATE_AND_LIZA | 1 | 1 | 1.0 | 0.0 | 18.0 |
+| TATE_AND_LIZA | 3 | 1 | 1.5 | 0.0 | 12.0 |
 
 ## poison-average-0-all54
 
@@ -74,6 +74,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-3 above; before: 11 wild, 39 trainers, 108 min)
   - BEEDRILL:39 NIDORINA:42 NIDORINA:40 GRAFAIAI:42 NIDORINO:40 ARBOK:42
   - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: lost** (-1 above; before: 6 wild, 55 trainers, 126 min)
+  - TOXAPEX:44 NIDORINA:50 GRAFAIAI:49 ARBOK:50 BEEDRILL:47 NIDORINA:47
+  - against CHIMECHO:46 GIRAFARIG:46 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **TATE_AND_LIZA, try 2: won** (+0 above; before: 0 wild, 0 trainers, 3 min)
+  - ARBOK:51 NIDORINA:50 GRAFAIAI:49 TOXAPEX:45 BEEDRILL:48 NIDORINA:49
+  - against CHIMECHO:46 GIRAFARIG:46 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
 
 ## poison-average-2-all54
 
@@ -101,3 +107,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (-1 above; before: 7 wild, 7 trainers, 19 min)
   - TOXAPEX:40 NIDORINA:44 NIDORINA:39 ARBOK:42 ARBOK:39 CROBAT:41
   - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: lost** (-1 above; before: 11 wild, 43 trainers, 96 min)
+  - CROBAT:47 NIDORINA:50 NIDORINA:46 ARBOK:50 TOXAPEX:49 TOXTRICITY_AMPED:47
+  - against CHIMECHO:46 GIRAFARIG:46 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **TATE_AND_LIZA, try 2: lost** (-1 above; before: 0 wild, 0 trainers, 3 min)
+  - ARBOK:50 NIDORINA:50 NIDORINA:47 CROBAT:47 TOXAPEX:49 TOXTRICITY_AMPED:47
+  - against CHIMECHO:46 GIRAFARIG:46 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
