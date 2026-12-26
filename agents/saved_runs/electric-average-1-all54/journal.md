@@ -59,3 +59,11 @@
 - [10:06, 7 badges, NewMauville_Entrance] (auto) Caught: EELEKTRIK:49. Party: ROTOM:56 LUXRAY:57 DEDENNE:56 AMPHAROS:51 BOLTUND:59 MANECTRIC:50.
 - [10:20, 7 badges, NewMauville_Entrance] (auto) Caught: TYNAMO:38. Party: AMPHAROS:51 LUXRAY:57 DEDENNE:56 MANECTRIC:51 BOLTUND:59 ROTOM:56.
 - [10:30, 7 badges, NewMauville_Entrance] (auto) Caught: VOLTORB:29. Party: AMPHAROS:52 LUXRAY:58 DEDENNE:56 MANECTRIC:51 BOLTUND:60 ROTOM:57.
+- [10:34, 7 badges, MauvilleCity_PokemonCenter_1F] [10:35] Took over. 7 badges. Team: Boltund L60, Luxray L58, Dedenne L56, Manectric L51, Rotom L57, Ampharos L52. Heading into New Mauville for the Eelektross trial (Sky Pillar trial 1/3). No regular Poke Balls in bag (only Master Ball), buy some when possible.
+- [10:49, 7 badges, NewMauville_Inside] [10:50] Trial 1 (Eelektross, NewMauville_Inside) passed: Eelektrossite + Master Ball (Eelektross went to PC, took it out to team). Got Mega Ring. Wattson gave basement key. Next: trial 3 Magnezone at Mossdeep City, then Sky Pillar on Route 131 (go SkyPillar_Top).
+- [10:51, 7 badges, Route119] (auto) Caught: ELEKID:29. Party: AMPHAROS:53 LUXRAY:58 DEDENNE:57 BOLTUND:60 ROTOM:57 EELEKTROSS:56.
+- [11:03, 7 badges, SkyPillar_Top] [11:04, 7 badges] Sky Pillar trial 3/3 passed (Magnezone guardian, Master Ball + Poke Flute). Swapped Ampharos to PC for Magnezone L57. Zekrom seen at Sky Pillar top (event). Next: Sootopolis City (Maxie & Archie), then Sootopolis Gym (badge 8).
+- [11:07, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: LUXRAY:59 DEDENNE:57 BOLTUND:61 ROTOM:58 EELEKTROSS:56 MAGNEZONE:57. Theirs: CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57.
+- [11:11, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [11:11, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: LUXRAY:60 DEDENNE:57 BOLTUND:62 ROTOM:59 EELEKTROSS:56 MAGNEZONE:57.
+- [11:11, 8 badges, SootopolisCity_Gym_1F] [11:10, 8 badges, Sootopolis Gym] Rain Badge from Juan (Crawdaunt etc). Got TM95 Hydro Pump, HM07 Waterfall. Party: Luxray L59, Dedenne L57, Boltund L61, Rotom L58, Eelektross L56, Magnezone L57 (Ampharos & others in PC). Next: Victory Road (Ever Grande / Elite Four). Check state Next.

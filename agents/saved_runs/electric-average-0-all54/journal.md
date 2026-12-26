@@ -78,3 +78,5 @@
 - [9:55, 7 badges, MauvilleCity_PokemonCenter_1F] [9:55, 7 badges, Mauville PC] Rotom trial passed (1 of 3) - Rotom joined, went to PC (party full). Got Zap Plate, Master Ball. Galvantula out of Discharge/Bug Buzz PP; heal. Next: Eelektross guardian at New Mauville (Route110 area), then 2 more trials for Sky Pillar.
 - [10:12, 7 badges, NewMauville_Entrance] (auto) Caught: VOLTORB:29. Party: MANECTRIC:52 DEDENNE:54 EMOLGA:53 PIKACHU:53 ZEBSTRIKA:55 GALVANTULA:59.
 - [10:13, 7 badges, NewMauville_Entrance] (auto) Caught: MAGNEMITE:29. Party: MANECTRIC:52 DEDENNE:54 EMOLGA:53 PIKACHU:53 ZEBSTRIKA:55 GALVANTULA:59.
+- [10:30, 7 badges, NewMauville_Entrance] (auto) Caught: ORICORIO_POM_POM:49. Party: MANECTRIC:53 DEDENNE:55 EMOLGA:54 PIKACHU:54 ZEBSTRIKA:56 GALVANTULA:59.
+- [10:31, 7 badges, NewMauville_Entrance] (auto) Caught: KILOWATTREL:49. Party: MANECTRIC:54 DEDENNE:55 EMOLGA:54 PIKACHU:54 ZEBSTRIKA:56 GALVANTULA:59.

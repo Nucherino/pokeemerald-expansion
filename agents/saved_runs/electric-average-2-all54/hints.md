@@ -6,3 +6,4 @@
 - [10:30, 7 badges, MossdeepCity_StevensHouse] After Trial 2 (Eelektross, New Mauville), the Sky Pillar trial 3 says a guardian Magnezone appeared at Mossdeep City guarding something old; I can't find where Magnezone is in Mossdeep.
 - [10:52, 8 badges, SootopolisCity_Gym_1F] Victory Road needs 3 legendary Pokémon faced. The quest log says the legends are listed under LEGENDS, but I only know Rotom and Zekrom (Zekrom flew off Sky Pillar). Where are the other legendaries, and how do I face them?
 - [11:03, 8 badges, Route119_WeatherInstitute_2F] Weather Scientist text cuts off at 'the drought stays until you…' and repeats; how do I get him to give a storm so the legendary cave appears?
+- [11:21, 8 badges, TerraCave_End] Victory Road needs 3 legendary Pokemon faced; after the Weather Institute drought talk (Route 116 cave mouth) I cannot find where Groudon/the next legend is. Terra Cave end is empty. Where is the next legend?

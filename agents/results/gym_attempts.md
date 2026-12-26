@@ -14,7 +14,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 2 | 1.3 | 1.0 | 13.7 |
 | WINONA | 3 | 1 | 1.7 | -1.0 | 13.7 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 2.7 | 8.0 |
-| JUAN | 1 | 1 | 1.0 | 3.0 | 21.0 |
+| JUAN | 2 | 2 | 1.0 | 3.5 | 22.5 |
+| WATTSON rematch | 1 | 1 | 1.0 | 7.0 | 4.0 |
+| FLANNERY rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
+| ROXANNE rematch | 1 | 0 | 3.0 | 8.0 | 0.0 |
+| BRAWLY rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
+| NORMAN rematch | 1 | 0 | - | - | - |
 
 ## electric-average-0-all54
 
@@ -78,6 +83,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+4 above; before: 6 wild, 49 trainers, 99 min)
   - BOLTUND:54 LUXRAY:53 MANECTRIC:46 ROTOM:49 AMPHAROS:46 DEDENNE:52
   - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+4 above; before: 24 wild, 36 trainers, 126 min)
+  - LUXRAY:59 DEDENNE:57 BOLTUND:61 ROTOM:58 EELEKTROSS:56 MAGNEZONE:57
+  - against CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
 
 ## electric-average-2-all54
 
@@ -111,3 +119,24 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+3 above; before: 21 wild, 29 trainers, 111 min)
   - BOLTUND:60 DEDENNE:56 AMPHAROS:59 MANECTRIC:53 TADBULB:53 GALVANTULA:57
   - against CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **WATTSON rematch, try 1: won** (+7 above; before: 4 wild, 9 trainers, 46 min)
+  - GALVANTULA:63 DEDENNE:60 AMPHAROS:63 MANECTRIC:58 BOLTUND:65 TADBULB:57
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 3 min)
+  - TADBULB:58 DEDENNE:61 AMPHAROS:64 MANECTRIC:59 BOLTUND:66 GALVANTULA:64
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **ROXANNE rematch, try 1: lost** (+8 above; before: 0 wild, 0 trainers, 2 min)
+  - GALVANTULA:64 DEDENNE:62 AMPHAROS:64 MANECTRIC:59 BOLTUND:66 TADBULB:58
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **ROXANNE rematch, try 2: lost** (+8 above; before: 0 wild, 0 trainers, 1 min)
+  - AMPHAROS:64 DEDENNE:62 GALVANTULA:64 MANECTRIC:59 BOLTUND:66 TADBULB:58
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **ROXANNE rematch, try 3: won** (+8 above; before: 0 wild, 0 trainers, 5 min)
+  - TADBULB:58 DEDENNE:62 GALVANTULA:65 MANECTRIC:60 BOLTUND:66 AMPHAROS:64
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+9 above; before: 0 wild, 5 trainers, 7 min)
+  - TADBULB:58 DEDENNE:62 GALVANTULA:65 MANECTRIC:60 BOLTUND:67 AMPHAROS:64
+  - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **NORMAN rematch, try 1: lost** (+9 above; before: 0 wild, 0 trainers, 2 min)
+  - AMPHAROS:65 DEDENNE:63 GALVANTULA:66 MANECTRIC:60 BOLTUND:67 TADBULB:58
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58

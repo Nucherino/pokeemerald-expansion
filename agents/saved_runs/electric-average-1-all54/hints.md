@@ -10,3 +10,4 @@
 - [10:11, 7 badges, Route110] New Mauville: the door from NewMauville_Entrance to NewMauville_Inside says 'The door is locked' and there is no way on foot or Surf; how is it opened to reach Eelektross and the Sky Pillar trials?
 - [10:14, 7 badges, MauvilleCity] Wattson is not in Mauville Gym (went to 5,2 inside, nobody) nor in Mauville City outside; where is Wattson standing so I can get the BASEMENT KEY for New Mauville's locked door?
 - [10:16, 7 badges, NewMauville_Entrance] I talked to the man at the bottom of Mauville Gym and got 'You've powered the door open!' but New Mauville's NewMauville_Entrance door (4,1) still says locked. Wattson is not in the gym or Mauville City. Which exact person or place gives the BASEMENT KEY?
+- [10:40, 7 badges, NewMauville_Entrance] New Mauville Entrance: the north door to NewMauville_Inside says 'The door is locked' and the Sky Pillar trial 1 (Eelektross) is inside. What unlocks it?

@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 00:40
+# Agent reports, Dec 26 00:55
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -15,7 +15,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **2:39 Route110**: Electric monotype run vs MAY on Route 110 (Nincada L20, Diglett L20, Drilbur L22, all Ground): Electric moves do nothing to Ground foes ("It doesn't affect the opposing Drilbur"), and Pikachu has no other attack. Our Joltik's Absorb (Grass, 2x on Ground) was the only answer and it had fainted earlier in the same fight, so the whole team was lost to one trainer. Electric-only sets with no coverage for Ground should get a Ground-answer TM or a learnable non-Electric move, or the rival should not stack Ground types this early.
 - **4:23 LavaridgeTown_PokemonCenter_1F**: Flannery's gym battle (auto): after the win, the whole party showed 0/HP (only Dedenne at 45/88) while the badge was given. Flannery's team (Ponyta, Camerupt, Numel, Slugma, Torkoal, all L31-33) was a long 25-turn fight; the party looked fainted after it. Worth checking the post-battle HP display.
 
-### electric-average-1-all54 (7 badges, playing)
+### electric-average-1-all54 (8 badges, playing)
 - **3:33 MeteorFalls_1F_1R**: Meteor Falls: I threw all 10 balls (3 Poke, 6 Great, 1 Premier) at a wild Oricorio Pom-Pom at 18% HP and it still was not caught; the catch tool then ran out of normal balls and left only the Master Ball, so a wild Pachirisu nearby cannot be caught. Balls seem to run out too fast and the Mart stock is hard to reach, so a wild catch with 10 balls should be easier, or the Oricorio should have been weakened further before throwing.
 - **4:18 PetalburgCity_PokemonCenter_1F**: After the Norman battle (won by auto), the state screen showed all six Pokémon at 0 HP with no fainted message, and Wally's house was not a Center. The Center healed them to full, so the save is fine, but the state read was confusing and the battle report did not say the team had fainted.
 - **7:30 Route121**: Wild TOXTRICITY_LOW_KEY on Route 121 (Lv42, Electric/Poison) was a catch target, but Boltund went down in one call to a wild fight, and then my Luxray's Bite fainted it before I could weaken it into a ball throw; `catch` threw one ball and then sent a battle on with no way to weaken it safely. The catch tool would be fairer if it stopped to ask before attacking.
@@ -27,7 +27,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (20)
+## Reviews (21)
 
 ### electric-average-0-all54 (7 badges, playing)
 - **1:36 RustboroCity_Gym**: Score 3/5. Winning Roxanne with an all-Electric team is satisfying, but the stretch was grindy: the team kept running out of HP on Route 104 and I spent many trips to the Pokémon Center. Electric is great against Rock and Flying-type foes but has zero effect on Geodude (Rock/Ground), so Joltik's Absorb (Grass) carried that fight. Electrike only had Normal moves until it learned Shock Wave by chance during training, which felt like a trap for a monotype Electric run. The gym's Potion-healing Nosepass and the Amaura with Take Down hit hard for an early gym.
@@ -37,13 +37,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:39 FortreeCity_Gym**: 8/10. The Winona fight was the best moment of this stretch: her Tropius (Solar Beam, Synthesis healing in sun) and Swellow (Facade) made each switch count, and sweeping with Electric Discharge chains felt rewarding. The Route 119/120 wild catches and the Exp Share keep the team levelled without grinding, which is pleasant. What dragged was the walk back to Fortree after the first loss and having to re-run the gym; a Pokémon Center nearer the gym would help. The team felt powerful against bosses, though Electric moves are limited against Ground and Grass types, so switching did most of the work.
 - **8:48 MossdeepCity_Gym**: 8/10. The stretch from Winona to the Mind Badge was fun: a real mix of Route 119-120 catches, the Team Aqua hideout with its grunt ladder, and the Mossdeep Gym's double battles against Psychic and Ghost trainers that made the team feel tested. Psychic-type leaders with Confuse Ray and Psychic chip damage pushed my Galvantula and Zebstrika close to fainting, so I had to use items and switches to win, which felt right. The team felt powerful against bosses, though a monotype Electric team has real holes against Ground (Claydol) and Rock/Psychic, so type coverage needs thought. What dragged a little was the long walk back and forth between towns and healing trips, and the Lilycove cove gate (a Wailmer NPC with no clear instruction) took some guessing.
 
-### electric-average-1-all54 (7 badges, playing)
+### electric-average-1-all54 (8 badges, playing)
 - **0:43 RustboroCity_Gym**: Score 4. Fun: the monotype Electric team works well with Luxio and Joltik, and Joltik's Absorb is a nice counter to the Rock gym. Dragged a bit: Tommy and Marc double battle at the gym entrance hit hard at Lv9-13, and Electric moves are useless against Geodude, so I had to rely on Bite and Absorb. Confusing: the foe targeting in double battles ("foe 1" / "foe 2") shifts as foes faint, so I lost track of which Geodude I was hitting. Team feels solid now; Electrike is still weak and needs levels.
 - **2:36 MauvilleCity_Gym**: Score 3 of 5. Wattson's gym was the first real wall in a monotype run: with only Electric moves, Chinchou (Water/Electric) shrugged off Spark and then chained Confuse Ray and Icy Wind, and Manectric/Emolga got Super Potion and Howl stalls, so each fight felt like a grind of 1-2 attacks at a time. The win came from switching out to fresh Pokémon and using Bite and Tackle, which felt good once it clicked. Monotype Electric feels thin on coverage for Electric-heavy gyms; I would like a few more Electric-type moves that hit Electric (or a Ground-type gym hint earlier).
 - **4:00 LavaridgeTown_Gym_1F**: Four badges in, the electric-only team is fun to run: Luxray and Boltund sweep most gyms, and Flannery's gym went quickly with Electric moves. The Wattson fight was the hard one, with Chinchou's Volt Absorb-type wall; Maxie on Mt Chimney was a fair boss. Mt Chimney's Magma grunts and the trainer chain on the way to Lavaridge felt easy for a team this strong. Route/gym pacing is smooth; nothing is blocking.
 - **4:18 PetalburgCity_WallysHouse**: Balance Badge from Norman: Spinda, Vigoroth, Kecleon, Linoone and Slaking were all Normal-typed, so the all-Electric team hit them neutrally and it took 22 turns with a Boltund lost to fainting. The Petalburg gym maze with its confusion-room sign and gym trainers in a line was a fun detour, but the path forward is not explained anywhere. Electric type has been a satisfying route so far, though some of the mid-game fights were long grinds against neutral types. Surf from Dad was a nice reward.
 - **7:19 FortreeCity_Gym**: 6/10 so far: the electric team is fun to run, and the Gym fights flow well, but Winona's 21-turn fight with several members at 0 HP shows how grindy the flying gyms are for a monotype. Using auto hid the turn-by-turn decisions, which made the boss feel less like a challenge.
 - **9:00 MossdeepCity_Gym**: 8/10 The stretch from Fortree to Mossdeep was enjoyable: Winona's flying gym, the Mt Pyre and Magma hideout detour, and Maxie's fight all moved along with clear goals. The Mind Badge fight against Tate & Liza was the highlight: the double battle made type matchups interesting (Dark moves into Psychic, Electric into Flying), and the twins brought real variety (Claydol, Xatu, Gardevoir, Solrock, Grumpig, Lunatone). The team felt powerful; Boltund, Luxray and Rotom carried most fights, and Exp Share kept the bench up. Dragged a little: long walks between towns and a lot of trainer-by-trainer clearing, and the moves-to-forget prompt for a new move arrives mid-battle and is fiddly. Confusing: the quest line 'Next' pointed at things that were not obvious from the map (Mossdeep sea route blocked until the Captain).
+- **11:11 SootopolisCity_Gym_1F**: 8/10 Juan's Gym battle was a satisfying payoff, and Electric monotype makes Water gyms feel like a real advantage. The Sky Pillar trials, with a Magnezone guardian and a Zekrom encounter at the top, gave the late game a strong story beat. The run has a lot of back-and-forth between Mossdeep, Route 131 and Sootopolis that could be tightened, and the auto-battle tool skips the tension of boss fights, which I'd like to play myself. Overall it is well paced and fun for a single-type run.
 
 ### electric-average-2-all54 (8 badges, playing)
 - **1:40 RustboroCity_Gym**: Score 3 of 5. Beating Roxanne felt good, but the Electric-only constraint hurts badly against Rock and Ground: Thunder Shock does nothing to Geodude, Electrike and Flaaffy both fell fast to Rock Throw and Take Down, and my Bug/Electric Joltik only won because Absorb (Grass) hits Rock hard. Wild grinding on Route 104 and 116 was slow and costly in healing trips. The Stone Badge and the Rock Tomb TM were a nice reward; the Shock Wave learn prompt was clear enough.
@@ -68,13 +69,13 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:40 RustboroCity_Gym**: Start menu (the list POKéDEX, POKéMON, BAG, Aaa, SAVE, OPTION): the cursor stays where it was last time, so a blind "START + DOWN + A" opened OPTION and a later press went to SAVE instead of POKéMON. The labels are also unclear: "Aaa" is the trainer card but nothing says so. Change: label it "TRAINER" or "CARD", and put the cursor on POKéMON or show a short icon beside each entry. The party screen itself is clear: HP bars, status tags and the "Choose a POKéMON" line read well.
 - **6:39 FortreeCity_Gym**: Start menu: SAVE and OPTION sit right under POKéNAV and Aaa, with no label on the QUESTS entry; it only opens with SELECT inside the menu, and I pressed A on SAVE by accident and got a save prompt. Suggest a visible QUESTS entry in the list, and a Yes/No default of NO on the save prompt.
 
-## Lost, and asked for help (22)
+## Lost, and asked for help (25)
 
 ### electric-average-0-all54 (7 badges, playing)
 - **5:22 PetalburgCity_PokemonCenter_1F**: Norman's Petalburg gym: Spinda, Vigoroth, Kecleon, Linoone, Slaking. Our all-electric team lost. What is the best way to beat Slaking and Kecleon?
 - **9:33 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern, four rival Brendan-looking objects sit in a row on the shore at y=4 (they are the submarine, interact says SUBMARINE EXPLORER 1); the water pool is enclosed and no Team Aqua trainer is visible. How do I proceed?
 
-### electric-average-1-all54 (7 badges, playing)
+### electric-average-1-all54 (8 badges, playing)
 - **0:06 Route103**: Next says meet Prof Birch's child on Route 103 north of Oldale, but no rival appears at the places I walked (north grass, Oldale side, near the boy 1 and the wild Electrike). Where exactly does the rival trigger?
 - **0:54 Route116**: After Rustboro Badge, the quest says chase the Team Aqua thief east along Route 116, but the east tunnel door at (65,10) on Route 116 says no way to reach it.
 - **1:10 Route104_MrBrineysHouse**: Dewford, Mauville, Verdanturf, Slateport all need a field move I don't have (Surf/Rock Smash); not sure how the story opens the road after Rustboro Gym badge 1. Where does Mr. Briney's boat or the next story step come from?
@@ -87,6 +88,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:11 Route110**: New Mauville: the door from NewMauville_Entrance to NewMauville_Inside says 'The door is locked' and there is no way on foot or Surf; how is it opened to reach Eelektross and the Sky Pillar trials?
 - **10:14 MauvilleCity**: Wattson is not in Mauville Gym (went to 5,2 inside, nobody) nor in Mauville City outside; where is Wattson standing so I can get the BASEMENT KEY for New Mauville's locked door?
 - **10:16 NewMauville_Entrance**: I talked to the man at the bottom of Mauville Gym and got 'You've powered the door open!' but New Mauville's NewMauville_Entrance door (4,1) still says locked. Wattson is not in the gym or Mauville City. Which exact person or place gives the BASEMENT KEY?
+- **10:40 NewMauville_Entrance**: New Mauville Entrance: the north door to NewMauville_Inside says 'The door is locked' and the Sky Pillar trial 1 (Eelektross) is inside. What unlocks it?
+- **11:13 EverGrandeCity**: Victory Road is closed until I face three Hoenn legendary Pokémon; the state says 'the entry LEGENDS in this log says where they are' but I can't find a legends list. Where are the legendaries in this hack?
 
 ### electric-average-2-all54 (8 badges, playing)
 - **1:45 Route116**: After beating Roxanne, Team Aqua stole Devon's goods and the thief fled east along Route 116, but the road east (door at 65,10 and Verdanturf/Route 117) says it needs a field move I don't have. Where does the story go next?
@@ -97,4 +100,5 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:30 MossdeepCity_StevensHouse**: After Trial 2 (Eelektross, New Mauville), the Sky Pillar trial 3 says a guardian Magnezone appeared at Mossdeep City guarding something old; I can't find where Magnezone is in Mossdeep.
 - **10:52 SootopolisCity_Gym_1F**: Victory Road needs 3 legendary Pokémon faced. The quest log says the legends are listed under LEGENDS, but I only know Rotom and Zekrom (Zekrom flew off Sky Pillar). Where are the other legendaries, and how do I face them?
 - **11:03 Route119_WeatherInstitute_2F**: Weather Scientist text cuts off at 'the drought stays until you…' and repeats; how do I get him to give a storm so the legendary cave appears?
+- **11:21 TerraCave_End**: Victory Road needs 3 legendary Pokemon faced; after the Weather Institute drought talk (Route 116 cave mouth) I cannot find where Groudon/the next legend is. Terra Cave end is empty. Where is the next legend?
 
