@@ -19,14 +19,14 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON rematch | 2 | 2 | 1.0 | 7.0 | 1.0 |
 | NORMAN rematch | 3 | 3 | 1.0 | 7.3 | 0.0 |
 | WINONA rematch | 3 | 3 | 1.0 | 7.7 | 0.0 |
+| SIDNEY | 3 | 3 | 1.0 | 3.3 | 5.7 |
+| PHOEBE | 3 | 3 | 1.0 | 2.3 | 0.0 |
+| GLACIA | 3 | 3 | 1.0 | 5.0 | 0.0 |
+| DRAKE | 3 | 3 | 1.0 | 4.3 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 2.3 | 0.0 |
 | ROXANNE rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
 | BRAWLY rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
 | TATE_AND_LIZA rematch | 2 | 2 | 1.0 | 8.0 | 5.0 |
-| SIDNEY | 2 | 2 | 1.0 | 3.5 | 5.0 |
-| PHOEBE | 2 | 2 | 1.0 | 2.5 | 0.0 |
-| GLACIA | 2 | 2 | 1.0 | 5.5 | 0.0 |
-| DRAKE | 2 | 2 | 1.0 | 4.5 | 0.0 |
-| WALLACE | 2 | 2 | 1.0 | 2.5 | 0.0 |
 
 ## dragon-average-0-r3x54
 
@@ -78,6 +78,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 9 min)
   - TYRANTRUM:58 NOIVERN:65 NOIVERN:62 GOODRA:65 CYCLIZAR:64 GARCHOMP:59
   - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **SIDNEY, try 1: won** (+3 above; before: 7 wild, 18 trainers, 58 min)
+  - HAXORUS:61 NOIVERN:70 NOIVERN:67 GOODRA:69 GARCHOMP:64 CYCLIZAR:71
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - HAXORUS:61 NOIVERN:71 NOIVERN:67 GOODRA:69 GARCHOMP:65 CYCLIZAR:71
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - HAXORUS:61 NOIVERN:71 NOIVERN:68 GOODRA:70 GARCHOMP:65 CYCLIZAR:71
+  - against BEARTIC:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE:67
+- **DRAKE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - HAXORUS:61 NOIVERN:72 NOIVERN:68 GOODRA:70 GARCHOMP:66 CYCLIZAR:72
+  - against SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 DRAGONITE:65 SALAMENCE:68
+- **WALLACE, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - HAXORUS:61 NOIVERN:72 NOIVERN:69 GOODRA:70 GARCHOMP:66 CYCLIZAR:73
+  - against SWAMPERT:68 PELIPPER:68 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71
 
 ## dragon-average-1-r3x54
 

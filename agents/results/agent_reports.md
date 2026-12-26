@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 12:52
+# Agent reports, Dec 26 12:56
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -13,7 +13,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (11)
 
-### dragon-average-0-r3x54 (8 badges, playing)
+### dragon-average-0-r3x54 (8 badges, done)
 - **8:05 FortreeCity_PokemonCenter_1F**: Winona gives TM92 Brave Bird, but the Noivern in the party can't learn it ("Noivern and Brave Bird are not compatible"). The Noivern are the team's Flying types, so the TM is a dead item for them; either make it learnable or give a compatible TM instead.
 
 ### dragon-average-1-r3x54 (8 badges, done)
@@ -32,9 +32,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (26)
+## Reviews (28)
 
-### dragon-average-0-r3x54 (8 badges, playing)
+### dragon-average-0-r3x54 (8 badges, done)
 - **1:24 RustboroCity_Gym**: 8/10 after the Stone Badge: the early route is brisk and the monotype hook (Dragon types only, Dratini/Goomy/Noibat) is a fun constraint to play around. Roxanne's team (Lileep, Geodude, Nosepass) was easy for a team around level 11-13 and the fights are quick. The Petalburg Gym visit with Dad is a short story beat, and Norman does not battle you yet, which is clear enough. The Dragon pool is thin, so the team will need a few catches of Dragon/Flying or dual types before the harder Gyms.
 - **2:46 DewfordTown_Gym**: 6/10. Since Stone Badge the stretch from Devon Corp through Route 104 to Brawly was fun in bursts: Noibat's Flying moves (Aerial Ace, Wing Attack, Gust) are the real star against Fighting-type gyms, and the Exp Share keeps the whole party levelling. It dragged at Brawly: our pure Dragon Dratini and Goomy have no resistances and no strong STAB, so Mienfoo's Fake Out and Force Palm (plus Potion-stalling to survive a 19-damage hit) turned a gym into a grind. The team felt powerful only when Noibat was alive; a Dragon monotype needs more of its own Flying or Dragon Pokémon earlier, or the Gym Leader's Fighting team should be tuned for a neutral-matchup type.
 - **3:55 MauvilleCity_Gym**: 6/10. Dragon-only team is fun in spirit, but the Electric gym was rough: Manectric's Ice Fang does 4x to Noibat (Flying/Dragon) and 2x to Goomy and Dratini, so one hit can end a Pokémon, and our only real attacking moves are Dragon/Normal with little power. Wally and the Route 110 trainers were good fun, and Cyclizar with Breaking Swipe and Bite carried a lot. Team felt powerful when healthy but fragile against bosses that hit hard; more dragon options or a Ground/Dragon teammate would help. Healing points are sparse in long gym runs.
@@ -43,6 +43,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:05 FortreeCity_Gym**: 8/10. The run from Lavaridge to Fortree has been satisfying: Flannery and Norman were real fights, and the Dragon-only team stayed viable through a long stretch of tough gyms. The Flannery loss was frustrating at first, but getting the Dragon Pulse and Rock Slide plan worked out made it feel earned. Winona's gym was a pleasant bird-themed fight, and Brave Bird was a nice reward. My team felt powerful against the bosses: Sliggoo/Goodra and the Noivern pair carried most fights, though the Noivern were fragile to Dragon Pulse from Turtonator. Some route trainers hit hard for their level, and the gym leaders' teams are clearly built to punish a single type, which is a good challenge.
 - **10:02 MossdeepCity_Gym**: 6/10 for the stretch since Feather: the story beats (Magma hideout, Archie, Maxie, the Mt Pyre trials, Tate and Liza) are fun and the bosses feel like real fights with good teams. The double battle against Tate and Liza was the highlight but also the most frustrating: Goodra and Tyrantrum got confused and hit themselves, Solrock's Levitate made my Earthquake do nothing, and the Fairy-type Gardevoir ate my Dragon moves. My Dragon-type team felt powerful on paper but had few clean answers to Psychic and Fairy foes, so every boss became a juggling act with items. Dragon-type monotype is a fun constraint that rewards careful team building.
 - **11:14 SootopolisCity_PokemonCenter_1F**: 8/10. Dragon monotype is a fun, distinctive challenge: the Dragon-type roster (Garchomp, Noivern, Goodra, Tyrantrum, Cyclizar) feels strong and the legendary trials are memorable. Juan's gym was a good fight: his Fairy/Water team (Azumarill, Lapras, Whiscash, Kingdra) hits the Dragon team hard, so auto-play left three of my six fainted, which felt earned rather than easy. The mid-game can feel like a checklist of Master Balls and trials. Rayquaza's cutscene is long and needs many button presses; a skip would help. Juan's post-battle text sets up the League's extra requirement (three legendaries and gym-leader vouching), a nice touch.
+- **14:09 EverGrandeCity_HallOfFame**: 8/10. The dragon-only run was a real journey: the Gym rematches, Victory Road and the Elite Four all felt fitting for a monotype team, and the Elite Four auto-heal between rooms helped the pace. Haxorus at L61 walked through Sidney, Phoebe, Glacia, Drake and Wallace with nothing more than Outrage and Earthquake, though the Ice users (Glacia's Beartic, Walrein) were the only fights that made me pause. Mega evolutions on the enemy side (Mega Froslass, Mega Glalie, Mega Gyarados) came up in nearly every late fight and felt like a spike in difficulty that the team did not always need to answer.
+- **14:10 LittlerootTown_BrendansHouse_2F**: 8/10. Best: the dragon-only constraint gave the whole run a clear identity, and the Gym rematches, Victory Road and the Elite Four read like a proper finale. Worst: the late enemy Mega Evolutions (Mega Froslass, Glalie, Gyarados, Garchomp, Salamence) and Glacia's Ice team hit a monotype dragon team hard, and the Elite Four auto-heal and credits were long to skip. Our team at L61-73 felt powerful against the Elite Four and Champion Wallace, but the Ever Grande rival fight was the closest one.
 
 ### dragon-average-1-r3x54 (8 badges, done)
 - **0:47 RustboroCity_Gym**: 6/10. The Dragon monotype is a fun constraint, but the early stretch is rough: Dragon-types are scarce, so the team is only Bagon, Noibat and Goomy at low levels against Roxanne's rock team. Confusion from Lileep's Confuse Ray and Ancient Power's super-effective hits on Noibat drained several potions, and Geodude's Rock Tomb one-shot a half-healthy Noibat. Goomy's Water Gun was the real hero against Nosepass (rock is weak to water), which is nice, but a dragon team needs more early dragon options or a clearer way to level up before the first gym. The badge reward and Rock Tomb TM felt good.
@@ -68,7 +70,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (16)
 
-### dragon-average-0-r3x54 (8 badges, playing)
+### dragon-average-0-r3x54 (8 badges, done)
 - **1:24 RustboroCity_Gym**: The `state` Next line and the team list are fine, but nothing on the field says which Pokémon are Dragon-type for catching; the Pokedex does not flag monotype-legal species at a glance, so finding Dragon catches means guessing. A marker in the Pokédex list for the current type would help.
 - **2:46 DewfordTown_Gym**: Battle screen: the move list shows only name, PP and for the move the type; the move's power and accuracy are not shown, and the foe HP reads only as 'about 32%' rather than a bar or number, so the choice between a Potion and an attack is a guess. Change: show move power/type effectiveness on the FIGHT menu and the foe's HP as a bar or rounded number.
 - **5:42 LavaridgeTown_Gym_1F**: Quest log (START > SELECT): every entry carries a NEW tag that never clears, and the header says "Open 7 / Done 0" even after a badge is won, so the counts and tags read as stale. Change: clear NEW once an entry has been opened, and update Done counts when a quest completes. The list layout itself is clear, with the detail text under it.
@@ -92,7 +94,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Lost, and asked for help (7)
 
-### dragon-average-0-r3x54 (8 badges, playing)
+### dragon-average-0-r3x54 (8 badges, done)
 - **0:06 Route103**: Where is the rival (Prof. Birch's child) on Route 103? I walked Route 103 to the north and talked to boy 1 near the water, he says his Pokémon is tired, but no battle starts.
 - **3:03 SlateportCity_PokemonCenter_1F**: Where is Captain Stern in Slateport? The quest says ask DOCK in STERN'S SHIPYARD; I need to find the dock person.
 - **9:00 SlateportCity**: Next says CAPT. STERN needs me at the harbor in Slateport City, but I can't find him in Stern's Shipyard or on the streets; where is he?
