@@ -16,7 +16,7 @@ gba = None  # mcp_server, set by play_tools.register()
 def train(name: str, move: int = 0, battles: int = 10, until_level: int = 0) -> str:
     """Train your first Pokémon on the wild Pokémon of this map, one battle after another in one call, with
     its best attack (or move `move`, 1-4). Stops after `battles` battles (at most 30), at `until_level`,
-    under half its HP, when no wild Pokémon shows, or at a question. `lead` chooses who trains."""
+    under half its HP, when no wild Pokémon shows, at a lost battle, or at a question. `lead` chooses who trains."""
     g = game(name)
     first, fought, last, why, foes = None, 0, "", "", []
     deadline = time.monotonic() + CALL_SECONDS
@@ -44,6 +44,7 @@ def train(name: str, move: int = 0, battles: int = 10, until_level: int = 0) -> 
             break
         fought += 1
         foes.append(foe["level"])
+        had, summary = g.money(), ""
         if move:
             for _ in range(8):
                 last = battle(name, f"fight {move}", 10)
@@ -51,8 +52,15 @@ def train(name: str, move: int = 0, battles: int = 10, until_level: int = 0) -> 
                     break
         else:
             heard: list[str] = []
-            _, last = auto_battle(name, g)
+            summary, last = auto_battle(name, g)
+        # Read before `settle` fights anything else. A draw (both last Pokémon faint) whites you out like a loss.
+        lost = not g.in_battle() and OUTCOMES.get(g.u8(g.at["gBattleOutcome"]) & 0x7F) in ("lost", "drew")
+        if not move:
             last = last or settle(name, g, *g.advance(), heard) or "You can move"
+        if lost:  # said here: the whiteout ends free in a Pokémon Center, which read like any other stop
+            said = (summary, f"You lost and were taken to a Pokémon Center (-¥{had - g.money()}).", report(g, *g.advance()))
+            last = "\n".join(line for line in said if line)
+            break
         if g.in_battle() or "You can move" not in last:
             break
     else:
