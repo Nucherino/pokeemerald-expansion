@@ -12,7 +12,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 3 | 1.0 | 3.7 | 5.7 |
 | FLANNERY | 3 | 1 | 3.0 | 1.7 | 35.0 |
 | NORMAN | 3 | 2 | 2.0 | 1.7 | 33.7 |
-| WINONA | 1 | 1 | 1.0 | -3.0 | 3.0 |
+| WINONA | 3 | 3 | 1.0 | -2.3 | 5.0 |
+| TATE_AND_LIZA | 1 | 0 | 2.0 | 1.0 | 12.0 |
 
 ## ice-average-0-r3x54
 
@@ -46,6 +47,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+2 above; before: 0 wild, 2 trainers, 3 min)
   - GLALIE:37 SNOVER:33 CRYOGONAL:34 SNOM:36 GLACEON:35 BEARTIC:37
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (-2 above; before: 3 wild, 29 trainers, 73 min)
+  - BEARTIC:43 SNOVER:39 CRYOGONAL:39 GLACEON:40 GLALIE:42 FROSMOTH:42
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## ice-average-1-r3x54
 
@@ -70,6 +74,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+0 above; before: 0 wild, 13 trainers, 24 min)
   - CUBCHOO:35 CUBCHOO:35 CRABOMINABLE:34 CRYOGONAL:32 SNOVER:33 PILOSWINE:34
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (-2 above; before: 9 wild, 45 trainers, 100 min)
+  - BEARTIC:42 BEARTIC:43 CRABOMINABLE:40 ABOMASNOW:40 PILOSWINE:41 CRYOGONAL:38
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## ice-average-2-r3x54
 
@@ -103,3 +110,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-3 above; before: 3 wild, 21 trainers, 50 min)
   - BEARTIC:41 ABOMASNOW:40 WALREIN:42 FURRET:40 GLACEON:41 CRABOMINABLE:42
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: lost** (-2 above; before: 2 wild, 41 trainers, 78 min)
+  - GLACEON:48 ABOMASNOW:46 WALREIN:48 FURRET:46 CRABOMINABLE:47 BEARTIC:49
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **TATE_AND_LIZA, try 2: won** (+1 above; before: 10 wild, 5 trainers, 20 min)
+  - WALREIN:52 ABOMASNOW:48 GLACEON:49 FURRET:48 CRABOMINABLE:49 BEARTIC:51
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51

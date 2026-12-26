@@ -1,1 +1,2 @@
 - [0:53, 1 badges, RustboroCity_PokemonCenter_1F] Monotype ICE run: my only Ice/Ground Swinub lost to May's Pawniard (Steel, Metal Claw). Where can I catch Ice-type Pokémon early in this hack (Snorunt, Spheal, Snover, Swinub, etc.) before Dewford?
+- [6:24, 5 badges, DewfordTown_PokemonCenter_1F] Fortree Gym is blocked by something unseen; Next says Steven on Route 120 can help. Where exactly is Steven and what does he give?

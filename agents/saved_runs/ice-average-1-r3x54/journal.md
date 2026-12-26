@@ -53,3 +53,12 @@
 - [5:26, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: CUBCHOO:35 CUBCHOO:36 CRABOMINABLE:34 CRYOGONAL:33 SNOVER:34 PILOSWINE:34.
 - [5:27, 5 badges, PetalburgCity_WallysHouse] Beat FLANNERY (HEAT) and NORMAN (BALANCE, 5 badges) with the ice team. Got Surf HM03, Strength HM04, Facade TM34. Party: Piloswine L34, Cubchoo x2 L35, Crabominable L34, Cryogonal L32 (Night Slash), Snover L33. Next: Fortree (Winona, FEATHER) via Route 119 / Surf routes. Heal before any boss.
 - [6:23, 5 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_TORCHIC: MAGNEZONE:32 PAWNIARD:32 LAIRON:32 TINKATUFF:34. Party: CRYOGONAL:36 BEARTIC:39 CRABOMINABLE:37 SNOVER:36 PILOSWINE:38 CUBCHOO:36.
+- [7:03, 5 badges, FortreeCity_PokemonCenter_1F] Took over at Fortree Pokemon Center, 5 badges. Team: Beartic L41/43, Crabominable L40, Snover L39, Piloswine L41, Cryogonal L38. Next: Winona (Fortree Gym, sixth badge).
+- [7:07, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: BEARTIC:42 BEARTIC:43 CRABOMINABLE:40 ABOMASNOW:40 PILOSWINE:41 CRYOGONAL:38. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [7:09, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [7:09, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: BEARTIC:43 BEARTIC:44 CRABOMINABLE:41 ABOMASNOW:40 PILOSWINE:42 CRYOGONAL:39.
+- [7:09, 6 badges, FortreeCity_Gym] Badge 6 (FEATHER) won vs Winona with auto. Got TM92 Brave Bird. Next: Mossdeep / Sootopolis route; check state Next.
+- [7:23, 6 badges, MtPyre_Exterior] (auto) Caught: VANILLUXE:41. Party: PILOSWINE:43 BEARTIC:45 CRABOMINABLE:42 ABOMASNOW:41 CRYOGONAL:42 BEARTIC:44.
+- [7:31, 6 badges, FortreeCity_PokemonCenter_1F] Mt Pyre summit done, Archie gave Magma Emblem. Bought 15 Ultra Balls, 10 Hyper Potions, TM91 Close Combat (Crabominable), TM97 Blizzard (Abomasnow). Vanilluxe caught, in PC box1 (party full). Next: Mt Chimney cable car -> Jagged Pass -> Magma hideout, Maxie.
+- [7:38, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:52, 6 badges, LavaridgeTown_PokemonCenter_1F] [7:52, 6 badges, LavaridgeTown_PokemonCenter_1F] Maxie beaten at Magma Hideout (auto; Pilos fainted, healed). Party: Pilos L46, Beartic L47, Beartic L46, Crabominable L44, Abomasnow L43, Cryogonal L43. Next: Slateport harbor, Capt Stern (ship to Mossdeep).
