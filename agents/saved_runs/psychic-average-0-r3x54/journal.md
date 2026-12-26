@@ -62,3 +62,13 @@
 - [7:22, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_1: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49. Party: HYPNO:52 MEDICHAM:46 ALAKAZAM:48 GRUMPIG:50 VELUZA:47 GRUMPIG:53.
 - [7:27, 6 badges, MossdeepCity_Gym] [Mossdeep] Lost to Tate&Liza (Claydol, Xatu, Grumpig, Gardevoir, Lunatone, Solrock) because Psychic vs Psychic is x0.5 here. Bought TM60 Shadow Ball (Alakazam), TM09 Hex (Hypno), TM78 Earth Power (Grumpig 6). Mart TM list: TMs are one per save. Veluza has Night Slash (Dark x2 vs Psychic). Retrying.
 - [7:28, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: HYPNO:52 MEDICHAM:46 ALAKAZAM:48 GRUMPIG:50 VELUZA:47 GRUMPIG:53. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [7:30, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: HYPNO:52 MEDICHAM:46 ALAKAZAM:48 GRUMPIG:50 VELUZA:47 GRUMPIG:53. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [7:34, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:34, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: HYPNO:53 MEDICHAM:47 ALAKAZAM:48 GRUMPIG:51 VELUZA:48 GRUMPIG:54.
+- [7:45, 7 badges, MossdeepCity_PokemonCenter_1F] [7:45, 7 badges, MossdeepCity] Took over. Magma raid at Space Center won (Steven joined; Maxie retreated). Got HM08 Dive from Steven. Team: Grumpig L56, Medicham 47, Alakazam 49, Grumpig 52, Veluza 48, Hypno 53. Next: Dive on Route 128 to Seafloor Cavern (Team Aqua).
+- [7:55, 7 badges, SeafloorCavern_Entrance] (auto) Caught: BRUXISH:49. Party: GRUMPIG:57 MEDICHAM:48 ALAKAZAM:50 GRUMPIG:53 VELUZA:49 HYPNO:54.
+- [7:57, 7 badges, MossdeepCity_PokemonCenter_1F] [7:56, 7 badges, SeafloorCavern] Took over from auto. Party: GRUMPIG57 MEDICHAM48 ALAKAZAM50 GRUMPIG53 VELUZA49 HYPNO54 (+BRUXISH49 caught earlier, check PC). Next: Seafloor Cavern, Team Aqua boss.
+- [8:01, 7 badges, SeafloorCavern_Room1] (auto) Caught: STARMIE:49. Party: GRUMPIG:58 MEDICHAM:48 ALAKAZAM:50 GRUMPIG:53 VELUZA:49 HYPNO:54.
+- [8:01, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:37, 7 badges, MeteorFalls_1F_1R] [8:30ish, 7 badges] Sky Pillar trials: Espeon done at Meteor Falls (1 of 3, got Master Ball + Mind Plate; Espeon went to PC). Next: Chimecho at Mt Pyre (Route 122 side) = trial 2. Hypno relearned Hex (TM09 forgot Future Sight). Bought 10 Ultra Balls, 4 Revives. Veluza Crunch = super effective vs psychic (Dark). Ghost is 2x vs Psychic.
+- [8:41, 7 badges, Route122] (auto) Caught: VELUZA:49. Party: GRUMPIG:61 MEDICHAM:51 ALAKAZAM:52 GRUMPIG:55 VELUZA:52 HYPNO:56.

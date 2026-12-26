@@ -13,7 +13,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 3 | 1.0 | -1.0 | 5.3 |
 | NORMAN | 3 | 1 | 2.3 | 3.3 | 1.3 |
 | WINONA | 3 | 3 | 1.0 | -2.0 | 4.0 |
-| TATE_AND_LIZA | 3 | 2 | 1.0 | 2.5 | 9.0 |
+| TATE_AND_LIZA | 3 | 2 | 1.3 | 3.0 | 8.0 |
+| JUAN | 1 | 1 | 1.0 | 2.0 | 9.0 |
+| JUAN rematch | 1 | 1 | 1.0 | 3.0 | 2.0 |
+| ROXANNE rematch | 1 | 1 | 1.0 | 4.0 | 0.0 |
+| BRAWLY rematch | 1 | 1 | 1.0 | 5.0 | 0.0 |
+| FLANNERY rematch | 1 | 1 | 1.0 | 5.0 | 0.0 |
 
 ## psychic-average-0-r3x54
 
@@ -50,6 +55,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: lost** (+4 above; before: 6 wild, 52 trainers, 106 min)
   - HYPNO:52 MEDICHAM:45 ALAKAZAM:48 GRUMPIG:49 VELUZA:46 GRUMPIG:53
   - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **TATE_AND_LIZA, try 2: won** (+4 above; before: 0 wild, 0 trainers, 7 min)
+  - HYPNO:52 MEDICHAM:46 ALAKAZAM:48 GRUMPIG:50 VELUZA:47 GRUMPIG:53
+  - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 
 ## psychic-average-1-r3x54
 
@@ -80,6 +88,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+2 above; before: 7 wild, 37 trainers, 91 min)
   - GRUMPIG:51 HYPNO:48 HATTERENE:44 GOTHITELLE:45 GARDEVOIR:44 JYNX:44
   - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: won** (+2 above; before: 9 wild, 33 trainers, 70 min)
+  - GRUMPIG:60 HATTERENE:49 GOTHITELLE:50 GARDEVOIR:50 CHIMECHO:52 HYPNO:54
+  - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **JUAN rematch, try 1: won** (+3 above; before: 2 wild, 2 trainers, 16 min)
+  - CHIMECHO:55 HATTERENE:51 GOTHITELLE:53 GARDEVOIR:53 HYPNO:56 GRUMPIG:61
+  - against CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **ROXANNE rematch, try 1: won** (+4 above; before: 0 wild, 0 trainers, 1 min)
+  - CHIMECHO:55 HATTERENE:53 GOTHITELLE:54 GARDEVOIR:54 HYPNO:57 GRUMPIG:62
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+5 above; before: 0 wild, 0 trainers, 1 min)
+  - CHIMECHO:55 HATTERENE:53 GOTHITELLE:55 GARDEVOIR:54 HYPNO:57 GRUMPIG:63
+  - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **FLANNERY rematch, try 1: won** (+5 above; before: 0 wild, 0 trainers, 1 min)
+  - CHIMECHO:55 HATTERENE:54 GOTHITELLE:56 GARDEVOIR:56 HYPNO:58 GRUMPIG:63
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
 
 ## psychic-average-2-r3x54
 

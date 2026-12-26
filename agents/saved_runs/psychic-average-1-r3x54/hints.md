@@ -1,1 +1,2 @@
 - [7:12, 7 badges, SootopolisCity] Reached the Underwater Seafloor Cavern by diving on Route 128, but it is only a small pool with the stolen submarine hull; the quest log says go to the Seafloor Cavern, and Sootopolis gym is still shut.
+- [7:51, 7 badges, SootopolisCity] Sootopolis Gym door is shut; the quest log says the storm is not over and to return to Sootopolis after the Sky Pillar top. Where do I go to calm Groudon and Kyogre, and what triggers the Gym opening?
