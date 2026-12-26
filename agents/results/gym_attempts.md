@@ -20,13 +20,13 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON rematch | 3 | 2 | 1.0 | 6.5 | 0.5 |
 | FLANNERY rematch | 3 | 2 | 1.3 | 7.7 | 0.0 |
 | NORMAN rematch | 2 | 2 | 1.0 | 8.5 | 0.5 |
-| SIDNEY | 3 | 2 | 4.3 | 7.3 | 16.0 |
-| PHOEBE | 3 | 3 | 2.7 | 6.3 | 0.0 |
-| GLACIA | 3 | 3 | 2.7 | 7.3 | 0.0 |
+| SIDNEY | 3 | 2 | 3.5 | 8.0 | 17.0 |
+| PHOEBE | 3 | 3 | 3.7 | 8.0 | 0.0 |
+| GLACIA | 3 | 3 | 3.3 | 9.3 | 0.0 |
 | DRAKE | 3 | 2 | 2.0 | 9.0 | 0.0 |
+| WALLACE | 3 | 2 | 1.7 | 4.0 | 0.0 |
 | ROXANNE rematch | 2 | 2 | 1.0 | 5.5 | 0.5 |
 | BRAWLY rematch | 1 | 1 | 1.0 | 3.0 | 2.0 |
-| WALLACE | 2 | 1 | 2.0 | 4.0 | 0.0 |
 
 ## grass-average-0-all54
 
@@ -105,6 +105,36 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **SIDNEY, try 6: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
   - BRELOOM:66 TSAREENA:74 GLOOM:71 ROSELIA:69 MEGANIUM:72 SERPERIOR:62
   - against MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+6 above; before: 0 wild, 0 trainers, 1 min)
+  - BRELOOM:66 TSAREENA:75 GLOOM:71 ROSELIA:69 MEGANIUM:72 SERPERIOR:63
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: lost** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - BRELOOM:66 TSAREENA:75 GLOOM:71 ROSELIA:70 MEGANIUM:73 SERPERIOR:63
+  - against BEARTIC:61 DELIBIRD:61 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68
+- **SIDNEY, try 7: won** (+8 above; before: 0 wild, 0 trainers, 1 min)
+  - BRELOOM:66 TSAREENA:76 GLOOM:72 ROSELIA:70 MEGANIUM:73 SERPERIOR:64
+  - against MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 3: lost** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - BRELOOM:66 TSAREENA:76 GLOOM:72 ROSELIA:70 MEGANIUM:73 SERPERIOR:64
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **SIDNEY, try 8: lost** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - BRELOOM:66 TSAREENA:77 GLOOM:72 ROSELIA:70 MEGANIUM:73 SERPERIOR:65
+  - against MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **SIDNEY, try 9: won (their HP set to 1 after 5 losses)** (+9 above; before: 0 wild, 0 trainers, 1 min)
+  - BRELOOM:67 TSAREENA:77 GLOOM:72 ROSELIA:71 MEGANIUM:73 SERPERIOR:66
+  - against MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 4: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - BRELOOM:67 TSAREENA:77 GLOOM:73 ROSELIA:71 MEGANIUM:73 SERPERIOR:66
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 3: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - BRELOOM:67 TSAREENA:78 GLOOM:73 ROSELIA:71 MEGANIUM:74 SERPERIOR:67
+  - against BEARTIC:61 DELIBIRD:61 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68
+- **DRAKE, try 2: won** (+9 above; before: 0 wild, 0 trainers, 4 min)
+  - BRELOOM:67 TSAREENA:78 GLOOM:73 ROSELIA:72 MEGANIUM:75 SERPERIOR:67
+  - against SHELGON:64 ALTARIA:64 DRAGONAIR:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE_MEGA:69
+- **WALLACE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - BRELOOM:67 TSAREENA:78 GLOOM:73 ROSELIA:72 MEGANIUM:75 SERPERIOR:68
+  - against WAILORD:68 TENTACRUEL:68 LUDICOLO:69 WHISCASH:70 MILOTIC:71 GYARADOS:74
 
 ## grass-average-1-all54
 

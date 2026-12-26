@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 01:55
+# Agent reports, Dec 26 02:08
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -12,12 +12,13 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### grass-average-2-all54 (8 badges, done)
 - **7:36 MagmaHideout_2F_1R**: MagmaHideout_2F_1R: trainer GRUNT_MAGMA_HIDEOUT_5 never gets into a battle. It walks away each time I approach (it moved about 8 tiles while I walked up), 'interact' does nothing, and the go/walk just stops beside it. It is 'NOT beaten, will challenge you on sight' but never does. Tried for about 15 turns.
 
-## Issues (8)
+## Issues (9)
 
-### grass-average-0-all54 (8 badges, playing)
+### grass-average-0-all54 (8 badges, done)
 - **2:06 MauvilleCity**: Trainer Sinistcha (Lv21, Grass/Ghost) in Mauville City area: it used Calm Mind twice, then Hex (65 power, doubled-looking damage) one-shot or nearly one-shot every Grass party member (Gloom 68HP, Bayleef 66, Breloom 67, Steenee 58, Budew 62). Grass moves resist it, so my whole team could only do chip damage and it healed with Giga Drain; I whited out. Grass monotype has no good answer to Ghost, and the Gloom Acid trick did not last. Please check that trainer's level/Hex damage and whether a Ghost-resisting option (or a Poison/Fire member) is available earlier.
 - **8:30 MossdeepCity_PokemonCenter_1F**: Going into the Mossdeep Gym boss fight (Tate & Liza) the party was not healed after the earlier gym battles: 5 of 6 Pokémon were at 0 HP, so the boss fight was lost at once. `go` to a boss should heal first (or the game should warn). Also the double battle is very hard for an all-grass team: Psychic/Rock/Ground hit Roselia, Gloom and Breloom 2x.
 - **14:40 VictoryRoad_B1F**: Late game, we have no Poké Balls to buy anywhere near the Elite Four (the League shop sells only Potions and Revives), so a wild Leafeon (a pure Grass type our monotype run could use) could only be caught with the Master Ball, and we had to let it go. A few Ultra or Great Balls on sale near the League would fix that.
+- **15:21 EverGrandeCity_PokemonLeague_1F**: Elite Four Sidney's team one-shots full-HP grass Pokémon in the Elite Four: Houndoom (Lv66) Sludge Bomb took Breloom from 85 HP, Flamethrower took Gloom from full 183 HP, Flamethrower (after Nasty Plot) took Tsareena from full 214 HP, and Mega Absol's Play Rough took Roselia from 161 HP. Sidney also uses Full Restore on his own Pokémon and Absol Mega Evolves mid-battle. A grass-only team has no answer to Dark/Fire/Fairy hits at this level.
 
 ### grass-average-1-all54 (8 badges, done)
 - **5:54 FortreeCity_Gym**: Fortree: a Kecleon standing in the open path at (25,8) is invisible and blocks the road to the Gym; the game gives no hint that it's there or that Devon Scope reveals it. I only found it by trying the gym door route. A small NPC line or a sign would help new players.
@@ -30,9 +31,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (25)
+## Reviews (27)
 
-### grass-average-0-all54 (8 badges, playing)
+### grass-average-0-all54 (8 badges, done)
 - **0:33 RustboroCity_Gym**: Stone Badge: Roxanne's Geodude/Archen/Nosepass fell to a grass team in 9 turns, so the Rock gym is a fair first test for a monotype grass run. The early Petalburg Woods area gave plenty of grass catches (Budew, Oddish). The go tool auto-fought about eight trainers on the way to Route 116 while my lead was at 13 HP, which felt risky; a heal stop before a long walk would help.
 - **1:35 DewfordTown_Gym**: Second badge. The grass-only team handled Brawly in 9 turns after a level-18 loss, so the gym felt fair once we were a few levels up. Dewford's Pokémon Center and the boat from Route 104 made the trip smooth. Choosing only grass types leaves few options against Fighting and Dark types, and I had to rely on levelling to make up for that.
 - **2:50 MauvilleCity_Gym**: Third badge (Dynamo) went fine: Wattson's team was Chinchou, Emolga, Electrike, Manectric, and grass moves handled them since electric hits grass hard only in theory. The Mauville gym's rigged doors and trainers (Vivian, Kirk, Ben, Angelo) were a fun maze, and Wally's rematch was tough because Sinistcha's Hex and Giga Drain beat my grass team. Mostly a good stretch; grass-only teams struggle against Ghost/Poison/Fire coverage.
@@ -41,6 +42,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:38 FortreeCity_PokemonCenter_1F**: 6/10 for this badge. Winona's flying team (Tropius, Pelipper, Swellow) punishes a grass-only team: Grass vs Grass/Flying is 0.25x, and Tropius healed itself with Synthesis and Solar Beam under sun, so the fight felt like a slog. Breloom's Rock Tomb (rock vs flying 2x) was the only thing that really worked, and the gym gave no hint of that. Losing once and winning on the retry with a changed plan was satisfying.
 - **8:51 MossdeepCity_Gym**: 6/10. The Mossdeep Gym fight against Tate & Liza was the best moment of this stretch: a real double battle with a Gym Leader pair who both use their team well, and winning it with a grass team felt earned. The Calm Mind and Mind Badge rewards are nice touches. What dragged was the run-up: two losses in a row because the automatic walk took a fully worn party straight into the boss without healing, and I only saw it once it was too late. Moves with the monotype typing are fun to think about (Shadow Ball on a Roselia is the only thing hitting Psychic types hard, so one Pokémon feels carried), but it makes switching and healing matter more than they should, and the team felt strong only when it was at full HP. Bosses are strong, which is good, but the game should warn you when a party is low before a Gym leader's second round.
 - **11:08 SootopolisCity_Gym_1F**: 8/10 Grass-only monotype makes the Gyms feel distinct: Juan's team (Lanturn, Mantine, Whiscash, Kingdra) was an easy win with Serperior and Meganium in mind. The Sky Pillar trials (guardian Breloom, Venusaur, Serperior) were a nice side quest that gave the run a goal. Story felt confusing at times: we were placed in Magma Hideout 4F with Maxie absent, and the Next line said 'Sootopolis' while the map was elsewhere. The Sootopolis cutscene with Maxie/Archie/Wallace/Steven was hard to advance until we talked to Archie directly.
+- **15:43 EverGrandeCity_HallOfFame**: 8/10 for a grass-only monotype run: Grass types carried the whole Elite Four and Wallace with Tsareena, Serperior and Breloom, and the Phoebe/Glacia/Drake gauntlet was tough but fair with a good team. The Battle Frontier Data and credits are long but fine. The biggest friction is that the mid-game needs a lot of grinding to keep levels up with the Elite Four, and Gym/E4 type matchups (Drake's Salamence Mega, Phoebe's Drifblim Thunderbolt) punish grass hard. Pressing A on the title screen after the credits showed a leftover move-learn prompt with no clear cue, which was confusing.
+- **15:43 LittlerootTown_BrendansHouse_2F**: 8/10 overall. Best: the late game (Phoebe, Glacia, Drake, Wallace) felt earned, and Serperior, Tsareena and Breloom carried the team well against strong bosses. Worst: the grass monotype has thin answers to Dragon, Water/Ice and Fairy threats (Drake's Salamence Mega and Phoebe's Drifblim Thunderbolt hit hard), so the run leaned on grinding and healing items. The team felt powerful against the bosses once levels were up, but Wallace's line-up took out Gloom, Meganium and Serperior, which made the last fight tense.
 
 ### grass-average-1-all54 (8 badges, done)
 - **1:22 DewfordTown_Gym**: Score 3/5. Badge 2 came after a close second try: Brawly's Makuhita used Bulk Up and Knock Off, and my grass/poison team (Budew, Oddish) went down fast, leaving Grovyle at 1 HP to finish it. Fun in the win, but the gym felt like a wall for a mono-grass team with few healing items. Fighting-type resistance on our Budew/Oddish made them feel sturdy on paper, but in practice they were fragile at level 19. The grass type itself felt good: Magical Leaf and Mega Drain carried, and catching Budew and Oddish on Route 116 was a pleasant bit of variety.
@@ -65,7 +68,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (3)
 
-### grass-average-0-all54 (8 badges, playing)
+### grass-average-0-all54 (8 badges, done)
 - **8:51 MossdeepCity_PokemonCenter_1F**: Pokémon summary screens (START > POKéMON > pick one > SUMMARY), pages INFO, SKILLS and BATTLE MOVES. The pages are clear in colour, but the first frame of INFO is dim and hard to read until it finishes fading in, and on SKILLS the stat values (SP.ATK 79, SP.DEF 120, SPEED 112) sit tight against the right edge of their boxes while the box beside them is empty. The message line on SKILLS showed a stray Japanese-looking string ("ラ79 120 112") instead of a name or a sentence. On BATTLE MOVES, "(START) RELEARN" is squeezed into the header bar with no spacing. Change: show the stat values with a little margin, one line of readable text under the stat block, and drop the stray string so the page reads like a modern card.
 
 ### grass-average-2-all54 (8 badges, done)
@@ -74,7 +77,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Lost, and asked for help (22)
 
-### grass-average-0-all54 (8 badges, playing)
+### grass-average-0-all54 (8 badges, done)
 - **3:46 RusturfTunnel**: Team Magma was seen on the roads north of Mauville City; the Next line doesn't say where the story goes after Rusturf Tunnel with 3 badges (Norman in Petalburg vs Flannery in Lavaridge, and Mt. Chimney/Magma)
 - **7:45 SlateportCity_SternsShipyard_2F**: Captain Stern for the Mossdeep sea trip is not found in Slateport: the quest log says he is at the harbor, but he is not in Stern's Shipyard or the city streets I searched.
 - **7:55 LilycoveCity**: Team Aqua's Wailmer blocks the water at (76,12) on the Lilycove sea route; talking to the Aqua member at (73,15) just says get lost and no battle starts. How do I get past the Wailmer and find Team Aqua's hideout cave?
