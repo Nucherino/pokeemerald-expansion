@@ -21,10 +21,10 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN rematch | 1 | 0 | - | - | - |
 | BRAWLY rematch | 2 | 1 | 1.5 | 11.5 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 11.0 | 0.0 |
-| SIDNEY | 2 | 2 | 2.0 | 8.0 | 7.5 |
-| PHOEBE | 2 | 1 | 2.0 | 7.0 | 0.0 |
-| GLACIA | 2 | 1 | 1.0 | 7.0 | 0.0 |
-| DRAKE | 1 | 1 | 1.0 | 5.0 | 0.0 |
+| SIDNEY | 2 | 2 | 3.5 | 10.0 | 9.0 |
+| PHOEBE | 2 | 1 | 3.5 | 9.0 | 0.0 |
+| GLACIA | 2 | 1 | 2.5 | 9.5 | 0.0 |
+| DRAKE | 2 | 1 | 1.5 | 7.5 | 0.0 |
 | WALLACE | 1 | 1 | 1.0 | 6.0 | 0.0 |
 
 ## bug-average-0-all54
@@ -164,6 +164,39 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **PHOEBE, try 3: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
   - CHARJABUG:76 ARMALDO:70 VESPIQUEN:69 GOLISOPOD:68 PINSIR:63 BEAUTIFLY:71
   - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: lost** (+8 above; before: 0 wild, 0 trainers, 7 min)
+  - CHARJABUG:77 ARMALDO:71 VESPIQUEN:70 GOLISOPOD:70 PINSIR:63 BEAUTIFLY:72
+  - against ABOMASNOW:66 MAMOSWINE:66 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE_MEGA:69
+- **SIDNEY, try 4: won** (+9 above; before: 3 wild, 0 trainers, 8 min)
+  - CHARJABUG:77 PHEROMOSA:56 PINSIR:63 BEAUTIFLY:73 ARMALDO:72 GOLISOPOD:70
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 4: lost** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - CHARJABUG:78 PHEROMOSA:57 PINSIR:64 BEAUTIFLY:73 ARMALDO:72 GOLISOPOD:70
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **SIDNEY, try 5: won** (+10 above; before: 0 wild, 0 trainers, 1 min)
+  - GOLISOPOD:71 PHEROMOSA:57 PINSIR:64 BEAUTIFLY:73 ARMALDO:73 CHARJABUG:78
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 5: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - GOLISOPOD:71 PHEROMOSA:58 PINSIR:64 BEAUTIFLY:74 ARMALDO:74 CHARJABUG:78
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 3: won** (+10 above; before: 0 wild, 0 trainers, 1 min)
+  - CHARJABUG:79 PHEROMOSA:58 PINSIR:65 BEAUTIFLY:74 ARMALDO:75 GOLISOPOD:72
+  - against ABOMASNOW:66 MAMOSWINE:66 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69
+- **DRAKE, try 1: lost** (+8 above; before: 0 wild, 0 trainers, 4 min)
+  - CHARJABUG:80 PHEROMOSA:60 PINSIR:65 BEAUTIFLY:75 ARMALDO:75 GOLISOPOD:73
+  - against DRAMPA:65 APPLETUN:65 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **SIDNEY, try 6: won** (+12 above; before: 0 wild, 0 trainers, 1 min)
+  - CHARJABUG:80 PHEROMOSA:60 PINSIR:65 BEAUTIFLY:76 ARMALDO:75 GOLISOPOD:73
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 6: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - CHARJABUG:80 PHEROMOSA:60 PINSIR:66 BEAUTIFLY:76 ARMALDO:76 GOLISOPOD:73
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 4: won** (+12 above; before: 0 wild, 0 trainers, 1 min)
+  - CHARJABUG:81 PHEROMOSA:61 PINSIR:66 BEAUTIFLY:76 ARMALDO:77 GOLISOPOD:74
+  - against ABOMASNOW:66 MAMOSWINE:66 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69
+- **DRAKE, try 2: won** (+10 above; before: 0 wild, 0 trainers, 4 min)
+  - CHARJABUG:82 PHEROMOSA:62 PINSIR:67 BEAUTIFLY:77 ARMALDO:78 GOLISOPOD:75
+  - against DRAMPA:65 APPLETUN:65 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE_MEGA:72
 
 ## bug-average-2-all54
 
