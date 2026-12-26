@@ -15,6 +15,14 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 1 | 1.7 | -0.7 | 10.0 |
 | TATE_AND_LIZA | 3 | 2 | 1.3 | 1.3 | 6.3 |
 | JUAN | 3 | 3 | 1.0 | 1.3 | 21.3 |
+| WINONA rematch | 3 | 3 | 1.0 | 6.3 | 1.7 |
+| FLANNERY rematch | 2 | 1 | 1.0 | 5.0 | 2.0 |
+| WATTSON rematch | 2 | 1 | 1.0 | 8.0 | 0.0 |
+| ROXANNE rematch | 2 | 0 | - | - | - |
+| NORMAN rematch | 1 | 0 | - | - | - |
+| BRAWLY rematch | 2 | 2 | 1.0 | 8.0 | 0.0 |
+| JUAN rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
+| TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 5.0 | 9.0 |
 
 ## electric-average-0-r2x54
 
@@ -54,6 +62,30 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+1 above; before: 21 wild, 26 trainers, 104 min)
   - AMPHAROS:52 VOLBEAT:58 GALVANTULA:55 PIKACHU:53 MANECTRIC:51 EMOLGA:58
   - against CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **WINONA rematch, try 1: won** (+7 above; before: 5 wild, 14 trainers, 56 min)
+  - EMOLGA:63 VOLBEAT:65 GALVANTULA:61 PIKACHU:58 MANECTRIC:57 AMPHAROS:56
+  - against GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **FLANNERY rematch, try 1: lost** (+8 above; before: 0 wild, 0 trainers, 3 min)
+  - EMOLGA:64 VOLBEAT:66 GALVANTULA:62 PIKACHU:59 MANECTRIC:57 AMPHAROS:57
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **FLANNERY rematch, try 2: lost** (+8 above; before: 0 wild, 0 trainers, 3 min)
+  - EMOLGA:64 VOLBEAT:66 GALVANTULA:63 PIKACHU:59 MANECTRIC:58 AMPHAROS:57
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WATTSON rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 2 min)
+  - EMOLGA:64 VOLBEAT:66 GALVANTULA:63 PIKACHU:59 MANECTRIC:58 AMPHAROS:57
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **ROXANNE rematch, try 1: lost** (+9 above; before: 0 wild, 0 trainers, 1 min)
+  - EMOLGA:64 VOLBEAT:67 GALVANTULA:63 PIKACHU:60 MANECTRIC:58 AMPHAROS:57
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **NORMAN rematch, try 1: lost** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - EMOLGA:64 VOLBEAT:67 GALVANTULA:63 PIKACHU:60 MANECTRIC:58 AMPHAROS:57
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **NORMAN rematch, try 2: lost** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - EMOLGA:64 VOLBEAT:67 GALVANTULA:64 PIKACHU:60 MANECTRIC:58 AMPHAROS:58
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **BRAWLY rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - EMOLGA:64 VOLBEAT:67 GALVANTULA:64 PIKACHU:60 MANECTRIC:59 AMPHAROS:59
+  - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
 
 ## electric-average-1-r2x54
 
@@ -90,6 +122,24 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+3 above; before: 22 wild, 28 trainers, 119 min)
   - LUXRAY:60 DEDENNE:53 BOLTUND:55 ZEBSTRIKA:52 AMPHAROS:52 EELEKTROSS:53
   - against CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **FLANNERY rematch, try 1: won** (+5 above; before: 2 wild, 11 trainers, 48 min)
+  - ZEBSTRIKA:55 DEDENNE:57 BOLTUND:59 AMPHAROS:55 LUXRAY:63 EELEKTROSS:56
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WATTSON rematch, try 1: lost** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - ZEBSTRIKA:55 DEDENNE:58 BOLTUND:60 AMPHAROS:56 LUXRAY:64 EELEKTROSS:57
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **ROXANNE rematch, try 1: lost** (+6 above; before: 0 wild, 0 trainers, 1 min)
+  - ZEBSTRIKA:55 DEDENNE:58 BOLTUND:61 AMPHAROS:56 LUXRAY:64 EELEKTROSS:57
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **WINONA rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 1 min)
+  - ZEBSTRIKA:55 DEDENNE:58 BOLTUND:61 AMPHAROS:56 LUXRAY:64 EELEKTROSS:57
+  - against GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **JUAN rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - ZEBSTRIKA:55 DEDENNE:58 BOLTUND:62 AMPHAROS:57 LUXRAY:65 EELEKTROSS:58
+  - against CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **BRAWLY rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - ZEBSTRIKA:56 DEDENNE:59 BOLTUND:63 AMPHAROS:58 LUXRAY:65 EELEKTROSS:58
+  - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
 
 ## electric-average-2-r2x54
 
@@ -132,3 +182,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+0 above; before: 21 wild, 29 trainers, 130 min)
   - KILOWATTREL:56 AMPHAROS:57 EMOLGA:54 BOLTUND:56 GALVANTULA:55 EELEKTROSS:54
   - against CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **TATE_AND_LIZA rematch, try 1: won** (+5 above; before: 9 wild, 29 trainers, 111 min)
+  - RAIKOU:54 AMPHAROS:63 GALVANTULA:61 KILOWATTREL:61 EELEKTROSS:58 BOLTUND:63
+  - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **WINONA rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 4 min)
+  - RAIKOU:56 AMPHAROS:64 GALVANTULA:62 KILOWATTREL:62 EELEKTROSS:59 BOLTUND:64
+  - against GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58

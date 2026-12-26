@@ -2,3 +2,4 @@
 - [6:39, 6 badges, SlateportCity] Quest says CAPT. STERN needs me at the HARBOR in Slateport City, but he is not in the Shipyard 1F or 2F; where is the harbor and Stern?
 - [8:09, 7 badges, SootopolisCity_PokemonCenter_1F] In Sootopolis after the Seafloor Cavern, the quest says find Wallace in the Cave of Origin, but there is no path to the Cave of Origin or Wallace; I don't know where the story goes next.
 - [8:46, 7 badges, NewMauville_Entrance] New Mauville entrance door is locked; Wallace says Eelektross waits inside NewMauville_Inside. How do I open the locked door?
+- [9:29, 8 badges, Route134] Route 134: where exactly is the dark patch to DIVE for the sealed ruins (Desert Ruins door blocked)? Dowsing Machine finds nothing at (0,14),(6,14),(14,14).

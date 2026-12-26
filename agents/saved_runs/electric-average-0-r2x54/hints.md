@@ -6,3 +6,5 @@
 - [9:07, 7 badges, NewMauville_Entrance] New Mauville entrance door is locked (NewMauville_Entrance at 4,1). How do I unlock it for the Eelektross guardian trial?
 - [9:21, 7 badges, MossdeepCity_StevensHouse] Where is the Magnezone guardian trial for the Sky Pillar in Mossdeep? The quest log says Magnezone is waiting in MossdeepCity, but I can't find who gives the trial.
 - [9:51, 8 badges, CaveOfOrigin_B1F] Legends quest says one legendary rests in the Cave of Origin in Sootopolis, but on Cave of Origin B1F and 1F I see no legendary Pokemon; where exactly is it?
+- [9:55, 8 badges, Route111] Desert Ruins door on Route 111 at (29,87) won't open when I walk up to it; the way is blocked by a rock mound. Where do the Regi legendary trials start and what opens the way?
+- [10:16, 8 badges, TerraCave_End] Terra Cave end room (17,26): I walked the bottom row left and right after Maxie, and no legendary appeared. How does the Groudon/legendary wake up?

@@ -4,3 +4,6 @@
 - [7:23, 7 badges, Route128] Quest says dive on Route 126 into Sootopolis and find Wallace in the Cave of Origin; I can't find the Cave of Origin or Wallace from Sootopolis or Route 128 - where is the way?
 - [7:49, 7 badges, NewMauville_Entrance] New Mauville entrance door is locked ("The door is locked") and the Eelektross trial is inside NewMauville_Inside; unclear how to open it.
 - [9:05, 8 badges, Route105] Route 105: where exactly is the dark patch to DIVE for the Island Cave (Regice)? The look map shows only water.
+- [9:21, 8 badges, Route111] Desert Ruins door on Route 111 at (29,87) won't open when I walk up to it; the game says something blocks the way. Regirock sleeps inside.
+- [10:04, 8 badges, Route134] Route 134 dive spot (dark patch at sea) for the Desert Ruins key item: where exactly on Route 134 do I DIVE? Look and Dowsing Machine show nothing near the Slateport shore.
+- [10:18, 8 badges, Route105] Route 105 Island Cave (Regice's cave): the door at (9,20) on Route105 cannot be entered from the sand island at (9,21); the rock above is solid. How do you get in?

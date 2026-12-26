@@ -1,19 +1,25 @@
-# Agent reports, Dec 26 07:38
+# Agent reports, Dec 26 07:53
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (1)
+## Bugs (3)
 
 ### electric-average-1-r2x54 (8 badges, playing)
 - **0:14 PetalburgCity_PokemonCenter_1F**: The state read on Route 102 showed the party as ZIGZAGOON L7 (Normal) and JOLTIK L6, with no Shinx; a moment later, inside the Petalburg Pokémon Center, it showed SHINX L10 and JOLTIK L6. Normal-type Zigzagoon in a Monotype Electric party is wrong, and Shinx seems to have vanished from the readout for a while; no action by me caused it.
+- **10:48 Route105**: Route 105 Island Cave: the door tile at (9,20) is set in solid rock above the only beach (9,21); pressing UP does nothing ('something blocks') and the quest log says a legendary sleeps there. Tried walking, go(), and interact facing the rock; no way in found.
 
-## Issues (5)
+### electric-average-2-r2x54 (8 badges, playing)
+- **10:18 Route105**: Route 105 Island Cave (quest log says Regice sleeps there): the cave door at (9,20) on Route105 can't be entered. I stand on the sand island at (9,21) directly below it, press UP, and the rock above blocks the step; interact does nothing. Tried the other tiles too. The cave seems unreachable.
+
+## Issues (7)
 
 ### electric-average-0-r2x54 (8 badges, playing)
 - **0:24 PetalburgCity_PokemonCenter_1F**: Lost to JOSH (GEODUDE L11) on Route 104 in 2 turns with Pikachu L11 and Electrike L9. Geodude is Rock/Ground, so Thunder Shock does nothing and the Electric team has almost no damaging answer; the monotype team needs a wider pool of Electric catches or move options before Rock/Ground trainers on the way to Roxanne.
 - **2:08 Route110**: May's rematch on Route 109/110 (Nincada, Diglett, Drilbur, all Ground-type) is nearly unwinnable for an all-Electric team: Ground moves do 2x to Electric and Electric moves do nothing to Ground. We lost twice; Joltik's Absorb (the only grass move) was the sole answer. Also Emolga went from fully healed at the Dewford Center to 'badly poisoned' again before the battle, with no poison source I saw.
 - **6:28 Route121**: catch on a wild Toxel (Lv29, Electric/Poison): it threw all 4 Great Balls at full HP and never weakened it, because the Emolga was 14 levels over it and the helper said "not weakened". With no weaker Pokemon in the party, the catch can't be done safely and wastes the balls. Suggest: the helper should refuse before throwing when the target is at full HP, or it should weaken with the lowest-power move instead of stopping.
 - **9:25 MossdeepCity_PokemonCenter_1F**: Magnezone guardian (Lv54, rain) hit so hard that one Discharge KO'd Volbeat (157 HP) and another KO'd Emolga (155 HP); Ampharos was also KO'd in one turn. Its Metal Sound dropped Sp. Def each time. Only Lv54 and a 1x-resisted electric team, so the trial needs a plan (ground/fire, or a catch with Master Ball). Feels like a steep spike for a guardian in the rain.
+- **11:07 MauvilleCity_PokemonCenter_1F**: Rematch with ROXANNE (Golem Rock/Ground, Aurorus, Omastar, Kabutops, Aerodactyl, Probopass) is unwinnable for an all-Electric team: Golem and Probopass-type Ground/Rock resist and are immune to Electric, and we have no Water/Ground/Rock move we can learn (TM12/TM95/TM86/TM06 all 'not compatible'). Rematch gating should not require 4 leaders when the monotype can't touch some of them.
+- **11:16 MauvilleCity_PokemonCenter_1F**: NORMAN rematch (Tauros, Kangaskhan, Blissey, Kecleon, Zangoose, Slaking all Lv56-58) lost twice even at Lv58-67 with our team. Blissey uses Full Restore repeatedly (Norman heals it to full several times), Hyper Voice and Ice Beam, and Thunder misses it; Kangaskhan/Tauros Thrash hit hard. Feels like the rematch is a wall for an all-Electric team; the level gap makes it unfair.
 
 ### electric-average-2-r2x54 (8 badges, playing)
 - **4:39 FortreeCity_PokemonCenter_1F**: Winona's Gligar (L43, Ground/Flying) is an almost unbeatable wall for an all-Electric team: Electric is 0x against it and Bulldoze is 2x on every other Electric Pokémon (one hit took Boltund from 109 to 13). Her Hyper Potion undoes chip damage too. Gym leader teams here need a type answer or the player's levels must be well above the leader's. The HM03 Surf item also refuses to teach a Pokémon in this hack ("HMs are not taught"), so the one Water answer in the bag is useless against her.
@@ -77,7 +83,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:33 MossdeepCity_Gym**: Quest log (START > SELECT, the QUESTS page): the header says "Open 7 / Done 0" and every entry, even ones already finished, carries a NEW tag, so it is hard to tell what is new or what is done. The list only shows five rows and needs DOWN to scroll to the rest, with no visible count of which entry you are on. Change: show a Done section or a check mark on completed quests, clear NEW once read, and show the entry number like "3/7" so the list reads at a glance.
 - **8:48 SootopolisCity_Gym_1F**: The party/heal flow: after `heal` the character gets moved to the Pokémon Center rather than staying beside the gym leader, so a heal mid-errand is easy to lose track of. The quest log line in state is good; the LEGENDS entry should be shown directly in state instead of needing START > QUESTS > DOWN.
 
-## Lost, and asked for help (20)
+## Lost, and asked for help (25)
 
 ### electric-average-0-r2x54 (8 badges, playing)
 - **1:33 RusturfTunnel**: Rusturf Tunnel east end is blocked by two breakable rocks at (24,4)-(24,5) with no way around, and the story says chase Team Aqua east along Route 116 to Verdanturf. Is there another way past, or is Rock Smash (Badge 3) required here?
@@ -89,12 +95,15 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:21 MossdeepCity_StevensHouse**: Where is the Magnezone guardian trial for the Sky Pillar in Mossdeep? The quest log says Magnezone is waiting in MossdeepCity, but I can't find who gives the trial.
 - **9:51 CaveOfOrigin_B1F**: Legends quest says one legendary rests in the Cave of Origin in Sootopolis, but on Cave of Origin B1F and 1F I see no legendary Pokemon; where exactly is it?
 - **9:55 Route111**: Desert Ruins door on Route 111 at (29,87) won't open when I walk up to it; the way is blocked by a rock mound. Where do the Regi legendary trials start and what opens the way?
+- **10:16 TerraCave_End**: Terra Cave end room (17,26): I walked the bottom row left and right after Maxie, and no legendary appeared. How does the Groudon/legendary wake up?
 
 ### electric-average-1-r2x54 (8 badges, playing)
 - **1:38 DewfordTown_PokemonCenter_1F**: Electric-type wild Pokémon to catch in Hoenn before Wattson (Mauville), e.g. Electrike/Voltorb/Magnemite locations; rival May's Ground team beats Electric team.
 - **6:39 SlateportCity**: Quest says CAPT. STERN needs me at the HARBOR in Slateport City, but he is not in the Shipyard 1F or 2F; where is the harbor and Stern?
 - **8:09 SootopolisCity_PokemonCenter_1F**: In Sootopolis after the Seafloor Cavern, the quest says find Wallace in the Cave of Origin, but there is no path to the Cave of Origin or Wallace; I don't know where the story goes next.
 - **8:46 NewMauville_Entrance**: New Mauville entrance door is locked; Wallace says Eelektross waits inside NewMauville_Inside. How do I open the locked door?
+- **9:29 Route134**: Route 134: where exactly is the dark patch to DIVE for the sealed ruins (Desert Ruins door blocked)? Dowsing Machine finds nothing at (0,14),(6,14),(14,14).
+- **10:48 Route105**: Island Cave on Route 105 (legend sleeps there): the door tile at the rock above the beach is blocked; the go tool says something blocks the way and I can't enter.
 
 ### electric-average-2-r2x54 (8 badges, playing)
 - **1:16 Route116**: Team Aqua stole Devon's goods and I can't find the thief; Route 116 east and Verdanturf are blocked for me. Where do I go next?
@@ -104,4 +113,6 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:49 NewMauville_Entrance**: New Mauville entrance door is locked ("The door is locked") and the Eelektross trial is inside NewMauville_Inside; unclear how to open it.
 - **9:05 Route105**: Route 105: where exactly is the dark patch to DIVE for the Island Cave (Regice)? The look map shows only water.
 - **9:21 Route111**: Desert Ruins door on Route 111 at (29,87) won't open when I walk up to it; the game says something blocks the way. Regirock sleeps inside.
+- **10:04 Route134**: Route 134 dive spot (dark patch at sea) for the Desert Ruins key item: where exactly on Route 134 do I DIVE? Look and Dowsing Machine show nothing near the Slateport shore.
+- **10:18 Route105**: Route 105 Island Cave (Regice's cave): the door at (9,20) on Route105 cannot be entered from the sand island at (9,21); the rock above is solid. How do you get in?
 
