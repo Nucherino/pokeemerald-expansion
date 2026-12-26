@@ -19,3 +19,14 @@
 - [1:18, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:18, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: CUBCHOO:17 SNOVER:15 SNOVER:16 SNOVER:14 CUBCHOO:16 SWINUB:18.
 - [1:19, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle, Brawly) won at Dewford, Ice team of 6 (Cubchoo x2 L16, Snover x3 L14-15, Swinub L18). Next: Route 109/110 toward Slateport, Mauville, then Wattson. Keep catching Ice types and Snovers; teach Ice Shard, Brine, Ice Fang.
+- [1:21, 2 badges, GraniteCave_StevensRoom] [1:21, 2 badges, GraniteCave_StevensRoom] Took over. Team: Cubchoo L17, Snover L14-16 x3, Cubchoo L16, Swinub L18. Next story step: Devon's goods to Captain Stern in Slateport (Stern's Shipyard). Heading to Slateport.
+- [1:38, 2 badges, Route110] (auto) Caught: BERGMITE:17. Party: SNOVER:19 SNOVER:18 CUBCHOO:19 SNOVER:18 SWINUB:21 CUBCHOO:19.
+- [1:50, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: VANILLITE:21 EISCUE_ICE:21 SNOVER:23. Party: SWINUB:22 SNOVER:19 CUBCHOO:21 SNOVER:19 CUBCHOO:21 SNOVER:19.
+- [1:56, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: VANILLITE:21 EISCUE_ICE:21 SNOVER:23. Party: SWINUB:22 SNOVER:20 CUBCHOO:22 SNOVER:20 CUBCHOO:21 SNOVER:20.
+- [1:57, 2 badges, MauvilleCity_PokemonCenter_1F] [1:35, 2 badges, Mauville] Devon parts delivered (Stern). Route 110 May rival boss won (got Dowsing Machine). Ice vs Steel/Rock is 0.5x: Aron/Steel hard. Wally (Mauville, blocks Gym door) lost twice (Vanillite21, Eiscue21, Snover23) - playing turn by turn next. Bergmite caught, in PC box 1.
+- [2:24, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SWINUB:24 SNOVER:23 CUBCHOO:24 SNOVER:22 CUBCHOO:24 SNOVER:23. Theirs: VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22.
+- [2:25, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SWINUB:25 SNOVER:23 CUBCHOO:24 SNOVER:23 CUBCHOO:25 SNOVER:24. Theirs: VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22.
+- [2:26, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:26, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SWINUB:25 SNOVER:24 CUBCHOO:25 SNOVER:23 CUBCHOO:25 SNOVER:24.
+- [2:27, 3 badges, MauvilleCity_Gym] [Badge 3 Dynamo, Mauville Gym] Won vs Wattson (Voltorb/Magneton/Electrike/Manectric). Swinub (Ice/Ground) immune to Electric; swapped Swinub at 7 HP to Snover (Grass/Ice resists Electric). Party around L24-25. Next: Route 118 / Meteor Falls Glaceon guardian (Pryce quest), then Wattson's TM41 obtained. Next story: Pryce Totem Den / Meteor Falls, then Fortree (Winona) for badge 4.
+- [2:27, 3 badges, MauvilleCity_PokemonCenter_1F] [3 badges, Mauville] Badge 3 Dynamo won. Healing, then heading to Fallarbor via Fiery Path (Team Magma), then Meteor Falls Glaceon guardian on Route 114 (Pryce quest).

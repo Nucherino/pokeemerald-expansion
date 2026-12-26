@@ -1,0 +1,1 @@
+noway 9390 FallarborTown_PokemonCenter_1F {'index': 0, 'local': 255, 'x': 10, 'y': 2, 'elevation': 3, 'facing': 2, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='Lavaridge Town' target=('maps', {'LavaridgeTown'}, 'Lavaridge Town') party=[('FURRET', 94), ('SNOVER', 78), ('CUBCHOO', 77), ('CRABOMINABLE', 94), ('SEALEO', 101), ('GLACEON', 83)]
