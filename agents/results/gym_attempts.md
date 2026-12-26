@@ -14,7 +14,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 2 | 1.3 | 3.0 | 6.0 |
 | WINONA | 3 | 3 | 1.0 | -1.0 | 5.7 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 1.7 | 9.7 |
-| JUAN | 2 | 1 | 1.5 | 4.0 | 20.5 |
+| JUAN | 3 | 2 | 1.3 | 3.3 | 20.3 |
+| JUAN rematch | 1 | 1 | 1.0 | 1.0 | 0.0 |
 
 ## dragon-average-0-all54
 
@@ -54,6 +55,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+2 above; before: 7 wild, 37 trainers, 89 min)
   - GOODRA:49 GOODRA:48 DRAGONITE:46 TURTONATOR:47 NOIVERN:47 CYCLIZAR:52
   - against CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+2 above; before: 20 wild, 44 trainers, 116 min)
+  - NOIVERN:57 DRAGONITE:52 TURTONATOR:54 CYCLIZAR:58 GOODRA:56 DRAGAPULT:55
+  - against AZUMARILL:53 LAPRAS:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **JUAN rematch, try 1: won** (+1 above; before: 0 wild, 0 trainers, 1 min)
+  - NOIVERN:57 DRAGONITE:53 TURTONATOR:54 CYCLIZAR:59 GOODRA:57 DRAGAPULT:55
+  - against AZUMARILL:56 LAPRAS:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
 
 ## dragon-average-1-all54
 

@@ -81,3 +81,12 @@
 - [10:26, 7 badges, Route129] (auto) Caught: KINGDRA:49. Party: DRAMPA:57 SALAMENCE:55 NOIVERN:54 TURTONATOR:53 GOODRA:51 CYCLIZAR:56.
 - [10:28, 7 badges, PacifidlogTown_PokemonCenter_1F] [10:28, 7 badges, Route131] Resumed run (new session). Party: Drampa L57, Salamence L55, Noivern L54, Turtonator L53, Goodra L52, Cyclizar L56. Heading to Pacifidlog guardian (Dragapult trial, 3rd Sky Pillar trial).
 - [11:18, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GOODRA:54 SALAMENCE:57 NOIVERN:56 TURTONATOR:55 CYCLIZAR:58 DRAMPA:60. Theirs: AZUMARILL:53 LAPRAS:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56.
+- [11:19, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GOODRA:54 SALAMENCE:57 NOIVERN:56 TURTONATOR:55 CYCLIZAR:58 DRAMPA:61. Theirs: AZUMARILL:53 LAPRAS:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56.
+- [11:25, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [11:25, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GOODRA:54 SALAMENCE:57 NOIVERN:57 TURTONATOR:56 CYCLIZAR:59 DRAMPA:61.
+- [11:26, 8 badges, SootopolisCity_Gym_1F] [Juan, Sootopolis] Badge 8 RAIN won after a near-wipe. Juan's team: Walrein, Lapras, Whiscash, Gorebyss, Azumarill, Kingdra. Ice moves wreck dragons; used FULL_RESTORE, MAX_POTION, MAX_REVIVE, HYPER_POTION x2 to win. Party now: Drampa L61, Cyclizar L59, Salamence ~57, Noivern ~57, Goodra ~54, Turtonator ~56, Exeggutor-Alola and Garchomp/Dragalge/Kingdra in PC. Next: 8 badges done; Ever Grande via Victory Road / League (3 legendaries story). Heal and restock Hyper/Max Potions before League.
+- [11:33, 8 badges, CaveOfOrigin_B1F] [Took over run, 8 badges, CaveOfOrigin_B1F] Party: Drampa L62, Salamence L58, Noivern L58, Cyclizar L60, Turtonator L56, Goodra L54. Next: 3 legends then rematch 4 leaders for Victory Road.
+- [11:33, 8 badges, CaveOfOrigin_B1F] (auto) Caught: LATIOS:50. Party: NOIVERN:58 SALAMENCE:58 CYCLIZAR:60 TURTONATOR:57 GOODRA:54 DRAMPA:62.
+- [11:49, 8 badges, Route118] (auto) Caught: TATSUGIRI_CURLY:58. Party: NOIVERN:60 SALAMENCE:59 CYCLIZAR:60 TURTONATOR:57 GOODRA:55 DRAMPA:62.
+- [11:55, 8 badges, Route119] (auto) Caught: HUNTAIL:59. Party: DRAMPA:63 SALAMENCE:59 CYCLIZAR:61 TURTONATOR:58 GOODRA:55 NOIVERN:60.
+- [12:45, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to ARCHIE_MARINE_CAVE: MIGHTYENA:51 MUK:51 CROBAT:52 WHISCASH:51 WALREIN:52 SHARPEDO:53. Party: NOIVERN:63 SALAMENCE:62 CYCLIZAR:63 DRAMPA:65 GOODRA:58 TURTONATOR:59.

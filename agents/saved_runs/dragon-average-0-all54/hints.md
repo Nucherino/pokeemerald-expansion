@@ -1,2 +1,3 @@
 - [8:50, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern after diving from Route 128 there is only a small pool with a submarine (4 Brendan-labelled sprites) blocking the way north; the state says dive to reach the seafloor cavern, and I cannot find Archie or the next step.
 - [9:02, 7 badges, MossdeepCity_Mart] In Seafloor Cavern (under Route 128, reached by Dive), I can't find how to reach Archie / Team Aqua's boss; Room 7 has water currents and boulder puzzles, and go says no way to ARCHIE_MARINE_CAVE.
+- [9:51, 7 badges, MeteorFalls_1F_1R] State says the Sky Pillar needs three trials (0 of 3) and the next step is a DRAGALGE waiting in MeteorFalls_1F_1R, but I see no Dragalge on this map view; I don't know where to find it or what the trials are.

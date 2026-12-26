@@ -70,3 +70,6 @@
 - [8:39, 7 badges, MossdeepCity_StevensHouse] [8:40, 7 badges, MossdeepCity] Stopped Team Magma/Maxie raid at Space Center with Steven (double battle, won). Got HM08 Dive from Steven's house. Next: Sootopolis Gym (Badge 8) probably; check state.
 - [8:51, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [9:05, 7 badges, SeafloorCavern_Entrance] (auto) Caught: KINGDRA:49. Party: GOODRA:53 GOODRA:51 DRAGONITE:48 TURTONATOR:50 NOIVERN:50 CYCLIZAR:55.
+- [9:22, 7 badges, CaveOfOrigin_B1F] [9:22, 7 badges, CaveOfOrigin_B1F] Took over at Cave of Origin B1F. Party: Noivern L52, Goodra L52, Dragonite L49, Turtonator L50, Cyclizar L55, Goodra L54. Next: Wallace (Sootopolis, Cave of Origin). Badge 8 is Sootopolis Gym.
+- [9:55, 7 badges, Route111] (auto) Caught: TYRUNT:38. Party: NOIVERN:55 GOODRA:53 DRAGONITE:51 TURTONATOR:52 CYCLIZAR:57 GOODRA:55.
+- [10:15, 7 badges, PacifidlogTown_PokemonCenter_1F] [9:58, 7 badges, PacifidlogTown] Passed the 3 Pacifidlog trials (Dragapult joined; Poke Flute + Master Ball). Team: Noivern L57, Dragonite L52, Turtonator L54, Cyclizar L58, Goodra L56, Dragapult L55. Goodra L54 in PC. Next: Sky Pillar (Route 131), then Sootopolis Gym (Badge 8) / Wallace.

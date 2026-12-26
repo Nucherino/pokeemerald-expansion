@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 00:55
+# Agent reports, Dec 26 01:10
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -9,7 +9,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (6)
 
-### dragon-average-0-all54 (7 badges, playing)
+### dragon-average-0-all54 (8 badges, playing)
 - **4:12 LavaridgeTown_PokemonCenter_1F**: Goomy began evolving at Lv30 (Sliggoo) and pressing B on the move prompt cancelled it: 'Huh? Goomy stopped evolving!' Evolution should not be cancellable by a stray B press, or at least the prompt should warn. Also Drampa (wild, Fiery Path) KO'd Cyclizar L33 in one hit from full while we had not seen it coming; a Dragon/Normal foe at 29 hit hard.
 
 ### dragon-average-1-all54 (8 badges, playing)
@@ -23,15 +23,16 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (21)
+## Reviews (22)
 
-### dragon-average-0-all54 (7 badges, playing)
+### dragon-average-0-all54 (8 badges, playing)
 - **0:41 RustboroCity_Gym**: Stone Badge from Roxanne with a three-Pokémon dragon-only team at around level 13-14, won in 15 turns with some healing before. The Gym's Rock types are fine for Dragon attacks, though the team gets worn down fast and the Dragon-only catch pool feels thin so far (Noibat and Goomy were the only dragons on the early routes). Roxanne's dialogue about 'no chapter on dragon types' is a nice touch. Training is slow because Route 104 wild fights knock out the low-level party quickly.
 - **1:51 DewfordTown_Gym**: Score 3/5. Brawly was a real wall: the dragon team is neutral to Fighting, so only Noibat's Flying moves really worked, and a Fake Out / Force Palm chain took three of my four Pokémon. Fun moments were the Noibat sweep and the Knuckle Badge, but grinding levels for a gym feels slow with monotype dragon options. Team: Noibat L21 is the star, Dratini and Goomy are fragile against Fighting, and I'd like more dragon-typed options earlier.
 - **2:40 MauvilleCity_Gym**: Third badge (Dynamo) won. Wattson's gym was a fun trap-door gimmick and the Dragon team handled electric types well. Wally's rival fight and the trainer line in the gym were straightforward; heavy grinding on Route 110 got the team up to L23-26. Wattson's Manectric was the biggest threat, and the whole team needed a heal in between.
 - **4:43 LavaridgeTown_PokemonCenter_1F**: 8/10. Flannery's fight was the high point: a real boss team (Vulpix, Turtonator, Torkoal, Numel, Slugma) that makes you think about sun, type matchups and switching. Dragon-only teams are fun to build and Sliggoo, Dragonair and Turtonator felt powerful once they learned their Dragon Pulse. The rough spots: a wild Dragalge in Meteor Falls wiped the team, and Fire bosses that set sun halve our Water moves, which is confusing until you notice "the sunlight is strong". Turtonator's Dragon Pulse was the threat that mattered most. Levelling on Route 112 was slow, and it took several tries to get past the Lavaridge gym.
 - **6:57 FortreeCity_PokemonCenter_1F**: 8/10 Playing a Dragon-only team through the Gyms has been fun: the type chart forces real planning, and evolutions like Noibat into Noivern felt like a reward. The Flannery and Norman fights were tough and needed team rebuilding, which I liked. Heal and fly work smoothly, though `heal` picks the nearest Center, and it sometimes flies you back to a far town, which wastes time. The Route 119 Team Aqua trainer string is long but easy with auto. Overall a solid, well-paced stretch.
 - **8:31 MossdeepCity_Gym**: 8/10. The monotype Dragon team is a fun identity, and the Mossdeep twins' double battle with Tate & Liza is a memorable gym. The Gym's internal layout is confusing, though: BLAKE and SAMANTHA sat behind "no way from this spot" with no clear hint of what to do, and the path had to be found by trial. Route and team-building choices feel rewarding. Pacing is generous with the trainers at the Gym and the levels climb quickly.
+- **10:33 SootopolisCity_Gym_1F**: 8/10 for the Sootopolis Gym fight: Juan's team is a nice mixed water/ice set, and the win took 29 turns, which felt long for a boss with mostly Fairy and Water types that resist my dragons. The Dragon-theme speech is a fun touch. Overall the monotype dragon run is satisfying, though the mid-game grinding to keep levels up is a bit heavy.
 
 ### dragon-average-1-all54 (8 badges, playing)
 - **0:45 RustboroCity_Gym**: Score 3/5. Beating Roxanne with an all-Dragon team was satisfying but close: Bagon at 5 HP had to be saved by a Potion, and the Rock types are neutral to most of my moves, so the gym felt like a grind of Dragon Breath. The fun part was the tension of the last few turns and the Stone Badge; what dragged was the long loss-and-retrain loop before the rematch. Confusing: nothing major, the game explains the badge and TM well. My team (Bagon, Noibat, Goomy) feels thin: Dragon-type coverage is narrow, so I will need a better second line before the next gym.
@@ -54,7 +55,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (9)
 
-### dragon-average-0-all54 (7 badges, playing)
+### dragon-average-0-all54 (8 badges, playing)
 - **1:51 DewfordTown_Gym**: Quest log (SELECT in the START menu): it reads "Open 5 / Done 0" even though we have just earned a Gym Badge, so the Done count looks wrong or never updates. Every entry carries a "NEW" tag that never clears after it is opened, which makes it hard to tell what is new. Also the Next Step text is small and sits in a box that is mostly empty. Suggest clearing the NEW tag on read and updating the Done count when a quest or badge completes.
 
 ### dragon-average-1-all54 (8 badges, playing)
@@ -69,11 +70,13 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:36 PetalburgWoods**: Party screen: the Axew shows the nickname "Aaaaaaaaaaa" (a row of As, the player's name "Aaa" repeated), which looks like a broken nickname rather than a readable name. Maybe default to the species name, Axew.
 - **9:54 SootopolisCity_Mart**: Mart BUY menu: the main menu is a small BUY/SELL/QUIT box with no prices shown, and the list only appears after a second click, so the player doesn't see what the shop has at a glance. Please show the item list with prices and the owned count on the first screen, and put the money at the top, like modern shop UIs do. The rest of the card style (white card, dark text) is clear enough.
 
-## Lost, and asked for help (15)
+## Lost, and asked for help (21)
 
-### dragon-average-0-all54 (7 badges, playing)
+### dragon-average-0-all54 (8 badges, playing)
 - **8:50 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern after diving from Route 128 there is only a small pool with a submarine (4 Brendan-labelled sprites) blocking the way north; the state says dive to reach the seafloor cavern, and I cannot find Archie or the next step.
 - **9:02 MossdeepCity_Mart**: In Seafloor Cavern (under Route 128, reached by Dive), I can't find how to reach Archie / Team Aqua's boss; Room 7 has water currents and boulder puzzles, and go says no way to ARCHIE_MARINE_CAVE.
+- **9:51 MeteorFalls_1F_1R**: State says the Sky Pillar needs three trials (0 of 3) and the next step is a DRAGALGE waiting in MeteorFalls_1F_1R, but I see no Dragalge on this map view; I don't know where to find it or what the trials are.
+- **10:33 SootopolisCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokemon faced and 4 gym leaders rebeaten. Where are the legends (Sky Pillar? Kyogre/Groudon?) and is the list of 4 rebeats in the state correct?
 
 ### dragon-average-1-all54 (8 badges, playing)
 - **7:53 JaggedPass**: Next says Team Magma hides on Jagged Pass below Mt Chimney, but there is no way to the Magma Hideout from Jagged Pass on foot; where is the entrance?
@@ -82,6 +85,10 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:15 MeteorFalls_1F_1R**: Quest log says 'Next: DRAGALGE, waiting in MeteorFalls_1F_1R' and the Sky Pillar needs three trials. I can't find a Dragalge on Meteor Falls 1F (only a wild Carbink); where exactly is it and how do I get to it?
 - **10:49 SkyPillar_Top**: At the top of Sky Pillar in Emerald Monotype (Route 131), nobody is there and the quest log still says climb to the top; the Poke Flute was given after the Dragapult trial. What triggers the Rayquaza event so that Sootopolis Gym opens?
 - **11:26 SootopolisCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokémon faced first (Legends 0 of 3). Where are the legendaries in this hack and which ones count?
+- **11:34 SootopolisCity_PokemonCenter_1F**: The quest log says VICTORY ROAD opens after facing 3 legendary Pokemon (1 done after Latios) and beating 4 gym leaders again; which other legendaries are left and where are they?
+- **11:46 Route114**: Weather scientist says a drought hides a cave near Route 115 (cave mouth on land, or dark patch in sea to dive into), but I cannot find the cave entrance on Route 115 or 114. Where exactly is the Groudon cave entrance?
+- **11:47 MauvilleCity_BikeShop**: The quest log says Victory Road opens after facing 3 legendary Pokemon (1 of 3 done, Latios caught in Cave of Origin) and beating 4 gym leaders again. Which other two legendaries are next and where are they?
+- **12:17 MauvilleCity_PokemonCenter_1F**: The state says 'Legends faced: 1 of 3' for Victory Road, but it does not say which legendary Pokémon are left or where they are; I just beat Maxie at Terra Cave's end and found no legend there.
 
 ### dragon-average-2-all54 (8 badges, playing)
 - **1:52 SlateportCity**: Devon Goods must go to Captain Stern, Dock says he went off somewhere; I can't find where Stern is in Slateport.
