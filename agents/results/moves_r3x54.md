@@ -1,27 +1,27 @@
 # The moves the players used (r3x54)
 
-6388 uses of 265 moves in 51 games, counted from the battle text the players were shown. Made by `agents/players/moves.py`.
+6460 uses of 265 moves in 51 games, counted from the battle text the players were shown. Made by `agents/players/moves.py`.
 
 | move | uses | games |
 |---|---|---|
 | Earthquake | 269 | 28 |
 | Bite | 174 | 24 |
 | Moonblast | 157 | 9 |
+| Crunch | 150 | 24 |
 | Shadow Ball | 149 | 8 |
 | Play Rough | 148 | 10 |
-| Crunch | 148 | 23 |
 | Rock Tomb | 145 | 25 |
+| Power Gem | 141 | 8 |
 | Rock Slide | 137 | 16 |
 | Water Pulse | 133 | 16 |
 | Psybeam | 114 | 11 |
 | Air Slash | 113 | 11 |
-| Ice Beam | 111 | 10 |
+| Ice Beam | 112 | 10 |
 | Night Slash | 107 | 9 |
 | Aerial Ace | 105 | 13 |
-| Power Gem | 104 | 8 |
 | Psychic | 96 | 13 |
+| Take Down | 88 | 12 |
 | Knock Off | 81 | 12 |
-| Take Down | 75 | 12 |
 | Dragon Pulse | 69 | 5 |
 | Foul Play | 68 | 7 |
 | Thunderbolt | 68 | 5 |
@@ -33,8 +33,8 @@
 | Energy Ball | 61 | 5 |
 | Extrasensory | 60 | 12 |
 | Tackle | 59 | 22 |
+| Discharge | 59 | 7 |
 | Spark | 59 | 7 |
-| Discharge | 56 | 7 |
 | Slash | 55 | 13 |
 | Ice Fang | 55 | 8 |
 | Pound | 53 | 8 |
@@ -53,6 +53,7 @@
 | Quick Attack | 39 | 12 |
 | Blizzard | 39 | 5 |
 | Rock Throw | 39 | 5 |
+| Thunder | 36 | 3 |
 | Assurance | 36 | 10 |
 | Bulldoze | 36 | 8 |
 | Iron Head | 36 | 5 |
@@ -90,7 +91,6 @@
 | Swift | 22 | 5 |
 | Dazzling Gleam | 22 | 5 |
 | Night Shade | 22 | 3 |
-| Thunder | 21 | 3 |
 | Astonish | 21 | 4 |
 | Draining Kiss | 21 | 5 |
 | Stone Edge | 21 | 7 |
@@ -124,13 +124,13 @@
 | Flash Cannon | 14 | 4 |
 | Freeze-Dry | 14 | 2 |
 | Aurora Beam | 14 | 2 |
+| Wild Charge | 13 | 2 |
 | Shadow Punch | 13 | 2 |
 | Brine | 13 | 2 |
 | Double Kick | 13 | 2 |
 | Muddy Water | 13 | 2 |
 | Outrage | 12 | 4 |
 | Boomburst | 12 | 3 |
-| Wild Charge | 12 | 2 |
 | Thrash | 12 | 5 |
 | Will-O-Wisp | 12 | 3 |
 | Solar Beam | 12 | 2 |

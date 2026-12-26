@@ -1,6 +1,6 @@
 # Boss fights of the runs tagged `r3x54`
 
-51 runs, 2326 tries at a boss. Badges so far: 1 runs with 7, 50 runs with 8. Made by `agents/players/bosses.py`; every try, with both teams, is in `bosses_r3x54.csv`.
+51 runs, 2340 tries at a boss. Badges so far: 51 runs with 8. Made by `agents/players/bosses.py`; every try, with both teams, is in `bosses_r3x54.csv`.
 
 **Won first try**: runs that beat the boss at the first meeting. **Fights won**: of all tries. **Top, average**: the player's highest and mean level at the first try; **ace**: the boss's highest. **After a first loss**, the median of what came before the win: tries in all, wild battles, other trainers, levels the top Pokémon gained, minutes of play. A win "with help" (the game weakens a boss after five losses) counts as a loss.
 
@@ -28,24 +28,24 @@
 | SHELLY_SEAFLOOR_CAVERN | 51 | 51/51 (100%) | 51/51 (100%) | 54.9 | 51.2 | 44.0 | - | - | - | - | - |  |
 | WINONA | 51 | 33/51 (64%) | 51/77 (66%) | 43.1 | 40.6 | 44.2 | 2 | 6 | 5 | 2 | 20 | bug-0 bug-2 dark-0 dark-1 dragon-1 electric-0 fairy-0 fire-2 grass-1 grass-2 ground-0 ground-1 poison-1 rock-1 rock-2 water-0 water-1 water-2 |
 | TATE_AND_LIZA | 51 | 37/51 (72%) | 51/74 (68%) | 51.4 | 48.2 | 50.6 | 2 | 8 | 0 | 2 | 12 | electric-2 fairy-0 fighting-1 fighting-2 fire-2 grass-0 ground-0 ground-1 ice-2 poison-1 psychic-0 rock-0 rock-1 steel-2 |
-| MAXIE_TERRA_CAVE | 40 | 38/40 (95%) | 40/42 (95%) | 62.8 | 59.1 | 50.7 | 2 | 0 | 0 | 0 | 2 | bug-2 ice-0 |
-| ARCHIE_MARINE_CAVE | 39 | 38/39 (97%) | 39/40 (97%) | 62.7 | 58.9 | 51.8 | 2 | 0 | 0 | 1 | 4 | water-0 |
-| JUAN | 50 | 34/50 (68%) | 49/77 (63%) | 58.3 | 54.6 | 56.5 | 2 | 0 | 0 | 1 | 6 | bug-2 dark-0 dark-1 dragon-1 fairy-0 fighting-0 fighting-1 fire-0 fire-2 poison-0 poison-1 poison-2 rock-1 steel-2 water-0 water-2 |
+| MAXIE_TERRA_CAVE | 41 | 39/41 (95%) | 41/43 (95%) | 63.0 | 59.3 | 50.6 | 2 | 0 | 0 | 0 | 2 | bug-2 ice-0 |
+| ARCHIE_MARINE_CAVE | 40 | 39/40 (97%) | 40/41 (97%) | 62.9 | 59.1 | 51.8 | 2 | 0 | 0 | 1 | 4 | water-0 |
+| JUAN | 51 | 35/51 (68%) | 50/78 (64%) | 58.5 | 54.8 | 56.5 | 2 | 0 | 0 | 1 | 6 | bug-2 dark-0 dark-1 dragon-1 fairy-0 fighting-0 fighting-1 fire-0 fire-2 poison-0 poison-1 poison-2 rock-1 steel-2 water-0 water-2 |
 | BRAWLY rematch | 30 | 26/30 (86%) | 29/36 (80%) | 65.5 | 61.3 | 58.0 | 3 | 0 | 0 | 1 | 4 | bug-0 dark-0 ice-0 poison-0 |
-| FLANNERY rematch | 48 | 44/48 (91%) | 46/53 (86%) | 65.4 | 61.5 | 58.0 | 3 | 0 | 0 | 0 | 5 | dark-0 dark-2 flying-0 steel-1 |
+| FLANNERY rematch | 49 | 45/49 (91%) | 47/54 (87%) | 65.6 | 61.7 | 58.0 | 3 | 0 | 0 | 0 | 5 | dark-0 dark-2 flying-0 steel-1 |
 | JUAN rematch | 10 | 10/10 (100%) | 10/10 (100%) | 64.9 | 61.0 | 58.0 | - | - | - | - | - |  |
-| NORMAN rematch | 18 | 16/18 (88%) | 17/19 (89%) | 66.3 | 62.4 | 58.0 | 2 | 0 | 0 | 1 | 4 | fairy-2 ghost-1 |
+| NORMAN rematch | 19 | 17/19 (89%) | 18/20 (90%) | 66.8 | 62.7 | 58.0 | 2 | 0 | 0 | 1 | 4 | fairy-2 ghost-1 |
 | ROXANNE rematch | 39 | 30/39 (76%) | 38/48 (79%) | 64.8 | 60.8 | 58.0 | 2 | 0 | 0 | 0 | 1 | bug-0 bug-2 fairy-0 flying-0 grass-2 ice-0 ice-2 poison-0 psychic-2 |
-| TATE_AND_LIZA rematch | 23 | 18/23 (78%) | 21/28 (75%) | 64.9 | 61.1 | 58.0 | 2 | 0 | 0 | 1 | 6 | fighting-2 fire-0 ground-0 ground-1 psychic-2 |
+| TATE_AND_LIZA rematch | 24 | 19/24 (79%) | 22/29 (75%) | 65.2 | 61.4 | 58.0 | 2 | 0 | 0 | 1 | 6 | fighting-2 fire-0 ground-0 ground-1 psychic-2 |
 | WATTSON rematch | 43 | 38/43 (88%) | 43/50 (86%) | 65.4 | 61.4 | 58.0 | 2 | 0 | 0 | 0 | 1 | dark-1 ghost-1 grass-2 water-0 water-2 |
-| WINONA rematch | 24 | 19/24 (79%) | 22/30 (73%) | 65.8 | 62.0 | 58.0 | 3 | 0 | 0 | 1 | 7 | electric-1 fighting-2 flying-1 grass-0 grass-2 |
-| WALLY_VR | 49 | 40/49 (81%) | 49/61 (80%) | 67.4 | 63.5 | 61.7 | 2 | 0 | 0 | 1 | 4 | electric-1 fairy-0 fairy-1 fire-2 flying-0 grass-0 ice-0 rock-1 steel-0 |
-| MAY_EVER_GRANDE | 50 | 35/50 (70%) | 50/69 (72%) | 70.9 | 66.7 | 64.2 | 2 | 2 | 0 | 1 | 6 | dark-0 dark-1 dragon-0 electric-1 fairy-0 fairy-1 fighting-1 fire-1 ghost-0 grass-0 grass-1 ice-0 psychic-1 steel-0 water-0 |
-| SIDNEY | 50 | 39/50 (78%) | 85/107 (79%) | 71.8 | 67.5 | 67.7 | 2 | 0 | 0 | 1 | 1 | bug-2 dark-0 dark-2 electric-1 fairy-1 ghost-0 ghost-1 ghost-2 poison-0 psychic-1 water-1 |
-| PHOEBE | 50 | 42/50 (84%) | 73/87 (83%) | 72.3 | 68.1 | 68.7 | 2 | 0 | 0 | 1 | 0 | bug-1 bug-2 electric-0 grass-0 grass-1 ground-1 psychic-0 psychic-2 |
-| GLACIA | 50 | 44/50 (88%) | 66/73 (90%) | 73.1 | 68.8 | 69.6 | 2 | 0 | 0 | 2 | 0 | dark-0 fairy-0 ghost-1 grass-0 grass-2 ground-1 |
-| DRAKE | 50 | 44/50 (88%) | 60/66 (90%) | 73.8 | 69.5 | 69.9 | 2 | 0 | 0 | 2 | 0 | bug-2 fire-1 flying-1 grass-2 ground-0 poison-2 |
-| WALLACE | 45 | 36/45 (80%) | 44/54 (81%) | 74.6 | 70.2 | 71.4 | 2 | 0 | 0 | 3 | 0 | dark-0 dark-1 fairy-1 fairy-2 grass-1 ice-0 psychic-1 psychic-2 water-0 |
+| WINONA rematch | 25 | 20/25 (80%) | 23/31 (74%) | 66.2 | 62.3 | 58.0 | 3 | 0 | 0 | 1 | 7 | electric-1 fighting-2 flying-1 grass-0 grass-2 |
+| WALLY_VR | 50 | 41/50 (82%) | 50/62 (80%) | 67.6 | 63.6 | 61.6 | 2 | 0 | 0 | 1 | 4 | electric-1 fairy-0 fairy-1 fire-2 flying-0 grass-0 ice-0 rock-1 steel-0 |
+| MAY_EVER_GRANDE | 51 | 36/51 (70%) | 51/70 (72%) | 71.0 | 66.8 | 64.2 | 2 | 2 | 0 | 1 | 6 | dark-0 dark-1 dragon-0 electric-1 fairy-0 fairy-1 fighting-1 fire-1 ghost-0 grass-0 grass-1 ice-0 psychic-1 steel-0 water-0 |
+| SIDNEY | 51 | 40/51 (78%) | 86/108 (79%) | 71.9 | 67.6 | 67.7 | 2 | 0 | 0 | 1 | 1 | bug-2 dark-0 dark-2 electric-1 fairy-1 ghost-0 ghost-1 ghost-2 poison-0 psychic-1 water-1 |
+| PHOEBE | 51 | 43/51 (84%) | 74/88 (84%) | 72.4 | 68.2 | 68.7 | 2 | 0 | 0 | 1 | 0 | bug-1 bug-2 electric-0 grass-0 grass-1 ground-1 psychic-0 psychic-2 |
+| GLACIA | 51 | 45/51 (88%) | 67/74 (90%) | 73.1 | 68.9 | 69.6 | 2 | 0 | 0 | 2 | 0 | dark-0 fairy-0 ghost-1 grass-0 grass-2 ground-1 |
+| DRAKE | 51 | 45/51 (88%) | 61/67 (91%) | 73.9 | 69.6 | 69.9 | 2 | 0 | 0 | 2 | 0 | bug-2 fire-1 flying-1 grass-2 ground-0 poison-2 |
+| WALLACE | 46 | 37/46 (80%) | 45/55 (81%) | 74.7 | 70.3 | 71.4 | 2 | 0 | 0 | 3 | 0 | dark-0 dark-1 fairy-1 fairy-2 grass-1 ice-0 psychic-1 psychic-2 water-0 |
 
 ## By kind of player
 
@@ -75,28 +75,28 @@ An explorer's `go` walks past the trainers on the way; a flyer's flies first on 
 | SHELLY_SEAFLOOR_CAVERN | 25/25 (100%) | 55.4 | 26/26 (100%) | 54.4 | 100% |
 | WINONA | 17/25 (68%) | 43.8 | 16/26 (61%) | 42.3 | 65% |
 | TATE_AND_LIZA | 18/25 (72%) | 52.2 | 19/26 (73%) | 50.5 | 73% |
-| MAXIE_TERRA_CAVE | 19/19 (100%) | 63.6 | 19/21 (90%) | 62.0 | 95% |
-| ARCHIE_MARINE_CAVE | 19/20 (95%) | 63.0 | 19/19 (100%) | 62.3 | 98% |
-| JUAN | 18/24 (75%) | 59.3 | 16/26 (61%) | 57.5 | 68% |
+| MAXIE_TERRA_CAVE | 20/20 (100%) | 64.0 | 19/21 (90%) | 62.0 | 95% |
+| ARCHIE_MARINE_CAVE | 20/21 (95%) | 63.5 | 19/19 (100%) | 62.3 | 98% |
+| JUAN | 19/25 (76%) | 59.7 | 16/26 (61%) | 57.5 | 69% |
 | BRAWLY rematch | 11/11 (100%) | 66.5 | 15/19 (78%) | 64.9 | 89% |
-| FLANNERY rematch | 24/24 (100%) | 65.7 | 20/24 (83%) | 65.1 | 92% |
+| FLANNERY rematch | 25/25 (100%) | 66.0 | 20/24 (83%) | 65.1 | 92% |
 | JUAN rematch | 4/4 (100%) | 67.2 | 6/6 (100%) | 63.3 | 100% |
-| NORMAN rematch | 9/10 (90%) | 67.1 | 7/8 (87%) | 65.4 | 89% |
+| NORMAN rematch | 10/11 (90%) | 67.8 | 7/8 (87%) | 65.4 | 89% |
 | ROXANNE rematch | 12/13 (92%) | 65.6 | 18/26 (69%) | 64.3 | 81% |
-| TATE_AND_LIZA rematch | 10/13 (76%) | 65.4 | 8/10 (80%) | 64.2 | 78% |
+| TATE_AND_LIZA rematch | 11/14 (78%) | 66.0 | 8/10 (80%) | 64.2 | 79% |
 | WATTSON rematch | 17/21 (80%) | 65.6 | 21/22 (95%) | 65.2 | 88% |
-| WINONA rematch | 10/12 (83%) | 67.2 | 9/12 (75%) | 64.4 | 79% |
-| WALLY_VR | 21/23 (91%) | 67.9 | 19/26 (73%) | 67.0 | 82% |
-| MAY_EVER_GRANDE | 17/24 (70%) | 71.3 | 18/26 (69%) | 70.5 | 70% |
-| SIDNEY | 22/24 (91%) | 72.3 | 17/26 (65%) | 71.3 | 79% |
-| PHOEBE | 19/24 (79%) | 72.7 | 23/26 (88%) | 72.0 | 84% |
-| GLACIA | 23/24 (95%) | 73.4 | 21/26 (80%) | 72.8 | 88% |
-| DRAKE | 21/24 (87%) | 74.1 | 23/26 (88%) | 73.6 | 88% |
-| WALLACE | 15/20 (75%) | 74.9 | 21/25 (84%) | 74.4 | 80% |
+| WINONA rematch | 11/13 (84%) | 67.8 | 9/12 (75%) | 64.4 | 80% |
+| WALLY_VR | 22/24 (91%) | 68.2 | 19/26 (73%) | 67.0 | 82% |
+| MAY_EVER_GRANDE | 18/25 (72%) | 71.5 | 18/26 (69%) | 70.5 | 71% |
+| SIDNEY | 23/25 (92%) | 72.5 | 17/26 (65%) | 71.3 | 79% |
+| PHOEBE | 20/25 (80%) | 72.8 | 23/26 (88%) | 72.0 | 84% |
+| GLACIA | 24/25 (96%) | 73.5 | 21/26 (80%) | 72.8 | 88% |
+| DRAKE | 22/25 (88%) | 74.2 | 23/26 (88%) | 73.6 | 88% |
+| WALLACE | 16/21 (76%) | 75.0 | 21/25 (84%) | 74.4 | 80% |
 
 ## The players' scores
 
-458 reviews with a score out of 10 (7 is not allowed), mean 7.5.
+460 reviews with a score out of 10 (7 is not allowed), mean 7.5.
 
 | after Badge | reviews | mean | lowest | highest |
 |---|---|---|---|---|
@@ -107,7 +107,7 @@ An explorer's `go` walks past the trainers on the way; a flyer's flies first on 
 | 5 | 48 | 7.5 | 6 | 8 |
 | 6 | 48 | 7.6 | 6 | 8 |
 | 7 | 48 | 7.6 | 6 | 8 |
-| 8 | 134 | 7.8 | 6 | 9 |
+| 8 | 136 | 7.8 | 6 | 9 |
 
 | type | reviews | mean | lowest |
 |---|---|---|---|
@@ -125,7 +125,7 @@ An explorer's `go` walks past the trainers on the way; a flyer's flies first on 
 | ground | 28 | 7.6 | 6 |
 | rock | 28 | 7.6 | 6 |
 | steel | 28 | 7.6 | 6 |
-| electric | 25 | 7.8 | 6 |
+| electric | 27 | 7.8 | 6 |
 | water | 27 | 7.8 | 6 |
 | flying | 23 | 7.8 | 6 |
 

@@ -14,20 +14,20 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 159 | 106 | 1.6 | 1.7 | 8.2 |
 | WINONA | 159 | 100 | 1.5 | -0.5 | 10.1 |
 | TATE_AND_LIZA | 158 | 113 | 1.4 | 1.4 | 8.7 |
-| JUAN | 157 | 111 | 1.5 | 2.6 | 20.4 |
+| JUAN | 158 | 112 | 1.5 | 2.7 | 21.5 |
 | WATTSON rematch | 140 | 120 | 1.2 | 7.5 | 4.8 |
-| FLANNERY rematch | 145 | 127 | 1.1 | 7.8 | 1.9 |
-| TATE_AND_LIZA rematch | 59 | 45 | 1.2 | 8.1 | 5.2 |
+| FLANNERY rematch | 146 | 128 | 1.1 | 7.8 | 1.8 |
+| TATE_AND_LIZA rematch | 60 | 46 | 1.2 | 8.3 | 5.3 |
 | JUAN rematch | 41 | 36 | 1.1 | 7.0 | 2.3 |
-| SIDNEY | 157 | 134 | 2.1 | 6.0 | 10.0 |
-| PHOEBE | 157 | 130 | 1.9 | 5.6 | 0.0 |
-| GLACIA | 157 | 136 | 1.6 | 5.3 | 0.0 |
-| DRAKE | 157 | 129 | 1.3 | 5.5 | 0.0 |
-| WALLACE | 157 | 137 | 1.2 | 4.8 | 0.0 |
+| SIDNEY | 158 | 135 | 2.1 | 6.1 | 10.0 |
+| PHOEBE | 158 | 131 | 1.9 | 5.6 | 0.0 |
+| GLACIA | 158 | 137 | 1.6 | 5.3 | 0.0 |
+| DRAKE | 158 | 130 | 1.3 | 5.5 | 0.0 |
+| WALLACE | 158 | 138 | 1.2 | 4.8 | 0.0 |
 | ROXANNE rematch | 123 | 95 | 1.2 | 7.8 | 1.2 |
 | BRAWLY rematch | 88 | 77 | 1.2 | 8.0 | 2.0 |
-| NORMAN rematch | 86 | 77 | 1.0 | 8.6 | 0.3 |
-| WINONA rematch | 66 | 59 | 1.1 | 8.5 | 0.9 |
+| NORMAN rematch | 87 | 78 | 1.0 | 8.7 | 0.3 |
+| WINONA rematch | 67 | 60 | 1.1 | 8.6 | 0.9 |
 
 ## bug-average-0-all54
 
@@ -2941,6 +2941,36 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 2: won** (+2 above; before: 0 wild, 0 trainers, 3 min)
   - MANECTRIC:47 GALVANTULA:49 MINUN:47 EMOLGA:50 LUXRAY:48 AMPHAROS:52
   - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+12 above; before: 196 wild, 30 trainers, 364 min)
+  - AMPHAROS:69 GALVANTULA:62 MINUN:63 EMOLGA:63 LUXRAY:61 EELEKTROSS:63
+  - against CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **TATE_AND_LIZA rematch, try 1: won** (+16 above; before: 11 wild, 14 trainers, 54 min)
+  - AMPHAROS:74 GALVANTULA:66 MINUN:67 EMOLGA:67 LUXRAY:65 EELEKTROSS:66
+  - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **WINONA rematch, try 1: won** (+16 above; before: 1 wild, 0 trainers, 3 min)
+  - AMPHAROS:74 GALVANTULA:67 MINUN:68 EMOLGA:68 LUXRAY:66 EELEKTROSS:66
+  - against GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **FLANNERY rematch, try 1: won** (+16 above; before: 0 wild, 0 trainers, 3 min)
+  - AMPHAROS:74 GALVANTULA:67 MINUN:69 EMOLGA:68 LUXRAY:66 EELEKTROSS:66
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **NORMAN rematch, try 1: won** (+17 above; before: 0 wild, 0 trainers, 5 min)
+  - AMPHAROS:75 GALVANTULA:68 MINUN:69 EMOLGA:68 LUXRAY:66 EELEKTROSS:66
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **SIDNEY, try 1: won** (+9 above; before: 3 wild, 15 trainers, 47 min)
+  - AMPHAROS:77 GALVANTULA:71 MINUN:72 EMOLGA:72 EELEKTROSS:69 LUXRAY:71
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - AMPHAROS:77 GALVANTULA:72 MINUN:72 EMOLGA:73 EELEKTROSS:69 LUXRAY:71
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - AMPHAROS:77 GALVANTULA:72 MINUN:73 EMOLGA:73 EELEKTROSS:69 LUXRAY:72
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - AMPHAROS:78 GALVANTULA:73 MINUN:73 EMOLGA:74 EELEKTROSS:70 LUXRAY:72
+  - against DRAMPA:60 APPLETUN:60 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67
+- **WALLACE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - AMPHAROS:78 GALVANTULA:74 MINUN:75 EMOLGA:74 EELEKTROSS:70 LUXRAY:73
+  - against WAILORD:67 TENTACRUEL:67 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73
 
 ## fairy-average-0-all54
 
