@@ -8,7 +8,7 @@ size: small
 seen: 15
 found_by: text lead
 evidence: 15 games asked at Badge 7 (19 in round 1); mentor.c, !FLAG_WALLACE_GOES_TO_SKY_PILLAR; SootopolisCity/scripts.inc SootopolisCity_EventScript_StevenLeadPlayerCaveOfOrigin
-tokens: 0
+tokens: 32520
 ---
 
 ## What

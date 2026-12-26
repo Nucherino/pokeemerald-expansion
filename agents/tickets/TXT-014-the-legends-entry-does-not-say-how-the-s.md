@@ -8,7 +8,7 @@ size: small
 seen: 44
 found_by: text lead
 evidence: 44 of 48 games asked about the ruin doors or the Route 134 dive (4 of 48 in round 1); no r2x54 battles.csv has a Regi; app/src/monotype/mentor.c:807-818
-tokens: 0
+tokens: 32520
 ---
 
 ## What

@@ -8,7 +8,7 @@ size: small
 seen: 12
 found_by: text lead
 evidence: 12 games asked at Badge 1 (6 in round 1); app/src/monotype/mentor.c, badges == 1 && FLAG_DEVON_GOODS_STOLEN
-tokens: 0
+tokens: 32520
 ---
 
 ## What

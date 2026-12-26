@@ -8,7 +8,7 @@ size: small
 seen: 12
 found_by: text lead
 evidence: 12 games asked about the WAILMER or the hideout at Badge 6 (14 in round 1); mentor.c, !FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE; LilycoveCity warp to AQUA_HIDEOUT_1F at (70,5)
-tokens: 0
+tokens: 32520
 ---
 
 ## What

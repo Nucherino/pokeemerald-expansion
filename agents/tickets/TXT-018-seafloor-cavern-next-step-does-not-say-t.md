@@ -8,7 +8,7 @@ size: small
 seen: 14
 found_by: text lead
 evidence: 10 games asked in the underwater pocket and 6 in the rooms at Badge 7; mentor.c, !FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN
-tokens: 0
+tokens: 32520
 ---
 
 ## What

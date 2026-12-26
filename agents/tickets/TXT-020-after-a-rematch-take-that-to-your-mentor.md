@@ -8,7 +8,7 @@ size: small
 seen: 5
 found_by: text lead
 evidence: 5 games asked where the TOTEM DEN is (2 in round 1), more in Issues; app/data/scripts/monotype_trials.inc Common_Text_GymRematchTomorrow
-tokens: 0
+tokens: 32520
 ---
 
 ## What

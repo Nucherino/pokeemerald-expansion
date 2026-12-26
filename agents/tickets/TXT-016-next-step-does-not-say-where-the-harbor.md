@@ -8,7 +8,7 @@ size: small
 seen: 9
 found_by: text lead
 evidence: 9 games asked at Badge 6 (5 in round 1); mentor.c, !FLAG_MET_TEAM_AQUA_HARBOR; app/data/maps/SlateportCity/map.json warps to SLATEPORT_CITY_HARBOR (28,12), (40,7)
-tokens: 0
+tokens: 32520
 ---
 
 ## What

@@ -5,7 +5,7 @@ title: Several types feel thin or weak early: few catches and few moves of their
 status: open
 needs_owner: yes
 size: normal
-seen: 34
+seen: 54
 found_by: balance lead
 evidence: agents/results/balance_all54.md, agents/results/bosses_all54.csv
 tokens: 0
@@ -21,3 +21,4 @@ None of these options was simulated or played. Numbers: agents/results/balance_a
 
 ## Log
 - Balance round on all54: filed from the digest. Nothing built.
+- Round 2 (r2x54), agents/results/balance_r2x54.md: Felt powerful: yes 118, yes but 153, no 20 of 291 (round 1: 53, 79, 34; different reader). No: Dragon 4, Electric, Ground and Ice 3 each, Rock 2. Gym first tries lost, both rounds, of 48: Fairy 24, Fire 24, Grass 23, Dragon 22. 'Few answers' up from 6% to 10% of reviews. Recommendation: option B or C for Dragon and Ice first.

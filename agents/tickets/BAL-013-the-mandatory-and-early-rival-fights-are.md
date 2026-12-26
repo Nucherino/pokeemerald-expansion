@@ -5,7 +5,7 @@ title: The mandatory and early rival fights are lost far more often than their o
 status: open
 needs_owner: yes
 size: normal
-seen: 42
+seen: 86
 found_by: balance lead
 evidence: agents/results/balance_all54.md, agents/results/bosses_all54.csv
 tokens: 0
@@ -21,3 +21,4 @@ None of these options was simulated or played. Numbers: agents/results/balance_a
 
 ## Log
 - Balance round on all54: filed from the digest. Nothing built.
+- Round 2 (r2x54), agents/results/balance_r2x54.md: Rustboro 26/50 (52%), Route 110 31/51 (61%): unchanged. Route 119 fell from 80% to 59% (levels explain about 5 points; 70% together), Ever Grande 71%. Both rounds: Dragon lost 6/6 in Rustboro and on Route 110, Fighting 6/6 in Rustboro. Recommendation: option B (one level off in Rustboro); watch Route 119.
