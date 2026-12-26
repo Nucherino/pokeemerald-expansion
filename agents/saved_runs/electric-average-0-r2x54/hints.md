@@ -1,0 +1,1 @@
+- [1:33, 1 badges, RusturfTunnel] Rusturf Tunnel east end is blocked by two breakable rocks at (24,4)-(24,5) with no way around, and the story says chase Team Aqua east along Route 116 to Verdanturf. Is there another way past, or is Rock Smash (Badge 3) required here?

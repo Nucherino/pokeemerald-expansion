@@ -1,0 +1,18 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ELECTRIC, starter MAREEP:5. In Prof. Birch's lab in Littleroot.
+- [0:05, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: JOLTIK:3. Party: MAREEP:6.
+- [0:09, 0 badges, Route103] (auto) Caught: ELECTRIKE:3. Party: MAREEP:7 ELECTRIKE:3.
+- [0:09, 0 badges, Route103] Started as Mareep (Electric). Beat May on Route 103, got Pokedex/5 balls/Exp Share. Caught Electrike on Route 103 (pure Electric, team slot 2). Whited out once to a wild Joltik (Bug/Electric) — avoid repeat=5 on wild fights at low HP. Next: Petalburg (father Norman's gym), Route 104.
+- [0:25, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOSH: GEODUDE:11. Party: MAREEP:13 ELECTRIKE:9.
+- [0:25, 0 badges, RustboroCity_PokemonCenter_1F] Lost to JOSH (GEODUDE Lv11, Rock/Ground) on Route 104 — Ground is immune to Electric, Rock resists Tackle. Team: MAREEP L13, ELECTRIKE L9, both pure Electric with Normal Tackle. Plan: train to ~Lv18-20 on Route 104/wild before Roxanne (Rustboro gym). Healed at Rustboro PC.
+- [0:26, 0 badges, Route104] (auto) Caught: JOLTIK:9. Party: MAREEP:13 ELECTRIKE:9 JOLTIK:9.
+- [0:42, 0 badges, RustboroCity_PokemonCenter_1F] [Rustboro] Team: FLAAFFY L16, ELECTRIKE L13, JOLTIK L14 (all Electric-type or Bug/Electric). Healed at Rustboro PC. Next: Roxanne's gym (Rock; Geodude is Rock/Ground, immune to Electric, so rely on Joltik/Electrike Quick Attack and any Normal moves; train more if losing).
+- [0:46, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: JOLTIK:14 ELECTRIKE:13 FLAAFFY:16.
+- [1:03, 0 badges, RustboroCity_PokemonCenter_1F] [Rustboro] Lost to TOMMY (Geodude L10, Dwebble L10) on Rustboro gym side: Electric is immune to Geodude. Bought TM14 Shock Wave (taught to Flaaffy, replaced Growl), 4 Super Potion, 5 Poke Ball. Trained on Route 104 to Flaaffy L19, Joltik L17 (Absorb hits Geodude 4x), Electrike L15. Next: Roxanne.
+- [1:05, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: FLAAFFY:19 JOLTIK:17 ELECTRIKE:15. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:06, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:06, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: FLAAFFY:19 JOLTIK:17 ELECTRIKE:15.
+- [1:07, 1 badges, RustboroCity_PokemonCenter_1F] [Rustboro] BADGE 1 (Stone) from Roxanne. Won with Joltik Absorb (grass vs Geodude 4x) then Flaaffy Thunder Shock/Shock Wave on Nosepass. Team: FLAAFFY L19 (Tackle, Shock Wave, Thunder Wave, Thunder Shock), JOLTIK L17 (Absorb, Fury Cutter, Electroweb, Bug Bite), ELECTRIKE L15. Next: gyms in order are Dewford (Brawly, Fighting) etc. Keep Joltik for rock/ground fights; Electric-only trainers are a problem.
+- [1:15, 1 badges, RusturfTunnel] [1:15, 1 badge, RusturfTunnel] Resumed run from notes. Team: FLAAFFY L20, JOLTIK L18, ELECTRIKE L16. Next: chase Team Aqua thief east along Route 116 (Devon's goods). Then Petalburg/Norman gym later.
+- [1:32, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: ELECTRIKE:18 JOLTIK:19 FLAAFFY:21. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:33, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:33, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: ELECTRIKE:18 JOLTIK:19 FLAAFFY:21.

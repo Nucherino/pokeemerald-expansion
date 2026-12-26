@@ -1,0 +1,13 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ELECTRIC, starter SHINX:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, LittlerootTown_ProfessorBirchsLab] Started: chose Shinx (Electric). Beat rival May on Route 103 (she has Drilbur/Torchic). Got Pokedex, 5 Poke Balls, Exp Share, Dexnav. Next: Petalburg Gym (father Norman). Plan: catch electric-type (Joltik BUG/ELECTRIC wild on Route 103 is a candidate), heal often.
+- [0:09, 0 badges, Route103] (auto) Caught: JOLTIK:2. Party: SHINX:7 JOLTIK:2.
+- [0:16, 0 badges, PetalburgCity_Gym] Petalburg: healed. Party Shinx L10, Joltik L6 (Zigzagoon seen in state once was a readout glitch, reported). Norman refuses challenge until 4 badges. Plan: Rustboro, Roxanne gym. Catch more ELECTRIC/BUG-ELECTRIC types; Electric weak to Ground (Norman warns too).
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SHINX:14 JOLTIK:11. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SHINX:14 JOLTIK:11. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:28, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: SHINX:14 JOLTIK:11.
+- [0:28, 0 badges, RustboroCity_PokemonCenter_1F] Lost to ROXANNE's gym trainer (Nosepass L13) at Rustboro gym: Shinx L14 vs Geodude/Amaura/Nosepass Rock team. Electric weak here (Geodude is Rock/Ground = immune to Electric). Plan: train Shinx and Joltik to ~L18-20, catch more electric types (Magnemite, Voltorb, Electrike, Mareep, Plusle/Minun), then retry Roxanne.
+- [0:49, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: LUXIO:19 JOLTIK:16. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:50, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:50, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: LUXIO:19 JOLTIK:16.
+- [0:50, 1 badges, RustboroCity_Gym] Badge 1 (Stone Badge) won vs Roxanne at Rustboro, Luxio L19 (Shinx evolved) + Joltik L16. Got TM06 Rock Tomb. Bought 5 Potions. Next: Route 104 wild Lv11 too weak to train; go on to Dewford/Mauville or Petalburg gym later (Norman needs 4 badges). Catch more Electric types: Electrike seen on Route 104 (weaken it before throwing balls).
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: LUXIO:21 JOLTIK:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.

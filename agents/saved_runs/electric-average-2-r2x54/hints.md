@@ -1,0 +1,1 @@
+- [1:16, 1 badges, Route116] Team Aqua stole Devon's goods and I can't find the thief; Route 116 east and Verdanturf are blocked for me. Where do I go next?

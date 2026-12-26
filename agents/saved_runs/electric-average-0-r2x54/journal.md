@@ -1,0 +1,14 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ELECTRIC, starter PIKACHU:5. In Prof. Birch's lab in Littleroot.
+- [0:10, 0 badges, Route103] (auto) Caught: ELECTRIKE:3. Party: PIKACHU:6 ELECTRIKE:3.
+- [0:10, 0 badges, Route103] Electric monotype run. Starter Pikachu (L6). Got Pokedex, DexNav, Exp Share, 5 balls from May after beating her Drilbur on Route 103. Caught Electrike L3 on Route 103. Next: Petalburg Gym (father Norman), then Route 104. Electric-only: only catch Electric types. Route103 Electrike appears in tall grass west side. Oldale has a Pokemon Center.
+- [0:15, 0 badges, PetalburgCity_Gym] Petalburg Gym: Norman refuses challenge until 4 badges (story-locked). Heading to Rustboro for Roxanne (badge 1). Team: Pikachu L9, Electrike L6, 4 Poke Balls, 1 Potion.
+- [0:24, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to JOSH: GEODUDE:11. Party: ELECTRIKE:9 PIKACHU:11.
+- [0:44, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOSH: GEODUDE:11. Party: ELECTRIKE:13 PIKACHU:14.
+- [0:53, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: ELECTRIKE:13 PIKACHU:15.
+- [0:53, 0 badges, RustboroCity_PokemonCenter_1F] Lost to TOMMY (Geodude+Dwebble, Rock/Ground) at Rustboro route trainers after beating Josh. Team only 2: Pikachu L15 (Swift TM01 learned), Electrike L13. Rock/Ground trainers are the wall for Electric monotype. Need more Electric catches (Magnemite, Voltorb, Plusle/Minun, Pichu) and to explore routes for them. Bought 5 balls, 3 Super Potions.
+- [1:03, 0 badges, Route116] (auto) Caught: JOLTIK:11. Party: PIKACHU:16 ELECTRIKE:14 JOLTIK:11.
+- [1:15, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: JOLTIK:14 PIKACHU:18 ELECTRIKE:15. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:16, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: JOLTIK:14 PIKACHU:18 ELECTRIKE:15. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:17, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:17, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: JOLTIK:15 PIKACHU:18 ELECTRIKE:16.
+- [1:18, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1 STONE (Roxanne) won at ~1:20. Team: Pikachu L18 (Thunder Shock, Electro Ball, Swift), Electrike L16 (learned Shock Wave, forgot Howl), Joltik L14. Got TM06 Rock Tomb. Healed and saved in Rustboro Pokemon Center. Next: Route 104/116 and Dewford/Mauville path toward Wattson (Mauville, Electric). Need more Electric catches (Magnemite, Voltorb, Pichu, Shinx, Electabuzz line). Start menu: DexNav not found in menu; "Aaa" = trainer card. Do not touch OPTION.
