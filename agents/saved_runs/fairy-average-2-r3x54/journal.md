@@ -13,3 +13,21 @@
 - [1:33, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CLEFAIRY:16 SNUBBULL:16 FIDOUGH:17 RALTS:13.
 - [1:34, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1 (Stone, Roxanne) won at try 2 with Snubbull Ice Fang/Draining Kiss; Exp Share on. Got TM06 Rock Tomb. Team: Snubbull ~L16, Fidough ~L17, Clefairy ~L16, Ralts ~L13. Healed and saved in Rustboro PokeCenter. Review (6/10) and UI notes filed (Pokedex info page blank for unowned species). Next: Brawly at Dewford, keep catching Fairy types and levelling.
 - [1:40, 1 badges, RusturfTunnel] (auto) Caught: SPOINK:14. Party: CLEFAIRY:17 SNUBBULL:17 FIDOUGH:18 RALTS:14.
+- [2:07, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: RALTS:17 SNUBBULL:20 FIDOUGH:19 CLEFAIRY:20. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [2:09, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [2:09, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: RALTS:18 SNUBBULL:20 FIDOUGH:19 CLEFAIRY:20.
+- [2:10, 2 badges, DewfordTown_PokemonCenter_1F] [Dewford, 2 badges] Won Brawly (Knuckle) with Snubbull Draining Kiss; Fidough lost to Croagunk Venoshock. Team: Snubbull L20, Clefairy L20, Fidough L19, Ralts L18, Spoink caught. Next: deliver Stone's letter to Steven in Granite Cave (Route 106), then Mauville/Verdanturf etc. Reviews (8/10) and quest-log UI filed.
+- [2:13, 2 badges, GraniteCave_B1F] (auto) Caught: MIME_JR:16. Party: RALTS:19 SNUBBULL:21 FIDOUGH:20 CLEFAIRY:20 MIME_JR:16.
+- [2:22, 2 badges, SlateportCity_Mart] [2:23, 2 badges, Slateport] Devon Parts delivered to Capt Stern (Team Aqua fight won by Kirlia/Confusion). Healed. Bought 10 Poke Balls, 5 Super Potions. Next: Wattson's Gym in Mauville City via Route 110.
+- [2:46, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GRANBULL:27 MIME_JR:25 DACHSBUN:26 KIRLIA:23 CLEFAIRY:26. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:47, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GRANBULL:27 MIME_JR:25 DACHSBUN:26 KIRLIA:23 CLEFAIRY:26. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:50, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25. Party: GRANBULL:27 MIME_JR:25 DACHSBUN:26 KIRLIA:24 CLEFAIRY:26.
+- [2:52, 2 badges, Route110] (auto) Caught: IMPIDIMP:23. Party: GRANBULL:27 MIME_JR:25 DACHSBUN:26 KIRLIA:24 CLEFAIRY:26 IMPIDIMP:23.
+- [2:53, 2 badges, Route110] (auto) Caught: TINKATINK:23. Party: GRANBULL:27 MIME_JR:25 DACHSBUN:26 KIRLIA:24 CLEFAIRY:26 IMPIDIMP:23.
+- [2:54, 2 badges, Route110] (auto) Caught: CUTIEFLY:23. Party: GRANBULL:27 MIME_JR:25 DACHSBUN:27 KIRLIA:24 CLEFAIRY:26 IMPIDIMP:23.
+- [2:59, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: GRANBULL:28 MIME_JR:26 DACHSBUN:27 KIRLIA:25 CLEFAIRY:27 IMPIDIMP:24. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [3:04, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25. Party: GRANBULL:29 MIME_JR:26 DACHSBUN:27 KIRLIA:25 CLEFAIRY:27 IMPIDIMP:25.
+- [3:06, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 3. Party: GRANBULL:29 MIME_JR:26 DACHSBUN:27 KIRLIA:25 CLEFAIRY:27 IMPIDIMP:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [3:10, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [3:10, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GRANBULL:29 MIME_JR:27 DACHSBUN:28 KIRLIA:26 CLEFAIRY:27 IMPIDIMP:25.
+- [3:11, 3 badges, MauvilleCity_Gym] [3:10, 3 badges, MauvilleCity_Gym] Won Wattson (Dynamo Badge) after 2 losses. Lesson: Steel (Magneton) resists Fairy moves; need Fire/Dark. Granbull Fire Fang was the right answer, I wasted turns on Fairy moves. Clefairy Sing helped. TM41 Volt Switch received. Review and UI filed.

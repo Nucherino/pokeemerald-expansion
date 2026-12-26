@@ -14,3 +14,19 @@
 - [0:57, 1 badges, RustboroCity_Gym] Stone Badge (Roxanne) earned. Team: Snubbull L14, Clefairy L14, Ralts L12 (learned Draining Kiss), Togepi L15. Next: Dewford (Brawly, Fighting, good for Fairy) via Route 104/Rusturf? Check Next in state.
 - [1:40, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SNUBBULL:20 CLEFAIRY:18 RALTS:16 TOGEPI:19. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
 - [1:43, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19. Party: SNUBBULL:20 CLEFAIRY:18 RALTS:17 TOGEPI:19.
+- [1:50, 1 badges, Route104] (auto) Caught: MARILL:16. Party: SNUBBULL:21 CLEFAIRY:19 RALTS:18 TOGEPI:20 MARILL:16.
+- [1:53, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: SNUBBULL:21 CLEFAIRY:19 RALTS:18 TOGEPI:20 MARILL:16. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:55, 1 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19. Party: SNUBBULL:21 CLEFAIRY:19 RALTS:18 TOGEPI:20 MARILL:16.
+- [1:56, 1 badges, PetalburgCity_PokemonCenter_1F] Lost to Brawly (Dewford gym) 2nd time: Croagunk's Venoshock (Poison 2x vs all Fairy) KOs everything. Team: Snubbull21 Clefairy19 Ralts18 Togepi20 Marill16 (caught on Route104). Plan: train to ~Lv24 on Route 104/Petalburg Woods, catch a Fairy type (Mawile/Azurill/Spritzee if found), then rematch Brawly. Bug filed: Croagunk attacked while 'fast asleep'.
+- [2:20, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 3. Party: GRANBULL:25 CLEFAIRY:22 KIRLIA:20 TOGEPI:23 AZUMARILL:21. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [2:21, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [2:21, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GRANBULL:25 CLEFAIRY:22 KIRLIA:20 TOGEPI:23 AZUMARILL:22.
+- [2:22, 2 badges, DewfordTown_Gym] [Dewford] Won Knuckle Badge (Brawly) with Granbull L25, Clefairy 22, Kirlia 20, Togepi 23, Azumarill 21. Got TM44 Bulk Up. 2 badges. Next: Mauville (Wattson) or Rustboro/Route 110 path; check state Next.
+- [2:24, 2 badges, GraniteCave_1F] (auto) Caught: SWIRLIX:21. Party: GRANBULL:25 CLEFAIRY:23 KIRLIA:21 TOGETIC:24 AZUMARILL:22 SWIRLIX:21.
+- [2:33, 2 badges, SlateportCity_OceanicMuseum_2F] [Slateport] Delivered Devon parts to Capt Stern at Oceanic Museum (Team Aqua/Archie attack there, won). Got TM77 Alluring Voice from Steven (Granite Cave). Caught Swirlix. Route109 reached via Mr Briney boat from Dewford. Next: Wattson, Mauville gym (3rd badge).
+- [2:52, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: AZUMARILL:27 CLEFAIRY:27 KIRLIA:25 TOGETIC:27 SWIRLIX:25 GRANBULL:29. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:55, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:55, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: AZUMARILL:27 CLEFAIRY:28 KIRLIA:25 TOGETIC:27 SWIRLIX:26 GRANBULL:29.
+- [2:55, 3 badges, MauvilleCity_Gym] [3 badges, MauvilleCity_Gym] Won Dynamo Badge (Wattson) with Granbull L29, Azumarill L26, Clefairy L27, Togetic L27, Swirlix L25, Kirlia L25. Got TM41 Volt Switch. Also got Dowsing Machine from May on Route 110. Next: Route 117 Rapidash guardian (Valerie), Totem Den on Route 118 needs 3 badges, Fortree/Rustboro path.
+- [3:03, 3 badges, FieryPath] Lesson: catch on a full-HP Pokemon wasted 3 Great Balls (it was not weakened). Weaken to ~30-50% first (battle fight, not Bubble Beam overkill) before throwing. Lost a Misdreavus (Ghost/Fairy) to this. Lavaridge road blocked by Magma grunts at Route 112 cable car; going Fiery Path -> Fallarbor -> Meteor Falls.
+- [3:03, 3 badges, FieryPath] (auto) Caught: KLEFKI:26. Party: AZUMARILL:29 CLEFAIRY:29 KIRLIA:26 TOGETIC:28 SWIRLIX:27 GRANBULL:30.
