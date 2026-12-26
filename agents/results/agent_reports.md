@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 01:40
+# Agent reports, Dec 26 01:55
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -73,11 +73,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:40 RustboroCity_Gym**: Start menu (the list POKéDEX, POKéMON, BAG, Aaa, SAVE, OPTION): the cursor stays where it was last time, so a blind "START + DOWN + A" opened OPTION and a later press went to SAVE instead of POKéMON. The labels are also unclear: "Aaa" is the trainer card but nothing says so. Change: label it "TRAINER" or "CARD", and put the cursor on POKéMON or show a short icon beside each entry. The party screen itself is clear: HP bars, status tags and the "Choose a POKéMON" line read well.
 - **6:39 FortreeCity_Gym**: Start menu: SAVE and OPTION sit right under POKéNAV and Aaa, with no label on the QUESTS entry; it only opens with SELECT inside the menu, and I pressed A on SAVE by accident and got a save prompt. Suggest a visible QUESTS entry in the list, and a Yes/No default of NO on the save prompt.
 
-## Lost, and asked for help (27)
+## Lost, and asked for help (28)
 
 ### electric-average-0-all54 (7 badges, playing)
 - **5:22 PetalburgCity_PokemonCenter_1F**: Norman's Petalburg gym: Spinda, Vigoroth, Kecleon, Linoone, Slaking. Our all-electric team lost. What is the best way to beat Slaking and Kecleon?
 - **9:33 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern, four rival Brendan-looking objects sit in a row on the shore at y=4 (they are the submarine, interact says SUBMARINE EXPLORER 1); the water pool is enclosed and no Team Aqua trainer is visible. How do I proceed?
+- **12:02 NewMauville_Entrance**: The New Mauville entrance door is locked (the Rotom trial is done, the Eelektross guardian is said to wait inside NewMauville_Inside). How do I open this door?
 
 ### electric-average-1-all54 (8 badges, done)
 - **0:06 Route103**: Next says meet Prof Birch's child on Route 103 north of Oldale, but no rival appears at the places I walked (north grass, Oldale side, near the boy 1 and the wild Electrike). Where exactly does the rival trigger?
