@@ -108,7 +108,8 @@ SHUT = [
     ("LilycoveCity", "FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE",  # (the map is too big to be read live: its script's tiles)
      {(int(x), int(y)) for x, y in re.findall(r"setmetatile (\d+), (\d+), METATILE_Lilycove_Wailmer\w+, TRUE",
                                               source("data/maps/LilycoveCity/scripts.inc"))},
-     "Team Aqua's WAILMER in the water", "Come back after Team Aqua's hideout."),
+     "Team Aqua's WAILMER in the water",
+     "They leave when Team Aqua is beaten in its hideout, the last of several story steps: take them in order, not the hideout first."),
     # Sootopolis's two doors: read as open, `go` walked up and back "in a loop" (35 games of 54, TLS-043).
     ("SootopolisCity", "FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE", {(31, 32)}, "the GYM's door is shut",
      "It opens when GROUDON and KYOGRE are calmed and Team Magma and Aqua have left."),
@@ -511,19 +512,25 @@ def centers(folder: str, start: tuple, taken: set, can: frozenset, flyable: set 
 FLY_SAVES = 100  # the steps a flight must save before `go` flies somewhere: what is walked past keeps its trainers
 
 
-def flies_first(folder: str, start: tuple, taken: set, can: frozenset, flyable: set, arrived) -> str:
-    """The Center of `flyable` to fly to first, on the way to a map that satisfies `arrived(area, came)`, where that
-    saves more than FLY_SAVES steps over walking; else "". (A trip walked from Mauville to Juan ran past 900 s.)"""
+def nearest(folder: str, start: tuple, taken: set, can: frozenset, flyable: set, arrived) -> tuple[str, str]:
+    """(the first map that satisfies `arrived(area, came)`, the Center of `flyable` to fly to first, on the way there,
+    where that saves more than FLY_SAVES steps over walking, or ""); ("", "") if there is no way."""
     seeds, out = [(0, folder, start, None)], False
     for cost, a, came, mark in spread(seeds, taken, can):
         if arrived(a, came):
-            return mark if isinstance(mark, str) else ""
+            return a.folder, mark if isinstance(mark, str) else ""
         if not out and a.json.get("map_type") in OUTDOORS:
             out = True
             for center in sorted(flyable):
                 there, door = area(center), area(center).json["warp_events"][0]
                 seeds.append((cost + FLY_STEPS + FLY_SAVES, center, (door["x"], door["y"], there.tile(door["x"], door["y"])[1], False), center))
-    return ""
+    return "", ""
+
+
+def flies_first(folder: str, start: tuple, taken: set, can: frozenset, flyable: set, arrived) -> str:
+    """The Center of `flyable` to fly to first, on the way to a map that satisfies `arrived(area, came)`, where that
+    saves more than FLY_SAVES steps over walking; else "". (A trip walked from Mauville to Juan ran past 900 s.)"""
+    return nearest(folder, start, taken, can, flyable, arrived)[1]
 
 
 def shut_by(folder: str, start: tuple, taken: set, can: frozenset, arrived) -> tuple | None:
