@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 06:51
+# Agent reports, Dec 26 07:06
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -7,19 +7,22 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### poison-average-2-r2x54 (7 badges, playing)
 - **0:15 PetalburgCity_PokemonCenter_1F**: On Route 102, during Wally's catching lesson, I threw Poké Balls at a wild Ekans and then used the battle's fight option: the game said "Gotcha! Ekans was caught!", but Ekans is in neither the party nor the PC afterwards. Wally's Zigzagoon was also in that battle. The caught Pokémon seems to have vanished.
 
-## Issues (2)
+## Issues (3)
 
-### poison-average-0-r2x54 (7 badges, playing)
+### poison-average-0-r2x54 (8 badges, playing)
 - **3:39 PetalburgCity_PokemonCenter_1F**: Norman's gym is a hard wall for an all-poison team: Normal types take neutral damage from Poison, and Slaking L34 (very high HP, Truant) plus Kecleon and Delcatty outlasted Grafaiai, Arbok x2, Nidorina and Venomoth in a 28-turn auto loss. The team has few attacks that hit Normal hard (only Fighting: Double Kick, Poison-type moves are neutral); the gym gives no hint that a poison team needs more levels or a fighting move (TM for Focus Blast or Brick Break would help). Consider a TM or item shop option for Fighting coverage near Petalburg.
 
 ### poison-average-1-r2x54 (7 badges, playing)
 - **2:10 SlateportCity_Mart**: Route 110 rival fight: Alakazam L17 (Psychic) outclasses our poison team; Poison-type moves are neutral vs Psychic and Psybeam hits super effectively on the Poison types. Only Bite (Arbok) is a good answer, and the team had no way to cover it once Arbok fainted. Earlier in the Route 110 fight the auto play left Nidorina low and no Potion-healing turn saved it.
 
+### poison-average-2-r2x54 (7 badges, playing)
+- **8:43 CaveOfOrigin_B1F**: Wallace in the Cave of Origin asks where Eternatus is; answering "Don't remember" or the Cave of Origin again just repeats the same choice box with no hint, and only Sky Pillar moved him on. Nothing in the game points to the Sky Pillar, so it reads as guesswork.
+
 ## Ideas (0)
 
-## Reviews (20)
+## Reviews (21)
 
-### poison-average-0-r2x54 (7 badges, playing)
+### poison-average-0-r2x54 (8 badges, playing)
 - **0:47 RustboroCity_Gym**: 6/10. The first gym went smoothly: Ivysaur (grass/poison) swept Roxanne's Geodude, Amaura and Nosepass in three hits each, and the Stone Badge came with TM06. The stretch dragged in between: wild fights on Route 104 chipped my team down fast, so I walked back to the Rustboro Pokémon Center every few battles to heal, and the Bulbasaur-to-Ivysaur evolution was the only real payoff of the grind. The team felt powerful once a grass move was in play, but a poison-only team is thin against Rock and Ground, and my Ekans and Nidoran never got used in the gym.
 - **1:37 DewfordTown_Gym**: 8/10. Poison-only team is fun and the Gym leaders have clear type reasons to fight; Brawly was beatable once the team had HP and levels. The Route 104 training loop is slow and Ivysaur's HP drops fast in wild fights, so a heal every few battles feels tedious. The story beats (Devon parts, Briney boat) keep the pace moving, and the Exp. Share spreads XP across the team nicely.
 - **2:11 MauvilleCity_Gym**: 8/10 so far. The monotype poison hook is fun: Ivysaur, the evolved Arbok and Nidorina carry the wins, and Wattson's Chinchou/Manectric team felt like a real test without being cruel. Route 110 and Mauville were a good stretch of trainers and rivals. Downsides: the gym's trainers are a long gauntlet before the leader, so one Pokémon usually goes down before Wattson and healing trips are long. Stern's delivery was confusing: the log says he is upstairs at the Oceanic Museum, but the parts were taken on the museum's 2F with no Stern visible.
@@ -27,6 +30,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:24 PetalburgCity_WallysHouse**: 8/10: a committed poison-only gimmick that stays fun from Rustboro through Lavaridge to Petalburg, with gyms paced steadily. Norman's Slaking (Truant, L34) was a real wall at L33 and a fair fight at L38-39 after training on Route 104, so the curve asks for grinding but doesn't feel cheap. An all-Normal gym with no Fighting or Ground answer makes the team lean on levels, which felt like a grind. Winning with the team felt good, and the Dad scene with the TM Facade reward was a nice touch.
 - **5:23 FortreeCity_Gym**: 8/10. Winona's Gym felt fair: the trainers before her (Skarmory, Dodrio, Swellow) drained the team, so a heal before the leader mattered, and the Pokémon Center in town made that cheap. Steven's Devon Scope errand was a nice small moment and the invisible Kecleon reveal worked. The Poison team carries well through Route 120 but offers little against flying and steel: Poison is immune to Steel, so Skarmory forced a switch to Bite. Monotype leans on the team's own coverage, and the lack of Ground and Ice options is felt here. Overall the story steps are clear and the Pokémon Center loop keeps the pace.
 - **7:05 MossdeepCity_Gym**: 6/10 for the Mind Badge stretch: the twins' double battle was a fair test and Arbok's Crunch plus Venusaur's Seed Bomb carried it without drama, so the team felt strong enough. The Gym is a maze of trick-house statues that takes a lot of walking before you reach the leaders, which felt more tedious than clever. The poison monotype still makes each gym feel like a real type-coverage puzzle, which is the fun of this run.
+- **8:24 SootopolisCity_Gym_1F**: 8/10. Since Mossdeep the story kept moving: Team Magma at the Space Center, Steven's dive HM, the Seafloor Cavern Aqua raid, the guardian trials and Janine's TM all gave variety. Poison-only team felt powerful: Arbok and Venusaur carried the late fights, and Poison-type moves covered Water and Grass bosses well. Juan's Water team was a good test; Nidorina fainted but the switch to Arbok won cleanly. Slightly dragging: the long walks between Sootopolis and the cave trials, and the rule that three Hoenn legendaries must be faced before the League, which was not clear until Juan spelled it out.
 
 ### poison-average-1-r2x54 (7 badges, playing)
 - **1:11 RustboroCity_Gym**: 8/10 so far. The early game is fun with a monotype team and evolutions are a nice reward. Roxanne was easy with auto, but Poison's type disadvantage against rock makes the gym feel like it's about the team's levels, not strategy. Wild levels on Route 104 dropped below the team's, so grinding there became pointless quickly.
@@ -47,7 +51,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (13)
 
-### poison-average-0-r2x54 (7 badges, playing)
+### poison-average-0-r2x54 (8 badges, playing)
 - **0:47 RustboroCity_Gym**: START menu: the list is plain text (POKéDEX, POKéMON, BAG, Aaa, SAVE, OPTION) with no icons, and the trainer card entry is labelled with the player's name ("Aaa") so it is hard to tell what it opens. The cursor also rests on SAVE when the menu opens, so a stray A press saves by accident. Change: label the card entry "TRAINER" or "CARD", add small icons for each entry, and open on POKéMON or the last entry used.
 - **1:37 DewfordTown_Gym**: The battle menu shows only move names and PP with no type colour or effectiveness hint, so checking Super Effective matchups means leaving the battle. A small type icon next to each move in the fight menu would be clearer.
 - **3:30 LavaridgeTown_PokemonCenter_1F**: Bag screen: the pocket is shown only as a row of small unlabelled icons at the top (bag, ball, berry, key-item, TM shapes), so you must press LEFT/RIGHT and guess which pocket you are in; the pocket name is only shown in the title when it changes. Also the START menu puts OPTION at the bottom and the cursor starts there or keeps the last place, so a quick A press opened Options by accident. Change: label each pocket with its name under the icon row (ITEMS, POKé BALLS, TMs & HMs, KEY ITEMS) and put the cursor on the first entry (BAG/POKéMON) by default so the menu is predictable.
@@ -66,15 +70,20 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:58 LavaridgeTown_Gym_1F**: Quest log (START, then SELECT): every entry keeps a "NEW" tag and the header reads "Open 7 / Done 0" even after I have earned badges, so it is unclear which quests are actually new or finished. The list is also cramped, with only five rows visible and a scrollbar hidden at the edge. Change: clear the NEW tag once an entry has been read, show finished quests with a check mark, and show the remaining count as a plain line like "Quests left: 7".
 - **7:48 MossdeepCity_Gym**: Battle screen in double battles: the foe list shows names with no slot numbers, so "fight 2 foe 2" versus the on-screen order is easy to misjudge (I aimed at the wrong target more than once). Adding the foe's position (1 or 2) beside each foe name in the battle prompt, or a clearer target marker, would help. I had not checked the shop list this time.
 
-## Lost, and asked for help (6)
+## Lost, and asked for help (11)
 
-### poison-average-0-r2x54 (7 badges, playing)
+### poison-average-0-r2x54 (8 badges, playing)
 - **1:03 Route116**: After Team Aqua stole Devon's goods on Route 116, I cannot find the thief to chase: where exactly does the story send me next on Route 116?
 - **7:24 Underwater_SeafloorCavern**: In Seafloor Cavern (reached by diving on Route 128) I only see a dead-end room with the stolen submarine hull; not sure where Team Aqua's plot goes next.
 - **7:44 SootopolisCity_PokemonCenter_1F**: In Sootopolis City, the Cave of Origin and Wallace are not reachable by walking or surfing from the Pokémon Center; I'm not sure which way to go.
 - **7:58 SeafloorCavern_Entrance**: Sky Pillar needs three guardian trials; state says 2 of 3 done and 'Next: DRAGALGE, waiting in SeafloorCavern_Entrance', but no one is visible at the Seafloor Cavern entrance and my Dragalge is in the PC, not in the party.
+- **8:32 CaveOfOrigin_B1F**: Cave of Origin in Sootopolis: B1F is a closed chamber with no legendary and no stairs down; where does the Cave of Origin legend sleep and how is the way down opened?
+- **9:08 Route134**: Where exactly is the dark patch in the sea on Route 134 to DIVE for the item that opens Desert Ruins on Route 111?
+- **9:26 Route111**: Desert Ruins door on Route 111 (29,87) seems blocked by a rock formation; cannot walk up into it to reach the Regirock.
+- **9:27 Route134**: Route 134 dive spot for the Sealed ruins: where is the dark patch to DIVE into on Route 134? I cannot find it on the sea map.
 
 ### poison-average-2-r2x54 (7 badges, playing)
 - **3:59 PetalburgCity_Gym**: Petalburg Gym: NORMAN is not reachable on foot from the Gym entrance; the quest says 'Your father's GYM is in PETALBURG'. Unclear what story step opens the road to Norman.
 - **6:43 Route124**: Team Aqua's boss fled to a cave under the sea after Slateport; the quest says to surf to its cave from Lilycove, but I can't find the cave entrance on Route 124 (only a Dive spot, which needs Badge 7).
+- **9:13 SootopolisCity**: Sootopolis Gym (Juan) is not reachable: go to Gym says something blocks the way and loops. Maxie and Archie were at the Gym door and I talked to both; the quest says to earn the last badge at Juan's Gym.
 

@@ -64,3 +64,12 @@
 - [7:25, 7 badges, SeafloorCavern_Room1] (auto) Caught: NIDORINO:49. Party: ARBOK:53 VENUSAUR:53 ARBOK:50 GRAFAIAI:51 VENOMOTH:49 NIDORINA:52.
 - [7:26, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [7:45, 7 badges, CaveOfOrigin_B1F] [7:50, 7 badges] Seafloor Cavern/Archie done, Sootopolis: Janine gave TM66 Energy Ball (taught to Venusaur). Steven + Wallace done (Sky Pillar). Need 3 guardian trials before Sky Pillar; first Toxicroak at Petalburg Woods (go to 'guardian'). Sootopolis Gym shut until Kyogre/Groudon calmed.
+- [7:58, 7 badges, SeafloorCavern_Entrance] [7:50+, 7 badges, Mossdeep area] All 3 guardian trials passed (Dragalge trial gave Poke Flute + Master Ball). Dragalge caught into PC (party full). Next: Sky Pillar via Route 131 (east of Pacifidlog): go SkyPillar_Top, then 14,8 for the scene.
+- [8:20, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: NIDORINA:54 VENUSAUR:56 ARBOK:53 GRAFAIAI:54 VENOMOTH:52 ARBOK:57. Theirs: CRAWDAUNT:58 LUDICOLO:58 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59.
+- [8:22, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: NIDORINA:55 VENUSAUR:57 ARBOK:54 GRAFAIAI:55 VENOMOTH:53 ARBOK:58. Theirs: CRAWDAUNT:58 LUDICOLO:58 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59.
+- [8:23, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:23, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: NIDORINA:55 VENUSAUR:58 ARBOK:54 GRAFAIAI:55 VENOMOTH:54 ARBOK:58.
+- [8:24, 8 badges, SootopolisCity_Gym_1F] [8:25, 8 badges] Juan beaten in Sootopolis (Rain Badge). Team: ARBOK ~54-58, VENUSAUR 58 (learned Solar Beam, replaced Seed Bomb), VENOMOTH, GRAFAIAI, NIDORINA ~55 (fainted in Juan fight, healed later). Next: Victory Road / Ever Grande City, Elite Four.
+- [8:33, 8 badges, CaveOfOrigin_B1F] [8:35, 8 badges, CaveOfOrigin_B1F] Venomoth learned Psychic by forgetting Bug Buzz (by accident, the A key chose it). Next: Victory Road needs 3 legendaries faced + 4 gym leaders rematched (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan). Heal first.
+- [8:43, 8 badges, Route119] (auto) Caught: AMOONGUSS:55. Party: ARBOK:60 VENUSAUR:59 ARBOK:56 GRAFAIAI:57 VENOMOTH:55 NIDORINA:57.
+- [8:47, 8 badges, Route118] (auto) Caught: TENTACOOL:29. Party: ARBOK:60 VENUSAUR:59 ARBOK:56 GRAFAIAI:57 VENOMOTH:55 NIDORINA:57.

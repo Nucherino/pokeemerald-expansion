@@ -14,6 +14,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 2 | 1.3 | 3.0 | 26.0 |
 | WINONA | 3 | 2 | 1.3 | -2.3 | 4.7 |
 | TATE_AND_LIZA | 3 | 1 | 2.0 | 0.3 | 14.3 |
+| JUAN | 2 | 1 | 1.0 | -1.0 | 11.0 |
 
 ## poison-average-0-r2x54
 
@@ -47,6 +48,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+0 above; before: 7 wild, 27 trainers, 98 min)
   - ARBOK:50 VENUSAUR:51 ARBOK:48 GRAFAIAI:49 VENOMOTH:47 NIDORINA:50
   - against CHIMECHO:46 GIRAFARIG:46 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **JUAN, try 1: won** (-1 above; before: 11 wild, 37 trainers, 77 min)
+  - NIDORINA:55 VENUSAUR:57 ARBOK:54 GRAFAIAI:55 VENOMOTH:53 ARBOK:58
+  - against CRAWDAUNT:58 LUDICOLO:58 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59
 
 ## poison-average-1-r2x54
 
@@ -83,6 +87,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 2: won** (+1 above; before: 6 wild, 10 trainers, 22 min)
   - ARBOK:52 SCOLIPEDE:50 VENOMOTH:50 DUSTOX:48 DRAGALGE:47 TOXTRICITY_LOW_KEY:46
   - against CHIMECHO:46 GIRAFARIG:46 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **JUAN, try 1: lost** (-2 above; before: 9 wild, 18 trainers, 65 min)
+  - TOXTRICITY_LOW_KEY:52 SCOLIPEDE:54 VENOMOTH:54 ARBOK:57 TOXICROAK:52 GENGAR:53
+  - against CRAWDAUNT:58 LUDICOLO:58 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59
 
 ## poison-average-2-r2x54
 

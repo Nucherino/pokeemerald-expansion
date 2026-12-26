@@ -1,3 +1,6 @@
 - [1:03, 1 badges, Route116] After Team Aqua stole Devon's goods on Route 116, I cannot find the thief to chase: where exactly does the story send me next on Route 116?
 - [7:24, 7 badges, Underwater_SeafloorCavern] In Seafloor Cavern (reached by diving on Route 128) I only see a dead-end room with the stolen submarine hull; not sure where Team Aqua's plot goes next.
 - [7:44, 7 badges, SootopolisCity_PokemonCenter_1F] In Sootopolis City, the Cave of Origin and Wallace are not reachable by walking or surfing from the Pokémon Center; I'm not sure which way to go.
+- [7:58, 7 badges, SeafloorCavern_Entrance] Sky Pillar needs three guardian trials; state says 2 of 3 done and 'Next: DRAGALGE, waiting in SeafloorCavern_Entrance', but no one is visible at the Seafloor Cavern entrance and my Dragalge is in the PC, not in the party.
+- [8:32, 8 badges, CaveOfOrigin_B1F] Cave of Origin in Sootopolis: B1F is a closed chamber with no legendary and no stairs down; where does the Cave of Origin legend sleep and how is the way down opened?
+- [9:08, 8 badges, Route134] Where exactly is the dark patch in the sea on Route 134 to DIVE for the item that opens Desert Ruins on Route 111?
