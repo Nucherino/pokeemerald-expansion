@@ -5,3 +5,4 @@
 - [10:45, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road gate needs 3 legendary Pokemon faced; where are the legends (LEGENDS entry in quest log) and which legendaries can a grass monotype catch or face?
 - [11:18, 8 badges, Underwater_Route126] Weather scientist on Route 119 says rain over Route 127; surf there and dive at the dark water to find legendary 2 and 3 (storm cave). Where is the dark water dive spot and the legendary?
 - [11:45, 8 badges, MauvilleCity] Victory Road gate needs 3 legendary Pokemon faced; after Virizion and the Marine Cave legend, where is the third legendary for this run, and does Zarude at Sky Pillar count?
+- [12:24, 8 badges, MauvilleCity_PokemonCenter_1F] After beating a gym leader in Monotype, the gym leader says to take the vouch to the mentor at the TOTEM DEN; I cannot find a Totem Den on the map list. Where is it?

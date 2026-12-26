@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 01:10
+# Agent reports, Dec 26 01:25
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -11,7 +11,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### grass-average-2-all54 (8 badges, playing)
 - **7:36 MagmaHideout_2F_1R**: MagmaHideout_2F_1R: trainer GRUNT_MAGMA_HIDEOUT_5 never gets into a battle. It walks away each time I approach (it moved about 8 tiles while I walked up), 'interact' does nothing, and the go/walk just stops beside it. It is 'NOT beaten, will challenge you on sight' but never does. Tried for about 15 turns.
 
-## Issues (6)
+## Issues (7)
 
 ### grass-average-0-all54 (8 badges, playing)
 - **2:06 MauvilleCity**: Trainer Sinistcha (Lv21, Grass/Ghost) in Mauville City area: it used Calm Mind twice, then Hex (65 power, doubled-looking damage) one-shot or nearly one-shot every Grass party member (Gloom 68HP, Bayleef 66, Breloom 67, Steenee 58, Budew 62). Grass moves resist it, so my whole team could only do chip damage and it healed with Giga Drain; I whited out. Grass monotype has no good answer to Ghost, and the Gloom Acid trick did not last. Please check that trainer's level/Hex damage and whether a Ghost-resisting option (or a Poison/Fire member) is available earlier.
@@ -21,6 +21,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:54 FortreeCity_Gym**: Fortree: a Kecleon standing in the open path at (25,8) is invisible and blocks the road to the Gym; the game gives no hint that it's there or that Devon Scope reveals it. I only found it by trying the gym door route. A small NPC line or a sign would help new players.
 - **10:05 Route119**: Trial guardian Venusaur: the text said 'Venusaur joined Aaa!' (a name looks garbled), and it went to the PC silently because the party was full, with no prompt to swap. Also the story note says 1 of 3 but the trial counter was at 1 before the battle, fine. Trial reward Venusaurite + Master Ball + Mega Ring given at once.
 - **10:28 Route121**: catch(SHIINOTIC) threw all 3 Premier Balls at a wild Shiinotic at full HP and it was not caught (the tool never weakened it first, despite its doc). Also the wild Shiinotic had Spore. Then I had to KO it. Wasted balls; the catch tool should weaken before throwing.
+- **13:18 EverGrandeCity_PokemonCenter_1F**: Wally's Victory Road team (Sawsbuck Spring) is almost unbeatable for an all-grass party: Grass moves show 'It doesn't affect the opposing Sawsbuck' (apparently Sap Sipper-style immunity, and each absorbed hit raises its Attack), while its Play Rough and Seed Bomb hit very hard. Lost 2 of 5 tries at Victory Road; no Grass move does anything to it, and there is no clear hint that the ability makes it immune.
 
 ### grass-average-2-all54 (8 badges, playing)
 - **2:23 MauvilleCity_PokemonCenter_1F**: Wattson's gym for a Grass-only team: Emolga (Electric/Flying, Lv22) takes Grass moves at 0.5x and its Aerial Ace hits Grass for 2x and Fighting for 4x, so Breloom, Roselia, Gloom and Nuzleaf each fell in one or two hits. Stun Spore does nothing to an Electric type ("It doesn't affect the opposing Emolga"), so the one status answer a Grass team has is gone. Not a bug, but a hard wall for the monotype; a little more Lv or a Dark/Fire option would help.
@@ -66,7 +67,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **2:31 MauvilleCity_Gym**: Battle menu for the item list: the Super Potion/item choice has no party slot shown, so I had to know the party number by heart to use it mid-fight. Showing the target name (e.g. 'Nuzleaf') in the item submenu would make emergency healing clearer.
 - **6:50 FortreeCity_PokemonCenter_1F**: The party screen (opened from the Pokémon Center heal prompt, "Choose a POKéMON") is cramped: the HP bars are thin and grey, and the fainted status is a small red "FNT" tag next to a "0/113" number that is hard to read at a glance. Change: show the current/max HP as a clear number and bar in a brighter colour, and give the fainted state a full-width label so it reads at a glance.
 
-## Lost, and asked for help (18)
+## Lost, and asked for help (22)
 
 ### grass-average-0-all54 (8 badges, playing)
 - **3:46 RusturfTunnel**: Team Magma was seen on the roads north of Mauville City; the Next line doesn't say where the story goes after Rusturf Tunnel with 3 badges (Norman in Petalburg vs Flannery in Lavaridge, and Mt. Chimney/Magma)
@@ -74,6 +75,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:55 LilycoveCity**: Team Aqua's Wailmer blocks the water at (76,12) on the Lilycove sea route; talking to the Aqua member at (73,15) just says get lost and no battle starts. How do I get past the Wailmer and find Team Aqua's hideout cave?
 - **9:11 Underwater_SeafloorCavern**: In Seafloor Cavern, a submarine and four Brendan-looking NPCs block the north way; how do I get past to Archie / the next step?
 - **11:10 EverGrandeCity**: Victory Road is closed until three Hoenn legendary Pokemon are faced (0 of 3 so far) and four gym leaders are rematched; the Pokemon League man in Ever Grande City does not say where the legends are. Where are they and which ones count?
+- **11:30 Route118**: Victory Road gate: which 2 more legendary Pokemon must be faced (Legends faced 1 of 3) and where are they? Only grass-type or monotype-friendly legends are available to me.
+- **11:53 MauvilleCity_PokemonCenter_1F**: Legends faced 2 of 3 now after Terra Cave (Ogerpon). Which is the third legend - the Marine Cave (MarineCave_End) storm? Where is the Marine Cave and how do I dive/reach it?
 
 ### grass-average-1-all54 (8 badges, playing)
 - **2:50 Route113**: Route 112 to Lavaridge: go says no way to Lavaridge because two Magma grunts block at the cable car (26,30); walking around on Route 112 I reached the west pocket but cannot find the path into Lavaridge. Which way leads to Lavaridge?
@@ -82,6 +85,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:01 Route119**: Quest log says 'The SKY PILLAR answers only who has passed the THREE TRIALS: 1 of 3. Next: VENUSAUR, waiting in Route119.' I see no Venusaur on Route119 in look; not sure what to do.
 - **11:53 LavaridgeTown_PokemonCenter_1F**: Victory Road needs 3 legendary Pokemon faced: the quest log says 'Legends faced 0 of 3' and points at a LEGENDS entry, but where are they and which ones count?
 - **12:13 Underwater_Route129**: Where is the next legendary Pokemon (Kyogre/Groudon/Rayquaza) for the Victory Road gate: Weather Institute scientist mentions rain on Route 129 and diving at dark water, but the underwater area at Route 129 shows nothing.
+- **12:53 Route118**: Which legendary Pokémon is the third one needed for Victory Road, and where is it? Notes say Virizion and Kartana were caught; the Next line says 2 of 3 legends faced.
 
 ### grass-average-2-all54 (8 badges, playing)
 - **2:00 SlateportCity**: Where is Captain Stern to deliver the Devon goods parcel in Slateport? Dock says he went off somewhere; I checked the Shipyard, Dock, a scientist and a sailor.
@@ -91,4 +95,5 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:45 SootopolisCity_PokemonCenter_1F**: Victory Road gate needs 3 legendary Pokemon faced; where are the legends (LEGENDS entry in quest log) and which legendaries can a grass monotype catch or face?
 - **11:18 Underwater_Route126**: Weather scientist on Route 119 says rain over Route 127; surf there and dive at the dark water to find legendary 2 and 3 (storm cave). Where is the dark water dive spot and the legendary?
 - **11:45 MauvilleCity**: Victory Road gate needs 3 legendary Pokemon faced; after Virizion and the Marine Cave legend, where is the third legendary for this run, and does Zarude at Sky Pillar count?
+- **12:24 MauvilleCity_PokemonCenter_1F**: After beating a gym leader in Monotype, the gym leader says to take the vouch to the mentor at the TOTEM DEN; I cannot find a Totem Den on the map list. Where is it?
 

@@ -3,3 +3,5 @@
 - [8:53, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern (a small closed pool with a submarine at the top and a door back to Route 128), no way to reach Archie or the next story step; what should I do here?
 - [10:01, 7 badges, Route119] Quest log says 'The SKY PILLAR answers only who has passed the THREE TRIALS: 1 of 3. Next: VENUSAUR, waiting in Route119.' I see no Venusaur on Route119 in look; not sure what to do.
 - [11:53, 8 badges, LavaridgeTown_PokemonCenter_1F] Victory Road needs 3 legendary Pokemon faced: the quest log says 'Legends faced 0 of 3' and points at a LEGENDS entry, but where are they and which ones count?
+- [12:13, 8 badges, Underwater_Route129] Where is the next legendary Pokemon (Kyogre/Groudon/Rayquaza) for the Victory Road gate: Weather Institute scientist mentions rain on Route 129 and diving at dark water, but the underwater area at Route 129 shows nothing.
+- [12:53, 8 badges, Route118] Which legendary Pokémon is the third one needed for Victory Road, and where is it? Notes say Virizion and Kartana were caught; the Next line says 2 of 3 legends faced.

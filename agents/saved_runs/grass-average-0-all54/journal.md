@@ -89,3 +89,5 @@
 - [11:03, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: SERPERIOR:54 MEGANIUM:59 ROSELIA:57 GLOOM:58 BRELOOM:55 TSAREENA:62. Theirs: LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57.
 - [11:07, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [11:07, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: SERPERIOR:54 MEGANIUM:60 ROSELIA:58 GLOOM:58 BRELOOM:55 TSAREENA:62.
+- [11:10, 8 badges, EverGrandeCity] [11:10, 8 badges, EverGrandeCity] Took over run. Badge 8 (Juan) done. Victory Road is gated: needs 3 legendary Pokemon faced (0/3) and 4 gym leaders rematched (0/4). Checking the legends list next.
+- [11:19, 8 badges, CaveOfOrigin_B1F] (auto) Caught: VIRIZION:50. Party: BRELOOM:56 MEGANIUM:60 ROSELIA:59 GLOOM:59 TSAREENA:63 SERPERIOR:54.

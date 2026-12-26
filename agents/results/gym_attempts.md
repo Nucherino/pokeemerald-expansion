@@ -15,10 +15,13 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 0 | 2.7 | 0.3 | 18.7 |
 | TATE_AND_LIZA | 3 | 2 | 1.3 | 1.3 | 9.3 |
 | JUAN | 3 | 3 | 1.0 | 2.7 | 21.0 |
-| ROXANNE rematch | 1 | 1 | 1.0 | 2.0 | 1.0 |
+| JUAN rematch | 1 | 1 | 1.0 | 8.0 | 9.0 |
+| TATE_AND_LIZA rematch | 1 | 0 | - | - | - |
+| WATTSON rematch | 3 | 2 | 1.0 | 6.5 | 0.5 |
+| FLANNERY rematch | 3 | 2 | 1.3 | 7.7 | 0.0 |
+| ROXANNE rematch | 2 | 2 | 1.0 | 5.5 | 0.5 |
 | BRAWLY rematch | 1 | 1 | 1.0 | 3.0 | 2.0 |
-| WATTSON rematch | 2 | 1 | 1.0 | 4.0 | 0.0 |
-| FLANNERY rematch | 1 | 0 | 2.0 | 6.0 | 0.0 |
+| NORMAN rematch | 1 | 1 | 1.0 | 8.0 | 1.0 |
 
 ## grass-average-0-all54
 
@@ -55,6 +58,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+5 above; before: 31 wild, 37 trainers, 133 min)
   - SERPERIOR:54 MEGANIUM:59 ROSELIA:57 GLOOM:58 BRELOOM:55 TSAREENA:62
   - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **JUAN rematch, try 1: won** (+8 above; before: 9 wild, 18 trainers, 79 min)
+  - ROSELIA:62 MEGANIUM:64 TSAREENA:66 GLOOM:63 BRELOOM:58 SERPERIOR:57
+  - against LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **TATE_AND_LIZA rematch, try 1: lost** (+8 above; before: 0 wild, 0 trainers, 3 min)
+  - ROSELIA:63 MEGANIUM:65 TSAREENA:66 GLOOM:64 BRELOOM:59 SERPERIOR:58
+  - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **WATTSON rematch, try 1: won** (+9 above; before: 1 wild, 0 trainers, 3 min)
+  - ROSELIA:63 MEGANIUM:65 TSAREENA:67 GLOOM:64 BRELOOM:59 SERPERIOR:59
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 2 min)
+  - ROSELIA:63 MEGANIUM:65 TSAREENA:67 GLOOM:65 BRELOOM:60 SERPERIOR:59
+  - against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
 
 ## grass-average-1-all54
 
@@ -160,3 +175,24 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON rematch, try 2: lost** (+7 above; before: 0 wild, 0 trainers, 4 min)
   - RILLABOOM:65 GLOOM:63 ROSELIA:61 NUZLEAF:62 LURANTIS:57 BRELOOM:59
   - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **WATTSON rematch, try 3: lost** (+7 above; before: 0 wild, 0 trainers, 4 min)
+  - RILLABOOM:65 GLOOM:64 ROSELIA:62 NUZLEAF:62 LURANTIS:58 BRELOOM:59
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **WATTSON rematch, try 4: lost** (+7 above; before: 0 wild, 0 trainers, 3 min)
+  - RILLABOOM:65 GLOOM:64 ROSELIA:62 NUZLEAF:62 LURANTIS:58 BRELOOM:59
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **WATTSON rematch, try 5: lost** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - RILLABOOM:65 GLOOM:64 ROSELIA:62 NUZLEAF:62 LURANTIS:58 BRELOOM:59
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **WATTSON rematch, try 6: won (their HP set to 1 after 5 losses)** (+8 above; before: 0 wild, 0 trainers, 2 min)
+  - RILLABOOM:66 GLOOM:64 ROSELIA:63 NUZLEAF:63 LURANTIS:59 BRELOOM:59
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 2 min)
+  - RILLABOOM:66 GLOOM:65 ROSELIA:63 NUZLEAF:63 LURANTIS:59 BRELOOM:59
+  - against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **NORMAN rematch, try 1: won** (+8 above; before: 1 wild, 0 trainers, 3 min)
+  - LURANTIS:60 GLOOM:65 ROSELIA:63 NUZLEAF:64 RILLABOOM:66 BRELOOM:60
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **ROXANNE rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 1 min)
+  - NUZLEAF:64 GLOOM:66 ROSELIA:64 LURANTIS:60 RILLABOOM:67 BRELOOM:60
+  - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
