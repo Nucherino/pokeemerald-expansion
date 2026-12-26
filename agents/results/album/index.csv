@@ -1,0 +1,416 @@
+sheet,number,run,picture,map,played,label
+front-01.png,1,water-average-0-all54,0001.png,Route101,0:00,SQUIRTLE against a wild ZIGZAGOON
+front-01.png,2,water-average-0-all54,0034.png,Route103,0:05,"SQUIRTLE against MAY_ROUTE_103_TREECKO, CHIKORITA"
+front-01.png,3,water-average-0-all54,0052.png,Route103,0:07,SQUIRTLE against a wild SNUBBULL
+front-01.png,4,water-average-0-all54,0054.png,Route103,0:08,SQUIRTLE against a wild MAKUHITA
+front-01.png,5,water-average-0-all54,0055.png,Route103,0:08,SQUIRTLE against a wild PSYDUCK
+front-01.png,6,water-average-0-all54,0056.png,Route103,0:09,SQUIRTLE against a wild SHROOMISH
+front-01.png,7,water-average-0-all54,0057.png,Route103,0:09,SQUIRTLE against a wild POLIWAG
+front-01.png,8,water-average-0-all54,0126.png,Route102,0:14,"SQUIRTLE against CALVIN_1, POOCHYENA"
+front-01.png,9,water-average-0-all54,0128.png,Route102,0:15,"SQUIRTLE against RICK, WURMPLE"
+front-01.png,10,water-average-0-all54,0130.png,Route102,0:16,"SQUIRTLE against ALLEN, TAILLOW"
+front-01.png,11,water-average-0-all54,0196.png,Route104,0:22,"SQUIRTLE against DARIAN, MAGIKARP"
+front-01.png,12,water-average-0-all54,0199.png,Route104,0:24,"SQUIRTLE against BILLY, SEEDOT"
+front-01.png,13,water-average-0-all54,0229.png,PetalburgWoods,0:26,"SQUIRTLE against JAMES_1, NINCADA"
+front-01.png,14,water-average-0-all54,0244.png,RustboroCity_Gym,0:30,"SQUIRTLE against JOSH, GEODUDE"
+front-01.png,15,water-average-0-all54,0248.png,RustboroCity_Gym,0:31,"SQUIRTLE against TOMMY, DWEBBLE"
+front-01.png,16,water-average-0-all54,0256.png,RustboroCity_Gym,0:32,"SQUIRTLE against ROXANNE_1, LILEEP"
+front-01.png,17,water-average-0-all54,0265.png,Route104,0:37,SQUIRTLE against a wild RALTS
+front-01.png,18,water-average-0-all54,0266.png,Route104,0:39,SQUIRTLE against a wild WINGULL
+front-01.png,19,water-average-0-all54,0269.png,Route104,0:41,WARTORTLE against a wild MARILL
+front-01.png,20,water-average-0-all54,0274.png,RustboroCity_Gym,0:51,"WARTORTLE against ROXANNE_1, NOSEPASS"
+front-02.png,1,water-average-0-all54,0289.png,Route104,0:52,"MARILL against HALEY_1, LOTAD"
+front-02.png,2,water-average-0-all54,0295.png,PetalburgWoods,0:56,MARILL against a wild SILCOON
+front-02.png,3,water-average-0-all54,0302.png,Route116,0:58,"MARILL against JOEY, MACHOP"
+front-02.png,4,water-average-0-all54,0324.png,RusturfTunnel,1:05,WARTORTLE against a wild SPOINK
+front-02.png,5,water-average-0-all54,0408.png,RustboroCity,1:12,"WARTORTLE against MAY_RUSTBORO_TREECKO, MORELULL"
+front-02.png,6,water-average-0-all54,0410.png,RustboroCity,1:13,"WINGULL against MAY_RUSTBORO_TREECKO, BAYLEEF"
+front-02.png,7,water-average-0-all54,0438.png,DewfordTown_Gym,1:17,"WARTORTLE against LAURA, MIENFOO"
+front-02.png,8,water-average-0-all54,0442.png,DewfordTown_Gym,1:18,"WARTORTLE against LILITH, CRABRAWLER"
+front-02.png,9,water-average-0-all54,0445.png,DewfordTown_Gym,1:19,"WARTORTLE against JOCELYN, MEDITITE"
+front-02.png,10,water-average-0-all54,0455.png,DewfordTown_Gym,1:21,"WARTORTLE against BRAWLY_1, SCRAGGY"
+front-02.png,11,water-average-0-all54,0456.png,DewfordTown_Gym,1:22,"WARTORTLE against BRAWLY_1, CROAGUNK"
+front-02.png,12,water-average-0-all54,0470.png,Route106,1:24,"WARTORTLE against NED, TENTACOOL"
+front-02.png,13,water-average-0-all54,0479.png,GraniteCave_B2F,1:25,WARTORTLE against a wild DRUDDIGON
+front-02.png,14,water-average-0-all54,0520.png,Route109,1:31,"AZUMARILL against LOLA_1, AZURILL"
+front-02.png,15,water-average-0-all54,0563.png,SlateportCity_OceanicMuseum_2F,1:34,"AZUMARILL against GRUNT_MUSEUM_1, CARVANHA"
+front-02.png,16,water-average-0-all54,0566.png,SlateportCity_OceanicMuseum_2F,1:35,"AZUMARILL against GRUNT_MUSEUM_2, ZUBAT"
+front-02.png,17,water-average-0-all54,0617.png,Route110,1:37,"AZUMARILL against ISABEL_1, PLUSLE"
+front-02.png,18,water-average-0-all54,0618.png,Route110,1:37,"AZUMARILL against ISABEL_1, MINUN"
+front-02.png,19,water-average-0-all54,0623.png,Route110,1:39,"AZUMARILL against TIMMY, ARON"
+front-02.png,20,water-average-0-all54,0624.png,Route110,1:40,"WARTORTLE against TIMMY, ELECTRIKE"
+front-03.png,1,water-average-0-all54,0629.png,Route110,1:40,"AZUMARILL against MAY_ROUTE_110_TREECKO, BUDEW"
+front-03.png,2,water-average-0-all54,0639.png,Route110,1:42,"WINGULL against EDWIN_1, LOMBRE"
+front-03.png,3,water-average-0-all54,0640.png,Route110,1:42,"WINGULL against EDWIN_1, NUZLEAF"
+front-03.png,4,water-average-0-all54,0645.png,Route110,1:43,"WINGULL against ALYSSA, MAGNEMITE"
+front-03.png,5,water-average-0-all54,0647.png,Route110,1:44,"WINGULL against EDWARD, ABRA"
+front-03.png,6,water-average-0-all54,0651.png,Route110,1:46,"POLIWAG against DALE, WAILMER"
+front-03.png,7,water-average-0-all54,0669.png,MauvilleCity,1:48,"AZUMARILL against WALLY_MAUVILLE, DUCKLETT"
+front-03.png,8,water-average-0-all54,0670.png,MauvilleCity,1:49,"AZUMARILL against WALLY_MAUVILLE, WIGLETT"
+front-03.png,9,water-average-0-all54,0692.png,MauvilleCity_Gym,1:53,"AZUMARILL against KIRK, VOLTORB"
+front-03.png,10,water-average-0-all54,0694.png,MauvilleCity_Gym,1:53,"AZUMARILL against BEN, LINOONE"
+front-03.png,11,water-average-0-all54,0695.png,MauvilleCity_Gym,1:54,"AZUMARILL against BEN, GULPIN"
+front-03.png,12,water-average-0-all54,0698.png,MauvilleCity_Gym,1:56,"POLIWHIRL against ANGELO, ILLUMISE"
+front-03.png,13,water-average-0-all54,0699.png,MauvilleCity_Gym,1:57,"PSYDUCK against ANGELO, VOLBEAT"
+front-03.png,14,water-average-0-all54,0713.png,MauvilleCity_Gym,2:04,"WARTORTLE against WATTSON_1, JOLTIK"
+front-03.png,15,water-average-0-all54,0714.png,MauvilleCity_Gym,2:04,"WARTORTLE against WATTSON_1, MANECTRIC"
+front-03.png,16,water-average-0-all54,0715.png,MauvilleCity_Gym,2:05,"WARTORTLE against WATTSON_1, CHARJABUG"
+front-03.png,17,water-average-0-all54,0739.png,Route111,2:08,"WARTORTLE against CELINA, ROSELIA"
+front-03.png,18,water-average-0-all54,0741.png,Route111,2:08,"WARTORTLE against TYRON, SANDSHREW"
+front-03.png,19,water-average-0-all54,0744.png,Route111,2:09,"WARTORTLE against HAYDEN, NUMEL"
+front-03.png,20,water-average-0-all54,0777.png,FieryPath,2:17,AZUMARILL against a wild DREDNAW
+front-04.png,1,water-average-0-all54,0780.png,FieryPath,2:20,POLIWHIRL against a wild TORKOAL
+front-04.png,2,water-average-0-all54,0784.png,Route112,2:22,"POLIWHIRL against BRYANT, SLUGMA"
+front-04.png,3,water-average-0-all54,0785.png,Route112,2:23,WARTORTLE against a wild FROGADIER
+front-04.png,4,water-average-0-all54,0798.png,Route113,2:27,"FROGADIER against LUNG, KOFFING"
+front-04.png,5,water-average-0-all54,0799.png,Route113,2:28,"FROGADIER against LUNG, NINJASK"
+front-04.png,6,water-average-0-all54,0801.png,Route113,2:29,"FROGADIER against LAWRENCE, BALTOY"
+front-04.png,7,water-average-0-all54,0803.png,Route113,2:30,"FROGADIER against JAYLEN, TRAPINCH"
+front-04.png,8,water-average-0-all54,0809.png,Route113,2:30,"FROGADIER against TORI_AND_TIA, SPINDA"
+front-04.png,9,water-average-0-all54,0815.png,Route113,2:32,"FROGADIER against COBY, SKARMORY"
+front-04.png,10,water-average-0-all54,0816.png,Route113,2:33,"FROGADIER against COBY, SWELLOW"
+front-04.png,11,water-average-0-all54,0820.png,Route113,2:34,FROGADIER against a wild ARAQUANID
+front-04.png,12,water-average-0-all54,0826.png,Route114,2:36,"FROGADIER against NOLAN, BARBOACH"
+front-04.png,13,water-average-0-all54,0831.png,Route114,2:38,"FROGADIER against CLAUDE, GOLDEEN"
+front-04.png,14,water-average-0-all54,0877.png,MeteorFalls_1F_1R,2:45,FROGADIER against a wild AZUMARILL
+front-04.png,15,water-average-0-all54,0901.png,MtChimney,2:49,"FROGADIER against TABITHA_MT_CHIMNEY, MIGHTYENA"
+front-04.png,16,water-average-0-all54,0902.png,MtChimney,2:49,"FROGADIER against TABITHA_MT_CHIMNEY, GOLBAT"
+front-04.png,17,water-average-0-all54,0923.png,MtChimney,2:54,"WARTORTLE against MAXIE_MT_CHIMNEY, CAMERUPT"
+front-04.png,18,water-average-0-all54,0943.png,JaggedPass,2:58,"FROGADIER against DIANA_1, ODDISH"
+front-04.png,19,water-average-0-all54,0944.png,JaggedPass,2:58,"FROGADIER against DIANA_1, SWABLU"
+front-04.png,20,water-average-0-all54,0958.png,LavaridgeTown_Gym_B1F,3:01,"FROGADIER against JACE, PONYTA"
+front-05.png,1,water-average-0-all54,0960.png,LavaridgeTown_Gym_1F,3:02,"FROGADIER against GERALD, KECLEON"
+front-05.png,2,water-average-0-all54,0971.png,LavaridgeTown_Gym_1F,3:05,"WARTORTLE against FLANNERY_1, VULPIX"
+front-05.png,3,water-average-0-all54,0972.png,LavaridgeTown_Gym_1F,3:06,"WARTORTLE against FLANNERY_1, TURTONATOR"
+front-05.png,4,water-average-0-all54,0997.png,Route111,3:12,"WARTORTLE against BRYAN, SANDSLASH"
+front-05.png,5,water-average-0-all54,1011.png,Route111,3:18,POLIWHIRL against a wild PALPITOAD
+front-05.png,6,water-average-0-all54,1026.png,Route117,3:22,"POLIWHIRL against ISAAC_1, WHISMUR"
+front-05.png,7,water-average-0-all54,1031.png,Route117,3:24,"PALPITOAD against MARIA_1, DODUO"
+front-05.png,8,water-average-0-all54,1036.png,Route117,3:24,"PALPITOAD against DEREK, DUSTOX"
+front-05.png,9,water-average-0-all54,1037.png,Route117,3:25,"PALPITOAD against DEREK, BEAUTIFLY"
+front-05.png,10,water-average-0-all54,1042.png,Route117,3:27,"PALPITOAD against LYDIA_1, SKITTY"
+front-05.png,11,water-average-0-all54,1067.png,PetalburgCity_Gym,3:33,"WARTORTLE against MARY, DELCATTY"
+front-05.png,12,water-average-0-all54,1075.png,PetalburgCity_Gym,3:37,"PALPITOAD against ALEXIA, WIGGLYTUFF"
+front-05.png,13,water-average-0-all54,1081.png,PetalburgCity_Gym,3:39,"WARTORTLE against BERKE, VIGOROTH"
+front-05.png,14,water-average-0-all54,1094.png,PetalburgCity_Gym,3:42,"AZUMARILL against NORMAN_1, SLAKING"
+front-05.png,15,water-average-0-all54,1096.png,Route104,3:46,AZUMARILL against a wild POLIWHIRL
+front-05.png,16,water-average-0-all54,1183.png,Route110,4:11,AZUMARILL against a wild GASTRODON_WEST
+front-05.png,17,water-average-0-all54,1184.png,Route110,4:12,AZUMARILL against a wild MINCCINO
+front-05.png,18,water-average-0-all54,1185.png,Route110,4:13,AZUMARILL against a wild KINGLER
+front-05.png,19,water-average-0-all54,1217.png,Route119,4:23,"AZUMARILL against TAYLOR, CASCOON"
+front-05.png,20,water-average-0-all54,1219.png,Route119,4:24,"AZUMARILL against BRENT, SURSKIT"
+front-06.png,1,water-average-0-all54,1223.png,Route119,4:25,"AZUMARILL against CATHERINE_1, GLOOM"
+front-06.png,2,water-average-0-all54,1229.png,Route119,4:27,"PALPITOAD against JACKSON_1, BRELOOM"
+front-06.png,3,water-average-0-all54,1239.png,Route119,4:31,"BLASTOISE against HUGH, TROPIUS"
+front-06.png,4,water-average-0-all54,1247.png,Route118,4:38,BLASTOISE against a wild SHELLDER
+front-06.png,5,water-average-0-all54,1249.png,Route119,4:52,BLASTOISE against a wild WUGTRIO
+front-06.png,6,water-average-0-all54,1250.png,Route119,5:06,BLASTOISE against a wild PELIPPER
+front-06.png,7,water-average-0-all54,1251.png,Route119,5:07,BLASTOISE against a wild DRACOVISH
+front-06.png,8,water-average-0-all54,1252.png,Route119,5:10,BLASTOISE against a wild PRINPLUP
+front-06.png,9,water-average-0-all54,1253.png,Route119,5:12,BLASTOISE against a wild SNEASEL
+front-06.png,10,water-average-0-all54,1254.png,Route119,5:19,BLASTOISE against a wild QWILFISH
+front-06.png,11,water-average-0-all54,1255.png,Route119,5:29,BLASTOISE against a wild DEWOTT
+front-06.png,12,water-average-0-all54,1257.png,Route119,5:32,BLASTOISE against a wild ELEKID
+front-06.png,13,water-average-0-all54,1258.png,Route119,5:38,BLASTOISE against a wild ABSOL
+front-06.png,14,water-average-0-all54,1261.png,Route119,6:02,POLIWHIRL against a wild MARSHTOMP
+front-06.png,15,water-average-0-all54,1262.png,Route118,6:11,PELIPPER against a wild SKIDDO
+front-06.png,16,water-average-0-all54,1275.png,Route109,6:18,"PELIPPER against CARTER, TENTACRUEL"
+front-06.png,17,water-average-0-all54,1290.png,Route110,6:23,PELIPPER against a wild MAREANIE
+front-06.png,18,water-average-0-all54,1293.png,Route110,6:27,PELIPPER against a wild KRABBY
+front-06.png,19,water-average-0-all54,1307.png,Route119_WeatherInstitute_2F,6:32,"AZUMARILL against SHELLY_WEATHER_INSTITUTE, GRIMER"
+front-06.png,20,water-average-0-all54,1308.png,Route119_WeatherInstitute_2F,6:32,"AZUMARILL against SHELLY_WEATHER_INSTITUTE, SHARPEDO"
+front-07.png,1,water-average-0-all54,1329.png,Route119,6:34,"AZUMARILL against MAY_ROUTE_119_TREECKO, GOURGEIST_AVERAGE"
+front-07.png,2,water-average-0-all54,1330.png,Route119,6:35,"AZUMARILL against MAY_ROUTE_119_TREECKO, ROSERADE"
+front-07.png,3,water-average-0-all54,1331.png,Route119,6:36,"BLASTOISE against MAY_ROUTE_119_TREECKO, SHIINOTIC"
+front-07.png,4,water-average-0-all54,1375.png,Route120,6:40,"AZUMARILL against COLIN, NATU"
+front-07.png,5,water-average-0-all54,1381.png,Route120,6:42,"AZUMARILL against ANGELICA, CASTFORM_RAINY"
+front-07.png,6,water-average-0-all54,1386.png,Route120,6:44,"BLASTOISE against JENNIFER, SABLEYE"
+front-07.png,7,water-average-0-all54,1406.png,FortreeCity_Gym,6:49,"BLASTOISE against JARED, DODRIO"
+front-07.png,8,water-average-0-all54,1413.png,FortreeCity_Gym,6:53,"BLASTOISE against FLINT, XATU"
+front-07.png,9,water-average-0-all54,1448.png,Route120,7:07,BLASTOISE against a wild GLIGAR
+front-07.png,10,water-average-0-all54,1451.png,Route121,7:07,"BLASTOISE against TAMMY, DUSKULL"
+front-07.png,11,water-average-0-all54,1452.png,Route121,7:07,"BLASTOISE against TAMMY, SHUPPET"
+front-07.png,12,water-average-0-all54,1456.png,Route121,7:09,"BLASTOISE against JESSICA_1, SEVIPER"
+front-07.png,13,water-average-0-all54,1468.png,Route121,7:13,"BLASTOISE against MARCEL, SHIFTRY"
+front-07.png,14,water-average-0-all54,1470.png,Route121,7:13,"BLASTOISE against VANESSA, PIKACHU"
+front-07.png,15,water-average-0-all54,1473.png,Route121,7:14,"BLASTOISE against CRISTIN_1, LOUDRED"
+front-07.png,16,water-average-0-all54,1478.png,Route121,7:14,BLASTOISE against a wild GIRAFARIG
+front-07.png,17,water-average-0-all54,1481.png,Route122,7:15,BLASTOISE against a wild DONDOZO
+front-07.png,18,water-average-0-all54,1488.png,Route121,7:20,BLASTOISE against a wild SWANNA
+front-07.png,19,water-average-0-all54,1521.png,Route123,7:26,"AZUMARILL against CAMERON_1, SOLROCK"
+front-07.png,20,water-average-0-all54,1530.png,Route123,7:28,"AZUMARILL against ED, ZANGOOSE"
+front-08.png,1,water-average-0-all54,1534.png,Route123,7:29,"AZUMARILL against WENDY, MAWILE"
+front-08.png,2,water-average-0-all54,1543.png,Route123,7:32,"DONDOZO against JACKI_1, KADABRA"
+front-08.png,3,water-average-0-all54,1544.png,Route123,7:32,"DONDOZO against JACKI_1, LUNATONE"
+front-08.png,4,water-average-0-all54,1551.png,Route123,7:35,"DONDOZO against DAVIS, PINSIR"
+front-08.png,5,water-average-0-all54,1555.png,Route118,7:37,DONDOZO against a wild OCTILLERY
+front-08.png,6,water-average-0-all54,1614.png,MagmaHideout_4F,7:53,"PELIPPER against TABITHA_MAGMA_HIDEOUT, WEEZING"
+front-08.png,7,water-average-0-all54,1615.png,MagmaHideout_4F,7:55,"AZUMARILL against TABITHA_MAGMA_HIDEOUT, CACTURNE"
+front-08.png,8,water-average-0-all54,1633.png,MagmaHideout_4F,7:57,"BLASTOISE against MAXIE_MAGMA_HIDEOUT, CROBAT"
+front-08.png,9,water-average-0-all54,1643.png,MagmaHideout_1F,7:57,BLASTOISE against a wild MEOWTH_GALAR
+front-08.png,10,water-average-0-all54,1710.png,AquaHideout_B2F,8:13,"BLASTOISE against MATT, MUK"
+front-08.png,11,water-average-0-all54,1722.png,Route124,8:16,"AZUMARILL against DECLAN, GYARADOS"
+front-08.png,12,water-average-0-all54,1727.png,Route124,8:17,"AZUMARILL against LILA_AND_ROY_1, CHINCHOU"
+front-08.png,13,water-average-0-all54,1733.png,Route124,8:18,AZUMARILL against a wild LAPRAS
+front-08.png,14,water-average-0-all54,1745.png,MossdeepCity_Gym,8:21,"BLASTOISE against PRESTON, GALLADE"
+front-08.png,15,water-average-0-all54,1748.png,MossdeepCity_Gym,8:22,"BLASTOISE against CLIFFORD, BRONZONG"
+front-08.png,16,water-average-0-all54,1750.png,MossdeepCity_Gym,8:24,"BLASTOISE against MACEY, SIGILYPH"
+front-08.png,17,water-average-0-all54,1752.png,MossdeepCity_Gym,8:24,"BLASTOISE against NICHOLAS, SLOWKING"
+front-08.png,18,water-average-0-all54,1756.png,MossdeepCity_Gym,8:27,"GOLDUCK against VIRGIL, GARDEVOIR"
+front-08.png,19,water-average-0-all54,1760.png,MossdeepCity_Gym,8:31,"BLASTOISE against HANNAH, ESPEON"
+front-08.png,20,water-average-0-all54,1770.png,MossdeepCity_Gym,8:37,"BLASTOISE against TATE_AND_LIZA_1, CLAYDOL"
+front-09.png,1,water-average-0-all54,1840.png,Route127,8:52,"BLASTOISE against KOJI_1, MACHOKE"
+front-09.png,2,water-average-0-all54,1844.png,Route127,8:53,"BLASTOISE against DONNY, STARYU"
+front-09.png,3,water-average-0-all54,1858.png,Route128,8:59,"PELIPPER against CARLEE, SEAKING"
+front-09.png,4,water-average-0-all54,1875.png,SeafloorCavern_Entrance,9:03,PELIPPER against a wild SLOWPOKE
+front-09.png,5,water-average-0-all54,1879.png,SeafloorCavern_Entrance,9:05,PELIPPER against a wild BARRASKEWDA
+front-09.png,6,water-average-0-all54,1899.png,SeafloorCavern_Room3,9:10,"POLIWHIRL against SHELLY_SEAFLOOR_CAVERN, WHISCASH"
+front-09.png,7,water-average-0-all54,1922.png,SeafloorCavern_Room9,9:18,"PELIPPER against ARCHIE, SHARPEDO_MEGA"
+front-09.png,8,water-average-0-all54,1982.png,Route127,9:20,BLASTOISE against a wild TOXAPEX
+front-09.png,9,water-average-0-all54,1988.png,Route126,9:25,"PELIPPER against NIKKI, SPHEAL"
+front-09.png,10,water-average-0-all54,1995.png,Route126,9:28,"PELIPPER against SIENNA, LUVDISC"
+front-09.png,11,water-average-0-all54,2025.png,CaveOfOrigin_1F,9:32,PELIPPER against a wild GOLISOPOD
+front-09.png,12,water-average-0-all54,2048.png,CaveOfOrigin_1F,9:33,PELIPPER against a wild OMASTAR
+front-09.png,13,water-average-0-all54,2062.png,Route133,9:39,"PELIPPER against LINDA, HORSEA"
+front-09.png,14,water-average-0-all54,2063.png,Route133,9:39,"PELIPPER against LINDA, SEADRA"
+front-09.png,15,water-average-0-all54,2080.png,AbandonedShip_Deck,9:52,AZUMARILL against a wild BARBARACLE
+front-09.png,16,water-average-0-all54,2102.png,SeafloorCavern_Entrance,10:04,AZUMARILL against a wild GRENINJA
+front-09.png,17,water-average-0-all54,2112.png,Route127,10:06,AZUMARILL against a wild JELLICENT
+front-09.png,18,water-average-0-all54,2113.png,Route128,10:07,AZUMARILL against a wild CORSOLA
+front-09.png,19,water-average-0-all54,2151.png,Route129,10:17,BARBARACLE against a wild WAILORD
+front-09.png,20,water-average-0-all54,2153.png,Route128,10:19,BARBARACLE against a wild MANTINE
+front-10.png,1,water-average-0-all54,2160.png,MagmaHideout_1F,10:23,BARBARACLE against a wild FERALIGATR
+front-10.png,2,water-average-0-all54,2162.png,MagmaHideout_2F_1R,10:29,BARBARACLE against a wild CHARCADET
+front-10.png,3,water-average-0-all54,2202.png,SootopolisCity_Gym_1F,10:37,"BARBARACLE against JUAN_1, LANTURN"
+front-10.png,4,water-average-0-all54,2203.png,SootopolisCity_Gym_1F,10:38,"POLIWHIRL against JUAN_1, KINGDRA"
+front-10.png,5,water-average-0-all54,2204.png,SootopolisCity_Gym_1F,10:40,"AZUMARILL against JUAN_1, GOREBYSS"
+front-10.png,6,water-average-0-all54,2205.png,SootopolisCity_Gym_1F,10:40,"PELIPPER against JUAN_1, WALREIN"
+front-10.png,7,water-average-0-all54,2243.png,CaveOfOrigin_1F,10:46,"GOLDUCK against GRUNT_SPOT_11, CRAWDAUNT"
+front-10.png,8,water-average-0-all54,2246.png,CaveOfOrigin_1F,10:48,"GOLDUCK against GRUNT_SPOT_12, HUNTAIL"
+front-10.png,9,water-average-0-all54,2249.png,CaveOfOrigin_B1F,10:54,BARBARACLE against a wild SUICUNE
+front-10.png,10,water-average-0-all54,2252.png,Route120,10:54,BARBARACLE against a wild QUAQUAVAL
+front-10.png,11,water-average-0-all54,2258.png,Route119,11:01,BARBARACLE against a wild FEEBAS
+front-10.png,12,water-average-0-all54,2262.png,Route111,11:09,BARBARACLE against a wild KABUTOPS
+front-10.png,13,water-average-0-all54,2271.png,MeteorFalls_1F_2R,11:18,"PELIPPER against JOHN_AND_JAY_1, MEDICHAM"
+front-10.png,14,water-average-0-all54,2276.png,MeteorFalls_1F_2R,11:19,"PELIPPER against NICOLAS_1, ALTARIA"
+front-10.png,15,water-average-0-all54,2284.png,TerraCave_Entrance,11:22,"PELIPPER against GRUNT_SPOT_1, RHYDON"
+front-10.png,16,water-average-0-all54,2285.png,TerraCave_Entrance,11:23,"PELIPPER against GRUNT_SPOT_1, HOUNDOOM"
+front-10.png,17,water-average-0-all54,2288.png,TerraCave_Entrance,11:25,"AZUMARILL against GRUNT_SPOT_2, MAGMORTAR"
+front-10.png,18,water-average-0-all54,2289.png,TerraCave_Entrance,11:25,"AZUMARILL against GRUNT_SPOT_2, MAGCARGO"
+front-10.png,19,water-average-0-all54,2292.png,Route118,11:27,BARBARACLE against a wild ROTOM_WASH
+front-10.png,20,water-average-0-all54,2296.png,MeteorFalls_1F_1R,11:37,BARBARACLE against a wild PALAFIN_ZERO
+front-11.png,1,water-average-0-all54,2303.png,Route119,11:49,BARBARACLE against a wild SWAMPERT
+front-11.png,2,water-average-0-all54,2304.png,Route113,11:52,BARBARACLE against a wild MASCHIFF
+front-11.png,3,water-average-0-all54,2319.png,TerraCave_End,12:03,BARBARACLE against a wild WALKING_WAKE
+front-11.png,4,water-average-0-all54,2352.png,MarineCave_End,12:26,BARBARACLE against a wild KYOGRE
+front-11.png,5,water-average-0-all54,2371.png,MauvilleCity_Gym,12:33,"BARBARACLE against WATTSON_5, GALVANTULA"
+front-11.png,6,water-average-0-all54,2372.png,MauvilleCity_Gym,12:34,"AZUMARILL against WATTSON_5, VIKAVOLT"
+front-11.png,7,water-average-0-all54,2373.png,MauvilleCity_Gym,12:34,"POLIWHIRL against WATTSON_5, AMPHAROS"
+front-11.png,8,water-average-0-all54,2374.png,MauvilleCity_Gym,12:35,"POLIWHIRL against WATTSON_5, RAICHU"
+front-11.png,9,water-average-0-all54,2375.png,MauvilleCity_Gym,12:35,"POLIWHIRL against WATTSON_5, ELECTIVIRE"
+front-11.png,10,water-average-0-all54,2384.png,LavaridgeTown_Gym_1F,12:40,"AZUMARILL against FLANNERY_5, NINETALES"
+front-11.png,11,water-average-0-all54,2385.png,LavaridgeTown_Gym_1F,12:41,"AZUMARILL against FLANNERY_5, ARCANINE"
+front-11.png,12,water-average-0-all54,2391.png,RustboroCity_Gym,12:45,"POLIWHIRL against ROXANNE_5, CRADILY"
+front-11.png,13,water-average-0-all54,2392.png,RustboroCity_Gym,12:46,"BLASTOISE against ROXANNE_5, GOLEM"
+front-11.png,14,water-average-0-all54,2393.png,RustboroCity_Gym,12:47,"BLASTOISE against ROXANNE_5, AERODACTYL"
+front-11.png,15,water-average-0-all54,2394.png,RustboroCity_Gym,12:48,"AZUMARILL against ROXANNE_5, PROBOPASS"
+front-11.png,16,water-average-0-all54,2416.png,DewfordTown_Gym,12:57,"PELIPPER against BRAWLY_5, SCRAFTY"
+front-11.png,17,water-average-0-all54,2417.png,DewfordTown_Gym,12:57,"PELIPPER against BRAWLY_5, MACHAMP"
+front-11.png,18,water-average-0-all54,2418.png,DewfordTown_Gym,12:58,"AZUMARILL against BRAWLY_5, TOXICROAK"
+front-11.png,19,water-average-0-all54,2419.png,DewfordTown_Gym,12:58,"AZUMARILL against BRAWLY_5, HITMONLEE"
+front-11.png,20,water-average-0-all54,2420.png,DewfordTown_Gym,12:58,"AZUMARILL against BRAWLY_5, HITMONTOP"
+front-12.png,1,water-average-0-all54,2421.png,DewfordTown_Gym,12:59,"AZUMARILL against BRAWLY_5, HARIYAMA"
+front-12.png,2,water-average-0-all54,2433.png,VictoryRoad_1F,13:07,"PELIPPER against ALBERT, MAGNETON"
+front-12.png,3,water-average-0-all54,2444.png,VictoryRoad_1F,13:08,"AZUMARILL against WALLY_VR_1, CLOYSTER"
+front-12.png,4,water-average-0-all54,2445.png,VictoryRoad_1F,13:10,"BARBARACLE against WALLY_VR_1, POLIWRATH"
+front-12.png,5,water-average-0-all54,2478.png,VictoryRoad_B1F,13:24,AZUMARILL against a wild VAPOREON
+front-12.png,6,water-average-0-all54,2481.png,VictoryRoad_1F,13:31,AZUMARILL against a wild INTELEON
+front-12.png,7,water-average-0-all54,2496.png,VictoryRoad_B1F,13:40,PELIPPER against a wild QUAGSIRE
+front-12.png,8,water-average-0-all54,2498.png,VictoryRoad_B2F,13:42,PELIPPER against a wild LAIRON
+front-12.png,9,water-average-0-all54,2502.png,VictoryRoad_B2F,13:44,"PELIPPER against OWEN, GRAVELER"
+front-12.png,10,water-average-0-all54,2505.png,VictoryRoad_B2F,13:47,PELIPPER against a wild CLAWITZER
+front-12.png,11,water-average-0-all54,2509.png,VictoryRoad_B1F,13:53,"AZUMARILL against MICHELLE, LUDICOLO"
+front-12.png,12,water-average-0-all54,2514.png,VictoryRoad_1F,13:57,POLIWHIRL against a wild BASTIODON
+front-12.png,13,water-average-0-all54,2516.png,VictoryRoad_1F,14:01,POLIWHIRL against a wild PRIMARINA
+front-12.png,14,water-average-0-all54,2520.png,VictoryRoad_B2F,14:07,"POLIWHIRL against VITO, ELECTRODE"
+front-12.png,15,water-average-0-all54,2533.png,EverGrandeCity,14:24,"PELIPPER against MAY_EVER_GRANDE, VILEPLUME"
+front-12.png,16,water-average-0-all54,2534.png,EverGrandeCity,14:26,"BLASTOISE against MAY_EVER_GRANDE, WHIMSICOTT"
+front-12.png,17,water-average-0-all54,2535.png,EverGrandeCity,14:26,"BLASTOISE against MAY_EVER_GRANDE, MEGANIUM"
+front-12.png,18,water-average-0-all54,2536.png,EverGrandeCity,14:26,"BLASTOISE against MAY_EVER_GRANDE, MEGANIUM_MEGA"
+front-12.png,19,water-average-0-all54,2560.png,EverGrandeCity_SidneysRoom,14:31,"PELIPPER against SIDNEY, ABSOL_MEGA"
+front-12.png,20,water-average-0-all54,2575.png,EverGrandeCity_PhoebesRoom,14:32,"POLIWHIRL against PHOEBE, DUSCLOPS"
+front-13.png,1,water-average-0-all54,2576.png,EverGrandeCity_PhoebesRoom,14:33,"BLASTOISE against PHOEBE, MISMAGIUS"
+front-13.png,2,water-average-0-all54,2577.png,EverGrandeCity_PhoebesRoom,14:34,"BLASTOISE against PHOEBE, DUSKNOIR"
+front-13.png,3,water-average-0-all54,2578.png,EverGrandeCity_PhoebesRoom,14:34,"BARBARACLE against PHOEBE, DRIFBLIM"
+front-13.png,4,water-average-0-all54,2579.png,EverGrandeCity_PhoebesRoom,14:36,"AZUMARILL against PHOEBE, BANETTE"
+front-13.png,5,water-average-0-all54,2580.png,EverGrandeCity_PhoebesRoom,14:36,"AZUMARILL against PHOEBE, BANETTE_MEGA"
+front-13.png,6,water-average-0-all54,2594.png,EverGrandeCity_GlaciasRoom,14:37,"POLIWHIRL against GLACIA, ABOMASNOW"
+front-13.png,7,water-average-0-all54,2595.png,EverGrandeCity_GlaciasRoom,14:38,"PELIPPER against GLACIA, MAMOSWINE"
+front-13.png,8,water-average-0-all54,2596.png,EverGrandeCity_GlaciasRoom,14:40,"PELIPPER against GLACIA, GLALIE"
+front-13.png,9,water-average-0-all54,2597.png,EverGrandeCity_GlaciasRoom,14:40,"BLASTOISE against GLACIA, GLALIE_MEGA"
+front-13.png,10,water-average-0-all54,2611.png,EverGrandeCity_DrakesRoom,14:41,"POLIWHIRL against DRAKE, SHELGON"
+front-13.png,11,water-average-0-all54,2612.png,EverGrandeCity_DrakesRoom,14:42,"AZUMARILL against DRAKE, DRAGONITE"
+front-13.png,12,water-average-0-all54,2613.png,EverGrandeCity_DrakesRoom,14:42,"AZUMARILL against DRAKE, FLYGON"
+front-13.png,13,water-average-0-all54,2614.png,EverGrandeCity_DrakesRoom,14:43,"AZUMARILL against DRAKE, SALAMENCE"
+front-13.png,14,water-average-0-all54,2634.png,EverGrandeCity_ChampionsRoom,14:46,"PELIPPER against WALLACE, MILOTIC"
+front-13.png,15,water-average-0-all54,2635.png,EverGrandeCity_ChampionsRoom,14:48,"AZUMARILL against WALLACE, GYARADOS_MEGA"
+front-13.png,16,water-average-1-all54,0245.png,Route104,0:31,TOTODILE against a wild DROWZEE
+front-13.png,17,water-average-1-all54,0255.png,Route104,0:37,TOTODILE against a wild NIDORAN_F
+front-13.png,18,water-average-1-all54,0607.png,Route110,1:48,CROCONAW against a wild TYMPOLE
+front-13.png,19,water-average-1-all54,0799.png,RusturfTunnel,2:36,WUGTRIO against a wild DIGLETT
+front-13.png,20,water-average-1-all54,0818.png,RusturfTunnel,2:49,CROCONAW against a wild EKANS
+front-14.png,1,water-average-1-all54,0819.png,RusturfTunnel,2:55,CROCONAW against a wild ROGGENROLA
+front-14.png,2,water-average-1-all54,0820.png,RusturfTunnel,2:56,CROCONAW against a wild GOOMY
+front-14.png,3,water-average-1-all54,0824.png,RusturfTunnel,3:01,FERALIGATR against a wild KLINK
+front-14.png,4,water-average-1-all54,1173.png,Route119,5:21,LOMBRE against a wild PONYTA_GALAR
+front-14.png,5,water-average-1-all54,1251.png,Route120,5:39,WUGTRIO against a wild OMANYTE
+front-14.png,6,water-average-1-all54,1253.png,Route120,5:40,WUGTRIO against a wild ELGYEM
+front-14.png,7,water-average-1-all54,1494.png,MagmaHideout_2F_1R,7:09,FERALIGATR against a wild SIZZLIPEDE
+front-14.png,8,water-average-1-all54,1495.png,MagmaHideout_2F_1R,7:09,FERALIGATR against a wild GOLETT
+front-14.png,9,water-average-1-all54,1572.png,Route110,7:57,POLIWHIRL against a wild TATSUGIRI_CURLY
+front-14.png,10,water-average-1-all54,1604.png,Route110,8:00,POLIWHIRL against a wild DARUMAKA
+front-14.png,11,water-average-1-all54,1723.png,MossdeepCity_SpaceCenter_2F,8:42,"FERALIGATR against MAXIE_MOSSDEEP, CAMERUPT_MEGA"
+front-14.png,12,water-average-1-all54,1790.png,SeafloorCavern_Room1,8:53,FERALIGATR against a wild EMPOLEON
+front-14.png,13,water-average-1-all54,2121.png,Route131,10:22,POLIWHIRL against a wild VELUZA
+front-14.png,14,water-average-1-all54,2266.png,Route118,11:48,FERALIGATR against a wild MASQUERAIN
+front-14.png,15,water-average-1-all54,2397.png,PetalburgCity_Gym,12:59,"POLIWHIRL against NORMAN_5, TAUROS"
+front-14.png,16,water-average-1-all54,2398.png,PetalburgCity_Gym,13:01,"GOLDUCK against NORMAN_5, KANGASKHAN"
+front-14.png,17,water-average-1-all54,2399.png,PetalburgCity_Gym,13:02,"PELIPPER against NORMAN_5, BLISSEY"
+front-14.png,18,water-average-1-all54,2411.png,Route121,13:15,FERALIGATR against a wild SLOWBRO
+front-14.png,19,water-average-1-all54,2426.png,SootopolisCity_Gym_1F,13:27,"FERALIGATR against JUAN_5, POLITOED"
+front-14.png,20,water-average-1-all54,2447.png,VictoryRoad_1F,13:38,FERALIGATR against a wild SAMUROTT
+front-15.png,1,water-average-1-all54,2507.png,VictoryRoad_1F,14:24,FERALIGATR against a wild GRAVELER_ALOLA
+front-15.png,2,water-average-1-all54,2508.png,VictoryRoad_B1F,14:28,FERALIGATR against a wild GOLEM_ALOLA
+front-15.png,3,water-average-1-all54,2598.png,EverGrandeCity_DrakesRoom,14:47,"POLIWHIRL against DRAKE, SALAMENCE_MEGA"
+front-15.png,4,water-average-2-all54,0285.png,Route104,0:41,MARSHTOMP against a wild GROWLITHE
+front-15.png,5,water-average-2-all54,0364.png,RusturfTunnel,1:02,MARSHTOMP against a wild PURRLOIN
+front-15.png,6,water-average-2-all54,0890.png,Route113,2:53,MASQUERAIN against a wild CUFANT
+front-15.png,7,water-average-2-all54,1248.png,Route119,4:25,SWAMPERT against a wild SCYTHER
+front-15.png,8,water-average-2-all54,1467.png,Route120,5:46,SEISMITOAD against a wild COMFEY
+front-15.png,9,water-average-2-all54,1612.png,MagmaHideout_2F_2R,6:33,SEISMITOAD against a wild DONPHAN
+front-15.png,10,water-average-2-all54,1783.png,MossdeepCity_Gym,7:22,"SWAMPERT against KATHLEEN, HYPNO"
+front-15.png,11,water-average-2-all54,1806.png,MossdeepCity_Gym,7:39,"MASQUERAIN against TATE_AND_LIZA_1, GRUMPIG"
+front-15.png,12,water-average-2-all54,2024.png,Underwater_Route126,8:17,GRENINJA against a wild CLAMPERL
+front-15.png,13,water-average-2-all54,2481.png,VictoryRoad_1F,11:44,GRENINJA against a wild SANDYGAST
+back-01.png,1,water-average-0-all54,0134.png,Route102,0:18,PSYDUCK against a wild POLIWAG
+back-01.png,2,water-average-0-all54,0257.png,RustboroCity_Gym,0:34,"POLIWAG against ROXANNE_1, LILEEP"
+back-01.png,3,water-average-0-all54,0273.png,Route104,0:47,MARILL against a wild WURMPLE
+back-01.png,4,water-average-0-all54,0409.png,RustboroCity,1:12,"WINGULL against MAY_RUSTBORO_TREECKO, MORELULL"
+back-01.png,5,water-average-0-all54,0481.png,GraniteCave_B2F,1:26,AZUMARILL against a wild DRUDDIGON
+back-01.png,6,water-average-0-all54,0760.png,Route112,2:14,"PELIPPER against CAROL, LOMBRE"
+back-01.png,7,water-average-0-all54,1027.png,Route117,3:23,"PALPITOAD against ISAAC_1, MAKUHITA"
+back-01.png,8,water-average-0-all54,1095.png,PetalburgCity_Gym,3:43,"GOLDUCK against NORMAN_1, SLAKING"
+back-01.png,9,water-average-0-all54,1187.png,Route110,4:13,BLASTOISE against a wild KINGLER
+back-01.png,10,water-average-0-all54,1383.png,Route120,6:42,"SEISMITOAD against LEONEL, MANECTRIC"
+back-01.png,11,water-average-0-all54,2103.png,SeafloorCavern_Entrance,10:04,BARBARACLE against a wild GRENINJA
+back-01.png,12,water-average-1-all54,0001.png,Route101,0:00,TOTODILE against a wild ZIGZAGOON
+back-01.png,13,water-average-1-all54,0227.png,RustboroCity_Gym,0:23,"LOTAD against ROXANNE_1, LILEEP"
+back-01.png,14,water-average-1-all54,0258.png,Route104,0:37,LOMBRE against a wild ELECTRIKE
+back-01.png,15,water-average-1-all54,0429.png,DewfordTown_Gym,1:12,"CROCONAW against BRAWLY_1, CROAGUNK"
+back-01.png,16,water-average-1-all54,0658.png,MauvilleCity,1:59,"WIGLETT against WALLY_MAUVILLE, POLIWAG"
+back-01.png,17,water-average-1-all54,0771.png,Route111,2:25,WUGTRIO against a wild GEODUDE
+back-01.png,18,water-average-1-all54,0823.png,RusturfTunnel,2:59,FERALIGATR against a wild RALTS
+back-01.png,19,water-average-1-all54,2020.png,Route113,9:37,"EMPOLEON against LUNG, KOFFING"
+back-01.png,20,water-average-1-all54,2302.png,TerraCave_Entrance,12:26,"KYOGRE against GRUNT_SPOT_2, WEEZING"
+back-02.png,1,water-average-2-all54,0001.png,Route101,0:00,MUDKIP against a wild ZIGZAGOON
+back-02.png,2,water-average-2-all54,0279.png,Route104,0:36,MARSHTOMP against a wild TAILLOW
+back-02.png,3,water-average-2-all54,0543.png,Route109,1:31,"TYMPOLE against RICKY_1, ZIGZAGOON"
+back-02.png,4,water-average-2-all54,0666.png,Route110,1:43,"SURSKIT against MAY_ROUTE_110_MUDKIP, BAYLEEF"
+back-02.png,5,water-average-2-all54,0832.png,Route111,2:37,"MASQUERAIN against TYRON, SANDSHREW"
+back-02.png,6,water-average-2-all54,1158.png,PetalburgCity_Gym,4:04,"SWAMPERT against NORMAN_1, SPINDA"
+back-02.png,7,water-average-2-all54,1448.png,FortreeCity_Gym,5:37,"GRENINJA against WINONA_1, PELIPPER"
+evolve-01.png,1,water-average-0-all54,0268.png,Route104,0:40,Congratulations! Your Squirtle evolved into Wartortle!
+evolve-01.png,2,water-average-0-all54,0439.png,DewfordTown_Gym,1:17,Congratulations! Your Marill evolved into Azumarill!
+evolve-01.png,3,water-average-0-all54,0696.png,MauvilleCity_Gym,1:55,Congratulations! Your Poliwag evolved into Poliwhirl!
+evolve-01.png,4,water-average-0-all54,0716.png,MauvilleCity_Gym,2:06,Congratulations! Your Wingull evolved into Pelipper!
+evolve-01.png,5,water-average-0-all54,1076.png,PetalburgCity_Gym,3:38,Congratulations! Your Psyduck evolved into Golduck!
+evolve-01.png,6,water-average-0-all54,1178.png,Route103,4:09,Congratulations! Your Wartortle evolved into Blastoise!
+evolve-01.png,7,water-average-0-all54,1292.png,Route110,6:24,Congratulations! Your Palpitoad evolved into Seismitoad!
+evolve-01.png,8,water-average-1-all54,0244.png,Route104,0:30,Congratulations! Your Lotad evolved into Lombre!
+evolve-01.png,9,water-average-1-all54,0288.png,Route116,0:49,Congratulations! Your Totodile evolved into Croconaw!
+evolve-01.png,10,water-average-1-all54,0768.png,Route111,2:24,Congratulations! Your Wiglett evolved into Wugtrio!
+evolve-01.png,11,water-average-1-all54,0822.png,RusturfTunnel,2:59,Congratulations! Your Croconaw evolved into Feraligatr!
+evolve-01.png,12,water-average-2-all54,0278.png,Route104,0:35,Congratulations! Your Mudkip evolved into Marshtomp!
+evolve-01.png,13,water-average-2-all54,0732.png,MauvilleCity_Gym,1:56,Congratulations! Your Surskit evolved into Masquerain!
+evolve-01.png,14,water-average-2-all54,0810.png,RusturfTunnel,2:14,Congratulations! Your Tympole evolved into Palpitoad!
+evolve-01.png,15,water-average-2-all54,1156.png,Route112,4:00,Congratulations! Your Marshtomp evolved into Swampert!
+evolve-01.png,16,water-average-2-all54,1406.png,Route120,5:13,Congratulations! Your Frogadier evolved into Greninja!
+dex-01.png,1,water-average-0-all54,0122.png,Route101,0:13,"The Pokédex page of a new catch, PSYDUCK"
+dex-01.png,2,water-average-0-all54,0136.png,Route102,0:19,"The Pokédex page of a new catch, POLIWAG"
+dex-01.png,3,water-average-0-all54,0267.png,Route104,0:40,"The Pokédex page of a new catch, WINGULL"
+dex-01.png,4,water-average-0-all54,0270.png,Route104,0:41,"The Pokédex page of a new catch, MARILL"
+dex-01.png,5,water-average-0-all54,0786.png,Route112,2:24,"The Pokédex page of a new catch, FROGADIER"
+dex-01.png,6,water-average-0-all54,1013.png,Route111,3:18,"The Pokédex page of a new catch, PALPITOAD"
+dex-01.png,7,water-average-0-all54,1248.png,Route118,4:39,"The Pokédex page of a new catch, SHELLDER"
+dex-01.png,8,water-average-0-all54,1291.png,Route110,6:24,"The Pokédex page of a new catch, MAREANIE"
+dex-01.png,9,water-average-0-all54,1483.png,Route122,7:17,"The Pokédex page of a new catch, DONDOZO"
+dex-01.png,10,water-average-0-all54,1554.png,Route118,7:37,"The Pokédex page of a new catch, TENTACOOL"
+dex-01.png,11,water-average-0-all54,1679.png,Route110,8:03,"The Pokédex page of a new catch, CARVANHA"
+dex-01.png,12,water-average-0-all54,1877.png,SeafloorCavern_Entrance,9:04,"The Pokédex page of a new catch, SLOWPOKE"
+dex-01.png,13,water-average-0-all54,1878.png,SeafloorCavern_Entrance,9:05,"The Pokédex page of a new catch, LOMBRE"
+dex-01.png,14,water-average-0-all54,1983.png,Route127,9:23,"The Pokédex page of a new catch, TOXAPEX"
+dex-01.png,15,water-average-0-all54,2064.png,Route108,9:44,"The Pokédex page of a new catch, LAPRAS"
+dex-01.png,16,water-average-0-all54,2152.png,Route129,10:18,"The Pokédex page of a new catch, WAILORD"
+dex-01.png,17,water-average-0-all54,2154.png,Route128,10:21,"The Pokédex page of a new catch, MANTINE"
+dex-01.png,18,water-average-0-all54,2161.png,MagmaHideout_1F,10:27,"The Pokédex page of a new catch, FERALIGATR"
+dex-01.png,19,water-average-0-all54,2251.png,CaveOfOrigin_B1F,10:54,"The Pokédex page of a new catch, SUICUNE"
+dex-01.png,20,water-average-0-all54,2259.png,Route119,11:01,"The Pokédex page of a new catch, FEEBAS"
+dex-02.png,1,water-average-0-all54,2263.png,Route111,11:10,"The Pokédex page of a new catch, KABUTOPS"
+dex-02.png,2,water-average-0-all54,2297.png,MeteorFalls_1F_1R,11:39,"The Pokédex page of a new catch, PALAFIN_ZERO"
+dex-02.png,3,water-average-0-all54,2298.png,MeteorFalls_1F_1R,11:40,"The Pokédex page of a new catch, WAILMER"
+dex-02.png,4,water-average-0-all54,2334.png,Route119,12:19,"The Pokédex page of a new catch, DRACOVISH"
+dex-02.png,5,water-average-0-all54,2353.png,MarineCave_End,12:30,"The Pokédex page of a new catch, KYOGRE"
+dex-02.png,6,water-average-0-all54,2497.png,VictoryRoad_B1F,13:41,"The Pokédex page of a new catch, QUAGSIRE"
+dex-02.png,7,water-average-0-all54,2506.png,VictoryRoad_B2F,13:48,"The Pokédex page of a new catch, CLAWITZER"
+dex-02.png,8,water-average-0-all54,2507.png,VictoryRoad_B2F,13:52,"The Pokédex page of a new catch, SEAKING"
+dex-02.png,9,water-average-0-all54,2512.png,VictoryRoad_1F,13:55,"The Pokédex page of a new catch, INTELEON"
+dex-02.png,10,water-average-0-all54,2515.png,VictoryRoad_B1F,14:01,"The Pokédex page of a new catch, QUAQUAVAL"
+dex-02.png,11,water-average-0-all54,2517.png,VictoryRoad_B1F,14:05,"The Pokédex page of a new catch, VAPOREON"
+dex-02.png,12,water-average-0-all54,2523.png,VictoryRoad_B1F,14:22,"The Pokédex page of a new catch, ARAQUANID"
+dex-02.png,13,water-average-1-all54,0111.png,Route102,0:11,"The Pokédex page of a new catch, LOTAD"
+dex-02.png,14,water-average-1-all54,0463.png,GraniteCave_B1F,1:33,"The Pokédex page of a new catch, WIGLETT"
+dex-02.png,15,water-average-1-all54,0608.png,Route110,1:48,"The Pokédex page of a new catch, TYMPOLE"
+dex-02.png,16,water-average-1-all54,0827.png,RusturfTunnel,3:27,"The Pokédex page of a new catch, DUSKULL"
+dex-02.png,17,water-average-1-all54,1147.png,Route118,5:13,"The Pokédex page of a new catch, DUCKLETT"
+dex-02.png,18,water-average-1-all54,1252.png,Route120,5:40,"The Pokédex page of a new catch, OMANYTE"
+dex-02.png,19,water-average-1-all54,1571.png,Route110,7:55,"The Pokédex page of a new catch, OCTILLERY"
+dex-02.png,20,water-average-1-all54,1606.png,Route118,8:02,"The Pokédex page of a new catch, BARRASKEWDA"
+dex-03.png,1,water-average-1-all54,1792.png,SeafloorCavern_Room1,8:53,"The Pokédex page of a new catch, EMPOLEON"
+dex-03.png,2,water-average-1-all54,2023.png,Route111,9:41,"The Pokédex page of a new catch, KINGLER"
+dex-03.png,3,water-average-1-all54,2129.png,Underwater_Route126,10:26,"The Pokédex page of a new catch, CORSOLA"
+dex-03.png,4,water-average-1-all54,2130.png,Underwater_Route126,10:27,"The Pokédex page of a new catch, CHINCHOU"
+dex-03.png,5,water-average-1-all54,2264.png,Route110,11:42,"The Pokédex page of a new catch, TATSUGIRI_CURLY"
+dex-03.png,6,water-average-1-all54,2267.png,Route105,12:01,"The Pokédex page of a new catch, VELUZA"
+dex-03.png,7,water-average-1-all54,2293.png,Route119,12:18,"The Pokédex page of a new catch, QWILFISH"
+dex-03.png,8,water-average-1-all54,2323.png,TerraCave_End,12:31,"The Pokédex page of a new catch, WALKING_WAKE"
+dex-03.png,9,water-average-1-all54,2412.png,Route121,13:16,"The Pokédex page of a new catch, SLOWBRO"
+dex-03.png,10,water-average-1-all54,2448.png,VictoryRoad_1F,13:40,"The Pokédex page of a new catch, MAKUHITA"
+dex-03.png,11,water-average-2-all54,0501.png,GraniteCave_1F,1:24,"The Pokédex page of a new catch, SURSKIT"
+dex-03.png,12,water-average-2-all54,1509.png,MtPyre_Exterior,6:02,"The Pokédex page of a new catch, SAMUROTT"
+dex-03.png,13,water-average-2-all54,1600.png,MagmaHideout_1F,6:28,"The Pokédex page of a new catch, ROTOM_WASH"
+dex-03.png,14,water-average-2-all54,2025.png,Underwater_Route126,8:17,"The Pokédex page of a new catch, CLAMPERL"
+dex-03.png,15,water-average-2-all54,2122.png,Route124,8:54,"The Pokédex page of a new catch, STARYU"
+dex-03.png,16,water-average-2-all54,2183.png,Route121,9:23,"The Pokédex page of a new catch, GASTRODON_WEST"
+dex-03.png,17,water-average-2-all54,2333.png,Route114,10:27,"The Pokédex page of a new catch, GOLDEEN"
+boss-01.png,1,water-average-0-all54,0922.png,MtChimney,2:53,"WARTORTLE against MAXIE_MT_CHIMNEY, MIGHTYENA"
+boss-01.png,2,water-average-0-all54,1093.png,PetalburgCity_Gym,3:41,"POLIWHIRL against NORMAN_1, SPINDA"
+boss-01.png,3,water-average-0-all54,1423.png,FortreeCity_Gym,6:58,"BLASTOISE against WINONA_1, DODRIO"
+boss-01.png,4,water-average-0-all54,1632.png,MagmaHideout_4F,7:56,"BLASTOISE against MAXIE_MAGMA_HIDEOUT, MIGHTYENA"
+boss-01.png,5,water-average-0-all54,1804.png,MossdeepCity_SpaceCenter_2F,8:45,"BLASTOISE against MAXIE_MOSSDEEP, MIGHTYENA"
+boss-01.png,6,water-average-0-all54,1921.png,SeafloorCavern_Room9,9:16,"BLASTOISE against ARCHIE, MIGHTYENA"
+boss-01.png,7,water-average-0-all54,2312.png,TerraCave_End,11:58,"BARBARACLE against MAXIE_TERRA_CAVE, MIGHTYENA"
+boss-01.png,8,water-average-0-all54,2345.png,MarineCave_End,12:23,"POLIWHIRL against ARCHIE_MARINE_CAVE, MIGHTYENA"
+boss-01.png,9,water-average-0-all54,2383.png,LavaridgeTown_Gym_1F,12:39,"PELIPPER against FLANNERY_5, MAGMORTAR"
+boss-01.png,10,water-average-0-all54,2559.png,EverGrandeCity_SidneysRoom,14:28,"POLIWHIRL against SIDNEY, MIGHTYENA"
+boss-01.png,11,water-average-0-all54,2633.png,EverGrandeCity_ChampionsRoom,14:44,"POLIWHIRL against WALLACE, WAILORD"
+boss-01.png,12,water-average-1-all54,0035.png,Route103,0:06,"TOTODILE against MAY_ROUTE_103_TORCHIC, CHIKORITA"
+boss-01.png,13,water-average-1-all54,0613.png,Route110,1:49,"CROCONAW against MAY_ROUTE_110_TORCHIC, BUDEW"
+boss-01.png,14,water-average-1-all54,1221.png,Route119,5:31,"PELIPPER against MAY_ROUTE_119_TORCHIC, GOURGEIST_AVERAGE"
+boss-01.png,15,water-average-1-all54,2406.png,FortreeCity_Gym,13:09,"FERALIGATR against WINONA_5, DODRIO"
+boss-01.png,16,water-average-1-all54,2418.png,MossdeepCity_Gym,13:22,"FERALIGATR against TATE_AND_LIZA_5, CLAYDOL"
+boss-01.png,17,water-average-1-all54,2425.png,SootopolisCity_Gym_1F,13:27,"FERALIGATR against JUAN_5, LANTURN"
+boss-01.png,18,water-average-2-all54,0034.png,Route103,0:05,"MUDKIP against MAY_ROUTE_103_MUDKIP, CHIKORITA"
+boss-01.png,19,water-average-2-all54,0429.png,RustboroCity,1:08,"MARSHTOMP against MAY_RUSTBORO_MUDKIP, MORELULL"
+boss-01.png,20,water-average-2-all54,0665.png,Route110,1:42,"POLIWAG against MAY_ROUTE_110_MUDKIP, BUDEW"
+boss-02.png,1,water-average-2-all54,1345.png,Route119,5:00,"PELIPPER against MAY_ROUTE_119_MUDKIP, GOURGEIST_AVERAGE"
+levelup-01.png,1,water-average-0-all54,0053.png,Route103,0:07,The level-up box
