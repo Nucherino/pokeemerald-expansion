@@ -2,7 +2,7 @@
 id: TLS-067
 team: tools
 title: `go` through Rusturf Tunnel stops at (23, 4) by the breakable rocks again and again, or gives up after 60 legs
-status: open
+status: done
 needs_owner: no
 size: normal
 seen: 7
@@ -22,3 +22,9 @@ Reproduce from psychic-average-2-r3x54 (or a lab copy with 8 Badges, from Rustbo
 ## Log
 
 - tools lead, r3x54: counted over the games' session replies; nothing run in the game.
+- coder, Dec 26: fixed. Reproduced from `psychic-average-2-r3x54` (fly Rustboro, `go` to RusturfTunnel 22,4, then
+  `go(to="WATTSON")`): 28 legs inside the tunnel, ending at (23, 4). The cause: the tunnel's three triggers beside the
+  rocks were taken for floor switches, your follower's steps made each one new again, and the switch step came before
+  "first into the Gym". All three put right; `go` answers "You are beside WATTSON_1". A road shut by rocks or trees
+  before their Badge now says which. Checks: a part in check_play `check_routes` (fails with the old switch code: 29
+  legs in the tunnel).

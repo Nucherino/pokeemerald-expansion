@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Open (59)
+## Open (55)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -19,7 +19,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-010](ANI-010-bite-a-half-second-snap-with-thin-white.md) | animation | Bite: a half-second snap with thin white teeth | 66 | normal | **yes** |
 | [TXT-012](TXT-012-lost-boss-fights-give-no-hint-what-to-br.md) | text | Lost boss fights give no hint what to bring | 61 | normal | **yes** |
 | [ANI-009](ANI-009-rock-slide-small-pebbles-hover-round-the.md) | animation | Rock Slide: small pebbles hover round the target and nothing lands | 53 | normal | **yes** |
-| [TLS-064](TLS-064-look-does-not-list-the-legendary-in-the.md) | tools | `look` does not list the legendary in the Cave of Origin until the player is near it | 47 | normal |  |
 | [ANI-017](ANI-017-psychic-a-90-power-move-where-nothing-st.md) | animation | Psychic: a 90-power move where nothing strikes the target | 46 | normal | **yes** |
 | [ANI-014](ANI-014-night-slash-and-air-slash-a-tiny-claw-ma.md) | animation | Night Slash and Air Slash: a tiny claw mark in a long fade | 42 | normal | **yes** |
 | [ANI-012](ANI-012-aerial-ace-the-slash-is-a-hair-thin-line.md) | animation | Aerial Ace: the slash is a hair-thin line, then a second of nothing | 41 | normal | **yes** |
@@ -30,7 +29,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-024](ANI-024-mega-evolution-make-your-mega-a-moment.md) | animation | Mega Evolution: make your Mega a moment | 34 | hard | **yes** |
 | [ANI-019](ANI-019-brick-break-three-little-taps-and-a-smal.md) | animation | Brick Break: three little taps and a small grey fist in a long dim | 33 | normal | **yes** |
 | [ANI-022](ANI-022-mud-shot-pale-see-through-dots-that-bare.md) | animation | Mud Shot: pale see-through dots that barely show | 33 | normal | **yes** |
-| [TLS-066](TLS-066-trips-report-one-has-mega-evolved-line-p.md) | tools | Trips report one 'has Mega Evolved' line per fight with no fight beside it, and players report a looping message | 33 | small |  |
 | [ANI-025](ANI-025-moonblast-the-orb-arrives-and-nothing-ha.md) | animation | Moonblast: the orb arrives and nothing happens | 30 | normal | **yes** |
 | [ANI-027](ANI-027-knock-off-a-small-yellow-scratch-above-t.md) | animation | Knock Off: a small yellow scratch above the target's head | 29 | small | **yes** |
 | [UI-020](UI-020-battle-how-well-a-move-works-shows-only.md) | ui | Battle: how well a move works shows only as a small arrow for the chosen move | 27 | normal | **yes** |
@@ -46,7 +44,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-026](ANI-026-foul-play-two-thin-pink-rings-and-no-blo.md) | animation | Foul Play: two thin pink rings and no blow | 15 | normal | **yes** |
 | [UI-021](UI-021-town-map-nothing-shows-where-to-go-next.md) | ui | Town map: nothing shows where to go next, and your own spot is easy to miss | 15 | normal | **yes** |
 | [UI-023](UI-023-quest-log-the-header-reads-done-0-after.md) | ui | Quest log: the header reads 'Done 0' after Badges and the Hall of Fame | 15 | small | **yes** |
-| [TLS-071](TLS-071-state-s-next-line-leaves-out-the-quest-l.md) | tools | `state`'s Next line leaves out the quest log's where-it-stands and 'WATTSON has the key' sentences | 14 | small |  |
 | [UI-022](UI-022-trainer-card-empty-badge-slots-look-like.md) | ui | Trainer Card: empty badge slots look like stray numbers, progress is not stated | 14 | normal | **yes** |
 | [SPR-010](SPR-010-alternatives-for-the-looks-of-golem-grav.md) | sprites | Alternatives for the looks of Golem, Graveler, Noibat, Shuppet | 12 | normal | **yes** |
 | [TLS-062](TLS-062-small-faults-of-the-players-tools-from-r.md) | tools | Small faults of the players' tools from round 2: catch with no name takes any type, braille signs print as garbage, dropped or doubled battle lines | 12 | normal |  |
@@ -54,7 +51,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [SPR-011](SPR-011-alternatives-for-the-looks-of-duskull-cu.md) | sprites | Alternatives for the looks of Duskull, Cubchoo, Swellow, Perrserker | 9 | normal | **yes** |
 | [TLS-068](TLS-068-go-hands-back-still-on-the-way-again-and.md) | tools | `go` hands back 'Still on the way' again and again with no sign of where it is (TLS-060 left over) | 9 | normal |  |
 | [TLS-070](TLS-070-an-explorer-walks-across-hoenn-to-the-re.md) | tools | An explorer walks across Hoenn to the rematches: should it fly when no unbeaten trainer is on the way? | 9 | small | **yes** |
-| [TLS-067](TLS-067-go-through-rusturf-tunnel-stops-at-23-4.md) | tools | `go` through Rusturf Tunnel stops at (23, 4) by the breakable rocks again and again, or gives up after 60 legs | 7 | normal |  |
 | [UI-010](UI-010-grey-out-fly-and-flash-in-the-party-menu.md) | ui | Grey out Fly and Flash in the party menu where they can't be used | 5 | small | **yes** |
 | [UI-026](UI-026-pokedex-info-page-the-weak-to-line-is-sm.md) | ui | Pokedex info page: the 'Weak to' line is small and crowded into the lower left | 5 | normal | **yes** |
 | [SPR-004](SPR-004-alternatives-for-the-looks-of-dugtrio-be.md) | sprites | Alternatives for the looks of Dugtrio, Beartic, Dusclops, Mightyena | 3 | normal | **yes** |
@@ -66,7 +62,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
 | [UI-025](UI-025-battle-nothing-says-that-start-arms-mega.md) | ui | Battle: nothing says that START arms Mega Evolution, and the trigger has no label | 1 | small | **yes** |
 
-## Done (124)
+## Done (128)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -81,6 +77,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-040](archive/TLS-040-go-to-pokemon-league-loops-in-ever-grand.md) | tools | `go(to="Pokemon League")` loops in Ever Grande: the rival at the League door is never met | 49 | small |  |
 | [TLS-057](archive/TLS-057-catch-throws-balls-at-a-wild-pok-mon-sti.md) | tools | `catch` throws Balls at a wild Pokémon still over half HP instead of stopping first | 48 | small |  |
 | [TLS-046](archive/TLS-046-names-the-tools-print-or-point-to-are-un.md) | tools | Names the tools print or point to are unknown to `go`, and `todo` is named but hidden | 47 | small |  |
+| [TLS-064](archive/TLS-064-look-does-not-list-the-legendary-in-the.md) | tools | `look` does not list the legendary in the Cave of Origin until the player is near it | 47 | normal |  |
 | [TLS-055](archive/TLS-055-go-flies-past-whole-routes-later-gyms-ar.md) | tools | `go` flies past whole routes: later Gyms are reached with 30 fewer trainers beaten and 2 levels lower | 45 | normal | **yes** |
 | [TLS-042](archive/TLS-042-go-to-norman-stops-halfway-through-petal.md) | tools | `go(to="NORMAN")` stops halfway through Petalburg Gym | 44 | normal |  |
 | [TLS-053](archive/TLS-053-go-to-archie-says-not-out-now-in-the-sea.md) | tools | go(to="ARCHIE") says "not out now" in the Seafloor Cavern (TLS-039 did not hold) | 42 | small |  |
@@ -88,6 +85,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-039](archive/TLS-039-go-to-archie-picks-the-marine-cave-archi.md) | tools | `go` by name picks someone who is not there: the Marine Cave Archie, Wattson's empty spot | 40 | small |  |
 | [TLS-043](archive/TLS-043-a-shut-gym-or-cave-door-in-sootopolis-is.md) | tools | A shut Gym or cave door in Sootopolis is reported as "going round in a loop" | 35 | small |  |
 | [TXT-007](archive/TXT-007-dock-does-not-say-capt-stern-is-at-the-m.md) | text | Dock does not say Capt. Stern is at the Museum | 34 | small |  |
+| [TLS-066](archive/TLS-066-trips-report-one-has-mega-evolved-line-p.md) | tools | Trips report one 'has Mega Evolved' line per fight with no fight beside it, and players report a looping message | 33 | small |  |
 | [TLS-044](archive/TLS-044-go-to-terracave-end-loops-from-route-118.md) | tools | `go(to="TerraCave_End")` loops from Route 118 while the storm is on another route | 30 | normal |  |
 | [TXT-018](archive/TXT-018-seafloor-cavern-next-step-does-not-say-t.md) | text | Seafloor Cavern: Next Step does not say to surface by the sunken submarine | 29 | small |  |
 | [TXT-008](archive/TXT-008-after-sky-pillar-the-log-does-not-say-wh.md) | text | After Sky Pillar the log does not say where to go or stand | 27 | small |  |
@@ -103,6 +101,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-050](archive/TLS-050-capt-stern-shows-as-scientist-1-trainer.md) | tools | Capt. Stern shows as "scientist 1: trainer GRUNT_MUSEUM_1" and the delivery scene's lines are dropped | 15 | small |  |
 | [TXT-015](archive/TXT-015-team-aqua-s-thief-next-step-does-not-say.md) | text | TEAM AQUA's thief: Next Step does not say he is inside Rusturf Tunnel | 15 | small |  |
 | [TXT-017](archive/TXT-017-next-step-does-not-say-where-aqua-s-hide.md) | text | Next Step does not say where Aqua's hideout is, or that the WAILMER leaves by itself | 15 | small |  |
+| [TLS-071](archive/TLS-071-state-s-next-line-leaves-out-the-quest-l.md) | tools | `state`'s Next line leaves out the quest log's where-it-stands and 'WATTSON has the key' sentences | 14 | small |  |
 | [UI-001](archive/UI-001-show-exp-and-the-held-item-in-the-party.md) | ui | Show EXP and the held item in the party | 14 | normal | **yes** |
 | [TLS-060](archive/TLS-060-a-trip-to-tate-and-liza-can-still-take-o.md) | tools | A trip to Tate and Liza can still take over two minutes (TLS-038 left over) | 13 | small |  |
 | [TXT-016](archive/TXT-016-next-step-does-not-say-where-the-harbor.md) | text | Next Step does not say where the HARBOR is | 12 | small |  |
@@ -119,6 +118,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-004](archive/TXT-004-the-weather-scientist-s-storm-line-reads.md) | text | The weather scientist's storm line reads as cut off | 8 | small | **yes** |
 | [TXT-020](archive/TXT-020-after-a-rematch-take-that-to-your-mentor.md) | text | After a rematch, 'take that to your mentor at the TOTEM DEN' does not say where it is | 8 | small |  |
 | [TLS-025](archive/TLS-025-long-messages-are-cut-at-217-characters.md) | tools | Long messages are cut at 217 characters in every tool reply | 7 | small |  |
+| [TLS-067](archive/TLS-067-go-through-rusturf-tunnel-stops-at-23-4.md) | tools | `go` through Rusturf Tunnel stops at (23, 4) by the breakable rocks again and again, or gives up after 60 legs | 7 | normal |  |
 | [TLS-020](archive/TLS-020-boulders-go-says-strength-is-needed-when.md) | tools | Boulders: go says Strength is needed when the player has it | 6 | small |  |
 | [TLS-021](archive/TLS-021-state-says-next-next-at-the-league-and-k.md) | tools | state says 'Next: Next:' at the League and keeps 'ELITE FOUR 0 of 4' after the credits | 5 | small |  |
 | [TLS-027](archive/TLS-027-battle-auto-does-not-say-who-fainted-so.md) | tools | `battle` auto does not say who fainted, so a won fight reads as a display bug | 5 | small |  |

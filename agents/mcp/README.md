@@ -24,7 +24,7 @@ module that uses `gba` (the server) also goes into `PARTS` there.
 | `screen.py` | `Game` on the screen: text, menus, and running on to the next decision |
 | `books.py` | `Game` on the run's books: album, journal, `battles.csv`, `status.json`, the stuck rule |
 | `story.py` | the quest log's line, the longer hints, what a Gym Leader's rematch needs, and who stands behind a picture the game chooses at run time |
-| `replies.py` | what every tool that acts answers, and the news a reply must carry (a Pokémon joined, an item received or handed over, money, a Mega Evolution; once a run, what to do with the Mega Stone) |
+| `replies.py` | what every tool that acts answers, and the news a reply must carry (a Pokémon joined, an item received or handed over, money, a Mega Evolution, counted where a trip has the same one several times; once a run, what to do with the Mega Stone) |
 | `menus.py` | battle boxes, START menu, bag, party screen (`party_cursor`: two columns of three, a tag battle in one line), PC boxes |
 | `walking.py` | `walk_to`, `steps`; field moves, the Mach Bike up muddy slopes, floor switches, rooms with a puzzle |
 | `travel.py` | `go`, `sweep` |
@@ -40,18 +40,25 @@ module that uses `gba` (the server) also goes into `PARTS` there.
 A trip, `train` or an automatic battle hands back after about 90 seconds (`CALL_SECONDS`), saying to call again:
 Claude Code moves a call that takes 2 minutes to the background, and the next ones would hang behind it. This holds
 inside a room's search too (`walking.search`, Mossdeep's Gym): the next `go` carries the search on where it stopped.
+`go`'s handback names the map and tile; the second handback in a row without a step gives the trip up and says whether
+the way took too long to work out or a step doesn't get through.
 
 `catch` weakens a wild Pokémon before it throws. Where that isn't safe or no attack can do it, it throws no Ball and
 says why; `catch(weaken=false)` throws at it as it is. A move whose strength the fight can double (Payback,
 Venoshock...) is never the weakening one. With no name and no battle on, it walks only into a wild one of the run's
 type in view; where there is none, it says who is in view and does nothing.
 
-`go` says what bars a shut road where the tools know it (`maps.SHUT`, `maps.WALLS`): a story door, someone who stands
-somewhere the map's file doesn't have them, the sealed ruins and the Sealed Chamber's wall. `look` marks the tiles
-`maps.SHUT` closes now with `X` and says who is there. `go` tries floor switches indoors only.
+`go` says what bars a shut road where the tools know it (`maps.SHUT`, `maps.WALLS`): a story door (New Mauville's, and
+who has its key), someone who stands
+somewhere the map's file doesn't have them, the sealed ruins and the Sealed Chamber's wall, breakable rocks and trees
+to Cut before their Badge. `look` marks the tiles `maps.SHUT` closes now with `X` and says who is there. It lists a
+legendary, a trial's guardian or a totem of the map however far off it stands (other people only once the game has
+spawned them, near you). `go` tries floor switches indoors only, and not where the Gym asked for can be walked to.
 
 `heal` flies to or walks to the nearest Center; where that one is shut, it tries the visited ones, the one with the
 shortest way there and back first.
+
+`state`'s "Next:" line is the quest log's, with where the open trial's guardian stands and who has New Mauville's key.
 
 A braille sign is said in ordinary letters, as "(In braille) ...". On the naming screen the reply says so, and the keys
 that leave it with the old name.

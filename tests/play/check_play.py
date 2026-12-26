@@ -866,6 +866,87 @@ def check_routes() -> None:
     assert (g.player()["x"], g.player()["y"]) == (here["x"], here["y"])
     g.deadline, g.unfinished = float("inf"), None
 
+    def arrives(expect: str, **arguments) -> None:
+        for _ in range(4):
+            reply = tools["go"](name=run, fight=False, **arguments)
+            if "Still on the way" not in reply:
+                break
+        assert expect in reply, f"go {arguments}: wanted {expect!r}, got:\n{reply}"
+
+    # The legendaries of the Cave of Origin and the Sky Pillar's top are listed from where `go` leaves you, farther off
+    # than the game has spawned them (TLS-064)
+    flag(0x41, False)  # FLAG_DEFEATED_ORIGIN_LEGEND
+    var(0x405E, 6)  # VAR_SOOTOPOLIS_CITY_STATE: all is over there, and the old man stands aside
+    flag("HIDE_SOOTOPOLIS_CITY_WALLACE")
+    flag("HIDE_SOOTOPOLIS_CITY_STEVEN")
+    for folder in ("CaveOfOrigin_Entrance", "CaveOfOrigin_1F", "CaveOfOrigin_B1F", "SootopolisCity"):  # the grunts at the spot
+        for trainer in play_tools.area(folder).trainers.values():
+            beaten(trainer, True)
+    call("fly", "You flew to SOOTOPOLIS", to="Sootopolis")
+    arrives("You are on CaveOfOrigin_B1F.", to="CaveOfOrigin_B1F")
+    reply = tools["look"](name=run)  # (radius 8: it stands ten tiles below the mouth)
+    assert re.search(r"- \(9, 13\) \w+, a legendary of your type \(farther than you see: go\(to=", reply), reply
+    var(0x40CA, 0)  # VAR_SKY_PILLAR_STATE: the floors are whole
+    flag(0x137)  # FLAG_WALLACE_GOES_TO_SKY_PILLAR: its door is open
+    flag("HIDE_SKY_PILLAR_TOP_RAYQUAZA", False)
+    flag("HIDE_SKY_PILLAR_TOP_RAYQUAZA_STILL")
+    arrives("You are on SootopolisCity.", to="SootopolisCity")
+    call("fly", "You flew to PACIFIDLOG", to="Pacifidlog")
+    arrives("You are on SkyPillar_Top.", to="SkyPillar_Top")
+    call("look", "(14, 7) ")
+    call("look", "your type's own legendary")
+
+    # A handback names the map and tile; the second in a row without a step gives the trip up (TLS-068)
+    arrives("You are on PacifidlogTown.", to="PacifidlogTown")
+    call("fly", "You flew to MOSSDEEP", to="Mossdeep")
+    seconds, play_tools.CALL_SECONDS = play_tools.CALL_SECONDS, 0
+    stood = g.player()
+    at = f"MossdeepCity ({stood['x']}, {stood['y']})"
+    call("go", f"(Now on {at}.)", to="TATE", fight=False)
+    call("go", f"two calls in a row ran out of time without a step from {at}: working out the way took the whole call", to="TATE", fight=False)
+    call("go", "Still on the way", to="TATE", fight=False)  # counted afresh
+    play_tools.CALL_SECONDS = seconds
+    # ...and a Leader behind a puzzle costs one search of the whole world a leg, not three (it outlasted the call)
+    from play import travel
+    planned, walk_xy, plans, first = travel.plan, travel.walk_xy, [], []
+
+    def counted(*args):
+        plans.append(planned(*args))
+        return plans[-1]
+
+    def one_leg(game, *args):
+        first.append(len(plans))  # the searches made before the first walk
+        play_tools.CALL_SECONDS = 0
+        game.deadline = 0
+        return walk_xy(game, *args)
+
+    travel.plan, travel.walk_xy, play_tools.CALL_SECONDS = counted, one_leg, 20
+    try:
+        tools["go"](name=run, to="TATE", fight=False)
+    finally:
+        travel.plan, travel.walk_xy, play_tools.CALL_SECONDS = planned, walk_xy, seconds
+    assert first[0] == 2 and plans[0] is None and plans[1], (first, plans[:4])
+
+    # Rusturf Tunnel's triggers by its rocks are no floor switches: `go` stepped from one to the next, call after call (TLS-067)
+    from play.services import TOWNS
+    flag(g.badge_flag + 8 + TOWNS.index("RUSTBORO_CITY"))
+    flag("HIDE_MAUVILLE_GYM_WATTSON", False)
+    flag("HIDE_MAUVILLE_CITY_WATTSON")
+    arrives("You are on MossdeepCity.", to="MossdeepCity")
+    call("fly", "You flew to RUSTBORO", to="Rustboro")
+    arrives("RusturfTunnel (22, 4)", to="RusturfTunnel 22,4")
+    arrives("You are beside WATTSON", to="WATTSON")
+    # ...and before Rock Smash's Badge the rocks are said to shut the road
+    arrives("You are on RustboroCity.", to="RustboroCity")  # out of Wattson's Gym
+    call("fly", "You flew to RUSTBORO", to="Rustboro")
+    arrives("RusturfTunnel (6, 9)", to="RusturfTunnel 6,9")
+    badges(2)
+    flag(0xBD, False)  # FLAG_DELIVERED_STEVEN_LETTER: no boat round by Slateport
+    call("go", "No way to VerdanturfTown yet. Breakable rocks shut the road.", to="VerdanturfTown", fight=False)
+    flag(0xBD)
+    badges(8)
+    arrives("You are on RustboroCity.", to="RustboroCity")
+
     # The rival at the League's door, asked for as "Pokemon League" from Victory Road (TLS-040)
     for number in (0x87E, 0x8B4, 0x45):  # FLAG_VISITED_EVER_GRANDE_CITY, FLAG_LANDMARK_POKEMON_LEAGUE, FLAG_LEAGUE_GATE_OPEN
         flag(number)
@@ -878,7 +959,8 @@ def check_routes() -> None:
     call("go", "Your rival before the League's door:", to="Pokemon League")
     call("stop", "Stopped")
     print("ok: go to a tile by map, to who is there now, into a storm's cave and the Seafloor Cavern, through Petalburg Gym, "
-          "past the League's rival, into the Sealed Chamber; shut doors are said to be shut; a room's search hands back")
+          "past the League's rival, into the Sealed Chamber, through Rusturf Tunnel; shut doors are said to be shut; a room's "
+          "search hands back; a far legendary is listed; a trip that takes no step is given up")
 
 
 def check_tools() -> None:
@@ -1053,9 +1135,30 @@ def check_tools() -> None:
     call("go", "No way to MauvilleCity yet", to="MauvilleCity", fight=False)
     now = g.player()
     assert (now["x"], now["y"]) == (stood["x"], stood["y"]), (stood, now)
+
+    # `state` says the quest log's line whole while a trial is open: where its guardian stands, who has the key (TLS-071)
+    for i in range(8):
+        flag(g.badge_flag + i, i < 7)
+    for done in (0x7B, 0x81, 0x137):  # FLAG_RECEIVED_HM_DIVE, FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN, FLAG_WALLACE_GOES_TO_SKY_PILLAR
+        flag(done)
+    flag(0x9E, False)  # FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE
+    var("VAR_MOSSDEEP_CITY_STATE", 3)
+    var("VAR_SKY_PILLAR_STATE", 0)
+    var("VAR_SOOTOPOLIS_CITY_STATE", 3)
+    kind, g.status["type"] = g.status.get("type"), "ELECTRIC"
+    var("VAR_MONOTYPE_TRIALS", 0)
+    call("state", "0 of 3. Next: ROTOM, waiting in Route110. It stands by the CYCLING ROAD's north gate, just below MAUVILLE CITY.")
+    var("VAR_MONOTYPE_TRIALS", 1)
+    g.status["type"] = "ELECTRIC"  # (the books write the save's type back after each call)
+    call("state", "1 of 3. Next: EELEKTROSS, waiting in NewMauville_Inside. WATTSON in MAUVILLE CITY has the key to that place.")
+    # ...and New Mauville's locked door is said to shut the road, with who has its key (three game hours lost there)
+    var("VAR_NEW_MAUVILLE_STATE", 0)
+    call("go", "New Mauville's door is locked at (4, 1) on NewMauville_Entrance. WATTSON in Mauville City has the key",
+         to="NewMauville_Inside", fight=False)
+    g.status["type"] = kind
     call("stop", "Stopped")
     print("ok: badges by name, a walking trainer met, names and the rival, `buy` from anywhere and why not, `heal`'s reason "
-          "and its next Center, the WAILMER's line, a TM's forgotten move, the naming screen, a braille sign, a town's triggers")
+          "and its next Center, the WAILMER's line, a TM's forgotten move, the naming screen, a braille sign, a town's triggers, the open trial's whole line")
 
 
 async def main() -> None:
@@ -1469,8 +1572,21 @@ def check_mega() -> None:
     assert g.battler(0)["moves"][2][1] == pp - 3, (pp, g.battler(0)["moves"])
     again(hp=1)
     call("battle", "Steelix has Mega Evolved into Mega Steelix!", action="auto")
+
+    # Two fights in one reply, as a trip's: your Mega Evolutions are one counted line, not one under the other (TLS-066)
+    from play.battles import auto_battle
+    from play.replies import with_news
+    told: list[str] = []
+    for _ in range(2):
+        again(hp=1)  # (its `advance` drains the news)
+        auto_battle(run, g)
+        told, g.news = told + g.news, []
+    g.news = told
+    reply = with_news(g, None, "Two fights.")
+    assert "Steelix Mega Evolved in 2 of these fights." in reply and "has Mega Evolved" not in reply, (told, reply)
     call("stop", "Stopped")
-    print("ok: held items are given and taken, the stone's line is said once, `fight N mega` and `auto` Mega Evolve")
+    print("ok: held items are given and taken, the stone's line is said once, `fight N mega` and `auto` Mega Evolve, "
+          "two fights' Mega lines are one")
 
 
 def check_replies() -> None:

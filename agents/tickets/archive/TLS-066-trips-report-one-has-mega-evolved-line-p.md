@@ -2,7 +2,7 @@
 id: TLS-066
 team: tools
 title: Trips report one 'has Mega Evolved' line per fight with no fight beside it, and players report a looping message
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 33
@@ -22,3 +22,7 @@ Leave the player's own Mega line out of a trip's news, or fold it into one ('Sha
 ## Log
 
 - tools lead, r3x54: counted over the games' session replies; nothing run in the game.
+- coder, Dec 26: fixed. Not reproduced from a saved game: the check makes two fights whose lines go into one reply.
+  Where a reply would carry the same Pokémon's Mega Evolution line more than once, it now says "Sharpedo Mega Evolved
+  in 11 of these fights."; one is still the game's own line, and the news kept before a reply grew from 20 to 60 lines
+  so a long trip is counted right. Checks: a part in check_play `check_mega`.
