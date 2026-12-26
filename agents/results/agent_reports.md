@@ -1,56 +1,71 @@
-# Agent reports, Dec 26 06:06
+# Agent reports, Dec 26 06:21
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (1)
+## Bugs (2)
 
-### fire-average-2-r2x54 (3 badges, playing)
+### fire-average-1-r2x54 (5 badges, playing)
+- **5:02 Route119**: Ninetales' EXTRASENSORY (Psychic) against a wild MAGBY (pure Fire) printed "Ninetales made it ineffective!" each time, yet it dealt about 40% damage per hit. Psychic is neutral to Fire, so the message is misleading.
+
+### fire-average-2-r2x54 (5 badges, playing)
 - **2:36 RustboroCity_Gym**: Rustboro City Gym: Roxanne is flagged as already beaten (the map lists her as 'beaten', she only gives the generic 'challenge other gym leaders' tip), yet we have 3 badges and no Stone Badge, and no challenge is offered. Route taken: flew from Fallarbor to Rustboro, walked in, talked to Roxanne twice facing her. Not sure whether the gym is gated by story (Team Magma) or a flag bug.
 
-## Issues (4)
+## Issues (5)
 
-### fire-average-0-r2x54 (3 badges, playing)
+### fire-average-0-r2x54 (6 badges, playing)
 - **2:48 FieryPath**: catch on a wild Houndoom (Lv26) threw 4 Poke Balls at it while it was still at 51% HP and not weakened, so all four were wasted and it broke free; then the next move KO'd it. The catch stop message said 'not weakened' only after the balls were spent. Suggest catch checks HP first and weakens or stops before throwing.
+- **4:10 DewfordTown_PokemonCenter_1F**: Using heal while standing in the Weather Institute on Route 119 (Team Aqua's base, beaten grunts) sent me to Dewford Town's Pokémon Center instead of the nearest one; it was not "the shortest way there and back" as described. Party was healed and saved, but I lost my place on Route 119 and had to fly back. Also, the auto battles keep choosing new moves for me (Charizard learned Air Slash over Rock Tomb, Growlithe learned Crunch over Ember, Darmanitan learned Hammer Arm over Bite) without a prompt.
 
-### fire-average-1-r2x54 (3 badges, playing)
+### fire-average-1-r2x54 (5 badges, playing)
 - **2:27 SlateportCity_PokemonCenter_1F**: Rival May on Route 110 fields Rolycoly, Roggenrola and Nacli, all Rock or Rock-type, which resist fire and the whole fire-only team. With a monotype fire team the rival fight is near-unwinnable without new species; the game gives no sign of which fire species are catchable nearby before this fight, so the player is stuck choosing between grinding and guessing.
 
-### fire-average-2-r2x54 (3 badges, playing)
+### fire-average-2-r2x54 (5 badges, playing)
 - **0:44 RustboroCity_Gym**: Roxanne's gym is nearly unwinnable for a Fire-only team at this point: Rock/Ground Geodude resists Fire, Ember and Flame Charge are halved, and Scratch/Quick Attack are also resisted by Rock. Roxanne healed her Geodude mid-fight with a Potion, so a Fire L17 Combusken plus L13 Vulpix lost. Monotype Fire needs an option (a Fighting TM or an early Fire/Fighting move, or a gentler gym) before the first badge.
 - **3:26 LavaridgeTown_PokemonCenter_1F**: Wild Centiskorch (Route 112) hit Combusken from 68 to 6 HP in a single turn while I was throwing balls, and the catch failed. Ball throws during a fight give the foe free turns; a catch tool that throws several balls leaves the Pokémon exposed. Also Flannery's Camerupt/Torkoal are a hard fire-only fight without rock moves.
 
 ## Ideas (0)
 
-## Reviews (8)
+## Reviews (15)
 
-### fire-average-0-r2x54 (3 badges, playing)
+### fire-average-0-r2x54 (6 badges, playing)
 - **1:48 DewfordTown_Gym**: 6/10 so far. A fire-only team works but Fighting-type gyms are neutral to fire, so it leans on levels and grinding, and the wild Pokémon on Route 104 give almost nothing at L24 (ten battles gave one level). Brawly fell to a level-24 Charmeleon after two losses, which felt fair. Routes to fire-type catches are gated behind field moves that need later badges, so the monotype rule and progression pull against each other.
 - **2:33 MauvilleCity_Gym**: 8/10 Third badge reached with an all-fire team of four, which felt viable but thin: Wally's Ninetales and Wattson's Manectric/Magnetons were handled mainly by Rock Tomb and Fire Fang coverage. Gym leaders and trainers in Mauville were fair. Walking through the gym's door puzzles was smooth.
+- **3:47 LavaridgeTown_Gym_1F**: 8/10: the fire-only rule makes each gym a puzzle, and Flannery was a real fight that needed Rock Tomb, Super Potions and patience against Torkoal. Fun: the route from Fallarbor through Mt Chimney to Lavaridge gives a clear sense of progress, and catching fire partners like Fletchinder felt rewarding. Dragged: fire-type options are thin, so the team leans on a few Pokémon and attrition wears them down; walking back to Lavaridge's Center twice for one gym was tedious. Confusing: I had to work out that my own fire moves were resisted by Flannery's fire team and that Rock Tomb was the real answer. The team felt powerful against strong bosses only with the right type coverage, and Torkoal's Overheat plus sun made it close.
+- **3:53 PetalburgCity_WallysHouse**: 8/10: Norman's Gym was the most satisfying so far, because fire moves hit his normal-types hard and the team steamrolled Slaking, Linoone and Kecleon in 16 turns. The story beat with Dad after the win is warm and gives the Surf HM a reason to be handed over. Dragged: the Petalburg detour through Route 104 style trainers felt long, and the Gym trainers (Randall, Alexia, Jody) each took a turn to clear. Confusing: Charmeleon evolving mid-gym and Charizard then learning Air Slash over Rock Tomb without asking me was an unwanted choice I could not steer. The team felt powerful here, but only because normal types are weak to fire; the lack of a water or grass answer for later bosses is the thing I will watch.
+- **5:14 FortreeCity_Gym**: 8/10. Winona's gym was fair and fun: Charizard L46 with Fire moves beat her whole Flying team (Dodrio, Skarmory, Swablu, Tropius, Pelipper, Swellow) in one auto run, though it nearly dropped to 24 HP. The Fortree gym blocker was solved by Steven's Devon Scope, which revealed the hidden Kecleon; a clear hint, though the item comes late. The Fortree gym trainers (Jared, Flint, Darius) made a fun double-battle run. Charizard carries the team, so the rest of the party feels weak next to it.
 
-### fire-average-1-r2x54 (3 badges, playing)
+### fire-average-1-r2x54 (5 badges, playing)
 - **1:42 RustboroCity_Gym**: 6/10. The first Gym was a wall for a fire-only team: Roxanne's Rock and Ground types resist fire and normal, so we lost twice and had to grind Quilava, Growlithe and Vulpix up before winning. Once the levels caught up, Growlithe's Bite (dark in this hack, neutral to Rock) and Flame Wheel cleared the team, and that felt good. The fire team looks good and the evolutions are fun, but with only Fire on offer the Rock and Water gyms will ask for real planning. Boss strength felt fair once we were over-levelled; the Pokémon Centre and Rustboro route made the retry loop tolerable.
 - **2:07 DewfordTown_Gym**: 6/10. Fire-only monotype is a real constraint: Brawly's Fighting/Psychic team hit hard and we had to rely on Growlithe and Bite-style coverage, with Quilava and Vulpix fainting, and the gym trainers in a row drained the party to 2 HP before the boss. The Pokémon Center heal being close to the gym made it fine, but the gauntlet of five trainers with no way to rest in between is a grind. Winning still feels earned, and the Badge moment is satisfying.
 - **3:03 MauvilleCity_Gym**: 6/10. Fire-only is a fun constraint: Braixen, Growlithe and Vulpix feel like real picks, and Wattson's Electric gym was won cleanly with Growlithe and Braixen. The weak spot is the fire-only pool on the road: Route 110's rival May with Rolycoly, Roggenrola and Nacli nearly walled us, and the only Fire catch we found was a lone wild Braixen on that route, so the team stayed at three for a long time. Team strength against bosses was good once we had four fire types and level 25 members. Wally's surprise battle with his Braixen and Ninetales was a nice story moment.
+- **4:33 LavaridgeTown_Gym_1F**: 8/10 The stretch from Mt Chimney to Lavaridge was fun: Team Magma fights had real stakes and the all-fire roster has good flavour (Ninetales, Arcanine, Turtonator, Litleo). Flannery was a real wall: her Camerupt's Magnitude and Rock Slide wrecked a fire-only team, so the monotype rule leaves few answers to Ground and Rock. Buying Rock Slide and Rock Tomb for a Pansear fixed it, but it felt like a patch rather than a planned answer. The team felt powerful once Turtonator and Ninetales joined, but Pansear fainting to a Torkoal hit showed how thin the bench is. Some route trainers are slow to get through, but the story beats are clear.
+- **4:44 PetalburgCity_PokemonCenter_1F**: 8/10 Petalburg was a good change of pace after the Lavaridge fight: Norman's Spinda, Slaking and Kecleon were beatable with the fire roster and the Balance Badge reward felt earned. Fire-only play is fun because every evolution feels like a real reward (Quilava became Typhlosion mid-gym). The dull part is the Team Aqua errand list and the long walks between towns, which the Fly from Badge 3 helps with. The team felt powerful against Norman, but four of six fainted in one fight, so bosses that are strong too still need careful healing. Surf from Norman's family was a nice bonus.
 
-### fire-average-2-r2x54 (3 badges, playing)
+### fire-average-2-r2x54 (5 badges, playing)
 - **0:47 RustboroCity_Gym**: 6/10. The first stretch to the Stone Badge was fun in its constraint: picking only Fire types and finding Combusken's Low Sweep as the answer to Roxanne's rock team felt like a real puzzle. It dragged where Fire is simply weak to Rock and Ground: two losses (Josh, then Roxanne) and a lot of grinding on routes before the team could beat a gym, with few Fire-type wilds to choose from. Combusken at L17 with Low Sweep felt powerful enough against Roxanne's Geodude, Amaura and Nosepass, but the team only felt strong once one Pokémon carried it, and the Fire-only pool is thin.
 - **1:32 DewfordTown_PokemonCenter_1F**: 8/10 so far: the Brawly fight was a real test with a fire-only team, and losing once with Combusken L20 made the second try feel earned. The Monotype fire restriction is a fun constraint, but early fire options are thin (only Growlithe and Vulpix on Route 104), so the early game asks for a lot of grinding. Tapping auto for the boss worked fine.
 - **2:05 MauvilleCity_Gym**: 8/10 so far. Fire monotype is fun: Combusken, Braixen and the rest feel strong and the Exp Share keeps everyone levelling. Routes between gyms have many trainers, so a long walk can wear the whole party down before the leader; the go tool did not heal between them, which I had to fix by hand. Wattson's door traps were a fun touch. Rival May's Rock Slides felt fair but one hit knocked out a full-HP Vulpix.
+- **3:52 LavaridgeTown_Gym_1F**: 8/10 for the Heat Badge stretch: Lavaridge's gym is a real test, and beating Flannery felt earned. The fire-only monotype is a fun identity, but it cuts both ways: Flannery's whole team is fire or fire/ground, so my Fire moves were resisted and only Rock Tomb/Rock Slide, Psybeam and Flying (Acrobatics) did real damage. Three losses here before winning felt like the team's typing, not my play, which is a fair but steep lesson. The team looked and felt strong once Talonflame and Braixen got levelled; the Exp. Share kept the back row up. Overall a satisfying fourth badge.
+- **4:26 PetalburgCity_WallysHouse**: 8/10: Fire-only runs are a fun challenge, and the Lavaridge and Petalburg gyms felt like real puzzles where type choice mattered. Norman's team is all Normal-type, so Combusken's Fighting-type Low Sweep (evolving into Blaziken) was the answer after two losses; figuring that out was satisfying. What dragged: sleep was everywhere (Talonflame and Combusken asleep for whole turns, Blaziken fell asleep twice in the rematch), and Linoone's Belly Drum plus Headbutt one-shot my weakened mons, which felt cheap. Once evolved, Blaziken and Delphox felt powerful against strong bosses, but mid-tier fire mons like Vulpix and Growlithe got left behind.
 
-## Screens and menus (4)
+## Screens and menus (8)
 
-### fire-average-0-r2x54 (3 badges, playing)
+### fire-average-0-r2x54 (6 badges, playing)
 - **1:48 DewfordTown_Gym**: The battle report and state show moves as names with type and PP, but the fight menu gives only numbers, so a player must remember which number is which move. Showing the move name and type next to each number in the battle menu would make choices clearer.
+- **3:47 LavaridgeTown_Gym_1F**: Start menu: the labels are small and the quest log is only reachable through the SELECT hint in the corner, which is easy to miss. Make QUESTS a visible entry in the START menu with a clear label, and show the current objective on the main menu.
 
-### fire-average-1-r2x54 (3 badges, playing)
+### fire-average-1-r2x54 (5 badges, playing)
 - **1:42 RustboroCity_Gym**: I did not open the bag screen this time, so I have no picture to judge; the Badge screen text is fine. Nothing to change from this stretch.
+- **4:33 LavaridgeTown_Gym_1F**: Quest log (START, then SELECT): every quest carries a NEW tag and the header says "Open 7 / Done 0" even after four Badges, so it is unclear what is finished. The list is cramped and you must press DOWN for each entry to read its text. Change: mark finished quests with a tick and a Done style, drop NEW after it has been seen, and show the full description of the highlighted quest without extra presses.
 
-### fire-average-2-r2x54 (3 badges, playing)
+### fire-average-2-r2x54 (5 badges, playing)
 - **1:32 DewfordTown_PokemonCenter_1F**: The Pokémon Center heal and save message is short and gives no hint of where you are headed next; a short line on the next objective would help. Also the trainer-battle `go` reply lists party levels only as numbers, which is fine but hard to scan. Nothing blocking.
 - **2:05 MauvilleCity_Gym**: The move-learn prompt: when a Pokémon wants a new move with four known, the game asks which to forget, and the go/auto tools auto-chose (Growlithe learned Fire Fang over Howl, Combusken learned Slash over Ember with no choice). A clearer prompt showing the moves and their power before forgetting would help.
+- **3:52 LavaridgeTown_Gym_1F**: Trainer card (START > Aaa): the badge row at the bottom is cramped and small, with empty slots 5-8 drawn as tiny boxes, so it is hard to tell which badges are earned at a glance. The card also shows no team or type info. A bigger badge row with dimmed unearned badges, and a line for the Hall of Fame count, would read better.
+- **4:26 PetalburgCity_WallysHouse**: START menu: the entries are plain and the 'Aaa' trainer entry is unlabeled, so you cannot tell it is your trainer card. Also the SAVE and OPTION rows sit right next to each other with no spacing. Change: label the trainer entry as TRAINER CARD and add a little spacing or icons so the menu reads quicker.
 
 ## Lost, and asked for help (1)
 
-### fire-average-2-r2x54 (3 badges, playing)
+### fire-average-2-r2x54 (5 badges, playing)
 - **2:36 RustboroCity_Gym**: Rustboro Gym leader Roxanne shows as beaten and says only the generic tip, yet we have 3 badges and no Stone Badge; how do we get her challenge or the badge?
 

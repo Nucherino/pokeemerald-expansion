@@ -1,0 +1,1 @@
+noway 13450 MeteorFalls_1F_1R {'index': 0, 'local': 255, 'x': 14, 'y': 18, 'elevation': 4, 'facing': 2, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='Lavaridge Town' target=('maps', {'LavaridgeTown'}, 'Lavaridge Town') party=[('GROWLITHE', 37), ('VULPIX', 0), ('BRAIXEN', 0), ('QUILAVA', 49), ('FLETCHINDER', 76)]
