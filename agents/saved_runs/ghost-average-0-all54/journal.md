@@ -92,3 +92,30 @@
 - [12:06, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: GENGAR:66 DUSCLOPS:67 BANETTE:67 CURSOLA:66 MIMIKYU_DISGUISED:64 DUSCLOPS:68. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
 - [12:11, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
 - [12:13, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: BANETTE:68 DUSCLOPS:68 GENGAR:67 CURSOLA:67 MIMIKYU_DISGUISED:65 DUSCLOPS:68. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [12:13, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: BANETTE:68 DUSCLOPS:68 GENGAR:67 CURSOLA:67 MIMIKYU_DISGUISED:65 DUSCLOPS:68. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [12:16, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [12:17, 8 badges, RustboroCity_Gym] [12:20, RustboroCity_Gym] Roxanne rematch won (auto). Remaining rematches: Brawly (Dewford), Winona (Fortree), Tate&Liza (Mossdeep), Juan (Sootopolis). Then Victory Road.
+- [12:19, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: MIMIKYU_DISGUISED:65 DUSCLOPS:68 GENGAR:67 CURSOLA:68 BANETTE:68 DUSCLOPS:68. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [12:21, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [12:22, 8 badges, DewfordTown_Gym] [12:30, DewfordTown_Gym] Brawly rematch won (auto). Next: Winona (Fortree), then Tate&Liza (Mossdeep), Juan (Sootopolis).
+- [12:26, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: DUSCLOPS:69 DUSCLOPS:68 GENGAR:67 CURSOLA:68 BANETTE:69 MIMIKYU_DISGUISED:66. Theirs: JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [12:28, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [12:28, 8 badges, FortreeCity_Gym] [12:40, FortreeCity_Gym] Winona rematch won (auto). Next: Tate&Liza (Mossdeep), then Juan (Sootopolis), then Victory Road.
+- [12:34, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: DUSCLOPS:70 DUSCLOPS:69 GENGAR:68 CURSOLA:69 BANETTE:69 MIMIKYU_DISGUISED:66. Theirs: CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [12:35, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [12:36, 8 badges, MossdeepCity_Gym] [12:50, MossdeepCity_Gym] Tate&Liza rematch won (auto). Only Juan (Sootopolis) left, then Victory Road from Ever Grande. Gengar/Banette took big hits from wild Spiritomb Lv61 (Shadow Ball ~140 dmg on Banette) - watch HP.
+- [12:37, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: DUSCLOPS:70 DUSCLOPS:70 GENGAR:68 CURSOLA:69 BANETTE:70 MIMIKYU_DISGUISED:67. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [12:40, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [12:41, 8 badges, SootopolisCity_PokemonCenter_1F] [12:41, 8 badges, SootopolisCity] Juan rematch won. All 8 rematches done. Next: heal, buy Revives at League hall, then Victory Road -> Ever Grande -> Pokemon League. Dusclops#1 and Banette were fainted after Juan; healing now.
+- [12:54, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [13:13, 8 badges, EverGrandeCity_PokemonLeague_1F] [13:20, EverGrandeCity_PokemonLeague_1F] Reached League hall, healed, bought 3 Revive (have ~6 total). Victory Road cleared (Wally, Hope, Samuel, Shannon etc). Brendan/May Ever Grande rival battle won. Next: Elite Four. Party: Dusclops x2 (L73), Gengar L72, Cursola L73, Banette L73, Mimikyu L70. Note: Mart in Mossdeep was nearest 'Mart' target.
+- [13:13, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: DUSCLOPS:74 GENGAR:72 CURSOLA:74 MIMIKYU_DISGUISED:70 BANETTE:74 DUSCLOPS:73. Theirs: MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [13:16, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:17, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: DUSCLOPS:74 GENGAR:73 CURSOLA:74 MIMIKYU_DISGUISED:71 BANETTE:74 DUSCLOPS:74. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [13:21, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:21, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: DUSCLOPS:74 GENGAR:73 CURSOLA:75 MIMIKYU_DISGUISED:72 BANETTE:74 DUSCLOPS:74. Theirs: DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [13:26, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:26, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: DUSCLOPS:74 GENGAR:74 CURSOLA:75 MIMIKYU_DISGUISED:72 BANETTE:75 DUSCLOPS:75. Theirs: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70.
+- [13:30, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:30, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: DUSCLOPS:74 GENGAR:74 CURSOLA:75 MIMIKYU_DISGUISED:73 BANETTE:76 DUSCLOPS:76. Theirs: WAILORD:66 TENTACRUEL:66 LUDICOLO:67 WHISCASH:68 MILOTIC:69 GYARADOS:72.
+- [13:34, 8 badges, EverGrandeCity_HallOfFame] [13:40] Hall of Fame reached. Champion Wallace beaten with auto (Wailord, Tentacruel, Ludicolo, Whiscash, Milotic, Gyarados). All 4 Elite Four won (Sidney, Phoebe, Glacia, Drake) on Dusclops/Gengar/Cursola/Mimikyu/Banette/Dusclops ~L74-76. Credits finished; game now at title screen.

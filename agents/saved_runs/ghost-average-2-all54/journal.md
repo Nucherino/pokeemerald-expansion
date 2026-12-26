@@ -82,3 +82,9 @@
 - [11:11, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [11:11, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: BRAMBLEGHAST:57 DUSCLOPS:62 HOUNDSTONE:58 BANETTE:66 TREVENANT:57 NOCTOWL:59.
 - [11:11, 8 badges, SootopolisCity_Gym_1F] [11:xx, 8 badges] Got RAIN BADGE from Juan (auto, 16 turns). Maxie/Archie/Wallace talked in Sootopolis; HM07 Waterfall from Wallace. Team: Banette L66, Dusclops L62, Houndstone L58, Brambleghast L57, Trevenant L57, Noctowl L59. Only Master Balls left. Healing at Sootopolis PC next.
+- [11:17, 8 badges, SootopolisCity_PokemonCenter_1F] Beat Spectrier (legend 1 of 3 for Victory Road) at CaveOfOrigin_B1F, Banette Shadow Ball one-shot. Next: find remaining 2 legendaries (check LEGENDS entry in quest log), then re-beat 4 gym leaders. Team: Banette L67, Dusclops L63, Houndstone L59, Brambleghast L59, Trevenant L58, Noctowl L60. MASTER_BALL x3.
+- [11:37, 8 badges, TerraCave_End] Legend 2 of 3: Marshadow (TerraCave_End, after Maxie boss). Next: Route119_WeatherInstitute_2F WeatherScientist for a storm -> MarineCave (sea dark patch, dive). Then re-beat 4 gym leaders. Note: go() pathing around Route118 loops; fly to Fallarbor then go works.
+- [12:12, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: NOCTOWL:64 DUSCLOPS:66 HOUNDSTONE:62 TREVENANT:61 BRAMBLEGHAST:62 BANETTE:70. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [12:15, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [12:19, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: BRAMBLEGHAST:63 DUSCLOPS:66 HOUNDSTONE:63 TREVENANT:62 NOCTOWL:64 BANETTE:70. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [12:24, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.

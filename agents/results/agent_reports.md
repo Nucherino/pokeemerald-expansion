@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 00:54
+# Agent reports, Dec 26 01:09
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -9,7 +9,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (9)
 
-### ghost-average-0-all54 (8 badges, playing)
+### ghost-average-0-all54 (8 badges, done)
 - **9:31 Route126**: Wild DHELMISE (Lv49, Ghost/Grass) on Route 126 knocked out a full-HP Palossand (156 HP, Ghost/Ground) in about one turn of battle, and the `catch` call sent the Dhelmise to faint before a Ball landed (two Balls thrown, then our Dusclops KO'd it). The Ghost team should not lose a fresh 156 HP Pokémon that fast; please check Dhelmise's move power or whether a wild Pokémon was supposed to be catchable here.
 
 ### ghost-average-1-all54 (8 badges, playing)
@@ -26,9 +26,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (22)
+## Reviews (24)
 
-### ghost-average-0-all54 (8 badges, playing)
+### ghost-average-0-all54 (8 badges, done)
 - **1:21 RustboroCity_Gym**: Stone Badge: Roxanne was beatable, but with a pure Ghost team the early game is grindy. Our attacks are weak (Astonish 30, Lick 30, Shadow Sneak 40) and the wild Pokémon on Route 104 are level 11, so once the team passes ~L17 training stalls. Trainer detours on the way to Rustboro also knocked out Gastly without warning, so I had to walk back to heal before the gym.
 - **1:53 DewfordTown_Gym**: Badge 2 (Knuckle, Brawly): Fighting-type gym is easy for a Ghost team since Normal and Fighting moves do nothing to Ghosts, so the fight felt like a trade of hits rather than a challenge. The Dewford route by Mr. Briney's boat is a nice touch. The Dark-type rival (May) was the real danger: Dark is double damage on Ghost and Gastly fainted in one short fight, so a pure Ghost team needs more training and a second look at the rival's counters. Story is clear: Devon parts, Pokenav, letter to Steven in Granite Cave.
 - **2:35 MauvilleCity_Gym**: Badge 3 (Dynamo, Wattson) on a pure Ghost team: the gym is a fun gimmick with the rigged doors and Wattson's jokes, and Ghost types were fine against his Electric team. Story beats (Wally, rival, Morty's Shadow Ball TM) gave good momentum. Ghost-only team has a long stretch of few good Normal-immune matchups, but it was playable; it felt a bit grindy on Route 110 without Exp Share-level levelling. Game is pacing well.
@@ -37,6 +37,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:28 FortreeCity_Gym**: 8/10 The Ghost monotype is fun: Dusclops and Gengar feel strong, and Shadow Ball, Hex and Dark moves carry the middle of the game. The Winona fight was tense: Ghost moves do nothing to Normal/Flying types like Chatot and Swablu, so I had to switch to Cursola's Rock Power Gem and Dark moves, which made me think about the team instead of spamming. The May rematch on Route 119 felt like a real challenge. The team felt powerful but narrow against bosses who resist Ghost, so the monotype is clever but punishing. The Exp Share keeps levels flowing well.
 - **8:18 MossdeepCity_Gym**: 8/10. Being all-Ghost makes the run feel distinct: Dusclops, Banette, Cofagrigus, Gengar and Cursola all hit hard with Shadow Ball and Hex, and the twins' gym (Psychic types) fell to Ghost moves cleanly. Route trips between gyms felt long, and the monotype rule means Normal and Flying types (Chatot, Swablu, Swellow) are dead weight for this team, so the middle of the run asks you to rely on a few members. The team still felt powerful against bosses; Tate and Liza's Lunatone and Medicham were a fair fight. The Mimikyu guardian message at Granite Cave reads like a nice hook for the next stretch.
 - **10:39 SootopolisCity_Gym_1F**: 8/10 for the Juan badge: the Ghost-only run is a fun theme, and the Sky Pillar trials, Mt Pyre and Seafloor Cavern gave varied goals. Sootopolis gym was straightforward with Mimikyu and the Dusclops line. The Victory Road gate (3 legendaries plus 4 leader rematches) is a new, clear-looking requirement, but the log has to say well where each legendary is. Giratina Altered at Sky Pillar top fled without battle when I approached it, which made the legend hunt confusing.
+- **13:34 EverGrandeCity_HallOfFame**: 8/10 for the run as a whole: the Ghost monotype makes the late game feel strong and distinct, with Dusclops, Banette and Gengar carrying the Elite Four and Champion without much trouble. The Elite Four and Champion fights are straightforward once the team reaches level 74-76, so the final stretch is more a formality than a challenge. Victory Road's wild Spiritomb (Lv61) hits hard enough to need watching on Banette and Gengar, which felt fair. The Hall of Fame and credits sequence run smoothly and reward the trip.
+- **13:35 LittlerootTown_BrendansHouse_2F**: 6/10. The Monotype ghost concept carried the run: Dusclops, Gengar, Cursola, Mimikyu and Banette made a coherent team, and the Elite Four and Champion Wallace fell with little risk at ~L74-76. The best part was the sense of a finished journey, from Victory Road through the League to the Hall of Fame. The worst part was how easy the endgame felt: the team outleveled the League with no real tension, so the final fights read as a formality. Team power felt high throughout; the strong bosses were never a real threat to a team this far ahead, so a higher level curve or tougher Elite Four would add stakes.
 
 ### ghost-average-1-all54 (8 badges, playing)
 - **0:47 RustboroCity_Gym**: Score 4. Roxanne's gym felt fair and the Stone Badge was a nice moment, and the ghost-type plan of Shuppet and Duskull finishing fights is fun. The early grind was slow: losing to the Rustboro trainer Tommy at level 11-13 cost a lot of time. Ghost vs Normal means Norman's gym is a dead end for now, which is a sharp bottleneck for a monotype run. Ghost/Fire Litwick falls off fast against rock and water, so I'll need a bit more levelling before the next gym.
@@ -58,7 +60,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (7)
 
-### ghost-average-0-all54 (8 badges, playing)
+### ghost-average-0-all54 (8 badges, done)
 - **4:36 LavaridgeTown_Mart**: Lavaridge Mart: the stock is shown as one long run-on text line (GREAT_BALL ¥600, SUPER_POTION ¥700, ...) with raw item codes in capitals and no in-game list window, so it is hard to scan prices. Change: show the clerk's stock in a bordered list with item names in normal case, one price per row and the player's money at the top. The rest of the Mart screens look clean in white cards.
 - **6:28 FortreeCity_Gym**: Start menu: the Trainer Card entry is labelled "Aaa" (the player's name) instead of "TRAINER" or "CARD", so a player cannot tell what it opens. Change: label the entry "TRAINER" (or show the card's icon). The card itself is clear: white card, dark text, badges in a row, and the Trainer Card opens cleanly.
 - **8:18 MossdeepCity_Gym**: START menu: the menu is readable, but the QUESTS hint sits in a separate box in the top-left corner with a tiny SELECT label, so it is easy to miss that it exists. I would show it as a labelled entry in the main list (with the Pokédex, Pokémon, Bag, Pokénav, Aaa, Save, Option entries) and drop the floating box. Otherwise the white cards and dark text read well.
@@ -71,9 +73,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:57 DewfordTown_Gym**: Start menu: the QUESTS entry is only reachable by pressing SELECT, and the hint shows just as a small box at the top-left ("SELECT) QUESTS") that is easy to miss. Add a QUESTS line to the Start menu itself, or make the quest log reachable from the bag or Pokénav, so the current goal is one glance away.
 - **4:53 LavaridgeTown_PokemonCenter_1F**: PC main menu (Aaa's PC): after choosing Aaa's PC the menu shows only ITEM STORAGE, MAILBOX, TURN OFF, with no Pokémon Storage entry, so the boxes can't be reached from the PC itself. The change: list POKéMON STORAGE first, as in the standard PC, and keep the box names and counts visible. The box list dialogue also says to use another route, which is confusing to a player.
 
-## Lost, and asked for help (19)
+## Lost, and asked for help (20)
 
-### ghost-average-0-all54 (8 badges, playing)
+### ghost-average-0-all54 (8 badges, done)
 - **2:06 SlateportCity_OceanicMuseum_1F**: Quest says bring Devon's Goods to CAPT. STERN in Slateport's Oceanic Museum, but he is not on either museum floor, harbor, or outside; where is he?
 - **3:22 Route112**: Two Magma grunts at Route 112 (26,30) before the cable car will not battle or let me pass; they say the rest of the crew went to Fallarbor for a meteorite. Going to Lavaridge says come back after Team Magma at Meteor Falls. How do I get past?
 - **8:35 Underwater_SeafloorCavern**: Inside Underwater_SeafloorCavern after diving from Route 128 there is only a small pool room with a submarine hull and four 'Brendan' sprites at the top; the way north is blocked ('something blocks the next one'). Unclear what unlocks it.
@@ -97,4 +99,5 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:08 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern after diving on Route 128, the room is a tiny enclosed pool with four submarine-hull sprites and one door back to Route 128; no way forward to Archie is visible.
 - **11:12 SootopolisCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokemon faced ("Legends faced 0 of 3") and 4 gym leaders rematched; where are the legendaries to face in this hack, and how do I get to Victory Road?
 - **11:17 SootopolisCity_PokemonCenter_1F**: The quest log says Victory Road opens after facing 3 legendary Pokémon and beating 4 gym leaders again; I have faced 1 (Spectrier in Cave of Origin B1F), but I don't know where the other two legendaries are or where the LEGENDS entry is.
+- **11:56 MauvilleCity_PokemonCenter_1F**: Where is the third legendary Pokémon for Victory Road (Legends faced 2 of 3)? I went into Marine Cave via dive from Route 105 but found only a dead-end underwater pocket with no legend.
 
