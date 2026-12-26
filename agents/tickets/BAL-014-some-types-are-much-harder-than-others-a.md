@@ -5,7 +5,7 @@ title: Some types are much harder than others at single early Gyms
 status: open
 needs_owner: yes
 size: normal
-seen: 30
+seen: 54
 found_by: balance lead
 evidence: agents/results/balance_all54.md, agents/results/bosses_all54.csv
 tokens: 0
@@ -21,3 +21,4 @@ None of these options was simulated or played. Numbers: agents/results/balance_a
 
 ## Log
 - Balance round on all54: filed from the digest. Nothing built.
+- Round 2 (r2x54), agents/results/balance_r2x54.md: Both rounds, Gym pairs lost 6/6: Grass at Winona, Ice at Norman; 5/6: Dark and Fairy at Winona, Dragon and Ice at Flannery, Fire at Roxanne, Fire, Grass and Steel at Brawly. Chance alone would give 2 or 3 such pairs, there are 10. Ground at Brawly and Poison at Roxanne are now 4/6. Recommendation: option B for these pairs, the two 6/6 first. Whether each already has four levels of relief was not checked.

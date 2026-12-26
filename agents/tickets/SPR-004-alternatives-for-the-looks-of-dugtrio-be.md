@@ -5,7 +5,7 @@ title: Alternatives for the looks of Dugtrio, Beartic, Dusclops, Mightyena
 status: open
 needs_owner: yes
 size: normal
-seen: 1
+seen: 2
 found_by: sprites lead
 evidence: album54/ground/back-01 #3, ice/back-01 #4, ghost/back-01 #7, dark/back-01 #4
 tokens: 262556
@@ -39,3 +39,4 @@ Draw, for each Pokemon, the picture now and two or three alternatives at four ti
 - Beartic: A (best) deep blue shadow planes and white edge; B cyan beard and ice crest; C whiter fur, blue outline.
 - Dusclops: A violet-grey; B (best) glowing pink seams; C lit right side, near-black gaps.
 - Mightyena: A blue-grey back fur; B (best) silver back coat under the black mane; C A plus red eye and muzzle.
+- Round r2x54 (48 games, 16 types): used again, trainer battles (round 1 in brackets): Dugtrio 486 (1070), 1 final team; Beartic 585 (766), 3; Dusclops 704 (731), 2; Mightyena 627 (852), 2. No player review names any of them for their looks.

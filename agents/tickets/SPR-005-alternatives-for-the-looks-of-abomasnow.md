@@ -5,7 +5,7 @@ title: Alternatives for the looks of Abomasnow, Cyclizar, Goodra, Granbull
 status: open
 needs_owner: yes
 size: normal
-seen: 1
+seen: 2
 found_by: sprites lead
 evidence: album54/ice/back-01 #6, dragon/back-01 #2, dragon/back-01 #6, fairy/back-01 #5
 tokens: 0
@@ -39,3 +39,4 @@ Draw, for each Pokemon, the picture now and two or three alternatives at four ti
 - Goodra: A (best) deep violet shadows, pink-white lights; B purple belly and horn tips, three green marks; C gloss.
 - Granbull: A pink-magenta; B (best) magenta with gold collar (studs on the back only, the front is recoloured gold);
   C darker shadow side and ear insides.
+- Round r2x54: used again, trainer battles (round 1 in brackets): Abomasnow 489 (407), 3 final teams; Cyclizar 517 (693), 1; Goodra 214 (435), 2; Granbull 466 (719), 2. No player review names any of them for their looks.

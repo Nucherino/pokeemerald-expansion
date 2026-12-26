@@ -5,7 +5,7 @@ title: Lost boss fights give no hint what to bring
 status: open
 needs_owner: yes
 size: normal
-seen: 24
+seen: 46
 found_by: text lead
 evidence: 24 games; Gyms and rival; the 54 games' reviews ('repeated losses... no hint')
 tokens: 0
@@ -24,3 +24,6 @@ C) Only after a loss to a Leader, one line from the nurse, e.g.
 Recommended: A now (cheap, gives nothing away), C if losses still hurt. The rival's and League's hints are not covered.
 
 ## Log
+- text lead, round 2 (r2x54, 48 games): 22 games more. 13 asked how to beat a boss or what to bring (13 in round 1's
+  same 48 runs); 12 reviews ask for a warning or a hint around a boss (some name Flannery, Norman, May or a Rock Gym).
+  No change to the options.

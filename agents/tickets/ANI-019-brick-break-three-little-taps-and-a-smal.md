@@ -1,0 +1,24 @@
+---
+id: ANI-019
+team: animation
+title: Brick Break: three little taps and a small grey fist in a long dim
+status: open
+needs_owner: yes
+size: normal
+seen: 22
+found_by: animation-lead
+evidence: moves_all54.md: Brick Break 62 in 11 games; moves_r2x54.md: 78 in 11; sheet: uv run tests/play/anim_sheet.py "Brick Break"
+tokens: 25135
+---
+
+## What
+Frames are those of the sheet at normal speed, Dragonite attacking Ampharos; frame 0 is the move's announcement. 140 uses in both rounds. 303 frames; `gBattleAnimMove_BrickBreak` (the plain version, no screen to break). Two small sparks (132, 164) with dead time round them (140 to 156), the screen dims (184 to 216), a small grey fist shows for a moment (220 to 228), the screen comes back. No shake, nothing breaks, the fist is easy to miss.
+
+## Proposed change
+Pick one.
+A. A large chop from above, a white flash, hit splash and platform shake; rock or shard fragments fly off.
+B. Faster: two hits with splashes and shakes, no long dim, about 2 s shorter in all.
+
+Show each alternative to the owner as a sheet and GIF next to today's (`uv run tests/play/anim_sheet.py MOVE`, both sides). Script only (`app/data/battle_anim_scripts.s`), no new art, sounds or C code; end every blend and background as it started. Nothing is changed in the game before the owner picks.
+
+## Log

@@ -5,7 +5,7 @@ title: Night Slash and Air Slash: a tiny claw mark in a long fade
 status: open
 needs_owner: yes
 size: normal
-seen: 16
+seen: 31
 found_by: animation lead
 evidence: moves_all54.md: Night Slash 86 uses in 4 games, Air Slash 81 in 16; sheet: uv run tests/play/anim_sheet.py "Night Slash" "Air Slash"
 tokens: 0
@@ -22,3 +22,4 @@ Air Slash A: half the fade time, three crescent blades (`gAirWaveCrescentSpriteT
 Show each alternative to the owner as a sheet and GIF next to today's (`uv run tests/play/anim_sheet.py MOVE`, both sides). Script only (`app/data/battle_anim_scripts.s`), no new art, sounds or C code; end every blend and background as it started. Nothing is changed in the game before the owner picks.
 
 ## Log
+- Round 2 (r2x54): Night Slash 26 uses in 3 games, Air Slash 84 in 15.

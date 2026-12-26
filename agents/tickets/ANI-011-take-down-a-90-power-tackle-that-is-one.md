@@ -5,7 +5,7 @@ title: Take Down: a 90-power tackle that is one small star
 status: open
 needs_owner: yes
 size: normal
-seen: 13
+seen: 22
 found_by: animation lead
 evidence: moves_all54.md: 94 uses in 13 games; sheet: uv run tests/play/anim_sheet.py "Take Down"
 tokens: 0
@@ -23,3 +23,4 @@ C. Faster only: half the wind-up, a big splash and a 10-pixel shake at contact.
 Show each alternative to the owner as a sheet and GIF next to today's (`uv run tests/play/anim_sheet.py MOVE`, both sides). Script only (`app/data/battle_anim_scripts.s`), no new art, sounds or C code; end every blend and background as it started. Nothing is changed in the game before the owner picks.
 
 ## Log
+- Round 2 (r2x54): 27 uses in 9 games.

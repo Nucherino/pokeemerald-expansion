@@ -5,7 +5,7 @@ title: Pokedex list: mostly '----------' rows, the type's own kinds are hard to 
 status: open
 needs_owner: yes
 size: normal
-seen: 5
+seen: 12
 found_by: ui lead
 evidence: agents/results/agent_reports.md 'Screens and menus' (fairy-0, fairy-1, fighting-2, flying-0, steel-1); screens.py dex-list-1.png
 tokens: 0
@@ -24,3 +24,5 @@ Three options to draw: (A) a small dot or chip in the type's colour on the rows 
   shows all; the footer has to be closed up to fit 'L ALL' beside R DEXNAV, and L pages the list when the button mode
   is LR, so the key needs a choice. C: the header's lower edge becomes a 42/155 bar. Suggested: A, cheap and visible;
   B answers more but is a much bigger change. Guess: A small, B hard, C small.
+- Dec 26, round 2 (48 games): 7 games more. "in a monotype run it takes a lot of scrolling to find the Fairy species you
+  need" (fairy-2). Nobody named the type-coloured numbers.

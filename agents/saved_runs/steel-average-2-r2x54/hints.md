@@ -1,0 +1,7 @@
+- [7:56, 7 badges, SeafloorCavern_Room5] In Seafloor Cavern (rooms 1-7 explored, boulders and grunts beaten), I cannot find Archie or the way to the deep room where Kyogre is; the quest log only says dive to Seafloor Cavern.
+- [8:30, 7 badges, NewMauville_Entrance] New Mauville's entrance door is locked and the quest log says Aggron is waiting in NewMauville_Inside for the Sky Pillar trials; I don't know how to get in.
+- [9:35, 8 badges, Route134] Route 134 dark patch for DIVE to open Desert Ruins (quest says: At sea, DIVE at the dark patch); where exactly is it?
+- [10:03, 8 badges, Route111] Desert Ruins door on Route 111 (29,87) won't open; the tile above me is blocked with 'something blocks the next one' and interact does nothing. Need to reach Regirock.
+- [10:05, 8 badges, Route120] Route 111 Desert Ruins door and Route 120 Ancient Tomb door are both blocked ('something blocks the next one'). The quest says what opens the ruins is under the sea on Route 134 (Sealed Chamber). What must I do there to open the ruins?
+- [10:14, 8 badges, Route111] Desert Ruins door on Route 111 (29,87) does not open; quest says what opens the ruins is under the sea, DIVE on Route 134. I was in Underwater_SealedChamber but did not find the item or the way to open the door.
+- [10:25, 8 badges, Route111] Desert Ruins door on Route 111 (29,87) won't open: stepping up from the tile below says something blocks the way, and A does nothing. Regirock is needed for Victory Road.

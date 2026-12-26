@@ -1,0 +1,6 @@
+- [8:19, 7 badges, SeafloorCavern_Room7] In Seafloor Cavern (Team Aqua hideout under the sea), the quest log still says to dive on Route 128, and I can't find Archie / Kyogre; which room holds the Archie/Kyogre fight and how do I reach it?
+- [8:45, 7 badges, Route110] Jasmine says the Aggron guardian is at New Mauville on Route 110, but the New Mauville entrance door inside is locked ('The door is locked') and I cannot find the Aggron.
+- [9:22, 7 badges, SootopolisCity_PokemonCenter_1F] After Sky Pillar top, Dialga appeared and vanished with 'The storm is not over. Go back to Sootopolis City.' What is the next story step, and where do I go for badge 8?
+- [9:36, 8 badges, CaveOfOrigin_1F] Cave of Origin legendary: where does the legendary sleep in Cave of Origin (Sootopolis)? B1F and 1F have no visible legendary or stairs down; the quest log says one rests there.
+- [9:53, 8 badges, Route134] Route 134: where is the dark patch in the sea to DIVE, to open the sealed Desert Ruins (quest says DIVE at the dark patch on Route 134)?
+- [10:04, 8 badges, MarineCave_End] Marine Cave legend: where is the sleeping legendary in MarineCave_End; the lake there is blocked to walking/surf, and the quest says dive at the dark patch at sea.

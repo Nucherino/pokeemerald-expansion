@@ -5,7 +5,7 @@ title: Alternatives for the looks of Roggenrola, Arbok, Poliwhirl, Dubwool
 status: open
 needs_owner: yes
 size: normal
-seen: 1
+seen: 2
 found_by: sprites lead
 evidence: album54/rock/back-01 #2, poison/back-01 #4, app/graphics/pokemon/poliwhirl/back.png, normal/back-01 #6
 tokens: 0
@@ -41,3 +41,4 @@ Draw, for each Pokemon, the picture now and two or three alternatives at four ti
   behind it read as a third glove.
 - Dubwool: A (best) clean white fleece (the back's dark patches become shade; the front keeps its own); B black
   patches, red-brown horns; C warm cream.
+- Round r2x54: used again, trainer battles (round 1 in brackets): Arbok 961 (710), 3 final teams; Roggenrola 523 (822), 0; Poliwhirl 269 (673), 0; Dubwool not yet seen (Normal is not collected). No player review names any of them for their looks.

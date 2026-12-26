@@ -5,7 +5,7 @@ title: Town map: nothing shows where to go next, and your own spot is easy to mi
 status: open
 needs_owner: yes
 size: normal
-seen: 6
+seen: 12
 found_by: ui lead
 evidence: agents/results/agent_reports.md 'Screens and menus' (bug-1, dark-2, fairy-1, fighting-2, ice-1, normal-2); screens.py navmap (PokeNav full view)
 tokens: 0
@@ -23,3 +23,5 @@ Three options to draw: (A) a blinking mark on the next Gym or goal town; (B) a b
   Both marks are meant to blink. The goal shown is an example for 2 Badges, taken from the Badge count as the quest
   log's Next Step is. Zoomed view and Fly map not mocked. Suggested: C, it answers both complaints. Guess: A normal,
   B small, C normal.
+- Dec 26, round 2 (48 games): 6 games more asked for the next goal or their own spot. "nothing on the map says where the
+  next goal is" (dragon-2). The wish for a key to the marks is UI-024.

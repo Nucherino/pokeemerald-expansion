@@ -322,21 +322,21 @@ Per type: each species with the number of trainer battles it stood in the party 
 | species | trainer battles | final teams |
 |---|---|---|
 | PAWNIARD | 534 | 0 |
-| KINGAMBIT | 318 | 3 |
-| BRONZONG | 281 | 2 |
+| KINGAMBIT | 471 | 3 |
+| BRONZONG | 332 | 2 |
 | DUGTRIO_ALOLA | 275 | 1 |
 | TOGEDEMARU | 228 | 2 |
+| SKARMORY | 202 | 1 |
 | MAGNETON | 200 | 1 |
 | BRONZOR | 184 | 0 |
 | PERRSERKER | 163 | 1 |
 | BISHARP | 153 | 0 |
-| SKARMORY | 151 | 1 |
 | KLINKLANG | 149 | 1 |
 | AGGRON | 147 | 1 |
+| DOUBLADE | 139 | 1 |
 | ARON | 126 | 0 |
 | TINKATON | 115 | 1 |
 | LAIRON | 109 | 0 |
-| KLINK | 103 | 0 |
 
 ## water
 
