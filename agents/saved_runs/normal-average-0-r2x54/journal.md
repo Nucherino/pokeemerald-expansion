@@ -71,3 +71,11 @@
 - [8:12, 7 badges, SeafloorCavern_Room5] (auto) Boulders in SeafloorCavern_Room5 were in the way and the tool took them off the map (the pushes are not played).
 - [8:13, 7 badges, SeafloorCavern_Room4] (auto) Caught: GREEDENT:48. Party: SNORLAX:52 EXPLOUD:49 OINKOLOGNE_F:49 DUBWOOL:50 STARAPTOR:51 LOPUNNY:50.
 - [8:14, 7 badges, SeafloorCavern_Room2] (auto) Caught: PORYGON:48. Party: SNORLAX:52 EXPLOUD:50 OINKOLOGNE_F:49 DUBWOOL:50 STARAPTOR:51 LOPUNNY:50.
+- [8:45, 7 badges, SootopolisCity_PokemonCenter_1F] [8:45, 7 badges, SootopolisCity_PokemonCenter_1F] Took over at Seafloor cavern: Archie fled (Kyogre story). Rayquaza cutscene on Route 126. Healed in Sootopolis. Party: Snorlax L54, Exploud L52, Oinkologne L51, Dubwool L52, Staraptor L52, Lopunny L52. Next: find Wallace in Cave of Origin (Sootopolis).
+- [8:50, 7 badges, CaveOfOrigin_B1F] [8:50, 7 badges, CaveOfOrigin_B1F] Steven led to Cave of Origin; Wallace says Sky Pillar needs 3 trials. Trial 1 (Regi-style guardian) passed. Next: Kangaskhan guardian on Route 120 (go to "guardian"). Party: Snorlax L54, Exploud L52, Oinkologne L51, Dubwool L52, Staraptor L52, Lopunny L52. Bag: many Hyper/Super Potions, Max Revive.
+- [8:55, 7 badges, Route120] (auto) Caught: ZANGOOSE:49. Party: SNORLAX:54 EXPLOUD:52 OINKOLOGNE_F:52 DUBWOOL:52 LOPUNNY:53 STARAPTOR:53.
+- [9:21, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: SNORLAX:56 EXPLOUD:54 OINKOLOGNE_F:53 DUBWOOL:54 LOPUNNY:54 STARAPTOR:54. Theirs: CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58.
+- [9:25, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:25, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: SNORLAX:56 EXPLOUD:55 OINKOLOGNE_F:54 DUBWOOL:54 LOPUNNY:55 STARAPTOR:55.
+- [9:26, 8 badges, SootopolisCity_PokemonCenter_1F] Took Juan's Rain Badge (8 badges). Got HM07 Waterfall, TM95 Hydro Pump. Now need 3 legendary encounters (Sky Pillar/Cave of Origin trials, Kangaskhan guardian on Route 120 etc.) plus rematches with 4 gym leaders to open Victory Road. Healed in Sootopolis.
+- [9:35, 8 badges, CaveOfOrigin_1F] (auto) Caught: CHANSEY:54. Party: LOPUNNY:57 EXPLOUD:56 OINKOLOGNE_F:55 DUBWOOL:56 STARAPTOR:56 SNORLAX:58.

@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 10:48
+# Agent reports, Dec 26 11:03
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -9,7 +9,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (6)
 
-### normal-average-0-r2x54 (7 badges, playing)
+### normal-average-0-r2x54 (8 badges, playing)
 - **4:08 PetalburgCity_PokemonCenter_1F**: Training on Route 104 gives very few battles per call; the train tool stops every 1-2 battles (lead under half HP, or a report of Loudred going 103 -> 0 HP with no battle shown). Also, the wild Route 104 Dubwool was L29 and hit hard, so grinding to L35 is slow.
 
 ### normal-average-1-r2x54 (7 badges, playing)
@@ -17,15 +17,15 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **2:30 Route117**: Furfrou guardian on Route 117: the trial said 'TRIAL PASSED! (1 of 3)' and gave a Master Ball and Silk Scarf, but the guardian was just a normal catchable wild battle; the '1 of 3' wording suggests more trials that were not explained. Also the Furfrou Odor Sleuth lines were fine. Route 117's trainer gauntlet gave a good chain of XP.
 - **7:36 SkyPillar_Top**: Sky Pillar top: an ARCEUS (Normal) appeared at (14,7). Walking up to it and interacting said "The awakened ARCEUS set off…" and it vanished with no battle, and no way to reach it afterwards (top area is an open maze, no tall grass). Unclear if it's meant to be a scripted encounter that comes back later; for a Normal-type run it's a key catch, so a clear battle or catch prompt would help.
 
-### normal-average-2-r2x54 (7 badges, playing)
+### normal-average-2-r2x54 (8 badges, playing)
 - **0:46 PetalburgCity_PokemonCenter_1F**: Lost to trainer JOSH (Geodude L11) on Route 104 with Teddiursa L13 (after a string of wins). Normal monotype has no answer to Rock types (Normal hits Rock for half damage, and Teddiursa's Lick is Ghost-typed here), so the trainers with Geodude are a wall. Would like more Normal-type moves early or a clearer warning about Rock-type trainers.
 - **2:31 SlateportCity_PokemonCenter_1F**: Rival May's Route 110 battle came up while walking to Wattson's gym after a healed Slateport centre; the 'auto' policy lost (Mudkip-line rival Machop/Makuhita/Lucario vs my Normal team, Buneary was paralysed). No warning in the game that this was a hard rival fight; a heads-up or a chance to heal before it would help.
 
 ## Ideas (0)
 
-## Reviews (17)
+## Reviews (18)
 
-### normal-average-0-r2x54 (7 badges, playing)
+### normal-average-0-r2x54 (8 badges, playing)
 - **0:45 RustboroCity_Gym**: 8/10: a Normal-only run is charming, and the Stone Badge fight was a satisfying climb. Roxanne's Rock types resist Normal moves, so Pound and Tackle did half damage; finding Bite (Dark is neutral vs Rock) was the fun puzzle. The Exp Share levelled the whole team, and the Route 104 trainers and wild catches felt rewarding. A Normal team has few answers to Rock and Bug, so it felt less powerful than the boss was tough, and it needed more levels than the early route gives.
 - **2:12 DewfordTown_Gym**: 8/10. Beating Brawly with Staravia was satisfying: Normal types hitting Fighting types is a real puzzle, and Wing Attack (Flying) made the fight fair. The Exp. Share keeps the whole team levelling, which makes the party feel strong. Losing to Brawly twice before, mostly to Machop's Low Sweep and Fake Out, felt more like a sign I should have had a Flying or Ghost option sooner than a fair test. Monotype Normal means the stretch between badges is thin on answers to Fighting, so the team only felt powerful once a Flying-type came along.
 - **2:50 MauvilleCity_PokemonCenter_1F**: 8/10 so far (Knuckle and Dynamo badges). The monotype Normal idea is fun, and Staravia's Flying typing as a counter to Fighting was a satisfying find. Fights against Brawly and rival May were hard on a Normal team, since Fighting moves hit us twice as hard, which is a good challenge. Wattson's Mauville gym puzzles and rigged doors were a nice touch, though the Normal team's double-battle trainers hit the team hard without much warning. Auto-battle left Buneary and Loudred fainted each time, so I needed a Pokémon Center run after every trainer.
@@ -42,15 +42,16 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:53 FortreeCity_Gym**: 8/10 (Sixth badge, Feather, Winona). The Normal-type run feels fun: Dubwool, Stoutland and Swellow carry the fights, and the Gym leaders' teams are varied enough to make you think. Winona's team was hard though: four of my six fainted in one 34-turn auto battle, so the Flying-type Gym needed more levels or healing than the earlier Gyms. The team felt powerful against bosses but only just, and I had to rely on a Pokémon Center trip before the fight to be safe.
 - **6:16 MossdeepCity_Gym**: 8/10 for the Mind Badge gym: the twin Tate & Liza double battle is fun, and the Trick-House-style maze with trainers is a nice change, though the many trainers make it a long grind. Dark moves (Crunch, Sucker Punch) carried the psychic types, and auto play worked well. Our Normal team felt strong against the leaders, but Normal moves are weak against Steel and Psychic types, so we leaned on Swellow and Stoutland. Walking the gym maze with `go` timed out several times, so the trip took many calls.
 
-### normal-average-2-r2x54 (7 badges, playing)
+### normal-average-2-r2x54 (8 badges, playing)
 - **2:07 DewfordTown_Gym**: 8/10 - The Normal-only team is fun to build, and Normal is neutral against Fighting, so Brawly's gym felt like a real challenge but winnable. Brawly's gym is a long gauntlet of five trainers before the leader, and my party was worn down to nearly nothing before he came out, so a closer healing spot or a heads-up would help. Mr. Briney's sailing scene and the POKéNAV call are charming.
 - **4:02 LavaridgeTown_Gym_1F**: 8/10. Since Mauville the stretch has been fun: Wattson's gym went smoothly, and Flannery was a real fight, lost once on auto and won on turn-by-turn play with Ursaring's Slash. Normal types feel decent against Fire bosses since our moves are neutral and Ursaring/Dubwool carry the hits, though the Heat Badge's obey-up-to-L50 rule makes the team feel strong. Flannery's dialogue about trying too hard was a nice touch. The dull part was grinding back up to the gym level after a loss, and Torkoal's sun made each turn feel slower.
 - **4:12 PetalburgCity_WallysHouse**: 8/10. Getting to five badges feels rewarding: the gyms are readable, the Flannery loss was a fair lesson to grind rather than a cheap wall, and the Norman fight with a Normal-only team felt like a real test. Grinding a few levels on wild Pokémon was the only dull stretch, and the Pokémon I could pick from were enough to be fun, though a Normal-only team gets tight against Fire and Steel-type bosses. Story bits like Wally's family and the Surf HM handover feel warm and rewarding.
 - **7:23 MossdeepCity_Gym**: 8/10. The Tate & Liza double battle was the high point: it took four tries and real thinking about Solrock's Levitate (my Ground move did nothing) and Rock's resistance to Normal, so it felt like a puzzle, not just a stat check. The stretch dragged a little with repeated reloads of the same fight and no clear hint about what beats Psychic/Rock in a Normal-only team. Ursaring at Lv54 and a low-HP Dubwool's Reversal carried the win, so the team felt powerful enough once I found the right moves.
+- **8:49 SootopolisCity_Gym_1F**: 8/10. The Normal-only concept holds up: Ursaring, Kangaskhan, Lopunny and Dubwool give the team real punch and personality, and the Wallace/Juan scenes (Sky Pillar, Waterfall gift, the Juan showpiece battle) feel like a payoff. The stretch dragged in places from backtracking between Mossdeep, Sootopolis, Route 117/120 and the guardian trials, and the story stop-and-go (Maxie/Archie talk, then a new requirement of three legendaries plus a gym leader vouching) felt like more hoops at the end. Juan's gym was the first real challenge: five of my six fainted under auto play even though the team was level 53-59, so the Water/Dark mix punished my Normal moves more than I expected. The team felt powerful overall, but it needs stronger attacks (Normal has few super-effective answers) to keep bosses from wearing it down.
 
-## Screens and menus (8)
+## Screens and menus (9)
 
-### normal-average-0-r2x54 (7 badges, playing)
+### normal-average-0-r2x54 (8 badges, playing)
 - **0:45 RustboroCity_Gym**: Quest log (START, SELECT): every entry carries a 'NEW' tag, so it is unclear which quests are actually new, and the tags never seem to clear. The list is also only five entries tall with a small text box below it, and the 'Open 5 / Done 0' counter is hard to read at a glance. Change: drop the NEW tag on entries once read, and show a clear checkmark or 'Done' marker per quest in the list.
 - **2:12 DewfordTown_Gym**: Start menu: there is no DexNav entry (the request asked for one), only POKéDEX, POKéMON, BAG, POKéNAV, the player's name "Aaa" (which opens the trainer card), SAVE, OPTION, and QUESTS hidden behind SELECT. The trainer card is labelled with the player's name, not what it is, so it is easy to misread. Change: label it TRAINER CARD, and show QUESTS as a visible menu entry with a one-line hint of the next step.
 - **4:28 PetalburgCity_WallysHouse**: Start menu: it opens with the cursor on SAVE (last used), so DOWN presses wrap in a way that is easy to misread; I opened a "Choose a POKéMON" screen by accident and had to back out of it. The PokéNav entry does not show its map directly; it would help to label the PokéNav line or add a MAP entry to the start menu, and a clear cursor start at the top.
@@ -61,15 +62,23 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:39 PetalburgCity_WallysHouse**: Gym-entrance check: `state` lists the Petalburg gym trainers as 'no way to them from this spot' while I stood outside, which is confusing; a plain 'inside the gym' hint would help. Not a serious problem.
 - **4:53 FortreeCity_Gym**: Battle fights report only the auto result ("Fainted: DUBWOOL, SWELLOW...") with no HP or turn-by-turn feedback, so it is hard to tell how close a battle was before the auto choice ends it. A short per-turn summary, or a warning when a party member drops under a third, would help decide whether to heal mid-Gym.
 
-### normal-average-2-r2x54 (7 badges, playing)
+### normal-average-2-r2x54 (8 badges, playing)
 - **4:02 LavaridgeTown_Gym_1F**: Move-learn prompt in battle: when a Pokémon wants a 5th move, the game switches to a move screen with no clear on-screen hint of which key does what (A replaces, B keeps the old set). Suggest a plain 'Replace this move? Yes / No' box showing the new move's power and type, like modern games.
+- **8:49 SootopolisCity_Gym_1F**: I did not open the START menu yet; the Pokémon summary and bag screens are dense text lists of moves with PP and type labels in small type. The clearest change would be showing each Pokémon's HP and the level-up progress in larger numbers on the party screen, plus marking effectiveness of moves against a foe. This is a suggestion from the battle stats, not a specific screen fault.
 
-## Lost, and asked for help (3)
+## Lost, and asked for help (8)
+
+### normal-average-0-r2x54 (8 badges, playing)
+- **8:46 Underwater_SootopolisCity**: Where is the Cave of Origin entrance to reach Wallace in Sootopolis? go can't find a path from Sootopolis City or the underwater Sootopolis area.
+- **8:49 SootopolisCity**: After the Rayquaza cutscene on Route 126, the quest says dive on Route 126 into Sootopolis City and find Wallace in the Cave of Origin. I surfaced in Sootopolis City but I am in the water with no land path to the Cave of Origin or Wallace.
+- **9:26 SootopolisCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokémon encounters (Legends faced 0 of 3) and 4 gym leader rematches; I don't know where the legends wait beyond the Cave of Origin trial and the Route 120 Kangaskhan guardian.
 
 ### normal-average-1-r2x54 (7 badges, playing)
 - **7:36 SkyPillar_Top**: Arceus appeared on Sky Pillar top and after I interacted it set off and vanished; how do I battle or catch it?
 
-### normal-average-2-r2x54 (7 badges, playing)
+### normal-average-2-r2x54 (8 badges, playing)
 - **1:53 Route104_MrBrineysHouse**: Where is Mr. Briney now so he sails me to Dewford Town? His boat sprite sits on water at Route 104 (12,54) and I cannot reach it; his cottage beach map has only an expert and Peeko.
 - **1:56 Route104_MrBrineysHouse**: In Route 104 Mr. Briney's cottage, the bald 'expert' NPC keeps wandering away and interact always hits the Wingull Peeko instead, so I can't start the ferry talk to Mr. Briney. What should I do?
+- **8:01 SeafloorCavern_Room6**: In Seafloor Cavern (Team Aqua/Archie), which room holds Archie and the way to the boss; the boulder and current rooms block the way and I cannot tell where to go.
+- **8:20 SootopolisCity_PokemonCenter_1F**: Sootopolis City: quest says find Wallace in the Cave of Origin, but go says no way to Cave of Origin from here on foot or by Surf. Which way do I take?
 

@@ -1,0 +1,3 @@
+- [8:46, 7 badges, Underwater_SootopolisCity] Where is the Cave of Origin entrance to reach Wallace in Sootopolis? go can't find a path from Sootopolis City or the underwater Sootopolis area.
+- [8:49, 7 badges, SootopolisCity] After the Rayquaza cutscene on Route 126, the quest says dive on Route 126 into Sootopolis City and find Wallace in the Cave of Origin. I surfaced in Sootopolis City but I am in the water with no land path to the Cave of Origin or Wallace.
+- [9:26, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokémon encounters (Legends faced 0 of 3) and 4 gym leader rematches; I don't know where the legends wait beyond the Cave of Origin trial and the Route 120 Kangaskhan guardian.

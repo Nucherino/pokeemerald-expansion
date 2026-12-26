@@ -14,6 +14,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 2 | 2.0 | 1.3 | 3.7 |
 | WINONA | 3 | 2 | 1.3 | -2.0 | 8.3 |
 | TATE_AND_LIZA | 3 | 2 | 2.0 | 1.0 | 4.7 |
+| JUAN | 3 | 2 | 1.0 | -0.5 | 11.0 |
 
 ## normal-average-0-r2x54
 
@@ -53,6 +54,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+0 above; before: 5 wild, 37 trainers, 81 min)
   - SNORLAX:50 EXPLOUD:48 OINKOLOGNE_F:49 DUBWOOL:49 STARAPTOR:49 LOPUNNY:50
   - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (-2 above; before: 12 wild, 30 trainers, 86 min)
+  - SNORLAX:56 EXPLOUD:54 OINKOLOGNE_F:53 DUBWOOL:54 LOPUNNY:54 STARAPTOR:54
+  - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
 
 ## normal-average-1-r2x54
 
@@ -77,6 +81,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-1 above; before: 2 wild, 35 trainers, 78 min)
   - FURFROU_NATURAL:46 SWELLOW:48 LOPUNNY:46 STOUTLAND:49 DUBWOOL:46 DUBWOOL:45
   - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: lost** (-3 above; before: 9 wild, 33 trainers, 82 min)
+  - LOPUNNY:52 SWELLOW:53 FURFROU_NATURAL:51 DUBWOOL:51 DUBWOOL:50 STOUTLAND:55
+  - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **JUAN, try 2: lost** (-2 above; before: 0 wild, 0 trainers, 5 min)
+  - KANGASKHAN:51 SWELLOW:54 FURFROU_NATURAL:52 DUBWOOL:52 STOUTLAND:56 LOPUNNY:52
+  - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **JUAN, try 3: lost** (-2 above; before: 0 wild, 0 trainers, 3 min)
+  - KANGASKHAN:51 SWELLOW:55 FURFROU_NATURAL:52 DUBWOOL:54 STOUTLAND:56 LOPUNNY:53
+  - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **JUAN, try 4: lost** (-1 above; before: 4 wild, 3 trainers, 12 min)
+  - KANGASKHAN:51 SWELLOW:56 DUBWOOL:55 STOUTLAND:57 LOPUNNY:54 FARIGIRAF:51
+  - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
 
 ## normal-average-2-r2x54
 
@@ -116,3 +132,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 4: won** (+4 above; before: 1 wild, 0 trainers, 5 min)
   - URSARING:54 LINOONE:49 DUBWOOL:49 SWELLOW:49 LOPUNNY:50 BRAVIARY:45
   - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+1 above; before: 10 wild, 32 trainers, 81 min)
+  - LOPUNNY:55 LINOONE:53 DUBWOOL:54 SWELLOW:53 URSARING:59 KANGASKHAN:53
+  - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58

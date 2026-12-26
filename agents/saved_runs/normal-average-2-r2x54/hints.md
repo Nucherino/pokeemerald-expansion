@@ -1,2 +1,4 @@
 - [1:53, 1 badges, Route104_MrBrineysHouse] Where is Mr. Briney now so he sails me to Dewford Town? His boat sprite sits on water at Route 104 (12,54) and I cannot reach it; his cottage beach map has only an expert and Peeko.
 - [1:56, 1 badges, Route104_MrBrineysHouse] In Route 104 Mr. Briney's cottage, the bald 'expert' NPC keeps wandering away and interact always hits the Wingull Peeko instead, so I can't start the ferry talk to Mr. Briney. What should I do?
+- [8:01, 7 badges, SeafloorCavern_Room6] In Seafloor Cavern (Team Aqua/Archie), which room holds Archie and the way to the boss; the boulder and current rooms block the way and I cannot tell where to go.
+- [8:20, 7 badges, SootopolisCity_PokemonCenter_1F] Sootopolis City: quest says find Wallace in the Cave of Origin, but go says no way to Cave of Origin from here on foot or by Surf. Which way do I take?
