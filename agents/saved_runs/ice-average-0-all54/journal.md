@@ -82,3 +82,4 @@
 - [9:00, 7 badges, Route126] (auto) Caught: LAPRAS:49. Party: GLALIE:55 ABOMASNOW:49 AVALUGG:51 BEARTIC:52 ABOMASNOW:50 MINUN:52.
 - [9:05, 7 badges, CaveOfOrigin_B1F] [9:10, 7 badges, CaveOfOrigin_B1F] Steven led into Cave of Origin; Wallace says Kyurem is at Sky Pillar (picked answer 3). Three trials needed before Sky Pillar; first guardian Glaceon at Meteor Falls (Route 114). Party healthy after Sootopolis PC.
 - [9:22, 7 badges, MeteorFalls_1F_1R] (auto) Caught: CRYOGONAL:49. Party: GLALIE:56 ABOMASNOW:50 AVALUGG:52 BEARTIC:53 ABOMASNOW:51 MINUN:53.
+- [9:44, 7 badges, ShoalCave_LowTideEntranceRoom] [9:45] All 3 Sky Pillar trials passed (Glaceon/Abomasnow at Mt Pyre, Aurorus at Shoal Cave; Abomasite + Master Ball + Poke Flute). Party full, guardians sent to PC. Next: Sky Pillar on Route 131 (Pacifidlog east), then back to Sootopolis. Glalie fainted to trainer walk; healing.

@@ -81,3 +81,8 @@
 - [9:44, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [9:47, 7 badges, SeafloorCavern_Room3] (auto) Caught: EMPOLEON:49. Party: GLACEON:51 FURRET:52 VANILLUXE:48 BEARTIC:54 ABOMASNOW:50 PILOSWINE:56.
 - [9:50, 7 badges, SeafloorCavern_Room3] (auto) Boulders in SeafloorCavern_Room3 were in the way and the tool took them off the map (the pushes are not played).
+- [10:03, 7 badges, SootopolisCity] [9:50, 7 badges, SootopolisCity] Resumed run. In Sootopolis City at (43,32). Next per quest log: find Wallace in Cave of Origin (weather event). Team: Glaceon53 Furret52 Vanilluxe49 Beartic55 Abomasnow50 Piloswine57, Empoleon caught earlier in box/party.
+- [10:19, 7 badges, ShoalCave_LowTideEntranceRoom] [10:15, 7 badges] Wallace story: Sky Pillar is the target. Trials done: Abomasnow guardian at Mt Pyre summit (gave Mega Ring+Abomasite+MasterBall), Aurorus at Shoal Cave (gave Poke Flute+Master Ball). Lapras (wild, ICE type) fainted by accident in battle, not caught. Party full, extras in PC (Abomasnow, Aurorus).
+- [10:20, 7 badges, ShoalCave_LowTideEntranceRoom] [10:20, 7 badges, ShoalCave_LowTideEntranceRoom] Resumed run (ice-average-1-all54). Next: climb Sky Pillar on Route 131 (east of Pacifidlog) to reach Wallace story target, then back to Sootopolis.
+- [10:20, 7 badges, ShoalCave_LowTideEntranceRoom] (auto) Caught: VULPIX_ALOLA:49. Party: GLACEON:54 FURRET:54 VANILLUXE:50 BEARTIC:56 PILOSWINE:58 ABOMASNOW:51.
+- [10:21, 7 badges, ShoalCave_LowTideEntranceRoom] (auto) Caught: CETODDLE:49. Party: GLACEON:55 FURRET:54 VANILLUXE:50 BEARTIC:56 PILOSWINE:58 ABOMASNOW:51.

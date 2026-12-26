@@ -1,10 +1,10 @@
-# Agent reports, Dec 26 00:41
+# Agent reports, Dec 26 00:55
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (0)
 
-## Issues (6)
+## Issues (7)
 
 ### ice-average-0-all54 (7 badges, playing)
 - **3:44 LavaridgeTown_PokemonCenter_1F**: Hiker Eli's Houndoom (L28, Dark/Fire) on the way to Flannery's gym: Incinerate one-shots nearly every ice-type of ours (Cubchoo 77hp, Snover 79hp, Bergmite 72hp) even at super-effective-only matchups, and we cannot avoid him since he challenges when walking toward the gym. With a monotype Ice team every Fire-type gym/trainer is a steep wall; a Water/Rock option or an earlier ice-resist item would help.
@@ -13,14 +13,15 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:58 LavaridgeTown_Mart**: Buying a TM from the Lavaridge Mart TM clerk: the quantity option buys only one, and a second TM12 purchase said 'Bought 0' (money not taken) even though the bag had room. Had to find out TMs can only be bought one per visit or the bag is blocked; not explained anywhere. Also the Flannery gym: the 'ICE strong vs fire' idea is wrong (fire resists ice), and Torkoal's Drought sun makes Lava Plume one-shot our whole team; an ice-only team gets little warning of that.
 - **5:07 LavaridgeTown_Mart**: Lavaridge Mart: the buy tool cannot buy TMs from the second clerk. buy(item="TM12") and buy(item="TM37") both answer 'Bought 0 ... for ¥0' and I end up back at the first counter. Only the first clerk's Poké Balls worked. The TM clerk (top-left, behind the counter) needs a clearer way to shop.
 - **5:12 LavaridgeTown_PokemonCenter_1F**: Flannery's Torkoal (L33, sun on) is brutal for an all-ice team: Lava Plume/Overheat 2x one-shot Vanillite (71HP) and Furret (114HP), Body Slam KOs Glaceon/Cubchoo, and it has a White Herb plus Hyper Potion. Lost at Torkoal after Magby and Torkoal KOs; the Gym gives no hint that Rock/Water is the answer, and the sun turns on by itself. Maybe Torkoal should be a level or two lower, or Flannery should not heal mid-fight.
+- **10:24 SootopolisCity_PokemonCenter_1F**: From ShoalCave_LowTideEntranceRoom, go/heal said "Something blocks the way... going round in a loop" for Sootopolis and Route 125. The real cause: the player stands on the cave's exit door tile (20,30), and only a single step D out of the door works. Stepping off the door tile and back on fixes nothing; the tool should say the door is the issue or step through it itself.
 
-### ice-average-2-all54 (7 badges, playing)
+### ice-average-2-all54 (8 badges, playing)
 - **0:10 Route102**: Lost to trainer YOUNGSTER CALVIN's Lv5 Poochyena with my only Pokémon SPHEAL Lv7 (27 HP). Spheal's ROLLOUT repeatedly printed "Poochyena avoided the attack" and never seemed to connect, while Poochyena's Howl and Tackle chipped Spheal down to 1 HP. Starting a monotype ICE run with one Lv7 starter and no way to switch is very fragile in the first fight; the first trainer should be easier or the starter should learn a reliable move.
 - **4:34 PetalburgCity_PokemonCenter_1F**: Norman (Petalburg gym, 5th badge attempt) beat us with Spinda L31, Vigoroth L31, Kecleon L32, Linoone L33, Slaking L35. Our ice-only team (L32-35) is at 1x on most normal types, so the fight is a long HP race (30 turns) and Slaking outlasts us. Gym feels under-leveled compared to earlier gyms; a bit more training or a non-ice option would help.
 
 ## Ideas (0)
 
-## Reviews (21)
+## Reviews (22)
 
 ### ice-average-0-all54 (7 badges, playing)
 - **0:46 RustboroCity_Gym**: Score 4. Badge 1 came after a close fight: Roxanne's Geodude and Archen hit my Ice types hard, and Nosepass's Rock Throw did 36 damage to a Snorunt, so the Gym felt tense in a good way. The Ice-only run asks for real planning: Snover's Grass/Ice typing is 4x weak to Rock, and I had to rely on Icy Wind and Ice Shard from Snorunt and a sweep from Snover. The Exp Share spreads XP well, so the team levels together. Dragging parts were walking back and forth through Petalburg Woods to catch a third Snover, and the long road between Gyms. The team feels solid, though the Rock-type Gyms look like the main wall for an Ice run.
@@ -40,7 +41,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:49 FortreeCity_Gym**: 8/10: the Winona fight was a satisfying climb, with Gligar, Hawlucha, Tropius, Swellow, Pelipper and Swablu all falling to Ice moves, and the Feather Badge plus Brave Bird felt like a real reward. Routine stretches dragged a little: Route 104 wilds were too low to train on, and the Norman rematch was a grind before it clicked. Ice-only teams feel powerful here, though Hawlucha's Rock Tomb and Fighting moves forced a switch, a fair test. The monotype rule with Fairy/Flying Swablu and Normal/Flying Swellow kept variety interesting.
 - **9:21 MossdeepCity_PokemonCenter_1F**: 8/10 Mind Badge: Tate & Liza's double battle was a fair fight, with Claydol, Xatu, Grumpig, Gardevoir, Lunatone and Solrock as a clear team. The monotype team-building is the best part: ice types feel distinct and the Winona and Tate & Liza fights reward good coverage. The long travel between towns and the Pokémon Center detours (Mossdeep, Lilycove, Route 120) made the run feel slow. Pokémon Center heals and travel by tool worked smoothly.
 
-### ice-average-2-all54 (7 badges, playing)
+### ice-average-2-all54 (8 badges, playing)
 - **0:31 RustboroCity_Gym**: Score 3 out of 5. Fun moments: Roxanne's gym lesson dialogue is charming, and Water Gun on Rock types felt good. Dragging: the team is only three Pokémon, so one tough Nosepass wiped two Cubchoo in a row; Rock Throw hits ICE types for double damage and there was no answer in the party. Confusing: Cubchoo kept being offered Play Nice, which it had already learned, making me forget a move twice. Monotype ICE feels very narrow this early (few ICE catches on the way, aide trades still needed), so catching and training more ICE/WATER Pokémon is the only way to keep the run viable. Badge 1 was won with luck and one Potion that barely outhealed Rock Throw.
 - **1:44 DewfordTown_Gym**: Badge 2 (Knuckle) went down fine: Brawly's team (Meditite, Mienfoo, Machop, Makuhita) was low-levelled for the Gym and an ice-only team could still win. Fighting-type pressure on our ice team is real, though, and I only got past Lilith's Crabrawler after leveling. The Mr. Briney boat ride worked smoothly once I talked to him on Route 104. Training on Route 104 with the EXP Share was quick and enjoyable.
 - **2:24 MauvilleCity_Gym**: Badge 3 (Wattson, Dynamo) with an ice team of Cubchoo, Sealeo, Snover and Vanillite. The Mauville gym trainers and rival Wally made a long grind, and two Cubchoo fainted mid-route, so Mauville needed a Pokémon Center between each fight. Wattson's Manectric and Magneton were a long fight (20 turns) for ice moves, which felt slow. The Monotype ice concept is fun; the route to Mauville through Route 110 is a lot of trainers in a row. Heal stops were the main pacing friction.
@@ -48,6 +49,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:19 PetalburgCity_WallysHouse**: 8/10: the ice-only idea is fun and the team (Sealeo to Walrein, Cubchoo to Beartic, Glaceon, Vanillite) feels distinct and gets stronger in a satisfying way. Rock Tomb/Rock Slide and Brine/Body Slam covered gaps well. Norman was the hard part: Slaking with Yawn and Facade plus Kecleon's Color Change made the fight a long grind, and my first two tries were lost by letting auto play. Training on Route 104 with the EXP Share felt efficient but slow to fill levels. Gym leaders scale harder than the wild Pokemon, so more ice-friendly options or a note about normal types would help.
 - **6:25 FortreeCity_Gym**: 8/10: the ICE monotype is a real power fantasy here, since Walrein, Beartic and Glaceon sweep Winona's flyers with 2x Ice hits. Winona's team is fun to read (Gligar, Tropius, Hawlucha healing itself with Hyper Potion, Pelipper using Protect) and gave a real fight. The run of small trainer battles in the Fortree gym before her, plus a heal trip, dragged a little. The team felt powerful against bosses, though the Norman loss earlier shows the boss curve is steep around Lv40.
 - **8:06 MossdeepCity_Gym**: 8/10 for Badge 7 (Mind, Tate & Liza). The gym's trainer rooms are a long maze of statues and Psychic trainers, and walking them with `go` stalls for minutes at a time, so a double-battle gym feels slow. The leader fight itself was fair, and Ice coverage made Claydol and Xatu easy. Seeing the twins' full six-Pokémon lineup at the end was a satisfying moment.
+- **10:02 SootopolisCity_Gym_1F**: 8/10. The monotype ICE idea is charming: Beartic, Walrein, Glaceon and Vanilluxe carry Juan's gym through the same theme, and the Exp. Share keeps the whole team levelled. Juan's gym was an easy fight (28 turns on auto with Lanturn, Mantine, Kingdra). The Next line is confusing: after the Rain Badge it lists ROXANNE through JUAN as 'still to face' for the Victory Road rematches, and the Maxie/Archie step was hard to find (they stood in the Sootopolis gym plaza, not in the city the line suggested). The Magma Hideout route also walked me through hideouts that were empty, which wasted time.
 
 ## Screens and menus (12)
 
@@ -63,13 +65,13 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:56 PetalburgCity_WallysHouse**: Trainer card (START > Aaa): clean, but the badge row shows unearned slots as bare numbers 6, 1, 8 (the Gym numbers), which look like stray text. Also the Start menu entry for the trainer card is labelled with the player's name "Aaa", so it is hard to find; a label like "TRAINER" or "CARD" would be clearer. Change: show empty badge slots as grey outlines with no numbers, and label the entry "TRAINER".
 - **7:49 FortreeCity_Gym**: START menu: the entry labelled "Aaa" (the player's name, which is where a Trainer Card would be) is unclear, a new player can't tell what it opens. Label it "TRAINER" or "TRAINER CARD", and show the cursor's entry name in the top-left box (the box currently only says QUESTS for the top item). The white card style and coloured text are otherwise clear and readable.
 
-### ice-average-2-all54 (7 badges, playing)
+### ice-average-2-all54 (8 badges, playing)
 - **4:12 LavaridgeTown_Gym_1F**: Trainer card (START > Aaa): it reads cleanly, but the play time shows as "4 12" with no colon, so it is easy to misread as 4 hours 12 or just two numbers. Use a visible colon "4:12" and label the badge slots, which are blank boxes until won. Otherwise good: white card, dark text, your type's colour in the portrait ring.
 - **5:19 PetalburgCity_WallysHouse**: START menu: the labels are small and the menu is a plain list with only an icon-less arrow; "Aaa" (the Pokenav/Trainer's name slot?) is an unclear label where a player expects a name or a Trainer Card. The SELECT hint on the top-left says QUESTS but it is easy to miss. Clearer: label each entry with a small icon and a full word (e.g. "Trainer Card" instead of the unexplained "Aaa"), and show the quest hint inside the menu rather than a separate box.
 - **5:19 PetalburgCity_WallysHouse**: Correction to my last ui report: "Aaa" in the START menu is the player's name (the Trainer Card entry), so that label is fine. The real issue is small: the menu has no icons and the SELECT QUESTS hint is a separate box that is easy to miss. Only the unlabeled quest hint needs a clearer place.
 - **6:25 FortreeCity_Gym**: Party screen (START > POKéMON): the cards are clear, but the main-menu entry "Aaa" (the Trainer Card) is named after the player's name, so it is not obvious what it opens. Also the Pokémon cards show no held item or status icons at a glance, and the prompt "Choose a POKéMON." appears even when you only want to look. Change: label the entry "TRAINER" (or "CARD") and show an item/status icon on each card.
 
-## Lost, and asked for help (14)
+## Lost, and asked for help (15)
 
 ### ice-average-0-all54 (7 badges, playing)
 - **0:49 Route104_MrBrineysHouse**: Quest log says the next gym is BRAWLY in Dewford Town, but the road there says it needs a field move; Mr. Briney's house on Route 104 is empty. How does the story get me to Dewford at this point?
@@ -85,9 +87,10 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:26 MtChimney**: The state says Team Magma hides on Jagged Pass below Mt Chimney, but the Magma grunt is not at Jagged Pass now (go says the story has them elsewhere). What triggers them to appear, and where is the sea route to Mossdeep blocked?
 - **9:43 Underwater_SeafloorCavern**: In the Seafloor Cavern after diving on Route 128, a submarine (SUBMARINE EXPLORER 1) blocks the way and four rival Brendan sprites stand by it; interacting only shows the hull text. Where does the story go next?
 
-### ice-average-2-all54 (7 badges, playing)
+### ice-average-2-all54 (8 badges, playing)
 - **0:06 OldaleTown**: The quest says to meet Prof. Birch's child on Route 103 north of Oldale, but I walked Route 103 and found no rival, only a boy who is too tired to battle and wild Cubchoo and Snover.
 - **2:55 FallarborTown_PokemonCenter_1F**: After the Magma crew stole the meteorite at Fallarbor, where does the story go next? The Route 112 Magma grunts block the cable car to Lavaridge and say they wait for the crew to return from Fallarbor.
 - **3:47 Route112**: Lavaridge Town and Fortree Gym are both unreachable: Lavaridge is blocked by Magma/Aqua grunts on Mt Chimney's Jagged Pass (story gate, says beat Maxie first), and Route 119 to Fortree needs a field move (Surf) I don't have yet. What is the intended next story step to reach a 4th badge?
 - **8:21 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern, the submarine (4 rival-Brendan sprites in a row) blocks the way north; Next says Team Aqua went under the sea and Archie is not visible. What do I do next?
+- **9:40 SkyPillar_Entrance**: After the Sky Pillar/Kyogre story in Sootopolis, the quest says MAXIE and ARCHIE are still in the city; I talked to Archie (by the gym area) but cannot find Maxie in Sootopolis City, and the Magma Hideout is empty.
 
