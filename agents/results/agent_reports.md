@@ -1,11 +1,12 @@
-# Agent reports, Dec 26 07:23
+# Agent reports, Dec 26 07:38
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (2)
+## Bugs (3)
 
-### dark-average-1-r2x54 (8 badges, playing)
+### dark-average-1-r2x54 (8 badges, done)
 - **1:48 SlateportCity_PokemonCenter_1F**: Using TM42 Knock Off on Thievul printed "learned Knock Off over BEAT_UP" twice, and later a stray "Thievul did not learn Nasty Plot" appeared during travel. Minor: the messages repeat and mention a move nobody tried to teach; the teaching itself worked.
+- **10:36 Route111**: Desert Ruins (Route 111, the legend quest's 'sealed ruins'): the rock mound with the door at its base cannot be entered. The tile below the door (29,88) is reachable, but walking UP is refused with 'something blocks the next one' and no message or reason; go(to=DesertRuins) loops. Tried walk, UP, interact, and go. The ruins are the legend's only way in here.
 
 ### dark-average-2-r2x54 (8 badges, playing)
 - **2:33 LittlerootTown_MaysHouse_1F**: go(to="MAY") from Slateport Pokémon Center did not stop beside the Route 110 rival: it routed me by boat (Route 109 -> Dewford -> Route 104) to MAY's house in Littleroot Town. The name matched the house/character in Littleroot first, not the rival on Route 110.
@@ -16,7 +17,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:44 MauvilleCity_PokemonCenter_1F**: Rival May (Grapploct L27, Fighting/Water) ambushed me on Route 119 right after the Weather Institute fight left my whole party fainted, on the walk to the Pokémon Center. Dark types take 2x from Fighting, Brick Break hit my last Mightyena for 32-36 a turn, and I lost with no one left. Nothing warned me of the rival or the Fighting move; a rival fight after a wipe-level battle should either come after healing or give a chance to heal first.
 - **9:34 SootopolisCity_PokemonCenter_1F**: Juan's gym: Crawdaunt's Swords Dance plus a crit Crabhammer one-shot Sharpedo at full HP; Juan heals with Hyper Potion mid-fight and Kingdra's Rest + Chesto Berry undoes your damage. The gym feels much harder than the other 7 leaders, and the team has no Fairy/Ground coverage in the Dark-only rules to match it.
 
-### dark-average-1-r2x54 (8 badges, playing)
+### dark-average-1-r2x54 (8 badges, done)
 - **1:57 SlateportCity_PokemonCenter_1F**: Route 110 rival MAY's LUCARIO (L21, Fighting/Steel, Aura Sphere) one-shots nearly every Dark-type here (Liepard 59HP, Mightyena 67HP, Linoone 72HP all KO'd in a single hit), and Dark moves are resisted by Fighting and Steel, so the whole team deals little. A Dark monotype has no answer to Fighting until much later; the trainer is a wall at L21 for a team at L21-24. Consider softer Lucario levels or more Dark options (a Ghost or Dark-Flying wild catch) before this fight.
 - **4:50 MauvilleCity_PokemonCenter_1F**: After clearing Weather Institute with the whole party at 0 HP, heal walked toward the Fortree Pokémon Center and May's rival battle on Route 119 started with no chance to heal first. We lost 3 turns later. Heal should refuse to walk while the party is fainted, or the rival should wait until the party is healed.
 - **6:25 MagmaHideout_2F_1R**: Magma Hideout 2F: GRUNT_MAGMA_HIDEOUT_5 keeps wandering off; interact does nothing when you stand beside them (no battle starts, no text), and chasing them took about 6 calls. Their trainer line-of-sight does not trigger either. Tried: standing beside, facing, walking up, interact several times.
@@ -29,7 +30,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (19)
+## Reviews (21)
 
 ### dark-average-0-r2x54 (8 badges, playing)
 - **1:00 RustboroCity_Gym**: 8/10: The Roxanne fight was tense and rewarding. A DARK-only team at level 14 against Rock types with Normal and Dark moves is a real puzzle, and finding Mud Shot (TM05) on Houndour and Nickit was the key. Rock Tomb and Rock Throw hit hard, and the Super Potions ran out fast, so the fight dragged while I healed mid-battle. The team feels powerful against bosses only with one good coverage move per type; Normal moves are nearly useless against Rock. Exp Share spread XP nicely across the party.
@@ -39,12 +40,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:59 MossdeepCity_Gym**: 8/10. Seven badges in, the Mind Badge fight with Tate & Liza was a fair test: a double battle with Claydol, Medicham, Grumpig, Gardevoir, Lunatone and Solrock, and our all-Dark team won through with real effort rather than a cakewalk. Dark types are super effective against most of their Psychic side, so the team felt strong, though Foul Play and Assurance carried most turns. The Hannah and Sylvia ambush at the gym entrance is a nice surprise. Auto-battle swapped Icy Wind out for Sucker Punch on Murkrow without asking, which is a small annoyance.
 - **9:56 SootopolisCity_Gym_1F**: 6/10. Beating Juan took six tries: his six-Pokémon water team (Crawdaunt, Ludicolo, Gorebyss, Whiscash, Walrein, Kingdra) got Ice Beam and Liquidation coverage that my Dark team could only answer by burning Hyper Potions, and most of the fight was healing turns rather than choices. My team did feel strong when it worked: Mightyena and Thievul carried the end, and Thievul's Mud Shot 4x on the Ice/Water and Water/Ground Pokémon is a good lesson in type coverage. The grind was the dull part, and Walrein's HP seemed to climb back from about 48% to 54% between my turns, which looked odd and could be a bug or an item I didn't see. Juan's rematch-and-legendaries speech is a nice bit of story, but the reward for six losses should feel earned sooner.
 
-### dark-average-1-r2x54 (8 badges, playing)
+### dark-average-1-r2x54 (8 badges, done)
 - **1:37 DewfordTown_PokemonCenter_1F**: 8/10 so far (Stone and Rustboro gyms). Badge 2 came through a messy fight: Brawly's Fighting team crushed our all-Dark party because Dark is weak to Fighting and Dark moves are resisted by it, so the monotype challenge is interesting but tough without a good Normal-move plan. Blackout and heal at the Pokémon Center are quick and fair. The Knuckle Badge and TM44 Bulk Up reward felt good.
 - **2:27 MauvilleCity_Gym**: 8/10 for the Dynamo Badge stretch: the Dark-only team is a fun, distinctive challenge, and Wattson's Electric gym was easy for it since Dark resists nothing Electric-wise but has few weaknesses there. The Route 110 May/Lucario fight was the real wall, a Fighting-type Aura Sphere that never misses one-shots most Dark mons, which felt harsh at level 19-21 without a Sableye or a clear counter. The Mauville gym door traps are a cute touch. Vivian and Kirk still to be seen.
 - **5:56 FortreeCity_Gym**: 8/10. Beating Winona with a Dark team was satisfying: her Flying-type team (Dodrio, Skarmory, Swablu, Pelipper, Swellow) forced real switching, and the Rock Slide, Ice Fang and Thunderbolt TMs bought at the Fortree Mart made the rematch winnable. Dragging parts: the Exp Share spreads XP thinly, so a level 36 Scraggy is still well behind, and Winona's team hit much harder than the earlier leaders. The team felt powerful when the right move hit, but Dark has few answers to Fairy and Flying types, so Swablu and Pelipper kept wearing my Pokémon down.
 - **7:35 MossdeepCity_PokemonCenter_1F**: 8/10 Mossdeep Gym was a long slog: every gym trainer comes one pair at a time and `go` returned several times before reaching the twins, but the double battles were fun and TATE&LIZA's Claydol/Medicham/Grumpig/Gardevoir/Lunatone/Solrock team was tough yet fair for a DARK team. Dark typing is strong here since the Psychic line falls to Dark moves, and Foul Play/Night Slash/Crunch hit hard. The Winona and Mossdeep fights felt like real tests without being unfair. Tate&Liza took two full heals of my team's HP, which made the gym feel long rather than hard.
 - **8:56 SootopolisCity_PokemonCenter_1F**: 8/10 for the Rain Badge stretch: Juan's Gym was a fun finale, with a full Dark-themed troupe (Crawdaunt, Ludicolo, Gorebyss, Whiscash, Walrein, Kingdra) that felt like a real challenge, and the monotype Dark team carried it with Obstagoon and Zoroark. Sky Pillar's guardian sequence was a bit anticlimactic since Yveltal just flew off without a fight. The late-game rematch gate (3 legends plus 4 leader rematches before Victory Road) is a welcome extra goal, though it needs a clearer pointer to where each legend waits. Team felt strong against bosses, and the Steven, Maxie/Archie and Tate & Liza fights were well paced.
+- **12:13 EverGrandeCity_HallOfFame**: 8/10 The Hall of Fame is reached with a single-type Dark team, and the League felt earned rather than trivial: Glacia's Walrein and Glalie hit hard enough to cost a first attempt, and the Elite Four and Champion Wallace were won with auto-play on a team that was levelled along the way. Dark's resistances carried well against Ghost and Psychic, with Dragon and Ice the awkward matchups, and Drake's Dragon team was handled by Dark neutral damage and Earthquake. The sequence of rooms with no Pokémon Center between them makes each run feel committed, which I liked. The one drag was the long walk through Hall corridors, which is tedious after a fight.
+- **12:13 LittlerootTown_BrendansHouse_2F**: 8/10 Best: the Dark monotype team felt like a real build, with Drapion, Zoroark, Thievul and Mightyena carrying the late game, and the Elite Four and Champion Wallace were beaten with a team levelled along the way. Worst: the League runs room to room with no Pokémon Center between rooms, so a loss to Glacia (Walrein and Glalie hit hard) cost a full restart from Sidney, and the long corridors between rooms feel tedious after each fight. The team felt powerful against the bosses; Dragon and Ice were the awkward matchups, but Dark neutral damage plus Earthquake and Ting-Lu's Stomping Tantrum were enough. The credits and ending played through cleanly.
 
 ### dark-average-2-r2x54 (8 badges, playing)
 - **0:26 RustboroCity_Gym**: 8/10. The Rustboro stretch was fun and quick: Roxanne's Geodude, Amaura and Nosepass all fell to Low Kick, so a Fighting-type move on a DARK monotype felt like a real strategy, not just a handicap. The Exp. Share kept the second Pokémon levelling too. The team felt strong enough for Roxanne, though Purrloin is thin and I will need a better second partner before the harder gyms. Nothing confused me so far; the Gym was a straight walk to the leader.
@@ -63,7 +66,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:11 FortreeCity_PokemonCenter_1F**: The START menu (no DexNav exists on this screen; I looked at the main menu). The entry 'Aaa' is the trainer card, but it shows the player's name instead of a label, so it is hard to tell what it opens. Change: label it TRAINER or CARD, and keep the rest of the list as it is, which reads clearly in dark text on white.
 - **9:56 SootopolisCity_Gym_1F**: Battle bag: items used in a battle are picked from the bag with no clear list of which Pokémon can take them, and healing a bench Pokémon mid-battle is not offered at all, so you must switch in a fainted or 4-HP Pokémon to heal it. A clearer target list showing each party member's HP in the item menu would save many turns.
 
-### dark-average-1-r2x54 (8 badges, playing)
+### dark-average-1-r2x54 (8 badges, done)
 - **1:37 DewfordTown_PokemonCenter_1F**: The battle result after `auto` ("Beat BRAWLY_1 in 2 turns. Fainted: THIEVUL") did not match the fight shown in state (Makuhita was at about 60% and my Zigzagoon had just fainted); the summary should list every Pokémon that fainted and the real turn count, so the player can see what happened.
 - **5:56 FortreeCity_PokemonCenter_1F**: Trainer card (START > Aaa): the "BADGES" label sits on top of the card's bottom frame line, so it looks clipped, and the eight badge slots are small squares with tiny numbers (1, 8) that are hard to read. A clean fix would be a label above the badge row with clear spacing, and badge slots that are visibly empty versus earned. The start menu also lists "Aaa" for the trainer card, which is unclear; "TRAINER" would be easier to find.
 - **7:35 MossdeepCity_PokemonCenter_1F**: The `go` trip into a gym with many trainers only reports the trainers it passes, and the Gym's trainer list in state ("no way to them from this spot now") gives no hint of how to reach the rest. A short line in state about which room or switch unlocks the remaining trainers would save a lot of hunting.
@@ -73,21 +76,25 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:37 FortreeCity_Gym**: Quest log (START, QUESTS, then SELECT): it is a clean list, but the NEW tags stay on every entry and the list shows only five at a time with no visible scroll position beyond a thin bar. The description pane is small and the Next Step text is short, so it is easy to miss what to do. A clearer version would clear NEW once an entry is read and show a page count like "3 / 7" next to the list.
 - **8:14 MossdeepCity_Gym**: The Mossdeep gym statue puzzle: the map shows statues but not which tiles are spin/stop tiles, so walking to a specific trainer by hand is guesswork. A faint marker on the stop tiles or a quest line naming the next trainer would help.
 
-## Lost, and asked for help (10)
+## Lost, and asked for help (14)
 
 ### dark-average-0-r2x54 (8 badges, playing)
 - **1:34 Route104_MrBrineysHouse**: In Mr. Briney's house on Route 104, I cannot get Mr. Briney to talk to me: every interact only gets the Wingull (PEEKO) speaking, and the bald man keeps wandering away. How do I talk to Mr. Briney to take the ferry to Dewford?
 - **1:36 DewfordTown_Hall**: Mr. Briney says to deliver the LETTER from Devon to STEVEN in Dewford, but no one in Dewford Hall or the town seems to be Steven. Who is the letter for?
 - **8:22 SeafloorCavern_Entrance**: Seafloor Cavern: the stolen submarine hull blocks the only path north inside the underwater cavern (Underwater_SeafloorCavern), and I can't see how to reach Team Aqua or the next step.
 - **9:57 SootopolisCity_PokemonCenter_1F**: Victory Road needs three Hoenn legendary Pokémon faced and four gym leaders rematched; where do the legends wait (the quest log's LEGENDS entry)?
+- **10:12 Underwater_Route128**: Weather Institute says rain over Route 127, surf there and dive at the dark water to find a cave revealed by storms; I cannot find the dark patch to dive at on Routes 126-128 underwater.
 
-### dark-average-1-r2x54 (8 badges, playing)
+### dark-average-1-r2x54 (8 badges, done)
 - **0:45 Route116**: Team Aqua stole Devon's goods; where is the thief on Route 116 / which way east is blocked in this hack
 - **7:53 Underwater_SeafloorCavern**: At Underwater_SeafloorCavern there is only the stolen submarine hull, no Archie, and the quest log still says dive to the seafloor cavern. Where does the story go next?
 - **9:05 CaveOfOrigin_B1F**: Quest log says one legendary rests in the Cave of Origin in Sootopolis City, but Cave of Origin B1F is a dead end with no way further down that I can see. Where is the legend or the way deeper?
 - **10:16 Route111**: The Desert Ruins door on Route 111 (29,87) will not let me walk in; the way to Regirock is blocked and go says I loop.
 - **10:29 Route105**: Which Legend-sealed ruins/caves open by DIVE: where exactly is the dark patch to dive on Route 134 and the dive spot on Route 105, and how do I enter the Desert Ruins and Island Cave doors which look sealed?
+- **10:36 Route111**: Desert Ruins door on Route 111 will not open: walking UP from the tile below the door is blocked with no message; how do you enter the Desert Ruins to find the legend?
 
 ### dark-average-2-r2x54 (8 badges, playing)
 - **8:51 Route127**: Seafloor Cavern: I explored the rooms to Room9 (a dead end, no Archie), and the quest log still says to dive to the Seafloor Cavern. Where is Archie / what is the next story step after the Seafloor Cavern?
+- **10:11 CaveOfOrigin_Entrance**: Legends quest says one legendary rests in the Cave of Origin in Sootopolis City, but I cannot find it in the cave's maps (CaveOfOrigin_Entrance, 1F, B1F are small dead ends). Where exactly does the legend wait?
+- **10:59 Route105**: Sealed doors (Desert Ruins R111, Ancient Tomb R120, Island Cave R105) are blocked by a rock with 'something blocks the way'; the quest says the ruins open by DIVE on Route 134 - how do I dive there?
 

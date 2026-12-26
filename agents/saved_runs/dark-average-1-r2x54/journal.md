@@ -89,3 +89,28 @@
 - [10:15, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
 - [10:15, 8 badges, RustboroCity_PokemonCenter_1F] [10:15, 8 badges, RustboroCity_Gym] Took over run. Roxanne rematch won. Leaders again 4 (Flannery, Wattson, Norman, Roxanne). Victory Road needs 3 legendaries faced (1 of 3 done). Healing in Rustboro next, then check QUESTS > LEGENDS.
 - [10:25, 8 badges, MarineCave_End] (auto) Caught: CHIEN_PAO:55. Party: ZOROARK:63 MIGHTYENA:61 DRAPION:58 SCRAFTY:55 OBSTAGOON:60 THIEVUL:66.
+- [10:58, 8 badges, TerraCave_End] (auto) Caught: TING_LU:54. Party: OBSTAGOON:62 MIGHTYENA:63 DRAPION:59 SCRAFTY:57 THIEVUL:67 ZOROARK:64.
+- [10:59, 8 badges, RustboroCity_PokemonCenter_1F] [11:00, 8 badges, TerraCave_End] Legends 3 of 3 (Chien-Pao Marine cave, Maxie terra boss, Ting-Lu caught with Master Ball, Lv54 Dark/Ground). Mach Bike got from Rydel (Mauville bike shop, answered Yes, chose MACH). Desert Ruins (Route111) door unreachable: reported as bug. Next: swap Ting-Lu into party (PC), then Victory Road in Ever Grande.
+- [11:07, 8 badges, EverGrandeCity_PokemonCenter_1F] Took over at EverGrandeCity_PokemonCenter_1F, 8 badges, play time 11:07. Next: Victory Road then League. Plan: buy Revives/Full Restores at League hall shop, heal, then go.
+- [11:10, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:38, 8 badges, EverGrandeCity_PokemonLeague_1F] 10:xx-ish (play 11:38): Victory Road cleared, rival May beaten, bought 8 Revive, 8 Full Restore, 8 Hyper Potion at League hall. Team: Drapion62 Mightyena67 TingLu56 Zoroark68 Obstagoon66 Thievul72. Next: Elite Four via League door.
+- [11:39, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: DRAPION:62 MIGHTYENA:67 TING_LU:56 ZOROARK:68 OBSTAGOON:66 THIEVUL:72. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:43, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:43, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: DRAPION:62 MIGHTYENA:67 TING_LU:57 ZOROARK:68 OBSTAGOON:66 THIEVUL:72. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:46, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:47, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: DRAPION:63 MIGHTYENA:68 TING_LU:57 ZOROARK:69 OBSTAGOON:67 THIEVUL:73. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [11:51, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71. Party: DRAPION:63 MIGHTYENA:69 TING_LU:58 ZOROARK:69 OBSTAGOON:67 THIEVUL:74.
+- [11:52, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: DRAPION:63 MIGHTYENA:69 TING_LU:58 ZOROARK:69 OBSTAGOON:67 THIEVUL:74. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:55, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:56, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: DRAPION:63 MIGHTYENA:69 TING_LU:58 ZOROARK:69 OBSTAGOON:68 THIEVUL:74. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:59, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:59, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: DRAPION:63 MIGHTYENA:70 TING_LU:59 ZOROARK:70 OBSTAGOON:68 THIEVUL:75. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [11:59, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: DRAPION:63 MIGHTYENA:70 TING_LU:59 ZOROARK:70 OBSTAGOON:68 THIEVUL:75. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [12:02, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:03, 8 badges, EverGrandeCity_GlaciasRoom] [Glacia beaten, try 2, 8 badges, Elite Four 3 of 4 done] Next: Champion (Wallace/Steven?) in the next room. Team Drapion63 Mightyena70 TingLu59 Zoroark70 Obstagoon68 Thievul75, fully healed.
+- [12:03, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: DRAPION:64 MIGHTYENA:70 TING_LU:60 ZOROARK:71 OBSTAGOON:69 THIEVUL:76. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69.
+- [12:07, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:07, 8 badges, EverGrandeCity_DrakesRoom] [Drake beaten, 8 badges, Elite Four all 4 done] Next: Champion in next room. Team healed.
+- [12:07, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: DRAPION:64 MIGHTYENA:71 TING_LU:60 ZOROARK:71 OBSTAGOON:69 THIEVUL:76. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [12:13, 8 badges, EverGrandeCity_HallOfFame] [12:14, HALL OF FAME reached] Beat Glacia (try 2), Drake, and Champion Wallace with the Dark monotype team (Drapion63, Mightyena72, TingLu60, Zoroark72, Obstagoon70, Thievul77). Credits rolled. Run goal done; game now at HallOfFame room.
+- [12:13, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached at 12:13 play time with the 8-badge Dark team (Drapion, Mightyena, Ting-Lu, Zoroark, Obstagoon, Thievul). Credits rolled and the game returned to the title. Final party healed in the Littleroot house after the run ended.

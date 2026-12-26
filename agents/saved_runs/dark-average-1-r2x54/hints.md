@@ -2,3 +2,5 @@
 - [7:53, 7 badges, Underwater_SeafloorCavern] At Underwater_SeafloorCavern there is only the stolen submarine hull, no Archie, and the quest log still says dive to the seafloor cavern. Where does the story go next?
 - [9:05, 8 badges, CaveOfOrigin_B1F] Quest log says one legendary rests in the Cave of Origin in Sootopolis City, but Cave of Origin B1F is a dead end with no way further down that I can see. Where is the legend or the way deeper?
 - [10:16, 8 badges, Route111] The Desert Ruins door on Route 111 (29,87) will not let me walk in; the way to Regirock is blocked and go says I loop.
+- [10:29, 8 badges, Route105] Which Legend-sealed ruins/caves open by DIVE: where exactly is the dark patch to dive on Route 134 and the dive spot on Route 105, and how do I enter the Desert Ruins and Island Cave doors which look sealed?
+- [10:36, 8 badges, Route111] Desert Ruins door on Route 111 will not open: walking UP from the tile below the door is blocked with no message; how do you enter the Desert Ruins to find the legend?

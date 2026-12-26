@@ -15,10 +15,16 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 0 | 2.3 | 0.0 | 12.7 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | -0.7 | 6.0 |
 | JUAN | 3 | 2 | 2.3 | 2.7 | 11.3 |
-| WATTSON rematch | 1 | 0 | 2.0 | 5.0 | 3.0 |
-| FLANNERY rematch | 1 | 1 | 1.0 | 4.0 | 0.0 |
+| FLANNERY rematch | 3 | 2 | 1.3 | 6.7 | 6.7 |
+| WATTSON rematch | 3 | 2 | 1.3 | 7.3 | 1.0 |
+| WINONA rematch | 1 | 0 | - | - | - |
 | NORMAN rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
 | ROXANNE rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
+| SIDNEY | 1 | 1 | 2.0 | 6.0 | 8.0 |
+| PHOEBE | 1 | 1 | 2.0 | 5.0 | 0.0 |
+| GLACIA | 1 | 0 | 2.0 | 4.0 | 0.0 |
+| DRAKE | 1 | 1 | 1.0 | 7.0 | 0.0 |
+| WALLACE | 1 | 1 | 1.0 | 5.0 | 0.0 |
 
 ## dark-average-0-r2x54
 
@@ -73,6 +79,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 5: won** (+4 above; before: 7 wild, 0 trainers, 14 min)
   - SHARPEDO:53 HOUNDOOM:54 LIEPARD:54 THIEVUL:60 ZOROARK:52 MIGHTYENA:57
   - against CRAWDAUNT:55 LUDICOLO:55 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **FLANNERY rematch, try 1: lost** (+8 above; before: 8 wild, 10 trainers, 57 min)
+  - SHARPEDO:55 HOUNDOOM:58 ZOROARK:57 THIEVUL:66 LIEPARD:60 MIGHTYENA:63
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **FLANNERY rematch, try 2: won** (+9 above; before: 0 wild, 0 trainers, 1 min)
+  - SHARPEDO:55 HOUNDOOM:58 ZOROARK:58 THIEVUL:67 LIEPARD:60 MIGHTYENA:63
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WATTSON rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 2 min)
+  - SHARPEDO:56 HOUNDOOM:59 ZOROARK:59 THIEVUL:68 LIEPARD:61 MIGHTYENA:63
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **WINONA rematch, try 1: lost** (+10 above; before: 0 wild, 0 trainers, 1 min)
+  - SHARPEDO:56 HOUNDOOM:60 ZOROARK:59 THIEVUL:68 LIEPARD:62 MIGHTYENA:63
+  - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
 
 ## dark-average-1-r2x54
 
@@ -121,6 +139,30 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
   - ZOROARK:62 MIGHTYENA:60 DRAPION:57 SCRAFTY:54 OBSTAGOON:59 THIEVUL:64
   - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **SIDNEY, try 1: won** (+4 above; before: 8 wild, 29 trainers, 83 min)
+  - DRAPION:62 MIGHTYENA:67 TING_LU:56 ZOROARK:68 OBSTAGOON:66 THIEVUL:72
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - DRAPION:62 MIGHTYENA:67 TING_LU:57 ZOROARK:68 OBSTAGOON:66 THIEVUL:72
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: lost** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - DRAPION:63 MIGHTYENA:68 TING_LU:57 ZOROARK:69 OBSTAGOON:67 THIEVUL:73
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **SIDNEY, try 2: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - DRAPION:63 MIGHTYENA:69 TING_LU:58 ZOROARK:69 OBSTAGOON:67 THIEVUL:74
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - DRAPION:63 MIGHTYENA:69 TING_LU:58 ZOROARK:69 OBSTAGOON:68 THIEVUL:74
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - DRAPION:63 MIGHTYENA:70 TING_LU:59 ZOROARK:70 OBSTAGOON:68 THIEVUL:75
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - DRAPION:64 MIGHTYENA:70 TING_LU:60 ZOROARK:71 OBSTAGOON:69 THIEVUL:76
+  - against SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69
+- **WALLACE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - DRAPION:64 MIGHTYENA:71 TING_LU:60 ZOROARK:71 OBSTAGOON:69 THIEVUL:76
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71
 
 ## dark-average-2-r2x54
 
@@ -160,3 +202,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+3 above; before: 9 wild, 40 trainers, 105 min)
   - SCRAFTY:57 THIEVUL:59 SKUNTANK:53 LIEPARD:53 DRAPION:53 GRENINJA:54
   - against CRAWDAUNT:55 LUDICOLO:55 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **FLANNERY rematch, try 1: won** (+7 above; before: 12 wild, 23 trainers, 70 min)
+  - LIEPARD:59 THIEVUL:65 SKUNTANK:59 DRAPION:58 SCRAFTY:63 GRENINJA:60
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WATTSON rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - LIEPARD:59 THIEVUL:65 SKUNTANK:60 DRAPION:58 SCRAFTY:63 GRENINJA:60
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58

@@ -1,3 +1,5 @@
 - [1:34, 1 badges, Route104_MrBrineysHouse] In Mr. Briney's house on Route 104, I cannot get Mr. Briney to talk to me: every interact only gets the Wingull (PEEKO) speaking, and the bald man keeps wandering away. How do I talk to Mr. Briney to take the ferry to Dewford?
 - [1:36, 1 badges, DewfordTown_Hall] Mr. Briney says to deliver the LETTER from Devon to STEVEN in Dewford, but no one in Dewford Hall or the town seems to be Steven. Who is the letter for?
 - [8:22, 7 badges, SeafloorCavern_Entrance] Seafloor Cavern: the stolen submarine hull blocks the only path north inside the underwater cavern (Underwater_SeafloorCavern), and I can't see how to reach Team Aqua or the next step.
+- [9:57, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road needs three Hoenn legendary Pokémon faced and four gym leaders rematched; where do the legends wait (the quest log's LEGENDS entry)?
+- [10:12, 8 badges, Underwater_Route128] Weather Institute says rain over Route 127, surf there and dive at the dark water to find a cave revealed by storms; I cannot find the dark patch to dive at on Routes 126-128 underwater.

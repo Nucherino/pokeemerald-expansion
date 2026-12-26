@@ -1,1 +1,3 @@
 - [8:51, 7 badges, Route127] Seafloor Cavern: I explored the rooms to Room9 (a dead end, no Archie), and the quest log still says to dive to the Seafloor Cavern. Where is Archie / what is the next story step after the Seafloor Cavern?
+- [10:11, 8 badges, CaveOfOrigin_Entrance] Legends quest says one legendary rests in the Cave of Origin in Sootopolis City, but I cannot find it in the cave's maps (CaveOfOrigin_Entrance, 1F, B1F are small dead ends). Where exactly does the legend wait?
+- [10:59, 8 badges, Route105] Sealed doors (Desert Ruins R111, Ancient Tomb R120, Island Cave R105) are blocked by a rock with 'something blocks the way'; the quest says the ruins open by DIVE on Route 134 - how do I dive there?
