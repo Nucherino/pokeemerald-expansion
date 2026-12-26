@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 13:03
+# Agent reports, Dec 26 13:18
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -11,7 +11,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **0:56 RustboroCity_Gym**: In Roxanne's gym, when Roxanne's Geodude fainted the message said "The opposing Amaura fainted!" (wrong species name in the battle text).
 - **10:47 SealedChamber_OuterRoom**: SealedChamber_OuterRoom: facing the cracked wall at (10,2) and pressing A gives garbled text "ÎÉÔ ÒÌëÌわ" (unreadable glyphs). Door (10,2) to the inner room stays blocked; Rock Smash says "Can't use that here", Dig offers to escape to UNDERWATER. Nothing tells the player what opens it.
 
-## Issues (9)
+## Issues (10)
 
 ### fire-average-0-r3x54 (8 badges, done)
 - **8:06 SkyPillar_Top**: Sky Pillar top: Ho-Oh stood at the top; I threw a Master Ball at it with no battle first (the catch tool), and the game said "The awakened HO-OH set off…" and Ho-Oh vanished from the map with no battle and no catch. Unclear whether the Master Ball was used up; it may need a proper battle or a clearer prompt before the ball is thrown.
@@ -22,6 +22,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **0:07 LittlerootTown_BrendansHouse_1F**: Rival MAY's first battle on Route 103: our L6 Cyndaquil (only Tackle/Leer/Smokescreen, no Ember yet) lost to her L3 Nacli. Rock resists Fire so every Tackle was 'not very effective' and Nacli's Tackles kept hitting, and with no Potions or Balls at the start there is no way to recover mid-fight. A fire-only starter has very little damage at the first rival fight; consider an early fire attack or a starter-level bump, or a Potion from the rival.
 - **1:19 RustboroCity_Gym**: Roxanne's gym for a fire-only team: Geodude, Nosepass use Rock Tomb / Rock Throw (super effective) and Nosepass's Harden plus Roxanne's mid-battle Potion (she heals Nosepass to ~70%) make it a long attrition fight; Quilava L20 and Vulpix L13 both lost. Fire-type moves are resisted by Rock/Ground, so a pure fire run has no answer until much higher levels; a hint about this or an earlier fire-friendly trainer would help.
 - **10:45 Route119**: On Route 119, a wild EMBOAR (Fire/Fighting) appeared and the tool said it was "of your type" to catch; after Camerupt KO'd it, my Ultra Ball throw missed the catch (the battle ended with it fainted, 2 balls left) — the foe was taken down before a catch chance. Also Emboar Heat Crash/Fighting hit Typhlosion from 171 to 15 in a few turns; a Fire-type's Fighting-type wild is a sudden threat.
+- **14:51 EverGrandeCity_PokemonCenter_1F**: Rival May's Ever Grande team (Lunatone, Gigalith, Coalossal, Aggron, Rhyperior, Gargonacl at Lv63-65) is a big jump: in a fire-only monotype run, Earthquake and Rock/Ground moves two-shot most of the team, and Typhlosion/Charizard have no Ground or Water answer. Feels like a wall before the Elite Four, not a rival battle.
 
 ### fire-average-2-r3x54 (8 badges, done)
 - **3:36 FieryPath**: Talonflame guardian (Lv28, Fire/Flying) at Fiery Path: it used Flame Charge repeatedly, which raised its Speed each turn, then Acrobatics one-shot a full-HP Braixen (83 HP) and a Darumaka, and it wiped my whole team of 5 (Litleo, Darumaka, Combusken, Braixen, Growlithe) down to its last few percent. Fire moves are resisted by a Fire/Flying foe and Normal moves are only neutral, so a mono-Fire team has almost nothing super-effective here. Also it started at full HP and only the last Poké Ball was thrown; it would help to say in advance that this is a catch-or-beat boss and that a Rock or Electric move (Rock Tomb TM06 or Volt Switch TM41) is the real answer.
