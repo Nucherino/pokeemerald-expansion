@@ -75,3 +75,13 @@
 - [8:46, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
 - [8:49, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: GRUMPIG:66 SLOWPOKE_GALAR:58 GARDEVOIR:56 MEDICHAM:59 HATTERENE:53 REUNICLUS:57. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
 - [8:53, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [8:56, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: GRUMPIG:66 SLOWPOKE_GALAR:58 GARDEVOIR:57 MEDICHAM:59 HATTERENE:53 REUNICLUS:57. Theirs: DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [8:59, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [8:59, 8 badges, PetalburgCity_Gym] [8:58, 8 badges, PetalburgCity_Gym] Beat Norman (Delcatty/Slaking team) auto. Now Victory Road gate: 1/3 legends, leaders rematch needed: Roxanne, Brawly, Winona, Tate&Liza, Juan. Heading to Rustboro (Roxanne) next.
+- [9:03, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: HATTERENE:54 SLOWPOKE_GALAR:59 GARDEVOIR:57 MEDICHAM:60 REUNICLUS:58 GRUMPIG:68. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:06, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:14, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: REUNICLUS:59 SLOWPOKE_GALAR:60 GARDEVOIR:58 MEDICHAM:61 HATTERENE:54 GRUMPIG:68. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:17, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:17, 8 badges, DewfordTown_Gym] [9:10, 8 badges, DewfordTown_Gym] Beat Roxanne and Brawly rematches (auto). Note: party shows fainted Grumpig/Hatterene after trainer gauntlets on Route 105 etc.; heal before gym rematches. Next: Winona (Fortree).
+- [9:43, 8 badges, MarineCave_End] (auto) Caught: CRESSELIA:55. Party: HATTERENE:56 SLOWPOKE_GALAR:62 GARDEVOIR:60 MEDICHAM:63 REUNICLUS:60 GRUMPIG:70.
+- [9:44, 8 badges, MarineCave_End] [9:45, 8 badges, MarineCave_End] Legend 2 of 3: Cresselia caught with Master Ball (wild on Route129 storm, after Archie boss in Marine Cave). Cresselia is in PC BOX1 (party full). Consider swapping into party. Next legend: WeatherScientist (Route119 Weather Institute 2F) for next storm/cave (Terra cave boss path).

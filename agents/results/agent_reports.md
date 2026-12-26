@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 00:40
+# Agent reports, Dec 26 00:41
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -63,7 +63,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### psychic-average-2-all54 (8 badges, playing)
 - **4:44 FortreeCity_Gym**: QUESTS screen: every entry carries a NEW tag and the header says "Open 7 / Done 0" even after the Feather Badge, so the NEW tags never clear and it's unclear what counts as done. Only five entries show at once with a thin scrollbar, and the long text box is tight. Suggest clearing NEW after reading, marking finished quests as done with a check, and showing the full list or a page count.
 
-## Lost, and asked for help (18)
+## Lost, and asked for help (19)
 
 ### psychic-average-0-all54 (8 badges, playing)
 - **0:07 LittlerootTown_ProfessorBirchsLab**: After getting the starter, the quest says to meet Prof. Birch's child on Route 103 north of Oldale, but I walked all of Route 103 and only found a boy who says he is tired; the rival never appeared and I have no Poke Balls.
@@ -71,6 +71,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:05 Underwater_SeafloorCavern**: In the Seafloor Cavern under Route 128 there is only a submarine (SUBMARINE EXPLORER 1) blocking the north; the state says TEAM AQUA went ashore but I can't see where to go next.
 - **8:50 SkyPillar_Top**: On SkyPillar_Top, Mewtwo ('the awakened MEWTWO set off') ran away out of reach and I can't find a path up to it; the tiles above the wall row at y=3 look closed.
 - **9:09 SootopolisCity_PokemonCenter_1F**: Victory Road needs three legendary Pokemon faced first; the quest log says 'Legends faced: 0 of 3' but does not say which legends or where they are.
+- **9:30 MeteorFalls_B1F_1R**: Weather Institute 2F scientist says a drought on Route 114 means look for a cave mouth nearby; I have not found where the next legendary Pokemon is (Meteor Falls explored partly). Where is it?
 
 ### psychic-average-1-all54 (7 badges, playing)
 - **0:59 Route104_MrBrineysHouse**: How do I reach Dewford Town for Brawly's gym? The go tool says no road yet, and Mr. Briney's house on Route 104 has nobody inside to ask for the boat.
