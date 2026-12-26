@@ -9,11 +9,11 @@ import struct
 import time
 
 from .common import BOSS, BUTTON, FLAG_IDS, MENTOR, STEPS, TRAINER_IDS, squash
-from .maps import GYM_DOORS, LEAGUE, LEAGUE_HALL, OUTDOORS, STEP_ON_WARPS, area, flies_first, is_center, journey, plan, storm
+from .maps import GYM_DOORS, LEAGUE, LEAGUE_HALL, OUTDOORS, STEP_ON_WARPS, WALLS, area, flies_first, is_center, journey, plan, storm
 from .game import Game, game
 from .story import (mentor_center, next_step, prop, rematch, rival_name, rival_now, rival_spot, shows, trial, way)
 from .replies import report
-from .walking import (back_to_the_map, blocked_by, boulders, folder_now, follow, free, in_the_way, mossdeep, need_bike, needed, plain_push,
+from .walking import (back_to_the_map, blocked_by, boulders, carried_on, folder_now, follow, free, in_the_way, mossdeep, need_bike, needed, plain_push,
     pressed_ice, push, pushed_note, ready, search, sootopolis, step_on, switch_order, walk, walk_xy)
 from .battles import settle, tell
 from .services import center_name, fly, flyable, hall_open, heal, nearest_centers
@@ -55,8 +55,11 @@ def villain(g: Game, who: str) -> tuple:
                         ("MtPyre_Summit", g.badges() >= 6 and not g.flag(0xD4)),
                         ("MagmaHideout_4F", not sea and g.flag(0xD4) and not g.flag(0x6F)),
                         ("SlateportCity_Harbor", sea and g.flag(0x6F) and not g.flag(0x61)),
-                        ("MossdeepCity_SpaceCenter_2F", not sea and g.badges() == 7 and not g.flag(0x75)),
-                        ("SeafloorCavern_Room9", g.badges() == 7 and g.flag(0x75) and not g.flag(0x81)),
+                        # (VAR_MOSSDEEP_CITY_STATE and HM Dive, not FLAG_DEFEATED_MAGMA_SPACE_CENTER: the rival's call soon
+                        # after clears that flag again, and Archie was "not out now" in his own cave, TLS-053)
+                        ("MossdeepCity_SpaceCenter_2F", not sea and g.badges() == 7
+                         and struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * 0x5D, 2))[0] < 3),
+                        ("SeafloorCavern_Room9", sea and g.badges() == 7 and g.flag(0x7B) and not g.flag(0x81)),
                         ("SootopolisCity", True), ("MarineCave_End" if sea else "TerraCave_End", True)):
         if not now:
             continue
@@ -154,6 +157,8 @@ def find(g: Game, to: str):
             raise gba.ToolError(f"No storm is up now. {ASK_STORM}")
         route, x, y, sea = up
         return "tile", route, (x, y if sea else y + 1), "the storm's dark patch" if sea else "the storm's cave mouth"
+    if want in ("totemden", "thetotemden", "totem"):  # the cave on Route 118, as the quest log and the Leaders name it (TLS-058)
+        return "tile", "Route118", (9, 7), "the TOTEM DEN"
     if want in ("guardian", "trialguardian"):
         site = trial(g)
         if not site:
@@ -270,6 +275,7 @@ def go(name: str, to: str, fight: bool = True) -> str:
       someone on this map by kind: "nurse", "mentor", "aide" (kinds as `look` lists them). Then `interact`.
       a wild Pokémon you can see: "ZIGZAGOON", or "wild" for the nearest. You walk into it and the battle starts.
         (Wild Pokémon appear in tall grass, caves and water as you walk around in them; `look` lists those in view.)
+      "TOTEM DEN": the cave on Route 118; "storm": the storm's cave mouth or dark patch
       a tile: "12,7" on this map, "FortreeCity 25,8" from anywhere
     On every map it passes through, the trip beats the trainers left there and picks up the item balls;
     battles are fought as an average player would (one line each in the reply) and a worn-out party is
@@ -313,6 +319,42 @@ def go(name: str, to: str, fight: bool = True) -> str:
     views, arrived, spot = {}, None, None  # (for blocked_by: who stood where on each map of this trip)
     deadline, heals, cleared, halted = g.deadline, 0, set(), {}  # (one deadline for the whole call, trips inside it too)
     later = lambda: f"Still on the way to {label}: this call's time is up. Call `go` again."
+    def searched(number: int, spot: tuple) -> str:
+        """The way to someone walked out in the room itself (walking.search), and what is found there."""
+        found = search(g, spot)
+        if found is None:
+            g.pending = {"target": target, "number": number, "spot": spot}
+            return told() + later() + g.poll()
+        if not found:
+            return ""
+        walk_xy(g, *spot)
+        why, said = g.advance()
+        return (met(g, label, number) if why == "free" and not said else "") + report(g, why, said)
+    def maze() -> str | None:
+        """walking.mossdeep: a reply where something stops it (or its time), else None and the trip goes on."""
+        nonlocal deadline
+        said = mossdeep(g)
+        if said is False:
+            g.pending = {"target": target, "spot": None}
+            return told() + later() + g.poll()
+        if said is None:
+            deadline = float("inf")  # it failed: go on to say so, not "call again" for ever
+        return said or None
+    # A search of this room that the last call's time cut short goes on first: any step taken before it would undo it.
+    cut, g.pending = (None, g.pending) if nested else (g.pending, None)
+    if g.unfinished and not nested and not (cut and cut["target"] == target and g.map_folder() == g.unfinished["folder"]
+            and (g.player()["x"], g.player()["y"]) == g.unfinished["start"][:2]):
+        g.unfinished = None  # asked for something else, or moved since: from the start
+    if cut and g.unfinished and free(g):
+        if cut["spot"] is None:
+            pressed.add("maze")
+            reply = maze()
+        else:
+            pressed.add("searched")
+            label = target[3]  # (as the loop below has it: `met` asks by the trainer's name)
+            reply = searched(cut["number"], cut["spot"]) or None
+        if reply:
+            return reply
     def kept(kind: str) -> None:
         """A snapshot of the spot, to try the same call again by hand: the League's "No way" and Victory Road's loop (ten
         runs, Dec 20) showed in no copy made afterwards. states/KIND.ss holds the last one, stops.log every one."""
@@ -324,6 +366,8 @@ def go(name: str, to: str, fight: bool = True) -> str:
     for _ in range(120):
         if time.monotonic() > deadline:
             return told() + later() + g.poll()
+        if free(g):
+            carried_on(g)
         if fight and target[0] != "wild" and not getattr(g, "healing", False):
             front(name, g)
             # (not inside the League: no Center can be reached there, and the trip must go on to the next room. Ground and Grass sat there, Dec 18)
@@ -343,7 +387,9 @@ def go(name: str, to: str, fight: bool = True) -> str:
                 been.clear()
         me, folder = g.player(), g.map_folder()
         if (fight and target[0] != "wild" and folder not in cleared and not getattr(g, "healing", False) and not getattr(g, "sweeping", False)
-                and not label.startswith("the storm's")):  # (no trainers and items on the way to a storm: the trip is for its cave)
+                and not label.startswith("the storm's")  # (no trainers and items on the way to a storm: the trip is for its cave)
+                # ...nor on Routes 132 to 134 in passing: going after them, a current took you off the way, and round the world
+                and (not area(folder).one_way or target[0] in ("person", "tile") and target[1] == folder)):
             cleared.add(folder)  # every map on the way: its trainers and its items
             stop = clear_map(name, g, heard, deadline)
             if stop:
@@ -562,13 +608,11 @@ def go(name: str, to: str, fight: bool = True) -> str:
         if leg is None and folder != "SootopolisCity_Gym_1F" and target[0] == "person" and target[1] == "SootopolisCity_Gym_1F":
             # Juan can't be planned to until the ice is walked: first to his floor (from the basement: down the slides, up the ladder)
             leg = plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me), g.can(), lambda b, came: b.folder == "SootopolisCity_Gym_1F")
-        if leg is None and folder == "MossdeepCity_Gym" and target[0] == "person" and target[1] == folder and "maze" not in pressed:
+        if leg is None and folder == "MossdeepCity_Gym" and target[0] == "person" and target[1] == folder and "maze" not in pressed and not nested:
             pressed.add("maze")
-            said = mossdeep(g)
-            if said:
-                return said
-            if said is None:
-                deadline = float("inf")  # it failed: go on to say so, not "call again" for ever
+            reply = maze()
+            if reply:
+                return reply
             continue
         if "PUSHABLE_BOULDER" in g.can():  # (also when a way round through other rooms was planned: it led back here, in a loop)
             # Strength boulders (Seafloor Cavern, Victory Road). Where one push opens the way, it is pushed. shortcut: the
@@ -646,10 +690,9 @@ def go(name: str, to: str, fight: bool = True) -> str:
         if leg is None and target[0] == "person" and target[1] == folder and a.width * a.height <= 2500 and "searched" not in pressed and not nested \
                 and a.json["map_type"] == "MAP_TYPE_INDOOR":  # (outdoors it is a tree to Cut or water: Route 116 took minutes, Dec 23)
             pressed.add("searched")  # a maze of warp pads and spin tiles (Mossdeep Gym): find the way by walking it
-            if search(g, spot):
-                walk_xy(g, *spot)
-                why, said = g.advance()
-                return (met(g, label, number) if why == "free" and not said else "") + report(g, why, said)
+            reply = searched(number, spot)
+            if reply:
+                return reply
         ashore = target[1] if target[0] == "maps" else {target[1]} if target[0] == "person" else set()
         if leg is None and not nested and re.fullmatch(r"EverGrandeCity_\w+Room", folder) and ("league", folder) not in pressed:
             # The League: the way on opens when the room's own trainer is beaten, and after a loss all of them wait again.
@@ -759,7 +802,7 @@ def go(name: str, to: str, fight: bool = True) -> str:
                         "talk to the person who offers it. Mr. Briney's boat waits where you last got off it: Route104_MrBrineysHouse, the beach of "
                         f"Route109 (south of Slateport) or DewfordTown. Otherwise come back later.{way(g)}") + g.poll()
             kept("noway")
-            who = blocked_by(g, views, arrived, spot)
+            who = blocked_by(g, views, arrived, spot) or wall(g, folder).strip()  # (in the chamber its own wall is read live)
             if not who and target[0] == "person" and folder != target[1] and "_Gym" in target[1]:
                 # a Leader behind the Gym's puzzle can't be planned to: what shuts the Gym itself? (Juan's, TLS-043)
                 who = blocked_by(g, views, lambda b, came: b.folder == target[1], None)
@@ -769,7 +812,7 @@ def go(name: str, to: str, fight: bool = True) -> str:
                     f"water or a ledge is in the way.{way(g)} `look` shows this map.") + g.poll()
         if leg == ():
             if target[0] == "maps":
-                return told() + f"You are on {folder}.{above(a)}" + g.poll()
+                return told() + f"You are on {folder}.{above(a)}{wall(g, folder)}" + g.poll()
             walk_xy(g, *spot)
             if fight and target[0] == "person" and label in TRAINER_IDS and not g.beaten(label):
                 beat = area(target[1]).json["object_events"][number]["movement_type"]
@@ -786,21 +829,21 @@ def go(name: str, to: str, fight: bool = True) -> str:
                 then = {"the storm's dark patch": "You are on the storm's dark patch. Now go(to=\"MarineCave_End\"): it dives here (no Pokémon has to know "
                                                   "Dive) and walks in past the grunts; then go(to=\"MarineCave_End 9,26\"): the boss, then the legendary.\n",
                         "the storm's cave mouth": "The storm's cave mouth is right above you. Now go(to=\"TerraCave_End\"): it walks in past the grunts; "
-                                                  "then go(to=\"TerraCave_End 17,26\"): the boss, then the legendary.\n"}
+                                                  "then go(to=\"TerraCave_End 17,26\"): the boss, then the legendary.\n",
+                        "the TOTEM DEN": "The TOTEM DEN is the cave right above you: today's totem waits in it (`interact`; one a day, from the 3rd "
+                                         "Badge). Your mentor beside it trains a stat for a BOTTLE CAP: go(to=\"mentor\").\n"}
                 now = g.player()
                 there_now = g.map_folder() == there and (now["x"], now["y"]) == tuple(spot)
-                if label in then and why == "free" and not said and not there_now and (now["x"], now["y"]) != (me["x"], me["y"]):
-                    continue  # the walk was cut short (a long way over water): on from here
+                if why == "free" and not said and not there_now and (now["x"], now["y"]) != (me["x"], me["y"]) and (label in then or "cut" not in pressed):
+                    pressed.add("cut")  # (once, for any other tile: one beside a wall is never stood on)
+                    continue  # the walk was cut short (a long way over water, a landing from it): on from here
                 return told() + (then.get(label, "") if why == "free" and there_now else "") + report(g, why, said)
             now = g.player()
             if why == "free" and not said and abs(now["x"] - spot[0]) + abs(now["y"] - spot[1]) > 2 and len(pressed) < 12:
                 if (now["x"], now["y"]) == (me["x"], me["y"]) or (folder, now["x"], now["y"], "cut short") in pressed:
                     # no step forward: the room isn't what its map says (turning gates). Find the way by walking it.
-                    if a.width * a.height <= 2500 and search(g, spot):
-                        walk_xy(g, *spot)
-                        why, said = g.advance()
-                        return (met(g, label, number) if why == "free" and not said else "") + report(g, why, said)
-                    return f"No way to {label} was found in this room. `look`, or `screenshot`.\n" + report(g, *g.advance())
+                    reply = searched(number, spot) if a.width * a.height <= 2500 else ""
+                    return reply or f"No way to {label} was found in this room. `look`, or `screenshot`.\n" + report(g, *g.advance())
                 pressed.add((folder, now["x"], now["y"], "cut short"))  # a floor switch on the way moved the barriers: plan again from here
                 continue
             if target[0] == "person" and why == "free" and not said and len(pressed) < 12:
@@ -841,6 +884,12 @@ def go(name: str, to: str, fight: bool = True) -> str:
             who = blocked_by(g, views, arrived, spot)
             return told() + f"Something blocks the way to {label}{': ' + who if who else f' here.{way(g)} `look`, or `screenshot`.'}\n" + report(g, why, said)
     return f"Gave up on the way to {label} after 60 legs.{way(g)} `look`, or `screenshot`.\n" + report(g, *g.advance())
+
+
+def wall(g: Game, folder: str) -> str:
+    """What opens the wall of the chamber `folder`, while it is shut (maps.WALLS); else ""."""
+    flag, what = WALLS.get(folder, (0, ""))
+    return f" {what}" if what and not g.flag(flag) else ""
 
 
 def above(a) -> str:
