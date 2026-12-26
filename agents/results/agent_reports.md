@@ -1,10 +1,10 @@
-# Agent reports, Dec 26 07:52
+# Agent reports, Dec 26 08:07
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (5)
 
-### ghost-average-0-r2x54 (8 badges, playing)
+### ghost-average-0-r2x54 (8 badges, done)
 - **0:48 RustboroCity_Gym**: Roxanne's Amaura used Take Down (a Normal move) and it hit my Ghost-type Duskull and Shuppet for full damage, although the type chart says NORMAL vs GHOST is x0. Either Take Down has a different type in this hack or the immunity is not applied to it; please check.
 - **6:54 FortreeCity_PokemonCenter_1F**: In the Fortree Gym, after beating CAMPER FLINT and BIRD KEEPER EDWARDO (a double battle at the entrance), the game showed Winona's defeat line "WINONA, I… I lost!" even though Winona had not been fought yet; she was still unbeaten and challenged afterwards.
 
@@ -15,7 +15,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (15)
 
-### ghost-average-0-r2x54 (8 badges, playing)
+### ghost-average-0-r2x54 (8 badges, done)
 - **0:32 RustboroCity_PokemonCenter_1F**: Walking to Roxanne with go() walked me into Rustboro Gym's trainers (Josh, Tommy) and fought them one after another with no chance to heal or switch; Gastly fainted on Josh and Duskull lost to Tommy's Geodude+Dwebble. A warning or a stop before entering the gym would help.
 - **1:07 RustboroCity_PokemonCenter_1F**: Rival MAY on Route 103/Rustboro (Purrloin L16 then Houndour L18, Treecko) beat a pure GHOST team (Duskull L17, Shuppets L14-15, Gastly L17). Ghost moves Astonish/Night Shade/Shadow Sneak are 'not very effective' vs Dark (Purrloin, Poochyena), and the only Dark moves on hand (Payback, Thief) are also resisted by Dark. A ghost-only team has almost no STAB damage vs the Dark rival, and Shuppets can learn no Shadow Ball early. Suggest a Ghost move like Shadow Ball or Lick/Shadow Punch earlier, or a clear warning that the rival is a bad matchup.
 - **2:23 SlateportCity_PokemonCenter_1F**: Monotype Ghost is badly exposed: Dark is super effective on every Ghost (Poochyena, Houndour, Sableye-line, Purrloin-line trainers), so a Lv25 Shuppet at 60 HP dies to one wild Route 110 hit, and May's Houndour (Black Glasses, Snarl) one-shots whole teams. Training is slow because each wild fight ends in a faint; the team has no Dark-resisting or neutral answer besides Hex-after-status. Consider a Ghost-type buff or an earlier, cheaper source of Ghost/Psychic-neutral moves.
@@ -38,9 +38,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (24)
+## Reviews (26)
 
-### ghost-average-0-r2x54 (8 badges, playing)
+### ghost-average-0-r2x54 (8 badges, done)
 - **0:48 RustboroCity_Gym**: 8/10. A monotype Ghost run is a fun, distinct challenge, and catching Shuppets and Duskull on Route 104 felt rewarding. The Roxanne fight was tense: Rock Tomb hits hard and lowers Speed, which made the Ghost team feel fragile, but the Shadow Sneak priority finish felt clever. The team felt powerful enough once I had four Shuppets and a Duskull, though Ghost has thin dependable damage, so Rock and Ground bosses force a lot of swapping and healing. The dragging part was the constant healing and Super Potion use between trainers.
 - **1:32 DewfordTown_PokemonCenter_1F**: 8/10 Dewford's gym trainers and Brawly's Meditite, Mienfoo and Machop are fun for a ghost monotype, since Fighting and Normal moves whiff and the fight is a real puzzle of switching. Brawly's team felt tough at L15-18: the fight took 15 turns and three faints, which feels just strained enough. Ghost-only play rewards clever switching and makes the gym feel earned.
 - **2:47 MauvilleCity_Gym**: 8/10 — Badge 3 (Wattson): the ghost team won with type-neutral moves plus Haunter's Thief and Duskull's Payback; the Mauville gym trainers were fun but the electric leader was easy once the team was levelled. Route 110 May with a Dark/Fire Houndour was the hard wall: three losses before it clicked, which felt sharp for a ghost-only team with no good answer to Dark. Normal-type foes like Linoone gave us no damaging ghost move, so Thief and Payback carried; that felt like a monotype trap. Fly unlock and Morty's beeps keep the pace nice.
@@ -48,6 +48,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:52 PetalburgCity_Gym**: 8/10. Being an all-Ghost run is a real puzzle: Norman's all-Normal team makes Ghost moves useless, so you have to lean on Psychic and Dark moves and level up. Fighting Norman felt fair once the team reached around L39-40; the frustration was losing repeatedly to Slaking's Dark-type Feint Attack, which one-shots every Ghost type, and having to grind to get past it. Wild Pokémon on Route 104 were too weak to train on at L40, which made the grind slow. The team felt powerful enough once Gengar got Psychic and Banette got Sucker Punch, but Ghost-types being weak to Dark leaves little room against bosses that carry Dark moves.
 - **6:54 FortreeCity_PokemonCenter_1F**: 8/10 A Ghost-only team is a fun, odd challenge: Haunter, Gengar and Banette feel great once they level up, and Dusclops is a surprisingly good tank. Norman was a real wall at L35-40 because every Normal-type of his shrugs off Ghost moves, so the team had to lean on Psychic and Dark, which made me think harder about the roster. Winona's gym was fair; her Jumpluff and Swellow went down to Ghost moves at L45-ish. The Gym Leader fights feel tough but earned, and the Exp Share kept the whole team growing.
 - **8:26 MossdeepCity_Gym**: 8/10. Badges 5 to 7 were fun: Winona's flyers, the Magma Hideout showdown with Maxie, and the twins' double battles where Banette and Gengar really carried. The Mossdeep gym's trick-house trainers come in a rush, so the auto-battles blur a bit. Ghost moves against Psychic and Steel gyms felt powerful: Dark Pulse and Shadow Ball did the work, and Banette at L50+ outclassed the gym leaders. The team never felt underpowered against bosses, though a few gym leaders are pushed into a little too much cheap damage.
+- **13:18 EverGrandeCity_HallOfFame**: 8/10: The Monotype Ghost run was fun in the end: the Elite Four and Champion Wallace felt beatable with Banette, Gengar, Noctowl and Dragapult once I had Fairy and Bug coverage (Noctowl's Moonblast, Dragapult's U-Turn) against Sidney's Dark team. The Elite Four pushed hard: Sidney's Mega Absol one-shot my Ghost types and I lost three times, which felt tough but fair. Healing inside the League depends on the bag (no Pokemon Center between rooms), which worked but felt thin. The Hall of Fame credits are very long, dozens of staff screens that B only skips a few at a time, which felt like a slog after the battles.
+- **13:19 LittlerootTown_BrendansHouse_2F**: 8/10: Best: the Elite Four and Champion fights, where a Ghost team with Noctowl's Moonblast and Dragapult's U-Turn had to think about type coverage, and the win over Drake and Wallace felt earned. Worst: Sidney's Mega Absol one-shot my Ghost types and cost three losses, and the League gives no Pokemon Center between rooms, so healing depends on what is in the bag. The team felt powerful against the bosses once it had Fairy and Bug coverage, but Psychic is useless against Dark and Ghost is weak to Dark, so Monotype Ghost needs a lot of care in the late game. The Hall of Fame credits are long and slow to skip.
 
 ### ghost-average-1-r2x54 (8 badges, playing)
 - **0:46 RustboroCity_Gym**: 6/10. Beating Roxanne with Litwick (Hex) and a Duskull felt good, and the Litwick levelling fast from Exp Share is satisfying. But the early ghost hunt is thin: Route 104 wilds are Lv6 next to my Lv14, so training there gives almost nothing, and the few ghosts (Shuppet, Duskull) need luck to catch. Ghost moves are neutral against Roxanne's rock team, so Hex and Shadow Sneak carried, and Ember is weak to rock. Trainers like Gina refuse to battle a one-Pokemon team, which feels punishing for a monotype run. Team felt powerful only after two ghosts were on hand; a single Pokemon in the early game is fragile.
@@ -72,7 +74,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (16)
 
-### ghost-average-0-r2x54 (8 badges, playing)
+### ghost-average-0-r2x54 (8 badges, done)
 - **0:48 RustboroCity_Gym**: The DexNav screen (opened from the gym map) shows a plain image with no visible text or labels on this screen, so it is not clear what to do; the screen needs visible instructions and labels for its options.
 - **1:32 DewfordTown_PokemonCenter_1F**: Battle report after a fight lists the Pokémon with "Fainted" but the auto-battle doesn't show which move each used; a short per-turn summary would help the player judge whether a switch was needed.
 - **5:52 PetalburgCity_Gym**: The move-learn screen ("Should another move be forgotten and replaced with Roost?") is hard to use: you must DOWN to the fifth line and press A, and it is not stated on screen which line is the new move. Clearer change: show the new move highlighted at the top of the list with a clear "Keep old move" option, and list each move's power and type next to its name.
@@ -94,9 +96,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:40 FortreeCity_Gym**: The "Next" line in state and the go tool's "something unseen blocks the GYM" message do not say what to do except "Steven on Route 120" with no pointer to the Devon Scope usage; a clearer hint like "Use Devon Scope on an invisible Pokémon" would help. Also the Shedinja caught while the party was full went to BOX1 silently, which is fine but could show a notice in the Pokémon screen.
 - **7:35 MossdeepCity_Gym**: QUESTS screen (START > QUESTS): every entry carries a NEW tag, and the header reads "Open 7 / Done 0" even though six Gyms and the Mind Badge are already won. Nothing marks which quests are finished, so it is hard to tell progress apart. Change: show finished quests in a separate group or with a check mark, and clear NEW once the entry has been seen.
 
-## Lost, and asked for help (14)
+## Lost, and asked for help (19)
 
-### ghost-average-0-r2x54 (8 badges, playing)
+### ghost-average-0-r2x54 (8 badges, done)
 - **0:32 RustboroCity_PokemonCenter_1F**: Where to find ghost-type Pokémon (Gastly, Shuppet, Duskull, Drifloon, Misdreavus) early in Hoenn for a ghost monotype team, and how to get the Rustboro gym leader Roxanne's team beaten with only two ghosts.
 - **1:00 Route116**: Team Aqua stole Devon's goods and fled east along Route 116, but the east part of Route 116 seems closed to me (no path to Verdanturf or the eastern tunnel door at 65,10). Where do I go to chase the thief?
 - **7:58 AquaHideout_1F**: Team Aqua hideout in Lilycove cove: Archie is not found and the Wailmer blocks the sea to Mossdeep; where is Archie and how do I reach him?
@@ -107,6 +109,11 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **0:19 RustboroCity_PokemonCenter_1F**: Where are the early ghost-type Pokémon (Shuppet, Duskull, Gastly) to catch in this monotype ghost run, and how do I beat Roxanne with only one Litwick?
 - **2:49 FallarborTown_PokemonCenter_1F**: Tabitha on Mt. Chimney: Mightyena L26 (Dark) beats our Ghost team. Is there a better way than Shadow Sneak / Shadow Ball, or a Pokemon to catch for Tabitha's team?
 - **4:29 PetalburgCity_Mart**: Petalburg Gym leader Norman: Normal-type team (Spinda, Vigoroth, Kecleon, Linoone, Slaking). Our all-Ghost team has no super effective attack against Normal; how do we get past Slaking and Kecleon?
+- **10:42 Route134**: Route 134 dive spot: where exactly is the dark patch in the water to Dive for the Desert Ruins key (Regirock)?
+- **10:43 Route134**: Route 134 Legends quest says DIVE at the dark patch at sea to open the ruins (Regirock). I can't tell which water tile is the dark patch; where exactly is the dive spot on Route 134?
+- **10:59 Route111**: Route 111 Desert Ruins door at (29,87) is blocked when walking up from (29,88); no visible way in. What opens it or what is the route to Regirock?
+- **11:00 Route134**: Route 134: where exactly is the DIVE spot (dark patch in the sea) that opens the sealed ruins? I am at (10,18) and can't find it.
+- **11:11 Route105**: Route 105: where is the Island Cave entrance (Regice)? I can surf and dive here, but no cave entrance is visible on the water or land I've searched.
 
 ### ghost-average-2-r2x54 (8 badges, done)
 - **0:07 OldaleTown**: Next says meet Prof. Birch's child on Route 103 north of Oldale, but I walked all of Route 103 and found only trainers and no rival. Where does the rival appear?

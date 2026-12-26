@@ -20,12 +20,14 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA rematch | 2 | 2 | 1.0 | 9.0 | 0.0 |
 | NORMAN rematch | 1 | 0 | - | - | - |
 | BRAWLY rematch | 1 | 1 | 1.0 | 11.0 | 0.0 |
-| SIDNEY | 2 | 1 | 4.5 | 7.0 | 5.5 |
-| PHOEBE | 2 | 2 | 2.0 | 6.5 | 0.0 |
-| GLACIA | 2 | 1 | 2.0 | 6.0 | 0.0 |
-| DRAKE | 2 | 1 | 1.0 | 8.0 | 0.0 |
+| SIDNEY | 2 | 1 | 5.0 | 8.0 | 7.0 |
+| PHOEBE | 2 | 2 | 2.5 | 8.0 | 0.0 |
+| GLACIA | 2 | 1 | 2.5 | 7.0 | 0.0 |
+| DRAKE | 2 | 1 | 1.5 | 8.0 | 0.0 |
+| WALLACE | 2 | 2 | 1.0 | 6.0 | 0.0 |
+| FLANNERY rematch | 1 | 1 | 1.0 | 7.0 | 2.0 |
+| WATTSON rematch | 1 | 1 | 1.0 | 11.0 | 3.0 |
 | ROXANNE rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
-| WALLACE | 1 | 1 | 1.0 | 6.0 | 0.0 |
 
 ## ghost-average-0-r2x54
 
@@ -104,6 +106,27 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **DRAKE, try 1: lost** (+5 above; before: 0 wild, 0 trainers, 0 min)
   - DRAGAPULT:67 GENGAR:70 NOCTOWL:68 BANETTE:74 BANETTE:75 BANETTE:72
   - against SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70
+- **SIDNEY, try 5: lost** (+8 above; before: 0 wild, 0 trainers, 5 min)
+  - DRAGAPULT:68 GENGAR:71 NOCTOWL:68 BANETTE:75 BANETTE:76 BANETTE:73
+  - against MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **SIDNEY, try 6: lost** (+8 above; before: 0 wild, 0 trainers, 6 min)
+  - DRAGAPULT:68 GENGAR:71 NOCTOWL:68 BANETTE:76 BANETTE:76 BANETTE:73
+  - against MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL_MEGA:68
+- **SIDNEY, try 7: won (their HP set to 1 after 5 losses)** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - NOCTOWL:68 GENGAR:71 DRAGAPULT:68 BANETTE:76 BANETTE:76 BANETTE:73
+  - against MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - NOCTOWL:69 GENGAR:72 DRAGAPULT:69 BANETTE:76 BANETTE:77 BANETTE:74
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - NOCTOWL:69 GENGAR:72 DRAGAPULT:69 BANETTE:77 BANETTE:77 BANETTE:74
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 2: won** (+8 above; before: 0 wild, 0 trainers, 4 min)
+  - NOCTOWL:70 GENGAR:73 DRAGAPULT:70 BANETTE:78 BANETTE:78 BANETTE:75
+  - against SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE_MEGA:70
+- **WALLACE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - NOCTOWL:70 GENGAR:73 DRAGAPULT:70 BANETTE:78 BANETTE:78 BANETTE:75
+  - against WAILORD:66 TENTACRUEL:66 LUDICOLO:67 WHISCASH:68 MILOTIC:69 GYARADOS:72
 
 ## ghost-average-1-r2x54
 
@@ -161,6 +184,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 5: won** (+6 above; before: 4 wild, 0 trainers, 5 min)
   - TREVENANT:54 DUSCLOPS:63 BANETTE:62 DUSCLOPS:59 MIMIKYU_DISGUISED:58 BASCULEGION_M:49
   - against CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **FLANNERY rematch, try 1: won** (+7 above; before: 2 wild, 9 trainers, 19 min)
+  - DECIDUEYE:61 DUSCLOPS:65 BANETTE:65 DUSCLOPS:61 TREVENANT:55 MIMIKYU_DISGUISED:60
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WATTSON rematch, try 1: won** (+11 above; before: 3 wild, 10 trainers, 42 min)
+  - DUSCLOPS:69 MIMIKYU_DISGUISED:63 BANETTE:69 DUSCLOPS:65 TREVENANT:59 DECIDUEYE:62
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
 
 ## ghost-average-2-r2x54
 
