@@ -1,2 +1,3 @@
 - [0:06, 0 badges, Route103] Route 103 north of Oldale: the story says meet Prof. Birch's child there, but the boy at (20,12) only says 'My Pokemon is staggeringly tired' and won't battle. Where is the child?
 - [1:27, 2 badges, SlateportCity] Where is Captain Stern to deliver Devon's goods in Slateport? Stern is not at the Shipyard now.
+- [6:05, 6 badges, LilycoveCity] Team Aqua grunts block the corridor inside AquaHideout_1F at (13,11) and (14,11) and talking to them gives only a line, no battle; the sea route to Mossdeep is blocked and the quest log text talks about Mt. Chimney and Magma, which is confusing.

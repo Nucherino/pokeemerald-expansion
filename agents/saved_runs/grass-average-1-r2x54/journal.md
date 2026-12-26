@@ -69,3 +69,12 @@
 - [5:29, 5 badges, Route120] (auto) Caught: QUILLADIN:34. Party: BRELOOM:39 SHIINOTIC:40 APPLETUN:39 SCEPTILE:41 VILEPLUME:41 ROSELIA:39.
 - [5:32, 5 badges, Route120] (auto) Caught: DECIDUEYE:34. Party: BRELOOM:40 SHIINOTIC:41 APPLETUN:39 SCEPTILE:42 VILEPLUME:42 ROSELIA:40.
 - [5:34, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: BRELOOM:40 SHIINOTIC:41 APPLETUN:39 SCEPTILE:42 VILEPLUME:42 ROSELIA:40. Theirs: SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44.
+- [5:36, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: BRELOOM:40 SHIINOTIC:41 APPLETUN:40 SCEPTILE:42 VILEPLUME:42 ROSELIA:40. Theirs: SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44.
+- [5:37, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:37, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: BRELOOM:40 SHIINOTIC:41 APPLETUN:40 SCEPTILE:42 VILEPLUME:43 ROSELIA:40.
+- [5:38, 6 badges, FortreeCity_Gym] [5:40] Beat Winona, got FEATHER BADGE (6 badges) and TM92 Brave Bird. Won with Appletun (Dragon Pulse on Swellow) then Vileplume (Petal Blizzard on Pelipper). Sceptile died to Swellow Aerial Ace (Flying 2x on grass). Filed review 8/10 and UI note on PokeNav map legend. Next: heal, then next story step per state.
+- [5:42, 6 badges, Route121] (auto) Caught: EXEGGCUTE:39. Party: BRELOOM:41 SHIINOTIC:41 APPLETUN:41 SCEPTILE:42 VILEPLUME:43 ROSELIA:40.
+- [6:01, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:20, 6 badges, LavaridgeTown_PokemonCenter_1F] [6:20, 6 badges, Lavaridge PokeCenter] Wild ROTOM_MOW (grass/electric) is catchable as GRASS, but I KO'd it with Venoshock by accident (too strong after Hex crit). Lesson: weaken lightly and use Poke Ball before a KO. Next: cable car at Mt Chimney, Jagged Pass, Magma Hideout. Only 2 Great Balls left.
+- [6:23, 6 badges, MagmaHideout_2F_1R] (auto) Caught: RILLABOOM:41. Party: SHIINOTIC:45 SCEPTILE:46 APPLETUN:43 ROSELIA:43 VILEPLUME:45 BRELOOM:43.
+- [7:03, 6 badges, LavaridgeTown_PokemonCenter_1F] [7:03, 6 badges, Lavaridge PokeCenter] Beat MAXIE in Magma Hideout (Mightyena/Weezing/Crobat/Camerupt). Team: RILLABOOM 41, SCEPTILE 47, APPLETUN 45, VILEPLUME 46, BRELOOM 45, SHIINOTIC 45. Next: Capt. Stern at Slateport harbor (Aqua/Mossdeep sea route).
