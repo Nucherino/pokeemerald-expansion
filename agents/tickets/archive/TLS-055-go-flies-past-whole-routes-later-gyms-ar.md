@@ -2,7 +2,7 @@
 id: TLS-055
 team: tools
 title: `go` flies past whole routes: later Gyms are reached with 30 fewer trainers beaten and 2 levels lower
-status: open
+status: done
 needs_owner: yes
 size: normal
 seen: 45
@@ -20,3 +20,4 @@ Fly only where nothing is left behind: walk when the walked way crosses a map wi
 ## Log
 - tools lead, r2x54: counted over the 48 games' session replies (both rounds); code read, nothing run in the game.
 - Open question for the orchestrator: should players play like someone who explores or someone who flies? The owner may want the balance read one way.
+- Dec 26, the owner's word: half the games as explorers and half as flyers, and the mean of the two is the difficulty figure. Built as a setting, not a rule: `PLAY_TRAVEL=explorer` makes `go` walk (`travel.far_town`), the launcher's `TRAVEL=mixed` gives half the games each by type and starter (`playthrough.travel`), `status.json` records which a game is, and `check_play.py` (the TLS-038 part) checks both. An explorer here never flies by itself, like round 1's players; one that flies only where no unbeaten trainer is passed was not built.

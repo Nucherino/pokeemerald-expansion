@@ -158,6 +158,13 @@ def temper(kind: str, starter: int) -> str:
     return list(TEMPERS)[(3 * MENU_TYPES.index(kind) + starter) % len(TEMPERS)]
 
 
+def travel(kind: str, starter: int) -> str:
+    """How this game's `go` travels: TRAVEL=flyer (the default: a far trip flies first), explorer (it walks, and meets
+    the trainers on the way) or mixed: half the games each way, by type and starter, so a fleet gives both numbers."""
+    wanted = os.environ.get("TRAVEL", "flyer")
+    return ("explorer", "flyer")[(MENU_TYPES.index(kind) + starter) % 2] if wanted == "mixed" else wanted
+
+
 def session(name: str, kind: str, level: str, starter: int, model: str, until: int, number: int, budget: float, turns: int, effort: str = "low", plain: bool = False) -> None:
     """One headless Claude Code session. It ends when the agent stops, or here when the game clock stalls."""
     HOME.mkdir(parents=True, exist_ok=True)
@@ -168,7 +175,7 @@ def session(name: str, kind: str, level: str, starter: int, model: str, until: i
     prompt = (BEGIN if fresh else RESUME).format(name=name, type=kind, notes="\n".join(line[:300] for line in journal[-12:]) or "(none yet)")
     server = {"mcpServers": {"gba": {"command": "uv", "args": ["run", "--quiet", str(REPO / "agents" / "mcp" / "mcp_server.py")],
                                       "env": {"DISPLAY": os.environ.get("DISPLAY", ":0"), "PLAY_UNTIL_BADGES": str(until), "PLAY_RUN": name,
-                                              "PLAY_TYPE_INDEX": str(MENU_TYPES.index(kind)), "PLAY_STARTER": str(starter),
+                                              "PLAY_TYPE_INDEX": str(MENU_TYPES.index(kind)), "PLAY_STARTER": str(starter), "PLAY_TRAVEL": travel(kind, starter),
                                               **({} if plain else {"PLAY_PICTURES": "1", "PLAY_HINTS": "ask"}),
                                               "PLAY_STUCK_MINUTES": "120"}}}}
     allowed = PLAY + ([] if plain else ["hint"])

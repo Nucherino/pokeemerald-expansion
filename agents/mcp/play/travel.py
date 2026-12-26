@@ -106,7 +106,9 @@ def far_town(g: Game, wanted: set) -> str:
     """The town to fly to first, on the way to one of the maps `wanted`, where that is much shorter than walking; else ""."""
     me, folder = g.player(), g.map_folder()
     towns = flyable(g)
-    if not towns or folder in LEAGUE:
+    # PLAY_TRAVEL=explorer (TLS-055): this player walks, and so meets the trainers on the way, as the players of the
+    # first round of 54 did. The flyer skips about 40 trainers a game and reaches the last Gyms two levels lower.
+    if not towns or folder in LEAGUE or os.environ.get("PLAY_TRAVEL") == "explorer":
         return ""
     start = (me["x"], me["y"], me["elevation"], me["surfing"])
     return towns.get(flies_first(folder, start, in_the_way(g, area(folder), me, wild=False), g.can(), set(towns), lambda b, came: b.folder in wanted), "")

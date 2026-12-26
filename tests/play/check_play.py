@@ -1314,6 +1314,11 @@ def check_replies() -> None:
     from play.common import FLAG_IDS
     number = FLAG_IDS["FLAG_HAS_MATCH_CALL"]  # no phone calls on the way
     g.e.write(g.save1() + g.flags_at + number // 8, bytes([g.u8(g.save1() + g.flags_at + number // 8) & ~(1 << number % 8)]))
+    from play import travel  # TLS-055: an explorer's `go` does not fly by itself
+    assert travel.far_town(g, {"PetalburgCity_Gym"}), "a flyer flies to Petalburg from Route 112"
+    os.environ["PLAY_TRAVEL"] = "explorer"
+    assert travel.far_town(g, {"PetalburgCity_Gym"}) == "", "an explorer walks"
+    del os.environ["PLAY_TRAVEL"]
     seconds, play_tools.CALL_SECONDS = play_tools.CALL_SECONDS, 0
     call("go", "Still on the way to NORMAN: this call's time is up. Call `go` again.", to="NORMAN", fight=False)
     play_tools.CALL_SECONDS = seconds

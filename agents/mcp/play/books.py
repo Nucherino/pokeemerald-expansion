@@ -207,6 +207,7 @@ class KeepsBooks:
         s.update(badges=max(badges, s["badges"]), trainers=max(trainers, s["trainers"]), playtime=playtime)
         kind = struct.unpack("<H", self.e.read(self.save1() + self.vars_at + 2 * (0x404E - 0x4000), 2))[0]  # VAR_MONOTYPE
         s["type"] = gba.TYPE_NAMES.get(kind, "?")  # the launcher restarts a run whose agent picked another type
+        s["travel"] = os.environ.get("PLAY_TRAVEL", "flyer")  # explorer or flyer (travel.far_town): the boss numbers are read by it
         if s["state"] == "playing":
             worst = max(s["losses"].items(), key=lambda kv: kv[1], default=("", 0))
             # (the Hall of Fame room too: the game clear flag is set there, but the credits end at the title, where the save reads 0)
