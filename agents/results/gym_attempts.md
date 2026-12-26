@@ -8,8 +8,10 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
 | ROXANNE | 3 | 2 | 2.3 | 5.3 | 42.0 |
-| BRAWLY | 3 | 1 | 2.5 | 6.5 | 43.5 |
-| WATTSON | 2 | 1 | 1.5 | 5.0 | 15.0 |
+| BRAWLY | 3 | 1 | 2.7 | 6.7 | 40.7 |
+| WATTSON | 3 | 2 | 1.3 | 4.0 | 10.7 |
+| FLANNERY | 3 | 0 | 2.0 | 2.0 | 9.0 |
+| NORMAN | 2 | 2 | 1.0 | 1.0 | 0.0 |
 
 ## fire-average-0-r3x54
 
@@ -31,6 +33,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+4 above; before: 3 wild, 16 trainers, 32 min)
   - CHARMELEON:29 GROWLITHE:25 DARUMAKA:25 VULPIX:26
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (+1 above; before: 11 wild, 34 trainers, 69 min)
+  - HOUNDOOM:30 GROWLITHE:30 DARUMAKA:31 VULPIX:31 CHARMELEON:34 TURTONATOR:30
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 2: won** (+1 above; before: 0 wild, 0 trainers, 6 min)
+  - HOUNDOOM:31 GROWLITHE:31 DARUMAKA:32 VULPIX:31 CHARMELEON:34 TURTONATOR:31
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+0 above; before: 0 wild, 3 trainers, 5 min)
+  - TURTONATOR:32 GROWLITHE:32 DARUMAKA:33 VULPIX:31 CHARMELEON:34 HOUNDOOM:31
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## fire-average-1-r3x54
 
@@ -55,6 +66,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 2: lost** (+5 above; before: 0 wild, 0 trainers, 0 min)
   - QUILAVA:23 GROWLITHE:18 VULPIX:18
   - against MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18
+- **BRAWLY, try 3: won** (+7 above; before: 30 wild, 1 trainers, 24 min)
+  - QUILAVA:25 ARCANINE:21 VULPIX:21
+  - against MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+2 above; before: 2 wild, 17 trainers, 29 min)
+  - ARCANINE:26 VULPIX:25 LITLEO:26 QUILAVA:27
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (-1 above; before: 3 wild, 35 trainers, 52 min)
+  - LITLEO:30 ARCANINE:31 SLUGMA:28 QUILAVA:32 VULPIX:30
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
 
 ## fire-average-2-r3x54
 
@@ -70,3 +90,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 2: won** (+6 above; before: 17 wild, 3 trainers, 22 min)
   - COMBUSKEN:31 BRAIXEN:28 GROWLITHE:27 DARUMAKA:25 LITLEO:25
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (+2 above; before: 7 wild, 33 trainers, 75 min)
+  - GROWLITHE:31 BRAIXEN:33 COMBUSKEN:35 LITLEO:30 TALONFLAME:32 DARUMAKA:32
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 2: won** (+3 above; before: 0 wild, 0 trainers, 5 min)
+  - DARUMAKA:33 BRAIXEN:34 COMBUSKEN:36 LITLEO:31 TALONFLAME:32 GROWLITHE:32
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+2 above; before: 0 wild, 2 trainers, 5 min)
+  - COMBUSKEN:36 BRAIXEN:34 GROWLITHE:32 LITLEO:31 TALONFLAME:32 DARUMAKA:33
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
