@@ -1,0 +1,2 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GROUND, starter HIPPOPOTAS:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route101] (auto) Caught: SANDSHREW:3. Party: HIPPOPOTAS:5 SANDSHREW:3.
