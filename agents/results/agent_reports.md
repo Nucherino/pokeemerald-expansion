@@ -1,24 +1,26 @@
-# Agent reports, Dec 26 07:52
+# Agent reports, Dec 26 08:07
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (5)
+## Bugs (6)
 
-### grass-average-1-r2x54 (8 badges, playing)
+### grass-average-1-r2x54 (8 badges, done)
 - **1:10 DewfordTown_PokemonCenter_1F**: In a wild battle in Granite Cave B2F, vs a wild Snivy, my Grovyle (2/52 HP, no trapping move on either side) was refused a switch: 'Grovyle can't be switched out, your turn is not spent'. I used Quick Attack instead and Grovyle fainted, then switching to Oddish worked. Expected: the switch to a healthy Pokémon should be allowed.
 - **10:57 MarineCave_End**: Route 111: the Desert Ruins door (directly south of a big rock mound at about 29,86) cannot be reached: walking north from 29,88 does nothing and interact does nothing, and go says there is no way round. No Rock Smash HM in the game path I have, so the Regirock ruin looks shut; a sign or a hint about the mound would help.
 - **11:58 VictoryRoad_B2F**: Victory Road B2F: a wild VENUSAUR listed at the same tile as my follower Pokémon. I can walk through it with no battle, and catch/go say something blocks it. Interact only reads a sign text. I tried stepping at it from several sides; it never started a battle.
+- **12:49 EverGrandeCity_PokemonLeague_1F**: Mega Glalie's Body Slam (Normal) showed "It's super effective!" against VILEPLUME (Grass/Poison) and SHIINOTIC (Grass/Fairy), where the type chart says Normal vs Grass/Poison is x1. Either the message is wrong or the move's type differs from what is shown. Also Mega Glalie one-shot a full-HP Shiinotic (185) and Vileplume (211) with Body Slam; Glacia's team hits hard, so the Elite Four fight felt unwinnable at Lv68 with an all-Grass team.
 
 ### grass-average-2-r2x54 (8 badges, playing)
 - **2:50 RustboroCity_Gym**: Rustboro Gym: Roxanne (ROXANNE_1) is already flagged as beaten, but I never fought her and my badge count stays at 3 (no Stone Badge). Talking to her only repeats "Since you are so strong, you should challenge other GYM LEADERS", so there is no battle and no badge. The Rustboro gym leader is unreachable as a Badge source; please give the Stone Badge or let her be fought.
 - **10:54 Underwater_SealedChamber**: Underwater_SealedChamber: the sign at (12,43) shows garbled text ("Ôç ぅá ÒÌëÌわ") instead of readable words when read with A.
 
-## Issues (13)
+## Issues (14)
 
 ### grass-average-0-r2x54 (8 badges, playing)
 - **6:24 Route120**: Caught-target Quilladin on Route 120 fainted to a final Brick Break before the Premier Ball was thrown; the catch flow gave no warning that a KO was near. Only 3 Poké Balls were in the bag, and 3 misses in a row used them all, so balls ran out fast.
+- **12:48 VictoryRoad_B1F**: Twice in Victory Road the catch helper fought a wild grass-type of my type (Hisui Decidueye, then Meowscarada) and KO'd it before any Ball was thrown: Meganium's Magical Leaf and Kartana's Sacred Sword were too strong and it did not weaken the foe first. Catch helper should use a weak move or status, or tell me before attacking, so I don't lose the catch.
 
-### grass-average-1-r2x54 (8 badges, playing)
+### grass-average-1-r2x54 (8 badges, done)
 - **0:51 RustboroCity_PokemonCenter_1F**: Rival MAY's Venipede (Lv14, Bug/Poison) beat a Lv18 Grovyle and then a Shroomish in two Poison Tails: Poison is super effective on pure Grass and our whole team is Grass-type, so poison users are a hard counter in a grass monotype. Not a bug, but a dangerous match-up with little warning.
 - **1:42 PetalburgCity_WallysHouse**: go(to="WALLY", fight=False) from Mauville City Pokemon Center routed the player by Mr. Briney's boat from Route 109 to Dewford, then to Route 104, and ended in Petalburg City's Wally house. The trip was very long and not what was asked (Wally appears as a trainer in Mauville; the route was not shown first). Maybe travel to a named NPC should stop and report where they are before sailing.
 - **1:48 MauvilleCity_PokemonCenter_1F**: Wally's Sinistcha (Lv21, Grass/Ghost) at Mauville Gym is brutal for a grass-only team: Calm Mind then Hex one-shots 55-69 HP Pokemon, and Giga Drain resists and heals it. Grass attacks are resisted and Sleep/Stun Spore fail on a Grass type. Only Dark-type Assurance (Grovyle) hit hard. Lost twice, with no way to stop Hex. Maybe lower its Calm Mind use or give a fair counter for monotype teams.
@@ -36,7 +38,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (19)
+## Reviews (21)
 
 ### grass-average-0-r2x54 (8 badges, playing)
 - **2:53 DewfordTown_Gym**: 8/10 for the Grass monotype so far: the early gyms are fair, Roxanne fell quickly and Brawly was a real wall at first but beatable once I levelled to the low 20s. The Croagunk poison double-hit on grass felt harsh, and the lost fights meant a grind back on Route 104 grass. Our team felt strong once it reached L22-25 and the Grass sustain (Absorb/Mega Drain) carried fights well. The rematch grind is slow with no clear trainer nearby, but the run felt rewarding.
@@ -46,13 +48,15 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:45 FortreeCity_Gym**: 8/10: The Winona fight was the highlight, a flying gym where Rock, Electric and Poison each had a clear job, and winning it after three tries felt earned. The stretch dragged mainly in grinding Route 120 up to level 40+ before Winona was winnable, and I kept checking team lists to see which grass types could hit Water/Flying and Fairy. The monotype team felt strong against bosses once every member was 40+, though Breloom fell early in the last fight and I had no good replacement for Rock coverage.
 - **8:40 MossdeepCity_Gym**: 8/10. The stretch from Fortree to Mossdeep was rich, with Magma Hideout, Maxie, the Aqua cove and a real Gym fight at the end. The double battle against Tate and Liza was tense and fun: Solrock's Sunny Day, Gardevoir and Lunatone's Calm Mind and Grumpig's Confuse Ray all made it hard. It dragged where my Grass team fainted one after another, and Confuse Ray on Meganium cost many turns. My team felt powerful against the Psychic Gym bosses thanks to Giga Drain and Sceptile's Assurance, but it ran out of healthy bodies at the end, so more Full Restores or Revives on hand would help.
 
-### grass-average-1-r2x54 (8 badges, playing)
+### grass-average-1-r2x54 (8 badges, done)
 - **0:35 RustboroCity_Gym**: 6/10 so far: the first gym was harder than it looked, and my first attempt was lost because the auto-battle played my team poorly. The Grass-only rule is a fun constraint, and catchable Budew and Shroomish give real choices. Roxanne's Rock team felt tense in a good way: Grass hits Rock hard, but Rock Throw nearly finished Grovyle. The team felt capable but thin, since Grass moves are few and Shroomish cannot learn Mega Drain, so more move variety for Grass Pokémon would help.
 - **2:10 MauvilleCity_Gym**: 6/10. The stretch from Slateport to Mauville had good moments (Route 110 May fight, Wally's Sinistcha, the Gym leader win), but it dragged with repeated losses on auto-battle, Route 110 especially. Grass-only was fun to build around, with Breloom and Shiinotic carrying, but several bosses (Sinistcha Grass/Ghost, Wattson's Chinchou line) felt built to punish single-type teams, and the Gym was only winnable by hand with Rock Slide and Seed Bomb. The team felt capable against the bosses once I played turn by turn, but not reliably on auto.
 - **3:24 LavaridgeTown_Gym_1F**: 6/10. Fun to build a grass-only team with evolutions, TMs and Exp Share levelling everyone along, and Mauville to Lavaridge felt like a real stretch with Team Magma and Maxie on Mt. Chimney. What dragged: every grass Pokémon is weak to Fire, so Flannery's gym was a wall, and my first try was lost to Torkoal's Overheat and Lava Plume. Torkoal's White Herb reset its stats mid-fight, which felt cheap. The team felt powerful against normal trainers, but against strong fire bosses it needed a rematch with healing and Rock/Ground coverage to win.
 - **3:44 PetalburgCity_WallysHouse**: 8/10 The Norman fight is a real gym battle: Slaking and Vigoroth hit hard and it felt like a proper test, and the Balance Badge scene with Wally's dad was a nice touch. The all-grass team felt powerful against Normal types with Fighting moves (Brick Break, Drain Punch) and Apple Acid, but Grovyle and Breloom went down fast and sleep piled up with only Full Heal to cure it. Grass has few answers to Normal bosses without Fighting or Dark moves, so the team needs more levels and variety before the next gyms.
 - **5:38 FortreeCity_Gym**: 8/10. The Route 120 wild catches (Seedot, Foongus, Quilladin, Decidueye) made the team feel alive, and the Exp. Share spread XP well. The Winona fight was the highlight: a grass team has to work for it, and Rock Slide plus Dragon Pulse on Appletun felt earned. Dragging moments: the first Winona attempts, where Flying moves hit every grass Pokémon 2x and Swellow out-sped us, and the long walks between Fortree trips. Confusing: a monotype grass run has very few answers to Flying and Water, so the team needs a Rock or Dragon mover to feel powerful against bosses. Team power was fine once we had Rock Slide and Brave Bird, but I wanted more Grass options against Flying.
 - **7:54 MossdeepCity_Gym**: 8/10. The Mind Badge fight with Tate and Liza was a fun double battle: their two-mind gimmick and the mix of Psychic, Steel and Ground teams made it feel like a real boss, and it was a clear step up from the trainers before it. Our all-grass team could still win, but Rillaboom went down to the psychic pressure, so the Psychic-heavy gym felt rough on grass types. The trainer gauntlet in the gym (Clifford, Nicholas, Virgil, Hannah, Sylvia, Nate) is long and mostly Psychic, so it drains HP before the leaders, and a Pokémon Center stop mid-gym would help. Overall the story and the Mind Badge reward (Calm Mind, Dive outside battle) are satisfying.
+- **13:28 EverGrandeCity_HallOfFame**: 8/10. Eight badges, the Elite Four and the champion made a satisfying climb, and the monotype Grass team (Rillaboom, Appletun, Sceptile, Shiinotic) carried the whole way. Mega Salamence in the Drake room was the real test: it outspeeds everything and its Dragon Claw hits Grass and Dragon hard, so Shiinotic's Fairy immunity and a Revive were what won it. Wallace's team was tough but beatable in three turns with the levels we had. Credits and Hall of Fame worked, apart from the name glitch I filed on that screen.
+- **13:29 LittlerootTown_BrendansHouse_2F**: 8/10. Best: the monotype Grass team felt like a real build, and the Elite Four to Champion climb rewards keeping levels up, with Revive and Moonblast on Shiinotic giving a satisfying answer to Mega Salamence. Worst: the Hall of Fame name line reads "Shiinotic/Shiinotic&", and the save drops you back on the title screen with only "New Game" hinted, which is easy to misread. Against the strong bosses the team felt powerful but not safe: Salamence outspeeds everything and Dragon Claw hits Grass and Dragon hard, so a single mistake could cost a Pokémon. Wallace's team was tough but beatable in three turns at these levels.
 
 ### grass-average-2-r2x54 (8 badges, playing)
 - **0:37 RustboroCity_Gym**: 8/10 for the first stretch: the route from Littleroot through Petalburg Woods to Rustboro moves fast, with lots of small trainers to beat and a Pokémon Center close by, and the grass-only team (Grookey, Seedot, Lotad, Budew) felt fine against Roxanne's rock team, with Water Gun and Razor Leaf doing the work. The Wally catch lesson is charming, though it needs a few extra A presses to get through. Lombre and Nuzleaf evolving mid-route was a nice surprise. The gym leader fight was short, which is fine for a first badge but made the battle feel a bit easy at this level.
@@ -63,7 +67,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:22 FortreeCity_Gym**: 6/10 Winning the Feather Badge took five tries: Winona's Swablu, Tropius, Pelipper and Swellow (L44 with Aerial Ace) hit grass types very hard, and the grass-only roster has almost no answer to Flying. The fight was fun once it came down to a Rillaboom finishing a 15% Pelipper, and the Exp. Share and Hyper Potion stock made the grind bearable. The long grind between tries on Routes 120/121 dragged, since the wild Pokémon there were too low to train on. Team felt powerful in the early sections but not against Winona: Volt Switch was refused on Rillaboom and Jumpluff, which made the Flying matchup a lot harder than it should be for a monotype run.
 - **7:51 MossdeepCity_Gym**: 8/10. The Mossdeep twins' double battle was tense and fun: Tate and Liza's Claydol, Xatu, Grumpig, Gardevoir, Lunatone and Solrock hit hard, and I lost Gloom, Rillaboom and Roselia on the way, so every switch mattered. Badge 7 (Mind) came after a long fight, and TM45 Calm Mind was a nice reward. The team felt powerful against bosses, but only just: grass types take heavy hits from Psychic and Fire in this gym, and Wood Hammer's recoil killed my Rillaboom. The Sucker Punch learn prompt in the middle of a double battle was confusing, and the foe HP bars jumped around (Xatu went 51% to 64%, Solrock 33% back to 100%), which made it hard to judge who to hit.
 
-## Screens and menus (17)
+## Screens and menus (18)
 
 ### grass-average-0-r2x54 (8 badges, playing)
 - **2:53 DewfordTown_Gym**: The 'state' Next line is clear, but the battle prompt only shows move names and PP, not type or power, so picking a move against a Dark/Fighting foe means guessing. Showing move type and power next to each option would help.
@@ -72,11 +76,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:40 MossdeepCity_Gym**: Trainer card: the badge row at the bottom is tiny and unlabelled, so you can't tell which Gym gave which badge without guessing from the picture, and the Time shows as "8 40" with a gap instead of "8:40". Name each badge on hover or in a list, and show the time with a clean colon. Otherwise the card is clear, with the white card, dark text and green header in the game's style.
 - **8:49 MossdeepCity_SpaceCenter_2F**: Double-battle ally picker (Steven's Space Center fight): after choosing two Pokémon there is no visible CONFIRM target; the bottom bar's CONFIRM/CANCEL cursor is invisible, and A on the wrong side opens "Cancel the battle?". Show a clear highlighted CONFIRM button, or confirm automatically once two are picked.
 
-### grass-average-1-r2x54 (8 badges, playing)
+### grass-average-1-r2x54 (8 badges, done)
 - **0:35 RustboroCity_Gym**: Pokédex INFO page (Budew entry): the 'Weak to' row is tiny and its type chips are squeezed against the bottom of the screen, while the description box covers the lower half, so weaknesses are hard to read at a glance. A larger weakness row, or a separate page for type matchups, would be clearer.
 - **2:10 MauvilleCity_Gym**: POKéDEX list screen (START > POKéDEX): the header reads "Seen 59 Own 10 Grass caught 10/128" in small text, and it is unclear whether "Grass caught" counts only the grass-type species you own or the whole dex. The unseen entries show as "----------" with no hint of what they are. I'd change the header to "Grass: 10/128 owned" and show a silhouette or type icon for unseen entries. I could not find a DexNav screen in the START menu (only POKéDEX, POKéMON, BAG, POKéNAV, Aaa, SAVE, OPTION), so the DexNav is hard to find.
 - **3:44 PetalburgCity_WallysHouse**: Battle switch prompt: after a faint, the 'who comes in' list shows only numbers and names with HP, so it is unclear which party slot is which until you read the state. Also, sleeping Pokémon still show as selectable moves in the battle menu with no sign they cannot act this turn. A small marker for 'asleep: cannot act' on the move menu would help.
 - **5:38 FortreeCity_Gym**: PokéNav HOENN MAP FULL VIEW: the map is readable, with clear town markers and a cursor name box at the bottom. Hard to read: the small map icons (red, grey, blue dots) have no legend, so you cannot tell gyms, Pokémon Centers or dungeons apart. Change: add a small key next to the name box (gym icon, centre icon, cave icon), or let the name box show the town's gym leader and type, so the map shows what matters for a monotype run.
+- **13:28 EverGrandeCity_HallOfFame**: Hall of Fame screen (CB2_HallOfFame): the Shiinotic entry reads "Shiinotic/Shiinotic&" under its sprite, where a single name should be shown. The name line looks garbled or doubled; it should show just the Pokémon's name, and the Lv and IDNo line below it is fine.
 
 ### grass-average-2-r2x54 (8 badges, playing)
 - **0:37 RustboroCity_Gym**: The Wally catch tutorial drops you into the bag menu with a Poké Ball already selected and a USE/CANCEL box, with no hint of what to press; a short prompt like 'Throw the Ball?' would be clearer. Also the party screen during battle shows PP but not move type clearly enough at a glance.
@@ -88,7 +93,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:22 FortreeCity_Gym**: Bag screen (START > BAG): the pocket is shown only by a small icon row at the top-left, and the current pocket's name appears only in the title, so it is easy to lose track of which pocket you are in. Suggest a larger pocket label, e.g. "ITEMS" with an arrow to the others. Otherwise the list, the item description box and the cursor are clear and readable.
 - **7:51 MossdeepCity_Gym**: Battle screen in a double battle: the foe HP shown as "about X%" is not reliable; it moved up and down (Xatu 51% to 64%, Solrock 33% back to 100%), so it is hard to know which foe to finish. Show exact or steadier HP bars, and show status (confused, asleep) next to each Pokémon's name in the summary, not only in the text log.
 
-## Lost, and asked for help (30)
+## Lost, and asked for help (31)
 
 ### grass-average-0-r2x54 (8 badges, playing)
 - **9:39 SootopolisCity**: Quest says dive Route 126 into Sootopolis and find Wallace in the Cave of Origin, but no walk or surf route to Cave of Origin from Sootopolis City is found; where is the way?
@@ -98,7 +103,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **11:26 Route134**: Route 134 dive spot: where is the dark patch in the sea that opens the sealed ruins (Desert Ruins, Island Cave, Ancient Tomb) for the Regi legends?
 - **11:41 Route134**: Route 134 DIVE spot that opens the Sealed Chamber / Desert Ruins: where exactly is the dive spot on Route 134?
 
-### grass-average-1-r2x54 (8 badges, playing)
+### grass-average-1-r2x54 (8 badges, done)
 - **0:06 Route103**: Route 103 north of Oldale: the story says meet Prof. Birch's child there, but the boy at (20,12) only says 'My Pokemon is staggeringly tired' and won't battle. Where is the child?
 - **1:27 SlateportCity**: Where is Captain Stern to deliver Devon's goods in Slateport? Stern is not at the Shipyard now.
 - **6:05 LilycoveCity**: Team Aqua grunts block the corridor inside AquaHideout_1F at (13,11) and (14,11) and talking to them gives only a line, no battle; the sea route to Mossdeep is blocked and the quest log text talks about Mt. Chimney and Magma, which is confusing.
@@ -125,4 +130,5 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **11:58 Route111**: Desert Ruins door on Route 111 is blocked ("something blocks the way", go loops); quest log says sealed ruins are opened by something underwater: DIVE on ROUTE 134. Unclear what to do or where the key is.
 - **12:05 MarineCave_End**: Which of the three legendary Pokémon remains to face for the Victory Road gate (2 of 3 faced, LEGENDS entry in quest log)?
 - **12:16 Route115**: Route 115 drought: where is the cave mouth for the Groudon-like legendary? Door above (21,6) on Route115 does not open.
+- **12:58 MauvilleCity_PokemonCenter_1F**: Gym leaders say 'vouches: 4, asks for four' and 'take that to your mentor at the TOTEM DEN, come back tomorrow'; the Next line says go to Victory Road and the League, but I do not know what the TOTEM DEN mentor is or whether vouches are needed to enter the League.
 

@@ -10,3 +10,6 @@
 - [11:03, 8 badges, Route120] Route 120 Ancient Tomb door at (7,55) is blocked by an unseeable something; Devon Scope had no effect the second time, interact gives no prompt
 - [11:06, 8 badges, Route111] Desert Ruins door on Route 111 (directly north of tile 29,88, behind the big rock mound) cannot be entered; something blocks the step. Unsure whether a field move or a Rock Smash is needed.
 - [11:58, 8 badges, Route111] Desert Ruins door on Route 111 is blocked ("something blocks the way", go loops); quest log says sealed ruins are opened by something underwater: DIVE on ROUTE 134. Unclear what to do or where the key is.
+- [12:05, 8 badges, MarineCave_End] Which of the three legendary Pokémon remains to face for the Victory Road gate (2 of 3 faced, LEGENDS entry in quest log)?
+- [12:16, 8 badges, Route115] Route 115 drought: where is the cave mouth for the Groudon-like legendary? Door above (21,6) on Route115 does not open.
+- [12:58, 8 badges, MauvilleCity_PokemonCenter_1F] Gym leaders say 'vouches: 4, asks for four' and 'take that to your mentor at the TOTEM DEN, come back tomorrow'; the Next line says go to Victory Road and the League, but I do not know what the TOTEM DEN mentor is or whether vouches are needed to enter the League.

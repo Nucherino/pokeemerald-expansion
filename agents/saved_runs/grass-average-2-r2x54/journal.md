@@ -98,3 +98,18 @@
 - [10:59, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
 - [11:04, 8 badges, Route111] (auto) Caught: TOEDSCRUEL:60. Party: JUMPLUFF:64 GLOOM:59 VENUSAUR:58 NUZLEAF:60 RILLABOOM:62 SERPERIOR:57.
 - [11:06, 8 badges, Route111] (auto) Caught: SHIINOTIC:60. Party: JUMPLUFF:64 GLOOM:59 VENUSAUR:58 NUZLEAF:60 RILLABOOM:62 SERPERIOR:57.
+- [12:30, 8 badges, TerraCave_End] Took over. 3 of 3 legends now faced per state (Victory Road still needs 4 gym leader rematches: 1 of 4 done). Next: rematch gym leaders (Winona, Norman, Flannery, Wattson, Roxanne, Brawly, Tate&Liza). Party: Jumpluff L67, Rillaboom L64, Venusaur L60, Nuzleaf L61, Gloom L61, Serperior L58. Note: Juan beaten earlier.
+- [12:31, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: JUMPLUFF:67 GLOOM:61 VENUSAUR:60 NUZLEAF:61 RILLABOOM:64 SERPERIOR:58. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [12:36, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [12:36, 8 badges, RustboroCity_PokemonCenter_1F] Roxanne rematch won (leaders 2 of 4). Her text said 'Take that to your mentor at the TOTEM DEN. Come back tomorrow' and 'vouches 2, asks for four' - check the TOTEM DEN / mentor meaning. Team worn: Venusaur/Gloom/Nuzleaf were KO'd by Roxanne's Probopass (she uses Full Restore mid-fight). Next: Wattson (Mauville) / Flannery / Norman / Winona / Brawly / Tate&Liza.
+- [12:37, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: JUMPLUFF:67 GLOOM:62 VENUSAUR:61 NUZLEAF:62 RILLABOOM:64 SERPERIOR:58. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [12:39, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: JUMPLUFF:67 GLOOM:62 VENUSAUR:62 NUZLEAF:62 RILLABOOM:65 SERPERIOR:59. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [12:41, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to NORMAN_5: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58. Party: JUMPLUFF:67 GLOOM:62 VENUSAUR:62 NUZLEAF:63 RILLABOOM:65 SERPERIOR:59.
+- [12:42, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 2. Party: JUMPLUFF:67 GLOOM:62 VENUSAUR:62 NUZLEAF:63 RILLABOOM:65 SERPERIOR:59. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [12:45, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [12:46, 8 badges, PetalburgCity_PokemonCenter_1F] [12:46] Norman rematch WON (leaders 3 of 4 per state; 4 needed? state says 3 of 4 done). Lost first try to Norman (Blissey Ice Beam, Kangaskhan Full Restore loop, Kecleon Brick Break hits Nuzleaf). Next: Wattson (Mauville), Flannery, Brawly, Winona, Tate&Liza. Leader text mentions 'vouch ... asks for four' and 'mentor at the TOTEM DEN' - check later.
+- [12:53, 8 badges, MauvilleCity_PokemonCenter_1F] Took over at NewMauville_Inside (12:53). 8 badges, Victory Road needs gym rematches (state: 3 of 4 done). Plan: heal, then Wattson (Mauville gym), then Flannery, Brawly, Winona. Team: Jumpluff L68, Gloom L63, Venusaur L63, Nuzleaf L63, Rillaboom L66, Serperior L60.
+- [12:53, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: JUMPLUFF:68 GLOOM:63 VENUSAUR:63 NUZLEAF:63 RILLABOOM:66 SERPERIOR:60. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [12:58, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [13:12, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [13:17, 8 badges, VictoryRoad_B1F] (auto) Caught: SCEPTILE:61. Party: NUZLEAF:65 GLOOM:65 VENUSAUR:65 JUMPLUFF:69 RILLABOOM:67 SERPERIOR:61.
