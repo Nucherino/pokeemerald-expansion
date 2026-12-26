@@ -32,3 +32,11 @@
 - [2:50, 3 badges, Route114] (auto) Caught: TURTONATOR:26. Party: CYCLIZAR:30 NOIBAT:28 BAGON:29 DRUDDIGON:30 GOOMY:28 TURTONATOR:26.
 - [2:50, 3 badges, Route114] [2:40, 3 badges, Route114] Badge 3 (Wattson) won. Passed Magma blockade via Route112->Fiery Path->Fallarbor. Caught TURTONATOR L26 (Fire/Dragon). Out of balls: buy more at a Mart (Fallarbor/Lavaridge). Team: Cyclizar 30, Noibat 28, Bagon 29, Druddigon 30, Goomy 28, Turtonator 26. Next: Meteor Falls, then Lavaridge gym (Flannery).
 - [3:00, 3 badges, MeteorFalls_1F_1R] (auto) Caught: TURTONATOR:27. Party: CYCLIZAR:32 NOIBAT:29 BAGON:29 DRUDDIGON:31 GOOMY:29 TURTONATOR:26.
+- [3:28, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: SLIGGOO:30 NOIBAT:31 SHELGON:31 DRUDDIGON:32 CYCLIZAR:34 TURTONATOR:29. Theirs: VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:33, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:33, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: SLIGGOO:31 NOIBAT:31 SHELGON:31 DRUDDIGON:33 CYCLIZAR:34 TURTONATOR:29.
+- [3:34, 4 badges, LavaridgeTown_PokemonCenter_1F] Took over at 3:34, 4 badges (Lavaridge Flannery done). Team: Sliggoo L31, Noibat L31, Shelgon L31, Druddigon L33, Cyclizar L34, Turtonator L29. Next: Petalburg Gym (Norman, badge 5). Heading there after healing.
+- [3:39, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DRUDDIGON:33 NOIBAT:31 SHELGON:31 CYCLIZAR:34 SLIGGOO:32 TURTONATOR:29. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [3:43, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:43, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DRUDDIGON:33 NOIBAT:32 SHELGON:32 CYCLIZAR:35 SLIGGOO:32 TURTONATOR:29.
+- [3:44, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Balance, Norman) won at ~3:50. Got HM03 Surf, TM34 Facade, Vs Seeker. Team: Druddigon L33, Cyclizar L34, Noibat L31, Shelgon L31, Sliggoo L32, Turtonator L29. Next: Victory Road / Rustboro etc. Check state Next.

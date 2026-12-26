@@ -32,3 +32,20 @@
 - [2:27, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: AXEW:28 NOIBAT:28 GOOMY:26 APPLIN:26 CYCLIZAR:28.
 - [2:27, 3 badges, MauvilleCity_Gym] [2:30ish, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo, Wattson) won with auto. Team: Cyclizar L27, Noibat L27, Goomy L26, Applin L25, Axew L28. Got TM41 Volt Switch. Next: Route 117 / Verdanturf / Fortree or Lavaridge side. Electric-type foes resisted by Dragon.
 - [3:06, 3 badges, MeteorFalls_1F_1R] (auto) Caught: TURTONATOR:28. Party: CYCLIZAR:32 NOIBAT:31 GOOMY:29 APPLIN:28 AXEW:30 TURTONATOR:28.
+- [3:12, 3 badges, FallarborTown_PokemonCenter_1F] [3:11, 3 badges, MeteorFalls_1F_1R] Took over run. Team: Cyclizar L33, Noibat L31, Goomy L29, Applin L28, Axew L30, Turtonator L28. Next: Team Magma on Mt Chimney via Route 112 cable car, then Lavaridge gym.
+- [3:28, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: CYCLIZAR:34 NOIBAT:32 GOOMY:29 APPLIN:29 AXEW:31 TURTONATOR:29. Theirs: VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:33, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35. Party: CYCLIZAR:34 NOIBAT:32 SLIGGOO:30 APPLIN:30 AXEW:32 TURTONATOR:30.
+- [3:50, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: CYCLIZAR:37 NOIBAT:34 SLIGGOO:32 APPLIN:32 AXEW:33 TURTONATOR:32. Theirs: VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:54, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:54, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: CYCLIZAR:37 NOIBAT:34 SLIGGOO:33 APPLIN:32 AXEW:33 TURTONATOR:32.
+- [3:54, 4 badges, LavaridgeTown_Gym_1F] [3:54, 4 badges, LavaridgeTown_Gym_1F] Badge 4 (Heat, Flannery) won by hand: Cyclizar lost, then Sliggoo Water Pulse swept Torkoal/Numel/Slugma. Overheat (TM99) obtained. Next: Petalburg gym (Norman, Dad). Team all low HP: heal first at Lavaridge PC. Sliggoo, Turtonator, Axew, Noibat are the main attackers; Applin is weak (Fire 2x).
+- [3:59, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to JODY: ZANGOOSE:30. Party: AXEW:33 NOIBAT:35 SLIGGOO:33 APPLIN:33 CYCLIZAR:38 TURTONATOR:33.
+- [4:00, 4 badges, PetalburgCity_PokemonCenter_1F] [4:00, 4 badges, PetalburgCity_PokemonCenter_1F] Lost to JODY (Zangoose L30) in Petalburg Gym during auto run; Cyclizar fainted to ALEXIA first. Retrying Norman after heal; playing gym trainers by hand if needed.
+- [4:06, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: APPLIN:33 NOIBAT:35 SLIGGOO:34 TURTONATOR:34 CYCLIZAR:38 AXEW:33. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [4:08, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: APPLIN:34 NOIBAT:36 SLIGGOO:34 TURTONATOR:35 CYCLIZAR:39 AXEW:34. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [4:11, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35. Party: APPLIN:34 NOIBAT:36 SLIGGOO:35 TURTONATOR:35 CYCLIZAR:39 AXEW:34.
+- [4:13, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: CYCLIZAR:39 NOIBAT:36 SLIGGOO:35 TURTONATOR:35 APPLIN:34 AXEW:34. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [4:14, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: CYCLIZAR:39 NOIBAT:36 SLIGGOO:35 TURTONATOR:35 APPLIN:34 AXEW:34. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [4:17, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:17, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: CYCLIZAR:40 NOIBAT:36 SLIGGOO:35 TURTONATOR:36 APPLIN:34 AXEW:35.
+- [4:18, 5 badges, PetalburgCity_PokemonCenter_1F] [4:18, 5 badges (Balance, Norman, Petalburg) — PetalburgCity_PokemonCenter_1F] Won Norman by hand (Sliggoo Dragon Pulse, then Axew/Turtonator); Wally's house gave HM03 Surf. Team: Cyclizar L40, Noibat L36, Sliggoo L35, Turtonator L36 (TM99 Overheat replaced by Flamethrower), Applin L34, Axew L35. Healed. Next: Team Aqua at Weather Institute (Route 119), then Mauville gym (Wattson). Review and ui filed for badge 5.

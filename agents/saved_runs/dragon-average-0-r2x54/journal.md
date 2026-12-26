@@ -34,3 +34,19 @@
 - [2:47, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: CYCLIZAR:21 FLAPPLE:21 GOOMY:23. Party: NOIBAT:26 DRATINI:25 GOOMY:25.
 - [2:49, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: CYCLIZAR:21 FLAPPLE:21 GOOMY:23. Party: NOIBAT:26 DRATINI:25 GOOMY:25.
 - [2:53, 2 badges, Route110] (auto) Caught: APPLIN:22. Party: DRATINI:26 NOIBAT:26 GOOMY:25 APPLIN:22.
+- [2:57, 2 badges, MauvilleCity_PokemonCenter_1F] [2:57, 2 badges, MauvilleCity_PokemonCenter_1F] Beat Wally's team after losses; healed. Team Dratini L26, Noibat L27, Goomy L25, Applin L22. Next: Wattson gym in Mauville.
+- [3:06, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GOOMY:26 NOIBAT:27 APPLIN:23 DRATINI:27. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [3:08, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25. Party: GOOMY:26 NOIBAT:27 APPLIN:23 DRATINI:27.
+- [3:13, 2 badges, MauvilleCity_PokemonCenter_1F] [3:13, 2 badges, Mauville PC] Lost auto to Wattson (Chinchou/Emolga/Electrike 22, Manectric 25) with L26-28 team. Healed. Trying Wattson turn-by-turn this time.
+- [3:14, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: DRATINI:28 NOIBAT:27 APPLIN:24 GOOMY:27. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [3:16, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25. Party: DRATINI:28 NOIBAT:28 APPLIN:24 GOOMY:27.
+- [3:16, 2 badges, MauvilleCity_PokemonCenter_1F] [3:20, 2 badges, Mauville PC] Lost to Wattson again: Manectric (L25) has ICE FANG; every Dragon/Flying/Grass mon of ours is Ice-weak (Applin 4x). Plan: grind to ~L31-32 (Dratini evolves to Dragonair at 30), then retry Wattson. Train on Route 117/111 wilds.
+- [3:20, 2 badges, Route117] (auto) Caught: CYCLIZAR:23. Party: DRATINI:28 NOIBAT:28 APPLIN:25 GOOMY:27 CYCLIZAR:23.
+- [3:24, 2 badges, VerdanturfTown_PokemonCenter_1F] [3:22, 2 badges] Caught CYCLIZAR L23 (Dragon/Normal, fast, Breaking Swipe/Quick Attack/Bite) on Route 117 with Great Ball. Team: Dratini 28, Noibat 28, Goomy 27, Applin 25, Cyclizar 23. Next: heal, grind to ~L31, then Wattson again.
+- [3:50, 2 badges, VerdanturfTown_PokemonCenter_1F] [3:50] Healed in Verdanturf. Team: Dragonair L30 (Dratini evolved), Noibat L30, Goomy L29, Cyclizar L27 (U-turn), Applin L27. Going to Wattson at ~L30 with turn-by-turn battles. Dragonair lead.
+- [3:51, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 3. Party: NOIBAT:30 GOOMY:29 APPLIN:27 CYCLIZAR:27 DRAGONAIR:30. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [3:54, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [3:54, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: NOIBAT:30 GOOMY:29 APPLIN:27 CYCLIZAR:28 DRAGONAIR:30.
+- [3:55, 3 badges, MauvilleCity_PokemonCenter_1F] [3:55, 3 badges (Dynamo), Mauville PC] Beat Wattson turn-by-turn with Dragonair/Cyclizar (Noibat hit by Icy Wind 4x; switched). Team: Noibat 30, Goomy 29, Applin 27, Cyclizar 28 (Breaking Swipe), Dragonair 30. Got TM41 Volt Switch. Next: Team Magma blocks Lavaridge road; go via Fiery Path to Fallarbor, Meteor Falls (Route 114 Dragalge guardian). Filed review 6/10 and ui for PokeNav map.
+- [4:01, 3 badges, FieryPath] [Fiery Path, 3 badges] Beat Wattson (Dynamo badge) turn-by-turn. Team: Noibat 31, Goomy 29, Applin 27, Cyclizar 28, Dragonair 30. Following Team Magma through Fiery Path toward Fallarbor/Meteor Falls. Noibat at 1 HP paralyzed: heal soon.
+- [4:04, 3 badges, MauvilleCity_PokemonCenter_1F] [3:?? , 3 badges, Mauville PC] Goomy evolved to SLIGGOO L30 (Dragon). Team: Noibat 31, Sliggoo 30, Applin 28, Cyclizar 28, Dragonair 31. Healed. Next: back to Fiery Path -> Fallarbor -> Meteor Falls (Team Magma).

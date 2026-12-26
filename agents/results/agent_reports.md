@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 06:07
+# Agent reports, Dec 26 06:22
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -6,38 +6,48 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (3)
 
-### dragon-average-0-r2x54 (2 badges, playing)
+### dragon-average-0-r2x54 (3 badges, playing)
 - **2:32 SlateportCity_PokemonCenter_1F**: Rival May on Route 110 (Minun, Furret, Froslass listed L15-17) beat our L23-25 dragon team twice. Froslass' Ice Fang crits one-shot Noibat and Goomy, and Minun's Icy Wind does ~30 to a L24 Dratini, so a dragon-only team has no answer to Ice. No Ice-resistant or Steel option is available early, so May is a wall right at the Mauville gate.
 - **2:39 SlateportCity_PokemonCenter_1F**: Going back through Route 110 to Mauville after the first loss, May's rematch (Minun, Furret, Froslass L15-17) sits in the way every time and beat our L24-25 team 5 times in total. The game's note calls this a fight the team cannot win, so the story blocks Mauville/Wattson for a dragon team with no Ice answer. More Dragon-type catches or a level boost before May would help, and her Minun's Icy Wind is the big problem.
 
-### dragon-average-1-r2x54 (3 badges, playing)
+### dragon-average-1-r2x54 (5 badges, playing)
 - **1:37 SlateportCity_PokemonCenter_1F**: Route 110 rival MAY (Minun L15, Icy Wind) swept our whole dragon team: Bagon L21, Noibat L20 and Goomy L18 each fell to Icy Wind; Minun is Electric/Ice here and Icy Wind hit 'extremely effective' on Noibat (dragon/flying) and Goomy. For a dragon monotype, ice is a near-total counter with no ice resist and few catches, so the route is a wall unless we carry a non-dragon team, which we can't. Not a bug as such, but a balance/encounter issue worth a look.
 
 ## Ideas (0)
 
-## Reviews (7)
+## Reviews (12)
 
-### dragon-average-0-r2x54 (2 badges, playing)
+### dragon-average-0-r2x54 (3 badges, playing)
 - **0:51 RustboroCity_Gym**: 6/10. Beating Roxanne with a lone DRAGON team was a real fight: Dratini alone lost first time, and the grind on Route 116 (lots of low-level wilds, Dratini dropping to 6-12 HP every couple of battles) was slow and repetitive. The Noibat catch on Route 116 (FLYING/DRAGON, Dratini's type) was the highlight, and Water Pulse plus Exp Share carried the gym. Dragon monotype options look thin so far: one Dragon-type wild found in about 50 minutes, and the team felt fragile against bosses rather than powerful. Potions run out fast in a gym fight since the Pokemon Center is a walk away.
 - **1:50 DewfordTown_Gym**: 6/10. Dratini, Noibat and Goomy are a fun, distinctive trio, and Brawly's fight was a real test that I won only by spending Super Potions and switching in turn. The Dragon monotype is thin against Fighting-type gym leaders: Dragon moves hit them neutrally, so the team leans on Noibat's Flying moves and our fights drag. Brawly's Makuhita and Machop Rock Tomb/Force Palm hit hard enough to take down a 2x-weak Noibat in two turns, and Goomy at L18 had no good answer. Training on Route 104 was slow (wild Pokemon give little XP and one-battle grinding stops at low HP every time). The team felt powerful only when the Exp Share was spreading XP across all three; against a strong boss it feels like a grind rather than a build.
+- **3:54 MauvilleCity_Gym**: 6/10. Wattson's gym (door traps and all) was fun, and the Dragon-only team felt strong once I switched to the right Pokémon, but Manectric's Ice Fang hits almost every Dragon type for 2x (Noibat for 4x), so the gym was a grind-and-retry. Two earlier losses to Wattson at L26-28 felt more like a wall than a puzzle. Restricting to one type makes catches and coverage repetitive: most of the team's damage is neutral against Electric. Cyclizar's Breaking Swipe and Dragonair's Dragon Pulse did the real work; Wattson's Super Potion heals made the fight drag.
 
-### dragon-average-1-r2x54 (3 badges, playing)
+### dragon-average-1-r2x54 (5 badges, playing)
 - **0:35 RustboroCity_Gym**: 6/10. The first stretch was fun and fast: Wally's catch scene skipped cleanly, Roxanne's gym was short and the two Dragon-type starters (Bagon, Noibat) hit hard enough, with Breaking Swipe and Aerial Ace from the Mart as good upgrades. What dragged was that dragon-only teams have very few options early: with just two Pokémon, the Route 102-104 trainers all felt like the same fight, and I have had no chance to catch a second Dragon-type yet. The Mart's TM list marking which of my party can learn each TM was helpful. The team felt strong enough for Roxanne but I doubt it for the next gyms without more dragon types.
 - **1:20 DewfordTown_Gym**: 8/10. The dragon-only team holds up well: Bagon and Noibat carried Brawly's gym, and the Exp. Share kept the weak Druddigon in the fight. Wild encounters at one fixed spot on Route 102 were sparse, so training was slow until I walked into grass. Briney's boat and the Dewford gym trainers felt fair, and healing at the Pokémon Center before the Leader made the fight easy to set up.
+- **3:34 LavaridgeTown_Gym_1F**: 6/10. Flannery's gym was a real fight: her Vulpix, Turtonator, Torkoal and Slugma/Numel came in with sun support, and a Turtonator Dragon Pulse was 2x on every Dragon in my team, so Shelgon, Cyclizar and Noibat each went down in one or two hits. The monotype idea is fun to build around (Dragon types feel distinct and the team looks good), but the stretch between Wattson and Flannery is a grind of levelling and the Dragon-only roster has no answer to Dragon-type attacks, which makes fights feel like coin flips rather than planning. Fun moments: Water Pulse from Sliggoo carrying the fire gym, and Druddigon's Dragon Claw crit. It felt less powerful than the bosses, and the Torkoal sun-Overheat was hard to recover from.
+- **3:44 PetalburgCity_WallysHouse**: 8/10 for the Balance Badge: Norman's team (Spinda, Vigoroth, Kecleon, Linoone, Slaking) was a fair fight that our levelled dragons (L31-34) won in 26 turns, with a warm reveal from Dad and a Surf HM after. Our all-dragon team feels strong against gyms, but the Dragon-only roster means Normal and Fighting trainers chew through us; Fairy-type gym pressure is hard to plan around. Petalburg's trainers before Norman were quick wins and fly-to-gym worked well. One odd line: 'Noibat did not learn Super Fang' popped up after the Facade TM handout, which looked like an error message.
 
-### dragon-average-2-r2x54 (3 badges, playing)
+### dragon-average-2-r2x54 (5 badges, playing)
 - **0:28 RustboroCity_Gym**: 6/10. Route 103 to Rustboro was a pleasant stretch: rival fight, Pokédex, catching Goomy and Noibat, and a gym with a clear rock-type puzzle to solve. Level 11 Dragon types are fragile though: Noibat and Axew were both nearly KO'd by Lileep's Ancient Power and Geodude, and I needed a Potion to keep Goomy alive against Nosepass. Dragon's few early options (Axew's Bite is Dark, Goomy's Water Gun is just Water) made the team feel weak against the first Badge bosses. The move-learn prompt with 'B' to keep old moves took several keypresses each time, which is tedious.
 - **1:25 DewfordTown_Gym**: 6/10. The stretch from Rustboro to Dewford was fine but a bit grindy: losing to May and then to Brawly at a too-low level meant a long detour to train on Route 104 before the rematch. Brawly's Fighting team was beatable once the team was around L20 with Noibat's Flying moves and Axew's Dragon Claw, and Noibat's Flying typing felt genuinely useful against Fighting bosses. The dragon-only team feels thin though: Goomy and Axew are fragile and the Fighting/Rock coverage from the opponents hits hard, so the team felt powerful only when it had Noibat in it.
 - **2:27 MauvilleCity_Gym**: 8/10 so far (3 badges). Dragon monotype with Noibat, Cyclizar, Axew and Goomy is fun, and the rival battles on Route 110 and Mauville flow well. Wattson's gym was easy with auto-battle; the team felt strong, though Route 110's Froslass with Ice Fang threatened our Flying/Dragon Noibat hard. Gym leaders are fine but a Dragon-only team means little type variety in the gym fights.
+- **3:54 LavaridgeTown_Gym_1F**: 8/10. Fun: the Dragon-only roster has real personality (Cyclizar, Noibat, Turtonator, Sliggoo), and the Fire gym needed actual switching and type thinking. Dragon moves are neutral against most of Flannery's team, so the team felt capable but not dominant: Torkoal's Overheat one-shot Noibat, and Turtonator's Dragon Pulse was 2x on everything of ours. Against strong bosses the team works when you switch smartly (Water Pulse from Sliggoo swept Torkoal, Numel and Slugma), and the Exp Share spread levels well. What dragged: Dragon's Dragon/Ice weakness means many strong foes hit us super effectively, and Applin is weak to Fire. Going in at a lower level than needed is punished hard, so a level hint at the gym would help.
+- **4:17 PetalburgCity_WallysHouse**: 8/10 for the stretch from Lavaridge to Petalburg: the Flannery and Norman gyms felt like real fights, and the Dragon-only team (Sliggoo, Cyclizar, Turtonator, Axew) felt powerful once levelled to about 35-40. Fun: Exp Share spreads XP, so the team grows evenly, and Norman's Slaking/Linoone/Vigoroth felt like a fair test. Dragged: Vigoroth's Facade and sleep status kept stalling Turtonator, and Cyclizar being put to sleep and then sweeping was frustrating; the auto runs lost to trainers that a fresh team beat easily. Confusing: Wally's house gave Surf and the Vs. Seeker in one scene with no hint of what to do next. Team felt strong against bosses, though a monotype Dragon team has few real answers to Normal and Fire types beyond neutral Dragon hits.
 
-## Screens and menus (3)
+## Screens and menus (6)
 
-### dragon-average-1-r2x54 (3 badges, playing)
+### dragon-average-0-r2x54 (3 badges, playing)
+- **3:54 MauvilleCity_Gym**: PokéNav > HOENN MAP full view: the map is readable, but your own position is hard to spot (only a small cursor in a crowd of town icons), and the town names appear only in a small box at the bottom. Also the dark-blue tabs and small text in the footer (ZOOM / CANCEL) are cramped. Suggest a bright marker on the player's position and the current town name shown at the top.
+
+### dragon-average-1-r2x54 (5 badges, playing)
 - **0:35 RustboroCity_Gym**: Start menu: the list is clear, but QUESTS is only reachable via SELECT and its label sits in a separate box at the top-left, so a new player may not know it exists. Also the menu entry "Aaa" (the player's name shown as a menu item) is unlabeled and could read as a trainer card. I'd add a short label to each entry (e.g. "TRAINER CARD") and show the QUESTS hint as a line at the bottom. Otherwise the white card style with the coloured selector is easy to read.
 
-### dragon-average-2-r2x54 (3 badges, playing)
+### dragon-average-2-r2x54 (5 badges, playing)
 - **0:28 RustboroCity_Gym**: Move-learn screen ('Should another move be forgotten...'): it only shows the four current moves and the new one is an unlabelled fifth line you reach by DOWN; the 'keep old move' option is only the B button, which is not stated on screen. Make it show a clear 'Keep' / 'Forget' choice beside the new move, with the new move's power and PP shown too.
 - **1:26 DewfordTown_PokemonCenter_1F**: Pokémon Center PC main menu (Aaa's PC): it lists only ITEM STORAGE, MAILBOX and TURN OFF, with no POKéMON STORAGE entry, and nothing says where to manage the boxes. A player would look for Pokémon boxes first and not find them. Change: list POKéMON STORAGE at the top with a short label, and keep the same white card style with the type colour on the selected line.
+- **3:55 LavaridgeTown_PokemonCenter_1F**: PokéNav Hoenn map (full view). The map is clear and the town name box is readable, but nothing on the map says where the next goal is, and the icons (red and grey markers, blue dots) have no legend, so it is hard to tell which marker is a Gym, a Pokémon Center or an unvisited town. Change: a small legend in the corner and a marker for the current quest target (the Petalburg Gym here), so the map answers "where do I go next" without reading the quest log.
+- **4:17 PetalburgCity_WallysHouse**: I did not open the trainer card or Options screen during this session, so I have no picture of them to judge. The Move Replace prompt is also unclear: it shows 'REPLACE / KEEP' and the cursor starts on the first move, so it is easy to forget which move will go; a line saying which move is being removed would help.
 
 ## Lost, and asked for help (0)
 
