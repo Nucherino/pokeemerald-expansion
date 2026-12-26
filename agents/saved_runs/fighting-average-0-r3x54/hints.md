@@ -1,1 +1,3 @@
 - [0:05, 0 badges, Route103] After choosing the starter, the game says to meet Prof. Birch's child on Route 103 north of Oldale, but I walked the whole route and only found a boy with a tired Pokémon. Where exactly does the child appear?
+- [7:20, 7 badges, Route111] Chuck asked me to deal with an Emboar guardian on Route 111, but I can't find it; the trainer DAISUKE is behind a muddy slope that needs the Mach Bike. Where is the Emboar guardian and what do I do?
+- [7:55, 7 badges, Underwater_Route126] Quest says find Wallace in the Cave of Origin after diving on Route 126 into Sootopolis City; the Sootopolis gym door is shut and the Cave of Origin is not reachable by go from Underwater_Route126.

@@ -47,3 +47,12 @@
 - [6:07, 6 badges, AquaHideout_B1F] Took over at 6:07 play time, 6 badges, in AquaHideout_B1F (Lilycove cove). Next: finish Team Aqua hideout, then Mossdeep (Steven/Space Center). Team: Scrafty 46, Lucario 49, Machamp 46, Hariyama 45, Pangoro 44, Crabrawler 45.
 - [6:16, 6 badges, LilycoveCity_PokemonCenter_1F] 6:16 Team Aqua hideout cleared (Matt beaten; Archie-ish boss left for sea cave). Crabrawler fainted in Matt fight, healing. Next: Mossdeep (gym, Steven).
 - [6:36, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: PANGORO:46 LUCARIO:52 MACHAMP:48 HARIYAMA:47 CRABRAWLER:47 SCRAFTY:49. Theirs: CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:36, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: PANGORO:46 LUCARIO:52 MACHAMP:48 HARIYAMA:47 CRABRAWLER:47 SCRAFTY:49. Theirs: CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:38, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:38, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: PANGORO:47 LUCARIO:53 MACHAMP:49 HARIYAMA:48 CRABRAWLER:48 SCRAFTY:50.
+- [6:39, 7 badges, MossdeepCity_Gym] [6:40ish, 7 badges, MossdeepCity_Gym] Beat Tate and Liza (Mind Badge, TM45 Calm Mind). Pangoro fainted in fight, needs healing. Next: Chuck's request at Granite Cave (Route 106, Hawlucha guardian, catch or beat it, bring back item). Then Sootopolis / Steven, Victory Road.
+- [7:11, 7 badges, DewfordTown_PokemonCenter_1F] [7:10, 7 badges, DewfordTown_PokemonCenter_1F] Granite Cave trial 1 (Hawlucha) won by a near-wipe; caught as a Hawlucha in PC. Got Fist Plate and Master Ball. Next: Emboar guardian on Route 111 (Chuck call), then the 3rd guardian. Team all healed. Team: Hariyama 50, Lucario 55, Machamp 51, Crabrawler 51, Scrafty 52, Pangoro 47. Note Flying Press KOs us; keep HP high, bring Rock moves (Stone Edge).
+- [7:23, 7 badges, Route120] (auto) Caught: TAUROS_PALDEA_COMBAT:49. Party: HARIYAMA:50 LUCARIO:55 MACHAMP:51 CRABRAWLER:52 SCRAFTY:52 PANGORO:48.
+- [7:40, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:00, 7 badges, CaveOfOrigin_1F] (auto) Caught: CHESNAUGHT:49. Party: HARIYAMA:53 LUCARIO:58 MACHAMP:53 CRABRAWLER:54 SCRAFTY:54 PANGORO:50.
+- [8:08, 7 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: KOMMO_O:54. Party: HARIYAMA:53 LUCARIO:58 MACHAMP:53 CRABRAWLER:54 SCRAFTY:54 PANGORO:50.

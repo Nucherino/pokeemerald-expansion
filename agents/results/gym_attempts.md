@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 2 | 1.3 | -1.3 | 5.3 |
 | NORMAN | 3 | 3 | 1.0 | -0.3 | 1.7 |
 | WINONA | 3 | 3 | 1.0 | 0.0 | 3.7 |
-| TATE_AND_LIZA | 1 | 1 | 1.0 | 3.0 | 4.0 |
+| TATE_AND_LIZA | 3 | 1 | 1.0 | 3.0 | 4.0 |
 
 ## fighting-average-0-r3x54
 
@@ -74,6 +74,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-1 above; before: 4 wild, 42 trainers, 85 min)
   - CONKELDURR:42 HARIYAMA:40 PRIMEAPE:41 HITMONLEE:39 MACHAMP:40 MACHAMP:40
   - against JUMPLUFF:38 CHATOT:38 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
+- **TATE_AND_LIZA, try 1: lost** (-1 above; before: 3 wild, 34 trainers, 82 min)
+  - MACHAMP:47 HARIYAMA:47 PRIMEAPE:47 HITMONLEE:45 MACHAMP:46 CONKELDURR:48
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **TATE_AND_LIZA, try 2: lost** (+1 above; before: 29 wild, 4 trainers, 24 min)
+  - CONKELDURR:50 HITMONLEE:47 PRIMEAPE:49 MACHAMP:49 MACHAMP:48 HARIYAMA:49
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **TATE_AND_LIZA, try 3: lost** (+1 above; before: 0 wild, 0 trainers, 2 min)
+  - CONKELDURR:50 HITMONLEE:47 PRIMEAPE:50 MACHAMP:49 MACHAMP:48 HARIYAMA:49
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 
 ## fighting-average-2-r3x54
 
@@ -101,3 +110,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+0 above; before: 3 wild, 49 trainers, 95 min)
   - TAUROS_PALDEA_COMBAT:34 MACHAMP:43 THROH:39 HARIYAMA:41 MEDICHAM:41 MIENSHAO:42
   - against JUMPLUFF:38 CHATOT:38 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
+- **TATE_AND_LIZA, try 1: lost** (+1 above; before: 7 wild, 52 trainers, 105 min)
+  - HARIYAMA:50 MACHAMP:50 THROH:47 MEDICHAM:48 TAUROS_PALDEA_COMBAT:41 MIENSHAO:49
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **TATE_AND_LIZA, try 2: lost** (+2 above; before: 7 wild, 5 trainers, 15 min)
+  - HARIYAMA:51 MACHAMP:51 THROH:48 MEDICHAM:49 TAUROS_PALDEA_COMBAT:42 MIENSHAO:50
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49

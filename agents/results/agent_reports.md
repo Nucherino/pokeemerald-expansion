@@ -1,10 +1,10 @@
-# Agent reports, Dec 26 11:33
+# Agent reports, Dec 26 11:48
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (0)
 
-## Issues (4)
+## Issues (6)
 
 ### fighting-average-0-r3x54 (7 badges, playing)
 - **6:06 Route120**: catch(pokemon=TAUROS_PALDEA_BLAZE, balls=6) on Route 120 threw all 6 Balls at a wild Tauros still at over half HP ('not weakened') instead of stopping before the throws; the Tauros then was KO'd by my next attack. Stopping before throwing when not weakened would save Balls.
@@ -13,6 +13,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### fighting-average-2-r3x54 (6 badges, playing)
 - **1:12 RustboroCity_PokemonCenter_1F**: Rival MAY's Wigglytuff (Lv17, Normal/Fairy) with Play Rough one-shot each of my Lv19-20 Fighting types (Machop, Makuhita, Mienfoo) in one hit each: a 3-Pokemon team lost without a single hit landing on the Wigglytuff. Fighting is 0.5x vs Fairy, so a monotype Fighting run has almost no answer to the Fairy rival at this point in the story. Maybe a rival at this stage should not be a near-unbeatable type counter, or the Fairy types should be more balanced, or the level scaling should be gentler.
 - **2:20 Route112**: catch(pokemon=LEDIAN) threw all 5 Balls at a full-HP wild Ledian (it reported 'Not weakened: THROH under half HP' only after the throws), so the whole stock was gone and the Ledian was lost to it. It should stop and say why before throwing when the target is not weakened.
+- **7:20 MossdeepCity_PokemonCenter_1F**: Tate & Liza (Mossdeep Gym, double battle) beat my all-Fighting team: their Psychic moves (Psychic from Gardevoir/Grumpig, Shadow Ball, Psybeam) are super effective on every Fighting type, and Chimecho's Safeguard/heal stalled us. Phantom Force (TM88), the one Ghost answer I found, cannot be learned by any of my Pokémon, so the Gym has no counter in a Fighting-only team. Lost at about L44-51 vs their L44-49.
+- **7:38 FortreeCity_PokemonCenter_1F**: Tate and Liza at Mossdeep Gym (double battle, Chimecho 44, Girafarig 44, Grumpig 45, Gardevoir 46, Lunatone 49, Solrock 49) are a wall for a pure Fighting monotype: Psychic hits Hariyama, Throh, Machamp, Mienshao and Tauros super effectively, while Fighting moves are resisted by Psychic and Fairy (0.25x on Gardevoir), so only Knock Off and fixed-damage Seismic Toss do real work. Lost twice (second time with Hariyama L51, Machamp L52, Throh L48, Medicham L49, Tauros L42, Mienshao L50). Confuse Ray and Safeguard make it worse. Consider a Fighting-friendly counter or lower levels for this gym.
 
 ## Ideas (0)
 
@@ -61,11 +63,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **0:39 RustboroCity_Gym**: The move-forget prompt after a level-up (Force Palm) asks a yes/no about replacing a move, but the slot to forget is not shown clearly: you have to guess which slot the cursor is on and navigate with DOWN before A. A line showing the four current moves with their numbers right in the prompt would make it clearer. The TM use screen ("Makuhita wants to learn...") works well.
 - **3:50 PetalburgCity_WallysHouse**: The Pokémon summary screen shows moves as abbreviations with type and power in tiny text, and the party list in state is hard to scan at a glance. A clearer move list with the type colour and a PP bar would help.
 
-## Lost, and asked for help (2)
+## Lost, and asked for help (5)
 
 ### fighting-average-0-r3x54 (7 badges, playing)
 - **0:05 Route103**: After choosing the starter, the game says to meet Prof. Birch's child on Route 103 north of Oldale, but I walked the whole route and only found a boy with a tired Pokémon. Where exactly does the child appear?
+- **7:20 Route111**: Chuck asked me to deal with an Emboar guardian on Route 111, but I can't find it; the trainer DAISUKE is behind a muddy slope that needs the Mach Bike. Where is the Emboar guardian and what do I do?
+- **7:55 Underwater_Route126**: Quest says find Wallace in the Cave of Origin after diving on Route 126 into Sootopolis City; the Sootopolis gym door is shut and the Cave of Origin is not reachable by go from Underwater_Route126.
 
 ### fighting-average-1-r3x54 (6 badges, playing)
 - **1:49 SlateportCity_PokemonCenter_1F**: Quest log says next is Wattson's gym in Mauville, but my notes planned Rustboro (Roxanne). Which should I do first, and is the Rustboro road open?
+- **7:22 MossdeepCity_PokemonCenter_1F**: Mossdeep Gym (Tate and Liza, Psychic): Gardevoir, Grumpig and Lunatone/Solrock Psychic moves beat our all-Fighting team even at L50 vs their L44-49. What is the reliable way through?
 
