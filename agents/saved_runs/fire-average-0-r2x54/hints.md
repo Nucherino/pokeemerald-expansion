@@ -3,3 +3,6 @@
 - [9:00, 8 badges, Route134] Route 134: where exactly is the dark patch in the sea to DIVE for the Sealed Chamber (Desert Ruins) item?
 - [9:01, 8 badges, Route105] The door to the Island Cave on Route 105 (where Regice sleeps) is blocked: steps up from the sea say something blocks the next one. Unclear what opens it; the Legends quest says Regice sleeps there.
 - [9:46, 8 badges, LavaridgeTown_PokemonCenter_1F] Fire-type monotype run at 8 badges: the team lost to Juan's rematch; what team should I build for Victory Road's legends (Regice, Regirock, Registeel, Groudon) and the Regice Island door that is blocked?
+- [9:54, 8 badges, LavaridgeTown_PokemonCenter_1F] Where are the three legendary Pokémon (Regirock, Regice, Registeel) for the Victory Road gate, and how do I reach them with a Fire team?
+- [10:55, 8 badges, RustboroCity_PokemonCenter_1F] Gym leader's rematch says 'Take that to your mentor at the TOTEM DEN. Come back tomorrow for another!' — where is the Totem Den and what is the mentor? Victory Road needs 4 gym leaders vouching; I have 2.
+- [10:55, 8 badges, RustboroCity_PokemonCenter_1F] The Rustboro Gym rematch told me to take the badge to my mentor at the TOTEM DEN, but I can't find a place called Totem Den. Where is the mentor, and which gyms do I rematch to open Victory Road?

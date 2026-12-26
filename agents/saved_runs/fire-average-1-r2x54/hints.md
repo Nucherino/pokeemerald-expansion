@@ -1,1 +1,4 @@
 - [7:33, 6 badges, Route134] Next says CAPT. STERN needs me at the HARBOR in Slateport City, but Stern is not in the shipyard building, Route 109 or the Slateport streets I checked; where is he?
+- [10:31, 8 badges, Route111] Desert Ruins door on Route 111 (directly above the player at 29,88) is blocked: moving up says something blocks the next step. Unclear what gates Regirock's Desert Ruins.
+- [10:52, 8 badges, Route105] Island Cave on Route 105 door (9,20) won't open: steps up say something blocks; Desert Ruins on Route 111 also blocked. Quest says what opens the ruins is under the sea: DIVE on Route 134.
+- [11:22, 8 badges, Route105] Where is the ISLAND CAVE on ROUTE 105 (for Regice) — I walked the south islands and see no cave entrance yet.
