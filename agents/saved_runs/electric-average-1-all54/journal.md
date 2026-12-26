@@ -47,3 +47,7 @@
 - [7:41, 6 badges, MtPyre_Exterior] (auto) Caught: PIKACHU:42. Party: DEDENNE:46 LUXRAY:48 MANECTRIC:42 ROTOM:44 AMPHAROS:42 BOLTUND:49.
 - [8:02, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [8:19, 6 badges, LavaridgeTown_PokemonCenter_1F] [8:19, 6 badges, LavaridgeTown_PokemonCenter_1F] Magma hideout cleared, Maxie beaten (Max Revive used on Ampharos). Healed. Next: Capt Stern at Slateport harbor to unblock sea to Mossdeep.
+- [8:58, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: BOLTUND:54 LUXRAY:53 MANECTRIC:46 ROTOM:49 AMPHAROS:46 DEDENNE:52. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [8:59, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [8:59, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: BOLTUND:55 LUXRAY:54 MANECTRIC:47 ROTOM:50 AMPHAROS:47 DEDENNE:53.
+- [9:00, 7 badges, MossdeepCity_Gym] Badge 7 (Mind) won vs Tate & Liza in Mossdeep Gym. Got TM45 Calm Mind. Party: Boltund L55, Luxray L54, Rotom L50 (Discharge replaced Thunder Wave), Manectric, Ampharos, Dedenne. Next: Captain Stern at Slateport harbor / Mossdeep sea route; PC ui report pending (open PC boxes in a Pokemon Center).

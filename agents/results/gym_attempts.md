@@ -13,6 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 3 | 1.0 | -0.3 | 8.0 |
 | NORMAN | 3 | 2 | 1.3 | 1.0 | 13.7 |
 | WINONA | 3 | 1 | 1.7 | -1.0 | 13.7 |
+| TATE_AND_LIZA | 3 | 3 | 1.0 | 2.7 | 8.0 |
 
 ## electric-average-0-all54
 
@@ -43,6 +44,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (-3 above; before: 12 wild, 0 trainers, 17 min)
   - ZEBSTRIKA:42 DEDENNE:41 MANECTRIC:38 EMOLGA:40 GALVANTULA:41 PIKACHU:40
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+1 above; before: 6 wild, 56 trainers, 124 min)
+  - GALVANTULA:51 DEDENNE:47 EMOLGA:47 PIKACHU:49 ZEBSTRIKA:50 MANECTRIC:48
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## electric-average-1-all54
 
@@ -70,6 +74,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+1 above; before: 25 wild, 40 trainers, 177 min)
   - BOLTUND:46 LUXRAY:46 MANECTRIC:40 ROTOM:42 DEDENNE:44 GALVANTULA:41
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+4 above; before: 6 wild, 49 trainers, 99 min)
+  - BOLTUND:54 LUXRAY:53 MANECTRIC:46 ROTOM:49 AMPHAROS:46 DEDENNE:52
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## electric-average-2-all54
 
@@ -97,3 +104,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (-1 above; before: 0 wild, 0 trainers, 10 min)
   - MANECTRIC:37 AMPHAROS:43 GALVANTULA:40 TADBULB:38 BOLTUND:44 DEDENNE:41
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+3 above; before: 12 wild, 56 trainers, 132 min)
+  - AMPHAROS:52 DEDENNE:50 GALVANTULA:49 TADBULB:47 MANECTRIC:47 BOLTUND:53
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
