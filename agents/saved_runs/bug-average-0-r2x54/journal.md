@@ -49,3 +49,13 @@
 - [4:47, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: BUTTERFREE:40 SCOLIPEDE:42 BEAUTIFLY:41 CHARJABUG:38 CRUSTLE:37 MASQUERAIN:41.
 - [4:48, 6 badges, FortreeCity_PokemonCenter_1F] [4:48, 6 badges, FortreeCity_Gym] Won Badge 6 vs Winona (try 2). Party: Butterfree40 Scolipede42 Beautifly41 Charjabug38 Crustle37 Masquerain41. Next: Mt. Pyre summit (off Route 122) to unblock sea to Mossdeep.
 - [5:04, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:48, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: MASQUERAIN:49 SCOLIPEDE:47 BEAUTIFLY:47 CHARJABUG:44 BUTTERFREE:47 CRUSTLE:43. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [5:52, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [5:52, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: MASQUERAIN:50 SCOLIPEDE:48 BEAUTIFLY:48 CHARJABUG:46 BUTTERFREE:48 CRUSTLE:44.
+- [5:53, 7 badges, MossdeepCity_Gym] [~5:50, 7 badges, MossdeepCity_Gym] Beat Tate & Liza, MIND BADGE (7th) won by auto. Got TM45 Calm Mind. Next: guardian Vespiquen at Petalburg Woods (Route 104) per Bugsy's call, then Mt Pyre/Sea routes; Mossdeep Gym's two trainers Blake and Samantha unreached (statue maze). Team healed at Mossdeep Center.
+- [6:01, 7 badges, MossdeepCity_StevensHouse] [6:01, 7 badges, MossdeepCity_StevensHouse] Mind Badge done. Stopped Magma raid at Space Center with Steven (Maxie/Tabitha beaten, auto). Got HM08 Dive from Steven. Next: Dive on Route 128 to Seafloor Cavern (Team Aqua). Party: Masquerain50 Scolipede49 Beautifly49 Charjabug46 Butterfree49 Crustle44. Beautifly low, heal first.
+- [6:13, 7 badges, SeafloorCavern_Room1] (auto) Caught: VENOMOTH:47. Party: MASQUERAIN:52 SCOLIPEDE:50 BEAUTIFLY:50 CHARJABUG:47 BUTTERFREE:49 CRUSTLE:45.
+- [6:14, 7 badges, SeafloorCavern_Room1] (auto) Caught: SNOM:48. Party: MASQUERAIN:52 SCOLIPEDE:50 BEAUTIFLY:50 CHARJABUG:47 BUTTERFREE:49 CRUSTLE:45.
+- [6:18, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [6:33, 7 badges, SeafloorCavern_Room1] (auto) Caught: GOLISOPOD:49. Party: MASQUERAIN:55 SCOLIPEDE:52 BEAUTIFLY:52 CHARJABUG:49 BUTTERFREE:51 CRUSTLE:47.
+- [6:37, 7 badges, Route128] [6:37, 7 badges, Route128] Seafloor Cavern: caught Venomoth, Snom, Golisopod (PC, box1). Archie beaten (auto). Next: dive Route 126 to Sootopolis, Wallace in Cave of Origin. Volcarona not found yet (saw it briefly in Seafloor Cavern entrance area?).

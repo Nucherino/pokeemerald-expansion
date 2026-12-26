@@ -13,6 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 3 | 1.0 | -3.3 | 7.3 |
 | NORMAN | 3 | 1 | 1.7 | 1.3 | 13.3 |
 | WINONA | 3 | 2 | 1.3 | 0.3 | 7.7 |
+| TATE_AND_LIZA | 3 | 3 | 1.0 | -0.7 | 5.7 |
 
 ## bug-average-0-r2x54
 
@@ -37,6 +38,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (+0 above; before: 16 wild, 8 trainers, 25 min)
   - BUTTERFREE:40 SCOLIPEDE:41 BEAUTIFLY:40 CHARJABUG:36 CRUSTLE:36 MASQUERAIN:41
   - against DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41
+- **TATE_AND_LIZA, try 1: won** (-1 above; before: 1 wild, 28 trainers, 60 min)
+  - MASQUERAIN:49 SCOLIPEDE:47 BEAUTIFLY:47 CHARJABUG:44 BUTTERFREE:47 CRUSTLE:43
+  - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## bug-average-1-r2x54
 
@@ -61,6 +65,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+1 above; before: 3 wild, 30 trainers, 48 min)
   - MASQUERAIN:42 BUTTERFREE:40 BUTTERFREE:39 CHARJABUG:42 BUTTERFREE:39 BUTTERFREE:40
   - against DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41
+- **TATE_AND_LIZA, try 1: won** (+0 above; before: 13 wild, 32 trainers, 119 min)
+  - BUTTERFREE:50 BUTTERFREE:49 BUTTERFREE:47 CHARJABUG:50 MASQUERAIN:50 BUTTERFREE:48
+  - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## bug-average-2-r2x54
 
@@ -88,3 +95,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+0 above; before: 2 wild, 26 trainers, 53 min)
   - BUTTERFREE:40 LARVESTA:35 NINJASK:38 MASQUERAIN:41 BUTTERFREE:40 DUSTOX:40
   - against DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41
+- **TATE_AND_LIZA, try 1: won** (-1 above; before: 3 wild, 40 trainers, 78 min)
+  - BUTTERFREE:49 VOLCARONA:44 NINJASK:46 MASQUERAIN:48 DUSTOX:47 BUTTERFREE:47
+  - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
