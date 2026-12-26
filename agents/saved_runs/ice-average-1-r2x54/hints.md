@@ -5,3 +5,5 @@
 - [9:41, 7 badges, SeafloorCavern_Room6] In Seafloor Cavern (Team Aqua hideout under the sea), I cannot find the Team Aqua boss; the rooms are mazes with boulders and currents. Where do I go next?
 - [10:28, 8 badges, SootopolisCity_PokemonCenter_1F] Juan says the League needs three Hoenn legendary Pokémon faced first; quest log says Legends 0 of 3, and I do not know where the legendaries wait now (Kyurem flew off from Sky Pillar; Kyogre/Groudon were calmed?). Where do they wait and how do I open the quest log LEGENDS entry?
 - [11:00, 8 badges, Route105] Island Cave on Route 105 (Regice sleeps there): the cave door at the sand island won't let me in, moving up from the sand just stops with 'something blocks the way'.
+- [11:10, 8 badges, Route134] Where exactly is the dive spot on Route 134 (dark patch) that opens the Desert Ruins seal, and how do I dive there?
+- [11:10, 8 badges, Route134] Desert Ruins door on Route 111 is blocked; the quest log says what opens the ruins is under the sea, DIVE on Route 134. Which dark spot to dive into, and what item do I need?

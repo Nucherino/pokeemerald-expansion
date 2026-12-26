@@ -84,3 +84,22 @@
 - [10:27, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
 - [10:29, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: AVALUGG:59 ABOMASNOW:59 BEARTIC:63 WALREIN:64 JYNX:57 GLACEON:63. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
 - [10:32, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:33, 8 badges, LavaridgeTown_Gym_1F] [10:33, 8 badges, LavaridgeTown_Gym] Took over run. Victory Road rematch sequence: Roxanne, Brawly, Wattson done; now Flannery (here), then Norman, Winona, Tate&Liza, Juan. Legends faced 3 (Articuno, Regice, Lapras-not-legend; counter says met requirement).
+- [10:33, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: AVALUGG:60 ABOMASNOW:59 BEARTIC:64 WALREIN:65 JYNX:58 GLACEON:63. Theirs: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:35, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:36, 8 badges, LavaridgeTown_PokemonCenter_1F] [10:36, 8 badges, Lavaridge] Flannery rematch won; quest now says Victory Road in Ever Grande is open. Vouch count 4 reached. Heal, stock Revives at League Mart, then Ever Grande.
+- [10:45, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:15, 8 badges, EverGrandeCity_PokemonLeague_1F] [10:50, 8 badges, EverGrandeCity_PokemonLeague] Flannery rematch done (4 vouches). Victory Road cleared (Wally, Albert, Hope, Samuel etc.), May rival beaten at League door. Bought 10 Revive, 10 Max Potion, 6 Full Restore at League mart. Healed. Next: Elite Four. Note: Victory Road trainers hit hard; May team beat 5 of ours.
+- [11:15, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: JYNX:63 ABOMASNOW:64 BEARTIC:69 AVALUGG:64 GLACEON:69 WALREIN:69. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:18, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:19, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: JYNX:63 ABOMASNOW:64 BEARTIC:70 AVALUGG:65 GLACEON:69 WALREIN:70. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:22, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:23, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: JYNX:64 ABOMASNOW:65 BEARTIC:70 AVALUGG:65 GLACEON:69 WALREIN:70. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [11:23, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: JYNX:64 ABOMASNOW:65 BEARTIC:70 AVALUGG:65 GLACEON:69 WALREIN:70. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [11:27, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:27, 8 badges, EverGrandeCity_GlaciasRoom] [11:27, 8 badges, EverGrandeCity_GlaciasRoom] Glacia beaten (auto, 22 turns). 3 of 4 Elite Four done. Next: Drake (dragon), then Champion Steven. Team is all ICE-type, level 64-71.
+- [11:27, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: JYNX:64 ABOMASNOW:65 BEARTIC:71 AVALUGG:66 GLACEON:70 WALREIN:71. Theirs: SHELGON:67 ALTARIA:67 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [11:30, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:30, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: JYNX:65 ABOMASNOW:66 BEARTIC:72 AVALUGG:67 GLACEON:71 WALREIN:72. Theirs: WAILORD:62 TENTACRUEL:62 LUDICOLO:63 WHISCASH:64 MILOTIC:65 GYARADOS:68.
+- [11:35, 8 badges, EverGrandeCity_HallOfFame] [11:35, 8 badges, HALL OF FAME] Elite Four done (Glacia, Drake auto), Champion Wallace beaten (auto, 17 turns). Hall of Fame screen reached. All-ICE team of 6 levelled 64-72.
+- [11:36, 8 badges, LittlerootTown_BrendansHouse_2F] [11:37, 8 badges, BrendansHouse] RUN OVER: Hall of Fame reached, Champion Wallace beaten, credits seen. Final team: Jynx, Abomasnow, Beartic, Avalugg, Glaceon, Walrein (all ICE-type, Lv 65-72).
