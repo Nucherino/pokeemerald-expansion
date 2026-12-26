@@ -93,3 +93,17 @@
 - [9:24, 8 badges, RustboroCity_PokemonCenter_1F] [8:55ish, 8 badges] Legend 2/3: caught DEOXYS (Master Ball, Terra Cave end; PC box1). Maxie terra boss beaten. Terra storm cleared. Next legend: Regirock (Desert Ruins Route 111) or Regice (Island Cave Route 105) or Registeel (Ancient Tomb Route 120), or Marine Cave via next storm (scientist upstairs at Route119 Weather Institute). Then 4 gym rematches. Totem Den on Route 118 (psychic totem) optional.
 - [9:25, 8 badges, Route111] (auto) Caught: INDEEDEE_M:60. Party: LUNATONE:61 HATTERENE:57 HYPNO:60 MEOWSTIC_M:59 GRUMPIG:65 SLOWPOKE_GALAR:57.
 - [9:27, 8 badges, Route111] (auto) Caught: SIGILYPH:61. Party: LUNATONE:62 HATTERENE:57 HYPNO:60 MEOWSTIC_M:59 GRUMPIG:65 SLOWPOKE_GALAR:57.
+- [9:45, 8 badges, Route111] (auto) Caught: ORICORIO_PAU:61. Party: LUNATONE:62 HATTERENE:58 HYPNO:61 MEOWSTIC_M:60 GRUMPIG:65 SLOWPOKE_GALAR:58.
+- [9:47, 8 badges, Route129] (auto) Caught: BRUXISH:61. Party: LUNATONE:62 HATTERENE:59 HYPNO:61 MEOWSTIC_M:60 GRUMPIG:65 SLOWPOKE_GALAR:58.
+- [10:54, 8 badges, Route121] [9:50, 8 badges, Route121] Took over from auto. Fighting wild/trainer BRONZONG Lv61 (Steel/Psychic: Psychic moves weak, use Dazzling Gleam/Fairy or Ground). Meowstic low, switching to Hattrene. Legends 2/3 done; next Regirock/Regice/Registeel.
+- [11:08, 8 badges, MossdeepCity_PokemonCenter_1F] [9:55, 8 badges] Legend 3 done: Cresselia beaten at Marine Cave end (Archie boss beaten). Legends faced 3/3 presumably. Now: 4 gym leader rematches, starting Mossdeep (Tate&Liza). Then Juan (Sootopolis), Roxanne, Brawly, Wattson, Flannery, Norman, Winona. Use Hatterene Dazzling Gleam vs Psychic/Dark-type foes.
+- [11:10, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: MEOWSTIC_M:62 HATTERENE:61 HYPNO:63 GRUMPIG:68 SLOWPOKE_GALAR:60 LUNATONE:65. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [11:14, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [11:16, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: MEOWSTIC_M:63 HATTERENE:61 HYPNO:64 GRUMPIG:69 SLOWPOKE_GALAR:60 LUNATONE:66. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [11:18, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [11:20, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: MEOWSTIC_M:63 HATTERENE:61 HYPNO:64 GRUMPIG:70 SLOWPOKE_GALAR:60 LUNATONE:67. Theirs: JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [11:23, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [11:24, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: MEOWSTIC_M:63 HATTERENE:62 HYPNO:65 GRUMPIG:70 SLOWPOKE_GALAR:61 LUNATONE:67. Theirs: DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [11:27, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [11:28, 8 badges, PetalburgCity_PokemonCenter_1F] [11:30, 8 badges, Petalburg] All 3 legends done (Latias, Deoxys, Regirock-line? no: Cresselia beaten at Marine Cave end) and 4 gym rematches done (Tate&Liza, Juan, Winona, Norman). Next: Victory Road -> Ever Grande City -> Pokemon League. Party: MEOWSTIC_M L63, HATTERENE L63, HYPNO L65, GRUMPIG L71, SLOWPOKE_GALAR L61, LUNATONE L68. 5 REVIVE, 2 Hyper Potion, 2 Max Ether. Use Hatterene Dazzling Gleam vs Dark/Dragon types; avoid Psychic vs Dark (0x).
+- [11:32, 8 badges, VictoryRoad_1F] (auto) Caught: MEDICHAM:61. Party: MEOWSTIC_M:64 HATTERENE:63 HYPNO:66 GRUMPIG:71 SLOWPOKE_GALAR:61 LUNATONE:68.

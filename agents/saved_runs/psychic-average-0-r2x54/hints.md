@@ -5,3 +5,4 @@
 - [10:32, 8 badges, Route111] Route 111 Desert Ruins door directly north of the mound's base does not open: moving UP from (29,88) is blocked, and the Desert Ruins Regi legend waits inside.
 - [10:33, 8 badges, Route134] Route 134: quest says DIVE on Route 134 opens the sealed ruins, but I cannot see where the dive spot is on the sea; no dark patch visible on the water near Slateport side.
 - [10:37, 8 badges, Route134] Route 134 sea: where exactly is the dark patch to DIVE into to open the Desert Ruins on Route 111?
+- [10:55, 8 badges, Route105] Legends quest: the Desert Ruins (Route 111) and Island Cave (Route 105) doors are blocked from the sand; the quest says DIVE on Route 134 opens them, but I cannot find the dive spot on Route 134 (no dive exit listed).

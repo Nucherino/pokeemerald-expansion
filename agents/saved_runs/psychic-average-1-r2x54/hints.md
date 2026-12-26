@@ -5,3 +5,5 @@
 - [9:12, 8 badges, Route115] Weather Institute scientist says a drought was recorded on Route 115 and to look for a cave mouth near it to find a cave that only storms reveal; I cannot see the cave mouth on Route 115.
 - [9:28, 8 badges, Route111] Desert Ruins door on Route 111 (29,87) cannot be walked into; the tile north of me is blocked. Unclear how to enter the Desert Ruins for Regirock.
 - [9:28, 8 badges, Route134] Route 134 sea: where exactly is the dark patch to DIVE into (which opens the Desert Ruins)? The map shows only plain water; I cannot see the dark patch.
+- [9:43, 8 badges, Route105] Route 105 Island Cave door at the rock north of the sandbar (9,20) can't be entered; steps say something blocks it. Regice is inside.
+- [10:55, 8 badges, LilycoveCity_PokemonCenter_1F] Which of Regirock, Regice or Registeel is quickest to reach for the third legend, and where the quest log says the legends wait.
