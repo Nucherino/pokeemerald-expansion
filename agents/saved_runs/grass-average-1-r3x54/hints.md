@@ -1,0 +1,1 @@
+- [1:19, 2 badges, SlateportCity_Mart] Team Aqua members block the path at Slateport City (near the Oceanic Museum) so I cannot reach Captain Stern for Devon's goods; what do I do?

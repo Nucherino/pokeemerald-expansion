@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GRASS, starter TREECKO:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Run start: Treecko (grass) starter. Beat rival May on Route 103 (Venipede), got Pokedex, Dexnav, Exp Share, 5 balls. Next: father in Petalburg Gym. Plan: catch only GRASS-type (Seedot, Lotad Water/Grass, Wurmple is bug so no).
+- [0:12, 0 badges, Route102] (auto) Caught: BUDEW:6. Party: TREECKO:11 BUDEW:6.
+- [0:13, 0 badges, Route102] (auto) Caught: LOTAD:6. Party: TREECKO:11 BUDEW:7 LOTAD:6.
+- [0:13, 0 badges, Route102] (auto) Caught: ODDISH:7. Party: TREECKO:11 BUDEW:8 LOTAD:7 ODDISH:7.
+- [0:17, 0 badges, PetalburgCity_Gym] Team: Treecko L11 (Magical Leaf, Mega Drain, Leafage, Quick Attack), Budew L8, Lotad L7, Oddish L7. 10 Poke Balls, 5 Potions, ¥156. Got Exp Share. Next: Rustboro Gym (Roxanne). Route 104 path.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TREECKO:14 BUDEW:14 LOTAD:12 ODDISH:12. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TREECKO:15 BUDEW:14 LOTAD:13 ODDISH:13.
+- [0:29, 1 badges, RustboroCity_Gym] Stone Badge (Roxanne) earned. Team: Treecko L14 (Magical Leaf, Mega Drain, Leafage, Quick Attack), Budew L14, Lotad L12 (Mega Drain), Oddish L12. Next: Dewford/Mauville? Check state Next. Money ~¥2000.
+- [0:42, 1 badges, RustboroCity_Mart] Rescued Devon Parts from Team Aqua grunt in Rusturf Tunnel (Mr Briney's Peeko). Got Pokenav + Letter from Mr Stone (Devon Corp). Bought 5 Super Potion, TM28 Bullet Seed (taught Budew over Growth), Water Stone -> Lombre evolved to LUDICOLO. Grovyle L17 (Treecko line), Budew L16, Ludicolo L15, Oddish L15. Next: Mr Briney on Route 104 cottage, sail to Dewford, Brawly gym.
+- [0:54, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: ODDISH:18 BUDEW:18 LUDICOLO:17 GROVYLE:19. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [0:57, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [0:57, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: ODDISH:18 BUDEW:19 LUDICOLO:18 GROVYLE:19.
+- [0:58, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle, Brawly) won at Dewford. Got TM44 Bulk Up. Team: Oddish L18, Budew L18, Ludicolo L17, Grovyle L19. Next: Mauville/Wattson or the Dewford-to-Slateport route; check state Next. Healed at Dewford PC.
+- [1:02, 2 badges, GraniteCave_B1F] (auto) Caught: HOPPIP:15. Party: ODDISH:19 BUDEW:20 LUDICOLO:19 GROVYLE:20 HOPPIP:15.
+- [1:04, 2 badges, GraniteCave_StevensRoom] Steven letter delivered in Granite Cave (got TM65 Seed Bomb, taught to Grovyle replacing Assurance). Caught HOPPIP L15 (Grass/Flying). Team: Oddish 19, Budew 20, Ludicolo 19, Grovyle 20, Hoppip 15. 2 badges. Next: Devon goods to Captain Stern at Slateport shipyard.
+- [1:05, 2 badges, GraniteCave_StevensRoom] (auto) Caught: BOUNSWEET:16. Party: ODDISH:20 BUDEW:20 LUDICOLO:19 GROVYLE:20 HOPPIP:15 BOUNSWEET:16.
+- [1:30, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: BEEDRILL:16 LEDYBA:16 VENIPEDE:18. Party: STEENEE:20 BUDEW:22 LUDICOLO:23 GROVYLE:23 GLOOM:23 SKIPLOOM:19.
+- [1:31, 2 badges, SlateportCity_Mart] Lost to MAY rival on Route 110 (Beedrill L16, Ledyba L16, Venipede L18). Team is all grass: Bug/Poison/Flying/Fire/Ice hit hard, grass moves resist-only (0.25x). Fix: Grovyle now Rock Tomb (replaced Mega Drain), Ludicolo Mud Shot (replaced Astonish), 10 Super Potions bought. Money ~¥5290. Next: Route 110 -> Mauville Wattson (Electric; Mud Shot/Rock good).

@@ -1,0 +1,15 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GRASS, starter GROOKEY:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Started run with Grookey (Grass starter). Got Pokedex, DexNav, Exp Share, 5 Poke Balls from Birch/May. Beat May on Route 103 (rival). Monotype GRASS: only catch Grass types. Next: Petalburg Gym (Dad, Norman), then Route 104.
+- [0:12, 0 badges, Route102] (auto) Caught: ODDISH:6. Party: GROOKEY:10 ODDISH:6.
+- [0:22, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GROOKEY:14 ODDISH:13. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:22, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GROOKEY:14 ODDISH:13. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:23, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:23, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GROOKEY:15 ODDISH:14.
+- [0:23, 1 badges, RustboroCity_Gym] Badge 1 (Stone) from Roxanne. Party: Grookey Lv15 (starter), Oddish Lv14. Got TM06 Rock Tomb. Next: Route 104 / Devon / Dewford route to Mauville (Wattson) etc. Keep catching Grass types only.
+- [0:39, 1 badges, Route104_MrBrineysHouse] Took over at Route104 (Briney's house), 1 badge. Party: Thwackey L18, Oddish L17. Next: Briney boat to Dewford, Brawly gym. Keep catching grass types only.
+- [0:45, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: THWACKEY:19 ODDISH:18. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [0:47, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [0:47, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: THWACKEY:19 ODDISH:19.
+- [0:48, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) from Brawly, Dewford. Party: Thwackey L19 (fainted in fight, heal it), Oddish L18. Only 2 Pokémon: need grass catches. Next: Mauville/Wattson, Route 110/111 area; catch grass types on the way (Route 104/110 grass). Gym trainers via go fight automatically.
+- [0:49, 2 badges, Route104] (auto) Caught: ODDISH:15. Party: THWACKEY:20 ODDISH:19 ODDISH:15.
+- [0:52, 2 badges, PetalburgWoods] (auto) Caught: BUDEW:16. Party: THWACKEY:21 ODDISH:20 ODDISH:16 BUDEW:16.

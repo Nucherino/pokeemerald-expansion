@@ -1,0 +1,22 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GRASS, starter CHIKORITA:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Started with Chikorita (grass monotype). Beat rival May on Route 103, got Pokedex, DexNav, Exp Share, 5 Poke Balls. Next: visit father at Petalburg Gym, then Route 104.
+- [0:14, 0 badges, Route104] (auto) Caught: BUDEW:7. Party: CHIKORITA:12 BUDEW:7.
+- [0:15, 0 badges, Route104] (auto) Caught: ODDISH:7. Party: CHIKORITA:12 BUDEW:8 ODDISH:7.
+- [0:18, 0 badges, Route102] (auto) Caught: ODDISH:9. Party: CHIKORITA:13 BUDEW:11 ODDISH:10 ODDISH:9.
+- [0:24, 0 badges, PetalburgCity_PokemonCenter_1F] Team: Chikorita L13, Budew L12, Oddish L12, Oddish L11 (all grass). Bought 10 balls + 5 potions in Oldale. Heading to Rustboro Gym (Roxanne). Petalburg Woods bugs can knock Chikorita out; watch HP.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: ODDISH:13 BUDEW:13 ODDISH:13 CHIKORITA:14. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: ODDISH:14 BUDEW:14 ODDISH:13 CHIKORITA:15.
+- [0:31, 1 badges, RustboroCity_Gym] Badge 1 (Stone) earned from Roxanne. Team: Chikorita L14, Budew L13, Oddish L13, Oddish L13. Next: check state for story, keep catching grass types.
+- [0:32, 1 badges, RustboroCity_PokemonCenter_1F] Healed in Rustboro. Erika-like mentor gave TM13 Magical Leaf + Miracle Seed. Next story: Team Aqua stole Devon's goods, chase thief east on Route 116.
+- [0:52, 1 badges, PetalburgWoods] (auto) Caught: SHROOMISH:14. Party: ODDISH:18 BUDEW:17 ODDISH:16 BAYLEEF:17 SHROOMISH:14.
+- [0:55, 1 badges, DewfordTown_PokemonCenter_1F] Beat Team Aqua grunt, got Devon Parts; Devon Corp gave POKENAV + Letter; May beaten again on Dewford road; Briney sailed us to Dewford. Team: Oddish18, Budew17, Oddish16, Bayleef17 (evolved from Chikorita), Shroomish14 (caught). Next: Brawly gym Dewford. Note: Venipede poison tail hurt Bayleef; grass/poison Oddish/Budew are neutral vs poison.
+- [1:00, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: ODDISH:19 BUDEW:18 ODDISH:18 BAYLEEF:18 SHROOMISH:16. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:03, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:03, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: ODDISH:19 BUDEW:19 ODDISH:18 BAYLEEF:19 SHROOMISH:16.
+- [1:04, 2 badges, DewfordTown_PokemonCenter_1F] [1:04, 2 badges, DewfordTown_PokemonCenter_1F] Badges Stone + Knuckle. Healed. Team: Oddish19, Budew19, Oddish18, Bayleef19 (paralysis), Shroomish16. Next: Mr. Stone's letter to STEVEN in Granite Cave (Route 106 area), then Mossdeep/Rustboro path for Badge 3 (Wattson/Mauville Gym).
+- [1:19, 2 badges, SlateportCity_OceanicMuseum_2F] [1:19, 2 badges, SlateportCity_OceanicMuseum] Delivered Devon Parts to Capt Stern (Team Aqua attacked museum; Archie appeared, talked, no fight). Snivy escaped (fainted). Oddish evolved to Gloom L21. Team: Bayleef21, Budew21, Oddish/Gloom 20-21, Shroomish19. Next: Wattson Mauville Gym (Electric, grass is good).
+- [1:26, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: BEEDRILL:16 LEDYBA:16 VENIPEDE:18. Party: GLOOM:22 BUDEW:22 GLOOM:22 SHROOMISH:20 BAYLEEF:23.
+- [1:29, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: BEEDRILL:16 LEDYBA:16 VENIPEDE:18. Party: GLOOM:22 BUDEW:22 GLOOM:22 SHROOMISH:20 BAYLEEF:23.
+- [1:39, 2 badges, Route110] (auto) Caught: SKIDDO:21. Party: BUDEW:24 BAYLEEF:25 GLOOM:24 SHROOMISH:22 GLOOM:24 SKIDDO:21.
+- [1:40, 2 badges, Route110] Lost to May's Beedrill on Route 110 (Bug/Poison hits grass 2x, we had no answer); healed, bought 8 Super Potion + TM40 (taught Budew Giga Drain). Training on Route 110 to ~L26. Caught SKIDDO L21 (6-member team now: Budew, Bayleef, Gloom x2, Shroomish, Skiddo). Next: heal, then Mauville (Wattson, electric: grass is good there).
