@@ -14,7 +14,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 2 | 1.7 | 2.3 | 12.7 |
 | WINONA | 3 | 2 | 1.3 | -0.7 | 8.3 |
 | TATE_AND_LIZA | 3 | 2 | 1.3 | 1.7 | 8.3 |
-| JUAN | 2 | 2 | 1.0 | 2.0 | 31.5 |
+| JUAN | 3 | 3 | 1.0 | 5.3 | 86.3 |
 | FLANNERY rematch | 2 | 2 | 1.0 | 7.0 | 9.5 |
 | WATTSON rematch | 2 | 2 | 1.0 | 6.5 | 0.0 |
 | NORMAN rematch | 1 | 1 | 1.0 | 10.0 | 1.0 |
@@ -196,3 +196,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 2: won** (+2 above; before: 0 wild, 0 trainers, 3 min)
   - MANECTRIC:47 GALVANTULA:49 MINUN:47 EMOLGA:50 LUXRAY:48 AMPHAROS:52
   - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+12 above; before: 196 wild, 30 trainers, 364 min)
+  - AMPHAROS:69 GALVANTULA:62 MINUN:63 EMOLGA:63 LUXRAY:61 EELEKTROSS:63
+  - against CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57

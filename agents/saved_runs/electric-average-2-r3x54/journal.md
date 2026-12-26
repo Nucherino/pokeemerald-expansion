@@ -83,3 +83,6 @@
 - [10:45, 7 badges, MauvilleCity_PokemonCenter_1F] [run takeover 10:45, NewMauville_Entrance] Taking over at 7 badges. Healing, then Eelektross trial in NewMauville_Inside (Sky Pillar trial 1 of 3).
 - [12:20, 7 badges, Route110] (auto) Caught: DEDENNE:49. Party: AMPHAROS:66 GALVANTULA:59 MINUN:60 EMOLGA:60 LUXRAY:57 MANECTRIC:57.
 - [12:38, 7 badges, MauvilleCity_PokemonCenter_1F] [run takeover 12:38, MauvilleCity PokeCenter] Took over at 7 badges. Healing, then Eelektross trial in NewMauville_Inside (Sky Pillar trial 1 of 3). Party: Ampharos66, Galvantula59, Minun60, Emolga60, Luxray58, Manectric57.
+- [13:38, 7 badges, Route110] (auto) Caught: TADBULB:49. Party: AMPHAROS:69 GALVANTULA:62 MINUN:62 EMOLGA:62 LUXRAY:60 MANECTRIC:59.
+- [13:50, 7 badges, MauvilleCity_PokemonCenter_1F] [run takeover] Eelektross trial passed (2 of 3), got Eelektrossite + Mega Ring + Master Ball. Swapped Eelektross into team (slot 6, for Manectric in PC). Next: Magnezone trial at Mossdeep City (3 of 3), then Sky Pillar.
+- [13:56, 7 badges, MossdeepCity_PokemonCenter_1F] [run takeover] All 3 Sky Pillar trials passed (Eelektross, Magnezone). Got Poké Flute, Master Ball, Mega Ring, Eelektrossite. Magnezone in PC. Next: Sky Pillar (go to Sky Pillar / Route 130-ish area per Next line).
