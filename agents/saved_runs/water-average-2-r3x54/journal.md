@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type WATER, starter MUDKIP:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_MUDKIP: CHIKORITA:5. Party: MUDKIP:5.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] Lost first rival battle (MAY on Route 103, Chikorita L5 vs Mudkip L5; Water Gun resisted, crit tackle). Plan: train Mudkip a few levels on Route 103 wild Pokemon, then rematch MAY.
+- [0:20, 0 badges, PetalburgWoods] (auto) Caught: PSYDUCK:9. Party: MUDKIP:13 PSYDUCK:9.
+- [0:23, 0 badges, PetalburgWoods] (auto) Caught: POLIWAG:9. Party: MUDKIP:14 PSYDUCK:10 POLIWAG:9.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: PSYDUCK:12 POLIWAG:13 MUDKIP:14. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: PSYDUCK:12 POLIWAG:14 MUDKIP:15.
+- [0:32, 1 badges, RustboroCity_PokemonCenter_1F] [0:32, 1 badge (Stone), RustboroCity_Gym] Badge 1 won vs Roxanne. Party: MUDKIP L15, POLIWAG L14, PSYDUCK L12 (fainted, healing). Next: Rustboro trouble, then Dewford.
+- [0:45, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_MUDKIP: MORELULL:14 BAYLEEF:16. Party: PSYDUCK:15 POLIWAG:16 MARSHTOMP:16.
+- [0:45, 1 badges, RustboroCity_PokemonCenter_1F] [0:45, 1 badge, RustboroCity_PokemonCenter] Lost rematch to MAY (Morelull L14 Grass/Fairy, Mega Drain 4x on Marshtomp Water/Ground, heals). Water moves weak vs grass. Plan: catch more water types (Wingull, Tentacool, Goldeen, Carvanha, Marill) on Route 104 and Dewford; watch for Ice/Electric/Poison options. Team now: PSYDUCK L15, POLIWAG L16, MARSHTOMP L16. Quest: Mr Briney boat to Dewford (Brawly).
+- [0:56, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MARSHTOMP:18 POLIWAG:18 PSYDUCK:18. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [0:58, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [0:58, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MARSHTOMP:19 POLIWAG:18 PSYDUCK:18.
+- [0:59, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won vs Brawly at Dewford, with Marshtomp L18, Poliwag L18, Psyduck L18. Got TM44 Bulk Up. Next: Surf needs Badge 5, so Route 108 is closed for now; find water mons (Tentacool, Wingull, Goldeen) on other routes, then Mt. Chimney / Fortree. Heal at Dewford Pokémon Center before walking into long routes.
+- [1:13, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: BUDEW:15 MORELULL:15 BAYLEEF:17. Party: MARSHTOMP:23 POLIWAG:21 PSYDUCK:21.
+- [1:14, 2 badges, DewfordTown_PokemonCenter_1F] Took over run at 1:14, 2 badges (Stone, Knuckle). Team: Marshtomp L23, Poliwag L21, Psyduck L21. Healed at Dewford. Next: Mauville Gym (Wattson), via Route 110/111. Need more water catches (Wingull, Tentacool, Goldeen) and levels.
+- [1:16, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: BUDEW:15 MORELULL:15 BAYLEEF:17. Party: MARSHTOMP:23 POLIWAG:22 PSYDUCK:21.
+- [1:19, 2 badges, Route110] (auto) Caught: SHELLOS_WEST:20. Party: MARSHTOMP:24 POLIWAG:22 PSYDUCK:21 SHELLOS_WEST:20.
+- [1:21, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: BUDEW:15 MORELULL:15 BAYLEEF:17. Party: MARSHTOMP:24 POLIWAG:22 PSYDUCK:21 SHELLOS_WEST:20.

@@ -1,0 +1,18 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type WATER, starter SQUIRTLE:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: CHIKORITA:5. Party: SQUIRTLE:5.
+- [0:20, 0 badges, Route103] (auto) Caught: POLIWAG:9. Party: SQUIRTLE:13 POLIWAG:9.
+- [0:24, 0 badges, PetalburgCity_Gym] Took over at Petalburg Gym (Norman = father, just story talk, no battle; Wally's catch lesson declined). Party Squirtle L14, Poliwag L11, 8 Potions, 4 Poke Balls, EXP Share. Next: Rustboro, gym leader Roxanne (Rock). Water is weak vs rock? No: water beats rock.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: WARTORTLE:16 POLIWAG:13. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: WARTORTLE:16 POLIWAG:14.
+- [0:35, 1 badges, RustboroCity_Gym] Badge 1 STONE BADGE from Roxanne (Rustboro). Team: Wartortle L16, Poliwag L13. Need 4 more water types to make a six. Next: Dewford/Mauville/etc. Catch water wild Pokémon (Magikarp, Wingull, Marill, Tentacool, Psyduck, Goldeen...). Gym 2 Brawly is Fighting (water neutral-ish).
+- [0:55, 1 badges, RustboroCity] Took over at Rustboro after Badge 1 (Stone). Team: Wartortle L18, Poliwag L17. 15 Potions, 15 Poke Balls, 2 Great Balls, EXP Share. Next: Mr. Briney to Dewford, Brawly gym (Fighting). Need 4 more water types for six.
+- [1:14, 1 badges, PetalburgWoods] (auto) Caught: PSYDUCK:14. Party: POLIWAG:18 WARTORTLE:18 PSYDUCK:14.
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: WARTORTLE:19 PSYDUCK:15 POLIWAG:19. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:26, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18. Party: WARTORTLE:19 PSYDUCK:16 POLIWAG:19.
+- [1:27, 1 badges, Route104] (auto) Caught: WINGULL:15. Party: WARTORTLE:19 PSYDUCK:16 POLIWAG:19 WINGULL:15.
+- [1:30, 1 badges, Route104] Took over at Route104 after the Dewford loss (Brawly: Scraggy, Croagunk, Machop, Makuhita). Team: Wartortle L20, Psyduck L17, Poliwag L19, Wingull L15 (Flying helps vs Fighting). Plan: level up a bit, then retry Brawly. Confusion and Wing Attack are the good moves there.
+- [1:31, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: WARTORTLE:20 PSYDUCK:17 POLIWAG:19 WINGULL:15. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:34, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:34, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: WARTORTLE:20 PSYDUCK:18 POLIWAG:20 WINGULL:16.
+- [1:35, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 Knuckle won (Brawly). Team: Poliwag L20, Psyduck L18 (Zen Headbutt learned), Wartortle L20, Wingull L16. Heal at Dewford done. Next: Route 106 / Granite Cave (Steven's letter from Mr. Stone), catch more water types for a six.

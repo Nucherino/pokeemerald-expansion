@@ -1,0 +1,17 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type WATER, starter TOTODILE:5. In Prof. Birch's lab in Littleroot.
+- [0:22, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TOTODILE:14. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:23, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: LILEEP:11 GEODUDE:10 NOSEPASS:13. Party: TOTODILE:14.
+- [0:28, 0 badges, Route104] (auto) Caught: PSYDUCK:11. Party: TOTODILE:15 PSYDUCK:11.
+- [0:32, 0 badges, Route104] (auto) Caught: WINGULL:11. Party: TOTODILE:16 PSYDUCK:12 WINGULL:11.
+- [0:34, 0 badges, Route104] (auto) Caught: POLIWAG:11. Party: TOTODILE:16 PSYDUCK:13 WINGULL:12 POLIWAG:11.
+- [0:36, 0 badges, Route104] (auto) Caught: MARILL:11. Party: PSYDUCK:13 TOTODILE:17 WINGULL:13 POLIWAG:12 MARILL:11.
+- [0:37, 0 badges, RustboroCity_PokemonCenter_1F] Caught Psyduck, Wingull, Poliwag, Marill on Route 104 (team: Totodile L17 lead-ish, Psyduck 13, Wingull 13, Poliwag 12, Marill 11). Healed in Rustboro. Next: Roxanne's Gym (rock, water is strong).
+- [0:37, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: PSYDUCK:13 TOTODILE:17 WINGULL:13 POLIWAG:12 MARILL:11. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: PSYDUCK:14 TOTODILE:17 WINGULL:13 POLIWAG:13 MARILL:12.
+- [0:40, 1 badges, RustboroCity_Mart] Badge 1 (Stone) won vs Roxanne with auto (team Totodile17, Psyduck13, Wingull13, Poliwag13, Marill12). Bought 6 Super Potion. Next: chase Team Aqua on Route 116 (Devon goods).
+- [1:04, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: AZUMARILL:19 CROCONAW:19 WINGULL:18 POLIWAG:18 PSYDUCK:18. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:05, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:05, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: AZUMARILL:19 CROCONAW:19 WINGULL:18 POLIWAG:18 PSYDUCK:18.
+- [1:06, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won vs Brawly, auto. Team: Azumarill L19, Croconaw L19, Wingull L18, Poliwag L18 (learned Bubble Beam), Psyduck L18 (learned Zen Headbutt). Story: Briney sailed us to Dewford; Letter for Steven still to deliver. Next: Route 116/Devon goods/Team Aqua story, then Norman's Petalburg; Dewford center healed. Note: Bayleef (May) crit Razor Leaf KO'd Croconaw; Grass foes are the water team's weak spot, need Flying/Fairy/grass answers.
+- [1:09, 2 badges, GraniteCave_1F] (auto) Caught: BUIZEL:16. Party: AZUMARILL:20 CROCONAW:20 WINGULL:18 POLIWAG:19 PSYDUCK:19 BUIZEL:16.
