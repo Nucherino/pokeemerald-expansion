@@ -18,3 +18,15 @@
 - [1:16, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: BUDEW:15 MORELULL:15 BAYLEEF:17. Party: MARSHTOMP:23 POLIWAG:22 PSYDUCK:21.
 - [1:19, 2 badges, Route110] (auto) Caught: SHELLOS_WEST:20. Party: MARSHTOMP:24 POLIWAG:22 PSYDUCK:21 SHELLOS_WEST:20.
 - [1:21, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: BUDEW:15 MORELULL:15 BAYLEEF:17. Party: MARSHTOMP:24 POLIWAG:22 PSYDUCK:21 SHELLOS_WEST:20.
+- [1:25, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: BUDEW:15 MORELULL:15 BAYLEEF:17. Party: MARSHTOMP:24 POLIWAG:22 PSYDUCK:21 SHELLOS_WEST:20.
+- [1:27, 2 badges, DewfordTown_PokemonCenter_1F] 1:27 Dewford. Lost to May R110 (Budew/Morelull/Bayleef, all grass). Taught TM16 Icy Wind to all 4 (Psyduck forgot Water Gun, Poliwag forgot Water Gun, Shellos forgot Harden). Ice is 2x on grass; use Icy Wind vs May. Next: rematch May on Route 110, then Mauville Wattson.
+- [1:31, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: BUDEW:15 MORELULL:15 BAYLEEF:17. Party: MARSHTOMP:24 POLIWAG:23 PSYDUCK:22 SHELLOS_WEST:20.
+- [1:32, 2 badges, DewfordTown_PokemonCenter_1F] 1:32 Dewford PC. Lost to May R110 again (5th loss). Team all Icy Wind now. Plan: fight May on Route 110 turn by turn (battle tool), not auto; use Icy Wind on grass.
+- [1:34, 2 badges, Route110] 1:35 Beat May R110 with Icy Wind (Marshtomp L25 sweeps grass). Got Dowsing Machine. Next: Mauville Gym (Wattson, electric; water is good).
+- [1:49, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: MARSHTOMP:27 POLIWHIRL:25 PSYDUCK:25 SHELLOS_WEST:24. Theirs: JOLTIK:20 CHARJABUG:20 ELECTRIKE:22 MANECTRIC:25.
+- [1:50, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: MARSHTOMP:27 POLIWHIRL:25 PSYDUCK:25 SHELLOS_WEST:24. Theirs: JOLTIK:20 CHARJABUG:20 ELECTRIKE:22 MANECTRIC:25.
+- [1:51, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:51, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: MARSHTOMP:28 POLIWHIRL:26 PSYDUCK:25 SHELLOS_WEST:25.
+- [1:52, 3 badges, MauvilleCity_Gym] [~1:55, 3 badges (Stone, Knuckle, Dynamo), MauvilleCity_Gym] Beat Wattson (auto, 4 turns). Got TM41 Volt Switch, Rock Smash/Fly unlocked. Team: Marshtomp L28, Poliwhirl L26, Psyduck L25, Shellos L25. Next: heal, then Route 114 Meteor Falls Azumarill guardian / Route 118 totem den, then Fortree gym (Winona? check).
+- [2:23, 3 badges, FallarborTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: AZUMARILL:29. Party: SHELLOS_WEST:28 POLIWHIRL:29 PSYDUCK:29 MARSHTOMP:30.
+- [2:23, 3 badges, FallarborTown_PokemonCenter_1F] [2:23, 3 badges, FallarborTown_PC] Lost to guardian Azumarill at Meteor Falls (Lv29 Water/Fairy, hits way above level: Slam one-shot full Shellos, Play Rough KO'd healed Marshtomp; Bounce dodges Zen Headbutt). Team all water L28-30. Skip for now; come back with higher levels or Ground/Grass moves. Next: Lavaridge Gym (Flannery, fire: water is great), then Mt Chimney / Fortree.

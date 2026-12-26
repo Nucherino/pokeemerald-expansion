@@ -1,0 +1,1 @@
+noway 11204 FallarborTown {'index': 0, 'local': 255, 'x': 14, 'y': 8, 'elevation': 3, 'facing': 1, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='Lavaridge Town' target=('maps', {'LavaridgeTown'}, 'Lavaridge Town') party=[('WARTORTLE', 79), ('POLIWHIRL', 88), ('WUGTRIO', 66), ('PSYDUCK', 74), ('PELIPPER', 74), ('PALPITOAD', 81)]

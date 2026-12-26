@@ -9,7 +9,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 |---|---|---|---|---|---|
 | ROXANNE | 3 | 2 | 1.3 | 2.7 | 15.3 |
 | BRAWLY | 3 | 2 | 1.3 | 1.0 | 3.7 |
-| WATTSON | 1 | 1 | 1.0 | 2.0 | 2.0 |
+| WATTSON | 3 | 3 | 1.0 | 1.7 | 4.7 |
+| FLANNERY | 3 | 2 | 1.0 | 1.5 | 5.0 |
+| NORMAN | 1 | 0 | 3.0 | 3.0 | 34.0 |
 
 ## water-average-0-r3x54
 
@@ -22,6 +24,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 2: won** (+2 above; before: 3 wild, 0 trainers, 5 min)
   - WARTORTLE:20 PSYDUCK:17 POLIWAG:19 WINGULL:15
   - against SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+1 above; before: 7 wild, 21 trainers, 51 min)
+  - TYMPOLE:23 POLIWHIRL:26 WARTORTLE:26 WINGULL:23 WIGLETT:23 PSYDUCK:24
+  - against JOLTIK:20 CHARJABUG:20 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (+1 above; before: 5 wild, 35 trainers, 59 min)
+  - PALPITOAD:29 POLIWHIRL:31 WUGTRIO:30 PSYDUCK:30 WARTORTLE:32 PELIPPER:30
+  - against VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31
 
 ## water-average-1-r3x54
 
@@ -37,6 +45,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+2 above; before: 2 wild, 16 trainers, 33 min)
   - BUIZEL:23 CROCONAW:25 AZUMARILL:27 POLIWHIRL:25 PSYDUCK:24 WINGULL:24
   - against JOLTIK:20 CHARJABUG:20 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+1 above; before: 2 wild, 34 trainers, 52 min)
+  - FLOATZEL:27 FERALIGATR:31 AZUMARILL:32 PSYDUCK:30 PELIPPER:29 POLIWHIRL:30
+  - against VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **NORMAN, try 1: lost** (+0 above; before: 0 wild, 5 trainers, 11 min)
+  - FERALIGATR:32 POLIWHIRL:31 AZUMARILL:34 PSYDUCK:32 FLOATZEL:28 PELIPPER:30
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 2: lost** (+0 above; before: 0 wild, 0 trainers, 0 min)
+  - FERALIGATR:33 POLIWHIRL:31 AZUMARILL:34 PSYDUCK:32 FLOATZEL:29 PELIPPER:31
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 3: won** (+3 above; before: 34 wild, 0 trainers, 14 min)
+  - FERALIGATR:37 POLIWHIRL:33 AZUMARILL:36 GOLDUCK:34 FLOATZEL:32 PELIPPER:34
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## water-average-2-r3x54
 
@@ -46,3 +66,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+0 above; before: 1 wild, 17 trainers, 24 min)
   - MARSHTOMP:18 POLIWAG:18 PSYDUCK:18
   - against SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+2 above; before: 5 wild, 21 trainers, 51 min)
+  - MARSHTOMP:27 POLIWHIRL:25 PSYDUCK:25 SHELLOS_WEST:24
+  - against JOLTIK:20 CHARJABUG:20 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+2 above; before: 8 wild, 37 trainers, 75 min)
+  - MARSHTOMP:33 POLIWHIRL:32 PSYDUCK:31 GASTRODON_WEST:30
+  - against VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31
