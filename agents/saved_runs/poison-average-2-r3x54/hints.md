@@ -1,1 +1,3 @@
 - [6:28, 6 badges, SlateportCity] Slateport: the quest says Captain Stern needs me at the harbor, but I can't find him; the sea route to Mossdeep is blocked.
+- [7:28, 7 badges, Route128] Dove at Route 128 to Underwater_SeafloorCavern (small pool with Team Aqua's stolen submarine hull, dead end). No Archie or Aqua fight triggered. Where is Seafloor Cavern's Team Aqua event?
+- [8:13, 7 badges, AbandonedShip_Deck] Where is the wild Gengar guardian on Abandoned Ship (Route 108) deck? I can't see it near the spot where I lost to it at deck (13,11); the deck area around is walled off from the east part.

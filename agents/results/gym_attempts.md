@@ -14,6 +14,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 2 | 2.3 | 1.3 | 0.0 |
 | WINONA | 3 | 2 | 1.7 | -3.3 | 3.7 |
 | TATE_AND_LIZA | 3 | 2 | 1.3 | -0.3 | 9.7 |
+| JUAN | 3 | 0 | 2.0 | 0.0 | 41.0 |
 
 ## poison-average-0-r3x54
 
@@ -50,6 +51,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-2 above; before: 2 wild, 34 trainers, 85 min)
   - NIDORINA:47 VENUSAUR:49 DRAGALGE:42 BEEDRILL:44 ARBOK:45 NIDORINA:46
   - against CHIMECHO:46 GIRAFARIG:46 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **JUAN, try 1: lost** (-3 above; before: 14 wild, 36 trainers, 87 min)
+  - GENGAR:52 VENUSAUR:54 DRAGALGE:48 BEEDRILL:52 ARBOK:51 NIDORINA:56
+  - against CRAWDAUNT:58 LUDICOLO:58 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59
+- **JUAN, try 2: won** (+0 above; before: 27 wild, 0 trainers, 23 min)
+  - VENUSAUR:59 GENGAR:54 DRAGALGE:51 BEEDRILL:55 ARBOK:54 NIDORINA:59
+  - against CRAWDAUNT:58 LUDICOLO:58 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59
 
 ## poison-average-1-r3x54
 
@@ -83,6 +90,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 2: won** (+2 above; before: 12 wild, 0 trainers, 12 min)
   - NIDOQUEEN:53 NIDORINO:50 SKUNTANK:49 ARBOK:50 TOXICROAK:50 MUK_ALOLA:43
   - against CHIMECHO:46 GIRAFARIG:46 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **JUAN, try 1: lost** (+0 above; before: 14 wild, 44 trainers, 120 min)
+  - NIDOQUEEN:59 NIDORINO:55 SKUNTANK:54 ARBOK:55 TOXICROAK:55 MUK_ALOLA:51
+  - against CRAWDAUNT:58 LUDICOLO:58 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59
+- **JUAN, try 2: lost** (+0 above; before: 0 wild, 0 trainers, 1 min)
+  - NIDORINO:55 NIDOQUEEN:59 SKUNTANK:54 ARBOK:55 TOXICROAK:55 MUK_ALOLA:51
+  - against CRAWDAUNT:58 LUDICOLO:58 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59
 
 ## poison-average-2-r3x54
 
@@ -119,3 +132,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-1 above; before: 6 wild, 38 trainers, 103 min)
   - ARBOK:50 NIDORINA:49 VENOMOTH:47 GLOOM:46 MUK_ALOLA:44 TOXICROAK:45
   - against CHIMECHO:46 GIRAFARIG:46 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **JUAN, try 1: lost** (-2 above; before: 22 wild, 30 trainers, 84 min)
+  - ARBOK:57 NIDORINA:54 VENOMOTH:52 GLOOM:51 MUK_ALOLA:50 TOXICROAK:50
+  - against CRAWDAUNT:58 LUDICOLO:58 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59

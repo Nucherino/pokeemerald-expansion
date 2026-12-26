@@ -1,1 +1,2 @@
 - [7:39, 7 badges, SootopolisCity_PokemonCenter_1F] In Sootopolis City, the Gym door is shut and the quest says to find WALLACE in the CAVE OF ORIGIN after diving on Route 126; I cannot find a way to the Cave of Origin from the city on foot or Surf.
+- [8:55, 8 badges, CaveOfOrigin_1F] Cave of Origin: the quest log says a legendary Pokémon rests in the Cave of Origin, but I cannot find it on B1F or 1F, and CaveOfOrigin_B2F is not reachable on foot.

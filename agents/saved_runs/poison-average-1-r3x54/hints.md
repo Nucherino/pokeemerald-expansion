@@ -1,0 +1,1 @@
+- [8:34, 7 badges, AbandonedShip_Deck] Where is the Gengar trial guardian for the Sky Pillar on the Abandoned Ship (Route 108), and how do I reach it?
