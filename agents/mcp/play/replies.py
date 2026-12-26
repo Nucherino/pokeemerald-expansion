@@ -33,9 +33,10 @@ def with_news(g: Game, before: tuple[int, set[int]] | None, reply: str) -> str:
 
 def report(g: Game, why: str, said: list[str]) -> str:
     """What every action tool returns: the text that went by, why the game stopped, and what it waits for."""
-    # The last few boxes, without the one-word ones (a cry's name) and cut where they run long: every line is re-read at every later call.
+    # The last few boxes, without the one-word ones (a cry's name). Each arrives whole: its end is often what to do, and
+    # a box cut mid-sentence was filed as broken dialogue (TLS-025).
     heard = [t for t in said if " " in t or len(t) >= 20][-6:]
-    lines = [f'"{text if len(text) <= 220 else text[:217] + "…"}"' for text in heard]
+    lines = [f'"{text}"' for text in heard]
     if why.startswith("battle") and "YesNo" in why:
         lines.append("The battle asks Yes or No (see the text above). `keys` \"A\" answers Yes, \"DOWN A\" No; then `advance`.")
     elif why.startswith("battle"):
