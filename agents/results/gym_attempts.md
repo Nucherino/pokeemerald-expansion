@@ -14,7 +14,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 2 | 1.7 | 2.3 | 12.7 |
 | WINONA | 3 | 2 | 1.3 | -0.7 | 8.3 |
 | TATE_AND_LIZA | 3 | 2 | 1.3 | 1.7 | 8.3 |
-| JUAN | 1 | 1 | 1.0 | 4.0 | 18.0 |
+| JUAN | 2 | 2 | 1.0 | 2.0 | 31.5 |
+| FLANNERY rematch | 1 | 1 | 1.0 | 9.0 | 19.0 |
+| WATTSON rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
+| NORMAN rematch | 1 | 1 | 1.0 | 10.0 | 1.0 |
+| WINONA rematch | 2 | 1 | 1.0 | 11.0 | 0.0 |
 
 ## electric-average-0-r3x54
 
@@ -48,6 +52,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+4 above; before: 18 wild, 28 trainers, 140 min)
   - RAICHU:61 EMOLGA:53 GALVANTULA:56 BOLTUND:58 TADBULB:54 MANECTRIC:54
   - against CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **FLANNERY rematch, try 1: won** (+9 above; before: 19 wild, 15 trainers, 90 min)
+  - TADBULB:59 EMOLGA:61 GALVANTULA:62 RAICHU:67 MANECTRIC:60 BOLTUND:66
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WATTSON rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 2 min)
+  - TADBULB:59 EMOLGA:61 GALVANTULA:62 RAICHU:67 MANECTRIC:60 BOLTUND:66
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **NORMAN rematch, try 1: won** (+10 above; before: 1 wild, 0 trainers, 3 min)
+  - TADBULB:59 EMOLGA:62 GALVANTULA:63 RAICHU:68 MANECTRIC:60 BOLTUND:66
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **WINONA rematch, try 1: won** (+11 above; before: 0 wild, 0 trainers, 3 min)
+  - TADBULB:59 EMOLGA:63 GALVANTULA:64 RAICHU:69 MANECTRIC:61 BOLTUND:66
+  - against GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
 
 ## electric-average-1-r3x54
 
@@ -75,6 +91,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-1 above; before: 3 wild, 29 trainers, 67 min)
   - EMOLGA:46 GALVANTULA:48 LUXRAY:49 MANECTRIC:46 ZEBSTRIKA:47 MORPEKO_FULL_BELLY:45
   - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+0 above; before: 45 wild, 28 trainers, 133 min)
+  - ZEBSTRIKA:57 GALVANTULA:57 LUXRAY:57 EMOLGA:53 MANECTRIC:53 MORPEKO_FULL_BELLY:54
+  - against CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **WINONA rematch, try 1: lost** (+2 above; before: 1 wild, 9 trainers, 21 min)
+  - MORPEKO_FULL_BELLY:57 GALVANTULA:59 LUXRAY:58 MANECTRIC:55 ZEBSTRIKA:60 RAIKOU:50
+  - against GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **WINONA rematch, try 2: lost** (+2 above; before: 0 wild, 0 trainers, 2 min)
+  - MORPEKO_FULL_BELLY:57 GALVANTULA:59 LUXRAY:58 MANECTRIC:55 ZEBSTRIKA:60 RAIKOU:50
+  - against GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
 
 ## electric-average-2-r3x54
 

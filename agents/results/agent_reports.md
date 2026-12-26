@@ -1,19 +1,21 @@
-# Agent reports, Dec 26 12:34
+# Agent reports, Dec 26 12:49
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (1)
+## Bugs (2)
 
 ### electric-average-0-r3x54 (8 badges, playing)
 - **10:52 SealedChamber_OuterRoom**: SealedChamber_OuterRoom: pressing A at the sign just above (10,3) (tile 10,2) shows garbled text ("ÎÉÔ ÒÌëÌわ") instead of a readable message. Separately, Dig from the party menu here says "Can't use that here" for Emolga, so the sealed back wall described by go() would not open.
+- **11:10 SealedChamber_InnerRoom**: SealedChamber_InnerRoom: interacting with the back wall (facing UP from 10,5) shows garbled text ("ÊÉëàì ÂçÛÌà +ÀÉßçëÎわ ..." - unreadable glyphs) before the correct line "It sounded as if a door opened somewhere far away." Dig from SealedChamber_OuterRoom 10,3 gave an 'escape to UNDERWATER' prompt that also said Yes; the wall opened anyway.
 
-## Issues (8)
+## Issues (9)
 
 ### electric-average-0-r3x54 (8 badges, playing)
 - **0:22 RustboroCity_PokemonCenter_1F**: Electric monotype is very hard early: Rustboro Gym trainer Josh's Geodude (Rock/Ground, Lv11) takes 0x from every Electric move, so the only damaging option is Quick Attack at half damage. Pikachu Lv12 lost to it after a Potion, and the Gym's Roxanne team (Geodude, Nosepass) is the first Badge with no real answer. Nothing before Rustboro on Route 104/Petalburg gave an Electric catch to use there, and Thunder Wave doesn't stop it. Maybe the early Electric route (Electrike on Route 104/110, Voltorb, Magnemite) should be made easier to find before Roxanne, or the first gym should show its type.
 - **2:14 SlateportCity_PokemonCenter_1F**: Rival May on Route 110 (Nincada Bug/Ground, Diglett, Drilbur, all Ground) is an unwinnable-looking fight for an all-Electric team: Electric moves do nothing to Ground, Ground STAB hits Electric/Flying 2x, and the team only has Normal/Dark/Bug moves as answers. No hint about this before the fight, and the monotype catch options around Route 110 give no Ground answer. Lost the fight once at ~L20-25; need more levels or a non-Electric-typed answer.
+- **11:21 DesertRuins**: Desert Ruins on Route 111: the sealed door (8,20) has a braille sign reading "LEFT, LEFT, DOWN, DOWN. THEN, USE ROCK SMASH." Walking that path did nothing visible, and our bag has no Rock Smash (HM06 is not among the HMs we hold) and no Pokémon knows it. The Regirock chamber stays shut; it is unclear where Rock Smash comes from in this hack, and the quest only says "sealed ruins".
 
-### electric-average-1-r3x54 (7 badges, playing)
+### electric-average-1-r3x54 (8 badges, playing)
 - **1:51 SlateportCity_PokemonCenter_1F**: Electric monotype has a hard wall at Route 110: May's Nincada/Diglett/Drilbur (Ground types) take no damage from any Electric move and hit our Electric-only team 2x; Electric Pokémon can only use Electric-type STAB. Our team lost 5 Pokémon in a row to one trainer with no flee option. A ground-weakness answer (more Electric-type catch options with non-electric coverage or TMs, or a Ground-free route) would make this less punishing.
 - **3:14 LavaridgeTown_PokemonCenter_1F**: TM06 (Rock Tomb) says "not compatible" for every Electric-type in the party (Luxray, Manectric, Tynamo, Zebstrika, Morpeko, Joltik). In a mono-Electric run, Flannery's Ground-type Camerupt and Numel (Fire/Ground) are immune to Electric, and Rock Tomb is the obvious answer, but no team member can learn it. Losing to Flannery (Ponyta/Camerupt/Numel/Slugma/Torkoal) with Electric-only moves felt like a dead end.
 - **7:38 LavaridgeTown_PokemonCenter_1F**: Wild Raichu Alola and Pikachu both fainted/escaped before a catch: the catch tool weakens by attacking, but the Raichu was KO'd by my Luxray's second Bite (a 'weaken' attack did not stop at low HP) and the Pikachu broke out of a Premier Ball after 'three hits'. Also Seafloor Cavern has no Poké Ball source nearby and the Mossdeep Mart was not on the route, so I had to fly to Lavaridge for Great Balls. A Mart or Poké Ball supply in the Mossdeep/Seafloor area would help.
@@ -25,7 +27,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (20)
+## Reviews (21)
 
 ### electric-average-0-r3x54 (8 badges, playing)
 - **2:46 MauvilleCity_Gym**: 8/10. Wattson's Gym was a fun set of rigged doors and the all-Electric team felt punchy, and Wally's surprise challenge was a nice story beat. Our Electric team steamrolled most trainers on Route 110 and in Mauville, though Wattson's Chinchou and Manectric took real hits so the leader still felt like a fight. The Route 110 cluster of trainers makes for a lot of one-sided battles, and Wally's fight knocked out Raichu and Tadbulb as a sharp spike. Monotype Electric has plenty of catches, which kept things interesting.
@@ -35,7 +37,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:48 MossdeepCity_PokemonCenter_1F**: 8/10 for the Mind Badge stretch: the Mossdeep gym run is a long gauntlet of psychic trainers (Sigilyph, Slowking, Gardevoir, Espeon, Medicham) that felt tough but fair, and a team of electric types at L50+ cleared them with some help. The twin leaders' Claydol is Ground, so Electric is useless against it, which is an annoying but fair counter for a mono-Electric run; Xatu and the rest fell quickly. Their double battle is satisfying, and Raichu and Emolga going down on the way is a sign the back half needs more levels or a bigger healing plan. Overall it is well paced and the gym set-up with statues and trainers feels like a proper gym.
 - **10:11 SootopolisCity_Gym_1F**: 8/10 for the Rain Badge stretch: Juan's gym was a fun water-art fight and auto handled it, but a Raichu fainted and the badge felt earned rather than easy. The monotype Electric team is strong against water and steel and the type matchups feel rewarding. Pacing is slower now: the League is asking for three legendary trials and four gym-leader rematches on top of the Elite Four, which is a lot of backtracking across Hoenn. Wild Pokemon of my type are scarce, so catching the rest of the team relies on the few guardians and Pokemon of other types. Story beats like Wallace's gift and Juan's speech were clear and well-paced.
 
-### electric-average-1-r3x54 (7 badges, playing)
+### electric-average-1-r3x54 (8 badges, playing)
 - **0:35 RustboroCity_Gym**: 6/10. Beating Roxanne with Luxio felt good, and the Gym fight was readable: Geodude's Rock Tomb and Amaura's Growl were clear, and Bite/Thunder Shock carried through. But the Electric-only rule bites hard early: Geodude is Rock/Ground so Electric does nothing, and Joltik fainted to one Rock Tomb before it could act. The team felt strong enough for a Gym leader's second-tier Pokémon, but a single-type run needs more Electric options (or a clearer hint about which Pokémon will be immune) before Gym 1. The Stone Badge and Rock Tomb TM are a nice reward.
 - **1:29 DewfordTown_Gym**: 8/10 - Brawly was a straightforward fight: Luxio (Electric) handled his Fighting-types neutrally but comfortably, and the Dewford gym trainers were a quick warm-up. The Mr. Briney boat ride and the POKéNAV call from Dad were a nice touch of story. Team felt fine against the leader at this level, though an Electric-only team with a Fighting gym leader means the damage is never dramatic. Quick, fun, a bit simple.
 - **2:15 MauvilleCity_Gym**: 8/10 for Badge 3. Electric monotype is fun: Luxio, Electrike, Blitzle, Morpeko and Joltik cover the early Gyms with catches made along the way. Mauville's rigged-door Gym puzzle is a nice change of pace, and Wattson's team (Chinchou, Emolga, Electrike, Manectric) is a fair fight. Wally's challenge at the Gym door was a welcome story beat. The weak spot is Ground types (Diglett, Drilbur, Nincada from May on Route 110), which hit the team hard with few answers; a Ground-resistant option or a TM would help.
@@ -43,6 +45,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:51 PetalburgCity_WallysHouse**: 8/10 for the Balance Badge. The Petalburg trainers on the way fell fast, and Norman's team of Spinda, Vigoroth, Kecleon, Linoone and Slaking was beaten in one auto run after a full heal. The Electric team has few problems with Normal types. Dad's gift of Surf is a nice story beat.
 - **5:57 FortreeCity_Gym**: 8/10 for the Feather Badge fight: Winona's team (Gligar, Hawlucha, Swablu, Tropius, Pelipper, Swellow) was tough for an all-electric team but winnable by letting auto pick moves and swapping as needed. Electric is blocked by Ground types like Gligar, so it's a good test of the single-type plan. Fortree's Kecleon blocking the gym was a clever puzzle with the Devon Scope from Steven. A few Route 120 trainers in a row wore the team down, which felt like a lot of grind without a Pokémon Center nearby.
 - **7:07 MossdeepCity_Gym**: 8/10 for the Mind Badge fight: the twins' double battle was a good challenge, and the Gym trainers before them (Virgil, Hannah, Nate, Sylvia) were fun but brief. Electric has few answers to the Ground Claydol and the Psychic/Rock pair, so Bug and Dark moves carried the fight, which made the team choice feel meaningful. The team felt strong enough at level 46-51 without grinding.
+- **9:24 SootopolisCity_Gym_1F**: 8/10. The Electric monotype feels powerful: Zebstrika, Luxray, Galvantula and Manectric carry most fights, and Exp Share keeps the whole team levelling. Juan's gym was fun, but Whiscash's Earthquake hit my Electric team hard and Ludicolo's Surf took out a level-59 Zebstrika in one turn, so bosses with ground and water coverage punish the type. The Sky Pillar trials (Rotom, Eelektross, Magnezone) were a nice detour, though the story repeats some trips across the map. Gym leaders now also ask for three legendaries and a vouch, which is a good hook.
 
 ### electric-average-2-r3x54 (7 badges, playing)
 - **1:16 RustboroCity_Gym**: 6/10 so far. The Electric-only idea is fun in theory, but the early route is punishing: Electric does nothing to Ground (Nincada, Geodude, Roxanne's Geodude, Tommy's pair), and Nosepass and Geodude soak Normal moves at half damage, so Electrike and Flaaffy have to whittle down bulky rock types with weak Thunder Shock and Tackle. My team felt underpowered; I needed two Super Potions and a Potion to win the Nosepass fight. Team options are thin at this stage (only the Mareep line and Electrike), so the spike at Roxanne is hard to escape without grinding. Flaaffy's Thunder Shock and the Exp Share made levelling pleasant, and the Stone Badge plus Rock Tomb TM was a satisfying payoff.
@@ -53,7 +56,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:12 FortreeCity_Gym**: 8/10. Fun stretch: the Electric team snaps up Fortree's flyers (Swellow, Noctowl, Xatu, Pelipper, Tropius) with super-effective Discharge and Spark, and Winona's Gligar and Hawlucha made the fight feel like a real puzzle. Dragging: Winona heals with Hyper Potion every other turn, so the fight becomes a stall of chip damage, and Tropius's Solar Beam one-shot a 50 HP Manectric. Confusing: Gligar is Ground/Flying so Discharge does nothing and Minun's Ice Beam is the only real answer, which I only worked out by trial. The team felt powerful against normal bosses but thin at the end: my low-HP mons had to be swapped in one by one and no one could tank a second hit.
 - **8:08 MossdeepCity_Gym**: 8/10. Winning the Mind Badge in a double battle felt good: Tate and Liza's Claydol, Xatu, Grumpig, Gardevoir, Lunatone and Solrock are a real test, and the gym rewarded careful turns. Ampharos with Exp. Share carried the fight and levelled the rest of the team. The fight dragged on: the Lunatone/Solrock swap, their heals and Sunny Day made the double battle long. My team felt powerful but thin: Electric is neutral to most of their Psychic types, so I needed Ice Beam and Thunder Punch rather than my main type to finish. Calm Mind as the reward is a good touch.
 
-## Screens and menus (12)
+## Screens and menus (13)
 
 ### electric-average-0-r3x54 (8 badges, playing)
 - **2:46 MauvilleCity_Gym**: The Gym door-trap puzzles in Mauville were not clear about which doors were the real path; a clearer sign or arrow would help. Otherwise the menus were fine.
@@ -62,9 +65,10 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:14 Route121**: Pokédex INFO page for Toxtricity: the 'Weak to' line at the bottom-left is tiny and sits on the edge of the picture, with its type icons squeezed in, so it is hard to read which types are 4x or 2x. Make it a larger labelled row with type chips, like the type badges on the Pokémon card, and show the multipliers as 4x / 2x / ½x.
 - **7:48 MossdeepCity_PokemonCenter_1F**: The battle switch menu: when I chose "switch 3" for Raichu's slot, the tool reported Emolga's turn with no change, and a later switch then said Galvantula was already coming in for another slot. It is unclear which slot a switch targets in a double battle. A clear "send X in for Y" prompt, showing which of your two active Pokémon is being replaced, would help.
 
-### electric-average-1-r3x54 (7 badges, playing)
+### electric-average-1-r3x54 (8 badges, playing)
 - **1:29 DewfordTown_Gym**: Gym Leader battle with Brawly: the party/party-number list in state is fine, but the Dewford Gym is dark and hard to read on screen after entering; the map image shows only a small lit circle. Consider lighting the Flash-needed gym floor or a clearer hint that Flash is needed/not needed.
 - **2:15 MauvilleCity_Gym**: The `go` reply after a Gym Leader's dialogue doesn't say the Badge is fine; not a UI issue exactly. Nothing else flagged yet.
+- **9:24 SootopolisCity_Gym_1F**: Bag screen: the pockets are only shown as small unlabelled icons in a row at the top (bag, ball, berry, held item, key), so you must guess which tab is Items, Key Items or TMs & HMs. Change: write the pocket name in text above the list (e.g. "POKé BALLS 1/5") and show the tab labels, or make the items list show a clear category name as the pocket changes.
 
 ### electric-average-2-r3x54 (7 badges, playing)
 - **1:16 RustboroCity_Gym**: Trainer card (START > Aaa): it is clear and readable, but the eight badge slots are tiny and show only numbers, so you cannot tell which Gym gave which badge or what the next one is without leaving the card. Add the Gym leader's name or type under each filled slot, and a "next Gym" line. Also the money shows as a Pokémon-yen sign here while the battle/state text uses a different sign; keep one currency mark everywhere.
@@ -73,12 +77,17 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:08 PetalburgCity_WallysHouse**: The Pokemon party/summary text in battle shows Ampharos HP as "0/123" for a fainted Pokemon and an unlabeled number that looks like an HP or EXP value; the state listing is hard to read at a glance. Label the field clearly, e.g. "HP 0/123" or "EXP 0/123".
 - **8:08 MossdeepCity_Gym**: Pokédex INFO page (Pikachu entry): the type and weakness information is cramped and hard to read. The "ELECTRIC" label is squeezed into a thin strip, the small empty box beside it is unclear, and "Weak to Ground" sits in small text at the bottom-left outside the panel, so you can't see all weaknesses at a glance. Change: show the type as coloured chips (like the party screen) with a clear "Weak to" row of chips, and put the weaknesses inside the info panel. The list page also shows unseen numbers as "-----------" with no hint they are unknown, and it says "Seen 151 Own 14 Electric caught 13/70" in one tight header line; a two-line header with a clear "Electric caught" counter would read better.
 
-## Lost, and asked for help (6)
+## Lost, and asked for help (9)
 
 ### electric-average-0-r3x54 (8 badges, playing)
 - **1:10 Route104**: Mr. Briney's boat is at Route 104 on the water, south of the shore, and I can't reach or talk to Briney to get the ride to Dewford Town; the cottage at Route 104 has no Briney in it.
 - **9:31 NewMauville_Entrance**: New Mauville entrance door (NewMauville_Entrance at Route 110) says 'The door is locked' and Eelektross guardian is inside NewMauville_Inside; how to open it?
 - **10:59 CaveOfOrigin_B1F**: Cave of Origin B1F: no way down to B2F from here on foot; where is the legendary Pokemon in the Cave of Origin and how do I reach it?
+- **11:21 DesertRuins**: Desert Ruins (Route 111): the sealed door at the top of the room has a braille sign saying LEFT, LEFT, DOWN, DOWN, THEN USE ROCK SMASH. We have no Rock Smash move or HM06 in the bag, and the door stays shut. Where do we get Rock Smash, or what opens the Regirock chamber?
+- **12:11 LilycoveCity_PokemonCenter_1F**: Where do the remaining legendary Pokémon (Registeel, Ancient Tomb / Route 120) wait, and how do I reach them to fight? The Ancient Tomb inner wall needs Flash, which I have not checked for.
+
+### electric-average-1-r3x54 (8 badges, playing)
+- **9:05 NewMauville_Entrance**: NewMauville_Entrance door is locked, so the Eelektross trial inside (Sky Pillar trial 2) cannot be reached. How do I open it?
 
 ### electric-average-2-r3x54 (7 badges, playing)
 - **1:39 RusturfTunnel**: Team Aqua thief chase east on Route 116: the Rusturf Tunnel path east is blocked by breakable rocks (needs Rock Smash, Badge 3), and go says no way to Verdanturf. Where do I go next?

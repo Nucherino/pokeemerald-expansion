@@ -81,3 +81,19 @@
 - [10:23, 8 badges, Route118] (auto) Caught: TOGEDEMARU:59. Party: RAICHU:63 EMOLGA:56 GALVANTULA:58 BOLTUND:61 TADBULB:56 MANECTRIC:56.
 - [10:31, 8 badges, TerraCave_End] [10:31, 8 badges, TerraCave_End] Resumed run from notes. Legends 1 of 3 faced; 0 of 4 gym rematches. Maxie trainer still unbeaten at Terra Cave. Plan: check legend locations (Regirock Desert Ruins, Regice Island Cave, Registeel Ancient Tomb) and rematch leaders.
 - [10:42, 8 badges, Route120] (auto) Caught: ELEKID:29. Party: TADBULB:57 EMOLGA:58 GALVANTULA:60 BOLTUND:63 MANECTRIC:57 RAICHU:64.
+- [11:20, 8 badges, DesertRuins] [resumed] DesertRuins, 8 badges, 1 of 3 legends faced. Plan: find Regirock here, then Regice (Island Cave), Registeel (Ancient Tomb), then rematch 4 gym leaders for Victory Road.
+- [11:35, 8 badges, IslandCave] (auto) Caught: TAPU_KOKO:52. Party: TADBULB:58 EMOLGA:61 GALVANTULA:62 RAICHU:67 MANECTRIC:59 BOLTUND:65.
+- [11:40, 8 badges, LavaridgeTown_PokemonCenter_1F] [11:40, 8 badges, LavaridgeTown_PokemonCenter_1F] Resumed. Legends 2 of 3 (Registeel left, Ancient Tomb Route 120). Gym rematches 0 of 4 needed; starting with FLANNERY here in Lavaridge.
+- [11:41, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: TADBULB:59 EMOLGA:61 GALVANTULA:62 RAICHU:67 MANECTRIC:60 BOLTUND:66. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [11:45, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:46, 8 badges, LavaridgeTown_PokemonCenter_1F] [11:47, 8 badges, Lavaridge] Beat FLANNERY rematch (1 of 4 vouches). Gym says: take Bottle Cap to mentor at TOTEM DEN, come back tomorrow for the next. Team fainted in battle (auto), healing.
+- [11:47, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: TADBULB:59 EMOLGA:61 GALVANTULA:62 RAICHU:67 MANECTRIC:60 BOLTUND:66. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [11:51, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [11:52, 8 badges, MauvilleCity_PokemonCenter_1F] [11:55, 8 badges, Mauville] Beat WATTSON rematch (2 of 4 vouches). Hyper trained Raichu ATTACK via mentor at Totem Den (Bottle Cap). Next: NORMAN (Petalburg), WINONA, ROXANNE/BRAWLY/TATE&LIZA.
+- [11:53, 8 badges, Route110] (auto) Caught: MINUN:61. Party: TADBULB:59 EMOLGA:62 GALVANTULA:63 RAICHU:68 MANECTRIC:60 BOLTUND:66.
+- [11:54, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: TADBULB:59 EMOLGA:62 GALVANTULA:63 RAICHU:68 MANECTRIC:60 BOLTUND:66. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [11:59, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [11:59, 8 badges, PetalburgCity_PokemonCenter_1F] [12:05, 8 badges, Petalburg] Beat NORMAN rematch (3 of 4 vouches). Caught MINUN (in PC box1). Next: WINONA (Fortree) for 4th vouch; then Totem Den mentor with Bottle Caps.
+- [12:02, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: TADBULB:59 EMOLGA:63 GALVANTULA:64 RAICHU:69 MANECTRIC:61 BOLTUND:66. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [12:04, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [12:05, 8 badges, FortreeCity_PokemonCenter_1F] [12:10, 8 badges, Fortree] Beat WINONA rematch: LEADERS 4 of 4 DONE (Flannery, Wattson, Norman, Winona). Legends 2 of 3; only Registeel (Ancient Tomb, Route 120) left. Then Victory Road.
