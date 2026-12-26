@@ -3,3 +3,5 @@
 - [8:05, 7 badges, Underwater_SeafloorCavern] In the Seafloor Cavern under Route 128 there is only a submarine (SUBMARINE EXPLORER 1) blocking the north; the state says TEAM AQUA went ashore but I can't see where to go next.
 - [8:50, 7 badges, SkyPillar_Top] On SkyPillar_Top, Mewtwo ('the awakened MEWTWO set off') ran away out of reach and I can't find a path up to it; the tiles above the wall row at y=3 look closed.
 - [9:09, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road needs three legendary Pokemon faced first; the quest log says 'Legends faced: 0 of 3' but does not say which legends or where they are.
+- [9:30, 8 badges, MeteorFalls_B1F_1R] Weather Institute 2F scientist says a drought on Route 114 means look for a cave mouth nearby; I have not found where the next legendary Pokemon is (Meteor Falls explored partly). Where is it?
+- [10:00, 8 badges, Underwater_MarineCave] Weather Scientist says heavy rain over Route 105, dive at the dark water there for the storm legend; I dove at Route 105 and reached Underwater_MarineCave, a tiny dead-end with nothing in it. Where does the Kyogre-type legend appear?

@@ -5,3 +5,4 @@
 - [8:13, 7 badges, SkyPillar_Top] On Sky Pillar top, Mewtwo 'set off' and moved out of reach, and the way up from the top floor is blocked; the quest says climb the Sky Pillar to its top, but I can't find the route past the walls.
 - [8:25, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road is gated: it opens after facing 3 legendary Pokémon and beating the 4 gym leaders again. Where are the legendaries and what is the first step?
 - [9:33, 8 badges, FortreeCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokemon faced (1 of 3 done); where are the legendary encounters in this hack and which one counts, and I have no LEGENDS entry in my notes.
+- [10:10, 8 badges, TerraCave_Entrance] Weather Scientist on Route 119 sent me to Route 116 for a cave mouth after a drought; I entered Terra Cave (Route 116) and found only beaten Magma grunts, no legend yet. Where is the third legendary Pokemon?

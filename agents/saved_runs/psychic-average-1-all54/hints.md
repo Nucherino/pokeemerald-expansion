@@ -4,3 +4,4 @@
 - [6:51, 6 badges, MtChimney] Where exactly is the Team Magma hideout on Jagged Pass (quest says go there, no door visible near the Route 112 entrance)?
 - [8:10, 7 badges, SootopolisCity] Sootopolis City Gym door is closed ('The door is closed.') and the quest log still says dive to Seafloor Cavern; what opens the Sootopolis Gym and where does the story go next?
 - [8:37, 7 badges, SootopolisCity] In Sootopolis City, Archie and Maxie stand at the Gym door, blocking it; the quest says to find Wallace in the Cave of Origin after diving into Sootopolis from Route 126, but there is no way to the Cave of Origin from here.
+- [9:44, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokemon faced (0 of 3 shown) and 4 gym leaders beaten again (0 of 4); not clear which legendaries or where, nor which leaders to rematch first.

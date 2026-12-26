@@ -80,3 +80,21 @@
 - [9:16, 8 badges, CaveOfOrigin_B1F] (auto) Caught: LATIAS:50. Party: ALAKAZAM:60 HYPNO:58 ESPEON:56 WYRDEER:56 CHIMECHO:57 GRUMPIG:65.
 - [9:16, 8 badges, CaveOfOrigin_B1F] [9:20, 8 badges] Caught LATIAS (Master Ball) in Cave of Origin B1F; it is in PC box1 (party full). Plan: swap Latias in for Wyrdeer at a Pokemon Center PC. Next legends: storm cave via Route119 Weather Institute 2F (WeatherScientist), then Terra/Marine cave bosses. Then 4 gym rematches.
 - [9:17, 8 badges, CaveOfOrigin_1F] (auto) Caught: WOOBAT:61. Party: ALAKAZAM:60 HYPNO:58 ESPEON:56 WYRDEER:56 CHIMECHO:57 GRUMPIG:65.
+- [9:25, 8 badges, FallarborTown_PokemonCenter_1F] [9:25] 8 badges. Swapped LATIAS L50 into party slot 6 for WYRDEER (Wyrdeer now in PC). Party: ALAKAZAM60 HYPNO58 ESPEON56 CHIMECHO57 GRUMPIG65 LATIAS50. Heading to Route119 Weather Institute for the storm-cave legend.
+- [9:36, 8 badges, Route118] (auto) Caught: RAPIDASH_GALAR:46. Party: ESPEON:57 HYPNO:59 ALAKAZAM:60 CHIMECHO:57 GRUMPIG:66 LATIAS:50.
+- [9:50, 8 badges, TerraCave_End] (auto) Caught: DEOXYS_NORMAL:54. Party: GRUMPIG:67 HYPNO:60 ALAKAZAM:61 CHIMECHO:58 ESPEON:58 LATIAS:51.
+- [9:50, 8 badges, TerraCave_End] [9:50] Caught RAPIDASH_GALAR (totem, Route118, in PC box1) and beat Maxie (Terra cave) and caught DEOXYS_NORMAL L54 with Master Ball (in PC box1). Legends now ~2 of 3. Next: storm() for the 3rd legend (marine cave, Kyogre-type). Espeon was KO'd by grunts in Terra cave: used MAX_REVIVE.
+- [9:52, 8 badges, Route119] (auto) Caught: BRONZONG:61. Party: GRUMPIG:67 HYPNO:60 ALAKAZAM:61 CHIMECHO:58 ESPEON:58 LATIAS:51.
+- [10:17, 8 badges, MarineCave_End] (auto) Caught: CRESSELIA:55. Party: ALAKAZAM:63 HYPNO:62 ESPEON:60 CHIMECHO:61 GRUMPIG:68 LATIAS:53.
+- [10:19, 8 badges, MauvilleCity_PokemonCenter_1F] [10:18, 8 badges, MarineCave_End] Took over run. Legends faced 3 (Latias, Deoxys, Cresselia). Next: rematch 4 gym leaders (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan) to open Victory Road. No Poke Balls in bag; buy some at a Mart.
+- [10:20, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: ALAKAZAM:63 HYPNO:62 ESPEON:60 CHIMECHO:61 GRUMPIG:68 LATIAS:53. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:24, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:27, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: LATIAS:54 HYPNO:62 ESPEON:60 CHIMECHO:62 GRUMPIG:69 ALAKAZAM:64. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:31, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:34, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: GRUMPIG:69 HYPNO:63 ESPEON:60 CHIMECHO:62 LATIAS:54 ALAKAZAM:64. Theirs: DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:38, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:40, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: LATIAS:54 HYPNO:63 ESPEON:61 CHIMECHO:63 GRUMPIG:70 ALAKAZAM:65. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:44, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:47, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: CHIMECHO:63 HYPNO:63 ESPEON:61 LATIAS:54 GRUMPIG:70 ALAKAZAM:65. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [10:51, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [10:51, 8 badges, DewfordTown_PokemonCenter_1F] [10:52, 8 badges, Dewford] Rematched Wattson, Flannery, Norman, Roxanne, Brawly (all beaten by auto). Victory Road now open. Bought 10 Poke Balls + 5 Great Balls. Healed. Next: go Ever Grande City, Victory Road, League. Team: Alakazam65 Hypno63 Espeon61 Chimecho63 Grumpig70 Latias54.

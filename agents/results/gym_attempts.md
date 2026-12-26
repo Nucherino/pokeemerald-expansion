@@ -14,12 +14,14 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 3 | 1.0 | 4.3 | 0.7 |
 | WINONA | 3 | 2 | 1.3 | -0.7 | 4.0 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 6.3 | 8.3 |
-| JUAN | 2 | 1 | 1.5 | 5.5 | 8.0 |
-| WATTSON rematch | 1 | 1 | 1.0 | 8.0 | 3.0 |
-| FLANNERY rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
-| NORMAN rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
-| ROXANNE rematch | 1 | 1 | 1.0 | 10.0 | 1.0 |
-| BRAWLY rematch | 1 | 1 | 1.0 | 10.0 | 0.0 |
+| JUAN | 3 | 2 | 1.3 | 5.0 | 11.3 |
+| WATTSON rematch | 2 | 2 | 1.0 | 9.0 | 6.5 |
+| FLANNERY rematch | 2 | 2 | 1.0 | 9.5 | 0.5 |
+| NORMAN rematch | 2 | 2 | 1.0 | 9.5 | 0.0 |
+| ROXANNE rematch | 2 | 2 | 1.0 | 11.0 | 0.5 |
+| BRAWLY rematch | 2 | 2 | 1.0 | 11.0 | 0.0 |
+| SIDNEY | 1 | 1 | 1.0 | 14.0 | 19.0 |
+| PHOEBE | 1 | 0 | - | - | - |
 
 ## psychic-average-0-all54
 
@@ -50,6 +52,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 2: won** (+6 above; before: 0 wild, 0 trainers, 3 min)
   - GRUMPIG:64 HYPNO:56 ESPEON:54 ALAKAZAM:57 CHIMECHO:56 WYRDEER:55
   - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **WATTSON rematch, try 1: won** (+10 above; before: 10 wild, 14 trainers, 71 min)
+  - ALAKAZAM:63 HYPNO:62 ESPEON:60 CHIMECHO:61 GRUMPIG:68 LATIAS:53
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+11 above; before: 1 wild, 0 trainers, 2 min)
+  - LATIAS:54 HYPNO:62 ESPEON:60 CHIMECHO:62 GRUMPIG:69 ALAKAZAM:64
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **NORMAN rematch, try 1: won** (+11 above; before: 0 wild, 0 trainers, 3 min)
+  - GRUMPIG:69 HYPNO:63 ESPEON:60 CHIMECHO:62 LATIAS:54 ALAKAZAM:64
+  - against DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **ROXANNE rematch, try 1: won** (+12 above; before: 0 wild, 0 trainers, 1 min)
+  - LATIAS:54 HYPNO:63 ESPEON:61 CHIMECHO:63 GRUMPIG:70 ALAKAZAM:65
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+12 above; before: 0 wild, 1 trainers, 2 min)
+  - CHIMECHO:63 HYPNO:63 ESPEON:61 LATIAS:54 GRUMPIG:70 ALAKAZAM:65
+  - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
 
 ## psychic-average-1-all54
 
@@ -80,6 +97,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+5 above; before: 5 wild, 41 trainers, 84 min)
   - HATTERENE:46 GRUMPIG:54 HYPNO:49 ALAKAZAM:47 GOTHITELLE:48 GARDEVOIR:49
   - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: won** (+4 above; before: 18 wild, 34 trainers, 111 min)
+  - GRUMPIG:62 GARDEVOIR:55 HYPNO:55 ALAKAZAM:54 HATTERENE:52 ESPEON:54
+  - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
 
 ## psychic-average-2-all54
 
@@ -125,3 +145,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY rematch, try 1: won** (+10 above; before: 0 wild, 8 trainers, 8 min)
   - REUNICLUS:59 SLOWPOKE_GALAR:60 GARDEVOIR:58 MEDICHAM:61 HATTERENE:54 GRUMPIG:68
   - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **SIDNEY, try 1: won** (+14 above; before: 19 wild, 32 trainers, 101 min)
+  - GRUMPIG:77 CRESSELIA:60 MEDICHAM:68 GARDEVOIR:66 SLOWPOKE_GALAR:67 REUNICLUS:65
+  - against MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63
+- **PHOEBE, try 1: lost** (+14 above; before: 0 wild, 0 trainers, 0 min)
+  - GRUMPIG:78 CRESSELIA:61 MEDICHAM:69 GARDEVOIR:66 SLOWPOKE_GALAR:67 REUNICLUS:65
+  - against DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE:64
