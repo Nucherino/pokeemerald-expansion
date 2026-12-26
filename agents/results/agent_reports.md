@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 01:09
+# Agent reports, Dec 26 01:24
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -69,7 +69,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### rock-average-2-all54 (8 badges, done)
 - **1:58 DewfordTown_PokemonCenter_1F**: Pokémon summary screen (START > POKéMON > pick a Pokémon > SUMMARY), pages Info, Skills, Battle Moves. Mostly clear with white cards and type badges, but the header on the Battle Moves page crowds 'START RELEARN' into the top bar so it reads as one smear, and the Skills page shows a stray line of garbled Japanese-looking text ('ラ20 ラ19 ラ18') at the top when you first open it. The IVs are behind an extra A press with no hint on screen. Change: give the page-title bar room for its button hints, remove the stray text, and show a small 'A: IVs' label on the Skills page so the hidden page is discoverable.
 
-## Lost, and asked for help (18)
+## Lost, and asked for help (19)
 
 ### rock-average-0-all54 (8 badges, playing)
 - **1:34 SlateportCity_SternsShipyard_1F**: Captain Stern is not in Stern's Shipyard in Slateport; the dock says he went off somewhere with work to do. Where do I find him to deliver Devon Goods?
@@ -80,6 +80,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:01 SootopolisCity_PokemonCenter_1F**: Juan's Sootopolis Gym (31,32 door) is across water from the city; go says no way on foot or by Surf, and the city loops back. Which badge or item lets us reach it, or what story step is missing (Maxie/Archie in Sootopolis)?
 - **10:06 SootopolisCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokemon faced and 4 gym leaders rebattled. Where are the legendaries (Legends faced 0 of 3) and which 4 leaders should I rematch first?
 - **10:19 Route127**: Victory Road requires facing 3 legendary Pokémon and rematching 4 Gym Leaders, but the quest log only says 1 of 3 legends faced and doesn't name which legends or where they are.
+- **11:24 PetalburgCity_Gym**: Victory Road needs 3 legendary Pokemon faced; quest log says 2 of 3 done but does not name where the remaining legend is.
 
 ### rock-average-1-all54 (8 badges, playing)
 - **6:25 LilycoveCity**: Team Aqua's Wailmer blocks the sea route from Lilycove to Mossdeep at (76,12) and says come back after Team Aqua's hideout; the quest log only says climb Mt Pyre summit, which I did. Where is the Aqua hideout and what triggers this?

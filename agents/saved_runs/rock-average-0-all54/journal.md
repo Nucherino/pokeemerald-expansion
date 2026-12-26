@@ -75,3 +75,17 @@
 - [10:06, 8 badges, SootopolisCity_Gym_1F] [10:05, 8 badges, SootopolisCity_Gym] Beat Juan (Rain Badge, 8th). Route to gym needed Wallace first (gives HM Waterfall). Next: Victory Road, then Pokemon League (Ever Grande).
 - [10:17, 8 badges, Route119_WeatherInstitute_2F] [10:17, 8 badges, Route119_WeatherInstitute_2F] Resumed run rock-average-0-all54 (ROCK monotype). Team: Golem 62, Garganacl 60, Geodude 61, Solrock 63, Roggenrola 60, Coalossal 59. Quest: Victory Road needs 3 legends faced (1/3) and 4 gym leaders rematched (0/4: Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan). Checking how to proceed.
 - [10:36, 8 badges, MarineCave_End] (auto) Caught: NIHILEGO:55. Party: GOLEM:64 GARGANACL:61 GEODUDE:62 SOLROCK:65 COALOSSAL:60 ROGGENROLA:62.
+- [10:56, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: COALOSSAL:61 GARGANACL:62 GEODUDE:64 SOLROCK:66 ROGGENROLA:63 GOLEM:64. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:59, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:59, 8 badges, MauvilleCity_Gym] [10:50, 8 badges, Mauville] Rematch Wattson beaten (1/4 leaders). Bought 15 Great Balls + 10 Poke Balls at Mauville Mart. Got Basement Key (Wattson's Favor, New Mauville errand optional). Next: Flannery (Lavaridge), then Roxanne/Brawly/Norman etc. Still need 2 more leaders + 1 legend.
+- [11:05, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: COALOSSAL:61 GARGANACL:63 GEODUDE:65 SOLROCK:67 ROGGENROLA:64 GOLEM:65. Theirs: CAMERUPT:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [11:07, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:12, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: ROGGENROLA:64 GARGANACL:63 GEODUDE:66 SOLROCK:68 COALOSSAL:61 GOLEM:66. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [11:15, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [11:16, 8 badges, FortreeCity_Gym] [11:10, 8 badges, Fortree] Rematches done: Wattson, Flannery, Winona (3/4). Tyrantrum (Rock/Dragon) was KO'd by mistake, not caught. Next: Norman (Petalburg) for 4/4, then find the 3rd legend (2 of 3 done).
+- [11:20, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: COALOSSAL:62 GARGANACL:64 GEODUDE:66 SOLROCK:68 ROGGENROLA:64 GOLEM:66. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [11:24, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [11:35, 8 badges, TerraCave_End] (auto) Caught: TERRAKION:54. Party: GOLEM:67 GARGANACL:65 GEODUDE:67 SOLROCK:70 ROGGENROLA:66 COALOSSAL:63.
+- [11:35, 8 badges, TerraCave_End] [11:35, 8 badges, TerraCave_End] Took over the run. Team: Golem 67, Garganacl 65, Geodude 67, Solrock 70, Roggenrola 66, Coalossal 63. Caught Terrakion 54 earlier. Plan: Victory Road, then Ever Grande City, stock up Revives at League hall, then Elite Four.
+- [11:51, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:54, 8 badges, VictoryRoad_B1F] (auto) Caught: GROWLITHE_HISUI:61. Party: GOLEM:68 GARGANACL:66 GEODUDE:68 SOLROCK:71 COALOSSAL:63 ROGGENROLA:67.

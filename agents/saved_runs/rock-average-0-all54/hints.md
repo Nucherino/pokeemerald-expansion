@@ -6,3 +6,4 @@
 - [10:01, 7 badges, SootopolisCity_PokemonCenter_1F] Juan's Sootopolis Gym (31,32 door) is across water from the city; go says no way on foot or by Surf, and the city loops back. Which badge or item lets us reach it, or what story step is missing (Maxie/Archie in Sootopolis)?
 - [10:06, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokemon faced and 4 gym leaders rebattled. Where are the legendaries (Legends faced 0 of 3) and which 4 leaders should I rematch first?
 - [10:19, 8 badges, Route127] Victory Road requires facing 3 legendary Pokémon and rematching 4 Gym Leaders, but the quest log only says 1 of 3 legends faced and doesn't name which legends or where they are.
+- [11:24, 8 badges, PetalburgCity_Gym] Victory Road needs 3 legendary Pokemon faced; quest log says 2 of 3 done but does not name where the remaining legend is.
