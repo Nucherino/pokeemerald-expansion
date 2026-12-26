@@ -93,10 +93,12 @@ The Pokémon's richer colours are one rule in `app/dev_scripts/monotype_rich_pal
 to run by hand, nothing to commit). `python3 app/dev_scripts/monotype_rich_palettes.py --check` puts every palette
 against the rule's guard rails and, where the game is built, compares the built palettes; CI runs it.
 
-Other looks for single Pokémon (tickets SPR-004 to 011, none in the game until the owner picks) are data in
+Other looks for single Pokémon (tickets SPR-004 to 011) are data in
 `app/dev_scripts/monotype_sprite_looks.py`: `uv run --with pillow app/dev_scripts/monotype_sprite_looks.py --sheet OUT`
 draws every comparison sheet and an overview (name species after `OUT` for those only), `--apply SPECIES VARIANT`
-writes one look into the game's pictures and palettes, a female's own pictures included.
+writes one look into the game's pictures and palettes, a female's own pictures included. The owner picked eight on Dec 26 (Dugtrio C,
+Beartic B, Dusclops B, Abomasnow A, Snover A, Avalugg A, Graveler A, Duskull A): those are in the game, and the
+script no longer draws or applies them (`IN_GAME`).
 
 A move's animation: `uv run tests/play/anim_sheet.py MOVE [MOVE…]` plays each move in a battle and writes a sheet (every
 fourth frame) and a GIF at the game's speed to `tests/play/results/anim/` (not in git). `--user` and `--target` pick the

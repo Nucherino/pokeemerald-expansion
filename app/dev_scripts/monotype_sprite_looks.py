@@ -15,6 +15,10 @@ no rim, as in the summary. No battle boxes, and no screen filter.
 only given a value for a colour slot the look starts to use (a copy of the shiny colour named in "shiny"), but the
 touches show on shiny ones too, since the pictures are shared. Apply to a clean tree: the touches are written for today's pixels.
 
+The owner's picks of Dec 26 are in the game (IN_GAME below): those eight are no longer drawn or applied, since
+their looks were written for the pictures as they were before. The other 24 stay as they are in the game; their
+looks stay here.
+
 Needs Pillow. The build does not run this.
 """
 import re
@@ -138,6 +142,9 @@ GRAVEL_CRACKS = [
 # Cubchoo: a four-pointed glint
 GLINT = ["..9..", "..9..", "99D99", "..9..", "..9.."]
 GLINT_SMALL = [".9.", "9D9", ".9."]
+
+# In the game since the owner's picks of Dec 26: species -> the look that was applied.
+IN_GAME = {"dugtrio": "C", "beartic": "B", "dusclops": "B", "abomasnow": "A", "snover": "A", "avalugg": "A", "graveler": "A", "duskull": "A"}
 
 LOOKS = {
     "dugtrio": {"name": "Dugtrio", "type": "GROUND", "best": "B", "variants": [
@@ -1355,8 +1362,12 @@ def overview(names):
 
 
 def sheets(out, names):
+    for name in names:
+        if name in IN_GAME:
+            sys.exit(f"{name}: look {IN_GAME[name]} is in the game already; its other looks were written for the old pictures")
+    names = names or [name for name in LOOKS if name not in IN_GAME]
     out.mkdir(parents=True, exist_ok=True)
-    for name in names or LOOKS:
+    for name in names:
         sheet(name).save(out / f"{name}.png")
         print(out / f"{name}.png")
     if len(names) != 1:
@@ -1387,6 +1398,8 @@ def write_png(path, rows, palette):
 def apply(species, key):
     if species not in LOOKS or key == "Now":
         sys.exit(__doc__)
+    if species in IN_GAME:
+        sys.exit(f"{species}: look {IN_GAME[species]} is in the game already")
     variant = look(species, key)
     folder, front_file, back_file = files(species)
     pal, front, back, _ = made(species, key)

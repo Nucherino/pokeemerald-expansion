@@ -2,13 +2,13 @@
 id: BAL-015
 team: balance
 title: Several types feel thin or weak early: few catches and few moves of their type
-status: open
+status: approved
 needs_owner: yes
-size: normal
+size: hard
 seen: 76
 found_by: balance lead
 evidence: agents/results/balance_all54.md, agents/results/bosses_all54.csv, agents/results/balance_r3x54.md
-tokens: 0
+tokens: 253178
 ---
 
 ## What
@@ -23,3 +23,21 @@ None of these options was simulated or played. Numbers: agents/results/balance_a
 - Balance round on all54: filed from the digest. Nothing built.
 - Round 2 (r2x54), agents/results/balance_r2x54.md: Felt powerful: yes 118, yes but 153, no 20 of 291 (round 1: 53, 79, 34; different reader). No: Dragon 4, Electric, Ground and Ice 3 each, Rock 2. Gym first tries lost, both rounds, of 48: Fairy 24, Fire 24, Grass 23, Dragon 22. 'Few answers' up from 6% to 10% of reviews. Recommendation: option B or C for Dragon and Ice first.
 - Round 3 (r3x54), agents/results/balance_r3x54.md: Round 3: 'too few answers' in 32% of reviews (28, 33 before); Dragon's mean score 7.0, lowest (7.7, 7.4 before); Gym first tries lost over three rounds of 72: Fairy 36, Fire 35, Dragon 30. Recommendation: one early TM of the type for Dragon and Fairy.
+- Dec 26, the owner's picks from the three-round report: B8 option C: one early TM of their own type for Dragon and Fairy (before Gym 2), and one or two more early wild Pokémon for Dragon, Fairy, Fire and Ice. Also yes to idea I10 (a second exchange before Badge 1 for the thin types). The exact Pokémon, moves and places are drafted for the owner's yes before anything is built.
+- Dec 26, the draft (balance lead, read only): Dragon and Fairy already get an own-type TM before Gym 1 (the mentor's
+  Breaking Swipe and Draining Kiss), so the new one has to be a stronger second TM. No Dragon, Fire or Ice team of the
+  three rounds held an exchanged Pokémon at Roxanne, so a second exchange at the old price would go unused.
+- Dec 26, the owner said yes to every line of the draft, and added: none of the new Pokémon may double a legendary, an
+  Egg or a guardian. To build:
+  - New early wild kinds (Routes 101 to 104, Petalburg Woods, Route 116): Dragon gets Druddigon and Ice gets Sentret
+    (each moves up from its type's Dewford stretch, which gets one kind thinner); Fairy gets Swablu; Fire gets Numel and
+    Torkoal (those three families are in no table today). `gMonotypeEarlyWildMons` grows from two to four places, with
+    empty ones.
+  - The mentor's Dragon Claw (Dragon) and Dazzling Gleam (Fairy) come at the Rustboro visit after Badge 1; the held
+    item moves to the Slateport visit.
+  - The Petalburg gift (idea I10): the exchange aide in Petalburg's Center gives one free pick from the exchange list,
+    Lv5, once, before Badge 1, to Dragon, Fairy, Fire, Ice and Steel players. It does not use up the normal exchange.
+  - Checked before the build: Druddigon, Swablu/Altaria, Numel/Camerupt, Torkoal and Sentret/Furret are in no starter,
+    Egg, guardian, legendary or rare table. The unit test "no family is given twice" must cover the early kinds too.
+  - Tried in the simulator together with BAL-006 (Roxanne and Brawly two levels lower); the numbers go to the owner
+    before it reaches dev.

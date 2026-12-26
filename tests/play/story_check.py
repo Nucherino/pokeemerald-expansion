@@ -105,7 +105,9 @@ MENU_TYPES = re.findall(r"dynmultipush Route101_Text_Type\w+, TYPE_(\w+)", sourc
 NM = subprocess.run(["nm", str(REPO / "pokeemerald.elf")], capture_output=True, text=True, check=True).stdout
 WARP_DESTINATION, FIELD_LOCK = (int(re.search(rf"^([0-9a-f]{{8}}) b {name}$", NM, re.M).group(1), 16)
                                 for name in ("sWarpDestination", "sLockFieldControls"))
-MENU_CURSOR = int(re.search(r"^([0-9a-f]{8}) \w sStartMenuCursorPos$", NM, re.M).group(1), 16)
+MENU_CURSOR, MENU_COUNT, MENU_LINES = (int(re.search(rf"^([0-9a-f]{{8}}) \w {name}$", NM, re.M).group(1), 16)
+                                       for name in ("sStartMenuCursorPos", "sNumStartMenuActions", "sCurrentStartMenuActions"))
+MENU_ACTIONS = re.findall(r"MENU_ACTION_(\w+),", source("src/start_menu.c").split("// Menu actions")[1].split("};")[0])
 
 
 def flag_ids(*names: str) -> dict[str, int]:
@@ -804,10 +806,9 @@ class Run:
                     self.problems.append(f"quest log: {folder}'s NPC did not give the quest")
         self.set_flag(QUEST_FLAGS["FLAG_RECEIVED_COIN_CASE"])  # one done: it moves below the open ones
         entries = 5  # story, mentor, trials and the two given
-        self.emu.write(MENU_CURSOR, b"\0")
+        self.start_menu_lines()
         self.press("START", release=30)
-        self.shot("quests-00-menu-room")
-        self.press("SELECT", release=120)   # QUESTS has no row: SELECT opens it (the corner window says so)
+        self.press("SELECT", release=120)   # SELECT still opens the quest log from the start menu
         texts = []
         for entry in range(entries):
             text = self.emu.read(self.emu.symbols["gStringVar4"], 600).split(b"\xff")[0]  # the page wraps it into lines
@@ -823,11 +824,50 @@ class Run:
         self.finish_scene("quest log")
         self.legends_row()
 
+    def start_menu(self) -> tuple[list[str], str]:
+        """Press START: the menu's lines by their MENU_ACTION_ names, and the one the cursor is on."""
+        self.press("START", release=30)
+        lines = [MENU_ACTIONS[action] for action in self.emu.read(MENU_LINES, self.emu.read(MENU_COUNT, 1)[0])]
+        return lines, lines[self.emu.read(MENU_CURSOR, 1)[0]]
+
+    def walk_menu(self, lines: list[str], line: str) -> None:
+        """In the open start menu: UP or DOWN to a line."""
+        steps = lines.index(line) - self.emu.read(MENU_CURSOR, 1)[0]
+        self.press("DOWN" if steps > 0 else "UP", abs(steps), release=10)
+
+    def start_menu_lines(self) -> None:
+        """UI-009: START opens on POKéMON wherever the menu was left; QUESTS and CARD are lines that open their screens."""
+        lines, on = self.start_menu()
+        if on != "POKEMON":
+            self.problems.append(f"start menu: it opens on {on}")
+        self.shot("start-menu")
+        self.walk_menu(lines, "SAVE")
+        self.press("B", release=60)
+        lines, on = self.start_menu()
+        if on != "POKEMON":
+            self.problems.append(f"start menu: left on SAVE, it opens again on {on}")
+        self.walk_menu(lines, "PLAYER")
+        self.press("A", release=150)
+        self.shot("start-card")
+        if self.screen() != "CB2_TrainerCard":
+            self.problems.append(f"start menu: CARD opens {self.screen()}")
+        self.press("B", release=150)
+        on = lines[self.emu.read(MENU_CURSOR, 1)[0]]
+        if on != "PLAYER":
+            self.problems.append(f"start menu: back from the card the cursor is on {on}")
+        self.press("B", release=60)
+        lines, _ = self.start_menu()
+        self.walk_menu(lines, "QUESTS")
+        self.press("A", release=150)
+        self.shot("start-quests")
+        if self.screen() != "CB2_QuestLog":
+            self.problems.append(f"start menu: QUESTS opens {self.screen()}")
+        self.finish_scene("the start menu's lines")
+
     def legends_row(self) -> None:
         """With eight Badges Next Step says "Press DOWN for LEGENDS": that entry is right under it, on the first page."""
         for badge in range(8):
             self.set_flag(self.badge_flag + badge)
-        self.emu.write(MENU_CURSOR, b"\0")
         self.press("START", release=30)
         self.press("SELECT", release=120)
         shown = lambda: decode(self.emu.read(self.emu.symbols["gStringVar4"], 600))
@@ -964,7 +1004,6 @@ class Run:
         self.var(0x409D, 0)  # VAR_MONOTYPE_DEX_REWARDS
         self.var(0x40D3, 6)  # VAR_DEX_UPGRADE_JOHTO_STARTER_STATE: the lab is quiet
         self.warp("LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB", (6, 6))
-        self.emu.write(MENU_CURSOR, b"\0")
         self.press("START", release=30)
         self.press("SELECT", release=40)  # QUESTS
         self.shot("rewards-00-list")

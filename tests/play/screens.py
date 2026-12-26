@@ -20,7 +20,7 @@ from story_check import Run, function_names, gba
 from PIL import Image
 from play.common import CHARS, ITEM_IDS, MOVE_NAMES, TRAINER_IDS
 
-MENU = ["POKéDEX", "POKéMON", "BAG", "POKéNAV", "CARD", "SAVE", "OPTION", "EXIT"]
+MENU = ["POKéDEX", "POKéMON", "BAG", "POKéNAV", "QUESTS", "CARD", "SAVE", "OPTION", "EXIT"]
 
 
 class Screens(Run):
@@ -47,9 +47,9 @@ class Screens(Run):
         picture.resize((240 * self.scale, 160 * self.scale), Image.NEAREST).save(path)
 
     def menu(self, entry: str) -> None:
-        """The start menu with the cursor on `entry` (its row is written, not walked to), then A."""
-        self.emu.write(story_check.MENU_CURSOR, bytes([MENU.index(entry)]))
+        """The start menu with the cursor on `entry` (its row is written once the menu is open, not walked to), then A."""
         self.press("START", release=40)
+        self.emu.write(story_check.MENU_CURSOR, bytes([MENU.index(entry)]))
         self.press("A", release=90)
         self.emu.command("wait 60")
 

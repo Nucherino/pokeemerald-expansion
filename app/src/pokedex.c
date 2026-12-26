@@ -16,6 +16,7 @@
 #include "palette.h"
 #include "dexnav.h"
 #include "monotype.h"
+#include "monotype_marks.h"
 #include "pokedex.h"
 #include "pokedex_area_screen.h"
 #include "pokedex_common.h"
@@ -2402,9 +2403,8 @@ void CreateMonDexNum(u16 entryNum, u8 left, u8 top, u16 unused)
 
     if (POKEDEX_PLUS_HGSS && IsMonotypeSpecies(NationalPokedexNumToSpecies(sPokedexView->pokedexList[entryNum].dexNum)))
     {
-        // Monotype: the numbers of the player's type are in the type's colour (slot 8 of the Pokédex palette).
-        static const u8 color[3] = { TEXT_COLOR_TRANSPARENT, 8, TEXT_COLOR_LIGHT_GRAY };
-        AddTextPrinterParameterized4(0, FONT_NARROW, left * 8 - 4, (top * 8) + 1, 0, 0, color, TEXT_SKIP_DRAW, text);
+        // Monotype: the numbers of the player's type stand on a chip in the type's colour.
+        MonotypeDexNumberChip(0, text, left * 8 - 4, top * 8);
         return;
     }
     PrintMonDexNum(0, FONT_NARROW, text, left, top);
@@ -2419,7 +2419,7 @@ void CreateCaughtBall(bool16 owned, u8 x, u8 y, u16 unused)
     if (owned)
         BlitBitmapToWindow(0, sCaughtBall_Gfx, x * xMultiplier, y * 8, 8, 16);
     else
-        FillWindowPixelRect(0, PIXEL_FILL(0), x * xMultiplier, y * 8, 8, 16);
+        FillWindowPixelRect(0, PIXEL_FILL(0), x * xMultiplier, y * 8, xMultiplier, 16); // Monotype: 6 wide on the HGSS list, so it leaves the number's chip whole
 }
 
 u8 CreateMonName(enum NationalDexOrder num, u8 left, u8 top)

@@ -1,16 +1,13 @@
 #include "global.h"
 #include "battle.h"
 #include "battle_anim.h"
-#include "battle_util.h"
 #include "decompress.h"
 #include "malloc.h"
 #include "palette.h"
 #include "sound.h"
 #include "task.h"
 #include "trig.h"
-#include "constants/abilities.h"
 #include "constants/battle_anim.h"
-#include "constants/items.h"
 #include "constants/monotype_anim.h"
 #include "constants/rgb.h"
 #include "constants/songs.h"
@@ -684,7 +681,7 @@ void AnimTask_MonotypeSquashMon(u8 taskId)
 
 // Contact and slash moves
 
-// Take Down, Aerial Ace, Night Slash, Air Slash, Brick Break and Acrobatics. The game's own pictures, recoloured
+// Take Down, Night Slash, Air Slash and Acrobatics. The game's own pictures, recoloured
 // and scaled here; the battlers are moved, flashed and squeezed. No new art.
 
 // A battler's way through a move: each step goes from where the last one ended to (x, y) in so many frames,
@@ -745,29 +742,6 @@ static const struct MonotypeMonKey sAirSlashFoe[] =
     { 8,  0,  0, 0},
     {0},
 };
-static const struct MonotypeMonKey sAerialAceUserOut[] =
-{
-    { 2, -8,  0, 0},
-    { 4, 56,  0, 0},
-    {0},
-};
-static const struct MonotypeMonKey sAerialAceUserBack[] =
-{
-    { 1, 32,  0, 0},
-    { 5,  0,  0, 0},
-    {0},
-};
-static const struct MonotypeMonKey sAerialAceFoe[] =
-{
-    {10,  0,  0, 0},
-    { 3,  4, 10, 0}, // cut down
-    { 4,  4,  8, 3},
-    { 3, 14, -16, 0}, // and thrown up by the way back
-    { 7, 16, -12, 4},
-    { 6, 10,  4, 2},
-    { 6,  0,  0, 0},
-    {0},
-};
 static const struct MonotypeMonKey sAcrobaticsFoe[] =
 {
     {23,  0,   0, 0},
@@ -783,32 +757,13 @@ static const struct MonotypeMonKey sAcrobaticsFoe[] =
     { 6,  0,   0, 0},
     {0},
 };
-static const struct MonotypeMonKey sBrickBreakFoe[] =
-{
-    { 5,  0,  0, 0},
-    { 2, 10,  0, 0}, // first jab
-    { 7,  0,  0, 0},
-    { 2, 12,  0, 0}, // second
-    { 6,  0,  0, 0},
-    {22,  0,  0, 0}, // the hand is up
-    { 2,  0, 12, 0},
-    {10,  0, 10, 5},
-    { 6,  4,  4, 2},
-    { 8,  0,  0, 0},
-    {0},
-};
-
 static const struct MonotypeMonKey *const sMonPaths[] =
 {
     [MONO_TAKE_DOWN_USER]       = sTakeDownUser,
     [MONO_TAKE_DOWN_FOE]        = sTakeDownFoe,
     [MONO_NIGHT_SLASH_FOE]      = sNightSlashFoe,
     [MONO_AIR_SLASH_FOE]        = sAirSlashFoe,
-    [MONO_AERIAL_ACE_USER_OUT]  = sAerialAceUserOut,
-    [MONO_AERIAL_ACE_USER_BACK] = sAerialAceUserBack,
-    [MONO_AERIAL_ACE_FOE]       = sAerialAceFoe,
     [MONO_ACROBATICS_FOE]       = sAcrobaticsFoe,
-    [MONO_BRICK_BREAK_FOE]      = sBrickBreakFoe,
 };
 
 #define tBattler data[1]
@@ -973,12 +928,7 @@ void AnimTask_MonotypeTwirl(u8 taskId)
 // Pictures: cut here out of the game's sheets by frame.
 static const union AnimCmd sAnim_MonoStill[] = {ANIMCMD_FRAME(0, 1), ANIMCMD_END};
 static const union AnimCmd *const sAnims_MonoStill[] = {sAnim_MonoStill};
-// The long line at the foot of the speed lines' picture.
-static const struct OamData sOamMonoLine = {.shape = SPRITE_SHAPE(32x8), .size = SPRITE_SIZE(32x8)};
-static const union AnimCmd sAnim_MonoLine[] = {ANIMCMD_FRAME(12, 1), ANIMCMD_END};
-static const union AnimCmd *const sAnims_MonoLine[] = {sAnim_MonoLine};
-
-// Claws and the big slash: four pictures of 32x32, from a spark to the whole cut.
+// Claws: four pictures of 32x32, from a spark to the whole cut.
 static const union AnimCmd sAnim_MonoClaw[] =
 {
     ANIMCMD_FRAME(16, 2),
@@ -987,15 +937,6 @@ static const union AnimCmd sAnim_MonoClaw[] =
     ANIMCMD_END,
 };
 static const union AnimCmd *const sAnims_MonoClaw[] = {sAnim_MonoClaw};
-
-static const union AnimCmd sAnim_MonoSlash[] =
-{
-    ANIMCMD_FRAME(16, 3),
-    ANIMCMD_FRAME(32, 6),
-    ANIMCMD_FRAME(48, 5),
-    ANIMCMD_END,
-};
-static const union AnimCmd *const sAnims_MonoSlash[] = {sAnim_MonoSlash};
 
 static const union AnimCmd sAnim_MonoPuff[] =
 {
@@ -1010,7 +951,6 @@ static const union AnimCmd *const sAnims_MonoPuff[] = {sAnim_MonoPuff};
 static void AnimMonotypeParticle(struct Sprite *sprite);
 static void AnimMonotypeBlade(struct Sprite *sprite);
 static void AnimMonotypeSwoop(struct Sprite *sprite);
-static void AnimMonotypeChop(struct Sprite *sprite);
 
 #define MONO_TEMPLATE(name, tag, oamData, animTable, func)  \
     static const struct SpriteTemplate name =               \
@@ -1023,8 +963,6 @@ static void AnimMonotypeChop(struct Sprite *sprite);
     }
 
 MONO_TEMPLATE(sNightClawTemplate, ANIM_TAG_CLAW_SLASH_2, gOamData_AffineDouble_ObjNormal_32x32, sAnims_MonoClaw, AnimMonotypeParticle);
-MONO_TEMPLATE(sAceSlashTemplate, ANIM_TAG_SLASH, gOamData_AffineDouble_ObjNormal_32x32, sAnims_MonoSlash, AnimMonotypeParticle);
-MONO_TEMPLATE(sStreakTemplate, ANIM_TAG_WHITE_STREAK, sOamMonoLine, sAnims_MonoLine, AnimMonotypeParticle);
 MONO_TEMPLATE(sPuffTemplate, ANIM_TAG_SPEED_DUST, gOamData_AffineOff_ObjNormal_16x16, sAnims_MonoPuff, AnimMonotypeParticle);
 MONO_TEMPLATE(sFeatherTemplate, ANIM_TAG_WHITE_FEATHER, gOamData_AffineOff_ObjNormal_32x32, sAnims_MonoStill, AnimMonotypeParticle);
 MONO_TEMPLATE(sBladeGhostTemplate, ANIM_TAG_PSYCHO_CUT, gOamData_AffineDouble_ObjNormal_32x32, sAnims_MonoStill, AnimMonotypeParticle);
@@ -1047,15 +985,6 @@ const struct SpriteTemplate gMonotypeSwoopSpriteTemplate =
     .callback = AnimMonotypeSwoop,
 };
 
-const struct SpriteTemplate gMonotypeChopSpriteTemplate =
-{
-    .tileTag = ANIM_TAG_CHOP,
-    .paletteTag = ANIM_TAG_CHOP,
-    .oam = &gOamData_AffineDouble_ObjNormal_32x32,
-    .anims = sAnims_MonoStill,
-    .callback = AnimMonotypeChop,
-};
-
 // The claws black with a violet edge (the picture's own colours are fire's).
 static const u16 sNightClawPalette[16] =
 {
@@ -1064,21 +993,6 @@ static const u16 sNightClawPalette[16] =
 };
 // The wind blade, white with a pale blue back.
 static const u16 sWindPalette[16] = {RGB_BLACK, RGB(31, 31, 31), RGB(20, 28, 31), RGB(9, 18, 30)};
-// Aerial Ace's cut: white in the middle, sky blue outside.
-static const u16 sAceSlashPalette[16] =
-{
-    RGB_BLACK, RGB(31, 31, 31), RGB(31, 31, 31), RGB(31, 31, 31), RGB(29, 31, 31), RGB(27, 31, 31), RGB(23, 30, 31),
-    RGB(17, 27, 31), RGB(12, 23, 31), RGB(8, 18, 31), RGB(6, 14, 29), RGB(4, 10, 26), RGB(3, 7, 20),
-};
-// The chopping hand, the colour of the Fighting type.
-static const u16 sChopPalette[16] = {RGB_BLACK, RGB_BLACK, RGB(23, 7, 3), RGB(31, 29, 24)};
-// The small rocks' picture as broken brick.
-static const u16 sBrickPalette[16] =
-{
-    RGB_BLACK, RGB(31, 24, 18), RGB(30, 20, 13), RGB(29, 17, 10), RGB(27, 14, 8), RGB(25, 12, 6), RGB(22, 9, 5),
-    RGB(19, 7, 4), RGB(16, 5, 3), RGB(12, 3, 2), RGB(8, 2, 1),
-};
-
 #define sTimer      data[0]
 #define sLife       data[1]
 #define sVelocityX  data[2] // 16ths of a pixel
@@ -1230,45 +1144,6 @@ static void AnimMonotypeBlade(struct Sprite *sprite)
 #undef sSize
 #undef sTurn
 
-// Aerial Ace: one great cut, down (0) or back up (1): the two make a V with the target in it.
-void AnimTask_MonotypeAceSlash(u8 taskId)
-{
-    s32 x, y, direction;
-    struct Sprite *sprite;
-    bool32 up = gBattleAnimArgs[0];
-
-    GetTargetMiddle(&x, &y);
-    direction = -DirectionToAttacker(); // the way the user flies
-    sprite = CreateParticle(&sAceSlashTemplate, x + direction * (up ? 10 : -14), y + (up ? -2 : -6),
-                            direction * 48, up ? -48 : 48, 0, 16);
-    if (sprite != NULL)
-    {
-        Recolor(sprite, sAceSlashPalette);
-        // The picture's cut runs from the upper right to the lower left.
-        SizeAndTurn(sprite, (up == (direction > 0)) ? 200 : -200, 200, 0);
-    }
-    DestroyAnimVisualTask(taskId);
-}
-
-// Speed lines across the field, the way the user flies.
-void AnimTask_MonotypeSpeedLines(u8 taskId)
-{
-    static const u8 sHeights[] = {24, 76, 44, 96, 12, 60, 88, 32};
-    s32 time = gTasks[taskId].data[0]++;
-
-    if (time == 0)
-        gTasks[taskId].data[1] = gBattleAnimArgs[0];
-    if ((time & 1) == 0)
-    {
-        s32 direction = -DirectionToAttacker();
-
-        CreateParticle(&sStreakTemplate, direction > 0 ? -16 : 256, sHeights[(time / 2) % ARRAY_COUNT(sHeights)],
-                       direction * 22 * 16, 0, 0, 16);
-    }
-    if (time >= gTasks[taskId].data[1])
-        DestroyAnimVisualTask(taskId);
-}
-
 // Feathers knocked loose round the target.
 void AnimTask_MonotypeFeathers(u8 taskId)
 {
@@ -1363,98 +1238,11 @@ static void AnimMonotypeSwoop(struct Sprite *sprite)
 #undef sPath
 #undef sState
 
-// Brick Break: a great hand is raised over the target, shakes there, and comes down.
-// args: frames it is held, frames it stays on the target
-#define sTimer      data[0]
-#define sHold       data[1]
-#define sStay       data[2]
-#define sTopY       data[3]
-#define sHitY       data[4]
-
-#define CHOP_FALL_FRAMES 4
-
-static void AnimMonotypeChop(struct Sprite *sprite)
-{
-    s32 t, x, y, direction;
-
-    if (sprite->sHold == 0)
-    {
-        sprite->sHold = gBattleAnimArgs[0];
-        sprite->sStay = gBattleAnimArgs[1];
-        GetTargetMiddle(&x, &y);
-        direction = -DirectionToAttacker();
-        sprite->x = x - direction * 6;
-        sprite->sTopY = max(y - 44, 30);
-        sprite->sHitY = y - 6;
-        sprite->y = sprite->sTopY;
-        sprite->oam.priority = ROCK_OAM_PRIORITY;
-        sprite->subpriority = 2;
-        Recolor(sprite, sChopPalette);
-        SizeAndTurn(sprite, direction * 110, 110, 0);
-        return;
-    }
-
-    direction = -DirectionToAttacker();
-    t = ++sprite->sTimer;
-    if (t <= sprite->sHold)
-    {
-        // Grows while it is raised, then trembles.
-        s32 size = t < 12 ? 110 + t * 8 : 200;
-
-        SizeAndTurn(sprite, direction * size, size, direction * (t < 12 ? -t * 3 : -36));
-        sprite->x2 = t > 12 ? ((t & 2) ? 1 : -1) : 0;
-    }
-    else if (t <= sprite->sHold + CHOP_FALL_FRAMES)
-    {
-        s32 step = t - sprite->sHold;
-
-        sprite->x2 = 0;
-        sprite->y = sprite->sTopY + (sprite->sHitY - sprite->sTopY) * step * step / (CHOP_FALL_FRAMES * CHOP_FALL_FRAMES);
-        SizeAndTurn(sprite, direction * 200, 200, direction * (-36 + step * 12));
-    }
-    else
-    {
-        sprite->sTimer = t;
-        if (t > sprite->sHold + CHOP_FALL_FRAMES + sprite->sStay - 6)
-            sprite->invisible = t & 1;
-        if (t >= sprite->sHold + CHOP_FALL_FRAMES + sprite->sStay)
-            DestroyAnimSprite(sprite);
-    }
-}
-
-#undef sTimer
-#undef sHold
-#undef sStay
-#undef sTopY
-#undef sHitY
-
-// Broken brick bursts out of the target.
-void AnimTask_MonotypeBricks(u8 taskId)
-{
-    static const s8 sPieces[][3] = // velocity x, velocity y (16ths), size
-    {
-        {-56, -40, 1}, { 56, -44, 1}, {-32, -72, 2}, { 34, -68, 2}, {-68, -12, 2},
-        { 68, -16, 2}, {-14, -84, 3}, { 16, -80, 3}, {-44, -58, 3}, { 46, -56, 3},
-    };
-    s32 x, y;
-    u32 i;
-
-    GetTargetMiddle(&x, &y);
-    for (i = 0; i < ARRAY_COUNT(sPieces); i++)
-    {
-        struct Sprite *shard = CreateRockShard(x + sPieces[i][0] / 6, y - 4, sPieces[i][0], sPieces[i][1], sPieces[i][2]);
-
-        if (shard != NULL)
-            Recolor(shard, sBrickPalette);
-    }
-    DestroyAnimVisualTask(taskId);
-}
-
 // Beam, pulse and mind moves
 
-// Psychic, Psybeam, Dragon Pulse, Water Pulse, Power Gem, Mud Shot and Zen Headbutt. Each has a shape of its own:
-// rings that close and crush, a solid beam, a dragon that flies, a ball of water and ripples on the ground, a volley
-// of jewels, lumps of mud, a still moment and then one blow. The game's own pictures; no new art.
+// Psychic, Psybeam, Dragon Pulse, Water Pulse, Power Gem and Zen Headbutt. Each has a shape of its own: rings that
+// close and crush, a solid beam, a dragon that flies, a ball of water and ripples on the ground, a volley of jewels,
+// a still moment and then one blow. The game's own pictures; no new art.
 
 static const struct MonotypeMonKey sPsychicFoe[] =
 {
@@ -1528,30 +1316,6 @@ static const struct MonotypeMonKey sGemFoe[] =
     { 6,  0,  0, 0},
     {0},
 };
-static const struct MonotypeMonKey sMudUser[] =
-{
-    { 4, -8, 0, 0},
-    { 3,  6, 0, 0}, // spits
-    { 7, -6, 0, 0},
-    { 3,  6, 0, 0},
-    { 9, -8, 0, 0},
-    { 3, 12, 0, 0},
-    { 8,  0, 0, 0},
-    {0},
-};
-static const struct MonotypeMonKey sMudFoe[] =
-{
-    {13,  0,  0, 0},
-    { 2,  8,  0, 0},
-    { 8,  2,  0, 2},
-    { 2, 10,  0, 0},
-    {10,  4,  0, 2},
-    { 3, 18,  4, 0}, // the big one
-    { 9, 14,  9, 5}, // it sags under the weight
-    {10, 10,  9, 1},
-    { 9,  0,  0, 0},
-    {0},
-};
 static const struct MonotypeMonKey sZenUser[] =
 {
     {16,   0, 0, 0}, // perfectly still
@@ -1580,8 +1344,6 @@ static const struct MonotypeMonKey *const sMindPaths[] =
     [MONO_MIND_DRAKE_FOE]   = sDrakeFoe,
     [MONO_MIND_WATER_FOE]   = sWaterFoe,
     [MONO_MIND_GEM_FOE]     = sGemFoe,
-    [MONO_MIND_MUD_USER]    = sMudUser,
-    [MONO_MIND_MUD_FOE]     = sMudFoe,
     [MONO_MIND_ZEN_USER]    = sZenUser,
     [MONO_MIND_ZEN_FOE]     = sZenFoe,
 };
@@ -1619,18 +1381,12 @@ static const union AnimCmd sAnim_MonoGlint[] =
 static const union AnimCmd *const sAnims_MonoGlint[] = {sAnim_MonoGlint};
 static const union AnimCmd sAnim_MonoDroplet[] = {ANIMCMD_FRAME(48, 1), ANIMCMD_END};
 static const union AnimCmd *const sAnims_MonoDroplet[] = {sAnim_MonoDroplet};
-// Mud: two lumps and the flat mark one leaves.
-static const union AnimCmd sAnim_MonoClod[] = {ANIMCMD_FRAME(0, 1), ANIMCMD_END};
-static const union AnimCmd sAnim_MonoLump[] = {ANIMCMD_FRAME(8, 1), ANIMCMD_END};
-static const union AnimCmd sAnim_MonoMark[] = {ANIMCMD_FRAME(12, 1), ANIMCMD_END};
-static const union AnimCmd *const sAnims_MonoMud[] = {sAnim_MonoClod, sAnim_MonoLump, sAnim_MonoMark};
 
 static void AnimMonotypeGrow(struct Sprite *sprite);
 static void AnimMonotypeDrake(struct Sprite *sprite);
 static void AnimMonotypeWaterBall(struct Sprite *sprite);
 static void AnimMonotypeColumn(struct Sprite *sprite);
 static void AnimMonotypeGem(struct Sprite *sprite);
-static void AnimMonotypeGob(struct Sprite *sprite);
 static void AnimMonotypeForehead(struct Sprite *sprite);
 
 MONO_TEMPLATE(sRingTemplate, ANIM_TAG_THIN_RING, gOamData_AffineDouble_ObjNormal_64x64, sAnims_MonoStill, AnimMonotypeGrow);
@@ -1653,8 +1409,6 @@ static const struct SpriteTemplate sGemTemplates[] =
     {.tileTag = ANIM_TAG_POWER_GEM, .paletteTag = ANIM_TAG_YELLOW_BALL, .oam = &gOamData_AffineDouble_ObjNormal_16x16,
      .anims = sAnims_MonoStill, .callback = AnimMonotypeGem},
 };
-MONO_TEMPLATE(sGobTemplate, ANIM_TAG_MUD_UNK, gOamData_AffineDouble_ObjNormal_16x16, sAnims_MonoMud, AnimMonotypeGob);
-MONO_TEMPLATE(sCrumbTemplate, ANIM_TAG_MUD_UNK, gOamData_AffineOff_ObjNormal_16x16, sAnims_MonoMud, AnimMonotypeParticle);
 MONO_TEMPLATE(sForeheadTemplate, ANIM_TAG_WHITE_CIRCLE_OF_LIGHT, gOamData_AffineDouble_ObjBlend_64x64, sAnims_MonoStill, AnimMonotypeForehead);
 
 // Palettes, in the order of each picture's colours.
@@ -1695,11 +1449,6 @@ static const u16 sGemPalettes[][16] =
     {[1] = RGB(6, 0, 4), [2] = RGB(25, 3, 16), [3] = RGB(31, 13, 24), [4] = RGB(31, 28, 31)},
     {[1] = RGB(0, 4, 7), [2] = RGB(2, 18, 24), [3] = RGB(10, 29, 31), [4] = RGB(29, 31, 31)},
     {[1] = RGB(8, 3, 0), [2] = RGB(27, 16, 0), [3] = RGB(31, 27, 4), [4] = RGB(31, 31, 26)},
-};
-static const u16 sMudPalette[16] =
-{
-    [1] = RGB(29, 25, 19), [3] = RGB(22, 16, 11), [4] = RGB(20, 13, 8), [5] = RGB(17, 10, 4), [6] = RGB(14, 7, 2),
-    [7] = RGB(10, 5, 1), [8] = RGB(5, 2, 0),
 };
 
 // The GBA draws about 1210 sprite cycles a line, and past that sprites drop out, the Pokémon first. A doubled box
@@ -2275,104 +2024,6 @@ void AnimTask_MonotypeGemBurst(u8 taskId)
     DestroyAnimVisualTask(taskId);
 }
 
-// Mud Shot: a heavy lump of mud, which breaks on the target and leaves its mark there, running down.
-#define GOB_FLY_FRAMES 9
-
-#define sTimer  data[0]
-#define sSize   data[1]
-#define sOffX   data[2]
-#define sOffY   data[3]
-#define sPart   data[4] // 0 the lump, 1 and 2 what flies beside it
-
-static void AnimMonotypeGob(struct Sprite *sprite)
-{
-    s32 t = ++sprite->sTimer;
-    s32 x, y, targetX, targetY, i;
-    static const s8 sBits[][2] = {{-56, -34}, {52, -42}, {-24, -64}, {28, -58}, {-62, 4}, {60, -4}, {-38, -50}, {40, -20}};
-
-    GetUserMouth(&x, &y);
-    GetTargetMiddle(&targetX, &targetY);
-    targetX += sprite->sOffX;
-    targetY += sprite->sOffY;
-    sprite->x = x + (targetX - x) * t / GOB_FLY_FRAMES;
-    sprite->y = y + (targetY - y) * t / GOB_FLY_FRAMES - Sin(t * 128 / GOB_FLY_FRAMES, 18);
-    SizeAndTurn(sprite, sprite->sSize, sprite->sSize, t * 24);
-    if (sprite->sPart != 0)
-    {
-        sprite->x += (sprite->sPart == 1 ? -9 : 7) * sprite->sSize / 150;
-        sprite->y += (sprite->sPart == 1 ? 3 : 8) * sprite->sSize / 150;
-        if (t >= GOB_FLY_FRAMES)
-            DestroyAnimSprite(sprite);
-        return;
-    }
-    if (t < GOB_FLY_FRAMES)
-    {
-        struct Sprite *crumb = CreateParticle(&sCrumbTemplate, sprite->x + ((t & 1) ? 6 : -6), sprite->y + ((t & 2) ? 6 : -4),
-                                              0, 8, 3, 9);
-
-        if (crumb != NULL)
-        {
-            crumb->subpriority = 3;
-            StartSpriteAnim(crumb, t & 1);
-        }
-        return;
-    }
-    // It lands: a wide mark that runs down, a smaller one beside it, and bits thrown off.
-    for (i = 0; i < 2; i++)
-    {
-        struct Sprite *mark = CreateRockSprite(&sGobTemplate, targetX + (i ? 10 : -2), targetY + (i ? -8 : 2), 3 + i);
-
-        if (mark == NULL)
-            continue;
-        mark->callback = AnimMonotypeParticle;
-        mark->data[1] = 30 - i * 6;          // life
-        mark->data[3] = i ? 3 : 4;           // runs down
-        mark->data[4] = mark->x * 16;
-        mark->data[5] = mark->y * 16;
-        StartSpriteAnim(mark, 2);
-        SizeAndTurn(mark, sprite->sSize, sprite->sSize * (i ? 3 : 4) / 4, 0);
-    }
-    for (i = 0; i < (s32)ARRAY_COUNT(sBits); i++)
-    {
-        struct Sprite *crumb = CreateParticle(&sCrumbTemplate, targetX, targetY, sBits[i][0], sBits[i][1], 6, 16);
-
-        if (crumb != NULL)
-            StartSpriteAnim(crumb, i & 1);
-    }
-    PlaySoundOnTarget(sprite->sSize > 180 ? SE_M_MEGA_KICK : SE_M_SAND_ATTACK);
-    DestroyAnimSprite(sprite);
-}
-
-// args: x, y from the target's middle where it lands, size in percent of 16 pixels
-void AnimTask_MonotypeMudGob(u8 taskId)
-{
-    s32 x, y, i;
-
-    GetUserMouth(&x, &y);
-    // Three lumps flying together make one heavy gob.
-    for (i = 0; i < 3; i++)
-    {
-        struct Sprite *sprite = CreateRockSprite(&sGobTemplate, x, y, 2);
-
-        if (sprite == NULL)
-            continue;
-        sprite->sOffX = gBattleAnimArgs[0];
-        sprite->sOffY = gBattleAnimArgs[1];
-        sprite->sSize = i == 0 ? gBattleAnimArgs[2] : gBattleAnimArgs[2] * 3 / 4;
-        sprite->sPart = i;
-        Recolor(sprite, sMudPalette);
-        StartSpriteAnim(sprite, i == 1 ? 0 : 1);
-        SizeAndTurn(sprite, sprite->sSize, sprite->sSize, 0);
-    }
-    DestroyAnimVisualTask(taskId);
-}
-
-#undef sTimer
-#undef sSize
-#undef sOffX
-#undef sOffY
-#undef sPart
-
 // Zen Headbutt: the mind gathers in a light on the forehead, which goes with the user into the blow.
 #define sTimer  data[0]
 #define sLife   data[1]
@@ -2418,9 +2069,9 @@ void AnimTask_MonotypeForehead(u8 taskId)
 
 // Fairy, Dark, Bug and Electric moves
 
-// Moonblast, Bug Buzz, Foul Play, Spark and Knock Off. Each lands on the foe in a way of its own: a ball of moonlight
-// that bursts, jagged waves of sound that shake it, its own shadow swung into it, a charge wrapped in lightning, and a
-// dark swipe that sends something flying. The game's own pictures, recoloured and scaled here; no new art.
+// Moonblast, Bug Buzz, Foul Play and Spark. Each lands on the foe in a way of its own: a ball of moonlight that
+// bursts, jagged waves of sound that shake it, its own shadow swung into it, and a charge wrapped in lightning. The
+// game's own pictures, recoloured and scaled here; no new art.
 
 static const struct MonotypeMonKey sMoonFoe[] =
 {
@@ -2457,23 +2108,6 @@ static const struct MonotypeMonKey sPlayFoe[] =
     { 8,  0,  0, 0},
     {0},
 };
-static const struct MonotypeMonKey sKnockUser[] =
-{
-    { 3, -9, 0, 0},
-    { 5, 64, 0, 0},
-    { 5, 64, 0, 0},
-    { 8,  0, 0, 0},
-    {0},
-};
-static const struct MonotypeMonKey sKnockFoe[] =
-{
-    {10,  0,  0, 0},
-    { 3, 30, -6, 0}, // swept aside
-    { 7, 28,  0, 4},
-    { 4, 18,  0, 2},
-    { 6,  0,  0, 0},
-    {0},
-};
 static const struct MonotypeMonKey sSparkUser[] =
 {
     {10, -11, 0, 0},
@@ -2500,8 +2134,6 @@ static const struct MonotypeMonKey *const sStrikePaths[] =
     [MONO_STRIKE_BUZZ_USER]  = sBuzzUser,
     [MONO_STRIKE_BUZZ_FOE]   = sBuzzFoe,
     [MONO_STRIKE_PLAY_FOE]   = sPlayFoe,
-    [MONO_STRIKE_KNOCK_USER] = sKnockUser,
-    [MONO_STRIKE_KNOCK_FOE]  = sKnockFoe,
     [MONO_STRIKE_SPARK_USER] = sSparkUser,
     [MONO_STRIKE_SPARK_FOE]  = sSparkFoe,
 };
@@ -2522,22 +2154,10 @@ static const union AnimCmd *const sAnims_MonoArc[] = {sAnim_MonoArc};
 static const union AnimCmd sAnim_MonoSmoke[] = {ANIMCMD_FRAME(0, 3), ANIMCMD_FRAME(16, 4), ANIMCMD_FRAME(32, 4), ANIMCMD_FRAME(48, 4), ANIMCMD_END};
 static const union AnimCmd *const sAnims_MonoSmoke[] = {sAnim_MonoSmoke};
 
-// One stroke, drawn from its first spark to the whole cut.
-static const union AnimCmd sAnim_MonoSwipe[] =
-{
-    ANIMCMD_FRAME(16, 2),
-    ANIMCMD_FRAME(32, 2),
-    ANIMCMD_FRAME(48, 3),
-    ANIMCMD_FRAME(64, 8),
-    ANIMCMD_END,
-};
-static const union AnimCmd *const sAnims_MonoSwipe[] = {sAnim_MonoSwipe};
 
 static void AnimMonotypeMoonBall(struct Sprite *sprite);
 static void AnimMonotypeWave(struct Sprite *sprite);
 static void AnimMonotypeShadow(struct Sprite *sprite);
-static void AnimMonotypeSwipe(struct Sprite *sprite);
-static void AnimMonotypeKnocked(struct Sprite *sprite);
 
 MONO_TEMPLATE(sMoonBallTemplate, ANIM_TAG_ROUND_WHITE_HALO, gOamData_AffineNormal_ObjNormal_64x64, sAnims_MonoStill, AnimMonotypeMoonBall);
 MONO_TEMPLATE(sPetalTemplate, ANIM_TAG_PINK_PETAL, gOamData_AffineDouble_ObjNormal_8x8, sAnims_MonoPetal, AnimMonotypeParticle);
@@ -2547,8 +2167,6 @@ MONO_TEMPLATE(sHandTemplate, ANIM_TAG_PURPLE_HAND_OUTLINE, gOamData_AffineDouble
 MONO_TEMPLATE(sSmokeTemplate, ANIM_TAG_EXPLOSION_6, gOamData_AffineDouble_ObjNormal_32x32, sAnims_MonoSmoke, AnimMonotypeGrow);
 MONO_TEMPLATE(sCrackleTemplate, ANIM_TAG_ELECTRICITY, gOamData_AffineDouble_ObjNormal_32x32, sAnims_MonoCrackle, AnimMonotypeParticle);
 MONO_TEMPLATE(sArcTemplate, ANIM_TAG_SPARK_2, gOamData_AffineOff_ObjNormal_16x16, sAnims_MonoArc, AnimMonotypeParticle);
-MONO_TEMPLATE(sSwipeTemplate, ANIM_TAG_CLAW_SLASH, gOamData_AffineDouble_ObjNormal_32x32, sAnims_MonoSwipe, AnimMonotypeSwipe);
-MONO_TEMPLATE(sBagTemplate, ANIM_TAG_ITEM_BAG, gOamData_AffineDouble_ObjNormal_32x32, sAnims_MonoStill, AnimMonotypeKnocked);
 
 // Palettes, in the order of each picture's colours.
 static const u16 sMoonBallPalette[16] =
@@ -2592,18 +2210,6 @@ static const u16 sDarkGlintPalette[16] =
     [1] = RGB(31, 27, 31), [2] = RGB(27, 15, 31), [3] = RGB(23, 8, 29), [4] = RGB(19, 4, 26), [5] = RGB(15, 2, 22),
     [6] = RGB(12, 1, 19), [7] = RGB(10, 0, 16), [8] = RGB(8, 0, 13), [9] = RGB(6, 0, 11), [10] = RGB(5, 0, 9),
     [11] = RGB(4, 0, 7), [12] = RGB(2, 0, 4),
-};
-static const u16 sDarkSwipePalette[16] =
-{
-    [1] = RGB(31, 31, 31), [2] = RGB(29, 21, 31), [3] = RGB(25, 14, 30), [4] = RGB(21, 7, 27), [5] = RGB(14, 3, 20),
-    [6] = RGB(9, 1, 14), [7] = RGB(2, 0, 4), [8] = RGB(31, 25, 31), [9] = RGB(24, 13, 29), [10] = RGB(18, 6, 25),
-    [11] = RGB(12, 3, 19), [12] = RGB(7, 1, 12),
-};
-// The thing knocked off: a leather pouch, so that it is seen against the dimmed field.
-static const u16 sBagPalette[16] =
-{
-    [1] = RGB(31, 31, 24), [2] = RGB(31, 27, 12), [3] = RGB(30, 23, 7), [4] = RGB(27, 19, 4), [5] = RGB(23, 15, 3),
-    [6] = RGB(19, 11, 2), [7] = RGB(13, 7, 1), [8] = RGB(6, 3, 0),
 };
 static const u16 sCracklePalette[16] =
 {
@@ -3022,95 +2628,6 @@ void AnimTask_MonotypeDarkBurst(u8 taskId)
     CreateTintedSplat(x, y, 0, sDarkSplatPalette);
     CreateTintedSplat(x - 18, y + 14, 2, sDarkSplatPalette);
     CreateTintedSplat(x + 18, y - 14, 2, sDarkSplatPalette);
-    DestroyAnimVisualTask(taskId);
-}
-
-// Knock Off: a broad dark swipe across the foe.
-#define sTimer  data[0]
-
-static void AnimMonotypeSwipe(struct Sprite *sprite)
-{
-    s32 t = ++sprite->sTimer;
-    s32 direction = -DirectionToAttacker();
-
-    // It drives on a little past where it cut.
-    sprite->x2 = direction * (min(t, 10) - 5);
-    sprite->y2 = min(t, 10) - 5;
-    if (t > 11)
-        sprite->invisible = t & 1;
-    if (t >= 16)
-        DestroyAnimSprite(sprite);
-}
-
-#undef sTimer
-
-void AnimTask_MonotypeSwipe(u8 taskId)
-{
-    s32 x, y;
-    struct Sprite *sprite;
-    s32 direction = -DirectionToAttacker();
-
-    GetTargetMiddle(&x, &y);
-    sprite = CreateRockSprite(&sSwipeTemplate, x + direction * 6, y, 2);
-    if (sprite != NULL)
-    {
-        Recolor(sprite, sDarkSwipePalette);
-        // The picture's cut runs from the upper left to the lower right: flattened, to go across.
-        SizeAndTurn(sprite, direction * 200, 200, -direction * 16);
-    }
-    DestroyAnimVisualTask(taskId);
-}
-
-// What is knocked loose tumbles up and away, turning.
-#define sTimer      data[0]
-#define sVelocityY  data[1] // 16ths of a pixel
-#define sPosY       data[2]
-
-static void AnimMonotypeKnocked(struct Sprite *sprite)
-{
-    s32 t = ++sprite->sTimer;
-    s32 direction = -DirectionToAttacker();
-
-    sprite->sVelocityY += 8;
-    sprite->sPosY += sprite->sVelocityY;
-    sprite->x += direction * 2;
-    sprite->x2 = direction * t / 2;
-    sprite->y = sprite->sPosY / 16;
-    SizeAndTurn(sprite, 145, 145, direction * t * 14);
-    if (t > 17)
-        sprite->invisible = t & 1;
-    if (t >= 22)
-        DestroyAnimSprite(sprite);
-}
-
-#undef sTimer
-#undef sVelocityY
-#undef sPosY
-
-// The blow lands: dark sparks, and whatever the foe was holding flies off.
-void AnimTask_MonotypeKnockAway(u8 taskId)
-{
-    s32 direction = -DirectionToAttacker();
-    s32 x, y;
-
-    GetTargetMiddle(&x, &y);
-    CreateDarkSparks(x, y, 6, 90);
-    CreateTintedSplat(x, y, 0, sDarkSplatPalette);
-    CreateTintedSplat(x + direction * 16, y - 12, 2, sDarkSplatPalette);
-    // The pouch only for a foe that holds something and can lose it: it must not tell of an item that is not there.
-    if (!IsContest() && gBattleMons[gBattleAnimTarget].item != ITEM_NONE && !gBattleMons[gBattleAnimTarget].volatiles.substitute
-     && GetBattlerAbility(gBattleAnimTarget) != ABILITY_STICKY_HOLD)
-    {
-        struct Sprite *bag = CreateRockSprite(&sBagTemplate, x, y - 6, 1);
-
-        if (bag != NULL)
-        {
-            Recolor(bag, sBagPalette);
-            bag->data[1] = -88;
-            bag->data[2] = bag->y * 16;
-            SizeAndTurn(bag, 145, 145, 0);
-        }
-    }
     DestroyAnimVisualTask(taskId);
 }
 

@@ -2,7 +2,7 @@
 id: BAL-013
 team: balance
 title: The mandatory and early rival fights are lost far more often than their old targets
-status: open
+status: approved
 needs_owner: yes
 size: normal
 seen: 117
@@ -23,3 +23,4 @@ None of these options was simulated or played. Numbers: agents/results/balance_a
 - Balance round on all54: filed from the digest. Nothing built.
 - Round 2 (r2x54), agents/results/balance_r2x54.md: Rustboro 26/50 (52%), Route 110 31/51 (61%): unchanged. Route 119 fell from 80% to 59% (levels explain about 5 points; 70% together), Ever Grande 71%. Both rounds: Dragon lost 6/6 in Rustboro and on Route 110, Fighting 6/6 in Rustboro. Recommendation: option B (one level off in Rustboro); watch Route 119.
 - Round 3 (r3x54), agents/results/balance_r3x54.md: Three rounds: Rustboro 56, Route 110 60, Route 119 69, Mauville 79, Ever Grande 74, Victory Road 84. Recommendation: set the positive level shifts to 0 where players lose (Rustboro Fighting +3 0/9, Bug +3, Ghost +2; Route 110 Electric +2 1/9, Dark +1; Wally Mauville Grass +2). Dragon, Ground, Dark (Rustboro), Dragon (110), Psychic (Wally) need another Pokemon or move.
+- Dec 26, the owner's picks from the three-round report: B6 option C: the added levels off the rival's (and Wally's) team where the type loses (seven pairs), and May's whole team one level lower in Rustboro. Tried in the simulator first; the numbers go to the owner before it reaches dev.

@@ -16,7 +16,10 @@ and UI-024.
 
 UI-025 (the Mega trigger) and UI-026 (the Pokédex's "Weak to" line) come from the save of grass-average-0-r3x54: its
 VENUSAUR holds VENUSAURITE, and EXEGGUTOR (seven weaknesses) is marked as caught in memory for the Pokédex page.
---capture takes only the base pictures that the --only tickets need."""
+--capture takes only the base pictures that the --only tickets need.
+
+UI-010, UI-019 and UI-025 are built (option A of each): their sheets paint on the screens as they were before that,
+so --only leaves them out with a newer build."""
 import argparse
 import re
 import struct

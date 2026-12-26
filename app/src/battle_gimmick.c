@@ -5,6 +5,7 @@
 #include "battle_interface.h"
 #include "battle_gimmick.h"
 #include "battle_z_move.h"
+#include "monotype_marks.h"
 #include "battle_setup.h"
 #include "battle_util.h"
 #include "item.h"
@@ -158,6 +159,7 @@ void CreateGimmickTriggerSprite(enum BattlerId battler)
     gSprites[gBattleStruct->gimmick.triggerSpriteId].tHide = FALSE;
 
     ChangeGimmickTriggerSprite(gBattleStruct->gimmick.triggerSpriteId, 0);
+    MonotypeMegaTabShow(battler); // Monotype: START MEGA on the Mega trigger
 }
 
 bool32 IsGimmickTriggerSpriteActive(void)
@@ -195,6 +197,7 @@ void DestroyGimmickTriggerSprite(void)
     if (gBattleStruct->gimmick.triggerSpriteId != 0xFF)
         DestroySprite(&gSprites[gBattleStruct->gimmick.triggerSpriteId]);
     gBattleStruct->gimmick.triggerSpriteId = 0xFF;
+    MonotypeMegaTabDestroy();
 }
 
 static void SpriteCb_GimmickTrigger(struct Sprite *sprite)

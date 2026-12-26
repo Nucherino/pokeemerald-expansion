@@ -2,7 +2,7 @@
 id: TXT-012
 team: text
 title: Lost boss fights give no hint what to bring
-status: open
+status: approved
 needs_owner: yes
 size: normal
 seen: 61
@@ -28,3 +28,4 @@ Recommended: A now (cheap, gives nothing away), C if losses still hurt. The riva
   same 48 runs); 12 reviews ask for a warning or a hint around a boss (some name Flannery, Norman, May or a Rock Gym).
   No change to the options.
 - text lead, round 3 (r3x54, 51 games): 15 games more. 6 asked how to beat a boss or what to bring; 12 games' reviews ask for a warning or a hint around a boss (union 15). New in them: which level to reach, which moves a boss is immune to or resists, and that the mentor's TM is only found by walking into the Center. One game says the mentor's TM turned three losses into a win. No change to the options.
+- Dec 26, the owner's picks from the three-round report: T1 option D, and yes to idea I4: after a lost boss fight the mentor is in the Center, names the boss's type, a level to aim for and his TM, names the Pokémon that did the damage and one answer in the team, and offers to take the player back to the Gym door. One sentence about levels at the Gym door before the first try.
