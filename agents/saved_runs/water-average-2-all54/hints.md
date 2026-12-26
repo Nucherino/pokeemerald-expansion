@@ -5,3 +5,4 @@
 - [8:03, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern after diving from Route 128 there is only a submarine sprite and four rival Brendan objects at the top; no Archie or exit is visible. Where does the story go next?
 - [9:41, 8 badges, SootopolisCity_PokemonCenter_1F] Where are the three Hoenn legendary Pokémon (LEGENDS entry) that Juan says must be faced before Victory Road opens, and how do I reach them from Sootopolis City?
 - [9:46, 8 badges, SootopolisCity_PokemonCenter_1F] After 8 badges, Next says Victory Road opens only after facing 3 legendary Pokemon and beating 4 Gym Leaders again. Where are the legendaries (LEGENDS entry) and is there a better order to do this?
+- [10:12, 8 badges, MauvilleCity_PokemonCenter_1F] Legendary encounter after Archie in Marine Cave: which legend is next, and where are the other two legends (Terra Cave / Sky Pillar / Weather Institute) for Victory Road

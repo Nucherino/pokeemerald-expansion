@@ -78,3 +78,16 @@
 - [10:18, 7 badges, Route129] (auto) Caught: WAILORD:49. Party: BARBARACLE:56 GOLDUCK:57 POLIWHIRL:55 BLASTOISE:59 PELIPPER:56 AZUMARILL:60.
 - [10:21, 7 badges, Route128] (auto) Caught: MANTINE:49. Party: BARBARACLE:56 GOLDUCK:57 POLIWHIRL:55 BLASTOISE:59 PELIPPER:56 AZUMARILL:61.
 - [10:27, 7 badges, MagmaHideout_1F] (auto) Caught: FERALIGATR:49. Party: BARBARACLE:56 GOLDUCK:58 POLIWHIRL:55 BLASTOISE:59 PELIPPER:56 AZUMARILL:61.
+- [10:37, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: BARBARACLE:57 GOLDUCK:58 POLIWHIRL:55 BLASTOISE:59 PELIPPER:56 AZUMARILL:61. Theirs: LANTURN:55 MANTINE:55 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58.
+- [10:42, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [10:42, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: BARBARACLE:57 GOLDUCK:58 POLIWHIRL:56 BLASTOISE:60 PELIPPER:57 AZUMARILL:62.
+- [10:43, 8 badges, SootopolisCity_Gym_1F] [10:43, 8 badges, SootopolisCity_Gym] Beat Juan (Rain Badge, TM95 Hydro Pump). Team: Barbaracle L57, Golduck L58, Poliwhirl L56, Blastoise L60, Pelipper L57, Azumarill L62. Next: Victory Road gate: face 3 legendaries (Legends in log) and rematch 4 gym leaders (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan) - quest log lists them. Then Victory Road -> Wallace/League.
+- [10:49, 8 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to GRUNT_SPOT_12: CROBAT:48 TENTACRUEL:48 HUNTAIL:48 WALREIN:48 PELIPPER:49. Party: BARBARACLE:57 GOLDUCK:59 POLIWHIRL:56 BLASTOISE:61 PELIPPER:57 AZUMARILL:62.
+- [10:54, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SUICUNE:50. Party: BARBARACLE:58 GOLDUCK:60 POLIWHIRL:56 BLASTOISE:61 PELIPPER:58 AZUMARILL:62.
+- [10:54, 8 badges, CaveOfOrigin_B1F] [10:55, 8 badges] Caught SUICUNE (Master Ball, Cave of Origin B1F) -> PC box1 (legend 1 of 3). Route 128 grunt spot ~ blackouts water team; manual fighting with Barbaracle's Stone Edge/Cross Chop worked. Next: Route119_WeatherInstitute_2F -> WeatherScientist for storm -> Terra/Marine cave legendaries (legends 2 and 3), then 4 gym rematches, then Victory Road.
+- [10:58, 8 badges, Route119_WeatherInstitute_2F] [10:59, 8 badges, Route119_WeatherInstitute_2F] Took over run (Haiku). Party: Barbaracle L58, Golduck L60, Poliwhirl L57, Blastoise L62, Pelipper L58, Azumarill L63. Legends 1 of 3 (Suicune in PC box1). Next: Weather Institute scientist (Kyogre/Groudon-line legend), then Victory Road gate after 3 legends + 4 leader rematches.
+- [11:01, 8 badges, Route119] (auto) Caught: FEEBAS:59. Party: BARBARACLE:58 GOLDUCK:60 POLIWHIRL:57 BLASTOISE:62 PELIPPER:58 AZUMARILL:63.
+- [11:10, 8 badges, Route111] (auto) Caught: KABUTOPS:59. Party: BARBARACLE:58 GOLDUCK:60 POLIWHIRL:57 BLASTOISE:62 PELIPPER:59 AZUMARILL:63.
+- [11:13, 8 badges, Route114] Took over run (Claude, Haiku). Route114 at 11:13, 8 badges, Legends 1 of 3 (Suicune in PC box1). Plan: find the next two legends (Weather Institute scientist / other legend spots), then rematch the 4 gym leaders for Victory Road.
+- [11:39, 8 badges, MeteorFalls_1F_1R] (auto) Caught: PALAFIN_ZERO:61. Party: BARBARACLE:60 GOLDUCK:62 POLIWHIRL:58 BLASTOISE:63 PELIPPER:61 AZUMARILL:65.
+- [11:40, 8 badges, MeteorFalls_1F_1R] (auto) Caught: WAILMER:39. Party: PELIPPER:61 GOLDUCK:62 POLIWHIRL:58 BLASTOISE:63 BARBARACLE:60 AZUMARILL:65.

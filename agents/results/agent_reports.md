@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 00:40
+# Agent reports, Dec 26 00:55
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -13,7 +13,10 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:52 MossdeepCity**: Sootopolis City Gym door is closed ("The door is closed.") with no sign of why, and the quest log points to Mossdeep's Space Center instead. Walking to JUAN reported "going round in a loop". Nothing on the map says the Gym opens later, so it is unclear what unlocks it.
 - **9:55 Route119_WeatherInstitute_2F**: WeatherScientist on Route119_WeatherInstitute_2F (2F): his dialogue is cut off mid-word ("No hurry: the rain stays un…") and repeats the same truncated line on every talk, so it's unclear when the storm ends or what he means. Nothing else is offered after it.
 
-## Issues (4)
+## Issues (8)
+
+### water-average-0-all54 (8 badges, playing)
+- **10:49 SootopolisCity_PokemonCenter_1F**: The Team Aqua grunt spot on the way to the Cave of Origin (Route 128 side) had five grunts in a row (Crobat, Tentacruel, Huntail, Walrein, Pelipper, Lv48-49) and my all-Water team (Lv56-62) blacked out in 8 turns after auto-play; water-only teams are weak to Water/Poison/Flying mixes like this, and there was no chance to heal between fights. Blacking out cost ¥7440.
 
 ### water-average-1-all54 (7 badges, playing)
 - **6:38 Route122**: catch(MANTINE) threw all 4 balls at a wild Mantine (Lv42) at full HP and every ball failed without weakening it first; then the battle was left to me with no balls. I had to faint it by hand, so the catch was lost. Balls are scarce here, so the tool or the game should weaken the target before throwing, or ask before spending the last balls.
@@ -22,6 +25,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### water-average-2-all54 (8 badges, playing)
 - **3:10 FallarborTown_PokemonCenter_1F**: The Meteor Falls guardian Azumarill (L29, Water/Fairy) is far stronger than its level: one Aqua Tail took about 70 HP off a Marshtomp L31 with 96 max HP, and a Play Rough critical KO'd a full-HP Palpitoad L29 (86 HP) in one hit. Mud Shot does only about 4% per use, so it cannot be worn down with a mid-30s team. The trial reads as a gate, but a player at this level has no realistic way through it; I ran away and healed in Fallarbor.
 - **8:33 MauvilleCity_PokemonCenter_1F**: Wild Octillery (Lv49) fell to a Mud Shot crit at 42% HP after my Greninja was KO'd in the same encounter with no clear message of how; catch(pokemon=OCTILLERY) also said Greninja fainted while still showing 146/146. Also the Azumarill guardian reward: with a full party it silently went to PC, the game should say so clearly.
+- **10:35 Route114**: Terra Cave: after beating Maxie, walking along the bottom row to 17,26 gave only a wild Walking Wake and no Groudon; then leaving the cave by go() printed "The intense sunshine appears to have subsided" and the quest count jumped to Legends 3 of 3 ("That is enough") without a Groudon battle or catch. The legend step seems to be skipped or unclear; a player would not know whether Groudon was faced.
+- **11:03 MauvilleCity_PokemonCenter_1F**: After beating Wattson's rematch the leader says the LEAGUE needs four Gym Leaders' vouches, to take the item to a mentor at the TOTEM DEN and come back tomorrow. Nothing on the map or in the quest log says where the Totem Den is, so the road to Victory Road is unclear.
+- **11:22 Route124**: A wild Jellicent (Destiny Bond) took my Seismitoad down with it when I knocked it out on Route 124. Nothing warned me, and it's a 'wild' Pokémon, so no real choice. Not a bug, but a surprise worth knowing about.
 
 ## Ideas (0)
 
@@ -68,13 +74,16 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:24 GraniteCave_1F**: Pokédex INFO page (Surskit): it reads clearly, but the 'Weak to' row is tiny and crammed at the bottom edge beside the text box, and the type badges and weakness icons use different styles. Change: give 'Weak to' its own labelled row with the type badges at the same size as the BUG/WATER badges.
 - **9:40 SootopolisCity_Gym_1F**: Start menu: the cursor remembers its place and OPTION sits right under SAVE, so a player who presses DOWN or A too often drops straight into the Options screen (text speed, sound, battle style) and has to back out with B. The trainer card is reached through the player's name 'Aaa', which is not clear as a menu label. Change: label it 'TRAINER' or 'CARD' and put OPTION at the bottom with a gap above it. The trainer card itself is clear and easy to read.
 
-## Lost, and asked for help (17)
+## Lost, and asked for help (22)
 
 ### water-average-0-all54 (8 badges, playing)
 - **2:36 FallarborTown_PokemonCenter_1F**: Two Team Magma grunts at Route 112 (26,30) by the cable car block the road to Lavaridge and say 'until they come back, we're not to let anyone pass', and the game says to come back after Team Magma at Meteor Falls. Which story step lets us pass, and where is Meteor Falls from here?
 - **3:51 PetalburgCity_PokemonCenter_1F**: Norman's Petalburg Gym: his Slaking (L34) and Kecleon, Linoone, Vigoroth, Spinda beat my all-water team of L33-34. How strong should my team be, and is there a better Pokémon of my type to catch first?
 - **9:03 Underwater_SeafloorCavern**: In Seafloor Cavern, the only way forward is blocked by the Team Aqua submarine (SUBMARINE EXPLORER 1); the quest says Team Aqua went under the sea. What do I do next?
 - **9:31 SootopolisCity**: Quest says find Wallace in the Cave of Origin after weather went mad, but go says no way to Cave of Origin from Sootopolis City on foot or Surf; unclear which dive/route leads there.
+- **10:44 EverGrandeCity**: Victory Road is closed: I must face three Hoenn legendary Pokémon first, and I can't tell from the quest log where they are or how to reach them.
+- **11:11 Route114_FossilManiacsTunnel**: Weather Institute says a drought on Route 114 means look for a cave mouth near Route 114, but I can't find the cave entrance on Route 114 (the north opening at its top is unreachable).
+- **11:21 MeteorFalls_1F_2R**: Weather Institute scientist says a drought on Route 114 means a legendary is near; a cave mouth near Route 114 (Meteor Falls?) but I can't find the legendary Pokemon inside Meteor Falls yet. Where is it?
 
 ### water-average-1-all54 (7 badges, playing)
 - **0:44 Route104_MrBrineysHouse**: Next says Brawly's gym is in Dewford Town, but the road there is blocked by water (needs Surf, badge 5), and Mr. Briney's boat is not at his house on Route 104. How do I get to Dewford from Rustboro after the Stone Badge?
@@ -82,6 +91,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:58 VerdanturfTown_PokemonCenter_1F**: Lavaridge is blocked by two Magma grunts at Route 112 (26,30) before the cable car, and the game says to come back after Team Magma at Meteor Falls. Where is the story event at Meteor Falls and how do I trigger it while Fortree needs Surf?
 - **4:49 PetalburgCity_Gym**: Petalburg Gym (Norman): inside the gym map there is no walkable way from the entrance to Norman or to the trainers PARKER, ALEXIA, GEORGE, JODY, BERKE; the tool says a story event or obstacle blocks the road.
 - **8:52 Underwater_SeafloorCavern**: Seafloor Cavern under Route 128 is a tiny dead end: only the submarine (shown as rival brendan objects) and no Archie. Where does the Team Aqua story continue (Archie, Kyogre)?
+- **10:06 SeafloorCavern_Room1**: Sky Pillar third trial: the state says the Greninja guardian is waiting in SeafloorCavern_Entrance, but no Greninja is visible there or on the nearby routes, and the wild Golisopod in the cave is not a guardian.
 
 ### water-average-2-all54 (8 badges, playing)
 - **1:35 SlateportCity**: Captain Stern is not in Stern's Shipyard in Slateport (Dock says he went off somewhere). Where is Capt. Stern to deliver the Devon Goods?
@@ -92,4 +102,5 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:41 SootopolisCity_PokemonCenter_1F**: Where are the three Hoenn legendary Pokémon (LEGENDS entry) that Juan says must be faced before Victory Road opens, and how do I reach them from Sootopolis City?
 - **9:46 SootopolisCity_PokemonCenter_1F**: After 8 badges, Next says Victory Road opens only after facing 3 legendary Pokemon and beating 4 Gym Leaders again. Where are the legendaries (LEGENDS entry) and is there a better order to do this?
 - **10:12 MauvilleCity_PokemonCenter_1F**: Legendary encounter after Archie in Marine Cave: which legend is next, and where are the other two legends (Terra Cave / Sky Pillar / Weather Institute) for Victory Road
+- **11:03 MauvilleCity_PokemonCenter_1F**: Where is the TOTEM DEN and its mentor, who takes the Gym Leader vouch item from Wattson, so the Victory Road can open?
 

@@ -2,3 +2,6 @@
 - [3:51, 4 badges, PetalburgCity_PokemonCenter_1F] Norman's Petalburg Gym: his Slaking (L34) and Kecleon, Linoone, Vigoroth, Spinda beat my all-water team of L33-34. How strong should my team be, and is there a better Pokémon of my type to catch first?
 - [9:03, 7 badges, Underwater_SeafloorCavern] In Seafloor Cavern, the only way forward is blocked by the Team Aqua submarine (SUBMARINE EXPLORER 1); the quest says Team Aqua went under the sea. What do I do next?
 - [9:31, 7 badges, SootopolisCity] Quest says find Wallace in the Cave of Origin after weather went mad, but go says no way to Cave of Origin from Sootopolis City on foot or Surf; unclear which dive/route leads there.
+- [10:44, 8 badges, EverGrandeCity] Victory Road is closed: I must face three Hoenn legendary Pokémon first, and I can't tell from the quest log where they are or how to reach them.
+- [11:11, 8 badges, Route114_FossilManiacsTunnel] Weather Institute says a drought on Route 114 means look for a cave mouth near Route 114, but I can't find the cave entrance on Route 114 (the north opening at its top is unreachable).
+- [11:21, 8 badges, MeteorFalls_1F_2R] Weather Institute scientist says a drought on Route 114 means a legendary is near; a cave mouth near Route 114 (Meteor Falls?) but I can't find the legendary Pokemon inside Meteor Falls yet. Where is it?

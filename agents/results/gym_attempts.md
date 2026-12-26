@@ -15,6 +15,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 1 | 2.0 | -0.3 | 13.3 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 2.0 | 11.3 |
 | JUAN | 2 | 1 | 1.5 | 2.0 | 19.5 |
+| FLANNERY rematch | 1 | 1 | 1.0 | 6.0 | 13.0 |
+| WATTSON rematch | 1 | 0 | 4.0 | 8.0 | 0.0 |
+| NORMAN rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
+| ROXANNE rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
+| BRAWLY rematch | 1 | 1 | 1.0 | 10.0 | 0.0 |
 
 ## water-average-0-all54
 
@@ -129,3 +134,27 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 2: won** (+1 above; before: 0 wild, 0 trainers, 1 min)
   - MASQUERAIN:58 PELIPPER:55 SWAMPERT:59 POLIWHIRL:54 SEISMITOAD:57 GRENINJA:53
   - against LANTURN:55 MANTINE:55 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **FLANNERY rematch, try 1: won** (+6 above; before: 13 wild, 10 trainers, 59 min)
+  - GRENINJA:60 PELIPPER:62 SWAMPERT:64 POLIWHIRL:60 MASQUERAIN:64 SEISMITOAD:62
+  - against MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WATTSON rematch, try 1: lost** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - SEISMITOAD:63 PELIPPER:62 SWAMPERT:65 POLIWHIRL:61 MASQUERAIN:64 GRENINJA:60
+  - against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **WATTSON rematch, try 2: lost** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - SWAMPERT:65 PELIPPER:63 SEISMITOAD:63 POLIWHIRL:61 MASQUERAIN:65 GRENINJA:60
+  - against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **WATTSON rematch, try 3: lost** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - SEISMITOAD:63 PELIPPER:63 SWAMPERT:65 POLIWHIRL:61 MASQUERAIN:65 GRENINJA:61
+  - against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **WATTSON rematch, try 4: won** (+8 above; before: 0 wild, 0 trainers, 2 min)
+  - SEISMITOAD:64 PELIPPER:64 SWAMPERT:66 POLIWHIRL:62 MASQUERAIN:66 GRENINJA:61
+  - against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **NORMAN rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 2 min)
+  - SEISMITOAD:64 PELIPPER:64 SWAMPERT:66 POLIWHIRL:62 MASQUERAIN:66 GRENINJA:62
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **ROXANNE rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 2 min)
+  - GRENINJA:62 PELIPPER:65 SWAMPERT:67 POLIWHIRL:63 MASQUERAIN:67 SEISMITOAD:65
+  - against CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 2 min)
+  - SEISMITOAD:65 PELIPPER:65 SWAMPERT:68 POLIWHIRL:63 MASQUERAIN:67 GRENINJA:63
+  - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
