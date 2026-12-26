@@ -64,7 +64,7 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 - **Three trials** (Badges 3, 5, 7): guardian, relic, Master Ball. A guardian meets the player at the party's average level (25, 36 or
   46 at least) with perfect IVs, and joins like that (it joins the party, so no high fixed level). Its aura counts only in the
   battle: +1 to +2 a stat at the first trial, +2 to +3 at the second and third (1 or 2 hits felled them before).
-- **Quest log** (SELECT on the start menu): Next Step, the mentor, the trials, rewards to collect, side quests. One full page
+- **Quest log** (SELECT on the start menu): Next Step, the mentor, the trials, rewards to collect, side quests (after Badge 8, Legends right under Next Step). One full page
   (`app/src/monotype/quest_log.c`): the list with NEW, REWARD and DONE marks, the text of the chosen quest below. A trial's entry says where on the route or in the town its guardian stands, and inside the League Next
   Step names the next opponent and counts the Elite Four beaten.
 - **Bag:** the Items pocket has 43 slots (30 before). They took the unused room after the bag in the save, so nothing else moved;

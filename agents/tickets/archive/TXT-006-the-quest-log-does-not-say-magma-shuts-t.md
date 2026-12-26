@@ -2,7 +2,7 @@
 id: TXT-006
 team: text
 title: The quest log does not say Magma shuts the road to Lavaridge
-status: building
+status: done
 needs_owner: no
 size: small
 seen: 52
@@ -23,3 +23,9 @@ badges == 3, before FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY:
 Then check agents/mcp/play/story.py still reads the lines.
 
 ## Log
+
+- Built, as proposed: "TEAM MAGMA shuts the road to LAVARIDGE. Follow their crew: through FIERY PATH to FALLARBOR TOWN,
+  then METEOR FALLS on ROUTE 114." and, after Meteor Falls, "TEAM MAGMA is on MT. CHIMNEY. Ride the CABLE CAR on ROUTE 112
+  and stop them. LAVARIDGE TOWN lies below."
+- Check: unit test "the next step names the place and the way...".
+- Run for the batch TXT-005 to 011: `make check` (5746 passed of 6184, no FAILED), `smoke.py` 55/55, `story_check.py FIRE WATER GRASS` 3/3 clean, pictures looked at.

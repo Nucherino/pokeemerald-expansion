@@ -2,18 +2,6 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Building (7)
-
-| Ticket | Team | Title | Seen | Size | Owner |
-|---|---|---|---|---|---|
-| [TXT-005](TXT-005-the-quest-log-points-to-legends-which-is.md) | text | The quest log points to LEGENDS, which is off the screen | 52 | small |  |
-| [TXT-006](TXT-006-the-quest-log-does-not-say-magma-shuts-t.md) | text | The quest log does not say Magma shuts the road to Lavaridge | 52 | small |  |
-| [TXT-007](TXT-007-dock-does-not-say-capt-stern-is-at-the-m.md) | text | Dock does not say Capt. Stern is at the Museum | 34 | small |  |
-| [TXT-008](TXT-008-after-sky-pillar-the-log-does-not-say-wh.md) | text | After Sky Pillar the log does not say where to go or stand | 27 | small |  |
-| [TXT-009](TXT-009-nothing-says-why-mr-briney-s-cottage-is.md) | text | Nothing says why Mr. Briney's cottage is empty | 20 | small |  |
-| [TXT-010](TXT-010-next-step-does-not-say-how-the-magma-hid.md) | text | Next Step does not say how the Magma hideout on Jagged Pass opens | 19 | small |  |
-| [TXT-011](TXT-011-petalburg-gym-s-locked-doors-do-not-say.md) | text | Petalburg Gym's locked doors do not say what opens them | 18 | small |  |
-
 ## Open (51)
 
 | Ticket | Team | Title | Seen | Size | Owner |
@@ -70,10 +58,17 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-052](TLS-052-hints-the-wailmer-line-sends-players-to.md) | tools | Hints: the Wailmer line sends players to the hideout too early; state never says the quest log has a LEGENDS entry | 1 | small |  |
 | [UI-016](UI-016-steven-s-battle-a-stray-outlined-box-in.md) | ui | Steven's battle: a stray outlined box in the party screen's empty slot | 1 | small |  |
 
-## Done (70)
+## Done (77)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
+| [TXT-005](archive/TXT-005-the-quest-log-points-to-legends-which-is.md) | text | The quest log points to LEGENDS, which is off the screen | 52 | small |  |
+| [TXT-006](archive/TXT-006-the-quest-log-does-not-say-magma-shuts-t.md) | text | The quest log does not say Magma shuts the road to Lavaridge | 52 | small |  |
+| [TXT-007](archive/TXT-007-dock-does-not-say-capt-stern-is-at-the-m.md) | text | Dock does not say Capt. Stern is at the Museum | 34 | small |  |
+| [TXT-008](archive/TXT-008-after-sky-pillar-the-log-does-not-say-wh.md) | text | After Sky Pillar the log does not say where to go or stand | 27 | small |  |
+| [TXT-009](archive/TXT-009-nothing-says-why-mr-briney-s-cottage-is.md) | text | Nothing says why Mr. Briney's cottage is empty | 20 | small |  |
+| [TXT-010](archive/TXT-010-next-step-does-not-say-how-the-magma-hid.md) | text | Next Step does not say how the Magma hideout on Jagged Pass opens | 19 | small |  |
+| [TXT-011](archive/TXT-011-petalburg-gym-s-locked-doors-do-not-say.md) | text | Petalburg Gym's locked doors do not say what opens them | 18 | small |  |
 | [UI-001](archive/UI-001-show-exp-and-the-held-item-in-the-party.md) | ui | Show EXP and the held item in the party | 14 | normal | **yes** |
 | [ANI-016](archive/ANI-016-moonblast-the-screen-is-blank-pale-blue.md) | animation | Moonblast: the screen is blank pale blue for 40 frames over the hit | 10 | normal |  |
 | [UI-002](archive/UI-002-show-who-can-learn-a-tm-and-its-type-in.md) | ui | Show who can learn a TM, and its type, in the Bag | 10 | normal | **yes** |

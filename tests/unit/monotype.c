@@ -1255,6 +1255,84 @@ TEST("Monotype: Prof. Birch and the quest log give the same count of kinds caugh
     EXPECT(TextContains(gStringVar4, COMPOUND_STRING("reward for 25 kinds")));
 }
 
+static bool32 NextStepSays(const u8 *words)
+{
+    BufferMonotypeQuestEntry(QUEST_STORY);
+    return TextContains(gStringVar4, words) && TextFits(gStringVar4);
+}
+
+static void SetBadges(u32 count)
+{
+    for (u32 i = 0; i < NUM_BADGES; i++)
+    {
+        if (i < count)
+            FlagSet(FLAG_BADGE01_GET + i);
+        else
+            FlagClear(FLAG_BADGE01_GET + i);
+    }
+}
+
+// The stretches where the playtests of Dec 26 lost their way (tickets TXT-006 to TXT-010).
+TEST("Monotype: the next step names the place and the way, at the points of the story where players got lost")
+{
+    static const u16 flags[] = {FLAG_DEVON_GOODS_STOLEN, FLAG_RECOVERED_DEVON_GOODS, FLAG_RECEIVED_POKENAV, FLAG_VISITED_DEWFORD_TOWN,
+                                FLAG_DELIVERED_STEVEN_LETTER, FLAG_DOCK_REJECTED_DEVON_GOODS, FLAG_DELIVERED_DEVON_GOODS,
+                                FLAG_MET_ARCHIE_METEOR_FALLS, FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY, FLAG_RECEIVED_RED_OR_BLUE_ORB,
+                                FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT, FLAG_RECEIVED_HM_DIVE, FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN,
+                                FLAG_WALLACE_GOES_TO_SKY_PILLAR, FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE};
+
+    for (u32 i = 0; i < ARRAY_COUNT(flags); i++)
+        FlagClear(flags[i]);
+    VarSet(VAR_MONOTYPE, TYPE_FIRE);
+    VarSet(VAR_PETALBURG_CITY_STATE, 2);
+    VarSet(VAR_SKY_PILLAR_STATE, 0);
+    VarSet(VAR_SOOTOPOLIS_CITY_STATE, 0);
+    FlagSet(FLAG_SYS_POKEDEX_GET);
+    FlagClear(FLAG_SYS_GAME_CLEAR);
+    FlagClear(FLAG_LEAGUE_GATE_OPEN);
+
+    // Badge 1: the errand that brings MR. BRINEY home, then his boat.
+    SetBadges(1);
+    EXPECT(NextStepSays(COMPOUND_STRING("Walk by ROXANNE's GYM")));
+    FlagSet(FLAG_DEVON_GOODS_STOLEN);
+    EXPECT(NextStepSays(COMPOUND_STRING("Chase the thief")));
+    FlagClear(FLAG_DEVON_GOODS_STOLEN);
+    FlagSet(FLAG_RECOVERED_DEVON_GOODS);
+    EXPECT(NextStepSays(COMPOUND_STRING("Take DEVON's GOODS")));
+    FlagSet(FLAG_RECEIVED_POKENAV);
+    EXPECT(NextStepSays(COMPOUND_STRING("MR. BRINEY will sail you")));
+    FlagSet(FLAG_VISITED_DEWFORD_TOWN);
+    EXPECT(NextStepSays(COMPOUND_STRING("Earn your second BADGE")));
+
+    SetBadges(2);
+    FlagSet(FLAG_DELIVERED_STEVEN_LETTER);
+    FlagSet(FLAG_DOCK_REJECTED_DEVON_GOODS);
+    EXPECT(NextStepSays(COMPOUND_STRING("CAPT. STERN is upstairs")));
+
+    SetBadges(3);
+    EXPECT(NextStepSays(COMPOUND_STRING("shuts the road")));
+    FlagSet(FLAG_MET_ARCHIE_METEOR_FALLS);
+    EXPECT(NextStepSays(COMPOUND_STRING("CABLE CAR on ROUTE 112")));
+
+    SetBadges(6);
+    FlagSet(FLAG_RECEIVED_RED_OR_BLUE_ORB);
+    EXPECT(NextStepSays(COMPOUND_STRING("MAGMA EMBLEM")));
+
+    // The summit sets both variables: the clash is still to be ended in the city.
+    SetBadges(7);
+    VarSet(VAR_MOSSDEEP_CITY_STATE, 3);
+    FlagSet(FLAG_RECEIVED_HM_DIVE);
+    FlagSet(FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN);
+    FlagSet(FLAG_WALLACE_GOES_TO_SKY_PILLAR);
+    VarSet(VAR_MONOTYPE_TRIALS, 3);
+    EXPECT(NextStepSays(COMPOUND_STRING("Climb the SKY PILLAR")));
+    VarSet(VAR_SKY_PILLAR_STATE, 1);
+    VarSet(VAR_SOOTOPOLIS_CITY_STATE, 5);
+    EXPECT(NextStepSays(COMPOUND_STRING("The storm is not over")));
+    VarSet(VAR_SKY_PILLAR_STATE, 3);
+    EXPECT(NextStepSays(COMPOUND_STRING("stand by the GYM's")));
+}
+
 // The Champion, the rival in Rustboro and Wally on Victory Road have a line for every type; Gym Leaders pick by matchup.
 TEST("Monotype: a passed trial's message fits the message box, for every type's rewards")
 {

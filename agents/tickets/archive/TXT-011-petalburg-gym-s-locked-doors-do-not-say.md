@@ -2,7 +2,7 @@
 id: TXT-011
 team: text
 title: Petalburg Gym's locked doors do not say what opens them
-status: building
+status: done
 needs_owner: no
 size: small
 seen: 18
@@ -22,3 +22,10 @@ State < 6 (PetalburgCity_Gym_Text_DoorAppearsLocked):
   'This door is locked. Talk to your\nfather first.'
 
 ## Log
+
+- Built, as proposed: the entrance's two doors say "This door is locked. Talk to your father first.", a room's doors (new
+  text and `..._RoomDoorLocked` label) "This door is locked. It opens when you beat this room's TRAINER."
+- Note: the entrance's doors open by themselves at four Badges; talking to Norman before that gets the number of Badges
+  still needed, not an open door.
+- Check: `story_check.py` `petalburg_doors` (scene p).
+- Run for the batch TXT-005 to 011: `make check` (5746 passed of 6184, no FAILED), `smoke.py` 55/55, `story_check.py FIRE WATER GRASS` 3/3 clean, pictures looked at.

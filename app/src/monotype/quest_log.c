@@ -163,6 +163,15 @@ static void SetSeen(u32 quest)
     VarSet(var, VarGet(var) | (1 << (quest % 16)));
 }
 
+// The entry at a place in the page's order: by id (which the "seen" bits keep), but LEGENDS right under Next Step,
+// which sends the player to it (it came below the last row, and 52 playtest games missed it).
+static u32 QuestAtPlace(u32 place)
+{
+    if (place == QUEST_STORY + 1)
+        return QUEST_LEGENDS;
+    return place > QUEST_STORY + 1 && place <= QUEST_LEGENDS ? place - 1 : place;
+}
+
 // Which entries there are, in the order the page lists them. Returns how many are not done.
 static u32 ListEntries(void)
 {
@@ -172,8 +181,10 @@ static u32 ListEntries(void)
     sLog->count = 0;
     for (u32 i = 0; i < ARRAY_COUNT(order); i++)
     {
-        for (u32 quest = 0; quest < QUEST_COUNT; quest++)
+        for (u32 place = 0; place < QUEST_COUNT; place++)
         {
+            u32 quest = QuestAtPlace(place);
+
             if (BufferMonotypeQuestEntry(quest) != order[i])
                 continue;
             sLog->entries[sLog->count] = quest;

@@ -2,7 +2,7 @@
 id: TXT-007
 team: text
 title: Dock does not say Capt. Stern is at the Museum
-status: building
+status: done
 needs_owner: no
 size: small
 seen: 34
@@ -25,3 +25,10 @@ SlateportCity_SternsShipyard_1F_Text_CouldYouFindStern:
 Quest log (mentor.c, after Dock): 'CAPT. STERN is upstairs in SLATEPORT's OCEANIC MUSEUM. Bring him DEVON's GOODS. TEAM AQUA blocks ROUTE 110 until he has them.'
 
 ## Log
+
+- Built, as proposed. Dock, first talk: "CAPT. STERN is at the OCEANIC MUSEUM. He had some work there." / "Could you take
+  that to CAPT. STERN for me?" Later: "DOCK: CAPT. STERN is at the OCEANIC MUSEUM." / "Could you deliver that parcel to him
+  there?" Quest log: "CAPT. STERN is upstairs in SLATEPORT's OCEANIC MUSEUM. Bring him DEVON's GOODS. TEAM AQUA blocks
+  ROUTE 110 until he has them."
+- Checks: unit test (the log), `story_check.py` `dock` (scene p).
+- Run for the batch TXT-005 to 011: `make check` (5746 passed of 6184, no FAILED), `smoke.py` 55/55, `story_check.py FIRE WATER GRASS` 3/3 clean, pictures looked at.

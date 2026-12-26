@@ -2,7 +2,7 @@
 id: TXT-009
 team: text
 title: Nothing says why Mr. Briney's cottage is empty
-status: building
+status: done
 needs_owner: no
 size: small
 seen: 20
@@ -24,3 +24,14 @@ Two new branches in mentor.c, both badges == 1:
 Test both in tests/unit/monotype.c.
 
 ## Log
+
+- Built the two quest-log lines; the trigger is not moved.
+- First line, changed from the proposal: "There is trouble in RUSTBORO CITY. Walk by ROXANNE's GYM before you set off for
+  DEWFORD TOWN." The trigger (x = 23, rows 20-24) is the street just west of the Gym's door: walking "east, toward
+  ROUTE 116" from the Gym or north of the street never crosses it.
+- Second: "MR. BRINEY will sail you to DEWFORD TOWN, where BRAWLY's GYM is. His cottage is on ROUTE 104, by the sea."
+- Unsure: by the map's collision the Gym's door can only be left across the trigger, so a player cannot walk past the
+  theft after Roxanne as the ticket says. Why 20 games found the cottage empty is not explained by it; worth a look at
+  the raw runs (the second line covers those who already had the POKéNAV).
+- Check: unit test.
+- Run for the batch TXT-005 to 011: `make check` (5746 passed of 6184, no FAILED), `smoke.py` 55/55, `story_check.py FIRE WATER GRASS` 3/3 clean, pictures looked at.

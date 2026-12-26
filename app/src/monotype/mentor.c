@@ -546,6 +546,12 @@ u32 BufferMonotypeQuestEntry(u32 quest)
             text = COMPOUND_STRING("TEAM AQUA stole DEVON's GOODS.\nChase the thief east along ROUTE 116.");
         else if (badges == 1 && FlagGet(FLAG_RECOVERED_DEVON_GOODS) && !FlagGet(FLAG_RECEIVED_POKENAV))
             text = COMPOUND_STRING("Take DEVON's GOODS to RUSTBORO CITY.\nMR. STONE of DEVON CORP. knows a\lsailor who goes to DEWFORD TOWN.");
+        // MR. BRINEY is at home only after DEVON's errand, which starts on the street just west of ROXANNE's GYM (players
+        // went to his empty cottage). "Walk by the GYM", not "walk east": the way to ROUTE 116 need not cross that street.
+        else if (badges == 1 && !FlagGet(FLAG_DEVON_GOODS_STOLEN) && !FlagGet(FLAG_RECOVERED_DEVON_GOODS) && !FlagGet(FLAG_RECEIVED_POKENAV))
+            text = COMPOUND_STRING("There is trouble in RUSTBORO CITY.\nWalk by ROXANNE's GYM before you\lset off for DEWFORD TOWN.");
+        else if (badges == 1 && FlagGet(FLAG_RECEIVED_POKENAV) && !FlagGet(FLAG_VISITED_DEWFORD_TOWN))
+            text = COMPOUND_STRING("MR. BRINEY will sail you to DEWFORD\nTOWN, where BRAWLY's GYM is. His\lcottage is on ROUTE 104, by the sea.");
         // Hints, not a walkthrough: agent runs lost hours at Slateport and on the way to Lavaridge.
         else if (badges == 2 && !FlagGet(FLAG_DELIVERED_STEVEN_LETTER))
             // until then MR. BRINEY doesn't sail to SLATEPORT
@@ -554,11 +560,11 @@ u32 BufferMonotypeQuestEntry(u32 quest)
         else if (badges == 2 && !FlagGet(FLAG_DOCK_REJECTED_DEVON_GOODS) && !FlagGet(FLAG_DELIVERED_DEVON_GOODS))
             text = COMPOUND_STRING("DEVON's GOODS are for CAPT. STERN.\nAsk DOCK where he is, in STERN's\lSHIPYARD in SLATEPORT CITY.");
         else if (badges == 2 && !FlagGet(FLAG_DELIVERED_DEVON_GOODS))
-            text = COMPOUND_STRING("CAPT. STERN is in SLATEPORT's\nOCEANIC MUSEUM. Bring him DEVON's\lGOODS. TEAM AQUA blocks ROUTE 110\luntil he has them.");
+            text = COMPOUND_STRING("CAPT. STERN is upstairs in\nSLATEPORT's OCEANIC MUSEUM. Bring\lhim DEVON's GOODS. TEAM AQUA blocks\lROUTE 110 until he has them.");
         else if (badges == 3 && !FlagGet(FLAG_MET_ARCHIE_METEOR_FALLS))
-            text = COMPOUND_STRING("TEAM MAGMA was seen on the roads\nnorth of MAUVILLE CITY.");
+            text = COMPOUND_STRING("TEAM MAGMA shuts the road to\nLAVARIDGE. Follow their crew:\lthrough FIERY PATH to FALLARBOR\lTOWN, then METEOR FALLS on\lROUTE 114.");
         else if (badges == 3 && !FlagGet(FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY))
-            text = COMPOUND_STRING("TEAM MAGMA is up to something on\nMT. CHIMNEY. LAVARIDGE TOWN lies\lbelow it.");
+            text = COMPOUND_STRING("TEAM MAGMA is on MT. CHIMNEY. Ride\nthe CABLE CAR on ROUTE 112 and stop\lthem. LAVARIDGE TOWN lies below.");
         else if (badges == 5 && !FlagGet(FLAG_HIDE_ROUTE_119_TEAM_AQUA))
             // their lookouts hold ROUTE 119's bridge until the INSTITUTE is cleared (a run lost two hours there)
             text = COMPOUND_STRING("TEAM AQUA has taken over the\nWEATHER INSTITUTE on ROUTE 119.");
@@ -568,7 +574,7 @@ u32 BufferMonotypeQuestEntry(u32 quest)
             text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nClimb MT. PYRE, off ROUTE 122, to\lits summit first.");
         // The hideout before the HARBOR: its last floor starts CAPT. STERN's scene (a run waited at the HARBOR for hours).
         else if (badges == 6 && !FlagGet(FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT))
-            text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nTEAM MAGMA hides on JAGGED PASS,\lbelow MT. CHIMNEY. Go there.");
+            text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nRide the CABLE CAR up MT. CHIMNEY\land walk down JAGGED PASS: the\lMAGMA EMBLEM opens TEAM MAGMA's\lhideout.");
         // FLAG_MET_TEAM_AQUA_HARBOR: the scene itself. (Stern's own flag is set only after the hideout: the log never moved on.)
         else if (badges == 6 && !FlagGet(FLAG_MET_TEAM_AQUA_HARBOR))
             text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nCAPT. STERN needs you at the\lHARBOR in SLATEPORT CITY.");
@@ -584,9 +590,13 @@ u32 BufferMonotypeQuestEntry(u32 quest)
             text = COMPOUND_STRING("TEAM AQUA went under the sea. DIVE\non ROUTE 128, south of MOSSDEEP,\lto reach the SEAFLOOR CAVERN.");
         else if (badges == 7 && !FlagGet(FLAG_WALLACE_GOES_TO_SKY_PILLAR))
             text = COMPOUND_STRING("The weather has gone mad. DIVE on\nROUTE 126 into SOOTOPOLIS CITY and\lfind WALLACE in the CAVE OF ORIGIN.");
+        else if (badges == 7 && !FlagGet(FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE) && VarGet(VAR_SKY_PILLAR_STATE) == 1)
+            // The summit's scene ends the climb, but the clash goes on until the player is back in the city. Before the
+            // next line: the summit sets VAR_SOOTOPOLIS_CITY_STATE to 5 too.
+            text = COMPOUND_STRING("The storm is not over. Go back to\nSOOTOPOLIS CITY.");
         else if (badges == 7 && !FlagGet(FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE) && VarGet(VAR_SOOTOPOLIS_CITY_STATE) == 5)
             // the GYM's door opens once both have spoken (nothing in the scene says so)
-            text = COMPOUND_STRING("The sky over SOOTOPOLIS is calm.\nMAXIE and ARCHIE are still in the\lcity. Hear them both out.");
+            text = COMPOUND_STRING("The sky over SOOTOPOLIS is calm.\nMAXIE and ARCHIE stand by the GYM's\ldoor. Talk to them both.");
         else if (badges == 7 && !FlagGet(FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE) && trials < 3 && type != TYPE_NONE)
             // the summit stays silent until the trials are done (Fire 2, Dec 17: two hours at the Gym door with 2 of 3)
         {
@@ -617,7 +627,7 @@ u32 BufferMonotypeQuestEntry(u32 quest)
             // What to do, where to read more, and which Leaders are left (players did not know what came next).
             end = StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("VICTORY ROAD opens once you have\nfaced 3 legendary POKéMON and\lbeaten 4 GYM LEADERS again."));
             if (CountMonotypeSpots() < MONOTYPE_LEAGUE_SPOTS)
-                end = StringExpandPlaceholders(end, COMPOUND_STRING("\lLegends faced: {STR_VAR_2} of 3. The\lentry LEGENDS in this log says where\lthey are."));
+                end = StringExpandPlaceholders(end, COMPOUND_STRING("\lLegends faced: {STR_VAR_2} of 3. Press\lDOWN for LEGENDS: it says where\lthey wait."));
             else
                 end = StringExpandPlaceholders(end, COMPOUND_STRING("\lLegends faced: {STR_VAR_2}. That is enough."));
             if (CountMonotypeGymRematches() < MONOTYPE_LEAGUE_REMATCHES)
@@ -788,7 +798,7 @@ u32 BufferMonotypeQuestEntry(u32 quest)
         }
         // Hints, not a walkthrough, and only for the spots still open.
         ConvertIntToDecimalStringN(gStringVar2, CountMonotypeSpots(), STR_CONV_MODE_LEFT_ALIGN, 1);
-        StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("Legends faced: {STR_VAR_2} of 6. The\nLEAGUE asks for three."));
+        StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("Legends faced: {STR_VAR_2} of 6. Any\nthree will do. Those still waiting:"));
         if (!IsMonotypeSpotCleared(MONOTYPE_SPOT_CAVE_OF_ORIGIN))
             StringAppend(gStringVar4, COMPOUND_STRING("\lOne rests in the CAVE OF ORIGIN in\lSOOTOPOLIS CITY."));
         if (!IsMonotypeSpotCleared(MONOTYPE_SPOT_TERRA_CAVE) || !IsMonotypeSpotCleared(MONOTYPE_SPOT_MARINE_CAVE))
