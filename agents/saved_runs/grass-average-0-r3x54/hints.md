@@ -1,0 +1,1 @@
+- [2:13, 2 badges, MauvilleCity_PokemonCenter_1F] Wally blocks the Mauville gym: his Grass/Ghost Sinistcha one-shots my grass team; how do I beat Wattson's gym as an all-grass team?

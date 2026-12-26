@@ -13,3 +13,19 @@
 - [0:48, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) from Brawly, Dewford. Party: Thwackey L19 (fainted in fight, heal it), Oddish L18. Only 2 Pokémon: need grass catches. Next: Mauville/Wattson, Route 110/111 area; catch grass types on the way (Route 104/110 grass). Gym trainers via go fight automatically.
 - [0:49, 2 badges, Route104] (auto) Caught: ODDISH:15. Party: THWACKEY:20 ODDISH:19 ODDISH:15.
 - [0:52, 2 badges, PetalburgWoods] (auto) Caught: BUDEW:16. Party: THWACKEY:21 ODDISH:20 ODDISH:16 BUDEW:16.
+- [0:56, 2 badges, PetalburgWoods] (auto) Caught: BUDEW:18. Party: THWACKEY:22 ODDISH:20 ODDISH:17 BUDEW:17 BUDEW:18.
+- [0:57, 2 badges, PetalburgWoods] (auto) Caught: ODDISH:18. Party: THWACKEY:22 ODDISH:20 ODDISH:18 BUDEW:18 BUDEW:18 ODDISH:18.
+- [1:02, 2 badges, PetalburgWoods] (auto) Caught: SEEDOT:13. Party: THWACKEY:23 GLOOM:21 ODDISH:18 BUDEW:18 BUDEW:18 ODDISH:18.
+- [1:52, 2 badges, PetalburgCity_Gym] [1:52, 2 badges, PetalburgCity_Gym] Won Taillow in Petalburg Woods; healed. Norman says gym doors open at 4 badges (not 3). Next: Mauville Gym (Wattson, badge 3), then Lavaridge (Flannery). Team: Thwackey L25, Gloom L22, Oddish L20 x2, Budew L21 x2.
+- [1:58, 2 badges, GraniteCave_B2F] (auto) Caught: SERVINE:21. Party: THWACKEY:25 GLOOM:23 GLOOM:21 BUDEW:22 BUDEW:22 GLOOM:21.
+- [2:11, 2 badges, Route110] (auto) Caught: SKIDDO:22. Party: THWACKEY:26 GLOOM:25 GLOOM:24 BUDEW:24 BUDEW:24 GLOOM:23.
+- [2:20, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: SINISTCHA_UNREMARKABLE:21 SKIDDO:21 ROSERADE:23. Party: THWACKEY:27 GLOOM:26 GLOOM:24 BUDEW:25 BUDEW:25 GLOOM:25.
+- [2:20, 2 badges, SlateportCity_PokemonCenter_1F] [2:20, 2 badges, SlateportPokemonCenter] Stern parts delivered (story). Route 110 May rival beaten (got Dowsing Machine). Caught Skiddo (in PC box1). Lost to rival WALLY at Mauville gym door (Sinistcha/Skiddo/Roserade, grass types resist our grass moves). Plan: heal, rematch Wally later; Wattson (electric) should be easy for grass. Party: Thwackey L27, Gloom L26, Gloom L24, Budew L25 x2, Gloom L25.
+- [2:24, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: SINISTCHA_UNREMARKABLE:21 SKIDDO:21 ROSERADE:23. Party: THWACKEY:27 GLOOM:26 GLOOM:25 BUDEW:25 BUDEW:25 GLOOM:25.
+- [2:25, 2 badges, SlateportCity_PokemonCenter_1F] [2:25, 2 badges, SlateportPokemonCenter] Lost whole team to Wally at Mauville gym door (Sinistcha21/Skiddo21/Roserade23) - ran out of healthy mons, Thwackey fainted early. Healed in Slateport. Team: Thwackey L27, Gloom L26, Gloom L25 x2, Budew L25 x2. Plan: grind ~3 levels on Route 110 wild grass, then rematch Wally, then Wattson (electric; grass neutral). Use Acid (poison) vs grass foes.
+- [2:25, 2 badges, Route110] (auto) Caught: FOONGUS:23. Party: THWACKEY:27 GLOOM:26 GLOOM:25 BUDEW:25 BUDEW:25 GLOOM:25.
+- [2:51, 2 badges, Route110] (auto) Caught: STEENEE:23. Party: BUDEW:27 THWACKEY:28 GLOOM:27 BUDEW:26 GLOOM:28 GLOOM:27.
+- [2:55, 2 badges, Route110] (auto) Caught: FOMANTIS:23. Party: THWACKEY:28 BUDEW:27 GLOOM:27 BUDEW:27 GLOOM:28 GLOOM:27.
+- [3:05, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: SINISTCHA_UNREMARKABLE:21 SKIDDO:21 ROSERADE:23. Party: THWACKEY:29 BUDEW:27 GLOOM:27 BUDEW:27 GLOOM:29 GLOOM:27.
+- [3:19, 2 badges, Route117] (auto) Caught: MORELULL:23. Party: GLOOM:28 SERVINE:24 GLOOM:29 GLOOM:28 SKIDDO:24 THWACKEY:29.
+- [3:20, 2 badges, Route117] (auto) Caught: PHANTUMP:23. Party: GLOOM:28 SERVINE:24 GLOOM:29 GLOOM:28 SKIDDO:24 THWACKEY:29.
