@@ -4,3 +4,4 @@
 - [10:48, 7 badges, SootopolisCity] In Sootopolis City, Archie and Maxie stand in front of the Gym door (31,32) and repeat the Kyogre/Groudon lines whenever talked to; the Gym cannot be entered and the scene does not move on.
 - [11:39, 8 badges, SootopolisCity_Gym_1F] Victory Road needs 3 legendary Pokemon faced before it opens; the state says 'Legends faced: 0 of 3' and points to a LEGENDS entry in the log, but I don't know where the legendaries are or which ones count.
 - [11:47, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokémon faced and 4 gym leaders rematched; I don't know where the legendary Pokémon are in this hack or how to find them.
+- [12:38, 8 badges, MauvilleCity_PokemonCenter_1F] Where are the legendary Pokemon for the Victory Road requirement (need 3 legends faced, only 1 counted so far)? The state line says "The entry LEGENDS in this log says where they are" but I cannot see such a log.

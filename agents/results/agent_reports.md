@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 00:54
+# Agent reports, Dec 26 01:09
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -74,7 +74,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:16 FortreeCity_Gym**: Bag screen (START > BAG): the pocket tabs across the top are small unlabelled icons, so you must move the cursor across them to learn which pocket is Items, Balls, TMs or Key Items. Change: show the pocket name under or beside the selected tab (e.g. "ITEMS", "BALLS", "TMs & HMs", "KEY ITEMS"). Otherwise the list, the item count and the description box read clearly.
 - **10:17 MossdeepCity_StevensHouse**: Double-battle party pick before a Steven fight: the 'Choose a POKéMON' screen is unclear. After picking the first Pokémon, the cursor/selection did not visibly move where expected, and the confirm step is only hinted (A on CONFIRM at the bottom bar); the prompt text does not say which button confirms. Clearer: show 'A: select B: cancel START: confirm' on screen, and mark the chosen Pokémon with a number.
 
-## Lost, and asked for help (19)
+## Lost, and asked for help (22)
 
 ### poison-average-0-all54 (8 badges, done)
 - **6:50 Route134**: Next says CAPT. STERN needs me at the HARBOR in SLATEPORT CITY, but I can't find him in Slateport or the Shipyard (only a scientist and a sailor talk); where exactly is the harbor and how do I get the sea route to Mossdeep?
@@ -91,6 +91,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:48 SootopolisCity**: In Sootopolis City, Archie and Maxie stand in front of the Gym door (31,32) and repeat the Kyogre/Groudon lines whenever talked to; the Gym cannot be entered and the scene does not move on.
 - **11:39 SootopolisCity_Gym_1F**: Victory Road needs 3 legendary Pokemon faced before it opens; the state says 'Legends faced: 0 of 3' and points to a LEGENDS entry in the log, but I don't know where the legendaries are or which ones count.
 - **11:47 SootopolisCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokémon faced and 4 gym leaders rematched; I don't know where the legendary Pokémon are in this hack or how to find them.
+- **12:38 MauvilleCity_PokemonCenter_1F**: Where are the legendary Pokemon for the Victory Road requirement (need 3 legends faced, only 1 counted so far)? The state line says "The entry LEGENDS in this log says where they are" but I cannot see such a log.
+- **13:00 NewMauville_Inside**: Got BASEMENT_KEY from Wattson; where is the locked basement door in New Mauville (entered by surfing from Route 110), and where is the third legendary Pokémon for Victory Road?
+- **13:20 Route119_WeatherInstitute_2F**: WeatherScientist upstairs at Route119 Weather Institute only says the rain on Route 125 is recorded and cuts off mid-sentence; how do I ask him for a storm? Underwater_MarineCave behind the Route 125 dive spot is a 3-tile dead end.
 
 ### poison-average-2-all54 (7 badges, playing)
 - **1:56 Route116**: After Roxanne (badge 1), the story says chase the Team Aqua thief east along Route 116. The Rusturf Tunnel's east part is walled off by breakable rocks (Rock Smash needed) and the east door (65,10) says Cut/field move needed; I can't find the way to Verdanturf.
