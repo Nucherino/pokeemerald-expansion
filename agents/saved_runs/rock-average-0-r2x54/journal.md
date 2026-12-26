@@ -9,3 +9,23 @@
 - [0:38, 1 badges, RustboroCity_Gym] Stone Badge (Roxanne) earned, 1/8. Team: Roggenrola L15, Nacli L15, Geodude L14. Money ~5000. Next: catch more rock types (only 3 in party), then Dewford gym (Brawly).
 - [1:01, 1 badges, Route116] Resumed at Route116 (0,12), 1 badge, play time 1:01. Team: Roggenrola L17, Nacli L17, Geodude L17, all rock types. Story: Team Aqua stole Devon's goods; chasing east on Route 116. Only 3 Pokemon, room for more rock catches.
 - [1:16, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GEODUDE:19 ROGGENROLA:19 NACLI:18. Theirs: TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GEODUDE:19 ROGGENROLA:19 NACLI:19. Theirs: TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18.
+- [1:18, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18. Party: GEODUDE:19 ROGGENROLA:19 NACLI:19.
+- [1:50, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: GEODUDE:24 NACLI:23 ROGGENROLA:23. Theirs: TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18.
+- [1:51, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:51, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GEODUDE:24 NACLI:23 ROGGENROLA:23.
+- [1:52, 2 badges, DewfordTown_Gym] Beat Brawly (Dewford) for Knuckle Badge, 2/8, after training to L23-24 on Route 104 (wild there Lv16 now, too weak). Lesson: Brawly's all-Fighting team is 2x on Rock; first try at L19 lost in 2 turns. Team: Geodude L24, Nacli L23, Roggenrola L23. Next: Mauville/Gym 3 (Wattson) or Lavaridge Gym (Flannery) by route.
+- [1:58, 2 badges, DewfordTown_PokemonCenter_1F] Resumed in GraniteCave_1F, 2 badges, play 1:57. Nacli evolved to Naclstack (learned Salt Cure, replaced Headbutt). Healed in Dewford. Next: Devon's goods to Captain Stern at Slateport shipyard, then Mauville / Gym 3.
+- [2:24, 2 badges, MauvilleCity_PokemonCenter_1F] Resumed at Mauville Gym entrance, 2 badges, play 2:23. Team: Graveler L27, Roggenrola L26, Naclstack L27 (all rock). Next: Wattson (electric) for Dynamo Badge. Graveler Bulldoze/Mud Slap are the ground hits.
+- [2:24, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GRAVELER:27 ROGGENROLA:26 NACLSTACK:27. Theirs: VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23.
+- [2:25, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:25, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GRAVELER:28 ROGGENROLA:26 NACLSTACK:27.
+- [2:26, 3 badges, MauvilleCity_Gym] Beat Wattson (Mauville) for Dynamo Badge, 3/8, auto, won in 5 turns with Graveler L27 / Naclstack / Roggenrola. Got TM41 Volt Switch. Next: Gym 4 Flannery (Lavaridge) or Norman... check todo.
+- [2:55, 3 badges, Route112] (auto) Caught: PANSEAR:28. Party: NACLSTACK:30 ROGGENROLA:28 GRAVELER:32.
+- [3:16, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GRAVELER:34 NACLSTACK:31 ROGGENROLA:30. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:18, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:18, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GRAVELER:34 NACLSTACK:32 ROGGENROLA:31.
+- [3:19, 4 badges, LavaridgeTown_Gym_1F] Beat Flannery (Lavaridge) for Heat Badge, 4/8, auto, 10 turns, Graveler fainted at end. Got TM99 Overheat. Team Magma/Maxie beaten on Mt Chimney. Team: Graveler L34, Naclstack L31, Roggenrola L30. Still only 3 Pokemon, need more rock catches (Geodude/Aron/Onix/Nosepass/Carbink-if-rock). Next: Norman (Petalburg) gym 5.
+- [3:33, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GRAVELER:36 NACLSTACK:33 ROGGENROLA:33. Theirs: GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35.
+- [3:35, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35. Party: GRAVELER:36 NACLSTACK:33 ROGGENROLA:33.
+- [3:36, 4 badges, PetalburgCity_PokemonCenter_1F] LOST to Norman (Petalburg gym, Badge 5) at L36 Graveler/L33/L33: Girafarig, Bibarel, Kecleon, Linoone, Slaking L35. All-rock team has no super-effective hits on Normal; Slaking tanky. Plan: catch more rock types (Geodude/Aron/Onix from Granite Cave) and level up, then rematch. Team: Graveler L36, Naclstack L33, Roggenrola L33.

@@ -21,3 +21,14 @@
 - [1:29, 2 badges, GraniteCave_1F] (auto) Caught: KLAWF:16. Party: ROCKRUFF:19 ROGGENROLA:19 ROGGENROLA:18 GEODUDE:18 GEODUDE:19 GEODUDE:20.
 - [1:32, 2 badges, GraniteCave_B1F] (auto) Caught: GEODUDE:16. Party: ROCKRUFF:19 ROGGENROLA:20 ROGGENROLA:19 GEODUDE:19 GEODUDE:19 GEODUDE:20.
 - [1:33, 2 badges, GraniteCave_B1F] (auto) Caught: BONSLY:16. Party: GEODUDE:21 ROGGENROLA:20 ROGGENROLA:19 GEODUDE:19 GEODUDE:20 ROCKRUFF:19.
+- [1:57, 2 badges, Route110] (auto) Caught: GEODUDE_ALOLA:21. Party: GRAVELER:25 ROGGENROLA:24 ROGGENROLA:24 GEODUDE:23 GEODUDE:23 ROCKRUFF:22.
+- [2:04, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GRAVELER:26 ROGGENROLA:25 ROGGENROLA:25 GEODUDE:24 GEODUDE:24 ROCKRUFF:24. Theirs: VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23.
+- [2:05, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:05, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GRAVELER:27 ROGGENROLA:25 ROGGENROLA:26 GRAVELER:25 GRAVELER:25 LYCANROC_MIDDAY:25.
+- [2:07, 3 badges, MauvilleCity_Gym] [2:05, 3 badges, MauvilleCity_Gym] Won DYNAMO BADGE (Wattson) with auto. Team: Graveler x3 (L27, L25, L25), Roggenrola L25/26, Lycanroc L25. Geodude Alola (L21) in PC box BOX1. Got EXP_SHARE, DOWSING_MACHINE, TM41 Volt Switch. Next: Route 111 / Fortree / Ever Grande route; Rock types weak to Water/Grass/Fighting/Ground—watch Roxanne (Rock), Flannery (Fire).
+- [2:40, 3 badges, MeteorFalls_1F_1R] (auto) Caught: SHIELDON:25. Party: LYCANROC_MIDDAY:28 ROGGENROLA:27 GRAVELER:28 GRAVELER:28 ROGGENROLA:28 GRAVELER:29.
+- [2:42, 3 badges, FallarborTown_PokemonCenter_1F] [2:42, 3 badges, MeteorFalls] Resumed run from notes. Team: Lycanroc L28, Roggenrola L27, Graveler x3 (L28-29), healing before Route 112 / Team Magma on Mt. Chimney.
+- [2:49, 3 badges, Route113] Lesson: Carbink (Rock/Fairy here, wild on Route 113) fainted before I had balls; I had 1 Poke Ball. Buy 10+ balls before wild catches. Carbink is ROCK for monotype so catchable.
+- [2:51, 3 badges, Route113] (auto) Caught: OMANYTE:26. Party: LYCANROC_MIDDAY:29 ROGGENROLA:28 GRAVELER:29 GRAVELER:28 ROGGENROLA:29 GRAVELER:30.
+- [2:52, 3 badges, Route113] (auto) Caught: SOLROCK:26. Party: LYCANROC_MIDDAY:29 ROGGENROLA:28 GRAVELER:29 GRAVELER:28 ROGGENROLA:29 GRAVELER:30.
+- [3:00, 3 badges, Route113] (auto) Caught: CARBINK:26. Party: GRAVELER:30 ROGGENROLA:29 GRAVELER:29 GRAVELER:29 ROGGENROLA:29 LYCANROC_MIDDAY:29.

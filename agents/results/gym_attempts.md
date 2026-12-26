@@ -8,7 +8,10 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
 | ROXANNE | 3 | 3 | 1.0 | 0.7 | 10.0 |
-| BRAWLY | 3 | 2 | 1.0 | 0.5 | 5.0 |
+| BRAWLY | 3 | 2 | 1.3 | 2.3 | 21.7 |
+| WATTSON | 3 | 3 | 1.0 | 3.0 | 4.7 |
+| FLANNERY | 3 | 3 | 1.0 | -0.3 | 9.0 |
+| NORMAN | 1 | 0 | - | - | - |
 
 ## rock-average-0-r2x54
 
@@ -18,6 +21,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: lost** (+1 above; before: 2 wild, 13 trainers, 39 min)
   - GEODUDE:19 ROGGENROLA:19 NACLI:19
   - against TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18
+- **BRAWLY, try 2: won** (+6 above; before: 53 wild, 0 trainers, 32 min)
+  - GEODUDE:24 NACLI:23 ROGGENROLA:23
+  - against TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+4 above; before: 2 wild, 17 trainers, 32 min)
+  - GRAVELER:27 ROGGENROLA:26 NACLSTACK:27
+  - against VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23
+- **FLANNERY, try 1: won** (+1 above; before: 3 wild, 31 trainers, 49 min)
+  - GRAVELER:34 NACLSTACK:31 ROGGENROLA:30
+  - against VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: lost** (+1 above; before: 1 wild, 9 trainers, 15 min)
+  - GRAVELER:36 NACLSTACK:33 ROGGENROLA:33
+  - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
 
 ## rock-average-1-r2x54
 
@@ -27,6 +42,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+1 above; before: 9 wild, 15 trainers, 43 min)
   - ROCKRUFF:17 ROGGENROLA:18 ROGGENROLA:16 GEODUDE:16 GEODUDE:17 GEODUDE:19
   - against TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+3 above; before: 10 wild, 16 trainers, 37 min)
+  - GRAVELER:26 ROGGENROLA:25 ROGGENROLA:25 GEODUDE:24 GEODUDE:24 ROCKRUFF:24
+  - against VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23
+- **FLANNERY, try 1: won** (-1 above; before: 10 wild, 32 trainers, 71 min)
+  - GRAVELER:32 ROGGENROLA:31 GRAVELER:31 GRAVELER:30 ROGGENROLA:31 LYCANROC_MIDDAY:31
+  - against VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33
 
 ## rock-average-2-r2x54
 
@@ -36,3 +57,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+0 above; before: 1 wild, 13 trainers, 27 min)
   - AERODACTYL:16 GEODUDE:18 CRANIDOS:15 ROGGENROLA:18 GEODUDE:17
   - against TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+2 above; before: 2 wild, 17 trainers, 31 min)
+  - AERODACTYL:25 GRAVELER:25 CRANIDOS:21 BOLDORE:25 GRAVELER:25
+  - against VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23
+- **FLANNERY, try 1: won** (-1 above; before: 14 wild, 37 trainers, 90 min)
+  - BINACLE:28 GRAVELER:31 CRANIDOS:28 AERODACTYL:31 GRAVELER:32 BOLDORE:32
+  - against VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33

@@ -1,0 +1,1 @@
+noway 7675 MauvilleCity_PokemonCenter_1F {'index': 0, 'local': 255, 'x': 7, 'y': 4, 'elevation': 3, 'facing': 2, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='Lavaridge Town' target=('maps', {'LavaridgeTown'}, 'Lavaridge Town') party=[('GRAVELER', 70), ('ROGGENROLA', 66), ('ROGGENROLA', 72), ('GRAVELER', 66), ('GRAVELER', 69), ('LYCANROC_MIDDAY', 77)]
