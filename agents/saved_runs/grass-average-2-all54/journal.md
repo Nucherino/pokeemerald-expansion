@@ -76,3 +76,8 @@
 - [7:38, 6 badges, LavaridgeTown_PokemonCenter_1F] Took over at 7:37 (state: MtChimney, badges 6). Healed at Lavaridge PC. Next: Jagged Pass (Team Magma hideout), then Mossdeep via Surf. Breloom was at 4 HP before heal.
 - [7:56, 6 badges, LavaridgeTown_PokemonCenter_1F] 7:56 Beat Team Magma hideout (Tabitha, Maxie) on Jagged Pass; Maxie fight via auto left whole team fainted (19 turns) - heal before bosses. Healed at Lavaridge. Next: Captain Stern at Slateport harbor (ship to Mossdeep).
 - [7:59, 6 badges, Route110] (auto) Caught: GOGOAT:42. Party: NUZLEAF:45 GLOOM:49 ROSELIA:48 RILLABOOM:49 BRELOOM:46 LURANTIS:40.
+- [8:23, 6 badges, AquaHideout_B2F] Took over at AquaHideout_B2F, badges 6, play 8:23. Rillaboom 39/184 and Lurantis 38/120 are low. Next: Captain Stern / Mossdeep (Surf), 7th badge at Mossdeep twins gym.
+- [8:44, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: LURANTIS:44 GLOOM:50 ROSELIA:50 RILLABOOM:52 BRELOOM:49 NUZLEAF:49. Theirs: CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51.
+- [8:47, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [8:47, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: LURANTIS:44 GLOOM:50 ROSELIA:51 RILLABOOM:53 BRELOOM:50 NUZLEAF:50.
+- [8:48, 7 badges, MossdeepCity_PokemonCenter_1F] 7 badges: MIND badge won vs Tate&Liza (Mossdeep). Got TM45 Calm Mind. Gym has many psychic trainers; Gloom/Roselia (poison) get 4x hit by psychic, keep them back. Nuzleaf (dark) immune to psychic - MVP. Next: Sootopolis via Surf/Mossdeep route (check 'Next' in state).

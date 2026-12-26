@@ -13,6 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 1 | 2.0 | 2.3 | 21.3 |
 | NORMAN | 3 | 3 | 1.0 | 3.7 | 2.7 |
 | WINONA | 3 | 0 | 2.7 | 0.3 | 18.7 |
+| TATE_AND_LIZA | 3 | 2 | 1.0 | 1.0 | 9.5 |
 
 ## grass-average-0-all54
 
@@ -40,6 +41,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (+0 above; before: 7 wild, 0 trainers, 9 min)
   - GLOOM:44 MEGANIUM:44 ROSELIA:43 TOEDSCRUEL:39 BRELOOM:41 TSAREENA:43
   - against SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **TATE_AND_LIZA, try 1: lost** (+0 above; before: 6 wild, 37 trainers, 110 min)
+  - TSAREENA:50 MEGANIUM:51 ROSELIA:49 GLOOM:51 SERPERIOR:45 BRELOOM:46
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
 
 ## grass-average-1-all54
 
@@ -73,6 +77,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (+0 above; before: 8 wild, 7 trainers, 14 min)
   - SCEPTILE:44 ROSELIA:42 SERPERIOR:42 ROSELIA:40 TREVENANT:38 VILEPLUME:43
   - against SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **TATE_AND_LIZA, try 1: won** (+1 above; before: 6 wild, 44 trainers, 107 min)
+  - TREVENANT:46 ROSELIA:48 SERPERIOR:48 VILEPLUME:50 SCEPTILE:52 RILLABOOM:45
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
 
 ## grass-average-2-all54
 
@@ -112,3 +119,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 4: won** (+1 above; before: 0 wild, 0 trainers, 3 min)
   - BRELOOM:42 GLOOM:45 ROSELIA:44 NUZLEAF:41 RILLABOOM:45 LURANTIS:35
   - against SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **TATE_AND_LIZA, try 1: won** (+1 above; before: 13 wild, 38 trainers, 114 min)
+  - LURANTIS:44 GLOOM:50 ROSELIA:50 RILLABOOM:52 BRELOOM:49 NUZLEAF:49
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
