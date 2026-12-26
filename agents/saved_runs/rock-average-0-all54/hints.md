@@ -1,3 +1,5 @@
 - [1:34, 2 badges, SlateportCity_SternsShipyard_1F] Captain Stern is not in Stern's Shipyard in Slateport; the dock says he went off somewhere with work to do. Where do I find him to deliver Devon Goods?
 - [5:16, 5 badges, FortreeCity_PokemonCenter_1F] Something unseen blocks the Gym in Fortree City; the Next line says STEVEN on Route 120 can help. Where do I find Steven and what does he give?
 - [6:52, 6 badges, LilycoveCity] Team Aqua's Wailmer blocks the sea route to Mossdeep at Lilycove cove; I can't find how to get past it or where Team Aqua's cave is.
+- [7:51, 7 badges, Underwater_SeafloorCavern] In Seafloor Cavern there is only a submarine (object sprites of Brendan) and no visible way forward; how do I reach Team Aqua / Archie after Dive?
+- [7:55, 7 badges, SeafloorCavern_Room6] Inside Seafloor Cavern (Team Aqua) on the Room6 and Room7 water areas: no route found by go; where does the story go next after the Dive?

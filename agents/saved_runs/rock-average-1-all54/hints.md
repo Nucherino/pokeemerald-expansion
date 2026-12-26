@@ -1,1 +1,2 @@
 - [6:25, 6 badges, LilycoveCity] Team Aqua's Wailmer blocks the sea route from Lilycove to Mossdeep at (76,12) and says come back after Team Aqua's hideout; the quest log only says climb Mt Pyre summit, which I did. Where is the Aqua hideout and what triggers this?
+- [8:18, 7 badges, SootopolisCity] Sootopolis City Gym door is closed ("The door is closed.") and the travel tool says the way is blocked; what opens the Sootopolis Gym and what is the story step after Seafloor Cavern?

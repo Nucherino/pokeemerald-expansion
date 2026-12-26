@@ -49,3 +49,15 @@
 - [6:41, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:57, 6 badges, MagmaHideout_4F] [6:57, 6 badges, MagmaHideout_4F] Took over. Party L43-47 all rock. Maxie (MAGMA_HIDEOUT) still to beat; then Jagged Pass / Mossdeep route.
 - [7:02, 6 badges, LavaridgeTown_PokemonCenter_1F] [7:xx, 6 badges, MagmaHideout] Beat Maxie (Magma Hideout). Next: Jagged Pass / Mossdeep route; heal then go.
+- [7:34, 6 badges, MossdeepCity_Gym] [Mossdeep, 6 badges, 7:32] Beat Nicholas (Psychic) at Mossdeep Gym. Healed at Mossdeep PC. Heading to Tate and Liza (7th badge). Team all rock, L46-50.
+- [7:37, 6 badges, MossdeepCity_Gym] [Mossdeep, 6 badges, 7:35] Beat Nicholas, Virgil and Nate at Mossdeep Gym (double battle). Healed. Walking to Tate and Liza for badge 7.
+- [7:42, 6 badges, MossdeepCity_Gym] [Mossdeep Gym, 7:40] Beat Hannah and Sylvia too (Psychic double). Gym trainers left: Blake, Samantha, then Tate and Liza. Golem L51, Gigalith L50.
+- [7:44, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: LYCANROC_MIDDAY:49 GOLEM:51 COALOSSAL:48 GIGALITH:50 ROGGENROLA:49 KLAWF:46. Theirs: CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52.
+- [7:49, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: LYCANROC_MIDDAY:49 GOLEM:51 COALOSSAL:49 GIGALITH:51 ROGGENROLA:49 KLAWF:47. Theirs: CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52.
+- [7:49, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:49, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: LYCANROC_MIDDAY:49 GOLEM:51 COALOSSAL:49 GIGALITH:51 ROGGENROLA:50 KLAWF:47.
+- [7:50, 7 badges, MossdeepCity_PokemonCenter_1F] [Mossdeep Gym, 7 badges, 7:50] Beat Tate and Liza (Mind Badge, TM45 Calm Mind). Team all rock L46-51. Next: check state for the story (Sootopolis / Steven / Victory Road route).
+- [7:57, 7 badges, MossdeepCity_StevensHouse] [Mossdeep, 7 badges, 7:58] Beat Tate&Liza (Mind), Team Magma at Space Center, Maxie+Tabitha with Steven (double). Got HM08 Dive from Steven. Next: Sootopolis (underwater cavern route, Dive) for the 8th badge; Victory Road after.
+- [8:00, 7 badges, Underwater_SeafloorCavern] [8:00, 7 badges, Underwater_SeafloorCavern] Took over. Party all rock L49-52 (Lycanroc, Golem, Coalossal, Gigalith, Roggenrola, Klawf). Inside Seafloor Cavern (Team Aqua). Next: Sootopolis for 8th badge, then Victory Road.
+- [8:22, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [8:25, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

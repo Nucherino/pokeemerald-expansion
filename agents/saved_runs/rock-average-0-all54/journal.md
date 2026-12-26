@@ -40,3 +40,17 @@
 - [5:46, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: COALOSSAL:42 GARGANACL:44 GEODUDE:44 GOLEM:43 ROGGENROLA:43 SOLROCK:44.
 - [5:47, 6 badges, FortreeCity_Gym] [6th badge, Feather, Winona beaten] Obtained TM92 Brave Bird (Flying, not rock type; skip unless needed). Next: check state Next line for Mossdeep/Sootopolis/Victory Road.
 - [6:25, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:24, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: COALOSSAL:49 GARGANACL:50 GEODUDE:51 ROGGENROLA:50 GOLEM:50 SOLROCK:51. Theirs: CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52.
+- [7:30, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_1: CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52. Party: COALOSSAL:49 GARGANACL:51 GEODUDE:51 ROGGENROLA:51 GOLEM:51 SOLROCK:52.
+- [7:31, 6 badges, MossdeepCity_PokemonCenter_1F] [6 badges, MossdeepCity_PokemonCenter] Lost to Tate&Liza (Mossdeep gym, double). Their team: Chimecho 47, Girafarig 47, Grumpig 48, Gardevoir 49, Lunatone 52, Solrock 52. Auto lost in 27 turns. Retrying turn by turn; use Earthquake on Lunatone/Solrock, Iron Head on Gardevoir. Gym puzzle: trainers behind statues, go said beside TATE_AND_LIZA_1 at (23,8).
+- [7:32, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: COALOSSAL:49 GARGANACL:51 GEODUDE:51 ROGGENROLA:51 GOLEM:51 SOLROCK:52. Theirs: CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52.
+- [7:36, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:36, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: COALOSSAL:51 GARGANACL:52 GEODUDE:52 ROGGENROLA:52 GOLEM:52 SOLROCK:54.
+- [7:37, 7 badges, MossdeepCity_Gym] [7 badges, MossdeepCity_Gym] Badge 7 won vs Tate&Liza (turn by turn: Coalossal Incinerate, Garganacl Rock Slide spread, Solrock Solar Beam/Rock Slide; Solar Beam is 2x vs their Solrock). Got TM45 Calm Mind and Mind Badge. Next: Granite Cave / Stonjourner on Route 106 (Brock call), Victory Road/Sootopolis per state Next.
+- [7:37, 7 badges, MossdeepCity_PokemonCenter_1F] Resumed at Mossdeep Gym after Badge 7 (Mind Badge). Party L51-54, healing before the Team Magma / Maxie event at Mossdeep Space Center (Steven upstairs).
+- [7:46, 7 badges, MossdeepCity_StevensHouse] Steven ally fight done (Maxie/Tabitha beaten), got HM08 Dive. Next: Dive on Route 128 to Seafloor Cavern (Team Aqua). Party all ROCK L51-54, healed.
+- [7:52, 7 badges, SeafloorCavern_Room1] (auto) Caught: TYRUNT:38. Party: COALOSSAL:52 GARGANACL:52 GEODUDE:53 ROGGENROLA:52 GOLEM:53 SOLROCK:54.
+- [7:55, 7 badges, SeafloorCavern_Room1] [7:54, 7 badges, SeafloorCavern_Room1] Wild Lunatone (Rock/Psychic, Lv49, Levitate) fainted on my Rock Slide before I could catch it; lesson: weaken less / use Ball first at low HP. Coalossal fainted to it; revived with REVIVE. Exploring Seafloor Cavern for Team Aqua.
+- [7:55, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:12, 7 badges, SeafloorCavern_Room1] (auto) Caught: SHIELDON:34. Party: SOLROCK:56 GARGANACL:53 GEODUDE:54 COALOSSAL:53 GOLEM:53 ROGGENROLA:54.
+- [8:14, 7 badges, SeafloorCavern_Room1] (auto) Caught: GLALIE:49. Party: SOLROCK:56 GARGANACL:53 GEODUDE:54 COALOSSAL:53 GOLEM:54 ROGGENROLA:54.

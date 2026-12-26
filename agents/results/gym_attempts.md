@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 3 | 1.0 | -1.0 | 5.3 |
 | NORMAN | 3 | 2 | 1.3 | -0.3 | 2.7 |
 | WINONA | 3 | 3 | 1.0 | -1.3 | 8.3 |
-| TATE_AND_LIZA | 2 | 1 | 1.0 | 3.0 | 13.0 |
+| TATE_AND_LIZA | 3 | 2 | 1.3 | 0.7 | 8.3 |
 
 ## rock-average-0-all54
 
@@ -41,6 +41,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: lost** (-1 above; before: 7 wild, 42 trainers, 97 min)
   - COALOSSAL:49 GARGANACL:50 GEODUDE:51 ROGGENROLA:50 GOLEM:50 SOLROCK:51
   - against CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **TATE_AND_LIZA, try 2: won** (+0 above; before: 0 wild, 0 trainers, 2 min)
+  - COALOSSAL:49 GARGANACL:51 GEODUDE:51 ROGGENROLA:51 GOLEM:51 SOLROCK:52
+  - against CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
 
 ## rock-average-1-all54
 
@@ -65,6 +68,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-2 above; before: 8 wild, 51 trainers, 93 min)
   - LYCANROC_MIDDAY:42 GOLEM:43 COALOSSAL:41 ROGGENROLA:42 GIGALITH:42 KLAWF:40
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (-1 above; before: 5 wild, 42 trainers, 102 min)
+  - LYCANROC_MIDDAY:49 GOLEM:51 COALOSSAL:49 GIGALITH:51 ROGGENROLA:49 KLAWF:47
+  - against CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
 
 ## rock-average-2-all54
 

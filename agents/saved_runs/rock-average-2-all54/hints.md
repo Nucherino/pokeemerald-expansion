@@ -1,2 +1,3 @@
 - [1:04, 1 badges, Route104_MrBrineysHouse] After Roxanne's Stone Badge, Dewford, Slateport and Mauville all need a field move (Surf) or a boat ride from Mr. Briney; I cannot find how to continue on foot from Rustboro. Where does the story go next?
 - [8:03, 7 badges, Underwater_Route128] After diving on Route 128 I reach Underwater_SeafloorCavern, a small room with the Aqua submarine (4 hull sprites, dead end, one door). I can't find the entrance into the real Seafloor Cavern to face Archie.
+- [8:25, 7 badges, SootopolisCity] After healing at Sootopolis, the quest says to find Wallace in the Cave of Origin via Route 126 dive, but the Sootopolis Gym door (west side across water) and the Cave of Origin route are not clear; where exactly is the Cave of Origin entrance?
