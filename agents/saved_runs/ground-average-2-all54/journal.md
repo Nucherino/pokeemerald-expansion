@@ -51,3 +51,4 @@
 - [6:37, 6 badges, Route122] (auto) Caught: GASTRODON_WEST:41. Party: GOLEM:43 SANDSLASH:45 DUGTRIO:43 KROOKODILE:44 MAROWAK:42 SANDSLASH:43.
 - [6:41, 6 badges, MtPyre_Summit] [6:41, 6 badges, MtPyre_Summit] Got Magma Emblem (Archie has Red Orb). Caught GASTRODON_WEST (in PC box1). Next: Team Magma on Jagged Pass below Mt Chimney, then sea to Mossdeep. Golem fainted at 0 HP, needs heal.
 - [7:03, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:44, 6 badges, LilycoveCity_PokemonCenter_1F] [7:50, 6 badges, Lilycove PC] Maxie beaten (Magma Hideout 4F). Stern/Archie at Slateport harbor, Aqua Hideout (Lilycove cove) cleared incl. Matt. Next: Mossdeep Gym (twins) for badge 7. Sandslash#1 needed revive once. Ground moves are 0 vs flyers (Golbat etc.).
