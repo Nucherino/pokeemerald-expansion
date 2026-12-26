@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 14:19
+# Agent reports, Dec 26 14:28
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -16,9 +16,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (26)
+## Reviews (27)
 
-### water-average-0-r3x54 (8 badges, playing)
+### water-average-0-r3x54 (8 badges, done)
 - **0:35 RustboroCity_Gym**: 8/10 for the opening so far: the first gym came quickly and the Exp Share keeps a two-Pokémon team levelling smoothly. Roxanne's Lileep/Geodude/Nosepass was easy for a Water-type Wartortle, so the water matchup felt rewarding rather than hard. The early trainer gauntlet on Routes 102-104 was fast to auto-battle. Team-building is where the monotype challenge shows: with only Water types the bench is thin, so I need to catch more water Pokémon before Brawly.
 - **1:34 DewfordTown_Gym**: 6/10 for this stretch: Rustboro to Dewford is a fair run, with Mr. Briney's boat, Petalburg Woods and the wild water catches giving a nice pace. Brawly's team (Fighting/Dark types) was the first real wall: my first attempt lost, and the second went through only after Psyduck learned Zen Headbutt and Wingull's Wing Attack hit Makuhita super effectively. Water types feel thin against Fighting, so the team felt powerful only with the right moves and a fresh switch-in, not by default. I'd like more water-type options earlier (Dewford's wild Pokémon are few) and a clearer hint on which of my moves are super effective before the gym.
 - **2:30 MauvilleCity_Gym**: 8/10. Since Dewford the stretch was fun: the water-only team grows fast with the Exp. Share, Steven's letter and the Granite Cave catches gave a nice variety, and Wattson's gym with its rigged doors and healing Joltik was a good fight. The Angelo loss was a fair lesson about being worn down. Against Wattson my team felt strong but thin: Electric and Bug/Electric foes hit Wingull and Poliwhirl hard (Shock Wave took out a full-HP Poliwhirl), so a ground or grass option would help. Water moves on Wartortle and Psyduck carried the late fight, and Palpitoad from Tympole was a nice surprise.
@@ -27,6 +27,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:41 FortreeCity_Gym**: 8/10. The Hoenn route from Petalburg to Fortree is fun, with a clear run of Gyms and a monotype Water team that feels distinct. Winona's flying team (Dodrio, Tropius, Swellow, Skarmory) punished my first try hard, but one Ice Beam on a levelled Blastoise turned the rematch, so the answer felt fair and learnable. The TM-compatibility rules (Volt Switch not learnable by Golduck or Pelipper) made the plan harder to set up than it should be. Wild Pokémon on Route 120 are too weak to level a team near L45, so grinding needs trainers or later routes.
 - **7:01 MossdeepCity_Gym**: 8/10. Since Winona the stretch has been fun: Mt. Pyre, Magma Hideout catches (Swampert, Rotom-Wash), Mossdeep's twins gave a real double battle, and Blastoise with Ice Beam carried a lot. The team felt powerful against Water-only rosters but thin in the Psychic/Fairy double battle: Gardevoir, Lunatone and Grumpig forced Goldduck and Pelipper to trade down, and a single Thunderbolt from Gardevoir cut through every Water type. Dragged a little on Mossdeep's Psychic trainers with no Dark or Bug coverage in my party, and the monotype limit makes Fairy/Psychic bosses feel like a coin flip. Fun moment: Blastoise finishing Gardevoir with a crit at 4 HP.
 - **9:29 SootopolisCity_Gym_1F**: 8/10 Juan's gym was a satisfying finish: a full team of water types against a team of mostly water types made for a tense, fair fight, and the win came from good coverage with Blastoise and Hydro Pump. The monotype idea gives each route a clear identity, and the Sky Pillar trials (Azumarill, Barbaracle, Greninja) were a nice way to tie the water team together. The downside is that the requirement to get the League's legendary trials and gym-leader vouching after eight badges adds a lot of walking back and forth between Sootopolis, Cave of Origin and Sky Pillar, which dragged a little. Several losses to Juan at level 54-55 needed a re-level first, so the gap in levels felt steep.
+- **14:26 LittlerootTown_BrendansHouse_2F**: 8/10. The water-only run reached the Hall of Fame: all eight badges, then the Elite Four and Wallace, with a team of Goldduck, Pelipper, Blastoise, Seismitoad, Azumarill and Suicune. The best part was the water identity itself: Rain Dance, Hydro Pump and the Water Pulse/Muddy Water mix made every gym feel like a real plan, and Blastoise and Suicune carried a lot. The worst part was Wallace: the first attempt lost to his Gyarados and Milotic at level 63-69 while my team sat around 72-73, so the late game leans on grinding past the level curve. Against the Elite Four the team felt strong, and the Drake and Glacia rooms were won cleanly. Wallace is the one boss where the monotype constraint really bit, and a better water answer for his Electric and Ground coverage would help.
 
 ### water-average-1-r3x54 (8 badges, done)
 - **0:39 RustboroCity_Gym**: 8/10. The first stretch is fun: Water-only catches come quickly on Route 104 (Psyduck, Wingull, Poliwag, Marill), and the type restriction makes every new catch feel meaningful. Losing to Roxanne with a lone Totodile was a fair lesson to go and build a team first. Once I had five Water types around level 12-17, Roxanne's rock team was easy and the Stone Badge felt earned. The starters and Water-type lines give a good variety of looks and moves.
@@ -52,7 +53,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (14)
 
-### water-average-0-r3x54 (8 badges, playing)
+### water-average-0-r3x54 (8 badges, done)
 - **1:35 DewfordTown_PokemonCenter_1F**: Pokémon summary, first page (POKéMON INFO): the page is readable, but the line under the sprite repeats the species ("Poliwag /Poliwag") when no nickname is set, and the TRAINER MEMO in dark red on the dark-blue-grey background is low-contrast and hard to read. Change: show the species name once, and use a higher-contrast colour (dark text on the white card) for the memo, in the style of the white cards elsewhere.
 - **2:30 MauvilleCity_Gym**: Bag screen, TMs & HMs pocket: the TM list shows only the number and name, and the description and "Acc -" text at the bottom are cut off and overlap the window edge, so you can't see a move's power or type without guessing. The start menu also reopens with the cursor on POKéDEX rather than the last item used, so a quick BAG trip easily opens the Pokédex by mistake. Change: show each TM's type, power and accuracy as small icons in the list, and remember the last menu item.
 - **4:47 Route118**: Pokédex info page after a catch: the 'Weak to' line at the bottom left is tiny and its type badge sits on the edge of the screen, and the description box runs to the bottom border with no margin. Clearer: a larger weakness row with the type icons in the same style as the TYPE badges above, and a little padding above the description box.
@@ -74,7 +75,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Lost, and asked for help (6)
 
-### water-average-0-r3x54 (8 badges, playing)
+### water-average-0-r3x54 (8 badges, done)
 - **6:31 LilycoveCity**: Team Aqua hides in the Lilycove cove; I cannot get my Pokemon onto the water there to Surf to their cave. Walking east into the cove water from the shore does nothing.
 - **9:05 SkyPillar_Top**: Palkia appeared at the top of Sky Pillar (Route 131) and 'set off' without a battle when I walked up to it with the Master Ball; the quest now says the storm is not over, go back to Sootopolis. How do I get to fight/catch Palkia?
 - **9:34 CaveOfOrigin_B1F**: Cave of Origin in Sootopolis (B1F) has no visible legendary and no route down to B2F on foot; where does the Cave of Origin legend wait and how do I reach it?

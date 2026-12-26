@@ -19,12 +19,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE rematch | 3 | 3 | 1.0 | 8.7 | 0.3 |
 | WATTSON rematch | 3 | 1 | 2.0 | 9.0 | 5.3 |
 | FLANNERY rematch | 3 | 3 | 1.0 | 9.0 | 5.3 |
+| SIDNEY | 3 | 2 | 1.7 | 6.3 | 14.0 |
+| PHOEBE | 3 | 3 | 1.3 | 6.3 | 0.0 |
+| GLACIA | 3 | 3 | 1.3 | 5.3 | 0.0 |
+| DRAKE | 3 | 3 | 1.3 | 5.3 | 0.0 |
+| WALLACE | 3 | 2 | 1.3 | 7.7 | 0.0 |
 | BRAWLY rematch | 2 | 2 | 1.0 | 8.0 | 0.0 |
-| SIDNEY | 2 | 1 | 1.5 | 5.5 | 13.5 |
-| PHOEBE | 2 | 2 | 1.0 | 5.5 | 0.0 |
-| GLACIA | 2 | 2 | 1.0 | 4.5 | 0.0 |
-| DRAKE | 2 | 2 | 1.0 | 4.5 | 0.0 |
-| WALLACE | 2 | 2 | 1.0 | 7.0 | 0.0 |
 
 ## water-average-0-r3x54
 
@@ -85,6 +85,36 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY rematch, try 1: won** (+12 above; before: 0 wild, 0 trainers, 2 min)
   - SEISMITOAD:64 GOLDUCK:66 PELIPPER:65 AZUMARILL:65 SUICUNE:58 BLASTOISE:70
   - against MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **SIDNEY, try 1: won** (+6 above; before: 15 wild, 19 trainers, 68 min)
+  - GOLDUCK:71 PELIPPER:70 BLASTOISE:74 SEISMITOAD:69 AZUMARILL:71 SUICUNE:63
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - GOLDUCK:71 PELIPPER:71 BLASTOISE:75 SEISMITOAD:70 AZUMARILL:71 SUICUNE:63
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - GOLDUCK:71 PELIPPER:72 BLASTOISE:75 SEISMITOAD:70 AZUMARILL:71 SUICUNE:64
+  - against ABOMASNOW:67 MAMOSWINE:67 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - GOLDUCK:71 PELIPPER:72 BLASTOISE:76 SEISMITOAD:71 AZUMARILL:72 SUICUNE:64
+  - against SHELGON:66 ALTARIA:66 FLYGON:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71
+- **WALLACE, try 1: lost** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - GOLDUCK:72 PELIPPER:73 BLASTOISE:76 SEISMITOAD:71 AZUMARILL:72 SUICUNE:65
+  - against WAILORD:63 TENTACRUEL:63 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69
+- **SIDNEY, try 2: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - GOLDUCK:72 PELIPPER:73 BLASTOISE:76 SEISMITOAD:72 AZUMARILL:73 SUICUNE:65
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - GOLDUCK:72 PELIPPER:74 BLASTOISE:77 SEISMITOAD:72 AZUMARILL:73 SUICUNE:66
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - GOLDUCK:73 PELIPPER:74 BLASTOISE:77 SEISMITOAD:73 AZUMARILL:74 SUICUNE:66
+  - against ABOMASNOW:67 MAMOSWINE:67 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 2: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - GOLDUCK:73 PELIPPER:75 BLASTOISE:78 SEISMITOAD:73 AZUMARILL:74 SUICUNE:67
+  - against SHELGON:66 ALTARIA:66 FLYGON:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71
+- **WALLACE, try 2: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - GOLDUCK:74 PELIPPER:75 BLASTOISE:78 SEISMITOAD:74 AZUMARILL:75 SUICUNE:67
+  - against WAILORD:63 TENTACRUEL:63 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69
 
 ## water-average-1-r3x54
 
