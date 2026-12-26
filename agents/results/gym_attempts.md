@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 1 | 2.0 | 2.3 | 21.3 |
 | NORMAN | 3 | 3 | 1.0 | 3.7 | 2.7 |
 | WINONA | 3 | 0 | 2.7 | 0.3 | 18.7 |
-| TATE_AND_LIZA | 3 | 2 | 1.0 | 1.0 | 9.5 |
+| TATE_AND_LIZA | 3 | 2 | 1.3 | 1.3 | 9.3 |
 
 ## grass-average-0-all54
 
@@ -43,6 +43,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
 - **TATE_AND_LIZA, try 1: lost** (+0 above; before: 6 wild, 37 trainers, 110 min)
   - TSAREENA:50 MEGANIUM:51 ROSELIA:49 GLOOM:51 SERPERIOR:45 BRELOOM:46
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **TATE_AND_LIZA, try 2: won** (+2 above; before: 3 wild, 11 trainers, 19 min)
+  - TSAREENA:53 MEGANIUM:53 ROSELIA:50 GLOOM:52 SERPERIOR:47 BRELOOM:47
   - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
 
 ## grass-average-1-all54

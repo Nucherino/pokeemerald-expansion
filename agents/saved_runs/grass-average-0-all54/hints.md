@@ -1,3 +1,4 @@
 - [3:46, 3 badges, RusturfTunnel] Team Magma was seen on the roads north of Mauville City; the Next line doesn't say where the story goes after Rusturf Tunnel with 3 badges (Norman in Petalburg vs Flannery in Lavaridge, and Mt. Chimney/Magma)
 - [7:45, 6 badges, SlateportCity_SternsShipyard_2F] Captain Stern for the Mossdeep sea trip is not found in Slateport: the quest log says he is at the harbor, but he is not in Stern's Shipyard or the city streets I searched.
 - [7:55, 6 badges, LilycoveCity] Team Aqua's Wailmer blocks the water at (76,12) on the Lilycove sea route; talking to the Aqua member at (73,15) just says get lost and no battle starts. How do I get past the Wailmer and find Team Aqua's hideout cave?
+- [9:11, 7 badges, Underwater_SeafloorCavern] In Seafloor Cavern, a submarine and four Brendan-looking NPCs block the north way; how do I get past to Archie / the next step?
