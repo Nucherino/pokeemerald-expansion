@@ -33,3 +33,12 @@
 - [3:15, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:15, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DUOSION:32 MIME_JR:31 GRUMPIG:33 KIRLIA:29 GRUMPIG:36 SLOWPOKE_GALAR:30.
 - [3:16, 4 badges, LavaridgeTown_Gym_1F] [3:10] Badge 4 (Flannery) won. Team: Duosion L32, Mime Jr L31, Grumpig L32, Kirlia L29, Grumpig L35, Slowpoke Galar L30 (Surf). Got TM99 Overheat. Next: Badge 5 (Norman, Petalburg) via Rustboro/Route 104 etc. Check state Next.
+- [3:16, 4 badges, LavaridgeTown_PokemonCenter_1F] [3:17] Team: Duosion L32, Mime Jr L31, Grumpig L33, Kirlia L29, Grumpig L36, Slowpoke Galar L30. Heading to Petalburg for Norman (Badge 5). Taking over run from notes.
+- [3:22, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GRUMPIG:33 MIME_JR:32 GARDEVOIR:30 DUOSION:32 GRUMPIG:36 SLOWPOKE_GALAR:30. Theirs: DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33.
+- [3:26, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:26, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GRUMPIG:34 MIME_JR:33 GARDEVOIR:30 DUOSION:33 GRUMPIG:37 SLOWPOKE_GALAR:31.
+- [3:28, 5 badges, PetalburgCity_Mart] [3:30] Badge 5 (Norman) won, got Balance Badge, HM03 Surf, TM34 Facade. Team: Grumpig L34, Mime Jr L33, Gardevoir L30, Duosion L33, Grumpig L37, Slowpoke Galar L31. Bought 10 Poke Balls. Next: Team Aqua at Weather Institute Route 119, then Rustboro/Dewford/Mossdeep for Badges 6-8 (Mossdeep Gym is Psychic type: Tate & Liza, a good spot for us).
+- [3:56, 5 badges, Route119] (auto) Caught: KADABRA:34. Party: GRUMPIG:39 GRUMPIG:36 GARDEVOIR:32 DUOSION:35 SLOWPOKE_GALAR:33 MIME_JR:37.
+- [4:00, 5 badges, Route119_WeatherInstitute_1F] [3:57, 5 badges, Route119_WeatherInstitute_1F] Taking over run. Team: Grumpig L39, Grumpig L36, Gardevoir L32, Duosion L35, Slowpoke Galar L34, Mime Jr L37. Team Aqua has taken over the Weather Institute; dealing with them now. Next: Rustboro gym (Badge 6), Dewford, Moss.
+- [4:01, 5 badges, Route119] (auto) Caught: ELGYEM:34. Party: GRUMPIG:39 GRUMPIG:36 GARDEVOIR:32 DUOSION:35 SLOWPOKE_GALAR:34 MIME_JR:37.
+- [4:35, 5 badges, Route119] [4:30, 5 badges] Cleared Team Aqua at Weather Institute (Shelly, grunts). Duosion evolved to Reuniclus. Castform gift went to PC. Bought 10 Poke Balls in Rustboro. Fortree gym blocked: need Devon Scope from Steven on Route 120 (check). Next: Winona Fortree after Devon scope; Team Magma heading to Mt Pyre.

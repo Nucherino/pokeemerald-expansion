@@ -12,6 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 2 | 1.3 | 2.7 | 14.0 |
 | FLANNERY | 3 | 3 | 1.0 | -0.7 | 5.0 |
 | NORMAN | 3 | 2 | 1.3 | 2.7 | 0.0 |
+| WINONA | 2 | 2 | 1.0 | -1.0 | 5.0 |
 
 ## psychic-average-0-r2x54
 
@@ -54,6 +55,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 2: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
   - GRUMPIG:36 HATTREM:31 SLOWPOKE_GALAR:32 MEOWSTIC_M:33 HYPNO:34 LUNATONE:33
   - against DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33
+- **WINONA, try 1: won** (+0 above; before: 4 wild, 32 trainers, 57 min)
+  - GRUMPIG:45 HATTERENE:37 SLOWPOKE_GALAR:39 HYPNO:40 LUNATONE:41 MEOWSTIC_M:39
+  - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## psychic-average-2-r2x54
 
@@ -75,3 +79,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+3 above; before: 0 wild, 3 trainers, 6 min)
   - GRUMPIG:33 MIME_JR:32 GARDEVOIR:30 DUOSION:32 GRUMPIG:36 SLOWPOKE_GALAR:30
   - against DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33
+- **WINONA, try 1: won** (-2 above; before: 6 wild, 34 trainers, 93 min)
+  - GRUMPIG:43 GRUMPIG:40 GARDEVOIR:35 REUNICLUS:39 MIME_JR:38 SLOWPOKE_GALAR:36
+  - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45

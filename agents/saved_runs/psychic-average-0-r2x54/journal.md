@@ -36,3 +36,19 @@
 - [2:47, 3 badges, FallarborTown_PokemonCenter_1F] (auto) Lost to TABITHA_MT_CHIMNEY: NUMEL:24 KOFFING:24 GOLBAT:24 MIGHTYENA:26. Party: HYPNO:30 KADABRA:31 HYPNO:29 GOTHITA:30 MEDITITE:28 GRUMPIG:33.
 - [3:05, 3 badges, LavaridgeTown_PokemonCenter_1F] [3:00, 3 badges, LavaridgeTown_PokemonCenter] Beat Tabitha and Maxie on Mt Chimney (Maxie's Mightyena/Golbat/Koffing/Camerupt; Grumpig carried with Power Gem). Team: Hypno L31, Kadabra L32, Hypno L30, Gothita L31, Meditite L29, Grumpig L34. Dark types (Mightyena, Golbat is Poison/Flying) are the danger: Psychic is immune to Dark and Dark bites 2x. Next: Flannery's gym in Lavaridge (badge 4).
 - [3:09, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GRUMPIG:34 KADABRA:32 HYPNO:30 GOTHITA:31 MEDITITE:29 HYPNO:31. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:09, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GRUMPIG:34 KADABRA:32 HYPNO:30 GOTHITA:31 MEDITITE:29 HYPNO:31. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:11, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:11, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GRUMPIG:35 KADABRA:33 HYPNO:31 GOTHORITA:32 MEDITITE:30 HYPNO:32.
+- [3:13, 4 badges, LavaridgeTown_PokemonCenter_1F] Beat Flannery (Heat Badge, TM99 Overheat), 4 badges. Grumpig L35 fainted in the fight, then healed. Party: Grumpig L35, Kadabra L33, Hypno L31, Gothorita L32 (evolved), Meditite L30, Hypno L32. Next: Lavaridge -> Route 112 / Fortree / Mossdeep plan (check quest log in state).
+- [3:19, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HYPNO:32 KADABRA:33 HYPNO:32 GOTHORITA:32 MEDITITE:31 GRUMPIG:35. Theirs: DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33.
+- [3:22, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:22, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HYPNO:32 KADABRA:34 HYPNO:33 GOTHORITA:32 MEDITITE:31 GRUMPIG:36.
+- [3:24, 5 badges, PetalburgCity_PokemonCenter_1F] Beat Norman (Balance Badge), got HM03 Surf, TM34 Facade, Vs Seeker. Team fine after auto battle; Hypnos carry. Healed in Petalburg. Next: check state Next line.
+- [3:30, 5 badges, Route118] (auto) Caught: MEOWSTIC_F:32. Party: GRUMPIG:37 KADABRA:35 HYPNO:34 GOTHORITA:33 MEDITITE:31 HYPNO:32.
+- [3:32, 5 badges, Route118] (auto) Caught: MUNNA:32. Party: GRUMPIG:37 KADABRA:35 HYPNO:34 GOTHORITA:33 MEDITITE:31 HYPNO:32.
+- [3:44, 5 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to SHELLY_WEATHER_INSTITUTE: GRIMER:30 GOLBAT:30 MIGHTYENA:30 SHARPEDO:31. Party: GRUMPIG:39 ALAKAZAM:36 HYPNO:35 GOTHORITA:34 MEDITITE:33 HYPNO:32.
+- [3:44, 5 badges, PetalburgCity_PokemonCenter_1F] Lost to Shelly (Aqua, Weather Inst 2F: Grimer, Golbat, Mightyena, Sharpedo). PSYCHIC x0 vs DARK (type_chart confirmed): Dark types are immune to our main attacks. Only Meditite's Fighting moves (High Jump Kick, Force Palm) and Grumpig's Rock Power Gem answer them. Plan: retry with Meditite out front and manual battle. Caught Meowstic and Munna (in PC).
+- [3:53, 5 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to SHELLY_WEATHER_INSTITUTE: GRIMER:30 GOLBAT:30 MIGHTYENA:30 SHARPEDO:31. Party: GRUMPIG:39 ALAKAZAM:36 HYPNO:35 GOTHORITA:35 MEDITITE:33 HYPNO:33.
+- [4:09, 5 badges, Route119] (auto) Caught: JYNX:34. Party: GRUMPIG:40 ALAKAZAM:37 HYPNO:36 GOTHORITA:36 HYPNO:35 MEDITITE:34.
+- [4:47, 5 badges, Route119] (auto) Caught: PONYTA_GALAR:34. Party: GRUMPIG:42 ALAKAZAM:38 HYPNO:37 GOTHORITA:37 HYPNO:35 MEDITITE:34.
+- [5:09, 5 badges, Route119_WeatherInstitute_2F] [Mauville] Beat Shelly at Route119 Weather Institute 2F (won). Got Castform (not our type, not used). Wattson gave Basement Key: next task NEW MAUVILLE generator (reach via Surf from Route 110). Team healed at Mauville PC before. Psychic team L36-43 works vs Shelly.
