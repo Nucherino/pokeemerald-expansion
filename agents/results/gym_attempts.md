@@ -21,11 +21,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | TATE_AND_LIZA rematch | 3 | 3 | 1.0 | 8.3 | 1.3 |
 | ROXANNE rematch | 3 | 1 | 1.5 | 8.0 | 0.5 |
 | BRAWLY rematch | 3 | 1 | 1.0 | 7.0 | 0.0 |
-| SIDNEY | 3 | 2 | 2.5 | 9.0 | 21.0 |
-| PHOEBE | 2 | 2 | 2.5 | 8.5 | 0.0 |
-| GLACIA | 2 | 2 | 2.0 | 8.0 | 0.0 |
-| DRAKE | 2 | 1 | 2.0 | 11.0 | 0.0 |
-| WALLACE | 1 | 0 | 2.0 | 10.0 | 0.0 |
+| SIDNEY | 3 | 2 | 3.0 | 10.0 | 21.0 |
+| PHOEBE | 3 | 3 | 2.3 | 8.7 | 0.0 |
+| GLACIA | 3 | 3 | 2.3 | 7.3 | 0.0 |
+| DRAKE | 3 | 2 | 1.7 | 10.0 | 0.0 |
+| WALLACE | 3 | 2 | 1.3 | 8.7 | 0.0 |
 
 ## dark-average-0-all54
 
@@ -113,6 +113,24 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **PHOEBE, try 3: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
   - LIEPARD:72 MIGHTYENA:74 THIEVUL:77 HOUNDOOM:67 OBSTAGOON:74 MURKROW:66
   - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 3: lost** (+6 above; before: 0 wild, 0 trainers, 2 min)
+  - OBSTAGOON:75 MIGHTYENA:74 THIEVUL:77 HOUNDOOM:68 LIEPARD:72 MURKROW:66
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **SIDNEY, try 4: won** (+10 above; before: 0 wild, 0 trainers, 1 min)
+  - OBSTAGOON:75 MIGHTYENA:74 THIEVUL:78 HOUNDOOM:68 LIEPARD:72 MURKROW:66
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 4: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - OBSTAGOON:75 MIGHTYENA:75 THIEVUL:78 HOUNDOOM:68 LIEPARD:73 MURKROW:67
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 4: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - OBSTAGOON:75 MIGHTYENA:75 THIEVUL:79 HOUNDOOM:69 LIEPARD:74 MURKROW:67
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 2: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - OBSTAGOON:76 MIGHTYENA:76 THIEVUL:79 HOUNDOOM:70 LIEPARD:74 MURKROW:68
+  - against SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69
+- **WALLACE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - OBSTAGOON:76 MIGHTYENA:76 THIEVUL:80 HOUNDOOM:70 LIEPARD:75 MURKROW:68
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71
 
 ## dark-average-1-all54
 
@@ -185,6 +203,30 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **SIDNEY, try 2: lost** (+7 above; before: 0 wild, 0 trainers, 6 min)
   - THIEVUL:75 ZOROARK:70 GRENINJA:66 LIEPARD:73 SHARPEDO:65 THIEVUL:72
   - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL_MEGA:68
+- **SIDNEY, try 3: lost** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - THIEVUL:75 ZOROARK:70 GRENINJA:66 LIEPARD:73 SHARPEDO:65 THIEVUL:72
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **SIDNEY, try 4: lost** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - THIEVUL:75 ZOROARK:70 GRENINJA:66 LIEPARD:73 SHARPEDO:65 THIEVUL:73
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **SIDNEY, try 5: lost** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - GRENINJA:66 ZOROARK:71 THIEVUL:75 LIEPARD:73 SHARPEDO:65 THIEVUL:73
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **SIDNEY, try 6: won (their HP set to 1 after 5 losses)** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - GRENINJA:66 ZOROARK:71 THIEVUL:76 LIEPARD:74 SHARPEDO:65 THIEVUL:74
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - GRENINJA:67 ZOROARK:72 THIEVUL:77 LIEPARD:74 SHARPEDO:66 THIEVUL:74
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+6 above; before: 0 wild, 0 trainers, 3 min)
+  - GRENINJA:68 ZOROARK:73 THIEVUL:77 LIEPARD:74 SHARPEDO:67 THIEVUL:75
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - GRENINJA:68 ZOROARK:73 THIEVUL:78 LIEPARD:74 SHARPEDO:67 THIEVUL:76
+  - against SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69
+- **WALLACE, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - GRENINJA:69 ZOROARK:73 THIEVUL:78 LIEPARD:75 SHARPEDO:67 THIEVUL:77
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71
 
 ## dark-average-2-all54
 
