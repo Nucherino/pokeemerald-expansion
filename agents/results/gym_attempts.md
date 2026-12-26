@@ -18,7 +18,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | TATE_AND_LIZA rematch | 2 | 0 | 2.0 | 7.0 | 0.0 |
 | ROXANNE rematch | 2 | 2 | 1.0 | 7.0 | 1.0 |
 | BRAWLY rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
-| WATTSON rematch | 2 | 2 | 1.0 | 8.0 | 0.0 |
+| WATTSON rematch | 3 | 3 | 1.0 | 8.3 | 13.3 |
 | FLANNERY rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
 | SIDNEY | 2 | 2 | 3.5 | 6.5 | 6.5 |
 | PHOEBE | 2 | 1 | 3.5 | 5.5 | 0.0 |
@@ -230,3 +230,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+1 above; before: 8 wild, 31 trainers, 93 min)
   - GARCHOMP:55 GOLEM:56 SANDSLASH:54 MUDSDALE:55 STEELIX:54 KROOKODILE:58
   - against CORSOLA:49 CLAMPERL:47 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **WATTSON rematch, try 1: won** (+9 above; before: 40 wild, 11 trainers, 97 min)
+  - KROOKODILE:67 GOLEM:63 MUDSDALE:61 STEELIX:60 GARCHOMP:61 NIDOKING:61
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
