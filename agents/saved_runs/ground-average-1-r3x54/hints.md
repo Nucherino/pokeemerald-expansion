@@ -2,3 +2,6 @@
 - [1:46, 2 badges, SlateportCity_OceanicMuseum_2F] In Oceanic Museum 2F I cannot find Captain Stern; only a scientist is visible. Is Stern hidden or inside the room behind the Aqua grunts on 1F?
 - [4:40, 5 badges, Route119] Team Aqua lookouts block the road east from Route 119 to Fortree at the Weather Institute; interacting only gives dialogue, no battle. What do I do to get past?
 - [8:58, 7 badges, SeafloorCavern_Room9] After Seafloor Cavern Room 9 the quest says Team Aqua went under the sea, but I don't see Archie or Kyogre; where is the next story step to calm Kyogre so Sootopolis Gym opens?
+- [9:47, 8 badges, CaveOfOrigin_1F] Cave of Origin in Sootopolis: entrance, 1F and B1F are a closed ring with no way deeper; where does the legendary (quest 'Legends') wait and what opens the way?
+- [10:01, 8 badges, Route115] Route 115: the legend above a muddy slope (Mach Bike) is not found; the door at (21,6) north of the path leads nowhere I can enter, and no muddy slope tile shows on the map.
+- [10:21, 8 badges, Route105] Island Cave on Route 105 (door at the rock island north of me at 9,20) does not open when I walk up into it; I need to reach the sleeping legend there.

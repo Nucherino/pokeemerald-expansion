@@ -14,7 +14,13 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 3 | 1.0 | -1.0 | 0.0 |
 | WINONA | 3 | 1 | 1.7 | 0.0 | 13.7 |
 | TATE_AND_LIZA | 3 | 1 | 2.0 | 3.3 | 16.0 |
-| JUAN | 2 | 2 | 1.0 | 2.0 | 11.5 |
+| JUAN | 3 | 3 | 1.0 | 1.7 | 10.3 |
+| TATE_AND_LIZA rematch | 2 | 0 | 2.0 | 7.0 | 0.0 |
+| ROXANNE rematch | 2 | 2 | 1.0 | 7.0 | 1.0 |
+| BRAWLY rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
+| WATTSON rematch | 2 | 2 | 1.0 | 8.0 | 0.0 |
+| FLANNERY rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
+| JUAN rematch | 1 | 1 | 1.0 | 6.0 | 4.0 |
 
 ## ground-average-0-r3x54
 
@@ -48,6 +54,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+2 above; before: 12 wild, 28 trainers, 83 min)
   - EXCADRILL:59 MAROWAK:52 MUDSDALE:54 SANDSLASH:55 DUGTRIO:51 STEELIX:52
   - against CORSOLA:49 CLAMPERL:47 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **TATE_AND_LIZA rematch, try 1: lost** (+6 above; before: 5 wild, 12 trainers, 56 min)
+  - SANDSLASH:61 MAROWAK:58 MUDSDALE:60 DUGTRIO:58 STEELIX:58 EXCADRILL:64
+  - against CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **ROXANNE rematch, try 1: won** (+7 above; before: 2 wild, 0 trainers, 5 min)
+  - SANDSLASH:62 MAROWAK:58 MUDSDALE:60 DUGTRIO:59 STEELIX:59 EXCADRILL:65
+  - against CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+8 above; before: 0 wild, 2 trainers, 2 min)
+  - SANDSLASH:62 MAROWAK:59 MUDSDALE:61 DUGTRIO:59 STEELIX:59 EXCADRILL:66
+  - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **WATTSON rematch, try 1: won** (+8 above; before: 0 wild, 11 trainers, 18 min)
+  - SANDSLASH:64 MAROWAK:61 MUDSDALE:61 DUGTRIO:60 STEELIX:60 EXCADRILL:66
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 2 min)
+  - SANDSLASH:64 MAROWAK:61 MUDSDALE:62 DUGTRIO:61 STEELIX:61 EXCADRILL:67
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
 
 ## ground-average-1-r3x54
 
@@ -87,6 +108,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+2 above; before: 11 wild, 30 trainers, 86 min)
   - HIPPOWDON:55 DUGTRIO:56 SWAMPERT:51 DUGTRIO_ALOLA:53 MAROWAK:55 SANDSLASH:59
   - against CORSOLA:49 CLAMPERL:47 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **JUAN rematch, try 1: won** (+6 above; before: 4 wild, 19 trainers, 61 min)
+  - DUGTRIO_ALOLA:59 DUGTRIO:62 SWAMPERT:56 HIPPOWDON:59 MAROWAK:61 SANDSLASH:64
+  - against CORSOLA:56 HUNTAIL:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **TATE_AND_LIZA rematch, try 1: lost** (+6 above; before: 0 wild, 0 trainers, 2 min)
+  - DUGTRIO_ALOLA:59 DUGTRIO:63 SWAMPERT:57 HIPPOWDON:59 MAROWAK:62 SANDSLASH:64
+  - against CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **TATE_AND_LIZA rematch, try 2: won** (+7 above; before: 0 wild, 0 trainers, 2 min)
+  - DUGTRIO_ALOLA:59 DUGTRIO:63 SWAMPERT:57 HIPPOWDON:59 MAROWAK:62 SANDSLASH:65
+  - against CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **ROXANNE rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - DUGTRIO_ALOLA:59 DUGTRIO:63 SWAMPERT:58 HIPPOWDON:60 MAROWAK:63 SANDSLASH:65
+  - against CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **WATTSON rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 1 min)
+  - DUGTRIO_ALOLA:59 DUGTRIO:63 SWAMPERT:58 HIPPOWDON:60 MAROWAK:63 SANDSLASH:66
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
 
 ## ground-average-2-r3x54
 
@@ -117,3 +153,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+3 above; before: 6 wild, 43 trainers, 105 min)
   - DUGTRIO:47 GOLEM:51 MAROWAK:50 SANDSLASH:50 DUDUNSPARCE_TWO_SEGMENT:51 KROOKODILE:52
   - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: won** (+1 above; before: 8 wild, 31 trainers, 93 min)
+  - GARCHOMP:55 GOLEM:56 SANDSLASH:54 MUDSDALE:55 STEELIX:54 KROOKODILE:58
+  - against CORSOLA:49 CLAMPERL:47 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
