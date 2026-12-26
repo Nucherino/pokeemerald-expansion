@@ -14,6 +14,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 1 | 1.7 | 1.3 | 13.3 |
 | WINONA | 3 | 2 | 1.3 | 0.3 | 7.7 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | -0.7 | 5.7 |
+| JUAN | 3 | 3 | 1.0 | -0.7 | 13.3 |
+| JUAN rematch | 1 | 1 | 1.0 | 0.0 | 1.0 |
+| BRAWLY rematch | 1 | 1 | 1.0 | 1.0 | 4.0 |
 
 ## bug-average-0-r2x54
 
@@ -41,6 +44,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-1 above; before: 1 wild, 28 trainers, 60 min)
   - MASQUERAIN:49 SCOLIPEDE:47 BEAUTIFLY:47 CHARJABUG:44 BUTTERFREE:47 CRUSTLE:43
   - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+0 above; before: 18 wild, 30 trainers, 89 min)
+  - CRUSTLE:49 SCOLIPEDE:54 BEAUTIFLY:54 BUTTERFREE:53 MASQUERAIN:57 ARMALDO:53
+  - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
 
 ## bug-average-1-r2x54
 
@@ -68,6 +74,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+0 above; before: 13 wild, 32 trainers, 119 min)
   - BUTTERFREE:50 BUTTERFREE:49 BUTTERFREE:47 CHARJABUG:50 MASQUERAIN:50 BUTTERFREE:48
   - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (-1 above; before: 8 wild, 32 trainers, 78 min)
+  - MASQUERAIN:56 BUTTERFREE:54 BUTTERFREE:52 CHARJABUG:56 BUTTERFREE:56 PINSIR:53
+  - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **JUAN rematch, try 1: won** (+0 above; before: 1 wild, 2 trainers, 7 min)
+  - MASQUERAIN:58 BUTTERFREE:57 BUTTERFREE:55 CHARJABUG:57 BUTTERFREE:58 PINSIR:55
+  - against LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
 
 ## bug-average-2-r2x54
 
@@ -98,3 +110,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-1 above; before: 3 wild, 40 trainers, 78 min)
   - BUTTERFREE:49 VOLCARONA:44 NINJASK:46 MASQUERAIN:48 DUSTOX:47 BUTTERFREE:47
   - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (-1 above; before: 14 wild, 29 trainers, 81 min)
+  - BUTTERFREE:55 VOLCARONA:49 NINJASK:54 MASQUERAIN:54 DUSTOX:52 BUTTERFREE:56
+  - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **BRAWLY rematch, try 1: won** (+1 above; before: 4 wild, 15 trainers, 41 min)
+  - NINJASK:59 VOLCARONA:54 MASQUERAIN:58 BUTTERFREE:58 DUSTOX:56 BUTTERFREE:58
+  - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
