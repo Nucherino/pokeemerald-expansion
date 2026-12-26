@@ -15,10 +15,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 1 | 1.7 | -1.0 | 13.7 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 2.7 | 8.0 |
 | JUAN | 3 | 3 | 1.0 | 5.3 | 61.0 |
-| WATTSON rematch | 2 | 2 | 1.0 | 7.5 | 4.5 |
-| FLANNERY rematch | 2 | 2 | 1.0 | 8.0 | 0.0 |
+| WATTSON rematch | 3 | 3 | 1.0 | 8.7 | 4.7 |
+| FLANNERY rematch | 3 | 2 | 1.3 | 9.3 | 0.0 |
+| WINONA rematch | 1 | 1 | 1.0 | 13.0 | 0.0 |
+| ROXANNE rematch | 3 | 2 | 1.7 | 10.7 | 0.0 |
 | NORMAN rematch | 2 | 1 | 1.0 | 9.0 | 0.0 |
-| ROXANNE rematch | 2 | 1 | 2.0 | 9.0 | 0.0 |
 | SIDNEY | 2 | 1 | 2.5 | 5.5 | 9.0 |
 | PHOEBE | 2 | 2 | 1.5 | 5.0 | 0.0 |
 | GLACIA | 2 | 2 | 1.5 | 3.0 | 0.0 |
@@ -61,6 +62,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+9 above; before: 138 wild, 39 trainers, 277 min)
   - GALVANTULA:66 DEDENNE:61 EMOLGA:60 PIKACHU:60 MANECTRIC:60 ZEBSTRIKA:62
   - against CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **WATTSON rematch, try 1: won** (+11 above; before: 5 wild, 4 trainers, 20 min)
+  - GALVANTULA:69 DEDENNE:63 EMOLGA:62 PIKACHU:63 MANECTRIC:62 ZEBSTRIKA:64
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: lost** (+12 above; before: 0 wild, 0 trainers, 3 min)
+  - GALVANTULA:70 DEDENNE:64 EMOLGA:63 PIKACHU:63 MANECTRIC:63 ZEBSTRIKA:65
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **FLANNERY rematch, try 2: won** (+12 above; before: 0 wild, 0 trainers, 5 min)
+  - GALVANTULA:70 DEDENNE:64 EMOLGA:63 PIKACHU:64 MANECTRIC:63 ZEBSTRIKA:65
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WINONA rematch, try 1: won** (+13 above; before: 0 wild, 0 trainers, 5 min)
+  - GALVANTULA:71 DEDENNE:64 EMOLGA:63 PIKACHU:64 MANECTRIC:63 ZEBSTRIKA:65
+  - against GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **ROXANNE rematch, try 1: won** (+14 above; before: 0 wild, 1 trainers, 5 min)
+  - GALVANTULA:72 DEDENNE:65 EMOLGA:64 PIKACHU:65 MANECTRIC:64 ZEBSTRIKA:66
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
 
 ## electric-average-1-all54
 

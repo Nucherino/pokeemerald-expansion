@@ -8,3 +8,4 @@
 - [13:28, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road gate asks for 3 legendary Pokémon faced (quest log says 0 of 3) and 4 gym-leader rematches; I met Zekrom on Sky Pillar but it ran off and didn't count. Which legendaries count and where do I find them?
 - [13:28, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokemon faced (0 of 3) and 4 gym leader rematches. Where are the legendaries (Zekrom escaped at Sky Pillar top) and what is the next story step after Sootopolis?
 - [13:43, 8 badges, Underwater_Route127] Weather scientist says rain on Route 127 and to dive at the dark water; I dove on Underwater_Route127 but found no dark patch. Where exactly is the dark spot to dive into (MarineCave entrance)?
+- [14:20, 8 badges, RustboroCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokemon faced, only 1 done; where are the other two legendaries in this hack and how do I reach them?

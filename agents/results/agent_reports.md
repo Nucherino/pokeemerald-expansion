@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 02:55
+# Agent reports, Dec 26 03:10
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -80,7 +80,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:40 RustboroCity_Gym**: Start menu (the list POKéDEX, POKéMON, BAG, Aaa, SAVE, OPTION): the cursor stays where it was last time, so a blind "START + DOWN + A" opened OPTION and a later press went to SAVE instead of POKéMON. The labels are also unclear: "Aaa" is the trainer card but nothing says so. Change: label it "TRAINER" or "CARD", and put the cursor on POKéMON or show a short icon beside each entry. The party screen itself is clear: HP bars, status tags and the "Choose a POKéMON" line read well.
 - **6:39 FortreeCity_Gym**: Start menu: SAVE and OPTION sit right under POKéNAV and Aaa, with no label on the QUESTS entry; it only opens with SELECT inside the menu, and I pressed A on SAVE by accident and got a save prompt. Suggest a visible QUESTS entry in the list, and a Yes/No default of NO on the save prompt.
 
-## Lost, and asked for help (35)
+## Lost, and asked for help (36)
 
 ### electric-average-0-all54 (8 badges, playing)
 - **5:22 PetalburgCity_PokemonCenter_1F**: Norman's Petalburg gym: Spinda, Vigoroth, Kecleon, Linoone, Slaking. Our all-electric team lost. What is the best way to beat Slaking and Kecleon?
@@ -93,6 +93,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **13:28 SootopolisCity_PokemonCenter_1F**: Victory Road gate asks for 3 legendary Pokémon faced (quest log says 0 of 3) and 4 gym-leader rematches; I met Zekrom on Sky Pillar but it ran off and didn't count. Which legendaries count and where do I find them?
 - **13:28 SootopolisCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokemon faced (0 of 3) and 4 gym leader rematches. Where are the legendaries (Zekrom escaped at Sky Pillar top) and what is the next story step after Sootopolis?
 - **13:43 Underwater_Route127**: Weather scientist says rain on Route 127 and to dive at the dark water; I dove on Underwater_Route127 but found no dark patch. Where exactly is the dark spot to dive into (MarineCave entrance)?
+- **14:20 RustboroCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokemon faced, only 1 done; where are the other two legendaries in this hack and how do I reach them?
 
 ### electric-average-1-all54 (8 badges, done)
 - **0:06 Route103**: Next says meet Prof Birch's child on Route 103 north of Oldale, but no rival appears at the places I walked (north grass, Oldale side, near the boy 1 and the wild Electrike). Where exactly does the rival trigger?
