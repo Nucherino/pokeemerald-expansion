@@ -11,3 +11,6 @@
 - [10:14, 7 badges, MauvilleCity] Wattson is not in Mauville Gym (went to 5,2 inside, nobody) nor in Mauville City outside; where is Wattson standing so I can get the BASEMENT KEY for New Mauville's locked door?
 - [10:16, 7 badges, NewMauville_Entrance] I talked to the man at the bottom of Mauville Gym and got 'You've powered the door open!' but New Mauville's NewMauville_Entrance door (4,1) still says locked. Wattson is not in the gym or Mauville City. Which exact person or place gives the BASEMENT KEY?
 - [10:40, 7 badges, NewMauville_Entrance] New Mauville Entrance: the north door to NewMauville_Inside says 'The door is locked' and the Sky Pillar trial 1 (Eelektross) is inside. What unlocks it?
+- [11:13, 8 badges, EverGrandeCity] Victory Road is closed until I face three Hoenn legendary Pokémon; the state says 'the entry LEGENDS in this log says where they are' but I can't find a legends list. Where are the legendaries in this hack?
+- [11:59, 8 badges, Route119] Weather Scientist on Route 119 says a drought on Route 118 means a cave mouth near Route 118 (third legend); I can't find a cave mouth on Route 118 or Route 119 maps.
+- [13:02, 8 badges, VictoryRoad_B1F] Victory Road B1F boulder puzzle: go keeps pushing the boulder at (20,26) and loops back to Ever Grande City; which way through to the Pokemon League?

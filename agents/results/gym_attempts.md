@@ -15,11 +15,16 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 1 | 1.7 | -1.0 | 13.7 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 2.7 | 8.0 |
 | JUAN | 2 | 2 | 1.0 | 3.5 | 22.5 |
-| WATTSON rematch | 1 | 1 | 1.0 | 7.0 | 4.0 |
-| FLANNERY rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
-| ROXANNE rematch | 1 | 0 | 3.0 | 8.0 | 0.0 |
+| WATTSON rematch | 2 | 2 | 1.0 | 7.5 | 4.5 |
+| FLANNERY rematch | 2 | 2 | 1.0 | 8.0 | 0.0 |
+| NORMAN rematch | 2 | 1 | 1.0 | 9.0 | 0.0 |
+| ROXANNE rematch | 2 | 1 | 2.0 | 9.0 | 0.0 |
 | BRAWLY rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
-| NORMAN rematch | 1 | 0 | - | - | - |
+| SIDNEY | 1 | 1 | 1.0 | 4.0 | 6.0 |
+| PHOEBE | 1 | 1 | 1.0 | 3.0 | 0.0 |
+| GLACIA | 1 | 1 | 1.0 | 1.0 | 0.0 |
+| DRAKE | 1 | 1 | 1.0 | 6.0 | 0.0 |
+| WALLACE | 1 | 1 | 1.0 | 1.0 | 0.0 |
 
 ## electric-average-0-all54
 
@@ -86,6 +91,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+4 above; before: 24 wild, 36 trainers, 126 min)
   - LUXRAY:59 DEDENNE:57 BOLTUND:61 ROTOM:58 EELEKTROSS:56 MAGNEZONE:57
   - against CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **WATTSON rematch, try 1: won** (+8 above; before: 5 wild, 13 trainers, 53 min)
+  - ROTOM:64 DEDENNE:60 BOLTUND:66 EELEKTROSS:59 LUXRAY:64 MAGNEZONE:59
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 3 min)
+  - LUXRAY:65 DEDENNE:61 BOLTUND:66 EELEKTROSS:59 ROTOM:65 MAGNEZONE:60
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **NORMAN rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 4 min)
+  - MAGNEZONE:60 DEDENNE:61 BOLTUND:67 EELEKTROSS:60 ROTOM:65 LUXRAY:65
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **ROXANNE rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 1 min)
+  - LUXRAY:66 DEDENNE:62 BOLTUND:68 EELEKTROSS:61 ROTOM:66 MAGNEZONE:60
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
 
 ## electric-average-2-all54
 
@@ -140,3 +157,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN rematch, try 1: lost** (+9 above; before: 0 wild, 0 trainers, 2 min)
   - AMPHAROS:65 DEDENNE:63 GALVANTULA:66 MANECTRIC:60 BOLTUND:67 TADBULB:58
   - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **SIDNEY, try 1: won** (+4 above; before: 6 wild, 21 trainers, 71 min)
+  - GALVANTULA:72 DEDENNE:68 TADBULB:62 AMPHAROS:69 BOLTUND:71 MANECTRIC:63
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - GALVANTULA:72 DEDENNE:69 TADBULB:63 AMPHAROS:70 BOLTUND:71 MANECTRIC:64
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - GALVANTULA:72 DEDENNE:69 TADBULB:64 AMPHAROS:70 BOLTUND:72 MANECTRIC:64
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - GALVANTULA:73 DEDENNE:70 TADBULB:64 AMPHAROS:71 BOLTUND:73 MANECTRIC:65
+  - against DRAMPA:60 APPLETUN:60 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67
+- **WALLACE, try 1: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - GALVANTULA:73 DEDENNE:71 TADBULB:65 AMPHAROS:71 BOLTUND:74 MANECTRIC:65
+  - against WAILORD:67 TENTACRUEL:67 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73
