@@ -1,6 +1,6 @@
 """Self-check of harness.lua's compound commands: uv run tests/play/check_harness.py
 Walks a route in the player's bedroom with `path`, hits a wall, waits with `untilany`, and checks the event log
-and the crash snapshots. Run it after changing harness.lua."""
+and the crash snapshots, also one taken in the middle of a save (check_snapshot_in_save). Run it after changing harness.lua."""
 # /// script
 # dependencies = ["mcp>=1.2", "pillow"]
 # ///
@@ -9,6 +9,37 @@ import os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "agents", "mcp"))  # the emulator server
 import mcp_server as gba
 import story_check as story
+from check_save import damage
+
+
+def check_snapshot_in_save(run: story.Run) -> None:
+    """Loading a snapshot taken while the game saves must leave both save slots whole (BUG-009)."""
+    emu, save = run.emu, run.emu.folder / "game.sav"
+    half = 16  # sectors in half a flash chip: the fault needs a sector of the second half
+    counter = emu.symbols["gSaveCounter"]
+    for ups in (2, 0):  # one of two saves in a row goes to the second slot, sectors 14 to 27
+        run.press("START", release=30)
+        run.press("UP", ups)  # up from the top: OPTION, SAVE; the menu remembers it the second time
+        before = emu.read(counter, 1)[0]
+        reply = emu.command(f"untilany 1200 A !{counter:x}:ff:{before:x}").split()
+        assert reply[1] == "1", "the game never saved"
+        middle = None
+        for _ in range(400):
+            left = struct.unpack("<H", emu.read(emu.symbols["gFlashNumRemainingBytes"], 2))[0]
+            part = struct.unpack("<H", emu.read(emu.symbols["gSaveDataBuffer"] + 4084, 2))[0]
+            sector = (part + run.u32("gLastWrittenSector") % 0x10000) % 14 + 14 * ((before + 1) % 2)
+            if sector >= half and 1000 < left < 3000 and not middle:
+                middle = emu.folder / "states" / "in-save.ss"
+                emu.command(f"savestate {middle}")
+            emu.command("wait 1")
+        run.press("B", 4, release=30)
+        assert not damage(save.read_bytes()), damage(save.read_bytes())
+        if middle:
+            break
+    assert middle, "no snapshot in the middle of a save"
+    emu.command(f"loadstate {middle}")
+    emu.command("wait 600")  # the save goes on to its end
+    assert not damage(save.read_bytes()), f"a snapshot in the middle of a save damaged the save file: {damage(save.read_bytes())}"
 
 
 def main() -> None:
@@ -54,7 +85,10 @@ def main() -> None:
         assert len(snapshots) == 2, snapshots
         emu.command(f"path {coords:x} DD")
         emu.command(f"loadstate {max(snapshots, key=lambda p: p.stat().st_mtime)}")
-        print(f"ok: path, untilany, watch ({len(lines)} events), autostate")
+        emu.command("autostate - 0")
+        emu.command("wait 60")
+        check_snapshot_in_save(run)
+        print(f"ok: path, untilany, watch ({len(lines)} events), autostate, a snapshot in the middle of a save")
     finally:
         emu.close()
 

@@ -400,12 +400,15 @@ end
 -- savestate PATH and loadstate PATH: a full snapshot of the emulator.
 -- A snapshot only works with the exact ROM that made it: after a rebuild the
 -- game's code moves, and the snapshot still points at the old addresses.
+-- A snapshot holds the save file too. SAVESTATE.ALL puts it back in place. Without it (mGBA's default) mGBA works
+-- on a copy and forgets which half of the save chip the game had chosen: a snapshot taken while the game was saving
+-- then wrote the rest of that sector over the other save (BUG-009, "The save file is corrupted").
 function commands.savestate(path)
     return emu:saveStateFile(path) and "ok" or "err could not save state"
 end
 
 function commands.loadstate(path)
-    return emu:loadStateFile(path) and "ok" or "err could not load state"
+    return emu:loadStateFile(path, C.SAVESTATE.ALL) and "ok" or "err could not load state"
 end
 
 function commands.quit()

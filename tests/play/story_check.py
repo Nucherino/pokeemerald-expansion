@@ -30,6 +30,7 @@ from concurrent.futures import ThreadPoolExecutor
 import os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "agents", "mcp"))  # the emulator server
 import mcp_server as gba
+from check_save import damage
 from play.common import decode, squash
 from PIL import Image
 
@@ -536,6 +537,7 @@ class Run:
         state, save = self.emu.folder / "credits.state", self.emu.folder / "game.sav"
         self.emu.command(f"savestate {state}")
         saved = save.read_bytes()  # the Hall of Fame's save
+        self.problems += [f"credits: the Hall of Fame left a damaged save: {fault}" for fault in damage(saved)]
         ends, frames = {}, {}
         for how in ("watched", "skipped"):
             self.emu.command(f"loadstate {state}")
