@@ -1,13 +1,14 @@
-# Agent reports, Dec 26 02:10
+# Agent reports, Dec 26 02:25
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (4)
+## Bugs (5)
 
 ### fire-average-0-all54 (8 badges, playing)
 - **10:18 Route119_WeatherInstitute_2F**: Route119_WeatherInstitute_2F: the WeatherScientist's dialogue is cut off mid-sentence ("...the rain stays un…") and does not finish even on a second talk, so the instruction on where to dive is unclear.
 - **11:02 SkyPillar_1F**: SkyPillar_2F: from the arrival stairs at (10,2) every step down into row 5 (tried x=11, x=12, x=13) drops me to SkyPillar_1F at the same column. The only way from the arrival area to the rest of the floor (door to 3F at (3,1)) seems to pass row 5, so Ho-Oh at the top is unreachable. The cracked-floor tiles look like plain floor, with no sign or hint. Tried: go tool (says no way), manual steps around the holes.
 - **11:33 SkyPillar_2F**: Sky Pillar: on 2F the whole row 5 (x 10-13) drops you to 1F when stepped on, and the top-right part of 2F (where the 1F stairs arrive) is walled off from the left side and from the 3F door at (3,1). go() says no way to SkyPillar_3F, and no ladder, ledge, or cuttable obstacle is visible. Ho-Oh (legend 3 of 3) seems unreachable, so Victory Road is blocked. I tried: walking from 1F to 2F via the stairs at (10,1), trying (13,5) and (12,5), and bumping the wall at (8,2).
+- **12:01 Route118**: After beating Wattson's rematch in Mauville, go(to="JUAN") walked for a long time, then every call (go, state, look, keys, note) stopped answering and timed out after 900s. The game state may be wedged or the emulator link is down.
 
 ### fire-average-1-all54 (8 badges, done)
 - **2:52 SlateportCity_PokemonCenter_1F**: During a train call on Route 110 (6 wild battles, no shop visit, no trainer loss), money dropped from ¥7646 to ¥6950 (-¥696), and the run ended back at SlateportCity_PokemonCenter_1F with no message explaining the charge or the walk.
