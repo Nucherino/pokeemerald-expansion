@@ -6,7 +6,7 @@ Needs common, maps and Game."""
 import re
 import struct
 
-from .common import ASK_HINTS, FLAG_IDS, MAP_IDS, REPO, TRAINER_IDS, VAR_IDS, counted, decode, source, squash
+from .common import ASK_HINTS, FLAG_IDS, ITEM_IDS, MAP_IDS, REPO, TRAINER_IDS, VAR_IDS, counted, decode, source, squash
 from .maps import LEAGUE, LEAGUE_HALL, area, storm
 from .game import Game
 
@@ -91,6 +91,15 @@ GFX_NAMES = counted("include/constants/event_objects.h", "OBJ_EVENT_GFX_")
 LEGENDS = {"TerraCave_End": "a storm's legendary", "MarineCave_End": "a storm's legendary",
            "SkyPillar_Top": "your type's own legendary", "SootopolisCity": "your type's own legendary"}
 LEGENDS |= dict.fromkeys(("DesertRuins", "IslandCave", "AncientTomb", "CaveOfOrigin_B1F"), "a legendary of your type")
+
+
+def waits(folder: str, entry: dict) -> bool:
+    """Whether this entry of a map's file is something a player came for: a legendary, a trial's guardian, the totem.
+    (The same as `shows` names them.)"""
+    if "_VAR_" not in entry["graphics_id"]:
+        return False
+    return (entry["script"] in ("Common_EventScript_TrialGuardian", "Common_EventScript_DenTotem")
+            or folder in LEGENDS and int(entry["graphics_id"].rsplit("_", 1)[1], 16) < 2)
 
 
 def shows(g: Game, folder: str, number: int, live: dict | None = None) -> tuple[str, str]:
@@ -320,6 +329,29 @@ def _next_steps() -> list[tuple[str, str]]:
 NEXT_STEPS = _next_steps()
 
 
+def _trial_adds() -> tuple[dict[str, str], str]:
+    """What the quest log puts after the open trial's line (src/monotype/mentor.c): {map folder: where on it the guardian
+    stands} (GetTrialSpot) and who has New Mauville's key. (`state` left both out, TLS-071.)"""
+    code = source("src/monotype/mentor.c")
+    plain = lambda text: re.sub(r"\\[nlp]", " ", text)
+    spots = code[code.index("static const u8 *GetTrialSpot("):code.index("static void AppendTrialSpot(")]
+    spots = {MAP_IDS[m]: plain(text) for m, text in re.findall(r'case (MAP_\w+):\s*return COMPOUND_STRING\("(.*?)"\);', spots)}
+    key = re.search(r'COMPOUND_STRING\("\\p(WATTSON [^"]*)"\)', code)
+    assert spots and key, "src/monotype/mentor.c: the trial's spot or WATTSON's key reads differently now: fit _trial_adds to it"
+    return spots, plain(key[1])
+
+
+TRIAL_SPOTS, TRIAL_KEY = _trial_adds()
+
+
+def after_trial(g: Game, site: tuple) -> str:
+    """The quest log's sentences after the trial's line, for the guardian `site` (trial)."""
+    said = [TRIAL_SPOTS.get(site[0], "")]
+    if site[0] == "NewMauville_Inside" and ITEM_IDS["BASEMENT_KEY"] not in [i for i, _ in g.bag()["Key Items"]]:
+        said.append(TRIAL_KEY)
+    return "".join(" " + line for line in said if line)
+
+
 def next_step(g: Game) -> str:
     """The quest log's first line, as START > QUESTS shows it now. (Dec 23: `state` gave only the Badge's line, so players
     circled Lilycove for hours where the log itself says "Climb MT. PYRE".)"""
@@ -363,7 +395,8 @@ def next_step(g: Game) -> str:
     for test, text in NEXT_STEPS:
         if eval(test, {"__builtins__": {}}, names):
             site = trial(g) if "{STR_VAR_3}" in text else None
-            return text.replace("{STR_VAR_2}", str(names["trials"])).replace("{STR_VAR_3}", f"{site[1].replace('_', ' ')}, waiting in {site[0]}." if site else "a guardian.")
+            return text.replace("{STR_VAR_2}", str(names["trials"])).replace(
+                "{STR_VAR_3}", f"{site[1].replace('_', ' ')}, waiting in {site[0]}.{after_trial(g, site)}" if site else "a guardian.")
     goal = struct.unpack_from("<I", g.e.rom, g.at["sStoryGoals"] - gba.ROM_START + 4 * badges)[0] - gba.ROM_START
     return decode(g.e.rom[goal:goal + 400])
 

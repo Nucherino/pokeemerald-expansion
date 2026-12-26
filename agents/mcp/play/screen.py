@@ -177,7 +177,7 @@ class ReadsScreen:
             elif text:
                 said.append(text)
             if text and is_news(text, decode(self.e.read(self.save2(), 8))):
-                self.news = self.news[-19:] + [text]  # kept for the reply, however much is said after it (replies.with_news)
+                self.news = self.news[-59:] + [text]  # kept for the reply, however much is said after it (replies.with_news)
             battle, screen = self.in_battle(), self.screen()
             if text and not battle:  # the field's lines, kept for the automatic battler: what is said after a fight (TLS-050)
                 if self.field and text.startswith(self.field[-1]):

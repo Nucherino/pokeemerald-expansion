@@ -49,6 +49,7 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
         self.deadline = float("inf")  # when the tool call that is running should hand back (play_tools.telling)
         self.unfinished = None  # a search of a room cut short by that (walking.search)
         self.pending = None  # ...and the trip it belongs to (travel.go)
+        self.stalled = None  # ((label, map, x, y), how many calls in a row `go` handed back from there without a step)
         self.field: list[str] = []  # the field's last lines (screen.advance)
         self.news: list[str] = []  # what the game told that no reply has carried yet (screen.is_news)
         self.page, self.fight, self.roster = ("", 0), False, []
@@ -80,6 +81,9 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
         for folder, flag, tiles, *_ in SHUT:
             if flag == "CAVE_OF_ORIGIN":  # VAR_SOOTOPOLIS_CITY_STATE 6: the old man is back before the door
                 opened = self.badges() >= 8 or struct.unpack("<H", self.e.read(self.save1() + self.vars_at + 2 * 0x5E, 2))[0] < 6
+            elif flag == "NEW_MAUVILLE_DOOR":  # VAR_NEW_MAUVILLE_STATE: 0 until opened; with the key `go` walks up and it asks
+                opened = (struct.unpack("<H", self.e.read(self.save1() + self.vars_at + 2 * 0xBA, 2))[0] > 0
+                          or ITEM_IDS["BASEMENT_KEY"] in [i for i, _ in self.bag()["Key Items"]])
             else:
                 opened = self.flag(flag if isinstance(flag, int) else FLAG_IDS[flag])
             closed.setdefault(folder, set()).update(set() if opened else tiles)

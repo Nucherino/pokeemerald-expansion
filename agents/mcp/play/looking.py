@@ -3,10 +3,10 @@ Needs common, maps, walking, story and Game."""
 
 import struct
 
-from .common import ASK_HINTS, ITEM_NAMES, MAP_IDS, MOVE_NAMES, clock, item_text
+from .common import ASK_HINTS, FLAG_IDS, ITEM_NAMES, MAP_IDS, MOVE_NAMES, clock, item_text
 from .maps import LEAGUE_HALL, SHUT, area, journey, same_level, storm
 from .game import game
-from .story import gym_tip, next_step, prop, shows, story
+from .story import gym_tip, next_step, prop, shows, story, waits
 from .walking import in_the_way
 
 gba = None  # mcp_server, set by play_tools.register()
@@ -96,6 +96,25 @@ def look(name: str, radius: int = 8) -> str:
                 beaten = g.beaten(trainer)
                 what += f": trainer {trainer}" + (" (beaten)" if beaten else " (NOT beaten" + (", will challenge you on sight)" if entry["trainer_type"] != "TRAINER_TYPE_NONE" else ")"))
         legend.append(f"  {letter} ({o['x']}, {o['y']}) {what}")
+    # What a player came for is listed however far off it stands. The game has not spawned it yet, and `go` leaves you at
+    # the Cave of Origin's mouth, ten tiles above its legendary: no one was listed there (47 games took it for empty, TLS-064).
+    for n, entry in enumerate(entries):
+        x, y, flag = entry["x"], entry["y"], entry["flag"]
+        if not waits(a.folder, entry) or any(o["here"] and o["local"] == n + 1 for o in live):
+            continue
+        if abs(x - me["x"]) <= 6 and abs(y - me["y"]) <= 4:
+            continue  # in view and not there: gone
+        # (a map's own temporary flags, as a guardian's, are written as sums in flags.h)
+        number = int(flag.rsplit("_", 1)[1], 16) if flag.startswith("FLAG_TEMP_") else FLAG_IDS.get(flag)
+        if number and g.flag(number):
+            continue
+        species, known = shows(g, a.folder, n)
+        hint = f' (farther than you see: go(to="{species}") walks up to it)' if "go(to=" not in known and species != "a Pokémon" else ""
+        letter = "-"
+        if abs(x - me["x"]) <= radius and abs(y - me["y"]) <= radius:
+            letter = "abcdefghijklmnopqrstuwxyz"[len(legend) % 25]
+            letters[(x, y)] = letter
+        legend.append(f"  {letter} ({x}, {y}) {species}, {known}{hint}")
     warps = {(w["x"], w["y"]): w for w in a.json.get("warp_events", [])}
     signs = {(b["x"], b["y"]): b for b in a.json.get("bg_events", []) if b["type"] == "sign"}
     # What the story shuts a road with is no person on the map: Lilycove's WAILMER are tiles, and read as open sea (TLS-062).

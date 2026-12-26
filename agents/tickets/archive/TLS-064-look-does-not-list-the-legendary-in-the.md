@@ -2,7 +2,7 @@
 id: TLS-064
 team: tools
 title: `look` does not list the legendary in the Cave of Origin until the player is near it
-status: open
+status: done
 needs_owner: no
 size: normal
 seen: 47
@@ -22,3 +22,8 @@ List the map file's objects inside the radius that no flag hides (as the doors a
 ## Log
 
 - tools lead, r3x54: counted over the games' session replies; nothing run in the game.
+- coder, Dec 26: fixed. Reproduced from `fairy-average-1-r3x54` (flags of the spot set back to not yet beaten): `look`
+  in the Cave of Origin listed spawned objects only. The Sky Pillar's summit had the same fault (the legendary 8 rows
+  up from the door). `look` now lists a legendary, guardian or totem of the map however far off: "(9, 13)
+  ENAMORUS_INCARNATE, a legendary of your type (farther than you see: go(to=...) walks up to it)". Checks: a part in
+  check_play `check_routes` (both places).

@@ -2,6 +2,9 @@
 And what a reply must not leave out (with_news): what the game told on the way, and what changed without a word.
 Needs common and Game."""
 
+import re
+from collections import Counter
+
 from .common import ITEM_IDS, ITEM_NAMES, MEGA_STONES, decode, item_text, squash
 from .game import Game
 
@@ -38,7 +41,14 @@ def mega_hint(g: Game) -> str:
 def with_news(g: Game, before: tuple[int, set[int]] | None, reply: str) -> str:
     """`reply` plus the news it doesn't have yet. A tool reads on through a whole script and keeps only its last lines,
     and the automatic battler none: a guardian joined, its rewards were handed out, and the reply said "You can move"."""
-    heard = [f'"{text}"' for text in g.news if squash(text) not in squash(reply)]
+    heard = []
+    for text, times in Counter(g.news).items():
+        if squash(text) in squash(reply):
+            continue
+        # A trip fights many and `auto` Mega Evolves in each: the same line eleven times under the fights read as the
+        # game replaying a message (33 games, TLS-066).
+        mega = re.match(r"(.+?) has Mega Evolved into ", text)
+        heard += [f"{mega[1]} Mega Evolved in {times} of these fights."] if mega and times > 1 else [f'"{text}"'] * times
     g.news = []
     after = holdings(g)
     if before and after:

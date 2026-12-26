@@ -153,6 +153,10 @@ SHUT = [
     ("Route111", "FLAG_REGI_DOORS_OPENED", {(29, 87)}, "the door of the DESERT RUINS is shut", "It is " + SEALED_DOOR),
     ("Route105", "FLAG_REGI_DOORS_OPENED", {(9, 20)}, "the door of the ISLAND CAVE is shut", "It is " + SEALED_DOOR),
     ("Route120", "FLAG_REGI_DOORS_OPENED", {(7, 55)}, "the door of the ANCIENT TOMB is shut", "It is " + SEALED_DOOR),
+    # New Mauville's door, shut until its key is had (not a flag: Game.refresh): `go` walked up to it call after call, and
+    # "The door is locked." was all the game said (an Electric game, three hours, TLS-071).
+    ("NewMauville_Entrance", "NEW_MAUVILLE_DOOR", {(4, 1)}, "New Mauville's door is locked",
+     'WATTSON in Mauville City has the key: go(to="MauvilleCity"), then go(to="Wattson") and `interact`. At the door answer Yes.'),
     ("SealedChamber_OuterRoom", WALLS["SealedChamber_OuterRoom"][0], {(10, 2)}, "the chamber's back wall is shut",
      WALLS["SealedChamber_OuterRoom"][1]),
 ]
@@ -189,6 +193,10 @@ class Area:
         # Trees and rocks can be cleared (Cut, Rock Smash) once the Badge allows: {tile: which}.
         self.clearable = {(o["x"], o["y"]): re.search("CUTTABLE_TREE|BREAKABLE_ROCK", o["graphics_id"]).group()
                           for o in self.json.get("object_events", []) if re.search("CUTTABLE_TREE|BREAKABLE_ROCK", o["graphics_id"])}
+        # Triggers that only note where you stand (Rusturf Tunnel's three by its rocks) are no floor switches (TLS-067).
+        quiet = {label for label, body in re.findall(r"^(\w+)::?\n((?:(?!^\w+::?$).*\n)*)", script, re.M)
+                 if re.fullmatch(r"(?:\s*(?:setvar [^\n]*|end|@[^\n]*)?\n)+", body)}
+        self.switches = [(c["x"], c["y"]) for c in self.json.get("coord_events", []) if c.get("script") not in quiet]
         self.fixed = {(o["x"], o["y"]) for o in self.json.get("object_events", [])
                       if "PUSHABLE_BOULDER" in o["graphics_id"]
                       or o["flag"] == "0" and re.search("MOVEMENT_TYPE_(FACE|LOOK_AROUND|NONE)", o["movement_type"])}
@@ -442,11 +450,16 @@ class Area:
         warps = {spot: w for spot, w in warps.items() if not (self.inside(*spot) and self.water(*spot) and not re.search("WARP|DOOR", self.tile(*spot)[2]))}
         dived = set()
         ways = set(warps) | self.cracks | {stand for stand, *_ in RIDES.get(self.folder, ())}
-        if not (self.dive and "DIVE" in can):  # only a door, a hole, a ride or an edge leads out: not every tile is asked
-            came = [p for p in came if (p[0], p[1]) in ways or p[0] in (0, self.width - 1) or p[1] in (0, self.height - 1)]
+        dive, right, bottom = self.dive if "DIVE" in can else [], self.width - 1, self.height - 1
+        # Only a door, a hole, a ride, an edge or a dive leads out (a dive from the sea floor, or while surfing): not every
+        # tile is asked. A plan passes some two thousand ways into maps, and this was two thirds of its time (TLS-068).
+        came = [p for p in came if p[0] == 0 or p[1] == 0 or p[0] == right or p[1] == bottom or (p[0], p[1]) in ways
+                or dive and (self.underwater or p[3])]
+        route = self.folder.removeprefix("Underwater_")
+        borders = [(c["direction"], c["offset"], area(MAP_IDS[c["map"]])) for c in self.json.get("connections") or [] if c["map"] in MAP_IDS]
         for place in came:
             x, y = place[0], place[1]
-            for there, spot in self.dive if "DIVE" in can else []:
+            for there, spot in dive:
                 b, behaviour = area(there), self.tile(x, y)[2]
                 tx, ty = spot or (x, y)
                 if self.folder == "Underwater_SealedChamber" and (there == "SealedChamber_OuterRoom") != ((x, y) == SEALED_SURFACE):
@@ -465,7 +478,6 @@ class Area:
             # last dynamic warp pointed (Littleroot): `go` from Lilycove looped through the Move Deleter's house (five runs, Dec 20).
             if w and w["dest_map"] == "MAP_DYNAMIC" and DYNAMIC and self.folder in ("TerraCave_Entrance", "Underwater_MarineCave"):
                 yield place, "", *DYNAMIC[0]
-            route = self.folder.removeprefix("Underwater_")
             if w and STORM_NOW and w["dest_map"] in STORM_CAVES and route.startswith("Route"):
                 # Shut unless the storm is here. On land a route has two mouths, both doors in its file, and one is open:
                 # Route 118's other one is where the totem stands, and `go` went round in a loop at it (TLS-059).
@@ -479,10 +491,9 @@ class Area:
             for stand, key, there, spot in RIDES.get(self.folder, ()):
                 if (x, y) == stand and (self.folder, stand) not in LOCKED:
                     yield place, key, there, *spot
-            for c in self.json.get("connections") or []:
-                if c["map"] not in MAP_IDS:
-                    continue
-                b, off, d = area(MAP_IDS[c["map"]]), c["offset"], c["direction"]
+            if not (x == 0 or y == 0 or x == right or y == bottom):
+                continue
+            for d, off, b in borders:
                 if d == "up" and y == 0:
                     yield place, "U", b.folder, x - off, b.height - 1
                 elif d == "down" and y == self.height - 1:

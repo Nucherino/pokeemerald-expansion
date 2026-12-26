@@ -22,3 +22,9 @@ Say the map and tile in the handback; after two with no movement give up with a 
 ## Log
 
 - tools lead, r3x54: counted over the games' session replies; nothing run in the game.
+- coder, Dec 26: partly. The stuck state itself (`fairy-average-1`, Route118 (43, 11), 12 minutes without moving) was
+  not reproduced: on the restored save `go` moves from there. Found on that trip: each leg to a Gym Leader behind a
+  puzzle searched the whole world three or four times (3 to 6 s each) and could outlast a call; now once or twice, and
+  a search is about 1.7 times faster. The handback names the map and tile; the second in a row without a step gives
+  the trip up and says why. Checks: a part in check_play `check_routes`.
+- Dec 26, orchestrator: taken into `dev` with the batch. Stays open: the stall on Route 118 (43, 11) was not reproduced; what changed is that a handback says where the player stands and a second one without a step gives the trip up.

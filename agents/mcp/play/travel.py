@@ -318,13 +318,33 @@ def go(name: str, to: str, fight: bool = True) -> str:
     pressed, been, weighed = set(), {}, set()  # (weighed: the boulders looked at, from where)
     views, arrived, spot = {}, None, None  # (for blocked_by: who stood where on each map of this trip)
     deadline, heals, cleared, halted = g.deadline, 0, set(), {}  # (one deadline for the whole call, trips inside it too)
-    later = lambda: f"Still on the way to {label}: this call's time is up. Call `go` again."
+    def spot_now() -> tuple:
+        me = g.player()
+        return g.map_folder(), me["x"], me["y"]
+    # Where this call began, and how many calls in a row handed this trip back from there (TLS-068).
+    began, tried = None if nested else spot_now(), []
+    stalled = None
+    if not nested:
+        stalled, g.stalled = g.stalled, None
+    def later(searching: bool = False) -> str:
+        """The handback when the call's time is up. The second one running without a step gives the trip up: a plan that
+        outlasts the call, or a walk that doesn't get through, comes out the same every time (27 calls on one tile)."""
+        here = spot_now()
+        at = f"{here[0]} ({here[1]}, {here[2]})"
+        if not nested and not searching and here == began and not heard:  # (a room's search goes back to its start by design)
+            count = stalled[1] + 1 if stalled and stalled[0] == (label, here) else 1
+            if count == 2:
+                why = f"a step toward ({tried[-1][0]}, {tried[-1][1]}) doesn't get through" if tried else "working out the way took the whole call"
+                return (f"Gave up on the way to {label}: two calls in a row ran out of time without a step from {at}: {why}. "
+                        "`look` shows who stands near; go(to=...) a place or a tile closer by first, or `fly` to a town near it.")
+            g.stalled = ((label, here), count)
+        return f"Still on the way to {label}: this call's time is up. Call `go` again. (Now on {at}.)"
     def searched(number: int, spot: tuple) -> str:
         """The way to someone walked out in the room itself (walking.search), and what is found there."""
         found = search(g, spot)
         if found is None:
             g.pending = {"target": target, "number": number, "spot": spot}
-            return told() + later() + g.poll()
+            return told() + later(True) + g.poll()
         if not found:
             return ""
         walk_xy(g, *spot)
@@ -336,7 +356,7 @@ def go(name: str, to: str, fight: bool = True) -> str:
         said = mossdeep(g)
         if said is False:
             g.pending = {"target": target, "spot": None}
-            return told() + later() + g.poll()
+            return told() + later(True) + g.poll()
         if said is None:
             deadline = float("inf")  # it failed: go on to say so, not "call again" for ever
         return said or None
@@ -561,22 +581,31 @@ def go(name: str, to: str, fight: bool = True) -> str:
         leg = plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me, wild=False), g.can(), arrived)
         if os.environ.get("PLAY_DEBUG"):
             print("LEG", folder, me["x"], me["y"], to, sorted(in_the_way(g, a, me)), sorted(g.can()), leg if leg is None else leg[:12] if isinstance(leg, (list, str)) else leg, file=open(os.environ["PLAY_DEBUG"], "a"))
+        # A Leader behind the Gym's switches or puzzle can't be planned to from outside (Wattson from Mauville's Center:
+        # nine "No way"s, Tate and Liza, Dec 20): first into the Gym, where its switches and maze are handled. Worked out
+        # here: where it leads in, the two plans below (each the whole world over) are not asked for every leg (TLS-068).
+        inside = None
+        if leg is None and target[0] == "person" and folder != target[1] and "_Gym" in target[1]:
+            inside = plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me), g.can(), lambda b, came: b.folder == target[1])
         # (before the ways round below: from Rustboro they stepped on the city's triggers for sixty legs and gave up)
-        if leg is None and "MACH_BIKE" not in g.can():
+        if leg is None and inside is None and "MACH_BIKE" not in g.can():
             start, taken = (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me, wild=False)
             rocks = set(boulders(g, a).values()) if "PUSHABLE_BOULDER" in g.can() else set()  # (those are dealt with below)
             if plan(folder, start, taken - rocks, g.can(), arrived) is None and plan(folder, start, taken, g.can() | {"MACH_BIKE"}, arrived) is not None:
                 return told() + f"No way to {label}: {need_bike(g)}" + g.poll()
         # A Gym's barriers: step on a floor switch not tried yet, look again. Indoors only: a town's triggers are no
         # switches, and with people walking about each state was new (60 legs on Littleroot's, before the boat, TLS-062).
-        if leg is None and a.width * a.height <= 2500 and a.json.get("map_type") not in OUTDOORS:
+        # ...and none where the Gym asked for can be walked to: the way there needs no switch here (TLS-067).
+        if leg is None and inside is None and a.width * a.height <= 2500 and a.json.get("map_type") not in OUTDOORS:
             came = a.reach((me["x"], me["y"]), me["elevation"], me["surfing"], in_the_way(g, a, me), can=g.can())
             # Once for each state of the doors: New Mauville's blue and green buttons undo each other, and its
             # way in needs a button pressed again after another (Psychic and Steel went round in loops, Dec 18).
             # (and of the statues: Mossdeep's switches turn objects, not tiles, so each switch was tried only once, Dec 20)
-            doors = hash((a.blocks, frozenset((o["x"], o["y"]) for o in g.objects() if o["here"] and o["index"] != me["index"])))
-            switch = switch_order(g, a, me, arrived) or next(((c["x"], c["y"]) for c in a.json.get("coord_events", [])
-                           if (folder, c["x"], c["y"], doors) not in pressed and any(n[0] == c["x"] and n[1] == c["y"] for n in came)), None)
+            # (not the wild Pokémon nor your follower: they walk about, and each step made every switch a new try)
+            doors = hash((a.blocks, frozenset((o["x"], o["y"]) for o in g.objects()
+                                              if o["here"] and o["index"] != me["index"] and not o["wild"] and o["local"] < 0xFE)))
+            switch = switch_order(g, a, me, arrived) or next(((x, y) for x, y in a.switches
+                           if (folder, x, y, doors) not in pressed and any(n[0] == x and n[1] == y for n in came)), None)
             if switch:
                 pressed.add((folder, *switch, doors))
                 if (me["x"], me["y"]) == switch:  # standing on it already: off and on again (Mossdeep's red switch, 22 "No way"s, Dec 20)
@@ -604,10 +633,8 @@ def go(name: str, to: str, fight: bool = True) -> str:
             if g.map_folder() != folder:
                 been.clear()
                 continue
-        if leg is None and target[0] == "person" and folder != target[1] and "_Gym" in target[1]:
-            # A Leader behind the Gym's switches or puzzle can't be planned to from outside (Wattson from Mauville's Center:
-            # nine "No way"s, Tate and Liza, Dec 20): first into the Gym, where its switches and maze are handled.
-            leg = plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me), g.can(), lambda b, came: b.folder == target[1])
+        if leg is None:
+            leg = inside
         if leg is None and folder != "SootopolisCity_Gym_1F" and target[0] == "person" and target[1] == "SootopolisCity_Gym_1F":
             # Juan can't be planned to until the ice is walked: first to his floor (from the basement: down the slides, up the ladder)
             leg = plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me), g.can(), lambda b, came: b.folder == "SootopolisCity_Gym_1F")
@@ -798,9 +825,13 @@ def go(name: str, to: str, fight: bool = True) -> str:
             been.clear()
             continue
         if leg is None:
-            later = frozenset({"CUTTABLE_TREE", "BREAKABLE_ROCK", "SURF", "DIVE", "WATERFALL"})
-            if plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me) - set(a.clearable), later, arrived) is not None:
-                return told() + (f"No way to {label} yet: the road needs a field move you don't have. Cut comes with Badge 1, Rock Smash with 3, "
+            moves = frozenset({"CUTTABLE_TREE", "BREAKABLE_ROCK", "SURF", "DIVE", "WATERFALL"})
+            start, taken = (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me) - set(a.clearable)
+            if plan(folder, start, taken, moves, arrived) is not None:
+                shut = next((what for move, what in (("BREAKABLE_ROCK", "Breakable rocks shut the road"), ("CUTTABLE_TREE", "Trees to Cut shut the road"))
+                             if move not in g.can() and plan(folder, start, taken, g.can() | {move}, arrived) is not None),
+                            "The road needs a field move you don't have")
+                return told() + (f"No way to {label} yet. {shut}. Cut comes with Badge 1, Rock Smash with 3, "
                         "Surf with 5, Dive with 7, Waterfall with 8, and no Pokémon needs to know the move: `go` uses it. If the story sends you there now, it gives you a ride (a boat, a cable car): "
                         "talk to the person who offers it. Mr. Briney's boat waits where you last got off it: Route104_MrBrineysHouse, the beach of "
                         f"Route109 (south of Slateport) or DewfordTown. Otherwise come back later.{way(g)}") + g.poll()
@@ -857,6 +888,7 @@ def go(name: str, to: str, fight: bool = True) -> str:
                     continue
             return told() + (met(g, label, number) if why == "free" and not said else "") + report(g, why, said)
         x, y, step, _ = leg
+        tried.append((x, y))
         why, exact = walk_xy(g, x, y)
         if os.environ.get("PLAY_DEBUG"):
             print("WALK", (x, y), why, exact, g.player()["x"], g.player()["y"], file=open(os.environ["PLAY_DEBUG"], "a"))
