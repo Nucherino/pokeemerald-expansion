@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 02:09
+# Agent reports, Dec 26 02:11
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -6,7 +6,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (9)
 
-### ground-average-0-all54 (8 badges, playing)
+### ground-average-0-all54 (8 badges, done)
 - **0:47 RustboroCity_PokemonCenter_1F**: Lost to Tommy (Geodude + Dwebble, Lv10) before Roxanne's gym: a Ground-only team has very few damaging Ground moves early (Mud-Slap 20 power, Mud Shot only as a TM), so my Normal moves did little. Geodude/Dwebble fights take 20 turns. Earthquake/Dig are not sold in Rustboro's TM clerk, so early Ground-type damage is scarce.
 - **2:11 GraniteCave_B1F**: Wild CUBONE (Lv17) in Granite Cave B1F: my catch call threw one Poké Ball and the Cubone was still in battle, then my Diglett fainted in one hit from it; after I switched to Sandshrew, one Bulldoze KO'd the Cubone before I could weaken it safely, so the catch was lost. There was no clear way to weaken it without knocking it out; a Ball with the wild Pokémon at low HP should be possible, or the catch tool should warn that a KO will happen.
 - **11:41 MossdeepCity_PokemonCenter_1F**: Tate and Liza (Mossdeep rematch, 2 losses): Chimecho, Lunatone and Solrock all have Levitate, so every Ground move does nothing to them, and Gardevoir (Psychic/Fairy) resists Fighting to x0.25. For a Ground-only team the only super-effective options are Dark (Brutal Swing) and nothing else: TM88 Phantom Force, TM95 Hydro Pump and TM66 Energy Ball are all 'not compatible' with every Ground Pokémon I own. Monotype players need a way to get some Ghost, Water or Grass coverage, or the gym becomes a wall.
@@ -23,9 +23,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (27)
+## Reviews (29)
 
-### ground-average-0-all54 (8 badges, playing)
+### ground-average-0-all54 (8 badges, done)
 - **0:55 RustboroCity_Gym**: Score 3/5. Fun: the ground-only run is a real constraint that makes every catch matter, and Roxanne's Nosepass fell neatly to Mud Slap once I'd healed up. Dragged: the Tommy loss came from a team with only one real ground attack, and the road to the gym had too many trainers to fight in a row without a Pokémon Center. Confusing: the monotype rule is only explained by the Professor's aide, so I had to find out that Drilbur's Mud Slap wasn't enough by losing. Team: Diglett, Sandshrew and Drilbur are fine, but Ground-type coverage is thin until TMs like Mud Shot and Rock Tomb arrive; Diglett carried this fight alone.
 - **2:07 DewfordTown_Gym**: Score 3 of 5. Badge 2 (Knuckle) came after a rough fight: Brawly's Fighting team hits hard and my all-Ground team has only neutral coverage against Fighting, so every trainer felt like a coin flip and I lost to Brawly once already at lower levels. Fun parts: Diglett and Sandshrew feel strong early, the Exp. Share spreads XP well, and the Rusturf Tunnel and Devon goods story beats are nice. What dragged: the long walk between Rustboro and Dewford with few Ground-type wild spots to level on. Confusing: nothing major, but it is not obvious which routes hold Ground Pokémon to catch. Monotype Ground feels thin in the mid-game: Fighting, Water and Grass enemies wreck the team, and only Mud Shot/Bulldoze/Rock Tomb carry it.
 - **2:49 MauvilleCity_Gym**: Third badge (Dynamo) with an all-Ground team at about level 25. Wattson's Electric team is an easy fight for Ground types, and the gym's door-trap puzzles are a fun touch. The early story (Rival fight, Stone's letter, Brawly) was longer than it needed to be, and the level curve before Brawly was tight. Overall a fun, readable run so far.
@@ -34,6 +34,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:19 FortreeCity_Gym**: 8/10. The Winona fight was a good test: her Flying types (Dodrio, Tropius, Pelipper, Swellow, Skarmory, Swablu) mostly shrug off a mono-Ground team, so I had to rotate in Rock moves (Rock Tomb, Rock Slide) and a Steel-typed Excadrill, and that felt like real strategy rather than a wall. The team felt powerful: Excadrill, Mudsdale, and the Dugtrio pair carried most of the run, and the Exp. Share spread levels evenly. What dragged a bit is that Ground-only coverage means a whole class of Flying bosses needs off-type TMs, and Rock Slide/Rock Tomb run out of PP fast (Rock Slide had 1 PP left by the end). Skarmory's Steel Wing also hit pure Ground Pokémon much harder than I expected.
 - **9:01 MossdeepCity_Gym**: 8/10. The Mind Badge fight was the most fun stretch so far: a real double battle where the Ground team had to read each Pokémon and swap attacks, and beating Tate & Liza felt earned. The team felt powerful and the bosses were strong (Lunatone and Solrock hit hard, Gardevoir and Grumpig are dangerous). What dragged was the Levitate immunities: Chimecho, Solrock and Lunatone shrug off every Ground move with only a small 'It doesn't affect' line, so a monotype Ground player can lose a long fight without knowing why. My first attempt was lost because the switch numbering did not match the state list, which made it hard to bring in the right Pokémon.
 - **10:30 SootopolisCity_Gym_1F**: 8/10 Badge 8 (Juan, Sootopolis) went smoothly with an all-Ground team; Juan's Water/Rock team was an easy Earthquake showcase. The Sky Pillar Landorus encounter felt anticlimactic: a Master Ball throw triggered a cutscene and it flew off, so the legendary was never catchable that way. The story around Maxie, Archie and Wallace in Sootopolis is a good payoff. The Victory Road gate (3 legends plus 4 gym rematches) is a clear, fair-feeling hurdle, though a bit of a grind.
+- **14:07 EverGrandeCity_HallOfFame**: 8/10 The Ground-only run was a satisfying climb: the monotype limit made Dugtrio, Excadrill and Mudsdale the stars, and Earthquake's 4x hits on Water and Ice types carried the Glacia and Drake rooms. The Elite Four rooms heal you between fights and the Hall of Fame comes quickly after Wallace, which is a good pace. Glacia was the hardest room: Ice Beam and Surf one-shot fragile Ground members, and a mid-fight Hyper Potion on Excadrill was wasted to a paralysis turn and a Surf KO. Some rooms feel like they need a rematch-style grind to be safe, and a Ground-only team with no water answer relies heavily on Earthquake PP. Overall I'd call it fun and well paced, with the boss rooms the best part.
+- **14:07 LittlerootTown_BrendansHouse_2F**: 8/10 The run reached the Hall of Fame with 8 badges and a Ground monotype team (Dugtrio x2, Sandaconda, Excadrill, Sandslash, Mudsdale), and the credits rolled. Best part: the Elite Four and Champion Wallace fell fast once the team was levelled to about 70-76, and Ground's type advantage against Steel, Electric, Fire, Poison and Rock made the bosses feel beatable. Worst part: most of the late game was played with the auto battle option, so I can't vouch for the feel of individual fights here, and the team was well above the bosses' levels by the Elite Four. Against the strong bosses the team felt powerful: Glacia's Ice hits were a real threat to Ground, but Mudsdale's Superpower and Earthquake covered it. The main thing I'd change is pacing: the Elite Four could use a bit more challenge or a reason to switch teams for a monotype player.
 
 ### ground-average-1-all54 (8 badges, done)
 - **0:38 RustboroCity_Gym**: Score 3. Ground monotype is a fun concept, and the early routes gave lots of Ground-friendly fights. But with one Hippopotas it's a grind: Roxanne's Lileep healed itself with Absorb and confused my Pokémon with Water Pulse's self-hit, so I had to spend potions to win. Need more Ground catches earlier to make the team feel real.
@@ -60,7 +62,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (10)
 
-### ground-average-0-all54 (8 badges, playing)
+### ground-average-0-all54 (8 badges, done)
 - **0:55 RustboroCity_Gym**: I have not yet opened the Pokédex entry screen in this session; I will check it on the next menu visit and file if it is unclear.
 - **2:07 DewfordTown_Gym**: QUESTS screen: the list shows "NEW" tags on every entry, and "Done 0" with "Open 5", but the page text for each quest is only shown when selected, so it is unclear which quest is the current goal. Make the current objective bold or pinned at the top, clear "NEW" tags once read, and show a short "Where to go" line. The overall look is clean and readable; the change is just clarity about the active step.
 - **6:19 FortreeCity_Gym**: PokéNav map screen: I haven't opened it in this session yet, so I'm filing this as a placeholder to check the map view next time I open it. No concrete problem seen yet.
@@ -78,7 +80,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Lost, and asked for help (22)
 
-### ground-average-0-all54 (8 badges, playing)
+### ground-average-0-all54 (8 badges, done)
 - **1:00 Route116**: On Route 116 the road east and south to Verdanturf and Route 117 is closed to go/walk; the tool says it needs a field move I don't have, though I have Stone Badge. Which obstacle blocks it and how do I get past (Cut tree?) - Team Aqua thief went east.
 - **2:24 SlateportCity_SternsShipyard_1F**: Captain Stern went off somewhere after Dock asked me to deliver Devon Goods; I don't know where he is in Slateport.
 - **7:27 MtChimney**: Quest says TEAM MAGMA hides on JAGGED PASS below MT. CHIMNEY and to go there, but I have already been in the Magma Hideout and Jagged Pass and Mt Chimney have no story event so far; where is the Magma leader / how do I reach the sea to Mossdeep?

@@ -24,8 +24,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | SIDNEY | 3 | 3 | 1.7 | 5.3 | 10.7 |
 | PHOEBE | 3 | 3 | 1.7 | 4.7 | 0.0 |
 | GLACIA | 3 | 3 | 1.7 | 5.0 | 0.0 |
-| DRAKE | 2 | 1 | 1.5 | 4.5 | 0.0 |
-| WALLACE | 2 | 2 | 1.0 | 4.5 | 0.0 |
+| DRAKE | 3 | 2 | 1.3 | 4.7 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 5.0 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
 
 ## ground-average-0-all54
@@ -93,6 +93,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **GLACIA, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
   - DUGTRIO:71 DUGTRIO:72 SANDACONDA:70 EXCADRILL:72 SANDSLASH:72 MUDSDALE:75
   - against BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69
+- **DRAKE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - DUGTRIO:71 DUGTRIO:73 SANDACONDA:71 EXCADRILL:73 SANDSLASH:73 MUDSDALE:75
+  - against SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70
+- **WALLACE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - DUGTRIO:71 DUGTRIO:73 SANDACONDA:71 EXCADRILL:73 SANDSLASH:73 MUDSDALE:76
+  - against GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70
 
 ## ground-average-1-all54
 
