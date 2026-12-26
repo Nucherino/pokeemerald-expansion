@@ -1,0 +1,7 @@
+- [1:53, 1 badges, Route104_MrBrineysHouse] Where is Mr. Briney now so he sails me to Dewford Town? His boat sprite sits on water at Route 104 (12,54) and I cannot reach it; his cottage beach map has only an expert and Peeko.
+- [1:56, 1 badges, Route104_MrBrineysHouse] In Route 104 Mr. Briney's cottage, the bald 'expert' NPC keeps wandering away and interact always hits the Wingull Peeko instead, so I can't start the ferry talk to Mr. Briney. What should I do?
+- [8:01, 7 badges, SeafloorCavern_Room6] In Seafloor Cavern (Team Aqua/Archie), which room holds Archie and the way to the boss; the boulder and current rooms block the way and I cannot tell where to go.
+- [8:20, 7 badges, SootopolisCity_PokemonCenter_1F] Sootopolis City: quest says find Wallace in the Cave of Origin, but go says no way to Cave of Origin from here on foot or by Surf. Which way do I take?
+- [8:58, 8 badges, Route111] Desert Ruins door on Route 111 (29,87) will not open when I walk up into it; the legend Regirock is supposed to be there. What is needed?
+- [9:54, 8 badges, Underwater_SealedChamber] Underwater Sealed Chamber on Route 134: how do I get into the Sealed Chamber Outer Room (go says 'something blocks, going round in a loop')? The sign inside only shows garbled text.
+- [9:55, 8 badges, SealedChamber_OuterRoom] In the Sealed Chamber outer room (reached by diving on Route 134), the door at the top (inner room) says something blocks it; how do I open it to reach the legendary?

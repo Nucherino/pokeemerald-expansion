@@ -72,8 +72,11 @@ ice-average-1-r2x54,ICE,average,1,done,,8,13.96,343,482,223,16,22,6.91,41,1794,6
 ice-average-2-all54,ICE,average,2,done,,8,12.98,385,432,181,19,6,5.3,31,1331,4448,0.44,16,8
 ice-average-2-r2x54,ICE,average,2,done,,8,11.6,385,388,131,9,4,5.14,30,1338,4567,0.49,16,7
 normal-average-0-all54,NORMAL,average,0,done,,8,13.78,411,451,168,17,14,5.85,37,1598,5718,0.57,13,12
+normal-average-0-r2x54,NORMAL,average,0,done,,8,12.38,359,354,109,17,7,5.8,31,1339,4754,0.48,13,6
 normal-average-1-all54,NORMAL,average,1,done,,8,12.44,400,404,124,17,3,5.22,27,1126,3604,0.36,9,9
+normal-average-1-r2x54,NORMAL,average,1,done,,8,12.31,386,359,97,19,11,5.37,34,1439,5328,0.53,20,7
 normal-average-2-all54,NORMAL,average,2,done,,8,13.21,409,371,93,10,10,5.42,34,1480,5268,0.55,11,6
+normal-average-2-r2x54,NORMAL,average,2,done,,8,12.61,374,342,98,19,12,5.36,37,1574,6026,0.6,16,7
 poison-average-0-all54,POISON,average,0,done,,8,12.97,420,384,104,18,7,5.47,25,1131,3739,0.4,14,6
 poison-average-0-r2x54,POISON,average,0,done,,8,11.9,372,430,187,15,9,5.41,31,1353,4938,0.49,15,11
 poison-average-1-all54,POISON,average,1,done,,8,14.85,412,481,186,18,9,6.04,32,1409,4915,0.49,15,10
