@@ -1,0 +1,1 @@
+- [2:36, 3 badges, RustboroCity_Gym] Rustboro Gym leader Roxanne shows as beaten and says only the generic tip, yet we have 3 badges and no Stone Badge; how do we get her challenge or the badge?
