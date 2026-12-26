@@ -1,0 +1,360 @@
+sheet,number,run,picture,map,played,label
+front-01.png,1,ground-average-0-all54,0001.png,Route101,0:00,DRILBUR against a wild ZIGZAGOON
+front-01.png,2,ground-average-0-all54,0034.png,Route103,0:05,"DRILBUR against MAY_ROUTE_103_TREECKO, SQUIRTLE"
+front-01.png,3,ground-average-0-all54,0087.png,Route102,0:08,"DRILBUR against CALVIN_1, POOCHYENA"
+front-01.png,4,ground-average-0-all54,0089.png,Route102,0:08,"DRILBUR against RICK, WURMPLE"
+front-01.png,5,ground-average-0-all54,0104.png,Route102,0:10,"DRILBUR against ALLEN, TAILLOW"
+front-01.png,6,ground-average-0-all54,0107.png,Route102,0:11,"DRILBUR against TIANA, SHROOMISH"
+front-01.png,7,ground-average-0-all54,0166.png,Route104,0:14,DRILBUR against a wild SANDSHREW
+front-01.png,8,ground-average-0-all54,0167.png,Route104,0:16,DRILBUR against a wild WINGULL
+front-01.png,9,ground-average-0-all54,0173.png,Route104,0:18,"DRILBUR against DARIAN, MAGIKARP"
+front-01.png,10,ground-average-0-all54,0204.png,PetalburgWoods,0:21,"DRILBUR against JAMES_1, NINCADA"
+front-01.png,11,ground-average-0-all54,0210.png,Route104,0:23,"DRILBUR against GINA_AND_MIA_1, SEEDOT"
+front-01.png,12,ground-average-0-all54,0222.png,Route116,0:26,"DRILBUR against JOEY, MACHOP"
+front-01.png,13,ground-average-0-all54,0226.png,Route116,0:28,"DRILBUR against JOHNSON, LOTAD"
+front-01.png,14,ground-average-0-all54,0231.png,Route116,0:29,"SANDSHREW against CLARK, GEODUDE"
+front-01.png,15,ground-average-0-all54,0238.png,RusturfTunnel,0:35,SANDSHREW against a wild EKANS
+front-01.png,16,ground-average-0-all54,0239.png,RusturfTunnel,0:35,SANDSHREW against a wild WHISMUR
+front-01.png,17,ground-average-0-all54,0240.png,RusturfTunnel,0:37,SANDSHREW against a wild DROWZEE
+front-01.png,18,ground-average-0-all54,0241.png,RusturfTunnel,0:37,DRILBUR against a wild DIGLETT
+front-01.png,19,ground-average-0-all54,0252.png,RustboroCity_Gym,0:42,"DIGLETT against TOMMY, DWEBBLE"
+front-01.png,20,ground-average-0-all54,0283.png,RustboroCity_Gym,0:51,"DRILBUR against ROXANNE_1, LILEEP"
+front-02.png,1,ground-average-0-all54,0284.png,RustboroCity_Gym,0:54,"DIGLETT against ROXANNE_1, NOSEPASS"
+front-02.png,2,ground-average-0-all54,0309.png,Route116,0:57,"DRILBUR against JANICE, MARILL"
+front-02.png,3,ground-average-0-all54,0403.png,RustboroCity,1:04,"DRILBUR against MAY_RUSTBORO_TREECKO, MAREANIE"
+front-02.png,4,ground-average-0-all54,0404.png,RustboroCity,1:04,"DRILBUR against MAY_RUSTBORO_TREECKO, WARTORTLE"
+front-02.png,5,ground-average-0-all54,0408.png,RusturfTunnel,1:06,DRILBUR against a wild GOOMY
+front-02.png,6,ground-average-0-all54,0409.png,RusturfTunnel,1:07,DRILBUR against a wild NICKIT
+front-02.png,7,ground-average-0-all54,0410.png,RusturfTunnel,1:23,DRILBUR against a wild RALTS
+front-02.png,8,ground-average-0-all54,0438.png,DewfordTown_Gym,1:28,"DRILBUR against LAURA, MIENFOO"
+front-02.png,9,ground-average-0-all54,0441.png,DewfordTown_Gym,1:29,"DIGLETT against LILITH, CRABRAWLER"
+front-02.png,10,ground-average-0-all54,0445.png,DewfordTown_Gym,1:33,"DRILBUR against CRISTIAN, MAKUHITA"
+front-02.png,11,ground-average-0-all54,0448.png,DewfordTown_Gym,1:33,"DRILBUR against JOCELYN, MEDITITE"
+front-02.png,12,ground-average-0-all54,0461.png,RusturfTunnel,1:41,DRILBUR against a wild PURRLOIN
+front-02.png,13,ground-average-0-all54,0462.png,RusturfTunnel,1:44,SANDSHREW against a wild KLINK
+front-02.png,14,ground-average-0-all54,0463.png,RusturfTunnel,1:50,DIGLETT against a wild DUSKULL
+front-02.png,15,ground-average-0-all54,0464.png,RusturfTunnel,1:52,SANDSHREW against a wild ROGGENROLA
+front-02.png,16,ground-average-0-all54,0465.png,RusturfTunnel,1:52,SANDSHREW against a wild SPOINK
+front-02.png,17,ground-average-0-all54,0466.png,RusturfTunnel,1:53,DRILBUR against a wild NIDORAN_F
+front-02.png,18,ground-average-0-all54,0486.png,Route106,2:08,"DIGLETT against NED, TENTACOOL"
+front-02.png,19,ground-average-0-all54,0493.png,GraniteCave_B1F,2:10,DIGLETT against a wild CUBONE
+front-02.png,20,ground-average-0-all54,0495.png,GraniteCave_B1F,2:11,SANDSHREW against a wild SABLEYE
+front-03.png,1,ground-average-0-all54,0496.png,GraniteCave_B1F,2:12,DRILBUR against a wild MUDBRAY
+front-03.png,2,ground-average-0-all54,0498.png,GraniteCave_1F,2:15,DRILBUR against a wild ARON
+front-03.png,3,ground-average-0-all54,0524.png,GraniteCave_1F,2:17,DRILBUR against a wild ZUBAT
+front-03.png,4,ground-average-0-all54,0538.png,Route109,2:21,"DRILBUR against LOLA_1, AZURILL"
+front-03.png,5,ground-average-0-all54,0581.png,SlateportCity_OceanicMuseum_2F,2:24,"DRILBUR against GRUNT_MUSEUM_1, CARVANHA"
+front-03.png,6,ground-average-0-all54,0634.png,Route110,2:26,"DRILBUR against ISABEL_1, PLUSLE"
+front-03.png,7,ground-average-0-all54,0635.png,Route110,2:26,"DRILBUR against ISABEL_1, MINUN"
+front-03.png,8,ground-average-0-all54,0641.png,Route110,2:28,"MUDBRAY against TIMMY, ELECTRIKE"
+front-03.png,9,ground-average-0-all54,0646.png,Route110,2:29,"MUDBRAY against MAY_ROUTE_110_TREECKO, PSYDUCK"
+front-03.png,10,ground-average-0-all54,0657.png,Route110,2:32,"MUDBRAY against ALYSSA, MAGNEMITE"
+front-03.png,11,ground-average-0-all54,0659.png,Route110,2:32,"MUDBRAY against EDWARD, ABRA"
+front-03.png,12,ground-average-0-all54,0661.png,Route110,2:32,"MUDBRAY against EDWIN_1, LOMBRE"
+front-03.png,13,ground-average-0-all54,0662.png,Route110,2:33,"MUDBRAY against EDWIN_1, NUZLEAF"
+front-03.png,14,ground-average-0-all54,0666.png,Route110,2:33,"MUDBRAY against JOSEPH, VOLTORB"
+front-03.png,15,ground-average-0-all54,0714.png,MauvilleCity_Gym,2:38,"MUDBRAY against BEN, LINOONE"
+front-03.png,16,ground-average-0-all54,0715.png,MauvilleCity_Gym,2:40,"MUDBRAY against BEN, GULPIN"
+front-03.png,17,ground-average-0-all54,0719.png,MauvilleCity_Gym,2:43,"MUDBRAY against ANGELO, ILLUMISE"
+front-03.png,18,ground-average-0-all54,0720.png,MauvilleCity_Gym,2:44,"MUDBRAY against ANGELO, VOLBEAT"
+front-03.png,19,ground-average-0-all54,0731.png,MauvilleCity_Gym,2:47,"DRILBUR against WATTSON_1, CHINCHOU"
+front-03.png,20,ground-average-0-all54,0732.png,MauvilleCity_Gym,2:48,"DIGLETT against WATTSON_1, MANECTRIC"
+front-04.png,1,ground-average-0-all54,0733.png,MauvilleCity_Gym,2:48,"MUDBRAY against WATTSON_1, EMOLGA"
+front-04.png,2,ground-average-0-all54,0756.png,Route111,2:50,"DRILBUR against CELINA, ROSELIA"
+front-04.png,3,ground-average-0-all54,0761.png,Route111,2:52,"MUDBRAY against HAYDEN, NUMEL"
+front-04.png,4,ground-average-0-all54,0796.png,Route117,3:01,"DUGTRIO against DYLAN_1, DODUO"
+front-04.png,5,ground-average-0-all54,0804.png,Route117,3:02,"DUGTRIO against DEREK, DUSTOX"
+front-04.png,6,ground-average-0-all54,0805.png,Route117,3:02,"DUGTRIO against DEREK, BEAUTIFLY"
+front-04.png,7,ground-average-0-all54,0810.png,Route117,3:04,"DUGTRIO against LYDIA_1, GOLDEEN"
+front-04.png,8,ground-average-0-all54,0811.png,Route117,3:04,"DUGTRIO against LYDIA_1, SKITTY"
+front-04.png,9,ground-average-0-all54,0841.png,FieryPath,3:12,DUGTRIO against a wild SLUGMA
+front-04.png,10,ground-average-0-all54,0845.png,Route112,3:15,DRILBUR against a wild SILICOBRA
+front-04.png,11,ground-average-0-all54,0849.png,FieryPath,3:17,DRILBUR against a wild DIGGERSBY
+front-04.png,12,ground-average-0-all54,0852.png,Route111,3:18,"DRILBUR against WILTON_1, WAILMER"
+front-04.png,13,ground-average-0-all54,0864.png,Route113,3:21,"SILICOBRA against LUNG, KOFFING"
+front-04.png,14,ground-average-0-all54,0865.png,Route113,3:24,"MUDBRAY against LUNG, NINJASK"
+front-04.png,15,ground-average-0-all54,0867.png,Route113,3:24,"SANDSLASH against LAWRENCE, BALTOY"
+front-04.png,16,ground-average-0-all54,0869.png,Route113,3:26,"DUGTRIO against JAYLEN, TRAPINCH"
+front-04.png,17,ground-average-0-all54,0875.png,Route113,3:27,"DUGTRIO against TORI_AND_TIA, SPINDA"
+front-04.png,18,ground-average-0-all54,0881.png,Route114,3:28,"DUGTRIO against NOLAN, BARBOACH"
+front-04.png,19,ground-average-0-all54,0926.png,MeteorFalls_1F_1R,3:38,SILICOBRA against a wild WORMADAM_SANDY
+front-04.png,20,ground-average-0-all54,0936.png,FieryPath,3:45,DRILBUR against a wild SANDSLASH
+front-05.png,1,ground-average-0-all54,0955.png,MtChimney,3:50,"DUGTRIO against TABITHA_MT_CHIMNEY, MIGHTYENA"
+front-05.png,2,ground-average-0-all54,0956.png,MtChimney,3:51,"DUGTRIO against TABITHA_MT_CHIMNEY, GOLBAT"
+front-05.png,3,ground-average-0-all54,0978.png,MtChimney,3:57,"MUDSDALE against MAXIE_MT_CHIMNEY, CAMERUPT"
+front-05.png,4,ground-average-0-all54,0998.png,JaggedPass,4:01,"DUGTRIO against DIANA_1, ODDISH"
+front-05.png,5,ground-average-0-all54,0999.png,JaggedPass,4:01,"DUGTRIO against DIANA_1, SWABLU"
+front-05.png,6,ground-average-0-all54,1013.png,LavaridgeTown_Gym_B1F,4:03,"DUGTRIO against JACE, PONYTA"
+front-05.png,7,ground-average-0-all54,1015.png,LavaridgeTown_Gym_1F,4:04,"DUGTRIO against GERALD, KECLEON"
+front-05.png,8,ground-average-0-all54,1027.png,LavaridgeTown_Gym_1F,4:07,"DUGTRIO against FLANNERY_1, TORKOAL"
+front-05.png,9,ground-average-0-all54,1093.png,PetalburgCity_Gym,4:20,"DUGTRIO against MARY, DELCATTY"
+front-05.png,10,ground-average-0-all54,1099.png,PetalburgCity_Gym,4:22,"DUGTRIO against RANDALL, SWELLOW"
+front-05.png,11,ground-average-0-all54,1103.png,PetalburgCity_Gym,4:25,"SILICOBRA against ALEXIA, WIGGLYTUFF"
+front-05.png,12,ground-average-0-all54,1108.png,PetalburgCity_Gym,4:27,"DUGTRIO against BERKE, VIGOROTH"
+front-05.png,13,ground-average-0-all54,1121.png,PetalburgCity_Gym,4:30,"DUGTRIO against NORMAN_1, SLAKING"
+front-05.png,14,ground-average-0-all54,1122.png,PetalburgCity_Gym,4:33,"MUDSDALE against NORMAN_1, LOUDRED"
+front-05.png,15,ground-average-0-all54,1203.png,Route118,4:46,DUGTRIO against a wild MAROWAK
+front-05.png,16,ground-average-0-all54,1213.png,Route119,4:51,"DUGTRIO against TAYLOR, CASCOON"
+front-05.png,17,ground-average-0-all54,1214.png,Route119,4:51,DUGTRIO against a wild GLIGAR
+front-05.png,18,ground-average-0-all54,1219.png,Route119,4:55,"SANDSLASH against CATHERINE_1, GLOOM"
+front-05.png,19,ground-average-0-all54,1225.png,Route119,4:56,"SANDSLASH against JACKSON_1, BRELOOM"
+front-05.png,20,ground-average-0-all54,1243.png,Route110,5:09,SILICOBRA against a wild DUGTRIO_ALOLA
+front-06.png,1,ground-average-0-all54,1246.png,Route119,5:11,"SANDSLASH against HUGH, TROPIUS"
+front-06.png,2,ground-average-0-all54,1247.png,Route119,5:13,SANDSLASH against a wild PONYTA_GALAR
+front-06.png,3,ground-average-0-all54,1253.png,Route119,5:16,"SANDSLASH against BRENT, SURSKIT"
+front-06.png,4,ground-average-0-all54,1255.png,Route119,5:18,"SANDSLASH against DONALD, SILCOON"
+front-06.png,5,ground-average-0-all54,1256.png,Route119,5:22,SANDSLASH against a wild SANDYGAST
+front-06.png,6,ground-average-0-all54,1266.png,Route108,5:31,"SILICOBRA against TARA, HORSEA"
+front-06.png,7,ground-average-0-all54,1272.png,Route108,5:36,"DUGTRIO against JEROME, TENTACRUEL"
+front-06.png,8,ground-average-0-all54,1279.png,Route109,5:41,"DUGTRIO against ELIJAH, SKARMORY"
+front-06.png,9,ground-average-0-all54,1295.png,Route119_WeatherInstitute_2F,5:50,"MUDSDALE against SHELLY_WEATHER_INSTITUTE, GRIMER"
+front-06.png,10,ground-average-0-all54,1296.png,Route119_WeatherInstitute_2F,5:50,"MUDSDALE against SHELLY_WEATHER_INSTITUTE, SHARPEDO"
+front-06.png,11,ground-average-0-all54,1317.png,Route119,5:51,"MUDSDALE against MAY_ROUTE_119_TREECKO, LAPRAS"
+front-06.png,12,ground-average-0-all54,1342.png,Route120,5:57,MUDSDALE against a wild STUNFISK_GALAR
+front-06.png,13,ground-average-0-all54,1376.png,FortreeCity_Gym,6:02,"SANDSLASH against JARED, DODRIO"
+front-06.png,14,ground-average-0-all54,1392.png,FortreeCity_Gym,6:10,"SANDSLASH against FLINT, XATU"
+front-06.png,15,ground-average-0-all54,1403.png,FortreeCity_Gym,6:15,"EXCADRILL against WINONA_1, PELIPPER"
+front-06.png,16,ground-average-0-all54,1423.png,Route120,6:20,"SANDSLASH against COLIN, NATU"
+front-06.png,17,ground-average-0-all54,1429.png,Route120,6:23,"SANDSLASH against ANGELICA, CASTFORM_RAINY"
+front-06.png,18,ground-average-0-all54,1447.png,Route121,6:32,"SANDSLASH against TAMMY, SHUPPET"
+front-06.png,19,ground-average-0-all54,1451.png,Route121,6:34,"MUDSDALE against JESSICA_1, SEVIPER"
+front-06.png,20,ground-average-0-all54,1463.png,Route121,6:38,"MUDSDALE against MARCEL, SHIFTRY"
+front-07.png,1,ground-average-0-all54,1465.png,Route121,6:39,"MUDSDALE against VANESSA, PIKACHU"
+front-07.png,2,ground-average-0-all54,1507.png,MtPyre_1F,6:47,SANDACONDA against a wild GABITE
+front-07.png,3,ground-average-0-all54,1512.png,Route123,6:50,"SANDACONDA against CAMERON_1, SOLROCK"
+front-07.png,4,ground-average-0-all54,1526.png,Route123,6:57,"DUGTRIO against ED, ZANGOOSE"
+front-07.png,5,ground-average-0-all54,1535.png,Route123,7:00,"SANDACONDA against JACKI_1, KADABRA"
+front-07.png,6,ground-average-0-all54,1536.png,Route123,7:00,"SANDACONDA against JACKI_1, LUNATONE"
+front-07.png,7,ground-average-0-all54,1581.png,MagmaHideout_2F_1R,7:16,MUDSDALE against a wild AERODACTYL
+front-07.png,8,ground-average-0-all54,1589.png,MagmaHideout_2F_1R,7:20,MUDSDALE against a wild HIPPOWDON
+front-07.png,9,ground-average-0-all54,1591.png,MagmaHideout_2F_1R,7:21,MUDSDALE against a wild DONPHAN
+front-07.png,10,ground-average-0-all54,1593.png,MagmaHideout_2F_1R,7:22,MUDSDALE against a wild SEISMITOAD
+front-07.png,11,ground-average-0-all54,1594.png,MagmaHideout_2F_1R,7:23,DUGTRIO against a wild RUNERIGUS
+front-07.png,12,ground-average-0-all54,1596.png,MagmaHideout_1F,7:24,DUGTRIO against a wild GOLETT
+front-07.png,13,ground-average-0-all54,1615.png,MagmaHideout_4F,7:32,"DUGTRIO against TABITHA_MAGMA_HIDEOUT, CACTURNE"
+front-07.png,14,ground-average-0-all54,1616.png,MagmaHideout_4F,7:33,"EXCADRILL against TABITHA_MAGMA_HIDEOUT, WEEZING"
+front-07.png,15,ground-average-0-all54,1635.png,MagmaHideout_4F,7:47,"MUDSDALE against MAXIE_MAGMA_HIDEOUT, CROBAT"
+front-07.png,16,ground-average-0-all54,1645.png,Route111,7:51,MUDSDALE against a wild BRAMBLIN
+front-07.png,17,ground-average-0-all54,1712.png,AquaHideout_B2F,8:16,"MUDSDALE against MATT, MUK"
+front-07.png,18,ground-average-0-all54,1723.png,Route124,8:18,"MUDSDALE against DECLAN, GYARADOS"
+front-07.png,19,ground-average-0-all54,1746.png,MossdeepCity_Gym,8:22,"MUDSDALE against PRESTON, GALLADE"
+front-07.png,20,ground-average-0-all54,1749.png,MossdeepCity_Gym,8:23,"MUDSDALE against CLIFFORD, BRONZONG"
+front-08.png,1,ground-average-0-all54,1751.png,MossdeepCity_Gym,8:27,"MUDSDALE against MACEY, SIGILYPH"
+front-08.png,2,ground-average-0-all54,1753.png,MossdeepCity_Gym,8:27,"MUDSDALE against NICHOLAS, SLOWKING"
+front-08.png,3,ground-average-0-all54,1757.png,MossdeepCity_Gym,8:29,"MUDSDALE against VIRGIL, GARDEVOIR"
+front-08.png,4,ground-average-0-all54,1761.png,MossdeepCity_Gym,8:33,"MUDSDALE against HANNAH, ESPEON"
+front-08.png,5,ground-average-0-all54,1771.png,MossdeepCity_Gym,8:41,"MUDSDALE against TATE_AND_LIZA_1, CHIMECHO"
+front-08.png,6,ground-average-0-all54,1843.png,Route127,9:13,"MUDSDALE against KOJI_1, MACHOKE"
+front-08.png,7,ground-average-0-all54,1847.png,Route127,9:14,"EXCADRILL against DONNY, STARYU"
+front-08.png,8,ground-average-0-all54,1850.png,Route126,9:15,"MUDSDALE against NIKKI, SPHEAL"
+front-08.png,9,ground-average-0-all54,1857.png,Route126,9:18,"MUDSDALE against SIENNA, LUVDISC"
+front-08.png,10,ground-average-0-all54,1874.png,Route128,9:23,"MUDSDALE against ALEXA, AZUMARILL"
+front-08.png,11,ground-average-0-all54,1901.png,SeafloorCavern_Room3,9:29,"MUDSDALE against SHELLY_SEAFLOOR_CAVERN, WHISCASH"
+front-08.png,12,ground-average-0-all54,1984.png,Route127,9:42,SANDACONDA against a wild GASTRODON_WEST
+front-08.png,13,ground-average-0-all54,2037.png,Route123,9:48,"MUDSDALE against JAZMYN, ABSOL"
+front-08.png,14,ground-average-0-all54,2039.png,Route123,9:50,"MUDSDALE against DAVIS, PINSIR"
+front-08.png,15,ground-average-0-all54,2042.png,RusturfTunnel,9:52,MUDSDALE against a wild MUDSDALE
+front-08.png,16,ground-average-0-all54,2063.png,Route111,9:55,MUDSDALE against a wild STEELIX
+front-08.png,17,ground-average-0-all54,2081.png,MagmaHideout_1F,9:57,MUDSDALE against a wild GARCHOMP
+front-08.png,18,ground-average-0-all54,2097.png,Route128,10:04,"SANDACONDA against CARLEE, SEAKING"
+front-08.png,19,ground-average-0-all54,2142.png,SkyPillar_1F,10:17,DUGTRIO against a wild CLAYDOL
+front-08.png,20,ground-average-0-all54,2147.png,SkyPillar_5F,10:20,DUGTRIO against a wild URSALUNA
+front-09.png,1,ground-average-0-all54,2189.png,SootopolisCity_Gym_1F,10:27,"DUGTRIO against JUAN_1, CORSOLA"
+front-09.png,2,ground-average-0-all54,2190.png,SootopolisCity_Gym_1F,10:27,"DUGTRIO against JUAN_1, GOREBYSS"
+front-09.png,3,ground-average-0-all54,2191.png,SootopolisCity_Gym_1F,10:27,"DUGTRIO against JUAN_1, KINGDRA"
+front-09.png,4,ground-average-0-all54,2192.png,SootopolisCity_Gym_1F,10:28,"DUGTRIO against JUAN_1, WALREIN"
+front-09.png,5,ground-average-0-all54,2193.png,SootopolisCity_Gym_1F,10:29,"EXCADRILL against JUAN_1, CLAMPERL"
+front-09.png,6,ground-average-0-all54,2234.png,CaveOfOrigin_1F,10:34,"MUDSDALE against GRUNT_SPOT_11, CRAWDAUNT"
+front-09.png,7,ground-average-0-all54,2237.png,CaveOfOrigin_1F,10:36,"SANDACONDA against GRUNT_SPOT_12, HUNTAIL"
+front-09.png,8,ground-average-0-all54,2238.png,CaveOfOrigin_B1F,10:40,SANDSLASH against a wild SANDY_SHOCKS
+front-09.png,9,ground-average-0-all54,2239.png,CaveOfOrigin_1F,10:40,SANDSLASH against a wild STUNFISK
+front-09.png,10,ground-average-0-all54,2250.png,Route118,10:51,SANDSLASH against a wild NIDOQUEEN
+front-09.png,11,ground-average-0-all54,2257.png,TerraCave_Entrance,10:52,"SANDSLASH against GRUNT_SPOT_1, HOUNDOOM"
+front-09.png,12,ground-average-0-all54,2258.png,TerraCave_Entrance,10:53,"MUDSDALE against GRUNT_SPOT_1, RHYDON"
+front-09.png,13,ground-average-0-all54,2261.png,TerraCave_Entrance,10:55,"EXCADRILL against GRUNT_SPOT_2, MAGMORTAR"
+front-09.png,14,ground-average-0-all54,2262.png,TerraCave_Entrance,10:56,"EXCADRILL against GRUNT_SPOT_2, MAGCARGO"
+front-09.png,15,ground-average-0-all54,2272.png,TerraCave_End,11:04,"DUGTRIO against MAXIE_TERRA_CAVE, CAMERUPT_MEGA"
+front-09.png,16,ground-average-0-all54,2279.png,TerraCave_End,11:06,SANDSLASH against a wild GROUDON
+front-09.png,17,ground-average-0-all54,2286.png,Route120,11:11,MUDSDALE against a wild ELGYEM
+front-09.png,18,ground-average-0-all54,2304.png,MarineCave_End,11:24,"SANDSLASH against ARCHIE_MARINE_CAVE, SHARPEDO_MEGA"
+front-09.png,19,ground-average-0-all54,2311.png,MarineCave_End,11:25,EXCADRILL against a wild ZYGARDE_50
+front-09.png,20,ground-average-0-all54,2344.png,Route121,11:41,DUGTRIO against a wild DUNSPARCE
+front-10.png,1,ground-average-0-all54,2357.png,Route121,11:48,DUGTRIO against a wild HERACROSS
+front-10.png,2,ground-average-0-all54,2358.png,Route121,11:52,DUGTRIO against a wild GIRAFARIG
+front-10.png,3,ground-average-0-all54,2359.png,Route121,11:53,DUGTRIO against a wild SPRITZEE
+front-10.png,4,ground-average-0-all54,2360.png,Route121,11:53,DUGTRIO against a wild CHARCADET
+front-10.png,5,ground-average-0-all54,2361.png,Route121,11:57,DUGTRIO against a wild ROTOM
+front-10.png,6,ground-average-0-all54,2362.png,Route121,12:04,SANDSLASH against a wild TOXEL
+front-10.png,7,ground-average-0-all54,2364.png,Route121,12:07,SANDSLASH against a wild SANDACONDA
+front-10.png,8,ground-average-0-all54,2365.png,Route121,12:09,SANDSLASH against a wild KROOKODILE
+front-10.png,9,ground-average-0-all54,2370.png,Route121,12:13,DUGTRIO against a wild NIDOKING
+front-10.png,10,ground-average-0-all54,2373.png,Route123,12:16,"DUGTRIO against WENDY, MAWILE"
+front-10.png,11,ground-average-0-all54,2376.png,Route123,12:19,"SANDSLASH against BRAXTON, MAGNETON"
+front-10.png,12,ground-average-0-all54,2393.png,MauvilleCity_Gym,12:21,"SANDSLASH against WATTSON_5, LANTURN"
+front-10.png,13,ground-average-0-all54,2394.png,MauvilleCity_Gym,12:21,"SANDSLASH against WATTSON_5, RAICHU"
+front-10.png,14,ground-average-0-all54,2395.png,MauvilleCity_Gym,12:22,"SANDSLASH against WATTSON_5, AMPHAROS"
+front-10.png,15,ground-average-0-all54,2396.png,MauvilleCity_Gym,12:22,"SANDSLASH against WATTSON_5, ELECTIVIRE"
+front-10.png,16,ground-average-0-all54,2403.png,RustboroCity_Gym,12:25,"DUGTRIO against ROXANNE_5, CRADILY"
+front-10.png,17,ground-average-0-all54,2404.png,RustboroCity_Gym,12:26,"DUGTRIO against ROXANNE_5, KABUTOPS"
+front-10.png,18,ground-average-0-all54,2405.png,RustboroCity_Gym,12:26,"DUGTRIO against ROXANNE_5, OMASTAR"
+front-10.png,19,ground-average-0-all54,2406.png,RustboroCity_Gym,12:26,"DUGTRIO against ROXANNE_5, GOLEM"
+front-10.png,20,ground-average-0-all54,2407.png,RustboroCity_Gym,12:27,"MUDSDALE against ROXANNE_5, PROBOPASS"
+front-11.png,1,ground-average-0-all54,2429.png,DewfordTown_Gym,12:35,"DUGTRIO against BRAWLY_5, MEDICHAM"
+front-11.png,2,ground-average-0-all54,2430.png,DewfordTown_Gym,12:35,"SANDSLASH against BRAWLY_5, MACHAMP"
+front-11.png,3,ground-average-0-all54,2431.png,DewfordTown_Gym,12:36,"SANDSLASH against BRAWLY_5, MIENSHAO"
+front-11.png,4,ground-average-0-all54,2432.png,DewfordTown_Gym,12:36,"SANDSLASH against BRAWLY_5, HITMONLEE"
+front-11.png,5,ground-average-0-all54,2433.png,DewfordTown_Gym,12:37,"MUDSDALE against BRAWLY_5, HITMONTOP"
+front-11.png,6,ground-average-0-all54,2434.png,DewfordTown_Gym,12:37,"MUDSDALE against BRAWLY_5, HARIYAMA"
+front-11.png,7,ground-average-0-all54,2441.png,LavaridgeTown_Gym_1F,12:42,"DUGTRIO against FLANNERY_5, RAPIDASH"
+front-11.png,8,ground-average-0-all54,2442.png,LavaridgeTown_Gym_1F,12:43,"DUGTRIO against FLANNERY_5, ARCANINE"
+front-11.png,9,ground-average-0-all54,2443.png,LavaridgeTown_Gym_1F,12:43,"DUGTRIO against FLANNERY_5, TURTONATOR"
+front-11.png,10,ground-average-0-all54,2453.png,PetalburgCity_Gym,12:49,"DUGTRIO against NORMAN_5, BLISSEY"
+front-11.png,11,ground-average-0-all54,2454.png,PetalburgCity_Gym,12:49,"DUGTRIO against NORMAN_5, EXPLOUD"
+front-11.png,12,ground-average-0-all54,2478.png,VictoryRoad_1F,13:00,"SANDSLASH against WALLY_VR_1, PALOSSAND"
+front-11.png,13,ground-average-0-all54,2479.png,VictoryRoad_1F,13:01,"SANDSLASH against WALLY_VR_1, TYPHLOSION"
+front-11.png,14,ground-average-0-all54,2483.png,VictoryRoad_1F,13:02,MUDSDALE against a wild GRAVELER_ALOLA
+front-11.png,15,ground-average-0-all54,2490.png,VictoryRoad_B2F,13:05,"MUDSDALE against JULIE, NINETALES"
+front-11.png,16,ground-average-0-all54,2495.png,VictoryRoad_B2F,13:08,"MUDSDALE against OWEN, WAILORD"
+front-11.png,17,ground-average-0-all54,2496.png,VictoryRoad_B2F,13:08,"MUDSDALE against OWEN, GRAVELER"
+front-11.png,18,ground-average-0-all54,2500.png,VictoryRoad_B2F,13:10,"EXCADRILL against VITO, ELECTRODE"
+front-11.png,19,ground-average-0-all54,2507.png,VictoryRoad_B1F,13:23,MUDSDALE against a wild QUAGSIRE
+front-11.png,20,ground-average-0-all54,2510.png,VictoryRoad_B1F,13:24,"MUDSDALE against MICHELLE, LUDICOLO"
+front-12.png,1,ground-average-0-all54,2511.png,VictoryRoad_B1F,13:25,SANDSLASH against a wild BASTIODON
+front-12.png,2,ground-average-0-all54,2512.png,VictoryRoad_B1F,13:26,SANDSLASH against a wild CLODSIRE
+front-12.png,3,ground-average-0-all54,2534.png,EverGrandeCity,13:43,"DUGTRIO against MAY_EVER_GRANDE, POLITOED"
+front-12.png,4,ground-average-0-all54,2535.png,EverGrandeCity,13:44,"MUDSDALE against MAY_EVER_GRANDE, GOLDUCK"
+front-12.png,5,ground-average-0-all54,2536.png,EverGrandeCity,13:45,"EXCADRILL against MAY_EVER_GRANDE, QWILFISH"
+front-12.png,6,ground-average-0-all54,2537.png,EverGrandeCity,13:45,"EXCADRILL against MAY_EVER_GRANDE, TOXAPEX"
+front-12.png,7,ground-average-0-all54,2538.png,EverGrandeCity,13:46,"EXCADRILL against MAY_EVER_GRANDE, BLASTOISE"
+front-12.png,8,ground-average-0-all54,2574.png,EverGrandeCity_PhoebesRoom,13:50,"DUGTRIO against PHOEBE, DUSCLOPS"
+front-12.png,9,ground-average-0-all54,2575.png,EverGrandeCity_PhoebesRoom,13:51,"DUGTRIO against PHOEBE, DUSKNOIR"
+front-12.png,10,ground-average-0-all54,2576.png,EverGrandeCity_PhoebesRoom,13:51,"DUGTRIO against PHOEBE, MISMAGIUS"
+front-12.png,11,ground-average-0-all54,2577.png,EverGrandeCity_PhoebesRoom,13:51,"DUGTRIO against PHOEBE, DRIFBLIM"
+front-12.png,12,ground-average-0-all54,2578.png,EverGrandeCity_PhoebesRoom,13:53,"MUDSDALE against PHOEBE, BANETTE"
+front-12.png,13,ground-average-0-all54,2579.png,EverGrandeCity_PhoebesRoom,13:53,"MUDSDALE against PHOEBE, BANETTE_MEGA"
+front-12.png,14,ground-average-0-all54,2593.png,EverGrandeCity_GlaciasRoom,13:54,"DUGTRIO against GLACIA, BEARTIC"
+front-12.png,15,ground-average-0-all54,2594.png,EverGrandeCity_GlaciasRoom,13:55,"DUGTRIO against GLACIA, DELIBIRD"
+front-12.png,16,ground-average-0-all54,2595.png,EverGrandeCity_GlaciasRoom,13:56,"MUDSDALE against GLACIA, CLOYSTER"
+front-12.png,17,ground-average-0-all54,2596.png,EverGrandeCity_GlaciasRoom,13:58,"SANDSLASH against GLACIA, GLALIE"
+front-12.png,18,ground-average-0-all54,2610.png,EverGrandeCity_DrakesRoom,13:58,"DUGTRIO against DRAKE, SHELGON"
+front-12.png,19,ground-average-0-all54,2611.png,EverGrandeCity_DrakesRoom,13:59,"DUGTRIO against DRAKE, FLYGON"
+front-12.png,20,ground-average-0-all54,2612.png,EverGrandeCity_DrakesRoom,14:00,"MUDSDALE against DRAKE, DRAGONITE"
+front-13.png,1,ground-average-0-all54,2613.png,EverGrandeCity_DrakesRoom,14:01,"SANDSLASH against DRAKE, ALTARIA"
+front-13.png,2,ground-average-0-all54,2614.png,EverGrandeCity_DrakesRoom,14:01,"SANDSLASH against DRAKE, DRUDDIGON"
+front-13.png,3,ground-average-0-all54,2615.png,EverGrandeCity_DrakesRoom,14:02,"EXCADRILL against DRAKE, SALAMENCE"
+front-13.png,4,ground-average-0-all54,2616.png,EverGrandeCity_DrakesRoom,14:02,"SANDACONDA against DRAKE, SALAMENCE_MEGA"
+front-13.png,5,ground-average-0-all54,2639.png,EverGrandeCity_ChampionsRoom,14:05,"MUDSDALE against WALLACE, MILOTIC"
+front-13.png,6,ground-average-0-all54,2640.png,EverGrandeCity_ChampionsRoom,14:05,"MUDSDALE against WALLACE, RELICANTH"
+front-13.png,7,ground-average-0-all54,2641.png,EverGrandeCity_ChampionsRoom,14:06,"SANDSLASH against WALLACE, GYARADOS_MEGA"
+front-13.png,8,ground-average-1-all54,0028.png,Route103,0:06,HIPPOPOTAS against a wild VULPIX
+front-13.png,9,ground-average-1-all54,0523.png,GraniteCave_1F,2:36,HIPPOPOTAS against a wild MEOWTH_GALAR
+front-13.png,10,ground-average-1-all54,1221.png,Route119,5:36,MAROWAK against a wild ELEKID
+front-13.png,11,ground-average-1-all54,1258.png,Route119,5:56,DIGGERSBY against a wild COMFEY
+front-13.png,12,ground-average-1-all54,1267.png,Route118,6:14,DUGTRIO against a wild HIPPOPOTAS
+front-13.png,13,ground-average-1-all54,1271.png,Route119,6:25,DUGTRIO against a wild SCYTHER
+front-13.png,14,ground-average-1-all54,1274.png,Route119,6:33,MAROWAK against a wild HAWLUCHA
+front-13.png,15,ground-average-1-all54,1276.png,Route119,6:54,DUGTRIO against a wild KROKOROK
+front-13.png,16,ground-average-1-all54,1278.png,Route119,7:41,DUGTRIO against a wild EXCADRILL
+front-13.png,17,ground-average-1-all54,1587.png,MagmaHideout_2F_1R,9:40,DUGTRIO against a wild RHYHORN
+front-13.png,18,ground-average-1-all54,1675.png,Route110,10:26,MAROWAK against a wild KRABBY
+front-13.png,19,ground-average-1-all54,1766.png,MossdeepCity_Gym,11:18,"DIGGERSBY against TATE_AND_LIZA_1, GRUMPIG"
+front-13.png,20,ground-average-1-all54,2278.png,CaveOfOrigin_1F,13:47,DUGTRIO against a wild SWAMPERT
+front-14.png,1,ground-average-1-all54,2318.png,Route118,14:29,DUGTRIO against a wild DUGTRIO
+front-14.png,2,ground-average-1-all54,2447.png,VictoryRoad_B2F,15:18,MAROWAK against a wild REVAVROOM
+front-14.png,3,ground-average-1-all54,2486.png,EverGrandeCity,15:56,"SANDSLASH against MAY_EVER_GRANDE, BLASTOISE_MEGA"
+front-14.png,4,ground-average-1-all54,2517.png,EverGrandeCity_SidneysRoom,16:08,"DUGTRIO against SIDNEY, ABSOL_MEGA"
+front-14.png,5,ground-average-1-all54,2555.png,EverGrandeCity_GlaciasRoom,16:15,"DUGTRIO against GLACIA, GLALIE_MEGA"
+front-14.png,6,ground-average-2-all54,0437.png,GraniteCave_1F,1:24,SANDILE against a wild TYROGUE
+front-14.png,7,ground-average-2-all54,0447.png,GraniteCave_B1F,1:29,SANDSHREW against a wild MURKROW
+front-14.png,8,ground-average-2-all54,0812.png,PetalburgWoods,2:45,CUBONE against a wild SLAKOTH
+front-14.png,9,ground-average-2-all54,0816.png,Route110,2:58,GRAVELER against a wild DARUMAKA
+front-14.png,10,ground-average-2-all54,1488.png,MtPyre_Exterior,6:38,GOLEM against a wild SPIRITOMB
+front-14.png,11,ground-average-2-all54,1883.png,SeafloorCavern_Room1,8:41,GOLEM against a wild CORSOLA_GALAR
+front-14.png,12,ground-average-2-all54,2192.png,Route120,9:51,SANDSLASH against a wild MAGBY
+back-01.png,1,ground-average-0-all54,0251.png,RustboroCity_Gym,0:42,"DIGLETT against TOMMY, GEODUDE"
+back-01.png,2,ground-average-0-all54,0640.png,Route110,2:28,"MUDBRAY against TIMMY, ARON"
+back-01.png,3,ground-average-0-all54,0777.png,Route112,2:56,"DUGTRIO against CAROL, TAILLOW"
+back-01.png,4,ground-average-0-all54,0858.png,Route111,3:20,"SILICOBRA against BROOKE_1, WINGULL"
+back-01.png,5,ground-average-0-all54,0977.png,MtChimney,3:56,"MUDSDALE against MAXIE_MT_CHIMNEY, KOFFING"
+back-01.png,6,ground-average-0-all54,1094.png,PetalburgCity_Gym,4:21,"EXCADRILL against MARY, DELCATTY"
+back-01.png,7,ground-average-0-all54,1377.png,FortreeCity_Gym,6:04,"SANDACONDA against JARED, TROPIUS"
+back-01.png,8,ground-average-1-all54,0001.png,Route101,0:00,HIPPOPOTAS against a wild ZIGZAGOON
+back-01.png,9,ground-average-1-all54,0664.png,Route110,2:50,"CUBONE against EDWIN_1, LOMBRE"
+back-01.png,10,ground-average-1-all54,0834.png,Route113,3:38,"DIGGERSBY against SOPHIE, MARILL"
+back-01.png,11,ground-average-1-all54,0959.png,MtChimney,4:33,"MAROWAK against TABITHA_MT_CHIMNEY, KOFFING"
+back-01.png,12,ground-average-1-all54,1265.png,Route119,6:01,"HIPPOWDON against HUGH, TROPIUS"
+back-01.png,13,ground-average-1-all54,2149.png,Route119,12:46,STEELIX against a wild SANDACONDA
+back-01.png,14,ground-average-2-all54,0001.png,Route101,0:00,SANDILE against a wild ZIGZAGOON
+back-01.png,15,ground-average-2-all54,0457.png,DewfordTown_Gym,1:36,"GEODUDE against JOCELYN, MEDITITE"
+back-01.png,16,ground-average-2-all54,0703.png,MauvilleCity_Gym,2:15,"GRAVELER against ANGELO, ILLUMISE"
+back-01.png,17,ground-average-2-all54,0827.png,Route112,3:03,KROKOROK against a wild SILICOBRA
+back-01.png,18,ground-average-2-all54,1309.png,Route119,5:28,"GOLEM against YASU, NINJASK"
+back-01.png,19,ground-average-2-all54,1366.png,FortreeCity_Gym,5:42,"KROOKODILE against HUMBERTO, SKARMORY"
+back-01.png,20,ground-average-2-all54,2257.png,MarineCave_Entrance,10:16,"GROUDON against GRUNT_SPOT_7, WALREIN"
+back-02.png,1,ground-average-2-all54,2307.png,LavaridgeTown_Gym_1F,10:29,"ZYGARDE_50 against FLANNERY_5, RAPIDASH"
+evolve-01.png,1,ground-average-0-all54,0525.png,GraniteCave_1F,2:17,Congratulations! Your Sandshrew evolved into Sandslash!
+evolve-01.png,2,ground-average-0-all54,0765.png,Route111,2:53,Congratulations! Your Diglett evolved into Dugtrio!
+evolve-01.png,3,ground-average-0-all54,0945.png,MtChimney,3:49,Congratulations! Your Mudbray evolved into Mudsdale!
+evolve-01.png,4,ground-average-0-all54,1076.png,Route111,4:14,Congratulations! Your Drilbur evolved into Excadrill!
+evolve-01.png,5,ground-average-0-all54,1341.png,Route120,5:55,Congratulations! Your Silicobra evolved into Sandaconda!
+evolve-01.png,6,ground-average-1-all54,0845.png,Route113,3:46,Congratulations! Your Cubone evolved into Marowak!
+evolve-01.png,7,ground-average-1-all54,1231.png,Route119,5:42,Congratulations! Your Hippopotas evolved into Hippowdon!
+evolve-01.png,8,ground-average-2-all54,0700.png,MauvilleCity_Gym,2:13,Congratulations! Your Geodude evolved into Graveler!
+evolve-01.png,9,ground-average-2-all54,0826.png,Route112,3:02,Congratulations! Your Sandile evolved into Krokorok!
+evolve-01.png,10,ground-average-2-all54,1269.png,Route119_WeatherInstitute_2F,5:24,Congratulations! Your Graveler evolved into Golem!
+evolve-01.png,11,ground-average-2-all54,1310.png,Route119,5:28,Congratulations! Your Krokorok evolved into Krookodile!
+dex-01.png,1,ground-average-0-all54,0169.png,Route104,0:16,"The Pokédex page of a new catch, WINGULL"
+dex-01.png,2,ground-average-0-all54,0170.png,Route104,0:17,"The Pokédex page of a new catch, SANDSHREW"
+dex-01.png,3,ground-average-0-all54,0242.png,RusturfTunnel,0:37,"The Pokédex page of a new catch, DIGLETT"
+dex-01.png,4,ground-average-0-all54,0497.png,GraniteCave_B1F,2:14,"The Pokédex page of a new catch, MUDBRAY"
+dex-01.png,5,ground-average-0-all54,0847.png,Route112,3:15,"The Pokédex page of a new catch, SILICOBRA"
+dex-01.png,6,ground-average-0-all54,0850.png,FieryPath,3:17,"The Pokédex page of a new catch, DIGGERSBY"
+dex-01.png,7,ground-average-0-all54,0927.png,MeteorFalls_1F_1R,3:39,"The Pokédex page of a new catch, WORMADAM_SANDY"
+dex-01.png,8,ground-average-0-all54,1205.png,Route118,4:47,"The Pokédex page of a new catch, MAROWAK"
+dex-01.png,9,ground-average-0-all54,1257.png,Route119,5:23,"The Pokédex page of a new catch, SANDYGAST"
+dex-01.png,10,ground-average-0-all54,1343.png,Route120,5:57,"The Pokédex page of a new catch, STUNFISK_GALAR"
+dex-01.png,11,ground-average-0-all54,1590.png,MagmaHideout_2F_1R,7:20,"The Pokédex page of a new catch, HIPPOWDON"
+dex-01.png,12,ground-average-0-all54,1592.png,MagmaHideout_2F_1R,7:21,"The Pokédex page of a new catch, DONPHAN"
+dex-01.png,13,ground-average-0-all54,1595.png,MagmaHideout_2F_1R,7:24,"The Pokédex page of a new catch, RUNERIGUS"
+dex-01.png,14,ground-average-0-all54,2061.png,Route111,9:54,"The Pokédex page of a new catch, GEODUDE"
+dex-01.png,15,ground-average-0-all54,2363.png,Route121,12:05,"The Pokédex page of a new catch, TOXEL"
+dex-01.png,16,ground-average-0-all54,2371.png,Route121,12:13,"The Pokédex page of a new catch, NIDOKING"
+dex-01.png,17,ground-average-0-all54,2508.png,VictoryRoad_B1F,13:23,"The Pokédex page of a new catch, QUAGSIRE"
+dex-01.png,18,ground-average-0-all54,2513.png,VictoryRoad_B1F,13:26,"The Pokédex page of a new catch, CLODSIRE"
+dex-01.png,19,ground-average-1-all54,0494.png,GraniteCave_1F,2:34,"The Pokédex page of a new catch, CUBONE"
+dex-01.png,20,ground-average-1-all54,0798.png,FieryPath,3:25,"The Pokédex page of a new catch, NUMEL"
+dex-02.png,1,ground-average-1-all54,1279.png,Route119,7:42,"The Pokédex page of a new catch, EXCADRILL"
+dex-02.png,2,ground-average-1-all54,1564.png,Route111,9:34,"The Pokédex page of a new catch, BARBOACH"
+dex-02.png,3,ground-average-1-all54,2150.png,Route119,12:48,"The Pokédex page of a new catch, SANDACONDA"
+dex-02.png,4,ground-average-1-all54,2202.png,Route124,13:28,"The Pokédex page of a new catch, GASTRODON_WEST"
+dex-02.png,5,ground-average-1-all54,2281.png,CaveOfOrigin_B1F,13:51,"The Pokédex page of a new catch, SANDY_SHOCKS"
+dex-02.png,6,ground-average-1-all54,2310.png,MarineCave_End,14:21,"The Pokédex page of a new catch, ZYGARDE_50"
+dex-02.png,7,ground-average-2-all54,1182.png,Route118,4:34,"The Pokédex page of a new catch, HIPPOPOTAS"
+dex-02.png,8,ground-average-2-all54,2189.png,Route120,9:47,"The Pokédex page of a new catch, GLIGAR"
+dex-02.png,9,ground-average-2-all54,2231.png,TerraCave_End,10:05,"The Pokédex page of a new catch, GROUDON"
+boss-01.png,1,ground-average-0-all54,0455.png,DewfordTown_Gym,1:35,"DRILBUR against BRAWLY_1, MEDITITE"
+boss-01.png,2,ground-average-0-all54,0693.png,MauvilleCity,2:35,"MUDBRAY against WALLY_MAUVILLE, CUBONE"
+boss-01.png,3,ground-average-0-all54,0976.png,MtChimney,3:55,"DUGTRIO against MAXIE_MT_CHIMNEY, MIGHTYENA"
+boss-01.png,4,ground-average-0-all54,1026.png,LavaridgeTown_Gym_1F,4:07,"DUGTRIO against FLANNERY_1, PONYTA"
+boss-01.png,5,ground-average-0-all54,1120.png,PetalburgCity_Gym,4:29,"DUGTRIO against NORMAN_1, DELCATTY"
+boss-01.png,6,ground-average-0-all54,1402.png,FortreeCity_Gym,6:14,"SANDSLASH against WINONA_1, DODRIO"
+boss-01.png,7,ground-average-0-all54,1634.png,MagmaHideout_4F,7:47,"MUDSDALE against MAXIE_MAGMA_HIDEOUT, MIGHTYENA"
+boss-01.png,8,ground-average-0-all54,1805.png,MossdeepCity_SpaceCenter_2F,9:06,"DUGTRIO against MAXIE_MOSSDEEP, MIGHTYENA"
+boss-01.png,9,ground-average-0-all54,1924.png,SeafloorCavern_Room9,9:37,"SANDACONDA against ARCHIE, MIGHTYENA"
+boss-01.png,10,ground-average-0-all54,2271.png,TerraCave_End,10:58,"SANDACONDA against MAXIE_TERRA_CAVE, MIGHTYENA"
+boss-01.png,11,ground-average-0-all54,2303.png,MarineCave_End,11:22,"EXCADRILL against ARCHIE_MARINE_CAVE, GRIMER"
+boss-01.png,12,ground-average-0-all54,2318.png,MossdeepCity_Gym,11:29,"DUGTRIO against TATE_AND_LIZA_5, CHIMECHO"
+boss-01.png,13,ground-average-0-all54,2452.png,PetalburgCity_Gym,12:48,"DUGTRIO against NORMAN_5, DELCATTY"
+boss-01.png,14,ground-average-0-all54,2477.png,VictoryRoad_1F,12:59,"DUGTRIO against WALLY_VR_1, NIDOKING"
+boss-01.png,15,ground-average-0-all54,2559.png,EverGrandeCity_SidneysRoom,13:47,"DUGTRIO against SIDNEY, MIGHTYENA"
+boss-01.png,16,ground-average-0-all54,2638.png,EverGrandeCity_ChampionsRoom,14:04,"DUGTRIO against WALLACE, GOREBYSS"
+boss-01.png,17,ground-average-1-all54,0036.png,Route103,0:06,"HIPPOPOTAS against MAY_ROUTE_103_TORCHIC, SQUIRTLE"
+boss-01.png,18,ground-average-1-all54,0383.png,RustboroCity,0:55,"HIPPOPOTAS against MAY_RUSTBORO_TORCHIC, MAREANIE"
+boss-01.png,19,ground-average-1-all54,0653.png,Route110,2:48,"HIPPOPOTAS against MAY_ROUTE_110_TORCHIC, PSYDUCK"
+boss-01.png,20,ground-average-1-all54,1339.png,Route119,8:11,"SANDSLASH against MAY_ROUTE_119_TORCHIC, LAPRAS"
+boss-02.png,1,ground-average-2-all54,0034.png,Route103,0:05,"SANDILE against MAY_ROUTE_103_MUDKIP, SQUIRTLE"
+boss-02.png,2,ground-average-2-all54,0395.png,RustboroCity,1:11,"SANDSHREW against MAY_RUSTBORO_MUDKIP, MAREANIE"
+boss-02.png,3,ground-average-2-all54,0618.png,Route110,1:56,"GEODUDE against MAY_ROUTE_110_MUDKIP, PSYDUCK"
+boss-02.png,4,ground-average-2-all54,1290.png,Route119,5:25,"SANDSLASH against MAY_ROUTE_119_MUDKIP, LAPRAS"
+boss-02.png,5,ground-average-2-all54,2370.png,FortreeCity_Gym,10:59,"KROOKODILE against WINONA_5, DODRIO"
+levelup-01.png,1,ground-average-0-all54,0035.png,Route103,0:06,The level-up box
