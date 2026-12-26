@@ -71,3 +71,10 @@
 - [12:03, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [12:15, 7 badges, MossdeepCity_PokemonCenter_1F] Archie beaten at Seafloor Cavern (Room9 17,42 via go). Got TM86 Earthquake. Marowak fainted, healed. Next: Dive Route 126 to Sootopolis, Steven, then Wallace at Cave of Origin. Trial: Mudsdale at RusturfTunnel (go guardian).
 - [12:26, 7 badges, CaveOfOrigin_B1F] [12:26, 7 badges, CaveOfOrigin_B1F] Wallace talked to (quiz: answered Sky Pillar, he accepted). Sky Pillar opens after 3 trials (0/3). Next: Mudsdale guardian at Rusturf Tunnel (Route 116). Heal done at Sootopolis Center.
+- [12:39, 7 badges, RusturfTunnel] [12:40, 7 badges, RusturfTunnel] Trial 1 (Mudsdale) passed: got Earth Plate + Master Ball; Mudsdale went to PC (party full). Sky Pillar now 1/3. Next: Trial 2 and 3 (go guardian).
+- [12:45, 7 badges, MagmaHideout_1F] [12:50, 7 badges, MagmaHideout_1F] All 3 Sky Pillar trials passed (Mudsdale, Steelix, Garchomp). Team: Marowak, Sandslash, Hippowdon, Dugtrio x2, Diggersby; PC holds Steelix(Steel/Ground), Mudsdale, Garchomp(Dragon/Ground). Next: Sky Pillar, then Wallace-era story. Note: auto sent 'Sandstorm' TM to Sandslash and failed (minor).
+- [12:48, 7 badges, Route119] (auto) Caught: SANDACONDA:49. Party: STEELIX:54 SANDSLASH:56 HIPPOWDON:52 DUGTRIO:55 DUGTRIO:55 MAROWAK:54.
+- [13:13, 7 badges, Route124] (auto) Caught: WINGULL:24. Party: MAROWAK:56 SANDSLASH:57 HIPPOWDON:53 DUGTRIO:56 DUGTRIO:56 STEELIX:55.
+- [13:21, 7 badges, MagmaHideout_1F] (auto) Caught: RUNERIGUS:49. Party: STEELIX:56 SANDSLASH:57 HIPPOWDON:54 DUGTRIO:56 DUGTRIO:57 MAROWAK:57.
+- [13:23, 7 badges, MagmaHideout_1F] (auto) Caught: GEODUDE:29. Party: MAROWAK:57 SANDSLASH:58 HIPPOWDON:54 DUGTRIO:57 DUGTRIO:57 STEELIX:56.
+- [13:28, 7 badges, Route124] (auto) Caught: GASTRODON_WEST:49. Party: MAROWAK:57 SANDSLASH:58 HIPPOWDON:54 DUGTRIO:57 DUGTRIO:57 STEELIX:56.
