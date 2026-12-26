@@ -105,3 +105,26 @@
 - [11:43, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: CHIMECHO:67 MEDICHAM:66 ALAKAZAM:63 GRUMPIG:69 HYPNO:66 GRUMPIG:72. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
 - [11:45, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
 - [11:46, 8 badges, SootopolisCity_PokemonCenter_1F] [~11:20, 8 badges, Sootopolis PokemonCenter] All 8 gym rebeats done (Brawly, Winona, Tate&Liza, Juan too). Caught Munna (PC box1). Next: Ever Grande City, Victory Road, League.
+- [11:58, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:09, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to KATELYNN: GARDEVOIR:55 SLAKING:55. Party: ALAKAZAM:65 MEDICHAM:69 GRUMPIG:72 HYPNO:68 CHIMECHO:67 GRUMPIG:74.
+- [12:15, 8 badges, VictoryRoad_B1F] (auto) Caught: DELPHOX:61. Party: ALAKAZAM:66 MEDICHAM:70 GRUMPIG:73 HYPNO:69 CHIMECHO:68 GRUMPIG:75.
+- [12:20, 8 badges, VictoryRoad_B2F] (auto) Caught: SIGILYPH:61. Party: GRUMPIG:75 MEDICHAM:70 GRUMPIG:73 HYPNO:69 CHIMECHO:68 ALAKAZAM:67.
+- [12:43, 8 badges, EverGrandeCity_PokemonLeague_1F] [12:50, 8 badges, EverGrandeCity_PokemonLeague_1F] Beat Victory Road, rival May at League door (auto). Healed at League nurse. Bought 10 Hyper Potion, 4 Revive, 3 Full Heal at Mossdeep Mart. Skipped catching Woobat/Malamar/Metagross (run). Next: Elite Four.
+- [12:44, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GRUMPIG:76 MEDICHAM:72 GRUMPIG:75 HYPNO:71 ALAKAZAM:68 CHIMECHO:71. Theirs: MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63.
+- [12:48, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:48, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GRUMPIG:76 MEDICHAM:73 GRUMPIG:75 HYPNO:71 ALAKAZAM:68 CHIMECHO:71. Theirs: DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE:64.
+- [12:53, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to PHOEBE: DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE:64. Party: GRUMPIG:76 MEDICHAM:73 GRUMPIG:75 HYPNO:71 ALAKAZAM:68 CHIMECHO:71.
+- [12:54, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GRUMPIG:76 MEDICHAM:73 GRUMPIG:75 HYPNO:71 ALAKAZAM:68 CHIMECHO:71. Theirs: MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63.
+- [12:57, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:57, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: GRUMPIG:77 MEDICHAM:73 GRUMPIG:76 HYPNO:72 ALAKAZAM:69 CHIMECHO:72. Theirs: DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE:64.
+- [12:58, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: GRUMPIG:77 MEDICHAM:74 GRUMPIG:76 HYPNO:72 ALAKAZAM:69 CHIMECHO:72. Theirs: DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE:64.
+- [13:00, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:01, 8 badges, EverGrandeCity_PhoebesRoom] Beat PHOEBE (auto, 14 turns) with GRUMPIG L77 leading. Elite Four 2 of 4. Next: GLACIA (ice). Team: GRUMPIG77 MEDICHAM73 GRUMPIG76 HYPNO72 ALAKAZAM69 CHIMECHO72 (Chimecho holds Chimechite).
+- [13:01, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GRUMPIG:77 MEDICHAM:74 GRUMPIG:76 HYPNO:72 ALAKAZAM:69 CHIMECHO:72. Theirs: DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [13:03, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:04, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GRUMPIG:78 MEDICHAM:74 GRUMPIG:77 HYPNO:73 ALAKAZAM:70 CHIMECHO:73. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69.
+- [13:07, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:07, 8 badges, EverGrandeCity_DrakesRoom] Beat GLACIA and DRAKE (auto, team fully healed between). Elite Four 4 of 4 done. Next: CHAMPION WALLACE.
+- [13:07, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GRUMPIG:78 MEDICHAM:75 GRUMPIG:77 HYPNO:73 ALAKAZAM:70 CHIMECHO:73. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71.
+- [13:12, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached at 13:14 play time. Beat Sidney, Phoebe, Glacia, Drake, Champion Wallace (auto). Team GRUMPIG79 MEDICHAM75 GRUMPIG78 HYPNO74 ALAKAZAM70 CHIMECHO74. Remaining optional: rematches with Wally and Gym Leaders.
+- [13:13, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached at 13:16 play time. Champion Wallace beaten after Sidney, Phoebe, Glacia, Drake. Final team GRUMPIG79 MEDICHAM75 GRUMPIG78 HYPNO74 ALAKAZAM70 CHIMECHO74. Run ended on the League's exit to Littleroot (Brendan's house).

@@ -106,3 +106,5 @@
 - [11:35, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: MIME_JR:61 GRUMPIG:68 HYPNO:62 BUTTERFREE:61 REUNICLUS:66 GOTHITELLE:61. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
 - [11:38, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
 - [11:39, 8 badges, RustboroCity_PokemonCenter_1F] [11:4x] Roxanne rematch WON after learning Energy Ball on Reuniclus (TM66) and Grumpig using Energy Ball. Leaders again 2 of 4. Auto play lost to Roxanne; manual Energy Ball + Max Potion mid-fight worked. Next: Wattson (Mauville), Flannery, Norman, Winona, Tate&Liza, Juan.
+- [12:21, 8 badges, RusturfTunnel] (auto) Caught: RALTS:19. Party: MIME_JR:62 GRUMPIG:68 HYPNO:62 BUTTERFREE:62 REUNICLUS:67 GOTHITELLE:61.
+- [12:47, 8 badges, NewMauville_Inside] (auto) Caught: MALAMAR:61. Party: MIME_JR:62 GRUMPIG:69 HYPNO:63 BUTTERFREE:62 REUNICLUS:67 GOTHITELLE:62.

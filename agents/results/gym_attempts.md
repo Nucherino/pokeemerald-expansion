@@ -16,18 +16,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | TATE_AND_LIZA | 3 | 2 | 1.3 | 3.0 | 8.0 |
 | JUAN | 3 | 3 | 1.0 | 2.3 | 12.0 |
 | ROXANNE rematch | 3 | 2 | 1.3 | 7.7 | 5.0 |
-| WATTSON rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
-| FLANNERY rematch | 2 | 2 | 1.0 | 7.5 | 0.0 |
-| NORMAN rematch | 1 | 1 | 1.0 | 11.0 | 0.0 |
+| WATTSON rematch | 2 | 2 | 1.0 | 10.0 | 6.0 |
+| FLANNERY rematch | 3 | 3 | 1.0 | 8.7 | 0.0 |
+| NORMAN rematch | 2 | 2 | 1.0 | 11.5 | 0.5 |
 | BRAWLY rematch | 3 | 3 | 1.0 | 8.7 | 0.0 |
-| WINONA rematch | 1 | 1 | 1.0 | 13.0 | 0.0 |
+| WINONA rematch | 2 | 2 | 1.0 | 13.0 | 0.0 |
 | TATE_AND_LIZA rematch | 2 | 1 | 1.0 | 14.0 | 3.0 |
 | JUAN rematch | 2 | 2 | 1.0 | 8.5 | 1.0 |
-| SIDNEY | 1 | 0 | 4.0 | 13.0 | 15.0 |
-| PHOEBE | 1 | 1 | 3.0 | 13.0 | 0.0 |
-| GLACIA | 1 | 1 | 2.0 | 7.0 | 0.0 |
-| DRAKE | 1 | 1 | 2.0 | 9.0 | 0.0 |
-| WALLACE | 1 | 0 | 2.0 | 8.0 | 0.0 |
+| SIDNEY | 2 | 1 | 3.0 | 13.0 | 16.0 |
+| PHOEBE | 2 | 1 | 2.5 | 13.0 | 0.0 |
+| GLACIA | 2 | 2 | 1.5 | 7.0 | 0.0 |
+| DRAKE | 2 | 2 | 1.5 | 9.0 | 0.0 |
+| WALLACE | 2 | 1 | 1.5 | 7.5 | 0.0 |
 
 ## psychic-average-0-r3x54
 
@@ -94,6 +94,27 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN rematch, try 1: won** (+14 above; before: 0 wild, 0 trainers, 3 min)
   - CHIMECHO:67 MEDICHAM:66 ALAKAZAM:63 GRUMPIG:69 HYPNO:66 GRUMPIG:72
   - against CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **SIDNEY, try 1: won** (+13 above; before: 17 wild, 18 trainers, 58 min)
+  - GRUMPIG:76 MEDICHAM:72 GRUMPIG:75 HYPNO:71 ALAKAZAM:68 CHIMECHO:71
+  - against MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63
+- **PHOEBE, try 1: lost** (+12 above; before: 0 wild, 0 trainers, 0 min)
+  - GRUMPIG:76 MEDICHAM:73 GRUMPIG:75 HYPNO:71 ALAKAZAM:68 CHIMECHO:71
+  - against DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE:64
+- **SIDNEY, try 2: won** (+13 above; before: 0 wild, 0 trainers, 0 min)
+  - GRUMPIG:76 MEDICHAM:73 GRUMPIG:75 HYPNO:71 ALAKAZAM:68 CHIMECHO:71
+  - against MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63
+- **PHOEBE, try 2: won** (+13 above; before: 0 wild, 0 trainers, 0 min)
+  - GRUMPIG:77 MEDICHAM:74 GRUMPIG:76 HYPNO:72 ALAKAZAM:69 CHIMECHO:72
+  - against DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE:64
+- **GLACIA, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - GRUMPIG:77 MEDICHAM:74 GRUMPIG:76 HYPNO:72 ALAKAZAM:69 CHIMECHO:72
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - GRUMPIG:78 MEDICHAM:74 GRUMPIG:77 HYPNO:73 ALAKAZAM:70 CHIMECHO:73
+  - against SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69
+- **WALLACE, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - GRUMPIG:78 MEDICHAM:75 GRUMPIG:77 HYPNO:73 ALAKAZAM:70 CHIMECHO:73
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71
 
 ## psychic-average-1-r3x54
 
@@ -220,3 +241,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE rematch, try 2: won** (+10 above; before: 0 wild, 0 trainers, 1 min)
   - MIME_JR:61 GRUMPIG:68 HYPNO:62 BUTTERFREE:61 REUNICLUS:66 GOTHITELLE:61
   - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **WATTSON rematch, try 1: won** (+11 above; before: 12 wild, 0 trainers, 72 min)
+  - MIME_JR:62 GRUMPIG:69 HYPNO:63 BUTTERFREE:62 REUNICLUS:67 GOTHITELLE:62
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+11 above; before: 0 wild, 0 trainers, 2 min)
+  - MIME_JR:62 GRUMPIG:69 HYPNO:63 BUTTERFREE:63 REUNICLUS:68 GOTHITELLE:62
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **NORMAN rematch, try 1: won** (+12 above; before: 1 wild, 0 trainers, 2 min)
+  - MIME_JR:63 GRUMPIG:70 HYPNO:63 BUTTERFREE:63 REUNICLUS:68 GOTHITELLE:62
+  - against DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **WINONA rematch, try 1: won** (+13 above; before: 0 wild, 0 trainers, 3 min)
+  - MIME_JR:63 GRUMPIG:71 HYPNO:63 BUTTERFREE:64 REUNICLUS:69 GOTHITELLE:62
+  - against JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
