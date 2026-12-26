@@ -1,2 +1,3 @@
 - [0:55, 1 badges, RustboroCity_PokemonCenter_1F] After Devon's Pokenav, how do I get to Mauville or Verdanturf from Rustboro? The road says it needs a field move I don't have.
 - [7:57, 7 badges, SeafloorCavern_Entrance] Seafloor Cavern on Route 128: go keeps looping near the SeafloorCavern_Entrance; not sure where the cavern entrance is or how to Dive down there.
+- [8:09, 7 badges, SeafloorCavern_Room9] In Seafloor Cavern, the quest log still says dive to Seafloor Cavern, but I am inside. A sleeping Kyogre sits in a pool; I can't see Archie or the way on. Where does the story go next?

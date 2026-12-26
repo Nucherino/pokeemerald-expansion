@@ -65,3 +65,13 @@
 - [7:43, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [7:55, 7 badges, SeafloorCavern_Room2] (auto) Caught: SWAMPERT:49. Party: MUDSDALE:49 DUGTRIO:50 GOLEM:50 MAROWAK:49 EXCADRILL:54 SANDSLASH:51.
 - [7:56, 7 badges, SeafloorCavern_Room5] (auto) Boulders in SeafloorCavern_Room5 were in the way and the tool took them off the map (the pushes are not played).
+- [8:06, 7 badges, CaveOfOrigin_1F] (auto) Caught: GOLURK:49. Party: MUDSDALE:50 DUGTRIO:51 GOLEM:50 MAROWAK:50 EXCADRILL:55 SANDSLASH:51.
+- [8:18, 7 badges, Route111] (auto) Caught: GOLETT:42. Party: MUDSDALE:51 DUGTRIO:51 GOLEM:51 MAROWAK:50 EXCADRILL:55 SANDSLASH:52.
+- [8:19, 7 badges, Route111] (auto) Caught: DUGTRIO_ALOLA:49. Party: MUDSDALE:51 DUGTRIO:51 GOLEM:51 MAROWAK:50 EXCADRILL:55 SANDSLASH:52.
+- [8:40, 7 badges, SootopolisCity] Took over at SkyPillar_Top, 7 badges. Team: Excadrill 57, Dugtrio 53, Golem 52, Marowak 52, Sandslash 53, Mudsdale 54. Next: Sootopolis City (storm), then 8th badge Sootopolis Gym.
+- [8:46, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: EXCADRILL:58 DUGTRIO:53 GOLEM:53 MAROWAK:52 SANDSLASH:54 MUDSDALE:54. Theirs: CORSOLA:49 CLAMPERL:47 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57.
+- [8:50, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:50, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: EXCADRILL:59 DUGTRIO:53 GOLEM:54 MAROWAK:53 SANDSLASH:54 MUDSDALE:55.
+- [8:51, 8 badges, SootopolisCity_PokemonCenter_1F] Beat Juan (Sootopolis Gym), 8 badges incl Rain. Got TM95 Hydro Pump. Next: Cave of Origin / legendary trials (Latios/Latias/Regis?) then Ever Grande, four gym leader vouches. Team: Excadrill 58, Dugtrio 53, Golem 52, Marowak 52, Sandslash 53, Mudsdale 54. Juan battle was close (5 fainted).
+- [8:59, 8 badges, CaveOfOrigin_B1F] [8:5x, 8 badges, CaveOfOrigin_B1F] Took over. Legends faced 1/3 (Sandy Shocks = wild Groudon-type, beaten with Sandslash Bulldoze). Next legends: Desert Ruins Route 111 (Regirock), Island Cave Route 105, Ancient Tomb Route 120; need 2 more. Also Victory Road gated by 4 gym leader rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan done).
+- [9:01, 8 badges, Route111] (auto) Caught: TRAPINCH:34. Party: SANDSLASH:56 DUGTRIO:55 GOLEM:55 MAROWAK:54 EXCADRILL:59 MUDSDALE:56.

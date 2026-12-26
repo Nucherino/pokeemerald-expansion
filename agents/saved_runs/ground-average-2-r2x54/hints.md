@@ -2,3 +2,6 @@
 - [8:12, 7 badges, SeafloorCavern_Room7] In Seafloor Cavern (SeafloorCavern_Room7, a current-driven water maze reached from Room2) I cannot find where Archie / the Team Aqua boss is; the quest log still says dive on Route 128 to reach the Seafloor Cavern.
 - [8:32, 7 badges, SootopolisCity_PokemonCenter_1F] Sootopolis: weather has gone mad, and the way to Wallace in the Cave of Origin is not clear from the Pokemon Center; go() says no way on foot or Surf.
 - [8:35, 7 badges, Underwater_Route128] Where is the Cave of Origin entrance and how do I reach Wallace after the weather went mad in Sootopolis? The Sootopolis Gym door is shut and go() finds no way to Cave of Origin or Wallace.
+- [9:29, 8 badges, Route111] Route 111 Desert Ruins: the door at the rock mound directly north of the Mauville-side path does not open (the way says something blocks it); how do you get into the Desert Ruins?
+- [9:37, 8 badges, Route116] Route 116 drought: a cave mouth (D tile at the wall north of 79,7) does not open; what must I do to enter the drought cave?
+- [9:45, 8 badges, Route134] Route 134: the quest says the Desert Ruins are opened by something under the sea, DIVE on Route 134. I can't see the dive spot (no 'dive' exit shows on the sea). Where exactly is the dive spot on Route 134?
