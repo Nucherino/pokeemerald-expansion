@@ -106,3 +106,22 @@
 - [12:35, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: ARBOK:63 NIDORINA:62 GRAFAIAI:63 TOXICROAK:60 TOXAPEX:56 TOXTRICITY_AMPED:54. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
 - [12:38, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
 - [12:38, 8 badges, MauvilleCity_PokemonCenter_1F] Wattson rematch won (auto). Leaders-again count now 4 (done). Legends faced 1 of 3 still needed for Victory Road. Got BASEMENT_KEY from Wattson: errand in New Mauville (entrance via surf from Route 110). Next: do that, look for legends.
+- [13:20, 8 badges, Route120] (auto) Caught: BUDEW:61. Party: ARBOK:67 NIDORINA:64 GRAFAIAI:66 TOXICROAK:63 TOXTRICITY_AMPED:58 TOXAPEX:60.
+- [13:39, 8 badges, MarineCave_End] Resumed at MarineCave_End (Mightyena battle, auto). Legends faced 2 of 3; 4 leaders beaten again. Next: find the last legend, then Victory Road. Team around L59-68.
+- [13:46, 8 badges, MarineCave_End] Beat wild Nihilego (3rd legend, Marine Cave End) with Arbok Earthquake. Victory Road now open. Next: heal, Ever Grande City, Victory Road, League. Buy Revives at League mart.
+- [13:57, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [14:29, 8 badges, EverGrandeCity_PokemonLeague_1F] Bought 8 Revive, 6 Full Restore, 6 Max Potion at League mart. Beat rival May at EverGrande. Now in League hall, healed. Next: Elite Four then Champion.
+- [14:29, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: NIDORINA:69 TOXICROAK:67 GRAFAIAI:71 TOXAPEX:66 TOXTRICITY_AMPED:62 ARBOK:73. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [14:32, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [14:33, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: NIDORINA:69 TOXICROAK:68 GRAFAIAI:71 TOXAPEX:67 TOXTRICITY_AMPED:63 ARBOK:74. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [14:37, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [14:37, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: NIDORINA:69 TOXICROAK:68 GRAFAIAI:72 TOXAPEX:68 TOXTRICITY_AMPED:63 ARBOK:74. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
+- [14:37, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: NIDORINA:69 TOXICROAK:68 GRAFAIAI:72 TOXAPEX:68 TOXTRICITY_AMPED:63 ARBOK:74. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
+- [14:40, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [14:41, 8 badges, EverGrandeCity_GlaciasRoom] [14:41, 8 badges, GlaciasRoom] Beat GLACIA (Elite Four 3 of 4 done). Next: DRAKE, then Champion (Wallace/Steven). Team L69-74 healthy. Healing before each boss.
+- [14:41, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: NIDORINA:69 TOXICROAK:69 GRAFAIAI:72 TOXAPEX:68 TOXTRICITY_AMPED:64 ARBOK:74. Theirs: SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67.
+- [14:44, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [14:45, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: NIDORINA:70 TOXICROAK:69 GRAFAIAI:73 TOXAPEX:69 TOXTRICITY_AMPED:65 ARBOK:75. Theirs: WAILORD:68 TENTACRUEL:68 LUDICOLO:69 SEAKING:69 MILOTIC:71 GYARADOS:74.
+- [14:50, 8 badges, EverGrandeCity_HallOfFame] [14:50, 8 badges, Hall of Fame] Beat Elite Four 4/4 (Glacia, Drake) and Champion WALLACE with Nidorina/Toxicroak/Grafaiai/Toxapex/Toxtricity/Arbok (all auto, no losses). Hall of Fame reached, credits rolling. Run essentially complete.
+- [14:50, 8 badges, map 225.0] [14:55] Hall of Fame and credits finished; game is back at the title screen. Do NOT start a new game unless told. Run complete (8 badges, Elite Four 4/4, Champion Wallace beaten). Reviews filed.
+- [14:51, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER reached at 14:51 play time. Save is intact: CONTINUE shows 8 badges, Hall of Fame done, now at LittlerootTown_BrendansHouse_2F. Final review filed.

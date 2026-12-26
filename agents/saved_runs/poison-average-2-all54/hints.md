@@ -5,3 +5,6 @@
 - [10:52, 7 badges, Route126] Quest log says dive on Route 126 into Sootopolis to find Wallace in the Cave of Origin, but we are already in Sootopolis City and go() says no way to Cave of Origin on foot or by Surf.
 - [11:41, 7 badges, DewfordTown_PokemonCenter_1F] go to the guardian Gengar at AbandonedShip_Deck on Route 108 keeps going round in a loop; the trip stops with 'something blocks the way' and I am back in Dewford.
 - [11:49, 7 badges, SeafloorCavern_Entrance] Sky Pillar trial 2 of 3 says DRAGALGE is waiting in SeafloorCavern_Entrance, but no Dragalge is visible there; my Dragalge is in the PC box.
+- [12:56, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road needs three Hoenn legendary Pokémon faced; the state says "Legends faced: 0 of 3" and points to a LEGENDS entry in the log. Where are Groudon, Kyogre and Rayquaza in this hack, and how do I reach them?
+- [13:06, 8 badges, Route126] Where are the three legendary Pokémon to face before Victory Road opens (1 of 3 faced so far), and which of the 4 leaders to rematch first?
+- [13:43, 8 badges, MauvilleCity_PokemonCenter_1F] Which legendary Pokémon must I face next to open Victory Road (Legends faced 2 of 3)? The state's LEGENDS entry does not say clearly where the third one is.
