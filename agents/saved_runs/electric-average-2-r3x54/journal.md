@@ -71,3 +71,4 @@
 - [8:36, 7 badges, SeafloorCavern_Room1] (auto) Caught: TOGEDEMARU:49. Party: AMPHAROS:54 GALVANTULA:51 MINUN:51 EMOLGA:52 LUXRAY:50 MANECTRIC:48.
 - [8:37, 7 badges, SeafloorCavern_Room1] (auto) Caught: STUNFISK:49. Party: AMPHAROS:55 GALVANTULA:51 MINUN:51 EMOLGA:52 LUXRAY:50 MANECTRIC:48.
 - [8:39, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:49, 7 badges, MossdeepCity_PokemonCenter_1F] [8:50, 7 badges, Mossdeep PokeCenter] Archie's Muk and Sharpedo beaten at Seafloor Cavern (Sharpedo mega-evolved, then story cutscene: weather mad, go to Sootopolis, Dive on Route 126 to Sootopolis, find Wallace at Cave of Origin). Healed. Team: Manectric50 Minun52 Luxray51 Galvantula51 Emolga53 Ampharos55 (Togedemaru, Stunfisk caught earlier in party storage?).

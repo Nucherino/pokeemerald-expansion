@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 12:03
+# Agent reports, Dec 26 12:19
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -6,7 +6,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (8)
 
-### electric-average-0-r3x54 (7 badges, playing)
+### electric-average-0-r3x54 (8 badges, playing)
 - **0:22 RustboroCity_PokemonCenter_1F**: Electric monotype is very hard early: Rustboro Gym trainer Josh's Geodude (Rock/Ground, Lv11) takes 0x from every Electric move, so the only damaging option is Quick Attack at half damage. Pikachu Lv12 lost to it after a Potion, and the Gym's Roxanne team (Geodude, Nosepass) is the first Badge with no real answer. Nothing before Rustboro on Route 104/Petalburg gave an Electric catch to use there, and Thunder Wave doesn't stop it. Maybe the early Electric route (Electrike on Route 104/110, Voltorb, Magnemite) should be made easier to find before Roxanne, or the first gym should show its type.
 - **2:14 SlateportCity_PokemonCenter_1F**: Rival May on Route 110 (Nincada Bug/Ground, Diglett, Drilbur, all Ground) is an unwinnable-looking fight for an all-Electric team: Electric moves do nothing to Ground, Ground STAB hits Electric/Flying 2x, and the team only has Normal/Dark/Bug moves as answers. No hint about this before the fight, and the monotype catch options around Route 110 give no Ground answer. Lost the fight once at ~L20-25; need more levels or a non-Electric-typed answer.
 
@@ -22,14 +22,15 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (19)
+## Reviews (20)
 
-### electric-average-0-r3x54 (7 badges, playing)
+### electric-average-0-r3x54 (8 badges, playing)
 - **2:46 MauvilleCity_Gym**: 8/10. Wattson's Gym was a fun set of rigged doors and the all-Electric team felt punchy, and Wally's surprise challenge was a nice story beat. Our Electric team steamrolled most trainers on Route 110 and in Mauville, though Wattson's Chinchou and Manectric took real hits so the leader still felt like a fight. The Route 110 cluster of trainers makes for a lot of one-sided battles, and Wally's fight knocked out Raichu and Tadbulb as a sharp spike. Monotype Electric has plenty of catches, which kept things interesting.
 - **3:45 LavaridgeTown_Gym_1F**: 8/10 — Four badges in, and the electric-only run is genuinely fun: Raichu, Boltund and Manectric hit hard, and the gym leaders' teams (Wattson, Flannery) were beatable with the type. Maxie's Camerupt was the first real wall: Electric does nothing to Ground, so I had to swap to Tadbulb's Mud Shot to finish it. Togedemaru's Lightning Rod ability (wild, Route 113) absorbed my Electric moves and raised its Sp. Atk, which felt unfair until I switched to a Ground move. Potions can't revive, so a fainted Emolga had to wait for a Pokémon Center. The story pace feels good and the team feels powerful against bosses when I pick the right move.
 - **4:12 PetalburgCity_PokemonCenter_1F**: 8/10 — Five badges in, and the electric team keeps feeling strong: Raichu, Boltund and Manectric carry most fights and the gym fights are a good length. Norman was the hardest so far: Slaking and Linoone take a lot of hits, and the auto play lost five of six Pokémon over 30 turns, so I'd want a Normal-breaker like Dark or Fighting moves on hand. The story rewards are nice (Balance Badge, Surf, Facade), and Wally's dad gave the HM as a gift that felt warm. Potions can't revive and fainted Pokémon need a Center, so the run stops often for healing.
 - **6:00 FortreeCity_Gym**: 8/10. Electric is genuinely strong against this stretch: Galvantula's Thunderbolt swept Winona's Swellow, Tropius and Pelipper once it was at level 42 or higher, and the Exp. Share spread the levels around the team nicely. What dragged was the grind before the rematch: I lost to Winona once because her Swellow at L45 one-shot my mid-level team, so I had to stop and level up, and the Route 120 detour felt like busywork. Electric-typed bosses with Ground, Water/Ground and Steel typing (Norman's Slaking, Quagsire, Excadrill) were tough, but my team felt powerful against Winona's flyers once it was over L40. The team looks good, and Thunderbolt/Electro Ball plus TM Brave Bird and Ice Beam give enough coverage for an electric-only run.
 - **7:48 MossdeepCity_PokemonCenter_1F**: 8/10 for the Mind Badge stretch: the Mossdeep gym run is a long gauntlet of psychic trainers (Sigilyph, Slowking, Gardevoir, Espeon, Medicham) that felt tough but fair, and a team of electric types at L50+ cleared them with some help. The twin leaders' Claydol is Ground, so Electric is useless against it, which is an annoying but fair counter for a mono-Electric run; Xatu and the rest fell quickly. Their double battle is satisfying, and Raichu and Emolga going down on the way is a sign the back half needs more levels or a bigger healing plan. Overall it is well paced and the gym set-up with statues and trainers feels like a proper gym.
+- **10:11 SootopolisCity_Gym_1F**: 8/10 for the Rain Badge stretch: Juan's gym was a fun water-art fight and auto handled it, but a Raichu fainted and the badge felt earned rather than easy. The monotype Electric team is strong against water and steel and the type matchups feel rewarding. Pacing is slower now: the League is asking for three legendary trials and four gym-leader rematches on top of the Elite Four, which is a lot of backtracking across Hoenn. Wild Pokemon of my type are scarce, so catching the rest of the team relies on the few guardians and Pokemon of other types. Story beats like Wallace's gift and Juan's speech were clear and well-paced.
 
 ### electric-average-1-r3x54 (7 badges, playing)
 - **0:35 RustboroCity_Gym**: 6/10. Beating Roxanne with Luxio felt good, and the Gym fight was readable: Geodude's Rock Tomb and Amaura's Growl were clear, and Bite/Thunder Shock carried through. But the Electric-only rule bites hard early: Geodude is Rock/Ground so Electric does nothing, and Joltik fainted to one Rock Tomb before it could act. The team felt strong enough for a Gym leader's second-tier Pokémon, but a single-type run needs more Electric options (or a clearer hint about which Pokémon will be immune) before Gym 1. The Stone Badge and Rock Tomb TM are a nice reward.
@@ -51,7 +52,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (12)
 
-### electric-average-0-r3x54 (7 badges, playing)
+### electric-average-0-r3x54 (8 badges, playing)
 - **2:46 MauvilleCity_Gym**: The Gym door-trap puzzles in Mauville were not clear about which doors were the real path; a clearer sign or arrow would help. Otherwise the menus were fine.
 - **3:45 LavaridgeTown_Gym_1F**: The battle HP readout says "about 100%" or "about 58%" for foes instead of a real bar or number, so it is hard to judge when a KO is near. Showing the foe's HP bar (or a rough percentage with a bar) in the text state would help a player plan Ice Punch vs Mud Shot choices.
 - **6:00 FortreeCity_Gym**: Not checked yet: I filed the review first. The Winona fight had no clear sign of which of her Pokémon was strongest before battle, so I could not plan a switch; a Pokédex or team screen that shows a foe's types and moves would help.
@@ -69,10 +70,11 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:08 PetalburgCity_WallysHouse**: The Pokemon party/summary text in battle shows Ampharos HP as "0/123" for a fainted Pokemon and an unlabeled number that looks like an HP or EXP value; the state listing is hard to read at a glance. Label the field clearly, e.g. "HP 0/123" or "EXP 0/123".
 - **8:08 MossdeepCity_Gym**: Pokédex INFO page (Pikachu entry): the type and weakness information is cramped and hard to read. The "ELECTRIC" label is squeezed into a thin strip, the small empty box beside it is unclear, and "Weak to Ground" sits in small text at the bottom-left outside the panel, so you can't see all weaknesses at a glance. Change: show the type as coloured chips (like the party screen) with a clear "Weak to" row of chips, and put the weaknesses inside the info panel. The list page also shows unseen numbers as "-----------" with no hint they are unknown, and it says "Seen 151 Own 14 Electric caught 13/70" in one tight header line; a two-line header with a clear "Electric caught" counter would read better.
 
-## Lost, and asked for help (4)
+## Lost, and asked for help (5)
 
-### electric-average-0-r3x54 (7 badges, playing)
+### electric-average-0-r3x54 (8 badges, playing)
 - **1:10 Route104**: Mr. Briney's boat is at Route 104 on the water, south of the shore, and I can't reach or talk to Briney to get the ride to Dewford Town; the cottage at Route 104 has no Briney in it.
+- **9:31 NewMauville_Entrance**: New Mauville entrance door (NewMauville_Entrance at Route 110) says 'The door is locked' and Eelektross guardian is inside NewMauville_Inside; how to open it?
 
 ### electric-average-2-r3x54 (7 badges, playing)
 - **1:39 RusturfTunnel**: Team Aqua thief chase east on Route 116: the Rusturf Tunnel path east is blocked by breakable rocks (needs Rock Smash, Badge 3), and go says no way to Verdanturf. Where do I go next?

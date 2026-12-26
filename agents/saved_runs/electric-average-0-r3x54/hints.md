@@ -1,1 +1,2 @@
 - [1:10, 1 badges, Route104] Mr. Briney's boat is at Route 104 on the water, south of the shore, and I can't reach or talk to Briney to get the ride to Dewford Town; the cottage at Route 104 has no Briney in it.
+- [9:31, 7 badges, NewMauville_Entrance] New Mauville entrance door (NewMauville_Entrance at Route 110) says 'The door is locked' and Eelektross guardian is inside NewMauville_Inside; how to open it?

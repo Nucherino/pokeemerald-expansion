@@ -57,3 +57,6 @@
 - [8:15, 7 badges, Route110] [8:10] Sky Pillar trial 1 (Rotom, Route110) passed: got Zap Plate, Master Ball; Rotom joined and went to PC (party full). Trial 2 = Eelektross at New Mauville (Route110 area). Use Dark (Bite) vs Ghost; Electric is resisted by Electric types.
 - [8:31, 7 badges, NewMauville_Entrance] (auto) Caught: ORICORIO_POM_POM:49. Party: ZEBSTRIKA:53 GALVANTULA:55 LUXRAY:55 EMOLGA:50 MANECTRIC:51 MORPEKO_FULL_BELLY:51.
 - [8:32, 7 badges, NewMauville_Entrance] (auto) Caught: MAGNEMITE:29. Party: ZEBSTRIKA:53 GALVANTULA:55 LUXRAY:55 EMOLGA:50 MANECTRIC:51 MORPEKO_FULL_BELLY:51.
+- [8:36, 7 badges, Route110] (auto) Caught: PLUSLE:49. Party: ZEBSTRIKA:53 GALVANTULA:55 LUXRAY:55 EMOLGA:51 MANECTRIC:51 MORPEKO_FULL_BELLY:51.
+- [8:42, 7 badges, NewMauville_Entrance] (auto) Caught: KILOWATTREL:49. Party: ZEBSTRIKA:53 GALVANTULA:55 LUXRAY:55 EMOLGA:51 MANECTRIC:51 MORPEKO_FULL_BELLY:52.
+- [8:46, 7 badges, NewMauville_Entrance] (auto) Caught: EELEKTRIK:49. Party: ZEBSTRIKA:54 GALVANTULA:55 LUXRAY:55 EMOLGA:51 MANECTRIC:51 MORPEKO_FULL_BELLY:52.
