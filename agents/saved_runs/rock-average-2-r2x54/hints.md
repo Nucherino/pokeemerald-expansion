@@ -1,0 +1,8 @@
+- [8:53, 7 badges, SeafloorCavern_Room7] Quest log still says DIVE on Route 128 to reach Seafloor Cavern, though we are already inside the cavern; where do Team Aqua (Archie) and the story go next?
+- [10:41, 8 badges, Route127] Where is the dark patch to DIVE on Route 134 that opens the sealed ruins (Desert Ruins, Island Cave) for the Legends?
+- [10:42, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokemon faced; the quest log LEGENDS entry says where they wait, and I need to know where the legendaries are for the Monotype Rock run.
+- [11:00, 8 badges, Route134] Route 134 dive spot ("dark patch") to open the sealed ruins under the sea: where exactly do I dive?
+- [11:16, 8 badges, Route111] Desert Ruins door on Route 111 won't open when I walk up to it at (29,87); the Regirock trial has no visible way in
+- [11:18, 8 badges, Route134] Where exactly is the DIVE spot on Route 134 that leads to the sealed chamber (opens Desert Ruins)? Which tile coordinates?
+- [11:27, 8 badges, Route120] Regice, Regirock and Registeel: how to reach the Regi legendaries (Desert Ruins door on Route 111 is blocked; Underwater_MarineCave after diving Route 134 is a dead end; Underwater_Route105 door (13,4) connects to the same cave)
+- [11:35, 8 badges, Route105] IslandCave door on Route105 (9,20) is blocked: 'something blocks the way' when walking up into it; the legendary storm is still up and Legends faced is 2 of 3

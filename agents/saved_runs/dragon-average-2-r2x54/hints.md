@@ -1,0 +1,6 @@
+- [6:22, 6 badges, LilycoveCity] In LilycoveCity the sea route east to Mossdeep (Route124) is blocked by an invisible Team Aqua Wailmer at (76,12) that cannot be seen or battled; the Aqua member at (73,15) just says leap out of the water and never challenges. How do I get past?
+- [7:29, 7 badges, Underwater_SeafloorCavern] Dove to the Seafloor Cavern from Route 128; it is a small cavern with a stolen submarine hull and no Archie. The quest log still says DIVE on Route 128. Where does Team Aqua go next?
+- [8:11, 7 badges, SootopolisCity_PokemonCenter_1F] After Maxie and Archie, the quest says to find Wallace in the Cave of Origin via Dive on Route 126, but the Sootopolis Gym is shut and there is no walkable path to the Cave of Origin from Sootopolis. Where do I go?
+- [9:17, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road gate: which Legendary Pokémon wait where (quest log LEGENDS entry), and which Gym Leaders to rematch after Juan.
+- [9:29, 8 badges, CaveOfOrigin_1F] Legendary trials for Victory Road: where do the three legendary Pokemon wait (Cave of Origin, Sootopolis, Wallace), and what is the order to face them?
+- [10:06, 8 badges, VerdanturfTown_PokemonCenter_1F] Which Legendary Pokémon is left to face (2 of 3 done) and where the remaining legend waits, plus the order of the 4 gym leader rematches before Victory Road.

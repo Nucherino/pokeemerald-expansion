@@ -1,0 +1,9 @@
+- [1:16, 1 badges, Route116] Team Aqua stole Devon's goods and I can't find the thief; Route 116 east and Verdanturf are blocked for me. Where do I go next?
+- [4:46, 5 badges, FortreeCity_PokemonCenter_1F] Winona's Fortree Gym team (Gligar L43 Ground/Flying immune to Electric, Hawlucha, Swablu, Tropius, Pelipper, Swellow). What is the best way to get past her with an all-Electric team: which Pokémon to train or catch, and which moves to teach?
+- [6:54, 7 badges, MossdeepCity_StevensHouse] Steven said to visit his home on Mossdeep island for a gift, but inside Steven's house in Mossdeep he only talks about the underwater cavern. Where is the gift, and where does the story go next after Team Magma and Team Aqua?
+- [7:23, 7 badges, Route128] Quest says dive on Route 126 into Sootopolis and find Wallace in the Cave of Origin; I can't find the Cave of Origin or Wallace from Sootopolis or Route 128 - where is the way?
+- [7:49, 7 badges, NewMauville_Entrance] New Mauville entrance door is locked ("The door is locked") and the Eelektross trial is inside NewMauville_Inside; unclear how to open it.
+- [9:05, 8 badges, Route105] Route 105: where exactly is the dark patch to DIVE for the Island Cave (Regice)? The look map shows only water.
+- [9:21, 8 badges, Route111] Desert Ruins door on Route 111 at (29,87) won't open when I walk up to it; the game says something blocks the way. Regirock sleeps inside.
+- [10:04, 8 badges, Route134] Route 134 dive spot (dark patch at sea) for the Desert Ruins key item: where exactly on Route 134 do I DIVE? Look and Dowsing Machine show nothing near the Slateport shore.
+- [10:18, 8 badges, Route105] Route 105 Island Cave (Regice's cave): the door at (9,20) on Route105 cannot be entered from the sand island at (9,21); the rock above is solid. How do you get in?

@@ -1,0 +1,8 @@
+- [0:19, 0 badges, RustboroCity_PokemonCenter_1F] Where are the early ghost-type Pokémon (Shuppet, Duskull, Gastly) to catch in this monotype ghost run, and how do I beat Roxanne with only one Litwick?
+- [2:49, 3 badges, FallarborTown_PokemonCenter_1F] Tabitha on Mt. Chimney: Mightyena L26 (Dark) beats our Ghost team. Is there a better way than Shadow Sneak / Shadow Ball, or a Pokemon to catch for Tabitha's team?
+- [4:29, 4 badges, PetalburgCity_Mart] Petalburg Gym leader Norman: Normal-type team (Spinda, Vigoroth, Kecleon, Linoone, Slaking). Our all-Ghost team has no super effective attack against Normal; how do we get past Slaking and Kecleon?
+- [10:42, 8 badges, Route134] Route 134 dive spot: where exactly is the dark patch in the water to Dive for the Desert Ruins key (Regirock)?
+- [10:43, 8 badges, Route134] Route 134 Legends quest says DIVE at the dark patch at sea to open the ruins (Regirock). I can't tell which water tile is the dark patch; where exactly is the dive spot on Route 134?
+- [10:59, 8 badges, Route111] Route 111 Desert Ruins door at (29,87) is blocked when walking up from (29,88); no visible way in. What opens it or what is the route to Regirock?
+- [11:00, 8 badges, Route134] Route 134: where exactly is the DIVE spot (dark patch in the sea) that opens the sealed ruins? I am at (10,18) and can't find it.
+- [11:11, 8 badges, Route105] Route 105: where is the Island Cave entrance (Regice)? I can surf and dive here, but no cave entrance is visible on the water or land I've searched.

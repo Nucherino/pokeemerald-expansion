@@ -1,0 +1,4 @@
+- [1:08, 2 badges, SlateportCity_OceanicMuseum_2F] State says CAPT. STERN is upstairs in Slateport's Oceanic Museum, but the museum's 2F is empty and the Shipyard 1F only has a scientist; where is Captain Stern to hand over Devon Goods?
+- [5:26, 6 badges, MtPyre_Summit] At Mt. Pyre summit, Archie is standing there with the old man and expert about the stolen Blue and Red Orb; I can't find what triggers the next story step. Mossdeep is blocked by Team Aqua's Wailmer at Lilycove (76,12).
+- [8:49, 8 badges, SootopolisCity_Gym_1F] Victory Road needs 3 legendary Pokémon faced and 4 gym leaders rematched; which legendaries are where, and how do I face them?
+- [9:14, 8 badges, TerraCave_End] In Terra Cave End I walked the bottom row from x=17 to x=9 and no Groudon appeared; where exactly does the legendary wait?

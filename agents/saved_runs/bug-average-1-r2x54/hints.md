@@ -1,0 +1,8 @@
+- [1:10, 1 badges, Route116] Team Aqua stole Devon's goods on Route 116 and the thief ran east; I can't find the path east or to Verdanturf from Route 116 (the tree or the tunnel is blocked).
+- [5:34, 6 badges, LilycoveCity_PokemonCenter_1F] Team Aqua's Wailmer blocks the sea route from Lilycove to Mossdeep; where is Team Aqua's hideout and how do I get there after the Magma hideout?
+- [6:15, 6 badges, Route134] Quest says Capt. Stern needs me at the HARBOR in Slateport City, but I can't find him in the city or the shipyard; where is he?
+- [7:00, 7 badges, Underwater_SeafloorCavern] Reached Seafloor Cavern via dive on Route 128; only a stolen submarine hull is here and no Archie or Aqua boss. Where does the story go next (Team Aqua, Kyogre, Sootopolis)?
+- [8:05, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road requires facing 3 legendary Pokemon and beating 4 gym leaders again; where are the legends and which gym leaders count? The quest says 'Press DOWN for LEGENDS' but I need the locations.
+- [8:31, 8 badges, Route116] Weather Scientist says a drought on Route 115 hides a cave mouth nearby. On Route 114 there is a door tile 'D' at about (6,46) that I cannot walk into (blocked, interact does nothing). Where is the drought cave entrance?
+- [8:39, 8 badges, Route133] Where is the dark patch in the sea to DIVE on Route 134 (quest Legends: sealed ruins opened under the sea), I cannot find it on the map.
+- [8:45, 8 badges, MauvilleCity_BikeShop] Legend 2 of 3 for Victory Road: where does the second legendary wait? Notes say Route 115 above a muddy slope (drought cave); the quest log LEGENDS entry says where they wait.

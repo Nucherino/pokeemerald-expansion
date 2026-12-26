@@ -1,0 +1,7 @@
+- [2:36, 3 badges, RustboroCity_Gym] Rustboro Gym leader Roxanne shows as beaten and says only the generic tip, yet we have 3 badges and no Stone Badge; how do we get her challenge or the badge?
+- [8:34, 7 badges, SeafloorCavern_Room1] Seafloor Cavern Room1: a boulder blocks the one-wide corridor north of the start (12,11) and pushing it does nothing; I have no Strength HM. Is there another way past, or is Strength needed?
+- [8:51, 7 badges, Route120] Route 120: the path to Scorched Slab (door at 19,23) seems walled off from the south; go loops. Which way to reach the Scorched Slab door?
+- [9:39, 8 badges, CaveOfOrigin_1F] Cave of Origin in Sootopolis (Legends quest: one legendary rests there) — I see only a small dead-end cave with grunts on 1F and a maze on B1F, no legendary visible. Where exactly does it wait?
+- [10:08, 8 badges, Route134] Route 134 dive spot: where is the dark patch in the sea to DIVE and open the Desert Ruins (Route 111)? The quest says DIVE on ROUTE 134 at the dark patch.
+- [10:44, 8 badges, Route105] Where is the Regice Island Cave entrance on Route 105, and how do I reach it? Also the Desert Ruins door on Route 111 seems blocked.
+- [10:59, 8 badges, Route105] Island Cave door on Route 105 at (9,20) is blocked when I walk up from (9,21); the quest log says legends 2 of 3 faced and Regice's cave is not reachable with no 'no way' message from go.

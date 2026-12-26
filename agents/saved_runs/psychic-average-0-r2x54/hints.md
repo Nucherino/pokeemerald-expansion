@@ -1,0 +1,8 @@
+- [6:14, 6 badges, AquaHideout_1F] Team Aqua grunts in Lilycove Aqua Hideout block the way and say the boss is gone; Wailmer blocks the sea to Mossdeep. What is the next story step after Mt. Pyre summit?
+- [8:46, 7 badges, SeafloorCavern_Room8] Seafloor Cavern: I have reached many rooms (Room1-9) but cannot find where Archie / Team Aqua's leader is; the next step only says DIVE to the Seafloor Cavern. Which room or route leads to Archie?
+- [9:28, 8 badges, CaveOfOrigin_B1F] Cave of Origin in Sootopolis: the Legends quest says one legendary rests there, but on CaveOfOrigin_1F and B1F I see no legendary and no stairs down; where is it?
+- [9:35, 8 badges, Route134] Route 134: where exactly is the dark patch to DIVE into that opens the sealed ruins (Desert Ruins on Route 111 is blocked by a big rock)?
+- [10:32, 8 badges, Route111] Route 111 Desert Ruins door directly north of the mound's base does not open: moving UP from (29,88) is blocked, and the Desert Ruins Regi legend waits inside.
+- [10:33, 8 badges, Route134] Route 134: quest says DIVE on Route 134 opens the sealed ruins, but I cannot see where the dive spot is on the sea; no dark patch visible on the water near Slateport side.
+- [10:37, 8 badges, Route134] Route 134 sea: where exactly is the dark patch to DIVE into to open the Desert Ruins on Route 111?
+- [10:55, 8 badges, Route105] Legends quest: the Desert Ruins (Route 111) and Island Cave (Route 105) doors are blocked from the sand; the quest says DIVE on Route 134 opens them, but I cannot find the dive spot on Route 134 (no dive exit listed).
