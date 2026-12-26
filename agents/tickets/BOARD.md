@@ -2,36 +2,45 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Open (36)
+## Open (45)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
-| [BAL-011](BAL-011-gyms-4-and-5-flannery-and-norman-sit-abo.md) | balance | Gyms 4 and 5: Flannery and Norman sit above or below target by matchup | 92 | normal | **yes** |
-| [BAL-012](BAL-012-wallace-is-won-92-of-first-tries-target.md) | balance | Wallace is won 92% of first tries, target 70 to 75 | 45 | normal | **yes** |
-| [BAL-009](BAL-009-gym-7-tate-liza-is-much-easier-than-its.md) | balance | Gym 7, Tate & Liza, is much easier than its target | 44 | normal | **yes** |
-| [BAL-010](BAL-010-gym-8-juan-is-easier-than-its-target-mos.md) | balance | Gym 8, Juan, is easier than its target, most for bad matchups | 43 | normal | **yes** |
-| [BAL-013](BAL-013-the-mandatory-and-early-rival-fights-are.md) | balance | The mandatory and early rival fights are lost far more often than their old targets | 42 | normal | **yes** |
-| [BAL-015](BAL-015-several-types-feel-thin-or-weak-early-fe.md) | balance | Several types feel thin or weak early: few catches and few moves of their type | 34 | normal | **yes** |
+| [BAL-011](BAL-011-gyms-4-and-5-flannery-and-norman-sit-abo.md) | balance | Gyms 4 and 5: Flannery and Norman sit above or below target by matchup | 154 | normal | **yes** |
+| [BAL-013](BAL-013-the-mandatory-and-early-rival-fights-are.md) | balance | The mandatory and early rival fights are lost far more often than their old targets | 86 | normal | **yes** |
+| [BAL-012](BAL-012-wallace-is-won-92-of-first-tries-target.md) | balance | Wallace is won 92% of first tries, target 70 to 75 | 82 | normal | **yes** |
+| [BAL-009](BAL-009-gym-7-tate-liza-is-much-easier-than-its.md) | balance | Gym 7, Tate & Liza, is much easier than its target | 74 | normal | **yes** |
+| [BAL-010](BAL-010-gym-8-juan-is-easier-than-its-target-mos.md) | balance | Gym 8, Juan, is easier than its target, most for bad matchups | 74 | normal | **yes** |
+| [BAL-014](BAL-014-some-types-are-much-harder-than-others-a.md) | balance | Some types are much harder than others at single early Gyms | 54 | normal | **yes** |
+| [BAL-015](BAL-015-several-types-feel-thin-or-weak-early-fe.md) | balance | Several types feel thin or weak early: few catches and few moves of their type | 54 | normal | **yes** |
+| [BAL-006](BAL-006-roxanne-and-brawly-one-level-lower.md) | balance | Roxanne and Brawly one level lower | 46 | small | **yes** |
+| [TXT-012](TXT-012-lost-boss-fights-give-no-hint-what-to-br.md) | text | Lost boss fights give no hint what to bring | 46 | normal | **yes** |
+| [TXT-014](TXT-014-the-legends-entry-does-not-say-how-the-s.md) | text | The LEGENDS entry does not say how the sealed ruins open | 44 | small |  |
 | [ANI-017](ANI-017-psychic-a-90-power-move-where-nothing-st.md) | animation | Psychic: a 90-power move where nothing strikes the target | 33 | normal | **yes** |
 | [ANI-014](ANI-014-night-slash-and-air-slash-a-tiny-claw-ma.md) | animation | Night Slash and Air Slash: a tiny claw mark in a long fade | 31 | normal | **yes** |
-| [BAL-014](BAL-014-some-types-are-much-harder-than-others-a.md) | balance | Some types are much harder than others at single early Gyms | 30 | normal | **yes** |
 | [ANI-012](ANI-012-aerial-ace-the-slash-is-a-hair-thin-line.md) | animation | Aerial Ace: the slash is a hair-thin line, then a second of nothing | 28 | normal | **yes** |
-| [BAL-006](BAL-006-roxanne-and-brawly-one-level-lower.md) | balance | Roxanne and Brawly one level lower | 28 | small | **yes** |
 | [ANI-013](ANI-013-dragon-pulse-and-water-pulse-the-same-th.md) | animation | Dragon Pulse and Water Pulse: the same thin rings, no hit at the end | 24 | normal | **yes** |
 | [ANI-018](ANI-018-psybeam-thin-yellow-hoops-and-no-hit-at.md) | animation | Psybeam: thin yellow hoops and no hit at the end | 24 | normal | **yes** |
 | [ANI-022](ANI-022-mud-shot-pale-see-through-dots-that-bare.md) | animation | Mud Shot: pale see-through dots that barely show | 24 | normal | **yes** |
-| [TXT-012](TXT-012-lost-boss-fights-give-no-hint-what-to-br.md) | text | Lost boss fights give no hint what to bring | 24 | normal | **yes** |
 | [ANI-010](ANI-010-bite-a-half-second-snap-with-thin-white.md) | animation | Bite: a half-second snap with thin white teeth | 23 | normal | **yes** |
 | [ANI-011](ANI-011-take-down-a-90-power-tackle-that-is-one.md) | animation | Take Down: a 90-power tackle that is one small star | 22 | normal | **yes** |
 | [ANI-015](ANI-015-rock-tomb-a-flat-red-x-covers-the-target.md) | animation | Rock Tomb: a flat red X covers the target for most of a second | 22 | normal | **yes** |
 | [ANI-019](ANI-019-brick-break-three-little-taps-and-a-smal.md) | animation | Brick Break: three little taps and a small grey fist in a long dim | 22 | normal | **yes** |
 | [UI-009](UI-009-start-menu-quests-in-the-list-the-card-c.md) | ui | Start menu: the quest log hides on SELECT, the Trainer Card is listed under your name | 20 | small | **yes** |
 | [ANI-009](ANI-009-rock-slide-small-pebbles-hover-round-the.md) | animation | Rock Slide: small pebbles hover round the target and nothing lands | 16 | normal | **yes** |
+| [TXT-019](TXT-019-next-step-does-not-say-steven-takes-you.md) | text | Next Step does not say STEVEN takes you to WALLACE | 15 | small |  |
 | [ANI-021](ANI-021-acrobatics-hair-thin-scratch-lines-for-o.md) | animation | Acrobatics: hair-thin scratch lines for over a second | 14 | normal | **yes** |
+| [TXT-018](TXT-018-seafloor-cavern-next-step-does-not-say-t.md) | text | Seafloor Cavern: Next Step does not say to surface by the sunken submarine | 14 | small |  |
 | [ANI-020](ANI-020-power-gem-the-gems-never-visibly-hit-and.md) | animation | Power Gem: the gems never visibly hit, and the target does not react | 13 | normal | **yes** |
 | [ANI-023](ANI-023-zen-headbutt-two-seconds-of-a-purple-bal.md) | animation | Zen Headbutt: two seconds of a purple ball sitting on the user | 13 | normal | **yes** |
+| [TXT-015](TXT-015-team-aqua-s-thief-next-step-does-not-say.md) | text | TEAM AQUA's thief: Next Step does not say he is inside Rusturf Tunnel | 12 | small |  |
+| [TXT-017](TXT-017-next-step-does-not-say-where-aqua-s-hide.md) | text | Next Step does not say where Aqua's hideout is, or that the WAILMER leaves by itself | 12 | small |  |
+| [UI-023](UI-023-quest-log-the-header-reads-done-0-after.md) | ui | Quest log: the header reads 'Done 0' after Badges and the Hall of Fame | 11 | small | **yes** |
+| [TXT-016](TXT-016-next-step-does-not-say-where-the-harbor.md) | text | Next Step does not say where the HARBOR is | 9 | small |  |
+| [UI-024](UI-024-town-map-no-key-to-its-marks-and-only-th.md) | ui | Town map: no key to its marks, and only the place under the cursor is named | 8 | normal | **yes** |
 | [UI-018](UI-018-bag-the-other-pockets-are-only-tiny-unla.md) | ui | Bag: the other pockets are only tiny unlabelled icons | 7 | normal | **yes** |
 | [UI-021](UI-021-town-map-nothing-shows-where-to-go-next.md) | ui | Town map: nothing shows where to go next, and your own spot is easy to miss | 6 | normal | **yes** |
+| [TXT-020](TXT-020-after-a-rematch-take-that-to-your-mentor.md) | text | After a rematch, 'take that to your mentor at the TOTEM DEN' does not say where it is | 5 | small |  |
 | [UI-019](UI-019-pokedex-list-mostly-rows-the-type-s-own.md) | ui | Pokedex list: mostly '----------' rows, the type's own kinds are hard to find | 5 | normal | **yes** |
 | [UI-020](UI-020-battle-how-well-a-move-works-shows-only.md) | ui | Battle: how well a move works shows only as a small arrow for the chosen move | 5 | normal | **yes** |
 | [UI-022](UI-022-trainer-card-empty-badge-slots-look-like.md) | ui | Trainer Card: empty badge slots look like stray numbers, progress is not stated | 5 | normal | **yes** |

@@ -1,0 +1,27 @@
+---
+id: TXT-017
+team: text
+title: Next Step does not say where Aqua's hideout is, or that the WAILMER leaves by itself
+status: open
+needs_owner: no
+size: small
+seen: 12
+found_by: text lead
+evidence: 12 games asked about the WAILMER or the hideout at Badge 6 (14 in round 1); mentor.c, !FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE; LilycoveCity warp to AQUA_HIDEOUT_1F at (70,5)
+tokens: 0
+---
+
+## What
+'The sea to MOSSDEEP is blocked. TEAM AQUA hides in the cove of LILYCOVE CITY. SURF to its cave.' Players try the
+sea route east, where a WAILMER (not drawn) and a grunt bar the way, and take that for the thing to solve. Others cannot
+find the cove. TLS-052 changed the tools' hint; the game's line is as before. agents/results/agent_reports.md (r2x54), 'Lost, and asked for help'; agents/runs/*-r2x54/hints.md.
+
+
+## Proposed change
+'TEAM AQUA's WAILMER bars the sea'
+'until their hideout is beaten. It'
+'is a cave in the north-east of'
+'LILYCOVE CITY. SURF there.'
+
+
+## Log
