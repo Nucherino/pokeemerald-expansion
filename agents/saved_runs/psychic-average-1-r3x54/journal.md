@@ -8,3 +8,19 @@
 - [1:22, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [1:22, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SPOINK:20 RALTS:17 DROWZEE:19 HATENNA:17.
 - [1:22, 1 badges, RustboroCity_Gym] Stone Badge (Roxanne) earned. Team: SPOINK L20, DROWZEE L19, HATENNA L17, RALTS L17. Norman says come back with 4 badges. Next: Route 104 / Rustboro -> Dewford/Mauville path toward Wattson (Mauville) or Flannery; check state Next.
+- [1:51, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SPOINK:22 RALTS:18 DROWZEE:20 HATTREM:18. Theirs: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19.
+- [1:54, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:54, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SPOINK:22 RALTS:19 DROWZEE:20 HATTREM:19.
+- [1:55, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 (Knuckle, Brawly, Dewford) won with auto; Spoink and Ralts fainted in fight, healed at Dewford PokeCenter. Party ~L18-22: SPOINK L22, DROWZEE L20, HATTREM L18, RALTS L18. Next: Route 104 back to Rustboro/Mauville toward Wattson (3rd badge needs Fly-capable; check state Next).
+- [1:56, 2 badges, GraniteCave_1F] (auto) Caught: GOTHITA:18. Party: SPOINK:22 RALTS:19 DROWZEE:20 HATTREM:19 GOTHITA:18.
+- [1:59, 2 badges, GraniteCave_B1F] (auto) Caught: SMOOCHUM:18. Party: SPOINK:23 RALTS:19 DROWZEE:20 HATTREM:19 GOTHITA:18 SMOOCHUM:18.
+- [2:02, 2 badges, GraniteCave_StevensRoom] Granite Cave: caught GOTHITA L18 and SMOOCHUM L18 (both Psychic). Delivered Letter to Steven, got TM68 Zen Headbutt (taught to Drowzee, replaced Pound). Party: SPOINK L23, DROWZEE L20, HATTREM L19, RALTS L19, GOTHITA L18, SMOOCHUM L18. Balls low: 2 Poke, 3 Great. Next: Devon Goods to Capt. Stern at Slateport shipyard; buy balls at Mart.
+- [2:11, 2 badges, SlateportCity_PokemonCenter_1F] [2:11, 2 badges, SlateportCity_PokemonCenter] Stern's Devon Parts delivered (Team Aqua at museum beaten, Kirlia won vs Carvanha - Dark immune to Psychic, use Fairy). Healed. Team: SPOINK L24, KIRLIA L20, DROWZEE L21, HATTREM L20, GOTHITA L19, SMOOCHUM L19. Next: Wattson at Mauville Gym (badge 3).
+- [2:24, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: BUTTERFREE:18 SLOWBRO_GALAR:18 GALLADE:20. Party: SMOOCHUM:22 KIRLIA:22 DROWZEE:25 HATTREM:23 GOTHITA:23 SPOINK:27.
+- [2:24, 2 badges, SlateportCity_PokemonCenter_1F] [2:24, 2 badges, SlateportCity_PokemonCenter] LOST to Wally at Mauville gym door (Butterfree, Galar Slowbro, Gallade L20; auto with Smoochum lead). Lesson: Gallade/Galar Slowbro are Psychic-typed -> use Dark (Hattrem Brutal Swing) and Ghost/Dark; lead with Drowzee/Spoink. Healed. Got Dowsing Machine from May. Next: rematch Wally later or Wattson's gym.
+- [2:29, 2 badges, MauvilleCity_PokemonCenter_1F] [2:29, 2 badges, MauvilleCity_PokemonCenter] Beat Wally (rematch won) after Gothita/Drowzee/Smoochum finished Galar Slowbro; healed. Party: SMOOCHUM L24, KIRLIA L22, DROWZEE L25, HATTREM L23, GOTHITA L25, SPOINK L27. Next: Wattson gym (Mauville), 3rd badge.
+- [2:37, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HATTREM:24 KIRLIA:24 HYPNO:26 SPOINK:28 GOTHITA:26 SMOOCHUM:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:41, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:41, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HATTREM:25 KIRLIA:25 HYPNO:27 SPOINK:28 GOTHITA:26 SMOOCHUM:25.
+- [2:42, 3 badges, MauvilleCity_PokemonCenter_1F] [2:42, 3 badges, MauvilleCity_Gym] Badge 3 (Wattson) won. Party: HATTREM L25, KIRLIA L25, HYPNO L27, SPOINK L28, GOTHITA L26, SMOOCHUM L25. Next: Lavaridge gym (Flannery), road via Fiery Path / Fallarbor blocked by Team Magma; go around by Meteor Falls route.
+- [2:52, 3 badges, FieryPath] (auto) Caught: LUNATONE:25. Party: HATTREM:26 KIRLIA:25 HYPNO:28 SPOINK:29 GOTHITA:27 SMOOCHUM:26.

@@ -9,6 +9,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 |---|---|---|---|---|---|
 | ROXANNE | 3 | 1 | 1.7 | 5.3 | 47.3 |
 | BRAWLY | 3 | 2 | 1.3 | 2.0 | 7.7 |
+| WATTSON | 3 | 3 | 1.0 | 4.7 | 17.3 |
+| FLANNERY | 1 | 1 | 1.0 | -2.0 | 5.0 |
 
 ## psychic-average-0-r3x54
 
@@ -24,6 +26,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 2: won** (+3 above; before: 20 wild, 0 trainers, 20 min)
   - DROWZEE:20 SPOINK:20 KADABRA:22 SPOINK:18
   - against MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19
+- **WATTSON, try 1: won** (+5 above; before: 16 wild, 24 trainers, 67 min)
+  - KADABRA:28 HYPNO:26 GOTHITA:26 SPOINK:30 SPOINK:29 MEDITITE:25
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
 
 ## psychic-average-1-r3x54
 
@@ -33,6 +38,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+3 above; before: 1 wild, 11 trainers, 29 min)
   - SPOINK:22 RALTS:18 DROWZEE:20 HATTREM:18
   - against MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19
+- **WATTSON, try 1: won** (+3 above; before: 3 wild, 20 trainers, 42 min)
+  - HATTREM:24 KIRLIA:24 HYPNO:26 SPOINK:28 GOTHITA:26 SMOOCHUM:25
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-2 above; before: 5 wild, 32 trainers, 61 min)
+  - GOTHITA:31 KIRLIA:29 HYPNO:31 GRUMPIG:33 SMOOCHUM:29 HATTREM:29
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
 
 ## psychic-average-2-r3x54
 
@@ -45,3 +56,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+0 above; before: 0 wild, 10 trainers, 17 min)
   - DUOSION:19 SPOINK:18 DROWZEE:15
   - against MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19
+- **WATTSON, try 1: won** (+6 above; before: 33 wild, 19 trainers, 77 min)
+  - GOTHITA:27 SPOINK:29 HYPNO:28 MIME_JR:28 BUTTERFREE:26 DUOSION:31
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25

@@ -15,3 +15,21 @@
 - [1:12, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19. Party: SPOINK:18 KADABRA:20 DROWZEE:18.
 - [1:20, 1 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: POOCHYENA:16. Party: SPOINK:19 KADABRA:20 DROWZEE:19.
 - [1:23, 1 badges, Route104] (auto) Caught: SPOINK:16. Party: KADABRA:21 SPOINK:19 DROWZEE:19 SPOINK:16.
+- [1:34, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: DROWZEE:20 SPOINK:20 KADABRA:22 SPOINK:18. Theirs: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19.
+- [1:36, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:36, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: DROWZEE:20 SPOINK:20 KADABRA:22 SPOINK:18.
+- [1:36, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle, Brawly) won at Dewford. Got TM44 Bulk Up. Team: Kadabra L22, Drowzee L20 (fainted in fight), Spoink L20, Spoink L18. Next: Heal, then Mauville/Wattson or Petalburg Norman; catch more psychic types.
+- [1:50, 2 badges, SlateportCity_PokemonCenter_1F] Slateport: Team Aqua at Museum resolved (Archie left, Stern got Devon Parts; Route 110 open). Healed. Team: Spoink L21, Spoink L22, Kadabra L23, Drowzee L22, all psychic. Note Carvanha is Dark (psychic moves do nothing) — use Drowzee Pound. Next: Wattson, Mauville Gym (badge 3).
+- [2:02, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: BUTTERFREE:18 SLOWBRO_GALAR:18 GALLADE:20. Party: SPOINK:25 SPOINK:25 KADABRA:25 DROWZEE:23.
+- [2:09, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: BUTTERFREE:18 SLOWBRO_GALAR:18 GALLADE:20. Party: DROWZEE:24 SPOINK:26 KADABRA:25 SPOINK:25.
+- [2:12, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: BUTTERFREE:18 SLOWBRO_GALAR:18 GALLADE:20. Party: DROWZEE:24 SPOINK:26 KADABRA:25 SPOINK:26.
+- [2:16, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: BUTTERFREE:18 SLOWBRO_GALAR:18 GALLADE:20. Party: SPOINK:27 DROWZEE:24 KADABRA:26 SPOINK:26.
+- [2:16, 2 badges, MauvilleCity_PokemonCenter_1F] Mauville: Wally blocks Wattson's gym door (must battle him). Wally team: Butterfree L18 (Bug/Psychic, Signal Beam one-shots Drowzee), Gallade L20 (Psychic/Fighting, Leaf Blade crit one-shot Kadabra L26), Slowbro-Galar L18 (Poison/Psychic, Shell Side Arm). Lost 5 of 5 total. Plan: train to ~L30 on wild Pokemon (Route 110), then rematch; use X items & Dire Hit.
+- [2:19, 2 badges, Route110] (auto) Caught: GOTHITA:23. Party: SPOINK:27 DROWZEE:24 KADABRA:26 SPOINK:26 GOTHITA:23.
+- [2:25, 2 badges, Route110] (auto) Caught: MEDITITE:23. Party: SPOINK:28 DROWZEE:25 KADABRA:26 SPOINK:27 GOTHITA:25 MEDITITE:23.
+- [2:29, 2 badges, Route110] (auto) Caught: BUTTERFREE:23. Party: SPOINK:28 HYPNO:26 KADABRA:27 SPOINK:29 GOTHITA:25 MEDITITE:23.
+- [2:35, 2 badges, MauvilleCity_PokemonCenter_1F] [2:35, 2 badges, MauvilleCity_PokemonCenter_1F] Beat Wally (Gallade, Slowbro-Galar, Butterfree) after 4 tries; healed. Team: Spoink L28, Hypno L26, Kadabra L27, Spoink L29, Gothita L25, Meditite L24. Lessons: Gallade's Leaf Blade crits hard; Slowbro-Galar's Shell Side Arm (poison) took Meditite and Gothita out fast. Next: Wattson gym in Mauville.
+- [2:43, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: KADABRA:28 HYPNO:26 GOTHITA:26 SPOINK:30 SPOINK:29 MEDITITE:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:47, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:47, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: KADABRA:28 HYPNO:27 GOTHITA:26 SPOINK:30 SPOINK:29 MEDITITE:25.
+- [2:48, 3 badges, MauvilleCity_PokemonCenter_1F] [2:50, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 (Dynamo, Wattson) won, TM41 Volt Switch. Healed. Team: Spoink L30, Spoink L29, Hypno L27, Kadabra L28, Gothita L26, Meditite L25. Note: Psychic is resisted by Steel (Magnemite) and Dark. Next: Team Magma road to Lavaridge / Fiery Path / Fallarbor; Meteor Falls Espeon guardian (Route 114). Consider catching a Gothita/Psychic-type and keeping Rock Tomb/Power Gem for Rock/Ground coverage.
