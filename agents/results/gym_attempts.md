@@ -15,16 +15,17 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 1 | 2.0 | -0.3 | 13.3 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 2.0 | 11.3 |
 | JUAN | 3 | 2 | 1.3 | 2.3 | 20.0 |
-| WATTSON rematch | 2 | 1 | 2.5 | 9.5 | 12.0 |
-| FLANNERY rematch | 2 | 2 | 1.0 | 8.5 | 6.5 |
-| ROXANNE rematch | 2 | 2 | 1.0 | 10.5 | 0.5 |
-| BRAWLY rematch | 2 | 2 | 1.0 | 11.5 | 0.0 |
-| NORMAN rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
-| SIDNEY | 1 | 1 | 2.0 | 5.0 | 7.0 |
-| PHOEBE | 1 | 1 | 2.0 | 5.0 | 0.0 |
-| GLACIA | 1 | 1 | 2.0 | 4.0 | 0.0 |
-| DRAKE | 1 | 0 | 2.0 | 4.0 | 0.0 |
-| WALLACE | 1 | 1 | 1.0 | 7.0 | 0.0 |
+| WATTSON rematch | 3 | 1 | 2.3 | 9.0 | 14.3 |
+| FLANNERY rematch | 3 | 3 | 1.0 | 8.3 | 4.3 |
+| ROXANNE rematch | 3 | 3 | 1.0 | 10.0 | 0.3 |
+| BRAWLY rematch | 3 | 3 | 1.0 | 10.7 | 0.0 |
+| SIDNEY | 2 | 2 | 1.5 | 7.5 | 15.5 |
+| PHOEBE | 2 | 2 | 1.5 | 7.0 | 0.0 |
+| GLACIA | 2 | 2 | 1.5 | 6.5 | 0.0 |
+| DRAKE | 2 | 1 | 1.5 | 6.5 | 0.0 |
+| WALLACE | 2 | 2 | 1.0 | 9.5 | 0.0 |
+| NORMAN rematch | 2 | 2 | 1.0 | 9.0 | 0.0 |
+| WINONA rematch | 1 | 1 | 1.0 | 11.0 | 1.0 |
 
 ## water-average-0-all54
 
@@ -73,6 +74,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY rematch, try 1: won** (+13 above; before: 0 wild, 5 trainers, 8 min)
   - PELIPPER:64 GOLDUCK:66 BARBARACLE:62 BLASTOISE:66 POLIWHIRL:62 AZUMARILL:71
   - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **SIDNEY, try 1: won** (+10 above; before: 24 wild, 17 trainers, 88 min)
+  - POLIWHIRL:69 GOLDUCK:73 BARBARACLE:68 BLASTOISE:72 AZUMARILL:78 PELIPPER:71
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - POLIWHIRL:69 GOLDUCK:73 BARBARACLE:68 BLASTOISE:73 AZUMARILL:78 PELIPPER:72
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - POLIWHIRL:69 GOLDUCK:74 BARBARACLE:69 BLASTOISE:73 AZUMARILL:79 PELIPPER:72
+  - against ABOMASNOW:67 MAMOSWINE:67 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - POLIWHIRL:69 GOLDUCK:74 BARBARACLE:69 BLASTOISE:73 AZUMARILL:80 PELIPPER:73
+  - against SHELGON:66 ALTARIA:66 FLYGON:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71
+- **WALLACE, try 1: won** (+12 above; before: 0 wild, 0 trainers, 0 min)
+  - POLIWHIRL:69 GOLDUCK:75 BARBARACLE:70 BLASTOISE:74 AZUMARILL:81 PELIPPER:74
+  - against WAILORD:63 TENTACRUEL:63 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69
 
 ## water-average-1-all54
 
@@ -115,6 +131,27 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+3 above; before: 21 wild, 45 trainers, 130 min)
   - FERALIGATR:61 PELIPPER:56 GOLDUCK:56 WUGTRIO:53 POLIWHIRL:55 EMPOLEON:53
   - against LANTURN:55 MANTINE:55 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **WATTSON rematch, try 1: lost** (+7 above; before: 19 wild, 17 trainers, 101 min)
+  - KYOGRE:57 PELIPPER:63 GOLDUCK:63 WUGTRIO:60 FERALIGATR:65 POLIWHIRL:62
+  - against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **WATTSON rematch, try 2: won** (+8 above; before: 0 wild, 0 trainers, 1 min)
+  - FERALIGATR:66 PELIPPER:63 GOLDUCK:63 WUGTRIO:60 KYOGRE:57 POLIWHIRL:62
+  - against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 2 min)
+  - FERALIGATR:66 PELIPPER:63 GOLDUCK:64 WUGTRIO:61 KYOGRE:57 POLIWHIRL:62
+  - against MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **ROXANNE rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 1 min)
+  - POLIWHIRL:63 PELIPPER:64 GOLDUCK:64 WUGTRIO:62 KYOGRE:57 FERALIGATR:67
+  - against CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 2 min)
+  - POLIWHIRL:63 PELIPPER:64 GOLDUCK:65 WUGTRIO:62 KYOGRE:58 FERALIGATR:67
+  - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **NORMAN rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 1 min)
+  - POLIWHIRL:63 PELIPPER:65 GOLDUCK:65 WUGTRIO:63 KYOGRE:59 FERALIGATR:68
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **WINONA rematch, try 1: won** (+11 above; before: 1 wild, 0 trainers, 6 min)
+  - FERALIGATR:69 PELIPPER:65 GOLDUCK:66 WUGTRIO:64 KYOGRE:59 POLIWHIRL:63
+  - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
 
 ## water-average-2-all54
 

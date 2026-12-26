@@ -119,3 +119,16 @@
 - [13:59, 8 badges, EverGrandeCity_PokemonCenter_1F] [13:59, 8 badges, EverGrandeCity] Took over run. Healing at Ever Grande PC, then Victory Road -> Pokemon League. Party: Azumarill L76, Goldduck L71, Barbaracle L66, Blastoise L70, Poliwhirl L67, Pelipper L69, plus Intelen/Seaking/Quagsire in PC or wherever (check state).
 - [14:01, 8 badges, VictoryRoad_B1F] (auto) Caught: QUAQUAVAL:61. Party: POLIWHIRL:68 GOLDUCK:71 BARBARACLE:66 BLASTOISE:70 AZUMARILL:77 PELIPPER:69.
 - [14:05, 8 badges, VictoryRoad_B1F] (auto) Caught: VAPOREON:61. Party: POLIWHIRL:68 GOLDUCK:71 BARBARACLE:66 BLASTOISE:71 AZUMARILL:77 PELIPPER:69.
+- [14:20, 8 badges, EverGrandeCity_PokemonCenter_1F] [14:25, 8 badges, EverGrandeCity_PokemonCenter_1F] Took over. Wild Primarina Lv61 fainted to Golduck's Zen Headbutt before the ball again (I must use a weaker move / Ice Beam-level damage or Pokeball at ~1/3hp). Healed. Next: Pokemon League via Victory Road (Wally_VR_2 may be on route).
+- [14:22, 8 badges, VictoryRoad_B1F] (auto) Caught: ARAQUANID:61. Party: PELIPPER:71 GOLDUCK:72 BARBARACLE:67 BLASTOISE:71 AZUMARILL:78 POLIWHIRL:69.
+- [14:28, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: POLIWHIRL:69 GOLDUCK:73 BARBARACLE:68 BLASTOISE:72 AZUMARILL:78 PELIPPER:71. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [14:32, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [14:32, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: POLIWHIRL:69 GOLDUCK:73 BARBARACLE:68 BLASTOISE:73 AZUMARILL:78 PELIPPER:72. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [14:37, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [14:37, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: POLIWHIRL:69 GOLDUCK:74 BARBARACLE:69 BLASTOISE:73 AZUMARILL:79 PELIPPER:72. Theirs: ABOMASNOW:67 MAMOSWINE:67 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [14:40, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [14:41, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: POLIWHIRL:69 GOLDUCK:74 BARBARACLE:69 BLASTOISE:73 AZUMARILL:80 PELIPPER:73. Theirs: SHELGON:66 ALTARIA:66 FLYGON:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71.
+- [14:43, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [14:44, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: POLIWHIRL:69 GOLDUCK:75 BARBARACLE:70 BLASTOISE:74 AZUMARILL:81 PELIPPER:74. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69.
+- [14:49, 8 badges, EverGrandeCity_HallOfFame] [14:52, 8 badges, EverGrandeCity_HallOfFame] Took over. Champion reached via Wallace win. Party: POLIWHIRL:70 GOLDUCK:75 BARBARACLE:70 BLASTOISE:74 AZUMARILL:81 PELIPPER:74. Next: Hall of Fame sequence, then rematches are optional.
+- [14:50, 8 badges, LittlerootTown_BrendansHouse_2F] [run over] Reached Hall of Fame, Champion, credits played and the save continues in Brendan's house (Littleroot), as expected after the credits. Run goal reached; no further play needed.
