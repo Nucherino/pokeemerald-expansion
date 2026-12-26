@@ -62,3 +62,13 @@
 - [6:47, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: CRABRAWLER:47 MACHAMP:50 MIENSHAO:48 LEDIAN:48 HARIYAMA:46 PRIMEAPE:49. Theirs: CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
 - [6:51, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [6:51, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: CRABRAWLER:47 MACHAMP:50 MIENSHAO:49 LEDIAN:49 HARIYAMA:46 PRIMEAPE:49.
+- [7:18, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:27, 7 badges, SeafloorCavern_Room1] (auto) Caught: LILLIGANT_HISUI:49. Party: LEDIAN:53 MACHAMP:54 MIENSHAO:52 CRABRAWLER:51 HARIYAMA:49 PRIMEAPE:52.
+- [7:31, 7 badges, Route128] Beat Team Aqua's Archie in Seafloor Cavern (Room9). Caught Lilligant-Hisui (in PC box1). Team: Machamp L54, Mienshao L53, Primeape L53, Hariyama L49, Crabrawler L51, Ledian L53 (fainted once). Next: Sootopolis City, 8th badge (Wallace? Juan gym).
+- [7:40, 7 badges, CaveOfOrigin_B1F] [7:45, 7 badges, Sootopolis] Healed at Sootopolis PC. Wallace (Cave of Origin B1F) said Zamazenta is at SKY PILLAR; three trials needed, first guardian Hawlucha at Granite Cave (Route 106). Team: Machamp L55, Mienshao L53, Primeape L53, Hariyama L50, Crabrawler L51, Ledian L54.
+- [7:42, 7 badges, CaveOfOrigin_1F] [7:50] Cave of Origin 1F: wild Chesnaught Lv49 (Grass/Fighting). Wasted 4 balls throwing at full HP (catch does not weaken first when it says not safe?), then Ledian Air Slash KO'd it. Lesson: weaken to low HP with a light attack FIRST via battle, then catch.
+- [7:50, 7 badges, DewfordTown_PokemonCenter_1F] [7:55, 7 badges, GraniteCave_1F] Trial 1 of 3 passed (Hawlucha, joined PC box). Reward Fist Plate + Master Ball. Next trial: Emboar on Route 111 (guards something old, beat or catch, bring back). Then Sky Pillar with Zamazenta.
+- [8:02, 7 badges, LavaridgeTown_PokemonCenter_1F] [8:05, 7 badges, Route111] Trial 2 of 3 passed (Emboar, joined PC; Emboarite+Master Ball, Mega Ring). Last trial: Kommo-o at Magma Hideout on Route 112. Then Sky Pillar.
+- [8:05, 7 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: KOMMO_O:54. Party: HARIYAMA:50 MACHAMP:55 MIENSHAO:54 CRABRAWLER:53 LEDIAN:55 PRIMEAPE:55.
+- [8:10, 7 badges, MagmaHideout_1F] (auto) Caught: KOMMO_O:54. Party: PRIMEAPE:55 MACHAMP:56 MIENSHAO:54 CRABRAWLER:53 LEDIAN:55 HARIYAMA:50.
+- [8:11, 7 badges, LavaridgeTown_PokemonCenter_1F] [8:10] Took over run. 7 badges, 2 of 3 Zamazenta trials done plus Kommo-o caught at Magma Hideout. Next: Sky Pillar on Route 131 (Zamazenta), then back to Sootopolis.

@@ -14,7 +14,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 3 | 1.0 | 0.0 | 0.0 |
 | WINONA | 3 | 1 | 1.7 | 0.3 | 6.3 |
 | TATE_AND_LIZA | 3 | 1 | 1.7 | 2.0 | 6.0 |
-| JUAN | 1 | 0 | - | - | - |
+| JUAN | 3 | 2 | 1.3 | 0.3 | 17.3 |
+| WATTSON rematch | 1 | 1 | 1.0 | 3.0 | 6.0 |
+| FLANNERY rematch | 1 | 1 | 1.0 | 3.0 | 0.0 |
+| WINONA rematch | 1 | 0 | 2.0 | 4.0 | 0.0 |
+| NORMAN rematch | 1 | 1 | 1.0 | 5.0 | 0.0 |
+| ROXANNE rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
 
 ## fighting-average-0-r2x54
 
@@ -48,6 +53,27 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: lost** (+0 above; before: 8 wild, 32 trainers, 89 min)
   - MACHAMP:54 HARIYAMA:51 CONKELDURR:49 TOXICROAK:50 MACHAMP:53 LUCARIO:57
   - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **JUAN, try 2: won** (+1 above; before: 17 wild, 0 trainers, 16 min)
+  - CONKELDURR:51 HARIYAMA:53 MACHAMP:56 TOXICROAK:52 MACHAMP:55 LUCARIO:58
+  - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **WATTSON rematch, try 1: won** (+3 above; before: 6 wild, 2 trainers, 20 min)
+  - MACHAMP:57 HARIYAMA:54 MACHAMP:58 TOXICROAK:54 ZAPDOS_GALAR:50 LUCARIO:61
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+3 above; before: 0 wild, 0 trainers, 1 min)
+  - MACHAMP:58 HARIYAMA:55 MACHAMP:59 TOXICROAK:55 ZAPDOS_GALAR:51 LUCARIO:61
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WINONA rematch, try 1: lost** (+4 above; before: 0 wild, 0 trainers, 1 min)
+  - MACHAMP:58 HARIYAMA:56 MACHAMP:59 TOXICROAK:55 ZAPDOS_GALAR:51 LUCARIO:62
+  - against JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **WINONA rematch, try 2: won** (+4 above; before: 0 wild, 0 trainers, 4 min)
+  - MACHAMP:58 HARIYAMA:56 MACHAMP:60 TOXICROAK:56 ZAPDOS_GALAR:52 LUCARIO:62
+  - against JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **NORMAN rematch, try 1: won** (+5 above; before: 0 wild, 0 trainers, 2 min)
+  - MACHAMP:58 HARIYAMA:56 MACHAMP:61 TOXICROAK:56 ZAPDOS_GALAR:52 LUCARIO:63
+  - against GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **ROXANNE rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - MACHAMP:58 HARIYAMA:57 MACHAMP:61 TOXICROAK:57 ZAPDOS_GALAR:53 LUCARIO:64
+  - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
 
 ## fighting-average-1-r2x54
 
@@ -78,6 +104,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 2: won** (+3 above; before: 0 wild, 8 trainers, 17 min)
   - MACHAMP:50 CONKELDURR:52 PRIMEAPE:49 HITMONCHAN:49 LEDIAN:49 HARIYAMA:47
   - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: won** (+0 above; before: 13 wild, 20 trainers, 63 min)
+  - HITMONCHAN:56 CONKELDURR:57 PRIMEAPE:54 HARIYAMA:51 MACHAMP:54 HAWLUCHA:53
+  - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
 
 ## fighting-average-2-r2x54
 
@@ -108,3 +137,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+1 above; before: 9 wild, 30 trainers, 96 min)
   - CRABRAWLER:47 MACHAMP:50 MIENSHAO:48 LEDIAN:48 HARIYAMA:46 PRIMEAPE:49
   - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: won** (+0 above; before: 14 wild, 28 trainers, 95 min)
+  - LEDIAN:56 MACHAMP:57 MIENSHAO:55 CRABRAWLER:54 HARIYAMA:51 PRIMEAPE:57
+  - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
