@@ -1,0 +1,6 @@
+- [9:39, 7 badges, SootopolisCity] Quest says dive Route 126 into Sootopolis and find Wallace in the Cave of Origin, but no walk or surf route to Cave of Origin from Sootopolis City is found; where is the way?
+- [10:21, 8 badges, CaveOfOrigin_B1F] Legends quest: where in the Cave of Origin does the legendary rest? CaveOfOrigin_B1F looks like a dead end and the state says legends 0 of 3 faced.
+- [10:45, 8 badges, Route105] Where is the Island Cave entrance on Route 105 (legendary sleeps there), and how do I reach it?
+- [11:02, 8 badges, Route134] Legends quest: where is the 'dark patch' at sea on Route 134 to DIVE, and what opens the sealed ruins (Desert Ruins Route 111, Island Cave Route 105, Ancient Tomb Route 120)? Need 1 more legend (2 of 6 faced, need 3).
+- [11:26, 8 badges, Route134] Route 134 dive spot: where is the dark patch in the sea that opens the sealed ruins (Desert Ruins, Island Cave, Ancient Tomb) for the Regi legends?
+- [11:41, 8 badges, Route134] Route 134 DIVE spot that opens the Sealed Chamber / Desert Ruins: where exactly is the dive spot on Route 134?
