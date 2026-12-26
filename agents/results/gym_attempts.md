@@ -9,8 +9,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 |---|---|---|---|---|---|
 | ROXANNE | 3 | 2 | 1.3 | 2.3 | 24.0 |
 | BRAWLY | 3 | 1 | 2.0 | 2.3 | 35.0 |
-| WATTSON | 1 | 1 | 1.0 | 2.0 | 27.0 |
-| FLANNERY | 1 | 0 | - | - | - |
+| WATTSON | 3 | 2 | 2.3 | 3.7 | 40.7 |
+| FLANNERY | 2 | 0 | - | - | - |
+| NORMAN | 1 | 1 | 1.0 | 3.0 | 2.0 |
 
 ## dragon-average-0-r3x54
 
@@ -26,6 +27,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 3: won** (+4 above; before: 37 wild, 0 trainers, 19 min)
   - NOIBAT:22 DRATINI:20 GOOMY:20
   - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+3 above; before: 18 wild, 22 trainers, 64 min)
+  - CYCLIZAR:28 DRATINI:26 GOOMY:27 NOIBAT:27 APPLIN:25
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (-2 above; before: 10 wild, 35 trainers, 71 min)
+  - APPLIN:30 DRAGONAIR:31 NOIBAT:32 NOIBAT:27 SLIGGOO:31 CYCLIZAR:33
+  - against VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35
 
 ## dragon-average-1-r3x54
 
@@ -35,6 +42,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+2 above; before: 37 wild, 13 trainers, 41 min)
   - GOOMY:19 NOIBAT:20 BAGON:20
   - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: lost** (+2 above; before: 47 wild, 24 trainers, 94 min)
+  - APPLIN:26 NOIBAT:27 GOOMY:27 BAGON:27 GOOMY:25
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **WATTSON, try 2: lost** (+4 above; before: 7 wild, 9 trainers, 19 min)
+  - GOOMY:28 NOIBAT:28 BAGON:29 GOOMY:27 APPLIN:27
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **WATTSON, try 3: lost** (+4 above; before: 2 wild, 0 trainers, 3 min)
+  - GOOMY:29 NOIBAT:28 BAGON:29 GOOMY:27 APPLIN:27
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **WATTSON, try 4: lost** (+5 above; before: 6 wild, 0 trainers, 8 min)
+  - SHELGON:30 NOIBAT:29 GOOMY:29 GOOMY:27 APPLIN:28 DRUDDIGON:23
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **WATTSON, try 5: won** (+6 above; before: 15 wild, 0 trainers, 11 min)
+  - SLIGGOO:31 NOIBAT:30 SHELGON:31 GOOMY:28 DRUDDIGON:26 CYCLIZAR:25
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
 
 ## dragon-average-2-r3x54
 
@@ -59,3 +81,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 2: lost** (-1 above; before: 13 wild, 0 trainers, 15 min)
   - CYCLIZAR:34 NOIBAT:33 APPLIN:31 AXEW:33 SLIGGOO:32
   - against VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **FLANNERY, try 3: lost** (-1 above; before: 0 wild, 0 trainers, 3 min)
+  - SLIGGOO:33 NOIBAT:33 APPLIN:31 AXEW:33 CYCLIZAR:34
+  - against VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **FLANNERY, try 4: lost** (+1 above; before: 11 wild, 0 trainers, 9 min)
+  - NOIBAT:34 SLIGGOO:35 APPLIN:33 AXEW:34 CYCLIZAR:36 TURTONATOR:31
+  - against VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **FLANNERY, try 5: lost** (+1 above; before: 1 wild, 0 trainers, 8 min)
+  - SLIGGOO:36 NOIBAT:35 APPLIN:33 AXEW:34 CYCLIZAR:36 TURTONATOR:33
+  - against VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **FLANNERY, try 6: won (their HP set to 1 after 5 losses)** (+2 above; before: 3 wild, 0 trainers, 2 min)
+  - SLIGGOO:36 NOIBAT:35 APPLIN:34 AXEW:35 CYCLIZAR:37 TURTONATOR:33
+  - against VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: won** (+3 above; before: 2 wild, 14 trainers, 23 min)
+  - SLIGGOO:37 NOIBAT:37 APPLIN:35 AXEW:36 TURTONATOR:35 CYCLIZAR:38
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
