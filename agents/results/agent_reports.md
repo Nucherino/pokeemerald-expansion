@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 11:19
+# Agent reports, Dec 26 11:34
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -59,5 +59,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:08 PetalburgCity_WallysHouse**: START menu: the entry for the Trainer Card is labelled with the player's name ("Aaa") instead of "TRAINER" or "CARD", so it reads like an unknown option next to POKéDEX, POKéMON, BAG, POKéNAV. Change: label it "TRAINER" (or show an icon), and add small icons to each entry, as a modern menu would. Otherwise the menu is clear and easy to read.
 - **5:12 FortreeCity_Gym**: Party screen (START > POKéMON): it is clear and the white cards with type chips and HP bars read well. Hard to use: the START menu cursor remembers its last spot and SAVE sits right under Aaa, so my quick key presses opened the save prompt twice; and the save asks "overwrite?" with no hint that it is harmless. Change: show HP as numbers beside each bar (current/max, not only the bar, which is hard to read at 23/139), and add a confirm line for SAVE or reset the cursor to POKéMON when START is opened.
 
-## Lost, and asked for help (0)
+## Lost, and asked for help (1)
+
+### poison-average-2-r3x54 (6 badges, playing)
+- **6:28 SlateportCity**: Slateport: the quest says Captain Stern needs me at the harbor, but I can't find him; the sea route to Mossdeep is blocked.
 

@@ -1,0 +1,1 @@
+- [6:28, 6 badges, SlateportCity] Slateport: the quest says Captain Stern needs me at the harbor, but I can't find him; the sea route to Mossdeep is blocked.

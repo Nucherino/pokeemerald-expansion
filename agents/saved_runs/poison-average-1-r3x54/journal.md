@@ -43,3 +43,9 @@
 - [4:56, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 3. Party: TOXICROAK:42 NIDORINO:42 NIDORINA:40 SKUNTANK:40 ARBOK:39 NIDOQUEEN:41. Theirs: JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
 - [5:01, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:01, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: TOXICROAK:43 NIDORINO:43 NIDORINA:41 SKUNTANK:40 ARBOK:41 NIDOQUEEN:42.
+- [5:07, 6 badges, Route121] (auto) Caught: TOXEL:29. Party: TOXICROAK:43 NIDORINO:43 NIDORINA:41 SKUNTANK:41 ARBOK:41 NIDOQUEEN:42.
+- [5:23, 6 badges, Route120] (auto) Caught: MUK_ALOLA:41. Party: TOXICROAK:45 NIDORINO:45 NIDORINA:42 SKUNTANK:42 ARBOK:43 NIDOQUEEN:44.
+- [5:27, 6 badges, MtPyre_Summit] [5:28, 6 badges, MtPyre_Summit] Winona beaten (badge 6 Feather). Mt Pyre summit: Archie took Red Orb (Aqua), got Magma Emblem. Caught Dragalge? no (KO'd). Caught Toxel + Muk-Alola (in PC box1). Next: Mossdeep via sea (Surf).
+- [5:44, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:57, 6 badges, LavaridgeTown_PokemonCenter_1F] Beat MAXIE at Magma Hideout (6 badges, Nidoqueen fainted but healed). Healed in Lavaridge. Next: Captain Stern at Slateport harbor, then Surf to Mossdeep. Team: Nidoqueen48, Nidorino47, Nidorina45, Skuntank44, Arbok45, Toxicroak48.
+- [6:18, 6 badges, Route124] Resumed at Route124 surfing, 6 badges, Lv 42-49 team. Next: Mossdeep Gym (twins). Plan: heal, then go to Mossdeep Gym.

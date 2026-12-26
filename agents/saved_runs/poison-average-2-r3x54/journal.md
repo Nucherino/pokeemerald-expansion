@@ -54,3 +54,16 @@
 - [4:37, 5 badges, Route118] (auto) Caught: TENTACOOL:29. Party: TOXICROAK:39 NIDORINA:38 MAREANIE:37 VENOMOTH:36 ARBOK:39 GLOOM:37.
 - [4:42, 5 badges, FortreeCity_PokemonCenter_1F] [Route119] Beat rival MAY again (Inkay, Slowbro Galar, Alakazam, Spoink). Got HM02 Fly. Toxicroak died to Slowbro Galar Psychic (4x on Poison/Fighting) - watch Psychic foes. Caught Tentacool (went to PC, box full party 6). Next: Route 120, Steven, then Fortree Gym.
 - [5:07, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: TOXICROAK:41 NIDORINA:42 TOXAPEX:39 VENOMOTH:39 ARBOK:42 GLOOM:39. Theirs: JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:08, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: TOXICROAK:41 NIDORINA:42 TOXAPEX:40 VENOMOTH:39 ARBOK:42 GLOOM:39. Theirs: JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:11, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:11, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: TOXICROAK:42 NIDORINA:43 TOXAPEX:40 VENOMOTH:40 ARBOK:43 GLOOM:40.
+- [5:12, 6 badges, FortreeCity_PokemonCenter_1F] Badge 6 (Feather) won vs Winona at Fortree (Pelipper, Chatot, Swellow, Tropius, Swablu). Got TM92 Brave Bird. Team: Toxicroak 42, Nidorina 43, Toxapex 40, Venomoth 40, Arbok 43, Gloom 40 (Mareanie in PC). Next: Route 120/Steven/Mossdeep etc per state. Tips: Venoshock doubles on poisoned foes; Nidorina Thunderbolt hits flyers 2x; Psychic foes are the danger.
+- [5:16, 6 badges, Route120] (auto) Caught: MUK_ALOLA:39. Party: TOXICROAK:42 NIDORINA:43 TOXAPEX:41 VENOMOTH:40 ARBOK:44 GLOOM:40.
+- [5:31, 6 badges, Route122] (auto) Caught: QWILFISH_HISUI:41. Party: GLOOM:42 NIDORINA:44 TOXAPEX:42 VENOMOTH:41 ARBOK:45 TOXICROAK:44.
+- [5:33, 6 badges, Route122] (auto) Caught: DRAGALGE:41. Party: GLOOM:42 NIDORINA:44 TOXAPEX:42 VENOMOTH:41 ARBOK:45 TOXICROAK:44.
+- [5:37, 6 badges, LilycoveCity_PokemonCenter_1F] (auto) Lost to MAY_LILYCOVE_MUDKIP: EXEGGUTOR:40 GRUMPIG:40 SLOWBRO_GALAR:40 MALAMAR:40 ALAKAZAM:42. Party: GLOOM:42 NIDORINA:45 TOXAPEX:43 VENOMOTH:42 ARBOK:45 TOXICROAK:44.
+- [5:42, 6 badges, LilycoveCity_PokemonCenter_1F] (auto) Lost to MAY_LILYCOVE_MUDKIP: EXEGGUTOR:40 GRUMPIG:40 SLOWBRO_GALAR:40 MALAMAR:40 ALAKAZAM:42. Party: GLOOM:42 NIDORINA:45 VENOMOTH:42 ARBOK:46 TOXICROAK:45 MUK_ALOLA:39.
+- [5:55, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:17, 6 badges, LilycoveCity_PokemonCenter_1F] (auto) Lost to MAXIE_MAGMA_HIDEOUT: MIGHTYENA:38 WEEZING:38 CROBAT:39 CAMERUPT:40. Party: ARBOK:47 NIDORINA:47 VENOMOTH:44 GLOOM:43 MUK_ALOLA:41 QWILFISH_HISUI:41.
+- [6:18, 6 badges, LilycoveCity_PokemonCenter_1F] Lost to MAXIE (Magma Hideout, Mt Chimney side) with auto: Mightyena38 Weezing38 Crobat39 Camerupt40. Taught Arbok ROCK_TOMB (replaced Acid Spray), Muk BRICK_BREAK (replaced Screech). Revives used up. Retrying Maxie.
+- [6:26, 6 badges, MagmaHideout_4F] [6:30, 6 badges, MagmaHideout_4F] Beat MAXIE (Camerupt Earth Power/Rock Slide hit hard; Muk and Qwilfish fainted to it). Party: Gloom 44, Nidorina 47, Venomoth 44, Arbok 48, Muk Alola 41, Qwilfish Hisui 42, Toxicroak in PC? (not in last state). Next: heal at Lilycove or Mt Chimney, then Mossdeep route per state.
