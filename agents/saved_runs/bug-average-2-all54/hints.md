@@ -2,3 +2,4 @@
 - [6:00, 6 badges, LavaridgeTown_PokemonCenter_1F] Next says Team Magma hides on Jagged Pass below Mt Chimney, but Jagged Pass shows no hideout door and the sea to Mossdeep is blocked by Team Aqua's Wailmer at Lilycove. Where is the hideout entrance?
 - [6:10, 6 badges, MtChimney] Quest log says Team Magma hides on Jagged Pass below Mt Chimney and the sea to Mossdeep is blocked, but I am already inside the Magma Hideout at Mt Chimney area and cannot find the way to the sea; where exactly do I go next?
 - [7:15, 7 badges, Underwater_SeafloorCavern] Dove into Seafloor Cavern after Steven's house: only a submarine and empty water pool, no Team Aqua to find. Where does the story go next (Archie / Team Aqua)?
+- [8:20, 7 badges, SkyPillar_Top] On the top of Sky Pillar (SkyPillar_Top) Genesect was visible next to me once, then disappeared when I walked toward it and interact did nothing. How do I get the Genesect battle or event?

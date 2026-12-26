@@ -5,3 +5,4 @@
 - [6:54, 7 badges, Underwater_SeafloorCavern] After diving to the Seafloor Cavern on Route 128, the submarine says Team Aqua went ashore here, but I can't find Archie or Team Aqua; where do I go next?
 - [7:09, 7 badges, SeafloorCavern_Room5] In Seafloor Cavern (after diving on Route 128), I cannot find where Team Aqua's leader Archie is: the go tool says no walking route to ARCHIE_MARINE_CAVE, and boulders and breakable rocks block the rooms.
 - [7:21, 7 badges, SeafloorCavern_Room6] In Seafloor Cavern (Team Aqua sub, Route 128 dive), the currents maze in Room6/Room7 blocks the way; where do I find Archie / Kyogre route from here?
+- [7:32, 7 badges, Underwater_SootopolisCity] Next says dive on Route 126 into Sootopolis City and find Wallace in the Cave of Origin, but the Cave of Origin is not reachable by go, and the underwater exits from Route 126 only lead to a small pool at Sootopolis. Where is the entrance to the Cave of Origin?

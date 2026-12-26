@@ -14,6 +14,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 2 | 1.3 | 1.0 | 8.3 |
 | WINONA | 3 | 2 | 1.3 | 2.0 | 10.0 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 2.0 | 5.0 |
+| JUAN | 2 | 1 | 2.0 | 3.0 | 14.0 |
 
 ## bug-average-0-all54
 
@@ -74,6 +75,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+3 above; before: 5 wild, 48 trainers, 112 min)
   - BUTTERFREE:50 LEDIAN:49 DUSTOX:49 CHARJABUG:53 BEAUTIFLY:49 ARIADOS:46
   - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+2 above; before: 15 wild, 35 trainers, 102 min)
+  - ARIADOS:54 CHARJABUG:59 BEAUTIFLY:55 BUTTERFREE:58 VESPIQUEN:56 PINSIR:56
+  - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
 
 ## bug-average-2-all54
 
@@ -98,3 +102,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+2 above; before: 3 wild, 41 trainers, 89 min)
   - MASQUERAIN:52 BEAUTIFLY:50 VOLCARONA:46 NINJASK:48 BEAUTIFLY:47 BUTTERFREE:49
   - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: lost** (+3 above; before: 10 wild, 36 trainers, 89 min)
+  - MASQUERAIN:60 BEAUTIFLY:57 VOLCARONA:51 NINJASK:55 VESPIQUEN:54 PINSIR:55
+  - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **JUAN, try 2: lost** (+4 above; before: 1 wild, 0 trainers, 4 min)
+  - MASQUERAIN:61 BEAUTIFLY:57 VOLCARONA:53 NINJASK:55 VESPIQUEN:54 PINSIR:55
+  - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **JUAN, try 3: won** (+4 above; before: 2 wild, 1 trainers, 11 min)
+  - MASQUERAIN:61 BEAUTIFLY:58 VOLCARONA:53 NINJASK:56 VESPIQUEN:54 PINSIR:55
+  - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
