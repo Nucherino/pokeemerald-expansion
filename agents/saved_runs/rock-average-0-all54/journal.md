@@ -89,3 +89,18 @@
 - [11:35, 8 badges, TerraCave_End] [11:35, 8 badges, TerraCave_End] Took over the run. Team: Golem 67, Garganacl 65, Geodude 67, Solrock 70, Roggenrola 66, Coalossal 63. Caught Terrakion 54 earlier. Plan: Victory Road, then Ever Grande City, stock up Revives at League hall, then Elite Four.
 - [11:51, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
 - [11:54, 8 badges, VictoryRoad_B1F] (auto) Caught: GROWLITHE_HISUI:61. Party: GOLEM:68 GARGANACL:66 GEODUDE:68 SOLROCK:71 COALOSSAL:63 ROGGENROLA:67.
+- [12:26, 8 badges, MossdeepCity_Mart] [12:27, 8 badges, Mossdeep Mart] Lost 2 catch attempts: Graveler and Omastar were KO'd by my own attacks before balls landed (weaken with weak move or skip). Bought 15 Ultra Balls + 10 Revives at Mossdeep Mart (no Great Balls there). Healed at Ever Grande PC. Next: Pokemon League (Elite Four).
+- [12:32, 8 badges, VictoryRoad_B1F] (auto) Caught: LYCANROC_MIDDAY:61. Party: GOLEM:71 SOLROCK:74 GEODUDE:71 COALOSSAL:66 ROGGENROLA:68 GARGANACL:70.
+- [12:33, 8 badges, VictoryRoad_B1F] (auto) Caught: SHUCKLE:61. Party: GOLEM:71 SOLROCK:74 GEODUDE:71 COALOSSAL:67 ROGGENROLA:68 GARGANACL:70.
+- [12:43, 8 badges, EverGrandeCity_PokemonLeague_1F] [12:40, 8 badges, EverGrandeCity_PokemonLeague_1F] Beat rival May (Ever Grande, auto). Caught Lycanroc Midday and Shuckle (both in PC box 1; party full). Healed at League nurse. Next: Elite Four (Sidney, Phoebe, Glacia, Drake, Champion). Party: Golem 71, Solrock 74, Geodude 71, Coalossal 67, Roggenrola 68, Garganacl 70.
+- [12:43, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GOLEM:72 SOLROCK:74 GEODUDE:72 COALOSSAL:67 ROGGENROLA:69 GARGANACL:70. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:47, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:47, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GOLEM:72 SOLROCK:75 GEODUDE:73 COALOSSAL:68 ROGGENROLA:69 GARGANACL:71. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:52, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:52, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GOLEM:72 SOLROCK:75 GEODUDE:73 COALOSSAL:68 ROGGENROLA:70 GARGANACL:71. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [12:55, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:56, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GOLEM:72 SOLROCK:76 GEODUDE:74 COALOSSAL:69 ROGGENROLA:70 GARGANACL:72. Theirs: SHELGON:67 ALTARIA:67 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [12:59, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:59, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GOLEM:73 SOLROCK:77 GEODUDE:74 COALOSSAL:70 ROGGENROLA:71 GARGANACL:72. Theirs: GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [13:03, 8 badges, EverGrandeCity_HallOfFame] [13:05, 8 badges, EverGrandeCity_HallOfFame] Champion reached. Elite Four all won by auto with Golem/Solrock/Garganacl/Coalossal/Roggenrola/Geodude (Phoebe, Glacia, Drake, Wallace). Hall of Fame entered; credits rolling. Run goal done.
+- [13:04, 8 badges, LittlerootTown_BrendansHouse_2F] [13:05, 8 badges, EverGrandeCity_HallOfFame] Run goal reached: Champion beaten, Hall of Fame entered. Team Golem, Solrock, Geodude, Coalossal, Roggenrola, Garganacl (all Rock). Review filed; the game reports RUN OVER.

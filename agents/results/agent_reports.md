@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 01:24
+# Agent reports, Dec 26 01:39
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -16,7 +16,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (2)
 
-### rock-average-0-all54 (8 badges, playing)
+### rock-average-0-all54 (8 badges, done)
 - **5:32 FortreeCity_PokemonCenter_1F**: Fortree mentor (Brock) gives TM71 Ice Beam as the counter for Winona's Flying team, but in this Rock monotype none of my six (Solrock, Garganacl, Geodude, Golem, Roggenrola, Coalossal) can learn it, so the gift is useless. A rock-type run needs a gift it can use, or the mentor should say which types can learn it.
 
 ### rock-average-2-all54 (8 badges, done)
@@ -24,9 +24,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (24)
+## Reviews (26)
 
-### rock-average-0-all54 (8 badges, playing)
+### rock-average-0-all54 (8 badges, done)
 - **0:36 RustboroCity_Gym**: Score 4. Roxanne's gym was a fair first test: a rock-only team with Mud Shot (ground) hitting Rock types for super effective damage felt clever and rewarding. The Exp. Share spread XP well and the early Roggenrola/Geodude caught on Route 116 gave a real team quickly. The team is all Rock, so the type's identity (Rock Tomb, Rock Throw, Mud Shot coverage) is fun, but I'll need to watch for flying and water coverage later. Early Rock Throw vs Archen felt a bit slow to kill; nothing else dragged.
 - **1:24 DewfordTown_Gym**: Two badges in: the Rustboro and Dewford gyms are fun, and Mr. Briney's boat ride skipping Surf felt nice. Rock monotype gets few good early options, so Geodude and Nacli carry everything and I have to lean on ground moves. The rival fight at Rustboro was tough at my level, which I liked.
 - **3:14 LavaridgeTown_Gym_1F**: Score 4 of 5. Fun: the Rock monotype is satisfying; Solrock's Rock Slide one-shots most fire types, and the Exp. Share spreads levels well so the team reached about 32 without grinding. Dragged a bit: Route 113/Fiery Path stretch with long walks and many similar trainers. Confusing: the Heat Badge text says Strength works outside battle, but the battle-flag note does not say which field move the Heat Badge unlocks in the menu. Team feels strong: five rock-type monsters hold well through Mauville and Lavaridge; the type is less coverage-limited than I expected, but Water/Grass/Fighting-weak Rock types take hits in the late gyms.
@@ -34,6 +34,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:47 FortreeCity_Gym**: 6/10 — Winona's team was a real fight at 21 turns; Fortree's gym trainers were quick and fun. The rock team had good matchups against the flyers (Rock hits Flying hard), which felt rewarding. Long stretch between badges and the Weather Institute Team Aqua fight felt drawn out, though.
 - **7:37 MossdeepCity_Gym**: 8/10. The Rock monotype feels powerful against most of the Hoenn bosses, and the Mossdeep twins were a fair test: a real fight that I lost once on auto and won turn by turn with switches and spread moves like Rock Slide. Fun moments: Garganacl and Solrock carried the run, and Solrock's Solar Beam under sun is a nice surprise. What dragged: Levitate on Chimecho, Lunatone and Solrock quietly blocks Earthquake, so my main Ground move went dead, and nothing in the gym told me that. Confusing: the Mossdeep gym's trick-house statues have no clear sign of where the leaders are; the travel tool had to walk the route for me. The team felt strong but thin against Psychic types: my Ground and Rock moves were mostly neutral, so I leaned on Fire and Steel coverage. Good: the post-badge story (Granite Cave Stonjourner call from Brock) is a nice tie-in for a Rock run.
 - **10:06 SootopolisCity_Gym_1F**: 8/10 for the Rock monotype run so far: type-consistent teams feel great, and the gym road gave a clear puzzle with Wallace's Waterfall. Frustrations: the Sootopolis gym route gives no hint that Wallace must be talked to first (go loops for ages), and Juan's Corsola/Kingdra fight was easy with Rock/Ground coverage. Story events like Archie and Maxie were not visible on the map, which made the Sootopolis step confusing. Overall the Sky Pillar and trial chain are fun and memorable.
+- **13:03 EverGrandeCity_HallOfFame**: 8/10 as a monotype Rock run: the Rock/Ground and Rock/Fire partners carried the whole Elite Four with almost no trouble, and the Golem/Solrock core felt strong from the middle of the game. Catching Terrakion, Lycanroc and Shuckle in Victory Road gave a satisfying team. The Elite Four was easy for a team this levelled, so it felt more like a victory lap than a challenge. Walking up the Hall4 corridor walked me straight into Wallace with no warning, which was a little abrupt. The Ever Grande PC and League nurse were a good stop before the Four.
+- **13:04 LittlerootTown_BrendansHouse_2F**: 8/10. The best part was building an all-Rock team (Golem, Solrock, Geodude, Coalossal, Roggenrola, Garganacl) that carried the whole run, and the Lycanroc and Shuckle catches fit the theme well. The worst part is that the Elite Four and Champion fell to the same team in one short stretch with no losses, so the late game felt more like a formality than a challenge. My part of this run was mostly the auto-played battles, so I can't speak to each fight's details. The team felt very powerful against the bosses, maybe too powerful for the Elite Four.
 
 ### rock-average-1-all54 (8 badges, playing)
 - **0:54 RustboroCity_Gym**: Score 4. Fun: the Roxanne fight is a clean monotype puzzle; Bulldoze vs Archen (Flying) was a nice trap to learn from, and the Exp Share keeps a team of mixed rock levels moving. Dragged: long wild-grinding on Route 104 to get the team to L13; each heal trip cost several calls and our lone L9 Rockruff fainted to Billy's Zigzagoon+Seedot, which felt cheap for a starter. Confusing: the notes said Petalburg Gym was next but the game said Roxanne, and the Badge count stayed at 0 until the dialog was dismissed. Team: rock-only is workable with Ground Geodude plus Rock Throw/Rollout; the pool of Rock types early is thin so catching whatever shows up matters.
@@ -58,7 +60,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (5)
 
-### rock-average-0-all54 (8 badges, playing)
+### rock-average-0-all54 (8 badges, done)
 - **0:36 RustboroCity_Gym**: Quest log (START > SELECT). Every entry carries a "NEW" tag even after it has been opened, and the header says "Done 0" although I just earned my first Badge from the Rustboro gym. Clearer: drop NEW once read, and count finished quests (the first badge) in Done. Also the list only shows short names, so the "Next Step" line is the only useful one; a small icon per quest would help.
 - **7:37 MossdeepCity_Gym**: START menu: the Trainer Card entry is labelled with the player's name ("Aaa") instead of "TRAINER" or "CARD", so it is hard to find. Change: label it "TRAINER CARD" (or add a small icon), and keep the menu list as it is otherwise; the white card style is readable.
 - **7:45 MossdeepCity_SpaceCenter_2F**: Steven's ally-battle team pick (Choose a POKéMON, 'You pick who fights') is unclear: after choosing two Pokémon the cursor is not shown on CONFIRM, a stray A opens the summary/info screen, and a DOWN+A press pops a 'Cancel the battle?' box. Show a visible CONFIRM cursor and a plain 'Choose 2' counter.
@@ -71,7 +73,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Lost, and asked for help (19)
 
-### rock-average-0-all54 (8 badges, playing)
+### rock-average-0-all54 (8 badges, done)
 - **1:34 SlateportCity_SternsShipyard_1F**: Captain Stern is not in Stern's Shipyard in Slateport; the dock says he went off somewhere with work to do. Where do I find him to deliver Devon Goods?
 - **5:16 FortreeCity_PokemonCenter_1F**: Something unseen blocks the Gym in Fortree City; the Next line says STEVEN on Route 120 can help. Where do I find Steven and what does he give?
 - **6:52 LilycoveCity**: Team Aqua's Wailmer blocks the sea route to Mossdeep at Lilycove cove; I can't find how to get past it or where Team Aqua's cave is.
