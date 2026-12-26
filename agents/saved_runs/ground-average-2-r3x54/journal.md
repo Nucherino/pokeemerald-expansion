@@ -1,0 +1,102 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GROUND, starter SANDILE:5. In Prof. Birch's lab in Littleroot.
+- [0:18, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to LYLE: WURMPLE:3 WURMPLE:3 WURMPLE:3 WURMPLE:3. Party: SANDILE:12.
+- [0:20, 0 badges, Route104] (auto) Caught: DIGLETT:8. Party: SANDILE:12 DIGLETT:8.
+- [0:29, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: SANDILE:14 DIGLETT:10.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SANDILE:14 DIGLETT:11. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SANDILE:14 DIGLETT:11. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:34, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: LILEEP:11 GEODUDE:10 NOSEPASS:13. Party: SANDILE:14 DIGLETT:11.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: SANDILE:14 DIGLETT:11. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:37, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SANDILE:15 DIGLETT:13.
+- [0:39, 1 badges, RustboroCity_PokemonCenter_1F] Took over at Rustboro after Badge 1 (Stone). Team: SANDILE L15, DIGLETT L13. Next: Team Aqua thief on Route 116, then Devon's goods. Plan: catch more Ground-types, keep team levelled.
+- [0:42, 1 badges, Route116] (auto) Caught: SANDSHREW:11. Party: DIGLETT:14 SANDILE:15 SANDSHREW:11.
+- [1:00, 1 badges, RustboroCity_DevonCorp_3F] Got Devon Parts back, delivered to Mr Stone (Devon Corp Rustboro), received POKENAV and LETTER. Team: SANDILE L18, DIGLETT L15, SANDSHREW L14. Next: Mr Briney boat to Dewford (Brawly gym). Team Aqua/Magma active.
+- [1:03, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_MUDKIP: MAREANIE:14 WARTORTLE:16. Party: SANDSHREW:14 DIGLETT:15 SANDILE:18.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: DIGLETT:16 SANDILE:18 SANDSHREW:16. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:20, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: DIGLETT:16 SANDILE:19 SANDSHREW:16.
+- [1:25, 1 badges, GraniteCave_1F] (auto) Caught: CUBONE:16. Party: SANDILE:20 DIGLETT:17 SANDSHREW:17 CUBONE:16.
+- [1:32, 1 badges, GraniteCave_1F] (auto) Caught: GEODUDE:16. Party: CUBONE:18 DIGLETT:18 SANDILE:21 SANDSHREW:19 GEODUDE:16.
+- [1:33, 1 badges, DewfordTown_PokemonCenter_1F] [1:33, 1 badge, DewfordTown_PokemonCenter_1F] Took over. Team: CUBONE L18, DIGLETT L18, SANDILE L21, SANDSHREW L19, GEODUDE L16. Lost to Brawly once at L14-16 team. Now healing and going for Brawly 2 (Knuckle).
+- [1:33, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: CUBONE:18 DIGLETT:18 SANDILE:21 SANDSHREW:19 GEODUDE:16. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:35, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:35, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: CUBONE:18 DIGLETT:18 SANDILE:21 SANDSHREW:19 GEODUDE:17.
+- [1:36, 2 badges, DewfordTown_PokemonCenter_1F] [1:40, 2 badges (Stone, Knuckle), DewfordTown_PokemonCenter_1F] Beat Brawly (auto-ish, 15 turns). Got TM44 Bulk Up. Healed. Next: deliver Mr Stone's LETTER to STEVEN in Granite Cave (Route 106 side). Then Wattson (Mauville, Electric - Ground good there? Ground is immune to Electric).
+- [1:53, 2 badges, SlateportCity_PokemonCenter_1F] [1:55, 2 badges, Route110] Got Earth Power TM78 from Steven (given to Diglett). Delivered Devon goods to Stern (Slateport museum). Beat May rival on Route110, got Dowsing Machine. Heading to Wattson in Mauville. Note: Aqua grunts at Route110 10,83 do not battle, just block (after Slateport they may have moved).
+- [2:11, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: CUBONE:25 DIGLETT:23 SANDSLASH:25 GRAVELER:25 SANDILE:25. Theirs: CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25.
+- [2:13, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:13, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: CUBONE:25 DIGLETT:23 SANDSLASH:25 GRAVELER:25 SANDILE:26.
+- [2:14, 3 badges, MauvilleCity_Gym] [2:14, 3 badges (Stone, Knuckle, Dynamo), MauvilleCity_Gym] Beat Wattson (Chinchou/Emolga/Electrike/Manectric). Got TM41 Volt Switch. Team: Sandslash L25, Graveler L25 (Geodude evolved), Sandile L26, Cubone L25, Diglett L23. Next: Team Magma road to Lavaridge/Fallarbor, Meteor Falls, Route 116 Mudsdale guardian (Rusturf tunnel), Totem Den Route 118. Heal at Mauville PC first.
+- [2:27, 3 badges, Route112] (auto) Caught: DUNSPARCE:23. Party: CUBONE:26 GRAVELER:27 SANDSLASH:26 SANDILE:27 DIGLETT:24 DUNSPARCE:23.
+- [3:12, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DUGTRIO:27 GRAVELER:31 MAROWAK:29 KROKOROK:31 DUNSPARCE:27 SANDSLASH:31. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:16, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:16, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DUGTRIO:27 GRAVELER:31 MAROWAK:30 KROKOROK:32 DUNSPARCE:28 SANDSLASH:31.
+- [3:17, 4 badges, LavaridgeTown_PokemonCenter_1F] Beat Maxie on Mt Chimney (Mightyena/Golbat/Koffing/Camerupt) with Dugtrio auto. Went through Route 112 gauntlet to Lavaridge. Beat Flannery (Ponyta/Camerupt/Numel/Slugma/Torkoal) -> HEAT BADGE (4 badges). Got TM99 Overheat. Team roughly L27-31 (Sandslash, Graveler, Marowak, Krokorok, Dunsparce, Dugtrio). Next: Fortree (Winona is Flying - Ground has weakness there; Fortree gym is Winona... Actually Fortree=Winona). Check order via state Next.
+- [3:41, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: SANDSLASH:33 GRAVELER:32 MAROWAK:32 KROKOROK:33 DUNSPARCE:30 DUGTRIO:27. Theirs: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:46, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:46, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: SANDSLASH:33 GRAVELER:32 MAROWAK:33 KROKOROK:34 DUDUNSPARCE_TWO_SEGMENT:32 DUGTRIO:28.
+- [3:48, 5 badges, PetalburgCity_PokemonCenter_1F] Beat Norman (Petalburg) -> BALANCE BADGE (5 badges). Got HM03 Surf, TM34 Facade, Vs Seeker. Dunsparce evolved to Dudunsparce (party label shows DUDUNSPARCE_TWO_SEGMENT, bug filed). Next: Team Aqua at Weather Institute Route 119, then Fortree (Winona, Flying) and beyond.
+- [4:55, 5 badges, Route119] (auto) Caught: SANDYGAST:34. Party: KROKOROK:38 GRAVELER:37 MAROWAK:37 DUDUNSPARCE_TWO_SEGMENT:36 SANDSLASH:37 DUGTRIO:33.
+- [5:36, 5 badges, Route119] (auto) Caught: SILICOBRA:34. Party: MAROWAK:37 GRAVELER:37 KROKOROK:39 DUDUNSPARCE_TWO_SEGMENT:37 SANDSLASH:37 DUGTRIO:33.
+- [7:28, 5 badges, FortreeCity_PokemonCenter_1F] [3:50ish, 5 badges, FortreeCity_PokemonCenter] Cleared Team Aqua at Weather Institute (Shelly etc), got Castform (sent to PC), beat May on R119 -> HM02 Fly. Golem learned Earthquake. Party: Golem L39, Krookodile L40, Marowak L39, Sandslash L39, Dugtrio L35, Dudunsparce L38. Next: Steven on Route 120 (Devon Scope), then Fortree Gym (Winona).
+- [7:31, 5 badges, Route120] (auto) Caught: STUNFISK_GALAR:34. Party: SANDSLASH:40 GOLEM:40 KROOKODILE:41 MAROWAK:40 DUDUNSPARCE_TWO_SEGMENT:38 DUGTRIO:35.
+- [7:58, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DUDUNSPARCE_TWO_SEGMENT:42 GOLEM:43 KROOKODILE:43 MAROWAK:42 SANDSLASH:42 DUGTRIO:37. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [8:02, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [8:02, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DUDUNSPARCE_TWO_SEGMENT:42 GOLEM:44 KROOKODILE:44 MAROWAK:43 SANDSLASH:43 DUGTRIO:38.
+- [8:03, 6 badges, FortreeCity_Gym] [7:56, 6 badges, FortreeCity] Beat Winona -> FEATHER BADGE (6). Got TM92 Brave Bird. Dugtrio learned Dig (replaced Sucker Punch), Krookodile learned Earthquake (replaced Bite). Team: Golem L44, Krookodile L44, Marowak L43, Sandslash L43, Dudunsparce L42, Dugtrio L38. Money ~14k. No Poke Balls (Fortree has none; buy at Petalburg/Oldale Mart). Next: Victory Road / Ever Grande (Elite Four, Wallace/Steven). Keep Ground team; Brave Bird TM is Flying, not ground-typed for team.
+- [8:41, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:46, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DUGTRIO:47 GOLEM:50 MAROWAK:50 SANDSLASH:50 DUDUNSPARCE_TWO_SEGMENT:50 KROOKODILE:52. Theirs: CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [9:49, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DUGTRIO:47 GOLEM:51 MAROWAK:50 SANDSLASH:50 DUDUNSPARCE_TWO_SEGMENT:51 KROOKODILE:52. Theirs: CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [9:50, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [9:50, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DUGTRIO:48 GOLEM:51 MAROWAK:51 SANDSLASH:51 DUDUNSPARCE_TWO_SEGMENT:51 KROOKODILE:53.
+- [9:51, 7 badges, MossdeepCity_Gym] [~8:20, 7 badges, MossdeepCity_Gym] Beat Tate&Liza -> MIND BADGE (7). Got TM45 Calm Mind. Dugtrio learned Earthquake (Slash forgotten), Sandslash learned Swords Dance (Swift dropped? check). Golem fainted to Grumpig Psychic. Next: Rusturf Tunnel guardian Mudsdale on Route 116 (Steven/Devon errand), then Wallace/Sootopolis. Team: Krookodile L53, Marowak L51, Sandslash L51, Dudunsparce L51, Dugtrio L48, Golem (fainted, heal it).
+- [10:00, 7 badges, MossdeepCity_SpaceCenter_2F] [9:58, 7 badges, MossdeepCity_SpaceCenter_2F] Helped Steven vs Maxie/Tabitha (Golem EQ + Rock Throw did it; Maxie mega Camerupt). Team Magma gave up. Next: visit Steven's house in Mossdeep for gift, then Rusturf Tunnel.
+- [10:18, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [10:28, 7 badges, Route128] Seafloor Cavern done (Archie beaten, Shelly fight). Healed at Mossdeep. Bought 5 Ultra Balls. Next: Sootopolis via Route 126 dive, Wallace in Cave of Origin.
+- [10:42, 7 badges, RusturfTunnel] (auto) Caught: MUDSDALE:54. Party: KROOKODILE:56 GOLEM:55 MAROWAK:54 SANDSLASH:53 DUDUNSPARCE_TWO_SEGMENT:54 DUGTRIO:51.
+- [10:48, 7 badges, LavaridgeTown_PokemonCenter_1F] [10:50, 7 badges] Caught Steelix (wild, Route111) via trial-guardian; Steelix holds Steelixite + Mega Ring obtained. Team now: Krookodile, Golem, Marowak, Sandslash, Mudsdale, Steelix (Dudunsparce & Dugtrio in PC). Sky Pillar trials 2 of 3; next guardian Garchomp at Magma Hideout (Route112).
+- [10:52, 7 badges, LavaridgeTown_PokemonCenter_1F] [10:53, 7 badges, LavaridgeTown_PokemonCenter_1F] Takeover by new session. Team: Krookodile L56, Golem L55, Sandslash L53, Mudsdale L54, Steelix L54, Dudunsparce L54 (Marowak & Dugtrio in PC). Sky Pillar: 2 of 3 trials done; next Garchomp in MagmaHideout_1F.
+- [11:00, 7 badges, Route128] Garchomp (guardian) caught, swapped into party slot 6 (Dudunsparce to PC). Mistake: wasted 3 Ultra Balls on Gastrodon (weaken=false at high HP). Lesson: weaken first with catch default. Ultra Balls now 0, Master Balls x3. Heading to Sky Pillar on Route 131.
+- [11:19, 7 badges, SkyPillar_Top] [11:19, 7 badges, SkyPillar_Top] Found wild LANDORUS_THERIAN in Sky Pillar top room (north of gap at 11,10). Master Ball thrown (weaken=false); it 'set off' and vanished, no catch. Quest now: 'storm is not over, go back to Sootopolis'. Gym door shut until Groudon/Kyogre calmed.
+- [11:24, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GARCHOMP:55 GOLEM:56 SANDSLASH:54 MUDSDALE:55 STEELIX:54 KROOKODILE:58. Theirs: CORSOLA:49 CLAMPERL:47 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57.
+- [11:27, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [11:27, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GARCHOMP:56 GOLEM:57 SANDSLASH:55 MUDSDALE:55 STEELIX:55 KROOKODILE:59.
+- [11:28, 8 badges, SootopolisCity_Gym_1F] [11:30, 8 badges, SootopolisCity_Gym_1F] Got RAIN BADGE (Juan), HM Waterfall, TM95 Hydro Pump, TM86 Earthquake. Story: Archie/Maxie left, Wallace gave Waterfall. Next: League needs 3 Hoenn legendaries (Cave of Origin / Landorus on Sky Pillar, needs Mach Bike) and 4 Gym leader vouches at rematch. Master Balls x3. Ultra Balls 0. Healed at Sootopolis Pokemon Center.
+- [11:36, 8 badges, CaveOfOrigin_B1F] [11:37, 8 badges, CaveOfOrigin_B1F] Legends: faced SANDY_SHOCKS (Cave of Origin, Electric/Ground L50) - KO'd by accident with EQ (no catch, but counts as 1 of 3). Ultra Balls x15 bought at Sootopolis Mart. Next legends: Desert Ruins Route 111 (Regirock), Island Cave Route 105 (Regice), Ancient Tomb Route 120 (Registeel), storm caves via Weather Institute Route 119. Lesson: weaken with a non-KO move (Earthquake KOs crit) before catch.
+- [11:42, 8 badges, Route111] (auto) Caught: WOOPER_PALDEA:19. Party: GARCHOMP:56 GOLEM:58 SANDSLASH:56 MUDSDALE:56 STEELIX:56 KROOKODILE:60.
+- [12:02, 8 badges, DesertRuins] [takeover] At DesertRuins (7,21), 8 badges. Legends 1 of 3 faced. Next: find Regirock in Desert Ruins, then Island (Regice/Latias/Latios?) and Victory Road needs 4 gym leaders rematched. Party: Garchomp 57, Golem 59, Sandslash 57, Mudsdale 57, Steelix 56, Krookodile 61.
+- [12:19, 8 badges, DesertRuins] (auto) Caught: TING_LU:51. Party: STEELIX:58 GOLEM:60 SANDSLASH:58 MUDSDALE:58 GARCHOMP:58 KROOKODILE:62.
+- [12:20, 8 badges, DesertRuins] [takeover] Desert Ruins: Rock Smash at (6,23) opens hole; TING_LU (legend, Dark/Ground L51) Master-Balled, now in PC BOX1 (party full). Legends 2 of 3 counted probably. Next: Ancient Tomb Route 120 or Island Cave Route 105. Consider swapping Ting-Lu into party (replace Sandslash) at next Pokémon Center.
+- [12:21, 8 badges, Route111] (auto) Caught: HIPPOWDON:58. Party: STEELIX:58 GOLEM:60 SANDSLASH:58 MUDSDALE:58 GARCHOMP:58 KROOKODILE:62.
+- [12:32, 8 badges, AncientTomb] [takeover 12:35] Great Tusk (Ancient Tomb, needs FLASH from party menu on Golem to open inner wall) KO'd by accident; Legends now 3 of 3 done. Next: rematch 4 gym leaders (Wattson, Flannery, Roxanne, Brawly planned) then Victory Road. Note: heal jumped to Lilycove.
+- [12:35, 8 badges, Route121] (auto) Caught: EXCADRILL:60. Party: GARCHOMP:59 GOLEM:61 MUDSDALE:59 KROOKODILE:64 STEELIX:58 TING_LU:51.
+- [12:39, 8 badges, Route121] (auto) Caught: SANDACONDA:60. Party: GARCHOMP:59 GOLEM:61 MUDSDALE:59 KROOKODILE:64 STEELIX:58 TING_LU:51.
+- [12:45, 8 badges, Route121] (auto) Caught: DONPHAN:60. Party: KROOKODILE:64 GOLEM:62 MUDSDALE:60 STEELIX:59 TING_LU:52 GARCHOMP:60.
+- [12:55, 8 badges, Route121] (auto) Caught: NIDOKING:61. Party: KROOKODILE:65 GOLEM:62 MUDSDALE:61 STEELIX:59 GARCHOMP:60 TING_LU:52.
+- [13:03, 8 badges, Route122] (auto) Caught: GASTRODON_WEST:61. Party: KROOKODILE:66 GOLEM:63 MUDSDALE:61 STEELIX:60 GARCHOMP:61 NIDOKING:61.
+- [13:05, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: KROOKODILE:67 GOLEM:63 MUDSDALE:61 STEELIX:60 GARCHOMP:61 NIDOKING:61. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [13:08, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [13:16, 8 badges, NewMauville_Inside] (auto) Caught: MAROWAK:61. Party: KROOKODILE:67 GOLEM:64 MUDSDALE:62 STEELIX:61 GARCHOMP:61 NIDOKING:62.
+- [13:19, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: KROOKODILE:67 GOLEM:64 MUDSDALE:62 STEELIX:61 GARCHOMP:61 NIDOKING:62. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [13:21, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [13:23, 8 badges, Route116] (auto) Caught: DUGTRIO:61. Party: KROOKODILE:68 GOLEM:65 MUDSDALE:63 STEELIX:61 GARCHOMP:62 NIDOKING:62.
+- [13:24, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: KROOKODILE:68 GOLEM:65 MUDSDALE:63 STEELIX:61 GARCHOMP:62 NIDOKING:62. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [13:26, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [13:33, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: NIDOKING:63 GOLEM:65 MUDSDALE:63 STEELIX:62 GARCHOMP:62 KROOKODILE:69. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [13:36, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [13:37, 8 badges, DewfordTown_PokemonCenter_1F] [takeover] Rematched Wattson, Flannery, Roxanne, Brawly (all won). Team: KROOKODILE 69, GOLEM 66, MUDSDALE 63, STEELIX 62, GARCHOMP 63, NIDOKING 63. DUGTRIO L61 caught into PC BOX1. Bought 20 Poke Balls. Next: Victory Road via Ever Grande City, then League.
+- [13:48, 8 badges, Route120] (auto) Caught: NIDOQUEEN:61. Party: NIDOKING:63 GOLEM:66 MUDSDALE:64 STEELIX:62 GARCHOMP:63 KROOKODILE:69.
+- [13:56, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [14:28, 8 badges, MossdeepCity_Mart] [takeover, 8 badges, MossdeepCity_Mart] Bag had NO Poke Balls left (the 20 bought at Dewford were used up). Bought 20 ULTRA_BALL here (Mossdeep Mart). Typhlosion (FIRE/GROUND wild, VictoryRoad_B1F) fainted before catch - catch only when target is weakened but healthy. Quagsire caught-attempt failed (out of balls). Team healed at EverGrande PC. Next: Pokemon League in Ever Grande City.
+- [14:35, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GARCHOMP:66 GOLEM:70 MUDSDALE:67 NIDOKING:66 KROOKODILE:74 STEELIX:67. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [14:38, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [14:39, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GARCHOMP:66 GOLEM:70 MUDSDALE:67 NIDOKING:66 KROOKODILE:75 STEELIX:67. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [14:39, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GARCHOMP:66 GOLEM:70 MUDSDALE:67 NIDOKING:66 KROOKODILE:75 STEELIX:67. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [14:42, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [14:43, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GARCHOMP:66 GOLEM:71 MUDSDALE:68 NIDOKING:67 KROOKODILE:75 STEELIX:67. Theirs: BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69.
+- [14:46, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [14:47, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GARCHOMP:66 GOLEM:71 MUDSDALE:68 NIDOKING:67 KROOKODILE:76 STEELIX:68. Theirs: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70.
+- [14:51, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [14:51, 8 badges, EverGrandeCity_DrakesRoom] [takeover] Beat Elite Four Phoebe, Glacia, Drake (auto, team healed between). Next: Champion Wallace/Steven in EverGrande Champion room.
+- [14:51, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GARCHOMP:67 GOLEM:72 MUDSDALE:69 NIDOKING:68 KROOKODILE:77 STEELIX:68. Theirs: GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [14:54, 8 badges, EverGrandeCity_HallOfFame] [takeover] Beat Champion Wallace (auto) after Elite Four Phoebe, Glacia, Drake. Hall of Fame reached. Team: Garchomp 67, Golem 70, Mudsdale 67, Nidoking 66, Krookodile 75, Steelix 67 (Mega).
+- [14:55, 8 badges, LittlerootTown_BrendansHouse_2F] [takeover, RUN OVER] Champion reached: beat Elite Four Phoebe, Glacia, Drake and Champion Wallace on auto, Hall of Fame recorded (play time 14:55), credits finished. Review filed (8/10).
