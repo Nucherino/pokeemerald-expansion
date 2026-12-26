@@ -13,7 +13,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 1 | 2.0 | 1.0 | 21.7 |
 | NORMAN | 3 | 2 | 1.3 | 2.0 | 0.0 |
 | WINONA | 3 | 1 | 1.7 | -1.0 | 19.0 |
-| TATE_AND_LIZA | 2 | 0 | 2.0 | 0.5 | 4.0 |
+| TATE_AND_LIZA | 3 | 1 | 1.7 | 1.0 | 4.3 |
+| JUAN | 1 | 1 | 1.0 | 2.0 | 9.0 |
 
 ## dragon-average-0-r2x54
 
@@ -56,6 +57,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (+1 above; before: 45 wild, 3 trainers, 44 min)
   - DRAGONITE:45 HUNTAIL:37 SLIGGOO:43 NOIVERN:46 CYCLIZAR:44 DRACOVISH:37
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+2 above; before: 5 wild, 32 trainers, 63 min)
+  - DRAGONITE:52 HUNTAIL:45 GOODRA:47 NOIVERN:51 CYCLIZAR:49 DRACOVISH:42
+  - against CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## dragon-average-1-r2x54
 
@@ -86,6 +90,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 2: won** (+1 above; before: 2 wild, 4 trainers, 16 min)
   - DRUDDIGON:51 TURTONATOR:47 NOIVERN:48 SALAMENCE:46 GOODRA:45 CYCLIZAR:48
   - against CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+2 above; before: 9 wild, 13 trainers, 63 min)
+  - DRUDDIGON:58 NOIVERN:53 SALAMENCE:51 CYCLIZAR:53 GARCHOMP:51 DRAGAPULT:52
+  - against AZUMARILL:53 LAPRAS:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
 
 ## dragon-average-2-r2x54
 

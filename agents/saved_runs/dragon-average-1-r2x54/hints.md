@@ -1,1 +1,2 @@
 - [6:06, 6 badges, SlateportCity_SternsShipyard_1F] Where is Captain Stern at the Slateport harbor? The quest log says he needs me at the harbor, but I only see a scientist in Stern's Shipyard 1F.
+- [8:08, 7 badges, SootopolisCity] Next says 'The storm is not over. Go back to SOOTOPOLIS CITY' after Rayquaza flew off from Sky Pillar top; I am already in Sootopolis. Who or what do I need to talk to next?
