@@ -19,11 +19,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | BRAWLY rematch | 1 | 0 | 4.0 | 11.0 | 7.0 |
 | WATTSON rematch | 3 | 2 | 1.7 | 7.7 | 0.0 |
 | FLANNERY rematch | 3 | 1 | 2.3 | 7.7 | 1.7 |
-| SIDNEY | 2 | 0 | 4.0 | 8.0 | 15.0 |
-| PHOEBE | 2 | 2 | 2.5 | 7.5 | 0.0 |
-| GLACIA | 2 | 1 | 2.5 | 6.5 | 0.0 |
-| DRAKE | 2 | 2 | 1.5 | 8.0 | 0.0 |
-| WALLACE | 2 | 1 | 1.0 | 2.0 | 0.0 |
+| SIDNEY | 3 | 1 | 3.3 | 7.3 | 14.0 |
+| PHOEBE | 3 | 3 | 2.3 | 6.7 | 0.0 |
+| GLACIA | 3 | 2 | 2.3 | 5.7 | 0.0 |
+| DRAKE | 3 | 3 | 2.0 | 8.0 | 0.0 |
+| WALLACE | 3 | 1 | 2.0 | 6.3 | 0.0 |
 | TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 3.0 | 13.0 |
 | NORMAN rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 4.0 | 12.0 |
@@ -156,6 +156,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **GLACIA, try 4: won** (+12 above; before: 0 wild, 0 trainers, 0 min)
   - THIEVUL:83 HOUNDOOM:74 THIEVUL:80 BOMBIRDIER:69 LIEPARD:78 HYDREIGON:68
   - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 3: won** (+14 above; before: 0 wild, 0 trainers, 0 min)
+  - THIEVUL:83 HOUNDOOM:74 THIEVUL:81 BOMBIRDIER:69 LIEPARD:79 HYDREIGON:69
+  - against SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69
+- **WALLACE, try 3: won** (+12 above; before: 0 wild, 0 trainers, 0 min)
+  - THIEVUL:83 HOUNDOOM:75 THIEVUL:81 BOMBIRDIER:70 LIEPARD:79 HYDREIGON:69
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71
 
 ## dark-average-1-r3x54
 
@@ -213,6 +219,36 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 4 min)
   - THIEVUL:66 SABLEYE:62 SHARPEDO:60 MURKROW:62 ZOROARK:63 MOLTRES_GALAR:57
   - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **SIDNEY, try 1: won** (+4 above; before: 12 wild, 19 trainers, 76 min)
+  - MOLTRES_GALAR:63 SABLEYE:67 SHARPEDO:65 THIEVUL:72 MURKROW:68 ZOROARK:70
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - MOLTRES_GALAR:63 SABLEYE:68 SHARPEDO:65 THIEVUL:72 MURKROW:69 ZOROARK:70
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - MOLTRES_GALAR:64 SABLEYE:68 SHARPEDO:65 THIEVUL:73 MURKROW:69 ZOROARK:71
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - MOLTRES_GALAR:64 SABLEYE:69 SHARPEDO:65 THIEVUL:73 MURKROW:70 ZOROARK:71
+  - against SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69
+- **WALLACE, try 1: lost** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - MOLTRES_GALAR:64 SABLEYE:70 SHARPEDO:66 THIEVUL:74 MURKROW:70 ZOROARK:71
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71
+- **SIDNEY, try 2: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - MOLTRES_GALAR:64 SABLEYE:70 SHARPEDO:66 THIEVUL:74 MURKROW:71 ZOROARK:72
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - MOLTRES_GALAR:64 SABLEYE:70 SHARPEDO:67 THIEVUL:74 MURKROW:71 ZOROARK:72
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - MOLTRES_GALAR:64 SABLEYE:71 SHARPEDO:67 THIEVUL:75 MURKROW:72 ZOROARK:73
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 2: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - MOLTRES_GALAR:64 SABLEYE:71 SHARPEDO:67 THIEVUL:75 MURKROW:72 ZOROARK:73
+  - against SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69
+- **WALLACE, try 2: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - MOLTRES_GALAR:64 SABLEYE:72 SHARPEDO:68 THIEVUL:76 MURKROW:72 ZOROARK:74
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71
 
 ## dark-average-2-r3x54
 
