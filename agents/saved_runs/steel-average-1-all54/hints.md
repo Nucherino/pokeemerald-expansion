@@ -7,3 +7,4 @@
 - [9:30, 7 badges, MauvilleCity_Gym] Wattson is not in Mauville Gym (his spot is empty) and the New Mauville door is locked; where does Wattson stand to give the Basement Key?
 - [9:46, 7 badges, NewMauville_Entrance] New Mauville entrance door is locked ("The door is locked") and the Aggron trial inside is unreachable from Mauville or Entrance; I have 7 badges and need the Aggron trial for the Sky Pillar.
 - [10:24, 7 badges, SkyPillar_Top] On the top floor of Sky Pillar, a wall maze; the way north is closed after a Dialga scene ('The awakened DIALGA set off'). Where do I go next?
+- [10:43, 8 badges, CaveOfOrigin_B1F] Victory Road needs 3 legendary Pokemon faced (Legends faced 0 of 3), the log names an entry LEGENDS; I am in Cave of Origin B1F, a closed room with no visible exit, and do not know where the legendaries are.

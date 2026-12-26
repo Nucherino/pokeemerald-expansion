@@ -14,7 +14,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 3 | 1.0 | 0.3 | 0.7 |
 | WINONA | 3 | 2 | 1.3 | -1.3 | 10.0 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 0.0 | 10.3 |
-| JUAN | 1 | 1 | 1.0 | 9.0 | 40.0 |
+| JUAN | 2 | 2 | 1.0 | 8.0 | 46.0 |
+| ROXANNE rematch | 1 | 1 | 1.0 | 11.0 | 9.0 |
+| BRAWLY rematch | 1 | 1 | 1.0 | 12.0 | 0.0 |
 
 ## steel-average-0-all54
 
@@ -81,6 +83,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+0 above; before: 13 wild, 45 trainers, 109 min)
   - TINKATON:46 KINGAMBIT:52 KLEFKI:49 DOUBLADE:51 KLINKLANG:52 LUCARIO:48
   - against CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: won** (+7 above; before: 52 wild, 35 trainers, 150 min)
+  - KINGAMBIT:61 KLEFKI:58 DOUBLADE:58 LUCARIO:55 AGGRON:57 KLINKLANG:61
+  - against CRAWDAUNT:53 LUDICOLO:53 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
 
 ## steel-average-2-all54
 
@@ -111,3 +116,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+9 above; before: 40 wild, 26 trainers, 117 min)
   - MAGNEZONE:63 PERRSERKER:57 KINGAMBIT:56 KLINKLANG:58 AGGRON:55 METAGROSS:56
   - against CRAWDAUNT:53 LUDICOLO:53 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
+- **ROXANNE rematch, try 1: won** (+11 above; before: 9 wild, 18 trainers, 56 min)
+  - MAGNEZONE:69 PERRSERKER:62 KINGAMBIT:61 KLINKLANG:62 AGGRON:59 METAGROSS:59
+  - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+12 above; before: 0 wild, 5 trainers, 6 min)
+  - MAGNEZONE:70 PERRSERKER:62 KINGAMBIT:62 KLINKLANG:63 AGGRON:59 METAGROSS:60
+  - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58

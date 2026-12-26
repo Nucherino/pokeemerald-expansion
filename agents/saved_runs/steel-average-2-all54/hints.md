@@ -8,3 +8,5 @@
 - [9:54, 7 badges, NewMauville_Entrance] New Mauville's inner door (NewMauville_Entrance, door at 4,1) says "The door is locked" and the Aggron trial sits behind it; I have 7 badges, a Volt Switch, and the Klefki trial already seems done. What unlocks it?
 - [10:28, 7 badges, SootopolisCity] Archie and Maxie stand in front of the Sootopolis Gym door at (31,33); talking to Archie only repeats 'KYOGRE... It's no good! It's not responding at all!' and nothing moves them, so the gym cannot be entered.
 - [10:41, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road is gated: state says it opens after facing 3 legendary Pokemon and beating 4 gym leaders again (0 of 3, 0 of 4). Where are the legendaries, and where are the leader rematches?
+- [10:58, 8 badges, EverGrandeCity] Victory Road is closed: it needs 3 legendary Pokemon faced (only 1 done) and 4 Gym Leader rematches. Where are the other legendary Pokemon and what is the quest order?
+- [11:34, 8 badges, Route118] On Route 118 a Doublade stood at the door (9,6) to TerraCave; I beat it but the door tile still blocks walking up from (9,7). What blocks it?

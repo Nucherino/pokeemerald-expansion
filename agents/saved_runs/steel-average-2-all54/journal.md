@@ -87,3 +87,4 @@
 - [10:41, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 (Rain) earned from Juan in Sootopolis; got TM95 Hydro Pump and HM07 Waterfall from Wallace. Party healed in Sootopolis PC. Next per state: Victory Road / Ever Grande, Elite Four. Check `state` Next.
 - [10:45, 8 badges, CaveOfOrigin_B1F] (auto) Caught: COBALION:50. Party: MAGNEZONE:65 PERRSERKER:59 KINGAMBIT:58 KLINKLANG:59 AGGRON:56 METAGROSS:57.
 - [10:46, 8 badges, CaveOfOrigin_1F] (auto) Caught: DOUBLADE:61. Party: MAGNEZONE:65 PERRSERKER:59 KINGAMBIT:58 KLINKLANG:59 AGGRON:57 METAGROSS:57.
+- [11:11, 8 badges, MarineCave_End] [11:11, 8 badges, MarineCave_End] Legend 2/3 done: Celesteela (Marine Cave, wild, fainted to Spark; counts as faced). Premier Ball missed. Victory Road still needs 1 more legend + 4 Gym Leader rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan). Scientist: Route119_WeatherInstitute_2F, then go(to='storm').
