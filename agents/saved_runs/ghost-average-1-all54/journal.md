@@ -92,3 +92,23 @@
 - [10:46, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: BRAMBLEGHAST:60 BANETTE:63 DUSCLOPS:62 NOCTOWL:56 LAMPENT:59 MIMIKYU_DISGUISED:58.
 - [10:46, 8 badges, SootopolisCity_Gym_1F] [10:50, 8 badges, SootopolisCity_Gym_1F] Juan beaten (Rain Badge). Team: Brambleghast L59 (fainted earlier, needs heal), Banette L62, Dusclops L61 (damaged), Noctowl L56, Lampent L59, Mimikyu L58 (busted disguise). Got TM95 Hydro Pump. Next: Sootopolis Juan says three Hoenn legendaries (Kyogre/Groudon/Rayquaza? Sky Pillar done) + four gym leaders needed before Ever Grande. Heal, then Wallace/Cave of Origin.
 - [10:55, 8 badges, Route120] (auto) Caught: GENGAR:60. Party: MIMIKYU_DISGUISED:59 BANETTE:64 DUSCLOPS:63 NOCTOWL:57 LAMPENT:60 BRAMBLEGHAST:61.
+- [11:03, 8 badges, MossdeepCity_PokemonCenter_1F] Took over at Underwater_Route125 with 8 badges, play time 11:03. Party: Mimikyu L60 (was at 2 HP, healing), Brambleghast L61, Banette L64, Dusclops L63, Noctowl L58, Lampent L60. Victory Road needs 3 legendaries faced (1 of 3 done) and 4 gym leaders rebattled (0 of 4). Plan: heal, then rebattle leaders and go for the legends.
+- [11:05, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: BRAMBLEGHAST:61 BANETTE:64 DUSCLOPS:63 NOCTOWL:58 LAMPENT:60 MIMIKYU_DISGUISED:60. Theirs: CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [11:07, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [11:10, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: BRAMBLEGHAST:62 BANETTE:66 DUSCLOPS:64 NOCTOWL:58 LAMPENT:61 MIMIKYU_DISGUISED:60. Theirs: JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [11:14, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [11:19, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: MIMIKYU_DISGUISED:61 BANETTE:66 DUSCLOPS:64 NOCTOWL:59 LAMPENT:61 BRAMBLEGHAST:62. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [11:22, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [11:24, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: NOCTOWL:60 BANETTE:67 DUSCLOPS:65 MIMIKYU_DISGUISED:61 LAMPENT:62 BRAMBLEGHAST:64. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [11:26, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [11:33, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: LAMPENT:62 BANETTE:68 DUSCLOPS:65 MIMIKYU_DISGUISED:61 NOCTOWL:60 BRAMBLEGHAST:65. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [11:35, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [11:41, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: BRAMBLEGHAST:66 BANETTE:68 DUSCLOPS:66 MIMIKYU_DISGUISED:62 NOCTOWL:61 LAMPENT:62. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [11:44, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [11:47, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: NOCTOWL:61 BANETTE:69 DUSCLOPS:67 MIMIKYU_DISGUISED:63 BRAMBLEGHAST:66 LAMPENT:63. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [11:51, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:54, 8 badges, Route118] Rebattled leaders: Tate&Liza, Winona, Norman, Roxanne, Brawly, Wattson, Flannery done (7 of 8 leader rebattles incl. Juan pending). Got Basement Key (Wattson's Favor, New Mauville via Route 110 surf, optional). Legends left: 2 of 3 to face. Walking to Juan in Sootopolis next.
+- [12:02, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: LAMPENT:63 BANETTE:69 DUSCLOPS:67 MIMIKYU_DISGUISED:63 BRAMBLEGHAST:66 NOCTOWL:62. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [12:04, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [12:10, 8 badges, Route124] (auto) Caught: JELLICENT:61. Party: NOCTOWL:62 BANETTE:70 DUSCLOPS:68 MIMIKYU_DISGUISED:64 BRAMBLEGHAST:67 LAMPENT:64.
+- [12:27, 8 badges, MarineCave_End] (auto) Caught: FLUTTER_MANE:55. Party: LAMPENT:65 BANETTE:72 DUSCLOPS:69 NOCTOWL:65 BRAMBLEGHAST:69 MIMIKYU_DISGUISED:65.

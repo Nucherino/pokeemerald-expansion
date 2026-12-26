@@ -18,6 +18,9 @@ MENU_TASK = re.compile(r"YesNo|Multichoice|ListMenu|Input|Shop|StartMenu|Scrolli
 
 
 MOVES = {squash(n) for n in MOVE_NAMES.values()}
+# How much of a text buffer is read: all of gStringVar4 (0x3E8, app/include/string_util.h). The longest field box is
+# about 850 letters; 400 cut 90 of them. (A battle's buffer is smaller; either text ends at its 0xFF.)
+TEXT_BYTES = 1000
 
 
 def is_news(text: str, me: str) -> bool:
@@ -55,7 +58,7 @@ class ReadsScreen:
         # (the evolution scene writes in both, in and out of a battle: its "replace a move?" went by unread, Dec 22)
         both = "Evolution" in self.screen()
         for name in ("gStringVar4", "gDisplayedStringBattle") if both else ("gDisplayedStringBattle",) if self.in_battle() else ("gStringVar4",):
-            raw = self.e.read(self.at[name], 400).split(b"\xff")[0]
+            raw = self.e.read(self.at[name], TEXT_BYTES).split(b"\xff")[0]
             if raw and raw != self.said[name]:
                 self.said[name] = raw
                 text = decode(raw + b"\xff")
