@@ -16,6 +16,10 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 2.0 | 4.3 |
 | JUAN | 3 | 3 | 1.0 | 3.3 | 21.3 |
 | JUAN rematch | 1 | 1 | 1.0 | 2.0 | 0.0 |
+| WATTSON rematch | 1 | 1 | 1.0 | 7.0 | 14.0 |
+| FLANNERY rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
+| NORMAN rematch | 1 | 1 | 1.0 | 9.0 | 1.0 |
+| ROXANNE rematch | 1 | 1 | 1.0 | 10.0 | 1.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 7.0 | 6.0 |
 
 ## ice-average-0-all54
@@ -104,6 +108,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+3 above; before: 18 wild, 36 trainers, 96 min)
   - PILOSWINE:59 FURRET:55 VANILLUXE:51 BEARTIC:57 GLACEON:55 ABOMASNOW:53
   - against LANTURN:53 MANTINE:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **WATTSON rematch, try 1: won** (+7 above; before: 14 wild, 10 trainers, 58 min)
+  - ABOMASNOW:58 FURRET:61 VANILLUXE:57 BEARTIC:63 PILOSWINE:65 GLACEON:62
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 3 min)
+  - GLACEON:63 FURRET:62 VANILLUXE:58 BEARTIC:64 PILOSWINE:66 ABOMASNOW:58
+  - against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **NORMAN rematch, try 1: won** (+9 above; before: 1 wild, 0 trainers, 5 min)
+  - GLACEON:63 FURRET:62 VANILLUXE:59 BEARTIC:64 PILOSWINE:67 ABOMASNOW:59
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **ROXANNE rematch, try 1: won** (+10 above; before: 1 wild, 0 trainers, 3 min)
+  - VANILLUXE:59 FURRET:63 GLACEON:63 BEARTIC:65 PILOSWINE:68 ABOMASNOW:59
+  - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
 
 ## ice-average-2-all54
 

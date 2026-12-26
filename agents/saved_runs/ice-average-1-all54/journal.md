@@ -96,3 +96,20 @@
 - [11:17, 8 badges, Route120] (auto) Caught: ARCTOZOLT:58. Party: GLACEON:58 FURRET:57 VANILLUXE:54 BEARTIC:60 ABOMASNOW:55 PILOSWINE:62.
 - [11:32, 8 badges, MauvilleCity_PokemonCenter_1F] Lapras (wild, Water/Ice, Lv59) on Route119: threw both Great Balls at full HP-ish, then KO'd it with Earthquake/Superpower by mistake (no weakening/ball left). Lesson: weaken lightly before balls and keep Master Ball for legends. Now Mauville healed. Next: storm on Route127 (go to="storm") for MarineCave legend (Kyogre-type), then Terra cave legend, then 4 gym rematches.
 - [11:36, 8 badges, Route127] (auto) Caught: LAPRAS:59. Party: PILOSWINE:63 FURRET:58 VANILLUXE:55 BEARTIC:61 ABOMASNOW:56 GLACEON:60.
+- [11:58, 8 badges, TerraCave_End] (auto) Caught: GLASTRIER:54. Party: ABOMASNOW:58 FURRET:61 VANILLUXE:57 BEARTIC:63 PILOSWINE:65 GLACEON:62.
+- [11:59, 8 badges, MauvilleCity_PokemonCenter_1F] [11:59, 8 badges, Mauville] Terra Cave: beat Maxie boss (auto, easy), caught GLASTRIER Lv54 with last-but-one Master Ball (now in PC BOX1). Legends faced 3/3 done. Victory Road needs 4 gym-leader REMATCHES: going Wattson (Mauville) first, then Flannery, Roxanne, Brawly/Norman etc. Note: Totem Vulpix Alola on Route118 beaten with Beartic Superpower. Only 1 Master Ball left.
+- [12:00, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: ABOMASNOW:58 FURRET:61 VANILLUXE:57 BEARTIC:63 PILOSWINE:65 GLACEON:62. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [12:02, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [12:02, 8 badges, MauvilleCity_Gym] [12:02] Wattson rematch won (1/4 leaders). Got basement key (Wattson's Favor quest, New Mauville, optional). Next Flannery (Lavaridge).
+- [12:05, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: GLACEON:63 FURRET:62 VANILLUXE:58 BEARTIC:64 PILOSWINE:66 ABOMASNOW:58. Theirs: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [12:07, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [12:08, 8 badges, LavaridgeTown_Gym_1F] [12:10, 8 badges, Lavaridge] Flannery rematch won (2/4 leaders, auto). Wattson and Flannery done. Next: pick two more leader rematches for Victory Road.
+- [12:13, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: GLACEON:63 FURRET:62 VANILLUXE:59 BEARTIC:64 PILOSWINE:67 ABOMASNOW:59. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [12:17, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [12:17, 8 badges, PetalburgCity_Gym] [12:15, 8 badges, Petalburg] Norman rematch won (3/4 leaders, auto). Next: Roxanne (Rustboro) for the 4th rematch, then Victory Road.
+- [12:20, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: VANILLUXE:59 FURRET:63 GLACEON:63 BEARTIC:65 PILOSWINE:68 ABOMASNOW:59. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [12:25, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [12:26, 8 badges, RustboroCity_Gym] [12:27, 8 badges, Rustboro] Roxanne rematch won: all 4 leader rematches done (Wattson, Flannery, Norman, Roxanne). Victory Road open. Next: heal, stock Revives/Full Restores at League Mart, then Victory Road -> Ever Grande -> League.
+- [12:34, 8 badges, MossdeepCity_Mart] [12:35, 8 badges, MossdeepCity_Mart] Bought 10 Revive, 10 Ultra Ball, TM97 Blizzard (Furret, replaced Slam), TM71 Ice Beam (Abomasnow, replaced Ice Punch). Money ~251k. Next: Victory Road -> Ever Grande League.
+- [12:44, 8 badges, EverGrandeCity_PokemonCenter_1F] [12:45, 8 badges, Ever Grande City] Victory Road cleared (Wally boss auto-won). Healed at EGC Center. Next: Pokemon League (Sidney, Phoebe, Glacia, Drake, Wallace). Team ~L61-69. Note Vanilluxe Ice Beam PP shows 0 after use.
+- [12:45, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).

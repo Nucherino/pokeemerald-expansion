@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 01:10
+# Agent reports, Dec 26 01:25
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -78,7 +78,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:19 PetalburgCity_WallysHouse**: Correction to my last ui report: "Aaa" in the START menu is the player's name (the Trainer Card entry), so that label is fine. The real issue is small: the menu has no icons and the SELECT QUESTS hint is a separate box that is easy to miss. Only the unlabeled quest hint needs a clearer place.
 - **6:25 FortreeCity_Gym**: Party screen (START > POKéMON): the cards are clear, but the main-menu entry "Aaa" (the Trainer Card) is named after the player's name, so it is not obvious what it opens. Also the Pokémon cards show no held item or status icons at a glance, and the prompt "Choose a POKéMON." appears even when you only want to look. Change: label the entry "TRAINER" (or "CARD") and show an item/status icon on each card.
 
-## Lost, and asked for help (21)
+## Lost, and asked for help (22)
 
 ### ice-average-0-all54 (8 badges, playing)
 - **0:49 Route104_MrBrineysHouse**: Quest log says the next gym is BRAWLY in Dewford Town, but the road there says it needs a field move; Mr. Briney's house on Route 104 is empty. How does the story get me to Dewford at this point?
@@ -89,6 +89,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:22 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern (after diving from Route 128) the only way forward is a submarine blocking the north side of a small water pocket; I can't get past it. What should I do to reach Archie / Kyogre?
 - **8:55 SootopolisCity_PokemonCenter_1F**: In Sootopolis City the Gym entrance is blocked by Archie standing at (31,33), and the quest says to dive on Route 126 and find Wallace in the Cave of Origin; go() finds no path to the Cave of Origin from here.
 - **10:36 EverGrandeCity**: Victory Road is closed: the League wants three Hoenn legendary Pokémon faced first. Where are they and how do I find them in this hack?
+- **11:24 Underwater_MarineCave**: Marine cave underwater on Route 125 is a dead-end pocket with no legendary visible; where is the third legendary (rain/Kyogre) for the Victory Road gate?
 
 ### ice-average-1-all54 (8 badges, playing)
 - **2:15 SlateportCity_SternsShipyard_1F**: Captain Stern went off somewhere after Dock asked me to deliver the Devon Goods; I don't know where he is in Slateport.
