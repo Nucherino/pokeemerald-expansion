@@ -1,10 +1,10 @@
-# Agent reports, Dec 26 13:19
+# Agent reports, Dec 26 13:23
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (5)
 
-### grass-average-0-r3x54 (8 badges, playing)
+### grass-average-0-r3x54 (8 badges, done)
 - **9:44 Route131**: While travelling to Route 131 (Lilycove -> Route 131 trip), the game printed "Venusaur has Mega Evolved into Mega Venusaur!" 14 times in a row. Venusaur was already holding its Venusaurite and it looks like the message repeated on each battle/step instead of once. Mega form is still active afterwards; only the repeated text is wrong.
 - **10:05 SealedChamber_InnerRoom**: SealedChamber_InnerRoom: interacting with the back wall (after Dig, facing UP at 10,5) shows garbled text "ÊÉëàì ÂçÛÌà +ÀÉßçëÎわ ßÀàì ÂçÛÌà ëÌßÉÂÀéìÒわ" (mixed Latin/Japanese-looking glyphs, not readable). Then "It sounded as if a door opened somewhere far away." The message should be readable (or the ruin script should render properly).
 - **10:49 IslandCave**: IslandCave: the sign in front of the inner wall (8,20 area, the wall north of 8,21) shows garbled symbols instead of text ("àìÀご ÂßçàÌ ..."). Same garbled-sign problem as the Desert Ruins sign. Pressed UP then A from (8,21).
@@ -15,7 +15,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (11)
 
-### grass-average-0-r3x54 (8 badges, playing)
+### grass-average-0-r3x54 (8 badges, done)
 - **1:54 MauvilleCity**: Wally's trainer battle at the Mauville Gym door: his Sinistcha (Lv21, Grass/Ghost) uses Calm Mind, then Hex hits for ~60-70 and one-shots a full-HP Bayleef, Budew and Skiddo. Mach Punch does nothing to it (Ghost, Fighting shows 'doesn't affect'). Grass-only team, Gloom's Acid is the only real damage; the whole team lost. Feels like a wall for a mono-grass team with no counter; Hex's damage seems doubled by the Calm Mind boosts.
 - **2:00 MauvilleCity**: Wally's Sinistcha (Grass/Ghost, L21) at Mauville gate: it Calm Minds once, then Hex one-shots Skiddo (65 HP), Breloom (70 HP) and nearly kills Bayleef. For a grass-only team almost nothing hits it well (Normal and Fighting are immune to Ghost, grass moves resisted), so the whole party was swept by one Pokémon. Lost to Wally; team whited out.
 - **4:51 MauvilleCity_PokemonCenter_1F**: Rival May on Route 119 (after Weather Institute) fields Bug/Flying and Bug/Poison Pokemon (Ninjask L26, Ledian, Beedrill, Whirlipede L28) that beat a full L35-39 grass team on auto; grass-only team has almost no good answer, and TM99 Overheat / TM06 Rock Tomb say "not compatible" with Meganium and Gogoat. Monotype grass runs need more bug/flying counters (or a warning) before this rival.
@@ -34,15 +34,16 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (25)
+## Reviews (26)
 
-### grass-average-0-r3x54 (8 badges, playing)
+### grass-average-0-r3x54 (8 badges, done)
 - **2:54 MauvilleCity_Gym**: 6/10 for the Mauville stretch: a grass-only team has real trouble with Wally's Sinistcha (Grass/Ghost, Calm Mind then Hex and Giga Drain), since every grass move is resisted or immune and only the Fighting and Normal moves avoid the wall. Winning took a sacrificed Gloom, a Roselia, and Skiddo/Breloom at the end, so the team felt stretched rather than powerful. Wattson's gym was fine: the door traps were fun, and his Electric team is a good match for grass. The Ghost-type trainer wall with no answer in our type made this the most frustrating part so far.
 - **4:01 LavaridgeTown_Gym_1F**: 6/10. The Mauville-to-Lavaridge stretch is fun in bursts: Wally, Wattson and Flannery all felt like real fights, and the grass team (Gloom, Meganium, Roselia, Breloom, Gogoat) looks good and feels powerful when the type match-ups line up. It drags when the sun-boosted fire team keeps one-shotting 90+ HP Pokémon: Torkoal's Lava Plume under harsh sunlight took out a full-HP Gloom in one hit, and the grass team has almost no neutral answer to Fire besides Moonblast/Acid. Team-wide Exp Share levelled everyone well, so the grind was never a chore. Confusing: the Gym leader's sun and the White Herb reset were not signposted, and I could not tell why Flannery's team was so much stronger than its levels. Overall the monotype constraint makes boss fights tense in a good way, but the gap between type-resisted and neutral moves is large enough that a single bad matchup decides a battle.
 - **4:10 PetalburgCity_WallysHouse**: 8/10. Badge 5 (Balance, Norman) felt like a good story beat: Dad's gym, the 'stubborn grass' line, and the Wally thank-you with Surf felt warm and earned. The Gym is a simple normal-type fight (Spinda, Vigoroth, Kecleon, Linoone, Slaking) and the grass team, levelled to 35+, cleared it in one auto pass with only Gloom and Breloom fainting, so the team feels powerful against normal bosses. It dragged a little after the Flannery loss: sun-boosted Torkoal and the long walk back through Petalburg trainers before the Gym. Confusing: flying put me inside the Gym without the leader in view, and the trainers there were not labelled, so I had to ask for NORMAN by name. Overall fun and readable; story checkpoints (Wally, Surf HM) are clear.
 - **5:26 FortreeCity_PokemonCenter_1F**: 8/10: Winona's gym was a real test for a grass-only team, since Flying hits us 2x and Air Slash one-shot Gogoat. The gauntlet of 5 trainers before her with no heal in between made the Center run-backs long. Steven's Devon Scope gating the gym was a nice story moment. The monotype limit makes Flying and Fire gyms the hard part, but the team felt strong enough once leveled.
 - **8:37 MossdeepCity_Gym**: 6/10. The Mossdeep twins double battle was the hardest fight of this run: Psychic on both sides, Confuse Ray chains and Lunatone's Calm Mind took five tries, and the win felt more like attrition than skill. Grass/Ground moves like Earthquake and Take Down carried well, and the Exp Share spread levels across the team. The team felt only half-powerful against bosses this strong, since Grass has few answers to Psychic and Confuse Ray keeps stalling the attackers. Route 120's Serperior guardian is next, and the trip there is clear.
 - **9:51 SootopolisCity_PokemonCenter_1F**: 8/10 for this stretch: the Sky Pillar, Wallace's storm story and Juan's gym felt like a real climax, and Monotype Grass with Mega Venusaur and Meganium carried the fights easily. The Route 131 trip was a long string of trivial trainer fights, and the repeated Mega Evolved message glitch was jarring. Juan's gym was a fair fight: his six-Pokémon Water team took 13 turns and cost Venusaur, but Grass moves hit everything. The League's new three-legendary requirement is a welcome twist, but the path to it (Cave of Origin again, four gym-leader rematches) was not spelled out clearly.
+- **14:03 LittlerootTown_BrendansHouse_2F**: 6/10. Going by the run notes and the final state, the game holds together from the Badges through the Elite Four to the Champion and Hall of Fame, and a grass-only team (8 Badges, Mega Venusaur with Earthquake and Power Whip) really did carry most of the way. The best part was the Elite Four: Mega Venusaur's Thick Fat and Earthquake handled Glacia's ice team, and Meganium with Full Restore and Solar Beam chipped through Drake's dragons. The worst part was Wallace: his Milotic and Gyarados (Water types) swept five of my six Pokémon, and I only won by using Full Restores mid-battle, so the Champion fight felt like a wall compared with the rest of the run. A monotype grass team has few answers to Water and Flying, and a Champion fight that forces that much healing and re-tries reads more as a balance problem than a test of skill. My team felt powerful against the Elite Four but only just held against Wallace. Note that this review comes from the run's notes and state, not from my own play of each fight.
 
 ### grass-average-1-r3x54 (8 badges, done)
 - **0:29 RustboroCity_Gym**: 8/10: Stone Badge in hand after a smooth opening. The monotype grass rule is fun: Budew, Lotad and Oddish appear early on Route 102 and the Pokémon Center and Marts are close together. The early trainers are easy, so the first hour can feel like a walk, but Roxanne was a fair fight with a Lv14 Treecko. I still have to plan around fire and flying bosses ahead.
@@ -69,7 +70,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (12)
 
-### grass-average-0-r3x54 (8 badges, playing)
+### grass-average-0-r3x54 (8 badges, done)
 - **4:01 LavaridgeTown_Gym_1F**: Party screen (START > POKéMON, then the grid of six). It reads well: type tags, level, HP numbers and FNT badges are clear. Hard to read: the thin blue bar under each Pokémon is the EXP bar but nothing labels it, and the HP bar has no 'HP' label, so a new player can mistake it. Also the held item (Poison Barb, Big Mushroom) is in small text next to the HP bar. Change: label HP and EXP (a tiny 'HP'/'EXP' tag), and show the held item with its icon. The START menu also remembers the last cursor spot (it opened on OPTION), which makes it easy to press OPTION by accident; I'd have it open on POKéMON or DEX.
 - **5:26 FortreeCity_Gym**: The go/battle report lists only the first foe in a double battle and does not say which of my Pokémon are fainted until the end; a per-turn HP line for both sides would make mid-battle switching clearer.
 - **8:37 MossdeepCity_Gym**: I did not open the battle FIGHT screen with keys this time: the battle ran through the battle tool, so I could not inspect the move screen. The battle report text is clear, but it does not say whether a move is super-effective or not effective, and it shows the foe's HP only as 'about N%'. Suggest the move list show type effectiveness and PP as well as the foe's HP as a number or bar.
@@ -89,7 +90,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Lost, and asked for help (11)
 
-### grass-average-0-r3x54 (8 badges, playing)
+### grass-average-0-r3x54 (8 badges, done)
 - **2:13 MauvilleCity_PokemonCenter_1F**: Wally blocks the Mauville gym: his Grass/Ghost Sinistcha one-shots my grass team; how do I beat Wattson's gym as an all-grass team?
 - **7:24 Route124**: Mossdeep Gym (Tate and Liza, Psychic) is too hard for my all-Grass team (lost 3 times; Psychic hits 2x). Where is good land grass to level up to about 55, and do I need a Ghost/other answer?
 - **7:36 FortreeCity_Mart**: Where are wild Pokemon around level 45-50 to train grass team before Mossdeep twins gym (Tate and Liza, Psychic); Route 119 wild is only Lv42.

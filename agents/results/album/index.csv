@@ -1,0 +1,401 @@
+sheet,number,run,picture,map,played,label
+front-01.png,1,grass-average-0-r3x54,0001.png,Route101,0:00,CHIKORITA against a wild ZIGZAGOON
+front-01.png,2,grass-average-0-r3x54,0033.png,Route103,0:05,"CHIKORITA against MAY_ROUTE_103_TREECKO, VENIPEDE"
+front-01.png,3,grass-average-0-r3x54,0086.png,Route102,0:07,"CHIKORITA against CALVIN_1, POOCHYENA"
+front-01.png,4,grass-average-0-r3x54,0088.png,Route102,0:08,"CHIKORITA against RICK, WURMPLE"
+front-01.png,5,grass-average-0-r3x54,0090.png,Route102,0:09,"CHIKORITA against ALLEN, TAILLOW"
+front-01.png,6,grass-average-0-r3x54,0093.png,Route102,0:09,"CHIKORITA against TIANA, SHROOMISH"
+front-01.png,7,grass-average-0-r3x54,0165.png,Route104,0:12,"CHIKORITA against BILLY, SEEDOT"
+front-01.png,8,grass-average-0-r3x54,0168.png,Route104,0:13,"CHIKORITA against DARIAN, MAGIKARP"
+front-01.png,9,grass-average-0-r3x54,0169.png,Route104,0:14,CHIKORITA against a wild BUDEW
+front-01.png,10,grass-average-0-r3x54,0173.png,Route104,0:15,CHIKORITA against a wild ODDISH
+front-01.png,11,grass-average-0-r3x54,0175.png,Route104,0:15,CHIKORITA against a wild DROWZEE
+front-01.png,12,grass-average-0-r3x54,0177.png,Route102,0:18,CHIKORITA against a wild RALTS
+front-01.png,13,grass-average-0-r3x54,0219.png,PetalburgWoods,0:22,"ODDISH against JAMES_1, NINCADA"
+front-01.png,14,grass-average-0-r3x54,0227.png,RustboroCity_Gym,0:26,"ODDISH against JOSH, GEODUDE"
+front-01.png,15,grass-average-0-r3x54,0231.png,RustboroCity_Gym,0:27,"ODDISH against TOMMY, DWEBBLE"
+front-01.png,16,grass-average-0-r3x54,0241.png,RustboroCity_Gym,0:29,"ODDISH against ROXANNE_1, ARCHEN"
+front-01.png,17,grass-average-0-r3x54,0242.png,RustboroCity_Gym,0:30,"CHIKORITA against ROXANNE_1, NOSEPASS"
+front-01.png,18,grass-average-0-r3x54,0272.png,Route116,0:32,"ODDISH against JOEY, MACHOP"
+front-01.png,19,grass-average-0-r3x54,0284.png,Route116,0:35,"ODDISH against JANICE, MARILL"
+front-01.png,20,grass-average-0-r3x54,0288.png,Route116,0:36,"ODDISH against SARAH, LOTAD"
+front-02.png,1,grass-average-0-r3x54,0297.png,RusturfTunnel,0:39,ODDISH against a wild KLINK
+front-02.png,2,grass-average-0-r3x54,0317.png,RusturfTunnel,0:40,ODDISH against a wild WHISMUR
+front-02.png,3,grass-average-0-r3x54,0382.png,RustboroCity,0:46,"ODDISH against MAY_RUSTBORO_TREECKO, LEDYBA"
+front-02.png,4,grass-average-0-r3x54,0428.png,DewfordTown_Gym,0:55,"ODDISH against LAURA, MIENFOO"
+front-02.png,5,grass-average-0-r3x54,0431.png,DewfordTown_Gym,0:56,"ODDISH against LILITH, CRABRAWLER"
+front-02.png,6,grass-average-0-r3x54,0434.png,DewfordTown_Gym,0:58,"ODDISH against JOCELYN, MEDITITE"
+front-02.png,7,grass-average-0-r3x54,0436.png,DewfordTown_Gym,0:58,"ODDISH against CRISTIAN, MAKUHITA"
+front-02.png,8,grass-average-0-r3x54,0444.png,DewfordTown_Gym,1:00,"ODDISH against BRAWLY_1, SCRAGGY"
+front-02.png,9,grass-average-0-r3x54,0445.png,DewfordTown_Gym,1:00,"ODDISH against BRAWLY_1, CROAGUNK"
+front-02.png,10,grass-average-0-r3x54,0460.png,Route106,1:04,"ODDISH against NED, TENTACOOL"
+front-02.png,11,grass-average-0-r3x54,0466.png,GraniteCave_1F,1:06,ODDISH against a wild ZUBAT
+front-02.png,12,grass-average-0-r3x54,0467.png,GraniteCave_1F,1:08,ODDISH against a wild SNIVY
+front-02.png,13,grass-average-0-r3x54,0471.png,GraniteCave_B1F,1:09,SHROOMISH against a wild ABRA
+front-02.png,14,grass-average-0-r3x54,0498.png,Route109,1:12,"SHROOMISH against HUEY, WINGULL"
+front-02.png,15,grass-average-0-r3x54,0505.png,Route109,1:15,"BAYLEEF against LOLA_1, AZURILL"
+front-02.png,16,grass-average-0-r3x54,0534.png,SlateportCity_OceanicMuseum_2F,1:17,"BAYLEEF against GRUNT_MUSEUM_1, CARVANHA"
+front-02.png,17,grass-average-0-r3x54,0602.png,Route110,1:19,"BAYLEEF against ISABEL_1, PLUSLE"
+front-02.png,18,grass-average-0-r3x54,0603.png,Route110,1:20,"BAYLEEF against ISABEL_1, MINUN"
+front-02.png,19,grass-average-0-r3x54,0608.png,Route110,1:23,"GLOOM against TIMMY, ARON"
+front-02.png,20,grass-average-0-r3x54,0609.png,Route110,1:23,"GLOOM against TIMMY, ELECTRIKE"
+front-03.png,1,grass-average-0-r3x54,0614.png,Route110,1:24,"GLOOM against MAY_ROUTE_110_TREECKO, BEEDRILL"
+front-03.png,2,grass-average-0-r3x54,0632.png,Route110,1:31,GLOOM against a wild DIGLETT_ALOLA
+front-03.png,3,grass-average-0-r3x54,0633.png,Route110,1:32,GLOOM against a wild GULPIN
+front-03.png,4,grass-average-0-r3x54,0634.png,Route110,1:32,BAYLEEF against a wild SERVINE
+front-03.png,5,grass-average-0-r3x54,0635.png,Route110,1:36,BAYLEEF against a wild IMPIDIMP
+front-03.png,6,grass-average-0-r3x54,0636.png,Route110,1:37,BAYLEEF against a wild STEENEE
+front-03.png,7,grass-average-0-r3x54,0637.png,Route110,1:39,BUDEW against a wild SKIDDO
+front-03.png,8,grass-average-0-r3x54,0650.png,Route110,1:45,"BUDEW against ALYSSA, MAGNEMITE"
+front-03.png,9,grass-average-0-r3x54,0653.png,Route110,1:46,"BUDEW against DALE, WAILMER"
+front-03.png,10,grass-average-0-r3x54,0655.png,Route110,1:48,"BUDEW against EDWIN_1, LOMBRE"
+front-03.png,11,grass-average-0-r3x54,0656.png,Route110,1:48,"BUDEW against EDWIN_1, NUZLEAF"
+front-03.png,12,grass-average-0-r3x54,0660.png,Route110,1:49,"BUDEW against JOSEPH, VOLTORB"
+front-03.png,13,grass-average-0-r3x54,0680.png,MauvilleCity,1:52,"BUDEW against WALLY_MAUVILLE, SINISTCHA_UNREMARKABLE"
+front-03.png,14,grass-average-0-r3x54,0684.png,Route110,1:54,BUDEW against a wild DARUMAKA
+front-03.png,15,grass-average-0-r3x54,0685.png,Route110,1:55,GLOOM against a wild FOONGUS
+front-03.png,16,grass-average-0-r3x54,0686.png,Route110,1:56,GLOOM against a wild APPLIN
+front-03.png,17,grass-average-0-r3x54,0689.png,Route110,2:03,GLOOM against a wild MINCCINO
+front-03.png,18,grass-average-0-r3x54,0690.png,Route110,2:06,BAYLEEF against a wild FOMANTIS
+front-03.png,19,grass-average-0-r3x54,0705.png,Route110,2:21,GLOOM against a wild KECLEON
+front-03.png,20,grass-average-0-r3x54,0709.png,MauvilleCity,2:42,"BAYLEEF against WALLY_MAUVILLE, ROSERADE"
+front-04.png,1,grass-average-0-r3x54,0730.png,MauvilleCity_Gym,2:44,"GLOOM against BEN, LINOONE"
+front-04.png,2,grass-average-0-r3x54,0744.png,MauvilleCity_Gym,2:51,"GLOOM against WATTSON_1, CHINCHOU"
+front-04.png,3,grass-average-0-r3x54,0745.png,MauvilleCity_Gym,2:51,"GLOOM against WATTSON_1, EMOLGA"
+front-04.png,4,grass-average-0-r3x54,0746.png,MauvilleCity_Gym,2:52,"SKIDDO against WATTSON_1, MANECTRIC"
+front-04.png,5,grass-average-0-r3x54,0772.png,Route111,2:55,"GLOOM against CELINA, ROSELIA"
+front-04.png,6,grass-average-0-r3x54,0774.png,Route111,2:55,"GLOOM against TYRON, SANDSHREW"
+front-04.png,7,grass-average-0-r3x54,0777.png,Route111,2:56,"GLOOM against HAYDEN, NUMEL"
+front-04.png,8,grass-average-0-r3x54,0802.png,FieryPath,3:00,GLOOM against a wild TORKOAL
+front-04.png,9,grass-average-0-r3x54,0804.png,FieryPath,3:01,SKIDDO against a wild LUNATONE
+front-04.png,10,grass-average-0-r3x54,0805.png,FieryPath,3:02,BAYLEEF against a wild DOLLIV
+front-04.png,11,grass-average-0-r3x54,0811.png,Route112,3:06,"GLOOM against BRYANT, SLUGMA"
+front-04.png,12,grass-average-0-r3x54,0823.png,Route113,3:08,"GLOOM against LUNG, KOFFING"
+front-04.png,13,grass-average-0-r3x54,0824.png,Route113,3:09,"GLOOM against LUNG, NINJASK"
+front-04.png,14,grass-average-0-r3x54,0826.png,Route113,3:10,"GLOOM against LAWRENCE, BALTOY"
+front-04.png,15,grass-average-0-r3x54,0828.png,Route113,3:10,"GLOOM against JAYLEN, TRAPINCH"
+front-04.png,16,grass-average-0-r3x54,0834.png,Route113,3:12,"GLOOM against TORI_AND_TIA, SPINDA"
+front-04.png,17,grass-average-0-r3x54,0851.png,Route114,3:15,"GLOOM against NOLAN, BARBOACH"
+front-04.png,18,grass-average-0-r3x54,0854.png,Route114,3:15,"GLOOM against CLAUDE, GOLDEEN"
+front-04.png,19,grass-average-0-r3x54,0896.png,MeteorFalls_1F_1R,3:22,GLOOM against a wild SILICOBRA
+front-04.png,20,grass-average-0-r3x54,0897.png,MeteorFalls_1F_1R,3:22,GLOOM against a wild CUFANT
+front-05.png,1,grass-average-0-r3x54,0920.png,MtChimney,3:34,"GLOOM against TABITHA_MT_CHIMNEY, GOLBAT"
+front-05.png,2,grass-average-0-r3x54,0921.png,MtChimney,3:35,"GLOOM against TABITHA_MT_CHIMNEY, MIGHTYENA"
+front-05.png,3,grass-average-0-r3x54,0951.png,MtChimney,3:40,"GLOOM against MAXIE_MT_CHIMNEY, CAMERUPT"
+front-05.png,4,grass-average-0-r3x54,0969.png,JaggedPass,3:45,"GLOOM against DIANA_1, SWABLU"
+front-05.png,5,grass-average-0-r3x54,0984.png,LavaridgeTown_Gym_B1F,3:48,"GLOOM against JACE, PONYTA"
+front-05.png,6,grass-average-0-r3x54,0996.png,LavaridgeTown_Gym_1F,3:52,"GLOOM against FLANNERY_1, MAGBY"
+front-05.png,7,grass-average-0-r3x54,0997.png,LavaridgeTown_Gym_1F,3:52,"GLOOM against FLANNERY_1, VULPIX"
+front-05.png,8,grass-average-0-r3x54,1034.png,PetalburgCity_Gym,4:02,"GLOOM against RANDALL, SWELLOW"
+front-05.png,9,grass-average-0-r3x54,1038.png,PetalburgCity_Gym,4:03,"GLOOM against ALEXIA, WIGGLYTUFF"
+front-05.png,10,grass-average-0-r3x54,1043.png,PetalburgCity_Gym,4:04,"GLOOM against JODY, ZANGOOSE"
+front-05.png,11,grass-average-0-r3x54,1056.png,PetalburgCity_Gym,4:06,"GLOOM against NORMAN_1, SLAKING"
+front-05.png,12,grass-average-0-r3x54,1125.png,Route119,4:15,"GLOOM against TAYLOR, DUSTOX"
+front-05.png,13,grass-average-0-r3x54,1126.png,Route119,4:17,"GOGOAT against TAYLOR, CASCOON"
+front-05.png,14,grass-average-0-r3x54,1129.png,Route119,4:20,"BRELOOM against DONALD, BEAUTIFLY"
+front-05.png,15,grass-average-0-r3x54,1130.png,Route119,4:21,"GOGOAT against DONALD, SILCOON"
+front-05.png,16,grass-average-0-r3x54,1134.png,Route119,4:22,"ROSELIA against CATHERINE_1, GLOOM"
+front-05.png,17,grass-average-0-r3x54,1140.png,Route119,4:25,"ROSELIA against JACKSON_1, BRELOOM"
+front-05.png,18,grass-average-0-r3x54,1150.png,Route119,4:28,"GLOOM against HUGH, TROPIUS"
+front-05.png,19,grass-average-0-r3x54,1160.png,Route119,4:33,"GLOOM against GREG, VOLBEAT"
+front-05.png,20,grass-average-0-r3x54,1161.png,Route119,4:33,"GLOOM against GREG, ILLUMISE"
+front-06.png,1,grass-average-0-r3x54,1162.png,Route119,4:38,GLOOM against a wild PELIPPER
+front-06.png,2,grass-average-0-r3x54,1164.png,Route119,4:41,"GLOOM against BRENT, SURSKIT"
+front-06.png,3,grass-average-0-r3x54,1179.png,Route119_WeatherInstitute_2F,4:44,"GLOOM against SHELLY_WEATHER_INSTITUTE, GRIMER"
+front-06.png,4,grass-average-0-r3x54,1180.png,Route119_WeatherInstitute_2F,4:47,"GLOOM against SHELLY_WEATHER_INSTITUTE, SHARPEDO"
+front-06.png,5,grass-average-0-r3x54,1207.png,Route119,4:54,"MEGANIUM against MAY_ROUTE_119_TREECKO, WHIRLIPEDE"
+front-06.png,6,grass-average-0-r3x54,1208.png,Route119,4:55,"MEGANIUM against MAY_ROUTE_119_TREECKO, LEDIAN"
+front-06.png,7,grass-average-0-r3x54,1232.png,Route120,4:58,GLOOM against a wild ABSOL
+front-06.png,8,grass-average-0-r3x54,1233.png,Route120,4:59,GLOOM against a wild VOLTORB_HISUI
+front-06.png,9,grass-average-0-r3x54,1260.png,Route120,5:03,ROSELIA against a wild FLORAGATO
+front-06.png,10,grass-average-0-r3x54,1269.png,FortreeCity_Gym,5:05,"ROSELIA against HUMBERTO, SKARMORY"
+front-06.png,11,grass-average-0-r3x54,1272.png,FortreeCity_Gym,5:08,"GOGOAT against JARED, DODRIO"
+front-06.png,12,grass-average-0-r3x54,1277.png,FortreeCity_Gym,5:15,"GLOOM against FLINT, XATU"
+front-06.png,13,grass-average-0-r3x54,1306.png,Route120,5:26,"GOGOAT against COLIN, NATU"
+front-06.png,14,grass-average-0-r3x54,1312.png,Route120,5:29,"GOGOAT against ANGELICA, CASTFORM_RAINY"
+front-06.png,15,grass-average-0-r3x54,1316.png,Route120,5:31,"GLOOM against JENNIFER, SABLEYE"
+front-06.png,16,grass-average-0-r3x54,1321.png,Route120,5:32,"GLOOM against CHIP, SANDSLASH"
+front-06.png,17,grass-average-0-r3x54,1333.png,Route121,5:36,"GLOOM against TAMMY, DUSKULL"
+front-06.png,18,grass-average-0-r3x54,1334.png,Route121,5:36,"GLOOM against TAMMY, SHUPPET"
+front-06.png,19,grass-average-0-r3x54,1338.png,Route121,5:38,"GLOOM against JESSICA_1, SEVIPER"
+front-06.png,20,grass-average-0-r3x54,1350.png,Route121,5:42,"GLOOM against MARCEL, SHIFTRY"
+front-07.png,1,grass-average-0-r3x54,1352.png,Route121,5:43,"GLOOM against VANESSA, PIKACHU"
+front-07.png,2,grass-average-0-r3x54,1355.png,Route121,5:43,"GLOOM against CRISTIN_1, LOUDRED"
+front-07.png,3,grass-average-0-r3x54,1356.png,Route121,5:43,"GLOOM against CRISTIN_1, VIGOROTH"
+front-07.png,4,grass-average-0-r3x54,1362.png,Route121,5:45,GLOOM against a wild TOXEL
+front-07.png,5,grass-average-0-r3x54,1365.png,Route122,5:46,GLOOM against a wild DHELMISE
+front-07.png,6,grass-average-0-r3x54,1374.png,MtPyre_Exterior,5:51,BRELOOM against a wild TOEDSCRUEL
+front-07.png,7,grass-average-0-r3x54,1448.png,MagmaHideout_4F,6:09,"MEGANIUM against TABITHA_MAGMA_HIDEOUT, WEEZING"
+front-07.png,8,grass-average-0-r3x54,1449.png,MagmaHideout_4F,6:10,"MEGANIUM against TABITHA_MAGMA_HIDEOUT, CACTURNE"
+front-07.png,9,grass-average-0-r3x54,1450.png,MagmaHideout_2F_1R,6:12,BRELOOM against a wild CHARCADET
+front-07.png,10,grass-average-0-r3x54,1472.png,MagmaHideout_4F,6:22,"GLOOM against MAXIE_MAGMA_HIDEOUT, CROBAT"
+front-07.png,11,grass-average-0-r3x54,1543.png,AquaHideout_B2F,6:33,"GOGOAT against MATT, MUK"
+front-07.png,12,grass-average-0-r3x54,1555.png,Route124,6:45,"GOGOAT against DECLAN, GYARADOS"
+front-07.png,13,grass-average-0-r3x54,1577.png,MossdeepCity_Gym,6:49,"GOGOAT against PRESTON, GALLADE"
+front-07.png,14,grass-average-0-r3x54,1580.png,MossdeepCity_Gym,6:50,"GOGOAT against CLIFFORD, BRONZONG"
+front-07.png,15,grass-average-0-r3x54,1582.png,MossdeepCity_Gym,6:53,"GOGOAT against MACEY, SIGILYPH"
+front-07.png,16,grass-average-0-r3x54,1584.png,MossdeepCity_Gym,6:56,"BRELOOM against NICHOLAS, SLOWKING"
+front-07.png,17,grass-average-0-r3x54,1588.png,MossdeepCity_Gym,6:58,"GOGOAT against VIRGIL, GARDEVOIR"
+front-07.png,18,grass-average-0-r3x54,1592.png,MossdeepCity_Gym,7:01,"GOGOAT against HANNAH, ESPEON"
+front-07.png,19,grass-average-0-r3x54,1602.png,MossdeepCity_Gym,7:09,"GOGOAT against TATE_AND_LIZA_1, CLAYDOL"
+front-07.png,20,grass-average-0-r3x54,1603.png,MossdeepCity_Gym,7:12,"BRELOOM against TATE_AND_LIZA_1, GRUMPIG"
+front-08.png,1,grass-average-0-r3x54,1653.png,Route119,7:30,ROSELIA against a wild RILLABOOM
+front-08.png,2,grass-average-0-r3x54,1655.png,Route119,7:32,MEGANIUM against a wild SHIINOTIC
+front-08.png,3,grass-average-0-r3x54,1671.png,Route119,7:37,MEGANIUM against a wild JUMPLUFF
+front-08.png,4,grass-average-0-r3x54,1695.png,Route119,7:42,MEGANIUM against a wild VENUSAUR
+front-08.png,5,grass-average-0-r3x54,1723.png,Route117,7:47,"DHELMISE against DYLAN_1, DODUO"
+front-08.png,6,grass-average-0-r3x54,1736.png,Route117,7:51,"DHELMISE against LYDIA_1, SKITTY"
+front-08.png,7,grass-average-0-r3x54,1740.png,Route117,7:52,DHELMISE against a wild PETILIL
+front-08.png,8,grass-average-0-r3x54,1741.png,Route117,7:52,DHELMISE against a wild QUAGSIRE
+front-08.png,9,grass-average-0-r3x54,1742.png,Route117,7:55,DHELMISE against a wild POLTCHAGEIST_COUNTERFEIT
+front-08.png,10,grass-average-0-r3x54,1743.png,Route119,8:01,DHELMISE against a wild KRABBY
+front-08.png,11,grass-average-0-r3x54,1745.png,Route119,8:04,RILLABOOM against a wild TORTERRA
+front-08.png,12,grass-average-0-r3x54,1746.png,Route119,8:06,GOGOAT against a wild EXEGGUTOR_ALOLA
+front-08.png,13,grass-average-0-r3x54,1749.png,Route119,8:09,"MEGANIUM against CHRIS, FEEBAS"
+front-08.png,14,grass-average-0-r3x54,1750.png,Route119,8:11,MEGANIUM against a wild GLIGAR
+front-08.png,15,grass-average-0-r3x54,1752.png,MossdeepCity_Gym,8:17,"MEGANIUM against TATE_AND_LIZA_1, SOLROCK"
+front-08.png,16,grass-average-0-r3x54,1838.png,Route127,8:47,"MEGANIUM against HENRY, TENTACRUEL"
+front-08.png,17,grass-average-0-r3x54,1848.png,Route127,8:49,"MEGANIUM against KOJI_1, MACHOKE"
+front-08.png,18,grass-average-0-r3x54,1858.png,Route128,8:53,"MEGANIUM against KATELYN_1, STARYU"
+front-08.png,19,grass-average-0-r3x54,1863.png,Route128,8:54,"MEGANIUM against CARLEE, SEAKING"
+front-08.png,20,grass-average-0-r3x54,1882.png,SeafloorCavern_Room1,8:56,MEGANIUM against a wild AMOONGUSS
+front-09.png,1,grass-average-0-r3x54,1885.png,SeafloorCavern_Room1,8:58,MEGANIUM against a wild TANGELA
+front-09.png,2,grass-average-0-r3x54,1893.png,SeafloorCavern_Room5,9:00,MEGANIUM against a wild SHIELDON
+front-09.png,3,grass-average-0-r3x54,1915.png,SeafloorCavern_Room3,9:09,"VENUSAUR_MEGA against SHELLY_SEAFLOOR_CAVERN, WHISCASH"
+front-09.png,4,grass-average-0-r3x54,2002.png,Route126,9:22,"MEGANIUM against SIENNA, LUVDISC"
+front-09.png,5,grass-average-0-r3x54,2069.png,Route120,9:31,VENUSAUR against a wild SERPERIOR
+front-09.png,6,grass-average-0-r3x54,2080.png,Route129,9:34,"VENUSAUR against REED, SPHEAL"
+front-09.png,7,grass-average-0-r3x54,2102.png,Route131,9:43,"VENUSAUR against RELI_AND_IAN, AZUMARILL"
+front-09.png,8,grass-average-0-r3x54,2161.png,SootopolisCity_Gym_1F,9:47,"VENUSAUR against JUAN_1, LANTURN"
+front-09.png,9,grass-average-0-r3x54,2162.png,SootopolisCity_Gym_1F,9:47,"VENUSAUR_MEGA against JUAN_1, GOREBYSS"
+front-09.png,10,grass-average-0-r3x54,2163.png,SootopolisCity_Gym_1F,9:47,"VENUSAUR_MEGA against JUAN_1, MANTINE"
+front-09.png,11,grass-average-0-r3x54,2164.png,SootopolisCity_Gym_1F,9:48,"VENUSAUR_MEGA against JUAN_1, WALREIN"
+front-09.png,12,grass-average-0-r3x54,2165.png,SootopolisCity_Gym_1F,9:49,"VENUSAUR_MEGA against JUAN_1, KINGDRA"
+front-09.png,13,grass-average-0-r3x54,2194.png,CaveOfOrigin_1F,9:56,"VENUSAUR_MEGA against GRUNT_SPOT_12, HUNTAIL"
+front-09.png,14,grass-average-0-r3x54,2230.png,DesertRuins,10:16,"GOGOAT against GRUNT_SPOT_4, HOUNDOOM"
+front-09.png,15,grass-average-0-r3x54,2234.png,CaveOfOrigin_B1F,10:25,RILLABOOM against a wild VIRIZION
+front-09.png,16,grass-average-0-r3x54,2248.png,MarineCave_Entrance,10:33,"MEGANIUM against GRUNT_SPOT_7, CRAWDAUNT"
+front-09.png,17,grass-average-0-r3x54,2275.png,IslandCave,10:51,MEGANIUM against a wild TAPU_BULU
+front-09.png,18,grass-average-0-r3x54,2279.png,AncientTomb,10:52,"MEGANIUM against GRUNT_SPOT_5, RHYDON"
+front-09.png,19,grass-average-0-r3x54,2282.png,AncientTomb,10:58,"GOGOAT against GRUNT_SPOT_6, MAGMORTAR"
+front-09.png,20,grass-average-0-r3x54,2283.png,AncientTomb,11:01,RILLABOOM against a wild CELEBI
+front-10.png,1,grass-average-0-r3x54,2290.png,SootopolisCity_Gym_1F,11:06,"GLOOM against JUAN_5, POLITOED"
+front-10.png,2,grass-average-0-r3x54,2307.png,FortreeCity_Gym,11:16,"RILLABOOM against WINONA_5, NOCTOWL"
+front-10.png,3,grass-average-0-r3x54,2308.png,FortreeCity_Gym,11:18,"GLOOM against WINONA_5, CHATOT"
+front-10.png,4,grass-average-0-r3x54,2312.png,RustboroCity_Gym,11:22,"RILLABOOM against ROXANNE_5, GIGALITH"
+front-10.png,5,grass-average-0-r3x54,2313.png,RustboroCity_Gym,11:22,"RILLABOOM against ROXANNE_5, ARCHEOPS"
+front-10.png,6,grass-average-0-r3x54,2314.png,RustboroCity_Gym,11:23,"MEGANIUM against ROXANNE_5, AERODACTYL"
+front-10.png,7,grass-average-0-r3x54,2315.png,RustboroCity_Gym,11:24,"GOGOAT against ROXANNE_5, OMASTAR"
+front-10.png,8,grass-average-0-r3x54,2316.png,RustboroCity_Gym,11:25,"GOGOAT against ROXANNE_5, KABUTOPS"
+front-10.png,9,grass-average-0-r3x54,2317.png,RustboroCity_Gym,11:25,"GOGOAT against ROXANNE_5, PROBOPASS"
+front-10.png,10,grass-average-0-r3x54,2323.png,DewfordTown_Gym,11:28,"RILLABOOM against BRAWLY_5, SCRAFTY"
+front-10.png,11,grass-average-0-r3x54,2324.png,DewfordTown_Gym,11:28,"RILLABOOM against BRAWLY_5, TOXICROAK"
+front-10.png,12,grass-average-0-r3x54,2325.png,DewfordTown_Gym,11:29,"DHELMISE against BRAWLY_5, MACHAMP"
+front-10.png,13,grass-average-0-r3x54,2326.png,DewfordTown_Gym,11:29,"GLOOM against BRAWLY_5, HITMONLEE"
+front-10.png,14,grass-average-0-r3x54,2327.png,DewfordTown_Gym,11:30,"GLOOM against BRAWLY_5, HITMONTOP"
+front-10.png,15,grass-average-0-r3x54,2328.png,DewfordTown_Gym,11:30,"GLOOM against BRAWLY_5, HARIYAMA"
+front-10.png,16,grass-average-0-r3x54,2340.png,LavaridgeTown_Gym_1F,11:36,"RILLABOOM against FLANNERY_5, TURTONATOR"
+front-10.png,17,grass-average-0-r3x54,2341.png,LavaridgeTown_Gym_1F,11:36,"GOGOAT against FLANNERY_5, ARCANINE"
+front-10.png,18,grass-average-0-r3x54,2342.png,LavaridgeTown_Gym_1F,11:37,"DHELMISE against FLANNERY_5, MAGCARGO"
+front-10.png,19,grass-average-0-r3x54,2353.png,VictoryRoad_1F,11:41,"RILLABOOM against ALBERT, MAGNETON"
+front-10.png,20,grass-average-0-r3x54,2354.png,VictoryRoad_1F,11:43,MEGANIUM against a wild BASTIODON
+front-11.png,1,grass-average-0-r3x54,2355.png,VictoryRoad_1F,11:44,VENUSAUR against a wild TREVENANT
+front-11.png,2,grass-average-0-r3x54,2357.png,VictoryRoad_1F,11:45,VENUSAUR against a wild DECIDUEYE_HISUI
+front-11.png,3,grass-average-0-r3x54,2368.png,VictoryRoad_1F,11:46,"VENUSAUR against WALLY_VR_1, SAWSBUCK_SPRING"
+front-11.png,4,grass-average-0-r3x54,2394.png,VictoryRoad_1F,11:52,"GOGOAT against WALLY_VR_1, GOGOAT"
+front-11.png,5,grass-average-0-r3x54,2410.png,VictoryRoad_1F,12:00,"RILLABOOM against WALLY_VR_1, ARBOLIVA"
+front-11.png,6,grass-average-0-r3x54,2411.png,VictoryRoad_1F,12:04,"VENUSAUR_MEGA against WALLY_VR_1, GOURGEIST_AVERAGE"
+front-11.png,7,grass-average-0-r3x54,2419.png,VictoryRoad_B1F,12:09,"RILLABOOM against SAMUEL, MAWILE"
+front-11.png,8,grass-average-0-r3x54,2420.png,VictoryRoad_B1F,12:09,"MEGANIUM against SAMUEL, KADABRA"
+front-11.png,9,grass-average-0-r3x54,2421.png,VictoryRoad_B1F,12:10,MEGANIUM against a wild GRAVELER
+front-11.png,10,grass-average-0-r3x54,2422.png,VictoryRoad_B1F,12:11,MEGANIUM against a wild LEAFEON
+front-11.png,11,grass-average-0-r3x54,2424.png,VictoryRoad_1F,12:11,MEGANIUM against a wild CHESNAUGHT
+front-11.png,12,grass-average-0-r3x54,2425.png,VictoryRoad_1F,12:14,MEGANIUM against a wild LAIRON
+front-11.png,13,grass-average-0-r3x54,2431.png,VictoryRoad_B2F,12:16,"MEGANIUM against JULIE, NINETALES"
+front-11.png,14,grass-average-0-r3x54,2434.png,VictoryRoad_B2F,12:19,"TREVENANT against FELIX, MEDICHAM"
+front-11.png,15,grass-average-0-r3x54,2446.png,VictoryRoad_1F,12:28,VENUSAUR against a wild LURANTIS
+front-11.png,16,grass-average-0-r3x54,2456.png,EverGrandeCity,12:33,"VENUSAUR against MAY_EVER_GRANDE, GOLISOPOD"
+front-11.png,17,grass-average-0-r3x54,2457.png,EverGrandeCity,12:36,"DHELMISE against MAY_EVER_GRANDE, ARIADOS"
+front-11.png,18,grass-average-0-r3x54,2466.png,EverGrandeCity,12:47,"VENUSAUR_MEGA against MAY_EVER_GRANDE, SCOLIPEDE"
+front-11.png,19,grass-average-0-r3x54,2467.png,EverGrandeCity,12:48,"VENUSAUR_MEGA against MAY_EVER_GRANDE, SCOLIPEDE_MEGA"
+front-11.png,20,grass-average-0-r3x54,2501.png,VictoryRoad_B2F,12:55,"GLOOM against VITO, ELECTRODE"
+front-12.png,1,grass-average-0-r3x54,2505.png,VictoryRoad_B2F,12:56,TREVENANT against a wild DECIDUEYE
+front-12.png,2,grass-average-0-r3x54,2510.png,VictoryRoad_B1F,13:00,TREVENANT against a wild WEEPINBELL
+front-12.png,3,grass-average-0-r3x54,2512.png,VictoryRoad_B1F,13:01,"VENUSAUR_MEGA against MICHELLE, LUDICOLO"
+front-12.png,4,grass-average-0-r3x54,2537.png,EverGrandeCity_SidneysRoom,13:12,"GOGOAT against SIDNEY, ABSOL_MEGA"
+front-12.png,5,grass-average-0-r3x54,2552.png,EverGrandeCity_PhoebesRoom,13:13,"VENUSAUR against PHOEBE, DUSCLOPS"
+front-12.png,6,grass-average-0-r3x54,2553.png,EverGrandeCity_PhoebesRoom,13:14,"VENUSAUR_MEGA against PHOEBE, DRIFBLIM"
+front-12.png,7,grass-average-0-r3x54,2554.png,EverGrandeCity_PhoebesRoom,13:16,"TREVENANT against PHOEBE, MISMAGIUS"
+front-12.png,8,grass-average-0-r3x54,2555.png,EverGrandeCity_PhoebesRoom,13:17,"GLOOM against PHOEBE, DUSKNOIR"
+front-12.png,9,grass-average-0-r3x54,2556.png,EverGrandeCity_PhoebesRoom,13:18,"GOGOAT against PHOEBE, BANETTE"
+front-12.png,10,grass-average-0-r3x54,2562.png,EverGrandeCity_PhoebesRoom,13:28,"GLOOM against PHOEBE, BANETTE_MEGA"
+front-12.png,11,grass-average-0-r3x54,2576.png,EverGrandeCity_GlaciasRoom,13:29,"VENUSAUR against GLACIA, BEARTIC"
+front-12.png,12,grass-average-0-r3x54,2577.png,EverGrandeCity_GlaciasRoom,13:30,"VENUSAUR_MEGA against GLACIA, DELIBIRD"
+front-12.png,13,grass-average-0-r3x54,2578.png,EverGrandeCity_GlaciasRoom,13:31,"GOGOAT against GLACIA, CLOYSTER"
+front-12.png,14,grass-average-0-r3x54,2579.png,EverGrandeCity_GlaciasRoom,13:33,"GLOOM against GLACIA, LAPRAS"
+front-12.png,15,grass-average-0-r3x54,2580.png,EverGrandeCity_GlaciasRoom,13:34,"DHELMISE against GLACIA, GLALIE"
+front-12.png,16,grass-average-0-r3x54,2581.png,EverGrandeCity_GlaciasRoom,13:34,"DHELMISE against GLACIA, GLALIE_MEGA"
+front-12.png,17,grass-average-0-r3x54,2595.png,EverGrandeCity_DrakesRoom,13:48,"VENUSAUR against DRAKE, SHELGON"
+front-12.png,18,grass-average-0-r3x54,2596.png,EverGrandeCity_DrakesRoom,13:49,"VENUSAUR_MEGA against DRAKE, DRAGONITE"
+front-12.png,19,grass-average-0-r3x54,2597.png,EverGrandeCity_DrakesRoom,13:50,"GOGOAT against DRAKE, ALTARIA"
+front-12.png,20,grass-average-0-r3x54,2598.png,EverGrandeCity_DrakesRoom,13:50,"GOGOAT against DRAKE, DRUDDIGON"
+front-13.png,1,grass-average-0-r3x54,2599.png,EverGrandeCity_DrakesRoom,13:51,"MEGANIUM against DRAKE, DRAGONAIR"
+front-13.png,2,grass-average-0-r3x54,2600.png,EverGrandeCity_DrakesRoom,13:52,"MEGANIUM against DRAKE, SALAMENCE"
+front-13.png,3,grass-average-0-r3x54,2601.png,EverGrandeCity_DrakesRoom,13:52,"MEGANIUM against DRAKE, SALAMENCE_MEGA"
+front-13.png,4,grass-average-0-r3x54,2623.png,EverGrandeCity_ChampionsRoom,13:55,"VENUSAUR against WALLACE, WAILORD"
+front-13.png,5,grass-average-0-r3x54,2624.png,EverGrandeCity_ChampionsRoom,13:58,"GOGOAT against WALLACE, MILOTIC"
+front-13.png,6,grass-average-0-r3x54,2625.png,EverGrandeCity_ChampionsRoom,14:01,"VENUSAUR_MEGA against WALLACE, GYARADOS_MEGA"
+front-13.png,7,grass-average-1-r3x54,0477.png,GraniteCave_B1F,1:00,ODDISH against a wild CUBONE
+front-13.png,8,grass-average-1-r3x54,0478.png,GraniteCave_B1F,1:01,ODDISH against a wild HOPPIP
+front-13.png,9,grass-average-1-r3x54,0508.png,GraniteCave_StevensRoom,1:04,ODDISH against a wild BOUNSWEET
+front-13.png,10,grass-average-1-r3x54,0510.png,GraniteCave_1F,1:06,ODDISH against a wild ESPURR
+front-13.png,11,grass-average-1-r3x54,0868.png,Route113,3:12,GLOOM against a wild LILEEP
+front-13.png,12,grass-average-1-r3x54,1054.png,Route111,3:49,TSAREENA against a wild CARNIVINE
+front-13.png,13,grass-average-1-r3x54,1099.png,Route116,3:58,TSAREENA against a wild EKANS
+front-13.png,14,grass-average-1-r3x54,1256.png,Route108,4:44,"GLOOM against TARA, HORSEA"
+front-13.png,15,grass-average-1-r3x54,1463.png,Route120,6:05,SCEPTILE against a wild SNEASEL
+front-13.png,16,grass-average-1-r3x54,1464.png,Route120,6:05,SCEPTILE against a wild HAWLUCHA
+front-13.png,17,grass-average-1-r3x54,1607.png,Route123,6:48,JUMPLUFF against a wild ROTOM_MOW
+front-13.png,18,grass-average-1-r3x54,1673.png,MagmaHideout_2F_1R,7:10,LUDICOLO against a wild MEGANIUM
+front-13.png,19,grass-average-1-r3x54,1886.png,MossdeepCity_SpaceCenter_2F,8:19,"LUDICOLO against MAXIE_MOSSDEEP, CAMERUPT_MEGA"
+front-13.png,20,grass-average-1-r3x54,1972.png,SeafloorCavern_Room1,8:45,LUDICOLO against a wild GOOMY
+front-14.png,1,grass-average-1-r3x54,1974.png,SeafloorCavern_Room1,8:47,LUDICOLO against a wild PUMPKABOO_AVERAGE
+front-14.png,2,grass-average-1-r3x54,2014.png,SeafloorCavern_Room9,9:01,"LUDICOLO against ARCHIE, SHARPEDO_MEGA"
+front-14.png,3,grass-average-1-r3x54,2109.png,CaveOfOrigin_1F,9:10,JUMPLUFF against a wild LILLIGANT_HISUI
+front-14.png,4,grass-average-1-r3x54,2248.png,SkyPillar_1F,9:45,JUMPLUFF against a wild CORSOLA_GALAR
+front-14.png,5,grass-average-1-r3x54,2256.png,Route131,9:48,JUMPLUFF against a wild SLOWPOKE
+front-14.png,6,grass-average-1-r3x54,2391.png,TerraCave_End,10:54,VENUSAUR against a wild OGERPON_TEAL
+front-14.png,7,grass-average-1-r3x54,2399.png,Route121,10:59,VENUSAUR against a wild EXEGGCUTE
+front-14.png,8,grass-average-1-r3x54,2424.png,MarineCave_End,11:17,SCEPTILE against a wild KARTANA
+front-14.png,9,grass-average-1-r3x54,2447.png,Route119,11:36,SCEPTILE against a wild ELGYEM
+front-14.png,10,grass-average-1-r3x54,2475.png,MauvilleCity_Gym,11:43,"SCEPTILE against WATTSON_5, RAICHU"
+front-14.png,11,grass-average-1-r3x54,2476.png,MauvilleCity_Gym,11:44,"SCEPTILE against WATTSON_5, AMPHAROS"
+front-14.png,12,grass-average-1-r3x54,2477.png,MauvilleCity_Gym,11:44,"SCEPTILE against WATTSON_5, ELECTIVIRE"
+front-14.png,13,grass-average-1-r3x54,2489.png,NewMauville_Inside,11:56,SCEPTILE against a wild SWADLOON
+front-14.png,14,grass-average-2-r3x54,0435.png,PetalburgWoods,0:53,THWACKEY against a wild SNUBBULL
+front-14.png,15,grass-average-2-r3x54,0447.png,PetalburgWoods,1:03,THWACKEY against a wild SLAKOTH
+front-14.png,16,grass-average-2-r3x54,0471.png,GraniteCave_B1F,1:56,THWACKEY against a wild ROLYCOLY
+front-14.png,17,grass-average-2-r3x54,0680.png,Route110,2:41,GLOOM against a wild SIZZLIPEDE
+front-14.png,18,grass-average-2-r3x54,0729.png,Route117,3:17,GLOOM against a wild MORELULL
+front-14.png,19,grass-average-2-r3x54,0731.png,Route117,3:20,GLOOM against a wild PHANTUMP
+front-14.png,20,grass-average-2-r3x54,0842.png,Route112,3:50,GLOOM against a wild BELLSPROUT
+front-15.png,1,grass-average-2-r3x54,0845.png,Route112,3:50,GLOOM against a wild COTTONEE
+front-15.png,2,grass-average-2-r3x54,1064.png,PetalburgCity_Gym,4:43,"GLOOM against MARY, DELCATTY"
+front-15.png,3,grass-average-2-r3x54,1097.png,Route104,5:20,GLOOM against a wild DIGLETT
+front-15.png,4,grass-average-2-r3x54,1203.png,Route119,6:06,RILLABOOM against a wild SCYTHER
+front-15.png,5,grass-average-2-r3x54,1440.png,MagmaHideout_1F,7:22,GOGOAT against a wild MEOWSCARADA
+front-15.png,6,grass-average-2-r3x54,1448.png,MagmaHideout_2F_1R,7:26,GOGOAT against a wild RHYHORN
+front-15.png,7,grass-average-2-r3x54,1459.png,MagmaHideout_1F,7:28,RILLABOOM against a wild MANKEY
+front-15.png,8,grass-average-2-r3x54,2191.png,Route113,11:07,GOGOAT against a wild CRADILY
+front-15.png,9,grass-average-2-r3x54,2298.png,DesertRuins,12:07,RILLABOOM against a wild WO_CHIEN
+back-01.png,1,grass-average-0-r3x54,0188.png,PetalburgWoods,0:20,ODDISH against a wild ODDISH
+back-01.png,2,grass-average-0-r3x54,0384.png,RustboroCity,0:48,"BAYLEEF against MAY_RUSTBORO_TREECKO, VENIPEDE"
+back-01.png,3,grass-average-0-r3x54,0446.png,DewfordTown_Gym,1:01,"SHROOMISH against BRAWLY_1, CROAGUNK"
+back-01.png,4,grass-average-0-r3x54,0620.png,Route110,1:27,"BUDEW against MAY_ROUTE_110_TREECKO, BEEDRILL"
+back-01.png,5,grass-average-0-r3x54,0681.png,MauvilleCity,1:52,"BRELOOM against WALLY_MAUVILLE, SINISTCHA_UNREMARKABLE"
+back-01.png,6,grass-average-0-r3x54,0682.png,MauvilleCity,1:53,"SKIDDO against WALLY_MAUVILLE, SINISTCHA_UNREMARKABLE"
+back-01.png,7,grass-average-0-r3x54,0708.png,MauvilleCity,2:41,"ROSELIA against WALLY_MAUVILLE, SINISTCHA_UNREMARKABLE"
+back-01.png,8,grass-average-0-r3x54,0950.png,MtChimney,3:38,"MEGANIUM against MAXIE_MT_CHIMNEY, GOLBAT"
+back-01.png,9,grass-average-0-r3x54,1005.png,LavaridgeTown_Gym_1F,4:00,"GOGOAT against FLANNERY_1, TORKOAL"
+back-01.png,10,grass-average-0-r3x54,1716.png,Route117,7:45,"DHELMISE against ANNA_AND_MEG_1, ZIGZAGOON"
+back-01.png,11,grass-average-0-r3x54,1913.png,SeafloorCavern_Room3,9:04,"VENUSAUR against SHELLY_SEAFLOOR_CAVERN, MUK"
+back-01.png,12,grass-average-0-r3x54,1914.png,SeafloorCavern_Room3,9:04,"VENUSAUR_MEGA against SHELLY_SEAFLOOR_CAVERN, MUK"
+back-01.png,13,grass-average-1-r3x54,0001.png,Route101,0:00,TREECKO against a wild ZIGZAGOON
+back-01.png,14,grass-average-1-r3x54,0276.png,Route116,0:32,"GROVYLE against KAREN_1, SHROOMISH"
+back-01.png,15,grass-average-1-r3x54,0455.png,DewfordTown_Gym,0:56,"LUDICOLO against BRAWLY_1, CROAGUNK"
+back-01.png,16,grass-average-1-r3x54,0529.png,Route109,1:12,"HOPPIP against HUEY, WINGULL"
+back-01.png,17,grass-average-1-r3x54,0540.png,Route109,1:15,"SKIPLOOM against CHANDLER, TENTACOOL"
+back-01.png,18,grass-average-1-r3x54,0645.png,Route110,1:24,"STEENEE against TIMMY, ARON"
+back-01.png,19,grass-average-1-r3x54,0731.png,MauvilleCity,2:44,"TSAREENA against WALLY_MAUVILLE, SKIDDO"
+back-01.png,20,grass-average-1-r3x54,0883.png,Route114,3:18,"JUMPLUFF against SHANE, SANDSHREW"
+back-02.png,1,grass-average-1-r3x54,1291.png,Route119_WeatherInstitute_2F,5:05,"SCEPTILE against SHELLY_WEATHER_INSTITUTE, MIGHTYENA"
+back-02.png,2,grass-average-1-r3x54,2533.png,VictoryRoad_B2F,12:32,"DECIDUEYE_HISUI against FELIX, MEDICHAM"
+back-02.png,3,grass-average-2-r3x54,0001.png,Route101,0:00,GROOKEY against a wild ZIGZAGOON
+back-02.png,4,grass-average-2-r3x54,0258.png,Route116,0:26,"THWACKEY against JOSE, WURMPLE"
+back-02.png,5,grass-average-2-r3x54,0721.png,Route117,3:13,"SERVINE against AISHA, MEDITITE"
+back-02.png,6,grass-average-2-r3x54,1098.png,PetalburgCity_Gym,5:28,"SERPERIOR against NORMAN_1, SLAKING"
+back-02.png,7,grass-average-2-r3x54,1477.png,MagmaHideout_1F,7:34,LURANTIS against a wild PONYTA
+back-02.png,8,grass-average-2-r3x54,2169.png,TerraCave_Entrance,10:56,"VIRIZION against GRUNT_SPOT_1, HOUNDOOM"
+evolve-01.png,1,grass-average-0-r3x54,0289.png,Route116,0:37,Congratulations! Your Chikorita evolved into Bayleef!
+evolve-01.png,2,grass-average-0-r3x54,0499.png,Route109,1:13,Congratulations! Your Oddish evolved into Gloom!
+evolve-01.png,3,grass-average-0-r3x54,0639.png,Route110,1:43,Congratulations! Your Shroomish evolved into Breloom!
+evolve-01.png,4,grass-average-0-r3x54,0707.png,Route110,2:34,Congratulations! Your Budew evolved into Roselia!
+evolve-01.png,5,grass-average-0-r3x54,0809.png,Route112,3:05,Congratulations! Your Bayleef evolved into Meganium!
+evolve-01.png,6,grass-average-0-r3x54,0998.png,LavaridgeTown_Gym_1F,3:56,Congratulations! Your Skiddo evolved into Gogoat!
+evolve-01.png,7,grass-average-1-r3x54,0273.png,Route116,0:30,Congratulations! Your Treecko evolved into Grovyle!
+evolve-01.png,8,grass-average-1-r3x54,0274.png,Route116,0:30,Congratulations! Your Lotad evolved into Lombre!
+evolve-01.png,9,grass-average-1-r3x54,0380.png,RustboroCity_Mart,0:42,Congratulations! Your Lombre evolved into Ludicolo!
+evolve-01.png,10,grass-average-1-r3x54,0536.png,Route109,1:14,Congratulations! Your Hoppip evolved into Skiploom!
+evolve-01.png,11,grass-average-1-r3x54,0541.png,Route109,1:16,Congratulations! Your Bounsweet evolved into Steenee!
+evolve-01.png,12,grass-average-1-r3x54,0728.png,Route110,2:33,Congratulations! Your Steenee evolved into Tsareena!
+evolve-01.png,13,grass-average-1-r3x54,0729.png,Route110,2:36,Congratulations! Your Skiploom evolved into Jumpluff!
+evolve-01.png,14,grass-average-1-r3x54,1215.png,Route119,4:29,Congratulations! Your Grovyle evolved into Sceptile!
+evolve-01.png,15,grass-average-2-r3x54,0256.png,Route116,0:26,Congratulations! Your Grookey evolved into Thwackey!
+evolve-01.png,16,grass-average-2-r3x54,1012.png,LavaridgeTown_Gym_B1F,4:33,Congratulations! Your Thwackey evolved into Rillaboom!
+evolve-01.png,17,grass-average-2-r3x54,1096.png,Route104,5:18,Congratulations! Your Servine evolved into Serperior!
+dex-01.png,1,grass-average-0-r3x54,0172.png,Route104,0:14,"The Pokédex page of a new catch, BUDEW"
+dex-01.png,2,grass-average-0-r3x54,0174.png,Route104,0:15,"The Pokédex page of a new catch, ODDISH"
+dex-01.png,3,grass-average-0-r3x54,0399.png,PetalburgWoods,0:52,"The Pokédex page of a new catch, SHROOMISH"
+dex-01.png,4,grass-average-0-r3x54,0638.png,Route110,1:39,"The Pokédex page of a new catch, SKIDDO"
+dex-01.png,5,grass-average-0-r3x54,0687.png,Route110,1:57,"The Pokédex page of a new catch, APPLIN"
+dex-01.png,6,grass-average-0-r3x54,0688.png,Route110,2:02,"The Pokédex page of a new catch, FOONGUS"
+dex-01.png,7,grass-average-0-r3x54,0704.png,Route110,2:19,"The Pokédex page of a new catch, FOMANTIS"
+dex-01.png,8,grass-average-0-r3x54,0706.png,Route110,2:23,"The Pokédex page of a new catch, SERVINE"
+dex-01.png,9,grass-average-0-r3x54,1234.png,Route120,4:59,"The Pokédex page of a new catch, VOLTORB_HISUI"
+dex-01.png,10,grass-average-0-r3x54,1649.png,Route124,7:27,"The Pokédex page of a new catch, DHELMISE"
+dex-01.png,11,grass-average-0-r3x54,1654.png,Route119,7:31,"The Pokédex page of a new catch, RILLABOOM"
+dex-01.png,12,grass-average-0-r3x54,1751.png,Route119,8:12,"The Pokédex page of a new catch, TROPIUS"
+dex-01.png,13,grass-average-0-r3x54,1884.png,SeafloorCavern_Room1,8:58,"The Pokédex page of a new catch, AMOONGUSS"
+dex-01.png,14,grass-average-0-r3x54,1886.png,SeafloorCavern_Room1,8:59,"The Pokédex page of a new catch, TANGELA"
+dex-01.png,15,grass-average-0-r3x54,2284.png,AncientTomb,11:01,"The Pokédex page of a new catch, CELEBI"
+dex-01.png,16,grass-average-0-r3x54,2356.png,VictoryRoad_1F,11:44,"The Pokédex page of a new catch, TREVENANT"
+dex-01.png,17,grass-average-0-r3x54,2423.png,VictoryRoad_B1F,12:11,"The Pokédex page of a new catch, LEAFEON"
+dex-01.png,18,grass-average-1-r3x54,0100.png,Route102,0:13,"The Pokédex page of a new catch, LOTAD"
+dex-01.png,19,grass-average-1-r3x54,0480.png,GraniteCave_B1F,1:02,"The Pokédex page of a new catch, HOPPIP"
+dex-01.png,20,grass-average-1-r3x54,0509.png,GraniteCave_StevensRoom,1:05,"The Pokédex page of a new catch, BOUNSWEET"
+dex-02.png,1,grass-average-1-r3x54,1056.png,Route111,3:50,"The Pokédex page of a new catch, CARNIVINE"
+dex-02.png,2,grass-average-1-r3x54,1466.png,Route120,6:07,"The Pokédex page of a new catch, EXEGGUTOR_ALOLA"
+dex-02.png,3,grass-average-1-r3x54,1560.png,Route121,6:38,"The Pokédex page of a new catch, POLITOED"
+dex-02.png,4,grass-average-1-r3x54,1722.png,MagmaHideout_1F,7:23,"The Pokédex page of a new catch, ROTOM_MOW"
+dex-02.png,5,grass-average-1-r3x54,1963.png,SeafloorCavern_Room1,8:43,"The Pokédex page of a new catch, VENUSAUR"
+dex-02.png,6,grass-average-1-r3x54,1969.png,SeafloorCavern_Room1,8:44,"The Pokédex page of a new catch, GOGOAT"
+dex-02.png,7,grass-average-1-r3x54,1996.png,SeafloorCavern_Room1,8:57,"The Pokédex page of a new catch, MEGANIUM"
+dex-02.png,8,grass-average-1-r3x54,2250.png,SkyPillar_1F,9:47,"The Pokédex page of a new catch, LILLIGANT_HISUI"
+dex-02.png,9,grass-average-1-r3x54,2400.png,Route121,11:01,"The Pokédex page of a new catch, EXEGGCUTE"
+dex-02.png,10,grass-average-1-r3x54,2425.png,MarineCave_End,11:17,"The Pokédex page of a new catch, KARTANA"
+dex-02.png,11,grass-average-1-r3x54,2490.png,NewMauville_Inside,11:57,"The Pokédex page of a new catch, SWADLOON"
+dex-02.png,12,grass-average-1-r3x54,2526.png,VictoryRoad_1F,12:27,"The Pokédex page of a new catch, DECIDUEYE_HISUI"
+dex-02.png,13,grass-average-2-r3x54,0446.png,PetalburgWoods,1:02,"The Pokédex page of a new catch, SEEDOT"
+dex-02.png,14,grass-average-2-r3x54,0682.png,Route110,2:51,"The Pokédex page of a new catch, STEENEE"
+dex-02.png,15,grass-average-2-r3x54,0730.png,Route117,3:19,"The Pokédex page of a new catch, MORELULL"
+dex-02.png,16,grass-average-2-r3x54,0732.png,Route117,3:20,"The Pokédex page of a new catch, PHANTUMP"
+dex-02.png,17,grass-average-2-r3x54,0844.png,Route112,3:50,"The Pokédex page of a new catch, BELLSPROUT"
+dex-02.png,18,grass-average-2-r3x54,0846.png,Route112,3:51,"The Pokédex page of a new catch, COTTONEE"
+dex-02.png,19,grass-average-2-r3x54,1346.png,Route120,6:53,"The Pokédex page of a new catch, LURANTIS"
+dex-02.png,20,grass-average-2-r3x54,2022.png,Route119,10:21,"The Pokédex page of a new catch, SHIINOTIC"
+dex-03.png,1,grass-average-2-r3x54,2156.png,CaveOfOrigin_B1F,10:49,"The Pokédex page of a new catch, VIRIZION"
+dex-03.png,2,grass-average-2-r3x54,2193.png,TerraCave_End,11:11,"The Pokédex page of a new catch, OGERPON_TEAL"
+boss-01.png,1,grass-average-0-r3x54,0240.png,RustboroCity_Gym,0:29,"ODDISH against ROXANNE_1, GEODUDE"
+boss-01.png,2,grass-average-0-r3x54,0949.png,MtChimney,3:37,"GLOOM against MAXIE_MT_CHIMNEY, MIGHTYENA"
+boss-01.png,3,grass-average-0-r3x54,1055.png,PetalburgCity_Gym,4:06,"GLOOM against NORMAN_1, SPINDA"
+boss-01.png,4,grass-average-0-r3x54,1201.png,Route119,4:48,"MEGANIUM against MAY_ROUTE_119_TREECKO, NINJASK"
+boss-01.png,5,grass-average-0-r3x54,1286.png,FortreeCity_Gym,5:20,"GOGOAT against WINONA_1, SWABLU"
+boss-01.png,6,grass-average-0-r3x54,1471.png,MagmaHideout_4F,6:21,"GOGOAT against MAXIE_MAGMA_HIDEOUT, MIGHTYENA"
+boss-01.png,7,grass-average-0-r3x54,1810.png,MossdeepCity_SpaceCenter_2F,8:41,"MEGANIUM against MAXIE_MOSSDEEP, MIGHTYENA"
+boss-01.png,8,grass-average-0-r3x54,1934.png,SeafloorCavern_Room9,9:13,"MEGANIUM against ARCHIE, MIGHTYENA"
+boss-01.png,9,grass-average-0-r3x54,2289.png,SootopolisCity_Gym_1F,11:04,"RILLABOOM against JUAN_5, LANTURN"
+boss-01.png,10,grass-average-0-r3x54,2300.png,MossdeepCity_Gym,11:10,"RILLABOOM against TATE_AND_LIZA_5, CLAYDOL"
+boss-01.png,11,grass-average-0-r3x54,2339.png,LavaridgeTown_Gym_1F,11:35,"RILLABOOM against FLANNERY_5, CAMERUPT"
+boss-01.png,12,grass-average-0-r3x54,2536.png,EverGrandeCity_SidneysRoom,13:09,"VENUSAUR against SIDNEY, MIGHTYENA"
+boss-01.png,13,grass-average-1-r3x54,0033.png,Route103,0:05,"TREECKO against MAY_ROUTE_103_TORCHIC, VENIPEDE"
+boss-01.png,14,grass-average-1-r3x54,0395.png,RustboroCity,0:43,"GROVYLE against MAY_RUSTBORO_TORCHIC, LEDYBA"
+boss-01.png,15,grass-average-1-r3x54,0651.png,Route110,1:25,"STEENEE against MAY_ROUTE_110_TORCHIC, BEEDRILL"
+boss-01.png,16,grass-average-1-r3x54,1312.png,Route119,5:06,"ROSELIA against MAY_ROUTE_119_TORCHIC, NINJASK"
+boss-01.png,17,grass-average-1-r3x54,2380.png,TerraCave_End,10:49,"VENUSAUR against MAXIE_TERRA_CAVE, MIGHTYENA"
+boss-01.png,18,grass-average-1-r3x54,2417.png,MarineCave_End,11:12,"SCEPTILE against ARCHIE_MARINE_CAVE, GRIMER"
+boss-01.png,19,grass-average-1-r3x54,2474.png,MauvilleCity_Gym,11:43,"SCEPTILE against WATTSON_5, LANTURN"
+boss-01.png,20,grass-average-2-r3x54,0033.png,Route103,0:05,"GROOKEY against MAY_ROUTE_103_MUDKIP, VENIPEDE"
+boss-02.png,1,grass-average-2-r3x54,0364.png,RustboroCity,0:36,"THWACKEY against MAY_RUSTBORO_MUDKIP, LEDYBA"
+boss-02.png,2,grass-average-2-r3x54,0623.png,Route110,2:09,"THWACKEY against MAY_ROUTE_110_MUDKIP, BEEDRILL"
+boss-02.png,3,grass-average-2-r3x54,1240.png,Route119,6:14,"SERPERIOR against MAY_ROUTE_119_MUDKIP, NINJASK"
+levelup-01.png,1,grass-average-0-r3x54,0034.png,Route103,0:05,The level-up box

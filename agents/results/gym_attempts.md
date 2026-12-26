@@ -24,9 +24,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | SIDNEY | 3 | 3 | 3.0 | 4.3 | 11.7 |
 | PHOEBE | 3 | 1 | 3.0 | 3.7 | 0.0 |
 | GLACIA | 3 | 1 | 2.3 | 5.3 | 0.0 |
+| DRAKE | 3 | 2 | 1.7 | 4.7 | 0.0 |
+| WALLACE | 3 | 2 | 1.3 | 0.3 | 0.0 |
 | WATTSON rematch | 2 | 1 | 1.5 | 5.5 | 0.0 |
-| DRAKE | 2 | 1 | 2.0 | 4.5 | 0.0 |
-| WALLACE | 2 | 1 | 1.5 | 0.0 | 0.0 |
 
 ## grass-average-0-r3x54
 
@@ -111,6 +111,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **GLACIA, try 2: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
   - VENUSAUR:68 GLOOM:73 DHELMISE:67 GOGOAT:72 MEGANIUM:74 TREVENANT:66
   - against BEARTIC:61 DELIBIRD:61 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68
+- **DRAKE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 1 min)
+  - VENUSAUR_MEGA:69 GLOOM:74 DHELMISE:68 GOGOAT:72 MEGANIUM:74 TREVENANT:67
+  - against SHELGON:64 ALTARIA:64 DRAGONAIR:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69
+- **WALLACE, try 1: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - VENUSAUR_MEGA:70 GLOOM:74 DHELMISE:68 GOGOAT:73 MEGANIUM:75 TREVENANT:67
+  - against WAILORD:68 TENTACRUEL:68 LUDICOLO:69 WHISCASH:70 MILOTIC:71 GYARADOS:74
 
 ## grass-average-1-r3x54
 
