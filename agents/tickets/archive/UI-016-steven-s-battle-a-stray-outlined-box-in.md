@@ -2,13 +2,13 @@
 id: UI-016
 team: ui
 title: Steven's battle: a stray outlined box in the party screen's empty slot
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 1
 found_by: ui lead
 evidence: agents/results/album54/normal/screen-02.png cell 9 (normal-average-0-all54, MossdeepCity_SpaceCenter_2F)
-tokens: 0
+tokens: 218807
 ---
 
 ## What

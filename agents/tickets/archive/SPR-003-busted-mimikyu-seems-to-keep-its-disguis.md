@@ -2,7 +2,7 @@
 id: SPR-003
 team: sprites
 title: Busted Mimikyu seems to keep its disguised picture in battle
-status: open
+status: done
 needs_owner: no
 size: normal
 seen: 1

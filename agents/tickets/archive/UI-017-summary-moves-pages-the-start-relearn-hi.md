@@ -2,7 +2,7 @@
 id: UI-017
 team: ui
 title: Summary, moves pages: the '(START) RELEARN' hint is washed out
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 2

@@ -2,7 +2,7 @@
 id: TXT-013
 team: text
 title: Next Step does not say what to do inside the Magma Hideout
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 1
