@@ -1,0 +1,1 @@
+- [0:50, 1 badges, RusturfTunnel] Rusturf Tunnel east exit is blocked by breakable rocks; quest says chase Team Aqua thief east along Route 116 to Verdanturf. What to do next?

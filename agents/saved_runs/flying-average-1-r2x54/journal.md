@@ -1,0 +1,22 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FLYING, starter GLIGAR:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Started: starter Gligar (Ground/Flying, counts as Flying). Beat rival MAY on Route 103 (Pikachu). Got Pokedex, DexNav, Exp Share, 5 Poke Balls. Next: see Dad Norman at Petalburg Gym, catch Flying types (Taillow, Wingull, Pidgey, Spearow, Zubat) on Routes 102-104.
+- [0:11, 0 badges, Route102] (auto) Caught: HOOTHOOT:6. Party: GLIGAR:11 HOOTHOOT:6.
+- [0:15, 0 badges, Route104] [0:15, Route104] Resumed run. Party: GLIGAR L12 (Ground/Flying), HOOTHOOT L7 (Ghost/Flying). 4 Poke Balls, EXP Share. Plan: beat Billy on Route 104, catch flyers, then Roxanne in Rustboro.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GLIGAR:15 HOOTHOOT:9. Theirs: ANORITH:9 DWEBBLE:9 NOSEPASS:14.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GLIGAR:16 HOOTHOOT:11.
+- [0:32, 1 badges, RustboroCity_Gym] [0:32, RustboroCity] BADGE 1 STONE (Roxanne) earned. Gligar L16 (TM05 Mud Shot is the key move: Ground beats Rock), Hoothoot L11 (Aerial Ace via TM03). Next: story trouble in Rustboro, then Dewford (Brawly). Remember to catch more Flying types.
+- [0:51, 1 badges, Route116] (auto) Caught: TAILLOW:14. Party: HOOTHOOT:15 GLIGAR:18 TAILLOW:14.
+- [0:53, 1 badges, Route116] (auto) Caught: HAWLUCHA:14. Party: HOOTHOOT:15 GLIGAR:19 TAILLOW:15 HAWLUCHA:14.
+- [0:56, 1 badges, RustboroCity] [0:56, 1 badge, Rustboro] Recovered Devon Parts from grunt in Rusturf Tunnel; rock blocks tunnel east (needs Rock Smash, badge 3). Got Letter and PokéNav. Caught TAILLOW L14 (Normal/Flying) and HAWLUCHA L14 (Fighting/Flying, wild on Route 116). Party: Gligar L19 (Poison Tail), Hoothoot L15, Taillow L15, Hawlucha L14. Next: Mr Briney to Dewford, Brawly.
+- [1:07, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HAWLUCHA:16 HOOTHOOT:17 TAILLOW:17 GLIGAR:20. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:08, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:08, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HAWLUCHA:18 HOOTHOOT:18 TAILLOW:18 GLIGAR:21.
+- [1:09, 2 badges, DewfordTown_Gym] [Dewford, 2 badges (Stone, Knuckle)] Beat Brawly with auto (Hawlucha low, fine). Party: Hawlucha L18, Hoothoot L18 (Aerial Ace, Air Slash), Taillow L18, Gligar L21 (Mud Shot for Rock/Electric). Got TM44 Bulk Up, Knuckle Badge. Briney ferries Rustboro->Dewford (talk to him in his house on Route 104). Letter for Steven still undelivered. Next: Mauville/Wally route, Rock Smash for Rusturf tunnel, catch more Flying types (Wingull on Route 104 / Peeko is Wingull with Briney).
+- [1:18, 2 badges, SlateportCity_SternsShipyard_1F] Resumed at Slateport, Stern's Shipyard 1F. 2 badges, Hawlucha L20, Hoothoot L19, Taillow L20, Gligar L22. Next story: deliver Devon Goods to Capt. Stern.
+- [1:21, 2 badges, SlateportCity_OceanicMuseum_2F] Devon Goods delivered (via Dock to Oceanic Museum, Stern was away; Parts handed over). Hoothoot evolved into NOCTOWL L20. Next: Wattson Gym in Mauville (badge 3).
+- [1:28, 2 badges, SlateportCity_PokemonCenter_1F] Beat rival MAY on Route 110 (Raichu Electric/Ice has Icy Wind+Thunderbolt, dangerous to flyers). Taillow evolved into SWELLOW. Got Dowsing Machine. Next: Wattson Gym, Mauville.
+- [1:39, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GLIGAR:27 NOCTOWL:24 SWELLOW:25 HAWLUCHA:25. Theirs: JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24.
+- [1:41, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:41, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GLIGAR:28 NOCTOWL:25 SWELLOW:26 HAWLUCHA:25.
+- [1:42, 3 badges, MauvilleCity_Gym] Badge 3 DYNAMO (Wattson) won in Mauville. Party: Gligar L27, Noctowl L24, Swellow L25, Hawlucha L25. Got TM41 Volt Switch. Next: Route 111/Fortree/ Lilycove etc; Badge 4 Flannery (Lavaridge) or Winona (Fortree) - check state.

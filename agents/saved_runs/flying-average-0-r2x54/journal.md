@@ -1,0 +1,23 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FLYING, starter ROOKIDEE:5. In Prof. Birch's lab in Littleroot.
+- [0:13, 0 badges, PetalburgCity_Gym] Took over at Petalburg Gym (Wally scene finished). Party is ROOKIDEE L10 only (FLYING), 5 Poke Balls, ¥3492, no potions. Plan: catch flying types on the way (Taillow/Wingull/Pidgey/Spearow/Zubat/Swablu), then Roxanne in Rustboro.
+- [0:22, 0 badges, Route104] (auto) Caught: MACHOP:9. Party: ROOKIDEE:13.
+- [0:22, 0 badges, Route104] (auto) Caught: TAILLOW:9. Party: ROOKIDEE:14 TAILLOW:9.
+- [0:25, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: HAWLUCHA:10. Party: ROOKIDEE:14 TAILLOW:9.
+- [0:26, 0 badges, Route104] (auto) Caught: HOOTHOOT:10. Party: ROOKIDEE:14 TAILLOW:10 HOOTHOOT:10.
+- [0:27, 0 badges, Route104] (auto) Caught: HOOTHOOT:10. Party: ROOKIDEE:14 TAILLOW:11 HOOTHOOT:10 HOOTHOOT:10.
+- [0:29, 0 badges, RustboroCity_Mart] [Rustboro] Healed, bought 5 Poke Balls + 4 Potions. Team: ROOKIDEE L15 (Peck/Power Trip/Hone Claws), TAILLOW L13 (Wing Attack learned, Peck forgotten), HOOTHOOT L10, HOOTHOOT L11. Heading to Roxanne (Rock). Flying moves are neutral vs Rock: expect a tough fight.
+- [0:34, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: HOOTHOOT:12 TAILLOW:13 ROOKIDEE:15 HOOTHOOT:12.
+- [0:45, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: ROOKIDEE:17 HOOTHOOT:14 TAILLOW:16 HOOTHOOT:14.
+- [0:48, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: ROOKIDEE:17 HOOTHOOT:14 TAILLOW:16 HOOTHOOT:14.
+- [0:49, 0 badges, RustboroCity_PokemonCenter_1F] [0:49, 0 badges, RustboroCity_PokemonCenter_1F] Lost to Tommy's Geodude again (Rock Polish+Rollout 2x flying weakness wipes team). Tommy sits in the Gym before Roxanne. Plan: train team to ~Lv20 on Route 104/116 wild, catch a non-flying-weakness helper if possible; use Power Trip/Thief/Confusion/Quick Attack vs rock, not Flying moves.
+- [0:51, 0 badges, Route104] (auto) Caught: HAWLUCHA:11. Party: CORVISQUIRE:18 HOOTHOOT:14 TAILLOW:16 HOOTHOOT:14 HAWLUCHA:11.
+- [0:58, 0 badges, Route104] (auto) Caught: WINGULL:11. Party: CORVISQUIRE:20 HOOTHOOT:16 TAILLOW:18 HOOTHOOT:16 HAWLUCHA:14 WINGULL:11.
+- [1:04, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CORVISQUIRE:20 HOOTHOOT:16 TAILLOW:18 HOOTHOOT:16 HAWLUCHA:15 WINGULL:12. Theirs: ANORITH:9 DWEBBLE:9 NOSEPASS:14.
+- [1:06, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:06, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CORVISQUIRE:20 HOOTHOOT:16 TAILLOW:18 HOOTHOOT:16 HAWLUCHA:15 WINGULL:13.
+- [1:06, 1 badges, RustboroCity_Gym] [1:0, 1 badge STONE, Rustboro] Beat Tommy (Geodude/Dwebble) and Roxanne (Anorith/Dwebble/Nosepass). Caught HAWLUCHA (Fighting/Flying, Aerial Ace) and WINGULL (Water Gun 4x vs rock). Party: CORVISQUIRE L20 (evolved from Rookidee), HOOTHOOT x2 L16, TAILLOW L18, HAWLUCHA L15, WINGULL L12. Next: Route 104/Petalburg road, Dewford/Mr Briney boat; Marc blocked until Cut.
+- [1:10, 1 badges, RustboroCity_DevonCorp_1F] [1:10, 1 badge, RustboroCity_DevonCorp_1F] Took over run. Team: CORVISQUIRE L20, HOOTHOOT x2 L16, TAILLOW L18, HAWLUCHA L15, WINGULL L13. Next story: chase Team Aqua thief east along Route 116.
+- [1:29, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: CORVISQUIRE:21 HOOTHOOT:18 TAILLOW:19 HOOTHOOT:18 HAWLUCHA:17 WINGULL:16. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:31, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:31, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: CORVISQUIRE:22 HOOTHOOT:18 TAILLOW:20 HOOTHOOT:18 HAWLUCHA:18 WINGULL:17.
+- [1:31, 2 badges, DewfordTown_Gym] [1:35, 2 badges, DewfordTown_Gym] Beat Brawly (Knuckle Badge) with auto. Got TM44 Bulk Up. Team: CORVISQUIRE L21, HOOTHOOT x2 L18, TAILLOW L19, HAWLUCHA L17, WINGULL L16. Next: Letter to Steven? Then Mt Chimney? Check state.

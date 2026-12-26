@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FLYING, starter STARLY:5. In Prof. Birch's lab in Littleroot.
+- [0:10, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: HOOTHOOT:4. Party: STARLY:8.
+- [0:14, 0 badges, PetalburgCity_Gym] Flying monotype run. Starter Starly (Normal/Flying, Lv11, knows Wing Attack). 5 Poké Balls, Pokédex, Exp Share. Beat May on Route 103. Lost once to wild Ghost/Flying Hoothoot (Normal moves immune) - avoid Hoothoot until a Flying-type attack is available. Wally caught a Hoothoot in the Petalburg tutorial (scripted). Next: Rustboro Gym (Roxanne). Catch flying-type wilds (Taillow, Wingull, Pidgey, Spearow etc.) on the way.
+- [0:19, 0 badges, PetalburgWoods] (auto) Caught: HAWLUCHA:9. Party: STARLY:13 HAWLUCHA:9.
+- [0:26, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: HAWLUCHA:11 STARAVIA:14.
+- [0:27, 0 badges, RustboroCity_PokemonCenter_1F] Rustboro: Gym sweep. Beat JOSH (Geodude 11). Lost to TOMMY (Geodude 10, Dwebble 10) - Rock resists Flying & Normal, so Wing Attack/Tackle weak here. Party Staravia L14, Hawlucha L11. Need more Flying/Fighting moves or levels before Roxanne. Plan: train on Route 104/Petalburg Woods, catch flyers.
+- [0:28, 0 badges, Route104] (auto) Caught: TAILLOW:10. Party: STARAVIA:15 HAWLUCHA:13 TAILLOW:10.
+- [0:31, 0 badges, Route104] (auto) Caught: HAWLUCHA:11. Party: STARAVIA:16 HAWLUCHA:13 TAILLOW:13 HOOTHOOT:11.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: STARAVIA:19 HAWLUCHA:15 TAILLOW:16 HOOTHOOT:14. Theirs: ANORITH:9 DWEBBLE:9 NOSEPASS:14.
+- [0:46, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:46, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: STARAVIA:19 HAWLUCHA:16 TAILLOW:16 HOOTHOOT:15.
+- [0:46, 1 badges, RustboroCity_Gym] Badge 1 STONE (Roxanne) won. Team: Staravia L19, Hawlucha L16 (Aerial Ace), Taillow L16, Hoothoot L15. Rock types resist Flying: Nosepass Rock Throw hits hard. Next: Route 104/Petalburg/Dewford route toward Dewford/Mauville gyms; Wally in Petalburg, Norman Petalburg gym next. Balls: ~11 Poke, 1 Great.
+- [1:07, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_MUDKIP: JOLTIK:11 RAICHU:13. Party: HOOTHOOT:16 HAWLUCHA:17 TAILLOW:17 STARAVIA:20.
+- [1:07, 1 badges, RustboroCity_PokemonCenter_1F] Lost to MAY (Rustboro, Route104 area rival) with Joltik L11 + Raichu L13 (Electric). Electric 2x vs all Flying types, and Raichu's Thunderbolt one-shot Staravia L20. Need Flying-types that resist/survive Electric, more levels (we're L16-20 vs L13 Raichu). Team: Hawlucha L17, Taillow L17, Hoothoot L16, Staravia L20. Holding DEVON_PARTS, LETTER, POKENAV. Next: Briney boat to Dewford (Brawly).
+- [1:17, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HOOTHOOT:18 HAWLUCHA:18 TAILLOW:18 STARAVIA:20. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HOOTHOOT:18 HAWLUCHA:18 TAILLOW:18 STARAVIA:21.
+- [1:18, 2 badges, DewfordTown_Gym] [Dewford] Badge 2 KNUCKLE (Brawly) won with Staravia L21 (Wing Attack). Hoothoot lost to Payback crit. Party: Staravia L21, Hawlucha L18, Taillow L18, Hoothoot L18. Next: Mauville (Wattson, Electric: flying types take 2x from Electric, so grind Hawlucha/Staravia and consider Rock Tomb/other coverage). Reviews filed (8/10).
+- [1:24, 2 badges, GraniteCave_B1F] (auto) Caught: COMBEE:17. Party: STARAVIA:22 HAWLUCHA:19 TAILLOW:19 HOOTHOOT:18 COMBEE:17.
+- [1:27, 2 badges, GraniteCave_1F] (auto) Caught: SKIPLOOM:18. Party: TAILLOW:20 HAWLUCHA:19 STARAVIA:22 HOOTHOOT:18 COMBEE:17 SKIPLOOM:18.

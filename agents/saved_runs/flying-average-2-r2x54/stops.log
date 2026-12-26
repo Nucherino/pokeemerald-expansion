@@ -1,0 +1,1 @@
+noway 3268 Route116 {'index': 0, 'local': 255, 'x': 47, 'y': 9, 'elevation': 3, 'facing': 2, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='Route116 95,10' target=('tile', 'Route116', (95, 10), '(95, 10) on Route116') party=[('STARAVIA', 48), ('HAWLUCHA', 51), ('TAILLOW', 44), ('HOOTHOOT', 46)]
