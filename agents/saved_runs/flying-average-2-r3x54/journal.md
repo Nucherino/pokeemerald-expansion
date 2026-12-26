@@ -66,3 +66,31 @@
 - [8:43, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: SWELLOW:60 NOCTOWL:62 PIDGEOT:57 STARAPTOR:62 NOIVERN:55 HAWLUCHA:57. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
 - [8:46, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
 - [8:47, 8 badges, MossdeepCity_PokemonCenter_1F] [8:46, 8 badges, MossdeepCity_Gym] Tate&Liza rematch won (leader rematches 2 of 4: Winona, Tate&Liza). Still to do: Wattson, Flannery, Norman, Juan, Roxanne, Brawly. Note: rematch text says 'come back tomorrow' and 'GYM LEADERS who vouch: 2, asks for four'. Next: Wattson in Mauville.
+- [8:58, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: HAWLUCHA:58 NOCTOWL:64 PIDGEOT:58 STARAPTOR:63 NOIVERN:57 SWELLOW:61. Theirs: GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:02, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:03, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: HAWLUCHA:58 NOCTOWL:64 PIDGEOT:59 STARAPTOR:64 NOIVERN:57 SWELLOW:61. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:07, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:08, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: HAWLUCHA:59 NOCTOWL:65 PIDGEOT:60 STARAPTOR:64 NOIVERN:57 SWELLOW:61. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:11, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:12, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: HAWLUCHA:60 NOCTOWL:66 PIDGEOT:60 STARAPTOR:65 NOIVERN:58 SWELLOW:62. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [9:16, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [9:17, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: HAWLUCHA:60 NOCTOWL:66 PIDGEOT:61 STARAPTOR:65 NOIVERN:59 SWELLOW:63. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:19, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:21, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: HAWLUCHA:61 NOCTOWL:67 PIDGEOT:61 STARAPTOR:66 NOIVERN:59 SWELLOW:63. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:23, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:23, 8 badges, DewfordTown_Gym] [9:23, 8 badges, DewfordTown_Gym] All 8 gym leader rematches done (Wattson, Flannery, Norman, Juan, Roxanne, Brawly this session; 8/8 vouches). Next: Victory Road in Ever Grande, then Pokemon League. Buy revives at League Mart. Team: Hawlucha L62, Noctowl L67, Pidgeot L62, Staraptor L66, Noivern L60, Swellow L64. Gold Bottle Cap obtained from Brawly.
+- [9:30, 8 badges, VictoryRoad_1F] (auto) Caught: DRIFBLIM:61. Party: PIDGEOT:63 NOCTOWL:68 HAWLUCHA:62 STARAPTOR:67 NOIVERN:60 SWELLOW:64.
+- [9:32, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:42, 8 badges, EverGrandeCity_PokemonCenter_1F] [9:45, 8 badges, Ever Grande City PC] Passed Victory Road; Hisuian Braviary KO'd (not caught). Bought 6 Revive + 5 Super Potion at Lavaridge Mart (Revive is ¥2000 there). Healed at Ever Grande PC. Next: League (Elite Four). Note: go("EVER GRANDE CITY") flew to Lavaridge once, then to Ever Grande.
+- [10:10, 8 badges, EverGrandeCity_PokemonLeague_1F] [10:12, 8 badges, League hall] Passed Victory Road (trainers cleared), beat rival MAY_EVER_GRANDE (auto), healed. Bought 4 more Revives (9 total). Team: Swellow 67, Noctowl 71, Pidgeot 66 (mega), Hawlucha 67, Staraptor 71, Noivern 65. Next: Elite Four behind the door in this hall. Balls: none left (all Great/Premier/Ultra thrown at Corviknight/Golbat/Swanna and missed) — buy Poke Balls at a Mart if needed.
+- [10:11, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: SWELLOW:67 NOCTOWL:71 PIDGEOT:66 HAWLUCHA:67 STARAPTOR:71 NOIVERN:65. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [10:13, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:14, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SWELLOW:67 NOCTOWL:72 PIDGEOT:66 HAWLUCHA:68 STARAPTOR:71 NOIVERN:66. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [10:18, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:18, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: SWELLOW:67 NOCTOWL:72 PIDGEOT:67 HAWLUCHA:68 STARAPTOR:72 NOIVERN:66. Theirs: BEARTIC:58 DELIBIRD:58 CLOYSTER:61 WALREIN:62 LAPRAS:62 GLALIE:65.
+- [10:21, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:21, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: SWELLOW:67 NOCTOWL:73 PIDGEOT:67 HAWLUCHA:69 STARAPTOR:72 NOIVERN:67. Theirs: DRAMPA:64 APPLETUN:64 DRAGONAIR:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71.
+- [10:25, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:25, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: SWELLOW:67 NOCTOWL:73 PIDGEOT:68 HAWLUCHA:70 STARAPTOR:73 NOIVERN:68. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71.
+- [10:29, 8 badges, EverGrandeCity_HallOfFame] Elite Four + Champion Wallace beaten with auto battles (Sidney, Phoebe, Glacia, Drake, Wallace). Hall of Fame reached; credits rolling. Team: Swellow 67, Noctowl 73, Pidgeot 68 (mega), Hawlucha 70, Staraptor 73, Noivern 68.
+- [10:30, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER. Champion reached in Hall of Fame (Elite Four: Sidney, Phoebe, Glacia, Drake, Champion Wallace all won with auto). Final team: Swellow 67, Noctowl 74, Pidgeot 68 (mega), Hawlucha 70, Staraptor 73, Noivern 68. Reviews filed.

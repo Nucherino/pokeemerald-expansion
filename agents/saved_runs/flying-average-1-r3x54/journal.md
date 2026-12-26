@@ -69,3 +69,12 @@
 - [7:46, 8 badges, LilycoveCity_PokemonCenter_1F] [Lilycove PC, 8 badges] Took over run, healed (Pidgeot was fainted). Legends faced 1/6 (Groudon/Kyogre/Rayquaza-type list unclear). Plan: catch 2 more legends: Registeel in ANCIENT TOMB on Route 120, Regirock Desert Ruins Route 111, Regice Island Cave Route 105. Then rematch 4 gym leaders (Roxanne, Brawly, Wattson, Flannery) -> Victory Road. Juan done.
 - [8:09, 8 badges, MarineCave_End] (auto) Caught: ARTICUNO:55. Party: PIDGEOT:57 HAWLUCHA:60 SWELLOW:59 GLIGAR:63 SKARMORY:57 NOCTOWL:61.
 - [8:17, 8 badges, Route118] (auto) Caught: SWANNA:59. Party: PIDGEOT:58 HAWLUCHA:60 SWELLOW:59 GLIGAR:63 SKARMORY:57 NOCTOWL:61.
+- [8:20, 8 badges, Route119] (auto) Caught: TROPIUS:59. Party: PIDGEOT:58 HAWLUCHA:61 SWELLOW:59 GLIGAR:63 SKARMORY:58 NOCTOWL:62.
+- [8:24, 8 badges, Route120] (auto) Caught: CRAMORANT:59. Party: PIDGEOT:58 HAWLUCHA:61 SWELLOW:59 GLIGAR:63 SKARMORY:58 NOCTOWL:62.
+- [8:38, 8 badges, TerraCave_End] [8:40, TerraCave_End] Maxie defeated (Terra Cave; Crobat, Claydol, Weezing, Numel, Mega Camerupt). Lost Hawlucha (fainted to Crobat Brave Bird). Next: heal, quest log legends (3rd legend), rematch gyms x4 for Victory Road.
+- [8:43, 8 badges, Route127] (auto) Caught: MANTINE:61. Party: PIDGEOT:59 HAWLUCHA:61 SWELLOW:60 GLIGAR:65 SKARMORY:58 NOCTOWL:63.
+- [8:53, 8 badges, TerraCave_End] [8:53, Terra Cave] Legends faced 3 (enough). Landorus Incarnate was wild in TerraCave_End: it fainted before I could catch it (my hit KO'd it; should weaken less / use ball first next time). Next: heal, rematch 4 gym leaders (Flannery Lavaridge, Wattson, Norman, Winona...) for VICTORY ROAD.
+- [8:55, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: PIDGEOT:60 HAWLUCHA:61 SWELLOW:61 GLIGAR:65 SKARMORY:59 NOCTOWL:63. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [8:58, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [8:59, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: PIDGEOT:60 HAWLUCHA:62 SWELLOW:61 GLIGAR:66 SKARMORY:59 NOCTOWL:64. Theirs: GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:03, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.

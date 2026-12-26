@@ -84,3 +84,11 @@
 - [8:09, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
 - [8:11, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: CORVIKNIGHT:63 NOCTOWL:60 NOIVERN:58 HAWLUCHA:60 PIDGEOT:57 TOGEKISS:59. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
 - [8:16, 8 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_5: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58. Party: CORVIKNIGHT:63 NOCTOWL:61 NOIVERN:59 HAWLUCHA:60 PIDGEOT:57 TOGEKISS:60.
+- [8:16, 8 badges, LavaridgeTown_PokemonCenter_1F] [8:16] Lost Flannery (Fire team: Rapidash, Camerupt, Arcanine, Magcargo, Turtonator, Torkoal). Fire hits Corviknight (steel) 2x. Next plan: try Winona in Fortree (Flying team), then Wattson/Juan. Need only 1 more leader vouch.
+- [8:17, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: CORVIKNIGHT:63 NOCTOWL:61 NOIVERN:59 HAWLUCHA:60 PIDGEOT:57 TOGEKISS:60. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [8:21, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [8:22, 8 badges, FortreeCity_PokemonCenter_1F] [8:21] Beat Winona (Dodrio/Skarmory/Tropius/Pelipper/Swellow/Altaria) with auto. Now 4 leader vouches. Remaining: legends 2 more of 3. Winona said take the vouch to mentor at TOTEM DEN (Route 118?).
+- [8:22, 8 badges, FortreeCity_PokemonCenter_1F] [8:22] Legends: 1 of 3 needed. Options: Regis in DESERT RUINS (Route 111), ISLAND CAVE (Route 105), ANCIENT TOMB (Route 120); storm caves; underwater ruins via DIVE on Route 134 open the ruins. Master Ball x2 available for capture. Going to Desert Ruins first.
+- [8:25, 8 badges, Route119] (auto) Caught: MANTINE:59. Party: CORVIKNIGHT:63 NOCTOWL:61 NOIVERN:59 HAWLUCHA:61 PIDGEOT:58 TOGEKISS:60.
+- [8:26, 8 badges, Route119_WeatherInstitute_2F] [8:26] Weather Institute scientist: heavy rain over Route 125; SURF there and DIVE at the dark water (storm cave). Caught Mantine (Water/Flying) into PC Box1.
+- [8:44, 8 badges, MarineCave_End] (auto) Caught: ARTICUNO:55. Party: PIDGEOT:59 NOCTOWL:63 NOIVERN:60 HAWLUCHA:62 TOGEKISS:61 CORVIKNIGHT:64.
