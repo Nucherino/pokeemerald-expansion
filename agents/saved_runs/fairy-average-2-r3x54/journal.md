@@ -63,3 +63,5 @@
 - [6:41, 6 badges, Route120] (auto) Caught: NINETALES_ALOLA:42. Party: GRANBULL:49 MIME_JR:45 GARDEVOIR:42 CLEFAIRY:48 DACHSBUN:45 KLEFKI:42.
 - [6:50, 6 badges, Route121] (auto) Caught: SPRITZEE:42. Party: GRANBULL:51 MIME_JR:46 GARDEVOIR:42 CLEFAIRY:49 DACHSBUN:46 KLEFKI:43.
 - [6:58, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:13, 6 badges, LavaridgeTown_PokemonCenter_1F] [7:1x, 6 badges, MagmaHideout] Beat Grunts + Tabitha + MAXIE (Maxie fight: Dachsbun/Gardevoir/Klefki fainted, won auto). Max Revive+Revive used on Granbull/Klefki mid-hideout. Next: Mt Chimney cable car, Jagged Pass, Mossdeep route; Badge 7 (Mind/Rain/Relic) is Mossdeep Gym.
+- [7:34, 6 badges, MossdeepCity_PokemonCenter_1F] [7:30ish, 6 badges, MossdeepCity] Beat Matt (Aqua hideout B2F, Lilycove cove). Sea to Mossdeep opened; swept Route124 trainers. Team: Granbull L53, Clefairy L51, Mime Jr L48, Gardevoir L45, Dachsbun L48, Klefki L45. Next: Mossdeep Gym (Badge 7, Psychic-type Tate&Liza / Mind badge), then Sootopolis / Magma hideout route.

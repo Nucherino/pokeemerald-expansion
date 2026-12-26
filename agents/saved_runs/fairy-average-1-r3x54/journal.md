@@ -58,3 +58,7 @@
 - [6:23, 6 badges, FortreeCity_Gym] [Fortree, 6 badges] Beat Winona (Feather Badge), got TM92 Brave Bird. Morgrem evolved into GRIMMSNARL (Assurance replaced by Spirit Break). Team: Clefairy L48, Granbull L47, Floette L43, Azumarill L49, Grimmsnarl L41+, Mime Jr L44. Next: Victory Road / Mt Pyre? check Next in state.
 - [6:53, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [7:11, 6 badges, Route120] (auto) Caught: COTTONEE:42. Party: CLEFAIRY:52 GRANBULL:52 FLOETTE_RED:47 AZUMARILL:53 GRIMMSNARL:45 MIME_JR:49.
+- [7:42, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: CLEFAIRY:55 GRANBULL:53 FLOETTE_RED:49 AZUMARILL:54 GRIMMSNARL:47 MIME_JR:51. Theirs: CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52.
+- [7:46, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:46, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: CLEFAIRY:55 GRANBULL:54 FLOETTE_RED:50 AZUMARILL:55 GRIMMSNARL:48 MIME_JR:52.
+- [7:56, 7 badges, MossdeepCity_PokemonCenter_1F] [7:56, 7 badges, MossdeepCity_StevensHouse] Team Magma stopped at Space Center (Maxie beaten, Steven joined as double battle). Got HM08 Dive from Steven. Party: Clefairy L56, Granbull L55, Floette L50, Azumarill L57, Grimmsnarl L49, Mime Jr L52. Next: continue story toward Ever Grande / Victory Road.
