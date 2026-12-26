@@ -10,7 +10,7 @@ import struct
 from pathlib import Path
 
 from .common import FLAG_IDS, ITEM_IDS, ITEM_NAMES, MAP_FOLDERS, TRAINER_IDS, TRAINER_NAMES
-from .maps import DYNAMIC, GYM_DOORS, LOCKED, SHUT, SKY_CRACKED, area, storm
+from .maps import DYNAMIC, GYM_DOORS, LOCKED, SHUT, SKY_CRACKED, STORM_NOW, area, storm
 from .pokemon import ReadsPokemon
 from .screen import TEXT_BYTES, ReadsScreen
 from .books import KeepsBooks
@@ -60,6 +60,10 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
         if bool(SKY_CRACKED) != (struct.unpack("<H", self.e.read(self.save1() + self.vars_at + 2 * 0xCA, 2))[0] >= 2):
             SKY_CRACKED[:] = [] if SKY_CRACKED else [True]
             area.cache_clear()
+        up = storm(self)
+        if STORM_NOW != [up]:
+            STORM_NOW[:] = [up]
+            area.cache_clear()
         # Sootopolis's old man stands before the Cave of Origin's door until Badge 8, then beside it (SetExpertAside): from
         # the Center or from afar the plan read him from the map file and found no way in (five runs, Dec 18).
         # He also stands aside once Steven has led you to the cave (FLAG_STEVEN_GUIDES_TO_CAVE_OF_ORIGIN): Bug stuck, Dec 20.
@@ -67,8 +71,15 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
         if ((31, 18) in soot.fixed) == aside:
             soot.fixed = soot.fixed - {(31, 18)} if aside else soot.fixed | {(31, 18)}
             soot.reached.clear()
+        closed: dict[str, set] = {}
         for folder, flag, tiles, *_ in SHUT:
-            road, shut = area(folder), set() if self.flag(FLAG_IDS[flag]) else tiles
+            if flag == "CAVE_OF_ORIGIN":  # VAR_SOOTOPOLIS_CITY_STATE 6: the old man is back before the door
+                opened = self.badges() >= 8 or struct.unpack("<H", self.e.read(self.save1() + self.vars_at + 2 * 0x5E, 2))[0] < 6
+            else:
+                opened = self.flag(FLAG_IDS[flag])
+            closed.setdefault(folder, set()).update(set() if opened else tiles)
+        for folder, shut in closed.items():
+            road = area(folder)
             if road.shut != shut:
                 road.shut = shut
                 road.reached.clear()
@@ -99,7 +110,7 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
                 LOCKED.update(shut)
                 a.reached.clear()
         width, grid = self.u32(self.at["gBackupMapLayout"]), self.u32(self.at["gBackupMapLayout"] + 8)
-        up = storm(self)  # its cave mouth or dark patch is put on the route by a script: that route is read live too
+        # (a storm's cave mouth or dark patch is put on the route by a script: that route is read live too)
         if a.width * a.height > 2500 and not (up and up[0] == a.folder) or width != a.width + 15 or not 0x02000000 <= grid < 0x04000000:
             return
         raw = self.e.read(grid, width * (a.height + 14) * 2)

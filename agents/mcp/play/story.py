@@ -18,7 +18,7 @@ gba = None  # mcp_server, set by play_tools.register()
 # shortcut: only this stretch, the one a run got lost in; the quest log itself should say it.
 STORY_STEPS = [# (Dec 20: five of 15 runs tried the later steps first and stood before the Jagged Pass grunt and in the Harbor; one looked
                # for the couple from the summit's door, 26 tiles below them)
-               (0xD4, "climb Mt. Pyre from Route 122 to the summit: go(to=\"MtPyre_Summit\"), then go(to=\"23,7\") (the old couple stand at the far top, "
+               (0xD4, "climb Mt. Pyre from Route 122 to the summit: go(to=\"MtPyre_Summit 23,7\") (the old couple stand at the far top, "
                       "26 tiles above the door) and `interact` with both"),
                (0x6F, "ride the cable car up Mt. Chimney (go(to=\"Route112_CableCarStation\"), talk to the attendant), walk down Jagged Pass into Team Magma's hideout (the Magma Emblem from Mt. Pyre opens it) and reach its bottom"),
                # the Harbor scene opens only after the hideout's bottom (MagmaHideout_4F); Water waited there 15 sessions (Dec 17)
@@ -38,7 +38,7 @@ STORY_STEPS = [# (Dec 20: five of 15 runs tried the later steps first and stood 
 STORY_STEPS_1 = [(0x8F, "Team Aqua stole Devon's goods: go east of Rustboro along Route 116 into Rusturf Tunnel and beat the thief "
                         "(go(to=\"GRUNT_RUSTURF_TUNNEL\"), `interact`; if he still stands there after a win, `interact` again and let the scene play out with `advance`)"),
                  (0x90, "bring the goods back to the Devon worker: he waits outside, in Rustboro City's north-east at (30, 10) on the way to Route 116 "
-                        "(not inside Devon Corp.): go(to=\"RustboroCity\"), go(to=\"30,10\"), `interact`"),
+                        "(not inside Devon Corp.): go(to=\"RustboroCity 30,10\"), `interact`"),
                  (0xBC, "go up to Devon Corp.'s 3F (RustboroCity_DevonCorp_3F) and talk to the President: he gives you a letter for Dewford"),
                  (0x871, "talk to Mr. Briney in his cottage on Route 104 (go(to=\"Route104_MrBrineysHouse\")): he sails you to Dewford Town")]
 
@@ -61,14 +61,14 @@ STORY_STEPS_5 = [(0x37A, "go into the Weather Institute on Route 119 and beat Te
                  # Eight Haiku runs (Dec 17) reached Fortree's Gym and filed the unseen Kecleon in front of it as a bug.
                  (0x11D, "something unseen blocks Fortree's Gym: go east onto Route 120 (go(to=\"Route120\")), then go(to=\"Steven\") on the bridge, "
                          "`interact` and answer Yes: a battle with a Kecleon, then he gives the DEVON SCOPE"),
-                 (0x3C9, "back in Fortree City, go(to=\"25,8\") (the unseen thing stands there, on the walkway to the Gym), `interact` and say Yes to use the DEVON SCOPE: "
+                 (0x3C9, "go(to=\"FortreeCity 25,8\") (the unseen thing stands there, on the walkway to the Gym), `interact` and say Yes to use the DEVON SCOPE: "
                          "it shows itself and runs, and the Gym door is free")]
 
 # Between Badges 7 and 8 (the first run looked for HM Dive for half an hour).
 STORY_STEPS_7 = [(0x75, "go into Mossdeep's Space Center (the big building in the east of town), up to 2F, and beat Team Magma there with Steven"),
                  (0x7B, "visit Steven's house in Mossdeep's north-west: he gives HM Dive (nothing to teach: any Pokémon dives)"),
                  (0x81, "the Seafloor Cavern, under Route 128: go(to=\"SeafloorCavern_Room9\") dives and walks there from anywhere (any Pokémon dives: no HM to teach), "
-                         "then go(to=\"17,42\") in that last room starts Archie's scene and battle"),
+                         "then go(to=\"SeafloorCavern_Room9 17,42\") starts Archie's scene and battle"),
                  (0x137, "Dive on Route 126 to enter Sootopolis City and talk to Steven, then to Wallace in the Cave of Origin")]
 
 # The three trials (src/monotype/trials.c): {type: [(map folder, guardian's species)] * 3}, open after Badges 3, 5 and 7.
@@ -124,6 +124,15 @@ def shows(g: Game, folder: str, number: int, live: dict | None = None) -> tuple[
     if pokemon:
         return pokemon, ""
     return {"BARD": "old man"}.get(picture, re.sub(r"(_[MF0-9])+$", "", picture).replace("_", " ").lower()) or "someone", ""
+
+
+# Things the map files hold as unseen "people" with someone's picture: what they are, by their script.
+PROPS = {"CheckStolenSub": "the stolen submarine's hull", "MagmaNote": "a note", "Letter": "a letter"}
+
+
+def prop(entry: dict) -> str:
+    """What an invisible entry of a map's file is, or "". (The submarine read "rival brendan" to 49 games, TLS-037.)"""
+    return PROPS.get(entry["script"].rpartition("EventScript_")[2], "") if entry["movement_type"] == "MOVEMENT_TYPE_INVISIBLE" else ""
 
 
 GYM_TOWNS = ("Rustboro City", "Dewford Town", "Mauville City", "Lavaridge Town", "Petalburg City", "Fortree City", "Mossdeep City", "Sootopolis City")
@@ -194,11 +203,11 @@ def story(g: Game) -> str:
                        if up else "No storm is up now: ask him for one (it then stays until its legendary is caught or beaten). ")
             return (f" But first the League asks two things (its official turns you back at Victory Road until both are done). (1) Face three legendary Pokémon, "
                     f"catch or beat them: {spots} of 3 so far. " + ("" if g.flag(0x41) else "One waits in the Cave of Origin: `fly` to Sootopolis, "
-                    "go(to=\"CaveOfOrigin_B1F\"), then go(to=\"9,13\") (it rests there) and `interact`. ") + "For the others, "
+                    "go(to=\"CaveOfOrigin_B1F 9,13\") (it rests there) and `interact`. ") + "For the others, "
                     "go(to=\"Route119_WeatherInstitute_2F\"), then go(to=\"WeatherScientist\") and `interact` (upstairs, not the men on 1F; again if he first hands you "
                     "something): he names the route where a storm hides a cave "
                     "(on land a cave mouth, at sea a dark patch to DIVE into); inside, a boss fights you before the legendary: in the last room walk along "
-                    "its bottom row (go(to=\"17,26\") in TerraCave_End, go(to=\"9,26\") in MarineCave_End), the legendary wakes as you pass. " + weather +
+                    "its bottom row (go(to=\"TerraCave_End 17,26\"), or go(to=\"MarineCave_End 9,26\")), the legendary wakes as you pass. " + weather +
                     "Surf and Dive work with the Badges alone, for a team of any type: no Pokémon has to learn them (the HMs can't be taught and are not needed). "
                     "Two Team Magma or Aqua grunts stand at each of the six spots (Lv48-54): fight them, they are the experience for the League. "
                     + ("(2) The four Gym Leader rematches are won: nothing more to do there." if vouch >= 4 else
@@ -214,7 +223,7 @@ def story(g: Game) -> str:
         # (Dec 18: five runs with all three trials done read "pass the three trials" and searched for a fourth)
         done = struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * 0x9B, 2))[0] >= 3  # VAR_MONOTYPE_TRIALS
         left = [(("your three trials are done: " if done else "pass the three trials (the summit is silent until all three are done), then ") +
-                 "climb the Sky Pillar (its door is on Route 131, east of Pacifidlog): go(to=\"SkyPillar_Top\"), then go(to=\"14,8\"): "
+                 "climb the Sky Pillar (its door is on Route 131, east of Pacifidlog): go(to=\"SkyPillar_Top\"), then go(to=\"SkyPillar_Top 14,8\"): "
                  "the scene starts as you walk up to the one asleep there" if sky == 0 else
                  "go back to Sootopolis City (go(to=\"SootopolisCity\")): the scene there plays as you arrive" if sky == 1 else
                  "go(to=\"SootopolisCity\") first. Only once you stand in the city: go(to=\"Archie\"), `interact`; go(to=\"Maxie\"), `interact`: "

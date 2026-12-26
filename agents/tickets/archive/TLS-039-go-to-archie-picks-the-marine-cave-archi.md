@@ -2,7 +2,7 @@
 id: TLS-039
 team: tools
 title: `go` by name picks someone who is not there: the Marine Cave Archie, Wattson's empty spot
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 40
@@ -21,3 +21,8 @@ Before the map-order scan, choose among the matches the one that is there now (i
 
 ## Log
 - tools lead, all54: counted over the 52 collected runs' session replies and stops.log; no code run.
+- coder, Dec 26: cause: the search of other maps took the first match in map order, hidden or not; the storm cave's
+  Archie was the only Archie with a trainer in an object's script. Fix (travel.py): ARCHIE and MAXIE are looked up in
+  story order (the Seafloor Cavern's scene is a tile, as nobody stands there before it); for anyone else one who is
+  there now comes before a hidden one; with no storm, a storm cave's boss is "not out now". The story order rests on
+  the flags read in the map scripts, not on a played game at each step. Test: check_routes (looked up with find()).

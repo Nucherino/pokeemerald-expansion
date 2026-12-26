@@ -55,6 +55,10 @@ def ice_path(ice: set, start: tuple, end: tuple) -> str | None:
 
 DYNAMIC: list = []  # [(folder, x, y)]: where a MAP_DYNAMIC door leads in the game being played (the storm caves' way out)
 SKY_CRACKED: list = []  # non-empty once VAR_SKY_PILLAR_STATE >= 2 in the game being played
+# [storm(g)] in the game being played (Game.refresh): the one cave mouth or dark patch that is open. [None]: no storm, all
+# shut. []: no game, the map files as they are. Route 118's mouth is a door in the file: `go` rode in there to any cave.
+STORM_NOW: list = []
+STORM_CAVES = ("MAP_TERRA_CAVE_ENTRANCE", "MAP_UNDERWATER_MARINE_CAVE")  # the warps behind a storm's mouths
 LEAGUE_HALL = "EverGrandeCity_PokemonLeague_1F"
 BEHAVIOURS = re.findall(r"^\s+(MB_\w+),", source("include/constants/metatile_behaviors.h"), re.M)  # in enum order
 LAYOUTS = {l["id"]: l for l in json.loads(source("data/layouts/layouts.json"))["layouts"] if "id" in l}
@@ -102,6 +106,11 @@ SHUT = [
      {(int(x), int(y)) for x, y in re.findall(r"setmetatile (\d+), (\d+), METATILE_Lilycove_Wailmer\w+, TRUE",
                                               source("data/maps/LilycoveCity/scripts.inc"))},
      "Team Aqua's WAILMER in the water", "Come back after Team Aqua's hideout."),
+    # Sootopolis's two doors: read as open, `go` walked up and back "in a loop" (35 games of 54, TLS-043).
+    ("SootopolisCity", "FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE", {(31, 32)}, "the GYM's door is shut",
+     "It opens when GROUDON and KYOGRE are calmed and Team Magma and Aqua have left."),
+    # (not a flag: Game.refresh. Once Wallace has given HM Waterfall the old man bars the cave again until Badge 8)
+    ("SootopolisCity", "CAVE_OF_ORIGIN", {(31, 16)}, "the CAVE OF ORIGIN is shut", "It opens again with the 8th Badge."),
 ]
 
 
@@ -218,7 +227,8 @@ class Area:
             if surfing or behaviour != f"MB_JUMP_{compass}" or not self.inside(lx, ly) or self.tile(lx, ly)[0] or (lx, ly) in taken:
                 return None
             return (lx, ly, elevation if self.tile(lx, ly)[1] == 15 else self.tile(lx, ly)[1], False), letter
-        if collision and not (letter == "U" and behaviour.endswith("_DOOR")):
+        mouth = bool(STORM_NOW) and STORM_NOW[0] == (self.folder, nx, ny, False)  # open while its storm is up
+        if collision and not (letter == "U" and (behaviour.endswith("_DOOR") or mouth)):
             return None  # a wall. (A door is one too, except to someone walking up into it.)
         # A surfer passes under a bridge (Route 110's Cycling Road, Routes 119 and 120): its tiles are no water, but at
         # level 1 or 15 they neither stop nor land you. (Electric's first guardian waits past one: "no way", Dec 18.)
@@ -355,8 +365,9 @@ class Area:
             for there, spot in self.dive if "DIVE" in can else []:
                 b, behaviour = area(there), self.tile(x, y)[2]
                 tx, ty = spot or (x, y)
+                patch = bool(STORM_NOW) and STORM_NOW[0] == (self.folder, x, y, True)  # the storm makes it deep water
                 if (behaviour in ("MB_NO_SURFACING", "MB_SEAWEED_NO_SURFACING") or "WARP" in behaviour or "DOOR" in behaviour if self.underwater else  # (not on the cave mouth's own tile)
-                        not place[3] or behaviour not in ("MB_INTERIOR_DEEP_WATER", "MB_DEEP_WATER", "MB_SOOTOPOLIS_DEEP_WATER")):
+                        not place[3] or not patch and behaviour not in ("MB_INTERIOR_DEEP_WATER", "MB_DEEP_WATER", "MB_SOOTOPOLIS_DEEP_WATER")):
                     continue
                 if b.pool(tx, ty) and (there, b.pool(tx, ty)) not in dived:
                     dived.add((there, b.pool(tx, ty)))
@@ -368,6 +379,9 @@ class Area:
             # last dynamic warp pointed (Littleroot): `go` from Lilycove looped through the Move Deleter's house (five runs, Dec 20).
             if w and w["dest_map"] == "MAP_DYNAMIC" and DYNAMIC and self.folder in ("TerraCave_Entrance", "Underwater_MarineCave"):
                 yield place, "", *DYNAMIC[0]
+            route = self.folder.removeprefix("Underwater_")
+            if w and STORM_NOW and w["dest_map"] in STORM_CAVES and route.startswith("Route") and (STORM_NOW[0] or ("",))[0] != route:
+                w = None  # no storm on this route: its mouth is shut
             if w and w["dest_map"] in MAP_IDS:
                 there = area(MAP_IDS[w["dest_map"]]).json.get("warp_events", [])
                 if int(w["dest_warp_id"]) < len(there):
@@ -474,12 +488,12 @@ def centers(folder: str, start: tuple, taken: set, can: frozenset, flyable: set 
 
 def shut_by(folder: str, start: tuple, taken: set, can: frozenset, arrived) -> tuple | None:
     """The entry of SHUT that leaves no way: the first, in story order, that has to open. None if none would help."""
-    shut = [entry for entry in SHUT if area(entry[0]).shut]
+    shut = [entry for entry in SHUT if area(entry[0]).shut & entry[2]]
 
     def way(opened: list) -> bool:
-        for entry in shut:
-            area(entry[0]).shut = set() if entry in opened else entry[2]
-            area(entry[0]).reached.clear()
+        for name in {entry[0] for entry in shut}:  # (a map can have two entries: Sootopolis's doors)
+            area(name).shut = set().union(*(e[2] for e in shut if e[0] == name and e not in opened))
+            area(name).reached.clear()
         there = {tile for entry in opened if entry[0] == folder for tile in entry[2]}
         return plan(folder, start, taken - there, can, arrived) is not None
 

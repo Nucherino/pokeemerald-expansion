@@ -2,7 +2,7 @@
 id: TLS-043
 team: tools
 title: A shut Gym or cave door in Sootopolis is reported as "going round in a loop"
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 35
@@ -19,3 +19,8 @@ When the target is Sootopolis's Gym and it is still shut, answer "the Gym's door
 
 ## Log
 - tools lead, all54: counted over the 52 collected runs' session replies and stops.log; no code run.
+- coder, Dec 26: cause: the planner read the Gym's door as open (a script shuts it, and the map is too big to be read
+  live), and after HM Waterfall it read the old man before the Cave of Origin as stood aside, though he is back until
+  Badge 8. Fix: both doors are in maps.py SHUT (a map may now have two entries); the reply says the door is shut and
+  gives the quest log's step; every shut-road reply and every "talk to who stands there" reply gives that step too;
+  "Gym" in a town with a Gym means that Gym. Test: check_routes (Gym, JUAN, Cave of Origin).

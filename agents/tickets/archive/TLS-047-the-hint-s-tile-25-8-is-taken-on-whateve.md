@@ -2,7 +2,7 @@
 id: TLS-047
 team: tools
 title: The hint's tile "25,8" is taken on whatever map you are in
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 10
@@ -19,3 +19,6 @@ Word it go(to="FortreeCity") first, "and once there" go(to="25,8"), or let `go` 
 
 ## Log
 - tools lead, all54: counted over the 52 collected runs' session replies and stops.log; no code run.
+- coder, Dec 26: cause: a tile was always read on the current map. Fix: `go` takes "FortreeCity 25,8" from anywhere;
+  a bare tile off the current map says to name the map. Every tile in the hints and replies now names its map (story.py,
+  travel.py, walking.py). Test: check_routes.

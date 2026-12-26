@@ -17,9 +17,10 @@ Shoal Cave and up to the Abandoned Ship (check_arrows), `go` to a Gym Leader for
 the League (check_rematch), `buy` and `heal` in the League's hall
 (saves/league.sav), Strength boulders (saves/victory-road.sav) and `catch` with only Master Balls left
 (check_faults), a storm's cave up a muddy slope, without and with the Mach Bike (check_muddy_slope), who
-stands behind a picture the game chooses at run time: a guardian and your rival (check_pictures), and last who
-may come in: `switch` in a single battle, against twins and in STEVEN's tag battle (check_switch). About fourteen
-minutes.
+stands behind a picture the game chooses at run time: a guardian and your rival (check_pictures), who
+may come in: `switch` in a single battle, against twins and in STEVEN's tag battle (check_switch), and last where
+`go` must end up: a tile by map, who is there now, a storm's cave, shut doors, the Seafloor Cavern, Petalburg Gym
+and the League's rival (check_routes). About fifteen minutes.
 Run it after changing play_tools.py, play/, harness.lua or mcp_server.py."""
 
 import asyncio
@@ -398,7 +399,7 @@ def check_blocked() -> None:
     leg = plan("MauvilleCity", (22, 6, 3, False), set(), g.can(), lambda b, came: b.folder == "PetalburgCity")
     assert not DYNAMIC and (not leg or leg[3] != "Route118"), (leg, DYNAMIC)
     who = blocked_by(g, {"MauvilleCity": ((8, 9, 3, False), {(8, 6): 6})}, lambda b, came: b.folder == "MauvilleCity_Gym", None)
-    assert who.startswith('WALLY at (8, 6) on MauvilleCity. On that map, go(to="8,6")'), who
+    assert who.startswith('WALLY at (8, 6) on MauvilleCity. go(to="MauvilleCity 8,6")'), who
     badge = g.badge_flag + 2  # the 3rd Badge: Rock Smash, so that only the grunts are in the way
     at = g.save1() + g.flags_at + badge // 8
     g.e.write(at, bytes([g.u8(at) | 1 << badge % 8]))
@@ -675,6 +676,130 @@ def check_faults() -> None:
     call("catch", ": caught. Balls: 1 thrown, left none.", ball="Master Ball")
     call("stop", "Stopped")
     print("ok: buy and heal in the League's hall, a boulder pushed or named as a puzzle, catch with only Master Balls")
+
+
+def check_routes() -> None:
+    """Seven faults of the route finder, seen in 54 players' games (TLS-037 to 047), on the cable car's save with
+    badges, flags and the storm written into memory."""
+    from play.common import TRAINER_IDS
+    from play.travel import find
+    run = "check-routes"
+    tools, call, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
+
+    def flag(number, value: bool = True) -> None:
+        number = FLAG_IDS["FLAG_" + number] if isinstance(number, str) else number
+        at = g.save1() + g.flags_at + number // 8
+        g.e.write(at, bytes([g.u8(at) & ~(1 << number % 8) | value << number % 8]))
+
+    def var(number: int, value: int) -> None:
+        g.e.write(g.save1() + g.vars_at + 2 * (number - 0x4000), struct.pack("<H", value))
+
+    def badges(count: int) -> None:
+        for i in range(8):
+            flag(g.badge_flag + i, i < count)
+
+    def refused(tool: str, expect: str, **arguments) -> None:
+        try:
+            tools[tool](name=run, **arguments)
+        except Exception as error:
+            assert expect in str(error), f"{tool} {arguments}: wanted {expect!r}, got:\n{error}"
+        else:
+            raise AssertionError(f"{tool} {arguments} was not refused with {expect!r}")
+
+    def beaten(trainer: str, value: bool) -> None:
+        flag(g.trainer_flags + TRAINER_IDS[trainer], value)
+
+    flag("HAS_MATCH_CALL", False)  # no phone calls, wild Pokémon or trainers: nothing stops a walk
+    g.e.write(g.at["sWildEncountersDisabled"], b"\x01")
+    g.e.write(g.save1() + g.flags_at + g.trainer_flags // 8, b"\xff" * 100)
+    var(0x4021, 0x3FFF)  # VAR_REPEL_STEP_COUNT: none walk about either
+
+    # A tile with its map's name, from inside a building (TLS-047)
+    refused("go", "(25, 8) is off this map", to="25,8")
+    call("go", "MtChimney (13, ", to="MtChimney 13,7", fight=False)
+
+    # Who `go` means by a name (TLS-039): the story's, not the first map's. Looked up, not walked to.
+    badges(7)
+    for done in (0x8B, 0xCF, 0xD4, 0x6F, 0x61, 0x70, 0x75):  # FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY ... MAGMA_SPACE_CENTER
+        flag(done)
+    for name in ("SOOTOPOLIS_CITY_ARCHIE", "SOOTOPOLIS_CITY_MAXIE"):
+        flag("HIDE_" + name)
+    flag(0x81, False)  # FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN
+    var(0x4037, 0)  # VAR_ABNORMAL_WEATHER_LOCATION: no storm
+    assert find(g, "ARCHIE")[:3] == ("tile", "SeafloorCavern_Room9", (17, 42)), find(g, "ARCHIE")
+    flag(0x81)
+    flag("HIDE_SOOTOPOLIS_CITY_ARCHIE", False)
+    assert find(g, "Archie")[:2] == ("person", "SootopolisCity"), find(g, "Archie")
+    flag("HIDE_SOOTOPOLIS_CITY_ARCHIE")
+    refused("go", "Archie is not out now. The quest log's next step: ", to="ARCHIE")
+    refused("go", "No storm is up now, so Marine Cave is shut", to="ARCHIE_MARINE_CAVE")
+    var(0x4037, 9)  # rain on Route 105
+    flag("HIDE_MARINE_CAVE_ARCHIE", False)
+    beaten("ARCHIE_MARINE_CAVE", False)
+    assert find(g, "ARCHIE")[:2] == ("person", "MarineCave_End"), find(g, "ARCHIE")
+    flag("HIDE_MAUVILLE_GYM_WATTSON")  # after Badge 5 he stands in the city
+    flag("HIDE_MAUVILLE_CITY_WATTSON", False)
+    assert find(g, "Wattson")[1] == "MauvilleCity", find(g, "Wattson")
+    beaten("ARCHIE_MARINE_CAVE", True)
+
+    # A storm's cave: shut without a storm, and with one walked to by its own route's mouth (TLS-044)
+    var(0x4037, 0)
+    refused("go", "No storm is up now, so Terra Cave is shut", to="TerraCave_End")
+    var(0x4037, 2)  # a drought on Route 114; Route 118's cliff door is what `go` took before
+    var(0x405E, 6)  # VAR_SOOTOPOLIS_CITY_STATE: Wallace has given HM Waterfall
+    flag(0x873)  # FLAG_VISITED_FALLARBOR_TOWN
+    flag("HIDE_TERRA_CAVE_MAXIE")
+    call("fly", "You flew to FALLARBOR", to="Fallarbor")
+    call("go", "You are on TerraCave_End.", to="TerraCave_End", fight=False)
+
+    # Sootopolis's shut doors are said to be shut, with the quest log's step (TLS-043)
+    flag("HIDE_SOOTOPOLIS_CITY_STEVEN")
+    flag("HIDE_SOOTOPOLIS_CITY_WALLACE")
+    flag(0x133)  # FLAG_STEVEN_GUIDES_TO_CAVE_OF_ORIGIN
+    flag(0x9E, False)  # FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE: the Gym's door is shut
+    flag(0x87D)  # FLAG_VISITED_SOOTOPOLIS_CITY
+    call("go", "You are on Route114.", to="Route114", fight=False)  # out of the cave, to fly
+    call("fly", "You flew to SOOTOPOLIS", to="Sootopolis")
+    for to in ("Gym", "JUAN"):
+        reply = tools["go"](name=run, to=to, fight=False)
+        assert "the GYM's door is shut at (31, 32)" in reply and "The quest log's next step: " in reply and "loop" not in reply, reply
+    reply = tools["go"](name=run, to="Cave of Origin", fight=False)  # the old man is back before it until Badge 8
+    assert "the CAVE OF ORIGIN is shut at (31, 16)" in reply and "The quest log's next step: " in reply, reply
+
+    # The cave under the sea, not the pocket of water above it (TLS-037)
+    flag(0x876)  # FLAG_VISITED_PETALBURG_CITY, to fly there later
+    flag("HIDE_UNDERWATER_SEA_FLOOR_CAVERN_STOLEN_SUBMARINE", False)
+    flag(0x81, False)  # FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN: the submarine is still there
+    flag(0x87C)  # FLAG_VISITED_MOSSDEEP_CITY
+    call("fly", "You flew to MOSSDEEP", to="Mossdeep")
+    call("go", "You are on SeafloorCavern_Entrance.", to="Seafloor Cavern", fight=False)
+    call("go", 'SeafloorCavern_Entrance is above: go(to="SeafloorCavern_Entrance") surfaces into it', to="Underwater_SeafloorCavern", fight=False)
+    call("look", "the stolen submarine's hull")
+
+    # Petalburg's Gym, room after room to Norman (TLS-042)
+    call("go", "You are on Route128.", to="Route128", fight=False)  # out of the water, to fly
+    call("fly", "You flew to PETALBURG", to="Petalburg")
+    badges(4)
+    var(0x4085, 6)  # VAR_PETALBURG_GYM_STATE: four Badges, the doors can be opened
+    for trainer in ("MARY", "RANDALL", "PARKER", "ALEXIA", "GEORGE", "JODY", "BERKE"):
+        beaten(trainer, False)
+    call("go", "You are beside Norman", to="NORMAN")
+
+    # The rival at the League's door, asked for as "Pokemon League" from Victory Road (TLS-040)
+    badges(8)
+    for number in (0x87E, 0x8B4, 0x45):  # FLAG_VISITED_EVER_GRANDE_CITY, FLAG_LANDMARK_POKEMON_LEAGUE, FLAG_LEAGUE_GATE_OPEN
+        flag(number)
+    call("go", "You are on PetalburgCity.", to="PetalburgCity", fight=False)
+    call("fly", "You flew to EVER GRANDE", to="Ever Grande")
+    var(0x40C3, 3)  # VAR_VICTORY_ROAD_1F_STATE: Wally's fight at its entrance is over
+    flag(0x35A)  # FLAG_HIDE_VICTORY_ROAD_ENTRANCE_WALLY
+    flag(g.badge_flag - 7, False)  # FLAG_SYS_POKEMON_GET: no wild Pokémon walk about (on the water either)
+    call("go", "VictoryRoad_1F (38, 5)", to="VictoryRoad_1F 38,5", fight=False)  # by the way out to the League's side
+    flag(g.badge_flag - 7)
+    call("go", "Your rival before the League's door:", to="Pokemon League")
+    call("stop", "Stopped")
+    print("ok: go to a tile by map, to who is there now, into a storm's cave and the Seafloor Cavern, through Petalburg Gym, "
+          "past the League's rival; Sootopolis's shut doors are said to be shut")
 
 
 async def main() -> None:
@@ -1041,3 +1166,4 @@ check_faults()
 check_muddy_slope()
 check_pictures()
 check_switch()
+check_routes()
