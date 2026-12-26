@@ -124,3 +124,5 @@
 - [12:49, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: ABOMASNOW:61 GLACEON:63 AVALUGG:65 BEARTIC:66 GLALIE:66 ABOMASNOW:61. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
 - [12:51, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
 - [12:52, 8 badges, FortreeCity_PokemonCenter_1F] [13:00] Winona rematch WON (auto, 8 turns). Next: TATE&LIZA (Mossdeep), BRAWLY last (Dewford).
+- [13:08, 8 badges, EverGrandeCity_PokemonCenter_1F] Lapras wild (not ice-pure) fought, fainted; not caught (wasted balls: catch tool threw at full-HP Lapras — weaken first). Beat Wally VR rematch-style boss (auto). Healed at Ever Grande PC. Next: League hall shop (buy revives), Elite Four.
+- [13:09, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).

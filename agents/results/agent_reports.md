@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 02:10
+# Agent reports, Dec 26 02:25
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -7,11 +7,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### ice-average-1-all54 (8 badges, done)
 - **11:20 Route119_WeatherInstitute_2F**: WeatherScientist's dialogue on the 2F of Route119_WeatherInstitute gets cut off mid-sentence ("...the rain stays un…") in the text box, so the hint about when the storm ends is unreadable; reproduced twice with interact.
 
-## Issues (9)
+## Issues (10)
 
 ### ice-average-0-all54 (8 badges, playing)
 - **3:44 LavaridgeTown_PokemonCenter_1F**: Hiker Eli's Houndoom (L28, Dark/Fire) on the way to Flannery's gym: Incinerate one-shots nearly every ice-type of ours (Cubchoo 77hp, Snover 79hp, Bergmite 72hp) even at super-effective-only matchups, and we cannot avoid him since he challenges when walking toward the gym. With a monotype Ice team every Fire-type gym/trainer is a steep wall; a Water/Rock option or an earlier ice-resist item would help.
 - **11:00 Route119_WeatherInstitute_2F**: Weather Institute 2F scientist's dialogue is cut off mid-sentence ("the drought stays until you…") and gives no clear hint where the cave mouth is on Route 114; the player has to guess the location.
+- **13:25 VictoryRoad_B2F**: catch tool: against a wild Lapras and then a wild Dewgong at high HP it threw all my Poke Balls without weakening the target first (the reply said 'NOT caught' and the balls were gone). Wild Pokémon should be weakened before a Ball is thrown, or the tool should refuse; also the Lapras fainted from Perish Song during the wait. Also 'Aaa used the Premier Ball' text looks garbled (the name of the ball is wrong).
 
 ### ice-average-1-all54 (8 badges, done)
 - **4:58 LavaridgeTown_Mart**: Buying a TM from the Lavaridge Mart TM clerk: the quantity option buys only one, and a second TM12 purchase said 'Bought 0' (money not taken) even though the bag had room. Had to find out TMs can only be bought one per visit or the bag is blocked; not explained anywhere. Also the Flannery gym: the 'ICE strong vs fire' idea is wrong (fire resists ice), and Torkoal's Drought sun makes Lava Plume one-shot our whole team; an ice-only team gets little warning of that.
