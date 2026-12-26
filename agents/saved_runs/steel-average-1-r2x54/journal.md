@@ -76,3 +76,4 @@
 - [8:09, 7 badges, NewMauville_Entrance] (auto) Caught: MAGNEMITE:29. Party: KINGAMBIT:59 SKARMORY:50 KINGAMBIT:54 KINGAMBIT:54 BRONZONG:53 DOUBLADE:53.
 - [8:12, 7 badges, NewMauville_Entrance] (auto) Caught: TOGEDEMARU:49. Party: DOUBLADE:53 SKARMORY:51 KINGAMBIT:55 KINGAMBIT:54 BRONZONG:53 KINGAMBIT:59.
 - [9:03, 7 badges, MauvilleCity_PokemonCenter_1F] [9:03, 7 badges, MauvilleCity_Mart] Took over run. Party: Kingambit L62, Skarmory L53, Kingambit L57 x2, Bronzong L55, Doublade L56. Next: trial 2 Aggron in NewMauville_Inside, then trial 3 guard, Sky Pillar.
+- [9:37, 7 badges, MauvilleCity_PokemonCenter_1F] [9:36, 7 badges, NewMauville_Entrance] Took over again. Party: Kingambit L65 (lead), Skarmory L55, Kingambit L59 x2, Bronzong L57, Doublade L58. Next: Aggron trial 2 in NewMauville_Inside, then trial 3 guard, Sky Pillar. Healing first.
