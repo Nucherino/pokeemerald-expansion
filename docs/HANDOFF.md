@@ -40,15 +40,31 @@ is lost, carry on from here:
   only (balance, bugs, ui, text, animation, sprites, docs, tools, release), album sheets and screen sheets to
   inspectors for the picture teams, tickets through `ticket.py`. Then the round's row in `agents/results/rounds.md`,
   the owner's list of tickets marked **Owner**, and the machines' sessions archived (the owner deletes the branches).
-- Where collecting stands (Dec 26, 04:00 UTC): 53 of 54 games are over (all with 8 Badges, 49 champions); steel's
-  first starter is in the League. 52 games' saved games and books are on `dev` (the talk of the sessions is not: it
-  is on the machines' branches and, restored, in `agents/runs/` here), the night round's saved games are dropped.
-  The machines' album sheets (Pokémon, bosses; all kinds on normal) are fetched to `agents/results/album54/TYPE/`
-  (not in git). Tool faults fixed in the round: `TLS-025` to `TLS-028`, `TLS-030`, and `BUG-009` (the damaged save
-  was the harness loading a snapshot taken in the middle of a save, not the game). Leads started on the reports:
-  bugs, tools, balance (a digest, `agents/results/balance_all54.md`; no simulator), sprites, ui. Still to start:
-  animation, text, a doc-keeper at the end. Then: steel and electric collected, the tickets checked and committed,
-  alternatives drawn for the owner's tickets, the round's row in `rounds.md`, the sessions archived.
+- Where the round stands (Dec 26): all 54 games are over, every one with 8 Badges, 50 champions; about 280M tokens
+  of the small model. All 54 are collected on `dev` (saved games and books; the talk of the sessions is on the
+  machines' branches and, restored, in `agents/runs/` here); the night round's saved games are dropped. The machines'
+  album sheets are in `agents/results/album54/TYPE/` (not in git). The 18 machine sessions are idle and NOT
+  archived: the owner was asked; their branches `claude/all54-TYPE` can go once they say so.
+- What the leads found (all seven have reported; tickets are on the board):
+  bugs: no fault of the game in 55 bug and 130 issue reports (what was checked is in
+  `agents/teams/known_not_faults.md`). tools: `TLS-037` to `TLS-052`, ranked by games hit. balance: the digest
+  `agents/results/balance_all54.md` and `BAL-006`, `BAL-009` to `BAL-015`, all the owner's. sprites: `SPR-003` (a
+  suspected fault, Mimikyu) and twelve Pokémon's looks, `SPR-004` to `SPR-006`. ui: `UI-016`, `UI-017` (small
+  faults) and six questions, `UI-009`, `UI-018` to `UI-022`. animation: `ANI-009` to `ANI-015` (the owner's) and
+  `ANI-016` (Moonblast's blank field, a fault). text: `TXT-005` to `TXT-011` (clearer wording, built without
+  asking) and `TXT-012` (a hint of a boss's matchup, the owner's).
+- Pictures the owner has been sent and has not answered yet: the sprite alternatives
+  (`python3 app/dev_scripts/monotype_sprite_looks.py --sheet OUT`; a pick is written with `--apply SPECIES VARIANT`)
+  and the options for six screens (`app/dev_scripts/monotype_ui_options.py`). Also open with the owner: Juan (79%
+  first try, target about 55), Wallace (92%, target 70-75), Brawly (48%), Tate & Liza (81%), the matchup hint
+  (`TXT-012`), archiving the machines. Nothing of balance is simulated or built before their word.
+- Built in the round so far, on `dev`: `TLS-025` to `TLS-030`, `TLS-035`, `BUG-009` (the damaged save was the
+  harness loading a snapshot taken in the middle of a save, not the game). In work when this was written: the seven
+  wording tickets (one coder, branch `t/TXT-005`), `ANI-016`, and the route finder's batch (`TLS-037`, `039`, `040`,
+  `042`, `043`, `044`, `047` on `t/TLS-037`). Still to do: the other tool tickets in two batches (replies: `038`,
+  `041`, `048` to `051`; shops, heal, state, hints: `045`, `031`, `036`, `032`, `046`, `052`, `034`, `033`, `024`),
+  `UI-016`, `UI-017`, `SPR-003`, new versions of Rock Slide, Bite and Rock Tomb as before-and-after sheets
+  (`ANI-009`, `010`, `015`), then `dev` to `master`, a doc-keeper, and the round's row in `rounds.md`.
 - The owner's word for this round (Dec 25): keep the win rates against every boss, with the teams, levels and the
   training a loss cost (`python3 agents/players/bosses.py all54`, at every check; commit its two files). Bugs and
   tool faults that come up are fixed without asking. UI, sprites (a single Pokémon's too) and animations: draw
