@@ -1,0 +1,2 @@
+- [8:05, 7 badges, Underwater_SeafloorCavern] Seafloor Cavern underwater: after diving on Route 128 I reached a tiny underwater pocket with the stolen submarine hull and no one to talk to; where does the story go next?
+- [8:19, 7 badges, SootopolisCity] After the Rayquaza scene at Sootopolis, where is the Cave of Origin entrance to find Wallace, and how is it reached (surf or dive)?

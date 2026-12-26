@@ -13,6 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 3 | 1.0 | -3.7 | 4.0 |
 | NORMAN | 3 | 3 | 1.0 | -1.0 | 0.0 |
 | WINONA | 3 | 1 | 1.7 | 0.0 | 13.7 |
+| TATE_AND_LIZA | 3 | 1 | 2.0 | 3.3 | 16.0 |
 
 ## ground-average-0-r3x54
 
@@ -37,6 +38,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (+0 above; before: 3 wild, 0 trainers, 12 min)
   - DUGTRIO:40 SANDSLASH:41 MAROWAK:39 DIGGERSBY:39 MUDSDALE:41 EXCADRILL:42
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: lost** (+3 above; before: 8 wild, 40 trainers, 112 min)
+  - DUGTRIO:45 SANDSLASH:49 MAROWAK:46 MUDSDALE:48 EXCADRILL:52 DIGGERSBY:45
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **TATE_AND_LIZA, try 2: won** (+3 above; before: 5 wild, 1 trainers, 10 min)
+  - SANDSLASH:50 DIGGERSBY:46 MAROWAK:47 MUDSDALE:49 EXCADRILL:52 DUGTRIO:46
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 
 ## ground-average-1-r3x54
 
@@ -64,6 +71,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (-1 above; before: 4 wild, 0 trainers, 9 min)
   - DUGTRIO_ALOLA:39 DUGTRIO:40 HIPPOWDON:38 SANDSLASH:41 MAROWAK:39 NIDOQUEEN:34
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: lost** (+1 above; before: 4 wild, 43 trainers, 97 min)
+  - NIDOQUEEN:42 DUGTRIO:48 HIPPOWDON:46 MAROWAK:47 DUGTRIO_ALOLA:45 SANDSLASH:50
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **TATE_AND_LIZA, try 2: lost** (+2 above; before: 4 wild, 0 trainers, 6 min)
+  - HIPPOWDON:47 NIDOQUEEN:43 DUGTRIO:49 MAROWAK:48 DUGTRIO_ALOLA:46 SANDSLASH:51
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **TATE_AND_LIZA, try 3: won** (+4 above; before: 21 wild, 6 trainers, 27 min)
+  - HIPPOWDON:50 NIDOQUEEN:44 DUGTRIO:51 MAROWAK:49 DUGTRIO_ALOLA:48 SANDSLASH:53
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 
 ## ground-average-2-r3x54
 
@@ -91,3 +107,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+1 above; before: 25 wild, 49 trainers, 250 min)
   - DUDUNSPARCE_TWO_SEGMENT:42 GOLEM:43 KROOKODILE:43 MAROWAK:42 SANDSLASH:42 DUGTRIO:37
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (+3 above; before: 6 wild, 43 trainers, 105 min)
+  - DUGTRIO:47 GOLEM:51 MAROWAK:50 SANDSLASH:50 DUDUNSPARCE_TWO_SEGMENT:51 KROOKODILE:52
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
