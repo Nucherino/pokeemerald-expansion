@@ -41,3 +41,11 @@
 - [3:32, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 3. Party: NIDORINA:34 VENUSAUR:34 NIDORINA:33 ARBOK:33 BEEDRILL:32 KOFFING:29. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
 - [3:35, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:35, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: NIDORINA:34 VENUSAUR:34 NIDORINA:33 ARBOK:34 BEEDRILL:33 KOFFING:29.
+- [3:36, 4 badges, LavaridgeTown_PokemonCenter_1F] [3:35, 4 badges, Lavaridge] Took over run. Badge 4 (Heat) won vs Flannery. Team: Nidorina L34, Venusaur L34, Nidorina L33, Arbok L34, Beedrill L33, Koffing L29. Next: Petalburg Gym (Norman, badge 5).
+- [3:40, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: BEEDRILL:33 VENUSAUR:35 NIDORINA:34 ARBOK:34 KOFFING:29 NIDORINA:34. Theirs: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:44, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:44, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: BEEDRILL:33 VENUSAUR:35 NIDORINA:34 ARBOK:35 KOFFING:30 NIDORINA:35.
+- [3:45, 5 badges, PetalburgCity_PokemonCenter_1F] [3:45, 5 badges, Petalburg Center] Won Balance Badge (Norman, 25 turns, needed heal). Got HM03 Surf, TM34 Facade, Vs Seeker. Team: Beedrill 33, Venusaur 35, Nidorina 34, Arbok 35, Koffing 30, Nidorina 35. Next: Team Aqua at Weather Institute, Route 119.
+- [4:50, 5 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_TREECKO: INKAY:28 SPOINK:28 SLOWBRO_GALAR:28 ALAKAZAM:30. Party: BEEDRILL:36 VENUSAUR:38 NIDORINA:37 KOFFING:33 NIDORINA:38 ARBOK:37.
+- [5:00, 5 badges, FortreeCity_PokemonCenter_1F] [4:55, 5 badges, Route120] Got HM02 Fly (May rematch, Route119), Devon Scope (Steven, Route120, reveals invisible trainers). Castform given at Weather Institute (in PC BOX1). Lost once to May Inkay/Alakazam team (blackout). Team: Venusaur 39, Nidorina 39, Nidorina 39, Arbok 39, Koffing 34, Beedrill 37. Next: Fortree Gym (Winona, Flying).
+- [5:08, 5 badges, FortreeCity_PokemonCenter_1F] [5:08, 5 badges, FortreeCity_PokemonCenter] Fortree Gym trainers (Jared, Ashley) beaten; healed. Team: Venusaur 40, Beedrill 38, Nidorina 39 x2, Weezing 36, Arbok 39. Lesson: Beedrill vs Flying/Steel is weak (Wing Attack 2x). Next: Winona (badge 6).
