@@ -1,16 +1,17 @@
-# Agent reports, Dec 26 12:22
+# Agent reports, Dec 26 12:37
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (4)
+## Bugs (5)
 
 ### fairy-average-0-r3x54 (8 badges, playing)
 - **1:55 DewfordTown_Gym**: Brawly's Croagunk was shown as "fast asleep" after Clefairy's Sing, yet on the next turn it used Sucker Punch and KO'd Clefairy. A sleeping Pokemon should not attack. Battle: Croagunk (Poison/Fighting) used Venoshock, a 2x hit on every Fairy type, and one-shot or nearly one-shot the whole team (Snubbull 61hp, Ralts, Togepi, Marill), so the Brawly fight is a wall for an all-Fairy team.
+- **9:56 SealedChamber_OuterRoom**: Sealed Chamber outer room (Route 134 ruins): the sign at (9,2) beside the sealed inner door reads only as garbled characters ("ÎÉÔ ÒÌëÌわ"), so the player cannot learn what the wall needs. Interacting with the sign gives the same garbled line each time.
 
 ### fairy-average-1-r3x54 (8 badges, playing)
 - **9:19 SootopolisCity_PokemonCenter_1F**: Quest log ('Next') stayed on 'Climb the SKY PILLAR' after I reached SkyPillar_Top, and after the Xerneas scene it said 'storm not over, go back to Sootopolis'. Then it updated correctly to Maxie/Archie. Also: catch(XERNEAS, MASTER_BALL) walked into Xerneas and it just 'set off' and left with no catch possible; that is a scripted encounter, the tool should say so rather than report a catch attempt.
 
-### fairy-average-2-r3x54 (8 badges, playing)
+### fairy-average-2-r3x54 (8 badges, done)
 - **9:49 SealedChamber_InnerRoom**: SealedChamber_InnerRoom: facing the back wall with 8 badges and two Pokémon, interact shows garbled text ("ÊÉëàì ÂçÛÌà +ÀÉßçëÎわ ..." — unreadable glyphs) before the correct line "It sounded as if a door opened somewhere far away." Also the Dig prompt in the outer room says "escape ... return to UNDERWATER" which is confusing when you only want to use Dig to reach the inner room.
 - **10:08 IslandCave**: Island Cave (Route 105), inner wall at about (8,20): pressing A on it shows garbled text, unreadable symbols instead of words, before the puzzle. Walking the lap is needed to open it; the text itself is not readable.
 
@@ -26,12 +27,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **0:27 RustboroCity_PokemonCenter_1F**: Lost to Roxanne at Flabebe L13 with the Exp Share; Geodude/Amaura/Nosepass beat a lone Flabebe. Only one Pokémon in the team and few fairy catches so far, so the first Gym looks hard for a solo run.
 - **3:52 PetalburgCity_PokemonCenter_1F**: Petalburg Gym (Norman) team Spinda 31, Vigoroth 31, Kecleon 32, Linoone 33, Slaking 35 beat my L33-35 fairy team with auto play in 24 turns. Normal types are neutral to Fairy, so the team has little super-effective damage; the Gym is a hard step after Lavaridge. Pre-rematch I need more levels or a better attacker.
 
-### fairy-average-2-r3x54 (8 badges, playing)
+### fairy-average-2-r3x54 (8 badges, done)
 - **1:14 RustboroCity_PokemonCenter_1F**: Rustboro gym: Roxanne's Geodude uses Rock Tomb (speed-dropping) and kills a 37-HP Cleffa and a 42-HP Snubbull in a few turns; there's nothing in the early game to counter Rock types for a Fairy monotype except Ice Fang. Team was under-levelled (~L12-14) for the first gym with no warning, and the Fairy moves can't hurt Rock types cheaply.
 
 ## Ideas (0)
 
-## Reviews (23)
+## Reviews (24)
 
 ### fairy-average-0-r3x54 (8 badges, playing)
 - **0:57 RustboroCity_Gym**: 6/10 for now. Roxanne was a fair first Gym: her Geodude, Amaura and Nosepass were beaten by Fairy types in 12 turns with auto play, and the team felt capable without being overpowered. The early game was rougher than it needed to be: Tiana beat my Togepi twice in Petalburg because it was poisoned and I had no healing, and I had to heal twice in one Gym run. Catching Fairy-types on Route 102 (Cleffa, Snubbull, Ralts) worked well and kept the monotype goal fun.
@@ -52,7 +53,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:23 FortreeCity_Gym**: 8/10 — Winona's gym was a fun fight: six Flying birds in a tough sequence, and it felt good when Granbull, Azumarill and Grimmsnarl carried it through with Fairy and Dark moves. The Fortree gym's tree-maze floor with arrows is a nice change. It runs long though: the gym is a sea of trainers, so one run wears out the party and there is a lot of walking back to the Pokémon Center. Bosses feel strong for a monotype run, but Fairy coverage vs Flying is thin, so Rock Tomb and Brave Bird matter more than I'd like.
 - **9:19 SootopolisCity_PokemonCenter_1F**: 8/10 for the Rain Badge stretch: the Fairy-only team carries the whole climb (Floette, Azumarill, Clefairy, Gardevoir and Milotic feel strong), Juan's Water/Dragon gym is fun because the Fairy typing shrugs off Kingdra. The Sky Pillar and Wallace's trials (Rapidash Galar, Gardevoir, Primarina guardians) are memorable, and the Xerneas encounter at the top is a great beat. Downsides: the quest log lagged behind the story (it still said 'climb the Sky Pillar' after I was at the top), and the Xerneas catch attempt walked into a scripted scene where the Master Ball could not be used. Bosses felt fair when the team was levelled to 55+.
 
-### fairy-average-2-r3x54 (8 badges, playing)
+### fairy-average-2-r3x54 (8 badges, done)
 - **1:33 RustboroCity_Gym**: 6/10. Fun moments: Birch's lab start, beating Roxanne with Snubbull's Ice Fang and Draining Kiss, and catching Cleffa, Snubbull and Ralts along the way. Dragging: the Route 104 to Rustboro stretch leaves a Fairy-only team badly underleveled, and a lost gym fight means a long walk back to heal and grind. Confusing: it is not obvious which Fairy moves hit which types, and wild Sandshrew at L8 beat my team in the Petalburg Pokemon Center area. The Fairy monotype is a real limit: few Fairy-type Pokemon show up early, so the team leans on Normal and Dark moves and felt thin against Roxanne's Rock Tomb. Snubbull and Fidough are charming and held up well once levelled, but I'd want more early Fairy catches to feel powerful against bosses.
 - **2:10 DewfordTown_Gym**: 8/10. The Dewford stretch was fun: Mr. Briney's boat ride is a nice moment, and the Brawly gym fell quickly to Fairy moves since Fighting types take super-effective hits from Fairy (Draining Kiss and Play Rough carried). Fidough died to a poisoned Croagunk's Venoshock, so poison coverage for Fairy types is thin, and Clefairy was left at 19/64 HP going in, which I had to work around. The team of Snubbull, Fidough, Clefairy and Ralts felt powerful against Brawly, but with a monotype the choice of Pokémon is narrow and each gym is a slog of the same few moves.
 - **3:10 MauvilleCity_Gym**: 6/10. Wattson's gym was fun once I worked out it: the rigged doors are a nice touch, and his Magneton (Thunder Wave, Supersonic, Shock Wave, Super Potion) is a real threat to a Fairy team. Fairy-only offence is weak against Steel and Electric types, since Steel resists Fairy, so Play Rough and Disarming Voice barely scratched Magneton and I lost two earlier tries before it clicked. Super Potion healing the boss mid-fight felt harsh when he was almost down. The team felt strong enough against his Electric types, but against Steel bosses it depends on Fire and Dark moves, which is limiting for a monotype run.
@@ -61,6 +62,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:37 FortreeCity_Gym**: 8/10. Since Balance Badge the stretch was fun: Norman's rematch was a real fight, Fortree's Winona gym had a satisfying chain of flyers, and the Fairy team (Granbull, Gardevoir, Clefairy, Dachsbun, Klefki, Mime Jr.) felt strong once levelled. The EXP Share keeps the whole party moving, which made the grind painless. What dragged was the long walk between Dewford, Route 120 and Fortree, and the Winona fight took 39 turns with almost the whole party fainting, so the boss felt heavy against a team with few answers to Flying. Move choice kept mattering: Mime Jr. got a level-up prompt for Dazzling Gleam at a moment where I had to read the move screen carefully.
 - **7:52 MossdeepCity_Gym**: 8/10 Mossdeep's twin gym is a fun gimmick: the double battle with Tate & Liza feels distinct from the earlier leaders, and the "one mind, one type" banter is charming. Our Fairy team felt powerful enough, though four of six fainted in this fight and it was won mostly by the last ones standing, so the fight asks for more care than it looks like. The Trick House area around the gym is a bit of a maze with many statues and trainers, which is fun for a few minutes but slow to walk through. Overall the pacing is good so far: each gym has a clear identity and the Team Magma/Aqua hideouts break things up nicely.
 - **9:32 SootopolisCity_PokemonCenter_1F**: 8/10 for the Rain Badge fight with Juan: a fun, theatrical gym with a clear water-themed team, and Granbull carried most of it. The gym door being shut until the Kyogre/Groudon story resolves was a nice touch that made the town feel connected to the plot. Four of my team fainted in the battle though, so a bit more healing or a warning would have helped. The Juan post-battle speech about needing three legendaries and gym vouching is clear and gives direction.
+- **12:03 LittlerootTown_BrendansHouse_2F**: 8/10. The best part was the whole run feeling like a real journey: eight badges, the Elite Four in a row, then the Hall of Fame ceremony with the team lined up, which felt like a payoff. The worst part was Champion Wallace: his team is all Water (Gorebyss, Relicanth, Ludicolo, Whiscash, Milotic, and a Mega Gyarados at L73), and a Fairy-type team with only a few Psychic and Fairy moves had to grind through it, losing the first try and winning the second at about Lv64-80. The Fairy team felt powerful against Sidney, Phoebe, Glacia and Drake, where the type matchups do the work, but Wallace's Mega and Water coverage made it a fight, not a formality. Post-credits, the title screen came back with Continue showing the finished save, which is fine, but the first screen after the credits was a black screen with no explanation.
 
 ## Screens and menus (15)
 
@@ -77,7 +79,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:23 FortreeCity_Gym**: The party's move screen after a level-up or evolution: the "forget which move" prompt is a Yes/No box that drops you into a list with no clear label of which slot is the new move. Show the new move's name at the top and mark the slot to replace, and keep the Yes/No text readable in the battle box.
 - **9:19 SootopolisCity_PokemonCenter_1F**: The PC swap report lists 'of your type' Pokemon in PC, but Grimmsnarl got sent to the PC when I took out Milotic with no warning which one was left out; a prompt showing which party member will go to the PC would help.
 
-### fairy-average-2-r3x54 (8 badges, playing)
+### fairy-average-2-r3x54 (8 badges, done)
 - **1:33 RustboroCity_Gym**: Pokédex INFO page (Bulbasaur, seen but not owned): the genus shows "?????", HT and WT show question marks, and the description box at the bottom is an empty white panel. The list also shows "----------" for unseen entries with no sign of how many are left to find. Change: show a short hint in the empty description box (e.g. "Catch it to see its entry") and a per-type count of owned Fairy Pokémon, so the screen says what to do next.
 - **2:10 DewfordTown_Gym**: Quest log: the list shows "NEW" badges on every entry, including ones already seen, so it is hard to tell which quest is fresh. The text box under the list is small, and the "Open 5 / Done 0" counter is cramped in the top bar. Change: clear the NEW tag once an entry is read, and let the description box grow to show the full entry without a page turn.
 - **3:10 MauvilleCity_Gym**: Pokédex list screen (START > POKéDEX): it shows every species in national order with blank "----------" slots, and the header "Fairy caught 12/75" is useful but small. For a monotype run it would help to filter the list to your own type by default, and to show the count in a clearer place. Otherwise it is readable on white cards.
@@ -93,7 +95,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### fairy-average-1-r3x54 (8 badges, playing)
 - **1:26 RusturfTunnel**: Team Aqua stole Devon's goods and I must chase the thief east along Route 116; the Rusturf Tunnel east end is blocked by breakable rocks (Rock Smash needs Badge 3). Where is the thief and how do I continue?
 
-### fairy-average-2-r3x54 (8 badges, playing)
+### fairy-average-2-r3x54 (8 badges, done)
 - **8:37 SootopolisCity**: After the Rayquaza scene at Sootopolis, where is the entrance to the Cave of Origin (Wallace)? Dive from Route 126 reached Sootopolis, but go finds no way to Cave of Origin.
 - **8:45 MauvilleCity**: Where is the Rapidash guardian for the Sky Pillar trial (Valerie, Route 117 / Mauville)? I walked Route 117 and Mauville and found no Rapidash.
 

@@ -110,3 +110,27 @@
 - [10:43, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
 - [10:51, 8 badges, VictoryRoad_B1F] (auto) Caught: MISDREAVUS:61. Party: GRANBULL:73 MIME_JR:66 KLEFKI:64 DACHSBUN:65 CLEFAIRY:67 GARDEVOIR:61.
 - [11:00, 8 badges, VictoryRoad_B1F] (auto) Caught: RAPIDASH:61. Party: GRANBULL:74 MIME_JR:66 KLEFKI:65 DACHSBUN:66 CLEFAIRY:68 GARDEVOIR:62.
+- [11:04, 8 badges, EverGrandeCity_PokemonCenter_1F] [11:05, 8 badges, EverGrandeCity] Through Victory Road (Michelle beaten, boulders pushed). Now in Ever Grande City, healing before the League. Party: GRANBULL:74 MIME_JR:66 KLEFKI:65 DACHSBUN:66 CLEFAIRY:68 GARDEVOIR:62. Next: League hall (stock REVIVES), Elite Four.
+- [11:16, 8 badges, EverGrandeCity_PokemonLeague_1F] [11:20, 8 badges, EverGrandeCity] Beat rival MAY before League door (Revavroom, Beedrill, Amoonguss, Dustox, Arbok, Venusaur-mega). Gardevoir fainted to Gunk Shot in that fight (Poison 2x on Fairy). Wild Hatterene (Victory Road B2F) is hard-hitting; wasted Great Balls on it. Next: heal, buy REVIVES at League, Elite Four.
+- [11:16, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GARDEVOIR:62 MIME_JR:68 KLEFKI:66 DACHSBUN:67 CLEFAIRY:69 GRANBULL:75. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:20, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:21, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GARDEVOIR:63 MIME_JR:69 KLEFKI:67 DACHSBUN:68 CLEFAIRY:69 GRANBULL:75. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:24, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:25, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GARDEVOIR:63 MIME_JR:69 KLEFKI:67 DACHSBUN:69 CLEFAIRY:70 GRANBULL:76. Theirs: DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [11:30, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:30, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GARDEVOIR:63 MIME_JR:70 KLEFKI:68 DACHSBUN:69 CLEFAIRY:70 GRANBULL:76. Theirs: KINGDRA:69 DURALUDON:69 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [11:33, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:34, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GARDEVOIR:63 MIME_JR:71 KLEFKI:69 DACHSBUN:70 CLEFAIRY:71 GRANBULL:77. Theirs: GOREBYSS:65 RELICANTH:65 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73.
+- [11:38, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to WALLACE: GOREBYSS:65 RELICANTH:65 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73. Party: GARDEVOIR:63 MIME_JR:71 KLEFKI:69 DACHSBUN:71 CLEFAIRY:71 GRANBULL:77.
+- [11:39, 8 badges, EverGrandeCity_PokemonLeague_1F] Lost Champion WALLACE (Gorebyss, Relicanth, Ludicolo, Whiscash, Milotic, Gyarados L73; all Water-based). Lost the League run so Elite Four restarts. Taught Gardevoir Thunderbolt (replaced Dazzling Gleam). Energy Ball not learnable by team. Team: Gardevoir L63 Mega, Mime Jr L71, Klefki L69, Dachsbun L71, Clefairy L71, Granbull L77. Next: redo Elite Four (Sidney first), then Wallace again.
+- [11:39, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GARDEVOIR:63 MIME_JR:71 KLEFKI:69 DACHSBUN:71 CLEFAIRY:71 GRANBULL:77. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:43, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:43, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GARDEVOIR:64 MIME_JR:72 KLEFKI:69 DACHSBUN:71 CLEFAIRY:71 GRANBULL:78. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:48, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:48, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GARDEVOIR:64 MIME_JR:72 KLEFKI:69 DACHSBUN:72 CLEFAIRY:72 GRANBULL:78. Theirs: DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [11:53, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:53, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GARDEVOIR:64 MIME_JR:73 KLEFKI:70 DACHSBUN:72 CLEFAIRY:73 GRANBULL:79. Theirs: KINGDRA:69 DURALUDON:69 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [11:56, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:56, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: GARDEVOIR:64 MIME_JR:74 KLEFKI:71 DACHSBUN:73 CLEFAIRY:73 GRANBULL:80. Theirs: GOREBYSS:65 RELICANTH:65 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73.
+- [11:57, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: GARDEVOIR_MEGA:64 MIME_JR:74 KLEFKI:71 DACHSBUN:73 CLEFAIRY:73 GRANBULL:80. Theirs: GOREBYSS:65 RELICANTH:65 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73.
+- [12:03, 8 badges, LittlerootTown_BrendansHouse_2F] [final] Run reached the Hall of Fame: all 8 badges, Elite Four and Champion Wallace beaten (try 2). Save shows Continue at 12:03, 8 badges, Pokedex 33. Reviewed the game as 8/10 with notes on Wallace's Water team and the post-credits black screen.
