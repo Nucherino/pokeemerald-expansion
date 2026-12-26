@@ -7,3 +7,4 @@
 - [9:13, 8 badges, Route111] Route 111 Desert Ruins door is blocked ("something blocks the way") — the big rock formation north of the Route 111 spot near (29,87) won't open; unsure whether Rock Smash or Strength or a story step opens it.
 - [9:16, 8 badges, Route134] Route 134 dark patch in the sea to DIVE at, which opens the sealed ruins for the Regi legendaries (Desert Ruins, Island Cave, Ancient Tomb doors do not open).
 - [9:48, 8 badges, Route111] Route 111 Desert Ruins door (29,87) is blocked by a big rock formation; how do I get in to Regirock?
+- [11:14, 8 badges, EverGrandeCity_PokemonLeague_1F] How to beat Phoebe's all-Ghost team as a Fighting monotype team in Pokemon Emerald Monotype hack (Fighting moves do nothing to Ghost types)

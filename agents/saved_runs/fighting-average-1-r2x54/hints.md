@@ -9,3 +9,4 @@
 - [8:31, 8 badges, Route134] On Route 134 at sea, where exactly is the dark patch to DIVE into that opens the sealed ruins (Desert Ruins, Route 111)? I see only open water in view.
 - [9:26, 8 badges, LilycoveCity_PokemonCenter_1F] Route 134 dark patch for DIVE: which exact water tile on Route 134 is the dive spot that opens the Desert Ruins / sealed ruins?
 - [9:29, 8 badges, Route111] Desert Ruins on Route 111: the door at its entrance is blocked (steps up say something blocks, go says going round in a loop). Not sure what opens it; the quest log says what opens the ruins is under the sea, DIVE on Route 134.
+- [11:50, 8 badges, Route105] How do I reach the Island Cave on Route 105 to get the sleeping legendary, and what opens the Desert Ruins?
