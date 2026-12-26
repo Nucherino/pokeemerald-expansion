@@ -1,0 +1,15 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GRASS, starter GROOKEY:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Run start: Grookey (grass starter) L6. Beat rival May on Route 103, got Pokedex, Dexnav, Exp Share, 5 Poke Balls. Plan: monotype GRASS only; catch grass types (Route 102 Seedot/Lotad etc.), then Petalburg Gym (Norman).
+- [0:13, 0 badges, Route102] (auto) Caught: POOCHYENA:7. Party: GROOKEY:12 SEEDOT:7.
+- [0:18, 0 badges, Route102] (auto) Caught: LOTAD:9. Party: SEEDOT:11 GROOKEY:13 LOTAD:9.
+- [0:19, 0 badges, Route102] (auto) Caught: BUDEW:9. Party: SEEDOT:12 GROOKEY:13 LOTAD:9 BUDEW:9.
+- [0:21, 0 badges, PetalburgCity_Gym] [0:22, Petalburg Gym] Saw Norman/Wally story scene (Wally caught Budew; we watched). Next: Rustboro, Roxanne gym. Team: Seedot L12, Grookey L13, Lotad L9, Budew L9. Plan: Route 104 -> Rustboro.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: LOMBRE:14 GROOKEY:14 BUDEW:13 NUZLEAF:14. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: LOMBRE:14 GROOKEY:15 BUDEW:14 NUZLEAF:14.
+- [0:37, 1 badges, RustboroCity_Gym] [0:35, Rustboro] Badge 1 STONE BADGE (Roxanne) earned. Team: Lombre L14, Grookey L14, Budew L13, Nuzleaf L14. Healed at Rustboro PC. Next: Route 104 done; go to Dewford / Mauville etc. Next gym: Dewford (Brawly, Fighting) — grass ok. Keep catching grass types.
+- [0:52, 1 badges, Route104] (auto) Caught: ODDISH:14. Party: LOMBRE:18 THWACKEY:18 BUDEW:17 NUZLEAF:17 ODDISH:14.
+- [0:55, 1 badges, DewfordTown_PokemonCenter_1F] Took Mr Briney's boat Route104 -> Dewford (Yes to sail). Caught Oddish L14 on Route 104. Team: Lombre18 Thwackey18 Budew17 Nuzleaf17 Oddish14. Healed in Dewford PC. Next: Brawly gym (Fighting; grass neutral). Also deliver LETTER to Steven (story).
+- [1:00, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NUZLEAF:18 THWACKEY:18 BUDEW:18 ODDISH:17 LOMBRE:19. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:04, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18. Party: NUZLEAF:18 THWACKEY:18 BUDEW:19 ODDISH:17 LOMBRE:19.
+- [1:06, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: NUZLEAF:18 THWACKEY:19 BUDEW:19 ODDISH:17 LOMBRE:19. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.

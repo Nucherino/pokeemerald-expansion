@@ -1,0 +1,22 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GRASS, starter TREECKO:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, LittlerootTown_ProfessorBirchsLab] Monotype GRASS run. Starter Treecko. Got Pokedex, DexNav, Exp Share, 5 Poke Balls from lab/rival MAY (MAY beat on Route 103 with Venipede). Next: Petalburg Gym (father Norman), then Route 104. Only catch GRASS types.
+- [0:16, 0 badges, Route104] (auto) Caught: ODDISH:7. Party: TREECKO:12 ODDISH:7.
+- [0:22, 0 badges, RustboroCity_PokemonCenter_1F] Reached Rustboro City (Next: Roxanne gym). Party Treecko L13, Oddish L10. Got Great Ball. Healing before gym.
+- [0:24, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TREECKO:14 ODDISH:13. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:25, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 ARCHEN:10 NOSEPASS:13. Party: TREECKO:14 ODDISH:13.
+- [0:29, 0 badges, Route104] (auto) Caught: POOCHYENA:10. Party: TREECKO:15 ODDISH:13 BUDEW:11.
+- [0:31, 0 badges, Route104] (auto) Caught: SHROOMISH:11. Party: GROVYLE:16 ODDISH:14 BUDEW:13 SHROOMISH:11.
+- [0:33, 0 badges, RustboroCity_PokemonCenter_1F] Lost first Roxanne attempt (Treecko L14 fainted to Geodude/Archen/Nosepass). Caught Budew, Shroomish (both GRASS). Treecko evolved to GROVYLE L16. Team: Grovyle16 Oddish14 Budew13 Shroomish11. Bought potions/balls. Training on Route 104 then retry Roxanne with Grovyle leading (Archen is flying: avoid Grass-weak? Rock/Ground foes are weak to grass).
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: GROVYLE:16 ODDISH:14 BUDEW:13 SHROOMISH:11. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GROVYLE:16 ODDISH:14 BUDEW:14 SHROOMISH:13.
+- [0:35, 1 badges, RustboroCity_Gym] BADGE 1 (Stone) from Roxanne. Team: Grovyle L16, Oddish L14, Budew L13, Shroomish L12. Next: Route 116/Dewford? Use state for next. Heal before going on.
+- [0:38, 1 badges, RustboroCity_DevonCorp_1F] [0:38, 1 badge, RustboroCity_DevonCorp_1F] Story: Team Aqua stole Devon's goods; chasing thief east on Route 116. Team Grovyle16 Oddish14 Budew14 Shroomish13. Badge 1 Stone.
+- [0:58, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GROVYLE:19 ODDISH:18 BUDEW:18 SHROOMISH:17. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:01, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:01, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GROVYLE:19 ODDISH:19 BUDEW:18 SHROOMISH:18.
+- [1:02, 2 badges, DewfordTown_PokemonCenter_1F] [1:02, 2 badges, DewfordTown_PokemonCenter_1F] Beat Brawly (Knuckle Badge, TM44 Bulk Up). Team Grovyle19 Oddish19 Budew18 Shroomish18, all GRASS(-ish). Next: deliver Mr. Stone's letter to Steven in Granite Cave (Route 106). Heal before cave.
+- [1:05, 2 badges, GraniteCave_B1F] (auto) Caught: APPLIN:16. Party: GROVYLE:20 ODDISH:19 BUDEW:19 SHROOMISH:18 APPLIN:16.
+- [1:06, 2 badges, GraniteCave_B2F] (auto) Caught: MORELULL:16. Party: GROVYLE:20 ODDISH:19 BUDEW:19 SHROOMISH:18 APPLIN:16 MORELULL:16.
+- [1:10, 2 badges, DewfordTown_PokemonCenter_1F] [1:10, 2 badges, DewfordTown_PokemonCenter_1F] Delivered Mr Stone's letter to Steven (TM65 Seed Bomb; taught Shroomish and Grovyle). Caught Applin L16 and Morelull L16 (both GRASS-type). Next: DEVON's goods to CAPT. STERN in Slateport (Shipyard; ask DOCK). Team Grovyle20 Oddish19 Budew19 Shroomish18 Applin16 Morelull16.
+- [1:14, 2 badges, SlateportCity_OceanicMuseum_1F] Run taken over at 1:14, Slateport Oceanic Museum. Team: Grovyle L21, Oddish L20, Budew L20, Shroomish L20, Applin L17, Morelull L17 (all grass-type). Next: deliver DEVON's goods to Capt. Stern.

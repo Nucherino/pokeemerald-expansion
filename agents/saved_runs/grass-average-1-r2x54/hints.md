@@ -1,0 +1,1 @@
+- [0:06, 0 badges, Route103] Route 103 north of Oldale: the story says meet Prof. Birch's child there, but the boy at (20,12) only says 'My Pokemon is staggeringly tired' and won't battle. Where is the child?

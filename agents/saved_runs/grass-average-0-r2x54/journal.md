@@ -1,0 +1,17 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GRASS, starter CHIKORITA:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Start: chose Chikorita (L5). Beat rival MAY on Route 103 (she gives Pokedex, DexNav, Exp Share, 5 Poke Balls at Birch's lab). Team is grass-only: catch grass types (Budew on Route 103 is GRASS/POISON). Next: Petalburg Gym (father Norman).
+- [0:08, 0 badges, Route103] (auto) Caught: BUDEW:2. Party: CHIKORITA:6 BUDEW:2.
+- [0:31, 0 badges, PetalburgCity_Gym] Petalburg Gym: Norman refuses a battle until 4 badges (says go to Rustboro first). Heading to Rustboro Gym (Roxanne). Team: Chikorita L10, Budew L8. Catch grass types on the way.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BUDEW:13 CHIKORITA:14. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:42, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 ARCHEN:10 NOSEPASS:13. Party: BUDEW:14 CHIKORITA:14.
+- [0:42, 0 badges, RustboroCity_PokemonCenter_1F] LOST to Roxanne (Geodude L11, Archen L10, Nosepass L13) at 0 badges. Team Budew L14, Chikorita L14. Need more levels and grass catches before retry. Training on wild grass next.
+- [0:58, 0 badges, PetalburgWoods] (auto) Caught: SHROOMISH:11. Party: BAYLEEF:16 BUDEW:16 SHROOMISH:11.
+- [0:59, 0 badges, PetalburgCity_PokemonCenter_1F] Caught SHROOMISH L11 in Petalburg Woods. Chikorita evolved to BAYLEEF L16. Team: Bayleef 16, Budew 16, Shroomish 11. Plan: train to ~L20 then retry Roxanne.
+- [1:06, 0 badges, PetalburgWoods] (auto) Caught: ODDISH:11. Party: BUDEW:17 BAYLEEF:17 SHROOMISH:13 ODDISH:11.
+- [1:21, 0 badges, PetalburgWoods] (auto) Caught: SEEDOT:11. Party: BAYLEEF:19 BUDEW:18 SHROOMISH:15 ODDISH:15 SEEDOT:11.
+- [1:22, 0 badges, PetalburgCity_PokemonCenter_1F] [1:10, 0 badges] Caught SEEDOT L11 in Petalburg Woods. Team: Bayleef 19, Budew 18, Shroomish 15, Oddish 15, Seedot 11. Healed at Petalburg. Next: walk to Rustboro and challenge Roxanne (earlier loss at L14).
+- [1:24, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: BAYLEEF:19 BUDEW:18 SHROOMISH:15 ODDISH:15 SEEDOT:11. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [1:25, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:25, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: BAYLEEF:19 BUDEW:19 SHROOMISH:16 ODDISH:15 SEEDOT:12.
+- [1:25, 1 badges, RustboroCity_Gym] [1:15, 1 badge STONE] Beat Roxanne at Rustboro with auto. Party: Bayleef 19, Budew 19, Shroomish 16, Oddish 15, Seedot 12. Got TM06 Rock Tomb. Next: Dewford/Mauville route to Gym 2 (Brawly/Wattson order per map) — check quest log.
+- [1:43, 1 badges, RustboroCity_DevonCorp_3F] [1:44, 1 badge] Devon goods recovered from Team Aqua grunt in Rusturf Tunnel; returned to Mr. Stone at Devon Corp Rustboro; got PokéNav, Letter, Great Ball. Team: Bayleef 20, Budew 19, Shroomish 17, Oddish 17, Nuzleaf 15 (Seedot evolved). Next: sailor to Dewford / Gym 2.
