@@ -112,3 +112,30 @@
 - [12:04, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
 - [12:10, 8 badges, Route124] (auto) Caught: JELLICENT:61. Party: NOCTOWL:62 BANETTE:70 DUSCLOPS:68 MIMIKYU_DISGUISED:64 BRAMBLEGHAST:67 LAMPENT:64.
 - [12:27, 8 badges, MarineCave_End] (auto) Caught: FLUTTER_MANE:55. Party: LAMPENT:65 BANETTE:72 DUSCLOPS:69 NOCTOWL:65 BRAMBLEGHAST:69 MIMIKYU_DISGUISED:65.
+- [12:42, 8 badges, TerraCave_End] [12:42, 8 badges] Legends 3/3 done: Groudon-cave (TerraCave via Route118 door 42,6; Maxie boss auto) then Marshadow at bottom row (beaten). Victory Road open -> Ever Grande. Route118 totem den at (9,6) fine. Next: heal, buy revives, Ever Grande League.
+- [12:59, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [13:22, 8 badges, VictoryRoad_1F] (auto) Caught: GHOLDENGO:61. Party: NOCTOWL:70 BANETTE:76 DUSCLOPS:73 MIMIKYU_DISGUISED:69 BRAMBLEGHAST:72 LAMPENT:67.
+- [13:28, 8 badges, EverGrandeCity_PokemonLeague_1F] [run start: taking over at Ever Grande League hall, 8 badges, party NOCTOWL70 BANETTE77 DUSCLOPS73 MIMIKYU70 BRAMBLEGHAST73 LAMPENT68. Plan: heal, stock revives/hyper potions, then Elite Four.]
+- [13:29, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: NOCTOWL:70 BANETTE:77 DUSCLOPS:73 MIMIKYU_DISGUISED:70 BRAMBLEGHAST:73 LAMPENT:68. Theirs: MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [13:31, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:31, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: NOCTOWL:71 BANETTE:77 DUSCLOPS:74 MIMIKYU_DISGUISED:70 BRAMBLEGHAST:73 LAMPENT:68. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [13:35, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:36, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: NOCTOWL:71 BANETTE:78 DUSCLOPS:74 MIMIKYU_DISGUISED:71 BRAMBLEGHAST:74 LAMPENT:69. Theirs: DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [13:39, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:39, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: NOCTOWL:71 BANETTE:78 DUSCLOPS:75 MIMIKYU_DISGUISED:71 BRAMBLEGHAST:75 LAMPENT:70. Theirs: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70.
+- [13:45, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70. Party: NOCTOWL:71 BANETTE:79 DUSCLOPS:75 MIMIKYU_DISGUISED:72 BRAMBLEGHAST:75 LAMPENT:70.
+- [13:45, 8 badges, EverGrandeCity_PokemonLeague_1F] [LOSS vs DRAKE (E4 #4) 26 turns on auto. Team Dragon: Shelgon, Altaria, Flygon, Druddigon, Dragonite, Salamence. Ghost moves are neutral to Dragon; only Fairy (Moonblast on Noctowl, Play Rough on Mimikyu) is super effective. Plan: rerun Sidney/Phoebe/Glacia on auto, then fight Drake turn by turn using Moonblast/Play Rough and X items.]
+- [13:45, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: NOCTOWL:71 BANETTE:79 DUSCLOPS:75 MIMIKYU_DISGUISED:72 BRAMBLEGHAST:75 LAMPENT:70. Theirs: MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [13:47, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:48, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: NOCTOWL:71 BANETTE:79 DUSCLOPS:76 MIMIKYU_DISGUISED:73 BRAMBLEGHAST:75 LAMPENT:71. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [13:50, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:51, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: NOCTOWL:72 BANETTE:80 DUSCLOPS:76 MIMIKYU_DISGUISED:73 BRAMBLEGHAST:76 LAMPENT:71. Theirs: DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [13:54, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:54, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: NOCTOWL:72 BANETTE:80 DUSCLOPS:77 MIMIKYU_DISGUISED:73 BRAMBLEGHAST:77 LAMPENT:72. Theirs: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70.
+- [13:55, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: NOCTOWL:72 BANETTE:80 DUSCLOPS:77 MIMIKYU_DISGUISED:73 BRAMBLEGHAST:77 LAMPENT:72. Theirs: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70.
+- [13:58, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:58, 8 badges, EverGrandeCity_DrakesRoom] Beat DRAKE (try 2) with Mimikyu, Banette, Lampent, Dusclops. Mimikyu paralyzed and lost to Druddigon; Mega Salamence (Crunch/EQ) is the real threat to Banette/Lampent. Next: Champion. Heal then fight.
+- [13:58, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: NOCTOWL:72 BANETTE:81 DUSCLOPS:77 MIMIKYU_DISGUISED:74 BRAMBLEGHAST:77 LAMPENT:72. Theirs: WAILORD:66 TENTACRUEL:66 LUDICOLO:67 WHISCASH:68 MILOTIC:69 GYARADOS:72.
+- [14:02, 8 badges, EverGrandeCity_HallOfFame] [HALL OF FAME reached, 8 badges, play time 14:02, team Noctowl/Banette/Dusclops/Mimikyu/Bramblegyhast/Lampent all alive] Calling heal() in the Champion's room ran into Wallace's dialogue and the whole Champion fight resolved without a battle report (no Wallace battle text shown); then Hall of Fame and credits. Next: nothing in the story left; the run goal is met.
+- [14:02, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: goal reached (Hall of Fame, 8 badges, play time 14:02). Final team: Noctowl L73, Banette L82, Dusclops L78, Mimikyu L74, Bramblegast L78, Lampent L73. Wallace fight was not seen (heal() in the Champion's room resolved it).
+- [14:02, 8 badges, LittlerootTown_BrendansHouse_2F] Run over at the Hall of Fame goal. Final notes are filed.

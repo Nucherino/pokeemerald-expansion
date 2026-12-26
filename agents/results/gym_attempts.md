@@ -23,11 +23,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA rematch | 3 | 3 | 1.0 | 10.7 | 0.7 |
 | TATE_AND_LIZA rematch | 2 | 2 | 1.0 | 9.0 | 3.0 |
 | JUAN rematch | 2 | 2 | 1.0 | 11.5 | 0.0 |
-| SIDNEY | 2 | 1 | 2.0 | 8.0 | 6.5 |
-| PHOEBE | 2 | 2 | 1.5 | 7.5 | 0.0 |
-| GLACIA | 2 | 1 | 1.5 | 7.0 | 0.0 |
-| DRAKE | 2 | 2 | 1.0 | 7.5 | 0.0 |
-| WALLACE | 2 | 2 | 1.0 | 6.0 | 0.0 |
+| SIDNEY | 3 | 2 | 2.0 | 9.0 | 8.3 |
+| PHOEBE | 3 | 3 | 1.7 | 8.3 | 0.0 |
+| GLACIA | 3 | 2 | 1.7 | 8.0 | 0.0 |
+| DRAKE | 3 | 2 | 1.3 | 8.3 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 7.0 | 0.0 |
 
 ## ghost-average-0-all54
 
@@ -154,6 +154,33 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN rematch, try 1: won** (+11 above; before: 0 wild, 0 trainers, 10 min)
   - LAMPENT:63 BANETTE:69 DUSCLOPS:67 MIMIKYU_DISGUISED:63 BRAMBLEGHAST:66 NOCTOWL:62
   - against CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **SIDNEY, try 1: won** (+9 above; before: 12 wild, 21 trainers, 84 min)
+  - NOCTOWL:70 BANETTE:77 DUSCLOPS:73 MIMIKYU_DISGUISED:70 BRAMBLEGHAST:73 LAMPENT:68
+  - against MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - NOCTOWL:71 BANETTE:77 DUSCLOPS:74 MIMIKYU_DISGUISED:70 BRAMBLEGHAST:73 LAMPENT:68
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - NOCTOWL:71 BANETTE:78 DUSCLOPS:74 MIMIKYU_DISGUISED:71 BRAMBLEGHAST:74 LAMPENT:69
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 1: lost** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - NOCTOWL:71 BANETTE:78 DUSCLOPS:75 MIMIKYU_DISGUISED:71 BRAMBLEGHAST:75 LAMPENT:70
+  - against SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70
+- **SIDNEY, try 2: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - NOCTOWL:71 BANETTE:79 DUSCLOPS:75 MIMIKYU_DISGUISED:72 BRAMBLEGHAST:75 LAMPENT:70
+  - against MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - NOCTOWL:71 BANETTE:79 DUSCLOPS:76 MIMIKYU_DISGUISED:73 BRAMBLEGHAST:75 LAMPENT:71
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - NOCTOWL:72 BANETTE:80 DUSCLOPS:76 MIMIKYU_DISGUISED:73 BRAMBLEGHAST:76 LAMPENT:71
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 2: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - NOCTOWL:72 BANETTE:80 DUSCLOPS:77 MIMIKYU_DISGUISED:73 BRAMBLEGHAST:77 LAMPENT:72
+  - against SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70
+- **WALLACE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - NOCTOWL:72 BANETTE:81 DUSCLOPS:77 MIMIKYU_DISGUISED:74 BRAMBLEGHAST:77 LAMPENT:72
+  - against WAILORD:66 TENTACRUEL:66 LUDICOLO:67 WHISCASH:68 MILOTIC:69 GYARADOS:72
 
 ## ghost-average-2-all54
 

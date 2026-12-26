@@ -3,3 +3,5 @@
 - [9:06, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern there is only a small area with a submarine (SUBMARINE EXPLORER 1) blocking the way; the quest log still says to dive here. What is the next story step after reaching the Seafloor Cavern?
 - [10:47, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokemon faced (0 of 3 so far) and 4 gym leaders rebattled; the state does not say where the legendaries are or which ones count. Giratina flees at Sky Pillar top; where are Rayquaza, Kyogre, Groudon in this hack?
 - [12:05, 8 badges, SootopolisCity_Gym_1F] Victory Road needs 3 legendary Pokémon faced; I have faced only 1 (Giratina at Sky Pillar). Which legendaries should I face next, and where are they in this hack?
+- [12:28, 8 badges, MauvilleCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokémon faced; I have faced 2 of 3 and don't know where the third legend is or which one it is.
+- [13:23, 8 badges, EverGrandeCity] Victory Road in Ever Grande City loops back to Ever Grande City; the way to the Pokemon League hall is not found. Which way through Victory Road leads to the League?
