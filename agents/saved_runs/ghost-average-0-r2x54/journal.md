@@ -71,3 +71,15 @@
 - [5:05, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 5. Party: NOCTOWL:33 HAUNTER:35 SHUPPET:35 SHUPPET:35 SHUPPET:35 DUSKULL:36. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
 - [5:09, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35. Party: NOCTOWL:33 GENGAR:36 SHUPPET:35 SHUPPET:36 SHUPPET:35 DUSKULL:36.
 - [5:15, 4 badges, PetalburgCity_PokemonCenter_1F] Lost Norman gym 5x (Feint Attack Dark from Vigoroth/Slaking one-shots Ghosts). Now training on Route 104 for levels (Gengar L37 = Haunter evolved, Duskull -> Dusclops). Plan: get team to ~L40+ then retry Norman; use Psychic/Sucker Punch/Dark Pulse, Gengar lead.
+- [5:16, 4 badges, Route104] Took over at 5:15, 4 badges, Petalburg Center. Team: Gengar L37, Noctowl L34, Shuppet x3 L36, Dusclops L37. Plan: level on Route 104 to ~L40, then retry Norman (all Normal; use Psychic/Dark/Flying, Ghost moves are 0x).
+- [5:50, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 6. Party: BANETTE:40 GENGAR:39 NOCTOWL:37 BANETTE:39 BANETTE:39 DUSCLOPS:39. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [5:51, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [5:51, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: BANETTE:40 GENGAR:40 NOCTOWL:38 BANETTE:39 BANETTE:39 DUSCLOPS:40.
+- [5:52, 5 badges, PetalburgCity_Gym] Badge 5 (Balance) won from Norman at L40 team. Gengar Psychic, Banette Psychic/Sucker Punch. Next: Mauville/Fortree route; team Gengar L40, Noctowl L38, Banette x3 L39-40, Dusclops L40.
+- [6:05, 5 badges, Route118] (auto) Caught: SHEDINJA:34. Party: BANETTE:42 GENGAR:41 NOCTOWL:38 BANETTE:40 BANETTE:40 DUSCLOPS:40.
+- [6:43, 5 badges, FortreeCity_PokemonCenter_1F] Took over at 6:43, 5 badges, Fortree Gym (before Winona). Team: Dusclops L45, Gengar L45, Noctowl L42, Banette L45, L44, L47. Healing before Winona (Flying gym).
+- [6:48, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DUSCLOPS:46 GENGAR:45 NOCTOWL:42 BANETTE:45 BANETTE:45 BANETTE:47. Theirs: JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [6:53, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:53, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DUSCLOPS:46 GENGAR:46 NOCTOWL:42 BANETTE:46 BANETTE:45 BANETTE:48.
+- [6:53, 6 badges, FortreeCity_Gym] [6:50, 6 badges, FortreeCity_Gym] Won FEATHER BADGE from Winona (auto; Dusclops, Noctowl, Banette fainted but won). Got TM92 Brave Bird. Next: Mossdeep/Sootopolis route; heal first.
+- [7:13, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
