@@ -94,3 +94,21 @@
 - [12:57, 8 badges, MauvilleCity_PokemonCenter_1F] [13:00, 8 badges, MarineCave_End] Legends 3 of 3 done (Walking Wake beaten at MarineCave_End bottom row 9,26). Now: 4 gym leader rematches (Wattson, Flannery, Roxanne, Brawly, Norman, Winona, Tate&Liza, Juan) then Victory Road.
 - [12:58, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: NOIVERN:64 SALAMENCE:62 CYCLIZAR:63 DRAMPA:65 GOODRA:59 TURTONATOR:60. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
 - [13:01, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [13:05, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: GOODRA:60 SALAMENCE:63 CYCLIZAR:64 DRAMPA:65 NOIVERN:65 TURTONATOR:60. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [13:09, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [13:09, 8 badges, LavaridgeTown_Gym_1F] [13:10, 8 badges, LavaridgeTown_Gym_1F] Flannery rematch won (Magmortar, Goodra auto). Leaders rematched 2 of 8. Next: Roxanne (Rustboro), Brawly, Norman, Winona, Tate&Liza, Juan.
+- [13:11, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: NOIVERN:65 SALAMENCE:64 CYCLIZAR:64 DRAMPA:66 GOODRA:60 TURTONATOR:61. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [13:14, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [13:17, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: NOIVERN:66 SALAMENCE:64 CYCLIZAR:65 DRAMPA:67 GOODRA:61 TURTONATOR:62. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [13:19, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [13:19, 8 badges, DewfordTown_Gym] [13:20, 8 badges, DewfordTown_Gym] Rematches won: Flannery, Roxanne, Brawly (4 of 8 counting Wattson). Next: Norman (Petalburg), Winona (Fortree), Tate&Liza (Mossdeep), Juan (Sootopolis). Then Victory Road.
+- [13:20, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: NOIVERN:67 SALAMENCE:64 CYCLIZAR:65 DRAMPA:67 GOODRA:61 TURTONATOR:62. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [13:24, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [13:30, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: NOIVERN:67 SALAMENCE:65 CYCLIZAR:66 DRAMPA:68 GOODRA:62 TURTONATOR:62. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [13:34, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [13:34, 8 badges, FortreeCity_Gym] [13:35, 8 badges, FortreeCity_Gym] Rematches won: Flannery, Roxanne, Brawly, Norman, Winona. Next: Tate&Liza (Mossdeep), Juan (Sootopolis). Then Victory Road.
+- [13:36, 8 badges, Route121] (auto) Caught: DRAGAPULT:61. Party: NOIVERN:68 SALAMENCE:66 CYCLIZAR:66 DRAMPA:68 GOODRA:62 TURTONATOR:63.
+- [13:38, 8 badges, Route121] (auto) Caught: AMPHAROS:61. Party: NOIVERN:68 SALAMENCE:66 CYCLIZAR:66 DRAMPA:68 GOODRA:63 TURTONATOR:63.
+- [13:41, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: NOIVERN:68 SALAMENCE:66 CYCLIZAR:66 DRAMPA:68 GOODRA:63 TURTONATOR:63. Theirs: CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [13:46, 8 badges, LilycoveCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_5: CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58. Party: NOIVERN:68 SALAMENCE:66 CYCLIZAR:67 DRAMPA:69 GOODRA:63 TURTONATOR:64.
+- [13:49, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 2. Party: NOIVERN:68 SALAMENCE:66 CYCLIZAR:67 DRAMPA:69 GOODRA:63 TURTONATOR:64. Theirs: CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
