@@ -1,6 +1,24 @@
 #ifndef GUARD_MONOTYPE_H
 #define GUARD_MONOTYPE_H
 
+// The start menu's window: its width in tiles, and the BG palette of its own (monotype/start_menu.c).
+#define MONOTYPE_START_MENU_WIDTH   8
+#define MONOTYPE_START_MENU_PALETTE 13
+
+enum MonotypeMenuIcon
+{
+    MONOTYPE_ICON_POKEDEX,
+    MONOTYPE_ICON_POKEMON,
+    MONOTYPE_ICON_BAG,
+    MONOTYPE_ICON_POKENAV,
+    MONOTYPE_ICON_QUESTS,
+    MONOTYPE_ICON_CARD,
+    MONOTYPE_ICON_SAVE,
+    MONOTYPE_ICON_OPTION,
+    MONOTYPE_ICON_EXIT,
+    MONOTYPE_ICON_COUNT,
+};
+
 // The rim in the team type's colour round the player's own Pokémon in battle (monotype/rim.c). FALSE: none.
 #define MONOTYPE_TEAM_RIM TRUE
 
@@ -84,6 +102,12 @@ u32 CountMonotypeSpots(void);
 bool8 CheckMonotypeLeagueGate(void);
 u16 MonotypeTypeColor(u32 type);
 u16 MonotypeDexShade(u16 color, u32 toWhite, u32 toBlack); // toWhite and toBlack are out of 32
+// monotype/start_menu.c
+void LoadMonotypeStartMenuPalette(void);
+void DrawMonotypeStartMenuIcon(u32 windowId, enum MonotypeMenuIcon icon, u32 x, u32 y);
+// monotype/trainer_card.c
+void ClearMonotypeBadgeSlots(u16 *frontTilemap, const u8 *badges);
+void DrawMonotypeBadgeSlots(u32 windowId, const u8 *badges);
 // monotype/rim.c
 u16 GetMonotypeRimColor(enum BattlerId battler); // RGB_BLACK: this battler has no rim
 u16 GetMonotypeRimColorOfType(u32 type); // RGB_BLACK: no such type
@@ -140,6 +164,7 @@ extern const u8 EventScript_MonotypeQuestLog[];
 extern const u8 EventScript_MonotypeQuestAdded[];
 extern const u8 EventScript_MonotypeSay[];
 const u8 *GetMonotypeMentorName(u32 type);
+extern const u8 gMonotypeGymTypes[NUM_BADGES];
 bool32 BufferMonotypeStoryLine(u32 id);
 bool8 CheckMonotypeTypeQuest(void);
 bool8 BufferMonotypeDexReward(void);

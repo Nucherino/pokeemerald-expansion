@@ -28,6 +28,8 @@ Build from the repository's root: `make -j4` (the ROM), `make check -j4` (the te
 | `src/monotype/lines.c` | what a boss says about the player's type before the battle |
 | `src/monotype/party_grid.c` | the party screen's two columns of cards: a card's tiles, item name and EXP bar, and the cursor |
 | `src/monotype/quest_log.c` | the quest log's page: what to collect, what is open, what is done |
+| `src/monotype/start_menu.c` | the start menu's icons and the palette they are drawn in |
+| `src/monotype/trainer_card.c` | the Trainer Card's Badge row: the count, and each empty slot's Gym type (its picture: `dev_scripts/monotype_card_gfx.py`) |
 | `src/monotype/tm_facts.c` | a TM's type box and who in the party can learn it, for the TM shop and the Bag |
 | `src/monotype/rim.c` | the rim in the team type's colour round the player's own Pokémon in battle, drawn into the loaded back picture |
 | `src/monotype/battle_anim.c` | the hack's own battle animation tasks and sprites (Moonblast, Bug Buzz, Foul Play, Spark, Rock Slide, Rock Tomb, Bite, Take Down, Night Slash, Air Slash, Acrobatics, Psychic, Psybeam, Dragon Pulse, Water Pulse, Power Gem, Zen Headbutt) |

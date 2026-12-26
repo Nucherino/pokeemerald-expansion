@@ -32,3 +32,13 @@ Three options to draw: (A) QUESTS as a line in the list and the card listed as C
   gives; a person sees their own name.
 - Dec 26, round 3 (tag r3x54, 51 games, 49 finished): 37 games more. Card listed under the player's name: 26; QUESTS behind SELECT easy to miss: 24; the cursor's remembered place (Save, Options): 14. "the 'Aaa' entry (the trainer card) gives no hint of what it opens, so I had to guess" (bug-0).
 - Dec 26, the owner's picks from the three-round report: U1 option C: an icon by each line, QUESTS and CARD in the list, the cursor starts on POKéMON.
+- Dec 26: built (option C). Each line has its icon (app/src/monotype/start_menu.c, the sheet's patterns, in a BG palette
+  of the menu's own), QUESTS and CARD are lines, the SELECT corner box is gone (SELECT still opens the log), the window
+  is a tile wider, and START puts the cursor on POKéMON; back from one of the menu's screens it stays where it was.
+  Not in the sheet: EXIT and RETIRE got a door icon drawn here; the link menu's card line reads CARD too.
+  Checks: make; make check 5751 of 6189 passed, none failed (the rest: TO_DO, known failing, assumption, expected fail); smoke 55/55; story_check WATER clean, its new step
+  start_menu_lines fails without the cursor change ('left on SAVE, it opens again on SAVE'); check_play and
+  check_server passed; docs_check 0 missing. Pictures looked at: all lines, without the Pokédex, before the first
+  Pokémon, Safari, rain, a Grass run, back from the card.
+  Unsure: with the Frontier Pass, CARD opens the pass (the card is inside it), as the player's name did. The made-up
+  START menu of Rustboro's PokéNav lesson (script_menu.c) still looks like the old one (name, no icons): not changed.

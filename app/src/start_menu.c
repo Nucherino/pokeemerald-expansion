@@ -87,8 +87,7 @@ COMMON_DATA bool8 (*gMenuCallback)(void) = NULL;
 
 // EWRAM
 EWRAM_DATA static u8 sSafariBallsWindowId = 0;
-EWRAM_DATA static u8 sQuestsHintWindowId = 0;  // monotype
-EWRAM_DATA static bool8 sQuestsBySelect = FALSE;
+EWRAM_DATA static bool8 sQuestsBySelect = FALSE;  // monotype
 EWRAM_DATA static u8 sBattlePyramidFloorWindowId = 0;
 EWRAM_DATA static u8 sStartMenuCursorPos = 0;
 EWRAM_DATA static u8 sNumStartMenuActions = 0;
@@ -194,24 +193,48 @@ static const struct WindowTemplate sWindowTemplate_PyramidPeak = {
 
 static const u8 sText_MenuDebug[] = _("DEBUG");
 
+// Monotype (UI-009): the card's line says what it opens, not the player's name.
+static const u8 sText_MenuCard[] = _("CARD");
+
 static const struct MenuAction sStartMenuItems[] =
 {
     [MENU_ACTION_POKEDEX]         = {gText_MenuPokedex, {.u8_void = StartMenuPokedexCallback}},
     [MENU_ACTION_POKEMON]         = {gText_MenuPokemon, {.u8_void = StartMenuPokemonCallback}},
     [MENU_ACTION_BAG]             = {gText_MenuBag,     {.u8_void = StartMenuBagCallback}},
     [MENU_ACTION_POKENAV]         = {gText_MenuPokenav, {.u8_void = StartMenuPokeNavCallback}},
-    [MENU_ACTION_PLAYER]          = {gText_MenuPlayer,  {.u8_void = StartMenuPlayerNameCallback}},
+    [MENU_ACTION_PLAYER]          = {sText_MenuCard,    {.u8_void = StartMenuPlayerNameCallback}},
     [MENU_ACTION_SAVE]            = {gText_MenuSave,    {.u8_void = StartMenuSaveCallback}},
     [MENU_ACTION_OPTION]          = {gText_MenuOption,  {.u8_void = StartMenuOptionCallback}},
     [MENU_ACTION_EXIT]            = {gText_MenuExit,    {.u8_void = StartMenuExitCallback}},
     [MENU_ACTION_RETIRE_SAFARI]   = {gText_MenuRetire,  {.u8_void = StartMenuSafariZoneRetireCallback}},
-    [MENU_ACTION_PLAYER_LINK]     = {gText_MenuPlayer,  {.u8_void = StartMenuLinkModePlayerNameCallback}},
+    [MENU_ACTION_PLAYER_LINK]     = {sText_MenuCard,    {.u8_void = StartMenuLinkModePlayerNameCallback}},
     [MENU_ACTION_REST_FRONTIER]   = {gText_MenuRest,    {.u8_void = StartMenuSaveCallback}},
     [MENU_ACTION_RETIRE_FRONTIER] = {gText_MenuRetire,  {.u8_void = StartMenuBattlePyramidRetireCallback}},
     [MENU_ACTION_PYRAMID_BAG]     = {gText_MenuBag,     {.u8_void = StartMenuBattlePyramidBagCallback}},
     [MENU_ACTION_DEBUG]           = {sText_MenuDebug,   {.u8_void = StartMenuDebugCallback}},
     [MENU_ACTION_DEXNAV]          = {gText_MenuDexNav,  {.u8_void = StartMenuDexNavCallback}},
     [MENU_ACTION_QUESTS]          = {COMPOUND_STRING("QUESTS"), {.u8_void = StartMenuQuestsCallback}},
+};
+
+// Monotype (UI-009): the picture beside each line.
+static const u8 sStartMenuIcons[] =
+{
+    [MENU_ACTION_POKEDEX]         = MONOTYPE_ICON_POKEDEX,
+    [MENU_ACTION_POKEMON]         = MONOTYPE_ICON_POKEMON,
+    [MENU_ACTION_BAG]             = MONOTYPE_ICON_BAG,
+    [MENU_ACTION_POKENAV]         = MONOTYPE_ICON_POKENAV,
+    [MENU_ACTION_PLAYER]          = MONOTYPE_ICON_CARD,
+    [MENU_ACTION_SAVE]            = MONOTYPE_ICON_SAVE,
+    [MENU_ACTION_OPTION]          = MONOTYPE_ICON_OPTION,
+    [MENU_ACTION_EXIT]            = MONOTYPE_ICON_EXIT,
+    [MENU_ACTION_RETIRE_SAFARI]   = MONOTYPE_ICON_EXIT,
+    [MENU_ACTION_PLAYER_LINK]     = MONOTYPE_ICON_CARD,
+    [MENU_ACTION_REST_FRONTIER]   = MONOTYPE_ICON_SAVE,
+    [MENU_ACTION_RETIRE_FRONTIER] = MONOTYPE_ICON_EXIT,
+    [MENU_ACTION_PYRAMID_BAG]     = MONOTYPE_ICON_BAG,
+    [MENU_ACTION_DEBUG]           = MONOTYPE_ICON_OPTION,
+    [MENU_ACTION_DEXNAV]          = MONOTYPE_ICON_POKEDEX,
+    [MENU_ACTION_QUESTS]          = MONOTYPE_ICON_QUESTS,
 };
 
 static const struct BgTemplate sBgTemplates_LinkBattleSave[] =
@@ -289,7 +312,6 @@ static void HideStartMenuDebug(void);
 static void BuildStartMenuActions(void)
 {
     sQuestsBySelect = FALSE;
-    sQuestsHintWindowId = WINDOW_NONE;
     sNumStartMenuActions = 0;
 
     if (IsOverworldLinkActive() == TRUE)
@@ -335,8 +357,7 @@ static void BuildNormalStartMenu(void)
     if (FlagGet(FLAG_SYS_POKEDEX_GET) == TRUE)
         AddStartMenuAction(MENU_ACTION_POKEDEX);
 
-    // Monotype: seven rows (testers, Dec 17: nine was cluttered). The DexNav opens from the POKéDEX (R),
-    // QUESTS with SELECT; a small window says so.
+    // Monotype: eight lines at most, QUESTS and CARD among them (UI-009). The DexNav opens from the POKéDEX (R).
     if (FlagGet(FLAG_SYS_POKEMON_GET) == TRUE)
         AddStartMenuAction(MENU_ACTION_POKEMON);
 
@@ -345,12 +366,14 @@ static void BuildNormalStartMenu(void)
     if (FlagGet(FLAG_SYS_POKENAV_GET) == TRUE)
         AddStartMenuAction(MENU_ACTION_POKENAV);
 
+    sQuestsBySelect = FlagGet(FLAG_SYS_POKEMON_GET); // SELECT still opens the quest log too
+    if (sQuestsBySelect)
+        AddStartMenuAction(MENU_ACTION_QUESTS);
     AddStartMenuAction(MENU_ACTION_PLAYER);
     AddStartMenuAction(MENU_ACTION_SAVE);
     AddStartMenuAction(MENU_ACTION_OPTION);
     if (FlagGet(FLAG_SYS_POKEMON_GET) != TRUE)
         AddStartMenuAction(MENU_ACTION_EXIT);
-    sQuestsBySelect = FlagGet(FLAG_SYS_POKEMON_GET);
 }
 
 static void BuildDebugStartMenu(void)
@@ -440,18 +463,6 @@ static void BuildMultiPartnerRoomStartMenu(void)
     AddStartMenuAction(MENU_ACTION_EXIT);
 }
 
-// Monotype: "SELECT: QUESTS" in the top left corner while the ordinary menu is open.
-static void ShowQuestsHintWindow(void)
-{
-    static const struct WindowTemplate template = {.bg = 0, .tilemapLeft = 1, .tilemapTop = 1, .width = 10, .height = 2, .paletteNum = 15, .baseBlock = 0x8};
-
-    sQuestsHintWindowId = AddWindow(&template);
-    PutWindowTilemap(sQuestsHintWindowId);
-    DrawStdWindowFrame(sQuestsHintWindowId, FALSE);
-    AddTextPrinterParameterized(sQuestsHintWindowId, FONT_NARROW, COMPOUND_STRING("{SELECT_BUTTON} QUESTS"), 2, 1, TEXT_SKIP_DRAW, NULL);
-    CopyWindowToVram(sQuestsHintWindowId, COPYWIN_GFX);
-}
-
 static void ShowSafariBallsWindow(void)
 {
     sSafariBallsWindowId = AddWindow(&sWindowTemplate_SafariBalls);
@@ -480,13 +491,6 @@ static void ShowPyramidFloorWindow(void)
 
 static void RemoveExtraStartMenuWindows(void)
 {
-    if (sQuestsHintWindowId != WINDOW_NONE)
-    {
-        ClearStdWindowAndFrameToTransparent(sQuestsHintWindowId, FALSE);
-        CopyWindowToVram(sQuestsHintWindowId, COPYWIN_GFX);
-        RemoveWindow(sQuestsHintWindowId);
-        sQuestsHintWindowId = WINDOW_NONE;
-    }
     if (GetSafariZoneFlag())
     {
         ClearStdWindowAndFrameToTransparent(sSafariBallsWindowId, FALSE);
@@ -506,15 +510,10 @@ static bool32 PrintStartMenuActions(s8 *pIndex, u32 count)
 
     do
     {
-        if (sStartMenuItems[sCurrentStartMenuActions[index]].func.u8_void == StartMenuPlayerNameCallback)
-        {
-            PrintPlayerNameOnWindow(GetStartMenuWindowId(), sStartMenuItems[sCurrentStartMenuActions[index]].text, 8, (index << 4) + 9);
-        }
-        else
-        {
-            StringExpandPlaceholders(gStringVar4, sStartMenuItems[sCurrentStartMenuActions[index]].text);
-            AddTextPrinterParameterized(GetStartMenuWindowId(), FONT_NORMAL, gStringVar4, 8, (index << 4) + 9, TEXT_SKIP_DRAW, NULL);
-        }
+        // Monotype: the line's icon, then its word
+        DrawMonotypeStartMenuIcon(GetStartMenuWindowId(), sStartMenuIcons[sCurrentStartMenuActions[index]], 8, (index << 4) + 11);
+        StringExpandPlaceholders(gStringVar4, sStartMenuItems[sCurrentStartMenuActions[index]].text);
+        AddTextPrinterParameterized(GetStartMenuWindowId(), FONT_NORMAL, gStringVar4, 21, (index << 4) + 9, TEXT_SKIP_DRAW, NULL);
 
         index++;
         if (index >= sNumStartMenuActions)
@@ -546,6 +545,7 @@ static bool32 InitStartMenuStep(void)
         break;
     case 2:
         LoadMessageBoxAndBorderGfx();
+        LoadMonotypeStartMenuPalette();
         DrawStdWindowFrame(AddStartMenuWindow(sNumStartMenuActions), FALSE);
         sInitStartMenuData[1] = 0;
         sInitStartMenuData[0]++;
@@ -555,8 +555,6 @@ static bool32 InitStartMenuStep(void)
             ShowSafariBallsWindow();
         if (CurrentBattlePyramidLocation() != PYRAMID_LOCATION_NONE)
             ShowPyramidFloorWindow();
-        if (sQuestsBySelect)
-            ShowQuestsHintWindow();
         sInitStartMenuData[0]++;
         break;
     case 4:
@@ -634,8 +632,22 @@ void Task_ShowStartMenu(u8 taskId)
     }
 }
 
+// Monotype (UI-009): the cursor is on POKéMON each time the menu is opened. Coming back from one of its screens it is
+// where it was left.
+static void PutStartMenuCursorOnPokemon(void)
+{
+    BuildStartMenuActions();
+    sStartMenuCursorPos = 0;
+    for (u32 i = 0; i < sNumStartMenuActions; i++)
+    {
+        if (sCurrentStartMenuActions[i] == MENU_ACTION_POKEMON)
+            sStartMenuCursorPos = i;
+    }
+}
+
 void ShowStartMenu(void)
 {
+    PutStartMenuCursorOnPokemon();
     if (!IsOverworldLinkActive())
     {
         FreezeObjectEvents();

@@ -202,7 +202,7 @@ void BufferMonotypeMentorScene(void)
 #define MONOTYPE_TM_CHOICES 5
 #include "data/gym_tms.h"
 
-static const u8 sGymTypes[NUM_BADGES] = {TYPE_ROCK, TYPE_FIGHTING, TYPE_ELECTRIC, TYPE_FIRE, TYPE_NORMAL, TYPE_FLYING, TYPE_PSYCHIC, TYPE_WATER};
+const u8 gMonotypeGymTypes[NUM_BADGES] = {TYPE_ROCK, TYPE_FIGHTING, TYPE_ELECTRIC, TYPE_FIRE, TYPE_NORMAL, TYPE_FLYING, TYPE_PSYCHIC, TYPE_WATER};
 static const u8 *const sGymLeaders[NUM_BADGES] =
 {
     COMPOUND_STRING("ROXANNE"), COMPOUND_STRING("BRAWLY"), COMPOUND_STRING("WATTSON"), COMPOUND_STRING("FLANNERY"),
@@ -262,7 +262,7 @@ void BufferMonotypeGymTip(void)
 
     StringCopy(gStringVar1, sMentors[type].name);
     StringCopy(gStringVar2, sGymLeaders[gym]);
-    StringCopy(gStringVar3, gTypesInfo[sGymTypes[gym]].name);
+    StringCopy(gStringVar3, gTypesInfo[gMonotypeGymTypes[gym]].name);
     for (u8 *c = gStringVar3; *c != EOS; c++)
     {
         if (*c >= CHAR_a && *c <= CHAR_z)
@@ -271,7 +271,7 @@ void BufferMonotypeGymTip(void)
     gSpecialVar_0x8005 = GetMonotypeGymTm(type, gym);
     gSpecialVar_0x8006 = GetItemTMHMMoveId(gSpecialVar_0x8005); // for the goodbye, which names the move
     // whether it beats the Gym's type: for some types no such TM exists
-    gSpecialVar_0x8007 = GetTypeModifier(GetMoveType(gSpecialVar_0x8006), sGymTypes[gym]) > UQ_4_12(1.0);
+    gSpecialVar_0x8007 = GetTypeModifier(GetMoveType(gSpecialVar_0x8006), gMonotypeGymTypes[gym]) > UQ_4_12(1.0);
 }
 
 // Special: Steven's thanks for the letter, VAR_0x8005: a TM of the player's own type, picked like the Gym TMs

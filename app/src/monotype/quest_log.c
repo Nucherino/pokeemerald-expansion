@@ -172,11 +172,10 @@ static u32 QuestAtPlace(u32 place)
     return place > QUEST_STORY + 1 && place <= QUEST_LEGENDS ? place - 1 : place;
 }
 
-// Which entries there are, in the order the page lists them. Returns how many are not done.
-static u32 ListEntries(void)
+// Which entries there are, in the order the page lists them.
+static void ListEntries(void)
 {
     static const u8 order[] = {STATE_READY, STATE_OPEN, STATE_DONE};
-    u32 open = 0;
 
     sLog->count = 0;
     for (u32 i = 0; i < ARRAY_COUNT(order); i++)
@@ -191,11 +190,8 @@ static u32 ListEntries(void)
             sLog->states[sLog->count] = order[i];
             sLog->isNew[sLog->count] = order[i] == STATE_OPEN && !IsSeen(quest);
             sLog->count++;
-            if (order[i] != STATE_DONE)
-                open++;
         }
     }
-    return open;
 }
 
 static void DrawChip(u32 ink, u32 right, u32 y, const u8 *text)
@@ -315,13 +311,18 @@ static void DrawText(void)
     SetSeen(sLog->entries[sLog->cursor]); // its mark goes the next time the list is drawn from new
 }
 
-static void DrawHeader(u32 open)
+// The story's progress, not a count of entries (UI-023): Badges aren't entries, so "Done 0" after five of them read
+// as progress lost.
+static void DrawHeader(void)
 {
-    u8 text[32], *at = StringCopy(text, COMPOUND_STRING("Open "));
+    u8 text[32], *at = StringCopy(text, COMPOUND_STRING("Badges "));
+    u32 badges = 0;
 
-    at = ConvertIntToDecimalStringN(at, open, STR_CONV_MODE_LEFT_ALIGN, 2);
-    at = StringCopy(at, COMPOUND_STRING("  /  Done "));
-    ConvertIntToDecimalStringN(at, sLog->count - open, STR_CONV_MODE_LEFT_ALIGN, 2);
+    for (u32 i = 0; i < NUM_BADGES; i++)
+        badges += FlagGet(FLAG_BADGE01_GET + i);
+    at = ConvertIntToDecimalStringN(at, badges, STR_CONV_MODE_LEFT_ALIGN, 1);
+    *at++ = CHAR_SLASH;
+    ConvertIntToDecimalStringN(at, NUM_BADGES, STR_CONV_MODE_LEFT_ALIGN, 1);
     FillWindowPixelRect(0, PIXEL_FILL(INK_ACCENT), 0, 0, 240, 15);
     Print(FONT_NORMAL, 6, 0, INK_WHITE, INK_DEEP, COMPOUND_STRING("QUESTS"));
     Print(FONT_SMALL_NARROW, 234 - GetStringWidth(FONT_SMALL_NARROW, text, 0), 1, INK_WHITE, INK_DEEP, text);
@@ -357,7 +358,8 @@ static void CB2_InitQuestLog(void)
     case 1:
         LoadColors();
         FillWindowPixelBuffer(0, PIXEL_FILL(INK_PAGE));
-        DrawHeader(ListEntries());
+        ListEntries();
+        DrawHeader();
         DrawList();
         DrawText();
         PutWindowTilemap(0);

@@ -13,6 +13,7 @@
 #include "map_name_popup.h"
 #include "match_call.h"
 #include "menu.h"
+#include "monotype.h"
 #include "menu_helpers.h"
 #include "palette.h"
 #include "pokedex.h"
@@ -393,7 +394,8 @@ void DisplayYesNoMenuWithDefault(u8 initialCursorPos)
 u8 AddStartMenuWindow(u8 numActions)
 {
     if (sStartMenuWindowId == WINDOW_NONE)
-        sStartMenuWindowId = AddWindowParameterized(0, 22, 1, 7, (numActions * 2) + 2, 15, 0x139);
+        // Monotype: a tile wider for the icons, with a palette for them
+        sStartMenuWindowId = AddWindowParameterized(0, 29 - MONOTYPE_START_MENU_WIDTH, 1, MONOTYPE_START_MENU_WIDTH, (numActions * 2) + 2, MONOTYPE_START_MENU_PALETTE, 0x139);
     return sStartMenuWindowId;
 }
 

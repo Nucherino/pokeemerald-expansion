@@ -64,7 +64,9 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 - **Three trials** (Badges 3, 5, 7): guardian, relic, Master Ball. A guardian meets the player at the party's average level (25, 36 or
   46 at least) with perfect IVs, and joins like that (it joins the party, so no high fixed level). Its aura counts only in the
   battle: +1 to +2 a stat at the first trial, +2 to +3 at the second and third (1 or 2 hits felled them before).
-- **Quest log** (SELECT on the start menu): Next Step, the mentor, the trials, rewards to collect, side quests (after Badge 8, Legends right under Next Step). One full page
+- **Start menu:** an icon by each line; QUESTS and CARD (the Trainer Card) are lines of it, and each time it opens the
+  cursor is on POKéMON. One tile wider than Emerald's, with its own palette (`app/src/monotype/start_menu.c`).
+- **Quest log** (QUESTS in the start menu, or SELECT there): Next Step, the mentor, the trials, rewards to collect, side quests (after Badge 8, Legends right under Next Step). One full page
   (`app/src/monotype/quest_log.c`): the list with NEW, REWARD and DONE marks, the text of the chosen quest below. A trial's entry says where on the route or in the town its guardian stands, and inside the League Next
   Step names the next opponent and counts the Elite Four beaten.
 - **Bag:** the Items pocket has 43 slots (30 before). They took the unused room after the bag in the save, so nothing else moved;
@@ -169,10 +171,11 @@ the PokéNav menu is white cards with the chosen line in the
 accent colour (`monotype_pokenav_gfx.py`); the Bag has a picture per pocket and never opens on an empty one
 (`monotype_bag_gfx.py`); the summary's labels are centred, a move's text shows at once and arrows mark the nature's
 stats (`monotype_summary_gfx.py`); learning a fifth move says what A and B do; the trainer card counts caught out of all
-(`monotype_card_gfx.py`); the Pokédex list's header says the type's count is of Pokémon caught ("Ground caught 18/78";
+and Badges out of eight, and an empty Badge slot shows its Gym's type (`monotype_card_gfx.py`,
+`app/src/monotype/trainer_card.c`); the Pokédex list's header says the type's count is of Pokémon caught ("Ground caught 18/78";
 a search's results drop the Seen and Own totals if the line would not fit beside the title); the town map and the
 PokéNav map's full view show the places not visited yet in the FLY map's grey (`CreateRegionMapUnvisitedIcons`,
-`app/src/region_map.c`); the quest log's header reads "Open 7 / Done 0"; the PC says "Choose a POKéMON." over an empty slot; a catch with a full party asks "Send X to
+`app/src/region_map.c`); the quest log's header reads "Badges 5/8"; the PC says "Choose a POKéMON." over an empty slot; a catch with a full party asks "Send X to
 the PC?", and No picks who goes instead, with a second question; START, or B held for a second, skips the credits to
 THE END (the Hall of Fame is saved before they start); the credits'
 Pokémon no longer sit on Emerald's coloured squares; the narrow capital X no longer reads as an N. `uv run tests/play/screens.py OUT` takes pictures of all of these from a saved run.

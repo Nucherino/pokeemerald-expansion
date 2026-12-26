@@ -39,6 +39,7 @@ enum {
     WIN_MSG,
     WIN_CARD_TEXT,
     WIN_TRAINER_PIC,
+    WIN_BADGE_SLOTS, // Monotype
 };
 
 struct TrainerCardData
@@ -259,6 +260,15 @@ static const struct WindowTemplate sTrainerCardWindowTemplates[] =
         .height = 10,
         .paletteNum = 8,
         .baseBlock = 0x150,
+    },
+    [WIN_BADGE_SLOTS] = { // Monotype: the Badge count and the empty slots (monotype/trainer_card.c), over blank rows of the picture
+        .bg = 3,
+        .tilemapLeft = 3,
+        .tilemapTop = 14,
+        .width = 25,
+        .height = 4,
+        .paletteNum = 5, // FireRed's card back uses it, the Hoenn card doesn't
+        .baseBlock = 0x1B0,
     },
     DUMMY_WIN_TEMPLATE
 };
@@ -580,6 +590,8 @@ static bool8 LoadCardGfx(void)
         break;
     default:
         sData->gfxLoadState = 0;
+        if (!sData->isLink && sData->isHoenn) // Monotype: empty slots lose their frame and number
+            ClearMonotypeBadgeSlots(sData->frontTilemap, sData->badgeCount);
         return TRUE;
     }
     sData->gfxLoadState++;
@@ -1566,6 +1578,8 @@ static void DrawStarsAndBadgesOnCard(void)
     FillBgTilemapBufferRect(3, 143, 15, yOffsets[sData->isHoenn], sData->trainerCard.stars, 1, 4);
     if (!sData->isLink)
     {
+        if (sData->isHoenn) // Monotype: the count and each empty slot's type
+            DrawMonotypeBadgeSlots(WIN_BADGE_SLOTS, sData->badgeCount);
         x = 4;
         y = IS_FRLG ? 16 : 15;
         for (i = 0; i < NUM_BADGES; i++, tileNum += 2, x += 3)

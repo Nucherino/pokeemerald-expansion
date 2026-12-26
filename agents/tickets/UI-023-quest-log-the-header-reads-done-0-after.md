@@ -34,3 +34,5 @@ count rises with the game.
   lines).
 - Dec 26, round 3 (tag r3x54, 51 games, 49 finished): 4 games more (dragon-0, fairy-1, fairy-2, fire-2). "the header says \"Open 7 / Done 0\" even though we have 5 badges" (fairy-1).
 - Dec 26, the owner's picks from the three-round report: U7 option B: the header shows story progress, Badges won.
+- Dec 26: built (option B): the header reads 'Badges 5/8' (app/src/monotype/quest_log.c DrawHeader); the open and done
+  counts are gone. Checks as in UI-009. Pictures looked at with 0, 5 and 8 Badges.

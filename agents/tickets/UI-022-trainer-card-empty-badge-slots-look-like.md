@@ -26,3 +26,9 @@ Three options to draw: (A) plain dim badge shapes in the empty slots and 'BADGES
   unfinished text" (electric-0).
 - Dec 26, round 3 (tag r3x54, 51 games, 49 finished): 3 games more (dark-1, electric-2, rock-1). "the eight badge slots are tiny and show only numbers" (electric-2).
 - Dec 26, the owner's picks from the three-round report: U6 option B: each empty Badge slot shows its Gym's type.
+- Dec 26: built (option B): each empty slot shows its Gym's type on a chip of the type's colour, and the label counts
+  'BADGES 2/8' as panel B draws it (app/src/monotype/trainer_card.c; the chips and figures are drawn by
+  app/dev_scripts/monotype_card_gfx.py into graphics/trainer_card/badge_slots.png). Won Badges as before. A card seen
+  over a link shows no Badges, as before. Checks as in UI-009. Pictures looked at with 0, 2 and 8 Badges, with Badges
+  1, 3, 6 and 8, after turning the card over and back, and on a Grass run. Not looked at: the card opened from the
+  Frontier Pass.
