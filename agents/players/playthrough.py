@@ -50,6 +50,10 @@ LEVELS = ("novice", "average", "expert")
 MENU_TYPES = re.findall(r"dynmultipush Route101_Text_Type\w+, TYPE_(\w+)", (REPO / "app/data/maps/Route101/scripts.inc").read_text())  # the type menu's order
 STOP_AT = float(os.environ.get("STOP_AT", 0))  # seconds since 1970: no session starts after this, the runs keep their saves
 STALL_SECONDS = 20 * 60  # a session whose game clock has not moved for this long is stopped and started again
+# What a player's `claude` gets over this machine's environment. Its tool calls are waited for: a cloud container cuts
+# them off after 60 seconds, and one that passes on CLAUDE_AUTO_BACKGROUND_TASKS moved a trip to the background at 120,
+# with every later call stuck behind it (631 replies in 52 runs, TLS-038).
+CLIENT_ENV = {"FORCE_PROMPT_CACHING_5M": "1", "MCP_TOOL_TIMEOUT": "900000", "CLAUDE_CODE_MCP_AUTO_BACKGROUND_MS": "0"}
 PLAY = ["state", "look", "go", "sweep", "catch", "steps", "interact", "battle", "answer", "keys", "heal", "buy", "use_item",
         "train", "lead", "fly", "pc", "note", "bug"]
 # The kinds of person who play: one a run, by type and starter, so every type meets three and every temper nine types.
@@ -186,8 +190,7 @@ def session(name: str, kind: str, level: str, starter: int, model: str, until: i
         # The 5-minute cache: a session's turns are seconds apart, and the 1-hour cache a subscription gets by default
         # is priced at 2x a token written against 1.25x.
         process = subprocess.Popen(command, cwd=HOME, stdout=log, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL,
-                                   env={**os.environ, "CLAUDE_CODE_EFFORT_LEVEL": effort, "FORCE_PROMPT_CACHING_5M": "1",
-                                        "MCP_TOOL_TIMEOUT": "900000"})  # a cloud container cuts tool calls off after 60 seconds; a trip takes up to 4 minutes
+                                   env={**os.environ, "CLAUDE_CODE_EFFORT_LEVEL": effort, **CLIENT_ENV})
         clock, moved = status(name)["playtime"], time.monotonic()
         while process.poll() is None:
             time.sleep(30)
