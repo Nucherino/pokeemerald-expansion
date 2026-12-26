@@ -2,3 +2,5 @@
 - [6:40, 6 badges, MagmaHideout_1F] Next says the sea to Mossdeep is blocked and Team Magma hides on Jagged Pass below Mt Chimney, but I'm already inside MagmaHideout_1F and the grunt GRUNT_MAGMA_HIDEOUT_1 is out of reach (boulder puzzle in this room was cleared by the go tool). What is the way forward to the sea?
 - [8:15, 7 badges, Route128] Inside Underwater_SeafloorCavern (the Team Aqua submarine room reached by diving at Route 128) there is only a 'SUBMARINE EXPLORER 1' hull and no exit or Archie; what is the next step to reach Archie/Kyogre?
 - [9:23, 7 badges, SootopolisCity] In Sootopolis, Archie is stuck talking to Kyogre by the Gym door at (31,32) and repeats the same line, and the quest log still says climb the Sky Pillar. What do I do next?
+- [9:54, 8 badges, SootopolisCity_Mart] Victory Road requires facing 3 legendary Pokemon (Juan said Hoenn's legends) and rematching 4 gym leaders; I don't know where the legends are or how to reach them from Sootopolis.
+- [10:00, 8 badges, CaveOfOrigin_B1F] Where are the legendary Pokemon for the Victory Road trials after 8 badges, and how do I face them (Next line says 0 of 3 legends faced)?
