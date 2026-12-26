@@ -60,11 +60,13 @@ def walk(g: Game, steps: str) -> tuple[int, str]:
     return int(reply[1]), " ".join(reply[2:4]) if reply[2] == "stop" else reply[2]
 
 
-def search(g: Game, spot: tuple[int, int], limit: int = 1500) -> bool:
+def search(g: Game, spot: tuple[int, int], limit: int = 1500) -> bool | None:
     """A room whose way changes as you walk it (Fortree's turning gates, ice that cracks): find the way by
     walking it. A search over real steps, nearest to `spot` first, with a snapshot at each new
     place-and-room-state. Stops where a step starts something (a trainer's eyes): the
     game is left there. False, back at the start, if `limit` places (or four calls' time) don't reach it.
+    None, back at the start, when this call's time is up (a search passed two minutes inside one leg, TLS-060):
+    it is kept in g.unfinished, and the same search from the same state goes on where it stopped.
     shortcut: the room's state is its tiles, the 16 temporary variables (the gates' positions) and where its
     people and things stand (Mossdeep's sliding blocks); add what another puzzle keeps elsewhere."""
     folder, states = g.map_folder(), g.e.folder / "states"
@@ -85,11 +87,25 @@ def search(g: Game, spot: tuple[int, int], limit: int = 1500) -> bool:
         return "".join(letter for letter, (dx, dy, _) in STEPS.items() if a.inside(x + dx, y + dy)
                        and a.tile(x + dx, y + dy)[0] and not re.search("DOOR|WARP|JUMP", a.tile(x + dx, y + dy)[2]))
 
+    start, began = key(), time.monotonic()
+    # (all that a snapshot would take back: nothing of it may have changed since, a healed or used-up thing least of all)
+    held = lambda: (g.money(), str(g.bag()), [(m["id"], m["hp"], m["status"], m["moves"]) for m in g.party()])
+    kept, g.unfinished = g.unfinished, None
+    if kept and (kept["folder"], kept["spot"], kept["start"], kept["held"]) == (folder, spot, start, held()):
+        seen, queue, spent = kept["seen"], kept["queue"], kept["spent"]
+    else:
+        for file in states.glob("search-*.ss"):
+            file.unlink()
+        seen, queue, spent = {start}, [(0, 0, walls(*start[:2]))], 0
     g.e.command(f"savestate {states / 'search-0.ss'}")
-    start = key()
-    seen, queue, found = {start}, [(0, 0, walls(*start[:2]))], False
-    end = time.monotonic() + 4 * CALL_SECONDS  # (1,500 places took longer than the client waits for a call at all)
+    found = False
+    end = began + 4 * CALL_SECONDS - spent  # (1,500 places took longer than the client waits for a call at all)
     while queue and len(seen) < limit and not found and time.monotonic() < end:
+        if time.monotonic() > max(g.deadline, began + 10):  # (ten seconds at least, so that every call gets on)
+            g.e.command(f"loadstate {states / 'search-0.ss'}")
+            g.unfinished = {"folder": folder, "spot": spot, "start": start, "held": held(), "seen": seen, "queue": queue,
+                            "spent": spent + time.monotonic() - began}
+            return None
         _, node, shut = heapq.heappop(queue)
         for step in "UDLR":
             if step in shut:
@@ -239,18 +255,25 @@ def sootopolis(g: Game) -> bool:
     return False
 
 
-def mossdeep(g: Game) -> str | None:
+def mossdeep(g: Game) -> str | bool | None:
     """Mossdeep Gym's last lock: the green switch at (15, 34) turns the statues in the small room at (11-13, 32-35),
     which is entered from the pad at (11, 3) and left by the pad at (13, 32) into the Leaders' room.
-    Returns a report if something stopped the walk (a trainer), "" once in the Leaders' room, None if it can't.
+    Returns a report if something stopped the walk (a trainer), "" once in the Leaders' room, None if it can't, False
+    when this call's time is up in one of its searches (call again: it goes on there).
     shortcut: a route written by hand for this one room, because the search can't see statues off screen."""
-    for _ in range(3):
-        for spot in ((15, 34), (11, 3)):
+    # Cut in the second search: the switch of the first is done, and going back to it would turn the statues again.
+    second = bool(g.unfinished) and g.unfinished["spot"] == (11, 3)
+    for attempt in range(3):
+        for spot in ((11, 3),) if second and not attempt else ((15, 34), (11, 3)):
             me = g.player()
             if 11 <= me["x"] <= 13 and me["y"] >= 32:
                 break
-            if (me["x"], me["y"]) != spot and not search(g, spot):
-                return None
+            if (me["x"], me["y"]) != spot:
+                found = search(g, spot)
+                if found is None:
+                    return False
+                if not found:
+                    return None
             why, said = g.advance()
             if why != "free":
                 return report(g, why, said)
@@ -392,6 +415,19 @@ def through_boulders(g: Game, x: int, y: int) -> tuple[str, bool]:
             f"{STRENGTH} `go` to a place past them takes them off the map instead.\n"), False
 
 
+def carried_on(g: Game) -> None:
+    """Wait while a water current still carries you. It takes you over a map's edge too: the walk ends there and a trip
+    planned from where you were seen on the way went round the world (Route 133 and 134, TLS-054)."""
+    last = None
+    for _ in range(120):
+        me, folder = g.player(), g.map_folder()
+        a, at = area(folder), (folder, me["x"], me["y"])
+        if at == last or not a.inside(*at[1:]) or a.tile(*at[1:])[2] not in CURRENTS:
+            return
+        last = at
+        g.e.command("wait 8")
+
+
 def follow(g: Game, steps: str) -> tuple[int, str]:
     """Walk a planned path. A lower-case step needs a field move: face that way, press A, say Yes
     (Surf and Waterfall then carry you; a cut tree or smashed rock leaves the step to take). "mU" is a muddy
@@ -444,6 +480,7 @@ def follow(g: Game, steps: str) -> tuple[int, str]:
                     if a.inside(x, y) and a.tile(x, y)[2] in CURRENTS:
                         break
                 carried = a.inside(x, y) and a.tile(x, y)[2] in CURRENTS
+                folder = g.map_folder()
                 n, why = walk(g, part[:cut])
                 if carried and why in ("done", "blocked") and n >= cut - 1:
                     last = None
@@ -454,6 +491,8 @@ def follow(g: Game, steps: str) -> tuple[int, str]:
                             break
                         last = (now["x"], now["y"])
                     n, why = cut, "done"
+                    if g.map_folder() != folder:  # it carried you off the map: the rest of the path was for the old one
+                        return done + n, "stop"
                 done += n
                 if why != "done":
                     return done, why
