@@ -1,0 +1,21 @@
+---
+id: TLS-042
+team: tools
+title: `go(to="NORMAN")` stops halfway through Petalburg Gym
+status: open
+needs_owner: no
+size: normal
+seen: 44
+found_by: tools lead
+evidence: "No way to Norman" after beating MARY and RANDALL in 44 runs (54 replies; 52 in stops.log); about 12 calls (median) from there to the fight, 601 in all; fire-average-0 talk lines 1040-1051; travel.py, the PetalburgCity_Gym branch
+tokens: 0
+---
+
+## What
+The Gym is a chain of rooms whose doors open when a room's trainer is beaten. `go` beats the first room's two trainers, then reports "No way to Norman". The player has to find the next trainer (PARKER, ...) from `look` and walk door by door; `state` lists the rest as "no way to them from this spot".
+
+## Proposed change
+Keep going: after each fight plan again from the new room and choose a reachable room trainer until the target is reachable (the code loops over GYM_DOORS trainers but stops after the first room or two; find why with lab.py).
+
+## Log
+- tools lead, all54: counted over the 52 collected runs' session replies and stops.log; no code run.

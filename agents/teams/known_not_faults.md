@@ -21,3 +21,8 @@ Checked in the round of 54 games (Dec 26):
 - The play time going back by two minutes after the credits: the save is the one taken in the Hall of Fame.
 - "A Ball was thrown after the wild Pokémon had fainted": no Ball was thrown; the tool told a line of the bag's text (fixed, `TLS-030`).
 - "The save file is corrupted" after the Hall of Fame in one game: the players' harness loaded a snapshot taken in the middle of a save (fixed, `BUG-009`); not the game.
+- A Pokémon that "can't be switched out" against a wild Gabite: Sand Tomb traps. A heal that "did not work": in each case looked at, the heal worked and the Pokémon fainted again in the next battles.
+- Sky Pillar's cracked floors (the quest log names the Mach Bike). The Mauville Gym man's "You've powered the door open!": the Gym guide's line; New Mauville opens with Wattson's Basement Key.
+- Terra Cave without Groudon in a Water game: Water's legend there is Walking Wake. The Totem Den: the quest log puts it on Route 118.
+- Mega Glalie's Body Slam super effective on Venusaur (Refrigerate). Ghost not very effective on Pawniard (Dark/Steel). A wild Hoothoot that is Ghost/Flying: the hack's retype.
+- "Only New Game" on the title screen after the credits: the SELECT shortcut's screen; START gives Continue, and both saves are whole.

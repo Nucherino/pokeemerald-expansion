@@ -1,0 +1,23 @@
+---
+id: BAL-013
+team: balance
+title: The mandatory and early rival fights are lost far more often than their old targets
+status: open
+needs_owner: yes
+size: normal
+seen: 42
+found_by: balance lead
+evidence: agents/results/balance_all54.md, agents/results/bosses_all54.csv
+tokens: 0
+---
+
+## What
+May in Rustboro: won 27 of 49 (55%); a loss is not retried, the story goes on. May on Route 110: 32 of 52 first tries (62%), 51 of 91 tries. The sim targets kept for them in agents/sim/bands.py are 90 and 77; docs/DESIGN.md says the rival and Wally should be in the same band as the Elite Four (about 80) or are kept as they were. On Route 110 players are 5 levels above her ace and still lose. Whole types lose all three starters: Bug, Fighting, Ground, Steel and Dragon in Rustboro; Dragon, Electric and Normal on Route 110. Training after a Route 110 loss is short (median 4 min). Route 119 (80%) and Ever Grande (79%) are near 80.
+
+## Proposed change
+Options: A leave (a lost rival fight is cheap). B one level off her team in Rustboro. C B and one level off on Route 110. D change the one Pokemon that walls a type, for the types that lose all three.
+None of these options was simulated or played. Numbers: agents/results/balance_all54.md and bosses_all54.md (54 games, three starters for each of 18 types).
+
+
+## Log
+- Balance round on all54: filed from the digest. Nothing built.
