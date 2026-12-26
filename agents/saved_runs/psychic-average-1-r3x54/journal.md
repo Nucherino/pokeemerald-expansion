@@ -43,3 +43,8 @@
 - [4:59, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GRUMPIG:43 HYPNO:41 HATTERENE:37 JYNX:37 GOTHORITA:38 GARDEVOIR:38. Theirs: JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
 - [5:04, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:04, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GRUMPIG:43 HYPNO:41 HATTERENE:37 JYNX:38 GOTHORITA:39 GARDEVOIR:38.
+- [5:18, 6 badges, MtPyre_Exterior] [5:17, 6 badges] Mt Pyre route. Wild ORICORIO_PAU (Psych/Flying, L42) is in view on MtPyre_Exterior; it fainted before the ball (Gardevoir Dazzling Gleam KO'd it). Use weaker hits (Psychic/Psybeam are resisted by Psych types) and throw balls at ~20% HP. Gothorita evolved to GOTHITELLE. Next: climb Mt Pyre summit, then Mossdeep.
+- [5:29, 6 badges, MtPyre_Summit] [5:30, 6 badges] Mt Pyre summit: Archie took red orb, gave Magma Emblem. Next: Mt Chimney cable car -> Jagged Pass -> Magma hideout, stop MAXIE on lowest floor. Wild BRUXISH (Water/Psychic) on Route122, Alakazam on Route121 worth catching later.
+- [5:32, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:36, 6 badges, MagmaHideout_2F_1R] (auto) Caught: SLOWBRO:42. Party: JYNX:41 HYPNO:44 HATTERENE:40 GOTHITELLE:41 GRUMPIG:47 GARDEVOIR:40.
+- [5:56, 6 badges, LavaridgeTown_PokemonCenter_1F] [5:55, 6 badges, LavaridgeTown_PokemonCenter_1F] Beat MAXIE on MagmaHideout_4F (Mightyena, Weezing, Crobat, Camerupt; auto). Gardevoir fainted, healed at Lavaridge. Next: Mossdeep/sea route, Badge 7 (Mossdeep gym). Team: Grumpig L48, Hypno L44, Gothitelle L42, Hattrene L41, Jynx L42, Gardevoir L41, Slowbro L42 in PC?

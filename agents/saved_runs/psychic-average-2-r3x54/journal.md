@@ -52,3 +52,15 @@
 - [4:46, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 (Balance, Norman) won at Petalburg; Norman's Delcatty/Slaking fight took most of the team down (36 turns) but won. Team L35-37: Grumpig, Hypno, Reuniclus, Mime Jr, Gothorita, Butterfree. Have Surf (HM03) now. Next: Team Aqua at Route 119 Weather Institute, then Fortree / Gym.
 - [5:01, 5 badges, Route118] (auto) Caught: MUNNA:33. Party: MIME_JR:37 GRUMPIG:37 HYPNO:36 REUNICLUS:37 GOTHORITA:36 BUTTERFREE:35.
 - [5:01, 5 badges, Route118] (auto) Caught: SLOWPOKE_GALAR:33. Party: MIME_JR:37 GRUMPIG:37 HYPNO:36 REUNICLUS:37 GOTHORITA:36 BUTTERFREE:35.
+- [5:02, 5 badges, MauvilleCity_PokemonCenter_1F] Run taken over at 5:02, Route118, 5 badges. Team L35-37 psychic line. Next: Team Aqua at Weather Institute on Route 119.
+- [5:50, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: MIME_JR:41 GRUMPIG:43 HYPNO:40 REUNICLUS:40 BUTTERFREE:38 GOTHORITA:39. Theirs: JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:55, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:55, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: MIME_JR:41 GRUMPIG:44 HYPNO:40 REUNICLUS:42 BUTTERFREE:39 GOTHORITA:40.
+- [5:55, 6 badges, FortreeCity_Gym] 6 badges at ~5:40 (Feather, Winona, Fortree). Got HM02 Fly from May on Route 119, Devon Scope from Steven, Castform went to PC (not our type). Next: check state Next line for Victory Road / Sootopolis route.
+- [6:23, 6 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to MARCEL: MANECTRIC:29 SHIFTRY:29. Party: REUNICLUS:44 GRUMPIG:46 HYPNO:42 GOTHITELLE:42 BUTTERFREE:40 MIME_JR:42.
+- [6:29, 6 badges, LilycoveCity_PokemonCenter_1F] Run taken over at 6:28, Route121, 6 badges. Team: Reuniclus L45, Grumpig L47, Hypno L42, Gothitelle L42, Butterfree L41, Mime Jr L42. Next: climb Mt. Pyre (off Route 122) to summit, then Sea to Mossdeep / Team Magma-Aqua stuff.
+- [6:31, 6 badges, MtPyre_Exterior] (auto) Caught: CHIMECHO:42. Party: REUNICLUS:45 GRUMPIG:47 HYPNO:42 GOTHITELLE:43 BUTTERFREE:41 MIME_JR:42.
+- [6:32, 6 badges, MtPyre_Exterior] (auto) Caught: RAPIDASH_GALAR:42. Party: REUNICLUS:45 GRUMPIG:47 HYPNO:43 GOTHITELLE:43 BUTTERFREE:41 MIME_JR:43.
+- [6:35, 6 badges, MtPyre_1F] (auto) Caught: KIRLIA:29. Party: REUNICLUS:46 GRUMPIG:47 HYPNO:43 GOTHITELLE:43 BUTTERFREE:41 MIME_JR:43.
+- [6:48, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:05, 6 badges, MagmaHideout_4F] [7:10, 6 badges, MagmaHideout] Beat Maxie (Magma hideout). Lost Grumpig to Mightyena's Crunch (Dark is immune to all Psychic moves: use Bug Buzz/Fairy/Rock; Crunch 2x on Psychic). Ultra Ball was thrown at a wild Alakazam before weakening it; it fainted from later hits. Catch with weaken first. Next: Mt Chimney cable car, Jagged Pass, Mossdeep.

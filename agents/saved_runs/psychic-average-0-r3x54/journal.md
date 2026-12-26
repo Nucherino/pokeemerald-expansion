@@ -46,3 +46,15 @@
 - [4:17, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 3. Party: GRUMPIG:37 HYPNO:34 MEDITITE:33 GRUMPIG:36 KADABRA:32 GOTHORITA:34. Theirs: DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33.
 - [4:22, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [4:22, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GRUMPIG:37 HYPNO:35 MEDITITE:33 GRUMPIG:37 KADABRA:33 GOTHORITA:34.
+- [4:24, 5 badges, PetalburgCity_Mart] Took over at 4:23, 5 badges (Wally's Petalburg gym won after 3 tries vs Norman). Team: Grumpig L37 x2, Hypno L35, Meditite L33, Kadabra L33, Gothorita L34. No balls; buying in Petalburg. Next: Team Aqua at Weather Institute Route 119.
+- [5:26, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GOTHORITA:38 HYPNO:42 MEDICHAM:37 ALAKAZAM:39 GRUMPIG:43 GRUMPIG:42. Theirs: JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:29, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:29, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GOTHORITA:38 HYPNO:43 MEDICHAM:38 ALAKAZAM:40 GRUMPIG:44 GRUMPIG:42.
+- [5:30, 6 badges, FortreeCity_Gym] 6 badges at 5:20 (Feather, Winona, Fortree). Team: Grumpig L43 x2, Hypno L42, Alakazam L38, Medicham L37, Gothorita L38. Castform gift went to PC box 1 (not our type). Got HM02 Fly from May on Route 119. Next: Mossdeep/Sootopolis route, Wattson done earlier? Check quest line in state.
+- [5:30, 6 badges, FortreeCity_PokemonCenter_1F] Badge 6 Feather (Winona) won at 5:30. Quest: climb Mt Pyre summit (off Route 122) to unblock sea to Mossdeep. Team: Hypno L43, Alakazam L40, Medicham L38, Grumpig L44, Grumpig L42, Gothorita L38.
+- [5:54, 6 badges, MtPyre_Summit] Beat Slowbro on Route 121 (lost Grumpig, Medicham to Surf; healed in Lilycove). Mt Pyre summit: Archie took Red Orb, gave MAGMA_EMBLEM. Next: Mt Chimney cable car, Jagged Pass, Magma hideout, stop Maxie. Note: this hack's type chart says FIGHTING vs WATER/PSYCHIC = 0.5x (Medicham HJK 'not very effective').
+- [5:54, 6 badges, MtPyre_1F] (auto) Caught: EXEGGCUTE:42. Party: GRUMPIG:47 HYPNO:45 MEDICHAM:40 ALAKAZAM:42 GRUMPIG:44 GOTHITELLE:41.
+- [5:56, 6 badges, Route122] (auto) Caught: VELUZA:42. Party: GRUMPIG:47 HYPNO:45 MEDICHAM:40 ALAKAZAM:42 GRUMPIG:44 GOTHITELLE:41.
+- [6:10, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:23, 6 badges, MagmaHideout_4F] [6:25, 6 badges, MagmaHideout_4F] Took over. Beat Maxie (auto, 5 turns) in Magma Hideout. Revived Medicham (Max Revive) and Veluza (Revive), Hyper Potion on Grumpig. Next: head to Mossdeep (route per Next: Mt Chimney cable car, Jagged Pass). Grunts 4 and 5 left on 2F, skipped.
+- [6:31, 6 badges, SlateportCity_Harbor] [6:32, 6 badges, SlateportCity_Harbor] Stern story: Team Aqua stole submarine here. Next: Team Aqua hides in the cove of Lilycove; Surf to its cave. Caught nothing (Malamar fainted to Power Gem; Psychic is x0 vs Dark/Psychic). Healed at Slateport PC.
