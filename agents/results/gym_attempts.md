@@ -12,7 +12,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 2 | 1.7 | 3.3 | 34.0 |
 | FLANNERY | 3 | 1 | 2.0 | 1.0 | 21.7 |
 | NORMAN | 3 | 2 | 1.3 | 2.0 | 0.0 |
-| WINONA | 2 | 1 | 1.5 | -2.0 | 4.5 |
+| WINONA | 3 | 1 | 1.7 | -1.0 | 19.0 |
+| TATE_AND_LIZA | 2 | 0 | 2.0 | 0.5 | 4.0 |
 
 ## dragon-average-0-r2x54
 
@@ -49,6 +50,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+3 above; before: 0 wild, 3 trainers, 4 min)
   - DRAGONAIR:38 CYCLIZAR:38 APPLIN:35 NOIBAT:37 SLIGGOO:37
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: lost** (-3 above; before: 3 wild, 33 trainers, 52 min)
+  - NOIVERN:42 CYCLIZAR:42 APPLIN:40 SLIGGOO:41 DRAGONAIR:42
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 2: won** (+1 above; before: 45 wild, 3 trainers, 44 min)
+  - DRAGONITE:45 HUNTAIL:37 SLIGGOO:43 NOIVERN:46 CYCLIZAR:44 DRACOVISH:37
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## dragon-average-1-r2x54
 
@@ -73,6 +80,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (-3 above; before: 2 wild, 9 trainers, 14 min)
   - CYCLIZAR:42 DRUDDIGON:41 NOIBAT:39 TURTONATOR:38 SHELGON:38 SLIGGOO:38
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: lost** (-2 above; before: 3 wild, 31 trainers, 85 min)
+  - TURTONATOR:45 DRUDDIGON:48 NOIVERN:46 SHELGON:44 SLIGGOO:43 CYCLIZAR:47
+  - against CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **TATE_AND_LIZA, try 2: won** (+1 above; before: 2 wild, 4 trainers, 16 min)
+  - DRUDDIGON:51 TURTONATOR:47 NOIVERN:48 SALAMENCE:46 GOODRA:45 CYCLIZAR:48
+  - against CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## dragon-average-2-r2x54
 
@@ -103,3 +116,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-1 above; before: 3 wild, 30 trainers, 57 min)
   - SLIGGOO:40 NOIVERN:41 CYCLIZAR:44 TURTONATOR:41 APPLIN:39 FRAXURE:38
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: lost** (-1 above; before: 2 wild, 29 trainers, 86 min)
+  - GOODRA:46 NOIVERN:48 CYCLIZAR:49 TURTONATOR:45 FRAXURE:44 APPLIN:45
+  - against CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **TATE_AND_LIZA, try 2: won** (+0 above; before: 1 wild, 5 trainers, 10 min)
+  - HAXORUS:45 NOIVERN:50 CYCLIZAR:50 TURTONATOR:46 GOODRA:48 APPLIN:47
+  - against CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50

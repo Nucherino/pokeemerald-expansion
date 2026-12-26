@@ -81,3 +81,4 @@
 - [7:20, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [7:20, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DRAGONITE:46 HUNTAIL:38 SLIGGOO:43 NOIVERN:47 CYCLIZAR:45 DRACOVISH:38.
 - [7:21, 6 badges, FortreeCity_Gym] [7:30, 6 badges, Fortree Gym] Badge 6 (FEATHER) won vs Winona on try 2: Dragonite L45 Ice Beam 2x Dodrio/Swellow, Noivern Flamethrower vs Skarmory/Tropius, Dragon Pulse vs Pelipper, Swablu is Fairy/Flying here. Got TM92 Brave Bird. Party: Dragonite 46, Noivern 47, Cyclizar 45, Sliggoo 43, Huntail 38, Dracovish 37. Next: Badge 7 (Mauville/Mossdeep per state Next).
+- [7:37, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
