@@ -2,3 +2,4 @@
 - [2:17, 2 badges, SlateportCity_SternsShipyard_1F] Devon Goods for Captain Stern: Dock says Stern went off somewhere to do work; I don't know where he is in Slateport or nearby.
 - [6:50, 6 badges, JaggedPass] Next says Team Magma hides on Jagged Pass below Mt Chimney, but I see no Magma grunts on the map after sweeping; where exactly are they?
 - [8:28, 7 badges, Underwater_SeafloorCavern] Seafloor Cavern entrance room (Underwater_SeafloorCavern, 14x9, submarine hull, water inside, only exit back to Route 128 underwater): no way forward found; Team Aqua not seen. Where do I go next?
+- [10:18, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road needs 3 Hoenn legendaries faced (state says Legends faced 0 of 3) and 4 gym-leader rematches; I don't see where the legendary encounters are triggered or what the LEGENDS entry in the log lists.

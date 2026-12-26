@@ -3,3 +3,5 @@
 - [7:13, 6 badges, LilycoveCity] Team Aqua's WAILMER blocks the water at (76,12) in Lilycove City and says to come back after Team Aqua's hideout; I can't find the hideout or a way past the Wailmer.
 - [8:34, 7 badges, Underwater_SeafloorCavern] In the Seafloor Cavern (Underwater_SeafloorCavern) after diving from Route 128, the tiny water area is blocked by a Team Aqua submarine (SUBMARINE EXPLORER 1) and walls; no way forward is shown. What is the next step to reach Archie / Team Aqua?
 - [9:17, 7 badges, FieryPath] Sky Pillar needs three trials; Scovillain is said to be waiting in ScorchedSlab but the map shows only water and nobody is there. Where is the trial and how do I reach it?
+- [10:05, 8 badges, SootopolisCity_Gym_1F] Victory Road gate: which 3 legendary Pokémon must be faced (Kyogre, Groudon, Ho-Oh, Rayquaza?) and where are they, plus the gym leader rematches.
+- [10:23, 8 badges, Underwater_Route128] Weather Institute scientist says heavy rain over Route 127 and to dive at the dark water near there for the storm legendary; I cannot find the dark water spot on Route 127 or the underwater routes.

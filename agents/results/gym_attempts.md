@@ -14,7 +14,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 1 | 1.7 | 3.0 | 5.3 |
 | WINONA | 3 | 3 | 1.0 | -0.7 | 8.3 |
 | TATE_AND_LIZA | 3 | 2 | 1.7 | 2.3 | 15.0 |
-| JUAN | 1 | 0 | - | - | - |
+| JUAN | 3 | 2 | 2.3 | 2.7 | 17.7 |
+| ROXANNE rematch | 1 | 1 | 1.0 | 1.0 | 2.0 |
+| BRAWLY rematch | 1 | 1 | 1.0 | 3.0 | 0.0 |
+| WATTSON rematch | 1 | 1 | 1.0 | 3.0 | 0.0 |
+| FLANNERY rematch | 1 | 1 | 1.0 | 5.0 | 0.0 |
+| NORMAN rematch | 1 | 1 | 1.0 | 5.0 | 0.0 |
 
 ## fire-average-0-all54
 
@@ -54,6 +59,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 3: won** (+5 above; before: 19 wild, 7 trainers, 27 min)
   - CENTISKORCH:51 VULPIX:51 CHARIZARD:56 GROWLITHE:46 GROWLITHE:47 DELPHOX:51
   - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **JUAN, try 1: won** (+4 above; before: 18 wild, 27 trainers, 98 min)
+  - DELPHOX:57 VULPIX:55 CHARIZARD:60 CENTISKORCH:57 TALONFLAME:54 SCOVILLAIN:55
+  - against CORSOLA:48 CLAMPERL:46 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
 
 ## fire-average-1-all54
 
@@ -96,6 +104,24 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 4: lost** (+1 above; before: 14 wild, 0 trainers, 13 min)
   - SCOVILLAIN:54 CENTISKORCH:54 DELPHOX:55 TYPHLOSION:57 ROTOM_HEAT:44 SALAZZLE:53
   - against CORSOLA:48 CLAMPERL:46 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **JUAN, try 5: won** (+2 above; before: 0 wild, 0 trainers, 2 min)
+  - SCOVILLAIN:55 CENTISKORCH:54 DELPHOX:56 TYPHLOSION:58 ROTOM_HEAT:44 SALAZZLE:53
+  - against CORSOLA:48 CLAMPERL:46 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **ROXANNE rematch, try 1: won** (+1 above; before: 2 wild, 2 trainers, 14 min)
+  - CENTISKORCH:56 SALAZZLE:55 DELPHOX:57 TYPHLOSION:59 ROTOM_HEAT:47 SCOVILLAIN:56
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+3 above; before: 0 wild, 4 trainers, 7 min)
+  - DELPHOX:58 SALAZZLE:55 CENTISKORCH:56 TYPHLOSION:61 ROTOM_HEAT:47 SCOVILLAIN:57
+  - against MEDICHAM:56 HAWLUCHA:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **WATTSON rematch, try 1: won** (+3 above; before: 0 wild, 0 trainers, 4 min)
+  - SCOVILLAIN:57 SALAZZLE:56 CENTISKORCH:57 TYPHLOSION:61 ROTOM_HEAT:48 DELPHOX:59
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+5 above; before: 0 wild, 0 trainers, 3 min)
+  - DELPHOX:60 SALAZZLE:57 CENTISKORCH:58 TYPHLOSION:63 ROTOM_HEAT:49 SCOVILLAIN:57
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **NORMAN rematch, try 1: won** (+5 above; before: 0 wild, 0 trainers, 5 min)
+  - DELPHOX:60 SALAZZLE:57 CENTISKORCH:58 TYPHLOSION:63 ROTOM_HEAT:50 SCOVILLAIN:58
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
 
 ## fire-average-2-all54
 
@@ -126,3 +152,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+2 above; before: 17 wild, 65 trainers, 159 min)
   - PYROAR:53 DARMANITAN_STANDARD:52 ORICORIO_BAILE:47 CENTISKORCH:52 BLAZIKEN:52 VULPIX:51
   - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **JUAN, try 1: won** (+2 above; before: 10 wild, 34 trainers, 94 min)
+  - SCOVILLAIN:56 DARMANITAN_STANDARD:56 CENTISKORCH:57 PYROAR:58 TALONFLAME:56 BLAZIKEN:58
+  - against CORSOLA:48 CLAMPERL:46 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56

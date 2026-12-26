@@ -4,3 +4,5 @@
 - [8:47, 6 badges, LilycoveCity] Team Aqua's Wailmer blocks the water at Lilycove (route 124 to Mossdeep). What clears it, and where is Team Aqua's hideout left to visit?
 - [10:24, 7 badges, Underwater_SeafloorCavern] At Seafloor Cavern after diving on Route 128, the only things here are four sub-like 'brendan' objects with the submarine text; where is Team Aqua's boss (Archie) and how do I advance the story?
 - [10:43, 7 badges, SootopolisCity_PokemonCenter_1F] In Sootopolis City after the Rayquaza/Groudon-Kyogre scene: where is Steven or Wallace, and how do I reach the Cave of Origin? Go says no way to Cave of Origin on foot or surf.
+- [11:24, 7 badges, SootopolisCity_PokemonCenter_1F] After reaching the top of Sky Pillar (Wallace event, 'HO-OH should be farther up'), the quest log still says climb the Sky Pillar and return to Sootopolis. What is the next story step?
+- [11:40, 8 badges, SootopolisCity_Gym_1F] Victory Road needs 3 legendary Pokémon faced (Legends 0 of 3) plus 4 gym leader rematches. Which legendaries are these and where are they now?
