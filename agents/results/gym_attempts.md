@@ -19,11 +19,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE rematch | 3 | 2 | 1.3 | 6.0 | 0.3 |
 | BRAWLY rematch | 2 | 2 | 1.0 | 5.5 | 0.0 |
 | FLANNERY rematch | 3 | 3 | 1.0 | 7.0 | 0.0 |
-| SIDNEY | 3 | 3 | 1.7 | 4.3 | 10.0 |
+| SIDNEY | 3 | 3 | 2.0 | 4.7 | 10.0 |
 | PHOEBE | 3 | 1 | 2.0 | 4.0 | 0.0 |
-| GLACIA | 2 | 2 | 1.0 | 2.0 | 0.0 |
-| DRAKE | 2 | 2 | 1.0 | 7.0 | 0.0 |
-| WALLACE | 2 | 2 | 1.0 | 5.0 | 0.0 |
+| GLACIA | 3 | 3 | 1.0 | 2.3 | 0.0 |
+| DRAKE | 3 | 3 | 1.0 | 7.0 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 5.0 | 0.0 |
 | NORMAN rematch | 2 | 2 | 1.0 | 7.0 | 0.5 |
 | JUAN rematch | 1 | 1 | 1.0 | 1.0 | 6.0 |
 
@@ -224,3 +224,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **PHOEBE, try 1: lost** (+4 above; before: 0 wild, 0 trainers, 0 min)
   - KOMMO_O:65 HARIYAMA:67 HAWLUCHA:67 MEDICHAM:73 MIENSHAO:69 MACHAMP:68
   - against DUSCLOPS:62 COFAGRIGUS:62 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **SIDNEY, try 2: won** (+5 above; before: 0 wild, 0 trainers, 2 min)
+  - KOMMO_O:65 HARIYAMA:67 HAWLUCHA:67 MEDICHAM:73 MIENSHAO:69 MACHAMP:68
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - KOMMO_O:65 HARIYAMA:68 HAWLUCHA:68 MEDICHAM:73 MIENSHAO:69 MACHAMP:68
+  - against DUSCLOPS:62 COFAGRIGUS:62 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - KOMMO_O:65 HARIYAMA:68 HAWLUCHA:68 MEDICHAM:74 MIENSHAO:70 MACHAMP:69
+  - against ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - KOMMO_O:65 HARIYAMA:69 HAWLUCHA:69 MEDICHAM:74 MIENSHAO:71 MACHAMP:70
+  - against SHELGON:62 ALTARIA:62 DRAGONAIR:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67
+- **WALLACE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - KOMMO_O:65 HARIYAMA:69 HAWLUCHA:69 MEDICHAM:75 MIENSHAO:71 MACHAMP:70
+  - against WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70

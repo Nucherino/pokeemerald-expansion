@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 01:09
+# Agent reports, Dec 26 01:14
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -10,7 +10,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### fighting-average-1-all54 (8 badges, done)
 - **5:22 MtPyre_Summit**: Aqua Hideout 1F (Lilycove): two Team Aqua grunts stand in the 2-wide gap at (13,11)/(14,11) right past the entrance. Talking to them gives hints (boss went to Mt. Pyre) but no battle starts, and the way north stays blocked, so the hideout can't be entered. Tried interact from both tiles below them and a `go` to each.
 
-### fighting-average-2-all54 (8 badges, playing)
+### fighting-average-2-all54 (8 badges, done)
 - **12:07 Route119_WeatherInstitute_2F**: Route 119 Weather Institute 2F, scientist at (18,6): the dialogue is cut off mid-sentence ("...the drought stays until you…") and pressing A again does not show the rest. Happens on every interact.
 
 ## Issues (7)
@@ -24,13 +24,13 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:39 MossdeepCity_Gym**: Monotype run: the Fighting type is resisted by Psychic (x0.5), so the twins' gym (all Psychic/Dark-light) is hard for a Fighting team; only the Dark moves (Knock Off, Crunch) answer it. Not a bug, just a note for the balance: Scrafty/Hariyama Knock Off help a lot.
 - **9:59 RustboroCity_Gym**: After beating Roxanne's rematch the leader said: "The LEAGUE will have my word on you. GYM LEADERS who vouch for you: 4. It asks for four. Take that to your mentor at the TOTEM DEN. Come back tomorrow for another!" It was unclear what the Totem Den is, what I was supposed to take, and what 'come back tomorrow' refers to; the quest log then just says to cross Victory Road. Clearer wording (or a quest-log line about the vouch) would help.
 
-### fighting-average-2-all54 (8 badges, playing)
+### fighting-average-2-all54 (8 badges, done)
 - **9:31 MagmaHideout_1F**: Sky Pillar guardian Kommo-o (Lv54, Dragon/Fighting, MagmaHideout_1F) hits far too hard for its level: Drain Punch did 129 damage to Hawlucha (162 HP) even though Fighting is resisted by Flying, and one Dragon Claw KO'd a full-HP Machamp (166 HP). Hariyama, Medicham, Ledian and Mienshao all fell in 1-2 hits. I fled after one round; the team needs a much higher level or a lower attack to have a fair fight here.
 - **12:53 EverGrandeCity_PokemonCenter_1F**: Rival MAY at Ever Grande City (near the Pokemon League road) has an all-Fairy team (Azumarill, Wigglytuff, Ribombee, Mega Altaria, Illumise, Togekiss). Against a Fighting-only team every one is a 2x-4x threat (Kommo-o, Dragon/Fighting, died to one Dazzling Gleam from full HP), so a full team of Lv65-71 lost. Fighting-only has no answer there; a Normal or Psychic move (Medicham Psybeam, Machamp Double-Edge) is the only neutral option.
 
 ## Ideas (0)
 
-## Reviews (25)
+## Reviews (27)
 
 ### fighting-average-0-all54 (8 badges, done)
 - **0:25 RustboroCity_Gym**: Score 4. Fighting monotype is fun: Riolu's Metal Claw carried the gym, and the Stone Badge arrived after a tense Nosepass fight. The early Fighting pool is thin (Riolu gets only Quick Attack, Endure, Feint, Metal Claw), so Machop's Low Sweep and Revenge are the real attacks and Machop folds to any Flying type. The gym felt fair; Roxanne's Potion use was a nice touch. Team feels good but needs more Fighting moves or Metal Claw-style coverage before the next gyms.
@@ -54,7 +54,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **11:06 EverGrandeCity_HallOfFame**: 8/10 A fighting-only run through the Hall of Fame: the Elite Four and Champion Wallace were fair, with Ghost and Fairy members that needed Dark or Flying coverage rather than plain Fighting. The Hall of Fame credits are very long, with many A-presses needed, and a level-up move prompt appeared during them. Heal inside the League is only via bag items, which is clear from the message but easy to miss before a long gauntlet.
 - **11:07 LittlerootTown_BrendansHouse_2F**: 8/10 Whole-game review: the best part was the team, where Fighting moves hit hard and Dynamic Punch, Close Combat and Superpower carried Wallace and the Elite Four except the Ghost and Fairy members, which needed Dark or Flying. The worst part was the long Hall of Fame credits and a move-learn prompt that popped up during them. The team felt powerful against strong bosses, though Ghost and Fairy types made the Elite Four tougher than the rest.
 
-### fighting-average-2-all54 (8 badges, playing)
+### fighting-average-2-all54 (8 badges, done)
 - **0:59 RustboroCity_Gym**: Score 3/5. Fun: the Roxanne fight is a clear, readable gym with a good moment when Reversal (Fighting) snowballs. Dragged: grinding on Route 104 was slow, and my Makuhita dropped from full to 11 HP in one wild battle, so I healed every couple of fights. Confusing: Mienfoo's Pound and Fury Swipes are listed as NORMAL, so my only real Fighting attack early was Reversal, which is not obvious from the start. Team and type: a single-type Fighting run feels thin until the second Pokémon arrives; Makuhita (Force Palm, Arm Thrust) carried the Archen and Nosepass fights and felt satisfying.
 - **1:53 DewfordTown_Gym**: Score 4 of 5. Fun: the Fighting-only team works, Fury Swipes and Reversal carried Mienfoo, and Brawly's all-Fighting team felt like a fair test of commitment. Dragged: the stretch between Roxanne and Brawly had a lot of grinding, and healing trips kept eating time. Confusing: Brawly's Meditite and Machop are Fighting types, so most of our STAB hits land at half strength, which I only worked out by trial. Team: Mienfoo (Fighting) and Makuhita (Fighting) both hold up, but with no Normal or Dark coverage in the team, Fighting-vs-Fighting trades are slow and risky at low HP.
 - **2:47 MauvilleCity_Gym**: Dynamo Badge in Mauville: Wattson's gym was a fun puzzle-and-door maze, and the trainers were quick with a Fighting team. The Wally story scene worked well. Rival May's fights on Route 110 were tough (Togepi's Toxic and Wigglytuff's Play Rough hit the Fighting team hard), which felt fair. Wally's battle message "Hariyama did not learn Detect" appeared oddly after a win and could confuse a player.
@@ -62,6 +62,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:50 FortreeCity_Gym**: Fortree gym was fun: a flying-type gym where the Fighting team struggles, but Rock Tomb and the Hariyama line carried it. Fighting-type monotype gives satisfying tension, though Fairy and Flying types from rivals (May's Togekiss/Wigglytuff) hit hard and felt harsh the first time. Steven's Devon Scope gate on Route 120 was a clear, fun moment. Winona's team felt fair for the level curve.
 - **8:36 MossdeepCity_Gym**: 8/10. The Fighting-only rule makes every gym feel like a real puzzle, and Mossdeep's gym is a good gauntlet of twin-leader trainers that rewards healing and team depth. The team feels powerful against most bosses, though Psychic-heavy gyms and the Fairy/Flying rivals grind a Fighting team down hard. Mossdeep's gym is long: the trainers pile up and a couple of wipes came from walking through them without a heal, so a Pokémon Center nearer the gym would help. Walking back to the Center each time was the dragging part.
 - **10:07 SootopolisCity_Gym_1F**: 8/10 for the Fighting-only monotype run so far: the gyms and the single-theme team feel distinct and rewarding, and Juan's Gym with a Kommo-o-led team was a satisfying finale. Some wild Pokémon (Emboar, Kommo-o as Sky Pillar guardians) hit so hard that a single fight can wipe a team without warning, which felt steep. The Sky Pillar guardian fights in particular felt more like boss gates than routine encounters. Walking and Pokémon Center healing are smooth, and the Wallace quiz and trials make the Cave of Origin feel like a story beat.
+- **13:37 EverGrandeCity_HallOfFame**: 8/10. Fighting monotype made the whole run feel like a real challenge, and Kommo-o, Hariyama, Medichem and Machamp carried the Elite Four with their Fighting moves. The Ever Grande gauntlet was the high point: Sidney and Glacia went fine, but Phoebe's Ghost team (Mega Banette especially) needed Thief and a retry, and May's Fairy team needed a rematch, which felt fair and memorable. The Hall of Fame credits are very long and need dozens of button presses to skip, which is tedious after a long run. Overall a well-built, satisfying ending to the run.
+- **13:38 LittlerootTown_BrendansHouse_2F**: 8/10. Best: the Elite Four and Champion fights, where Kommo-o, Hariyama, Medicham and Machamp with Fighting moves carried through Sidney, Glacia, Drake and Wallace almost untouched. Worst: Phoebe's Ghost team (Mega Banette's Shadow Claw hits very hard against a Fighting team) and the long Hall of Fame credits that need dozens of button presses to skip. The team felt powerful against most bosses, but the Fairy and Ghost teams at Ever Grande needed rematches and Thief to get through.
 
 ## Screens and menus (6)
 
@@ -72,7 +74,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **2:11 MauvilleCity_Gym**: Battle screen in double battles: after a choice the game sometimes gives the second Pokémon's prompt without a clear marker of whose turn it is, so one call can answer the wrong Pokémon. The party/heal prompts are fine. A small "Timburr's turn" banner would help.
 - **3:25 LavaridgeTown_PokemonCenter_1F**: The Pokémon party/summary screen shows 0/153 HP for fainted Pokémon with no clear fainted marker; the PC box message only says "transferred to SOMEONE'S PC" which is unclear about when a catch goes to the PC because the party is full. Consider a clear message like "Party full: sent to Box 1".
 
-### fighting-average-2-all54 (8 badges, playing)
+### fighting-average-2-all54 (8 badges, done)
 - **1:54 DewfordTown_Gym**: Pokédex list screen: the header reads "Seen 32 Own 2 Fighting caught 2/79", but the list below shows every species (Ekans, a Poison type, is in it), so "Fighting caught" is unclear: it is not obvious that the count is for the Fighting-type dex, nor what 79 counts. Change: list only the Fighting types for this monotype run (or label the counter "Fighting-type dex: 2/79 caught"), and show the type icon beside each entry. Unseen entries are only dashes, so a type or name hint would help too.
 - **2:47 MauvilleCity_Gym**: The team party list in state shows only HP and name; the Pokémon Center heal/save and PC screens are plain. A clear "ready for next gym" overview would help. Minor.
 - **8:36 MossdeepCity_Gym**: PokéNav > HOENN MAP (full view). The map is clear, but it has no "you are here" marker in full view, so you have to read the cursor label at the bottom to know where you stand. Route and town names are only shown for the cursor spot, so finding the next place to go means scrolling through the dots one by one. Change: mark the player's current location with a blinking dot and show names for all towns with a badge/quest marker for the next objective.
@@ -98,7 +100,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:13 MauvilleCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokémon faced; I have 2 of 3 (Zapdos Galar, Keldeo). Where is the third legend, and what must I do to open Victory Road besides the 4 Gym leader rematches?
 - **10:42 EverGrandeCity**: Victory Road: the Strength boulder near the B1F corridor at (22,25) got stuck against the wall so the way north to the Pokemon League is blocked, and go keeps looping back to Ever Grande.
 
-### fighting-average-2-all54 (8 badges, playing)
+### fighting-average-2-all54 (8 badges, done)
 - **2:03 SlateportCity_SternsShipyard_2F**: Devon Goods delivery: Dock says Captain Stern went off somewhere to do work, but I can't find him in Stern's Shipyard 1F/2F or in Slateport City. Where is Captain Stern?
 - **3:12 Route118**: After Wattson (3 badges) in Mauville, the road to Route 119 and Fortree from Route 118 is blocked by a field move; where is the story going next and what field move is needed?
 - **7:12 LilycoveCity**: Next step says Team Aqua hides in the cove of Lilycove City and to surf to its cave, but I can't find the cave entrance; surfing south from Lilycove is blocked by something. Where is the cave?
