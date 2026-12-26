@@ -113,3 +113,4 @@
 - [12:34, 8 badges, MossdeepCity_Mart] [12:35, 8 badges, MossdeepCity_Mart] Bought 10 Revive, 10 Ultra Ball, TM97 Blizzard (Furret, replaced Slam), TM71 Ice Beam (Abomasnow, replaced Ice Punch). Money ~251k. Next: Victory Road -> Ever Grande League.
 - [12:44, 8 badges, EverGrandeCity_PokemonCenter_1F] [12:45, 8 badges, Ever Grande City] Victory Road cleared (Wally boss auto-won). Healed at EGC Center. Next: Pokemon League (Sidney, Phoebe, Glacia, Drake, Wallace). Team ~L61-69. Note Vanilluxe Ice Beam PP shows 0 after use.
 - [12:45, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:58, 8 badges, EverGrandeCity_PokemonCenter_1F] [12:59, 8 badges, EverGrandeCity] Resumed run. Healed at EGC Center. Next: Pokemon League (Sidney, Phoebe, Glacia, Drake, Wallace). Party Beartic L68, Furret 66, Glaceon 66, Piloswine 71, Vanilluxe 62, Abomasnow 62. Stocked 10 Revives.
