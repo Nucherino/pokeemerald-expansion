@@ -19,12 +19,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY rematch | 2 | 2 | 1.0 | 8.0 | 0.0 |
 | NORMAN rematch | 2 | 1 | 1.0 | 9.0 | 0.0 |
 | ROXANNE rematch | 2 | 1 | 2.0 | 9.0 | 0.0 |
+| SIDNEY | 2 | 1 | 2.5 | 5.5 | 9.0 |
+| PHOEBE | 2 | 2 | 1.5 | 5.0 | 0.0 |
+| GLACIA | 2 | 2 | 1.5 | 3.0 | 0.0 |
+| DRAKE | 2 | 1 | 1.5 | 8.0 | 0.0 |
+| WALLACE | 2 | 2 | 1.0 | 3.0 | 0.0 |
 | BRAWLY rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
-| SIDNEY | 1 | 1 | 1.0 | 4.0 | 6.0 |
-| PHOEBE | 1 | 1 | 1.0 | 3.0 | 0.0 |
-| GLACIA | 1 | 1 | 1.0 | 1.0 | 0.0 |
-| DRAKE | 1 | 1 | 1.0 | 6.0 | 0.0 |
-| WALLACE | 1 | 1 | 1.0 | 1.0 | 0.0 |
 
 ## electric-average-0-all54
 
@@ -103,6 +103,39 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 1 min)
   - LUXRAY:66 DEDENNE:62 BOLTUND:68 EELEKTROSS:61 ROTOM:66 MAGNEZONE:60
   - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **SIDNEY, try 1: lost** (+4 above; before: 11 wild, 10 trainers, 42 min)
+  - MAGNEZONE:65 DEDENNE:67 BOLTUND:72 EELEKTROSS:64 ROTOM:70 LUXRAY:69
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **SIDNEY, try 2: won** (+4 above; before: 1 wild, 0 trainers, 3 min)
+  - MAGNEZONE:65 DEDENNE:67 BOLTUND:72 EELEKTROSS:64 ROTOM:70 LUXRAY:69
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - MAGNEZONE:66 DEDENNE:68 BOLTUND:72 EELEKTROSS:64 ROTOM:71 LUXRAY:70
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - MAGNEZONE:66 DEDENNE:69 BOLTUND:73 EELEKTROSS:65 ROTOM:71 LUXRAY:70
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: lost** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - MAGNEZONE:66 DEDENNE:69 BOLTUND:74 EELEKTROSS:65 ROTOM:72 LUXRAY:71
+  - against DRAMPA:60 APPLETUN:60 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67
+- **SIDNEY, try 3: lost** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - DEDENNE:69 MAGNEZONE:66 BOLTUND:75 EELEKTROSS:65 ROTOM:72 LUXRAY:71
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **SIDNEY, try 4: won** (+7 above; before: 0 wild, 0 trainers, 2 min)
+  - DEDENNE:70 MAGNEZONE:66 BOLTUND:75 EELEKTROSS:66 ROTOM:73 LUXRAY:72
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - DEDENNE:70 MAGNEZONE:67 BOLTUND:76 EELEKTROSS:66 ROTOM:73 LUXRAY:72
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - DEDENNE:70 MAGNEZONE:67 BOLTUND:76 EELEKTROSS:66 ROTOM:74 LUXRAY:72
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 2: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - DEDENNE:71 MAGNEZONE:68 BOLTUND:77 EELEKTROSS:67 ROTOM:74 LUXRAY:73
+  - against DRAMPA:60 APPLETUN:60 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67
+- **WALLACE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - DEDENNE:71 MAGNEZONE:68 BOLTUND:78 EELEKTROSS:67 ROTOM:75 LUXRAY:73
+  - against WAILORD:67 TENTACRUEL:67 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73
 
 ## electric-average-2-all54
 
