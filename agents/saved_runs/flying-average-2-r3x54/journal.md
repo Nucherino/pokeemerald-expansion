@@ -56,3 +56,13 @@
 - [7:44, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: HAWLUCHA:53 NOCTOWL:57 NOIVERN:50 STARAPTOR:56 SWELLOW:55 PIDGEOT:53.
 - [7:52, 8 badges, CaveOfOrigin_B1F] (auto) Caught: TORNADUS_INCARNATE:50. Party: HAWLUCHA:55 NOCTOWL:58 NOIVERN:51 STARAPTOR:58 SWELLOW:56 PIDGEOT:55.
 - [7:53, 8 badges, CaveOfOrigin_B1F] [7:50, 8 badges, Sootopolis] Badge 8 done (Juan). Caught legend TORNADUS (Master Ball, in BOX1; cave of origin B1F 9,13). Legends 1 of 3. Next: Weather Institute Route119 -> storm cave legends; sealed ruins later. Then 4 leader rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan).
+- [8:05, 8 badges, TerraCave_End] (auto) Caught: LANDORUS_INCARNATE:54. Party: HAWLUCHA:56 NOCTOWL:59 NOIVERN:52 STARAPTOR:59 SWELLOW:58 PIDGEOT:55.
+- [8:10, 8 badges, Route120] (auto) Caught: SCYTHER:55. Party: HAWLUCHA:56 NOCTOWL:59 NOIVERN:52 STARAPTOR:59 SWELLOW:58 PIDGEOT:56.
+- [8:13, 8 badges, Route124] (auto) Caught: PELIPPER:55. Party: PIDGEOT:56 NOCTOWL:59 NOIVERN:52 STARAPTOR:59 SWELLOW:58 HAWLUCHA:56.
+- [8:34, 8 badges, MarineCave_End] (auto) Caught: ARTICUNO:55. Party: SWELLOW:60 NOCTOWL:61 PIDGEOT:57 STARAPTOR:61 NOIVERN:54 HAWLUCHA:57.
+- [8:34, 8 badges, MarineCave_End] [8:34, 8 badges, MarineCave_End] Legends 3 of 3 done (Tornadus, Landorus, Articuno via Master Ball). Grunts/Archie beaten. Now: 4 Gym leader rematches (0/4). Plan: Winona (Fortree), Tate&Liza (Mauville), Wattson, Flannery, Norman, Juan, Roxanne, Brawly. Team: Swellow L60, Noctowl L61, Pidgeot L57 (Pidgeotite), Staraptor L61, Noivern L54, Hawlucha L57. Balls low: GREAT x6, PREMIER x2. Mega Pidgeot auto-evolves in battle. Wild Scyther, Pelipper, Mantine (fainted), Articuno(caught in PC).
+- [8:38, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: SWELLOW:60 NOCTOWL:61 PIDGEOT:57 STARAPTOR:61 NOIVERN:54 HAWLUCHA:57. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [8:40, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [8:43, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: SWELLOW:60 NOCTOWL:62 PIDGEOT:57 STARAPTOR:62 NOIVERN:55 HAWLUCHA:57. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [8:46, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [8:47, 8 badges, MossdeepCity_PokemonCenter_1F] [8:46, 8 badges, MossdeepCity_Gym] Tate&Liza rematch won (leader rematches 2 of 4: Winona, Tate&Liza). Still to do: Wattson, Flannery, Norman, Juan, Roxanne, Brawly. Note: rematch text says 'come back tomorrow' and 'GYM LEADERS who vouch: 2, asks for four'. Next: Wattson in Mauville.

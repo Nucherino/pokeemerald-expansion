@@ -14,7 +14,14 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 1 | 2.0 | 2.0 | 13.7 |
 | WINONA | 3 | 3 | 1.0 | -0.3 | 4.3 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 1.7 | 4.0 |
-| JUAN | 2 | 2 | 1.0 | 4.0 | 13.5 |
+| JUAN | 3 | 3 | 1.0 | 3.7 | 14.0 |
+| TATE_AND_LIZA rematch | 2 | 2 | 1.0 | 2.5 | 0.5 |
+| NORMAN rematch | 2 | 2 | 1.0 | 4.5 | 0.0 |
+| ROXANNE rematch | 1 | 0 | - | - | - |
+| BRAWLY rematch | 1 | 1 | 1.0 | 4.0 | 0.0 |
+| FLANNERY rematch | 2 | 1 | 1.0 | 6.0 | 0.0 |
+| WINONA rematch | 1 | 1 | 1.0 | 3.0 | 7.0 |
+| WATTSON rematch | 1 | 1 | 1.0 | 6.0 | 6.0 |
 
 ## flying-average-0-r3x54
 
@@ -45,6 +52,27 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+1 above; before: 4 wild, 38 trainers, 84 min)
   - BRAVIARY:43 NOCTOWL:48 PELIPPER:47 NOIVERN:45 CORVIKNIGHT:50 HAWLUCHA:47
   - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: won** (+3 above; before: 15 wild, 37 trainers, 84 min)
+  - TOGEKISS:53 NOCTOWL:55 NOIVERN:51 HAWLUCHA:54 CORVIKNIGHT:57 PIDGEOT:53
+  - against CRAWDAUNT:53 LUDICOLO:53 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
+- **TATE_AND_LIZA rematch, try 1: won** (+1 above; before: 1 wild, 5 trainers, 18 min)
+  - PIDGEOT:56 NOCTOWL:58 NOIVERN:55 HAWLUCHA:56 CORVIKNIGHT:59 TOGEKISS:56
+  - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **NORMAN rematch, try 1: won** (+2 above; before: 0 wild, 3 trainers, 5 min)
+  - PIDGEOT:56 NOCTOWL:59 NOIVERN:56 HAWLUCHA:57 CORVIKNIGHT:60 TOGEKISS:57
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **ROXANNE rematch, try 1: lost** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - PIDGEOT:56 NOCTOWL:59 NOIVERN:57 HAWLUCHA:59 CORVIKNIGHT:61 TOGEKISS:57
+  - against ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **ROXANNE rematch, try 2: lost** (+4 above; before: 0 wild, 0 trainers, 2 min)
+  - CORVIKNIGHT:62 NOCTOWL:59 NOIVERN:57 HAWLUCHA:59 PIDGEOT:56 TOGEKISS:58
+  - against ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+4 above; before: 0 wild, 0 trainers, 3 min)
+  - CORVIKNIGHT:62 NOCTOWL:60 NOIVERN:58 HAWLUCHA:59 PIDGEOT:56 TOGEKISS:58
+  - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **FLANNERY rematch, try 1: lost** (+5 above; before: 0 wild, 0 trainers, 2 min)
+  - CORVIKNIGHT:63 NOCTOWL:60 NOIVERN:58 HAWLUCHA:60 PIDGEOT:57 TOGEKISS:59
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
 
 ## flying-average-1-r3x54
 
@@ -102,3 +130,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+2 above; before: 12 wild, 31 trainers, 97 min)
   - HAWLUCHA:53 NOCTOWL:56 NOIVERN:49 STARAPTOR:55 SWELLOW:54 PIDGEOT:53
   - against CRAWDAUNT:53 LUDICOLO:53 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
+- **WINONA rematch, try 1: won** (+3 above; before: 7 wild, 8 trainers, 53 min)
+  - SWELLOW:60 NOCTOWL:61 PIDGEOT:57 STARAPTOR:61 NOIVERN:54 HAWLUCHA:57
+  - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **TATE_AND_LIZA rematch, try 1: won** (+4 above; before: 0 wild, 0 trainers, 2 min)
+  - SWELLOW:60 NOCTOWL:62 PIDGEOT:57 STARAPTOR:62 NOIVERN:55 HAWLUCHA:57
+  - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **WATTSON rematch, try 1: won** (+6 above; before: 6 wild, 0 trainers, 11 min)
+  - HAWLUCHA:58 NOCTOWL:64 PIDGEOT:58 STARAPTOR:63 NOIVERN:57 SWELLOW:61
+  - against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 1 min)
+  - HAWLUCHA:58 NOCTOWL:64 PIDGEOT:59 STARAPTOR:64 NOIVERN:57 SWELLOW:61
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **NORMAN rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - HAWLUCHA:59 NOCTOWL:65 PIDGEOT:60 STARAPTOR:64 NOIVERN:57 SWELLOW:61
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58

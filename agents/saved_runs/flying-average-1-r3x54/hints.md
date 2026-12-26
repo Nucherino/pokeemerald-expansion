@@ -1,1 +1,4 @@
 - [4:44, 6 badges, LavaridgeTown_PokemonCenter_1F] Where is the Team Magma hideout after Mt. Pyre: the quest says ride the cable car up Mt. Chimney, walk down Jagged Pass, and the Magma Emblem opens the hideout where Maxie is on its lowest floor. Where do I go?
+- [7:39, 8 badges, CaveOfOrigin_1F] Legends quest says one legendary rests in the Cave of Origin in Sootopolis City, but I cannot find it on Cave of Origin 1F or B1F, and B2F is not reachable on foot.
+- [7:56, 8 badges, Underwater_MarineCave] Storm cave legend on Route 105: I am in Underwater_MarineCave (dead end, dark water at the north end) after diving at Underwater_Route105, but nothing happens when I interact or walk north. Where is the storm cave legend hidden?
+- [8:09, 8 badges, Route105] Where is the Island Cave on Route 105 (Regice), and how do I reach it? go() finds no way to it by Surf, and the island tiles seem walled off.

@@ -3,3 +3,4 @@
 - [7:32, 7 badges, SootopolisCity] After Wallace at the top of Sky Pillar the quest log still says climb Sky Pillar to its top and return to Sootopolis; the top room shows no Rayquaza or next event. What is the next step for the story?
 - [7:35, 7 badges, SootopolisCity] Reached the top of the Sky Pillar (SkyPillar_Top) but nothing happened; the Sootopolis Gym door stays shut until Groudon and Kyogre are calmed. What triggers the next step?
 - [7:52, 8 badges, CaveOfOrigin_B1F] Legends quest: 'One rests in the CAVE OF ORIGIN in SOOTOPOLIS CITY' but Cave of Origin B1F shows no legendary and B2F is unreachable. Where is the legend that sleeps there, and how is it triggered?
+- [8:06, 8 badges, TerraCave_End] Which legendary is the third one left to face for Victory Road (2 of 3 done: Tornadus and Landorus), and where does it wait?
