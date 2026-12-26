@@ -2,7 +2,7 @@
 id: TLS-042
 team: tools
 title: `go(to="NORMAN")` stops halfway through Petalburg Gym
-status: open
+status: done
 needs_owner: no
 size: normal
 seen: 44
@@ -19,3 +19,6 @@ Keep going: after each fight plan again from the new room and choose a reachable
 
 ## Log
 - tools lead, all54: counted over the 52 collected runs' session replies and stops.log; no code run.
+- coder, Dec 26: cause: every trainer the loop tried was marked as tried, also those no door led to yet, so the later
+  rooms' were never gone to. Fix (travel.py): one search picks a trainer who can be reached now; only that one is marked.
+  Test: check_routes walks all the rooms to Norman; it fails without the fix (stops after MARY).

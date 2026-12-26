@@ -2,39 +2,21 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Building (7)
-
-| Ticket | Team | Title | Seen | Size | Owner |
-|---|---|---|---|---|---|
-| [TXT-005](TXT-005-the-quest-log-points-to-legends-which-is.md) | text | The quest log points to LEGENDS, which is off the screen | 52 | small |  |
-| [TXT-006](TXT-006-the-quest-log-does-not-say-magma-shuts-t.md) | text | The quest log does not say Magma shuts the road to Lavaridge | 52 | small |  |
-| [TXT-007](TXT-007-dock-does-not-say-capt-stern-is-at-the-m.md) | text | Dock does not say Capt. Stern is at the Museum | 34 | small |  |
-| [TXT-008](TXT-008-after-sky-pillar-the-log-does-not-say-wh.md) | text | After Sky Pillar the log does not say where to go or stand | 27 | small |  |
-| [TXT-009](TXT-009-nothing-says-why-mr-briney-s-cottage-is.md) | text | Nothing says why Mr. Briney's cottage is empty | 20 | small |  |
-| [TXT-010](TXT-010-next-step-does-not-say-how-the-magma-hid.md) | text | Next Step does not say how the Magma hideout on Jagged Pass opens | 19 | small |  |
-| [TXT-011](TXT-011-petalburg-gym-s-locked-doors-do-not-say.md) | text | Petalburg Gym's locked doors do not say what opens them | 18 | small |  |
-
-## Open (52)
+## Open (44)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [BAL-011](BAL-011-gyms-4-and-5-flannery-and-norman-sit-abo.md) | balance | Gyms 4 and 5: Flannery and Norman sit above or below target by matchup | 92 | normal | **yes** |
 | [TLS-038](TLS-038-tool-calls-longer-than-2-minutes-go-to-t.md) | tools | Tool calls longer than 2 minutes go to the background, and the next calls hang behind them | 52 | normal |  |
 | [TLS-041](TLS-041-the-game-seems-to-wait-for-you-at-use-ne.md) | tools | "The game seems to wait for you" at "Use next Pokemon?" and during story scenes | 52 | small |  |
-| [TLS-037](TLS-037-go-stops-at-the-pool-above-the-seafloor.md) | tools | `go` stops at the pool above the Seafloor Cavern and calls it arrived | 50 | normal |  |
 | [TLS-045](TLS-045-buy-away-from-a-counter-only-says-there.md) | tools | `buy` away from a counter only says "There is no shop clerk here" | 50 | small |  |
-| [TLS-040](TLS-040-go-to-pokemon-league-loops-in-ever-grand.md) | tools | `go(to="Pokemon League")` loops in Ever Grande: the rival at the League door is never met | 49 | small |  |
 | [TLS-046](TLS-046-names-the-tools-print-or-point-to-are-un.md) | tools | Names the tools print or point to are unknown to `go`, and `todo` is named but hidden | 47 | small |  |
 | [BAL-012](BAL-012-wallace-is-won-92-of-first-tries-target.md) | balance | Wallace is won 92% of first tries, target 70 to 75 | 45 | normal | **yes** |
 | [BAL-009](BAL-009-gym-7-tate-liza-is-much-easier-than-its.md) | balance | Gym 7, Tate & Liza, is much easier than its target | 44 | normal | **yes** |
-| [TLS-042](TLS-042-go-to-norman-stops-halfway-through-petal.md) | tools | `go(to="NORMAN")` stops halfway through Petalburg Gym | 44 | normal |  |
 | [BAL-010](BAL-010-gym-8-juan-is-easier-than-its-target-mos.md) | balance | Gym 8, Juan, is easier than its target, most for bad matchups | 43 | normal | **yes** |
 | [BAL-013](BAL-013-the-mandatory-and-early-rival-fights-are.md) | balance | The mandatory and early rival fights are lost far more often than their old targets | 42 | normal | **yes** |
-| [TLS-039](TLS-039-go-to-archie-picks-the-marine-cave-archi.md) | tools | `go` by name picks someone who is not there: the Marine Cave Archie, Wattson's empty spot | 40 | small |  |
-| [TLS-043](TLS-043-a-shut-gym-or-cave-door-in-sootopolis-is.md) | tools | A shut Gym or cave door in Sootopolis is reported as "going round in a loop" | 35 | small |  |
 | [BAL-015](BAL-015-several-types-feel-thin-or-weak-early-fe.md) | balance | Several types feel thin or weak early: few catches and few moves of their type | 34 | normal | **yes** |
 | [BAL-014](BAL-014-some-types-are-much-harder-than-others-a.md) | balance | Some types are much harder than others at single early Gyms | 30 | normal | **yes** |
-| [TLS-044](TLS-044-go-to-terracave-end-loops-from-route-118.md) | tools | `go(to="TerraCave_End")` loops from Route 118 while the storm is on another route | 30 | normal |  |
 | [BAL-006](BAL-006-roxanne-and-brawly-one-level-lower.md) | balance | Roxanne and Brawly one level lower | 28 | small | **yes** |
 | [TXT-012](TXT-012-lost-boss-fights-give-no-hint-what-to-br.md) | text | Lost boss fights give no hint what to bring | 24 | normal | **yes** |
 | [ANI-010](ANI-010-bite-a-half-second-snap-with-thin-white.md) | animation | Bite: a half-second snap with thin white teeth | 23 | normal | **yes** |
@@ -49,8 +31,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-011](ANI-011-take-down-a-90-power-tackle-that-is-one.md) | animation | Take Down: a 90-power tackle that is one small star | 13 | normal | **yes** |
 | [ANI-013](ANI-013-dragon-pulse-and-water-pulse-the-same-th.md) | animation | Dragon Pulse and Water Pulse: the same thin rings, no hit at the end | 12 | normal | **yes** |
 | [TLS-031](TLS-031-buy-answers-bought-0-tmxx-for-0-when-you.md) | tools | `buy` answers 'Bought 0 TMxx for 0' when you already own the TM | 11 | small |  |
-| [ANI-016](ANI-016-moonblast-the-screen-is-blank-pale-blue.md) | animation | Moonblast: the screen is blank pale blue for 40 frames over the hit | 10 | normal |  |
-| [TLS-047](TLS-047-the-hint-s-tile-25-8-is-taken-on-whateve.md) | tools | The hint's tile "25,8" is taken on whatever map you are in | 10 | small |  |
 | [UI-018](UI-018-bag-the-other-pockets-are-only-tiny-unla.md) | ui | Bag: the other pockets are only tiny unlabelled icons | 7 | normal | **yes** |
 | [UI-021](UI-021-town-map-nothing-shows-where-to-go-next.md) | ui | Town map: nothing shows where to go next, and your own spot is easy to miss | 6 | normal | **yes** |
 | [UI-019](UI-019-pokedex-list-mostly-rows-the-type-s-own.md) | ui | Pokedex list: mostly '----------' rows, the type's own kinds are hard to find | 5 | normal | **yes** |
@@ -71,11 +51,26 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-052](TLS-052-hints-the-wailmer-line-sends-players-to.md) | tools | Hints: the Wailmer line sends players to the hideout too early; state never says the quest log has a LEGENDS entry | 1 | small |  |
 | [UI-016](UI-016-steven-s-battle-a-stray-outlined-box-in.md) | ui | Steven's battle: a stray outlined box in the party screen's empty slot | 1 | small |  |
 
-## Done (69)
+## Done (84)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
+| [TXT-005](archive/TXT-005-the-quest-log-points-to-legends-which-is.md) | text | The quest log points to LEGENDS, which is off the screen | 52 | small |  |
+| [TXT-006](archive/TXT-006-the-quest-log-does-not-say-magma-shuts-t.md) | text | The quest log does not say Magma shuts the road to Lavaridge | 52 | small |  |
+| [TLS-037](archive/TLS-037-go-stops-at-the-pool-above-the-seafloor.md) | tools | `go` stops at the pool above the Seafloor Cavern and calls it arrived | 50 | normal |  |
+| [TLS-040](archive/TLS-040-go-to-pokemon-league-loops-in-ever-grand.md) | tools | `go(to="Pokemon League")` loops in Ever Grande: the rival at the League door is never met | 49 | small |  |
+| [TLS-042](archive/TLS-042-go-to-norman-stops-halfway-through-petal.md) | tools | `go(to="NORMAN")` stops halfway through Petalburg Gym | 44 | normal |  |
+| [TLS-039](archive/TLS-039-go-to-archie-picks-the-marine-cave-archi.md) | tools | `go` by name picks someone who is not there: the Marine Cave Archie, Wattson's empty spot | 40 | small |  |
+| [TLS-043](archive/TLS-043-a-shut-gym-or-cave-door-in-sootopolis-is.md) | tools | A shut Gym or cave door in Sootopolis is reported as "going round in a loop" | 35 | small |  |
+| [TXT-007](archive/TXT-007-dock-does-not-say-capt-stern-is-at-the-m.md) | text | Dock does not say Capt. Stern is at the Museum | 34 | small |  |
+| [TLS-044](archive/TLS-044-go-to-terracave-end-loops-from-route-118.md) | tools | `go(to="TerraCave_End")` loops from Route 118 while the storm is on another route | 30 | normal |  |
+| [TXT-008](archive/TXT-008-after-sky-pillar-the-log-does-not-say-wh.md) | text | After Sky Pillar the log does not say where to go or stand | 27 | small |  |
+| [TXT-009](archive/TXT-009-nothing-says-why-mr-briney-s-cottage-is.md) | text | Nothing says why Mr. Briney's cottage is empty | 20 | small |  |
+| [TXT-010](archive/TXT-010-next-step-does-not-say-how-the-magma-hid.md) | text | Next Step does not say how the Magma hideout on Jagged Pass opens | 19 | small |  |
+| [TXT-011](archive/TXT-011-petalburg-gym-s-locked-doors-do-not-say.md) | text | Petalburg Gym's locked doors do not say what opens them | 18 | small |  |
 | [UI-001](archive/UI-001-show-exp-and-the-held-item-in-the-party.md) | ui | Show EXP and the held item in the party | 14 | normal | **yes** |
+| [ANI-016](archive/ANI-016-moonblast-the-screen-is-blank-pale-blue.md) | animation | Moonblast: the screen is blank pale blue for 40 frames over the hit | 10 | normal |  |
+| [TLS-047](archive/TLS-047-the-hint-s-tile-25-8-is-taken-on-whateve.md) | tools | The hint's tile "25,8" is taken on whatever map you are in | 10 | small |  |
 | [UI-002](archive/UI-002-show-who-can-learn-a-tm-and-its-type-in.md) | ui | Show who can learn a TM, and its type, in the Bag | 10 | normal | **yes** |
 | [UI-003](archive/UI-003-dexnav-shows-empty-areas.md) | ui | DexNav shows empty areas | 10 | small | **yes** |
 | [TLS-009](archive/TLS-009-go-a-blocked-road-does-not-say-who-or-wh.md) | tools | go: a blocked road does not say who or what is in the way | 9 | normal |  |

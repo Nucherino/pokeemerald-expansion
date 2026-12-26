@@ -12,7 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 TOP = ("app/", "tests/", "agents/", "docs/", "showcase/", ".claude/", ".github/")
-GENERATED = re.compile(r"app/(build|pokeemerald)|agents/(runs|mcp/mgba)|agents/results/(sim|summary|album|playthrough_battles|gym_level|shift_history)"
+GENERATED = re.compile(r"app/(build|pokeemerald)|agents/(runs|mcp/mgba)|agents/results/(batch\.log|keep\.log|sim|summary|album|playthrough_battles|gym_level|shift_history)"
                        r"|tests/play/results|app/src/data/(trainers|map_group_count)")
 PLACEHOLDER = re.compile(r"[*<>{}$…]|NAME|RUN|TEAM|TYPE|ROUND")
 

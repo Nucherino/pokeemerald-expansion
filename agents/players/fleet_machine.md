@@ -20,8 +20,11 @@ or the tools, and does not open a pull request. Players cost tokens: a fleet sta
    your own turns short and few: do not read the players' talk or pictures.
 4. **When every game has ended** (`done`, `stuck` or `parked` in the table of
    `uv run agents/players/playthrough.py --report`): run that report and `uv run agents/players/backup.py save`,
-   commit everything under `agents/saved_runs` and `agents/results` (author: the author of `origin/master`'s last
-   commit) and push it to this session's branch. Then send ONE message to the session that created you
+   make the album sheets of the players' Pokémon and bosses
+   (`uv run agents/players/album.py --kinds front,back,evolve,dex,boss,levelup`; the machine the orchestrator names
+   makes every kind) and add them with `git add -f agents/results/album`, commit everything under
+   `agents/saved_runs` and `agents/results` (author: the author of `origin/master`'s last commit) and push it to
+   this session's branch. Then send ONE message to the session that created you
    (`send_message` with session_id `@parent`) with, for each game: type, starter, final state, Badges, hours of play,
    sessions, thousand tokens and dollars as the report shows them, and the branch's last commit. Do not start any
    game again.

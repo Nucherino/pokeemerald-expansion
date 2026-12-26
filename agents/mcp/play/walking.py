@@ -12,7 +12,7 @@ from .maps import CURRENTS, Area, area, ice_path, plan, shut_by
 from .game import Game, game
 from .menus import bag_pick, start_menu
 from .replies import report
-from .story import shows
+from .story import next_step, shows
 
 gba = None  # mcp_server, set by play_tools.register()
 
@@ -462,7 +462,8 @@ def blocked_by(g: Game, views: dict, arrived, spot: tuple | None) -> str:
     road = shut_by(here, start, set(people), g.can(), arrived)
     if road:
         folder, _, tiles, who, then = road
-        return f"{who} at {min(tiles)} on {folder}. {then}"
+        # (the last gate alone misled: "come back after Team Aqua's hideout" when the step was Mt. Pyre)
+        return f"{who} at {min(tiles)} on {folder}. {then} The quest log's next step: {next_step(g)}"
     for folder, (start, people) in reversed(views.items()):
         a, taken = area(folder), set(people)
         clear = plan(folder, start, set(), g.can(), arrived)
@@ -492,7 +493,7 @@ def blocked_by(g: Game, views: dict, arrived, spot: tuple | None) -> str:
         elif trainer and not g.beaten(trainer):
             then = f'Beat them: go(to="{trainer}").'
         else:
-            then = f'On that map, go(to="{x},{y}") and `interact`.'
+            then = f'go(to="{folder} {x},{y}") and `interact`. The quest log\'s next step: {next_step(g)}'
         if "_VAR_" in event["graphics_id"]:  # a picture chosen at run time: Lilycove's rival read "VAR at (27, 7)"
             kind = shows(g, folder, people[x, y] - 1)[0]
         return f"{(trainer or kind).replace('_', ' ')} at ({x}, {y}) on {folder}. {then}"

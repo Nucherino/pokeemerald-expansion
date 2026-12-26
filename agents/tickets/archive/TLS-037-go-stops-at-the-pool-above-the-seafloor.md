@@ -2,13 +2,13 @@
 id: TLS-037
 team: tools
 title: `go` stops at the pool above the Seafloor Cavern and calls it arrived
-status: open
+status: done
 needs_owner: no
 size: normal
 seen: 50
 found_by: tools lead
 evidence: go(to="Seafloor Cavern") answered "You are on Underwater_SeafloorCavern" 70 times in 50 runs (e.g. grass-average-1 talk lines 2067-2092); agents/mcp/play/travel.py find(); app/data/maps/Underwater_SeafloorCavern/map.json
-tokens: 0
+tokens: 350581
 ---
 
 ## What
@@ -19,3 +19,7 @@ A place name that matches the cave ("Seafloor Cavern") goes on to the cave itsel
 
 ## Log
 - tools lead, all54: counted over the 52 collected runs' session replies and stops.log; no code run.
+- coder, Dec 26: cause: a name matched every map with its words, the underwater pocket included, and `go` stops at the
+  first of them. Fix (travel.py): an Underwater_ map is left out unless "underwater" is asked or nothing else matches;
+  arriving in a pocket over a cave says to surface with go(to="the cave"); `look` names the unseen "people" by what they
+  are (story.py PROPS: the submarine's hull, the two notes). Test: check_routes in check_play.py; it fails without the fix.

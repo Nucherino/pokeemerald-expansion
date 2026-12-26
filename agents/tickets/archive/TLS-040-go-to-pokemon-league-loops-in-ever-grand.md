@@ -2,7 +2,7 @@
 id: TLS-040
 team: tools
 title: `go(to="Pokemon League")` loops in Ever Grande: the rival at the League door is never met
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 49
@@ -19,3 +19,6 @@ When all of the target's maps are League maps, treat it as far = EverGrandeCity_
 
 ## Log
 - tools lead, all54: counted over the 52 collected runs' session replies and stops.log; no code run.
+- coder, Dec 26: cause: "Pokemon League" matched 1F and 2F, so the step that meets the rival was skipped. Fix
+  (travel.py): that name is the lobby (1F); 2F only when asked by its whole name. Test: check_routes, from Victory Road's
+  way out; reproduced the loop first on the old code.

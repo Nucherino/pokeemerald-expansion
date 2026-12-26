@@ -10,7 +10,7 @@ import time
 from .common import BOSS, CALL_SECONDS, FLAG_IDS, MENTOR, STEPS, TRAINER_IDS, squash
 from .maps import GYM_DOORS, LEAGUE, LEAGUE_HALL, OUTDOORS, STEP_ON_WARPS, area, is_center, journey, plan, storm
 from .game import Game, game
-from .story import rematch, shows, trial, way
+from .story import next_step, prop, rematch, shows, trial, way
 from .replies import report
 from .walking import (back_to_the_map, blocked_by, boulders, folder_now, follow, free, in_the_way, mossdeep, need_bike, needed, plain_push,
     pressed_ice, push, pushed_note, ready, search, sootopolis, step_on, switch_order, walk, walk_xy)
@@ -20,6 +20,55 @@ from .team import lead
 from .talking import interact
 
 gba = None  # mcp_server, set by play_tools.register()
+
+ASK_STORM = ('Ask for one: go(to="Route119_WeatherInstitute_2F"), go(to="WeatherScientist") and `interact`: '
+             "he names where it is, and it stays there until its legendary is met (with both of them met there are no more).")
+CAVE = re.compile(r"(?:Underwater_)?(Terra|Marine)Cave")  # a storm's cave: Terra on land, Marine at sea
+
+
+def present(g: Game, folder: str, o: dict) -> bool:
+    """Whether this entry of a map's file stands there now: not hidden by its flag; in a storm's cave, only during its storm."""
+    cave = CAVE.match(folder)
+    if cave and not (storm(g) and storm(g)[3] == (cave[1] == "Marine")):
+        return False
+    return not (o["flag"] in FLAG_IDS and g.flag(FLAG_IDS[o["flag"]]))
+
+
+def need_storm(g: Game, folders: set) -> None:
+    """A trip into a storm's cave from outside, while no storm opens it: say so (30 games "in a loop" from Route 118)."""
+    caves = [CAVE.match(f) for f in folders]
+    if not all(caves) or CAVE.match(g.map_folder()):
+        return
+    name, up = f"{caves[0][1]} Cave", storm(g)
+    if not up:
+        raise gba.ToolError(f"No storm is up now, so {name} is shut. {ASK_STORM}")
+    if not any(up[3] == (cave[1] == "Marine") for cave in caves):
+        raise gba.ToolError(f"{name} is shut: the storm up now is {'at sea' if up[3] else 'on land'} ({up[0]}), which opens "
+                            f"{'Marine' if up[3] else 'Terra'} Cave. go(to=\"storm\") walks to it.")
+
+
+def villain(g: Game, who: str) -> tuple:
+    """ARCHIE or MAXIE where the story has them now. By name alone `go` took the first map's, the storm cave's (40 games)."""
+    sea = who == "ARCHIE"
+    for folder, now in (("MtChimney", g.flag(0xCF) and not g.flag(0x8B)),  # met at Meteor Falls; not beaten on the mountain
+                        ("MtPyre_Summit", g.badges() >= 6 and not g.flag(0xD4)),
+                        ("MagmaHideout_4F", not sea and g.flag(0xD4) and not g.flag(0x6F)),
+                        ("SlateportCity_Harbor", sea and g.flag(0x6F) and not g.flag(0x61)),
+                        ("MossdeepCity_SpaceCenter_2F", not sea and g.badges() == 7 and not g.flag(0x75)),
+                        ("SeafloorCavern_Room9", g.badges() == 7 and g.flag(0x75) and not g.flag(0x81)),
+                        ("SootopolisCity", True), ("MarineCave_End" if sea else "TerraCave_End", True)):
+        if not now:
+            continue
+        a = area(folder)
+        n, o = next((n, o) for n, o in enumerate(a.json["object_events"]) if o["graphics_id"].endswith("_" + who))
+        label = a.trainers.get(o["script"], who)
+        if folder == "SeafloorCavern_Room9":  # nobody stands there until you walk into the scene's tile
+            return "tile", folder, (17, 42), f"{who}'s scene at the end of the Seafloor Cavern"
+        if folder == "SlateportCity_Harbor":  # he comes out as the scene starts
+            return "maps", {folder}, who
+        if present(g, folder, o) and not (CAVE.match(folder) and g.beaten(label)):
+            return "person", folder, n, label
+    raise gba.ToolError(f"{who.title()} is not out now. The quest log's next step: {next_step(g)}")
 
 
 def met(g: Game, label: str, number: int) -> str:
@@ -34,9 +83,18 @@ def find(g: Game, to: str):
     """What `go` was asked for: ("person", map, number in the map's file, label) or ("maps", {maps}, label); for a
     Pokémon Center ("maps", {map}, label, the town to `fly` to or "")."""
     want, here = squash(to), area(g.map_folder())
-    tile = re.fullmatch(r"\s*\(?(\d+)\s*,\s*(\d+)\)?\s*", to)
-    if tile:
-        return "tile", here.folder, (int(tile[1]), int(tile[2])), f"({tile[1]}, {tile[2]})"
+    tile = re.fullmatch(r"\s*(?:(.*?[A-Za-z].*?)[\s,:]+)?\(?(\d+)\s*,\s*(\d+)\)?\s*", to)
+    if tile:  # "12,7" on this map; "FortreeCity 25,8" from anywhere (a hint's tile was read on a shop's floor, TLS-047)
+        spot, label = (int(tile[2]), int(tile[3])), f"({tile[2]}, {tile[3]})"
+        if not tile[1]:
+            if not here.inside(*spot):
+                raise gba.ToolError(f"{label} is off this map ({here.folder} is {here.width}x{here.height}). "
+                                    f'Name the tile\'s map too: go(to="MapName {tile[2]},{tile[3]}").')
+            return "tile", here.folder, spot, label
+        folder = next((f for f in journey() if squash(f) == squash(tile[1])), None)
+        if not folder:
+            raise gba.ToolError(f"No map is called {tile[1]!r}. Write it as `look` does: go(to=\"Route104 {tile[2]},{tile[3]}\").")
+        return "tile", folder, spot, f"{label} on {folder}"
     if want in ("wild", "wildpokemon") or want in {squash(n) for n in gba.SPECIES_NAMES.values()}:
         # ...or one that stands on this map (a guardian, a legendary), when no wild one of the name is in view
         if not any(o["wild"] and squash(gba.SPECIES_NAMES.get(o["wild"], "")) == want for o in g.objects()):
@@ -57,8 +115,7 @@ def find(g: Game, to: str):
     if want in ("storm", "stormcave", "darkpatch", "cavemouth"):
         up = storm(g)
         if not up:
-            raise gba.ToolError("No storm is up now. Ask for one: go(to=\"Route119_WeatherInstitute_2F\"), go(to=\"WeatherScientist\") and `interact`: "
-                            "he names where it is, and it stays there until its legendary is met (with both of them met there are no more).")
+            raise gba.ToolError(f"No storm is up now. {ASK_STORM}")
         route, x, y, sea = up
         return "tile", route, (x, y if sea else y + 1), "the storm's dark patch" if sea else "the storm's cave mouth"
     if want in ("guardian", "trialguardian"):
@@ -81,7 +138,7 @@ def find(g: Game, to: str):
             if o["flag"] in FLAG_IDS and g.flag(FLAG_IDS[o["flag"]]):
                 continue  # hidden out of view too: Sootopolis's Wallace, so go(WALLACE) walked to the empty spot by the cave (Dec 20)
             trainer, kind = here.trainers.get(o["script"], ""), o["graphics_id"].removeprefix("OBJ_EVENT_GFX_")
-            picture = shows(g, here.folder, n)[0] if "_VAR_" in o["graphics_id"] else ""
+            picture = prop(o) or (shows(g, here.folder, n)[0] if "_VAR_" in o["graphics_id"] else "")
             kind = picture or kind  # "rival", "may", "mentor": not "var 0"
             role = o["script"].rpartition("EventScript_")[2]  # who the script says they are: Dock, Briney, Nurse
             if want == "mentor" and MENTOR.search(o["script"]):
@@ -97,23 +154,45 @@ def find(g: Game, to: str):
         if ranked:  # (none: all of them below, so that the reply says what shuts the way)
             folder, town = ranked[0]
             return "maps", {folder}, center_name(folder), town
+    if want in ("archie", "maxie"):
+        return villain(g, want.upper())
+    town = here.folder.removeprefix("Underwater_").split("_")[0]
+    mine = {f for f in folders if f.startswith(f"{town}_Gym")}  # this town's, shut or not: with Sootopolis's door shut
+    if want == "gym" and mine:                                 # the nearest open one was another town's
+        return "maps", mine, to
     tokens = re.findall(r"[a-z]+|\d+", to.lower())
-    hits = [f for f in folders if squash(f) == want] or [f for f in folders if tokens and all(t in f.lower() for t in tokens)]
+    hits = [f for f in folders if squash(f) == want]
+    if not hits:
+        hits = [f for f in folders if tokens and all(t in f.lower() for t in tokens)]
+        if "underwater" not in want:  # the pocket over a cave is not the cave: `go` stopped there and said it arrived
+            hits = [f for f in hits if not f.startswith("Underwater_")] or hits
     if hits:
         maps = set([f for f in hits if "_" not in f] or hits)
+        if len(maps) > 1 and all("PokemonLeague" in f for f in maps):
+            maps = {LEAGUE_HALL}  # "Pokemon League": with two maps the rival at its door was never met (TLS-040)
         if want in ("mart", "shop", "pokemart", "pokmart") and hall_open(g):
             maps.add(LEAGUE_HALL)  # its counter is a shop, and from Victory Road the nearest one
         return "maps", maps, to
-    for folder in folders:  # a trainer somewhere else (before someone a script names: WALLACE was found in the Cave of Origin, Dec 19)
-        a = area(folder)
-        for n, o in enumerate(a.json.get("object_events", [])):
-            if want and squash(a.trainers.get(o["script"], "")).startswith(want):
-                return "person", folder, n, a.trainers[o["script"]]
-    for folder in folders:
-        a = area(folder)
-        for n, o in enumerate(a.json.get("object_events", [])):
-            if want and squash(o["script"].rpartition("EventScript_")[2]) == want:  # someone the story names: Dock
-                return "person", folder, n, shows(g, folder, n)[0] if "_VAR_" in o["graphics_id"] else o["script"].rpartition("EventScript_")[2]
+    hidden, cave = None, set()  # someone of the name who isn't there now (Wattson's place in his Gym after Badge 5)
+    for by_trainer in (True, False):  # a trainer somewhere else (before someone a script names: WALLACE was found in the Cave
+        for folder in folders:        # of Origin, Dec 19), then someone the story names: Dock
+            a = area(folder)
+            for n, o in enumerate(a.json.get("object_events", [])):
+                role = o["script"].rpartition("EventScript_")[2]
+                name = a.trainers.get(o["script"], "") if by_trainer else role
+                if not want or not (squash(name).startswith(want) if by_trainer else squash(name) == want):
+                    continue
+                found = "person", folder, n, shows(g, folder, n)[0] if not by_trainer and "_VAR_" in o["graphics_id"] else name
+                if present(g, folder, o):
+                    return found
+                if CAVE.match(folder):
+                    cave.add(folder)
+                else:
+                    hidden = hidden or found
+    if hidden:
+        return hidden
+    if cave:
+        need_storm(g, cave)
     raise gba.ToolError(f"Nothing is called {to!r}. Give a map's name as `look` and `todo` write it (RustboroCity_Gym, Route104; "
                         "\"Pokemon Center\", \"Mart\" or \"Gym\" for the nearest), a trainer's name, or a kind of person on this map (nurse).")
 
@@ -122,7 +201,7 @@ def go(name: str, to: str, fight: bool = True) -> str:
     """Travel to a place or a person by name, across maps and through doors, the shortest way you can walk
     (and Surf, once you can). This is the normal way to get anywhere.
       a map:      "RustboroCity_Gym", "Route 104", "Petalburg Woods", "Rustboro" (names as `look` and `todo` show them)
-      the nearest: "Mart", "Gym"
+      the nearest: "Mart", "Gym" (in a town that has a Gym, "Gym" is that one, open or shut)
       "Pokemon Center": the one with the shortest way there and back to where you are; it flies there when that
         is shorter than walking. The Pokémon League's hall counts (its nurse; its counter is a "Mart" too)
       a trainer:  "IVAN" (from `todo`): you stop beside them, facing them, or they challenge you first
@@ -130,7 +209,7 @@ def go(name: str, to: str, fight: bool = True) -> str:
       someone on this map by kind: "nurse", "mentor", "aide" (kinds as `look` lists them). Then `interact`.
       a wild Pokémon you can see: "ZIGZAGOON", or "wild" for the nearest. You walk into it and the battle starts.
         (Wild Pokémon appear in tall grass, caves and water as you walk around in them; `look` lists those in view.)
-      a tile of this map: "12,7"
+      a tile: "12,7" on this map, "FortreeCity 25,8" from anywhere
     On every map it passes through, the trip beats the trainers left there and picks up the item balls;
     battles are fought as an average player would (one line each in the reply) and a worn-out party is
     healed at a Pokémon Center first. It hands back to you for what is yours to decide: a boss, a wild
@@ -156,6 +235,8 @@ def go(name: str, to: str, fight: bool = True) -> str:
         area.cache_clear()
         g.refresh()
     target, label, still = find(g, to), to, 0
+    if target[0] != "wild":
+        need_storm(g, set(target[1]) if target[0] == "maps" else {target[1]})
     flight = ""  # the town to fly to, as soon as the trip is under the open sky
     # A trip to a trainer ends early if they are beaten on the way (they challenged you). One beaten before the call, as a
     # Leader asked for their rematch, is walked to: any other fight on the way ended the trip there, far from the Gym.
@@ -517,10 +598,20 @@ def go(name: str, to: str, fight: bool = True) -> str:
                 continue
         if leg is None and fight and not nested and folder == "PetalburgCity_Gym":
             # The way on is behind a door that a room's trainer keeps shut: beat one who can be reached, then look again.
+            # Only one who can be reached now is marked as tried: marked from the start, the later rooms' were never
+            # gone to, and `go` gave up in the third room (44 games of 54, TLS-042).
             fought = False
-            for trainer in sorted(set(GYM_DOORS.values()) - {""} - pressed):
-                if g.beaten(trainer):
-                    continue
+            stand = {a.trainers[o["script"]]: (o["x"], o["y"]) for o in a.json["object_events"] if o["script"] in a.trainers}
+            left = [t for t in sorted(set(GYM_DOORS.values()) - {""} - pressed) if not g.beaten(t)]
+            while left and not fought:
+                near: list[str] = []
+                def reached(b, came) -> bool:  # (one search for all of them; the doors' rides are part of the plan)
+                    near.extend(t for t in left if b.folder == folder and b.beside(came, stand[t]) is not None)
+                    return bool(near)
+                if plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me), g.can(), reached) is None:
+                    break
+                trainer = near[0]
+                left.remove(trainer)
                 pressed.add(trainer)
                 g.sweeping = True
                 try:
@@ -536,6 +627,9 @@ def go(name: str, to: str, fight: bool = True) -> str:
                     break
                 if not free(g):
                     return told() + last
+                if g.beaten(trainer):  # they saw you on the way
+                    fought = True
+                    break
             g.refresh()
             if fought:
                 been.clear()
@@ -599,13 +693,16 @@ def go(name: str, to: str, fight: bool = True) -> str:
                         f"Route109 (south of Slateport) or DewfordTown. Otherwise come back later.{way(g)}") + g.poll()
             kept("noway")
             who = blocked_by(g, views, arrived, spot)
+            if not who and target[0] == "person" and folder != target[1] and "_Gym" in target[1]:
+                # a Leader behind the Gym's puzzle can't be planned to: what shuts the Gym itself? (Juan's, TLS-043)
+                who = blocked_by(g, views, lambda b, came: b.folder == target[1], None)
             if who:
                 return told() + f"No way to {label}: {who}" + g.poll()
             return told() + (f"No way to {label} from here" + (" on foot or by Surf" if "SURF" in g.can() else " on foot") + ". The story, a tree to cut, "
                     f"water or a ledge is in the way.{way(g)} `look` shows this map.") + g.poll()
         if leg == ():
             if target[0] == "maps":
-                return told() + f"You are on {folder}." + g.poll()
+                return told() + f"You are on {folder}.{above(a)}" + g.poll()
             walk_xy(g, *spot)
             why, said = g.advance()
             if fight and (why != "free" or g.in_battle()):
@@ -616,9 +713,9 @@ def go(name: str, to: str, fight: bool = True) -> str:
                 continue
             if target[0] == "tile":
                 then = {"the storm's dark patch": "You are on the storm's dark patch. Now go(to=\"MarineCave_End\"): it dives here (no Pokémon has to know "
-                                                  "Dive) and walks in past the grunts; then go(to=\"9,26\") there: the boss, then the legendary.\n",
+                                                  "Dive) and walks in past the grunts; then go(to=\"MarineCave_End 9,26\"): the boss, then the legendary.\n",
                         "the storm's cave mouth": "The storm's cave mouth is right above you. Now go(to=\"TerraCave_End\"): it walks in past the grunts; "
-                                                  "then go(to=\"17,26\") there: the boss, then the legendary.\n"}
+                                                  "then go(to=\"TerraCave_End 17,26\"): the boss, then the legendary.\n"}
                 now = g.player()
                 there_now = g.map_folder() == there and (now["x"], now["y"]) == tuple(spot)
                 if label in then and why == "free" and not said and not there_now and (now["x"], now["y"]) != (me["x"], me["y"]):
@@ -673,6 +770,12 @@ def go(name: str, to: str, fight: bool = True) -> str:
             who = blocked_by(g, views, arrived, spot)
             return told() + f"Something blocks the way to {label}{': ' + who if who else f' here.{way(g)} `look`, or `screenshot`.'}\n" + report(g, why, said)
     return f"Gave up on the way to {label} after 60 legs.{way(g)} `look`, or `screenshot`.\n" + report(g, *g.advance())
+
+
+def above(a) -> str:
+    """Under water over a cave: surfacing into it is Dive again, which no reply said (50 games of 54 stopped here)."""
+    over = next((m for m, spot in a.dive if spot and not m.startswith("Route")), "") if a.underwater else ""
+    return f' {over} is above: go(to="{over}") surfaces into it (a person presses B).' if over else ""
 
 
 def worn_out(g: Game) -> bool:

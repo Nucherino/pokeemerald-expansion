@@ -7749,9 +7749,12 @@ gBattleAnimMove_Moonblast::
 	createsprite gMistBallSpriteTemplate, ANIM_ATTACKER, 5, 0, 0, 0, 0, 30, 0
 	delay 30
 	loopsewithpan SE_M_SUPERSONIC, SOUND_PAN_TARGET, 5, 4
+	@ Monotype: no AnimTask_MoonlightEndFade here, it painted the whole field blank for 40 frames over the hit.
+	@ A short pink flash of the background (which also lifts the black), then the target shakes in plain view.
+	createvisualtask AnimTask_MonotypeEndMoon, 2
+	simple_palette_blend selector=F_PAL_BG, delay=0, initial_blend_y=8, target_blend_y=0, color=RGB(31, 25, 29)
+	delay 8		@ the flash; waitforvisualfinish would leave the target still for another 8 frames
 	createvisualtask AnimTask_ShakeMon, 2, ANIM_TARGET, 5, 0, 10, 0
-	delay 4
-	createvisualtask AnimTask_MoonlightEndFade, 2
 	waitforvisualfinish
 	blendoff
 	end

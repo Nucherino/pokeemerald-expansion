@@ -6,7 +6,7 @@ import struct
 from .common import ASK_HINTS, ITEM_NAMES, MAP_IDS, MOVE_NAMES, clock, item_text
 from .maps import LEAGUE_HALL, area, journey, storm
 from .game import game
-from .story import gym_tip, next_step, shows, story
+from .story import gym_tip, next_step, prop, shows, story
 from .walking import in_the_way
 
 gba = None  # mcp_server, set by play_tools.register()
@@ -77,6 +77,7 @@ def look(name: str, radius: int = 8) -> str:
                     if o["wild"] else "someone on the next map")
         else:
             what = entry["graphics_id"].removeprefix("OBJ_EVENT_GFX_").replace("_", " ").lower()
+            what = prop(entry) or what
             if "_VAR_" in entry["graphics_id"]:  # a picture chosen at run time: players did not know a "var 5" (Dec 24)
                 what = ", ".join(filter(None, shows(g, a.folder, o["local"] - 1, o)))
             if entry["script"] == "EventScript_ExchangeAide":

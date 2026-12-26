@@ -127,7 +127,7 @@ ROAD_TRAINERS = ("ROXANNE_5", "BRAWLY_5", "WATTSON_5", "FLANNERY_5", "NORMAN_5",
                  "MAXIE_TERRA_CAVE", "ARCHIE_MARINE_CAVE")  # the run starts with every trainer beaten
 # The mentor phones about the next trial after these three gyms: boss -> the trial it opens.
 CALLS = {"WATTSON_1": 0, "NORMAN_1": 1, "TATE_AND_LIZA_1": 2}
-PEOPLE_FLAGS = ("FLAG_DAILY_TOTEM_DEN", "FLAG_RECEIVED_GOLD_BOTTLE_CAP", "FLAG_DAILY_GYM_REMATCH_1", "FLAG_DAILY_GYM_REMATCH_5", "FLAG_SYS_POKEDEX_GET", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_BIRCH", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_UNKNOWN_0x380", "FLAG_NURSE_SAW_TYPE", "FLAG_QUEST_LEVEL", "FLAG_QUEST_LEVEL_DONE", "FLAG_QUEST_KINDS", "FLAG_QUEST_KINDS_DONE", "FLAG_HIDE_PETALBURG_CITY_WALLY", "FLAG_HIDE_PETALBURG_GYM_WALLY", "FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS", "FLAG_HIDE_MT_PYRE_SUMMIT_MAXIE", "FLAG_HIDE_MT_PYRE_SUMMIT_ARCHIE", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_RIVAL", "FLAG_MET_WALLY_FORTREE", "FLAG_MET_WALLY_MOSSDEEP", "FLAG_MENTOR_SAID_GOODBYE", "FLAG_SYS_GAME_CLEAR", "FLAG_DEFEATED_WALLY_MAUVILLE", "FLAG_BIRCH_CLOSED_STUDY")
+PEOPLE_FLAGS = ("FLAG_DAILY_TOTEM_DEN", "FLAG_RECEIVED_GOLD_BOTTLE_CAP", "FLAG_DAILY_GYM_REMATCH_1", "FLAG_DAILY_GYM_REMATCH_5", "FLAG_SYS_POKEDEX_GET", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_BIRCH", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_UNKNOWN_0x380", "FLAG_NURSE_SAW_TYPE", "FLAG_QUEST_LEVEL", "FLAG_QUEST_LEVEL_DONE", "FLAG_QUEST_KINDS", "FLAG_QUEST_KINDS_DONE", "FLAG_HIDE_PETALBURG_CITY_WALLY", "FLAG_HIDE_PETALBURG_GYM_WALLY", "FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS", "FLAG_HIDE_MT_PYRE_SUMMIT_MAXIE", "FLAG_HIDE_MT_PYRE_SUMMIT_ARCHIE", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_RIVAL", "FLAG_MET_WALLY_FORTREE", "FLAG_MET_WALLY_MOSSDEEP", "FLAG_MENTOR_SAID_GOODBYE", "FLAG_SYS_GAME_CLEAR", "FLAG_DEFEATED_WALLY_MAUVILLE", "FLAG_BIRCH_CLOSED_STUDY", "FLAG_DOCK_REJECTED_DEVON_GOODS", "FLAG_DELIVERED_DEVON_GOODS")
 PEOPLE = flag_ids(*PEOPLE_FLAGS)
 QUEST_FLAGS = flag_ids("FLAG_QUEST_HARBOR_MAIL", "FLAG_WINGULL_SENT_ON_ERRAND", "FLAG_RECEIVED_COIN_CASE")
 QUEST_FLAGS = dict(zip(("FLAG_QUEST_HARBOR_MAIL", "FLAG_WINGULL_SENT_ON_ERRAND", "FLAG_RECEIVED_COIN_CASE"), QUEST_FLAGS.values()))
@@ -821,6 +821,29 @@ class Run:
             self.problems.append(f"quest log: {len(set(texts))} different texts for {entries} entries")
         self.press("B", release=120)
         self.finish_scene("quest log")
+        self.legends_row()
+
+    def legends_row(self) -> None:
+        """With eight Badges Next Step says "Press DOWN for LEGENDS": that entry is right under it, on the first page."""
+        for badge in range(8):
+            self.set_flag(self.badge_flag + badge)
+        self.emu.write(MENU_CURSOR, b"\0")
+        self.press("START", release=30)
+        self.press("SELECT", release=120)
+        shown = lambda: decode(self.emu.read(self.emu.symbols["gStringVar4"], 600))
+        for row in range(4):  # rewards that wait come first
+            if squash(shown()).startswith("victoryroad"):
+                break
+            self.press("DOWN", release=20)
+        self.shot("quests-next-step-league")
+        if "pressdownforlegends" not in squash(shown()):
+            self.problems.append(f"quest log: Next Step with eight Badges is {shown()!r}")
+        self.press("DOWN", release=20)
+        self.shot("quests-legends")
+        if not squash(shown()).startswith("legendsfaced0of6anythreewilldo"):
+            self.problems.append(f"quest log: LEGENDS is not right under Next Step: {shown()!r}")
+        self.press("B", release=120)
+        self.finish_scene("the log's legends")
 
     def talk(self, label: str, folder: str, npc: tuple[int, int], boxes: int = 10, step: bool = False, until: str | None = None) -> bool:
         """Warp next to an NPC (or below a trigger tile and step on it), talk through `boxes` text boxes, shot each.
@@ -866,8 +889,32 @@ class Run:
         if not squash(said).endswith(squash(words)):
             self.problems.append(f"{label}: the talk ends {said[-90:]!r}, not on {words!r}")
 
+    def petalburg_doors(self) -> None:
+        """A shut door says what opens it: Dad at the entrance's doors before the challenge, the trainer at a room's."""
+        state = self.var(VAR_PETALBURG_GYM_STATE)
+        randall = 0x500 + TRAINER_IDS["RANDALL"]
+        self.set_flag(randall, False)
+        self.var(VAR_PETALBURG_GYM_STATE, 2)
+        self.ends_on("door-father", "PetalburgCity_Gym", (1, 105), "This door is locked. Talk to your father first.", 1)
+        self.var(VAR_PETALBURG_GYM_STATE, 6)
+        self.ends_on("door-room", "PetalburgCity_Gym", (1, 79), "It opens when you beat this room's TRAINER.", 1)
+        self.set_flag(randall)
+        self.var(VAR_PETALBURG_GYM_STATE, state)
+
+    def dock(self) -> None:
+        """Dock says where Capt. Stern is, the first time and after."""
+        flags = self.badge_flag + 6, PEOPLE["FLAG_DOCK_REJECTED_DEVON_GOODS"], PEOPLE["FLAG_DELIVERED_DEVON_GOODS"]
+        for flag in flags:
+            self.set_flag(flag, False)
+        # As many A presses as there are boxes: one more would start the talk again.
+        self.ends_on("dock-first", "SlateportCity_SternsShipyard_1F", (5, 5), "Could you take that to CAPT. STERN for me?", 9)
+        self.ends_on("dock-again", "SlateportCity_SternsShipyard_1F", (5, 5), "Could you deliver that parcel to him there?", 2)
+        self.set_flag(flags[0])
+
     def people(self) -> None:
         """The story pass: Mom, a townsperson, Wally's two meetings, Sootopolis's shore, Mt. Pyre and the epilogue."""
+        self.petalburg_doors()
+        self.dock()
         for flag in ("FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS", "FLAG_HIDE_MT_PYRE_SUMMIT_MAXIE", "FLAG_HIDE_MT_PYRE_SUMMIT_ARCHIE",
                      "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_RIVAL", "FLAG_MET_WALLY_FORTREE", "FLAG_MET_WALLY_MOSSDEEP",
                      "FLAG_MENTOR_SAID_GOODBYE", "FLAG_SYS_GAME_CLEAR"):

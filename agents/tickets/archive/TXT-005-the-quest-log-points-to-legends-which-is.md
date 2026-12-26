@@ -2,13 +2,13 @@
 id: TXT-005
 team: text
 title: The quest log points to LEGENDS, which is off the screen
-status: building
+status: done
 needs_owner: no
 size: small
 seen: 52
 found_by: text lead
 evidence: 52 games; Victory Road gate; app/src/monotype/mentor.c (QUEST_STORY, QUEST_LEGENDS), quest_log.c ListEntries
-tokens: 0
+tokens: 307593
 ---
 
 ## What
@@ -24,3 +24,11 @@ Box: the quest log's text panel (app/src/monotype/quest_log.c): wraps itself at 
 The place lines under it stay. Test: with 8 Badges and the mentor's entry open, LEGENDS is in the first five rows.
 
 ## Log
+
+- Built: the log lists LEGENDS right under Next Step (`quest_log.c` `QuestAtPlace`; ids unchanged, so the "seen" bits stay).
+  Rewards that wait are still listed above both.
+- Next Step: "Legends faced: N of 3. Press DOWN for LEGENDS: it says where they wait."
+- LEGENDS: "Legends faced: N of 6. Any three will do. Those still waiting:" with the place lines unchanged.
+- The players' tool repeats the new Next Step line (`agents/mcp/play/story.py`).
+- Check: `story_check.py` `legends_row` (scene q).
+- Run for the batch TXT-005 to 011: `make check` (5746 passed of 6184, no FAILED), `smoke.py` 55/55, `story_check.py FIRE WATER GRASS` 3/3 clean, pictures looked at.

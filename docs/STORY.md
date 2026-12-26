@@ -42,9 +42,12 @@ all of it for the 18 types (scene letters in brackets below).
 9. **Rustboro.** Mentor scene 2 after Badge 1 (the type's held item; says that field moves need only the Badge).
    Rival fight 2. A type quest in the Center (three different Pokémon of the type: 5 Great Balls). [m r p]
 10. **Devon goods.** As Emerald; the "goods recovered" flag is set with the item. The quest log's Next Step names
-    the chase, Mr. Stone (and the sailor he knows), Steven's letter in Granite Cave after Badge 2 (Briney sails to
-    Slateport only then; Steven's thanks is a TM of the player's type, not Steel Wing: `sStevenTms`), Capt. Stern (Team Aqua blocks Route 110 until he has the goods), Team Magma's road and
-    Mt. Chimney in turn.
+    the trouble in Rustboro (by Roxanne's Gym, where the theft starts), the chase, Mr. Stone (and the sailor he
+    knows), Briney's boat from his cottage on Route 104, Steven's letter in Granite Cave after Badge 2 (Briney sails to
+    Slateport only then; Steven's thanks is a TM of the player's type, not Steel Wing: `sStevenTms`), Capt. Stern
+    upstairs in the Oceanic Museum (Team Aqua blocks Route 110 until he has the goods; Dock too says he is at the
+    Museum), then the road Team Magma shuts to Lavaridge (their crew: Fiery Path, Fallarbor, Meteor Falls) and Mt.
+    Chimney by the cable car in turn.
 11. **Slateport.** Mentor scene 3 after Badge 2 (a same-type TM of 75 power or more). In the Oceanic Museum the
     villain's speech is rewritten: wrong but sincere. [m b]
 12. **Route 110, rival fight 3.** From here the rival uses TM moves and items. **Mauville:** Wally's fight (his
@@ -61,14 +64,16 @@ all of it for the 18 types (scene letters in brackets below).
 
 ## Badges 5 to 7
 16. **Badge 5 (Norman).** With one to three Badges he only talks, and ends on his doors opening at four (with
-    none, Emerald's line already says so). [p] He also gives the Vs. Seeker. Mentor scene 4 in Mauville (a TM against the rival's
+    none, Emerald's line already says so). A shut door in his Gym says what opens it: talk to your father (the
+    entrance's two), or beat the room's trainer. [p] He also gives the Vs. Seeker. Mentor scene 4 in Mauville (a TM against the rival's
     type). Second trial. [m t]
 17. **Route 119.** Team Aqua at the Weather Institute (Next Step says so); rival fight 4. [r]
 18. **Fortree.** Next Step points to Steven on Route 120 until he gives the Devon Scope. Wally rests in the Center and talks about the type (no battle). [p]
 19. **Lilycove.** Mentor scene 5 after Badge 6 (names the legendary); rival fight 5 (Lv40, lead 42); a type quest. [m r p]
 20. **Mt. Pyre, Magma Hideout, the Harbor, Aqua Hideout.** As Emerald, speeches rewritten (Maxie has type lines of his own
     in the hideout, not those of Mt. Chimney again); at Mt. Pyre both
-    leaders later apologise. Next Step lists the three in the game's order. [b p]
+    leaders later apologise. Next Step lists the three in the game's order; for the Magma Hideout it says the
+    cable car, Jagged Pass and that the Magma Emblem opens it. [b p]
 21. **Mossdeep.** The Gym guide explains the switches. Wally rests in the Center; a type quest. Third trial after
     Badge 7. [p t] Next Step names the Space Center (Steven against Maxie), then Steven's house (HM Dive), and only
     then the Seafloor Cavern: a grunt bars its door until both are done.
@@ -76,14 +81,16 @@ all of it for the 18 types (scene letters in brackets below).
     Archie's speech rewritten. [b]
 23. **Sootopolis.** Norman, Winona, Flannery, Wattson and the mentor hold the east shore. [s]
 24. **Sky Pillar.** The summit is silent until the three trials are done. Then the player's legendary wakes,
-    flies to Sootopolis, and Groudon and Kyogre back away. The storm lasts until the legendary has been met. [s]
-25. **Sootopolis after the storm.** Maxie and Archie stay until both are heard out (Next Step says so). Wallace
+    flies to Sootopolis, and Groudon and Kyogre back away. The storm lasts until the legendary has been met (Next
+    Step: go back to Sootopolis). [s]
+25. **Sootopolis after the storm.** Maxie and Archie stay by the Gym until both are heard out (Next Step says so). Wallace
     gives HM Waterfall. The legendary waits on the Sky Pillar at Lv50; the quest log says the
     cracked floors need the Mach Bike. [s]
 
 ## After Badge 8: the road to the League
 26. **Juan** says what the League now asks. The quest log counts both parts and names the Leaders still to beat; a
-    new entry, Legends, names the places still open (the ruins with their routes, the storm, the dive that opens the ruins).
+    new entry, Legends, listed right under Next Step (which says to press Down for it), names the places still open
+    (the ruins with their routes, the storm, the dive that opens the ruins).
 27. **Six legendary spots**, each with a legendary of the player's type (strong regular Pokémon where a type
     runs out): Cave of Origin (Lv50), Desert Ruins (51), Island Cave (52), Ancient Tomb (53), Terra Cave (54),
     Marine Cave (55). The Sealed Chamber opens for any two Pokémon of the type; the weather caves are found

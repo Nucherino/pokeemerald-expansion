@@ -2,7 +2,7 @@
 id: TXT-010
 team: text
 title: Next Step does not say how the Magma hideout on Jagged Pass opens
-status: building
+status: done
 needs_owner: no
 size: small
 seen: 19
@@ -19,3 +19,8 @@ Box: the quest log's text panel (app/src/monotype/quest_log.c): wraps itself at 
 'The sea to MOSSDEEP is blocked. Ride the CABLE CAR up MT. CHIMNEY and walk down JAGGED PASS: the MAGMA EMBLEM opens their hideout.'
 
 ## Log
+
+- Built: "The sea to MOSSDEEP is blocked. Ride the CABLE CAR up MT. CHIMNEY and walk down JAGGED PASS: the MAGMA EMBLEM
+  opens TEAM MAGMA's hideout." ("their hideout" in the proposal had no one to point to.)
+- Check: unit test.
+- Run for the batch TXT-005 to 011: `make check` (5746 passed of 6184, no FAILED), `smoke.py` 55/55, `story_check.py FIRE WATER GRASS` 3/3 clean, pictures looked at.

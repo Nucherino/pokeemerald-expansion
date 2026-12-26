@@ -2,7 +2,7 @@
 id: TLS-044
 team: tools
 title: `go(to="TerraCave_End")` loops from Route 118 while the storm is on another route
-status: open
+status: done
 needs_owner: no
 size: normal
 seen: 30
@@ -19,3 +19,9 @@ For a target in TerraCave or MarineCave from outside it: go to the storm first (
 
 ## Log
 - tools lead, all54: counted over the 52 collected runs' session replies and stops.log; no code run.
+- coder, Dec 26: cause: Route 118's cave mouth is a door in the map file, so the planner rode in there whatever the
+  storm; the other mouths are walls in the file and could not be planned to from afar. Fix (maps.py, game.py): the
+  planner knows where the storm is: that mouth or dark patch is open, the other routes' are shut. From outside with no
+  storm, or one of the other kind, `go` says so (travel.py). Checked on the maps: all 16 storm places lead to their cave
+  from three towns, none without a storm. In the game: one land storm (check_routes); no sea storm was walked.
+  Seen on the way: Route 114's north mouth needs Waterfall (the 8th Badge, which storms come after anyway).

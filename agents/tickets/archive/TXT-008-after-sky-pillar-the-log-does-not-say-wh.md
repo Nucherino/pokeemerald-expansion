@@ -2,7 +2,7 @@
 id: TXT-008
 team: text
 title: After Sky Pillar the log does not say where to go or stand
-status: building
+status: done
 needs_owner: no
 size: small
 seen: 27
@@ -22,3 +22,10 @@ Box: the quest log's text panel (app/src/monotype/quest_log.c): wraps itself at 
 2. 'The sky over SOOTOPOLIS is calm. MAXIE and ARCHIE stand by the GYM's door. Talk to them both.'
 
 ## Log
+
+- Built: "The storm is not over. Go back to SOOTOPOLIS CITY." while `VAR_SKY_PILLAR_STATE` is 1, and "The sky over
+  SOOTOPOLIS is calm. MAXIE and ARCHIE stand by the GYM's door. Talk to them both."
+- The ticket's "What" is not quite right: the summit also sets `VAR_SOOTOPOLIS_CITY_STATE` to 5, so the log showed the
+  "calm" line (not "Climb") right after it. The new line is therefore tried before both.
+- Check: unit test.
+- Run for the batch TXT-005 to 011: `make check` (5746 passed of 6184, no FAILED), `smoke.py` 55/55, `story_check.py FIRE WATER GRASS` 3/3 clean, pictures looked at.
