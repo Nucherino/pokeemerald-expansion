@@ -1,1 +1,2 @@
 - [3:07, 4 badges, PetalburgCity_Gym] Petalburg Gym: the locked doors at the bottom room (speed room and accuracy room doors) stay shut and the trainers MARY, RANDALL, PARKER, ALEXIA, GEORGE, JODY, BERKE are out of reach, so Norman cannot be reached.
+- [6:10, 7 badges, Underwater_SeafloorCavern] Underwater_SeafloorCavern: a small dead-end underwater room with the stolen Aqua submarine hull blocking the top; I dove from Route 128 (Dive) and cannot find how to pass the hull or where Team Aqua's entrance is.
