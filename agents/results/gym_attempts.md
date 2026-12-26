@@ -14,6 +14,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 3 | 1.0 | 2.0 | 1.3 |
 | WINONA | 3 | 2 | 1.3 | -0.7 | 12.3 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 2.0 | 8.0 |
+| JUAN | 3 | 2 | 1.0 | 2.5 | 11.0 |
 
 ## dragon-average-0-r3x54
 
@@ -50,6 +51,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+3 above; before: 14 wild, 48 trainers, 112 min)
   - GOODRA:53 NOIVERN:53 NOIVERN:48 TYRANTRUM:48 CYCLIZAR:51 TURTONATOR:49
   - against CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+2 above; before: 8 wild, 21 trainers, 67 min)
+  - GARCHOMP:54 NOIVERN:58 NOIVERN:53 TYRANTRUM:52 GOODRA:58 CYCLIZAR:57
+  - against AZUMARILL:53 LAPRAS:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
 
 ## dragon-average-1-r3x54
 
@@ -89,6 +93,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+0 above; before: 5 wild, 31 trainers, 75 min)
   - GOODRA:48 NOIVERN:50 CYCLIZAR:48 SALAMENCE:47 DRUDDIGON:48 DRACOZOLT:39
   - against CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: lost** (+0 above; before: 11 wild, 34 trainers, 85 min)
+  - GARCHOMP:51 NOIVERN:56 SALAMENCE:51 DRUDDIGON:53 GOODRA:54 DRAGAPULT:53
+  - against AZUMARILL:53 LAPRAS:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
 
 ## dragon-average-2-r3x54
 
@@ -134,3 +141,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+3 above; before: 5 wild, 53 trainers, 105 min)
   - APPLIN:51 NOIVERN:53 HAXORUS:49 CYCLIZAR:51 TURTONATOR:48 GOODRA:52
   - against CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+3 above; before: 14 wild, 38 trainers, 115 min)
+  - GOODRA:58 NOIVERN:59 HAXORUS:55 CYCLIZAR:57 GARCHOMP_MEGA:56 DRAGAPULT:56
+  - against AZUMARILL:53 LAPRAS:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
