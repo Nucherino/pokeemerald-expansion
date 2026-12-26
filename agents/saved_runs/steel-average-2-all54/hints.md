@@ -3,3 +3,5 @@
 - [8:04, 6 badges, SlateportCity] Captain Stern at the Slateport harbor for the sea route to Mossdeep: I cannot find him on the Slateport map or in the shipyard (only a scientist there).
 - [8:58, 7 badges, SootopolisCity] Sootopolis City gym door (31,32) says 'The door is closed' and the path is blocked; what opens it, is it after the Team Aqua seafloor cavern / Dive on Route 128?
 - [9:18, 7 badges, SootopolisCity] In Sootopolis City, Archie stands in front of the Gym door at (31,33) and only repeats 'KYOGRE! It's no good!' when talked to, so the Gym (Juan, badge 8) can't be entered.
+- [9:43, 7 badges, NewMauville_Entrance] New Mauville entrance north door is locked ("The door is locked") and Aggron, the Sky Pillar trial, is said to wait inside NewMauville_Inside; unclear how to open it.
+- [9:45, 7 badges, MauvilleCity] Wattson is not at the Mauville Gym or in Mauville City (nobody there, 'story has them elsewhere'); where is he now to get the Basement Key for New Mauville's locked north door?

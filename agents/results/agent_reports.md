@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 00:55
+# Agent reports, Dec 26 01:10
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -65,13 +65,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **2:00 DewfordTown_Gym**: Battle move menu: the move list shows PP and type only in small text, and the type-effectiveness of each move against the foe is not shown, so it is easy to pick a stat move like Hone Claws in a fight. A short effectiveness hint next to each move would help.
 - **8:38 MossdeepCity_Gym**: Battle switch/choice menus in double battles are confusing: after choosing 'switch 3' the game asked what the active Pokémon would do instead of sending the new one in, and 'switch KINGAMBIT' errored saying it was already coming in. A clearer prompt would name the slot and the incoming Pokémon, and a summary of which switch is queued would help. I did not open the summary pages in this session.
 
-## Lost, and asked for help (16)
+## Lost, and asked for help (20)
 
 ### steel-average-0-all54 (7 badges, playing)
 - **0:53 Route104_MrBrineysHouse**: Devon's goods are returned; the quest says to deliver the letter to a sailor who goes to Dewford, but Mr. Briney's boat / sailor isn't visible at Route104_MrBrineysHouse. Where is the boat to Dewford?
 - **2:37 RustboroCity_Gym**: Rustboro Gym leader Roxanne is already beaten (flag set during an auto-played battle) but my trainer card shows only 3 badges, no Stone Badge. How do I get the Stone Badge now?
 - **8:35 Route128**: Seafloor Cavern: after diving in, a submarine (4 tiles wide, labelled rival brendan objects) fills the only passage north; interacting says it is the stolen submarine. How do I get past it?
 - **8:55 SeafloorCavern_Room6**: In Seafloor Cavern (Team Aqua), where do I find Archie or the next story step? Rooms 1, 5 and 6 explored; Room 6 is a water current maze with no visible trainer.
+- **9:41 NewMauville_Entrance**: New Mauville's entrance door (NewMauville_Entrance, north) says 'The door is locked'; the quest says Aggron waits inside NewMauville_Inside for the Sky Pillar trials. How do I open this door?
 
 ### steel-average-1-all54 (7 badges, playing)
 - **0:05 Route103**: After getting the starter, the rival (Birch's child) should meet me on Route 103 north of Oldale, but I walked the route and nobody challenged me yet. Where does the rival trigger?
@@ -88,4 +89,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:04 SlateportCity**: Captain Stern at the Slateport harbor for the sea route to Mossdeep: I cannot find him on the Slateport map or in the shipyard (only a scientist there).
 - **8:58 SootopolisCity**: Sootopolis City gym door (31,32) says 'The door is closed' and the path is blocked; what opens it, is it after the Team Aqua seafloor cavern / Dive on Route 128?
 - **9:18 SootopolisCity**: In Sootopolis City, Archie stands in front of the Gym door at (31,33) and only repeats 'KYOGRE! It's no good!' when talked to, so the Gym (Juan, badge 8) can't be entered.
+- **9:43 NewMauville_Entrance**: New Mauville entrance north door is locked ("The door is locked") and Aggron, the Sky Pillar trial, is said to wait inside NewMauville_Inside; unclear how to open it.
+- **9:45 MauvilleCity**: Wattson is not at the Mauville Gym or in Mauville City (nobody there, 'story has them elsewhere'); where is he now to get the Basement Key for New Mauville's locked north door?
+- **9:54 NewMauville_Entrance**: New Mauville's inner door (NewMauville_Entrance, door at 4,1) says "The door is locked" and the Aggron trial sits behind it; I have 7 badges, a Volt Switch, and the Klefki trial already seems done. What unlocks it?
 
