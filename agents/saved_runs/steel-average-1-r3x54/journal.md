@@ -63,3 +63,5 @@
 - [7:59, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [8:26, 7 badges, NewMauville_Entrance] (auto) Caught: COPPERAJAH:49. Party: STEELIX:49 KINGAMBIT:51 KLEFKI:54 FERROTHORN:49 KLINKLANG:51 BRONZONG:51.
 - [8:32, 7 badges, NewMauville_Entrance] (auto) Caught: TOGEDEMARU:49. Party: STEELIX:49 KINGAMBIT:52 KLEFKI:54 FERROTHORN:49 KLINKLANG:51 BRONZONG:51.
+- [8:48, 7 badges, NewMauville_Entrance] (auto) Caught: CUFANT:33. Party: STEELIX:50 KINGAMBIT:52 KLEFKI:55 FERROTHORN:50 KLINKLANG:52 BRONZONG:51.
+- [9:04, 7 badges, NewMauville_Entrance] (auto) Caught: MAGNEMITE:29. Party: STEELIX:51 KINGAMBIT:53 KLEFKI:55 FERROTHORN:50 KLINKLANG:52 BRONZONG:52.

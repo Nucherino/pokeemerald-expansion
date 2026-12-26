@@ -1,0 +1,1 @@
+- [9:07, 7 badges, NewMauville_Entrance] New Mauville entrance door (NewMauville_Entrance 4,1) says 'The door is locked'; the Aggron guardian waits inside NewMauville_Inside. How do I open it?

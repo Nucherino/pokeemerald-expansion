@@ -14,6 +14,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 3 | 1.0 | 1.0 | 0.0 |
 | WINONA | 3 | 3 | 1.0 | -1.7 | 4.7 |
 | TATE_AND_LIZA | 3 | 2 | 1.3 | -2.0 | 6.0 |
+| JUAN | 2 | 1 | 1.5 | 3.0 | 14.5 |
 
 ## steel-average-0-r3x54
 
@@ -47,6 +48,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-2 above; before: 7 wild, 47 trainers, 105 min)
   - SKARMORY:50 DUGTRIO_ALOLA:50 KINGAMBIT:50 FERROTHORN:47 TINKATON:50 PERRSERKER:50
   - against CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: won** (+3 above; before: 18 wild, 34 trainers, 102 min)
+  - SKARMORY:56 DUGTRIO_ALOLA:55 KINGAMBIT:56 TINKATON:56 PERRSERKER:57 AGGRON:54
+  - against CRAWDAUNT:53 LUDICOLO:53 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
 
 ## steel-average-1-r3x54
 
@@ -113,3 +117,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 2: won** (-2 above; before: 0 wild, 0 trainers, 2 min)
   - KINGAMBIT:46 KLINKLANG:49 PERRSERKER:47 BRONZONG:45 AGGRON:46 MAGNETON:50
   - against CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: lost** (+3 above; before: 11 wild, 32 trainers, 94 min)
+  - KINGAMBIT:55 KLINKLANG:55 PERRSERKER:53 BRONZONG:51 MAGNETON:57 AGGRON:51
+  - against CRAWDAUNT:53 LUDICOLO:53 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
+- **JUAN, try 2: won** (+3 above; before: 0 wild, 0 trainers, 2 min)
+  - MAGNETON:57 KLINKLANG:55 PERRSERKER:54 BRONZONG:51 KINGAMBIT:55 AGGRON:51
+  - against CRAWDAUNT:53 LUDICOLO:53 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
