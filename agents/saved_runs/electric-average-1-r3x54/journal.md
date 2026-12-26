@@ -14,3 +14,16 @@
 - [1:29, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won vs Brawly with Luxio (auto). Party: LUXIO L22, JOLTIK L19, ELECTRIKE L18. Got TM44 Bulk Up. Next: Mossdeep/Route 104 letter to Steven?, then Wattson (Mauville, Electric gym). Keep catching Electric types.
 - [1:35, 2 badges, GraniteCave_B1F] (auto) Caught: MORPEKO_FULL_BELLY:19. Party: ELECTRIKE:19 JOLTIK:20 LUXIO:23 MORPEKO_FULL_BELLY:19.
 - [1:36, 2 badges, GraniteCave_B2F] (auto) Caught: BLITZLE:19. Party: ELECTRIKE:20 JOLTIK:20 LUXIO:23 MORPEKO_FULL_BELLY:19 BLITZLE:19.
+- [1:43, 2 badges, SlateportCity_OceanicMuseum_2F] [1:45, 2 badges, Slateport] Delivered Devon parts to Capt. Stern at Oceanic Museum (Team Aqua/Archie scene done). Party: Electrike L21, Joltik L21, Luxio L24, Morpeko L20, Blitzle L19. Next: Wattson, Mauville Gym (Electric).
+- [1:50, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: NINCADA:20 DIGLETT:20 DRILBUR:22. Party: ELECTRIKE:22 JOLTIK:22 LUXIO:25 MORPEKO_FULL_BELLY:21 BLITZLE:21.
+- [1:51, 2 badges, SlateportCity_PokemonCenter_1F] [1:51, 2 badges, SlateportCity_PokemonCenter_1F] Lost to MAY on Route 110 (Nincada L20, Diglett L20, Drilbur L22 w/ Swords Dance, Brick Break/Rock Slide). Electric team is 2x weak to Ground (Diglett/Drilbur/Nincada half-ground), Electric moves useless there; Bug Bite/Flame Charge/Bite/Tackle needed. Healed. Next: Mauville Wattson; consider Rock Tomb/Flame Charge coverage; catch a non-ground Pokemon-of-type (electric only).
+- [2:12, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: LUXIO:26 JOLTIK:25 MORPEKO_FULL_BELLY:25 ELECTRIKE:25 BLITZLE:25. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:15, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:15, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: LUXIO:26 JOLTIK:25 MORPEKO_FULL_BELLY:26 ELECTRIKE:25 BLITZLE:25.
+- [2:15, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo) won vs Wattson in Mauville (auto). Got TM41 Volt Switch. Party ~L22-26: Luxio, Electrike, Joltik, Morpeko, Blitzle. Next: Trainer Rotom guardian on Route 110 (Lt Surge's quest), Totem Den on Route 118 after 3 badges. Then Lilycove / Fortree gym (Norman? no - check). Keep catching Electric types.
+- [2:26, 3 badges, Route112] (auto) Caught: TYNAMO:23. Party: LUXIO:27 JOLTIK:26 MORPEKO_FULL_BELLY:26 MANECTRIC:26 BLITZLE:26 TYNAMO:23.
+- [2:28, 3 badges, Route112] (auto) Caught: PINCURCHIN:23. Party: LUXIO:27 JOLTIK:26 MORPEKO_FULL_BELLY:26 MANECTRIC:26 BLITZLE:26 TYNAMO:23.
+- [3:05, 3 badges, LavaridgeTown] [2:40, 3 badges, LavaridgeTown] Beat Maxie on top of Mt Chimney (auto), team Zebstrika/Luxray/Manectric/Morpeko/Joltik/Tynamo all L25-30. Next: Lavaridge Gym (Flannery, Fire), then Fortree/Lilycove for Badge 4+.
+- [3:09, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: TYNAMO:26 JOLTIK:30 MANECTRIC:29 LUXRAY:31 ZEBSTRIKA:30 MORPEKO_FULL_BELLY:30. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:13, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: TYNAMO:26 JOLTIK:30 MANECTRIC:30 LUXRAY:31 ZEBSTRIKA:31 MORPEKO_FULL_BELLY:30.
+- [3:20, 3 badges, Route112] (auto) Caught: CARBINK:28. Party: LUXRAY:33 JOLTIK:31 MANECTRIC:30 TYNAMO:27 ZEBSTRIKA:32 MORPEKO_FULL_BELLY:31.

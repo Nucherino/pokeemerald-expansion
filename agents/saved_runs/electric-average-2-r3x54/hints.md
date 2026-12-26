@@ -1,1 +1,2 @@
 - [1:39, 1 badges, RusturfTunnel] Team Aqua thief chase east on Route 116: the Rusturf Tunnel path east is blocked by breakable rocks (needs Rock Smash, Badge 3), and go says no way to Verdanturf. Where do I go next?
+- [2:19, 2 badges, SlateportCity_PokemonCenter_1F] Rival May on Route 110 (Nincada, Diglett, Drilbur with Swords Dance) beats an all-Electric monotype team at Lv21-26; electric moves do nothing to Ground and Drilbur's Rock Slide hits Flying. What level or team is needed, and is there a way around her?

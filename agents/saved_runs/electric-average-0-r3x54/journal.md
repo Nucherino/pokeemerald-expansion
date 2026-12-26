@@ -17,3 +17,18 @@
 - [1:53, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:53, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: RAICHU:22 ELECTRIKE:20 JOLTIK:22.
 - [1:54, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won vs Brawly at Joltik L22, Raichu L21, Electrike L20. Next: Route 105/Mauville route toward Wattson (Mauville). Got TM44 Bulk Up. Money ~11k. Buy more Potions before gyms.
+- [1:56, 2 badges, GraniteCave_B1F] (auto) Caught: EMOLGA:18. Party: RAICHU:22 ELECTRIKE:20 JOLTIK:23 EMOLGA:18.
+- [1:57, 2 badges, GraniteCave_StevensRoom] Delivered Mr. Stone's letter to Steven in Granite Cave (got TM30 Thunder Wave, Pokenav). Caught Emolga L18 (Electric/Flying). Team: Raichu L22, Electrike L21, Joltik L23, Emolga L18. Next: Wattson in Mauville (3rd badge).
+- [2:07, 2 badges, SlateportCity_PokemonCenter_1F] Took over at Slateport Oceanic Museum 2F. Team: Raichu L24, Electrike L22, Joltik L24, Emolga L19. 2 badges. Next: Wattson, Mauville Gym (3rd badge).
+- [2:13, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: NINCADA:20 DIGLETT:20 DRILBUR:22. Party: RAICHU:25 ELECTRIKE:22 JOLTIK:24 EMOLGA:20.
+- [2:14, 2 badges, Route110] (auto) Caught: TADBULB:21. Party: RAICHU:25 ELECTRIKE:22 JOLTIK:24 EMOLGA:20 TADBULB:21.
+- [2:15, 2 badges, Route110] (auto) Caught: YAMPER:21. Party: RAICHU:25 ELECTRIKE:22 JOLTIK:25 EMOLGA:21 TADBULB:21 YAMPER:21.
+- [2:18, 2 badges, Route110] (auto) Caught: DEDENNE:21. Party: RAICHU:26 ELECTRIKE:23 JOLTIK:25 EMOLGA:21 TADBULB:21 YAMPER:21.
+- [2:23, 2 badges, Route110] (auto) Caught: PAWMO:22. Party: RAICHU:26 ELECTRIKE:24 JOLTIK:25 EMOLGA:22 TADBULB:22 YAMPER:23.
+- [2:28, 2 badges, SlateportCity_PokemonCenter_1F] Took over at Route 110 (2:28). Team: Raichu L27, Electrike L25, Joltik L26, Emolga L24, Tadbulb L24, Boltund L25 (6 members). 2 badges. Next: Wattson, Mauville Gym.
+- [2:43, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: BOLTUND:26 MANECTRIC:26 JOLTIK:27 EMOLGA:26 TADBULB:26 RAICHU:29. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:45, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:45, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: BOLTUND:27 MANECTRIC:26 JOLTIK:27 EMOLGA:26 TADBULB:26 RAICHU:29.
+- [2:46, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo) won vs Wattson at Mauville (Boltund L26 fainted, auto). Got TM41 Volt Switch. Electrike evolved to Manectric. Next: Route 110 Rotom guardian / Totem Den Route 118 (Surge's quest), then Lavaridge (Flannery). Party: Raichu L29, Manectric L26, Joltik L27, Emolga L26, Tadbulb L26, Boltund L26.
+- [3:13, 3 badges, Route114] Route 114: wild Zebstrika L27 fainted to Boltund before catch (I should have used Nuzzle/weak move first). Team: Raichu L32, Manectric L29, Joltik L30, Tadbulb L29, Boltund L31, Emolga L29. 3 badges. Going to Meteor Falls for Team Magma, then Lavaridge (Flannery).
+- [3:16, 3 badges, MeteorFalls_1F_1R] (auto) Caught: MORPEKO_FULL_BELLY:28. Party: EMOLGA:29 MANECTRIC:29 JOLTIK:30 TADBULB:29 BOLTUND:31 RAICHU:32.
