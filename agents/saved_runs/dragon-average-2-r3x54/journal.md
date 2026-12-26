@@ -103,3 +103,16 @@
 - [11:40, 8 badges, PetalburgCity_PokemonCenter_1F] [11:40, 8 badges, Petalburg PokemonCenter] Vouches done: Flannery (Lavaridge) and Norman (Petalburg) rematches won; 4 vouches. Next: Ever Grande City, Victory Road, then League. Heal before Victory Road; stock revives/full heals at League mart.
 - [11:53, 8 badges, VictoryRoad_1F] [11:50, 8 badges, VictoryRoad_1F] Wild Charizard (Fire/Dragon, here it is DRAGON-type) KO'd by accident by Noivern (crit) before catch. Could catch another next time: weaken with a weak move first. 4 vouches done, Victory Road open. Garchomp at 0 HP, healing.
 - [12:02, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:26, 8 badges, VictoryRoad_B1F] (auto) Caught: DRACOVISH:61. Party: NOIVERN:70 DRAGAPULT:64 HAXORUS:66 CYCLIZAR:68 GOODRA:67 GARCHOMP:66.
+- [12:32, 8 badges, EverGrandeCity_PokemonLeague_1F] [12:32] Reached Pokemon League hall in Ever Grande (healed). Beat May rival, caught Dracovish (in PC BOX1). Team: Garchomp L66, Dragapult L65, Haxorus L67, Cyclizar L68, Goodra L68, Noivern L71. Next: Elite Four (Sidney etc.) then Champion Wallace/Steven. Heal between rounds with nurse; Revives x7 in bag.
+- [12:32, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GARCHOMP:66 DRAGAPULT:65 HAXORUS:67 CYCLIZAR:68 GOODRA:68 NOIVERN:71. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:35, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:35, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GARCHOMP:66 DRAGAPULT:66 HAXORUS:67 CYCLIZAR:69 GOODRA:68 NOIVERN:71. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:39, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:39, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GARCHOMP:67 DRAGAPULT:66 HAXORUS:68 CYCLIZAR:69 GOODRA:69 NOIVERN:72. Theirs: BEARTIC:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE:67.
+- [12:42, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:42, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GARCHOMP:67 DRAGAPULT:66 HAXORUS:69 CYCLIZAR:70 GOODRA:69 NOIVERN:72. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 DRAGONITE:65 SALAMENCE:68.
+- [12:45, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:45, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GARCHOMP:67 DRAGAPULT:67 HAXORUS:69 CYCLIZAR:70 GOODRA:70 NOIVERN:73. Theirs: SWAMPERT:68 PELIPPER:68 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [12:50, 8 badges, EverGrandeCity_HallOfFame] Champion reached: Hall of Fame done at 12:51 play time. Credits rolled to THE END and the game returned to the title screen. Elite Four (Sidney, Phoebe, Glacia, Drake) and Wallace were all won on auto. Run is complete; no open bugs.
+- [12:51, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER reached. Hall of Fame done, credits to THE END, Continue returns to Littleroot bedroom (vanilla behaviour). Whole-game review filed (8/10). Nothing left to do.

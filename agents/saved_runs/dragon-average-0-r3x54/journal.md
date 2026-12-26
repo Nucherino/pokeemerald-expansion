@@ -84,3 +84,18 @@
 - [11:15, 8 badges, CaveOfOrigin_Entrance] (auto) Caught: DRACOVISH:55. Party: GARCHOMP:54 NOIVERN:59 NOIVERN:54 TYRANTRUM:53 GOODRA:59 CYCLIZAR:58.
 - [11:48, 8 badges, Route105] Took over run (session 2) at 11:48, 8 badges, on Route105 surfing. Team: Garchomp L56, Noivern L61, Noivern L57, Goodra L61, Cyclizar L60, Tyrantrum L55. Next: Victory Road needs 3 legendaries faced + 4 gym leader rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan). Check quest log LEGENDS entry.
 - [12:01, 8 badges, SootopolisCity_PokemonCenter_1F] 12:05 Legends faced 2/3: Walking Wake (MarineCave, storm Route105, KO'd) and Latios (CaveOfOrigin_B1F, KO'd, not caught). Next: 3rd legend at Ancient Tomb Route 120 (or Desert Ruins Route 111, sealed; or Terra cave storm). Then 4 gym rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan).
+- [12:16, 8 badges, TerraCave_End] Session 3 start (12:16 play time): Zygarde (storm, TerraCave_End) KO'd by Noivern, not caught. Tyrantrum fainted. Next: heal, check legends count, then gym rematches.
+- [12:18, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: TYRANTRUM:56 NOIVERN:63 NOIVERN:59 GOODRA:63 CYCLIZAR:62 GARCHOMP:58. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [12:22, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [12:23, 8 badges, LavaridgeTown_PokemonCenter_1F] Gym rematch 1/4: Flannery beaten (Lavaridge) with Goodra/Noivern/Garchomp Mega. Next: Wattson (Mauville), then Norman, Winona, Roxanne/Brawly.
+- [12:24, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: TYRANTRUM:57 NOIVERN:64 NOIVERN:60 GOODRA:64 CYCLIZAR:62 GARCHOMP:58. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [12:26, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: TYRANTRUM:58 NOIVERN:64 NOIVERN:61 GOODRA:64 CYCLIZAR:63 GARCHOMP:59. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [12:28, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [12:29, 8 badges, MauvilleCity_PokemonCenter_1F] [12:30, 8 badges, MauvilleCity_PokemonCenter_1F] Gym rematch 2/4: Wattson beaten (Mauville). Garchomp was KO'd earlier then healed. Wattson uses Full Restore on Manectric (stall). Next: Norman (Petalburg), Winona (Fortree), Roxanne (Rustboro), Brawly (Dewford). Then Victory Road.
+- [12:33, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: TYRANTRUM:58 NOIVERN:64 NOIVERN:61 GOODRA:64 CYCLIZAR:63 GARCHOMP:59. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [12:35, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [12:45, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: TYRANTRUM:58 NOIVERN:65 NOIVERN:62 GOODRA:65 CYCLIZAR:64 GARCHOMP:59. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [12:48, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [12:49, 8 badges, FortreeCity_PokemonCenter_1F] [12:50, 8 badges, FortreeCity_PokemonCenter_1F] Gym rematches done: Wattson, Norman, Winona (Flannery earlier). Next line says: cross Victory Road to Ever Grande, challenge League. Party: Tyrantrum L58, Noivern L65, Noivern L63, Goodra L65, Cyclizar L64, Garchomp L60 (Mega). Heading to Ever Grande.
+- [13:00, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [13:04, 8 badges, VictoryRoad_B1F] (auto) Caught: SLIGGOO_HISUI:61. Party: GARCHOMP:61 NOIVERN:67 NOIVERN:64 GOODRA:66 CYCLIZAR:66 TYRANTRUM:59.

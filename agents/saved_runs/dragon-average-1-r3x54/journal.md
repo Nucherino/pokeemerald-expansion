@@ -102,3 +102,29 @@
 - [10:59, 8 badges, VerdanturfTown_PokemonCenter_1F] [10:58] Legends: faced Zygarde (wild, Terra cave end, L54, fainted to Dragon Claw, not caught) -> legends 3 of 6, enough. Now need 4 gym leader rematches: Flannery (Lavaridge), Wattson (Mauville), Roxanne, Brawly, Norman, Winona, Tate&Liza. Healed at Verdanturf PC. Team: Garchomp 62, Noivern 65, Salamence 61, Druddigon 62, Goodra 63, Dragapult 60.
 - [11:00, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: GARCHOMP:62 NOIVERN:65 SALAMENCE:61 DRUDDIGON:62 GOODRA:63 DRAGAPULT:60. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
 - [11:01, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:09, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GARCHOMP:63 NOIVERN:66 SALAMENCE:61 DRUDDIGON:63 GOODRA:63 DRAGAPULT:60. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [11:10, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [11:10, 8 badges, MauvilleCity_Gym] Beat Flannery rematch (Lavaridge) and Wattson rematch (Mauville). Healed at Mauville PC. Next: rematches Roxanne (Rustboro), Brawly (Dewford), Norman (Petalburg), Winona (Fortree), Tate&Liza (Mossdeep) -> then Victory Road.
+- [11:11, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: GARCHOMP:64 NOIVERN:66 SALAMENCE:62 DRUDDIGON:63 GOODRA:64 DRAGAPULT:61. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [11:13, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [11:14, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: GARCHOMP:65 NOIVERN:67 SALAMENCE:62 DRUDDIGON:64 GOODRA:64 DRAGAPULT:61. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [11:17, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [11:18, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: GARCHOMP:65 NOIVERN:67 SALAMENCE:63 DRUDDIGON:64 GOODRA:65 DRAGAPULT:62. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [11:21, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [11:23, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: GARCHOMP:65 NOIVERN:68 SALAMENCE:64 DRUDDIGON:65 GOODRA:65 DRAGAPULT:62. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [11:26, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [11:28, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: GARCHOMP:66 NOIVERN:68 SALAMENCE:64 DRUDDIGON:66 GOODRA:65 DRAGAPULT:62. Theirs: CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [11:31, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [11:32, 8 badges, MossdeepCity_PokemonCenter_1F] Rematches done: Flannery, Wattson, Roxanne, Brawly, Norman, Winona, Tate&Liza (7 vouches). Healed Mossdeep PC. Party ~L63-68. Next: Victory Road from Ever Grande, then League. Bottle Cap x7 in bag.
+- [11:40, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:06, 8 badges, EverGrandeCity_PokemonLeague_1F] [Elite Four entry] Healed at League nurse. Bought 6 REVIVE, 6 FULL_RESTORE, 5 ULTRA_BALL. Party L65-72. Now heading into Elite Four (doors at top of League hall).
+- [12:06, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: SALAMENCE:67 NOIVERN:72 GOODRA:69 DRUDDIGON:70 DRAGAPULT:65 GARCHOMP:70. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:08, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:09, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SALAMENCE:68 NOIVERN:72 GOODRA:70 DRUDDIGON:70 DRAGAPULT:65 GARCHOMP:70. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:13, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:13, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: SALAMENCE:68 NOIVERN:73 GOODRA:70 DRUDDIGON:71 DRAGAPULT:66 GARCHOMP:71. Theirs: BEARTIC:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE:67.
+- [12:17, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:17, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: SALAMENCE:68 NOIVERN:73 GOODRA:71 DRUDDIGON:71 DRAGAPULT:66 GARCHOMP:71. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 DRAGONITE:65 SALAMENCE:68.
+- [12:19, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:20, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: SALAMENCE:69 NOIVERN:74 GOODRA:71 DRUDDIGON:72 DRAGAPULT:67 GARCHOMP:71. Theirs: SWAMPERT:68 PELIPPER:68 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [12:25, 8 badges, LittlerootTown_BrendansHouse_2F] [final] Champion reached with 8 badges, all Elite Four and Champion wins on first try (Dragon monotype, L68-74). Run goal reached; review filed. Victory Road B1F boulders were removed by auto-travel rather than pushed.
