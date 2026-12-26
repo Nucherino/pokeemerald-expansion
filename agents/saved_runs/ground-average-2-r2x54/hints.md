@@ -5,3 +5,5 @@
 - [9:29, 8 badges, Route111] Route 111 Desert Ruins: the door at the rock mound directly north of the Mauville-side path does not open (the way says something blocks it); how do you get into the Desert Ruins?
 - [9:37, 8 badges, Route116] Route 116 drought: a cave mouth (D tile at the wall north of 79,7) does not open; what must I do to enter the drought cave?
 - [9:45, 8 badges, Route134] Route 134: the quest says the Desert Ruins are opened by something under the sea, DIVE on Route 134. I can't see the dive spot (no 'dive' exit shows on the sea). Where exactly is the dive spot on Route 134?
+- [10:02, 8 badges, Route134] Desert Ruins on Route 111 is sealed; quest says DIVE on Route 134 at the dark patch opens the ruins, but I can't find the dark patch or a dive spot on Route 134 (I surfed around the west and south parts).
+- [10:10, 8 badges, Route105] Island Cave on Route 105: the cave entrance is a solid rock mound and the path north is blocked ("something blocks the next one"). How do I get into the Island Cave to face the legend?

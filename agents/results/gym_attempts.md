@@ -15,6 +15,14 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 1 | 1.7 | 0.3 | 13.7 |
 | TATE_AND_LIZA | 3 | 2 | 1.3 | 2.0 | 8.3 |
 | JUAN | 3 | 2 | 1.0 | 0.0 | 11.5 |
+| WATTSON rematch | 2 | 2 | 1.0 | 5.5 | 7.0 |
+| FLANNERY rematch | 2 | 2 | 1.0 | 6.5 | 0.0 |
+| ROXANNE rematch | 2 | 2 | 1.0 | 7.0 | 0.0 |
+| BRAWLY rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
+| SIDNEY | 1 | 1 | 2.0 | 1.0 | 3.0 |
+| PHOEBE | 1 | 0 | 2.0 | 1.0 | 0.0 |
+| GLACIA | 1 | 1 | 1.0 | 2.0 | 0.0 |
+| TATE_AND_LIZA rematch | 1 | 0 | 2.0 | 5.0 | 10.0 |
 
 ## ground-average-0-r2x54
 
@@ -45,6 +53,33 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+1 above; before: 14 wild, 33 trainers, 88 min)
   - EXCADRILL:58 DUGTRIO:53 GOLEM:53 MAROWAK:52 SANDSLASH:54 MUDSDALE:54
   - against CORSOLA:49 CLAMPERL:47 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **WATTSON rematch, try 1: won** (+5 above; before: 14 wild, 10 trainers, 64 min)
+  - EXCADRILL:63 GOLEM:60 SANDSLASH:61 DUGTRIO:59 MUDSDALE:59 ZYGARDE_50:56
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 1 min)
+  - EXCADRILL:64 GOLEM:61 SANDSLASH:61 DUGTRIO:60 MUDSDALE:60 ZYGARDE_50:57
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **ROXANNE rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - EXCADRILL:65 GOLEM:62 SANDSLASH:62 DUGTRIO:61 MUDSDALE:60 ZYGARDE_50:57
+  - against CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 1 min)
+  - EXCADRILL:66 GOLEM:62 SANDSLASH:62 DUGTRIO:61 MUDSDALE:61 ZYGARDE_50:58
+  - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **SIDNEY, try 1: won** (+1 above; before: 3 wild, 16 trainers, 35 min)
+  - EXCADRILL:69 GOLEM:67 DUGTRIO:66 ZYGARDE_50:61 MUDSDALE:65 SANDSLASH:68
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: lost** (+0 above; before: 0 wild, 0 trainers, 0 min)
+  - EXCADRILL:69 GOLEM:68 DUGTRIO:67 ZYGARDE_50:61 MUDSDALE:65 SANDSLASH:69
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **SIDNEY, try 2: won** (+1 above; before: 0 wild, 0 trainers, 1 min)
+  - EXCADRILL:69 GOLEM:68 DUGTRIO:67 ZYGARDE_50:61 MUDSDALE:66 SANDSLASH:69
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - EXCADRILL:70 GOLEM:69 DUGTRIO:68 ZYGARDE_50:61 MUDSDALE:67 SANDSLASH:70
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - EXCADRILL:71 GOLEM:69 DUGTRIO:68 ZYGARDE_50:62 MUDSDALE:67 SANDSLASH:70
+  - against BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69
 
 ## ground-average-1-r2x54
 
@@ -84,6 +119,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 3: lost** (+0 above; before: 0 wild, 0 trainers, 2 min)
   - SANDSLASH:57 HIPPOWDON:53 GARCHOMP:53 GASTRODON_WEST:52 GLIGAR:55 STEELIX:53
   - against CORSOLA:49 CLAMPERL:47 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **JUAN, try 4: lost** (+1 above; before: 0 wild, 1 trainers, 5 min)
+  - SANDSLASH:58 HIPPOWDON:53 GARCHOMP:53 GASTRODON_WEST:52 GLIGAR:55 STEELIX:53
+  - against CORSOLA:49 CLAMPERL:47 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **JUAN, try 5: lost** (+2 above; before: 1 wild, 0 trainers, 10 min)
+  - GASTRODON_WEST:53 HIPPOWDON:54 GARCHOMP:53 EXCADRILL:35 STEELIX:54 SANDSLASH:59
+  - against CORSOLA:49 CLAMPERL:47 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **JUAN, try 6: won (their HP set to 1 after 5 losses)** (+3 above; before: 41 wild, 0 trainers, 21 min)
+  - GARCHOMP:56 HIPPOWDON:56 GASTRODON_WEST:55 STEELIX:56 SANDSLASH:60 MUDSDALE:52
+  - against CORSOLA:49 CLAMPERL:47 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
 
 ## ground-average-2-r2x54
 
@@ -114,3 +158,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (-1 above; before: 9 wild, 29 trainers, 80 min)
   - GOLEM:56 WORMADAM_SANDY:52 MAROWAK:52 KROOKODILE:53 MUDSDALE:55 SANDSLASH:55
   - against CORSOLA:49 CLAMPERL:47 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **TATE_AND_LIZA rematch, try 1: lost** (+4 above; before: 10 wild, 19 trainers, 88 min)
+  - GROUDON:56 WORMADAM_SANDY:60 SANDSLASH:61 GOLEM:61 MUDSDALE:62 KROOKODILE:60
+  - against CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **TATE_AND_LIZA rematch, try 2: won** (+5 above; before: 0 wild, 0 trainers, 2 min)
+  - GROUDON:56 WORMADAM_SANDY:60 SANDSLASH:61 GOLEM:62 MUDSDALE:63 KROOKODILE:60
+  - against CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **WATTSON rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 1 min)
+  - GROUDON:56 WORMADAM_SANDY:60 SANDSLASH:62 GOLEM:62 MUDSDALE:64 KROOKODILE:61
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - GROUDON:56 WORMADAM_SANDY:61 SANDSLASH:63 GOLEM:63 MUDSDALE:65 KROOKODILE:62
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **ROXANNE rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - GROUDON:57 WORMADAM_SANDY:61 SANDSLASH:63 GOLEM:63 MUDSDALE:65 KROOKODILE:63
+  - against CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
