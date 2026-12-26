@@ -140,3 +140,18 @@
 - [13:40, 8 badges, VictoryRoad_1F] (auto) Caught: MAKUHITA:36. Party: FERALIGATR:71 PELIPPER:68 GOLDUCK:68 WUGTRIO:66 KYOGRE:61 POLIWHIRL:64.
 - [13:44, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
 - [13:48, 8 badges, VictoryRoad_B2F] (auto) Caught: CLAWITZER:61. Party: FERALIGATR:72 PELIPPER:69 GOLDUCK:69 WUGTRIO:67 KYOGRE:62 POLIWHIRL:65.
+- [13:58, 8 badges, VictoryRoad_B1F] [13:58, 8 badges, VictoryRoad_B1F] Won vs wild Araquanid. Feraligatr L72 (Crunch is the best move vs Bug/Water). Next: finish Victory Road, then Pokemon League (stock up on Revives first).
+- [14:12, 8 badges, VictoryRoad_B2F] (auto) Caught: SEAKING:61. Party: POLIWHIRL:68 PELIPPER:72 GOLDUCK:71 WUGTRIO:69 KYOGRE:64 FERALIGATR:74.
+- [14:28, 8 badges, VictoryRoad_B1F] [14:27] Wild Vaporeon Lv61 on VictoryRoad_B1F: 5 balls missed at full HP, then it fainted to Crunch before a ball landed. Lesson: weaken to ~1/3 with a non-KO move (e.g. Water Pulse/Liquidation), then throw. Continuing to the League.
+- [14:33, 8 badges, EverGrandeCity_PokemonLeague_1F] [14:35] At Pokemon League hall, 8 badges. Beat rival MAY_EVER_GRANDE (Ever Grande City) to open the way to the League. Bought 6 Revive, 6 Full Restore, 5 Ultra Ball. Party: Feraligatr L74, Pelipper L72, Golduck L72, Wugtrio L69, Kyogre L64, Poliwhirl L68. Next: Elite Four.
+- [14:33, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: FERALIGATR:75 PELIPPER:73 GOLDUCK:72 WUGTRIO:70 KYOGRE:65 POLIWHIRL:69. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [14:36, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [14:36, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: FERALIGATR:75 PELIPPER:74 GOLDUCK:73 WUGTRIO:71 KYOGRE:65 POLIWHIRL:69. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [14:40, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [14:40, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: FERALIGATR:75 PELIPPER:74 GOLDUCK:73 WUGTRIO:71 KYOGRE:66 POLIWHIRL:70. Theirs: ABOMASNOW:67 MAMOSWINE:67 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [14:44, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [14:44, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: FERALIGATR:75 PELIPPER:75 GOLDUCK:74 WUGTRIO:72 KYOGRE:66 POLIWHIRL:71. Theirs: SHELGON:66 ALTARIA:66 FLYGON:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71.
+- [14:48, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [14:48, 8 badges, EverGrandeCity_DrakesRoom] [14:48] Elite Four: Sidney, Phoebe, Glacia, Drake all beaten with auto (team full HP between rooms via auto-heal after wins). Next: Champion (Wallace?).
+- [14:48, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: FERALIGATR:75 PELIPPER:76 GOLDUCK:74 WUGTRIO:72 KYOGRE:67 POLIWHIRL:71. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69.
+- [14:54, 8 badges, LittlerootTown_BrendansHouse_2F] [final] Run complete: 8 badges, Elite Four (Sidney, Phoebe, Glacia, Drake) and Champion Wallace all beaten with auto. Hall of Fame reached, credits played through, and the save reloads in the Littleroot bedroom as in vanilla. Stopped at RUN OVER.

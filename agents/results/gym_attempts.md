@@ -19,11 +19,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY rematch | 3 | 3 | 1.0 | 8.3 | 4.3 |
 | ROXANNE rematch | 3 | 3 | 1.0 | 10.0 | 0.3 |
 | BRAWLY rematch | 3 | 3 | 1.0 | 10.7 | 0.0 |
-| SIDNEY | 2 | 2 | 1.5 | 7.5 | 15.5 |
-| PHOEBE | 2 | 2 | 1.5 | 7.0 | 0.0 |
-| GLACIA | 2 | 2 | 1.5 | 6.5 | 0.0 |
-| DRAKE | 2 | 1 | 1.5 | 6.5 | 0.0 |
-| WALLACE | 2 | 2 | 1.0 | 9.5 | 0.0 |
+| SIDNEY | 3 | 3 | 1.3 | 7.3 | 17.0 |
+| PHOEBE | 3 | 3 | 1.3 | 6.7 | 0.0 |
+| GLACIA | 3 | 3 | 1.3 | 6.0 | 0.0 |
+| DRAKE | 3 | 2 | 1.3 | 5.7 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 8.7 | 0.0 |
 | NORMAN rematch | 2 | 2 | 1.0 | 9.0 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 11.0 | 1.0 |
 | TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 11.0 | 4.0 |
@@ -160,6 +160,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN rematch, try 1: won** (+12 above; before: 1 wild, 0 trainers, 2 min)
   - FERALIGATR:70 PELIPPER:67 GOLDUCK:67 WUGTRIO:65 KYOGRE:60 POLIWHIRL:63
   - against LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **SIDNEY, try 1: won** (+7 above; before: 20 wild, 15 trainers, 62 min)
+  - FERALIGATR:75 PELIPPER:73 GOLDUCK:72 WUGTRIO:70 KYOGRE:65 POLIWHIRL:69
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - FERALIGATR:75 PELIPPER:74 GOLDUCK:73 WUGTRIO:71 KYOGRE:65 POLIWHIRL:69
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - FERALIGATR:75 PELIPPER:74 GOLDUCK:73 WUGTRIO:71 KYOGRE:66 POLIWHIRL:70
+  - against ABOMASNOW:67 MAMOSWINE:67 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - FERALIGATR:75 PELIPPER:75 GOLDUCK:74 WUGTRIO:72 KYOGRE:66 POLIWHIRL:71
+  - against SHELGON:66 ALTARIA:66 FLYGON:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71
+- **WALLACE, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - FERALIGATR:75 PELIPPER:76 GOLDUCK:74 WUGTRIO:72 KYOGRE:67 POLIWHIRL:71
+  - against WAILORD:63 TENTACRUEL:63 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69
 
 ## water-average-2-all54
 

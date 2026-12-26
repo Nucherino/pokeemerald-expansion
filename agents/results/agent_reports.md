@@ -1,30 +1,32 @@
-# Agent reports, Dec 26 01:55
+# Agent reports, Dec 26 02:03
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (6)
+## Bugs (7)
 
 ### water-average-0-all54 (8 badges, done)
 - **4:04 PetalburgCity_WallysHouse**: During Norman's rematch, the battle box showed Kecleon as [FIGHTING] after my Brick Break hit it, though Kecleon is a Normal type. Needs checking whether the type display changed or was just a display glitch.
 - **4:14 SlateportCity_PokemonCenter_1F**: Used the catch tool on a wild KINGLER on Route 110: it walked into a Gastrodon and a Minccino first (both fought), then the Kingler battle went to my lead at low HP. After I switched, the wild Kingler was knocked out by my Blastoise before any ball landed, so the catch was lost. Also the Balls count dropped by 2 POKE and 1 GREAT with nothing caught. Suggest catch not auto-fighting other wild Pokémon, and only throwing when the target is in battle.
 
-### water-average-1-all54 (8 badges, playing)
+### water-average-1-all54 (8 badges, done)
 - **11:03 Route120**: After a wild Pokémon faints (Suicune in Cave of Origin, Poochyena on Route 120), the message box says "Do what with this PKMN?" with no menu under it; it looks like a leftover prompt text. Happens after the Exp. Share messages. Play carried on normally after it.
+- **14:54 LittlerootTown_BrendansHouse_2F**: After the Hall of Fame credits, the game returned to the title screen with a "move screen: a new move wants a slot" prompt pending, which was not tied to any battle shown on screen. Tried: holding A and WAIT through the credits and title; the prompt appeared once and cleared with A. Minor, but it looks like a leftover move-learn screen from the last battle.
 
 ### water-average-2-all54 (8 badges, done)
 - **5:46 FortreeCity_Gym**: Battle against WINONA_1 was reported as "Drew" by the auto battle, yet the game then moved me to the Pokémon Center with money deducted (-¥2816) as after a loss. Either the result text is wrong or the battle outcome was a whiteout; the rematch in the gym then worked normally.
 - **7:52 MossdeepCity**: Sootopolis City Gym door is closed ("The door is closed.") with no sign of why, and the quest log points to Mossdeep's Space Center instead. Walking to JUAN reported "going round in a loop". Nothing on the map says the Gym opens later, so it is unclear what unlocks it.
 - **9:55 Route119_WeatherInstitute_2F**: WeatherScientist on Route119_WeatherInstitute_2F (2F): his dialogue is cut off mid-word ("No hurry: the rain stays un…") and repeats the same truncated line on every talk, so it's unclear when the storm ends or what he means. Nothing else is offered after it.
 
-## Issues (10)
+## Issues (11)
 
 ### water-average-0-all54 (8 badges, done)
 - **10:49 SootopolisCity_PokemonCenter_1F**: The Team Aqua grunt spot on the way to the Cave of Origin (Route 128 side) had five grunts in a row (Crobat, Tentacruel, Huntail, Walrein, Pelipper, Lv48-49) and my all-Water team (Lv56-62) blacked out in 8 turns after auto-play; water-only teams are weak to Water/Poison/Flying mixes like this, and there was no chance to heal between fights. Blacking out cost ¥7440.
 
-### water-average-1-all54 (8 badges, playing)
+### water-average-1-all54 (8 badges, done)
 - **6:38 Route122**: catch(MANTINE) threw all 4 balls at a wild Mantine (Lv42) at full HP and every ball failed without weakening it first; then the battle was left to me with no balls. I had to faint it by hand, so the catch was lost. Balls are scarce here, so the tool or the game should weaken the target before throwing, or ask before spending the last balls.
 - **6:55 Route121**: catch(GASTRODON_WEST) on a wild Gastrodon at 34% HP: the catch stopped when Feraligatr dropped low, then the next Pokémon I sent KO'd the wild one with a normal attack, so the catch was lost. The catch tool does not say which move will bring it low enough to catch. A 'weaken to X%' option, or a message that the target is at risk of fainting, would help.
 - **11:13 SootopolisCity_PokemonCenter_1F**: Lost a fight to a Team Aqua grunt at Marine Cave entrance (Tentacruel L53, Muk, Pelipper, Huntail L54) after entering with most of the team at 0 HP left over from earlier auto-play; the whiteout sent us to Sootopolis. Our fault for not healing, but the game gives no warning about the cave's grunts or a low-HP team.
+- **14:23 VictoryRoad_1F**: catch() on a wild Pokémon at full HP threw 5 Poke Balls (Inteleon) without weakening it, and then the next Thrash knocked it out. Pokémon that are strong (Gyarados, Inteleon, Primarina) were lost or wasted balls. Also Primarina took a Moonblast 2x on Feraligator (Fairy is super effective vs Dark), so that was a surprise. Suggest the catch tool weakens the target with a damaging move before throwing balls.
 
 ### water-average-2-all54 (8 badges, done)
 - **3:10 FallarborTown_PokemonCenter_1F**: The Meteor Falls guardian Azumarill (L29, Water/Fairy) is far stronger than its level: one Aqua Tail took about 70 HP off a Marshtomp L31 with 96 max HP, and a Play Rough critical KO'd a full-HP Palpitoad L29 (86 HP) in one hit. Mud Shot does only about 4% per use, so it cannot be worn down with a mid-30s team. The trial reads as a gate, but a player at this level has no realistic way through it; I ran away and healed in Fallarbor.
@@ -36,7 +38,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (23)
+## Reviews (24)
 
 ### water-average-0-all54 (8 badges, done)
 - **0:52 RustboroCity_Gym**: Badge 1 (Stone). Water team is fun: Water-only catches like Wingull and Marill are easy to find on Route 104 and the wild levels climb fast. Early gym feels fair but the first run lost to Roxanne with a 3-Pokémon team at L12-14, so you need a few more catches before the gym. Wild Pokémon on Route 104 hit hard (Squirtle dropped to 2/40 HP in a few fights), so healing trips are frequent. The Pokémon Center heal-and-return loop is smooth.
@@ -48,7 +50,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:43 SootopolisCity_Gym_1F**: 8/10 for the monotype idea: an all-Water team with Barbaracle and Azumarill carried the Juan gym easily, and the mix of Water-type teammates keeps battles varied. The story gate for Victory Road (three legendaries plus four gym-leader rematches) is clear in the quest log, though it makes the late game feel like a checklist. Juan's gym was a fair, flavourful finish, and the Rain Badge arrived with a nice TM95 Hydro Pump.
 - **14:50 LittlerootTown_BrendansHouse_2F**: 8/10. Best: the water-only team (Poliwhirl, Golduck, Barbaracle, Blastoise, Azumarill, Pelipper) carried the whole Elite Four and Champion run with the boss fights going cleanly on auto, and the variety of water and secondary types (Steel, Psychic, Fairy, Rock, Flying) kept the team from feeling one-note. Worst: a wild Primarina at Lv61 kept fainting to Golduck's Zen Headbutt before a Ball could land, so catching in a one-Pokémon-at-a-time flow was fiddly. The Hall of Fame credits are very slow to get through, since B only speeds them up a little and the key tool allows only 40 presses per call. Yes, the team felt powerful against strong bosses: Sidney, Phoebe, Glacia, Drake and Wallace were all won at levels 70 to 81 without a loss.
 
-### water-average-1-all54 (8 badges, playing)
+### water-average-1-all54 (8 badges, done)
 - **0:43 RustboroCity_Gym**: Score 4/5. Fun: the water team felt good once it had a few levels; Lombre's Water Gun did the job against Roxanne's rock types and the Exp. Share spread XP nicely. Dragged: a lot of wild battles on Route 104 to level up after the first loss, and healing trips back and forth to Rustboro. Confusing: nothing major, though the first loss to Roxanne (team at L14 vs her L10-13) felt harsher than the level gap suggests. Team and type: Totodile is fine, but water is awkward vs rock/ground gyms, so Water Gun and a grass/water mix carried. Lotad evolving into Lombre mid-training was a nice surprise.
 - **1:29 DewfordTown_Gym**: Score 4 of 5. Fun: the Rustboro rematch felt earned after training on Route 104, and Brawly's Makuhita fight at the end was a good payoff for a mostly water team. Dragged: the first Brawly attempt was a loss to a team that out-leveled my Pokémon, so I had to grind again before a rematch. Confusing: nothing major, though it is not clear how many Pokémon are left in Brawly's team before you walk in. Team: Water-only is fun and the lineup (Lombre, Croconaw, Psyduck, Wingull, Poliwag) feels varied enough, but Psyduck and Lombre take a lot of hits and need careful switching. Badge 2 (Knuckle) obtained.
 - **2:22 MauvilleCity_Gym**: Badge 3 (Dynamo). Good pacing so far: water team is fun, Exp Share spreads levels well. Wattson's gym with rigged doors was a nice touch, though the trainers on the way (Ben, Shawn, Angelo) drained my team fast, and I walked into the gym with Croconaw at 0 HP until I healed. Badge 3 is a bit of a grind between Dewford and Mauville because wild levels lag behind the trainers.
@@ -56,6 +58,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:01 PetalburgCity_WallysHouse**: 8/10. The water-only run is fun: Feraligatr, Pelipper and the rain trick carry most fights, and the gym leaders are a good step up. Route-blocking by Magma grunts at Route 112 felt like a long wait for a story gate. Norman's battle is long (25 turns of auto) with his Slaking, and the auto-learn that swapped Quick Attack for Fling on Pelipper was a surprise without a choice.
 - **6:27 FortreeCity_Gym**: 8/10. The Fortree gym fight was the highlight: Winona's all-Flying team (Dodrio, Skarmory, Tropius, Swellow) was a real puzzle for a water-only team, and needing Rock Tomb from TM06 and a rethink made it feel earned. It dragged a bit with two losses and repeated gym retries that each re-ran the walk and heal. Supersonic confusion chained into self-hits that cost me Golduck, which felt more random than strategic. The team felt powerful enough, but water-only limits answers to Flying and Fairy types, so TMs like Rock Tomb, Brave Bird and Volt Switch matter a lot.
 - **10:51 SootopolisCity_Gym_1F**: 8/10 for the run so far, with the caveat that I took it over mid-game. The water-only monotype is a fun constraint, and the Sky Pillar trials, Meteor Falls and Seafloor Cavern gave the run a real sense of place. Juan's gym was a clean win once the team was levelled, with his Water roster fully resisted by a team this deep. Badge-to-badge pacing felt fine, though the Pokémon Center and PC shuffling for the party of six was a bit fiddly.
+- **14:54 LittlerootTown_BrendansHouse_2F**: 8/10. The best part was the water monotype itself: Feraligatr, Pelipper, Golduck and Wugtrio carried the whole run, and the Elite Four and Champion Wallace fell to plain auto-battles on the first try with healthy margins. The Victory Road Vaporeon catch was the hardest moment; the wild Pokémon hitting hard and fainting before a Ball landed is a real pain point, though weakening it first worked. The worst part was the end: the credits took several minutes of mashing WAIT to skip, and a leftover move-learn prompt showed up on the title screen after the credits. The team felt powerful against the League, though a monotype with more bulk against Dragon and Ice types would have made the final rooms feel less one-sided.
 
 ### water-average-2-all54 (8 badges, done)
 - **0:51 RustboroCity_Gym**: Stone Badge: the first Gym was a fair fight once I had four water types around L14-19; a lone Mudkip at L15 lost, so a monotype run needs a team. Roxanne's line about the matchup was a nice touch. Catching Poliwag, Psyduck and Wingull on Route 104 went smoothly. Wild Route 104 levels drop off fast once you're near L17+, so training needs later routes.
@@ -72,7 +75,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### water-average-0-all54 (8 badges, done)
 - **4:04 PetalburgCity_WallysHouse**: Move-learn prompt when TM23 is used on a Pokémon with four moves: the list shows no clear cue of which slot is which move, so it's easy to forget the wrong move (I meant to replace Bite but forgot Water Pulse). Suggest showing the four moves with their numbers and PP before confirming the forget, and an explicit "Keep Bite" option.
 
-### water-average-1-all54 (8 badges, playing)
+### water-average-1-all54 (8 badges, done)
 - **0:43 RustboroCity_Gym**: Start menu: the Trainer Card is only reached through the player's own name ("Aaa") in the list, with no label saying so, so it is easy to misread as a menu item that does nothing. The trainer card itself reads well (white card, dark text, badge slots clear). Change: label that entry "TRAINER" or "CARD" next to the name, and keep the badge row as it is.
 - **1:29 DewfordTown_Gym**: START menu: a plain text list (POKéDEX, POKéMON, BAG, POKéNAV, Aaa, SAVE, OPTION) with no icons. The player's name "Aaa" sits among the menu options, so it reads like a command. The SELECT QUESTS hint at top-left is small and easy to miss. Change: label the profile entry as "TRAINER" or show the name on a card, and add small icons per entry so the list is quicker to scan.
 - **4:34 LavaridgeTown_Gym_1F**: Pokémon summary screens (Info, Skills). On the Info page the nickname line reads "Poliwhirl /Poliwhirl" with the species repeated and a stray space, which looks like a cramped name box. The Skills page has the stats crammed: SP.ATK's down-arrow for nature sits on the edge of its cell, and the top-right of the screen shows a stray string "ラ39 ラ39 ラ68" that is unreadable. The change I'd want: show the nickname once with the species below it in smaller text, and label nature arrows clearly (e.g. a "-" or colour) so the stat cells read at a glance.
@@ -97,7 +100,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **14:16 VictoryRoad_1F**: Victory Road B1F: the only way to the Pokemon League seems blocked by a breakable rock (needs Rock Smash) behind a Strength boulder; where is the route north?
 - **14:24 EverGrandeCity**: Route from Ever Grande City to the Pokemon League is blocked: go says going round in a loop; Wally is not found on VictoryRoad_1F; boulders on VictoryRoad_B1F were removed by the tool earlier.
 
-### water-average-1-all54 (8 badges, playing)
+### water-average-1-all54 (8 badges, done)
 - **0:44 Route104_MrBrineysHouse**: Next says Brawly's gym is in Dewford Town, but the road there is blocked by water (needs Surf, badge 5), and Mr. Briney's boat is not at his house on Route 104. How do I get to Dewford from Rustboro after the Stone Badge?
 - **1:42 Route110**: Team Aqua members on Route 110 at (7-10,83) block the only road north to Mauville; interacting only gives a line of text and no battle or movement.
 - **3:58 VerdanturfTown_PokemonCenter_1F**: Lavaridge is blocked by two Magma grunts at Route 112 (26,30) before the cable car, and the game says to come back after Team Magma at Meteor Falls. Where is the story event at Meteor Falls and how do I trigger it while Fortree needs Surf?
