@@ -3,3 +3,6 @@
 - [1:37, 1 badges, Route116] Route 116 chase of the thief who stole Devon's goods (Team Aqua): which way east is blocked on Route 116 from Rustboro side, and is there a tree to cut?
 - [7:52, 8 badges, SootopolisCity_PokemonCenter_1F] Where do the three legendary Pokemon wait for the Victory Road challenge (Legends faced 0 of 3), and where is Victory Road entrance after the Sootopolis Gym?
 - [8:45, 8 badges, Route105] Island Cave on Route 105 (door at 9,20) is blocked when I walk up to it on the sand island; the rain is falling. Which storm/rain or item opens it?
+- [9:24, 8 badges, Route120] Legends quest: Island Cave (Route 105), Desert Ruins (Route 111) and Scorched Slab door (Route 120) all say something blocks the door; which legend door is open and how do I reach the sealed ruins?
+- [9:25, 8 badges, Route114] Route 114: the weather scientist says a drought is on Route 114 and to look for a cave mouth or a dark patch to dive into; I cannot find either on Route 114 (no way to the north-west part or the water).
+- [9:28, 8 badges, Route134] Route 134 dive: the quest says DIVE at the dark patch in the sea to open the sealed ruins; I cannot tell which water tile is the dark patch to dive at.

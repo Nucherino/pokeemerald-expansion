@@ -1,8 +1,11 @@
-# Agent reports, Dec 26 06:51
+# Agent reports, Dec 26 07:07
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (0)
+## Bugs (1)
+
+### bug-average-2-r2x54 (8 badges, playing)
+- **10:11 VictoryRoad_B1F**: On VictoryRoad_B1F, a wild Scolipede (Bug/Poison) battle was on screen; catch(ball=NET_BALL) with no pokemon name returned "LAIRON Lv41: caught" (a different, non-Bug wild Pokemon) instead of the Scolipede in the battle. It went to the PC. Expected the Scolipede to be the target.
 
 ## Issues (5)
 
@@ -62,13 +65,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:34 LavaridgeTown_Gym_1F**: The battle report after a healing trip does not say which Center was used, so the 'healed ... You flew there' line is easy to miss; a line naming the town and the cost of the flight would help.
 - **4:04 PetalburgCity_WallysHouse**: The Pokémon party/PC swap is hard to see: from the Pokémon Center PC, you can't tell at a glance which party member will be sent to the PC. Showing levels and types next to each name in the swap list would make team building quicker.
 
-## Lost, and asked for help (14)
+## Lost, and asked for help (22)
 
 ### bug-average-0-r2x54 (8 badges, playing)
 - **0:07 OldaleTown**: On Route 103 I can't find Prof. Birch's child (the rival) to meet, as the quest log says. I walked the north and centre of Route 103 and only met a boy and a wild Poochyena; I couldn't find where to go next.
 - **6:46 SootopolisCity_PokemonCenter_1F**: Sootopolis City is flooded by the weather and the Cave of Origin has no route from here; where does the story go for Wallace after the Dive to Sootopolis?
 - **7:38 EverGrandeCity**: Where do the three Hoenn legendary Pokémon (Groudon, Kyogre, Rayquaza) wait for the League's Victory Road requirement, and how do I reach them in this hack?
 - **7:56 Route119_WeatherInstitute_1F**: Where are the 2 remaining legendary Pokemon for the Victory Road unlock (Legends faced 1 of 3), and where does the story go after the Weather Institute on Route 119?
+- **8:23 Route119_WeatherInstitute_1F**: Where is the third legendary Pokémon for the Victory Road legend requirement, after Pheromosa and the Cave of Origin ones?
 
 ### bug-average-1-r2x54 (8 badges, playing)
 - **1:10 Route116**: Team Aqua stole Devon's goods on Route 116 and the thief ran east; I can't find the path east or to Verdanturf from Route 116 (the tree or the tunnel is blocked).
@@ -76,6 +80,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:15 Route134**: Quest says Capt. Stern needs me at the HARBOR in Slateport City, but I can't find him in the city or the shipyard; where is he?
 - **7:00 Underwater_SeafloorCavern**: Reached Seafloor Cavern via dive on Route 128; only a stolen submarine hull is here and no Archie or Aqua boss. Where does the story go next (Team Aqua, Kyogre, Sootopolis)?
 - **8:05 SootopolisCity_PokemonCenter_1F**: Victory Road requires facing 3 legendary Pokemon and beating 4 gym leaders again; where are the legends and which gym leaders count? The quest says 'Press DOWN for LEGENDS' but I need the locations.
+- **8:31 Route116**: Weather Scientist says a drought on Route 115 hides a cave mouth nearby. On Route 114 there is a door tile 'D' at about (6,46) that I cannot walk into (blocked, interact does nothing). Where is the drought cave entrance?
+- **8:39 Route133**: Where is the dark patch in the sea to DIVE on Route 134 (quest Legends: sealed ruins opened under the sea), I cannot find it on the map.
+- **8:45 MauvilleCity_BikeShop**: Legend 2 of 3 for Victory Road: where does the second legendary wait? Notes say Route 115 above a muddy slope (drought cave); the quest log LEGENDS entry says where they wait.
 
 ### bug-average-2-r2x54 (8 badges, playing)
 - **0:11 PetalburgCity_Gym**: Petalburg Gym leader Norman is ahead; I have Larvesta L8 and Caterpie L4 and need to know whether to train before challenging him.
@@ -83,4 +90,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:37 Route116**: Route 116 chase of the thief who stole Devon's goods (Team Aqua): which way east is blocked on Route 116 from Rustboro side, and is there a tree to cut?
 - **7:52 SootopolisCity_PokemonCenter_1F**: Where do the three legendary Pokemon wait for the Victory Road challenge (Legends faced 0 of 3), and where is Victory Road entrance after the Sootopolis Gym?
 - **8:45 Route105**: Island Cave on Route 105 (door at 9,20) is blocked when I walk up to it on the sand island; the rain is falling. Which storm/rain or item opens it?
+- **9:24 Route120**: Legends quest: Island Cave (Route 105), Desert Ruins (Route 111) and Scorched Slab door (Route 120) all say something blocks the door; which legend door is open and how do I reach the sealed ruins?
+- **9:25 Route114**: Route 114: the weather scientist says a drought is on Route 114 and to look for a cave mouth or a dark patch to dive into; I cannot find either on Route 114 (no way to the north-west part or the water).
+- **9:28 Route134**: Route 134 dive: the quest says DIVE at the dark patch in the sea to open the sealed ruins; I cannot tell which water tile is the dark patch to dive at.
+- **9:41 FallarborTown_PokemonCenter_1F**: Notes say Victory Road needs 4 leader rematches and 2 legends; state's Next only says cross Victory Road. Confirm what gates Victory Road before going.
 

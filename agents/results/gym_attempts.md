@@ -15,7 +15,10 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 2 | 1.3 | 0.3 | 7.7 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | -0.7 | 5.7 |
 | JUAN | 3 | 3 | 1.0 | -0.7 | 13.3 |
+| WATTSON rematch | 3 | 2 | 1.3 | 4.3 | 4.7 |
+| FLANNERY rematch | 3 | 2 | 1.3 | 5.0 | 0.0 |
 | JUAN rematch | 1 | 1 | 1.0 | 0.0 | 1.0 |
+| ROXANNE rematch | 2 | 2 | 1.0 | 3.5 | 0.5 |
 | BRAWLY rematch | 1 | 1 | 1.0 | 1.0 | 4.0 |
 
 ## bug-average-0-r2x54
@@ -47,6 +50,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+0 above; before: 18 wild, 30 trainers, 89 min)
   - CRUSTLE:49 SCOLIPEDE:54 BEAUTIFLY:54 BUTTERFREE:53 MASQUERAIN:57 ARMALDO:53
   - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **WATTSON rematch, try 1: lost** (+6 above; before: 10 wild, 14 trainers, 68 min)
+  - MASQUERAIN:64 SCOLIPEDE:60 BEAUTIFLY:60 CRUSTLE:53 ARMALDO:59 BUTTERFREE:59
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **WATTSON rematch, try 2: won** (+6 above; before: 0 wild, 0 trainers, 1 min)
+  - SCOLIPEDE:60 MASQUERAIN:64 BEAUTIFLY:60 CRUSTLE:54 ARMALDO:60 BUTTERFREE:60
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - SCOLIPEDE:60 MASQUERAIN:65 BEAUTIFLY:61 CRUSTLE:54 ARMALDO:61 BUTTERFREE:61
+  - against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
 
 ## bug-average-1-r2x54
 
@@ -80,6 +92,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN rematch, try 1: won** (+0 above; before: 1 wild, 2 trainers, 7 min)
   - MASQUERAIN:58 BUTTERFREE:57 BUTTERFREE:55 CHARJABUG:57 BUTTERFREE:58 PINSIR:55
   - against LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **WATTSON rematch, try 1: won** (+5 above; before: 4 wild, 20 trainers, 63 min)
+  - MASQUERAIN:63 BUTTERFREE:61 BUTTERFREE:60 CHARJABUG:62 PINSIR:57 BUTTERFREE:62
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+5 above; before: 0 wild, 0 trainers, 10 min)
+  - MASQUERAIN:63 BUTTERFREE:62 BUTTERFREE:60 CHARJABUG:63 PINSIR:58 BUTTERFREE:63
+  - against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **ROXANNE rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 1 min)
+  - MASQUERAIN:64 BUTTERFREE:62 BUTTERFREE:61 CHARJABUG:63 PINSIR:58 BUTTERFREE:63
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
 
 ## bug-average-2-r2x54
 
@@ -116,3 +137,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY rematch, try 1: won** (+1 above; before: 4 wild, 15 trainers, 41 min)
   - NINJASK:59 VOLCARONA:54 MASQUERAIN:58 BUTTERFREE:58 DUSTOX:56 BUTTERFREE:58
   - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **ROXANNE rematch, try 1: won** (+1 above; before: 1 wild, 0 trainers, 11 min)
+  - BUTTERFREE:59 VOLCARONA:55 MASQUERAIN:59 BUTTERFREE:59 DUSTOX:57 NINJASK:59
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **WATTSON rematch, try 1: won** (+2 above; before: 0 wild, 0 trainers, 1 min)
+  - BUTTERFREE:59 VOLCARONA:55 MASQUERAIN:60 BUTTERFREE:59 DUSTOX:57 NINJASK:60
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: lost** (+3 above; before: 0 wild, 0 trainers, 1 min)
+  - BUTTERFREE:60 VOLCARONA:56 MASQUERAIN:61 BUTTERFREE:60 DUSTOX:58 NINJASK:61
+  - against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **FLANNERY rematch, try 2: won** (+3 above; before: 0 wild, 0 trainers, 6 min)
+  - MASQUERAIN:61 VOLCARONA:57 BUTTERFREE:60 BUTTERFREE:61 DUSTOX:59 NINJASK:61
+  - against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58

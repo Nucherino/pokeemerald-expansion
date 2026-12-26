@@ -83,3 +83,13 @@
 - [8:36, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
 - [8:36, 8 badges, DewfordTown_Gym] [8:35, 8 badges, DewfordTown_Gym] Brawly rematch won (1 of 4 leader rematches for Victory Road). Gym leader vouch note given: take to mentor at TOTEM DEN. Still need: 3 more leader rematches, 2 more legends. Party: BUTTERFREE L58, VOLCARONA L54, NINJASK L59, MASQUERAIN L58, DUSTOX L56, BUTTERFREE L58.
 - [8:42, 8 badges, Underwater_MarineCave] Took over at 8:42, 8 badges, in Underwater_MarineCave. Plan: leader rematches (Roxanne, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan done; need 4 total, Brawly done), plus 2 more legends for Victory Road.
+- [8:48, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: BUTTERFREE:59 VOLCARONA:55 MASQUERAIN:59 BUTTERFREE:59 DUSTOX:57 NINJASK:59. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:51, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [8:53, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: BUTTERFREE:59 VOLCARONA:55 MASQUERAIN:60 BUTTERFREE:59 DUSTOX:57 NINJASK:60. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [8:56, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [8:57, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: BUTTERFREE:60 VOLCARONA:56 MASQUERAIN:61 BUTTERFREE:60 DUSTOX:58 NINJASK:61. Theirs: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:01, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to FLANNERY_5: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58. Party: BUTTERFREE:60 VOLCARONA:56 MASQUERAIN:61 BUTTERFREE:61 DUSTOX:59 NINJASK:61.
+- [9:03, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 2. Party: MASQUERAIN:61 VOLCARONA:56 BUTTERFREE:60 BUTTERFREE:61 DUSTOX:59 NINJASK:61. Theirs: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:08, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 2. Party: MASQUERAIN:61 VOLCARONA:57 BUTTERFREE:60 BUTTERFREE:61 DUSTOX:59 NINJASK:61. Theirs: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:09, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:10, 8 badges, LavaridgeTown_PokemonCenter_1F] [9:10] Won Flannery rematch (2nd try) with Volcarona alone after the team was wiped (Hyper Potion + Full Restore on Volcarona). Gym leader vouch count now 4 -> take to mentor at TOTEM DEN. Leaders rematched: Brawly, Roxanne, Wattson, Flannery. Still: Norman, Winona, Tate&Liza, Juan (per Next). Legends 2 of 3.

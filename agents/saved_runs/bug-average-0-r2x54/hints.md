@@ -1,3 +1,5 @@
 - [0:07, 0 badges, OldaleTown] On Route 103 I can't find Prof. Birch's child (the rival) to meet, as the quest log says. I walked the north and centre of Route 103 and only met a boy and a wild Poochyena; I couldn't find where to go next.
 - [6:46, 7 badges, SootopolisCity_PokemonCenter_1F] Sootopolis City is flooded by the weather and the Cave of Origin has no route from here; where does the story go for Wallace after the Dive to Sootopolis?
 - [7:38, 8 badges, EverGrandeCity] Where do the three Hoenn legendary Pokémon (Groudon, Kyogre, Rayquaza) wait for the League's Victory Road requirement, and how do I reach them in this hack?
+- [7:56, 8 badges, Route119_WeatherInstitute_1F] Where are the 2 remaining legendary Pokemon for the Victory Road unlock (Legends faced 1 of 3), and where does the story go after the Weather Institute on Route 119?
+- [8:23, 8 badges, Route119_WeatherInstitute_1F] Where is the third legendary Pokémon for the Victory Road legend requirement, after Pheromosa and the Cave of Origin ones?
