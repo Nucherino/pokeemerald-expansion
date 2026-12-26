@@ -1,0 +1,16 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FLYING, starter STARLY:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Start: starter Starly (Normal/Flying, monotype FLYING run). Beat rival MAY on Route 103 (her Pikachu). Got Pokedex, Dexnav, Exp Share, 5 Poke Balls. Next: Petalburg Gym (father, Norman), then Route 104.
+- [0:16, 0 badges, PetalburgWoods] (auto) Caught: HOOTHOOT:9. Party: STARLY:13 HOOTHOOT:9.
+- [0:28, 0 badges, Route116] (auto) Caught: HAWLUCHA:11. Party: STARAVIA:16 HOOTHOOT:13 HAWLUCHA:11.
+- [0:36, 0 badges, Route116] (auto) Caught: TAILLOW:11. Party: STARAVIA:18 HOOTHOOT:14 HAWLUCHA:13 TAILLOW:11.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: STARAVIA:20 HOOTHOOT:16 HAWLUCHA:15 TAILLOW:15. Theirs: ANORITH:9 DWEBBLE:9 NOSEPASS:14.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: STARAVIA:20 HOOTHOOT:16 HAWLUCHA:15 TAILLOW:15.
+- [0:48, 1 badges, RustboroCity_PokemonCenter_1F] Session resumed at Rustboro Gym after Badge 1 (Stone). Staravia was at 0 HP; healing. Next story: trouble in Rustboro City, then Dewford.
+- [0:56, 1 badges, RustboroCity_DevonCorp_3F] Rescued Devon Parts from Team Aqua grunt in Rusturf Tunnel (Mr Briney's Peeko also returned). Got Pokenav, Letter, Great Ball from Devon Corp. Next: Dewford via sailor/Surf. Team: Staravia 21, Hoothoot 18 (Air Slash), Hawlucha 18, Taillow 18.
+- [1:05, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HAWLUCHA:19 HOOTHOOT:18 TAILLOW:19 STARAVIA:21. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:06, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:06, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HAWLUCHA:19 HOOTHOOT:19 TAILLOW:19 STARAVIA:21.
+- [1:06, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won vs Brawly in Dewford. Team: Hawlucha 19, Hoothoot 18 (Air Slash), Taillow 19, Staravia 21. Caught nothing new since Route 116. Electric moves (Raichu from May) are dangerous for flying types. Next: Steven's letter? (LETTER key item), then Mossdeep/Slateport; check state Next.
+- [1:14, 2 badges, SlateportCity_PokemonCenter_1F] Hoothoot evolved into NOCTOWL L20 on Route 109 sail. Now in Slateport, healing, then Devon's goods for Capt. Stern at Stern's Shipyard.
+- [1:18, 2 badges, SlateportCity_OceanicMuseum_2F] Devon Goods delivered to Capt Stern in Oceanic Museum 2F (Aqua grunts blocked museum; beaten). Now 2 badges, heading to Mauville Gym (Wattson, electric). Team: Hawlucha L22, Noctowl L20, Taillow L21 (Aerial Ace), Staravia L23. Use Rock Tomb TM06 vs electric? type check needed.

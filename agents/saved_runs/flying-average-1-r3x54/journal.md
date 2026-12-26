@@ -1,0 +1,24 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FLYING, starter GLIGAR:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: HAWLUCHA:5. Party: GLIGAR:10 HAWLUCHA:5.
+- [0:09, 0 badges, Route103] Start: starter Gligar (Ground/Flying). Got Pokedex, Dexnav, Exp Share, 5 Poke Balls from rival MAY (beat her on Route 103). Caught Hawlucha (Fighting/Flying) on Route 103. Team: Gligar L11, Hawlucha L6. Monotype=Flying: only catch Pokemon with Flying type. Next: Petalburg Gym (father Norman).
+- [0:22, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: GLIGAR:14 HAWLUCHA:11.
+- [0:23, 0 badges, RustboroCity_PokemonCenter_1F] Lost to Tommy (Geodude/Dwebble L10) on Route 104 with Gligar L14/Hawlucha L11. Taught Gligar TM03 Aerial Ace (replaced Harden). Bought 5 Poke Balls, 5 Potions. Plan: train to ~L18 on Route 104/116 then Roxanne.
+- [0:25, 0 badges, Route104] (auto) Caught: HOOTHOOT:11. Party: GLIGAR:16 HAWLUCHA:13 HOOTHOOT:11.
+- [0:28, 0 badges, Route104] (auto) Caught: ELECTRIKE:11. Party: GLIGAR:17 HAWLUCHA:13 HOOTHOOT:12 TAILLOW:11.
+- [0:31, 0 badges, RustboroCity_PokemonCenter_1F] Party now: Gligar L18 (Aerial Ace, Quick Attack, Poison Sting, Fury Cutter, Knock Off), Hawlucha L14, Hoothoot L13 (caught Rt104), Taillow L13 (caught Rt104). All Flying-type. Healed in Rustboro. Next: Roxanne gym.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GLIGAR:18 HAWLUCHA:14 HOOTHOOT:13 TAILLOW:14. Theirs: ANORITH:9 DWEBBLE:9 NOSEPASS:14.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GLIGAR:18 HAWLUCHA:14 HOOTHOOT:14 TAILLOW:14.
+- [0:35, 1 badges, RustboroCity_Gym] BADGE 1: Stone Badge from Roxanne (Rustboro). Party Gligar L18, Hawlucha L14, Hoothoot L13, Taillow L14. Got TM06 Rock Tomb. Next: Dewford/Mauville? Route 104 -> Petalburg (Norman). Next step per state.
+- [0:43, 1 badges, Route116] (auto) Caught: HAWLUCHA:15. Party: GLIGAR:20 HAWLUCHA:16 HOOTHOOT:15 TAILLOW:16 HAWLUCHA:15.
+- [0:45, 1 badges, RustboroCity_DevonCorp_3F] Caught Hawlucha #2 (L15, Rt116), Hoothoot, Taillow. Recovered Devon Parts from Team Aqua grunt in Rusturf Tunnel. Next: bring Devon Parts to Mr. Stone (Devon Corp, Rustboro), then Dewford via sailor.
+- [0:51, 1 badges, DewfordTown] [Dewford arrived] Beat May again on Rustboro (she has Joltik/Raichu; Gligar fainted but auto won). Sailed with Mr Briney to Dewford. Party: Gligar L20, Hawlucha L17, Taillow L18, Hoothoot L16, Hawlucha L16. Carrying LETTER for Steven and a package for Slateport. Next: Brawly gym (Fighting-type, Flying is strong vs it).
+- [0:54, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GLIGAR:21 HAWLUCHA:18 HOOTHOOT:17 TAILLOW:19 HAWLUCHA:17. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [0:55, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [0:55, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GLIGAR:21 HAWLUCHA:18 HOOTHOOT:18 TAILLOW:19 HAWLUCHA:18.
+- [0:56, 2 badges, DewfordTown_Gym] BADGE 2: Knuckle Badge from Brawly (Dewford). Party: Gligar L21, Hawlucha L18 x2, Hoothoot L18 (learned Air Slash), Taillow L19. Got TM44 Bulk Up. Next: Letter for Steven (Dewford/Route 124?), package for Slateport; then Wattson (Mauville) or Mt Chimney route. Flying team only.
+- [1:02, 2 badges, DewfordTown_PokemonCenter_1F] Delivered Letter to Steven (Granite Cave) -> TM35 Air Slash. Lost a wild Murkrow (Dark/Flying) by KO'ing it with Hawlucha before the catch; lesson: weaken lightly and throw balls first, or use Hawlucha's low-damage move. Taillow learned Aerial Ace. Next: Devon Goods to Capt Stern in Slateport shipyard.
+- [1:26, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GLIGAR:28 HAWLUCHA:25 NOCTOWL:25 SWELLOW:26 HAWLUCHA:25. Theirs: JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24.
+- [1:28, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:28, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GLIGAR:29 HAWLUCHA:25 NOCTOWL:25 SWELLOW:26 HAWLUCHA:25.
+- [1:28, 3 badges, MauvilleCity_Gym] [1:20, 3 badges, MauvilleCity_Gym] BADGE 3: Dynamo Badge from Wattson. Devon Goods delivered to Capt Stern (Oceanic Museum, Slateport; Aqua grunt fight there). Beat May on Rt110 (got Dowsing Machine), Wally at Mauville. Bought 10 Poke Balls, 5 Super Potion, TM39 U-turn (taught to Swellow). Party: Gligar L28, Hawlucha L25, Noctowl L25, Swellow L26, Hawlucha L25. Next: Fortree (Norman?) no - next is Mt Chimney / Skarmory guardian per Falkner's call, or Fortree Gym (Winona). Check state Next.

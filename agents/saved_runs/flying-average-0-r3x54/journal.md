@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FLYING, starter ROOKIDEE:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route101] (auto) Caught: HOOTHOOT:4. Party: ROOKIDEE:9 HOOTHOOT:4.
+- [0:14, 0 badges, PetalburgCity_Gym] Started as FLYING monotype: Rookidee (starter, now L11, has Hone Claws/Peck/Power Trip/Leer) + caught Hoothoot (Normal/Flying... shown GHOST/FLYING in dex). Got Pokedex, Dexnav, Exp Share, 5 balls from May (rival, has Pikachu). Met Dad Norman at Petalburg Gym (done). Next: Rustboro Gym, Roxanne (Rock resists Flying, need levels). Wally caught a Hoothoot in Petalburg Gym.
+- [0:19, 0 badges, Route104] (auto) Caught: HAWLUCHA:8. Party: ROOKIDEE:13 HOOTHOOT:7 HAWLUCHA:8.
+- [0:27, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: HOOTHOOT:10 ROOKIDEE:14 HAWLUCHA:10.
+- [0:30, 0 badges, Route104] (auto) Caught: WINGULL:11. Party: ROOKIDEE:15 HOOTHOOT:12 HAWLUCHA:12 WINGULL:11.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: WINGULL:11 HOOTHOOT:13 HAWLUCHA:12 ROOKIDEE:15. Theirs: ANORITH:9 DWEBBLE:9 NOSEPASS:14.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: WINGULL:13 HOOTHOOT:13 HAWLUCHA:12 ROOKIDEE:16.
+- [0:39, 1 badges, RustboroCity_Gym] Badge 1 (Stone, Roxanne) won at L12-16 team: Rookidee L16 (now has Pluck), Hawlucha L12, Hoothoot L13, Wingull L13 (Water Gun did the work). Lesson: Rock types 2x vs Flying; Hoothoot died to one Rock Throw. Next: heal, then Route 104 / Dewford / Mauville path to Wattson. Only Pokémon of type flying needed; Wingull is Water/Flying.
+- [1:06, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: JOLTIK:11 RAICHU:13. Party: HAWLUCHA:16 HOOTHOOT:15 CORVISQUIRE:18 WINGULL:15.
+- [1:07, 1 badges, RustboroCity_PokemonCenter_1F] Lost to MAY (Rustboro, Route104-side rival) with Joltik L11 + Raichu L13 (Electric/Ice in this hack). Flying types take 2x (Electric) from Thunderbolt, Raichu outspeeds. Taught Hawlucha TM06 Rock Tomb (forgot Detect) for Ice coverage. Corvisquire (L18) died to one Thunderbolt. Plan: heal, catch a Ground/Rock-proof or Rock/Fighting type, grind, then Dewford/Brawly.
+- [1:10, 1 badges, PetalburgCity_PokemonCenter_1F] Resumed at Route104_MrBrineysHouse, 1 badge. Team: Hawlucha L16, Hoothoot L15, Corvisquire L18, Wingull L15. Next: Briney ferry to Dewford, Brawly gym (Fighting: fly types are weak to Rock? no, Brawly is Fighting, so Flying/Psychic/Fairy hit it well).
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HAWLUCHA:18 HOOTHOOT:17 CORVISQUIRE:18 WINGULL:16. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HAWLUCHA:18 HOOTHOOT:18 CORVISQUIRE:19 WINGULL:17.
+- [1:16, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle, Brawly, Dewford) won. Team: Hawlucha L18, Hoothoot L18 (learned Air Slash), Corvisquire L19, Wingull L17. Got TM44 Bulk Up. Correction: an earlier UI report I filed was a placeholder with no real screen content; ignore it. Next: check state's Next line.
+- [1:23, 2 badges, GraniteCave_B1F] (auto) Caught: COMBEE:16. Party: HAWLUCHA:21 HOOTHOOT:19 CORVISQUIRE:20 WINGULL:19 COMBEE:16.
+- [1:23, 2 badges, GraniteCave_B1F] (auto) Caught: NOIBAT:17. Party: HAWLUCHA:21 HOOTHOOT:19 CORVISQUIRE:20 WINGULL:19 COMBEE:16 NOIBAT:17.
+- [1:33, 2 badges, SlateportCity_PokemonCenter_1F] [1:33, 2 badges, Slateport] Devon parts delivered to Capt Stern at Oceanic Museum (Aqua fight, won with Hawlucha Aerial Ace). Wingull learned Water Pulse. Team: Hawlucha L22, Noctowl L20, Corvisquire L21, Wingull L20, Combee L18, Noibat L18. Next: Mauville Wattson gym (Electric: flying takes 2x, be careful).

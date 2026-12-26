@@ -1,0 +1,1 @@
+- [0:13, 0 badges, PetalburgCity_PokemonCenter_1F (7, 8), bug-1.png] (bug) During Wally's catching tutorial in Petalburg Gym (Route 102 battle), I threw a Poké Ball at the wild Hoothoot and got "Gotcha! Hoothoot was caught!" but afterwards the Hoothoot is in neither my party (only Gligar and Hawlucha) nor the Pokémon Center PC. The Pokémon seems to have vanished.
