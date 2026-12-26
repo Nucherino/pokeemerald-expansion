@@ -16,15 +16,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | TATE_AND_LIZA | 3 | 1 | 2.0 | 3.3 | 16.0 |
 | JUAN | 3 | 3 | 1.0 | 1.7 | 10.3 |
 | TATE_AND_LIZA rematch | 2 | 0 | 2.0 | 7.0 | 0.0 |
-| ROXANNE rematch | 2 | 2 | 1.0 | 7.0 | 1.0 |
-| BRAWLY rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
+| ROXANNE rematch | 3 | 3 | 1.0 | 8.0 | 1.0 |
+| BRAWLY rematch | 2 | 2 | 1.0 | 9.5 | 0.0 |
 | WATTSON rematch | 3 | 3 | 1.0 | 8.3 | 13.3 |
-| FLANNERY rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
-| SIDNEY | 2 | 2 | 3.5 | 6.5 | 6.5 |
-| PHOEBE | 2 | 1 | 3.5 | 5.5 | 0.0 |
-| GLACIA | 2 | 1 | 2.0 | 6.5 | 0.0 |
-| DRAKE | 2 | 1 | 1.5 | 5.5 | 0.0 |
-| WALLACE | 2 | 2 | 1.0 | 6.5 | 0.0 |
+| FLANNERY rematch | 2 | 2 | 1.0 | 9.0 | 2.0 |
+| SIDNEY | 3 | 3 | 2.7 | 6.3 | 8.0 |
+| PHOEBE | 3 | 2 | 2.7 | 5.7 | 0.0 |
+| GLACIA | 3 | 2 | 1.7 | 6.3 | 0.0 |
+| DRAKE | 3 | 2 | 1.3 | 5.7 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 6.7 | 0.0 |
 | JUAN rematch | 1 | 1 | 1.0 | 6.0 | 4.0 |
 
 ## ground-average-0-r3x54
@@ -233,3 +233,27 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON rematch, try 1: won** (+9 above; before: 40 wild, 11 trainers, 97 min)
   - KROOKODILE:67 GOLEM:63 MUDSDALE:61 STEELIX:60 GARCHOMP:61 NIDOKING:61
   - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+9 above; before: 4 wild, 0 trainers, 11 min)
+  - KROOKODILE:67 GOLEM:64 MUDSDALE:62 STEELIX:61 GARCHOMP:61 NIDOKING:62
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **ROXANNE rematch, try 1: won** (+10 above; before: 1 wild, 0 trainers, 2 min)
+  - KROOKODILE:68 GOLEM:65 MUDSDALE:63 STEELIX:61 GARCHOMP:62 NIDOKING:62
+  - against CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+11 above; before: 0 wild, 5 trainers, 7 min)
+  - NIDOKING:63 GOLEM:65 MUDSDALE:63 STEELIX:62 GARCHOMP:62 KROOKODILE:69
+  - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **SIDNEY, try 1: won** (+6 above; before: 11 wild, 16 trainers, 58 min)
+  - GARCHOMP:66 GOLEM:70 MUDSDALE:67 NIDOKING:66 KROOKODILE:74 STEELIX:67
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - GARCHOMP:66 GOLEM:70 MUDSDALE:67 NIDOKING:66 KROOKODILE:75 STEELIX:67
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - GARCHOMP:66 GOLEM:71 MUDSDALE:68 NIDOKING:67 KROOKODILE:75 STEELIX:67
+  - against BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69
+- **DRAKE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - GARCHOMP:66 GOLEM:71 MUDSDALE:68 NIDOKING:67 KROOKODILE:76 STEELIX:68
+  - against SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70
+- **WALLACE, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - GARCHOMP:67 GOLEM:72 MUDSDALE:69 NIDOKING:68 KROOKODILE:77 STEELIX:68
+  - against GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70

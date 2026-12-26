@@ -72,3 +72,31 @@
 - [12:39, 8 badges, Route121] (auto) Caught: SANDACONDA:60. Party: GARCHOMP:59 GOLEM:61 MUDSDALE:59 KROOKODILE:64 STEELIX:58 TING_LU:51.
 - [12:45, 8 badges, Route121] (auto) Caught: DONPHAN:60. Party: KROOKODILE:64 GOLEM:62 MUDSDALE:60 STEELIX:59 TING_LU:52 GARCHOMP:60.
 - [12:55, 8 badges, Route121] (auto) Caught: NIDOKING:61. Party: KROOKODILE:65 GOLEM:62 MUDSDALE:61 STEELIX:59 GARCHOMP:60 TING_LU:52.
+- [13:03, 8 badges, Route122] (auto) Caught: GASTRODON_WEST:61. Party: KROOKODILE:66 GOLEM:63 MUDSDALE:61 STEELIX:60 GARCHOMP:61 NIDOKING:61.
+- [13:05, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: KROOKODILE:67 GOLEM:63 MUDSDALE:61 STEELIX:60 GARCHOMP:61 NIDOKING:61. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [13:08, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [13:16, 8 badges, NewMauville_Inside] (auto) Caught: MAROWAK:61. Party: KROOKODILE:67 GOLEM:64 MUDSDALE:62 STEELIX:61 GARCHOMP:61 NIDOKING:62.
+- [13:19, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: KROOKODILE:67 GOLEM:64 MUDSDALE:62 STEELIX:61 GARCHOMP:61 NIDOKING:62. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [13:21, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [13:23, 8 badges, Route116] (auto) Caught: DUGTRIO:61. Party: KROOKODILE:68 GOLEM:65 MUDSDALE:63 STEELIX:61 GARCHOMP:62 NIDOKING:62.
+- [13:24, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: KROOKODILE:68 GOLEM:65 MUDSDALE:63 STEELIX:61 GARCHOMP:62 NIDOKING:62. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [13:26, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [13:33, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: NIDOKING:63 GOLEM:65 MUDSDALE:63 STEELIX:62 GARCHOMP:62 KROOKODILE:69. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [13:36, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [13:37, 8 badges, DewfordTown_PokemonCenter_1F] [takeover] Rematched Wattson, Flannery, Roxanne, Brawly (all won). Team: KROOKODILE 69, GOLEM 66, MUDSDALE 63, STEELIX 62, GARCHOMP 63, NIDOKING 63. DUGTRIO L61 caught into PC BOX1. Bought 20 Poke Balls. Next: Victory Road via Ever Grande City, then League.
+- [13:48, 8 badges, Route120] (auto) Caught: NIDOQUEEN:61. Party: NIDOKING:63 GOLEM:66 MUDSDALE:64 STEELIX:62 GARCHOMP:63 KROOKODILE:69.
+- [13:56, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [14:28, 8 badges, MossdeepCity_Mart] [takeover, 8 badges, MossdeepCity_Mart] Bag had NO Poke Balls left (the 20 bought at Dewford were used up). Bought 20 ULTRA_BALL here (Mossdeep Mart). Typhlosion (FIRE/GROUND wild, VictoryRoad_B1F) fainted before catch - catch only when target is weakened but healthy. Quagsire caught-attempt failed (out of balls). Team healed at EverGrande PC. Next: Pokemon League in Ever Grande City.
+- [14:35, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GARCHOMP:66 GOLEM:70 MUDSDALE:67 NIDOKING:66 KROOKODILE:74 STEELIX:67. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [14:38, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [14:39, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GARCHOMP:66 GOLEM:70 MUDSDALE:67 NIDOKING:66 KROOKODILE:75 STEELIX:67. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [14:39, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GARCHOMP:66 GOLEM:70 MUDSDALE:67 NIDOKING:66 KROOKODILE:75 STEELIX:67. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [14:42, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [14:43, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GARCHOMP:66 GOLEM:71 MUDSDALE:68 NIDOKING:67 KROOKODILE:75 STEELIX:67. Theirs: BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69.
+- [14:46, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [14:47, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GARCHOMP:66 GOLEM:71 MUDSDALE:68 NIDOKING:67 KROOKODILE:76 STEELIX:68. Theirs: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70.
+- [14:51, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [14:51, 8 badges, EverGrandeCity_DrakesRoom] [takeover] Beat Elite Four Phoebe, Glacia, Drake (auto, team healed between). Next: Champion Wallace/Steven in EverGrande Champion room.
+- [14:51, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GARCHOMP:67 GOLEM:72 MUDSDALE:69 NIDOKING:68 KROOKODILE:77 STEELIX:68. Theirs: GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [14:54, 8 badges, EverGrandeCity_HallOfFame] [takeover] Beat Champion Wallace (auto) after Elite Four Phoebe, Glacia, Drake. Hall of Fame reached. Team: Garchomp 67, Golem 70, Mudsdale 67, Nidoking 66, Krookodile 75, Steelix 67 (Mega).
+- [14:55, 8 badges, LittlerootTown_BrendansHouse_2F] [takeover, RUN OVER] Champion reached: beat Elite Four Phoebe, Glacia, Drake and Champion Wallace on auto, Hall of Fame recorded (play time 14:55), credits finished. Review filed (8/10).
