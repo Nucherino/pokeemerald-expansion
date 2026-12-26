@@ -1,8 +1,8 @@
-# Agent reports, Dec 26 00:54
+# Agent reports, Dec 26 01:09
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (2)
+## Bugs (3)
 
 ### fighting-average-0-all54 (8 badges, done)
 - **11:26 LittlerootTown_BrendansHouse_2F**: After the Hall of Fame credits rolled, the game returned to the title screen and START showed "The save file is corrupted. The previous save file will be loaded." The game then loaded an old save at LittlerootTown_BrendansHouse_2F (0 badges, start of game), so the Champion run's progress appeared lost from the player's view. Trigger: pressing B through the credits after the Hall of Fame; the save from the Hall of Fame room was not kept as the current save.
@@ -10,7 +10,10 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### fighting-average-1-all54 (8 badges, done)
 - **5:22 MtPyre_Summit**: Aqua Hideout 1F (Lilycove): two Team Aqua grunts stand in the 2-wide gap at (13,11)/(14,11) right past the entrance. Talking to them gives hints (boss went to Mt. Pyre) but no battle starts, and the way north stays blocked, so the hideout can't be entered. Tried interact from both tiles below them and a `go` to each.
 
-## Issues (6)
+### fighting-average-2-all54 (8 badges, playing)
+- **12:07 Route119_WeatherInstitute_2F**: Route 119 Weather Institute 2F, scientist at (18,6): the dialogue is cut off mid-sentence ("...the drought stays until you…") and pressing A again does not show the rest. Happens on every interact.
+
+## Issues (7)
 
 ### fighting-average-0-all54 (8 badges, done)
 - **10:57 EverGrandeCity_PokemonLeague_1F**: Elite Four PHOEBE (all-Ghost team: Dusclops, Cofagrigus, Drifblim, Mismagius, Dusknoir, Banette, L62-69) is nearly unwinnable for a Fighting monotype: Fighting and Normal moves do nothing to pure Ghosts, and TM88 Phantom Force (the only Ghost move in the bag) cannot be learned by any of my six (Lucario, Ledian, Primeape, Emboar, Machamp, Hawlucha). Auto battle lost 21 turns, apparently spending turns on Fighting moves that do 0 damage.
@@ -23,6 +26,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ### fighting-average-2-all54 (8 badges, playing)
 - **9:31 MagmaHideout_1F**: Sky Pillar guardian Kommo-o (Lv54, Dragon/Fighting, MagmaHideout_1F) hits far too hard for its level: Drain Punch did 129 damage to Hawlucha (162 HP) even though Fighting is resisted by Flying, and one Dragon Claw KO'd a full-HP Machamp (166 HP). Hariyama, Medicham, Ledian and Mienshao all fell in 1-2 hits. I fled after one round; the team needs a much higher level or a lower attack to have a fair fight here.
+- **12:53 EverGrandeCity_PokemonCenter_1F**: Rival MAY at Ever Grande City (near the Pokemon League road) has an all-Fairy team (Azumarill, Wigglytuff, Ribombee, Mega Altaria, Illumise, Togekiss). Against a Fighting-only team every one is a 2x-4x threat (Kommo-o, Dragon/Fighting, died to one Dazzling Gleam from full HP), so a full team of Lv65-71 lost. Fighting-only has no answer there; a Normal or Psychic move (Medicham Psybeam, Machamp Double-Edge) is the only neutral option.
 
 ## Ideas (0)
 

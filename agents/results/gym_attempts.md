@@ -19,8 +19,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE rematch | 3 | 2 | 1.3 | 6.0 | 0.3 |
 | BRAWLY rematch | 2 | 2 | 1.0 | 5.5 | 0.0 |
 | FLANNERY rematch | 3 | 3 | 1.0 | 7.0 | 0.0 |
-| SIDNEY | 2 | 2 | 2.0 | 4.5 | 6.0 |
-| PHOEBE | 2 | 1 | 2.0 | 4.0 | 0.0 |
+| SIDNEY | 3 | 3 | 1.7 | 4.3 | 10.0 |
+| PHOEBE | 3 | 1 | 2.0 | 4.0 | 0.0 |
 | GLACIA | 2 | 2 | 1.0 | 2.0 | 0.0 |
 | DRAKE | 2 | 2 | 1.0 | 7.0 | 0.0 |
 | WALLACE | 2 | 2 | 1.0 | 5.0 | 0.0 |
@@ -218,3 +218,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN rematch, try 1: won** (+5 above; before: 1 wild, 4 trainers, 10 min)
   - MIENSHAO:61 HARIYAMA:60 HAWLUCHA:59 MACHAMP:59 KOMMO_O:58 MEDICHAM:63
   - against GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **SIDNEY, try 1: won** (+4 above; before: 18 wild, 27 trainers, 116 min)
+  - KOMMO_O:65 HARIYAMA:67 HAWLUCHA:66 MEDICHAM:72 MIENSHAO:68 MACHAMP:68
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: lost** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - KOMMO_O:65 HARIYAMA:67 HAWLUCHA:67 MEDICHAM:73 MIENSHAO:69 MACHAMP:68
+  - against DUSCLOPS:62 COFAGRIGUS:62 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
