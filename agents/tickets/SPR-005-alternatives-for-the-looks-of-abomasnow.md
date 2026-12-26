@@ -28,3 +28,14 @@ Draw, for each Pokemon, the picture now and two or three alternatives at four ti
 
 
 ## Log
+
+- 2026-12-26: sheets drawn, nothing in the game. Looks are data in `app/dev_scripts/monotype_sprite_looks.py`
+  (`--sheet OUT`, `--apply SPECIES VARIANT`; --apply was only run on copies, where all 34 looks read back equal to the
+  sheets). The pictures are in the session's scratchpad (`all54/sprites/`), not in git. Not built, not seen in the
+  emulator; shiny colours were not looked at; of the fronts' second animation frames only Granbull's was. `monotype_rich_palettes.py
+  --check` passes on the unchanged tree. Waiting for the owner's pick.
+- Abomasnow: A white coat; B bright green spikes; C (best) both.
+- Cyclizar: A emerald; B (best) black-green with orange and gold crest and spine; C light back plate, dark neck.
+- Goodra: A (best) deep violet shadows, pink-white lights; B purple belly and horn tips, three green marks; C gloss.
+- Granbull: A pink-magenta; B (best) magenta with gold collar (studs on the back only, the front is recoloured gold);
+  C darker shadow side and ear insides.

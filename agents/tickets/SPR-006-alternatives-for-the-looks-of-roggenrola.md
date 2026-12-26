@@ -28,3 +28,16 @@ Draw, for each Pokemon, the picture now and two or three alternatives at four ti
 
 
 ## Log
+
+- 2026-12-26: sheets drawn, nothing in the game. Looks are data in `app/dev_scripts/monotype_sprite_looks.py`
+  (`--sheet OUT`, `--apply SPECIES VARIANT`; --apply was only run on copies, where all 34 looks read back equal to the
+  sheets). The pictures are in the session's scratchpad (`all54/sprites/`), not in git. Not built, not seen in the
+  emulator; shiny colours were not looked at; of the fronts' second animation frames only Granbull's was. `monotype_rich_palettes.py
+  --check` passes on the unchanged tree. Waiting for the owner's pick.
+- Roggenrola: A (best) light blue-grey facets; B brighter stone on top. The warm glow was drawn and dropped: beside
+  the yellow rock rim it read as a painted belt.
+- Arbok: A (best) the hood pattern, faint; B dark bands; C deeper shadow and gloss.
+- Poliwhirl: A (best) brighter blue with gloss; B stronger shading. The white belly edge was drawn and dropped: from
+  behind it read as a third glove.
+- Dubwool: A (best) clean white fleece (the back's dark patches become shade; the front keeps its own); B black
+  patches, red-brown horns; C warm cream.

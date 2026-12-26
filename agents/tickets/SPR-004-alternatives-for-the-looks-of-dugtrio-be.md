@@ -8,7 +8,7 @@ size: normal
 seen: 1
 found_by: sprites lead
 evidence: album54/ground/back-01 #3, ice/back-01 #4, ghost/back-01 #7, dark/back-01 #4
-tokens: 0
+tokens: 262556
 ---
 
 ## What
@@ -28,3 +28,14 @@ Draw, for each Pokemon, the picture now and two or three alternatives at four ti
 
 
 ## Log
+
+- 2026-12-26: sheets drawn, nothing in the game. Looks are data in `app/dev_scripts/monotype_sprite_looks.py`
+  (`--sheet OUT`, `--apply SPECIES VARIANT`; --apply was only run on copies, where all 34 looks read back equal to the
+  sheets). The pictures are in the session's scratchpad (`all54/sprites/`), not in git. Not built, not seen in the
+  emulator; shiny colours were not looked at; of the fronts' second animation frames only Granbull's was. `monotype_rich_palettes.py
+  --check` passes on the unchanged tree. Waiting for the owner's pick.
+- Dugtrio: A warm light brown, lit tops, dark seams; B (best) A plus soil; C B plus two nose tips (small, reads
+  weakest). The third head is the lump already behind; a whole new head would be a redraw.
+- Beartic: A (best) deep blue shadow planes and white edge; B cyan beard and ice crest; C whiter fur, blue outline.
+- Dusclops: A violet-grey; B (best) glowing pink seams; C lit right side, near-black gaps.
+- Mightyena: A blue-grey back fur; B (best) silver back coat under the black mane; C A plus red eye and muzzle.
