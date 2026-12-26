@@ -1,0 +1,1 @@
+- [3:59, 4 badges, PetalburgCity_Gym] Petalburg Gym: NORMAN is not reachable on foot from the Gym entrance; the quest says 'Your father's GYM is in PETALBURG'. Unclear what story step opens the road to Norman.

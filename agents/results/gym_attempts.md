@@ -10,7 +10,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 2 | 1.3 | 3.3 | 29.7 |
 | BRAWLY | 3 | 2 | 1.3 | 5.0 | 11.0 |
 | WATTSON | 3 | 3 | 1.0 | 1.0 | 2.0 |
-| FLANNERY | 2 | 0 | - | - | - |
+| FLANNERY | 3 | 1 | 2.0 | 2.3 | 21.7 |
+| NORMAN | 3 | 2 | 1.3 | 3.0 | 26.0 |
+| WINONA | 1 | 1 | 1.0 | -5.0 | 1.0 |
 
 ## poison-average-0-r2x54
 
@@ -29,6 +31,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+1 above; before: 3 wild, 13 trainers, 31 min)
   - ARBOK:25 ARBOK:25 NIDORINA:26 SHROODLE:25 VENONAT:24 IVYSAUR:26
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+0 above; before: 8 wild, 38 trainers, 74 min)
+  - ARBOK:31 ARBOK:31 NIDORINA:31 VENONAT:30 VENUSAUR:32 GRAFAIAI:32
+  - against PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32
+- **NORMAN, try 1: lost** (-1 above; before: 0 wild, 3 trainers, 5 min)
+  - GRAFAIAI:33 ARBOK:32 NIDORINA:33 VENOMOTH:31 VENUSAUR:33 ARBOK:31
+  - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 2: won** (+5 above; before: 77 wild, 0 trainers, 41 min)
+  - NIDORINA:39 VENUSAUR:38 ARBOK:38 VENOMOTH:37 GRAFAIAI:38 ARBOK:37
+  - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## poison-average-1-r2x54
 
@@ -44,6 +55,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: lost** (+0 above; before: 3 wild, 35 trainers, 52 min)
   - WHIRLIPEDE:28 ARBOK:32 VENONAT:29 NIDORINO:32 NIDORINA:30
   - against PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32
+- **FLANNERY, try 2: lost** (+3 above; before: 24 wild, 3 trainers, 35 min)
+  - ARBOK:35 SCOLIPEDE:32 VENOMOTH:32 NIDORINA:33 NIDORINO:35 DUSTOX:31
+  - against PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32
+- **FLANNERY, try 3: won** (+3 above; before: 0 wild, 0 trainers, 4 min)
+  - ARBOK:35 SCOLIPEDE:32 VENOMOTH:33 NIDORINA:34 NIDORINO:35 DUSTOX:32
+  - against PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32
+- **NORMAN, try 1: won** (+2 above; before: 0 wild, 2 trainers, 6 min)
+  - NIDORINO:36 SCOLIPEDE:33 VENOMOTH:33 NIDORINA:34 DUSTOX:32 ARBOK:36
+  - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## poison-average-2-r2x54
 
@@ -59,3 +79,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: lost** (+0 above; before: 3 wild, 39 trainers, 66 min)
   - MAREANIE:29 ARBOK:30 GOLBAT:30 FOONGUS:28 ARBOK:30 NIDORINA:32
   - against PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32
+- **FLANNERY, try 2: won** (+4 above; before: 27 wild, 2 trainers, 39 min)
+  - MAREANIE:33 GOLBAT:36 NIDORINA:35 FOONGUS:32 ARBOK:34 ARBOK:34
+  - against PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32
+- **NORMAN, try 1: won** (+2 above; before: 1 wild, 3 trainers, 12 min)
+  - TOXICROAK:34 NIDORINA:36 FOONGUS:32 ARBOK:34 ARBOK:35 GOLBAT:36
+  - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-5 above; before: 1 wild, 17 trainers, 34 min)
+  - TOXICROAK:38 NIDORINA:40 FOONGUS:36 ARBOK:38 ARBOK:39 CROBAT:40
+  - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
