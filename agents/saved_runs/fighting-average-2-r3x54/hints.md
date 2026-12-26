@@ -1,0 +1,1 @@
+- [8:10, 7 badges, Underwater_Route128] After diving on Route 128 I reached Underwater_SeafloorCavern, a tiny area with a stolen submarine hull blocking the north wall; where is the Seafloor Cavern boss (Team Aqua) and how do I reach it?

@@ -13,7 +13,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 2 | 1.3 | -1.3 | 5.3 |
 | NORMAN | 3 | 3 | 1.0 | -0.3 | 1.7 |
 | WINONA | 3 | 3 | 1.0 | 0.0 | 3.7 |
-| TATE_AND_LIZA | 3 | 1 | 1.0 | 3.0 | 4.0 |
+| TATE_AND_LIZA | 3 | 1 | 2.7 | 3.3 | 23.7 |
+| JUAN | 1 | 0 | 2.0 | 2.0 | 19.0 |
 
 ## fighting-average-0-r3x54
 
@@ -44,6 +45,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+3 above; before: 4 wild, 54 trainers, 97 min)
   - PANGORO:46 LUCARIO:52 MACHAMP:48 HARIYAMA:47 CRABRAWLER:47 SCRAFTY:49
   - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: lost** (+2 above; before: 19 wild, 35 trainers, 106 min)
+  - LUCARIO:59 HARIYAMA:54 MACHAMP:54 CRABRAWLER:55 SCRAFTY:54 PANGORO:51
+  - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **JUAN, try 2: won** (+2 above; before: 0 wild, 0 trainers, 3 min)
+  - LUCARIO:59 HARIYAMA:54 MACHAMP:54 CRABRAWLER:55 SCRAFTY:55 PANGORO:51
+  - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
 
 ## fighting-average-1-r3x54
 
@@ -83,6 +90,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 3: lost** (+1 above; before: 0 wild, 0 trainers, 2 min)
   - CONKELDURR:50 HITMONLEE:47 PRIMEAPE:50 MACHAMP:49 MACHAMP:48 HARIYAMA:49
   - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **TATE_AND_LIZA, try 4: won** (+3 above; before: 15 wild, 17 trainers, 25 min)
+  - CONKELDURR:52 HITMONLEE:49 PRIMEAPE:51 MACHAMP:51 MACHAMP:50 HARIYAMA:51
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 
 ## fighting-average-2-r3x54
 
@@ -115,4 +125,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 - **TATE_AND_LIZA, try 2: lost** (+2 above; before: 7 wild, 5 trainers, 15 min)
   - HARIYAMA:51 MACHAMP:51 THROH:48 MEDICHAM:49 TAUROS_PALDEA_COMBAT:42 MIENSHAO:50
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **TATE_AND_LIZA, try 3: won** (+4 above; before: 6 wild, 0 trainers, 11 min)
+  - HARIYAMA:52 MACHAMP:53 THROH:49 MEDICHAM:50 TAUROS_PALDEA_COMBAT:43 MIENSHAO:51
   - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
