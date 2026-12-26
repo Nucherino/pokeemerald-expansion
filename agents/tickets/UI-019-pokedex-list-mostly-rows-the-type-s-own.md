@@ -5,7 +5,7 @@ title: Pokedex list: mostly '----------' rows, the type's own kinds are hard to 
 status: open
 needs_owner: yes
 size: normal
-seen: 12
+seen: 20
 found_by: ui lead
 evidence: agents/results/agent_reports.md 'Screens and menus' (fairy-0, fairy-1, fighting-2, flying-0, steel-1); screens.py dex-list-1.png
 tokens: 0
@@ -26,3 +26,4 @@ Three options to draw: (A) a small dot or chip in the type's colour on the rows 
   B answers more but is a much bigger change. Guess: A small, B hard, C small.
 - Dec 26, round 2 (48 games): 7 games more. "in a monotype run it takes a lot of scrolling to find the Fairy species you
   need" (fairy-2). Nobody named the type-coloured numbers.
+- Dec 26, round 3 (tag r3x54, 51 games, 49 finished): 8 games more. "the list shows every species ... so a Water-type run has to scroll past many Pokemon it can never use" (water-2). Again nobody named the type-coloured numbers.

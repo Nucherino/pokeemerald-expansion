@@ -5,7 +5,7 @@ title: Start menu: the quest log hides on SELECT, the Trainer Card is listed und
 status: open
 needs_owner: yes
 size: small
-seen: 42
+seen: 79
 found_by: the look after 18 finished games (Dec 24)
 evidence: git history: IDEAS.md at e6375810e8
 tokens: 253676
@@ -30,3 +30,4 @@ Three options to draw: (A) QUESTS as a line in the list and the card listed as C
   SAVE or OPTION: 9; the SELECT QUESTS box is easy to miss: 5. "the trainer card entry is labelled with the player's
   name ("Aaa") instead of "CARD" or "TRAINER", so it is easy to miss" (poison-1). "Aaa" is the name the players' tool
   gives; a person sees their own name.
+- Dec 26, round 3 (tag r3x54, 51 games, 49 finished): 37 games more. Card listed under the player's name: 26; QUESTS behind SELECT easy to miss: 24; the cursor's remembered place (Save, Options): 14. "the 'Aaa' entry (the trainer card) gives no hint of what it opens, so I had to guess" (bug-0).

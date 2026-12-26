@@ -5,7 +5,7 @@ title: Bag: the other pockets are only tiny unlabelled icons
 status: open
 needs_owner: yes
 size: normal
-seen: 15
+seen: 23
 found_by: ui lead
 evidence: agents/results/agent_reports.md 'Screens and menus' (bug-1, dragon-2, fighting-0, fire-0, ground-2, poison-2, psychic-1); screens.py bag-1.png to bag-5.png
 tokens: 0
@@ -25,3 +25,4 @@ Three options to draw: (A) a taller icon row with larger, coloured icons, the cu
   party icons were not mocked. Guess: A normal, B small, C normal.
 - Dec 26, round 2 (48 games): 8 games more. "the pocket tabs are tiny unlabeled icons across the top (only the current
   pocket's name shows)" (bug-1).
+- Dec 26, round 3 (tag r3x54, 51 games, 49 finished): 8 games more. "the pocket name is never written. Only small icons across the top" (fire-1). The current pocket's name is above the icons; the ask is for the other four.

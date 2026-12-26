@@ -5,7 +5,7 @@ title: Town map: nothing shows where to go next, and your own spot is easy to mi
 status: open
 needs_owner: yes
 size: normal
-seen: 12
+seen: 15
 found_by: ui lead
 evidence: agents/results/agent_reports.md 'Screens and menus' (bug-1, dark-2, fairy-1, fighting-2, ice-1, normal-2); screens.py navmap (PokeNav full view)
 tokens: 0
@@ -25,3 +25,4 @@ Three options to draw: (A) a blinking mark on the next Gym or goal town; (B) a b
   B small, C normal.
 - Dec 26, round 2 (48 games): 6 games more asked for the next goal or their own spot. "nothing on the map says where the
   next goal is" (dragon-2). The wish for a key to the marks is UI-024.
+- Dec 26, round 3 (tag r3x54, 51 games, 49 finished): 3 games more (psychic-0, steel-0, fighting-1). "nothing shows whether the map has marked places or where to go next" (psychic-0).

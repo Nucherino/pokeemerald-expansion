@@ -5,7 +5,7 @@ title: Trainer Card: empty badge slots look like stray numbers, progress is not 
 status: open
 needs_owner: yes
 size: normal
-seen: 11
+seen: 14
 found_by: ui lead
 evidence: agents/results/agent_reports.md 'Screens and menus' (fire-1, flying-1, ground-1, ice-1, ice-2); screens.py card with Badges 3 to 8 cleared
 tokens: 0
@@ -24,3 +24,4 @@ Three options to draw: (A) plain dim badge shapes in the empty slots and 'BADGES
   the owner wants the team shown off; B if the trainer picture stays. Guess: A normal, B normal, C hard.
 - Dec 26, round 2 (48 games): 6 games more. "the empty badge slots show the numbers 6, 7, 8 in faint grey which look like
   unfinished text" (electric-0).
+- Dec 26, round 3 (tag r3x54, 51 games, 49 finished): 3 games more (dark-1, electric-2, rock-1). "the eight badge slots are tiny and show only numbers" (electric-2).

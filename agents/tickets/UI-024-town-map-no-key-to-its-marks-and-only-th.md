@@ -5,7 +5,7 @@ title: Town map: no key to its marks, and only the place under the cursor is nam
 status: open
 needs_owner: yes
 size: normal
-seen: 8
+seen: 11
 found_by: ui-lead
 evidence: reports of r2x54, 'Screens and menus' (dragon-2, electric-0, fairy-1, flying-2, ghost-1, grass-0, grass-1, ground-0)
 tokens: 168518
@@ -31,3 +31,4 @@ place under the cursor has (GYM, CENTER, not yet visited); (C) short town names 
   the players could not tell apart (Gyms and Centers). Guess of the build: A app/src/region_map.c and
   pokenav_region_map.c (about 50 lines); B pokenav_region_map.c, field_region_map.c and a table in
   app/src/monotype/data/ (about 100 lines); C region_map.c and name graphics (new art, about 100 lines).
+- Dec 26, round 3 (tag r3x54, 51 games, 49 finished): 3 games more (dragon-1, ice-2, steel-0). "the markers have no legend ... you cannot tell which" (dragon-1).

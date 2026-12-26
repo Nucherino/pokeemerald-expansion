@@ -5,7 +5,7 @@ title: Quest log: NEW stays on every row until each one is selected
 status: done
 needs_owner: yes
 size: small
-seen: 16
+seen: 26
 found_by: players, night 1 (18 fresh games)
 evidence: app/src/monotype/quest_log.c:181, 304, 407; picture: 7 open, all rows NEW; notes of fighting, poison, fairy
 tokens: 68722
@@ -26,3 +26,4 @@ Pictures for the owner: (a) NEW only on quests that appeared since the log was l
 - Built the header only: "Open 7 / Done 0" (src/monotype/quest_log.c). NEW is unchanged. Looked at with 8/1 and 11/11.
 - Dec 26, round 2 (48 games), after this was built: 12 games remarked on NEW on every row or on the header. The owner's
   choice stands for NEW; the header's 'Done 0' is filed as UI-023.
+- Dec 26, round 3 (tag r3x54, 51 games, 49 finished): 10 games remarked on NEW on every row (dragon-0, fairy-0, fairy-1, fairy-2, fighting-0, fire-2, ground-2, ice-2, poison-0, rock-0). The owner's choice (NEW as it is) stands. "every entry carries a NEW tag that never clears" (dragon-0).
