@@ -18,3 +18,12 @@
 - [1:29, 2 badges, SlateportCity_PokemonCenter_1F] [1:29, 2 badges, Slateport PC] Lost to rival MAY on Route 110 (Machop/Makuhita/Lucario). Healed. Team: HERDIER L24 (Play Rough), WOOLOO L21 (Headbutt), WOOLOO L20, TAILLOW L20. Next: Wattson at Mauville Gym; train a bit first if needed.
 - [1:30, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: MACHOP:19 MAKUHITA:19 LUCARIO:21. Party: HERDIER:24 WOOLOO:21 WOOLOO:20 TAILLOW:20.
 - [1:34, 2 badges, Route104] (auto) Caught: BUNEARY:21. Party: HERDIER:25 WOOLOO:22 WOOLOO:21 SWELLOW:22 BUNEARY:21.
+- [1:40, 2 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: MACHOP:19 MAKUHITA:19 LUCARIO:21. Party: HERDIER:25 WOOLOO:22 WOOLOO:22 SWELLOW:22 BUNEARY:21.
+- [1:44, 2 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: MACHOP:19 MAKUHITA:19 LUCARIO:21. Party: HERDIER:25 WOOLOO:23 WOOLOO:22 SWELLOW:22 BUNEARY:21.
+- [2:04, 2 badges, SlateportCity_PokemonCenter_1F] Took over run at 2:04, Slateport PC, team healthy: DUBWOOL L27, HERDIER L28, DUBWOOL L26, SWELLOW L26, BUNEARY L26. Heading to Mauville Gym (Wattson).
+- [2:18, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HERDIER:29 SWELLOW:27 DUBWOOL:27 DUBWOOL:28 BUNEARY:26. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:20, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:20, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HERDIER:29 SWELLOW:28 DUBWOOL:27 DUBWOOL:29 BUNEARY:27.
+- [2:21, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo, Wattson) won at Mauville. Got TM41 Volt Switch. Next: Route 117 Furfrou guardian / Route 118 totem den maybe, then Fortree (Winona), Lavaridge (Flannery). Team: Herdier L29, Dubwool L27 x2, Swellow L27, Buneary L26. Dubwool/Herdier are Normal-type monotype so need more catches.
+- [2:29, 3 badges, Route117] (auto) Caught: FURFROU_NATURAL:29. Party: DUBWOOL:29 SWELLOW:29 DUBWOOL:28 BUNEARY:28 HERDIER:30 FURFROU_NATURAL:29.
+- [2:30, 3 badges, MauvilleCity_PokemonCenter_1F] Caught FURFROU (guardian Route 117, Normal type, party slot 6, L29) and got Master Ball + Silk Scarf. Herdier, Dubwool x2, Swellow, Buneary, Furfrou. Heading to Route 112 / Fiery Path to deal with Team Magma.
