@@ -80,3 +80,4 @@
 - [10:05, 7 badges, NewMauville_Entrance] (auto) Caught: EELEKTRIK:49. Party: AMPHAROS:58 GALVANTULA:54 MINUN:55 EMOLGA:55 LUXRAY:53 MANECTRIC:52.
 - [10:24, 7 badges, MauvilleCity_PokemonCenter_1F] [run takeover, 10:25] Took over at NewMauville_Entrance. Won vs wild Pincurchin with Power Gem. Caught Voltorb, Magnemite, Oricorio Pom-Pom, Tynamo, Eelektrik earlier. Next: Eelektross trial in NewMauville_Inside (Sky Pillar trial 1 of 3).
 - [10:31, 7 badges, NewMauville_Entrance] (auto) Caught: PINCURCHIN:49. Party: AMPHAROS:60 GALVANTULA:55 MINUN:56 EMOLGA:56 LUXRAY:54 MANECTRIC:53.
+- [10:45, 7 badges, MauvilleCity_PokemonCenter_1F] [run takeover 10:45, NewMauville_Entrance] Taking over at 7 badges. Healing, then Eelektross trial in NewMauville_Inside (Sky Pillar trial 1 of 3).
