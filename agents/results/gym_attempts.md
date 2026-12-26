@@ -14,9 +14,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 3 | 1.0 | -0.7 | 0.0 |
 | WINONA | 3 | 1 | 1.7 | -2.0 | 20.3 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | -1.3 | 4.7 |
-| JUAN | 2 | 1 | 2.0 | 5.0 | 18.0 |
-| BRAWLY rematch | 1 | 1 | 1.0 | 5.0 | 4.0 |
-| ROXANNE rematch | 2 | 2 | 1.0 | 7.0 | 0.0 |
+| JUAN | 3 | 2 | 1.7 | 8.3 | 70.0 |
+| BRAWLY rematch | 2 | 2 | 1.0 | 10.5 | 2.0 |
+| ROXANNE rematch | 3 | 3 | 1.0 | 9.7 | 0.0 |
 | FLANNERY rematch | 2 | 2 | 1.0 | 7.0 | 5.0 |
 | NORMAN rematch | 2 | 2 | 1.0 | 7.0 | 0.0 |
 | SIDNEY | 2 | 2 | 1.5 | 3.5 | 7.0 |
@@ -24,6 +24,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | GLACIA | 2 | 1 | 1.5 | 2.0 | 0.0 |
 | DRAKE | 2 | 2 | 1.0 | 1.5 | 0.0 |
 | WALLACE | 2 | 2 | 1.0 | 1.5 | 0.0 |
+| TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 15.0 | 6.0 |
+| WATTSON rematch | 1 | 1 | 1.0 | 16.0 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
 
 ## steel-average-0-r2x54
@@ -124,6 +126,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+0 above; before: 6 wild, 27 trainers, 65 min)
   - KINGAMBIT:52 SKARMORY:46 KINGAMBIT:49 KINGAMBIT:49 BRONZONG:48 DOUBLADE:48
   - against CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: won** (+15 above; before: 174 wild, 29 trainers, 260 min)
+  - KINGAMBIT:65 SKARMORY:59 KINGAMBIT:63 BRONZONG:62 DOUBLADE:62 KINGAMBIT:69
+  - against CRAWDAUNT:53 LUDICOLO:53 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
+- **TATE_AND_LIZA rematch, try 1: won** (+15 above; before: 6 wild, 16 trainers, 50 min)
+  - KINGAMBIT:73 SKARMORY:63 KINGAMBIT:67 BRONZONG:66 DOUBLADE:66 KINGAMBIT:69
+  - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **ROXANNE rematch, try 1: won** (+15 above; before: 0 wild, 0 trainers, 1 min)
+  - KINGAMBIT:73 SKARMORY:63 KINGAMBIT:67 BRONZONG:66 DOUBLADE:66 KINGAMBIT:70
+  - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+16 above; before: 0 wild, 0 trainers, 1 min)
+  - KINGAMBIT:70 SKARMORY:63 KINGAMBIT:67 BRONZONG:66 DOUBLADE:67 KINGAMBIT:74
+  - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **WATTSON rematch, try 1: won** (+16 above; before: 0 wild, 0 trainers, 1 min)
+  - KINGAMBIT:70 SKARMORY:64 KINGAMBIT:68 BRONZONG:67 DOUBLADE:67 KINGAMBIT:74
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
 
 ## steel-average-2-r2x54
 
