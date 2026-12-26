@@ -8,3 +8,19 @@
 - [1:24, 1 badges, RustboroCity_Gym] Stone Badge (Roxanne) won at 1:20 play time. Team: Noibat L13 (Dragon Breath), Goomy L11, Dratini L11 (Twister, Thunder Wave). Money ~5300, 8 Poké Balls, 1 Great Ball, 5 Potions. Next: Dad's gym (Norman) needs more strength first; next Gym is Brawly in Dewford (via Mauville/Route 110-ish). Look for Dragon catches on the way.
 - [1:43, 1 badges, RustboroCity_DevonCorp_3F] Got DEVON_PARTS from Team Aqua thief in Rusturf Tunnel, returned to Devon Corp in Rustboro: received POKENAV and LETTER. Next: Mr. Briney's boat to Dewford (Brawly gym). Team: Noibat L15, Goomy L14, Dratini L14. Ralts is not dragon type, fine to beat not catch.
 - [1:46, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: SENTRET:14 FROSLASS:16. Party: DRATINI:14 GOOMY:14 NOIBAT:15.
+- [2:02, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:18 DRATINI:16 GOOMY:16. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [2:03, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: NOIBAT:18 DRATINI:16 GOOMY:16.
+- [2:20, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: DRATINI:18 NOIBAT:20 GOOMY:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [2:22, 1 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: DRATINI:18 NOIBAT:20 GOOMY:18.
+- [2:42, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 3. Party: NOIBAT:22 DRATINI:20 GOOMY:20. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [2:46, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [2:46, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NOIBAT:22 DRATINI:20 GOOMY:20.
+- [2:47, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 (Knuckle, Brawly) won at 2:50 play time. Team: Noibat L22 (Aerial Ace, Wing Attack, Gust, Dragon Breath) main attacker vs Fighting; Dratini L20 (Dragon Tail, Twister, Wrap, Thunder Wave); Goomy L20 (Dragon Breath, Water Gun, Tackle). Mienfoo's Fake Out + Force Palm is dangerous vs our pure Dragons; used ~9 Potions to win. Got TM44 Bulk Up. Next: Mauville gym (Wattson), or Petalburg Norman (dad) later. Need more Potions / Ether and levels.
+- [2:56, 2 badges, DewfordTown_PokemonCenter_1F] [2:56, 2 badges, DewfordTown_PokemonCenter_1F] Delivered Stone's letter to Steven in Granite Cave, got TM73 Dragon Pulse (taught to Goomy, replacing Water Gun; party order in state is Goomy first). Healed. Next: Devon's goods to Capt. Stern at Slateport shipyard.
+- [3:10, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: MINUN:15 FURRET:15 FROSLASS:17. Party: NOIBAT:23 DRATINI:21 GOOMY:22.
+- [3:13, 2 badges, SlateportCity_PokemonCenter_1F] [3:13, 2 badges, SlateportCity_Mart] Took over run. Team: Noibat L23, Dratini L21, Goomy L22 (all dragon-type). Next: Wattson gym in Mauville. Healing then heading to Mauville.
+- [3:15, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: MINUN:15 FURRET:15 FROSLASS:17. Party: NOIBAT:23 DRATINI:22 GOOMY:23.
+- [3:17, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: MINUN:15 FURRET:15 FROSLASS:17. Party: NOIBAT:23 DRATINI:22 GOOMY:23.
+- [3:18, 2 badges, Route110] (auto) Caught: APPLIN:19. Party: GOOMY:23 DRATINI:22 NOIBAT:24 APPLIN:19.
+- [3:21, 2 badges, Route110] (auto) Caught: CYCLIZAR:20. Party: GOOMY:24 DRATINI:23 NOIBAT:24 APPLIN:19 CYCLIZAR:20.
+- [3:22, 2 badges, Route110] [3:30, 2 badges, Route110] Caught APPLIN (GRASS/DRAGON, L19) and CYCLIZAR (DRAGON/NORMAL, L20) on Route 110. Lost 3x to May's Froslass(ICE/GHOST, Lv17)+Minun(Icy Wind 4x vs Noibat). Ice is the big threat to all-dragon team. Now training on Route 110 before retrying May and then Mauville.
