@@ -3,3 +3,6 @@
 - [6:43, 6 badges, SlateportCity_Harbor] At Slateport harbor, Captain Stern keeps repeating the same line about Team Aqua stealing the Submarine Explorer 1 and the quest log says he needs me at the harbor; I can't find the next step to reach Mossdeep by sea.
 - [8:11, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern, the submarine (four Brendan-looking objects at the top, row y=4) blocks the only way north at (6,5); interacting only says TEAM AQUA went ashore here. Where do I go next?
 - [9:04, 7 badges, SootopolisCity] In Sootopolis City, Archie and Maxie stand at the Gym door (31,33) and repeat the same line 'KYOGRE! ... It's no good!' whenever talked to, and the Gym door is blocked; what should trigger the next step (Steven, Wallace, or the Gym)?
+- [9:18, 8 badges, Route127] Victory Road gate says: face 3 legendary Pokemon and beat 4 gym leaders again; which legendary Pokemon count, and where are they, for a Fairy monotype run?
+- [9:25, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road gate needs 3 legendary Pokemon faced (0 of 3) and 4 gym leader rematches; I don't know where the legendaries are or how the quest log counts them.
+- [9:44, 8 badges, Route115] Route 115 drought: the Weather Institute scientist says to go to Route 115 and look for a cave mouth, but I can't see a cave entrance on the Route 115 map.
