@@ -30,3 +30,4 @@
 - [2:10, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:10, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: ARBOK:26 ARBOK:26 NIDORINA:26 SHROODLE:25 VENONAT:25 IVYSAUR:27.
 - [2:11, 3 badges, MauvilleCity_Gym] 3 badges (Dynamo) at ~2:00. Team: Ivysaur L27, Arbok x2 (L26), Nidorina L26, Shroodle L25, Venonat L25. Got TM41 Volt Switch, Dowsing Machine. Next: Route 119/Fortree route to Rustboro? Check state Next. Heal often; gym trainers hit hard.
+- [3:03, 3 badges, RustboroCity_PokemonCenter_1F] At Rustboro PC, 3 badges. Dustox wild at Meteor Falls was lost: ran out of balls (had only 4). Bought 15 Poke Balls + 5 Super Potion at Rustboro Mart. Team: Ivysaur L31, Arbok x2 L30, Nidorina L30, Venonat L29, Grafaiai L30. Next: Lavaridge (Flannery gym, Magma blocking).
