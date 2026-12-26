@@ -1,0 +1,16 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type POISON, starter NIDORAN_M:5. In Prof. Birch's lab in Littleroot.
+- [0:17, 0 badges, PetalburgWoods] (auto) Caught: NIDORAN_F:9. Party: NIDORAN_M:13 NIDORAN_F:9.
+- [0:30, 0 badges, Route104] (auto) Caught: EKANS:10. Party: NIDORAN_M:15 NIDORAN_F:12 EKANS:10.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NIDORAN_M:15 NIDORAN_F:13 EKANS:11. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:40, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:40, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: NIDORINO:16 NIDORAN_F:14 EKANS:12.
+- [0:41, 1 badges, RustboroCity_Gym] Badge 1 (STONE) won vs Roxanne. Team: NIDORINO L16 (Venoshock, Poison Sting, Peck, Water Pulse), NIDORAN_F L13, EKANS L12 (Wrap/Leer/Poison Sting/Bite). Poison is weak vs Rock/Ground: use Water Pulse (TM12) on Rock/Ground foes. Next: Route 104/116 training, then Dewford/Mauville gyms (Wattson uses Electric, Flannery Fire). Get more Poison types when caught (Zubat, Grimer, Koffing, Venonat, Gastly).
+- [0:57, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: SPOINK:13 ABRA:15. Party: NIDORINO:18 NIDORINA:16 EKANS:15.
+- [0:57, 1 badges, RustboroCity_PokemonCenter_1F] Lost to MAY_RUSTBORO (Spoink L13 + Abra L15, Psychic). Psychic STAB+SE on Poison is brutal; team was L15-18. Healed in Rustboro. Plan: train on Route 104 (~L22) before rematch; Water Pulse/Rock Tomb for Ground/Rock foes; consider Moon Stone for Nidorina.
+- [1:05, 1 badges, RustboroCity_Mart] Bought Shadow Claw (TM25 on Nidorino, forgot Poison Sting) and Moon Stone: Nidorina evolved to NIDOQUEEN (Poison/Ground, Superpower). Bought 5 Super Potions. Money ~1800. Plan: train Nidoqueen/Nidorino on Route 104 to ~L22, then rematch MAY (Psychic team).
+- [1:08, 1 badges, Route104] (auto) Caught: NIDORINA:16. Party: NIDORINO:20 NIDOQUEEN:19 EKANS:17 NIDORINA:16.
+- [1:13, 1 badges, DewfordTown] Took Mr. Briney's boat to DEWFORD (Peeko saved). Team: Nidorino L21, Nidoqueen L19, Ekans L18, Nidorina L17. Next: Brawly gym (Fighting; Poison neutral). Then Route 109/110 etc. Rustboro MAY rematch still pending.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NIDORINO:21 NIDOQUEEN:19 EKANS:18 NIDORINA:17. Theirs: MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16.
+- [1:17, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:17, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NIDORINO:21 NIDOQUEEN:20 EKANS:18 NIDORINA:18.
+- [1:20, 2 badges, GraniteCave_StevensRoom] Resumed at GraniteCave_StevensRoom, 2 badges (Stone, Knuckle). Team: Nidorino L22, Nidoqueen L20, Ekans L19, Nidorina L19. Next story step: Devon's goods to Capt. Stern in Slateport (Shipyard). Then Rustboro MAY rematch is optional.

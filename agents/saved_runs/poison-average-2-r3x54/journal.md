@@ -1,0 +1,17 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type POISON, starter MAREANIE:5. In Prof. Birch's lab in Littleroot.
+- [0:11, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to ALLEN: ZIGZAGOON:4 TAILLOW:3. Party: MAREANIE:8.
+- [0:11, 0 badges, OldaleTown_PokemonCenter_1F] Starter Mareanie (POISON/WATER). Got Pokedex, Exp Share, 5 Poke Balls from May. Lost to trainer ALLEN on Route 102 (Zigzagoon+Taillow) with Mareanie L8 only using Poison Sting/Peck. Plan: catch poison types on Route 102/103, then Petalburg Gym (father).
+- [0:16, 0 badges, Route104] (auto) Caught: NIDORAN_F:5. Party: MAREANIE:9 NIDORAN_F:5.
+- [0:18, 0 badges, Route104] (auto) Caught: EKANS:5. Party: MAREANIE:10 NIDORAN_F:7 EKANS:5.
+- [0:27, 0 badges, RustboroCity_PokemonCenter_1F] Rustboro reached via Route 104/Petalburg Woods (go auto-fought many trainers). Team: Mareanie L13, Nidoran F L12, Ekans L9. Caught Great Ball found. Next: Roxanne gym. Healed first.
+- [0:30, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: MAREANIE:13 NIDORAN_F:12 EKANS:10.
+- [1:03, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MAREANIE:18 EKANS:16 NIDORINA:17. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [1:04, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:04, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: MAREANIE:18 EKANS:16 NIDORINA:18.
+- [1:05, 1 badges, RustboroCity_Gym] Badge 1 (Stone) earned from Roxanne with Mareanie Water Pulse (TM12 from Rustboro Mart, 1000). Team: Mareanie L18, Ekans L16, Nidorina L17. Next: Brawly (Dewford) / Petalburg gym (Norman) etc. Use Mart TM04 Venoshock, TM12 Water Pulse. Tommy at gym door beat us once.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NIDORINA:19 EKANS:18 MAREANIE:19. Theirs: MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16.
+- [1:25, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:25, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NIDORINA:20 EKANS:19 MAREANIE:20.
+- [1:29, 2 badges, GraniteCave_StevensRoom] [1:30, 2 badges, GraniteCave_StevensRoom] Delivered Mr Stone's letter to Steven; got TM55 Poison Jab. Team: Ekans L19, Nidorina L20, Mareanie L20 (only 3 members, need more poison catches). Next: heal, catch poison types, then Mauville/Petalburg gyms.
+- [1:30, 2 badges, PetalburgCity_Gym] [1:31, 2 badges, PetalburgCity_Gym] Norman says gym doors open at 4 badges, so skip him for now. Next gym plan: Wattson (Mauville) then Flannery (Lavaridge). Still need more poison catches (team of 3).
+- [1:46, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: SLOWBRO_GALAR:15 SPOINK:15 ALAKAZAM:17. Party: ARBOK:22 NIDORINA:22 MAREANIE:22.

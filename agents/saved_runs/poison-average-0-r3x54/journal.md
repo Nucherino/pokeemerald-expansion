@@ -1,0 +1,24 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type POISON, starter BULBASAUR:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route101] (auto) Caught: EKANS:4. Party: BULBASAUR:9 EKANS:4.
+- [0:09, 0 badges, Route101] Started with Bulbasaur (POKEMON monotype: POISON). Got Pokedex, Exp Share, 5 Poke Balls from May on Route 103 after beating her (Abra). Caught Ekans on Route 103. Next: see Dad at Petalburg Gym then Route 104.
+- [0:22, 0 badges, RustboroCity_PokemonCenter_1F] Party: BULBASAUR L13, EKANS L10 (only 2 poison-line Pokemon so far). Healed in Rustboro. Dad (Norman) gave advice at Petalburg Gym. Wally catch scene done. Have Great Ball, 4 Poke Balls. Next: catch more POISON types (Zubat, Gulpin, Spinarak, Venonat, Roselia...) before Roxanne.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: IVYSAUR:16 EKANS:14. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: IVYSAUR:16 EKANS:14.
+- [0:36, 1 badges, RustboroCity_Gym] BADGE 1 (Stone) earned from Roxanne, Rustboro. Team: IVYSAUR L16 (evolved from Bulbasaur), EKANS L14. Got TM06 Rock Tomb. Money ~¥6000. Still need more POISON catches (only 2 Pokemon). Granite Cave needs Cut.
+- [0:39, 1 badges, Route116] (auto) Caught: NIDORAN_F:13. Party: IVYSAUR:17 EKANS:15 NIDORAN_F:13.
+- [0:40, 1 badges, Route116] (auto) Caught: NIDORAN_F:13. Party: IVYSAUR:18 EKANS:15 NIDORAN_F:13 NIDORAN_F:13.
+- [0:45, 1 badges, RustboroCity_DevonCorp_1F] Story: Devon Parts recovered from Team Aqua in Rusturf Tunnel, returned to Mr. Stone at Devon Corp; got POKENAV. Team: Ivysaur L18, Ekans L15, Nidoran F x2 L13. Caught Nidoran F x2 on Route 116. Fled a Goomy (Dragon, hit hard). Next: Mr. Briney's boat to Dewford (Brawly gym). Need 2 more Poison catches. Only Poison is my type; Verdanturf road blocked for now.
+- [0:55, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: IVYSAUR:19 EKANS:17 NIDORINA:16 NIDORINA:16. Theirs: MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16.
+- [0:57, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16. Party: IVYSAUR:19 EKANS:17 NIDORINA:16 NIDORINA:16.
+- [0:58, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: IVYSAUR:19 EKANS:17 NIDORINA:16 NIDORINA:16. Theirs: MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16.
+- [1:00, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16. Party: IVYSAUR:19 EKANS:17 NIDORINA:16 NIDORINA:16.
+- [1:07, 1 badges, Route116] (auto) Caught: NIDORINA:16. Party: IVYSAUR:21 EKANS:18 NIDORINA:18 NIDORINA:18 NIDORINA:16.
+- [1:19, 1 badges, RustboroCity_PokemonCenter_1F] [Rustboro Center, 1 badge] Party: Ivysaur L23 (lead), Ekans L20, Nidorina L20 x2, Nidorina L19 (caught on Route 116). Lost twice to Brawly earlier; trained on Route 116 to L20+. Next: Dewford Gym (Brawly) via Mr. Briney's boat (Route 104 house <-> Dewford). Need 6th poison-type catch (Zubat/Gulpin/Tentacool etc.). Route 106 has no grass; Route 110 needs Surf.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 3. Party: IVYSAUR:23 NIDORINA:20 EKANS:20 NIDORINA:20 NIDORINA:19. Theirs: MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16.
+- [1:25, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 3. Party: IVYSAUR:23 NIDORINA:21 EKANS:20 NIDORINA:20 NIDORINA:19. Theirs: MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16.
+- [1:26, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:26, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: IVYSAUR:23 NIDORINA:21 EKANS:20 NIDORINA:20 NIDORINA:20.
+- [1:27, 2 badges, DewfordTown_PokemonCenter_1F] BADGE 2 (Knuckle) earned from Brawly, Dewford, on try 3. Team: Ivysaur L23, Nidorina L20 x2, Nidorina L19, Ekans L20. Got TM44 Bulk Up. Money ~¥15300. Next: Route 109/110 toward Slateport/Mauville for Wattson (Badge 3). Note: Brawly's Machop uses Rock Tomb; Makuhita Force Palm. Fighting is 0.5x on Poison, so Poison is good here.
+- [1:30, 2 badges, GraniteCave_StevensRoom] (auto) Caught: BEEDRILL:19. Party: IVYSAUR:24 NIDORINA:22 EKANS:20 NIDORINA:21 NIDORINA:20 BEEDRILL:19.
+- [1:31, 2 badges, GraniteCave_StevensRoom] (auto) Caught: TRUBBISH:19. Party: IVYSAUR:24 NIDORINA:22 EKANS:20 NIDORINA:21 NIDORINA:21 BEEDRILL:19.
