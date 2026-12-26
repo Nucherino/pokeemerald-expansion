@@ -1,0 +1,3 @@
+- [8:39, 7 badges, Route116] Quest log says 'Next: KLEFKI, waiting in RusturfTunnel' but no Klefki is visible in Rusturf Tunnel or Route 116; where is Klefki and how do I get the Sky Pillar trials started?
+- [8:58, 7 badges, NewMauville_Entrance] New Mauville entrance: the north door to NewMauville_Inside says 'The door is locked' and the story says Aggron waits inside; how do I open it?
+- [9:31, 8 badges, SootopolisCity_PokemonCenter_1F] After 8 badges, Juan says three Hoenn legendary Pokémon must be faced (he hints at the Cave of Origin) and four Gym leaders must be rematched before Victory Road opens. The quest log's LEGENDS entry does not say clearly where each legend waits; which legend waits where?
