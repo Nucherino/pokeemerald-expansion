@@ -106,3 +106,18 @@
 - [9:40, 8 badges, SootopolisCity_PokemonCenter_1F] [9:42] Caught ENTEI (Master Ball, Cave of Origin B1F, Lv50) - legend 1/3. Entei swapped into team in place of ROTOM (Rotom now in PC). Next: legends at Weather Institute storm cave (Rt119), Desert Ruins Rt111, Island Cave Rt105, Ancient Tomb Rt120. Then rematches Roxanne, Brawly, Wattson, Flannery.
 - [10:21, 8 badges, Route119_WeatherInstitute_2F] Terra Cave (Rt118 storm cave): Maxie boss beaten (auto). Then walked to TerraCave_End 17,26 and a wild Heatran (Lv54) came; I KO'd it with Delphox Psychic by accident (not caught). After healing at Mauville, the storm is gone ('No storm is up now, Terra Cave shut'). Checking Weather Institute for the new storm location. Dive spot Rt134 for Desert Ruins not located yet.
 - [10:25, 8 badges, Route103] [Took over, 10:25] 8 badges, on Route103. Legends 2 of 3 faced. Still needed: 3 legends faced + 4 gym leader rematches before Victory Road. Blaziken paralyzed, healing next.
+- [10:34, 8 badges, Route111] (auto) Caught: COALOSSAL:59. Party: BLAZIKEN:60 SCOVILLAIN:57 VULPIX:60 DELPHOX:63 ENTEI:52 TALONFLAME:57.
+- [10:36, 8 badges, Route111] (auto) Caught: GROWLITHE_HISUI:59. Party: TALONFLAME:58 SCOVILLAIN:58 VULPIX:60 DELPHOX:63 ENTEI:52 BLAZIKEN:60.
+- [10:59, 8 badges, Route105] [Took over, 10:59] Route105 surfing, 8 badges, legends 2/3 faced. Heading to Island Cave (Rt105) for the third legend. Team: Talonflame, Scovillain, Vulpix, Delphox, Entei, Blaziken (Lv52-65).
+- [11:02, 8 badges, DewfordTown_PokemonCenter_1F] [11:02] Legends 3/3 done (Volcanion caught-by-fainting at Marine Cave, storm on Rt105 cleared). Now: 4 gym leader rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan). Gym rematch: go into gym, go(to=LEADER), interact, Yes.
+- [11:02, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: TALONFLAME:59 SCOVILLAIN:59 VULPIX:61 DELPHOX:65 ENTEI:54 BLAZIKEN:62. Theirs: MEDICHAM:56 HAWLUCHA:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [11:04, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [11:05, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: TALONFLAME:59 SCOVILLAIN:59 VULPIX:62 DELPHOX:66 ENTEI:54 BLAZIKEN:62. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [11:09, 8 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to ROXANNE_5: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: TALONFLAME:59 SCOVILLAIN:59 VULPIX:62 DELPHOX:66 ENTEI:55 BLAZIKEN:62.
+- [11:10, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: TALONFLAME:59 SCOVILLAIN:59 VULPIX:62 DELPHOX:66 ENTEI:55 BLAZIKEN:62. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [11:13, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: TALONFLAME:59 SCOVILLAIN:59 VULPIX:63 DELPHOX:67 ENTEI:55 BLAZIKEN:62. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [11:14, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [11:15, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: TALONFLAME:59 SCOVILLAIN:59 VULPIX:63 DELPHOX:67 ENTEI:55 BLAZIKEN:62. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [11:18, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [11:20, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: TALONFLAME:59 SCOVILLAIN:59 VULPIX:64 DELPHOX:68 ENTEI:56 BLAZIKEN:63. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [11:25, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.

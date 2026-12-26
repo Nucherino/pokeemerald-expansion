@@ -1,10 +1,10 @@
-# Agent reports, Dec 26 07:37
+# Agent reports, Dec 26 07:52
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (3)
 
-### fire-average-1-r2x54 (8 badges, playing)
+### fire-average-1-r2x54 (8 badges, done)
 - **5:02 Route119**: Ninetales' EXTRASENSORY (Psychic) against a wild MAGBY (pure Fire) printed "Ninetales made it ineffective!" each time, yet it dealt about 40% damage per hit. Psychic is neutral to Fire, so the message is misleading.
 
 ### fire-average-2-r2x54 (8 badges, playing)
@@ -13,12 +13,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (10)
 
-### fire-average-0-r2x54 (8 badges, playing)
+### fire-average-0-r2x54 (8 badges, done)
 - **2:48 FieryPath**: catch on a wild Houndoom (Lv26) threw 4 Poke Balls at it while it was still at 51% HP and not weakened, so all four were wasted and it broke free; then the next move KO'd it. The catch stop message said 'not weakened' only after the balls were spent. Suggest catch checks HP first and weakens or stops before throwing.
 - **4:10 DewfordTown_PokemonCenter_1F**: Using heal while standing in the Weather Institute on Route 119 (Team Aqua's base, beaten grunts) sent me to Dewford Town's Pokémon Center instead of the nearest one; it was not "the shortest way there and back" as described. Party was healed and saved, but I lost my place on Route 119 and had to fly back. Also, the auto battles keep choosing new moves for me (Charizard learned Air Slash over Rock Tomb, Growlithe learned Crunch over Ember, Darmanitan learned Hammer Arm over Bite) without a prompt.
 - **7:52 MagmaHideout_1F**: Salazzle guardian in Magma Hideout (Lv51, "aura flared") hits extremely hard: Charizard L58 (171 HP) fainted to one Dragon Pulse, Growlithe L49 (134 HP) fainted to one Venoshock from full, Talonflame (157 HP) lost about 143 HP to one Dragon Pulse. Flamethrower and Incinerate also do huge damage to Fire types. Feels far above the level, so it is hard to prepare for without knowing the move set in advance.
 
-### fire-average-1-r2x54 (8 badges, playing)
+### fire-average-1-r2x54 (8 badges, done)
 - **2:27 SlateportCity_PokemonCenter_1F**: Rival May on Route 110 fields Rolycoly, Roggenrola and Nacli, all Rock or Rock-type, which resist fire and the whole fire-only team. With a monotype fire team the rival fight is near-unwinnable without new species; the game gives no sign of which fire species are catchable nearby before this fight, so the player is stuck choosing between grinding and guessing.
 - **9:01 SeafloorCavern_Room4**: Wild Houndoom (our first Fire-type catch chance here) was knocked out in one Dig from a L53 Ninetales after the tool's previous fight left Arcanine at 50 HP; the catch tool did not weaken it first and fainted it. A wild catch of a new type should not be lost to a one-hit KO; maybe warn before attacking.
 - **9:30 MagmaHideout_1F**: Guardian Salazzle (L53, Poison/Fire, "aura flared") KO'd my full-HP Marowak-Alola (L50, 127/127) with a single Dragon Pulse, which is only resisted by Fire. The guardian felt far stronger than its level, and the trial was otherwise easy. Ninetales' Dig won it in one hit. Trial 3/3 is passed.
@@ -31,9 +31,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (23)
+## Reviews (26)
 
-### fire-average-0-r2x54 (8 badges, playing)
+### fire-average-0-r2x54 (8 badges, done)
 - **1:48 DewfordTown_Gym**: 6/10 so far. A fire-only team works but Fighting-type gyms are neutral to fire, so it leans on levels and grinding, and the wild Pokémon on Route 104 give almost nothing at L24 (ten battles gave one level). Brawly fell to a level-24 Charmeleon after two losses, which felt fair. Routes to fire-type catches are gated behind field moves that need later badges, so the monotype rule and progression pull against each other.
 - **2:33 MauvilleCity_Gym**: 8/10 Third badge reached with an all-fire team of four, which felt viable but thin: Wally's Ninetales and Wattson's Manectric/Magnetons were handled mainly by Rock Tomb and Fire Fang coverage. Gym leaders and trainers in Mauville were fair. Walking through the gym's door puzzles was smooth.
 - **3:47 LavaridgeTown_Gym_1F**: 8/10: the fire-only rule makes each gym a puzzle, and Flannery was a real fight that needed Rock Tomb, Super Potions and patience against Torkoal. Fun: the route from Fallarbor through Mt Chimney to Lavaridge gives a clear sense of progress, and catching fire partners like Fletchinder felt rewarding. Dragged: fire-type options are thin, so the team leans on a few Pokémon and attrition wears them down; walking back to Lavaridge's Center twice for one gym was tedious. Confusing: I had to work out that my own fire moves were resisted by Flannery's fire team and that Rock Tomb was the real answer. The team felt powerful against strong bosses only with the right type coverage, and Torkoal's Overheat plus sun made it close.
@@ -41,8 +41,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:14 FortreeCity_Gym**: 8/10. Winona's gym was fair and fun: Charizard L46 with Fire moves beat her whole Flying team (Dodrio, Skarmory, Swablu, Tropius, Pelipper, Swellow) in one auto run, though it nearly dropped to 24 HP. The Fortree gym blocker was solved by Steven's Devon Scope, which revealed the hidden Kecleon; a clear hint, though the item comes late. The Fortree gym trainers (Jared, Flint, Darius) made a fun double-battle run. Charizard carries the team, so the rest of the party feels weak next to it.
 - **6:32 MossdeepCity_Gym**: 8/10 for the Mind Badge stretch: the Mossdeep gym's Psychic trainers (Gardevoir, Espeon, Grumpig, Medicham) and the twins' double battle with Claydol, Xatu, Lunatone and Solrock were a real test, and the twins' banter is a fun touch. Fire types are awkward here: Psychic and Rock double-team the team, so Vulpix and Darmanitan fell fast in the double battle and I had to heal mid-gym. Flying out to heal and walking back to the gym was smooth, and Charizard carried the fights once it was over level 50.
 - **8:41 SootopolisCity_Gym_1F**: 8/10. The stretch from Sootopolis through the three guardian trials (Talonflame, Scovillain, Salazzle) and the Sky Pillar felt like a real event chain, with Fire-type guardians that suit the monotype concept well. The Gym fight was the high point: losing the first try to Juan's water team forced a real rethink, and the win came from the Grass/Fire Scovillain (Seed Bomb 4x on Whiscash, 2x on Gorebyss) plus Charizard's Outrage on Kingdra. Our team felt powerful against bosses only when we found the right off-type coverage; pure Fire attackers like Darmanitan were badly outclassed by Corsola's Power Gem and Juan's water wall, so the monotype's weak spots show clearly. Dragging parts: the long walks and repeated party-healing trips, and the Seafloor Cavern boulder puzzle sending us back and forth. The post-badge rule of three legendaries plus four gym leaders' vouching is a fresh and welcome requirement, though it came as a surprise at the very end of the gym.
+- **12:13 LittlerootTown_BrendansHouse_2F**: 8/10. The run reached the Hall of Fame with all 8 badges and a fire-only team (Entei, Talonflame, Scovillain, Darmanitan, Rapidash, Charizard), and the monotype idea gave the run a clear identity. The best part was the Elite Four and Champion gauntlet, where type coverage and high levels made the fights feel earned. The worst part was that most of the late-game battles were played automatically, so I did not get a real sense of each boss's strategy. The team felt strong against the bosses, but Wallace did take out three of my Pokémon, so the final fight was closer than the rest.
 
-### fire-average-1-r2x54 (8 badges, playing)
+### fire-average-1-r2x54 (8 badges, done)
 - **1:42 RustboroCity_Gym**: 6/10. The first Gym was a wall for a fire-only team: Roxanne's Rock and Ground types resist fire and normal, so we lost twice and had to grind Quilava, Growlithe and Vulpix up before winning. Once the levels caught up, Growlithe's Bite (dark in this hack, neutral to Rock) and Flame Wheel cleared the team, and that felt good. The fire team looks good and the evolutions are fun, but with only Fire on offer the Rock and Water gyms will ask for real planning. Boss strength felt fair once we were over-levelled; the Pokémon Centre and Rustboro route made the retry loop tolerable.
 - **2:07 DewfordTown_Gym**: 6/10. Fire-only monotype is a real constraint: Brawly's Fighting/Psychic team hit hard and we had to rely on Growlithe and Bite-style coverage, with Quilava and Vulpix fainting, and the gym trainers in a row drained the party to 2 HP before the boss. The Pokémon Center heal being close to the gym made it fine, but the gauntlet of five trainers with no way to rest in between is a grind. Winning still feels earned, and the Badge moment is satisfying.
 - **3:03 MauvilleCity_Gym**: 6/10. Fire-only is a fun constraint: Braixen, Growlithe and Vulpix feel like real picks, and Wattson's Electric gym was won cleanly with Growlithe and Braixen. The weak spot is the fire-only pool on the road: Route 110's rival May with Rolycoly, Roggenrola and Nacli nearly walled us, and the only Fire catch we found was a lone wild Braixen on that route, so the team stayed at three for a long time. Team strength against bosses was good once we had four fire types and level 25 members. Wally's surprise battle with his Braixen and Ninetales was a nice story moment.
@@ -51,6 +52,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:12 FortreeCity_Gym**: 8/10. The Winona fight was a fun, tense climb: two losses taught me to grind and to read her team (Swellow's Roost and Aerial Ace, Skarmory's Steel typing) rather than brute-force. Fire typing gives a strong, readable team: Lava Plume and Overheat hit most of her flyers, and Typhlosion and Ninetales felt powerful against a boss team that was strong too. The grind to level 45 on Route 120 was a bit dull, since wild Pokemon there were far below my level. Exp Share keeps the bench levelled, so switching in a fresh Pokemon is painless.
 - **8:23 MossdeepCity_Gym**: 8/10. Tate and Liza were the best fight so far: a double battle where their Psychic/Ground/Rock team punishes fire moves, so you have to think about Shadow Ball, Dig and Dark coverage, and Sunny Day from Solrock was a nice twist. My team felt strong enough once I switched in Typhlosion, Turtonator and Pansear by matchup, but the auto-battle lost the first try because it kept sending Fire types into Earthquake and Psychic. The Psychic-type gym is a real skill check for a monotype fire team, which I liked. Caught Fire Pokémon like Incineroar sit in the PC at very low levels, so the team-building choices are mostly limited to the six I already had.
 - **10:10 SootopolisCity_Gym_1F**: 6/10 for this stretch. Juan's all-Water team was a real wall for a fire-only party: Surf, Ice Beam and Earthquake did double damage and fire moves were resisted, so I had to rebuild around Scovillain's grass moves and Typhlosion's Earthquake to win. The fun part was that the trials and the Sky Pillar felt like a real climax, and the Master Balls and TMs made switching options feel rewarding. What dragged was the repeat losses to a boss with no warning about his type-coverage, and the rebuild cost a lot of time. The team felt powerful when the right Pokémon came in, but it needed a lot of careful switching to get there.
+- **12:53 EverGrandeCity_HallOfFame**: 8/10. Building a Fire-only team was fun: Typhlosion, Delphox, Ninetales, Turtonator and Entei carried the League, and Fire coverage held against most Elite Four and Champion teams. The hardest part was the last Elite Four rooms: Mega Salamence (Drake) and Mega Banette (Phoebe) took out my Typhlosion, and Walrein's Surf hit my Fire team hard, so Rock/Ground and Dragon backups mattered. Water and Flying types (Gyarados, Dewgong) resist Fire, so Rock Slide and Earthquake were needed. The credits are long to sit through with B held; a skip would be welcome.
+- **12:54 LittlerootTown_BrendansHouse_2F**: 8/10. The run reached the Hall of Fame with all 8 badges and the credits rolled, and a fire-only team (Ninetales, Turtonator, Typhlosion, Entei, Scovillain, Delphox) carried the Elite Four and Champion Wallace. The best part was the type identity: Fire coverage was clearly enough for the badge gyms and the League, and the Ice and Water bosses (Glacia, Wallace) fell to Fire moves and Rock Slide. The weak spot was the Elite Four's Mega forms: Mega Banette's Sucker Punch and Mega Salamence's Crunch and Dragon Claw took out Typhlosion and Entei, and Walrein's Surf and Gyarados's Water/Flying typing hurt the team. Strong bosses felt beatable but were a real test, and the team was healed between rooms, which kept the pace fair. The run's notes were mostly auto-played, so my view comes from those notes and the final state rather than my own turn-by-turn play.
 
 ### fire-average-2-r2x54 (8 badges, playing)
 - **0:47 RustboroCity_Gym**: 6/10. The first stretch to the Stone Badge was fun in its constraint: picking only Fire types and finding Combusken's Low Sweep as the answer to Roxanne's rock team felt like a real puzzle. It dragged where Fire is simply weak to Rock and Ground: two losses (Josh, then Roxanne) and a lot of grinding on routes before the team could beat a gym, with few Fire-type wilds to choose from. Combusken at L17 with Low Sweep felt powerful enough against Roxanne's Geodude, Amaura and Nosepass, but the team only felt strong once one Pokémon carried it, and the Fire-only pool is thin.
@@ -64,13 +67,13 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (16)
 
-### fire-average-0-r2x54 (8 badges, playing)
+### fire-average-0-r2x54 (8 badges, done)
 - **1:48 DewfordTown_Gym**: The battle report and state show moves as names with type and PP, but the fight menu gives only numbers, so a player must remember which number is which move. Showing the move name and type next to each number in the battle menu would make choices clearer.
 - **3:47 LavaridgeTown_Gym_1F**: Start menu: the labels are small and the quest log is only reachable through the SELECT hint in the corner, which is easy to miss. Make QUESTS a visible entry in the START menu with a clear label, and show the current objective on the main menu.
 - **6:32 MossdeepCity_Gym**: The gym's puzzle-like map gives no hint which trainers are reachable from where you stand: the state line says "no way to them from this spot now", which is unclear. A short note on the map of which trainers are behind a barrier or switch would help.
 - **8:41 SootopolisCity_Gym_1F**: PokéNav > HOENN MAP FULL VIEW: the map is clear and the city names read well, but it has no marker for where the next objective is (Ever Grande, the legendary trials, the Gym leaders' vouching), and the Sootopolis label box covers part of the sea. Change: show a pulsing marker or a quest pin on the next destination, and let the label box sit at the edge away from the cursor.
 
-### fire-average-1-r2x54 (8 badges, playing)
+### fire-average-1-r2x54 (8 badges, done)
 - **1:42 RustboroCity_Gym**: I did not open the bag screen this time, so I have no picture to judge; the Badge screen text is fine. Nothing to change from this stretch.
 - **4:33 LavaridgeTown_Gym_1F**: Quest log (START, then SELECT): every quest carries a NEW tag and the header says "Open 7 / Done 0" even after four Badges, so it is unclear what is finished. The list is cramped and you must press DOWN for each entry to read its text. Change: mark finished quests with a tick and a Done style, drop NEW after it has been seen, and show the full description of the highlighted quest without extra presses.
 - **6:12 FortreeCity_Gym**: I haven't opened the PC box screen in this session, so I'm not filing a PC box screen note; the battle move-replacement prompt ("Should another move be forgotten...") was hard to use: it only says to press A on the move to forget, with DOWN to move the cursor and B to keep the old four, which is easy to misread. A clearer on-screen list with 'Keep old moves' as an explicit option would help.
@@ -86,9 +89,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:25 MossdeepCity_PokemonCenter_1F**: Pokémon summary, PROFILE page (START > POKéMON > Delphox > SUMMARY). The Trainer Memo text (Jolly nature, met at Lv19, Granite Cave) is in red on cream, and the Lv55 and the type pills are very small, so the level, nature and types are hard to read at a glance. The page also doesn't show the Pokémon's stats or its held item in one place. Change: a larger level and HP line at the top, nature and origin in dark text rather than red, and stats shown on this page rather than split across pages.
 - **9:29 SootopolisCity_Gym_1F**: Bag screen (TMs & HMs pocket): the pocket tabs are small unlabelled icons, so you have to guess which is which, and the TM list shows only "No041 Volt Switch" style names with the move's type and power only in tiny text under the list. Also the Start menu remembers its last cursor spot and the order (POKéDEX, POKéMON, BAG, POKéNAV, Aaa, SAVE, OPTION) is easy to misjump across, so a player presses the wrong item. A change: label each pocket tab with its name, show type and power as coloured chips beside each TM, and keep the Start menu cursor on the top item after each close.
 
-## Lost, and asked for help (17)
+## Lost, and asked for help (19)
 
-### fire-average-0-r2x54 (8 badges, playing)
+### fire-average-0-r2x54 (8 badges, done)
 - **7:39 Underwater_SootopolisCity**: Quest says find WALLACE in the CAVE OF ORIGIN, but no route from Sootopolis City reaches it; Sootopolis gym is shut and the underwater Sootopolis map is a dead end. Where is the Cave of Origin entrance?
 - **8:09 SootopolisCity**: In Sootopolis City the Gym door (31,32) sits on a shore across water; go can't route there and no Pokemon knows Surf. Which badge or step lets me Surf there (Juan's Rain Badge?) and is the gym reachable another way?
 - **9:00 Route134**: Route 134: where exactly is the dark patch in the sea to DIVE for the Sealed Chamber (Desert Ruins) item?
@@ -98,7 +101,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:55 RustboroCity_PokemonCenter_1F**: Gym leader's rematch says 'Take that to your mentor at the TOTEM DEN. Come back tomorrow for another!' — where is the Totem Den and what is the mentor? Victory Road needs 4 gym leaders vouching; I have 2.
 - **10:55 RustboroCity_PokemonCenter_1F**: The Rustboro Gym rematch told me to take the badge to my mentor at the TOTEM DEN, but I can't find a place called Totem Den. Where is the mentor, and which gyms do I rematch to open Victory Road?
 
-### fire-average-1-r2x54 (8 badges, playing)
+### fire-average-1-r2x54 (8 badges, done)
 - **7:33 Route134**: Next says CAPT. STERN needs me at the HARBOR in Slateport City, but Stern is not in the shipyard building, Route 109 or the Slateport streets I checked; where is he?
 - **10:31 Route111**: Desert Ruins door on Route 111 (directly above the player at 29,88) is blocked: moving up says something blocks the next step. Unclear what gates Regirock's Desert Ruins.
 - **10:52 Route105**: Island Cave on Route 105 door (9,20) won't open: steps up say something blocks; Desert Ruins on Route 111 also blocked. Quest says what opens the ruins is under the sea: DIVE on Route 134.
@@ -110,4 +113,6 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:51 Route120**: Route 120: the path to Scorched Slab (door at 19,23) seems walled off from the south; go loops. Which way to reach the Scorched Slab door?
 - **9:39 CaveOfOrigin_1F**: Cave of Origin in Sootopolis (Legends quest: one legendary rests there) — I see only a small dead-end cave with grunts on 1F and a maze on B1F, no legendary visible. Where exactly does it wait?
 - **10:08 Route134**: Route 134 dive spot: where is the dark patch in the sea to DIVE and open the Desert Ruins (Route 111)? The quest says DIVE on ROUTE 134 at the dark patch.
+- **10:44 Route105**: Where is the Regice Island Cave entrance on Route 105, and how do I reach it? Also the Desert Ruins door on Route 111 seems blocked.
+- **10:59 Route105**: Island Cave door on Route 105 at (9,20) is blocked when I walk up from (9,21); the quest log says legends 2 of 3 faced and Regice's cave is not reachable with no 'no way' message from go.
 
