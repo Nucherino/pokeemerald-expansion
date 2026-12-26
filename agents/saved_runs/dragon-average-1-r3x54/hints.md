@@ -1,0 +1,2 @@
+- [8:39, 7 badges, Underwater_SeafloorCavern] Underwater Seafloor Cavern on Route 128 is a small dead-end pocket with only the stolen submarine hull and no Team Aqua in sight; the quest log says Team Aqua went under the sea, so where do I go next?
+- [10:23, 8 badges, CaveOfOrigin_1F] Where are the three Hoenn legendaries the League wants faced (Victory Road gate), and what is the Cave of Origin step?
