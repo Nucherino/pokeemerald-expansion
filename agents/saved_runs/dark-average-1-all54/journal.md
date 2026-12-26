@@ -58,3 +58,9 @@
 - [6:52, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [6:52, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: THIEVUL:47 MURKROW:42 ZOROARK:44 MIGHTYENA:44 LIEPARD:44 THIEVUL:44.
 - [6:52, 6 badges, FortreeCity_Gym] BADGE 6 (Feather) from Winona, Fortree. Got TM92 Brave Bird. Team around L43-46: Thievul46, Zoroark43, Mightyena43, Liepard43, Thievul~46, Murkrow41. Murkrow fragile (Tropius Stomp/Air Slash). Next: Roxanne in Rustboro (Rock, Dark neutral) then Brawly/Wattson already done? check state.
+- [6:57, 6 badges, RustboroCity_Gym] [6:57, 6 badges, RustboroCity_Gym] Roxanne already beaten (Stone badge held). Healed at Rustboro PC. Party: Thievul47, Murkrow42, Zoroark44, Mightyena44, Liepard44, Thievul44. Next: Mossdeep (state says sea route blocked; check Mt Pyre / Route 122 story).
+- [7:32, 6 badges, Route118] (auto) Caught: CARVANHA:29. Party: LIEPARD:47 MURKROW:44 ZOROARK:46 MIGHTYENA:46 THIEVUL:47 THIEVUL:50.
+- [7:37, 6 badges, Route112_CableCarStation] [7:37, 6 badges, Route112_CableCarStation] Took over. Party: Thievul50, Murkrow44, Zoroark47, Mightyena46, Liepard47, Thievul47. Next: Team Magma on Jagged Pass (below Mt Chimney), then sea to Mossdeep.
+- [7:43, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:44, 6 badges, MagmaHideout_1F] (auto) Caught: ZWEILOUS:42. Party: LIEPARD:48 MURKROW:45 ZOROARK:47 MIGHTYENA:46 THIEVUL:48 THIEVUL:50.
+- [8:27, 6 badges, SlateportCity] [7:44 Took over at MagmaHideout_1F. Team: Thievul49-51, Murkrow45, Zoroark48, Mightyena48, Liepard48. Next: Capt Stern at Slateport harbor, then sea to Mossdeep.]

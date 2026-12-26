@@ -65,3 +65,5 @@
 - [6:44, 6 badges, Route122] (auto) Caught: QWILFISH_HISUI:41. Party: HOUNDOOM:41 LIEPARD:44 THIEVUL:45 MIGHTYENA:45 OBSTAGOON:43 MIGHTYENA:45.
 - [7:10, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [7:12, 6 badges, MagmaHideout_1F] (auto) Caught: STUNKY:33. Party: OBSTAGOON:45 LIEPARD:46 THIEVUL:46 MIGHTYENA:47 MIGHTYENA:46 HOUNDOOM:43.
+- [7:35, 6 badges, SlateportCity_Harbor] Beat Team Magma: Tabitha (Magma Hideout) and Maxie (Magma Hideout 4F, won on auto, Mightyena/Houndoom L45-48 fine). Archie fled from Slateport harbor (Capt Stern's submarine stolen). Next: Surf to Team Aqua cave in Lilycove cove, then Mossdeep. Team at L45-48, 6 badges.
+- [7:40, 6 badges, Route119] (auto) Caught: SNEASEL:42. Party: MIGHTYENA:48 LIEPARD:47 THIEVUL:48 OBSTAGOON:46 MIGHTYENA:48 HOUNDOOM:45.

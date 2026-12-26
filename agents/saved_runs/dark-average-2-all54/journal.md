@@ -56,3 +56,10 @@
 - [6:16, 6 badges, MagmaHideout_1F] Took over run at 6:16 (6 badges). Team: Thievul L49, Sableye L45, Mightyena L46, Obstagoon L43, Scrafty L45, Liepard L45. In MagmaHideout_1F. Next: Jagged Pass below Mt. Chimney (Team Magma), then sea to Mossdeep.
 - [6:17, 6 badges, MagmaHideout_1F] (auto) Caught: SPIRITOMB:42. Party: THIEVUL:50 SABLEYE:46 MIGHTYENA:46 OBSTAGOON:44 SCRAFTY:45 LIEPARD:45.
 - [6:18, 6 badges, MagmaHideout_1F] (auto) Caught: HOUNDOOM:42. Party: THIEVUL:50 SABLEYE:46 MIGHTYENA:46 OBSTAGOON:44 SCRAFTY:45 LIEPARD:45.
+- [7:02, 6 badges, MossdeepCity_PokemonCenter_1F] [~7:00, 6 badges, MossdeepCity PC] Team Aqua hideout cleared (Matt beaten at AquaHideout_B2F; Lilycove cove). Sea to Mossdeep open. Team: Thievul L52, Scrafty L48, Mightyena L49, Obstagoon L46, Sableye L48 (Foul Play replaced Power Gem), Liepard L49. Next: Mossdeep Gym (twins, Psychic) for badge 7.
+- [7:16, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: THIEVUL:53 SABLEYE:50 MIGHTYENA:50 OBSTAGOON:47 SCRAFTY:49 LIEPARD:51. Theirs: CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52.
+- [7:18, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:18, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: THIEVUL:53 SABLEYE:51 MIGHTYENA:51 OBSTAGOON:48 SCRAFTY:50 LIEPARD:53.
+- [7:20, 7 badges, MossdeepCity_PokemonCenter_1F] [7:20, 7 badges, MossdeepCity_PokemonCenter_1F] Badge 7 (Mind, Tate&Liza) won; team Thievul L53 (fainted once, healed), Liepard L52 learned Play Rough (replaced Scratch). Reviews filed (8/10). Next: check quest log, then head on toward Sootopolis/Victory Road.
+- [7:24, 7 badges, MossdeepCity_SpaceCenter_2F] [7:24, 7 badges, MossdeepCity_SpaceCenter_2F] Took over run. Team: Thievul L54, Sableye L51, Mightyena L51, Obstagoon L49, Scrafty L50, Liepard L53. Team Magma raiding Space Center; Steven upstairs, join vs Maxie. Next: Sootopolis / Victory Road.
+- [7:32, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

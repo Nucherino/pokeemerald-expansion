@@ -2,3 +2,5 @@
 - [1:34, 1 badges, Route104_MrBrineysHouse] Devon Goods delivered to Mr Stone in Rustboro; next the sailor who goes to Dewford Town. Mr Briney's house on Route 104 is empty and May said Briney headed to his cottage by the sea; where is the sailor/boat to Dewford?
 - [2:25, 2 badges, SlateportCity_SternsShipyard_2F] Dock sent me to find CAPT. STERN to deliver DEVON GOODS; he is not in Stern's Shipyard 1F or 2F and the Slateport City map shows no Stern. Where is Captain Stern?
 - [3:49, 3 badges, Route112] Route 112: how do I get from Route 112 to Lavaridge Town (west side ledges block, go says Magma grunts and Maxie gate on Mt Chimney / Jagged Pass)?
+- [7:19, 6 badges, LilycoveCity] Route 124 to Mossdeep is blocked by a Team Aqua Wailmer at Lilycove (message: come back after Team Aqua's hideout). Where is the Team Aqua hideout / what story step opens the sea route?
+- [7:42, 6 badges, MtChimney] Next step says Team Magma hides on Jagged Pass below Mt. Chimney, but I see no Magma grunts there; where exactly do I find them to continue to Mossdeep?
