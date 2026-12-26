@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Open (56)
+## Open (57)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -13,6 +13,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-010](BAL-010-gym-8-juan-is-easier-than-its-target-mos.md) | balance | Gym 8, Juan, is easier than its target, most for bad matchups | 74 | normal | **yes** |
 | [BAL-014](BAL-014-some-types-are-much-harder-than-others-a.md) | balance | Some types are much harder than others at single early Gyms | 54 | normal | **yes** |
 | [BAL-015](BAL-015-several-types-feel-thin-or-weak-early-fe.md) | balance | Several types feel thin or weak early: few catches and few moves of their type | 54 | normal | **yes** |
+| [TLS-063](TLS-063-the-players-cannot-mega-evolve-no-tool-g.md) | tools | The players cannot Mega Evolve: no tool gives a Mega Stone to hold or picks Mega in battle | 51 | normal |  |
 | [TLS-057](TLS-057-catch-throws-balls-at-a-wild-pok-mon-sti.md) | tools | `catch` throws Balls at a wild Pokémon still over half HP instead of stopping first | 48 | small |  |
 | [BAL-006](BAL-006-roxanne-and-brawly-one-level-lower.md) | balance | Roxanne and Brawly one level lower | 46 | small | **yes** |
 | [TXT-012](TXT-012-lost-boss-fights-give-no-hint-what-to-br.md) | text | Lost boss fights give no hint what to bring | 46 | normal | **yes** |
