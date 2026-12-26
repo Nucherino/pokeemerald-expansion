@@ -125,3 +125,25 @@
 - [11:26, 8 badges, MossdeepCity_PokemonCenter_1F] [11:25] Beat TATE&LIZA rematch (double; Claydol/Xatu, Lunatone/Gardevoir, Grumpig, Solrock). Leaders vouched 4 of 4 -> Next: Victory Road in Ever Grande City, then League. Emolga got low; spread moves (Discharge/Bug Buzz) worked well.
 - [11:35, 8 badges, EverGrandeCity_PokemonCenter_1F] [11:35] Got through Victory Road (Albert at surf route, Wally VR boss auto-won). Healed at Ever Grande PC. Next: Pokemon League Elite Four. Team: Amp L61, Volbeat L70, Galvantula L66, Pikachu L62, Manectric L60, Emolga L66.
 - [11:39, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:12, 8 badges, EverGrandeCity_PokemonLeague_1F] [11:40] Ever Grande Pokemon League hall: healed, bought 6 Revive, 6 Max Potion, 3 Full Restore. Next: Elite Four (go through door in hall). Team: Amp L63, Volbeat L74, Pikachu L64, Emolga L70, Galvantula L70, Manectric L64.
+- [12:12, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: AMPHAROS:63 VOLBEAT:74 PIKACHU:64 EMOLGA:70 GALVANTULA:70 MANECTRIC:64. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:15, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:16, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: AMPHAROS:63 VOLBEAT:75 PIKACHU:65 EMOLGA:71 GALVANTULA:71 MANECTRIC:64. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:20, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:20, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: AMPHAROS:63 VOLBEAT:76 PIKACHU:65 EMOLGA:71 GALVANTULA:72 MANECTRIC:64. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [12:24, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71. Party: AMPHAROS:63 VOLBEAT:76 PIKACHU:65 EMOLGA:72 GALVANTULA:72 MANECTRIC:64.
+- [12:26, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: MANECTRIC:64 VOLBEAT:76 PIKACHU:65 EMOLGA:72 GALVANTULA:72 AMPHAROS:63. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:30, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:31, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: MANECTRIC:64 VOLBEAT:77 PIKACHU:65 EMOLGA:73 GALVANTULA:72 AMPHAROS:63. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:35, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:36, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: MANECTRIC:64 VOLBEAT:78 PIKACHU:66 EMOLGA:73 GALVANTULA:73 AMPHAROS:64. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [12:39, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: MANECTRIC:65 VOLBEAT:78 PIKACHU:66 EMOLGA:74 GALVANTULA:73 AMPHAROS:64. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE_MEGA:71.
+- [12:39, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:39, 8 badges, EverGrandeCity_GlaciasRoom] [Ever Grande, GlaciasRoom] Beat GLACIA (3 of 4 Elite beaten). Team healed. Next: Drake, then Champion Wallace/Steven. Volbeat L78 carried.
+- [12:39, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: MANECTRIC:66 VOLBEAT:79 PIKACHU:66 EMOLGA:74 GALVANTULA:73 AMPHAROS:64. Theirs: DRAMPA:60 APPLETUN:60 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67.
+- [12:44, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:44, 8 badges, EverGrandeCity_DrakesRoom] [Ever Grande, DrakesRoom] Beat DRAKE (4 of 4 Elite beaten). Team healed. Next: WALLACE the Champion (go to 'WALLACE'). Auto battles so far win easily.
+- [12:44, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: MANECTRIC:66 VOLBEAT:79 PIKACHU:67 EMOLGA:74 GALVANTULA:74 AMPHAROS:65. Theirs: WAILORD:67 TENTACRUEL:67 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73.
+- [12:48, 8 badges, EverGrandeCity_HallOfFame] [Ever Grande, HallOfFame] HALL OF FAME reached at 12:49 play time. Champion Wallace beaten (Wailord, Tentacruel, Ludicolo, Whiscash, Milotic, Gyarados) on auto in 19 turns. All 8 badges, team Manectric/Volbeat L80/Pikachu/Emolga/Galvantula/Ampharos. Remaining: optional rematches only.
+- [12:48, 8 badges, EverGrandeCity_HallOfFame] Takeover at EverGrandeCity_HallOfFame: Hall of Fame already reached (play time 12:51), 8 badges, Champion. Team: Manectric L66, Volbeat L80, Pikachu L67, Emolga L75, Galvantula L74, Ampharos L65. Story goal is done; remaining options are optional rematches (Wally, Gym Leaders) and the review/ui reports.
+- [12:49, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached at 12:49 play time, 8 badges, champion. Credits rolled; the save reloads at Brendan's house 2F in Littleroot (normal after the ending). Final review filed (8/10). Late game was too easy for auto battles.

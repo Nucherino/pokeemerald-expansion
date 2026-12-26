@@ -22,11 +22,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN rematch | 2 | 1 | 1.0 | 6.0 | 0.0 |
 | BRAWLY rematch | 2 | 2 | 1.0 | 8.0 | 0.0 |
 | TATE_AND_LIZA rematch | 2 | 2 | 1.0 | 7.5 | 4.5 |
-| SIDNEY | 2 | 2 | 2.0 | 6.0 | 9.0 |
-| PHOEBE | 2 | 2 | 2.0 | 6.0 | 0.0 |
-| GLACIA | 2 | 1 | 2.0 | 3.0 | 0.0 |
+| SIDNEY | 3 | 3 | 1.7 | 6.0 | 14.3 |
+| PHOEBE | 3 | 3 | 1.7 | 6.0 | 0.0 |
+| GLACIA | 3 | 2 | 1.7 | 5.0 | 0.0 |
+| DRAKE | 3 | 2 | 1.3 | 9.7 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 4.3 | 0.0 |
 | JUAN rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
-| DRAKE | 1 | 0 | - | - | - |
 
 ## electric-average-0-r2x54
 
@@ -108,6 +109,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **PHOEBE, try 2: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
   - MANECTRIC:64 VOLBEAT:77 PIKACHU:65 EMOLGA:73 GALVANTULA:72 AMPHAROS:63
   - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: won** (+7 above; before: 0 wild, 0 trainers, 3 min)
+  - MANECTRIC:65 VOLBEAT:78 PIKACHU:66 EMOLGA:74 GALVANTULA:73 AMPHAROS:64
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE_MEGA:71
+- **DRAKE, try 1: won** (+12 above; before: 0 wild, 0 trainers, 0 min)
+  - MANECTRIC:66 VOLBEAT:79 PIKACHU:66 EMOLGA:74 GALVANTULA:73 AMPHAROS:64
+  - against DRAMPA:60 APPLETUN:60 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67
+- **WALLACE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - MANECTRIC:66 VOLBEAT:79 PIKACHU:67 EMOLGA:74 GALVANTULA:74 AMPHAROS:65
+  - against WAILORD:67 TENTACRUEL:67 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73
 
 ## electric-average-1-r2x54
 
@@ -162,6 +172,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
   - ZEBSTRIKA:56 DEDENNE:59 BOLTUND:63 AMPHAROS:58 LUXRAY:65 EELEKTROSS:58
   - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **SIDNEY, try 1: won** (+6 above; before: 25 wild, 28 trainers, 114 min)
+  - LUXRAY:74 ZEBSTRIKA:65 BOLTUND:72 DEDENNE:68 AMPHAROS:65 EELEKTROSS:65
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - LUXRAY:75 ZEBSTRIKA:65 BOLTUND:72 DEDENNE:68 AMPHAROS:66 EELEKTROSS:65
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+5 above; before: 0 wild, 0 trainers, 1 min)
+  - LUXRAY:76 ZEBSTRIKA:66 BOLTUND:73 DEDENNE:69 AMPHAROS:67 EELEKTROSS:66
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - LUXRAY:76 ZEBSTRIKA:67 BOLTUND:74 DEDENNE:69 AMPHAROS:67 EELEKTROSS:66
+  - against DRAMPA:60 APPLETUN:60 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67
+- **WALLACE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - LUXRAY:78 ZEBSTRIKA:68 BOLTUND:75 DEDENNE:70 AMPHAROS:68 EELEKTROSS:67
+  - against WAILORD:67 TENTACRUEL:67 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73
 
 ## electric-average-2-r2x54
 
@@ -237,3 +262,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **GLACIA, try 2: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
   - BOLTUND:74 AMPHAROS:72 RAIKOU:63 KILOWATTREL:69 EELEKTROSS:65 GALVANTULA:71
   - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 2: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - BOLTUND:75 AMPHAROS:72 RAIKOU:64 KILOWATTREL:70 EELEKTROSS:66 GALVANTULA:72
+  - against DRAMPA:60 APPLETUN:60 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67
+- **WALLACE, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - BOLTUND:75 AMPHAROS:73 RAIKOU:64 KILOWATTREL:70 EELEKTROSS:66 GALVANTULA:72
+  - against WAILORD:67 TENTACRUEL:67 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73
