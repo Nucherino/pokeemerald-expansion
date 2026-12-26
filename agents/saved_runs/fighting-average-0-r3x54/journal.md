@@ -67,3 +67,8 @@
 - [8:35, 8 badges, SootopolisCity_Gym_1F] [8:35, 8 badges, SootopolisCity_Gym_1F] Juan beaten turn-by-turn (Lucario Close Combat). Rain Badge + TM95 Hydro Pump. Victory Road now needs 3 legendaries faced + 4 gym leaders rematched (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan). Checking LEGENDS quest entry next.
 - [8:40, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ZAPDOS_GALAR:50. Party: LUCARIO:62 HARIYAMA:55 MACHAMP:56 CRABRAWLER:57 SCRAFTY:57 PANGORO:53.
 - [8:40, 8 badges, CaveOfOrigin_B1F] [8:45, 8 badges, CaveOfOrigin_B1F] Legend 1 faced: ZAPDOS_GALAR (Master Ball caught, in PC box1). Remaining legends per quest log: Desert Ruins (Route 111), Island Cave (Route 105), Ancient Tomb (Route 120), storm caves (Route 119 Weather Institute tells where), sealed ruins under sea (Dive Route 134). Need 3 total + 4 gym leader rematches for Victory Road.
+- [9:17, 8 badges, DewfordTown_PokemonCenter_1F] [Dewford, 8 badges] Resumed. Legends faced 2 of 6, need 3. Plan: Island Cave (Route 105, Regice) first, then Desert Ruins (Route 111), Ancient Tomb (Route 120). Party L62-ish Lucario etc. Overwrote save at Dewford PokeCenter.
+- [9:18, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: SCRAFTY:58 HARIYAMA:57 MACHAMP:58 PANGORO:55 CRABRAWLER:59 LUCARIO:64. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:20, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:23, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: LUCARIO:65 HARIYAMA:58 MACHAMP:59 PANGORO:56 CRABRAWLER:60 SCRAFTY:58. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:28, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.

@@ -90,3 +90,26 @@
 - [8:55, 8 badges, CaveOfOrigin_1F] (auto) Caught: RIOLU:53. Party: MACHAMP:58 PRIMEAPE:58 HITMONLEE:56 MACHAMP:56 CONKELDURR:58 ELECTIVIRE:49.
 - [8:58, 8 badges, CaveOfOrigin_B1F] [8:58, 8 badges, CaveOfOrigin_B1F] Legend 1 of 3 faced: wild Zapdos Galar L50 (Fighting/Flying) in Cave of Origin B1F, Machamp Poison Jab KO'd it in one call. Next legends: Regirock (Desert Ruins, Route 111), Regice (Island Cave, Route 105), Registeel (Ancient Tomb, Route 120). Then 4 gym leader rematches for Victory Road.
 - [9:15, 8 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to GRUNT_SPOT_8: TENTACRUEL:53 MUK:53 PELIPPER:53 HUNTAIL:54. Party: RIOLU:54 PRIMEAPE:60 HITMONLEE:57 MACHAMP:58 CONKELDURR:59 MACHAMP:59.
+- [9:16, 8 badges, SootopolisCity_PokemonCenter_1F] [9:17, 8 badges, SootopolisCity_PokemonCenter] Healed. Lost to a grunt spot earlier (Tentacruel/Muk/Pelipper/Huntail). Plan: 2 more legends (Regirock Desert Ruins Route 111, Regice Island Cave Route 105, Registeel Ancient Tomb Route 120), then 4 leader rematches for Victory Road. Warning: pressing A on the start menu opened OPTION by mistake; use B to back out.
+- [9:45, 8 badges, TerraCave_End] (auto) Caught: TERRAKION:54. Party: MACHAMP:60 PRIMEAPE:63 HITMONLEE:60 RIOLU:56 CONKELDURR:61 MACHAMP:61.
+- [9:46, 8 badges, TerraCave_End] Beat Maxie at Terra Cave (end). Caught TERRAKION (Master Ball, in PC box1). Legends faced 3 -> enough. Next: rematch 4 gym leaders (Wattson Mauville, Roxanne, Brawly, Flannery, Norman, Winona, Tate&Liza, Juan) to open Victory Road. No Poke Balls left: buy at Mauville Mart. Party full; swap Terrakion in for a Machamp at a Pokemon Center via pc.
+- [9:53, 8 badges, NewMauville_Inside] (auto) Caught: SCRAFTY:59. Party: PRIMEAPE:64 HITMONLEE:60 RIOLU:56 CONKELDURR:61 MACHAMP:61 TERRAKION:54.
+- [9:55, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: PRIMEAPE:64 HITMONLEE:61 RIOLU:56 CONKELDURR:61 MACHAMP:61 TERRAKION:54. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:58, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:58, 8 badges, MauvilleCity_PokemonCenter_1F] Rematch 1/4: Wattson (Mauville) beaten. Primeape and Terrakion fainted in that fight, healed at Mauville center. Next: Roxanne (Rustboro), Brawly, Flannery, Norman, Winona, Tate&Liza, Juan.
+- [9:59, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: PRIMEAPE:64 HITMONLEE:61 RIOLU:57 CONKELDURR:62 MACHAMP:62 TERRAKION:54. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:02, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:03, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: PRIMEAPE:64 HITMONLEE:61 RIOLU:58 CONKELDURR:63 MACHAMP:63 TERRAKION:54. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [10:06, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [10:07, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: PRIMEAPE:65 HITMONLEE:62 RIOLU:58 CONKELDURR:63 MACHAMP:64 TERRAKION:55. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:10, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:11, 8 badges, LavaridgeTown_PokemonCenter_1F] Rematches beaten: Wattson, Roxanne, Brawly, Flannery (4 of 8 leaders). Next: Norman (Petalburg), Winona, Tate&Liza, Juan. Then Victory Road. Team healed each time at Pokémon Centers.
+- [10:12, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: PRIMEAPE:65 HITMONLEE:63 RIOLU:59 CONKELDURR:64 MACHAMP:64 TERRAKION:55. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:13, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:15, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: PRIMEAPE:66 HITMONLEE:63 RIOLU:60 CONKELDURR:64 MACHAMP:65 TERRAKION:56. Theirs: JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:18, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [10:21, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: PRIMEAPE:67 HITMONLEE:64 RIOLU:60 CONKELDURR:65 MACHAMP:65 TERRAKION:56. Theirs: CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [10:23, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [10:25, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: PRIMEAPE:67 HITMONLEE:65 RIOLU:61 CONKELDURR:65 MACHAMP:66 TERRAKION:57. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [10:27, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [10:29, 8 badges, SootopolisCity_Mart] All 8 gym leader rematches done (Wattson, Roxanne, Brawly, Flannery, Norman, Winona, Tate&Liza, Juan). Bought 6 Revive, 6 Hyper Potion, 5 Ultra Ball at Sootopolis Mart. Next: Victory Road -> Ever Grande -> League. Party: PRIMEAPE L68, HITMONLEE L66, RIOLU L61, CONKELDURR L66, MACHAMP L66, TERRAKION L58.
