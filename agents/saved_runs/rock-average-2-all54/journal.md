@@ -86,3 +86,20 @@
 - [10:48, 8 badges, LavaridgeTown_PokemonCenter_1F] Lost rematch vs Roxanne (Gigalith, Archeops, Omastar, Kabutops, Aerodactyl, Probopass) on auto: our all-Rock team resists her Rock team. Retrying with manual battle, using Fire (Coalossal Incinerate) / Ground (Golem Earthquake, Klawf High Horsepower) moves. Flannery and Wattson rematches won.
 - [10:51, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: KLAWF:65 COALOSSAL:63 ROGGENROLA:65 GOLEM:64 STONJOURNER:61 RAMPARDOS:71. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
 - [10:55, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:57, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: KLAWF:65 COALOSSAL:64 ROGGENROLA:65 GOLEM:64 STONJOURNER:62 RAMPARDOS:72. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:59, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [11:00, 8 badges, PetalburgCity_Gym] [Petalburg Gym] Rematch vs Norman won on auto (4th gym rematch: Wattson, Flannery, Roxanne, Norman). Healed in Rustboro before. Next: Victory Road.
+- [11:17, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:46, 8 badges, EverGrandeCity_PokemonLeague_1F] [EverGrandeCity 11:45] Victory Road cleared (Wally, trainers). Rival MAY at Ever Grande beaten (blocks the League path). Bought 5 Revive + 5 Hyper Potion in Mossdeep Mart. Healed at Ever Grande PC. Next: Pokemon League (Elite Four + Champion).
+- [11:46, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: COALOSSAL:67 ROGGENROLA:70 GOLEM:69 RAMPARDOS:78 KLAWF:71 STONJOURNER:65. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:49, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:50, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: COALOSSAL:67 ROGGENROLA:70 GOLEM:70 RAMPARDOS:78 KLAWF:72 STONJOURNER:66. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:53, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:54, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: COALOSSAL:68 ROGGENROLA:71 GOLEM:70 RAMPARDOS:79 KLAWF:72 STONJOURNER:66. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [11:56, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:56, 8 badges, EverGrandeCity_GlaciasRoom] [11:56, 8 badges, EverGrandeCity_GlaciasRoom] Beat GLACIA on auto (Dewgong/Froslass/Cloyster/Walrein/Lapras/Glalie) in 9 turns, no losses. Elite Four 3 of 4. Next: DRAKE, then CHAMPION (Steven).
+- [11:57, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: COALOSSAL:68 ROGGENROLA:72 GOLEM:71 RAMPARDOS:79 KLAWF:73 STONJOURNER:67. Theirs: SHELGON:67 ALTARIA:67 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [12:00, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:00, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: COALOSSAL:69 ROGGENROLA:72 GOLEM:71 RAMPARDOS:80 KLAWF:73 STONJOURNER:67. Theirs: GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [12:05, 8 badges, EverGrandeCity_HallOfFame] [12:06, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached. Beat Glacia, Drake, and Champion Wallace on auto (Wallace: Gorebyss/Relicanth/Ludicolo/Seaking/Milotic/Gyarados, 18 turns). Whole Elite Four run had no losses with the all-Rock team (Coalossal/Roggenrola/Golem/Rampardos/Klawf/Stonjourner). Credits now playing.
+- [12:05, 8 badges, LittlerootTown_BrendansHouse_2F] [12:05, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached on the all-Rock team (Glacia, Drake, Wallace beaten on auto). Save reloads in Littleroot. Credits and Hall of Fame worked; a move-learn prompt appeared after the credits and was left unanswered.

@@ -3,3 +3,6 @@
 - [6:52, 6 badges, LilycoveCity] Team Aqua's Wailmer blocks the sea route to Mossdeep at Lilycove cove; I can't find how to get past it or where Team Aqua's cave is.
 - [7:51, 7 badges, Underwater_SeafloorCavern] In Seafloor Cavern there is only a submarine (object sprites of Brendan) and no visible way forward; how do I reach Team Aqua / Archie after Dive?
 - [7:55, 7 badges, SeafloorCavern_Room6] Inside Seafloor Cavern (Team Aqua) on the Room6 and Room7 water areas: no route found by go; where does the story go next after the Dive?
+- [10:01, 7 badges, SootopolisCity_PokemonCenter_1F] Juan's Sootopolis Gym (31,32 door) is across water from the city; go says no way on foot or by Surf, and the city loops back. Which badge or item lets us reach it, or what story step is missing (Maxie/Archie in Sootopolis)?
+- [10:06, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokemon faced and 4 gym leaders rebattled. Where are the legendaries (Legends faced 0 of 3) and which 4 leaders should I rematch first?
+- [10:19, 8 badges, Route127] Victory Road requires facing 3 legendary Pokémon and rematching 4 Gym Leaders, but the quest log only says 1 of 3 legends faced and doesn't name which legends or where they are.
