@@ -1,10 +1,10 @@
-# Agent reports, Dec 26 07:07
+# Agent reports, Dec 26 07:22
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (1)
 
-### bug-average-2-r2x54 (8 badges, playing)
+### bug-average-2-r2x54 (8 badges, done)
 - **10:11 VictoryRoad_B1F**: On VictoryRoad_B1F, a wild Scolipede (Bug/Poison) battle was on screen; catch(ball=NET_BALL) with no pokemon name returned "LAIRON Lv41: caught" (a different, non-Bug wild Pokemon) instead of the Scolipede in the battle. It went to the PC. Expected the Scolipede to be the target.
 
 ## Issues (5)
@@ -17,12 +17,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:19 RustboroCity_Mart**: Rival MAY's Corvisquire (L19, Flying) with Pluck one-shot every Bug/Psychic Butterfree (42-44 HP at L14-15) and Surskit, Grubbin too, before they could act; Pluck is super effective on Bug, so a Bug-monotype team at L13-15 is wiped by one Pokemon with no counter. Felt unfair with no visible warning, and a Gust/Struggle Bug team can't outdamage it in time.
 - **7:33 MauvilleCity_PokemonCenter_1F**: Armaldo guardian (Rock/Bug, L53) beat a team of Bug/Psychic Butterfree L51-55, Charjabug and Masquerain in 10 turns on auto. Bug moves are resisted by its Bug half and Psychic/Flying/Grass are only neutral, so the all-Bug team has almost no super-effective hit; only Water (Masquerain Bubble Beam) is 2x. Trying again with Masquerain leading and fighting turn by turn.
 
-### bug-average-2-r2x54 (8 badges, playing)
+### bug-average-2-r2x54 (8 badges, done)
 - **7:30 MossdeepCity**: Guardian Armaldo (Mossdeep, trial 3, Lv52, rain) one-shots or nearly one-shots a 150 HP Pokemon: X-Scissor took 135 HP from a Volcarona even though Bug is resisted by Bug/Fire, and Ninjask (150 HP) and Masquerain (150 HP) each fainted in one turn. Pinsir guardian on Route 119 did the same to Butterfree. Their damage looks far above their level, so the trials feel like an instant-loss unless you catch them.
 
 ## Ideas (0)
 
-## Reviews (18)
+## Reviews (20)
 
 ### bug-average-0-r2x54 (8 badges, playing)
 - **0:53 RustboroCity_Gym**: 6/10. Getting the Stone Badge was satisfying, and catching Bug types on Routes 102 and 104 and Petalburg Woods gave a real sense of building a team around the type. The Josh fight in Rustboro was a hard wall at level 8-14 with no clear hint that I needed to grind first, so I lost twice and had to train on Route 104 before I could move on. The team looks good and the Bug/Flying and Bug/Poison lines feel distinct, but Gust and Poison Sting carry most fights and the Gym Leader's Rock types were won mainly by out-levelling them. Roxanne's team was weaker than I feared, and the gym felt fair once the team was at level 16-17.
@@ -40,13 +40,15 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:41 FortreeCity_Gym**: 8/10 Feather Badge run: a Bug/Psychic team with Psychic and Flying coverage felt powerful, though Winona's Flying team resists our Bug moves, so Psychic and Air Slash carried the 18-turn fight. Routes 119 and 120 have many trainers in a row, which makes the walk long but the story beats (Weather Institute, Steven's Devon Scope gate) were clear. The Fortree gate was unclear until the quest log named Steven. The Norman loss at L34 felt fair, and retrying after levelling was satisfying.
 - **8:04 SootopolisCity_Gym_1F**: 8/10 (Badge 8 with the Monotype bug team, mid-late game). Bug monotype is fun: Butterfree, Masquerain, Pinsir, Vespiquen and Orbeetle all carry the story, and Juan's Lanturn/Kingdra team fell to them on auto with only two fainting. The story beats (Team Magma/Aqua, Maxie and Archie, Wallace's quiz and gift, Genesect appearing at the Sky Pillar) keep the pace moving. Downsides: the Sky Pillar top gives no clear next step after Genesect fled, and the quest log text lagged behind the actual events. Juan's Gym door logic (opening after Kyogre/Groudon are calmed) was clear, and the final rematch requirement for the League is a good hook.
 
-### bug-average-2-r2x54 (8 badges, playing)
+### bug-average-2-r2x54 (8 badges, done)
 - **1:32 RustboroCity_Gym**: 6/10. The first Badge came after a long grind: Petalburg Woods wild Pokémon gave slow XP, and Roxanne's Geodude/Amaura/Nosepass were a real wall until I found Nincada for Mud Shot and leveled up to around L17-18. Bug-only rules make the team feel distinct (Butterfree, Dustox, Larvesta, Surskit all look good and have fun moves like Psybeam and Gust), and Nincada's Ground coverage was the key against rock. Against Roxanne the Rock Throw hits were brutal (Surskit fainted in one turn, Larvesta in a turn to Nosepass), so bosses felt strong, and I had to rely on switching and the Exp. Share to keep up. The Exp. Share and healing spots kept the pace manageable, but levelling by hand in the woods was dull.
 - **1:53 DewfordTown_Gym**: 8/10: The Brawly fight was fair with a bug team; Psybeam and Gust are strong vs Fighting, and the Gym trainers were quick to clear. The early Roxanne loss felt harsh but taught a clear lesson about rock types. Pokémon Center detours and healing are smooth.
 - **2:31 MauvilleCity_Gym**: 6/10 after the Dynamo Badge. Bug-only team is fun to build (Butterfree, Dustox, Masquerain and Ninjask all feel distinct), and the route from Rustboro to Mauville gives a nice spread of gyms. Wattson's team fell to Butterfree and Masquerain, but Dustox kept fainting in every gym and ran out of HP fast, so the bosses felt manageable only because I could heal between trainers. Mauville's gym trainers (Ben, Shawn, Kirk) hit hard enough that the bug types needed a Pokémon Center trip mid-gym, which was a little tedious.
 - **3:34 LavaridgeTown_Gym_1F**: 8/10 for the run so far: the all-Bug monotype makes each route feel like a deliberate build, and Dustox, Ninjask and the Butterfree did real work, with Solrock at Meteor Falls and Maxie's Mightyena going down easily. Gym leaders are fair, but Flannery's team (Magby, Slugma, Torkoal, Camerupt) and the gym trainers before her drained the whole party, so the gym feels longer than the reward. Bug moves are weak against Fire and Rock, which makes the team rely on Ground or Flying answers. Healing sends you to the nearest Center by flight, which is handy but can send you far from the fight you wanted to return to.
 - **4:04 PetalburgCity_WallysHouse**: 6/10 for the Balance Badge (Norman): the fight was a real wall at level 29-33 (Slaking L34 and the Normal-type team) and only came down after grinding to L35-37 on Route 104, which felt like a detour rather than a choice. A monotype Bug team gets few good hits on Normal foes, so Bug Buzz/Air Slash and the Flying types carry it, and a Fighting or Ghost option would help. The route from Lavaridge to Petalburg was fun, with good Gym variety (Wattson, Flannery) and the Meteor Falls and Fiery Path encounters felt rewarding. The post-Gym story beat with Wally's father and the HM Surf reward was a nice touch.
 - **7:51 SootopolisCity_Gym_1F**: 6/10. Bug-type monotype is a fun, distinctive challenge, and the Sky Pillar guardian trials and the Sootopolis Juan battle felt like proper set pieces. Juan's gym was won with auto but most of the team fainted, so the level gap felt tight for Badge 8 and needed more grinding than I expected. The Maxie/Archie/Wallace story beats were clear. The Cave of Origin and Sky Pillar sequences felt a little long with many back-and-forth trips.
+- **10:44 EverGrandeCity_HallOfFame**: 8/10. The all-Bug monotype challenge is fun and the Gym rematch loop with Flannery was tense and rewarding; a Volcarona alone clinching it felt earned. The Elite Four was winnable with a six-Pokémon bug team at about level 65 once a Revive stock was bought, and the healing hall before the door made the run flow. Weaker spots: the Dark-type Sidney and Ghost-type Phoebe mean Psychic moves (Butterfree's Psybeam) are dead, so the team leans on Bug and Flying moves, which felt a little thin. Victory Road's boulder puzzle was clear enough once solved, and the Champion fight was a satisfying finale.
+- **10:45 LittlerootTown_BrendansHouse_2F**: 8/10. Best: the all-Bug monotype idea holds up across the whole game, and the Flannery rematch and the Elite Four gauntlet with a healing hall before the door made the climax feel earned. Worst: Sidney (Dark) and Phoebe (Ghost) blunt Psychic moves, so the team leaned on Bug and Flying moves and felt a little narrow. Against the Elite Four and Champion, a six-Pokémon team around level 65 to 70 with Revives and Full Restores was strong enough, and the Champion fight was a good finale.
 
 ## Screens and menus (9)
 
@@ -60,7 +62,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:39 DewfordTown_Gym**: Gym badge screen: after a win, the TM is put away with a long text chain and the Knuckle Badge explanation is shown in one block that runs on with no clear skip. Could show the TM and badge as separate cards with an OK button. Minor.
 - **3:16 LavaridgeTown_PokemonCenter_1F**: BAG screen: the pocket tabs are tiny unlabeled icons across the top (only the current pocket's name shows, e.g. "POKé BALLS"), so you must press LEFT/RIGHT and guess which pocket is which. Pocket names would be clearer, or a label under each tab, and the item list could show a short description of the selected item beside the list. A modern look would be a card per pocket with its name written out.
 
-### bug-average-2-r2x54 (8 badges, playing)
+### bug-average-2-r2x54 (8 badges, done)
 - **1:32 RustboroCity_Gym**: Start menu (START): the trainer card entry is labelled with the player's name ("Aaa") between BAG and SAVE, so it is hard to find and looks like a menu item for someone else. Change: label it "TRAINER" or "TRAINER CARD". The trainer card itself is clear and good: dark text on white, badges shown in boxes, and the ID, money, Pokédex and time all easy to read.
 - **3:34 LavaridgeTown_Gym_1F**: The battle report after a healing trip does not say which Center was used, so the 'healed ... You flew there' line is easy to miss; a line naming the town and the cost of the flight would help.
 - **4:04 PetalburgCity_WallysHouse**: The Pokémon party/PC swap is hard to see: from the Pokémon Center PC, you can't tell at a glance which party member will be sent to the PC. Showing levels and types next to each name in the swap list would make team building quicker.
@@ -84,7 +86,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:39 Route133**: Where is the dark patch in the sea to DIVE on Route 134 (quest Legends: sealed ruins opened under the sea), I cannot find it on the map.
 - **8:45 MauvilleCity_BikeShop**: Legend 2 of 3 for Victory Road: where does the second legendary wait? Notes say Route 115 above a muddy slope (drought cave); the quest log LEGENDS entry says where they wait.
 
-### bug-average-2-r2x54 (8 badges, playing)
+### bug-average-2-r2x54 (8 badges, done)
 - **0:11 PetalburgCity_Gym**: Petalburg Gym leader Norman is ahead; I have Larvesta L8 and Caterpie L4 and need to know whether to train before challenging him.
 - **0:48 RustboroCity_PokemonCenter_1F**: Monotype Bug run: Roxanne (Rock) beat my Bug team; which Bug-type Pokemon or Ground/Water move do I need to get before the Rustboro Gym rematch?
 - **1:37 Route116**: Route 116 chase of the thief who stole Devon's goods (Team Aqua): which way east is blocked on Route 116 from Rustboro side, and is there a tree to cut?

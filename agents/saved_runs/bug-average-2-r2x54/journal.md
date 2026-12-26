@@ -93,3 +93,21 @@
 - [9:08, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 2. Party: MASQUERAIN:61 VOLCARONA:57 BUTTERFREE:60 BUTTERFREE:61 DUSTOX:59 NINJASK:61. Theirs: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
 - [9:09, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
 - [9:10, 8 badges, LavaridgeTown_PokemonCenter_1F] [9:10] Won Flannery rematch (2nd try) with Volcarona alone after the team was wiped (Hyper Potion + Full Restore on Volcarona). Gym leader vouch count now 4 -> take to mentor at TOTEM DEN. Leaders rematched: Brawly, Roxanne, Wattson, Flannery. Still: Norman, Winona, Tate&Liza, Juan (per Next). Legends 2 of 3.
+- [9:42, 8 badges, EverGrandeCity] [Took over] Healed at Fallarbor, flew to Ever Grande City. Party L59-63 all healthy. Next: Victory Road then League. Buy REVIVES at League hall before entering.
+- [9:50, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:52, 8 badges, VictoryRoad_B1F] (auto) Caught: ARIADOS:61. Party: DUSTOX:62 VOLCARONA:61 BUTTERFREE:64 NINJASK:66 BUTTERFREE:64 MASQUERAIN:64.
+- [9:55, 8 badges, VictoryRoad_B1F] (auto) Caught: SHUCKLE:61. Party: DUSTOX:63 VOLCARONA:61 BUTTERFREE:64 NINJASK:66 BUTTERFREE:64 MASQUERAIN:64.
+- [10:11, 8 badges, VictoryRoad_B1F] (auto) Caught: LAIRON:41. Party: DUSTOX:65 VOLCARONA:64 NINJASK:68 MASQUERAIN:65 BUTTERFREE:67 BUTTERFREE:65.
+- [10:14, 8 badges, VictoryRoad_B1F] (auto) Caught: SPIDOPS:61. Party: DUSTOX:66 VOLCARONA:64 NINJASK:68 MASQUERAIN:65 BUTTERFREE:67 BUTTERFREE:65.
+- [10:23, 8 badges, EverGrandeCity_PokemonLeague_1F] Victory Road cleared (Wally, boulder puzzle at VR_B1F solved with Strength: push (4,7) west, then push (9,10) east, then down). Healed; bought 8 Revive, 6 Full Restore, 6 Max Potion at League hall. Next: Elite Four in League. Caught Ariados/Shuckle/Spidops (in PC box1). Not Bug in party: none.
+- [10:23, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: BUTTERFREE:66 VOLCARONA:65 NINJASK:69 MASQUERAIN:65 BUTTERFREE:68 DUSTOX:66. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [10:26, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:26, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: BUTTERFREE:66 VOLCARONA:66 NINJASK:70 MASQUERAIN:66 BUTTERFREE:69 DUSTOX:66. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [10:30, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:31, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: BUTTERFREE:66 VOLCARONA:66 NINJASK:71 MASQUERAIN:66 BUTTERFREE:69 DUSTOX:66. Theirs: ABOMASNOW:66 MAMOSWINE:66 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69.
+- [10:33, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:34, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: BUTTERFREE:66 VOLCARONA:67 NINJASK:72 MASQUERAIN:68 BUTTERFREE:70 DUSTOX:67. Theirs: DRAMPA:65 APPLETUN:65 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [10:38, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:39, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: BUTTERFREE:66 VOLCARONA:68 NINJASK:73 MASQUERAIN:69 BUTTERFREE:70 DUSTOX:67. Theirs: WAILORD:66 TENTACRUEL:66 LUDICOLO:67 SEAKING:67 MILOTIC:69 GYARADOS:72.
+- [10:44, 8 badges, EverGrandeCity_HallOfFame] [10:30, 8 badges, Champion beaten] Elite Four cleared with team of 6 (auto): Sidney 12 turns, Phoebe 19, Glacia 13, Drake 23, Champion Wallace 30 (auto). Hall of Fame reached, credits rolled to THE END. Run complete.
+- [10:45, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER reached: Hall of Fame done after beating Elite Four (Sidney, Phoebe, Glacia, Drake) and Champion Wallace with an all-bug six. Final review filed (8/10). Save is in Littleroot after the continue; no further goals.
