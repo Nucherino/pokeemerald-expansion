@@ -80,3 +80,13 @@
 - [7:23, 7 badges, MossdeepCity_StevensHouse] [7 badges, 7:23] Won MIND badge (Tate&Liza, Mossdeep). Steven double vs Maxie/Tabitha done (Maxie quit). Got HM08 Dive from Steven. Next: Dive on Route 128 to SEAFLOOR CAVERN (Aqua boss), then Sootopolis for Rain Badge (8th).
 - [7:31, 7 badges, SeafloorCavern_Room1] (auto) Caught: CORSOLA_GALAR:37. Party: GENGAR:52 DUSCLOPS:54 BANETTE:51 NOCTOWL:49 DRIFBLIM:47 CURSOLA:51.
 - [7:31, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:53, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:59, 7 badges, MossdeepCity_PokemonCenter_1F] [7:5x, 7 badges, Mossdeep PC] Beat Archie at Seafloor Cavern (Room7 area; Maxie+Archie scene, Kyogre/Groudon chaos begins, rain from Sootopolis). Missed catch of wild Dhelmise (Dusclops KO'd it by accident: use weaken-free catch with Ghost moves carefully). Got TM86 Earthquake. Next: Sootopolis Gym (Rain Badge, Juan) — go to "SOOTOPOLIS" then Gym.
+- [8:13, 7 badges, CaveOfOrigin_1F] (auto) Caught: SANDYGAST:41. Party: CURSOLA:54 DUSCLOPS:57 BANETTE:54 GENGAR:54 DRIFBLIM:48 NOCTOWL:52.
+- [8:18, 7 badges, DewfordTown_PokemonCenter_1F] [8:xx] Trial 1 (Mimikyu, Granite Cave) passed: got Spooky Plate + Master Ball; Mimikyu now on team (Drifblim to PC). Wallace: Sky Pillar answer chosen. Caught Sandygast (in PC). Next trial: Froslass guardian at Mt Pyre (Route 122?) per Morty, then 3rd trial, then Sky Pillar.
+- [8:32, 7 badges, Route129] (auto) Caught: BASCULEGION_M:49. Party: CURSOLA:55 DUSCLOPS:58 BANETTE:56 GENGAR:55 MIMIKYU_DISGUISED:53 FROSLASS:54.
+- [8:43, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: BANETTE:57 DUSCLOPS:59 CURSOLA:56 GENGAR:55 MIMIKYU_DISGUISED:54 FROSLASS:55. Theirs: CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57.
+- [8:47, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:47, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: BANETTE:57 DUSCLOPS:59 CURSOLA:58 GENGAR:56 MIMIKYU_DISGUISED:54 FROSLASS:55.
+- [8:48, 8 badges, SootopolisCity_PokemonCenter_1F] [8:48, 8 badges, SootopolisCity_Gym_1F] Badge 8 (Rain) won vs Juan. Party: BANETTE:57 DUSCLOPS:59 CURSOLA:58 GENGAR:56 MIMIKYU:54 FROSLASS:55. Next: Victory Road needs 3 legendaries faced + 4 gym leaders rematched (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan listed). Heal then check quest log LEGENDS entry.
+- [8:54, 8 badges, CaveOfOrigin_1F] (auto) Caught: DECIDUEYE:56. Party: GENGAR:57 DUSCLOPS:60 CURSOLA:59 FROSLASS:56 MIMIKYU_DISGUISED:55 BANETTE:57.

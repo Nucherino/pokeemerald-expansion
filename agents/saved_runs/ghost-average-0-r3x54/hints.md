@@ -1,0 +1,1 @@
+- [8:55, 8 badges, CaveOfOrigin_1F] Cave of Origin: the quest log says one legendary rests there, but on B1F I see no legend and no stairs down to B2F. Where does it wait?

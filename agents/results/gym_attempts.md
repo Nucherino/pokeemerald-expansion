@@ -13,7 +13,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 2 | 1.7 | -0.3 | 19.0 |
 | NORMAN | 3 | 0 | 4.3 | 3.7 | 34.0 |
 | WINONA | 3 | 3 | 1.0 | 2.3 | 9.7 |
-| TATE_AND_LIZA | 1 | 1 | 1.0 | -1.0 | 1.0 |
+| TATE_AND_LIZA | 3 | 3 | 1.0 | 1.7 | 3.3 |
+| JUAN | 1 | 1 | 1.0 | 2.0 | 17.0 |
 
 ## ghost-average-0-r3x54
 
@@ -59,6 +60,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-1 above; before: 1 wild, 38 trainers, 79 min)
   - CURSOLA:49 DUSCLOPS:51 BANETTE:49 NOCTOWL:47 DRIFBLIM:45 GENGAR:50
   - against CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: won** (+2 above; before: 17 wild, 28 trainers, 90 min)
+  - BANETTE:57 DUSCLOPS:59 CURSOLA:56 GENGAR:55 MIMIKYU_DISGUISED:54 FROSLASS:55
+  - against CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
 
 ## ghost-average-1-r3x54
 
@@ -95,6 +99,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+6 above; before: 12 wild, 48 trainers, 178 min)
   - BANETTE:51 DUSCLOPS:47 POLTCHAGEIST_COUNTERFEIT:42 COFAGRIGUS:43 LAMPENT:46 NOCTOWL:42
   - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+5 above; before: 7 wild, 36 trainers, 96 min)
+  - LAMPENT:52 DUSCLOPS:54 POLTCHAGEIST_COUNTERFEIT:48 COFAGRIGUS:49 NOCTOWL:48 BANETTE:57
+  - against CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
 
 ## ghost-average-2-r3x54
 
@@ -131,3 +138,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+2 above; before: 13 wild, 26 trainers, 138 min)
   - HOUNDSTONE:45 BANETTE:47 BRAMBLIN:43 CURSOLA:44 TREVENANT:42 DRIFBLIM:41
   - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+1 above; before: 2 wild, 36 trainers, 79 min)
+  - HOUNDSTONE:52 BANETTE:53 BRAMBLIN:49 CURSOLA:51 TREVENANT:48 DRIFBLIM:46
+  - against CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
