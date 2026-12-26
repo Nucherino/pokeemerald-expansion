@@ -8,7 +8,7 @@ size: normal
 seen: 24
 found_by: animation lead
 evidence: moves_all54.md: Dragon Pulse 94 uses in 9 games, Water Pulse 95 in 12; sheet: uv run tests/play/anim_sheet.py "Dragon Pulse" "Water Pulse"
-tokens: 0
+tokens: 362470
 ---
 
 ## What
