@@ -98,3 +98,14 @@
 - [11:20, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
 - [11:20, 8 badges, DewfordTown_Gym] Gym rematches 4/4 DONE (Wattson, Flannery, Roxanne, Brawly, all auto wins). Victory Road open. Next: heal, go Ever Grande City, Victory Road, Pokemon League. Stock revives at league shop (have 7 revives already).
 - [11:51, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:11, 8 badges, VictoryRoad_1F] (auto) Caught: HYDREIGON:61. Party: HAXORUS:68 NOIVERN:69 CYCLIZAR:67 GOODRA:63 GOODRA:63 TURTONATOR:63.
+- [12:22, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GOODRA:64 NOIVERN:71 CYCLIZAR:68 GOODRA:65 HAXORUS:69 TURTONATOR:65. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:25, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:26, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GOODRA:65 NOIVERN:71 CYCLIZAR:69 GOODRA:65 HAXORUS:70 TURTONATOR:65. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:30, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:30, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GOODRA:65 NOIVERN:72 CYCLIZAR:69 GOODRA:66 HAXORUS:70 TURTONATOR:65. Theirs: BEARTIC:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE:67.
+- [12:34, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:34, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GOODRA:65 NOIVERN:72 CYCLIZAR:70 GOODRA:66 HAXORUS:71 TURTONATOR:66. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 DRAGONITE:65 SALAMENCE:68.
+- [12:37, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:38, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GOODRA:66 NOIVERN:73 CYCLIZAR:70 GOODRA:67 HAXORUS:72 TURTONATOR:66. Theirs: SWAMPERT:68 PELIPPER:68 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [12:42, 8 badges, EverGrandeCity_HallOfFame] Run complete: Hall of Fame reached (8 badges, play time 12:42). Team GOODRA/NOIVERN/CYCLIZAR/HAXORUS/TURTONATOR/HYDREIGON, all dragon-type. Elite Four and Champion Wallace reached; the League was won with the auto tool. Victory Road boulders were removed by travel, not played.
