@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 02:25
+# Agent reports, Dec 26 02:40
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -76,7 +76,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:40 RustboroCity_Gym**: Start menu (the list POKéDEX, POKéMON, BAG, Aaa, SAVE, OPTION): the cursor stays where it was last time, so a blind "START + DOWN + A" opened OPTION and a later press went to SAVE instead of POKéMON. The labels are also unclear: "Aaa" is the trainer card but nothing says so. Change: label it "TRAINER" or "CARD", and put the cursor on POKéMON or show a short icon beside each entry. The party screen itself is clear: HP bars, status tags and the "Choose a POKéMON" line read well.
 - **6:39 FortreeCity_Gym**: Start menu: SAVE and OPTION sit right under POKéNAV and Aaa, with no label on the QUESTS entry; it only opens with SELECT inside the menu, and I pressed A on SAVE by accident and got a save prompt. Suggest a visible QUESTS entry in the list, and a Yes/No default of NO on the save prompt.
 
-## Lost, and asked for help (30)
+## Lost, and asked for help (32)
 
 ### electric-average-0-all54 (7 badges, playing)
 - **5:22 PetalburgCity_PokemonCenter_1F**: Norman's Petalburg gym: Spinda, Vigoroth, Kecleon, Linoone, Slaking. Our all-electric team lost. What is the best way to beat Slaking and Kecleon?
@@ -84,6 +84,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **12:02 NewMauville_Entrance**: The New Mauville entrance door is locked (the Rotom trial is done, the Eelektross guardian is said to wait inside NewMauville_Inside). How do I open this door?
 - **12:04 MauvilleCity**: Where does Wattson stand now? go(to=Wattson) says he is not at MauvilleCity_Gym (5,2). I need him for the BASEMENT KEY to New Mauville's locked door.
 - **12:05 MauvilleCity_Gym**: Wattson is not in MauvilleCity_Gym at his usual spot (5,2) and is not in MauvilleCity or Route110 that I looked at. The locked New Mauville door needs his BASEMENT KEY. Where exactly is he now?
+- **12:47 NewMauville_Entrance**: New Mauville Entrance: the inside door (4,1) says "The door is locked", and Next says Eelektross waits inside NewMauville_Inside; no way on foot is listed. What unlocks it?
+- **12:54 NewMauville_Entrance**: New Mauville entrance door (4,1) says "The door is locked" and cannot be entered; Eelektross guardian waits inside for the Sky Pillar trial. How is this door opened?
 
 ### electric-average-1-all54 (8 badges, done)
 - **0:06 Route103**: Next says meet Prof Birch's child on Route 103 north of Oldale, but no rival appears at the places I walked (north grass, Oldale side, near the boy 1 and the wild Electrike). Where exactly does the rival trigger?

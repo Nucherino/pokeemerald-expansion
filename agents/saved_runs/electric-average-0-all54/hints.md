@@ -3,3 +3,4 @@
 - [12:02, 7 badges, NewMauville_Entrance] The New Mauville entrance door is locked (the Rotom trial is done, the Eelektross guardian is said to wait inside NewMauville_Inside). How do I open this door?
 - [12:04, 7 badges, MauvilleCity] Where does Wattson stand now? go(to=Wattson) says he is not at MauvilleCity_Gym (5,2). I need him for the BASEMENT KEY to New Mauville's locked door.
 - [12:05, 7 badges, MauvilleCity_Gym] Wattson is not in MauvilleCity_Gym at his usual spot (5,2) and is not in MauvilleCity or Route110 that I looked at. The locked New Mauville door needs his BASEMENT KEY. Where exactly is he now?
+- [12:47, 7 badges, NewMauville_Entrance] New Mauville Entrance: the inside door (4,1) says "The door is locked", and Next says Eelektross waits inside NewMauville_Inside; no way on foot is listed. What unlocks it?
