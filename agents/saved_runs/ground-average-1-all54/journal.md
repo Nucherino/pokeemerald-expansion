@@ -48,3 +48,8 @@
 - [9:05, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [9:05, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DUGTRIO:43 SANDSLASH:44 HIPPOWDON:42 DIGGERSBY:42 MAROWAK:43 DUGTRIO:44.
 - [9:05, 6 badges, FortreeCity_Gym] [9:05] Badge 6 FEATHER won vs Winona (rematch with Rock Slide/Rock Tomb). Party: Dugtrio L43-44 x2, Sandslash L44, Hippowdon L42, Diggersby L42, Marowak L43. Next: Mt Pyre summit then Mossdeep sea route (Surf is HM03, have it).
+- [9:06, 6 badges, FortreeCity_PokemonCenter_1F] [9:06, 6 badges, FortreeCity_PokemonCenter_1F] Took over run. Party Dugtrio L43/44 x2, Sandslash L44, Hippowdon L42, Diggersby L42, Marowak L43. Next: Mt Pyre summit (off Route 122), then Mossdeep sea route with Surf.
+- [9:15, 6 badges, Route121] (auto) Caught: DONPHAN:41. Party: DUGTRIO:46 SANDSLASH:45 HIPPOWDON:43 DIGGERSBY:43 MAROWAK:44 DUGTRIO:44.
+- [9:34, 6 badges, Route111] (auto) Caught: BARBOACH:29. Party: DUGTRIO:45 SANDSLASH:46 HIPPOWDON:44 DIGGERSBY:44 DUGTRIO:47 MAROWAK:45.
+- [9:38, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:35, 6 badges, LilycoveCity_PokemonCenter_1F] [9:40, 6 badges, LilycoveCity_PokemonCenter_1F] Took over run. Party Dugtrio L47/49, Sandslash L48, Hippowdon L46, Diggersby L45, Marowak L48. Next: Team Aqua in Lilycove cove (Surf to cave), then Mossdeep sea route.

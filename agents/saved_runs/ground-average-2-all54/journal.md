@@ -52,3 +52,9 @@
 - [6:41, 6 badges, MtPyre_Summit] [6:41, 6 badges, MtPyre_Summit] Got Magma Emblem (Archie has Red Orb). Caught GASTRODON_WEST (in PC box1). Next: Team Magma on Jagged Pass below Mt Chimney, then sea to Mossdeep. Golem fainted at 0 HP, needs heal.
 - [7:03, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [7:44, 6 badges, LilycoveCity_PokemonCenter_1F] [7:50, 6 badges, Lilycove PC] Maxie beaten (Magma Hideout 4F). Stern/Archie at Slateport harbor, Aqua Hideout (Lilycove cove) cleared incl. Matt. Next: Mossdeep Gym (twins) for badge 7. Sandslash#1 needed revive once. Ground moves are 0 vs flyers (Golbat etc.).
+- [8:06, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SANDSLASH:49 SANDSLASH:51 MAROWAK:47 KROOKODILE:50 GOLEM:48 DUGTRIO:48. Theirs: CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [8:09, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SANDSLASH:50 SANDSLASH:52 MAROWAK:48 KROOKODILE:51 GOLEM:48 DUGTRIO:49. Theirs: CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [8:10, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [8:10, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SANDSLASH:51 SANDSLASH:52 MAROWAK:48 KROOKODILE:51 GOLEM:49 DUGTRIO:49.
+- [8:11, 7 badges, MossdeepCity_PokemonCenter_1F] [7:10 Mossdeep] Badge 7 (Mind, Tate and Liza) won with auto, 6 turns. Team Lv48-52 Ground. Next: Team Magma raid on Mossdeep Space Center, join Steven, fight Maxie again. Then Sootopolis / Victory Road / League. Review filed 8/10.
+- [8:35, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
