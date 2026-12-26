@@ -48,3 +48,10 @@
 - [7:11, 6 badges, SlateportCity_PokemonCenter_1F] [7:10, 6 badges, Slateport] Taking over the run. Party Crobat L48, Emolga L49, Hawlucha L48, Gligar L50, Noctowl L49, Fearow L48. Plan: heal, then Lilycove cove (Team Aqua, Surf cave), then sea to Mossdeep.
 - [7:12, 6 badges, Route110] (auto) Caught: WINGULL:30. Party: CROBAT:48 EMOLGA:49 HAWLUCHA:48 GLIGAR:50 NOCTOWL:49 FEAROW:48.
 - [7:25, 6 badges, LilycoveCity_PokemonCenter_1F] [7:24, 6 badges, Lilycove Aqua Hideout] Beat Team Aqua hideout and Aqua Admin Matt. Party: Fearow L49, Emolga L50 (learned Discharge), Hawlucha L49, Gligar L51, Noctowl L50, Crobat L48. Caught Wingull L30 (in PC, Box1). Next: Mossdeep Gym (twins).
+- [7:43, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: CROBAT:50 EMOLGA:51 HAWLUCHA:50 GLIGAR:52 NOCTOWL:51 FEAROW:51. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [7:48, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:48, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: CROBAT:51 EMOLGA:52 HAWLUCHA:51 GLIGAR:53 NOCTOWL:51 FEAROW:51.
+- [7:48, 7 badges, MossdeepCity_PokemonCenter_1F] [7:48, 7 badges, Mossdeep PC] Beat Tate & Liza (Mind Badge), TM45 Calm Mind. Party: Crobat L51, Emolga L52, Hawlucha L51, Gligar L53, Noctowl L51, Fearow L51. Next: Team Magma raid at Mossdeep Space Center, Steven upstairs; join him vs Maxie. Then Victory Road / Ever Grande. Trick House gym route is a statue maze, go() loops there.
+- [7:56, 7 badges, MossdeepCity_SpaceCenter_2F] [7:55, 7 badges, MossdeepCity_SpaceCenter_2F] Helped Steven vs Maxie & Tabitha (Team Magma raid) and won. Party: Crobat L52, Emolga L53, Hawlucha L51, Gligar L53, Noctowl L51, Fearow L52. Next: Steven's house on the island (reward), then Sootopolis Gym (Wallace/Juan route).
+- [8:11, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:18, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
