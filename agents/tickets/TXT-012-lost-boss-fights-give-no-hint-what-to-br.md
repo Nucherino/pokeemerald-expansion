@@ -1,0 +1,26 @@
+---
+id: TXT-012
+team: text
+title: Lost boss fights give no hint what to bring
+status: open
+needs_owner: yes
+size: normal
+seen: 24
+found_by: text lead
+evidence: 24 games; Gyms and rival; the 54 games' reviews ('repeated losses... no hint')
+tokens: 0
+---
+
+## What
+Reviews: after several losses to the same Leader nothing says what to bring. The game has help: the mentor waits in each Gym town's Pokémon Center with a TM against that Leader, and people's type lines comment before a fight. But the quest log never says the mentor is there for a Gym (its mentor entry names only the six scenes), and nothing reacts to a loss. Telling a matchup before the first loss is the owner's choice.
+
+## Proposed change
+Three options (owner picks one):
+A) No matchup told. Quest log, added under each Gym goal while the mentor holds that Gym's TM:
+   'Your mentor waits in the POKéMON CENTER there with a TM for this GYM.'
+B) Name the Leader's type in the Gym goal, e.g. 'Earn your second BADGE. BRAWLY in DEWFORD TOWN uses FIGHTING types.'
+C) Only after a loss to a Leader, one line from the nurse, e.g.
+   'BRAWLY uses FIGHTING types. Your mentor may know what to do. Look in the DEWFORD POKéMON CENTER.'
+Recommended: A now (cheap, gives nothing away), C if losses still hurt. The rival's and League's hints are not covered.
+
+## Log

@@ -1,0 +1,25 @@
+---
+id: TXT-006
+team: text
+title: The quest log does not say Magma shuts the road to Lavaridge
+status: open
+needs_owner: no
+size: small
+seen: 52
+found_by: text lead
+evidence: 52 games; Route 112 before Badge 4; app/src/monotype/mentor.c, badges == 3
+tokens: 0
+---
+
+## What
+With three Badges Next Step says only 'TEAM MAGMA was seen on the roads north of MAUVILLE CITY.' Players head for Gym 4, meet two grunts at Route 112 who say nobody passes until the crew is back, and do not learn that the crew is at Meteor Falls or how to get there. The players' tool says more ('Come back after Team Magma at Meteor Falls', agents/mcp/play/maps.py SHUT). agents/results/agent_reports.md, 'Lost, and asked for help' (all54). The gate itself is the story's (known_not_faults).
+
+## Proposed change
+Box: the quest log's text panel (app/src/monotype/quest_log.c): wraps itself at 220 px, about 38 characters a line, 4 lines a page, A turns the page. 
+badges == 3, before FLAG_MET_ARCHIE_METEOR_FALLS:
+  'TEAM MAGMA shuts the road to LAVARIDGE. Follow their crew: through FIERY PATH to FALLARBOR TOWN, then METEOR FALLS on ROUTE 114.'
+badges == 3, before FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY:
+  'TEAM MAGMA is on MT. CHIMNEY. Ride the CABLE CAR on ROUTE 112 and stop them. LAVARIDGE TOWN lies below.'
+Then check agents/mcp/play/story.py still reads the lines.
+
+## Log
