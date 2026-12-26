@@ -6,8 +6,9 @@ Needs common, maps, menus, replies, story and Game."""
 import heapq
 import re
 import struct
+import time
 
-from .common import BUTTON, FLAG_IDS, ITEM_IDS, REPO, STEPS, source
+from .common import BUTTON, CALL_SECONDS, FLAG_IDS, ITEM_IDS, REPO, STEPS, source
 from .maps import CURRENTS, Area, area, ice_path, plan, shut_by
 from .game import Game, game
 from .menus import bag_pick, start_menu
@@ -63,7 +64,7 @@ def search(g: Game, spot: tuple[int, int], limit: int = 1500) -> bool:
     """A room whose way changes as you walk it (Fortree's turning gates, ice that cracks): find the way by
     walking it. A search over real steps, nearest to `spot` first, with a snapshot at each new
     place-and-room-state. Stops where a step starts something (a trainer's eyes): the
-    game is left there. False, back at the start, if `limit` places don't reach it.
+    game is left there. False, back at the start, if `limit` places (or four calls' time) don't reach it.
     shortcut: the room's state is its tiles, the 16 temporary variables (the gates' positions) and where its
     people and things stand (Mossdeep's sliding blocks); add what another puzzle keeps elsewhere."""
     folder, states = g.map_folder(), g.e.folder / "states"
@@ -75,11 +76,24 @@ def search(g: Game, spot: tuple[int, int], limit: int = 1500) -> bool:
         # so a switch that moves things off screen can be missed: see mossdeep()
         return (me["x"], me["y"], area(folder).blocks, g.e.read(g.save1() + g.vars_at, 32),
                 tuple(sorted((o["local"], o["x"], o["y"]) for o in g.objects() if o["here"] and 0 < o["local"] <= people)))
+
+    def walls(x: int, y: int) -> str:
+        """The steps from here that can only bump into a wall: not worth a try (half the time of a search, TLS-038)."""
+        a = area(folder)  # its tiles as they are now (key() has just read them)
+        if a.width * a.height > 2500 or "ARROW" in a.tile(x, y)[2]:  # (not read live; pushing a wall from an arrow mat is its way out)
+            return ""
+        return "".join(letter for letter, (dx, dy, _) in STEPS.items() if a.inside(x + dx, y + dy)
+                       and a.tile(x + dx, y + dy)[0] and not re.search("DOOR|WARP|JUMP", a.tile(x + dx, y + dy)[2]))
+
     g.e.command(f"savestate {states / 'search-0.ss'}")
-    seen, queue, found = {key()}, [(0, 0)], False
-    while queue and len(seen) < limit and not found:
-        _, node = heapq.heappop(queue)
+    start = key()
+    seen, queue, found = {start}, [(0, 0, walls(*start[:2]))], False
+    end = time.monotonic() + 4 * CALL_SECONDS  # (1,500 places took longer than the client waits for a call at all)
+    while queue and len(seen) < limit and not found and time.monotonic() < end:
+        _, node, shut = heapq.heappop(queue)
         for step in "UDLR":
+            if step in shut:
+                continue
             g.e.command(f"loadstate {states / f'search-{node}.ss'}")
             walk(g, step)
             last = None
@@ -104,7 +118,7 @@ def search(g: Game, spot: tuple[int, int], limit: int = 1500) -> bool:
                 found = True
                 break
             g.e.command(f"savestate {states / f'search-{len(seen) - 1}.ss'}")
-            heapq.heappush(queue, (abs(here[0] - spot[0]) + abs(here[1] - spot[1]), len(seen) - 1))
+            heapq.heappush(queue, (abs(here[0] - spot[0]) + abs(here[1] - spot[1]), len(seen) - 1, walls(*here[:2])))
     if not found:
         g.e.command(f"loadstate {states / 'search-0.ss'}")
     for file in states.glob("search-*.ss"):
