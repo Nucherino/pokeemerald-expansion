@@ -1,20 +1,22 @@
-# Agent reports, Dec 26 12:33
+# Agent reports, Dec 26 12:48
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (2)
+## Bugs (3)
 
 ### fire-average-1-r3x54 (8 badges, playing)
 - **1:51 RustboroCity_Gym**: Quilava (L22, 63/63 after a Petalburg Pokémon Center heal) fainted in one wild battle on Route 104 (wild Lv11) on the way to Rustboro; the walk reported 'Fainted: QUILAVA' and Flame Wheel PP dropped 25->12. Earlier, a train on Route 104 also took Quilava from full to 0/63 in 2 wild battles. A Lv22 with 63 HP should not faint to Lv11 wilds, so check the wild levels/damage on Route 104 or whether Flame Wheel recoil/self-damage is wrong.
 
 ### fire-average-2-r3x54 (8 badges, playing)
 - **0:56 RustboroCity_Gym**: In Roxanne's gym, when Roxanne's Geodude fainted the message said "The opposing Amaura fainted!" (wrong species name in the battle text).
+- **10:47 SealedChamber_OuterRoom**: SealedChamber_OuterRoom: facing the cracked wall at (10,2) and pressing A gives garbled text "ÎÉÔ ÒÌëÌわ" (unreadable glyphs). Door (10,2) to the inner room stays blocked; Rock Smash says "Can't use that here", Dig offers to escape to UNDERWATER. Nothing tells the player what opens it.
 
-## Issues (8)
+## Issues (9)
 
-### fire-average-0-r3x54 (8 badges, playing)
+### fire-average-0-r3x54 (8 badges, done)
 - **8:06 SkyPillar_Top**: Sky Pillar top: Ho-Oh stood at the top; I threw a Master Ball at it with no battle first (the catch tool), and the game said "The awakened HO-OH set off…" and Ho-Oh vanished from the map with no battle and no catch. Unclear whether the Master Ball was used up; it may need a proper battle or a clearer prompt before the ball is thrown.
 - **8:50 MossdeepCity_PokemonCenter_1F**: Juan's Gym (Sootopolis) is a near-wall for a mono-Fire team: every Juan Pokémon is Water or Water-based, so fire moves are resisted or useless and his Kingdra/Walrein/Whiscash outspeed or 2x-hit everything. Only Earthquake (TM86) and Rock Tomb hit well, and only Charizard, Turtonator and Darmanitan can learn Earthquake, which left Scovillain and Houndoom with nothing. Six losses at levels 50-58 vs his 46-56, and the wild routes nearby are Lv24-49, so grinding for it is very slow. Please consider a Gym-leader-specific path or more ground/rock options for fire types.
+- **11:22 EverGrandeCity_HallOfFame**: The quest log's "Next" line was stale inside the Pokémon League: it kept saying to cross Victory Road and challenge the League after I was already past the gate, and only updated to "You are the CHAMPION" after the Hall of Fame. A clearer line such as "Enter the ELITE FOUR" would have saved some wandering.
 
 ### fire-average-1-r3x54 (8 badges, playing)
 - **0:07 LittlerootTown_BrendansHouse_1F**: Rival MAY's first battle on Route 103: our L6 Cyndaquil (only Tackle/Leer/Smokescreen, no Ember yet) lost to her L3 Nacli. Rock resists Fire so every Tackle was 'not very effective' and Nacli's Tackles kept hitting, and with no Potions or Balls at the start there is no way to recover mid-fight. A fire-only starter has very little damage at the first rival fight; consider an early fire attack or a starter-level bump, or a Potion from the rival.
@@ -28,9 +30,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (22)
+## Reviews (23)
 
-### fire-average-0-r3x54 (8 badges, playing)
+### fire-average-0-r3x54 (8 badges, done)
 - **0:46 RustboroCity_Gym**: 6/10. The fire-only run is a real challenge: Roxanne's Rock and Ground types resist Ember, so I had to lean on Dragon Breath, Bite and Potions and nearly lost Charmeleon to a paralysed Nosepass. Training on Route 104 was steady and the Exp Share kept the bench levelled. The team feels powerful only when it finds the right move; Fire types have few answers to Rock, and the choice of catches on this route is thin. Roxanne's gym itself is fair and the Stone Badge arrived cleanly.
 - **1:54 DewfordTown_Gym**: 8/10: Brawly's fight was fun once I had the right move; his Fighting team felt fair, and Fake Out and Bulk Up made me think rather than mash. Dragging: Route 104 wild Pokémon are L16, far too weak for a L25 team, so training between badges means walking to higher-level areas first. My fire-only team felt boxed in: Rock Tomb is 2x on every Fire type and there are few Fire Pokémon to catch early. The Mart's TM list was clear, and Aerial Ace (Flying, 2x on Fighting) made the difference and felt powerful against a strong leader.
 - **2:30 MauvilleCity_PokemonCenter_1F**: 8/10 so far. Mauville Gym's door traps and the Wally rival scene were fun, and Wattson's team was a fair fight for an all-Fire squad, though Charmeleon fainted on the way. The Fire-only restriction makes each catch feel meaningful, but there are few wild Fire types early so the team is thin at four. The Dynamo Badge plus Volt Switch reward feels good; the Gym Leader gave a clear payoff.
@@ -38,6 +40,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:00 PetalburgCity_WallysHouse**: 6/10. Since Lavaridge the story has been light on tension and the road to Petalburg was long; the flight helped. Petalburg Gym's trainers were a slog: Randall's Swellow, Alexia's Wigglytuff and Jody's Zangoose took out Houndoom and Charmeleon before Norman, so a fire-only team gets worn down before the leader. Norman's battle was winnable but long (25 turns on auto) and it fainted three of my Pokémon, so the team felt sturdy against regular trainers but not dominant against the leader's Normal types. The father-and-son scene and the Surf/Facade rewards were a nice moment.
 - **6:43 MossdeepCity_Gym**: 8/10. The Fire-only run is fun: Charizard, Darmanitan and Houndoom carry most fights, and Dark Pulse from Houndoom was a clean answer to the psychic gym. The Mossdeep twins were a memorable double battle with a good intro, though 'Gym' from a town resolves to the Trick House and the real gym takes some hunting. Growlithe folds quickly to psychic and fighting moves, so a Fire-only team needs Dark or Ground/Rock coverage to be safe.
 - **8:59 SootopolisCity_Gym_1F**: 6/10. Juan's gym was the fun peak: a water-sculpted arena with a real rematch-style fight and a satisfying badge handover. The stretch dragged mostly because the fire-only team could not reach Juan's water team by brute force; five losses before I found that Earthquake and Rock moves were the answer, and the tutor/Mart path to those moves was not obvious. Walrein, Kingdra and Whiscash were close to the level of my team, so the bosses felt fair but punishing, and the Sootopolis Mart's TM stock made a real difference once found. Route 128 training was empty of reachable wild grass (wild Wingull only visible while surfing, train found nothing), which made level-grinding for a Monotype fire team hard to do.
+- **11:22 EverGrandeCity_HallOfFame**: 8/10. The monotype fire run was fun: the type gave a clear identity, and Charizard, Turtonator, Volcanion and Darmanitan carried most of the gym leaders well. The Elite Four and Champion were beatable with a fire team, and healing between rooms made the gauntlet feel fair. Downsides: the quest log's "Next" line still said to cross Victory Road after I was already inside the League, and the boss fights felt more like a stat check than a test of strategy, since auto play won each one.
 
 ### fire-average-1-r3x54 (8 badges, playing)
 - **1:56 RustboroCity_Gym**: 6/10 for the stretch since the start: the Roxanne gym was a grind of five attempts, and the fire-only team felt badly matched because Geodude, Amaura and Nosepass all resist Fire and Normal, so most of our moves hit for half damage and Nosepass's Rock Throw did 24-26 a turn. Winning came only by switching in a dark move, burning the Nosepass and using Flame Wheel, which felt clever but also like luck. Team power against bosses felt low at this point because only three Pokémon were on hand and Potions could not keep up with a super-effective attacker. Fun moments were the burn finish and the Stone Badge; the long retries and the lack of an early Fire-neutral option dragged.
@@ -60,7 +63,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (14)
 
-### fire-average-0-r3x54 (8 badges, playing)
+### fire-average-0-r3x54 (8 badges, done)
 - **0:56 RustboroCity**: Battle FIGHT move menu: the four moves show names only, and the move's type and power appear only as a small tag beside PP for the highlighted move (here 'Normal' for Scratch), with no power or effectiveness. Trying to pick the right attack against a Rock or Ice foe means cycling each move. Change: show type colour chips next to every move name, plus power and PP, so a fire-only player can see at a glance which move is super effective.
 - **1:54 DewfordTown_Gym**: The TM-teach prompt: after picking Forget with a number, the game shows "1, 2, and… … … Poof!" with no list of the moves being forgotten, so it's easy to forget the wrong move (I replaced Vulpix's Ember instead of Tail Whip). Change: show the four current moves with their numbers on the prompt, or a "Which move to forget?" menu with move names, before the Poof.
 - **1:54 DewfordTown_Gym**: Pokédex list screen: the header "Seen 40 Own 4 Fire caught 4/81" is cryptic (what is 81, and is it Fire-type entries only?), and unseen entries show as bare numbers with dashes, so the list looks half-empty. Change: label the counter "Fire Pokémon caught: 4 of 81" and show a clearer "seen / caught" marker per entry; the A INFO prompt should also open the info page on the first press (it did not for me).
@@ -80,9 +83,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:51 LavaridgeTown_Gym_1F**: Quest log (START > QUESTS, SELECT in the start menu): it reads "Open 7 / Done 0" even after Badge 4 was won, and every entry still carries a NEW tag. The list shows only five lines at a time with no scroll cue beyond a thin bar, and the description box below is small. Change: mark quests done when completed (moving them to Done with a check mark), clear NEW once viewed, and show a visible scroll arrow.
 - **5:03 PetalburgCity_WallysHouse**: I looked for the DexNav after Norman (START menu: POKéDEX, POKéMON, BAG, POKéNAV, Aaa, SAVE, OPTION; POKéNAV: HOENN MAP, CONDITION, MATCH CALL, SWITCH OFF). No DexNav entry is in either, and the Pokédex only shows a plain list with "Fire caught 10/81". Change: put a DexNav entry in the START menu (or in the Pokédex's START menu) with its search for wild species, or drop the mention if it isn't in this hack.
 
-## Lost, and asked for help (10)
+## Lost, and asked for help (11)
 
-### fire-average-0-r3x54 (8 badges, playing)
+### fire-average-0-r3x54 (8 badges, done)
 - **0:46 RustboroCity_PokemonCenter_1F**: Next says 'There is trouble in RUSTBORO CITY. Walk by ROXANNE's GYM before you set off for DEWFORD TOWN.' I am healed in the Rustboro Pokemon Center; where is the trouble and who causes it?
 - **9:29 RustboroCity_PokemonCenter_1F**: Where are the next legendary Pokémon (storm cave, Route 111 desert ruins, Route 105 island cave, Route 120 ancient tomb, Route 134 sealed ruins) and which one should I go for first?
 
@@ -93,6 +96,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **2:17 Route104_MrBrineysHouse**: In Route104_MrBrineysHouse the bald 'expert' NPC (Mr. Briney?) keeps walking away whenever I approach, and interacting only gives the Wingull's cry; how do I get Mr. Briney to take me to Dewford?
 - **2:27 DewfordTown_PokemonCenter_1F**: Where can I catch fire-type Pokémon in the early game (before Brawly, Dewford area), and how do I beat Brawly's Meditite/Hawlucha/Machop/Makuhita with only three fire Pokémon?
 - **11:10 Underwater_SeafloorCavern**: Seafloor Cavern underwater: a stolen submarine hull blocks the only path at the top of the small cave beneath Route 128; where does the story go next?
+- **12:17 CaveOfOrigin_1F**: Legends: 'One rests in the CAVE OF ORIGIN in SOOTOPOLIS CITY' - where in the Cave of Origin is the legendary, and how do I get past B1F to B2F? Only B1F reachable by go.
 
 ### fire-average-2-r3x54 (8 badges, playing)
 - **1:53 RustboroCity_PokemonCenter_1F**: Where do wild Fire-type Pokémon (Vulpix, Growlithe, Slugma, Numel, Ponyta) live in early Hoenn for a monotype Fire run? Route 104 and 116 gave only Vulpix once.

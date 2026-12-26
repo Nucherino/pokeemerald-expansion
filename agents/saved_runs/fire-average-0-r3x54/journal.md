@@ -110,3 +110,21 @@
 - [10:10, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: CHARIZARD:66 SCOVILLAIN:58 TURTONATOR:59 DARMANITAN_STANDARD:61 VOLCANION:55 HOUNDOOM:55. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
 - [10:13, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
 - [10:16, 8 badges, NewMauville_Inside] [10:17] Flannery beaten (2/4 leaders). Wattson: basement key -> New Mauville generator; Wattson says rematch after. Wild Turtonator Explosion KO'd Charizard twice in New Mauville; careful with fire/dragon Charizard at low HP.
+- [10:22, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: DARMANITAN_STANDARD:62 SCOVILLAIN:59 TURTONATOR:60 CHARIZARD:67 VOLCANION:56 HOUNDOOM:56. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:24, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:25, 8 badges, MauvilleCity_PokemonCenter_1F] [10:24, 8 badges, Mauville] Wattson rematch beaten (vouch 3/4 leaders). Next: one more leader (Winona at Fortree chosen), then vouch at Totem Den mentor. Still to face: Brawly, Norman, Winona, Tate&Liza, Juan.
+- [10:26, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: DARMANITAN_STANDARD:64 SCOVILLAIN:59 TURTONATOR:61 CHARIZARD:67 VOLCANION:57 HOUNDOOM:57. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:28, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [10:30, 8 badges, Route118] [10:30, 8 badges, Route118] Winona beaten (4/4 vouch). Totem Den mentor: hyper-trained Houndoom SpAtk (Volcanion SpAtk already maxed). Next: Victory Road gate — check state, go to Victory Road / Ever Grande after vouch.
+- [10:36, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:00, 8 badges, EverGrandeCity_PokemonLeague_1F] [10:59] Back at EverGrandeCity (19,6) with 8 badges, Victory Road done. Next: heal, buy revives, then challenge the Pokemon League. Charizard was at 45/223 before the heal.
+- [11:00, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: HOUNDOOM:59 SCOVILLAIN:63 TURTONATOR:67 CHARIZARD:71 DARMANITAN_STANDARD:70 VOLCANION:61. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:03, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:03, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: HOUNDOOM:59 SCOVILLAIN:63 TURTONATOR:67 CHARIZARD:72 DARMANITAN_STANDARD:70 VOLCANION:61. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:07, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:08, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: HOUNDOOM:59 SCOVILLAIN:64 TURTONATOR:68 CHARIZARD:72 DARMANITAN_STANDARD:71 VOLCANION:62. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [11:12, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:12, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: HOUNDOOM:59 SCOVILLAIN:64 TURTONATOR:69 CHARIZARD:72 DARMANITAN_STANDARD:71 VOLCANION:62. Theirs: DRAMPA:63 APPLETUN:63 DRAGONAIR:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70.
+- [11:16, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:16, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: HOUNDOOM:59 SCOVILLAIN:65 TURTONATOR:69 CHARIZARD:73 DARMANITAN_STANDARD:72 VOLCANION:63. Theirs: GOREBYSS:63 DEWGONG:63 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71.
+- [11:22, 8 badges, EverGrandeCity_HallOfFame] [11:23] HALL OF FAME reached. Elite Four Sidney, Phoebe, Glacia, Drake and Champion Wallace all beaten with Houndoom (auto), team healed between rooms. Credits done, back at title screen.
