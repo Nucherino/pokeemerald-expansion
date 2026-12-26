@@ -7,15 +7,15 @@ import re
 import struct
 import time
 
-from .common import BOSS, CALL_SECONDS, FLAG_IDS, MENTOR, STEPS, TRAINER_IDS, squash
-from .maps import GYM_DOORS, LEAGUE, LEAGUE_HALL, OUTDOORS, STEP_ON_WARPS, area, is_center, journey, plan, storm
+from .common import BOSS, FLAG_IDS, MENTOR, STEPS, TRAINER_IDS, squash
+from .maps import GYM_DOORS, LEAGUE, LEAGUE_HALL, OUTDOORS, STEP_ON_WARPS, area, flies_first, is_center, journey, plan, storm
 from .game import Game, game
 from .story import next_step, prop, rematch, shows, trial, way
 from .replies import report
 from .walking import (back_to_the_map, blocked_by, boulders, folder_now, follow, free, in_the_way, mossdeep, need_bike, needed, plain_push,
     pressed_ice, push, pushed_note, ready, search, sootopolis, step_on, switch_order, walk, walk_xy)
 from .battles import settle, tell
-from .services import center_name, fly, hall_open, heal, nearest_centers
+from .services import center_name, fly, flyable, hall_open, heal, nearest_centers
 from .team import lead
 from .talking import interact
 
@@ -77,6 +77,16 @@ def met(g: Game, label: str, number: int) -> str:
     if any(o["here"] and o["local"] == number + 1 for o in g.objects()):
         return f"You are beside {label}, facing them.{rematch(g, label) or ' `interact` to talk.'}\n"
     return f"This is where {label} stands, but nobody is here now: the story has them elsewhere, or not here yet.\n"
+
+
+def far_town(g: Game, wanted: set) -> str:
+    """The town to fly to first, on the way to one of the maps `wanted`, where that is much shorter than walking; else ""."""
+    me, folder = g.player(), g.map_folder()
+    towns = flyable(g)
+    if not towns or folder in LEAGUE:
+        return ""
+    start = (me["x"], me["y"], me["elevation"], me["surfing"])
+    return towns.get(flies_first(folder, start, in_the_way(g, area(folder), me, wild=False), g.can(), set(towns), lambda b, came: b.folder in wanted), "")
 
 
 def find(g: Game, to: str):
@@ -212,7 +222,8 @@ def go(name: str, to: str, fight: bool = True) -> str:
       a tile: "12,7" on this map, "FortreeCity 25,8" from anywhere
     On every map it passes through, the trip beats the trainers left there and picks up the item balls;
     battles are fought as an average player would (one line each in the reply) and a worn-out party is
-    healed at a Pokémon Center first. It hands back to you for what is yours to decide: a boss, a wild
+    healed at a Pokémon Center first. It flies first (from the 3rd Badge) where that is much shorter than the walk.
+    A long trip comes back "Still on the way": call `go` again. It hands back to you for what is yours to decide: a boss, a wild
     Pokémon of your type you don't have, a loss, a question. It knows the maps, not the story: where a
     story event or a missing Badge blocks the road, it says there is no way, and names who stands there if it can.
     A Strength boulder in the way is pushed where one push does it; where it is a puzzle, the boulders are taken off
@@ -245,9 +256,12 @@ def go(name: str, to: str, fight: bool = True) -> str:
         label = target[3]
     elif target[0] == "maps" and len(target) > 3:
         label, flight = target[2], target[3]
+    elif target[0] != "wild" and not nested:  # anywhere else far off (a person, a map): by air first, as a player would
+        flight = far_town(g, set(target[1]) if target[0] == "maps" else {target[1]})
     pressed, been, weighed = set(), {}, set()  # (weighed: the boulders looked at, from where)
     views, arrived, spot = {}, None, None  # (for blocked_by: who stood where on each map of this trip)
-    deadline, heals, cleared, halted = time.monotonic() + CALL_SECONDS, 0, set(), {}
+    deadline, heals, cleared, halted = g.deadline, 0, set(), {}  # (one deadline for the whole call, trips inside it too)
+    later = lambda: f"Still on the way to {label}: this call's time is up. Call `go` again."
     def kept(kind: str) -> None:
         """A snapshot of the spot, to try the same call again by hand: the League's "No way" and Victory Road's loop (ten
         runs, Dec 20) showed in no copy made afterwards. states/KIND.ss holds the last one, stops.log every one."""
@@ -258,7 +272,7 @@ def go(name: str, to: str, fight: bool = True) -> str:
 
     for _ in range(120):
         if time.monotonic() > deadline:
-            return told() + f"Still on the way to {label}: this call's {CALL_SECONDS // 60} minutes are up. Call `go` again." + g.poll()
+            return told() + later() + g.poll()
         if fight and target[0] != "wild" and not getattr(g, "healing", False):
             front(name, g)
             # (not inside the League: no Center can be reached there, and the trip must go on to the next room. Ground and Grass sat there, Dec 18)
@@ -271,7 +285,7 @@ def go(name: str, to: str, fight: bool = True) -> str:
                     g.healing = False
                 where = center_name(folder_now(g)) if is_center(folder_now(g)) else ""
                 heard.append(f"(The party was worn out: healed at {where or 'a Pokémon Center'} on the way.)")
-                if worn_out(g):
+                if worn_out(g) and time.monotonic() < deadline:
                     return told() + "The party is worn out and the Pokémon Center could not be reached:\n" + healed
                 if where and target[0] == "maps" and len(target) > 3:  # a Center was where the trip went: no walk on to the one chosen before
                     return told() + f"You are on {folder_now(g)}." + g.poll()
@@ -390,10 +404,10 @@ def go(name: str, to: str, fight: bool = True) -> str:
             live = next((o for o in g.objects() if o["local"] == number + 1 and o["here"]), entry) if there == folder else entry
             spot = (live["x"], live["y"])
             arrived = lambda b, came: b.folder == there and b.beside(came, spot) is not None
-        elif flight:
-            arrived = lambda b, came: b.json.get("map_type") in OUTDOORS
         else:
             arrived = lambda b, came: b.folder in target[1]
+        if flight:  # out under the open sky first
+            arrived = lambda b, came: b.json.get("map_type") in OUTDOORS
         # The League's doors open one by one, as each room's trainer is beaten: a target further in is walked to room
         # after room (ten runs got "No way" to DRAKE or WALLACE from the lobby, Dec 19).
         far = target[1] if target[0] in ("person", "tile") else next(iter(target[1])) if target[0] == "maps" and len(target[1]) == 1 else ""
@@ -502,6 +516,8 @@ def go(name: str, to: str, fight: bool = True) -> str:
             said = mossdeep(g)
             if said:
                 return said
+            if said is None:
+                deadline = float("inf")  # it failed: go on to say so, not "call again" for ever
             continue
         if "PUSHABLE_BOULDER" in g.can():  # (also when a way round through other rooms was planned: it led back here, in a loop)
             # Strength boulders (Seafloor Cavern, Victory Road). Where one push opens the way, it is pushed. shortcut: the
@@ -631,7 +647,7 @@ def go(name: str, to: str, fight: bool = True) -> str:
                     fought = True
                     break
             g.refresh()
-            if fought:
+            if fought or time.monotonic() > deadline:  # (out of time: the trip to a trainer came back part way)
                 been.clear()
                 continue
         coast = lambda fs: ("DEWFORD" if all(re.match(r"(Dewford|GraniteCave|Route10[67])", f) for f in fs) else
@@ -813,7 +829,7 @@ def clear_map(name: str, g: Game, heard: list[str], deadline: float) -> str:
             if not left or g.map_folder() != folder:
                 break
             if time.monotonic() > deadline:
-                return f"This call's {CALL_SECONDS // 60} minutes are up: call it again."
+                return "This call's time is up: call it again."
             me = g.player()
             came = a.reach((me["x"], me["y"]), me["elevation"], me["surfing"], in_the_way(g, a, me), can=g.can())
             near = [t for t in left if a.beside(came, spots[t]) is not None]
@@ -832,6 +848,8 @@ def clear_map(name: str, g: Game, heard: list[str], deadline: float) -> str:
             elif not free(g):
                 return last
             if left[0] in unbeaten():  # out of reach, or only a line to say
+                if time.monotonic() > deadline:
+                    continue  # ...or the walk to them was cut for time: not out of reach
                 skipped.add(left[0])
         done = g.status.setdefault("items", [])
         for n, o in enumerate(a.json["object_events"], 1):
@@ -872,5 +890,5 @@ def sweep(name: str) -> str:
     heard: list[str] = []
     g.heard = heard
     stop = settle(name, g, *g.advance(), heard) if not ready(g) else ""
-    stop = stop or clear_map(name, g, heard, time.monotonic() + CALL_SECONDS)
+    stop = stop or clear_map(name, g, heard, g.deadline)
     return tell(g, heard, True) + (stop if stop else report(g, "free", []))
