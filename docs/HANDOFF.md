@@ -58,15 +58,11 @@ is lost, carry on from here:
   and the options for six screens (`app/dev_scripts/monotype_ui_options.py`). Also open with the owner: Juan (79%
   first try, target about 55), Wallace (92%, target 70-75), Brawly (48%), Tate & Liza (81%), the matchup hint
   (`TXT-012`), archiving the machines. Nothing of balance is simulated or built before their word.
-- Built since the leads reported, on `dev` and `master` (`c1225935bb`): `TLS-025` to `TLS-030`, `TLS-035`, `BUG-009`,
-  `ANI-016`, the wording tickets `TXT-005` to `011`, the route finder's batch (`TLS-037`, `039`, `040`, `042`, `043`,
-  `044`, `047`) and the replies batch (`TLS-038`, `041`, `048` to `051`; a trip or a training now hands back after
-  90 seconds and a far trip flies first). The replies batch reached the round-2 machines while they played (a
-  checkout of the tool files; NORMAL has not been sent it: it waited for the owner's approval of its start line).
-  In work when this was written: `TLS-045`, `031`, `036`, `032`, `046`, `052`, `034`, `033`, `024` (one coder, branch
-  `t/TLS-045`) and `UI-016`, `UI-017`, `SPR-003` (one coder, `t/UI-016`). Still to do: new versions of Rock Slide,
-  Bite and Rock Tomb as before-and-after sheets (`ANI-009`, `010`, `015`), a doc-keeper, the rounds' rows in
-  `rounds.md`.
+- Built since round 1's leads reported, all on `master` (`9bbddcdc15`): every tool ticket `TLS-025` to `TLS-052`,
+  `BUG-009`, `ANI-016`, the wording tickets `TXT-005` to `011` and `TXT-013`, `UI-016`, `UI-017`, `SPR-003`. A trip
+  or a training now hands back after 90 seconds and a far trip flies first. New versions of Rock Slide, Bite and
+  Rock Tomb (`ANI-009`, `010`, `015`) are on the branch `t/ANI-009` (kept safe in the session branch too): they wait
+  for the owner's yes, move by move.
 - The owner's word on Dec 26, before deciding anything of the above: two more rounds of 54 games (three starters
   of every type, the same players), one after the other, to gather more tickets. The first starts when the fixes in
   work (the wording tickets, the route finder's batch, `ANI-016`) are on `master`; the second when the first has
@@ -77,6 +73,22 @@ is lost, carry on from here:
   `all54`). On board that `all54` did not have: the wording tickets `TXT-005` to `011`, the route finder's batch,
   `TLS-029`, `TLS-035`, `ANI-016`. Each machine sends one message when its three games are over and makes its own
   album sheets. Collect as `all54` was collected (`agents/players/README.md`); round 3 (`r3x54`) starts after that.
+- Round 2 is over but for Normal (Dec 26, 10:00 UTC): 51 games collected on `dev`, 50 with 8 Badges; Normal's
+  machine started late (09:33 UTC, after the owner approved its start line) and reports by itself. The leads read
+  the first 48 games and filed 31 tickets: `TXT-014` to `020` (wording), `TLS-053` to `062` (tools), `BUG-010` (one
+  suspected fault), `UI-023`, `UI-024` and `UI-010` again, `ANI-017` to `023`, `SPR-007` to `009`; the balance
+  digest is `agents/results/balance_r2x54.md`. The finding that matters: since the far trips fly first, round 2's
+  players flew 1,639 times (round 1: 126), beat about 40 fewer trainers a game, reached Juan two levels lower and
+  lost many more Gym fights. Round 1 is an explorer, round 2 a flyer (`TLS-055`).
+- The owner's word on that (Dec 26): round 3 plays half its games as explorers and half as flyers, and the mean of
+  the two is the difficulty figure. And when round 2 is complete, one page like the night report: the open
+  tickets, a pick for every balance ticket (both rounds weighed, and what players of Pokémon games generally say),
+  every screen option drawn, sprite options, and a before-and-after GIF for each animation ticket. The page is built
+  in the scratchpad (`r2/report/build.py`, not in the repository) and goes out as a private artifact.
+- In work when this was written: coders on `t/TXT-014` (the seven wording tickets), `t/TLS-053` (seven tool
+  tickets) and `t/ANI-011` (new versions of six moves, on top of `t/ANI-009`); still to start: the other seven
+  moves (`ANI-013`, `017`, `018`, `020`, `022`, `023`), sprite options for `SPR-007` to `009`, `TLS-055` as a
+  switch for the fleet (explorer or flyer per game), `TLS-061`, `TLS-062`, `BUG-010`.
 - GitHub's checks do not run: Actions is switched off for the repository (the API says so; no run since Dec 25,
   23:22 UTC, and the two before it were red on the document check, put right in `tests/docs_check.py`). Switching
   it on is the owner's; until then the checks are run by hand here before `dev` goes to `master`.
