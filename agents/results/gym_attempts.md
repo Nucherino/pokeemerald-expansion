@@ -18,15 +18,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | JUAN rematch | 1 | 1 | 1.0 | 2.0 | 0.0 |
 | ROXANNE rematch | 2 | 2 | 1.0 | 8.5 | 5.5 |
 | BRAWLY rematch | 1 | 0 | - | - | - |
-| WATTSON rematch | 2 | 2 | 1.0 | 7.0 | 7.0 |
-| FLANNERY rematch | 2 | 2 | 1.0 | 8.0 | 0.0 |
-| NORMAN rematch | 2 | 2 | 1.0 | 8.5 | 0.5 |
+| WATTSON rematch | 3 | 3 | 1.0 | 7.3 | 4.7 |
+| FLANNERY rematch | 3 | 3 | 1.0 | 8.0 | 0.0 |
+| NORMAN rematch | 3 | 3 | 1.0 | 8.3 | 0.3 |
+| WINONA rematch | 2 | 2 | 1.0 | 7.5 | 3.0 |
 | SIDNEY | 2 | 2 | 1.0 | 3.0 | 8.5 |
 | PHOEBE | 2 | 2 | 1.0 | 3.0 | 0.0 |
 | GLACIA | 2 | 2 | 1.0 | 1.0 | 0.0 |
 | DRAKE | 2 | 2 | 1.0 | 1.0 | 0.0 |
 | WALLACE | 2 | 2 | 1.0 | 6.0 | 0.0 |
-| WINONA rematch | 1 | 1 | 1.0 | 7.0 | 6.0 |
 | TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 9.0 | 1.0 |
 
 ## ice-average-0-all54
@@ -79,6 +79,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY rematch, try 3: lost** (+8 above; before: 0 wild, 0 trainers, 2 min)
   - GLALIE:66 GLACEON:61 AVALUGG:62 BEARTIC:64 ABOMASNOW:60 ABOMASNOW:59
   - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **WATTSON rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 8 min)
+  - GLALIE:66 GLACEON:61 AVALUGG:63 BEARTIC:64 ABOMASNOW:60 ABOMASNOW:60
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 3 min)
+  - ABOMASNOW:61 GLACEON:61 AVALUGG:64 BEARTIC:65 GLALIE:66 ABOMASNOW:60
+  - against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **NORMAN rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 3 min)
+  - ABOMASNOW:61 GLACEON:62 AVALUGG:64 BEARTIC:65 GLALIE:66 ABOMASNOW:60
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **WINONA rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 7 min)
+  - ABOMASNOW:61 GLACEON:63 AVALUGG:65 BEARTIC:66 GLALIE:66 ABOMASNOW:61
+  - against GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
 
 ## ice-average-1-all54
 

@@ -111,3 +111,16 @@
 - [12:09, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 3. Party: GLALIE:66 GLACEON:61 AVALUGG:62 BEARTIC:64 ABOMASNOW:60 ABOMASNOW:59. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
 - [12:14, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to BRAWLY_5: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58. Party: GLALIE:66 GLACEON:61 AVALUGG:63 BEARTIC:64 ABOMASNOW:60 ABOMASNOW:60.
 - [12:14, 8 badges, RustboroCity_PokemonCenter_1F] [12:20] Lost Brawly rematch #3 (Rustboro heal). Brawly team = all Fighting, Close Combat OHKOs most of our Ice team (2x weak). Got Medicham, Machamp, Mienshao, Hitmonlee, Hitmontop down but Hariyama won. Plan: beat Wattson/Flannery/Norman/Winona first (they count toward Victory Road), train team up, then Brawly again with X items/Dire Hit/Revives.
+- [12:18, 8 badges, RustboroCity] [12:20 take-over] Brawly rematch lost 3x (all-Fighting team). Plan: rematch the other leaders first (Wattson, Flannery, Norman, Winona, Tate&Liza), gain levels, then return to Brawly with a better plan. Heading to WATTSON in Mauville.
+- [12:23, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GLALIE:66 GLACEON:61 AVALUGG:63 BEARTIC:64 ABOMASNOW:60 ABOMASNOW:60. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [12:25, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [12:26, 8 badges, MauvilleCity_Gym] [12:30] Wattson rematch WON on auto (Glalie+Abomasnow fainted, rest fine). Got Basement Key (Wattson's Favour: switch off generator in New Mauville, optional). Next: FLANNERY (Lavaridge), NORMAN, WINONA, TATE&LIZA, then BRAWLY last.
+- [12:28, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: ABOMASNOW:61 GLACEON:61 AVALUGG:64 BEARTIC:65 GLALIE:66 ABOMASNOW:60. Theirs: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [12:33, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [12:33, 8 badges, LavaridgeTown_PokemonCenter_1F] [12:40] Flannery rematch WON (auto, 19 turns, 4 fainted). Next: NORMAN (Petalburg), WINONA (Fortree), TATE&LIZA (Mossdeep), BRAWLY last.
+- [12:37, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: ABOMASNOW:61 GLACEON:62 AVALUGG:64 BEARTIC:65 GLALIE:66 ABOMASNOW:60. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [12:42, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [12:42, 8 badges, PetalburgCity_PokemonCenter_1F] [12:50] Norman rematch WON (auto). Next: WINONA (Fortree), TATE&LIZA (Mossdeep), BRAWLY last.
+- [12:49, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: ABOMASNOW:61 GLACEON:63 AVALUGG:65 BEARTIC:66 GLALIE:66 ABOMASNOW:61. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [12:51, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [12:52, 8 badges, FortreeCity_PokemonCenter_1F] [13:00] Winona rematch WON (auto, 8 turns). Next: TATE&LIZA (Mossdeep), BRAWLY last (Dewford).
