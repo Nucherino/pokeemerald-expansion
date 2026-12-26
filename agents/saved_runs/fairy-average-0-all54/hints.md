@@ -1,1 +1,2 @@
 - [7:08, 6 badges, LilycoveCity] Team Aqua hides in the cove of Lilycove City; where exactly is the way by Surf to their cave from Lilycove (Next line says SURF to its cave)?
+- [8:06, 7 badges, Underwater_SeafloorCavern] After the Seafloor Cavern (Team Aqua submarine, Dive from Route 128), the quest log still says to dive to the Seafloor Cavern; where is Archie / Team Aqua's next step, and how do I reach it?

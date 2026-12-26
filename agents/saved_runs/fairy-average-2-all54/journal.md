@@ -56,3 +56,5 @@
 - [6:13, 6 badges, MtPyre_Summit] [6:15, 6 badges, MtPyre_Summit] Resumed run at Mt. Pyre summit (23,11). Party: Rapidash Galar L45, Dachsbun L46, Clefairy L47, Azumarill L45, Grimmsnarl L42, Granbull L50. Next story: Mossdeep sea route blocked; reach Mt Pyre summit (done), then follow story.
 - [6:24, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:30, 6 badges, MagmaHideout_2F_1R] (auto) Caught: TOGEPI:42. Party: RAPIDASH_GALAR:45 DACHSBUN:46 CLEFAIRY:47 AZUMARILL:46 GRIMMSNARL:43 GRANBULL:50.
+- [6:44, 6 badges, Route109] [6:44, 6 badges, Route109] Took over run. Party: Granbull L51, Dachsbun L47, Clefairy L48, Azumarill L48, Grimmsnarl L44, Rapidash-Galar L46. Next: Captain Stern at Slateport harbor (sea to Mossdeep).
+- [6:58, 6 badges, AquaHideout_1F] Took over at AquaHideout_1F (Lilycove cove hideout), 6 badges, play 6:58. Team: Rapidash-Galar L47, Dachsbun L48, Clefairy L49, Azumarill L49, Grimmsnarl L44, Granbull L52. Next: clear Aqua hideout to unblock sea route to Mossdeep.

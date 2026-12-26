@@ -68,3 +68,8 @@
 - [6:41, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [7:00, 6 badges, MagmaHideout_4F] [6:41+] Run taken over at MagmaHideout_4F (6 badges). Next per state: Captain Stern at Slateport harbor (sea to Mossdeep blocked by Wailmer). Gardevoir at 104/128.
 - [7:07, 6 badges, Route120] (auto) Caught: MILCERY:42. Party: GARDEVOIR:46 AZUMARILL:48 TOGETIC:49 TINKATON:45 CLEFAIRY:50 GRANBULL:49.
+- [7:38, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GRANBULL:52 AZUMARILL:51 TOGETIC:51 TINKATON:47 CLEFAIRY:52 GARDEVOIR:48. Theirs: CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52.
+- [7:42, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:42, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GRANBULL:53 AZUMARILL:52 TOGETIC:52 TINKATON:48 CLEFAIRY:53 GARDEVOIR:49.
+- [7:44, 7 badges, MossdeepCity_PokemonCenter_1F] [7:45, 7 badges, MossdeepCity] Badge 7 MIND won vs TATE&LIZA (Claydol, Xatu, Grumpig, Gardevoir, Lunatone, Solrock; won with auto after a heal in between). Party: Granbull 53, Azumarill 52, Togetic 52, Tinkaton 48, Clefairy 53, Gardevoir 49 (learned Moonblast). Got TM45 Calm Mind. Mossdeep gym is a long multi-trainer walk; heal mid-way. Next: Mossdeep/Sootopolis route, Victory Road.
+- [7:52, 7 badges, MossdeepCity_StevensHouse] [7:55, 7 badges, MossdeepCity_StevensHouse] Team Magma raid at Space Center cleared with Steven (Azumarill+Granbull double, Maxie/Tabitha). Got HM08 Dive from Steven. Next: Sootopolis via Surf/Dive; Wailmer blocks the sea route, check state for road.
