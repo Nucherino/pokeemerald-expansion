@@ -68,3 +68,7 @@
 - [8:38, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [8:38, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: MAGNETON:54 PERRSERKER:52 KINGAMBIT:50 BRONZONG:48 KLINKLANG:52 TOGEDEMARU:47.
 - [8:38, 7 badges, MossdeepCity_Gym] [~8:40, 7 badges (MIND from Tate&Liza), Mossdeep Gym] Badge 7 won vs Tate&Liza (Claydol, Xatu, Solrock, Gardevoir, Grumpig, Lunatone). Got TM45 Calm Mind. Next: Badge 8 (Sootopolis? check Next in state), Team Aqua hideout in Lilycove cove via Surf. Klefki guardian at Rusturf Tunnel (Route 116) is a Jasmine errand.
+- [8:47, 7 badges, MossdeepCity_StevensHouse] [8:47, 7 badges, Mossdeep] Maxie beaten at Space Center (Steven helped). Got HM08 Dive from Steven. Heading to Sootopolis for badge 8 (Team Aqua hideout in Lilycove cove still open).
+- [9:01, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [9:08, 7 badges, Route128] [9:08, 7 badges, Route128] Took over again. Team: Magneton L58, Perrserker L54, Kingambit L51, Bronzong L50, Klinklang L54, Togedemaru L49. Next: Dive on Route 126 into Sootopolis for badge 8 (Wallace in Cave of Origin area). Team Aqua hideout in Lilycove cove still open.
+- [9:18, 7 badges, SootopolisCity] [9:17, 7 badges, CaveOfOrigin_B1F] Wallace told me: Sky Pillar answers only after 3 trials (Klefki at Rusturf Tunnel first). Plan: badge 8 Juan at Sootopolis Gym (Archie/Maxie were blocking gym door earlier), then Sky Pillar trials.

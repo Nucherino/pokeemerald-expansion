@@ -67,3 +67,4 @@
 - [8:10, 7 badges, MossdeepCity_StevensHouse] [8:10, 7 badges, MossdeepCity_StevensHouse] Won Space Center vs Maxie/Tabitha with Steven (Kingambit+Lucario did it). Got HM08 Dive from Steven. Next: Sootopolis gym (8th badge), then Victory Road / League.
 - [8:28, 7 badges, Route127] [8:28, 7 badges, Route127] Took over run again (steel-average-1-all54). Party: Klinklang L54, Kingambit L56, Klefki L51, Doubladé L53, Lucario L50, Tinkaton L48. Next: Dive on Route 128 to Seafloor Cavern (Team Aqua), then Sootopolis gym (8th badge).
 - [8:32, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [9:04, 7 badges, RusturfTunnel] [8:40, 7 badges, RusturfTunnel] Trial 1 of 3 passed (Klefki caught, Master Ball + Iron Plate). Next trial: Aggron on Route 110 (New Mauville), then the 3rd. Then Sky Pillar (Route 131). Sootopolis gym blocked by water/Archie for now.

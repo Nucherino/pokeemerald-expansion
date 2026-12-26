@@ -1,3 +1,5 @@
 - [2:15, 2 badges, SlateportCity_OceanicMuseum_2F] Captain Stern is not in the Slateport Oceanic Museum where the quest log says; I can't find him. Where is he and where do the Devon Goods go?
 - [5:17, 4 badges, PetalburgCity_Gym] In Petalburg, the path to Norman's gym (PetalburgCity_Gym) says there is no way on foot, and the gym's accuracy-room doors show signs; I have 4 badges and the quest log says Norman's gym is next.
 - [8:04, 6 badges, SlateportCity] Captain Stern at the Slateport harbor for the sea route to Mossdeep: I cannot find him on the Slateport map or in the shipyard (only a scientist there).
+- [8:58, 7 badges, SootopolisCity] Sootopolis City gym door (31,32) says 'The door is closed' and the path is blocked; what opens it, is it after the Team Aqua seafloor cavern / Dive on Route 128?
+- [9:18, 7 badges, SootopolisCity] In Sootopolis City, Archie stands in front of the Gym door at (31,33) and only repeats 'KYOGRE! It's no good!' when talked to, so the Gym (Juan, badge 8) can't be entered.

@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 00:24
+# Agent reports, Dec 26 00:40
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -65,7 +65,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **2:00 DewfordTown_Gym**: Battle move menu: the move list shows PP and type only in small text, and the type-effectiveness of each move against the foe is not shown, so it is easy to pick a stat move like Hone Claws in a fight. A short effectiveness hint next to each move would help.
 - **8:38 MossdeepCity_Gym**: Battle switch/choice menus in double battles are confusing: after choosing 'switch 3' the game asked what the active Pokémon would do instead of sending the new one in, and 'switch KINGAMBIT' errored saying it was already coming in. A clearer prompt would name the slot and the incoming Pokémon, and a summary of which switch is queued would help. I did not open the summary pages in this session.
 
-## Lost, and asked for help (13)
+## Lost, and asked for help (14)
 
 ### steel-average-0-all54 (7 badges, playing)
 - **0:53 Route104_MrBrineysHouse**: Devon's goods are returned; the quest says to deliver the letter to a sailor who goes to Dewford, but Mr. Briney's boat / sailor isn't visible at Route104_MrBrineysHouse. Where is the boat to Dewford?
@@ -85,4 +85,5 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:17 PetalburgCity_Gym**: In Petalburg, the path to Norman's gym (PetalburgCity_Gym) says there is no way on foot, and the gym's accuracy-room doors show signs; I have 4 badges and the quest log says Norman's gym is next.
 - **8:04 SlateportCity**: Captain Stern at the Slateport harbor for the sea route to Mossdeep: I cannot find him on the Slateport map or in the shipyard (only a scientist there).
 - **8:58 SootopolisCity**: Sootopolis City gym door (31,32) says 'The door is closed' and the path is blocked; what opens it, is it after the Team Aqua seafloor cavern / Dive on Route 128?
+- **9:18 SootopolisCity**: In Sootopolis City, Archie stands in front of the Gym door at (31,33) and only repeats 'KYOGRE! It's no good!' when talked to, so the Gym (Juan, badge 8) can't be entered.
 
