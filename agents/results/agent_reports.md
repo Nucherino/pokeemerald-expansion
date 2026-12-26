@@ -1,10 +1,10 @@
-# Agent reports, Dec 26 01:40
+# Agent reports, Dec 26 01:46
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (2)
 
-### dragon-average-0-all54 (8 badges, playing)
+### dragon-average-0-all54 (8 badges, done)
 - **11:29 Route119_WeatherInstitute_2F**: WeatherScientist on Route119_WeatherInstitute_2F: his dialogue is cut off mid-sentence ("...the rain stays un…") and repeats the same cut line on every interact, so the rest of what he says (and how to ask for a storm) never shows.
 
 ### dragon-average-2-all54 (8 badges, done)
@@ -12,10 +12,10 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (6)
 
-### dragon-average-0-all54 (8 badges, playing)
+### dragon-average-0-all54 (8 badges, done)
 - **4:12 LavaridgeTown_PokemonCenter_1F**: Goomy began evolving at Lv30 (Sliggoo) and pressing B on the move prompt cancelled it: 'Huh? Goomy stopped evolving!' Evolution should not be cancellable by a stray B press, or at least the prompt should warn. Also Drampa (wild, Fiery Path) KO'd Cyclizar L33 in one hit from full while we had not seen it coming; a Dragon/Normal foe at 29 hit hard.
 
-### dragon-average-1-all54 (8 badges, playing)
+### dragon-average-1-all54 (8 badges, done)
 - **1:51 Route110**: Rival MAY on Route 110 (Minun L15, typed ELECTRIC/ICE here) with Icy Wind is a whiteout for an all-Dragon team: Icy Wind is x4 on Noibat (Flying/Dragon, KO'd a full 48HP Noibat in one hit) and 2x on Bagon/Goomy (38 dmg each). Lost Noibat L21, Goomy L20, Bagon L20 without landing a real hit. Monotype Dragon players have no answer to Ice here; consider a non-Ice Minun or a warning.
 - **2:13 PetalburgCity_PokemonCenter_1F**: Rival May's Froslass (L17, Ice/Ghost) on Route 110 is brutal for a Dragon/Flying monotype: Ice Fang is 4x on Noibat and 2x on Goomy/Bagon, and it one-shot two Noibat at L21-23 and a Goomy in a row, with Hex to finish. Noibat's Ice weakness makes it a liability in this fight; the team lost 5 times over several visits. Consider a smoother early Ice answer or softer May team for the monotype.
 
@@ -26,9 +26,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (23)
+## Reviews (26)
 
-### dragon-average-0-all54 (8 badges, playing)
+### dragon-average-0-all54 (8 badges, done)
 - **0:41 RustboroCity_Gym**: Stone Badge from Roxanne with a three-Pokémon dragon-only team at around level 13-14, won in 15 turns with some healing before. The Gym's Rock types are fine for Dragon attacks, though the team gets worn down fast and the Dragon-only catch pool feels thin so far (Noibat and Goomy were the only dragons on the early routes). Roxanne's dialogue about 'no chapter on dragon types' is a nice touch. Training is slow because Route 104 wild fights knock out the low-level party quickly.
 - **1:51 DewfordTown_Gym**: Score 3/5. Brawly was a real wall: the dragon team is neutral to Fighting, so only Noibat's Flying moves really worked, and a Fake Out / Force Palm chain took three of my four Pokémon. Fun moments were the Noibat sweep and the Knuckle Badge, but grinding levels for a gym feels slow with monotype dragon options. Team: Noibat L21 is the star, Dratini and Goomy are fragile against Fighting, and I'd like more dragon-typed options earlier.
 - **2:40 MauvilleCity_Gym**: Third badge (Dynamo) won. Wattson's gym was a fun trap-door gimmick and the Dragon team handled electric types well. Wally's rival fight and the trainer line in the gym were straightforward; heavy grinding on Route 110 got the team up to L23-26. Wattson's Manectric was the biggest threat, and the whole team needed a heal in between.
@@ -36,8 +36,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:57 FortreeCity_PokemonCenter_1F**: 8/10 Playing a Dragon-only team through the Gyms has been fun: the type chart forces real planning, and evolutions like Noibat into Noivern felt like a reward. The Flannery and Norman fights were tough and needed team rebuilding, which I liked. Heal and fly work smoothly, though `heal` picks the nearest Center, and it sometimes flies you back to a far town, which wastes time. The Route 119 Team Aqua trainer string is long but easy with auto. Overall a solid, well-paced stretch.
 - **8:31 MossdeepCity_Gym**: 8/10. The monotype Dragon team is a fun identity, and the Mossdeep twins' double battle with Tate & Liza is a memorable gym. The Gym's internal layout is confusing, though: BLAKE and SAMANTHA sat behind "no way from this spot" with no clear hint of what to do, and the path had to be found by trial. Route and team-building choices feel rewarding. Pacing is generous with the trainers at the Gym and the levels climb quickly.
 - **10:33 SootopolisCity_Gym_1F**: 8/10 for the Sootopolis Gym fight: Juan's team is a nice mixed water/ice set, and the win took 29 turns, which felt long for a boss with mostly Fairy and Water types that resist my dragons. The Dragon-theme speech is a fun touch. Overall the monotype dragon run is satisfying, though the mid-game grinding to keep levels up is a bit heavy.
+- **13:43 LittlerootTown_BrendansHouse_2F**: 8/10. I took over at the Hall of Fame, so this review rests on the run's notes and the final state, not on my own play of the whole game. The best part was the all-Dragon monotype team: Turtonator, Dragonite, Goodra, Dragapult, Noivern and Cyclizar reached the Elite Four and Champion Wallace at levels 67 to 74, and most of the fights were won without trouble. The worst part was Glacia, where Mega Glalie's Ice Shard one-shot Dragonite and the first try was lost, so the Ice/Rock Mega form is a sharp spike in difficulty. The team did feel powerful against the strong bosses, though its only real weakness is Ice, which the Elite Four's Glacia exposed. The Hall of Fame came after a steady, fairly short run.
 
-### dragon-average-1-all54 (8 badges, playing)
+### dragon-average-1-all54 (8 badges, done)
 - **0:45 RustboroCity_Gym**: Score 3/5. Beating Roxanne with an all-Dragon team was satisfying but close: Bagon at 5 HP had to be saved by a Potion, and the Rock types are neutral to most of my moves, so the gym felt like a grind of Dragon Breath. The fun part was the tension of the last few turns and the Stone Badge; what dragged was the long loss-and-retrain loop before the rematch. Confusing: nothing major, the game explains the badge and TM well. My team (Bagon, Noibat, Goomy) feels thin: Dragon-type coverage is narrow, so I will need a better second line before the next gym.
 - **1:32 DewfordTown_Gym**: Brawly's gym went smoothly; Flying-type Noibat resisted his Fighting moves. Route 104 to Dewford by Mr. Briney's boat with trainers along the way was a nice pace. Dragon-only team is limited on variety though: my team is mostly three Noibat, and wild Dragon types are rare on the routes so far.
 - **2:48 MauvilleCity_Gym**: Score 3/5. The Dragon-only team makes every fight a grind: Electric and Ice attackers hit us for 2x-4x, Wattson's Manectric kept healing with Super Potions, and Emolga's Aerial Ace hit a Noibat for ~28 each turn, so the gym took several tries and felt like luck. Fun moments were Cyclizar's Quick Attack finishing Manectric and the Breaking Swipe/Quick Attack combo closing out Electrike. The stretch dragged mainly through repeated losses to May on Route 110 and the Mauville rematches; I'd like a clearer hint of which types the gym leader uses before the fight. The Dragon type is fun to build around (Cyclizar and Noibat feel great), but its weaknesses to Ice and Dragon-resistant Electric make the single-type restriction feel punishing without a bigger roster.
@@ -46,6 +47,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:18 FortreeCity_Gym**: 8/10 for the Winona fight: the Dragon-type team cruised through Winona's flyers in doubles, with the leader's Dodrio, Skarmory, Swablu, Tropius, Pelipper and Swellow all pressing hard at L43-45, and the gym was a satisfying step up. Healing at Fortree's Pokémon Center between the trainer rooms made the gym easy to run as a sequence. The Kecleon blocking the Fortree road was an unexpected hurdle, but the Devon Scope prompt explained it cleanly. Overall the mid-game pace feels fair, and the grind needed for the level curve was modest.
 - **9:11 MossdeepCity_Gym**: 8/10 Mossdeep's twin gym is a fun double battle, and Tate&Liza's Lunatone/Solrock/Chimecho/Girafarig are fair for a Dragon team; the Mind Badge reward (Calm Mind) feels earned. The gym is long, though: the trainers are spread over the whole building and each one is a double battle before you reach the leaders. The Route 124 swimmers on the way are a lot of single fights in a row. Overall solid, a bit slow in the middle.
 - **11:26 SootopolisCity_Gym_1F**: 6/10. The Sootopolis gauntlet felt like a real climax: Juan's team of Walrein, Lapras, Whiscash and Gorebyss kept hitting my all-Dragon team with Ice Beam for 2x, and the comebacks (Full Restore, Max Revive, Hyper Potions on Drampa at 1 HP) were tense and satisfying. Being a mono-Dragon run means Ice is a nightmare: Dragon and Normal dragons get crushed by it while we have almost no resistance, so the fight came down to item stock rather than good strategy. The long trip through Seafloor Cavern, Sky Pillar trials, and PC shuffles with a full party (new catches going to the PC) made the route feel long and fiddly. The team looks great and the moves feel powerful, but it is punishing against strong bosses and running out of healing mid-gym is a real risk.
+- **15:10 EverGrandeCity_HallOfFame**: 8/10 Reached the Hall of Fame as the Champion at 15:11 with an all-Dragon monotype team (Salamence, Cyclizar, Noivern, Goodra, Drampa, Turtonator), and the Elite Four and Wallace were fair with healing between fights. The Dragon-only restriction felt rewarding once the team was levelled, since Dragon moves plus a few coverage picks (Earthquake, Flamethrower, Power Whip) covered most threats. The late Elite Four and Wallace fights were mostly one-sided because the team outlevelled them by 5 to 10, so the final stretch felt a little flat. Credits and Hall of Fame ran without trouble.
+- **15:11 LittlerootTown_BrendansHouse_2F**: 8/10 Best: the all-Dragon monotype team was powerful. Salamence, Noivern, Drampa and Turtonator carried the Elite Four and Wallace, with Earthquake, Flamethrower and Power Whip covering the gaps, and the Hall of Fame came at 15:11. Worst: the late game was too easy, since the team outlevelled the Elite Four and Wallace by 5 to 10 levels and the rematch fights were one-sided. Against the strong bosses the team felt powerful, not stretched, and the Hall of Fame and credits ran without a bug.
 
 ### dragon-average-2-all54 (8 badges, done)
 - **0:55 RustboroCity_Gym**: Score 4/5. Fun: the Dragon-only theme is charming (Scott and Roxanne both remarked on it), and the Noibat catch in Petalburg Woods was a nice bonus. Dragged a little: long walks through Route 104 with many trainers to fight, each one a few turns; Roxanne's gym battle was a close fight at L13 vs her L10-12 team, and Axew/Goomy both ended at 0 HP so healing trips are frequent. Confusing: the start had a Zigzagoon and a Wally tutorial battle that didn't match the notes, and Goomy's and Axew's moves are weak (no real Dragon move before Level ~20 for Axew apart from Dragon Rage-like options). Team feels fine but thin: dragon types have few options against Rock/Ground gyms, so I want Noibat's Dragon Breath and a second Dragon-type catch.
@@ -59,10 +62,10 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (9)
 
-### dragon-average-0-all54 (8 badges, playing)
+### dragon-average-0-all54 (8 badges, done)
 - **1:51 DewfordTown_Gym**: Quest log (SELECT in the START menu): it reads "Open 5 / Done 0" even though we have just earned a Gym Badge, so the Done count looks wrong or never updates. Every entry carries a "NEW" tag that never clears after it is opened, which makes it hard to tell what is new. Also the Next Step text is small and sits in a box that is mostly empty. Suggest clearing the NEW tag on read and updating the Done count when a quest or badge completes.
 
-### dragon-average-1-all54 (8 badges, playing)
+### dragon-average-1-all54 (8 badges, done)
 - **0:46 RustboroCity_Mart**: Rustboro Mart: the shop list comes back as one line of text with prices, and TMs sit with a second clerk ("item=TM" needed), so a player has to know there are two counters. The Mart's main counter screen is hard to find on the map, with no sign saying which clerk sells TMs. Change: label the two counters (Items / TMs & Stones) with a sign or a counter name, and show the shop list as a simple menu with prices beside each item.
 - **1:32 DewfordTown_Gym**: Party screen is hard to tell apart when several Pokémon share a species: three Noibat look the same in the state list. Show nickname or a level/HP tag per slot, or the party index beside each name.
 - **2:48 MauvilleCity_Gym**: The move-learn screen ("Should another move be forgotten...") starts with the cursor on the first move and gives no clear sign which key picks the move to forget; I had to guess that DOWN then A replaces it. Please show "Choose a move to forget" text and highlight the selected slot with a clear A = replace / B = keep prompt at the bottom. I did not open the Options screen (rules), so this is from the move screen only.
@@ -76,7 +79,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Lost, and asked for help (28)
 
-### dragon-average-0-all54 (8 badges, playing)
+### dragon-average-0-all54 (8 badges, done)
 - **8:50 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern after diving from Route 128 there is only a small pool with a submarine (4 Brendan-labelled sprites) blocking the way north; the state says dive to reach the seafloor cavern, and I cannot find Archie or the next step.
 - **9:02 MossdeepCity_Mart**: In Seafloor Cavern (under Route 128, reached by Dive), I can't find how to reach Archie / Team Aqua's boss; Room 7 has water currents and boulder puzzles, and go says no way to ARCHIE_MARINE_CAVE.
 - **9:51 MeteorFalls_1F_1R**: State says the Sky Pillar needs three trials (0 of 3) and the next step is a DRAGALGE waiting in MeteorFalls_1F_1R, but I see no Dragalge on this map view; I don't know where to find it or what the trials are.
@@ -85,7 +88,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **11:25 Route128**: Where is the sea-storm legendary cave (Marine Cave) and how do I get there? go says there is no way from Route 128 by Surf or on foot.
 - **11:38 Route126**: Weather Scientist says rain over Route 127 and to SURF there and DIVE at the dark water. I dove at Route 127, Route 126 and Route 128 exits and found only underwater mazes. Which dark water spot is the Marine Cave entrance?
 
-### dragon-average-1-all54 (8 badges, playing)
+### dragon-average-1-all54 (8 badges, done)
 - **7:53 JaggedPass**: Next says Team Magma hides on Jagged Pass below Mt Chimney, but there is no way to the Magma Hideout from Jagged Pass on foot; where is the entrance?
 - **9:27 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern a submarine (rival brendan objects, SUBMARINE EXPLORER 1) blocks the only way on from the water pool; interacting only shows its text. How do I get past it?
 - **9:47 SootopolisCity**: Sootopolis City Gym door is closed ('The door is closed.') when I walk up to it after surfing in; the quest log still says Team Aqua/Seafloor Cavern. What opens the Sootopolis gym or what is the next story step?

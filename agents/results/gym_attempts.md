@@ -19,15 +19,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON rematch | 3 | 2 | 1.3 | 6.3 | 9.7 |
 | FLANNERY rematch | 3 | 3 | 1.0 | 6.7 | 0.0 |
 | NORMAN rematch | 2 | 2 | 1.0 | 8.0 | 0.0 |
+| SIDNEY | 3 | 3 | 1.3 | 3.3 | 7.0 |
+| PHOEBE | 3 | 3 | 1.3 | 2.7 | 0.0 |
+| GLACIA | 3 | 2 | 1.3 | 5.7 | 0.0 |
+| DRAKE | 3 | 3 | 1.0 | 4.7 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 2.7 | 0.0 |
 | ROXANNE rematch | 2 | 2 | 1.0 | 7.5 | 0.5 |
 | BRAWLY rematch | 2 | 2 | 1.0 | 8.5 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 10.0 | 1.0 |
 | TATE_AND_LIZA rematch | 1 | 0 | 2.0 | 11.0 | 3.0 |
-| SIDNEY | 2 | 2 | 1.0 | 4.0 | 8.5 |
-| PHOEBE | 2 | 2 | 1.0 | 3.0 | 0.0 |
-| GLACIA | 1 | 1 | 1.0 | 5.0 | 0.0 |
-| DRAKE | 1 | 1 | 1.0 | 4.0 | 0.0 |
-| WALLACE | 1 | 1 | 1.0 | 2.0 | 0.0 |
 
 ## dragon-average-0-all54
 
@@ -85,6 +85,30 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 5 min)
   - DRAGAPULT:60 DRAGONITE:60 TURTONATOR:61 CYCLIZAR:65 NOIVERN:64 GOODRA:63
   - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **SIDNEY, try 1: won** (+1 above; before: 4 wild, 15 trainers, 53 min)
+  - GOODRA:68 DRAGONITE:65 TURTONATOR:65 DRAGAPULT:62 NOIVERN:69 CYCLIZAR:69
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - GOODRA:68 DRAGONITE:66 TURTONATOR:65 DRAGAPULT:63 NOIVERN:70 CYCLIZAR:69
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: lost** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - GOODRA:68 DRAGONITE:67 TURTONATOR:66 DRAGAPULT:63 NOIVERN:70 CYCLIZAR:69
+  - against BEARTIC:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE:67
+- **SIDNEY, try 2: won** (+2 above; before: 0 wild, 0 trainers, 1 min)
+  - TURTONATOR:66 DRAGONITE:67 GOODRA:69 DRAGAPULT:64 NOIVERN:70 CYCLIZAR:69
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - TURTONATOR:66 DRAGONITE:67 GOODRA:69 DRAGAPULT:64 NOIVERN:71 CYCLIZAR:70
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: won** (+5 above; before: 0 wild, 0 trainers, 1 min)
+  - TURTONATOR:67 DRAGONITE:68 GOODRA:70 DRAGAPULT:65 NOIVERN:72 CYCLIZAR:70
+  - against BEARTIC:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE:67
+- **DRAKE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - TURTONATOR:67 DRAGONITE:68 GOODRA:70 DRAGAPULT:65 NOIVERN:72 CYCLIZAR:70
+  - against SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 DRAGONITE:65 SALAMENCE:68
+- **WALLACE, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - TURTONATOR:67 DRAGONITE:69 GOODRA:71 DRAGAPULT:66 NOIVERN:73 CYCLIZAR:71
+  - against SWAMPERT:68 PELIPPER:68 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71
 
 ## dragon-average-1-all54
 
@@ -154,6 +178,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **PHOEBE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
   - GOODRA:69 SALAMENCE:71 CYCLIZAR:73 NOIVERN:73 TURTONATOR:69 DRAMPA:73
   - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - TURTONATOR:69 SALAMENCE:71 CYCLIZAR:73 NOIVERN:74 GOODRA:70 DRAMPA:74
+  - against BEARTIC:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE:67
+- **DRAKE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - TURTONATOR:69 SALAMENCE:72 CYCLIZAR:74 NOIVERN:74 GOODRA:70 DRAMPA:74
+  - against SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 DRAGONITE:65 SALAMENCE:68
+- **WALLACE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 3 min)
+  - TURTONATOR:70 SALAMENCE:73 CYCLIZAR:75 NOIVERN:75 GOODRA:71 DRAMPA:75
+  - against SWAMPERT:68 PELIPPER:68 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS_MEGA:71
 
 ## dragon-average-2-all54
 
