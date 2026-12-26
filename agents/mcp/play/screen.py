@@ -54,6 +54,16 @@ class ReadsScreen:
         context = self.at["sGlobalScriptContext"]
         return self.u8(context + 1) == 2 and self.u32(context + self.native_at) & ~1 == self.at["WaitForAorBPress"] & ~1
 
+    def yes_no_box(self) -> bool:
+        """The battle script's own Yes/No box is up ("Use next Pokémon?"): no task and no controller asks for it."""
+        command = self.u8(self.u32(self.at["gBattlescriptCurrInstr"]))
+        return (self.u32(self.at["gBattleScriptingCommandsTable"] + 4 * command) & ~1 == self.at["Cmd_yesnobox"] & ~1
+                and self.u8(self.at["gBattleCommunication"]) == 1)  # 1: the box is drawn
+
+    def asks_use_next(self) -> bool:
+        """The box up is "Use next Pokémon?": a wild battle, yours has fainted. Yes brings the party screen, No runs."""
+        return self.in_battle() and self.yes_no_box() and not self.battler(0)["hp"]
+
     def new_text(self) -> str | None:
         # (the evolution scene writes in both, in and out of a battle: its "replace a move?" went by unread, Dec 22)
         battle, both = self.in_battle(), "Evolution" in self.screen()
@@ -156,6 +166,11 @@ class ReadsScreen:
             if text and is_news(text, decode(self.e.read(self.save2(), 8))):
                 self.news = self.news[-19:] + [text]  # kept for the reply, however much is said after it (replies.with_news)
             battle, screen = self.in_battle(), self.screen()
+            if text and not battle:  # the field's lines, kept for the automatic battler: what is said after a fight (TLS-050)
+                if self.field and text.startswith(self.field[-1]):
+                    self.field[-1] = text
+                else:
+                    self.field = self.field[-11:] + [text]
             if battle and (text or script != (script := self.u32(self.at["gBattlescriptCurrInstr"]))):
                 # The turn is moving on: a new line, or the battle script at a new command. (Weather, an ability pop-up and a form
                 # change in a row say nothing for over 150 frames: double battles on Dec 18 were called "waiting" mid-turn.)
@@ -208,6 +223,8 @@ class ReadsScreen:
                     self.learned = getattr(self, "learned", []) + ["(Your party is full: the catch went to the PC box.)"]
                     idle = 0
                     continue
+                if quiet and idle >= 48 and self.yes_no_box():
+                    return "battle: YesNo", said
             elif not battle and screen == "CB2_Overworld" and not self.locked() and not active:
                 free += 1
                 if free >= 3:  # three looks in a row: a trainer who spotted you has had time to start their script
@@ -241,6 +258,12 @@ class ReadsScreen:
             if idle >= 120 and screen not in ("CB2_Overworld", "BattleMainCB2"):
                 self.snap(f"screen:{screen}", f"The screen {screen}")
                 return f"screen: {screen}", said
-            if idle >= (150 if battle else 900 if screen == "CB2_Overworld" else 300):  # (a boat ride or a cutscene walk says nothing for a long while)
+            if screen == "CB2_Overworld" and not active and not self.locked():
+                continue  # the script ended during that wait: the next look finds you free
+            # A boat ride or a cutscene says nothing for a long while, and what a field script waits for is found above: a
+            # running one is let play (Maxie waking Groudon and Steven's walk were "waiting" in every game, TLS-041).
+            scene = (screen == "CB2_Overworld" and self.locked() and self.u8(self.at["sGlobalScriptContext"] + 1)
+                     and "Task_PCMainMenu" not in self.tasks())
+            if idle >= (150 if battle else 2700 if scene else 900 if screen == "CB2_Overworld" else 300):
                 return "waiting", said
         return "busy", said
