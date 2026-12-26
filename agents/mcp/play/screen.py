@@ -7,7 +7,7 @@ import struct
 import zlib
 from functools import cached_property
 
-from .common import CHARS, MOVE_NAMES, decode, source, squash
+from .common import BRAILLE, CHARS, MOVE_NAMES, decode, source, squash
 
 gba = None  # mcp_server, set by play_tools.register()
 
@@ -86,6 +86,8 @@ class ReadsScreen:
             raw = self.e.read(self.at[name], TEXT_BYTES).split(b"\xff")[0]
             if raw and raw != self.said[name]:
                 self.said[name] = raw
+                if raw in BRAILLE:  # a sign in braille (braillemessage)
+                    return f"(In braille) {BRAILLE[raw]}"
                 text = decode(raw + b"\xff")
                 return None if text.startswith("PP ") or len(text) < 3 else text  # (the move menu's labels pass through the same buffer)
         return None
