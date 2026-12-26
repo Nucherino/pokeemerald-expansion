@@ -3,3 +3,5 @@
 - [8:26, 7 badges, Underwater_Route128] Underwater Route 128 after diving: where is the Seafloor Cavern entrance? The stolen submarine hull blocks the door at (38,26) and the open underwater area has no visible path.
 - [8:55, 7 badges, SootopolisCity] Quest says find Wallace in the Cave of Origin after the weather went mad; I cannot find a way from Sootopolis by Surf or Dive to the cave.
 - [8:58, 7 badges, Route120] Sky Pillar trials: the quest says next is GARDEVOIR waiting in Route120, but I can't see it on the map. Where is it and how do I start the trial?
+- [10:38, 8 badges, Route120] Where exactly is the Ancient Tomb on Route 120 where a legendary sleeps; the quest says ruins are opened by something under the sea (Dive on Route 134). Go to Ancient Tomb says it is going round in a loop.
+- [11:01, 8 badges, Route118] Weather Institute scientist says a drought on Route 118 means a cave mouth near Route 118 holds a legend; where is that cave entrance?

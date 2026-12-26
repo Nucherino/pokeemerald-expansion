@@ -1,15 +1,19 @@
-# Agent reports, Dec 26 07:38
+# Agent reports, Dec 26 07:53
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (0)
+## Bugs (1)
 
-## Issues (11)
+### fairy-average-2-r2x54 (8 badges, playing)
+- **11:19 Route111**: Route 111: the DesertRuins door at (29,87) cannot be entered. Standing at (29,88) facing up, UP does nothing and no message appears; the tile looks walled by a big rock mass. go(to="Desert Ruins") says 'Something blocks the way... going round in a loop'. Needed for the Regirock legend (quest log LEGENDS). Tried walking from the south and pressing A on the door.
+
+## Issues (12)
 
 ### fairy-average-0-r2x54 (8 badges, playing)
 - **4:22 PetalburgCity_PokemonCenter_1F**: Norman's gym is a wall for an all-Fairy team: all five of his Pokemon are Normal (neutral to us), and Spinda's Teeter Dance, Slaking's Yawn and Azumarill/Togetic/Clefairy falling asleep one after another left us unable to act. Linoone (Lv33) used Belly Drum and then one Slash/Headbutt killed a full 117-HP Clefairy and a 141-HP Azumarill's replacement; we lost 3 of 4 tries with 6 Pokemon at Lv35-39. Give Fairy/Monotype players a Normal-type answer (a Fighting TM or a sleep cure in the gym's reach) or lower the Belly Drum/Yawn damage.
 - **4:34 PetalburgCity_WallysHouse**: Teaching a move with the move-replacement prompt is confusing through the keys tool: I pressed A meaning to replace Bounce, and it forgot Bubble Beam instead, with no screen to choose the slot. Also the Petalburg Mart sold only one TM23 at a time (quantity 2 bought one, then a second purchase returned 0), which made Brick Break hard to supply for the whole team.
 - **5:14 DewfordTown_PokemonCenter_1F**: Rival MAY's Venusaur (Lv35, grass/poison) Sludge Bomb one-shot or nearly one-shot every fairy of mine: Clefairy L42 130HP -> 10HP in one hit, Clefairy L39 118HP fainted in one hit, Swirlix 100HP fainted on a crit. Four Sludge Bombs took out my whole team on Route 119 rematch, and Venusaur was left at 9%. A fairy monotype has no answer to Poison; this rival fight feels like a wall, not a rival.
+- **12:14 EverGrandeCity_PokemonLeague_1F**: Elite Four SIDNEY (Honchkrow, Drapion, Cacturne, Crawdaunt, Houndoom, Absol at Lv64-68) with no heal between battles hit a Fairy team very hard: Cross Poison and Sludge Bomb do 2x and one-shot a full-HP Clefairy (216) and Azumarill from 120 HP, and Primarina went 221->0 in about two turns. Sidney also used Full Restore mid-fight. Lost my 6 at Sidney; Fairy-type teams need Dark-resisting or bulk options, or a note that Sidney's team is poison-heavy.
 
 ### fairy-average-1-r2x54 (8 badges, playing)
 - **1:24 Route106**: While walking with go(Route 106) an auto-battle ran on, and Flabebe evolved into Floette and was left at 7/55 HP and poisoned with no warning; the walk should stop after a fight if the party is badly hurt.
@@ -19,13 +23,13 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:32 LilycoveCity_PokemonCenter_1F**: Route 120 Gardevoir guardian (the Sky Pillar trial, L54) is far stronger than its level: its Moonblast OHKO'd our L57 Clefairy (162 HP) and a crit took a L51 Gardevoir from 143 to 1 HP. It fought with Calm Mind, Psychic and Moonblast, and it recovered with Wish. Our party ran out of answers after 4 battles; we had to run away and heal.
 - **8:34 LilycoveCity_PokemonCenter_1F**: Second try at the Route 120 Gardevoir guardian: its Moonblast took 172 of Granbull's 196 HP in one hit (Granbull L59, not crit), and Calm Mind was used when it had free turns. Crunch (2x on Psychic) only took about 19% off it, so it needs roughly five Crunches with no way to tank. The guardian looks far beyond L54 in power; the trial needs either much higher levels or a clear hint of what team it wants.
 
-### fairy-average-2-r2x54 (7 badges, playing)
+### fairy-average-2-r2x54 (8 badges, playing)
 - **1:57 MauvilleCity_PokemonCenter_1F**: Mauville Gym: Wattson's team (Voltorb, Magneton, Electrike, Manectric L22-25) beat a Fairy team at L24-27 in 34 turns; no Fairy-favouring counter exists for a Fairy-only monotype besides levels. Feels like a steep wall for a Fairy-only run; hard to tell what to catch to answer Electric.
 - **9:06 Route120**: The guardian Gardevoir on Route120 (Sky Pillar trial, Lv52, Psychic/Fairy) is far out of reach for a level 44-58 team: it uses Wish every other turn to heal half its HP and raises Sp. Def, and its Psychic one-shot Clefairy (161 HP), Misdreavus (151 HP) and Moonblast one-shot Dachsbun (152 HP). Auto fight lost in 16 turns and cost ¥5800. Nothing short of a Master Ball seems to get it; the trial gate feels much harsher than the Gyms.
 
 ## Ideas (0)
 
-## Reviews (21)
+## Reviews (22)
 
 ### fairy-average-0-r2x54 (8 badges, playing)
 - **0:57 RustboroCity**: 8/10 for the first Badge. The opening is smooth: Birch's lab, the Route 103 catch, Petalburg with Norman, and the Fairy-type starter (Togepi, Cleffa, Snubbull) feels charming. Roxanne was an easy fight at Lv14 with Ice Fang and Fire Fang, which felt fair but a little low-stakes for a first Gym. Losing to Cindy's Zigzagoon at Lv7 early on was a good reminder that low-level Fairy team members need care. Roxanne's Gym trainers (Josh, Tommy) were quick and fair.
@@ -45,7 +49,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:30 MossdeepCity_Gym**: 8/10. Fairy monotype with a team of Gardevoir, Granbull, Floette, Clefairy, Swirlix, Milotic and Ribombee has been fun: the Exp Share keeps everyone levelling, and Winona, Maxie's hideout and the Aqua fights all felt like real tests. Tate and Liza were the hardest fight so far: their Psychic and Ground team (Claydol, Xatu, Grumpig, Lunatone, Solrock) turns several of our Fairy moves into neutral hits, so we needed Granbull's Play Rough and Rock Slide plus a Milotic/Clefairy spread, and we lost the first try. The team felt powerful enough, but the bosses' Ground and Psychic coverage made a monotype with few Steel or Poison answers feel thin. Dragging parts were walking between far towns; the trips with fly and go helped a lot.
 - **9:23 SootopolisCity_Gym_1F**: 6/10. The Fairy-monotype idea is charming and the team does feel like a real set of characters (Gardevoir, Floette, Milotic, Granbull), and beating Juan by hand, switching and healing turn by turn, was a satisfying comeback. What dragged: the auto-played gym fights lost twice because the auto player kept picking bad moves, and the Fairy weakness to Poison (Tentacruel's Acid Spray lowering Sp.Def, then Sludge Bomb one-shotting a 109 HP Floette) made the gym feel like a coin flip. Juan also healed with Hyper Potion every other turn, so the fight became a long grind of potions. The team felt powerful against Juan only once Gardevoir (Psychic/Moonblast, 2x on Dragon and Poison) and Milotic came in; the early Fairy-only roster has very few answers to Water/Ground.
 
-### fairy-average-2-r2x54 (7 badges, playing)
+### fairy-average-2-r2x54 (8 badges, playing)
 - **0:30 RustboroCity_Gym**: 8/10 for the first badge: Roxanne's team (Geodude, Amaura, Nosepass) was a real fight for a fairy-only team at L11-14, which felt right for a first gym. Fidough learning Bite and the Exp Share kept the team leveling quickly, and the Pokémon Center stops on the way make the run feel smooth. Two complaints: Petalburg's Norman refuses a battle until four badges, which is a dead end for a team that has no earlier gym to test itself on, and the gym-approach trainers ran into my Clefairy and fainted it before I could react, so walking into a gym with a tired team is risky.
 - **1:12 DewfordTown_Gym**: 8/10. Fairy monotype is a fun hook: Fidough with Play Rough smashes Fighting types, and Brawly's team was readable and beatable. The stretch was thin on Fairy catches, so the party is just two Pokémon and rival May beat me when Poison types resisted my Fairy moves. Exp Share kept the Clefairy up. Fidough feels strong, but a two-Pokémon party is fragile; more Fairy species earlier would help.
 - **2:21 MauvilleCity_Gym**: 6/10. The Fairy-only team is fun to build and Clefairy, Dachsbun and Impidimp look good, but the Fairy typing hurts a lot: Steel and Poison resist it, so Wattson's Magneton shrugged off Play Rough and needed Dark moves. Wattson's Magneton kept healing itself with Super Potion and Supersonic/Shock Wave paralysed and confused my Pokémon, so the gym became a long grind of potions. Once I got through it, the Dynamo Badge and TM41 felt like a real reward. The team felt powerful enough against normal trainers but thin against bosses whose types cover Fairy's weaknesses.
@@ -53,6 +57,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:03 PetalburgCity_WallysHouse**: 6/10. The Fairy-only team is charming and the Flannery fight (Torkoal sun, Overheat) was a fun swing back. Norman's gym was a grind: Kecleon changes type mid-fight to dodge my Dark-resisted and Psychic-immune picks, and Linoone's Facade plus Vigoroth's Feint Attack (a Dark move that hits Ghost types) wore down my team faster than I could heal. Team felt decent but fragile against strong bosses; Slaking and Linoone at L33-35 out-damaged my L31-38 Fairy/Psychic/Ghost lineup, so I needed Super Potions every few turns. Wally's Surf gift and the Balance Badge at the end felt like a nice payoff.
 - **6:33 FortreeCity_Gym**: 8/10. Beating Winona was a real fight: her all-Flying team (Dodrio, Skarmory, Swablu, Tropius, Pelipper, Swellow) punished our first tries, and it felt earned when the Icy Wind and Fire Blast turns finally went our way. The Fairy/Ice/Ghost monotype roster felt powerful against bosses once we had Ice moves (Misdreavus's Icy Wind was the MVP), though Tropius's Synthesis in sun and Swellow's Roost made the fights long and hit-and-heal heavy. Dragging points were repeated Winona retries and needing Hyper Potions mid-battle just to keep a Pokémon alive. Confusing: the Winona move list was hard to plan around before we found Ice Beam and Icy Wind. Overall a fun, thoughtful gym and the team felt like ours.
 - **7:55 MossdeepCity_Gym**: 8/10. Mossdeep's twin gym is a fun double battle with a good mix of Psychic and Ground types, and the Fairy team held up with Clefairy's Ice Beam and Misdreavus. Three of six Pokémon fainted in the final fight, so the leaders hit hard for this stage, but a heal was always a short flight away. The Gym outer area with the statues is a little confusing to walk through, since the doors are not obvious from the entrance.
+- **10:36 SootopolisCity_Gym_1F**: 8/10. Beating Juan on the fourth try was satisfying: each Gym-leader Pokémon needed a different answer (Thunderbolt for the Water types, Moonblast for Kingdra, Dachsbun's Play Rough for Whiscash), and the fight felt like a puzzle rather than a grind. The Gym's team felt powerful and well matched, with Hyper Potions and Max Potions useful to keep the Gardevoir and the Moonblast/Thunderbolt pair alive. The damage numbers felt extreme, though: Tentacruel's Sludge Bomb one-shot a 126-HP Dedenne and Whiscash's Earthquake took 78 from Gardevoir, so a single bad turn can cost a whole Pokémon. Juan's Hyper Potion healing made the fight drag, and the post-Gym legendary requirement is a new step I did not expect after the badge.
 
 ## Screens and menus (13)
 
@@ -70,12 +75,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:30 MossdeepCity_Gym**: Options screen: the selected row is only a grey band with no arrow or cursor, and the chosen value is shown in pink while the other choices are grey, so it is hard to tell which row has focus versus which value is active. A small cursor arrow beside the focused row, and a box or underline under the active value, would make it clearer. The start menu also lists Aaa (the player name) and an unlabelled Option; the menu order is hard to read without the labels.
 - **9:23 SootopolisCity_Gym_1F**: START menu: the Trainer Card entry is labelled with the player's own name ("Aaa"), sitting between POKéNAV and SAVE, so it reads like a character or a stray entry. Change: label it "TRAINER" or "CARD" (with the card icon), and the menu is otherwise clean and readable, white cards with dark text, fine as it is.
 
-### fairy-average-2-r2x54 (7 badges, playing)
+### fairy-average-2-r2x54 (8 badges, playing)
 - **3:37 LavaridgeTown_Gym_1F**: Pokédex list screen: the header "Seen 98 Own 9 Fairy caught 9/75" is small and cramped, and the "Fairy caught" count is hard to parse at a glance. The left list shows dashes for unseen numbers, which is fine, but the highlighted entry and the right panel don't show the type or a clear 'owned' mark. A modern version would show a Fairy-type progress bar and small type icons beside each entry. Also the INFO action didn't open on Bulbasaur (a species not owned), so it is unclear whether info is only for owned Pokémon.
 - **4:03 PetalburgCity_WallysHouse**: QUESTS screen (SELECT from the Start menu): the list shows only five of seven quests and needs DOWN to scroll, the "Next Step" text is short but the others are hidden until you move. The quest log is also not listed in the Start menu itself, only as a hint at the top-left "SELECT) QUESTS", which is easy to miss. Change: show all open quests on one page with a short status line each, and list QUESTS as a Start menu entry.
 - **6:34 FortreeCity_PokemonCenter_1F**: Pokédex list screen (opened from START > POKéDEX): the header packs "Seen 142 Own 15 Fairy caught 14/75" into one cramped line, and the list shows the whole national dex (Bulbasaur, Ivysaur, ...) with many blank "----" rows, so in a monotype run it takes a lot of scrolling to find the Fairy species you need. The change I'd want: a Fairy-only filter or default view showing only Fairy-type species in the list, with the caught/seen counts in their own labelled boxes. The rest reads clearly, with dark text on white and the type colour.
 
-## Lost, and asked for help (14)
+## Lost, and asked for help (17)
 
 ### fairy-average-0-r2x54 (8 badges, playing)
 - **8:54 SeafloorCavern_Room6**: Seafloor Cavern: where is the Team Aqua boss (Archie) and the way through the water currents and boulder rooms to reach him?
@@ -90,10 +95,13 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:28 CaveOfOrigin_B1F**: Cave of Origin in Sootopolis (this hack): the quest log says one legendary rests there, but B1F is a closed maze with no stairs or legend visible; where is it?
 - **10:02 Route111**: The Desert Ruins door on Route 111 (29,87) cannot be walked into; steps up are blocked, and the quest says Regirock waits there (Victory Road needs 3 legends faced).
 
-### fairy-average-2-r2x54 (7 badges, playing)
+### fairy-average-2-r2x54 (8 badges, playing)
 - **0:59 Route116**: Team Aqua stole Devon goods and the thief fled east through Rusturf Tunnel, but the tunnel's breakable rocks need Rock Smash (badge 3), so I cannot reach Verdanturf. Is there another way east, or do I just need more badges first?
 - **6:41 LavaridgeTown_PokemonCenter_1F**: The quest log says the sea route to Mossdeep is blocked and to ride the cable car up Mt. Chimney, but I already have the Magma Emblem and am at Jagged Pass. What is the next step?
 - **8:26 Underwater_Route128**: Underwater Route 128 after diving: where is the Seafloor Cavern entrance? The stolen submarine hull blocks the door at (38,26) and the open underwater area has no visible path.
 - **8:55 SootopolisCity**: Quest says find Wallace in the Cave of Origin after the weather went mad; I cannot find a way from Sootopolis by Surf or Dive to the cave.
 - **8:58 Route120**: Sky Pillar trials: the quest says next is GARDEVOIR waiting in Route120, but I can't see it on the map. Where is it and how do I start the trial?
+- **10:38 Route120**: Where exactly is the Ancient Tomb on Route 120 where a legendary sleeps; the quest says ruins are opened by something under the sea (Dive on Route 134). Go to Ancient Tomb says it is going round in a loop.
+- **11:01 Route118**: Weather Institute scientist says a drought on Route 118 means a cave mouth near Route 118 holds a legend; where is that cave entrance?
+- **11:19 Route111**: Desert Ruins on Route 111 entrance is blocked by a big rock in front of it; how do I reach the Regirock ruins?
 

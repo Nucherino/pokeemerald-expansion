@@ -14,11 +14,16 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 1 | 2.3 | 3.3 | 4.3 |
 | WINONA | 3 | 1 | 2.3 | 2.3 | 14.3 |
 | TATE_AND_LIZA | 3 | 2 | 1.3 | 2.3 | 10.7 |
-| JUAN | 3 | 0 | 2.5 | 4.5 | 15.0 |
+| JUAN | 3 | 0 | 3.3 | 4.3 | 22.7 |
 | BRAWLY rematch | 1 | 1 | 1.0 | 9.0 | 5.0 |
 | ROXANNE rematch | 2 | 1 | 1.5 | 9.5 | 2.5 |
 | NORMAN rematch | 1 | 1 | 1.0 | 10.0 | 0.0 |
 | WATTSON rematch | 1 | 1 | 1.0 | 10.0 | 0.0 |
+| SIDNEY | 1 | 0 | 3.0 | 9.0 | 15.0 |
+| PHOEBE | 1 | 1 | 2.0 | 8.0 | 0.0 |
+| GLACIA | 1 | 1 | 2.0 | 8.0 | 0.0 |
+| DRAKE | 1 | 1 | 2.0 | 6.0 | 0.0 |
+| WALLACE | 1 | 0 | - | - | - |
 
 ## fairy-average-0-r2x54
 
@@ -79,6 +84,36 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 1 min)
   - AZUMARILL:68 CLEFAIRY:66 GRANBULL:68 PRIMARINA:64 CLEFAIRY:66 GARDEVOIR:63
   - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **SIDNEY, try 1: lost** (+5 above; before: 15 wild, 15 trainers, 55 min)
+  - PRIMARINA:69 CLEFAIRY:71 GRANBULL:73 CLEFAIRY:72 GARDEVOIR:65 AZUMARILL:73
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **SIDNEY, try 2: won** (+6 above; before: 0 wild, 0 trainers, 1 min)
+  - PRIMARINA:70 CLEFAIRY:71 GRANBULL:74 CLEFAIRY:72 GARDEVOIR:66 AZUMARILL:73
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 4 min)
+  - PRIMARINA:70 CLEFAIRY:72 GRANBULL:75 CLEFAIRY:73 GARDEVOIR:67 AZUMARILL:74
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE_MEGA:69
+- **GLACIA, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - PRIMARINA:70 CLEFAIRY:72 GRANBULL:75 CLEFAIRY:73 GARDEVOIR:67 AZUMARILL:75
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - PRIMARINA:71 CLEFAIRY:73 GRANBULL:75 CLEFAIRY:74 GARDEVOIR:67 AZUMARILL:75
+  - against KINGDRA:69 DURALUDON:69 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **WALLACE, try 1: lost** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - PRIMARINA:71 CLEFAIRY:74 GRANBULL:76 CLEFAIRY:75 GARDEVOIR:67 AZUMARILL:75
+  - against GOREBYSS:65 RELICANTH:65 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73
+- **SIDNEY, try 3: won** (+9 above; before: 0 wild, 0 trainers, 1 min)
+  - PRIMARINA:71 CLEFAIRY:74 GRANBULL:77 CLEFAIRY:75 GARDEVOIR:68 AZUMARILL:76
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - PRIMARINA:71 CLEFAIRY:74 GRANBULL:77 CLEFAIRY:75 GARDEVOIR:68 AZUMARILL:77
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - PRIMARINA:71 CLEFAIRY:75 GRANBULL:78 CLEFAIRY:76 GARDEVOIR:68 AZUMARILL:77
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 2: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - PRIMARINA:72 CLEFAIRY:75 GRANBULL:78 CLEFAIRY:76 GARDEVOIR:69 AZUMARILL:78
+  - against KINGDRA:69 DURALUDON:69 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
 
 ## fairy-average-1-r2x54
 
@@ -189,4 +224,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against TENTACRUEL:55 LUDICOLO:56 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
 - **JUAN, try 4: lost** (+3 above; before: 0 wild, 0 trainers, 9 min)
   - GARDEVOIR:55 NINETALES_ALOLA:50 DACHSBUN:59 MISDREAVUS:58 CLEFAIRY:61 MILOTIC:51
+  - against TENTACRUEL:55 LUDICOLO:56 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **JUAN, try 5: won** (+4 above; before: 18 wild, 0 trainers, 14 min)
+  - CLEFAIRY:62 DACHSBUN:60 MISDREAVUS:59 GARDEVOIR:56 MILOTIC:52 DEDENNE:49
   - against TENTACRUEL:55 LUDICOLO:56 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58

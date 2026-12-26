@@ -118,3 +118,37 @@
 - [11:12, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: AZUMARILL:68 CLEFAIRY:66 GRANBULL:68 PRIMARINA:64 CLEFAIRY:66 GARDEVOIR:63. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
 - [11:14, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
 - [11:15, 8 badges, MauvilleCity_PokemonCenter_1F] [10:45, 8 badges, MauvilleCity_Gym] 4 gym leader rematches done (Brawly, Roxanne, Norman, Wattson) = vouches 4. Victory Road now open per Next. Got BASEMENT_KEY from Wattson; doing generator errand in New Mauville (optional), then Ever Grande / Victory Road / League. Note: Gardevoir auto-learned Future Sight over Dream Eater without asking.
+- [11:24, 8 badges, NewMauville_Inside] [take-over] Took the run over at 8 badges in New Mauville (11:24 play). Plan: heal, stock Revives/Hyper Potions, go to Ever Grande, Victory Road, then League.
+- [11:24, 8 badges, NewMauville_Inside] (auto) Caught: KLEFKI:61. Party: GARDEVOIR:63 CLEFAIRY:67 GRANBULL:69 PRIMARINA:65 CLEFAIRY:67 AZUMARILL:69.
+- [11:35, 8 badges, VictoryRoad_1F] (auto) Caught: MEGANIUM:61. Party: AZUMARILL:69 CLEFAIRY:67 GRANBULL:70 PRIMARINA:66 CLEFAIRY:68 GARDEVOIR:64.
+- [11:38, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:54, 8 badges, VictoryRoad_B1F] (auto) Caught: MAWILE:61. Party: PRIMARINA:68 CLEFAIRY:70 GRANBULL:72 CLEFAIRY:71 GARDEVOIR:64 AZUMARILL:71.
+- [12:03, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to MAY_EVER_GRANDE: REVAVROOM:63 BEEDRILL:63 ARBOK:63 AMOONGUSS:63 DUSTOX:63 VENUSAUR:65. Party: PRIMARINA:69 CLEFAIRY:71 GRANBULL:73 CLEFAIRY:71 GARDEVOIR:65 AZUMARILL:72.
+- [12:10, 8 badges, EverGrandeCity_PokemonLeague_1F] [take-over 12:10, EverGrandeCity] Beat MAY_EVER_GRANDE on rematch (Gardevoir/Clefairy/Azumarill; Venusaur Mega and Arbok, Dustox are the threats; Poison hits all my Fairy types hard, Psychic on Gardevoir is the best answer). Next: heal, buy/Revives at League hall, then League.
+- [12:10, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: PRIMARINA:69 CLEFAIRY:71 GRANBULL:73 CLEFAIRY:72 GARDEVOIR:65 AZUMARILL:73. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:13, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to SIDNEY: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68. Party: PRIMARINA:69 CLEFAIRY:71 GRANBULL:74 CLEFAIRY:72 GARDEVOIR:66 AZUMARILL:73.
+- [12:14, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 2. Party: PRIMARINA:70 CLEFAIRY:71 GRANBULL:74 CLEFAIRY:72 GARDEVOIR:66 AZUMARILL:73. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:15, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 2. Party: PRIMARINA:70 CLEFAIRY:71 GRANBULL:74 CLEFAIRY:72 GARDEVOIR:66 AZUMARILL:73. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:17, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:18, 8 badges, EverGrandeCity_SidneysRoom] [12:20, 8 badges, EverGrandeCity_SidneysRoom] Beat SIDNEY (try 3). Primarina fainted to Drapion Cross Poison (Poison 2x on Fairy; Drapion is faster than Primarina); Gardevoir Moonblast + Azumarill Play Rough finished. Next: Phoebe, Glacia, Drake, Champion. Heal before each.
+- [12:18, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: PRIMARINA:70 CLEFAIRY:72 GRANBULL:74 CLEFAIRY:73 GARDEVOIR:66 AZUMARILL:74. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:22, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: PRIMARINA:70 CLEFAIRY:72 GRANBULL:75 CLEFAIRY:73 GARDEVOIR:67 AZUMARILL:74. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE_MEGA:69.
+- [12:22, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:23, 8 badges, EverGrandeCity_PhoebesRoom] [take-over 12:22, EverGrandeCity_PhoebesRoom] Beat PHOEBE (auto, 3 turns, full heal). Next: Glacia, Drake, Champion. Team: Primarina L70, Clefairy L72, Granbull L75, Clefairy L73, Gardevoir L67, Azumarill L74.
+- [12:23, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: PRIMARINA:70 CLEFAIRY:72 GRANBULL:75 CLEFAIRY:73 GARDEVOIR:67 AZUMARILL:75. Theirs: DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [12:27, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:28, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: PRIMARINA:71 CLEFAIRY:73 GRANBULL:75 CLEFAIRY:74 GARDEVOIR:67 AZUMARILL:75. Theirs: KINGDRA:69 DURALUDON:69 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [12:32, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:32, 8 badges, EverGrandeCity_DrakesRoom] [take-over 12:30, EverGrandeCity_DrakesRoom] Beat GLACIA (auto, 31 turns) and DRAKE (auto, 21 turns). All 4 Elite Four beaten. Next: Champion. Team fully healed by the league rooms.
+- [12:32, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: PRIMARINA:71 CLEFAIRY:74 GRANBULL:76 CLEFAIRY:75 GARDEVOIR:67 AZUMARILL:75. Theirs: GOREBYSS:65 RELICANTH:65 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73.
+- [12:39, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to WALLACE: GOREBYSS:65 RELICANTH:65 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73. Party: PRIMARINA:71 CLEFAIRY:74 GRANBULL:77 CLEFAIRY:75 GARDEVOIR:68 AZUMARILL:76.
+- [12:40, 8 badges, EverGrandeCity_PokemonLeague_1F] [take-over 12:42, PokemonLeague_1F] LOST to WALLACE (Gorebyss, Relicanth, Ludicolo, Whiscash, Milotic, Gyarados) in 36 turns on auto. Taught TM14 Shock Wave to Clefairy (slot 4, replaced Pound) and Granbull (replaced Overheat). Volt Switch (TM41) not compatible with Azumarill/Gardevoir/Clefairy. Next: rematch Wallace with Electric coverage, turn-by-turn where needed.
+- [12:40, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 2. Party: PRIMARINA:71 CLEFAIRY:74 GRANBULL:77 CLEFAIRY:75 GARDEVOIR:68 AZUMARILL:76. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:43, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:44, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: PRIMARINA:71 CLEFAIRY:74 GRANBULL:77 CLEFAIRY:75 GARDEVOIR:68 AZUMARILL:77. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:48, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:49, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: PRIMARINA:71 CLEFAIRY:75 GRANBULL:78 CLEFAIRY:76 GARDEVOIR:68 AZUMARILL:77. Theirs: DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [12:52, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:53, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: PRIMARINA:72 CLEFAIRY:75 GRANBULL:78 CLEFAIRY:76 GARDEVOIR:69 AZUMARILL:78. Theirs: KINGDRA:69 DURALUDON:69 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [12:57, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:57, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: PRIMARINA:72 CLEFAIRY:76 GRANBULL:79 CLEFAIRY:77 GARDEVOIR:69 AZUMARILL:78. Theirs: GOREBYSS:65 RELICANTH:65 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73.
