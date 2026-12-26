@@ -112,3 +112,9 @@
 - [10:34, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: ZEBSTRIKA:56 DEDENNE:59 BOLTUND:63 AMPHAROS:58 LUXRAY:65 EELEKTROSS:58. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
 - [10:37, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
 - [10:38, 8 badges, DewfordTown_Gym] [10:58] Brawly rematch WON: 4/4 leaders vouched (Flannery, Winona, Juan, Brawly). Next: 1 more legend (Island Cave Route 105 is next to Dewford).
+- [11:08, 8 badges, DewfordTown_PokemonCenter_1F] [11:08, 8 badges, Dewford/Marine cave] Legend 3 done (Xurkitree wild in MarineCave_End after Archie boss; rain from Weather Institute scientist). Island Cave (Route105) door unreachable (filed bug). Next: Victory Road -> Ever Grande -> League. Team: Luxray68 Dedenne61 Boltund65 Ampharos60 Eelektross60 Zebstrika58. No regular Poke Balls.
+- [11:17, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:45, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to MAY_EVER_GRANDE: DIGGERSBY:62 DUGTRIO:62 NINCADA:62 QUAGSIRE:62 SEISMITOAD:62 EXCADRILL:64. Party: LUXRAY:72 ZEBSTRIKA:62 BOLTUND:69 DEDENNE:65 AMPHAROS:62 EELEKTROSS:63.
+- [11:51, 8 badges, EverGrandeCity_PokemonCenter_1F] [11:52, 8 badges, EverGrandeCity_PokemonCenter_1F] Healed. Taught LUXRAY Ice Fang (TM29, replaced Volt Switch) to beat May's Ground team (Hydro Pump not learnable by any of ours). Next: rival MAY before League door, then League (Elite Four). Ice Fang only on Luxray.
+- [11:56, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to MAY_EVER_GRANDE: DIGGERSBY:62 DUGTRIO:62 NINCADA:62 QUAGSIRE:62 SEISMITOAD:62 EXCADRILL:64. Party: EELEKTROSS:63 ZEBSTRIKA:62 BOLTUND:69 DEDENNE:66 AMPHAROS:63 LUXRAY:72.
+- [12:05, 8 badges, VictoryRoad_B1F] (auto) Caught: GOLEM_ALOLA:61. Party: LUXRAY:73 ZEBSTRIKA:63 BOLTUND:70 DEDENNE:66 AMPHAROS:64 EELEKTROSS:64.

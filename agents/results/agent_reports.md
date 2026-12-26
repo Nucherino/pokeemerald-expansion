@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 07:53
+# Agent reports, Dec 26 08:08
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -11,7 +11,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### electric-average-2-r2x54 (8 badges, playing)
 - **10:18 Route105**: Route 105 Island Cave (quest log says Regice sleeps there): the cave door at (9,20) on Route105 can't be entered. I stand on the sand island at (9,21) directly below it, press UP, and the rock above blocks the step; interact does nothing. Tried the other tiles too. The cave seems unreachable.
 
-## Issues (7)
+## Issues (9)
 
 ### electric-average-0-r2x54 (8 badges, playing)
 - **0:24 PetalburgCity_PokemonCenter_1F**: Lost to JOSH (GEODUDE L11) on Route 104 in 2 turns with Pikachu L11 and Electrike L9. Geodude is Rock/Ground, so Thunder Shock does nothing and the Electric team has almost no damaging answer; the monotype team needs a wider pool of Electric catches or move options before Rock/Ground trainers on the way to Roxanne.
@@ -20,6 +20,10 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:25 MossdeepCity_PokemonCenter_1F**: Magnezone guardian (Lv54, rain) hit so hard that one Discharge KO'd Volbeat (157 HP) and another KO'd Emolga (155 HP); Ampharos was also KO'd in one turn. Its Metal Sound dropped Sp. Def each time. Only Lv54 and a 1x-resisted electric team, so the trial needs a plan (ground/fire, or a catch with Master Ball). Feels like a steep spike for a guardian in the rain.
 - **11:07 MauvilleCity_PokemonCenter_1F**: Rematch with ROXANNE (Golem Rock/Ground, Aurorus, Omastar, Kabutops, Aerodactyl, Probopass) is unwinnable for an all-Electric team: Golem and Probopass-type Ground/Rock resist and are immune to Electric, and we have no Water/Ground/Rock move we can learn (TM12/TM95/TM86/TM06 all 'not compatible'). Rematch gating should not require 4 leaders when the monotype can't touch some of them.
 - **11:16 MauvilleCity_PokemonCenter_1F**: NORMAN rematch (Tauros, Kangaskhan, Blissey, Kecleon, Zangoose, Slaking all Lv56-58) lost twice even at Lv58-67 with our team. Blissey uses Full Restore repeatedly (Norman heals it to full several times), Hyper Voice and Ice Beam, and Thunder misses it; Kangaskhan/Tauros Thrash hit hard. Feels like the rematch is a wall for an all-Electric team; the level gap makes it unfair.
+
+### electric-average-1-r2x54 (8 badges, playing)
+- **11:46 EverGrandeCity_PokemonCenter_1F**: Lost to rival MAY at EverGrandeCity (Diggersby, Dugtrio, Nincada, Quagsire, Seismitoad, Excadrill Mega, all Ground-type). Electric-only team has no answer to Ground: Earthquake (TM86) is refused by every Electric Pokémon ('not compatible'), and Hydro Pump/Rock Tomb are refused too. Ground attacks hit our whole team for 2x and one Earthquake took Boltund (195 HP) and Ampharos (211 HP) out. Monotype needs non-Electric attack TMs or the rival/League should not be a wall of Ground.
+- **11:57 EverGrandeCity_PokemonCenter_1F**: Rival May at Ever Grande (Diggersby, Dugtrio, Quagsire, Seismitoad, Excadrill, Nincada: five Ground types) wipes an all-Electric team: Electric moves do nothing to Ground, and Earthquake hits Electric 2x and one-shots Zebstrika, Dedenne, Ampharos and Boltund from full. Only Ice Fang from a TM (learnable by just one of our six) helps. Feels like a wall rather than a fight for a monotype Electric run.
 
 ### electric-average-2-r2x54 (8 badges, playing)
 - **4:39 FortreeCity_PokemonCenter_1F**: Winona's Gligar (L43, Ground/Flying) is an almost unbeatable wall for an all-Electric team: Electric is 0x against it and Bulldoze is 2x on every other Electric Pokémon (one hit took Boltund from 109 to 13). Her Hyper Potion undoes chip damage too. Gym leader teams here need a type answer or the player's levels must be well above the leader's. The HM03 Surf item also refuses to teach a Pokémon in this hack ("HMs are not taught"), so the one Water answer in the bag is useless against her.
@@ -83,7 +87,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:33 MossdeepCity_Gym**: Quest log (START > SELECT, the QUESTS page): the header says "Open 7 / Done 0" and every entry, even ones already finished, carries a NEW tag, so it is hard to tell what is new or what is done. The list only shows five rows and needs DOWN to scroll to the rest, with no visible count of which entry you are on. Change: show a Done section or a check mark on completed quests, clear NEW once read, and show the entry number like "3/7" so the list reads at a glance.
 - **8:48 SootopolisCity_Gym_1F**: The party/heal flow: after `heal` the character gets moved to the Pokémon Center rather than staying beside the gym leader, so a heal mid-errand is easy to lose track of. The quest log line in state is good; the LEGENDS entry should be shown directly in state instead of needing START > QUESTS > DOWN.
 
-## Lost, and asked for help (25)
+## Lost, and asked for help (26)
 
 ### electric-average-0-r2x54 (8 badges, playing)
 - **1:33 RusturfTunnel**: Rusturf Tunnel east end is blocked by two breakable rocks at (24,4)-(24,5) with no way around, and the story says chase Team Aqua east along Route 116 to Verdanturf. Is there another way past, or is Rock Smash (Badge 3) required here?
@@ -104,6 +108,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:46 NewMauville_Entrance**: New Mauville entrance door is locked; Wallace says Eelektross waits inside NewMauville_Inside. How do I open the locked door?
 - **9:29 Route134**: Route 134: where exactly is the dark patch to DIVE for the sealed ruins (Desert Ruins door blocked)? Dowsing Machine finds nothing at (0,14),(6,14),(14,14).
 - **10:48 Route105**: Island Cave on Route 105 (legend sleeps there): the door tile at the rock above the beach is blocked; the go tool says something blocks the way and I can't enter.
+- **11:50 EverGrandeCity_PokemonCenter_1F**: Lost to rival May at Ever Grande City (Diggersby, Dugtrio, Nincada, Quagsire, Seismitoad, Excadrill). Need a plan for the Elite Four and Champion with an all-Electric monotype team.
 
 ### electric-average-2-r2x54 (8 badges, playing)
 - **1:16 Route116**: Team Aqua stole Devon's goods and I can't find the thief; Route 116 east and Verdanturf are blocked for me. Where do I go next?
