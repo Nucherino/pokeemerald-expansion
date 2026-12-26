@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Open (42)
+## Open (40)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -38,7 +38,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [UI-022](UI-022-trainer-card-empty-badge-slots-look-like.md) | ui | Trainer Card: empty badge slots look like stray numbers, progress is not stated | 11 | normal | **yes** |
 | [UI-023](UI-023-quest-log-the-header-reads-done-0-after.md) | ui | Quest log: the header reads 'Done 0' after Badges and the Hall of Fame | 11 | small | **yes** |
 | [UI-024](UI-024-town-map-no-key-to-its-marks-and-only-th.md) | ui | Town map: no key to its marks, and only the place under the cursor is named | 8 | normal | **yes** |
-| [TLS-061](TLS-061-four-round-1-fixes-showed-their-old-faul.md) | tools | Four round-1 fixes showed their old fault again late in round 2: Bought 0 TM, heal flies far, a wandering grunt, go(MAY) to her house | 5 | normal |  |
 | [UI-010](UI-010-grey-out-fly-and-flash-in-the-party-menu.md) | ui | Grey out Fly and Flash in the party menu where they can't be used | 5 | small | **yes** |
 | [SPR-004](SPR-004-alternatives-for-the-looks-of-dugtrio-be.md) | sprites | Alternatives for the looks of Dugtrio, Beartic, Dusclops, Mightyena | 2 | normal | **yes** |
 | [SPR-005](SPR-005-alternatives-for-the-looks-of-abomasnow.md) | sprites | Alternatives for the looks of Abomasnow, Cyclizar, Goodra, Granbull | 2 | normal | **yes** |
@@ -46,10 +45,9 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [SPR-007](SPR-007-alternatives-for-the-looks-of-noctowl-az.md) | sprites | Alternatives for the looks of Noctowl, Azumarill, Banette, Emolga | 2 | normal | **yes** |
 | [SPR-008](SPR-008-alternatives-for-the-looks-of-nidorina-l.md) | sprites | Alternatives for the looks of Nidorina, Liepard, Grumpig, Machamp | 2 | normal | **yes** |
 | [SPR-009](SPR-009-alternatives-for-the-looks-of-golduck-sn.md) | sprites | Alternatives for the looks of Golduck, Snover, Coalossal, Avalugg | 2 | normal | **yes** |
-| [BUG-010](BUG-010-a-wild-pokemon-on-victory-road-shares-th.md) | bugs | A wild Pokemon on Victory Road shares the player's tile and no battle starts | 1 | normal |  |
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
 
-## Done (119)
+## Done (121)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -102,6 +100,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-021](archive/TLS-021-state-says-next-next-at-the-league-and-k.md) | tools | state says 'Next: Next:' at the League and keeps 'ELITE FOUR 0 of 4' after the credits | 5 | small |  |
 | [TLS-027](archive/TLS-027-battle-auto-does-not-say-who-fainted-so.md) | tools | `battle` auto does not say who fainted, so a won fight reads as a display bug | 5 | small |  |
 | [TLS-058](archive/TLS-058-go-does-not-know-the-totem-den-which-the.md) | tools | `go` does not know the TOTEM DEN, which the game's own text names (TLS-046 left over) | 5 | small |  |
+| [TLS-061](archive/TLS-061-four-round-1-fixes-showed-their-old-faul.md) | tools | Four round-1 fixes showed their old fault again late in round 2: Bought 0 TM, heal flies far, a wandering grunt, go(MAY) to her house | 5 | normal |  |
 | [TXT-020](archive/TXT-020-after-a-rematch-take-that-to-your-mentor.md) | text | After a rematch, 'take that to your mentor at the TOTEM DEN' does not say where it is | 5 | small |  |
 | [UI-008](archive/UI-008-coloured-boxes-behind-the-pok-mon-in-the.md) | ui | Coloured boxes behind the Pokémon in the credits | 5 | small |  |
 | [TLS-018](archive/TLS-018-switching-in-a-double-battle-can-loop-on.md) | tools | Switching in a double battle can loop on the party screen | 4 | normal |  |
@@ -145,6 +144,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BUG-007](archive/BUG-007-norman-s-rematch-may-skip-its-once-a-day.md) | bugs | Norman's rematch may skip its once-a-day flag (read in the script, not played) | 1 | small |  |
 | [BUG-008](archive/BUG-008-the-hall-of-fame-freezes-with-an-egg-in.md) | bugs | The Hall of Fame freezes with an Egg in the party | 1 | small |  |
 | [BUG-009](archive/BUG-009-after-the-hall-of-fame-one-save-slot-was.md) | bugs | After the Hall of Fame one save slot was damaged: 'The save file is corrupted' | 1 | hard |  |
+| [BUG-010](archive/BUG-010-a-wild-pokemon-on-victory-road-shares-th.md) | bugs | A wild Pokemon on Victory Road shares the player's tile and no battle starts | 1 | normal |  |
 | [DOC-001](archive/DOC-001-the-hack-s-code-in-its-own-folder-tables.md) | docs | The hack's code in its own folder, tables apart from rules | 1 | hard |  |
 | [SPR-001](archive/SPR-001-a-cooler-look-for-the-team-s-sprites-thr.md) | sprites | A cooler look for the team's sprites: three samples, the owner picks | 1 | normal | **yes** |
 | [SPR-002](archive/SPR-002-richer-colours-for-every-pokemon-by-one.md) | sprites | Richer colours for every Pokemon by one rule (the owner's pick B) | 1 | normal |  |

@@ -72,6 +72,23 @@ def decode(data: bytes) -> str:
     return " ".join("".join(out).replace("~", " ").split())  # (~ is the game's unbreakable space)
 
 
+def _braille() -> dict[bytes, str]:
+    """{a braille sign's bytes as the game holds them: what it spells}. Braille has codes of its own (BRAILLE_CHAR_*),
+    which read as ordinary text are nonsense ("Ôç ぅá ÒÌëÌわ" for GO UP HERE, TLS-062)."""
+    codes = dict(re.findall(r"^#define BRAILLE_CHAR_(\w+)\s+(0x[0-9A-F]{2})", source("include/constants/characters.h"), re.M))
+    marks = {" ": "SPACE", ",": "COMMA", ".": "PERIOD", "?": "QUESTION_MARK", "!": "EXCL_MARK", ":": "COLON", ";": "SEMICOLON",
+             "-": "HYPHEN", "/": "SLASH", "(": "PAREN", ")": "PAREN", "'": "APOSTROPHE"}
+    signs = {}
+    for block in re.findall(r'(?:^\t\.braille ".*"\n)+', source("data/text/braille.inc"), re.M):
+        text = "".join(re.findall(r'"(.*)"', block)).removesuffix("$").replace("\\n", "\n")
+        if all(c == "\n" or marks.get(c, c.upper()) in codes for c in text):  # (no sign has figures, which have a mark of their own)
+            signs[bytes(0xFE if c == "\n" else int(codes[marks.get(c, c.upper())], 16) for c in text)] = " ".join(text.split())
+    return signs
+
+
+BRAILLE = _braille()
+
+
 OUTCOMES = {1: "won", 2: "lost", 3: "drew", 4: "ran", 5: "teleported", 6: "foe fled", 7: "caught"}
 # A trip or `train` hands back after this, to be called again: the client moves a call to the background at 120 s and
 # the next ones hang behind it (TLS-038), and 30-minute calls (Dec 17) got sessions killed.

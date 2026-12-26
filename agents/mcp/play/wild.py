@@ -93,10 +93,10 @@ def unweakened(me: dict, foe: dict, hits: list) -> str:
 
 def catch(name: str, pokemon: str = "", balls: int = 5, ball: str = "", weaken: bool = True) -> str:
     """Catch a wild Pokémon in one call: the one you are fighting, or first walk into `pokemon` (a species
-    in view; "" for the nearest wild one). It is weakened if that is safe, then at most `balls` Balls are thrown.
-    Where it can't be weakened, no Ball is thrown: the reply says why, the battle still on. weaken=false throws at
-    it as it is (the Master Ball needs no asking). It stops sooner, the battle still on, if your Pokémon faints or
-    is under a third of its HP.
+    in view; "" for the nearest wild one of your type, and where none is in view, none is walked into). It is
+    weakened if that is safe, then at most `balls` Balls are thrown. Where it can't be weakened, no Ball is thrown:
+    the reply says why, the battle still on. weaken=false throws at it as it is (the Master Ball needs no asking).
+    It stops sooner, the battle still on, if your Pokémon faints or is under a third of its HP.
     ball: the one kind to throw, by name ("ULTRA_BALL", "MASTER_BALL"). Without it, whichever you have most
     of, never the Master Ball."""
     g = game(name)
@@ -104,12 +104,28 @@ def catch(name: str, pokemon: str = "", balls: int = 5, ball: str = "", weaken: 
     want, has = plain(ball), {plain(ITEM_NAMES[i]): ITEM_NAMES[i] for i, _ in g.bag()["Poké Balls"]}
     if want and want not in has:
         raise gba.ToolError(f"No {ball} in the bag. Balls you have: {', '.join(has.values()) or 'none: ' + g.balls_from()}.")
+    mine, unnamed = g.status.get("type"), squash(pokemon) in ("", "wild")
+    walked, to = "", pokemon or "wild"  # walked: what was walked into where no battle was on and none was named
     for _ in range(4):
         if not g.in_battle():
-            last = go(name, pokemon or "wild", fight=False)
+            # Not the nearest of any type: a Seedot and a Wingull went to the PC for a Ball each, and a player that
+            # thought a battle was still on the screen got a LAIRON (TLS-062).
+            if unnamed and mine in gba.TYPE_NAMES.values():
+                me, had_it = g.player(), {m["species"] for m in g.party()} | set(g.status.get("owned", []))
+                seen = [o for o in g.objects() if o["wild"]]
+                ours = [o for o in seen if mine in g.e.types_of(o["wild"])]
+                if not ours:
+                    others = ", ".join(sorted({f"{gba.SPECIES_NAMES.get(o['wild'], '?')} [{'/'.join(g.e.types_of(o['wild']))}]" for o in seen}))
+                    return (tell(g, heard) + f"No battle is on and no wild {mine} Pokémon is in view, so none was walked into and no Ball "
+                            f'thrown. In view: {others or "no wild Pokémon"}. `catch(pokemon="NAME")` takes one of another type all the '
+                            'same; `go(to="wild")` walks into the grass until one comes out.\n' + report(g, *g.advance()))
+                best = min(ours, key=lambda o: (o["wild"] in had_it, abs(o["x"] - me["x"]) + abs(o["y"] - me["y"])))
+                walked = to = gba.SPECIES_NAMES.get(best["wild"], "?")
+            last = go(name, to, fight=False)
             if not g.in_battle():
                 return last
-        wrong = pokemon and squash(pokemon) not in ("wild", squash(g.battler(1)["name"]))
+        wrong = (not unnamed and squash(pokemon) != squash(g.battler(1)["name"])
+                 or walked and mine not in g.e.types_of(g.battler(1)["species"]))  # another walked into you on the way
         if not g.u32(g.at["gBattleTypeFlags"]) & 8 and not wrong:
             break
         g.offered = getattr(g, "offered", set()) | {g.battler(1)["species"]}
@@ -200,6 +216,8 @@ def catch(name: str, pokemon: str = "", balls: int = 5, ball: str = "", weaken: 
     result = "caught" if outcome == "caught" else "NOT caught, " + ("the battle is still on" if on else ended.get(outcome, outcome))
     left = ", ".join(f"{n} {ITEM_NAMES[i]}" for n, i in stock()) or "none"
     earlier = "".join(h + "\n" for h in heard if h.startswith("Beat ") or " against " in h)  # another fight on the way here
+    if walked:
+        earlier = f"(No battle was on: walked into a wild {mine} Pokémon, {walked}.)\n" + earlier
     boxed = next((" " + h for h in heard if h.startswith("(Your party is full")), "")
     fainted = "".join(f" {m['name']} fainted." for m in g.party() if not m["hp"] and m["id"] in well)
     note = ""

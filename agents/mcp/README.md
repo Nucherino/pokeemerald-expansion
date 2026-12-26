@@ -42,9 +42,18 @@ Claude Code moves a call that takes 2 minutes to the background, and the next on
 inside a room's search too (`walking.search`, Mossdeep's Gym): the next `go` carries the search on where it stopped.
 
 `catch` weakens a wild Pokémon before it throws. Where that isn't safe or no attack can do it, it throws no Ball and
-says why; `catch(weaken=false)` throws at it as it is.
+says why; `catch(weaken=false)` throws at it as it is. A move whose strength the fight can double (Payback,
+Venoshock...) is never the weakening one. With no name and no battle on, it walks only into a wild one of the run's
+type in view; where there is none, it says who is in view and does nothing.
 
 `go` says what bars a shut road where the tools know it (`maps.SHUT`, `maps.WALLS`): a story door, someone who stands
-somewhere the map's file doesn't have them, the sealed ruins and the Sealed Chamber's wall.
+somewhere the map's file doesn't have them, the sealed ruins and the Sealed Chamber's wall. `look` marks the tiles
+`maps.SHUT` closes now with `X` and says who is there. `go` tries floor switches indoors only.
+
+`heal` flies to or walks to the nearest Center; where that one is shut, it tries the visited ones, the one with the
+shortest way there and back first.
+
+A braille sign is said in ordinary letters, as "(In braille) ...". On the naming screen the reply says so, and the keys
+that leave it with the old name.
 
 The checks for these files are in `tests/play` (`check_harness.py`, `check_play.py`, `check_server.py`).
