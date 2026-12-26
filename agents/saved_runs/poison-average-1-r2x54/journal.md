@@ -69,3 +69,5 @@
 - [7:27, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [7:27, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: ARBOK:53 SCOLIPEDE:51 VENOMOTH:51 DUSTOX:49 DRAGALGE:47 TOXTRICITY_LOW_KEY:47.
 - [7:27, 7 badges, MossdeepCity_Gym] [7:30ish, 7 badges, MossdeepCity_Gym] Badge 7 (Mind, Tate & Liza) won on try 2 with Arbok Crunch and Scolipede Poison Jab. Got TM45 Calm Mind. Review filed (8/10). Next: check state for the road to Badge 8 (Sootopolis / Victory Road area), level up team, heal at Mossdeep PC first.
+- [7:37, 7 badges, MossdeepCity_StevensHouse] [7:35, 7 badges, MossdeepCity StevensHouse] Steven gave HM08 Dive. Space Center fight vs Maxie won (auto). Sootopolis Gym shut until Groudon/Kyogre calmed: next is Route 128 dive to Seafloor Cavern (Team Aqua). Team: Arbok L54, Scolipede, Venomoth, Dustox, Dragalge, Toxtricity, Quilfish. Heal before going.
+- [7:51, 7 badges, SeafloorCavern_Room1] (auto) Caught: BUDEW:49. Party: TOXTRICITY_LOW_KEY:48 SCOLIPEDE:52 VENOMOTH:52 DUSTOX:50 DRAGALGE:48 ARBOK:55.

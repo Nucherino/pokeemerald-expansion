@@ -45,6 +45,7 @@ MAP_FOLDERS = [_groups[group] for group in _groups["group_order"]]  # [group][nu
 MAP_IDS = {json.loads(p.read_text())["id"]: p.parent.name for p in (REPO / "data/maps").glob("*/map.json")}
 # The story's flags by name (the hide flags in the maps' object_events); only plain hex values, which is all of them
 FLAG_IDS = {n: int(v, 16) for n, v in re.findall(r"^#define (FLAG_\w+)\s+(0x[0-9A-Fa-f]+)\b", source("include/constants/flags.h"), re.M)}
+VAR_IDS = {n: int(v, 16) for n, v in re.findall(r"^#define (VAR_\w+)\s+(0x[0-9A-Fa-f]+)\b", source("include/constants/vars.h"), re.M)}
 CHARS: dict[int, str] = {0xFE: "\n", 0xFA: "\n", 0xFB: "\n", 0x53: "PK", 0x54: "MN"}  # (the PKMN sign read as ウエ: a run filed it as garbled text)
 for _char, _code in re.findall(r"^'(.|\\.)'\s*= ([0-9A-F]{2})\s*$", source("charmap.txt"), re.M):
     CHARS.setdefault(int(_code, 16), _char)  # the first wins: the Latin letters come before the Japanese ones that share codes
