@@ -7,3 +7,4 @@
 - [10:01, 8 badges, Route111] Desert Ruins door on Route 111 (29,87) will not open when I walk up to it; the quest log says the ruins are opened by diving on Route 134 (I was in Underwater_SealedChamber). Which legend waits there and how do I get in?
 - [10:10, 8 badges, TerraCave_End] In TerraCave_End I stand at a dead end with no legendary Pokémon visible; the quest log says Legends faced 1 of 6 and I need 3. Where is the next legendary in this cave, and how do I trigger it?
 - [10:41, 8 badges, Route111] Desert Ruins on Route 111 is blocked by a rock mound at its door; the Legends quest says what opens the ruins is under the sea, DIVE on Route 134. Which sealed chamber/item opens it?
+- [10:53, 8 badges, Route111] Desert Ruins door on Route 111 (29,87) is blocked by a big rock mound directly north of me; go says there is no way round. How do I get in to face Regirock?

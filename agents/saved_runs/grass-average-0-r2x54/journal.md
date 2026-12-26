@@ -109,3 +109,13 @@
 - [10:21, 8 badges, CaveOfOrigin_B1F] (auto) Caught: VIRIZION:50. Party: DHELMISE:53 ROSELIA:56 TSAREENA:56 SCEPTILE:52 BRELOOM:54 MEGANIUM:60.
 - [10:43, 8 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to GRUNT_SPOT_8: TENTACRUEL:53 MUK:53 PELIPPER:53 HUNTAIL:54. Party: VIRIZION:50 ROSELIA:56 TSAREENA:58 SCEPTILE:53 DHELMISE:54 MEGANIUM:61.
 - [10:51, 8 badges, MarineCave_End] (auto) Caught: KARTANA:55. Party: VIRIZION:51 ROSELIA:57 TSAREENA:59 SCEPTILE:54 DHELMISE:54 MEGANIUM:62.
+- [11:36, 8 badges, Route111] (auto) Caught: CACNEA:31. Party: KARTANA:56 ROSELIA:59 TSAREENA:61 SCEPTILE:56 MEGANIUM:63 VIRIZION:52.
+- [11:39, 8 badges, Route111] (auto) Caught: APPLIN:59. Party: KARTANA:56 ROSELIA:59 TSAREENA:61 SCEPTILE:56 MEGANIUM:63 VIRIZION:52.
+- [11:40, 8 badges, Route111] (auto) Caught: BRAMBLIN:59. Party: KARTANA:56 ROSELIA:59 TSAREENA:61 SCEPTILE:56 MEGANIUM:63 VIRIZION:52.
+- [11:45, 8 badges, Route133] [11:46, 8 badges, Route133] Session taken over. Party: Kartana56 Roselia59 Tsareena61 Sceptile56 Meganium63 Virizion52. Plan: rematch 4 gym leaders (Flannery, Wattson, Brawly, Roxanne...) to open Victory Road, starting with the nearest.
+- [11:57, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: KARTANA:57 ROSELIA:59 TSAREENA:61 SCEPTILE:56 MEGANIUM:64 VIRIZION:53. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [12:02, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_5: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58. Party: KARTANA:57 ROSELIA:60 TSAREENA:62 SCEPTILE:57 MEGANIUM:64 VIRIZION:53.
+- [12:03, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 2. Party: KARTANA:57 ROSELIA:60 TSAREENA:62 SCEPTILE:57 MEGANIUM:64 VIRIZION:53. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [12:07, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [12:07, 8 badges, MauvilleCity_PokemonCenter_1F] Rematch progress: Wattson beaten (1 of 4 vouches). Auto battle lost team members but won. Next: Flannery (Lavaridge), then Brawly, Roxanne. Electivire/Raichu Ice Beam hurt grass; use Meganium vs Electric.
+- [12:08, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: KARTANA:58 ROSELIA:61 TSAREENA:62 SCEPTILE:58 MEGANIUM:65 VIRIZION:54. Theirs: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.

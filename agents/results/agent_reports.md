@@ -1,18 +1,19 @@
-# Agent reports, Dec 26 07:38
+# Agent reports, Dec 26 07:52
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (4)
+## Bugs (5)
 
 ### grass-average-1-r2x54 (8 badges, playing)
 - **1:10 DewfordTown_PokemonCenter_1F**: In a wild battle in Granite Cave B2F, vs a wild Snivy, my Grovyle (2/52 HP, no trapping move on either side) was refused a switch: 'Grovyle can't be switched out, your turn is not spent'. I used Quick Attack instead and Grovyle fainted, then switching to Oddish worked. Expected: the switch to a healthy Pokémon should be allowed.
 - **10:57 MarineCave_End**: Route 111: the Desert Ruins door (directly south of a big rock mound at about 29,86) cannot be reached: walking north from 29,88 does nothing and interact does nothing, and go says there is no way round. No Rock Smash HM in the game path I have, so the Regirock ruin looks shut; a sign or a hint about the mound would help.
+- **11:58 VictoryRoad_B2F**: Victory Road B2F: a wild VENUSAUR listed at the same tile as my follower Pokémon. I can walk through it with no battle, and catch/go say something blocks it. Interact only reads a sign text. I tried stepping at it from several sides; it never started a battle.
 
 ### grass-average-2-r2x54 (8 badges, playing)
 - **2:50 RustboroCity_Gym**: Rustboro Gym: Roxanne (ROXANNE_1) is already flagged as beaten, but I never fought her and my badge count stays at 3 (no Stone Badge). Talking to her only repeats "Since you are so strong, you should challenge other GYM LEADERS", so there is no battle and no badge. The Rustboro gym leader is unreachable as a Badge source; please give the Stone Badge or let her be fought.
 - **10:54 Underwater_SealedChamber**: Underwater_SealedChamber: the sign at (12,43) shows garbled text ("Ôç ぅá ÒÌëÌわ") instead of readable words when read with A.
 
-## Issues (12)
+## Issues (13)
 
 ### grass-average-0-r2x54 (8 badges, playing)
 - **6:24 Route120**: Caught-target Quilladin on Route 120 fainted to a final Brick Break before the Premier Ball was thrown; the catch flow gave no warning that a KO was near. Only 3 Poké Balls were in the bag, and 3 misses in a row used them all, so balls ran out fast.
@@ -24,6 +25,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:16 SkyPillar_Top**: Sky Pillar top: a wild ZARUDE appeared in the room; the first throw/catch attempt ended with "The awakened ZARUDE set off…" and it vanished from the room, with no battle or chance to catch it. Quest line then says "The storm is not over. Go back to SOOTOPOLIS CITY." Unclear if the legendary is meant to be catchable (it is grass-type relevant to this monotype run).
 - **9:30 CaveOfOrigin_B1F**: Virizion (wild legendary, Cave of Origin B1F, L50) was KO'd in one Moonblast crit before any Ball could be thrown; the catch tool gave no chance to weaken it first, and the battle counted as 'faced'. A Master/Ultra Ball chance for legends should be guaranteed, or the legend should show a warning/HP-sparing option.
 - **10:57 MarineCave_End**: Wild KARTANA (Lv55, a legendary-style Pokémon counted for the Legends quest) fainted to a 2-turn repeat attack before I could throw a ball; the battle tool's repeat gives no warning for a legendary. Suggest it stops before the KO on a legend (or a Pokémon that the quest counts) so a ball can be thrown.
+- **11:19 LavaridgeTown_PokemonCenter_1F**: After each gym rematch the leader says 'GYM LEADERS who vouch for you: N. It asks for four' and 'Take that to your mentor at the TOTEM DEN. Come back tomorrow'. Nothing explains what the vouch count is for, and it is not clear whether the Totem Den step is needed. The quest log later just moved on to Victory Road with no Totem Den visit, so the message is confusing.
 
 ### grass-average-2-r2x54 (8 badges, playing)
 - **2:01 SlateportCity_PokemonCenter_1F**: Rival WALLY in Mauville (Sinistcha L21, Skiddo L21, Roserade L23; all Grass-type) beat my six grass Pokémon at L23-25: every grass move is resisted by his team, so only Lombre's Bubble Beam and normal moves did real damage. Monotype grass gives no good answer to a grass rival, and he sits at the gym door so there is no way round. Worth a team-building note or a fairer level for Wally.
@@ -86,7 +88,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:22 FortreeCity_Gym**: Bag screen (START > BAG): the pocket is shown only by a small icon row at the top-left, and the current pocket's name appears only in the title, so it is easy to lose track of which pocket you are in. Suggest a larger pocket label, e.g. "ITEMS" with an arrow to the others. Otherwise the list, the item description box and the cursor are clear and readable.
 - **7:51 MossdeepCity_Gym**: Battle screen in a double battle: the foe HP shown as "about X%" is not reliable; it moved up and down (Xatu 51% to 64%, Solrock 33% back to 100%), so it is hard to know which foe to finish. Show exact or steadier HP bars, and show status (confused, asleep) next to each Pokémon's name in the summary, not only in the text log.
 
-## Lost, and asked for help (25)
+## Lost, and asked for help (30)
 
 ### grass-average-0-r2x54 (8 badges, playing)
 - **9:39 SootopolisCity**: Quest says dive Route 126 into Sootopolis and find Wallace in the Cave of Origin, but no walk or surf route to Cave of Origin from Sootopolis City is found; where is the way?
@@ -94,6 +96,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:45 Route105**: Where is the Island Cave entrance on Route 105 (legendary sleeps there), and how do I reach it?
 - **11:02 Route134**: Legends quest: where is the 'dark patch' at sea on Route 134 to DIVE, and what opens the sealed ruins (Desert Ruins Route 111, Island Cave Route 105, Ancient Tomb Route 120)? Need 1 more legend (2 of 6 faced, need 3).
 - **11:26 Route134**: Route 134 dive spot: where is the dark patch in the sea that opens the sealed ruins (Desert Ruins, Island Cave, Ancient Tomb) for the Regi legends?
+- **11:41 Route134**: Route 134 DIVE spot that opens the Sealed Chamber / Desert Ruins: where exactly is the dive spot on Route 134?
 
 ### grass-average-1-r2x54 (8 badges, playing)
 - **0:06 Route103**: Route 103 north of Oldale: the story says meet Prof. Birch's child there, but the boy at (20,12) only says 'My Pokemon is staggeringly tired' and won't battle. Where is the child?
@@ -118,4 +121,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:47 Route105**: Legend sealed doors (Island Cave on Route 105, Desert Ruins on Route 111) are blocked: something blocks the door. Where is the dive spot/key that opens them, and what is the dark patch on Route 105 and 134?
 - **10:52 Route105**: Island Cave on Route 105: the cave door at the foot of the rock (9,20) will not open; walking up from (9,21) is blocked. What opens it?
 - **11:03 Route120**: Route 120 Ancient Tomb door at (7,55) is blocked by an unseeable something; Devon Scope had no effect the second time, interact gives no prompt
+- **11:06 Route111**: Desert Ruins door on Route 111 (directly north of tile 29,88, behind the big rock mound) cannot be entered; something blocks the step. Unsure whether a field move or a Rock Smash is needed.
+- **11:58 Route111**: Desert Ruins door on Route 111 is blocked ("something blocks the way", go loops); quest log says sealed ruins are opened by something underwater: DIVE on ROUTE 134. Unclear what to do or where the key is.
+- **12:05 MarineCave_End**: Which of the three legendary Pokémon remains to face for the Victory Road gate (2 of 3 faced, LEGENDS entry in quest log)?
+- **12:16 Route115**: Route 115 drought: where is the cave mouth for the Groudon-like legendary? Door above (21,6) on Route115 does not open.
 

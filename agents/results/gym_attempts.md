@@ -15,6 +15,10 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 0 | 3.3 | -0.3 | 29.0 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | -0.7 | 8.7 |
 | JUAN | 3 | 3 | 1.0 | 0.3 | 11.7 |
+| WATTSON rematch | 2 | 1 | 1.5 | 6.5 | 7.5 |
+| FLANNERY rematch | 2 | 1 | 1.0 | 8.0 | 0.0 |
+| BRAWLY rematch | 1 | 1 | 1.0 | 7.0 | 16.0 |
+| ROXANNE rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
 | JUAN rematch | 1 | 1 | 1.0 | 5.0 | 11.0 |
 
 ## grass-average-0-r2x54
@@ -61,6 +65,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+1 above; before: 14 wild, 19 trainers, 91 min)
   - MEGANIUM:58 ROSELIA:54 TSAREENA:55 SCEPTILE:50 BRELOOM:52 DHELMISE:51
   - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **WATTSON rematch, try 1: lost** (+6 above; before: 15 wild, 27 trainers, 101 min)
+  - KARTANA:57 ROSELIA:59 TSAREENA:61 SCEPTILE:56 MEGANIUM:64 VIRIZION:53
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **WATTSON rematch, try 2: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - KARTANA:57 ROSELIA:60 TSAREENA:62 SCEPTILE:57 MEGANIUM:64 VIRIZION:53
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: lost** (+7 above; before: 0 wild, 0 trainers, 5 min)
+  - KARTANA:58 ROSELIA:61 TSAREENA:63 SCEPTILE:58 MEGANIUM:65 VIRIZION:54
+  - against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
 
 ## grass-average-1-r2x54
 
@@ -103,6 +116,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+0 above; before: 12 wild, 28 trainers, 84 min)
   - BRELOOM:52 SCEPTILE:57 APPLETUN:57 RILLABOOM:51 SHIINOTIC:54 VILEPLUME:55
   - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **BRAWLY rematch, try 1: won** (+7 above; before: 16 wild, 32 trainers, 97 min)
+  - VILEPLUME:61 SCEPTILE:62 APPLETUN:65 RILLABOOM:57 BRELOOM:56 SHIINOTIC:59
+  - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **WATTSON rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - VILEPLUME:61 SCEPTILE:63 APPLETUN:65 RILLABOOM:58 BRELOOM:57 SHIINOTIC:59
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **ROXANNE rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - VILEPLUME:61 SCEPTILE:64 APPLETUN:65 RILLABOOM:58 BRELOOM:57 SHIINOTIC:60
+  - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **FLANNERY rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 1 min)
+  - VILEPLUME:61 SCEPTILE:64 APPLETUN:66 RILLABOOM:58 BRELOOM:57 SHIINOTIC:61
+  - against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
 
 ## grass-average-2-r2x54
 
