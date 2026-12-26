@@ -74,7 +74,7 @@ def train(name: str, move: int = 0, battles: int = 10, until_level: int = 0) -> 
 
 
 def unweakened(me: dict, foe: dict, hits: list) -> str:
-    """Why `catch` throws at a wild Pokémon that is still over half HP, and what a player can do about it."""
+    """Why `catch` did not bring a wild Pokémon under half HP, and what a player can do about it."""
     who, swap = me["name"], 'send in {} one (`battle` "switch N"), then `catch` again.'
     if me["level"] >= foe["level"] + 12:
         return f"{who} is 12 or more levels over it and might knock it out: {swap.format('a weaker')}"
@@ -91,11 +91,12 @@ def unweakened(me: dict, foe: dict, hits: list) -> str:
     return "it is still over half HP after three hits."
 
 
-def catch(name: str, pokemon: str = "", balls: int = 5, ball: str = "") -> str:
+def catch(name: str, pokemon: str = "", balls: int = 5, ball: str = "", weaken: bool = True) -> str:
     """Catch a wild Pokémon in one call: the one you are fighting, or first walk into `pokemon` (a species
-    in view; "" for the nearest wild one). It is weakened if that is safe (else the reply says why not), then
-    at most `balls` Balls are thrown. It stops sooner, the battle still on, if your Pokémon faints or is under a
-    third of its HP.
+    in view; "" for the nearest wild one). It is weakened if that is safe, then at most `balls` Balls are thrown.
+    Where it can't be weakened, no Ball is thrown: the reply says why, the battle still on. weaken=false throws at
+    it as it is (the Master Ball needs no asking). It stops sooner, the battle still on, if your Pokémon faints or
+    is under a third of its HP.
     ball: the one kind to throw, by name ("ULTRA_BALL", "MASTER_BALL"). Without it, whichever you have most
     of, never the Master Ball."""
     g = game(name)
@@ -123,7 +124,7 @@ def catch(name: str, pokemon: str = "", balls: int = 5, ball: str = "") -> str:
     total = lambda: sum(n for n, _ in stock())
     first, well, had = total(), {m["id"] for m in g.party() if m["hp"]}, g.money()
     swings, acted, stop, rest, tried, shut = 0, False, "", "", set(), set()
-    full, knocked = "", ""  # why Balls went at it over half HP; the attack of yours that knocked it out
+    full, knocked = "", ""  # why it stayed over half HP through three hits; the attack of yours that knocked it out
 
     def attack(number: int, move: int) -> None:
         nonlocal knocked
@@ -164,7 +165,7 @@ def catch(name: str, pokemon: str = "", balls: int = 5, ball: str = "") -> str:
         # thrown": turn after turn of a move that barely scratched), a healthy Pokémon, three turns at most.
         safe = [h for h in hits if foe["max_hp"] / 10 <= h[0] < foe["hp"] / 2]
         acted = True
-        if (safe and want != "MASTERBALL" and not thrown and swings < 3 and foe["hp"] * 2 > foe["max_hp"] and me["hp"] * 2 >= me["max_hp"]
+        if (safe and weaken and want != "MASTERBALL" and not thrown and swings < 3 and foe["hp"] * 2 > foe["max_hp"] and me["hp"] * 2 >= me["max_hp"]
                 and me["level"] < foe["level"] + 12):
             pick, turn = next((h for h in safe if h[0] >= foe["max_hp"] / 4), safe[-1]), g.u8(g.at["gBattleTurnCounter"])
             attack(*pick[1:])
@@ -172,8 +173,12 @@ def catch(name: str, pokemon: str = "", balls: int = 5, ball: str = "") -> str:
             if g.in_battle() and g.u8(g.at["gBattleTurnCounter"]) == turn and "ChooseMove" in g.controller(0):
                 shut.add(pick[2])  # refused (Disable, Taunt, Torment)
             continue
-        if not thrown:
-            full = unweakened(me, foe, hits) if want != "MASTERBALL" and foe["hp"] * 2 > foe["max_hp"] else ""
+        if weaken and not thrown and want != "MASTERBALL" and foe["hp"] * 2 > foe["max_hp"]:
+            if not swings:  # said before the first Ball, not after the last: 785 Balls went that way (TLS-057)
+                stop = f"it can't be weakened, so no Ball was thrown: {unweakened(me, foe, hits)} catch(weaken=false) throws at it as it is."
+                rest = report(g, why, [])
+                break
+            full = unweakened(me, foe, hits)
         held = total()
         battle(name, f"ball {ITEM_NAMES[max(stock())[1]]}")
         if g.in_battle() and total() == held:
