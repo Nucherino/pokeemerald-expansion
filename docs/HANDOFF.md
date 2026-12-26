@@ -65,6 +65,11 @@ is lost, carry on from here:
   `041`, `048` to `051`; shops, heal, state, hints: `045`, `031`, `036`, `032`, `046`, `052`, `034`, `033`, `024`),
   `UI-016`, `UI-017`, `SPR-003`, new versions of Rock Slide, Bite and Rock Tomb as before-and-after sheets
   (`ANI-009`, `010`, `015`), then `dev` to `master`, a doc-keeper, and the round's row in `rounds.md`.
+- The owner's word on Dec 26, before deciding anything of the above: two more rounds of 54 games (three starters
+  of every type, the same players), one after the other, to gather more tickets. The first starts when the fixes in
+  work (the wording tickets, the route finder's batch, `ANI-016`) are on `master`; the second when the first has
+  finished and been collected (with whatever bug and tool fixes are on `master` by then). Tags `r2x54` and `r3x54`,
+  branches `claude/TAG-TYPE`. The owner's open decisions wait for those numbers.
 - The owner's word for this round (Dec 25): keep the win rates against every boss, with the teams, levels and the
   training a loss cost (`python3 agents/players/bosses.py all54`, at every check; commit its two files). Bugs and
   tool faults that come up are fixed without asking. UI, sprites (a single Pokémon's too) and animations: draw
