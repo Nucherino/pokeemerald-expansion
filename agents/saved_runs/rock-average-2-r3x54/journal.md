@@ -79,3 +79,15 @@
 - [9:56, 8 badges, SootopolisCity_Gym_1F] [9:55, 7 badges (Rain badge = Juan, now 8 badges total)] Juan beaten. Golem fainted in the fight, heal before continuing. Next: Juan's note says the League now needs 3 legendary encounters (Cave of Origin stirring again) plus Gym Leader rematches to vouch; then Ever Grande.
 - [10:10, 8 badges, Route122] (auto) Caught: DREDNAW:58. Party: KLAWF:57 RAMPARDOS:57 GIGALITH:56 ROGGENROLA:58 GOLEM:62 TYRANITAR:56.
 - [11:12, 8 badges, TerraCave_End] (auto) Caught: TERRAKION:54. Party: KLAWF:63 RAMPARDOS:63 GOLEM:66 ROGGENROLA:63 TYRANITAR:59 GIGALITH:60.
+- [11:15, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: KLAWF:63 RAMPARDOS:63 GOLEM:66 ROGGENROLA:63 TYRANITAR:59 GIGALITH:60. Theirs: CAMERUPT:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [11:17, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:18, 8 badges, LavaridgeTown_Gym_1F] [Lavaridge] Beat Flannery rematch (1 of 4 vouches). Gym text says 'come back tomorrow for another' - possibly once-per-day rematch limit. Next: Wattson (Mauville), Norman, Winona, Tate&Liza, Juan, Brawly, Roxanne.
+- [11:19, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: KLAWF:64 RAMPARDOS:63 GOLEM:66 ROGGENROLA:64 TYRANITAR:59 GIGALITH:60. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [11:21, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [11:21, 8 badges, MauvilleCity_Gym] [Mauville] Beat Wattson rematch (2 of 4). Got Basement Key (New Mauville generator errand, optional). Next: Tate&Liza (Mossdeep), Juan (Sootopolis), Norman, Winona.
+- [11:35, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: KLAWF:64 RAMPARDOS:64 GOLEM:67 ROGGENROLA:65 TYRANITAR:60 GIGALITH:61. Theirs: CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [11:38, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [11:38, 8 badges, MossdeepCity_Gym] [Mossdeep] Beat Tate&Liza rematch (3 of 4). Next: Juan (Sootopolis), then Norman (Petalburg) or Winona (Fortree). Note: go(to=LIZA) walked slowly inside Mossdeep gym maze; 'still on the way' repeated many times, needed manual steps through door.
+- [11:40, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: KLAWF:64 RAMPARDOS:65 GOLEM:68 ROGGENROLA:65 TYRANITAR:61 GIGALITH:62. Theirs: CORSOLA:56 HUNTAIL:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [11:44, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [11:44, 8 badges, SootopolisCity_Gym_1F] [Sootopolis] Beat Juan rematch: 4 of 4 vouches done. Next state: Victory Road in Ever Grande City, then League. Stock revives at League mart.
