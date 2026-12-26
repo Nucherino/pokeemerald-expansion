@@ -24,3 +24,9 @@
 - [2:29, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: PAWNIARD:26 MAGNEMITE:26 KLINK:26 MEOWTH_GALAR:25 BRONZOR:25 ARON:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
 - [2:34, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25. Party: PAWNIARD:26 MAGNEMITE:27 KLINK:26 MEOWTH_GALAR:25 BRONZOR:25 ARON:25.
 - [2:36, 2 badges, MauvilleCity_PokemonCenter_1F] [2:40] Lost to Wattson (Voltorb, Magneton, Electrike, Manectric) once: electric is neutral vs steel here. Training on Route 110. Saw wild DIGLETT_ALOLA (Ground/Steel, steel-type, good vs Wattson) on Route 110 - accidentally KO'd it; catch next time by weakening then ball.
+- [2:45, 2 badges, Route110] (auto) Caught: FERROSEED:23. Party: ARON:26 PAWNIARD:27 KLINK:27 MEOWTH_GALAR:26 BRONZOR:26 MAGNEMITE:27.
+- [2:46, 2 badges, Route110] (auto) Caught: DIGLETT_ALOLA:23. Party: ARON:26 PAWNIARD:27 KLINK:27 MEOWTH_GALAR:26 BRONZOR:26 MAGNEMITE:27.
+- [2:52, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: PAWNIARD:28 DIGLETT_ALOLA:23 KLINK:28 BRONZOR:26 ARON:26 MAGNEMITE:28. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:53, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:53, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: PAWNIARD:28 DIGLETT_ALOLA:25 KLINK:28 BRONZOR:27 ARON:26 MAGNEMITE:28.
+- [2:55, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 (Dynamo) won vs Wattson at 2:55. Team: Diglett Alola L24 (Ground/Steel, Bulldoze carried, fragile at 41HP), Pawniard L28, Klink L28, Bronzor L27, Aron L26, Magnemite L28. Meowth-Galar and Ferroseed in PC. Electric hits steel neutrally; steel moves are halved by Electric. Next: Lavaridge Flannery (fire) - steel is weak to fire, so bring Ground (Diglett) and Rock/Ground options; consider catching more Ground/Steel types.

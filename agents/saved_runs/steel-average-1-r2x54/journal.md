@@ -26,3 +26,4 @@
 - [1:58, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [1:58, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HONEDGE:26 PAWNIARD:25 PAWNIARD:25 SKARMORY:23 BRONZOR:24 PAWNIARD:25.
 - [1:59, 3 badges, MauvilleCity_PokemonCenter_1F] [Mauville] Won DYNAMO BADGE (3 badges) vs Wattson with auto after healing. Got TM41 Volt Switch. Team: Honedge L26, Pawniard L25 x3, Bronzor L24, Skarmory L23. Wally rival beaten at Mauville gym door (Togedemaru Thief hurts Honedge). Next: Route 116/Rustboro area for Roxanne (Rock). Consider TM Iron Head / Rock Tomb already in bag; Bronzor and Skarmory good for Rock gym? Rock is weak to steel... steel resists rock. Keep leveling.
+- [2:56, 3 badges, MeteorFalls_1F_1R] (auto) Caught: SHIELDON:26. Party: PAWNIARD:30 PAWNIARD:29 PAWNIARD:29 SKARMORY:27 BRONZOR:29 HONEDGE:30.
