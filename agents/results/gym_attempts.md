@@ -13,7 +13,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 1 | 2.7 | 1.7 | 24.7 |
 | NORMAN | 3 | 1 | 2.0 | 3.0 | 0.0 |
 | WINONA | 3 | 3 | 1.0 | 0.0 | 5.0 |
-| TATE_AND_LIZA | 2 | 2 | 1.0 | 0.0 | 3.0 |
+| TATE_AND_LIZA | 3 | 2 | 1.0 | 0.0 | 3.0 |
+| JUAN | 2 | 2 | 1.0 | 2.5 | 15.5 |
 
 ## ghost-average-0-r2x54
 
@@ -53,6 +54,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+0 above; before: 0 wild, 29 trainers, 90 min)
   - BANETTE:51 GENGAR:49 NOCTOWL:47 BANETTE:50 BANETTE:52 DUSCLOPS:51
   - against CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: won** (+2 above; before: 8 wild, 35 trainers, 83 min)
+  - BANETTE:59 GENGAR:55 NOCTOWL:53 BANETTE:57 BANETTE:58 DRAGAPULT:56
+  - against CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
 
 ## ghost-average-1-r2x54
 
@@ -89,6 +93,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+0 above; before: 3 wild, 26 trainers, 72 min)
   - DUSCLOPS:45 TREVENANT:39 COFAGRIGUS:41 LAMPENT:42 BANETTE:43 DUSCLOPS:42
   - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: lost** (+1 above; before: 9 wild, 42 trainers, 100 min)
+  - DUSCLOPS:53 TREVENANT:46 COFAGRIGUS:46 BANETTE:50 DUSCLOPS:49 LAMPENT:49
+  - against CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
 
 ## ghost-average-2-r2x54
 
@@ -125,3 +132,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+0 above; before: 6 wild, 38 trainers, 113 min)
   - HOUNDSTONE:52 BANETTE:50 NOCTOWL:46 DUSCLOPS:49 DUSCLOPS:51 TREVENANT:44
   - against CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: won** (+3 above; before: 23 wild, 37 trainers, 119 min)
+  - DUSCLOPS:59 BANETTE:58 NOCTOWL:52 DUSCLOPS:57 TREVENANT:50 HOUNDSTONE:60
+  - against CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57

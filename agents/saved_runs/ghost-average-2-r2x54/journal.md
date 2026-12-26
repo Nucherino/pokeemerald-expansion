@@ -81,3 +81,17 @@
 - [8:28, 7 badges, SeafloorCavern_Room1] (auto) Caught: PUMPKABOO_AVERAGE:31. Party: HOUNDSTONE:56 BANETTE:52 NOCTOWL:48 DUSCLOPS:52 DUSCLOPS:55 TREVENANT:47.
 - [8:28, 7 badges, SeafloorCavern_Room1] (auto) Caught: CERULEDGE:49. Party: HOUNDSTONE:57 BANETTE:53 NOCTOWL:49 DUSCLOPS:53 DUSCLOPS:55 TREVENANT:47.
 - [8:30, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [8:55, 7 badges, CaveOfOrigin_B1F] [8:55, 7 badges, CaveOfOrigin_B1F] Wallace told us the Sky Pillar answers only after THREE TRIALS (0/3 done). Answer that gave the Sky Pillar: choice 3. Trial 1 = Mimikyu in GraniteCave_1F (Route 106). Then Sky Pillar (Wallace/Sootopolis). Party healthy except Dusclops 107/139.
+- [8:59, 7 badges, GraniteCave_1F] [9:00] Trial 1 (Mimikyu, Granite Cave) PASSED: got Spooky Plate + Master Ball. Mimikyu caught but went to PC (party full). Next trial 2: Froslass guarding something at Mt. Pyre (Route 122), via mentor Morty's call. Then trial 3 unknown. Then Sky Pillar.
+- [9:02, 7 badges, MtPyre_1F] (auto) Caught: PALOSSAND:49. Party: HOUNDSTONE:58 BANETTE:55 NOCTOWL:50 DUSCLOPS:55 TREVENANT:48 DUSCLOPS:57.
+- [9:04, 7 badges, MtPyre_1F] (auto) Caught: ROTOM:49. Party: HOUNDSTONE:58 BANETTE:55 NOCTOWL:50 DUSCLOPS:55 TREVENANT:49 DUSCLOPS:57.
+- [9:07, 7 badges, MtPyre_1F] (auto) Caught: DRAGAPULT:49. Party: HOUNDSTONE:59 BANETTE:56 NOCTOWL:51 DUSCLOPS:55 TREVENANT:49 DUSCLOPS:58.
+- [9:10, 7 badges, MtPyre_Summit] [9:xx] Trial 2 (Froslass, Mt Pyre Summit) PASSED: Froslassite, Master Ball, Mega Ring. Healed at Lilycove. Caught wild Dragapult at Mt Pyre (in PC). Next: trial 3 = guardian Dragapult at Shoal Cave (Route 125). Then Sky Pillar. Houndstone is weak to Dragapult Phantom Force (KO'd it).
+- [9:18, 7 badges, ShoalCave_LowTideEntranceRoom] Trial 3 (guardian Dragapult, Shoal Cave) PASSED: Poke Flute, Master Ball. All 3 trials done. Next: Sky Pillar (Sootopolis/Wallace-area). Banette/Houndstone are at risk vs Dragapult Phantom Force (~150 dmg).
+- [9:35, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: DUSCLOPS:59 BANETTE:58 NOCTOWL:52 DUSCLOPS:57 TREVENANT:50 HOUNDSTONE:60. Theirs: CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57.
+- [9:39, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:39, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: DUSCLOPS:59 BANETTE:59 NOCTOWL:52 DUSCLOPS:58 TREVENANT:50 HOUNDSTONE:61.
+- [9:40, 8 badges, SootopolisCity_Gym_1F] Sootopolis: Sky Pillar top visited (Giratina Altered event, storm over). Juan's Gym beaten (auto, 8th badge RAIN). Got TM95 Hydro Pump, HM07 Waterfall. League now asks for 3 legendaries (Cave of Origin again) and 4 gym leaders vouch after rematch.
+- [9:48, 8 badges, CaveOfOrigin_B1F] Resumed at 9:48, 8 badges, CaveOfOrigin_B1F. Next: face 3 legendaries (quest log LEGENDS) and rematch 4 gym leaders before Victory Road opens. Party: Houndstone L62, Banette L60, Noctowl L53, Dusclops L59, Trevenant L51, Dusclops L60.
+- [9:48, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SPECTRIER:50. Party: HOUNDSTONE:62 BANETTE:60 NOCTOWL:54 DUSCLOPS:59 TREVENANT:51 DUSCLOPS:60.
+- [10:04, 8 badges, TerraCave_End] 10:04: Legends 2 of 3 (Spectrier caught, Terra cave Maxie boss + Marshadow wild). Remaining legend: Regi (Desert Ruins R111 needs DIVE R134 key; Island Cave R105; Ancient Tomb R120). Next: try Ancient Tomb R120 / Island Cave R105. Then 4 gym rematches.

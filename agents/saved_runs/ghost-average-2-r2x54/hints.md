@@ -1,3 +1,5 @@
 - [0:07, 0 badges, OldaleTown] Next says meet Prof. Birch's child on Route 103 north of Oldale, but I walked all of Route 103 and found only trainers and no rival. Where does the rival appear?
 - [7:00, 6 badges, LilycoveCity] Team Aqua hideout cove in LilycoveCity: where do I Surf from to reach the cove cave; the sea route east (Route 124) is blocked by a Team Aqua Wailmer and I cannot find a water tile to surf from.
 - [8:12, 7 badges, SeafloorCavern_Room1] In Seafloor Cavern (Mossdeep, underwater), where do I find Archie and Kyogre; the paths are water currents and breakable rocks with no Rock Smash.
+- [9:48, 8 badges, CaveOfOrigin_1F] Cave of Origin in Sootopolis: where is the legendary that sleeps there (Legends quest: one rests in the Cave of Origin); the cave floors seem closed beyond B1F.
+- [9:52, 8 badges, Route134] Route 134: where is the dark patch in the sea to DIVE (the quest says what opens the Desert Ruins is under the sea)?
