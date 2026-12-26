@@ -53,3 +53,6 @@
 - [9:34, 6 badges, Route111] (auto) Caught: BARBOACH:29. Party: DUGTRIO:45 SANDSLASH:46 HIPPOWDON:44 DIGGERSBY:44 DUGTRIO:47 MAROWAK:45.
 - [9:38, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [10:35, 6 badges, LilycoveCity_PokemonCenter_1F] [9:40, 6 badges, LilycoveCity_PokemonCenter_1F] Took over run. Party Dugtrio L47/49, Sandslash L48, Hippowdon L46, Diggersby L45, Marowak L48. Next: Team Aqua in Lilycove cove (Surf to cave), then Mossdeep sea route.
+- [11:09, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DUGTRIO:50 SANDSLASH:50 HIPPOWDON:47 MAROWAK:50 DUGTRIO:50 DIGGERSBY:47. Theirs: CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [11:12, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_1: CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49. Party: DUGTRIO:50 SANDSLASH:50 HIPPOWDON:48 MAROWAK:50 DUGTRIO:50 DIGGERSBY:47.
+- [11:14, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: DUGTRIO:50 SANDSLASH:50 HIPPOWDON:48 MAROWAK:50 DUGTRIO:50 DIGGERSBY:47. Theirs: CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.

@@ -1,3 +1,4 @@
 - [0:57, 1 badges, Route104_MrBrineysHouse] After Roxanne's Stone Badge, Dewford Town (Brawly) is unreachable: no Surf yet. Where does the story send me next to reach Dewford, Mr. Briney's boat or another way?
 - [1:50, 2 badges, SlateportCity_SternsShipyard_1F] Devon Goods for Captain Stern: Dock says Stern went off somewhere in Slateport; where is he now?
 - [8:34, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern (reached by diving on Route 128), there is only a small water pool with four rival-looking sprites on a submarine (SUBMARINE EXPLORER 1 hull) and no exit or trainer; where does the story go next (Team Aqua / Kyogre)?
+- [9:00, 7 badges, RusturfTunnel] Next line says MUDSDALE is waiting in RusturfTunnel and the Sky Pillar needs three trials, but I see no Mudsdale in Rusturf Tunnel; what do I do next?
