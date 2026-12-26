@@ -24,7 +24,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | PHOEBE | 3 | 3 | 1.7 | 3.3 | 0.0 |
 | GLACIA | 3 | 3 | 1.7 | 1.7 | 0.0 |
 | DRAKE | 3 | 2 | 1.3 | 3.0 | 0.0 |
-| WALLACE | 2 | 2 | 1.0 | 1.0 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 2.7 | 0.0 |
 | BRAWLY rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
 | NORMAN rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
 
@@ -210,6 +210,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **DRAKE, try 2: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
   - CAMERUPT:71 CENTISKORCH:76 CHARIZARD:70 PYROAR:73 TYPHLOSION:76 BLAZIKEN:67
   - against DRAMPA:63 APPLETUN:63 DRAGONAIR:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70
+- **WALLACE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - CAMERUPT:72 CENTISKORCH:76 CHARIZARD:71 PYROAR:74 TYPHLOSION:77 BLAZIKEN:68
+  - against GOREBYSS:63 DEWGONG:63 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71
 
 ## fire-average-2-r3x54
 
