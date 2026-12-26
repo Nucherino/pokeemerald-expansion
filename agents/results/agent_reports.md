@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 01:10
+# Agent reports, Dec 26 01:25
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -8,7 +8,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:15 Route120**: catch: for a wild Dark-type Absol at 40% HP it threw all remaining Balls (Great, Premier, 2 Poke) across successive calls, each reported as 'Balls: 1 thrown, left none', and missed every one, so 4 Balls went with no capture. Missing the ball count (ball limit per call) makes it look like only one Ball was used. Please check that the throws and the Ball count are right.
 - **10:15 Route116**: After heal at Rustboro Pokemon Center (reply said Healed), then go to Route 116, state still showed ZOROARK 0/147 HP; the heal may not have covered the party (Zoroark fainted during a train run just before). Untested cause; the Center reply and the party HP disagreed.
 
-## Issues (12)
+## Issues (13)
 
 ### dark-average-0-all54 (8 badges, playing)
 - **0:24 RustboroCity_PokemonCenter_1F**: Rustboro Gym: the trainer JOSH (Geodude L11) at the gym entrance beat a team of Houndour L11, Purrloin L9, Poochyena L9 in 8 turns. Rock-type gym trainers hit hard against an all-DARK team with mostly Normal moves; a DARK-type run may need extra levels or moves before Roxanne. Not a bug, just a steep early wall.
@@ -27,6 +27,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **2:16 Route112**: Route 112: two Magma grunts at (26,30)/(27,30) block the only road to Lavaridge and the cable car. They just repeat 'we're not to let anyone pass' and never start a battle when talked to or walked into. The travel tool says to come back after Meteor Falls, so the road is closed by story and the grunts give no way past. Nothing in the game says that clearly to the player.
 - **5:13 Route120**: Wild HOUNDOOM (Dark, a type we can use) was knocked out by a 'Power Gem' hit before I could throw a Ball, so it can't be caught. Hard to tell when a catchable wild Pokemon is at low HP; the catch tool should weaken it only to a safe point, not KO it. Also the Pokemon Center/Gym leaders' Winona team (Lv40-44) beat our Lv38-41 Dark team; the step from Flint/Edwardo to Winona is steep.
 - **5:51 Route122**: Catching is hard to control: the catch tool KOs wild targets (Houndoom, Zoroark fainted before a ball), and after a Great Ball missed twice, a 'fight' with repeat=3 logged "Aaa used the Great Ball" and the Premier Ball vanished from the bag with no message, leaving 0 balls. Please keep the Balls count visible and don't use balls without a choice.
+- **10:43 SootopolisCity_PokemonCenter_1F**: Moltres Galar (Dark/Flying) in Cave of Origin: Dark moves are resisted (Dark vs Dark 0.5x) and Thievul's Foul Play did little; only Scrafty's Head Smash (Rock) was effective. For an all-Dark team the legendary is hard to hit, and the 'beaten or caught' step only tells you it was counted after a KO, with no message saying it counted. Also the catch tool's walk-in is fine, but the battle goes on automatically if you use interact, so a clear note of 'faced 1 of 3' after the win would help.
 
 ## Ideas (0)
 
@@ -70,7 +71,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **0:40 RusturfTunnel**: Battle screen with FIGHT open: layout is clear and readable, the HP bars and names are easy to follow. One improvement: the foe's types and the move PP are only visible by opening the FIGHT sub-menu or the summary, so in a fight it is hard to tell at a glance which of my moves are empty (Low Kick showed PP 0 only after I used it). Showing the move type and PP in the move list, and the foe's type icons on its bar, would make it more modern and quicker to read.
 - **7:20 MossdeepCity_PokemonCenter_1F**: PokéNav > HOENN MAP (full view): the map is hard to read. Icons for towns, the player's position and the visited/unvisited spots look alike, the name box covers the sea in the bottom right, and there is no legend or highlight for places you can Fly to. Change: a small legend (town, Pokémon Center, gym, unvisited) and a cursor that marks the current position clearly, plus a mark on the flyable towns.
 
-## Lost, and asked for help (25)
+## Lost, and asked for help (27)
 
 ### dark-average-0-all54 (8 badges, playing)
 - **2:07 SlateportCity_SternsShipyard_1F**: Capt. Stern went off somewhere after DOCK asked me to find him with Devon's goods; I don't know where he is in Slateport.
@@ -102,4 +103,6 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:50 Underwater_Route126**: After the Rayquaza scene on Route 126 the quest says find Wallace in the Cave of Origin, but I cannot find a way to the Cave of Origin from Sootopolis by walking, surfing or diving.
 - **8:56 SootopolisCity**: After Sky Pillar, the Sootopolis storm story: where do I go next, and why is the Sootopolis Gym unreachable (go to Gym says something blocks the way)?
 - **9:04 SootopolisCity**: Next says Maxie and Archie are still in Sootopolis City and to hear them out; I can't find them on the map. Where are they, and what triggers the next step?
+- **10:34 MossdeepCity_PokemonCenter_1F**: Where are the three legendary Pokémon for the Victory Road requirement (Legends faced 0 of 3)? The state says the LEGENDS entry in the log says where they are, but I don't see that entry.
+- **10:52 PetalburgCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokémon faced (Legends faced: 1 of 3). Which legendaries are available, where are they, and which one was already faced?
 

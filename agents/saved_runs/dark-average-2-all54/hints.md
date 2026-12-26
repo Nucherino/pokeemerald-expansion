@@ -5,3 +5,5 @@
 - [7:50, 7 badges, Underwater_Route126] After the Rayquaza scene on Route 126 the quest says find Wallace in the Cave of Origin, but I cannot find a way to the Cave of Origin from Sootopolis by walking, surfing or diving.
 - [8:56, 7 badges, SootopolisCity] After Sky Pillar, the Sootopolis storm story: where do I go next, and why is the Sootopolis Gym unreachable (go to Gym says something blocks the way)?
 - [9:04, 7 badges, SootopolisCity] Next says Maxie and Archie are still in Sootopolis City and to hear them out; I can't find them on the map. Where are they, and what triggers the next step?
+- [10:34, 8 badges, MossdeepCity_PokemonCenter_1F] Where are the three legendary Pokémon for the Victory Road requirement (Legends faced 0 of 3)? The state says the LEGENDS entry in the log says where they are, but I don't see that entry.
+- [10:52, 8 badges, PetalburgCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokémon faced (Legends faced: 1 of 3). Which legendaries are available, where are they, and which one was already faced?

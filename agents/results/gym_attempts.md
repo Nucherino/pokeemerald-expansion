@@ -20,6 +20,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY rematch | 2 | 1 | 1.0 | 5.0 | 1.0 |
 | ROXANNE rematch | 1 | 0 | - | - | - |
 | BRAWLY rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
+| TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 8.0 | 1.0 |
 
 ## dark-average-0-all54
 
@@ -104,6 +105,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 3: lost** (+4 above; before: 1 wild, 0 trainers, 5 min)
   - ZOROARK:56 LIEPARD:58 SHARPEDO:54 THIEVUL:60 THIEVUL:58 GRENINJA:56
   - against CRAWDAUNT:55 LUDICOLO:55 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **JUAN, try 4: lost** (+5 above; before: 0 wild, 0 trainers, 8 min)
+  - ZOROARK:56 LIEPARD:58 SHARPEDO:54 THIEVUL:61 THIEVUL:59 GRENINJA:56
+  - against CRAWDAUNT:55 LUDICOLO:55 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
 
 ## dark-average-2-all54
 
@@ -158,3 +162,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE rematch, try 4: lost** (+8 above; before: 10 wild, 1 trainers, 15 min)
   - SCRAFTY:61 SABLEYE:60 ZOROARK:55 LIEPARD:63 THIEVUL:66 OBSTAGOON:60
   - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **TATE_AND_LIZA rematch, try 1: won** (+8 above; before: 1 wild, 0 trainers, 8 min)
+  - SCRAFTY:61 SABLEYE:61 ZOROARK:55 LIEPARD:64 THIEVUL:66 OBSTAGOON:60
+  - against CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
