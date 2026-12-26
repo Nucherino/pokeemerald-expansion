@@ -15,10 +15,16 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 3 | 1.0 | -2.0 | 4.0 |
 | TATE_AND_LIZA | 3 | 2 | 1.3 | 3.0 | 8.0 |
 | JUAN | 3 | 3 | 1.0 | 2.3 | 12.0 |
+| ROXANNE rematch | 3 | 2 | 1.3 | 7.7 | 5.0 |
 | JUAN rematch | 1 | 1 | 1.0 | 3.0 | 2.0 |
-| ROXANNE rematch | 1 | 1 | 1.0 | 4.0 | 0.0 |
-| BRAWLY rematch | 1 | 1 | 1.0 | 5.0 | 0.0 |
+| BRAWLY rematch | 2 | 2 | 1.0 | 7.0 | 0.0 |
 | FLANNERY rematch | 1 | 1 | 1.0 | 5.0 | 0.0 |
+| SIDNEY | 1 | 0 | 4.0 | 13.0 | 15.0 |
+| PHOEBE | 1 | 1 | 3.0 | 13.0 | 0.0 |
+| GLACIA | 1 | 1 | 2.0 | 7.0 | 0.0 |
+| DRAKE | 1 | 1 | 2.0 | 9.0 | 0.0 |
+| WALLACE | 1 | 0 | 2.0 | 8.0 | 0.0 |
+| TATE_AND_LIZA rematch | 1 | 0 | - | - | - |
 
 ## psychic-average-0-r3x54
 
@@ -61,6 +67,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+4 above; before: 11 wild, 36 trainers, 90 min)
   - GRUMPIG:62 MEDICHAM:52 ALAKAZAM:53 GRUMPIG:57 HYPNO:57 CHIMECHO:56
   - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **ROXANNE rematch, try 1: won** (+9 above; before: 15 wild, 18 trainers, 83 min)
+  - HYPNO:63 MEDICHAM:60 ALAKAZAM:59 GRUMPIG:64 CHIMECHO:63 GRUMPIG:67
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
 
 ## psychic-average-1-r3x54
 
@@ -106,6 +115,45 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY rematch, try 1: won** (+5 above; before: 0 wild, 0 trainers, 1 min)
   - CHIMECHO:55 HATTERENE:54 GOTHITELLE:56 GARDEVOIR:56 HYPNO:58 GRUMPIG:63
   - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **SIDNEY, try 1: lost** (+9 above; before: 15 wild, 32 trainers, 104 min)
+  - HATTERENE:61 HYPNO:65 GARDEVOIR:64 GRUMPIG:72 METAGROSS:64 GOTHITELLE:63
+  - against MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63
+- **SIDNEY, try 2: won** (+10 above; before: 0 wild, 0 trainers, 1 min)
+  - HATTERENE:62 HYPNO:66 GARDEVOIR:65 GRUMPIG:73 METAGROSS:64 GOTHITELLE:63
+  - against MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63
+- **PHOEBE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - HATTERENE:63 HYPNO:66 GARDEVOIR:65 GRUMPIG:73 METAGROSS:64 GOTHITELLE:64
+  - against DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE:64
+- **GLACIA, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - HATTERENE:63 HYPNO:67 GARDEVOIR:66 GRUMPIG:74 METAGROSS:65 GOTHITELLE:64
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - HATTERENE:63 HYPNO:68 GARDEVOIR:66 GRUMPIG:74 METAGROSS:65 GOTHITELLE:65
+  - against SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69
+- **WALLACE, try 1: lost** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - HATTERENE:64 HYPNO:68 GARDEVOIR:67 GRUMPIG:75 METAGROSS:66 GOTHITELLE:66
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71
+- **SIDNEY, try 3: won** (+13 above; before: 0 wild, 0 trainers, 1 min)
+  - HATTERENE:64 HYPNO:69 GARDEVOIR:67 GRUMPIG:76 METAGROSS:66 GOTHITELLE:66
+  - against MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63
+- **PHOEBE, try 2: lost** (+12 above; before: 0 wild, 0 trainers, 0 min)
+  - HATTERENE:64 HYPNO:69 GARDEVOIR:68 GRUMPIG:76 METAGROSS:66 GOTHITELLE:66
+  - against DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE:64
+- **SIDNEY, try 4: won** (+13 above; before: 0 wild, 0 trainers, 0 min)
+  - HATTERENE:64 HYPNO:69 GARDEVOIR:68 GRUMPIG:76 METAGROSS:67 GOTHITELLE:66
+  - against MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63
+- **PHOEBE, try 3: won** (+13 above; before: 0 wild, 0 trainers, 0 min)
+  - HATTERENE:64 HYPNO:70 GARDEVOIR:69 GRUMPIG:77 METAGROSS:67 GOTHITELLE:67
+  - against DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE:64
+- **GLACIA, try 2: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - HATTERENE:65 HYPNO:70 GARDEVOIR:69 GRUMPIG:77 METAGROSS:67 GOTHITELLE:67
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 2: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - HATTERENE:65 HYPNO:71 GARDEVOIR:69 GRUMPIG:78 METAGROSS:68 GOTHITELLE:68
+  - against SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69
+- **WALLACE, try 2: won** (+8 above; before: 0 wild, 0 trainers, 1 min)
+  - HATTERENE:66 HYPNO:72 GARDEVOIR:71 GRUMPIG:79 METAGROSS:68 GOTHITELLE:69
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71
 
 ## psychic-average-2-r3x54
 
@@ -136,3 +184,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+1 above; before: 16 wild, 37 trainers, 101 min)
   - MIME_JR:55 GRUMPIG:59 HYPNO:54 GOTHITELLE:53 BUTTERFREE:51 REUNICLUS:59
   - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **TATE_AND_LIZA rematch, try 1: lost** (+7 above; before: 15 wild, 8 trainers, 72 min)
+  - MIME_JR:59 GRUMPIG:65 HYPNO:60 BUTTERFREE:59 REUNICLUS:65 GOTHITELLE:59
+  - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **BRAWLY rematch, try 1: won** (+9 above; before: 0 wild, 11 trainers, 18 min)
+  - MIME_JR:61 GRUMPIG:67 HYPNO:61 BUTTERFREE:61 REUNICLUS:66 GOTHITELLE:60
+  - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **ROXANNE rematch, try 1: lost** (+9 above; before: 0 wild, 4 trainers, 8 min)
+  - MIME_JR:61 GRUMPIG:67 HYPNO:61 BUTTERFREE:61 REUNICLUS:66 GOTHITELLE:60
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **ROXANNE rematch, try 2: won** (+10 above; before: 0 wild, 0 trainers, 1 min)
+  - MIME_JR:61 GRUMPIG:68 HYPNO:62 BUTTERFREE:61 REUNICLUS:66 GOTHITELLE:61
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58

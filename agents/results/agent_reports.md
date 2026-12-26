@@ -1,13 +1,13 @@
-# Agent reports, Dec 26 12:21
+# Agent reports, Dec 26 12:36
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (1)
 
-### psychic-average-1-r3x54 (8 badges, playing)
+### psychic-average-1-r3x54 (8 badges, done)
 - **9:03 SealedChamber_InnerRoom**: SealedChamber_InnerRoom: interacting with the back wall shows garbled text ("ÊÉëàì ÂçÛÌà +ÀÉßçëÎわ ...", mixed Latin-1 and kana characters) instead of readable words. The door-opening message after it is fine. Playtester tried: UP then interact at (10,5).
 
-## Issues (11)
+## Issues (12)
 
 ### psychic-average-0-r3x54 (8 badges, playing)
 - **2:03 MauvilleCity_PokemonCenter_1F**: Mauville, rival Wally: Butterfree L18 (Bug/Psychic) Signal Beam knocked out a full-HP Kadabra L25 (57 HP) and Drowzee at 62 HP was cut to 14 in one hit, then Spoink L25 (67 HP) was lost to Gallade L20's Leaf Blade in two hits. As a Psychic-only team, Bug and Dark/Ghost moves hit hard and we have no answer, so the fight felt unwinnable without more team variety. Nothing in the game warns that Bug is so dangerous to a pure Psychic team.
@@ -16,8 +16,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:23 PetalburgCity_WallysHouse**: Type chart: GHOST is 2x against PSYCHIC in this hack (Emerald normally has it neutral), so Shadow Sneak looked super effective on Kadabra and Gothorita. Please confirm this is intended; it is not shown anywhere in-game, so a Psychic player has no warning.
 - **6:24 Route112**: Wild MALAMAR (Dark/Psychic) on Route 112: every Psychic move is useless against it (x0), so the catch tool refused to weaken it ("no attack fit to weaken") and my only way to hurt it was a Rock move. It then fainted in one Power Gem before a Ball could be thrown. Maybe a Ball should be allowed at full HP on a Psychic-monotype run, or the catch tool should say which of my Pokémon's moves can damage it before picking a Pokémon.
 
-### psychic-average-1-r3x54 (8 badges, playing)
+### psychic-average-1-r3x54 (8 badges, done)
 - **8:57 Route129**: Route 129 (rain, surfing): a wild Bruxish Lv61 (Water/Psychic) KO'd Grumpig Lv65 at full 213 HP with one Aqua Tail (after a Screech), and took Gardevoir from 160 to 7 HP in one turn (it had traced Strong Jaw). Wild encounters at sea hit far harder than anything else so far; not sure if rain + crit + Strong Jaw is the whole story.
+- **10:22 EverGrandeCity_PokemonLeague_1F**: Elite Four SIDNEY: his Absol Mega Evolves (Mega Ring) and uses Swords Dance, then Night Slash crits one-shot Grumpig (Lv73, 238 HP), Metagross (186 HP) and Gardevoir (84 HP). All six of his Pokémon are Dark types, so Psychic moves do nothing (Dark is immune), Shadow Ball is resisted, and only Fairy moves (Gardevoir Moonblast, Hatterene Dazzling Gleam) hit well. For a Psychic-only team this is a very hard wall with no way to add coverage.
 
 ### psychic-average-2-r3x54 (8 badges, playing)
 - **2:24 MauvilleCity_Mart**: Ran out of Poké Balls on Route 110 and the only Gothita (a Psychic-type, perfect for a monotype team) fainted to one Psybeam at 67% HP; train() did not warn that the bag had zero Balls before starting. Also, Wally's rematch at the Mauville Gym door can be declined repeatedly, which is fine, but his Butterfree (Bug/Psychic, Signal Beam) one-shots our Psychic team.
@@ -28,7 +29,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (23)
+## Reviews (25)
 
 ### psychic-average-0-r3x54 (8 badges, playing)
 - **0:50 RustboroCity_Gym**: 6/10. The first stretch is fun: a psychic-only team is an interesting constraint and catching Drowzee and Spoink on Route 104 gives real choices. Roxanne's gym was a fair fight but Drowzee (Normal-type moves, Pound and Headbutt) gets flattened by Rock and Ice attackers, so the early team felt thin against a Rock leader. Training was slow because wild encounters on Route 104 are plentiful but low-level, and Kadabra's HP ran out fast, so I had to juggle heals between battles. The team felt workable but not powerful yet; a second psychic catch before the gym would have helped.
@@ -40,7 +41,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:35 MossdeepCity_Gym**: 6/10. Seven badges in about 7.5 hours, and the Psychic-only team is a fun, distinct identity: Hypno, Alakazam, Grumpig and Medicham look and feel good, and Hex, Shadow Ball and Night Slash made the sprint through the Magma Hideout and Mossdeep work. What dragged was the Tate and Liza double battle: Psychic is resisted by Psychic, so almost every move of ours hit at half strength, and a Lunatone/Solrock Levitate immunity to Earth Power was not obvious until it said "doesn't affect". The team felt strong against normal bosses but needed a lucky Veluza (Dark Night Slash) to finish the pair. The double-battle turn prompts also kept repeating the same Pokémon's choice, which made the fight hard to follow.
 - **9:09 SootopolisCity_Gym_1F**: 8/10. The Sootopolis finale with Maxie, Archie and Wallace after the storm felt like a real payoff, and Juan's Water gym was fun. The team felt strong but fragile: nearly all of mine are pure Psychic, so Dark, Water and Ground hits took down Grumpig, Alakazam and Hypno within a few turns, and only Hyper Potion and a Mega evolution saved the last fight. The Sky Pillar trials and the legendary-vouching requirement add a welcome extra stretch, though what the Cave of Origin asks for after Juan's rematch is vague.
 
-### psychic-average-1-r3x54 (8 badges, playing)
+### psychic-average-1-r3x54 (8 badges, done)
 - **1:22 RustboroCity_Gym**: 8/10 — The psychic monotype is fun: Spoink, Drowzee, Hatenna and Ralts have real character, and a Lv20 Spoink beat Roxanne's rock team in four turns, so the team felt strong enough. Route 102 and 104 wild Pokémon fall off too fast after about Lv15, so training means walking back to the Pokémon Center every few battles. Norman refuses to fight until four badges, which is a fair story gate but leaves Petalburg's Gym a dead end for now. Exp Share and the many trainers make leveling easy overall.
 - **1:55 DewfordTown_PokemonCenter_1F**: 8/10 for the early game as a Psychic-only run: the Route 101-104 catches and the Dewford gym trainers all felt fair, and the Knuckle Badge fight was won quickly. The Mr. Briney step was confusing: the expert NPC in his cottage kept walking away when I tried to talk to him, and it was only the `go` to Dewford that actually got me on the boat. Psychic types resist Fighting, so Brawly's team was not a real threat, which made the gym more of a formality than a challenge. My team felt capable but a bit underleveled for the next gyms, so a little more training would help.
 - **3:47 LavaridgeTown_Gym_1F**: 8/10. The Psychic-only restriction gives the run a clear identity, and catching Gothita, Smoochum and Lunatone along the way keeps the team fresh. Fights against Maxie, Wattson and Flannery were tense but fair once I brought Dark and Ghost coverage (Hattrem's Brutal Swing, Gothita's Psychic moves). What dragged was the long walk back to Pokémon Centers after big gym fights, since whole parties were KO'd in one trainer run. The team felt powerful against bosses, though Gallade and Galar Slowbro were a surprise because they are Psychic-typed and resisted my main attacks; a Dark/Ghost option earlier would help.
@@ -48,6 +49,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:05 FortreeCity_Gym**: 8/10. Since Norman the stretch had good variety: Surf and Vs. Seeker, Route 118 catches, and Winona's flying gym with a team of Jumpluff, Tropius, Swellow, Chatot, Pelipper and Swablu that really tested us. The team felt powerful for most of it: Grumpig's Power Gem and Psychic moves carried, and our levels were enough to win. Winona hit hard though: Tropius's Solar Beam took a Grumpig and then Hypno in one sunny turn each, and Swellow's critical Facade downed Gardevoir, so the boss fight needed Hyper Potions and switching to keep the team alive. Chatot's Chatter confusion and Pelipper's Aerial Ace also cost us turns. Overall fun and fair, with the fights as the highlight.
 - **6:42 MossdeepCity_Gym**: 8/10 for Badge 7 (Mind, Tate & Liza): a fun double battle with a clear psychic theme, and the Mossdeep gym trainer line (Preston, Maura, Samantha, Virgil, Hannah, Nate) is a good gauntlet. The leader fight was tough: Claydol and Xatu took four of my six down in 34 turns, and the trainers before it drained the party, so a heal in the middle of the gym was needed. My team felt powerful against the gym trainers, but the leader's double team pressured my Psychic types more than I expected.
 - **7:57 SootopolisCity_PokemonCenter_1F**: 8/10 for the Hoenn run so far: the gyms are varied, the Mossdeep and Sootopolis leaders bring fun themed teams, and the Sky Pillar/Mewtwo moment felt special. Pure-type limits show up in places (Energy Ball from Sabrina fits no Psychic in my party), and the story gates (Groudon/Kyogre waiting on Wallace, the Gym door shut until the city is cleared) are clear enough but slow when you're waiting on a single NPC. Juan's team was fair and the boss fight felt earned with a Psychic team at level 57-60, but the League now asking for three legendaries plus four leader rematches is a long extra detour. Good pacing overall.
+- **11:10 EverGrandeCity_HallOfFame**: 8/10. The run went from Sidney to the Champion without a hitch once the team was built around Psychic-type Pokémon: Hypno, Grumpig and Gardevoir carried the Elite Four and Wallace, and Phoebe's Dusknoir/Banette team was beaten on the second try. The Elite Four was hard but fair, and healing between each fight kept the pace good. The one thing that felt slow was the 16-turn Wallace fight plus long credits, which is fine. My team felt powerful against bosses that are strong too: the monotype concept made every battle feel earned rather than trivial. Nothing broke that I noticed in the Hall of Fame sequence, which worked start to finish.
+- **11:10 LittlerootTown_BrendansHouse_2F**: 8/10. Best: the Psychic-monotype run was a real journey, the Elite Four and Champion Wallace felt like proper climaxes, and the Hall of Fame plus credits played through cleanly. Worst: Phoebe's Dusknoir/Banette team beat my first attempt, and the long post-Champion credits and the 16-turn Wallace fight drag a little. My team (Hypno, Grumpig, Gardevoir, Metagross, Gothitelle, Hatterene) felt powerful against the strong bosses, though it needed one retry at Phoebe to get through.
 
 ### psychic-average-2-r3x54 (8 badges, playing)
 - **1:35 RustboroCity_Gym**: 6/10 for the stretch from Littleroot to the Stone Badge. Early Psychic options are thin: Solosis and Spoink carry mostly Normal moves, and Psybeam is the only real attack, so Rock gyms feel like grinding one move. Wild Psychic catches (Drowzee, Spoink) are rare, so the team stays small and low-levelled. Roxanne's team is weak to nothing we have, so it came down to Psybeam and luck, and losing to a Lv11 Poochyena at Lv15 while training felt bad. The Exp. Share kept both Pokémon levelling, which was the best part. The team felt less powerful than the bosses, and I would like more Psychic catches or a Psychic-friendly TM earlier.
@@ -66,7 +69,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:30 FortreeCity_Gym**: The Devon Scope prompt on Fortree's Kecleon ("Something unseeable is in the way. Want to use the DEVON SCOPE?") is clear, but nothing in the Key Items menu or the quest line says the Scope is needed for Fortree Gym until you reach the blocker; a short hint in the quest log would save a walk back and forth.
 - **7:35 MossdeepCity_Gym**: PokéNav main menu: the menu is reached by START > POKéNAV, and the Pokénav's map entry is only a label "HOENN MAP" with a one-line hint at the bottom; nothing shows whether the map has marked places or where to go next. Suggested change: show the next objective or a marker for the current town on the map, and let the Quests list (SELECT in the start menu) be linked from here so the way forward is visible in one place.
 
-### psychic-average-1-r3x54 (8 badges, playing)
+### psychic-average-1-r3x54 (8 badges, done)
 - **1:22 RustboroCity_Gym**: The `state` battle panel showed "Yours: ZIGZAGOON Lv7 (NORMAL)" with a Tackle-only move list while the real party was Hatenna, Drowzee and Ralts, so the battle summary could show the wrong Pokémon. It would be clearer to show the active battler's name and moves from the live battle.
 - **1:55 DewfordTown_PokemonCenter_1F**: The Pokémon party screen and the in-battle status are fine, but the trainer-finding is hard to follow: NPCs that wander (like the expert in Mr. Briney's cottage) have no clear indicator of where they are, so talking to them takes many tries. A marker or a "talk to" prompt that shows their facing would help.
 - **3:47 LavaridgeTown_Gym_1F**: Start menu: the entry labelled "Aaa" (between POKéNAV and SAVE) is the player's card, but its name alone does not say what it opens; the cursor also lands on POKéNAV after reopening, so the trainer card is easy to miss. Change: label it "TRAINER" or "CARD" and keep the cursor on the last used entry, which is what the game already does for BAG. The menu otherwise reads well in its white-and-pink style.
@@ -85,7 +88,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:00 SkyPillar_Top**: On SkyPillar_Top after the three trials, 'The awakened MEWTWO set off' then no way north on the pillar top; unclear where Rayquaza or Mewtwo is and what to do next.
 - **9:16 CaveOfOrigin_1F**: Cave of Origin in Sootopolis: entrance, 1F and B1F are closed dead ends with no way further down to the legendary (no B2F path found). Which way leads to the legend there?
 
-### psychic-average-1-r3x54 (8 badges, playing)
+### psychic-average-1-r3x54 (8 badges, done)
 - **7:12 SootopolisCity**: Reached the Underwater Seafloor Cavern by diving on Route 128, but it is only a small pool with the stolen submarine hull; the quest log says go to the Seafloor Cavern, and Sootopolis gym is still shut.
 - **7:51 SootopolisCity**: Sootopolis Gym door is shut; the quest log says the storm is not over and to return to Sootopolis after the Sky Pillar top. Where do I go to calm Groudon and Kyogre, and what triggers the Gym opening?
 
