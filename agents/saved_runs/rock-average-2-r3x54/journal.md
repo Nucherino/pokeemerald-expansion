@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ROCK, starter CRANIDOS:5. In Prof. Birch's lab in Littleroot.
+- [0:10, 0 badges, Route102] (auto) Caught: GEODUDE:4. Party: CRANIDOS:7 GEODUDE:4.
+- [0:21, 0 badges, RustboroCity_PokemonCenter_1F] Rock monotype run. Team: Cranidos L10 (Headbutt, Leer, Focus Energy, Rock Smash), Geodude L11 (Tackle, Defense Curl, Rock Polish, Rollout). Have Exp Share, Pokedex, 4 Poke Balls, 1 Great Ball. Heading to Roxanne (Rustboro gym) for first badge. Need more Rock catches (Geodude/Roggenrola/Nosepass/Onix etc.).
+- [0:24, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GEODUDE:13 CRANIDOS:11. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:26, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 ARCHEN:10 NOSEPASS:13. Party: GEODUDE:13 CRANIDOS:11.
+- [0:28, 0 badges, Route104] Lost first Roxanne fight (Geodude 13, Cranidos 11 vs Geodude 11, Archen 10, Nosepass 13). Plan: train on Route 104 wild Pokemon to ~L16-18, then rematch Roxanne.
+- [0:29, 0 badges, Route104] (auto) Caught: ROGGENROLA:10. Party: GEODUDE:14 CRANIDOS:11 ROGGENROLA:10.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: GEODUDE:17 CRANIDOS:14 ROGGENROLA:15. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GEODUDE:17 CRANIDOS:14 ROGGENROLA:15.
+- [0:44, 1 badges, RustboroCity_Gym] [Rustboro] Won STONE BADGE (Roxanne) after training Geodude to L17, Cranidos L14, Roggenrola L15 (Roggenrola caught on Route 104; it's Rock so it's allowed). TM06 Rock Tomb obtained. Next: Dewford/Mt Chimney etc. Route 104 wild encounters dried up after ~20 battles.
+- [1:19, 1 badges, Route104] (auto) Caught: ROGGENROLA:15. Party: GEODUDE:19 CRANIDOS:16 ROGGENROLA:17 ROGGENROLA:15.
+- [1:26, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: ROGGENROLA:18 CRANIDOS:16 GEODUDE:20 ROGGENROLA:16. Theirs: TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18.
+- [1:29, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18. Party: ROGGENROLA:18 CRANIDOS:16 GEODUDE:20 ROGGENROLA:17.
+- [1:50, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: GEODUDE:24 CRANIDOS:19 ROGGENROLA:21 ROGGENROLA:21. Theirs: TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18.
+- [1:51, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:51, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GEODUDE:24 CRANIDOS:19 ROGGENROLA:21 ROGGENROLA:21.
+- [1:52, 2 badges, DewfordTown_Gym] [Dewford] Won KNUCKLE BADGE (Brawly) with Geodude L24, Cranidos L19, Roggenrola L21 x2. Got TM44 Bulk Up. Next: Wattson (Mauville) or Flannery/Norman; train up as needed.
+- [1:54, 2 badges, GraniteCave_B1F] (auto) Caught: ARON:20. Party: GEODUDE:24 CRANIDOS:20 ROGGENROLA:22 ROGGENROLA:21 ARON:20.
+- [1:56, 2 badges, GraniteCave_B2F] (auto) Caught: KLAWF:20. Party: GRAVELER:25 CRANIDOS:20 ROGGENROLA:23 ROGGENROLA:22 ARON:20 KLAWF:20.

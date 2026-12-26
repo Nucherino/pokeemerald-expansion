@@ -1,0 +1,18 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ROCK, starter ROCKRUFF:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TORCHIC: TINKATINK:3. Party: ROCKRUFF:6.
+- [0:12, 0 badges, LittlerootTown_ProfessorBirchsLab] Start: Rockruff (Rock monotype). Lost first rival fight (paralysis), won rematch on Route 103 at Lv7. Got Pokedex, Exp Share, 5 Poke Balls from Birch's lab. Next: see Norman in Petalburg Gym, then Route 104. Catch only ROCK types (Geodude, Roggenrola, Nosepass, Rockruff etc).
+- [0:27, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOSH: GEODUDE:11. Party: ROCKRUFF:12.
+- [0:27, 0 badges, RustboroCity_PokemonCenter_1F] Lost to Roxanne's gym trainer JOSH (Geodude L11) in 3 turns with lone Rockruff L12. Team is only ROCKRUFF. Plan: catch Rock types (Geodude/Aron/Onix/Nosepass, Granite Cave) and train before Roxanne. Rock vs Rock is x0.5, so Rock Throw is weak here; Tackle is normal.
+- [0:29, 0 badges, Route104] (auto) Caught: ROGGENROLA:8. Party: ROCKRUFF:13 ROGGENROLA:8.
+- [0:40, 0 badges, Route116] (auto) Caught: GEODUDE:10. Party: ROGGENROLA:13 ROCKRUFF:14 GEODUDE:10.
+- [0:49, 0 badges, RustboroCity_PokemonCenter_1F] Rock monotype run. Team: ROCKRUFF L15, ROGGENROLA L14 (Everstone, Mud Slap, Stealth Rock), GEODUDE L13 (Bulldoze). Caught Roggenrola on Rt104, Geodude on Rt116. Lost to Josh earlier, now training on Rt116 then Roxanne (Rustboro gym). Use Ground moves (Mud Slap, Bulldoze) vs Roxanne's Rock types.
+- [1:04, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GEODUDE:17 ROGGENROLA:17 ROCKRUFF:16. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [1:04, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:04, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GEODUDE:17 ROGGENROLA:17 ROCKRUFF:16.
+- [1:05, 1 badges, RustboroCity_Gym] Stone Badge (Roxanne) earned. Team: GEODUDE L17 (Bulldoze), ROGGENROLA L17 (Everstone, Mud Slap, Smack Down), ROCKRUFF L16. Got TM06 Rock Tomb. Next: Route 104 north / Rustboro Route 115, then Dewford/Mt Chimney? Next gym is Brawly in Dewford? Plan: catch more Rock types (Aron, Nosepass, Onix) and go to Dewford via Route 115/Mt. Chimney region as the road allows.
+- [1:15, 1 badges, DewfordTown_PokemonCenter_1F] [~1:15] Reached Dewford by Mr Briney's boat. Rescued Devon Goods from Team Aqua in Rusturf Tunnel. Got Pokenav, Letter (for Steven), Great Ball. Beat May again on Rustboro (Pawniard, Tinkatink). Team: Geodude L18 (Bulldoze), Roggenrola L18 (Everstone), Rockruff L17. Next: Brawly gym Dewford.
+- [1:19, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GEODUDE:19 ROGGENROLA:18 ROCKRUFF:18. Theirs: TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18.
+- [1:22, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18. Party: GEODUDE:20 ROGGENROLA:19 ROCKRUFF:18.
+- [1:22, 1 badges, DewfordTown_PokemonCenter_1F] [1:22] Lost to Brawly (Machop L15, Makuhita L18, Tyrogue, Pancham). All his mons are Fighting, so our rock team takes 2x. Plan: train/catch more Rock types, then retry Brawly with X items.
+- [1:26, 1 badges, GraniteCave_1F] (auto) Caught: KLAWF:16. Party: ROGGENROLA:19 GEODUDE:21 ROCKRUFF:18 KLAWF:16.
+- [1:29, 1 badges, GraniteCave_1F] (auto) Caught: ROLYCOLY:16. Party: KLAWF:16 GEODUDE:21 ROCKRUFF:19 ROGGENROLA:19 ROLYCOLY:16.

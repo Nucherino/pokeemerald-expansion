@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ROCK, starter NACLI:5. In Prof. Birch's lab in Littleroot.
+- [0:13, 0 badges, PetalburgCity_Gym] Rock monotype run. Starter Nacli (Rock). Beat rival MAY on Route 103 (she has Tinkatink). Got Pokedex, Dexnav, Exp Share, 5 Poke Balls. Wally caught a wild Roggenrola (Rock) in Petalburg tall grass. Next: catch Rock types only, then Rustboro Gym (Roxanne). Petalburg Gym: Norman is Dad.
+- [0:27, 0 badges, Route116] (auto) Caught: GEODUDE:11. Party: NACLI:15 GEODUDE:11.
+- [0:27, 0 badges, Route116] (auto) Caught: GEODUDE:11. Party: NACLI:15 GEODUDE:11 GEODUDE:11.
+- [0:29, 0 badges, Route116] (auto) Caught: GEODUDE:11. Party: NACLI:15 GEODUDE:12 GEODUDE:11 GEODUDE:11.
+- [0:31, 0 badges, Route116] (auto) Caught: GEODUDE:11. Party: NACLI:16 GEODUDE:12 GEODUDE:12 GEODUDE:11 GEODUDE:11.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GEODUDE:12 GEODUDE:13 GEODUDE:13 NACLI:16 GEODUDE:12. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GEODUDE:12 GEODUDE:14 GEODUDE:13 NACLI:16 GEODUDE:14.
+- [0:39, 1 badges, RustboroCity_PokemonCenter_1F] Beat Roxanne in Rustboro Gym (auto). Got STONE BADGE 1 and TM06 Rock Tomb. Team: Nacli L16, Geodude x4 (L11-13). Healed at Rustboro Pokémon Center. Next: plan route to Dewford/Mauville; keep catching Rock types (Geodude/Nosepass/Roggenrola/Nacli line) and rock-ish monotype options.
+- [1:01, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NACLI:19 GEODUDE:18 GEODUDE:17 GEODUDE:17 GEODUDE:18. Theirs: TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18.
+- [1:03, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:03, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NACLI:19 GEODUDE:18 GEODUDE:18 GEODUDE:18 GEODUDE:19.
+- [1:04, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won vs Brawly in Dewford Gym. Team: Nacli L19, Geodude L18-19 x4. TM44 Bulk Up got. Review filed (8/10). Next: Slateport Mart for ui report, then Mauville/Lavaridge for Wattson/Flannery route; keep catching Rock types (Roggenrola, Nosepass, Onix, Geodude line).
+- [1:10, 2 badges, GraniteCave_B2F] (auto) Caught: BONSLY:15. Party: GEODUDE:18 GEODUDE:19 GEODUDE:19 NACLI:19 GEODUDE:19 BONSLY:15.
+- [1:10, 2 badges, GraniteCave_B2F] (auto) Caught: KLAWF:15. Party: GEODUDE:20 GEODUDE:19 GEODUDE:19 NACLI:20 GEODUDE:18 BONSLY:15.
+- [1:48, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GRAVELER:25 GRAVELER:25 NACLSTACK:25 GRAVELER:26 GEODUDE:24 BONSLY:21. Theirs: VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23.
+- [1:49, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:49, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GRAVELER:26 GRAVELER:26 NACLSTACK:26 GRAVELER:26 GRAVELER:25 BONSLY:23.
+- [1:50, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo) won vs Wattson in Mauville. Team: Graveler x3 (L25-26), Naclstack L25, Bonsly L21. Got TM41 Volt Switch, Dowsing Machine (from May). Story: Devon parts delivered to Stern (Team Aqua at Slateport museum). Next: Granite Cave guardian Stonjourner (Route 106 side)/ Brock's quest, then Lavaridge (Flannery) or Fortree/Route 118 totem.

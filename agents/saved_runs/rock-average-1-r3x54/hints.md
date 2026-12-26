@@ -1,0 +1,1 @@
+- [0:27, 0 badges, Route104] Monotype Rock run: where can I catch Rock types (Geodude, Aron, Onix, Nosepass) before Roxanne, since Granite Cave needs Rock Smash?
