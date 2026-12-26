@@ -1,0 +1,1 @@
+- [7:30, 7 badges, MossdeepCity_SpaceCenter_1F] Wallace says the Armaldo trial guardian is waiting in Mossdeep City, but I cannot find an Armaldo in Mossdeep (Pokemon Center, Space Center, city streets checked). Where exactly is the Armaldo guardian?

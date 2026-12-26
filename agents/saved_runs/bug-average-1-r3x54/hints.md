@@ -1,0 +1,2 @@
+- [8:03, 7 badges, MossdeepCity_SpaceCenter_1F] Where is the Armaldo guardian for the Sky Pillar trial (quest says ARMALDO waiting in MossdeepCity)? I checked the Mossdeep town map, Space Center 1F; no obvious Armaldo person.
+- [8:25, 8 badges, CaveOfOrigin_B1F] Where is the legendary Pokémon in the Cave of Origin (Sootopolis) B1F? The quest log says one rests there, but I see no Pokémon on the B1F map after Wallace's quiz.
