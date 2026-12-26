@@ -11,3 +11,16 @@
 - [1:14, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: MACHOP:20 MIENFOO:19 MAKUHITA:16. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
 - [1:17, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:17, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MACHOP:20 MIENFOO:19 MAKUHITA:17.
+- [1:18, 2 badges, DewfordTown_Gym] Badge 2 (Balance/Brawly) won at Dewford. Party Machop L20, Mienfoo L19, Makuhita L17. Next: Mr. Stone's letter to Steven in Granite Cave (Route 106). Healing before moving on.
+- [1:22, 2 badges, GraniteCave_B1F] (auto) Caught: LEDYBA:16. Party: MACHOP:20 MIENFOO:19 MAKUHITA:17 LEDYBA:16.
+- [1:28, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: DRUDDIGON:16. Party: MACHOP:21 MIENFOO:20 MAKUHITA:18 LEDYBA:16.
+- [1:29, 2 badges, GraniteCave_StevensRoom] Delivered Mr. Stone's letter to Steven in Granite Cave; got TM23 Brick Break. Lost to wild Sableye (Dark/Ghost) in cave: Fighting is x0 on Ghost/Dark. Next: Mauville Gym (Wattson, Electric) for badge 3; heal first, keep Machop/Mienfoo leading.
+- [1:30, 2 badges, GraniteCave_1F] (auto) Caught: MANKEY:17. Party: MACHOP:21 MIENFOO:20 MAKUHITA:18 LEDYBA:17 MANKEY:17.
+- [1:45, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: CUTIEFLY:17 WIGGLYTUFF:17 TOGEPI:19. Party: MACHOP:24 MIENFOO:22 MAKUHITA:21 LEDIAN:20 MANKEY:19.
+- [1:50, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: CUTIEFLY:17 WIGGLYTUFF:17 TOGEPI:19. Party: MACHOP:24 MIENFOO:22 MAKUHITA:21 LEDIAN:20 MANKEY:19.
+- [1:51, 2 badges, DewfordTown_PokemonCenter_1F] [1:50, 2 badges, Dewford PokemonCenter] Lost to MAY (Cutiefly Bug/Fairy, Togepi Fairy, Wigglytuff) on Route 110: Fighting is x0.25 vs Bug/Fairy, x0.5 vs Fairy, so Fighting moves are nearly useless. Taught Rock Tomb (TM06) to Machop (replaced Vital Throw) and Brick Break (TM23) to Makuhita (replaced Sand Attack). Ledian Safeguard would have stopped its Toxic. Next: Mauville Gym (Wattson, Electric). Keep Machop leading; add Rock/Dark coverage where possible.
+- [1:55, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: CUTIEFLY:17 WIGGLYTUFF:17 TOGEPI:19. Party: MACHOP:25 MIENFOO:23 MAKUHITA:21 LEDIAN:21 MANKEY:19.
+- [2:00, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: CUTIEFLY:17 WIGGLYTUFF:17 TOGEPI:19. Party: MACHOP:25 MIENFOO:23 MAKUHITA:21 LEDIAN:21 MANKEY:20.
+- [2:01, 2 badges, DewfordTown_PokemonCenter_1F] [1:58, 2 badges, Dewford PokemonCenter] Lost 2nd time to MAY on Route 110 (Togepi Draining Kiss x2 on Fighting; Wigglytuff Brick Break). Team fainted except Mienfoo. Healed. Plan: buy healing (Super Potions, Antidotes), train to ~L27 before Route 110 again; Fairy is our big weakness.
+- [2:05, 2 badges, Route110] (auto) Caught: CRABRAWLER:21. Party: MACHOP:25 MIENFOO:24 MAKUHITA:22 LEDIAN:22 MANKEY:21 CRABRAWLER:21.
+- [2:14, 2 badges, SlateportCity_Mart] [2:20, 2 badges, Slateport Mart] Team: Mienfoo L25, Machop L26, Hariyama L24 (Makuhita evolved), Ledian L24, Mankey L23, Crabrawler L23 (caught). Bought 8 Super Potion, 3 Antidote, TM37 Rock Slide (on Machop), 10 Poke Balls. Missed Meditite and Hitmonlee (no balls) - keep 10+ balls. Next: Route 110 May rematch then Mauville Gym (Wattson).

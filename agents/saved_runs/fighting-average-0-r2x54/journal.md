@@ -18,3 +18,11 @@
 - [1:22, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:22, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MACHOP:24 MAKUHITA:20 RIOLU:22 MACHOP:21.
 - [1:23, 2 badges, DewfordTown_PokemonCenter_1F] [Dewford, 2 badges] Won Knuckle Badge vs Brawly with Machop L21 finishing (Makuhita fainted to Force Palm). TM44 Bulk Up obtained. Lesson: Knock Off is NOT very effective vs Fighting types (Dark 0.5x); Fighting vs Fighting/Psychic is 0.5x in this hack. Next: check state Next line; Wattson (Mauville) or Devon goods on Route 116/Mauville.
+- [1:26, 2 badges, GraniteCave_StevensRoom] [Resume 1:26, GraniteCave StevensRoom, 2 badges] Party: Machop L24, Makuhita L20, Riolu L22, Machop L21. Next: deliver Devon Goods to Capt. Stern in Slateport Shipyard. Plan: heal, then go to Slateport.
+- [1:55, 2 badges, MauvilleCity_PokemonCenter_1F] [1:56, 2 badges, MauvilleCity PC] Lucario (ex-Riolu) L27 learned Aura Sphere (forgot Rock Smash). Shawn in Mauville Gym beaten. Next: Wattson (Mauville Gym, 3rd badge). Healed.
+- [1:55, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: MACHOP:26 HARIYAMA:25 LUCARIO:27 MACHOP:27. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:58, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:58, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: MACHOP:26 HARIYAMA:26 LUCARIO:27 MACHOP:27.
+- [1:59, 3 badges, MauvilleCity_PokemonCenter_1F] [1:58, 3 badges, MauvilleCity PC] Won DYNAMO BADGE vs Wattson (auto, 17 turns, lost 3 fainted then won). Got TM41 Volt Switch. Next: Slateport, deliver Devon Goods to Capt. Stern at shipyard.
+- [2:14, 3 badges, FallarborTown] [2:14, 3 badges, FallarborTown] Team now: Lucario L28, Hariyama L27, Machoke L29 (Machop evolved), Machop L27. Stern/Devon errand already done (not in bag). Next: Lavaridge (Flannery, Fire gym) via Route 112 / Fallarbor; Magma blocks road per Next.
+- [2:30, 3 badges, Route113] (auto) Caught: CROAGUNK:26. Party: LUCARIO:31 HARIYAMA:29 MACHOKE:30 MACHOKE:29 CROAGUNK:26.

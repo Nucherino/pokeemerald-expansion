@@ -1,0 +1,1 @@
+loop 5780 Route110 {'index': 0, 'local': 255, 'x': 16, 'y': 89, 'elevation': 3, 'facing': 1, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='Mauville' target=('maps', {'MauvilleCity'}, 'Mauville') party=[('MACHOP', 56), ('MIENFOO', 54), ('MAKUHITA', 61), ('LEDIAN', 56), ('MANKEY', 45)]
