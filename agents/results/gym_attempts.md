@@ -19,12 +19,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY rematch | 3 | 3 | 1.0 | 6.7 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 8.0 | 1.0 |
 | NORMAN rematch | 3 | 3 | 1.0 | 7.7 | 0.3 |
+| SIDNEY | 3 | 3 | 2.0 | 3.7 | 5.7 |
+| PHOEBE | 3 | 1 | 2.0 | 2.7 | 0.0 |
+| GLACIA | 3 | 3 | 1.0 | 7.3 | 0.0 |
+| DRAKE | 3 | 3 | 1.0 | 1.7 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 2.7 | 0.0 |
 | ROXANNE rematch | 2 | 1 | 1.5 | 7.5 | 0.0 |
-| SIDNEY | 1 | 1 | 1.0 | 3.0 | 7.0 |
-| PHOEBE | 1 | 1 | 1.0 | 2.0 | 0.0 |
-| GLACIA | 1 | 1 | 1.0 | 7.0 | 0.0 |
-| DRAKE | 1 | 1 | 1.0 | 2.0 | 0.0 |
-| WALLACE | 1 | 1 | 1.0 | 3.0 | 0.0 |
 
 ## flying-average-0-all54
 
@@ -70,6 +70,27 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN rematch, try 1: won** (+8 above; before: 1 wild, 0 trainers, 4 min)
   - TOGEKISS:63 HAWLUCHA:64 CORVIKNIGHT:63 PIDGEOT:60 NOCTOWL:63 EMOLGA:66
   - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **SIDNEY, try 1: won** (+4 above; before: 3 wild, 18 trainers, 58 min)
+  - EMOLGA:72 HAWLUCHA:68 CORVIKNIGHT:67 PIDGEOT:65 TOGEKISS:68 NOCTOWL:69
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: lost** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - EMOLGA:72 HAWLUCHA:69 CORVIKNIGHT:68 PIDGEOT:65 TOGEKISS:68 NOCTOWL:70
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **SIDNEY, try 2: won** (+4 above; before: 0 wild, 0 trainers, 1 min)
+  - EMOLGA:72 HAWLUCHA:70 CORVIKNIGHT:68 PIDGEOT:65 TOGEKISS:69 NOCTOWL:70
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+3 above; before: 0 wild, 0 trainers, 2 min)
+  - EMOLGA:72 HAWLUCHA:71 CORVIKNIGHT:69 PIDGEOT:66 TOGEKISS:69 NOCTOWL:71
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - EMOLGA:73 HAWLUCHA:71 CORVIKNIGHT:69 PIDGEOT:66 TOGEKISS:70 NOCTOWL:71
+  - against BEARTIC:58 DELIBIRD:58 CLOYSTER:61 WALREIN:62 LAPRAS:62 GLALIE:65
+- **DRAKE, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - EMOLGA:73 HAWLUCHA:71 CORVIKNIGHT:70 PIDGEOT:67 TOGEKISS:71 NOCTOWL:71
+  - against DRAMPA:64 APPLETUN:64 DRAGONAIR:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71
+- **WALLACE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - EMOLGA:74 HAWLUCHA:72 CORVIKNIGHT:70 PIDGEOT:67 TOGEKISS:71 NOCTOWL:72
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71
 
 ## flying-average-1-all54
 
@@ -115,6 +136,33 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE rematch, try 2: won** (+8 above; before: 0 wild, 0 trainers, 1 min)
   - HAWLUCHA:65 EMOLGA:66 CROBAT:64 GLIGAR:66 NOCTOWL:63 FEAROW:63
   - against ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **SIDNEY, try 1: won** (+2 above; before: 7 wild, 11 trainers, 37 min)
+  - HAWLUCHA:67 EMOLGA:69 CROBAT:68 GLIGAR:70 NOCTOWL:67 FEAROW:67
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: lost** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - HAWLUCHA:67 EMOLGA:70 CROBAT:69 GLIGAR:71 NOCTOWL:68 FEAROW:68
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **SIDNEY, try 2: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - HAWLUCHA:67 EMOLGA:70 CROBAT:69 GLIGAR:71 NOCTOWL:68 FEAROW:68
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: lost** (+3 above; before: 0 wild, 0 trainers, 4 min)
+  - GLIGAR:72 EMOLGA:71 CROBAT:70 HAWLUCHA:69 NOCTOWL:69 FEAROW:69
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **SIDNEY, try 3: won** (+4 above; before: 0 wild, 0 trainers, 1 min)
+  - GLIGAR:72 EMOLGA:71 CROBAT:70 HAWLUCHA:69 NOCTOWL:69 FEAROW:69
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 3: won** (+3 above; before: 0 wild, 0 trainers, 4 min)
+  - GLIGAR:72 EMOLGA:71 CROBAT:71 HAWLUCHA:70 NOCTOWL:70 FEAROW:70
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - GLIGAR:72 EMOLGA:72 CROBAT:71 HAWLUCHA:70 NOCTOWL:70 FEAROW:70
+  - against BEARTIC:58 DELIBIRD:58 CLOYSTER:61 WALREIN:62 LAPRAS:62 GLALIE:65
+- **DRAKE, try 1: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - GLIGAR:72 EMOLGA:72 CROBAT:72 HAWLUCHA:71 NOCTOWL:71 FEAROW:70
+  - against DRAMPA:64 APPLETUN:64 DRAGONAIR:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71
+- **WALLACE, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - GLIGAR:73 EMOLGA:73 CROBAT:72 HAWLUCHA:71 NOCTOWL:71 FEAROW:71
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71
 
 ## flying-average-2-all54
 

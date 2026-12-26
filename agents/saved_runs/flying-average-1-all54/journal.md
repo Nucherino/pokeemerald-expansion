@@ -77,3 +77,41 @@
 - [10:45, 8 badges, MarineCave_End] [10:45] Legends 3 of 3 done: Tornadus, Landorus, Articuno (Archie Marine Cave boss then Articuno, Shock Wave weaken then Ultra). Warning: Articuno Ice Beam KO'd Emolga in 1 turn (ice 4x vs Electric/Flying). Now: win 4 Gym Leader rematches (0/4). Next: heal, then rematches (Juan, Winona, Tate&Liza, Flannery, Norman, Wattson, Brawly, Roxanne).
 - [10:47, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: EMOLGA:65 CROBAT:62 HAWLUCHA:62 GLIGAR:65 NOCTOWL:62 FEAROW:62. Theirs: GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
 - [10:51, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:54, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: CROBAT:63 EMOLGA:65 HAWLUCHA:63 GLIGAR:65 NOCTOWL:63 FEAROW:62. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:57, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:57, 8 badges, LavaridgeTown_Gym_1F] [10:55] Beat Wattson and Flannery rematches (2/4 leaders). Next: Norman (Petalburg), then Winona, Roxanne, Brawly (4 total needed). Victory Road opens after 4.
+- [11:01, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: FEAROW:63 EMOLGA:65 HAWLUCHA:63 GLIGAR:66 NOCTOWL:63 CROBAT:63. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [11:03, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [11:04, 8 badges, PetalburgCity_Gym] [11:05] Beat Norman rematch (3/4). Next: Roxanne (Rustboro) for the 4th.
+- [11:05, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: CROBAT:64 EMOLGA:66 HAWLUCHA:65 GLIGAR:66 NOCTOWL:63 FEAROW:63. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [11:07, 8 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to ROXANNE_5: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: CROBAT:64 EMOLGA:66 HAWLUCHA:65 GLIGAR:66 NOCTOWL:63 FEAROW:63.
+- [11:09, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: HAWLUCHA:65 EMOLGA:66 CROBAT:64 GLIGAR:66 NOCTOWL:63 FEAROW:63. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [11:12, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [11:12, 8 badges, RustboroCity_Gym] [11:14] Beat Roxanne rematch (4/4 leaders: Wattson, Flannery, Norman, Roxanne). Roxanne's Probopass spams Full Restore - Earth Power wins. Hawlucha High Jump Kick missed and crashed. Next: heal, go EVER GRANDE CITY (Victory Road), League.
+- [11:22, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:23, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to SAMUEL: SWELLOW:54 MAWILE:54 KADABRA:54. Party: HAWLUCHA:65 EMOLGA:67 CROBAT:65 GLIGAR:67 NOCTOWL:64 FEAROW:64.
+- [11:44, 8 badges, EverGrandeCity_PokemonCenter_1F] [11:44, 8 badges, EverGrandeCity_PokemonCenter_1F] Cleared Victory Road (Katelynn, Albert, Quincy, wild). Healed, team at full. Next: Pokemon League (Elite Four, Champion). Note: Earth Power does nothing to Electric/Flying (Ground immune to Flying); Hawlucha lost to Kilowattrel (Electric/Flying), Gligar Knock Off finished it.
+- [11:50, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: HAWLUCHA:67 EMOLGA:69 CROBAT:68 GLIGAR:70 NOCTOWL:67 FEAROW:67. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:52, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:53, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: HAWLUCHA:67 EMOLGA:70 CROBAT:69 GLIGAR:71 NOCTOWL:68 FEAROW:68. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:58, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to PHOEBE: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69. Party: HAWLUCHA:67 EMOLGA:70 CROBAT:69 GLIGAR:71 NOCTOWL:68 FEAROW:68.
+- [11:59, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: HAWLUCHA:67 EMOLGA:70 CROBAT:69 GLIGAR:71 NOCTOWL:68 FEAROW:68. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:01, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:02, 8 badges, EverGrandeCity_SidneysRoom] [Elite Four rematch] Beat SIDNEY (Gligar X-Scissor, Hawlucha Flying Press, Emolga died to Houndoom Flamethrower). Full heal before Phoebe. Phoebe's team is all Ghost: Fighting/Normal do nothing to Ghost.
+- [12:02, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: GLIGAR:72 EMOLGA:70 CROBAT:70 HAWLUCHA:68 NOCTOWL:69 FEAROW:68. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:07, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: GLIGAR:72 EMOLGA:71 CROBAT:70 HAWLUCHA:69 NOCTOWL:69 FEAROW:69. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:08, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to PHOEBE: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69. Party: GLIGAR:72 EMOLGA:71 CROBAT:70 HAWLUCHA:69 NOCTOWL:69 FEAROW:69.
+- [12:10, 8 badges, EverGrandeCity_PokemonLeague_1F] [12:10, 8 badges, PokemonLeague_1F] Lost to PHOEBE try 2 (Mismagius, Banette went Mega, Shadow Claw killed Gligar 192hp in one turn, Crobat crit). Bought 8 Full Restore, 10 Max Potion, 5 Revive at League shop. TM88 Phantom Force NOT learnable by Noctowl/Crobat/Gligar/Hawlucha/Fearow. Plan: rematch Phoebe with full heals between turns; Gligar Knock Off (dark) is the best answer to Ghosts.
+- [12:10, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GLIGAR:72 EMOLGA:71 CROBAT:70 HAWLUCHA:69 NOCTOWL:69 FEAROW:69. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:13, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:14, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 3. Party: GLIGAR:72 EMOLGA:71 CROBAT:71 HAWLUCHA:69 NOCTOWL:70 FEAROW:69. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:18, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 3. Party: GLIGAR:72 EMOLGA:71 CROBAT:71 HAWLUCHA:70 NOCTOWL:70 FEAROW:70. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:18, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:18, 8 badges, EverGrandeCity_PhoebesRoom] [12:20] Beat PHOEBE (try 3) with Emolga Thunderbolt after Drifblim/Banette Mega. Now 2 of 4 Elite Four done. Next: GLACIA, then DRAKE, then CYNTHIA (Champion). Full team healed.
+- [12:18, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GLIGAR:72 EMOLGA:72 CROBAT:71 HAWLUCHA:70 NOCTOWL:70 FEAROW:70. Theirs: BEARTIC:58 DELIBIRD:58 CLOYSTER:61 WALREIN:62 LAPRAS:62 GLALIE:65.
+- [12:20, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:21, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GLIGAR:72 EMOLGA:72 CROBAT:72 HAWLUCHA:71 NOCTOWL:71 FEAROW:70. Theirs: DRAMPA:64 APPLETUN:64 DRAGONAIR:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71.
+- [12:25, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:26, 8 badges, EverGrandeCity_DrakesRoom] [12:25] Beat GLACIA (auto) and DRAKE (auto). Now 4 of 4 Elite Four done except Phoebe was beaten earlier; next CYNTHIA (Champion). Team full HP before.
+- [12:26, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GLIGAR:73 EMOLGA:73 CROBAT:72 HAWLUCHA:71 NOCTOWL:71 FEAROW:71. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71.
+- [12:31, 8 badges, EverGrandeCity_HallOfFame] [12:33] CHAMPION. Beat PHOEBE (try 3), GLACIA (auto, 9 turns), DRAKE (auto, 19 turns), WALLACE (auto, 26 turns). Hall of Fame reached, credits rolled, game back at title. Team at end: Gligar L73, Emolga L73, Crobat L73, Hawlucha L71, Noctowl L72, Fearow L72. Next: post-game rematches (Wally, gym leaders) optional.

@@ -77,3 +77,32 @@
 - [10:28, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
 - [10:29, 8 badges, LavaridgeTown_PokemonCenter_1F] Flannery rematch WON (2/4 leaders). Remaining: Roxanne, Brawly, Norman, Winona, Tate&Liza, Juan. Turtonator/Arcanine Outrage: Togekiss is Fairy so immune to Dragon. Next: Winona (Fortree).
 - [10:34, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: TOGEKISS:62 HAWLUCHA:63 CORVIKNIGHT:62 PIDGEOT:60 NOCTOWL:63 EMOLGA:66. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:37, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: TOGEKISS:63 HAWLUCHA:64 CORVIKNIGHT:63 PIDGEOT:60 NOCTOWL:63 EMOLGA:66. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:38, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [10:38, 8 badges, FortreeCity_Gym] [10:40, 8 badges, FortreeCity_Gym] Winona rematch WON (3/4 vouch). Togekiss finished Altaria with Air Slash. Remaining rematches: Tate&Liza (Mossdeep), Juan (Sootopolis); 'come back tomorrow for another' at Winona. Next: check state for the 4th leader.
+- [10:42, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: TOGEKISS:63 HAWLUCHA:64 CORVIKNIGHT:63 PIDGEOT:60 NOCTOWL:63 EMOLGA:66. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:45, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:45, 8 badges, PetalburgCity_PokemonCenter_1F] [10:46, 8 badges, PetalburgCity_Gym] Norman rematch WON: 4/4 leader rematches done (Wattson, Flannery, Winona, Norman). Legends 3/3. Next: Victory Road at Ever Grande, then Pokemon League. Heal + buy revives at League mart before entering.
+- [11:05, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to WALLY_VR_1: ORICORIO_BAILE:62 KILOWATTREL:62 SWELLOW:62 SWABLU:62 CRAMORANT:62 NOCTOWL:64. Party: EMOLGA:68 HAWLUCHA:65 CORVIKNIGHT:64 PIDGEOT:62 NOCTOWL:64 TOGEKISS:64.
+- [11:10, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to WALLY_VR_1: ORICORIO_BAILE:62 KILOWATTREL:62 SWELLOW:62 SWABLU:62 CRAMORANT:62 NOCTOWL:64. Party: EMOLGA:68 HAWLUCHA:66 CORVIKNIGHT:64 PIDGEOT:62 NOCTOWL:64 TOGEKISS:64.
+- [11:15, 8 badges, VictoryRoad_1F] [11:20, 8 badges, VictoryRoad_1F] Beat WALLY_VR_1 manually after auto-loss (Emolga Discharge + Corvi/Noctowl). Wally team now: Oricorio Baile (Fire/Flying), Kilowattrel (Electric/Flying, Thunderbolt ~190 on Hawlucha), Swellow, Cramorant, Noctowl, Swablu (uses Full Restore). Lesson: Sky Attack is a 2-turn charge move. Electric is 2x vs most of our Flying team. Next: VR trainers HOPE, KATELYNN, QUINCY, then Pokemon League.
+- [11:17, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:35, 8 badges, EverGrandeCity_PokemonCenter_1F] [Session resumed 11:34] At Ever Grande City, healing before Victory Road / Pokemon League. Team: Noctowl L68, Hawlucha L68, Corvi L67, Pidgeot L64, Togekiss L67, Emolga L71. 10 Revives in bag.
+- [11:43, 8 badges, EverGrandeCity_PokemonLeague_1F] [11:45] At Pokemon League hall (Ever Grande). Beat May rival at Ever Grande (Brendan_EVER_GRANDE trainer = May). Healed, bought 4 Full Restore + 6 Max Potion. Entering the League next: Elite Four. Use heal at the League nurse between members.
+- [11:44, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: EMOLGA:72 HAWLUCHA:68 CORVIKNIGHT:67 PIDGEOT:65 TOGEKISS:68 NOCTOWL:69. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:47, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:47, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: EMOLGA:72 HAWLUCHA:69 CORVIKNIGHT:68 PIDGEOT:65 TOGEKISS:68 NOCTOWL:70. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:52, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to PHOEBE: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69. Party: EMOLGA:72 HAWLUCHA:70 CORVIKNIGHT:68 PIDGEOT:65 TOGEKISS:69 NOCTOWL:70.
+- [11:52, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: EMOLGA:72 HAWLUCHA:70 CORVIKNIGHT:68 PIDGEOT:65 TOGEKISS:69 NOCTOWL:70. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:55, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:55, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: EMOLGA:72 HAWLUCHA:71 CORVIKNIGHT:69 PIDGEOT:66 TOGEKISS:69 NOCTOWL:71. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:58, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: EMOLGA:72 HAWLUCHA:71 CORVIKNIGHT:69 PIDGEOT:66 TOGEKISS:69 NOCTOWL:71. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:00, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:00, 8 badges, EverGrandeCity_PhoebesRoom] [11:5x, 8 badges] Beat ELITE FOUR PHOEBE with Togekiss sweeping (Air Slash). Next: GLACIA, DRAKE, then Champion. Team healed by league.
+- [12:00, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: EMOLGA:73 HAWLUCHA:71 CORVIKNIGHT:69 PIDGEOT:66 TOGEKISS:70 NOCTOWL:71. Theirs: BEARTIC:58 DELIBIRD:58 CLOYSTER:61 WALREIN:62 LAPRAS:62 GLALIE:65.
+- [12:02, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:03, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: EMOLGA:73 HAWLUCHA:71 CORVIKNIGHT:70 PIDGEOT:67 TOGEKISS:71 NOCTOWL:71. Theirs: DRAMPA:64 APPLETUN:64 DRAGONAIR:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71.
+- [12:06, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:07, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: EMOLGA:74 HAWLUCHA:72 CORVIKNIGHT:70 PIDGEOT:67 TOGEKISS:71 NOCTOWL:72. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71.
+- [12:10, 8 badges, EverGrandeCity_HallOfFame] [12:1x, 8 badges] Beat Elite Four (Phoebe, Glacia, Drake) and Champion Wallace. Hall of Fame reached. Run essentially complete.
+- [12:11, 8 badges, LittlerootTown_BrendansHouse_2F] Run complete: Hall of Fame reached at 12:10 play time (8 badges). Team at the end: Emolga 74, Hawlucha 73, Corviknight 71, Pidgeot 68, Togekiss 72, Noctowl 72, all Flying-type. Elite Four (Sidney, Phoebe, Glacia, Drake) and Champion Wallace all beaten. Nothing left to do; the state reports RUN OVER.
