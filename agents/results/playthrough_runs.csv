@@ -1,4 +1,4 @@
 run,type,level,starter,state,why,badges,play_hours,trainers_beaten,battles,wild_battles,caught,trainer_losses,battle_hours,sessions,calls,ktokens,dollars,bugs,hints
-flying-average-0-r2x54,FLYING,average,0,playing,,7,6.93,246,233,65,13,3,3.03,15,635,2060,0.2,7,5
-flying-average-1-r2x54,FLYING,average,1,playing,,6,5.89,227,192,42,6,2,2.3,19,803,2968,0.29,11,4
-flying-average-2-r2x54,FLYING,average,2,playing,,7,7.04,279,233,50,11,3,3.18,14,577,1994,0.2,16,1
+flying-average-0-r2x54,FLYING,average,0,playing,,7,8.3,279,270,85,19,3,3.47,20,848,2765,0.27,7,6
+flying-average-1-r2x54,FLYING,average,1,stuck,"six sessions without a new trainer, level, Badge or place",6,6.24,227,193,43,7,2,2.31,24,1031,3871,0.39,12,4
+flying-average-2-r2x54,FLYING,average,2,playing,,8,8.88,334,280,66,14,3,4.03,20,839,2832,0.28,18,4

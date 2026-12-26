@@ -14,6 +14,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 3 | 1.0 | 0.0 | 0.0 |
 | WINONA | 3 | 2 | 1.7 | -1.3 | 11.7 |
 | TATE_AND_LIZA | 2 | 1 | 1.5 | -1.0 | 5.5 |
+| JUAN | 1 | 1 | 1.0 | 1.0 | 12.0 |
 
 ## flying-average-0-r2x54
 
@@ -92,3 +93,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 2: won** (+0 above; before: 0 wild, 0 trainers, 2 min)
   - JUMPLUFF:49 HAWLUCHA:49 STARAPTOR:47 SWELLOW:48 NOCTOWL:47 COMBEE:47
   - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: won** (+1 above; before: 12 wild, 24 trainers, 77 min)
+  - JUMPLUFF:55 HAWLUCHA:54 STARAPTOR:52 SWELLOW:53 NOCTOWL:53 SKARMORY:52
+  - against CRAWDAUNT:53 LUDICOLO:53 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
