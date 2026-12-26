@@ -22,3 +22,16 @@
 - [1:28, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [1:28, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GLIGAR:29 HAWLUCHA:25 NOCTOWL:25 SWELLOW:26 HAWLUCHA:25.
 - [1:28, 3 badges, MauvilleCity_Gym] [1:20, 3 badges, MauvilleCity_Gym] BADGE 3: Dynamo Badge from Wattson. Devon Goods delivered to Capt Stern (Oceanic Museum, Slateport; Aqua grunt fight there). Beat May on Rt110 (got Dowsing Machine), Wally at Mauville. Bought 10 Poke Balls, 5 Super Potion, TM39 U-turn (taught to Swellow). Party: Gligar L28, Hawlucha L25, Noctowl L25, Swellow L26, Hawlucha L25. Next: Fortree (Norman?) no - next is Mt Chimney / Skarmory guardian per Falkner's call, or Fortree Gym (Winona). Check state Next.
+- [1:29, 3 badges, MauvilleCity_PokemonCenter_1F] Took over run at 3 badges (Mauville). Team: Gligar L29, Hawlucha L25 x2, Noctowl L25, Swellow L26. Healing at Mauville, then follow Magma route to Fallarbor / Meteor Falls.
+- [1:37, 3 badges, Route112] (auto) Caught: SKIPLOOM:26. Party: HAWLUCHA:27 HAWLUCHA:26 NOCTOWL:26 SWELLOW:27 GLIGAR:30 SKIPLOOM:26.
+- [1:57, 3 badges, Route114] (auto) Caught: SWABLU:28. Party: NOCTOWL:29 HAWLUCHA:29 SWELLOW:30 HAWLUCHA:29 GLIGAR:32 JUMPLUFF:28.
+- [2:14, 3 badges, MtChimney] [2:14, 3 badges, MtChimney] Took over; Maxie beaten on Mt Chimney (Magma defeated). Auto-battle taught Jumpluff Acrobatics over Sleep Powder (auto-picks can drop useful moves). Next: Flannery at Lavaridge gym (4th badge). Party: Gligar L33, Hawlucha L30 x2, Swellow L31, Noctowl L30, Jumpluff L30.
+- [2:22, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GLIGAR:35 HAWLUCHA:31 SWELLOW:32 HAWLUCHA:31 NOCTOWL:31 JUMPLUFF:30. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [2:26, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:26, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GLIGAR:35 HAWLUCHA:32 SWELLOW:32 HAWLUCHA:32 NOCTOWL:32 JUMPLUFF:31.
+- [2:27, 4 badges, LavaridgeTown_PokemonCenter_1F] [2:30, 4 badges, LavaridgeTown] BADGE 4: Heat Badge from Flannery. Got TM99 Overheat (lowers SpAtk). Gligar and two Hawluchas fainted in the gym under auto. Healed. Next: Petalburg gym (Norman, Normal) for badge 5 via Route 104/Rustboro? Check Next in state.
+- [2:40, 4 badges, Route117] (auto) Caught: DUCKLETT:32. Party: GLIGAR:36 HAWLUCHA:33 SWELLOW:33 HAWLUCHA:32 NOCTOWL:33 JUMPLUFF:32.
+- [2:47, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: JUMPLUFF:33 HAWLUCHA:33 SWELLOW:33 HAWLUCHA:33 NOCTOWL:33 GLIGAR:37. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [2:50, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [2:50, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: JUMPLUFF:33 HAWLUCHA:34 SWELLOW:34 HAWLUCHA:33 NOCTOWL:34 GLIGAR:38.
+- [2:51, 5 badges, PetalburgCity_PokemonCenter_1F] [2:51, 5 badges, PetalburgCity] BADGE 5: Balance Badge from Norman; got Surf HM03, TM34 Facade. Team: Gligar L38, Hawlucha L34 x2, Swellow L34, Noctowl L34, Jumpluff L33. Ducklett (Water/Flying) caught but in PC box. Next: Team Aqua at Weather Institute Route 119.

@@ -18,3 +18,20 @@
 - [1:23, 2 badges, GraniteCave_B1F] (auto) Caught: COMBEE:16. Party: HAWLUCHA:21 HOOTHOOT:19 CORVISQUIRE:20 WINGULL:19 COMBEE:16.
 - [1:23, 2 badges, GraniteCave_B1F] (auto) Caught: NOIBAT:17. Party: HAWLUCHA:21 HOOTHOOT:19 CORVISQUIRE:20 WINGULL:19 COMBEE:16 NOIBAT:17.
 - [1:33, 2 badges, SlateportCity_PokemonCenter_1F] [1:33, 2 badges, Slateport] Devon parts delivered to Capt Stern at Oceanic Museum (Aqua fight, won with Hawlucha Aerial Ace). Wingull learned Water Pulse. Team: Hawlucha L22, Noctowl L20, Corvisquire L21, Wingull L20, Combee L18, Noibat L18. Next: Mauville Wattson gym (Electric: flying takes 2x, be careful).
+- [1:53, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: PELIPPER:25 NOCTOWL:25 CORVISQUIRE:25 NOIBAT:23 COMBEE:25 HAWLUCHA:27. Theirs: JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24.
+- [1:55, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:55, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: PELIPPER:25 NOCTOWL:26 CORVISQUIRE:26 NOIBAT:25 COMBEE:25 HAWLUCHA:27.
+- [1:56, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo, Wattson, Mauville) won. Team: Pelipper L25 (ex-Wingull), Noctowl L25 (Extrasensory), Corvisquire L26, Noibat L24 (Air Cutter), Combee L25, Hawlucha L27 (fainted to Manectric paralysis, healed). Lesson: Electric 4x vs Water/Flying (Pelipper), 2x vs Flying; Thunder Wave/paralysis is the main threat. Next: Mauville heal, then Route 117 / Verdanturf to Roxanne-side route, or Mt Chimney / Lavaridge (Flannery, Fire). Totem Den on Route 118 (Falkner quest, needs bottle caps).
+- [2:04, 3 badges, FieryPath] (auto) Caught: DRIFLOON:23. Party: PELIPPER:27 NOCTOWL:26 CORVISQUIRE:27 NOIBAT:26 COMBEE:26 HAWLUCHA:27.
+- [2:17, 3 badges, Route113] (auto) Caught: BOMBIRDIER:25. Party: HAWLUCHA:29 NOCTOWL:28 CORVISQUIRE:28 NOIBAT:27 COMBEE:28 PELIPPER:28.
+- [2:27, 3 badges, MeteorFalls_1F_1R] (auto) Caught: NINJASK:27. Party: HAWLUCHA:31 NOCTOWL:29 CORVISQUIRE:29 NOIBAT:28 COMBEE:29 PELIPPER:29.
+- [2:46, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: PELIPPER:31 NOCTOWL:31 NOIBAT:30 COMBEE:31 HAWLUCHA:33 CORVISQUIRE:31. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [2:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: PELIPPER:32 NOCTOWL:32 NOIBAT:30 COMBEE:32 HAWLUCHA:33 CORVISQUIRE:31.
+- [2:52, 4 badges, PetalburgCity_PokemonCenter_1F] Bought 15 Poke Balls, 5 Great Balls at Petalburg Mart. Healed. Next: Norman at Petalburg Gym (Normal), badge 5.
+- [3:00, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HAWLUCHA:34 NOCTOWL:33 NOIBAT:31 PELIPPER:32 CORVISQUIRE:32 COMBEE:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:04, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: HAWLUCHA:34 NOCTOWL:33 NOIBAT:32 PELIPPER:33 CORVISQUIRE:33 COMBEE:33.
+- [3:04, 4 badges, PetalburgCity_PokemonCenter_1F] Lost to Norman (Spinda, Vigoroth, Kecleon, Linoone, Slaking L34) on auto. Plan: Noctowl (Ghost/Flying) is IMMUNE to all Normal moves - lead with it and use Extrasensory/Air Slash turn by turn.
+- [3:05, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: NOCTOWL:33 HAWLUCHA:34 NOIBAT:32 PELIPPER:33 CORVISQUIRE:33 COMBEE:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:10, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: NOCTOWL:34 HAWLUCHA:35 NOIBAT:33 PELIPPER:33 CORVISQUIRE:33 COMBEE:33.
+- [3:11, 4 badges, PetalburgCity_PokemonCenter_1F] Lost 2nd time to Norman. Lessons: Linoone Facade (140 power when statused?) + Slaking Feint Attack (Dark, hits Noctowl Ghost) + Yawn/sleep chain. Noctowl immune to Normal moves but not Dark. Need more levels/item use (X items, Full Heal) and turn-by-turn play.

@@ -9,7 +9,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 |---|---|---|---|---|---|
 | ROXANNE | 3 | 3 | 1.0 | 3.7 | 15.3 |
 | BRAWLY | 3 | 3 | 1.0 | 1.0 | 2.3 |
-| WATTSON | 2 | 2 | 1.0 | 3.0 | 3.0 |
+| WATTSON | 3 | 3 | 1.0 | 3.0 | 4.3 |
+| FLANNERY | 3 | 3 | 1.0 | -1.7 | 6.0 |
+| NORMAN | 3 | 1 | 1.5 | 2.0 | 13.0 |
 
 ## flying-average-0-r3x54
 
@@ -19,6 +21,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (-1 above; before: 2 wild, 11 trainers, 35 min)
   - HAWLUCHA:18 HOOTHOOT:17 CORVISQUIRE:18 WINGULL:16
   - against SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19
+- **WATTSON, try 1: won** (+3 above; before: 7 wild, 17 trainers, 36 min)
+  - PELIPPER:25 NOCTOWL:25 CORVISQUIRE:25 NOIBAT:23 COMBEE:25 HAWLUCHA:27
+  - against JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24
+- **FLANNERY, try 1: won** (-2 above; before: 5 wild, 29 trainers, 49 min)
+  - PELIPPER:31 NOCTOWL:31 NOIBAT:30 COMBEE:31 HAWLUCHA:33 CORVISQUIRE:31
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: lost** (+0 above; before: 0 wild, 5 trainers, 9 min)
+  - HAWLUCHA:34 NOCTOWL:33 NOIBAT:31 PELIPPER:32 CORVISQUIRE:32 COMBEE:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 2: lost** (+0 above; before: 0 wild, 0 trainers, 0 min)
+  - NOCTOWL:33 HAWLUCHA:34 NOIBAT:32 PELIPPER:33 CORVISQUIRE:33 COMBEE:33
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## flying-average-1-r3x54
 
@@ -31,6 +45,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+4 above; before: 3 wild, 17 trainers, 30 min)
   - GLIGAR:28 HAWLUCHA:25 NOCTOWL:25 SWELLOW:26 HAWLUCHA:25
   - against JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24
+- **FLANNERY, try 1: won** (+0 above; before: 8 wild, 34 trainers, 54 min)
+  - GLIGAR:35 HAWLUCHA:31 SWELLOW:32 HAWLUCHA:31 NOCTOWL:31 JUMPLUFF:30
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: won** (+3 above; before: 1 wild, 15 trainers, 20 min)
+  - JUMPLUFF:33 HAWLUCHA:33 SWELLOW:33 HAWLUCHA:33 NOCTOWL:33 GLIGAR:37
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## flying-average-2-r3x54
 
@@ -43,3 +63,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+2 above; before: 3 wild, 18 trainers, 35 min)
   - HAWLUCHA:25 NOCTOWL:25 STARAVIA:26 SWELLOW:25
   - against JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24
+- **FLANNERY, try 1: won** (-3 above; before: 5 wild, 32 trainers, 58 min)
+  - SWELLOW:31 NOCTOWL:31 HAWLUCHA:31 NOIBAT:28 NINJASK:27 STARAVIA:32
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: lost** (-1 above; before: 0 wild, 3 trainers, 4 min)
+  - STARAVIA:33 NOCTOWL:32 HAWLUCHA:32 NOIBAT:29 NINJASK:28 SWELLOW:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 2: won** (+1 above; before: 25 wild, 0 trainers, 16 min)
+  - STARAPTOR:35 NOCTOWL:35 HAWLUCHA:35 NOIBAT:32 NINJASK:31 SWELLOW:35
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
