@@ -4,3 +4,4 @@
 - [2:17, 1 badges, Route104_MrBrineysHouse] In Route104_MrBrineysHouse the bald 'expert' NPC (Mr. Briney?) keeps walking away whenever I approach, and interacting only gives the Wingull's cry; how do I get Mr. Briney to take me to Dewford?
 - [2:27, 1 badges, DewfordTown_PokemonCenter_1F] Where can I catch fire-type Pokémon in the early game (before Brawly, Dewford area), and how do I beat Brawly's Meditite/Hawlucha/Machop/Makuhita with only three fire Pokémon?
 - [11:10, 7 badges, Underwater_SeafloorCavern] Seafloor Cavern underwater: a stolen submarine hull blocks the only path at the top of the small cave beneath Route 128; where does the story go next?
+- [12:17, 8 badges, CaveOfOrigin_1F] Legends: 'One rests in the CAVE OF ORIGIN in SOOTOPOLIS CITY' - where in the Cave of Origin is the legendary, and how do I get past B1F to B2F? Only B1F reachable by go.

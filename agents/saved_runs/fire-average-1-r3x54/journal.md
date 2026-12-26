@@ -100,3 +100,4 @@
 - [12:09, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [12:09, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: CHARIZARD:53 CENTISKORCH:59 PYROAR:57 CAMERUPT:56 TYPHLOSION:61 SCOVILLAIN:56.
 - [12:10, 8 badges, SootopolisCity_Gym_1F] [12:15, 8 badges, SootopolisCity_Gym] Juan won, RAIN BADGE + TM95 Hydro Pump. Review and UI filed. Next: Juan wants 3 legendaries + 4 leader vouches (rematch) before Ever Grande. Heal first.
+- [12:17, 8 badges, CaveOfOrigin_B1F] [12:25, 8 badges, CaveOfOrigin_B1F] Legend 1 of 3: ENTEI (wild, Lv50, fire) in CaveOfOrigin_B1F 9,13. Camerupt Earthquake one-shot it before a Master Ball could be thrown (tool used the Master Ball call but battle started first). Next: Weather Institute Route 119 (WeatherScientist, 2F) for storm caves (Terra/Marine). Then Regis in ruins; Gym rematches x4.
