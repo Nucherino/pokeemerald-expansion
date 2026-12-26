@@ -14,7 +14,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 1 | 2.3 | 3.3 | 1.3 |
 | WINONA | 3 | 3 | 1.0 | -2.0 | 4.0 |
 | TATE_AND_LIZA | 3 | 2 | 1.3 | 3.0 | 8.0 |
-| JUAN | 1 | 1 | 1.0 | 2.0 | 9.0 |
+| JUAN | 3 | 3 | 1.0 | 2.3 | 12.0 |
 | JUAN rematch | 1 | 1 | 1.0 | 3.0 | 2.0 |
 | ROXANNE rematch | 1 | 1 | 1.0 | 4.0 | 0.0 |
 | BRAWLY rematch | 1 | 1 | 1.0 | 5.0 | 0.0 |
@@ -58,6 +58,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 2: won** (+4 above; before: 0 wild, 0 trainers, 7 min)
   - HYPNO:52 MEDICHAM:46 ALAKAZAM:48 GRUMPIG:50 VELUZA:47 GRUMPIG:53
   - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: won** (+4 above; before: 11 wild, 36 trainers, 90 min)
+  - GRUMPIG:62 MEDICHAM:52 ALAKAZAM:53 GRUMPIG:57 HYPNO:57 CHIMECHO:56
+  - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
 
 ## psychic-average-1-r3x54
 
@@ -130,3 +133,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+3 above; before: 11 wild, 49 trainers, 116 min)
   - REUNICLUS:52 GRUMPIG:52 HYPNO:48 GOTHITELLE:47 BUTTERFREE:46 MIME_JR:47
   - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: won** (+1 above; before: 16 wild, 37 trainers, 101 min)
+  - MIME_JR:55 GRUMPIG:59 HYPNO:54 GOTHITELLE:53 BUTTERFREE:51 REUNICLUS:59
+  - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58

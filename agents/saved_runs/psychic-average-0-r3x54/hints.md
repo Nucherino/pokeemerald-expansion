@@ -1,0 +1,2 @@
+- [9:00, 7 badges, SkyPillar_Top] On SkyPillar_Top after the three trials, 'The awakened MEWTWO set off' then no way north on the pillar top; unclear where Rayquaza or Mewtwo is and what to do next.
+- [9:16, 8 badges, CaveOfOrigin_1F] Cave of Origin in Sootopolis: entrance, 1F and B1F are closed dead ends with no way further down to the legendary (no B2F path found). Which way leads to the legend there?
