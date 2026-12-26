@@ -1,2 +1,3 @@
 - [2:06, 2 badges, SlateportCity_OceanicMuseum_1F] Quest says bring Devon's Goods to CAPT. STERN in Slateport's Oceanic Museum, but he is not on either museum floor, harbor, or outside; where is he?
 - [3:22, 3 badges, Route112] Two Magma grunts at Route 112 (26,30) before the cable car will not battle or let me pass; they say the rest of the crew went to Fallarbor for a meteorite. Going to Lavaridge says come back after Team Magma at Meteor Falls. How do I get past?
+- [8:35, 7 badges, Underwater_SeafloorCavern] Inside Underwater_SeafloorCavern after diving from Route 128 there is only a small pool room with a submarine hull and four 'Brendan' sprites at the top; the way north is blocked ('something blocks the next one'). Unclear what unlocks it.

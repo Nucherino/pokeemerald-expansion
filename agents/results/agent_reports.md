@@ -1,13 +1,16 @@
-# Agent reports, Dec 26 00:09
+# Agent reports, Dec 26 00:24
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (1)
 
-### ghost-average-2-all54 (6 badges, playing)
+### ghost-average-2-all54 (7 badges, playing)
 - **7:22 AquaHideout_1F**: Team Aqua hideout (AquaHideout_1F, entered from Lilycove water door at (70,5)): the first Aqua grunt at (13,11) blocks the only land path to the stairs. Talking to him gives the 'Are you a TEAM MAGMA grunt?' line but no trainer battle starts, and he never moves. Steps N/D into water are refused, so the game is stuck here (the 'Next' quest line also still says Team Magma on Jagged Pass, while the Wailmer note says Team Aqua hideout).
 
-## Issues (7)
+## Issues (8)
+
+### ghost-average-0-all54 (7 badges, playing)
+- **9:31 Route126**: Wild DHELMISE (Lv49, Ghost/Grass) on Route 126 knocked out a full-HP Palossand (156 HP, Ghost/Ground) in about one turn of battle, and the `catch` call sent the Dhelmise to faint before a Ball landed (two Balls thrown, then our Dusclops KO'd it). The Ghost team should not lose a fresh 156 HP Pokémon that fast; please check Dhelmise's move power or whether a wild Pokémon was supposed to be catchable here.
 
 ### ghost-average-1-all54 (7 badges, playing)
 - **2:55 FallarborTown_PokemonCenter_1F**: Wild Oricorio Sensu (Lv28, Ghost/Flying) in Meteor Falls one-shot a 66 HP Bramblin (Grass/Ghost) in a single turn, and my Shuppet then one-shot it too, so the catch I attempted never got a ball thrown. A wild Pokémon of my type that's catchable should probably be weakened or at least get a chance to throw a ball before the battle ends. Also the catch command reported Bramblin fainted without showing the attack.
@@ -15,14 +18,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:38 LavaridgeTown_PokemonCenter_1F**: Hiker ELI on Route 112 / near Lavaridge (Houndoom Lv28, Dark/Fire) challenges on the way to Flannery and beats a monotype Ghost team at levels 32-35 nearly every time: Dark resists nothing of ours, bites are 2x on every Ghost and Grass, and Fire Incinerate 2x on Grass. We lost 5 times; the only real damage came from Hex (about 40% a hit). Nothing in the early game (TM Rock Tomb not learnable, no status moves) gives a Ghost-only team a fair way through. A rematch path, a trainer that can be skipped, or a Ghost-learnable answer would make this fair.
 - **5:07 PetalburgCity_Mart**: Heal from Route 119 flew me to Dewford Town, and the Petalburg Mart's map picture showed water/Route 105 instead of the shop. Also the Mart only sells 20 Poke Balls at a time; Shedinja (1 HP, Shadow Sneak) is nearly impossible to catch without Ultra Balls. Not a crash, just confusing.
 
-### ghost-average-2-all54 (6 badges, playing)
+### ghost-average-2-all54 (7 badges, playing)
 - **2:26 LittlerootTown_MaysHouse_1F**: go(to="MAY") from Slateport's Pokemon Center sailed me on Mr. Briney's boat Route109 -> Dewford -> Route104 and walked to Littleroot May's house, instead of the rival on Route 110 (the one I lost to). The name is ambiguous and the route is very long; a rival's current spot should be what 'MAY' means, or the tool should ask.
 - **4:35 LavaridgeTown_PokemonCenter_1F**: Wild Misdreavus on Route 112 (Ghost/Fairy): after `train` stopped on it, the battle's 'catch' fought on and my Shuppet fainted to one attack with no ball thrown; then a repeated fight order KO'd the wild Misdreavus instead of letting me weaken and catch it. Ghost/Fairy Pokémon are a monotype catch, so a clearer catch prompt/weaken option would help.
 - **6:41 Route120**: The catch tool throws Poké Balls at wild Pokémon still at full HP (Palossand: 6 balls, never weakened), and also keeps fighting until a foe faints (Runerigus, Palossand KO'd by my attacks), so the catch is lost. Wild Pokémon need a weaken step before the balls. Balls went 36 -> 15 in a few fights.
 
 ## Ideas (0)
 
-## Reviews (18)
+## Reviews (19)
 
 ### ghost-average-0-all54 (7 badges, playing)
 - **1:21 RustboroCity_Gym**: Stone Badge: Roxanne was beatable, but with a pure Ghost team the early game is grindy. Our attacks are weak (Astonish 30, Lick 30, Shadow Sneak 40) and the wild Pokémon on Route 104 are level 11, so once the team passes ~L17 training stalls. Trainer detours on the way to Rustboro also knocked out Gastly without warning, so I had to walk back to heal before the gym.
@@ -40,13 +43,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:17 PetalburgCity_PokemonCenter_1F**: 6/10. A ghost-only team against a Normal-type gym is a hard, slightly unfair start: Norman's whole team is immune to our main STAB, so the fight comes down to Lampent's Overheat and Noctowl's Normal moves, while Slaking's Dark Feint Attack hits us twice as hard. Once beaten, the Balance Badge felt earned and satisfying. A Fighting or Dark TM or a Normal-counter earlier on the Petalburg route would make the gym a puzzle rather than a wall.
 - **8:37 MossdeepCity_Gym**: 8/10 Badge 7 (Mind, Tate&Liza): the Psychic gym was a good fight for a Ghost team, and the twin double battles felt fun with their taunting intros. The gym walk was slow with the tool though: going to the leaders took several calls and walked the whole maze each time. Story gating (Team Aqua hideout, then Mossdeep Gym before Space Center) was clear via the Next line. Team Aqua's grunts and Matt were straightforward, and the Morty TM19 gift was a nice touch, though Thief adds little to a Dark-heavy team.
 
-### ghost-average-2-all54 (6 badges, playing)
+### ghost-average-2-all54 (7 badges, playing)
 - **1:02 RustboroCity_Gym**: Stone Badge: Roxanne's first Gym went fine once the team was around L18-19. Ghost-only runs are slow early: the Ghost pool on the way (Shuppet, Duskull) is thin, and the Route 116 wild Pokémon are Lv11, so levelling up after a loss takes a long detour. Enjoyable so far.
 - **1:57 DewfordTown_Gym**: Score 3/5. The Brawly fight was a real wall for a Ghost-only team: Dark-type Knock Off hits all of us super effectively and Bulk Up outpaces our damage, so it felt like guesswork until I found Psybeam from TM15 (Shuppet can learn it, Greavard and Duskull cannot). Dewford's Mart is unreachable without Cut, so I could not restock Super Potions before the gym. Victory felt good, but the monotype path needs more levelling or coverage info in the early game.
 - **3:17 MauvilleCity_Gym**: Mauville gym: Wally's pre-gym scene was fine. Wattson's door-trap gimmick is fun, and the gym felt fair for a Ghost team at level 27 (Manectric and Magneton weren't a threat). Battles are routine so far; the Route 110 rival loss was the hard point.
 - **4:52 LavaridgeTown_Gym_1F**: Score 3/5. Fun: a pure Ghost team is a fresh idea, and the Ghost-type moves and wild catches (Oricorio, Yamask, Noctowl) feel good. Flannery's gym worked, though Torkoal's Overheat in sun crit-killed Houndstone in one hit with no warning, which felt harsh. Dragged: the trip from Mauville to Lavaridge was long, and Fire-type bosses are a hard wall for a pure Ghost team since Grass moves are resisted by Fire and few Ghost moves hit hard. Confusing: the Route 112 Magma roadblock was not clear until I read the notes; a Ghost monotype needs more Ground/Rock coverage options earlier, and I only got Dig via Houndstone.
 - **5:16 PetalburgCity_WallysHouse**: Score 3/5. Fun: Norman's gym is a fair test and his Dad scene is a nice touch; the Ghost team cleans up Normal types easily since Normal can't touch Ghost. Dragged: the Petalburg Gym maze of side halls and trainers is long, and the Gym is confusing because the trainers "no way to them from this spot now" message appears for several people. Confusing: after Norman it isn't clear where to go next; Surf and Vs. Seeker arrive at once. Our team felt good: Duskull became Dusclops and Houndstone's Play Rough covers Dark/Fighting bosses.
 - **6:21 FortreeCity_Gym**: 6/10 so far: The mono-Ghost team carries surprisingly well, with Banette and Dusclops doing most work, but many ghost moves are resisted or immune against Normal and Dark types, forcing awkward switches. The Route 119 rival and Steven's invisible-Pokémon scene are good moments. Gym battles are fun but Winona's double-battle trainers are long (20+ turns with auto).
+- **8:39 MossdeepCity_Gym**: 8/10 Mossdeep's twin gym is a fun dojo of psychics with satisfying double battles, and the all-Ghost team felt strong against the Psychic gauntlet. The long walk through many trainers before the leaders wore the team down, so I had to heal mid-gym; the Trick House statues added little. The Mind Badge reward (TM45 Calm Mind) was a nice touch.
 
 ## Screens and menus (6)
 
@@ -58,22 +62,26 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### ghost-average-1-all54 (7 badges, playing)
 - **0:47 RustboroCity_Gym**: Quest log (SELECT from the START menu): it is clear and readable, and the text box under the list works well. One small thing: the header says "Done 0" right after I earned my first Badge, so the counter looks wrong. Also the "NEW" tags never clear once read. A tick or a grey colour on finished or viewed entries would help.
 
-### ghost-average-2-all54 (6 badges, playing)
+### ghost-average-2-all54 (7 badges, playing)
 - **1:57 DewfordTown_Gym**: Start menu: the QUESTS entry is only reachable by pressing SELECT, and the hint shows just as a small box at the top-left ("SELECT) QUESTS") that is easy to miss. Add a QUESTS line to the Start menu itself, or make the quest log reachable from the bag or Pokénav, so the current goal is one glance away.
 - **4:53 LavaridgeTown_PokemonCenter_1F**: PC main menu (Aaa's PC): after choosing Aaa's PC the menu shows only ITEM STORAGE, MAILBOX, TURN OFF, with no Pokémon Storage entry, so the boxes can't be reached from the PC itself. The change: list POKéMON STORAGE first, as in the standard PC, and keep the box names and counts visible. The box list dialogue also says to use another route, which is confusing to a player.
 
-## Lost, and asked for help (7)
+## Lost, and asked for help (11)
 
 ### ghost-average-0-all54 (7 badges, playing)
 - **2:06 SlateportCity_OceanicMuseum_1F**: Quest says bring Devon's Goods to CAPT. STERN in Slateport's Oceanic Museum, but he is not on either museum floor, harbor, or outside; where is he?
 - **3:22 Route112**: Two Magma grunts at Route 112 (26,30) before the cable car will not battle or let me pass; they say the rest of the crew went to Fallarbor for a meteorite. Going to Lavaridge says come back after Team Magma at Meteor Falls. How do I get past?
 - **8:35 Underwater_SeafloorCavern**: Inside Underwater_SeafloorCavern after diving from Route 128 there is only a small pool room with a submarine hull and four 'Brendan' sprites at the top; the way north is blocked ('something blocks the next one'). Unclear what unlocks it.
+- **9:27 SootopolisCity**: Sootopolis City: Archie and Maxie are here with Kyogre and Groudon going wild, and the Sky Pillar says it answers only after three trials (0 of 3). Not sure where to go next for the trials or the 8th badge.
 
 ### ghost-average-1-all54 (7 badges, playing)
 - **1:48 SlateportCity_SternsShipyard_1F**: Where is Captain Stern to deliver the Devon Goods parcel? Dock at Stern's Shipyard in Slateport says he went off somewhere.
 - **8:10 LilycoveCity**: Where exactly is the Team Aqua hideout cave in the Lilycove cove, and how do I reach it by Surf from Lilycove City?
+- **9:06 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern there is only a small area with a submarine (SUBMARINE EXPLORER 1) blocking the way; the quest log still says to dive here. What is the next story step after reaching the Seafloor Cavern?
 
-### ghost-average-2-all54 (6 badges, playing)
+### ghost-average-2-all54 (7 badges, playing)
 - **1:50 DewfordTown_PokemonCenter_1F**: Brawly's team (Makuhita with Knock Off, Machop, Meditite, Mienfoo) beat my all-Ghost team (Greavard L21, Shuppet L19, Duskull L18) in a monotype Ghost run; where can I catch or train stronger Ghost types near Dewford?
 - **3:41 Route112**: Two Magma grunts at the cable car on Route 112 (26,30) refuse to battle, just say they won't let anyone pass; the route to Lavaridge Gym is blocked, and the tool says come back after Team Magma at Meteor Falls. How do I get past?
+- **9:08 Underwater_SeafloorCavern**: Seafloor Cavern: I dove on Route 128 and reached a tiny water room with a Team Aqua submarine (the four 'rival brendan' sprites are its hull). Interacting gives only flavour text; no Archie or grunts visible. How do I go on?
+- **9:08 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern after diving on Route 128, the room is a tiny enclosed pool with four submarine-hull sprites and one door back to Route 128; no way forward to Archie is visible.
 
