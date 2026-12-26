@@ -68,3 +68,7 @@
 - [8:02, 6 badges, Route118] (auto) Caught: BARRASKEWDA:42. Party: POLIWHIRL:47 PELIPPER:47 GOLDUCK:46 WUGTRIO:45 LOMBRE:47 FERALIGATR:51.
 - [8:07, 6 badges, LilycoveCity_PokemonCenter_1F] Took over the run at LilycoveCity, 6 badges, $156k. Team: Feraligatr L51, Poliwhirl L47, Pelipper L47, Golduck L46, Wugtrio L45, Lombre L47. Next: Team Aqua in the Lilycove cove (Surf), then Mossdeep sea route.
 - [8:14, 6 badges, LilycoveCity] Beat Team Aqua hideout in Lilycove cove (MATT). Next: Mossdeep Gym (twins Tate & Liza, psychic). Wild LAPRAS (water/ice) near Lilycove cove sea (~67,15) - try to catch when reachable by surf.
+- [8:32, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: FERALIGATR:53 PELIPPER:49 GOLDUCK:48 WUGTRIO:46 POLIWHIRL:48 LOMBRE:48. Theirs: CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51.
+- [8:35, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [8:35, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: FERALIGATR:54 PELIPPER:50 GOLDUCK:49 WUGTRIO:47 POLIWHIRL:49 LOMBRE:48.
+- [8:36, 7 badges, MossdeepCity_Gym] [8:35, 7 badges, MossdeepCity_Gym] Beat Tate & Liza (double, Claydol/Xatu/Grumpig/Gardevoir/Lunatone/Solrock; auto won in 14 turns). MIND BADGE, TM45 Calm Mind. Lombre fainted earlier. Next: heal and check quest log.

@@ -13,7 +13,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 2 | 1.3 | 2.0 | 17.3 |
 | NORMAN | 3 | 1 | 2.0 | 2.3 | 3.3 |
 | WINONA | 3 | 1 | 2.0 | -0.3 | 13.3 |
-| TATE_AND_LIZA | 2 | 2 | 1.0 | 2.0 | 11.5 |
+| TATE_AND_LIZA | 3 | 3 | 1.0 | 2.0 | 11.3 |
+| JUAN | 2 | 1 | 1.5 | 2.0 | 19.5 |
 
 ## water-average-0-all54
 
@@ -47,6 +48,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+2 above; before: 8 wild, 40 trainers, 94 min)
   - BLASTOISE:53 GOLDUCK:51 POLIWHIRL:49 DONDOZO:46 PELIPPER:49 AZUMARILL:53
   - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **JUAN, try 1: won** (+3 above; before: 23 wild, 43 trainers, 117 min)
+  - BARBARACLE:57 GOLDUCK:58 POLIWHIRL:55 BLASTOISE:59 PELIPPER:56 AZUMARILL:61
+  - against LANTURN:55 MANTINE:55 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
 
 ## water-average-1-all54
 
@@ -83,6 +87,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 3: won** (+0 above; before: 0 wild, 0 trainers, 5 min)
   - FERALIGATR:45 PELIPPER:42 GOLDUCK:41 WUGTRIO:39 LOMBRE:42 POLIWHIRL:41
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+2 above; before: 11 wild, 44 trainers, 125 min)
+  - FERALIGATR:53 PELIPPER:49 GOLDUCK:48 WUGTRIO:46 POLIWHIRL:48 LOMBRE:48
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
 
 ## water-average-2-all54
 
@@ -116,3 +123,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+2 above; before: 15 wild, 43 trainers, 109 min)
   - SWAMPERT:53 PELIPPER:49 GRENINJA:47 POLIWHIRL:49 MASQUERAIN:50 SEISMITOAD:50
   - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **JUAN, try 1: lost** (+0 above; before: 16 wild, 32 trainers, 107 min)
+  - MASQUERAIN:57 PELIPPER:55 SWAMPERT:58 POLIWHIRL:54 SEISMITOAD:56 GRENINJA:52
+  - against LANTURN:55 MANTINE:55 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **JUAN, try 2: won** (+1 above; before: 0 wild, 0 trainers, 1 min)
+  - MASQUERAIN:58 PELIPPER:55 SWAMPERT:59 POLIWHIRL:54 SEISMITOAD:57 GRENINJA:53
+  - against LANTURN:55 MANTINE:55 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
