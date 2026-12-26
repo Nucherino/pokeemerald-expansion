@@ -17,9 +17,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | JUAN | 3 | 1 | 1.7 | 2.3 | 23.7 |
 | JUAN rematch | 1 | 1 | 1.0 | 10.0 | 29.0 |
 | ROXANNE rematch | 3 | 3 | 1.0 | 8.7 | 0.3 |
+| WATTSON rematch | 3 | 1 | 1.5 | 8.0 | 4.5 |
 | FLANNERY rematch | 2 | 2 | 1.0 | 7.5 | 8.0 |
 | BRAWLY rematch | 2 | 2 | 1.0 | 8.0 | 0.0 |
-| WATTSON rematch | 2 | 1 | 1.5 | 8.0 | 4.5 |
 | SIDNEY | 2 | 1 | 1.5 | 5.5 | 13.5 |
 | PHOEBE | 2 | 2 | 1.0 | 5.5 | 0.0 |
 | GLACIA | 2 | 2 | 1.0 | 4.5 | 0.0 |
@@ -73,6 +73,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE rematch, try 1: won** (+10 above; before: 1 wild, 1 trainers, 8 min)
   - SEISMITOAD:63 GOLDUCK:64 PELIPPER:64 AZUMARILL:64 SUICUNE:57 BLASTOISE:68
   - against CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **WATTSON rematch, try 1: lost** (+10 above; before: 7 wild, 0 trainers, 31 min)
+  - SEISMITOAD:63 GOLDUCK:64 PELIPPER:64 AZUMARILL:64 SUICUNE:57 BLASTOISE:68
+  - against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
 
 ## water-average-1-r3x54
 

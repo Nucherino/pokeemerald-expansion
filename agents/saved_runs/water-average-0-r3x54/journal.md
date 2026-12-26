@@ -105,3 +105,4 @@
 - [11:30, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
 - [11:39, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: SEISMITOAD:63 GOLDUCK:64 PELIPPER:64 AZUMARILL:64 SUICUNE:57 BLASTOISE:68. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
 - [11:43, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [11:51, 8 badges, RusturfTunnel] Took over the run at Rusturf Tunnel, 8 badges, Victory Road gate needs 4 leader rematches (2 of 4 done: Brawly, Wattson, Flannery, Norman, Winona, Tate, Liza remain). Team: Seismitoad 63, Goldduck 64, Pelipper 64, Azumarill 64, Suicune 57, Blastoise 68. Plan: finish rematches, then Victory Road and Elite Four.
