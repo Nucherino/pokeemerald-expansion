@@ -1,0 +1,2 @@
+- [1:53, 1 badges, RustboroCity_PokemonCenter_1F] Where do wild Fire-type Pokémon (Vulpix, Growlithe, Slugma, Numel, Ponyta) live in early Hoenn for a monotype Fire run? Route 104 and 116 gave only Vulpix once.
+- [8:54, 7 badges, Route120] How do I reach the Scorched Slab door on Route 120 (the Sky Pillar trial)? The door at Route120 (19,23) is across water north of a wall, and the walk planner says it is going round in a loop.

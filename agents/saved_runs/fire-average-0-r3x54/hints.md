@@ -1,0 +1,2 @@
+- [0:46, 1 badges, RustboroCity_PokemonCenter_1F] Next says 'There is trouble in RUSTBORO CITY. Walk by ROXANNE's GYM before you set off for DEWFORD TOWN.' I am healed in the Rustboro Pokemon Center; where is the trouble and who causes it?
+- [9:29, 8 badges, RustboroCity_PokemonCenter_1F] Where are the next legendary Pokémon (storm cave, Route 111 desert ruins, Route 105 island cave, Route 120 ancient tomb, Route 134 sealed ruins) and which one should I go for first?
