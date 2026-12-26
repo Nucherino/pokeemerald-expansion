@@ -21,11 +21,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON rematch | 2 | 2 | 1.0 | 7.0 | 7.0 |
 | FLANNERY rematch | 2 | 2 | 1.0 | 8.0 | 0.0 |
 | NORMAN rematch | 2 | 2 | 1.0 | 8.5 | 0.5 |
-| SIDNEY | 1 | 1 | 1.0 | 3.0 | 9.0 |
-| PHOEBE | 1 | 1 | 1.0 | 3.0 | 0.0 |
-| GLACIA | 1 | 1 | 1.0 | 1.0 | 0.0 |
-| DRAKE | 1 | 1 | 1.0 | 1.0 | 0.0 |
-| WALLACE | 1 | 1 | 1.0 | 6.0 | 0.0 |
+| SIDNEY | 2 | 2 | 1.0 | 3.0 | 8.5 |
+| PHOEBE | 2 | 2 | 1.0 | 3.0 | 0.0 |
+| GLACIA | 2 | 2 | 1.0 | 1.0 | 0.0 |
+| DRAKE | 2 | 2 | 1.0 | 1.0 | 0.0 |
+| WALLACE | 2 | 2 | 1.0 | 6.0 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 7.0 | 6.0 |
 | TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 9.0 | 1.0 |
 
@@ -205,3 +205,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA rematch, try 1: won** (+9 above; before: 1 wild, 1 trainers, 12 min)
   - BEARTIC:63 BEARTIC:64 VANILLUXE:59 GLACEON:64 WALREIN:67 BEARTIC:62
   - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **SIDNEY, try 1: won** (+3 above; before: 8 wild, 15 trainers, 43 min)
+  - BEARTIC:66 BEARTIC:69 VANILLUXE:64 WALREIN:71 GLACEON:69 BEARTIC:67
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - BEARTIC:67 BEARTIC:70 VANILLUXE:65 WALREIN:72 GLACEON:69 BEARTIC:67
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - BEARTIC:67 BEARTIC:70 VANILLUXE:65 WALREIN:72 GLACEON:70 BEARTIC:68
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - BEARTIC:68 BEARTIC:71 VANILLUXE:66 WALREIN:73 GLACEON:71 BEARTIC:69
+  - against SHELGON:67 ALTARIA:67 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **WALLACE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - BEARTIC:69 BEARTIC:72 VANILLUXE:67 WALREIN:74 GLACEON:71 BEARTIC:69
+  - against WAILORD:62 TENTACRUEL:62 LUDICOLO:63 WHISCASH:64 MILOTIC:65 GYARADOS:68

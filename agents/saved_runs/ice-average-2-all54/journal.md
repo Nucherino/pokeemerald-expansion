@@ -107,3 +107,18 @@
 - [11:41, 8 badges, PetalburgCity_PokemonCenter_1F] [11:42, 8 badges, PetalburgCity_Gym] Beat Norman rematch (4/4). State now says Victory Road open: next Ever Grande City, stock revives at league hall mart, then Victory Road and League. Party: Beartic L63/64/62, Vanilluxe L59, Glaceon L64, Walrein L66.
 - [11:52, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: BEARTIC:63 BEARTIC:64 VANILLUXE:59 GLACEON:64 WALREIN:67 BEARTIC:62. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
 - [11:55, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [11:58, 8 badges, Route128] (auto) Caught: CLOYSTER:61. Party: BEARTIC:64 BEARTIC:65 VANILLUXE:60 GLACEON:65 WALREIN:67 BEARTIC:63.
+- [11:59, 8 badges, EverGrandeCity_PokemonCenter_1F] [12:00, 8 badges, EverGrandeCity PokemonCenter] Healed in Ever Grande. Caught CLOYSTER L61 (ICE/WATER, went to PC box1). Party Beartic x3 L63-65, Vanilluxe L60, Glaceon L65, Walrein L67. Next: Victory Road, then League.
+- [12:06, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:33, 8 badges, EverGrandeCity] [12:07] Resumed at VictoryRoad_B1F. Revived Beartic slot 6 with REVIVE. go(Pokemon League) said loop, so walking Victory Road manually. Boulder puzzle may need manual pushes.
+- [12:38, 8 badges, EverGrandeCity_PokemonLeague_1F] [12:45] Beat rival MAY_EVER_GRANDE via go(WALLACE) (walked through Victory Road fine; the Victory Road boulders/rock issue resolved). Healed at League lobby. Bought 8 FULL_RESTORE, 5 REVIVE. Next: League challenge (4 rooms + champion), use go(to=...) or go to Pokemon League.
+- [12:38, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: BEARTIC:66 BEARTIC:69 VANILLUXE:64 WALREIN:71 GLACEON:69 BEARTIC:67. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:42, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:42, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: BEARTIC:67 BEARTIC:70 VANILLUXE:65 WALREIN:72 GLACEON:69 BEARTIC:67. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:46, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:46, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: BEARTIC:67 BEARTIC:70 VANILLUXE:65 WALREIN:72 GLACEON:70 BEARTIC:68. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [12:49, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:50, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: BEARTIC:68 BEARTIC:71 VANILLUXE:66 WALREIN:73 GLACEON:71 BEARTIC:69. Theirs: SHELGON:67 ALTARIA:67 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [12:52, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:52, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: BEARTIC:69 BEARTIC:72 VANILLUXE:67 WALREIN:74 GLACEON:71 BEARTIC:69. Theirs: WAILORD:62 TENTACRUEL:62 LUDICOLO:63 WHISCASH:64 MILOTIC:65 GYARADOS:68.
+- [12:59, 8 badges, LittlerootTown_BrendansHouse_2F] Run over: game reached the Champion stage (Wallace's room, Elite Four all beaten on first try with mono-Ice team at L67-74). Victory Road boulders were the main problem earlier (tool removed boulders instead of pushing). Final review filed.
