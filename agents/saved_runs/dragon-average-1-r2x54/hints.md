@@ -1,2 +1,5 @@
 - [6:06, 6 badges, SlateportCity_SternsShipyard_1F] Where is Captain Stern at the Slateport harbor? The quest log says he needs me at the harbor, but I only see a scientist in Stern's Shipyard 1F.
 - [8:08, 7 badges, SootopolisCity] Next says 'The storm is not over. Go back to SOOTOPOLIS CITY' after Rayquaza flew off from Sky Pillar top; I am already in Sootopolis. Who or what do I need to talk to next?
+- [9:32, 8 badges, Route134] Route 134: where is the dark patch in the sea to DIVE (for Seafloor/ruins key)? Desert Ruins door is blocked until dive.
+- [9:40, 8 badges, CaveOfOrigin_1F] Where exactly is the legendary Pokemon in the Cave of Origin (Groudon/Kyogre-type legend) that counts for Victory Road; I am on CaveOfOrigin_B1F at (9,3) and cannot reach B2F.
+- [10:06, 8 badges, Route105] The Island Cave door on Route 105 (north of me, at the rock island) won't let me walk in: moving up from the sand says something blocks it, and A does nothing. What opens it?

@@ -14,7 +14,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 2 | 1.3 | 2.0 | 0.0 |
 | WINONA | 3 | 1 | 1.7 | -1.0 | 19.0 |
 | TATE_AND_LIZA | 3 | 1 | 1.7 | 1.0 | 4.3 |
-| JUAN | 1 | 1 | 1.0 | 2.0 | 9.0 |
+| JUAN | 3 | 1 | 1.5 | 3.0 | 27.0 |
+| JUAN rematch | 1 | 0 | - | - | - |
 
 ## dragon-average-0-r2x54
 
@@ -60,6 +61,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+2 above; before: 5 wild, 32 trainers, 63 min)
   - DRAGONITE:52 HUNTAIL:45 GOODRA:47 NOIVERN:51 CYCLIZAR:49 DRACOVISH:42
   - against CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: lost** (+2 above; before: 12 wild, 40 trainers, 91 min)
+  - DRAGONITE:57 HUNTAIL:52 GOODRA:53 CYCLIZAR:54 GARCHOMP:52 NOIVERN:58
+  - against AZUMARILL:53 LAPRAS:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
 
 ## dragon-average-1-r2x54
 
@@ -129,3 +133,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 2: won** (+0 above; before: 1 wild, 5 trainers, 10 min)
   - HAXORUS:45 NOIVERN:50 CYCLIZAR:50 TURTONATOR:46 GOODRA:48 APPLIN:47
   - against CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: lost** (+2 above; before: 29 wild, 28 trainers, 104 min)
+  - HAXORUS:56 GOODRA:55 CYCLIZAR:57 TURTONATOR:53 APPLIN:56 NOIVERN:58
+  - against AZUMARILL:53 LAPRAS:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **JUAN, try 2: won** (+4 above; before: 16 wild, 1 trainers, 22 min)
+  - GARCHOMP:50 GOODRA:56 TURTONATOR:54 NOIVERN:60 HAXORUS:58 FLYGON:50
+  - against AZUMARILL:53 LAPRAS:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **JUAN rematch, try 1: lost** (+2 above; before: 0 wild, 0 trainers, 1 min)
+  - GARCHOMP:50 GOODRA:56 TURTONATOR:55 NOIVERN:60 HAXORUS:59 FLYGON:50
+  - against AZUMARILL:56 LAPRAS:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
