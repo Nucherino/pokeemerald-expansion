@@ -12,7 +12,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 0 | 2.0 | 3.3 | 15.3 |
 | FLANNERY | 3 | 1 | 1.7 | 2.0 | 22.0 |
 | NORMAN | 3 | 3 | 1.0 | 1.0 | 0.0 |
-| WINONA | 2 | 2 | 1.0 | -1.5 | 4.5 |
+| WINONA | 3 | 3 | 1.0 | -1.7 | 4.7 |
+| TATE_AND_LIZA | 2 | 1 | 1.5 | -2.0 | 5.5 |
 
 ## steel-average-0-r3x54
 
@@ -67,6 +68,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+1 above; before: 0 wild, 5 trainers, 10 min)
   - BRONZONG:34 KLEFKI:36 HONEDGE:34 PAWNIARD:34 FERROSEED:31 KLANG:34
   - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (-2 above; before: 5 wild, 31 trainers, 62 min)
+  - BISHARP:40 KLEFKI:43 DOUBLADE:41 FERROSEED:38 BRONZONG:40 KLINKLANG:40
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (-2 above; before: 4 wild, 39 trainers, 85 min)
+  - KLINKLANG:47 KINGAMBIT:47 KLEFKI:50 FERROTHORN:44 DOUBLADE:47 BRONZONG:47
+  - against CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
 
 ## steel-average-2-r3x54
 
@@ -97,3 +104,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-3 above; before: 6 wild, 33 trainers, 72 min)
   - BRONZONG:37 KLINKLANG:41 BISHARP:39 MAGNETON:42 PERRSERKER:39 LAIRON:37
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: lost** (-3 above; before: 7 wild, 41 trainers, 109 min)
+  - PERRSERKER:47 KLINKLANG:49 KINGAMBIT:45 BRONZONG:43 AGGRON:44 MAGNETON:49
+  - against CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **TATE_AND_LIZA, try 2: won** (-2 above; before: 0 wild, 0 trainers, 2 min)
+  - KINGAMBIT:46 KLINKLANG:49 PERRSERKER:47 BRONZONG:45 AGGRON:46 MAGNETON:50
+  - against CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52

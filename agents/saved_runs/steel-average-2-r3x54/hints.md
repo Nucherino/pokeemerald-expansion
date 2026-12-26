@@ -1,0 +1,1 @@
+- [6:43, 6 badges, SlateportCity] Next step says CAPT. STERN needs me at the harbor in Slateport City, but I can't find him in the shipyard or near the sailor by the sea. Where is he?

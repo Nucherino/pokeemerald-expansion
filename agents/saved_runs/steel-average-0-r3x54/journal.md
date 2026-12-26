@@ -48,3 +48,5 @@
 - [5:53, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:53, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: TINKATON:46 DUGTRIO_ALOLA:43 BISHARP:42 FERROTHORN:40 PERRSERKER:43 SKARMORY:43.
 - [5:54, 6 badges, FortreeCity_Gym] [5:50, 6 badges (Feather from Winona). Team: Tinkaton L46, Dugtrio Alola L43, Bisharp L42, Ferrothorn L40 (evolved), Perrserker L43, Skarmory L43. Got HM02 Fly (May), Devon Scope (Steven, Route120), TM92 Brave Bird. Reviews filed (8/10) and PokéNav UI filed. Next: 7th badge (Mind/Mossdeep?) - check state.
+- [6:35, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:50, 6 badges, LavaridgeTown_PokemonCenter_1F] [6:50, 6 badges, LavaridgeTown_PokemonCenter] Mt Pyre summit: Archie took Red Orb, gave Magma Emblem. Mt Chimney cable car + Jagged Pass done; Magma Hideout Tabitha+Maxie beaten (Maxie fled to volcano). Team: Tinkaton L48, Dugtrio Alola L47, Kingambit L47 (Bisharp evolved), Ferrothorn L44, Skarmory L46, Perrserker L47. Next: Capt. Stern at Slateport harbor (Mossdeep sea).
