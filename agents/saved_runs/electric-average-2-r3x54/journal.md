@@ -82,3 +82,4 @@
 - [10:31, 7 badges, NewMauville_Entrance] (auto) Caught: PINCURCHIN:49. Party: AMPHAROS:60 GALVANTULA:55 MINUN:56 EMOLGA:56 LUXRAY:54 MANECTRIC:53.
 - [10:45, 7 badges, MauvilleCity_PokemonCenter_1F] [run takeover 10:45, NewMauville_Entrance] Taking over at 7 badges. Healing, then Eelektross trial in NewMauville_Inside (Sky Pillar trial 1 of 3).
 - [12:20, 7 badges, Route110] (auto) Caught: DEDENNE:49. Party: AMPHAROS:66 GALVANTULA:59 MINUN:60 EMOLGA:60 LUXRAY:57 MANECTRIC:57.
+- [12:38, 7 badges, MauvilleCity_PokemonCenter_1F] [run takeover 12:38, MauvilleCity PokeCenter] Took over at 7 badges. Healing, then Eelektross trial in NewMauville_Inside (Sky Pillar trial 1 of 3). Party: Ampharos66, Galvantula59, Minun60, Emolga60, Luxray58, Manectric57.
