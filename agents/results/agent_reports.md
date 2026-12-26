@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 06:21
+# Agent reports, Dec 26 06:36
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -9,28 +9,30 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (2)
 
-### poison-average-0-r2x54 (5 badges, playing)
+### poison-average-0-r2x54 (6 badges, playing)
 - **3:39 PetalburgCity_PokemonCenter_1F**: Norman's gym is a hard wall for an all-poison team: Normal types take neutral damage from Poison, and Slaking L34 (very high HP, Truant) plus Kecleon and Delcatty outlasted Grafaiai, Arbok x2, Nidorina and Venomoth in a 28-turn auto loss. The team has few attacks that hit Normal hard (only Fighting: Double Kick, Poison-type moves are neutral); the gym gives no hint that a poison team needs more levels or a fighting move (TM for Focus Blast or Brick Break would help). Consider a TM or item shop option for Fighting coverage near Petalburg.
 
-### poison-average-1-r2x54 (5 badges, playing)
+### poison-average-1-r2x54 (6 badges, playing)
 - **2:10 SlateportCity_Mart**: Route 110 rival fight: Alakazam L17 (Psychic) outclasses our poison team; Poison-type moves are neutral vs Psychic and Psybeam hits super effectively on the Poison types. Only Bite (Arbok) is a good answer, and the team had no way to cover it once Arbok fainted. Earlier in the Route 110 fight the auto play left Nidorina low and no Potion-healing turn saved it.
 
 ## Ideas (0)
 
-## Reviews (15)
+## Reviews (17)
 
-### poison-average-0-r2x54 (5 badges, playing)
+### poison-average-0-r2x54 (6 badges, playing)
 - **0:47 RustboroCity_Gym**: 6/10. The first gym went smoothly: Ivysaur (grass/poison) swept Roxanne's Geodude, Amaura and Nosepass in three hits each, and the Stone Badge came with TM06. The stretch dragged in between: wild fights on Route 104 chipped my team down fast, so I walked back to the Rustboro Pokémon Center every few battles to heal, and the Bulbasaur-to-Ivysaur evolution was the only real payoff of the grind. The team felt powerful once a grass move was in play, but a poison-only team is thin against Rock and Ground, and my Ekans and Nidoran never got used in the gym.
 - **1:37 DewfordTown_Gym**: 8/10. Poison-only team is fun and the Gym leaders have clear type reasons to fight; Brawly was beatable once the team had HP and levels. The Route 104 training loop is slow and Ivysaur's HP drops fast in wild fights, so a heal every few battles feels tedious. The story beats (Devon parts, Briney boat) keep the pace moving, and the Exp. Share spreads XP across the team nicely.
 - **2:11 MauvilleCity_Gym**: 8/10 so far. The monotype poison hook is fun: Ivysaur, the evolved Arbok and Nidorina carry the wins, and Wattson's Chinchou/Manectric team felt like a real test without being cruel. Route 110 and Mauville were a good stretch of trainers and rivals. Downsides: the gym's trainers are a long gauntlet before the leader, so one Pokémon usually goes down before Wattson and healing trips are long. Stern's delivery was confusing: the log says he is upstairs at the Oceanic Museum, but the parts were taken on the museum's 2F with no Stern visible.
 - **3:29 LavaridgeTown_Gym_1F**: 8/10. The poison-only theme gives a real identity: Ekans, Arbok, Nidorina, Venonat and Grimer-line picks feel distinct, and evolutions (Ivysaur to Venusaur, Venonat to Venomoth) are rewarding. Gym trainers in Lavaridge chip hard though: the team was at 10/105 before Flannery, so healing mid-gym was needed. Maxie's team and Flannery's fire types were handled by the big Arbok and Venomoth without a fight being close, but poison is weak against fire/ground leaders so the strategy relies on grass and bug coverage. Team felt powerful enough; the auto battles were effective, and the story beats (Magma, Steven's letter, Devon goods) kept the route varied.
 - **4:24 PetalburgCity_WallysHouse**: 8/10: a committed poison-only gimmick that stays fun from Rustboro through Lavaridge to Petalburg, with gyms paced steadily. Norman's Slaking (Truant, L34) was a real wall at L33 and a fair fight at L38-39 after training on Route 104, so the curve asks for grinding but doesn't feel cheap. An all-Normal gym with no Fighting or Ground answer makes the team lean on levels, which felt like a grind. Winning with the team felt good, and the Dad scene with the TM Facade reward was a nice touch.
+- **5:23 FortreeCity_Gym**: 8/10. Winona's Gym felt fair: the trainers before her (Skarmory, Dodrio, Swellow) drained the team, so a heal before the leader mattered, and the Pokémon Center in town made that cheap. Steven's Devon Scope errand was a nice small moment and the invisible Kecleon reveal worked. The Poison team carries well through Route 120 but offers little against flying and steel: Poison is immune to Steel, so Skarmory forced a switch to Bite. Monotype leans on the team's own coverage, and the lack of Ground and Ice options is felt here. Overall the story steps are clear and the Pokémon Center loop keeps the pace.
 
-### poison-average-1-r2x54 (5 badges, playing)
+### poison-average-1-r2x54 (6 badges, playing)
 - **1:11 RustboroCity_Gym**: 8/10 so far. The early game is fun with a monotype team and evolutions are a nice reward. Roxanne was easy with auto, but Poison's type disadvantage against rock makes the gym feel like it's about the team's levels, not strategy. Wild levels on Route 104 dropped below the team's, so grinding there became pointless quickly.
 - **1:51 DewfordTown_Gym**: 8/10 — Brawly's gym was fun and the trainer gauntlet before him gave a decent XP boost. Poison monotype makes the early game a bit of a grind: Route 104 wild encounters keep giving Ekans and our Poison Sting is useless against poison, so we lean on Bite and Venoshock. The team felt strong enough against Brawly, but Abra's Psychic on Route 104 showed how fragile we are vs Psychic and Ground. Overall solid pacing.
 - **4:09 LavaridgeTown_Gym_1F**: 8/10. Since Oldale, the Poison-only team has been fun to build: Arbok, Scolipede, Venomoth and Dustox look distinct and gain real movepools from TMs like Dig, Venoshock and Sludge Bomb. Flannery's fire team was the first real wall: Torkoal's sun-boosted Lava Plume and Slugma's Ancient Power crush bug/poison types, so I lost twice before winning on try 3 with some luck. Dragging parts were the long grinding on Fiery Path to level 35 before a retry, and Poison having no super-effective hits on Fire made me rely on Dig. Still, the Heat Badge reward (Overheat TM, Strength outside battle) felt good, and the Exp Share kept the bench levelled.
 - **4:20 PetalburgCity_WallysHouse**: 8/10. Norman's gym was a fair step up: a Delcatty/Loudred/Kecleon/Linoone/Slaking team that wore my team down over 18 turns, so I felt the bosses are strong but beatable with levelled poison types and Facade/Take Down. The gym trainers on the way (Swellow, Wigglytuff, Zangoose) were a nice warm-up. Less fun: the auto-learn swapped out Double Kick and Rock Tomb without asking, so I lost moves I had chosen. The Balance Badge scene with Wally's dad and the free Surf HM was a pleasant moment and the Vs. Seeker reward is a good touch.
+- **5:50 FortreeCity_Gym**: 8/10. Winona's flying team was the first real wall: every one of her six is Flying, so Ground moves (Earthquake, Dig) do nothing and only the TM shop-free options (Rock Tomb, Sludge Bomb, Poison Jab, Air Slash) matter. Relearning moves with TMs made the fight winnable and felt like real team building, but Volt Switch and Overheat are unlearnable by every Poison type we own, so the sweeping answers to Flying types are missing from the monotype pool. Our team (Arbok, Venomoth, Nidorino, Scolipede) felt powerful at level 41-45 against bosses at 40-45, and the Badge reward of TM92 Brave Bird is welcome but Flying-type, not poison. The Gym was a pleasant double-battle gauntlet, though Winona healing Jumpluff with Hyper Potion each turn made the first fight drag.
 
 ### poison-average-2-r2x54 (6 badges, playing)
 - **0:50 RustboroCity_Gym**: 6/10. The first stretch with a poison monotype is fun in bursts: catching Nidoran F and Ekans on the routes gives a team that feels like it belongs together, and Roxanne's gym was a satisfying win. But the Poison type is thin against rock and ground early, so the fight ran on Potions (I used three in one battle) with Mareanie at 5-13 HP against Nosepass, and Poison Sting and Wrap did almost nothing. The team felt underpowered against Roxanne: only Mareanie was still standing and it needed healing mid-fight. The Exp Share helped the team level evenly, which made it easier to keep going.
@@ -40,28 +42,30 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:15 PetalburgCity_WallysHouse**: 8/10 Five badges in, and the all-poison team has held up well by leaning on grinding to about L34-36 before each gym. Flannery and Norman both felt beatable with the team at level, though Norman's Slaking and Kecleon took a while to chew through. Walking into the gym and losing a Golbat and Foongus to the trainers on the way in was a bit of a grind, but the Pokémon Centers are well placed. Surf via Norman's gift is a nice touch and the Wally's-father scene reads warmly. Biggest frustration so far is how much the monotype restriction makes you train for grinding rather than strategy, which is fine but slow.
 - **4:55 FortreeCity_PokemonCenter_1F**: 8/10. Monotype poison makes a distinct run: Arbok, Nidorina and Crobat carry the team well, and gym leaders like Winona (flying, with Jumpluff, Swellow, Pelipper) are a real test. Toxicroak keeps fainting to flying attacks, so the poison-only team needs more back-up in the middle of the run. Trainer fights on the road to gyms feel like a fair grind.
 
-## Screens and menus (9)
+## Screens and menus (10)
 
-### poison-average-0-r2x54 (5 badges, playing)
+### poison-average-0-r2x54 (6 badges, playing)
 - **0:47 RustboroCity_Gym**: START menu: the list is plain text (POKéDEX, POKéMON, BAG, Aaa, SAVE, OPTION) with no icons, and the trainer card entry is labelled with the player's name ("Aaa") so it is hard to tell what it opens. The cursor also rests on SAVE when the menu opens, so a stray A press saves by accident. Change: label the card entry "TRAINER" or "CARD", add small icons for each entry, and open on POKéMON or the last entry used.
 - **1:37 DewfordTown_Gym**: The battle menu shows only move names and PP with no type colour or effectiveness hint, so checking Super Effective matchups means leaving the battle. A small type icon next to each move in the fight menu would be clearer.
 - **3:30 LavaridgeTown_PokemonCenter_1F**: Bag screen: the pocket is shown only as a row of small unlabelled icons at the top (bag, ball, berry, key-item, TM shapes), so you must press LEFT/RIGHT and guess which pocket you are in; the pocket name is only shown in the title when it changes. Also the START menu puts OPTION at the bottom and the cursor starts there or keeps the last place, so a quick A press opened Options by accident. Change: label each pocket with its name under the icon row (ITEMS, POKé BALLS, TMs & HMs, KEY ITEMS) and put the cursor on the first entry (BAG/POKéMON) by default so the menu is predictable.
 
-### poison-average-1-r2x54 (5 badges, playing)
+### poison-average-1-r2x54 (6 badges, playing)
 - **1:11 RustboroCity_Gym**: The Pokémon Center heal/save and the state screen are fine; the only hunt is for training: 'train' stops with 'No wild Pokémon showed' when standing outside grass, which is easy to miss. Consider showing the Route's wild level range in the menu.
 - **1:51 DewfordTown_Gym**: The Dewford Mart is not reachable by `go` ("needs a field move"), and nothing on the map says which shop is the Mart; the Poke Mart door should be easy to find. Also the Poke Center PC shows only "Others: none" with no hint how to get the aide's trades. Consider labelling shop doors on the map.
 - **4:10 LavaridgeTown_Gym_1F**: Start menu: the trainer card entry is labelled with the player's name ("Aaa") instead of "CARD" or "TRAINER", so it is easy to miss; the cursor also reopens on the last item used, so a quick press lands on OPTION or SAVE by accident (I got a save prompt and the options list while looking for the card). Change: label it "TRAINER CARD" and name the save item "SAVE GAME"; keep the cursor on the top entry, or show a short description line for the highlighted item.
+- **5:50 FortreeCity_Gym**: The move-replacement screen (when a learned move wants a slot): it only says 'press A on the move to forget, DOWN moves the cursor, B keeps the old four', with no on-screen list of the new move or the four current ones shown clearly, and B silently declines with 'did not learn'. It would be clearer to show the four moves with their power and type and the new move highlighted, with a 'Keep old moves' option labelled on the screen.
 
 ### poison-average-2-r2x54 (6 badges, playing)
 - **0:50 RustboroCity_Gym**: Bag screen: the pocket tabs across the top (Items, Poké Balls, TMs & HMs, Berries, Key Items) are only small icons with the pocket name shown in the header, so you can't tell which tab is which without cycling through them. The item list itself is clear and readable with the description box, which is good. A change: label the active pocket more prominently or show all pocket names as text tabs.
 - **1:25 DewfordTown_Gym**: The `state` summary lists moves as NAME/TYPE/POWER/PP with no sign of which move is best vs which foe; a short effectiveness hint or a clearer label of "Items" vs "Key Items" would help. Nothing critical, just small clarity.
 - **3:58 LavaridgeTown_Gym_1F**: Quest log (START, then SELECT): every entry keeps a "NEW" tag and the header reads "Open 7 / Done 0" even after I have earned badges, so it is unclear which quests are actually new or finished. The list is also cramped, with only five rows visible and a scrollbar hidden at the edge. Change: clear the NEW tag once an entry has been read, show finished quests with a check mark, and show the remaining count as a plain line like "Quests left: 7".
 
-## Lost, and asked for help (2)
+## Lost, and asked for help (3)
 
-### poison-average-0-r2x54 (5 badges, playing)
+### poison-average-0-r2x54 (6 badges, playing)
 - **1:03 Route116**: After Team Aqua stole Devon's goods on Route 116, I cannot find the thief to chase: where exactly does the story send me next on Route 116?
 
 ### poison-average-2-r2x54 (6 badges, playing)
 - **3:59 PetalburgCity_Gym**: Petalburg Gym: NORMAN is not reachable on foot from the Gym entrance; the quest says 'Your father's GYM is in PETALBURG'. Unclear what story step opens the road to Norman.
+- **6:43 Route124**: Team Aqua's boss fled to a cave under the sea after Slateport; the quest says to surf to its cave from Lilycove, but I can't find the cave entrance on Route 124 (only a Dive spot, which needs Badge 7).
 
