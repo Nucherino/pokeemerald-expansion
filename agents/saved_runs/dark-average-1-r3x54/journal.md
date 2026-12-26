@@ -41,3 +41,10 @@
 - [4:44, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [4:44, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LIEPARD:30 MURKROW:31 MIGHTYENA:31 ZOROARK:32 THIEVUL:32 SABLEYE:27.
 - [4:45, 4 badges, LavaridgeTown_PokemonCenter_1F] [4:45, 4 badges, LavaridgeTown] Beat Flannery (Heat Badge), got TM99 Overheat and Go-Goggles. Team: Thievul L32, Zoroark L32, Mightyena L31, Liepard L30, Murkrow L31, Sableye L27. Bombirdier L25 in PC box. Next: Norman's gym (Petalburg) or story (Rusturf Tunnel / Route 116 Drapion, Team Aqua etc). Check state Next.
+- [4:45, 4 badges, LavaridgeTown_PokemonCenter_1F] Took over run at 4:45, 4 badges, Lavaridge PokeCenter. Team: Thievul 32, Zoroark 32, Mightyena 31, Murkrow 31, Liepard 30, Sableye 27. Heading to Norman's gym in Petalburg for badge 5.
+- [5:25, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MIGHTYENA:33 MURKROW:33 SABLEYE:30 ZOROARK:34 LIEPARD:31 THIEVUL:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [5:29, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [5:29, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MIGHTYENA:33 MURKROW:34 SABLEYE:31 ZOROARK:35 LIEPARD:32 THIEVUL:34.
+- [5:30, 5 badges, PetalburgCity_WallysHouse] 5 badges now (Balance from Norman, 5:30). Team: Mightyena 33, Murkrow 34, Sableye 31, Zoroark 35, Liepard 32, Thievul 34. Got Surf, Strength, Facade TM, Vs Seeker. Next: story (Team Aqua at Weather Institute Route 119), then Wally's Route 119 / rest of the League path. Heal before each boss.
+- [6:54, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LIEPARD:39 MURKROW:41 SABLEYE:38 ZOROARK:42 MIGHTYENA:38 THIEVUL:43. Theirs: DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44.
+- [6:58, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44. Party: LIEPARD:39 MURKROW:42 SABLEYE:39 ZOROARK:43 MIGHTYENA:39 THIEVUL:43.

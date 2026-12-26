@@ -11,7 +11,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | BRAWLY | 3 | 1 | 2.0 | 4.0 | 29.3 |
 | WATTSON | 3 | 3 | 1.0 | 2.7 | 10.7 |
 | FLANNERY | 3 | 2 | 1.7 | 0.0 | 9.0 |
-| NORMAN | 2 | 1 | 2.0 | 0.5 | 0.0 |
+| NORMAN | 3 | 2 | 1.7 | 0.3 | 0.0 |
+| WINONA | 3 | 1 | 1.0 | -4.0 | 3.0 |
 
 ## dark-average-0-r3x54
 
@@ -42,6 +43,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 3: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
   - THIEVUL:35 LIEPARD:34 MIGHTYENA:34 HOUNDOOM:33 THIEVUL:34 RATTATA_ALOLA:34
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: lost** (-1 above; before: 4 wild, 35 trainers, 70 min)
+  - MIGHTYENA:38 LIEPARD:40 THIEVUL:39 HOUNDOOM:38 RATTATA_ALOLA:40 THIEVUL:43
+  - against DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **WINONA, try 2: lost** (+0 above; before: 0 wild, 0 trainers, 2 min)
+  - THIEVUL:44 LIEPARD:41 THIEVUL:40 HOUNDOOM:38 RATTATA_ALOLA:40 MIGHTYENA:38
+  - against DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
 
 ## dark-average-1-r3x54
 
@@ -60,6 +67,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (-1 above; before: 3 wild, 34 trainers, 59 min)
   - LIEPARD:30 MURKROW:31 MIGHTYENA:30 ZOROARK:32 THIEVUL:32 SABLEYE:26
   - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+0 above; before: 0 wild, 20 trainers, 41 min)
+  - MIGHTYENA:33 MURKROW:33 SABLEYE:30 ZOROARK:34 LIEPARD:31 THIEVUL:34
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: lost** (-1 above; before: 3 wild, 56 trainers, 84 min)
+  - LIEPARD:39 MURKROW:41 SABLEYE:38 ZOROARK:42 MIGHTYENA:38 THIEVUL:43
+  - against DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
 
 ## dark-average-2-r3x54
 
@@ -87,3 +100,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+0 above; before: 0 wild, 2 trainers, 8 min)
   - MABOSSTIFF:30 SCRAGGY:32 THIEVUL:34 MIGHTYENA:33 MIGHTYENA:33 MORPEKO_FULL_BELLY:33
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-4 above; before: 3 wild, 31 trainers, 60 min)
+  - MABOSSTIFF:39 MIGHTYENA:40 THIEVUL:40 MORPEKO_FULL_BELLY:39 SCRAFTY:39 MIGHTYENA:39
+  - against DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44

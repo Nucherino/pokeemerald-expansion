@@ -40,3 +40,18 @@
 - [3:43, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:43, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: MORPEKO_FULL_BELLY:33 SCRAGGY:32 THIEVUL:33 MIGHTYENA:33 MIGHTYENA:33 MASCHIFF:29.
 - [3:43, 4 badges, LavaridgeTown_Gym_1F] [3:50, 4 badges, LavaridgeTown_Gym_1F] Badge 4 (Heat) won from Flannery. Torkoal Overheat in sun is brutal; Camerupt Lava Plume too. Scraggy lost Rock Tomb to Brick Break during training (no choice shown). Team now: Mightyena x2, Thievul, Morpeko, Maschiff, Scraggy. Next: Rustboro/Dewford route with Badge 5 target; get more Dark-type catches (Murkrow fainted before a ball could be thrown).
+- [3:45, 4 badges, PetalburgCity_Mart] [3:46, 4 badges, PetalburgCity_Mart] Took over the run. Team: Morpeko L33, Scraggy L32, Thievul L33, Mightyena L33 x2, Maschiff L29. Next goal: Petalburg Gym (Norman, Normal-type).
+- [3:51, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MABOSSTIFF:30 SCRAGGY:32 THIEVUL:34 MIGHTYENA:33 MIGHTYENA:33 MORPEKO_FULL_BELLY:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:54, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:54, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MABOSSTIFF:30 SCRAGGY:34 THIEVUL:35 MIGHTYENA:34 MIGHTYENA:34 MORPEKO_FULL_BELLY:34.
+- [3:55, 5 badges, PetalburgCity_WallysHouse] [Badge 5 Balance, Petalburg] Norman beaten (auto). Got HM03 Surf, Vs Seeker. Maschiff evolved to Mabosstiff. Next: Rustboro? No - check Next in state; likely Route 104 / Dewford / Mt Pyre, Surf now usable.
+- [4:07, 5 badges, Route119] [Route119] Accidentally KO'd a wild Qwilfish-Hisui (Dark/Poison, my type) by using repeat fight; lesson: use catch right after weakening, not fight repeats. Next: Team Aqua at Weather Institute Route 119.
+- [4:55, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: MABOSSTIFF:39 MIGHTYENA:40 THIEVUL:40 MORPEKO_FULL_BELLY:39 SCRAFTY:39 MIGHTYENA:39. Theirs: DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44.
+- [5:00, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:00, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: MABOSSTIFF:39 MIGHTYENA:41 THIEVUL:40 MORPEKO_FULL_BELLY:40 SCRAFTY:40 MIGHTYENA:40.
+- [5:01, 6 badges, FortreeCity_PokemonCenter_1F] [6 badges, Feather, Fortree] Won Balance (Norman) and Feather (Winona). Got Surf, Fly, Brave Bird TM92, Devon Scope. Scraggy -> Scrafty. Party L36-41. Next: Mt Pyre summit (Route 122) to get to Mossdeep; Mightyena/Thievul/Scrafty/Mabosstiff/Morpeko.
+- [5:22, 6 badges, Route122] (auto) Caught: QWILFISH_HISUI:39. Party: SCRAFTY:42 MIGHTYENA:43 THIEVUL:42 MORPEKO_FULL_BELLY:41 MIGHTYENA:42 MABOSSTIFF:42.
+- [5:28, 6 badges, JaggedPass] (auto) Caught: MALAMAR:39. Party: MABOSSTIFF:42 MIGHTYENA:43 THIEVUL:43 MORPEKO_FULL_BELLY:42 MIGHTYENA:42 SCRAFTY:42.
+- [5:28, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:33, 6 badges, MagmaHideout_2F_1R] (auto) Caught: MUK_ALOLA:39. Party: MABOSSTIFF:43 MIGHTYENA:43 THIEVUL:43 MORPEKO_FULL_BELLY:42 MIGHTYENA:42 SCRAFTY:43.
+- [6:02, 6 badges, LilycoveCity_PokemonCenter_1F] [6:02, 6 badges, LilycoveCity] Magma Hideout (Maxie) beaten via auto (lost 4 mons, healed). Aqua Hideout cove beaten through Matt (Archie fled to undersea cave, sea beyond Lilycove). Next: Mossdeep gym (7th badge). Party L43-45 Morpeko/Mightyena x2/Thievul/Mabosstiff/Scrafty.
