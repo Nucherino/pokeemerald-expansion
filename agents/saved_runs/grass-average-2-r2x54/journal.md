@@ -113,3 +113,42 @@
 - [12:58, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
 - [13:12, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
 - [13:17, 8 badges, VictoryRoad_B1F] (auto) Caught: SCEPTILE:61. Party: NUZLEAF:65 GLOOM:65 VENUSAUR:65 JUMPLUFF:69 RILLABOOM:67 SERPERIOR:61.
+- [13:20, 8 badges, VictoryRoad_B1F] (auto) Caught: LEAFEON:61. Party: SERPERIOR:61 GLOOM:65 VENUSAUR:65 JUMPLUFF:70 RILLABOOM:67 NUZLEAF:65.
+- [13:22, 8 badges, VictoryRoad_1F] (auto) Caught: DECIDUEYE_HISUI:61. Party: SERPERIOR:61 GLOOM:65 VENUSAUR:65 JUMPLUFF:70 RILLABOOM:67 NUZLEAF:65.
+- [13:23, 8 badges, EverGrandeCity_PokemonCenter_1F] [EverGrandeCity PC] Crossed Victory Road, healed. Caught Leafeon (in party, replaced Nuzleaf in PC) and Decidueye Hisui (PC). Party: Serperior61 Gloom65 Venusaur65 Jumpluff70 Rillaboom67 Leafeon61. Next: Elite Four via Pokemon League hall (stock REVIVES/Full Restores first).
+- [13:52, 8 badges, EverGrandeCity_PokemonLeague_1F] [EverGrandeCity_PokemonLeague_1F 13:52] Beat May rival and Victory Road; healed. Bought 6 FULL_RESTORE, 4 REVIVE, 4 MAX_POTION at League shop. Team: Jumpluff72 Gloom67 Venusaur67 Serperior63 Leafeon63 Rillaboom70 (Nuzleaf and Decidueye Hisui in PC). Next: Elite Four behind the door.
+- [13:53, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: JUMPLUFF:72 GLOOM:67 VENUSAUR:67 SERPERIOR:63 LEAFEON:63 RILLABOOM:70. Theirs: MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [13:57, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:58, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: JUMPLUFF:73 GLOOM:67 VENUSAUR:67 SERPERIOR:63 LEAFEON:64 RILLABOOM:70. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [14:03, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to PHOEBE: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69. Party: JUMPLUFF:73 GLOOM:68 VENUSAUR:68 SERPERIOR:64 LEAFEON:64 RILLABOOM:70.
+- [14:04, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: RILLABOOM:70 GLOOM:68 VENUSAUR:68 SERPERIOR:64 JUMPLUFF:73 LEAFEON:64. Theirs: MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [14:07, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to SIDNEY: MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68. Party: RILLABOOM:70 GLOOM:68 VENUSAUR:68 SERPERIOR:64 JUMPLUFF:73 LEAFEON:64.
+- [14:08, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 2. Party: RILLABOOM:70 GLOOM:68 VENUSAUR:68 SERPERIOR:64 JUMPLUFF:73 LEAFEON:64. Theirs: MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [14:13, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [14:13, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: RILLABOOM:71 GLOOM:68 VENUSAUR:68 SERPERIOR:64 JUMPLUFF:73 LEAFEON:65. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [14:14, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: RILLABOOM:71 GLOOM:68 VENUSAUR:68 SERPERIOR:64 JUMPLUFF:73 LEAFEON:65. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [14:19, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to PHOEBE: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69. Party: RILLABOOM:71 GLOOM:68 VENUSAUR:68 SERPERIOR:64 JUMPLUFF:74 LEAFEON:66.
+- [14:20, 8 badges, EverGrandeCity_PokemonLeague_1F] [14:25] Lost to Phoebe twice (Banette Mega + Dusknoir + Mismagius wreck grass team; confusion from Dusclops/Shadow Punch). Note: Phantom Force (TM88) not learnable by any party member. Bought 10 Full Restore, 4 Full Heal. Plan: retry Sidney->Phoebe with Rillaboom lead, switch and heal at ~50%.
+- [14:20, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 2. Party: RILLABOOM:71 GLOOM:68 VENUSAUR:68 SERPERIOR:64 JUMPLUFF:74 LEAFEON:66. Theirs: MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [14:25, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to SIDNEY: MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68. Party: RILLABOOM:71 GLOOM:69 VENUSAUR:68 SERPERIOR:65 JUMPLUFF:74 LEAFEON:66.
+- [14:26, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 3. Party: RILLABOOM:71 GLOOM:69 VENUSAUR:68 SERPERIOR:65 JUMPLUFF:74 LEAFEON:66. Theirs: MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [14:26, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 3. Party: RILLABOOM:71 GLOOM:69 VENUSAUR:68 SERPERIOR:65 JUMPLUFF:74 LEAFEON:66. Theirs: MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [14:30, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [14:30, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 3. Party: RILLABOOM:71 GLOOM:69 VENUSAUR:69 SERPERIOR:65 JUMPLUFF:75 LEAFEON:67. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [14:35, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [14:35, 8 badges, EverGrandeCity_PhoebesRoom] Beat PHOEBE (after Sidney, try 3). Key: Gloom Moonblast vs Drifblim/Sableye; Dusknoir Ice Punch 4x on Jumpluff (flying+grass) — keep Jumpluff away from Dusknoir. Full Restore cures burn. Next: Glacia, Drake, Champion.
+- [14:35, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: RILLABOOM:72 GLOOM:69 VENUSAUR:69 SERPERIOR:65 JUMPLUFF:75 LEAFEON:67. Theirs: BEARTIC:61 DELIBIRD:61 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
+- [14:38, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [14:39, 8 badges, EverGrandeCity_GlaciasRoom] [Elite Four] Beat GLACIA via auto (Rillaboom 72 carried, team healed between rooms). Next: DRAKE, then Champion Wallace.
+- [14:39, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: RILLABOOM:72 GLOOM:70 VENUSAUR:70 SERPERIOR:66 JUMPLUFF:76 LEAFEON:67. Theirs: SHELGON:64 ALTARIA:64 DRAGONAIR:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69.
+- [14:44, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:64 ALTARIA:64 DRAGONAIR:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69. Party: RILLABOOM:72 GLOOM:70 VENUSAUR:70 SERPERIOR:66 JUMPLUFF:76 LEAFEON:68.
+- [14:46, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 3. Party: RILLABOOM:72 GLOOM:70 VENUSAUR:70 SERPERIOR:66 JUMPLUFF:76 LEAFEON:68. Theirs: MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [14:50, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [14:51, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 3. Party: RILLABOOM:73 GLOOM:71 VENUSAUR:71 SERPERIOR:66 JUMPLUFF:77 LEAFEON:68. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [14:54, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [14:55, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: RILLABOOM:73 GLOOM:72 VENUSAUR:71 SERPERIOR:67 JUMPLUFF:77 LEAFEON:68. Theirs: BEARTIC:61 DELIBIRD:61 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
+- [14:58, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [14:58, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: RILLABOOM:73 GLOOM:72 VENUSAUR:71 SERPERIOR:68 JUMPLUFF:77 LEAFEON:69. Theirs: SHELGON:64 ALTARIA:64 DRAGONAIR:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69.
+- [15:02, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: RILLABOOM:73 GLOOM:72 VENUSAUR:71 SERPERIOR:68 JUMPLUFF:77 LEAFEON:69. Theirs: SHELGON:64 ALTARIA:64 DRAGONAIR:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69.
+- [15:08, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [15:08, 8 badges, EverGrandeCity_DrakesRoom] [Drake beaten, 8 badges, Elite Four 4/4 nearly done] Drake team: Dragonair, Altaria (Dragon Dance x2 then Aerial Ace), Mega Salamence (Dragon Claw ~110-130/turn, faster than most of us). Grass is resisted by Dragon/Flying: use Gloom Moonblast or Rillaboom Boomburst (Normal), Last Resort needs other moves used first. Used many Full Restores + Revives. Next: Champion Wallace.

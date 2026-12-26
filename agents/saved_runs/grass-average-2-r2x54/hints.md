@@ -13,3 +13,4 @@
 - [12:05, 8 badges, MarineCave_End] Which of the three legendary Pokémon remains to face for the Victory Road gate (2 of 3 faced, LEGENDS entry in quest log)?
 - [12:16, 8 badges, Route115] Route 115 drought: where is the cave mouth for the Groudon-like legendary? Door above (21,6) on Route115 does not open.
 - [12:58, 8 badges, MauvilleCity_PokemonCenter_1F] Gym leaders say 'vouches: 4, asks for four' and 'take that to your mentor at the TOTEM DEN, come back tomorrow'; the Next line says go to Victory Road and the League, but I do not know what the TOTEM DEN mentor is or whether vouches are needed to enter the League.
+- [14:08, 8 badges, EverGrandeCity_PokemonLeague_1F] Elite Four Phoebe and Sidney beat my grass team (Gloom, Venusaur, Rillaboom, Jumpluff, Serperior, Leafeon all 64-73); which Grass-type answers to ghost and dark teams should I bring or teach?
