@@ -180,11 +180,11 @@ def check_bag(save: Path) -> None:
     balls = g.save1() + g.bag_at + 4 * (g.pockets["Items"] + g.pockets["Key Items"])
     g.e.write(balls, struct.pack("<4H", number["POKE_BALL"], 12 ^ key, number["MASTER_BALL"], 1 ^ key))
     mine = uncatchable(g, 45)  # MOVE_GROWL: nothing hurts
-    call("catch", "NOT caught, the battle is still on. Balls: 5 thrown, left 7 POKE_BALL.")
-    call("catch", "Balls: 2 thrown, left 5 POKE_BALL.", balls=2)
+    call("catch", "NOT caught, the battle is still on. Balls: 5 thrown, left 7 POKE_BALL.", weaken=False)
+    call("catch", "Balls: 2 thrown, left 5 POKE_BALL.", balls=2, weaken=False)
     g.e.write(mine + g.bm_hp, struct.pack("<H", g.battler(0)["max_hp"] // 4))  # nearly down: one Ball a call
-    call("catch", "Balls: 1 thrown, left 4 POKE_BALL.")
-    call("catch", "Stopped: CYNDAQUIL is at ")
+    call("catch", "Balls: 1 thrown, left 4 POKE_BALL.", weaken=False)
+    call("catch", "Stopped: CYNDAQUIL is at ", weaken=False)
     # A catch whose experience brings a new move to decide on: the Ball is gone, so nothing may say that it was not used.
     reply = tools["battle"](name=run, action="ball MASTER_BALL")
     assert "move" in reply and "Nothing was used" not in reply, reply
@@ -192,7 +192,7 @@ def check_bag(save: Path) -> None:
     # A Ball that fails, then a knock-out: the bag's own "used the ... Ball" was told after the faint (TLS-030).
     meet_wild(tools, g, run)
     uncatchable(g, 45)
-    call("catch", "Balls: 1 thrown, left 2 POKE_BALL.", balls=1)
+    call("catch", "Balls: 1 thrown, left 2 POKE_BALL.", balls=1, weaken=False)
     foe = g.at["gBattleMons"] + g.battle_mon_size
     g.e.write(foe + g.bm_hp, struct.pack("<H", 1))
     g.e.write(foe + g.bm_level, bytes([2]))  # little experience: no level up, no new move to answer
@@ -216,7 +216,7 @@ def check_faint() -> None:
     # The sandstorm takes its last HP at the end of the turn. An attack would not be sure to: a friendly Pokémon may hang on.
     mine = uncatchable(g, 201)  # MOVE_SANDSTORM
     g.e.write(mine + g.bm_hp, struct.pack("<H", 1))
-    call("catch", "DRAGONAIR fainted.\nStopped: send another in, then `catch` again.")
+    call("catch", "DRAGONAIR fainted.\nStopped: send another in, then `catch` again.", weaken=False)
 
     g.e.command(f"loadstate {start}")
     g.e.command("wait 10")
@@ -235,8 +235,8 @@ def check_faint() -> None:
 
 
 def check_weaken() -> None:
-    """`catch` says why it throws at a wild Pokémon it did not weaken, passes a turn with no attack that could knock
-    it out, and says when the weakening hit did; on the cable car's save."""
+    """`catch` says why it can't weaken a wild Pokémon before it throws any Ball (and throws with weaken=False), passes
+    a turn with no attack that could knock it out, and says when the weakening hit did; on the cable car's save."""
     run = "check-weaken"
     tools, call, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
     tools["go"](name=run, to="Route 112", fight=False)
@@ -257,17 +257,19 @@ def check_weaken() -> None:
 
     mine = rig(45)  # MOVE_GROWL
     g.e.write(mine + g.bm_level, bytes([120]))  # 20 levels over it
-    call("catch", "Balls: 1 thrown", balls=1)
-    mine = rig(45)
-    g.e.write(mine + g.bm_level, bytes([120]))
-    call("catch", "\nNot weakened: DRAGONAIR is 12 or more levels over it and might knock it out: send in a weaker one", balls=1)
+    had = dict(g.bag()["Poké Balls"])
+    call("catch", "Balls: 0 thrown, left ")
+    assert dict(g.bag()["Poké Balls"]) == had and g.in_battle(), "a Ball went before the reason was said"
+    call("catch", "Stopped: it can't be weakened, so no Ball was thrown: DRAGONAIR is 12 or more levels over it and might knock it out: send in a weaker one")
+    call("catch", "Balls: 1 thrown", balls=1, weaken=False)
 
     # 4 HP, so that every attack might knock it out, and Dig, faster than yours: the Ball can't reach it the next turn,
     # and the attack that passed that turn knocked it out.
     mine = rig(91, hp=4)
     g.e.write(mine + g.battle_mon_size + g.bm_moves - 6, struct.pack("<H", 999))  # Speed
-    reply = tools["catch"](name=run, balls=2)
-    for part in ("the battle is still on. Balls: 1 thrown", "Not weakened: any attack of DRAGONAIR might knock it out",
+    call("catch", "no Ball was thrown: any attack of DRAGONAIR might knock it out")
+    reply = tools["catch"](name=run, balls=2, weaken=False)
+    for part in ("the battle is still on. Balls: 1 thrown",
                  "Stopped: A Ball can't reach it just now (Dig, Fly and the like), and no attack of yours is safe"):
         assert part in reply, f"wanted {part!r}, got:\n{reply}"
 
@@ -278,7 +280,8 @@ def check_weaken() -> None:
     call("catch", f"DRAGONAIR's {MOVE_NAMES[move]} knocked it out")
     del g.damage
     call("stop", "Stopped")
-    print("ok: catch says why it did not weaken, and when its weakening knocked it out; no knock-out while a Ball can't reach")
+    print("ok: catch says why it can't weaken before any Ball, throws when told, says when its weakening knocked it out; "
+          "no knock-out while a Ball can't reach")
 
 
 def check_lost(save: Path) -> None:
@@ -346,7 +349,7 @@ def check_lost(save: Path) -> None:
     g.e.write(g.save1() + g.bag_at + 4 * (g.pockets["Items"] + g.pockets["Key Items"]), struct.pack("<2H", number, 5 ^ key))
     had = g.money()
     rig(153)
-    reply = tools["catch"](name=run)
+    reply = tools["catch"](name=run, weaken=False)
     said = f"NOT caught, a draw (both last Pokémon fainted): you lost and were taken to a Pokémon Center (-¥{had - g.money()})."
     assert had > g.money() and said in reply and "PokemonCenter_1F" in reply, f"wanted {said!r}, got:\n{reply}"
 
@@ -684,10 +687,12 @@ def check_faults() -> None:
 
 
 def check_routes() -> None:
-    """Seven faults of the route finder, seen in 54 players' games (TLS-037 to 047), on the cable car's save with
+    """Faults of the route finder, seen in players' games (TLS-037 to 047, 053 to 060), on the cable car's save with
     badges, flags and the storm written into memory."""
     from play.common import TRAINER_IDS
+    from play.maps import plan
     from play.travel import find
+    from play.walking import search
     run = "check-routes"
     tools, call, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
 
@@ -725,8 +730,10 @@ def check_routes() -> None:
 
     # Who `go` means by a name (TLS-039): the story's, not the first map's. Looked up, not walked to.
     badges(7)
-    for done in (0x8B, 0xCF, 0xD4, 0x6F, 0x61, 0x70, 0x75):  # FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY ... MAGMA_SPACE_CENTER
+    for done in (0x8B, 0xCF, 0xD4, 0x6F, 0x61, 0x70, 0x7B):  # FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY ... FLAG_RECEIVED_HM_DIVE
         flag(done)
+    flag(0x75, False)  # FLAG_DEFEATED_MAGMA_SPACE_CENTER: cleared again by the rival's call soon after it is set (TLS-053)
+    var(0x405D, 3)  # VAR_MOSSDEEP_CITY_STATE: the Space Center is over
     for name in ("SOOTOPOLIS_CITY_ARCHIE", "SOOTOPOLIS_CITY_MAXIE"):
         flag("HIDE_" + name)
     flag(0x81, False)  # FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN
@@ -750,6 +757,10 @@ def check_routes() -> None:
     # A storm's cave: shut without a storm, and with one walked to by its own route's mouth (TLS-044)
     var(0x4037, 0)
     refused("go", "No storm is up now, so Terra Cave is shut", to="TerraCave_End")
+    var(0x4037, 7)  # a drought on Route 118 at its east mouth: its west one, where the totem stands, is shut (TLS-059)
+    g.refresh()
+    mouth = plan("Route118", (0, 7, 3, False), set(), g.can(), lambda b, came: b.folder == "TerraCave_End")
+    assert mouth[:2] == (42, 6), mouth
     var(0x4037, 2)  # a drought on Route 114; Route 118's cliff door is what `go` took before
     var(0x405E, 6)  # VAR_SOOTOPOLIS_CITY_STATE: Wallace has given HM Waterfall
     flag(0x873)  # FLAG_VISITED_FALLARBOR_TOWN
@@ -771,6 +782,18 @@ def check_routes() -> None:
     reply = tools["go"](name=run, to="Cave of Origin", fight=False)  # the old man is back before it until Badge 8
     assert "the CAVE OF ORIGIN is shut at (31, 16)" in reply and "The quest log's next step: " in reply, reply
 
+    # The weather calmed and the two gone: WALLACE stands before the door until he is spoken to (TLS-056)
+    flag(0x9E)  # FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE
+    flag(0x138, False)  # FLAG_RECEIVED_HM_WATERFALL
+    var(0x405E, 5)
+    var(0x40D8, 0)  # VAR_SOOTOPOLIS_WALLACE_STATE: the middle
+    flag("HIDE_SOOTOPOLIS_CITY_WALLACE", False)
+    call("fly", "You flew to SOOTOPOLIS", to="Sootopolis")
+    for to in ("Gym", "JUAN"):
+        reply = tools["go"](name=run, to=to, fight=False)
+        assert "WALLACE bars the GYM's door at (31, 33)" in reply and "loop" not in reply, reply
+    flag(0x138)
+
     # The cave under the sea, not the pocket of water above it (TLS-037)
     flag(0x876)  # FLAG_VISITED_PETALBURG_CITY, to fly there later
     flag("HIDE_UNDERWATER_SEA_FLOOR_CAVERN_STOLEN_SUBMARINE", False)
@@ -790,11 +813,35 @@ def check_routes() -> None:
         beaten(trainer, False)
     call("go", "You are beside Norman", to="NORMAN")
 
-    # The rival at the League's door, asked for as "Pokemon League" from Victory Road (TLS-040)
+    # A sealed ruin is said to be sealed, and the way into the Sealed Chamber is walked: currents, a dive (TLS-054)
     badges(8)
+    flag(0xE4, False)  # FLAG_REGI_DOORS_OPENED
+    flag(0x8AF, False)  # FLAG_SYS_BRAILLE_DIG
+    call("go", "You are on PetalburgCity.", to="PetalburgCity", fight=False)
+    flag(0x87A)  # FLAG_VISITED_FORTREE_CITY
+    call("fly", "You flew to FORTREE", to="Fortree")
+    call("go", "the door of the ANCIENT TOMB is shut at (7, 55) on Route120. It is SEALED", to="AncientTomb", fight=False)
+    flag(0x875)  # FLAG_VISITED_PACIFIDLOG_TOWN
+    call("fly", "You flew to PACIFIDLOG", to="Pacifidlog")
+    for _ in range(3):
+        reply = tools["go"](name=run, to="SealedChamber_OuterRoom", fight=False)
+        if "Still on the way" not in reply:
+            break
+    assert "You are on SealedChamber_OuterRoom. " in reply and "DIG" in reply, reply
+
+    # A search of a room stops when the call's time is up, and the next call goes on with it (TLS-060)
+    call("go", "You are on PetalburgCity.", to="PetalburgCity", fight=False)
+    here = g.player()
+    g.deadline = 0
+    assert search(g, (-9, -9)) is None, "the search ran past its deadline"
+    looked = len(g.unfinished["seen"])
+    assert search(g, (-9, -9)) is None and len(g.unfinished["seen"]) > looked > 1, (looked, g.unfinished)
+    assert (g.player()["x"], g.player()["y"]) == (here["x"], here["y"])
+    g.deadline, g.unfinished = float("inf"), None
+
+    # The rival at the League's door, asked for as "Pokemon League" from Victory Road (TLS-040)
     for number in (0x87E, 0x8B4, 0x45):  # FLAG_VISITED_EVER_GRANDE_CITY, FLAG_LANDMARK_POKEMON_LEAGUE, FLAG_LEAGUE_GATE_OPEN
         flag(number)
-    call("go", "You are on PetalburgCity.", to="PetalburgCity", fight=False)
     call("fly", "You flew to EVER GRANDE", to="Ever Grande")
     var(0x40C3, 3)  # VAR_VICTORY_ROAD_1F_STATE: Wally's fight at its entrance is over
     flag(0x35A)  # FLAG_HIDE_VICTORY_ROAD_ENTRANCE_WALLY
@@ -804,7 +851,7 @@ def check_routes() -> None:
     call("go", "Your rival before the League's door:", to="Pokemon League")
     call("stop", "Stopped")
     print("ok: go to a tile by map, to who is there now, into a storm's cave and the Seafloor Cavern, through Petalburg Gym, "
-          "past the League's rival; Sootopolis's shut doors are said to be shut")
+          "past the League's rival, into the Sealed Chamber; shut doors are said to be shut; a room's search hands back")
 
 
 def check_tools() -> None:
@@ -842,6 +889,8 @@ def check_tools() -> None:
     var("VAR_REPEL_STEP_COUNT", 0x3FFF)
     for town in range(16):  # everywhere visited, to fly there
         flag(g.badge_flag + 8 + town)
+
+    assert find(g, "TOTEM DEN") == ("tile", "Route118", (9, 7), "the TOTEM DEN")  # the game's text names it (TLS-058)
 
     # The Badges by name (TLS-032), and the quest log's LEGENDS entry said to be one (TLS-052)
     call("state", "Badges 5 (Stone, Knuckle, Dynamo, Heat, Balance), ¥")

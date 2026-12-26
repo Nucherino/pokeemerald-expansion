@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Open (49)
+## Open (42)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -13,11 +13,8 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-010](BAL-010-gym-8-juan-is-easier-than-its-target-mos.md) | balance | Gym 8, Juan, is easier than its target, most for bad matchups | 74 | normal | **yes** |
 | [BAL-014](BAL-014-some-types-are-much-harder-than-others-a.md) | balance | Some types are much harder than others at single early Gyms | 54 | normal | **yes** |
 | [BAL-015](BAL-015-several-types-feel-thin-or-weak-early-fe.md) | balance | Several types feel thin or weak early: few catches and few moves of their type | 54 | normal | **yes** |
-| [TLS-057](TLS-057-catch-throws-balls-at-a-wild-pok-mon-sti.md) | tools | `catch` throws Balls at a wild Pokémon still over half HP instead of stopping first | 48 | small |  |
 | [BAL-006](BAL-006-roxanne-and-brawly-one-level-lower.md) | balance | Roxanne and Brawly one level lower | 46 | small | **yes** |
 | [TXT-012](TXT-012-lost-boss-fights-give-no-hint-what-to-br.md) | text | Lost boss fights give no hint what to bring | 46 | normal | **yes** |
-| [TLS-053](TLS-053-go-to-archie-says-not-out-now-in-the-sea.md) | tools | go(to="ARCHIE") says "not out now" in the Seafloor Cavern (TLS-039 did not hold) | 42 | small |  |
-| [TLS-054](TLS-054-go-to-the-three-sealed-ruins-says-going.md) | tools | `go` to the three sealed ruins says "going round in a loop" instead of that they are shut | 42 | small |  |
 | [UI-009](UI-009-start-menu-quests-in-the-list-the-card-c.md) | ui | Start menu: the quest log hides on SELECT, the Trainer Card is listed under your name | 42 | small | **yes** |
 | [ANI-017](ANI-017-psychic-a-90-power-move-where-nothing-st.md) | animation | Psychic: a 90-power move where nothing strikes the target | 33 | normal | **yes** |
 | [ANI-014](ANI-014-night-slash-and-air-slash-a-tiny-claw-ma.md) | animation | Night Slash and Air Slash: a tiny claw mark in a long fade | 31 | normal | **yes** |
@@ -35,18 +32,14 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-021](ANI-021-acrobatics-hair-thin-scratch-lines-for-o.md) | animation | Acrobatics: hair-thin scratch lines for over a second | 14 | normal | **yes** |
 | [ANI-020](ANI-020-power-gem-the-gems-never-visibly-hit-and.md) | animation | Power Gem: the gems never visibly hit, and the target does not react | 13 | normal | **yes** |
 | [ANI-023](ANI-023-zen-headbutt-two-seconds-of-a-purple-bal.md) | animation | Zen Headbutt: two seconds of a purple ball sitting on the user | 13 | normal | **yes** |
-| [TLS-060](TLS-060-a-trip-to-tate-and-liza-can-still-take-o.md) | tools | A trip to Tate and Liza can still take over two minutes (TLS-038 left over) | 13 | small |  |
 | [TLS-062](TLS-062-small-faults-of-the-players-tools-from-r.md) | tools | Small faults of the players' tools from round 2: catch with no name takes any type, braille signs print as garbage, dropped or doubled battle lines | 12 | normal |  |
 | [UI-019](UI-019-pokedex-list-mostly-rows-the-type-s-own.md) | ui | Pokedex list: mostly '----------' rows, the type's own kinds are hard to find | 12 | normal | **yes** |
 | [UI-021](UI-021-town-map-nothing-shows-where-to-go-next.md) | ui | Town map: nothing shows where to go next, and your own spot is easy to miss | 12 | normal | **yes** |
-| [TLS-056](TLS-056-sootopolis-after-the-calm-go-to-juan-say.md) | tools | Sootopolis after the calm: `go` to Juan says "going round in a loop" while Wallace bars the Gym (TLS-043 did not hold) | 11 | small |  |
 | [UI-022](UI-022-trainer-card-empty-badge-slots-look-like.md) | ui | Trainer Card: empty badge slots look like stray numbers, progress is not stated | 11 | normal | **yes** |
 | [UI-023](UI-023-quest-log-the-header-reads-done-0-after.md) | ui | Quest log: the header reads 'Done 0' after Badges and the Hall of Fame | 11 | small | **yes** |
 | [UI-024](UI-024-town-map-no-key-to-its-marks-and-only-th.md) | ui | Town map: no key to its marks, and only the place under the cursor is named | 8 | normal | **yes** |
-| [TLS-058](TLS-058-go-does-not-know-the-totem-den-which-the.md) | tools | `go` does not know the TOTEM DEN, which the game's own text names (TLS-046 left over) | 5 | small |  |
 | [TLS-061](TLS-061-four-round-1-fixes-showed-their-old-faul.md) | tools | Four round-1 fixes showed their old fault again late in round 2: Bought 0 TM, heal flies far, a wandering grunt, go(MAY) to her house | 5 | normal |  |
 | [UI-010](UI-010-grey-out-fly-and-flash-in-the-party-menu.md) | ui | Grey out Fly and Flash in the party menu where they can't be used | 5 | small | **yes** |
-| [TLS-059](TLS-059-go-to-terracave-end-still-loops-from-rou.md) | tools | `go(to="TerraCave_End")` still loops from Route 118 (TLS-044 did not hold) | 4 | small |  |
 | [SPR-004](SPR-004-alternatives-for-the-looks-of-dugtrio-be.md) | sprites | Alternatives for the looks of Dugtrio, Beartic, Dusclops, Mightyena | 2 | normal | **yes** |
 | [SPR-005](SPR-005-alternatives-for-the-looks-of-abomasnow.md) | sprites | Alternatives for the looks of Abomasnow, Cyclizar, Goodra, Granbull | 2 | normal | **yes** |
 | [SPR-006](SPR-006-alternatives-for-the-looks-of-roggenrola.md) | sprites | Alternatives for the looks of Roggenrola, Arbok, Poliwhirl, Dubwool | 2 | normal | **yes** |
@@ -56,7 +49,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BUG-010](BUG-010-a-wild-pokemon-on-victory-road-shares-th.md) | bugs | A wild Pokemon on Victory Road shares the player's tile and no battle starts | 1 | normal |  |
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
 
-## Done (112)
+## Done (119)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -68,10 +61,13 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-037](archive/TLS-037-go-stops-at-the-pool-above-the-seafloor.md) | tools | `go` stops at the pool above the Seafloor Cavern and calls it arrived | 50 | normal |  |
 | [TLS-045](archive/TLS-045-buy-away-from-a-counter-only-says-there.md) | tools | `buy` away from a counter only says "There is no shop clerk here" | 50 | small |  |
 | [TLS-040](archive/TLS-040-go-to-pokemon-league-loops-in-ever-grand.md) | tools | `go(to="Pokemon League")` loops in Ever Grande: the rival at the League door is never met | 49 | small |  |
+| [TLS-057](archive/TLS-057-catch-throws-balls-at-a-wild-pok-mon-sti.md) | tools | `catch` throws Balls at a wild Pokémon still over half HP instead of stopping first | 48 | small |  |
 | [TLS-046](archive/TLS-046-names-the-tools-print-or-point-to-are-un.md) | tools | Names the tools print or point to are unknown to `go`, and `todo` is named but hidden | 47 | small |  |
 | [TLS-055](archive/TLS-055-go-flies-past-whole-routes-later-gyms-ar.md) | tools | `go` flies past whole routes: later Gyms are reached with 30 fewer trainers beaten and 2 levels lower | 45 | normal | **yes** |
 | [TLS-042](archive/TLS-042-go-to-norman-stops-halfway-through-petal.md) | tools | `go(to="NORMAN")` stops halfway through Petalburg Gym | 44 | normal |  |
 | [TXT-014](archive/TXT-014-the-legends-entry-does-not-say-how-the-s.md) | text | The LEGENDS entry does not say how the sealed ruins open | 44 | small |  |
+| [TLS-053](archive/TLS-053-go-to-archie-says-not-out-now-in-the-sea.md) | tools | go(to="ARCHIE") says "not out now" in the Seafloor Cavern (TLS-039 did not hold) | 42 | small |  |
+| [TLS-054](archive/TLS-054-go-to-the-three-sealed-ruins-says-going.md) | tools | `go` to the three sealed ruins says "going round in a loop" instead of that they are shut | 42 | small |  |
 | [TLS-039](archive/TLS-039-go-to-archie-picks-the-marine-cave-archi.md) | tools | `go` by name picks someone who is not there: the Marine Cave Archie, Wattson's empty spot | 40 | small |  |
 | [TLS-043](archive/TLS-043-a-shut-gym-or-cave-door-in-sootopolis-is.md) | tools | A shut Gym or cave door in Sootopolis is reported as "going round in a loop" | 35 | small |  |
 | [TXT-007](archive/TXT-007-dock-does-not-say-capt-stern-is-at-the-m.md) | text | Dock does not say Capt. Stern is at the Museum | 34 | small |  |
@@ -87,9 +83,11 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-019](archive/TXT-019-next-step-does-not-say-steven-takes-you.md) | text | Next Step does not say STEVEN takes you to WALLACE | 15 | small |  |
 | [TXT-018](archive/TXT-018-seafloor-cavern-next-step-does-not-say-t.md) | text | Seafloor Cavern: Next Step does not say to surface by the sunken submarine | 14 | small |  |
 | [UI-001](archive/UI-001-show-exp-and-the-held-item-in-the-party.md) | ui | Show EXP and the held item in the party | 14 | normal | **yes** |
+| [TLS-060](archive/TLS-060-a-trip-to-tate-and-liza-can-still-take-o.md) | tools | A trip to Tate and Liza can still take over two minutes (TLS-038 left over) | 13 | small |  |
 | [TXT-015](archive/TXT-015-team-aqua-s-thief-next-step-does-not-say.md) | text | TEAM AQUA's thief: Next Step does not say he is inside Rusturf Tunnel | 12 | small |  |
 | [TXT-017](archive/TXT-017-next-step-does-not-say-where-aqua-s-hide.md) | text | Next Step does not say where Aqua's hideout is, or that the WAILMER leaves by itself | 12 | small |  |
 | [TLS-031](archive/TLS-031-buy-answers-bought-0-tmxx-for-0-when-you.md) | tools | `buy` answers 'Bought 0 TMxx for 0' when you already own the TM | 11 | small |  |
+| [TLS-056](archive/TLS-056-sootopolis-after-the-calm-go-to-juan-say.md) | tools | Sootopolis after the calm: `go` to Juan says "going round in a loop" while Wallace bars the Gym (TLS-043 did not hold) | 11 | small |  |
 | [ANI-016](archive/ANI-016-moonblast-the-screen-is-blank-pale-blue.md) | animation | Moonblast: the screen is blank pale blue for 40 frames over the hit | 10 | normal |  |
 | [TLS-047](archive/TLS-047-the-hint-s-tile-25-8-is-taken-on-whateve.md) | tools | The hint's tile "25,8" is taken on whatever map you are in | 10 | small |  |
 | [UI-002](archive/UI-002-show-who-can-learn-a-tm-and-its-type-in.md) | ui | Show who can learn a TM, and its type, in the Bag | 10 | normal | **yes** |
@@ -103,10 +101,12 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-020](archive/TLS-020-boulders-go-says-strength-is-needed-when.md) | tools | Boulders: go says Strength is needed when the player has it | 6 | small |  |
 | [TLS-021](archive/TLS-021-state-says-next-next-at-the-league-and-k.md) | tools | state says 'Next: Next:' at the League and keeps 'ELITE FOUR 0 of 4' after the credits | 5 | small |  |
 | [TLS-027](archive/TLS-027-battle-auto-does-not-say-who-fainted-so.md) | tools | `battle` auto does not say who fainted, so a won fight reads as a display bug | 5 | small |  |
+| [TLS-058](archive/TLS-058-go-does-not-know-the-totem-den-which-the.md) | tools | `go` does not know the TOTEM DEN, which the game's own text names (TLS-046 left over) | 5 | small |  |
 | [TXT-020](archive/TXT-020-after-a-rematch-take-that-to-your-mentor.md) | text | After a rematch, 'take that to your mentor at the TOTEM DEN' does not say where it is | 5 | small |  |
 | [UI-008](archive/UI-008-coloured-boxes-behind-the-pok-mon-in-the.md) | ui | Coloured boxes behind the Pokémon in the credits | 5 | small |  |
 | [TLS-018](archive/TLS-018-switching-in-a-double-battle-can-loop-on.md) | tools | Switching in a double battle can loop on the party screen | 4 | normal |  |
 | [TLS-030](archive/TLS-030-a-ball-is-used-after-the-wild-pokemon-ha.md) | tools | A Ball is used after the wild Pokemon has fainted ('Aaa used the Ultra Ball') | 4 | normal |  |
+| [TLS-059](archive/TLS-059-go-to-terracave-end-still-loops-from-rou.md) | tools | `go(to="TerraCave_End")` still loops from Route 118 (TLS-044 did not hold) | 4 | small |  |
 | [TXT-003](archive/TXT-003-norman-before-four-badges-does-not-say-t.md) | text | Norman before four Badges does not say to come back with four | 4 | small | **yes** |
 | [TLS-010](archive/TLS-010-go-loops-at-the-mt-chimney-cable-car-sta.md) | tools | go loops at the Mt. Chimney cable car station | 3 | normal |  |
 | [TLS-011](archive/TLS-011-catch-throws-every-ball-without-a-stop.md) | tools | catch throws every Ball without a stop | 3 | small |  |

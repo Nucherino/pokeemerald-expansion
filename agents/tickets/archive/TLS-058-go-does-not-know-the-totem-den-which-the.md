@@ -2,7 +2,7 @@
 id: TLS-058
 team: tools
 title: `go` does not know the TOTEM DEN, which the game's own text names (TLS-046 left over)
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 5
@@ -19,3 +19,5 @@ Leaders' rematch text and the quest log send the player to the mentor at the TOT
 
 ## Log
 - tools lead, r2x54: counted over the 48 games' session replies (both rounds); code read, nothing run in the game.
+- coder: `go(to="TOTEM DEN")` walks to the cave's mouth on Route 118 (9, 7) and says what is there; tried in a lab copy, `interact` started the totem battle. A line in check_tools.
+- coder: checks on t/TLS-053: check_play.py, check_server.py, check_harness.py, docs_check.py all passed.

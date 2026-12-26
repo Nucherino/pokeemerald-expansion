@@ -2,7 +2,7 @@
 id: TLS-056
 team: tools
 title: Sootopolis after the calm: `go` to Juan says "going round in a loop" while Wallace bars the Gym (TLS-043 did not hold)
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 11
@@ -19,3 +19,5 @@ Make `JUAN` and `Gym` give the same reply as the map's name, or walk to Wallace 
 
 ## Log
 - tools lead, r2x54: counted over the 48 games' session replies (both rounds); code read, nothing run in the game.
+- coder: cause, after the calm WALLACE stands at (31, 33) by a script and the map's file has him elsewhere. A `maps.SHUT` entry says he bars the door and that `interact` with him gives HM Waterfall. Reproduced with the story's variables written into a lab copy (old: loop for JUAN); after talking to him `go(to="JUAN")` arrives. A case in check_routes.
+- coder: checks on t/TLS-053: check_play.py, check_server.py, check_harness.py, docs_check.py all passed.

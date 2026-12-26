@@ -38,6 +38,13 @@ module that uses `gba` (the server) also goes into `PARTS` there.
 | `startup.py` | how a playthrough's run begins or goes on |
 
 A trip, `train` or an automatic battle hands back after about 90 seconds (`CALL_SECONDS`), saying to call again:
-Claude Code moves a call that takes 2 minutes to the background, and the next ones would hang behind it.
+Claude Code moves a call that takes 2 minutes to the background, and the next ones would hang behind it. This holds
+inside a room's search too (`walking.search`, Mossdeep's Gym): the next `go` carries the search on where it stopped.
+
+`catch` weakens a wild Pokémon before it throws. Where that isn't safe or no attack can do it, it throws no Ball and
+says why; `catch(weaken=false)` throws at it as it is.
+
+`go` says what bars a shut road where the tools know it (`maps.SHUT`, `maps.WALLS`): a story door, someone who stands
+somewhere the map's file doesn't have them, the sealed ruins and the Sealed Chamber's wall.
 
 The checks for these files are in `tests/play` (`check_harness.py`, `check_play.py`, `check_server.py`).
