@@ -82,3 +82,4 @@
 - [10:17, 7 badges, MossdeepCity_PokemonCenter_1F] [10:17, 7 badges, Mossdeep] Beat Maxie with Steven's help (double battle, Steven's Aggron/Metang/Skarmory). Our Skuntank and Toxtricity did the damage; Camerupt Earth Power/Lava Plume hard on poison types. Next: Steven's house in Mossdeep (item), then Route 108 / League path.
 - [10:31, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [10:45, 7 badges, MossdeepCity_PokemonCenter_1F] Archie fight done (Seafloor Cavern, auto-ended after Sharpedo; Archie escaped). Healed in Mossdeep. Next: DIVE on Route 126 into Sootopolis, find Wallace in Cave of Origin. Team: Toxtricity L52 best hitter (Boomburst/Overdrive); Muk Alola L48 weak to Ground.
+- [10:52, 7 badges, SootopolisCity] Run taken over at 10:52, 7 badges, in SootopolisCity PokemonCenter. Next: dive Route 126 into Sootopolis, find Wallace in Cave of Origin.

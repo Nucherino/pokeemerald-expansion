@@ -14,11 +14,14 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 3 | 1.0 | 1.3 | 1.3 |
 | WINONA | 3 | 2 | 1.3 | -2.3 | 9.3 |
 | TATE_AND_LIZA | 3 | 1 | 2.3 | 0.7 | 21.3 |
-| JUAN | 2 | 1 | 1.0 | -2.0 | 16.0 |
+| JUAN | 2 | 1 | 1.5 | -1.0 | 35.0 |
 | WATTSON rematch | 1 | 1 | 1.0 | 4.0 | 13.0 |
 | FLANNERY rematch | 1 | 1 | 1.0 | 5.0 | 0.0 |
 | NORMAN rematch | 1 | 1 | 1.0 | 5.0 | 0.0 |
 | ROXANNE rematch | 1 | 0 | 3.0 | 7.0 | 0.0 |
+| BRAWLY rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
+| WINONA rematch | 1 | 1 | 1.0 | 8.0 | 2.0 |
+| JUAN rematch | 1 | 0 | - | - | - |
 
 ## poison-average-0-all54
 
@@ -73,6 +76,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE rematch, try 3: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
   - VENUSAUR:64 TOXAPEX:60 CROBAT:65 SCOLIPEDE:63 MUK:62 TOXTRICITY_AMPED:63
   - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 2 min)
+  - VENUSAUR:64 TOXAPEX:61 CROBAT:65 SCOLIPEDE:64 MUK:63 TOXTRICITY_AMPED:63
+  - against MEDICHAM:56 HAWLUCHA:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **WINONA rematch, try 1: won** (+8 above; before: 2 wild, 0 trainers, 6 min)
+  - VENUSAUR:64 TOXAPEX:61 CROBAT:66 SCOLIPEDE:65 MUK:64 TOXTRICITY_AMPED:64
+  - against JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
 
 ## poison-average-1-all54
 
@@ -109,6 +118,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: lost** (-1 above; before: 25 wild, 46 trainers, 142 min)
   - DRAGALGE:53 NIDORINA:55 GRAFAIAI:56 TOXAPEX:52 ARBOK:58 TOXICROAK:54
   - against CRAWDAUNT:58 LUDICOLO:58 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59
+- **JUAN, try 2: won** (+0 above; before: 29 wild, 0 trainers, 26 min)
+  - TOXTRICITY_AMPED:51 NIDORINA:57 GRAFAIAI:58 ARBOK:59 TOXICROAK:55 TOXAPEX:52
+  - against CRAWDAUNT:58 LUDICOLO:58 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59
+- **JUAN rematch, try 1: lost** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - TOXTRICITY_AMPED:51 NIDORINA:58 GRAFAIAI:59 ARBOK:59 TOXICROAK:56 TOXAPEX:52
+  - against CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
 
 ## poison-average-2-all54
 
