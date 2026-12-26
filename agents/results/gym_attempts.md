@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 2 | 1.7 | 1.7 | 8.3 |
 | NORMAN | 3 | 1 | 2.0 | 1.7 | 11.3 |
 | WINONA | 3 | 0 | 2.0 | -1.0 | 10.0 |
-| TATE_AND_LIZA | 1 | 1 | 1.0 | 3.0 | 4.0 |
+| TATE_AND_LIZA | 3 | 3 | 1.0 | 2.3 | 9.3 |
 
 ## water-average-0-r3x54
 
@@ -47,6 +47,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (+0 above; before: 3 wild, 7 trainers, 13 min)
   - BLASTOISE:45 DREDNAW:37 GOLDUCK:40 POLIWHIRL:42 SEISMITOAD:39 PELIPPER:41
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+2 above; before: 9 wild, 28 trainers, 77 min)
+  - BLASTOISE:53 DREDNAW:46 GOLDUCK:47 POLIWHIRL:49 SEISMITOAD:46 PELIPPER:49
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
 
 ## water-average-1-r3x54
 
@@ -110,3 +113,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (-2 above; before: 5 wild, 8 trainers, 23 min)
   - SWAMPERT:43 GASTRODON_WEST:42 GOLDUCK:41 POLIWHIRL:43 SHELLDER:36 DRACOVISH:35
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+2 above; before: 15 wild, 46 trainers, 116 min)
+  - POLIWHIRL:50 GASTRODON_WEST:50 GOLDUCK:50 PELIPPER:46 DRACOVISH:43 SWAMPERT:53
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
