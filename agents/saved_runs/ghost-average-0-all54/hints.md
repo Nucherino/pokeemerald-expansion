@@ -4,3 +4,6 @@
 - [9:27, 7 badges, SootopolisCity] Sootopolis City: Archie and Maxie are here with Kyogre and Groudon going wild, and the Sky Pillar says it answers only after three trials (0 of 3). Not sure where to go next for the trials or the 8th badge.
 - [10:26, 7 badges, SkyPillar_1F] At Sky Pillar: after reaching SkyPillar_Top, Wallace talks of Giratina 'farther up' but the quest line says climb the Sky Pillar to its top; I can't see Wallace or a stair higher up.
 - [10:39, 8 badges, SootopolisCity_Gym_1F] Victory Road needs 3 legendary Pokemon faced (0 of 3 now) and 4 gym leader rematches. Which legendaries are these, and where are they? Giratina Altered on Sky Pillar top fled.
+- [10:45, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokemon faced and 4 gym leaders beaten again; where are the legendary Pokemon for this run and which ones are they?
+- [11:37, 8 badges, Route116] Weather Scientist on Route 119 says a drought on Route 116 means a cave mouth somewhere near Route 116 for the storm/drought legendary; I can't find the cave entrance from Route 116.
+- [11:52, 8 badges, Route119] Weather Institute scientist on Route 119 says a drought on Route 116 points to a cave mouth near Route 116; I already fought the Terra Cave legend there. Where is the storm cave for the third legendary?

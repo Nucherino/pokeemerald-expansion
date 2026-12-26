@@ -81,3 +81,14 @@
 - [10:34, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: MIMIKYU_DISGUISED:59 DUSCLOPS:61 BANETTE:60 CURSOLA:59 GENGAR:60 DUSCLOPS:61. Theirs: CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57.
 - [10:39, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [10:39, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: MIMIKYU_DISGUISED:59 DUSCLOPS:61 BANETTE:61 CURSOLA:60 GENGAR:61 DUSCLOPS:62.
+- [10:47, 8 badges, CaveOfOrigin_B1F] 8 badges. Beat legendary SPECTRIER at Cave of Origin B1F (9,13) - legends 1 of 3. Next: Route119 Weather Institute 2F, ask WeatherScientist for storm cave (legends 2 and 3), then 4 gym leader rematches for Victory Road. Only Master Balls left (no regular balls) - keep for legends.
+- [11:48, 8 badges, MauvilleCity_PokemonCenter_1F] [Terra Cave] Beat MAXIE (Camerupt mega, Claydol) with Banette. Legends 2 of 3 done. Next: Route119 Weather Institute 2F -> WeatherScientist for storm cave (legend 3). Then 4 gym rematches for Victory Road.
+- [11:53, 8 badges, TerraCave_End] (auto) Caught: MARSHADOW:54. Party: GENGAR:66 DUSCLOPS:66 BANETTE:66 CURSOLA:65 MIMIKYU_DISGUISED:63 DUSCLOPS:67.
+- [11:54, 8 badges, TerraCave_End] [TerraCave_End, 11:54] Legends 3 of 3 DONE: caught MARSHADOW (Master Ball) at storm cave on Route116 (now in PC box1). Maxie beaten at Terra Cave. Now: 4 gym rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan) -> Victory Road. Plan: start Rustboro (Roxanne), then Dewford, Mauville etc. Only 2 Master Balls left.
+- [11:55, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GENGAR:66 DUSCLOPS:66 BANETTE:66 CURSOLA:65 MIMIKYU_DISGUISED:63 DUSCLOPS:67. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [11:58, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [12:00, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: DUSCLOPS:67 DUSCLOPS:66 BANETTE:67 CURSOLA:65 MIMIKYU_DISGUISED:63 GENGAR:66. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [12:03, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [12:06, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: GENGAR:66 DUSCLOPS:67 BANETTE:67 CURSOLA:66 MIMIKYU_DISGUISED:64 DUSCLOPS:68. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [12:11, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [12:13, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: BANETTE:68 DUSCLOPS:68 GENGAR:67 CURSOLA:67 MIMIKYU_DISGUISED:65 DUSCLOPS:68. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.

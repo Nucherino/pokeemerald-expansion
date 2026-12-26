@@ -14,7 +14,14 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 2 | 1.0 | 3.0 | 0.5 |
 | WINONA | 3 | 3 | 1.0 | -0.3 | 5.3 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 2.3 | 10.0 |
-| JUAN | 1 | 1 | 1.0 | 4.0 | 24.0 |
+| JUAN | 3 | 3 | 1.0 | 5.7 | 22.3 |
+| WATTSON rematch | 1 | 1 | 1.0 | 9.0 | 10.0 |
+| FLANNERY rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
+| NORMAN rematch | 2 | 2 | 1.0 | 9.0 | 0.0 |
+| ROXANNE rematch | 2 | 2 | 1.0 | 9.5 | 0.0 |
+| TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 6.0 | 4.0 |
+| WINONA rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
+| BRAWLY rematch | 1 | 1 | 1.0 | 10.0 | 0.0 |
 
 ## ghost-average-0-all54
 
@@ -48,6 +55,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+4 above; before: 24 wild, 55 trainers, 136 min)
   - MIMIKYU_DISGUISED:59 DUSCLOPS:61 BANETTE:60 CURSOLA:59 GENGAR:60 DUSCLOPS:61
   - against CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **WATTSON rematch, try 1: won** (+9 above; before: 10 wild, 13 trainers, 75 min)
+  - GENGAR:66 DUSCLOPS:66 BANETTE:66 CURSOLA:65 MIMIKYU_DISGUISED:63 DUSCLOPS:67
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 2 min)
+  - DUSCLOPS:67 DUSCLOPS:66 BANETTE:67 CURSOLA:65 MIMIKYU_DISGUISED:63 GENGAR:66
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **NORMAN rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 3 min)
+  - GENGAR:66 DUSCLOPS:67 BANETTE:67 CURSOLA:66 MIMIKYU_DISGUISED:64 DUSCLOPS:68
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **ROXANNE rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 2 min)
+  - BANETTE:68 DUSCLOPS:68 GENGAR:67 CURSOLA:67 MIMIKYU_DISGUISED:65 DUSCLOPS:68
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
 
 ## ghost-average-1-all54
 
@@ -75,6 +94,24 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+2 above; before: 13 wild, 56 trainers, 123 min)
   - BRAMBLEGHAST:51 BANETTE:54 DUSCLOPS:53 SHEDINJA:45 NOCTOWL:48 LAMPENT:53
   - against CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: won** (+5 above; before: 19 wild, 45 trainers, 126 min)
+  - BRAMBLEGHAST:60 BANETTE:62 DUSCLOPS:61 NOCTOWL:56 LAMPENT:59 MIMIKYU_DISGUISED:58
+  - against CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **TATE_AND_LIZA rematch, try 1: won** (+6 above; before: 4 wild, 2 trainers, 19 min)
+  - BRAMBLEGHAST:61 BANETTE:64 DUSCLOPS:63 NOCTOWL:58 LAMPENT:60 MIMIKYU_DISGUISED:60
+  - against CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **WINONA rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 2 min)
+  - BRAMBLEGHAST:62 BANETTE:66 DUSCLOPS:64 NOCTOWL:58 LAMPENT:61 MIMIKYU_DISGUISED:60
+  - against JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **NORMAN rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 5 min)
+  - MIMIKYU_DISGUISED:61 BANETTE:66 DUSCLOPS:64 NOCTOWL:59 LAMPENT:61 BRAMBLEGHAST:62
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **ROXANNE rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 1 min)
+  - NOCTOWL:60 BANETTE:67 DUSCLOPS:65 MIMIKYU_DISGUISED:61 LAMPENT:62 BRAMBLEGHAST:64
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+10 above; before: 0 wild, 4 trainers, 6 min)
+  - LAMPENT:62 BANETTE:68 DUSCLOPS:65 MIMIKYU_DISGUISED:61 NOCTOWL:60 BRAMBLEGHAST:65
+  - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
 
 ## ghost-average-2-all54
 
@@ -114,3 +151,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+3 above; before: 10 wild, 44 trainers, 134 min)
   - TREVENANT:48 DUSCLOPS:53 HOUNDSTONE:50 BRAMBLEGHAST:48 NOCTOWL:48 BANETTE:55
   - against CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: won** (+8 above; before: 24 wild, 51 trainers, 148 min)
+  - BRAMBLEGHAST:56 DUSCLOPS:61 HOUNDSTONE:57 BANETTE:65 TREVENANT:57 NOCTOWL:58
+  - against CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
