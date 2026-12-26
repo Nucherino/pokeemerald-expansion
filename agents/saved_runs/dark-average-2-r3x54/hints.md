@@ -1,0 +1,2 @@
+- [7:23, 7 badges, RusturfTunnel] Sky Pillar requires passing three trials (0 of 3). Where are the three trials and what do they ask?
+- [8:07, 8 badges, CaveOfOrigin_B1F] Quest says Legends: one legendary rests in the Cave of Origin in Sootopolis City, but I am on CaveOfOrigin_B1F and cannot find it or reach CaveOfOrigin_B2F on foot. Where is it and what opens the way?
