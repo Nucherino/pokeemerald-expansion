@@ -16,9 +16,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | TATE_AND_LIZA | 3 | 2 | 1.3 | 3.0 | 8.0 |
 | JUAN | 3 | 3 | 1.0 | 2.3 | 12.0 |
 | ROXANNE rematch | 3 | 2 | 1.3 | 7.7 | 5.0 |
+| WATTSON rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
+| FLANNERY rematch | 2 | 2 | 1.0 | 7.5 | 0.0 |
+| NORMAN rematch | 1 | 1 | 1.0 | 11.0 | 0.0 |
+| BRAWLY rematch | 3 | 3 | 1.0 | 8.7 | 0.0 |
 | JUAN rematch | 1 | 1 | 1.0 | 3.0 | 2.0 |
-| BRAWLY rematch | 2 | 2 | 1.0 | 7.0 | 0.0 |
-| FLANNERY rematch | 1 | 1 | 1.0 | 5.0 | 0.0 |
 | SIDNEY | 1 | 0 | 4.0 | 13.0 | 15.0 |
 | PHOEBE | 1 | 1 | 3.0 | 13.0 | 0.0 |
 | GLACIA | 1 | 1 | 2.0 | 7.0 | 0.0 |
@@ -70,6 +72,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE rematch, try 1: won** (+9 above; before: 15 wild, 18 trainers, 83 min)
   - HYPNO:63 MEDICHAM:60 ALAKAZAM:59 GRUMPIG:64 CHIMECHO:63 GRUMPIG:67
   - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **WATTSON rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 8 min)
+  - HYPNO:64 MEDICHAM:61 ALAKAZAM:60 GRUMPIG:64 CHIMECHO:63 GRUMPIG:67
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 2 min)
+  - HYPNO:64 MEDICHAM:62 ALAKAZAM:61 GRUMPIG:65 CHIMECHO:64 GRUMPIG:68
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **NORMAN rematch, try 1: won** (+11 above; before: 0 wild, 0 trainers, 5 min)
+  - HYPNO:64 MEDICHAM:63 ALAKAZAM:61 GRUMPIG:66 CHIMECHO:64 GRUMPIG:69
+  - against DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **BRAWLY rematch, try 1: won** (+12 above; before: 0 wild, 0 trainers, 1 min)
+  - HYPNO:64 MEDICHAM:64 ALAKAZAM:62 GRUMPIG:67 CHIMECHO:65 GRUMPIG:70
+  - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
 
 ## psychic-average-1-r3x54
 

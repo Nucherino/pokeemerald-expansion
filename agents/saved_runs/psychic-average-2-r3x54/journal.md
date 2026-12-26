@@ -98,3 +98,11 @@
 - [10:57, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: MIME_JR:59 GRUMPIG:65 HYPNO:60 BUTTERFREE:59 REUNICLUS:65 GOTHITELLE:59. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
 - [11:01, 8 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_5: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58. Party: MIME_JR:59 GRUMPIG:66 HYPNO:60 BUTTERFREE:60 REUNICLUS:65 GOTHITELLE:60.
 - [11:18, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: MIME_JR:60 GRUMPIG:66 HYPNO:61 BUTTERFREE:60 REUNICLUS:65 GOTHITELLE:60. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [11:20, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: MIME_JR:61 GRUMPIG:67 HYPNO:61 BUTTERFREE:61 REUNICLUS:66 GOTHITELLE:60. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [11:20, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [11:21, 8 badges, DewfordTown_PokemonCenter_1F] [11:2x, 8 badges] Brawly rematch WON (leaders again 1 of 4). Next: Roxanne (Rustboro), Wattson, Flannery, Norman, Winona, Tate&Liza (Mossdeep), Juan. Team mostly 60-67. Tate&Liza lost once at 56s; retry with fuller team.
+- [11:28, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: MIME_JR:61 GRUMPIG:67 HYPNO:61 BUTTERFREE:61 REUNICLUS:66 GOTHITELLE:60. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [11:34, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_5: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: MIME_JR:61 GRUMPIG:68 HYPNO:62 BUTTERFREE:61 REUNICLUS:66 GOTHITELLE:61.
+- [11:35, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: MIME_JR:61 GRUMPIG:68 HYPNO:62 BUTTERFREE:61 REUNICLUS:66 GOTHITELLE:61. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [11:38, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [11:39, 8 badges, RustboroCity_PokemonCenter_1F] [11:4x] Roxanne rematch WON after learning Energy Ball on Reuniclus (TM66) and Grumpig using Energy Ball. Leaders again 2 of 4. Auto play lost to Roxanne; manual Energy Ball + Max Potion mid-fight worked. Next: Wattson (Mauville), Flannery, Norman, Winona, Tate&Liza, Juan.

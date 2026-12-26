@@ -84,3 +84,13 @@
 - [9:38, 8 badges, Route110] (auto) Caught: GOTHITELLE:60. Party: HYPNO:60 MEDICHAM:57 ALAKAZAM:56 GRUMPIG:60 CHIMECHO:60 GRUMPIG:64.
 - [9:46, 8 badges, DewfordTown_PokemonCenter_1F] [9:50ish, 8 badges, MarineCave_End] Defeated Archie (Marine Cave) with Grumpig/Medicham. Team: Hypno60 Medicham58 Alakazam56 Grumpig61 Chimecho60 Grumpig65 (Grumpig Lv65 now). Next: legends 2 and 3 (storm caves via Weather Institute Route 119 upstairs), gym rematches x4 for Victory Road. Juan rematch needed.
 - [9:57, 8 badges, MarineCave_End] (auto) Caught: CRESSELIA:55. Party: GRUMPIG:66 MEDICHAM:59 ALAKAZAM:58 GRUMPIG:62 CHIMECHO:61 HYPNO:61.
+- [10:32, 8 badges, TerraCave_End] [TerraCave_End] Legend 3 of 3 reached: Deoxys (Normal forme, wild) accidentally fainted with Medicham, not caught. Legends done -> Victory Road needs 4 gym leaders rebeaten (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan). Next: heal, then rematches.
+- [10:33, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: HYPNO:63 MEDICHAM:60 ALAKAZAM:59 GRUMPIG:64 CHIMECHO:63 GRUMPIG:67. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:35, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:44, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: HYPNO:64 MEDICHAM:61 ALAKAZAM:60 GRUMPIG:64 CHIMECHO:63 GRUMPIG:67. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:46, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:47, 8 badges, MauvilleCity_PokemonCenter_1F] [MauvilleCity_Gym] Wattson rematch won (2 of 4 gym rebeats: Roxanne, Wattson). Got Basement Key (New Mauville generator errand, optional). Next: Flannery Lavaridge, Brawly Dewford, Norman, Winona, Tate&Liza, Juan.
+- [10:48, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: HYPNO:64 MEDICHAM:62 ALAKAZAM:61 GRUMPIG:65 CHIMECHO:64 GRUMPIG:68. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:51, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:56, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: HYPNO:64 MEDICHAM:63 ALAKAZAM:61 GRUMPIG:66 CHIMECHO:64 GRUMPIG:69. Theirs: DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:58, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
