@@ -87,6 +87,7 @@ class KeepsBooks:
         """At the first choice of a battle, and when someone new is out: every Pokémon's front and back once, every boss once."""
         if not self.fight:
             self.fight, self.roster, self.picked, self.mega_used = True, [m["id"] for m in self.party()], None, False
+            self.fight_news.clear()  # a new fight: its lines are news again
         own, foe = self.battler(0)["species"], self.battler(1)["species"]
         trainer = struct.unpack("<H", self.e.read(self.at["gTrainerBattleParameter"] + self.opponent_at, 2))[0] if self.u32(self.at["gBattleTypeFlags"]) & 8 else 0
         name = TRAINER_NAMES.get(trainer, "") if trainer else ""
