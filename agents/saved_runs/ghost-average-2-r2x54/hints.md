@@ -3,3 +3,4 @@
 - [8:12, 7 badges, SeafloorCavern_Room1] In Seafloor Cavern (Mossdeep, underwater), where do I find Archie and Kyogre; the paths are water currents and breakable rocks with no Rock Smash.
 - [9:48, 8 badges, CaveOfOrigin_1F] Cave of Origin in Sootopolis: where is the legendary that sleeps there (Legends quest: one rests in the Cave of Origin); the cave floors seem closed beyond B1F.
 - [9:52, 8 badges, Route134] Route 134: where is the dark patch in the sea to DIVE (the quest says what opens the Desert Ruins is under the sea)?
+- [10:06, 8 badges, Route120] Ancient Tomb door on Route 120 is blocked by something unseeable; Devon Scope now has no effect at the door, so I can't enter to face Registeel.

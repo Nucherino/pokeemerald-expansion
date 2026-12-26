@@ -95,3 +95,15 @@
 - [9:48, 8 badges, CaveOfOrigin_B1F] Resumed at 9:48, 8 badges, CaveOfOrigin_B1F. Next: face 3 legendaries (quest log LEGENDS) and rematch 4 gym leaders before Victory Road opens. Party: Houndstone L62, Banette L60, Noctowl L53, Dusclops L59, Trevenant L51, Dusclops L60.
 - [9:48, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SPECTRIER:50. Party: HOUNDSTONE:62 BANETTE:60 NOCTOWL:54 DUSCLOPS:59 TREVENANT:51 DUSCLOPS:60.
 - [10:04, 8 badges, TerraCave_End] 10:04: Legends 2 of 3 (Spectrier caught, Terra cave Maxie boss + Marshadow wild). Remaining legend: Regi (Desert Ruins R111 needs DIVE R134 key; Island Cave R105; Ancient Tomb R120). Next: try Ancient Tomb R120 / Island Cave R105. Then 4 gym rematches.
+- [10:32, 8 badges, MarineCave_End] Resumed 10:32 at MarineCave_End, 8 badges, 3 legends done (Spectrier, Regi pending not needed per state). Now: rematch 4 gym leaders to open Victory Road. Starting with Juan (Sootopolis), then Tate&Liza (Mossdeep), Winona (Fortree), Norman (Petalburg) or whichever is nearest.
+- [10:34, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: DUSCLOPS:62 BANETTE:64 NOCTOWL:57 TREVENANT:54 HOUNDSTONE:66 DUSCLOPS:61. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [10:38, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [10:41, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: DUSCLOPS:62 BANETTE:65 NOCTOWL:58 TREVENANT:55 HOUNDSTONE:66 DUSCLOPS:62. Theirs: CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [10:44, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [10:46, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: DUSCLOPS:64 BANETTE:66 NOCTOWL:59 TREVENANT:56 HOUNDSTONE:67 DUSCLOPS:63. Theirs: JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:50, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [10:52, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: DUSCLOPS:64 BANETTE:67 NOCTOWL:59 TREVENANT:57 HOUNDSTONE:67 DUSCLOPS:64. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:56, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:57, 8 badges, RustboroCity_PokemonCenter_1F] 10:57 Rematched all 4 gym leaders (Juan, Tate&Liza, Winona, Roxanne) - 4 vouches. Healed at Rustboro. Next: Victory Road in Ever Grande, then Pokemon League. Buy revives at League mart first.
+- [11:08, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:30, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to KATELYNN: GARDEVOIR:55 SLAKING:55. Party: DUSCLOPS:67 TREVENANT:58 NOCTOWL:63 BANETTE:71 HOUNDSTONE:71 DUSCLOPS:65.

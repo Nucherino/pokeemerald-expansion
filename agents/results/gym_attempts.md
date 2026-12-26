@@ -13,8 +13,13 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 1 | 2.7 | 1.7 | 24.7 |
 | NORMAN | 3 | 1 | 2.0 | 3.0 | 0.0 |
 | WINONA | 3 | 3 | 1.0 | 0.0 | 5.0 |
-| TATE_AND_LIZA | 3 | 2 | 1.0 | 0.0 | 3.0 |
+| TATE_AND_LIZA | 3 | 2 | 1.3 | 1.3 | 7.0 |
 | JUAN | 2 | 2 | 1.0 | 2.5 | 15.5 |
+| TATE_AND_LIZA rematch | 2 | 2 | 1.0 | 7.5 | 3.5 |
+| JUAN rematch | 2 | 2 | 1.0 | 8.0 | 3.0 |
+| WINONA rematch | 2 | 2 | 1.0 | 9.0 | 0.0 |
+| NORMAN rematch | 1 | 0 | - | - | - |
+| ROXANNE rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
 
 ## ghost-average-0-r2x54
 
@@ -57,6 +62,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+2 above; before: 8 wild, 35 trainers, 83 min)
   - BANETTE:59 GENGAR:55 NOCTOWL:53 BANETTE:57 BANETTE:58 DRAGAPULT:56
   - against CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **TATE_AND_LIZA rematch, try 1: won** (+7 above; before: 7 wild, 20 trainers, 62 min)
+  - BANETTE:62 GENGAR:61 NOCTOWL:58 BANETTE:64 DRAGAPULT:60 BANETTE:65
+  - against CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **JUAN rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 2 min)
+  - BANETTE:64 GENGAR:62 NOCTOWL:59 BANETTE:65 DRAGAPULT:60 BANETTE:66
+  - against CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **WINONA rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 3 min)
+  - BANETTE:64 GENGAR:62 NOCTOWL:59 BANETTE:66 DRAGAPULT:61 BANETTE:67
+  - against JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **NORMAN rematch, try 1: lost** (+10 above; before: 0 wild, 0 trainers, 1 min)
+  - BANETTE:64 GENGAR:63 NOCTOWL:59 BANETTE:66 DRAGAPULT:61 BANETTE:68
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
 
 ## ghost-average-1-r2x54
 
@@ -95,6 +112,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 - **TATE_AND_LIZA, try 1: lost** (+1 above; before: 9 wild, 42 trainers, 100 min)
   - DUSCLOPS:53 TREVENANT:46 COFAGRIGUS:46 BANETTE:50 DUSCLOPS:49 LAMPENT:49
+  - against CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **TATE_AND_LIZA, try 2: won** (+4 above; before: 6 wild, 21 trainers, 36 min)
+  - COFAGRIGUS:50 DUSCLOPS:56 BANETTE:53 LAMPENT:51 DUSCLOPS:52 TREVENANT:48
   - against CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
 
 ## ghost-average-2-r2x54
@@ -135,3 +155,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+3 above; before: 23 wild, 37 trainers, 119 min)
   - DUSCLOPS:59 BANETTE:58 NOCTOWL:52 DUSCLOPS:57 TREVENANT:50 HOUNDSTONE:60
   - against CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **JUAN rematch, try 1: won** (+8 above; before: 6 wild, 12 trainers, 54 min)
+  - DUSCLOPS:62 BANETTE:64 NOCTOWL:57 TREVENANT:54 HOUNDSTONE:66 DUSCLOPS:61
+  - against CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **TATE_AND_LIZA rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 2 min)
+  - DUSCLOPS:62 BANETTE:65 NOCTOWL:58 TREVENANT:55 HOUNDSTONE:66 DUSCLOPS:62
+  - against CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **WINONA rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 2 min)
+  - DUSCLOPS:64 BANETTE:66 NOCTOWL:59 TREVENANT:56 HOUNDSTONE:67 DUSCLOPS:63
+  - against JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **ROXANNE rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 1 min)
+  - DUSCLOPS:64 BANETTE:67 NOCTOWL:59 TREVENANT:57 HOUNDSTONE:67 DUSCLOPS:64
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58

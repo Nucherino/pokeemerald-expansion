@@ -2,3 +2,4 @@
 - [1:00, 1 badges, Route116] Team Aqua stole Devon's goods and fled east along Route 116, but the east part of Route 116 seems closed to me (no path to Verdanturf or the eastern tunnel door at 65,10). Where do I go to chase the thief?
 - [7:58, 6 badges, AquaHideout_1F] Team Aqua hideout in Lilycove cove: Archie is not found and the Wailmer blocks the sea to Mossdeep; where is Archie and how do I reach him?
 - [9:08, 7 badges, Route128] After diving on Route 128 I reached Underwater_SeafloorCavern, which only has Team Aqua's stolen submarine hull and no Archie or trainers. Where is the real Seafloor Cavern room with Kyogre, and how do I enter it?
+- [10:14, 8 badges, Route134] On Route 134 the quest says DIVE at the dark patch to reach the sealed ruins (Regi) — where exactly is the dive spot on Route 134?
