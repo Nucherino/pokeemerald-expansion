@@ -282,6 +282,8 @@ def next_step(g: Game) -> str:
         if here == LEAGUE_HALL:
             return "The ELITE FOUR wait behind the door in this hall. Beyond it there is no shop: stock up on REVIVES first."
         beaten = next((i for i in range(4) if not g.flag(0x4FB + i)), 4)
+        if beaten == 4 and not clear and g.flag(g.trainer_flags + TRAINER_IDS["WALLACE"]):
+            return "WALLACE is beaten: the League is won. `advance` plays the ending on to the Hall of Fame."
         return (("You are the CHAMPION, on another round of the League. " if clear else "")
                 + f"{('SIDNEY and his DARK types', 'PHOEBE and her GHOST types', 'GLACIA and her ICE types', 'DRAKE and his DRAGON types', 'WALLACE, the CHAMPION')[beaten]}. "
                 f"ELITE FOUR beaten: {beaten} of 4. Your team is healed after each win. If you lose, you start again at SIDNEY.")
