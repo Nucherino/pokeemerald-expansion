@@ -15,12 +15,19 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 3 | 1.0 | -1.3 | 9.7 |
 | TATE_AND_LIZA | 3 | 1 | 1.7 | 1.3 | 5.3 |
 | JUAN | 3 | 2 | 2.0 | -0.3 | 13.3 |
-| WATTSON rematch | 2 | 2 | 1.0 | 6.5 | 9.0 |
-| ROXANNE rematch | 2 | 2 | 1.0 | 7.0 | 0.0 |
-| FLANNERY rematch | 2 | 1 | 1.5 | 7.0 | 0.0 |
-| NORMAN rematch | 2 | 2 | 1.0 | 7.5 | 1.0 |
+| WATTSON rematch | 3 | 3 | 1.0 | 6.0 | 10.7 |
+| FLANNERY rematch | 3 | 2 | 1.3 | 6.7 | 0.0 |
+| ROXANNE rematch | 3 | 3 | 1.0 | 7.0 | 0.0 |
+| NORMAN rematch | 3 | 3 | 1.0 | 7.3 | 0.7 |
+| SIDNEY | 1 | 1 | 1.0 | 4.0 | 7.0 |
+| PHOEBE | 1 | 1 | 1.0 | 3.0 | 0.0 |
+| GLACIA | 1 | 1 | 1.0 | 5.0 | 0.0 |
+| DRAKE | 1 | 1 | 1.0 | 3.0 | 0.0 |
+| WALLACE | 1 | 1 | 1.0 | 2.0 | 0.0 |
 | JUAN rematch | 1 | 1 | 1.0 | -1.0 | 0.0 |
 | BRAWLY rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
+| WINONA rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
+| TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 9.0 | 9.0 |
 
 ## normal-average-0-all54
 
@@ -66,6 +73,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 4: won** (+1 above; before: 13 wild, 0 trainers, 11 min)
   - SNORLAX:56 LOPUNNY:58 DUBWOOL:57 GREEDENT:58 KANGASKHAN:54 SWELLOW:59
   - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **WATTSON rematch, try 1: won** (+5 above; before: 14 wild, 18 trainers, 75 min)
+  - SNORLAX:61 LOPUNNY:63 GREEDENT:63 SWELLOW:63 KANGASKHAN:59 TERAPAGOS_NORMAL:55
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 3 min)
+  - TERAPAGOS_TERASTAL:55 LOPUNNY:64 GREEDENT:64 SWELLOW:64 KANGASKHAN:59 SNORLAX:61
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **ROXANNE rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 2 min)
+  - KANGASKHAN:60 LOPUNNY:64 GREEDENT:65 SWELLOW:64 TERAPAGOS_NORMAL:55 SNORLAX:62
+  - against ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **NORMAN rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 2 min)
+  - SWELLOW:65 LOPUNNY:64 GREEDENT:65 KANGASKHAN:60 TERAPAGOS_NORMAL:56 SNORLAX:63
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
 
 ## normal-average-1-all54
 
@@ -108,6 +127,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN rematch, try 1: won** (+8 above; before: 2 wild, 0 trainers, 4 min)
   - DUBWOOL:62 MINCCINO:65 GREEDENT:60 LOPUNNY:66 STARAPTOR:62 STOUTLAND:64
   - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **SIDNEY, try 1: won** (+4 above; before: 7 wild, 15 trainers, 52 min)
+  - LOPUNNY:72 MINCCINO:70 GREEDENT:66 STARAPTOR:67 DUBWOOL:67 STOUTLAND:69
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL_MEGA:68
+- **PHOEBE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - LOPUNNY:72 MINCCINO:70 GREEDENT:66 STARAPTOR:67 DUBWOOL:67 STOUTLAND:69
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - LOPUNNY:72 MINCCINO:70 GREEDENT:67 STARAPTOR:68 DUBWOOL:67 STOUTLAND:69
+  - against DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE:67
+- **DRAKE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - LOPUNNY:73 MINCCINO:71 GREEDENT:67 STARAPTOR:68 DUBWOOL:68 STOUTLAND:69
+  - against SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70
+- **WALLACE, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - LOPUNNY:73 MINCCINO:72 GREEDENT:68 STARAPTOR:69 DUBWOOL:68 STOUTLAND:70
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71
 
 ## normal-average-2-all54
 
@@ -162,3 +196,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 2 min)
   - URSARING:65 LOPUNNY:63 SWELLOW:64 PERSIAN:61 DUBWOOL:62 OINKOLOGNE_F:63
   - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **WINONA rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 7 min)
+  - URSARING:66 LOPUNNY:65 SWELLOW:65 PERSIAN:61 DUBWOOL:63 OINKOLOGNE_F:63
+  - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **TATE_AND_LIZA rematch, try 1: won** (+9 above; before: 9 wild, 0 trainers, 10 min)
+  - OINKOLOGNE_F:65 LOPUNNY:66 SWELLOW:66 PERSIAN:63 DUBWOOL:64 URSARING:67
+  - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58

@@ -95,3 +95,19 @@
 - [11:58, 8 badges, EverGrandeCity] [Haiku takeover 11:30] VictoryRoad_B1F puzzle solved: Lopunny Strength on boulder (4,7) pushed left from (5,7), then pushed boulder (9,10) east to (10,10) from (8,10). Now heading to Pokemon League via go.
 - [12:01, 8 badges, EverGrandeCity_PokemonLeague_1F] [12:02 Haiku] Victory Road done, Ever Grande League hall reached, healed. Party: Lopunny71 Minccino69 Greedent65 Staraptor66 Dubwool66 Stoutland68. Next: Elite Four (Sidney, Phoebe=Ghost, Glacia, Drake, Champion). Normal-type: Ghost immune to Normal/Fighting; Dark (Stoutland Crunch) hits Ghost.
 - [12:02, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: LOPUNNY:71 MINCCINO:69 GREEDENT:65 STARAPTOR:66 DUBWOOL:66 STOUTLAND:68. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:05, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: LOPUNNY:72 MINCCINO:70 GREEDENT:66 STARAPTOR:67 DUBWOOL:67 STOUTLAND:69. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL_MEGA:68.
+- [12:05, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:05, 8 badges, EverGrandeCity_SidneysRoom] [Haiku takeover 12:10] Sidney (Elite Four 1) beaten with Dubwool Double-Edge. Next: PHOEBE (Ghost), then Glacia, Drake, Champion.
+- [12:05, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: LOPUNNY:72 MINCCINO:70 GREEDENT:66 STARAPTOR:67 DUBWOOL:67 STOUTLAND:69. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:13, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:13, 8 badges, EverGrandeCity_PhoebesRoom] [Haiku 12:20] Phoebe (E4 2) beaten: Stoutland (Dark Crunch) + Greedent Bullet Seed + Hyper Potions/Revives. Ghosts immune to Normal: need Dark/Flying. Next: GLACIA (Ice), Drake, Champion.
+- [12:13, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: LOPUNNY:72 MINCCINO:70 GREEDENT:67 STARAPTOR:68 DUBWOOL:67 STOUTLAND:69. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE:67.
+- [12:16, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:17, 8 badges, EverGrandeCity_DrakesRoom] [Haiku 12:30] Glacia (E4 3) beaten on auto (Lopunny HJK did it). Next: DRAKE (Dragon), then Champion.
+- [12:17, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: LOPUNNY:73 MINCCINO:71 GREEDENT:67 STARAPTOR:68 DUBWOOL:68 STOUTLAND:69. Theirs: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70.
+- [12:21, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:22, 8 badges, EverGrandeCity_DrakesRoom] [12:30 Haiku] Drake (E4 4) beaten on auto (Lopunny carried, 21 turns). Next: CHAMPION (room beyond Drake's). Heal before the rematch-free final fight.
+- [12:22, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: LOPUNNY:73 MINCCINO:72 GREEDENT:68 STARAPTOR:69 DUBWOOL:68 STOUTLAND:70. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71.
+- [12:25, 8 badges, EverGrandeCity_HallOfFame] [12:35 Haiku] WALLACE (Champion) beaten on auto (Lopunny carried, 17 turns). Hall of Fame reached; credits rolling. Normal-monotype run complete.
+- [12:25, 8 badges, EverGrandeCity_HallOfFame] [12:27 Haiku] Hall of Fame reached, credits done (THE END), back at title. Champion Wallace beaten. Review filed. Run complete; nothing further required.
+- [12:26, 8 badges, LittlerootTown_BrendansHouse_2F] Run complete: Hall of Fame reached, 8 badges, Champion Wallace beaten, party LOPUNNY L73 lead. Review filed (6/10). No further action; the tool list has no `stop` tool, so the run ends here.

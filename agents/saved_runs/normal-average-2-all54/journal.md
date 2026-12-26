@@ -87,3 +87,14 @@
 - [10:40, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
 - [10:40, 8 badges, LavaridgeTown_Gym_1F] [10:45] Lost to Flannery once (auto), won by hand with Ursaring Earthquake (TM86 taught via use_item, forget Covet). Flannery's team: Fire-heavy, Camerupt Eruption and Torkoal Eruption crit hard vs full HP; Turtonator Shell Trap + Full Restore. Ground/Rock/Water moves matter. Lopunny/Swellow/Oinkologne/Dubwool used. Leaders rematch done: Wattson, Juan, Flannery. Next: Roxanne, Brawly, Norman, Winona, Tate, Liza (Winona/Tate/Liza are double-team-style? check). Mentor at Totem Den gives vouch needed for league.
 - [10:42, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: DUBWOOL:62 LOPUNNY:62 SWELLOW:63 PERSIAN:59 URSARING:65 OINKOLOGNE_F:62. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:43, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: DUBWOOL:62 LOPUNNY:62 SWELLOW:63 PERSIAN:59 URSARING:65 OINKOLOGNE_F:62. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:48, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:49, 8 badges, RustboroCity_PokemonCenter_1F] [10:50] Roxanne rematch won (auto, 26 turns). Next rematches: Brawly (Dewford), Norman (Slateport... check), Winona (Fortree), Tate & Liza (Mossdeep). Then Victory Road.
+- [10:52, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: DUBWOOL:62 LOPUNNY:63 SWELLOW:64 PERSIAN:60 URSARING:65 OINKOLOGNE_F:62. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [10:54, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [10:56, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: URSARING:65 LOPUNNY:63 SWELLOW:64 PERSIAN:61 DUBWOOL:62 OINKOLOGNE_F:63. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:58, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:59, 8 badges, PetalburgCity_PokemonCenter_1F] [10:58] Rematches won: Roxanne, Brawly, Norman (plus Flannery, Wattson earlier). Left: WINONA (Fortree), TATE & LIZA (Mossdeep, joint). Then Victory Road.
+- [11:05, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: URSARING:66 LOPUNNY:65 SWELLOW:65 PERSIAN:61 DUBWOOL:63 OINKOLOGNE_F:63. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [11:09, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [11:10, 8 badges, FortreeCity_PokemonCenter_1F] [11:05] Winona rematch won (auto, 17 turns). Left: TATE & LIZA (Mossdeep, joint gym). Then Victory Road.
