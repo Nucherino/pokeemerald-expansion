@@ -13,7 +13,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 3 | 1.0 | -0.3 | 9.0 |
 | NORMAN | 3 | 2 | 1.3 | -0.3 | 5.3 |
 | WINONA | 3 | 3 | 1.0 | -2.0 | 15.7 |
-| TATE_AND_LIZA | 3 | 1 | 1.0 | 1.0 | 1.0 |
+| TATE_AND_LIZA | 3 | 1 | 2.3 | 0.0 | 10.3 |
+| JUAN | 1 | 1 | 1.0 | 5.0 | 16.0 |
 
 ## rock-average-0-r2x54
 
@@ -50,6 +51,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 3: lost** (+0 above; before: 7 wild, 4 trainers, 18 min)
   - AGGRON:46 ROGGENROLA:51 GOLEM:52 COALOSSAL:48 GARGANACL:52 KLEAVOR:43
   - against CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **TATE_AND_LIZA, try 4: won** (+0 above; before: 0 wild, 0 trainers, 7 min)
+  - AGGRON:46 ROGGENROLA:52 GOLEM:52 COALOSSAL:49 GARGANACL:52 KLEAVOR:43
+  - against CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
 
 ## rock-average-1-r2x54
 
@@ -74,6 +78,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+1 above; before: 1 wild, 30 trainers, 57 min)
   - LYCANROC_MIDDAY:53 ROGGENROLA:52 BASTIODON:41 GOLEM:47 RAMPARDOS:45 GOLEM:49
   - against CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: won** (+5 above; before: 16 wild, 37 trainers, 92 min)
+  - GOLEM:56 ROGGENROLA:58 GOLEM:55 RAMPARDOS:53 LYCANROC_MIDDAY:59 TYRANITAR:54
+  - against CORSOLA:46 CLAMPERL:44 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
 
 ## rock-average-2-r2x54
 
@@ -97,4 +104,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 - **TATE_AND_LIZA, try 1: lost** (-3 above; before: 5 wild, 43 trainers, 92 min)
   - GOLEM:49 BARBARACLE:44 AERODACTYL:46 RAMPARDOS:47 GIGALITH:49 GOLEM:49
+  - against CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **TATE_AND_LIZA, try 2: won** (-1 above; before: 11 wild, 0 trainers, 11 min)
+  - GIGALITH:51 AERODACTYL:47 RAMPARDOS:49 GOLEM:50 GOLEM:50 DREDNAW:42
   - against CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52

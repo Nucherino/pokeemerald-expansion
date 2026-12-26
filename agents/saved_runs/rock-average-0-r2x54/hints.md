@@ -1,3 +1,4 @@
 - [0:06, 0 badges, OldaleTown] The quest says to meet Prof. Birch's child on Route 103 north of Oldale Town, but I walked Route 103 after getting my starter and found no rival there; where does the rival appear?
 - [1:01, 1 badges, Route116] After beating Roxanne, the quest says chase the Team Aqua thief east along Route 116, but Verdanturf and Mauville are unreachable; I can't see the way east.
 - [6:06, 6 badges, SlateportCity_SternsShipyard_1F] Quest says Captain Stern needs me at the harbor in Slateport City, but I can't find him in Stern's Shipyard (1F and 2F) or on Route 134/109; where is he?
+- [8:13, 7 badges, SeafloorCavern_Room5] In Seafloor Cavern (Team Aqua hideout, after Dive) I cannot find the way to the Aqua boss (Archie); the rooms are boulder puzzles and breakable rocks, and I have no Rock Smash.

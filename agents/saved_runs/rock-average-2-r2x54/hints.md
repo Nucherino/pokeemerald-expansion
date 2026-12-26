@@ -1,0 +1,1 @@
+- [8:53, 7 badges, SeafloorCavern_Room7] Quest log still says DIVE on Route 128 to reach Seafloor Cavern, though we are already inside the cavern; where do Team Aqua (Archie) and the story go next?

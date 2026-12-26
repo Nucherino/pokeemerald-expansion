@@ -1,0 +1,1 @@
+- [8:29, 8 badges, CaveOfOrigin_1F] Cave of Origin in Sootopolis: the legend (Groudon) is not reachable; the cave's floors look sealed. Where is the way to the legend, and does the story need the Red/Blue Orb or something first?

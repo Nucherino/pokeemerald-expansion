@@ -48,3 +48,18 @@
 - [6:48, 6 badges, Route120] (auto) Caught: PUPITAR:40. Party: GIGALITH:44 BARBARACLE:39 AERODACTYL:41 GOLEM:43 RAMPARDOS:41 GOLEM:43.
 - [7:08, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [7:30, 6 badges, LavaridgeTown_PokemonCenter_1F] Beat MAXIE at MagmaHideout_4F (Gigalith Power Gem won it). Healed next. Next story: check quest log; was heading to Mossdeep via Mt Chimney/Jagged Pass.
+- [8:02, 6 badges, MossdeepCity_Gym] Mossdeep Gym (twins Tate & Liza, 7th badge): beat Macey, Virgil, Nate, Hannah, Sylvia in gym. Healed at Mossdeep PC. Now heading to Tate and Liza.
+- [8:04, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GOLEM:49 BARBARACLE:44 AERODACTYL:46 RAMPARDOS:47 GIGALITH:49 GOLEM:49. Theirs: CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52.
+- [8:09, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_1: CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52. Party: GOLEM:49 BARBARACLE:44 AERODACTYL:46 RAMPARDOS:48 GIGALITH:50 GOLEM:49.
+- [8:10, 6 badges, Route124] (auto) Caught: DREDNAW:42. Party: GIGALITH:50 BARBARACLE:44 AERODACTYL:47 RAMPARDOS:48 GOLEM:49 GOLEM:49.
+- [8:19, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: GIGALITH:51 AERODACTYL:47 RAMPARDOS:49 GOLEM:50 GOLEM:50 DREDNAW:42. Theirs: CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52.
+- [8:21, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: GIGALITH:51 AERODACTYL:47 RAMPARDOS:49 GOLEM:50 GOLEM:50 DREDNAW:42. Theirs: CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52.
+- [8:23, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [8:23, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GIGALITH:52 AERODACTYL:48 RAMPARDOS:50 GOLEM:51 GOLEM:50 DREDNAW:42.
+- [8:24, 7 badges, MossdeepCity_PokemonCenter_1F] [8:30, 7 badges, Mossdeep PC] Beat Tate & Liza (Mind Badge). Lesson: Solrock/Lunatone have Levitate (Ground immune) and Solar Beam kills Rock/Water. Next: Team Magma raid at Mossdeep Space Center (Steven upstairs, Maxie). Party: Gigalith L52, Golem L51 x2, Rampardos L50, Drednaw L42, Aerodactyl L48 (Barbaracle in PC?). Consider Water/Fighting/Ice coverage.
+- [8:29, 7 badges, MossdeepCity_SpaceCenter_2F] [8:31, 7 badges, MossdeepCity_SpaceCenter_2F] Took over the run. Team: Gigalith L53, Aerodactyl L48, Rampardos L50, Golem L51 x2, Drednaw L43. Next: Team Magma raid at Space Center, Steven upstairs, then Maxie.
+- [8:49, 7 badges, SeafloorCavern_Room1] (auto) Caught: GLALIE:49. Party: DREDNAW:45 AERODACTYL:49 RAMPARDOS:52 GOLEM:52 GOLEM:51 GIGALITH:54.
+- [8:51, 7 badges, SeafloorCavern_Room5] (auto) Boulders in SeafloorCavern_Room5 were in the way and the tool took them off the map (the pushes are not played).
+- [8:53, 7 badges, SeafloorCavern_Room4] (auto) Caught: LYCANROC_MIDDAY:49. Party: GIGALITH:55 AERODACTYL:49 RAMPARDOS:52 GOLEM:52 GOLEM:52 DREDNAW:45.
+- [8:53, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [9:07, 7 badges, Route128] Seafloor Cavern done: beat Archie (story scene with Maxie/Steven). Caught Glalie (ICE/ROCK counts as Rock) and Lycanroc Midday, both in PC box1. Next: Sootopolis via dive on Route 126, Steven; then Wallace at Cave of Origin; then the Stonjourner trial in GraniteCave_1F (go to 'guardian').
