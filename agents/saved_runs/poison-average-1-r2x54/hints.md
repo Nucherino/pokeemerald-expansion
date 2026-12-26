@@ -1,0 +1,3 @@
+- [9:15, 8 badges, Route134] Route 134: quest says DIVE at the dark patch in the sea to open the sealed ruins; I can't see which water tile is the dark patch or what to face to dive.
+- [9:18, 8 badges, Route111] Desert Ruins door on Route 111 (directly above tile 29,88, in the big rock formation) will not open: stepping UP is blocked, so Regirock can't be reached. Is there a rock to smash or a condition needed?
+- [9:18, 8 badges, Route134] Route 134: where is the dive spot that opens the Desert Ruins (quest says DIVE on ROUTE 134)? I am surfing in the open sea and see no dark patch; how do I use Dive here?
