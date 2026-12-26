@@ -58,13 +58,15 @@ is lost, carry on from here:
   and the options for six screens (`app/dev_scripts/monotype_ui_options.py`). Also open with the owner: Juan (79%
   first try, target about 55), Wallace (92%, target 70-75), Brawly (48%), Tate & Liza (81%), the matchup hint
   (`TXT-012`), archiving the machines. Nothing of balance is simulated or built before their word.
-- Built in the round so far, on `dev`: `TLS-025` to `TLS-030`, `TLS-035`, `BUG-009` (the damaged save was the
-  harness loading a snapshot taken in the middle of a save, not the game). In work when this was written: the seven
-  wording tickets (one coder, branch `t/TXT-005`), `ANI-016`, and the route finder's batch (`TLS-037`, `039`, `040`,
-  `042`, `043`, `044`, `047` on `t/TLS-037`). Still to do: the other tool tickets in two batches (replies: `038`,
-  `041`, `048` to `051`; shops, heal, state, hints: `045`, `031`, `036`, `032`, `046`, `052`, `034`, `033`, `024`),
-  `UI-016`, `UI-017`, `SPR-003`, new versions of Rock Slide, Bite and Rock Tomb as before-and-after sheets
-  (`ANI-009`, `010`, `015`), then `dev` to `master`, a doc-keeper, and the round's row in `rounds.md`.
+- Built since the leads reported, on `dev` and `master` (`c1225935bb`): `TLS-025` to `TLS-030`, `TLS-035`, `BUG-009`,
+  `ANI-016`, the wording tickets `TXT-005` to `011`, the route finder's batch (`TLS-037`, `039`, `040`, `042`, `043`,
+  `044`, `047`) and the replies batch (`TLS-038`, `041`, `048` to `051`; a trip or a training now hands back after
+  90 seconds and a far trip flies first). The replies batch reached the round-2 machines while they played (a
+  checkout of the tool files; NORMAL has not been sent it: it waited for the owner's approval of its start line).
+  In work when this was written: `TLS-045`, `031`, `036`, `032`, `046`, `052`, `034`, `033`, `024` (one coder, branch
+  `t/TLS-045`) and `UI-016`, `UI-017`, `SPR-003` (one coder, `t/UI-016`). Still to do: new versions of Rock Slide,
+  Bite and Rock Tomb as before-and-after sheets (`ANI-009`, `010`, `015`), a doc-keeper, the rounds' rows in
+  `rounds.md`.
 - The owner's word on Dec 26, before deciding anything of the above: two more rounds of 54 games (three starters
   of every type, the same players), one after the other, to gather more tickets. The first starts when the fixes in
   work (the wording tickets, the route finder's batch, `ANI-016`) are on `master`; the second when the first has
