@@ -1,0 +1,1 @@
+- [9:39, 7 badges, SootopolisCity] Quest says dive Route 126 into Sootopolis and find Wallace in the Cave of Origin, but no walk or surf route to Cave of Origin from Sootopolis City is found; where is the way?

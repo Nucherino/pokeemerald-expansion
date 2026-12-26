@@ -14,6 +14,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 1 | 1.7 | 0.7 | 0.0 |
 | WINONA | 3 | 0 | 3.3 | -0.3 | 29.0 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | -0.7 | 8.7 |
+| JUAN | 3 | 3 | 1.0 | 0.3 | 11.7 |
 
 ## grass-average-0-r2x54
 
@@ -56,6 +57,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+0 above; before: 7 wild, 31 trainers, 108 min)
   - MEGANIUM:51 ROSELIA:48 TSAREENA:49 NUZLEAF:47 BRELOOM:48 SCEPTILE:44
   - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **JUAN, try 1: won** (+1 above; before: 14 wild, 19 trainers, 91 min)
+  - MEGANIUM:58 ROSELIA:54 TSAREENA:55 SCEPTILE:50 BRELOOM:52 DHELMISE:51
+  - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
 
 ## grass-average-1-r2x54
 
@@ -95,6 +99,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-1 above; before: 16 wild, 38 trainers, 133 min)
   - RILLABOOM:45 SCEPTILE:50 APPLETUN:48 VILEPLUME:49 SHIINOTIC:49 BRELOOM:46
   - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **JUAN, try 1: won** (+0 above; before: 12 wild, 28 trainers, 84 min)
+  - BRELOOM:52 SCEPTILE:57 APPLETUN:57 RILLABOOM:51 SHIINOTIC:54 VILEPLUME:55
+  - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
 
 ## grass-average-2-r2x54
 
@@ -137,3 +144,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-1 above; before: 3 wild, 23 trainers, 82 min)
   - JUMPLUFF:50 GLOOM:47 VOLTORB_HISUI:41 RILLABOOM:50 ROSELIA:46 NUZLEAF:49
   - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **JUAN, try 1: won** (+0 above; before: 9 wild, 33 trainers, 76 min)
+  - NUZLEAF:56 GLOOM:52 JUMPLUFF:57 RILLABOOM:56 VENUSAUR:52 SERPERIOR:52
+  - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
