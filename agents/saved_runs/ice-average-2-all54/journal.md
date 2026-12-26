@@ -86,3 +86,10 @@
 - [9:56, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GLACEON:56 BEARTIC:56 VANILLUXE:51 BEARTIC:55 WALREIN:60 BEARTIC:55. Theirs: LANTURN:53 MANTINE:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56.
 - [10:02, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [10:02, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GLACEON:56 BEARTIC:57 VANILLUXE:52 BEARTIC:56 WALREIN:61 BEARTIC:56.
+- [10:04, 8 badges, PacifidlogTown_PokemonCenter_1F] [10:05, 8 badges, PacifidlogTown PC] Took over after Juan badge (8 badges). Healed. Party: Glaceon L56, Beartic L57/56/56, Vanilluxe L52, Walrein L61. Next: Sky Pillar legends (3 needed for Victory Road), then leader rematches.
+- [10:12, 8 badges, CaveOfOrigin_B1F] [10:20, 8 badges] Sky Pillar 2F row y=5 are drop-holes to 1F (no route up; reported). Beat wild ARTICUNO in Cave of Origin B1F (legend 1/3). Next: Route119 Weather Institute 2F, WeatherScientist -> storm for Terra Cave (Groudon) / Marine Cave (Kyogre). Then 4 leader rematches.
+- [10:18, 8 badges, Route119] (auto) Caught: SNOM:58. Party: BEARTIC:58 BEARTIC:58 VANILLUXE:53 BEARTIC:57 WALREIN:62 GLACEON:58.
+- [10:43, 8 badges, TerraCave_End] (auto) Caught: GLASTRIER:54. Party: BEARTIC:59 BEARTIC:60 VANILLUXE:55 GLACEON:59 WALREIN:64 BEARTIC:59.
+- [10:44, 8 badges, TerraCave_End] [10:45, 8 badges] Caught GLASTRIER (Terra Cave, Route115 storm legend 2/3) via Master Ball; sent to PC box1 (party full). Got Mach Bike from Rydel. Next: Weather Institute 2F scientist for next storm (Marine Cave / Kyogre), then Victory Road needs 4 gym rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan).
+- [10:59, 8 badges, MarineCave_End] (auto) Caught: IRON_BUNDLE:55. Party: WALREIN:65 BEARTIC:62 VANILLUXE:56 GLACEON:61 BEARTIC:60 BEARTIC:60.
+- [10:59, 8 badges, MarineCave_End] [11:00, 8 badges] Legends 3/3 done: GLASTRIER (PC box1) and IRON_BUNDLE (PC box1) caught w/ Master Ball; Archie/Maxie bosses beaten. Victory Road now needs 4 gym leader rematches (0/4). Plan: Winona (Fortree), Wattson (Mauville), Flannery, Norman etc.

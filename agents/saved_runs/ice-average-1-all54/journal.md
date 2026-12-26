@@ -86,3 +86,13 @@
 - [10:20, 7 badges, ShoalCave_LowTideEntranceRoom] [10:20, 7 badges, ShoalCave_LowTideEntranceRoom] Resumed run (ice-average-1-all54). Next: climb Sky Pillar on Route 131 (east of Pacifidlog) to reach Wallace story target, then back to Sootopolis.
 - [10:20, 7 badges, ShoalCave_LowTideEntranceRoom] (auto) Caught: VULPIX_ALOLA:49. Party: GLACEON:54 FURRET:54 VANILLUXE:50 BEARTIC:56 PILOSWINE:58 ABOMASNOW:51.
 - [10:21, 7 badges, ShoalCave_LowTideEntranceRoom] (auto) Caught: CETODDLE:49. Party: GLACEON:55 FURRET:54 VANILLUXE:50 BEARTIC:56 PILOSWINE:58 ABOMASNOW:51.
+- [10:56, 7 badges, SootopolisCity] Sootopolis: Maxie/Archie/Wallace cutscene done (got HM07 Waterfall). Dialogue needed talking to Archie from (34,36) facing up. Next: Juan's Gym in Sootopolis for badge 8.
+- [10:57, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: PILOSWINE:59 FURRET:55 VANILLUXE:51 BEARTIC:57 GLACEON:55 ABOMASNOW:53. Theirs: LANTURN:53 MANTINE:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56.
+- [11:01, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [11:01, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: PILOSWINE:60 FURRET:55 VANILLUXE:52 BEARTIC:58 GLACEON:56 ABOMASNOW:53.
+- [11:11, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ARTICUNO:50. Party: PILOSWINE:61 FURRET:57 VANILLUXE:53 BEARTIC:59 GLACEON:57 ABOMASNOW:54.
+- [11:11, 8 badges, CaveOfOrigin_B1F] [11:1x, 8 badges, Sootopolis] Legend 1: Articuno caught (Master Ball) in CaveOfOrigin_B1F (9,13), now in PC BOX1. Wild Baxcalibur earlier fainted. Next: Route119 WeatherInstitute_2F WeatherScientist for storm caves (TerraCave / MarineCave legendaries), then gym rematches x4 (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan).
+- [11:13, 8 badges, CaveOfOrigin_1F] (auto) Caught: GLALIE:57. Party: ABOMASNOW:55 FURRET:57 VANILLUXE:54 BEARTIC:59 GLACEON:58 PILOSWINE:61.
+- [11:17, 8 badges, Route120] (auto) Caught: ARCTOZOLT:58. Party: GLACEON:58 FURRET:57 VANILLUXE:54 BEARTIC:60 ABOMASNOW:55 PILOSWINE:62.
+- [11:32, 8 badges, MauvilleCity_PokemonCenter_1F] Lapras (wild, Water/Ice, Lv59) on Route119: threw both Great Balls at full HP-ish, then KO'd it with Earthquake/Superpower by mistake (no weakening/ball left). Lesson: weaken lightly before balls and keep Master Ball for legends. Now Mauville healed. Next: storm on Route127 (go to="storm") for MarineCave legend (Kyogre-type), then Terra cave legend, then 4 gym rematches.
+- [11:36, 8 badges, Route127] (auto) Caught: LAPRAS:59. Party: PILOSWINE:63 FURRET:58 VANILLUXE:55 BEARTIC:61 ABOMASNOW:56 GLACEON:60.

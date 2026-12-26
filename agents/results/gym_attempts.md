@@ -14,7 +14,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 0 | 2.3 | 1.3 | 27.7 |
 | WINONA | 3 | 3 | 1.0 | -1.3 | 7.3 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 2.0 | 4.3 |
-| JUAN | 1 | 1 | 1.0 | 4.0 | 19.0 |
+| JUAN | 3 | 3 | 1.0 | 3.3 | 21.3 |
+| JUAN rematch | 1 | 1 | 1.0 | 2.0 | 0.0 |
+| WINONA rematch | 1 | 1 | 1.0 | 7.0 | 6.0 |
 
 ## ice-average-0-all54
 
@@ -48,6 +50,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+0 above; before: 6 wild, 52 trainers, 101 min)
   - GLALIE:51 ABOMASNOW:46 AVALUGG:48 BEARTIC:48 ABOMASNOW:48 MINUN:49
   - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **JUAN, try 1: won** (+3 above; before: 27 wild, 44 trainers, 143 min)
+  - ABOMASNOW:53 GLACEON:54 AVALUGG:55 BEARTIC:56 ABOMASNOW:54 GLALIE:59
+  - against LANTURN:53 MANTINE:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **JUAN rematch, try 1: won** (+2 above; before: 0 wild, 0 trainers, 4 min)
+  - ABOMASNOW:54 GLACEON:55 AVALUGG:56 BEARTIC:56 ABOMASNOW:54 GLALIE:60
+  - against LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
 
 ## ice-average-1-all54
 
@@ -93,6 +101,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+2 above; before: 2 wild, 45 trainers, 86 min)
   - ABOMASNOW:47 FURRET:50 VANILLUXE:46 BEARTIC:50 GLACEON:48 PILOSWINE:53
   - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **JUAN, try 1: won** (+3 above; before: 18 wild, 36 trainers, 96 min)
+  - PILOSWINE:59 FURRET:55 VANILLUXE:51 BEARTIC:57 GLACEON:55 ABOMASNOW:53
+  - against LANTURN:53 MANTINE:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
 
 ## ice-average-2-all54
 
@@ -129,3 +140,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+4 above; before: 19 wild, 30 trainers, 110 min)
   - GLACEON:56 BEARTIC:56 VANILLUXE:51 BEARTIC:55 WALREIN:60 BEARTIC:55
   - against LANTURN:53 MANTINE:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **WINONA rematch, try 1: won** (+7 above; before: 6 wild, 16 trainers, 62 min)
+  - WALREIN:65 BEARTIC:62 VANILLUXE:56 GLACEON:61 BEARTIC:60 BEARTIC:60
+  - against GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
