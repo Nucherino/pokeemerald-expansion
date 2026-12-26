@@ -13,6 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 2 | 1.7 | 0.7 | 16.3 |
 | NORMAN | 3 | 3 | 1.0 | -0.7 | 0.0 |
 | WINONA | 3 | 1 | 1.7 | -2.0 | 20.3 |
+| TATE_AND_LIZA | 3 | 3 | 1.0 | -1.3 | 4.7 |
 
 ## steel-average-0-r2x54
 
@@ -43,6 +44,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (-2 above; before: 36 wild, 4 trainers, 51 min)
   - TINKATON:42 TOGEDEMARU:37 BISHARP:41 BRONZONG:43 LAIRON:39 PERRSERKER:41
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (-3 above; before: 1 wild, 38 trainers, 83 min)
+  - PERRSERKER:49 TOGEDEMARU:45 TINKATON:49 BRONZONG:48 AGGRON:45 KINGAMBIT:49
+  - against CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
 
 ## steel-average-1-r2x54
 
@@ -76,6 +80,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (-2 above; before: 11 wild, 1 trainers, 17 min)
   - BISHARP:43 SKARMORY:40 BISHARP:42 BISHARP:42 BRONZONG:42 DOUBLADE:41
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+0 above; before: 6 wild, 27 trainers, 65 min)
+  - KINGAMBIT:52 SKARMORY:46 KINGAMBIT:49 KINGAMBIT:49 BRONZONG:48 DOUBLADE:48
+  - against CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
 
 ## steel-average-2-r2x54
 
@@ -103,3 +110,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-2 above; before: 7 wild, 46 trainers, 83 min)
   - BRONZONG:39 DUGTRIO_ALOLA:40 MAGNETON:43 KLINKLANG:43 BISHARP:40 LAIRON:38
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (-1 above; before: 7 wild, 41 trainers, 100 min)
+  - KLINKLANG:51 KINGAMBIT:49 MAGNETON:50 AGGRON:44 TOGEDEMARU:45 DUGTRIO_ALOLA:46
+  - against CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
