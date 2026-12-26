@@ -15,8 +15,10 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 2 | 1.3 | -1.3 | 10.0 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 0.0 | 10.3 |
 | JUAN | 3 | 3 | 1.0 | 8.7 | 71.3 |
-| WATTSON rematch | 2 | 1 | 1.5 | 12.0 | 3.5 |
-| FLANNERY rematch | 2 | 1 | 1.5 | 12.0 | 0.0 |
+| WATTSON rematch | 3 | 2 | 1.3 | 11.7 | 4.0 |
+| FLANNERY rematch | 3 | 2 | 1.3 | 11.7 | 0.0 |
+| WINONA rematch | 2 | 2 | 1.0 | 12.5 | 0.0 |
+| NORMAN rematch | 2 | 2 | 1.0 | 12.0 | 0.0 |
 | ROXANNE rematch | 2 | 2 | 1.0 | 11.5 | 4.5 |
 | BRAWLY rematch | 2 | 2 | 1.0 | 12.0 | 0.5 |
 | SIDNEY | 2 | 1 | 1.5 | 7.0 | 9.0 |
@@ -24,8 +26,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | GLACIA | 2 | 2 | 1.0 | 5.5 | 0.0 |
 | DRAKE | 2 | 2 | 1.0 | 4.5 | 0.0 |
 | WALLACE | 2 | 2 | 1.0 | 4.5 | 0.0 |
-| NORMAN rematch | 1 | 1 | 1.0 | 13.0 | 0.0 |
-| WINONA rematch | 1 | 1 | 1.0 | 14.0 | 0.0 |
 
 ## steel-average-0-all54
 
@@ -62,6 +62,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+10 above; before: 122 wild, 35 trainers, 228 min)
   - BRONZONG:62 KINGAMBIT:62 KINGAMBIT:61 TINKATON:62 KLINKLANG:64 METAGROSS:62
   - against CRAWDAUNT:53 LUDICOLO:53 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
+- **WATTSON rematch, try 1: won** (+11 above; before: 5 wild, 12 trainers, 53 min)
+  - KLINKLANG:69 KINGAMBIT:67 KINGAMBIT:65 TINKATON:67 METAGROSS:64 BRONZONG:64
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+11 above; before: 0 wild, 0 trainers, 3 min)
+  - KLINKLANG:69 KINGAMBIT:67 KINGAMBIT:66 TINKATON:67 METAGROSS:65 BRONZONG:65
+  - against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WINONA rematch, try 1: won** (+11 above; before: 0 wild, 0 trainers, 5 min)
+  - KLINKLANG:69 KINGAMBIT:68 KINGAMBIT:66 TINKATON:67 METAGROSS:65 BRONZONG:65
+  - against GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **NORMAN rematch, try 1: won** (+11 above; before: 0 wild, 0 trainers, 4 min)
+  - KLINKLANG:69 KINGAMBIT:68 KINGAMBIT:67 TINKATON:68 METAGROSS:65 BRONZONG:66
+  - against GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
 
 ## steel-average-1-all54
 
