@@ -2,7 +2,7 @@
 id: ANI-023
 team: animation
 title: Zen Headbutt: two seconds of a purple ball sitting on the user
-status: open
+status: approved
 needs_owner: yes
 size: normal
 seen: 19
@@ -23,3 +23,4 @@ Show each alternative to the owner as a sheet and GIF next to today's (`uv run t
 
 ## Log
 - Round 3 (r3x54): Zen Headbutt 62 uses in 6 games. `seen` is now the games of all three rounds together.
+- Dec 26, the owner's picks from the three-round report: yes to the new animation (Zen Headbutt). It comes from its proposal branch into dev.

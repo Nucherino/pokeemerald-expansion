@@ -2,7 +2,7 @@
 id: BAL-014
 team: balance
 title: Some types are much harder than others at single early Gyms
-status: open
+status: approved
 needs_owner: yes
 size: normal
 seen: 68
@@ -23,3 +23,4 @@ None of these options was simulated or played. Numbers: agents/results/balance_a
 - Balance round on all54: filed from the digest. Nothing built.
 - Round 2 (r2x54), agents/results/balance_r2x54.md: Both rounds, Gym pairs lost 6/6: Grass at Winona, Ice at Norman; 5/6: Dark and Fairy at Winona, Dragon and Ice at Flannery, Fire at Roxanne, Fire, Grass and Steel at Brawly. Chance alone would give 2 or 3 such pairs, there are 10. Ground at Brawly and Poison at Roxanne are now 4/6. Recommendation: option B for these pairs, the two 6/6 first. Whether each already has four levels of relief was not checked.
 - Round 3 (r3x54), agents/results/balance_r3x54.md: Three rounds: 7 Gym pairs lost 7 or more of 9 (chance about 2): Grass Winona 8/9, Dark Winona, Dragon Flannery, Fire Brawly, Ice Flannery, Ice Norman, Poison Juan 7/9. Five of them carry a level bump today (Winona Grass and Dark +2, Flannery Dragon +2, Norman Ice +1, Juan Poison +1). Recommendation: set those to 0; then look at Ice at Flannery and Fire at Brawly.
+- Dec 26, the owner's picks from the three-round report: B7 option B: the added levels off for the five pairs (Winona against Grass and Dark, Flannery against Dragon, Norman against Ice, Juan against Poison). Tried in the simulator first; the numbers go to the owner before it reaches dev.

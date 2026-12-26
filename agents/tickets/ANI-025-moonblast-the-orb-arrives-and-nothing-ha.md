@@ -2,7 +2,7 @@
 id: ANI-025
 team: animation
 title: Moonblast: the orb arrives and nothing happens
-status: open
+status: approved
 needs_owner: yes
 size: normal
 seen: 30
@@ -19,3 +19,4 @@ When the orb lands: a big burst of white and pink light on the target, a flash a
 
 ## Log
 - Round 3 (r3x54): filed from the sheet; not yet drawn.
+- Dec 26, the owner's picks from the three-round report: yes to the new animation (Moonblast). It comes from its proposal branch into dev.

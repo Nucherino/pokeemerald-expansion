@@ -2,7 +2,7 @@
 id: BAL-012
 team: balance
 title: Wallace is won 92% of first tries, target 70 to 75
-status: open
+status: approved
 needs_owner: yes
 size: normal
 seen: 118
@@ -23,3 +23,4 @@ None of these options was simulated or played. Numbers: agents/results/balance_a
 - Balance round on all54: filed from the digest. Nothing built.
 - Round 2 (r2x54), agents/results/balance_r2x54.md: 37/44 (84%) recorded first tries, players about 1 level lower. Both rounds 83/94 (88%), 89% counting unrecorded wins; bad matchup 26/28. Cleared without a loss: 24/54 and 19/49 (42% together). Level has little effect near 90% (about 2 points a level), so a plain level rise does little. Recommendation: new option E, give back one level of relief to the bad-matchup types.
 - Round 3 (r3x54), agents/results/balance_r3x54.md: Three rounds: mean 87 (explorers 88, flyers 85) against 70-75; 82% with a Mega, 81% without. League cleared without a loss 42%. Recommendation: accept about 85; reaching 72 by levels would take about 7.
+- Dec 26, the owner's picks from the three-round report: B5 option D: no level change; better held items and moves on Wallace's two weakest Pokémon and smarter switching, tuned to about 80%. Tried in the simulator first; the numbers go to the owner before it reaches dev.

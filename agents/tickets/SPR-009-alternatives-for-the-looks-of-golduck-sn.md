@@ -2,7 +2,7 @@
 id: SPR-009
 team: sprites
 title: Alternatives for the looks of Golduck, Snover, Coalossal, Avalugg
-status: open
+status: approved
 needs_owner: yes
 size: normal
 seen: 3
@@ -45,3 +45,4 @@ Draw, for each Pokemon, the picture now and two or three alternatives, as for SP
   it gains less than the others.
 - Round r3x54 (51 games, 17 types): used again, trainer battles: Golduck 487 (3 games), Snover 579 (3), Coalossal 145 (1), Avalugg none. None of the 457 reviews and no bug
   report calls any of them dull, plain or ugly, or comments on its looks. `seen` 3: the third round they were fielded.
+- Dec 26, the owner's picks from the three-round report: Snover A, Avalugg A; Golduck and Coalossal stay as they are.

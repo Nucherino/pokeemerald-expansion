@@ -2,7 +2,7 @@
 id: UI-019
 team: ui
 title: Pokedex list: mostly '----------' rows, the type's own kinds are hard to find
-status: open
+status: approved
 needs_owner: yes
 size: normal
 seen: 20
@@ -27,3 +27,4 @@ Three options to draw: (A) a small dot or chip in the type's colour on the rows 
 - Dec 26, round 2 (48 games): 7 games more. "in a monotype run it takes a lot of scrolling to find the Fairy species you
   need" (fairy-2). Nobody named the type-coloured numbers.
 - Dec 26, round 3 (tag r3x54, 51 games, 49 finished): 8 games more. "the list shows every species ... so a Water-type run has to scroll past many Pokemon it can never use" (water-2). Again nobody named the type-coloured numbers.
+- Dec 26, the owner's picks from the three-round report: U3 option A: your type's numbers on a filled chip.

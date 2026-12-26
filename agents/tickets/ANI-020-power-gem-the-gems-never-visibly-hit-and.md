@@ -2,7 +2,7 @@
 id: ANI-020
 team: animation
 title: Power Gem: the gems never visibly hit, and the target does not react
-status: open
+status: approved
 needs_owner: yes
 size: normal
 seen: 21
@@ -23,3 +23,4 @@ Show each alternative to the owner as a sheet and GIF next to today's (`uv run t
 
 ## Log
 - Round 3 (r3x54): Power Gem 81 uses in 8 games. `seen` is now the games of all three rounds together.
+- Dec 26, the owner's picks from the three-round report: yes to the new animation (Power Gem). It comes from its proposal branch into dev.

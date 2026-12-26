@@ -2,7 +2,7 @@
 id: UI-010
 team: ui
 title: Grey out Fly and Flash in the party menu where they can't be used
-status: open
+status: approved
 needs_owner: yes
 size: small
 seen: 5
@@ -31,3 +31,4 @@ Grey them out there.
   app/src/party_menu.c, a colour and a test for 'can it be used here' that changes nothing (the SetUpFieldMove_*
   functions set callbacks, so they can't just be called), about 30 lines; B about 15; C about 30 more for the reasons.
 - Dec 26, round 3 (tag r3x54, 51 games, 49 finished): 0 games asked.
+- Dec 26, the owner's picks from the three-round report: U9 option A: what cannot be used here is pale grey.

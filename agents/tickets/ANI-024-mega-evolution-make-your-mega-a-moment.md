@@ -2,7 +2,7 @@
 id: ANI-024
 team: animation
 title: Mega Evolution: make your Mega a moment
-status: open
+status: approved
 needs_owner: yes
 size: hard
 seen: 34
@@ -19,3 +19,4 @@ For the owner, pictures first. The reveal should be the peak: a burst and a scre
 
 ## Log
 - Round 3 (r3x54): filed from the sheet; not yet drawn.
+- Dec 26, the owner's picks from the three-round report: yes to the new animation (the Mega Evolution sequence, the player's and a boss's). It comes from its proposal branch into dev.

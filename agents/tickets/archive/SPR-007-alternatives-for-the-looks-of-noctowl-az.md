@@ -2,7 +2,7 @@
 id: SPR-007
 team: sprites
 title: Alternatives for the looks of Noctowl, Azumarill, Banette, Emolga
-status: open
+status: dropped
 needs_owner: yes
 size: normal
 seen: 3
@@ -44,3 +44,4 @@ Draw, for each Pokemon, the picture now and two or three alternatives, as for SP
   membrane along both sides; C both, and yellow in both ears.
 - Round r3x54 (51 games, 17 types): used again, trainer battles: Noctowl 950 (5 games), Azumarill 713 (4), Banette 468 (3), Emolga 503 (3). None of the 457 reviews and no bug
   report calls any of them dull, plain or ugly, or comments on its looks. `seen` 3: the third round they were fielded.
+- Dec 26, the owner's picks from the three-round report: all four stay as they are. Dropped; the variants stay in app/dev_scripts/monotype_sprite_looks.py.

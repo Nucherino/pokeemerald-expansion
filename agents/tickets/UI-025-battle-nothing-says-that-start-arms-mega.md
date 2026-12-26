@@ -2,7 +2,7 @@
 id: UI-025
 team: ui
 title: Battle: nothing says that START arms Mega Evolution, and the trigger has no label
-status: open
+status: approved
 needs_owner: yes
 size: small
 seen: 1
@@ -37,3 +37,4 @@ Three options to draw: (A) a small START tab on the trigger, in the style of the
   app/src/battle_interface.c and battle_gimmick.c, about 50 lines. B, A plus a chip sprite, about 30 more. C, A plus
   the plate sprite, the box's colours in battle_controller_player.c and a colour per Mega Stone (from its item icon's
   palette), about 100 lines. Words: app/data/scripts/monotype_trials.inc and the quest log, about 10.
+- Dec 26, the owner's picks from the three-round report: U10 option A: a START MEGA tab stands on the mark (part of idea I8, which the owner also said yes to).

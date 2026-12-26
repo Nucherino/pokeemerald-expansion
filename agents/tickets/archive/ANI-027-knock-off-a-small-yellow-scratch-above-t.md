@@ -2,7 +2,7 @@
 id: ANI-027
 team: animation
 title: Knock Off: a small yellow scratch above the target's head
-status: open
+status: dropped
 needs_owner: yes
 size: small
 seen: 29
@@ -19,3 +19,4 @@ A large dark swipe across the middle of the target, a darkened field, the target
 
 ## Log
 - Round 3 (r3x54): filed from the sheet; not yet drawn.
+- Dec 26, the owner's picks from the three-round report: Knock Off keeps its current animation. Dropped; the proposal is not taken from its branch.

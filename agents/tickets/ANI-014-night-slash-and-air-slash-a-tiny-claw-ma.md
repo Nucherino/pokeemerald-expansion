@@ -2,7 +2,7 @@
 id: ANI-014
 team: animation
 title: Night Slash and Air Slash: a tiny claw mark in a long fade
-status: open
+status: approved
 needs_owner: yes
 size: normal
 seen: 42
@@ -24,3 +24,4 @@ Show each alternative to the owner as a sheet and GIF next to today's (`uv run t
 ## Log
 - Round 2 (r2x54): Night Slash 26 uses in 3 games, Air Slash 84 in 15.
 - Round 3 (r3x54): Air Slash 113 uses in 11 games, Night Slash 107 in 9. `seen` is now the games of all three rounds together.
+- Dec 26, the owner's picks from the three-round report: yes to the new animation (Night Slash and Air Slash). It comes from its proposal branch into dev.

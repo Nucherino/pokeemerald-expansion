@@ -2,7 +2,7 @@
 id: SPR-005
 team: sprites
 title: Alternatives for the looks of Abomasnow, Cyclizar, Goodra, Granbull
-status: open
+status: approved
 needs_owner: yes
 size: normal
 seen: 3
@@ -42,3 +42,4 @@ Draw, for each Pokemon, the picture now and two or three alternatives at four ti
 - Round r2x54: used again, trainer battles (round 1 in brackets): Abomasnow 489 (407), 3 final teams; Cyclizar 517 (693), 1; Goodra 214 (435), 2; Granbull 466 (719), 2. No player review names any of them for their looks.
 - Round r3x54 (51 games, 17 types): used again, trainer battles: Abomasnow 357 (3 games), Cyclizar 602 (3), Goodra 331 (3), Granbull 678 (3); Mega Abomasnow was also used (ICE album). None of the 457 reviews and no bug
   report calls any of them dull, plain or ugly, or comments on its looks. `seen` 3: the third round they were fielded.
+- Dec 26, the owner's picks from the three-round report: Abomasnow A; Cyclizar, Goodra and Granbull stay as they are.

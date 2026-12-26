@@ -2,7 +2,7 @@
 id: UI-021
 team: ui
 title: Town map: nothing shows where to go next, and your own spot is easy to miss
-status: open
+status: dropped
 needs_owner: yes
 size: normal
 seen: 15
@@ -26,3 +26,4 @@ Three options to draw: (A) a blinking mark on the next Gym or goal town; (B) a b
 - Dec 26, round 2 (48 games): 6 games more asked for the next goal or their own spot. "nothing on the map says where the
   next goal is" (dragon-2). The wish for a key to the marks is UI-024.
 - Dec 26, round 3 (tag r3x54, 51 games, 49 finished): 3 games more (psychic-0, steel-0, fighting-1). "nothing shows whether the map has marked places or where to go next" (psychic-0).
+- Dec 26, the owner's picks from the three-round report: U5: the owner keeps the screen as it is now. Dropped; the option sheet stays in app/dev_scripts/monotype_ui_options.py.

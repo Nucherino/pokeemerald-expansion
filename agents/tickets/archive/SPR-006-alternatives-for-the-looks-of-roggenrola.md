@@ -2,7 +2,7 @@
 id: SPR-006
 team: sprites
 title: Alternatives for the looks of Roggenrola, Arbok, Poliwhirl, Dubwool
-status: open
+status: dropped
 needs_owner: yes
 size: normal
 seen: 3
@@ -44,3 +44,4 @@ Draw, for each Pokemon, the picture now and two or three alternatives at four ti
 - Round r2x54: used again, trainer battles (round 1 in brackets): Arbok 961 (710), 3 final teams; Roggenrola 523 (822), 0; Poliwhirl 269 (673), 0; Dubwool not yet seen (Normal is not collected). No player review names any of them for their looks.
 - Round r3x54 (51 games, 17 types): used again, trainer battles: Roggenrola 443 (2 games), Arbok 629 (3), Poliwhirl 570 (3), Dubwool none (no Normal games). None of the 457 reviews and no bug
   report calls any of them dull, plain or ugly, or comments on its looks. `seen` 3: the third round they were fielded.
+- Dec 26, the owner's picks from the three-round report: all four stay as they are. Dropped; the variants stay in app/dev_scripts/monotype_sprite_looks.py.

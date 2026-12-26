@@ -2,7 +2,7 @@
 id: UI-026
 team: ui
 title: Pokedex info page: the 'Weak to' line is small and crowded into the lower left
-status: open
+status: dropped
 needs_owner: yes
 size: normal
 seen: 5
@@ -37,3 +37,4 @@ Three options to draw: (A) a shorter description box (three lines, smaller gap) 
   app/graphics/pokedex/hgss/tilemap_info_screen.bin: C about 15 lines and a small tilemap edit; A about 40 (the
   description is rewrapped by code) and the box's top edge; B about 60, with footprint, type icons and HT/WT moved. The
   page shown right after a catch is the same one and changes with it.
+- Dec 26, the owner's picks from the three-round report: U11: the owner keeps the screen as it is now. Dropped; the option sheet stays in app/dev_scripts/monotype_ui_options.py.

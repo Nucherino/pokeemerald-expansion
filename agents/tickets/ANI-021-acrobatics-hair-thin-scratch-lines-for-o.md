@@ -2,7 +2,7 @@
 id: ANI-021
 team: animation
 title: Acrobatics: hair-thin scratch lines for over a second
-status: open
+status: approved
 needs_owner: yes
 size: normal
 seen: 20
@@ -23,3 +23,4 @@ Show each alternative to the owner as a sheet and GIF next to today's (`uv run t
 
 ## Log
 - Round 3 (r3x54): Acrobatics 28 uses in 6 games. `seen` is now the games of all three rounds together.
+- Dec 26, the owner's picks from the three-round report: yes to the new animation (Acrobatics). It comes from its proposal branch into dev.

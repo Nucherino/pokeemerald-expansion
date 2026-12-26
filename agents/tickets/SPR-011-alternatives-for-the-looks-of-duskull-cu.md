@@ -2,7 +2,7 @@
 id: SPR-011
 team: sprites
 title: Alternatives for the looks of Duskull, Cubchoo, Swellow, Perrserker
-status: open
+status: approved
 needs_owner: yes
 size: normal
 seen: 9
@@ -41,3 +41,4 @@ Draw, for each Pokemon, the picture now and two or three alternatives, as for SP
 - Perrserker: A (best) steel glint on horns and cap, a bluer ruff (modest: little changes); B warm ruff with lit locks;
   C a riveted blue-steel helmet (its front turns blue too: the biggest change of identity of the eight).
 - Checks: as in SPR-010.
+- Dec 26, the owner's picks from the three-round report: Duskull A; Cubchoo, Swellow and Perrserker stay as they are.

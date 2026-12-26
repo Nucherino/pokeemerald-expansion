@@ -2,7 +2,7 @@
 id: ANI-028
 team: animation
 title: Bug Buzz: the sound waves stay on the user and never reach the target
-status: open
+status: approved
 needs_owner: yes
 size: normal
 seen: 24
@@ -19,3 +19,4 @@ Rings that travel to the target, the target shaking while they hit, and a flash 
 
 ## Log
 - Round 3 (r3x54): filed from the sheet; not yet drawn.
+- Dec 26, the owner's picks from the three-round report: yes to the new animation (Bug Buzz). It comes from its proposal branch into dev.

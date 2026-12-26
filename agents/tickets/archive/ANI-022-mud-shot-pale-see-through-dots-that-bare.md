@@ -2,7 +2,7 @@
 id: ANI-022
 team: animation
 title: Mud Shot: pale see-through dots that barely show
-status: open
+status: dropped
 needs_owner: yes
 size: normal
 seen: 33
@@ -23,3 +23,4 @@ Show each alternative to the owner as a sheet and GIF next to today's (`uv run t
 
 ## Log
 - Round 3 (r3x54): Mud Shot 64 uses in 9 games. `seen` is now the games of all three rounds together.
+- Dec 26, the owner's picks from the three-round report: Mud Shot keeps its current animation. Dropped; the proposal is not taken from its branch.

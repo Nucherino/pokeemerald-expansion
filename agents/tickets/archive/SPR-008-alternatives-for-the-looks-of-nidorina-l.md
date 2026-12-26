@@ -2,7 +2,7 @@
 id: SPR-008
 team: sprites
 title: Alternatives for the looks of Nidorina, Liepard, Grumpig, Machamp
-status: open
+status: dropped
 needs_owner: yes
 size: normal
 seen: 3
@@ -44,3 +44,4 @@ Draw, for each Pokemon, the picture now and two or three alternatives, as for SP
 - Machamp: A blue skin, muscles cut in; B warm tan-grey skin; C (best) A with a champion's belt across the back.
 - Round r3x54 (51 games, 17 types): used again, trainer battles: Nidorina 778 (3 games), Liepard 524 (3), Grumpig 809 (3), Machamp 547 (3). None of the 457 reviews and no bug
   report calls any of them dull, plain or ugly, or comments on its looks. `seen` 3: the third round they were fielded.
+- Dec 26, the owner's picks from the three-round report: all four stay as they are. Dropped; the variants stay in app/dev_scripts/monotype_sprite_looks.py.

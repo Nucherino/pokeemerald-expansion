@@ -2,7 +2,7 @@
 id: UI-024
 team: ui
 title: Town map: no key to its marks, and only the place under the cursor is named
-status: open
+status: dropped
 needs_owner: yes
 size: normal
 seen: 11
@@ -32,3 +32,4 @@ place under the cursor has (GYM, CENTER, not yet visited); (C) short town names 
   pokenav_region_map.c (about 50 lines); B pokenav_region_map.c, field_region_map.c and a table in
   app/src/monotype/data/ (about 100 lines); C region_map.c and name graphics (new art, about 100 lines).
 - Dec 26, round 3 (tag r3x54, 51 games, 49 finished): 3 games more (dragon-1, ice-2, steel-0). "the markers have no legend ... you cannot tell which" (dragon-1).
+- Dec 26, the owner's picks from the three-round report: U8: the owner keeps the screen as it is now. Dropped; the option sheet stays in app/dev_scripts/monotype_ui_options.py.

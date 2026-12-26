@@ -2,7 +2,7 @@
 id: UI-023
 team: ui
 title: Quest log: the header reads 'Done 0' after Badges and the Hall of Fame
-status: open
+status: approved
 needs_owner: yes
 size: small
 seen: 15
@@ -33,3 +33,4 @@ count rises with the game.
   app/src/monotype/quest_log.c DrawHeader (under 10 lines); C quest_log.c and mentor.c, new entries and texts (about 80
   lines).
 - Dec 26, round 3 (tag r3x54, 51 games, 49 finished): 4 games more (dragon-0, fairy-1, fairy-2, fire-2). "the header says \"Open 7 / Done 0\" even though we have 5 badges" (fairy-1).
+- Dec 26, the owner's picks from the three-round report: U7 option B: the header shows story progress, Badges won.

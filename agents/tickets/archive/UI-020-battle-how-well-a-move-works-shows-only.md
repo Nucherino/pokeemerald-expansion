@@ -2,7 +2,7 @@
 id: UI-020
 team: ui
 title: Battle: how well a move works shows only as a small arrow for the chosen move
-status: open
+status: dropped
 needs_owner: yes
 size: normal
 seen: 27
@@ -26,3 +26,4 @@ Three options to draw: (A) each of the four moves in its type's colour; (B) a sm
 - Dec 26, round 2 (48 games): 10 games more, mostly asking for every move's type or effect before picking. "it is hard
   to tell at a glance which move is which type or how strong it is" (ground-2).
 - Dec 26, round 3 (tag r3x54, 51 games, 49 finished): 12 games more asked for type, power or effectiveness of all four moves. "the move list shows only the name and PP, with no type or power, so a monotype player has to remember which of the four moves hits the foe" (bug-2). L MOVE INFO already shows power and accuracy of the chosen move; no player named it.
+- Dec 26, the owner's picks from the three-round report: U4: the owner keeps the screen as it is now. Dropped; the option sheet stays in app/dev_scripts/monotype_ui_options.py.

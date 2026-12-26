@@ -2,7 +2,7 @@
 id: ANI-011
 team: animation
 title: Take Down: a 90-power tackle that is one small star
-status: open
+status: approved
 needs_owner: yes
 size: normal
 seen: 34
@@ -25,3 +25,4 @@ Show each alternative to the owner as a sheet and GIF next to today's (`uv run t
 ## Log
 - Round 2 (r2x54): 27 uses in 9 games.
 - Round 3 (r3x54): Take Down 68 uses in 12 games. `seen` is now the games of all three rounds together.
+- Dec 26, the owner's picks from the three-round report: yes to the new animation (Take Down). It comes from its proposal branch into dev.

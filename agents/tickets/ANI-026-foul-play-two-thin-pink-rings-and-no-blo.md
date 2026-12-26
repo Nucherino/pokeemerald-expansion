@@ -2,7 +2,7 @@
 id: ANI-026
 team: animation
 title: Foul Play: two thin pink rings and no blow
-status: open
+status: approved
 needs_owner: yes
 size: normal
 seen: 15
@@ -19,3 +19,4 @@ A heavy dark blow: the target's own shadow or a black claw swinging back into it
 
 ## Log
 - Round 3 (r3x54): filed from the sheet; not yet drawn.
+- Dec 26, the owner's picks from the three-round report: yes to the new animation (Foul Play). It comes from its proposal branch into dev.

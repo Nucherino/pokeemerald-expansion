@@ -2,7 +2,7 @@
 id: ANI-029
 team: animation
 title: Spark: a tackle that is one tiny star
-status: open
+status: approved
 needs_owner: yes
 size: small
 seen: 18
@@ -19,3 +19,4 @@ The user rushes across wrapped in lightning, a yellow flash on contact, the targ
 
 ## Log
 - Round 3 (r3x54): filed from the sheet; not yet drawn.
+- Dec 26, the owner's picks from the three-round report: yes to the new animation (Spark). It comes from its proposal branch into dev.

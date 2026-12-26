@@ -2,7 +2,7 @@
 id: ANI-018
 team: animation
 title: Psybeam: thin yellow hoops and no hit at the end
-status: open
+status: approved
 needs_owner: yes
 size: normal
 seen: 35
@@ -23,3 +23,4 @@ Show each alternative to the owner as a sheet and GIF next to today's (`uv run t
 
 ## Log
 - Round 3 (r3x54): Psybeam 114 uses in 11 games. `seen` is now the games of all three rounds together.
+- Dec 26, the owner's picks from the three-round report: yes to the new animation (Psybeam). It comes from its proposal branch into dev.

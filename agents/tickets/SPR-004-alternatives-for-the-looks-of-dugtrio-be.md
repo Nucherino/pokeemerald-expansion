@@ -2,7 +2,7 @@
 id: SPR-004
 team: sprites
 title: Alternatives for the looks of Dugtrio, Beartic, Dusclops, Mightyena
-status: open
+status: approved
 needs_owner: yes
 size: normal
 seen: 3
@@ -42,3 +42,4 @@ Draw, for each Pokemon, the picture now and two or three alternatives at four ti
 - Round r2x54 (48 games, 16 types): used again, trainer battles (round 1 in brackets): Dugtrio 486 (1070), 1 final team; Beartic 585 (766), 3; Dusclops 704 (731), 2; Mightyena 627 (852), 2. No player review names any of them for their looks.
 - Round r3x54 (51 games, 17 types): used again, trainer battles: Dugtrio 573 (3 games), Beartic 590 (3), Dusclops 323 (2), Mightyena 838 (3). None of the 457 reviews and no bug
   report calls any of them dull, plain or ugly, or comments on its looks. `seen` 3: the third round they were fielded.
+- Dec 26, the owner's picks from the three-round report: Dugtrio C, Beartic B, Dusclops B; Mightyena stays as it is.

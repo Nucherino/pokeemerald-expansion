@@ -2,7 +2,7 @@
 id: ANI-017
 team: animation
 title: Psychic: a 90-power move where nothing strikes the target
-status: open
+status: approved
 needs_owner: yes
 size: normal
 seen: 46
@@ -24,3 +24,4 @@ Show each alternative to the owner as a sheet and GIF next to today's (`uv run t
 
 ## Log
 - Round 3 (r3x54): Psychic 96 uses in 13 games. `seen` is now the games of all three rounds together.
+- Dec 26, the owner's picks from the three-round report: yes to the new animation (Psychic). It comes from its proposal branch into dev.

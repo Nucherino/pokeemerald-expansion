@@ -2,7 +2,7 @@
 id: UI-022
 team: ui
 title: Trainer Card: empty badge slots look like stray numbers, progress is not stated
-status: open
+status: approved
 needs_owner: yes
 size: normal
 seen: 14
@@ -25,3 +25,4 @@ Three options to draw: (A) plain dim badge shapes in the empty slots and 'BADGES
 - Dec 26, round 2 (48 games): 6 games more. "the empty badge slots show the numbers 6, 7, 8 in faint grey which look like
   unfinished text" (electric-0).
 - Dec 26, round 3 (tag r3x54, 51 games, 49 finished): 3 games more (dark-1, electric-2, rock-1). "the eight badge slots are tiny and show only numbers" (electric-2).
+- Dec 26, the owner's picks from the three-round report: U6 option B: each empty Badge slot shows its Gym's type.

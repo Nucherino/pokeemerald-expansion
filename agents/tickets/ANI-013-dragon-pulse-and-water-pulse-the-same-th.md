@@ -2,7 +2,7 @@
 id: ANI-013
 team: animation
 title: Dragon Pulse and Water Pulse: the same thin rings, no hit at the end
-status: open
+status: approved
 needs_owner: yes
 size: normal
 seen: 40
@@ -24,3 +24,4 @@ Show each alternative to the owner as a sheet and GIF next to today's (`uv run t
 ## Log
 - Round 2 (r2x54): Dragon Pulse 89 uses in 7 games, Water Pulse 118 in 12.
 - Round 3 (r3x54): Water Pulse 132 uses in 16 games, Dragon Pulse 69 in 5. `seen` is now the games of all three rounds together.
+- Dec 26, the owner's picks from the three-round report: yes to the new animation (Dragon Pulse and Water Pulse). It comes from its proposal branch into dev.

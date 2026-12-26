@@ -2,7 +2,7 @@
 id: ANI-009
 team: animation
 title: Rock Slide: small pebbles hover round the target and nothing lands
-status: open
+status: approved
 needs_owner: yes
 size: normal
 seen: 53
@@ -24,3 +24,4 @@ Show each alternative to the owner as a sheet and GIF next to today's (`uv run t
 
 ## Log
 - Round 3 (r3x54): Rock Slide 128 uses in 16 games. `seen` is now the games of all three rounds together.
+- Dec 26, the owner's picks from the three-round report: yes to the new animation (Rock Slide). It comes from its proposal branch into dev.
