@@ -1,12 +1,15 @@
-# Agent reports, Dec 26 00:24
+# Agent reports, Dec 26 00:39
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (2)
+## Bugs (3)
 
 ### poison-average-0-all54 (8 badges, playing)
 - **1:29 DewfordTown_Gym**: In the Brawly gym battle the foe was shown as MEDITITE Lv14 on the battle screen, but after one turn the messages said "The opposing Hawlucha used Hone Claws" and the foe was listed as HAWLUCHA Lv14 [FIGHTING/FLYING]. Then Brawly sent out MAKUHITA. The name/species seems to be mixed up: the Meditite fight was either swapped or displayed wrong.
 - **7:32 MossdeepCity_Gym**: Quest log said "Capt. Stern at Slateport Harbor (sea to Mossdeep)" but no Captain Stern is at Slateport Harbor or in Stern's Shipyard (1F/2F checked). The next step actually was Team Aqua's Matt in the Lilycove cove hideout, so the log was misleading.
+
+### poison-average-1-all54 (7 badges, playing)
+- **10:41 SkyPillar_1F**: Catch of wild Venusaur: it fainted from my Sludge Bomb, and then an Ultra Ball was thrown anyway ("Aaa used the Ultra Ball"). Party stayed at 6 and the Ultra Ball is gone; unclear whether a Venusaur went to the PC. Checking the PC at the next Center.
 
 ## Issues (6)
 
@@ -17,14 +20,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:04 RustboroCity_Gym**: Roxanne's gym: Geodude L11 (rock/ground) beat our whole team (Nidorino L16, Nidoran F L14, Ekans L13). Poison moves are resisted by rock/ground (Poison Sting 0.25x, Peck and Scratch 0.5x), and Geodude's Rock Tomb hits for ~10-12 each turn while it Defense-Curls and out-heals with Potions. For an all-poison run, Roxanne needs a plan: either a rock-hitting ground/ bug/ or the team has to be far above level 16 to win before the gym.
 - **1:33 RustboroCity_Gym**: Roxanne's gym is a wall for a pure poison team: Geodude (Rock/Ground), Amaura (Rock/Ice) and Nosepass (Rock) resist POISON, FLYING and NORMAL moves (x0.5 or x0.25), and Ekans' Bite only hits neutrally, so Nidorino L19 / Nidorina L16 / Ekans L15 can barely scratch Nosepass L14 (it Hardens each turn). Nothing in the first gym area teaches a neutral or super-effective attack for poison types, so the first badge needs a grind far beyond the story pace, or a non-poison catch. Consider a Gym-specific hint or a poison-friendly move in Roxanne's team.
 
-### poison-average-2-all54 (6 badges, playing)
+### poison-average-2-all54 (7 badges, playing)
 - **5:18 RustboroCity_PokemonCenter_1F**: Golbat was mid-evolution ('Golbat is evolving!') after the Toxicroak trial, and when I pressed B on the move-learn prompt the evolution seemed to be cancelled: it is still Golbat L34 afterwards. Nothing on screen warned that B would stop the evolution, so a player pressing B to skip text can lose an evolution. Suggest the evolution cannot be cancelled, or the text says 'Press B to stop evolving'.
 - **6:27 MauvilleCity_PokemonCenter_1F**: The heal stop at Mauville was routed as a walk toward Fortree: go/heal sent me into the May rival fight on Route 119 with five Pokémon still fainted, and nothing warned me the rival battle was coming. Maybe heal should heal first when the party is fainted, or the rival should not start while most of the party is down.
 - **6:55 FortreeCity_PokemonCenter_1F**: Winona's gym is all Flying-types at L40-45 vs my poison team at L36-41; a monotype Poison run has few good answers to Flying (neutral everywhere). Only Rock Tomb/Ice/Electric/Rock help, and Flying-types resist Poison's Bug-less coverage. Would like the Fortree gym leader to be beatable by a Poison team with more levelling or a TM hint.
 
 ## Ideas (0)
 
-## Reviews (19)
+## Reviews (20)
 
 ### poison-average-0-all54 (8 badges, playing)
 - **0:50 RustboroCity_Gym**: First Badge after a loss: the lost fight was fair because Roxanne's Rock team resists Poison, so I had to train up and rely on Ivysaur's Grass moves. Janine's Water Pulse TM was a nice touch, though it only fit Nidoran, which felt limited for a Poison-only run. Route 116's wild and trainer battles were easy to train on and gave a good level climb. The Poison-only restriction makes Rock and Ground gyms the main test, so it reads as a fun challenge.
@@ -43,15 +46,16 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:34 PetalburgCity_PokemonCenter_1F**: Balance Badge from Norman: a long hard fight, Norman's Slaking and Linoone KO'd five of six in auto mode, so the battle was tense but fair. The Route 117 and Verdanturf trainers were a good run. Surf and Strength handed out by Dad's line felt natural. The gym interior route to Norman was clear once I'd healed in Petalburg.
 - **8:42 MossdeepCity_Gym**: 6/10. The Mind Badge fight was a satisfying test: Tate & Liza's Psychic team punishes an all-Poison team, so I had to think about switching, Dark and Bug coverage and which foe to aim at. The Poison-type roster felt strong against most of the route, and Calm Mind as a reward was a nice touch. It dragged in places: the stretch from Magma Hideout to Mossdeep was long, the Gym's double battle went from one Psychic hit to a fainted team in a single turn, and the foe's Psychic hits both of my Poison Pokémon for double damage with no warning from the battle screen. Targeting in double battles ("foe 1" / "foe 2") is easy to get wrong because the foe order changes after a switch.
 
-### poison-average-2-all54 (6 badges, playing)
+### poison-average-2-all54 (7 badges, playing)
 - **1:37 RustboroCity_Gym**: Score 3/5. Fun: Ekans with Mud Shot against Roxanne's rock team was a satisfying payoff, and the Exp Share spreads XP nicely. Dragged: wild Pokémon on Route 116 are Lv11 and give almost nothing once the team is 18+, so levelling means long heal-and-train loops; the Pokémon Centre trips are the main time sink. Confusing: a monotype Poison team has almost no answer to Rock, Ground or Steel, and the only good move (Mud Shot) came from a TM05 that I had to find by luck; a Water move for Mareanie would have helped. Team: Ekans and Nidorina feel fragile in the early game (Nidorina dies to any hit) and only Mareanie has real HP.
 - **2:11 DewfordTown_Gym**: Brawly's gym was a fair step up: the gym trainers before him (Laura, Lilith, Jocelyn, Cristian, Takao) went down quickly and Brawly's Meditite, Hawluncha and Machop fell to Mareanie's Peck and Venoshock with some help from Ekans. Poison as a monotype makes you lean on Mud Shot and Peck for coverage, which keeps the choices interesting. Healing between the gym and Dewford's Center was a short walk, which is nice. The one thing that felt rough was that Ekans and Mareanie were near empty by the end, so a second Pokémon Center trip would help.
 - **2:51 MauvilleCity_Gym**: Score 4 of 5. Fun: poison types are a fun, distinct team to build, and Wattson's Electric gym is winnable with Mud Shot and a bit of planning. Dragged: the battles get long and the Mud Shot PP runs out fast, and a Water/Poison Mareanie dies to one Spark. Confusing: the NPC dialogue after the badge runs long and the Pokénav/TM messages stack up in one wall of text. Team feels solid with Arbok and Nidorina; Ekans-line and Poison Jab on Mareanie would like more pure-poison TMs.
 - **5:01 LavaridgeTown_Gym_1F**: 8/10 — Lavaridge's gym run felt fair: Flannery's Ponyta/Camerupt/Torkoal team was beatable with poison types and the Exp Share keeps the team climbing. The Kecleon trainer's Color Change plus Hyper Potion was a nice surprise that turned a quick win into a slog for my Nidorina. The poison typing makes Fire/Ground-heavy routes feel tight, but the Pokémon Center stops are frequent enough to keep it moving.
 - **5:30 PetalburgCity_WallysHouse**: 8/10 so far: the monotype poison team works well, and Norman's team was beaten by auto battle with no real danger. The Petalburg Gym's speed-room door puzzle is a nice touch, but the way to Norman is not signposted: the go tool said there was no way until I answered the speed room door prompt. Trainers are plentiful on the routes, and Pokémon Centers come often enough.
 - **7:16 FortreeCity_Gym**: 8/10. The stretch from Petalburg to Fortree was a good run: Norman, Mauville, Route 119 and Winona each felt like a real step up, and winning Winona with a poison team that was patched up mid-fight was satisfying. The Route 119 May rival fight dragged and punished a team that had already been worn down by the Weather Institute, so the lesson came the hard way. Our Poison types did well against Winona's Grass/Flying and Fairy/Flying Pokémon, though Water/Flying Pelipper and confusion from our own moves made it tense. The team felt powerful enough, but I wanted a clearer sense of which fights needed a full heal beforehand.
+- **10:00 MossdeepCity_Gym**: 6/10 for this stretch. Beating Tate & Liza with Muk Alola and Skuntank leading on Dark moves (Crunch, Knock Off, Dark Pulse, all 2x on their Psychic team) was a satisfying turnaround after three losses. Training was the dull part: Route 118 wilds are L26-31, Route 124 has no tall grass (only Surf), so getting a Dark counter from L38 to L45 meant lots of walking and healing. Team felt powerful once the Dark types were in front, and the boss team is clearly built to punish a wrong lead. Nidorina/Toxapex lost to Psychic in one hit, which made the Poison-only lineup feel fragile.
 
-## Screens and menus (6)
+## Screens and menus (7)
 
 ### poison-average-0-all54 (8 badges, playing)
 - **1:29 DewfordTown_Gym**: QUESTS screen (START > SELECT): the header says "Open 5 / Done 0" and every entry keeps a NEW tag, even after two Gym Badges and a Devon errand are done. Nothing shows what is finished, so the page reads as if nothing was done. Change: tick or move finished quests to a Done section, drop NEW once read, and show the Badge count or the next Gym beside Three Trials.
@@ -60,25 +64,32 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:53 RustboroCity_PokemonCenter_1F**: Battle report and the state list: Pokémon with 0 HP show "0/39" with no fainted marker, and the TM list says "TMs: TM06 Rock Tomb" with no hint of whether a Pokémon can learn it. The Rock Tomb TM-learn screen should show the party's learnable list so you do not have to guess. Otherwise the party and move lists read clearly.
 - **8:42 MossdeepCity_Gym**: Start menu: the entry labelled "Aaa" is the trainer card, but the label is just the player's name, so it's not clear what it opens. Consider "TRAINER" or "CARD" there. The DexNav isn't in this menu at all, so I couldn't find it where the prompt said. The menu is otherwise readable, but it could use icons and a bigger text size.
 
-### poison-average-2-all54 (6 badges, playing)
+### poison-average-2-all54 (7 badges, playing)
 - **1:37 RustboroCity_Gym**: The START menu (POKéDEX, POKéMON, BAG, Aaa, SAVE, OPTION) has no map entry, and there is no PokéNav in the bag that I could find, so the map is hard to reach. The trainer entry just says "Aaa" (the player name shows as a placeholder). A visible MAP entry and the player's real name here would make it clearer.
 - **2:51 MauvilleCity_Gym**: START menu: the list is clear, but the menu gives no hint of which entry is the quest log (it sits on SELECT, shown only as a small tag in the corner). Add a labelled QUESTS entry, or a one-line caption under the menu for the highlighted item, so a new player doesn't have to guess what SELECT does. Otherwise the white cards and dark text look fine.
 - **7:16 FortreeCity_Gym**: Bag screen (START > BAG): the pocket tabs across the top are small unlabelled icons, so you must move the cursor across them to learn which pocket is Items, Balls, TMs or Key Items. Change: show the pocket name under or beside the selected tab (e.g. "ITEMS", "BALLS", "TMs & HMs", "KEY ITEMS"). Otherwise the list, the item count and the description box read clearly.
+- **10:17 MossdeepCity_StevensHouse**: Double-battle party pick before a Steven fight: the 'Choose a POKéMON' screen is unclear. After picking the first Pokémon, the cursor/selection did not visibly move where expected, and the confirm step is only hinted (A on CONFIRM at the bottom bar); the prompt text does not say which button confirms. Clearer: show 'A: select B: cancel START: confirm' on screen, and mark the chosen Pokémon with a number.
 
-## Lost, and asked for help (9)
+## Lost, and asked for help (15)
 
 ### poison-average-0-all54 (8 badges, playing)
 - **6:50 Route134**: Next says CAPT. STERN needs me at the HARBOR in SLATEPORT CITY, but I can't find him in Slateport or the Shipyard (only a scientist and a sailor talk); where exactly is the harbor and how do I get the sea route to Mossdeep?
 - **6:51 SlateportCity**: Captain Stern (Slateport Harbor) is not in Stern's Shipyard; where do I find him to get the sea route to Mossdeep?
 - **7:49 Underwater_SeafloorCavern**: In Seafloor Cavern (Underwater_SeafloorCavern) after diving on Route 128, the only area is a small pool with a submarine (labelled as four rival Brendan sprites at the top, 5-8,4) blocking the way north; interacting only shows the submarine text. What triggers the next step, and does the sub need something first?
 - **9:42 SootopolisCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokémon faced and 4 gym leader rematches; the quest log says Legends faced 0 of 3 but doesn't say which legendaries or where they are.
+- **10:18 MauvilleCity_PokemonCenter_1F**: After losing to Archie in Marine Cave (the Kyogre story), go says there is no way back to Archie or to Marine Cave. Where do I go next to face the Kyogre legend, and how do I get past this blocked road?
+- **10:48 Route118**: Where is the third legendary (Terra Cave or Marine Cave / storm weather legendary) for Victory Road, and how do I reach it?
 
 ### poison-average-1-all54 (7 badges, playing)
 - **1:54 Route104_MrBrineysHouse**: How to get from Rustboro to Dewford Town for the Brawly gym: no field move yet (Surf is badge 5), and Mr. Briney's house on Route 104 is empty.
 - **3:09 Route112**: Two Team Magma grunts on Route 112 at the cable car block the road to Lavaridge and do not battle; they say they won't let anyone pass until the crew returns from Fallarbor. How do I get past them?
 - **9:06 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern there is only a submarine (SUBMARINE EXPLORER 1) blocking the cave, and the quest log says Dive to the Seafloor Cavern; nothing else happens. What should I do next?
+- **10:48 SootopolisCity**: In Sootopolis City, Archie and Maxie stand in front of the Gym door (31,32) and repeat the Kyogre/Groudon lines whenever talked to; the Gym cannot be entered and the scene does not move on.
 
-### poison-average-2-all54 (6 badges, playing)
+### poison-average-2-all54 (7 badges, playing)
 - **1:56 Route116**: After Roxanne (badge 1), the story says chase the Team Aqua thief east along Route 116. The Rusturf Tunnel's east part is walled off by breakable rocks (Rock Smash needed) and the east door (65,10) says Cut/field move needed; I can't find the way to Verdanturf.
 - **2:23 SlateportCity_SternsShipyard_2F**: Dock says Captain Stern went off somewhere to do work; I checked Stern's Shipyard 1F and 2F in Slateport and he is not there. Where is Captain Stern to deliver Devon Goods?
+- **10:30 Underwater_SeafloorCavern**: Seafloor Cavern: after diving from Route 128 I'm in a tiny water pool with a submarine (sprites named rival brendan) blocking the north; the quest log still says to dive on Route 128. What is the next step to reach Team Aqua?
+- **10:30 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern (after diving on Route 128), the submarine sprite blocks the only way north at the top of a tiny water area; the four 'rival brendan' sprites are the sub hull and nothing happens when talking. Where do I go next?
+- **10:52 Route126**: Quest log says dive on Route 126 into Sootopolis to find Wallace in the Cave of Origin, but we are already in Sootopolis City and go() says no way to Cave of Origin on foot or by Surf.
 

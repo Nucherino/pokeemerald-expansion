@@ -1,3 +1,4 @@
 - [1:54, 1 badges, Route104_MrBrineysHouse] How to get from Rustboro to Dewford Town for the Brawly gym: no field move yet (Surf is badge 5), and Mr. Briney's house on Route 104 is empty.
 - [3:09, 3 badges, Route112] Two Team Magma grunts on Route 112 at the cable car block the road to Lavaridge and do not battle; they say they won't let anyone pass until the crew returns from Fallarbor. How do I get past them?
 - [9:06, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern there is only a submarine (SUBMARINE EXPLORER 1) blocking the cave, and the quest log says Dive to the Seafloor Cavern; nothing else happens. What should I do next?
+- [10:48, 7 badges, SootopolisCity] In Sootopolis City, Archie and Maxie stand in front of the Gym door (31,32) and repeat the Kyogre/Groudon lines whenever talked to; the Gym cannot be entered and the scene does not move on.
