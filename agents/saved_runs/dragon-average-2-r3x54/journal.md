@@ -96,3 +96,10 @@
 - [11:17, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
 - [11:20, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: GARCHOMP:61 DRAGAPULT:60 HAXORUS:61 CYCLIZAR:63 NOIVERN:64 GOODRA:63. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
 - [11:24, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [11:28, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: GARCHOMP:61 DRAGAPULT:60 HAXORUS:61 CYCLIZAR:63 NOIVERN:65 GOODRA:63. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [11:31, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:36, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: GARCHOMP:62 DRAGAPULT:61 HAXORUS:62 CYCLIZAR:63 NOIVERN:65 GOODRA:63. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [11:39, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [11:40, 8 badges, PetalburgCity_PokemonCenter_1F] [11:40, 8 badges, Petalburg PokemonCenter] Vouches done: Flannery (Lavaridge) and Norman (Petalburg) rematches won; 4 vouches. Next: Ever Grande City, Victory Road, then League. Heal before Victory Road; stock revives/full heals at League mart.
+- [11:53, 8 badges, VictoryRoad_1F] [11:50, 8 badges, VictoryRoad_1F] Wild Charizard (Fire/Dragon, here it is DRAGON-type) KO'd by accident by Noivern (crit) before catch. Could catch another next time: weaken with a weak move first. 4 vouches done, Victory Road open. Garchomp at 0 HP, healing.
+- [12:02, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
