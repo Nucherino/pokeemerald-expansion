@@ -13,6 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 3 | 1.0 | 0.0 | 12.3 |
 | NORMAN | 3 | 3 | 1.0 | 4.3 | 0.7 |
 | WINONA | 3 | 2 | 1.3 | -0.7 | 4.0 |
+| TATE_AND_LIZA | 2 | 2 | 1.0 | 7.0 | 10.0 |
 
 ## psychic-average-0-all54
 
@@ -34,6 +35,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-1 above; before: 6 wild, 48 trainers, 84 min)
   - ALAKAZAM:44 HYPNO:42 BUTTERFREE:40 GRUMPIG:43 JYNX:40 ESPEON:39
   - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+6 above; before: 9 wild, 53 trainers, 121 min)
+  - GRUMPIG:55 HYPNO:51 BUTTERFREE:49 ESPEON:48 ALAKAZAM:52 JYNX:49
+  - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 
 ## psychic-average-1-all54
 
@@ -85,3 +89,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (+0 above; before: 0 wild, 0 trainers, 5 min)
   - MEOWSTIC_M:37 SLOWPOKE_GALAR:38 GARDEVOIR:39 MEDICHAM:40 GRUMPIG:45 REUNICLUS:39
   - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+8 above; before: 11 wild, 56 trainers, 133 min)
+  - REUNICLUS:47 SLOWPOKE_GALAR:49 GARDEVOIR:47 MEDICHAM:49 HATTERENE:45 GRUMPIG:57
+  - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49

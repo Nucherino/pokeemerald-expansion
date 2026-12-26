@@ -55,3 +55,5 @@
 - [6:18, 6 badges, FortreeCity_Gym] [6 badges, FortreeCity_Gym] Beat Winona (Feather Badge, TM92 Brave Bird). Gothorita evolved to Gothitelle. Next: check state/quest (Victory Road / Mossdeep / Team Magma-Aqua).
 - [6:33, 6 badges, MtPyre_Summit] [6 badges, MtPyre_Summit] Archie at Mt Pyre summit gave Magma Emblem (no battle). Hypno was KO'd by grunts, revived with REVIVE. Next: Jagged Pass below Mt Chimney (Team Magma hideout). Then Mossdeep.
 - [6:52, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:17, 6 badges, LilycoveCity_PokemonCenter_1F] Run takeover at 6:52-ish. State: LilycoveCity, surfing, 6 badges. Party Gardevoir 46, Grumpig 51, Hypno 47, Alakazam 45, Gothitelle 46, Hattrene 44. Next: Team Aqua in Lilycove cove (surf to cave), then Mossdeep.
+- [7:23, 6 badges, AquaHideout_B2F] Beat Team Aqua admin Matt at Aqua Hideout (Lilycove cove) — the sea route to Mossdeep should open. Next: Mossdeep Gym (Tate & Liza).

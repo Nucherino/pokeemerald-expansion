@@ -1,4 +1,4 @@
-# Agent reports, Dec 25 23:55
+# Agent reports, Dec 26 00:10
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -6,20 +6,20 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (3)
 
-### psychic-average-0-all54 (6 badges, playing)
+### psychic-average-0-all54 (7 badges, playing)
 - **1:59 MauvilleCity**: Wally's Butterfree (L18, Bug/Psychic) at Mauville wiped a six-Pokémon team of L20-25 Psychic types: Bug moves are super effective on every Psychic here, and Giga Drain heals it back, while Psychic moves are halved by its Psychic typing. Our only neutral attacks are Normal moves (Pound, Headbutt), so the monotype team has almost no answer to Bug/Psychic; a mid-game rival fight like this needs a Psychic-type answer or a tip.
 
 ### psychic-average-1-all54 (6 badges, playing)
 - **6:36 MtPyre_Exterior**: Mt Pyre exterior: wild Armarouge (Fire/Psychic) and Galarian Rapidash (Psychic/Fairy) count as my type, but catch with Great Balls wouldn't stop to weaken them and I KO'd both by accident (one with an attack, one with the catch call going on). Rapidash broke out of 3 Great Balls at 44% HP. Maybe a clearer prompt or a lower-damage weaken option would help.
 
-### psychic-average-2-all54 (6 badges, playing)
+### psychic-average-2-all54 (7 badges, playing)
 - **4:17 Route120**: Wild Kecleon (Color Change) turned Psychic after my Confusion hit it, but the catch made it Normal again, so the Ball went to the PC as non-Psychic. Maybe the catch should count the type at the moment of the throw, or Color Change should not be a trap for a monotype player.
 
 ## Ideas (0)
 
-## Reviews (16)
+## Reviews (17)
 
-### psychic-average-0-all54 (6 badges, playing)
+### psychic-average-0-all54 (7 badges, playing)
 - **2:26 MauvilleCity_Gym**: Badge 3 (Dynamo) so far: the Mauville gym trainers were fine, and Wattson's Voltorb/Magneton team was an easy win for Psychic types. Wally's rematch in Mauville was a fair climb with the Gallade. Pleasant pacing, the door-trap gimmick was fun to read about.
 - **3:50 LavaridgeTown_Gym_1F**: Score 4 of 5. The Route 110 to Lavaridge stretch was fun: Meteor Falls trial gave a strong Espeon, and Flannery's fire team is a real test for a Psychic-type team. Dragged a bit when Butterfree was a poor pick (Bug is resisted by Fire, which I should have checked). The Flannery fight made Torkoal's Overheat/Lava Plume a clear threat; the switch-in order (a healthy fast Pokémon is key) was a satisfying puzzle. Monotype Psychic feels good: Psychic-type attacks are strong, but Bug-type partners are a liability against Fire gyms.
 - **4:10 PetalburgCity_WallysHouse**: Badge 5 (Balance) won vs Norman with Psychic team in about 23 turns. Fine fight, Dad's gym felt like a story beat. Psychic on the Normal-type gym is smooth; the team is carried by Hypno, Grumpig and Kadabra. The Vs. Seeker and Surf arriving after the badge are welcome.
@@ -33,29 +33,30 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:19 PetalburgCity_WallysHouse**: 5/10 so far in this run. The Petalburg Gym's trainer maze of doors is tedious to walk through, and the gym leader fight with Norman was fine. Psychic typing is fun to build around (Hypno, Grumpig, Gardevoir all feel strong), but the monotype constraint makes the early Gyms feel like grind before the type chart opens up. The Balance Badge reward and Surf HM arriving after the Dad fight felt like a fair payoff.
 - **6:18 FortreeCity_Gym**: 6/10 so far. Psychic-only team is fun and the gym leaders are beatable with mostly Psychic moves, though Fairy/Steel/Flying trainers in Fortree felt like a stretch for pure Psychic. Winona's gym was straightforward with auto-battle; the Exp Share keeps the team levelled well. Route travel through trainers is quick with the go tool.
 
-### psychic-average-2-all54 (6 badges, playing)
+### psychic-average-2-all54 (7 badges, playing)
 - **0:24 RustboroCity_Gym**: First badge, Roxanne, went smoothly with a Psychic team at L12-14: Spoink's Confusion and Solosis handled Geodude/Nosepass. Route 104 and Petalburg Woods gave Ralts and Spoink early, which made the monotype feel possible. Norman refusing a challenge because we are weak is a nice touch but leaves the Petalburg gym unclear; a hint of where to come back would help. Psychic's lack of a good physical attack showed up in longer fights.
 - **0:49 DewfordTown_Gym**: Knuckle Badge done: Psychic is strong vs Brawly's Fighting team, and the gym run felt fair. The gym trainers (Laura, Lilith, Jocelyn, Cristian, Takao) all went down fast, so the gym is quick but a little light on challenge. Solosis evolving to Duosion mid-gym was a nice surprise. Mostly the monotype pool feels thin for this stretch; a Psychic-only team leans on Confusion/Psybeam and Draining Kiss, which is fine but samey.
 - **2:13 MauvilleCity_Gym**: Mauville Gym is a fun puzzle with rigged doors, and Wattson's joke about an all-Psychic team was a nice touch. Wally was the real wall: a Bug/Psychic Butterfree with Signal Beam ran over an all-Psychic team and cost several losses, and only Power Gem and Psybeam got through. Training on Route 110 for a few levels fixed it, but the early gap felt steep for a single-type run. Overall the pace of the first three badges felt fair once the team was levelled.
 - **3:07 LavaridgeTown_Gym_1F**: Fourth gym-style fight in a row felt fair with a Psychic team: Flannery's Ponyta/Camerupt/Torkoal went down to Duosion and friends, and TM99 Overheat is a nice reward. Mt. Chimney blocking Lavaridge until Maxie is beaten is a clear, readable gate. The Wally fight was the painful spike earlier (Bug-type Butterfree), but the route to train up for it worked. Pokémon Center fainting/heal loop is a bit tedious when a whole party goes down to a grunt run.
 - **3:37 PetalburgCity_WallysHouse**: Fifth badge taken from Norman with an all-Psychic team: his Delcatty and Slaking fell to Grumpig and the rest without trouble. Fun so far, the Gym Leader fights feel fair for a team of this level. The Pokemon Center heal and save right before the gym is convenient.
 - **4:44 FortreeCity_Gym**: 8/10. The stretch from Petalburg through Route 118 and 120 to Fortree was fun: the all-Psychic team feels strong, and Medicham, Grumpig and Slowpoke-Galar carried. The Winona fight was the highlight and frustrating at once: Tropius's Solar Beam skips its charge turn under sun and one-shot my 35 HP Grumpig and 71 HP Gardevoir, with no counterplay on my side. Winona's Swablu is Fairy/Flying in this hack, so my Fighting moves were weak against it, and I only found that out mid-fight. The team felt powerful but fragile against strong bosses; a Pokémon Center stop before a gym would help. Winning with Medicham after a Hyper Potion was satisfying.
+- **7:03 MossdeepCity_Gym**: 8/10 Mossdeep's twin gym is a fun all-Psychic gauntlet and the Mind Badge fight with Tate and Liza felt earned. The monotype rule keeps the team coherent, but Steel/Psychic Bronzong and Psychic-heavy fights leave many of our moves resisted, so the gym felt harder than its type suggests. Walking through the gym's trainer hall is long, and the boss fight sometimes starts far from the healing spot, which costs a lot of back-and-forth.
 
 ## Screens and menus (4)
 
-### psychic-average-0-all54 (6 badges, playing)
+### psychic-average-0-all54 (7 badges, playing)
 - **3:50 LavaridgeTown_PokemonCenter_1F**: Pokédex INFO page (Butterfree): the "Weak to" row sits under the picture as tiny, cramped chips labelled with abbreviations (Fly, Roc, Bug, Gho, Fir, Dar), hard to read and easy to misread. Change: show full type names in full-size chips (wrap to a second line if needed), like the BUG/PSYCHIC chips above, and a bigger weakness heading. Also the list page's PSYCHIC chip is squashed to "PSYCHC". Otherwise the AREA and STATS pages read well.
 
 ### psychic-average-1-all54 (6 badges, playing)
 - **0:58 RustboroCity_PokemonCenter_1F**: Pokémon summary, page 1 (PROFILE / INFO): the TYPE label "PSYCHIC" is tiny pink text on a pink tag, hard to read, and the page is shaded dark when it opens. Make the type badge a solid colour chip with white text, and show the Pokémon's nature and origin under a clearer heading. The rest of the layout is readable.
 - **2:07 DewfordTown_PokemonCenter_1F**: Bag screen (Items pocket): it reads clearly with the list, prices and a description box, but the pocket tabs are five tiny unlabelled icons at the top, so you cannot tell Items, Key Items, TMs or Berries apart without scrolling through each. Change: show the pocket name next to the tabs as well as the icon, or a larger tab row. Otherwise it is good.
 
-### psychic-average-2-all54 (6 badges, playing)
+### psychic-average-2-all54 (7 badges, playing)
 - **4:44 FortreeCity_Gym**: QUESTS screen: every entry carries a NEW tag and the header says "Open 7 / Done 0" even after the Feather Badge, so the NEW tags never clear and it's unclear what counts as done. Only five entries show at once with a thin scrollbar, and the long text box is tight. Suggest clearing NEW after reading, marking finished quests as done with a check, and showing the full list or a page count.
 
-## Lost, and asked for help (9)
+## Lost, and asked for help (10)
 
-### psychic-average-0-all54 (6 badges, playing)
+### psychic-average-0-all54 (7 badges, playing)
 - **0:07 LittlerootTown_ProfessorBirchsLab**: After getting the starter, the quest says to meet Prof. Birch's child on Route 103 north of Oldale, but I walked all of Route 103 and only found a boy who says he is tired; the rival never appeared and I have no Poke Balls.
 - **3:11 FallarborTown_PokemonCenter_1F**: Route 112 is blocked by two Team Magma grunts before the cable car, and the game says to come back after Team Magma at Meteor Falls; Fortree also says a field move is needed. Where should I go next for the 4th badge?
 
@@ -65,8 +66,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:38 PetalburgWoods**: After 3 badges (Stone, Knuckle, Dynamo), the road to Fortree/Route 119 and Lavaridge is blocked: go gives up in Petalburg Woods, and Route 112 has Magma grunts. Which way is the story's next gym?
 - **6:51 MtChimney**: Where exactly is the Team Magma hideout on Jagged Pass (quest says go there, no door visible near the Route 112 entrance)?
 
-### psychic-average-2-all54 (6 badges, playing)
+### psychic-average-2-all54 (7 badges, playing)
 - **0:27 Route104**: How do we reach Dewford Town (Brawly) from Route 104? Route 105 and Slateport need Surf, and Mr. Briney's house on Route 104 is empty; where is the boat ride or Surf HM?
 - **1:01 SlateportCity_SternsShipyard_1F**: Captain Stern is not in Stern's Shipyard in Slateport (Dock says he went off somewhere to work). Where is Captain Stern to deliver Devon Goods?
 - **6:14 LilycoveCity**: Next says Team Aqua hides in the cove of Lilycove and to SURF to its cave, but I cannot Surf onto any water from the Lilycove shore (walking east into the water next to the Harbor is blocked); the route to Route 124 is blocked by a Team Aqua Wailmer.
+- **7:23 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern after diving on Route 128 there is only a submarine and a dead-end pool; the quest log says Team Aqua went under the sea, and Archie's Marine Cave is not reachable by go.
 
