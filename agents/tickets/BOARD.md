@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Open (29)
+## Open (36)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -12,17 +12,24 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-010](BAL-010-gym-8-juan-is-easier-than-its-target-mos.md) | balance | Gym 8, Juan, is easier than its target, most for bad matchups | 43 | normal | **yes** |
 | [BAL-013](BAL-013-the-mandatory-and-early-rival-fights-are.md) | balance | The mandatory and early rival fights are lost far more often than their old targets | 42 | normal | **yes** |
 | [BAL-015](BAL-015-several-types-feel-thin-or-weak-early-fe.md) | balance | Several types feel thin or weak early: few catches and few moves of their type | 34 | normal | **yes** |
+| [ANI-017](ANI-017-psychic-a-90-power-move-where-nothing-st.md) | animation | Psychic: a 90-power move where nothing strikes the target | 33 | normal | **yes** |
+| [ANI-014](ANI-014-night-slash-and-air-slash-a-tiny-claw-ma.md) | animation | Night Slash and Air Slash: a tiny claw mark in a long fade | 31 | normal | **yes** |
 | [BAL-014](BAL-014-some-types-are-much-harder-than-others-a.md) | balance | Some types are much harder than others at single early Gyms | 30 | normal | **yes** |
+| [ANI-012](ANI-012-aerial-ace-the-slash-is-a-hair-thin-line.md) | animation | Aerial Ace: the slash is a hair-thin line, then a second of nothing | 28 | normal | **yes** |
 | [BAL-006](BAL-006-roxanne-and-brawly-one-level-lower.md) | balance | Roxanne and Brawly one level lower | 28 | small | **yes** |
+| [ANI-013](ANI-013-dragon-pulse-and-water-pulse-the-same-th.md) | animation | Dragon Pulse and Water Pulse: the same thin rings, no hit at the end | 24 | normal | **yes** |
+| [ANI-018](ANI-018-psybeam-thin-yellow-hoops-and-no-hit-at.md) | animation | Psybeam: thin yellow hoops and no hit at the end | 24 | normal | **yes** |
+| [ANI-022](ANI-022-mud-shot-pale-see-through-dots-that-bare.md) | animation | Mud Shot: pale see-through dots that barely show | 24 | normal | **yes** |
 | [TXT-012](TXT-012-lost-boss-fights-give-no-hint-what-to-br.md) | text | Lost boss fights give no hint what to bring | 24 | normal | **yes** |
 | [ANI-010](ANI-010-bite-a-half-second-snap-with-thin-white.md) | animation | Bite: a half-second snap with thin white teeth | 23 | normal | **yes** |
+| [ANI-011](ANI-011-take-down-a-90-power-tackle-that-is-one.md) | animation | Take Down: a 90-power tackle that is one small star | 22 | normal | **yes** |
 | [ANI-015](ANI-015-rock-tomb-a-flat-red-x-covers-the-target.md) | animation | Rock Tomb: a flat red X covers the target for most of a second | 22 | normal | **yes** |
+| [ANI-019](ANI-019-brick-break-three-little-taps-and-a-smal.md) | animation | Brick Break: three little taps and a small grey fist in a long dim | 22 | normal | **yes** |
 | [UI-009](UI-009-start-menu-quests-in-the-list-the-card-c.md) | ui | Start menu: the quest log hides on SELECT, the Trainer Card is listed under your name | 20 | small | **yes** |
 | [ANI-009](ANI-009-rock-slide-small-pebbles-hover-round-the.md) | animation | Rock Slide: small pebbles hover round the target and nothing lands | 16 | normal | **yes** |
-| [ANI-014](ANI-014-night-slash-and-air-slash-a-tiny-claw-ma.md) | animation | Night Slash and Air Slash: a tiny claw mark in a long fade | 16 | normal | **yes** |
-| [ANI-012](ANI-012-aerial-ace-the-slash-is-a-hair-thin-line.md) | animation | Aerial Ace: the slash is a hair-thin line, then a second of nothing | 14 | normal | **yes** |
-| [ANI-011](ANI-011-take-down-a-90-power-tackle-that-is-one.md) | animation | Take Down: a 90-power tackle that is one small star | 13 | normal | **yes** |
-| [ANI-013](ANI-013-dragon-pulse-and-water-pulse-the-same-th.md) | animation | Dragon Pulse and Water Pulse: the same thin rings, no hit at the end | 12 | normal | **yes** |
+| [ANI-021](ANI-021-acrobatics-hair-thin-scratch-lines-for-o.md) | animation | Acrobatics: hair-thin scratch lines for over a second | 14 | normal | **yes** |
+| [ANI-020](ANI-020-power-gem-the-gems-never-visibly-hit-and.md) | animation | Power Gem: the gems never visibly hit, and the target does not react | 13 | normal | **yes** |
+| [ANI-023](ANI-023-zen-headbutt-two-seconds-of-a-purple-bal.md) | animation | Zen Headbutt: two seconds of a purple ball sitting on the user | 13 | normal | **yes** |
 | [UI-018](UI-018-bag-the-other-pockets-are-only-tiny-unla.md) | ui | Bag: the other pockets are only tiny unlabelled icons | 7 | normal | **yes** |
 | [UI-021](UI-021-town-map-nothing-shows-where-to-go-next.md) | ui | Town map: nothing shows where to go next, and your own spot is easy to miss | 6 | normal | **yes** |
 | [UI-019](UI-019-pokedex-list-mostly-rows-the-type-s-own.md) | ui | Pokedex list: mostly '----------' rows, the type's own kinds are hard to find | 5 | normal | **yes** |

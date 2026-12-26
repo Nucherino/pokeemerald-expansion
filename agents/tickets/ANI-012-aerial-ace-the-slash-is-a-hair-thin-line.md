@@ -5,7 +5,7 @@ title: Aerial Ace: the slash is a hair-thin line, then a second of nothing
 status: open
 needs_owner: yes
 size: normal
-seen: 14
+seen: 28
 found_by: animation lead
 evidence: moves_all54.md: 103 uses in 14 games; sheet: uv run tests/play/anim_sheet.py "Aerial Ace"
 tokens: 0
@@ -23,3 +23,4 @@ C. Wind rush: `SetSkyBg` as Air Slash, the user streaks across the target, a big
 Show each alternative to the owner as a sheet and GIF next to today's (`uv run tests/play/anim_sheet.py MOVE`, both sides). Script only (`app/data/battle_anim_scripts.s`), no new art, sounds or C code; end every blend and background as it started. Nothing is changed in the game before the owner picks.
 
 ## Log
+- Round 2 (r2x54): 68 uses in 14 games.

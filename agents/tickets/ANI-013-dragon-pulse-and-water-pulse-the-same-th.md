@@ -5,7 +5,7 @@ title: Dragon Pulse and Water Pulse: the same thin rings, no hit at the end
 status: open
 needs_owner: yes
 size: normal
-seen: 12
+seen: 24
 found_by: animation lead
 evidence: moves_all54.md: Dragon Pulse 94 uses in 9 games, Water Pulse 95 in 12; sheet: uv run tests/play/anim_sheet.py "Dragon Pulse" "Water Pulse"
 tokens: 0
@@ -22,3 +22,4 @@ Water Pulse A: shorter bubble start, bigger rings, then a water splash burst (th
 Show each alternative to the owner as a sheet and GIF next to today's (`uv run tests/play/anim_sheet.py MOVE`, both sides). Script only (`app/data/battle_anim_scripts.s`), no new art, sounds or C code; end every blend and background as it started. Nothing is changed in the game before the owner picks.
 
 ## Log
+- Round 2 (r2x54): Dragon Pulse 89 uses in 7 games, Water Pulse 118 in 12.
