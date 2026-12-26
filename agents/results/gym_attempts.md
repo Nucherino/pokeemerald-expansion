@@ -14,6 +14,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 2 | 1.3 | 1.0 | 13.7 |
 | WINONA | 3 | 1 | 1.7 | -1.0 | 13.7 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 2.7 | 8.0 |
+| JUAN | 1 | 1 | 1.0 | 3.0 | 21.0 |
 
 ## electric-average-0-all54
 
@@ -107,3 +108,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+3 above; before: 12 wild, 56 trainers, 132 min)
   - AMPHAROS:52 DEDENNE:50 GALVANTULA:49 TADBULB:47 MANECTRIC:47 BOLTUND:53
   - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+3 above; before: 21 wild, 29 trainers, 111 min)
+  - BOLTUND:60 DEDENNE:56 AMPHAROS:59 MANECTRIC:53 TADBULB:53 GALVANTULA:57
+  - against CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57

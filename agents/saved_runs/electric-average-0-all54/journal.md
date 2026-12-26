@@ -76,3 +76,5 @@
 - [9:40, 7 badges, Route128] Beat Archie at Seafloor Cavern (Room9, 17,42) with auto. Next: Sootopolis via Dive on Route 126, Steven, Rotom guardian Route 110, Wallace.
 - [9:49, 7 badges, CaveOfOrigin_B1F] Talked Wallace at Cave of Origin (answered Sky Pillar). Three trials needed: Rotom guardian Route 110 first, then 2 more. Heal before.
 - [9:55, 7 badges, MauvilleCity_PokemonCenter_1F] [9:55, 7 badges, Mauville PC] Rotom trial passed (1 of 3) - Rotom joined, went to PC (party full). Got Zap Plate, Master Ball. Galvantula out of Discharge/Bug Buzz PP; heal. Next: Eelektross guardian at New Mauville (Route110 area), then 2 more trials for Sky Pillar.
+- [10:12, 7 badges, NewMauville_Entrance] (auto) Caught: VOLTORB:29. Party: MANECTRIC:52 DEDENNE:54 EMOLGA:53 PIKACHU:53 ZEBSTRIKA:55 GALVANTULA:59.
+- [10:13, 7 badges, NewMauville_Entrance] (auto) Caught: MAGNEMITE:29. Party: MANECTRIC:52 DEDENNE:54 EMOLGA:53 PIKACHU:53 ZEBSTRIKA:55 GALVANTULA:59.

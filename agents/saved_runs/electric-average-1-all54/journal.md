@@ -55,3 +55,7 @@
 - [9:09, 7 badges, MossdeepCity_StevensHouse] [9:10] Got HM08 Dive from Steven (Mossdeep house). Healed at Mossdeep Center. Next: Sootopolis Gym (badge 8) via Surf routes.
 - [9:13, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [9:32, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [10:05, 7 badges, NewMauville_Entrance] [9:50, 7 badges, Route131 surfing] Took over run. Heading to New Mauville (Eelektross, trial for Sky Pillar: 1 of 3). Team: Boltund L58, Luxray L56, Dedenne L55, Rotom L54, Ampharos L50, Manectric L49. Next: Sky Pillar trials, Sootopolis Gym.
+- [10:06, 7 badges, NewMauville_Entrance] (auto) Caught: EELEKTRIK:49. Party: ROTOM:56 LUXRAY:57 DEDENNE:56 AMPHAROS:51 BOLTUND:59 MANECTRIC:50.
+- [10:20, 7 badges, NewMauville_Entrance] (auto) Caught: TYNAMO:38. Party: AMPHAROS:51 LUXRAY:57 DEDENNE:56 MANECTRIC:51 BOLTUND:59 ROTOM:56.
+- [10:30, 7 badges, NewMauville_Entrance] (auto) Caught: VOLTORB:29. Party: AMPHAROS:52 LUXRAY:58 DEDENNE:56 MANECTRIC:51 BOLTUND:60 ROTOM:57.
