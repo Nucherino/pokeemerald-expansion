@@ -93,8 +93,11 @@ rock-average-1-r2x54,ROCK,average,1,done,,8,10.76,383,349,100,25,4,4.58,28,1169,
 rock-average-2-all54,ROCK,average,2,done,,8,12.1,405,405,143,13,6,5.02,25,1087,3670,0.37,14,6
 rock-average-2-r2x54,ROCK,average,2,done,,8,13.08,393,363,99,18,3,4.99,31,1342,4848,0.48,14,8
 steel-average-0-all54,STEEL,average,0,done,,8,14.41,403,481,204,22,4,5.95,37,1576,5254,0.53,15,7
+steel-average-0-r2x54,STEEL,average,0,done,,8,11.7,344,375,145,17,7,5.73,31,1316,4980,0.5,15,6
 steel-average-1-all54,STEEL,average,1,done,,8,13.3,410,429,154,15,7,5.58,34,1492,5301,0.57,14,11
+steel-average-1-r2x54,STEEL,average,1,done,,8,13.31,343,499,265,23,5,5.62,39,1675,5458,0.55,17,6
 steel-average-2-all54,STEEL,average,2,done,,8,13.82,413,466,182,25,7,5.81,34,1476,4977,0.5,13,13
+steel-average-2-r2x54,STEEL,average,2,done,,8,12.23,383,428,159,18,8,5.95,31,1357,4965,0.5,17,7
 water-average-0-all54,WATER,average,0,done,,8,14.84,408,429,149,33,7,6.04,32,1379,4737,0.47,12,11
 water-average-0-r2x54,WATER,average,0,done,,8,10.97,370,337,84,15,7,4.93,30,1243,4492,0.45,15,4
 water-average-1-all54,WATER,average,1,done,,8,14.91,403,427,163,36,8,5.87,35,1554,5350,0.56,18,11

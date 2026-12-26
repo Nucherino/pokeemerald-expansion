@@ -1,6 +1,6 @@
 # Boss fights of the runs tagged `r2x54`
 
-51 runs, 2367 tries at a boss. Badges so far: 1 runs with 6, 1 runs with 7, 49 runs with 8. Made by `agents/players/bosses.py`; every try, with both teams, is in `bosses_r2x54.csv`.
+51 runs, 2382 tries at a boss. Badges so far: 1 runs with 6, 50 runs with 8. Made by `agents/players/bosses.py`; every try, with both teams, is in `bosses_r2x54.csv`.
 
 **Won first try**: runs that beat the boss at the first meeting. **Fights won**: of all tries. **Top, average**: the player's highest and mean level at the first try; **ace**: the boss's highest. **After a first loss**, the median of what came before the win: tries in all, wild battles, other trainers, levels the top Pokémon gained, minutes of play. A win "with help" (the game weakens a boss after five losses) counts as a loss.
 
@@ -23,32 +23,32 @@
 | MATT | 50 | 50/50 (100%) | 50/50 (100%) | 48.0 | 45.1 | 39.0 | - | - | - | - | - |  |
 | MAXIE_MAGMA_HIDEOUT | 50 | 47/50 (94%) | 50/53 (94%) | 47.2 | 44.3 | 40.0 | 2 | 2 | 0 | 1 | 4 | dark-2 ghost-1 steel-2 |
 | MAXIE_MOSSDEEP | 50 | 50/50 (100%) | 50/50 (100%) | 52.4 | 51.0 | 44.0 | - | - | - | - | - |  |
-| ARCHIE | 50 | 50/50 (100%) | 50/50 (100%) | 55.5 | 51.5 | 44.0 | - | - | - | - | - |  |
 | SHELLY_SEAFLOOR_CAVERN | 50 | 49/50 (98%) | 50/51 (98%) | 54.5 | 50.6 | 44.0 | 2 | 7 | 0 | 1 | 11 | ghost-2 |
+| ARCHIE | 50 | 50/50 (100%) | 50/50 (100%) | 55.5 | 51.5 | 44.0 | - | - | - | - | - |  |
 | WINONA | 51 | 29/51 (56%) | 51/81 (62%) | 42.3 | 39.9 | 44.2 | 2 | 12 | 8 | 3 | 25 | bug-0 dark-0 dark-1 dark-2 dragon-0 dragon-1 electric-0 electric-2 fairy-1 fairy-2 fighting-1 fighting-2 fire-1 flying-1 grass-0 grass-1 grass-2 ground-0 ground-1 poison-1 steel-0 steel-1 |
 | TATE_AND_LIZA | 50 | 30/50 (60%) | 50/77 (64%) | 50.6 | 47.4 | 50.7 | 2 | 2 | 1 | 2 | 12 | dragon-1 dragon-2 electric-2 fairy-1 fighting-0 fighting-1 fire-1 fire-2 flying-2 ghost-1 ground-1 ice-2 poison-1 poison-2 psychic-0 psychic-1 psychic-2 rock-0 rock-2 water-0 |
-| MAXIE_TERRA_CAVE | 49 | 48/49 (97%) | 50/51 (98%) | 63.1 | 59.0 | 50.7 | 2 | 0 | 0 | 1 | 1 | psychic-0 |
-| ARCHIE_MARINE_CAVE | 48 | 47/48 (97%) | 48/49 (97%) | 63.7 | 59.5 | 51.8 | 2 | 4 | 0 | 1 | 13 | poison-2 |
-| JUAN | 49 | 31/49 (63%) | 48/90 (53%) | 58.1 | 54.3 | 56.6 | 3 | 7 | 0 | 1 | 16 | dark-0 dragon-0 dragon-2 fairy-0 fairy-1 fairy-2 fighting-0 fire-0 fire-1 fire-2 ghost-1 ground-1 poison-1 poison-2 rock-0 steel-2 water-0 water-1 |
-| FLANNERY rematch | 40 | 33/40 (82%) | 39/48 (81%) | 65.2 | 60.9 | 58.0 | 2 | 0 | 0 | 0 | 2 | bug-2 dark-0 electric-0 fire-0 grass-0 ice-0 poison-0 |
-| ROXANNE rematch | 37 | 29/37 (78%) | 35/46 (76%) | 65.2 | 60.8 | 58.0 | 2 | 0 | 0 | 0 | 2 | dark-0 electric-0 electric-1 fairy-1 fire-0 fire-2 poison-0 rock-0 |
-| BRAWLY rematch | 25 | 23/25 (92%) | 25/27 (92%) | 64.7 | 60.5 | 58.0 | 2 | 0 | 0 | 0 | 2 | poison-0 rock-0 |
-| TATE_AND_LIZA rematch | 18 | 14/18 (77%) | 17/21 (80%) | 65.6 | 61.2 | 58.0 | 2 | 0 | 0 | 1 | 2 | fighting-1 fire-2 ground-2 ice-1 |
+| MAXIE_TERRA_CAVE | 50 | 49/50 (98%) | 51/52 (98%) | 63.3 | 59.1 | 50.7 | 2 | 0 | 0 | 1 | 1 | psychic-0 |
+| ARCHIE_MARINE_CAVE | 49 | 48/49 (97%) | 49/50 (98%) | 63.9 | 59.6 | 51.8 | 2 | 4 | 0 | 1 | 13 | poison-2 |
+| JUAN | 50 | 32/50 (64%) | 49/91 (53%) | 58.3 | 54.5 | 56.6 | 3 | 7 | 0 | 1 | 16 | dark-0 dragon-0 dragon-2 fairy-0 fairy-1 fairy-2 fighting-0 fire-0 fire-1 fire-2 ghost-1 ground-1 poison-1 poison-2 rock-0 steel-2 water-0 water-1 |
+| BRAWLY rematch | 26 | 24/26 (92%) | 26/28 (92%) | 65.0 | 60.8 | 58.0 | 2 | 0 | 0 | 0 | 2 | poison-0 rock-0 |
+| ROXANNE rematch | 38 | 30/38 (78%) | 36/47 (76%) | 65.4 | 61.0 | 58.0 | 2 | 0 | 0 | 0 | 2 | dark-0 electric-0 electric-1 fairy-1 fire-0 fire-2 poison-0 rock-0 |
 | WINONA rematch | 19 | 17/19 (89%) | 19/21 (90%) | 66.0 | 61.5 | 58.0 | 2 | 0 | 0 | 0 | 6 | dark-0 fighting-0 |
-| JUAN rematch | 16 | 12/16 (75%) | 15/19 (78%) | 64.8 | 59.7 | 58.0 | 2 | 0 | 0 | 1 | 1 | dragon-2 fire-0 psychic-0 rock-0 |
+| TATE_AND_LIZA rematch | 19 | 15/19 (78%) | 18/22 (81%) | 66.0 | 61.5 | 58.0 | 2 | 0 | 0 | 1 | 2 | fighting-1 fire-2 ground-2 ice-1 |
+| FLANNERY rematch | 41 | 34/41 (82%) | 40/49 (81%) | 65.5 | 61.1 | 58.0 | 2 | 0 | 0 | 0 | 2 | bug-2 dark-0 electric-0 fire-0 grass-0 ice-0 poison-0 |
+| WATTSON rematch | 40 | 32/40 (80%) | 37/52 (71%) | 65.5 | 61.1 | 58.0 | 2 | 0 | 0 | 1 | 1 | bug-0 dark-1 electric-1 fairy-1 flying-2 grass-0 water-1 water-2 |
 | NORMAN rematch | 26 | 22/26 (84%) | 24/29 (82%) | 66.7 | 62.2 | 58.0 | 2 | 0 | 0 | 0 | 0 | electric-0 ghost-0 grass-2 psychic-2 |
-| WATTSON rematch | 39 | 31/39 (79%) | 36/51 (70%) | 65.2 | 60.9 | 58.0 | 2 | 0 | 0 | 1 | 1 | bug-0 dark-1 electric-1 fairy-1 flying-2 grass-0 water-1 water-2 |
-| WALLY_VR | 49 | 45/49 (91%) | 49/54 (90%) | 67.8 | 63.3 | 61.6 | 2 | 0 | 0 | 1 | 2 | dark-0 dragon-1 fighting-2 steel-0 |
-| MAY_EVER_GRANDE | 49 | 35/49 (71%) | 48/71 (67%) | 71.2 | 66.4 | 64.3 | 2 | 3 | 0 | 1 | 7 | bug-0 dark-0 dark-2 dragon-0 dragon-1 electric-1 electric-2 fairy-0 fairy-2 fighting-2 fire-0 grass-1 ice-1 steel-0 |
-| SIDNEY | 49 | 43/49 (87%) | 101/124 (81%) | 72.0 | 67.2 | 67.7 | 3 | 0 | 0 | 1 | 4 | bug-1 fairy-0 fire-1 ghost-0 poison-0 psychic-0 |
-| PHOEBE | 49 | 42/49 (85%) | 85/102 (83%) | 72.7 | 67.8 | 68.7 | 2 | 0 | 0 | 1 | 0 | dragon-0 dragon-2 fighting-2 flying-2 grass-0 grass-2 ground-0 |
-| GLACIA | 49 | 40/49 (81%) | 69/85 (81%) | 73.4 | 68.5 | 69.7 | 2 | 0 | 0 | 2 | 0 | dark-1 dragon-0 electric-0 flying-0 ghost-1 ghost-2 grass-1 ground-2 steel-2 |
-| DRAKE | 49 | 40/49 (81%) | 58/69 (84%) | 74.5 | 69.4 | 69.8 | 2 | 0 | 0 | 3 | 0 | bug-0 bug-1 dark-0 electric-2 ghost-0 grass-0 grass-2 ground-1 water-2 |
-| WALLACE | 44 | 37/44 (84%) | 42/51 (82%) | 75.8 | 70.5 | 71.5 | 2 | 0 | 0 | 6 | 4 | dragon-2 fairy-0 fairy-1 fairy-2 fighting-0 grass-2 ice-1 |
+| JUAN rematch | 16 | 12/16 (75%) | 15/19 (78%) | 64.8 | 59.7 | 58.0 | 2 | 0 | 0 | 1 | 1 | dragon-2 fire-0 psychic-0 rock-0 |
+| WALLY_VR | 50 | 46/50 (92%) | 50/55 (90%) | 68.0 | 63.4 | 61.5 | 2 | 0 | 0 | 1 | 2 | dark-0 dragon-1 fighting-2 steel-0 |
+| MAY_EVER_GRANDE | 50 | 36/50 (72%) | 49/72 (68%) | 71.3 | 66.5 | 64.3 | 2 | 3 | 0 | 1 | 7 | bug-0 dark-0 dark-2 dragon-0 dragon-1 electric-1 electric-2 fairy-0 fairy-2 fighting-2 fire-0 grass-1 ice-1 steel-0 |
+| SIDNEY | 50 | 44/50 (88%) | 102/125 (81%) | 72.2 | 67.3 | 67.7 | 3 | 0 | 0 | 1 | 4 | bug-1 fairy-0 fire-1 ghost-0 poison-0 psychic-0 |
+| PHOEBE | 50 | 43/50 (86%) | 86/103 (83%) | 72.8 | 67.9 | 68.7 | 2 | 0 | 0 | 1 | 0 | dragon-0 dragon-2 fighting-2 flying-2 grass-0 grass-2 ground-0 |
+| GLACIA | 50 | 41/50 (82%) | 70/86 (81%) | 73.5 | 68.5 | 69.7 | 2 | 0 | 0 | 2 | 0 | dark-1 dragon-0 electric-0 flying-0 ghost-1 ghost-2 grass-1 ground-2 steel-2 |
+| DRAKE | 50 | 41/50 (82%) | 59/70 (84%) | 74.6 | 69.5 | 69.9 | 2 | 0 | 0 | 3 | 0 | bug-0 bug-1 dark-0 electric-2 ghost-0 grass-0 grass-2 ground-1 water-2 |
+| WALLACE | 45 | 38/45 (84%) | 43/52 (82%) | 75.8 | 70.6 | 71.5 | 2 | 0 | 0 | 6 | 4 | dragon-2 fairy-0 fairy-1 fairy-2 fighting-0 grass-2 ice-1 |
 
 ## The players' scores
 
-432 reviews with a score out of 10 (7 is not allowed), mean 7.5.
+433 reviews with a score out of 10 (7 is not allowed), mean 7.5.
 
 | after Badge | reviews | mean | lowest | highest |
 |---|---|---|---|---|
@@ -59,13 +59,13 @@
 | 5 | 44 | 7.4 | 6 | 8 |
 | 6 | 48 | 7.8 | 6 | 8 |
 | 7 | 45 | 7.5 | 6 | 8 |
-| 8 | 114 | 7.8 | 6 | 9 |
+| 8 | 115 | 7.8 | 6 | 9 |
 
 | type | reviews | mean | lowest |
 |---|---|---|---|
 | ice | 27 | 7.1 | 6 |
 | psychic | 27 | 7.2 | 6 |
-| steel | 23 | 7.2 | 6 |
+| steel | 24 | 7.2 | 6 |
 | fairy | 25 | 7.3 | 6 |
 | dragon | 26 | 7.4 | 6 |
 | electric | 29 | 7.4 | 6 |
@@ -520,17 +520,10 @@ The team that lost and the team it lost to, and what came before the next try.
 - water-1, try 1 (lost): FERALIGATR:58 MASQUERAIN:53 ARAQUANID:51 PELIPPER:52 AZUMARILL:54 GRENINJA:51 against LANTURN:55 MANTINE:55 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58; next try after 0 wild, 0 trainers, 1 min, +1 levels: lost
 - water-1, try 2 (lost): FERALIGATR:59 MASQUERAIN:53 ARAQUANID:51 PELIPPER:52 AZUMARILL:54 GRENINJA:52 against LANTURN:55 MANTINE:55 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58; next try after 8 wild, 2 trainers, 12 min, +0 levels: won
 
-### FLANNERY rematch
+### BRAWLY rematch
 
-- bug-2, try 1 (lost): BUTTERFREE:60 VOLCARONA:56 MASQUERAIN:61 BUTTERFREE:60 DUSTOX:58 NINJASK:61 against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58; next try after 0 wild, 0 trainers, 6 min, +0 levels: won
-- dark-0, try 1 (lost): SHARPEDO:55 HOUNDOOM:58 ZOROARK:57 THIEVUL:66 LIEPARD:60 MIGHTYENA:63 against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58; next try after 0 wild, 0 trainers, 1 min, +1 levels: won
-- electric-0, try 1 (lost): EMOLGA:64 VOLBEAT:66 GALVANTULA:62 PIKACHU:59 MANECTRIC:57 AMPHAROS:57 against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58; next try after 0 wild, 0 trainers, 3 min, +0 levels: lost
-- electric-0, try 2 (lost): EMOLGA:64 VOLBEAT:66 GALVANTULA:63 PIKACHU:59 MANECTRIC:58 AMPHAROS:57 against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58; no next try yet
-- fire-0, try 1 (lost): CHARIZARD:65 TALONFLAME:56 SCOVILLAIN:54 DARMANITAN_STANDARD:58 RAPIDASH:56 ENTEI:50 against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58; next try after 0 wild, 0 trainers, 1 min, +5 levels: won
-- grass-0, try 1 (lost): KARTANA:58 ROSELIA:61 TSAREENA:63 SCEPTILE:58 MEGANIUM:65 VIRIZION:54 against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58; next try after 0 wild, 0 trainers, 2 min, +0 levels: won
-- ice-0, try 1 (lost): BEARTIC:61 BEARTIC:61 ABOMASNOW:57 ABOMASNOW:57 GLACEON:59 LAPRAS:56 against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58; next try after 0 wild, 0 trainers, 2 min, +0 levels: won
-- poison-0, try 1 (lost): VENUSAUR:63 ARBOK:65 ARBOK:62 GRAFAIAI:62 VENOMOTH:62 NIDORINA:62 against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58; next try after 0 wild, 0 trainers, 3 min, +1 levels: lost
-- poison-0, try 2 (lost): VENUSAUR:63 ARBOK:66 ARBOK:62 GRAFAIAI:63 VENOMOTH:62 NIDORINA:63 against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58; next try after 0 wild, 0 trainers, 1 min, +0 levels: won
+- poison-0, try 1 (lost): ARBOK:63 VENUSAUR:61 ARBOK:59 GRAFAIAI:60 VENOMOTH:59 NIDORINA:60 against MEDICHAM:56 HAWLUCHA:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58; next try after 0 wild, 0 trainers, 4 min, +1 levels: won
+- rock-0, try 1 (lost): TYRANITAR:60 AGGRON:59 GARGANACL:66 RAMPARDOS:63 GLALIE:58 GOLEM:67 against HITMONCHAN:56 PANGORO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58; next try after 0 wild, 0 trainers, 0 min, +0 levels: won
 
 ### ROXANNE rematch
 
@@ -546,10 +539,10 @@ The team that lost and the team it lost to, and what came before the next try.
 - rock-0, try 3 (lost): GOLEM:62 AGGRON:54 GARGANACL:61 RAMPARDOS:57 TYRANITAR:56 STONJOURNER:50 against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 0 wild, 0 trainers, 3 min, +1 levels: lost
 - rock-0, try 4 (lost): GOLEM:63 AGGRON:55 GARGANACL:61 RAMPARDOS:58 TYRANITAR:56 GLALIE:55 against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 0 wild, 0 trainers, 3 min, +1 levels: won
 
-### BRAWLY rematch
+### WINONA rematch
 
-- poison-0, try 1 (lost): ARBOK:63 VENUSAUR:61 ARBOK:59 GRAFAIAI:60 VENOMOTH:59 NIDORINA:60 against MEDICHAM:56 HAWLUCHA:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58; next try after 0 wild, 0 trainers, 4 min, +1 levels: won
-- rock-0, try 1 (lost): TYRANITAR:60 AGGRON:59 GARGANACL:66 RAMPARDOS:63 GLALIE:58 GOLEM:67 against HITMONCHAN:56 PANGORO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58; next try after 0 wild, 0 trainers, 0 min, +0 levels: won
+- dark-0, try 1 (lost): SHARPEDO:56 HOUNDOOM:60 ZOROARK:59 THIEVUL:68 LIEPARD:62 MIGHTYENA:63 against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58; next try after 0 wild, 0 trainers, 8 min, +1 levels: won
+- fighting-0, try 1 (lost): MACHAMP:58 HARIYAMA:56 MACHAMP:59 TOXICROAK:55 ZAPDOS_GALAR:51 LUCARIO:62 against JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58; next try after 0 wild, 0 trainers, 4 min, +0 levels: won
 
 ### TATE_AND_LIZA rematch
 
@@ -558,25 +551,17 @@ The team that lost and the team it lost to, and what came before the next try.
 - ground-2, try 1 (lost): GROUDON:56 WORMADAM_SANDY:60 SANDSLASH:61 GOLEM:61 MUDSDALE:62 KROOKODILE:60 against CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58; next try after 0 wild, 0 trainers, 2 min, +1 levels: won
 - ice-1, try 1 (lost): VANILLUXE:52 ABOMASNOW:59 AVALUGG:59 BEARTIC:62 PILOSWINE:63 FROSMOTH:63 against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58; next try after 0 wild, 0 trainers, 4 min, +0 levels: won
 
-### WINONA rematch
+### FLANNERY rematch
 
-- dark-0, try 1 (lost): SHARPEDO:56 HOUNDOOM:60 ZOROARK:59 THIEVUL:68 LIEPARD:62 MIGHTYENA:63 against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58; next try after 0 wild, 0 trainers, 8 min, +1 levels: won
-- fighting-0, try 1 (lost): MACHAMP:58 HARIYAMA:56 MACHAMP:59 TOXICROAK:55 ZAPDOS_GALAR:51 LUCARIO:62 against JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58; next try after 0 wild, 0 trainers, 4 min, +0 levels: won
-
-### JUAN rematch
-
-- dragon-2, try 1 (lost): GARCHOMP:50 GOODRA:56 TURTONATOR:55 NOIVERN:60 HAXORUS:59 FLYGON:50 against AZUMARILL:56 LAPRAS:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58; no next try yet
-- fire-0, try 1 (lost): RAPIDASH:55 TALONFLAME:55 SCOVILLAIN:54 DARMANITAN_STANDARD:56 CHARIZARD:64 ENTEI:50 against CORSOLA:56 HUNTAIL:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58; next try after 0 wild, 0 trainers, 1 min, +0 levels: won
-- psychic-0, try 1 (lost): ALAKAZAM:59 ESPEON:57 HYPNO:58 MEDICHAM:56 GOTHITELLE:57 GRUMPIG:67 against CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58; next try after 0 wild, 0 trainers, 4 min, +1 levels: won
-- rock-0, try 1 (lost): STONJOURNER:48 AGGRON:53 GARGANACL:60 RAMPARDOS:55 TYRANITAR:54 GOLEM:60 against CORSOLA:56 HUNTAIL:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58; next try after 0 wild, 0 trainers, 1 min, +10 levels: won
-
-### NORMAN rematch
-
-- electric-0, try 1 (lost): EMOLGA:64 VOLBEAT:67 GALVANTULA:63 PIKACHU:60 MANECTRIC:58 AMPHAROS:57 against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58; next try after 0 wild, 0 trainers, 0 min, +0 levels: lost
-- electric-0, try 2 (lost): EMOLGA:64 VOLBEAT:67 GALVANTULA:64 PIKACHU:60 MANECTRIC:58 AMPHAROS:58 against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58; no next try yet
-- ghost-0, try 1 (lost): BANETTE:64 GENGAR:63 NOCTOWL:59 BANETTE:66 DRAGAPULT:61 BANETTE:68 against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58; no next try yet
-- grass-2, try 1 (lost): JUMPLUFF:67 GLOOM:62 VENUSAUR:62 NUZLEAF:62 RILLABOOM:65 SERPERIOR:59 against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58; next try after 0 wild, 0 trainers, 0 min, +0 levels: won
-- psychic-2, try 1 (lost): GARDEVOIR:58 REUNICLUS:61 MIME_JR:60 SLOWPOKE_GALAR:59 GRUMPIG:68 GRUMPIG:65 against DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58; next try after 0 wild, 0 trainers, 1 min, +1 levels: won
+- bug-2, try 1 (lost): BUTTERFREE:60 VOLCARONA:56 MASQUERAIN:61 BUTTERFREE:60 DUSTOX:58 NINJASK:61 against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58; next try after 0 wild, 0 trainers, 6 min, +0 levels: won
+- dark-0, try 1 (lost): SHARPEDO:55 HOUNDOOM:58 ZOROARK:57 THIEVUL:66 LIEPARD:60 MIGHTYENA:63 against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58; next try after 0 wild, 0 trainers, 1 min, +1 levels: won
+- electric-0, try 1 (lost): EMOLGA:64 VOLBEAT:66 GALVANTULA:62 PIKACHU:59 MANECTRIC:57 AMPHAROS:57 against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58; next try after 0 wild, 0 trainers, 3 min, +0 levels: lost
+- electric-0, try 2 (lost): EMOLGA:64 VOLBEAT:66 GALVANTULA:63 PIKACHU:59 MANECTRIC:58 AMPHAROS:57 against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58; no next try yet
+- fire-0, try 1 (lost): CHARIZARD:65 TALONFLAME:56 SCOVILLAIN:54 DARMANITAN_STANDARD:58 RAPIDASH:56 ENTEI:50 against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58; next try after 0 wild, 0 trainers, 1 min, +5 levels: won
+- grass-0, try 1 (lost): KARTANA:58 ROSELIA:61 TSAREENA:63 SCEPTILE:58 MEGANIUM:65 VIRIZION:54 against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58; next try after 0 wild, 0 trainers, 2 min, +0 levels: won
+- ice-0, try 1 (lost): BEARTIC:61 BEARTIC:61 ABOMASNOW:57 ABOMASNOW:57 GLACEON:59 LAPRAS:56 against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58; next try after 0 wild, 0 trainers, 2 min, +0 levels: won
+- poison-0, try 1 (lost): VENUSAUR:63 ARBOK:65 ARBOK:62 GRAFAIAI:62 VENOMOTH:62 NIDORINA:62 against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58; next try after 0 wild, 0 trainers, 3 min, +1 levels: lost
+- poison-0, try 2 (lost): VENUSAUR:63 ARBOK:66 ARBOK:62 GRAFAIAI:63 VENOMOTH:62 NIDORINA:63 against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58; next try after 0 wild, 0 trainers, 1 min, +0 levels: won
 
 ### WATTSON rematch
 
@@ -595,6 +580,21 @@ The team that lost and the team it lost to, and what came before the next try.
 - water-1, try 6 (won with help): FERALIGATR:63 MASQUERAIN:59 ARAQUANID:58 PELIPPER:59 AZUMARILL:60 GRENINJA:57 against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; no next try yet
 - water-2, try 1 (lost): SWAMPERT:62 FLOATZEL:61 GOLDUCK:62 GOLDUCK:60 PELIPPER:61 KINGLER:60 against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 1 min, +1 levels: lost
 - water-2, try 2 (lost): SWAMPERT:63 FLOATZEL:61 GOLDUCK:62 GOLDUCK:60 PELIPPER:62 KINGLER:60 against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; no next try yet
+
+### NORMAN rematch
+
+- electric-0, try 1 (lost): EMOLGA:64 VOLBEAT:67 GALVANTULA:63 PIKACHU:60 MANECTRIC:58 AMPHAROS:57 against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58; next try after 0 wild, 0 trainers, 0 min, +0 levels: lost
+- electric-0, try 2 (lost): EMOLGA:64 VOLBEAT:67 GALVANTULA:64 PIKACHU:60 MANECTRIC:58 AMPHAROS:58 against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58; no next try yet
+- ghost-0, try 1 (lost): BANETTE:64 GENGAR:63 NOCTOWL:59 BANETTE:66 DRAGAPULT:61 BANETTE:68 against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58; no next try yet
+- grass-2, try 1 (lost): JUMPLUFF:67 GLOOM:62 VENUSAUR:62 NUZLEAF:62 RILLABOOM:65 SERPERIOR:59 against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58; next try after 0 wild, 0 trainers, 0 min, +0 levels: won
+- psychic-2, try 1 (lost): GARDEVOIR:58 REUNICLUS:61 MIME_JR:60 SLOWPOKE_GALAR:59 GRUMPIG:68 GRUMPIG:65 against DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58; next try after 0 wild, 0 trainers, 1 min, +1 levels: won
+
+### JUAN rematch
+
+- dragon-2, try 1 (lost): GARCHOMP:50 GOODRA:56 TURTONATOR:55 NOIVERN:60 HAXORUS:59 FLYGON:50 against AZUMARILL:56 LAPRAS:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58; no next try yet
+- fire-0, try 1 (lost): RAPIDASH:55 TALONFLAME:55 SCOVILLAIN:54 DARMANITAN_STANDARD:56 CHARIZARD:64 ENTEI:50 against CORSOLA:56 HUNTAIL:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58; next try after 0 wild, 0 trainers, 1 min, +0 levels: won
+- psychic-0, try 1 (lost): ALAKAZAM:59 ESPEON:57 HYPNO:58 MEDICHAM:56 GOTHITELLE:57 GRUMPIG:67 against CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58; next try after 0 wild, 0 trainers, 4 min, +1 levels: won
+- rock-0, try 1 (lost): STONJOURNER:48 AGGRON:53 GARGANACL:60 RAMPARDOS:55 TYRANITAR:54 GOLEM:60 against CORSOLA:56 HUNTAIL:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58; next try after 0 wild, 0 trainers, 1 min, +10 levels: won
 
 ### WALLY_VR
 
