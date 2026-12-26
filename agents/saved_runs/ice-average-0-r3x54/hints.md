@@ -1,0 +1,4 @@
+- [3:55, 3 badges, LavaridgeTown_PokemonCenter_1F] Flannery's Torkoal (Fire, Solar Beam/Lava Plume in sun) one-shots every ice Pokemon in Lavaridge gym; which ice-type (or Ice/Ground, Ice/Water) can I catch or teach a Rock/Ground/Water move to beat her?
+- [8:15, 7 badges, Underwater_SeafloorCavern] After diving at Route 128 into Underwater_SeafloorCavern, the stolen submarine hull blocks the only way north and the room has just one door back; how do I surface inside the Seafloor Cavern?
+- [9:27, 8 badges, EverGrandeCity_PokemonCenter_1F] Where is the legendary Pokémon sleeping in the Cave of Origin in Sootopolis City? The B1F I reached has only a Wailmer and Wallace is not there, and the quest log says one legend rests there.
+- [9:47, 8 badges, Route134] Route 134 dive spot: where exactly do I DIVE to open the sealed ruins (Regi key under the sea)?
