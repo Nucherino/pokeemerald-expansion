@@ -85,3 +85,24 @@
 - [9:07, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
 - [9:08, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GOLDUCK:61 FERALIGATR:64 PELIPPER:62 FLOATZEL:60 GRENINJA:60 AZUMARILL:68. Theirs: GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
 - [9:11, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:12, 8 badges, MauvilleCity_PokemonCenter_1F] [9:12, 8 badges, NewMauville] Resumed run. Next per quest log: Victory Road then Pokemon League (Ever Grande City). Healing, then heading to Ever Grande; stock Revives at League mart.
+- [9:16, 8 badges, Route128] (auto) Caught: MANTINE:61. Party: GOLDUCK:62 FERALIGATR:64 PELIPPER:62 FLOATZEL:61 GRENINJA:61 AZUMARILL:69.
+- [9:24, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:44, 8 badges, VictoryRoad_B2F] (auto) Caught: TENTACRUEL:61. Party: AZUMARILL:73 FERALIGATR:67 GRENINJA:63 FLOATZEL:64 GOLDUCK:64 PELIPPER:65.
+- [9:53, 8 badges, VictoryRoad_B1F] (auto) Caught: VAPOREON:61. Party: AZUMARILL:73 FERALIGATR:68 GRENINJA:64 FLOATZEL:64 GOLDUCK:64 PELIPPER:65.
+- [10:00, 8 badges, EverGrandeCity_PokemonLeague_1F] [9:55 Ever Grande] Beat Quagsire, Vaporeon caught (in PC, party full), beat Michelle, beat May rival (auto). Party: AZUMARILL L74, FERALIGATR L68, GRENINJA L64, FLOATZEL L65, GOLDUCK L65, PELIPPER L66. Bought 6 Revives in Lavaridge Mart. Healed at League nurse. Next: Elite Four challenge.
+- [10:00, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: AZUMARILL:74 FERALIGATR:69 GRENINJA:65 FLOATZEL:65 GOLDUCK:65 PELIPPER:67. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [10:05, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to SIDNEY: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68. Party: AZUMARILL:74 FERALIGATR:69 GRENINJA:65 FLOATZEL:66 GOLDUCK:66 PELIPPER:68.
+- [10:05, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 2. Party: AZUMARILL:74 FERALIGATR:69 GRENINJA:65 FLOATZEL:66 GOLDUCK:66 PELIPPER:68. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [10:06, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 2. Party: AZUMARILL:74 FERALIGATR:69 GRENINJA:65 FLOATZEL:66 GOLDUCK:66 PELIPPER:68. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [10:08, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:09, 8 badges, EverGrandeCity_SidneysRoom] Beat ELITE FOUR SIDNEY (try 3) with Pelipper/Feraligatr/Floatzel finishing; Mega Absol's Play Rough is super effective on Feraligatr (Water/Dark is weak to Fairy). Next: PHOEBE, GLACIA, DRAKE, WALLACE. Party roughly: Azumarill L75, Feraligatr L70, Greninja L65, Floatzel L66, Goldduck L67, Pelipper L68.
+- [10:09, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: AZUMARILL:75 FERALIGATR:70 GRENINJA:65 FLOATZEL:66 GOLDUCK:67 PELIPPER:68. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [10:12, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:13, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: AZUMARILL:75 FERALIGATR:70 GRENINJA:66 FLOATZEL:67 GOLDUCK:67 PELIPPER:69. Theirs: ABOMASNOW:67 MAMOSWINE:67 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [10:16, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:17, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: AZUMARILL:76 FERALIGATR:71 GRENINJA:66 FLOATZEL:68 GOLDUCK:68 PELIPPER:69. Theirs: SHELGON:66 ALTARIA:66 FLYGON:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71.
+- [10:19, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:19, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: AZUMARILL:77 FERALIGATR:72 GRENINJA:67 FLOATZEL:69 GOLDUCK:69 PELIPPER:70. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69.
+- [10:24, 8 badges, EverGrandeCity_HallOfFame] [10:25] Champion reached: beat Sidney (try 3), Phoebe, Glacia, Drake, Wallace (auto). Hall of Fame done. Team: Azumarill L77, Feraligatr L73, Greninja L67, Floatzel L69, Goldduck L69, Pelipper L71. Next: nothing required; rematches optional.
+- [10:25, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER at 10:25 play time. Champion reached and Hall of Fame done with Water monotype: Azumarill L77, Feraligatr L73, Greninja L67, Floatzel L69, Goldduck L69, Pelipper L71. 8 badges.
