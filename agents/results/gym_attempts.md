@@ -8,7 +8,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
 | ROXANNE | 3 | 2 | 1.3 | 1.3 | 18.7 |
-| BRAWLY | 3 | 1 | 1.5 | 1.5 | 28.5 |
+| BRAWLY | 3 | 1 | 1.7 | 1.7 | 32.7 |
+| WATTSON | 2 | 2 | 1.0 | 2.5 | 26.0 |
 
 ## dragon-average-0-r2x54
 
@@ -21,6 +22,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: lost** (+0 above; before: 7 wild, 12 trainers, 30 min)
   - NOIBAT:18 DRATINI:18 GOOMY:14
   - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
+- **BRAWLY, try 2: won** (+2 above; before: 34 wild, 0 trainers, 23 min)
+  - NOIBAT:20 DRATINI:20 GOOMY:18
+  - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
 
 ## dragon-average-1-r2x54
 
@@ -30,6 +34,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+0 above; before: 9 wild, 16 trainers, 42 min)
   - BAGON:18 DRUDDIGON:10 NOIBAT:18 GOOMY:14
   - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+2 above; before: 34 wild, 22 trainers, 65 min)
+  - GOOMY:26 NOIBAT:26 BAGON:27 CYCLIZAR:27 DRUDDIGON:27
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
 
 ## dragon-average-2-r2x54
 
@@ -42,3 +49,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 2: won** (+3 above; before: 46 wild, 0 trainers, 27 min)
   - GOOMY:20 NOIBAT:21 AXEW:20
   - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+3 above; before: 18 wild, 23 trainers, 59 min)
+  - AXEW:28 NOIBAT:27 GOOMY:26 APPLIN:25 CYCLIZAR:27
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25

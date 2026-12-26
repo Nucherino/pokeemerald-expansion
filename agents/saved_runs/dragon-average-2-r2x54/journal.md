@@ -27,3 +27,8 @@
 - [1:53, 2 badges, SlateportCity_PokemonCenter_1F] [Slateport PC, 1:53] Lost team wipe to MAY Route 110 (Froslass L17 Ice Fang 4x on Noibat OHKO-ish, then Furret Facade crit). Ice is the big threat to dragon monotype. Taught Goomy Dragon Pulse (TM73; Applin can't learn it). Applin has only Astonish/Withdraw - weak, replace via catch. Plan: train to ~L26 on Route 110/119, catch dragon types, then rematch May.
 - [1:54, 2 badges, Route110] (auto) Caught: ELECTRIKE:20. Party: AXEW:25 NOIBAT:24 GOOMY:23 APPLIN:20 CYCLIZAR:20.
 - [2:00, 2 badges, SlateportCity_PokemonCenter_1F] [Slateport, ~2:00] Caught CYCLIZAR L20 (Dragon/Normal, Route 110). Wild DRUDDIGON L21 on Route 110 (Dragon Tail one-shot Goomy 63HP; Scary Face). Missed catch with 2 Great Balls -> bought 10 GREAT_BALL at Slateport Mart. Goomy has Dragon Pulse now. Next: train more, catch Druddigon if met, then Wattson in Mauville.
+- [2:24, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: AXEW:28 NOIBAT:27 GOOMY:26 APPLIN:25 CYCLIZAR:27. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:27, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:27, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: AXEW:28 NOIBAT:28 GOOMY:26 APPLIN:26 CYCLIZAR:28.
+- [2:27, 3 badges, MauvilleCity_Gym] [2:30ish, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo, Wattson) won with auto. Team: Cyclizar L27, Noibat L27, Goomy L26, Applin L25, Axew L28. Got TM41 Volt Switch. Next: Route 117 / Verdanturf / Fortree or Lavaridge side. Electric-type foes resisted by Dragon.
+- [3:06, 3 badges, MeteorFalls_1F_1R] (auto) Caught: TURTONATOR:28. Party: CYCLIZAR:32 NOIBAT:31 GOOMY:29 APPLIN:28 AXEW:30 TURTONATOR:28.

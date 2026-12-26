@@ -24,3 +24,13 @@
 - [1:49, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NOIBAT:20 DRATINI:20 GOOMY:18.
 - [1:50, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle, Brawly) won at ~1:50 with Dratini L20 after Super Potions. Team: Dratini L20, Noibat L20 (fainted to Rock Tomb), Goomy L18. Next: Mt Chimney / Fortree-Lavaridge route for Flannery, or Mauville for Wattson. Heal and train before Gyms; Super Potions are the emergency heal (5 left).
 - [2:08, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: MINUN:15 FURRET:15 FROSLASS:17. Party: GOOMY:21 DRATINI:22 NOIBAT:22.
+- [2:11, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: MINUN:15 FURRET:15 FROSLASS:17. Party: GOOMY:21 DRATINI:22 NOIBAT:22.
+- [2:12, 2 badges, DewfordTown_PokemonCenter_1F] [2:12, 2 badges, Dewford PC] Lost to May's Route 110 team (Minun, Furret, Froslass L17: Ice Fang/Icy Wind 2-4x on our Dragon team). Taught Dragon Pulse to Dratini (replaced Swift). Team Goomy L21, Dratini L22, Noibat L22. Plan: catch/train more Dragon types, watch Ice moves; Wattson in Mauville next.
+- [2:27, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: CYCLIZAR:21. Party: NOIBAT:25 DRATINI:24 GOOMY:23.
+- [2:30, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: MINUN:15 FURRET:15 FROSLASS:17. Party: NOIBAT:25 DRATINI:24 GOOMY:23.
+- [2:32, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: MINUN:15 FURRET:15 FROSLASS:17. Party: NOIBAT:25 DRATINI:25 GOOMY:23.
+- [2:39, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: MINUN:15 FURRET:15 FROSLASS:17. Party: GOOMY:24 DRATINI:25 NOIBAT:25.
+- [2:39, 2 badges, SlateportCity_PokemonCenter_1F] [2:40, 2 badges, Slateport PC] Resumed run from notes. Team Goomy L24, Dratini L25, Noibat L25. Repeated losses to May's Route 110 team (Minun/Furret/Froslass L17). Plan: heal, then go to Mauville for Wattson, avoiding May's rematch where possible.
+- [2:47, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: CYCLIZAR:21 FLAPPLE:21 GOOMY:23. Party: NOIBAT:26 DRATINI:25 GOOMY:25.
+- [2:49, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: CYCLIZAR:21 FLAPPLE:21 GOOMY:23. Party: NOIBAT:26 DRATINI:25 GOOMY:25.
+- [2:53, 2 badges, Route110] (auto) Caught: APPLIN:22. Party: DRATINI:26 NOIBAT:26 GOOMY:25 APPLIN:22.
