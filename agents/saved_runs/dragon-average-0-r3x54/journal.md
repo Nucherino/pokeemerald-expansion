@@ -1,0 +1,10 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter DRATINI:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: GOOMY:2. Party: DRATINI:6 GOOMY:2.
+- [0:09, 0 badges, Route103] (auto) Caught: NOIBAT:3. Party: DRATINI:6 GOOMY:3 NOIBAT:3.
+- [0:09, 0 badges, Route103] Run start: DRAGON monotype, Dratini starter. Got Pokedex, DexNav, Exp Share, 5 balls from rival May (Route 103 battle). Caught Goomy (DRAGON) and Noibat (FLYING/DRAGON) on Route 103. Heading to Petalburg Gym (father, Norman).
+- [1:21, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NOIBAT:13 GOOMY:11 DRATINI:11. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [1:23, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:23, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: NOIBAT:13 GOOMY:12 DRATINI:12.
+- [1:24, 1 badges, RustboroCity_Gym] Stone Badge (Roxanne) won at 1:20 play time. Team: Noibat L13 (Dragon Breath), Goomy L11, Dratini L11 (Twister, Thunder Wave). Money ~5300, 8 Poké Balls, 1 Great Ball, 5 Potions. Next: Dad's gym (Norman) needs more strength first; next Gym is Brawly in Dewford (via Mauville/Route 110-ish). Look for Dragon catches on the way.
+- [1:43, 1 badges, RustboroCity_DevonCorp_3F] Got DEVON_PARTS from Team Aqua thief in Rusturf Tunnel, returned to Devon Corp in Rustboro: received POKENAV and LETTER. Next: Mr. Briney's boat to Dewford (Brawly gym). Team: Noibat L15, Goomy L14, Dratini L14. Ralts is not dragon type, fine to beat not catch.
+- [1:46, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: SENTRET:14 FROSLASS:16. Party: DRATINI:14 GOOMY:14 NOIBAT:15.

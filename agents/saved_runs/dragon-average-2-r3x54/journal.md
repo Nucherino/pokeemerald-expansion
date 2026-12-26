@@ -1,0 +1,18 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter AXEW:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: NOIBAT:3. Party: AXEW:6 NOIBAT:3.
+- [0:14, 0 badges, PetalburgCity_Gym] Start: Axew (starter), rival May gave Pokedex/5 balls/Exp Share. Caught Noibat (Route 103). Wally in Petalburg gym tutorial caught the wild Goomy in the scripted battle (lost it). Dad (Norman) advised Rustboro/Roxanne next. Monotype dragon: need more dragon catches (Goomy, Noibat, Bagon etc).
+- [0:22, 0 badges, PetalburgWoods] (auto) Caught: GOOMY:6. Party: NOIBAT:11 AXEW:11 GOOMY:6.
+- [0:25, 0 badges, RustboroCity_PokemonCenter_1F] Rustboro reached. Caught Goomy (Lv6, wild Petalburg Woods, via Great Ball). Bought 10 Poke Balls + 5 Potions at Petalburg Mart. Team: Axew L11, Noibat L11, Goomy L7. Next: Roxanne gym. Team is low-level; consider training before gym.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GOOMY:11 AXEW:12 NOIBAT:11. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:33, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: LILEEP:10 GEODUDE:9 NOSEPASS:12. Party: GOOMY:11 AXEW:12 NOIBAT:12.
+- [0:51, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: AXEW:15 NOIBAT:15 GOOMY:14. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: AXEW:15 NOIBAT:15 GOOMY:14. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: AXEW:16 NOIBAT:15 GOOMY:15.
+- [0:53, 1 badges, RustboroCity_Gym] Badge 1 (Stone, Roxanne) won at ~0:55 with Goomy L14 (Water Gun on Nosepass), team Axew L16, Noibat L15, Goomy L15. Next: heal, then Brawly in Dewford (via Rustboro/Route 104 area). Keep training: Dragon team needs levels; Goomy's Water Gun is key vs Rock/Ground.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: AXEW:18 NOIBAT:18 GOOMY:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:17, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: AXEW:18 NOIBAT:18 GOOMY:18.
+- [1:20, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: NOIBAT:19 AXEW:18 GOOMY:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NOIBAT:19 AXEW:18 GOOMY:18.
+- [1:22, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 (Knuckle, Brawly) won with Noibat Wing Attack (2x vs Fighting). Team: Noibat L19, Axew L18, Goomy L18, all healed at Dewford. Next: Mr. Stone's letter for Steven in Granite Cave (Route 106). Team is thin (3 Pokémon); catch any Dragon type you see.

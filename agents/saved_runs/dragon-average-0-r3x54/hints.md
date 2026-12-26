@@ -1,0 +1,1 @@
+- [0:06, 0 badges, Route103] Where is the rival (Prof. Birch's child) on Route 103? I walked Route 103 to the north and talked to boy 1 near the water, he says his Pokémon is tired, but no battle starts.

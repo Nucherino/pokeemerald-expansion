@@ -1,0 +1,13 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter BAGON:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, LittlerootTown_ProfessorBirchsLab] Run dragon-average-1-r3x54 (DRAGON monotype). Starter Bagon. Beat rival May on Route 103 (got Pokedex, DexNav, Exp Share, 5 Balls from lab). Next: Birch's gym in Petalburg via Route 104. Plan: catch dragon-types (Goomy, Noibat seen on Route 103/110) and keep team of 6.
+- [0:09, 0 badges, Route101] (auto) Caught: NOIBAT:3. Party: BAGON:6 NOIBAT:3.
+- [0:25, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: BAGON:12 NOIBAT:11.
+- [0:30, 0 badges, Route104] (auto) Caught: GOOMY:9. Party: NOIBAT:13 BAGON:13 GOOMY:9.
+- [0:31, 0 badges, Route104] Team: Noibat Lv13, Bagon Lv13, Goomy Lv9 (caught Route 104). Wally scene on Route 102 caught a wild Goomy; Zigzagoon appeared briefly but is gone. Lost first gym try vs Roxanne's trainers (Tommy, Josh). Next: train to ~Lv16, then retry Roxanne in Rustboro.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GOOMY:13 NOIBAT:15 BAGON:15. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GOOMY:13 NOIBAT:15 BAGON:15. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GOOMY:14 NOIBAT:15 BAGON:15.
+- [0:48, 1 badges, RustboroCity_PokemonCenter_1F] [0:50, 1 badge (STONE), RustboroCity_Gym] Beat ROXANNE (Lileep, Geodude, Nosepass). Got TM06 Rock Tomb. Noibat fainted to Rock Tomb, Goomy (Lv14, Water Gun great vs rock) finished it. Next: heal, then Route 104/Petalburg area; Team needs more dragon-types (Bagon, Noibat, Goomy so far). Potions down to ~5.
+- [1:02, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: SENTRET:14 FROSLASS:16. Party: GOOMY:15 NOIBAT:16 BAGON:16.
+- [1:02, 1 badges, RustboroCity_PokemonCenter_1F] Lost to rival MAY (Sentret, then Froslass Lv16 ice/ghost) in Rustboro. Powder Snow 4x wrecked Noibat and Bagon. Team is only 3 dragons (Bagon 16, Noibat 16, Goomy 15), all weak to Ice. Next: heal done; catch more dragon-types, train to ~Lv20, then Briney/Dewford Brawly.
