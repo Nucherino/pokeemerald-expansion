@@ -18,3 +18,11 @@
 - [1:16, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GROWLITHE:17 VULPIX:18 CHARMELEON:21. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
 - [1:18, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18. Party: GROWLITHE:17 VULPIX:18 CHARMELEON:21.
 - [1:18, 1 badges, DewfordTown_PokemonCenter_1F] [1:18, 1 badge, DewfordTown] Lost to BRAWLY (Meditite16 Hawlucha16 Machop15 Makuhita18) with team Growlithe17 Vulpix18 Charmeleon21. Too few mons/levels. Plan: grind on Route 104 (train) to ~L23 and catch 1-3 more fire types, then rematch.
+- [1:45, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: CHARMELEON:24 VULPIX:21 GROWLITHE:20. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:47, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:47, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: CHARMELEON:24 VULPIX:21 GROWLITHE:20.
+- [1:48, 2 badges, DewfordTown_Gym] Badge 2 (KNUCKLE) won vs Brawly at Dewford with Charmeleon L24, Vulpix L21, Growlithe L20 after healing at Petalburg. Got TM44 Bulk Up. Charmeleon learned Slash. Next: Route 104 has no fire types; need fire catches (Slugma/Numel/Houndour etc.) and Surf for next routes; check state for next step.
+- [1:58, 2 badges, SlateportCity_SternsShipyard_1F] [1:50, 2 badges, SlateportCity_OceanicMuseum] Took over run. Team CHARMELEON L26, VULPIX L22, GROWLITHE L21 (all fire). Next: deliver Devon Goods to Capt Stern (Oceanic Museum), then Route 110 / Mauville gym (Wattson).
+- [2:00, 2 badges, SlateportCity_PokemonCenter_1F] [2:00, 2 badges, SlateportCity] Capt Stern quest done (Devon Goods delivered; Route 110 open). Next: Wattson gym Mauville (badge 3). Only 3 fire mons: catch more fire types on the way (Slugma/Houndour/Growlithe/Ponyta etc.).
+- [2:10, 2 badges, Route110] (auto) Caught: DARUMAKA:23. Party: CHARMELEON:27 VULPIX:25 GROWLITHE:23 DARUMAKA:23.
+- [2:14, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: BRAIXEN:20 LITLEO:20 NINETALES:22. Party: CHARMELEON:27 VULPIX:25 GROWLITHE:24 DARUMAKA:23.

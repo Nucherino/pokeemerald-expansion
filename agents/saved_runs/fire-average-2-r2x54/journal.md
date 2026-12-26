@@ -23,3 +23,8 @@
 - [1:31, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: VULPIX:20 GROWLITHE:17 COMBUSKEN:23.
 - [1:32, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 (Knuckle, Brawly) won with Combusken L23 carrying; Vulpix and Growlithe fainted. Got TM44 Bulk Up. Team: Combusken L23, Vulpix L20, Growlithe L17. Next: Mauville/Wattson route, keep catching fire types, need 6 fire types.
 - [1:34, 2 badges, GraniteCave_StevensRoom] (auto) Caught: BRAIXEN:19. Party: VULPIX:20 GROWLITHE:18 COMBUSKEN:24 BRAIXEN:19.
+- [1:39, 2 badges, SlateportCity_SternsShipyard_1F] Took over run at 1:39, 2 badges, Slateport Stern's Shipyard. Team: Combusken L24, Growlithe L19, Vulpix L21, Braixen L19. Next: deliver Devon's goods to Capt. Stern, then Wattson (Mauville).
+- [2:01, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: BRAIXEN:26 GROWLITHE:24 VULPIX:25 COMBUSKEN:27. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:04, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:04, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: BRAIXEN:26 GROWLITHE:25 VULPIX:26 COMBUSKEN:27.
+- [2:05, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo, Wattson) won at Mauville. Team: Braixen ~L26, Growlithe L24, Vulpix L25, Combusken L27. Lesson: go() through trainers does NOT heal between them; heal() before walking to a gym leader. Next: Mauville catches / Route 111 fire types, then Rustboro (Roxanne), Flannery later.

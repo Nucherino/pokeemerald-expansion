@@ -14,3 +14,9 @@
 - [1:42, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [1:42, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: QUILAVA:19 GROWLITHE:18 VULPIX:17.
 - [1:42, 1 badges, RustboroCity_Gym] Badge 1 (Stone, Roxanne) won at 1:41 with Growlithe L18 doing the work (Bite and Flame Wheel), after two losses. Team: Quilava L19, Growlithe L18, Vulpix L17. Rock Tomb TM06 obtained. Review filed (6/10). Next gym per quest log.
+- [2:03, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: VULPIX:18 GROWLITHE:19 QUILAVA:21. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [2:06, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [2:06, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: VULPIX:18 GROWLITHE:19 QUILAVA:22.
+- [2:07, 2 badges, DewfordTown_Gym] [Dewford] Badge 2 (Knuckle, Brawly) won with auto. Team: Quilava L21, Growlithe L19, Vulpix L18. TM44 Bulk Up obtained. Gym trainers drained party to 2 HP before boss; healed at Dewford PC first. Next: Hoenn gyms toward Mauville (Wattson) -- check state for route.
+- [2:27, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: ROLYCOLY:17 ROGGENROLA:17 NACLI:19. Party: QUILAVA:25 VULPIX:22 GROWLITHE:21.
+- [2:27, 2 badges, SlateportCity_PokemonCenter_1F] [Mauville/Slateport] Devon Parts delivered to Stern (Oceanic Museum 2F). Lost to rival MAY on Route 110 (Rolycoly, Roggenrola, Nacli - rock types resist fire). Team Quilava L25, Vulpix L22, Growlithe L21. Need more fire catches (only 3 in party). Plan: catch fire types, then rematch rival, then Wattson.
