@@ -21,3 +21,18 @@
 - [1:38, 2 badges, GraniteCave_StevensRoom] (auto) Caught: CUBONE:16. Party: SANDSHREW:20 DRILBUR:20 DIGLETT:19 NINCADA:17 MUDBRAY:15 CUBONE:16.
 - [1:48, 2 badges, SlateportCity_PokemonCenter_1F] [1:47, 2 badges, Slateport Museum] Delivered Devon Parts to Capt Stern (Team Aqua grunt + Archie showed up, we won vs grunt; Archie left). Team: Diglett 20, Drilbur 21, Nincada 17, Sandshrew 21, Mudbray 17, Cubone 17. Next: Wattson, Mauville Gym (Electric - Ground immune).
 - [2:10, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: CUBONE:23 DRILBUR:25 SANDSLASH:25 DIGLETT:24 MUDBRAY:24. Theirs: CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25.
+- [2:12, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: CUBONE:24 DRILBUR:26 SANDSLASH:25 DIGLETT:25 MUDBRAY:25. Theirs: CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25.
+- [2:13, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:13, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: CUBONE:25 DRILBUR:26 SANDSLASH:25 DIGLETT:25 MUDBRAY:26.
+- [2:13, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo) won vs Wattson at Mauville, Ground team L25-26. Got TM41 Volt Switch. Next: Route 116 Rusturf Tunnel guardian Mudsdale (Clay's quest), Fortree/Lavaridge, Flannery and Winona routes. Watch Water/Flying foes (Ground immune to Flying).
+- [2:21, 3 badges, FieryPath] (auto) Caught: DIGGERSBY:23. Party: MUDBRAY:27 DRILBUR:27 SANDSLASH:26 DIGLETT:25 CUBONE:25 DIGGERSBY:23.
+- [2:41, 3 badges, MeteorFalls_1F_1R] (auto) Caught: SILICOBRA:25. Party: CUBONE:27 DRILBUR:28 DUGTRIO:27 MUDBRAY:29 SANDSLASH:29 DIGGERSBY:25.
+- [3:07, 3 badges, MtChimney] [2:5x, 3 badges, MtChimney] Beat Maxie (Magma) with auto; Dugtrio fainted. Mudbray evolved to Mudsdale. Team: Mudsdale 30, Drilbur 30, Sandslash 30, Marowak 29, Dugtrio 28, Diggersby 26. Next: Lavaridge/Flannery (Fire, Ground strong vs Fire), then Fortree, Winona.
+- [3:17, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DUGTRIO:29 EXCADRILL:31 DIGGERSBY:28 MUDSDALE:31 MAROWAK:30 SANDSLASH:31. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:20, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:20, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DUGTRIO:29 EXCADRILL:31 DIGGERSBY:29 MUDSDALE:32 MAROWAK:31 SANDSLASH:31.
+- [3:21, 4 badges, LavaridgeTown_Gym_1F] [Lavaridge] Badge 4 (Heat) won vs Flannery with auto (Dugtrio, Mudsdale, Sandslash fainted, Excadrill/Diggersby/Marowak survived). Team: Excadrill 31, Mudsdale 31, Diggersby 28, Marowak 30, Dugtrio 29, Sandslash 31. Next: Fortree (Winona next after Fortree gym? check state), Rustboro/Dewford done. Heal before each gym; Flannery's Ponyta/Camerupt fight cost 3 mons.
+- [3:44, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MUDSDALE:33 EXCADRILL:33 DIGGERSBY:31 SANDSLASH:32 DUGTRIO:31 MAROWAK:32. Theirs: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:48, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:48, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MUDSDALE:33 EXCADRILL:33 DIGGERSBY:31 SANDSLASH:33 DUGTRIO:32 MAROWAK:33.
+- [3:49, 5 badges, PetalburgCity_WallysHouse] [Petalburg] Badge 5 (Balance) won vs Norman with auto. Got HM03 Surf, Vs Seeker, TM34 Facade. Party: Mudsdale 33, Excadrill 33, Diggersby 31, Sandslash 32, Dugtrio 31, Marowak 32. Next: Winona/Fortree gym (Flying, Ground immune vs Flying - careful), Rustboro Stone already done. Check state Next.

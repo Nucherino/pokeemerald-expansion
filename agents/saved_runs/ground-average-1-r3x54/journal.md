@@ -19,3 +19,15 @@
 - [1:48, 2 badges, SlateportCity_OceanicMuseum_2F] Slateport: Devon goods delivered to Capt Stern (Oceanic Museum 2F) after beating Aqua grunt; Archie seen. Next: Route 110 north to Mauville, Wattson gym (Electric; ground immune). Team: Hippo L20, Sandshrew L20, Diglett L19, Nincada L16, Cubone L16.
 - [1:54, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: PSYDUCK:15 MAREANIE:15 WARTORTLE:17. Party: NINCADA:17 DIGLETT:19 SANDSHREW:21 HIPPOPOTAS:20 CUBONE:18.
 - [1:56, 2 badges, Route110] (auto) Caught: DIGLETT_ALOLA:17. Party: HIPPOPOTAS:21 DIGLETT:19 SANDSHREW:21 NINCADA:18 CUBONE:18 DIGLETT_ALOLA:17.
+- [2:20, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: CUBONE:23 DIGLETT:24 SANDSLASH:25 HIPPOPOTAS:25 DIGLETT_ALOLA:19. Theirs: CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25.
+- [2:24, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: CUBONE:23 DIGLETT:24 SANDSLASH:25 HIPPOPOTAS:25 DIGLETT_ALOLA:19. Theirs: CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25.
+- [2:24, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25. Party: CUBONE:23 DIGLETT:24 SANDSLASH:25 HIPPOPOTAS:25 DIGLETT_ALOLA:19.
+- [2:25, 2 badges, MauvilleCity_PokemonCenter_1F] Lost Wattson 1 (auto-battle wiped: Emolga Aerial Ace is the threat, Ground immune to Electric/Ground moves vs Flying). Taught Sandslash TM06 Rock Tomb (replaced Rapid Spin) to hit Emolga 2x. Plan: train a bit, then rematch Wattson turn by turn. Ground is immune to Electric (Manectric/Electrike harmless); Chinchou (Water) and Emolga (Flying) are the threats.
+- [2:44, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: SANDSLASH:27 DIGLETT:25 DIGLETT_ALOLA:23 HIPPOPOTAS:26 CUBONE:25. Theirs: CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25.
+- [2:45, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:45, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SANDSLASH:28 DUGTRIO:26 DIGLETT_ALOLA:24 HIPPOPOTAS:26 CUBONE:26.
+- [2:47, 3 badges, MauvilleCity_PokemonCenter_1F] [2:46, 3 badges, Mauville] Badge 3 DYNAMO (Wattson) won with Sandslash/Dugtrio/Diglett-Alola/Hippo/Cubone. Next: Team Magma road to Lavaridge; go via Fiery Path to Fallarbor, Meteor Falls.
+- [3:38, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: MAROWAK:30 DUGTRIO:30 HIPPOPOTAS:30 DUGTRIO_ALOLA:28 SANDSLASH:32. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:40, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:40, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: MAROWAK:30 DUGTRIO:30 HIPPOPOTAS:30 DUGTRIO_ALOLA:29 SANDSLASH:33.
+- [3:41, 4 badges, LavaridgeTown_Gym_1F] [3:30ish, 4 badges, Lavaridge] Badge 4 HEAT (Flannery) won with auto: Marowak/Dugtrio/Hippo/Dugtrio-Alola/Sandslash. Team Magma/Maxie at Mt Chimney beaten. Next: Fortree / route onward toward Ever Grande via Route 119 etc. Heal often; Sandslash was low before Flannery.

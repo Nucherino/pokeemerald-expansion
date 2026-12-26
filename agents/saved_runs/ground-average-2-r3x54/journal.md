@@ -16,3 +16,14 @@
 - [1:20, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: DIGLETT:16 SANDILE:19 SANDSHREW:16.
 - [1:25, 1 badges, GraniteCave_1F] (auto) Caught: CUBONE:16. Party: SANDILE:20 DIGLETT:17 SANDSHREW:17 CUBONE:16.
 - [1:32, 1 badges, GraniteCave_1F] (auto) Caught: GEODUDE:16. Party: CUBONE:18 DIGLETT:18 SANDILE:21 SANDSHREW:19 GEODUDE:16.
+- [1:33, 1 badges, DewfordTown_PokemonCenter_1F] [1:33, 1 badge, DewfordTown_PokemonCenter_1F] Took over. Team: CUBONE L18, DIGLETT L18, SANDILE L21, SANDSHREW L19, GEODUDE L16. Lost to Brawly once at L14-16 team. Now healing and going for Brawly 2 (Knuckle).
+- [1:33, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: CUBONE:18 DIGLETT:18 SANDILE:21 SANDSHREW:19 GEODUDE:16. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:35, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:35, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: CUBONE:18 DIGLETT:18 SANDILE:21 SANDSHREW:19 GEODUDE:17.
+- [1:36, 2 badges, DewfordTown_PokemonCenter_1F] [1:40, 2 badges (Stone, Knuckle), DewfordTown_PokemonCenter_1F] Beat Brawly (auto-ish, 15 turns). Got TM44 Bulk Up. Healed. Next: deliver Mr Stone's LETTER to STEVEN in Granite Cave (Route 106 side). Then Wattson (Mauville, Electric - Ground good there? Ground is immune to Electric).
+- [1:53, 2 badges, SlateportCity_PokemonCenter_1F] [1:55, 2 badges, Route110] Got Earth Power TM78 from Steven (given to Diglett). Delivered Devon goods to Stern (Slateport museum). Beat May rival on Route110, got Dowsing Machine. Heading to Wattson in Mauville. Note: Aqua grunts at Route110 10,83 do not battle, just block (after Slateport they may have moved).
+- [2:11, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: CUBONE:25 DIGLETT:23 SANDSLASH:25 GRAVELER:25 SANDILE:25. Theirs: CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25.
+- [2:13, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:13, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: CUBONE:25 DIGLETT:23 SANDSLASH:25 GRAVELER:25 SANDILE:26.
+- [2:14, 3 badges, MauvilleCity_Gym] [2:14, 3 badges (Stone, Knuckle, Dynamo), MauvilleCity_Gym] Beat Wattson (Chinchou/Emolga/Electrike/Manectric). Got TM41 Volt Switch. Team: Sandslash L25, Graveler L25 (Geodude evolved), Sandile L26, Cubone L25, Diglett L23. Next: Team Magma road to Lavaridge/Fallarbor, Meteor Falls, Route 116 Mudsdale guardian (Rusturf tunnel), Totem Den Route 118. Heal at Mauville PC first.
+- [2:27, 3 badges, Route112] (auto) Caught: DUNSPARCE:23. Party: CUBONE:26 GRAVELER:27 SANDSLASH:26 SANDILE:27 DIGLETT:24 DUNSPARCE:23.
