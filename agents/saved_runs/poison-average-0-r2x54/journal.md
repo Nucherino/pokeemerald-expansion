@@ -18,3 +18,15 @@
 - [1:23, 1 badges, PetalburgCity_Mart] Dewford: no Mart, no grass (Route107 is water). Training ground is Route104 grass (via Briney boat). Bought 15 Potions + TM04 Venoshock at Petalburg Mart. Team Ivysaur L21, Ekans L18, Nidorina L19. Keep Ivysaur healthy; it dropped to 2hp in wild fights.
 - [1:26, 1 badges, Route104] (auto) Caught: TAILLOW:16. Party: IVYSAUR:22 EKANS:19 NIDORINA:19.
 - [1:27, 1 badges, Route104] (auto) Caught: EKANS:16. Party: IVYSAUR:22 EKANS:19 NIDORINA:20 EKANS:16.
+- [1:35, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: IVYSAUR:23 EKANS:20 NIDORINA:20 EKANS:18. Theirs: MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16.
+- [1:37, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:37, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: IVYSAUR:23 EKANS:20 NIDORINA:21 EKANS:18.
+- [1:37, 2 badges, DewfordTown_Gym] [1:40, 2 badges, DewfordTown_Gym] BADGE 2 (Knuckle) won vs Brawly with Ivysaur L23 (auto, 10 turns). Got TM44 Bulk Up. Team: Ivysaur L23, Ekans L20, Nidorina L20, Ekans L18. Healed at Dewford PC. Next: head toward Mauville/Slateport area for Wattson (Route 104 grass trains team). Keep healing before each boss; Ivysaur drops fast in wild fights.
+- [1:39, 2 badges, GraniteCave_1F] (auto) Caught: VENONAT:20. Party: IVYSAUR:24 EKANS:20 NIDORINA:21 EKANS:18 VENONAT:20.
+- [1:40, 2 badges, GraniteCave_B1F] (auto) Caught: SHROODLE:20. Party: IVYSAUR:24 EKANS:20 NIDORINA:21 EKANS:19 VENONAT:20 SHROODLE:20.
+- [1:43, 2 badges, GraniteCave_StevensRoom] [1:43, 2 badges, GraniteCave_StevensRoom] Delivered Mr Stone's letter to Steven (TM55 Poison Jab, taught to Nidorina replacing Tail Whip). Caught Venonat L20 and Shroodle L20 in Granite Cave. Party: Ivysaur L24, Ekans L21, Nidorina L21, Ekans L19, Venonat L20, Shroodle L20. Next: Devon goods to Captain Stern in Slateport (ask dock for shipyard).
+- [1:48, 2 badges, SlateportCity_OceanicMuseum_1F] Took over run at 1:48, 2 badges, in Slateport Oceanic Museum. Team: Ivysaur L25, Ekans L21, Nidorina L22, Ekans L20, Venonat L21, Shroodle L21. Next: deliver Devon's Goods to Capt. Stern upstairs.
+- [2:08, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: ARBOK:25 ARBOK:25 NIDORINA:26 SHROODLE:25 VENONAT:24 IVYSAUR:26. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:10, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:10, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: ARBOK:26 ARBOK:26 NIDORINA:26 SHROODLE:25 VENONAT:25 IVYSAUR:27.
+- [2:11, 3 badges, MauvilleCity_Gym] 3 badges (Dynamo) at ~2:00. Team: Ivysaur L27, Arbok x2 (L26), Nidorina L26, Shroodle L25, Venonat L25. Got TM41 Volt Switch, Dowsing Machine. Next: Route 119/Fortree route to Rustboro? Check state Next. Heal often; gym trainers hit hard.

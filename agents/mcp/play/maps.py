@@ -61,6 +61,9 @@ STORM_NOW: list = []
 STORM_CAVES = ("MAP_TERRA_CAVE_ENTRANCE", "MAP_UNDERWATER_MARINE_CAVE")  # the warps behind a storm's mouths
 LEAGUE_HALL = "EverGrandeCity_PokemonLeague_1F"
 BEHAVIOURS = re.findall(r"^\s+(MB_\w+),", source("include/constants/metatile_behaviors.h"), re.M)  # in enum order
+# What can be surfed on: the seventeenth to twenty-second behaviours, the currents and the two water warps (which are
+# surfable too, TILE_FLAG_SURFABLE: without them the Aqua Hideout had no way out, Dec 17).
+WATER = set(BEHAVIOURS[16:22]) | set(CURRENTS) | {"MB_WATER_DOOR", "MB_WATER_SOUTH_ARROW_WARP"}
 LAYOUTS = {l["id"]: l for l in json.loads(source("data/layouts/layouts.json"))["layouts"] if "id" in l}
 OFF_JOURNEY = re.compile(r"_Frlg$|BattleFrontier|TrainerHill|BattleTent|Contest|SecretBase|UnionRoom|BattleColosseum|RecordCorner|TradeCenter|CableClub")
 STEP_ON_WARPS = {"MB_LAVARIDGE_GYM_B1F_WARP", "MB_LAVARIDGE_GYM_1F_WARP", "MB_AQUA_HIDEOUT_WARP", "MB_MOSSDEEP_GYM_WARP", "MB_MT_PYRE_HOLE"}
@@ -132,10 +135,12 @@ class Area:
         script = source(f"data/maps/{folder}/scripts.inc") if (REPO / f"data/maps/{folder}/scripts.inc").exists() else ""
         # Which trainer each script fights: the first trainerbattle after the script's label.
         self.trainers: dict[str, str] = {}
+        members = {o["script"] for o in self.json.get("object_events", []) if re.search("(MAGMA|AQUA)_MEMBER", o["graphics_id"])}
         for label, body in re.findall(r"^(\w+)::?\n((?:(?!^\w+::?$).*\n)*)", script, re.M):
-            fight = re.search(r"^\ttrainerbattle\w*\s+TRAINER_(\w+)", body, re.M)
-            if fight:
-                self.trainers[label] = fight.group(1)
+            fight = re.search(r"^\ttrainerbattle(\w*)\s+TRAINER_(\w+)", body, re.M)
+            # A grunt a story script fights is not the one you talk to: Capt. Stern read as GRUNT_MUSEUM_1 (TLS-050).
+            if fight and not (fight[1] == "_no_intro" and fight[2].startswith("GRUNT") and label not in members):
+                self.trainers[label] = fight[2]
         # What stands in the way whenever the map is entered: trees to cut, rocks, boulders, and people who never move or leave.
         # Trees and rocks can be cleared (Cut, Rock Smash) once the Badge allows: {tile: which}.
         self.clearable = {(o["x"], o["y"]): re.search("CUTTABLE_TREE|BREAKABLE_ROCK", o["graphics_id"]).group()
@@ -166,17 +171,26 @@ class Area:
     def inside(self, x: int, y: int) -> bool:
         return 0 <= x < self.width and 0 <= y < self.height
 
+    @property
+    def blocks(self) -> bytes:
+        return self._blocks
+
+    @blocks.setter
+    def blocks(self, blocks: bytes) -> None:
+        self._blocks, self._tiles = blocks, None
+
     def tile(self, x: int, y: int) -> tuple[int, int, str]:
         """Collision (0: free), elevation and behaviour of a tile."""
-        block = struct.unpack_from("<H", self.blocks, 2 * (y * self.width + x))[0]
-        metatile = block & 0x3FF
-        behaviour = self.attributes[metatile >= 512][2 * (metatile % 512)]
-        return (block >> 10) & 3, block >> 12, BEHAVIOURS[behaviour] if behaviour < len(BEHAVIOURS) else "MB_?"
+        if self._tiles is None:  # worked out once: a trip across the world asks millions of times (TLS-038)
+            self._tiles = []
+            for block, in struct.iter_unpack("<H", self._blocks):
+                metatile = block & 0x3FF
+                behaviour = self.attributes[metatile >= 512][2 * (metatile % 512)]
+                self._tiles.append(((block >> 10) & 3, block >> 12, BEHAVIOURS[behaviour] if behaviour < len(BEHAVIOURS) else "MB_?"))
+        return self._tiles[y * self.width + x]
 
     def water(self, x: int, y: int) -> bool:
-        behaviour = self.tile(x, y)[2]
-        # the two water warps are surfable too (TILE_FLAG_SURFABLE): without them the Aqua Hideout had no way out (Dec 17)
-        return behaviour in CURRENTS or behaviour in ("MB_WATER_DOOR", "MB_WATER_SOUTH_ARROW_WARP") or (16 <= BEHAVIOURS.index(behaviour) <= 21 if behaviour in BEHAVIOURS else False)
+        return self.tile(x, y)[2] in WATER
 
     def drift(self, x: int, y: int) -> tuple | None:
         """Where a water current (Seafloor Cavern, Route 134) leaves someone who surfs onto this tile, as
@@ -282,6 +296,7 @@ class Area:
             return self.reached[key]
         came = {first: (None, "", 0)}
         queue = deque([first])
+        known = self.reached.setdefault(can, {}) if taken is None and not avoid else {}  # {place: where its steps lead}
         # holes and warp pads (Lavaridge Gym, Aqua Hideout): stepping on one warps you, so a walk ends there (Dec 17)
         holes = {(w["x"], w["y"]) for w in self.json.get("warp_events", []) if self.inside(w["x"], w["y"]) and self.tile(w["x"], w["y"])[2] in STEP_ON_WARPS} | self.cracks
         while queue:
@@ -289,8 +304,12 @@ class Area:
             # With Strength's Badge the boulders of maps ahead don't close the road: `go` takes them off the map when it
             # gets there. (From the Seafloor Cavern's entrance there was "no way" to its bottom: three runs, Dec 17.)
             stands = (self.fixed - self.boulders if "PUSHABLE_BOULDER" in can else self.fixed) if taken is None else taken
-            moves = [self.step(*here, letter, stands, can) for letter in STEPS if (here[0], here[1], letter) not in avoid]
-            for there in moves + [self.climb(*here, stands, can)]:
+            moves = known.get(here)  # the same from wherever you set out: asked once a map, not once a doorway (TLS-038)
+            if moves is None:
+                moves = [self.step(*here, letter, stands, can) for letter in STEPS if (here[0], here[1], letter) not in avoid]
+                moves.append(self.climb(*here, stands, can))
+                known[here] = moves
+            for there in moves:
                 if there and there[0] not in came:
                     came[there[0]] = (here, there[1], came[here][2] + (abs(there[0][1] - here[1]) if there[1] == "mU" else 1))
                     if there[0][:2] not in holes:
@@ -360,6 +379,9 @@ class Area:
         # a warp on plain water never fires: of the Aqua Hideout's two way-out tiles only one is a cave mouth (Steel waited there, Dec 17)
         warps = {spot: w for spot, w in warps.items() if not (self.inside(*spot) and self.water(*spot) and not re.search("WARP|DOOR", self.tile(*spot)[2]))}
         dived = set()
+        ways = set(warps) | self.cracks | {stand for stand, *_ in RIDES.get(self.folder, ())}
+        if not (self.dive and "DIVE" in can):  # only a door, a hole, a ride or an edge leads out: not every tile is asked
+            came = [p for p in came if (p[0], p[1]) in ways or p[0] in (0, self.width - 1) or p[1] in (0, self.height - 1)]
         for place in came:
             x, y = place[0], place[1]
             for there, spot in self.dive if "DIVE" in can else []:
@@ -410,7 +432,7 @@ def spread(seeds: list, taken: set | None, can: frozenset):
     `plan` gives it, when it leaves its map. taken: who stands on that map (None: the map's fixed obstacles).
     A way with a seed's own mark (a str) and one without are two searches: each may pass where the other has."""
     count = itertools.count()
-    heap, seen = [], set()
+    heap, seen, maps = [], set(), set(journey())
     while heap or seeds:
         while seeds:
             cost, folder, place, mark = seeds.pop()
@@ -424,7 +446,7 @@ def spread(seeds: list, taken: set | None, can: frozenset):
         yield cost, a, came, mark
         for exit, step, there, x, y in a.ways_out(came, can):
             b = area(there)
-            if there not in journey() or not b.inside(x, y) or b.tile(x, y)[0] and not b.tile(x, y)[2].endswith("_DOOR"):
+            if there not in maps or not b.inside(x, y) or b.tile(x, y)[0] and not b.tile(x, y)[2].endswith("_DOOR"):
                 continue
             water = b.water(x, y)
             if step in "UDLR" and step and water != exit[3]:
@@ -484,6 +506,24 @@ def centers(folder: str, start: tuple, taken: set, can: frozenset, flyable: set 
             back(a.folder, cost)
     flights = set() if out is None else {c for c in flyable if c not in walks or out + FLY_STEPS < walks[c]}
     return [(c, c in flights) for c in sorted(walks.keys() | flights, key=lambda c: (c != best, walks.get(c, float("inf")), c))]
+
+
+FLY_SAVES = 100  # the steps a flight must save before `go` flies somewhere: what is walked past keeps its trainers
+
+
+def flies_first(folder: str, start: tuple, taken: set, can: frozenset, flyable: set, arrived) -> str:
+    """The Center of `flyable` to fly to first, on the way to a map that satisfies `arrived(area, came)`, where that
+    saves more than FLY_SAVES steps over walking; else "". (A trip walked from Mauville to Juan ran past 900 s.)"""
+    seeds, out = [(0, folder, start, None)], False
+    for cost, a, came, mark in spread(seeds, taken, can):
+        if arrived(a, came):
+            return mark if isinstance(mark, str) else ""
+        if not out and a.json.get("map_type") in OUTDOORS:
+            out = True
+            for center in sorted(flyable):
+                there, door = area(center), area(center).json["warp_events"][0]
+                seeds.append((cost + FLY_STEPS + FLY_SAVES, center, (door["x"], door["y"], there.tile(door["x"], door["y"])[1], False), center))
+    return ""
 
 
 def shut_by(folder: str, start: tuple, taken: set, can: frozenset, arrived) -> tuple | None:
