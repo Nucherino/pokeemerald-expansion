@@ -2,3 +2,5 @@
 - [3:12, 3 badges, Route118] After Wattson (3 badges) in Mauville, the road to Route 119 and Fortree from Route 118 is blocked by a field move; where is the story going next and what field move is needed?
 - [7:12, 6 badges, LilycoveCity] Next step says Team Aqua hides in the cove of Lilycove City and to surf to its cave, but I can't find the cave entrance; surfing south from Lilycove is blocked by something. Where is the cave?
 - [8:47, 7 badges, Underwater_SeafloorCavern] Inside Underwater_SeafloorCavern after diving on Route 128: the only area is a small pool with four Brendan-like sub-hull sprites and the 'SUBMARINE EXPLORER 1' text; no way on to Archie or Team Aqua.
+- [9:10, 7 badges, SootopolisCity] In Sootopolis City, Archie stands at the Gym door (31,33) repeating the Kyogre line and won't move, so the Gym can't be entered. Where do I go next to find Wallace in the Cave of Origin, and how do I get past Archie?
+- [9:11, 7 badges, CaveOfOrigin_B1F] Wallace asks where ZAMAZENTA is now, with choices Cave of Origin, Mt. Pyre, Sky Pillar, or Don't remember. Which answer does the story want, and where is Zamazenta?

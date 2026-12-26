@@ -3,3 +3,5 @@
 - [6:10, 6 badges, LilycoveCity] Team Aqua's hideout in the cove near Lilycove City: the way to Route 124 is blocked by a Team Aqua Wailmer in the water at (76,12), and I cannot find the cave to Surf to.
 - [7:11, 7 badges, Underwater_SeafloorCavern] Inside Underwater_SeafloorCavern (14x9 pocket of water) there is only a submarine (four brendan sprites at the top, interact just says it is SUBMARINE EXPLORER 1 stolen in Slateport) and no way on or Team Aqua boss; what do I do next?
 - [7:37, 7 badges, Underwater_Route126] Where is the dive spot to reach the Cave of Origin / Wallace from Sootopolis City after the weather goes mad? Route 126 dive only leads to a small underwater pocket.
+- [8:33, 7 badges, SootopolisCity] Sootopolis City: Juan's Gym path is blocked, and the walk to Juan says something blocks the way with no clear person to talk to.
+- [8:37, 8 badges, SootopolisCity_PokemonCenter_1F] After 8 badges, Victory Road is locked: it needs 3 legendary Pokemon faced and 4 Gym Leaders beaten again. Where are the legends and what is the order?

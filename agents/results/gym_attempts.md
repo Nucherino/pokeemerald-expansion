@@ -14,6 +14,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 3 | 1.0 | 1.3 | 1.7 |
 | WINONA | 3 | 3 | 1.0 | 1.3 | 5.0 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 4.3 | 6.3 |
+| JUAN | 2 | 1 | 1.5 | 2.5 | 9.5 |
 
 ## fighting-average-0-all54
 
@@ -47,6 +48,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+5 above; before: 7 wild, 54 trainers, 104 min)
   - LUCARIO:54 LEDIAN:53 PRIMEAPE:51 CRABRAWLER:50 MACHAMP:51 HAWLUCHA:48
   - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: lost** (+3 above; before: 5 wild, 28 trainers, 72 min)
+  - LUCARIO:60 LEDIAN:58 CRABRAWLER:55 MACHAMP:55 HAWLUCHA:52 EMBOAR:55
+  - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **JUAN, try 2: won** (+3 above; before: 0 wild, 0 trainers, 1 min)
+  - LUCARIO:60 LEDIAN:59 MACHAMP:55 HAWLUCHA:52 EMBOAR:56 PRIMEAPE:54
+  - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
 
 ## fighting-average-1-all54
 
@@ -77,6 +84,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+3 above; before: 3 wild, 46 trainers, 95 min)
   - CONKELDURR:52 MACHAMP:51 HARIYAMA:45 CRABRAWLER:48 SCRAFTY:45 HARIYAMA:48
   - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: won** (+2 above; before: 14 wild, 43 trainers, 111 min)
+  - CONKELDURR:59 MACHAMP:57 CRABRAWLER:54 HARIYAMA:53 SCRAFTY:52 HAWLUCHA:54
+  - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
 
 ## fighting-average-2-all54
 
