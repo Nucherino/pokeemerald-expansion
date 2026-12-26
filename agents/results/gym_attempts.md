@@ -22,7 +22,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | SIDNEY | 3 | 2 | 3.7 | 4.7 | 8.0 |
 | PHOEBE | 3 | 1 | 2.7 | 4.7 | 0.0 |
 | GLACIA | 3 | 3 | 1.3 | 5.0 | 0.0 |
-| DRAKE | 3 | 2 | 1.0 | 0.5 | 0.0 |
+| DRAKE | 3 | 2 | 1.3 | 3.3 | 0.0 |
 | WALLACE | 2 | 2 | 1.0 | 1.0 | 0.0 |
 | TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 8.0 | 10.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 8.0 | 1.0 |
@@ -264,3 +264,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **GLACIA, try 2: won** (+11 above; before: 0 wild, 0 trainers, 1 min)
   - MASQUERAIN:80 BUTTERFREE:74 PINSIR:66 ARMALDO:77 SLITHER_WING:64 BUTTERFREE:73
   - against ABOMASNOW:66 MAMOSWINE:66 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69
+- **DRAKE, try 2: won** (+9 above; before: 0 wild, 0 trainers, 3 min)
+  - MASQUERAIN:81 BUTTERFREE:75 PINSIR_MEGA:67 ARMALDO:79 SLITHER_WING:65 BUTTERFREE:74
+  - against DRAMPA:65 APPLETUN:65 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE_MEGA:72

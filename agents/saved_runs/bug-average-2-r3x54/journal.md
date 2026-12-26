@@ -140,3 +140,9 @@
 - [11:25, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 4. Party: MASQUERAIN:79 BUTTERFREE:73 PINSIR:65 ARMALDO:76 SLITHER_WING:63 BUTTERFREE:72. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
 - [11:26, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
 - [11:27, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 3. Party: MASQUERAIN:79 BUTTERFREE:74 PINSIR:66 ARMALDO:77 SLITHER_WING:64 BUTTERFREE:73. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:30, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 3. Party: MASQUERAIN:80 BUTTERFREE:74 PINSIR:66 ARMALDO:77 SLITHER_WING:64 BUTTERFREE:73. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:31, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:32, 8 badges, EverGrandeCity_PhoebesRoom] Beat PHOEBE (Elite 4, 3 of 4 with Sidney, Glacia). Pinsir Mega (Aerilate Strength) carried Sableye/Banette; Butterfree fell to Mega Banette Sucker Punch; Slither Wing finished. Next: Champion room (heal first, then interact, then battle).
+- [11:33, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: MASQUERAIN:80 BUTTERFREE:74 PINSIR:66 ARMALDO:77 SLITHER_WING:64 BUTTERFREE:73. Theirs: ABOMASNOW:66 MAMOSWINE:66 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69.
+- [11:35, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:35, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: MASQUERAIN:81 BUTTERFREE:75 PINSIR:66 ARMALDO:78 SLITHER_WING:65 BUTTERFREE:73. Theirs: DRAMPA:65 APPLETUN:65 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
