@@ -31,7 +31,7 @@ def is_news(text: str, me: str) -> bool:
         return squash(move[1]) in MOVES
     me = re.escape(me)
     return bool(re.search(rf"^{me} (received|obtained|found|handed over|got) |^Obtained | joined {me}!$|went to the PC|sent to the PC"
-                          r"|(transferred|sent) to .{0,30}(PC|BOX)|BAG is full|^Too bad!|evolved into \S+!$|hatched from|TRIAL PASSED", text))
+                          r"|(transferred|sent) to .{0,30}(PC|BOX)|BAG is full|^Too bad!|evolved into \S+!$|has Mega Evolved into |hatched from|TRIAL PASSED", text))
 
 
 class ReadsScreen:
@@ -53,6 +53,17 @@ class ReadsScreen:
     def script_waits_for_button(self) -> bool:
         context = self.at["sGlobalScriptContext"]
         return self.u8(context + 1) == 2 and self.u32(context + self.native_at) & ~1 == self.at["WaitForAorBPress"] & ~1
+
+    def mega_symbol(self) -> int | None:
+        """The Mega symbol beside your HP box while the move list is open: None when the game shows none (it can't now),
+        else 0, or 1 once START has armed it (src/battle_gimmick.c)."""
+        size, callback = 72, self.at["SpriteCb_GimmickTrigger"] | 1  # sizeof(struct Sprite), include/sprite.h
+        data = self.e.read(self.at["gSprites"], 65 * size)  # MAX_SPRITES + 1
+        for at in range(0, len(data), size):
+            # callback at 0x1C, animNum at 0x2A, data[1] (tHide) at 0x30, the inUse bit at 0x3E
+            if struct.unpack_from("<I", data, at + 0x1C)[0] == callback and data[at + 0x3E] & 1 and not struct.unpack_from("<h", data, at + 0x30)[0]:
+                return data[at + 0x2A]
+        return None
 
     def yes_no_box(self) -> bool:
         """The battle script's own Yes/No box is up ("Use next Pokémon?"): no task and no controller asks for it."""

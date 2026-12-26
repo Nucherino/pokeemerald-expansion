@@ -37,3 +37,21 @@
 - [2:52, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:52, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: THIEVUL:29 LIEPARD:27 MIGHTYENA:27 HOUNDOOM:27 RATTATA_ALOLA:27 THIEVUL:27.
 - [2:53, 3 badges, MauvilleCity_Gym] [3 badges, MauvilleCity_Gym] Beat Wattson (Dynamo Badge), got TM41 Volt Switch, Dowsing Machine from May. Team: Thievul L29, Liepard L26, Mightyena ~L25, Houndoom L26 (Fire coverage), Rattata Alola, Thievul ~L25. Thievul often faints to pre-battle chip; heal before gyms. Next: Route 116 Rusturf Tunnel (Drapion guardian, Dark is weak to Fighting/Bug but Drapion is Poison/Dark), then Fortree gym (Norman? no: Winona is Fortree-- check).
+- [2:53, 3 badges, MauvilleCity_PokemonCenter_1F] [2:53, 3 badges, MauvilleCity] Resumed run from notes. Badge 3 (Dynamo) done. Next: Team Magma road to Lavaridge via Fiery Path / Fallarbor / Meteor Falls. Heal, then continue. Houndoom is the Fire coverage vs Steel/Fighting-type threats.
+- [3:06, 3 badges, Route112] (auto) Caught: INKAY:26. Party: HOUNDOOM:28 LIEPARD:28 MIGHTYENA:27 RATTATA_ALOLA:28 THIEVUL:28 THIEVUL:30.
+- [3:26, 3 badges, MeteorFalls_1F_1R] (auto) Caught: MORPEKO_FULL_BELLY:28. Party: THIEVUL:31 LIEPARD:30 MIGHTYENA:29 HOUNDOOM:29 THIEVUL:32 RATTATA_ALOLA:31.
+- [3:29, 3 badges, MeteorFalls_1F_1R] (auto) Caught: PAWNIARD:28. Party: THIEVUL:31 LIEPARD:30 MIGHTYENA:29 HOUNDOOM:29 THIEVUL:32 RATTATA_ALOLA:31.
+- [3:56, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: THIEVUL:33 LIEPARD:32 MIGHTYENA:31 HOUNDOOM:31 THIEVUL:34 RATTATA_ALOLA:32. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [4:00, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:00, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: THIEVUL:33 LIEPARD:32 MIGHTYENA:32 HOUNDOOM:31 THIEVUL:34 RATTATA_ALOLA:33.
+- [4:01, 4 badges, LavaridgeTown_PokemonCenter_1F] Badge 4 (Heat) won vs Flannery at Lavaridge (auto, 19 turns, several of ours fainted; close). Got TM99 Overheat. Next: heal, then toward Fortree/Mossdeep route per Next line. Consider training/catching dark-types; team is L31-34.
+- [4:15, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: LIEPARD:33 THIEVUL:35 MIGHTYENA:32 HOUNDOOM:31 THIEVUL:33 RATTATA_ALOLA:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:19, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: LIEPARD:33 THIEVUL:35 MIGHTYENA:33 HOUNDOOM:32 THIEVUL:33 RATTATA_ALOLA:33.
+- [4:20, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: THIEVUL:35 LIEPARD:33 MIGHTYENA:33 HOUNDOOM:32 THIEVUL:33 RATTATA_ALOLA:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:24, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: THIEVUL:35 LIEPARD:34 MIGHTYENA:34 HOUNDOOM:33 THIEVUL:34 RATTATA_ALOLA:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:24, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: THIEVUL:35 LIEPARD:34 MIGHTYENA:34 HOUNDOOM:33 THIEVUL:34 RATTATA_ALOLA:34.
+- [4:24, 4 badges, PetalburgCity_PokemonCenter_1F] [4:25, PetalburgCity_PokemonCenter_1F] Lost to Norman again (3rd attempt) in auto mode; team healed, all L33-35. Next try: fight turn by turn with battle() instead of auto, watch Slaking (L34) and sleep status.
+- [4:25, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 3. Party: THIEVUL:35 LIEPARD:34 MIGHTYENA:34 HOUNDOOM:33 THIEVUL:34 RATTATA_ALOLA:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:29, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:29, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: THIEVUL:36 LIEPARD:35 MIGHTYENA:34 HOUNDOOM:34 THIEVUL:35 RATTATA_ALOLA:35.
+- [4:30, 5 badges, PetalburgCity_WallysHouse] [4:35, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Balance) won vs Norman turn by turn. Got HM03 Surf, Vs Seeker, TM34 Facade. Norman's Slaking/Linoone Facade hit very hard. Next: heal, then Surf/Fortree or Mossdeep per Next line.

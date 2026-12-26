@@ -35,10 +35,10 @@ def item_id(g: Game, words: list[str]) -> int:
     return found
 
 
-def bag_pick(g: Game, item: int) -> bool:
-    """With the bag open: go to the item's pocket and row and press A on it (its little menu opens, cursor on top)."""
+def bag_goto(g: Game, item: int) -> int | None:
+    """With the bag open: the cursor to the item's pocket and row. The row, or None if it was not reached."""
     if not g.wait_for("Task_BagMenu_HandleInput"):
-        return False
+        return None
     pocket = next(name for name, items in g.bag().items() if any(i == item for i, _ in items))
     want, position = BAG_POCKET[pocket], g.at["gBagPosition"]
     g.e.command("wait 20")  # the bag takes no buttons for a moment after it appears
@@ -56,9 +56,15 @@ def bag_pick(g: Game, item: int) -> bool:
     for _ in range(80):
         cursor = sum(struct.unpack("<H", g.e.read(position + at + 2 * want, 2))[0] for at in (8, 18))
         if cursor == row:
-            break
+            return row
         g.e.command(f"press {'DOWN' if cursor < row else 'UP'} 3 7")
-    for _ in range(4):  # a press too soon after the bag appears is lost: press until the item's menu is up
+    return None
+
+
+def bag_pick(g: Game, item: int) -> bool:
+    """With the bag open: go to the item's pocket and row and press A on it (its little menu opens, cursor on top)."""
+    row = bag_goto(g, item)
+    for _ in range(4 if row is not None else 0):  # a press too soon after the bag appears is lost: press until the item's menu is up
         g.e.command("press A 4 12")
         if g.wait_for("Task_ItemContext", 40):
             chosen = struct.unpack("<H", g.e.read(g.at["gSpecialVar_ItemId"], 2))[0]
@@ -93,6 +99,17 @@ def party_cursor(g: Game, target: int, second: bool = False) -> bool:
             button = "RIGHT"
         g.e.command(f"press {button} 3 9")
     return g.u8(at) == target
+
+
+def party_item(g: Game, pokemon: int, entry: int) -> bool:
+    """START > POKéMON > that one > ITEM, then `entry` of the little menu that opens: 0 GIVE (the bag opens, and A on
+    an item gives it), 1 TAKE."""
+    if not start_menu(g, 1) or not party_pick(g, pokemon) or not g.wait_for("Task_HandleSelectionMenuInput", 60):
+        return False
+    # (its menu ends ITEM, CANCEL, and UP from the top wraps to the end)
+    for press in ["UP 3 9", "UP 3 9", "A 4 30"] + ["DOWN 3 9"] * entry + ["A 4 30"]:
+        g.e.command("press " + press)
+    return True
 
 
 def party_pick(g: Game, slot: int, want: dict | None = None) -> bool:
