@@ -1,10 +1,10 @@
-# Agent reports, Dec 26 01:26
+# Agent reports, Dec 26 01:37
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (3)
 
-### psychic-average-1-all54 (8 badges, playing)
+### psychic-average-1-all54 (8 badges, done)
 - **8:09 SootopolisCity**: Quest log line stays stuck on 'DIVE on ROUTE 128 ... to reach the SEAFLOOR CAVERN' even after I visited the Seafloor Cavern (a tiny room with the submarine, nothing to do) and Underwater Route 128. Nothing in the cavern advanced the story, so I could not tell what the next real step was.
 
 ### psychic-average-2-all54 (8 badges, done)
@@ -19,7 +19,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **12:20 EverGrandeCity_PokemonLeague_1F**: Elite Four SIDNEY is nearly unbeatable for a Psychic monotype: her whole team is Dark (or Grass/Dark, Poison/Dark), so every Psychic move hits for 0 and Dark moves (Bite, Night Slash, Assurance, Sucker Punch) hit our Psychic team 2x. Mega Absol one-shot a full-HP Alakazam (171) with Night Slash, Latias at 142 HP too. Only Fire (Delphox) and Ground (Earthquake via TM86 on Latias) cover the grass/poison members, and no Fighting/Bug/Fairy move is available to hit Dark. Also Sidney's side keeps Spikes that hurt each new Pokémon on switch-in, so every swap costs HP.
 - **13:02 EverGrandeCity_HallOfFame**: Hall of Fame and credits: the record screens need many separate A presses with no obvious skip, and the credits could not be skipped with START alone in my test (screen went black). Also, the team's Espeon was badly poisoned on switch-in by Toxic Spikes, which felt cheap at the end of the League.
 
-### psychic-average-1-all54 (8 badges, playing)
+### psychic-average-1-all54 (8 badges, done)
 - **6:36 MtPyre_Exterior**: Mt Pyre exterior: wild Armarouge (Fire/Psychic) and Galarian Rapidash (Psychic/Fairy) count as my type, but catch with Great Balls wouldn't stop to weaken them and I KO'd both by accident (one with an attack, one with the catch call going on). Rapidash broke out of 3 Great Balls at 44% HP. Maybe a clearer prompt or a lower-damage weaken option would help.
 - **11:50 MossdeepCity_PokemonCenter_1F**: Tate & Liza rematch (Mossdeep): with an all-Psychic team, nearly every foe is Psychic/Rock/Ground/Flying type, so only Dark attacks (Veluza's Crunch) hit well; the auto battle lost 23 turns. A Psychic-monotype team has no real answer to this gym in a rematch without Dark or Ghost moves.
 
@@ -28,7 +28,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (24)
+## Reviews (25)
 
 ### psychic-average-0-all54 (8 badges, done)
 - **2:26 MauvilleCity_Gym**: Badge 3 (Dynamo) so far: the Mauville gym trainers were fine, and Wattson's Voltorb/Magneton team was an easy win for Psychic types. Wally's rematch in Mauville was a fair climb with the Gallade. Pleasant pacing, the door-trap gimmick was fun to read about.
@@ -39,7 +39,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **13:02 EverGrandeCity_HallOfFame**: 8/10 Psychic-type run: the Elite Four and Champion Wallace were a fair climb with the Psychic team, and the Hall of Fame sequence plays through cleanly with the credits. Wallace's Milotic Recover and Gyarados Mega Crunch (about 150 damage to Psychic types) are the hard spots, and Toxic Spikes from Tentacruel poisons a switch-in before you can act. Hypno, Grumpig and Espeon's sweeps were satisfying once the Dark and Water matchups were understood. The Hall of Fame screen flow took a lot of A-presses and was slow to skip.
 - **13:03 LittlerootTown_BrendansHouse_2F**: 8/10 Best: the Psychic-only team felt powerful against the Elite Four and Champion once Hypno, Grumpig and Espeon were levelled, and the Shock Wave coverage against Water and Flying types carried the Wallace fight. Worst: the team was hit hard by Gyarados Mega's Crunch (around 150 damage to Psychic types) and Toxic Spikes poisoned Espeon on switch-in, so the late game needed Full Restores to stay alive. Team felt strong against bosses but fragile to Dark and Poison hazards.
 
-### psychic-average-1-all54 (8 badges, playing)
+### psychic-average-1-all54 (8 badges, done)
 - **0:57 RustboroCity_Gym**: Score 4 of 5. Beating Roxanne with an all-Psychic team felt satisfying, and the Stone Badge and Rock Tomb TM are a nice reward. The early game is tight: Roxanne's Amaura Take Down knocked out two of my Pokémon, so the first Gym needed a fresh Pokémon to finish. The team is fun to build around, and catching Spoink and Ralts on Route 104 helped a lot. Psychic being neutral against Rock makes Gym 1 feel a bit random, with the teammate who comes in deciding the fight.
 - **2:07 DewfordTown_Gym**: Score 4/5. Fun: the Psychic-only team works, and Brawly's Mienfoo and Makuhita going down to Psybeam felt satisfying. Dragged: Brawly took two tries, and the Exp. Share spreads XP, but I still had to walk back to Petalburg to grind before the rematch. Confusing: nothing major, though the Gym's Fake Out and U-turn are easy to lose track of. My team of Drowzee, Spoink, Hattrem and Ralts feels solid, and the Psychic type is strong against the Fighting-type gyms.
 - **3:10 MauvilleCity_Gym**: Third badge reached at about three hours with a six-Psychic team. Wattson's Voltorb/Magneton/Electrike/Manectric battle was a long slog (31 turns) because most of our moves do neutral damage to electric types, but Hypno and Spoink carried it. Trainers and the gym door puzzle were easy to skip past with go. Fun so far, the Wally rivalry fight was the most memorable moment.
@@ -48,6 +48,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:18 FortreeCity_Gym**: 6/10 so far. Psychic-only team is fun and the gym leaders are beatable with mostly Psychic moves, though Fairy/Steel/Flying trainers in Fortree felt like a stretch for pure Psychic. Winona's gym was straightforward with auto-battle; the Exp Share keeps the team levelled well. Route travel through trainers is quick with the go tool.
 - **7:47 MossdeepCity_Gym**: 8/10 Psychic-only run is fun: the type's odd matchups (Ground/Psychic, Flying/Psychic bosses) keep the battles interesting, and Tate & Liza's double battle felt like a real test. Team building feels lively with Hatterene, Grumpig and Gothitelle, though a dark or ghost answer would help vs some bosses. Route walking between gyms is long, and fly plus Mossdeep/Lilycove shortcuts helped a lot. The 7th badge gym was clear and well paced.
 - **9:43 SootopolisCity_Gym_1F**: 8/10 Psychic-only run is a fun, distinct challenge: the team of Grumpig, Hypno, Alakazam, Gardevoir and friends carries most fights, and the trial guardians (Espeon, Chimecho, Wyrdeer) feel like a real story beat. Juan's gym was a clean battle, and his team of water types was no threat to a Psychic team. The Sootopolis story scenes repeat dialogue lines a little (Maxie talking twice with no change), which felt padded. Long walks between far-apart towns are the main thing that drags, and a Fly/Dive-friendly map helps.
+- **13:13 LittlerootTown_BrendansHouse_2F**: 8/10. The best part was the League gauntlet: Sidney, Phoebe, Glacia, Drake and Wallace all fell to a psychic team around level 70, and the Psychic/Ghost and Dark coverage (Hypno, Grumpig, Hatterene, Veluza) felt strong against bosses built around Dragon, Ice and Dark. The worst part was the ending: the credits take a long time to skip, and a move-learn prompt popped up during them. The Continue save then drops you in Brendan's house in Littleroot instead of the Hall of Fame. The team felt powerful enough once it reached the mid-70s, and the monotype restriction made the mid-game feel like a real puzzle.
 
 ### psychic-average-2-all54 (8 badges, done)
 - **0:24 RustboroCity_Gym**: First badge, Roxanne, went smoothly with a Psychic team at L12-14: Spoink's Confusion and Solosis handled Geodude/Nosepass. Route 104 and Petalburg Woods gave Ralts and Spoink early, which made the monotype feel possible. Norman refusing a challenge because we are weak is a nice touch but leaves the Petalburg gym unclear; a hint of where to come back would help. Psychic's lack of a good physical attack showed up in longer fights.
@@ -65,14 +66,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### psychic-average-0-all54 (8 badges, done)
 - **3:50 LavaridgeTown_PokemonCenter_1F**: Pokédex INFO page (Butterfree): the "Weak to" row sits under the picture as tiny, cramped chips labelled with abbreviations (Fly, Roc, Bug, Gho, Fir, Dar), hard to read and easy to misread. Change: show full type names in full-size chips (wrap to a second line if needed), like the BUG/PSYCHIC chips above, and a bigger weakness heading. Also the list page's PSYCHIC chip is squashed to "PSYCHC". Otherwise the AREA and STATS pages read well.
 
-### psychic-average-1-all54 (8 badges, playing)
+### psychic-average-1-all54 (8 badges, done)
 - **0:58 RustboroCity_PokemonCenter_1F**: Pokémon summary, page 1 (PROFILE / INFO): the TYPE label "PSYCHIC" is tiny pink text on a pink tag, hard to read, and the page is shaded dark when it opens. Make the type badge a solid colour chip with white text, and show the Pokémon's nature and origin under a clearer heading. The rest of the layout is readable.
 - **2:07 DewfordTown_PokemonCenter_1F**: Bag screen (Items pocket): it reads clearly with the list, prices and a description box, but the pocket tabs are five tiny unlabelled icons at the top, so you cannot tell Items, Key Items, TMs or Berries apart without scrolling through each. Change: show the pocket name next to the tabs as well as the icon, or a larger tab row. Otherwise it is good.
 
 ### psychic-average-2-all54 (8 badges, done)
 - **4:44 FortreeCity_Gym**: QUESTS screen: every entry carries a NEW tag and the header says "Open 7 / Done 0" even after the Feather Badge, so the NEW tags never clear and it's unclear what counts as done. Only five entries show at once with a thin scrollbar, and the long text box is tight. Suggest clearing NEW after reading, marking finished quests as done with a check, and showing the full list or a page count.
 
-## Lost, and asked for help (26)
+## Lost, and asked for help (27)
 
 ### psychic-average-0-all54 (8 badges, done)
 - **0:07 LittlerootTown_ProfessorBirchsLab**: After getting the starter, the quest says to meet Prof. Birch's child on Route 103 north of Oldale, but I walked all of Route 103 and only found a boy who says he is tired; the rival never appeared and I have no Poke Balls.
@@ -84,7 +85,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:00 Underwater_MarineCave**: Weather Scientist says heavy rain over Route 105, dive at the dark water there for the storm legend; I dove at Route 105 and reached Underwater_MarineCave, a tiny dead-end with nothing in it. Where does the Kyogre-type legend appear?
 - **11:53 EverGrandeCity**: Go to the Pokemon League from Ever Grande City: the route through Victory Road keeps looping, and Victory Road B2F has water with a surfable path to the north-east.
 
-### psychic-average-1-all54 (8 badges, playing)
+### psychic-average-1-all54 (8 badges, done)
 - **0:59 Route104_MrBrineysHouse**: How do I reach Dewford Town for Brawly's gym? The go tool says no road yet, and Mr. Briney's house on Route 104 has nobody inside to ask for the boat.
 - **2:17 SlateportCity_SternsShipyard_1F**: Devon's goods for Captain Stern at Slateport shipyard: talked to scientists on both floors, no Stern or Dock found. Where is Stern?
 - **3:38 PetalburgWoods**: After 3 badges (Stone, Knuckle, Dynamo), the road to Fortree/Route 119 and Lavaridge is blocked: go gives up in Petalburg Woods, and Route 112 has Magma grunts. Which way is the story's next gym?
@@ -95,6 +96,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:31 Underwater_Route105**: Legend 2 (the storm/weather legend near Route 105 after the weather institute scientist): I dove at Underwater_Route105 and went into Underwater_MarineCave, but found only a dead-end pool. Where/how does the second legend appear?
 - **11:07 MeteorFalls_1F_1R**: Scientist at Route119 Weather Institute says a drought on Route 115 means a cave mouth nearby; Meteor Falls 1F is a normal cave with no legend visible. Where is the third legendary (sleeping, Maxie said 'go and meet it') and how do I reach it?
 - **12:07 EverGrandeCity_PokemonCenter_1F**: Victory Road (Ever Grande) Wally's team of Slowking, Slowbro-Galar, Butterfree, Veluza, Gallade, Mega Gardevoir beats my all-Psychic team. Which of my TMs or moves (Phantom Force, Earthquake, Energy Ball) should I teach to beat them?
+- **12:53 EverGrandeCity**: Route from Victory Road (Ever Grande side) to the Pokemon League: go keeps looping between Ever Grande City and Victory Road 1F, saying a pushable boulder on Victory Road B1F blocks the way (boulders at 21,25 and 22,25 are stuck behind breakable rocks). Which way do you walk to reach the League?
 
 ### psychic-average-2-all54 (8 badges, done)
 - **0:27 Route104**: How do we reach Dewford Town (Brawly) from Route 104? Route 105 and Slateport need Surf, and Mr. Briney's house on Route 104 is empty; where is the boat ride or Surf HM?

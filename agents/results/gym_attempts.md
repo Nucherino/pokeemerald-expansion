@@ -20,11 +20,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN rematch | 3 | 3 | 1.0 | 10.3 | 0.0 |
 | ROXANNE rematch | 2 | 2 | 1.0 | 11.0 | 0.5 |
 | BRAWLY rematch | 2 | 2 | 1.0 | 11.0 | 0.0 |
-| SIDNEY | 2 | 1 | 4.0 | 15.5 | 15.5 |
-| PHOEBE | 2 | 1 | 2.0 | 15.5 | 0.0 |
-| GLACIA | 2 | 2 | 1.5 | 9.5 | 0.0 |
-| DRAKE | 2 | 1 | 1.5 | 10.5 | 0.0 |
-| WALLACE | 2 | 2 | 1.0 | 9.5 | 0.0 |
+| SIDNEY | 3 | 2 | 3.0 | 15.0 | 13.7 |
+| PHOEBE | 3 | 2 | 1.7 | 14.7 | 0.0 |
+| GLACIA | 3 | 3 | 1.3 | 9.0 | 0.0 |
+| DRAKE | 3 | 2 | 1.3 | 10.0 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 9.0 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 13.0 | 0.0 |
 | TATE_AND_LIZA rematch | 1 | 0 | 2.0 | 14.0 | 2.0 |
 
@@ -162,6 +162,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA rematch, try 2: won** (+14 above; before: 0 wild, 0 trainers, 2 min)
   - VELUZA:65 HYPNO:62 GRUMPIG:72 HATTERENE:61 GARDEVOIR:63 ALAKAZAM:61
   - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **SIDNEY, try 1: won** (+14 above; before: 10 wild, 16 trainers, 61 min)
+  - GARDEVOIR:69 HYPNO:67 GRUMPIG:77 ALAKAZAM:66 VELUZA:70 HATTERENE:66
+  - against MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63
+- **PHOEBE, try 1: won** (+13 above; before: 0 wild, 0 trainers, 0 min)
+  - GARDEVOIR:70 HYPNO:68 GRUMPIG:77 ALAKAZAM:67 VELUZA:71 HATTERENE:67
+  - against DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE:64
+- **GLACIA, try 1: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - GARDEVOIR:70 HYPNO:68 GRUMPIG:78 ALAKAZAM:67 VELUZA:71 HATTERENE:67
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - GARDEVOIR:71 HYPNO:69 GRUMPIG:78 ALAKAZAM:68 VELUZA:72 HATTERENE:68
+  - against SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69
+- **WALLACE, try 1: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - GARDEVOIR:72 HYPNO:69 GRUMPIG:79 ALAKAZAM:69 VELUZA:72 HATTERENE:68
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71
 
 ## psychic-average-2-all54
 
