@@ -1,0 +1,347 @@
+sheet,number,run,picture,map,played,label
+front-01.png,1,flying-average-0-all54,0001.png,Route101,0:00,ROOKIDEE against a wild ZIGZAGOON
+front-01.png,2,flying-average-0-all54,0034.png,Route103,0:05,"ROOKIDEE against MAY_ROUTE_103_TREECKO, PIKACHU"
+front-01.png,3,flying-average-0-all54,0084.png,Route103,0:09,ROOKIDEE against a wild DIGLETT
+front-01.png,4,flying-average-0-all54,0085.png,Route103,0:10,ROOKIDEE against a wild ELECTRIKE
+front-01.png,5,flying-average-0-all54,0086.png,Route103,0:10,ROOKIDEE against a wild HOOTHOOT
+front-01.png,6,flying-average-0-all54,0087.png,Route103,0:11,ROOKIDEE against a wild POOCHYENA
+front-01.png,7,flying-average-0-all54,0088.png,Route103,0:11,ROOKIDEE against a wild WINGULL
+front-01.png,8,flying-average-0-all54,0099.png,Route102,0:13,"WINGULL against RICK, WURMPLE"
+front-01.png,9,flying-average-0-all54,0101.png,Route102,0:14,"WINGULL against ALLEN, TAILLOW"
+front-01.png,10,flying-average-0-all54,0104.png,Route102,0:14,"WINGULL against TIANA, SHROOMISH"
+front-01.png,11,flying-average-0-all54,0177.png,Route104,0:18,"WINGULL against DARIAN, MAGIKARP"
+front-01.png,12,flying-average-0-all54,0209.png,PetalburgWoods,0:21,"WINGULL against JAMES_1, NINCADA"
+front-01.png,13,flying-average-0-all54,0214.png,Route104,0:23,"WINGULL against GINA_AND_MIA_1, SEEDOT"
+front-01.png,14,flying-average-0-all54,0219.png,Route104,0:24,"WINGULL against HALEY_1, LOTAD"
+front-01.png,15,flying-average-0-all54,0222.png,RustboroCity_Gym,0:27,"WINGULL against JOSH, GEODUDE"
+front-01.png,16,flying-average-0-all54,0226.png,RustboroCity_Gym,0:27,"WINGULL against TOMMY, DWEBBLE"
+front-01.png,17,flying-average-0-all54,0233.png,RustboroCity_Gym,0:29,"WINGULL against ROXANNE_1, ANORITH"
+front-01.png,18,flying-average-0-all54,0234.png,RustboroCity_Gym,0:29,"WINGULL against ROXANNE_1, NOSEPASS"
+front-01.png,19,flying-average-0-all54,0266.png,Route104,0:34,WINGULL against a wild HAWLUCHA
+front-01.png,20,flying-average-0-all54,0270.png,Route104,0:43,WINGULL against a wild DROWZEE
+front-02.png,1,flying-average-0-all54,0271.png,Route104,0:46,HOOTHOOT against a wild MARILL
+front-02.png,2,flying-average-0-all54,0272.png,Route104,0:54,WINGULL against a wild MAKUHITA
+front-02.png,3,flying-average-0-all54,0274.png,Route104,1:05,HOOTHOOT against a wild EKANS
+front-02.png,4,flying-average-0-all54,0290.png,Route104,1:12,HOOTHOOT against a wild VULPIX
+front-02.png,5,flying-average-0-all54,0305.png,Route116,1:16,"HOOTHOOT against JOEY, MACHOP"
+front-02.png,6,flying-average-0-all54,0325.png,RusturfTunnel,1:23,HOOTHOOT against a wild RALTS
+front-02.png,7,flying-average-0-all54,0344.png,RusturfTunnel,1:23,HOOTHOOT against a wild GOOMY
+front-02.png,8,flying-average-0-all54,0345.png,RusturfTunnel,1:25,HOOTHOOT against a wild ROGGENROLA
+front-02.png,9,flying-average-0-all54,0411.png,RustboroCity,1:31,"HOOTHOOT against MAY_RUSTBORO_TREECKO, JOLTIK"
+front-02.png,10,flying-average-0-all54,0412.png,RustboroCity,1:31,"HOOTHOOT against MAY_RUSTBORO_TREECKO, RAICHU"
+front-02.png,11,flying-average-0-all54,0442.png,DewfordTown_Gym,1:36,"CORVISQUIRE against LAURA, MIENFOO"
+front-02.png,12,flying-average-0-all54,0445.png,DewfordTown_Gym,1:36,"CORVISQUIRE against LILITH, CRABRAWLER"
+front-02.png,13,flying-average-0-all54,0448.png,DewfordTown_Gym,1:37,"CORVISQUIRE against JOCELYN, MEDITITE"
+front-02.png,14,flying-average-0-all54,0458.png,DewfordTown_Gym,1:39,"CORVISQUIRE against BRAWLY_1, SCRAGGY"
+front-02.png,15,flying-average-0-all54,0459.png,DewfordTown_Gym,1:40,"CORVISQUIRE against BRAWLY_1, CROAGUNK"
+front-02.png,16,flying-average-0-all54,0473.png,Route106,1:42,"CORVISQUIRE against NED, TENTACOOL"
+front-02.png,17,flying-average-0-all54,0480.png,GraniteCave_1F,1:43,CORVISQUIRE against a wild ZUBAT
+front-02.png,18,flying-average-0-all54,0481.png,GraniteCave_1F,1:44,CORVISQUIRE against a wild MURKROW
+front-02.png,19,flying-average-0-all54,0486.png,GraniteCave_B1F,1:47,CORVISQUIRE against a wild NOIBAT
+front-02.png,20,flying-average-0-all54,0489.png,GraniteCave_B2F,1:47,CORVISQUIRE against a wild EMOLGA
+front-03.png,1,flying-average-0-all54,0521.png,Route109,1:51,"CORVISQUIRE against LOLA_1, AZURILL"
+front-03.png,2,flying-average-0-all54,0562.png,SlateportCity_OceanicMuseum_2F,1:53,"CORVISQUIRE against GRUNT_MUSEUM_1, CARVANHA"
+front-03.png,3,flying-average-0-all54,0614.png,Route110,1:55,"CORVISQUIRE against ISABEL_1, PLUSLE"
+front-03.png,4,flying-average-0-all54,0615.png,Route110,1:56,"CORVISQUIRE against ISABEL_1, MINUN"
+front-03.png,5,flying-average-0-all54,0620.png,Route110,1:58,"CORVISQUIRE against TIMMY, ARON"
+front-03.png,6,flying-average-0-all54,0621.png,Route110,1:59,EMOLGA against a wild SQUAWKABILLY_GREEN
+front-03.png,7,flying-average-0-all54,0626.png,Route110,2:00,"EMOLGA against MAY_ROUTE_110_TREECKO, PAWMI"
+front-03.png,8,flying-average-0-all54,0637.png,Route110,2:03,"EMOLGA against ALYSSA, MAGNEMITE"
+front-03.png,9,flying-average-0-all54,0639.png,Route110,2:03,"EMOLGA against EDWARD, ABRA"
+front-03.png,10,flying-average-0-all54,0641.png,Route110,2:04,"EMOLGA against DALE, WAILMER"
+front-03.png,11,flying-average-0-all54,0643.png,Route110,2:05,"EMOLGA against EDWIN_1, LOMBRE"
+front-03.png,12,flying-average-0-all54,0644.png,Route110,2:05,"EMOLGA against EDWIN_1, NUZLEAF"
+front-03.png,13,flying-average-0-all54,0680.png,MauvilleCity,2:08,"CORVISQUIRE against WALLY_MAUVILLE, WATTREL"
+front-03.png,14,flying-average-0-all54,0681.png,MauvilleCity,2:09,"WINGULL against WALLY_MAUVILLE, NOCTOWL"
+front-03.png,15,flying-average-0-all54,0703.png,MauvilleCity_Gym,2:11,"CORVISQUIRE against BEN, LINOONE"
+front-03.png,16,flying-average-0-all54,0704.png,MauvilleCity_Gym,2:12,"NOCTOWL against BEN, GULPIN"
+front-03.png,17,flying-average-0-all54,0708.png,MauvilleCity_Gym,2:15,"CORVISQUIRE against KIRK, VOLTORB"
+front-03.png,18,flying-average-0-all54,0710.png,MauvilleCity_Gym,2:17,"EMOLGA against ANGELO, ILLUMISE"
+front-03.png,19,flying-average-0-all54,0711.png,MauvilleCity_Gym,2:17,"EMOLGA against ANGELO, VOLBEAT"
+front-03.png,20,flying-average-0-all54,0724.png,MauvilleCity_Gym,2:21,"PELIPPER against WATTSON_1, MANECTRIC"
+front-04.png,1,flying-average-0-all54,0725.png,MauvilleCity_Gym,2:22,"EMOLGA against WATTSON_1, CHARJABUG"
+front-04.png,2,flying-average-0-all54,0749.png,Route111,2:23,"HAWLUCHA against CELINA, ROSELIA"
+front-04.png,3,flying-average-0-all54,0751.png,Route111,2:24,"HAWLUCHA against TYRON, SANDSHREW"
+front-04.png,4,flying-average-0-all54,0754.png,Route111,2:24,"HAWLUCHA against HAYDEN, NUMEL"
+front-04.png,5,flying-average-0-all54,0783.png,FieryPath,2:29,HAWLUCHA against a wild BEAUTIFLY
+front-04.png,6,flying-average-0-all54,0789.png,Route112,2:31,"HAWLUCHA against BRYANT, SLUGMA"
+front-04.png,7,flying-average-0-all54,0801.png,Route113,2:34,"HAWLUCHA against LUNG, KOFFING"
+front-04.png,8,flying-average-0-all54,0802.png,Route113,2:35,"HAWLUCHA against LUNG, NINJASK"
+front-04.png,9,flying-average-0-all54,0804.png,Route113,2:35,"HAWLUCHA against LAWRENCE, BALTOY"
+front-04.png,10,flying-average-0-all54,0806.png,Route113,2:36,"HAWLUCHA against JAYLEN, TRAPINCH"
+front-04.png,11,flying-average-0-all54,0812.png,Route113,2:37,"HAWLUCHA against TORI_AND_TIA, SPINDA"
+front-04.png,12,flying-average-0-all54,0818.png,Route113,2:41,HAWLUCHA against a wild BOMBIRDIER
+front-04.png,13,flying-average-0-all54,0827.png,Route113,2:45,"HAWLUCHA against COBY, SKARMORY"
+front-04.png,14,flying-average-0-all54,0828.png,Route113,2:45,"HAWLUCHA against COBY, SWELLOW"
+front-04.png,15,flying-average-0-all54,0834.png,Route114,2:47,"HAWLUCHA against NOLAN, BARBOACH"
+front-04.png,16,flying-average-0-all54,0837.png,Route114,2:47,"HAWLUCHA against CLAUDE, GOLDEEN"
+front-04.png,17,flying-average-0-all54,0899.png,MtChimney,2:59,"NOCTOWL against TABITHA_MT_CHIMNEY, MIGHTYENA"
+front-04.png,18,flying-average-0-all54,0900.png,MtChimney,3:00,"NOCTOWL against TABITHA_MT_CHIMNEY, GOLBAT"
+front-04.png,19,flying-average-0-all54,0921.png,MtChimney,3:03,"EMOLGA against MAXIE_MT_CHIMNEY, CAMERUPT"
+front-04.png,20,flying-average-0-all54,0942.png,JaggedPass,3:08,"NOCTOWL against DIANA_1, ODDISH"
+front-05.png,1,flying-average-0-all54,0943.png,JaggedPass,3:08,"NOCTOWL against DIANA_1, SWABLU"
+front-05.png,2,flying-average-0-all54,0956.png,LavaridgeTown_Gym_B1F,3:10,"NOCTOWL against JACE, PONYTA"
+front-05.png,3,flying-average-0-all54,0958.png,LavaridgeTown_Gym_1F,3:11,"CORVISQUIRE against GERALD, KECLEON"
+front-05.png,4,flying-average-0-all54,0971.png,LavaridgeTown_Gym_1F,3:15,"PELIPPER against FLANNERY_1, TORKOAL"
+front-05.png,5,flying-average-0-all54,0997.png,Route111,3:20,"NOIBAT against BRYAN, SANDSLASH"
+front-05.png,6,flying-average-0-all54,1017.png,Route117,3:27,"NOCTOWL against ISAAC_1, WHISMUR"
+front-05.png,7,flying-average-0-all54,1021.png,Route117,3:29,"NOCTOWL against DYLAN_1, DODUO"
+front-05.png,8,flying-average-0-all54,1029.png,Route117,3:30,"NOCTOWL against DEREK, DUSTOX"
+front-05.png,9,flying-average-0-all54,1055.png,PetalburgCity_Gym,3:36,"NOCTOWL against MARY, DELCATTY"
+front-05.png,10,flying-average-0-all54,1063.png,PetalburgCity_Gym,3:38,"NOCTOWL against ALEXIA, WIGGLYTUFF"
+front-05.png,11,flying-average-0-all54,1068.png,PetalburgCity_Gym,3:39,"NOIBAT against BERKE, VIGOROTH"
+front-05.png,12,flying-average-0-all54,1081.png,PetalburgCity_Gym,3:41,"HAWLUCHA against NORMAN_1, SLAKING"
+front-05.png,13,flying-average-0-all54,1132.png,Route103,3:48,"CORVISQUIRE against MIGUEL_1, SKITTY"
+front-05.png,14,flying-average-0-all54,1145.png,Route110,3:50,CORVISQUIRE against a wild KRABBY
+front-05.png,15,flying-average-0-all54,1171.png,Route118,3:59,NOCTOWL against a wild KILOWATTREL
+front-05.png,16,flying-average-0-all54,1175.png,Route119,4:02,"NOCTOWL against TAYLOR, CASCOON"
+front-05.png,17,flying-average-0-all54,1178.png,Route119,4:04,"NOCTOWL against DONALD, SILCOON"
+front-05.png,18,flying-average-0-all54,1181.png,Route119,4:05,"NOCTOWL against CATHERINE_1, GLOOM"
+front-05.png,19,flying-average-0-all54,1187.png,Route119,4:05,"NOCTOWL against JACKSON_1, BRELOOM"
+front-05.png,20,flying-average-0-all54,1196.png,Route119,4:08,"NOCTOWL against HUGH, TROPIUS"
+front-06.png,1,flying-average-0-all54,1207.png,Route119,4:15,CORVISQUIRE against a wild MANTINE
+front-06.png,2,flying-average-0-all54,1209.png,Route119,4:22,NOIBAT against a wild PELIPPER
+front-06.png,3,flying-average-0-all54,1211.png,Route119,4:27,EMOLGA against a wild ELEKID
+front-06.png,4,flying-average-0-all54,1213.png,Route119,4:31,"EMOLGA against BRENT, SURSKIT"
+front-06.png,5,flying-average-0-all54,1216.png,Route119,4:34,"EMOLGA against CHRIS, FEEBAS"
+front-06.png,6,flying-average-0-all54,1230.png,Route119_WeatherInstitute_2F,4:38,"NOCTOWL against SHELLY_WEATHER_INSTITUTE, GRIMER"
+front-06.png,7,flying-average-0-all54,1231.png,Route119_WeatherInstitute_2F,4:39,"NOCTOWL against SHELLY_WEATHER_INSTITUTE, SHARPEDO"
+front-06.png,8,flying-average-0-all54,1253.png,Route119,4:43,"NOIBAT against MAY_ROUTE_119_TREECKO, PAWMOT"
+front-06.png,9,flying-average-0-all54,1304.png,Route120,4:50,"NOCTOWL against COLIN, NATU"
+front-06.png,10,flying-average-0-all54,1310.png,Route120,4:52,"NOCTOWL against ANGELICA, CASTFORM_RAINY"
+front-06.png,11,flying-average-0-all54,1314.png,Route120,4:53,"EMOLGA against JENNIFER, SABLEYE"
+front-06.png,12,flying-average-0-all54,1338.png,FortreeCity_Gym,5:03,"NOIBAT against JARED, DODRIO"
+front-06.png,13,flying-average-0-all54,1343.png,FortreeCity_Gym,5:08,"EMOLGA against FLINT, XATU"
+front-06.png,14,flying-average-0-all54,1372.png,Route120,5:22,NOCTOWL against a wild CRAMORANT
+front-06.png,15,flying-average-0-all54,1373.png,Route120,5:23,NOIBAT against a wild SCYTHER
+front-06.png,16,flying-average-0-all54,1379.png,Route121,5:28,"NOCTOWL against TAMMY, DUSKULL"
+front-06.png,17,flying-average-0-all54,1380.png,Route121,5:28,"NOCTOWL against TAMMY, SHUPPET"
+front-06.png,18,flying-average-0-all54,1384.png,Route121,5:30,"NOCTOWL against JESSICA_1, SEVIPER"
+front-06.png,19,flying-average-0-all54,1396.png,Route121,5:35,"HAWLUCHA against MARCEL, SHIFTRY"
+front-06.png,20,flying-average-0-all54,1400.png,Route121,5:36,"EMOLGA against CRISTIN_1, LOUDRED"
+front-07.png,1,flying-average-0-all54,1405.png,Route121,5:38,EMOLGA against a wild TOXEL
+front-07.png,2,flying-average-0-all54,1445.png,Route123,5:49,"NOIBAT against CAMERON_1, SOLROCK"
+front-07.png,3,flying-average-0-all54,1455.png,Route123,5:52,"EMOLGA against ED, ZANGOOSE"
+front-07.png,4,flying-average-0-all54,1459.png,Route123,5:54,"EMOLGA against WENDY, MAWILE"
+front-07.png,5,flying-average-0-all54,1468.png,Route123,5:57,"EMOLGA against JACKI_1, KADABRA"
+front-07.png,6,flying-average-0-all54,1469.png,Route123,5:58,"EMOLGA against JACKI_1, LUNATONE"
+front-07.png,7,flying-average-0-all54,1475.png,Route123,6:00,"EMOLGA against JAZMYN, ABSOL"
+front-07.png,8,flying-average-0-all54,1477.png,Route123,6:00,"EMOLGA against DAVIS, PINSIR"
+front-07.png,9,flying-average-0-all54,1498.png,MagmaHideout_1F,6:06,EMOLGA against a wild ROTOM_FAN
+front-07.png,10,flying-average-0-all54,1500.png,MagmaHideout_1F,6:07,EMOLGA against a wild STARAPTOR
+front-07.png,11,flying-average-0-all54,1522.png,Route119,6:13,EMOLGA against a wild UNFEZANT
+front-07.png,12,flying-average-0-all54,1525.png,Route119,6:17,EMOLGA against a wild GLIGAR
+front-07.png,13,flying-average-0-all54,1554.png,MagmaHideout_2F_1R,6:36,EMOLGA against a wild STUNFISK
+front-07.png,14,flying-average-0-all54,1572.png,MagmaHideout_4F,6:41,"HAWLUCHA against TABITHA_MAGMA_HIDEOUT, WEEZING"
+front-07.png,15,flying-average-0-all54,1573.png,MagmaHideout_4F,6:41,"HAWLUCHA against TABITHA_MAGMA_HIDEOUT, CACTURNE"
+front-07.png,16,flying-average-0-all54,1593.png,MagmaHideout_4F,6:43,"HAWLUCHA against MAXIE_MAGMA_HIDEOUT, CROBAT"
+front-07.png,17,flying-average-0-all54,1634.png,Route119,6:52,EMOLGA against a wild SNEASEL
+front-07.png,18,flying-average-0-all54,1666.png,AquaHideout_B2F,7:02,"HAWLUCHA against MATT, MUK"
+front-07.png,19,flying-average-0-all54,1677.png,Route124,7:05,"EMOLGA against DECLAN, GYARADOS"
+front-07.png,20,flying-average-0-all54,1684.png,Route124,7:06,"EMOLGA against LILA_AND_ROY_1, CHINCHOU"
+front-08.png,1,flying-average-0-all54,1701.png,MossdeepCity_Gym,7:10,"EMOLGA against PRESTON, GALLADE"
+front-08.png,2,flying-average-0-all54,1704.png,MossdeepCity_Gym,7:11,"EMOLGA against CLIFFORD, BRONZONG"
+front-08.png,3,flying-average-0-all54,1706.png,MossdeepCity_Gym,7:13,"EMOLGA against NICHOLAS, SLOWKING"
+front-08.png,4,flying-average-0-all54,1708.png,MossdeepCity_Gym,7:15,"EMOLGA against MACEY, SIGILYPH"
+front-08.png,5,flying-average-0-all54,1712.png,MossdeepCity_Gym,7:17,"EMOLGA against VIRGIL, GARDEVOIR"
+front-08.png,6,flying-average-0-all54,1716.png,MossdeepCity_Gym,7:20,"EMOLGA against HANNAH, ESPEON"
+front-08.png,7,flying-average-0-all54,1726.png,MossdeepCity_Gym,7:29,"EMOLGA against TATE_AND_LIZA_1, CLAYDOL"
+front-08.png,8,flying-average-0-all54,1727.png,MossdeepCity_Gym,7:29,"EMOLGA against TATE_AND_LIZA_1, GRUMPIG"
+front-08.png,9,flying-average-0-all54,1762.png,MossdeepCity_SpaceCenter_2F,7:39,"EMOLGA against MAXIE_MOSSDEEP, CAMERUPT_MEGA"
+front-08.png,10,flying-average-0-all54,1797.png,Route127,7:46,"EMOLGA against HENRY, TENTACRUEL"
+front-08.png,11,flying-average-0-all54,1800.png,Route127,7:48,"EMOLGA against CAMDEN, STARYU"
+front-08.png,12,flying-average-0-all54,1812.png,Route128,7:49,"EMOLGA against ALEXA, AZUMARILL"
+front-08.png,13,flying-average-0-all54,1820.png,Route128,7:53,"EMOLGA against CARLEE, SEAKING"
+front-08.png,14,flying-average-0-all54,1839.png,SeafloorCavern_Room1,7:55,EMOLGA against a wild TOGETIC
+front-08.png,15,flying-average-0-all54,1855.png,SeafloorCavern_Room3,7:59,"CORVIKNIGHT against SHELLY_SEAFLOOR_CAVERN, WHISCASH"
+front-08.png,16,flying-average-0-all54,1859.png,Route127,8:02,"EMOLGA against KOJI_1, MACHOKE"
+front-08.png,17,flying-average-0-all54,1941.png,Route126,8:09,"EMOLGA against NIKKI, SPHEAL"
+front-08.png,18,flying-average-0-all54,1948.png,Route126,8:13,"EMOLGA against SIENNA, LUVDISC"
+front-08.png,19,flying-average-0-all54,2014.png,Route123,8:18,"EMOLGA against BRAXTON, MAGNETON"
+front-08.png,20,flying-average-0-all54,2016.png,Route119,8:22,EMOLGA against a wild PIDGEOT
+front-09.png,1,flying-average-0-all54,2033.png,Route119,8:24,EMOLGA against a wild COMBEE
+front-09.png,2,flying-average-0-all54,2035.png,Route120,8:28,SKARMORY against a wild CRAMORANT_GORGING
+front-09.png,3,flying-average-0-all54,2073.png,PacifidlogTown,8:44,PIDGEOT against a wild TOGEKISS
+front-09.png,4,flying-average-0-all54,2110.png,Route124,9:05,PIDGEOT against a wild SLOWPOKE
+front-09.png,5,flying-average-0-all54,2145.png,SootopolisCity_Gym_B1F,9:13,"HAWLUCHA against CONNIE, LANTURN"
+front-09.png,6,flying-average-0-all54,2158.png,SootopolisCity_Gym_1F,9:15,"PIDGEOT against JUAN_1, CRAWDAUNT"
+front-09.png,7,flying-average-0-all54,2159.png,SootopolisCity_Gym_1F,9:16,"HAWLUCHA against JUAN_1, WALREIN"
+front-09.png,8,flying-average-0-all54,2160.png,SootopolisCity_Gym_1F,9:16,"HAWLUCHA against JUAN_1, GOREBYSS"
+front-09.png,9,flying-average-0-all54,2161.png,SootopolisCity_Gym_1F,9:16,"HAWLUCHA against JUAN_1, KINGDRA"
+front-09.png,10,flying-average-0-all54,2162.png,SootopolisCity_Gym_1F,9:18,"NOCTOWL against JUAN_1, LUDICOLO"
+front-09.png,11,flying-average-0-all54,2191.png,CaveOfOrigin_1F,9:23,"PIDGEOT against GRUNT_SPOT_12, HUNTAIL"
+front-09.png,12,flying-average-0-all54,2192.png,CaveOfOrigin_B1F,9:27,EMOLGA against a wild TORNADUS_INCARNATE
+front-09.png,13,flying-average-0-all54,2205.png,TerraCave_Entrance,9:33,"EMOLGA against GRUNT_SPOT_1, RHYDON"
+front-09.png,14,flying-average-0-all54,2206.png,TerraCave_Entrance,9:34,"HAWLUCHA against GRUNT_SPOT_1, HOUNDOOM"
+front-09.png,15,flying-average-0-all54,2209.png,TerraCave_Entrance,9:36,"PIDGEOT against GRUNT_SPOT_2, MAGMORTAR"
+front-09.png,16,flying-average-0-all54,2210.png,TerraCave_Entrance,9:36,"PIDGEOT against GRUNT_SPOT_2, MAGCARGO"
+front-09.png,17,flying-average-0-all54,2232.png,TerraCave_End,9:46,TOGEKISS against a wild LANDORUS_INCARNATE
+front-09.png,18,flying-average-0-all54,2271.png,MarineCave_End,10:09,"HAWLUCHA against ARCHIE_MARINE_CAVE, SHARPEDO_MEGA"
+front-09.png,19,flying-average-0-all54,2278.png,MarineCave_End,10:10,TOGEKISS against a wild ARTICUNO
+front-09.png,20,flying-average-0-all54,2296.png,MauvilleCity_Gym,10:13,"TOGEKISS against WATTSON_5, GALVANTULA"
+front-10.png,1,flying-average-0-all54,2297.png,MauvilleCity_Gym,10:13,"HAWLUCHA against WATTSON_5, VIKAVOLT"
+front-10.png,2,flying-average-0-all54,2298.png,MauvilleCity_Gym,10:15,"EMOLGA against WATTSON_5, AMPHAROS"
+front-10.png,3,flying-average-0-all54,2299.png,MauvilleCity_Gym,10:16,"NOCTOWL against WATTSON_5, ELECTIVIRE"
+front-10.png,4,flying-average-0-all54,2310.png,LavaridgeTown_Gym_1F,10:25,"TOGEKISS against FLANNERY_5, RAPIDASH"
+front-10.png,5,flying-average-0-all54,2311.png,LavaridgeTown_Gym_1F,10:27,"HAWLUCHA against FLANNERY_5, TURTONATOR"
+front-10.png,6,flying-average-0-all54,2312.png,LavaridgeTown_Gym_1F,10:27,"NOCTOWL against FLANNERY_5, ARCANINE"
+front-10.png,7,flying-average-0-all54,2315.png,Route119,10:29,TOGEKISS against a wild TALONFLAME
+front-10.png,8,flying-average-0-all54,2321.png,FortreeCity_Gym,10:37,"PIDGEOT against WINONA_5, ALTARIA"
+front-10.png,9,flying-average-0-all54,2330.png,PetalburgCity_Gym,10:42,"TOGEKISS against NORMAN_5, TAUROS"
+front-10.png,10,flying-average-0-all54,2331.png,PetalburgCity_Gym,10:42,"TOGEKISS against NORMAN_5, KANGASKHAN"
+front-10.png,11,flying-average-0-all54,2332.png,PetalburgCity_Gym,10:44,"CORVIKNIGHT against NORMAN_5, BLISSEY"
+front-10.png,12,flying-average-0-all54,2335.png,Route120,10:48,TOGEKISS against a wild DRIFBLIM
+front-10.png,13,flying-average-0-all54,2358.png,VictoryRoad_1F,10:59,"EMOLGA against WALLY_VR_1, ORICORIO_BAILE"
+front-10.png,14,flying-average-0-all54,2376.png,VictoryRoad_1F,11:15,EMOLGA against a wild LAIRON
+front-10.png,15,flying-average-0-all54,2378.png,VictoryRoad_1F,11:16,EMOLGA against a wild BRAVIARY_HISUI
+front-10.png,16,flying-average-0-all54,2379.png,VictoryRoad_1F,11:17,EMOLGA against a wild GRAVELER_ALOLA
+front-10.png,17,flying-average-0-all54,2389.png,VictoryRoad_B2F,11:20,"TOGEKISS against JULIE, NINETALES"
+front-10.png,18,flying-average-0-all54,2391.png,VictoryRoad_B2F,11:21,"TOGEKISS against FELIX, MEDICHAM"
+front-10.png,19,flying-average-0-all54,2401.png,VictoryRoad_B2F,11:30,NOCTOWL against a wild FLAMIGO
+front-10.png,20,flying-average-0-all54,2405.png,VictoryRoad_B2F,11:32,"NOCTOWL against VITO, ELECTRODE"
+front-11.png,1,flying-average-0-all54,2418.png,EverGrandeCity,11:40,"NOCTOWL against MAY_EVER_GRANDE, MORPEKO_FULL_BELLY"
+front-11.png,2,flying-average-0-all54,2419.png,EverGrandeCity,11:42,"HAWLUCHA against MAY_EVER_GRANDE, RAICHU_MEGA_X"
+front-11.png,3,flying-average-0-all54,2443.png,EverGrandeCity_SidneysRoom,11:46,"TOGEKISS against SIDNEY, ABSOL_MEGA"
+front-11.png,4,flying-average-0-all54,2458.png,EverGrandeCity_PhoebesRoom,11:47,"EMOLGA against PHOEBE, DUSCLOPS"
+front-11.png,5,flying-average-0-all54,2459.png,EverGrandeCity_PhoebesRoom,11:48,"EMOLGA against PHOEBE, DUSKNOIR"
+front-11.png,6,flying-average-0-all54,2460.png,EverGrandeCity_PhoebesRoom,11:50,"NOCTOWL against PHOEBE, MISMAGIUS"
+front-11.png,7,flying-average-0-all54,2470.png,EverGrandeCity_PhoebesRoom,11:59,"TOGEKISS against PHOEBE, BANETTE"
+front-11.png,8,flying-average-0-all54,2471.png,EverGrandeCity_PhoebesRoom,11:59,"TOGEKISS against PHOEBE, BANETTE_MEGA"
+front-11.png,9,flying-average-0-all54,2485.png,EverGrandeCity_GlaciasRoom,12:00,"EMOLGA against GLACIA, BEARTIC"
+front-11.png,10,flying-average-0-all54,2486.png,EverGrandeCity_GlaciasRoom,12:00,"EMOLGA against GLACIA, CLOYSTER"
+front-11.png,11,flying-average-0-all54,2487.png,EverGrandeCity_GlaciasRoom,12:01,"EMOLGA against GLACIA, LAPRAS"
+front-11.png,12,flying-average-0-all54,2488.png,EverGrandeCity_GlaciasRoom,12:02,"CORVIKNIGHT against GLACIA, DELIBIRD"
+front-11.png,13,flying-average-0-all54,2489.png,EverGrandeCity_GlaciasRoom,12:02,"CORVIKNIGHT against GLACIA, GLALIE"
+front-11.png,14,flying-average-0-all54,2503.png,EverGrandeCity_DrakesRoom,12:03,"EMOLGA against DRAKE, DRAMPA"
+front-11.png,15,flying-average-0-all54,2504.png,EverGrandeCity_DrakesRoom,12:03,"EMOLGA against DRAKE, DRAGONITE"
+front-11.png,16,flying-average-0-all54,2505.png,EverGrandeCity_DrakesRoom,12:04,"EMOLGA against DRAKE, DRUDDIGON"
+front-11.png,17,flying-average-0-all54,2506.png,EverGrandeCity_DrakesRoom,12:04,"TOGEKISS against DRAKE, DRAGONAIR"
+front-11.png,18,flying-average-0-all54,2507.png,EverGrandeCity_DrakesRoom,12:05,"TOGEKISS against DRAKE, APPLETUN"
+front-11.png,19,flying-average-0-all54,2508.png,EverGrandeCity_DrakesRoom,12:05,"TOGEKISS against DRAKE, SALAMENCE"
+front-11.png,20,flying-average-0-all54,2509.png,EverGrandeCity_DrakesRoom,12:06,"TOGEKISS against DRAKE, SALAMENCE_MEGA"
+front-12.png,1,flying-average-0-all54,2528.png,EverGrandeCity_ChampionsRoom,12:07,"EMOLGA against WALLACE, WAILORD"
+front-12.png,2,flying-average-0-all54,2529.png,EverGrandeCity_ChampionsRoom,12:07,"EMOLGA against WALLACE, MILOTIC"
+front-12.png,3,flying-average-0-all54,2530.png,EverGrandeCity_ChampionsRoom,12:09,"HAWLUCHA against WALLACE, GYARADOS_MEGA"
+front-12.png,4,flying-average-1-all54,0099.png,Route103,0:10,GLIGAR against a wild SPOINK
+front-12.png,5,flying-average-1-all54,0311.png,RusturfTunnel,0:45,GLIGAR against a wild KLINK
+front-12.png,6,flying-average-1-all54,0460.png,GraniteCave_B2F,1:00,HAWLUCHA against a wild SPEAROW
+front-12.png,7,flying-average-1-all54,0848.png,MeteorFalls_1F_1R,2:07,GLIGAR against a wild MISDREAVUS
+front-12.png,8,flying-average-1-all54,0849.png,MeteorFalls_1F_1R,2:09,GLIGAR against a wild SHIELDON
+front-12.png,9,flying-average-1-all54,0850.png,MeteorFalls_1F_1R,2:10,GLIGAR against a wild SILICOBRA
+front-12.png,10,flying-average-1-all54,0958.png,Route112,2:41,FEAROW against a wild JUMPLUFF
+front-12.png,11,flying-average-1-all54,0960.png,Route112,2:43,NOCTOWL against a wild COTTONEE
+front-12.png,12,flying-average-1-all54,0961.png,Route112,2:47,NOCTOWL against a wild TOUCANNON
+front-12.png,13,flying-average-1-all54,0963.png,Route112,2:48,NOCTOWL against a wild CARBINK
+front-12.png,14,flying-average-1-all54,0967.png,Route112,2:53,NOCTOWL against a wild CUFANT
+front-12.png,15,flying-average-1-all54,1201.png,Route119,4:33,GLIGAR against a wild FLETCHINDER
+front-12.png,16,flying-average-1-all54,1220.png,Route108,4:52,"CROBAT against TARA, HORSEA"
+front-12.png,17,flying-average-1-all54,1479.png,Route121,6:22,FEAROW against a wild ROTOM
+front-12.png,18,flying-average-1-all54,1560.png,MagmaHideout_2F_2R,6:55,FEAROW against a wild CHARCADET
+front-12.png,19,flying-average-1-all54,1978.png,Route128,8:24,EMOLGA against a wild CORSOLA
+front-12.png,20,flying-average-1-all54,2142.png,SkyPillar_3F,8:58,EMOLGA against a wild TYRUNT
+front-13.png,1,flying-average-1-all54,2255.png,Route115,9:38,"EMOLGA against TIMOTHY_1, HARIYAMA"
+front-13.png,2,flying-average-1-all54,2280.png,Route119,9:54,NOCTOWL against a wild CORVIKNIGHT
+front-13.png,3,flying-average-1-all54,2300.png,Route121,10:07,NOCTOWL against a wild BRAVIARY
+front-13.png,4,flying-average-1-all54,2394.png,RustboroCity_Gym,11:05,"CROBAT against ROXANNE_5, ARMALDO"
+front-13.png,5,flying-average-1-all54,2395.png,RustboroCity_Gym,11:07,"EMOLGA against ROXANNE_5, KABUTOPS"
+front-13.png,6,flying-average-1-all54,2396.png,RustboroCity_Gym,11:07,"EMOLGA against ROXANNE_5, CRUSTLE"
+front-13.png,7,flying-average-1-all54,2399.png,RustboroCity_Gym,11:09,"HAWLUCHA against ROXANNE_5, AERODACTYL"
+front-13.png,8,flying-average-1-all54,2400.png,RustboroCity_Gym,11:09,"HAWLUCHA against ROXANNE_5, OMASTAR"
+front-13.png,9,flying-average-1-all54,2401.png,RustboroCity_Gym,11:11,"GLIGAR against ROXANNE_5, PROBOPASS"
+front-13.png,10,flying-average-1-all54,2432.png,VictoryRoad_1F,11:28,HAWLUCHA against a wild VAROOM
+front-13.png,11,flying-average-1-all54,2447.png,VictoryRoad_1F,11:42,HAWLUCHA against a wild SANDYGAST
+front-13.png,12,flying-average-2-all54,0235.png,Route104,0:31,HAWLUCHA against a wild GROWLITHE
+front-13.png,13,flying-average-2-all54,0631.png,Route110,1:40,WATTREL against a wild DRIFLOON
+front-13.png,14,flying-average-2-all54,0843.png,Route114,2:35,PELIPPER against a wild INKAY
+front-13.png,15,flying-average-2-all54,1086.png,PetalburgCity_Gym,3:24,"PELIPPER against GEORGE, MILTANK"
+front-13.png,16,flying-average-2-all54,1565.png,MagmaHideout_1F,5:49,KILOWATTREL against a wild MANKEY
+front-13.png,17,flying-average-2-all54,2042.png,CaveOfOrigin_1F,7:26,HAWLUCHA against a wild SWANNA
+front-13.png,18,flying-average-2-all54,2080.png,Route120,7:36,HAWLUCHA against a wild PONYTA_GALAR
+front-13.png,19,flying-average-2-all54,2290.png,Route121,8:55,PELIPPER against a wild DONPHAN
+front-13.png,20,flying-average-2-all54,2433.png,VictoryRoad_B2F,10:18,TOGEKISS against a wild BASTIODON
+front-14.png,1,flying-average-2-all54,2444.png,EverGrandeCity,10:25,"KILOWATTREL against MAY_EVER_GRANDE, MORPEKO_HANGRY"
+front-14.png,2,flying-average-2-all54,2503.png,EverGrandeCity_GlaciasRoom,10:37,"STARAPTOR against GLACIA, GLALIE_MEGA"
+back-01.png,1,flying-average-0-all54,0269.png,Route104,0:41,HOOTHOOT against a wild HAWLUCHA
+back-01.png,2,flying-average-0-all54,0275.png,Route104,1:05,CORVISQUIRE against a wild EKANS
+back-01.png,3,flying-average-0-all54,0413.png,RustboroCity,1:32,"HAWLUCHA against MAY_RUSTBORO_TREECKO, RAICHU"
+back-01.png,4,flying-average-0-all54,0484.png,GraniteCave_1F,1:45,NOCTOWL against a wild MURKROW
+back-01.png,5,flying-average-0-all54,0682.png,MauvilleCity,2:09,"NOIBAT against WALLY_MAUVILLE, NOCTOWL"
+back-01.png,6,flying-average-0-all54,0723.png,MauvilleCity_Gym,2:21,"PELIPPER against WATTSON_1, ELECTRIKE"
+back-01.png,7,flying-average-0-all54,1273.png,Route119,4:45,"CORVIKNIGHT against YASU, NINJASK"
+back-01.png,8,flying-average-0-all54,1524.png,Route119,6:16,"SKARMORY against HIDEO, KOFFING"
+back-01.png,9,flying-average-0-all54,2045.png,Route129,8:37,"PIDGEOT against CHASE, WINGULL"
+back-01.png,10,flying-average-0-all54,2188.png,CaveOfOrigin_1F,9:20,"TOGEKISS against GRUNT_SPOT_11, MIGHTYENA"
+back-01.png,11,flying-average-1-all54,0001.png,Route101,0:00,GLIGAR against a wild ZIGZAGOON
+back-01.png,12,flying-average-1-all54,0602.png,Route110,1:13,"ZUBAT against ISABEL_1, MINUN"
+back-01.png,13,flying-average-1-all54,0603.png,Route110,1:14,"SPEAROW against ISABEL_1, MINUN"
+back-01.png,14,flying-average-1-all54,0766.png,Route111,1:48,"FEAROW against BROOKE_1, NUMEL"
+back-01.png,15,flying-average-1-all54,0772.png,Route113,1:49,"GOLBAT against LUNG, KOFFING"
+back-01.png,16,flying-average-1-all54,1202.png,Route119,4:34,CROBAT against a wild ELEKID
+back-01.png,17,flying-average-2-all54,0001.png,Route101,0:00,STARLY against a wild ZIGZAGOON
+back-01.png,18,flying-average-2-all54,0191.png,Route104,0:18,STARAVIA against a wild HAWLUCHA
+back-01.png,19,flying-average-2-all54,0610.png,Route110,1:33,"SQUAWKABILLY_GREEN against TIMMY, ARON"
+back-01.png,20,flying-average-2-all54,0630.png,Route110,1:39,"WATTREL against EDWARD, ABRA"
+back-02.png,1,flying-average-2-all54,0872.png,MeteorFalls_1F_1R,2:38,KILOWATTREL against a wild DELIBIRD
+back-02.png,2,flying-average-2-all54,1005.png,Route111,3:06,NINJASK against a wild BALTOY
+back-02.png,3,flying-average-2-all54,1104.png,PetalburgCity_Gym,3:28,"STARAPTOR against NORMAN_1, SPINDA"
+evolve-01.png,1,flying-average-0-all54,0273.png,Route104,1:03,Congratulations! Your Rookidee evolved into Corvisquire!
+evolve-01.png,2,flying-average-0-all54,0475.png,Route106,1:43,Congratulations! Your Hoothoot evolved into Noctowl!
+evolve-01.png,3,flying-average-0-all54,0705.png,MauvilleCity_Gym,2:12,Congratulations! Your Wingull evolved into Pelipper!
+evolve-01.png,4,flying-average-0-all54,1254.png,Route119,4:44,Congratulations! Your Corvisquire evolved into Corviknight!
+evolve-01.png,5,flying-average-0-all54,1452.png,Route123,5:51,Congratulations! Your Noibat evolved into Noivern!
+evolve-01.png,6,flying-average-1-all54,0681.png,MauvilleCity_Gym,1:30,Congratulations! Your Spearow evolved into Fearow!
+evolve-01.png,7,flying-average-1-all54,0697.png,MauvilleCity_Gym,1:36,Congratulations! Your Zubat evolved into Golbat!
+evolve-01.png,8,flying-average-1-all54,1195.png,Route119,3:55,Congratulations! Your Golbat evolved into Crobat!
+evolve-01.png,9,flying-average-2-all54,0190.png,Route104,0:18,Congratulations! Your Starly evolved into Staravia!
+evolve-01.png,10,flying-average-2-all54,0765.png,FieryPath,2:06,Congratulations! Your Wattrel evolved into Kilowattrel!
+evolve-01.png,11,flying-average-2-all54,1067.png,PetalburgCity_Gym,3:21,Congratulations! Your Staravia evolved into Staraptor!
+dex-01.png,1,flying-average-0-all54,0090.png,Route103,0:11,"The Pokédex page of a new catch, WINGULL"
+dex-01.png,2,flying-average-0-all54,0268.png,Route104,0:38,"The Pokédex page of a new catch, HOOTHOOT"
+dex-01.png,3,flying-average-0-all54,0292.png,PetalburgWoods,1:13,"The Pokédex page of a new catch, HAWLUCHA"
+dex-01.png,4,flying-average-0-all54,0487.png,GraniteCave_B1F,1:47,"The Pokédex page of a new catch, NOIBAT"
+dex-01.png,5,flying-average-0-all54,0490.png,GraniteCave_B2F,1:48,"The Pokédex page of a new catch, EMOLGA"
+dex-01.png,6,flying-average-0-all54,1280.png,Route120,4:48,"The Pokédex page of a new catch, KILOWATTREL"
+dex-01.png,7,flying-average-0-all54,1412.png,Route122,5:45,"The Pokédex page of a new catch, MANTINE"
+dex-01.png,8,flying-average-0-all54,1499.png,MagmaHideout_1F,6:07,"The Pokédex page of a new catch, ROTOM_FAN"
+dex-01.png,9,flying-average-0-all54,1501.png,MagmaHideout_1F,6:08,"The Pokédex page of a new catch, STARAPTOR"
+dex-01.png,10,flying-average-0-all54,1526.png,MagmaHideout_1F,6:23,"The Pokédex page of a new catch, SQUAWKABILLY_GREEN"
+dex-01.png,11,flying-average-0-all54,2034.png,Route119,8:25,"The Pokédex page of a new catch, COMBEE"
+dex-01.png,12,flying-average-0-all54,2036.png,Route120,8:28,"The Pokédex page of a new catch, CRAMORANT"
+dex-01.png,13,flying-average-0-all54,2194.png,CaveOfOrigin_B1F,9:27,"The Pokédex page of a new catch, TORNADUS_INCARNATE"
+dex-01.png,14,flying-average-1-all54,0462.png,GraniteCave_B2F,1:00,"The Pokédex page of a new catch, SPEAROW"
+dex-01.png,15,flying-average-1-all54,0466.png,GraniteCave_B2F,1:02,"The Pokédex page of a new catch, ZUBAT"
+dex-01.png,16,flying-average-1-all54,0959.png,Route112,2:42,"The Pokédex page of a new catch, JUMPLUFF"
+dex-01.png,17,flying-average-1-all54,0962.png,Route112,2:47,"The Pokédex page of a new catch, TOUCANNON"
+dex-01.png,18,flying-average-1-all54,0966.png,Route112,2:52,"The Pokédex page of a new catch, SKARMORY"
+dex-01.png,19,flying-average-1-all54,2297.png,TerraCave_End,10:03,"The Pokédex page of a new catch, LANDORUS_INCARNATE"
+dex-01.png,20,flying-average-1-all54,2317.png,Route119,10:27,"The Pokédex page of a new catch, UNFEZANT"
+dex-02.png,1,flying-average-1-all54,2344.png,MarineCave_End,10:45,"The Pokédex page of a new catch, ARTICUNO"
+dex-02.png,2,flying-average-2-all54,0625.png,Route110,1:37,"The Pokédex page of a new catch, WATTREL"
+dex-02.png,3,flying-average-2-all54,0871.png,MeteorFalls_1F_1R,2:38,"The Pokédex page of a new catch, NINJASK"
+dex-02.png,4,flying-average-2-all54,1212.png,Route119,3:52,"The Pokédex page of a new catch, FLETCHINDER"
+dex-02.png,5,flying-average-2-all54,1535.png,MagmaHideout_1F,5:39,"The Pokédex page of a new catch, GLIGAR"
+dex-02.png,6,flying-average-2-all54,2149.png,SkyPillar_5F,8:01,"The Pokédex page of a new catch, TOGETIC"
+dex-02.png,7,flying-average-2-all54,2277.png,Route119,8:43,"The Pokédex page of a new catch, TALONFLAME"
+boss-01.png,1,flying-average-0-all54,0679.png,MauvilleCity,2:08,"CORVISQUIRE against WALLY_MAUVILLE, TAILLOW"
+boss-01.png,2,flying-average-0-all54,0722.png,MauvilleCity_Gym,2:20,"HAWLUCHA against WATTSON_1, JOLTIK"
+boss-01.png,3,flying-average-0-all54,0920.png,MtChimney,3:02,"NOCTOWL against MAXIE_MT_CHIMNEY, MIGHTYENA"
+boss-01.png,4,flying-average-0-all54,0970.png,LavaridgeTown_Gym_1F,3:14,"NOIBAT against FLANNERY_1, PONYTA"
+boss-01.png,5,flying-average-0-all54,1080.png,PetalburgCity_Gym,3:40,"CORVISQUIRE against NORMAN_1, SPINDA"
+boss-01.png,6,flying-average-0-all54,1252.png,Route119,4:40,"PELIPPER against MAY_ROUTE_119_TREECKO, ELEKID"
+boss-01.png,7,flying-average-0-all54,1353.png,FortreeCity_Gym,5:15,"NOCTOWL against WINONA_1, DODRIO"
+boss-01.png,8,flying-average-0-all54,1592.png,MagmaHideout_4F,6:43,"EMOLGA against MAXIE_MAGMA_HIDEOUT, MIGHTYENA"
+boss-01.png,9,flying-average-0-all54,1761.png,MossdeepCity_SpaceCenter_2F,7:38,"EMOLGA against MAXIE_MOSSDEEP, MIGHTYENA"
+boss-01.png,10,flying-average-0-all54,1879.png,SeafloorCavern_Room9,8:05,"EMOLGA against ARCHIE, MIGHTYENA"
+boss-01.png,11,flying-average-0-all54,2224.png,TerraCave_End,9:40,"PIDGEOT against MAXIE_TERRA_CAVE, MIGHTYENA"
+boss-01.png,12,flying-average-0-all54,2270.png,MarineCave_End,10:07,"EMOLGA against ARCHIE_MARINE_CAVE, GRIMER"
+boss-01.png,13,flying-average-0-all54,2320.png,FortreeCity_Gym,10:34,"TOGEKISS against WINONA_5, DODRIO"
+boss-01.png,14,flying-average-0-all54,2417.png,EverGrandeCity,11:40,"NOCTOWL against MAY_EVER_GRANDE, ELECTRODE"
+boss-01.png,15,flying-average-0-all54,2442.png,EverGrandeCity_SidneysRoom,11:44,"EMOLGA against SIDNEY, MIGHTYENA"
+boss-01.png,16,flying-average-1-all54,0036.png,Route103,0:07,"GLIGAR against MAY_ROUTE_103_TORCHIC, PIKACHU"
+boss-01.png,17,flying-average-1-all54,0614.png,Route110,1:18,"HAWLUCHA against MAY_ROUTE_110_TORCHIC, PAWMI"
+boss-01.png,18,flying-average-1-all54,1276.png,Route119,5:27,"NOCTOWL against MAY_ROUTE_119_TORCHIC, ELEKID"
+boss-01.png,19,flying-average-2-all54,0052.png,Route103,0:08,"STARLY against MAY_ROUTE_103_MUDKIP, PIKACHU"
+boss-01.png,20,flying-average-2-all54,0384.png,RustboroCity,1:04,"WINGULL against MAY_RUSTBORO_MUDKIP, JOLTIK"
+boss-02.png,1,flying-average-2-all54,0615.png,Route110,1:34,"HAWLUCHA against MAY_ROUTE_110_MUDKIP, PAWMI"
+boss-02.png,2,flying-average-2-all54,1293.png,Route119,4:22,"NINJASK against MAY_ROUTE_119_MUDKIP, ELEKID"
+levelup-01.png,1,flying-average-0-all54,0035.png,Route103,0:08,The level-up box
