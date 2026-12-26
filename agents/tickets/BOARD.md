@@ -7,7 +7,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [TLS-029](TLS-029-catch-throws-at-full-hp-or-not-at-all-af.md) | tools | `catch` throws at full HP, or not at all after a knock-out, without saying why it did not weaken | 8 | normal |  |
-| [TLS-027](TLS-027-battle-auto-does-not-say-who-fainted-so.md) | tools | `battle` auto does not say who fainted, so a won fight reads as a display bug | 5 | small |  |
 | [TLS-030](TLS-030-a-ball-is-used-after-the-wild-pokemon-ha.md) | tools | A Ball is used after the wild Pokemon has fainted ('Aaa used the Ultra Ball') | 4 | normal |  |
 | [TLS-028](TLS-028-go-heal-loops-when-you-stand-on-a-cave-s.md) | tools | go/heal loops when you stand on a cave's exit door tile (Shoal Cave) | 3 | normal |  |
 | [TLS-031](TLS-031-buy-answers-bought-0-tmxx-for-0-when-you.md) | tools | `buy` answers 'Bought 0 TMxx for 0' when you already own the TM | 3 | small |  |
@@ -17,8 +16,9 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-024](TLS-024-screens-py-the-status-screens-leave-a-po.md) | tools | screens.py: the status screens leave a Pokémon fainted, so two later pictures are wrong | 1 | small |  |
 | [TLS-033](TLS-033-go-interact-cannot-reach-a-trainer-who-w.md) | tools | `go`/`interact` cannot reach a trainer who walks a route (Magma Hideout) | 1 | normal |  |
 | [TLS-034](TLS-034-go-to-may-sailed-to-may-s-house-instead.md) | tools | `go(to="MAY")` sailed to May's house instead of the rival who had just beaten the player | 1 | small |  |
+| [TLS-035](TLS-035-a-drawn-boss-fight-is-not-counted-as-a-l.md) | tools | A drawn boss fight is not counted as a loss in the run's books | 1 | small |  |
 
-## Done (63)
+## Done (64)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -31,6 +31,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-025](archive/TLS-025-long-messages-are-cut-at-217-characters.md) | tools | Long messages are cut at 217 characters in every tool reply | 7 | small |  |
 | [TLS-020](archive/TLS-020-boulders-go-says-strength-is-needed-when.md) | tools | Boulders: go says Strength is needed when the player has it | 6 | small |  |
 | [TLS-021](archive/TLS-021-state-says-next-next-at-the-league-and-k.md) | tools | state says 'Next: Next:' at the League and keeps 'ELITE FOUR 0 of 4' after the credits | 5 | small |  |
+| [TLS-027](archive/TLS-027-battle-auto-does-not-say-who-fainted-so.md) | tools | `battle` auto does not say who fainted, so a won fight reads as a display bug | 5 | small |  |
 | [UI-008](archive/UI-008-coloured-boxes-behind-the-pok-mon-in-the.md) | ui | Coloured boxes behind the Pokémon in the credits | 5 | small |  |
 | [TLS-018](archive/TLS-018-switching-in-a-double-battle-can-loop-on.md) | tools | Switching in a double battle can loop on the party screen | 4 | normal |  |
 | [TXT-003](archive/TXT-003-norman-before-four-badges-does-not-say-t.md) | text | Norman before four Badges does not say to come back with four | 4 | small | **yes** |

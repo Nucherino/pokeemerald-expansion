@@ -7,10 +7,11 @@ From the save at Birch's bag it picks Fire, wins the first battle with `battle`,
 questions, leaves the lab by its mat, walks to Route 101, travels to Oldale with `go`, heals, saves, asks
 the shop what it sells, stops and resumes. It first checks the route planner on the maps alone, then, on the
 game it saved, `use_item` with Rare Candies, `fly`, a battle with three moves and `catch` (check_bag), then, on
-saves/cable-car.sav, `go` from Mt. Chimney's cable car station (check_cable_car) and `catch` when the lead faints
-(check_faint), a lost or drawn battle as `train` tells it (check_lost), choice boxes as the screen shows them (check_boxes), `go` where the story shuts a road, on
-saves/wally.sav (check_blocked), that a reply carries what the game told during a long script: a beaten guardian
-that joins, an item handed over (check_told), a long box whole (check_long_text), which Pokémon Center `heal` picks (check_centers), `go` to a Gym
+saves/cable-car.sav, `go` from Mt. Chimney's cable car station (check_cable_car), `catch` when the lead faints
+and who `battle` "auto" says fainted (check_faint), a lost or drawn battle as `train` tells it (check_lost), choice
+boxes as the screen shows them (check_boxes), `go` where the story shuts a road, on saves/wally.sav (check_blocked),
+that a reply carries what the game told during a long script: a beaten guardian that joins, an item handed over
+(check_told), a long box whole (check_long_text), which Pokémon Center `heal` picks (check_centers), `go` to a Gym
 Leader for a rematch and `state`'s quest line at the League (check_rematch), `buy` and `heal` in the League's hall
 (saves/league.sav), Strength boulders (saves/victory-road.sav) and `catch` with only Master Balls left
 (check_faults), a storm's cave up a muddy slope, without and with the Mach Bike (check_muddy_slope), who
@@ -183,17 +184,34 @@ def check_bag(save: Path) -> None:
 
 
 def check_faint() -> None:
-    """`catch` stops when the Pokémon out faints, on the cable car's save (six Pokémon, Balls)."""
+    """`catch` stops when the Pokémon out faints, and `battle` "auto" and a trip's lines say who did; on the cable
+    car's save (six Pokémon, Balls)."""
+    from play.battles import tell
     run = "check-faint"
     tools, call, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
     tools["go"](name=run, to="Route 112", fight=False)
+    start = g.e.folder / "states" / "faint.ss"
+    g.e.command(f"savestate {start}")
     meet_wild(tools, g, run)
     # The sandstorm takes its last HP at the end of the turn. An attack would not be sure to: a friendly Pokémon may hang on.
     mine = uncatchable(g, 201)  # MOVE_SANDSTORM
     g.e.write(mine + g.bm_hp, struct.pack("<H", 1))
     call("catch", "DRAGONAIR fainted.\nStopped: send another in, then `catch` again.")
+
+    g.e.command(f"loadstate {start}")
+    g.e.command("wait 10")
+    g.fight = False
+    meet_wild(tools, g, run)
+    mine = uncatchable(g, 201)
+    g.e.write(mine + g.bm_hp, struct.pack("<H", 1))
+    g.e.write(mine + g.bm_status, struct.pack("<I", 7))  # asleep, so it can't win first: the sandstorm takes it
+    g.e.write(mine + g.battle_mon_size + g.bm_hp, struct.pack("<H", 1))  # and whoever comes in next wins at once
+    call("battle", " turns. Fainted: DRAGONAIR.\n", action="auto")
+    long = f"Beat GRUNT ({'CARVANHA:30 ' * 12}) in 9 turns. Fainted: DRAGONAIR."
+    told = tell(g, [long, "Beat a wild Numel (Lv20) in 2 turns. Fainted: NOIBAT.", "Beat a wild Numel (Lv20) in 1 turns."])
+    assert "… Fainted: DRAGONAIR.\n2 wild battles on the way. Fainted: NOIBAT.\n" in told, told
     call("stop", "Stopped")
-    print("ok: catch stops when the lead faints")
+    print("ok: catch stops when the lead faints; auto and a trip's lines say who fainted")
 
 
 def check_lost(save: Path) -> None:

@@ -241,9 +241,10 @@ def prompt(name: str, g: Game, why: str, said: list[str], tried: set) -> bool:
 def auto_battle(name: str, g: Game, flee: bool = False) -> tuple[str, str]:
     """Play the battle that is on as an average player would, with the buttons: each turn the attack that should
     hurt most (power, type match-up, own-type bonus), a switch when nothing can hurt the foe, the best match-up in
-    after a faint. No items. Returns (one line on how it went, "" if it is over, else the report of a question
-    this doesn't answer)."""
+    after a faint. No items. Returns (one line on how it went, with who of yours went down unless it was lost,
+    "" if it is over, else the report of a question this doesn't answer)."""
     g.duds, g.refused = set(), set()
+    well = {m["id"] for m in g.party() if m["hp"]}
     trainer = bool(g.u32(g.at["gBattleTypeFlags"]) & 8)
     number = struct.unpack("<H", g.e.read(g.at["gTrainerBattleParameter"] + g.opponent_at, 2))[0]
     who = TRAINER_NAMES.get(number, str(number)) if trainer else "a wild " + g.battler(1)["name"]
@@ -297,16 +298,24 @@ def auto_battle(name: str, g: Game, flee: bool = False) -> tuple[str, str]:
             # Choice item). Another one this turn; without this the same move was picked until the turns ran out (Dec 22).
             g.refused = {r for r in getattr(g, "refused", set()) if r[0] == turn} | {(turn, asking, used)}
     outcome = OUTCOMES.get(g.u8(g.at["gBattleOutcome"]) & 0x7F, "?")
-    return f"{'Beat' if outcome == 'won' else outcome.capitalize() + ' against'} {who} ({foes}) in {turns} turns.", stop
+    # Said, or the 0 HP that `state` shows later reads as a wrong readout. Not after a loss: all were down, and are healed.
+    down = [] if outcome in ("lost", "drew") else [m["name"] for m in g.party() if not m["hp"] and m["id"] in well]
+    fainted = f" Fainted: {', '.join(down)}." if down else ""
+    return f"{'Beat' if outcome == 'won' else outcome.capitalize() + ' against'} {who} ({foes}) in {turns} turns.{fainted}", stop
 
 
 def tell(g: Game, heard: list[str], always: bool = False) -> str:
     """What happened on the way, in a few lines: trainers one line each, wild battles as a count, the last
     things people said, and the party if there was any fighting."""
-    lines = [h if len(h) <= 150 or h.startswith('"') else h[:147] + "…" for h in heard]  # (what people said stays whole)
-    wild = sum(h.startswith(("Beat a wild", "Ran against a wild")) for h in lines)
+    lines = []
+    for h in heard:  # what people said stays whole; any other long line is cut before its "Fainted: ...", not through it
+        head, mark, down = h.partition(" Fainted: ")
+        lines.append(h if len(h) <= 150 or h.startswith('"') else head[:147 - len(mark + down)] + "…" + mark + down)
+    wilds = [h for h in lines if h.startswith(("Beat a wild", "Ran against a wild"))]
+    wild, down = len(wilds), [h.partition(" Fainted: ")[2].rstrip(".") for h in wilds if " Fainted: " in h]
     fights = [h for h in lines if not h.startswith(("Beat a wild", "Ran against a wild", '"'))]
-    out = fights[-14:] + ([f"{wild} wild battles on the way."] if wild else []) + [h for h in lines if h.startswith('"')][-3:]
+    counted = f"{wild} wild battles on the way." + (f" Fainted: {', '.join(down)}." if down else "")
+    out = fights[-14:] + ([counted] if wild else []) + [h for h in lines if h.startswith('"')][-3:]
     if fights or wild or always:
         out.append("Party: " + ", ".join(f"{m['name']} L{m['level']} {m['hp']}/{m['max_hp']}" for m in g.party() if not m["egg"]) + ".")
     return "".join(line + "\n" for line in out)
