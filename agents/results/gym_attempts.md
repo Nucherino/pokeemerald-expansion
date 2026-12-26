@@ -14,7 +14,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 3 | 1.0 | 0.3 | 0.7 |
 | WINONA | 3 | 2 | 1.3 | -1.3 | 10.0 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 0.0 | 10.3 |
-| JUAN | 2 | 2 | 1.0 | 8.0 | 46.0 |
+| JUAN | 3 | 3 | 1.0 | 8.7 | 71.3 |
 | WATTSON rematch | 2 | 1 | 1.5 | 12.0 | 3.5 |
 | FLANNERY rematch | 2 | 1 | 1.5 | 12.0 | 0.0 |
 | ROXANNE rematch | 2 | 2 | 1.0 | 11.5 | 4.5 |
@@ -59,6 +59,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+0 above; before: 7 wild, 38 trainers, 94 min)
   - KLINKLANG:52 KINGAMBIT:49 KINGAMBIT:49 TINKATON:52 PERRSERKER:49 BRONZONG:50
   - against CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: won** (+10 above; before: 122 wild, 35 trainers, 228 min)
+  - BRONZONG:62 KINGAMBIT:62 KINGAMBIT:61 TINKATON:62 KLINKLANG:64 METAGROSS:62
+  - against CRAWDAUNT:53 LUDICOLO:53 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
 
 ## steel-average-1-all54
 

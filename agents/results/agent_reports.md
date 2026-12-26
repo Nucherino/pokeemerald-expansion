@@ -1,17 +1,17 @@
-# Agent reports, Dec 26 02:55
+# Agent reports, Dec 26 03:10
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (3)
 
-### steel-average-0-all54 (7 badges, playing)
+### steel-average-0-all54 (8 badges, playing)
 - **1:53 RustboroCity_Gym**: Rustboro Gym: Roxanne (ROXANNE_1) is marked beaten and only gives her post-battle line ("you should challenge other GYM LEADERS"), but I never fought her and still have 2 badges, no Stone Badge. Tried talking to her twice from the spot beside her; no badge, no battle offered. Possibly her defeated flag was set without the badge (or a battle was skipped).
 - **2:37 RustboroCity_Gym**: Rustboro Gym: Roxanne is already marked beaten (her post-battle text plays, and the sweep reported her as beaten), but the trainer card shows only 3 badges, no Stone Badge. The badge was likely skipped when the battle was auto-played by go/sweep instead of talked through. No rematch exists, so the badge seems unreachable.
 - **8:54 SeafloorCavern_Room1**: Notes say 10 ULTRA_BALL were bought at Mossdeep Mart (8:48), but in Seafloor Cavern the bag holds only one PREMIER_BALL: the catch tool says 'No ULTRA_BALL in the bag'. The balls seem to have vanished between Mossdeep and the cavern (Metagross fight used Poke Balls, then the bought ones are gone). Mossdeep Mart's list also had no Poke Balls to rebuy.
 
 ## Issues (3)
 
-### steel-average-0-all54 (7 badges, playing)
+### steel-average-0-all54 (8 badges, playing)
 - **1:07 DewfordTown_PokemonCenter_1F**: Brawly's gym: Fighting-type leader vs a monotype Steel team is brutal (Pawniard Dark/Steel takes 4x from Fighting; Machop's Low Sweep one-shot a full-HP L18 Pawniard). With no Steel catches on the way to Dewford, we had only 3 Pokémon. Nothing broke, but Dewford's Gym feels like a wall for this type.
 
 ### steel-average-1-all54 (8 badges, done)
@@ -22,15 +22,16 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (26)
+## Reviews (27)
 
-### steel-average-0-all54 (7 badges, playing)
+### steel-average-0-all54 (8 badges, playing)
 - **0:33 RustboroCity_Gym**: Score 4 of 5. Fun: the Steel-only run is a neat constraint; Pawniard (Dark/Steel) and Klink/Tinkatink are fun to get, and the Rustboro gym fight with Metal Claw against Rock types felt good. Dragged: a whole string of trainer fights on the way (Route 104 to Rustboro) that the auto-walk clears in one go, so I didn't feel the journey much. Confusing: the first Klink fight, a wild Steel with Bind/Gear Grind hit my Tinkatink from 24 HP to 1 with nothing warning me; a whiteout put me in Littleroot. Team: only two Steel types so far and both single-target fragile; Ground moves (Magnitude, Bulldoze) hit Steel super effectively, which felt harsh against Roxanne's team. Overall it's a solid, readable game.
 - **1:48 DewfordTown_Gym**: Score 4. The Brawly fight was a fair test: the Fairy typing on Tinkatink made Draining Kiss the answer to a Fighting gym, and the win felt earned after two losses. Granite Cave wilds hit hard for my L18-20 team, and training blocks ended in faints every few battles, so I had to walk back to the Dewford Center a lot. Steel-only is tight but fun: Galarian Meowth and Bronzor showed up as Steel in the cave, which kept the monotype rule feeling real.
 - **2:29 MauvilleCity_Gym**: Third badge (Dynamo) won with an all-Steel team. Steel resists Electric so Wattson's gym was comfortable, though the gym's electric-barrier puzzle and the many trainers at the entrance made it a long slog with healing trips between. Wally blocking the gym door with a forced battle felt a bit abrupt, but it was short. The story gating (Devon parts, Route 110) was clear enough. Overall fun so far; the Mauville gym gauntlet of double battles drained Meowth-Galar repeatedly.
 - **4:19 PetalburgCity_WallysHouse**: Score 4/5. Fun to run a pure Steel team: Steel typing feels strong through Dewford, Mauville, Lavaridge and Petalburg, and Klang, Tinkatuff and Perrserker carry well. Gym leaders are fine but the gym trainers are very easy; Norman's team was beatable on auto. The team felt good; the Steel-only constraint means catching is the real bottleneck (I ran out of balls and missed a Durant). Routes and gyms are a bit long between heals, and the walk from Lavaridge to Petalburg took several stops.
 - **6:29 FortreeCity_Gym**: 8/10: the Steel monotype gives a real identity, and the Winona fight was a satisfying grind. Building a team of Klinklang, Bisharp, Bronzong, Tinkaton and Perrserker felt powerful against most gyms. What dragged was the level gap: Winona's Swellow, Pelipper and Gligar hit hard, and I lost two Pokémon before the gym fell. Steel's weakness to Water made mid-battle switching a guessing game (Metal Claw did little to Pelipper), and only Electric moves like Klinklang's Discharge answered Water/Flying types.
 - **8:07 MossdeepCity_Gym**: 8/10. The Mossdeep twins were fun: double battles with Steel-types against a psychic-heavy gym felt like a real puzzle, and the Exp. Share keeps the whole team levelling. The Gym trainers (Clifford, Kathleen, Nicholas, Virgil, Nate, Hannah, Sylvia) come one after another and some sit on the path to the leader, so the walk back and forth is long. The team felt strong; the bosses hit hard (Claydol's Earthquake took a Klinklang and a Kingambit to low HP), and Kingambit's confusion self-hits cost a lot. Good pacing overall.
+- **12:00 SootopolisCity_PokemonCenter_1F**: 8/10. Juan's gym was a fun finish: a water-themed troupe with a clear theme, and a steel-heavy team of ours steamrolled it in 15 turns. The Sky Pillar trials and the Aggron/Metagross guardian fights were memorable, and the Steel monotype gives a real identity to the run. Post-game gating is a bit opaque: Victory Road now wants 3 legendaries and 4 leaders re-beaten, and the requirement text is only clear once you read the quest line.
 
 ### steel-average-1-all54 (8 badges, done)
 - **0:28 RustboroCity_Gym**: Stone Badge: Roxanne's Geodude led with a clear type matchup and the gym felt fair; Steel moves hit her Rock team for double damage, so the early Steel route feels viable. Honedge fainting in the gym was a bit harsh for a 2-level-down-ish fight, but the Pokemon Center in Rustboro is close by so the loop is quick. Team is still thin at three Pokemon, and I'd like more steel catches before Norman.
@@ -58,7 +59,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (7)
 
-### steel-average-0-all54 (7 badges, playing)
+### steel-average-0-all54 (8 badges, playing)
 - **1:48 DewfordTown_Gym**: START menu: the trainer's own entry is labelled with the player name "Aaa" (trainer card) in the same list as POKéDEX, POKéMON, BAG, POKéNAV, SAVE, OPTION, so it reads like a system command. Add a small icon per entry (a card, a Poké Ball, a bag) and put the trainer card under its own label. The SELECT hint for QUESTS at the top-left is small and easy to miss. Otherwise the layout is clean and readable.
 - **4:19 PetalburgCity_WallysHouse**: Bag screen (START > BAG): the pocket tabs at the top are small icons with no labels, so you can't tell which pocket you're in without pressing LEFT/RIGHT and reading the title. Also START > POKéMON etc. menu is fine but the menu cursor remembers its last spot in a way that makes DOWN DOWN A open the Pokédex instead of the Bag. Suggest: labelled pocket names in the bag header, and a visible cursor-position hint. Otherwise the bag list with descriptions is clear.
 
@@ -71,15 +72,16 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **2:00 DewfordTown_Gym**: Battle move menu: the move list shows PP and type only in small text, and the type-effectiveness of each move against the foe is not shown, so it is easy to pick a stat move like Hone Claws in a fight. A short effectiveness hint next to each move would help.
 - **8:38 MossdeepCity_Gym**: Battle switch/choice menus in double battles are confusing: after choosing 'switch 3' the game asked what the active Pokémon would do instead of sending the new one in, and 'switch KINGAMBIT' errored saying it was already coming in. A clearer prompt would name the slot and the incoming Pokémon, and a summary of which switch is queued would help. I did not open the summary pages in this session.
 
-## Lost, and asked for help (30)
+## Lost, and asked for help (31)
 
-### steel-average-0-all54 (7 badges, playing)
+### steel-average-0-all54 (8 badges, playing)
 - **0:53 Route104_MrBrineysHouse**: Devon's goods are returned; the quest says to deliver the letter to a sailor who goes to Dewford, but Mr. Briney's boat / sailor isn't visible at Route104_MrBrineysHouse. Where is the boat to Dewford?
 - **2:37 RustboroCity_Gym**: Rustboro Gym leader Roxanne is already beaten (flag set during an auto-played battle) but my trainer card shows only 3 badges, no Stone Badge. How do I get the Stone Badge now?
 - **8:35 Route128**: Seafloor Cavern: after diving in, a submarine (4 tiles wide, labelled rival brendan objects) fills the only passage north; interacting says it is the stolen submarine. How do I get past it?
 - **8:55 SeafloorCavern_Room6**: In Seafloor Cavern (Team Aqua), where do I find Archie or the next story step? Rooms 1, 5 and 6 explored; Room 6 is a water current maze with no visible trainer.
 - **9:41 NewMauville_Entrance**: New Mauville's entrance door (NewMauville_Entrance, north) says 'The door is locked'; the quest says Aggron waits inside NewMauville_Inside for the Sky Pillar trials. How do I open this door?
 - **11:18 NewMauville_Entrance**: New Mauville Entrance door (NewMauville_Entrance 4,1) says 'The door is locked' and the Sky Pillar trial 1 Aggron is inside NewMauville_Inside; how is the door unlocked?
+- **12:00 SootopolisCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokémon faced and 4 gym leaders re-beaten; where are the legends (the 'LEGENDS' entry) and what is the order to reach them?
 
 ### steel-average-1-all54 (8 badges, done)
 - **0:05 Route103**: After getting the starter, the rival (Birch's child) should meet me on Route 103 north of Oldale, but I walked the route and nobody challenged me yet. Where does the rival trigger?
