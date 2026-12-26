@@ -12,7 +12,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 3 | 1.0 | 2.7 | 10.7 |
 | FLANNERY | 3 | 2 | 1.7 | 0.0 | 9.0 |
 | NORMAN | 3 | 2 | 1.7 | 0.3 | 0.0 |
-| WINONA | 3 | 1 | 1.0 | -4.0 | 3.0 |
+| WINONA | 3 | 1 | 2.3 | 0.0 | 7.7 |
+| TATE_AND_LIZA | 1 | 1 | 1.0 | -4.0 | 7.0 |
 
 ## dark-average-0-r3x54
 
@@ -49,6 +50,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: lost** (+0 above; before: 0 wild, 0 trainers, 2 min)
   - THIEVUL:44 LIEPARD:41 THIEVUL:40 HOUNDOOM:38 RATTATA_ALOLA:40 MIGHTYENA:38
   - against DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **WINONA, try 3: won** (+4 above; before: 12 wild, 6 trainers, 25 min)
+  - THIEVUL:48 LIEPARD:43 THIEVUL:42 HOUNDOOM:40 RATTATA_ALOLA:43 MIGHTYENA:41
+  - against DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
 
 ## dark-average-1-r3x54
 
@@ -72,6 +76,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 - **WINONA, try 1: lost** (-1 above; before: 3 wild, 56 trainers, 84 min)
   - LIEPARD:39 MURKROW:41 SABLEYE:38 ZOROARK:42 MIGHTYENA:38 THIEVUL:43
+  - against DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **WINONA, try 2: lost** (+0 above; before: 0 wild, 0 trainers, 8 min)
+  - LIEPARD:40 MURKROW:42 SABLEYE:39 ZOROARK:44 MIGHTYENA:39 THIEVUL:43
+  - against DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **WINONA, try 3: won** (+0 above; before: 1 wild, 1 trainers, 13 min)
+  - LIEPARD:41 MURKROW:42 SABLEYE:40 ZOROARK:44 MIGHTYENA:40 THIEVUL:44
   - against DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
 
 ## dark-average-2-r3x54
@@ -103,3 +113,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-4 above; before: 3 wild, 31 trainers, 60 min)
   - MABOSSTIFF:39 MIGHTYENA:40 THIEVUL:40 MORPEKO_FULL_BELLY:39 SCRAFTY:39 MIGHTYENA:39
   - against DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **TATE_AND_LIZA, try 1: won** (-4 above; before: 7 wild, 33 trainers, 84 min)
+  - MORPEKO_FULL_BELLY:47 MIGHTYENA:48 THIEVUL:47 MIGHTYENA:45 MABOSSTIFF:46 SCRAFTY:47
+  - against CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
