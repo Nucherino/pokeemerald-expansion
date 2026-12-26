@@ -1,0 +1,10 @@
+- [0:06, 0 badges, Route103] Route 103 north of Oldale: the story says meet Prof. Birch's child there, but the boy at (20,12) only says 'My Pokemon is staggeringly tired' and won't battle. Where is the child?
+- [1:27, 2 badges, SlateportCity] Where is Captain Stern to deliver Devon's goods in Slateport? Stern is not at the Shipyard now.
+- [6:05, 6 badges, LilycoveCity] Team Aqua grunts block the corridor inside AquaHideout_1F at (13,11) and (14,11) and talking to them gives only a line, no battle; the sea route to Mossdeep is blocked and the quest log text talks about Mt. Chimney and Magma, which is confusing.
+- [8:30, 7 badges, Route128] Dived on Route 128 to Underwater_SeafloorCavern; the way north is blocked by the stolen submarine hull and the only other exit is back to Route 128. Where is the Seafloor Cavern entrance?
+- [9:30, 8 badges, CaveOfOrigin_1F] Quest log LEGENDS says one legendary rests in the CAVE OF ORIGIN in Sootopolis, but I am on Cave of Origin 1F and B1F and cannot find it; where is it and how do I reach it?
+- [9:40, 8 badges, Route115] Route 115 drought cave: where exactly is the dark patch in the sea to DIVE into (Route115 sea is a 40x80 map, I cannot see the dark patch in look)?
+- [10:01, 8 badges, Route111] Desert Ruins door on Route 111 (29,87) will not open when I walk up to it; the quest log says the ruins are opened by diving on Route 134 (I was in Underwater_SealedChamber). Which legend waits there and how do I get in?
+- [10:10, 8 badges, TerraCave_End] In TerraCave_End I stand at a dead end with no legendary Pokémon visible; the quest log says Legends faced 1 of 6 and I need 3. Where is the next legendary in this cave, and how do I trigger it?
+- [10:41, 8 badges, Route111] Desert Ruins on Route 111 is blocked by a rock mound at its door; the Legends quest says what opens the ruins is under the sea, DIVE on Route 134. Which sealed chamber/item opens it?
+- [10:53, 8 badges, Route111] Desert Ruins door on Route 111 (29,87) is blocked by a big rock mound directly north of me; go says there is no way round. How do I get in to face Regirock?
