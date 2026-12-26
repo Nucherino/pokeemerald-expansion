@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 07:07
+# Agent reports, Dec 26 07:22
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -88,19 +88,26 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:19 MossdeepCity_Gym**: Quest log (START then SELECT, opened from the start menu). It shows "Open 7 / Done 0" even though I have beaten several story steps, and the list only shows five entries with a scrollbar. The Next Step text is clear, but the NEW tags never clear, so it is hard to tell what is new. The change I want: move completed quests into a Done list and clear the NEW tag once read. Also label SELECT QUESTS in the start menu itself, since the hint only appears as a faint line at the top left.
 - **8:33 SootopolisCity_Gym_1F**: The quest log (START > QUESTS > DOWN) for the LEGENDS entry: it should list in plain text which legendaries you must face and where each waits, and the rematch leaders, not just a count. The `state` line 'Legends faced: 0 of 3' is good, but a player in the menu has to hunt for the locations.
 
-## Lost, and asked for help (13)
+## Lost, and asked for help (20)
 
 ### psychic-average-0-r2x54 (8 badges, playing)
 - **6:14 AquaHideout_1F**: Team Aqua grunts in Lilycove Aqua Hideout block the way and say the boss is gone; Wailmer blocks the sea to Mossdeep. What is the next story step after Mt. Pyre summit?
 - **8:46 SeafloorCavern_Room8**: Seafloor Cavern: I have reached many rooms (Room1-9) but cannot find where Archie / Team Aqua's leader is; the next step only says DIVE to the Seafloor Cavern. Which room or route leads to Archie?
 - **9:28 CaveOfOrigin_B1F**: Cave of Origin in Sootopolis: the Legends quest says one legendary rests there, but on CaveOfOrigin_1F and B1F I see no legendary and no stairs down; where is it?
 - **9:35 Route134**: Route 134: where exactly is the dark patch to DIVE into that opens the sealed ruins (Desert Ruins on Route 111 is blocked by a big rock)?
+- **10:32 Route111**: Route 111 Desert Ruins door directly north of the mound's base does not open: moving UP from (29,88) is blocked, and the Desert Ruins Regi legend waits inside.
+- **10:33 Route134**: Route 134: quest says DIVE on Route 134 opens the sealed ruins, but I cannot see where the dive spot is on the sea; no dark patch visible on the water near Slateport side.
+- **10:37 Route134**: Route 134 sea: where exactly is the dark patch to DIVE into to open the Desert Ruins on Route 111?
 
 ### psychic-average-1-r2x54 (8 badges, playing)
 - **0:41 Route116**: Team Aqua thief fled east on Route 116; the road to Verdanturf (exit down) says there is no way yet. Where does the story go next?
 - **7:55 SootopolisCity_PokemonCenter_1F**: After the Route 128 rain event, how do I reach Wallace in the Cave of Origin from Sootopolis City? The quest says DIVE on Route 126 into Sootopolis, but the Sootopolis map is underwater and I can't path to Wallace.
 - **7:56 SootopolisCity**: In Sootopolis City, after healing, the quest says find Wallace in the Cave of Origin, but no path exists from town. Which person or spot triggers the next story step?
 - **8:50 CaveOfOrigin_1F**: Quest log LEGENDS says one legendary rests in the CAVE OF ORIGIN in Sootopolis, but I walked the 1F and B1F and saw no legendary Pokemon; where exactly is it and what unlocks it?
+- **9:12 Route115**: Weather Institute scientist says a drought was recorded on Route 115 and to look for a cave mouth near it to find a cave that only storms reveal; I cannot see the cave mouth on Route 115.
+- **9:28 Route111**: Desert Ruins door on Route 111 (29,87) cannot be walked into; the tile north of me is blocked. Unclear how to enter the Desert Ruins for Regirock.
+- **9:28 Route134**: Route 134 sea: where exactly is the dark patch to DIVE into (which opens the Desert Ruins)? The map shows only plain water; I cannot see the dark patch.
+- **9:43 Route105**: Route 105 Island Cave door at the rock north of the sandbar (9,20) can't be entered; steps say something blocks it. Regice is inside.
 
 ### psychic-average-2-r2x54 (8 badges, playing)
 - **1:39 SlateportCity_OceanicMuseum_1F**: Dock asked me to take Devon Goods to Captain Stern, who he said was at the Oceanic Museum, but Stern is not on the museum floors I checked (1F and 2F); I need to find where Stern is.

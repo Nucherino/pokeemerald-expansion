@@ -1,3 +1,7 @@
 - [0:41, 1 badges, Route116] Team Aqua thief fled east on Route 116; the road to Verdanturf (exit down) says there is no way yet. Where does the story go next?
 - [7:55, 7 badges, SootopolisCity_PokemonCenter_1F] After the Route 128 rain event, how do I reach Wallace in the Cave of Origin from Sootopolis City? The quest says DIVE on Route 126 into Sootopolis, but the Sootopolis map is underwater and I can't path to Wallace.
 - [7:56, 7 badges, SootopolisCity] In Sootopolis City, after healing, the quest says find Wallace in the Cave of Origin, but no path exists from town. Which person or spot triggers the next story step?
+- [8:50, 8 badges, CaveOfOrigin_1F] Quest log LEGENDS says one legendary rests in the CAVE OF ORIGIN in Sootopolis, but I walked the 1F and B1F and saw no legendary Pokemon; where exactly is it and what unlocks it?
+- [9:12, 8 badges, Route115] Weather Institute scientist says a drought was recorded on Route 115 and to look for a cave mouth near it to find a cave that only storms reveal; I cannot see the cave mouth on Route 115.
+- [9:28, 8 badges, Route111] Desert Ruins door on Route 111 (29,87) cannot be walked into; the tile north of me is blocked. Unclear how to enter the Desert Ruins for Regirock.
+- [9:28, 8 badges, Route134] Route 134 sea: where exactly is the dark patch to DIVE into (which opens the Desert Ruins)? The map shows only plain water; I cannot see the dark patch.

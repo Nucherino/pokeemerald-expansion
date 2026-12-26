@@ -15,6 +15,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 3 | 1.0 | -0.7 | 11.0 |
 | TATE_AND_LIZA | 3 | 0 | 2.7 | 5.0 | 5.3 |
 | JUAN | 3 | 3 | 1.0 | 1.7 | 16.0 |
+| FLANNERY rematch | 1 | 1 | 1.0 | 7.0 | 3.0 |
+| WINONA rematch | 2 | 2 | 1.0 | 7.5 | 1.5 |
+| TATE_AND_LIZA rematch | 2 | 2 | 1.0 | 8.0 | 0.0 |
+| JUAN rematch | 2 | 1 | 1.5 | 10.0 | 0.0 |
+| NORMAN rematch | 1 | 0 | 2.0 | 11.0 | 0.0 |
 
 ## psychic-average-0-r2x54
 
@@ -48,6 +53,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+2 above; before: 7 wild, 23 trainers, 71 min)
   - ESPEON:53 ALAKAZAM:54 HYPNO:52 MEDICHAM:50 GOTHITELLE:52 GRUMPIG:60
   - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **FLANNERY rematch, try 1: won** (+7 above; before: 3 wild, 8 trainers, 36 min)
+  - ALAKAZAM:59 ESPEON:56 HYPNO:57 MEDICHAM:53 GOTHITELLE:56 GRUMPIG:65
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WINONA rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - ALAKAZAM:59 ESPEON:57 HYPNO:57 MEDICHAM:54 GOTHITELLE:57 GRUMPIG:65
+  - against JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **TATE_AND_LIZA rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 2 min)
+  - ALAKAZAM:59 ESPEON:57 HYPNO:57 MEDICHAM:55 GOTHITELLE:57 GRUMPIG:66
+  - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **JUAN rematch, try 1: lost** (+9 above; before: 0 wild, 0 trainers, 1 min)
+  - ALAKAZAM:59 ESPEON:57 HYPNO:58 MEDICHAM:56 GOTHITELLE:57 GRUMPIG:67
+  - against CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **JUAN rematch, try 2: won** (+10 above; before: 0 wild, 0 trainers, 4 min)
+  - GRUMPIG:68 ESPEON:58 HYPNO:59 MEDICHAM:57 GOTHITELLE:58 ALAKAZAM:60
+  - against CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
 
 ## psychic-average-1-r2x54
 
@@ -120,3 +140,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+1 above; before: 12 wild, 29 trainers, 69 min)
   - GARDEVOIR:52 GRUMPIG:55 MIME_JR:52 SLOWPOKE_GALAR:50 REUNICLUS:54 GRUMPIG:59
   - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **WINONA rematch, try 1: won** (+8 above; before: 3 wild, 17 trainers, 48 min)
+  - GARDEVOIR:57 REUNICLUS:60 MIME_JR:59 SLOWPOKE_GALAR:57 GRUMPIG:66 GRUMPIG:62
+  - against JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **TATE_AND_LIZA rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 4 min)
+  - GARDEVOIR:57 REUNICLUS:60 MIME_JR:59 SLOWPOKE_GALAR:57 GRUMPIG:66 GRUMPIG:62
+  - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **JUAN rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 1 min)
+  - GARDEVOIR:57 REUNICLUS:60 MIME_JR:59 SLOWPOKE_GALAR:58 GRUMPIG:68 GRUMPIG:63
+  - against CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **NORMAN rematch, try 1: lost** (+10 above; before: 0 wild, 0 trainers, 1 min)
+  - GARDEVOIR:58 REUNICLUS:61 MIME_JR:60 SLOWPOKE_GALAR:59 GRUMPIG:68 GRUMPIG:65
+  - against DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **NORMAN rematch, try 2: won** (+11 above; before: 0 wild, 0 trainers, 1 min)
+  - GRUMPIG:69 REUNICLUS:61 MIME_JR:61 SLOWPOKE_GALAR:59 GARDEVOIR:58 GRUMPIG:65
+  - against DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
