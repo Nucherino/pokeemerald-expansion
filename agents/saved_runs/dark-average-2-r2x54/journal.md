@@ -20,3 +20,15 @@
 - [1:46, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:46, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SCRAGGY:22 THIEVUL:20 LIEPARD:20 PURRLOIN:18.
 - [1:46, 2 badges, DewfordTown_Gym] [1:45, 2 badges, DewfordTown_Gym] Won KNUCKLE BADGE from Brawly with auto (Scraggy L22 lead, Thievul L20, Liepard L20, Purrloin L18). Got TM44 Bulk Up. Next: Mauville/Norman Petalburg? Check state Next.
+- [1:51, 2 badges, GraniteCave_1F] Took over at GraniteCave_1F. Badges 2 (Knuckle). Team: Scraggy L22, Thievul L21, Liepard L21, Purrloin L19. Next: deliver Mr. Stone's letter to Steven deep in Granite Cave.
+- [1:59, 2 badges, SlateportCity_OceanicMuseum_2F] Delivered Devon Goods to Stern (Oceanic Museum 2F). Got Knock Off TM42 from Steven earlier. Next: Wattson gym in Mauville (Route 110). Team Scraggy L23, Thievul L22, Liepard L21, Purrloin L19.
+- [2:06, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: MACHOP:19 MAKUHITA:19 LUCARIO:21. Party: SCRAGGY:24 THIEVUL:23 LIEPARD:22 LIEPARD:20.
+- [2:06, 2 badges, SlateportCity_PokemonCenter_1F] Lost to MAY_ROUTE_110 rival (Machop L19, Makuhita L19, Lucario L21) with auto. Team Scraggy L24, Thievul L23, Liepard L22, Liepard L20. Fighting-type foes hurt the all-Dark team. Plan: train on Route 110 / catch any Dark types (Poochyena, Murkrow, Sneasel) and retry May.
+- [2:09, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: MACHOP:19 MAKUHITA:19 LUCARIO:21. Party: SCRAGGY:24 THIEVUL:23 LIEPARD:22 LIEPARD:21.
+- [2:17, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: MACHOP:19 MAKUHITA:19 LUCARIO:21. Party: THIEVUL:24 SCRAGGY:25 LIEPARD:23 LIEPARD:22.
+- [2:18, 2 badges, SlateportCity_PokemonCenter_1F] Lost to MAY rival on Route 110 (Machop L19 Rock Slide/Facade one-shot Thievul L24 and Liepard L23; Lucario Aura Sphere). Dark moves are 0.5x vs Fighting in this game, Fighting hits Dark team 2x. Plan: catch wild Murkrow (Dark/Flying resists Fighting) on Route 110, train, then retry May.
+- [2:18, 2 badges, Route110] (auto) Caught: STUNKY:21. Party: THIEVUL:25 SCRAGGY:25 LIEPARD:24 LIEPARD:22 STUNKY:21.
+- [2:24, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: MACHOP:19 MAKUHITA:19 LUCARIO:21. Party: THIEVUL:25 SCRAGGY:25 LIEPARD:24 LIEPARD:23 STUNKY:21.
+- [2:24, 2 badges, SlateportCity_PokemonCenter_1F] [2:24, 2 badges, SlateportCity_PokemonCenter_1F] Lost 2nd time to MAY on Route 110 (Makuhita L19 Brick Break 2x, Lucario L21 Aura Sphere). All-Dark team weak to Fighting. Team: Thievul L25, Scraggy L25, Liepard L24, Liepard L23, Stunky L21. Plan: train on Route 110/Route 116 and catch Dark/Flying (Murkrow) or Dark/Ghost (Sableye, immune to Fighting) before the rematch. Mauville Gym (Wattson, Electric) is fine for Dark.
+- [2:27, 2 badges, Route110] (auto) Caught: POOCHYENA:17. Party: SCRAGGY:25 THIEVUL:25 LIEPARD:25 LIEPARD:23 STUNKY:22 POOCHYENA:17.
+- [2:30, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: MACHOP:19 MAKUHITA:19 LUCARIO:21. Party: SCRAGGY:26 THIEVUL:25 LIEPARD:25 LIEPARD:23 STUNKY:22 POOCHYENA:17.
