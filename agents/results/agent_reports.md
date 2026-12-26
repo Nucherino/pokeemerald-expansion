@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 01:25
+# Agent reports, Dec 26 01:26
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -78,7 +78,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:19 PetalburgCity_WallysHouse**: Correction to my last ui report: "Aaa" in the START menu is the player's name (the Trainer Card entry), so that label is fine. The real issue is small: the menu has no icons and the SELECT QUESTS hint is a separate box that is easy to miss. Only the unlabeled quest hint needs a clearer place.
 - **6:25 FortreeCity_Gym**: Party screen (START > POKéMON): the cards are clear, but the main-menu entry "Aaa" (the Trainer Card) is named after the player's name, so it is not obvious what it opens. Also the Pokémon cards show no held item or status icons at a glance, and the prompt "Choose a POKéMON." appears even when you only want to look. Change: label the entry "TRAINER" (or "CARD") and show an item/status icon on each card.
 
-## Lost, and asked for help (22)
+## Lost, and asked for help (23)
 
 ### ice-average-0-all54 (8 badges, playing)
 - **0:49 Route104_MrBrineysHouse**: Quest log says the next gym is BRAWLY in Dewford Town, but the road there says it needs a field move; Mr. Briney's house on Route 104 is empty. How does the story get me to Dewford at this point?
@@ -98,6 +98,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **11:02 SootopolisCity_PokemonCenter_1F**: Victory Road requires facing 3 legendary Pokemon and rematching 4 gym leaders; the quest log says 'Legends faced 0 of 3' and lists 9 leaders to face, but does not say which legendaries or where they are. Which legends must be faced and where are they?
 - **11:09 SootopolisCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokemon faced and 4 gym leaders beaten again; the quest log says Legends faced 0 of 3 but the entry LEGENDS is unclear about where they are. Which legendaries and where?
 - **11:29 MauvilleCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokémon faced. I am in Marine Cave End (Kyogre's cave?) and see no legendary there; what triggers the Kyogre/Groudon encounter and where is it?
+- **13:09 VictoryRoad_B1F**: Victory Road B1F: the way to the Pokemon League is blocked by a pushable boulder at (21,25) next to a corridor at x=22; pushing it east would block that corridor, and a breakable rock sits at (21,26). Which route leads to the League?
 
 ### ice-average-2-all54 (8 badges, playing)
 - **0:06 OldaleTown**: The quest says to meet Prof. Birch's child on Route 103 north of Oldale, but I walked Route 103 and found no rival, only a boy who is too tired to battle and wild Cubchoo and Snover.
