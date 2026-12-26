@@ -77,3 +77,10 @@
 - [8:18, 8 badges, SootopolisCity_PokemonCenter_1F] [8:20, 8 badges, SootopolisCity PC] Juan beaten (Rain Badge, Hydro Pump TM95). Party healed. Victory Road now needs 3 legendaries faced + 4 Gym Leader rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan). Next: check LEGENDS quest log entry and proceed.
 - [8:24, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ARTICUNO:50. Party: AVALUGG:55 ABOMASNOW:53 BEARTIC:57 WALREIN:58 JYNX:53 GLACEON:56.
 - [8:24, 8 badges, CaveOfOrigin_B1F] [8:30, 8 badges, Sootopolis] Juan beaten (Rain badge). Caught ARTICUNO L50 via Master Ball in CaveOfOrigin_B1F (legend 1 of 3; sent to PC box1, party full). Next: Regice in ISLAND CAVE Route 105 (ICE, our type) for legend 2; third from Desert Ruins R111 / Ancient Tomb R120 or Weather Institute storm caves.
+- [9:34, 8 badges, Route105] (auto) Caught: LAPRAS:56. Party: JYNX:55 ABOMASNOW:54 BEARTIC:58 WALREIN:60 GLACEON:58 AVALUGG:56.
+- [10:19, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: AVALUGG:59 ABOMASNOW:58 BEARTIC:62 WALREIN:63 JYNX:56 GLACEON:61. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [10:23, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [10:24, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: AVALUGG:59 ABOMASNOW:58 BEARTIC:62 WALREIN:64 JYNX:57 GLACEON:62. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:27, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:29, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: AVALUGG:59 ABOMASNOW:59 BEARTIC:63 WALREIN:64 JYNX:57 GLACEON:63. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:32, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
