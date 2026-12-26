@@ -20,12 +20,13 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN rematch | 3 | 3 | 1.0 | 10.3 | 0.0 |
 | ROXANNE rematch | 2 | 2 | 1.0 | 11.0 | 0.5 |
 | BRAWLY rematch | 2 | 2 | 1.0 | 11.0 | 0.0 |
-| SIDNEY | 2 | 1 | 2.0 | 15.0 | 19.0 |
+| SIDNEY | 2 | 1 | 4.0 | 15.5 | 15.5 |
+| PHOEBE | 2 | 1 | 2.0 | 15.5 | 0.0 |
+| GLACIA | 2 | 2 | 1.5 | 9.5 | 0.0 |
+| DRAKE | 2 | 1 | 1.5 | 10.5 | 0.0 |
+| WALLACE | 2 | 2 | 1.0 | 9.5 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 13.0 | 0.0 |
-| PHOEBE | 1 | 0 | 2.0 | 15.0 | 0.0 |
-| GLACIA | 1 | 1 | 1.0 | 9.0 | 0.0 |
-| DRAKE | 1 | 1 | 1.0 | 10.0 | 0.0 |
-| WALLACE | 1 | 1 | 1.0 | 9.0 | 0.0 |
+| TATE_AND_LIZA rematch | 1 | 0 | 2.0 | 14.0 | 2.0 |
 
 ## psychic-average-0-all54
 
@@ -80,6 +81,36 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **SIDNEY, try 3: lost** (+14 above; before: 0 wild, 0 trainers, 2 min)
   - LATIAS:61 HYPNO:69 ALAKAZAM:70 GRUMPIG:77 DELPHOX:64 ESPEON:67
   - against MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63
+- **SIDNEY, try 4: lost** (+14 above; before: 0 wild, 0 trainers, 0 min)
+  - ALAKAZAM:70 HYPNO:70 LATIAS:61 GRUMPIG:77 DELPHOX:64 ESPEON:67
+  - against MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63
+- **SIDNEY, try 5: won** (+14 above; before: 0 wild, 0 trainers, 1 min)
+  - ALAKAZAM:71 HYPNO:70 LATIAS:61 GRUMPIG:77 DELPHOX:64 ESPEON:68
+  - against MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63
+- **PHOEBE, try 1: won** (+14 above; before: 0 wild, 0 trainers, 3 min)
+  - ALAKAZAM:71 HYPNO:71 LATIAS:62 GRUMPIG:78 DELPHOX:65 ESPEON:68
+  - against DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE_MEGA:64
+- **GLACIA, try 1: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - ALAKAZAM:71 HYPNO:71 LATIAS:62 GRUMPIG:78 DELPHOX:65 ESPEON:68
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 1: lost** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - ALAKAZAM:72 HYPNO:72 LATIAS:63 GRUMPIG:79 DELPHOX:66 ESPEON:69
+  - against SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69
+- **SIDNEY, try 6: won** (+16 above; before: 0 wild, 0 trainers, 0 min)
+  - ALAKAZAM:73 HYPNO:72 LATIAS:63 GRUMPIG:79 DELPHOX:66 ESPEON:69
+  - against MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63
+- **PHOEBE, try 2: won** (+16 above; before: 0 wild, 0 trainers, 2 min)
+  - ALAKAZAM:74 HYPNO:73 LATIAS:64 GRUMPIG:80 DELPHOX:67 ESPEON:70
+  - against DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE_MEGA:64
+- **GLACIA, try 2: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - ALAKAZAM:74 HYPNO:73 LATIAS:64 GRUMPIG:80 DELPHOX:67 ESPEON:70
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 2: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - ALAKAZAM:74 HYPNO:74 LATIAS:65 GRUMPIG:80 DELPHOX:68 ESPEON:71
+  - against SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69
+- **WALLACE, try 1: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - ALAKAZAM:75 HYPNO:74 LATIAS:65 GRUMPIG:81 DELPHOX:68 ESPEON:71
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71
 
 ## psychic-average-1-all54
 
@@ -125,6 +156,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA rematch, try 1: won** (+13 above; before: 0 wild, 0 trainers, 5 min)
   - GARDEVOIR:63 HYPNO:62 GRUMPIG:71 HATTERENE:60 VELUZA:64 ALAKAZAM:61
   - against JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **TATE_AND_LIZA rematch, try 1: lost** (+14 above; before: 2 wild, 0 trainers, 7 min)
+  - GARDEVOIR:63 HYPNO:62 GRUMPIG:72 HATTERENE:60 VELUZA:65 ALAKAZAM:61
+  - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **TATE_AND_LIZA rematch, try 2: won** (+14 above; before: 0 wild, 0 trainers, 2 min)
+  - VELUZA:65 HYPNO:62 GRUMPIG:72 HATTERENE:61 GARDEVOIR:63 ALAKAZAM:61
+  - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
 
 ## psychic-average-2-all54
 
