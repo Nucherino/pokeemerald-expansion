@@ -1,6 +1,6 @@
 # The moves the players used (r3x54)
 
-6308 uses of 265 moves in 51 games, counted from the battle text the players were shown. Made by `agents/players/moves.py`.
+6371 uses of 265 moves in 51 games, counted from the battle text the players were shown. Made by `agents/players/moves.py`.
 
 | move | uses | games |
 |---|---|---|
@@ -11,40 +11,40 @@
 | Play Rough | 148 | 10 |
 | Crunch | 148 | 23 |
 | Rock Tomb | 145 | 25 |
-| Water Pulse | 132 | 16 |
-| Rock Slide | 128 | 16 |
+| Rock Slide | 134 | 16 |
+| Water Pulse | 133 | 16 |
 | Psybeam | 114 | 11 |
 | Air Slash | 113 | 11 |
 | Ice Beam | 108 | 10 |
 | Night Slash | 107 | 9 |
 | Aerial Ace | 105 | 13 |
+| Power Gem | 104 | 8 |
 | Psychic | 96 | 13 |
-| Power Gem | 81 | 8 |
 | Knock Off | 81 | 12 |
+| Take Down | 75 | 12 |
 | Dragon Pulse | 69 | 5 |
-| Take Down | 68 | 12 |
 | Foul Play | 68 | 7 |
 | Thunderbolt | 68 | 5 |
 | Acid | 67 | 3 |
-| Mud Shot | 64 | 9 |
+| Mud Shot | 65 | 9 |
 | Brick Break | 63 | 11 |
+| Hydro Pump | 62 | 9 |
 | Zen Headbutt | 62 | 6 |
 | Energy Ball | 61 | 5 |
 | Extrasensory | 60 | 12 |
 | Tackle | 59 | 22 |
 | Spark | 59 | 7 |
-| Hydro Pump | 57 | 9 |
+| Discharge | 56 | 7 |
 | Slash | 55 | 13 |
-| Discharge | 53 | 7 |
-| Ice Fang | 53 | 8 |
+| Ice Fang | 55 | 8 |
 | Pound | 53 | 8 |
 | Water Gun | 49 | 11 |
 | Sucker Punch | 49 | 12 |
 | Brave Bird | 49 | 10 |
 | Flamethrower | 49 | 7 |
+| Aqua Tail | 46 | 7 |
 | Razor Leaf | 46 | 6 |
 | Venoshock | 45 | 5 |
-| Aqua Tail | 45 | 7 |
 | Bug Buzz | 44 | 6 |
 | Ember | 44 | 7 |
 | Shadow Sneak | 43 | 4 |
@@ -71,12 +71,12 @@
 | Facade | 30 | 4 |
 | Poison Jab | 30 | 4 |
 | Drain Punch | 30 | 5 |
+| Double-Edge | 29 | 10 |
 | Acrobatics | 28 | 6 |
 | Seed Bomb | 28 | 7 |
 | Icy Wind | 28 | 3 |
 | Giga Drain | 27 | 6 |
 | Scratch | 27 | 12 |
-| Double-Edge | 26 | 10 |
 | Slam | 26 | 6 |
 | Flame Charge | 26 | 4 |
 | Bug Bite | 25 | 5 |
@@ -90,6 +90,7 @@
 | Swift | 22 | 5 |
 | Dazzling Gleam | 22 | 5 |
 | Night Shade | 22 | 3 |
+| Thunder | 21 | 3 |
 | Astonish | 21 | 4 |
 | Draining Kiss | 21 | 5 |
 | Stone Edge | 21 | 7 |
@@ -125,6 +126,7 @@
 | Shadow Punch | 13 | 2 |
 | Brine | 13 | 2 |
 | Double Kick | 13 | 2 |
+| Muddy Water | 13 | 2 |
 | Outrage | 12 | 4 |
 | Boomburst | 12 | 3 |
 | Wild Charge | 12 | 2 |
@@ -132,8 +134,6 @@
 | Will-O-Wisp | 12 | 3 |
 | Solar Beam | 12 | 2 |
 | Powder Snow | 12 | 3 |
-| Muddy Water | 12 | 2 |
-| Thunder | 11 | 3 |
 | Force Palm | 11 | 4 |
 | Flying Press | 11 | 3 |
 | Sand Tomb | 11 | 3 |

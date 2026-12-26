@@ -343,17 +343,17 @@ Per type: each species with the number of trainer battles it stood in the party 
 | species | trainer battles | final teams |
 |---|---|---|
 | POLIWHIRL | 570 | 1 |
-| PELIPPER | 524 | 3 |
-| GOLDUCK | 487 | 3 |
+| PELIPPER | 545 | 3 |
+| GOLDUCK | 508 | 3 |
+| AZUMARILL | 274 | 2 |
 | PSYDUCK | 254 | 0 |
-| AZUMARILL | 253 | 2 |
 | GASTRODON_WEST | 211 | 1 |
 | SWAMPERT | 181 | 1 |
 | FERALIGATR | 171 | 1 |
 | FLOATZEL | 170 | 1 |
-| BLASTOISE | 139 | 1 |
+| BLASTOISE | 160 | 1 |
+| SEISMITOAD | 144 | 1 |
 | DREDNAW | 123 | 0 |
-| SEISMITOAD | 123 | 1 |
 | POLIWAG | 112 | 0 |
 | WARTORTLE | 97 | 0 |
 | MARSHTOMP | 95 | 0 |
