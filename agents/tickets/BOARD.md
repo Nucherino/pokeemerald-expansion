@@ -2,12 +2,11 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Open (11)
+## Open (10)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [TLS-029](TLS-029-catch-throws-at-full-hp-or-not-at-all-af.md) | tools | `catch` throws at full HP, or not at all after a knock-out, without saying why it did not weaken | 8 | normal |  |
-| [TLS-030](TLS-030-a-ball-is-used-after-the-wild-pokemon-ha.md) | tools | A Ball is used after the wild Pokemon has fainted ('Aaa used the Ultra Ball') | 4 | normal |  |
 | [TLS-028](TLS-028-go-heal-loops-when-you-stand-on-a-cave-s.md) | tools | go/heal loops when you stand on a cave's exit door tile (Shoal Cave) | 3 | normal |  |
 | [TLS-031](TLS-031-buy-answers-bought-0-tmxx-for-0-when-you.md) | tools | `buy` answers 'Bought 0 TMxx for 0' when you already own the TM | 3 | small |  |
 | [TLS-032](TLS-032-state-gives-only-the-number-of-badges-so.md) | tools | `state` gives only the number of Badges, so new sessions think one is missing | 2 | small |  |
@@ -18,7 +17,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-034](TLS-034-go-to-may-sailed-to-may-s-house-instead.md) | tools | `go(to="MAY")` sailed to May's house instead of the rival who had just beaten the player | 1 | small |  |
 | [TLS-035](TLS-035-a-drawn-boss-fight-is-not-counted-as-a-l.md) | tools | A drawn boss fight is not counted as a loss in the run's books | 1 | small |  |
 
-## Done (64)
+## Done (65)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -34,6 +33,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-027](archive/TLS-027-battle-auto-does-not-say-who-fainted-so.md) | tools | `battle` auto does not say who fainted, so a won fight reads as a display bug | 5 | small |  |
 | [UI-008](archive/UI-008-coloured-boxes-behind-the-pok-mon-in-the.md) | ui | Coloured boxes behind the Pokémon in the credits | 5 | small |  |
 | [TLS-018](archive/TLS-018-switching-in-a-double-battle-can-loop-on.md) | tools | Switching in a double battle can loop on the party screen | 4 | normal |  |
+| [TLS-030](archive/TLS-030-a-ball-is-used-after-the-wild-pokemon-ha.md) | tools | A Ball is used after the wild Pokemon has fainted ('Aaa used the Ultra Ball') | 4 | normal |  |
 | [TXT-003](archive/TXT-003-norman-before-four-badges-does-not-say-t.md) | text | Norman before four Badges does not say to come back with four | 4 | small | **yes** |
 | [UI-012](archive/UI-012-quest-log-new-stays-on-every-row-until-e.md) | ui | Quest log: NEW stays on every row until each one is selected | 4 | small | **yes** |
 | [TLS-010](archive/TLS-010-go-loops-at-the-mt-chimney-cable-car-sta.md) | tools | go loops at the Mt. Chimney cable car station | 3 | normal |  |

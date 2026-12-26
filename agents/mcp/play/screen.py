@@ -56,8 +56,12 @@ class ReadsScreen:
 
     def new_text(self) -> str | None:
         # (the evolution scene writes in both, in and out of a battle: its "replace a move?" went by unread, Dec 22)
-        both = "Evolution" in self.screen()
-        for name in ("gStringVar4", "gDisplayedStringBattle") if both else ("gDisplayedStringBattle",) if self.in_battle() else ("gStringVar4",):
+        battle, both = self.in_battle(), "Evolution" in self.screen()
+        if battle and not both:
+            # What a battle leaves in the field's buffer shows in no field box: a Ball picked in the bag writes "Aaa used
+            # the Ultra Ball." there, and read after a knock-out it was a Ball thrown at a fainted Pokémon (TLS-030).
+            self.said["gStringVar4"] = self.e.read(self.at["gStringVar4"], TEXT_BYTES).split(b"\xff")[0]
+        for name in ("gStringVar4", "gDisplayedStringBattle") if both else ("gDisplayedStringBattle",) if battle else ("gStringVar4",):
             raw = self.e.read(self.at[name], TEXT_BYTES).split(b"\xff")[0]
             if raw and raw != self.said[name]:
                 self.said[name] = raw

@@ -179,8 +179,18 @@ def check_bag(save: Path) -> None:
     reply = tools["battle"](name=run, action="ball MASTER_BALL")
     assert "move" in reply and "Nothing was used" not in reply, reply
     call("catch", ": caught. Balls: 0 thrown, left 3 POKE_BALL.")
+    # A Ball that fails, then a knock-out: the bag's own "used the ... Ball" was told after the faint (TLS-030).
+    meet_wild(tools, g, run)
+    uncatchable(g, 45)
+    call("catch", "Balls: 1 thrown, left 2 POKE_BALL.", balls=1)
+    foe = g.at["gBattleMons"] + g.battle_mon_size
+    g.e.write(foe + g.bm_hp, struct.pack("<H", 1))
+    g.e.write(foe + g.bm_level, bytes([2]))  # little experience: no level up, no new move to answer
+    attack = next(i for i, (move, pp) in enumerate(g.battler(0)["moves"], 1) if pp and g.damage(move))
+    reply = tools["battle"](name=run, action=f"fight {attack}")
+    assert "fainted" in reply and "Ball" not in reply and not g.in_battle(), reply
     call("stop", "Stopped")
-    print("ok: use_item, fly, battle with three moves, catch")
+    print("ok: use_item, fly, battle with three moves, catch, no Ball told after a knock-out")
 
 
 def check_faint() -> None:
