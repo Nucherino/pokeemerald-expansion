@@ -83,3 +83,10 @@
 - [6:53, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DUSCLOPS:46 GENGAR:46 NOCTOWL:42 BANETTE:46 BANETTE:45 BANETTE:48.
 - [6:53, 6 badges, FortreeCity_Gym] [6:50, 6 badges, FortreeCity_Gym] Won FEATHER BADGE from Winona (auto; Dusclops, Noctowl, Banette fainted but won). Got TM92 Brave Bird. Next: Mossdeep/Sootopolis route; heal first.
 - [7:13, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:49, 6 badges, LavaridgeTown_PokemonCenter_1F] [7:20, 6 badges, MagmaHideout_4F] Beat Maxie at Magma Hideout (auto). Groudon fled. Next: Mossdeep/Sootopolis route; heal, then go to Mossdeep (cable car at Mt Chimney / Jagged Pass per Next).
+- [8:23, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: BANETTE:51 GENGAR:49 NOCTOWL:47 BANETTE:50 BANETTE:52 DUSCLOPS:51. Theirs: CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52.
+- [8:25, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [8:25, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: BANETTE:53 GENGAR:51 NOCTOWL:48 BANETTE:51 BANETTE:53 DUSCLOPS:52.
+- [8:26, 7 badges, MossdeepCity_Gym] [Mossdeep] Badge 7 (Mind) won from Tate & Liza at L50-53 team (Banette x3, Gengar, Noctowl, Dusclops). Got TM45 Calm Mind. Banette learned Phantom Force. Next per Morty: Granite Cave (Route 106) guardian Mimikyu, beat or catch it and bring back what it guards (Steven's trial). Then Sootopolis/Victory Road route. Healed at Mossdeep PC.
+- [8:29, 7 badges, GraniteCave_1F] (auto) Caught: MIMIKYU_DISGUISED:51. Party: BANETTE:53 GENGAR:51 NOCTOWL:48 BANETTE:52 BANETTE:53 DUSCLOPS:52.
+- [8:29, 7 badges, GraniteCave_1F] [Granite Cave] Trial 1 of 3 passed: beat/caught Mimikyu (Ghost/Fairy, now Ghost-type team member in PC BOX1). Got Spooky Plate and a MASTER BALL. Party full so Mimikyu is in PC: consider swapping for Dusclops at a Pokémon Center. Next: Team Magma raid on Mossdeep Space Center, Steven upstairs; join him against Maxie.

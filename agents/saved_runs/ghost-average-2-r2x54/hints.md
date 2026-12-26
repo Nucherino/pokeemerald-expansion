@@ -1,2 +1,3 @@
 - [0:07, 0 badges, OldaleTown] Next says meet Prof. Birch's child on Route 103 north of Oldale, but I walked all of Route 103 and found only trainers and no rival. Where does the rival appear?
 - [7:00, 6 badges, LilycoveCity] Team Aqua hideout cove in LilycoveCity: where do I Surf from to reach the cove cave; the sea route east (Route 124) is blocked by a Team Aqua Wailmer and I cannot find a water tile to surf from.
+- [8:12, 7 badges, SeafloorCavern_Room1] In Seafloor Cavern (Mossdeep, underwater), where do I find Archie and Kyogre; the paths are water currents and breakable rocks with no Rock Smash.

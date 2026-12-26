@@ -70,3 +70,14 @@
 - [7:34, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [7:34, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: HOUNDSTONE:53 BANETTE:50 NOCTOWL:46 DUSCLOPS:50 DUSCLOPS:52 TREVENANT:44.
 - [7:36, 7 badges, MossdeepCity_PokemonCenter_1F] [7:35, 7 badges (Mind), MossdeepCity_Gym] Beat Tate and Liza (Mind Badge), got TM45 Calm Mind. Next: Team Magma raid at Mossdeep Space Center, Steven upstairs, then Maxie. Party: Houndstone L52, Banette L50, Noctowl L46, Dusclops L49, Dusclops L51, Trevenant L44. Gym fight: Houndstone dropped to 1 HP, switch-out worked.
+- [7:45, 7 badges, MossdeepCity_StevensHouse] [7:46, 7 badges, MossdeepCity_StevensHouse] Team Magma raid at Space Center done (Maxie retreated, fuel given up). Got HM08 Dive from Steven. Team healed. Next: Sootopolis Gym (Wallace, badge 8) via Surf routes. Party: Houndstone L54, Banette L50, Noctowl L46, Dusclops L50, Dusclops L53, Trevenant L44. Ghost mono.
+- [8:03, 7 badges, SeafloorCavern_Room2] (auto) Caught: LAMPENT:49. Party: HOUNDSTONE:55 BANETTE:51 NOCTOWL:47 DUSCLOPS:51 DUSCLOPS:54 TREVENANT:46.
+- [8:06, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:09, 7 badges, SeafloorCavern_Room5] (auto) Boulders in SeafloorCavern_Room5 were in the way and the tool took them off the map (the pushes are not played).
+- [8:12, 7 badges, SeafloorCavern_Room1] (auto) Caught: COFAGRIGUS:49. Party: HOUNDSTONE:56 BANETTE:52 NOCTOWL:48 DUSCLOPS:52 DUSCLOPS:54 TREVENANT:46.
+- [8:20, 7 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to SHELLY_SEAFLOOR_CAVERN: MUK:43 GOLBAT:43 MIGHTYENA:43 WHISCASH:43 SHARPEDO:44. Party: HOUNDSTONE:56 BANETTE:52 NOCTOWL:48 DUSCLOPS:52 DUSCLOPS:55 TREVENANT:46.
+- [8:23, 7 badges, Route128] (auto) Caught: JELLICENT:49. Party: HOUNDSTONE:56 BANETTE:52 NOCTOWL:48 DUSCLOPS:52 DUSCLOPS:55 TREVENANT:47.
+- [8:24, 7 badges, SeafloorCavern_Room1] (auto) Caught: CORSOLA_GALAR:37. Party: HOUNDSTONE:56 BANETTE:52 NOCTOWL:48 DUSCLOPS:52 DUSCLOPS:55 TREVENANT:47.
+- [8:28, 7 badges, SeafloorCavern_Room1] (auto) Caught: PUMPKABOO_AVERAGE:31. Party: HOUNDSTONE:56 BANETTE:52 NOCTOWL:48 DUSCLOPS:52 DUSCLOPS:55 TREVENANT:47.
+- [8:28, 7 badges, SeafloorCavern_Room1] (auto) Caught: CERULEDGE:49. Party: HOUNDSTONE:57 BANETTE:53 NOCTOWL:49 DUSCLOPS:53 DUSCLOPS:55 TREVENANT:47.
+- [8:30, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
