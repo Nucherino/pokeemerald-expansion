@@ -1,0 +1,14 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIRE, starter CYNDAQUIL:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TORCHIC: NACLI:3. Party: CYNDAQUIL:6.
+- [0:15, 0 badges, LittlerootTown_ProfessorBirchsLab] Got starter Cyndaquil (fire). Lost 1st rival fight to Nacli (rock resists fire). Trained to L10, bought 8 Potions + TM11 Flame Charge at Oldale Mart. Beat MAY on Route 103; received Pokedex, Dexnav, Exp Share, 5 Poke Balls. Next: catch fire types (Vulpix/Growlithe on Route 103), then Petalburg Gym (dad). Team must be FIRE only.
+- [0:26, 0 badges, RustboroCity] [Petalburg Gym: Norman (father) talked, no battle. Cyndaquil now L13 in Rustboro, learned Quick Attack. Got Great Ball and Paralyze Heal. Next: find fire types; Roxanne (rock) is tough for fire, so level up and catch.]
+- [0:41, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOSH: GEODUDE:11. Party: QUILAVA:16.
+- [0:56, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: QUILAVA:19.
+- [1:01, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: QUILAVA:19. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [1:04, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 AMAURA:12 NOSEPASS:14. Party: QUILAVA:19.
+- [1:08, 0 badges, Route116] (auto) Caught: VULPIX:11. Party: QUILAVA:19 VULPIX:11.
+- [1:16, 0 badges, RustboroCity_PokemonCenter_1F] [1:16, Rustboro PC] Healed. Quilava L20 (Flame Wheel, Ember, Quick Attack, Flame Charge), Vulpix L13. Fire is resisted by Roxanne's rock team; Metal Claw not learnable by Quilava. Plan: challenge Roxanne turn by turn with potions; Route 116 wild is only L11 (too weak to train).
+- [1:17, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: QUILAVA:20 VULPIX:13. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [1:19, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 AMAURA:12 NOSEPASS:14. Party: QUILAVA:20 VULPIX:13.
+- [1:20, 0 badges, Route116] (auto) Caught: GROWLITHE:11. Party: QUILAVA:20 VULPIX:14 GROWLITHE:11.
+- [1:26, 0 badges, Route116] (auto) Caught: TAILLOW:11. Party: QUILAVA:21 VULPIX:14 GROWLITHE:12.

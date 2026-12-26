@@ -1,0 +1,2 @@
+- [1:05, 0 badges, RustboroCity_PokemonCenter_1F] Monotype fire run: Roxanne's rock Pokemon (Geodude, Nosepass) resist all fire and normal moves, and a lone Quilava lost. Where can I catch fire-type Pokemon (Growlithe, Vulpix, Ponyta, Slugma, Torkoal, Magby) near Rustboro?
+- [1:19, 0 badges, RustboroCity_PokemonCenter_1F] As a fire-only (monotype) run after losing to Roxanne, where can I find wild fire-type Pokémon to catch and train before Rustboro's gym (Route 116 wild is only Lv11)?

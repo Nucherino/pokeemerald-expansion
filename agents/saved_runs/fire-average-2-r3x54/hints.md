@@ -1,0 +1,1 @@
+- [1:53, 1 badges, RustboroCity_PokemonCenter_1F] Where do wild Fire-type Pokémon (Vulpix, Growlithe, Slugma, Numel, Ponyta) live in early Hoenn for a monotype Fire run? Route 104 and 116 gave only Vulpix once.

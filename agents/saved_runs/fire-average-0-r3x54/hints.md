@@ -1,0 +1,1 @@
+- [0:46, 1 badges, RustboroCity_PokemonCenter_1F] Next says 'There is trouble in RUSTBORO CITY. Walk by ROXANNE's GYM before you set off for DEWFORD TOWN.' I am healed in the Rustboro Pokemon Center; where is the trouble and who causes it?

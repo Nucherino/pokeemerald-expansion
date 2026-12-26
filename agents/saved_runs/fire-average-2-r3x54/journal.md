@@ -1,0 +1,11 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIRE, starter TORCHIC:5. In Prof. Birch's lab in Littleroot.
+- [0:20, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOSH: GEODUDE:11. Party: TORCHIC:13.
+- [0:25, 0 badges, Route104] (auto) Caught: GROWLITHE:9. Party: TORCHIC:14 GROWLITHE:9.
+- [0:26, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: MARILL:10. Party: TORCHIC:14 GROWLITHE:9.
+- [0:27, 0 badges, RustboroCity_PokemonCenter_1F] Monotype FIRE run. Team: Torchic L14 (starter, Exp Share), Growlithe L9 (caught Route 104). Lost to Roxanne's gym trainer Josh's Geodude (Rock is 2x vs Fire) at L13; lost to wild Marill (Water) in train auto. Need more Fire catches and avoid Water/Rock/Ground threats; Dad's gym later. Have 4 Poke Balls, 1 Great Ball.
+- [0:29, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: MARILL:10. Party: TORCHIC:14 GROWLITHE:9.
+- [0:53, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: COMBUSKEN:18 GROWLITHE:14. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: COMBUSKEN:18 GROWLITHE:14.
+- [0:56, 1 badges, RustboroCity_Gym] Badge 1 (Stone Badge) won vs Roxanne. Team: COMBUSKEN L18 (ex-Torchic, fire/fighting; Flame Charge, Ember, Scratch, Quick Attack), GROWLITHE L14 (Bite is the key move vs Rock: Dark is neutral on Rock; Fire is halved). Got TM06 Rock Tomb. Only 4 Poke Balls + 1 Great Ball left: catch more Fire types. Next: Dewford/Brawly; avoid Water ambushes (Marill).
+- [1:28, 1 badges, RustboroCity_DevonCorp_3F] Takeover at 1 badge (Stone). Team: COMBUSKEN L19 (fire/fighting), GROWLITHE L16. Only 2 Pokemon, 5 Poke Balls. Plan: catch more Fire types (Vulpix, Ponyta, Slugma, Numel, Growlithe), then head to Dewford for Brawly.

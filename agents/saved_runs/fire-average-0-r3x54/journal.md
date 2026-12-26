@@ -1,0 +1,25 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIRE, starter CHARMANDER:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Started fire monotype run. Starter Charmander. Got Pokedex, Dexnav, 5 Poke Balls, Exp Share from Birch/May. Beat May on Route 103. Next: see Dad (Norman) at Petalburg Gym, go Route 104. Need to catch fire types only; Charmander is the only fire so far.
+- [0:13, 0 badges, PetalburgWoods] Resumed at Petalburg Woods. Beat Bug Catcher Lyle. Charmander now Lv11. Next: sweep Woods (JAMES_1), then Petalburg Gym (Norman).
+- [0:15, 0 badges, PetalburgCity_Gym] Norman (Petalburg Gym) refuses battle until 4 badges; told to go to Rustboro Gym (Roxanne). Heading Route 104 -> Rustboro. Only Charmander (fire) so far; catch fire types only.
+- [0:19, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOSH: GEODUDE:11. Party: CHARMANDER:13.
+- [0:22, 0 badges, RustboroCity_PokemonCenter_1F] Lost to Youngster Josh's Geodude (Rustboro Gym, Rock weak to our Ember, Charmander L13 alone, no potions). Bought 10 Potions. Training Charmander on Route 104 to ~Lv17, then rematch Roxanne's gym. Still need fire catches (Slugma/Magmar area) - team is only one Pokemon.
+- [0:23, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: MARILL:10. Party: CHARMANDER:14.
+- [0:25, 0 badges, Route104] (auto) Caught: GROWLITHE:10. Party: CHARMANDER:14 GROWLITHE:10.
+- [0:25, 0 badges, Route104] Caught GROWLITHE Lv10 on Route 104 (fire type, 2nd team member). Party: Charmander L14, Growlithe L10. Training on Route 104 with go(wild)+battle. Route 104 wild Diglett/Taillow/Growlithe. Auto-train lost to Marill once - fight manually.
+- [0:29, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: MARILL:11. Party: CHARMANDER:15 GROWLITHE:10.
+- [0:30, 0 badges, Route104] (auto) Caught: VULPIX:11. Party: CHARMANDER:15 GROWLITHE:11 VULPIX:11.
+- [0:30, 0 badges, Route104] Resumed at Route104 with Charmander L15, Growlithe L11, Vulpix L11 (all fire). Roxanne is Rock: Ember is resisted, so lean on Bite, Dragon Breath, Quick Attack. Plan: train on Route 104 to ~L17, heal, then Rustboro Gym.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CHARMELEON:18 GROWLITHE:14 VULPIX:14. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CHARMELEON:18 GROWLITHE:14 VULPIX:14.
+- [0:46, 1 badges, RustboroCity_Gym] Badge 1 (Stone) won vs Roxanne. Team: Charmeleon L18, Growlithe L14 (Flame Wheel, Bite), Vulpix L14. Got TM06 Rock Tomb. Next: Dewford/Mauville route; Roxanne's Nosepass hit hard, keep Potions for Rock types.
+- [1:04, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GROWLITHE:17 VULPIX:17 CHARMELEON:20. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:07, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18. Party: GROWLITHE:17 VULPIX:17 CHARMELEON:20.
+- [1:09, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: GROWLITHE:17 VULPIX:18 CHARMELEON:21. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:12, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18. Party: GROWLITHE:18 VULPIX:18 CHARMELEON:21.
+- [1:12, 1 badges, DewfordTown_PokemonCenter_1F] [1:10, 1 badge, DewfordTown_PokemonCenter_1F] Lost twice to BRAWLY (Meditite L16, Hawlucha L16, Machop L15, Makuhita L18). Brawly's team uses Rock Tomb (SE on all our Fire types), Machop bulk-up + Super Potion. Team: Charmeleon L21, Growlithe L18, Vulpix L18 - only 3 mons. Plan: catch more fire types (Slugma on Route 112/Mt Chimney area, Growlithe), train to ~L24, then rematch Brawly.
+- [1:13, 1 badges, Route104] Resumed in RustboroCity, 1 badge. Brawly (Dewford) beat us twice (his team Meditite/Hawlucha/Machop/Makuhita L15-18). Plan: train on Route 104 to ~L24 with EXP Share, then Bite (Dark is SE on Fighting) is the key move. Heal before rematch.
+- [1:36, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 3. Party: CHARMELEON:24 GROWLITHE:21 VULPIX:21. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:39, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18. Party: CHARMELEON:24 GROWLITHE:21 VULPIX:21.
+- [1:39, 1 badges, RustboroCity_PokemonCenter_1F] Lost 2nd Brawly attempt (3rd total) at 1:39. Brawly team: Meditite L16 (Fake Out, Rock Tomb), Hawlucha L16 (Hone Claws), Machop L15 (Bulk Up x2, Rock Tomb one-shot Growlithe), Makuhita L18 (Fake Out, Bulk Up, Force Palm). Dark vs Fighting is x0.5 in this hack (Bite useless vs Fighting). Fire is neutral vs all of them. Need more Fire Pokemon (catch Slugma/Ponyta/Growlithe/Numel) and levels ~L27+. Party: Charmeleon L24, Growlithe L21, Vulpix L21.
