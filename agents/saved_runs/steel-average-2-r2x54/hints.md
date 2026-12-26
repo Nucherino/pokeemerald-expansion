@@ -4,3 +4,4 @@
 - [10:03, 8 badges, Route111] Desert Ruins door on Route 111 (29,87) won't open; the tile above me is blocked with 'something blocks the next one' and interact does nothing. Need to reach Regirock.
 - [10:05, 8 badges, Route120] Route 111 Desert Ruins door and Route 120 Ancient Tomb door are both blocked ('something blocks the next one'). The quest says what opens the ruins is under the sea on Route 134 (Sealed Chamber). What must I do there to open the ruins?
 - [10:14, 8 badges, Route111] Desert Ruins door on Route 111 (29,87) does not open; quest says what opens the ruins is under the sea, DIVE on Route 134. I was in Underwater_SealedChamber but did not find the item or the way to open the door.
+- [10:25, 8 badges, Route111] Desert Ruins door on Route 111 (29,87) won't open: stepping up from the tile below says something blocks the way, and A does nothing. Regirock is needed for Victory Road.

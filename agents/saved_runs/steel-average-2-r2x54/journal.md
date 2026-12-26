@@ -86,3 +86,36 @@
 - [9:47, 8 badges, MarineCave_End] (auto) Caught: CELESTEELA:55. Party: METAGROSS:56 KINGAMBIT:61 KLINKLANG:64 TOGEDEMARU:56 DUGTRIO_ALOLA:56 MAGNETON:63.
 - [9:56, 8 badges, Underwater_SealedChamber] Took over at 8 badges, Underwater Sealed Chamber. Legends 2 of 6, need 3. Plan: Regirock (Desert Ruins R111) next, then Regice/Registeel, then rematch 4 gym leaders + Juan done.
 - [10:11, 8 badges, Underwater_SealedChamber] Took over at 8 badges, 2 of 3 legends needed... (Legends 2 of 6 faced as of last note). Next: Regirock at Desert Ruins (Route 111), then Regice/Registeel, then rematch 4 gym leaders + Juan. Healing first.
+- [10:24, 8 badges, Route111] (auto) Caught: SANDSHREW_ALOLA:60. Party: METAGROSS:57 KINGAMBIT:62 KLINKLANG:64 TOGEDEMARU:56 DUGTRIO_ALOLA:56 MAGNETON:63.
+- [10:30, 8 badges, Route119] (auto) Caught: DOUBLADE:60. Party: MAGNETON:64 KINGAMBIT:62 KLINKLANG:64 TOGEDEMARU:56 DUGTRIO_ALOLA:57 METAGROSS:57.
+- [10:40, 8 badges, TerraCave_End] (auto) Caught: HEATRAN:54. Party: KLINKLANG:66 KINGAMBIT:63 METAGROSS:58 TOGEDEMARU:58 DUGTRIO_ALOLA:59 MAGNETON:64.
+- [10:42, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: KLINKLANG:66 KINGAMBIT:63 METAGROSS:58 TOGEDEMARU:58 DUGTRIO_ALOLA:59 MAGNETON:64. Theirs: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:45, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:47, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: KLINKLANG:66 KINGAMBIT:64 METAGROSS:59 TOGEDEMARU:58 DUGTRIO_ALOLA:60 MAGNETON:65. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:50, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:51, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: KLINKLANG:66 KINGAMBIT:64 METAGROSS:59 TOGEDEMARU:59 DUGTRIO_ALOLA:60 MAGNETON:65. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:55, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:57, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: KLINKLANG:66 KINGAMBIT:64 METAGROSS:60 TOGEDEMARU:59 DUGTRIO_ALOLA:61 MAGNETON:66. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [11:01, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [11:04, 8 badges, EverGrandeCity_PokemonCenter_1F] Took over at Ever Grande City Center. Vouched 4 gym leaders (Flannery, Roxanne, Norman, Winona rematches), mentor Jasmine at Ever Grande gave items. Legends 3 done. Next: Victory Road then Elite Four. Team: Klinklang66 Kingambit65 Metagross60 Togedemaru59 Dugtrio-A62 Magneton67.
+- [11:15, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:40, 8 badges, EverGrandeCity_PokemonLeague_1F] Beat rival MAY at Ever Grande (she had Infernape, Delphox, Oricorio, Skeledirge, Talonflame, Charizard Mega X). Kingambit lv69 carried; Full Restore used twice. Next: Victory Road, then Elite Four.
+- [11:41, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: KINGAMBIT:70 MAGNETON:71 METAGROSS:64 TOGEDEMARU:63 KLINKLANG:69 DUGTRIO_ALOLA:64. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:45, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:46, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KINGAMBIT:70 MAGNETON:71 METAGROSS:64 TOGEDEMARU:63 KLINKLANG:70 DUGTRIO_ALOLA:65. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:48, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:48, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: KINGAMBIT:71 MAGNETON:72 METAGROSS:64 TOGEDEMARU:63 KLINKLANG:70 DUGTRIO_ALOLA:65. Theirs: ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [11:53, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71. Party: KINGAMBIT:71 MAGNETON:72 METAGROSS:65 TOGEDEMARU:64 KLINKLANG:71 DUGTRIO_ALOLA:66.
+- [11:53, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: KINGAMBIT:71 MAGNETON:72 METAGROSS:65 TOGEDEMARU:64 KLINKLANG:71 DUGTRIO_ALOLA:66. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:57, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:57, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KINGAMBIT:71 MAGNETON:73 METAGROSS:65 TOGEDEMARU:64 KLINKLANG:71 DUGTRIO_ALOLA:66. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:00, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:00, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: KINGAMBIT:72 MAGNETON:74 METAGROSS:66 TOGEDEMARU:65 KLINKLANG:72 DUGTRIO_ALOLA:67. Theirs: ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [12:01, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: KINGAMBIT:72 MAGNETON:74 METAGROSS:66 TOGEDEMARU:65 KLINKLANG:72 DUGTRIO_ALOLA:67. Theirs: ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [12:04, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:05, 8 badges, EverGrandeCity_GlaciasRoom] [12:0x, 8 badges, EverGrandeCity_GlaciasRoom] Beat GLACIA (try 2, auto). Elite Four 3 of 4 done. Next: Drake (Champion room / Wallace-type) - heal before the final room.
+- [12:05, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: KINGAMBIT:72 MAGNETON:74 METAGROSS:66 TOGEDEMARU:65 KLINKLANG:72 DUGTRIO_ALOLA:68. Theirs: SHELGON:67 ALTARIA:67 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [12:08, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:09, 8 badges, EverGrandeCity_DrakesRoom] [12:1x, 8 badges, EverGrandeCity_DrakesRoom] Beat DRAKE (auto, full team healed). Elite Four 4 of 4 done. Next: Champion (Steven) in the final room.
+- [12:09, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: KINGAMBIT:72 MAGNETON:75 METAGROSS:66 TOGEDEMARU:66 KLINKLANG:73 DUGTRIO_ALOLA:69. Theirs: GOREBYSS:65 RELICANTH:65 LUDICOLO:68 SEAKING:68 MILOTIC:70 GYARADOS:73.
+- [12:13, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER. Hall of Fame reached at play time ~12:14 with 8 badges. Elite Four (Sidney, Phoebe, Glacia after one loss, Drake) and Champion Wallace all beaten. Final review filed.
