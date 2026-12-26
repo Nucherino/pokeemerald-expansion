@@ -21,9 +21,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE rematch | 2 | 2 | 1.0 | 5.0 | 0.0 |
 | SIDNEY | 3 | 3 | 2.0 | 2.7 | 9.0 |
 | PHOEBE | 3 | 3 | 1.7 | 2.0 | 0.0 |
-| GLACIA | 3 | 3 | 1.3 | 0.0 | 0.0 |
-| DRAKE | 3 | 3 | 1.3 | -0.7 | 0.0 |
-| WALLACE | 3 | 2 | 1.0 | 3.5 | 0.0 |
+| GLACIA | 3 | 3 | 1.7 | 1.0 | 0.0 |
+| DRAKE | 3 | 3 | 1.7 | 0.3 | 0.0 |
+| WALLACE | 3 | 2 | 1.7 | 5.3 | 0.0 |
 | NORMAN rematch | 1 | 1 | 1.0 | 4.0 | 9.0 |
 | TATE_AND_LIZA rematch | 1 | 0 | 2.0 | 5.0 | 0.0 |
 | JUAN rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
@@ -195,6 +195,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **PHOEBE, try 3: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
   - PILOSWINE:73 ABOMASNOW:69 AVALUGG:73 FROSMOTH:75 VANILLUXE:66 BEARTIC:75
   - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 3: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - PILOSWINE:74 ABOMASNOW:69 AVALUGG:74 FROSMOTH:75 VANILLUXE:66 BEARTIC:76
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 3: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - PILOSWINE:74 ABOMASNOW:70 AVALUGG:74 FROSMOTH:76 VANILLUXE:67 BEARTIC:76
+  - against SHELGON:67 ALTARIA:67 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **WALLACE, try 3: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - PILOSWINE:75 ABOMASNOW:71 AVALUGG:75 FROSMOTH:76 VANILLUXE:68 BEARTIC:77
+  - against WAILORD:62 TENTACRUEL:62 LUDICOLO:63 WHISCASH:64 MILOTIC:65 GYARADOS:68
 
 ## ice-average-2-r2x54
 

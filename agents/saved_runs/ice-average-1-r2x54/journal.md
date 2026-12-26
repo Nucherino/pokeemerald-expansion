@@ -144,3 +144,20 @@
 - [13:25, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: PILOSWINE:71 ABOMASNOW:67 AVALUGG:71 FROSMOTH:73 VANILLUXE:64 BEARTIC:73. Theirs: SHELGON:67 ALTARIA:67 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
 - [13:28, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
 - [13:28, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: PILOSWINE:72 ABOMASNOW:68 AVALUGG:72 FROSMOTH:74 VANILLUXE:65 BEARTIC:74. Theirs: WAILORD:62 TENTACRUEL:62 LUDICOLO:63 WHISCASH:64 MILOTIC:65 GYARADOS:68.
+- [13:32, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: PILOSWINE:72 ABOMASNOW:68 AVALUGG:72 FROSMOTH:74 VANILLUXE:65 BEARTIC:75. Theirs: WAILORD:62 TENTACRUEL:62 LUDICOLO:63 WHISCASH:64 MILOTIC:65 GYARADOS:68.
+- [13:34, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to WALLACE: WAILORD:62 TENTACRUEL:62 LUDICOLO:63 WHISCASH:64 MILOTIC:65 GYARADOS:68. Party: PILOSWINE:72 ABOMASNOW:68 AVALUGG:72 FROSMOTH:74 VANILLUXE:65 BEARTIC:75.
+- [13:34, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: PILOSWINE:72 ABOMASNOW:68 AVALUGG:72 FROSMOTH:74 VANILLUXE:65 BEARTIC:75. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [13:37, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to SIDNEY: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68. Party: PILOSWINE:73 ABOMASNOW:69 AVALUGG:73 FROSMOTH:74 VANILLUXE:65 BEARTIC:75.
+- [13:38, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 2. Party: PILOSWINE:73 ABOMASNOW:69 AVALUGG:73 FROSMOTH:74 VANILLUXE:65 BEARTIC:75. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [13:41, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:41, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: PILOSWINE:73 ABOMASNOW:69 AVALUGG:73 FROSMOTH:75 VANILLUXE:66 BEARTIC:75. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [13:45, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:45, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: PILOSWINE:74 ABOMASNOW:69 AVALUGG:74 FROSMOTH:75 VANILLUXE:66 BEARTIC:76. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [13:46, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: PILOSWINE:74 ABOMASNOW:69 AVALUGG:74 FROSMOTH:75 VANILLUXE:66 BEARTIC:76. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [13:50, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:50, 8 badges, EverGrandeCity_GlaciasRoom] [13:50, 8 badges, Elite Four 3 of 4] Beat GLACIA (auto, 21 turns) with full team. Next: DRAKE, then Champion Wallace-line (Champion). Wallace beat us once earlier with the team at Lv72-75; consider training before the Champion.
+- [13:50, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: PILOSWINE:74 ABOMASNOW:70 AVALUGG:74 FROSMOTH:76 VANILLUXE:67 BEARTIC:76. Theirs: SHELGON:67 ALTARIA:67 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [13:53, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:53, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 3. Party: PILOSWINE:75 ABOMASNOW:71 AVALUGG:75 FROSMOTH:76 VANILLUXE:68 BEARTIC:77. Theirs: WAILORD:62 TENTACRUEL:62 LUDICOLO:63 WHISCASH:64 MILOTIC:65 GYARADOS:68.
+- [13:56, 8 badges, EverGrandeCity_HallOfFame] [Final] Beat GLACIA, DRAKE and WALLACE (Champion) with the ICE team (Piloswine, Abomasnow, Avalugg, Frosmoth, Vanilluxe, Beartic at Lv68-76). Hall of Fame reached, credits played to THE END, returned to title screen. Run complete.
+- [13:57, 8 badges, LittlerootTown_BrendansHouse_2F] [RUN OVER] Champion reached and Hall of Fame done. Final team: Piloswine, Abomasnow, Avalugg, Frosmoth, Vanilluxe, Beartic (Lv68-77). Game returned to the title and then to Brendan's house in Littleroot.
