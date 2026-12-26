@@ -45,6 +45,7 @@ MAP_FOLDERS = [_groups[group] for group in _groups["group_order"]]  # [group][nu
 MAP_IDS = {json.loads(p.read_text())["id"]: p.parent.name for p in (REPO / "data/maps").glob("*/map.json")}
 # The story's flags by name (the hide flags in the maps' object_events); only plain hex values, which is all of them
 FLAG_IDS = {n: int(v, 16) for n, v in re.findall(r"^#define (FLAG_\w+)\s+(0x[0-9A-Fa-f]+)\b", source("include/constants/flags.h"), re.M)}
+VAR_IDS = {n: int(v, 16) for n, v in re.findall(r"^#define (VAR_\w+)\s+(0x[0-9A-Fa-f]+)\b", source("include/constants/vars.h"), re.M)}
 CHARS: dict[int, str] = {0xFE: "\n", 0xFA: "\n", 0xFB: "\n", 0x53: "PK", 0x54: "MN"}  # (the PKMN sign read as ウエ: a run filed it as garbled text)
 for _char, _code in re.findall(r"^'(.|\\.)'\s*= ([0-9A-F]{2})\s*$", source("charmap.txt"), re.M):
     CHARS.setdefault(int(_code, 16), _char)  # the first wins: the Latin letters come before the Japanese ones that share codes
@@ -67,7 +68,9 @@ def decode(data: bytes) -> str:
 
 
 OUTCOMES = {1: "won", 2: "lost", 3: "drew", 4: "ran", 5: "teleported", 6: "foe fled", 7: "caught"}
-CALL_SECONDS = 240  # fight_trainers and train hand back after this: 30-minute calls (Dec 17) got sessions killed
+# A trip or `train` hands back after this, to be called again: the client moves a call to the background at 120 s and
+# the next ones hang behind it (TLS-038), and 30-minute calls (Dec 17) got sessions killed.
+CALL_SECONDS = 90
 UNTIL_BADGES = int(os.environ.get("PLAY_UNTIL_BADGES", "9"))  # a trial run ends at this many badges (playthrough.py --until)
 ASK_HINTS = os.environ.get("PLAY_HINTS") == "ask"  # the story's hints only through `hint`, which writes down where one was needed
 # Gym Leaders, the League, the rival, Wally and the villains' bosses: `fight_trainers` leaves them to the player.

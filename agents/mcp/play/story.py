@@ -6,7 +6,7 @@ Needs common, maps and Game."""
 import re
 import struct
 
-from .common import ASK_HINTS, FLAG_IDS, MAP_IDS, REPO, TRAINER_IDS, counted, decode, source, squash
+from .common import ASK_HINTS, FLAG_IDS, MAP_IDS, REPO, TRAINER_IDS, VAR_IDS, counted, decode, source, squash
 from .maps import LEAGUE, LEAGUE_HALL, area, storm
 from .game import Game
 
@@ -20,7 +20,7 @@ STORY_STEPS = [# (Dec 20: five of 15 runs tried the later steps first and stood 
                # for the couple from the summit's door, 26 tiles below them)
                (0xD4, "climb Mt. Pyre from Route 122 to the summit: go(to=\"MtPyre_Summit 23,7\") (the old couple stand at the far top, "
                       "26 tiles above the door) and `interact` with both"),
-               (0x6F, "ride the cable car up Mt. Chimney (go(to=\"Route112_CableCarStation\"), talk to the attendant), walk down Jagged Pass into Team Magma's hideout (the Magma Emblem from Mt. Pyre opens it) and reach its bottom"),
+               (0x6F, "ride the cable car up Mt. Chimney (go(to=\"Route112_CableCarStation\"), talk to the attendant), walk down Jagged Pass into Team Magma's hideout (the Magma Emblem from Mt. Pyre opens it) and beat MAXIE on its lowest floor (go(to=\"MAXIE\")): a few grunts on the first floor are not the end of it"),
                # the Harbor scene opens only after the hideout's bottom (MagmaHideout_4F); Water waited there 15 sessions (Dec 17)
                # 0x61: the scene itself. (0x10F is set by Stern only after the hideout: Dragon went back to him for 28 minutes, Dec 17)
                # Stern waits by the door and talking to him starts nothing: the scene's trigger is three tiles left of the door.
@@ -114,7 +114,7 @@ def shows(g: Game, folder: str, number: int, live: dict | None = None) -> tuple[
         return pokemon or "a Pokémon", LEGENDS[folder]
     if slot == 4 and script != "0x0":  # (0x0: the things in the two bedrooms)
         return "your mentor", ""
-    rival = "MAY" if g.u8(g.save2() + 8) == 0 else "BRENDAN"  # gSaveBlock2Ptr->playerGender, 0: a boy
+    rival = rival_name(g)
     if picture.startswith("RIVAL_"):
         return (f"your rival {rival}" if rival in picture else "someone who looks like you"), ""
     if not picture and (script.endswith("_Rival") or slot == 3 and script == "0x0"):  # (slot 3: the rival on a bike)
@@ -149,6 +149,63 @@ def gym_tip(g: Game) -> str:
 
 
 LEADER_NAMES = ("ROXANNE", "BRAWLY", "WATTSON", "FLANNERY", "NORMAN", "WINONA", "TATE_AND_LIZA", "JUAN")
+
+
+def mentor_center(g: Game) -> str:
+    """The Pokémon Center where your mentor waits now: with the next Gym's TM (gym_tip), else for the quest log's
+    scene (GetNextMentorScene, src/monotype/mentor.c); "" if they wait nowhere."""
+    town = GYM_TOWNS[g.badges()] if gym_tip(g) else ""
+    if not town:
+        scene = struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * (VAR_IDS["VAR_MONOTYPE_MENTOR"] - 0x4000), 2))[0]
+        while scene + 1 < len(SCENE_BADGES) and g.badges() >= SCENE_BADGES[scene + 1]:
+            scene += 1
+        town = SCENE_TOWNS[scene].title() if scene < len(SCENE_BADGES) and g.badges() >= SCENE_BADGES[scene] else ""
+    return town.replace(" ", "") + "_PokemonCenter_1F" if town else ""
+
+
+SCENE_BADGES = [int(n) for n in re.search(r"sSceneBadges\[MENTOR_SCENES\] = \{([\d, ]+)\}", source("src/monotype/mentor.c"))[1].split(",")]
+SCENE_TOWNS = re.findall(r'"(.*?)"', re.search(r"sMentorTowns\[MENTOR_SCENES\] =\s*\{(.*?)\};", source("src/monotype/data/quests.h"), re.S)[1])
+
+
+# Where your rival is met, in the story's order: {the label's middle (MAY_ROUTE_110): (map, the flag that hides them there,
+# or None where a step on a trigger starts the battle)}.
+RIVAL_SPOTS = {"ROUTE_103": ("Route103", "FLAG_HIDE_ROUTE_103_RIVAL"), "RUSTBORO": ("RustboroCity", "FLAG_HIDE_RUSTBORO_CITY_RIVAL"),
+               "ROUTE_104": ("Route104", "FLAG_HIDE_ROUTE_104_RIVAL"), "ROUTE_110": ("Route110", None), "ROUTE_119": ("Route119", None),
+               "LILYCOVE": ("LilycoveCity", "FLAG_HIDE_LILYCOVE_CITY_RIVAL"), "EVER_GRANDE": ("EverGrandeCity", "FLAG_HIDE_EVER_GRANDE_CITY_RIVAL")}
+
+
+def rival_name(g: Game) -> str:
+    return "MAY" if g.u8(g.save2() + 8) == 0 else "BRENDAN"  # gSaveBlock2Ptr->playerGender, 0: a boy
+
+
+def rival_spot(key: str) -> tuple:
+    """One of RIVAL_SPOTS as a target of `go`: ("person", map, number in the map's file) or ("tile", map, (x, y))."""
+    folder, flag = RIVAL_SPOTS[key]
+    a = area(folder)
+    if flag:
+        return "person", folder, next(n for n, o in enumerate(a.json["object_events"]) if o["flag"] == flag)
+    steps = sorted((c["x"], c["y"]) for c in a.json["coord_events"] if "RivalTrigger" in c.get("script", ""))
+    return "tile", folder, steps[len(steps) // 2]
+
+
+def rival_now(g: Game) -> str:
+    """The key of RIVAL_SPOTS where your rival is in the story now: a battle still to be fought, or "" if none waits."""
+    var = lambda name: struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * (VAR_IDS[name] - 0x4000), 2))[0]
+    shown = lambda key: not g.flag(FLAG_IDS[RIVAL_SPOTS[key][1]])
+    beaten = lambda key: any(g.beaten(f"{rival_name(g)}_{key}_{s}") for s in ("TREECKO", "TORCHIC", "MUDKIP"))
+    if not g.flag(0x861):  # FLAG_SYS_POKEDEX_GET
+        return "ROUTE_103"
+    if g.badges() >= 8 and shown("EVER_GRANDE"):
+        return "EVER_GRANDE"
+    if g.flag(FLAG_IDS["FLAG_DELIVERED_DEVON_GOODS"]) and not var("VAR_ROUTE110_STATE"):
+        return "ROUTE_110"
+    if g.flag(0x37A) and not var("VAR_ROUTE119_STATE"):  # Team Aqua has left the Weather Institute
+        return "ROUTE_119"
+    if g.badges() >= 6 and shown("LILYCOVE"):  # (beaten, they stay there and talk)
+        return "LILYCOVE"
+    if not beaten("RUSTBORO"):
+        return next((key for key in ("RUSTBORO", "ROUTE_104") if shown(key)), "")
+    return ""
 
 
 def rematch(g: Game, label: str) -> str:
@@ -282,6 +339,8 @@ def next_step(g: Game) -> str:
         if here == LEAGUE_HALL:
             return "The ELITE FOUR wait behind the door in this hall. Beyond it there is no shop: stock up on REVIVES first."
         beaten = next((i for i in range(4) if not g.flag(0x4FB + i)), 4)
+        if beaten == 4 and not clear and g.flag(g.trainer_flags + TRAINER_IDS["WALLACE"]):
+            return "WALLACE is beaten: the League is won. `advance` plays the ending on to the Hall of Fame."
         return (("You are the CHAMPION, on another round of the League. " if clear else "")
                 + f"{('SIDNEY and his DARK types', 'PHOEBE and her GHOST types', 'GLACIA and her ICE types', 'DRAKE and his DRAGON types', 'WALLACE, the CHAMPION')[beaten]}. "
                 f"ELITE FOUR beaten: {beaten} of 4. Your team is healed after each win. If you lose, you start again at SIDNEY.")
@@ -292,7 +351,7 @@ def next_step(g: Game) -> str:
             left = ", ".join(leader.replace("_", " ").replace("TATE AND LIZA", "TATE and LIZA") for leader in LEADER_NAMES
                              if not g.flag(g.trainer_flags + TRAINER_IDS[leader + "_5"]))
             text = "VICTORY ROAD opens once you have faced 3 legendary POKéMON and beaten 4 GYM LEADERS again. "
-            text += f"Legends faced: {spots} of 3. Press DOWN for LEGENDS: it says where they wait. " if spots < 3 else f"Legends faced: {spots}. That is enough. "
+            text += f"Legends faced: {spots} of 3. The quest log's LEGENDS entry (`keys` \"START\", QUESTS, then DOWN) says where they wait. " if spots < 3 else f"Legends faced: {spots}. That is enough. "
             return text + (f"LEADERS beaten again: {again} of 4. They wait in their GYMS. Still to face: {left}." if again < 4
                            else f"LEADERS beaten again: {again}. That is enough.")
     if badges == 8 and clear:
