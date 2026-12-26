@@ -46,3 +46,9 @@
 - [5:37, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [5:39, 6 badges, MagmaHideout_1F] (auto) Caught: GLIGAR:42. Party: KILOWATTREL:47 NINJASK:43 STARAPTOR:45 HAWLUCHA:46 SQUAWKABILLY_GREEN:42 PELIPPER:48.
 - [5:59, 6 badges, MagmaHideout_4F] [5:59, 6 badges, MagmaHideout_4F] Maxie beaten (Magma Hideout, Jagged Pass). Rotom Fan (electric/flying, wild, fled) seen on MagmaHideout_2F - maybe catch if it shows again. Next: Capt Stern at Slateport Harbor for Mossdeep sea route.
+- [6:38, 6 badges, MossdeepCity_PokemonCenter_1F] [6:37, 6 badges, MossdeepCity_Gym] Run take-over #2. Standing in Mossdeep Gym, Tate&Liza (seventh badge, Stone/Psychic twins) next. Team: Pelipper L52, Ninjask L48, Staraptor L49, Hawlucha L49, Kilowattrel L50, Squawkabilly L48.
+- [6:40, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: PELIPPER:52 NINJASK:48 STARAPTOR:49 HAWLUCHA:49 KILOWATTREL:50 SQUAWKABILLY_GREEN:48. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:43, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:43, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: PELIPPER:53 NINJASK:49 STARAPTOR:50 HAWLUCHA:50 KILOWATTREL:51 SQUAWKABILLY_GREEN:49.
+- [6:44, 7 badges, MossdeepCity_Gym] [6:50, 7 badges, MossdeepCity_Gym] Mind Badge (Tate&Liza) won by auto. Got TM45 Calm Mind. Next: Steven/Mossdeep story, Sootopolis via Surf/Dive? Check state Next.
+- [6:52, 7 badges, MossdeepCity_PokemonCenter_1F] [6:51, 7 badges, MossdeepCity_StevensHouse] Mind Badge won, Space Center cleared (Maxie/Tabitha with Steven), HM08 Dive from Steven. Next: Dive on Route 128 to Seafloor Cavern (Team Aqua). Team: Pelipper L54, Ninjask L49, Staraptor L50, Hawlucha L50, Kilowattrel L52, Squawkabilly L49.

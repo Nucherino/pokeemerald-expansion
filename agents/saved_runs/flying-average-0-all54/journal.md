@@ -48,3 +48,4 @@
 - [6:08, 6 badges, MagmaHideout_1F] (auto) Caught: STARAPTOR:42. Party: EMOLGA:46 PELIPPER:46 HAWLUCHA:44 CORVIKNIGHT:47 NOCTOWL:46 NOIVERN:41.
 - [6:23, 6 badges, MagmaHideout_1F] (auto) Caught: SQUAWKABILLY_GREEN:42. Party: EMOLGA:46 PELIPPER:46 HAWLUCHA:45 CORVIKNIGHT:47 NOCTOWL:46 SKARMORY:45.
 - [6:45, 6 badges, MagmaHideout_4F] [6:45, 6 badges, MagmaHideout_4F] Beat Maxie (Magma Hideout bottom reached via Mt Chimney cable car -> Jagged Pass -> MagmaHideout_1F; Stunfisk wild, Tabitha, Maxie beaten). Next: Capt Stern at Slateport Harbor, then Team Aqua steps, then Mossdeep gym (Tate&Liz).
+- [7:10, 6 badges, MossdeepCity_PokemonCenter_1F] [7:10, 6 badges, MossdeepCity_PokemonCenter] Cleared Team Aqua Lilycove hideout (Matt beaten; Archie not seen yet). Sea to Mossdeep open. Healed. Next: Mossdeep gym (Tate&Liz, badge 7).

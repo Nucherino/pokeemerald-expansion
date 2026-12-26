@@ -45,3 +45,6 @@
 - [6:35, 6 badges, Route119] (auto) Caught: MANTINE:42. Party: CROBAT:46 EMOLGA:47 HAWLUCHA:46 GLIGAR:49 NOCTOWL:48 FEAROW:46.
 - [6:51, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [7:07, 6 badges, LavaridgeTown_PokemonCenter_1F] [7:07, 6 badges, Lavaridge PC] Beat Team Magma hideout (Jagged Pass) and MAXIE (Blue Orb taken by Maxie's team). Party: Crobat L48, Emolga L49, Hawlucha L48, Gligar L50, Noctowl L49, Fearow L48. Next: Capt. Stern at Slateport harbor (sea route to Mossdeep). Bag: REVIVE x4, MAX_REVIVE, FULL_RESTORE, MAX_ELIXIR, ELIXIR x3, RARE_CANDY.
+- [7:11, 6 badges, SlateportCity_PokemonCenter_1F] [7:10, 6 badges, Slateport] Taking over the run. Party Crobat L48, Emolga L49, Hawlucha L48, Gligar L50, Noctowl L49, Fearow L48. Plan: heal, then Lilycove cove (Team Aqua, Surf cave), then sea to Mossdeep.
+- [7:12, 6 badges, Route110] (auto) Caught: WINGULL:30. Party: CROBAT:48 EMOLGA:49 HAWLUCHA:48 GLIGAR:50 NOCTOWL:49 FEAROW:48.
+- [7:25, 6 badges, LilycoveCity_PokemonCenter_1F] [7:24, 6 badges, Lilycove Aqua Hideout] Beat Team Aqua hideout and Aqua Admin Matt. Party: Fearow L49, Emolga L50 (learned Discharge), Hawlucha L49, Gligar L51, Noctowl L50, Crobat L48. Caught Wingull L30 (in PC, Box1). Next: Mossdeep Gym (twins).

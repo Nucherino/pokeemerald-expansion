@@ -13,6 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 2 | 1.3 | -1.3 | 14.0 |
 | NORMAN | 3 | 3 | 1.0 | 1.7 | 1.0 |
 | WINONA | 3 | 3 | 1.0 | 0.7 | 8.3 |
+| TATE_AND_LIZA | 1 | 1 | 1.0 | 3.0 | 10.0 |
 
 ## flying-average-0-all54
 
@@ -82,3 +83,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+0 above; before: 5 wild, 35 trainers, 71 min)
   - KILOWATTREL:41 NINJASK:37 STARAPTOR:41 HAWLUCHA:41 SQUAWKABILLY_GREEN:37 PELIPPER:43
   - against DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
+- **TATE_AND_LIZA, try 1: won** (+3 above; before: 10 wild, 45 trainers, 112 min)
+  - PELIPPER:52 NINJASK:48 STARAPTOR:49 HAWLUCHA:49 KILOWATTREL:50 SQUAWKABILLY_GREEN:48
+  - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49

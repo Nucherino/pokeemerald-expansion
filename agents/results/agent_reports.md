@@ -1,21 +1,21 @@
-# Agent reports, Dec 25 23:54
+# Agent reports, Dec 26 00:09
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (1)
 
-### flying-average-2-all54 (6 badges, playing)
+### flying-average-2-all54 (7 badges, playing)
 - **1:14 DewfordTown_Gym**: After beating Brawly a message said "Hawlucha did not learn Feather Dance." right after the badge, with no prompt for it. Possibly a leftover line from a move-learn check; no harm seen yet.
 
 ## Issues (2)
 
-### flying-average-2-all54 (6 badges, playing)
+### flying-average-2-all54 (7 badges, playing)
 - **0:07 LittlerootTown_BrendansHouse_1F**: Starter Starly (NORMAL/FLYING) knows only Normal moves (Tackle, Growl, Quick Attack), so against a Ghost/Flying wild Hoothoot every hit does 0 damage (Normal vs Ghost immune). I lost to a Lv4 Hoothoot at Lv7 in 13 turns; the blackout also cost money (-¥56) and put me in Brendan's house rather than a Pokémon Center. A flying-monotype run needs a Flying-type attack early or the first route is a dead end.
 - **5:39 MagmaHideout_1F**: The catch command keeps attacking after the target is weak and did not stop when my lead fell to 5/143 HP (Gligar hit it hard). Ball throws should stop when the lead is low, or the wild Pokémon should be weakened by the player.
 
 ## Ideas (0)
 
-## Reviews (16)
+## Reviews (17)
 
 ### flying-average-0-all54 (6 badges, playing)
 - **1:09 RustboroCity_Gym**: First Badge (Stone Badge) from Roxanne after training to L15-18; she was beatable at about L15 with flying types. The early Route 104 wild encounters hit hard for L13-15 (my Hoothoot and Rookidee kept fainting), so the grind was slow but it worked. Monotype flying gives a fun early team with Wingull and Rookidee evolving. Hoothoot's Ghost/Flying typing shows up in the Dex, which is a nice touch.
@@ -32,12 +32,13 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:27 PetalburgCity_WallysHouse**: Score 4 of 5. Fun: the Norman fight with Slaking and Linoone was a straight win once the flyers were levelled, and the Petalburg gym trainers were a quick sweep. Dragged: Petalburg Gym is a maze of rooms with a trainer gauntlet before Norman, and the way to Norman is not obvious from the entrance; I had to walk room by room. Confusing: Norman's dialogue is long and the battle starts without a clear pause. Team and type: Noctowl and Hawlucha carry the Flying team; Normal-type gym leaders are easy, Gligar's Ground and Earth Power are welcome against Rock and Fire.
 - **5:59 FortreeCity_Gym**: 8/10. The stretch from Lavaridge to Fortree was fun: Flannery and Norman were real tests, and the Flying-only team (Noctowl, Fearow, Hawlucha, Emolga, Crobat, Gligar) felt strong and varied, with Thunderbolt, Earth Power and Rock Slide from TMs covering the gaps. The Winona fight was close: Hawlucha dropped to 32 HP and I had to swap in Emolga, so the boss is fair but needs preparation. Dragging parts were the long walks between towns and the trainer gauntlets in gyms, which cost a lot of healing trips. Confusing: which TM covers which weakness is not always obvious without checking the type chart. The team felt powerful against bosses, and the Brave Bird reward is a nice touch.
 
-### flying-average-2-all54 (6 badges, playing)
+### flying-average-2-all54 (7 badges, playing)
 - **0:44 RustboroCity_Gym**: Roxanne's gym went through Anorith, Dwebble and Nosepass at levels 9 to 14, which felt easy for a team at L18 and L19, and the flying-only challenge line was a fun touch. The Rustboro trainers before her, Josh and Tommy, were quick too. The monotype rule is clear and the Flying choices (Wingull, Staravia, Hawlucha) keep the team varied. The walk from the Pokémon Center to the gym is short, which is good. Overall the pace so far is pleasant but the early gyms are light on challenge.
 - **1:14 DewfordTown_Gym**: Second badge (Knuckle, Brawly) came easily: the flying team beat Scraggy, Croagunk, Machop and Makuhita in 7 turns with no losses. The monotype limit feels real but still open: Flying has few early moves, so the team leans on Wing Attack and Aerial Ace. The Dewford gym was dark at the entrance, which was confusing at first. The Mr. Briney boat and the Dewford heal worked smoothly.
 - **1:59 MauvilleCity_Gym**: Score 4 of 5. The Flying-only run is fun: Route 110 and Mauville give a good mix of flying catches (Wattrel, Squawkabilly, Driftloon nearby) and Wingull evolving into Pelipper was a nice surprise. Wattson's Gym was a quick win with the Flying team, and the door traps joke was charming. What dragged a little: the long walk back to Slateport for healing between Route 110 and Mauville, and several trainers on Route 110 that are out of reach from the path. The Flying type feels strong here and the team has a clear identity; Air Slash from TM35 is a good early upgrade.
 - **2:59 LavaridgeTown_Gym_1F**: Score 4 of 5. Fun: the Flying-only monotype idea is charming and the gym leader's "team of only FLYING types" line made me smile; Flannery's Fire team fell to Water Pulse and Electric moves nicely, and TM99 Overheat was a welcome reward. Dragged: the trainer gauntlet on the way to Flannery (Eric, Jagged Pass grunt, Autumn, Diana, Ethan, Jace, Gerald) chips the party a lot, so the gym often starts with wounded Pokémon. Confusing: the Pokémon Center is on the far side of the gym gauntlet, and Hawlucha's Taunt TM/move message was unclear. Team and type: Flying is a fun, fast-moving type; Pelipper, Kilowattrel and Hawlucha carry the team, and Ninjask and Squawkabilly need more levels to keep pace.
 - **3:31 PetalburgCity_WallysHouse**: Badge 5 (Balance, Norman) was a fair fight: Spinda, Vigoroth, Kecleon, Linoone and Slaking all went down to flying and electric moves in one auto-battle of 12 turns. The Gym is a maze of hallways, and the Balance Badge was given by Dad in his house after the fight, which is a nice story beat. The Normal type is a soft gym for a flying-type team, so the challenge is more about levels than type matchups.
+- **6:44 MossdeepCity_Gym**: 8/10 with 7 badges. The Mossdeep gym's warp-pad maze makes walking to the twins slow and confusing, and the go tool took several minutes to cross it. Winona and the Magma fights were fun with the Flying team, and the Tate and Liza double battle was fair. Staying with flyers keeps the game interesting, though some gyms feel like one type's puzzle.
 
 ## Screens and menus (6)
 
@@ -48,7 +49,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:10 LavaridgeTown_Mart**: The TM clerk's list (Lavaridge Mart, second clerk, item="TM") is one run-on text block of about 85 entries with prices and "(all)" or species tags in brackets, so it is hard to scan for the one move a team needs. Change: show one TM per row in a scrollable list with the price and a short "usable by" icon row or a filter by your party's Pokémon.
 - **5:59 FortreeCity_Gym**: Trainer card (START > player name): clean and readable overall, but the empty badge slots show tiny faint numbers (1, 8) that are hard to read and look like leftover placeholders. Change: show plain empty outlines, or a short "x/8 badges" count next to the BADGES label, so progress reads at a glance.
 
-### flying-average-2-all54 (6 badges, playing)
+### flying-average-2-all54 (7 badges, playing)
 - **1:21 DewfordTown_PokemonCenter_1F**: Party order is not stable: `state` listed Wingull as 1 and Staravia as 2 before a battle, then Staravia as 1 after it, and use_item with pokemon=2 (meant for Staravia) taught TM35 Air Slash to Wingull, which made it forget Water Gun. Party numbers in the item screen should be shown next to each Pokémon (or the picker should name the target) before a TM is used.
 - **1:59 MauvilleCity_Gym**: Start menu (POKéDEX, POKéMON, BAG, POKéNAV, Aaa, SAVE, OPTION): the Trainer Card is labelled only by the player's name "Aaa", so a new player can't tell it is the card, and the list has no icons. Change: label it "TRAINER" (or "CARD") and add small icons beside each entry, in the game's white-card style with the type colour.
 - **2:59 LavaridgeTown_Gym_1F**: START menu: the menu is clear, but the top-left QUESTS hint only appears as a faint SELECT label and the item names (POKéDEX, POKéMON, POKéNAV) are in a small font that is hard to scan. A modern option would show the Quest log as a visible menu entry with the current step, and a short icon next to each entry, in the game's white card style with the type colour as the highlight.
@@ -65,7 +66,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **0:36 Route104_MrBrineysHouse**: How do I get to Dewford Town (Brawly's gym) from Route 104 at badge 1 - where is Mr. Briney's boat, since his house on Route 104 is empty?
 - **7:10 SlateportCity_SternsShipyard_2F**: Next says CAPT. STERN needs me at the HARBOR in Slateport City, but I can't find him in the shipyard (1F/2F) or on the town map. Where is Captain Stern?
 
-### flying-average-2-all54 (6 badges, playing)
+### flying-average-2-all54 (7 badges, playing)
 - **1:10 Route104_MrBrineysHouse**: After getting Devon Parts and the Letter from Team Aqua's grunt, where do I find Mr. Briney to get a boat to Dewford? Route104_MrBrineysHouse has no Briney inside.
 - **1:27 SlateportCity**: Devon's Goods must go to Captain Stern; Dock says he went off somewhere and he is not in Slateport Stern's Shipyard. Where is Captain Stern now?
 
