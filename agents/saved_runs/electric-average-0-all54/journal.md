@@ -82,3 +82,4 @@
 - [10:31, 7 badges, NewMauville_Entrance] (auto) Caught: KILOWATTREL:49. Party: MANECTRIC:54 DEDENNE:55 EMOLGA:54 PIKACHU:54 ZEBSTRIKA:56 GALVANTULA:59.
 - [10:39, 7 badges, MauvilleCity_PokemonCenter_1F] [10:40, 7 badges, NewMauville_Entrance] Took over run. Party: Manectric L54 (was 1 HP, healing), Dedenne 55, Emolga 54, Pikachu 55, Zebstrika 57, Galvantula 60. Next: Eelektross guardian in New Mauville (trial 2 of 3), then 3rd trial, then Sky Pillar.
 - [11:23, 7 badges, Route110] (auto) Caught: TADBULB:49. Party: MANECTRIC:57 DEDENNE:57 EMOLGA:56 PIKACHU:56 ZEBSTRIKA:58 GALVANTULA:61.
+- [11:43, 7 badges, NewMauville_Entrance] (auto) Caught: EELEKTRIK:49. Party: MANECTRIC:58 DEDENNE:58 EMOLGA:57 PIKACHU:57 ZEBSTRIKA:59 GALVANTULA:62.
