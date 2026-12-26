@@ -3,3 +3,5 @@
 - [1:43, 2 badges, Route110] Team Aqua members stand in a row on Route 110 at (7-10, 82-83), block the road north to Mauville City, talk but never start a battle; the Next line says to get DEVON's goods to Captain Stern in Slateport first.
 - [8:31, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern (a tiny sealed area with a submarine, the sprites of rival Brendan at the top), I cannot find Team Aqua or the next step; the quest log still says Dive on Route 128 to reach the Seafloor Cavern.
 - [9:00, 7 badges, SootopolisCity] Sootopolis Gym entrance at (31,32) is blocked by water and Archie at (31,33); I have HM03 Surf and the Badges but no Surf-capable Pokémon, and no way to reach the gym door on foot.
+- [9:26, 7 badges, NewMauville_Entrance] New Mauville entrance door is locked ("The door is locked.") from Route 110 side, and the Aggron trial is inside; not sure how to open it.
+- [9:30, 7 badges, MauvilleCity_Gym] Wattson is not in Mauville Gym (his spot is empty) and the New Mauville door is locked; where does Wattson stand to give the Basement Key?

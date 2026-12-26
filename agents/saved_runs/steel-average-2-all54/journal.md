@@ -72,3 +72,6 @@
 - [9:01, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [9:08, 7 badges, Route128] [9:08, 7 badges, Route128] Took over again. Team: Magneton L58, Perrserker L54, Kingambit L51, Bronzong L50, Klinklang L54, Togedemaru L49. Next: Dive on Route 126 into Sootopolis for badge 8 (Wallace in Cave of Origin area). Team Aqua hideout in Lilycove cove still open.
 - [9:18, 7 badges, SootopolisCity] [9:17, 7 badges, CaveOfOrigin_B1F] Wallace told me: Sky Pillar answers only after 3 trials (Klefki at Rusturf Tunnel first). Plan: badge 8 Juan at Sootopolis Gym (Archie/Maxie were blocking gym door earlier), then Sky Pillar trials.
+- [9:26, 7 badges, NewMauville_Entrance] (auto) Caught: SKARMORY:49. Party: MAGNETON:59 PERRSERKER:54 KINGAMBIT:52 BRONZONG:51 KLINKLANG:55 TOGEDEMARU:50.
+- [9:29, 7 badges, NewMauville_Entrance] (auto) Caught: CUFANT:33. Party: MAGNETON:59 PERRSERKER:54 KINGAMBIT:52 BRONZONG:51 KLINKLANG:55 TOGEDEMARU:50.
+- [9:31, 7 badges, NewMauville_Entrance] (auto) Caught: KLEFKI:49. Party: MAGNETON:59 PERRSERKER:54 KINGAMBIT:52 BRONZONG:51 KLINKLANG:55 TOGEDEMARU:50.

@@ -68,3 +68,5 @@
 - [8:28, 7 badges, Route127] [8:28, 7 badges, Route127] Took over run again (steel-average-1-all54). Party: Klinklang L54, Kingambit L56, Klefki L51, Doubladé L53, Lucario L50, Tinkaton L48. Next: Dive on Route 128 to Seafloor Cavern (Team Aqua), then Sootopolis gym (8th badge).
 - [8:32, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [9:04, 7 badges, RusturfTunnel] [8:40, 7 badges, RusturfTunnel] Trial 1 of 3 passed (Klefki caught, Master Ball + Iron Plate). Next trial: Aggron on Route 110 (New Mauville), then the 3rd. Then Sky Pillar (Route 131). Sootopolis gym blocked by water/Archie for now.
+- [9:11, 7 badges, MauvilleCity_PokemonCenter_1F] [9:10, 7 badges, NewMauville_Entrance] Took over run (steel-average-1-all54). Healing, then Aggron trial in NewMauville_Inside (trial 2 of 3), then 3rd trial, then Sky Pillar.
+- [9:19, 7 badges, NewMauville_Entrance] (auto) Caught: COPPERAJAH:49. Party: KLINKLANG:58 KINGAMBIT:58 KLEFKI:55 DOUBLADE:56 LUCARIO:53 TINKATON:51.
