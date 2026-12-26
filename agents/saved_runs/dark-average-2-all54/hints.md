@@ -3,3 +3,5 @@
 - [6:32, 6 badges, LavaridgeTown_PokemonCenter_1F] Mossdeep is blocked by Team Aqua's Wailmer in the water at Lilycove (76,12); the quest log says Team Magma on Jagged Pass but Magma Hideout is done. Where is Team Aqua's hideout, and how do I get past the Wailmer to Surf to Mossdeep?
 - [7:30, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern, four Team Aqua submarine objects (named brendan rival sprites, 'SUBMARINE EXPLORER 1') block the only path north at row 4 and the quest says Dive to reach the cavern; I cannot get past them.
 - [7:50, 7 badges, Underwater_Route126] After the Rayquaza scene on Route 126 the quest says find Wallace in the Cave of Origin, but I cannot find a way to the Cave of Origin from Sootopolis by walking, surfing or diving.
+- [8:56, 7 badges, SootopolisCity] After Sky Pillar, the Sootopolis storm story: where do I go next, and why is the Sootopolis Gym unreachable (go to Gym says something blocks the way)?
+- [9:04, 7 badges, SootopolisCity] Next says Maxie and Archie are still in Sootopolis City and to hear them out; I can't find them on the map. Where are they, and what triggers the next step?

@@ -68,3 +68,11 @@
 - [8:50, 6 badges, VerdanturfTown_PokemonCenter_1F] [8:50, 6 badges, RusturfTunnel] Won Island-trial guardian Drapion (Trial 1 of 3, got Dread Plate + Master Ball). Drapion went to PC (party full). Next trial: Sharpedo at Abandoned Ship (Route 108) per Karen's call. Drapion is Poison/Dark (Dark moves resisted by it; Foul Play worked).
 - [8:55, 6 badges, DewfordTown_PokemonCenter_1F] [8:56, 6 badges, AbandonedShip_Deck] Trial 2 passed (Sharpedo guardian, Dark-type trial; Sharpedo hit very hard, lost Zoroark+Thievul52 to it; Foul Play from Thievul50 won). Got Mega Ring + Sharpedonite + Master Ball. Sharpedo joined but went to PC (party full). One guardian left (trial 3). Consider swapping team in PC.
 - [9:00, 6 badges, Route120] (auto) Caught: MUK_ALOLA:42. Party: LIEPARD:50 ZOROARK:49 MIGHTYENA:49 THIEVUL:50 THIEVUL:52 SHARPEDO:49.
+- [9:01, 6 badges, FortreeCity_PokemonCenter_1F] [9:00 took over at Route120] 6 badges. Team: Thievul50/52, Zoroark49, Mightyena49, Liepard50 (poisoned), Sharpedo49. Next: Mossdeep Gym (twins). Heal before gym.
+- [9:20, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: LIEPARD:52 ZOROARK:51 MIGHTYENA:50 THIEVUL:52 THIEVUL:54 SHARPEDO:49. Theirs: CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52.
+- [9:23, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [9:23, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: LIEPARD:52 ZOROARK:52 MIGHTYENA:51 THIEVUL:53 THIEVUL:55 SHARPEDO:50.
+- [9:24, 7 badges, MossdeepCity_Gym] [9:20, 7 badges, MossdeepCity_Gym] MIND BADGE (7) from Tate&Liza (double battle, auto won, Claydol/Medicham etc). Got TM45 Calm Mind. Team: Liepard52, Zoroark51, Mightyena50, Thievul52, Thievul54, Sharpedo49. Next: check state for Next step (Meteor Falls/Sootopolis/Victory Road?).
+- [9:28, 7 badges, MossdeepCity_SpaceCenter_2F] [9:28, 7 badges, MossdeepCity_SpaceCenter_2F] Took over. Team: Liepard53, Zoroark52, Mightyena51, Thievul53, Thievul55, Sharpedo50. Next: Team Magma raid at Space Center, join Steven vs Maxie.
+- [9:38, 7 badges, SeafloorCavern_Room1] (auto) Caught: UMBREON:49. Party: LIEPARD:53 ZOROARK:53 MIGHTYENA:51 THIEVUL:53 THIEVUL:55 SHARPEDO:51.
+- [9:39, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

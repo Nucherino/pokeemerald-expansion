@@ -1,10 +1,10 @@
-# Agent reports, Dec 26 00:25
+# Agent reports, Dec 26 00:40
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (1)
 
-### dark-average-2-all54 (7 badges, playing)
+### dark-average-2-all54 (8 badges, playing)
 - **5:15 Route120**: catch: for a wild Dark-type Absol at 40% HP it threw all remaining Balls (Great, Premier, 2 Poke) across successive calls, each reported as 'Balls: 1 thrown, left none', and missed every one, so 4 Balls went with no capture. Missing the ball count (ball limit per call) makes it look like only one Ball was used. Please check that the throws and the Ball count are right.
 
 ## Issues (10)
@@ -15,19 +15,19 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:15 PetalburgCity_PokemonCenter_1F**: Norman's gym (Petalburg, 5th badge) for an all-Dark team: every Dark move and Fire move we have is neutral against his Normal team (Spinda, Vigoroth, Kecleon, Linoone, Slaking L34), so there is no type answer; the fight ran 31 turns and we lost. Nothing on the way (Route 104/Petalburg) hints that a Fighting-type or power boost is needed, and the Dark-only rule leaves few answers, so the gym reads as a level wall. Maybe note it or give a Fighting TM.
 - **5:20 DewfordTown_PokemonCenter_1F**: Rival May's Route 119 team (Grapploct L27, Hariyama L27, Machop L27, Lucario L29) beat our L37-38 Dark team in 14 turns: Dark types take double damage from Fighting and our only Dark-resisting options are scarce in a Dark monotype. After the loss the game returned us to Dewford Town's Pokemon Center, far from the fight, instead of the nearest centre.
 
-### dark-average-1-all54 (6 badges, playing)
+### dark-average-1-all54 (7 badges, playing)
 - **0:34 RustboroCity_PokemonCenter_1F**: Walking toward Roxanne's gym, trainer TOMMY (Geodude L10, Dwebble L10) beat my Zorua L13, Purrloin L10, Nickit L8 in 9 turns, and I paid ¥104 as a loss. The party is weak to Rock and has only Normal attacks that do little; the path to the first gym seems tougher than the early levels suggest.
 - **2:28 SlateportCity_OceanicMuseum_1F**: Dock sent me to deliver the Devon goods to CAPT. STERN, but Stern was not in the Shipyard or in the Oceanic Museum 2F (only a disguised Team Aqua grunt there). The parcel vanished after beating that grunt and the quest moved on to Wattson with no sign of Stern; the handover is unclear to the player. Stern should be visibly placed in the museum, or the Dock/grunt text should say what happened.
 - **7:01 Route119**: Wild Qwilfish Hisui (Lv42) on Route 119: throwing 5 Balls (the catch call used all Poke Balls, Premier and Great included) did not catch it, and the bag then showed no Balls at all, although earlier it listed 3 Poke Balls. The Ball throws at full HP are wasted; the catch call should weaken first or stop when the Balls run out.
 
-### dark-average-2-all54 (7 badges, playing)
+### dark-average-2-all54 (8 badges, playing)
 - **2:16 Route112**: Route 112: two Magma grunts at (26,30)/(27,30) block the only road to Lavaridge and the cable car. They just repeat 'we're not to let anyone pass' and never start a battle when talked to or walked into. The travel tool says to come back after Meteor Falls, so the road is closed by story and the grunts give no way past. Nothing in the game says that clearly to the player.
 - **5:13 Route120**: Wild HOUNDOOM (Dark, a type we can use) was knocked out by a 'Power Gem' hit before I could throw a Ball, so it can't be caught. Hard to tell when a catchable wild Pokemon is at low HP; the catch tool should weaken it only to a safe point, not KO it. Also the Pokemon Center/Gym leaders' Winona team (Lv40-44) beat our Lv38-41 Dark team; the step from Flint/Edwardo to Winona is steep.
 - **5:51 Route122**: Catching is hard to control: the catch tool KOs wild targets (Houndoom, Zoroark fainted before a ball), and after a Great Ball missed twice, a 'fight' with repeat=3 logged "Aaa used the Great Ball" and the Premier Ball vanished from the bag with no message, leaving 0 balls. Please keep the Balls count visible and don't use balls without a choice.
 
 ## Ideas (0)
 
-## Reviews (18)
+## Reviews (19)
 
 ### dark-average-0-all54 (7 badges, playing)
 - **0:51 RustboroCity_Gym**: Score 4. Roxanne's gym was fun to win with a close finish, and the trainer-leader fights feel like a real test. Dark moves are neutral into Rock/Ground, so a DARK monotype team leans hard on the one fire mon for gyms, and one critical Rock Tomb took out Houndour at once with no warning. The team felt fragile but workable; the Pokemon Center being near the gym made retries painless.
@@ -38,13 +38,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:30 FortreeCity_Gym**: 6/10. Winona's gym was a satisfying climb: her flyers (Dodrio, Pelipper, Swellow, Skarmory, Swablu) hit hard and healed themselves, so the fight felt earned. What dragged was Roost stalls: Swellow healed back to ~56% over and over while my Dark moves barely dented it, and Winona's Hyper Potions undid Liepard's Knock Off chip damage. Our all-Dark team has no answer to Fairy/Steel/Fighting, and having to swap through five Pokémon at low HP made the gym feel like attrition rather than skill. Swablu being Fairy/Flying in this hack is a surprise (Dark is halved against it), so that's worth noting for players. The team felt powerful at level 42-44 but thin on Fire moves once Houndoom fainted.
 - **8:18 MossdeepCity_Gym**: 8/10. Since Fortree the Dark monotype feels powerful: Thief, Night Slash and Foul Play hit the Psychic-heavy Mossdeep gym hard, and the double battles with Tate & Liza are fun to read and to win. The Mind Badge reward (Calm Mind TM, the twins' banter) is a nice touch. What dragged: the Mossdeep Trick House-style gym has a long string of trainers before the leaders, and the Route 119 Fighting/Steel rivals (Grapploct, Hariyama, Lucario) were a wall that took two losses to learn. Team felt strong against bosses: Thievul, Liepard and Mightyena carry, and Houndoom's Fire coverage was key. I could not tell at a glance which gym trainers were reachable, so the 'no way to them from this spot' lists in state were the only guide.
 
-### dark-average-1-all54 (6 badges, playing)
+### dark-average-1-all54 (7 badges, playing)
 - **1:01 RustboroCity_Gym**: Score 3. Fun: the dark-only team has a clear identity, Zorua's Illusion is a nice touch, and Roxanne's gym was a fair fight once Nickit got Mud Shot against the rock types. Dragged: wild Pokémon on Route 116 and 104 beat my team early, and it was hard to train because the battles drain HP and wild encounters stop often. Confusing: the early team has only Normal attacks until you find TMs, and the Dark type's usable moves (Snarl, Thief) are bought late. Team feels weak until about L15; Snarl is the core attack.
 - **2:14 DewfordTown_Gym**: Score 4. Brawly was the first real wall for a Dark monotype: Fighting resists Dark, so Bite, Snarl and Assurance do half damage, and Makuhita's Force Palm two-shot my healthy Liepard and Mightyena. Winning came down to Zorua's Normal-type Scratch, so the team needs Normal or Ground coverage (Mud Shot, Rock Tomb) before gyms like this. The Zorua illusion showing as Thievul in the battle text is fun but confusing when you read the party. Fun, but the Fighting gym needs a clearer warning or a Normal move early.
 - **5:00 PetalburgCity_WallysHouse**: 8/10 so far: the Dark-only monotype is a fun, distinctive challenge, and Zoroark, Thievul and Mightyena feel strong once trained. But the Normal-type gym (Norman) is a wall for an all-Dark team: Dark moves are neutral on every Normal type, so the first attempt at L30-33 lost badly to Slaking, and the fix was grinding about 10 levels on Route 104. A hint or a TM that gives more coverage before Norman would help. The Route 104 wild pool also ran dry fast, and the gym-trainer gauntlet on the way to Norman is long enough to wear the party down.
 - **6:53 FortreeCity_Gym**: 6/10 so far: Dark monotype is a fun, distinctive team and Thievul/Zoroark carry it, but Dark has few answers to Flying, Fairy and Steel, so Winona's flock and Altaria/Skarmory were grind-heavy. Gym leaders' teams are levelled well above the trainers' around them, which made Norman a loss at first. Winona's gym trainers are a good mix of bird Pokémon and the Brave Bird TM gift is a nice touch.
+- **9:24 MossdeepCity_Gym**: 8/10 so far. The Mossdeep gym is a fun double battle with the twins, and the Dark-type team steamrolls Psychic types, so it feels rewarding but a bit easy with Dark coverage. The gym's long walk-around loop made the go tool time out a few times, which was tedious, and the gym has many trainers (eleven). The island trials gave a nice story variety. Team-building with TMs and held items feels satisfying.
 
-### dark-average-2-all54 (7 badges, playing)
+### dark-average-2-all54 (8 badges, playing)
 - **0:26 RustboroCity_Gym**: Score 4/5. Fun: Roxanne's gym fight was quick and clear, the Exp Share spreads XP well so the whole team levels together, and learning Snarl on Nickit felt rewarding. Dragged a little: walking Route 104 to Rustboro with lots of small trainers and no real new Dark options on the way. Confusing: the move-forget screen asks you to press A on the move to forget with no clear cursor, so I had to guess the controls. Team and type: a Dark/Fighting Scraggy with Dark Nickit, Poochyena and Purrloin feels coherent, but Dark is thin in early Gym matchups, so Low Kick and Payback carried the fight.
 - **1:30 DewfordTown_Gym**: Brawly was winnable only after training; the dark monotype makes Fighting gyms hard, and the Route 104 wild grass gave good XP with Exp Share. The gym trainers before Brawly (Laura, Lilith, Takao, Cristian, Jocelyn) gave a lot of damage in a row, and the Pokémon Center in Dewford was reached only after a long walk back. Fun so far; the dark type is a real challenge.
 - **2:08 MauvilleCity_Gym**: Badge 3 (Dynamo, Wattson) won at about 1:58 with a Dark team around L26-28. Wattson's door traps were a fun touch, and the Wally scene before the gym was a nice story beat. The Mauville gym trainers were mostly easy, but the 16-turn Wattson fight with Thievul down to 28/81 shows Electric-types can wear a Dark monotype down; a bit more coverage would help. Overall the pace is good.
@@ -58,21 +59,23 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### dark-average-0-all54 (7 badges, playing)
 - **8:19 MossdeepCity_Mart**: Mart buy list (SHOP, CB2_BuyMenu): clear and readable, with the description and 'In Bag' count on the right. Two small things: the list shows only 7 items with no scroll bar or 'more' arrow, so you cannot tell there are more items below until you press DOWN; and it does not show how many you can afford. Change I'd want: a small scroll bar or ▼ arrow on the list, and the max you can afford shown when you pick a quantity.
 
-### dark-average-1-all54 (6 badges, playing)
+### dark-average-1-all54 (7 badges, playing)
 - **1:01 RustboroCity_Gym**: Teaching a TM (e.g. TM18 Snarl via use_item) asks to replace a move but it is not clear which one is forgotten; the pick shows the move only after 'Poof!'. Better: show a list with the move to forget chosen first, and a clear confirm before the move is lost.
 
-### dark-average-2-all54 (7 badges, playing)
+### dark-average-2-all54 (8 badges, playing)
 - **0:40 RusturfTunnel**: Battle screen with FIGHT open: layout is clear and readable, the HP bars and names are easy to follow. One improvement: the foe's types and the move PP are only visible by opening the FIGHT sub-menu or the summary, so in a fight it is hard to tell at a glance which of my moves are empty (Low Kick showed PP 0 only after I used it). Showing the move type and PP in the move list, and the foe's type icons on its bar, would make it more modern and quicker to read.
 - **7:20 MossdeepCity_PokemonCenter_1F**: PokéNav > HOENN MAP (full view): the map is hard to read. Icons for towns, the player's position and the visited/unvisited spots look alike, the name box covers the sea in the bottom right, and there is no legend or highlight for places you can Fly to. Change: a small legend (town, Pokémon Center, gym, unvisited) and a cursor that marks the current position clearly, plus a mark on the flyable towns.
 
-## Lost, and asked for help (15)
+## Lost, and asked for help (20)
 
 ### dark-average-0-all54 (7 badges, playing)
 - **2:07 SlateportCity_SternsShipyard_1F**: Capt. Stern went off somewhere after DOCK asked me to find him with Devon's goods; I don't know where he is in Slateport.
 - **2:23 DewfordTown_PokemonCenter_1F**: May's Lucario on Route 110 beats our all-Dark team (Dark is resisted by Fighting/Steel; Aura Sphere is super effective on Dark). Is there a better way to get past her or a trainer to train on before the Mauville gym?
 - **8:41 Underwater_SeafloorCavern**: Seafloor Cavern on Route 128 is a tiny dead end holding only Team Aqua's submarine (four sprites labelled rival brendan, which are the sub). The quest line still says to dive there. Where is Archie / Team Aqua now?
+- **8:47 Underwater_SeafloorCavern**: In Seafloor Cavern (Underwater_SeafloorCavern) after diving on Route 128, the room is a small pool with a 'SUBMARINE EXPLORER 1' submarine and no visible path onward; the quest says Team Aqua went under the sea. Where do we go next to find Archie / Team Aqua?
+- **9:26 Route108**: Abandoned Ship deck entrance on Route 108 (door at 29,6) will not open when walked onto; go says something blocks the way. Need to reach the Sharpedo trial in AbandonedShip_Deck.
 
-### dark-average-1-all54 (6 badges, playing)
+### dark-average-1-all54 (7 badges, playing)
 - **0:06 Route103**: Quest says meet Prof. Birch's child on Route 103 north of Oldale Town, but I walked Route 103 and only found trainers named boy, no child; where exactly is the rival?
 - **1:34 Route104_MrBrineysHouse**: Devon Goods delivered to Mr Stone in Rustboro; next the sailor who goes to Dewford Town. Mr Briney's house on Route 104 is empty and May said Briney headed to his cottage by the sea; where is the sailor/boat to Dewford?
 - **2:25 SlateportCity_SternsShipyard_2F**: Dock sent me to find CAPT. STERN to deliver DEVON GOODS; he is not in Stern's Shipyard 1F or 2F and the Slateport City map shows no Stern. Where is Captain Stern?
@@ -80,11 +83,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:19 LilycoveCity**: Route 124 to Mossdeep is blocked by a Team Aqua Wailmer at Lilycove (message: come back after Team Aqua's hideout). Where is the Team Aqua hideout / what story step opens the sea route?
 - **7:42 MtChimney**: Next step says Team Magma hides on Jagged Pass below Mt. Chimney, but I see no Magma grunts there; where exactly do I find them to continue to Mossdeep?
 - **8:40 LilycoveCity**: Mossdeep sea route is blocked by a Team Aqua Wailmer trainer at (76,12) in Lilycove cove, 'come back after Team Aqua's hideout'; I beat the grunts in AquaHideout_B1F and the trainer at (73,15) only says 'get lost' when talked to. Where is the rest of the Aqua hideout story?
+- **9:34 Underwater_SeafloorCavern**: In Underwater Seafloor Cavern (entered by Dive on Route 128), a submarine (the 'SUBMARINE EXPLORER 1' sprites) blocks the only way north; I can't get past it. What is the next step?
 
-### dark-average-2-all54 (7 badges, playing)
+### dark-average-2-all54 (8 badges, playing)
 - **2:49 Route112**: The route to LavaridgeTown and its Gym is blocked: the go/route says two MAGMA grunts before the cable car on Route 112 must be dealt with, and to come back after Team Magma at Meteor Falls. Where is the story event, and how do I reach Lavaridge Gym?
 - **6:19 MagmaHideout_1F**: Next says Team Magma hides on Jagged Pass below Mt. Chimney, but I cannot find the grunt or a way forward in MagmaHideout_1F; the boulders there were removed by the tool, and the sea to Mossdeep is still blocked.
 - **6:32 LavaridgeTown_PokemonCenter_1F**: Mossdeep is blocked by Team Aqua's Wailmer in the water at Lilycove (76,12); the quest log says Team Magma on Jagged Pass but Magma Hideout is done. Where is Team Aqua's hideout, and how do I get past the Wailmer to Surf to Mossdeep?
 - **7:30 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern, four Team Aqua submarine objects (named brendan rival sprites, 'SUBMARINE EXPLORER 1') block the only path north at row 4 and the quest says Dive to reach the cavern; I cannot get past them.
 - **7:50 Underwater_Route126**: After the Rayquaza scene on Route 126 the quest says find Wallace in the Cave of Origin, but I cannot find a way to the Cave of Origin from Sootopolis by walking, surfing or diving.
+- **8:56 SootopolisCity**: After Sky Pillar, the Sootopolis storm story: where do I go next, and why is the Sootopolis Gym unreachable (go to Gym says something blocks the way)?
+- **9:04 SootopolisCity**: Next says Maxie and Archie are still in Sootopolis City and to hear them out; I can't find them on the map. Where are they, and what triggers the next step?
 

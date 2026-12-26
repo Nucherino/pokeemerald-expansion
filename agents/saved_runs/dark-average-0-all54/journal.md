@@ -73,3 +73,5 @@
 - [8:29, 7 badges, MossdeepCity_StevensHouse] [8:29, 7 badges, Mossdeep] Healed. Beat Team Magma grunts at Space Center; Steven+Maxie/Tabitha double battle won (auto; Liepard fainted in it, healed). Got HM08 Dive from Steven. Next: Dive on Route 128 to Seafloor Cavern (Team Aqua). Team L50-53, Liepard/Thievul/Mightyena strong.
 - [8:42, 7 badges, SeafloorCavern_Room1] (auto) Caught: UMBREON:49. Party: MIGHTYENA:54 LIEPARD:53 THIEVUL:54 OBSTAGOON:51 HOUNDOOM:49 MIGHTYENA:53.
 - [8:44, 7 badges, SeafloorCavern_Room1] (auto) Caught: ARIADOS:49. Party: HOUNDOOM:49 LIEPARD:53 THIEVUL:54 OBSTAGOON:51 MIGHTYENA:55 MIGHTYENA:53.
+- [8:47, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [9:02, 7 badges, Route128] [9:02, 7 badges, Route128] Seafloor Cavern done: Archie beaten (team L40-44, easy). Route to Seafloor Cavern: go(SeafloorCavern_Room9) then go(17,42). Next: dive Route 126 to Sootopolis, Steven, Wallace in Cave of Origin. Mightyena at 0 HP, healing first.

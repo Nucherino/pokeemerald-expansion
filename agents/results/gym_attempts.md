@@ -13,7 +13,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 3 | 1.0 | -1.0 | 5.0 |
 | NORMAN | 3 | 1 | 1.7 | 1.7 | 14.3 |
 | WINONA | 3 | 1 | 1.7 | 0.0 | 9.3 |
-| TATE_AND_LIZA | 2 | 2 | 1.0 | 0.0 | 12.0 |
+| TATE_AND_LIZA | 3 | 3 | 1.0 | 0.7 | 12.3 |
+| JUAN | 1 | 1 | 1.0 | 5.0 | 21.0 |
 
 ## dark-average-0-all54
 
@@ -74,6 +75,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+2 above; before: 9 wild, 58 trainers, 108 min)
   - THIEVUL:46 MURKROW:41 ZOROARK:43 MIGHTYENA:43 LIEPARD:43 THIEVUL:43
   - against DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **TATE_AND_LIZA, try 1: won** (+2 above; before: 13 wild, 41 trainers, 147 min)
+  - LIEPARD:52 ZOROARK:51 MIGHTYENA:50 THIEVUL:52 THIEVUL:54 SHARPEDO:49
+  - against CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
 
 ## dark-average-2-all54
 
@@ -104,3 +108,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+1 above; before: 14 wild, 48 trainers, 103 min)
   - THIEVUL:53 SABLEYE:50 MIGHTYENA:50 OBSTAGOON:47 SCRAFTY:49 LIEPARD:51
   - against CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: won** (+5 above; before: 21 wild, 38 trainers, 106 min)
+  - ZOROARK:51 SABLEYE:56 OBSTAGOON:53 LIEPARD:58 SCRAFTY:55 THIEVUL:61
+  - against CRAWDAUNT:55 LUDICOLO:55 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
