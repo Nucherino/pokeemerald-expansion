@@ -69,3 +69,5 @@
 - [12:21, 8 badges, Route111] (auto) Caught: HIPPOWDON:58. Party: STEELIX:58 GOLEM:60 SANDSLASH:58 MUDSDALE:58 GARCHOMP:58 KROOKODILE:62.
 - [12:32, 8 badges, AncientTomb] [takeover 12:35] Great Tusk (Ancient Tomb, needs FLASH from party menu on Golem to open inner wall) KO'd by accident; Legends now 3 of 3 done. Next: rematch 4 gym leaders (Wattson, Flannery, Roxanne, Brawly planned) then Victory Road. Note: heal jumped to Lilycove.
 - [12:35, 8 badges, Route121] (auto) Caught: EXCADRILL:60. Party: GARCHOMP:59 GOLEM:61 MUDSDALE:59 KROOKODILE:64 STEELIX:58 TING_LU:51.
+- [12:39, 8 badges, Route121] (auto) Caught: SANDACONDA:60. Party: GARCHOMP:59 GOLEM:61 MUDSDALE:59 KROOKODILE:64 STEELIX:58 TING_LU:51.
+- [12:45, 8 badges, Route121] (auto) Caught: DONPHAN:60. Party: KROOKODILE:64 GOLEM:62 MUDSDALE:60 STEELIX:59 TING_LU:52 GARCHOMP:60.
