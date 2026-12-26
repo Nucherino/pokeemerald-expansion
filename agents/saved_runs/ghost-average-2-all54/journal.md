@@ -88,3 +88,43 @@
 - [12:15, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
 - [12:19, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: BRAMBLEGHAST:63 DUSCLOPS:66 HOUNDSTONE:63 TREVENANT:62 NOCTOWL:64 BANETTE:70. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
 - [12:24, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [12:32, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: BRAMBLEGHAST:64 DUSCLOPS:67 HOUNDSTONE:63 TREVENANT:63 NOCTOWL:65 BANETTE:71. Theirs: JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [12:35, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [12:35, 8 badges, FortreeCity_Gym] Winona rematch won (auto, 15 turns) at FortreeCity_Gym. Victory Road gate needs 4 leader rematches: done Flannery, Wattson, Winona, (Juan per notes). Still: ROXANNE, BRAWLY, NORMAN, TATE&LIZA per quest log. Next: Rustboro gym (Roxanne).
+- [12:38, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: BANETTE:71 DUSCLOPS:67 HOUNDSTONE:64 TREVENANT:63 NOCTOWL:66 BRAMBLEGHAST:64. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [12:41, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [12:43, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: NOCTOWL:66 DUSCLOPS:68 HOUNDSTONE:64 TREVENANT:64 BANETTE:71 BRAMBLEGHAST:65. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [12:45, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [12:47, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: BRAMBLEGHAST:65 DUSCLOPS:68 HOUNDSTONE:65 TREVENANT:64 BANETTE:72 NOCTOWL:66. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [12:51, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [12:53, 8 badges, PetalburgCity] Rematches won: Winona, Roxanne, Brawly, Norman (all auto). Still needed: TATE&LIZA (Mossdeep gym) for Victory Road gate; Juan possibly. go(TATE) is walking to Mossdeep in background.
+- [13:02, 8 badges, Route121] (auto) Caught: LAMPENT:61. Party: BRAMBLEGHAST:66 DUSCLOPS:69 HOUNDSTONE:66 TREVENANT:65 BANETTE:72 NOCTOWL:67.
+- [13:17, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [13:37, 8 badges, EverGrandeCity_PokemonCenter_1F] [13:37] Took over run at VictoryRoad_B1F, 8 badges, party BRAMBLEGHAST:66 DUSCLOPS:69 HOUNDSTONE:66 TREVENANT:65 BANETTE:72 NOCTOWL:67 (+LAMPENT:61 in PC/party?). Plan: finish Victory Road (trainer MICHELLE left), heal, then Ever Grande City League. Stock up REVIVES/Hyper Potions at league mart.
+- [13:48, 8 badges, EverGrandeCity_PokemonLeague_1F] [13:52] Beat MAY (rival, Ever Grande, auto). Healed at League hall, bought 6 Full Restore, 6 Max Potion, 4 Revive. Next: Elite Four rooms + champion WALLACE. Victory Road route: go(to=WALLACE) walks it (plain go to Pokemon League loops).
+- [13:48, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: BRAMBLEGHAST:70 DUSCLOPS:73 HOUNDSTONE:70 TREVENANT:69 BANETTE:76 NOCTOWL:70. Theirs: MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [13:52, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to SIDNEY: MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68. Party: BRAMBLEGHAST:71 DUSCLOPS:74 HOUNDSTONE:70 TREVENANT:69 BANETTE:77 NOCTOWL:70.
+- [13:53, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 2. Party: BRAMBLEGHAST:71 DUSCLOPS:74 HOUNDSTONE:70 TREVENANT:69 BANETTE:77 NOCTOWL:70. Theirs: MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [13:54, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 2. Party: BRAMBLEGHAST:71 DUSCLOPS:74 HOUNDSTONE:70 TREVENANT:69 BANETTE:77 NOCTOWL:71. Theirs: MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [13:55, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:56, 8 badges, EverGrandeCity_SidneysRoom] [13:55] Beat SIDNEY (Elite Four 1/4) by auto, 6 turns, team around Lv70-77. Healing, then PHOEBE next.
+- [13:56, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: BRAMBLEGHAST:71 DUSCLOPS:74 HOUNDSTONE:71 TREVENANT:70 BANETTE:77 NOCTOWL:71. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [13:59, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:59, 8 badges, EverGrandeCity_PhoebesRoom] [13:58] Beat PHOEBE (Elite Four 2/4) by auto. Next GLACIA, then DRAKE, then WALLACE.
+- [13:59, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: BRAMBLEGHAST:72 DUSCLOPS:75 HOUNDSTONE:71 TREVENANT:70 BANETTE:78 NOCTOWL:71. Theirs: DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [14:04, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70. Party: BRAMBLEGHAST:72 DUSCLOPS:75 HOUNDSTONE:72 TREVENANT:70 BANETTE:78 NOCTOWL:72.
+- [14:06, 8 badges, EverGrandeCity_PokemonLeague_1F] [14:06] Lost to GLACIA by auto (16 turns; team Ghost, no SE moves vs Water/Ice). Taught Dusclops ROCK_TOMB (TM06, replaced Shadow Punch) - SE vs all Glacia's Ice/Water. Overheat/Volt Switch not learnable by any of ours. Rematch Glacia turn-by-turn, Dusclops Rock Tomb, Brambleghast Power Whip vs Water.
+- [14:06, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 2. Party: BRAMBLEGHAST:72 DUSCLOPS:75 HOUNDSTONE:72 TREVENANT:70 BANETTE:78 NOCTOWL:72. Theirs: MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [14:08, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [14:09, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: BRAMBLEGHAST:73 DUSCLOPS:76 HOUNDSTONE:72 TREVENANT:71 BANETTE:79 NOCTOWL:72. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [14:11, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [14:11, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: BRAMBLEGHAST:74 DUSCLOPS:76 HOUNDSTONE:72 TREVENANT:71 BANETTE:79 NOCTOWL:73. Theirs: DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [14:14, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [14:14, 8 badges, EverGrandeCity_GlaciasRoom] [14:15] Beat GLACIA (3/4) turn by turn: Brambleghast Power Whip/Phantom Force, Dusclops Rock Tomb finished Mega Glalie (Ice/Rock). Next DRAKE then WALLACE. Glalie crunch hits Ghost SE, careful.
+- [14:14, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: BRAMBLEGHAST:74 DUSCLOPS:77 HOUNDSTONE:73 TREVENANT:72 BANETTE:80 NOCTOWL:73. Theirs: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70.
+- [14:19, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [14:19, 8 badges, EverGrandeCity_DrakesRoom] [14:20] Beat DRAKE (4/4) by auto, 16 turns. Next: champion WALLACE (Water team: Power Whip, Rock Tomb good).
+- [14:19, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: BRAMBLEGHAST:75 DUSCLOPS:78 HOUNDSTONE:74 TREVENANT:72 BANETTE:80 NOCTOWL:74. Theirs: WAILORD:66 TENTACRUEL:66 LUDICOLO:67 WHISCASH:68 MILOTIC:69 GYARADOS:72.
+- [14:22, 8 badges, EverGrandeCity_HallOfFame] Champion WALLACE beaten (Wailord, Ludicolo, Milotic, Tentacruel, Whiscash, Mega Gyarados). Hall of Fame reached; credits rolling. Brambleghast won 4 of 6 by Power Whip; Dusclops Rock Tomb (4x vs Gyarados Water/Flying) finished Mega Gyarados after a Full Restore/switch. Run complete.
+- [14:22, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER. Champion reached: Hall of Fame and credits done (play time 14:24, 8 badges). Final team Brambleghast L76, Dusclops L78, Houndstone L74, Trevenant L73, Banette L81, Noctowl L74. Wallace beaten with Brambleghast Power Whip and Dusclops Rock Tomb.
+- [14:22, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER. Champion reached: Hall of Fame and credits done (play time 14:24, 8 badges). Final team Brambleghast L76, Dusclops L78, Houndstone L74, Trevenant L73, Banette L81, Noctowl L74. Wallace beaten with Brambleghast Power Whip and Dusclops Rock Tomb.

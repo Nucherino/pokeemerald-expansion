@@ -5,3 +5,4 @@
 - [11:12, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokemon faced ("Legends faced 0 of 3") and 4 gym leaders rematched; where are the legendaries to face in this hack, and how do I get to Victory Road?
 - [11:17, 8 badges, SootopolisCity_PokemonCenter_1F] The quest log says Victory Road opens after facing 3 legendary Pokémon and beating 4 gym leaders again; I have faced 1 (Spectrier in Cave of Origin B1F), but I don't know where the other two legendaries are or where the LEGENDS entry is.
 - [11:56, 8 badges, MauvilleCity_PokemonCenter_1F] Where is the third legendary Pokémon for Victory Road (Legends faced 2 of 3)? I went into Marine Cave via dive from Route 105 but found only a dead-end underwater pocket with no legend.
+- [13:43, 8 badges, EverGrandeCity] Ever Grande City: the Pokemon League road from Victory Road keeps looping (go says 'going round in a loop'); where is the gate to the Pokemon League and what must be done first?
