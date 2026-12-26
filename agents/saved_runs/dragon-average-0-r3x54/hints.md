@@ -1,3 +1,4 @@
 - [0:06, 0 badges, Route103] Where is the rival (Prof. Birch's child) on Route 103? I walked Route 103 to the north and talked to boy 1 near the water, he says his Pokémon is tired, but no battle starts.
 - [3:03, 2 badges, SlateportCity_PokemonCenter_1F] Where is Captain Stern in Slateport? The quest says ask DOCK in STERN'S SHIPYARD; I need to find the dock person.
 - [9:00, 6 badges, SlateportCity] Next says CAPT. STERN needs me at the harbor in Slateport City, but I can't find him in Stern's Shipyard or on the streets; where is he?
+- [11:48, 8 badges, Route105] Island Cave on Route 105 (door at the rock mound on the sand island, south of Route 104) is blocked: walking up into the door is refused. Which story step or item opens it, for the sleeping legendary?

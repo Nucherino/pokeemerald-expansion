@@ -1,10 +1,10 @@
-# Agent reports, Dec 26 12:21
+# Agent reports, Dec 26 12:37
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (2)
 
-### dragon-average-1-r3x54 (7 badges, playing)
+### dragon-average-1-r3x54 (8 badges, playing)
 - **0:15 PetalburgCity_PokemonCenter_1F**: Party changed without explanation: the run notes say BAGON + NOIBAT (caught on Route 101), but now the party is ZIGZAGOON Lv7 + BAGON Lv8 and there is no Noibat in the party or the PC. During the Wally scene on Route 102 a wild Goomy was caught by Wally while my battle was still open, and the catch counter showed 13 balls thrown. Please check whether Noibat was lost and whether Zigzagoon (a Normal type, not allowed in this run) was added by a script.
 - **9:00 SootopolisCity**: Garchomp's "has Mega Evolved into Mega Garchomp!" message repeats over and over (4 times after one battle, 6 times during a walk on Route 126), though it is already Mega. Looks like the mega-evolution announcement is being replayed on every map/battle transition.
 
@@ -13,7 +13,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### dragon-average-0-r3x54 (8 badges, playing)
 - **8:05 FortreeCity_PokemonCenter_1F**: Winona gives TM92 Brave Bird, but the Noivern in the party can't learn it ("Noivern and Brave Bird are not compatible"). The Noivern are the team's Flying types, so the TM is a dead item for them; either make it learnable or give a compatible TM instead.
 
-### dragon-average-1-r3x54 (7 badges, playing)
+### dragon-average-1-r3x54 (8 badges, playing)
 - **1:53 Route110**: Rival MAY on Route 110 (Minun Lv15 Electric/Ice, Icy Wind) wipes an all-dragon team: Icy Wind is 4x vs Flying/Dragon (Noibat) and 2x vs pure Dragon, so Bagon Lv22, Noibat Lv22, Goomy Lv21 each fell in a hit or two. Applin (Grass/Dragon, only Astonish and Withdraw, no attack) cannot do damage at all. The monotype dragon run has almost no answer to Ice here, and the rival rematch fired when I walked into Route 110 with no warning.
 - **2:07 Route110**: Rival May's Froslass (Lv17, Ice/Ghost) with Ice Fang one-shots almost any Dragon-type in the party: Applin, Noibat and Goomy (50 HP) all fainted to one hit each, and Bagon took 32 of 59. Dragon's Ice weakness makes this rival a wall at 3 badges. Lost on Route 110 with Bagon 24, Noibat 23, Goomy 23, Applin 20, Goomy 19.
 - **3:29 MauvilleCity_Gym**: Wattson's Manectric (Lv25, Electric) is far harder than Wattson's other Pokémon for a Dragon-only team: Ice Fang is 4x on Noibat (one-shot from full 65 HP) and about 2x on Goomy/Bagon/Applin (56 dmg, 48 dmg on Applin), and it outspeeds us. Chinchou's Icy Wind plus Confuse Ray also wears us down first. The only real answer seems to be Water Pulse from a full-HP Goomy, so a monotype Dragon team is very reliant on one Pokémon at this gym.
@@ -29,7 +29,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (22)
+## Reviews (23)
 
 ### dragon-average-0-r3x54 (8 badges, playing)
 - **1:24 RustboroCity_Gym**: 8/10 after the Stone Badge: the early route is brisk and the monotype hook (Dragon types only, Dratini/Goomy/Noibat) is a fun constraint to play around. Roxanne's team (Lileep, Geodude, Nosepass) was easy for a team around level 11-13 and the fights are quick. The Petalburg Gym visit with Dad is a short story beat, and Norman does not battle you yet, which is clear enough. The Dragon pool is thin, so the team will need a few catches of Dragon/Flying or dual types before the harder Gyms.
@@ -41,7 +41,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:02 MossdeepCity_Gym**: 6/10 for the stretch since Feather: the story beats (Magma hideout, Archie, Maxie, the Mt Pyre trials, Tate and Liza) are fun and the bosses feel like real fights with good teams. The double battle against Tate and Liza was the highlight but also the most frustrating: Goodra and Tyrantrum got confused and hit themselves, Solrock's Levitate made my Earthquake do nothing, and the Fairy-type Gardevoir ate my Dragon moves. My Dragon-type team felt powerful on paper but had few clean answers to Psychic and Fairy foes, so every boss became a juggling act with items. Dragon-type monotype is a fun constraint that rewards careful team building.
 - **11:14 SootopolisCity_PokemonCenter_1F**: 8/10. Dragon monotype is a fun, distinctive challenge: the Dragon-type roster (Garchomp, Noivern, Goodra, Tyrantrum, Cyclizar) feels strong and the legendary trials are memorable. Juan's gym was a good fight: his Fairy/Water team (Azumarill, Lapras, Whiscash, Kingdra) hits the Dragon team hard, so auto-play left three of my six fainted, which felt earned rather than easy. The mid-game can feel like a checklist of Master Balls and trials. Rayquaza's cutscene is long and needs many button presses; a skip would help. Juan's post-battle text sets up the League's extra requirement (three legendaries and gym-leader vouching), a nice touch.
 
-### dragon-average-1-r3x54 (7 badges, playing)
+### dragon-average-1-r3x54 (8 badges, playing)
 - **0:47 RustboroCity_Gym**: 6/10. The Dragon monotype is a fun constraint, but the early stretch is rough: Dragon-types are scarce, so the team is only Bagon, Noibat and Goomy at low levels against Roxanne's rock team. Confusion from Lileep's Confuse Ray and Ancient Power's super-effective hits on Noibat drained several potions, and Geodude's Rock Tomb one-shot a half-healthy Noibat. Goomy's Water Gun was the real hero against Nosepass (rock is weak to water), which is nice, but a dragon team needs more early dragon options or a clearer way to level up before the first gym. The badge reward and Rock Tomb TM felt good.
 - **1:32 DewfordTown_PokemonCenter_1F**: 8/10 so far. The Dewford gym was fun: the trainers are short and the leader's Meditite/Machop team felt fair at Lv19-20 with three dragons. The monotype idea is interesting, but the pool of pure Dragon types early is thin, so the team stays tiny and vulnerable to Ice and Fairy. Healing and saving at each Pokémon Center made the grind pleasant. Boss fights felt winnable but not comfortably powerful.
 - **4:01 MauvilleCity_Gym**: 6/10. Dragon monotype is a fun concept: Dragon Pulse as the STAB answer, Druddigon, Shelgon and Cyclizar all feel distinct, and the Route 110 wild Cyclizar was a nice surprise. The stretch dragged in the Wattson fights: the Manectric outspeeds everything and its Ice Fang (2x on Dragon, often a crit) freezes and one-shots the team, so I lost about five times and had to grind to reach level 31 when the wild Pokémon on Route 110 (Lv20-23) gave almost no XP. Once the team was around 30-31 the gym was winnable with Super Potion and a switch to a tankier Shelgon. It would feel more powerful with one more Dragon-coverage option or an earlier chance to train at a fair level before a leader with Ice moves.
@@ -49,6 +49,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:04 PetalburgCity_PokemonCenter_1F**: 8/10 after the Balance Badge. Norman's Spinda, Vigoroth, Kecleon, Linoone and Slaking were a fair fight that a Lv35 Dragon team could beat with a heal halfway through, and the father-son scene and the Surf HM afterwards felt like a real payoff. The middle of the game asks for a lot of levelling on Route 110 and 112 to keep up with bosses, and the Wattson gym took several tries, but the rewards for the grind (Cyclizar, Druddigon, Shelgon) felt worth it. Dragon-only parties are fun to build, and the Electric and Ice threats keep the team under pressure in a way I liked.
 - **6:42 FortreeCity_Gym**: 8/10: Winona's fight is a real test, and beating her with a team of dragons felt earned. Her team (Dodrio, Skarmory, Swablu, Tropius, Pelipper, Swellow) pressed hard with Steel Wing, Synthesis and Solar Beam and flying coverage, so the monotype team needed real switching and healing to win. Noivern, Cyclizar, Dracozolt and Druddigon are fun to raise and look great. Dragon Claw does nothing to Fairy-types (Swablu) and this is not signposted, so the team needs Rock or Flying moves for fairies. Items in battle worked smoothly and the Exp. Share kept the bench levelled.
 - **8:01 MossdeepCity_Gym**: 6/10. The Mossdeep gym approach is a long slog: the gym holds about a dozen trainers with psychic teams, and Tate & Liza's double battle is fun but their Psychic team (Chimecho, Girafarig, Grumpig, Gardevoir, Lunatone, Solrock) hit the Dragon team hard, so Noivern dropped to 0. Dragon types felt strong overall, but the Fairy and Psychic matchups make the monotype feel stretched here. Auto battles and Pokémon Center runs between trainers worked smoothly.
+- **10:19 SootopolisCity_Gym_1F**: 6/10. Juan's gym was the fight that made the Dragon monotype feel fragile: Ice moves are 4x against Dragon/Flying and Dragon/Ground Pokémon, so Garchomp, Noivern and Salamence each went down to one Ice Beam, and Juan's team (Walrein, Kingdra, Lapras, Gorebyss, Whiscash, Azumarill) has Ice and Water coverage on almost every member. Winning took a lot of switching, Max Potions and a last-Pokémon Salamence finish, which felt more like luck than planning. The story beats (Seafloor Cavern, Archie and Maxie, the Steven fight) were fun, and the team looks great, but boss fights need more Dragon-type answers, or at least a Gym where Ice is not so dominant. Reaching Juan at ~L58 felt about right, but it was tight.
 
 ### dragon-average-2-r3x54 (8 badges, playing)
 - **0:53 RustboroCity_Gym**: 6/10 for the stretch to the first badge. The Dragon-only team is charming (Axew, Noibat, Goomy) and winning felt earned, but the first gym was a real wall: a loss at level 11-12 against Lileep/Geodude/Nosepass, and the team needed grinding to level 15 before a win. Dragon has few options early, so Goomy's Water Gun (a non-Dragon move) carried the fight against the Rock types. The team felt fine against normal opposition but thin against a gym leader until the levels caught up.
@@ -59,7 +60,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:02 FortreeCity_Gym**: 8/10 for this badge. Winona's gym felt like a fair test: the Dragon-type team handled her Flying types well, and the fight with Dodrio, Skarmory, Swablu, Tropius, Pelipper and Swellow was tense but winnable. The invisible Kecleon blocking the gym entrance was a nice touch, but it was only explained when I bumped into it and got asked about the Devon Scope. Gym trainers before the leader took many turns in auto mode, which felt slow.
 - **9:45 SootopolisCity_Gym_1F**: 8/10. Juan's gym was a fun, atmospheric fight, and the Rain Badge plus Hydro Pump TM felt like a real reward. Monotype dragon carries well: Garchomp, Haxorus, Noivern and Dragapult made short work of the gym leader's team. The post-badge speech adds a hurdle (three legendaries, then four gym leaders must vouch for you), which is a nice story beat but means a lot of extra walking and waiting. The Sky Pillar and Seafloor trials were interesting, though Dragapult one-shotting most of the team made some fights feel too easy.
 
-## Screens and menus (15)
+## Screens and menus (16)
 
 ### dragon-average-0-r3x54 (8 badges, playing)
 - **1:24 RustboroCity_Gym**: The `state` Next line and the team list are fine, but nothing on the field says which Pokémon are Dragon-type for catching; the Pokedex does not flag monotype-legal species at a glance, so finding Dragon catches means guessing. A marker in the Pokédex list for the current type would help.
@@ -68,11 +69,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:02 MossdeepCity_Mart**: Mart buy list (SHOP screen, CB2_BuyMenu): it shows only 7 items in a box with no scroll arrow or item count, so the 8th and 9th items (X Defense, etc.) are hidden until you press down; a small up/down arrow or "1/2" page marker would show more is there. The description panel and "In Bag" count are clear. Change: add a scroll arrow and an item count, and show the quantity you can afford beside each price.
 - **11:14 SootopolisCity_PokemonCenter_1F**: The Rayquaza scene (CB2_RayquazaScene) has no skip: holding A through it takes many presses and the text prompt is easy to miss. Showing a skip prompt or letting B/START skip the cutscene would make it clearer. Also, the Sootopolis Maxie/Archie talk did not advance on repeated A presses at first; a short hint of which NPC to face would help.
 
-### dragon-average-1-r3x54 (7 badges, playing)
+### dragon-average-1-r3x54 (8 badges, playing)
 - **0:47 RustboroCity_Gym**: I haven't opened the bag screen in this session, so I can't yet comment specifically; will check the bag and file if something is unclear.
 - **4:01 MauvilleCity_Gym**: The PC box screen (when the party is full, a caught Pokémon goes to 'SOMEONE'S PC' with only a short message) is hard to manage: no clear note of which box slot the new catch sits in without opening the PC. A summary line after catches listing the box slot, and a 'swap' prompt in the Pokémon Center, would make team changes quicker.
 - **4:55 LavaridgeTown_PokemonCenter_1F**: The Pokémon Center "heal" action can fly you to a different town when you are standing next to a trainer on a mountain (I healed beside Maxie on Mt. Chimney and was flown to Mauville, away from the fight). A short message before flying, or a note in the heal result that you are being moved, would make it clearer.
 - **8:01 MossdeepCity_Gym**: The Gym trainer list in `state` says "no way to them from this spot now" for trainers that are just behind a statue or a door, which makes it unclear whether a trainer is blocked or simply not reachable yet. Showing the route or the door needed would make the Mossdeep gym less of a guessing game.
+- **10:19 SootopolisCity_Gym_1F**: PokéNav Hoenn Map (full view): the map is clear and the town name box at the bottom works, but the markers have no legend. Red bars, round blue dots and the flying-spot icons look alike, so you cannot tell which are towns you can fly to, which are gyms or caves, or which you have not visited. Change: a small key in a corner (fly point / visited town / unvisited) and a cursor that highlights only the towns you have visited.
 
 ### dragon-average-2-r3x54 (8 badges, playing)
 - **0:53 RustboroCity_Gym**: START menu: the list is plain and works, but it shows the trainer's name as "Aaa" on a menu entry, which reads as a placeholder. The menu also has no clear sign of what the SAVE, OPTION or QUESTS entries do before you press them. A short label or icon per entry, and the player's real name in the header, would make it read as finished.
@@ -82,15 +84,17 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:02 FortreeCity_Gym**: Walking into an invisible obstacle just says "Something blocks the way" with no hint about what to do; an on-screen hint like "Something unseen is in the way" pointing to the Devon Scope would be clearer. Also the Pokémon-learn messages ("Noivern did not learn Roost") appear after battles with no explanation of how to choose a move, which is confusing.
 - **6:03 FortreeCity_PokemonCenter_1F**: After the Fortree Pokémon Center healed the party, the party screen (opened from the flight travel) showed Fraxure, Cyclizar, Turtonator and Sliggoo as "FNT 0/..." (fainted) while the text said they were at full HP. Likely a stale picture, but it looks like the party is fainted. Make the party screen refresh after healing.
 
-## Lost, and asked for help (5)
+## Lost, and asked for help (7)
 
 ### dragon-average-0-r3x54 (8 badges, playing)
 - **0:06 Route103**: Where is the rival (Prof. Birch's child) on Route 103? I walked Route 103 to the north and talked to boy 1 near the water, he says his Pokémon is tired, but no battle starts.
 - **3:03 SlateportCity_PokemonCenter_1F**: Where is Captain Stern in Slateport? The quest says ask DOCK in STERN'S SHIPYARD; I need to find the dock person.
 - **9:00 SlateportCity**: Next says CAPT. STERN needs me at the harbor in Slateport City, but I can't find him in Stern's Shipyard or on the streets; where is he?
+- **11:48 Route105**: Island Cave on Route 105 (door at the rock mound on the sand island, south of Route 104) is blocked: walking up into the door is refused. Which story step or item opens it, for the sleeping legendary?
 
-### dragon-average-1-r3x54 (7 badges, playing)
+### dragon-average-1-r3x54 (8 badges, playing)
 - **8:39 Underwater_SeafloorCavern**: Underwater Seafloor Cavern on Route 128 is a small dead-end pocket with only the stolen submarine hull and no Team Aqua in sight; the quest log says Team Aqua went under the sea, so where do I go next?
+- **10:23 CaveOfOrigin_1F**: Where are the three Hoenn legendaries the League wants faced (Victory Road gate), and what is the Cave of Origin step?
 
 ### dragon-average-2-r3x54 (8 badges, playing)
 - **8:48 Underwater_SeafloorCavern**: Seafloor Cavern: diving at Route 128 leads only to a small underwater room with the stolen submarine hull and no way further; where is the Aqua hideout entrance (Archie / Kyogre part)?
