@@ -16,16 +16,16 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | TATE_AND_LIZA | 3 | 1 | 2.7 | 3.0 | 9.7 |
 | JUAN | 3 | 2 | 1.3 | 1.0 | 14.7 |
 | TATE_AND_LIZA rematch | 1 | 0 | - | - | - |
-| WATTSON rematch | 2 | 2 | 1.0 | 5.0 | 9.0 |
-| FLANNERY rematch | 2 | 2 | 1.0 | 6.0 | 0.0 |
-| NORMAN rematch | 2 | 2 | 1.0 | 7.0 | 0.0 |
-| ROXANNE rematch | 2 | 2 | 1.0 | 7.0 | 0.0 |
-| SIDNEY | 2 | 2 | 2.0 | 5.0 | 10.5 |
-| PHOEBE | 2 | 2 | 2.0 | 4.5 | 0.0 |
-| GLACIA | 2 | 2 | 2.0 | 4.5 | 0.0 |
+| WATTSON rematch | 3 | 3 | 1.0 | 6.3 | 16.3 |
+| ROXANNE rematch | 3 | 3 | 1.0 | 8.0 | 0.0 |
+| BRAWLY rematch | 2 | 2 | 1.0 | 8.0 | 0.0 |
+| FLANNERY rematch | 3 | 3 | 1.0 | 7.7 | 0.0 |
+| NORMAN rematch | 3 | 3 | 1.0 | 8.3 | 0.0 |
+| SIDNEY | 3 | 3 | 1.7 | 5.3 | 10.7 |
+| PHOEBE | 3 | 3 | 1.7 | 4.7 | 0.0 |
+| GLACIA | 3 | 3 | 1.7 | 5.0 | 0.0 |
 | DRAKE | 2 | 1 | 1.5 | 4.5 | 0.0 |
 | WALLACE | 2 | 2 | 1.0 | 4.5 | 0.0 |
-| BRAWLY rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
 
 ## ground-average-0-all54
@@ -69,6 +69,30 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA rematch, try 2: lost** (+6 above; before: 0 wild, 0 trainers, 2 min)
   - DUGTRIO:59 DUGTRIO:60 SANDACONDA:59 EXCADRILL:62 MUDSDALE:64 SANDSLASH:61
   - against CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **WATTSON rematch, try 1: won** (+9 above; before: 31 wild, 2 trainers, 41 min)
+  - SANDSLASH:64 DUGTRIO:64 SANDACONDA:62 EXCADRILL:65 MUDSDALE:67 DUGTRIO:64
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **ROXANNE rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 2 min)
+  - DUGTRIO:65 DUGTRIO:64 SANDACONDA:62 EXCADRILL:65 MUDSDALE:68 SANDSLASH:65
+  - against CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+10 above; before: 0 wild, 5 trainers, 7 min)
+  - DUGTRIO:66 DUGTRIO:65 SANDACONDA:63 EXCADRILL:66 MUDSDALE:68 SANDSLASH:66
+  - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **FLANNERY rematch, try 1: won** (+11 above; before: 0 wild, 0 trainers, 4 min)
+  - DUGTRIO:66 DUGTRIO:65 SANDACONDA:64 EXCADRILL:66 MUDSDALE:69 SANDSLASH:66
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **NORMAN rematch, try 1: won** (+11 above; before: 0 wild, 0 trainers, 3 min)
+  - DUGTRIO:66 DUGTRIO:66 SANDACONDA:64 EXCADRILL:67 MUDSDALE:69 SANDSLASH:67
+  - against DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **SIDNEY, try 1: won** (+6 above; before: 11 wild, 18 trainers, 56 min)
+  - DUGTRIO:70 DUGTRIO:71 SANDACONDA:69 EXCADRILL:71 SANDSLASH:71 MUDSDALE:74
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - DUGTRIO:70 DUGTRIO:72 SANDACONDA:70 EXCADRILL:72 SANDSLASH:72 MUDSDALE:74
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - DUGTRIO:71 DUGTRIO:72 SANDACONDA:70 EXCADRILL:72 SANDSLASH:72 MUDSDALE:75
+  - against BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69
 
 ## ground-average-1-all54
 

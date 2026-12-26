@@ -1,15 +1,16 @@
-# Agent reports, Dec 26 01:54
+# Agent reports, Dec 26 02:09
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (0)
 
-## Issues (8)
+## Issues (9)
 
 ### ground-average-0-all54 (8 badges, playing)
 - **0:47 RustboroCity_PokemonCenter_1F**: Lost to Tommy (Geodude + Dwebble, Lv10) before Roxanne's gym: a Ground-only team has very few damaging Ground moves early (Mud-Slap 20 power, Mud Shot only as a TM), so my Normal moves did little. Geodude/Dwebble fights take 20 turns. Earthquake/Dig are not sold in Rustboro's TM clerk, so early Ground-type damage is scarce.
 - **2:11 GraniteCave_B1F**: Wild CUBONE (Lv17) in Granite Cave B1F: my catch call threw one Poké Ball and the Cubone was still in battle, then my Diglett fainted in one hit from it; after I switched to Sandshrew, one Bulldoze KO'd the Cubone before I could weaken it safely, so the catch was lost. There was no clear way to weaken it without knocking it out; a Ball with the wild Pokémon at low HP should be possible, or the catch tool should warn that a KO will happen.
 - **11:41 MossdeepCity_PokemonCenter_1F**: Tate and Liza (Mossdeep rematch, 2 losses): Chimecho, Lunatone and Solrock all have Levitate, so every Ground move does nothing to them, and Gardevoir (Psychic/Fairy) resists Fighting to x0.25. For a Ground-only team the only super-effective options are Dark (Brutal Swing) and nothing else: TM88 Phantom Force, TM95 Hydro Pump and TM66 Energy Ball are all 'not compatible' with every Ground Pokémon I own. Monotype players need a way to get some Ghost, Water or Grass coverage, or the gym becomes a wall.
+- **13:50 EverGrandeCity_SidneysRoom**: Sidney's team: Mightyena, Shiftry, Cacturne, Crawdaunt, Houndoom, Absol went through all three of our Ground types fast; Crawdaunt's Aqua Jet (Water, super effective on Ground) KO'd Mudsdale from 173/256 in one hit and Excadrill (262 HP) in one more, which feels very steep for an Elite Four member. Consider a warning or a tweak; we won in the end with Dugtrio.
 
 ### ground-average-1-all54 (8 badges, done)
 - **10:47 MossdeepCity_PokemonCenter_1F**: Walking Route 124 with go, a Dugtrio went from 40 HP to 0 (fainted) across several trainer battles with no healing in between, and it still stayed in the lead-up party; the travel tool only heals when the party is worn out at a Center, so a fainted Pokémon mid-trip is a surprise. Also, Earthquake replaced Rock Tomb on Dugtrio after a level up with no prompt I could see in the travel summary.

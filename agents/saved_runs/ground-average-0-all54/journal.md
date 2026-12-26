@@ -93,3 +93,27 @@
 - [12:05, 8 badges, Route121] (auto) Caught: TOXEL:29. Party: SANDSLASH:62 DUGTRIO:63 SANDACONDA:61 EXCADRILL:64 MUDSDALE:66 DUGTRIO:63.
 - [12:06, 8 badges, Route121] [Lilycove, took over] Healed. Plan: rematch Wattson (Mauville), Roxanne, Brawly, Flannery, Norman, Juan; skip Tate&Liza/Winona for now. Caution: `catch` throws balls at non-Ground wilds (Toxel was sent to PC) - avoid catching others.
 - [12:13, 8 badges, Route121] (auto) Caught: NIDOKING:61. Party: DUGTRIO:64 DUGTRIO:63 SANDACONDA:61 EXCADRILL:64 MUDSDALE:67 SANDSLASH:64.
+- [12:21, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: SANDSLASH:64 DUGTRIO:64 SANDACONDA:62 EXCADRILL:65 MUDSDALE:67 DUGTRIO:64. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [12:23, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [12:23, 8 badges, MauvilleCity_Gym] [Mauville, took over] Beat WATTSON rematch (1 of 4 leader wins). Got Basement Key (Wattson's Favor: generator in New Mauville, optional). Next: Roxanne, Brawly, Flannery, Norman, Juan. Skipping Tate&Liza/Winona (Levitate problem). Sandslash fainted in Wattson fight; healed later.
+- [12:25, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: DUGTRIO:65 DUGTRIO:64 SANDACONDA:62 EXCADRILL:65 MUDSDALE:68 SANDSLASH:65. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [12:28, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [12:35, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: DUGTRIO:66 DUGTRIO:65 SANDACONDA:63 EXCADRILL:66 MUDSDALE:68 SANDSLASH:66. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [12:37, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [12:38, 8 badges, DewfordTown_Gym] [Dewford, took over] Rematch wins: Wattson, Roxanne, Brawly (3 of 4). Next: Flannery (Lavaridge), Norman (Petalburg), then Juan (Sootopolis).
+- [12:42, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: DUGTRIO:66 DUGTRIO:65 SANDACONDA:64 EXCADRILL:66 MUDSDALE:69 SANDSLASH:66. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [12:44, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [12:48, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: DUGTRIO:66 DUGTRIO:66 SANDACONDA:64 EXCADRILL:67 MUDSDALE:69 SANDSLASH:67. Theirs: DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [12:50, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [12:50, 8 badges, PetalburgCity_Gym] [Petalburg, took over] Rematch wins now 5: Wattson, Roxanne, Brawly, Flannery, Norman. Victory Road gate reported open in `state`. Next: heal, go to Ever Grande City, Victory Road, League. Stock Revives at League mart. Juan optional (Sootopolis).
+- [13:03, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [13:19, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to KATELYNN: GARDEVOIR:55 SLAKING:55. Party: MUDSDALE:73 DUGTRIO:69 SANDACONDA:67 EXCADRILL:69 DUGTRIO:68 SANDSLASH:70.
+- [13:21, 8 badges, EverGrandeCity_PokemonCenter_1F] [Ground run, took over at VictoryRoad_B1F, 8 badges] Previous Katelyn loss at Ever Grande PC. Plan: heal, cross Victory Road, beat Katelyn again, then League. Stock Revives/Full Restores at League mart.
+- [13:23, 8 badges, VictoryRoad_B1F] (auto) Caught: QUAGSIRE:61. Party: MUDSDALE:73 DUGTRIO:69 SANDACONDA:68 EXCADRILL:70 DUGTRIO:68 SANDSLASH:70.
+- [13:26, 8 badges, VictoryRoad_B1F] (auto) Caught: CLODSIRE:61. Party: SANDSLASH:71 DUGTRIO:70 SANDACONDA:68 EXCADRILL:70 DUGTRIO:69 MUDSDALE:73.
+- [13:47, 8 badges, EverGrandeCity_SidneysRoom] [13:47, 8 badges, SidneysRoom] [Ground run] Reached Sidney's room, party healed. Team: Dugtrio x2 (L70-71), Sandaconda L69, Excadrill L71, Sandslash L71, Mudsdale L74. Next: fight Sidney (Elite Four 1 of 4).
+- [13:47, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: DUGTRIO:70 DUGTRIO:71 SANDACONDA:69 EXCADRILL:71 SANDSLASH:71 MUDSDALE:74. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [13:50, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:50, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: DUGTRIO:70 DUGTRIO:72 SANDACONDA:70 EXCADRILL:72 SANDSLASH:72 MUDSDALE:74. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [13:54, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:54, 8 badges, EverGrandeCity_PhoebesRoom] [14:10, 8 badges, EverGrandeCity_PhoebesRoom] [Ground run] Elite Four Sidney and Phoebe beaten. Heal from room to room is automatic (full heal after each win). Next: Glacia (ICE hits Ground 2x: careful; Mudsdale Superpower good vs Ice), then Drake, then Wallace. Items: Hyper Potion x~1-2 left, Full Restore used by enemy. Dugtrio2 Shadow Claw is useful vs ghosts.
