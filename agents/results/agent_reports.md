@@ -1,28 +1,32 @@
-# Agent reports, Dec 26 07:22
+# Agent reports, Dec 26 07:38
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (0)
 
-## Issues (6)
+## Issues (10)
 
-### dragon-average-0-r2x54 (7 badges, playing)
+### dragon-average-0-r2x54 (8 badges, playing)
 - **2:32 SlateportCity_PokemonCenter_1F**: Rival May on Route 110 (Minun, Furret, Froslass listed L15-17) beat our L23-25 dragon team twice. Froslass' Ice Fang crits one-shot Noibat and Goomy, and Minun's Icy Wind does ~30 to a L24 Dratini, so a dragon-only team has no answer to Ice. No Ice-resistant or Steel option is available early, so May is a wall right at the Mauville gate.
 - **2:39 SlateportCity_PokemonCenter_1F**: Going back through Route 110 to Mauville after the first loss, May's rematch (Minun, Furret, Froslass L15-17) sits in the way every time and beat our L24-25 team 5 times in total. The game's note calls this a fight the team cannot win, so the story blocks Mauville/Wattson for a dragon team with no Ice answer. More Dragon-type catches or a level boost before May would help, and her Minun's Icy Wind is the big problem.
 
 ### dragon-average-1-r2x54 (8 badges, playing)
 - **1:37 SlateportCity_PokemonCenter_1F**: Route 110 rival MAY (Minun L15, Icy Wind) swept our whole dragon team: Bagon L21, Noibat L20 and Goomy L18 each fell to Icy Wind; Minun is Electric/Ice here and Icy Wind hit 'extremely effective' on Noibat (dragon/flying) and Goomy. For a dragon monotype, ice is a near-total counter with no ice resist and few catches, so the route is a wall unless we carry a non-dragon team, which we can't. Not a bug as such, but a balance/encounter issue worth a look.
 - **8:08 SkyPillar_Top**: At the top of Sky Pillar, Rayquaza sits at the top: walking up to it (a catch attempt via the tool) started a cutscene ("The awakened RAYQUAZA set off...") and it flew away at once, with no battle and no chance to throw a Master Ball. The Next line now says the storm is not over, go back to Sootopolis. If Rayquaza is meant to be catchable, the player should get a battle or a clear prompt before it leaves; otherwise say so in the text.
+- **10:46 PetalburgCity_PokemonCenter_1F**: Gym leader rematches give a 'vouch' with a BOTTLE_CAP item each time, and the text says 'Come back tomorrow for another' and 'take that to your mentor at the TOTEM DEN'; no Totem Den exists by that name, and the mentor is Clair in Ever Grande, so the wording is confusing. Also the leader rematches all worked the same day, so the 'come back tomorrow' line is not enforced.
+- **11:07 EverGrandeCity_PokemonCenter_1F**: Wild Dragon-type Pokémon (Baxcalibur, Dracozolt) on Victory Road faint to one or two hits from my Pokémon, and the catch tool attacks first, so I could not throw a ball; the wild Pokémon go down before a catch is possible. A way to throw a Ball at full HP, or a safer weakening step, would help.
 
 ### dragon-average-2-r2x54 (8 badges, playing)
 - **7:40 SeafloorCavern_Room1**: Seafloor Cavern: the catch tool fights wild Pokemon with a strong move before throwing, so a wild Tyrantrum and Flygon fainted before I could ball them (Tyrantrum fainted on my second turn). Ball-throwing at full health needs a way to throw without attacking first.
 - **9:22 SootopolisCity_PokemonCenter_1F**: Juan's rematch is very hard for a Dragon-only team: Azumarill's Ice Beam is 4x on Garchomp/Flygon (Ground/Dragon) and kills them in one hit; Alluring Voice (Fairy) is 2x on every Dragon and KOs Noivern; Juan also uses Full Restore mid-fight, so a near-KO Azumarill is healed back. Lapras, Gorebyss, Whiscash (Outrage, Earthquake) then wore the team down. Lost rematch 1 at Lv50-60 team. Consider Juan's rematch being winnable at this point without a level grind, or limit Full Restore use.
+- **9:42 MauvilleCity_PokemonCenter_1F**: Walking from Weather Institute to Route 116 the trip fought several wild and trainer battles without healing in between; Noivern was left at 36/188 and got KO'd by a wild Hydreigon's Dragon Rush (2x vs Dragon/Flying). A wild Dragon-type catch with the tool stopped after one Ball because the lead was low. Maybe the auto-walk should heal or warn when the party is low before a wild encounter.
+- **10:42 MossdeepCity_Gym**: Tate&Liza rematch: after the win they say 'Take that to your mentor at the TOTEM DEN. Come back tomorrow for another!' -- the one-a-day limit (or the mentor step) is not in the quest log wording, so it is unclear how many rematches are possible today. Quest log still says 'LEADERS beaten again: 0 of 4' after the win (checked before the mentor step).
 
 ## Ideas (0)
 
-## Reviews (20)
+## Reviews (21)
 
-### dragon-average-0-r2x54 (7 badges, playing)
+### dragon-average-0-r2x54 (8 badges, playing)
 - **0:51 RustboroCity_Gym**: 6/10. Beating Roxanne with a lone DRAGON team was a real fight: Dratini alone lost first time, and the grind on Route 116 (lots of low-level wilds, Dratini dropping to 6-12 HP every couple of battles) was slow and repetitive. The Noibat catch on Route 116 (FLYING/DRAGON, Dratini's type) was the highlight, and Water Pulse plus Exp Share carried the gym. Dragon monotype options look thin so far: one Dragon-type wild found in about 50 minutes, and the team felt fragile against bosses rather than powerful. Potions run out fast in a gym fight since the Pokemon Center is a walk away.
 - **1:50 DewfordTown_Gym**: 6/10. Dratini, Noibat and Goomy are a fun, distinctive trio, and Brawly's fight was a real test that I won only by spending Super Potions and switching in turn. The Dragon monotype is thin against Fighting-type gym leaders: Dragon moves hit them neutrally, so the team leans on Noibat's Flying moves and our fights drag. Brawly's Makuhita and Machop Rock Tomb/Force Palm hit hard enough to take down a 2x-weak Noibat in two turns, and Goomy at L18 had no good answer. Training on Route 104 was slow (wild Pokemon give little XP and one-battle grinding stops at low HP every time). The team felt powerful only when the Exp Share was spreading XP across all three; against a strong boss it feels like a grind rather than a build.
 - **3:54 MauvilleCity_Gym**: 6/10. Wattson's gym (door traps and all) was fun, and the Dragon-only team felt strong once I switched to the right Pokémon, but Manectric's Ice Fang hits almost every Dragon type for 2x (Noibat for 4x), so the gym was a grind-and-retry. Two earlier losses to Wattson at L26-28 felt more like a wall than a puzzle. Restricting to one type makes catches and coverage repetitive: most of the team's damage is neutral against Electric. Cyclizar's Breaking Swipe and Dragonair's Dragon Pulse did the real work; Wattson's Super Potion heals made the fight drag.
@@ -30,6 +34,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:36 PetalburgCity_WallysHouse**: 8/10. Norman's gym was a fair fight: the trainers before him were quick, and Norman's Spinda, Vigoroth, Kecleon, Linoone and Slaking team took 18 turns and two of my Pokémon, but a healthy Dragonair and Cyclizar won it. The dragon-only team looks good, especially Dragonair and Cyclizar, and the Balance Badge and HM Surf came with a nice family scene at Wally's house. The dull part was the long walks and grinding on Route 112 earlier; the Flannery sun-fight was frustrating but a good test. The team felt powerful against Gym leaders once near level 37-38, though Applin and Noibat lag behind.
 - **7:21 FortreeCity_Gym**: 8/10. Winona's flying team beat us once at 30 turns, then a second try at level 45-47 with Ice Beam (Dragonite), Flamethrower (Noivern) and Dragon Pulse went through in about 12 turns, so the fight is fair and a level-up matters. Dragon moves are a good fit for the monotype idea, but Steel (Skarmory) resists Dragon Pulse and Fairy (Swablu here) makes Dragon moves useless, so the type chart asks for real coverage and it is interesting to plan around. The wild Pokémon on Route 120 are too low to train on at this stage, which made levelling slow. The team felt powerful against Winona once it had Ice and Fire coverage, and the Dragonite/Noivern evolutions gave a lot of satisfaction.
 - **8:29 MossdeepCity_Gym**: 8/10. The Mossdeep twins' double battle was fun, and the gym's statue and warp-style rooms add flavour. The Fortree-to-Mossdeep stretch dragged a little with wild grinding and long trainer lines. The team felt powerful: Dragonite L52 and Noivern carried most fights, and Dragon/Flying typing gave good coverage against Winona's flyers once Ice Beam and Rock Slide were taught. Bosses were still strong enough that move choice mattered, which I liked.
+- **10:41 SootopolisCity_Gym_1F**: 8/10. Juan's gym was the most demanding fight of the run: his all-water/ice team (Azumarill, Lapras, Gorebyss, Whiscash, Walrein, Kingdra) hit our Dragon/Flying Pokémon with 4x ice, so several rounds were lost before a switch-and-Air-Slash plan worked. Flying-type Noivern with Air Slash (flinch chance) carried the last three fights, which was satisfying. The dragon-only roster is strong but has very real weak spots to ice, and that makes the team feel less powerful than the badges suggest. Fun, but the repeated losses to the same wall were a grind.
 
 ### dragon-average-1-r2x54 (8 badges, playing)
 - **0:35 RustboroCity_Gym**: 6/10. The first stretch was fun and fast: Wally's catch scene skipped cleanly, Roxanne's gym was short and the two Dragon-type starters (Bagon, Noibat) hit hard enough, with Breaking Swipe and Aerial Ace from the Mart as good upgrades. What dragged was that dragon-only teams have very few options early: with just two Pokémon, the Route 102-104 trainers all felt like the same fight, and I have had no chance to catch a second Dragon-type yet. The Mart's TM list marking which of my party can learn each TM was helpful. The team felt strong enough for Roxanne but I doubt it for the next gyms without more dragon types.
@@ -48,14 +53,15 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:03 MossdeepCity_Gym**: 8/10. The Mossdeep double battle with Tate and Liza was a real fight: the Psychic team hit hard, Confuse Ray got my Goodra and Noivern, and sun turned my Water moves weak, so each turn needed thought. Auto play lost the first try, and the hand-played turns won it, which felt fair. The all-Dragon team felt powerful but narrow; Dragon Pulse does nothing to Fairy, so Gardevoir needed a different attacker. Fun overall, with the long walks between towns the slowest part.
 - **9:17 SootopolisCity_Gym_1F**: 8/10. The dragon-only team is a fun build: Haxorus, Goodra, Noivern, Garchomp and Dragapult all felt strong, and the trial bosses (Dragalge, the guardians) were satisfying to beat. Juan's team is a real test: Walrein's Ice Beam hit Noivern (Flying/Dragon) for 4x and killed it in one turn, so a type-blind switch is needed. Haxorus carried the rest of the fight. The Sky Pillar and Legendary-trial requirements made the middle of the game a long trek, a bit slow without a fast travel point nearby.
 
-## Screens and menus (14)
+## Screens and menus (15)
 
-### dragon-average-0-r2x54 (7 badges, playing)
+### dragon-average-0-r2x54 (8 badges, playing)
 - **3:54 MauvilleCity_Gym**: PokéNav > HOENN MAP full view: the map is readable, but your own position is hard to spot (only a small cursor in a crowd of town icons), and the town names appear only in a small box at the bottom. Also the dark-blue tabs and small text in the footer (ZOOM / CANCEL) are cramped. Suggest a bright marker on the player's position and the current town name shown at the top.
 - **5:28 LavaridgeTown_Gym_1F**: Trainer card (not the Options menu, per my rules). I did not open the Options screen. For the trainer card, I'd suggest clearer badge display and a way to see the next gym leader or quest goal from it.
 - **5:28 LavaridgeTown_Gym_1F**: Correction to my last ui note: I had not actually opened the trainer card then. I've now looked: it is clear and readable (white card, dark text, badge slots, money, Pokédex and time). Only small improvement: the empty badge slots could show the leader names, so the next goal is visible. Nothing is broken. I did not open Options.
 - **5:36 PetalburgCity_WallysHouse**: Party screen (START > POKéMON) at the Petalburg PC: the list of six boxes is fine and readable, but the type tags (DRA, NOR, GRA) are tiny and the "Choose a POKéMON" text at the bottom is hard to see on the white background. A larger type label and the current level beside the HP bar would make the team easier to scan before a Gym.
 - **7:21 FortreeCity_Gym**: The move-learning prompt ("Should another move be forgotten...") only says to press A on the move to forget, with a DOWN cursor and a fifth line for the new move; it is hard to tell which line is the new move and whether B cancels. Clearer: show the new move's name and power on screen with a Yes/No choice like the real games ("Forget X? / Keep old move"), not a cursor count.
+- **10:41 SootopolisCity_Gym_1F**: Battle move-learn prompt: when a Pokémon wants a new move, the screen only says "Should another move be forgotten" and the replacement choice is shown as a wordy text instruction rather than a clear list with Keep/Replace buttons. A clearer on-screen prompt showing the new move's power and accuracy next to the four current moves would help.
 
 ### dragon-average-1-r2x54 (8 badges, playing)
 - **0:35 RustboroCity_Gym**: Start menu: the list is clear, but QUESTS is only reachable via SELECT and its label sits in a separate box at the top-left, so a new player may not know it exists. Also the menu entry "Aaa" (the player's name shown as a menu item) is unlabeled and could read as a trainer card. I'd add a short label to each entry (e.g. "TRAINER CARD") and show the QUESTS hint as a line at the bottom. Otherwise the white card style with the coloured selector is easy to read.
@@ -70,7 +76,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:03 MossdeepCity_Gym**: Party screen (START > POKéMON) is clear: name, level, type badges, HP bar and numbers are easy to read on white cards. It could be more useful with a status marker (like a red PAR/CNF icon) and a small move-name preview on each card, so you don't have to open the summary to see what a Pokémon knows before a Gym.
 - **9:17 SootopolisCity_Gym_1F**: I did not open the Pokémon summary screen during this stretch, so no specific complaint from this session. Overall the battle and badge screens read clearly.
 
-## Lost, and asked for help (10)
+## Lost, and asked for help (11)
 
 ### dragon-average-1-r2x54 (8 badges, playing)
 - **6:06 SlateportCity_SternsShipyard_1F**: Where is Captain Stern at the Slateport harbor? The quest log says he needs me at the harbor, but I only see a scientist in Stern's Shipyard 1F.
@@ -85,4 +91,5 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:11 SootopolisCity_PokemonCenter_1F**: After Maxie and Archie, the quest says to find Wallace in the Cave of Origin via Dive on Route 126, but the Sootopolis Gym is shut and there is no walkable path to the Cave of Origin from Sootopolis. Where do I go?
 - **9:17 SootopolisCity_PokemonCenter_1F**: Victory Road gate: which Legendary Pokémon wait where (quest log LEGENDS entry), and which Gym Leaders to rematch after Juan.
 - **9:29 CaveOfOrigin_1F**: Legendary trials for Victory Road: where do the three legendary Pokemon wait (Cave of Origin, Sootopolis, Wallace), and what is the order to face them?
+- **10:06 VerdanturfTown_PokemonCenter_1F**: Which Legendary Pokémon is left to face (2 of 3 done) and where the remaining legend waits, plus the order of the 4 gym leader rematches before Victory Road.
 

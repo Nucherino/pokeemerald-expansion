@@ -14,7 +14,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 2 | 1.3 | 2.0 | 0.0 |
 | WINONA | 3 | 1 | 1.7 | -1.0 | 19.0 |
 | TATE_AND_LIZA | 3 | 1 | 1.7 | 1.0 | 4.3 |
-| JUAN | 3 | 1 | 1.5 | 3.0 | 27.0 |
+| JUAN | 3 | 1 | 2.3 | 3.7 | 31.0 |
+| WATTSON rematch | 1 | 1 | 1.0 | 7.0 | 6.0 |
+| TATE_AND_LIZA rematch | 2 | 2 | 1.0 | 7.0 | 5.5 |
+| WINONA rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
+| NORMAN rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
 | JUAN rematch | 1 | 0 | - | - | - |
 
 ## dragon-average-0-r2x54
@@ -64,6 +68,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: lost** (+2 above; before: 12 wild, 40 trainers, 91 min)
   - DRAGONITE:57 HUNTAIL:52 GOODRA:53 CYCLIZAR:54 GARCHOMP:52 NOIVERN:58
   - against AZUMARILL:53 LAPRAS:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **JUAN, try 2: lost** (+2 above; before: 0 wild, 0 trainers, 2 min)
+  - GARCHOMP:54 HUNTAIL:52 GOODRA:53 CYCLIZAR:54 DRAGONITE:58 NOIVERN:58
+  - against AZUMARILL:53 LAPRAS:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **JUAN, try 3: lost** (+4 above; before: 0 wild, 0 trainers, 10 min)
+  - GARCHOMP:55 HUNTAIL:54 GOODRA:55 CYCLIZAR:55 DRAGONITE:59 NOIVERN:60
+  - against AZUMARILL:53 LAPRAS:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **JUAN, try 4: won** (+5 above; before: 27 wild, 0 trainers, 14 min)
+  - GOODRA:57 HUNTAIL:56 GARCHOMP:57 CYCLIZAR:57 DRAGONITE:60 NOIVERN:61
+  - against AZUMARILL:53 LAPRAS:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
 
 ## dragon-average-1-r2x54
 
@@ -97,6 +110,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+2 above; before: 9 wild, 13 trainers, 63 min)
   - DRUDDIGON:58 NOIVERN:53 SALAMENCE:51 CYCLIZAR:53 GARCHOMP:51 DRAGAPULT:52
   - against AZUMARILL:53 LAPRAS:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **WATTSON rematch, try 1: won** (+7 above; before: 6 wild, 22 trainers, 126 min)
+  - DRAGAPULT:57 NOIVERN:60 SALAMENCE:58 CYCLIZAR:60 GARCHOMP:57 DRUDDIGON:65
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **TATE_AND_LIZA rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 4 min)
+  - DRAGAPULT:57 NOIVERN:61 SALAMENCE:59 CYCLIZAR:61 GARCHOMP:58 DRUDDIGON:66
+  - against CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **WINONA rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 2 min)
+  - DRAGAPULT:58 NOIVERN:62 SALAMENCE:59 CYCLIZAR:62 GARCHOMP:58 DRUDDIGON:66
+  - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **NORMAN rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 1 min)
+  - DRAGAPULT:58 NOIVERN:62 SALAMENCE:59 CYCLIZAR:62 GARCHOMP:59 DRUDDIGON:67
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
 
 ## dragon-average-2-r2x54
 
@@ -142,3 +167,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN rematch, try 1: lost** (+2 above; before: 0 wild, 0 trainers, 1 min)
   - GARCHOMP:50 GOODRA:56 TURTONATOR:55 NOIVERN:60 HAXORUS:59 FLYGON:50
   - against AZUMARILL:56 LAPRAS:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **TATE_AND_LIZA rematch, try 1: won** (+6 above; before: 11 wild, 20 trainers, 76 min)
+  - NOIVERN:64 GOODRA:62 HAXORUS:64 GARCHOMP:55 TURTONATOR:60 FLYGON:56
+  - against CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
