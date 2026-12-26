@@ -20,3 +20,8 @@
 - [1:29, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:29, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SNOVER:18 CUBCHOO:19 SNOVER:18 SNORUNT:20 SNOVER:17 CUBCHOO:18.
 - [1:29, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle, Brawly) won at Dewford. Team: SNOVER 18, CUBCHOO 19, SNOVER 17 x2, SNORUNT 20, CUBCHOO 18. Got TM44 Bulk Up, Pokenav, Devon Parts/Letter (Stone). Lesson: Steel-type rivals (Pawniard, Tinkatink) hit ice 2x and one-shot; keep Water moves (Brine, Water Pulse) for Steel.
+- [1:31, 2 badges, GraniteCave_1F] Took over at Dewford after Brawly badge (2 badges). Healed. Next: Mr. Stone's letter for STEVEN in Granite Cave (Route 106). Team of 6 ICE mons, lvl 17-20.
+- [1:33, 2 badges, GraniteCave_1F] (auto) Caught: SMOOCHUM:16. Party: SNOVER:18 CUBCHOO:19 SNOVER:18 SNORUNT:20 SNOVER:18 CUBCHOO:18.
+- [1:46, 2 badges, SlateportCity_PokemonCenter_1F] Steven got letter (TM29 Ice Fang). Devon goods delivered to Stern at Oceanic Museum (Slateport). Caught Smoochum (ice/psychic) -> in PC box1 (party full). Next: Wattson gym Mauville.
+- [1:47, 2 badges, SlateportCity_PokemonCenter_1F] [1:46, 2 badges, Slateport PokeCenter] Took over. Team 6 ICE: SNOVER 20, CUBCHOO 21, SNOVER 19, SNORUNT 22, SNOVER 19, CUBCHOO 21. Smoochum in PC box. Next: Wattson gym (Mauville).
+- [1:55, 2 badges, SlateportCity_PokemonCenter_1F] [Route 110 after May rival fight] Lost 3 mons to May's Pawniard (Dark/Steel, Brick Break) + Tinkatink (Fairy/Steel, Rock Slide, Metal Claw). Ice moves are 0.5x vs Steel and Fairy/Steel. Water (Brine, Water Pulse) is the answer; keep Brine on Cubchoo. Got Dowsing Machine. Healing then Mauville Wattson.

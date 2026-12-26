@@ -14,3 +14,8 @@
 - [1:05, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: PAWNIARD:14 TINKATINK:16. Party: SNOVER:14 SWINUB:16.
 - [1:12, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to LILITH: CRABRAWLER:15. Party: SNOVER:15 SWINUB:16.
 - [1:17, 1 badges, Route104] (auto) Caught: CUBCHOO:12. Party: SNOVER:16 SWINUB:17 CUBCHOO:12.
+- [1:28, 1 badges, Route104] Took over run at 1:28, 1 badge (Stone). Team: Snover L17, Swinub L18, Cubchoo L15. Next: Brawly in Dewford Town (fighting type, so Ice/Ground Swinub and Ice moves should do well vs Flying/Fighting-weak targets; watch Fighting-type recoil and Machop line).
+- [1:32, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to CRISTIAN: MAKUHITA:16. Party: CUBCHOO:16 SWINUB:18 SNOVER:17.
+- [2:04, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SNOVER:20 CUBCHOO:20 SWINUB:20. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [2:06, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15. Party: SNOVER:20 CUBCHOO:20 SWINUB:20.
+- [2:07, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: SNOVER:20 CUBCHOO:20 SWINUB:20. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
