@@ -2,3 +2,8 @@
 - [8:22, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern, a tiny water pocket with the stolen submarine hull; interacting with the hull only says it is TEAM AQUA's submarine, and no Team Aqua boss or next step appears. The quest says Next: Team Aqua went under the sea.
 - [9:23, 8 badges, CaveOfOrigin_1F] Cave of Origin in Sootopolis: the Legends quest says one legendary rests there, but B1F is a closed maze and CaveOfOrigin_B2F has no walkable way from B1F. What opens the deeper part?
 - [9:31, 8 badges, Underwater_MarineCave] The legend the Weather Institute points to: rain over Route 125, dove at the dark water to Underwater_Route125 and Underwater_MarineCave (dead end, no one there). Where is the storm-revealed cave or legendary to face?
+- [10:00, 8 badges, Route111] Desert Ruins door on Route 111 (29,87) is blocked when walking up from (29,88): "something blocks the way", no NPC visible; Regirock legend needed for Victory Road.
+- [10:18, 8 badges, Route111] Desert Ruins door on Route 111 (29,87) will not open: stepping up says something blocks the way, and go loops. Regirock legend is inside.
+- [10:38, 8 badges, Route134] Where exactly is the dark patch on Route 134 to DIVE into (for the Desert Ruins seal)? I cannot see it on look.
+- [10:47, 8 badges, Route105] Legend sealed doors (Island Cave on Route 105, Desert Ruins on Route 111) are blocked: something blocks the door. Where is the dive spot/key that opens them, and what is the dark patch on Route 105 and 134?
+- [10:52, 8 badges, Route105] Island Cave on Route 105: the cave door at the foot of the rock (9,20) will not open; walking up from (9,21) is blocked. What opens it?

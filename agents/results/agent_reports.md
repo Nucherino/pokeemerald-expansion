@@ -1,14 +1,15 @@
-# Agent reports, Dec 26 07:22
+# Agent reports, Dec 26 07:37
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (2)
+## Bugs (3)
 
 ### grass-average-1-r2x54 (8 badges, playing)
 - **1:10 DewfordTown_PokemonCenter_1F**: In a wild battle in Granite Cave B2F, vs a wild Snivy, my Grovyle (2/52 HP, no trapping move on either side) was refused a switch: 'Grovyle can't be switched out, your turn is not spent'. I used Quick Attack instead and Grovyle fainted, then switching to Oddish worked. Expected: the switch to a healthy Pokémon should be allowed.
 
 ### grass-average-2-r2x54 (8 badges, playing)
 - **2:50 RustboroCity_Gym**: Rustboro Gym: Roxanne (ROXANNE_1) is already flagged as beaten, but I never fought her and my badge count stays at 3 (no Stone Badge). Talking to her only repeats "Since you are so strong, you should challenge other GYM LEADERS", so there is no battle and no badge. The Rustboro gym leader is unreachable as a Badge source; please give the Stone Badge or let her be fought.
+- **10:54 Underwater_SealedChamber**: Underwater_SealedChamber: the sign at (12,43) shows garbled text ("Ôç ぅá ÒÌëÌわ") instead of readable words when read with A.
 
 ## Issues (11)
 
@@ -83,11 +84,13 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:22 FortreeCity_Gym**: Bag screen (START > BAG): the pocket is shown only by a small icon row at the top-left, and the current pocket's name appears only in the title, so it is easy to lose track of which pocket you are in. Suggest a larger pocket label, e.g. "ITEMS" with an arrow to the others. Otherwise the list, the item description box and the cursor are clear and readable.
 - **7:51 MossdeepCity_Gym**: Battle screen in a double battle: the foe HP shown as "about X%" is not reliable; it moved up and down (Xatu 51% to 64%, Solrock 33% back to 100%), so it is hard to know which foe to finish. Show exact or steadier HP bars, and show status (confused, asleep) next to each Pokémon's name in the summary, not only in the text log.
 
-## Lost, and asked for help (12)
+## Lost, and asked for help (23)
 
 ### grass-average-0-r2x54 (8 badges, playing)
 - **9:39 SootopolisCity**: Quest says dive Route 126 into Sootopolis and find Wallace in the Cave of Origin, but no walk or surf route to Cave of Origin from Sootopolis City is found; where is the way?
 - **10:21 CaveOfOrigin_B1F**: Legends quest: where in the Cave of Origin does the legendary rest? CaveOfOrigin_B1F looks like a dead end and the state says legends 0 of 3 faced.
+- **10:45 Route105**: Where is the Island Cave entrance on Route 105 (legendary sleeps there), and how do I reach it?
+- **11:02 Route134**: Legends quest: where is the 'dark patch' at sea on Route 134 to DIVE, and what opens the sealed ruins (Desert Ruins Route 111, Island Cave Route 105, Ancient Tomb Route 120)? Need 1 more legend (2 of 6 faced, need 3).
 
 ### grass-average-1-r2x54 (8 badges, playing)
 - **0:06 Route103**: Route 103 north of Oldale: the story says meet Prof. Birch's child there, but the boy at (20,12) only says 'My Pokemon is staggeringly tired' and won't battle. Where is the child?
@@ -95,6 +98,11 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:05 LilycoveCity**: Team Aqua grunts block the corridor inside AquaHideout_1F at (13,11) and (14,11) and talking to them gives only a line, no battle; the sea route to Mossdeep is blocked and the quest log text talks about Mt. Chimney and Magma, which is confusing.
 - **8:30 Route128**: Dived on Route 128 to Underwater_SeafloorCavern; the way north is blocked by the stolen submarine hull and the only other exit is back to Route 128. Where is the Seafloor Cavern entrance?
 - **9:30 CaveOfOrigin_1F**: Quest log LEGENDS says one legendary rests in the CAVE OF ORIGIN in Sootopolis, but I am on Cave of Origin 1F and B1F and cannot find it; where is it and how do I reach it?
+- **9:40 Route115**: Route 115 drought cave: where exactly is the dark patch in the sea to DIVE into (Route115 sea is a 40x80 map, I cannot see the dark patch in look)?
+- **10:01 Route111**: Desert Ruins door on Route 111 (29,87) will not open when I walk up to it; the quest log says the ruins are opened by diving on Route 134 (I was in Underwater_SealedChamber). Which legend waits there and how do I get in?
+- **10:10 TerraCave_End**: In TerraCave_End I stand at a dead end with no legendary Pokémon visible; the quest log says Legends faced 1 of 6 and I need 3. Where is the next legendary in this cave, and how do I trigger it?
+- **10:41 Route111**: Desert Ruins on Route 111 is blocked by a rock mound at its door; the Legends quest says what opens the ruins is under the sea, DIVE on Route 134. Which sealed chamber/item opens it?
+- **10:53 Route111**: Desert Ruins door on Route 111 (29,87) is blocked by a big rock mound directly north of me; go says there is no way round. How do I get in to face Regirock?
 
 ### grass-average-2-r2x54 (8 badges, playing)
 - **2:50 RustboroCity_Gym**: Roxanne in Rustboro Gym shows as beaten (trainer flag) but Stone Badge (Badge 4) is not in my badge count (3); I never fought her. How do I get the Stone Badge / where does the story go next?
@@ -102,4 +110,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:23 CaveOfOrigin_1F**: Cave of Origin in Sootopolis: the Legends quest says one legendary rests there, but B1F is a closed maze and CaveOfOrigin_B2F has no walkable way from B1F. What opens the deeper part?
 - **9:31 Underwater_MarineCave**: The legend the Weather Institute points to: rain over Route 125, dove at the dark water to Underwater_Route125 and Underwater_MarineCave (dead end, no one there). Where is the storm-revealed cave or legendary to face?
 - **10:00 Route111**: Desert Ruins door on Route 111 (29,87) is blocked when walking up from (29,88): "something blocks the way", no NPC visible; Regirock legend needed for Victory Road.
+- **10:18 Route111**: Desert Ruins door on Route 111 (29,87) will not open: stepping up says something blocks the way, and go loops. Regirock legend is inside.
+- **10:38 Route134**: Where exactly is the dark patch on Route 134 to DIVE into (for the Desert Ruins seal)? I cannot see it on look.
+- **10:47 Route105**: Legend sealed doors (Island Cave on Route 105, Desert Ruins on Route 111) are blocked: something blocks the door. Where is the dive spot/key that opens them, and what is the dark patch on Route 105 and 134?
+- **10:52 Route105**: Island Cave on Route 105: the cave door at the foot of the rock (9,20) will not open; walking up from (9,21) is blocked. What opens it?
 

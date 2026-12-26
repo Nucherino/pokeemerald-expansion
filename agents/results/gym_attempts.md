@@ -15,6 +15,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 0 | 3.3 | -0.3 | 29.0 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | -0.7 | 8.7 |
 | JUAN | 3 | 3 | 1.0 | 0.3 | 11.7 |
+| JUAN rematch | 1 | 1 | 1.0 | 5.0 | 11.0 |
 
 ## grass-average-0-r2x54
 
@@ -147,3 +148,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+0 above; before: 9 wild, 33 trainers, 76 min)
   - NUZLEAF:56 GLOOM:52 JUMPLUFF:57 RILLABOOM:56 VENUSAUR:52 SERPERIOR:52
   - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **JUAN rematch, try 1: won** (+5 above; before: 11 wild, 34 trainers, 104 min)
+  - JUMPLUFF:63 GLOOM:57 VENUSAUR:58 NUZLEAF:59 RILLABOOM:61 SERPERIOR:56
+  - against LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
