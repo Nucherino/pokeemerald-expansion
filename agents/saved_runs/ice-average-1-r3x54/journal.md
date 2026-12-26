@@ -1,0 +1,21 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ICE, starter SWINUB:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_ProfessorBirchsLab] Run ICE monotype. Starter Swinub (Ice/Ground). Beat rival May on Route 103 (her Tinkatink), got Pokedex, DexNav, Exp Share, 5 Poke Balls. Next: Petalburg (Norman's gym, see father), then Route 104.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SWINUB:13. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SWINUB:13. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SWINUB:13.
+- [0:30, 1 badges, RustboroCity_Mart] Badge 1 (Stone, Roxanne) won at Rustboro, Swinub is the only party member (Lv13). Bought 10 Poke Balls, 5 Potions, TM29 Ice Fang and TM05 Mud Shot. Swinub now knows Icy Wind, Ice Fang, Powder Snow, Mud Shot. Has TM06 Rock Tomb in bag (not taught). Money about 2100. Next: Petalburg (Norman), then catch more Ice/Ground-friendly types (Ice-type mons on Route 104 or 110 area: Snorunt, Spheal, Sealeo...). Note the Mart's shop list has no picture of the list screen itself, just text.
+- [0:34, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JANICE: MARILL:9. Party: SWINUB:15.
+- [0:52, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: PAWNIARD:14 TINKATINK:16. Party: SWINUB:16.
+- [0:53, 1 badges, RustboroCity_PokemonCenter_1F] Resumed run ice-average-1-r3x54 at Rustboro Pokemon Center, 1 badge. Team is only SWINUB L16 (solo). Plan: catch Ice types on the way (Snorunt, Snover, Spheal, Vanillite etc.), then Briney to Dewford for Brawly.
+- [0:54, 1 badges, Route104] (auto) Caught: CUBCHOO:12. Party: SWINUB:16 CUBCHOO:12.
+- [0:55, 1 badges, Route104] (auto) Caught: SNOVER:12. Party: SWINUB:16 CUBCHOO:12 SNOVER:12.
+- [0:58, 1 badges, Route104] (auto) Caught: SNOVER:13. Party: SWINUB:17 CUBCHOO:13 SNOVER:12 SNOVER:13.
+- [0:59, 1 badges, Route104] (auto) Caught: CUBCHOO:13. Party: SWINUB:17 CUBCHOO:13 SNOVER:13 SNOVER:13 CUBCHOO:13.
+- [1:00, 1 badges, Route104] (auto) Caught: DROWZEE:13. Party: SWINUB:17 CUBCHOO:14 SNOVER:13 SNOVER:13 CUBCHOO:13.
+- [1:04, 1 badges, Route104] (auto) Caught: SNOVER:14. Party: SWINUB:18 CUBCHOO:15 SNOVER:13 SNOVER:14 CUBCHOO:13 SNOVER:14.
+- [1:05, 1 badges, RustboroCity_PokemonCenter_1F] Took over run at Route104 1 badge. Party of 6 Ice types: SWINUB L18, CUBCHOO L15 x2, SNOVER L13-14 x3. Catching done for now; next: Mr Briney to Dewford for Brawly.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: CUBCHOO:16 SNOVER:15 SNOVER:15 SNOVER:14 CUBCHOO:15 SWINUB:18. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: CUBCHOO:17 SNOVER:15 SNOVER:16 SNOVER:14 CUBCHOO:16 SWINUB:18.
+- [1:19, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle, Brawly) won at Dewford, Ice team of 6 (Cubchoo x2 L16, Snover x3 L14-15, Swinub L18). Next: Route 109/110 toward Slateport, Mauville, then Wattson. Keep catching Ice types and Snovers; teach Ice Shard, Brine, Ice Fang.

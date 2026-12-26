@@ -1,0 +1,19 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ICE, starter SNORUNT:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: CUBCHOO:4. Party: SNORUNT:6 CUBCHOO:4.
+- [0:08, 0 badges, Route103] Started ICE monotype run with Snorunt (starter). Got Pokedex, Exp Share, 5 Poke Balls from rival May (beat her Tinkatink on Route 103). Caught Cubchoo L4 on Route 103. Next: Petalburg Gym (Dad, Norman) after Route 104. Team: Snorunt L6, Cubchoo L4. Money 3300.
+- [0:09, 0 badges, Route103] (auto) Caught: SNOVER:4. Party: SNORUNT:7 CUBCHOO:4 SNOVER:4.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SNOVER:11 CUBCHOO:12 SNORUNT:13. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:28, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:12 ARCHEN:11 NOSEPASS:14. Party: SNOVER:11 CUBCHOO:12 SNORUNT:13.
+- [0:35, 0 badges, RustboroCity_PokemonCenter_1F] Lost to Roxanne (Rock) at L11-13. Healing and grinding on Route 104 (Snover L13, Cubchoo L13, Snorunt L14). Plan: rematch Roxanne around L16. Ice is 2x vs Geodude (Rock/Ground) and Archen (Rock/Flying). Party order: Cubchoo lead.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: SNORUNT:14 CUBCHOO:14 SNOVER:14. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SNORUNT:14 CUBCHOO:14 SNOVER:14.
+- [0:44, 1 badges, RustboroCity_Gym] Badge 1 (Stone) won vs Roxanne at L14 team (Cubchoo lead, Snover finished Nosepass with Leafage, Cubchoo took Archen). Got TM06 Rock Tomb. Next: Dad/Norman at Petalburg Gym after Route 104/Petalburg. Keep grinding to ~L16-18 first; Snorunt is fragile to rock/fighting.
+- [0:46, 1 badges, RustboroCity_Mart] Bought TM29 Ice Fang (taught to Snorunt replacing Astonish), 5 Super Potion, 5 Poke Balls. Now: 8 Poke Balls, 5 Super Potions. Story: Team Aqua stole Devon's goods, chase along Route 116.
+- [1:00, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: PAWNIARD:14 TINKATINK:16. Party: SNOVER:15 SNORUNT:16 CUBCHOO:17.
+- [1:13, 1 badges, Route104] (auto) Caught: SNOVER:15. Party: SNORUNT:18 CUBCHOO:19 SNOVER:16 SNOVER:15.
+- [1:23, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SNORUNT:19 CUBCHOO:19 SNOVER:16 SNOVER:17. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:26, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:26, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SNORUNT:19 CUBCHOO:19 SNOVER:16 SNOVER:18.
+- [1:26, 2 badges, DewfordTown_Gym] [1:26, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won vs Brawly at ~L19 team (Snorunt 19, Cubchoo 19, Snover 16/17). Got TM44 Bulk Up. Briney took us to Dewford. Next: Devon's LETTER for STEVEN in Granite Cave (Route 106, near Dewford). Team is ice-only; Snover is Grass/Ice (Fire/Flying/Bug/Rock/Steel/Fighting weak). Keep levelling toward L22+ before Wattson/Flannery.
+- [1:29, 2 badges, GraniteCave_B1F] (auto) Caught: VANILLITE:15. Party: SNORUNT:19 CUBCHOO:19 SNOVER:17 SNOVER:18 VANILLITE:15.

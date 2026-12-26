@@ -1,0 +1,1 @@
+- [0:53, 1 badges, RustboroCity_PokemonCenter_1F] Monotype ICE run: my only Ice/Ground Swinub lost to May's Pawniard (Steel, Metal Claw). Where can I catch Ice-type Pokémon early in this hack (Snorunt, Spheal, Snover, Swinub, etc.) before Dewford?

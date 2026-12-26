@@ -1,0 +1,18 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ICE, starter SPHEAL:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Start: chose Spheal (ICE/WATER, team rule: ICE types). Beat rival May on Route 103 (Tinkatink). Got Pokedex, DexNav, Exp Share, 5 Poke Balls from Birch's lab. Next: see Dad Norman at Petalburg Gym, then Route 104. Need more ICE types to catch.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SPHEAL:15. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SPHEAL:15. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:26, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:12 ARCHEN:11 NOSEPASS:14. Party: SPHEAL:15.
+- [0:27, 0 badges, RustboroCity_PokemonCenter_1F] Lost 1st try vs Roxanne (Spheal L15 alone; Nosepass Rock Throw does 2x to ICE and ~18 dmg). Team is only Spheal. Plan: train Spheal on Route 104 wild, catch ICE types (Snorunt/Snover?), then rematch Roxanne.
+- [0:27, 0 badges, Route104] (auto) Caught: SNOVER:11. Party: SPHEAL:15 SNOVER:11.
+- [0:31, 0 badges, Route104] (auto) Caught: CUBCHOO:11. Party: SPHEAL:16 SNOVER:12 CUBCHOO:11.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: SPHEAL:18 SNOVER:13 CUBCHOO:13. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:40, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:40, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SPHEAL:18 SNOVER:14 CUBCHOO:14.
+- [0:41, 1 badges, RustboroCity_Gym] BADGE 1 (Stone) from Roxanne. Team: SPHEAL Lv18, SNOVER Lv13 (Grass/Ice, Snow Warning helped), CUBCHOO Lv13. Got TM06 Rock Tomb. Next: Dewford Town (quest). Keep catching ICE/ice types.
+- [1:07, 1 badges, DewfordTown_PokemonCenter_1F] Resumed at DewfordTown Pokemon Center. Team: SEALEO L20, CUBCHOO L17, SNOVER L17. 1 badge. Next: Brawly gym (Dewford). Ice should be strong vs Fighting.
+- [1:07, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SEALEO:20 CUBCHOO:17 SNOVER:17. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:09, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:09, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SEALEO:20 CUBCHOO:17 SNOVER:17.
+- [1:10, 2 badges, DewfordTown_PokemonCenter_1F] BADGE 2 (Knuckle) from Brawly at Dewford. Team: SEALEO L20, CUBCHOO L17, SNOVER L17. Healed. Next: deliver Mr. Stone's letter to Steven in Granite Cave (Route 106). Catch more ICE types (need 6 total).
+- [1:19, 2 badges, GraniteCave_B1F] (auto) Caught: FURRET:17. Party: SEALEO:21 CUBCHOO:18 SNOVER:18 FURRET:17.
