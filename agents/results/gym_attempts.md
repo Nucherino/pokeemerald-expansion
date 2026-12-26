@@ -14,9 +14,13 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 3 | 1.0 | 3.3 | 1.0 |
 | WINONA | 3 | 0 | 2.0 | 1.0 | 8.3 |
 | TATE_AND_LIZA | 3 | 2 | 1.3 | 2.3 | 11.7 |
-| JUAN | 2 | 2 | 1.0 | 3.5 | 9.5 |
+| JUAN | 3 | 3 | 1.0 | 3.0 | 9.3 |
 | WINONA rematch | 1 | 1 | 1.0 | 9.0 | 4.0 |
-| FLANNERY rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
+| FLANNERY rematch | 2 | 2 | 1.0 | 9.5 | 0.0 |
+| WATTSON rematch | 2 | 2 | 1.0 | 9.5 | 2.0 |
+| NORMAN rematch | 2 | 1 | 1.0 | 11.0 | 0.0 |
+| ROXANNE rematch | 2 | 2 | 1.0 | 10.5 | 0.0 |
+| BRAWLY rematch | 2 | 2 | 1.0 | 11.5 | 0.0 |
 
 ## fairy-average-0-all54
 
@@ -59,6 +63,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY rematch, try 1: won** (+9 above; before: 0 wild, 1 trainers, 6 min)
   - GARDEVOIR:60 AZUMARILL:65 CLEFAIRY:65 PRIMARINA:61 GRANBULL:67 GARDEVOIR:62
   - against MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WATTSON rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 1 min)
+  - GARDEVOIR:62 AZUMARILL:66 CLEFAIRY:65 PRIMARINA:62 GRANBULL:68 GARDEVOIR:61
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **NORMAN rematch, try 1: won** (+11 above; before: 0 wild, 0 trainers, 3 min)
+  - GARDEVOIR:61 AZUMARILL:66 CLEFAIRY:66 PRIMARINA:62 GRANBULL:69 GARDEVOIR:62
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **ROXANNE rematch, try 1: won** (+11 above; before: 0 wild, 0 trainers, 1 min)
+  - GARDEVOIR:61 AZUMARILL:67 CLEFAIRY:67 PRIMARINA:62 GRANBULL:69 GARDEVOIR:63
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+12 above; before: 0 wild, 2 trainers, 4 min)
+  - GARDEVOIR:63 AZUMARILL:68 CLEFAIRY:67 PRIMARINA:63 GRANBULL:70 GARDEVOIR:61
+  - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
 
 ## fairy-average-1-all54
 
@@ -101,6 +117,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+4 above; before: 8 wild, 31 trainers, 81 min)
   - GARDEVOIR:55 GRANBULL:61 NINETALES_ALOLA:45 FLOETTE_RED:55 RAPIDASH_GALAR:54 AZUMARILL:62
   - against TENTACRUEL:55 LUDICOLO:56 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **WATTSON rematch, try 1: won** (+9 above; before: 4 wild, 15 trainers, 59 min)
+  - AZUMARILL:67 GRANBULL:66 FLOETTE_RED:60 RAPIDASH_GALAR:59 DIANCIE:55 GARDEVOIR:61
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 4 min)
+  - AZUMARILL:68 GRANBULL:67 FLOETTE_RED:61 RAPIDASH_GALAR:60 DIANCIE:56 GARDEVOIR:62
+  - against MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **ROXANNE rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 2 min)
+  - GARDEVOIR:62 GRANBULL:68 FLOETTE_RED:62 RAPIDASH_GALAR:60 DIANCIE:56 AZUMARILL:68
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **NORMAN rematch, try 1: lost** (+11 above; before: 0 wild, 0 trainers, 1 min)
+  - GARDEVOIR:63 GRANBULL:68 FLOETTE_RED:62 RAPIDASH_GALAR:61 DIANCIE:57 AZUMARILL:69
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **BRAWLY rematch, try 1: won** (+11 above; before: 0 wild, 6 trainers, 7 min)
+  - GARDEVOIR:63 GRANBULL:69 FLOETTE_RED:62 RAPIDASH_GALAR:61 DIANCIE:57 AZUMARILL:69
+  - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
 
 ## fairy-average-2-all54
 
@@ -134,3 +165,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+2 above; before: 7 wild, 34 trainers, 91 min)
   - RAPIDASH_GALAR:50 DACHSBUN:50 CLEFAIRY:51 AZUMARILL:51 GRIMMSNARL:46 GRANBULL:54
   - against CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: won** (+2 above; before: 9 wild, 33 trainers, 84 min)
+  - GRANBULL:60 DACHSBUN:55 CLEFAIRY:57 AZUMARILL:57 GRIMMSNARL:52 RAPIDASH_GALAR:56
+  - against TENTACRUEL:55 LUDICOLO:56 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58

@@ -91,3 +91,21 @@
 - [10:19, 8 badges, MarineCave_End] Legend 2 faced: Enamorus (Cave of Origin, auto beaten), Tapu Fini caught with Master Ball in MarineCave_End (Route105 dive). Tapu Fini in PC Box1. Next: Terra Cave legend via Weather Scientist (Route119 institute 2F) storm; then 4 gym leader rematches.
 - [10:34, 8 badges, TerraCave_End] (auto) Caught: DIANCIE:54. Party: GRANBULL:67 AZUMARILL:65 CLEFAIRY:64 PRIMARINA:61 GARDEVOIR:60 GARDEVOIR:61.
 - [10:35, 8 badges, TerraCave_End] Legend 3: Maxie Terra Cave boss beaten, Diancie caught with Master Ball (PC Box1). Legends 3/3 done. Master Balls left: 1. Next: 4 gym leader rematches (Winona Fortree nearby, then Flannery, Wattson, Norman...). Then Victory Road.
+- [10:40, 8 badges, FortreeCity_PokemonCenter_1F] [10:39, 8 badges, FortreeCity_Gym] Took over. Party: Granbull 67, Azumarill 65, Clefairy 64, Primarina 61, Gardevoir 60, Gardevoir 61. Plan: Winona rematch now (in Fortree Gym), then Flannery, Wattson, Norman, Roxanne, Brawly, Tate&Liza, Juan done already. Then Victory Road.
+- [10:41, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: GRANBULL:67 AZUMARILL:65 CLEFAIRY:64 PRIMARINA:61 GARDEVOIR:60 GARDEVOIR:61. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:44, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [10:50, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: GARDEVOIR:60 AZUMARILL:65 CLEFAIRY:65 PRIMARINA:61 GRANBULL:67 GARDEVOIR:62. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:54, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:55, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GARDEVOIR:62 AZUMARILL:66 CLEFAIRY:65 PRIMARINA:62 GRANBULL:68 GARDEVOIR:61. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:57, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:58, 8 badges, MauvilleCity_Gym] [~10:55] Rematches done: Winona, Flannery, Wattson (got Basement Key; New Mauville errand optional). Left: Norman (Petalburg), Roxanne (Rustboro), Brawly (Dewford).
+- [11:01, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: GARDEVOIR:61 AZUMARILL:66 CLEFAIRY:66 PRIMARINA:62 GRANBULL:69 GARDEVOIR:62. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [11:05, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [11:07, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: GARDEVOIR:61 AZUMARILL:67 CLEFAIRY:67 PRIMARINA:62 GRANBULL:69 GARDEVOIR:63. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [11:09, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [11:14, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: GARDEVOIR:63 AZUMARILL:68 CLEFAIRY:67 PRIMARINA:63 GRANBULL:70 GARDEVOIR:61. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [11:15, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [11:16, 8 badges, DewfordTown_PokemonCenter_1F] [11:17, 8 badges, DewfordTown] All 6 gym rematches done (Winona, Flannery, Wattson, Norman, Roxanne, Brawly; Juan/Tate&Liza handled earlier). Next: Victory Road -> Ever Grande City, League. Stock Revives at league mart.
+- [11:33, 8 badges, VictoryRoad_1F] Took over run at VictoryRoad_1F with 8 badges, all gym rematches done. Plan: cross Victory Road to Ever Grande City, stock Revives at league mart, challenge the League.
+- [11:34, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:53, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to MAY_EVER_GRANDE: REVAVROOM:63 BEEDRILL:63 ARBOK:63 AMOONGUSS:63 DUSTOX:63 VENUSAUR:65. Party: AZUMARILL:71 GARDEVOIR:64 CLEFAIRY:71 PRIMARINA:66 GRANBULL:73 GARDEVOIR:65.

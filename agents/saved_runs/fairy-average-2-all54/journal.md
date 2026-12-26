@@ -66,3 +66,10 @@
 - [7:41, 7 badges, MossdeepCity_StevensHouse] [7:41, 7 badges, StevensHouse Mossdeep] Beat Maxie+Tabitha at Space Center with Steven (Granbull). Got HM08 Dive from Steven. Healed. Next: Dive on Route 128 to Seafloor Cavern (Team Aqua).
 - [7:48, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [8:22, 7 badges, MossdeepCity_PokemonCenter_1F] [8:22, 7 badges, MossdeepCity_PokemonCenter_1F] Passed Shoal Cave trial 3/3 (Primarina fight, Hyper Voice hits ~125 dmg; lost Azumarill & Dachsbun to recoil). Primarina went to PC. Healed. Party: Rapidash-Galar L54, Dachsbun L54, Clefairy L56, Azumarill L56, Grimmsnarl L50, Granbull L58. Next: Sky Pillar on Route 131 then Sootopolis.
+- [8:41, 7 badges, Route120] [8:41, 7 badges, Route120] Took over run. Team: Rapidash-Galar L55, Dachsbun L54, Clefairy L57, Azumarill L57, Grimmsnarl L52, Granbull L59. Next: Sky Pillar on Route 131 (top), then back to Sootopolis.
+- [8:45, 7 badges, SkyPillar_5F] (auto) Caught: CARBINK:49. Party: RAPIDASH_GALAR:56 DACHSBUN:55 CLEFAIRY:57 AZUMARILL:57 GRIMMSNARL:52 GRANBULL:59.
+- [8:57, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GRANBULL:60 DACHSBUN:55 CLEFAIRY:57 AZUMARILL:57 GRIMMSNARL:52 RAPIDASH_GALAR:56. Theirs: TENTACRUEL:55 LUDICOLO:56 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58.
+- [9:01, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:01, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GRANBULL:60 DACHSBUN:56 CLEFAIRY:58 AZUMARILL:58 GRIMMSNARL:53 RAPIDASH_GALAR:56.
+- [9:02, 8 badges, SootopolisCity_Gym_1F] [8:58, 8 badges (RAIN, Juan, Sootopolis), Sootopolis] Got Rain badge, TM95 Hydro Pump, HM07 Waterfall from Wallace. Caught Carbink (Rock/Fairy) -> in PC box1. Party: Granbull L60, Dachsbun L55, Clefairy L57, Azumarill L57, Grimmsnarl L52, Rapidash-Galar L56. Next: check state for next story step (Victory Road / Ever Grande / Elite Four).
+- [9:36, 8 badges, MarineCave_End] (auto) Caught: TAPU_FINI:55. Party: CLEFAIRY:61 DACHSBUN:59 GRANBULL:62 AZUMARILL:61 GRIMMSNARL:56 RAPIDASH_GALAR:60.
