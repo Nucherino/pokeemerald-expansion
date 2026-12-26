@@ -13,6 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 2 | 1.3 | 0.3 | 8.7 |
 | NORMAN | 3 | 1 | 1.7 | 0.7 | 0.0 |
 | WINONA | 3 | 0 | 3.3 | -0.3 | 29.0 |
+| TATE_AND_LIZA | 3 | 3 | 1.0 | -0.7 | 8.7 |
 
 ## grass-average-0-r2x54
 
@@ -52,6 +53,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 3: won** (-1 above; before: 15 wild, 0 trainers, 23 min)
   - VOLTORB_HISUI:34 ROSELIA:42 TSAREENA:42 NUZLEAF:41 BRELOOM:43 MEGANIUM:43
   - against SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **TATE_AND_LIZA, try 1: won** (+0 above; before: 7 wild, 31 trainers, 108 min)
+  - MEGANIUM:51 ROSELIA:48 TSAREENA:49 NUZLEAF:47 BRELOOM:48 SCEPTILE:44
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
 
 ## grass-average-1-r2x54
 
@@ -88,6 +92,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (-2 above; before: 20 wild, 1 trainers, 18 min)
   - BRELOOM:40 SHIINOTIC:41 APPLETUN:40 SCEPTILE:42 VILEPLUME:42 ROSELIA:40
   - against SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **TATE_AND_LIZA, try 1: won** (-1 above; before: 16 wild, 38 trainers, 133 min)
+  - RILLABOOM:45 SCEPTILE:50 APPLETUN:48 VILEPLUME:49 SHIINOTIC:49 BRELOOM:46
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
 
 ## grass-average-2-r2x54
 
@@ -127,3 +134,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 5: won** (+2 above; before: 6 wild, 0 trainers, 9 min)
   - NUZLEAF:44 GLOOM:44 VOLTORB_HISUI:37 JUMPLUFF:45 ROSELIA:43 RILLABOOM:46
   - against SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **TATE_AND_LIZA, try 1: won** (-1 above; before: 3 wild, 23 trainers, 82 min)
+  - JUMPLUFF:50 GLOOM:47 VOLTORB_HISUI:41 RILLABOOM:50 ROSELIA:46 NUZLEAF:49
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
