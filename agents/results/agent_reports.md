@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 02:41
+# Agent reports, Dec 26 02:55
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -73,7 +73,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:58 DewfordTown_PokemonCenter_1F**: Quest log (START > QUESTS, or SELECT on the start menu): the list shows a NEW tag on every entry and the page says "Open 5 / Done 0", so it is hard to tell which quests are new and which are old. The description box is small and the list is dark text on pale orange, which is hard to read. The change I want: drop the NEW tag on every row, show only a single new-marker on changed quests, and give the description box more room with the quest title in it. Also, the in-game hint says START > QUESTS, but the menu only shows SELECT at the top left, so the hint and the screen disagree.
 - **7:21 FortreeCity_Gym**: Start menu (opened with START): the menu entries are plain text and the POKéNAV, POKéDEX and SAVE rows sit close together with no icons, so it is easy to press one too many times. Its readable as it is; a small icon per row or a highlighted current row would make it quicker to scan.
 
-## Lost, and asked for help (28)
+## Lost, and asked for help (29)
 
 ### fire-average-0-all54 (8 badges, playing)
 - **2:55 MeteorFalls_1F_1R**: Lavaridge is blocked by two Magma grunts at Route 112 before the cable car, and Meteor Falls B1F and Fortree need Surf or Waterfall. What is the next story step after Mauville with 3 badges?
@@ -86,6 +86,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **11:02 SkyPillar_2F**: Sky Pillar: I cannot walk from the 2F entrance to the stairs at the left (door at 3,1) or up to 3F; the go tool says no way on foot. How do I reach Ho-Oh at the top?
 - **11:02 SkyPillar_1F**: Sky Pillar 2F: the only way from the arrival stairs (10,2) down into the rest of the tower is row 5 (x 11-13), and every step there drops me back to 1F. How do I cross to the stairs to 3F (door at 3,1 on 2F)?
 - **11:33 SkyPillar_1F**: Sky Pillar: how do I get from the 2F/1F floors up to the top where Ho-Oh is? Walking on the floor at row 5 drops me back to 1F, and go says there is no way to SkyPillar_3F.
+- **12:32 SkyPillar_1F**: Sky Pillar upper floors: 2F has no walkable path to the 3F door (left side of 2F is cut off from the stairs, and the right side drops to 1F). How do I reach Ho-Oh, and is there another legendary I can face for the Victory Road gate?
 
 ### fire-average-1-all54 (8 badges, done)
 - **1:17 Route104_MrBrineysHouse**: How do I get from Rustboro / Route 104 to Dewford Town before I have Surf? Mr. Briney's house on Route 104 is empty.

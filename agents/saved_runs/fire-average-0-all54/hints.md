@@ -8,3 +8,4 @@
 - [11:02, 8 badges, SkyPillar_2F] Sky Pillar: I cannot walk from the 2F entrance to the stairs at the left (door at 3,1) or up to 3F; the go tool says no way on foot. How do I reach Ho-Oh at the top?
 - [11:02, 8 badges, SkyPillar_1F] Sky Pillar 2F: the only way from the arrival stairs (10,2) down into the rest of the tower is row 5 (x 11-13), and every step there drops me back to 1F. How do I cross to the stairs to 3F (door at 3,1 on 2F)?
 - [11:33, 8 badges, SkyPillar_1F] Sky Pillar: how do I get from the 2F/1F floors up to the top where Ho-Oh is? Walking on the floor at row 5 drops me back to 1F, and go says there is no way to SkyPillar_3F.
+- [12:32, 8 badges, SkyPillar_1F] Sky Pillar upper floors: 2F has no walkable path to the 3F door (left side of 2F is cut off from the stairs, and the right side drops to 1F). How do I reach Ho-Oh, and is there another legendary I can face for the Victory Road gate?
