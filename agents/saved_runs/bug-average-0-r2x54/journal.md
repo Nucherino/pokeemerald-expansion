@@ -27,3 +27,12 @@
 - [2:01, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:01, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: NINJASK:23 MASQUERAIN:25 BUTTERFREE:25 WHIRLIPEDE:26 BEAUTIFLY:25 BEAUTIFLY:26.
 - [2:01, 3 badges, MauvilleCity_Gym] [Mauville] Badge 3 (Dynamo) won vs Wattson. Got TM41 Volt Switch. Party: Beautifly 26, Beautifly 25, Masquerain 25, Whirlipede 26, Butterfree 25, Ninjask 23. Gym trainers were tough-ish (Shawn etc). Next: Lavaridge/Fortree-ish per Next; heal first.
+- [2:51, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: BEAUTIFLY:30 MASQUERAIN:31 BUTTERFREE:29 NINJASK:25 SCOLIPEDE:30 BEAUTIFLY:31. Theirs: MAGBY:28 VULPIX:28 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [2:54, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:54, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: BEAUTIFLY:30 MASQUERAIN:31 BUTTERFREE:30 NINJASK:26 SCOLIPEDE:30 BEAUTIFLY:32.
+- [2:54, 4 badges, LavaridgeTown_Gym_1F] [Lavaridge, 4 badges] Beat Maxie at Mt Chimney top (auto) and Flannery (Heat Badge, TM99 Overheat). Party: Beautifly 30/32, Masquerain 31, Butterfree 30, Ninjask 26, Scolipede 30, Beautifly 32. Next: heal then Roxanne at Rustboro? Check Next in state. Need Revive for fainted Pokémon.
+- [2:55, 4 badges, LavaridgeTown_PokemonCenter_1F] [Lavaridge, 4 badges] Beat Maxie at Mt Chimney top (auto) and Flannery (Heat Badge, TM99 Overheat, Go-Goggles). Healed. Next: Petalburg Gym (Norman). Need Revive for fainted team; no revive yet.
+- [3:11, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: BUTTERFREE:31 MASQUERAIN:32 NINJASK:27 BEAUTIFLY:32 SCOLIPEDE:32 BEAUTIFLY:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:16, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:16, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: BUTTERFREE:31 MASQUERAIN:32 NINJASK:28 BEAUTIFLY:32 SCOLIPEDE:32 BEAUTIFLY:31.
+- [3:17, 5 badges, PetalburgCity_PokemonCenter_1F] [Petalburg, 5 badges, Balance from Norman, HM Surf/Strength, Vs Seeker, Facade TM]. Norman's team (Slaking Lv34, Linoone, Vigoroth, Kecleon, Spinda) wiped most of the party in auto. Healed at Petalburg. Next: Team Aqua at Weather Institute Route 119; Next state line. Keep REVIVE for emergencies.

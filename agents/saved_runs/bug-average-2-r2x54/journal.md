@@ -26,3 +26,18 @@
 - [1:55, 2 badges, GraniteCave_B1F] (auto) Caught: LEDYBA:15. Party: DUSTOX:18 LARVESTA:19 BUTTERFREE:19 BUTTERFREE:19 NINCADA:17 SURSKIT:19.
 - [1:56, 2 badges, GraniteCave_StevensRoom] [1:58] Delivered letter to Steven in Granite Cave, got TM39 U-turn. Caught LEDYBA (Bug/Fight here) into PC (party full). Next: Mauville Gym (Wattson) via Route 110 or Route 104. Team L18-19.
 - [2:05, 2 badges, SlateportCity_OceanicMuseum_2F] [2:06] Slateport: Devon Parts delivered to Capt Stern (Oceanic Museum 2F, Aqua grunts in museum beaten). Next: WATTSON in Mauville. Route 110 had Aqua blockade at (10,83) earlier.
+- [2:16, 2 badges, MauvilleCity_PokemonCenter_1F] [2:12] Route to Mauville done (Surskit evolved to Masquerain L22, Nincada to Ninjask L20). Healing, then Wattson (Mauville Gym). Team: Dustox L23, Larvesta L22, Butterfree x2 L21-23, Ninjask L20, Masquerain L22.
+- [2:27, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: MASQUERAIN:25 LARVESTA:24 BUTTERFREE:25 BUTTERFREE:25 NINJASK:22 DUSTOX:26. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:30, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:30, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: MASQUERAIN:25 LARVESTA:25 BUTTERFREE:25 BUTTERFREE:26 NINJASK:23 DUSTOX:26.
+- [2:31, 3 badges, MauvilleCity_Gym] [2:25] BADGE 3 DYNAMO (Wattson) won. Got TM41 Volt Switch. Team: Masquerain L25, Larvesta L24, Butterfree x2 L25, Ninjask L22, Dustox L26 (often faints). Next: Flannery (Lavaridge Gym) or Norman (Petalburg) by route order; check state Next.
+- [2:38, 3 badges, FieryPath] (auto) Caught: PARAS:23. Party: MASQUERAIN:26 LARVESTA:25 BUTTERFREE:26 BUTTERFREE:26 NINJASK:24 DUSTOX:27.
+- [2:39, 3 badges, FieryPath] (auto) Caught: NYMBLE:23. Party: MASQUERAIN:26 LARVESTA:25 BUTTERFREE:26 BUTTERFREE:27 NINJASK:24 DUSTOX:27.
+- [3:06, 3 badges, MeteorFalls_1F_1R] (auto) Caught: PARASECT:25. Party: MASQUERAIN:29 LARVESTA:28 BUTTERFREE:28 BUTTERFREE:29 DUSTOX:29 NINJASK:27.
+- [3:11, 3 badges, FallarborTown_PokemonCenter_1F] [3:15, 3 badges, FallarborTown PC] Beat wild Solrock at Meteor Falls (Levitate: Ground moves useless, my Mud Shot mistake). Healed. Next: Route 112 cable car, stop Team Magma on Mt Chimney, then Flannery (Lavaridge Gym). Team: Dustox L30, Ninjask L27, Larvesta L28, Butterfree x2 L28-29, Masquerain L29 (fainted, healing). Note Masquerain's Rock Slide weakness.
+- [3:29, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: NINJASK:29 LARVESTA:30 BUTTERFREE:30 BUTTERFREE:31 DUSTOX:31 MASQUERAIN:32. Theirs: MAGBY:28 VULPIX:28 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:33, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:33, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: NINJASK:29 LARVESTA:30 BUTTERFREE:31 BUTTERFREE:31 DUSTOX:32 MASQUERAIN:32.
+- [3:34, 4 badges, LavaridgeTown_Gym_1F] [3:35, 4 badges, LavaridgeTown_Gym] Badge 4 HEAT (Flannery) won by auto. Healed at Lavaridge PC. Next: check state; likely Norman (Petalburg) or Route 119/Fortree gym. Team: Dustox L31, Ninjask L29 (Bug Bite), Larvesta L30, Butterfree x2 L30-31, Masquerain L32 (Air Slash). Rock/Fire types hit us hard.
+- [3:44, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: BUTTERFREE:32 LARVESTA:31 NINJASK:29 MASQUERAIN:32 DUSTOX:33 BUTTERFREE:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:48, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: BUTTERFREE:32 LARVESTA:31 NINJASK:29 MASQUERAIN:33 DUSTOX:33 BUTTERFREE:31.

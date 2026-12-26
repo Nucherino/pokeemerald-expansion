@@ -30,3 +30,9 @@
 - [2:17, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:17, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: BUTTERFREE:26 MASQUERAIN:26 BUTTERFREE:26 CHARJABUG:27 BUTTERFREE:26 BUTTERFREE:26.
 - [2:17, 3 badges, MauvilleCity_Gym] [~2:10, 3 badges, MauvilleCity_Gym] Dynamo Badge (Wattson) won. Surskit evolved to MASQUERAIN (Bug/Flying, good). Team: Butterfree x4 L24-26, Masquerain L25, Charjabug L26. Got TM41 Volt Switch, Dowsing Machine. Next: Lavaridge/Fortree (Winona is Flying gym at Fortree? check Next).
+- [2:40, 3 badges, FallarborTown_Mart] [2:40, 3 badges, FallarborTown] Healed. Bought 10 Great Balls, 5 Super Potion, 4 Antidote, TM59 Bug Buzz (Butterfree 3), TM66 Energy Ball (Butterfree 1). Next: Meteor Falls via Route 114, then Lavaridge/Fortree (Winona).
+- [3:07, 3 badges, MtChimney] [3:05, 3 badges, MtChimney] Beat Team Magma (Tabitha, Maxie) on Mt Chimney. Team: Butterfree x4 L29-31, Masquerain L30 (Water Gun/Bubble Beam), Charjabug L31. Next: Lavaridge Gym (Flannery, Fire) - use Masquerain water / Charjabug Electric / Rock or Mud moves; Bug is weak to Fire.
+- [3:12, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: BUTTERFREE:30 MASQUERAIN:31 BUTTERFREE:31 CHARJABUG:32 BUTTERFREE:31 BUTTERFREE:31. Theirs: MAGBY:28 VULPIX:28 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:15, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:15, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: BUTTERFREE:30 MASQUERAIN:31 BUTTERFREE:31 CHARJABUG:32 BUTTERFREE:32 BUTTERFREE:31.
+- [3:16, 4 badges, LavaridgeTown_PokemonCenter_1F] [3:16, 4 badges, LavaridgeTown] Badge 4 (Heat, Flannery) won. Team: Butterfree x4 L30-32, Masquerain L31 (Water Gun), Charjabug L32. TM99 Overheat. Next: Petalburg Gym (Norman, Normal). Bag pocket tabs are unlabeled (ui filed).
