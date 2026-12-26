@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 00:24
+# Agent reports, Dec 26 00:39
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -7,19 +7,20 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### fighting-average-1-all54 (8 badges, playing)
 - **5:22 MtPyre_Summit**: Aqua Hideout 1F (Lilycove): two Team Aqua grunts stand in the 2-wide gap at (13,11)/(14,11) right past the entrance. Talking to them gives hints (boss went to Mt. Pyre) but no battle starts, and the way north stays blocked, so the hideout can't be entered. Tried interact from both tiles below them and a `go` to each.
 
-## Issues (4)
+## Issues (5)
 
 ### fighting-average-1-all54 (8 badges, playing)
 - **1:27 DewfordTown_Gym**: Brawly's Makuhita (L17) outclassed its level: Force Palm did about 20+ damage per hit and one-shot a 17 HP Timburr. The Knock Off TM/level-up prompt also forced a forget choice that left the default first move (Tackle) to go with no warning; a clearer slot choice would help.
 - **2:31 FallarborTown_PokemonCenter_1F**: Tried catch on a wild Pawmo (Electric/Fighting): the catch tool weakened it with Rock Slide then, on the next turn, my attacks knocked it out (fainted) before a Ball was thrown. Not a bug, but the 'weaken then ball' step is hard to control with Fighting moves that do big damage; maybe the catch helper should use a low-damage move or stop at a safe HP.
 - **6:39 MossdeepCity_Gym**: Monotype run: the Fighting type is resisted by Psychic (x0.5), so the twins' gym (all Psychic/Dark-light) is hard for a Fighting team; only the Dark moves (Knock Off, Crunch) answer it. Not a bug, just a note for the balance: Scrafty/Hariyama Knock Off help a lot.
+- **9:59 RustboroCity_Gym**: After beating Roxanne's rematch the leader said: "The LEAGUE will have my word on you. GYM LEADERS who vouch for you: 4. It asks for four. Take that to your mentor at the TOTEM DEN. Come back tomorrow for another!" It was unclear what the Totem Den is, what I was supposed to take, and what 'come back tomorrow' refers to; the quest log then just says to cross Victory Road. Clearer wording (or a quest-log line about the vouch) would help.
 
-### fighting-average-2-all54 (7 badges, playing)
+### fighting-average-2-all54 (8 badges, playing)
 - **9:31 MagmaHideout_1F**: Sky Pillar guardian Kommo-o (Lv54, Dragon/Fighting, MagmaHideout_1F) hits far too hard for its level: Drain Punch did 129 damage to Hawlucha (162 HP) even though Fighting is resisted by Flying, and one Dragon Claw KO'd a full-HP Machamp (166 HP). Hariyama, Medicham, Ledian and Mienshao all fell in 1-2 hits. I fled after one round; the team needs a much higher level or a lower attack to have a fair fight here.
 
 ## Ideas (0)
 
-## Reviews (21)
+## Reviews (22)
 
 ### fighting-average-0-all54 (8 badges, playing)
 - **0:25 RustboroCity_Gym**: Score 4. Fighting monotype is fun: Riolu's Metal Claw carried the gym, and the Stone Badge arrived after a tense Nosepass fight. The early Fighting pool is thin (Riolu gets only Quick Attack, Endure, Feint, Metal Claw), so Machop's Low Sweep and Revenge are the real attacks and Machop folds to any Flying type. The gym felt fair; Roxanne's Potion use was a nice touch. Team feels good but needs more Fighting moves or Metal Claw-style coverage before the next gyms.
@@ -40,13 +41,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:43 MossdeepCity_Gym**: 8/10. The Mossdeep twins were a good fight: a double battle with Chimecho, Gardevoir, Grumpig, Lunatone and Solrock, and it felt like a real test. Fighting is resisted by Psychic in this chart, so the gym was a grind that needed Dark moves (Crunch, Knock Off) and Seismic Toss; a Fighting-only team has to plan for that and it is fun to figure it out. Our team of Hariyama, Machamp, Conkeldurr and Scrafty felt strong against the bosses, though Conkeldurr and Machamp fell fast to Confuse Ray and Psychic. The move-learn prompts on every level-up are a bit tiresome when the team is high level.
 - **8:37 SootopolisCity_Gym_1F**: 8/10 Fighting-only monotype is a satisfying constraint: Conkeldurr, Machamp and Hawlucha carry fights, and the Gym leaders' themed teams (Juan's Water/Electric troupe) suit it well. The story gate (Archie and Maxie leave, then Wallace opens the Gym) was a little opaque: the Gym looked closed and go() just said something blocks the way. Pacing was good with the Sky Pillar guardian trials and the Hawlucha/Emboar/Kommo-o catches along the way. Dull stretches came from the long walks between Sootopolis, Cave of Origin and Route 111 with little to do.
 
-### fighting-average-2-all54 (7 badges, playing)
+### fighting-average-2-all54 (8 badges, playing)
 - **0:59 RustboroCity_Gym**: Score 3/5. Fun: the Roxanne fight is a clear, readable gym with a good moment when Reversal (Fighting) snowballs. Dragged: grinding on Route 104 was slow, and my Makuhita dropped from full to 11 HP in one wild battle, so I healed every couple of fights. Confusing: Mienfoo's Pound and Fury Swipes are listed as NORMAL, so my only real Fighting attack early was Reversal, which is not obvious from the start. Team and type: a single-type Fighting run feels thin until the second Pokémon arrives; Makuhita (Force Palm, Arm Thrust) carried the Archen and Nosepass fights and felt satisfying.
 - **1:53 DewfordTown_Gym**: Score 4 of 5. Fun: the Fighting-only team works, Fury Swipes and Reversal carried Mienfoo, and Brawly's all-Fighting team felt like a fair test of commitment. Dragged: the stretch between Roxanne and Brawly had a lot of grinding, and healing trips kept eating time. Confusing: Brawly's Meditite and Machop are Fighting types, so most of our STAB hits land at half strength, which I only worked out by trial. Team: Mienfoo (Fighting) and Makuhita (Fighting) both hold up, but with no Normal or Dark coverage in the team, Fighting-vs-Fighting trades are slow and risky at low HP.
 - **2:47 MauvilleCity_Gym**: Dynamo Badge in Mauville: Wattson's gym was a fun puzzle-and-door maze, and the trainers were quick with a Fighting team. The Wally story scene worked well. Rival May's fights on Route 110 were tough (Togepi's Toxic and Wigglytuff's Play Rough hit the Fighting team hard), which felt fair. Wally's battle message "Hariyama did not learn Detect" appeared oddly after a win and could confuse a player.
 - **4:28 PetalburgCity_WallysHouse**: Fifth badge (Balance, Norman). The Petalburg gym fight was a straightforward Fighting-type win with a decent team; the gym leader's dad angle is a nice touch. The run has been steady: Fighting types carry most fights well, and the Pokémon Center heals make the routine walking easy. Long pre-battle dialogue is the main thing that drags.
 - **5:50 FortreeCity_Gym**: Fortree gym was fun: a flying-type gym where the Fighting team struggles, but Rock Tomb and the Hariyama line carried it. Fighting-type monotype gives satisfying tension, though Fairy and Flying types from rivals (May's Togekiss/Wigglytuff) hit hard and felt harsh the first time. Steven's Devon Scope gate on Route 120 was a clear, fun moment. Winona's team felt fair for the level curve.
 - **8:36 MossdeepCity_Gym**: 8/10. The Fighting-only rule makes every gym feel like a real puzzle, and Mossdeep's gym is a good gauntlet of twin-leader trainers that rewards healing and team depth. The team feels powerful against most bosses, though Psychic-heavy gyms and the Fairy/Flying rivals grind a Fighting team down hard. Mossdeep's gym is long: the trainers pile up and a couple of wipes came from walking through them without a heal, so a Pokémon Center nearer the gym would help. Walking back to the Center each time was the dragging part.
+- **10:07 SootopolisCity_Gym_1F**: 8/10 for the Fighting-only monotype run so far: the gyms and the single-theme team feel distinct and rewarding, and Juan's Gym with a Kommo-o-led team was a satisfying finale. Some wild Pokémon (Emboar, Kommo-o as Sky Pillar guardians) hit so hard that a single fight can wipe a team without warning, which felt steep. The Sky Pillar guardian fights in particular felt more like boss gates than routine encounters. Walking and Pokémon Center healing are smooth, and the Wallace quiz and trials make the Cave of Origin feel like a story beat.
 
 ## Screens and menus (6)
 
@@ -57,12 +59,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **2:11 MauvilleCity_Gym**: Battle screen in double battles: after a choice the game sometimes gives the second Pokémon's prompt without a clear marker of whose turn it is, so one call can answer the wrong Pokémon. The party/heal prompts are fine. A small "Timburr's turn" banner would help.
 - **3:25 LavaridgeTown_PokemonCenter_1F**: The Pokémon party/summary screen shows 0/153 HP for fainted Pokémon with no clear fainted marker; the PC box message only says "transferred to SOMEONE'S PC" which is unclear about when a catch goes to the PC because the party is full. Consider a clear message like "Party full: sent to Box 1".
 
-### fighting-average-2-all54 (7 badges, playing)
+### fighting-average-2-all54 (8 badges, playing)
 - **1:54 DewfordTown_Gym**: Pokédex list screen: the header reads "Seen 32 Own 2 Fighting caught 2/79", but the list below shows every species (Ekans, a Poison type, is in it), so "Fighting caught" is unclear: it is not obvious that the count is for the Fighting-type dex, nor what 79 counts. Change: list only the Fighting types for this monotype run (or label the counter "Fighting-type dex: 2/79 caught"), and show the type icon beside each entry. Unseen entries are only dashes, so a type or name hint would help too.
 - **2:47 MauvilleCity_Gym**: The team party list in state shows only HP and name; the Pokémon Center heal/save and PC screens are plain. A clear "ready for next gym" overview would help. Minor.
 - **8:36 MossdeepCity_Gym**: PokéNav > HOENN MAP (full view). The map is clear, but it has no "you are here" marker in full view, so you have to read the cursor label at the bottom to know where you stand. Route and town names are only shown for the cursor spot, so finding the next place to go means scrolling through the dots one by one. Change: mark the player's current location with a blinking dot and show names for all towns with a badge/quest marker for the next objective.
 
-## Lost, and asked for help (19)
+## Lost, and asked for help (21)
 
 ### fighting-average-0-all54 (8 badges, playing)
 - **0:44 DewfordTown**: Monotype Fighting run: Brawly's Dewford gym team is all Fighting types and our Fighting moves are neutral to them. Which early Fighting-type or Fairy/Flying/Psychic-counter Pokemon should I catch before Brawly, and where do I find them?
@@ -80,12 +82,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:33 SootopolisCity**: Sootopolis City: Juan's Gym path is blocked, and the walk to Juan says something blocks the way with no clear person to talk to.
 - **8:37 SootopolisCity_PokemonCenter_1F**: After 8 badges, Victory Road is locked: it needs 3 legendary Pokemon faced and 4 Gym Leaders beaten again. Where are the legends and what is the order?
 - **8:55 MarineCave_End**: Legends faced 1 of 3 for Victory Road; the notes say Weather Institute Route 119 2F for the storm legend, then Terra/Marine cave legend. I am in MarineCave_End and Archie is still unbeaten here; not sure which legend comes next or where.
+- **9:13 MauvilleCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokémon faced; I have 2 of 3 (Zapdos Galar, Keldeo). Where is the third legend, and what must I do to open Victory Road besides the 4 Gym leader rematches?
 
-### fighting-average-2-all54 (7 badges, playing)
+### fighting-average-2-all54 (8 badges, playing)
 - **2:03 SlateportCity_SternsShipyard_2F**: Devon Goods delivery: Dock says Captain Stern went off somewhere to do work, but I can't find him in Stern's Shipyard 1F/2F or in Slateport City. Where is Captain Stern?
 - **3:12 Route118**: After Wattson (3 badges) in Mauville, the road to Route 119 and Fortree from Route 118 is blocked by a field move; where is the story going next and what field move is needed?
 - **7:12 LilycoveCity**: Next step says Team Aqua hides in the cove of Lilycove City and to surf to its cave, but I can't find the cave entrance; surfing south from Lilycove is blocked by something. Where is the cave?
 - **8:47 Underwater_SeafloorCavern**: Inside Underwater_SeafloorCavern after diving on Route 128: the only area is a small pool with four Brendan-like sub-hull sprites and the 'SUBMARINE EXPLORER 1' text; no way on to Archie or Team Aqua.
 - **9:10 SootopolisCity**: In Sootopolis City, Archie stands at the Gym door (31,33) repeating the Kyogre line and won't move, so the Gym can't be entered. Where do I go next to find Wallace in the Cave of Origin, and how do I get past Archie?
 - **9:11 CaveOfOrigin_B1F**: Wallace asks where ZAMAZENTA is now, with choices Cave of Origin, Mt. Pyre, Sky Pillar, or Don't remember. Which answer does the story want, and where is Zamazenta?
+- **10:10 EverGrandeCity_PokemonCenter_1F**: Victory Road is closed: it opens after facing 3 legendary Pokemon (0 of 3 done) and beating 4 gym leaders again (0 of 4). Not clear where the legendary Pokemon are or what counts as facing them.
 

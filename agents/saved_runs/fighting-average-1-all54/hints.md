@@ -5,3 +5,5 @@
 - [7:37, 7 badges, Underwater_Route126] Where is the dive spot to reach the Cave of Origin / Wallace from Sootopolis City after the weather goes mad? Route 126 dive only leads to a small underwater pocket.
 - [8:33, 7 badges, SootopolisCity] Sootopolis City: Juan's Gym path is blocked, and the walk to Juan says something blocks the way with no clear person to talk to.
 - [8:37, 8 badges, SootopolisCity_PokemonCenter_1F] After 8 badges, Victory Road is locked: it needs 3 legendary Pokemon faced and 4 Gym Leaders beaten again. Where are the legends and what is the order?
+- [8:55, 8 badges, MarineCave_End] Legends faced 1 of 3 for Victory Road; the notes say Weather Institute Route 119 2F for the storm legend, then Terra/Marine cave legend. I am in MarineCave_End and Archie is still unbeaten here; not sure which legend comes next or where.
+- [9:13, 8 badges, MauvilleCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokémon faced; I have 2 of 3 (Zapdos Galar, Keldeo). Where is the third legend, and what must I do to open Victory Road besides the 4 Gym leader rematches?

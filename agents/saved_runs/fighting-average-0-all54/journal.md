@@ -72,3 +72,10 @@
 - [8:36, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 2. Party: LUCARIO:60 LEDIAN:59 MACHAMP:55 HAWLUCHA:52 EMBOAR:56 PRIMEAPE:54. Theirs: LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57.
 - [8:39, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [8:39, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: LUCARIO:60 LEDIAN:60 MACHAMP:57 HAWLUCHA:53 EMBOAR:56 PRIMEAPE:56.
+- [8:41, 8 badges, SootopolisCity_PokemonCenter_1F] [8:40, 8 badges, SootopolisCity_Gym_1F] Badge 8 (Juan) won. Team: Lucario L60, Ledian L60, Machamp L57, Hawlucha L53, Emboar L56, Primeape L56. Next: Victory Road needs 3 legends faced (0/3) and 4 gym leaders rematched (0/4: Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan). Healing first.
+- [9:21, 8 badges, MarineCave_End] [9:20, 8 badges] Legends 2/3: Zapdos Galar (Cave of Origin B1F, 9,13) and Keldeo (MarineCave_End 9,26, after Archie). Next: ask WeatherScientist (Route119_WeatherInstitute_2F, upstairs) for a new storm -> third legend (terra cave or marine cave). Then 4 gym rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan).
+- [9:37, 8 badges, MauvilleCity_PokemonCenter_1F] [9:40, 8 badges, MauvilleCity_PokemonCenter] Legends 3/3 done: Terrakion (TerraCave_End, Lucario one-shot it with Meteor Mash, no catch). Maxie ambushed at TerraCave_End (beaten). Next: 4 gym leader rematches (Wattson Mauville first, then Roxanne, Brawly, Flannery...). Then Victory Road. Note: go() fights trainers on route and can faint Lucario; heal before risky walks.
+- [9:38, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: LUCARIO:64 LEDIAN:65 MACHAMP:62 EMBOAR:60 PRIMEAPE:61 HAWLUCHA:59. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:40, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:41, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: HAWLUCHA:60 LEDIAN:65 MACHAMP:62 EMBOAR:60 PRIMEAPE:62 LUCARIO:65. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:43, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
