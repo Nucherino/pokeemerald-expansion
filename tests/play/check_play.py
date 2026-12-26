@@ -7,10 +7,11 @@ From the save at Birch's bag it picks Fire, wins the first battle with `battle`,
 questions, leaves the lab by its mat, walks to Route 101, travels to Oldale with `go`, heals, saves, asks
 the shop what it sells, stops and resumes. It first checks the route planner on the maps alone, then, on the
 game it saved, `use_item` with Rare Candies, `fly`, a battle with three moves and `catch` (check_bag), then, on
-saves/cable-car.sav, `go` from Mt. Chimney's cable car station (check_cable_car) and `catch` when the lead faints
-(check_faint), choice boxes as the screen shows them (check_boxes), `go` where the story shuts a road, on
-saves/wally.sav (check_blocked), that a reply carries what the game told during a long script: a beaten guardian
-that joins, an item handed over (check_told), which Pokémon Center `heal` picks (check_centers), `go` to a Gym
+saves/cable-car.sav, `go` from Mt. Chimney's cable car station (check_cable_car), `catch` when the lead faints
+and who `battle` "auto" says fainted (check_faint), a lost or drawn battle as `train` tells it (check_lost), choice
+boxes as the screen shows them (check_boxes), `go` where the story shuts a road, on saves/wally.sav (check_blocked),
+that a reply carries what the game told during a long script: a beaten guardian that joins, an item handed over
+(check_told), a long box whole (check_long_text), which Pokémon Center `heal` picks (check_centers), `go` to a Gym
 Leader for a rematch and `state`'s quest line at the League (check_rematch), `buy` and `heal` in the League's hall
 (saves/league.sav), Strength boulders (saves/victory-road.sav) and `catch` with only Master Balls left
 (check_faults), a storm's cave up a muddy slope, without and with the Mach Bike (check_muddy_slope), who
@@ -183,17 +184,90 @@ def check_bag(save: Path) -> None:
 
 
 def check_faint() -> None:
-    """`catch` stops when the Pokémon out faints, on the cable car's save (six Pokémon, Balls)."""
+    """`catch` stops when the Pokémon out faints, and `battle` "auto" and a trip's lines say who did; on the cable
+    car's save (six Pokémon, Balls)."""
+    from play.battles import tell
     run = "check-faint"
     tools, call, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
     tools["go"](name=run, to="Route 112", fight=False)
+    start = g.e.folder / "states" / "faint.ss"
+    g.e.command(f"savestate {start}")
     meet_wild(tools, g, run)
     # The sandstorm takes its last HP at the end of the turn. An attack would not be sure to: a friendly Pokémon may hang on.
     mine = uncatchable(g, 201)  # MOVE_SANDSTORM
     g.e.write(mine + g.bm_hp, struct.pack("<H", 1))
     call("catch", "DRAGONAIR fainted.\nStopped: send another in, then `catch` again.")
+
+    g.e.command(f"loadstate {start}")
+    g.e.command("wait 10")
+    g.fight = False
+    meet_wild(tools, g, run)
+    mine = uncatchable(g, 201)
+    g.e.write(mine + g.bm_hp, struct.pack("<H", 1))
+    g.e.write(mine + g.bm_status, struct.pack("<I", 7))  # asleep, so it can't win first: the sandstorm takes it
+    g.e.write(mine + g.battle_mon_size + g.bm_hp, struct.pack("<H", 1))  # and whoever comes in next wins at once
+    call("battle", " turns. Fainted: DRAGONAIR.\n", action="auto")
+    long = f"Beat GRUNT ({'CARVANHA:30 ' * 12}) in 9 turns. Fainted: DRAGONAIR."
+    told = tell(g, [long, "Beat a wild Numel (Lv20) in 2 turns. Fainted: NOIBAT.", "Beat a wild Numel (Lv20) in 1 turns."])
+    assert "… Fainted: DRAGONAIR.\n2 wild battles on the way. Fainted: NOIBAT.\n" in told, told
     call("stop", "Stopped")
-    print("ok: catch stops when the lead faints")
+    print("ok: catch stops when the lead faints; auto and a trip's lines say who fainted")
+
+
+def check_lost(save: Path) -> None:
+    """A lost battle is said, on the game saved above (one Pokémon): by `train`, with and without `move`, and a draw
+    (both last Pokémon faint, by the foe's Explosion), which the game whites you out for too, by `train` and on a trip."""
+    from play import wild
+    from play.battles import settle
+    run = "check-lost"
+    tools, call, g = continued(run, save)
+    tools["go"](name=run, to="Route 101")
+    start = g.e.folder / "states" / "lost.ss"
+    g.e.command(f"savestate {start}")
+
+    def rig(move: int) -> None:
+        """The wild Pokémon of this battle moves first and hits far too hard, with `move`."""
+        foe = uncatchable(g, move) + g.battle_mon_size
+        g.e.write(foe + g.bm_moves - 10, struct.pack("<H", 999))  # Attack, then Defense and Speed, before the moves
+        g.e.write(foe + g.bm_moves - 6, struct.pack("<H", 999))
+
+    def again() -> None:
+        g.e.command(f"loadstate {start}")
+        g.e.command("wait 10")
+        g.fight, g.battle = False, None
+
+    def train(hits: int, line: str, **arguments) -> None:
+        again()
+        had, walk = g.money(), wild.go
+
+        def rigged(name: str, to: str) -> str:  # `train`'s own walk into the grass, then the battle it met is rigged
+            reply = walk(name, to)
+            if g.in_battle():
+                rig(hits)
+            return reply
+
+        wild.go = rigged
+        try:
+            for _ in range(5):  # the grass can stay empty for a call
+                reply = tools["train"](name=run, battles=3, **arguments)
+                if "Trained: 0" not in reply:
+                    break
+        finally:
+            wild.go = walk
+        said = f"Stopped here:\n{line}You lost and were taken to a Pokémon Center (-¥{had - g.money()}).\n"
+        assert had > g.money() and said in reply and "PokemonCenter_1F" in reply, f"wanted {said!r}, got:\n{reply}"
+        assert "Trained: 1 wild battles" in reply and "Money:" not in reply, reply
+
+    train(98, "Lost against a wild BELDUM (Lv100) in 1 turns.\n")  # MOVE_QUICK_ATTACK
+    train(98, "", move=1)
+    train(153, "Drew against a wild BELDUM (Lv100) in 1 turns.\n")  # MOVE_EXPLOSION
+    again()
+    meet_wild(tools, g, run)
+    rig(153)
+    reply = settle(run, g, *g.advance(), [])
+    assert reply.startswith("You lost and were taken to a Pokémon Center.\n") and "PokemonCenter_1F" in reply, reply
+    call("stop", "Stopped")
+    print("ok: a lost battle and a draw are said, by `train` and on a trip")
 
 
 def check_blocked() -> None:
@@ -275,6 +349,47 @@ def check_told() -> None:
     call("interact", "handed over the Letter.")  # the first of eight boxes: only the last six were kept
     call("stop", "Stopped")
     print("ok: the reply tells of a guardian that joined and of an item handed over")
+
+
+def check_long_text() -> None:
+    """What the game says arrives whole, however long: the storm scientist's last words are what to do, and the reply
+    stopped at 217 letters, before them (TLS-025). The same for a talk read on a trip (`go`, cut at 150), and the
+    text buffer is read whole (400 bytes cut the longest boxes). On the cable car's save, the storm written into memory."""
+    from play.battles import tell
+    from play.common import CHARS
+    run = "check-long"
+    tools, call, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
+
+    def flag(number: int, value: bool = True) -> None:
+        at = g.save1() + g.flags_at + number // 8
+        g.e.write(at, bytes([g.u8(at) & ~(1 << number % 8) | value << number % 8]))
+
+    flag(FLAG_IDS["FLAG_HAS_MATCH_CALL"], False)  # no phone calls, wild Pokémon or trainers: nothing stops the walk
+    g.e.write(g.at["sWildEncountersDisabled"], b"\x01")
+    g.e.write(g.save1() + g.flags_at + g.trainer_flags // 8, b"\xff" * 100)
+    flag(g.badge_flag + 7)  # the 8th Badge: he tracks storms now
+    flag(FLAG_IDS["FLAG_RECEIVED_CASTFORM"])
+    flag(FLAG_IDS["FLAG_HIDE_ROUTE_119_TEAM_AQUA"])  # the Institute is free of Team Aqua
+    flag(0x87A)  # FLAG_VISITED_FORTREE_CITY, to fly there
+    # VAR_REPEL_STEP_COUNT, VAR_ABNORMAL_WEATHER_LOCATION (a drought on Route 115), VAR_WEATHER_INSTITUTE_STATE,
+    # VAR_ROUTE119_STATE (your rival no longer waits at the bridge)
+    for var, value in ((0x4021, 0x3FFF), (0x4037, 4), (0x40B3, 1), (0x4072, 1)):
+        g.e.write(g.save1() + g.vars_at + 2 * (var - 0x4000), struct.pack("<H", value))
+    call("go", "You are on MtChimney.", to="MtChimney", fight=False)  # outdoors, to fly
+    call("fly", "You flew to FORTREE", to="Fortree")
+    call("go", "You are on Route119_WeatherInstitute_2F", to="Route119_WeatherInstitute_2F", fight=False)
+    call("go", "facing them", to="WeatherScientist", fight=False)
+    call("interact", "No hurry: the drought stays until you have caught or beaten what’s inside.\"")
+    talk = '"' + "A talk read on the way, " * 20 + 'and its end."'
+    assert tell(g, [talk]).startswith(talk + "\n"), tell(g, [talk])
+    code = {char: byte for byte, char in CHARS.items()}
+    was = g.e.read(g.at["gStringVar4"], 1000)
+    g.e.write(g.at["gStringVar4"], bytes([code["a"]]) * 900 + bytes([code["z"], 0xFF]))  # longer than any box in the game
+    g.said["gStringVar4"] = b""
+    assert g.new_text() == "a" * 900 + "z"
+    g.e.write(g.at["gStringVar4"], was)
+    call("stop", "Stopped")
+    print("ok: a long box arrives whole, from `interact` and from a trip")
 
 
 def check_centers() -> None:
@@ -791,8 +906,11 @@ check_cable_car()
 with tempfile.TemporaryDirectory() as folder:
     check_boxes(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
 check_faint()
+with tempfile.TemporaryDirectory() as folder:
+    check_lost(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
 check_blocked()
 check_told()
+check_long_text()
 check_centers()
 check_rematch()
 check_faults()
