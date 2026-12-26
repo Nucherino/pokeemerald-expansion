@@ -2,3 +2,4 @@
 - [1:53, 2 badges, SlateportCity_SternsShipyard_2F] Captain Stern went off somewhere after Dock asked to deliver Devon Goods; I can't find him in Stern's Shipyard 1F/2F in Slateport.
 - [6:22, 6 badges, LavaridgeTown_PokemonCenter_1F] Quest says Team Magma hides on Jagged Pass below Mt. Chimney, but sweeping Jagged Pass found no Magma grunts; I'm not sure where the Magma/Aqua step leads to unblock the sea to Mossdeep.
 - [6:35, 6 badges, MtChimney] Next says Team Magma hides on Jagged Pass below Mt. Chimney, and the sea to Mossdeep is blocked; I walked Jagged Pass and saw no grunts. Where do I find Team Magma and what unblocks the sea?
+- [7:55, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern (reached by diving on Route 128) the only space is a small dead-end pool; four overlapping 'brendan' sprites form the SUBMARINE EXPLORER 1 object across the north, blocking the way, and interacting only shows its hull text. Where is Archie / how do I go on?

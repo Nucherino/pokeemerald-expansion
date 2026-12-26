@@ -14,6 +14,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 3 | 1.0 | 1.7 | 1.0 |
 | WINONA | 3 | 3 | 1.0 | 0.7 | 8.3 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 3.0 | 11.7 |
+| JUAN | 2 | 2 | 1.0 | 4.5 | 12.5 |
 
 ## flying-average-0-all54
 
@@ -68,6 +69,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+3 above; before: 9 wild, 45 trainers, 104 min)
   - CROBAT:50 EMOLGA:51 HAWLUCHA:50 GLIGAR:52 NOCTOWL:51 FEAROW:51
   - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: won** (+5 above; before: 13 wild, 28 trainers, 84 min)
+  - EMOLGA:59 CROBAT:56 HAWLUCHA:55 GLIGAR:57 NOCTOWL:55 FEAROW:55
+  - against CRAWDAUNT:53 LUDICOLO:53 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
 
 ## flying-average-2-all54
 
@@ -92,3 +96,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+3 above; before: 10 wild, 45 trainers, 112 min)
   - PELIPPER:52 NINJASK:48 STARAPTOR:49 HAWLUCHA:49 KILOWATTREL:50 SQUAWKABILLY_GREEN:48
   - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: won** (+4 above; before: 12 wild, 31 trainers, 82 min)
+  - HAWLUCHA:55 NINJASK:54 STARAPTOR:54 PELIPPER:58 KILOWATTREL:56 TOGEKISS:55
+  - against CRAWDAUNT:53 LUDICOLO:53 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54

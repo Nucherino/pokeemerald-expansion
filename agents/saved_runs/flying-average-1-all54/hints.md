@@ -1,3 +1,4 @@
 - [0:36, 1 badges, Route104_MrBrineysHouse] How do I get to Dewford Town (Brawly's gym) from Route 104 at badge 1 - where is Mr. Briney's boat, since his house on Route 104 is empty?
 - [7:10, 6 badges, SlateportCity_SternsShipyard_2F] Next says CAPT. STERN needs me at the HARBOR in Slateport City, but I can't find him in the shipyard (1F/2F) or on the town map. Where is Captain Stern?
 - [8:06, 7 badges, SootopolisCity] Sootopolis Gym door says 'The door is closed' and the quest log says to Dive on Route 128 to reach the Seafloor Cavern; not sure what unlocks the gym.
+- [8:32, 7 badges, SootopolisCity] In Sootopolis City, ARCHIE stands on the only tile in front of the Gym door and repeats the same Kyogre line every time I talk to him; the quest line says to find WALLACE in the CAVE OF ORIGIN. How do I get past Archie to the Gym?
