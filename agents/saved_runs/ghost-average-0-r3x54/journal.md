@@ -90,3 +90,19 @@
 - [8:47, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: BANETTE:57 DUSCLOPS:59 CURSOLA:58 GENGAR:56 MIMIKYU_DISGUISED:54 FROSLASS:55.
 - [8:48, 8 badges, SootopolisCity_PokemonCenter_1F] [8:48, 8 badges, SootopolisCity_Gym_1F] Badge 8 (Rain) won vs Juan. Party: BANETTE:57 DUSCLOPS:59 CURSOLA:58 GENGAR:56 MIMIKYU:54 FROSLASS:55. Next: Victory Road needs 3 legendaries faced + 4 gym leaders rematched (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan listed). Heal then check quest log LEGENDS entry.
 - [8:54, 8 badges, CaveOfOrigin_1F] (auto) Caught: DECIDUEYE:56. Party: GENGAR:57 DUSCLOPS:60 CURSOLA:59 FROSLASS:56 MIMIKYU_DISGUISED:55 BANETTE:57.
+- [9:00, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SPECTRIER:50. Party: GENGAR:58 DUSCLOPS:61 CURSOLA:59 FROSLASS:57 MIMIKYU_DISGUISED:55 BANETTE:57.
+- [9:01, 8 badges, SootopolisCity_PokemonCenter_1F] [9:00, 8 badges, Sootopolis PC] Legend 1/3 done: caught SPECTRIER (Master Ball, in BOX1 PC; party full). Next legends: Regi ruins: DESERT RUINS Route 111, ISLAND CAVE Route 105, ANCIENT TOMB Route 120, plus storm caves (ask Weather Institute Route 119). Then rematch 4 gym leaders (Roxanne, Brawly, Wattson, Flannery...). Gengar nearly fainted vs Spectrier (17/157 after 1 hit) - beware.
+- [9:39, 8 badges, TerraCave_End] [9:40, 8 badges, TerraCave_End] Legends now 3 of 3 (Terra Cave Maxie beaten; wild Marshadow fought at the end, KO'd by Shadow Ball, not caught). VICTORY ROAD needs 4 gym leader REMATCHES: 0 of 4 done. Plan: Brawly (Dewford), Roxanne (Rustboro), Norman (Petalburg), Winona (Fortree). Team: Banette L61 (40hp), Dusclops L64, Cursola L63 (19hp), Froslass L59, Mimikyu L58, Gengar L61 (63hp): heal before fights.
+- [9:40, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: BANETTE:61 DUSCLOPS:64 CURSOLA:63 FROSLASS:59 MIMIKYU_DISGUISED:58 GENGAR:61. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:44, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:44, 8 badges, DewfordTown_Gym] Brawly rematch done (Dewford, won at 1 of 4 gym-leader rematches). Auto battle; Banette, Dusclops, Mimikyu fainted. Next: heal, Roxanne (Rustboro), then Norman, Wattson/Flannery etc. Brawly said 'come back tomorrow' and 'take the vouch to your mentor at the Totem Den'.
+- [9:45, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: BANETTE:61 DUSCLOPS:64 CURSOLA:64 FROSLASS:60 MIMIKYU_DISGUISED:58 GENGAR:61. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:49, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:49, 8 badges, RustboroCity_Gym] Roxanne rematch won (2 of 4 done: Brawly, Roxanne). Next: Norman (Petalburg), then one more (Wattson or Flannery). Heal before each.
+- [9:50, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: BANETTE:61 DUSCLOPS:65 CURSOLA:64 FROSLASS:60 MIMIKYU_DISGUISED:58 GENGAR:62. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:56, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:56, 8 badges, PetalburgCity_Gym] Norman rematch won (3 of 4). Next: Wattson (Mauville) for the 4th.
+- [9:57, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: BANETTE:61 DUSCLOPS:65 CURSOLA:64 FROSLASS:61 MIMIKYU_DISGUISED:59 GENGAR:63. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:59, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:00, 8 badges, MauvilleCity_Gym] Wattson rematch won: 4 of 4 gym leader vouches (Brawly, Roxanne, Norman, Wattson). Next: take vouches to mentor at TOTEM DEN (Route 118) to open Victory Road.
+- [10:01, 8 badges, Route118] Hyper Trained (Bottle Caps): Gengar SpAtk, Banette Attack, Cursola SpAtk. 1 Bottle Cap left. Gym rematches 4/4 done. Next: Victory Road -> Ever Grande City, League. Buy Revives at League shop.

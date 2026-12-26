@@ -1,0 +1,2 @@
+- [10:12, 8 badges, SootopolisCity_PokemonCenter_1F] Quest log says one legend rests in the CAVE OF ORIGIN in Sootopolis, but Cave of Origin B1F has no visible legend or stairs down; where is it?
+- [10:17, 8 badges, Route119_WeatherInstitute_2F] Victory Road requires 3 legendary Pokémon faced; which legends remain and where do they wait after Sootopolis (storm caves, Desert Ruins, Island Cave, Ancient Tomb, sea ruins)?

@@ -80,3 +80,9 @@
 - [9:30, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [9:30, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: LAMPENT:53 DUSCLOPS:55 POLTCHAGEIST_COUNTERFEIT:49 COFAGRIGUS:50 NOCTOWL:49 BANETTE:57.
 - [9:31, 7 badges, MossdeepCity_PokemonCenter_1F] [9:30ish, 7 badges, MossdeepCity_Gym] Won Tate&Liza, Mind Badge + TM45 Calm Mind. Team: Lampent L53, Dusclops L55, Poltchageist L49, Cofagrigus L50, Noctowl L49, Banette L57. Next: Mimikyu guardian at Granite Cave (Route 106) per Morty's call; then Sootopolis/Victory Road route per Next in state.
+- [9:41, 7 badges, MossdeepCity_SpaceCenter_2F] Beat Maxie + Tabitha at Mossdeep Space Center with Steven (double battle; Dusclops fainted in it). Next: heal, visit Steven's house in Mossdeep for his gift, then Granite Cave Mimikyu guardian (Route 106) per Morty.
+- [9:57, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [10:06, 7 badges, SeafloorCavern_Room1] (auto) Caught: GENGAR:49. Party: DUSCLOPS:57 NOCTOWL:51 POLTCHAGEIST_COUNTERFEIT:51 COFAGRIGUS:52 LAMPENT:55 BANETTE:59.
+- [10:27, 7 badges, CaveOfOrigin_B1F] [10:30, 7 badges, Cave of Origin] Wallace told us Giratina is at SKY PILLAR; 3 trials needed, first guardian Mimikyu at Granite Cave (Route 106). Heading there now.
+- [10:56, 7 badges, Route119] (auto) Caught: SHEDINJA:49. Party: BANETTE:62 NOCTOWL:53 POLTCHAGEIST_COUNTERFEIT:53 COFAGRIGUS:54 LAMPENT:57 DUSCLOPS:59.
+- [11:02, 7 badges, LilycoveCity_PokemonCenter_1F] [10:55, 7 badges, Lilycove PC] Trials: Mimikyu (Granite Cave) and Froslass (Mt Pyre) beaten, got Master Ball x2 and Mega Ring + FROSLASSITE (held by Froslass, slot 6). Next trial: Dragapult at Shoal Cave (Route 125). Then Sky Pillar. Team: Dusclops, Noctowl, Cofagrigus, Lampent, Banette, Froslass. Poltchageist/Gengar/Shedinja/Mimikyu/Draklaok/Gourgeist in PC.

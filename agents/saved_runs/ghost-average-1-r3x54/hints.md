@@ -1,2 +1,4 @@
 - [1:04, 1 badges, PetalburgCity_Gym] After Roxanne and Petalburg Gym (needs 4 badges), the quest says chase Team Aqua east along Route 116 but Verdanturf and Slateport are unreachable; where do I go next?
 - [8:28, 6 badges, MtChimney] Where is the Team Magma hideout entrance after getting the Magma Emblem? The quest says ride the cable car up Mt. Chimney and walk down Jagged Pass, but I can't find the hideout door.
+- [9:56, 7 badges, Underwater_SeafloorCavern] Underwater_SeafloorCavern: a small sea-floor pocket with the stolen submarine hull blocking the north; I cannot find the way into the Seafloor Cavern from Route 128 dive spot.
+- [10:24, 7 badges, Underwater_Route126] After the Sootopolis weather event, the quest says to find Wallace in the Cave of Origin, but no path to Cave of Origin is shown: the Sootopolis Gym is shut and go finds no way. Where is the Cave of Origin entrance?

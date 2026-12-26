@@ -1,13 +1,16 @@
-# Agent reports, Dec 26 12:06
+# Agent reports, Dec 26 12:21
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (1)
+## Bugs (2)
 
 ### ghost-average-1-r3x54 (7 badges, playing)
 - **8:02 Route121**: On Route 121, the catch tool reported a wild SPIRITOMB, then the battle screen showed a wild Spiritomb sprite and name, but the battle text and state said ROTOM Lv42 (Electric/Ghost). The name shown on the battle box and the sprite did not match the foe the game reported. Shadow Claw then fainted it; the species confusion is worth checking.
 
-## Issues (8)
+### ghost-average-2-r3x54 (8 badges, playing)
+- **10:48 SealedChamber_InnerRoom**: Sealed Chamber inner room: facing the back wall and pressing A (after the Dig into the chamber) shows garbled, unreadable text ("ÊÉëàì ÂçÛÌà +ÀÉßçëÎわ ..."), then "It sounded as if a door opened somewhere far away." The door-opening message itself is garbled, so the player can't tell what happened.
+
+## Issues (9)
 
 ### ghost-average-0-r3x54 (8 badges, playing)
 - **0:34 RustboroCity_PokemonCenter_1F**: Ghost/Poison Gastly L14 (35 HP) was KO'd in 2 turns by a wild Poochyena L10 on Route 104. Dark-type moves are super effective on Ghost, and the wild battle was not one I could choose; a monotype Ghost team gets hit hard by Dark (Poochyena, Houndour, Sableye, Mightyena) with few resistances.
@@ -15,11 +18,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:07 RustboroCity_PokemonCenter_1F**: Petalburg Gym (Norman, all-Normal team) is a wall for a pure Ghost-type party: Normal moves do nothing to Ghost types, but Norman's Vigoroth/Slaking/Kecleon carry Dark moves (Feint Attack, Shadow Sneak) that are super effective on every Ghost, and Slaking's Feint Attack one-shots an 85 HP Corsola. Our only real damage is Dark (Payback/Thief) and Flying (Air Slash), since Ghost moves are useless vs Normal; TM99 Overheat cannot be learned by any Ghost. Lost three times (Lv32-34 team vs Lv31-35).
 - **8:27 MossdeepCity_PokemonCenter_1F**: Wild JELLICENT (Lv49, Water/Ghost) on Route 127 used Destiny Bond when it was KO'd by Cursola's Hex, so the Jellicent fainted and took Cursola with it; the catch attempt was lost. A wild Pokemon that can Destiny Bond is a hidden KO trap during catch; maybe weaken it with a non-lethal move or throw a Ball before the final hit.
 - **8:41 SkyPillar_Top**: At the top of Sky Pillar a GIRATINA_ALTERED stood in view at (14,7); walking into it only showed 'The awakened GIRATINA set off...' and it vanished with no battle or catch chance, so a ghost legendary of our own type was lost with no explanation. A battle or a catch attempt would fit this type-based run.
+- **9:39 TerraCave_End**: Wild MARSHADOW (Lv54, Fighting/Ghost, storm cave Terra Cave end) hit very hard: in one turn Cursola went 159 -> 17 HP and Banette 161 -> 37 HP, while the message said Drain Punch 'doesn't affect' the Ghost-types. Catching it failed twice with Premier Balls at about 56% and 33% HP; it fainted to Shadow Ball before a third try, so the Legend was counted as faced but not caught. Maybe the legend is too strong for a wild catch at this point, or its damage is off.
 
 ### ghost-average-1-r3x54 (7 badges, playing)
 - **1:26 GraniteCave_B2F**: catch(HOOTHOOT, balls=4) on a full-HP wild Hoothoot (Lv17, Ghost/Flying): the tool threw 4 Poké Balls without weakening it ("Not weakened: any attack might knock it out"), all failed, then the next Shadow Sneak fainted it. Wasted balls; better to weaken first or say so before throwing.
 
-### ghost-average-2-r3x54 (7 badges, playing)
+### ghost-average-2-r3x54 (8 badges, playing)
 - **6:41 PetalburgCity_PokemonCenter_1F**: Rival MAY on Route 119 (Shiftry L28, Liepard L28, Linoone-Galar L28, Houndoom L30) beat a party of L40-43 Ghost types in 16 turns on auto play. Ghost moves are resisted by Dark types in this hack (Ghost vs Dark x0.5), and the Normal Linoone takes nothing from Ghost, so a monotype Ghost team has almost no good attack against this rival. Auto may have also chosen poorly; the rival deserves a clearer warning or a counter-pick option for ghost players.
 - **7:32 MtPyre_Exterior**: catch() with the default weaken=true knocked out two wild targets in one hit each: a Dhelmise (Lv42, via Shadow Ball, a critical hit) and a Spiritomb (Lv42, via Crunch) on Mt. Pyre, before any Ball was thrown. The tool does not weaken gently: it attacks with the strongest move. Change: weaken with a low-power or priority move (Shadow Sneak) and stop when the HP is low, or ask first.
 
@@ -44,7 +48,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:50 FortreeCity_Gym**: 8/10: the Ghost monotype really shines once you find Dark and Electric coverage, and beating Winona with Ghosts that are all immune to Normal-type fliers felt clever. The Winona fight was hard because most of her team is Normal/Flying, so Ghost moves do nothing and I had to lean on TM Thunderbolt and Banette; that felt like a real puzzle, not a tedious one. What dragged was the Norman rematch loop (several losses and healing back and forth), and Lampent went down to a Chatter with no warning. The team felt powerful once levelled (Banette L51, Dusclops L48), but one-type movesets meant coverage needed careful planning.
 - **9:31 MossdeepCity_Gym**: 8/10. The Mossdeep twins' gym was a fun tricky room: a sequence of double battles with Psychic trainers (Nicholas, Virgil, Hannah) before Tate and Liza, whose 6-Pokémon team of Psychic/Ground and Psychic/Fighting threats took a real fight, with Lampent, Dusclops, Poltchageist and Banette all fainting before the win. Ghost-type coverage carried it well, and the Mind Badge plus Calm Mind is a welcome reward. The only nag: the gym's trainers all rush you on sight, which makes walking around the room feel a bit forced.
 
-### ghost-average-2-r3x54 (7 badges, playing)
+### ghost-average-2-r3x54 (8 badges, playing)
 - **0:38 RustboroCity_Gym**: 8/10. Roxanne's gym was a fun first fight, and the Ghost-only team made it feel like a real challenge. The Rock Tomb TM and the Stone Badge arrived at a good moment. The slow part was the Petalburg gym visit, where Norman tells you to come back later, so the gym sends you on without a battle. Ghost monotype felt thin with only Shuppet and Greavard so far, and Ghost moves are neutral against Rock, so the team relied on Lick and Night Shade. It felt powerful enough, but I want more Ghost catches before the next gym.
 - **1:24 DewfordTown_Gym**: 6/10 for this stretch. Catching Ghost types was fun, and Corsola Galar plus Bramblin (Grass/Ghost) gave some variety. The monotype limit makes the team thin: Brawly's Fighting team felt fine, but Knock Off (Dark, 2x on Ghost) took out a Shuppet at once, and the first loss came from it. Routes near Dewford have no tall grass, so training meant going back to Granite Cave, which dragged. Team felt fairly powerful once Bramblin's Bullet Seed was in, but only just.
 - **2:10 MauvilleCity_Gym**: 8/10. Ghost monotype is a fun, distinctive constraint: the team feels like a real identity rather than a gimmick, and Brawly and Wattson were beatable with a mix of Ghost, Grass/Ghost and a Corsola. Wattson's Electric team was harder to read because Ghost moves are neutral against Electric, so the team leaned on Greavard's Dig and Corsola's Ancient Power and felt thin there. The rival fights at Mauville were tough and the Pokémon Center loop was the only way to keep up. Overall the progression feels rewarding and the pacing is fair.
@@ -52,13 +56,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:07 FortreeCity_Gym**: 6/10. Winona's gym was a fun fight, with a varied bird team (Swellow, Tropius, Pelipper, Chatot, Jumpluff) that rewarded having a few neutral moves, and the Ghost team felt strong against most of it. The stretch since Norman dragged: the Route 119 rival fight cost a blackout, and the Norman and Ghost-vs-Normal problems meant I had to rebuild moves rather than just play. Several long auto fights (22 turns against Flint's Swellow/Xatu) felt tedious. The team looks good and the Ghost typing is charming, but Normal-type walls make a mono-Ghost run feel narrow.
 - **8:29 MossdeepCity_Gym**: 8/10 for Mind Badge (Tate & Liza). The Mossdeep gym is a long maze of statues and about eleven trainers before the twins, which drags, but the double battles are fun and the team felt strong: a fully levelled Ghost team swept the Psychic types with auto. The Dark-type walls from Maxie's and May's teams were the real challenge, and the team felt strong against bosses until then. Route 124 and the Mossdeep trainers were a good, quick stretch.
 
-## Screens and menus (11)
+## Screens and menus (12)
 
 ### ghost-average-0-r3x54 (8 badges, playing)
 - **2:07 DewfordTown_PokemonCenter_1F**: Pokédex list screen: the header "Seen 37 Own 4 Ghost caught 3/67" is cramped and unexplained, and the counter means little to a monotype player (what counts as Ghost, and why 67?). The list shows dashes for unseen species with no sign which are Ghost types, so you scroll blind. Change: a clear "Ghost types: 3/67 caught" label, a Ghost-type filter or icon on each row, and the A INFO prompt pressed on a Nidoran shows nothing new, so the info page is hard to find.
 - **2:40 MauvilleCity_Gym**: The Pokédex info page (after a catch) shows types and weaknesses as small coloured tags in one line that are hard to read at a glance; a clearer weakness list with the 'x2 / x0.5' values would help a Ghost-type player choose moves.
 - **4:52 PetalburgCity_WallysHouse**: The battle party screen shows HP as 0/71 for fainted Pokémon, but the post-fight state list doesn't say which ones are fainted versus simply low. The "Able to fight" line is the only clear sign, and it is easy to miss during a loss. Suggest a fainted marker or a clearer heal reminder after a loss.
 - **5:50 FortreeCity_Gym**: Battle item use: in a battle, `item SUPER_POTION 1` was refused ("would have no effect, or can't be used here") even with a Pokémon at 22/107 HP, so there is no clear way to heal mid-fight through the bag. Could the bag in battle list and allow Potions on your party, or say why it is refused.
+- **10:01 Route118**: Hyper Train stat menu (mentor on Route 118, after a Bottle Cap): the list shows 'SP.' cut off for both SP. ATK and SP. DEF in the narrow box, so you can't tell which is which without guessing. Want the full labels ('SP. ATK', 'SP. DEF') shown, or a wider box.
 
 ### ghost-average-1-r3x54 (7 badges, playing)
 - **2:05 MauvilleCity_Gym**: The battle switch prompt after a faint only says "Able to fight" and an unclear number; the party numbering in state (1. DUSKULL...) differs from what the switch menu shows, and when the Lampent showed 0/69 in state it was ambiguous whether it was fainted. Clearer: mark fainted Pokémon as FAINTED in state and list the switch menu by name with HP.
@@ -66,12 +71,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:50 PetalburgCity_WallysHouse**: START menu: the list is clear, but QUESTS is only reachable by a SELECT hint in the top-left corner that is easy to miss, and the menu gives no icons or labels for what each entry does. Change: put QUESTS as a visible entry in the list with a short line under it of the current goal (like "Next: fifth badge"), and add small icons per entry in the game's card style.
 - **7:50 FortreeCity_Gym**: The move-learn screen: when a Pokémon wants a new move, the prompt says to use DOWN to move the cursor and 'the fifth line is the new move', which is not visible on screen; the player has to count lines to find the new move. Make the new move visibly highlighted in the list with its type and power shown, and show a clear Yes/No choice to forget a move (with the forgotten move's name) before replacing it.
 
-### ghost-average-2-r3x54 (7 badges, playing)
+### ghost-average-2-r3x54 (8 badges, playing)
 - **1:24 DewfordTown_Gym**: START menu: a plain vertical list (POKéDEX, POKéMON, BAG, POKéNAV, trainer name, SAVE, OPTION) with the QUESTS hint only in a small box at the top left when SELECT is pressed. The quest log is hidden behind SELECT, so a new player won't find it; a visible 'Quests' entry, with the current 'Next' line, would help. Icons next to each entry would make it look more modern.
 - **3:37 LavaridgeTown_PokemonCenter_1F**: The `go` route walked me into Lavaridge Gym trainers (Jace, Gerald) without a heal first, so the gym leader fight started with fainted Pokémon on my side; a prompt or a heal-before-gym option would help. Not a screen bug, just a flow issue.
 - **7:08 FortreeCity_PokemonCenter_1F**: Party screen (6 Badges): Houndstone shows FNT with 0/136 HP and the bar is greyed, and the screen is still open after the Pokémon Center heal message, so it is unclear whether the heal has happened. Change: a clearer 'HP full' or 'healed' confirmation, and the Pokémon Center heal should close the party menu when it is done.
 
-## Lost, and asked for help (3)
+## Lost, and asked for help (7)
 
 ### ghost-average-0-r3x54 (8 badges, playing)
 - **8:55 CaveOfOrigin_1F**: Cave of Origin: the quest log says one legendary rests there, but on B1F I see no legend and no stairs down to B2F. Where does it wait?
@@ -79,4 +84,10 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### ghost-average-1-r3x54 (7 badges, playing)
 - **1:04 PetalburgCity_Gym**: After Roxanne and Petalburg Gym (needs 4 badges), the quest says chase Team Aqua east along Route 116 but Verdanturf and Slateport are unreachable; where do I go next?
 - **8:28 MtChimney**: Where is the Team Magma hideout entrance after getting the Magma Emblem? The quest says ride the cable car up Mt. Chimney and walk down Jagged Pass, but I can't find the hideout door.
+- **9:56 Underwater_SeafloorCavern**: Underwater_SeafloorCavern: a small sea-floor pocket with the stolen submarine hull blocking the north; I cannot find the way into the Seafloor Cavern from Route 128 dive spot.
+- **10:24 Underwater_Route126**: After the Sootopolis weather event, the quest says to find Wallace in the Cave of Origin, but no path to Cave of Origin is shown: the Sootopolis Gym is shut and go finds no way. Where is the Cave of Origin entrance?
+
+### ghost-average-2-r3x54 (8 badges, playing)
+- **10:12 SootopolisCity_PokemonCenter_1F**: Quest log says one legend rests in the CAVE OF ORIGIN in Sootopolis, but Cave of Origin B1F has no visible legend or stairs down; where is it?
+- **10:17 Route119_WeatherInstitute_2F**: Victory Road requires 3 legendary Pokémon faced; which legends remain and where do they wait after Sootopolis (storm caves, Desert Ruins, Island Cave, Ancient Tomb, sea ruins)?
 
