@@ -17,3 +17,18 @@
 - [1:19, 1 badges, Route104] (auto) Caught: MARILL:15. Party: SNUBBULL:19 TOGEPI:18 CLEFAIRY:18 MARILL:15.
 - [1:47, 1 badges, Route104] (auto) Caught: CLEFFA:16. Party: AZUMARILL:22 TOGEPI:22 CLEFAIRY:21 GRANBULL:23 CLEFFA:16.
 - [1:49, 1 badges, RustboroCity_PokemonCenter_1F] [1:30, Rustboro] Party: Granbull L23 (lead), Azumarill L22, Togepi L22, Clefairy L21, Cleffa L16. Caught Marill (-> Azumarill) and Cleffa on Route 104. Ralts (Psychic/Fairy) escaped on Route 104. Bought 10 Poke Balls, 5 Super Potion. Next: Dewford gym (Brawly) via Briney boat; heal first; keep all healthy before the leader.
+- [1:52, 1 badges, DewfordTown_PokemonCenter_1F] Session resumed at Dewford Town (1 badge). Party: Granbull L23, Azumarill L22, Togepi L22, Clefairy L21, Cleffa L16. Plan: heal, then Brawly (Fighting-type gym; our Fairy types resist Fighting/Dragon/Bug, but Croagunk poison and Machop fighting are tricky). Keep all healthy before the gym.
+- [1:56, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: AZUMARILL:22 TOGEPI:22 CLEFAIRY:22 GRANBULL:23 CLEFFA:18. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:58, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:58, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: AZUMARILL:23 TOGEPI:23 CLEFAIRY:22 GRANBULL:23 CLEFFA:18.
+- [1:59, 2 badges, DewfordTown_Gym] Beat Brawly, got Knuckle Badge (2 badges) and TM44 Bulk Up. Party: Granbull L23, Azumarill L22, Togepi L22, Clefairy L22, Cleffa L18. Next: Mauville / Route 110 path toward Slateport/Mauville for Wattson, or Route 104 detour.
+- [2:02, 2 badges, GraniteCave_1F] (auto) Caught: SWIRLIX:19. Party: AZUMARILL:23 TOGEPI:23 CLEFAIRY:22 GRANBULL:23 CLEFFA:19 SWIRLIX:19.
+- [2:03, 2 badges, GraniteCave_B1F] (auto) Caught: MIME_JR:19. Party: AZUMARILL:24 TOGEPI:23 CLEFAIRY:22 GRANBULL:23 CLEFFA:19 SWIRLIX:19.
+- [2:06, 2 badges, GraniteCave_StevensRoom] Delivered Mr Stone's letter to Steven in Granite Cave; got TM77 Alluring Voice (Fairy), registered Steven. Caught Swirlix L19 and Mime Jr L19 (fairy types). Togepi evolved to Togetic L24. Party: Azumarill L24, Togetic L24, Clefairy L23, Granbull L24, Cleffa L20, Swirlix L19. Next: Mauville / Wattson (Badge 3) via Route 110 or Route 104 path.
+- [2:13, 2 badges, SlateportCity_Mart] Delivered Devon goods to Capt Stern (Oceanic Museum, Slateport). Next: buy Poke Balls, Wattson gym Mauville (Badge 3). Party: Azumarill L25, Togetic L24, Clefairy L23, Granbull L24, Clefairy L21, Swirlix L20.
+- [2:36, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SWIRLIX:25 TOGETIC:26 CLEFAIRY:28 GRANBULL:27 CLEFAIRY:26 AZUMARILL:28. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:39, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:39, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SWIRLIX:25 TOGETIC:27 CLEFAIRY:28 GRANBULL:28 CLEFAIRY:26 AZUMARILL:28.
+- [2:39, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo) won vs Wattson in Mauville, got TM41 Volt Switch. Team: Azumarill L28, Granbull L27, Clefairy L28, Clefairy L26, Togetic L26, Swirlix L25. Next: Route 117 Rapidash guardian (Valerie), Totem Den Route 118 after 3 badges, then Roxanne (Rustboro? check state).
+- [2:49, 3 badges, FieryPath] (auto) Caught: KLEFKI:25. Party: CLEFAIRY:28 TOGETIC:28 CLEFAIRY:29 GRANBULL:29 AZUMARILL:30 SWIRLIX:25.
+- [3:15, 3 badges, MeteorFalls_1F_1R] (auto) Caught: TINKATUFF:29. Party: GRANBULL:33 TOGETIC:31 CLEFAIRY:32 CLEFAIRY:30 AZUMARILL:32 SWIRLIX:28.
