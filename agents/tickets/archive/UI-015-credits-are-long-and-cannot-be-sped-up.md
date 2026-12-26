@@ -5,7 +5,7 @@ title: Credits are long and cannot be sped up
 status: done
 needs_owner: yes
 size: small
-seen: 2
+seen: 23
 found_by: players, night 1 (18 fresh games), second half
 evidence: notes of ghost and ground (Hall of Fame)
 tokens: 209207
@@ -32,3 +32,4 @@ Let B or START skip or speed them, or leave as the base game has it.
   left over. Unit tests 67/67, smoke 55/55, docs check clean, build without warnings.
 - Weak: about 4 of the 5.7 s are the base game's black pause before THE END, left as it is. A second press once
   THE END is up goes to the title, as any button does there. Not tried with a female player or on hardware.
+- Dec 26, round 3 (tag r3x54, 51 games, 49 finished): 21 games called the Hall of Fame and credits long or button-heavy, though START or B skips the credits (built here); the players' tool presses through, and the Hall of Fame before the credits is the base game's. "the credits take many presses to skip" (bug-2).

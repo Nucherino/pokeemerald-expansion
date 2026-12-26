@@ -5,7 +5,7 @@ title: Quest log: the header reads 'Done 0' after Badges and the Hall of Fame
 status: open
 needs_owner: yes
 size: small
-seen: 11
+seen: 15
 found_by: ui-lead
 evidence: reports of r2x54, 'Screens and menus' (electric-2, fairy-1, fighting-1, fighting-2, fire-1, ghost-2, ice-0, poison-2, psychic-1, psychic-2, rock-2); app/src/monotype/quest_log.c DrawHeader; screens.py quests-1.png from water-average-2-r2x54
 tokens: 168518
@@ -32,3 +32,4 @@ count rises with the game.
   the list longer by up to about 15 rows, and its texts would need writing. Guess of the build: A and B in
   app/src/monotype/quest_log.c DrawHeader (under 10 lines); C quest_log.c and mentor.c, new entries and texts (about 80
   lines).
+- Dec 26, round 3 (tag r3x54, 51 games, 49 finished): 4 games more (dragon-0, fairy-1, fairy-2, fire-2). "the header says \"Open 7 / Done 0\" even though we have 5 badges" (fairy-1).

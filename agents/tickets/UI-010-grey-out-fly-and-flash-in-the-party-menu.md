@@ -30,3 +30,4 @@ Grey them out there.
   too: the same rule would cover them. Suggested: C, players said blue 'without a reason'. Guess of the build:
   app/src/party_menu.c, a colour and a test for 'can it be used here' that changes nothing (the SetUpFieldMove_*
   functions set callbacks, so they can't just be called), about 30 lines; B about 15; C about 30 more for the reasons.
+- Dec 26, round 3 (tag r3x54, 51 games, 49 finished): 0 games asked.
