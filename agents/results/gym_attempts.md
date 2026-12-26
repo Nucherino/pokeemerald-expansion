@@ -14,6 +14,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 3 | 1.0 | 1.7 | 1.7 |
 | WINONA | 3 | 3 | 1.0 | -1.3 | 9.7 |
 | TATE_AND_LIZA | 3 | 1 | 1.7 | 1.3 | 5.3 |
+| JUAN | 3 | 2 | 1.0 | -1.0 | 8.5 |
+| JUAN rematch | 1 | 1 | 1.0 | -1.0 | 0.0 |
 
 ## normal-average-0-all54
 
@@ -47,6 +49,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 2: won** (+1 above; before: 0 wild, 0 trainers, 2 min)
   - PYROAR:49 LOPUNNY:50 SWELLOW:51 DUBWOOL:48 SNORLAX:48 GREEDENT:49
   - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: lost** (-2 above; before: 6 wild, 33 trainers, 79 min)
+  - GREEDENT:55 LOPUNNY:54 SWELLOW:56 DUBWOOL:53 SNORLAX:53 PYROAR:56
+  - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **JUAN, try 2: lost** (-1 above; before: 0 wild, 0 trainers, 1 min)
+  - GREEDENT:55 LOPUNNY:55 SWELLOW:56 DUBWOOL:53 SNORLAX:53 PYROAR:57
+  - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
 
 ## normal-average-1-all54
 
@@ -74,6 +82,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+2 above; before: 2 wild, 42 trainers, 96 min)
   - STOUTLAND:52 DUBWOOL:50 GREEDENT:45 STARAPTOR:50 MINCCINO:49 LOPUNNY:50
   - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (-1 above; before: 8 wild, 33 trainers, 86 min)
+  - DUBWOOL:55 MINCCINO:55 GREEDENT:50 STARAPTOR:54 STOUTLAND:57 LOPUNNY:57
+  - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
 
 ## normal-average-2-all54
 
@@ -104,3 +115,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 2: won** (+1 above; before: 0 wild, 0 trainers, 5 min)
   - SWELLOW:51 LOPUNNY:48 DUBWOOL:48 PERSIAN:49 OINKOLOGNE_F:48 URSARING:51
   - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (-1 above; before: 9 wild, 36 trainers, 97 min)
+  - PERSIAN:55 LOPUNNY:54 DUBWOOL:54 OINKOLOGNE_F:54 SWELLOW:56 URSARING:57
+  - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **JUAN rematch, try 1: won** (-1 above; before: 0 wild, 1 trainers, 4 min)
+  - PERSIAN:55 LOPUNNY:55 DUBWOOL:55 OINKOLOGNE_F:55 SWELLOW:57 URSARING:57
+  - against CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
