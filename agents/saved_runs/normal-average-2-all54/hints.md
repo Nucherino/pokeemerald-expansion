@@ -1,1 +1,2 @@
 - [1:50, 2 badges, SlateportCity] DOCK says CAPT. STERN went off somewhere to do work, but Stern is not in Stern's Shipyard or on the Slateport map I can see. Where is Captain Stern?
+- [7:54, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern a submarine (four 'rival brendan' sprites at the top, labelled SUBMARINE EXPLORER 1) fills the only way north; it cannot be passed and the quest log says to Dive on Route 128 to reach the Seafloor Cavern, though I am already inside.
