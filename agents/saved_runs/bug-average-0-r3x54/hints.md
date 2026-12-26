@@ -1,0 +1,1 @@
+- [3:07, 4 badges, PetalburgCity_Gym] Petalburg Gym: the locked doors at the bottom room (speed room and accuracy room doors) stay shut and the trainers MARY, RANDALL, PARKER, ALEXIA, GEORGE, JODY, BERKE are out of reach, so Norman cannot be reached.

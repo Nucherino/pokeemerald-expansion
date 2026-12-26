@@ -9,7 +9,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 |---|---|---|---|---|---|
 | ROXANNE | 3 | 1 | 1.7 | 4.0 | 40.7 |
 | BRAWLY | 3 | 3 | 1.0 | 1.7 | 11.3 |
-| WATTSON | 1 | 1 | 1.0 | 1.0 | 4.0 |
+| WATTSON | 3 | 3 | 1.0 | 1.0 | 3.7 |
+| FLANNERY | 3 | 3 | 1.0 | -4.0 | 5.7 |
+| NORMAN | 3 | 2 | 1.0 | -2.0 | 0.0 |
 
 ## bug-average-0-r3x54
 
@@ -22,6 +24,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+1 above; before: 4 wild, 19 trainers, 37 min)
   - DUSTOX:25 BUTTERFREE:25 DUSTOX:25 WHIRLIPEDE:26 BEAUTIFLY:26 MASQUERAIN:26
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-4 above; before: 3 wild, 31 trainers, 54 min)
+  - BUTTERFREE:31 DUSTOX:31 SCOLIPEDE:31 BEAUTIFLY:30 VESPIQUEN:30 MASQUERAIN:31
+  - against MAGBY:28 VULPIX:28 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: won** (-2 above; before: 0 wild, 3 trainers, 6 min)
+  - VESPIQUEN:31 DUSTOX:32 SCOLIPEDE:32 BEAUTIFLY:31 MASQUERAIN:32 BUTTERFREE:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## bug-average-1-r3x54
 
@@ -34,6 +42,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+0 above; before: 1 wild, 13 trainers, 20 min)
   - DUSTOX:18 DUSTOX:19 BUTTERFREE:18 GRUBBIN:19 BEAUTIFLY:18 SURSKIT:18
   - against SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19
+- **WATTSON, try 1: won** (+0 above; before: 5 wild, 12 trainers, 31 min)
+  - DUSTOX:25 DUSTOX:24 BUTTERFREE:24 CHARJABUG:25 BEAUTIFLY:24 MASQUERAIN:24
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-4 above; before: 4 wild, 34 trainers, 50 min)
+  - BEAUTIFLY:30 DUSTOX:30 BUTTERFREE:29 CHARJABUG:31 DUSTOX:31 MASQUERAIN:30
+  - against MAGBY:28 VULPIX:28 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: lost** (-1 above; before: 0 wild, 16 trainers, 21 min)
+  - MASQUERAIN:32 DUSTOX:32 BUTTERFREE:31 CHARJABUG:33 DUSTOX:33 BEAUTIFLY:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 2: lost** (+1 above; before: 13 wild, 0 trainers, 9 min)
+  - DUSTOX:35 DUSTOX:33 BUTTERFREE:33 CHARJABUG:35 MASQUERAIN:33 BEAUTIFLY:33
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## bug-average-2-r3x54
 
@@ -46,3 +66,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+4 above; before: 30 wild, 5 trainers, 46 min)
   - BUTTERFREE:23 LARVESTA:21 SURSKIT:21 BUTTERFREE:20 NINCADA:19 BEAUTIFLY:19
   - against SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19
+- **WATTSON, try 1: won** (+2 above; before: 2 wild, 15 trainers, 31 min)
+  - BUTTERFREE:27 LARVESTA:25 MASQUERAIN:26 BUTTERFREE:25 BEAUTIFLY:25 NINJASK:23
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-4 above; before: 10 wild, 32 trainers, 57 min)
+  - BUTTERFREE:31 LARVESTA:30 MASQUERAIN:31 NINJASK:28 BUTTERFREE:31 BEAUTIFLY:31
+  - against MAGBY:28 VULPIX:28 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: won** (-2 above; before: 0 wild, 3 trainers, 4 min)
+  - BUTTERFREE:32 LARVESTA:31 MASQUERAIN:31 NINJASK:29 BEAUTIFLY:32 BUTTERFREE:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34

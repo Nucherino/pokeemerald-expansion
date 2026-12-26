@@ -23,3 +23,10 @@
 - [1:48, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:48, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: BUTTERFREE:23 LARVESTA:21 SURSKIT:21 BUTTERFREE:21 NINCADA:19 BEAUTIFLY:19.
 - [1:48, 2 badges, DewfordTown_Gym] [badge 2, Dewford] Beat BRAWLY (Knuckle Badge) with auto; Butterfree fainted. Got TM44 Bulk Up. Team L19-23. Next: Heal, then Granite/Mauville/Slateport route to Gym 3 (Wattson, Mauville) or follow the story.
+- [1:54, 2 badges, GraniteCave_StevensRoom] Took over run at 1:54 in GraniteCave_StevensRoom, 2 badges. Team: Butterfree L24, Larvesta L22, Masquerain L22, Butterfree L21, Ninjask L20, Beautifly L20. Next story: DEVON GOODS to Capt Stern in Slateport.
+- [2:00, 2 badges, SlateportCity_OceanicMuseum_2F] 2:00 Devon Parts delivered to Capt Stern at Oceanic Museum (Slateport, Team Aqua attack, Archie appeared). Next: Wattson Gym in Mauville (Badge 3). Team L20-25.
+- [2:20, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: BUTTERFREE:27 LARVESTA:25 MASQUERAIN:26 BUTTERFREE:25 BEAUTIFLY:25 NINJASK:23. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:23, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:23, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: BUTTERFREE:27 LARVESTA:26 MASQUERAIN:26 BUTTERFREE:26 BEAUTIFLY:25 NINJASK:24.
+- [2:23, 3 badges, MauvilleCity_Gym] 2:20 Badge 3 DYNAMO won vs Wattson (auto, 18 turns; Butterfree and Masquerain fainted). Next: Vespiquen guardian at Petalburg Woods (Route 104) for Bugsy; Totem Den on Route 118 after 3 badges (Bugsy). Party L23-27.
+- [3:04, 3 badges, FallarborTown_Mart] [3:05, 3 badges, Fallarbor] Healed at Fallarbor PC. Bought 10 Great Balls + Antidotes; no Poke Balls in Fallarbor mart (Petalburg has). Taught TM59 Bug Buzz to Butterfree and Beautifly (Leech Life/Stun Spore dropped). Team L26-30, all healthy. Next: Team Magma at Mt Chimney via Route 112 cable car, then Lavaridge/Flannery.
