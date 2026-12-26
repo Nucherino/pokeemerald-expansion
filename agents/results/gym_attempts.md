@@ -12,7 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 1 | 1.7 | 2.7 | 11.0 |
 | FLANNERY | 3 | 2 | 1.7 | 0.7 | 16.3 |
 | NORMAN | 3 | 3 | 1.0 | -0.7 | 0.0 |
-| WINONA | 1 | 1 | 1.0 | -2.0 | 7.0 |
+| WINONA | 3 | 1 | 1.7 | -2.0 | 20.3 |
 
 ## steel-average-0-r2x54
 
@@ -37,6 +37,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+0 above; before: 0 wild, 5 trainers, 9 min)
   - TINKATUFF:35 BRONZONG:33 DUGTRIO_ALOLA:32 PERRSERKER:32 PAWNIARD:33 LAIRON:32
   - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: lost** (-5 above; before: 2 wild, 24 trainers, 49 min)
+  - PERRSERKER:38 BRONZONG:40 DUGTRIO_ALOLA:38 BISHARP:38 TINKATON:39 LAIRON:37
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 2: won** (-2 above; before: 36 wild, 4 trainers, 51 min)
+  - TINKATON:42 TOGEDEMARU:37 BISHARP:41 BRONZONG:43 LAIRON:39 PERRSERKER:41
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## steel-average-1-r2x54
 
@@ -64,6 +70,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+0 above; before: 0 wild, 3 trainers, 4 min)
   - DOUBLADE:35 SKARMORY:33 PAWNIARD:34 PAWNIARD:35 BRONZONG:34 PAWNIARD:35
   - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: lost** (-4 above; before: 5 wild, 33 trainers, 59 min)
+  - BISHARP:41 SKARMORY:39 BISHARP:41 BISHARP:41 BRONZONG:40 DOUBLADE:40
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 2: won** (-2 above; before: 11 wild, 1 trainers, 17 min)
+  - BISHARP:43 SKARMORY:40 BISHARP:42 BISHARP:42 BRONZONG:42 DOUBLADE:41
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## steel-average-2-r2x54
 

@@ -46,3 +46,14 @@
 - [4:20, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [4:20, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DOUBLADE:36 SKARMORY:34 PAWNIARD:35 PAWNIARD:36 BRONZONG:35 PAWNIARD:36.
 - [4:22, 5 badges, PetalburgCity_PokemonCenter_1F] [4:30, 5 badges, PetalburgCity] Won BALANCE BADGE vs Norman (auto). Got HM03 Surf, Vs Seeker, TM34 Facade. Party: Doublade L36, Skarmory L34, Pawniard L35/36 x3, Bronzong L35. Next: follow quest log.
+- [5:20, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: BISHARP:41 SKARMORY:39 BISHARP:41 BISHARP:41 BRONZONG:40 DOUBLADE:40. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:26, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45. Party: BISHARP:41 SKARMORY:39 BISHARP:41 BISHARP:41 BRONZONG:41 DOUBLADE:40.
+- [5:30, 5 badges, Route120] (auto) Caught: COPPERAJAH:34. Party: BISHARP:42 SKARMORY:39 BISHARP:42 BISHARP:42 BRONZONG:41 DOUBLADE:40.
+- [5:35, 5 badges, VerdanturfTown_PokemonCenter_1F] [5:35, 5 badges, Verdanturf PC] Bought TM87 Stone Edge (taught Bisharp #4 over Slash), TM37 Rock Slide (taught Doublade over Metal Claw), 10 Great Balls. Winona lost to once (Gligar/Hawlucha/Swablu/Tropius/Pelipper/Swellow). Hawlucha Fighting hits Bisharp 4x. Plan: go Fortree, fight Winona with Stone Edge/Rock moves vs flyers.
+- [5:40, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: BISHARP:43 SKARMORY:39 BISHARP:42 BISHARP:42 BRONZONG:41 DOUBLADE:41. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:43, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: BISHARP:43 SKARMORY:40 BISHARP:42 BISHARP:42 BRONZONG:42 DOUBLADE:41. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:47, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:47, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: BISHARP:43 SKARMORY:40 BISHARP:43 BISHARP:43 BRONZONG:42 DOUBLADE:42.
+- [5:47, 6 badges, FortreeCity_Gym] [5:50, 6 badges, FortreeCity_Gym] Won FEATHER BADGE vs Winona (try 2). Got TM92 Brave Bird. Team: Bisharp L43 x2-3, Bronzong L42, Doublade L42, Skarmory, Copperajah. Note: an earlier UI report was filed by mistake with placeholder text (no DexNav seen yet). Next: follow quest log (Mt. Pyre / Sootopolis / Victory Road ahead).
+- [6:01, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:20, 6 badges, MagmaHideout_4F] [6:20, 6 badges, MagmaHideout_4F] Beat grunts, Tabitha and MAXIE in Magma Hideout (auto, no losses). Party: KINGAMBIT L48 (ex-Bisharp, 3 of them), SKARMORY L42, BRONZONG L44, DOUBLADE L45. Next: Capt. Stern at Slateport Harbor (talk at CaptStern, then go LEFT toward the submarine), then Team Aqua hideout (Lilycove NE cove, Surf), then Mossdeep.
