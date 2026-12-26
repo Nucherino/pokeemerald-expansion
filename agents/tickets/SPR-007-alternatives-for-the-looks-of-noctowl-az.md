@@ -8,7 +8,7 @@ size: normal
 seen: 2
 found_by: sprites lead
 evidence: album_r2/ghost/back-01 #6 and #7, water/back-01 #5, electric/back-01 #3 (folders are upper case)
-tokens: 46770
+tokens: 241904
 ---
 
 ## What
@@ -29,3 +29,16 @@ Draw, for each Pokemon, the picture now and two or three alternatives, as for SP
 
 
 ## Log
+
+- 2026-12-26: sheets drawn, nothing in the game. Looks are data in `app/dev_scripts/monotype_sprite_looks.py`
+  (entries for these twelve of SPR-007 to 009); the sheets are in the session's scratchpad (`r2/sprites2/`), not in
+  git. Checks: `--sheet` runs for all 24 entries, the first twelve sheets come out pixel for pixel as before, `--apply`
+  on copies reads back equal to the sheets for all 70 looks, `tests/docs_check.py` passes. Not built, not seen in the
+  emulator, shiny colours not looked at, no second front frame looked at (no new touch is on a front). Recolours show
+  on the front too. Waiting for the owner's pick.
+- Noctowl: A (best) rows of feathers, warmer brown; B dark speckled cap, barred tail; C mahogany with a lit edge.
+- Azumarill: A (best) wet gloss and deep shadow side; B bubbles and white spots; C aqua-blue with a light edge.
+- Banette: A violet body, lit hood edge (the front turns half violet); B (best: the front stays grey) glowing eye and
+  the gold zipper carried round the back of the head, which can read as a chain; C near-black with a sewn seam.
+- Emolga: A blue-black fur, light edge (front ears and tail turn blue); B (best: the front is unchanged) the yellow
+  membrane along both sides; C both, and yellow in both ears.
