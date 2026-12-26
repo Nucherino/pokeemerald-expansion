@@ -22,3 +22,18 @@
 - [1:24, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:24, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GREAVARD:21 SHUPPET:20 BRAMBLIN:18 CORSOLA_GALAR:18.
 - [1:25, 2 badges, DewfordTown_PokemonCenter_1F] [1:25, 2 badges, DewfordTown_Gym] BADGE 2 (Knuckle, Brawly) won. Team: Greavard L21, Shuppet L20 (lost Spell Tag to Knock Off), Bramblin L18 (Bullet Seed carried), Corsola Galar L18. Got TM44 Bulk Up. Next: Mauville/Wattson (Route 110 / Mauville), keep catching Ghost types (Gastly, Duskull, Sableye, Misdreavus) and training.
+- [1:34, 2 badges, SlateportCity_SternsShipyard_1F] Resumed run at Slateport Stern's Shipyard 1F with 2 badges, play time 1:34. Next story: deliver Devon Goods to Capt. Stern (ask DOCK). Team: Greavard L23, Shuppet L22, Bramblin L20, Corsola Galar L20.
+- [1:49, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: CORSOLA_GALAR:21 BRAMBLEGHAST:21 SHUPPET:23. Party: GREAVARD:25 SHUPPET:25 BRAMBLIN:22 CORSOLA_GALAR:23.
+- [1:51, 2 badges, Route110] (auto) Caught: DRIFLOON:21. Party: GREAVARD:25 SHUPPET:25 BRAMBLIN:23 CORSOLA_GALAR:23 DRIFLOON:21.
+- [1:52, 2 badges, SlateportCity_PokemonCenter_1F] Slateport: Devon Goods delivered to Stern (done). Lost rival-style fight to Wally at Mauville gym door (fine, story). Caught DRIFLOON L21 (Ghost/Flying) on Route 110. Team: Greavard 25, Shuppet 25, Bramblin 23 (Grass/Ghost), Corsola Galar 23, Drifloon 21. Next: Wattson gym Mauville.
+- [1:56, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: CORSOLA_GALAR:21 BRAMBLEGHAST:21 SHUPPET:23. Party: GREAVARD:25 SHUPPET:25 BRAMBLIN:23 CORSOLA_GALAR:24 DRIFLOON:22.
+- [1:59, 2 badges, MauvilleCity_PokemonCenter_1F] 1:59 Won vs Wally at Mauville (after losses). Team: Greavard L25, Shuppet L26, Bramblin L24, Corsola Galar L25, Drifloon L23. Next: Wattson gym in Mauville (badge 3). Heal then go.
+- [2:06, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: BRAMBLIN:26 SHUPPET:27 DRIFLOON:24 CORSOLA_GALAR:26 GREAVARD:27. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:09, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:09, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: BRAMBLIN:26 SHUPPET:27 DRIFLOON:25 CORSOLA_GALAR:27 GREAVARD:27.
+- [2:10, 3 badges, MauvilleCity_Gym] 2:10 Badge 3 (Dynamo, Wattson) won. Team: Bramblin L26, Shuppet L27, Driflood L25, Corsola Galar L27, Greavard L27. Next: Team Magma blocks road to Lavaridge; follow to Fallarbor/Meteor Falls. Heal before moving on.
+- [2:48, 3 badges, FallarborTown_PokemonCenter_1F] 2:50 Badge 3 done. Drifloon evolved to Drifblim (learned Phantom Force). Greavard evolved to Houndstone. Lost Misdreavus catch (fainted). Ghost-vs-Ghost: Hex/Ghost moves are 2x against our Ghost team, so keep HP high. Route road to Lavaridge via Mt Chimney blocked by Magma/Aqua; quest: ride Route 112 cable car.
+- [2:49, 3 badges, Route112_CableCarStation] Resumed at Route 112 cable car station, 3 badges, play 2:49. Team: Bramblin L29, Shuppet L31, Drifblim L28, Houndstone L30, Corsola Galar L30. Next: ride cable car to Mt Chimney, stop Team Magma, then Lavaridge gym.
+- [2:59, 3 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to MAXIE_MT_CHIMNEY: MIGHTYENA:24 GOLBAT:24 KOFFING:25 CAMERUPT:28. Party: CORSOLA_GALAR:30 SHUPPET:31 DRIFBLIM:28 HOUNDSTONE:31 BRAMBLIN:29.
+- [3:02, 3 badges, Route112] (auto) Caught: PHANTUMP:27. Party: CORSOLA_GALAR:31 SHUPPET:31 DRIFBLIM:28 HOUNDSTONE:31 BRAMBLIN:29 PHANTUMP:27.
+- [3:06, 3 badges, Route112] (auto) Caught: YAMASK:27. Party: CORSOLA_GALAR:31 SHUPPET:31 DRIFBLIM:28 HOUNDSTONE:31 BRAMBLIN:29 PHANTUMP:27.
