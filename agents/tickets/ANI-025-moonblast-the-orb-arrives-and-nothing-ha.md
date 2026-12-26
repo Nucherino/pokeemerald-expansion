@@ -8,7 +8,7 @@ size: normal
 seen: 30
 found_by: animation-lead
 evidence: uv run tests/play/anim_sheet.py "Moonblast" (this round: /tmp/claude-0/s/907139168822/scratchpad/r3/leads/anim/sheets/moonblast.png)
-tokens: 0
+tokens: 349884
 ---
 
 ## What
