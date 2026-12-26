@@ -37,7 +37,10 @@ def report(g: Game, why: str, said: list[str]) -> str:
     # a box cut mid-sentence was filed as broken dialogue (TLS-025).
     heard = [t for t in said if " " in t or len(t) >= 20][-6:]
     lines = [f'"{text}"' for text in heard]
-    if why.startswith("battle") and "YesNo" in why:
+    able = lambda: ", ".join(f"{i}. {m['name']} Lv{m['level']} HP {m['hp']}/{m['max_hp']}" for i, m in g.bench()) or "none"
+    if why.startswith("battle") and "YesNo" in why and g.asks_use_next():
+        lines.append(f"Use next Pokémon? battle(action=\"switch N\") sends one in, battle(action=\"run\") tries to flee. Able to fight: {able()}.")
+    elif why.startswith("battle") and "YesNo" in why:
         lines.append("The battle asks Yes or No (see the text above). `keys` \"A\" answers Yes, \"DOWN A\" No; then `advance`.")
     elif why.startswith("battle"):
         lines.append(f"Battle, your turn ({why.split(': ')[1]}). Choose with `battle`.\n{g.battle_text(short=True)}")
@@ -71,18 +74,19 @@ def report(g: Game, why: str, said: list[str]) -> str:
             if "HandleChooseMonInput" in why and g.u8(g.at["gPartyMenu"] + 8) & 0xF == 4:  # PARTY_MENU_TYPE_CHOOSE_NUMBER: STEVEN's tag battle and the like (Dec 23: two runs walked off from this screen)
                 lines.append("You pick who fights: A on a Pokémon, then A on ENTER, for each one the screen asks for; then A on CONFIRM. The battle starts after that.")
     elif why.startswith("screen") and "PartyMenu" in why and g.in_battle():
-        able = ", ".join(f"{i}. {m['name']} Lv{m['level']} HP {m['hp']}/{m['max_hp']}" for i, m in g.bench()) or "none"
         asked = dict(g.team())[g.number_out(g.chooser())]  # whom the screen would take out
         if g.u8(g.at["gPartyMenu"] + 11) == 1:  # PARTY_ACTION_SEND_OUT: it has to be answered (a faint, U-turn)
             start = "Your Pokémon is out of the fight and the game asks who comes in." if not asked["hp"] else f"The game asks who comes in for {asked['name']}."
-            lines.append(f"{start} Choose with battle(action=\"switch N\"). Able to fight: {able}.")
+            lines.append(f"{start} Choose with battle(action=\"switch N\"). Able to fight: {able()}.")
         else:  # "Will you switch?" answered Yes, or a switch of yours: B goes back
-            lines.append(f"The party screen is open to switch. Choose with battle(action=\"switch N\"), or `keys` \"B\" keeps {asked['name']} in. Able to fight: {able}.")
+            lines.append(f"The party screen is open to switch. Choose with battle(action=\"switch N\"), or `keys` \"B\" keeps {asked['name']} in. Able to fight: {able()}.")
     elif why.startswith("screen") and g.exchanging():
         mons = g.to_send()
         lines.append(f"The PC is open for the exchange, {g.u8(g.at['sExchangeCount'])} of 3 picked. The aide takes: " +
                      "  ".join(f"{i}. {name}" for i, (_, _, name) in enumerate(mons[:40], 1)) + ". `answer` with a number sends that one; `keys` \"B\" leaves.")
-    elif why == "screen: MainCB2" or "ReplaceMove" in why:  # the summary screen, here to pick the move a new one replaces (it cost runs a call or two each time, and one a scene)
+    # The summary screen, here to pick the move a new one replaces (it cost runs a call or two each time, and one a scene).
+    # Its callback is MainCB2, as the title screen's is: only with its task up (TLS-048).
+    elif why == "screen: MainCB2" and "Task_HandleReplaceMoveInput" in g.tasks() or "ReplaceMove" in why:
         lines.append("The move screen: a new move wants a slot. `keys` \"A\" on the move to forget (DOWN moves the cursor; the fifth line is the new move: "
                      "A there, or B, keeps the old four), then `advance` until the battle's text is over.")
     elif why == "screen: CB2_QuestLog":
