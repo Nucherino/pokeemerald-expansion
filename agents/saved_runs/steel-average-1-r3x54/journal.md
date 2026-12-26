@@ -108,3 +108,12 @@
 - [12:24, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KLEFKI:71 FERROTHORN:68 METAGROSS:65 KINGAMBIT:70 STEELIX:64 BRONZONG:65. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
 - [12:26, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
 - [12:27, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: KLEFKI:72 FERROTHORN:69 METAGROSS:65 KINGAMBIT:71 STEELIX:64 BRONZONG:65. Theirs: ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [12:27, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: KLEFKI:72 FERROTHORN:69 METAGROSS:65 KINGAMBIT:71 STEELIX:64 BRONZONG:65. Theirs: ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [12:32, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:32, 8 badges, EverGrandeCity_GlaciasRoom] [12:33, 8 badges, Elite Four 3/4] Beat GLACIA with auto (Klefki L73 lead). Next: DRAKE (Dragon). Team: Klefki73 Ferrothorn69 Metagross65 Kingambit72 Steelix65 Bronzong66. Steel types are good vs Dragon/Ice; Fire/Fighting/Ground threats to watch in Drake/Champion.
+- [12:32, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: KLEFKI:73 FERROTHORN:69 METAGROSS:65 KINGAMBIT:72 STEELIX:65 BRONZONG:66. Theirs: SHELGON:67 ALTARIA:67 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [12:37, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:37, 8 badges, EverGrandeCity_DrakesRoom] [12:36] Beat DRAKE with auto (Klefki lead, 24 turns). Now 4/4 except Champion. Heading to Champion room.
+- [12:37, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: KLEFKI:73 FERROTHORN:70 METAGROSS:66 KINGAMBIT:72 STEELIX:66 BRONZONG:66. Theirs: GOREBYSS:65 RELICANTH:65 LUDICOLO:68 SEAKING:68 MILOTIC:70 GYARADOS:73.
+- [12:41, 8 badges, EverGrandeCity_HallOfFame] [12:45] HALL OF FAME reached. Champion Wallace beaten with auto (Klefki lead, 17 turns). Credits rolled to the title screen. Team at end: Klefki73 Ferrothorn70 Metagross66 Kingambit72 Steelix66 Bronzong66, all Steel-type monotype.
+- [12:42, 8 badges, LittlerootTown_BrendansHouse_2F] [RUN OVER] Hall of Fame reached at 12:42 play time, 8 badges, Champion Wallace beaten. Team: Klefki73 Ferrothorn71 Metagross66 Kingambit73 Steelix66 Bronzong67. Run complete.
