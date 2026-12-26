@@ -42,3 +42,4 @@ Draw, for each Pokemon, the picture now and two or three alternatives, as for SP
   C a riveted blue-steel helmet (its front turns blue too: the biggest change of identity of the eight).
 - Checks: as in SPR-010.
 - Dec 26, the owner's picks from the three-round report: Duskull A; Cubchoo, Swellow and Perrserker stay as they are.
+- Dec 26: written into the game with `monotype_sprite_looks.py --apply` (Duskull A). The new pictures were put beside the panels the owner picked from: back and front are the same, pixel for pixel. `make`, the colour check (0 failures) and the smoke test (55/55) pass. The script now lists them as in the game.

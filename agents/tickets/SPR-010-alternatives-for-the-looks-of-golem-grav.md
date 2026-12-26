@@ -45,3 +45,4 @@ Draw, for each Pokemon, the picture now and two or three alternatives, as for SP
   front frame looked at (no new touch is on a front). Golem and Graveler's Alolan forms have their own files and are
   not touched.
 - Dec 26, the owner's picks from the three-round report: Graveler A; Golem, Noibat and Shuppet stay as they are.
+- Dec 26: written into the game with `monotype_sprite_looks.py --apply` (Graveler A). The new pictures were put beside the panels the owner picked from: back and front are the same, pixel for pixel. `make`, the colour check (0 failures) and the smoke test (55/55) pass. The script now lists them as in the game.

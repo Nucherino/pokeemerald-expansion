@@ -43,3 +43,4 @@ Draw, for each Pokemon, the picture now and two or three alternatives at four ti
 - Round r3x54 (51 games, 17 types): used again, trainer battles: Abomasnow 357 (3 games), Cyclizar 602 (3), Goodra 331 (3), Granbull 678 (3); Mega Abomasnow was also used (ICE album). None of the 457 reviews and no bug
   report calls any of them dull, plain or ugly, or comments on its looks. `seen` 3: the third round they were fielded.
 - Dec 26, the owner's picks from the three-round report: Abomasnow A; Cyclizar, Goodra and Granbull stay as they are.
+- Dec 26: written into the game with `monotype_sprite_looks.py --apply` (Abomasnow A). The new pictures were put beside the panels the owner picked from: back and front are the same, pixel for pixel. `make`, the colour check (0 failures) and the smoke test (55/55) pass. The script now lists them as in the game.

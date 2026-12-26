@@ -43,3 +43,4 @@ Draw, for each Pokemon, the picture now and two or three alternatives at four ti
 - Round r3x54 (51 games, 17 types): used again, trainer battles: Dugtrio 573 (3 games), Beartic 590 (3), Dusclops 323 (2), Mightyena 838 (3). None of the 457 reviews and no bug
   report calls any of them dull, plain or ugly, or comments on its looks. `seen` 3: the third round they were fielded.
 - Dec 26, the owner's picks from the three-round report: Dugtrio C, Beartic B, Dusclops B; Mightyena stays as it is.
+- Dec 26: written into the game with `monotype_sprite_looks.py --apply` (Dugtrio C, Beartic B, Dusclops B). The new pictures were put beside the panels the owner picked from: back and front are the same, pixel for pixel. `make`, the colour check (0 failures) and the smoke test (55/55) pass. The script now lists them as in the game.
