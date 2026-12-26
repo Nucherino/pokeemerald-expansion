@@ -93,3 +93,24 @@
 - [12:04, 8 badges, MarineCave_End] [12:04, 8 badges, MarineCave_End] Legend 3 = CELESTEELA (Marine Cave via Route127 storm + dive; Archie boss first). Celesteela got KO'd by my attack before I could catch it (my mistake: fight repeat). Legends now 3 of 3 faced. Next: 4 gym leader rematches (ROXANNE, BRAWLY, WATTSON, FLANNERY, NORMAN, WINONA, TATE&LIZA, JUAN; 0 of 4 done) then Victory Road.
 - [12:07, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: KINGAMBIT:73 SKARMORY:63 KINGAMBIT:67 BRONZONG:66 DOUBLADE:66 KINGAMBIT:69. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
 - [12:09, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [12:10, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: KINGAMBIT:73 SKARMORY:63 KINGAMBIT:67 BRONZONG:66 DOUBLADE:66 KINGAMBIT:70. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [12:13, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [12:14, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: KINGAMBIT:70 SKARMORY:63 KINGAMBIT:67 BRONZONG:66 DOUBLADE:67 KINGAMBIT:74. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [12:17, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [12:19, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: KINGAMBIT:70 SKARMORY:64 KINGAMBIT:68 BRONZONG:67 DOUBLADE:67 KINGAMBIT:74. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [12:22, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [12:24, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: KINGAMBIT:71 SKARMORY:64 KINGAMBIT:68 BRONZONG:67 DOUBLADE:68 KINGAMBIT:75. Theirs: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [12:27, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [12:28, 8 badges, LavaridgeTown_PokemonCenter_1F] Rematched Roxanne, Brawly, Wattson, Flannery (all won by auto, Kingambit carries). Quest now: Victory Road open, go to Ever Grande City and challenge the League; stock up on revives at the hall. Party: KINGAMBIT L71/L69/L75, SKARMORY L65, BRONZONG L67, DOUBLADE L68.
+- [12:35, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [13:01, 8 badges, EverGrandeCity_PokemonLeague_1F] [12:40, 8 badges, EverGrandeCity_PokemonLeague_1F] Healed and saved at the League hall. Bought 6 Full Restore, 5 Revive, 5 Max Potion. Next: Elite Four behind the door in this hall. Party: KINGAMBIT L72/L78/L74, SKARMORY L68, DOUBLADE L71, BRONZONG L70.
+- [13:01, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: KINGAMBIT:72 SKARMORY:68 DOUBLADE:71 BRONZONG:70 KINGAMBIT:78 KINGAMBIT:74. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [13:03, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:04, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KINGAMBIT:72 SKARMORY:68 DOUBLADE:71 BRONZONG:71 KINGAMBIT:78 KINGAMBIT:75. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [13:06, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:07, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: KINGAMBIT:73 SKARMORY:68 DOUBLADE:72 BRONZONG:71 KINGAMBIT:78 KINGAMBIT:76. Theirs: ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [13:10, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:10, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: KINGAMBIT:73 SKARMORY:69 DOUBLADE:72 BRONZONG:72 KINGAMBIT:79 KINGAMBIT:76. Theirs: SHELGON:67 ALTARIA:67 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [13:13, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:14, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: KINGAMBIT:74 SKARMORY:69 DOUBLADE:73 BRONZONG:72 KINGAMBIT:79 KINGAMBIT:77. Theirs: GOREBYSS:65 RELICANTH:65 LUDICOLO:68 SEAKING:68 MILOTIC:70 GYARADOS:73.
+- [13:18, 8 badges, EverGrandeCity_HallOfFame] [13:18, 8 badges, EverGrandeCity_HallOfFame] Beat Sidney, Phoebe, Glacia, Drake, and Wallace (champion room, via ChampionsRoom). Hall of Fame reached, credits done. Kingambit carried every fight on auto. Next: rematches (Wally, gym leaders) optional.

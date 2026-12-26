@@ -1,25 +1,26 @@
-# Agent reports, Dec 26 09:37
+# Agent reports, Dec 26 09:44
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (3)
 
-### steel-average-1-r2x54 (8 badges, playing)
+### steel-average-1-r2x54 (8 badges, done)
 - **1:29 SlateportCity**: Quest says DEVON GOODS go to CAPT. STERN. DOCK (Slateport Shipyard 1F) says Stern is at the OCEANIC MUSEUM. After the Team Aqua fight in the museum (got DEVON_PARTS key item), Stern is not visible on museum 1F or 2F, nor in Slateport shipyard or town. Talked to all people. Quest log still says to deliver Devon Goods to Stern, so the step seems stuck.
 - **11:52 Route111**: Route 111 (south, from Mauville side): the Desert Ruins door at (29,87) cannot be entered. Standing on (29,88) and pressing UP does nothing; the tile above is a solid rock wall, and go(to="DesertRuins") says something blocks the way and loops back to Route111. Regirock (legend 3) seems unreachable from here.
 
 ### steel-average-2-r2x54 (8 badges, done)
 - **10:07 Underwater_SealedChamber**: Underwater_SealedChamber sign at (12,43): reading it shows garbled, unreadable characters ("Ôç ぅá ÒÌëÌわ") instead of text. Tried facing it from (12,44) and pressing A.
 
-## Issues (8)
+## Issues (9)
 
 ### steel-average-0-r2x54 (8 badges, done)
 - **0:09 LittlerootTown_ProfessorBirchsLab**: Type chart in this hack makes FAIRY x0.5 against STEEL (Fairy Wind 'not very effective' vs wild Klink). Tinkatink is Fairy/Steel, so its Fairy moves are weak against the very Steel types a Steel-only team meets; the starter's STAB pair fights itself. Consider making Fairy neutral or super-effective vs Steel, or give a Steel starter a Steel move early.
 - **2:06 SlateportCity_PokemonCenter_1F**: Rival Wally in Mauville (ahead of the Wattson gym) suddenly has a Lv21 Pawniard with Brick Break and Knock Off, and a Lv19 Togedemaru, which wiped a Lv22-26 Steel team. A steel-only team has few answers to Dark/Steel and Fighting moves, and the rival fight came without a warning that Wally was this strong. Maybe warn the player or lower his levels.
 
-### steel-average-1-r2x54 (8 badges, playing)
+### steel-average-1-r2x54 (8 badges, done)
 - **5:37 Route120**: Wild Escavalier (Bug/Steel, a Steel-type we can use) fought me; I used Skarmory's Wing Attack, and it fainted before I could throw a ball, so the catch was lost. The catch tool stops at 25 HP without a clear way to weaken a foe safely; a 'catch' that weakens only to a bit above fainting would help.
 - **12:04 MarineCave_End**: catch with ULTRA_BALL on wild CELESTEELA at full HP: 5 Ultra Balls were thrown in a row with no effect (it was not weakened, and the tool warned only after the balls were gone). Also the Desert Ruins door on Route 111 could not be entered at all, so Regirock was skipped; the Marine Cave route worked instead.
+- **12:44 VictoryRoad_B2F**: Wild SCIZOR (Lv61, Victory Road B2F) at about 4% HP: 14 Ultra Balls and 2 Premier Balls all failed, so the catch felt nearly impossible; the Scizor also hit hard while I threw. Weakened wild Pokemon of this kind may need a clearer catch chance or a gentler curve.
 
 ### steel-average-2-r2x54 (8 badges, done)
 - **2:20 MauvilleCity_PokemonCenter_1F**: Wally's Mauville battle after Edward's double battle: auto played 30 turns and reported "Beat WALLY" but my whole party (Aron, Magnemite, Klink, Bronzor, Pawniard) ended at 0 HP with Meowth at 2 HP, so the win was close and the auto play took long. Not a crash, just a worrying near-wipe on a rival with Togedemaru; a Pokémon Center stop before the Gym would be wise.
@@ -29,7 +30,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (23)
+## Reviews (24)
 
 ### steel-average-0-r2x54 (8 badges, done)
 - **0:29 RustboroCity_Gym**: 8/10: The first Badge came quickly and the all-Steel team feels fun and distinct, with Steel moves hitting Rock types hard and Roxanne's gym flowing well. Route 104 and Petalburg Woods trainers were easy and gave steady XP, so the team leveled up without much grinding. Roxanne's Geodude/Archen/Nosepass fell in 8 turns, though Tinkatink fainted, so the Steel-type rock matchup is strong but fragile against a leader with several Pokémon. The early Wally scene was confusing on resume (a battle with Wally's Zigzagoon showed up as ours), but it resolved on its own.
@@ -42,13 +43,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:29 SootopolisCity_PokemonCenter_1F**: 8/10 for the Rain Badge stretch (8 badges now). Flying a Steel team through Hoenn with Dialga, Excadrill, Wallace's trials and Juan's six-Pokémon troupe felt powerful and varied, and the Steel-type monotype makes Ground and Fire threats real choices. Dull stretch: long walks and repeated Seafloor Cavern boulders. Juan's gym was won with auto, but Perrserker/Togedemaru/Tinkaton/Bronzong all fainted, so the boss was tougher than the team's typing suggests. Wallace's trials and the Sky Pillar cutscene were a nice finale moment.
 - **11:41 EverGrandeCity_HallOfFame**: 6/10. The Steel-only idea is fun, and the Elite Four and Champion fights (Sidney, Phoebe, Glacia, Drake, Wallace) were won with a team of Aggron, Perrserker, Tinkaton, Togedemaru, Kingambit and Bronzong at about L64-74, which felt fair and satisfying. The worst part was the rival fight in Ever Grande: May's all-Fire team (Infernape, Delphox, Talonflame, Charizard) hit most of our Steel types for 2x, we lost once, and we won the rematch only with Aggron's Earthquake at 4 HP after the other five had fallen. The best part was the Steel type's resistances making Sidney, Phoebe and Glacia feel manageable, and the team's movepool (Earthquake, Iron Head, Gigaton Hammer, Kingambit's Kowtow Cleave) gave real options. Our team felt powerful against the Elite Four, but depended on luck against a rival whose type coverage was simply better matched to ours; a Steel-type trainer team with more Fire-resisting or Ground/Fighting options would make the late game less of a coin flip.
 
-### steel-average-1-r2x54 (8 badges, playing)
+### steel-average-1-r2x54 (8 badges, done)
 - **0:28 RustboroCity_Gym**: 8/10: The Stone Badge came fast with a steel-only team, and Roxanne's line about STEEL vs ROCK being a studied matchup was a fun touch. Early route trainers were frequent and quick to clear, so the first hour felt brisk rather than padded. The team felt powerful for Roxanne, though Honedge fainted in the final exchange, so Rock/Ground bosses hit hard. The team is only three members, so catching more steel-types early would make it feel more like a real monotype team.
 - **1:19 DewfordTown_Gym**: 6/10. Steel-only team is fun to build around (Honedge immune to Fighting and Normal, Pawniard and Skarmory feel distinct), and catching Bronzor, Skarmory and Klink in Granite Cave gave a real sense of growth. But the Brawly fight was a grind: the gym leader swaps Pokémon to type-counters (Scraggy, Croagunk, Machop, Makuhita all hit Pawniard and Skarmory 2-4x), and a Machop that Bulk Up'd took two of my team down before I could finish it. Steel's few resistances mean most of my team is one bad match-up away from fainting, so I had to rely on Honedge (the only Ghost) and switching a lot. It felt like a fair test rather than a wall, but the stretch between badges felt slow and the team has little way to heal or power up except grinding.
 - **1:59 MauvilleCity_PokemonCenter_1F**: 6/10 for the Dynamo Badge run so far: fun to see a Steel-only team at all, and Wattson's door-trap gym is a nice change. The monotype constraint bites hard, though: Steel/Ghost Honedge is walled by Dark and Fighting, Pawniard resists almost nothing we have (Wing Attack and Metal Claw are both halved by dark/steel), and Togedemaru/Knock Off/Brick Break wipe us in one or two turns. Wattson was beatable with auto once the team was healed, but the trip through the gym took the whole team down before the leader, so a heal-free sweep felt punishing. Route 110 rival fight with a Lv19-21 Bronzor/Togedemaru/Pawniard felt harder than the gym leader.
 - **4:13 LavaridgeTown_Gym_1F**: 6/10. The Steel monotype is fun to build around: Pawniard, Skarmory, Bronzor, Honedge and the evolutions feel distinct, and Doublade/Bronzong look good. Flannery was a real wall for a Steel team at L31-33: three losses to a fire-heavy team with sun, and the way to win was just grinding a few levels, which felt like a tax rather than a puzzle. Our team felt strong against the Route bosses but thin against fire-type gyms, with few Steel-friendly answers (Rock Tomb via TM06 is the only real coverage). Training with the EXP share is slow, and the box/PC swap prompt for a catch with a full party was clear enough.
 - **5:47 FortreeCity_Gym**: 8/10. The Steel team gets strong fast: Bisharp, Bronzong and Doublade carried the stretch from Petalburg to Fortree, and Bronzong's Rock Tomb and Bisharp's Night Slash/Metal Claw felt like real choices. Winona's team was the hard part: Tropius kept healing itself with Synthesis under Sunny Day, so the first attempt needed a switch to Bronzong to break its loop. Steel resisting Grass and hitting Fairy felt rewarding to play. The Feather Badge fight was a satisfying climax, and the team felt powerful against a strong boss, though low HP after the long fight meant leaning on Hyper Potion and switching.
 - **6:55 MossdeepCity_PokemonCenter_1F**: 8/10. The Steel-type run feels strong: Kingambit (ex-Bisharp) carried the double battle against Tate and Liza, and Night Slash hitting Psychic types for super effective damage made the Mind Badge fight feel earned rather than grindy. The stretch from Fortree (Winona retry) through Magma Hideout to Mossdeep was fun, with the Team Aqua and Magma beats giving variety. What dragged a little was the long walks between towns and the number of double-battle turns where you must pick for each Pokémon separately, which is easy to lose track of. The team felt powerful against strong bosses, and the Bisharp-to-Kingambit evolution is a highlight.
+- **13:18 EverGrandeCity_HallOfFame**: 8/10 as a run: a steel monotype with Kingambit (Dark/Steel) carried the whole game, and the Elite Four and Wallace fell to one auto battle each with little danger, so the late game felt easy for this team. The Elite Four path and gym rematches worked smoothly, and the Hall of Fame and credits came after the last battle. The credits had no clear skip, so I had to mash B through them.
 
 ### steel-average-2-r2x54 (8 badges, done)
 - **0:42 RustboroCity_Gym**: 6/10 from me so far. Badge 1 came after a loss: a level 13 Magnemite alone could not handle Roxanne's Geodude, since Magnitude hits Steel and Electric hard. Training on Route 104 and catching Pawniard (Dark/Steel) and Klink (Steel) made the difference, and the steel types felt strong once levelled. Pure-Steel catches are thin early (only Klink and Pawniard so far on Route 104), so the monotype team is slow to build. The Roxanne fight was fair once the team was levelled, and the Exp Share spread XP across the team.
@@ -60,7 +62,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **12:12 EverGrandeCity_HallOfFame**: 8/10. The Steel monotype team (Kingambit, Magneton, Metagross, Togedemaru, Klinklang, Dugtrio-Alola) felt powerful: the Elite Four and Champion Wallace fell in single auto-played battles, with only Glacia's Ice/Ground team requiring a second try after a loss. The Ever Grande run from Sidney to Wallace was smooth, with healing between rooms working through the Full Restore and Potion stock. Downsides: the team was so overlevelled relative to the League that the late fights felt more like a formality than a test, and the Glacia loss came from a sharp mismatch of Ice coverage rather than anything I could plan for. I liked the Hall of Fame and credits sequence arriving right after Wallace. Minor: the champion's welcome line addressed the player as "Aaa", which read oddly.
 - **12:13 LittlerootTown_BrendansHouse_2F**: 8/10. Best: the steel monotype team was genuinely powerful; Kingambit, Klinklang and Metagross carried the Elite Four and Champion Wallace, and the heal-between-rooms and Ever Grande flow felt right. Worst: the late game was a formality for a team this overlevelled, and the one real wall was Glacia's Ice/Ground team, which beat us once before the second try won. The Hall of Fame and the long credits roll were a fitting end, though the credits are very long to skip through with A presses. Minor: the Champion greeted the player as "Aaa" and the rooms of the League are a little long to walk in a straight line.
 
-## Screens and menus (12)
+## Screens and menus (13)
 
 ### steel-average-0-r2x54 (8 badges, done)
 - **1:40 DewfordTown_Gym**: The start menu (START) lists POKéDEX, POKéMON, BAG, POKéNAV, the player's name, SAVE and OPTION, with no DexNav entry, so the menu the tester was asked to open does not exist here; the screen itself is readable. Nothing else on it is hard to read, but the trainer name shows as 'Aaa', which looks like a placeholder. The change: show a proper name or a clearer label on that entry.
@@ -68,11 +70,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:01 LavaridgeTown_Gym_1F**: The heal-and-go flow: after healing, `go` silently flies or walks you to a different town than the one you healed in, so you can't tell where you are. A clear 'You are now in X' line before walking would help.
 - **6:05 FortreeCity_Gym**: Start menu: the trainer card entry is labelled with the player's own name ("Aaa") instead of "TRAINER" or "CARD", so a new player has to guess which entry is the card. Change the label to "TRAINER CARD" (and keep the menu's white box and dark text). The Quests entry at the top appears only as a small box with SELECT shown, which is easy to miss; a visible label would help.
 
-### steel-average-1-r2x54 (8 badges, playing)
+### steel-average-1-r2x54 (8 badges, done)
 - **0:28 RustboroCity_Gym**: The party screen after a faint shows only HP bars with small icons and no clear indication of what to switch to; a clearer party-summary with level, HP numbers and type labels would help when choosing a replacement mid-battle.
 - **1:19 DewfordTown_Gym**: I haven't opened the bag screen this session yet; the Knucle Badge text also has a typo ("Aaa received the KNUCKLE BADGE" uses the placeholder name "Aaa" for the player, which reads as a name-entry glitch). Nothing else to report on the menus yet.
 - **4:13 LavaridgeTown_Gym_1F**: Party/stat info is fine; the Pokédex entry shows the type badges and 'Weak to Fire x4' in small text, which is readable, but the weakness line is hard to find under the species name. Suggest bigger weakness labels or a clear 'Weak to' header.
 - **5:47 FortreeCity_Gym**: I haven't opened the DexNav during this stretch yet; I'll look at it when it comes up. Nothing to report on that screen so far.
+- **13:18 EverGrandeCity_HallOfFame**: The Hall of Fame and credits screens: there is no skip prompt, and the Hall of Fame shows each Pokémon one by one with no way to speed through it except pressing A repeatedly. A visible hold-B or START-to-skip hint on the Hall of Fame would make it clearer.
 
 ### steel-average-2-r2x54 (8 badges, done)
 - **2:54 MauvilleCity_Gym**: Start menu: the entry labelled "Aaa" sits between POKéNAV and SAVE with no explanation, and the "POKéNAV" entry next to it is hard to tell apart from it. Pokémon and item menus also hide the type/stat info I need for matchups (no type icons on the party list in the BAG or PC box screens). I'd relabel "Aaa" with the caller's name or hide it until it matters, and show each party Pokémon's types and HP on the PC/party screen.
@@ -90,7 +93,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:53 Route134**: Route 134: where is the dark patch in the sea to DIVE, to open the sealed Desert Ruins (quest says DIVE at the dark patch on Route 134)?
 - **10:04 MarineCave_End**: Marine Cave legend: where is the sleeping legendary in MarineCave_End; the lake there is blocked to walking/surf, and the quest says dive at the dark patch at sea.
 
-### steel-average-1-r2x54 (8 badges, playing)
+### steel-average-1-r2x54 (8 badges, done)
 - **1:29 SlateportCity_SternsShipyard_1F**: Quest says deliver DEVON GOODS to CAPT. STERN, who Dock says is at the OCEANIC MUSEUM, but Stern is not visible in the museum 1F or 2F after the Team Aqua fight; where is Captain Stern?
 - **6:09 LilycoveCity**: Mossdeep route is blocked by a Team Aqua Wailmer in the water at Lilycove, and the quest log says to clear Team Aqua's hideout first; I can't find where that hideout is or what opens it.
 - **7:41 RusturfTunnel**: The quest log says KLEFKI is waiting in RusturfTunnel for the Sky Pillar trials, but I see no Klefki on the map.
