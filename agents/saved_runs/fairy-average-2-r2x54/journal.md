@@ -76,3 +76,4 @@
 - [6:42, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:44, 6 badges, MagmaHideout_1F] (auto) Caught: SYLVEON:42. Party: CLEFAIRY:49 FLOETTE_RED:36 SWIRLIX:44 MISDREAVUS:46 DACHSBUN:48 NINETALES:41.
 - [6:46, 6 badges, MagmaHideout_1F] (auto) Caught: GRANBULL:42. Party: CLEFAIRY:50 FLOETTE_RED:36 SWIRLIX:44 MISDREAVUS:46 DACHSBUN:48 NINETALES:41.
+- [7:16, 6 badges, LavaridgeTown_PokemonCenter_1F] [7:16, 6 badges, LavaridgeTown_PC] Beat Maxie at Magma Hideout (Mightyena/Weezing/Crobat/Camerupt; auto won). Used Max Revive on Misdreavus mid-hideout. Healed in Lavaridge. Next: Capt Stern at Slateport harbor (Mossdeep route blocked by Team Aqua). Sylveon L42 & Granbull L42 are in PC.
