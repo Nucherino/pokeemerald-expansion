@@ -14,7 +14,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 2 | 1.7 | 2.3 | 20.0 |
 | WINONA | 3 | 1 | 1.7 | 0.0 | 12.3 |
 | TATE_AND_LIZA | 3 | 1 | 2.0 | 0.0 | 9.7 |
-| JUAN | 1 | 0 | - | - | - |
+| JUAN | 3 | 2 | 1.7 | 4.7 | 13.3 |
+| JUAN rematch | 1 | 1 | 1.0 | -1.0 | 0.0 |
 
 ## rock-average-0-r3x54
 
@@ -51,6 +52,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 3: won** (+2 above; before: 0 wild, 0 trainers, 5 min)
   - GOLEM:54 GOLEM:51 BONSLY:51 GOLEM:50 GARGANACL:51 GOLEM:52
   - against CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: won** (+5 above; before: 13 wild, 40 trainers, 111 min)
+  - GOLEM:57 GARGANACL:57 GOLEM:59 RAMPARDOS:52 TYRANITAR:51 GOLEM:58
+  - against CORSOLA:46 CLAMPERL:44 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
 
 ## rock-average-1-r3x54
 
@@ -93,6 +97,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: lost** (+1 above; before: 11 wild, 31 trainers, 73 min)
   - GOLEM_ALOLA:55 LYCANROC_MIDDAY:53 ROGGENROLA:55 COALOSSAL:53 GOLEM:55 AERODACTYL:52
   - against CORSOLA:46 CLAMPERL:44 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
+- **JUAN, try 2: lost** (+2 above; before: 4 wild, 0 trainers, 7 min)
+  - GOLEM_ALOLA:56 LYCANROC_MIDDAY:54 GOLEM:56 COALOSSAL:54 ROGGENROLA:56 AERODACTYL:53
+  - against CORSOLA:46 CLAMPERL:44 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
+- **JUAN, try 3: won** (+2 above; before: 0 wild, 0 trainers, 1 min)
+  - GOLEM_ALOLA:56 LYCANROC_MIDDAY:54 GOLEM:56 COALOSSAL:54 ROGGENROLA:56 AERODACTYL:53
+  - against CORSOLA:46 CLAMPERL:44 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
+- **JUAN rematch, try 1: won** (-1 above; before: 0 wild, 0 trainers, 3 min)
+  - GOLEM_ALOLA:57 LYCANROC_MIDDAY:55 GOLEM:57 COALOSSAL:55 BOLDORE:57 AERODACTYL:53
+  - against CORSOLA:56 HUNTAIL:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
 
 ## rock-average-2-r3x54
 
@@ -132,3 +145,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+1 above; before: 5 wild, 30 trainers, 88 min)
   - GOLEM:53 RAMPARDOS:49 GIGALITH:47 ROGGENROLA:51 AGGRON:45 KLAWF:49
   - against CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: won** (+7 above; before: 12 wild, 39 trainers, 104 min)
+  - KLAWF:56 RAMPARDOS:54 GIGALITH:54 ROGGENROLA:57 GOLEM:61 TYRANITAR:55
+  - against CORSOLA:46 CLAMPERL:44 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
