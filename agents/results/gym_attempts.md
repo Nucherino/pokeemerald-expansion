@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 1 | 2.0 | 0.7 | 34.3 |
 | NORMAN | 3 | 0 | 3.3 | 3.3 | 41.3 |
 | WINONA | 3 | 3 | 1.0 | -1.3 | 3.3 |
-| TATE_AND_LIZA | 1 | 0 | 2.0 | -1.0 | 5.0 |
+| TATE_AND_LIZA | 3 | 2 | 1.3 | -0.7 | 3.7 |
 
 ## ice-average-0-r2x54
 
@@ -50,6 +50,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-3 above; before: 3 wild, 23 trainers, 48 min)
   - ABOMASNOW:40 FURRET:41 BEARTIC:41 SNOVER:38 BEARTIC:42 GLALIE:40
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+0 above; before: 3 wild, 37 trainers, 108 min)
+  - BEARTIC:51 FURRET:47 BEARTIC:48 LAPRAS:44 ABOMASNOW:46 ABOMASNOW:45
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
 
 ## ice-average-1-r2x54
 
@@ -86,6 +89,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+0 above; before: 2 wild, 32 trainers, 66 min)
   - FROSMOTH:44 ABOMASNOW:42 AVALUGG:40 PILOSWINE:43 BEARTIC:45 VANILLISH:39
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (-1 above; before: 3 wild, 26 trainers, 66 min)
+  - FROSMOTH:49 ABOMASNOW:48 AVALUGG:46 PILOSWINE:49 BEARTIC:50 VANILLUXE:43
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
 
 ## ice-average-2-r2x54
 
