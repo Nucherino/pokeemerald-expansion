@@ -1,8 +1,11 @@
-# Agent reports, Dec 26 12:52
+# Agent reports, Dec 26 13:07
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (1)
+## Bugs (2)
+
+### dark-average-1-r3x54 (8 badges, playing)
+- **12:20 MarineCave_End**: Send-out text names the wrong Pokémon: with Zoroark (Lv59-62) leading, the game says "Go! Moltres!" (also "Go! Moltres and Sableye!" in the Mossdeep double battle), and the battle status box shows "Moltres" as the name over Zoroark's sprite and HP. The name seems to come from a party slot that is not the one sent out; the sprite and stats are Zoroark's.
 
 ### dark-average-2-r3x54 (8 badges, done)
 - **7:44 SkyPillar_3F**: During a long walk (go to SkyPillar_Top, Route 107/108 trainer gauntlet) the message "Sharpedo has Mega Evolved into Mega Sharpedo!" printed 11 times in a row, and Sharpedo was already mega from earlier. Only cosmetic as far as I saw, but the message spam is odd.

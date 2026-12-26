@@ -17,10 +17,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | JUAN | 3 | 1 | 1.7 | 2.7 | 11.7 |
 | ROXANNE rematch | 2 | 2 | 1.0 | 8.0 | 3.5 |
 | BRAWLY rematch | 1 | 0 | 4.0 | 11.0 | 7.0 |
-| WATTSON rematch | 2 | 2 | 1.0 | 8.0 | 0.0 |
-| FLANNERY rematch | 2 | 0 | 3.0 | 8.5 | 0.0 |
+| WATTSON rematch | 3 | 2 | 1.7 | 7.7 | 0.0 |
+| FLANNERY rematch | 3 | 1 | 2.3 | 7.7 | 1.7 |
+| SIDNEY | 2 | 0 | 3.0 | 2.0 | 2.0 |
+| TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 3.0 | 13.0 |
+| NORMAN rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 4.0 | 12.0 |
-| SIDNEY | 1 | 0 | 3.0 | 2.0 | 2.0 |
 | PHOEBE | 1 | 1 | 1.0 | 2.0 | 0.0 |
 | GLACIA | 1 | 1 | 1.0 | 1.0 | 0.0 |
 | DRAKE | 1 | 1 | 1.0 | 4.0 | 0.0 |
@@ -103,6 +105,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY rematch, try 4: won** (+13 above; before: 0 wild, 0 trainers, 5 min)
   - BOMBIRDIER:61 THIEVUL:67 CHIEN_PAO:59 LIEPARD:64 HOUNDOOM:61 THIEVUL:71
   - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **SIDNEY, try 1: lost** (+7 above; before: 28 wild, 17 trainers, 88 min)
+  - THIEVUL:74 HOUNDOOM:67 THIEVUL:75 BOMBIRDIER:65 LIEPARD:71 HYDREIGON:62
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
 
 ## dark-average-1-r3x54
 
@@ -142,6 +147,24 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 2: won** (+3 above; before: 0 wild, 0 trainers, 6 min)
   - THIEVUL:59 MIGHTYENA:55 SABLEYE:54 ZOROARK:57 LIEPARD:54 MURKROW:54
   - against CRAWDAUNT:55 LUDICOLO:55 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **TATE_AND_LIZA rematch, try 1: won** (+3 above; before: 13 wild, 8 trainers, 71 min)
+  - ZOROARK:61 SABLEYE:57 SHARPEDO:56 MURKROW:57 THIEVUL:61 MOLTRES_GALAR:51
+  - against CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **FLANNERY rematch, try 1: won** (+6 above; before: 5 wild, 4 trainers, 28 min)
+  - ZOROARK:62 SABLEYE:60 SHARPEDO:59 MURKROW:60 THIEVUL:64 MOLTRES_GALAR:54
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WATTSON rematch, try 1: lost** (+6 above; before: 0 wild, 0 trainers, 1 min)
+  - ZOROARK:62 SABLEYE:60 SHARPEDO:59 MURKROW:60 THIEVUL:64 MOLTRES_GALAR:55
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **WATTSON rematch, try 2: lost** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - THIEVUL:65 SABLEYE:60 SHARPEDO:59 MURKROW:61 ZOROARK:62 MOLTRES_GALAR:56
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **WATTSON rematch, try 3: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - THIEVUL:65 SABLEYE:61 SHARPEDO:59 MURKROW:62 ZOROARK:63 MOLTRES_GALAR:57
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **NORMAN rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 4 min)
+  - THIEVUL:66 SABLEYE:62 SHARPEDO:60 MURKROW:62 ZOROARK:63 MOLTRES_GALAR:57
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
 
 ## dark-average-2-r3x54
 

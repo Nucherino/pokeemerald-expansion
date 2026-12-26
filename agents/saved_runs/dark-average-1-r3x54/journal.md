@@ -89,3 +89,19 @@
 - [11:52, 8 badges, Route120] (auto) Caught: MIGHTYENA:56. Party: ZOROARK:60 SABLEYE:56 SHARPEDO:55 MURKROW:56 THIEVUL:60 MOLTRES_GALAR:51.
 - [12:00, 8 badges, Route120] (auto) Caught: SCRAFTY:56. Party: ZOROARK:60 SABLEYE:56 SHARPEDO:56 MURKROW:57 THIEVUL:61 MOLTRES_GALAR:51.
 - [12:02, 8 badges, Route120] (auto) Caught: SNEASEL:56. Party: ZOROARK:60 SABLEYE:57 SHARPEDO:56 MURKROW:57 THIEVUL:61 MOLTRES_GALAR:51.
+- [12:14, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: ZOROARK:61 SABLEYE:57 SHARPEDO:56 MURKROW:57 THIEVUL:61 MOLTRES_GALAR:51. Theirs: CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [12:17, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [12:25, 8 badges, MarineCave_End] (auto) Caught: CHIEN_PAO:55. Party: ZOROARK:62 SABLEYE:58 SHARPEDO:58 MURKROW:59 THIEVUL:63 MOLTRES_GALAR:54.
+- [12:28, 8 badges, SealedChamber_OuterRoom] 12:28 Sealed Chamber outer room. Party ZOROARK 62, SABLEYE 58, SHARPEDO 58, MURKROW 59, THIEVUL 63, MOLTRES_GALAR 54. Need 3 legends (2 of 6 faced) and 4 gym leaders rematched (1 of 4: Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Juan). Sealed chamber inner door is shut. Plan: Desert Ruins Route 111, Island Cave Route 105, Ancient Tomb Route 120 for Regis.
+- [12:45, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: ZOROARK:62 SABLEYE:60 SHARPEDO:59 MURKROW:60 THIEVUL:64 MOLTRES_GALAR:54. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [12:50, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [12:51, 8 badges, LavaridgeTown_PokemonCenter_1F] 12:51 Flannery rematch won (auto; team fainted but Moltres Galar cleaned up). Leaders rematched 2 of 4 (Flannery, plus one earlier). Legends 2 of 3 faced. Next: Wattson (Mauville) rematch, then Norman, Roxanne, Brawly, Winona, Juan as needed. Gym leader says to come back tomorrow for another rematch: note 'Take that to your mentor at TOTEM DEN' - check mentor later.
+- [12:51, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: ZOROARK:62 SABLEYE:60 SHARPEDO:59 MURKROW:60 THIEVUL:64 MOLTRES_GALAR:55. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [12:55, 8 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to WATTSON_5: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58. Party: ZOROARK:62 SABLEYE:60 SHARPEDO:59 MURKROW:61 THIEVUL:65 MOLTRES_GALAR:56.
+- [12:57, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 2. Party: THIEVUL:65 SABLEYE:60 SHARPEDO:59 MURKROW:61 ZOROARK:62 MOLTRES_GALAR:56. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [13:01, 8 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to WATTSON_5: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58. Party: THIEVUL:65 SABLEYE:61 SHARPEDO:59 MURKROW:62 ZOROARK:63 MOLTRES_GALAR:57.
+- [13:03, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 3. Party: THIEVUL:65 SABLEYE:61 SHARPEDO:59 MURKROW:62 ZOROARK:63 MOLTRES_GALAR:57. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [13:07, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [13:08, 8 badges, MauvilleCity_PokemonCenter_1F] Wattson rematch WON (13:0x) with manual play: Zoroark learned Dig (TM36 on it, replaced Flamethrower) - Dig 4x on Magnezone, but Zoroark got paralyzed. Electivire Thunder Punch one-shot Murkrow. Next: Norman, Roxanne, Brawly, Winona, Juan rematches (need 4 leaders total, have 3 now). Legends 2 of 3 faced.
+- [13:12, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: THIEVUL:66 SABLEYE:62 SHARPEDO:60 MURKROW:62 ZOROARK:63 MOLTRES_GALAR:57. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [13:16, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
