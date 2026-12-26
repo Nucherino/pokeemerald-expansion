@@ -1,0 +1,2 @@
+- [8:34, 7 badges, AbandonedShip_Deck] Where is the Gengar trial guardian for the Sky Pillar on the Abandoned Ship (Route 108), and how do I reach it?
+- [9:59, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokémon faced and 4 gym leaders rebattled; where do the legends wait in this hack, and how do I find them?
