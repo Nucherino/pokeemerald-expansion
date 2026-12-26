@@ -14,7 +14,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 2 | 1.7 | 0.3 | 0.0 |
 | WINONA | 3 | 1 | 2.3 | 0.0 | 7.7 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 0.0 | 6.3 |
-| JUAN | 1 | 1 | 1.0 | -2.0 | 6.0 |
+| JUAN | 2 | 1 | 1.5 | 2.5 | 8.0 |
+| WINONA rematch | 1 | 1 | 1.0 | 4.0 | 12.0 |
+| FLANNERY rematch | 1 | 0 | 2.0 | 4.0 | 0.0 |
+| WATTSON rematch | 1 | 1 | 1.0 | 5.0 | 0.0 |
+| ROXANNE rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
+| SIDNEY | 1 | 0 | - | - | - |
 
 ## dark-average-0-r3x54
 
@@ -57,6 +62,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+5 above; before: 9 wild, 57 trainers, 101 min)
   - THIEVUL:57 LIEPARD:52 HOUNDOOM:48 MIGHTYENA:50 RATTATA_ALOLA:51 THIEVUL:50
   - against CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: lost** (+6 above; before: 10 wild, 21 trainers, 62 min)
+  - THIEVUL:62 LIEPARD:55 HOUNDOOM:51 MIGHTYENA:53 THIEVUL:54 ZOROARK:42
+  - against CRAWDAUNT:55 LUDICOLO:55 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **JUAN, try 2: won** (+7 above; before: 0 wild, 0 trainers, 4 min)
+  - THIEVUL:63 LIEPARD:55 HOUNDOOM:52 MIGHTYENA:54 THIEVUL:55 ZOROARK:43
+  - against CRAWDAUNT:55 LUDICOLO:55 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
 
 ## dark-average-1-r3x54
 
@@ -126,3 +137,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (-2 above; before: 6 wild, 42 trainers, 86 min)
   - SHARPEDO:52 MIGHTYENA:54 THIEVUL:53 MIGHTYENA:51 MORPEKO_FULL_BELLY:52 SCRAFTY:54
   - against CRAWDAUNT:55 LUDICOLO:55 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **WINONA rematch, try 1: won** (+4 above; before: 12 wild, 9 trainers, 57 min)
+  - SCRAFTY:62 MIGHTYENA:60 THIEVUL:61 MORPEKO_FULL_BELLY:59 MIGHTYENA:56 SHARPEDO:55
+  - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **FLANNERY rematch, try 1: lost** (+4 above; before: 0 wild, 0 trainers, 1 min)
+  - SCRAFTY:62 MIGHTYENA:61 THIEVUL:62 MORPEKO_FULL_BELLY:59 MIGHTYENA:57 SHARPEDO:55
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **FLANNERY rematch, try 2: won** (+4 above; before: 0 wild, 0 trainers, 1 min)
+  - SCRAFTY:62 MIGHTYENA:61 THIEVUL:62 MORPEKO_FULL_BELLY:60 MIGHTYENA:57 SHARPEDO:55
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WATTSON rematch, try 1: won** (+5 above; before: 0 wild, 0 trainers, 3 min)
+  - SCRAFTY:63 MIGHTYENA:62 THIEVUL:63 MORPEKO_FULL_BELLY:61 MIGHTYENA:59 SHARPEDO:56
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **ROXANNE rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 1 min)
+  - SCRAFTY:63 MIGHTYENA:62 THIEVUL:64 MORPEKO_FULL_BELLY:62 MIGHTYENA:59 SHARPEDO:57
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **SIDNEY, try 1: lost** (+1 above; before: 2 wild, 14 trainers, 32 min)
+  - SCRAFTY:67 MIGHTYENA:67 MIGHTYENA:63 MORPEKO_FULL_BELLY:67 SHARPEDO:60 THIEVUL:69
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
