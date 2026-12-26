@@ -1,0 +1,1 @@
+- [0:45, 1 badges, Route116] Team Aqua stole Devon's goods; where is the thief on Route 116 / which way east is blocked in this hack

@@ -1,0 +1,1 @@
+- [1:34, 1 badges, Route104_MrBrineysHouse] In Mr. Briney's house on Route 104, I cannot get Mr. Briney to talk to me: every interact only gets the Wingull (PEEKO) speaking, and the bald man keeps wandering away. How do I talk to Mr. Briney to take the ferry to Dewford?

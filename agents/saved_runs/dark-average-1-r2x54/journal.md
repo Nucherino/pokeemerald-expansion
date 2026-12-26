@@ -1,0 +1,19 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DARK, starter ZORUA:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Run dark-average-1-r2x54 (monotype DARK). Starter Zorua. Got Pokedex, Dexnav, Exp Share, 5 Poke Balls. Beat rival May (Riolu L4) on Route 103. Next: Petalburg Gym (father Norman) before Route 104. Note: Zorua has only Normal moves so far; watch for Fighting-type foes.
+- [0:19, 0 badges, PetalburgWoods] (auto) Caught: PURRLOIN:9. Party: ZORUA:13 PURRLOIN:9.
+- [0:23, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to JOSH: GEODUDE:11. Party: ZORUA:14 PURRLOIN:10.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: ZORUA:14 PURRLOIN:12. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: ZORUA:15 PURRLOIN:13.
+- [0:31, 1 badges, RustboroCity_Gym] [Rustboro Gym] Beat ROXANNE, got STONE BADGE (1st) and TM06 Rock Tomb. Team: ZORUA L14, PURRLOIN L14 (both DARK). Next: Route 104 -> Mauville area, Dewford/Devon Gym path per map. Watch for dark-type coverage gaps.
+- [0:34, 1 badges, PetalburgWoods] (auto) Caught: NICKIT:11. Party: ZORUA:16 PURRLOIN:13 NICKIT:11.
+- [0:50, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: MAKUHITA:15 RIOLU:17. Party: NICKIT:15 ZORUA:17 PURRLOIN:15.
+- [0:56, 1 badges, Route104] (auto) Caught: POOCHYENA:15. Party: ZORUA:19 NICKIT:17 PURRLOIN:16 POOCHYENA:15.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: ZORUA:19 THIEVUL:18 PURRLOIN:17 POOCHYENA:15. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:14, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: ZORUA:20 THIEVUL:18 PURRLOIN:17 POOCHYENA:15.
+- [1:20, 1 badges, GraniteCave_1F] (auto) Caught: ZIGZAGOON_GALAR:16. Party: THIEVUL:19 ZORUA:20 PURRLOIN:18 POOCHYENA:17 ZIGZAGOON_GALAR:16.
+- [1:33, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: MIGHTYENA:19 ZORUA:22 PURRLOIN:19 THIEVUL:21 ZIGZAGOON_GALAR:18. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:36, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:36, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MIGHTYENA:19 ZORUA:22 PURRLOIN:19 THIEVUL:21 ZIGZAGOON_GALAR:18.
+- [1:37, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 (Knuckle, Brawly) won at Dewford, then TM44 Bulk Up. Team: Mightyena L19, Zorua L22, Purrloin L19, Thievul L21, Zigzagoon Galar L18 (all DARK). KEY LESSON: Dark is weak to FIGHTING (Fighting hits Dark 2x), and Dark moves are resisted by Fighting (0.5x). Brawly's Fighting team wrecks us; use Normal moves (Headbutt, Scratch, Fury Swipes) vs Fighting, Bite/Snarl only vs Psychic/Ghost. Next: Granite Cave for Steven's letter (Route 106), keep levelling, avoid Fighting-type trainers without Normal moves.
+- [1:39, 2 badges, GraniteCave_B1F] (auto) Caught: PURRLOIN:18. Party: MIGHTYENA:20 ZORUA:22 LIEPARD:20 THIEVUL:21 ZIGZAGOON_GALAR:19 RATTATA_ALOLA:18.

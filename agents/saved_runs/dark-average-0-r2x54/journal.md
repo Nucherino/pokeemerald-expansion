@@ -1,0 +1,16 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DARK, starter HOUNDOUR:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: PURRLOIN:2. Party: HOUNDOUR:6 PURRLOIN:2.
+- [0:13, 0 badges, PetalburgCity_PokemonCenter_1F] Run dark-average-0-r2x54, DARK monotype. Team: Houndour L8 (Ember, Smog, Leer, Howl), Purrloin L6 (Fake Out, Scratch, Growl, Sand Attack). 4 Poke Balls, Exp Share. No badges. Story: Dad Norman in Petalburg gym (Wally caught Purrloin). Heading to Roxanne (Rustboro gym). Rival May has Riolu (Fighting) - beat her once. Dark type is weak to Fighting/Bug/Fairy - watch out.
+- [0:15, 0 badges, Route104] (auto) Caught: NICKIT:5. Party: HOUNDOUR:9 PURRLOIN:8 NICKIT:5.
+- [0:23, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOSH: GEODUDE:11. Party: HOUNDOUR:11 PURRLOIN:10 NICKIT:9.
+- [0:40, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: PURRLOIN:12 NICKIT:12 HOUNDOUR:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:42, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: PURRLOIN:13 NICKIT:13 HOUNDOUR:13.
+- [0:50, 0 badges, Route104] (auto) Caught: PURRLOIN:10. Party: PURRLOIN:14 NICKIT:13 HOUNDOUR:14 PURRLOIN:10.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: HOUNDOUR:14 NICKIT:14 PURRLOIN:14 PURRLOIN:11. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: HOUNDOUR:14 NICKIT:14 PURRLOIN:14 PURRLOIN:11. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:59, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:59, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HOUNDOUR:15 NICKIT:14 PURRLOIN:14 PURRLOIN:12.
+- [1:00, 1 badges, RustboroCity_PokemonCenter_1F] [~1:00, 1 badge STONE, RustboroCity_PokemonCenter_1F] Beat ROXANNE (Stone Badge), got TM06 Rock Tomb. Team: Houndour L15 (Ember, Leer, Mud Shot TM05, Smog), Nickit L14 (Quick Attack, Snarl, Beat Up, Mud Shot), Purrloin L14 (Scratch, Growl, Sand Attack, Fury Swipes), Purrloin L12 (Scratch, Growl, Sand Attack, Fake Out). Lesson: Rock types resist Normal/Dark moves; Mud Shot is key. Super Potions all used up; 2 Potions left, 3824 money. Next: Roxanne gym done; go to the next Gym (Dewford/Mauville per quest log). Consider buying Super Potions and Poke Balls.
+- [1:08, 1 badges, RustboroCity_PokemonCenter_1F] [~1:05, 1 badge STONE, Rustboro] Rescued Devon Parts from Team Aqua grunt in Rusturf Tunnel; returned to Mr Stone, got POKENAV + Letter (for Dewford sailor). Team: Houndour L15, Nickit L15, Purrloin L15, Purrloin L13. Next: Dewford Town via sailor / Briney boat.
+- [1:09, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: MAKUHITA:15 RIOLU:17. Party: HOUNDOUR:15 NICKIT:15 PURRLOIN:15 PURRLOIN:13.
+- [1:18, 1 badges, Route104] (auto) Caught: POOCHYENA:13. Party: HOUNDOUR:18 NICKIT:17 PURRLOIN:17 PURRLOIN:15 POOCHYENA:13.

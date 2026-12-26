@@ -1,0 +1,14 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DARK, starter SCRAGGY:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Run dark-average-2-r2x54, DARK monotype. Starter Scraggy (DARK/FIGHTING). Beat wild Purrloin (caught none yet) and rival May on Route 103 (she has Riolu). Got Pokedex, 5 Poke Balls, Exp Share from Birch. Next: Petalburg Gym (Norman) via Route 104. Catch Poochyena / other DARK types for team.
+- [0:10, 0 badges, Route102] (auto) Caught: PURRLOIN:4. Party: SCRAGGY:9 PURRLOIN:4.
+- [0:23, 0 badges, RustboroCity_Gym] Took over run at Rustboro Pokemon Center. Team: SCRAGGY L13 (Low Kick, Payback, Headbutt), PURRLOIN L10. 14 Poke Balls, 6 Potions. Next: Roxanne gym (Rock, Fighting moves are super effective).
+- [0:24, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SCRAGGY:13 PURRLOIN:10. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SCRAGGY:14 PURRLOIN:12.
+- [0:26, 1 badges, RustboroCity_Gym] Badge 1 (Stone) from Roxanne. Scraggy L14 (Low Kick is key vs Rock), Purrloin L12 (learned Fury Swipes). Got TM06 Rock Tomb. Next: Route 104 -> Petalburg Gym (Norman). Want more DARK catches (Murkrow, Sneasel, Poochyena, Sableye, Carvanha, Zigzagoon not dark).
+- [0:45, 1 badges, Route116] (auto) Caught: NICKIT:12. Party: PURRLOIN:14 SCRAGGY:16 NICKIT:12.
+- [0:46, 1 badges, RustboroCity_PokemonCenter_1F] Route 116 cleared (Team Aqua thief chase). Caught NICKIT L12 (Dark, Fairy/Bug/Fight weak). Party: Scraggy L16 (Facade learned), Purrloin L14, Nickit L12. 9 Poke Balls.
+- [0:55, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_MUDKIP: MAKUHITA:15 RIOLU:17. Party: PURRLOIN:15 SCRAGGY:16 NICKIT:12.
+- [0:56, 1 badges, RustboroCity_PokemonCenter_1F] Took over at Rustboro Mart. Team: Purrloin L15, Scraggy L16, Nickit L12, 10 Poke Balls. Badge 1. Next: Mr. Briney ferry to Dewford, Brawly gym. Nickit under-leveled, train it.
+- [1:04, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to LILITH: CRABRAWLER:15. Party: NICKIT:13 SCRAGGY:17 PURRLOIN:16.
+- [1:04, 1 badges, DewfordTown_PokemonCenter_1F] Dewford: lost to Lilith (Crabrawler L15, Fighting) in gym trainers sweep; team L13-17 too low for Brawly (Fighting hits Dark hard). Plan: train on Route 104 and catch Poochyena (Dark), then return to Brawly. Team: Nickit L13, Scraggy L17, Purrloin L16.
