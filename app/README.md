@@ -30,7 +30,7 @@ Build from the repository's root: `make -j4` (the ROM), `make check -j4` (the te
 | `src/monotype/quest_log.c` | the quest log's page: what to collect, what is open, what is done |
 | `src/monotype/tm_facts.c` | a TM's type box and who in the party can learn it, for the TM shop and the Bag |
 | `src/monotype/rim.c` | the rim in the team type's colour round the player's own Pokémon in battle, drawn into the loaded back picture |
-| `src/monotype/battle_anim.c` | the hack's own battle animation tasks and sprites (Moonblast takes its moon away; Rock Slide, Rock Tomb, Bite, Take Down, Aerial Ace, Night Slash, Air Slash, Brick Break, Acrobatics, Psychic, Psybeam, Dragon Pulse, Water Pulse, Power Gem, Mud Shot, Zen Headbutt) |
+| `src/monotype/battle_anim.c` | the hack's own battle animation tasks and sprites (Moonblast, Bug Buzz, Foul Play, Spark, Knock Off, Rock Slide, Rock Tomb, Bite, Take Down, Aerial Ace, Night Slash, Air Slash, Brick Break, Acrobatics, Psychic, Psybeam, Dragon Pulse, Water Pulse, Power Gem, Mud Shot, Zen Headbutt) |
 | `src/monotype/sim.c` | the battle simulator inside the ROM, driven by `agents/sim/sim.py` |
 | `src/shop_criteria.c`, `data/scripts/tm_shop.inc` | what the shops sell by Badge |
 | `data/scripts/monotype*.inc`, `data/maps/*/scripts.inc` | scenes. The rival's, Wally's and field-move lines are rewritten by `dev_scripts/monotype_boss_text.py` |

@@ -30,4 +30,14 @@
 #define MONO_RING_WATER           2
 #define MONO_RING_ZEN             3
 
+// The paths of AnimTask_MonotypeStrikeMoveMon (Fairy, Dark, Bug and Electric moves).
+#define MONO_STRIKE_MOON_FOE      0
+#define MONO_STRIKE_BUZZ_USER     1
+#define MONO_STRIKE_BUZZ_FOE      2
+#define MONO_STRIKE_PLAY_FOE      3
+#define MONO_STRIKE_KNOCK_USER    4
+#define MONO_STRIKE_KNOCK_FOE     5
+#define MONO_STRIKE_SPARK_USER    6
+#define MONO_STRIKE_SPARK_FOE     7
+
 #endif // GUARD_CONSTANTS_MONOTYPE_ANIM_H
