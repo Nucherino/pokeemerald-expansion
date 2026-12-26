@@ -14,7 +14,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-010](TXT-010-next-step-does-not-say-how-the-magma-hid.md) | text | Next Step does not say how the Magma hideout on Jagged Pass opens | 19 | small |  |
 | [TXT-011](TXT-011-petalburg-gym-s-locked-doors-do-not-say.md) | text | Petalburg Gym's locked doors do not say what opens them | 18 | small |  |
 
-## Open (52)
+## Open (51)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -49,7 +49,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-011](ANI-011-take-down-a-90-power-tackle-that-is-one.md) | animation | Take Down: a 90-power tackle that is one small star | 13 | normal | **yes** |
 | [ANI-013](ANI-013-dragon-pulse-and-water-pulse-the-same-th.md) | animation | Dragon Pulse and Water Pulse: the same thin rings, no hit at the end | 12 | normal | **yes** |
 | [TLS-031](TLS-031-buy-answers-bought-0-tmxx-for-0-when-you.md) | tools | `buy` answers 'Bought 0 TMxx for 0' when you already own the TM | 11 | small |  |
-| [ANI-016](ANI-016-moonblast-the-screen-is-blank-pale-blue.md) | animation | Moonblast: the screen is blank pale blue for 40 frames over the hit | 10 | normal |  |
 | [TLS-047](TLS-047-the-hint-s-tile-25-8-is-taken-on-whateve.md) | tools | The hint's tile "25,8" is taken on whatever map you are in | 10 | small |  |
 | [UI-018](UI-018-bag-the-other-pockets-are-only-tiny-unla.md) | ui | Bag: the other pockets are only tiny unlabelled icons | 7 | normal | **yes** |
 | [UI-021](UI-021-town-map-nothing-shows-where-to-go-next.md) | ui | Town map: nothing shows where to go next, and your own spot is easy to miss | 6 | normal | **yes** |
@@ -71,11 +70,12 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-052](TLS-052-hints-the-wailmer-line-sends-players-to.md) | tools | Hints: the Wailmer line sends players to the hideout too early; state never says the quest log has a LEGENDS entry | 1 | small |  |
 | [UI-016](UI-016-steven-s-battle-a-stray-outlined-box-in.md) | ui | Steven's battle: a stray outlined box in the party screen's empty slot | 1 | small |  |
 
-## Done (69)
+## Done (70)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [UI-001](archive/UI-001-show-exp-and-the-held-item-in-the-party.md) | ui | Show EXP and the held item in the party | 14 | normal | **yes** |
+| [ANI-016](archive/ANI-016-moonblast-the-screen-is-blank-pale-blue.md) | animation | Moonblast: the screen is blank pale blue for 40 frames over the hit | 10 | normal |  |
 | [UI-002](archive/UI-002-show-who-can-learn-a-tm-and-its-type-in.md) | ui | Show who can learn a TM, and its type, in the Bag | 10 | normal | **yes** |
 | [UI-003](archive/UI-003-dexnav-shows-empty-areas.md) | ui | DexNav shows empty areas | 10 | small | **yes** |
 | [TLS-009](archive/TLS-009-go-a-blocked-road-does-not-say-who-or-wh.md) | tools | go: a blocked road does not say who or what is in the way | 9 | normal |  |
