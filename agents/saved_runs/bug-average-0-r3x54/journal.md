@@ -50,3 +50,4 @@
 - [4:36, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: VESPIQUEN:42 SCOLIPEDE:41 BUTTERFREE:41 MASQUERAIN:40 BEAUTIFLY:38 CRUSTLE:34.
 - [4:38, 6 badges, FortreeCity_PokemonCenter_1F] [~4:40, 6 badges, FortreeCity_Gym] Beat Winona (Feather Badge, TM92 Brave Bird). Lesson: Bug is resisted by Flying and Water; Rock moves (Rock Tomb from Scolipede, Rock Slide from Dwebble/Crustle) hit her team. Review 8/10 and UI filed. Next: Lilycove/Mossdeep or Sootopolis route toward Victory Road; heal first and check the quest log.
 - [4:57, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:15, 6 badges, MagmaHideout_4F] [5:15, 6 badges, MagmaHideout_4F] Beat MAXIE (Mightyena, Weezing, Crobat, Camerupt) with auto; Beautifly and Butterfree fainted. Next: heal, then Slateport harbor for Capt. Stern (sea to Mossdeep).
