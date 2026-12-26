@@ -15,16 +15,17 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 3 | 1.0 | 2.3 | 9.7 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 1.7 | 3.3 |
 | JUAN | 3 | 3 | 1.0 | 3.7 | 16.3 |
-| BRAWLY rematch | 2 | 2 | 1.0 | 7.0 | 6.5 |
-| ROXANNE rematch | 2 | 2 | 1.0 | 7.5 | 0.0 |
-| NORMAN rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
-| WATTSON rematch | 2 | 2 | 1.0 | 8.0 | 0.0 |
-| SIDNEY | 2 | 0 | 3.0 | 4.0 | 7.0 |
-| PHOEBE | 1 | 1 | 1.0 | 3.0 | 0.0 |
-| GLACIA | 1 | 1 | 1.0 | 3.0 | 0.0 |
-| DRAKE | 1 | 1 | 1.0 | 4.0 | 0.0 |
-| WALLACE | 1 | 1 | 1.0 | 3.0 | 0.0 |
-| FLANNERY rematch | 1 | 1 | 1.0 | 10.0 | 0.0 |
+| BRAWLY rematch | 3 | 3 | 1.0 | 8.7 | 4.7 |
+| ROXANNE rematch | 3 | 3 | 1.0 | 8.7 | 0.0 |
+| NORMAN rematch | 2 | 1 | 1.5 | 10.0 | 0.0 |
+| WATTSON rematch | 3 | 2 | 1.3 | 9.0 | 0.3 |
+| SIDNEY | 2 | 0 | 3.0 | 5.0 | 9.0 |
+| PHOEBE | 2 | 2 | 1.0 | 4.0 | 0.0 |
+| GLACIA | 2 | 2 | 1.0 | 4.0 | 0.0 |
+| DRAKE | 2 | 2 | 1.0 | 5.0 | 0.0 |
+| WALLACE | 2 | 2 | 1.0 | 3.5 | 0.0 |
+| FLANNERY rematch | 2 | 2 | 1.0 | 10.5 | 7.5 |
+| WINONA rematch | 1 | 1 | 1.0 | 14.0 | 1.0 |
 
 ## ghost-average-0-r3x54
 
@@ -148,6 +149,30 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+6 above; before: 13 wild, 43 trainers, 114 min)
   - BANETTE:63 NOCTOWL:55 COFAGRIGUS:55 LAMPENT:58 FROSLASS_MEGA:56 DUSCLOPS:60
   - against CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **FLANNERY rematch, try 1: won** (+11 above; before: 15 wild, 10 trainers, 73 min)
+  - DUSCLOPS:66 NOCTOWL:61 LAMPENT:63 BANETTE:69 FROSLASS:62 SPECTRIER:54
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WATTSON rematch, try 1: lost** (+11 above; before: 0 wild, 0 trainers, 1 min)
+  - DUSCLOPS:66 NOCTOWL:62 LAMPENT:64 BANETTE:69 FROSLASS:62 SPECTRIER:54
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **WATTSON rematch, try 2: won** (+11 above; before: 1 wild, 0 trainers, 1 min)
+  - DUSCLOPS:66 NOCTOWL:63 LAMPENT:64 BANETTE:69 FROSLASS:63 SPECTRIER:55
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **ROXANNE rematch, try 1: won** (+11 above; before: 0 wild, 0 trainers, 2 min)
+  - DUSCLOPS:67 NOCTOWL:63 LAMPENT:65 BANETTE:69 FROSLASS:63 SPECTRIER:55
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+12 above; before: 1 wild, 4 trainers, 6 min)
+  - DUSCLOPS:68 NOCTOWL:64 LAMPENT:65 BANETTE:70 FROSLASS:64 SPECTRIER:56
+  - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **NORMAN rematch, try 1: lost** (+12 above; before: 0 wild, 0 trainers, 1 min)
+  - DUSCLOPS:68 NOCTOWL:65 LAMPENT:66 BANETTE:70 FROSLASS:64 SPECTRIER:57
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **NORMAN rematch, try 2: won** (+13 above; before: 0 wild, 0 trainers, 4 min)
+  - DUSCLOPS:68 NOCTOWL:65 LAMPENT:66 BANETTE:71 FROSLASS:65 SPECTRIER:57
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **WINONA rematch, try 1: won** (+14 above; before: 1 wild, 0 trainers, 9 min)
+  - SPECTRIER:58 NOCTOWL:66 LAMPENT:66 BANETTE:72 FROSLASS:65 DUSCLOPS:69
+  - against JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
 
 ## ghost-average-2-r3x54
 
@@ -208,3 +233,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **SIDNEY, try 2: lost** (+6 above; before: 0 wild, 0 trainers, 4 min)
   - CURSOLA:72 BANETTE:74 FROSLASS_MEGA:69 TREVENANT:68 BRAMBLEGHAST:71 HOUNDSTONE:71
   - against MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **SIDNEY, try 3: won** (+6 above; before: 0 wild, 0 trainers, 5 min)
+  - CURSOLA:72 BANETTE:74 FROSLASS:69 TREVENANT:68 BRAMBLEGHAST:71 HOUNDSTONE:71
+  - against MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - CURSOLA:72 BANETTE:74 FROSLASS:69 TREVENANT:68 BRAMBLEGHAST:72 HOUNDSTONE:71
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+5 above; before: 0 wild, 0 trainers, 4 min)
+  - CURSOLA:73 BANETTE:75 FROSLASS_MEGA:70 TREVENANT:69 BRAMBLEGHAST:72 HOUNDSTONE:72
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 1 min)
+  - CURSOLA:73 BANETTE:76 FROSLASS:71 TREVENANT:69 BRAMBLEGHAST:72 HOUNDSTONE:72
+  - against SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70
+- **WALLACE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - CURSOLA:73 BANETTE:76 FROSLASS:72 TREVENANT:70 BRAMBLEGHAST:73 HOUNDSTONE:73
+  - against WAILORD:66 TENTACRUEL:66 LUDICOLO:67 WHISCASH:68 MILOTIC:69 GYARADOS:72

@@ -96,3 +96,18 @@
 - [11:37, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SPECTRIER:50. Party: BANETTE:65 NOCTOWL:57 COFAGRIGUS:57 LAMPENT:59 DUSCLOPS:63 FROSLASS:58.
 - [11:38, 8 badges, CaveOfOrigin_B1F] Cave of Origin B1F (9,13): SPECTRIER (legend 1 of 3) caught with Master Ball; in PC box1 (party full). Oricorio Sensu fainted by accident (Shadow Punch KO) - use weaken=false with low-power move only. Next: swap Spectrier into party, then Weather Institute on Route 119 for storm legends (Terra cave/Marine cave), Desert Ruins Route 111, Island Cave Route 105, Ancient Tomb Route 120.
 - [12:17, 8 badges, Route121] (auto) Caught: HOUNDSTONE:61. Party: DUSCLOPS:65 NOCTOWL:60 LAMPENT:62 BANETTE:68 FROSLASS:61 SPECTRIER:52.
+- [12:41, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: DUSCLOPS:66 NOCTOWL:61 LAMPENT:63 BANETTE:69 FROSLASS:62 SPECTRIER:54. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [12:45, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [12:46, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: DUSCLOPS:66 NOCTOWL:62 LAMPENT:64 BANETTE:69 FROSLASS:62 SPECTRIER:54. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [12:51, 8 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to WATTSON_5: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58. Party: DUSCLOPS:66 NOCTOWL:63 LAMPENT:64 BANETTE:69 FROSLASS:63 SPECTRIER:55.
+- [12:52, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 2. Party: DUSCLOPS:66 NOCTOWL:63 LAMPENT:64 BANETTE:69 FROSLASS:63 SPECTRIER:55. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [12:55, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [12:56, 8 badges, MauvilleCity_PokemonCenter_1F] Rematch run: beat FLANNERY (Lavaridge, lost 3 mons then won) and WATTSON (Mauville, won on 2nd try; Wattson stalls with Full Restore on Manectric). Froslass Mega + Shadow Ball is strong here. Remaining rematches: ROXANNE, BRAWLY, NORMAN, WINONA, TATE&LIZA, JUAN (need 4 total; 2 done). Then Victory Road.
+- [12:58, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: DUSCLOPS:67 NOCTOWL:63 LAMPENT:65 BANETTE:69 FROSLASS:63 SPECTRIER:55. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [13:01, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [13:08, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: DUSCLOPS:68 NOCTOWL:64 LAMPENT:65 BANETTE:70 FROSLASS:64 SPECTRIER:56. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [13:10, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [13:11, 8 badges, DewfordTown_PokemonCenter_1F] Rematch run: BRAWLY beaten (Dusclops fainted in fight, auto). Next rematches: NORMAN, WINONA, TATE and LIZA, JUAN? (per state: Norman, Winona, Tate&Liza; Juan maybe Sootopolis). Route to Norman in Petalburg.
+- [13:12, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: DUSCLOPS:68 NOCTOWL:65 LAMPENT:66 BANETTE:70 FROSLASS:64 SPECTRIER:57. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [13:17, 8 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_5: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58. Party: DUSCLOPS:68 NOCTOWL:65 LAMPENT:66 BANETTE:70 FROSLASS:65 SPECTRIER:57.
+- [13:18, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 2. Party: DUSCLOPS:68 NOCTOWL:65 LAMPENT:66 BANETTE:70 FROSLASS:65 SPECTRIER:57. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
