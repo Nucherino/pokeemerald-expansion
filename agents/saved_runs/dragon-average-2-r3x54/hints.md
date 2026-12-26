@@ -1,0 +1,1 @@
+- [8:48, 7 badges, Underwater_SeafloorCavern] Seafloor Cavern: diving at Route 128 leads only to a small underwater room with the stolen submarine hull and no way further; where is the Aqua hideout entrance (Archie / Kyogre part)?
