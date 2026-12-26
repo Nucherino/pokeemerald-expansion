@@ -27,3 +27,12 @@
 - [3:09, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: TYNAMO:26 JOLTIK:30 MANECTRIC:29 LUXRAY:31 ZEBSTRIKA:30 MORPEKO_FULL_BELLY:30. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
 - [3:13, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: TYNAMO:26 JOLTIK:30 MANECTRIC:30 LUXRAY:31 ZEBSTRIKA:31 MORPEKO_FULL_BELLY:30.
 - [3:20, 3 badges, Route112] (auto) Caught: CARBINK:28. Party: LUXRAY:33 JOLTIK:31 MANECTRIC:30 TYNAMO:27 ZEBSTRIKA:32 MORPEKO_FULL_BELLY:31.
+- [3:36, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: MANECTRIC:32 JOLTIK:33 LUXRAY:36 ZEBSTRIKA:34 MORPEKO_FULL_BELLY:33 EMOLGA:31. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:39, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:39, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: MANECTRIC:33 JOLTIK:34 LUXRAY:36 ZEBSTRIKA:34 MORPEKO_FULL_BELLY:33 EMOLGA:32.
+- [3:40, 4 badges, LavaridgeTown_Gym_1F] Badge 4 (Heat) won vs Flannery in Lavaridge (auto, after training Luxray/Manectric to L32-36 on Route 112). Next: Fortree gym (Winona? check), Lilycove, Mt Pyre etc. Watch Ground-type immunity of Camerupt/Numel.
+- [3:46, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: LUXRAY:37 JOLTIK:34 MANECTRIC:33 ZEBSTRIKA:35 MORPEKO_FULL_BELLY:34 EMOLGA:32. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [3:51, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:51, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: LUXRAY:38 JOLTIK:34 MANECTRIC:33 ZEBSTRIKA:35 MORPEKO_FULL_BELLY:34 EMOLGA:32.
+- [3:51, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Balance) won vs Norman in Petalburg (auto). Got HM03 Surf, Vs Seeker, TM34 Facade. Team L33-37. Next: Fortree gym (Winona, Flying) - electric strong vs flying/water.
+- [4:29, 5 badges, Route119] (auto) Caught: BOLTUND:34. Party: MANECTRIC:36 GALVANTULA:36 LUXRAY:41 ZEBSTRIKA:37 MORPEKO_FULL_BELLY:36 EMOLGA:35.
