@@ -15,14 +15,19 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 1 | 1.7 | 0.3 | 6.3 |
 | TATE_AND_LIZA | 3 | 1 | 1.7 | 2.0 | 6.0 |
 | JUAN | 3 | 2 | 1.3 | 0.3 | 17.3 |
-| WATTSON rematch | 1 | 1 | 1.0 | 3.0 | 6.0 |
-| FLANNERY rematch | 1 | 1 | 1.0 | 3.0 | 0.0 |
+| WATTSON rematch | 2 | 2 | 1.0 | 5.5 | 3.0 |
+| FLANNERY rematch | 2 | 2 | 1.0 | 6.0 | 0.0 |
 | WINONA rematch | 1 | 0 | 2.0 | 4.0 | 0.0 |
-| NORMAN rematch | 1 | 1 | 1.0 | 5.0 | 0.0 |
+| NORMAN rematch | 2 | 2 | 1.0 | 7.5 | 0.0 |
 | ROXANNE rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
 | BRAWLY rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
-| TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
+| TATE_AND_LIZA rematch | 2 | 2 | 1.0 | 7.5 | 7.0 |
 | JUAN rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
+| SIDNEY | 1 | 1 | 2.0 | 8.0 | 17.0 |
+| PHOEBE | 1 | 1 | 2.0 | 7.0 | 0.0 |
+| GLACIA | 1 | 1 | 2.0 | 6.0 | 0.0 |
+| DRAKE | 1 | 1 | 2.0 | 10.0 | 0.0 |
+| WALLACE | 1 | 0 | 2.0 | 8.0 | 0.0 |
 
 ## fighting-average-0-r2x54
 
@@ -86,6 +91,36 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 1 min)
   - MACHAMP:58 HARIYAMA:58 MACHAMP:63 TOXICROAK:59 ZAPDOS_GALAR:55 LUCARIO:66
   - against LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **SIDNEY, try 1: won** (+5 above; before: 17 wild, 27 trainers, 90 min)
+  - ZAPDOS_GALAR:62 HARIYAMA:65 LUCARIO:73 TOXICROAK:67 MACHAMP:63 MACHAMP:71
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - ZAPDOS_GALAR:62 HARIYAMA:65 LUCARIO:73 TOXICROAK:68 MACHAMP:64 MACHAMP:71
+  - against DUSCLOPS:62 COFAGRIGUS:62 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - ZAPDOS_GALAR:62 HARIYAMA:66 LUCARIO:74 TOXICROAK:68 MACHAMP:64 MACHAMP:72
+  - against ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - ZAPDOS_GALAR:62 HARIYAMA:66 LUCARIO:75 TOXICROAK:69 MACHAMP:65 MACHAMP:73
+  - against SHELGON:62 ALTARIA:62 DRAGONAIR:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67
+- **WALLACE, try 1: lost** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - ZAPDOS_GALAR:62 HARIYAMA:67 LUCARIO:75 TOXICROAK:70 MACHAMP:66 MACHAMP:73
+  - against WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70
+- **SIDNEY, try 2: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - MACHAMP:73 HARIYAMA:67 LUCARIO:76 TOXICROAK:70 MACHAMP:66 ZAPDOS_GALAR:62
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - MACHAMP:74 HARIYAMA:67 LUCARIO:76 TOXICROAK:71 MACHAMP:67 ZAPDOS_GALAR:63
+  - against DUSCLOPS:62 COFAGRIGUS:62 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: won** (+6 above; before: 0 wild, 0 trainers, 2 min)
+  - MACHAMP:75 HARIYAMA:68 LUCARIO:77 TOXICROAK:72 MACHAMP:69 ZAPDOS_GALAR:64
+  - against ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 2: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - MACHAMP:75 HARIYAMA:68 LUCARIO:77 TOXICROAK:72 MACHAMP:69 ZAPDOS_GALAR:64
+  - against SHELGON:62 ALTARIA:62 DRAGONAIR:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67
+- **WALLACE, try 2: won** (+8 above; before: 0 wild, 0 trainers, 5 min)
+  - MACHAMP:75 HARIYAMA:69 LUCARIO:78 TOXICROAK:73 MACHAMP:70 ZAPDOS_GALAR:65
+  - against WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS_MEGA:70
 
 ## fighting-average-1-r2x54
 
@@ -152,3 +187,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+0 above; before: 14 wild, 28 trainers, 95 min)
   - LEDIAN:56 MACHAMP:57 MIENSHAO:55 CRABRAWLER:54 HARIYAMA:51 PRIMEAPE:57
   - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **TATE_AND_LIZA rematch, try 1: won** (+8 above; before: 14 wild, 17 trainers, 86 min)
+  - CRABRAWLER:61 MIENSHAO:61 KOMMO_O:56 PRIMEAPE:66 MACHAMP:62 QUAQUAVAL:59
+  - against CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **WATTSON rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 1 min)
+  - CRABRAWLER:61 MIENSHAO:61 KOMMO_O:57 PRIMEAPE:66 MACHAMP:63 QUAQUAVAL:59
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 1 min)
+  - CRABRAWLER:61 MIENSHAO:62 KOMMO_O:58 PRIMEAPE:67 MACHAMP:64 QUAQUAVAL:60
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **NORMAN rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - CRABRAWLER:61 MIENSHAO:63 KOMMO_O:58 PRIMEAPE:68 MACHAMP:64 QUAQUAVAL:60
+  - against GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58

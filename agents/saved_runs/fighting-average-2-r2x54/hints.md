@@ -6,3 +6,4 @@
 - [8:59, 8 badges, Route111] Desert Ruins on Route 111: the door at its entrance is blocked by a big rock right in front of it when walking up from the south; how is the sealed ruins entered, and is Regirock there?
 - [9:13, 8 badges, Route111] Route 111 Desert Ruins door is blocked ("something blocks the way") — the big rock formation north of the Route 111 spot near (29,87) won't open; unsure whether Rock Smash or Strength or a story step opens it.
 - [9:16, 8 badges, Route134] Route 134 dark patch in the sea to DIVE at, which opens the sealed ruins for the Regi legendaries (Desert Ruins, Island Cave, Ancient Tomb doors do not open).
+- [9:48, 8 badges, Route111] Route 111 Desert Ruins door (29,87) is blocked by a big rock formation; how do I get in to Regirock?
