@@ -5,7 +5,7 @@ title: Start menu: the quest log hides on SELECT, the Trainer Card is listed und
 status: open
 needs_owner: yes
 size: small
-seen: 20
+seen: 42
 found_by: the look after 18 finished games (Dec 24)
 evidence: git history: IDEAS.md at e6375810e8
 tokens: 253676
@@ -26,3 +26,7 @@ Three options to draw: (A) QUESTS as a line in the list and the card listed as C
   two-line goal does not fit one line, so short wordings are needed (all nine fit). C: an icon on every row, window one
   tile wider, cursor on POKeMON. Suggested: A, it answers both big complaints (card under your name 15, hint missed
   11) with the least new art. Guess: A small, B small, C normal.
+- Dec 26, round 2 (tag r2x54, 48 games): 22 games more. Card listed under the player's name: 13; the cursor reopens on
+  SAVE or OPTION: 9; the SELECT QUESTS box is easy to miss: 5. "the trainer card entry is labelled with the player's
+  name ("Aaa") instead of "CARD" or "TRAINER", so it is easy to miss" (poison-1). "Aaa" is the name the players' tool
+  gives; a person sees their own name.

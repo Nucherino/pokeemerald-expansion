@@ -1,0 +1,27 @@
+---
+id: UI-023
+team: ui
+title: Quest log: the header reads 'Done 0' after Badges and the Hall of Fame
+status: open
+needs_owner: yes
+size: small
+seen: 11
+found_by: ui-lead
+evidence: reports of r2x54, 'Screens and menus' (electric-2, fairy-1, fighting-1, fighting-2, fire-1, ghost-2, ice-0, poison-2, psychic-1, psychic-2, rock-2); app/src/monotype/quest_log.c DrawHeader; screens.py quests-1.png from water-average-2-r2x54
+tokens: 84320
+---
+
+## What
+11 games of round 2. The QUESTS page's header says 'Open 7 / Done 0' (or 'Open 9 / Done 0') after several Badges, and
+even for the CHAMPION: 'Done' counts only finished log entries, and Badges and story steps are not entries. Players read
+it as their progress being lost or not counted. "header says "Open 7 / Done 0" even after five badges and several
+finished errands" (fighting-1). Seen on the real screen from a finished game (water-average-2-r2x54): 'Open 9 / Done 0'
+above 'You are the CHAMPION!'.
+
+## Proposed change
+Three options to draw: (A) the header shows 'Done' only once something is done ('9 open'); (B) the header shows the
+story's progress instead ('Badges 5/8'); (C) won Badges and passed steps are listed at the bottom as DONE rows, so the
+count rises with the game.
+
+## Log
+- Dec 26: filed (round 2). The header 'Open / Done' was the owner's pick in UI-012, built after round 1.

@@ -5,7 +5,7 @@ title: Battle: how well a move works shows only as a small arrow for the chosen 
 status: open
 needs_owner: yes
 size: normal
-seen: 5
+seen: 15
 found_by: ui lead
 evidence: agents/results/agent_reports.md 'Screens and menus' (dark-2, fairy-0, ice-0, steel-2, water-1); screens.py battle-2.png; app/include/config/battle.h:450
 tokens: 0
@@ -23,3 +23,5 @@ Three options to draw: (A) each of the four moves in its type's colour; (B) a sm
   nothing for normal. C: a word chip in place of 'PP' and the arrow (the PP count stays): SUPER, WEAK, and IMMUNE,
   because 'NO EFFECT' does not fit there. Suggested: B, all four moves can be compared without moving the cursor. Not
   looked at: double battles, where the mark depends on the target. Guess: A normal, B normal, C small.
+- Dec 26, round 2 (48 games): 10 games more, mostly asking for every move's type or effect before picking. "it is hard
+  to tell at a glance which move is which type or how strong it is" (ground-2).

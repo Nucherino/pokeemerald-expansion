@@ -5,7 +5,7 @@ title: Quest log: NEW stays on every row until each one is selected
 status: done
 needs_owner: yes
 size: small
-seen: 4
+seen: 16
 found_by: players, night 1 (18 fresh games)
 evidence: app/src/monotype/quest_log.c:181, 304, 407; picture: 7 open, all rows NEW; notes of fighting, poison, fairy
 tokens: 68722
@@ -24,3 +24,5 @@ Pictures for the owner: (a) NEW only on quests that appeared since the log was l
 - The owner picked A: NEW stays as it is today. The header's wording is still asked.
 - The owner's answer: the header becomes 'Open 7 / Done 0'; NEW stays as today. Built with the other picks (TXT-003's branch).
 - Built the header only: "Open 7 / Done 0" (src/monotype/quest_log.c). NEW is unchanged. Looked at with 8/1 and 11/11.
+- Dec 26, round 2 (48 games), after this was built: 12 games remarked on NEW on every row or on the header. The owner's
+  choice stands for NEW; the header's 'Done 0' is filed as UI-023.

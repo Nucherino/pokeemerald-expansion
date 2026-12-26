@@ -5,7 +5,7 @@ title: Bag: the other pockets are only tiny unlabelled icons
 status: open
 needs_owner: yes
 size: normal
-seen: 7
+seen: 15
 found_by: ui lead
 evidence: agents/results/agent_reports.md 'Screens and menus' (bug-1, dragon-2, fighting-0, fire-0, ground-2, poison-2, psychic-1); screens.py bag-1.png to bag-5.png
 tokens: 0
@@ -23,3 +23,5 @@ Three options to draw: (A) a taller icon row with larger, coloured icons, the cu
   the arrows; names beside the arrows on the title line do not fit. C: five word tabs, ITEM BALL TM BERRY KEY, across
   the left column. Suggested: C, all five pockets are named at once. Drawn on the Balls pocket only; the TM pocket's
   party icons were not mocked. Guess: A normal, B small, C normal.
+- Dec 26, round 2 (48 games): 8 games more. "the pocket tabs are tiny unlabeled icons across the top (only the current
+  pocket's name shows)" (bug-1).
