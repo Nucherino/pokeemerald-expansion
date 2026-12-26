@@ -67,3 +67,7 @@
 - [11:36, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DUGTRIO:51 SANDSLASH:51 HIPPOWDON:49 MAROWAK:51 DUGTRIO:52 DIGGERSBY:48.
 - [11:36, 7 badges, MossdeepCity_PokemonCenter_1F] Badge 7 won (Mossdeep Gym, Tate&Liza, after Levitate lesson: Ground moves useless vs Chimecho/Solrock/Lunatone). Next: Team Magma raid at Mossdeep Space Center, Steven upstairs, then Maxie. Party all ~L49-52 Ground types.
 - [11:46, 7 badges, MossdeepCity_PokemonCenter_1F] [11:46] Maxie raid at Space Center won (Steven gave HM08 Dive). Hippowdon auto-replaced Water Pulse with Double-Edge on level-up (auto choice). Next: dive on Route 128 to Seafloor Cavern (Team Aqua). Keep Water coverage in mind: TM12 Water Pulse in bag.
+- [12:02, 7 badges, Underwater_Route128] Taught Water Pulse (TM12) to Hippowdon replacing Take Down. Next: Route 128 dive to Seafloor Cavern (Team Aqua).
+- [12:03, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [12:15, 7 badges, MossdeepCity_PokemonCenter_1F] Archie beaten at Seafloor Cavern (Room9 17,42 via go). Got TM86 Earthquake. Marowak fainted, healed. Next: Dive Route 126 to Sootopolis, Steven, then Wallace at Cave of Origin. Trial: Mudsdale at RusturfTunnel (go guardian).
+- [12:26, 7 badges, CaveOfOrigin_B1F] [12:26, 7 badges, CaveOfOrigin_B1F] Wallace talked to (quiz: answered Sky Pillar, he accepted). Sky Pillar opens after 3 trials (0/3). Next: Mudsdale guardian at Rusturf Tunnel (Route 116). Heal done at Sootopolis Center.

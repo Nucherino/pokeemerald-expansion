@@ -81,3 +81,28 @@
 - [10:26, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
 - [10:29, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: ZYGARDE_50:55 DUGTRIO:60 GOLEM:62 KROOKODILE:63 GROUDON:55 SANDSLASH:64. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
 - [10:31, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:34, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: DUGTRIO:61 ZYGARDE_50:55 GOLEM:63 KROOKODILE:63 GROUDON:55 SANDSLASH:64. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:37, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:45, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: GROUDON:56 ZYGARDE_50:56 GOLEM:63 KROOKODILE:64 DUGTRIO:61 SANDSLASH:64. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [10:49, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [10:51, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: KROOKODILE:64 ZYGARDE_50:56 GOLEM:64 GROUDON:56 DUGTRIO:61 SANDSLASH:65. Theirs: DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:52, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:53, 8 badges, PetalburgCity_Gym] [10:45] Rematches done: Wattson, Flannery, Roxanne, Brawly, Norman (5 of 8 incl Juan? no: 5 of 8 listed leaders). Remaining: Winona (Fortree, flying: use Golem rock moves), Tate&Liza, Juan. Party healthy, all ground-type team. Legends 3/3 done.
+- [10:59, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: KROOKODILE:66 ZYGARDE_50:57 GOLEM:64 GROUDON:57 DUGTRIO:62 SANDSLASH:66. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [11:01, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [11:05, 8 badges, LilycoveCity_PokemonCenter_1F] [11:05] Beat Roxanne, Brawly, Norman, Winona rematches (6 leaders total incl earlier). Caught nothing: a wild Garchomp (Dragon/Ground) fainted in battle before ULTRA_BALL catch (catch auto-weakened it too far; Dugtrio KO'd by it). Next: Victory Road -> EVER GRANDE -> League. Need to stock revives at league mart.
+- [11:16, 8 badges, VictoryRoad_1F] (auto) Caught: HIPPOWDON:61. Party: KROOKODILE:68 ZYGARDE_50:59 GOLEM:67 GROUDON:59 DUGTRIO:64 SANDSLASH:68.
+- [11:18, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:44, 8 badges, EverGrandeCity_PokemonLeague_1F] [11:40] Reached Pokemon League hall (Ever Grande). Beat rival MAY (Victory Road exit route blocked until her battle at Ever Grande). Bought 5 Full Restore, 5 Max Potion. Next: Elite Four. Team: Krookodile L71, Zygarde L61, Golem L69, Groudon L61, Dugtrio L67, Sandslash L70. Victory Road B1F boulders removed by go tool.
+- [11:45, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: KROOKODILE:71 ZYGARDE_50:61 GOLEM:69 GROUDON:61 DUGTRIO:67 SANDSLASH:70. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:48, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:49, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KROOKODILE:71 ZYGARDE_50:61 GOLEM:69 GROUDON:62 DUGTRIO:67 SANDSLASH:71. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:54, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:54, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: KROOKODILE:71 ZYGARDE_50:62 GOLEM:70 GROUDON:63 DUGTRIO:68 SANDSLASH:71. Theirs: BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69.
+- [11:57, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:58, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: KROOKODILE:71 ZYGARDE_50:62 GOLEM:70 GROUDON:63 DUGTRIO:69 SANDSLASH:72. Theirs: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70.
+- [12:02, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:03, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: KROOKODILE:72 ZYGARDE_50:63 GOLEM:71 GROUDON:63 DUGTRIO:69 SANDSLASH:72. Theirs: GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [12:07, 8 badges, EverGrandeCity_HallOfFame] Beat WALLACE (champion) with Krookodile auto-play; Hall of Fame reached and credits rolling. Team: Krookodile L72, Zygarde L63, Golem L71, Groudon L63, Dugtrio L69, Sandslash L72. Finishing the credits.
+- [12:07, 8 badges, EverGrandeCity_HallOfFame] Champion reached: beat WALLACE, Hall of Fame and credits done. State now reads EverGrandeCity_HallOfFame, Badges 8, play time 12:08. Correction to my earlier issue report: the title-screen "New Game only" look was a transient reset after the credits; state is valid again. Run goal (Hall of Fame) is complete.
+- [12:08, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER. Champion reached at 12:07 play time 12:08, Hall of Fame and credits done, 8 badges. Final team: Krookodile L72, Zygarde L63, Golem L72, Groudon L64, Dugtrio L69, Sandslash L72. Most of the Elite Four and Champion fights were played on auto, so the review is based on the notes and the final state.

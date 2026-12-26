@@ -21,6 +21,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | BRAWLY rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
 | NORMAN rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
+| SIDNEY | 1 | 1 | 1.0 | 3.0 | 12.0 |
+| PHOEBE | 1 | 1 | 1.0 | 2.0 | 0.0 |
+| GLACIA | 1 | 1 | 1.0 | 2.0 | 0.0 |
+| DRAKE | 1 | 1 | 1.0 | 2.0 | 0.0 |
+| WALLACE | 1 | 1 | 1.0 | 2.0 | 0.0 |
 
 ## ground-average-0-all54
 
@@ -156,3 +161,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 6 min)
   - KROOKODILE:66 ZYGARDE_50:57 GOLEM:64 GROUDON:57 DUGTRIO:62 SANDSLASH:66
   - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **SIDNEY, try 1: won** (+3 above; before: 12 wild, 14 trainers, 43 min)
+  - KROOKODILE:71 ZYGARDE_50:61 GOLEM:69 GROUDON:61 DUGTRIO:67 SANDSLASH:70
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - KROOKODILE:71 ZYGARDE_50:61 GOLEM:69 GROUDON:62 DUGTRIO:67 SANDSLASH:71
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - KROOKODILE:71 ZYGARDE_50:62 GOLEM:70 GROUDON:63 DUGTRIO:68 SANDSLASH:71
+  - against BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69
+- **DRAKE, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - KROOKODILE:71 ZYGARDE_50:62 GOLEM:70 GROUDON:63 DUGTRIO:69 SANDSLASH:72
+  - against SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70
+- **WALLACE, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - KROOKODILE:72 ZYGARDE_50:63 GOLEM:71 GROUDON:63 DUGTRIO:69 SANDSLASH:72
+  - against GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70

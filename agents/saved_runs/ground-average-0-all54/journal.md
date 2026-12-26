@@ -80,3 +80,4 @@
 - [10:30, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [10:30, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: DUGTRIO:56 DUGTRIO:55 EXCADRILL:55 SANDSLASH:56 SANDACONDA:53 MUDSDALE:59.
 - [10:30, 8 badges, SootopolisCity_Gym_1F] [10:30, 8 badges, SootopolisCity_Gym_1F] Badge 8 (Rain, Juan) won with auto. Party: Dugtrio L56 x2, Excadrill L55, Sandslash L56, Sandaconda L53, Mudsdale L59. Next: Victory Road gate: 3 legendaries faced (0/3 so far) + rematch 4 gym leaders (0/4). Check the LEGENDS entry in state.
+- [11:26, 8 badges, MarineCave_End] [10:55, 8 badges, Route127 area] Victory Road gate: legends 3 of 3 done (Sandy Shocks Cave of Origin, Groudon Terra Cave, Zygarde Marine Cave). Cut tree needed on Route118 path (auto-used Sandslash Cut). Now: rematch 4 gym leaders (0/4): plan Tate&Liza Mossdeep, Wattson, Flannery, Roxanne/Norman/Brawly/Juan. Lots of tool timeouts with go on long walks; use steps.
