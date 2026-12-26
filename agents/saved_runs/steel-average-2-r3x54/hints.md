@@ -1,0 +1,4 @@
+- [6:43, 6 badges, SlateportCity] Next step says CAPT. STERN needs me at the harbor in Slateport City, but I can't find him in the shipyard or near the sailor by the sea. Where is he?
+- [8:27, 7 badges, Route110] New Mauville's entrance door is locked ("The door is locked") and the trial Aggron is inside NewMauville_Inside; I don't know what opens it.
+- [9:22, 8 badges, CaveOfOrigin_1F] Legends quest says one legend rests in the Cave of Origin in Sootopolis, but the Cave of Origin floors B1F and 1F have no legendary Pokémon visible; where does it wait?
+- [9:34, 8 badges, Route127] Where is the dark patch at sea on Route 127 to DIVE for the storm legendary? The scientist says rain is over Route 127; I dove from Route 127 into Underwater_Route127 but found no legendary in the sampled areas.
