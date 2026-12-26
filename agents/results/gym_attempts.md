@@ -14,6 +14,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 3 | 1.0 | 3.7 | 2.7 |
 | WINONA | 3 | 0 | 2.7 | 0.3 | 18.7 |
 | TATE_AND_LIZA | 3 | 2 | 1.3 | 1.3 | 9.3 |
+| JUAN | 2 | 2 | 1.0 | 1.5 | 16.0 |
+| ROXANNE rematch | 1 | 1 | 1.0 | 2.0 | 1.0 |
+| BRAWLY rematch | 1 | 1 | 1.0 | 3.0 | 2.0 |
 
 ## grass-average-0-all54
 
@@ -83,6 +86,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+1 above; before: 6 wild, 44 trainers, 107 min)
   - TREVENANT:46 ROSELIA:48 SERPERIOR:48 VILEPLUME:50 SCEPTILE:52 RILLABOOM:45
   - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **JUAN, try 1: won** (+2 above; before: 21 wild, 36 trainers, 144 min)
+  - VENUSAUR:54 SERPERIOR:55 VILEPLUME:57 TREVENANT:53 SCEPTILE:59 DHELMISE:49
+  - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **ROXANNE rematch, try 1: won** (+2 above; before: 1 wild, 1 trainers, 7 min)
+  - DHELMISE:50 SERPERIOR:56 VILEPLUME:58 TREVENANT:54 SCEPTILE:60 VENUSAUR:55
+  - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+3 above; before: 2 wild, 6 trainers, 9 min)
+  - VENUSAUR:56 SERPERIOR:57 VILEPLUME:59 TREVENANT:55 SCEPTILE:61 DHELMISE:50
+  - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
 
 ## grass-average-2-all54
 
@@ -125,3 +137,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+1 above; before: 13 wild, 38 trainers, 114 min)
   - LURANTIS:44 GLOOM:50 ROSELIA:50 RILLABOOM:52 BRELOOM:49 NUZLEAF:49
   - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **JUAN, try 1: won** (+1 above; before: 11 wild, 51 trainers, 114 min)
+  - RILLABOOM:58 GLOOM:56 ROSELIA:56 NUZLEAF:56 BRELOOM:55 LURANTIS:51
+  - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
