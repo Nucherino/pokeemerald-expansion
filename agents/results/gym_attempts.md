@@ -20,13 +20,13 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY rematch | 2 | 2 | 1.0 | 6.0 | 0.0 |
 | NORMAN rematch | 2 | 2 | 1.0 | 7.0 | 0.0 |
 | ROXANNE rematch | 2 | 2 | 1.0 | 7.0 | 0.0 |
+| SIDNEY | 2 | 2 | 2.0 | 5.0 | 10.5 |
+| PHOEBE | 2 | 2 | 2.0 | 4.5 | 0.0 |
+| GLACIA | 2 | 2 | 2.0 | 4.5 | 0.0 |
+| DRAKE | 2 | 1 | 1.5 | 4.5 | 0.0 |
+| WALLACE | 2 | 2 | 1.0 | 4.5 | 0.0 |
 | BRAWLY rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
-| SIDNEY | 1 | 1 | 1.0 | 3.0 | 12.0 |
-| PHOEBE | 1 | 1 | 1.0 | 2.0 | 0.0 |
-| GLACIA | 1 | 1 | 1.0 | 2.0 | 0.0 |
-| DRAKE | 1 | 1 | 1.0 | 2.0 | 0.0 |
-| WALLACE | 1 | 1 | 1.0 | 2.0 | 0.0 |
 
 ## ground-average-0-all54
 
@@ -123,6 +123,42 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 1 min)
   - MAROWAK:64 SANDSLASH:65 HIPPOWDON:61 STEELIX:61 DUGTRIO:64 DUGTRIO:66
   - against CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **SIDNEY, try 1: won** (+4 above; before: 9 wild, 17 trainers, 62 min)
+  - SANDSLASH:71 MAROWAK:69 HIPPOWDON:66 STEELIX:65 DUGTRIO:70 DUGTRIO:72
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - SANDSLASH:71 MAROWAK:69 HIPPOWDON:67 STEELIX:65 DUGTRIO:70 DUGTRIO:72
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - SANDSLASH:71 MAROWAK:70 HIPPOWDON:67 STEELIX:65 DUGTRIO:71 DUGTRIO:73
+  - against BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69
+- **DRAKE, try 1: lost** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - SANDSLASH:71 MAROWAK:71 HIPPOWDON:68 STEELIX:65 DUGTRIO:71 DUGTRIO:74
+  - against SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70
+- **SIDNEY, try 2: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - SANDSLASH:71 MAROWAK:71 HIPPOWDON:68 STEELIX:66 DUGTRIO:71 DUGTRIO:74
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - SANDSLASH:71 MAROWAK:72 HIPPOWDON:68 STEELIX:66 DUGTRIO:72 DUGTRIO:74
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: lost** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - SANDSLASH:72 MAROWAK:72 HIPPOWDON:69 STEELIX:66 DUGTRIO:72 DUGTRIO:75
+  - against BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69
+- **SIDNEY, try 3: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - SANDSLASH:72 MAROWAK:72 HIPPOWDON:69 STEELIX:67 DUGTRIO:73 DUGTRIO:75
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 3: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - SANDSLASH:72 MAROWAK:73 HIPPOWDON:70 STEELIX:67 DUGTRIO:73 DUGTRIO:76
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 3: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - SANDSLASH:72 MAROWAK:73 HIPPOWDON:70 STEELIX:67 DUGTRIO:74 DUGTRIO:76
+  - against BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69
+- **DRAKE, try 2: won** (+7 above; before: 0 wild, 0 trainers, 2 min)
+  - SANDSLASH:73 MAROWAK:74 HIPPOWDON:71 STEELIX:68 DUGTRIO:74 DUGTRIO:77
+  - against SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70
+- **WALLACE, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - SANDSLASH:74 MAROWAK:75 HIPPOWDON:71 STEELIX:68 DUGTRIO:75 DUGTRIO:77
+  - against GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70
 
 ## ground-average-2-all54
 

@@ -99,3 +99,36 @@
 - [14:59, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: MAROWAK:64 SANDSLASH:65 HIPPOWDON:61 STEELIX:61 DUGTRIO:64 DUGTRIO:66. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
 - [15:01, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
 - [15:02, 8 badges, RustboroCity_PokemonCenter_1F] [15:10, 8 badges] Gym rematches won: Wattson, Flannery, Norman, Roxanne (4/4 done). Next: Victory Road is open per quest log; go to Victory Road / League (Ever Grande). Consider 'Next' in state.
+- [15:14, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [15:35, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to KATELYNN: GARDEVOIR:55 SLAKING:55. Party: SANDSLASH:69 MAROWAK:67 HIPPOWDON:65 DUGTRIO:68 DUGTRIO:70 STEELIX:63.
+- [15:57, 8 badges, EverGrandeCity_PokemonLeague_1F] [ever grande league hall] Healed, bought 10 Revive, 5 Max Potion, 3 Full Heal. Team SANDSLASH L71, MAROWAK L69, HIPPOWDON L66, DUGTRIO x2 (L72/L69), STEELIX L65. All Ground. Next: Elite Four behind the hall door. Previous loss to KATELYNN (Gardevoir, Slaking) at Ever Grande Center.
+- [15:59, 8 badges, VictoryRoad_B1F] (auto) Caught: CLODSIRE:61. Party: DUGTRIO:72 MAROWAK:69 HIPPOWDON:66 STEELIX:65 DUGTRIO:70 SANDSLASH:71.
+- [16:04, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: SANDSLASH:71 MAROWAK:69 HIPPOWDON:66 STEELIX:65 DUGTRIO:70 DUGTRIO:72. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [16:08, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [16:09, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SANDSLASH:71 MAROWAK:69 HIPPOWDON:67 STEELIX:65 DUGTRIO:70 DUGTRIO:72. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [16:12, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [16:13, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: SANDSLASH:71 MAROWAK:70 HIPPOWDON:67 STEELIX:65 DUGTRIO:71 DUGTRIO:73. Theirs: BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69.
+- [16:16, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [16:16, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: SANDSLASH:71 MAROWAK:71 HIPPOWDON:68 STEELIX:65 DUGTRIO:71 DUGTRIO:74. Theirs: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70.
+- [16:21, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70. Party: SANDSLASH:71 MAROWAK:71 HIPPOWDON:68 STEELIX:66 DUGTRIO:71 DUGTRIO:74.
+- [16:22, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: SANDSLASH:71 MAROWAK:71 HIPPOWDON:68 STEELIX:66 DUGTRIO:71 DUGTRIO:74. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [16:25, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [16:26, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SANDSLASH:71 MAROWAK:72 HIPPOWDON:68 STEELIX:66 DUGTRIO:72 DUGTRIO:74. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [16:29, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [16:30, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: SANDSLASH:72 MAROWAK:72 HIPPOWDON:69 STEELIX:66 DUGTRIO:72 DUGTRIO:75. Theirs: BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69.
+- [16:34, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69. Party: SANDSLASH:72 MAROWAK:72 HIPPOWDON:69 STEELIX:67 DUGTRIO:73 DUGTRIO:75.
+- [16:34, 8 badges, EverGrandeCity_PokemonLeague_1F] [league] Elite Four run in progress. Auto lost twice to DRAKE (Dragon/Flying members Altaria, Salamence, Dragonite immune to Ground) and once to GLACIA (Ice hits Ground hard). Plan: play Glacia and Drake manually with Rock Slide (Dugtrio/Sandslash), Stone Edge (Steelix), Water Pulse (Hippowdon). Sidney/Phoebe auto is fine.
+- [16:34, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: SANDSLASH:72 MAROWAK:72 HIPPOWDON:69 STEELIX:67 DUGTRIO:73 DUGTRIO:75. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [16:38, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [16:38, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SANDSLASH:72 MAROWAK:73 HIPPOWDON:70 STEELIX:67 DUGTRIO:73 DUGTRIO:76. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [16:42, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [16:42, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: SANDSLASH:72 MAROWAK:73 HIPPOWDON:70 STEELIX:67 DUGTRIO:74 DUGTRIO:76. Theirs: BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69.
+- [16:45, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [16:47, 8 badges, EverGrandeCity_GlaciasRoom] [16:47] Beat GLACIA (Elite 3/4). Team taught Rock Slide (Hippowdon, replaced Water Pulse) and Rock Tomb (Marowak, replaced Headbutt) to beat Drake's Flying/Dragon members (Ground immune on Flygon/Altaria/Dragonite/Salamence). Next: DRAKE, then Champion Wallace/Steven? Use Rock moves on flyers, Earthquake on Shelgon/Druddigon.
+- [16:47, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: SANDSLASH:73 MAROWAK:74 HIPPOWDON:71 STEELIX:68 DUGTRIO:74 DUGTRIO:77. Theirs: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70.
+- [16:48, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: SANDSLASH:73 MAROWAK:74 HIPPOWDON:71 STEELIX:68 DUGTRIO:74 DUGTRIO:77. Theirs: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70.
+- [16:52, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [16:52, 8 badges, EverGrandeCity_DrakesRoom] Beat DRAKE (Elite 4/4) by hand: Rock Tomb/Rock Slide for Dragonite/Druddigon/Salamence (Mega Salamence appears after Drake's Mega Ring, Crunch+Flamethrower hard). Team healed. Next: CHAMPION (Wallace? check state).
+- [16:52, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: SANDSLASH:74 MAROWAK:75 HIPPOWDON:71 STEELIX:68 DUGTRIO:75 DUGTRIO:77. Theirs: GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [16:56, 8 badges, EverGrandeCity_HallOfFame] [17:57] CHAMPION reached. Beat WALLACE (auto, 12 turns; Gorebyss/Relicanth/Ludicolo/Seaking/Milotic/Gyarados) and the credits/Hall of Fame sequence played through. Ground team (Sandslash 74, Marowak 75, Hippowdon 72, Steelix 68, Dugtrio 75/78) finished the run.
+- [16:56, 8 badges, LittlerootTown_BrendansHouse_2F] [final] Champion reached with 8 badges; Hall of Fame and credits played through. Team: Sandslash L74, Marowak L75, Hippowdon L72, Steelix L68, Dugtrio L75, Dugtrio L78 (all Ground-type monotype). Run over per the tool's RUN OVER line. Next player should only check bag and PC if continuing post-game.
