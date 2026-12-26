@@ -1,2 +1,4 @@
 - [0:27, 0 badges, Route104] Monotype Rock run: where can I catch Rock types (Geodude, Aron, Onix, Nosepass) before Roxanne, since Granite Cave needs Rock Smash?
 - [1:58, 2 badges, SlateportCity] Team Aqua grunts stand in Slateport and on Route 110 and say nothing, blocking the way to Mauville and to Captain Stern; I don't know how to get past them.
+- [7:19, 7 badges, Route128] Where is the dive spot on Route 128 to reach the Seafloor Cavern (Underwater_Route128)? The map shows no marker, and go says something blocks the way.
+- [8:07, 7 badges, SootopolisCity_PokemonCenter_1F] Reached SkyPillar_Top (top floor of Sky Pillar, Route 131), a small room with no stairs or NPC; the quest log still says climb to the top, then return to Sootopolis. Sootopolis Gym door is shut until Groudon and Kyogre are calmed. What is next?
