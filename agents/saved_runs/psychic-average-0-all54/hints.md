@@ -5,3 +5,4 @@
 - [9:09, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road needs three legendary Pokemon faced first; the quest log says 'Legends faced: 0 of 3' but does not say which legends or where they are.
 - [9:30, 8 badges, MeteorFalls_B1F_1R] Weather Institute 2F scientist says a drought on Route 114 means look for a cave mouth nearby; I have not found where the next legendary Pokemon is (Meteor Falls explored partly). Where is it?
 - [10:00, 8 badges, Underwater_MarineCave] Weather Scientist says heavy rain over Route 105, dive at the dark water there for the storm legend; I dove at Route 105 and reached Underwater_MarineCave, a tiny dead-end with nothing in it. Where does the Kyogre-type legend appear?
+- [11:53, 8 badges, EverGrandeCity] Go to the Pokemon League from Ever Grande City: the route through Victory Road keeps looping, and Victory Road B2F has water with a surfable path to the north-east.
