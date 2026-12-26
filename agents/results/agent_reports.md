@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 00:39
+# Agent reports, Dec 26 00:54
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -6,11 +6,11 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (5)
 
-### ground-average-0-all54 (7 badges, playing)
+### ground-average-0-all54 (8 badges, playing)
 - **0:47 RustboroCity_PokemonCenter_1F**: Lost to Tommy (Geodude + Dwebble, Lv10) before Roxanne's gym: a Ground-only team has very few damaging Ground moves early (Mud-Slap 20 power, Mud Shot only as a TM), so my Normal moves did little. Geodude/Dwebble fights take 20 turns. Earthquake/Dig are not sold in Rustboro's TM clerk, so early Ground-type damage is scarce.
 - **2:11 GraniteCave_B1F**: Wild CUBONE (Lv17) in Granite Cave B1F: my catch call threw one Poké Ball and the Cubone was still in battle, then my Diglett fainted in one hit from it; after I switched to Sandshrew, one Bulldoze KO'd the Cubone before I could weaken it safely, so the catch was lost. There was no clear way to weaken it without knocking it out; a Ball with the wild Pokémon at low HP should be possible, or the catch tool should warn that a KO will happen.
 
-### ground-average-1-all54 (6 badges, playing)
+### ground-average-1-all54 (7 badges, playing)
 - **10:47 MossdeepCity_PokemonCenter_1F**: Walking Route 124 with go, a Dugtrio went from 40 HP to 0 (fainted) across several trainer battles with no healing in between, and it still stayed in the lead-up party; the travel tool only heals when the party is worn out at a Center, so a fainted Pokémon mid-trip is a surprise. Also, Earthquake replaced Rock Tomb on Dugtrio after a level up with no prompt I could see in the travel summary.
 
 ### ground-average-2-all54 (8 badges, playing)
@@ -19,9 +19,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (20)
+## Reviews (22)
 
-### ground-average-0-all54 (7 badges, playing)
+### ground-average-0-all54 (8 badges, playing)
 - **0:55 RustboroCity_Gym**: Score 3/5. Fun: the ground-only run is a real constraint that makes every catch matter, and Roxanne's Nosepass fell neatly to Mud Slap once I'd healed up. Dragged: the Tommy loss came from a team with only one real ground attack, and the road to the gym had too many trainers to fight in a row without a Pokémon Center. Confusing: the monotype rule is only explained by the Professor's aide, so I had to find out that Drilbur's Mud Slap wasn't enough by losing. Team: Diglett, Sandshrew and Drilbur are fine, but Ground-type coverage is thin until TMs like Mud Shot and Rock Tomb arrive; Diglett carried this fight alone.
 - **2:07 DewfordTown_Gym**: Score 3 of 5. Badge 2 (Knuckle) came after a rough fight: Brawly's Fighting team hits hard and my all-Ground team has only neutral coverage against Fighting, so every trainer felt like a coin flip and I lost to Brawly once already at lower levels. Fun parts: Diglett and Sandshrew feel strong early, the Exp. Share spreads XP well, and the Rusturf Tunnel and Devon goods story beats are nice. What dragged: the long walk between Rustboro and Dewford with few Ground-type wild spots to level on. Confusing: nothing major, but it is not obvious which routes hold Ground Pokémon to catch. Monotype Ground feels thin in the mid-game: Fighting, Water and Grass enemies wreck the team, and only Mud Shot/Bulldoze/Rock Tomb carry it.
 - **2:49 MauvilleCity_Gym**: Third badge (Dynamo) with an all-Ground team at about level 25. Wattson's Electric team is an easy fight for Ground types, and the gym's door-trap puzzles are a fun touch. The early story (Rival fight, Stone's letter, Brawly) was longer than it needed to be, and the level curve before Brawly was tight. Overall a fun, readable run so far.
@@ -29,13 +29,15 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:34 PetalburgCity_WallysHouse**: Balance Badge from Norman (Petalburg), 5 badges. The Dad battle was a nice story beat and the Surf HM hand-off felt right. Norman's team (Delcatty, Loudred, Kecleon, Linoone, Slaking) is tough for ground types on a 25-turn grind, but it is fair with Dig and Body Slam. Petalburg's gym approach through the long corridor of trainers wears the team down, so a Pokémon Center before the leader is a must. Good pacing overall.
 - **6:19 FortreeCity_Gym**: 8/10. The Winona fight was a good test: her Flying types (Dodrio, Tropius, Pelipper, Swellow, Skarmory, Swablu) mostly shrug off a mono-Ground team, so I had to rotate in Rock moves (Rock Tomb, Rock Slide) and a Steel-typed Excadrill, and that felt like real strategy rather than a wall. The team felt powerful: Excadrill, Mudsdale, and the Dugtrio pair carried most of the run, and the Exp. Share spread levels evenly. What dragged a bit is that Ground-only coverage means a whole class of Flying bosses needs off-type TMs, and Rock Slide/Rock Tomb run out of PP fast (Rock Slide had 1 PP left by the end). Skarmory's Steel Wing also hit pure Ground Pokémon much harder than I expected.
 - **9:01 MossdeepCity_Gym**: 8/10. The Mind Badge fight was the most fun stretch so far: a real double battle where the Ground team had to read each Pokémon and swap attacks, and beating Tate & Liza felt earned. The team felt powerful and the bosses were strong (Lunatone and Solrock hit hard, Gardevoir and Grumpig are dangerous). What dragged was the Levitate immunities: Chimecho, Solrock and Lunatone shrug off every Ground move with only a small 'It doesn't affect' line, so a monotype Ground player can lose a long fight without knowing why. My first attempt was lost because the switch numbering did not match the state list, which made it hard to bring in the right Pokémon.
+- **10:30 SootopolisCity_Gym_1F**: 8/10 Badge 8 (Juan, Sootopolis) went smoothly with an all-Ground team; Juan's Water/Rock team was an easy Earthquake showcase. The Sky Pillar Landorus encounter felt anticlimactic: a Master Ball throw triggered a cutscene and it flew off, so the legendary was never catchable that way. The story around Maxie, Archie and Wallace in Sootopolis is a good payoff. The Victory Road gate (3 legends plus 4 gym rematches) is a clear, fair-feeling hurdle, though a bit of a grind.
 
-### ground-average-1-all54 (6 badges, playing)
+### ground-average-1-all54 (7 badges, playing)
 - **0:38 RustboroCity_Gym**: Score 3. Ground monotype is a fun concept, and the early routes gave lots of Ground-friendly fights. But with one Hippopotas it's a grind: Roxanne's Lileep healed itself with Absorb and confused my Pokémon with Water Pulse's self-hit, so I had to spend potions to win. Need more Ground catches earlier to make the team feel real.
 - **2:31 DewfordTown_PokemonCenter_1F**: Badge 2 (Knuckle) came after a rough Brawly fight: the gym's Makuhita used Bulk Up and Force Palm and took out a fresh Diglett in two turns, so Ground types feel weak against pure Fighting foes. The Dewford gym-to-Pokémon Center loop is quick, and the Gym Leader's dialogue is fun. The grind on Route 104 for Ground catches took a long time but gave the team a real shape.
 - **3:11 MauvilleCity_Gym**: Score 4 of 5. Fun: Ground is a real identity here, Sandslash and Dugtrio carry the fights, and Wattson's rigged doors and Wally's story beat were charming. Dragged: the Route 104 grass and the Brawly retry were slow with a fragile Diglett line, and Mauville's gym-trainer gauntlet drains a party that has to walk back to the Center. Confusing: nothing major, though I had to check whether Wally's challenge was optional. Team: Ground is strong vs Electric, Rock and Steel, and the Diglett line evolving into Dugtrio at L25 felt like a reward; Hippopotas is my bulk, and the team needs more Ground-only options before Route 110 to avoid Water and Flying coverage gaps.
 - **5:17 PetalburgCity_WallysHouse**: 8/10. Ground-only runs are fun: Dugtrio and Sandslash hit hard and Earth Power/Bulldoze carry most fights. The Petalburg Gym maze is long and its trainers stack up, so Dugtrio fainted twice before Norman and I had to walk back to heal. Norman's fight itself was a fair test. The "no way to Norman" message appeared before the gym's trainers were cleared, which was confusing.
 - **9:05 FortreeCity_Gym**: 8/10. The Winona rematch was the highlight: a Ground-only team hits a wall of Flying types, so the fight forced me to read the type chart, learn Rock Slide and Rock Tomb, and rebuild the team, which felt satisfying. The team felt powerful once it had Rock coverage; Sandslash and Dugtrio carried the fight. What dragged: Ground moves are dead against this whole gym, and the first loss came with no hint that the Gym is a type trap. The TM pocket and move-replace prompts are also a bit clunky.
+- **11:36 MossdeepCity_PokemonCenter_1F**: 8/10 so far with 7 badges: Mossdeep's Tate and Liza double battle was a hard wall until I realised Chimecho, Solrock and Lunatone have Levitate, so Ground moves do nothing; the game gives no hint of that before the fight. Once I had Rock, Water and Fire coverage it was winnable. Monotype Ground keeps the team coherent, but mid-game gym walls push you to teach off-type moves.
 
 ### ground-average-2-all54 (8 badges, playing)
 - **0:55 RustboroCity_Gym**: Score 4 of 5. Fun: the monotype idea works, and Sand Tomb and Ground-vs-Rock matchups made the Roxanne fight feel like a real puzzle; the Exp Share levelled the whole team quickly. Dragged: the first loss at L14 to Roxanne felt steep for a gym that has no clear hint about her Rock-type weakness beyond the Gym Leader's own speech. Confusing: the Rapid Spin learn prompt appeared mid-battle and the 'game is still busy' loop after the badge needed a few extra presses. Team/type: Ground is strong early (Sand Tomb hits hard, Sandile is a great lead) but Normal-type Scratch and Rollout are weak vs rock, so the team leans on one move.
@@ -49,12 +51,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (10)
 
-### ground-average-0-all54 (7 badges, playing)
+### ground-average-0-all54 (8 badges, playing)
 - **0:55 RustboroCity_Gym**: I have not yet opened the Pokédex entry screen in this session; I will check it on the next menu visit and file if it is unclear.
 - **2:07 DewfordTown_Gym**: QUESTS screen: the list shows "NEW" tags on every entry, and "Done 0" with "Open 5", but the page text for each quest is only shown when selected, so it is unclear which quest is the current goal. Make the current objective bold or pinned at the top, clear "NEW" tags once read, and show a short "Where to go" line. The overall look is clean and readable; the change is just clarity about the active step.
 - **6:19 FortreeCity_Gym**: PokéNav map screen: I haven't opened it in this session yet, so I'm filing this as a placeholder to check the map view next time I open it. No concrete problem seen yet.
 
-### ground-average-1-all54 (6 badges, playing)
+### ground-average-1-all54 (7 badges, playing)
 - **0:38 RustboroCity_Gym**: Haven't opened a shop list with a picture in this session beyond the Mart; the Mart list itself is clear. Nothing to fix there. Nothing else noticed yet.
 - **3:11 MauvilleCity_Gym**: Trainer card: the labels (NAME, MONEY, POKéDEX, TIME) and the badge slots are small and pale on the cream card, and the empty badge slots are numbered 4 to 8 in faint grey, so it is hard to read at a glance. It also has no line for Dex caught versus seen, so "6/1025" is unclear. Change: larger dark labels, a clear "Dex seen/caught" split, and the badges shown bold in colour with the empty ones as dim outlines.
 - **9:06 FortreeCity_Gym**: Pokémon summary screen (page 1, INFO): the background is very dark and the text is small, so the Lv, the type tag and the trainer memo are hard to read at a glance. The "Impish nature, met at Lv5" memo is in red on a dark panel and crowded at the bottom. Change: a lighter white card background with dark text and the type colour on the header, as the rest of the game's style, and bigger level and HP text.
@@ -65,17 +67,18 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:09 FortreeCity_Gym**: Pressing START on the gym screen did not open the menu when I checked; the gym interior picture just showed the leader and the POKéNAV message. The TM notice ("Aaa put away the TM92 in the TMs & HMs POCKET") is clear, but the move-replace prompt after a level-up is hard to use: the screen says to press A on the fifth line or B to keep the old four, which is easy to misread. Clearer would be a Yes/No prompt that names the move being forgotten.
 - **9:38 SootopolisCity_Gym_1F**: Not opened a Mart list this time; the Gym badge text box is long and runs on for several screens with no skip, so the TM and the league-requirement lines are hard to take in. A faster text speed or a skip-on-B for these key-item dialogues would make it clearer.
 
-## Lost, and asked for help (15)
+## Lost, and asked for help (17)
 
-### ground-average-0-all54 (7 badges, playing)
+### ground-average-0-all54 (8 badges, playing)
 - **1:00 Route116**: On Route 116 the road east and south to Verdanturf and Route 117 is closed to go/walk; the tool says it needs a field move I don't have, though I have Stone Badge. Which obstacle blocks it and how do I get past (Cut tree?) - Team Aqua thief went east.
 - **2:24 SlateportCity_SternsShipyard_1F**: Captain Stern went off somewhere after Dock asked me to deliver Devon Goods; I don't know where he is in Slateport.
 - **7:27 MtChimney**: Quest says TEAM MAGMA hides on JAGGED PASS below MT. CHIMNEY and to go there, but I have already been in the Magma Hideout and Jagged Pass and Mt Chimney have no story event so far; where is the Magma leader / how do I reach the sea to Mossdeep?
 - **8:11 LilycoveCity**: Team Aqua grunt at Lilycove cove (73,15) says 'There! WAILMER! Leap out of the water now!' but no battle starts when I talk or walk into him; Next says surf to Team Aqua's cave in the cove, but the path to Mossdeep is blocked by the grunt's Wailmer.
 - **9:26 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern (reached by Dive on Route 128) there is only a small watery room with a submarine marked SUBMARINE EXPLORER 1 and four 'rival brendan' sprites; talking to the sub gives only flavour text and the quest log still says to Dive to reach the Seafloor Cavern. Where does the story go next?
 - **9:48 CaveOfOrigin_B1F**: Wallace asks where LANDORUS is now (choice: Cave of Origin, Mt. Pyre, Sky Pillar). Which place is it, and what is the next step after the trial?
+- **10:32 EverGrandeCity**: Victory Road gate requires facing 3 Hoenn legendary Pokémon (0 of 3 so far) and rematching 4 gym leaders; unclear where the legendaries are found and which count (Landorus flew off at Sky Pillar without a catch, Groudon/Kyogre/Rayquaza are story).
 
-### ground-average-1-all54 (6 badges, playing)
+### ground-average-1-all54 (7 badges, playing)
 - **1:25 Route104_MrBrineysHouse**: Route to Dewford Town (Brawly's gym) from Route 104 at Hoenn-monotype start; the road needs Surf but Mr. Briney's boat isn't offering a ride yet.
 - **2:44 SlateportCity_SternsShipyard_2F**: Devon goods must go to CAPT. STERN, the Dock says he went off somewhere in Slateport, but he is not in the shipyard 1F or 2F; where is he?
 - **3:18 MauvilleCity_PokemonCenter_1F**: Team Magma grunts block Route 112 cable car at (26,30); the game says come back after Team Magma at Meteor Falls. How do I get past to Lavaridge / Fortree without a story event?
@@ -87,4 +90,5 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:34 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern (reached by diving on Route 128), there is only a small water pool with four rival-looking sprites on a submarine (SUBMARINE EXPLORER 1 hull) and no exit or trainer; where does the story go next (Team Aqua / Kyogre)?
 - **9:00 RusturfTunnel**: Next line says MUDSDALE is waiting in RusturfTunnel and the Sky Pillar needs three trials, but I see no Mudsdale in Rusturf Tunnel; what do I do next?
 - **9:39 SootopolisCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokémon faced first (Legends faced 0 of 3), and the quest log's LEGENDS entry doesn't say where they are; I can't tell which legendaries count or where they are.
+- **9:56 Route118**: Victory Road needs 3 legendary Pokémon faced (1 of 3 done) and 4 gym leaders rematched (0 of 4). Where do the other legendaries and the gym leader rematches happen, and which should I do first from Route 118?
 

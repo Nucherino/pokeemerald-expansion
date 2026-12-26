@@ -13,8 +13,14 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 3 | 1.0 | -3.3 | 10.7 |
 | NORMAN | 3 | 3 | 1.0 | -0.3 | 0.0 |
 | WINONA | 3 | 1 | 1.7 | 0.3 | 13.3 |
-| TATE_AND_LIZA | 3 | 1 | 2.0 | 3.5 | 9.0 |
-| JUAN | 1 | 0 | 2.0 | 1.0 | 9.0 |
+| TATE_AND_LIZA | 3 | 1 | 2.7 | 3.0 | 9.7 |
+| JUAN | 2 | 1 | 1.5 | 1.0 | 10.0 |
+| WATTSON rematch | 1 | 1 | 1.0 | 5.0 | 6.0 |
+| FLANNERY rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
+| ROXANNE rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
+| BRAWLY rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
+| NORMAN rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
+| WINONA rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
 
 ## ground-average-0-all54
 
@@ -48,6 +54,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 3: won** (+4 above; before: 0 wild, 0 trainers, 2 min)
   - MUDSDALE:53 DUGTRIO:50 EXCADRILL:49 SANDSLASH:50 SANDACONDA:47 DUGTRIO:49
   - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: won** (+1 above; before: 11 wild, 29 trainers, 85 min)
+  - DUGTRIO:55 DUGTRIO:55 EXCADRILL:54 SANDSLASH:55 SANDACONDA:52 MUDSDALE:58
+  - against CORSOLA:49 CLAMPERL:47 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
 
 ## ground-average-1-all54
 
@@ -80,6 +89,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 - **TATE_AND_LIZA, try 2: lost** (+2 above; before: 0 wild, 0 trainers, 4 min)
   - DUGTRIO:50 SANDSLASH:50 HIPPOWDON:48 MAROWAK:50 DUGTRIO:51 DIGGERSBY:47
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **TATE_AND_LIZA, try 3: lost** (+2 above; before: 0 wild, 0 trainers, 2 min)
+  - DUGTRIO:50 SANDSLASH:50 HIPPOWDON:48 MAROWAK:50 DUGTRIO:51 DIGGERSBY:47
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **TATE_AND_LIZA, try 4: won** (+2 above; before: 0 wild, 0 trainers, 4 min)
+  - DUGTRIO:50 SANDSLASH:50 HIPPOWDON:48 MAROWAK:50 DUGTRIO:51 DIGGERSBY:48
   - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 
 ## ground-average-2-all54
@@ -123,3 +138,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 2: won** (+1 above; before: 0 wild, 0 trainers, 5 min)
   - SANDSLASH:58 DUGTRIO:54 MAROWAK:54 SANDSLASH:57 GOLEM:56 KROOKODILE:56
   - against CORSOLA:49 CLAMPERL:47 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **WATTSON rematch, try 1: won** (+5 above; before: 6 wild, 12 trainers, 46 min)
+  - SANDSLASH:63 DUGTRIO:60 GOLEM:61 KROOKODILE:62 GROUDON:54 ZYGARDE_50:55
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 2 min)
+  - ZYGARDE_50:55 DUGTRIO:60 GOLEM:62 KROOKODILE:63 GROUDON:55 SANDSLASH:64
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **ROXANNE rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 2 min)
+  - DUGTRIO:61 ZYGARDE_50:55 GOLEM:63 KROOKODILE:63 GROUDON:55 SANDSLASH:64
+  - against CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+6 above; before: 0 wild, 5 trainers, 7 min)
+  - GROUDON:56 ZYGARDE_50:56 GOLEM:63 KROOKODILE:64 DUGTRIO:61 SANDSLASH:64
+  - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **NORMAN rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - KROOKODILE:64 ZYGARDE_50:56 GOLEM:64 GROUDON:56 DUGTRIO:61 SANDSLASH:65
+  - against DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **WINONA rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 6 min)
+  - KROOKODILE:66 ZYGARDE_50:57 GOLEM:64 GROUDON:57 DUGTRIO:62 SANDSLASH:66
+  - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58

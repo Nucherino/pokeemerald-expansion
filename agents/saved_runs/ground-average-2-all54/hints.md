@@ -2,3 +2,5 @@
 - [1:50, 2 badges, SlateportCity_SternsShipyard_1F] Devon Goods for Captain Stern: Dock says Stern went off somewhere in Slateport; where is he now?
 - [8:34, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern (reached by diving on Route 128), there is only a small water pool with four rival-looking sprites on a submarine (SUBMARINE EXPLORER 1 hull) and no exit or trainer; where does the story go next (Team Aqua / Kyogre)?
 - [9:00, 7 badges, RusturfTunnel] Next line says MUDSDALE is waiting in RusturfTunnel and the Sky Pillar needs three trials, but I see no Mudsdale in Rusturf Tunnel; what do I do next?
+- [9:39, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokémon faced first (Legends faced 0 of 3), and the quest log's LEGENDS entry doesn't say where they are; I can't tell which legendaries count or where they are.
+- [9:56, 8 badges, Route118] Victory Road needs 3 legendary Pokémon faced (1 of 3 done) and 4 gym leaders rematched (0 of 4). Where do the other legendaries and the gym leader rematches happen, and which should I do first from Route 118?
