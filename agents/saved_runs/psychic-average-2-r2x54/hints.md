@@ -1,1 +1,2 @@
 - [1:39, 2 badges, SlateportCity_OceanicMuseum_1F] Dock asked me to take Devon Goods to Captain Stern, who he said was at the Oceanic Museum, but Stern is not on the museum floors I checked (1F and 2F); I need to find where Stern is.
+- [7:45, 7 badges, SeafloorCavern_Entrance] In SeafloorCavern (after diving on Route 128), I cannot find where Team Aqua's leader Archie or the next step is; the cavern rooms have boulders and water currents and I can't tell which way leads on.
