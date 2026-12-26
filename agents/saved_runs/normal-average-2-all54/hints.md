@@ -1,3 +1,4 @@
 - [1:50, 2 badges, SlateportCity] DOCK says CAPT. STERN went off somewhere to do work, but Stern is not in Stern's Shipyard or on the Slateport map I can see. Where is Captain Stern?
 - [7:54, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern a submarine (four 'rival brendan' sprites at the top, labelled SUBMARINE EXPLORER 1) fills the only way north; it cannot be passed and the quest log says to Dive on Route 128 to reach the Seafloor Cavern, though I am already inside.
 - [9:21, 8 badges, EverGrandeCity] Victory Road is closed: the League wants three Hoenn legendary Pokémon faced and four Gym Leaders rematched. Where are the legendaries (the 'LEGENDS' entry) and how do I find them?
+- [10:10, 8 badges, Route118] Terra Cave (TerraCave_End) on Route 119 is blocked: going round in a loop. Which person or event opens the way to the second storm legend?

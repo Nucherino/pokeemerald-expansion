@@ -1,10 +1,10 @@
-# Agent reports, Dec 26 00:40
+# Agent reports, Dec 26 00:55
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (2)
 
-### normal-average-0-all54 (7 badges, playing)
+### normal-average-0-all54 (8 badges, playing)
 - **2:25 Route110**: Pokédex entry for SKWOVET (caught on Route 110) reads 'Found throughout the Galar region... cheeks empty of berries' — a Galar-region description in a Hoenn game, possibly the wrong text pasted in. Only the text looked wrong; the catch and the Normal type were fine.
 
 ### normal-average-2-all54 (8 badges, playing)
@@ -17,9 +17,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (19)
+## Reviews (20)
 
-### normal-average-0-all54 (7 badges, playing)
+### normal-average-0-all54 (8 badges, playing)
 - **1:12 RustboroCity_Gym**: Score 4. Fun: Roxanne's gym fight was a satisfying turn-around after losing to Tommy and Marc three times; Double Kick (Fighting) carried the Rock gym and the Exp Share spread XP well. Dragged: losing repeatedly to the Rustboro double battles with no clear hint that all-Normal is weak to Rock, and a long walk-and-train loop to reach level 17. Confusing: nothing major, but the gym's double battle order ("foe 1"/"foe 2" targeting) is not obvious. Team/type: Normal is neutral to most things but a mono-Normal team has no super-effective hits, so it depends on a few learned moves (Double Kick, Rock Tomb) and on leveling; Munchlax and Wooloo carried, Taillow is a useful Flying-type backup.
 - **1:59 DewfordTown_Gym**: Score 4 of 5. Brawly was a real fight: the all-Normal team (Taillow, the Flying one, carried it) felt good once a Flying move and a few levels were in place. Grinding was slow and tedious: Route 107 and Route 106 have no grass, Route 104 wild battles stop after each one at low HP, and each heal trip took a long walk. The Fighting gym's Makuhita with Fake Out and Force Palm made a monotype Normal team feel very underpowered before Taillow evolved. Fun to see Swellow get Aerial Ace.
 - **2:47 MauvilleCity_Gym**: Badge 3 (Dynamo, Wattson) in Mauville. The Normal-only restriction makes the Gym fights feel fresh: Normal types are plain against Electric, but the Fighting-type trainers and May's Lucario are real threats, and I had to rethink the team after losing to May three times. Route 110 grass gave a good mix of Normal catches (Litleo, Skwovet, Minccino). The walk-ins to the Mauville gym trainers hit fast and the door traps are a nice touch. Pacing felt fair overall, but the May fights with Machop/Makuhita/Lucario were the tough wall.
@@ -27,6 +27,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:31 PetalburgCity_WallysHouse**: 8/10 Norman's gym is a long maze of trainers, and Norman's story talk before the fight is a warm moment (Dad as leader, the Normal-only stubbornness line). The gym itself tires the team a lot, so you have to walk out and heal mid-gym, which takes time but is fair. Getting Facade, Surf and the Balance Badge here felt like a good payoff for the single-type challenge. Normal monotype works, though a few team members (Greedent, Dubwool) lean on a lot of TMs.
 - **6:12 FortreeCity_Gym**: 8/10. The stretch from Lavaridge through Petalburg to Fortree was fun: Flannery, Norman and Winona each brought a different feel, and the Gym trainers before Winona made the fight feel earned. Winona's team (Dodrio, Swellow, Tropius, Pelipper, Skarmory, Swablu) hit hard, and I had to rotate my Pokémon, so the battle asked for real choices. The team felt powerful against bosses; Thunderbolt on Snorlax and Flamethrower on Pyroar carried a lot of fights. What dragged a little was the long walk back to a Pokémon Center between Gym fights, and Lopunny's HP looked lower than I expected right after a heal.
 - **8:10 MossdeepCity_Gym**: 8/10. The Mossdeep Tate & Liza double battle was the highlight: a Psychic/Rock team that a Normal-only squad can beat once you read the types, and teaching Snorlax Brick Break (TM23) to hit Lunatone and Solrock was satisfying. The auto-played first try lost badly because it ignored that Psychic and Rock threats need Fighting or Ground coverage, so manual play mattered. Team felt powerful: Pyroar, Lopunny, Swellow and Snorlax all had distinct roles. The grind to level 48-50 was a bit long, and the loss penalty (about 4000 yen) hurt less than the lost tempo. Solrock's Sunny Day turned on my Fire moves but not Hyper Voice, which was a fair twist.
+- **10:11 SootopolisCity_Gym_1F**: 8/10. Badge 8 came after a long grind against Juan: the Gym is strong but fair once you have a team of 55-59 Pokémon and Ground coverage for the Walrein and Kingdra pair. Wallace's Waterfall HM and Juan's TM95 Hydro Pump were rewards that felt earned. What dragged was the repeated retries: four losses at the same Gym with the same lineup meant a lot of walking to the Center and back. The team felt strong enough for the story bosses, but a monotype Normal team has few answers to Water and Ice, so Earthquake and Brave Bird coverage carried the fight.
 
 ### normal-average-1-all54 (8 badges, playing)
 - **0:48 RustboroCity_Gym**: Roxanne was a fair first gym for an all-Normal team: a double-battle warm-up with Tommy and Marc first, then a short fight. The early Route 104 wild Pokémon (Buneary, Wooloo) were fun to catch as Normal types. Norman refusing a Lv13 challenge with a "come back stronger" line felt like a sudden gate with no hint of the level needed.
@@ -46,7 +47,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (4)
 
-### normal-average-0-all54 (7 badges, playing)
+### normal-average-0-all54 (8 badges, playing)
 - **1:12 RustboroCity_Gym**: The battle target prompt in double battles ("fight 1 foe 1" style choices) is hard to read from the screen alone: the foe panel doesn't show which foe is which slot, so when one foe faints the remaining one's number changes and my attacks went to the wrong target for a turn. Suggest the battle menu show the target name ("Attack which foe? DWEBBLE / GEODUDE") when a double battle attack is chosen.
 - **1:59 DewfordTown_Gym**: Start menu: the list is clear, but the menu is cramped in the top-right corner and the QUESTS hint at top-left is small and easy to miss. Consider a labelled header or bigger text for the current screen name. Otherwise fine.
 - **2:47 MauvilleCity_Gym**: The Pokédex text for Galar-region species (Skwovet) is shown in a Hoenn game; hard to tell from the screen whether the species is meant to exist. Also the move-learn prompt ('keys A on the move... or B keeps the old four') is hard to follow; a plain Yes/No to forget a move would be clearer.
@@ -54,9 +55,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### normal-average-2-all54 (8 badges, playing)
 - **7:38 MossdeepCity_PokemonCenter_1F**: PokéNav Hoenn Map (full view): the map is clear, but the towns are only dots and red markers with no names until you move the cursor onto one, so you have to hunt for where you are and where the next gym is. The one change I'd make is to label the towns on the map, or show the current town and the next gym by name at a fixed spot. The bottom bar (ZOOM / CANCEL) is also tiny and hard to read.
 
-## Lost, and asked for help (19)
+## Lost, and asked for help (22)
 
-### normal-average-0-all54 (7 badges, playing)
+### normal-average-0-all54 (8 badges, playing)
 - **0:07 Route103**: On Route 103 the rival (Prof. Birch's child, a boy) is there but when I talk to him he only says "My POKéMON is staggeringly tired… I should have brought a POTION…" and never starts a battle; he keeps walking around. How do I trigger the rival battle?
 - **1:14 Route104_MrBrineysHouse**: After Roxanne's Stone Badge, the state says the next step is Brawly in Dewford Town, but the road to Dewford is closed (no Surf, Mr. Briney's boat not offering a ride). I could not find Mr. Briney to talk to about the boat.
 - **2:05 SlateportCity_SternsShipyard_2F**: Devon Goods delivery: Dock says Captain Stern went off somewhere in Slateport; I cannot find where Stern is in Slateport City or the shipyard 2F.
@@ -64,6 +65,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:52 LilycoveCity**: Team Aqua's WAILMER blocks the water route to Mossdeep at Lilycove (76,12); the notes say come back after Team Aqua's hideout, but I don't know where the Aqua hideout is or how to reach it.
 - **6:59 SlateportCity**: Slateport Harbor: walking left from the harbor door toward the submarine does not start Team Aqua's scene, and Captain Stern is not at his post with a crowd. What triggers the Team Aqua scene or the crowd, and what is the next step?
 - **8:39 SootopolisCity**: Sootopolis City Gym door is closed ("The door is closed.") after I cleared Team Aqua at Seafloor Cavern; what do I need to do to reopen it?
+- **10:23 CaveOfOrigin_B1F**: Cave of Origin in Sootopolis: where is Groudon, and how do I get past B1F to reach it (no B2F exit found, no Strength or Surf route shown)?
+- **10:32 Route111**: Desert Ruins door at Route 111 (29,87) is blocked by a big rock; the go tool says it is going round in a loop. Where do I find the three legendary Pokemon and how do I open this?
 
 ### normal-average-1-all54 (8 badges, playing)
 - **1:29 SlateportCity_SternsShipyard_2F**: Dock asks me to find Captain Stern to deliver Devon Goods, but Stern is not in Stern's Shipyard 1F or 2F. Where is he?
@@ -80,4 +83,5 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:50 SlateportCity**: DOCK says CAPT. STERN went off somewhere to do work, but Stern is not in Stern's Shipyard or on the Slateport map I can see. Where is Captain Stern?
 - **7:54 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern a submarine (four 'rival brendan' sprites at the top, labelled SUBMARINE EXPLORER 1) fills the only way north; it cannot be passed and the quest log says to Dive on Route 128 to reach the Seafloor Cavern, though I am already inside.
 - **9:21 EverGrandeCity**: Victory Road is closed: the League wants three Hoenn legendary Pokémon faced and four Gym Leaders rematched. Where are the legendaries (the 'LEGENDS' entry) and how do I find them?
+- **10:10 Route118**: Terra Cave (TerraCave_End) on Route 119 is blocked: going round in a loop. Which person or event opens the way to the second storm legend?
 

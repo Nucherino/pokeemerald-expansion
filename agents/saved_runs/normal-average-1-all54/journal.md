@@ -71,3 +71,23 @@
 - [9:32, 8 badges, CaveOfOrigin_B1F] [9:33, 8 badges, CaveOfOrigin_B1F] Legend 1/3 done: Meloetta Aria at (9,13) (KO'd by HJK, counted). Next: Route119 Weather Institute 2F, WeatherScientist -> storm -> TerraCave/MarineCave legendary (Latios/Latias or similar). Then 4 gym rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan) and Victory Road.
 - [9:43, 8 badges, Route119] (auto) Caught: MUNCHLAX:56. Party: DUBWOOL:56 MINCCINO:58 GREEDENT:52 STARAPTOR:56 STOUTLAND:59 LOPUNNY:60.
 - [9:59, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: TERAPAGOS_TERASTAL:55. Party: STOUTLAND:61 MINCCINO:60 GREEDENT:54 DUBWOOL:58 STARAPTOR:57 LOPUNNY:62.
+- [9:59, 8 badges, EverGrandeCity_PokemonCenter_1F] [take-over, 10:00, 8 badges, EverGrandeCity_PokemonCenter_1F] Took over the run. Victory Road needs 3 legends faced (1/3 so far; Terapagos wild encounter was lost) and 4 gym-leader rematches (0/4). Plan: heal, then Route 119 Weather Institute for next legend, then gym rematches.
+- [10:15, 8 badges, Route119] (auto) Caught: ZANGOOSE:58. Party: LOPUNNY:63 MINCCINO:60 GREEDENT:55 DUBWOOL:59 STARAPTOR:57 STOUTLAND:61.
+- [10:32, 8 badges, MarineCave_End] (auto) Caught: TERAPAGOS_TERASTAL:55. Party: LOPUNNY:63 MINCCINO:61 GREEDENT:55 DUBWOOL:59 STARAPTOR:58 STOUTLAND:61.
+- [10:32, 8 badges, MarineCave_End] [10:32, 8 badges, MarineCave_End] Legend 2/3: caught wild Terapagos (Master Ball) in MarineCave_End (9,26). Next: back to Route119_WeatherInstitute_2F WeatherScientist for the 3rd storm (land cave, TerraCave). Then 4 gym rematches.
+- [10:38, 8 badges, Route118] (auto) Caught: GREEDENT:60. Party: LOPUNNY:64 MINCCINO:61 GREEDENT:56 DUBWOOL:59 STARAPTOR:58 STOUTLAND:61.
+- [10:45, 8 badges, Route119_WeatherInstitute_2F] [10:45, 8 badges, Route118] Took over run (Haiku). Legends 2/3 done. Heading to Route119 Weather Institute 2F for 3rd storm, then 4 gym rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan).
+- [10:50, 8 badges, MauvilleCity_PokemonCenter_1F] [10:52, 8 badges, Mauville] Legends 3/3 DONE (Terra Cave: Maxie boss challenge then wild SLAKING at (17,22) TerraCave_End fainted before catch). Now healed. Next: 4 gym rematches: Wattson (Mauville), Roxanne, Flannery, Norman.
+- [10:50, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: LOPUNNY:65 MINCCINO:63 GREEDENT:58 STOUTLAND:62 STARAPTOR:60 DUBWOOL:61. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:53, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:55, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: STOUTLAND:63 MINCCINO:64 GREEDENT:58 LOPUNNY:65 STARAPTOR:61 DUBWOOL:61. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:58, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [11:02, 8 badges, LavaridgeTown_PokemonCenter_1F] [11:01, 8 badges, LavaridgeTown_PokemonCenter_1F] Took over run (Haiku). Legends 3/3 done. Gym rematches: Wattson and Roxanne won. Next: Flannery (Lavaridge Gym), then Norman, Brawly, Winona, Tate&Liza, Juan.
+- [11:02, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: DUBWOOL:62 MINCCINO:64 GREEDENT:59 LOPUNNY:66 STARAPTOR:62 STOUTLAND:63. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [11:06, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:06, 8 badges, LavaridgeTown_Gym_1F] [11:10, 8 badges, LavaridgeTown_Gym] Won rematch vs FLANNERY (Dubwool soloed-ish, 15 turns). Rematches 3/4 done (Wattson, Roxanne, Flannery). Next: NORMAN in Petalburg.
+- [11:10, 8 badges, PetalburgCity_Gym] [11:14, 8 badges, PetalburgCity] Flannery rematch won. Oldale/Petalburg centers healed. Party HP-at-0 glitch seen after Route102 wild fight (state showed Dubwool/Lopunny/Staraptor/Stoutland 0 HP, Greedent+Minccino fine) -- healed fine at Oldale center.
+- [11:10, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: DUBWOOL:62 MINCCINO:65 GREEDENT:60 LOPUNNY:66 STARAPTOR:62 STOUTLAND:64. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [11:12, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [11:13, 8 badges, PetalburgCity_PokemonCenter_1F] [11:16, 8 badges, PetalburgCity_Gym] All 4 gym rematches DONE (Wattson, Roxanne, Flannery, Norman) + 3 legends. Next: Victory Road (Ever Grande City) -> Pokemon League. Stock up revives at league mart.
+- [11:25, 8 badges, MossdeepCity_Mart] [11:25, 8 badges] Bought 8 Revive, 10 Ultra Ball, 8 Hyper Potion at Mossdeep Mart. Victory Road open now. Heading to Pokemon League (Ever Grande).
