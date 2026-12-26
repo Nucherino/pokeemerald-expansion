@@ -14,11 +14,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 1 | 1.7 | 1.7 | 14.3 |
 | WINONA | 3 | 1 | 1.7 | 0.0 | 9.3 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 0.7 | 12.3 |
-| JUAN | 2 | 2 | 1.0 | 3.0 | 16.5 |
+| JUAN | 3 | 2 | 1.0 | 3.0 | 16.5 |
 | JUAN rematch | 1 | 1 | 1.0 | 0.0 | 0.0 |
-| WATTSON rematch | 1 | 1 | 1.0 | 5.0 | 2.0 |
-| FLANNERY rematch | 1 | 1 | 1.0 | 5.0 | 1.0 |
+| WATTSON rematch | 2 | 2 | 1.0 | 5.0 | 7.0 |
+| FLANNERY rematch | 2 | 1 | 1.0 | 5.0 | 1.0 |
 | ROXANNE rematch | 1 | 0 | - | - | - |
+| BRAWLY rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
 
 ## dark-average-0-all54
 
@@ -58,6 +59,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN rematch, try 1: won** (+0 above; before: 0 wild, 1 trainers, 4 min)
   - MIGHTYENA:56 LIEPARD:57 THIEVUL:58 OBSTAGOON:55 HOUNDOOM:53 MIGHTYENA:57
   - against CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **WATTSON rematch, try 1: won** (+5 above; before: 12 wild, 7 trainers, 51 min)
+  - HOUNDOOM:57 LIEPARD:61 MIGHTYENA:59 OBSTAGOON:59 THIEVUL:63 MIGHTYENA:60
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: lost** (+5 above; before: 0 wild, 0 trainers, 2 min)
+  - MIGHTYENA:61 LIEPARD:62 MIGHTYENA:60 OBSTAGOON:60 THIEVUL:63 HOUNDOOM:57
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
 
 ## dark-average-1-all54
 
@@ -88,6 +95,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+2 above; before: 13 wild, 41 trainers, 147 min)
   - LIEPARD:52 ZOROARK:51 MIGHTYENA:50 THIEVUL:52 THIEVUL:54 SHARPEDO:49
   - against CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: lost** (+3 above; before: 9 wild, 28 trainers, 86 min)
+  - GRENINJA:55 ZOROARK:56 SHARPEDO:52 THIEVUL:59 THIEVUL:56 LIEPARD:57
+  - against CRAWDAUNT:55 LUDICOLO:55 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **JUAN, try 2: lost** (+3 above; before: 0 wild, 0 trainers, 3 min)
+  - GRENINJA:55 ZOROARK:56 SHARPEDO:53 THIEVUL:59 THIEVUL:57 LIEPARD:57
+  - against CRAWDAUNT:55 LUDICOLO:55 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **JUAN, try 3: lost** (+4 above; before: 1 wild, 0 trainers, 5 min)
+  - ZOROARK:56 LIEPARD:58 SHARPEDO:54 THIEVUL:60 THIEVUL:58 GRENINJA:56
+  - against CRAWDAUNT:55 LUDICOLO:55 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
 
 ## dark-average-2-all54
 
@@ -132,4 +148,13 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
 - **ROXANNE rematch, try 2: lost** (+6 above; before: 0 wild, 0 trainers, 5 min)
   - SCRAFTY:59 SABLEYE:58 ZOROARK:53 LIEPARD:62 THIEVUL:64 OBSTAGOON:58
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **ROXANNE rematch, try 3: lost** (+6 above; before: 2 wild, 0 trainers, 3 min)
+  - SCRAFTY:59 SABLEYE:58 ZOROARK:53 LIEPARD:62 THIEVUL:64 OBSTAGOON:58
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+7 above; before: 0 wild, 6 trainers, 7 min)
+  - OBSTAGOON:59 SABLEYE:59 ZOROARK:54 LIEPARD:62 THIEVUL:65 SCRAFTY:60
+  - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **ROXANNE rematch, try 4: lost** (+8 above; before: 10 wild, 1 trainers, 15 min)
+  - SCRAFTY:61 SABLEYE:60 ZOROARK:55 LIEPARD:63 THIEVUL:66 OBSTAGOON:60
   - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58

@@ -86,3 +86,5 @@
 - [10:02, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: MIGHTYENA:56 LIEPARD:57 THIEVUL:58 OBSTAGOON:55 HOUNDOOM:53 MIGHTYENA:57. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
 - [10:07, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
 - [10:07, 8 badges, SootopolisCity_Gym_1F] [10:05, 8 badges] Victory Road gate: 3 legends (Cave of Origin 9,13 on B1F; others via Route119 Weather Institute 2F WeatherScientist storm caves) + 4 Gym rematches (Juan done 1/4; remaining Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza). Heal before each.
+- [10:41, 8 badges, Route118] (auto) Caught: MURKROW:58. Party: HOUNDOOM:55 LIEPARD:60 MIGHTYENA:59 OBSTAGOON:58 THIEVUL:62 MIGHTYENA:60.
+- [10:57, 8 badges, Route119] (auto) Caught: SNEASEL:59. Party: HOUNDOOM:57 LIEPARD:61 MIGHTYENA:59 OBSTAGOON:59 THIEVUL:63 MIGHTYENA:60.

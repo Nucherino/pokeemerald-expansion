@@ -1,13 +1,14 @@
-# Agent reports, Dec 26 00:55
+# Agent reports, Dec 26 01:10
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (1)
+## Bugs (2)
 
 ### dark-average-2-all54 (8 badges, playing)
 - **5:15 Route120**: catch: for a wild Dark-type Absol at 40% HP it threw all remaining Balls (Great, Premier, 2 Poke) across successive calls, each reported as 'Balls: 1 thrown, left none', and missed every one, so 4 Balls went with no capture. Missing the ball count (ball limit per call) makes it look like only one Ball was used. Please check that the throws and the Ball count are right.
+- **10:15 Route116**: After heal at Rustboro Pokemon Center (reply said Healed), then go to Route 116, state still showed ZOROARK 0/147 HP; the heal may not have covered the party (Zoroark fainted during a train run just before). Untested cause; the Center reply and the party HP disagreed.
 
-## Issues (11)
+## Issues (12)
 
 ### dark-average-0-all54 (8 badges, playing)
 - **0:24 RustboroCity_PokemonCenter_1F**: Rustboro Gym: the trainer JOSH (Geodude L11) at the gym entrance beat a team of Houndour L11, Purrloin L9, Poochyena L9 in 8 turns. Rock-type gym trainers hit hard against an all-DARK team with mostly Normal moves; a DARK-type run may need extra levels or moves before Roxanne. Not a bug, just a steep early wall.
@@ -15,6 +16,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:15 PetalburgCity_PokemonCenter_1F**: Norman's gym (Petalburg, 5th badge) for an all-Dark team: every Dark move and Fire move we have is neutral against his Normal team (Spinda, Vigoroth, Kecleon, Linoone, Slaking L34), so there is no type answer; the fight ran 31 turns and we lost. Nothing on the way (Route 104/Petalburg) hints that a Fighting-type or power boost is needed, and the Dark-only rule leaves few answers, so the gym reads as a level wall. Maybe note it or give a Fighting TM.
 - **5:20 DewfordTown_PokemonCenter_1F**: Rival May's Route 119 team (Grapploct L27, Hariyama L27, Machop L27, Lucario L29) beat our L37-38 Dark team in 14 turns: Dark types take double damage from Fighting and our only Dark-resisting options are scarce in a Dark monotype. After the loss the game returned us to Dewford Town's Pokemon Center, far from the fight, instead of the nearest centre.
 - **9:58 SootopolisCity_Gym_1F**: Maxie in Sootopolis City: talking to him repeats the same line ("So there was a POKéMON that even GROUDON and KYOGRE would heed…") with no new text or prompt to continue, so it is unclear whether his scene is finished or stuck. Archie's scene then continued normally into Wallace's gift.
+- **11:09 MauvilleCity_PokemonCenter_1F**: Flannery's rematch (Lavaridge, Gym leader, L56 team: Rapidash, Camerupt, Arcanine, Magcargo, Turtonator, Torkoal) is nearly impossible for a Dark-only team: Dark hits all these fire types neutrally, Fairy/Dark types resist and no Dark move is super effective. Auto lost in 19 turns at party L57-63. Hard to counter without Ground/Water/Rock coverage, and the rematch is required for Victory Road.
 
 ### dark-average-1-all54 (7 badges, playing)
 - **0:34 RustboroCity_PokemonCenter_1F**: Walking toward Roxanne's gym, trainer TOMMY (Geodude L10, Dwebble L10) beat my Zorua L13, Purrloin L10, Nickit L8 in 9 turns, and I paid ¥104 as a loss. The party is weak to Rock and has only Normal attacks that do little; the path to the first gym seems tougher than the early levels suggest.
@@ -68,7 +70,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **0:40 RusturfTunnel**: Battle screen with FIGHT open: layout is clear and readable, the HP bars and names are easy to follow. One improvement: the foe's types and the move PP are only visible by opening the FIGHT sub-menu or the summary, so in a fight it is hard to tell at a glance which of my moves are empty (Low Kick showed PP 0 only after I used it). Showing the move type and PP in the move list, and the foe's type icons on its bar, would make it more modern and quicker to read.
 - **7:20 MossdeepCity_PokemonCenter_1F**: PokéNav > HOENN MAP (full view): the map is hard to read. Icons for towns, the player's position and the visited/unvisited spots look alike, the name box covers the sea in the bottom right, and there is no legend or highlight for places you can Fly to. Change: a small legend (town, Pokémon Center, gym, unvisited) and a cursor that marks the current position clearly, plus a mark on the flyable towns.
 
-## Lost, and asked for help (23)
+## Lost, and asked for help (25)
 
 ### dark-average-0-all54 (8 badges, playing)
 - **2:07 SlateportCity_SternsShipyard_1F**: Capt. Stern went off somewhere after DOCK asked me to find him with Devon's goods; I don't know where he is in Slateport.
@@ -77,6 +79,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:47 Underwater_SeafloorCavern**: In Seafloor Cavern (Underwater_SeafloorCavern) after diving on Route 128, the room is a small pool with a 'SUBMARINE EXPLORER 1' submarine and no visible path onward; the quest says Team Aqua went under the sea. Where do we go next to find Archie / Team Aqua?
 - **9:26 Route108**: Abandoned Ship deck entrance on Route 108 (door at 29,6) will not open when walked onto; go says something blocks the way. Need to reach the Sharpedo trial in AbandonedShip_Deck.
 - **10:00 EverGrandeCity_PokemonCenter_1F**: Victory Road is closed until you face 3 Hoenn legendary Pokémon (Legends faced 0 of 3) and rematch 4 Gym Leaders; the state does not say where the legends are, and it is unclear which ones count and how to reach them.
+- **10:22 Underwater_Route126**: Where are the 2nd and 3rd legendary Pokémon for Victory Road (Weather Institute scientist talks about rain on Route 127, dive at dark water)? I explored Underwater Route 127, 128 and 126 near the dive spots and saw none yet.
+- **10:50 CaveOfOrigin_B1F**: Victory Road gate needs 3 legendary Pokémon faced; the note said Cave of Origin B1F at 9,13 holds one but nothing is there. Where are the Hoenn legends I must face, and what triggers them?
 
 ### dark-average-1-all54 (7 badges, playing)
 - **0:06 Route103**: Quest says meet Prof. Birch's child on Route 103 north of Oldale Town, but I walked Route 103 and only found trainers named boy, no child; where exactly is the rival?
