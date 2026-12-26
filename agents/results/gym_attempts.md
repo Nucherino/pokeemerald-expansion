@@ -21,13 +21,13 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN rematch | 2 | 2 | 1.0 | 11.5 | 0.5 |
 | BRAWLY rematch | 3 | 3 | 1.0 | 8.7 | 0.0 |
 | WINONA rematch | 2 | 2 | 1.0 | 13.0 | 0.0 |
-| TATE_AND_LIZA rematch | 2 | 1 | 1.0 | 14.0 | 3.0 |
+| TATE_AND_LIZA rematch | 2 | 1 | 1.5 | 13.5 | 10.0 |
 | JUAN rematch | 2 | 2 | 1.0 | 8.5 | 1.0 |
-| SIDNEY | 2 | 1 | 3.0 | 13.0 | 16.0 |
-| PHOEBE | 2 | 1 | 2.5 | 13.0 | 0.0 |
-| GLACIA | 2 | 2 | 1.5 | 7.0 | 0.0 |
-| DRAKE | 2 | 2 | 1.5 | 9.0 | 0.0 |
-| WALLACE | 2 | 1 | 1.5 | 7.5 | 0.0 |
+| SIDNEY | 3 | 2 | 3.0 | 13.7 | 12.7 |
+| PHOEBE | 3 | 1 | 2.7 | 13.7 | 0.0 |
+| GLACIA | 3 | 3 | 1.7 | 7.7 | 0.0 |
+| DRAKE | 3 | 3 | 1.7 | 9.7 | 0.0 |
+| WALLACE | 3 | 1 | 1.7 | 8.3 | 0.0 |
 
 ## psychic-average-0-r3x54
 
@@ -253,3 +253,42 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA rematch, try 1: won** (+13 above; before: 0 wild, 0 trainers, 3 min)
   - MIME_JR:63 GRUMPIG:71 HYPNO:63 BUTTERFREE:64 REUNICLUS:69 GOTHITELLE:62
   - against JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **TATE_AND_LIZA rematch, try 2: won** (+13 above; before: 2 wild, 0 trainers, 6 min)
+  - REUNICLUS:70 GRUMPIG:71 HYPNO:64 BUTTERFREE:64 GOTHITELLE:63 MIME_JR:63
+  - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **SIDNEY, try 1: won** (+12 above; before: 6 wild, 14 trainers, 36 min)
+  - REUNICLUS:74 GRUMPIG:75 GOTHITELLE:66 BUTTERFREE:69 MIME_JR:69 HYPNO:67
+  - against MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63
+- **PHOEBE, try 1: lost** (+12 above; before: 0 wild, 0 trainers, 0 min)
+  - REUNICLUS:74 GRUMPIG:76 GOTHITELLE:66 BUTTERFREE:70 MIME_JR:70 HYPNO:67
+  - against DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE:64
+- **SIDNEY, try 2: won** (+13 above; before: 0 wild, 0 trainers, 1 min)
+  - REUNICLUS:74 GRUMPIG:76 GOTHITELLE:66 BUTTERFREE:70 MIME_JR:70 HYPNO:67
+  - against MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63
+- **PHOEBE, try 2: won** (+13 above; before: 0 wild, 0 trainers, 3 min)
+  - REUNICLUS:74 GRUMPIG:77 GOTHITELLE:67 BUTTERFREE:71 MIME_JR:71 HYPNO:68
+  - against DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE_MEGA:64
+- **GLACIA, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - REUNICLUS:74 GRUMPIG:77 GOTHITELLE:67 BUTTERFREE:71 MIME_JR:71 HYPNO:68
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 1: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - REUNICLUS:75 GRUMPIG:77 GOTHITELLE:68 BUTTERFREE:71 MIME_JR:72 HYPNO:69
+  - against SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69
+- **WALLACE, try 1: lost** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - REUNICLUS:75 GRUMPIG:78 GOTHITELLE:68 BUTTERFREE:72 MIME_JR:73 HYPNO:69
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71
+- **SIDNEY, try 3: won** (+15 above; before: 0 wild, 0 trainers, 0 min)
+  - REUNICLUS:75 GRUMPIG:78 GOTHITELLE:69 BUTTERFREE:72 MIME_JR:73 HYPNO:69
+  - against MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63
+- **PHOEBE, try 3: won** (+15 above; before: 0 wild, 0 trainers, 0 min)
+  - REUNICLUS:75 GRUMPIG:79 GOTHITELLE:69 BUTTERFREE:73 MIME_JR:74 HYPNO:70
+  - against DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE:64
+- **GLACIA, try 2: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - REUNICLUS:76 GRUMPIG:79 GOTHITELLE:70 BUTTERFREE:73 MIME_JR:74 HYPNO:70
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 2: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - REUNICLUS:76 GRUMPIG:80 GOTHITELLE:70 BUTTERFREE:74 MIME_JR:75 HYPNO:70
+  - against SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69
+- **WALLACE, try 2: won** (+10 above; before: 0 wild, 0 trainers, 2 min)
+  - REUNICLUS:77 GRUMPIG:81 GOTHITELLE:71 BUTTERFREE:75 MIME_JR:76 HYPNO:71
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71

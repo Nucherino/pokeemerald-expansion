@@ -108,3 +108,52 @@
 - [11:39, 8 badges, RustboroCity_PokemonCenter_1F] [11:4x] Roxanne rematch WON after learning Energy Ball on Reuniclus (TM66) and Grumpig using Energy Ball. Leaders again 2 of 4. Auto play lost to Roxanne; manual Energy Ball + Max Potion mid-fight worked. Next: Wattson (Mauville), Flannery, Norman, Winona, Tate&Liza, Juan.
 - [12:21, 8 badges, RusturfTunnel] (auto) Caught: RALTS:19. Party: MIME_JR:62 GRUMPIG:68 HYPNO:62 BUTTERFREE:62 REUNICLUS:67 GOTHITELLE:61.
 - [12:47, 8 badges, NewMauville_Inside] (auto) Caught: MALAMAR:61. Party: MIME_JR:62 GRUMPIG:69 HYPNO:63 BUTTERFREE:62 REUNICLUS:67 GOTHITELLE:62.
+- [12:51, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: MIME_JR:62 GRUMPIG:69 HYPNO:63 BUTTERFREE:62 REUNICLUS:67 GOTHITELLE:62. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [12:54, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [12:54, 8 badges, MauvilleCity_Gym] [12:55] Wattson rematch WON (auto; lost Mime Jr, Hypno, Gothitelle along the way but won). Leaders again 3 of 4. Next: Flannery (Lavaridge), Norman, Winona, Tate&Liza, Juan.
+- [12:56, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: MIME_JR:62 GRUMPIG:69 HYPNO:63 BUTTERFREE:63 REUNICLUS:68 GOTHITELLE:62. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [12:59, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [13:02, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: MIME_JR:63 GRUMPIG:70 HYPNO:63 BUTTERFREE:63 REUNICLUS:68 GOTHITELLE:62. Theirs: DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [13:07, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [13:07, 8 badges, PetalburgCity_PokemonCenter_1F] [13:10] Flannery and Norman rematches WON (auto). Leaders again 5 of 8 counted by League (needs 4). Next: Winona (Fortree), Tate&Liza (Mossdeep), Juan (Sootopolis). Norman fight was tough: 5 of 6 fainted, 26 turns.
+- [13:10, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: MIME_JR:63 GRUMPIG:71 HYPNO:63 BUTTERFREE:64 REUNICLUS:69 GOTHITELLE:62. Theirs: JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [13:14, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [13:15, 8 badges, FortreeCity_PokemonCenter_1F] [13:20] Winona rematch WON (auto). Leaders vouch count 6. Next per state: Victory Road in Ever Grande City, then League. Team: Mime Jr L63, Grumpig L71, Hypno 63, Butterfree 64, Reuniclus 69, Gothitelle 62. Mime Jr/Hypno/Gothitelle faint often; use Potions/Revives.
+- [13:20, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 2. Party: REUNICLUS:70 GRUMPIG:71 HYPNO:64 BUTTERFREE:64 GOTHITELLE:63 MIME_JR:63. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [13:23, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [13:24, 8 badges, MossdeepCity_PokemonCenter_1F] [13:35] Tate&Liza rematch WON (auto, double battle; Reuniclus+Grumpig fainted but won). Vouch count 7. Next: Juan (Sootopolis) rematch optional, then Victory Road -> Ever Grande League.
+- [13:32, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [13:34, 8 badges, VictoryRoad_B1F] (auto) Caught: DELPHOX:61. Party: GOTHITELLE:65 GRUMPIG:72 HYPNO:66 BUTTERFREE:66 MIME_JR:66 REUNICLUS:71.
+- [13:59, 8 badges, EverGrandeCity_PokemonLeague_1F] [13:59, 8 badges, EverGrandeCity_PokemonLeague_1F] Healed at League nurse, bought 6 Revive, 4 Full Restore, 5 Ultra Ball. Next: Elite Four behind the door in this hall. Team: Reuniclus L74, Grumpig L75, Gothitelle L66, Butterfree L69, Mime Jr L69, Hypno L67.
+- [14:00, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: REUNICLUS:74 GRUMPIG:75 GOTHITELLE:66 BUTTERFREE:69 MIME_JR:69 HYPNO:67. Theirs: MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63.
+- [14:03, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [14:03, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: REUNICLUS:74 GRUMPIG:76 GOTHITELLE:66 BUTTERFREE:70 MIME_JR:70 HYPNO:67. Theirs: DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE:64.
+- [14:08, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to PHOEBE: DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE:64. Party: REUNICLUS:74 GRUMPIG:76 GOTHITELLE:66 BUTTERFREE:70 MIME_JR:70 HYPNO:67.
+- [14:09, 8 badges, EverGrandeCity_PokemonLeague_1F] [14:08] Lost to PHOEBE (Ghost team: Dusclops, Cofagrigus, Drifblim, Mismagius, Dusknoir, Banette) in 25 turns. Psychic is neutral vs Ghost, Dark immune. TM88 Phantom Force not learnable by any of our 6. Retrying Sidney->Phoebe, manual turns with Full Restore/Revive.
+- [14:09, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: REUNICLUS:74 GRUMPIG:76 GOTHITELLE:66 BUTTERFREE:70 MIME_JR:70 HYPNO:67. Theirs: MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63.
+- [14:13, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [14:14, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: REUNICLUS:74 GRUMPIG:76 GOTHITELLE:67 BUTTERFREE:70 MIME_JR:71 HYPNO:68. Theirs: DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE:64.
+- [14:17, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: REUNICLUS:74 GRUMPIG:77 GOTHITELLE:67 BUTTERFREE:71 MIME_JR:71 HYPNO:68. Theirs: DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE_MEGA:64.
+- [14:18, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [14:18, 8 badges, EverGrandeCity_PhoebesRoom] [14:20] Beat PHOEBE (Elite 2 of 4). Grumpig fell to Ghost Shadow Claw (Ghosts are SUPER effective on Psychic types). Hypno Psychic finished Banette. Next: Glacia, Drake, Champion.
+- [14:18, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: REUNICLUS:74 GRUMPIG:77 GOTHITELLE:67 BUTTERFREE:71 MIME_JR:71 HYPNO:68. Theirs: DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [14:23, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [14:23, 8 badges, EverGrandeCity_GlaciasRoom] [14:25] Beat GLACIA (Elite 3 of 4) with auto, healed in-room. Next: DRAKE then CHAMPION.
+- [14:23, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: REUNICLUS:75 GRUMPIG:77 GOTHITELLE:68 BUTTERFREE:71 MIME_JR:72 HYPNO:69. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69.
+- [14:27, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [14:27, 8 badges, EverGrandeCity_DrakesRoom] [14:30] Beat DRAKE (Elite 4 of 4) with auto, healed. Next: CHAMPION.
+- [14:27, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: REUNICLUS:75 GRUMPIG:78 GOTHITELLE:68 BUTTERFREE:72 MIME_JR:73 HYPNO:69. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71.
+- [14:33, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to WALLACE: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71. Party: REUNICLUS:75 GRUMPIG:78 GOTHITELLE:69 BUTTERFREE:72 MIME_JR:73 HYPNO:69.
+- [14:33, 8 badges, EverGrandeCity_PokemonLeague_1F] [14:36] LOST to WALLACE (Hall4 before Champion's room; team Wailord, Tentacruel, Ludicolo, Seaking, Milotic, Gyarados->Mega Gyarados Water/Dark = Psychic immune). Auto play was too passive. Bought 6 Full Restore, 6 Max Potion. Retrying, manual: use Energy Ball (Grass, 2x vs Water) and avoid Psychic vs Mega Gyarados.
+- [14:33, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: REUNICLUS:75 GRUMPIG:78 GOTHITELLE:69 BUTTERFREE:72 MIME_JR:73 HYPNO:69. Theirs: MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63.
+- [14:36, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [14:37, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: REUNICLUS:75 GRUMPIG:79 GOTHITELLE:69 BUTTERFREE:73 MIME_JR:74 HYPNO:70. Theirs: DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE:64.
+- [14:41, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [14:41, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: REUNICLUS:76 GRUMPIG:79 GOTHITELLE:70 BUTTERFREE:73 MIME_JR:74 HYPNO:70. Theirs: DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [14:45, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [14:46, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: REUNICLUS:76 GRUMPIG:80 GOTHITELLE:70 BUTTERFREE:74 MIME_JR:75 HYPNO:70. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69.
+- [14:48, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [14:49, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: REUNICLUS:77 GRUMPIG:80 GOTHITELLE:71 BUTTERFREE:74 MIME_JR:76 HYPNO:71. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71.
+- [14:51, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: REUNICLUS:77 GRUMPIG:81 GOTHITELLE:71 BUTTERFREE:75 MIME_JR:76 HYPNO:71. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71.
+- [14:52, 8 badges, EverGrandeCity_HallOfFame] [try 3] Beat WALLACE (champion). Mega Gyarados (Water/Dark per notes, Mold Breaker) hit Grumpig hard with Crunch; switched to Hypno to finish with Psychic. Hall of Fame reached; credits rolling. Run essentially complete.
+- [14:53, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER. Hall of Fame reached on try 3 after beating WALLACE. Final team: Reuniclus 77, Grumpig 81, Gothitelle 71, Butterfree 75, Mime Jr 76, Hypno 72. Game is back at the title/bedroom after credits.
