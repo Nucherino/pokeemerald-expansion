@@ -21,6 +21,8 @@ from mcp import ClientSession, StdioServerParameters
 from mcp.client.stdio import stdio_client
 
 REPO = Path(__file__).resolve().parents[2]
+sys.path.append(str(REPO / "agents" / "players"))
+import playthrough
 EXPECTED_TOOLS = {"start", "press", "wait", "screenshot", "party", "status", "read_memory",
                   "save_state", "load_state", "stop", "list_emulators",
                   # play_tools.py, checked by check_play.py:
@@ -41,6 +43,8 @@ def text(content) -> str:
 
 
 async def main() -> None:
+    # A player's client waits for a long call: moved to the background at 120 s, the next calls hang behind it (TLS-038).
+    assert playthrough.CLIENT_ENV["CLAUDE_CODE_MCP_AUTO_BACKGROUND_MS"] == "0", playthrough.CLIENT_ENV
     # The same command and env as .mcp.json. stdio_client starts it and connects to its
     # stdin/stdout. It passes on only a few safe variables plus `env`, and mGBA needs
     # DISPLAY to open its window.

@@ -2,13 +2,11 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Open (44)
+## Open (38)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [BAL-011](BAL-011-gyms-4-and-5-flannery-and-norman-sit-abo.md) | balance | Gyms 4 and 5: Flannery and Norman sit above or below target by matchup | 92 | normal | **yes** |
-| [TLS-038](TLS-038-tool-calls-longer-than-2-minutes-go-to-t.md) | tools | Tool calls longer than 2 minutes go to the background, and the next calls hang behind them | 52 | normal |  |
-| [TLS-041](TLS-041-the-game-seems-to-wait-for-you-at-use-ne.md) | tools | "The game seems to wait for you" at "Use next Pokemon?" and during story scenes | 52 | small |  |
 | [TLS-045](TLS-045-buy-away-from-a-counter-only-says-there.md) | tools | `buy` away from a counter only says "There is no shop clerk here" | 50 | small |  |
 | [TLS-046](TLS-046-names-the-tools-print-or-point-to-are-un.md) | tools | Names the tools print or point to are unknown to `go`, and `todo` is named but hidden | 47 | small |  |
 | [BAL-012](BAL-012-wallace-is-won-92-of-first-tries-target.md) | balance | Wallace is won 92% of first tries, target 70 to 75 | 45 | normal | **yes** |
@@ -21,12 +19,10 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-012](TXT-012-lost-boss-fights-give-no-hint-what-to-br.md) | text | Lost boss fights give no hint what to bring | 24 | normal | **yes** |
 | [ANI-010](ANI-010-bite-a-half-second-snap-with-thin-white.md) | animation | Bite: a half-second snap with thin white teeth | 23 | normal | **yes** |
 | [ANI-015](ANI-015-rock-tomb-a-flat-red-x-covers-the-target.md) | animation | Rock Tomb: a flat red X covers the target for most of a second | 22 | normal | **yes** |
-| [TLS-048](TLS-048-replies-tell-of-screens-and-questions-th.md) | tools | Replies tell of screens and questions that are not there: a "move screen" after the credits, "Do what with this PKMN?" after `fly` | 22 | small |  |
 | [TLS-036](TLS-036-heal-names-the-last-center-it-tried-not.md) | tools | heal names the last Center it tried, not the one it chose, when the way fails | 21 | small |  |
 | [UI-009](UI-009-start-menu-quests-in-the-list-the-card-c.md) | ui | Start menu: the quest log hides on SELECT, the Trainer Card is listed under your name | 20 | small | **yes** |
 | [ANI-009](ANI-009-rock-slide-small-pebbles-hover-round-the.md) | animation | Rock Slide: small pebbles hover round the target and nothing lands | 16 | normal | **yes** |
 | [ANI-014](ANI-014-night-slash-and-air-slash-a-tiny-claw-ma.md) | animation | Night Slash and Air Slash: a tiny claw mark in a long fade | 16 | normal | **yes** |
-| [TLS-050](TLS-050-capt-stern-shows-as-scientist-1-trainer.md) | tools | Capt. Stern shows as "scientist 1: trainer GRUNT_MUSEUM_1" and the delivery scene's lines are dropped | 15 | small |  |
 | [ANI-012](ANI-012-aerial-ace-the-slash-is-a-hair-thin-line.md) | animation | Aerial Ace: the slash is a hair-thin line, then a second of nothing | 14 | normal | **yes** |
 | [ANI-011](ANI-011-take-down-a-90-power-tackle-that-is-one.md) | animation | Take Down: a 90-power tackle that is one small star | 13 | normal | **yes** |
 | [ANI-013](ANI-013-dragon-pulse-and-water-pulse-the-same-th.md) | animation | Dragon Pulse and Water Pulse: the same thin rings, no hit at the end | 12 | normal | **yes** |
@@ -36,7 +32,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [UI-019](UI-019-pokedex-list-mostly-rows-the-type-s-own.md) | ui | Pokedex list: mostly '----------' rows, the type's own kinds are hard to find | 5 | normal | **yes** |
 | [UI-020](UI-020-battle-how-well-a-move-works-shows-only.md) | ui | Battle: how well a move works shows only as a small arrow for the chosen move | 5 | normal | **yes** |
 | [UI-022](UI-022-trainer-card-empty-badge-slots-look-like.md) | ui | Trainer Card: empty badge slots look like stray numbers, progress is not stated | 5 | normal | **yes** |
-| [TLS-049](TLS-049-heal-in-the-champion-s-room-after-the-wi.md) | tools | `heal` in the Champion's room after the win plays the ending scene on inside its refusal | 3 | small |  |
 | [TLS-032](TLS-032-state-gives-only-the-number-of-badges-so.md) | tools | `state` gives only the number of Badges, so new sessions think one is missing | 2 | small |  |
 | [UI-017](UI-017-summary-moves-pages-the-start-relearn-hi.md) | ui | Summary, moves pages: the '(START) RELEARN' hint is washed out | 2 | small |  |
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
@@ -47,14 +42,15 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-024](TLS-024-screens-py-the-status-screens-leave-a-po.md) | tools | screens.py: the status screens leave a Pokémon fainted, so two later pictures are wrong | 1 | small |  |
 | [TLS-033](TLS-033-go-interact-cannot-reach-a-trainer-who-w.md) | tools | `go`/`interact` cannot reach a trainer who walks a route (Magma Hideout) | 1 | normal |  |
 | [TLS-034](TLS-034-go-to-may-sailed-to-may-s-house-instead.md) | tools | `go(to="MAY")` sailed to May's house instead of the rival who had just beaten the player | 1 | small |  |
-| [TLS-051](TLS-051-a-refused-switch-gives-no-reason-the-bat.md) | tools | A refused switch gives no reason: the battle reply never says your Pokemon is trapped | 1 | small |  |
 | [TLS-052](TLS-052-hints-the-wailmer-line-sends-players-to.md) | tools | Hints: the Wailmer line sends players to the hideout too early; state never says the quest log has a LEGENDS entry | 1 | small |  |
 | [UI-016](UI-016-steven-s-battle-a-stray-outlined-box-in.md) | ui | Steven's battle: a stray outlined box in the party screen's empty slot | 1 | small |  |
 
-## Done (84)
+## Done (90)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
+| [TLS-038](archive/TLS-038-tool-calls-longer-than-2-minutes-go-to-t.md) | tools | Tool calls longer than 2 minutes go to the background, and the next calls hang behind them | 52 | normal |  |
+| [TLS-041](archive/TLS-041-the-game-seems-to-wait-for-you-at-use-ne.md) | tools | "The game seems to wait for you" at "Use next Pokemon?" and during story scenes | 52 | small |  |
 | [TXT-005](archive/TXT-005-the-quest-log-points-to-legends-which-is.md) | text | The quest log points to LEGENDS, which is off the screen | 52 | small |  |
 | [TXT-006](archive/TXT-006-the-quest-log-does-not-say-magma-shuts-t.md) | text | The quest log does not say Magma shuts the road to Lavaridge | 52 | small |  |
 | [TLS-037](archive/TLS-037-go-stops-at-the-pool-above-the-seafloor.md) | tools | `go` stops at the pool above the Seafloor Cavern and calls it arrived | 50 | normal |  |
@@ -65,9 +61,11 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-007](archive/TXT-007-dock-does-not-say-capt-stern-is-at-the-m.md) | text | Dock does not say Capt. Stern is at the Museum | 34 | small |  |
 | [TLS-044](archive/TLS-044-go-to-terracave-end-loops-from-route-118.md) | tools | `go(to="TerraCave_End")` loops from Route 118 while the storm is on another route | 30 | normal |  |
 | [TXT-008](archive/TXT-008-after-sky-pillar-the-log-does-not-say-wh.md) | text | After Sky Pillar the log does not say where to go or stand | 27 | small |  |
+| [TLS-048](archive/TLS-048-replies-tell-of-screens-and-questions-th.md) | tools | Replies tell of screens and questions that are not there: a "move screen" after the credits, "Do what with this PKMN?" after `fly` | 22 | small |  |
 | [TXT-009](archive/TXT-009-nothing-says-why-mr-briney-s-cottage-is.md) | text | Nothing says why Mr. Briney's cottage is empty | 20 | small |  |
 | [TXT-010](archive/TXT-010-next-step-does-not-say-how-the-magma-hid.md) | text | Next Step does not say how the Magma hideout on Jagged Pass opens | 19 | small |  |
 | [TXT-011](archive/TXT-011-petalburg-gym-s-locked-doors-do-not-say.md) | text | Petalburg Gym's locked doors do not say what opens them | 18 | small |  |
+| [TLS-050](archive/TLS-050-capt-stern-shows-as-scientist-1-trainer.md) | tools | Capt. Stern shows as "scientist 1: trainer GRUNT_MUSEUM_1" and the delivery scene's lines are dropped | 15 | small |  |
 | [UI-001](archive/UI-001-show-exp-and-the-held-item-in-the-party.md) | ui | Show EXP and the held item in the party | 14 | normal | **yes** |
 | [ANI-016](archive/ANI-016-moonblast-the-screen-is-blank-pale-blue.md) | animation | Moonblast: the screen is blank pale blue for 40 frames over the hit | 10 | normal |  |
 | [TLS-047](archive/TLS-047-the-hint-s-tile-25-8-is-taken-on-whateve.md) | tools | The hint's tile "25,8" is taken on whatever map you are in | 10 | small |  |
@@ -90,6 +88,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-011](archive/TLS-011-catch-throws-every-ball-without-a-stop.md) | tools | catch throws every Ball without a stop | 3 | small |  |
 | [TLS-022](archive/TLS-022-look-calls-people-with-a-variable-sprite.md) | tools | look calls people with a variable sprite 'var 1', 'var 5' | 3 | small |  |
 | [TLS-028](archive/TLS-028-go-heal-loops-when-you-stand-on-a-cave-s.md) | tools | go/heal loops when you stand on a cave's exit door tile (Shoal Cave) | 3 | normal |  |
+| [TLS-049](archive/TLS-049-heal-in-the-champion-s-room-after-the-wi.md) | tools | `heal` in the Champion's room after the win plays the ending scene on inside its refusal | 3 | small |  |
 | [UI-013](archive/UI-013-town-map-only-the-spot-under-the-cursor.md) | ui | Town map: only the spot under the cursor has a name | 3 | normal | **yes** |
 | [UI-014](archive/UI-014-pokedex-list-the-type-counter-does-not-s.md) | ui | Pokedex list: the type counter does not say what it counts | 3 | small | **yes** |
 | [TLS-012](archive/TLS-012-heal-walks-to-a-far-pokemon-center.md) | tools | heal walks to a far Pokemon Center | 2 | normal |  |
@@ -135,6 +134,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-016](archive/TLS-016-go-to-a-gym-leader-for-a-rematch-stops-e.md) | tools | go to a Gym Leader for a rematch stops early with 'WINONA_1 is beaten' | 1 | small |  |
 | [TLS-023](archive/TLS-023-screens-py-battle-the-wild-battle-never.md) | tools | screens.py battle: the wild battle never starts, the pictures show the field | 1 | small |  |
 | [TLS-035](archive/TLS-035-a-drawn-boss-fight-is-not-counted-as-a-l.md) | tools | A drawn boss fight is not counted as a loss in the run's books | 1 | small |  |
+| [TLS-051](archive/TLS-051-a-refused-switch-gives-no-reason-the-bat.md) | tools | A refused switch gives no reason: the battle reply never says your Pokemon is trapped | 1 | small |  |
 | [TXT-002](archive/TXT-002-27-kinds-in-one-place-25-kinds-in-anothe.md) | text | "27 kinds" in one place, "25 kinds" in another | 1 | small |  |
 | [UI-005](archive/UI-005-the-pok-dex-area-page-doesn-t-know-the-t.md) | ui | The Pokédex AREA page doesn't know the type's wild picks | 1 | normal | **yes** |
 | [UI-006](archive/UI-006-party-icons-touch-each-other.md) | ui | Party icons touch each other | 1 | normal | **yes** |

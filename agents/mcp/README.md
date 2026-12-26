@@ -37,4 +37,7 @@ module that uses `gba` (the server) also goes into `PARTS` there.
 | `notes.py` | `bug`, `hint`, `note`, `notes` |
 | `startup.py` | how a playthrough's run begins or goes on |
 
+A trip, `train` or an automatic battle hands back after about 90 seconds (`CALL_SECONDS`), saying to call again:
+Claude Code moves a call that takes 2 minutes to the background, and the next ones would hang behind it.
+
 The checks for these files are in `tests/play` (`check_harness.py`, `check_play.py`, `check_server.py`).

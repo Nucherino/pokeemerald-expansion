@@ -51,13 +51,14 @@ import inspect
 import io
 import os
 import threading
+import time
 
 from play import (battles, books, game as game_module, looking, menus, notes, pokemon, screen, services, startup, story,
                   talking, team, travel, walking, wild)
 from play.replies import holdings, with_news
 # What other programs use as play_tools.NAME (mcp_server.py, agents/players/lab.py, tests/play/check_play.py).
 from play.books import UI_SCREENS
-from play.common import ASK_HINTS
+from play.common import ASK_HINTS, CALL_SECONDS
 from play.game import Game, game, games, poll
 from play.maps import Area, area, plan
 
@@ -125,6 +126,7 @@ def register(server) -> None:
                 g = game(name)
             except gba.ToolError:  # no game running: the tool says what it has to
                 return fn(name, *args, **kw)
+            g.deadline = time.monotonic() + CALL_SECONDS
             before = holdings(g)
             reply = fn(name, *args, **kw)
             g = game(name)

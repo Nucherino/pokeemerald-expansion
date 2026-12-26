@@ -2,7 +2,7 @@
 id: TLS-051
 team: tools
 title: A refused switch gives no reason: the battle reply never says your Pokemon is trapped
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 1
@@ -19,3 +19,5 @@ Mark your own battler "trapped (Sand Tomb)" in the battle report while the game 
 
 ## Log
 - tools lead, all54: counted over the 52 collected runs' session replies and stops.log; no code run.
+- coder: cause. The battle report never read the volatile bits that hold a Pokémon in.
+- coder: done. Your line says "trapped (Sand Tomb)" and the like, "rooted (Ingrain)", or "trapped (can't switch or run)" (bit places measured from `struct Volatiles`; Sand Tomb checked in check_play.py, the other two not). Trapping Abilities are named by the game's own refusal.

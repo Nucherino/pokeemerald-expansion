@@ -2,7 +2,7 @@
 id: TLS-050
 team: tools
 title: Capt. Stern shows as "scientist 1: trainer GRUNT_MUSEUM_1" and the delivery scene's lines are dropped
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 15
@@ -19,3 +19,5 @@ Do not take `trainerbattle_no_intro` against someone else as the speaker's own t
 
 ## Log
 - tools lead, all54: counted over the 52 collected runs' session replies and stops.log; no code run.
+- coder: cause. `Area.trainers` took the story fight in Stern's script for his own trainer name; the automatic battler threw away what was read after the last blow, and `tell` kept 3 quoted lines.
+- coder: done. A grunt fought with `trainerbattle_no_intro` counts only for a Team member's own script; the field's lines read during an automatic battle are in the reply (8 after `battle` "auto"). check_play.py check_replies, with a scripted wild fight followed by a message. Left: lines said between two fights of one scene can still be missing.

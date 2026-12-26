@@ -2,7 +2,7 @@
 id: TLS-049
 team: tools
 title: `heal` in the Champion's room after the win plays the ending scene on inside its refusal
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 3
@@ -19,3 +19,5 @@ The refusal should not advance a waiting scene: report what is up without pressi
 
 ## Log
 - tools lead, all54: counted over the 52 collected runs' session replies and stops.log; no code run.
+- coder: cause. `heal`'s refusal inside the League called `advance`, which played the waiting scene on; `state` named WALLACE whenever all four rooms' flags were set.
+- coder: done. The refusal presses nothing when a scene or battle is up; `state` says WALLACE is beaten. check_play.py check_replies (with the map name and flags faked: no save stands in the Champion's room).

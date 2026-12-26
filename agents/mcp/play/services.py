@@ -4,6 +4,7 @@ Needs common, maps, menus, walking, replies, travel (go) and Game."""
 import json
 import re
 import struct
+import time
 
 from .common import FLAG_IDS, ITEM_IDS, ITEM_NAMES, REPO, item_text, source, squash
 from .maps import LEAGUE, LEAGUE_HALL, OUTDOORS, Area, area, centers, is_center, journey
@@ -159,16 +160,21 @@ def hall_open(g) -> bool:
     return g.map_folder() in LEAGUE or g.flag(FLAG_IDS["FLAG_HIDE_EVER_GRANDE_CITY_RIVAL"])
 
 
+def flyable(g) -> dict[str, str]:
+    """{Pokémon Center: its town} that `fly` can take you to now (the 3rd Badge, a town visited)."""
+    towns = {squash(town) + "pokemoncenter1f": town for i, town in enumerate(TOWNS)
+             if g.flag(g.badge_flag + 2) and g.flag(g.badge_flag + 8 + i)}
+    return {f: towns[squash(f)] for f in journey() if squash(f) in towns}
+
+
 def nearest_centers(g) -> list[tuple[str, str]]:
     """Where to heal from here, the best first, as (map, the town to `fly` to, or "" to walk): maps.centers, with the
     Badges, the people in the way, the towns visited and the rival before the League's door of the game as it is."""
     me, folder = g.player(), g.map_folder()
-    towns = {squash(town) + "pokemoncenter1f": town for i, town in enumerate(TOWNS)
-             if g.flag(g.badge_flag + 2) and g.flag(g.badge_flag + 8 + i)}  # `fly`: the 3rd Badge, a town visited
-    flyable = {f: towns[squash(f)] for f in journey() if squash(f) in towns}
-    ranked = centers(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, area(folder), me, wild=False), g.can(), set(flyable),
+    towns = flyable(g)
+    ranked = centers(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, area(folder), me, wild=False), g.can(), set(towns),
                      hall_open(g))
-    return [(center, flyable[center] if flies else "") for center, flies in ranked]
+    return [(center, towns[center] if flies else "") for center, flies in ranked]
 
 
 def heal(name: str) -> str:
@@ -178,10 +184,13 @@ def heal(name: str) -> str:
     from .travel import go  # here, not at the top: `go` heals on the way, so the two modules call each other
     g = game(name)
     if re.fullmatch(r"EverGrandeCity_(\w+Room|Hall\d)", g.map_folder()):
+        # Nothing is pressed for a refusal: the ending after the last win played on inside it (TLS-049).
+        if g.in_battle() or g.locked() or g.screen() != "CB2_Overworld":
+            return "No heal here now: a scene or a battle is running. " + report(g, "busy", [])
         # Flying and Water (Dec 18) looked for a way out between two of the Elite Four and filed the shut doors as a bug.
         return ("Inside the League the doors behind you stay shut until you win or lose: there is no Pokémon Center between rooms. "
                 "Heal from the bag with `use_item` (Potions, Revives, Full Heals), then walk on with `go`. With nothing left to heal with, "
-                "walk on all the same: a loss puts you back at Ever Grande's Pokémon Center, healed, and the League starts over.\n" + report(g, *g.advance()))
+                "walk on all the same: a loss puts you back at Ever Grande's Pokémon Center, healed, and the League starts over.\n" + report(g, "free", []))
     flew = ""  # for the reply: a player who flew is no longer where the trip was
     for place in ("Pokemon Center", "nurse"):
         if not is_center(g.map_folder()) or place == "nurse":
@@ -199,7 +208,7 @@ def heal(name: str) -> str:
                 visited = []
             ranked = [center for center, _ in nearest_centers(g)] if visited else []
             for known in sorted(visited, key=lambda m: ranked.index(m) if m in ranked else len(ranked)):
-                if not free(g) or is_center(g.map_folder()):
+                if not free(g) or is_center(g.map_folder()) or time.monotonic() > g.deadline:
                     break
                 g.healing = True
                 try:
@@ -207,7 +216,7 @@ def heal(name: str) -> str:
                 finally:
                     g.healing = was
             if not free(g) or not is_center(g.map_folder()):
-                return reply
+                return reply.replace("Call `go` again.", "Call `heal` again.")  # (the walk there was cut for time)
     g.e.command("press A 4 12")
     why, said = g.advance()
     if "YesNo" in why:
@@ -293,4 +302,5 @@ def fly(name: str, to: str):
         raise gba.ToolError(f"The cursor didn't reach {to} on the town map.")
     g.e.command("press A 4 20")
     why, said = g.advance()
+    said = [t for t in said if not t.startswith("Do what with")]  # the party screen's own line, gone with the screen (TLS-048)
     return (f"You flew to {TOWNS[town].replace('_', ' ')}.\n" if g.map_folder().upper().startswith(TOWNS[town].replace("_", "")) else "") + report(g, why, said)
