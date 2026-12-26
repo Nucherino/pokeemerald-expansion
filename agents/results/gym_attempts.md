@@ -15,10 +15,16 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 3 | 1.0 | 0.7 | 8.3 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 3.0 | 11.7 |
 | JUAN | 3 | 3 | 1.0 | 4.7 | 14.0 |
-| WATTSON rematch | 1 | 1 | 1.0 | 5.0 | 10.0 |
-| FLANNERY rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
-| ROXANNE rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
-| NORMAN rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
+| WATTSON rematch | 3 | 2 | 1.3 | 6.0 | 10.0 |
+| FLANNERY rematch | 3 | 3 | 1.0 | 6.7 | 0.0 |
+| WINONA rematch | 1 | 1 | 1.0 | 8.0 | 1.0 |
+| NORMAN rematch | 3 | 3 | 1.0 | 7.7 | 0.3 |
+| ROXANNE rematch | 2 | 1 | 1.5 | 7.5 | 0.0 |
+| SIDNEY | 1 | 1 | 1.0 | 3.0 | 7.0 |
+| PHOEBE | 1 | 1 | 1.0 | 2.0 | 0.0 |
+| GLACIA | 1 | 1 | 1.0 | 7.0 | 0.0 |
+| DRAKE | 1 | 1 | 1.0 | 2.0 | 0.0 |
+| WALLACE | 1 | 1 | 1.0 | 3.0 | 0.0 |
 
 ## flying-average-0-all54
 
@@ -49,6 +55,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+5 above; before: 17 wild, 34 trainers, 101 min)
   - PIDGEOT:55 HAWLUCHA:56 CORVIKNIGHT:57 NOCTOWL:56 EMOLGA:59 TOGEKISS:56
   - against CRAWDAUNT:53 LUDICOLO:53 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
+- **WATTSON rematch, try 1: lost** (+6 above; before: 5 wild, 12 trainers, 53 min)
+  - TOGEKISS:60 HAWLUCHA:62 CORVIKNIGHT:61 PIDGEOT:58 NOCTOWL:61 EMOLGA:64
+  - against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **WATTSON rematch, try 2: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - TOGEKISS:60 HAWLUCHA:62 CORVIKNIGHT:61 PIDGEOT:59 NOCTOWL:62 EMOLGA:64
+  - against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 3 min)
+  - TOGEKISS:61 HAWLUCHA:63 CORVIKNIGHT:61 PIDGEOT:60 NOCTOWL:62 EMOLGA:65
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WINONA rematch, try 1: won** (+8 above; before: 1 wild, 0 trainers, 9 min)
+  - TOGEKISS:63 HAWLUCHA:64 CORVIKNIGHT:63 PIDGEOT:60 NOCTOWL:63 EMOLGA:66
+  - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **NORMAN rematch, try 1: won** (+8 above; before: 1 wild, 0 trainers, 4 min)
+  - TOGEKISS:63 HAWLUCHA:64 CORVIKNIGHT:63 PIDGEOT:60 NOCTOWL:63 EMOLGA:66
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
 
 ## flying-average-1-all54
 
@@ -79,6 +100,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+5 above; before: 13 wild, 28 trainers, 84 min)
   - EMOLGA:59 CROBAT:56 HAWLUCHA:55 GLIGAR:57 NOCTOWL:55 FEAROW:55
   - against CRAWDAUNT:53 LUDICOLO:53 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
+- **WATTSON rematch, try 1: won** (+7 above; before: 15 wild, 23 trainers, 91 min)
+  - EMOLGA:65 CROBAT:62 HAWLUCHA:62 GLIGAR:65 NOCTOWL:62 FEAROW:62
+  - against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 3 min)
+  - CROBAT:63 EMOLGA:65 HAWLUCHA:63 GLIGAR:65 NOCTOWL:63 FEAROW:62
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **NORMAN rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 3 min)
+  - FEAROW:63 EMOLGA:65 HAWLUCHA:63 GLIGAR:66 NOCTOWL:63 CROBAT:63
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **ROXANNE rematch, try 1: lost** (+8 above; before: 0 wild, 0 trainers, 1 min)
+  - CROBAT:64 EMOLGA:66 HAWLUCHA:65 GLIGAR:66 NOCTOWL:63 FEAROW:63
+  - against ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **ROXANNE rematch, try 2: won** (+8 above; before: 0 wild, 0 trainers, 1 min)
+  - HAWLUCHA:65 EMOLGA:66 CROBAT:64 GLIGAR:66 NOCTOWL:63 FEAROW:63
+  - against ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
 
 ## flying-average-2-all54
 
@@ -118,3 +154,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
   - TOGEKISS:63 NINJASK:64 STARAPTOR:62 KILOWATTREL:64 HAWLUCHA:63 PELIPPER:65
   - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **SIDNEY, try 1: won** (+3 above; before: 7 wild, 20 trainers, 60 min)
+  - TOGEKISS:67 NINJASK:71 STARAPTOR:67 KILOWATTREL:69 HAWLUCHA:68 PELIPPER:70
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - TOGEKISS:68 NINJASK:71 STARAPTOR:67 KILOWATTREL:69 HAWLUCHA:69 PELIPPER:71
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - TOGEKISS:68 NINJASK:72 STARAPTOR:67 KILOWATTREL:69 HAWLUCHA:70 PELIPPER:71
+  - against BEARTIC:58 DELIBIRD:58 CLOYSTER:61 WALREIN:62 LAPRAS:62 GLALIE:65
+- **DRAKE, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - TOGEKISS:68 NINJASK:73 STARAPTOR:68 KILOWATTREL:70 HAWLUCHA:71 PELIPPER:72
+  - against DRAMPA:64 APPLETUN:64 DRAGONAIR:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71
+- **WALLACE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - TOGEKISS:68 NINJASK:74 STARAPTOR:69 KILOWATTREL:71 HAWLUCHA:71 PELIPPER:72
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71

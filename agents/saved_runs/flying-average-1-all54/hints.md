@@ -5,3 +5,5 @@
 - [9:18, 8 badges, SkyPillar_Entrance] Victory Road requires facing 3 legendary Pokemon and beating 4 gym leaders again. Where are the legendaries (Lugia, and others) and where do I find them?
 - [9:41, 8 badges, Route115] Weather scientist says a drought is in Route 115 and to look for a cave mouth nearby. I can't see a cave mouth on Route 115 map; where exactly is the dark patch or cave entrance for the storm cave?
 - [9:50, 8 badges, MauvilleCity_PokemonCenter_1F] After the 8th badge and the Sky Pillar trials, the Next line says Victory Road opens after 3 legendaries and 4 gym leaders rematched; the Weather Institute on Route 119 is where I was heading. Which legendary is next and where should I go first?
+- [10:11, 8 badges, SkyPillar_1F] Sky Pillar: the door to SkyPillar_3F (2F door at the top-left) is closed, so the upper floors and Lugia can't be reached. What opens it, and where is the third legendary?
+- [10:28, 8 badges, Route119_WeatherInstitute_2F] Weather Institute scientist on Route 119 says heavy rain over Route 127 and to surf there and dive at the dark water; where is the storm cave and the third legendary, and what do I do there?

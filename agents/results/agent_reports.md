@@ -1,10 +1,10 @@
-# Agent reports, Dec 26 00:54
+# Agent reports, Dec 26 01:09
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (3)
 
-### flying-average-2-all54 (8 badges, playing)
+### flying-average-2-all54 (8 badges, done)
 - **1:14 DewfordTown_Gym**: After beating Brawly a message said "Hawlucha did not learn Feather Dance." right after the badge, with no prompt for it. Possibly a leftover line from a move-learn check; no harm seen yet.
 - **8:12 EverGrandeCity**: Ever Grande City, League staff man at (17,43) (Victory Road closed speech): the dialogue stops mid-sentence at "So far…" and never says which legends or where; advancing with A does nothing more. Needs the rest of the text.
 - **8:27 Route119_WeatherInstitute_2F**: Route119 Weather Institute 2F, WeatherScientist: dialogue cuts off mid-sentence at "the drought stays until you…" (also truncated in the League man's line in EverGrandeCity). Text box never shows the rest, so the player does not know the condition.
@@ -15,14 +15,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:55 SkyPillar_Top**: At the top of Sky Pillar a LUGIA sprite stood at (14,7). Interact did nothing but say I can move; walking up to it, it was gone and no battle or dialogue happened. Unclear whether it was a scripted moment or a catchable legendary that got missed.
 - **9:19 SootopolisCity_Gym_1F**: Victory Road is gated behind 3 legendary Pokémon encounters and 4 Gym Leader rematches, but the quest line only says "Legends faced: 0 of 3" with a vague pointer to the LEGENDS log. It is not clear where the legendaries are or which Gym Leaders count, so I need to look up the requirements to know what to do next.
 
-### flying-average-2-all54 (8 badges, playing)
+### flying-average-2-all54 (8 badges, done)
 - **0:07 LittlerootTown_BrendansHouse_1F**: Starter Starly (NORMAL/FLYING) knows only Normal moves (Tackle, Growl, Quick Attack), so against a Ghost/Flying wild Hoothoot every hit does 0 damage (Normal vs Ghost immune). I lost to a Lv4 Hoothoot at Lv7 in 13 turns; the blackout also cost money (-¥56) and put me in Brendan's house rather than a Pokémon Center. A flying-monotype run needs a Flying-type attack early or the first route is a dead end.
 - **5:39 MagmaHideout_1F**: The catch command keeps attacking after the target is weak and did not stop when my lead fell to 5/143 HP (Gligar hit it hard). Ball throws should stop when the lead is low, or the wild Pokémon should be weakened by the player.
 - **8:02 SkyPillar_Top**: On the top of the Sky Pillar, Lugia appeared at the top, and when I walked into it with the catch tool (Master Ball) the message 'The awakened LUGIA set off…' came up and Lugia vanished with no battle and no catch. Unclear if it is a one-time event or meant to be a fight; it should either start a battle or say where Lugia went.
 
 ## Ideas (0)
 
-## Reviews (21)
+## Reviews (22)
 
 ### flying-average-0-all54 (8 badges, playing)
 - **1:09 RustboroCity_Gym**: First Badge (Stone Badge) from Roxanne after training to L15-18; she was beatable at about L15 with flying types. The early Route 104 wild encounters hit hard for L13-15 (my Hoothoot and Rookidee kept fainting), so the grind was slow but it worked. Monotype flying gives a fun early team with Wingull and Rookidee evolving. Hoothoot's Ghost/Flying typing shows up in the Dex, which is a nice touch.
@@ -42,7 +42,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:59 FortreeCity_Gym**: 8/10. The stretch from Lavaridge to Fortree was fun: Flannery and Norman were real tests, and the Flying-only team (Noctowl, Fearow, Hawlucha, Emolga, Crobat, Gligar) felt strong and varied, with Thunderbolt, Earth Power and Rock Slide from TMs covering the gaps. The Winona fight was close: Hawlucha dropped to 32 HP and I had to swap in Emolga, so the boss is fair but needs preparation. Dragging parts were the long walks between towns and the trainer gauntlets in gyms, which cost a lot of healing trips. Confusing: which TM covers which weakness is not always obvious without checking the type chart. The team felt powerful against bosses, and the Brave Bird reward is a nice touch.
 - **7:48 MossdeepCity_PokemonCenter_1F**: 8/10 Mossdeep's twins were a fun double battle, with Claydol and Xatu giving a real challenge at this level. The Trick House statue maze around the gym is confusing: the route to the twins runs through a loop of statues, and the tool walked in circles for minutes before a short path opened up. The flying-only team restriction gives variety, and Brave Bird and Aerial Ace shine. Healing and Pokémon Center save points keep the run comfortable.
 
-### flying-average-2-all54 (8 badges, playing)
+### flying-average-2-all54 (8 badges, done)
 - **0:44 RustboroCity_Gym**: Roxanne's gym went through Anorith, Dwebble and Nosepass at levels 9 to 14, which felt easy for a team at L18 and L19, and the flying-only challenge line was a fun touch. The Rustboro trainers before her, Josh and Tommy, were quick too. The monotype rule is clear and the Flying choices (Wingull, Staravia, Hawlucha) keep the team varied. The walk from the Pokémon Center to the gym is short, which is good. Overall the pace so far is pleasant but the early gyms are light on challenge.
 - **1:14 DewfordTown_Gym**: Second badge (Knuckle, Brawly) came easily: the flying team beat Scraggy, Croagunk, Machop and Makuhita in 7 turns with no losses. The monotype limit feels real but still open: Flying has few early moves, so the team leans on Wing Attack and Aerial Ace. The Dewford gym was dark at the entrance, which was confusing at first. The Mr. Briney boat and the Dewford heal worked smoothly.
 - **1:59 MauvilleCity_Gym**: Score 4 of 5. The Flying-only run is fun: Route 110 and Mauville give a good mix of flying catches (Wattrel, Squawkabilly, Driftloon nearby) and Wingull evolving into Pelipper was a nice surprise. Wattson's Gym was a quick win with the Flying team, and the door traps joke was charming. What dragged a little: the long walk back to Slateport for healing between Route 110 and Mauville, and several trainers on Route 110 that are out of reach from the path. The Flying type feels strong here and the team has a clear identity; Air Slash from TM35 is a good early upgrade.
@@ -50,6 +50,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:31 PetalburgCity_WallysHouse**: Badge 5 (Balance, Norman) was a fair fight: Spinda, Vigoroth, Kecleon, Linoone and Slaking all went down to flying and electric moves in one auto-battle of 12 turns. The Gym is a maze of hallways, and the Balance Badge was given by Dad in his house after the fight, which is a nice story beat. The Normal type is a soft gym for a flying-type team, so the challenge is more about levels than type matchups.
 - **6:44 MossdeepCity_Gym**: 8/10 with 7 badges. The Mossdeep gym's warp-pad maze makes walking to the twins slow and confusing, and the go tool took several minutes to cross it. Winona and the Magma fights were fun with the Flying team, and the Tate and Liza double battle was fair. Staying with flyers keeps the game interesting, though some gyms feel like one type's puzzle.
 - **8:10 SootopolisCity_PokemonCenter_1F**: 8/10 so far: the Flying-only run is a fun hook, and Sky Pillar trials with Togekiss, Skarmory and Lugia-flavoured story beats feel special. Gym battles with the Flying team are strong, Juan's Crawdaunt/Kingdra team was fair at about L53-54. Downsides: the Lugia encounter at the top of Sky Pillar fled with no battle, and the catch tool gives no way to see where it went. Party slots fill fast, so catches go to the PC often.
+- **10:45 EverGrandeCity_HallOfFame**: 8/10. Reaching the Hall of Fame with an all-FLYING monotype felt like a real achievement: the type choice gives a distinct identity and the Gym rematches were a fun way to test the team. The Elite Four was much easier than the route to it, since Phoebe, Glacia, Drake and Wallace each fell in 10-20 auto turns with no healing mid-League beyond Hyper Potions. The Wally loss in Ever Grande and the Victory Road boulder handling were the rough spots. The credits are very long with no skip, which is worth a fast-forward option.
 
 ## Screens and menus (6)
 
@@ -60,12 +61,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:10 LavaridgeTown_Mart**: The TM clerk's list (Lavaridge Mart, second clerk, item="TM") is one run-on text block of about 85 entries with prices and "(all)" or species tags in brackets, so it is hard to scan for the one move a team needs. Change: show one TM per row in a scrollable list with the price and a short "usable by" icon row or a filter by your party's Pokémon.
 - **5:59 FortreeCity_Gym**: Trainer card (START > player name): clean and readable overall, but the empty badge slots show tiny faint numbers (1, 8) that are hard to read and look like leftover placeholders. Change: show plain empty outlines, or a short "x/8 badges" count next to the BADGES label, so progress reads at a glance.
 
-### flying-average-2-all54 (8 badges, playing)
+### flying-average-2-all54 (8 badges, done)
 - **1:21 DewfordTown_PokemonCenter_1F**: Party order is not stable: `state` listed Wingull as 1 and Staravia as 2 before a battle, then Staravia as 1 after it, and use_item with pokemon=2 (meant for Staravia) taught TM35 Air Slash to Wingull, which made it forget Water Gun. Party numbers in the item screen should be shown next to each Pokémon (or the picker should name the target) before a TM is used.
 - **1:59 MauvilleCity_Gym**: Start menu (POKéDEX, POKéMON, BAG, POKéNAV, Aaa, SAVE, OPTION): the Trainer Card is labelled only by the player's name "Aaa", so a new player can't tell it is the card, and the list has no icons. Change: label it "TRAINER" (or "CARD") and add small icons beside each entry, in the game's white-card style with the type colour.
 - **2:59 LavaridgeTown_Gym_1F**: START menu: the menu is clear, but the top-left QUESTS hint only appears as a faint SELECT label and the item names (POKéDEX, POKéMON, POKéNAV) are in a small font that is hard to scan. A modern option would show the Quest log as a visible menu entry with the current step, and a short icon next to each entry, in the game's white card style with the type colour as the highlight.
 
-## Lost, and asked for help (20)
+## Lost, and asked for help (22)
 
 ### flying-average-0-all54 (8 badges, playing)
 - **0:05 Route103**: Next says meet PROF. BIRCH's child on Route 103 north of Oldale, but I walked Route 103 and found only a boy saying his Pokemon is tired; no rival appears.
@@ -84,8 +85,10 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:18 SkyPillar_Entrance**: Victory Road requires facing 3 legendary Pokemon and beating 4 gym leaders again. Where are the legendaries (Lugia, and others) and where do I find them?
 - **9:41 Route115**: Weather scientist says a drought is in Route 115 and to look for a cave mouth nearby. I can't see a cave mouth on Route 115 map; where exactly is the dark patch or cave entrance for the storm cave?
 - **9:50 MauvilleCity_PokemonCenter_1F**: After the 8th badge and the Sky Pillar trials, the Next line says Victory Road opens after 3 legendaries and 4 gym leaders rematched; the Weather Institute on Route 119 is where I was heading. Which legendary is next and where should I go first?
+- **10:11 SkyPillar_1F**: Sky Pillar: the door to SkyPillar_3F (2F door at the top-left) is closed, so the upper floors and Lugia can't be reached. What opens it, and where is the third legendary?
+- **10:28 Route119_WeatherInstitute_2F**: Weather Institute scientist on Route 119 says heavy rain over Route 127 and to surf there and dive at the dark water; where is the storm cave and the third legendary, and what do I do there?
 
-### flying-average-2-all54 (8 badges, playing)
+### flying-average-2-all54 (8 badges, done)
 - **1:10 Route104_MrBrineysHouse**: After getting Devon Parts and the Letter from Team Aqua's grunt, where do I find Mr. Briney to get a boat to Dewford? Route104_MrBrineysHouse has no Briney inside.
 - **1:27 SlateportCity**: Devon's Goods must go to Captain Stern; Dock says he went off somewhere and he is not in Slateport Stern's Shipyard. Where is Captain Stern now?
 - **6:57 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern after diving from Route 128, the only space is a small water pocket with a 'SUBMARINE EXPLORER 1' hull (4 objects named rival brendan at the top row); I can't find a way further in to Team Aqua.

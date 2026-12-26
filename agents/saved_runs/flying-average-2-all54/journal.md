@@ -72,3 +72,24 @@
 - [9:19, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
 - [9:22, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: TOGEKISS:63 NINJASK:64 STARAPTOR:62 KILOWATTREL:64 HAWLUCHA:62 PELIPPER:65. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
 - [9:24, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:26, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: TOGEKISS:63 NINJASK:64 STARAPTOR:62 KILOWATTREL:64 HAWLUCHA:63 PELIPPER:65. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:28, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:28, 8 badges, PetalburgCity_Gym] [9:28, 8 badges, PetalburgCity_Gym] Norman (4th rematch) won. Quest now says Victory Road open -> Ever Grande City. Next: heal, stock revives at League hall, Victory Road, Pokemon League.
+- [9:32, 8 badges, Route119] (auto) Caught: MANTINE:61. Party: TOGEKISS:64 NINJASK:66 STARAPTOR:63 KILOWATTREL:65 HAWLUCHA:65 PELIPPER:66.
+- [9:42, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to WALLY_VR_1: ORICORIO_BAILE:62 KILOWATTREL:62 SWELLOW:62 SWABLU:62 CRAMORANT:62 NOCTOWL:64. Party: PELIPPER:66 NINJASK:66 STARAPTOR:63 KILOWATTREL:65 HAWLUCHA:65 TOGEKISS:64.
+- [10:04, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:15, 8 badges, EverGrandeCity_PokemonCenter_1F] [10:12, 8 badges, EverGrandeCity_PokemonCenter_1F] Cleared Victory Road B1F trainers (Halle, Mitchell, Michelle; Shannon left). Healed and saved at Ever Grande PC. Next: stock Revives at League hall mart, then challenge Pokemon League (Wally previously beat us at ~9:42 - was Victory Road rival; League itself not yet tried).
+- [10:28, 8 badges, EverGrandeCity_PokemonLeague_1F] [10:30, 8 badges, PokemonLeague_1F] Bought 10 REVIVE + 10 HYPER_POTION + 4 FULL_HEAL at Mossdeep Mart. Beat rival MAY at EGC (Brendan-door). Healed at League nurse and saved. Next: Elite Four (Sidney/Phoebe/Glacia/Drake/Champion Steven etc.) - challenge League.
+- [10:28, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: TOGEKISS:67 NINJASK:71 STARAPTOR:67 KILOWATTREL:69 HAWLUCHA:68 PELIPPER:70. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [10:30, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:30, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: TOGEKISS:68 NINJASK:71 STARAPTOR:67 KILOWATTREL:69 HAWLUCHA:69 PELIPPER:71. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [10:34, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:35, 8 badges, EverGrandeCity_PhoebesRoom] [10:35, 8 badges, PhoebesRoom] Beat PHOEBE (auto, 20 turns). Elite Four 2 of 4 done. Next: GLACIA, DRAKE, then Champion STEVEN. Healed at EGC PC before continuing.
+- [10:35, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TOGEKISS:68 NINJASK:72 STARAPTOR:67 KILOWATTREL:69 HAWLUCHA:70 PELIPPER:71. Theirs: BEARTIC:58 DELIBIRD:58 CLOYSTER:61 WALREIN:62 LAPRAS:62 GLALIE:65.
+- [10:38, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:38, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: TOGEKISS:68 NINJASK:73 STARAPTOR:68 KILOWATTREL:70 HAWLUCHA:71 PELIPPER:72. Theirs: DRAMPA:64 APPLETUN:64 DRAGONAIR:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71.
+- [10:41, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:42, 8 badges, EverGrandeCity_DrakesRoom] [10:45] Beat PHOEBE, GLACIA, DRAKE (auto). Elite Four 4/4 done. Next: CHAMPION STEVEN in the hall past Drake's room. Healed.
+- [10:42, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: TOGEKISS:68 NINJASK:74 STARAPTOR:69 KILOWATTREL:71 HAWLUCHA:71 PELIPPER:72. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71.
+- [10:45, 8 badges, EverGrandeCity_HallOfFame] [10:50] Beat WALLACE (champion, auto, 15 turns). Hall of Fame reached! Credits playing. Team: Togekiss 68, Ninjask 74, Staraptor 69, Kilowattrel 71, Hawlucha 71, Pelipper 72.
+- [10:45, 8 badges, EverGrandeCity_HallOfFame] [10:46] HALL OF FAME reached, Champion. Credits done, back at title. Story complete: 8 badges, E4 all beaten, Champion Wallace beaten. Remaining optional: rematches with Wally and Gym Leaders. Team: Togekiss 68, Ninjask 75, Staraptor 69, Kilowattrel 71, Hawlucha 72, Pelipper 73. Review filed (8/10).
