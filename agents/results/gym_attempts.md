@@ -17,7 +17,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | JUAN | 3 | 2 | 1.7 | 2.3 | 15.7 |
 | WATTSON rematch | 2 | 2 | 1.0 | 9.0 | 9.5 |
 | FLANNERY rematch | 2 | 1 | 1.0 | 12.0 | 0.0 |
-| ROXANNE rematch | 2 | 1 | 1.0 | 13.0 | 0.0 |
+| ROXANNE rematch | 2 | 1 | 1.5 | 11.0 | 0.5 |
 | BRAWLY rematch | 1 | 1 | 1.0 | 13.0 | 0.0 |
 
 ## bug-average-0-all54
@@ -99,6 +99,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
 - **ROXANNE rematch, try 1: lost** (+9 above; before: 1 wild, 0 trainers, 2 min)
   - GOLISOPOD:56 CHARJABUG:67 BEAUTIFLY:62 VESPIQUEN:60 ARIADOS:59 BUTTERFREE:64
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **ROXANNE rematch, try 2: won** (+9 above; before: 0 wild, 0 trainers, 3 min)
+  - ARMALDO:56 CHARJABUG:67 BEAUTIFLY:62 VESPIQUEN:61 PHEROMOSA:52 GOLISOPOD:56
   - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
 
 ## bug-average-2-all54

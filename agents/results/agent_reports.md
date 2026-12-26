@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 00:39
+# Agent reports, Dec 26 00:40
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -70,7 +70,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:00 LavaridgeTown_Gym_1F**: Party screen (START > POKéMON): the cards are readable, but fainted Pokémon show "0/93" in the same small grey text as healthy HP, with only a faint red FNT tag, so it is easy to miss who is down. Change: a bold red FAINT label or a full-width HP bar for fainted Pokémon, and a clearer cursor highlight for the Pokémon being moved.
 - **8:52 SootopolisCity_Gym_1F**: The Gym Leader battle intro and the post-badge text run as one long block of text in a small box, which is hard to follow because the message rolls on with no way to tell how much is left. A slower scroll or a clearer 'next' arrow would help, and the Juan post-badge speech about the three legendaries and the League could be split into shorter pages.
 
-## Lost, and asked for help (25)
+## Lost, and asked for help (26)
 
 ### bug-average-0-all54 (8 badges, playing)
 - **0:49 PetalburgCity_Gym**: How do I reach Dewford Town to challenge Brawly: Mr. Briney's house on Route 104 is empty and no boat is offered yet.
@@ -80,6 +80,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:31 MossdeepCity_StevensHouse**: Where is the Armaldo trial guardian waiting in Mossdeep City for the Sky Pillar trials? The notes say it is in Mossdeep City but I cannot see it on the city map or in Steven's house.
 - **8:42 SootopolisCity**: After the Sky Pillar top (Wallace speech, Genesect mention), the quest says return to Sootopolis, but Archie blocks the road to the Gym and the city; what is the next story step?
 - **8:59 SootopolisCity_PokemonCenter_1F**: Victory Road is gated: it opens after facing 3 legendary Pokemon and beating 4 gym leaders again, but the quest log does not say which legendaries or where they are.
+- **9:10 Route119_WeatherInstitute_2F**: Where are the second and third legendary Pokémon for the Victory Road gate? The scientist on Route 119 says heavy rain on Route 127 and to dive at dark water; I need the exact spot and the boss to beat first.
 
 ### bug-average-1-all54 (8 badges, playing)
 - **2:11 Route111**: Two Magma grunts block the Route 112 cable car path at (26,30) and won't let me pass to Lavaridge/Flannery; the tool says come back after Team Magma at Meteor Falls. Is there a way to Lavaridge or Flannery without passing them, or what story step unblocks it?
