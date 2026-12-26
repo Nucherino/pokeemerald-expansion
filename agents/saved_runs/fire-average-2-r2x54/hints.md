@@ -1,1 +1,3 @@
 - [2:36, 3 badges, RustboroCity_Gym] Rustboro Gym leader Roxanne shows as beaten and says only the generic tip, yet we have 3 badges and no Stone Badge; how do we get her challenge or the badge?
+- [8:34, 7 badges, SeafloorCavern_Room1] Seafloor Cavern Room1: a boulder blocks the one-wide corridor north of the start (12,11) and pushing it does nothing; I have no Strength HM. Is there another way past, or is Strength needed?
+- [8:51, 7 badges, Route120] Route 120: the path to Scorched Slab (door at 19,23) seems walled off from the south; go loops. Which way to reach the Scorched Slab door?
