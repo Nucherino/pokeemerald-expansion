@@ -48,3 +48,11 @@
 - [4:48, 6 badges, LilycoveCity] [4:48, 6 badges, LilycoveCity] Resumed run from notes. Team: Noctowl x2 L41-42, Swellow L42, Hawlucha L40, Corviknight L41, Pelipper L41. Next: Mt Chimney cable car, Jagged Pass, Magma Emblem for Team Magma hideout, then Mossdeep.
 - [4:56, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [4:57, 6 badges, MagmaHideout_1F] (auto) Caught: AERODACTYL:38. Party: NOCTOWL:42 NOCTOWL:42 SWELLOW:43 HAWLUCHA:41 CORVIKNIGHT:41 PELIPPER:41.
+- [5:53, 6 badges, MagmaHideout_4F] [~5:45, 6 badges, MagmaHideout_4F] Beat Maxie (auto, 7 turns). Pelipper had fainted in a previous fight; revived with MAX_REVIVE. Heal with Potions before boss since no Center nearby. Next: Mt Chimney cable car -> Jagged Pass -> Mossdeep (Surf/HM03 in bag).
+- [5:56, 6 badges, SlateportCity_Harbor] [~5:57, 6 badges, Slateport Harbor] Stern/Team Aqua scene done (submarine stolen). Next: Team Aqua hideout in cove at Lilycove NE (Surf), then MATT boss. Team healed at Petalburg PC earlier.
+- [6:09, 6 badges, MossdeepCity_PokemonCenter_1F] Resumed at Mossdeep Center (6 badges, party L44-45, all healthy after heal). Quest log says next: Mossdeep twins' Gym (7th badge). Heading there.
+- [6:26, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: CORVIKNIGHT:46 NOCTOWL:46 SWELLOW:47 HAWLUCHA:45 PELIPPER:45 NOCTOWL:47. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:31, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:31, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: CORVIKNIGHT:47 NOCTOWL:47 SWELLOW:48 HAWLUCHA:46 PELIPPER:47 NOCTOWL:48.
+- [6:31, 7 badges, MossdeepCity_Gym] [Mossdeep Gym] Beat Tate & Liza (Mind Badge, 7 badges). Got TM45 Calm Mind. Team L45-47: Noctowl x2, Swellow, Hawlucha, Corviknight, Pelipper. Next: check quest log; Falkner call mentions Pidgeot guardian on Route 119 (trial).
+- [6:41, 7 badges, MossdeepCity_StevensHouse] [6:41, 7 badges, MossdeepCity_StevensHouse] Beat Maxie again at Space Center (Steven double battle, Corviknight fainted, healed at Mossdeep PC). Got HM08 Dive from Steven. Next: Route 128 dive -> Seafloor Cavern (Team Aqua). Team L47-49.

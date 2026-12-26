@@ -1,1 +1,4 @@
 - [0:50, 1 badges, RusturfTunnel] Rusturf Tunnel east exit is blocked by breakable rocks; quest says chase Team Aqua thief east along Route 116 to Verdanturf. What to do next?
+- [5:40, 6 badges, LilycoveCity] Lilycove: a Team Aqua grunt at the water (73,15) says 'There! WAILMER! Leap out of the water now!' but no battle starts and no Wailmer is visible; the sea route to Mossdeep (Route 124 side) is blocked at (76,12). What do I do?
+- [5:46, 6 badges, LilycoveCity] Team Aqua's Wailmer blocks the sea route to Mossdeep at Lilycove (76,12); the Aqua member at (73,15) only says "There! WAILMER! Leap out of the water now!" and nothing appears, and the Aqua members in Aqua Hideout 1F block the corridor to the B1F door.
+- [5:49, 6 badges, LilycoveCity] Team Aqua's Wailmer blocks the sea route to Mossdeep at Lilycove (water near 76,12); the aqua member next to it just says 'There! WAILMER! Leap out of the water now!' and nothing happens. How do I get past it?

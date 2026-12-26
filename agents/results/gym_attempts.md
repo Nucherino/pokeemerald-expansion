@@ -12,7 +12,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 3 | 1.0 | 2.7 | 4.3 |
 | FLANNERY | 3 | 3 | 1.0 | -2.3 | 8.7 |
 | NORMAN | 3 | 3 | 1.0 | 0.0 | 0.0 |
-| WINONA | 3 | 2 | 1.0 | -3.5 | 7.0 |
+| WINONA | 3 | 2 | 1.7 | -1.3 | 11.7 |
+| TATE_AND_LIZA | 2 | 1 | 1.5 | -1.0 | 5.5 |
 
 ## flying-average-0-r2x54
 
@@ -34,6 +35,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-5 above; before: 6 wild, 24 trainers, 50 min)
   - CORVIKNIGHT:38 NOCTOWL:38 NOCTOWL:38 SWELLOW:38 HAWLUCHA:38 PELIPPER:38
   - against DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
+- **TATE_AND_LIZA, try 1: won** (-2 above; before: 6 wild, 38 trainers, 124 min)
+  - CORVIKNIGHT:46 NOCTOWL:46 SWELLOW:47 HAWLUCHA:45 PELIPPER:45 NOCTOWL:47
+  - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 
 ## flying-average-1-r2x54
 
@@ -58,6 +62,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: lost** (+1 above; before: 4 wild, 9 trainers, 27 min)
   - NOCTOWL:41 SWELLOW:42 HAWLUCHA:40 ALTARIA:36 NOIBAT:38 GLIGAR:44
   - against DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
+- **WINONA, try 3: won** (+3 above; before: 6 wild, 5 trainers, 23 min)
+  - GLIGAR:46 SWELLOW:43 HAWLUCHA:41 ALTARIA:39 NOIBAT:39 NOCTOWL:44
+  - against DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
 
 ## flying-average-2-r2x54
 
@@ -79,3 +86,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-2 above; before: 8 wild, 31 trainers, 72 min)
   - NOCTOWL:41 HAWLUCHA:40 STARAPTOR:39 SWELLOW:40 JUMPLUFF:39 COMBEE:39
   - against DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
+- **TATE_AND_LIZA, try 1: lost** (+0 above; before: 5 wild, 38 trainers, 92 min)
+  - JUMPLUFF:48 HAWLUCHA:49 STARAPTOR:46 SWELLOW:47 NOCTOWL:46 COMBEE:45
+  - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **TATE_AND_LIZA, try 2: won** (+0 above; before: 0 wild, 0 trainers, 2 min)
+  - JUMPLUFF:49 HAWLUCHA:49 STARAPTOR:47 SWELLOW:48 NOCTOWL:47 COMBEE:47
+  - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49

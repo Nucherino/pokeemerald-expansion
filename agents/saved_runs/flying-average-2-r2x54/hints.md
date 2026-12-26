@@ -1,0 +1,1 @@
+- [5:52, 6 badges, SlateportCity_Harbor] At Slateport Harbor, Capt Stern says Team Aqua stole his Submarine Explorer and Archie says they are back at their hideout in Lilycove. The quest says the sea to Mossdeep is blocked and Stern needs me at the harbor. Where does the story go next?
