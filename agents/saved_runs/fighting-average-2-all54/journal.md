@@ -54,3 +54,11 @@
 - [6:17, 6 badges, MagmaHideout_2F_1R] (auto) Caught: RIOLU:42. Party: MACHAMP:42 MIENSHAO:46 MEDICHAM:43 LEDIAN:44 CRABRAWLER:43 HARIYAMA:46.
 - [6:46, 6 badges, LavaridgeTown_PokemonCenter_1F] [6:45, 6 badges, MagmaHideout_4F] Beat Tabitha and Maxie in Magma Hideout (Maxie's team: Mightyena, Crobat, Camerupt). Next: Capt. Stern at Slateport harbor (sea to Mossdeep). Party: Hariyama L47, Mienshao L47, Medicham L45, Ledian L46, Machamp L43, Riolu L43.
 - [7:12, 6 badges, AquaHideout_B1F] [take-over, AquaHideout_B1F] Resumed run. Party L44-49 (Hariyama 49, Mienshao 48, Medicham 46, Ledian 47, Machamp 45, Riolu 44). 6 badges. Next: Team Aqua hideout (Lilycove cove) then sea to Mossdeep.
+- [8:14, 6 badges, MossdeepCity_PokemonCenter_1F] [take-over, MossdeepCity_Mart] Resumed. 6 badges. Party L49-53 (Hawlucha 51, Hariyama 52, Medicham 51, Mienshao 53, Machamp 49, Ledian 52). Next: Mossdeep Gym (Tate & Liza, Psychic).
+- [8:33, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: HAWLUCHA:52 HARIYAMA:53 MEDICHAM:52 MIENSHAO:54 MACHAMP:50 LEDIAN:53. Theirs: CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [8:36, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [8:36, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: HAWLUCHA:52 HARIYAMA:53 MEDICHAM:53 MIENSHAO:54 MACHAMP:51 LEDIAN:53.
+- [8:37, 7 badges, MossdeepCity_PokemonCenter_1F] [MossdeepCity_PokemonCenter_1F] Badge 7 (Mind Badge) won vs Tate&Liza, TM45 Calm Mind. Review+ui filed. Next: Team Magma raid at Mossdeep Space Center; join Steven vs Maxie. Party L51-54, all healed.
+- [8:45, 7 badges, MossdeepCity_PokemonCenter_1F] [8:50, 7 badges, MossdeepCity_PokemonCenter_1F] Helped Steven vs Maxie at Space Center (won). Hariyama fainted in that fight, healed. Next: Steven's house in Mossdeep (story gift). Party L51-55.
+- [8:48, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:56, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).

@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 3 | 1.0 | 1.0 | 11.3 |
 | NORMAN | 3 | 3 | 1.0 | 1.3 | 1.7 |
 | WINONA | 3 | 3 | 1.0 | 1.3 | 5.0 |
-| TATE_AND_LIZA | 1 | 1 | 1.0 | 3.0 | 3.0 |
+| TATE_AND_LIZA | 3 | 3 | 1.0 | 4.3 | 6.3 |
 
 ## fighting-average-0-all54
 
@@ -44,6 +44,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+4 above; before: 6 wild, 39 trainers, 84 min)
   - LUCARIO:47 LEDIAN:45 PRIMEAPE:42 CRABRAWLER:42 HAWLUCHA:41 MACHAMP:41
   - against JUMPLUFF:38 CHATOT:38 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
+- **TATE_AND_LIZA, try 1: won** (+5 above; before: 7 wild, 54 trainers, 104 min)
+  - LUCARIO:54 LEDIAN:53 PRIMEAPE:51 CRABRAWLER:50 MACHAMP:51 HAWLUCHA:48
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 
 ## fighting-average-1-all54
 
@@ -101,3 +104,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+0 above; before: 5 wild, 38 trainers, 78 min)
   - HARIYAMA:43 MIENSHAO:43 MEDICHAM:40 LEDIAN:42 CRABRAWLER:40 MACHAMP:39
   - against JUMPLUFF:38 CHATOT:38 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
+- **TATE_AND_LIZA, try 1: won** (+5 above; before: 9 wild, 86 trainers, 163 min)
+  - HAWLUCHA:52 HARIYAMA:53 MEDICHAM:52 MIENSHAO:54 MACHAMP:50 LEDIAN:53
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
