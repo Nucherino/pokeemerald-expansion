@@ -22,6 +22,10 @@ blocks below are history.
   (the Mega practice fight), ANI-030 (hits you can feel; a clip to the owner first), UI-027 (the aura: three drawn
   versions to the owner first). The owner said no to I3, I5, I9, I11 and I14 to I17.
 - GitHub's automatic checks are off, so the whole set is run by hand before `dev` goes to `master`.
+- `master` is at `68bd250a39` (Dec 26, 20:25 UTC): round 3's wording and tool fixes, checked by hand (unit tests 5751
+  passed and 0 failed, smoke 55 of 55, the three tool checks, story check 18 of 18 types clean, documents 0 missing).
+  One command may run two hours at most here: the story check for all 18 types takes longer when coders share the
+  machine, so run it in two halves.
 
 
 **Dec 24, late.** The repository was reorganised for readers: `app/` the game, `tests/` the checks, `agents/` the AI
