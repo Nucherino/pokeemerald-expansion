@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 01:10
+# Agent reports, Dec 26 01:25
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -7,10 +7,10 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### fairy-average-1-all54 (8 badges, done)
 - **9:43 Route119_WeatherInstitute_2F**: Route119 Weather Institute 2F: the WeatherScientist's dialogue cuts off mid-sentence ("...the drought stays until you…") and repeats the same line on every A press, so the rest of the instruction is never shown. Tried: interacting twice from the same spot.
 
-### fairy-average-2-all54 (8 badges, playing)
+### fairy-average-2-all54 (8 badges, done)
 - **8:22 MossdeepCity_PokemonCenter_1F**: In ShoalCave_LowTideEntranceRoom, heal() twice reported 'Something blocks the way to VerdanturfTown_PokemonCenter_1F: going round in a loop' (wild Vulpix/Sylveon/Rhyhorn nearby, not blocking the route). Worked only after stepping out the door to Route125 and then heal() flew to Mossdeep's Center.
 
-## Issues (3)
+## Issues (4)
 
 ### fairy-average-0-all54 (8 badges, done)
 - **2:51 MauvilleCity_PokemonCenter_1F**: Wattson's gym: Magneton (Electric/Steel) takes half damage from Fairy moves (x0.5 in type_chart), so a Fairy-only team has almost nothing that hits it except Granbull's Fire Fang. Togetic and Azumarill are also 2x weak to Electric (flying, water). Our 27-level team was swept by Manectric L25 + Magneton L23, Shock Wave did about 24 to a fresh Clefairy. Hard to see a clear answer for a monotype Fairy run without more levels or a Fire move.
@@ -18,12 +18,13 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### fairy-average-1-all54 (8 badges, done)
 - **1:31 SlateportCity_OceanicMuseum_2F**: Capt. Stern's errand: Dock said Stern went off somewhere; the Shipyard, Harbor and city were empty of him. He was only in the Oceanic Museum 2F (Team Aqua grunt there), which nothing pointed to. A hint in the quest log or a look-for note would save a long search.
 
-### fairy-average-2-all54 (8 badges, playing)
+### fairy-average-2-all54 (8 badges, done)
 - **3:39 MeteorFalls_1F_1R**: Wild Misdreavus (Ghost/Fairy, Lv31): catch(pokemon=MISDREAVUS, ball=GREAT_BALL) threw all 3 Great Balls at full HP and missed, and the Misdreavus's Mean Look trapped my team; the catch tool did not weaken it first. Then my attack KO'd it by accident. Consider weakening before throwing or a clearer message about the ball count.
+- **11:29 VictoryRoad_B2F**: After Earthquake KO'd a wild Mawile during a catch attempt, the battle text read "Aaa used the Great Ball." with no catch and no Mawile caught; the catch flow seems to have stalled and the ball was not clearly thrown. Minor, but confusing.
 
 ## Ideas (0)
 
-## Reviews (26)
+## Reviews (28)
 
 ### fairy-average-0-all54 (8 badges, done)
 - **0:57 RustboroCity_Gym**: Score 3 of 5. The first badge came after a lot of losses: the rival fight on Route 103, Petalburg Woods grunts, James, and Winston in the Petalburg Center all sent me back, and the Fairy-only pool is thin early, so Togepi carried most fights at low level. Fun moments: Togepi learning Life Dew and Draining Kiss, and catching Cleffa in Petalburg Woods. It dragged in the stretch from Petalburg to Rustboro, where a few wild Poochyena fights were close to losing. Confusing: it was not clear which early trainers were worth fighting. The fairy type feels good with Sweet Kiss and Draining Kiss, but Pound and Rock-type matchups make the Roxanne fight slow.
@@ -47,7 +48,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:17 SootopolisCity_Gym_1F**: 8/10. Sootopolis's Gym battle with Juan was a fair, well-paced fight after a long lead-in, and the Rain Badge came with a nice TM. Dialogue on the Maxie/Archie lap was a bit repetitive, and the water-locked city is confusing to reach without a clear pointer. The all-Fairy monotype theme is a lot of fun to build around.
 - **12:49 EverGrandeCity_HallOfFame**: 8/10. The run to the Hall of Fame was enjoyable: the Elite Four and Champion were fair, and Glacia's team was the hardest fight, which took two tries with a manual plan. Wallace's last fight was the big spike: Mega Gyarados (Earthquake for about 280 on Azumarill, Waterfall one-shot Diancie, Crunch one-shot Gardevoir) cleared three of my Pokémon before Floette's Moonblast and Rapidash's Dazzling Gleam finished it. The Mega Gyarados typing in the battle panel reads Water/Flying although its Crunch is a Dark move, which made the matchup hard to read. The Hall of Fame and credits work well; the credits are long but skippable.
 
-### fairy-average-2-all54 (8 badges, playing)
+### fairy-average-2-all54 (8 badges, done)
 - **0:32 RustboroCity_Gym**: Score 4/5. Fun: the Fairy monotype is a fresh challenge and the Exp Share keeps the team climbing; Roxanne's rock team felt fair. Dragged: long 16-turn fights with weak Draining Kiss PP, and Fidough fainted in the gym, so the team needed a heal. Confusing: the early road order (Petalburg, Route 104, Rustboro) was not clear to me from the log. Team: Fidough and Snubbull are carrying; I need more Fairy catches and a better damage move before Wattson and beyond.
 - **1:18 DewfordTown_Gym**: Score 4/5. Fun: the Monotype fairy team works well against Brawly's fighting types, and Draining Kiss and Play Rough feel strong; the Exp Share spreads levels nicely. Dragged: the walk back and forth between Rustboro, Petalburg and Dewford, plus the sailing, feels long with no quick way across. Confusing: the Exp Share messages and the 'move wants a slot' prompt for Fidough's Work Up were easy to misread. Team: fairy types are fun but Croagunk's Venoshock is brutal against them, so the team needs bulk and a couple of Water or Steel options.
 - **1:55 MauvilleCity_Gym**: Score 4/5. Fun: the fairy team (Azumarill, Granbull, Dachsbun, Clefairy) feels strong and characterful, and the Dewford rematch and Wattson's Dynamo Badge came together nicely. Dragged: the first gym attempt was a loss to Voltorb/Magneton/Electrike/Manectric, and the stretch between Slateport and Mauville needed grinding. Confusing: nothing major, though it's easy to forget which Pokémon are weak to Electric (most of my team is). Team and type: Fairy is great offensively (Dragon, Fighting, Dark immunity) but Electric and Poison hit hard; I'd like more fairy-type options before Route 117.
@@ -56,6 +57,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:58 FortreeCity_Gym**: 8/10. The stretch from Route 120 to Fortree was fun: the Fairy team feels good with Granbull, Dachsbun and Azumarill, and each gym asks for a different answer. Winona's all-flying team was a fair wall: my first attempt lost in 6 turns because most of my moves were neutral to flyers. Rock Tomb (TM06) and Overheat from TMs turned it around, and Azumarill's Bubble Beam finished it since Swablu is Fairy/Flying. The team felt powerful, but bosses are close to my level, so a loss costs real money and time. The TM "forget" prompt is easy to misuse: I gave up Ice Fang by accident, because the move it deletes is not clear before confirming.
 - **7:33 MossdeepCity_Gym**: 8/10. The Mossdeep gym stretch was fun: the psychic trainers along the way (Nicholas's Slowking, Virgil's Gardevoir, Hannah's Espeon) gave real variety, and the twins' double battle with Claydol, Xatu and then Lunatone and Solrock felt like a proper finale. It dragged a little on the walk through trainers and the tool's long walks between them (go took several minutes of waiting), and the gym's layout with its trick-house statues was hard to read from the map. The Fairy team felt powerful against these bosses, but Dachsbun and Rapidash both fainted at the end, so the twins are a serious test for a team that has not been healed in between.
 - **9:02 SootopolisCity_Gym_1F**: 8/10 Juan's Gym was a satisfying finish to the Hoenn badges: his Water team (Tentacruel, Ludicolo, Gorebyss, Whiscash, Walrein, Kingdra) fell to a fairy team in 21 turns, and his line about "a whole troupe of FAIRY types" is a nice touch. The Sky Pillar and Maxie/Archie/Wallace ending scene made the story feel like it's wrapping up, though the Sky Pillar top has no visible event until you walk to the sleeping Pokémon, so a hint or sign there would help. The monotype constraint is fun: Carbink (Rock/Fairy) is a welcome catch and keeps the team varied. Overall the run is long, but the pacing of the late game is good.
+- **12:27 EverGrandeCity_HallOfFame**: 8/10 Reached the Hall of Fame as Champion on a monotype FAIRY run: the fairy-type curve feels deliberate, with Azumarill, Granbull and Clefairy carrying most fights. Wallace's team (Gorebyss, Relicanth, Ludicolo, Whiscash, Milotic, Gyarados) beat me on try 1 and needed a rethink on try 2, which felt fair but tight. The Elite Four (Sidney, Phoebe, Glacia, Drake) was a satisfying gauntlet, and the team-building pressure of a single type made every catch matter. The credits are very long with many staff pages, and the reboot to the start-up logos afterwards was a little jarring.
+- **12:27 LittlerootTown_BrendansHouse_2F**: 8/10 Best: the fairy monotype team (Azumarill, Granbull, Clefairy, Dachsbun, Rapidash-Galar, Hatterene) felt strong and varied, and the Elite Four fights were fair. Worst: Wallace's team hit hard on try 1, and the team was underlevelled for him, so the first loss came from a late jump in strength rather than a clear lesson. Team felt powerful against most bosses, but Wallace needed a second try and Hatterene was a weak point at level 67. The credits are long and the game drops back to the title screen afterwards, which felt abrupt.
 
 ## Screens and menus (9)
 
@@ -68,7 +71,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:46 FortreeCity_Mart**: Shop BUY list (Fortree Mart): the layout is clear, with the item name and price on the left, a description and "In Bag" count on the right, and a pink header with the wallet. Small issue: only about seven items fit, and there is no scroll bar or "more below" cue, so the clerk's full list is easy to miss (Hyper Potion, Revive and Super Repel sit below the fold). Also the quantity prompt doesn't show the total cost before confirming. A scroll indicator and a total-price line in the quantity box would make it clearer.
 - **7:52 MossdeepCity_Gym**: PokéNav HOENN MAP full view: the map is readable, but the town names only show when the cursor is on them, and the fly and town markers are small and look alike, so it is hard to tell which towns I have visited. A change: label every visited town on the map and mark the Pokémon Centers and gyms with distinct icons.
 
-### fairy-average-2-all54 (8 badges, playing)
+### fairy-average-2-all54 (8 badges, done)
 - **0:32 RustboroCity_Gym**: Party screen (START > POKéMON): clear as it is. Each card shows type tags, level, HP bar with numbers, and a red FNT tag for a fainted one; the held item is shown too. Nothing to change, though the move list on the summary is hard to reach from it without many presses.
 - **1:18 DewfordTown_Gym**: START menu: the list is clear, but the menu has no labels for the party and bag counts, and the 'QUESTS' hint sits in a tiny box at top-left that is easy to miss. A small summary line (current location, badges, time) under the menu, and a larger font for the options, would make it more modern and easier to read at a glance.
 - **1:55 MauvilleCity_Gym**: Party screen (START > POKéMON, the 'Choose a POKéMON' cards): it looks clean, with type and status tags and HP bars that read well. The small grey 'Lv' and HP numbers are hard to read next to the bars, and the empty slots are just blank boxes. I'd make the level and HP numbers larger and show the HP as 'current/max' on one line.
@@ -95,7 +98,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:07 MarineCave_End**: Where is the third legendary Pokemon needed to open Victory Road (legends faced 2 of 3 so far: Enamorus and Diancie)? Which legend is it and where do I find it?
 - **11:57 EverGrandeCity**: Victory Road (B1F/B2F, Ever Grande) keeps looping back to Ever Grande City instead of reaching the Pokemon League; the Strength boulder at (22,25) on VictoryRoad_B1F won't push east from (21,25) and a breakable rock sits at (21,26).
 
-### fairy-average-2-all54 (8 badges, playing)
+### fairy-average-2-all54 (8 badges, done)
 - **1:27 SlateportCity_SternsShipyard_2F**: Captain Stern, who was sent the Devon parcel from Dock in Slateport Stern's Shipyard, is not in the shipyard; where is he?
 - **2:52 Route104**: Only 3 badges. Lavaridge road is blocked by two Magma grunts on Route 112 (story), Fortree needs a tree cut or water crossed, and Petalburg Norman needs 4 badges. Where do I get Cut or Surf, or what is the next story step?
 - **3:25 PetalburgWoods**: Route to Fortree / Route 119 from Petalburg Woods: go keeps giving up at PetalburgWoods (26,23) after 60 legs; Lavaridge road blocked by Magma grunts at Route112 (26,30); Petalburg Gym needs 4 badges.
