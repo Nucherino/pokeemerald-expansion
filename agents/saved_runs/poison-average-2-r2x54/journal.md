@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type POISON, starter MAREANIE:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_ProfessorBirchsLab] Started: starter Mareanie (POISON/WATER). Beat May on Route 103, got Pokedex, Exp Share, 5 Poke Balls. Plan: monotype POISON team; catch Nidoran F on Route 103, then Petalburg Gym (Norman, father).
+- [0:08, 0 badges, Route103] (auto) Caught: NIDORAN_F:2. Party: MAREANIE:6 NIDORAN_F:2.
+- [0:28, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: MAREANIE:12 NIDORAN_F:12.
+- [0:37, 0 badges, Route104] (auto) Caught: EKANS:10. Party: NIDORAN_F:14 MAREANIE:14 EKANS:10.
+- [0:39, 0 badges, RustboroCity_PokemonCenter_1F] [Rustboro, 0:39] Team: Nidoran F L14, Mareanie L14 (Poison/Water), Ekans L11 (caught Route 104). Heading to Roxanne (Rock). Bite (Dark) is our best move vs rock; Poison Sting resisted.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MAREANIE:14 EKANS:11 NIDORAN_F:15. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:49, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MAREANIE:15 EKANS:12 NIDORAN_F:15. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:50, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:50, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: MAREANIE:15 EKANS:13 NIDORAN_F:15.
+- [0:51, 1 badges, RustboroCity_PokemonCenter_1F] [0:50] Beat Roxanne, got STONE BADGE (1) and TM06 Rock Tomb. Team: Mareanie L15, Ekans L13, Nidoran F L15. Mareanie carried the fight with Bite and Potions. Next: heal in Rustboro, check "trouble in Rustboro" story, then Dewford (Brawly, Fighting). Poison team needs Fighting/Ground-proof answers; Bite and Peck help.
+- [1:02, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_MUDKIP: SPOINK:13 ABRA:15. Party: MAREANIE:16 EKANS:15 NIDORINA:16.
+- [1:02, 1 badges, RustboroCity_PokemonCenter_1F] [1:00] Got Devon Parts delivered; PokéNav received, May registered. LOST to May (Spoink L13, Abra L15) at Rustboro: poison weak to psychic. Team: Mareanie L16, Ekans L14, Nidorina L16 — only 3 Pokémon. Plan: catch more POISON types (Zubat, Venonat, Koffing, Grimer, Gulpin, Spinarak) on Route 104/116, reach 5-6 Pokémon, then Briney boat to Dewford (Brawly).
+- [1:06, 1 badges, Route104] (auto) Caught: EKANS:13. Party: MAREANIE:18 EKANS:16 NIDORINA:17 EKANS:13.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MAREANIE:19 EKANS:18 EKANS:16 NIDORINA:19. Theirs: MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16.
+- [1:25, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:25, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MAREANIE:19 EKANS:18 EKANS:17 NIDORINA:20.
+- [1:25, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle, Brawly) won at Dewford with Mareanie/Ekans x2/Nidorina L17-20. Team of 4 poison types, no Surf yet. Tentacool only in water (needs Surf). Next: Granite Cave/Steven letter, then Mt Chimney/Fortree etc. Consider catching more poison types (Zubat, Venonat, Koffing, Grimer, Seviper) for 6 slots.
+- [1:26, 2 badges, GraniteCave_B1F] (auto) Caught: ZUBAT:16. Party: MAREANIE:19 EKANS:18 EKANS:17 NIDORINA:20 ZUBAT:16.
+- [1:35, 2 badges, SlateportCity_PokemonCenter_1F] Badge 2 Knuckle. Got Poison Jab (Nidorina), Zubat caught in Granite Cave. Devon parts delivered at Oceanic Museum 2F (Stern). Next: Wattson, Mauville. Party: Mareanie 21, Ekans 19, Ekans 18, Nidorina 21, Zubat 17. Bug note: Poison Jab learn message shown twice.

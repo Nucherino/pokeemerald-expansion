@@ -1,0 +1,13 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type POISON, starter NIDORAN_M:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, LittlerootTown_ProfessorBirchsLab] Started poison monotype run. Starter Nidoran M (L5). Got Pokedex, Exp Share, 5 Poke Balls from May on Route 103 (rival fight vs Abra won). Next: see father at Petalburg Gym, then Route 104. Money 3300.
+- [0:09, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to CALVIN_1: POOCHYENA:5. Party: NIDORAN_M:5.
+- [0:12, 0 badges, Route102] (auto) Caught: NIDORAN_F:4. Party: NIDORAN_M:9 NIDORAN_F:4.
+- [0:13, 0 badges, Route102] (auto) Caught: EKANS:5. Party: NIDORAN_M:9 NIDORAN_F:6 EKANS:5.
+- [0:18, 0 badges, PetalburgCity_Gym] Party: NIDORAN_M L10, NIDORAN_F L7, EKANS L6 (all POISON). Met dad Norman in Petalburg Gym (he gives advice, gym leader for later). Wally's catch scene gave a temporary Zigzagoon which went back to Wally (not kept). Heading to Rustboro for Roxanne via Route 104 / Petalburg Woods.
+- [0:30, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: EKANS:8 NIDORAN_F:10 NIDORAN_M:12.
+- [1:09, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NIDORINO:19 NIDORINA:17 EKANS:16. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [1:11, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:11, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: NIDORINO:19 NIDORINA:18 EKANS:16.
+- [1:11, 1 badges, RustboroCity_Gym] Badge 1 (Stone, Roxanne) won with auto. Team: NIDORINO L19, NIDORINA L18, EKANS L16. Got TM06 Rock Tomb. Note: wild Route 104 now L11 (too weak to train). Poison is weak vs Rock/Ground; Bite (dark) is useful. Next: Route 116/Dewford route toward Dewford Town (Brawly). Team needs more poison types for variety.
+- [1:36, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: SPOINK:13 ABRA:15. Party: EKANS:17 NIDORINA:18 NIDORINO:20.
+- [1:36, 1 badges, RustboroCity_PokemonCenter_1F] Lost to MAY at Route 104 (rival, Spoink L13 + Abra L15). Abra's Psychic/Confusion is super effective vs POISON and two-shots our L17-20 team. Lesson: need more Poison mons (catch Zubat/Grimer/Koffing/Venonat etc.) and Peck/Bite coverage; Venoshock PP runs out. Team now: Nidorino L20, Nidorina L18, Ekans L17. Got Devon Parts delivered, Pokenav, Letter.

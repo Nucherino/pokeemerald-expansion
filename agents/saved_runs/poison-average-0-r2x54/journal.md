@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type POISON, starter BULBASAUR:5. In Prof. Birch's lab in Littleroot.
+- [0:18, 0 badges, PetalburgWoods] (auto) Caught: EKANS:9. Party: BULBASAUR:13 EKANS:9.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BULBASAUR:14 EKANS:12. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:27, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 AMAURA:12 NOSEPASS:14. Party: BULBASAUR:14 EKANS:13.
+- [0:27, 0 badges, RustboroCity_PokemonCenter_1F] Lost to ROXANNE (Geodude L11, Amaura L12, Nosepass L14) with Bulbasaur L14 alone on auto. Team: Bulbasaur L14 (Razor Leaf, Vine Whip), Ekans L12 (never used in gym). Plan: train to ~L18, play the rematch by hand, bring Ekans in. Poison-only team: catch Zubat/Roselia/Gulpin/Koffing/Grimer etc. when seen.
+- [0:30, 0 badges, Route104] (auto) Caught: NIDORAN_F:11. Party: EKANS:13 BULBASAUR:15 NIDORAN_F:11.
+- [0:37, 0 badges, Route104] Bulbasaur evolved into IVYSAUR L16 (grass/poison). Party now: Ivysaur L16, Ekans L14, Nidoran_F L13. Training on Route 104 with heals at Rustboro PC between sessions (wild fights chip HP fast). Next: Roxanne rematch once team ~L18.
+- [0:46, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: IVYSAUR:18 EKANS:15 NIDORAN_F:15. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: IVYSAUR:18 EKANS:15 NIDORAN_F:15.
+- [0:56, 1 badges, RustboroCity] BADGE 1 (Stone) won vs Roxanne with Ivysaur L18 (Razor Leaf one-shots the rocks). Got TM06 Rock Tomb. Team: Ivysaur L18, Ekans L15, Nidoran_F L15. Next story: trouble in Rustboro, then toward Dewford Town. Review and UI filed.
+- [1:06, 1 badges, RustboroCity_PokemonCenter_1F] Story: Devon Parts recovered from Team Aqua grunt in Rusturf Tunnel; Devon letter + Pokenav received from Mr Stone (Devon Corp 3F). Next: Mr Briney's house on Route 104 -> sail to Dewford, Brawly gym. Party: Ivysaur L19, Ekans L17, Nidorina L16.
+- [1:11, 1 badges, DewfordTown_PokemonCenter_1F] [1:11, 1 badge, DewfordTown] Sailed with Mr Briney (Route104_MrBrineysHouse) to Dewford. Party Ivysaur L19, Ekans L17, Nidorina L17. Next: Brawly gym in Dewford (Fighting type; our poison types are neutral to fighting). Healed.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: IVYSAUR:20 EKANS:18 NIDORINA:18. Theirs: MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: IVYSAUR:20 EKANS:18 NIDORINA:18. Theirs: MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16.
+- [1:19, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16. Party: IVYSAUR:20 EKANS:18 NIDORINA:18.
+- [1:20, 1 badges, DewfordTown_PokemonCenter_1F] Lost to BRAWLY_1 (Makuhita L16 Force Palm, Machop, Hawlucha, Meditite) at try 1 with Ivysaur L20, Ekans L18 (22hp), Nidorina L18 (5hp, low HP was the problem). Healed at Dewford PC. Plan: train team to ~L22 with full HP before rematch; use Potions earlier, don't send in low-HP mons.
+- [1:23, 1 badges, PetalburgCity_Mart] Dewford: no Mart, no grass (Route107 is water). Training ground is Route104 grass (via Briney boat). Bought 15 Potions + TM04 Venoshock at Petalburg Mart. Team Ivysaur L21, Ekans L18, Nidorina L19. Keep Ivysaur healthy; it dropped to 2hp in wild fights.
+- [1:26, 1 badges, Route104] (auto) Caught: TAILLOW:16. Party: IVYSAUR:22 EKANS:19 NIDORINA:19.
+- [1:27, 1 badges, Route104] (auto) Caught: EKANS:16. Party: IVYSAUR:22 EKANS:19 NIDORINA:20 EKANS:16.

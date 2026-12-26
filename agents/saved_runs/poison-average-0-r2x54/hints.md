@@ -1,0 +1,1 @@
+- [1:03, 1 badges, Route116] After Team Aqua stole Devon's goods on Route 116, I cannot find the thief to chase: where exactly does the story send me next on Route 116?
