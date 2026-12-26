@@ -1,0 +1,8 @@
+- [1:20, 2 badges, SlateportCity_SternsShipyard_2F] Devon's goods: Captain Stern is not in Stern's Shipyard (only scientists and Dock there). Where is Captain Stern now?
+- [6:00, 6 badges, LavaridgeTown_PokemonCenter_1F] Next says Team Magma hides on Jagged Pass below Mt Chimney, but Jagged Pass shows no hideout door and the sea to Mossdeep is blocked by Team Aqua's Wailmer at Lilycove. Where is the hideout entrance?
+- [6:10, 6 badges, MtChimney] Quest log says Team Magma hides on Jagged Pass below Mt Chimney and the sea to Mossdeep is blocked, but I am already inside the Magma Hideout at Mt Chimney area and cannot find the way to the sea; where exactly do I go next?
+- [7:15, 7 badges, Underwater_SeafloorCavern] Dove into Seafloor Cavern after Steven's house: only a submarine and empty water pool, no Team Aqua to find. Where does the story go next (Archie / Team Aqua)?
+- [8:20, 7 badges, SkyPillar_Top] On the top of Sky Pillar (SkyPillar_Top) Genesect was visible next to me once, then disappeared when I walked toward it and interact did nothing. How do I get the Genesect battle or event?
+- [8:52, 8 badges, SootopolisCity_Gym_1F] Juan says the League needs three of Hoenn's legendary Pokémon faced before Ever Grande City; I need to know where the legendary challenge starts and whether a bug-only team can handle it.
+- [9:20, 8 badges, Route125] Weather Scientist on Route 119 says heavy rain over Route 125, to SURF there and DIVE at the dark water to find the legendary; I dove at Route 125's underwater spot but found only small dead-end rooms. Where is the dark water dive spot?
+- [9:33, 8 badges, MarineCave_End] Which legendary Pokémon is still left to face for Victory Road (2 of 3 done), and where is it? The quest log says 'Legends faced: 2 of 3'.

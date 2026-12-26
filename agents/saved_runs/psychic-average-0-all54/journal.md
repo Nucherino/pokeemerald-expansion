@@ -1,0 +1,146 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type PSYCHIC, starter ABRA:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] Run resumed at Route 103 with ABRA L8 (only Pokemon). Following the story: meet Birch's child on Route 103, then back to the Littleroot lab.
+- [0:12, 0 badges, Route102] (auto) Caught: SPOINK:6. Party: ABRA:11 SPOINK:6.
+- [0:15, 0 badges, Route102] (auto) Caught: DROWZEE:8. Party: ABRA:12 SPOINK:8 DROWZEE:8.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SPOINK:15 DROWZEE:13 KADABRA:16. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:40, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:40, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SPOINK:15 DROWZEE:13 KADABRA:16.
+- [0:40, 1 badges, RustboroCity_Gym] [Rustboro] Beat Roxanne, got STONE BADGE (1). Team: Spoink, Drowzee, Kadabra (Abra evolved L16). Healed at Rustboro PC. Next: Devon/Rustboro story, then Dewford/Petalburg gyms.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: KADABRA:19 DROWZEE:17 SPOINK:18. Theirs: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: KADABRA:19 DROWZEE:18 SPOINK:19.
+- [1:12, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won vs Brawly at Dewford. Team: Kadabra L19, Drowzee L17, Spoink L18 (3 only, need more PSYCHIC catches). Next: Petalburg/Norman? check state Next. Catch Psychic types (Meditite line, Mime, Abra, Ralts etc.).
+- [1:15, 2 badges, GraniteCave_1F] (auto) Caught: GOTHITA:16. Party: KADABRA:20 DROWZEE:18 SPOINK:19 GOTHITA:16.
+- [1:16, 2 badges, GraniteCave_B1F] (auto) Caught: MIME_JR:16. Party: KADABRA:20 DROWZEE:18 SPOINK:19 GOTHITA:16 MIME_JR:16.
+- [1:17, 2 badges, GraniteCave_B1F] (auto) Caught: SMOOCHUM:16. Party: KADABRA:21 DROWZEE:18 SPOINK:19 GOTHITA:16 MIME_JR:16 SMOOCHUM:16.
+- [1:18, 2 badges, GraniteCave_B1F] (auto) Caught: ABRA:15. Party: KADABRA:21 DROWZEE:18 SPOINK:20 GOTHITA:16 MIME_JR:16 SMOOCHUM:16.
+- [1:35, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: SHUPPET:17 BRAMBLIN:17 GASTLY:19. Party: MIME_JR:19 DROWZEE:21 SPOINK:22 GOTHITA:20 SMOOCHUM:18 KADABRA:23.
+- [1:36, 2 badges, SlateportCity_PokemonCenter_1F] Slateport: Devon parts already delivered (Stern done). Lost to May's Route 110 rival because go walked into it with party at low HP (not healed). Lesson: heal before any go across routes. Next: Mauville Wattson gym (3rd badge).
+- [1:48, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: BUTTERFREE:18 SLOWBRO_GALAR:18 GALLADE:20. Party: KADABRA:25 DROWZEE:23 SPOINK:24 GOTHITA:22 SMOOCHUM:21 MIME_JR:20.
+- [1:51, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: BUTTERFREE:18 SLOWBRO_GALAR:18 GALLADE:20. Party: KADABRA:25 DROWZEE:23 SPOINK:24 GOTHITA:22 SMOOCHUM:21 MIME_JR:20.
+- [1:59, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: BUTTERFREE:18 SLOWBRO_GALAR:18 GALLADE:20. Party: KADABRA:25 DROWZEE:23 SPOINK:24 GOTHITA:22 SMOOCHUM:21 MIME_JR:20.
+- [2:02, 2 badges, Route110] (auto) Caught: BUTTERFREE:21. Party: SPOINK:26 DROWZEE:24 KADABRA:25 GOTHITA:23 SMOOCHUM:22 MIME_JR:21.
+- [2:07, 2 badges, Route110] (auto) Caught: MEDITITE:22. Party: BUTTERFREE:22 DROWZEE:25 KADABRA:26 GOTHITA:24 SMOOCHUM:23 SPOINK:26.
+- [2:21, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: BUTTERFREE:25 HYPNO:26 KADABRA:26 GOTHITA:25 SPOINK:28 SMOOCHUM:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:25, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:25, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: BUTTERFREE:25 HYPNO:26 KADABRA:27 GOTHITA:25 SPOINK:28 SMOOCHUM:26.
+- [2:26, 3 badges, MauvilleCity_Gym] [2:2x, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo) won vs Wattson with auto. Party: HYPNO (ex-Drowzee), KADABRA 26, GOTHITA 25, SPOINK 28, BUTTERFREE 25, SMOOCHUM 25. Next: Route 112 / Fortree / Rustboro? check state. Lesson: heal via heal() moves you away from gym; re-walk with go.
+- [2:49, 3 badges, Route112] (auto) Caught: INKAY:25. Party: BUTTERFREE:28 HYPNO:28 KADABRA:28 GOTHITA:27 SPOINK:29 SMOOCHUM:27.
+- [2:52, 3 badges, MauvilleCity_PokemonCenter_1F] [2:52, 3 badges, Route111] Resumed run. Party: BUTTERFREE 28, HYPNO 28, KADABRA 28, GOTHITA 27, SPOINK 29, SMOOCHUM 27 (+INKAY 25 caught on Route 112 may be in PC). Plan: heal, then next gym (Lavaridge/Flannery via Route 112 path).
+- [3:26, 3 badges, FallarborTown_PokemonCenter_1F] [3:25, 3 badges, Fallarbor] Meteor Falls guardian trial 1/3 passed: got Espeon (Psychic, strong, Swift never misses) and Master Ball + Mind Plate. Spoink evolved to GRUMPIG, Smoochum to JYNX. Team now: Kadabra, Hypno, Butterfree, Grumpig, Jynx, Espeon (Gothita + Mime etc in PC). Rabsca fainted before a catch (I should catch at low HP, with balls, before KO). Next: 2 more guardians, then Team Magma on Mt Chimney, then Lavaridge gym (Flannery). Petalburg Norman needs 4 badges.
+- [3:45, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: JYNX:30 HYPNO:32 BUTTERFREE:31 GRUMPIG:34 ESPEON:31 KADABRA:32. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:48, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: JYNX:30 HYPNO:32 BUTTERFREE:32 GRUMPIG:34 ESPEON:31 KADABRA:32. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: JYNX:30 HYPNO:32 BUTTERFREE:32 GRUMPIG:34 ESPEON:32 KADABRA:33.
+- [3:50, 4 badges, LavaridgeTown_PokemonCenter_1F] [3:50, 4 badges (Heat), LavaridgeTown] Beat Flannery. Lost Butterfree early (Bug resisted by Fire; Torkoal Lava Plume kills Bug/Psychic). Hypno and Grumpig did the work; Espeon Psybeam then Kadabra Psyshock finished. Next gym: Norman in Petalburg (Route 104/Petalburg). Team: Jynx 30, Hypno 32, Butterfree 32, Grumpig 34, Espeon 32, Kadabra 33. Consider TM99 Overheat only for Grumpig/Espeon? (Overheat cuts Sp.Atk.)
+- [4:05, 4 badges, PetalburgCity_PokemonCenter_1F] [run start of this session, 4:04, 4 badges, PetalburgCity_Gym] Resumed at Petalburg Gym (Norman, badge 5 next). Party: Espeon 33, Hypno 33, Butterfree 33, Grumpig 36, Kadabra 34, Jynx 32. Plan: heal, challenge Norman.
+- [4:05, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: ESPEON:33 HYPNO:33 BUTTERFREE:33 GRUMPIG:36 KADABRA:34 JYNX:32. Theirs: DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33.
+- [4:09, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:09, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: ESPEON:34 HYPNO:34 BUTTERFREE:33 GRUMPIG:36 KADABRA:35 JYNX:33.
+- [4:10, 5 badges, PetalburgCity_PokemonCenter_1F] [4:10, 5 badges (Balance), PetalburgCity_WallysHouse] Norman beaten with auto. Got Surf HM03, Vs Seeker, TM34 Facade. Next: Team Aqua at Weather Institute on Route 119 (story). Kadabra now knows Psychic.
+- [5:06, 5 badges, Route110] (auto) Caught: GOTHORITA:34. Party: ESPEON:36 HYPNO:38 BUTTERFREE:37 GRUMPIG:41 JYNX:37 ALAKAZAM:40.
+- [5:34, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: ALAKAZAM:44 HYPNO:42 BUTTERFREE:40 GRUMPIG:43 JYNX:40 ESPEON:39. Theirs: JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:37, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:37, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ALAKAZAM:45 HYPNO:43 BUTTERFREE:40 GRUMPIG:44 JYNX:41 ESPEON:40.
+- [5:38, 6 badges, FortreeCity_PokemonCenter_1F] [Fortree] Badge 6 (Feather) won vs Winona with auto. Party: Alakazam 45, Hypno 43, Butterfree 40, Grumpig 44, Jynx 41, Espeon 40. Kecleon blocking Fortree gym path needs Devon Scope (used it, it fled). Next: Mossdeep/Sootopolis route; check Next in state.
+- [6:23, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:27, 6 badges, LavaridgeTown_PokemonCenter_1F] [6:27, 6 badges, MtChimney] Resumed. Team: Grumpig 48, Hypno 47, Butterfree 44, Espeon 44, Alakazam 48, Jynx 44. Next: Team Magma on Jagged Pass (below Mt Chimney), then sea to Mossdeep.
+- [6:33, 6 badges, MagmaHideout_2F_2R] (auto) Caught: HATTERENE:42. Party: GRUMPIG:49 HYPNO:47 BUTTERFREE:44 ESPEON:45 ALAKAZAM:48 JYNX:45.
+- [6:36, 6 badges, MagmaHideout_2F_1R] (auto) Caught: ORBEETLE:42. Party: GRUMPIG:49 HYPNO:47 BUTTERFREE:44 ESPEON:45 ALAKAZAM:49 JYNX:45.
+- [6:47, 6 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to TABITHA_MAGMA_HIDEOUT: GOLBAT:37 WEEZING:37 MIGHTYENA:37 CACTURNE:37 CAMERUPT:38. Party: GRUMPIG:50 HYPNO:48 BUTTERFREE:45 ESPEON:45 ALAKAZAM:49 JYNX:46.
+- [6:52, 6 badges, MagmaHideout_4F] [6:48] Lost to Tabitha with auto (Psychic types weak to Dark/Poison), then healed and beat her on a retry (9 turns). Next: Jagged Pass / Maxie. Note Maxie in MagmaHideout still unbeaten as of notes.
+- [6:56, 6 badges, MagmaHideout_4F] [6:55] Beat MAXIE at MagmaHideout_4F manually (Mightyena Crunch is 2x on Psychic types; Dark immune to Psychic, use Power Gem). Grumpig learned Psychic (replaced Psybeam). Next: Jagged Pass, then sea to Mossdeep.
+- [7:00, 6 badges, SlateportCity_Harbor] [7:00] Stern scene done at Slateport harbor (Aqua stole submarine). Next: Lilycove City, Team Aqua hideout in the cove (Surf). Healed at Lavaridge before Jagged Pass.
+- [7:16, 6 badges, LilycoveCity_PokemonCenter_1F] [7:16, 6 badges, LilycoveCity_PokemonCenter_1F] Beat Team Aqua hideout grunts and Admin Matt (Lilycove cove hideout). Next: Mossdeep Gym (twins), by sea.
+- [7:38, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GRUMPIG:55 HYPNO:51 BUTTERFREE:49 ESPEON:48 ALAKAZAM:52 JYNX:49. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [7:42, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:42, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GRUMPIG:56 HYPNO:52 BUTTERFREE:50 ESPEON:49 ALAKAZAM:52 JYNX:50.
+- [7:43, 7 badges, MossdeepCity_Gym] [7:43, 7 badges, MossdeepCity_Gym] Won MIND badge vs Tate&Liza (auto; Claydol/Xatu/Gardevoir/Lunatone/Solrock). Got TM45 Calm Mind. Next: Team Magma raiding Mossdeep Space Center, join Steven upstairs vs Maxie.
+- [7:51, 7 badges, MossdeepCity_SpaceCenter_2F] [7:51, 7 badges, MossdeepCity_SpaceCenter_2F] Beat Team Magma at Mossdeep Space Center: Steven joined (double battle), Maxie beaten (Dark immune to Psychic: used Grumpig Power Gem/Butterfree idea). Next: Steven's house in Mossdeep.
+- [7:52, 7 badges, MossdeepCity_StevensHouse] [7:51, 7 badges, MossdeepCity_PokemonCenter_1F] Resumed the run from notes. Next: Steven's house in Mossdeep. Have only a Master Ball, no regular Poke Balls: buy some in a Mart before catching.
+- [8:07, 7 badges, SeafloorCavern_Room1] (auto) Caught: METAGROSS:49. Party: GRUMPIG:59 HYPNO:53 BUTTERFREE:51 ESPEON:50 ALAKAZAM:54 JYNX:51.
+- [8:08, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:17, 7 badges, SeafloorCavern_Room1] (auto) Caught: SLOWPOKE_GALAR:49. Party: GRUMPIG:60 HYPNO:54 BUTTERFREE:51 ESPEON:51 ALAKAZAM:54 METAGROSS:49.
+- [8:28, 7 badges, CaveOfOrigin_1F] (auto) Caught: REUNICLUS:49. Party: GRUMPIG:61 HYPNO:55 BUTTERFREE:52 ESPEON:52 ALAKAZAM:55 METAGROSS:49.
+- [8:35, 7 badges, MossdeepCity] [8:35, 7 badges, MossdeepCity] Resumed from notes. Party: GRUMPIG:61 HYPNO:55 BUTTERFREE:52 ESPEON:52 ALAKAZAM:55 METAGROSS:49 CHIMECHO:54 (state shows 6 slots; check). Quest: Sky Pillar needs three trials (2 of 3 done); next is Wyrdeer in Mossdeep City.
+- [8:36, 7 badges, MossdeepCity_Mart] Bought 10 Ultra Balls at Mossdeep Mart (no Poke Balls sold here). Wyrdeer (wild, Normal/Psychic Lv54) at MossdeepCity (51,16) is the Sky Pillar gate; ran from it once, it waits.
+- [8:49, 7 badges, SkyPillar_3F] (auto) Caught: LUNATONE:49. Party: GRUMPIG:63 HYPNO:56 ESPEON:52 ALAKAZAM:56 CHIMECHO:54 WYRDEER:54.
+- [8:51, 7 badges, PacifidlogTown_PokemonCenter_1F] [8:50, 7 badges] Resumed. At SkyPillar_Top. Party: GRUMPIG L63, HYPNO L56, ESPEON L52, ALAKAZAM L56, CHIMECHO L54, WYRDEER L54. Next: go to Sootopolis, hear Maxie and Archie.
+- [8:51, 7 badges, Route131] (auto) Caught: VELUZA:49. Party: GRUMPIG:63 HYPNO:56 ESPEON:53 ALAKAZAM:56 CHIMECHO:55 WYRDEER:54.
+- [8:55, 7 badges, SootopolisCity_PokemonCenter_1F] [8:55, 7 badges] Maxie and Archie/Wallace talk done in Sootopolis; got HM07 Waterfall. Caught VELUZA (went to PC box1, party full). Next: Juan's Gym in Sootopolis (8th badge).
+- [8:55, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GRUMPIG:63 HYPNO:56 ESPEON:53 ALAKAZAM:56 CHIMECHO:55 WYRDEER:54. Theirs: CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58.
+- [8:59, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GRUMPIG:63 HYPNO:56 ESPEON:54 ALAKAZAM:57 CHIMECHO:55 WYRDEER:55. Theirs: CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58.
+- [9:02, 7 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to JUAN_1: CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58. Party: GRUMPIG:64 HYPNO:56 ESPEON:54 ALAKAZAM:57 CHIMECHO:56 WYRDEER:55.
+- [9:04, 7 badges, SootopolisCity_PokemonCenter_1F] [9:03, 7 badges, SootopolisCity_PokemonCenter_1F] Lost to JUAN (Water team: Crawdaunt, Ludicolo, Gorebyss, Whiscash, Walrein, Kingdra). Cause: fought low HP, Ludicolo Surf/Ice Beam too strong. Fix: TM14 Shock Wave taught to Grumpig (replaced Power Gem) and Alakazam (replaced Future Sight). Healed; rematching Juan turn by turn.
+- [9:04, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 2. Party: GRUMPIG:64 HYPNO:56 ESPEON:54 ALAKAZAM:57 CHIMECHO:56 WYRDEER:55. Theirs: CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58.
+- [9:06, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 2. Party: GRUMPIG:64 HYPNO:56 ESPEON:54 ALAKAZAM:57 CHIMECHO:56 WYRDEER:55. Theirs: CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58.
+- [9:08, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:08, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GRUMPIG:65 HYPNO:57 ESPEON:55 ALAKAZAM:58 CHIMECHO:57 WYRDEER:55.
+- [9:09, 8 badges, SootopolisCity_Gym_1F] [9:20, 8 badges, SootopolisCity_Gym_1F] Beat Juan (Rain Badge, TM95 Hydro Pump). Lost Wyrdeer in last fight. Party: GRUMPIG L64 (low HP), HYPNO L57, ESPEON L55, ALAKAZAM L58, CHIMECHO L56, WYRDEER L55 (fainted, needs heal). Next: fly to Ever Grande City; League needs three legendary Pokemon trials (Juan said). Heal at Sootopolis Pokemon Center first.
+- [9:16, 8 badges, CaveOfOrigin_B1F] (auto) Caught: LATIAS:50. Party: ALAKAZAM:60 HYPNO:58 ESPEON:56 WYRDEER:56 CHIMECHO:57 GRUMPIG:65.
+- [9:16, 8 badges, CaveOfOrigin_B1F] [9:20, 8 badges] Caught LATIAS (Master Ball) in Cave of Origin B1F; it is in PC box1 (party full). Plan: swap Latias in for Wyrdeer at a Pokemon Center PC. Next legends: storm cave via Route119 Weather Institute 2F (WeatherScientist), then Terra/Marine cave bosses. Then 4 gym rematches.
+- [9:17, 8 badges, CaveOfOrigin_1F] (auto) Caught: WOOBAT:61. Party: ALAKAZAM:60 HYPNO:58 ESPEON:56 WYRDEER:56 CHIMECHO:57 GRUMPIG:65.
+- [9:25, 8 badges, FallarborTown_PokemonCenter_1F] [9:25] 8 badges. Swapped LATIAS L50 into party slot 6 for WYRDEER (Wyrdeer now in PC). Party: ALAKAZAM60 HYPNO58 ESPEON56 CHIMECHO57 GRUMPIG65 LATIAS50. Heading to Route119 Weather Institute for the storm-cave legend.
+- [9:36, 8 badges, Route118] (auto) Caught: RAPIDASH_GALAR:46. Party: ESPEON:57 HYPNO:59 ALAKAZAM:60 CHIMECHO:57 GRUMPIG:66 LATIAS:50.
+- [9:50, 8 badges, TerraCave_End] (auto) Caught: DEOXYS_NORMAL:54. Party: GRUMPIG:67 HYPNO:60 ALAKAZAM:61 CHIMECHO:58 ESPEON:58 LATIAS:51.
+- [9:50, 8 badges, TerraCave_End] [9:50] Caught RAPIDASH_GALAR (totem, Route118, in PC box1) and beat Maxie (Terra cave) and caught DEOXYS_NORMAL L54 with Master Ball (in PC box1). Legends now ~2 of 3. Next: storm() for the 3rd legend (marine cave, Kyogre-type). Espeon was KO'd by grunts in Terra cave: used MAX_REVIVE.
+- [9:52, 8 badges, Route119] (auto) Caught: BRONZONG:61. Party: GRUMPIG:67 HYPNO:60 ALAKAZAM:61 CHIMECHO:58 ESPEON:58 LATIAS:51.
+- [10:17, 8 badges, MarineCave_End] (auto) Caught: CRESSELIA:55. Party: ALAKAZAM:63 HYPNO:62 ESPEON:60 CHIMECHO:61 GRUMPIG:68 LATIAS:53.
+- [10:19, 8 badges, MauvilleCity_PokemonCenter_1F] [10:18, 8 badges, MarineCave_End] Took over run. Legends faced 3 (Latias, Deoxys, Cresselia). Next: rematch 4 gym leaders (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan) to open Victory Road. No Poke Balls in bag; buy some at a Mart.
+- [10:20, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: ALAKAZAM:63 HYPNO:62 ESPEON:60 CHIMECHO:61 GRUMPIG:68 LATIAS:53. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:24, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:27, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: LATIAS:54 HYPNO:62 ESPEON:60 CHIMECHO:62 GRUMPIG:69 ALAKAZAM:64. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:31, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:34, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: GRUMPIG:69 HYPNO:63 ESPEON:60 CHIMECHO:62 LATIAS:54 ALAKAZAM:64. Theirs: DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:38, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:40, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: LATIAS:54 HYPNO:63 ESPEON:61 CHIMECHO:63 GRUMPIG:70 ALAKAZAM:65. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:44, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:47, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: CHIMECHO:63 HYPNO:63 ESPEON:61 LATIAS:54 GRUMPIG:70 ALAKAZAM:65. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [10:51, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [10:51, 8 badges, DewfordTown_PokemonCenter_1F] [10:52, 8 badges, Dewford] Rematched Wattson, Flannery, Norman, Roxanne, Brawly (all beaten by auto). Victory Road now open. Bought 10 Poke Balls + 5 Great Balls. Healed. Next: go Ever Grande City, Victory Road, League. Team: Alakazam65 Hypno63 Espeon61 Chimecho63 Grumpig70 Latias54.
+- [11:07, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to WALLY_VR_1: SLOWKING:57 SLOWBRO_GALAR:57 BUTTERFREE:57 VELUZA:57 GALLADE:57 GARDEVOIR:59. Party: ALAKAZAM:66 HYPNO:64 ESPEON:61 LATIAS:55 GRUMPIG:71 CHIMECHO:64.
+- [11:12, 8 badges, VictoryRoad_1F] Wally rival at Victory Road 1F (team: Slowking, Butterfree, Veluza, Slowbro-G, Gallade, Mega Gardevoir L59 w/ Full Restore). Lost to auto once; beat him manually: Grumpig Shock Wave for water, Espeon Shadow Ball, Chimecho Double Edge for Mega Gardevoir. Next: League.
+- [11:13, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:15, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to SAMUEL: SWELLOW:54 MAWILE:54 KADABRA:54. Party: GRUMPIG:72 HYPNO:66 ESPEON:63 LATIAS:56 ALAKAZAM:67 CHIMECHO:65.
+- [11:18, 8 badges, VictoryRoad_B1F] (auto) Caught: DELPHOX:61. Party: GRUMPIG:72 HYPNO:66 ESPEON:63 LATIAS:57 ALAKAZAM:67 CHIMECHO:65.
+- [11:22, 8 badges, VictoryRoad_B1F] (auto) Caught: PONYTA_GALAR:40. Party: ALAKAZAM:67 HYPNO:66 ESPEON:63 LATIAS:57 GRUMPIG:72 CHIMECHO:66.
+- [11:23, 8 badges, EverGrandeCity_PokemonCenter_1F] Lost to Samuel (Swellow/Mawile/Kadabra L54) at VR B1F: Mawile Iron Head one-shots Espeon/Latias. Won on rematch with full team (Alakazam, Grumpig lead). Caught Delphox (Fire/Psychic, L61) and Galarian Ponyta (L40) -> both in PC box1. Healed in Ever Grande. Next: League (Ever Grande), Victory Road remaining trainers optional.
+- [11:36, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to EDGAR: CACTURNE:55 PELIPPER:55. Party: ESPEON:64 HYPNO:67 ALAKAZAM:68 LATIAS:58 DELPHOX:61 GRUMPIG:74.
+- [11:57, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: LATIAS:60 HYPNO:69 ALAKAZAM:69 GRUMPIG:76 DELPHOX:63 ESPEON:66. Theirs: MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63.
+- [12:02, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to SIDNEY: MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63. Party: LATIAS:60 HYPNO:69 ALAKAZAM:70 GRUMPIG:76 DELPHOX:63 ESPEON:66.
+- [12:06, 8 badges, EverGrandeCity_SidneysRoom] [12:05, 8 badges, EverGrandeCity_SidneysRoom] Sidney team is all DARK (Psychic does 0x vs Dark). Taught TM60 Shadow Ball to Alakazam, Grumpig, Latias, Hypno, Delphox (forgot Zen Headbutt/Psychic). Phantom Force (TM88) not compatible with Hypno. Now challenging Sidney again.
+- [12:06, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 2. Party: LATIAS:60 HYPNO:69 ALAKAZAM:70 GRUMPIG:76 DELPHOX:63 ESPEON:66. Theirs: MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63.
+- [12:11, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to SIDNEY: MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63. Party: LATIAS:61 HYPNO:69 ALAKAZAM:70 GRUMPIG:77 DELPHOX:64 ESPEON:67.
+- [12:14, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 3. Party: LATIAS:61 HYPNO:69 ALAKAZAM:70 GRUMPIG:77 DELPHOX:64 ESPEON:67. Theirs: MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63.
+- [12:19, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to SIDNEY: MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63. Party: LATIAS:61 HYPNO:70 ALAKAZAM:70 GRUMPIG:77 DELPHOX:64 ESPEON:67.
+- [12:20, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 4. Party: ALAKAZAM:70 HYPNO:70 LATIAS:61 GRUMPIG:77 DELPHOX:64 ESPEON:67. Theirs: MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63.
+- [12:20, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 4. Party: ALAKAZAM:70 HYPNO:70 LATIAS:61 GRUMPIG:77 DELPHOX:64 ESPEON:67. Theirs: MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63.
+- [12:26, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to SIDNEY: MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63. Party: ALAKAZAM:71 HYPNO:70 LATIAS:61 GRUMPIG:77 DELPHOX:64 ESPEON:68.
+- [12:27, 8 badges, EverGrandeCity_PokemonLeague_1F] [12:27, 8 badges, PokemonLeague_1F] Lost Sidney try 5 (Mega Absol one-shots everything; Skuntank/Liepard drained the team). Bought 15 FULL_RESTORE + 10 MAX_POTION at League shop. Plan: lead with Alakazam (fastest, Shock Wave crit 68% on Mega Absol), Grumpig Shock Wave, Delphox Flamethrower/Overheat for Shiftry/Cacturne; heal with Full Restore mid-fight.
+- [12:28, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 5. Party: ALAKAZAM:71 HYPNO:70 LATIAS:61 GRUMPIG:77 DELPHOX:64 ESPEON:68. Theirs: MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63.
+- [12:32, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:32, 8 badges, EverGrandeCity_SidneysRoom] [12:40, 8 badges, SidneysRoom] Beat ELITE FOUR SIDNEY (try 6). Key: Latias Dragon Pulse (STAB, neutral vs Dark) finished Mega Absol; Grumpig Shock Wave; Delphox Flamethrower 2x vs grass; Latias Earthquake 2x vs Skuntank. Dark hits 2x on all Psychic types: switch in fresh mons. Bought 15 more FULL_RESTORE + 6 REVIVE. Next: Phoebe (Ghost).
+- [12:32, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: ALAKAZAM:71 HYPNO:71 LATIAS:62 GRUMPIG:78 DELPHOX:65 ESPEON:68. Theirs: DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE:64.
+- [12:35, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: ALAKAZAM:71 HYPNO:71 LATIAS:62 GRUMPIG:78 DELPHOX:65 ESPEON:68. Theirs: DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE_MEGA:64.
+- [12:35, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:36, 8 badges, EverGrandeCity_PhoebesRoom] Beat ELITE FOUR PHOEBE (2 of 4). Team healed. Next: GLACIA then DRAKE then CHAMPION (Wallace). Keep Latias Shadow Ball vs ghosts, Grumpig/Espeon psychic vs Fighting/Poison.
+- [12:36, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: ALAKAZAM:71 HYPNO:71 LATIAS:62 GRUMPIG:78 DELPHOX:65 ESPEON:68. Theirs: DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [12:38, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:39, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: ALAKAZAM:72 HYPNO:72 LATIAS:63 GRUMPIG:79 DELPHOX:66 ESPEON:69. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69.
+- [12:43, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69. Party: ALAKAZAM:73 HYPNO:72 LATIAS:63 GRUMPIG:79 DELPHOX:66 ESPEON:69.
+- [12:43, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 5. Party: ALAKAZAM:73 HYPNO:72 LATIAS:63 GRUMPIG:79 DELPHOX:66 ESPEON:69. Theirs: MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63.
+- [12:47, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:48, 8 badges, EverGrandeCity_SidneysRoom] Lost to DRAKE on auto (12:43). Restarted from Sidney; beat Sidney again by hand (Shock Wave vs Mightyena/Absol, Delphox Flamethrower vs Shiftry). LESSON: Dark types (Skuntank, Cacturne, Mega Absol) are IMMUNE to Psychic, so Psyshock/Psychic/Shadow-Ball-type wasted turns. Shock Wave/Fire/Dragon Pulse/Earthquake are the real answers. Drake: Latias Dragon Pulse (2x on Dragon types) + Shock Wave for flyers (not Flygon, ground-immune).
+- [12:48, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: ALAKAZAM:73 HYPNO:73 LATIAS:64 GRUMPIG:79 DELPHOX:67 ESPEON:70. Theirs: DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE:64.
+- [12:50, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: ALAKAZAM:74 HYPNO:73 LATIAS:64 GRUMPIG:80 DELPHOX:67 ESPEON:70. Theirs: DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE_MEGA:64.
+- [12:50, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:51, 8 badges, EverGrandeCity_PhoebesRoom] Beat Phoebe (2 of 4) by hand with Hypno Shadow Ball. Team healed. Next Glacia, Drake, Wallace (Champion). Drake beat us once on auto: use turn-by-turn Latias/Hypno vs dragons (Hypno Shadow Ball vs Dragonite no; Latias Dragon Pulse ok; Espeon/Hypno vs Druddigon).
+- [12:51, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: ALAKAZAM:74 HYPNO:73 LATIAS:64 GRUMPIG:80 DELPHOX:67 ESPEON:70. Theirs: DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [12:54, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:55, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: ALAKAZAM:74 HYPNO:74 LATIAS:65 GRUMPIG:80 DELPHOX:68 ESPEON:71. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69.
+- [12:57, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:58, 8 badges, EverGrandeCity_DrakesRoom] Beat Glacia and Drake by hand (Alakazam Shock Wave vs Dragonite/Salamence, Full Restore used on Alakazam and Grumpig). Team fully healed for Champion Wallace, the last room.
+- [12:58, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: ALAKAZAM:75 HYPNO:74 LATIAS:65 GRUMPIG:81 DELPHOX:68 ESPEON:71. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71.
+- [12:58, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: ALAKAZAM:75 HYPNO:74 LATIAS:65 GRUMPIG:81 DELPHOX:68 ESPEON:71. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71.
+- [13:02, 8 badges, EverGrandeCity_HallOfFame] Beat WALLACE (Champion) by hand with Alakazam/Grumpig/Hypno/Espeon. Hall of Fame reached. Team: Alakazam, Hypno, Latias, Grumpig, Delphox, Espeon. Toxic Spikes from Tentacruel poisoned Espeon on switch-in; Mega Gyarados Crunch does ~150 to Psychic types.
+- [13:03, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER at Hall of Fame: Champion Wallace beaten, Hall of Fame recorded, credits played, game back on title with Continue (save at Hall of Fame). Final team: Alakazam 75, Hypno 75, Latias 66, Grumpig 82, Delphox 69, Espeon 72.

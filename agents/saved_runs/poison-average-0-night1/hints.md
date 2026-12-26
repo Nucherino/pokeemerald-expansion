@@ -1,9 +1,0 @@
-- [3:32, 3 badges, Route112] Route 112 north to Mt. Chimney and Lavaridge is blocked ('going round in a loop'); the quest log only says Team Magma was seen north of Mauville. What is the way forward?
-- [6:39, 6 badges, MtChimney] Next says Team Magma hides on Jagged Pass below Mt. Chimney, but I walked Jagged Pass and found no Magma grunts or hideout entrance. Where do they appear?
-- [7:08, 6 badges, MtChimney] Quest log says Team Magma hides on Jagged Pass below Mt Chimney, but I cleared the hideout trainers on Jagged Pass and the Mt Chimney path shows no boss; where is Maxie / how do I progress toward Mossdeep?
-- [8:31, 7 badges, Underwater_SeafloorCavern] Seafloor Cavern is a tiny underwater room with a 'SUBMARINE EXPLORER 1' object blocking the north end; no Team Aqua or way onward visible after diving from Route 128.
-- [9:59, 7 badges, SeafloorCavern_Room9] Where is the Dragalge guardian in the Seafloor Cavern on Route 128? I reached Room9's south lake at (17,42) but cannot surf onto the water north of it; no trainer shows.
-- [10:59, 8 badges, LavaridgeTown_PokemonCenter_1F] Victory Road needs 3 legendary Pokemon faced (0 of 3), but the quest log does not say which legendaries or where they are.
-- [11:10, 8 badges, FortreeCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokémon faced; state says 1 of 3 faced. I don't know which legendaries are left or where they are. Where do I find them?
-- [11:45, 8 badges, Route119_WeatherInstitute_2F] Weather Institute 2F scientist keeps repeating 'Could that mean, somewhere near ROUTE 114…' and never names the storm cave for the third legendary; dialogue cuts off.
-- [13:02, 8 badges, VictoryRoad_1F] Victory Road in Ever Grande City: how do I get from Victory Road to the Pokemon League? go loops; a breakable rock and boulders block the southeast passage on VictoryRoad_B1F.

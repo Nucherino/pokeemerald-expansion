@@ -1,0 +1,8 @@
+- [1:17, 1 badges, Route104_MrBrineysHouse] How do I get from Rustboro / Route 104 to Dewford Town before I have Surf? Mr. Briney's house on Route 104 is empty.
+- [2:17, 2 badges, SlateportCity_SternsShipyard_1F] Devon Goods for Captain Stern: Dock says Stern went off somewhere to do work; I don't know where he is in Slateport or nearby.
+- [6:50, 6 badges, JaggedPass] Next says Team Magma hides on Jagged Pass below Mt Chimney, but I see no Magma grunts on the map after sweeping; where exactly are they?
+- [8:28, 7 badges, Underwater_SeafloorCavern] Seafloor Cavern entrance room (Underwater_SeafloorCavern, 14x9, submarine hull, water inside, only exit back to Route 128 underwater): no way forward found; Team Aqua not seen. Where do I go next?
+- [10:18, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road needs 3 Hoenn legendaries faced (state says Legends faced 0 of 3) and 4 gym-leader rematches; I don't see where the legendary encounters are triggered or what the LEGENDS entry in the log lists.
+- [11:19, 8 badges, FortreeCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokemon faced; I have faced 1 of 3. Which legendaries are left to face in this hack and where are they?
+- [11:22, 8 badges, FortreeCity_PokemonCenter_1F] Victory Road opens after facing 3 legendary Pokemon; I have faced 1 of 3. Where are the other legendaries and which ones are they in this hack?
+- [13:16, 8 badges, EverGrandeCity] In Ever Grande City, go says there is no way on foot to the Pokemon League; the walk loops back. Which path leads north to the Pokemon League entrance?

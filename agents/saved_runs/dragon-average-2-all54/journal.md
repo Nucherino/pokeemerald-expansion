@@ -1,0 +1,111 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter AXEW:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: GOOMY:2. Party: AXEW:6 GOOMY:2.
+- [0:09, 0 badges, Route103] Start: chose AXEW (DRAGON). Got Pokedex, DexNav, Exp Share, 5 balls from May after beating her on Route 103 (rival at 8,3 north part). Caught GOOMY (dragon) on Route 103. Plan: catch only Dragon types; Route 102/104 next, then Petalburg gym (Norman, normal).
+- [0:43, 0 badges, PetalburgWoods] (auto) Caught: NOIBAT:6. Party: AXEW:11 GOOMY:8 NOIBAT:6.
+- [0:44, 0 badges, PetalburgWoods] Party now AXEW L11, GOOMY L8, NOIBAT L6 (caught Petalburg Woods). Bought 8 balls, 5 potions at Petalburg Mart. Heading to Rustboro for Roxanne. Odd: at start of this session the Wally tutorial had us with a ZIGZAGOON (not dragon) - it was Wally's catch, ignored.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: AXEW:13 GOOMY:11 NOIBAT:8. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:54, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:54, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: AXEW:13 GOOMY:12 NOIBAT:11.
+- [1:06, 1 badges, RusturfTunnel] (auto) Caught: GOOMY:11. Party: AXEW:15 GOOMY:14 NOIBAT:13 GOOMY:11.
+- [1:14, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_MUDKIP: SENTRET:14 FROSLASS:16. Party: AXEW:15 GOOMY:14 NOIBAT:13 GOOMY:11.
+- [1:14, 1 badges, RustboroCity_PokemonCenter_1F] Got Devon Parts from Team Aqua grunt in Rusturf Tunnel, delivered to Mr Stone (Rustboro DevonCorp), got POKENAV. Caught Goomy in Rusturf Tunnel. Lost to rival MAY at Rustboro (Sentret+Froslass L16 ice/ghost, auto play); healed. Lesson: ice types beat dragons; keep Noibat/flying and dragons with ice-resistant coverage. Next: Dewford (Brawly, badge 2) via Mr Briney's boat at Route104 house, then Mauville/Norman later. Party: AXEW15 GOOMY14 NOIBAT13 GOOMY11.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: AXEW:17 GOOMY:15 GOOMY:13 NOIBAT:15. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:24, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: AXEW:17 GOOMY:16 GOOMY:14 NOIBAT:16.
+- [1:25, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: NOIBAT:16 GOOMY:16 GOOMY:14 AXEW:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:27, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: NOIBAT:16 GOOMY:16 GOOMY:15 AXEW:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:29, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: NOIBAT:17 GOOMY:17 GOOMY:15 AXEW:18.
+- [1:38, 1 badges, PetalburgCity_PokemonCenter_1F] [1:35, 1 badge, Petalburg] Lost to Brawly (1st try: paralysis + Makuhita L18). Team: AXEW L19 (lead, Dragon Claw), NOIBAT L19 (Wing Attack 2x vs all Brawly's fighting mons), GOOMY L18, GOOMY L17. Route 107 train says no grass; Route 104 training slow (12 battles = +1 lvl). Plan: go back to Dewford via boat, rematch Brawly turn-by-turn, use Noibat Wing Attack, keep potions for Makuhita.
+- [1:40, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 3. Party: NOIBAT:19 GOOMY:18 GOOMY:17 AXEW:19. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:41, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 3. Party: NOIBAT:19 GOOMY:18 GOOMY:18 AXEW:19. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:41, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:41, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NOIBAT:19 GOOMY:18 GOOMY:18 AXEW:19.
+- [1:42, 2 badges, DewfordTown_Gym] [1:42, 2 badges, DewfordTown_Gym] Won Badge 2 (Knuckle) vs Brawly on 3rd try with Noibat L19 Wing Attack, Axew Dragon Claw. Party: AXEW L19, NOIBAT L19, GOOMY L18, GOOMY L18. Next: deliver Mr Stone's letter to Steven in Granite Cave (Route 106). Review and bag UI filed. Note: menu cursor memory means DOWN keys in START menu can open PokeNav; check cursor first.
+- [2:01, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: MINUN:15 FURRET:15 FROSLASS:17. Party: NOIBAT:21 GOOMY:21 GOOMY:20 AXEW:22.
+- [2:01, 2 badges, SlateportCity_PokemonCenter_1F] [2 badges, SlateportCity_PokemonCenter_1F] Lost to rival MAY on Route 110 (Minun L15 Icy Wind 2-shot our dragons, then Froslass L17 ice/ghost Crunch/Ice). Team now: AXEW L22, GOOMY L21, GOOMY L20, NOIBAT L21, all healed. Ice is our big weakness (dragon is 2x to ice). Plan: catch/level a dragon, then Wattson in Mauville (electric: dragons are neutral; Noibat weak to electric).
+- [2:09, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: CYCLIZAR:21 FLAPPLE:21 GOOMY:23. Party: NOIBAT:22 GOOMY:23 GOOMY:22 AXEW:24.
+- [2:12, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: CYCLIZAR:21 FLAPPLE:21 GOOMY:23. Party: NOIBAT:22 GOOMY:23 GOOMY:22 AXEW:24.
+- [2:27, 2 badges, Route117] Took over the run at 2:29, Route 117, 2 badges. Team AXEW L27, GOOMY L25, GOOMY L25, NOIBAT L26 (fainted, healing). Next goal: Wattson's gym in Mauville. Wally beat us there before, so train up a bit first.
+- [2:32, 2 badges, Route117] (auto) Caught: CYCLIZAR:23. Party: AXEW:27 GOOMY:25 GOOMY:25 NOIBAT:26 CYCLIZAR:23.
+- [2:42, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GOOMY:26 GOOMY:26 NOIBAT:27 CYCLIZAR:25 AXEW:28. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:46, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:46, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GOOMY:26 GOOMY:26 NOIBAT:27 CYCLIZAR:26 AXEW:28.
+- [2:46, 3 badges, MauvilleCity_Gym] [2:40, 3 badges, DYNAMO] Badge 3 won vs Wattson (auto). Team: AXEW L27, GOOMY L26, GOOMY L25, NOIBAT L26, CYCLIZAR L24 (caught Route 117, Great Ball). Next: Route 110 rival (Minun/Froslass ice, watch Icy Wind), then Route 119/Fortree gym (Winona = flying, Ice? check). Dragon team: Ice is the big danger.
+- [2:46, 3 badges, MauvilleCity_PokemonCenter_1F] [2:47, 3 badges, Mauville] Took over run. Badge 3 (Wattson) already won. Team: AXEW L28, GOOMY L26 x2, NOIBAT L27, CYCLIZAR L26. Healing, next: head to Fortree gym (Winona, flying) via Route 119. Watch Team Magma north of Mauville.
+- [3:31, 3 badges, LavaridgeTown_PokemonCenter_1F] [3:25, 3 badges, Lavaridge] Passed Route112 Magma (blocked until Maxie at Mt Chimney beaten). Maxie beaten. Goomy evolved to SLIGGOO L30. Team: AXEW L31, SLIGGOO L30, CYCLIZAR L30, GOOMY L29, NOIBAT L31. Next: Flannery gym Lavaridge.
+- [3:35, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: CYCLIZAR:31 SLIGGOO:30 NOIBAT:31 GOOMY:29 AXEW:31. Theirs: VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:39, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35. Party: CYCLIZAR:31 SLIGGOO:30 NOIBAT:31 GOOMY:29 AXEW:31.
+- [3:40, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: SLIGGOO:30 CYCLIZAR:31 NOIBAT:31 GOOMY:29 AXEW:31. Theirs: VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:41, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: SLIGGOO:30 CYCLIZAR:31 NOIBAT:31 GOOMY:29 AXEW:31. Theirs: VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:44, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35. Party: SLIGGOO:31 CYCLIZAR:31 NOIBAT:31 SLIGGOO:30 AXEW:32.
+- [3:50, 3 badges, Route112] (auto) Caught: APPLIN:28. Party: SLIGGOO:31 CYCLIZAR:31 NOIBAT:32 SLIGGOO:30 AXEW:32 APPLIN:28.
+- [3:51, 3 badges, Route112] (auto) Caught: TURTONATOR:28. Party: SLIGGOO:31 CYCLIZAR:31 NOIBAT:32 SLIGGOO:30 AXEW:32 APPLIN:28.
+- [4:04, 3 badges, Route112] (auto) Caught: TURTONATOR:29. Party: CYCLIZAR:33 NOIBAT:32 SLIGGOO:33 SLIGGOO:31 AXEW:33 TURTONATOR:29.
+- [4:05, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 3. Party: CYCLIZAR:33 NOIBAT:32 SLIGGOO:33 SLIGGOO:31 AXEW:33 TURTONATOR:29. Theirs: VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [4:11, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35. Party: CYCLIZAR:34 NOIBAT:33 SLIGGOO:33 SLIGGOO:32 AXEW:33 TURTONATOR:31.
+- [4:22, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 4. Party: CYCLIZAR:35 NOIBAT:34 SLIGGOO:35 SLIGGOO:33 AXEW:34 TURTONATOR:33. Theirs: VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [4:25, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:25, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: CYCLIZAR:36 NOIBAT:35 SLIGGOO:35 SLIGGOO:34 AXEW:34 TURTONATOR:33.
+- [4:25, 4 badges, LavaridgeTown_Gym_1F] [4:30, 4 badges, Lavaridge] Beat FLANNERY (Heat Badge) after grinding Route112 to ~L35. Key: Sliggoo Rock Slide 2x vs Turtonator/Torkoal, Noibat Water Pulse 2x vs Slugma/Numel. Cyclizar learned Facade (over Quick Attack) and Dragon Claw (over Bite). Next: Fortree gym (Winona, flying) via Route 119 or Mauville route; check state Next.
+- [4:26, 4 badges, LavaridgeTown_PokemonCenter_1F] [4:30, 4 badges, Lavaridge] Took over the run. Heading to Petalburg Gym (Norman, normal type) for badge 5. Team: Cyclizar L36, Noibat L35, Sliggoo L35/34, Axew L34, Turtonator L33. Keep training as we go.
+- [4:43, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: AXEW:35 NOIBAT:36 SLIGGOO:36 SLIGGOO:34 CYCLIZAR:37 TURTONATOR:35. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [4:46, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:46, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: AXEW:35 NOIBAT:36 SLIGGOO:36 SLIGGOO:35 CYCLIZAR:38 TURTONATOR:35.
+- [4:46, 5 badges, PetalburgCity_WallysHouse] [5 badges, Petalburg Gym beaten, Balance Badge] Got HM03 Surf, Vs Seeker, TM34 Facade. Next: Rustboro/Dewford... check state for next story step. Party: Cyclizar L37, Noibat L36, Sliggoo L36, Sliggoo L34, Axew L35, Turtonator L35.
+- [5:22, 5 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_MUDKIP: SMOOCHUM:28 FURRET:28 MINUN:28 FROSLASS:30. Party: CYCLIZAR:41 NOIBAT:39 SLIGGOO:38 SLIGGOO:37 TURTONATOR:38 FRAXURE:38.
+- [5:47, 5 badges, FortreeCity_PokemonCenter_1F] [5:50] Fortree Gym: beat Flint and Edwardo in a battle that ended oddly (Pelipper fainted mid-fight, Winona's dialogue fired early). Winona still unbeaten; she is next. Team: Fraxure L39, Noibat L40, Sliggoo L39/38, Turtonator L40, Cyclizar L42. Rock Slide is the key vs Flying types.
+- [5:51, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: FRAXURE:39 NOIVERN:41 SLIGGOO:39 SLIGGOO:38 TURTONATOR:40 CYCLIZAR:42. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:55, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:55, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: FRAXURE:39 NOIVERN:42 SLIGGOO:40 SLIGGOO:39 TURTONATOR:41 CYCLIZAR:43.
+- [5:56, 6 badges, FortreeCity_PokemonCenter_1F] [5:56] Badge 6 Feather (Winona) won with auto. Party: Fraxure L39, Noivern L42 (Noibat evolved), Sliggoo L40/39, Turtonator L41, Cyclizar L43. Next: Mt. Pyre summit (off Route 122) to unblock sea to Mossdeep. Dragon-only team; Rock Slide and Noivern for Flying/Fighting coverage.
+- [6:36, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:03, 6 badges, MagmaHideout_4F] [6:51, 6 badges, MagmaHideout_4F] Beat MAGMA ADMIN TABITHA here (Noivern Air Slash). Maxie still unbeaten in this hideout. Sliggoo L44 fainted; healing. Next: Jagged Pass / Mt Chimney to deal with Team Magma, then sea to Mossdeep (Surf is ready).
+- [7:09, 6 badges, LavaridgeTown_PokemonCenter_1F] [7:10, 6 badges, LavaridgeTown_PokemonCenter_1F] Beat Maxie (auto; Cyclizar and Turtonator fainted in it). Healed in Lavaridge. Wild Sliggoo-Hisui (Dragon/Steel) lvl42 fainted after 3 missed Balls. Next: Jagged Pass / Mt Chimney Team Magma remnants (Maxie already beaten here), then Surf to Mossdeep.
+- [7:32, 6 badges, AquaHideout_B2F] [7:32, 6 badges, AquaHideout_B2F] Cleared Team Aqua hideout in Lilycove cove (Matt beaten with auto; Goodra learned Aqua Tail auto). Sea to Mossdeep now open. Next: Mossdeep Gym (twins). Party: Cyclizar L50, Noivern L49, Goodra x2 L45, Turtonator L46, Haxorus L45.
+- [7:53, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: HAXORUS:47 NOIVERN:51 GOODRA:46 GOODRA:46 TURTONATOR:48 CYCLIZAR:51. Theirs: CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:57, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:57, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: HAXORUS:48 NOIVERN:52 GOODRA:47 GOODRA:47 TURTONATOR:48 CYCLIZAR:52.
+- [7:57, 7 badges, MossdeepCity_Gym] [7:55, 7 badges, MossdeepCity_Gym] Beat Tate&Liza (auto, 21 turns) and got Mind Badge (7th). Got TM45 Calm Mind. Next: check state, Sky/Pacifidlog or Victory Road; Steven etc.
+- [8:05, 7 badges, MossdeepCity_StevensHouse] [8:05, 7 badges, SpaceCenter_2F] Mind Badge won (Tate&Liza, auto). Beat Team Magma at Mossdeep Space Center: grunts, then Maxie + Tabitha in a double with Steven (auto). Next: Steven's house in Mossdeep for item.
+- [8:14, 7 badges, Underwater_SeafloorCavern] [8:14, 7 badges, Underwater_SeafloorCavern] Taking over run from notes. Party: Turtonator L49, Noivern L53, Goodra L48, Goodra L47, Cyclizar L53 (51/159 HP), Haxorus L50 (51/159). Currently in Seafloor Cavern (Team Aqua). Next per state: Seafloor Cavern, then Sky/Victory Road.
+- [8:17, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:25, 7 badges, Route128] [8:20, 7 badges, Route128] Beat ARCHIE in Seafloor Cavern (auto, 14 turns). Turtonator fainted (healing needed). Got TM86 Earthquake. Next: Dive Route 126 to Sootopolis, Steven; Wallace in Cave of Origin; Sky Pillar trial needs Dragalge in MeteorFalls_1F_1R (go guardian).
+- [8:37, 7 badges, CaveOfOrigin_B1F] [8:40, 7 badges, CaveOfOrigin_B1F] Beat Wallace-ish: spoke to Wallace (chose Sky Pillar). Sky Pillar locked: need 3 trials (Dragalge in MeteorFalls_1F_1R = guardian, then 2 more). Got TM98 Outrage from Clair mentor. Next: go(to='guardian').
+- [8:55, 7 badges, Route119] (auto) Caught: HUNTAIL:49. Party: TURTONATOR:51 NOIVERN:56 GOODRA:50 GOODRA:49 HAXORUS:52 CYCLIZAR:55.
+- [8:59, 7 badges, Route120] (auto) Caught: EXEGGUTOR_ALOLA:49. Party: CYCLIZAR:55 NOIVERN:56 GOODRA:50 GOODRA:50 HAXORUS:53 TURTONATOR:51.
+- [9:21, 7 badges, Route127] (auto) Caught: TATSUGIRI_CURLY:49. Party: HAXORUS:55 NOIVERN:57 GOODRA:51 GOODRA:51 TURTONATOR:52 CYCLIZAR:56.
+- [9:28, 7 badges, Route131] (auto) Caught: KINGDRA:49. Party: HAXORUS:55 NOIVERN:58 GOODRA:52 GOODRA:51 TURTONATOR:53 CYCLIZAR:57.
+- [9:32, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: HAXORUS:55 NOIVERN:58 GOODRA:52 GOODRA:51 TURTONATOR:53 CYCLIZAR:57. Theirs: AZUMARILL:53 LAPRAS:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56.
+- [9:35, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: HAXORUS:55 NOIVERN:58 GOODRA:52 GOODRA:52 TURTONATOR:53 CYCLIZAR:57. Theirs: AZUMARILL:53 LAPRAS:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56.
+- [9:37, 7 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to JUAN_1: AZUMARILL:53 LAPRAS:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56. Party: HAXORUS:56 NOIVERN:58 GOODRA:52 GOODRA:52 TURTONATOR:53 CYCLIZAR:57.
+- [9:39, 7 badges, SootopolisCity_PokemonCenter_1F] [9:40, 7 badges, SootopolisCity_PokemonCenter_1F] LOST to Juan (gym leader, all-Water team: Azumarill, Lapras, Gorebyss, Whiscash, Walrein, Kingdra). Our solo Haxorus at the end; Ice Beam/Water cover kills us. Haxorus now knows Rock Slide (replaced Dragon Claw). Volt Switch TM41 NOT learnable by Noivern/Turtonator. Plan: train to ~L58-60 on wild routes, then rematch with more Pokémon healthy, Super Potions ready.
+- [9:46, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 2. Party: HAXORUS:57 NOIVERN:58 GOODRA:53 GOODRA:53 TURTONATOR:53 CYCLIZAR:57. Theirs: AZUMARILL:53 LAPRAS:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56.
+- [9:48, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 2. Party: HAXORUS:57 NOIVERN:59 GOODRA:53 GOODRA:53 TURTONATOR:54 CYCLIZAR:57. Theirs: AZUMARILL:53 LAPRAS:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56.
+- [9:52, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:52, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: HAXORUS:57 NOIVERN:59 GOODRA:54 GOODRA:53 TURTONATOR:55 CYCLIZAR:58.
+- [9:53, 8 badges, SootopolisCity_PokemonCenter_1F] Beat JUAN in Sootopolis Gym (Rain Badge, 8 badges). Lost first try to Juan (all-Water/Ice). Second try: Noivern + Turtonator + Goodra handled it with revives/Super Potions. Party now heading to Ever Grande; Sky Pillar/Legendary trials: need 3 legendaries (Kyogre/Groudon/Rayquaza) per Juan. Note Haxorus is weak to Ice/Fairy; Dragon Pulse/Outrage is key.
+- [10:00, 8 badges, CaveOfOrigin_B1F] Took over run (dragon-average-2-all54) at 8 badges, in Cave of Origin B1F, party Goodra/Noivern/Haxorus/Cyclizar/Turtonator. Next: 3 legendaries (0/3) then 4 gym rematches, then Victory Road.
+- [10:20, 8 badges, TerraCave_End] (auto) Caught: ZYGARDE_50:54. Party: TURTONATOR:57 NOIVERN:62 GOODRA:56 CYCLIZAR:60 HAXORUS:60 GOODRA:56.
+- [10:55, 8 badges, PetalburgCity] [10:55] 3 legends faced (Zygarde terra cave, Archie boss + Walking Wake in MarineCave_End via dive at Route105). VICTORY ROAD now needs 4 gym leader rematches (0/4). Plan: Wattson (Mauville), Flannery, Roxanne, Brawly; Juan last (water team). Party healthy after Mauville Center.
+- [11:00, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GOODRA:58 NOIVERN:64 CYCLIZAR:62 GOODRA:58 HAXORUS:62 TURTONATOR:60. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [11:02, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [11:03, 8 badges, MauvilleCity_Gym] Wattson rematch won (auto, 12 turns), got Basement Key (for New Mauville errand) and Bottle Cap. Gym rematches 1/4 done. Next: Flannery (Lavaridge), Roxanne (Rustboro), Brawly (Dewford), then Juan last.
+- [11:06, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: TURTONATOR:60 NOIVERN:65 CYCLIZAR:63 GOODRA:59 HAXORUS:63 GOODRA:59. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [11:10, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:12, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: TURTONATOR:60 NOIVERN:65 CYCLIZAR:63 GOODRA:59 HAXORUS:64 GOODRA:59. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [11:15, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [11:15, 8 badges, RustboroCity_Gym] Gym rematches 3/4 done: Wattson, Flannery, Roxanne (all auto wins). Next: Brawly (Dewford), then Juan last (Sootopolis).
+- [11:18, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: TURTONATOR:60 NOIVERN:66 CYCLIZAR:64 GOODRA:60 HAXORUS:64 GOODRA:60. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [11:20, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [11:20, 8 badges, DewfordTown_Gym] Gym rematches 4/4 DONE (Wattson, Flannery, Roxanne, Brawly, all auto wins). Victory Road open. Next: heal, go Ever Grande City, Victory Road, Pokemon League. Stock revives at league shop (have 7 revives already).
+- [11:51, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:11, 8 badges, VictoryRoad_1F] (auto) Caught: HYDREIGON:61. Party: HAXORUS:68 NOIVERN:69 CYCLIZAR:67 GOODRA:63 GOODRA:63 TURTONATOR:63.
+- [12:22, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GOODRA:64 NOIVERN:71 CYCLIZAR:68 GOODRA:65 HAXORUS:69 TURTONATOR:65. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:25, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:26, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GOODRA:65 NOIVERN:71 CYCLIZAR:69 GOODRA:65 HAXORUS:70 TURTONATOR:65. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:30, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:30, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GOODRA:65 NOIVERN:72 CYCLIZAR:69 GOODRA:66 HAXORUS:70 TURTONATOR:65. Theirs: BEARTIC:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE:67.
+- [12:34, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:34, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GOODRA:65 NOIVERN:72 CYCLIZAR:70 GOODRA:66 HAXORUS:71 TURTONATOR:66. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 DRAGONITE:65 SALAMENCE:68.
+- [12:37, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:38, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GOODRA:66 NOIVERN:73 CYCLIZAR:70 GOODRA:67 HAXORUS:72 TURTONATOR:66. Theirs: SWAMPERT:68 PELIPPER:68 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [12:42, 8 badges, EverGrandeCity_HallOfFame] Run complete: Hall of Fame reached (8 badges, play time 12:42). Team GOODRA/NOIVERN/CYCLIZAR/HAXORUS/TURTONATOR/HYDREIGON, all dragon-type. Elite Four and Champion Wallace reached; the League was won with the auto tool. Victory Road boulders were removed by travel, not played.

@@ -1,0 +1,113 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type NORMAL, starter LILLIPUP:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, LittlerootTown_ProfessorBirchsLab] Started NORMAL run with Lillipup (starter). Beat rival May on Route 103 (she has Riolu). Got Pokédex, Dexnav, Exp Share, 5 Poké Balls. Next: Norman at Petalburg Gym (Route 102 -> Petalburg). Keep catching Normal types only.
+- [0:13, 0 badges, PetalburgCity_Gym] Norman (Petalburg Gym) refuses battle at this level ("come back when stronger"), so Petalburg gym is a gate for later. Next target: Roxanne, Rustboro Gym. Lillipup L10 healed.
+- [0:19, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: LILLIPUP:13.
+- [0:21, 0 badges, Route104] (auto) Caught: BUNEARY:9. Party: LILLIPUP:13 BUNEARY:9.
+- [0:24, 0 badges, Route104] (auto) Caught: WOOLOO:10. Party: LILLIPUP:15 BUNEARY:11 WOOLOO:10.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HERDIER:19 BUNEARY:16 WOOLOO:15. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:48, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:48, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HERDIER:20 BUNEARY:16 WOOLOO:15.
+- [0:48, 1 badges, RustboroCity_Gym] [Stone Badge, 1st badge] Beat Roxanne in Rustboro with all-Normal team: Herdier (ex-Lillipup) L19, Buneary L16, Wooloo L15. Caught Buneary and Wooloo on Route 104. Norman (Petalburg) refused battle at low level. Next: Brawly? (Dewford) / Wattson / Norman later; train & catch more Normal types. Money ~5800, Balls: ~13 Poké, 1 Great, 1 Premier. Items: 6 Potions, Ether, Paralyze Heal, TM06 Rock Tomb.
+- [1:05, 1 badges, RustboroCity_PokemonCenter_1F] Devon Parts returned to Mr. Stone (Rustboro Devon Corp), got Pokénav + Letter; May rematch at Rustboro won with auto (Herdier fainted in auto, then healed). Party: Herdier L21, Buneary L18, Wooloo L17, all Normal. Next: Dewford Town for Brawly (needs route south; check if Surf needed). Catch Normal types only.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: WOOLOO:18 BUNEARY:18 HERDIER:21. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: WOOLOO:18 BUNEARY:19 HERDIER:21.
+- [1:14, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle, Brawly, Dewford) won. Team: Herdier ~L21, Buneary ~L18, Wooloo ~L18. Got TM44 Bulk Up (Herdier/Buneary can learn it?). Next: Wattson (Mauville) or Norman (Petalburg, refused at low level). Need more Normal catches. Check state for Next.
+- [1:21, 2 badges, GraniteCave_B2F] (auto) Caught: STARAVIA:18. Party: HERDIER:23 BUNEARY:20 WOOLOO:19 STARAVIA:18.
+- [1:38, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: MACHOP:19 MAKUHITA:19 LUCARIO:21. Party: HERDIER:24 BUNEARY:23 WOOLOO:21 STARAVIA:23.
+- [1:39, 2 badges, SlateportCity_PokemonCenter_1F] Lost to MAY_ROUTE_110 rival (Lucario L21 Aura Sphere 2x on all-Normal team, Machop/Makuhita too). Whiteout to Slateport PokeCenter. Team: Herdier L24, Buneary L23, Woolo L21, Staravia L23. Plan: train up to ~L28+ on routes (Route 110/117/Mauville wilds), then Wattson (Electric, Normal neutral). Lucario is a Fighting-type threat: avoid Fighting weakness, Double Kick is our only super-effective vs Steel-types.
+- [1:40, 2 badges, Route110] (auto) Caught: KECLEON:21. Party: HERDIER:25 BUNEARY:23 WOOLOO:22 STARAVIA:23 KECLEON:21.
+- [1:41, 2 badges, Route110] (auto) Caught: MINCCINO:21. Party: HERDIER:25 BUNEARY:23 WOOLOO:22 STARAVIA:23 KECLEON:21 MINCCINO:21.
+- [1:52, 2 badges, Route110] (auto) Caught: ELECTRIKE:22. Party: HERDIER:26 STARAVIA:25 DUBWOOL:24 BUNEARY:25 KECLEON:23 MINCCINO:24.
+- [1:59, 2 badges, Route110] (auto) Caught: AUDINO:23. Party: HERDIER:28 STARAVIA:26 DUBWOOL:25 BUNEARY:26 KECLEON:25 MINCCINO:25.
+- [2:12, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: BUNEARY:28 STARAVIA:27 DUBWOOL:26 HERDIER:29 KECLEON:26 MINCCINO:27. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:15, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:15, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: BUNEARY:28 STARAVIA:28 DUBWOOL:27 HERDIER:29 KECLEON:27 MINCCINO:27.
+- [2:16, 3 badges, MauvilleCity_Gym] [~1:58, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo, Wattson) won with auto after healing. Party: Herdier L29, Staravia L28, Dubwool L27, Buneary L28, Kecleon L27, Minccino L27. Caught Audino L23 (in PC box1, party was full). Got TM41 Volt Switch. Next: Norman (Petalburg) or Winona/Flannery route; check state for Next.
+- [2:44, 3 badges, FallarborTown_PokemonCenter_1F] [2:45, 3 badges, FallarborTown PokeCenter] Took over run. Healed at Fallarbor after Route 113 fight (Buneary had fainted). Team: Herdier L31, Staravia L30, Dubwool L29, Buneary L29, Kecleon L29, Minccino L30. Next: Norman (Petalburg Gym, badge 4).
+- [3:01, 3 badges, PetalburgCity_Gym] [3:01, 3 badges, PetalburgCity_Gym] Norman refuses: inner doors open at 4 BADGES. Next target: Flannery (Lavaridge Gym) for badge 4, then Norman. Team: Stoutland L32 (Herdier evolved), Staravia L31, Dubwool L30, Buneary L31, Kecleon L30, Minccino L31.
+- [3:14, 3 badges, MtChimney] [3:20, 3 badges, MtChimney] Beat Maxie at Mt Chimney top (story gate for Lavaridge). Next: walk Jagged Pass to Lavaridge, Flannery gym (badge 4). Guardian Furfrou on Route117 (trial) is optional-ish but story-needed before Sky Pillar.
+- [3:23, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: BUNEARY:31 STARAVIA:32 DUBWOOL:31 STOUTLAND:33 MINCCINO:32 KECLEON:32. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:27, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35. Party: BUNEARY:31 STARAVIA:33 DUBWOOL:31 STOUTLAND:34 MINCCINO:33 KECLEON:32.
+- [3:30, 3 badges, Route112] (auto) Caught: SPINDA:30. Party: BUNEARY:32 STARAVIA:33 DUBWOOL:31 STOUTLAND:34 MINCCINO:33 KECLEON:32.
+- [3:34, 3 badges, Route112] (auto) Caught: CARBINK:30. Party: STOUTLAND:35 STARAVIA:33 DUBWOOL:32 BUNEARY:32 MINCCINO:34 KECLEON:33.
+- [3:38, 3 badges, Route112] (auto) Caught: DUNSPARCE:31. Party: KECLEON:33 STARAPTOR:34 DUBWOOL:32 BUNEARY:33 MINCCINO:34 STOUTLAND:35.
+- [3:45, 3 badges, LavaridgeTown_PokemonCenter_1F] [3:45, 3 badges, LavaridgeTown PokeCenter] Took over run. Team: Staraptor L34, Stoutland L36, Dubwool L33, Lopunny L34, Minccino L35, Kecleon L34. Next: Flannery (Lavaridge gym, badge 4), previous loss at L32-ish. Then Norman.
+- [3:46, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: STARAPTOR:34 STOUTLAND:36 DUBWOOL:33 LOPUNNY:34 MINCCINO:35 KECLEON:34. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: STARAPTOR:34 STOUTLAND:37 DUBWOOL:34 LOPUNNY:34 MINCCINO:35 KECLEON:34.
+- [3:50, 4 badges, LavaridgeTown_Gym_1F] [~3:50, 4 badges] Beat Flannery (Heat Badge), got TM99 Overheat. Next: Norman at Petalburg Gym (inner doors should open at 4 badges).
+- [3:59, 4 badges, Route111] (auto) Caught: DEERLING_SPRING:32. Party: LOPUNNY:35 STOUTLAND:37 DUBWOOL:35 KECLEON:35 STARAPTOR:35 MINCCINO:36.
+- [4:08, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: KECLEON:35 STOUTLAND:38 DUBWOOL:35 MINCCINO:37 STARAPTOR:36 LOPUNNY:35. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:11, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:11, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: KECLEON:35 STOUTLAND:38 DUBWOOL:36 MINCCINO:37 STARAPTOR:37 LOPUNNY:36.
+- [4:12, 5 badges, PetalburgCity_WallysHouse] [~4:15, 5 badges, PetalburgWallysHouse] Beat Norman (Balance Badge). Got HM03 Surf, Vs Seeker, TM34 Facade. Next: Route 104 / Surf-based routes toward Rustboro/Dewford/Slateport etc. Party: Stoutland L38, Staraptor L36, Dubwool L35, Lopunny L35, Kecleon L35, Minccino L37. Deerling in PC box1.
+- [5:30, 5 badges, Route110] (auto) Caught: GREEDENT:34. Party: STARAPTOR:40 STOUTLAND:42 DUBWOOL:40 LOPUNNY:40 MINCCINO:42 KECLEON:41.
+- [5:33, 5 badges, Route119_WeatherInstitute_1F] [5:33, 5 badges, Route119_WeatherInstitute_1F] Took over run. Party: Staraptor L40, Stoutland L42, Dubwool L40, Lopunny L40, Minccino L42, Greedent L34. Next: Team Aqua at Weather Institute on Route 119.
+- [5:45, 5 badges, Route120] (auto) Caught: KECLEON:30. Party: STARAPTOR:42 STOUTLAND:44 DUBWOOL:41 LOPUNNY:42 MINCCINO:43 GREEDENT:35.
+- [6:09, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: STARAPTOR:45 STOUTLAND:46 DUBWOOL:43 LOPUNNY:44 GREEDENT:38 MINCCINO:44. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [6:14, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:14, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: STARAPTOR:45 STOUTLAND:47 DUBWOOL:44 LOPUNNY:44 GREEDENT:39 MINCCINO:44.
+- [6:14, 6 badges, FortreeCity_Gym] [6:14, 6 badges, FortreeCity_Gym] Took over run. Won Winona (Feather Badge). Party: Staraptor L45, Stoutland L47, Dubwool L44, Lopunny L44, Greedent L39, Minccino L44. Next: Mt. Pyre (off Route 122) summit, then Mossdeep route.
+- [6:45, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:10, 6 badges, LavaridgeTown_PokemonCenter_1F] [6:55, 6 badges, MagmaHideout_4F] Beat Tabitha and Maxie in Magma Hideout (Maxie team Mightyena/Weezing/Crobat/Camerupt L38-40). Party L42-50. Used revives/hypers to patch during the fight. Next: Jagged Pass / Mt Chimney area, then Mossdeep route (Surf).
+- [7:30, 6 badges, AquaHideout_B2F] [take-over 7:30, 6 badges, AquaHideout_B2F] Took over run from notes. Party: Staraptor L49, Stoutland L50, Dubwool L48, Lopunny L49, Greedent L43, Minccino L47. Next: Team Aqua hideout (B2F, probably Archie/Aqua boss), then Mossdeep gym (7th badge).
+- [7:50, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: STOUTLAND:52 DUBWOOL:50 GREEDENT:45 STARAPTOR:50 MINCCINO:49 LOPUNNY:50. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:52, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:52, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: STOUTLAND:53 DUBWOOL:51 GREEDENT:46 STARAPTOR:51 MINCCINO:50 LOPUNNY:51.
+- [7:53, 7 badges, MossdeepCity_Gym] [7:52, 7 badges, MossdeepCity_Gym] Won Tate&Liza (Mind Badge). Got TM45 Calm Mind. Party: Stoutland L52, Dubwool L50, Greedent L45, Staraptor L50, Minccino L49, Lopunny L50. Next: Mossdeep route / Sootopolis / Victory Road (Ever Grande).
+- [8:03, 7 badges, MossdeepCity_StevensHouse] [8:03, 7 badges, Mossdeep] Took over. Steven's ally battle vs Maxie won (Team Magma raid at Space Center). Got HM08 Dive from Steven. Heading to Sootopolis (Dive on Route 128 -> seafloor cavern) for 8th badge. Team all normal; Greedent L46 underleveled.
+- [8:17, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [8:18, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:26, 7 badges, MossdeepCity_PokemonCenter_1F] [take-over 8:30, 7 badges, MossdeepCity_PokemonCenter] Seafloor Cavern: beat Archie (Crobat/Muk/Sharpedo mega), Kyogre-event cutscene played, healed in Mossdeep. Party: Lopunny L54, Stoutland L55, Dubwool L53, Staraptor ~L52, Minccino ~L52, Greedent L48. Next: Sootopolis Gym (8th badge) via Route 128 dive / Sootopolis.
+- [8:33, 7 badges, CaveOfOrigin_B1F] [8:33, 7 badges, CaveOfOrigin_B1F] Talked to Wallace: Sky Pillar needs three trials (0/3 passed); next guardian Furfrou on Route 117. Party L48-55. Next: Sootopolis Gym (Juan, 8th badge), then Route 117 Furfrou trial.
+- [8:44, 7 badges, Route117] [8:45, 7 badges, Route117] Trial 1/3 passed (Furfrou, Normal; caught into PC, got Master Ball + Silk Scarf). Trial 2: Kangaskhan on Route 120 (Whitney's call). Then trial 3. Sootopolis Gym blocked by scripted Archie/Maxie at door (31,33) - stuck repeating lines.
+- [8:52, 7 badges, Route120] [8:55, 7 badges, Route120] Trial 2/3 passed (Kangaskhan joined, went to PC; Kangaskhanite + Master Ball). Next trial 3: Farigiraf guardian in MOSSDEEP CITY (per Whitney call). Then Sky Pillar. Lopunny L56 now has High Jump Kick. Note: guardian Kangaskhan Outrage hits ~90+ at L53 (strong).
+- [8:55, 7 badges, MossdeepCity] [9:00, 7 badges, MossdeepCity] All 3 Furfrou/Kangaskhan/Farigiraf guardian trials passed. Got POKE_FLUTE, MASTER_BALL x3, Kangaskhanite. Kangaskhan and Farigiraf in PC. Next: climb SKY PILLAR on Route 131 (east of Pacifidlog), then Sootopolis Gym. Farigiraf guardian one-shot Minccino (crit Psychic) - guardians hit very hard.
+- [9:20, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: DUBWOOL:55 MINCCINO:55 GREEDENT:50 STARAPTOR:54 STOUTLAND:57 LOPUNNY:57. Theirs: CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58.
+- [9:23, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:23, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: DUBWOOL:56 MINCCINO:56 GREEDENT:51 STARAPTOR:55 STOUTLAND:58 LOPUNNY:58.
+- [9:24, 8 badges, SootopolisCity_Gym_1F] [9:30, 8 badges, SootopolisCity_Gym] Beat Juan (Rain Badge, 8th). Got TM95 Hydro Pump, HM07 Waterfall from Wallace. Next: Sky Pillar/Ever Grande trial via Victory Road, Elite Four. Sootopolis Gym scripted Wallace/Maxie loop resolved by talking to Maxie then Wallace then walking in.
+- [9:32, 8 badges, CaveOfOrigin_B1F] [9:33, 8 badges, CaveOfOrigin_B1F] Legend 1/3 done: Meloetta Aria at (9,13) (KO'd by HJK, counted). Next: Route119 Weather Institute 2F, WeatherScientist -> storm -> TerraCave/MarineCave legendary (Latios/Latias or similar). Then 4 gym rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan) and Victory Road.
+- [9:43, 8 badges, Route119] (auto) Caught: MUNCHLAX:56. Party: DUBWOOL:56 MINCCINO:58 GREEDENT:52 STARAPTOR:56 STOUTLAND:59 LOPUNNY:60.
+- [9:59, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: TERAPAGOS_TERASTAL:55. Party: STOUTLAND:61 MINCCINO:60 GREEDENT:54 DUBWOOL:58 STARAPTOR:57 LOPUNNY:62.
+- [9:59, 8 badges, EverGrandeCity_PokemonCenter_1F] [take-over, 10:00, 8 badges, EverGrandeCity_PokemonCenter_1F] Took over the run. Victory Road needs 3 legends faced (1/3 so far; Terapagos wild encounter was lost) and 4 gym-leader rematches (0/4). Plan: heal, then Route 119 Weather Institute for next legend, then gym rematches.
+- [10:15, 8 badges, Route119] (auto) Caught: ZANGOOSE:58. Party: LOPUNNY:63 MINCCINO:60 GREEDENT:55 DUBWOOL:59 STARAPTOR:57 STOUTLAND:61.
+- [10:32, 8 badges, MarineCave_End] (auto) Caught: TERAPAGOS_TERASTAL:55. Party: LOPUNNY:63 MINCCINO:61 GREEDENT:55 DUBWOOL:59 STARAPTOR:58 STOUTLAND:61.
+- [10:32, 8 badges, MarineCave_End] [10:32, 8 badges, MarineCave_End] Legend 2/3: caught wild Terapagos (Master Ball) in MarineCave_End (9,26). Next: back to Route119_WeatherInstitute_2F WeatherScientist for the 3rd storm (land cave, TerraCave). Then 4 gym rematches.
+- [10:38, 8 badges, Route118] (auto) Caught: GREEDENT:60. Party: LOPUNNY:64 MINCCINO:61 GREEDENT:56 DUBWOOL:59 STARAPTOR:58 STOUTLAND:61.
+- [10:45, 8 badges, Route119_WeatherInstitute_2F] [10:45, 8 badges, Route118] Took over run (Haiku). Legends 2/3 done. Heading to Route119 Weather Institute 2F for 3rd storm, then 4 gym rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan).
+- [10:50, 8 badges, MauvilleCity_PokemonCenter_1F] [10:52, 8 badges, Mauville] Legends 3/3 DONE (Terra Cave: Maxie boss challenge then wild SLAKING at (17,22) TerraCave_End fainted before catch). Now healed. Next: 4 gym rematches: Wattson (Mauville), Roxanne, Flannery, Norman.
+- [10:50, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: LOPUNNY:65 MINCCINO:63 GREEDENT:58 STOUTLAND:62 STARAPTOR:60 DUBWOOL:61. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:53, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:55, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: STOUTLAND:63 MINCCINO:64 GREEDENT:58 LOPUNNY:65 STARAPTOR:61 DUBWOOL:61. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:58, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [11:02, 8 badges, LavaridgeTown_PokemonCenter_1F] [11:01, 8 badges, LavaridgeTown_PokemonCenter_1F] Took over run (Haiku). Legends 3/3 done. Gym rematches: Wattson and Roxanne won. Next: Flannery (Lavaridge Gym), then Norman, Brawly, Winona, Tate&Liza, Juan.
+- [11:02, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: DUBWOOL:62 MINCCINO:64 GREEDENT:59 LOPUNNY:66 STARAPTOR:62 STOUTLAND:63. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [11:06, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:06, 8 badges, LavaridgeTown_Gym_1F] [11:10, 8 badges, LavaridgeTown_Gym] Won rematch vs FLANNERY (Dubwool soloed-ish, 15 turns). Rematches 3/4 done (Wattson, Roxanne, Flannery). Next: NORMAN in Petalburg.
+- [11:10, 8 badges, PetalburgCity_Gym] [11:14, 8 badges, PetalburgCity] Flannery rematch won. Oldale/Petalburg centers healed. Party HP-at-0 glitch seen after Route102 wild fight (state showed Dubwool/Lopunny/Staraptor/Stoutland 0 HP, Greedent+Minccino fine) -- healed fine at Oldale center.
+- [11:10, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: DUBWOOL:62 MINCCINO:65 GREEDENT:60 LOPUNNY:66 STARAPTOR:62 STOUTLAND:64. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [11:12, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [11:13, 8 badges, PetalburgCity_PokemonCenter_1F] [11:16, 8 badges, PetalburgCity_Gym] All 4 gym rematches DONE (Wattson, Roxanne, Flannery, Norman) + 3 legends. Next: Victory Road (Ever Grande City) -> Pokemon League. Stock up revives at league mart.
+- [11:25, 8 badges, MossdeepCity_Mart] [11:25, 8 badges] Bought 8 Revive, 10 Ultra Ball, 8 Hyper Potion at Mossdeep Mart. Victory Road open now. Heading to Pokemon League (Ever Grande).
+- [11:32, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:58, 8 badges, EverGrandeCity] [Haiku takeover 11:30] VictoryRoad_B1F puzzle solved: Lopunny Strength on boulder (4,7) pushed left from (5,7), then pushed boulder (9,10) east to (10,10) from (8,10). Now heading to Pokemon League via go.
+- [12:01, 8 badges, EverGrandeCity_PokemonLeague_1F] [12:02 Haiku] Victory Road done, Ever Grande League hall reached, healed. Party: Lopunny71 Minccino69 Greedent65 Staraptor66 Dubwool66 Stoutland68. Next: Elite Four (Sidney, Phoebe=Ghost, Glacia, Drake, Champion). Normal-type: Ghost immune to Normal/Fighting; Dark (Stoutland Crunch) hits Ghost.
+- [12:02, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: LOPUNNY:71 MINCCINO:69 GREEDENT:65 STARAPTOR:66 DUBWOOL:66 STOUTLAND:68. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:05, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: LOPUNNY:72 MINCCINO:70 GREEDENT:66 STARAPTOR:67 DUBWOOL:67 STOUTLAND:69. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL_MEGA:68.
+- [12:05, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:05, 8 badges, EverGrandeCity_SidneysRoom] [Haiku takeover 12:10] Sidney (Elite Four 1) beaten with Dubwool Double-Edge. Next: PHOEBE (Ghost), then Glacia, Drake, Champion.
+- [12:05, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: LOPUNNY:72 MINCCINO:70 GREEDENT:66 STARAPTOR:67 DUBWOOL:67 STOUTLAND:69. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:13, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:13, 8 badges, EverGrandeCity_PhoebesRoom] [Haiku 12:20] Phoebe (E4 2) beaten: Stoutland (Dark Crunch) + Greedent Bullet Seed + Hyper Potions/Revives. Ghosts immune to Normal: need Dark/Flying. Next: GLACIA (Ice), Drake, Champion.
+- [12:13, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: LOPUNNY:72 MINCCINO:70 GREEDENT:67 STARAPTOR:68 DUBWOOL:67 STOUTLAND:69. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE:67.
+- [12:16, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:17, 8 badges, EverGrandeCity_DrakesRoom] [Haiku 12:30] Glacia (E4 3) beaten on auto (Lopunny HJK did it). Next: DRAKE (Dragon), then Champion.
+- [12:17, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: LOPUNNY:73 MINCCINO:71 GREEDENT:67 STARAPTOR:68 DUBWOOL:68 STOUTLAND:69. Theirs: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70.
+- [12:21, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:22, 8 badges, EverGrandeCity_DrakesRoom] [12:30 Haiku] Drake (E4 4) beaten on auto (Lopunny carried, 21 turns). Next: CHAMPION (room beyond Drake's). Heal before the rematch-free final fight.
+- [12:22, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: LOPUNNY:73 MINCCINO:72 GREEDENT:68 STARAPTOR:69 DUBWOOL:68 STOUTLAND:70. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71.
+- [12:25, 8 badges, EverGrandeCity_HallOfFame] [12:35 Haiku] WALLACE (Champion) beaten on auto (Lopunny carried, 17 turns). Hall of Fame reached; credits rolling. Normal-monotype run complete.
+- [12:25, 8 badges, EverGrandeCity_HallOfFame] [12:27 Haiku] Hall of Fame reached, credits done (THE END), back at title. Champion Wallace beaten. Review filed. Run complete; nothing further required.
+- [12:26, 8 badges, LittlerootTown_BrendansHouse_2F] Run complete: Hall of Fame reached, 8 badges, Champion Wallace beaten, party LOPUNNY L73 lead. Review filed (6/10). No further action; the tool list has no `stop` tool, so the run ends here.

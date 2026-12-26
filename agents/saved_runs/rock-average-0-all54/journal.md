@@ -1,0 +1,106 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ROCK, starter NACLI:5. In Prof. Birch's lab in Littleroot.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NACLI:14. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:26, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 ARCHEN:10 NOSEPASS:13. Party: NACLI:14.
+- [0:30, 0 badges, Route116] (auto) Caught: ROGGENROLA:11. Party: NACLI:15 ROGGENROLA:11.
+- [0:32, 0 badges, Route116] (auto) Caught: GROWLITHE:11. Party: NACLI:16 ROGGENROLA:12 GEODUDE:11.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: NACLI:16 ROGGENROLA:13 GEODUDE:11. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: NACLI:17 ROGGENROLA:13 GEODUDE:13.
+- [0:36, 1 badges, RustboroCity_Gym] Badge 1 (Stone) won vs ROXANNE with Nacli L16 (Mud Shot did the work). Geodude learned Bulldoze. Got TM06 Rock Tomb. Team: NACLI 16, ROGGENROLA 13, GEODUDE 12 (Exp Share held). Growlithe caught but not in party (likely in PC). Next: Dewford gym (BRAWLY), needs Surf route; check road via state.
+- [0:56, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: PAWNIARD:16 TINKATINK:18. Party: NACLI:18 ROGGENROLA:16 GEODUDE:16.
+- [0:56, 1 badges, RustboroCity_PokemonCenter_1F] Lost to rival MAY_RUSTBORO (Pawniard L16, Tinkatink L18 - both Steel, they hit rock hard with Metal Claw). Team: Nacli 18, Roggenrola 16, Geodude 16. Healed at Rustboro PC. Plan: train up on Route 116 / nearby, then Dewford gym (Brawly, Fighting). Ground moves (Mud Shot/Mud Slap/Bulldoze) needed vs steel.
+- [1:10, 1 badges, Route104] (auto) Caught: GEODUDE:16. Party: NACLI:20 ROGGENROLA:19 GEODUDE:19 GEODUDE:16.
+- [1:17, 1 badges, DewfordTown] Healed at Rustboro PC, then sailed with Mr. Briney to Dewford Town. Party: Nacli 21, Roggenrola 19, Geodude 19, Geodude 17. Next: Brawly gym in Dewford (Fighting type, Flying/Fighting-weak to rock? Brawly uses Fighting: rock is weak to fighting so be careful; ground/rock types resist little). Try going to gym after healing.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GEODUDE:18 NACLI:21 GEODUDE:20 ROGGENROLA:20. Theirs: TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18.
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GEODUDE:18 NACLI:21 GEODUDE:20 ROGGENROLA:20.
+- [1:24, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won vs BRAWLY in Dewford (auto, Geodude lead). Got TM44 Bulk Up. Party: Geodude 20, Nacli 21, Roggenrola 20, Geodude 18. Next: Mauville gym (Wattson, Electric) — or Fortree/Lavaridge routes; check state Next.
+- [1:27, 2 badges, GraniteCave_B1F] (auto) Caught: ROLYCOLY:17. Party: GEODUDE:19 NACLI:22 GEODUDE:20 ROGGENROLA:20 ROLYCOLY:17.
+- [1:29, 2 badges, GraniteCave_StevensRoom] Delivered Mr. Stone's letter to Steven in Granite Cave; got TM57 Power Gem, Steven registered. Caught ROLYCOLY L17 (Rock, monotype fit) in Granite Cave. Party: Geodude 20, Nacli 22, Geodude 20, Roggenrola 21, Rolycoly 17. Next: see state.
+- [1:36, 2 badges, SlateportCity_OceanicMuseum_2F] Delivered Devon Parts to Capt Stern at Oceanic Museum 2F (Slateport). Healed at Slateport PC. Carkol (Rolycoly evolved, Rock/Fire) L19 in party. Party: Geodude 22, Nacli 22, Geodude 21, Roggenrola 22, Carkol 19. Next: Route 110 to Mauville, Wattson gym (Electric). Mentor in Mauville PC with a TM vs Wattson.
+- [2:02, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: ROGGENROLA:25 NACLSTACK:26 GEODUDE:25 GRAVELER:25 CARKOL:25. Theirs: VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23.
+- [2:04, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:04, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: ROGGENROLA:26 NACLSTACK:26 GEODUDE:26 GRAVELER:26 CARKOL:25.
+- [2:05, 3 badges, MauvilleCity_PokemonCenter_1F] [2:04, 3 badges, Mauville] Badge 3 (Dynamo, Wattson) won, all auto. Taking over the run. Party: Roggenrola 26, Nacli-Stack 26, Geodude 26, Graveler 26, Carkol 25. Next: Team Magma on roads north of Mauville; then Lavaridge gym (Flannery, Fire) and Fortree (Winona, Flying).
+- [2:14, 3 badges, FieryPath] (auto) Caught: SOLROCK:23. Party: GRAVELER:28 NACLSTACK:27 GEODUDE:27 CARKOL:26 ROGGENROLA:27 SOLROCK:23.
+- [2:42, 3 badges, MeteorFalls_1F_1R] (auto) Caught: CLOBBOPUS:26. Party: SOLROCK:29 NACLSTACK:30 GEODUDE:30 CARKOL:29 ROGGENROLA:30 GRAVELER:30.
+- [2:49, 3 badges, Route113] (auto) Caught: OMANYTE:26. Party: SOLROCK:29 NACLSTACK:30 GEODUDE:30 CARKOL:29 ROGGENROLA:30 GRAVELER:30.
+- [3:11, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: SOLROCK:32 NACLSTACK:32 GEODUDE:32 CARKOL:31 ROGGENROLA:32 GRAVELER:32. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:14, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:14, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: SOLROCK:33 NACLSTACK:32 GEODUDE:32 CARKOL:32 ROGGENROLA:32 GRAVELER:33.
+- [3:14, 4 badges, LavaridgeTown_Gym_1F] [2:55, 4 badges, LavaridgeTown_Gym_1F] Badge 4 (Heat, Flannery) won with Solrock Rock Slide + Carkol/Roggenrola. Got TM99 Overheat. Heal at Lavaridge PC. Next: Fortree (Winona next after Fortree? check state Next), Mossdeep/Sootopolis later. Note: Fire is 0.5x vs Rock (Rock resists Fire); Rock Slide is 2x vs Fire.
+- [3:43, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GRAVELER:35 NACLSTACK:34 GEODUDE:34 CARKOL:33 ROGGENROLA:34 SOLROCK:35. Theirs: GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35.
+- [3:48, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:48, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GRAVELER:35 NACLSTACK:35 GEODUDE:35 COALOSSAL:34 ROGGENROLA:35 SOLROCK:36.
+- [3:50, 5 badges, PetalburgCity_WallysHouse] [3:50, 5 badges, PetalburgCity_WallysHouse] Taking over the run (rock-average-0-all54, ROCK monotype). Party: Graveler 35, Nacli-Stack 35, Geodude 35, Coalossal 34, Roggenrola 35, Solrock 36. Next: Team Aqua at Weather Institute on Route 119, then Fortree gym (Winona).
+- [5:07, 5 badges, Route119] [5:06, 5 badges, Route119_WeatherInstitute_2F] Team Aqua at Weather Institute beaten (Shelly boss). Got Castform (sent to PC, not my type). Revived Roggenrola with REVIVE. Party: Solrock 42, Garganacl 40 (evolved from Naclstack), Geodude 40, Coalossal 38, Roggenrola 40, Golem 39 (evolved from Graveler). Next: Steven on Route 120 to unblock Fortree gym; Winona.
+- [5:36, 5 badges, FortreeCity_PokemonCenter_1F] [5:36, 5 badges, FortreeCity_Gym] Taking over at Fortree gym, next is Winona (6th badge). Party: Coalossal L42, Garganacl L43, Geodude L43, Golem L42, Roggenrola L43, Solrock L44. Plan: heal, clear gym trainers, challenge Winona.
+- [5:42, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: COALOSSAL:42 GARGANACL:44 GEODUDE:44 GOLEM:42 ROGGENROLA:43 SOLROCK:44. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:46, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:46, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: COALOSSAL:42 GARGANACL:44 GEODUDE:44 GOLEM:43 ROGGENROLA:43 SOLROCK:44.
+- [5:47, 6 badges, FortreeCity_Gym] [6th badge, Feather, Winona beaten] Obtained TM92 Brave Bird (Flying, not rock type; skip unless needed). Next: check state Next line for Mossdeep/Sootopolis/Victory Road.
+- [6:25, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:24, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: COALOSSAL:49 GARGANACL:50 GEODUDE:51 ROGGENROLA:50 GOLEM:50 SOLROCK:51. Theirs: CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52.
+- [7:30, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_1: CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52. Party: COALOSSAL:49 GARGANACL:51 GEODUDE:51 ROGGENROLA:51 GOLEM:51 SOLROCK:52.
+- [7:31, 6 badges, MossdeepCity_PokemonCenter_1F] [6 badges, MossdeepCity_PokemonCenter] Lost to Tate&Liza (Mossdeep gym, double). Their team: Chimecho 47, Girafarig 47, Grumpig 48, Gardevoir 49, Lunatone 52, Solrock 52. Auto lost in 27 turns. Retrying turn by turn; use Earthquake on Lunatone/Solrock, Iron Head on Gardevoir. Gym puzzle: trainers behind statues, go said beside TATE_AND_LIZA_1 at (23,8).
+- [7:32, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: COALOSSAL:49 GARGANACL:51 GEODUDE:51 ROGGENROLA:51 GOLEM:51 SOLROCK:52. Theirs: CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52.
+- [7:36, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:36, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: COALOSSAL:51 GARGANACL:52 GEODUDE:52 ROGGENROLA:52 GOLEM:52 SOLROCK:54.
+- [7:37, 7 badges, MossdeepCity_Gym] [7 badges, MossdeepCity_Gym] Badge 7 won vs Tate&Liza (turn by turn: Coalossal Incinerate, Garganacl Rock Slide spread, Solrock Solar Beam/Rock Slide; Solar Beam is 2x vs their Solrock). Got TM45 Calm Mind and Mind Badge. Next: Granite Cave / Stonjourner on Route 106 (Brock call), Victory Road/Sootopolis per state Next.
+- [7:37, 7 badges, MossdeepCity_PokemonCenter_1F] Resumed at Mossdeep Gym after Badge 7 (Mind Badge). Party L51-54, healing before the Team Magma / Maxie event at Mossdeep Space Center (Steven upstairs).
+- [7:46, 7 badges, MossdeepCity_StevensHouse] Steven ally fight done (Maxie/Tabitha beaten), got HM08 Dive. Next: Dive on Route 128 to Seafloor Cavern (Team Aqua). Party all ROCK L51-54, healed.
+- [7:52, 7 badges, SeafloorCavern_Room1] (auto) Caught: TYRUNT:38. Party: COALOSSAL:52 GARGANACL:52 GEODUDE:53 ROGGENROLA:52 GOLEM:53 SOLROCK:54.
+- [7:55, 7 badges, SeafloorCavern_Room1] [7:54, 7 badges, SeafloorCavern_Room1] Wild Lunatone (Rock/Psychic, Lv49, Levitate) fainted on my Rock Slide before I could catch it; lesson: weaken less / use Ball first at low HP. Coalossal fainted to it; revived with REVIVE. Exploring Seafloor Cavern for Team Aqua.
+- [7:55, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:12, 7 badges, SeafloorCavern_Room1] (auto) Caught: SHIELDON:34. Party: SOLROCK:56 GARGANACL:53 GEODUDE:54 COALOSSAL:53 GOLEM:53 ROGGENROLA:54.
+- [8:14, 7 badges, SeafloorCavern_Room1] (auto) Caught: GLALIE:49. Party: SOLROCK:56 GARGANACL:53 GEODUDE:54 COALOSSAL:53 GOLEM:54 ROGGENROLA:54.
+- [8:19, 7 badges, MossdeepCity_Mart] [8:19, 7 badges, MossdeepCity_PokemonCenter_1F] Resumed. Team: Golem 54, Garganacl 53, Geodude 54, Coalossal 53, Solrock 56, Roggenrola 54 (all Rock). No Poke Balls: buying at Mossdeep Mart, then Dive on Route 128 to Seafloor Cavern.
+- [8:22, 7 badges, SeafloorCavern_Room1] (auto) Caught: TYRANITAR:49. Party: GOLEM:54 GARGANACL:53 GEODUDE:54 COALOSSAL:53 SOLROCK:57 ROGGENROLA:54.
+- [8:28, 7 badges, SeafloorCavern_Room6] (auto) Caught: SHIELDON:31. Party: GOLEM:55 GARGANACL:54 GEODUDE:55 COALOSSAL:53 SOLROCK:57 ROGGENROLA:55.
+- [8:33, 7 badges, SeafloorCavern_Room6] (auto) Caught: LUNATONE:49. Party: GOLEM:55 GARGANACL:54 GEODUDE:55 COALOSSAL:54 SOLROCK:57 ROGGENROLA:55.
+- [8:35, 7 badges, MossdeepCity_PokemonCenter_1F] [8:30, 7 badges, MossdeepCity_PokemonCenter_1F] Caught LUNATONE:49 (sent to PC box1, party full; Ultra Balls now 0, only Premier Ball + 5 Net Balls left). Healed. Next: Team Aqua boss in Seafloor Cavern. Note: Garganacl dropped 152->29 in a turn vs Lunatone, Psychic/Stone Edge hit hard.
+- [8:40, 7 badges, Route128] [8:41, 7 badges, Route128] Beat Team Aqua leader Archie in Seafloor Cavern (Room9 south). Golem fainted in that fight, needs heal. Next: Wayne on Route 128, then Dive Route 126 to Sootopolis, Wallace in Cave of Origin (Next log).
+- [8:41, 7 badges, Route127] (auto) Caught: DREDNAW:49. Party: GOLEM:56 GARGANACL:55 GEODUDE:56 COALOSSAL:54 SOLROCK:58 ROGGENROLA:56.
+- [8:52, 7 badges, DewfordTown_PokemonCenter_1F] [8:52, 7 badges, SootopolisCity] Resumed in Sootopolis. Team: Roggenrola 56, Garganacl 55, Geodude 56, Coalossal 54, Solrock 58, Golem 57 (all Rock). Next: Wallace in Cave of Origin. Healing first.
+- [9:01, 7 badges, Route119] (auto) Caught: CRUSTLE:49. Party: ROGGENROLA:57 GARGANACL:56 GEODUDE:56 COALOSSAL:55 SOLROCK:59 GOLEM:57.
+- [9:28, 7 badges, GraniteCave_1F] [9:06, 7 badges, CaveOfOrigin_B1F] Wallace: Sky Pillar is the destination; three trials needed (0/3). Next guardian Stonjourner at Granite Cave (Route 106). Caught Crustle (BUG/ROCK, in PC box1). Net Balls 2 left, Premier 1.
+- [9:29, 7 badges, GraniteCave_1F] [9:30, 7 badges, GraniteCave_1F] Trial 1/3 passed: Stonjourner caught (in PC box), got Stone Plate + Master Ball. Next trial: guardian Aerodactyl on Route 111 (old thing guarded), then Sky Pillar with Wallace.
+- [9:36, 7 badges, Route111] [9:45, 7 badges, Route111] Trial 2/3 passed: Aerodactyl caught (PC), Mega Ring, Aerodactylite, Master Ball. Last trial: guardian Tyranitar at Shoal Cave (Route 125). Then Sky Pillar with Wallace. Balls now: Master Ball x2 only (Net/Premier used up).
+- [9:50, 7 badges, ShoalCave_LowTideEntranceRoom] [9:55, 7 badges, ShoalCave] All 3 trials passed (Stonjourner, Aerodactyl, Tyranitar caught into PC; Poke Flute, Master Ball x2, Mega Ring, Aerodactylite). Next: go to Sky Pillar with Wallace (Cave of Origin / Sky Pillar). Heal with PC: heal() sometimes gets stuck in cave exits; step DOWN from door tile to exit.
+- [9:54, 7 badges, SkyPillar_Top] [9:55, 7 badges, SkyPillar_Top] Sky Pillar climbed, Diancie woke and left (story event). Next: Maxie and Archie in Sootopolis City. Sootopolis PC earlier looped/blocked; try heal, else fly.
+- [9:58, 7 badges, SootopolisCity_PokemonCenter_1F] [9:58, 7 badges, SootopolisCity] Resumed. Sky Pillar done. Next: Juan's Gym in Sootopolis (8th badge). Healing first, then challenge.
+- [10:02, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: COALOSSAL:58 GARGANACL:58 GEODUDE:59 SOLROCK:62 GOLEM:60 ROGGENROLA:59. Theirs: CORSOLA:46 CLAMPERL:44 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54.
+- [10:05, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [10:05, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: COALOSSAL:58 GARGANACL:58 GEODUDE:60 SOLROCK:62 GOLEM:60 ROGGENROLA:60.
+- [10:06, 8 badges, SootopolisCity_Gym_1F] [10:05, 8 badges, SootopolisCity_Gym] Beat Juan (Rain Badge, 8th). Route to gym needed Wallace first (gives HM Waterfall). Next: Victory Road, then Pokemon League (Ever Grande).
+- [10:17, 8 badges, Route119_WeatherInstitute_2F] [10:17, 8 badges, Route119_WeatherInstitute_2F] Resumed run rock-average-0-all54 (ROCK monotype). Team: Golem 62, Garganacl 60, Geodude 61, Solrock 63, Roggenrola 60, Coalossal 59. Quest: Victory Road needs 3 legends faced (1/3) and 4 gym leaders rematched (0/4: Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan). Checking how to proceed.
+- [10:36, 8 badges, MarineCave_End] (auto) Caught: NIHILEGO:55. Party: GOLEM:64 GARGANACL:61 GEODUDE:62 SOLROCK:65 COALOSSAL:60 ROGGENROLA:62.
+- [10:56, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: COALOSSAL:61 GARGANACL:62 GEODUDE:64 SOLROCK:66 ROGGENROLA:63 GOLEM:64. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:59, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:59, 8 badges, MauvilleCity_Gym] [10:50, 8 badges, Mauville] Rematch Wattson beaten (1/4 leaders). Bought 15 Great Balls + 10 Poke Balls at Mauville Mart. Got Basement Key (Wattson's Favor, New Mauville errand optional). Next: Flannery (Lavaridge), then Roxanne/Brawly/Norman etc. Still need 2 more leaders + 1 legend.
+- [11:05, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: COALOSSAL:61 GARGANACL:63 GEODUDE:65 SOLROCK:67 ROGGENROLA:64 GOLEM:65. Theirs: CAMERUPT:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [11:07, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:12, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: ROGGENROLA:64 GARGANACL:63 GEODUDE:66 SOLROCK:68 COALOSSAL:61 GOLEM:66. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [11:15, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [11:16, 8 badges, FortreeCity_Gym] [11:10, 8 badges, Fortree] Rematches done: Wattson, Flannery, Winona (3/4). Tyrantrum (Rock/Dragon) was KO'd by mistake, not caught. Next: Norman (Petalburg) for 4/4, then find the 3rd legend (2 of 3 done).
+- [11:20, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: COALOSSAL:62 GARGANACL:64 GEODUDE:66 SOLROCK:68 ROGGENROLA:64 GOLEM:66. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [11:24, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [11:35, 8 badges, TerraCave_End] (auto) Caught: TERRAKION:54. Party: GOLEM:67 GARGANACL:65 GEODUDE:67 SOLROCK:70 ROGGENROLA:66 COALOSSAL:63.
+- [11:35, 8 badges, TerraCave_End] [11:35, 8 badges, TerraCave_End] Took over the run. Team: Golem 67, Garganacl 65, Geodude 67, Solrock 70, Roggenrola 66, Coalossal 63. Caught Terrakion 54 earlier. Plan: Victory Road, then Ever Grande City, stock up Revives at League hall, then Elite Four.
+- [11:51, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:54, 8 badges, VictoryRoad_B1F] (auto) Caught: GROWLITHE_HISUI:61. Party: GOLEM:68 GARGANACL:66 GEODUDE:68 SOLROCK:71 COALOSSAL:63 ROGGENROLA:67.
+- [12:26, 8 badges, MossdeepCity_Mart] [12:27, 8 badges, Mossdeep Mart] Lost 2 catch attempts: Graveler and Omastar were KO'd by my own attacks before balls landed (weaken with weak move or skip). Bought 15 Ultra Balls + 10 Revives at Mossdeep Mart (no Great Balls there). Healed at Ever Grande PC. Next: Pokemon League (Elite Four).
+- [12:32, 8 badges, VictoryRoad_B1F] (auto) Caught: LYCANROC_MIDDAY:61. Party: GOLEM:71 SOLROCK:74 GEODUDE:71 COALOSSAL:66 ROGGENROLA:68 GARGANACL:70.
+- [12:33, 8 badges, VictoryRoad_B1F] (auto) Caught: SHUCKLE:61. Party: GOLEM:71 SOLROCK:74 GEODUDE:71 COALOSSAL:67 ROGGENROLA:68 GARGANACL:70.
+- [12:43, 8 badges, EverGrandeCity_PokemonLeague_1F] [12:40, 8 badges, EverGrandeCity_PokemonLeague_1F] Beat rival May (Ever Grande, auto). Caught Lycanroc Midday and Shuckle (both in PC box 1; party full). Healed at League nurse. Next: Elite Four (Sidney, Phoebe, Glacia, Drake, Champion). Party: Golem 71, Solrock 74, Geodude 71, Coalossal 67, Roggenrola 68, Garganacl 70.
+- [12:43, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GOLEM:72 SOLROCK:74 GEODUDE:72 COALOSSAL:67 ROGGENROLA:69 GARGANACL:70. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:47, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:47, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GOLEM:72 SOLROCK:75 GEODUDE:73 COALOSSAL:68 ROGGENROLA:69 GARGANACL:71. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:52, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:52, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GOLEM:72 SOLROCK:75 GEODUDE:73 COALOSSAL:68 ROGGENROLA:70 GARGANACL:71. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [12:55, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:56, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GOLEM:72 SOLROCK:76 GEODUDE:74 COALOSSAL:69 ROGGENROLA:70 GARGANACL:72. Theirs: SHELGON:67 ALTARIA:67 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [12:59, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:59, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GOLEM:73 SOLROCK:77 GEODUDE:74 COALOSSAL:70 ROGGENROLA:71 GARGANACL:72. Theirs: GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [13:03, 8 badges, EverGrandeCity_HallOfFame] [13:05, 8 badges, EverGrandeCity_HallOfFame] Champion reached. Elite Four all won by auto with Golem/Solrock/Garganacl/Coalossal/Roggenrola/Geodude (Phoebe, Glacia, Drake, Wallace). Hall of Fame entered; credits rolling. Run goal done.
+- [13:04, 8 badges, LittlerootTown_BrendansHouse_2F] [13:05, 8 badges, EverGrandeCity_HallOfFame] Run goal reached: Champion beaten, Hall of Fame entered. Team Golem, Solrock, Geodude, Coalossal, Roggenrola, Garganacl (all Rock). Review filed; the game reports RUN OVER.

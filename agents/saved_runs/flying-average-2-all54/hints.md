@@ -1,0 +1,6 @@
+- [1:10, 1 badges, Route104_MrBrineysHouse] After getting Devon Parts and the Letter from Team Aqua's grunt, where do I find Mr. Briney to get a boat to Dewford? Route104_MrBrineysHouse has no Briney inside.
+- [1:27, 2 badges, SlateportCity] Devon's Goods must go to Captain Stern; Dock says he went off somewhere and he is not in Slateport Stern's Shipyard. Where is Captain Stern now?
+- [6:57, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern after diving from Route 128, the only space is a small water pocket with a 'SUBMARINE EXPLORER 1' hull (4 objects named rival brendan at the top row); I can't find a way further in to Team Aqua.
+- [7:28, 7 badges, CaveOfOrigin_1F] After Steven's scene in Sootopolis, where is Wallace and what is the next story step (Cave of Origin / Juan's Gym)? Wallace is not in the Cave of Origin now.
+- [8:12, 8 badges, EverGrandeCity] Victory Road is closed: need to face 3 Hoenn legendary Pokemon (where are they, which Cave of Origin/Wallace step comes first), and the route to Wallace in Cave of Origin seems to loop.
+- [8:47, 8 badges, Underwater_MarineCave] Marine Cave (Underwater_MarineCave via Route129 dive) is an empty dead-end pool; where/how does the 3rd storm legend appear after the Weather Institute rain hint?
