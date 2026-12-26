@@ -72,3 +72,7 @@
 - [9:20, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
 - [9:23, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: LUCARIO:65 HARIYAMA:58 MACHAMP:59 PANGORO:56 CRABRAWLER:60 SCRAFTY:58. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
 - [9:28, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:38, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: LUCARIO:65 HARIYAMA:58 MACHAMP:60 PANGORO:57 CRABRAWLER:61 SCRAFTY:59. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:41, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:44, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: LUCARIO:65 HARIYAMA:59 MACHAMP:61 PANGORO:58 CRABRAWLER:61 SCRAFTY:59. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:47, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
