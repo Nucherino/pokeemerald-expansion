@@ -69,3 +69,4 @@
 - [8:31, 7 badges, MossdeepCity_Gym] [8:27, 7 badges, MossdeepCity_Gym] Badge 7 (Mind, Tate&Liza) won on auto. Party: Goodra L50, Goodra L49, Dragonite L46, Turtonator L48, Noivern L48, Cyclizar L53. Gym side rooms (BLAKE, SAMANTHA) unreachable from the path; ignore unless needed. Next: Badge 8 (Stone Edge/Mauville? check state).
 - [8:39, 7 badges, MossdeepCity_StevensHouse] [8:40, 7 badges, MossdeepCity] Stopped Team Magma/Maxie raid at Space Center with Steven (double battle, won). Got HM08 Dive from Steven's house. Next: Sootopolis Gym (Badge 8) probably; check state.
 - [8:51, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [9:05, 7 badges, SeafloorCavern_Entrance] (auto) Caught: KINGDRA:49. Party: GOODRA:53 GOODRA:51 DRAGONITE:48 TURTONATOR:50 NOIVERN:50 CYCLIZAR:55.

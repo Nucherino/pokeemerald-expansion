@@ -70,3 +70,8 @@
 - [8:17, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [8:25, 7 badges, Route128] [8:20, 7 badges, Route128] Beat ARCHIE in Seafloor Cavern (auto, 14 turns). Turtonator fainted (healing needed). Got TM86 Earthquake. Next: Dive Route 126 to Sootopolis, Steven; Wallace in Cave of Origin; Sky Pillar trial needs Dragalge in MeteorFalls_1F_1R (go guardian).
 - [8:37, 7 badges, CaveOfOrigin_B1F] [8:40, 7 badges, CaveOfOrigin_B1F] Beat Wallace-ish: spoke to Wallace (chose Sky Pillar). Sky Pillar locked: need 3 trials (Dragalge in MeteorFalls_1F_1R = guardian, then 2 more). Got TM98 Outrage from Clair mentor. Next: go(to='guardian').
+- [8:55, 7 badges, Route119] (auto) Caught: HUNTAIL:49. Party: TURTONATOR:51 NOIVERN:56 GOODRA:50 GOODRA:49 HAXORUS:52 CYCLIZAR:55.
+- [8:59, 7 badges, Route120] (auto) Caught: EXEGGUTOR_ALOLA:49. Party: CYCLIZAR:55 NOIVERN:56 GOODRA:50 GOODRA:50 HAXORUS:53 TURTONATOR:51.
+- [9:21, 7 badges, Route127] (auto) Caught: TATSUGIRI_CURLY:49. Party: HAXORUS:55 NOIVERN:57 GOODRA:51 GOODRA:51 TURTONATOR:52 CYCLIZAR:56.
+- [9:28, 7 badges, Route131] (auto) Caught: KINGDRA:49. Party: HAXORUS:55 NOIVERN:58 GOODRA:52 GOODRA:51 TURTONATOR:53 CYCLIZAR:57.
+- [9:32, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: HAXORUS:55 NOIVERN:58 GOODRA:52 GOODRA:51 TURTONATOR:53 CYCLIZAR:57. Theirs: AZUMARILL:53 LAPRAS:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56.

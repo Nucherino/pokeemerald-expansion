@@ -1,2 +1,4 @@
 - [7:53, 6 badges, JaggedPass] Next says Team Magma hides on Jagged Pass below Mt Chimney, but there is no way to the Magma Hideout from Jagged Pass on foot; where is the entrance?
 - [9:27, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern a submarine (rival brendan objects, SUBMARINE EXPLORER 1) blocks the only way on from the water pool; interacting only shows its text. How do I get past it?
+- [9:47, 7 badges, SootopolisCity] Sootopolis City Gym door is closed ('The door is closed.') when I walk up to it after surfing in; the quest log still says Team Aqua/Seafloor Cavern. What opens the Sootopolis gym or what is the next story step?
+- [10:15, 7 badges, MeteorFalls_1F_1R] Quest log says 'Next: DRAGALGE, waiting in MeteorFalls_1F_1R' and the Sky Pillar needs three trials. I can't find a Dragalge on Meteor Falls 1F (only a wild Carbink); where exactly is it and how do I get to it?

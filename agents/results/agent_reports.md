@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 00:25
+# Agent reports, Dec 26 00:40
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -65,18 +65,21 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **2:46 MauvilleCity_Gym**: Nickname prompt after a catch: the keyboard screen doesn't show clearly how to skip. START did nothing, and I had to press B and go through several menus to get back. A clear "No nickname" option or a plain B to skip would help.
 - **4:36 PetalburgWoods**: Party screen: the Axew shows the nickname "Aaaaaaaaaaa" (a row of As, the player's name "Aaa" repeated), which looks like a broken nickname rather than a readable name. Maybe default to the species name, Axew.
 
-## Lost, and asked for help (7)
+## Lost, and asked for help (10)
 
 ### dragon-average-0-all54 (7 badges, playing)
 - **8:50 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern after diving from Route 128 there is only a small pool with a submarine (4 Brendan-labelled sprites) blocking the way north; the state says dive to reach the seafloor cavern, and I cannot find Archie or the next step.
+- **9:02 MossdeepCity_Mart**: In Seafloor Cavern (under Route 128, reached by Dive), I can't find how to reach Archie / Team Aqua's boss; Room 7 has water currents and boulder puzzles, and go says no way to ARCHIE_MARINE_CAVE.
 
 ### dragon-average-1-all54 (7 badges, playing)
 - **7:53 JaggedPass**: Next says Team Magma hides on Jagged Pass below Mt Chimney, but there is no way to the Magma Hideout from Jagged Pass on foot; where is the entrance?
 - **9:27 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern a submarine (rival brendan objects, SUBMARINE EXPLORER 1) blocks the only way on from the water pool; interacting only shows its text. How do I get past it?
 - **9:47 SootopolisCity**: Sootopolis City Gym door is closed ('The door is closed.') when I walk up to it after surfing in; the quest log still says Team Aqua/Seafloor Cavern. What opens the Sootopolis gym or what is the next story step?
+- **10:15 MeteorFalls_1F_1R**: Quest log says 'Next: DRAGALGE, waiting in MeteorFalls_1F_1R' and the Sky Pillar needs three trials. I can't find a Dragalge on Meteor Falls 1F (only a wild Carbink); where exactly is it and how do I get to it?
 
 ### dragon-average-2-all54 (7 badges, playing)
 - **1:52 SlateportCity**: Devon Goods must go to Captain Stern, Dock says he went off somewhere; I can't find where Stern is in Slateport.
 - **6:40 MagmaHideout_1F**: Next says the sea to Mossdeep is blocked and Team Magma hides on Jagged Pass below Mt Chimney, but I'm already inside MagmaHideout_1F and the grunt GRUNT_MAGMA_HIDEOUT_1 is out of reach (boulder puzzle in this room was cleared by the go tool). What is the way forward to the sea?
 - **8:15 Route128**: Inside Underwater_SeafloorCavern (the Team Aqua submarine room reached by diving at Route 128) there is only a 'SUBMARINE EXPLORER 1' hull and no exit or Archie; what is the next step to reach Archie/Kyogre?
+- **9:23 SootopolisCity**: In Sootopolis, Archie is stuck talking to Kyogre by the Gym door at (31,32) and repeats the same line, and the quest log still says climb the Sky Pillar. What do I do next?
 
