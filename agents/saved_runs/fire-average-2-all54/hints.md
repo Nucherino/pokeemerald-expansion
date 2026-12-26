@@ -1,3 +1,4 @@
 - [1:07, 1 badges, Route116] Team Aqua stole Devon's goods and the quest says chase the thief east along Route 116, but I can't find the thief or a way east to Verdanturf; the Route 116 explorer finds only dead ends and doors (Rusturf Tunnel at both ends).
 - [1:29, 1 badges, Route104] Fire monotype run at Route 104 with Combusken L19, Growlithe L17, Vulpix L18 and Brawly's team of Fighting types next in Dewford. Which fire-type Pokemon can be caught before Dewford, and where is the best place to level up?
 - [2:08, 2 badges, SlateportCity_OceanicMuseum_1F] Next says CAPT. STERN is in Slateport's Oceanic Museum with Devon's goods, but I searched both museum floors after Aqua fled and found no Stern. Where does he appear?
+- [8:47, 6 badges, LilycoveCity] Team Aqua's Wailmer blocks the water at Lilycove (route 124 to Mossdeep). What clears it, and where is Team Aqua's hideout left to visit?

@@ -59,3 +59,5 @@
 - [7:33, 6 badges, Route121] (auto) Caught: RAPIDASH:41. Party: CENTISKORCH:45 VULPIX:45 BLAZIKEN:45 DARMANITAN_STANDARD:43 PYROAR:43 ORICORIO_BAILE:40.
 - [7:46, 6 badges, MtPyre_1F] (auto) Caught: ROTOM_HEAT:42. Party: BLAZIKEN:46 VULPIX:45 DARMANITAN_STANDARD:44 CENTISKORCH:46 PYROAR:44 ORICORIO_BAILE:40.
 - [8:16, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [8:28, 6 badges, MagmaHideout_1F] (auto) Caught: PONYTA:39. Party: PYROAR:47 DARMANITAN_STANDARD:47 ORICORIO_BAILE:43 CENTISKORCH:49 BLAZIKEN:48 VULPIX:48.
+- [9:22, 6 badges, Route119] (auto) Caught: MAGMAR:42. Party: PYROAR:49 DARMANITAN_STANDARD:48 ORICORIO_BAILE:44 CENTISKORCH:50 BLAZIKEN:50 VULPIX:49.

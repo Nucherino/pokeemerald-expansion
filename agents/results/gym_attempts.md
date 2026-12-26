@@ -13,6 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 3 | 1.0 | 2.3 | 16.0 |
 | NORMAN | 3 | 1 | 1.7 | 3.0 | 5.3 |
 | WINONA | 3 | 3 | 1.0 | -0.7 | 8.3 |
+| TATE_AND_LIZA | 2 | 1 | 1.0 | 0.0 | 3.0 |
 
 ## fire-average-0-all54
 
@@ -43,6 +44,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+0 above; before: 9 wild, 40 trainers, 113 min)
   - CHARIZARD:45 VULPIX:41 CENTISKORCH:39 GROWLITHE:37 GROWLITHE:39 DELPHOX:41
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: lost** (+2 above; before: 6 wild, 37 trainers, 96 min)
+  - DELPHOX:49 VULPIX:48 CENTISKORCH:46 GROWLITHE:43 GROWLITHE:45 CHARIZARD:53
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **TATE_AND_LIZA, try 2: lost** (+4 above; before: 0 wild, 0 trainers, 2 min)
+  - DELPHOX:49 VULPIX:48 CENTISKORCH:47 GROWLITHE:43 GROWLITHE:45 CHARIZARD:55
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
 
 ## fire-average-1-all54
 
@@ -70,6 +77,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-1 above; before: 9 wild, 47 trainers, 87 min)
   - ARCANINE:42 NINETALES:43 CENTISKORCH:40 DARMANITAN_STANDARD:41 DELPHOX:43 TYPHLOSION:44
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+0 above; before: 3 wild, 45 trainers, 98 min)
+  - ARCANINE:50 NINETALES:50 CENTISKORCH:47 DARMANITAN_STANDARD:47 DELPHOX:48 TYPHLOSION:51
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
 
 ## fire-average-2-all54
 
