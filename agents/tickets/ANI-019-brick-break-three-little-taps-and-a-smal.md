@@ -5,7 +5,7 @@ title: Brick Break: three little taps and a small grey fist in a long dim
 status: open
 needs_owner: yes
 size: normal
-seen: 22
+seen: 33
 found_by: animation-lead
 evidence: moves_all54.md: Brick Break 62 in 11 games; moves_r2x54.md: 78 in 11; sheet: uv run tests/play/anim_sheet.py "Brick Break"
 tokens: 25135
@@ -22,3 +22,4 @@ B. Faster: two hits with splashes and shakes, no long dim, about 2 s shorter in 
 Show each alternative to the owner as a sheet and GIF next to today's (`uv run tests/play/anim_sheet.py MOVE`, both sides). Script only (`app/data/battle_anim_scripts.s`), no new art, sounds or C code; end every blend and background as it started. Nothing is changed in the game before the owner picks.
 
 ## Log
+- Round 3 (r3x54): Brick Break 63 uses in 11 games. `seen` is now the games of all three rounds together.

@@ -5,7 +5,7 @@ title: Psybeam: thin yellow hoops and no hit at the end
 status: open
 needs_owner: yes
 size: normal
-seen: 24
+seen: 35
 found_by: animation-lead
 evidence: moves_all54.md: Psybeam 85 in 13 games; moves_r2x54.md: 137 in 11; sheet: uv run tests/play/anim_sheet.py "Psybeam"
 tokens: 25135
@@ -22,3 +22,4 @@ B. Shorter (about 1 s less), with `invert_screen_color` for a few frames and a s
 Show each alternative to the owner as a sheet and GIF next to today's (`uv run tests/play/anim_sheet.py MOVE`, both sides). Script only (`app/data/battle_anim_scripts.s`), no new art, sounds or C code; end every blend and background as it started. Nothing is changed in the game before the owner picks.
 
 ## Log
+- Round 3 (r3x54): Psybeam 114 uses in 11 games. `seen` is now the games of all three rounds together.

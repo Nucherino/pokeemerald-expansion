@@ -5,7 +5,7 @@ title: Mud Shot: pale see-through dots that barely show
 status: open
 needs_owner: yes
 size: normal
-seen: 24
+seen: 33
 found_by: animation-lead
 evidence: moves_all54.md: Mud Shot 68 in 12 games; moves_r2x54.md: 50 in 12; sheet: uv run tests/play/anim_sheet.py "Mud Shot"
 tokens: 25135
@@ -22,3 +22,4 @@ B. Fewer, bigger clods in three bursts, a brown flash and a splash for each.
 Show each alternative to the owner as a sheet and GIF next to today's (`uv run tests/play/anim_sheet.py MOVE`, both sides). Script only (`app/data/battle_anim_scripts.s`), no new art, sounds or C code; end every blend and background as it started. Nothing is changed in the game before the owner picks.
 
 ## Log
+- Round 3 (r3x54): Mud Shot 64 uses in 9 games. `seen` is now the games of all three rounds together.

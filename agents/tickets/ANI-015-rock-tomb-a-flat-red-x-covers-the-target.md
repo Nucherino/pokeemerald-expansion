@@ -5,7 +5,7 @@ title: Rock Tomb: a flat red X covers the target for most of a second
 status: open
 needs_owner: yes
 size: normal
-seen: 22
+seen: 69
 found_by: animation lead
 evidence: moves_all54.md: 103 uses in 22 games; sheet: uv run tests/play/anim_sheet.py "Rock Tomb"
 tokens: 0
@@ -23,3 +23,4 @@ C. Keep the X but small and brief (a third of the time) after a splash and a sha
 Show each alternative to the owner as a sheet and GIF next to today's (`uv run tests/play/anim_sheet.py MOVE`, both sides). Script only (`app/data/battle_anim_scripts.s`), no new art, sounds or C code; end every blend and background as it started. Nothing is changed in the game before the owner picks.
 
 ## Log
+- Round 3 (r3x54): Rock Tomb 145 uses in 25 games. `seen` is now the games of all three rounds together.

@@ -5,7 +5,7 @@ title: Acrobatics: hair-thin scratch lines for over a second
 status: open
 needs_owner: yes
 size: normal
-seen: 14
+seen: 20
 found_by: animation-lead
 evidence: moves_all54.md: Acrobatics 11 in 3 games; moves_r2x54.md: 105 in 11; sheet: uv run tests/play/anim_sheet.py "Acrobatics"
 tokens: 25135
@@ -22,3 +22,4 @@ B. Keep the sky, shorten the fades, put hit splashes and target shake on the sla
 Show each alternative to the owner as a sheet and GIF next to today's (`uv run tests/play/anim_sheet.py MOVE`, both sides). Script only (`app/data/battle_anim_scripts.s`), no new art, sounds or C code; end every blend and background as it started. Nothing is changed in the game before the owner picks.
 
 ## Log
+- Round 3 (r3x54): Acrobatics 28 uses in 6 games. `seen` is now the games of all three rounds together.

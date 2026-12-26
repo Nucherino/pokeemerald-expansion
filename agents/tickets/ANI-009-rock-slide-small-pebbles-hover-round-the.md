@@ -5,7 +5,7 @@ title: Rock Slide: small pebbles hover round the target and nothing lands
 status: open
 needs_owner: yes
 size: normal
-seen: 16
+seen: 53
 found_by: animation lead
 evidence: moves_all54.md: 160 uses in 16 games; sheet: uv run tests/play/anim_sheet.py "Rock Slide"
 tokens: 133754
@@ -23,3 +23,4 @@ C. Short and hard: half the rocks, about 1 s, one white flash and one big shake 
 Show each alternative to the owner as a sheet and GIF next to today's (`uv run tests/play/anim_sheet.py MOVE`, both sides). Script only (`app/data/battle_anim_scripts.s`), no new art, sounds or C code; end every blend and background as it started. Nothing is changed in the game before the owner picks.
 
 ## Log
+- Round 3 (r3x54): Rock Slide 128 uses in 16 games. `seen` is now the games of all three rounds together.

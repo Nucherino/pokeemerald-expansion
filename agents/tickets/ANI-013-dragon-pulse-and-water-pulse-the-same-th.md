@@ -5,7 +5,7 @@ title: Dragon Pulse and Water Pulse: the same thin rings, no hit at the end
 status: open
 needs_owner: yes
 size: normal
-seen: 24
+seen: 40
 found_by: animation lead
 evidence: moves_all54.md: Dragon Pulse 94 uses in 9 games, Water Pulse 95 in 12; sheet: uv run tests/play/anim_sheet.py "Dragon Pulse" "Water Pulse"
 tokens: 362470
@@ -23,3 +23,4 @@ Show each alternative to the owner as a sheet and GIF next to today's (`uv run t
 
 ## Log
 - Round 2 (r2x54): Dragon Pulse 89 uses in 7 games, Water Pulse 118 in 12.
+- Round 3 (r3x54): Water Pulse 132 uses in 16 games, Dragon Pulse 69 in 5. `seen` is now the games of all three rounds together.

@@ -5,7 +5,7 @@ title: Take Down: a 90-power tackle that is one small star
 status: open
 needs_owner: yes
 size: normal
-seen: 22
+seen: 34
 found_by: animation lead
 evidence: moves_all54.md: 94 uses in 13 games; sheet: uv run tests/play/anim_sheet.py "Take Down"
 tokens: 315971
@@ -24,3 +24,4 @@ Show each alternative to the owner as a sheet and GIF next to today's (`uv run t
 
 ## Log
 - Round 2 (r2x54): 27 uses in 9 games.
+- Round 3 (r3x54): Take Down 68 uses in 12 games. `seen` is now the games of all three rounds together.

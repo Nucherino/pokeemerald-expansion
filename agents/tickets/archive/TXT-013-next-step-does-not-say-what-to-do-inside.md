@@ -18,3 +18,4 @@ tokens: 0
 
 
 ## Log
+- text lead: round 3 (r3x54) had this line. All finished games beat MAXIE in the hideout; none left early for good (one went out and came back to him through losses).

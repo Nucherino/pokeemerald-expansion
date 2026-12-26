@@ -5,7 +5,7 @@ title: Bite: a half-second snap with thin white teeth
 status: open
 needs_owner: yes
 size: normal
-seen: 23
+seen: 66
 found_by: animation lead
 evidence: moves_all54.md: 155 uses in 23 games; sheet: uv run tests/play/anim_sheet.py Bite
 tokens: 0
@@ -23,3 +23,4 @@ C. Lunge and bite: the user thrusts forward (`gHorizontalLungeSpriteTemplate`), 
 Show each alternative to the owner as a sheet and GIF next to today's (`uv run tests/play/anim_sheet.py MOVE`, both sides). Script only (`app/data/battle_anim_scripts.s`), no new art, sounds or C code; end every blend and background as it started. Nothing is changed in the game before the owner picks.
 
 ## Log
+- Round 3 (r3x54): Bite 174 uses in 24 games. `seen` is now the games of all three rounds together.
