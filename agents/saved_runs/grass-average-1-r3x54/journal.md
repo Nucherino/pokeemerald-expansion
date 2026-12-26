@@ -60,3 +60,12 @@
 - [6:03, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44. Party: SCEPTILE:42 ROSELIA:42 LUDICOLO:42 GLOOM:45 TSAREENA:43 JUMPLUFF:42.
 - [6:07, 5 badges, Route120] (auto) Caught: EXEGGUTOR_ALOLA:34. Party: SCEPTILE:43 ROSELIA:42 LUDICOLO:43 GLOOM:45 TSAREENA:44 JUMPLUFF:42.
 - [6:18, 5 badges, FortreeCity_PokemonCenter_1F] [6:20, 5 badges, Fortree PokemonCenter] Trained on Route 119/120 (wild too low, little gain). Bought TM70 Ice Spinner; Ludicolo now Mega Drain/Ice Spinner/Absorb/Ice Beam (Ice Beam re-taught from TM71). Caught Exeggutor-Alola (in PC box1). Team: Sceptile44 (Rock Slide/Giga Drain/Leaf Blade/Rock Tomb), Ludicolo43, Jumpluff43, Tsareena44, Gloom45, Roselia43. Next: Winona rematch, lead Sceptile/Ludicolo.
+- [6:19, 5 badges, FortreeCity_PokemonCenter_1F] [run start, 6:19] Took over at Fortree Gym (14,2) before WINONA_1, 5 badges. Team: Jumpluff43 Roselia43 Ludicolo43 (Ice Beam/Ice Spinner) Gloom45 Tsareena44 Sceptile44 (Rock Slide). Plan: heal, then fight Winona with Ice/Rock coverage; Ludicolo and Sceptile lead.
+- [6:21, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 5. Party: SCEPTILE:44 ROSELIA:43 LUDICOLO:43 GLOOM:45 TSAREENA:44 JUMPLUFF:43. Theirs: SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44.
+- [6:25, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:25, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SCEPTILE:44 ROSELIA:43 LUDICOLO:43 GLOOM:46 TSAREENA:44 JUMPLUFF:43.
+- [6:25, 6 badges, FortreeCity_Gym] [6:30, 6 badges, FortreeCity_Gym] Beat WINONA (Feather Badge, TM92 Brave Bird). Sceptile lost to Swellow Aerial Ace; Ludicolo died to Pelipper; Tsareena's Facade + Hyper Potions finished Swellow after Roost stall. Next: Route 120s/ Mossdeep path via Sootopolis? Check state Next.
+- [6:38, 6 badges, Route121] (auto) Caught: POLITOED:42. Party: SCEPTILE:46 ROSELIA:44 LUDICOLO:45 GLOOM:47 TSAREENA:45 JUMPLUFF:44.
+- [7:06, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:20, 6 badges, MagmaHideout_4F] Run taken over at MagmaHideout_4F, 6 badges, 7:18 play time. Team: Sceptile49, Tsareena44, Ludicolo48, Roselia48, Gloom49, Jumpluff47. Next: reach Maxie on lowest hideout floor (MagmaHideout), then cable car / Jagged Pass to Mossdeep.
+- [7:23, 6 badges, MagmaHideout_1F] (auto) Caught: ROTOM_MOW:42. Party: LUDICOLO:48 ROSELIA:48 TSAREENA:48 GLOOM:50 JUMPLUFF:47 SCEPTILE:49.

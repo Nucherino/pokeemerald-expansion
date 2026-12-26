@@ -60,3 +60,9 @@
 - [6:46, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: GLOOM:43 SERPERIOR:41 GLOOM:43 RILLABOOM:43 GLOOM:41 GOGOAT:40. Theirs: SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44.
 - [6:51, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [6:51, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GLOOM:44 SERPERIOR:41 GLOOM:43 RILLABOOM:43 GLOOM:41 GOGOAT:40.
+- [6:52, 6 badges, FortreeCity_PokemonCenter_1F] [6:51, 6 badges, FortreeCity] Badge 6 (Feather) won vs Winona on try 2. Party: Gloom L44, Serperior L41, Gloom L43, Rillaboom L43, Gloom L41, Gogoat L40. Next: Mt. Pyre summit (off Route 122) for the blocked sea route to Mossdeep. Heal first.
+- [6:53, 6 badges, Route120] (auto) Caught: LURANTIS:40. Party: GLOOM:44 SERPERIOR:41 GLOOM:43 RILLABOOM:44 GLOOM:42 GOGOAT:40.
+- [7:22, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:57, 6 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to MAXIE_MAGMA_HIDEOUT: MIGHTYENA:38 WEEZING:38 CROBAT:39 CAMERUPT:40. Party: RILLABOOM:48 SERPERIOR:45 GOGOAT:44 GLOOM:45 LURANTIS:41 GLOOM:48.
+- [8:06, 6 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to MAXIE_MAGMA_HIDEOUT: MIGHTYENA:38 WEEZING:38 CROBAT:39 CAMERUPT:40. Party: RILLABOOM:48 SERPERIOR:45 GOGOAT:44 GLOOM:46 LURANTIS:41 GLOOM:48.
+- [8:08, 6 badges, LavaridgeTown_PokemonCenter_1F] Lost to Maxie (2nd try) to Crobat L39 (Poison/Flying, Air Slash/Cross Poison super effective on all-grass team, Confuse Ray, faster than us; Maxie heals it with Hyper Potion). TMs Rock Slide/Rock Tomb not learnable by Rillaboom/Serperior. Plan: Gloom 4 Sleep Powder then Moonblast; Gogoat Rock Slide (2x vs Crobat). Rebuilding: 14 Super Potions, 10 Great Balls.
