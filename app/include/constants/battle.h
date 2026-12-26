@@ -619,6 +619,8 @@ enum BattleEnvironments
 
 // Flag for BattlePutTextOnWindow. Never set
 #define B_WIN_COPYTOVRAM (1 << 7)
+// Monotype: another one, the text stands there at once whatever the text speed (monotype/mega_anim.c).
+#define B_WIN_INSTANT    (1 << 6)
 
 // Indicator for the party summary bar to display an empty slot.
 #define HP_EMPTY_SLOT 0xFFFF

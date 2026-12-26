@@ -2669,7 +2669,7 @@ void BtlController_HandlePrintString(enum BattlerId battler)
     // if (BattleStringShouldBeColored(*stringId))
     //     BattlePutTextOnWindow(gDisplayedStringBattle, (B_WIN_MSG | B_TEXT_FLAG_NPC_CONTEXT_FONT));
     // else
-        BattlePutTextOnWindow(gDisplayedStringBattle, B_WIN_MSG);
+        BattlePutTextOnWindow(gDisplayedStringBattle, GetMonotypeMessageWindow(*stringId)); // Monotype: B_WIN_MSG, but the lines of a Mega Evolution are not typed
 
     if (HasAnyBattleFlags(BATTLE_TYPE_FIRST_BATTLE) && GetBattlerSide(battler) == B_SIDE_OPPONENT)
     {
