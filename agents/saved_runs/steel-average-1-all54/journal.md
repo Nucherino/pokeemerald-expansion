@@ -96,3 +96,25 @@
 - [11:59, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
 - [12:07, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: LUCARIO:63 KLEFKI:67 KINGAMBIT:70 KLINKLANG:68 DOUBLADE:66 CELESTEELA:57. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
 - [12:09, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [12:10, 8 badges, DewfordTown_PokemonCenter_1F] [12:10] Brawly rematch won at Dewford. 8 badges. Healed. Heading to Ever Grande City for Victory Road and the League. Stock up on Revives at the League hall shop.
+- [12:15, 8 badges, Route120] (auto) Caught: ESCAVALIER:61. Party: LUCARIO:64 KLEFKI:68 KINGAMBIT:71 KLINKLANG:69 DOUBLADE:66 CELESTEELA:57.
+- [12:26, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:29, 8 badges, VictoryRoad_B1F] (auto) Caught: LAIRON:42. Party: LUCARIO:65 KLEFKI:69 KINGAMBIT:71 KLINKLANG:69 DOUBLADE:67 CELESTEELA:58.
+- [12:44, 8 badges, VictoryRoad_1F] (auto) Caught: REVAVROOM:61. Party: DOUBLADE:69 KLEFKI:71 KINGAMBIT:73 KLINKLANG:70 CELESTEELA:60 LUCARIO:67.
+- [12:46, 8 badges, VictoryRoad_1F] [12:50] Victory Road: caught Escavalier, Lairon, Revavroom (all in PC box). Metagross wild (Lv61) fainted by accident (Kingambit killed it while weakening). Lesson: throw balls at low HP, not with a strong attacker. Lucario died to Metagross Psychic after Scary Face. Heading to League next.
+- [12:52, 8 badges, VictoryRoad_B1F] (auto) Caught: DURANT:61. Party: KLINKLANG:71 KLEFKI:71 KINGAMBIT:73 CELESTEELA:61 DOUBLADE:70 LUCARIO:67.
+- [12:59, 8 badges, EverGrandeCity_PokemonLeague_1F] [EverGrande] Beat May (rival) at Ever Grande: Infernape/Skeledirge/Oricorio/Talonflame/Charizard(Mega X, learns Earthquake). Lost Kingambit (Oricorio Fire Blast 2x on steel) and Lucario (Mega Charizard X EQ 168 dmg). Lesson: Fire types wreck steel; Klinklang Thunderbolt for flying/Fire-flying, Klefki Play Rough 2x on dragon. Next: Victory Road then League.
+- [13:00, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: LUCARIO:68 KLEFKI:72 KINGAMBIT:73 CELESTEELA:62 DOUBLADE:70 KLINKLANG:72. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [13:02, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:03, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: LUCARIO:68 KLEFKI:73 KINGAMBIT:74 CELESTEELA:62 DOUBLADE:71 KLINKLANG:72. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [13:04, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: LUCARIO:69 KLEFKI:74 KINGAMBIT:74 CELESTEELA:62 DOUBLADE:71 KLINKLANG:72. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [13:06, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:06, 8 badges, EverGrandeCity_PhoebesRoom] [13:10, 8 badges, PhoebesRoom] Beat PHOEBE (Elite 2 of 4). Lost Klefki to Banette (Will-O-Wisp burn + Sucker Punch). Doubladé Night Slash finished Banette. Next: Glacia, Drake, Champion.
+- [13:06, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: LUCARIO:69 KLEFKI:74 KINGAMBIT:75 CELESTEELA:63 DOUBLADE:71 KLINKLANG:72. Theirs: ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [13:08, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:09, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: LUCARIO:70 KLEFKI:74 KINGAMBIT:75 CELESTEELA:63 DOUBLADE:72 KLINKLANG:73. Theirs: SHELGON:67 ALTARIA:67 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [13:12, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:13, 8 badges, EverGrandeCity_DrakesRoom] [13:14, 8 badges, DrakesRoom] Beat GLACIA and DRAKE (Elite 3 & 4 of 4). Team all healthy (Lucario L70, Klefki L76, Kingambit L76, Celesteela L64, Doubladé L73, Klinklang L74). Next: Champion WALLACE.
+- [13:13, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: LUCARIO:70 KLEFKI:76 KINGAMBIT:76 CELESTEELA:64 DOUBLADE:73 KLINKLANG:74. Theirs: GOREBYSS:65 RELICANTH:65 LUDICOLO:68 SEAKING:68 MILOTIC:70 GYARADOS:73.
+- [13:16, 8 badges, EverGrandeCity_HallOfFame] [13:20, 8 badges] CHAMPION reached: beat Wallace, Hall of Fame done, credits rolling. Review filed. Run complete.
+- [13:17, 8 badges, LittlerootTown_BrendansHouse_2F] Run complete: Champion reached, Hall of Fame done, credits rolling. Final team: Lucario L70, Klefki L77, Kingambit L76, Celesteela L64, Doubladé L73, Klinklang L74, 8 badges. Review filed. Nothing further to do.

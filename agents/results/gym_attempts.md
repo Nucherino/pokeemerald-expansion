@@ -19,6 +19,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY rematch | 2 | 1 | 1.5 | 12.0 | 0.0 |
 | ROXANNE rematch | 2 | 2 | 1.0 | 11.5 | 4.5 |
 | BRAWLY rematch | 2 | 2 | 1.0 | 12.0 | 0.5 |
+| SIDNEY | 2 | 1 | 1.5 | 7.0 | 9.0 |
+| PHOEBE | 2 | 2 | 1.0 | 6.5 | 0.0 |
+| GLACIA | 2 | 2 | 1.0 | 5.5 | 0.0 |
+| DRAKE | 2 | 2 | 1.0 | 4.5 | 0.0 |
+| WALLACE | 2 | 2 | 1.0 | 4.5 | 0.0 |
 | NORMAN rematch | 1 | 1 | 1.0 | 13.0 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 14.0 | 0.0 |
 
@@ -108,6 +113,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY rematch, try 1: won** (+12 above; before: 1 wild, 5 trainers, 7 min)
   - LUCARIO:63 KLEFKI:67 KINGAMBIT:70 KLINKLANG:68 DOUBLADE:66 CELESTEELA:57
   - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **SIDNEY, try 1: won** (+5 above; before: 7 wild, 15 trainers, 50 min)
+  - LUCARIO:68 KLEFKI:72 KINGAMBIT:73 CELESTEELA:62 DOUBLADE:70 KLINKLANG:72
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 1 min)
+  - LUCARIO:69 KLEFKI:74 KINGAMBIT:74 CELESTEELA:62 DOUBLADE:71 KLINKLANG:72
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - LUCARIO:69 KLEFKI:74 KINGAMBIT:75 CELESTEELA:63 DOUBLADE:71 KLINKLANG:72
+  - against ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - LUCARIO:70 KLEFKI:74 KINGAMBIT:75 CELESTEELA:63 DOUBLADE:72 KLINKLANG:73
+  - against SHELGON:67 ALTARIA:67 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **WALLACE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - LUCARIO:70 KLEFKI:76 KINGAMBIT:76 CELESTEELA:64 DOUBLADE:73 KLINKLANG:74
+  - against GOREBYSS:65 RELICANTH:65 LUDICOLO:68 SEAKING:68 MILOTIC:70 GYARADOS:73
 
 ## steel-average-2-all54
 
@@ -156,3 +176,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA rematch, try 1: won** (+14 above; before: 0 wild, 0 trainers, 5 min)
   - MAGNEZONE:72 PERRSERKER:65 KINGAMBIT:65 KLINKLANG:65 AGGRON:61 METAGROSS:62
   - against GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **SIDNEY, try 1: lost** (+9 above; before: 11 wild, 16 trainers, 55 min)
+  - METAGROSS:65 PERRSERKER:70 KINGAMBIT:70 AGGRON:65 MAGNEZONE:77 KLINKLANG:70
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **SIDNEY, try 2: won** (+9 above; before: 0 wild, 0 trainers, 3 min)
+  - MAGNEZONE:77 PERRSERKER:70 KINGAMBIT:70 AGGRON:65 METAGROSS:65 KLINKLANG:70
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - KINGAMBIT:70 PERRSERKER:71 MAGNEZONE:77 AGGRON:66 METAGROSS:66 KLINKLANG:71
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - KINGAMBIT:71 PERRSERKER:71 MAGNEZONE:78 AGGRON:66 METAGROSS:66 KLINKLANG:71
+  - against ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - KINGAMBIT:72 PERRSERKER:72 MAGNEZONE:78 AGGRON:67 METAGROSS:67 KLINKLANG:72
+  - against SHELGON:67 ALTARIA:67 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **WALLACE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - KINGAMBIT:73 PERRSERKER:73 MAGNEZONE:79 AGGRON:67 METAGROSS:67 KLINKLANG:72
+  - against GOREBYSS:65 RELICANTH:65 LUDICOLO:68 SEAKING:68 MILOTIC:70 GYARADOS:73
