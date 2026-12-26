@@ -106,3 +106,5 @@
 - [10:16, 8 badges, Route127] (auto) Caught: LAPRAS:61. Party: REGICE:55 ABOMASNOW:61 GLACEON:64 WALREIN:68 CRABOMINABLE:64 BEARTIC:68.
 - [10:27, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
 - [10:37, 8 badges, VictoryRoad_1F] (auto) Caught: MINUN:61. Party: BEARTIC:70 GLACEON:67 WALREIN:70 CRABOMINABLE:66 LAPRAS:58 ABOMASNOW:63.
+- [10:43, 8 badges, VictoryRoad_B2F] (auto) Caught: DEWGONG:61. Party: BEARTIC:72 GLACEON:68 WALREIN:71 CRABOMINABLE:67 LAPRAS:59 ABOMASNOW:64.
+- [10:51, 8 badges, EverGrandeCity_PokemonCenter_1F] [Ever Grande, PokeCenter] Healed. Team: Lapras59 Glaceon68 Walrein71 Crabominable67 Beartic72 Dewgong61. PC has Abomasnow x2 (one L64 Mega-capable, one L53) plus Regice, Articuno, Lapras, Minun, etc. Note: PC aide/swap picks the first matching name; careful. Next: Victory Road -> Pokemon League (Shannon trainer on B1F remains).
