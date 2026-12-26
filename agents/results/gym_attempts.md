@@ -14,7 +14,10 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 3 | 1.0 | 1.7 | 0.3 |
 | WINONA | 3 | 2 | 1.3 | -1.3 | 16.0 |
 | TATE_AND_LIZA | 3 | 2 | 1.3 | 0.7 | 8.3 |
-| JUAN | 2 | 0 | 3.0 | 2.0 | 8.0 |
+| JUAN | 3 | 1 | 2.0 | 3.0 | 11.0 |
+| TATE_AND_LIZA rematch | 1 | 0 | - | - | - |
+| ROXANNE rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
+| FLANNERY rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
 
 ## fire-average-0-r3x54
 
@@ -69,6 +72,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 6: won (their HP set to 1 after 5 losses)** (+2 above; before: 0 wild, 0 trainers, 6 min)
   - CHARIZARD:58 SCOVILLAIN:53 CHARCADET:50 DARMANITAN_STANDARD:55 HOUNDOOM:50 TURTONATOR:52
   - against CORSOLA:48 CLAMPERL:46 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **TATE_AND_LIZA rematch, try 1: lost** (+7 above; before: 3 wild, 17 trainers, 53 min)
+  - CHARIZARD:65 SCOVILLAIN:57 TURTONATOR:58 DARMANITAN_STANDARD:60 VOLCANION:55 TALONFLAME:49
+  - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **TATE_AND_LIZA rematch, try 2: lost** (+7 above; before: 0 wild, 0 trainers, 2 min)
+  - CHARIZARD:65 SCOVILLAIN:57 TURTONATOR:58 DARMANITAN_STANDARD:61 VOLCANION:55 TALONFLAME:49
+  - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **ROXANNE rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 2 min)
+  - CHARIZARD:65 SCOVILLAIN:57 TURTONATOR:58 DARMANITAN_STANDARD:61 VOLCANION:55 HOUNDOOM:55
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **FLANNERY rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 1 min)
+  - CHARIZARD:66 SCOVILLAIN:58 TURTONATOR:59 DARMANITAN_STANDARD:61 VOLCANION:55 HOUNDOOM:55
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
 
 ## fire-average-1-r3x54
 
@@ -117,6 +132,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+3 above; before: 18 wild, 50 trainers, 117 min)
   - TYPHLOSION:54 CENTISKORCH:52 ARCANINE:49 PYROAR:51 CHARIZARD:46 CAMERUPT:49
   - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **JUAN, try 1: won** (+4 above; before: 14 wild, 24 trainers, 90 min)
+  - CHARIZARD:53 CENTISKORCH:58 PYROAR:57 CAMERUPT:56 TYPHLOSION:60 SCOVILLAIN:56
+  - against CORSOLA:48 CLAMPERL:46 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
 
 ## fire-average-2-r3x54
 

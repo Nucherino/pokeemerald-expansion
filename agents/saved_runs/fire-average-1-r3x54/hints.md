@@ -3,3 +3,4 @@
 - [1:44, 0 badges, PetalburgCity_Mart] Roxanne's rock team (Geodude, Nosepass, Amaura) resists every fire move and Rock Throw/Rock Tomb one-shots my L13-22 fire team; how is a fire-only team supposed to beat the first gym, and which dark/ghost TM or move is the answer?
 - [2:17, 1 badges, Route104_MrBrineysHouse] In Route104_MrBrineysHouse the bald 'expert' NPC (Mr. Briney?) keeps walking away whenever I approach, and interacting only gives the Wingull's cry; how do I get Mr. Briney to take me to Dewford?
 - [2:27, 1 badges, DewfordTown_PokemonCenter_1F] Where can I catch fire-type Pokémon in the early game (before Brawly, Dewford area), and how do I beat Brawly's Meditite/Hawlucha/Machop/Makuhita with only three fire Pokémon?
+- [11:10, 7 badges, Underwater_SeafloorCavern] Seafloor Cavern underwater: a stolen submarine hull blocks the only path at the top of the small cave beneath Route 128; where does the story go next?
