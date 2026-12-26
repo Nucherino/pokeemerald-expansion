@@ -1,0 +1,21 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ROCK, starter CRANIDOS:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, LittlerootTown_ProfessorBirchsLab] Run start: rock monotype, Cranidos (starter) L6. Got Pokedex, Dexnav, Exp Share, 5 Poke Balls from May/Birch. Beat May on Route 103. Next: Petalburg Gym (Dad, Norman) then Route 104. Plan: catch pure ROCK types only.
+- [0:13, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to ALLEN: ZIGZAGOON:4 TAILLOW:3. Party: CRANIDOS:7.
+- [0:14, 0 badges, OldaleTown_Mart] Lost to ALLEN (Zigzagoon L4) on Route 102: Cranidos L7 had 0 PP on Headbutt/Leer (PP ran out, no Center). Whited out to Oldale Center. Bought 10 Potions + 5 Poke Balls. Lesson: keep PP up, heal before fights. Only one Pokemon (Cranidos) on the team; need Rock catches (Geodude, Onix, Rhyhorn etc.).
+- [0:28, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to JAMES_1: NINCADA:6 NINCADA:6. Party: CRANIDOS:9.
+- [0:29, 0 badges, Route102] (auto) Caught: RALTS:5. Party: CRANIDOS:9.
+- [0:29, 0 badges, Route102] (auto) Caught: GEODUDE:5. Party: CRANIDOS:9 GEODUDE:5.
+- [0:30, 0 badges, Route102] (auto) Caught: SEEDOT:5. Party: CRANIDOS:9 GEODUDE:6.
+- [0:31, 0 badges, Route102] (auto) Caught: GEODUDE:5. Party: CRANIDOS:9 GEODUDE:6 GEODUDE:5.
+- [0:31, 0 badges, Route102] (auto) Caught: CLEFFA:5. Party: CRANIDOS:9 GEODUDE:7 GEODUDE:6.
+- [0:33, 0 badges, OldaleTown_PokemonCenter_1F] Oldale Center: traded 3 non-rock (Ralts, Seedot, Cleffa) to Prof aide for AERODACTYL L5 (in party now, moves Bite/Ancient Power/Supersonic). Team: Cranidos L9, Geodude L7, Geodude L6, Aerodactyl L5. Next: Roxanne Rustboro (rock gym; Normal moves weak vs Rock, need Ground/Water/Fighting moves).
+- [0:34, 0 badges, Route102] (auto) Caught: ROGGENROLA:5. Party: CRANIDOS:10 GEODUDE:8 GEODUDE:6 AERODACTYL:5 ROGGENROLA:5.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GEODUDE:12 GEODUDE:13 AERODACTYL:10 CRANIDOS:11 ROGGENROLA:11. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:46, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:46, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GEODUDE:12 GEODUDE:14 AERODACTYL:11 CRANIDOS:12 ROGGENROLA:13.
+- [0:47, 1 badges, RustboroCity_Gym] Badge 1 (Stone Badge) from Roxanne. Got TM06 Rock Tomb. Team: Geodude L12, Geodude L14, Aerodactyl L11, Cranidos L12, Roggenrola L13 (caught on route 102, Roggenrola has Stealth Rock/Mud Slap). Next: Route 104 -> Petalburg Gym (Norman) or go to Dewford/Mauville per story. Check state Next.
+- [1:07, 1 badges, RustboroCity_PokemonCenter_1F] Took over at RustboroCity after Badge 1 (Stone Badge). Team: Aerodactyl L14 (was at 0 HP, healing), Geodude L17, Cranidos L14, Roggenrola L16, Geodude L16. Next: Mr. Briney ferry to Dewford, Brawly gym.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: AERODACTYL:16 GEODUDE:18 CRANIDOS:15 ROGGENROLA:18 GEODUDE:17. Theirs: TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: AERODACTYL:17 GEODUDE:18 CRANIDOS:15 ROGGENROLA:18 GEODUDE:18.
+- [1:16, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle Badge) from Brawly, Dewford. Team: Aerodactyl L17, Geodude L18, Cranidos L15, Roggenrola L18, Geodude L18. Got TM44 Bulk Up. Next: Route 104 -> Petalburg / Mauville, Steven's letter to deliver in Dewford? (LETTER key item). Next gym: Wattson (Mauville) or Norman (Petalburg).

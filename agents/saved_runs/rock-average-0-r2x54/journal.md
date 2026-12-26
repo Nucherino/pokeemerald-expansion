@@ -1,0 +1,11 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ROCK, starter NACLI:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: ROGGENROLA:3. Party: NACLI:8 ROGGENROLA:3.
+- [0:09, 0 badges, Route103] (auto) Caught: GEODUDE:4. Party: NACLI:8 ROGGENROLA:4 GEODUDE:4.
+- [0:27, 0 badges, PetalburgCity_PokemonCenter_1F] Petalburg, 0 badges. Team: Roggenrola L13 (lead), Nacli L14, Geodude L13 (Rock Tomb, Rollout, Bulldoze). Bought 5 balls, 6 potions, TM06 Rock Tomb. Next: challenge NORMAN (Petalburg Gym) after healing.
+- [0:28, 0 badges, PetalburgCity_Gym] Norman (Petalburg Gym) refuses a battle until 4 badges. Heading to Rustboro for Roxanne.
+- [0:37, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GEODUDE:14 NACLI:15 ROGGENROLA:15. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GEODUDE:15 NACLI:15 ROGGENROLA:15.
+- [0:38, 1 badges, RustboroCity_Gym] Stone Badge (Roxanne) earned, 1/8. Team: Roggenrola L15, Nacli L15, Geodude L14. Money ~5000. Next: catch more rock types (only 3 in party), then Dewford gym (Brawly).
+- [1:01, 1 badges, Route116] Resumed at Route116 (0,12), 1 badge, play time 1:01. Team: Roggenrola L17, Nacli L17, Geodude L17, all rock types. Story: Team Aqua stole Devon's goods; chasing east on Route 116. Only 3 Pokemon, room for more rock catches.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GEODUDE:19 ROGGENROLA:19 NACLI:18. Theirs: TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18.

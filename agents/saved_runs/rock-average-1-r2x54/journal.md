@@ -1,0 +1,23 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ROCK, starter ROCKRUFF:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TORCHIC: TINKATINK:3. Party: ROCKRUFF:5.
+- [0:15, 0 badges, LittlerootTown_ProfessorBirchsLab] Beat May's Tinkatink on R103 (rival 1 and 2 done), got Pokedex, Dexnav, Exp Share, 5 Poke Balls. Team: Rockruff L6 (Rock Tomb via TM06). Plan: catch Rock-types (Geodude, Roggenrola, etc.) on R103/R110/R111, then Petalburg Gym (Norman, Normal type) with rock team. Lost once to May at start (Tinkatink Fairy/Steel resists Rock/Normal).
+- [0:16, 0 badges, Route103] (auto) Caught: GEODUDE:3. Party: ROCKRUFF:7 GEODUDE:3.
+- [0:17, 0 badges, Route103] (auto) Caught: ROGGENROLA:3. Party: ROCKRUFF:7 GEODUDE:3 ROGGENROLA:3.
+- [0:17, 0 badges, Route103] Caught Geodude L3 and Roggenrola L3 on R103 (team: Rockruff L7, Geodude L3, Roggenrola L3). Next: visit father Norman in Petalburg Gym (story), then Route 104 and catch more rock types.
+- [0:22, 0 badges, PetalburgCity_Gym] Wally got his first catch in the Route 102 scene (watched). Dad (Norman) says: go to Rustboro, challenge ROXANNE (first badge). Team: Rockruff L9, Geodude L8, Roggenrola L8. Next: Route 104 -> Petalburg Woods -> Rustboro, catch more rock-types on the way.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GEODUDE:13 ROGGENROLA:12 ROCKRUFF:12. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GEODUDE:14 ROGGENROLA:14 ROCKRUFF:12.
+- [0:39, 1 badges, RustboroCity_PokemonCenter_1F] BADGE 1 (Stone Badge, Roxanne) won at Rustboro. Team: Geodude L14, Roggenrola L13 (Everstone), Rockruff L12 (fainted at gym; healed now). Lesson: Archen (Rock/Flying) and Nosepass resist Normal/Rock; Ground moves immune to Flying. Need more Rock catches (Nosepass, Aron, Onix, Lileep, Anorith etc.) and keep Super Potions. Next: Roxanne rematch not needed; go on toward Dewford/Mauville per quest.
+- [1:08, 1 badges, Route103] (auto) Caught: GEODUDE:14. Party: ROCKRUFF:16 ROGGENROLA:17 GEODUDE:19 GEODUDE:14.
+- [1:09, 1 badges, Route103] (auto) Caught: GEODUDE:15. Party: ROCKRUFF:16 ROGGENROLA:17 GEODUDE:19 GEODUDE:14 GEODUDE:15.
+- [1:10, 1 badges, Route103] (auto) Caught: POOCHYENA:15. Party: ROCKRUFF:16 ROGGENROLA:18 GEODUDE:19 GEODUDE:14 GEODUDE:15.
+- [1:11, 1 badges, Route103] (auto) Caught: ROGGENROLA:15. Party: ROCKRUFF:16 ROGGENROLA:18 GEODUDE:19 GEODUDE:15 GEODUDE:15 ROGGENROLA:15.
+- [1:12, 1 badges, OldaleTown_PokemonCenter_1F] [~1:13, 1 badge, OldaleTown PC] Beat Team Aqua grunt area Rusturf Tunnel, Devon Parts delivered to Mr Stone (got POKENAV). Beat May rematch (Rustboro). Caught Geodude x3, Roggenrola x1 on R103 (Route103 wilds: Geodude, Roggenrola, Poochyena). Team: Geodude19 (lead), Roggenrola18, Rockruff16, Geodude15 x2, Roggenrola15. Next: Mr Briney boat to Dewford (Brawly, Fighting gym - Rock weak to Fighting; Ground/Rock Geodude good vs Brawly's Machop line? check). Rock Smash needed for Granite Cave (Badge 3). Issue: catch with 'wild' threw ball at Poochyena (non-rock) and sent it to PC - use species name.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: ROCKRUFF:17 ROGGENROLA:18 ROGGENROLA:16 GEODUDE:16 GEODUDE:17 GEODUDE:19. Theirs: TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18.
+- [1:26, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:26, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: ROCKRUFF:17 ROGGENROLA:19 ROGGENROLA:17 GEODUDE:18 GEODUDE:18 GEODUDE:19.
+- [1:27, 2 badges, DewfordTown_PokemonCenter_1F] [~1:30, 2 badges, DewfordTown PC] Won KNUCKLE BADGE (Brawly) with auto. Team healed: Rockruff L17, Roggenrola L19 and L17, Geodude L18 x2 and L19. Review filed (8/10). Next: check aide for a Rock trade (Poochyena in PC is not ours), then Route 109/110 toward Mauville (Wattson, Electric: Geodude are Ground so immune). Need more Rock catches.
+- [1:29, 2 badges, GraniteCave_1F] (auto) Caught: KLAWF:16. Party: ROCKRUFF:19 ROGGENROLA:19 ROGGENROLA:18 GEODUDE:18 GEODUDE:19 GEODUDE:20.
+- [1:32, 2 badges, GraniteCave_B1F] (auto) Caught: GEODUDE:16. Party: ROCKRUFF:19 ROGGENROLA:20 ROGGENROLA:19 GEODUDE:19 GEODUDE:19 GEODUDE:20.
+- [1:33, 2 badges, GraniteCave_B1F] (auto) Caught: BONSLY:16. Party: GEODUDE:21 ROGGENROLA:20 ROGGENROLA:19 GEODUDE:19 GEODUDE:20 ROCKRUFF:19.
