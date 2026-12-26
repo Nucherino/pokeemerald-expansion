@@ -1,0 +1,354 @@
+sheet,number,run,picture,map,played,label
+front-01.png,1,poison-average-0-r3x54,0001.png,Route101,0:00,BULBASAUR against a wild ZIGZAGOON
+front-01.png,2,poison-average-0-r3x54,0028.png,Route103,0:05,BULBASAUR against a wild NIDORAN_F
+front-01.png,3,poison-average-0-r3x54,0036.png,Route103,0:07,"BULBASAUR against MAY_ROUTE_103_TREECKO, ABRA"
+front-01.png,4,poison-average-0-r3x54,0085.png,Route101,0:08,BULBASAUR against a wild EKANS
+front-01.png,5,poison-average-0-r3x54,0092.png,Route102,0:09,"BULBASAUR against CALVIN_1, POOCHYENA"
+front-01.png,6,poison-average-0-r3x54,0094.png,Route102,0:09,"BULBASAUR against RICK, WURMPLE"
+front-01.png,7,poison-average-0-r3x54,0096.png,Route102,0:11,"BULBASAUR against ALLEN, TAILLOW"
+front-01.png,8,poison-average-0-r3x54,0168.png,Route104,0:14,"BULBASAUR against BILLY, SEEDOT"
+front-01.png,9,poison-average-0-r3x54,0171.png,Route104,0:15,"BULBASAUR against DARIAN, MAGIKARP"
+front-01.png,10,poison-average-0-r3x54,0202.png,PetalburgWoods,0:18,"BULBASAUR against JAMES_1, NINCADA"
+front-01.png,11,poison-average-0-r3x54,0211.png,Route104,0:22,"BULBASAUR against HALEY_1, LOTAD"
+front-01.png,12,poison-average-0-r3x54,0212.png,Route104,0:22,"BULBASAUR against HALEY_1, SHROOMISH"
+front-01.png,13,poison-average-0-r3x54,0224.png,Route116,0:24,"BULBASAUR against JOEY, MACHOP"
+front-01.png,14,poison-average-0-r3x54,0227.png,Route116,0:25,"BULBASAUR against CLARK, GEODUDE"
+front-01.png,15,poison-average-0-r3x54,0235.png,Route116,0:29,EKANS against a wild SKITTY
+front-01.png,16,poison-average-0-r3x54,0241.png,RustboroCity_Gym,0:33,"EKANS against TOMMY, DWEBBLE"
+front-01.png,17,poison-average-0-r3x54,0251.png,RustboroCity_Gym,0:35,"IVYSAUR against ROXANNE_1, AMAURA"
+front-01.png,18,poison-average-0-r3x54,0252.png,RustboroCity_Gym,0:35,"IVYSAUR against ROXANNE_1, NOSEPASS"
+front-01.png,19,poison-average-0-r3x54,0275.png,Route116,0:37,"IVYSAUR against JANICE, MARILL"
+front-01.png,20,poison-average-0-r3x54,0288.png,RusturfTunnel,0:41,IVYSAUR against a wild GOOMY
+front-02.png,1,poison-average-0-r3x54,0372.png,RustboroCity,0:46,"IVYSAUR against MAY_RUSTBORO_TREECKO, SPOINK"
+front-02.png,2,poison-average-0-r3x54,0406.png,DewfordTown_Gym,0:50,"IVYSAUR against LAURA, MIENFOO"
+front-02.png,3,poison-average-0-r3x54,0409.png,DewfordTown_Gym,0:51,"IVYSAUR against LILITH, CRABRAWLER"
+front-02.png,4,poison-average-0-r3x54,0412.png,DewfordTown_Gym,0:52,"IVYSAUR against JOCELYN, MEDITITE"
+front-02.png,5,poison-average-0-r3x54,0414.png,DewfordTown_Gym,0:52,"IVYSAUR against CRISTIAN, MAKUHITA"
+front-02.png,6,poison-average-0-r3x54,0424.png,DewfordTown_Gym,0:56,"IVYSAUR against BRAWLY_1, HAWLUCHA"
+front-02.png,7,poison-average-0-r3x54,0438.png,Route106,1:01,"IVYSAUR against NED, TENTACOOL"
+front-02.png,8,poison-average-0-r3x54,0446.png,Route116,1:06,IVYSAUR against a wild NIDORINA
+front-02.png,9,poison-average-0-r3x54,0447.png,Route116,1:09,IVYSAUR against a wild GROWLITHE
+front-02.png,10,poison-average-0-r3x54,0501.png,GraniteCave_StevensRoom,1:29,IVYSAUR against a wild BEEDRILL
+front-02.png,11,poison-average-0-r3x54,0503.png,GraniteCave_StevensRoom,1:30,IVYSAUR against a wild TRUBBISH
+front-02.png,12,poison-average-0-r3x54,0513.png,Route109,1:32,"IVYSAUR against HUEY, WINGULL"
+front-02.png,13,poison-average-0-r3x54,0519.png,Route109,1:34,"IVYSAUR against LOLA_1, AZURILL"
+front-02.png,14,poison-average-0-r3x54,0547.png,SlateportCity_OceanicMuseum_2F,1:36,"IVYSAUR against GRUNT_MUSEUM_1, CARVANHA"
+front-02.png,15,poison-average-0-r3x54,0550.png,SlateportCity_OceanicMuseum_2F,1:36,"IVYSAUR against GRUNT_MUSEUM_2, ZUBAT"
+front-02.png,16,poison-average-0-r3x54,0615.png,Route110,1:39,"IVYSAUR against ISABEL_1, PLUSLE"
+front-02.png,17,poison-average-0-r3x54,0616.png,Route110,1:39,"IVYSAUR against ISABEL_1, MINUN"
+front-02.png,18,poison-average-0-r3x54,0623.png,Route110,1:40,"IVYSAUR against TIMMY, ARON"
+front-02.png,19,poison-average-0-r3x54,0624.png,Route110,1:41,"IVYSAUR against TIMMY, ELECTRIKE"
+front-02.png,20,poison-average-0-r3x54,0629.png,Route110,1:41,"IVYSAUR against MAY_ROUTE_110_TREECKO, SLOWBRO_GALAR"
+front-03.png,1,poison-average-0-r3x54,0630.png,Route110,1:42,"IVYSAUR against MAY_ROUTE_110_TREECKO, ALAKAZAM"
+front-03.png,2,poison-average-0-r3x54,0641.png,Route110,1:43,"BEEDRILL against EDWIN_1, LOMBRE"
+front-03.png,3,poison-average-0-r3x54,0642.png,Route110,1:43,"BEEDRILL against EDWIN_1, NUZLEAF"
+front-03.png,4,poison-average-0-r3x54,0646.png,Route110,1:44,"BEEDRILL against JOSEPH, VOLTORB"
+front-03.png,5,poison-average-0-r3x54,0649.png,Route110,1:45,"BEEDRILL against ALYSSA, MAGNEMITE"
+front-03.png,6,poison-average-0-r3x54,0652.png,Route110,1:46,"BEEDRILL against DALE, WAILMER"
+front-03.png,7,poison-average-0-r3x54,0655.png,Route110,1:48,NIDORINA against a wild STUNKY
+front-03.png,8,poison-average-0-r3x54,0673.png,MauvilleCity,1:49,"NIDORINA against WALLY_MAUVILLE, GULPIN"
+front-03.png,9,poison-average-0-r3x54,0674.png,MauvilleCity,1:50,"ARBOK against WALLY_MAUVILLE, ARBOK"
+front-03.png,10,poison-average-0-r3x54,0675.png,MauvilleCity,1:51,"NIDORINA against WALLY_MAUVILLE, VENONAT"
+front-03.png,11,poison-average-0-r3x54,0696.png,MauvilleCity_Gym,1:52,"NIDORINA against BEN, LINOONE"
+front-03.png,12,poison-average-0-r3x54,0698.png,MauvilleCity_Gym,1:54,"BEEDRILL against ANGELO, ILLUMISE"
+front-03.png,13,poison-average-0-r3x54,0699.png,MauvilleCity_Gym,1:55,"BEEDRILL against ANGELO, VOLBEAT"
+front-03.png,14,poison-average-0-r3x54,0712.png,MauvilleCity_Gym,2:02,"IVYSAUR against WATTSON_1, CHINCHOU"
+front-03.png,15,poison-average-0-r3x54,0713.png,MauvilleCity_Gym,2:02,"IVYSAUR against WATTSON_1, EMOLGA"
+front-03.png,16,poison-average-0-r3x54,0714.png,MauvilleCity_Gym,2:03,"NIDORINA against WATTSON_1, MANECTRIC"
+front-03.png,17,poison-average-0-r3x54,0749.png,Route111,2:08,"IVYSAUR against CELINA, ROSELIA"
+front-03.png,18,poison-average-0-r3x54,0751.png,Route111,2:08,"IVYSAUR against TYRON, SANDSHREW"
+front-03.png,19,poison-average-0-r3x54,0754.png,Route111,2:09,"IVYSAUR against HAYDEN, NUMEL"
+front-03.png,20,poison-average-0-r3x54,0773.png,FieryPath,2:15,ARBOK against a wild KOFFING
+front-04.png,1,poison-average-0-r3x54,0779.png,Route112,2:17,"NIDORINA against BRYANT, SLUGMA"
+front-04.png,2,poison-average-0-r3x54,0792.png,Route113,2:24,"IVYSAUR against LUNG, NINJASK"
+front-04.png,3,poison-average-0-r3x54,0794.png,Route113,2:24,"IVYSAUR against LAWRENCE, BALTOY"
+front-04.png,4,poison-average-0-r3x54,0796.png,Route113,2:25,"IVYSAUR against JAYLEN, TRAPINCH"
+front-04.png,5,poison-average-0-r3x54,0802.png,Route113,2:26,"IVYSAUR against TORI_AND_TIA, SPINDA"
+front-04.png,6,poison-average-0-r3x54,0808.png,Route113,2:28,"ARBOK against COBY, SKARMORY"
+front-04.png,7,poison-average-0-r3x54,0809.png,Route113,2:29,"ARBOK against COBY, SWELLOW"
+front-04.png,8,poison-average-0-r3x54,0821.png,Route114,2:32,"ARBOK against NOLAN, BARBOACH"
+front-04.png,9,poison-average-0-r3x54,0826.png,Route114,2:33,"ARBOK against CLAUDE, GOLDEEN"
+front-04.png,10,poison-average-0-r3x54,0834.png,Route114,2:36,ARBOK against a wild COTTONEE
+front-04.png,11,poison-average-0-r3x54,0873.png,MeteorFalls_1F_1R,2:42,BEEDRILL against a wild DUSTOX
+front-04.png,12,poison-average-0-r3x54,0875.png,FieryPath,2:44,BEEDRILL against a wild LUNATONE
+front-04.png,13,poison-average-0-r3x54,0893.png,MtChimney,2:47,"ARBOK against TABITHA_MT_CHIMNEY, MIGHTYENA"
+front-04.png,14,poison-average-0-r3x54,0894.png,MtChimney,2:48,"ARBOK against TABITHA_MT_CHIMNEY, GOLBAT"
+front-04.png,15,poison-average-0-r3x54,0921.png,MtChimney,2:55,"ARBOK against MAXIE_MT_CHIMNEY, CAMERUPT"
+front-04.png,16,poison-average-0-r3x54,0941.png,JaggedPass,2:59,"BEEDRILL against DIANA_1, SWABLU"
+front-04.png,17,poison-average-0-r3x54,0942.png,JaggedPass,2:59,"BEEDRILL against DIANA_1, ODDISH"
+front-04.png,18,poison-average-0-r3x54,0945.png,JaggedPass,3:00,KOFFING against a wild CROAGUNK
+front-04.png,19,poison-average-0-r3x54,0956.png,LavaridgeTown_Gym_B1F,3:02,"KOFFING against JACE, PONYTA"
+front-04.png,20,poison-average-0-r3x54,0959.png,LavaridgeTown_Gym_1F,3:03,"VENUSAUR against GERALD, KECLEON"
+front-05.png,1,poison-average-0-r3x54,0972.png,LavaridgeTown_Gym_1F,3:09,"BEEDRILL against FLANNERY_1, TORKOAL"
+front-05.png,2,poison-average-0-r3x54,0978.png,Route112,3:17,KOFFING against a wild BELLSPROUT
+front-05.png,3,poison-average-0-r3x54,0979.png,Route112,3:17,VENUSAUR against a wild DUNSPARCE
+front-05.png,4,poison-average-0-r3x54,0980.png,Route112,3:18,VENUSAUR against a wild PANSEAR
+front-05.png,5,poison-average-0-r3x54,0981.png,Route112,3:19,VENUSAUR against a wild WYNAUT
+front-05.png,6,poison-average-0-r3x54,0982.png,Route112,3:20,VENUSAUR against a wild SILICOBRA
+front-05.png,7,poison-average-0-r3x54,1006.png,Route112,3:26,NIDORINA against a wild GRAFAIAI
+front-05.png,8,poison-average-0-r3x54,1038.png,PetalburgCity_Gym,3:37,"KOFFING against ALEXIA, WIGGLYTUFF"
+front-05.png,9,poison-average-0-r3x54,1043.png,PetalburgCity_Gym,3:38,"KOFFING against JODY, ZANGOOSE"
+front-05.png,10,poison-average-0-r3x54,1055.png,PetalburgCity_Gym,3:40,"BEEDRILL against NORMAN_1, DELCATTY"
+front-05.png,11,poison-average-0-r3x54,1056.png,PetalburgCity_Gym,3:41,"VENUSAUR against NORMAN_1, SLAKING"
+front-05.png,12,poison-average-0-r3x54,1057.png,PetalburgCity_Gym,3:43,"KOFFING against NORMAN_1, LOUDRED"
+front-05.png,13,poison-average-0-r3x54,1109.png,Route118,3:48,"BEEDRILL against DALTON_1, WHISMUR"
+front-05.png,14,poison-average-0-r3x54,1131.png,Route119,3:53,"NIDORINA against TAYLOR, CASCOON"
+front-05.png,15,poison-average-0-r3x54,1133.png,Route119,3:53,"NIDORINA against BRENT, SURSKIT"
+front-05.png,16,poison-average-0-r3x54,1138.png,Route119,3:55,"KOFFING against CATHERINE_1, GLOOM"
+front-05.png,17,poison-average-0-r3x54,1144.png,Route119,3:57,"KOFFING against JACKSON_1, BRELOOM"
+front-05.png,18,poison-average-0-r3x54,1149.png,Route119,3:58,"ARBOK against DONALD, BEAUTIFLY"
+front-05.png,19,poison-average-0-r3x54,1150.png,Route119,3:59,"ARBOK against DONALD, SILCOON"
+front-05.png,20,poison-average-0-r3x54,1158.png,Route119,4:03,"ARBOK against HUGH, TROPIUS"
+front-06.png,1,poison-average-0-r3x54,1164.png,Route119,4:13,ARBOK against a wild FOONGUS
+front-06.png,2,poison-average-0-r3x54,1165.png,Route119,4:19,ARBOK against a wild GRIMER_ALOLA
+front-06.png,3,poison-average-0-r3x54,1166.png,Route119,4:31,ARBOK against a wild KRABBY
+front-06.png,4,poison-average-0-r3x54,1169.png,Route119,4:34,"ARBOK against CHRIS, FEEBAS"
+front-06.png,5,poison-average-0-r3x54,1170.png,Route119,4:36,BEEDRILL against a wild NIDORINO
+front-06.png,6,poison-average-0-r3x54,1184.png,Route119_WeatherInstitute_2F,4:44,"BEEDRILL against SHELLY_WEATHER_INSTITUTE, GRIMER"
+front-06.png,7,poison-average-0-r3x54,1185.png,Route119_WeatherInstitute_2F,4:46,"NIDORINA against SHELLY_WEATHER_INSTITUTE, SHARPEDO"
+front-06.png,8,poison-average-0-r3x54,1206.png,Route119,4:48,"VENUSAUR against MAY_ROUTE_119_TREECKO, INKAY"
+front-06.png,9,poison-average-0-r3x54,1207.png,Route119,4:50,BEEDRILL against a wild ELEKID
+front-06.png,10,poison-average-0-r3x54,1266.png,FortreeCity_Gym,5:04,"BEEDRILL against JARED, DODRIO"
+front-06.png,11,poison-average-0-r3x54,1272.png,FortreeCity_Gym,5:09,"NIDORINA against FLINT, XATU"
+front-06.png,12,poison-average-0-r3x54,1282.png,FortreeCity_Gym,5:15,"BEEDRILL against WINONA_1, JUMPLUFF"
+front-06.png,13,poison-average-0-r3x54,1283.png,FortreeCity_Gym,5:16,"BEEDRILL against WINONA_1, CHATOT"
+front-06.png,14,poison-average-0-r3x54,1284.png,FortreeCity_Gym,5:18,"NIDORINA against WINONA_1, PELIPPER"
+front-06.png,15,poison-average-0-r3x54,1304.png,Route120,5:20,"BEEDRILL against COLIN, NATU"
+front-06.png,16,poison-average-0-r3x54,1310.png,Route120,5:23,"ARBOK against ANGELICA, CASTFORM_RAINY"
+front-06.png,17,poison-average-0-r3x54,1314.png,Route120,5:24,"ARBOK against JENNIFER, SABLEYE"
+front-06.png,18,poison-average-0-r3x54,1319.png,Route120,5:27,"NIDORINA against CHIP, SANDSLASH"
+front-06.png,19,poison-average-0-r3x54,1330.png,Route121,5:30,"NIDORINA against TAMMY, DUSKULL"
+front-06.png,20,poison-average-0-r3x54,1331.png,Route121,5:30,"NIDORINA against TAMMY, SHUPPET"
+front-07.png,1,poison-average-0-r3x54,1335.png,Route121,5:32,"NIDORINA against JESSICA_1, SEVIPER"
+front-07.png,2,poison-average-0-r3x54,1345.png,Route121,5:33,"WEEZING against MARCEL, SHIFTRY"
+front-07.png,3,poison-average-0-r3x54,1348.png,Route121,5:34,"WEEZING against CRISTIN_1, VIGOROTH"
+front-07.png,4,poison-average-0-r3x54,1356.png,Route121,5:36,"WEEZING against VANESSA, PIKACHU"
+front-07.png,5,poison-average-0-r3x54,1361.png,Route121,5:40,WEEZING against a wild DONPHAN
+front-07.png,6,poison-average-0-r3x54,1363.png,Route122,5:42,BEEDRILL against a wild DRAGALGE
+front-07.png,7,poison-average-0-r3x54,1428.png,MagmaHideout_4F,5:56,"VENUSAUR against TABITHA_MAGMA_HIDEOUT, WEEZING"
+front-07.png,8,poison-average-0-r3x54,1429.png,MagmaHideout_4F,5:56,"VENUSAUR against TABITHA_MAGMA_HIDEOUT, CACTURNE"
+front-07.png,9,poison-average-0-r3x54,1449.png,MagmaHideout_4F,6:03,"BEEDRILL against MAXIE_MAGMA_HIDEOUT, CROBAT"
+front-07.png,10,poison-average-0-r3x54,1523.png,AquaHideout_B2F,6:15,"DRAGALGE against MATT, MUK"
+front-07.png,11,poison-average-0-r3x54,1534.png,Route124,6:19,"NIDORINA against DECLAN, GYARADOS"
+front-07.png,12,poison-average-0-r3x54,1552.png,MossdeepCity_Gym,6:23,"NIDORINA against PRESTON, GALLADE"
+front-07.png,13,poison-average-0-r3x54,1555.png,MossdeepCity_Gym,6:25,"BEEDRILL against CLIFFORD, BRONZONG"
+front-07.png,14,poison-average-0-r3x54,1557.png,MossdeepCity_Gym,6:26,"NIDORINA against MACEY, SIGILYPH"
+front-07.png,15,poison-average-0-r3x54,1559.png,MossdeepCity_Gym,6:29,"NIDORINA against NICHOLAS, SLOWKING"
+front-07.png,16,poison-average-0-r3x54,1563.png,MossdeepCity_Gym,6:30,"BEEDRILL against VIRGIL, GARDEVOIR"
+front-07.png,17,poison-average-0-r3x54,1567.png,MossdeepCity_Gym,6:34,"DRAGALGE against HANNAH, ESPEON"
+front-07.png,18,poison-average-0-r3x54,1585.png,MossdeepCity_Gym,6:45,"NIDORINA against TATE_AND_LIZA_1, CHIMECHO"
+front-07.png,19,poison-average-0-r3x54,1619.png,MossdeepCity_SpaceCenter_2F,6:57,"NIDORINA against MAXIE_MOSSDEEP, CAMERUPT_MEGA"
+front-07.png,20,poison-average-0-r3x54,1646.png,Route127,7:00,NIDORINA against a wild QWILFISH
+front-08.png,1,poison-average-0-r3x54,1649.png,Route127,7:02,"NIDORINA against CAMDEN, STARYU"
+front-08.png,2,poison-average-0-r3x54,1651.png,Route127,7:03,"NIDORINA against KOJI_1, MACHOKE"
+front-08.png,3,poison-average-0-r3x54,1664.png,Route128,7:04,"NIDORINA against ALEXA, AZUMARILL"
+front-08.png,4,poison-average-0-r3x54,1671.png,Route128,7:07,"NIDORINA against CARLEE, SEAKING"
+front-08.png,5,poison-average-0-r3x54,1673.png,Route128,7:07,"NIDORINA against HARRISON, TENTACRUEL"
+front-08.png,6,poison-average-0-r3x54,1674.png,Route128,7:08,NIDORINA against a wild QWILFISH_HISUI
+front-08.png,7,poison-average-0-r3x54,1700.png,SeafloorCavern_Room1,7:16,NIDORINA against a wild TOXAPEX
+front-08.png,8,poison-average-0-r3x54,1703.png,SeafloorCavern_Room1,7:18,NIDORINA against a wild WEEZING_GALAR
+front-08.png,9,poison-average-0-r3x54,1705.png,SeafloorCavern_Room1,7:20,NIDORINA against a wild GLIMMET
+front-08.png,10,poison-average-0-r3x54,1722.png,SeafloorCavern_Room3,7:25,"NIDORINA against SHELLY_SEAFLOOR_CAVERN, WHISCASH"
+front-08.png,11,poison-average-0-r3x54,1801.png,Route126,7:32,"NIDORINA against NIKKI, SPHEAL"
+front-08.png,12,poison-average-0-r3x54,1804.png,Route126,7:34,"NIDORINA against SIENNA, LUVDISC"
+front-08.png,13,poison-average-0-r3x54,1873.png,PetalburgWoods,7:42,NIDORINA against a wild TOXICROAK
+front-08.png,14,poison-average-0-r3x54,1903.png,Route108,7:50,"NIDORINA against TARA, HORSEA"
+front-08.png,15,poison-average-0-r3x54,1914.png,AbandonedShip_Deck,7:54,NIDORINA against a wild GENGAR
+front-08.png,16,poison-average-0-r3x54,1958.png,Route131,8:08,NIDORINA against a wild SLOWPOKE
+front-08.png,17,poison-average-0-r3x54,1983.png,SkyPillar_1F,8:13,NIDORINA against a wild DRAPION
+front-08.png,18,poison-average-0-r3x54,1985.png,SkyPillar_1F,8:14,NIDORINA against a wild GLIMMORA
+front-08.png,19,poison-average-0-r3x54,2031.png,SootopolisCity_Gym_1F,8:18,"GENGAR against JUAN_1, CRAWDAUNT"
+front-08.png,20,poison-average-0-r3x54,2032.png,SootopolisCity_Gym_1F,8:18,"VENUSAUR against JUAN_1, WALREIN"
+front-09.png,1,poison-average-0-r3x54,2033.png,SootopolisCity_Gym_1F,8:19,"VENUSAUR against JUAN_1, GOREBYSS"
+front-09.png,2,poison-average-0-r3x54,2034.png,SootopolisCity_Gym_1F,8:19,"VENUSAUR against JUAN_1, KINGDRA"
+front-09.png,3,poison-average-0-r3x54,2037.png,SkyPillar_1F,8:24,VENUSAUR against a wild TYRUNT
+front-09.png,4,poison-average-0-r3x54,2040.png,SkyPillar_1F,8:29,VENUSAUR against a wild CLODSIRE
+front-09.png,5,poison-average-0-r3x54,2041.png,SkyPillar_1F,8:31,VENUSAUR against a wild BANETTE
+front-09.png,6,poison-average-0-r3x54,2042.png,SkyPillar_1F,8:32,VENUSAUR against a wild AERODACTYL
+front-09.png,7,poison-average-0-r3x54,2043.png,SkyPillar_1F,8:32,VENUSAUR against a wild CUFANT
+front-09.png,8,poison-average-0-r3x54,2044.png,SkyPillar_1F,8:36,VENUSAUR against a wild CORSOLA_GALAR
+front-09.png,9,poison-average-0-r3x54,2045.png,SkyPillar_1F,8:39,VENUSAUR against a wild GOURGEIST_AVERAGE
+front-09.png,10,poison-average-0-r3x54,2046.png,SootopolisCity_Gym_1F,8:46,"VENUSAUR against JUAN_1, LUDICOLO"
+front-09.png,11,poison-average-0-r3x54,2075.png,CaveOfOrigin_1F,8:52,"NIDORINA against GRUNT_SPOT_12, HUNTAIL"
+front-09.png,12,poison-average-0-r3x54,2076.png,CaveOfOrigin_B1F,8:55,BEEDRILL against a wild FEZANDIPITI
+front-09.png,13,poison-average-0-r3x54,2077.png,Route119,8:56,BEEDRILL against a wild MUK_ALOLA
+front-09.png,14,poison-average-0-r3x54,2105.png,MarineCave_End,9:16,"NIDORINA against ARCHIE_MARINE_CAVE, SHARPEDO_MEGA"
+front-09.png,15,poison-average-0-r3x54,2118.png,MossdeepCity_Gym,9:21,"BEEDRILL against TATE_AND_LIZA_5, SOLROCK"
+front-09.png,16,poison-average-0-r3x54,2131.png,RustboroCity_Gym,9:26,"BEEDRILL against ROXANNE_5, GOLEM"
+front-09.png,17,poison-average-0-r3x54,2132.png,RustboroCity_Gym,9:28,"NIDORINA against ROXANNE_5, OMASTAR"
+front-09.png,18,poison-average-0-r3x54,2133.png,RustboroCity_Gym,9:29,"GENGAR_MEGA against ROXANNE_5, KABUTOPS"
+front-09.png,19,poison-average-0-r3x54,2134.png,RustboroCity_Gym,9:30,"ARBOK against ROXANNE_5, AURORUS"
+front-09.png,20,poison-average-0-r3x54,2135.png,RustboroCity_Gym,9:32,"VENUSAUR against ROXANNE_5, PROBOPASS"
+front-10.png,1,poison-average-0-r3x54,2141.png,DewfordTown_Gym,9:34,"VENUSAUR against BRAWLY_5, MEDICHAM"
+front-10.png,2,poison-average-0-r3x54,2142.png,DewfordTown_Gym,9:36,"GENGAR against BRAWLY_5, MACHAMP"
+front-10.png,3,poison-average-0-r3x54,2143.png,DewfordTown_Gym,9:38,"BEEDRILL against BRAWLY_5, HITMONLEE"
+front-10.png,4,poison-average-0-r3x54,2144.png,DewfordTown_Gym,9:38,"ARBOK against BRAWLY_5, HITMONTOP"
+front-10.png,5,poison-average-0-r3x54,2146.png,DewfordTown_Gym,9:47,"VENUSAUR against BRAWLY_5, HARIYAMA"
+front-10.png,6,poison-average-0-r3x54,2153.png,LavaridgeTown_Gym_1F,9:50,"GENGAR against FLANNERY_5, RAPIDASH"
+front-10.png,7,poison-average-0-r3x54,2154.png,LavaridgeTown_Gym_1F,9:51,"NIDORINA against FLANNERY_5, MAGCARGO"
+front-10.png,8,poison-average-0-r3x54,2155.png,LavaridgeTown_Gym_1F,9:51,"NIDORINA against FLANNERY_5, TURTONATOR"
+front-10.png,9,poison-average-0-r3x54,2156.png,LavaridgeTown_Gym_1F,9:52,"NIDORINA against FLANNERY_5, ARCANINE"
+front-10.png,10,poison-average-0-r3x54,2161.png,MarineCave_End,10:00,GENGAR against a wild NIHILEGO
+front-10.png,11,poison-average-0-r3x54,2174.png,TerraCave_Entrance,10:03,"GENGAR_MEGA against GRUNT_SPOT_1, RHYDON"
+front-10.png,12,poison-average-0-r3x54,2175.png,TerraCave_Entrance,10:04,"GENGAR_MEGA against GRUNT_SPOT_1, HOUNDOOM"
+front-10.png,13,poison-average-0-r3x54,2178.png,TerraCave_Entrance,10:04,"GENGAR_MEGA against GRUNT_SPOT_2, MAGMORTAR"
+front-10.png,14,poison-average-0-r3x54,2179.png,TerraCave_Entrance,10:05,"GENGAR_MEGA against GRUNT_SPOT_2, CLAYDOL"
+front-10.png,15,poison-average-0-r3x54,2195.png,TerraCave_End,10:10,GENGAR against a wild OKIDOGI
+front-10.png,16,poison-average-0-r3x54,2206.png,VictoryRoad_1F,10:17,GENGAR against a wild MAWILE
+front-10.png,17,poison-average-0-r3x54,2217.png,VictoryRoad_1F,10:19,"GENGAR_MEGA against WALLY_VR_1, VENOMOTH"
+front-10.png,18,poison-average-0-r3x54,2218.png,VictoryRoad_1F,10:19,"GENGAR_MEGA against WALLY_VR_1, SWALOT"
+front-10.png,19,poison-average-0-r3x54,2219.png,VictoryRoad_1F,10:20,"DRAGALGE against WALLY_VR_1, GLIMMORA_MEGA"
+front-10.png,20,poison-average-0-r3x54,2227.png,VictoryRoad_1F,10:22,GENGAR against a wild LAIRON
+front-11.png,1,poison-average-0-r3x54,2230.png,VictoryRoad_1F,10:23,"GENGAR against ALBERT, MAGNETON"
+front-11.png,2,poison-average-0-r3x54,2234.png,VictoryRoad_B1F,10:26,GENGAR against a wild GRAVELER
+front-11.png,3,poison-average-0-r3x54,2237.png,VictoryRoad_B1F,10:27,"GENGAR_MEGA against SAMUEL, KADABRA"
+front-11.png,4,poison-average-0-r3x54,2242.png,VictoryRoad_B2F,10:29,"GENGAR_MEGA against JULIE, NINETALES"
+front-11.png,5,poison-average-0-r3x54,2246.png,VictoryRoad_B2F,10:30,"GENGAR_MEGA against DIANNE, LANTURN"
+front-11.png,6,poison-average-0-r3x54,2248.png,VictoryRoad_B2F,10:31,"GENGAR_MEGA against OWEN, WAILORD"
+front-11.png,7,poison-average-0-r3x54,2251.png,VictoryRoad_B2F,10:33,"GENGAR_MEGA against VITO, ELECTRODE"
+front-11.png,8,poison-average-0-r3x54,2254.png,VictoryRoad_B1F,10:34,"GENGAR_MEGA against HALLE, ABSOL"
+front-11.png,9,poison-average-0-r3x54,2260.png,VictoryRoad_B1F,10:39,GENGAR against a wild GIMMIGHOUL_CHEST
+front-11.png,10,poison-average-0-r3x54,2274.png,EverGrandeCity,10:44,"GENGAR_MEGA against MAY_EVER_GRANDE, MALAMAR"
+front-11.png,11,poison-average-0-r3x54,2275.png,EverGrandeCity,10:45,"GENGAR_MEGA against MAY_EVER_GRANDE, GRUMPIG"
+front-11.png,12,poison-average-0-r3x54,2276.png,EverGrandeCity,10:45,"GENGAR_MEGA against MAY_EVER_GRANDE, EXEGGUTOR"
+front-11.png,13,poison-average-0-r3x54,2312.png,EverGrandeCity_PhoebesRoom,10:53,"BEEDRILL against PHOEBE, DUSCLOPS"
+front-11.png,14,poison-average-0-r3x54,2313.png,EverGrandeCity_PhoebesRoom,10:53,"BEEDRILL against PHOEBE, DRIFBLIM"
+front-11.png,15,poison-average-0-r3x54,2314.png,EverGrandeCity_PhoebesRoom,10:54,"GENGAR_MEGA against PHOEBE, MISMAGIUS"
+front-11.png,16,poison-average-0-r3x54,2315.png,EverGrandeCity_PhoebesRoom,10:56,"VENUSAUR against PHOEBE, DUSKNOIR"
+front-11.png,17,poison-average-0-r3x54,2316.png,EverGrandeCity_PhoebesRoom,10:57,"VENUSAUR against PHOEBE, BANETTE_MEGA"
+front-11.png,18,poison-average-0-r3x54,2330.png,EverGrandeCity_GlaciasRoom,10:58,"BEEDRILL against GLACIA, DEWGONG"
+front-11.png,19,poison-average-0-r3x54,2331.png,EverGrandeCity_GlaciasRoom,10:59,"BEEDRILL against GLACIA, CLOYSTER"
+front-11.png,20,poison-average-0-r3x54,2332.png,EverGrandeCity_GlaciasRoom,11:00,"VENUSAUR against GLACIA, FROSLASS"
+front-12.png,1,poison-average-0-r3x54,2333.png,EverGrandeCity_GlaciasRoom,11:01,"ARBOK against GLACIA, LAPRAS"
+front-12.png,2,poison-average-0-r3x54,2334.png,EverGrandeCity_GlaciasRoom,11:02,"GENGAR_MEGA against GLACIA, GLALIE"
+front-12.png,3,poison-average-0-r3x54,2335.png,EverGrandeCity_GlaciasRoom,11:02,"GENGAR_MEGA against GLACIA, GLALIE_MEGA"
+front-12.png,4,poison-average-0-r3x54,2349.png,EverGrandeCity_DrakesRoom,11:03,"BEEDRILL against DRAKE, SHELGON"
+front-12.png,5,poison-average-0-r3x54,2350.png,EverGrandeCity_DrakesRoom,11:03,"BEEDRILL against DRAKE, FLYGON"
+front-12.png,6,poison-average-0-r3x54,2351.png,EverGrandeCity_DrakesRoom,11:04,"VENUSAUR against DRAKE, DRAGONITE"
+front-12.png,7,poison-average-0-r3x54,2352.png,EverGrandeCity_DrakesRoom,11:05,"ARBOK against DRAKE, DRUDDIGON"
+front-12.png,8,poison-average-0-r3x54,2353.png,EverGrandeCity_DrakesRoom,11:05,"GENGAR_MEGA against DRAKE, ALTARIA"
+front-12.png,9,poison-average-0-r3x54,2354.png,EverGrandeCity_DrakesRoom,11:06,"GENGAR_MEGA against DRAKE, SALAMENCE"
+front-12.png,10,poison-average-0-r3x54,2355.png,EverGrandeCity_DrakesRoom,11:06,"GENGAR_MEGA against DRAKE, SALAMENCE_MEGA"
+front-12.png,11,poison-average-0-r3x54,2379.png,EverGrandeCity_ChampionsRoom,11:08,"VENUSAUR against WALLACE, MILOTIC"
+front-12.png,12,poison-average-0-r3x54,2380.png,EverGrandeCity_ChampionsRoom,11:10,"ARBOK against WALLACE, GYARADOS_MEGA"
+front-12.png,13,poison-average-1-r3x54,0235.png,Route104,0:27,NIDORAN_M against a wild VULPIX
+front-12.png,14,poison-average-1-r3x54,0236.png,Route104,0:28,NIDORAN_M against a wild DIGLETT
+front-12.png,15,poison-average-1-r3x54,0403.png,Route104,0:59,NIDORINO against a wild DROWZEE
+front-12.png,16,poison-average-1-r3x54,0496.png,GraniteCave_1F,1:21,NIDORINO against a wild MANKEY
+front-12.png,17,poison-average-1-r3x54,0497.png,GraniteCave_1F,1:21,NIDORINO against a wild MEOWTH_GALAR
+front-12.png,18,poison-average-1-r3x54,0774.png,Route117,1:59,"NIDORINO against DYLAN_1, DODUO"
+front-12.png,19,poison-average-1-r3x54,0785.png,Route117,2:01,"NIDORINO against BRANDI, RALTS"
+front-12.png,20,poison-average-1-r3x54,0860.png,FieryPath,2:16,NIDOQUEEN against a wild CARBINK
+front-13.png,1,poison-average-1-r3x54,1468.png,Route121,5:05,TOXICROAK against a wild TOXEL
+front-13.png,2,poison-average-1-r3x54,1490.png,Route121,5:16,TOXICROAK against a wild SPRITZEE
+front-13.png,3,poison-average-1-r3x54,1497.png,MtPyre_Exterior,5:19,TOXICROAK against a wild TOXTRICITY_LOW_KEY
+front-13.png,4,poison-average-1-r3x54,1525.png,MtPyre_1F,5:27,TOXICROAK against a wild SANDYGAST
+front-13.png,5,poison-average-1-r3x54,1558.png,Route123,5:37,"NIDOQUEEN against DAVIS, PINSIR"
+front-13.png,6,poison-average-1-r3x54,1633.png,MagmaHideout_1F,5:55,NIDORINO against a wild CHARCADET
+front-13.png,7,poison-average-1-r3x54,2047.png,CaveOfOrigin_1F,7:46,NIDOQUEEN against a wild WEEPINBELL
+front-13.png,8,poison-average-1-r3x54,2173.png,SkyPillar_3F,8:47,NIDOQUEEN against a wild KLAWF
+front-13.png,9,poison-average-1-r3x54,2292.png,Route119,10:03,TOXICROAK against a wild VENUSAUR
+front-13.png,10,poison-average-1-r3x54,2405.png,Route121,10:54,NIDOQUEEN against a wild GIRAFARIG
+front-13.png,11,poison-average-1-r3x54,2407.png,Route121,10:56,NIDOQUEEN against a wild TOXTRICITY_AMPED
+front-13.png,12,poison-average-1-r3x54,2430.png,MauvilleCity_Gym,11:06,"ARBOK against WATTSON_5, ELECTIVIRE"
+front-13.png,13,poison-average-1-r3x54,2431.png,MauvilleCity_Gym,11:06,"ARBOK against WATTSON_5, AMPHAROS"
+front-13.png,14,poison-average-1-r3x54,2432.png,MauvilleCity_Gym,11:06,"ARBOK against WATTSON_5, RAICHU"
+front-13.png,15,poison-average-1-r3x54,2509.png,VictoryRoad_1F,11:46,TOXICROAK against a wild BASTIODON
+front-13.png,16,poison-average-1-r3x54,2510.png,VictoryRoad_1F,11:46,TOXICROAK against a wild SNEASEL_HISUI
+front-13.png,17,poison-average-1-r3x54,2535.png,VictoryRoad_B1F,12:03,NIDOQUEEN against a wild SCOLIPEDE
+front-13.png,18,poison-average-1-r3x54,2568.png,EverGrandeCity_SidneysRoom,12:07,"MUK_ALOLA against SIDNEY, ABSOL_MEGA"
+front-13.png,19,poison-average-2-r3x54,0265.png,Route116,0:41,EKANS against a wild CLEFFA
+front-13.png,20,poison-average-2-r3x54,0269.png,Route116,0:55,MAREANIE against a wild SNUBBULL
+front-14.png,1,poison-average-2-r3x54,0661.png,Route110,1:50,ARBOK against a wild SKIDDO
+front-14.png,2,poison-average-2-r3x54,0893.png,MeteorFalls_1F_1R,2:48,ARBOK against a wild SHIELDON
+front-14.png,3,poison-average-2-r3x54,1033.png,PetalburgCity_Gym,3:34,"TOXICROAK against GEORGE, MILTANK"
+front-14.png,4,poison-average-2-r3x54,1799.png,SeafloorCavern_Room1,7:31,ARBOK against a wild SALANDIT
+front-14.png,5,poison-average-2-r3x54,1802.png,SeafloorCavern_Room1,7:35,MUK_ALOLA against a wild SKUNTANK
+front-14.png,6,poison-average-2-r3x54,2365.png,EverGrandeCity,11:10,"VENOMOTH against MAY_EVER_GRANDE, ALAKAZAM_MEGA"
+back-01.png,1,poison-average-0-r3x54,0250.png,RustboroCity_Gym,0:35,"IVYSAUR against ROXANNE_1, GEODUDE"
+back-01.png,2,poison-average-0-r3x54,0426.png,DewfordTown_Gym,0:56,"NIDORINA against BRAWLY_1, HAWLUCHA"
+back-01.png,3,poison-average-0-r3x54,0631.png,Route110,1:42,"ARBOK against MAY_ROUTE_110_TREECKO, ALAKAZAM"
+back-01.png,4,poison-average-0-r3x54,0844.png,Route114,2:40,KOFFING against a wild GEODUDE
+back-01.png,5,poison-average-0-r3x54,1267.png,FortreeCity_Gym,5:07,"WEEZING against JARED, TROPIUS"
+back-01.png,6,poison-average-0-r3x54,1427.png,MagmaHideout_4F,5:55,"DRAGALGE against TABITHA_MAGMA_HIDEOUT, CAMERUPT"
+back-01.png,7,poison-average-0-r3x54,1932.png,SeafloorCavern_Entrance,7:59,GENGAR against a wild DRAGALGE
+back-01.png,8,poison-average-0-r3x54,1933.png,SeafloorCavern_Entrance,7:59,GENGAR_MEGA against a wild DRAGALGE
+back-01.png,9,poison-average-1-r3x54,0001.png,Route101,0:00,NIDORAN_M against a wild ZIGZAGOON
+back-01.png,10,poison-average-1-r3x54,0233.png,RustboroCity_Gym,0:24,"NIDORAN_F against JOSH, GEODUDE"
+back-01.png,11,poison-average-1-r3x54,0287.png,Route116,0:43,"NIDORINO against JOEY, MACHOP"
+back-01.png,12,poison-average-1-r3x54,0414.png,Route104,1:05,NIDOQUEEN against a wild POOCHYENA
+back-01.png,13,poison-average-1-r3x54,0871.png,Route111,2:20,"TOXICROAK against BROOKE_1, WINGULL"
+back-01.png,14,poison-average-1-r3x54,0951.png,MeteorFalls_1F_1R,2:42,STUNKY against a wild CROAGUNK
+back-01.png,15,poison-average-1-r3x54,1307.png,Route119,4:09,"SKUNTANK against MAY_ROUTE_119_TORCHIC, SLOWBRO_GALAR"
+back-01.png,16,poison-average-1-r3x54,1767.png,MossdeepCity_Gym,6:50,"MUK_ALOLA against TATE_AND_LIZA_1, LUNATONE"
+back-01.png,17,poison-average-2-r3x54,0001.png,Route101,0:00,MAREANIE against a wild ZIGZAGOON
+back-01.png,18,poison-average-2-r3x54,0720.png,MauvilleCity_Gym,1:59,"GLOOM against VIVIAN, MEDITITE"
+back-01.png,19,poison-average-2-r3x54,0941.png,MtChimney,3:08,"VENONAT against MAXIE_MT_CHIMNEY, MIGHTYENA"
+back-01.png,20,poison-average-2-r3x54,1055.png,PetalburgCity_Gym,3:55,"VENOMOTH against NORMAN_1, LINOONE"
+back-02.png,1,poison-average-2-r3x54,1398.png,LilycoveCity,5:35,"TOXAPEX against MAY_LILYCOVE_MUDKIP, ALAKAZAM"
+back-02.png,2,poison-average-2-r3x54,1417.png,MtPyre_Summit,5:48,"QWILFISH_HISUI against GRUNT_MT_PYRE_2, CARVANHA"
+evolve-01.png,1,poison-average-0-r3x54,0242.png,RustboroCity_Gym,0:33,Congratulations! Your Bulbasaur evolved into Ivysaur!
+evolve-01.png,2,poison-average-0-r3x54,0415.png,DewfordTown_Gym,0:53,Congratulations! Your Nidoran♀ evolved into Nidorina!
+evolve-01.png,3,poison-average-0-r3x54,0617.png,Route110,1:39,Congratulations! Your Ekans evolved into Arbok!
+evolve-01.png,4,poison-average-0-r3x54,0957.png,LavaridgeTown_Gym_B1F,3:03,Congratulations! Your Ivysaur evolved into Venusaur!
+evolve-01.png,5,poison-average-0-r3x54,1263.png,FortreeCity_Gym,5:03,Congratulations! Your Koffing evolved into Weezing!
+evolve-01.png,6,poison-average-1-r3x54,0261.png,RustboroCity_Gym,0:40,Congratulations! Your Nidoran♂ evolved into Nidorino!
+evolve-01.png,7,poison-average-1-r3x54,0412.png,RustboroCity_Mart,1:04,Congratulations! Your Nidorina evolved into Nidoqueen!
+evolve-01.png,8,poison-average-1-r3x54,1258.png,Route119,3:58,Congratulations! Your Stunky evolved into Skuntank!
+evolve-01.png,9,poison-average-2-r3x54,0675.png,Route110,1:54,Congratulations! Your Oddish evolved into Gloom!
+evolve-01.png,10,poison-average-2-r3x54,1054.png,PetalburgCity_Gym,3:51,Congratulations! Your Venonat evolved into Venomoth!
+evolve-01.png,11,poison-average-2-r3x54,1248.png,Route120,4:44,Congratulations! Your Mareanie evolved into Toxapex!
+dex-01.png,1,poison-average-0-r3x54,0088.png,Route101,0:08,"The Pokédex page of a new catch, EKANS"
+dex-01.png,2,poison-average-0-r3x54,0280.png,Route116,0:39,"The Pokédex page of a new catch, NIDORAN_F"
+dex-01.png,3,poison-average-0-r3x54,0502.png,GraniteCave_StevensRoom,1:30,"The Pokédex page of a new catch, BEEDRILL"
+dex-01.png,4,poison-average-0-r3x54,0504.png,GraniteCave_StevensRoom,1:31,"The Pokédex page of a new catch, TRUBBISH"
+dex-01.png,5,poison-average-0-r3x54,0656.png,Route110,1:48,"The Pokédex page of a new catch, STUNKY"
+dex-01.png,6,poison-average-0-r3x54,0775.png,FieryPath,2:15,"The Pokédex page of a new catch, KOFFING"
+dex-01.png,7,poison-average-0-r3x54,0874.png,MeteorFalls_1F_1R,2:43,"The Pokédex page of a new catch, DUSTOX"
+dex-01.png,8,poison-average-0-r3x54,1007.png,Route112,3:27,"The Pokédex page of a new catch, GRAFAIAI"
+dex-01.png,9,poison-average-0-r3x54,1365.png,Route122,5:43,"The Pokédex page of a new catch, DRAGALGE"
+dex-01.png,10,poison-average-0-r3x54,1702.png,SeafloorCavern_Room1,7:17,"The Pokédex page of a new catch, TOXAPEX"
+dex-01.png,11,poison-average-0-r3x54,1710.png,SeafloorCavern_Room6,7:23,"The Pokédex page of a new catch, TENTACOOL"
+dex-01.png,12,poison-average-0-r3x54,1984.png,SkyPillar_1F,8:14,"The Pokédex page of a new catch, DRAPION"
+dex-01.png,13,poison-average-0-r3x54,2038.png,SkyPillar_1F,8:25,"The Pokédex page of a new catch, GOLBAT"
+dex-01.png,14,poison-average-0-r3x54,2039.png,Route131,8:27,"The Pokédex page of a new catch, QWILFISH"
+dex-01.png,15,poison-average-0-r3x54,2162.png,MarineCave_End,10:01,"The Pokédex page of a new catch, NIHILEGO"
+dex-01.png,16,poison-average-0-r3x54,2196.png,TerraCave_End,10:10,"The Pokédex page of a new catch, OKIDOGI"
+dex-01.png,17,poison-average-1-r3x54,1470.png,Route121,5:07,"The Pokédex page of a new catch, TOXEL"
+dex-01.png,18,poison-average-1-r3x54,1499.png,Route120,5:23,"The Pokédex page of a new catch, MUK_ALOLA"
+dex-01.png,19,poison-average-1-r3x54,2291.png,CaveOfOrigin_B1F,10:03,"The Pokédex page of a new catch, FEZANDIPITI"
+dex-01.png,20,poison-average-1-r3x54,2409.png,Route121,11:01,"The Pokédex page of a new catch, TOXTRICITY_AMPED"
+dex-02.png,1,poison-average-1-r3x54,2511.png,VictoryRoad_1F,11:47,"The Pokédex page of a new catch, SNEASEL_HISUI"
+dex-02.png,2,poison-average-1-r3x54,2513.png,VictoryRoad_B2F,11:51,"The Pokédex page of a new catch, TENTACRUEL"
+dex-02.png,3,poison-average-2-r3x54,0663.png,Route110,1:51,"The Pokédex page of a new catch, ODDISH"
+dex-02.png,4,poison-average-2-r3x54,0776.png,PetalburgWoods,2:15,"The Pokédex page of a new catch, TOXICROAK"
+dex-02.png,5,poison-average-2-r3x54,0866.png,Route114,2:47,"The Pokédex page of a new catch, VENONAT"
+dex-02.png,6,poison-average-2-r3x54,1385.png,Route122,5:31,"The Pokédex page of a new catch, QWILFISH_HISUI"
+dex-02.png,7,poison-average-2-r3x54,1796.png,SeafloorCavern_Room1,7:30,"The Pokédex page of a new catch, GLIMMET"
+dex-02.png,8,poison-average-2-r3x54,2254.png,NewMauville_Inside,10:10,"The Pokédex page of a new catch, SEVIPER"
+dex-02.png,9,poison-average-2-r3x54,2328.png,VictoryRoad_B1F,10:46,"The Pokédex page of a new catch, VENUSAUR"
+boss-01.png,1,poison-average-0-r3x54,0423.png,DewfordTown_Gym,0:55,"IVYSAUR against BRAWLY_1, MEDITITE"
+boss-01.png,2,poison-average-0-r3x54,0920.png,MtChimney,2:53,"IVYSAUR against MAXIE_MT_CHIMNEY, MIGHTYENA"
+boss-01.png,3,poison-average-0-r3x54,0971.png,LavaridgeTown_Gym_1F,3:06,"VENUSAUR against FLANNERY_1, PONYTA"
+boss-01.png,4,poison-average-0-r3x54,1448.png,MagmaHideout_4F,6:03,"BEEDRILL against MAXIE_MAGMA_HIDEOUT, MIGHTYENA"
+boss-01.png,5,poison-average-0-r3x54,1618.png,MossdeepCity_SpaceCenter_2F,6:55,"NIDORINA against MAXIE_MOSSDEEP, MIGHTYENA"
+boss-01.png,6,poison-average-0-r3x54,1739.png,SeafloorCavern_Room9,7:27,"NIDORINA against ARCHIE, MIGHTYENA"
+boss-01.png,7,poison-average-0-r3x54,2104.png,MarineCave_End,9:11,"BEEDRILL against ARCHIE_MARINE_CAVE, MIGHTYENA"
+boss-01.png,8,poison-average-0-r3x54,2117.png,MossdeepCity_Gym,9:20,"BEEDRILL against TATE_AND_LIZA_5, CHIMECHO"
+boss-01.png,9,poison-average-0-r3x54,2188.png,TerraCave_End,10:07,"GENGAR against MAXIE_TERRA_CAVE, MIGHTYENA"
+boss-01.png,10,poison-average-0-r3x54,2216.png,VictoryRoad_1F,10:18,"GENGAR against WALLY_VR_1, TOXICROAK"
+boss-01.png,11,poison-average-0-r3x54,2273.png,EverGrandeCity,10:43,"BEEDRILL against MAY_EVER_GRANDE, XATU"
+boss-01.png,12,poison-average-0-r3x54,2297.png,EverGrandeCity_SidneysRoom,10:47,"BEEDRILL against SIDNEY, MIGHTYENA"
+boss-01.png,13,poison-average-0-r3x54,2378.png,EverGrandeCity_ChampionsRoom,11:06,"BEEDRILL against WALLACE, WAILORD"
+boss-01.png,14,poison-average-1-r3x54,0033.png,Route103,0:05,"NIDORAN_M against MAY_ROUTE_103_TORCHIC, ABRA"
+boss-01.png,15,poison-average-1-r3x54,0393.png,RustboroCity,0:55,"NIDORINO against MAY_RUSTBORO_TORCHIC, SPOINK"
+boss-01.png,16,poison-average-1-r3x54,0631.png,Route110,1:34,"NIDORINO against MAY_ROUTE_110_TORCHIC, SLOWBRO_GALAR"
+boss-01.png,17,poison-average-1-r3x54,1306.png,Route119,4:08,"NIDORINO against MAY_ROUTE_119_TORCHIC, INKAY"
+boss-01.png,18,poison-average-1-r3x54,2429.png,MauvilleCity_Gym,11:06,"ARBOK against WATTSON_5, LANTURN"
+boss-01.png,19,poison-average-1-r3x54,2449.png,FortreeCity_Gym,11:19,"NIDOQUEEN against WINONA_5, JUMPLUFF"
+boss-01.png,20,poison-average-2-r3x54,0033.png,Route103,0:05,"MAREANIE against MAY_ROUTE_103_MUDKIP, ABRA"
+boss-02.png,1,poison-average-2-r3x54,0399.png,RustboroCity,1:13,"MAREANIE against MAY_RUSTBORO_MUDKIP, SPOINK"
+boss-02.png,2,poison-average-2-r3x54,0640.png,Route110,1:44,"EKANS against MAY_ROUTE_110_MUDKIP, SLOWBRO_GALAR"
+boss-02.png,3,poison-average-2-r3x54,1208.png,Route119,4:34,"NIDORINA against MAY_ROUTE_119_MUDKIP, INKAY"
+boss-02.png,4,poison-average-2-r3x54,1397.png,LilycoveCity,5:34,"GLOOM against MAY_LILYCOVE_MUDKIP, EXEGGUTOR"
+levelup-01.png,1,poison-average-0-r3x54,0026.png,Route103,0:05,The level-up box

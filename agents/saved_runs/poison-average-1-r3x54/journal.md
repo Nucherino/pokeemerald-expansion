@@ -111,3 +111,15 @@
 - [11:51, 8 badges, VictoryRoad_B2F] (auto) Caught: TENTACRUEL:61. Party: TOXICROAK:70 MUK_ALOLA:66 SKUNTANK:68 NIDORINO:67 ARBOK:72 NIDOQUEEN:69.
 - [11:55, 8 badges, VictoryRoad_B2F] (auto) Caught: GOLBAT:61. Party: NIDOQUEEN:69 MUK_ALOLA:66 SKUNTANK:68 NIDORINO:68 ARBOK:73 TOXICROAK:70.
 - [12:02, 8 badges, EverGrandeCity_PokemonLeague_1F] [11:58, 8 badges, Ever Grande League hall] Beat rival MAY (Ever Grande) by auto. Healed. Bought 8 Full Restore, 4 Revive. Next: Elite Four via the League (go to 'Pokemon League' / Elite Four). Team: Nidoqueen 69, Muk Alola 66, Skuntank 68, Nidorino 68, Arbok 73, Toxicroak 70.
+- [12:05, 8 badges, EverGrandeCity_SidneysRoom] [state] At EverGrandeCity_SidneysRoom, Elite Four 0/4 beaten, Sidney is first. Team: Nidoqueen 70, Muk Alola 67, Skuntank 69, Nidorino 68, Arbok 73, Toxicroak 71. Healing, then challenge Sidney.
+- [12:05, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: NIDOQUEEN:70 MUK_ALOLA:67 SKUNTANK:69 NIDORINO:68 ARBOK:73 TOXICROAK:71. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:08, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:08, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: NIDOQUEEN:70 MUK_ALOLA:68 SKUNTANK:70 NIDORINO:69 ARBOK:74 TOXICROAK:72. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:11, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:12, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: NIDOQUEEN:70 MUK_ALOLA:68 SKUNTANK:71 NIDORINO:69 ARBOK:74 TOXICROAK:72. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
+- [12:15, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:15, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: NIDOQUEEN:70 MUK_ALOLA:69 SKUNTANK:71 NIDORINO:70 ARBOK:75 TOXICROAK:73. Theirs: SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67.
+- [12:19, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:19, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: NIDOQUEEN:71 MUK_ALOLA:69 SKUNTANK:72 NIDORINO:70 ARBOK:75 TOXICROAK:74. Theirs: WAILORD:68 TENTACRUEL:68 LUDICOLO:69 SEAKING:69 MILOTIC:71 GYARADOS:74.
+- [12:23, 8 badges, EverGrandeCity_HallOfFame] [12:24, CHAMPION, EverGrandeCity_HallOfFame] Elite Four beaten by auto (Sidney, Phoebe, Glacia, Drake, Wallace), all with the Poison team, no losses. Hall of Fame reached. Remaining: credits, rematches (Wally, gym leaders) optional.
+- [12:24, 8 badges, LittlerootTown_BrendansHouse_2F] Run complete: Hall of Fame reached (CHAMPION, 8 badges, play time 12:24). Elite Four (Sidney, Phoebe, Glacia, Drake, Wallace) all beaten by auto with the Poison team, no losses. Remaining optional: Wally and gym-leader rematches. Final team: Nidoqueen L71, Muk Alola L70, Skuntank L72, Nidorino L71, Arbok L76, Toxicroak L74. Review filed (8/10): endgame very easy for an overlevelled team. No `stop` tool was available in this session, so the run was closed by the RUN OVER message.
