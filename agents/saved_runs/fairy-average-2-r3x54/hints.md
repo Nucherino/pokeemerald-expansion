@@ -1,0 +1,2 @@
+- [8:37, 7 badges, SootopolisCity] After the Rayquaza scene at Sootopolis, where is the entrance to the Cave of Origin (Wallace)? Dive from Route 126 reached Sootopolis, but go finds no way to Cave of Origin.
+- [8:45, 7 badges, MauvilleCity] Where is the Rapidash guardian for the Sky Pillar trial (Valerie, Route 117 / Mauville)? I walked Route 117 and Mauville and found no Rapidash.

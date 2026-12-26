@@ -1,0 +1,1 @@
+- [8:35, 7 badges, SootopolisCity] After Rayquaza scene in Sootopolis, quest says DIVE on Route 126 into Sootopolis City and find Wallace in the Cave of Origin; I am in Sootopolis but cannot reach the Cave of Origin or Wallace by walking or surf. Where is the way?
