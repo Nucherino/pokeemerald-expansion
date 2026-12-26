@@ -91,3 +91,7 @@
 - [11:12, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
 - [11:13, 8 badges, PetalburgCity_PokemonCenter_1F] [11:16, 8 badges, PetalburgCity_Gym] All 4 gym rematches DONE (Wattson, Roxanne, Flannery, Norman) + 3 legends. Next: Victory Road (Ever Grande City) -> Pokemon League. Stock up revives at league mart.
 - [11:25, 8 badges, MossdeepCity_Mart] [11:25, 8 badges] Bought 8 Revive, 10 Ultra Ball, 8 Hyper Potion at Mossdeep Mart. Victory Road open now. Heading to Pokemon League (Ever Grande).
+- [11:32, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:58, 8 badges, EverGrandeCity] [Haiku takeover 11:30] VictoryRoad_B1F puzzle solved: Lopunny Strength on boulder (4,7) pushed left from (5,7), then pushed boulder (9,10) east to (10,10) from (8,10). Now heading to Pokemon League via go.
+- [12:01, 8 badges, EverGrandeCity_PokemonLeague_1F] [12:02 Haiku] Victory Road done, Ever Grande League hall reached, healed. Party: Lopunny71 Minccino69 Greedent65 Staraptor66 Dubwool66 Stoutland68. Next: Elite Four (Sidney, Phoebe=Ghost, Glacia, Drake, Champion). Normal-type: Ghost immune to Normal/Fighting; Dark (Stoutland Crunch) hits Ghost.
+- [12:02, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: LOPUNNY:71 MINCCINO:69 GREEDENT:65 STARAPTOR:66 DUBWOOL:66 STOUTLAND:68. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.

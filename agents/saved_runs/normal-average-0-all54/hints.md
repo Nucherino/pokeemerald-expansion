@@ -6,3 +6,4 @@
 - [6:59, 6 badges, SlateportCity] Slateport Harbor: walking left from the harbor door toward the submarine does not start Team Aqua's scene, and Captain Stern is not at his post with a crowd. What triggers the Team Aqua scene or the crowd, and what is the next step?
 - [8:39, 7 badges, SootopolisCity] Sootopolis City Gym door is closed ("The door is closed.") after I cleared Team Aqua at Seafloor Cavern; what do I need to do to reopen it?
 - [10:23, 8 badges, CaveOfOrigin_B1F] Cave of Origin in Sootopolis: where is Groudon, and how do I get past B1F to reach it (no B2F exit found, no Strength or Surf route shown)?
+- [10:32, 8 badges, Route111] Desert Ruins door at Route 111 (29,87) is blocked by a big rock; the go tool says it is going round in a loop. Where do I find the three legendary Pokemon and how do I open this?
