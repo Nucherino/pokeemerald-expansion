@@ -61,3 +61,5 @@
 - [7:07, 6 badges, MtPyre_Summit] Took over at MtPyre_Summit, 6 badges, play 7:07. Next per state: sea to Mossdeep blocked; climb Mt Pyre summit first. Party L41-47, all dragon-type monotype team. Plan: check Pyre summit events, then Badge 7 (Mossdeep/Rustboro? check state).
 - [7:16, 6 badges, Route111] (auto) Caught: TATSUGIRI_CURLY:42. Party: SLIGGOO:43 SLIGGOO:43 DRAGONAIR:41 TURTONATOR:43 NOIVERN:42 CYCLIZAR:47.
 - [7:20, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:52, 6 badges, Route119] (auto) Caught: HUNTAIL:42. Party: CYCLIZAR:50 GOODRA:45 DRAGONAIR:44 TURTONATOR:45 NOIVERN:45 GOODRA:45.
+- [8:03, 6 badges, AquaHideout_B2F] [7:55, 6 badges, AquaHideout_B2F] Took over. Beat MATT in Aqua Hideout (Mt Pyre/Lilycove cove area). Boss went to undersea cave; heading to Lilycove to Surf to it.
