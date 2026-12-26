@@ -97,3 +97,26 @@
 - [12:02, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: TADBULB:59 EMOLGA:63 GALVANTULA:64 RAICHU:69 MANECTRIC:61 BOLTUND:66. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
 - [12:04, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
 - [12:05, 8 badges, FortreeCity_PokemonCenter_1F] [12:10, 8 badges, Fortree] Beat WINONA rematch: LEADERS 4 of 4 DONE (Flannery, Wattson, Norman, Winona). Legends 2 of 3; only Registeel (Ancient Tomb, Route 120) left. Then Victory Road.
+- [12:12, 8 badges, Route121] (auto) Caught: ROTOM:61. Party: MANECTRIC:62 EMOLGA:64 GALVANTULA:65 RAICHU:69 TADBULB:60 BOLTUND:68.
+- [12:15, 8 badges, LilycoveCity_PokemonCenter_1F] [12:15, 8 badges, Lilycove PC] Legends: beat Zeraora at Ancient Tomb inner room (Flash via Pokemon menu opens wall). Legends should be 3/3 now; next Victory Road in Ever Grande. Swapped Tadbulb out for ROTOM (PC showed Lv55 after deposit/withdraw; was Lv61). Tadbulb in PC.
+- [12:30, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:53, 8 badges, EverGrandeCity_PokemonLeague_1F] [12:35, 8 badges, Ever Grande PokemonLeague] Victory Road cleared (Wally, trainers), May rival beaten. Healed. Bought 10 FULL_RESTORE + 10 MAX_POTION. Party: GALVANTULA L69, EMOLGA L67, ROTOM L58, BOLTUND L71, MANECTRIC L64, RAICHU L72. Next: Elite Four then Champion. Bug: Rotom lost levels after PC (filed).
+- [12:54, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GALVANTULA:69 EMOLGA:68 ROTOM:59 BOLTUND:71 MANECTRIC:65 RAICHU:73. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:56, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:57, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GALVANTULA:69 EMOLGA:68 ROTOM:59 BOLTUND:72 MANECTRIC:65 RAICHU:73. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [13:01, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to PHOEBE: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69. Party: GALVANTULA:69 EMOLGA:69 ROTOM:60 BOLTUND:72 MANECTRIC:65 RAICHU:73.
+- [13:02, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: BOLTUND:72 EMOLGA:69 ROTOM:60 GALVANTULA:69 MANECTRIC:65 RAICHU:73. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [13:05, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:05, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: BOLTUND:73 EMOLGA:70 ROTOM:61 GALVANTULA:70 MANECTRIC:66 RAICHU:74. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [13:07, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: BOLTUND:73 EMOLGA:70 ROTOM:61 GALVANTULA:70 MANECTRIC:66 RAICHU:74. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [13:09, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:09, 8 badges, EverGrandeCity_PhoebesRoom] [13:10] Beat PHOEBE (auto, try 3) after losing try 1. Elite Four 2 of 4 done. Next: Glacia, then Drake, then Champion Wallace/Steven. Party: GALVANTULA 70, EMOLGA 70, ROTOM 61, BOLTUND 73, MANECTRIC 66, RAICHU 74.
+- [13:09, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: BOLTUND:73 EMOLGA:70 ROTOM:61 GALVANTULA:71 MANECTRIC:66 RAICHU:74. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [13:12, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:12, 8 badges, EverGrandeCity_GlaciasRoom] [13:14] Beat GLACIA (auto). Elite Four 3 of 4. Next: DRAKE, then Champion (Steven/Wallace). Team fully healed between rooms automatically.
+- [13:12, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: BOLTUND:74 EMOLGA:71 ROTOM:62 GALVANTULA:71 MANECTRIC:67 RAICHU:75. Theirs: DRAMPA:60 APPLETUN:60 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67.
+- [13:14, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:14, 8 badges, EverGrandeCity_DrakesRoom] [13:17] Beat DRAKE (auto). Elite Four 4 of 4 DONE. Next: Champion (Steven/Wallace) in Hall of Fame room.
+- [13:14, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: BOLTUND:74 EMOLGA:71 ROTOM:63 GALVANTULA:72 MANECTRIC:68 RAICHU:76. Theirs: WAILORD:67 TENTACRUEL:67 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73.
+- [13:17, 8 badges, EverGrandeCity_HallOfFame] [13:19] CHAMPION reached: beat all Elite Four (Phoebe lost once, won try 3) and Champion Wallace (auto). Hall of Fame entered, play time 13:19. Remaining: finish Hall of Fame screens.
+- [13:19, 8 badges, LittlerootTown_BrendansHouse_2F] [13:19] RUN OVER. Champion reached; Hall of Fame entered and credits finished. Final: 8 badges, Elite Four 4/4, Champion Wallace beaten, Legends 3/3. Play time 13:19. Phoebe lost once (try 1), won on try 3.
