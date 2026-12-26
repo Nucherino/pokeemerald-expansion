@@ -30,3 +30,20 @@
 - [1:52, 3 badges, MauvilleCity_Gym] [~1:55, 3 badges (Stone, Knuckle, Dynamo), MauvilleCity_Gym] Beat Wattson (auto, 4 turns). Got TM41 Volt Switch, Rock Smash/Fly unlocked. Team: Marshtomp L28, Poliwhirl L26, Psyduck L25, Shellos L25. Next: heal, then Route 114 Meteor Falls Azumarill guardian / Route 118 totem den, then Fortree gym (Winona? check).
 - [2:23, 3 badges, FallarborTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: AZUMARILL:29. Party: SHELLOS_WEST:28 POLIWHIRL:29 PSYDUCK:29 MARSHTOMP:30.
 - [2:23, 3 badges, FallarborTown_PokemonCenter_1F] [2:23, 3 badges, FallarborTown_PC] Lost to guardian Azumarill at Meteor Falls (Lv29 Water/Fairy, hits way above level: Slam one-shot full Shellos, Play Rough KO'd healed Marshtomp; Bounce dodges Zen Headbutt). Team all water L28-30. Skip for now; come back with higher levels or Ground/Grass moves. Next: Lavaridge Gym (Flannery, fire: water is great), then Mt Chimney / Fortree.
+- [2:40, 3 badges, VerdanturfTown_PokemonCenter_1F] [2:39, 3 badges, RusturfTunnel] Resumed run from notes. Team: Marshtomp L31, Poliwhirl L30, Psyduck L29, Shellos L28. Next: Team Magma on Mt Chimney (Route 112 cable car), then Lavaridge gym (Flannery, Fire).
+- [3:07, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: MARSHTOMP:33 POLIWHIRL:32 PSYDUCK:31 GASTRODON_WEST:30. Theirs: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:10, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:10, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: MARSHTOMP:33 POLIWHIRL:32 PSYDUCK:31 GASTRODON_WEST:31.
+- [3:10, 4 badges, LavaridgeTown_Gym_1F] [~3:10, 4 badges (Stone, Knuckle, Dynamo, Heat), LavaridgeTown_Gym] Beat Flannery (auto). Got TM99 Overheat. Team: Marshtomp L33, Poliwhirl L32, Psyduck L31, Gastrodon L30. Next: heal, then Route 117/Fortree/Rustboro area for Winona or next badge (Mossdeep/Sootopolis path). Check Next in state.
+- [3:32, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: PSYDUCK:32 MARSHTOMP:35 GASTRODON_WEST:32 POLIWHIRL:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:36, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: PSYDUCK:32 MARSHTOMP:35 GASTRODON_WEST:33 POLIWHIRL:34.
+- [3:36, 4 badges, PetalburgCity_PokemonCenter_1F] Lost to Norman (Petalburg Gym, 4 badges) with auto: Spinda30 Vigoroth30 Kecleon31 Linoone32 Slaking34. All Normal, so water is neutral. Retrying with manual play and X items.
+- [3:36, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: PSYDUCK:32 MARSHTOMP:35 GASTRODON_WEST:33 POLIWHIRL:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:40, 4 badges, PetalburgCity] (auto) Won against NORMAN_1.
+- [3:40, 4 badges, PetalburgCity] (auto) Badge 5 won. Party: GOLDUCK:33 MARSHTOMP:35 GASTRODON_WEST:34 POLIWHIRL:35.
+- [3:42, 5 badges, PetalburgCity_PokemonCenter_1F] [3:41, 5 badges, PetalburgCity] Took over the run. Badge 5 (Balance) won vs Norman with Goldduck L33, Marshtomp L35, Gastrodon L34, Poliwhirl L35. Next: Team Aqua at Weather Institute on Route 119.
+- [3:56, 5 badges, Route119] (auto) Caught: FEEBAS:32. Party: GOLDUCK:35 SWAMPERT:36 GASTRODON_WEST:35 POLIWHIRL:36 FEEBAS:32.
+- [4:27, 5 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to YASU: NINJASK:26. Party: POLIWHIRL:38 SWAMPERT:38 FEEBAS:35 GOLDUCK:37 GASTRODON_WEST:37.
+- [4:34, 5 badges, Route118] (auto) Caught: SHELLDER:34. Party: POLIWHIRL:38 SWAMPERT:38 FEEBAS:35 GOLDUCK:38 GASTRODON_WEST:37 SHELLDER:34.
+- [5:00, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GASTRODON_WEST:39 SWAMPERT:40 FEEBAS:37 GOLDUCK:39 POLIWHIRL:41 SHELLDER:35. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:03, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45. Party: GASTRODON_WEST:39 SWAMPERT:40 FEEBAS:37 GOLDUCK:40 POLIWHIRL:41 SHELLDER:35.

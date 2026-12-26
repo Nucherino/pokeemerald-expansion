@@ -37,3 +37,15 @@
 - [3:19, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:19, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: FERALIGATR:37 POLIWHIRL:34 AZUMARILL:38 GOLDUCK:35 FLOATZEL:33 PELIPPER:35.
 - [3:21, 5 badges, PetalburgCity_PokemonCenter_1F] [3:20, 5 badges] Beat Norman (Balance Badge) with manual play; got HM03 Surf and TM34 Facade and Vs Seeker. Team: Feraligatr L37, Azumarill L38, Goldduck L35, Floatzel L33, Pelipper L35, Poliwhirl L34. Lesson: Slaking Yawn sleep and Kecleon Color Change (Mud Shot made it Ground) – switch sleepers out. Next: Team Aqua at Weather Institute, Route 119.
+- [3:51, 5 badges, Route120] [Route120] Got Devon Scope from Steven (invisible Kecleon blocking Fortree gym path cleared). Fly HM02 from May on Route119. Team: Feraligatr L40, Azumarill L41, Goldduck L38, Pelipper L37, Poliwhirl L37, Floatzel L35. Next: Fortree Gym (Winona), heal first.
+- [4:01, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GOLDUCK:39 POLIWHIRL:37 AZUMARILL:42 FERALIGATR:42 PELIPPER:39 FLOATZEL:37. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [4:05, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45. Party: GOLDUCK:39 POLIWHIRL:37 AZUMARILL:43 FERALIGATR:42 PELIPPER:40 FLOATZEL:37.
+- [4:07, 5 badges, FortreeCity_PokemonCenter_1F] [Fortree gym, 5 badges] LOST to WINONA_1 (Dodrio43 Skarmory43 Swablu41 Tropius41 Pelipper42 Swellow45). Taught Feraligatr ROCK_TOMB (replaced Bite). Floatzel also can learn Rock Tomb but TM06 used up. Plan: train to ~L45, catch water/ice types, then retry Winona. Volt Switch not compatible with our water team.
+- [4:23, 5 badges, Route120] (auto) Caught: PRIMARINA:34. Party: PELIPPER:41 POLIWHIRL:39 AZUMARILL:44 GOLDUCK:41 FLOATZEL:39 FERALIGATR:43.
+- [4:28, 5 badges, Route120] (auto) Caught: DRACOVISH:34. Party: PELIPPER:42 POLIWHIRL:39 AZUMARILL:44 GOLDUCK:41 FLOATZEL:39 FERALIGATR:43.
+- [4:29, 5 badges, Route120] (auto) Caught: FROGADIER:34. Party: FERALIGATR:43 POLIWHIRL:39 AZUMARILL:44 GOLDUCK:41 FLOATZEL:39 PELIPPER:42.
+- [4:31, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: AZUMARILL:44 POLIWHIRL:39 FERALIGATR:43 GOLDUCK:41 FLOATZEL:39 PELIPPER:42. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [4:35, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:35, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: AZUMARILL:46 POLIWHIRL:40 FERALIGATR:44 GOLDUCK:42 FLOATZEL:40 PELIPPER:42.
+- [4:36, 6 badges, FortreeCity_PokemonCenter_1F] [4:36, 6 badges, FortreeCity_Gym] Badge 6 (Feather) won vs Winona. Team: Azumarill L46, Poliwhirl L40, Feraligatr L44, Goldduck L42, Floatzel L40, Pelipper L42. Next: Mt. Pyre summit (Route 122 side), then sea route to Mossdeep (Surf is in hand).
+- [4:57, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

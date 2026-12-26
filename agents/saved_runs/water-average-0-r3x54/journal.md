@@ -31,3 +31,16 @@
 - [3:29, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: PALPITOAD:29 POLIWHIRL:31 WUGTRIO:30 PSYDUCK:30 WARTORTLE:32 PELIPPER:30. Theirs: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31.
 - [3:32, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31. Party: PALPITOAD:29 POLIWHIRL:31 WUGTRIO:30 PSYDUCK:30 WARTORTLE:32 PELIPPER:30.
 - [3:34, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: PALPITOAD:29 POLIWHIRL:31 PSYDUCK:30 WARTORTLE:32 PELIPPER:30 DREDNAW:26. Theirs: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:35, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: PALPITOAD:29 POLIWHIRL:31 PSYDUCK:30 WARTORTLE:32 PELIPPER:30 DREDNAW:26. Theirs: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:38, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31. Party: PALPITOAD:29 POLIWHIRL:31 PSYDUCK:30 WARTORTLE:32 PELIPPER:30 DREDNAW:26.
+- [3:50, 3 badges, LavaridgeTown_PokemonCenter_1F] [run start of this session] FieryPath, 3 badges. Party: Poliwhirl L33, Wartortle L33, Psyduck L31, Palpitoad L31, Pelipper L31, Drednaw L27. Plan: heal, then retry Flannery in Lavaridge Gym (water beats her fire team).
+- [3:50, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 3. Party: POLIWHIRL:33 WARTORTLE:33 PSYDUCK:31 PALPITOAD:31 PELIPPER:31 DREDNAW:27. Theirs: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:54, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:54, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: POLIWHIRL:33 WARTORTLE:34 PSYDUCK:32 PALPITOAD:31 PELIPPER:32 DREDNAW:27.
+- [3:55, 4 badges, LavaridgeTown_Gym_1F] [Lavaridge] Won HEAT BADGE (4 badges) vs Flannery on retry with auto. Lost 4 of 6 but won. Next: check state for road to Mossdeep/Rustboro, Team Magma/Aqua; levelling needed.
+- [4:18, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: PALPITOAD:33 WARTORTLE:35 GOLDUCK:33 PELIPPER:33 DREDNAW:30 POLIWHIRL:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:22, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:22, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: PALPITOAD:33 BLASTOISE:36 GOLDUCK:34 PELIPPER:34 DREDNAW:30 POLIWHIRL:35.
+- [4:23, 5 badges, PetalburgCity_WallysHouse] [Petalburg, 5 badges incl. Balance] Beat Norman (auto, 25 turns). Got HM03 Surf, Vs Seeker, TM34 Facade. Party: Blastoise L36, Golduck L34, Poliwhirl L35, Pelipper L34, Palpitoad L33, Drednaw L30. Next: Surf route to a Gym (Mossdeep/Sootopolis/Dewford/Lilycove etc); check state.
+- [4:47, 5 badges, Route118] (auto) Caught: GASTRODON_WEST:34. Party: PELIPPER:36 BLASTOISE:38 GOLDUCK:35 DREDNAW:32 POLIWHIRL:36 PALPITOAD:35.
+- [5:09, 5 badges, FortreeCity_PokemonCenter_1F] [Route120, 5 badges] Got HM02 Fly (from May), Devon Scope (Steven). Caught Gastrodon (in PC). Party: Blastoise L40, Golduck L37, Poliwhirl L39, Seismitoad L37, Pelipper L38, Drednaw L35. Next: Fortree Gym (Winona), then Mt Pyre/Team Magma, Sootopolis etc.
