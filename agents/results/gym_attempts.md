@@ -14,13 +14,13 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 1 | 1.7 | 1.7 | 14.3 |
 | WINONA | 3 | 1 | 1.7 | 0.0 | 9.3 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 0.7 | 12.3 |
-| JUAN | 3 | 2 | 1.0 | 3.0 | 16.5 |
+| JUAN | 3 | 2 | 2.3 | 4.0 | 22.3 |
 | JUAN rematch | 1 | 1 | 1.0 | 0.0 | 0.0 |
 | WATTSON rematch | 2 | 2 | 1.0 | 5.0 | 7.0 |
 | FLANNERY rematch | 2 | 1 | 1.0 | 5.0 | 1.0 |
+| TATE_AND_LIZA rematch | 2 | 2 | 1.0 | 7.0 | 1.5 |
 | ROXANNE rematch | 1 | 0 | - | - | - |
 | BRAWLY rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
-| TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 8.0 | 1.0 |
 
 ## dark-average-0-all54
 
@@ -66,6 +66,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY rematch, try 1: lost** (+5 above; before: 0 wild, 0 trainers, 2 min)
   - MIGHTYENA:61 LIEPARD:62 MIGHTYENA:60 OBSTAGOON:60 THIEVUL:63 HOUNDOOM:57
   - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **TATE_AND_LIZA rematch, try 1: won** (+6 above; before: 2 wild, 0 trainers, 11 min)
+  - MIGHTYENA:61 LIEPARD:62 MIGHTYENA:61 OBSTAGOON:60 THIEVUL:64 HOUNDOOM:58
+  - against CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
 
 ## dark-average-1-all54
 
@@ -107,6 +110,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against CRAWDAUNT:55 LUDICOLO:55 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
 - **JUAN, try 4: lost** (+5 above; before: 0 wild, 0 trainers, 8 min)
   - ZOROARK:56 LIEPARD:58 SHARPEDO:54 THIEVUL:61 THIEVUL:59 GRENINJA:56
+  - against CRAWDAUNT:55 LUDICOLO:55 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **JUAN, try 5: won** (+6 above; before: 24 wild, 0 trainers, 21 min)
+  - LIEPARD:60 ZOROARK:58 SHARPEDO:55 THIEVUL:62 THIEVUL:61 GRENINJA:57
   - against CRAWDAUNT:55 LUDICOLO:55 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
 
 ## dark-average-2-all54
