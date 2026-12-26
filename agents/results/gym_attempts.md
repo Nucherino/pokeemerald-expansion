@@ -21,11 +21,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY rematch | 2 | 2 | 1.0 | 5.5 | 0.0 |
 | NORMAN rematch | 1 | 1 | 1.0 | 5.0 | 0.0 |
 | WINONA rematch | 2 | 2 | 1.0 | 7.0 | 0.5 |
-| SIDNEY | 1 | 1 | 2.0 | 4.0 | 6.0 |
-| PHOEBE | 1 | 1 | 2.0 | 4.0 | 0.0 |
-| GLACIA | 1 | 1 | 2.0 | 3.0 | 0.0 |
-| DRAKE | 1 | 1 | 2.0 | 4.0 | 0.0 |
-| WALLACE | 1 | 0 | 2.0 | 4.0 | 0.0 |
+| SIDNEY | 2 | 2 | 2.0 | 5.0 | 14.0 |
+| PHOEBE | 2 | 1 | 2.0 | 5.0 | 0.0 |
+| GLACIA | 2 | 2 | 1.5 | 4.0 | 0.0 |
+| DRAKE | 2 | 2 | 1.5 | 5.0 | 0.0 |
+| WALLACE | 2 | 1 | 1.5 | 5.0 | 0.0 |
 
 ## fire-average-0-all54
 
@@ -134,6 +134,27 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA rematch, try 1: won** (+7 above; before: 1 wild, 0 trainers, 7 min)
   - SCOVILLAIN:59 SALAZZLE:58 DELPHOX:61 TYPHLOSION:65 ROTOM_HEAT:52 CENTISKORCH:60
   - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **SIDNEY, try 1: won** (+6 above; before: 22 wild, 24 trainers, 122 min)
+  - CENTISKORCH:69 TYPHLOSION:74 DELPHOX:70 SCOVILLAIN:65 ROTOM_HEAT:63 SALAZZLE:67
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: lost** (+5 above; before: 0 wild, 0 trainers, 3 min)
+  - CENTISKORCH:70 TYPHLOSION:74 DELPHOX:71 SCOVILLAIN:66 ROTOM_HEAT:64 SALAZZLE:68
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **SIDNEY, try 2: won** (+6 above; before: 0 wild, 0 trainers, 1 min)
+  - CENTISKORCH:70 TYPHLOSION:74 DELPHOX:71 SCOVILLAIN:66 ROTOM_HEAT:64 SALAZZLE:68
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+6 above; before: 0 wild, 0 trainers, 2 min)
+  - TYPHLOSION:75 CENTISKORCH:71 DELPHOX:72 SCOVILLAIN:67 ROTOM_HEAT:65 SALAZZLE:69
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - TYPHLOSION:76 CENTISKORCH:71 DELPHOX:72 SCOVILLAIN:67 ROTOM_HEAT:65 SALAZZLE:69
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - TYPHLOSION:76 CENTISKORCH:71 DELPHOX:73 SCOVILLAIN:67 ROTOM_HEAT:65 SALAZZLE:69
+  - against DRAMPA:63 APPLETUN:63 DRAGONAIR:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70
+- **WALLACE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 3 min)
+  - TYPHLOSION:77 CENTISKORCH:73 DELPHOX:74 SCOVILLAIN:68 ROTOM_HEAT:66 SALAZZLE:70
+  - against GOREBYSS:63 DEWGONG:63 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71
 
 ## fire-average-2-all54
 
