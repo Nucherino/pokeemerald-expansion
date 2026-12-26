@@ -1,0 +1,373 @@
+sheet,number,run,picture,map,played,label
+front-01.png,1,fighting-average-0-r3x54,0001.png,Route101,0:00,RIOLU against a wild ZIGZAGOON
+front-01.png,2,fighting-average-0-r3x54,0034.png,Route103,0:05,"RIOLU against MAY_ROUTE_103_TREECKO, TOGEPI"
+front-01.png,3,fighting-average-0-r3x54,0084.png,Route103,0:07,RIOLU against a wild EKANS
+front-01.png,4,fighting-average-0-r3x54,0085.png,Route103,0:08,RIOLU against a wild MACHOP
+front-01.png,5,fighting-average-0-r3x54,0088.png,Route103,0:09,RIOLU against a wild MAKUHITA
+front-01.png,6,fighting-average-0-r3x54,0093.png,Route102,0:09,"RIOLU against CALVIN_1, POOCHYENA"
+front-01.png,7,fighting-average-0-r3x54,0095.png,Route102,0:10,"RIOLU against RICK, WURMPLE"
+front-01.png,8,fighting-average-0-r3x54,0097.png,Route102,0:11,"RIOLU against ALLEN, TAILLOW"
+front-01.png,9,fighting-average-0-r3x54,0100.png,Route102,0:12,"RIOLU against TIANA, SHROOMISH"
+front-01.png,10,fighting-average-0-r3x54,0173.png,Route104,0:15,"RIOLU against BILLY, SEEDOT"
+front-01.png,11,fighting-average-0-r3x54,0176.png,Route104,0:16,"RIOLU against DARIAN, MAGIKARP"
+front-01.png,12,fighting-average-0-r3x54,0208.png,PetalburgWoods,0:19,"RIOLU against JAMES_1, NINCADA"
+front-01.png,13,fighting-average-0-r3x54,0217.png,RustboroCity_Gym,0:22,"RIOLU against JOSH, GEODUDE"
+front-01.png,14,fighting-average-0-r3x54,0221.png,RustboroCity_Gym,0:23,"RIOLU against TOMMY, DWEBBLE"
+front-01.png,15,fighting-average-0-r3x54,0230.png,RustboroCity_Gym,0:25,"RIOLU against ROXANNE_1, ARCHEN"
+front-01.png,16,fighting-average-0-r3x54,0231.png,RustboroCity_Gym,0:26,"RIOLU against ROXANNE_1, NOSEPASS"
+front-01.png,17,fighting-average-0-r3x54,0248.png,Route104,0:28,"RIOLU against HALEY_1, LOTAD"
+front-01.png,18,fighting-average-0-r3x54,0275.png,Route116,0:38,"RIOLU against JANICE, MARILL"
+front-01.png,19,fighting-average-0-r3x54,0288.png,RusturfTunnel,0:43,RIOLU against a wild KLINK
+front-01.png,20,fighting-average-0-r3x54,0371.png,RustboroCity,0:50,"RIOLU against MAY_RUSTBORO_TREECKO, WIGGLYTUFF"
+front-02.png,1,fighting-average-0-r3x54,0427.png,DewfordTown_Gym,0:54,"RIOLU against LAURA, MIENFOO"
+front-02.png,2,fighting-average-0-r3x54,0430.png,DewfordTown_Gym,0:55,"RIOLU against LILITH, CRABRAWLER"
+front-02.png,3,fighting-average-0-r3x54,0433.png,DewfordTown_Gym,0:56,"RIOLU against JOCELYN, MEDITITE"
+front-02.png,4,fighting-average-0-r3x54,0448.png,Route106,1:03,"MACHOP against NED, TENTACOOL"
+front-02.png,5,fighting-average-0-r3x54,0456.png,Route104,1:05,MACHOP against a wild RALTS
+front-02.png,6,fighting-average-0-r3x54,0457.png,Route104,1:06,MAKUHITA against a wild DIGLETT
+front-02.png,7,fighting-average-0-r3x54,0458.png,Route104,1:06,MAKUHITA against a wild NIDORAN_F
+front-02.png,8,fighting-average-0-r3x54,0459.png,Route104,1:07,MAKUHITA against a wild WINGULL
+front-02.png,9,fighting-average-0-r3x54,0469.png,Route104,1:09,MACHOP against a wild DROWZEE
+front-02.png,10,fighting-average-0-r3x54,0470.png,Route104,1:12,RIOLU against a wild VULPIX
+front-02.png,11,fighting-average-0-r3x54,0471.png,Route104,1:20,MACHOP against a wild ELECTRIKE
+front-02.png,12,fighting-average-0-r3x54,0492.png,GraniteCave_B2F,1:32,RIOLU against a wild MURKROW
+front-02.png,13,fighting-average-0-r3x54,0523.png,Route109,1:37,"RIOLU against LOLA_1, AZURILL"
+front-02.png,14,fighting-average-0-r3x54,0563.png,SlateportCity_OceanicMuseum_2F,1:40,"RIOLU against GRUNT_MUSEUM_1, CARVANHA"
+front-02.png,15,fighting-average-0-r3x54,0566.png,SlateportCity_OceanicMuseum_2F,1:40,"RIOLU against GRUNT_MUSEUM_2, ZUBAT"
+front-02.png,16,fighting-average-0-r3x54,0622.png,Route110,1:42,"RIOLU against ISABEL_1, PLUSLE"
+front-02.png,17,fighting-average-0-r3x54,0623.png,Route110,1:42,"RIOLU against ISABEL_1, MINUN"
+front-02.png,18,fighting-average-0-r3x54,0628.png,Route110,1:43,"RIOLU against TIMMY, ARON"
+front-02.png,19,fighting-average-0-r3x54,0633.png,Route110,1:44,"RIOLU against MAY_ROUTE_110_TREECKO, CUTIEFLY"
+front-02.png,20,fighting-average-0-r3x54,0647.png,Route110,1:48,"RIOLU against EDWIN_1, LOMBRE"
+front-03.png,1,fighting-average-0-r3x54,0648.png,Route110,1:48,"RIOLU against EDWIN_1, NUZLEAF"
+front-03.png,2,fighting-average-0-r3x54,0653.png,Route110,1:48,"RIOLU against ALYSSA, MAGNEMITE"
+front-03.png,3,fighting-average-0-r3x54,0655.png,Route110,1:49,"RIOLU against EDWARD, ABRA"
+front-03.png,4,fighting-average-0-r3x54,0657.png,Route110,1:49,"RIOLU against DALE, WAILMER"
+front-03.png,5,fighting-average-0-r3x54,0676.png,MauvilleCity,1:51,"RIOLU against WALLY_MAUVILLE, MANKEY"
+front-03.png,6,fighting-average-0-r3x54,0677.png,MauvilleCity,1:51,"RIOLU against WALLY_MAUVILLE, HITMONCHAN"
+front-03.png,7,fighting-average-0-r3x54,0699.png,MauvilleCity_Gym,1:53,"RIOLU against BEN, LINOONE"
+front-03.png,8,fighting-average-0-r3x54,0700.png,MauvilleCity_Gym,1:53,"RIOLU against BEN, GULPIN"
+front-03.png,9,fighting-average-0-r3x54,0702.png,MauvilleCity_Gym,1:54,"RIOLU against ANGELO, ILLUMISE"
+front-03.png,10,fighting-average-0-r3x54,0705.png,MauvilleCity_Gym,1:55,"HARIYAMA against ANGELO, VOLBEAT"
+front-03.png,11,fighting-average-0-r3x54,0709.png,MauvilleCity_Gym,1:59,"MACHOP against SHAWN, VOLTORB"
+front-03.png,12,fighting-average-0-r3x54,0719.png,MauvilleCity_Gym,2:00,"MACHOP against WATTSON_1, CHINCHOU"
+front-03.png,13,fighting-average-0-r3x54,0720.png,MauvilleCity_Gym,2:01,"MACHOP against WATTSON_1, EMOLGA"
+front-03.png,14,fighting-average-0-r3x54,0721.png,MauvilleCity_Gym,2:02,"RIOLU against WATTSON_1, MANECTRIC"
+front-03.png,15,fighting-average-0-r3x54,0752.png,Route111,2:09,"HARIYAMA against CELINA, ROSELIA"
+front-03.png,16,fighting-average-0-r3x54,0755.png,Route111,2:09,"HARIYAMA against TYRON, SANDSHREW"
+front-03.png,17,fighting-average-0-r3x54,0758.png,Route111,2:10,"HARIYAMA against HAYDEN, NUMEL"
+front-03.png,18,fighting-average-0-r3x54,0786.png,Route112,2:16,"HARIYAMA against BRYANT, SLUGMA"
+front-03.png,19,fighting-average-0-r3x54,0799.png,Route113,2:19,"CRABRAWLER against LUNG, KOFFING"
+front-03.png,20,fighting-average-0-r3x54,0800.png,Route113,2:20,"CRABRAWLER against LUNG, NINJASK"
+front-04.png,1,fighting-average-0-r3x54,0802.png,Route113,2:21,"CRABRAWLER against LAWRENCE, BALTOY"
+front-04.png,2,fighting-average-0-r3x54,0803.png,Route113,2:22,CRABRAWLER against a wild CROAGUNK
+front-04.png,3,fighting-average-0-r3x54,0805.png,Route113,2:23,"MACHOKE against JAYLEN, TRAPINCH"
+front-04.png,4,fighting-average-0-r3x54,0811.png,Route113,2:24,"MACHOKE against TORI_AND_TIA, SPINDA"
+front-04.png,5,fighting-average-0-r3x54,0817.png,Route114,2:25,"MACHOKE against NOLAN, BARBOACH"
+front-04.png,6,fighting-average-0-r3x54,0822.png,Route114,2:26,"MACHOKE against CLAUDE, GOLDEEN"
+front-04.png,7,fighting-average-0-r3x54,0838.png,Route114,2:33,HARIYAMA against a wild SCRAGGY
+front-04.png,8,fighting-average-0-r3x54,0868.png,MeteorFalls_1F_1R,2:34,HARIYAMA against a wild SILICOBRA
+front-04.png,9,fighting-average-0-r3x54,0879.png,Route113,2:38,HARIYAMA against a wild INKAY
+front-04.png,10,fighting-average-0-r3x54,0880.png,FieryPath,2:40,HARIYAMA against a wild SAWK
+front-04.png,11,fighting-average-0-r3x54,0899.png,MtChimney,2:44,"SCRAGGY against TABITHA_MT_CHIMNEY, GOLBAT"
+front-04.png,12,fighting-average-0-r3x54,0900.png,MtChimney,2:45,"LUCARIO against TABITHA_MT_CHIMNEY, MIGHTYENA"
+front-04.png,13,fighting-average-0-r3x54,0927.png,MtChimney,2:47,"LUCARIO against MAXIE_MT_CHIMNEY, CAMERUPT"
+front-04.png,14,fighting-average-0-r3x54,0947.png,JaggedPass,2:52,"HARIYAMA against DIANA_1, SWABLU"
+front-04.png,15,fighting-average-0-r3x54,0948.png,JaggedPass,2:52,"HARIYAMA against DIANA_1, ODDISH"
+front-04.png,16,fighting-average-0-r3x54,0960.png,LavaridgeTown_Gym_B1F,2:54,"HARIYAMA against JACE, PONYTA"
+front-04.png,17,fighting-average-0-r3x54,0962.png,LavaridgeTown_Gym_1F,2:55,"HARIYAMA against GERALD, KECLEON"
+front-04.png,18,fighting-average-0-r3x54,0975.png,LavaridgeTown_Gym_1F,2:56,"HARIYAMA against FLANNERY_1, TORKOAL"
+front-04.png,19,fighting-average-0-r3x54,1000.png,Route111,3:00,HARIYAMA against a wild PANCHAM
+front-04.png,20,fighting-average-0-r3x54,1005.png,Route111,3:01,"HARIYAMA against DUSTY_1, SANDSLASH"
+front-05.png,1,fighting-average-0-r3x54,1025.png,Route117,3:09,"MACHOKE against ISAAC_1, WHISMUR"
+front-05.png,2,fighting-average-0-r3x54,1029.png,Route117,3:11,"MACHOKE against MARIA_1, DODUO"
+front-05.png,3,fighting-average-0-r3x54,1034.png,Route117,3:11,"MACHOKE against DEREK, DUSTOX"
+front-05.png,4,fighting-average-0-r3x54,1035.png,Route117,3:12,"MACHOKE against DEREK, BEAUTIFLY"
+front-05.png,5,fighting-average-0-r3x54,1039.png,Route117,3:14,"CRABRAWLER against LYDIA_1, SKITTY"
+front-05.png,6,fighting-average-0-r3x54,1046.png,RusturfTunnel,3:16,CRABRAWLER against a wild SPOINK
+front-05.png,7,fighting-average-0-r3x54,1058.png,RusturfTunnel,3:16,CRABRAWLER against a wild NICKIT
+front-05.png,8,fighting-average-0-r3x54,1063.png,PetalburgCity_Gym,3:19,"CRABRAWLER against RANDALL, SWELLOW"
+front-05.png,9,fighting-average-0-r3x54,1072.png,PetalburgCity_Gym,3:21,"HARIYAMA against JODY, ZANGOOSE"
+front-05.png,10,fighting-average-0-r3x54,1084.png,PetalburgCity_Gym,3:23,"HARIYAMA against NORMAN_1, GIRAFARIG"
+front-05.png,11,fighting-average-0-r3x54,1085.png,PetalburgCity_Gym,3:24,"HARIYAMA against NORMAN_1, SLAKING"
+front-05.png,12,fighting-average-0-r3x54,1086.png,PetalburgCity_Gym,3:24,"HARIYAMA against NORMAN_1, BIBAREL"
+front-05.png,13,fighting-average-0-r3x54,1192.png,Route119,3:47,"CRABRAWLER against TAYLOR, CASCOON"
+front-05.png,14,fighting-average-0-r3x54,1197.png,Route119,3:49,"HARIYAMA against CATHERINE_1, GLOOM"
+front-05.png,15,fighting-average-0-r3x54,1203.png,Route119,3:50,"HARIYAMA against JACKSON_1, BRELOOM"
+front-05.png,16,fighting-average-0-r3x54,1213.png,Route119,3:53,"PANGORO against HUGH, TROPIUS"
+front-05.png,17,fighting-average-0-r3x54,1241.png,Route108,4:04,"PANGORO against TARA, HORSEA"
+front-05.png,18,fighting-average-0-r3x54,1247.png,Route108,4:07,"CRABRAWLER against JEROME, TENTACRUEL"
+front-05.png,19,fighting-average-0-r3x54,1255.png,Route109,4:11,"CRABRAWLER against ELIJAH, SKARMORY"
+front-05.png,20,fighting-average-0-r3x54,1257.png,Route119,4:22,"HARIYAMA against DONALD, SILCOON"
+front-06.png,1,fighting-average-0-r3x54,1259.png,Route119,4:23,HARIYAMA against a wild LOPUNNY
+front-06.png,2,fighting-average-0-r3x54,1263.png,Route119,4:27,PANGORO against a wild HAWLUCHA
+front-06.png,3,fighting-average-0-r3x54,1277.png,Route119_WeatherInstitute_2F,4:34,"PANGORO against SHELLY_WEATHER_INSTITUTE, GRIMER"
+front-06.png,4,fighting-average-0-r3x54,1278.png,Route119_WeatherInstitute_2F,4:35,"LUCARIO against SHELLY_WEATHER_INSTITUTE, SHARPEDO"
+front-06.png,5,fighting-average-0-r3x54,1300.png,Route119,4:36,"LUCARIO against MAY_ROUTE_119_TREECKO, TOGEKISS"
+front-06.png,6,fighting-average-0-r3x54,1301.png,Route119,4:37,"LUCARIO against MAY_ROUTE_119_TREECKO, RIBOMBEE"
+front-06.png,7,fighting-average-0-r3x54,1325.png,Route120,4:40,PANGORO against a wild MAGBY
+front-06.png,8,fighting-average-0-r3x54,1326.png,Route120,4:40,PANGORO against a wild SNEASEL
+front-06.png,9,fighting-average-0-r3x54,1358.png,FortreeCity_Gym,4:45,"PANGORO against JARED, DODRIO"
+front-06.png,10,fighting-average-0-r3x54,1365.png,FortreeCity_Gym,4:50,"HARIYAMA against FLINT, XATU"
+front-06.png,11,fighting-average-0-r3x54,1374.png,FortreeCity_Gym,4:55,"CRABRAWLER against WINONA_1, JUMPLUFF"
+front-06.png,12,fighting-average-0-r3x54,1375.png,FortreeCity_Gym,4:56,"LUCARIO against WINONA_1, CHATOT"
+front-06.png,13,fighting-average-0-r3x54,1376.png,FortreeCity_Gym,4:56,"LUCARIO against WINONA_1, PELIPPER"
+front-06.png,14,fighting-average-0-r3x54,1397.png,Route120,4:58,"CRABRAWLER against COLIN, NATU"
+front-06.png,15,fighting-average-0-r3x54,1403.png,Route120,5:01,"CRABRAWLER against ANGELICA, CASTFORM_RAINY"
+front-06.png,16,fighting-average-0-r3x54,1407.png,Route120,5:02,"PANGORO against JENNIFER, SABLEYE"
+front-06.png,17,fighting-average-0-r3x54,1411.png,Route120,5:04,"HARIYAMA against JEFFREY_1, SURSKIT"
+front-06.png,18,fighting-average-0-r3x54,1419.png,Route121,5:07,"HARIYAMA against TAMMY, DUSKULL"
+front-06.png,19,fighting-average-0-r3x54,1420.png,Route121,5:07,"HARIYAMA against TAMMY, SHUPPET"
+front-06.png,20,fighting-average-0-r3x54,1425.png,Route121,5:09,"SCRAFTY against JESSICA_1, SEVIPER"
+front-07.png,1,fighting-average-0-r3x54,1431.png,Route121,5:09,"SCRAFTY against MARCEL, SHIFTRY"
+front-07.png,2,fighting-average-0-r3x54,1434.png,Route121,5:10,"SCRAFTY against CRISTIN_1, LOUDRED"
+front-07.png,3,fighting-average-0-r3x54,1435.png,Route121,5:10,"SCRAFTY against CRISTIN_1, VIGOROTH"
+front-07.png,4,fighting-average-0-r3x54,1443.png,Route121,5:12,"SCRAFTY against VANESSA, PIKACHU"
+front-07.png,5,fighting-average-0-r3x54,1488.png,Route123,5:22,"CRABRAWLER against CAMERON_1, SOLROCK"
+front-07.png,6,fighting-average-0-r3x54,1500.png,Route123,5:26,"SCRAFTY against WENDY, MAWILE"
+front-07.png,7,fighting-average-0-r3x54,1509.png,Route123,5:29,"SCRAFTY against JACKI_1, KADABRA"
+front-07.png,8,fighting-average-0-r3x54,1510.png,Route123,5:29,"SCRAFTY against JACKI_1, LUNATONE"
+front-07.png,9,fighting-average-0-r3x54,1516.png,Route123,5:31,"SCRAFTY against DAVIS, PINSIR"
+front-07.png,10,fighting-average-0-r3x54,1518.png,Route123,5:32,"SCRAFTY against JAZMYN, ABSOL"
+front-07.png,11,fighting-average-0-r3x54,1566.png,MagmaHideout_4F,5:44,"SCRAFTY against TABITHA_MAGMA_HIDEOUT, WEEZING"
+front-07.png,12,fighting-average-0-r3x54,1567.png,MagmaHideout_4F,5:45,"SCRAFTY against TABITHA_MAGMA_HIDEOUT, CACTURNE"
+front-07.png,13,fighting-average-0-r3x54,1585.png,MagmaHideout_4F,5:47,"SCRAFTY against MAXIE_MAGMA_HIDEOUT, CROBAT"
+front-07.png,14,fighting-average-0-r3x54,1631.png,Route120,6:03,SCRAFTY against a wild TAUROS_PALDEA_BLAZE
+front-07.png,15,fighting-average-0-r3x54,1663.png,AquaHideout_B2F,6:13,"SCRAFTY against MATT, MUK"
+front-07.png,16,fighting-average-0-r3x54,1674.png,Route124,6:17,"CRABRAWLER against DECLAN, GYARADOS"
+front-07.png,17,fighting-average-0-r3x54,1697.png,MossdeepCity_Gym,6:21,"SCRAFTY against PRESTON, GALLADE"
+front-07.png,18,fighting-average-0-r3x54,1705.png,MossdeepCity_Gym,6:24,"SCRAFTY against KATHLEEN, HYPNO"
+front-07.png,19,fighting-average-0-r3x54,1707.png,MossdeepCity_Gym,6:25,"SCRAFTY against MACEY, SIGILYPH"
+front-07.png,20,fighting-average-0-r3x54,1709.png,MossdeepCity_Gym,6:27,"SCRAFTY against CLIFFORD, BRONZONG"
+front-08.png,1,fighting-average-0-r3x54,1713.png,MossdeepCity_Gym,6:28,"SCRAFTY against VIRGIL, GARDEVOIR"
+front-08.png,2,fighting-average-0-r3x54,1715.png,MossdeepCity_Gym,6:31,"SCRAFTY against SYLVIA, MEDICHAM"
+front-08.png,3,fighting-average-0-r3x54,1718.png,MossdeepCity_Gym,6:32,"CRABRAWLER against HANNAH, ESPEON"
+front-08.png,4,fighting-average-0-r3x54,1729.png,MossdeepCity_Gym,6:36,"PANGORO against TATE_AND_LIZA_1, CHIMECHO"
+front-08.png,5,fighting-average-0-r3x54,1730.png,MossdeepCity_Gym,6:38,"SCRAFTY against TATE_AND_LIZA_1, GRUMPIG"
+front-08.png,6,fighting-average-0-r3x54,1748.png,Route127,6:44,"SCRAFTY against CAMDEN, STARYU"
+front-08.png,7,fighting-average-0-r3x54,1750.png,Route127,6:44,"SCRAFTY against KOJI_1, MACHOKE"
+front-08.png,8,fighting-average-0-r3x54,1758.png,Route128,6:46,"SCRAFTY against ALEXA, AZUMARILL"
+front-08.png,9,fighting-average-0-r3x54,1766.png,Route128,6:49,"SCRAFTY against CARLEE, SEAKING"
+front-08.png,10,fighting-average-0-r3x54,1773.png,Route129,6:50,"SCRAFTY against REED, SPHEAL"
+front-08.png,11,fighting-average-0-r3x54,1794.png,Route131,6:59,"CRABRAWLER against SUSIE, LUVDISC"
+front-08.png,12,fighting-average-0-r3x54,1825.png,Route111,7:17,HARIYAMA against a wild EMBOAR
+front-08.png,13,fighting-average-0-r3x54,1844.png,Route120,7:23,HARIYAMA against a wild TAUROS_PALDEA_COMBAT
+front-08.png,14,fighting-average-0-r3x54,1847.png,Route121,7:24,HARIYAMA against a wild CHARCADET
+front-08.png,15,fighting-average-0-r3x54,1872.png,MossdeepCity_SpaceCenter_2F,7:33,"LUCARIO against MAXIE_MOSSDEEP, CAMERUPT_MEGA"
+front-08.png,16,fighting-average-0-r3x54,1911.png,SeafloorCavern_Room1,7:37,HARIYAMA against a wild CLOBBOPUS
+front-08.png,17,fighting-average-0-r3x54,1912.png,SeafloorCavern_Room1,7:38,HARIYAMA against a wild ESPURR
+front-08.png,18,fighting-average-0-r3x54,1913.png,SeafloorCavern_Room1,7:38,HARIYAMA against a wild PERRSERKER
+front-08.png,19,fighting-average-0-r3x54,1914.png,SeafloorCavern_Room1,7:39,HARIYAMA against a wild FARFETCHD
+front-08.png,20,fighting-average-0-r3x54,1929.png,SeafloorCavern_Room3,7:42,"HARIYAMA against SHELLY_SEAFLOOR_CAVERN, WHISCASH"
+front-09.png,1,fighting-average-0-r3x54,2056.png,CaveOfOrigin_1F,7:57,PANGORO against a wild QUAQUAVAL
+front-09.png,2,fighting-average-0-r3x54,2057.png,CaveOfOrigin_1F,7:57,PANGORO against a wild TOXICROAK
+front-09.png,3,fighting-average-0-r3x54,2083.png,CaveOfOrigin_1F,8:00,HARIYAMA against a wild CHESNAUGHT
+front-09.png,4,fighting-average-0-r3x54,2087.png,Route123,8:01,"HARIYAMA against BRAXTON, MAGNETON"
+front-09.png,5,fighting-average-0-r3x54,2089.png,MagmaHideout_1F,8:06,HARIYAMA against a wild KOMMO_O
+front-09.png,6,fighting-average-0-r3x54,2133.png,Underwater_Route126,8:23,LUCARIO against a wild RELICANTH
+front-09.png,7,fighting-average-0-r3x54,2171.png,SootopolisCity_Gym_1F,8:25,"LUCARIO against JUAN_1, LANTURN"
+front-09.png,8,fighting-average-0-r3x54,2172.png,SootopolisCity_Gym_1F,8:27,"CRABRAWLER against JUAN_1, MANTINE"
+front-09.png,9,fighting-average-0-r3x54,2173.png,SootopolisCity_Gym_1F,8:28,"SCRAFTY against JUAN_1, GOREBYSS"
+front-09.png,10,fighting-average-0-r3x54,2174.png,SootopolisCity_Gym_1F,8:29,"HARIYAMA against JUAN_1, KINGDRA"
+front-09.png,11,fighting-average-0-r3x54,2203.png,SootopolisCity_Gym_1F,8:33,"LUCARIO against JUAN_1, WALREIN"
+front-09.png,12,fighting-average-0-r3x54,2229.png,CaveOfOrigin_1F,8:37,"LUCARIO against GRUNT_SPOT_11, CRAWDAUNT"
+front-09.png,13,fighting-average-0-r3x54,2232.png,CaveOfOrigin_1F,8:38,"LUCARIO against GRUNT_SPOT_12, HUNTAIL"
+front-09.png,14,fighting-average-0-r3x54,2233.png,CaveOfOrigin_B1F,8:40,LUCARIO against a wild ZAPDOS_GALAR
+front-09.png,15,fighting-average-0-r3x54,2241.png,Route119,8:51,PANGORO against a wild COMFEY
+front-09.png,16,fighting-average-0-r3x54,2287.png,MarineCave_End,9:15,SCRAFTY against a wild KELDEO_ORDINARY
+front-09.png,17,fighting-average-0-r3x54,2293.png,DewfordTown_Gym,9:19,"LUCARIO against BRAWLY_5, MACHAMP"
+front-09.png,18,fighting-average-0-r3x54,2294.png,DewfordTown_Gym,9:19,"LUCARIO against BRAWLY_5, MIENSHAO"
+front-09.png,19,fighting-average-0-r3x54,2295.png,DewfordTown_Gym,9:19,"LUCARIO against BRAWLY_5, HITMONLEE"
+front-09.png,20,fighting-average-0-r3x54,2296.png,DewfordTown_Gym,9:20,"LUCARIO against BRAWLY_5, HITMONTOP"
+front-10.png,1,fighting-average-0-r3x54,2297.png,DewfordTown_Gym,9:20,"LUCARIO against BRAWLY_5, HARIYAMA"
+front-10.png,2,fighting-average-0-r3x54,2305.png,RustboroCity_Gym,9:23,"LUCARIO against ROXANNE_5, GIGALITH"
+front-10.png,3,fighting-average-0-r3x54,2306.png,RustboroCity_Gym,9:24,"CRABRAWLER against ROXANNE_5, ARCHEOPS"
+front-10.png,4,fighting-average-0-r3x54,2307.png,RustboroCity_Gym,9:25,"HARIYAMA against ROXANNE_5, AERODACTYL"
+front-10.png,5,fighting-average-0-r3x54,2308.png,RustboroCity_Gym,9:26,"PANGORO against ROXANNE_5, OMASTAR"
+front-10.png,6,fighting-average-0-r3x54,2309.png,RustboroCity_Gym,9:27,"MACHAMP against ROXANNE_5, KABUTOPS"
+front-10.png,7,fighting-average-0-r3x54,2310.png,RustboroCity_Gym,9:27,"MACHAMP against ROXANNE_5, PROBOPASS"
+front-10.png,8,fighting-average-0-r3x54,2330.png,MauvilleCity_Gym,9:38,"LUCARIO against WATTSON_5, ELECTIVIRE"
+front-10.png,9,fighting-average-0-r3x54,2331.png,MauvilleCity_Gym,9:39,"LUCARIO against WATTSON_5, AMPHAROS"
+front-10.png,10,fighting-average-0-r3x54,2332.png,MauvilleCity_Gym,9:40,"SCRAFTY against WATTSON_5, RAICHU"
+front-10.png,11,fighting-average-0-r3x54,2339.png,LavaridgeTown_Gym_1F,9:44,"LUCARIO against FLANNERY_5, RAPIDASH"
+front-10.png,12,fighting-average-0-r3x54,2340.png,LavaridgeTown_Gym_1F,9:44,"LUCARIO against FLANNERY_5, ARCANINE"
+front-10.png,13,fighting-average-0-r3x54,2341.png,LavaridgeTown_Gym_1F,9:45,"LUCARIO against FLANNERY_5, TURTONATOR"
+front-10.png,14,fighting-average-0-r3x54,2342.png,LavaridgeTown_Gym_1F,9:45,"CRABRAWLER against FLANNERY_5, MAGCARGO"
+front-10.png,15,fighting-average-0-r3x54,2349.png,Route119,9:52,HARIYAMA against a wild POLIWRATH
+front-10.png,16,fighting-average-0-r3x54,2356.png,Route119,9:58,SCRAFTY against a wild THROH
+front-10.png,17,fighting-average-0-r3x54,2363.png,TerraCave_Entrance,10:03,"LUCARIO against GRUNT_SPOT_1, RHYDON"
+front-10.png,18,fighting-average-0-r3x54,2364.png,TerraCave_Entrance,10:04,"LUCARIO against GRUNT_SPOT_1, HOUNDOOM"
+front-10.png,19,fighting-average-0-r3x54,2367.png,TerraCave_Entrance,10:04,"LUCARIO against GRUNT_SPOT_2, MAGMORTAR"
+front-10.png,20,fighting-average-0-r3x54,2368.png,TerraCave_Entrance,10:05,"LUCARIO against GRUNT_SPOT_2, CLAYDOL"
+front-11.png,1,fighting-average-0-r3x54,2384.png,TerraCave_End,10:08,LUCARIO against a wild TERRAKION
+front-11.png,2,fighting-average-0-r3x54,2407.png,VictoryRoad_1F,10:17,"CRABRAWLER against WALLY_VR_1, ANNIHILAPE"
+front-11.png,3,fighting-average-0-r3x54,2416.png,VictoryRoad_B1F,10:21,LUCARIO against a wild CONKELDURR
+front-11.png,4,fighting-average-0-r3x54,2426.png,VictoryRoad_B2F,10:24,"SCRAFTY against JULIE, NINETALES"
+front-11.png,5,fighting-average-0-r3x54,2431.png,VictoryRoad_B2F,10:27,"LUCARIO against OWEN, GRAVELER"
+front-11.png,6,fighting-average-0-r3x54,2432.png,VictoryRoad_B2F,10:27,"LUCARIO against OWEN, WAILORD"
+front-11.png,7,fighting-average-0-r3x54,2440.png,VictoryRoad_1F,10:32,"LUCARIO against QUINCY, DUSCLOPS"
+front-11.png,8,fighting-average-0-r3x54,2452.png,EverGrandeCity,10:36,"LUCARIO against MAY_EVER_GRANDE, ALTARIA"
+front-11.png,9,fighting-average-0-r3x54,2475.png,EverGrandeCity_SidneysRoom,10:38,"LUCARIO against SIDNEY, HONCHKROW"
+front-11.png,10,fighting-average-0-r3x54,2476.png,EverGrandeCity_SidneysRoom,10:38,"LUCARIO against SIDNEY, DRAPION"
+front-11.png,11,fighting-average-0-r3x54,2492.png,EverGrandeCity_PhoebesRoom,10:41,"LUCARIO against PHOEBE, DUSKNOIR"
+front-11.png,12,fighting-average-0-r3x54,2493.png,EverGrandeCity_PhoebesRoom,10:42,"LUCARIO against PHOEBE, MISMAGIUS"
+front-11.png,13,fighting-average-0-r3x54,2494.png,EverGrandeCity_PhoebesRoom,10:42,"LUCARIO against PHOEBE, DRIFBLIM"
+front-11.png,14,fighting-average-0-r3x54,2495.png,EverGrandeCity_PhoebesRoom,10:42,"SCRAFTY against PHOEBE, COFAGRIGUS"
+front-11.png,15,fighting-average-0-r3x54,2496.png,EverGrandeCity_PhoebesRoom,10:43,"SCRAFTY against PHOEBE, BANETTE"
+front-11.png,16,fighting-average-0-r3x54,2497.png,EverGrandeCity_PhoebesRoom,10:43,"SCRAFTY against PHOEBE, BANETTE_MEGA"
+front-11.png,17,fighting-average-0-r3x54,2512.png,EverGrandeCity_GlaciasRoom,10:44,"LUCARIO against GLACIA, ABOMASNOW"
+front-11.png,18,fighting-average-0-r3x54,2513.png,EverGrandeCity_GlaciasRoom,10:44,"LUCARIO against GLACIA, MAMOSWINE"
+front-11.png,19,fighting-average-0-r3x54,2514.png,EverGrandeCity_GlaciasRoom,10:45,"LUCARIO against GLACIA, LAPRAS"
+front-11.png,20,fighting-average-0-r3x54,2515.png,EverGrandeCity_GlaciasRoom,10:46,"CRABRAWLER against GLACIA, CLOYSTER"
+front-12.png,1,fighting-average-0-r3x54,2516.png,EverGrandeCity_GlaciasRoom,10:47,"CRABRAWLER against GLACIA, GLALIE"
+front-12.png,2,fighting-average-0-r3x54,2530.png,EverGrandeCity_DrakesRoom,10:48,"LUCARIO against DRAKE, SHELGON"
+front-12.png,3,fighting-average-0-r3x54,2531.png,EverGrandeCity_DrakesRoom,10:48,"LUCARIO against DRAKE, DRAGONITE"
+front-12.png,4,fighting-average-0-r3x54,2532.png,EverGrandeCity_DrakesRoom,10:48,"LUCARIO against DRAKE, DRUDDIGON"
+front-12.png,5,fighting-average-0-r3x54,2533.png,EverGrandeCity_DrakesRoom,10:50,"MACHAMP against DRAKE, DRAGONAIR"
+front-12.png,6,fighting-average-0-r3x54,2534.png,EverGrandeCity_DrakesRoom,10:50,"MACHAMP against DRAKE, SALAMENCE"
+front-12.png,7,fighting-average-0-r3x54,2535.png,EverGrandeCity_DrakesRoom,10:51,"MACHAMP against DRAKE, SALAMENCE_MEGA"
+front-12.png,8,fighting-average-0-r3x54,2558.png,EverGrandeCity_ChampionsRoom,10:52,"HARIYAMA against WALLACE, LUDICOLO"
+front-12.png,9,fighting-average-0-r3x54,2559.png,EverGrandeCity_ChampionsRoom,10:53,"MACHAMP against WALLACE, MILOTIC"
+front-12.png,10,fighting-average-0-r3x54,2560.png,EverGrandeCity_ChampionsRoom,10:58,"SCRAFTY against WALLACE, GYARADOS_MEGA"
+front-12.png,11,fighting-average-1-r3x54,0295.png,RusturfTunnel,0:38,TIMBURR against a wild ROGGENROLA
+front-12.png,12,fighting-average-1-r3x54,0489.png,GraniteCave_1F,1:29,TIMBURR against a wild TYROGUE
+front-12.png,13,fighting-average-1-r3x54,0894.png,Route114,2:41,MACHOKE against a wild WOBBUFFET
+front-12.png,14,fighting-average-1-r3x54,1156.png,Route119,3:36,GURDURR against a wild ELEKID
+front-12.png,15,fighting-average-1-r3x54,1397.png,Route120,5:01,CONKELDURR against a wild SCYTHER
+front-12.png,16,fighting-average-1-r3x54,1411.png,Route121,5:05,CONKELDURR against a wild ROTOM
+front-12.png,17,fighting-average-1-r3x54,1427.png,MtPyre_1F,5:11,MACHAMP against a wild PASSIMIAN
+front-12.png,18,fighting-average-1-r3x54,1519.png,MagmaHideout_2F_1R,5:34,MACHAMP against a wild RIOLU
+front-12.png,19,fighting-average-1-r3x54,1679.png,MossdeepCity_Gym,6:10,"CONKELDURR against NICHOLAS, SLOWKING"
+front-12.png,20,fighting-average-1-r3x54,1725.png,Route118,6:44,HARIYAMA against a wild SKIDDO
+front-13.png,1,fighting-average-1-r3x54,1726.png,Route118,6:44,HARIYAMA against a wild IMPIDIMP
+front-13.png,2,fighting-average-1-r3x54,1727.png,Route118,6:45,HARIYAMA against a wild FOMANTIS
+front-13.png,3,fighting-average-1-r3x54,1728.png,Route124,7:04,CONKELDURR against a wild SLOWPOKE
+front-13.png,4,fighting-average-1-r3x54,1874.png,SeafloorCavern_Room1,7:43,CONKELDURR against a wild GOOMY
+front-13.png,5,fighting-average-1-r3x54,1915.png,SeafloorCavern_Room9,7:56,"PRIMEAPE against ARCHIE, SHARPEDO_MEGA"
+front-13.png,6,fighting-average-1-r3x54,2219.png,CaveOfOrigin_Entrance,8:49,ELECTIVIRE against a wild PAWMO
+front-13.png,7,fighting-average-1-r3x54,2241.png,Route119,9:01,MACHAMP against a wild GLIGAR
+front-13.png,8,fighting-average-1-r3x54,2345.png,NewMauville_Inside,9:53,PRIMEAPE against a wild SCRAFTY
+front-13.png,9,fighting-average-1-r3x54,2347.png,NewMauville_Inside,9:53,PRIMEAPE against a wild PINCURCHIN
+front-13.png,10,fighting-average-1-r3x54,2348.png,NewMauville_Inside,9:54,PRIMEAPE against a wild MISDREAVUS
+front-13.png,11,fighting-average-1-r3x54,2349.png,NewMauville_Inside,9:54,PRIMEAPE against a wild DRIFLOON
+front-13.png,12,fighting-average-1-r3x54,2396.png,PetalburgCity_Gym,10:12,"PRIMEAPE against NORMAN_5, BLISSEY"
+front-13.png,13,fighting-average-1-r3x54,2421.png,SootopolisCity_Gym_1F,10:26,"PRIMEAPE against JUAN_5, POLITOED"
+front-13.png,14,fighting-average-1-r3x54,2458.png,VictoryRoad_1F,10:40,HITMONLEE against a wild DECIDUEYE_HISUI
+front-13.png,15,fighting-average-1-r3x54,2459.png,VictoryRoad_1F,10:42,PRIMEAPE against a wild GIMMIGHOUL_CHEST
+front-13.png,16,fighting-average-1-r3x54,2479.png,VictoryRoad_B2F,10:51,"MACHAMP against VITO, ELECTRODE"
+front-13.png,17,fighting-average-1-r3x54,2480.png,VictoryRoad_B2F,10:52,RIOLU against a wild KINGLER
+front-13.png,18,fighting-average-1-r3x54,2485.png,VictoryRoad_B1F,10:55,CONKELDURR against a wild INFERNAPE
+front-13.png,19,fighting-average-1-r3x54,2503.png,EverGrandeCity,11:05,"MACHAMP against MAY_EVER_GRANDE, ALTARIA_MEGA"
+front-13.png,20,fighting-average-1-r3x54,2509.png,VictoryRoad_B1F,11:10,MACHAMP against a wild GOLEM_ALOLA
+front-14.png,1,fighting-average-2-r3x54,0320.png,Route116,1:04,MACHOP against a wild SNUBBULL
+front-14.png,2,fighting-average-2-r3x54,0476.png,GraniteCave_1F,1:29,MACHOP against a wild MEOWTH_GALAR
+front-14.png,3,fighting-average-2-r3x54,0773.png,Route112,2:19,THROH against a wild LEDIAN
+front-14.png,4,fighting-average-2-r3x54,1185.png,Route119,4:06,HARIYAMA against a wild GURDURR
+front-14.png,5,fighting-average-2-r3x54,1227.png,Route110,4:31,THROH against a wild DIGLETT_ALOLA
+front-14.png,6,fighting-average-2-r3x54,1236.png,Route119,4:37,MIENSHAO against a wild KRABBY
+front-14.png,7,fighting-average-2-r3x54,1430.png,Route121,5:44,MIENSHAO against a wild DONPHAN
+front-14.png,8,fighting-average-2-r3x54,1510.png,JaggedPass,6:04,HARIYAMA against a wild CUFANT
+front-14.png,9,fighting-average-2-r3x54,2201.png,DesertRuins,9:54,MEDICHAM against a wild KUBFU
+front-14.png,10,fighting-average-2-r3x54,2218.png,AncientTomb,10:07,HARIYAMA against a wild COBALION
+front-14.png,11,fighting-average-2-r3x54,2259.png,Route121,10:44,MIENSHAO against a wild HERACROSS
+front-14.png,12,fighting-average-2-r3x54,2303.png,Route119,11:19,HARIYAMA against a wild ELGYEM
+front-14.png,13,fighting-average-2-r3x54,2329.png,VictoryRoad_1F,11:28,"MEDICHAM against WALLY_VR_1, MEDICHAM_MEGA"
+front-14.png,14,fighting-average-2-r3x54,2332.png,VictoryRoad_1F,11:28,MACHAMP against a wild SANDYGAST
+front-14.png,15,fighting-average-2-r3x54,2398.png,EverGrandeCity_SidneysRoom,12:01,"MIENSHAO against SIDNEY, ABSOL_MEGA"
+front-14.png,16,fighting-average-2-r3x54,2441.png,EverGrandeCity_GlaciasRoom,12:13,"MIENSHAO against GLACIA, GLALIE_MEGA"
+back-01.png,1,fighting-average-0-r3x54,0233.png,RustboroCity_Gym,0:26,"MAKUHITA against ROXANNE_1, NOSEPASS"
+back-01.png,2,fighting-average-0-r3x54,0260.png,PetalburgWoods,0:32,MACHOP against a wild MACHOP
+back-01.png,3,fighting-average-0-r3x54,0703.png,MauvilleCity_Gym,1:55,"CRABRAWLER against ANGELO, ILLUMISE"
+back-01.png,4,fighting-average-0-r3x54,0704.png,MauvilleCity_Gym,1:55,"HARIYAMA against ANGELO, ILLUMISE"
+back-01.png,5,fighting-average-0-r3x54,0723.png,MauvilleCity_Gym,2:06,"LUCARIO against WATTSON_1, MANECTRIC"
+back-01.png,6,fighting-average-0-r3x54,0889.png,MtChimney,2:42,"SCRAGGY against GRUNT_MT_CHIMNEY_1, NUMEL"
+back-01.png,7,fighting-average-0-r3x54,1067.png,PetalburgCity_Gym,3:20,"PANCHAM against ALEXIA, WIGGLYTUFF"
+back-01.png,8,fighting-average-0-r3x54,1207.png,Route119,3:52,"PANGORO against RACHEL, GOLDEEN"
+back-01.png,9,fighting-average-0-r3x54,1424.png,Route121,5:09,"SCRAFTY against JESSICA_1, KECLEON"
+back-01.png,10,fighting-average-0-r3x54,1807.png,GraniteCave_1F,7:08,MACHAMP against a wild HAWLUCHA
+back-01.png,11,fighting-average-1-r3x54,0001.png,Route101,0:00,TIMBURR against a wild ZIGZAGOON
+back-01.png,12,fighting-average-1-r3x54,0559.png,Route109,1:41,"MANKEY against HAILEY, MARILL"
+back-01.png,13,fighting-average-1-r3x54,0568.png,Route109,1:44,"TYROGUE against CHANDLER, TENTACOOL"
+back-01.png,14,fighting-average-1-r3x54,0746.png,MauvilleCity_Gym,2:05,"GURDURR against KIRK, ELECTRIKE"
+back-01.png,15,fighting-average-1-r3x54,0870.png,Route113,2:34,"HITMONLEE against LAO_1, KOFFING"
+back-01.png,16,fighting-average-1-r3x54,0994.png,MtChimney,3:05,"PRIMEAPE against MAXIE_MT_CHIMNEY, MIGHTYENA"
+back-01.png,17,fighting-average-1-r3x54,1272.png,Route109,4:13,"CONKELDURR against DAVID, TENTACOOL"
+back-01.png,18,fighting-average-1-r3x54,2194.png,SootopolisCity_Gym_1F,8:43,"ELECTIVIRE against JUAN_1, LANTURN"
+back-01.png,19,fighting-average-1-r3x54,2355.png,MauvilleCity_Gym,9:55,"TERRAKION against WATTSON_5, EMOLGA"
+back-01.png,20,fighting-average-2-r3x54,0001.png,Route101,0:00,MIENFOO against a wild ZIGZAGOON
+back-02.png,1,fighting-average-2-r3x54,0625.png,Route110,1:42,"THROH against MAY_ROUTE_110_MUDKIP, TOGEPI"
+back-02.png,2,fighting-average-2-r3x54,1095.png,PetalburgCity_Gym,3:48,"MEDITITE against NORMAN_1, KECLEON"
+back-02.png,3,fighting-average-2-r3x54,1256.png,Route119_WeatherInstitute_2F,4:52,"MEDICHAM against SHELLY_WEATHER_INSTITUTE, GOLBAT"
+back-02.png,4,fighting-average-2-r3x54,1361.png,FortreeCity_Gym,5:14,"TAUROS_PALDEA_COMBAT against JARED, DODRIO"
+back-02.png,5,fighting-average-2-r3x54,2069.png,MagmaHideout_1F,9:00,EMBOAR against a wild KOMMO_O
+back-02.png,6,fighting-average-2-r3x54,2070.png,MagmaHideout_1F,9:00,EMBOAR_MEGA against a wild KOMMO_O
+evolve-01.png,1,fighting-average-0-r3x54,0634.png,Route110,1:45,Congratulations! Your Makuhita evolved into Hariyama!
+evolve-01.png,2,fighting-average-0-r3x54,0722.png,MauvilleCity_Gym,2:04,Congratulations! Your Riolu evolved into Lucario!
+evolve-01.png,3,fighting-average-0-r3x54,0753.png,Route111,2:09,Congratulations! Your Machop evolved into Machoke!
+evolve-01.png,4,fighting-average-0-r3x54,1087.png,PetalburgCity_Gym,3:25,Congratulations! Your Pancham evolved into Pangoro!
+evolve-01.png,5,fighting-average-0-r3x54,1258.png,Route119,4:22,Congratulations! Your Machoke evolved into Machamp!
+evolve-01.png,6,fighting-average-0-r3x54,1377.png,FortreeCity_Gym,4:57,Congratulations! Your Scraggy evolved into Scrafty!
+evolve-01.png,7,fighting-average-1-r3x54,0655.png,Route110,1:50,Congratulations! Your Tyrogue evolved into Hitmonlee!
+evolve-01.png,8,fighting-average-1-r3x54,0723.png,MauvilleCity,2:02,Congratulations! Your Timburr evolved into Gurdurr!
+evolve-01.png,9,fighting-average-1-r3x54,0896.png,Route114,2:43,Congratulations! Your Mankey evolved into Primeape!
+evolve-01.png,10,fighting-average-1-r3x54,1269.png,Route109,4:12,Congratulations! Your Gurdurr evolved into Conkeldurr!
+evolve-01.png,11,fighting-average-2-r3x54,1163.png,Route118,3:58,Congratulations! Your Mienfoo evolved into Mienshao!
+evolve-01.png,12,fighting-average-2-r3x54,1255.png,Route119,4:51,Congratulations! Your Meditite evolved into Medicham!
+dex-01.png,1,fighting-average-0-r3x54,0087.png,Route103,0:08,"The Pokédex page of a new catch, MACHOP"
+dex-01.png,2,fighting-average-0-r3x54,0089.png,Route103,0:09,"The Pokédex page of a new catch, MAKUHITA"
+dex-01.png,3,fighting-average-0-r3x54,0645.png,Route110,1:47,"The Pokédex page of a new catch, CRABRAWLER"
+dex-01.png,4,fighting-average-0-r3x54,0840.png,Route114,2:33,"The Pokédex page of a new catch, SCRAGGY"
+dex-01.png,5,fighting-average-0-r3x54,1002.png,Route111,3:01,"The Pokédex page of a new catch, PANCHAM"
+dex-01.png,6,fighting-average-0-r3x54,1846.png,Route120,7:23,"The Pokédex page of a new catch, TAUROS_PALDEA_COMBAT"
+dex-01.png,7,fighting-average-0-r3x54,2084.png,CaveOfOrigin_1F,8:00,"The Pokédex page of a new catch, CHESNAUGHT"
+dex-01.png,8,fighting-average-0-r3x54,2235.png,CaveOfOrigin_B1F,8:40,"The Pokédex page of a new catch, ZAPDOS_GALAR"
+dex-01.png,9,fighting-average-1-r3x54,0251.png,Route116,0:28,"The Pokédex page of a new catch, EKANS"
+dex-01.png,10,fighting-average-1-r3x54,0252.png,Route116,0:28,"The Pokédex page of a new catch, SEEDOT"
+dex-01.png,11,fighting-average-1-r3x54,0491.png,GraniteCave_1F,1:30,"The Pokédex page of a new catch, TYROGUE"
+dex-01.png,12,fighting-average-1-r3x54,0493.png,GraniteCave_1F,1:31,"The Pokédex page of a new catch, MANKEY"
+dex-01.png,13,fighting-average-1-r3x54,0941.png,MeteorFalls_1F_1R,2:50,"The Pokédex page of a new catch, MEDITITE"
+dex-01.png,14,fighting-average-1-r3x54,1178.png,Route119,3:44,"The Pokédex page of a new catch, POLIWRATH"
+dex-01.png,15,fighting-average-1-r3x54,1429.png,MtPyre_1F,5:13,"The Pokédex page of a new catch, PASSIMIAN"
+dex-01.png,16,fighting-average-1-r3x54,1724.png,Route118,6:40,"The Pokédex page of a new catch, FARFETCHD"
+dex-01.png,17,fighting-average-1-r3x54,1871.png,SeafloorCavern_Room1,7:42,"The Pokédex page of a new catch, CLOBBOPUS"
+dex-01.png,18,fighting-average-1-r3x54,2094.png,MagmaHideout_1F,8:21,"The Pokédex page of a new catch, KOMMO_O"
+dex-01.png,19,fighting-average-1-r3x54,2142.png,SkyPillar_1F,8:34,"The Pokédex page of a new catch, ELECTIVIRE"
+dex-01.png,20,fighting-average-1-r3x54,2221.png,CaveOfOrigin_Entrance,8:50,"The Pokédex page of a new catch, PAWMO"
+dex-02.png,1,fighting-average-1-r3x54,2229.png,CaveOfOrigin_1F,8:55,"The Pokédex page of a new catch, RIOLU"
+dex-02.png,2,fighting-average-1-r3x54,2323.png,TerraCave_End,9:45,"The Pokédex page of a new catch, TERRAKION"
+dex-02.png,3,fighting-average-1-r3x54,2346.png,NewMauville_Inside,9:53,"The Pokédex page of a new catch, SCRAFTY"
+dex-02.png,4,fighting-average-2-r3x54,0473.png,GraniteCave_B1F,1:27,"The Pokédex page of a new catch, THROH"
+dex-02.png,5,fighting-average-2-r3x54,2203.png,DesertRuins,9:54,"The Pokédex page of a new catch, KUBFU"
+dex-02.png,6,fighting-average-2-r3x54,2219.png,AncientTomb,10:07,"The Pokédex page of a new catch, COBALION"
+dex-02.png,7,fighting-average-2-r3x54,2258.png,Route121,10:44,"The Pokédex page of a new catch, GALLADE"
+boss-01.png,1,fighting-average-0-r3x54,0229.png,RustboroCity_Gym,0:25,"RIOLU against ROXANNE_1, GEODUDE"
+boss-01.png,2,fighting-average-0-r3x54,0444.png,DewfordTown_Gym,0:59,"MACHOP against BRAWLY_1, MEDITITE"
+boss-01.png,3,fighting-average-0-r3x54,0926.png,MtChimney,2:46,"HARIYAMA against MAXIE_MT_CHIMNEY, MIGHTYENA"
+boss-01.png,4,fighting-average-0-r3x54,0974.png,LavaridgeTown_Gym_1F,2:55,"HARIYAMA against FLANNERY_1, PONYTA"
+boss-01.png,5,fighting-average-0-r3x54,1299.png,Route119,4:36,"LUCARIO against MAY_ROUTE_119_TREECKO, SWABLU"
+boss-01.png,6,fighting-average-0-r3x54,1584.png,MagmaHideout_4F,5:46,"SCRAFTY against MAXIE_MAGMA_HIDEOUT, MIGHTYENA"
+boss-01.png,7,fighting-average-0-r3x54,1871.png,MossdeepCity_SpaceCenter_2F,7:30,"HARIYAMA against MAXIE_MOSSDEEP, MIGHTYENA"
+boss-01.png,8,fighting-average-0-r3x54,1946.png,SeafloorCavern_Room9,7:43,"HARIYAMA against ARCHIE, MIGHTYENA"
+boss-01.png,9,fighting-average-0-r3x54,2280.png,MarineCave_End,9:12,"CRABRAWLER against ARCHIE_MARINE_CAVE, MIGHTYENA"
+boss-01.png,10,fighting-average-0-r3x54,2292.png,DewfordTown_Gym,9:18,"SCRAFTY against BRAWLY_5, MEDICHAM"
+boss-01.png,11,fighting-average-0-r3x54,2329.png,MauvilleCity_Gym,9:38,"LUCARIO against WATTSON_5, LANTURN"
+boss-01.png,12,fighting-average-0-r3x54,2377.png,TerraCave_End,10:06,"LUCARIO against MAXIE_TERRA_CAVE, MIGHTYENA"
+boss-01.png,13,fighting-average-0-r3x54,2406.png,VictoryRoad_1F,10:15,"LUCARIO against WALLY_VR_1, SAWK"
+boss-01.png,14,fighting-average-0-r3x54,2451.png,EverGrandeCity,10:34,"LUCARIO against MAY_EVER_GRANDE, AZUMARILL"
+boss-01.png,15,fighting-average-0-r3x54,2491.png,EverGrandeCity_PhoebesRoom,10:41,"LUCARIO against PHOEBE, DUSCLOPS"
+boss-01.png,16,fighting-average-0-r3x54,2557.png,EverGrandeCity_ChampionsRoom,10:51,"LUCARIO against WALLACE, WAILORD"
+boss-01.png,17,fighting-average-1-r3x54,0036.png,Route103,0:06,"TIMBURR against MAY_ROUTE_103_TORCHIC, TOGEPI"
+boss-01.png,18,fighting-average-1-r3x54,0380.png,RustboroCity,0:51,"TIMBURR against MAY_RUSTBORO_TORCHIC, WIGGLYTUFF"
+boss-01.png,19,fighting-average-1-r3x54,0665.png,Route110,1:52,"MACHOP against MAY_ROUTE_110_TORCHIC, CUTIEFLY"
+boss-01.png,20,fighting-average-1-r3x54,1231.png,Route119,3:58,"PRIMEAPE against MAY_ROUTE_119_TORCHIC, SWABLU"
+boss-02.png,1,fighting-average-1-r3x54,1450.png,LilycoveCity,5:16,"MACHAMP against MAY_LILYCOVE_TORCHIC, ILLUMISE"
+boss-02.png,2,fighting-average-1-r3x54,2395.png,PetalburgCity_Gym,10:12,"PRIMEAPE against NORMAN_5, GIRAFARIG"
+boss-02.png,3,fighting-average-1-r3x54,2403.png,FortreeCity_Gym,10:15,"PRIMEAPE against WINONA_5, JUMPLUFF"
+boss-02.png,4,fighting-average-1-r3x54,2411.png,MossdeepCity_Gym,10:21,"PRIMEAPE against TATE_AND_LIZA_5, CHIMECHO"
+boss-02.png,5,fighting-average-1-r3x54,2420.png,SootopolisCity_Gym_1F,10:25,"PRIMEAPE against JUAN_5, LANTURN"
+boss-02.png,6,fighting-average-2-r3x54,0033.png,Route103,0:05,"MIENFOO against MAY_ROUTE_103_MUDKIP, TOGEPI"
+boss-02.png,7,fighting-average-2-r3x54,0404.png,RustboroCity,1:11,"MACHOP against MAY_RUSTBORO_MUDKIP, WIGGLYTUFF"
+boss-02.png,8,fighting-average-2-r3x54,0624.png,Route110,1:41,"MACHOP against MAY_ROUTE_110_MUDKIP, CUTIEFLY"
+boss-02.png,9,fighting-average-2-r3x54,1277.png,Route119,4:54,"MACHAMP against MAY_ROUTE_119_MUDKIP, SWABLU"
+boss-02.png,10,fighting-average-2-r3x54,2236.png,LilycoveCity,10:21,"HARIYAMA against MAY_LILYCOVE_MUDKIP, ILLUMISE"
+levelup-01.png,1,fighting-average-0-r3x54,0035.png,Route103,0:06,The level-up box

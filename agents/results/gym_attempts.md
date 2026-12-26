@@ -18,14 +18,14 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | BRAWLY rematch | 2 | 2 | 1.0 | 6.0 | 2.5 |
 | ROXANNE rematch | 2 | 2 | 1.0 | 6.5 | 0.0 |
 | WATTSON rematch | 2 | 2 | 1.0 | 6.5 | 4.5 |
-| FLANNERY rematch | 2 | 2 | 1.0 | 7.0 | 0.0 |
-| SIDNEY | 2 | 2 | 1.0 | 5.0 | 11.5 |
-| PHOEBE | 2 | 2 | 1.0 | 4.0 | 0.0 |
-| GLACIA | 2 | 2 | 1.0 | 2.5 | 0.0 |
-| DRAKE | 2 | 2 | 1.0 | 7.5 | 0.0 |
-| WALLACE | 2 | 2 | 1.0 | 4.5 | 0.0 |
+| FLANNERY rematch | 3 | 3 | 1.0 | 6.7 | 0.0 |
+| SIDNEY | 3 | 3 | 1.0 | 3.7 | 8.3 |
+| PHOEBE | 3 | 3 | 1.0 | 3.0 | 0.0 |
+| GLACIA | 3 | 3 | 1.0 | 1.3 | 0.0 |
+| DRAKE | 3 | 3 | 1.0 | 6.3 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 3.3 | 0.0 |
 | NORMAN rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
-| WINONA rematch | 2 | 1 | 1.0 | 8.0 | 0.0 |
+| WINONA rematch | 2 | 1 | 2.0 | 7.0 | 2.0 |
 | TATE_AND_LIZA rematch | 2 | 1 | 2.0 | 6.0 | 6.0 |
 | JUAN rematch | 2 | 2 | 1.0 | 6.0 | 0.0 |
 
@@ -235,3 +235,24 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA rematch, try 2: lost** (+5 above; before: 0 wild, 0 trainers, 3 min)
   - EMBOAR:61 MACHAMP:63 THROH:62 MEDICHAM:62 HARIYAMA:61 MIENSHAO:60
   - against JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **WINONA rematch, try 3: won** (+6 above; before: 0 wild, 0 trainers, 4 min)
+  - HARIYAMA:62 MACHAMP:64 THROH:62 MEDICHAM:63 EMBOAR:62 MIENSHAO:60
+  - against JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **FLANNERY rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 5 min)
+  - HARIYAMA:62 MACHAMP:64 THROH:63 MEDICHAM:63 EMBOAR:62 MIENSHAO:61
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **SIDNEY, try 1: won** (+1 above; before: 2 wild, 16 trainers, 40 min)
+  - HARIYAMA:64 MACHAMP:69 EMBOAR:66 MEDICHAM:68 MIENSHAO:64 THROH:68
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+1 above; before: 0 wild, 0 trainers, 3 min)
+  - HARIYAMA:64 MACHAMP:70 EMBOAR_MEGA:66 MEDICHAM:69 MIENSHAO:65 THROH:69
+  - against DUSCLOPS:62 COFAGRIGUS:62 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (-1 above; before: 0 wild, 0 trainers, 1 min)
+  - HARIYAMA:64 MACHAMP:70 EMBOAR:67 MEDICHAM:69 MIENSHAO:65 THROH:69
+  - against ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - HARIYAMA:65 MACHAMP:71 EMBOAR:67 MEDICHAM:70 MIENSHAO:66 THROH:70
+  - against SHELGON:62 ALTARIA:62 DRAGONAIR:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67
+- **WALLACE, try 1: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - HARIYAMA:65 MACHAMP:71 EMBOAR:68 MEDICHAM:71 MIENSHAO:67 THROH:71
+  - against WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70
