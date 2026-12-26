@@ -9,7 +9,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-029](TLS-029-catch-throws-at-full-hp-or-not-at-all-af.md) | tools | `catch` throws at full HP, or not at all after a knock-out, without saying why it did not weaken | 8 | normal |  |
 | [TLS-035](TLS-035-a-drawn-boss-fight-is-not-counted-as-a-l.md) | tools | A drawn boss fight is not counted as a loss in the run's books | 1 | small |  |
 
-## Open (38)
+## Open (42)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -25,14 +25,16 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-042](TLS-042-go-to-norman-stops-halfway-through-petal.md) | tools | `go(to="NORMAN")` stops halfway through Petalburg Gym | 44 | normal |  |
 | [BAL-010](BAL-010-gym-8-juan-is-easier-than-its-target-mos.md) | balance | Gym 8, Juan, is easier than its target, most for bad matchups | 43 | normal | **yes** |
 | [BAL-013](BAL-013-the-mandatory-and-early-rival-fights-are.md) | balance | The mandatory and early rival fights are lost far more often than their old targets | 42 | normal | **yes** |
-| [TLS-039](TLS-039-go-to-archie-picks-the-marine-cave-archi.md) | tools | `go(to="ARCHIE")` picks the Marine Cave Archie, not the one the story is at | 40 | small |  |
+| [TLS-039](TLS-039-go-to-archie-picks-the-marine-cave-archi.md) | tools | `go` by name picks someone who is not there: the Marine Cave Archie, Wattson's empty spot | 40 | small |  |
 | [TLS-043](TLS-043-a-shut-gym-or-cave-door-in-sootopolis-is.md) | tools | A shut Gym or cave door in Sootopolis is reported as "going round in a loop" | 35 | small |  |
 | [BAL-015](BAL-015-several-types-feel-thin-or-weak-early-fe.md) | balance | Several types feel thin or weak early: few catches and few moves of their type | 34 | normal | **yes** |
 | [BAL-014](BAL-014-some-types-are-much-harder-than-others-a.md) | balance | Some types are much harder than others at single early Gyms | 30 | normal | **yes** |
 | [TLS-044](TLS-044-go-to-terracave-end-loops-from-route-118.md) | tools | `go(to="TerraCave_End")` loops from Route 118 while the storm is on another route | 30 | normal |  |
 | [BAL-006](BAL-006-roxanne-and-brawly-one-level-lower.md) | balance | Roxanne and Brawly one level lower | 28 | small | **yes** |
+| [TLS-048](TLS-048-replies-tell-of-screens-and-questions-th.md) | tools | Replies tell of screens and questions that are not there: a "move screen" after the credits, "Do what with this PKMN?" after `fly` | 22 | small |  |
 | [TLS-036](TLS-036-heal-names-the-last-center-it-tried-not.md) | tools | heal names the last Center it tried, not the one it chose, when the way fails | 21 | small |  |
 | [UI-009](UI-009-start-menu-quests-in-the-list-the-card-c.md) | ui | Start menu: the quest log hides on SELECT, the Trainer Card is listed under your name | 20 | small | **yes** |
+| [TLS-050](TLS-050-capt-stern-shows-as-scientist-1-trainer.md) | tools | Capt. Stern shows as "scientist 1: trainer GRUNT_MUSEUM_1" and the delivery scene's lines are dropped | 15 | small |  |
 | [TLS-031](TLS-031-buy-answers-bought-0-tmxx-for-0-when-you.md) | tools | `buy` answers 'Bought 0 TMxx for 0' when you already own the TM | 11 | small |  |
 | [TLS-047](TLS-047-the-hint-s-tile-25-8-is-taken-on-whateve.md) | tools | The hint's tile "25,8" is taken on whatever map you are in | 10 | small |  |
 | [UI-018](UI-018-bag-the-other-pockets-are-only-tiny-unla.md) | ui | Bag: the other pockets are only tiny unlabelled icons | 7 | normal | **yes** |
@@ -40,6 +42,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [UI-019](UI-019-pokedex-list-mostly-rows-the-type-s-own.md) | ui | Pokedex list: mostly '----------' rows, the type's own kinds are hard to find | 5 | normal | **yes** |
 | [UI-020](UI-020-battle-how-well-a-move-works-shows-only.md) | ui | Battle: how well a move works shows only as a small arrow for the chosen move | 5 | normal | **yes** |
 | [UI-022](UI-022-trainer-card-empty-badge-slots-look-like.md) | ui | Trainer Card: empty badge slots look like stray numbers, progress is not stated | 5 | normal | **yes** |
+| [TLS-049](TLS-049-heal-in-the-champion-s-room-after-the-wi.md) | tools | `heal` in the Champion's room after the win plays the ending scene on inside its refusal | 3 | small |  |
 | [TLS-032](TLS-032-state-gives-only-the-number-of-badges-so.md) | tools | `state` gives only the number of Badges, so new sessions think one is missing | 2 | small |  |
 | [UI-017](UI-017-summary-moves-pages-the-start-relearn-hi.md) | ui | Summary, moves pages: the '(START) RELEARN' hint is washed out | 2 | small |  |
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
@@ -50,6 +53,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-024](TLS-024-screens-py-the-status-screens-leave-a-po.md) | tools | screens.py: the status screens leave a Pokémon fainted, so two later pictures are wrong | 1 | small |  |
 | [TLS-033](TLS-033-go-interact-cannot-reach-a-trainer-who-w.md) | tools | `go`/`interact` cannot reach a trainer who walks a route (Magma Hideout) | 1 | normal |  |
 | [TLS-034](TLS-034-go-to-may-sailed-to-may-s-house-instead.md) | tools | `go(to="MAY")` sailed to May's house instead of the rival who had just beaten the player | 1 | small |  |
+| [TLS-051](TLS-051-a-refused-switch-gives-no-reason-the-bat.md) | tools | A refused switch gives no reason: the battle reply never says your Pokemon is trapped | 1 | small |  |
 | [UI-016](UI-016-steven-s-battle-a-stray-outlined-box-in.md) | ui | Steven's battle: a stray outlined box in the party screen's empty slot | 1 | small |  |
 
 ## Done (67)

@@ -19,3 +19,4 @@ Make every tool return well under 120 seconds ("Still on the way, call `go` agai
 
 ## Log
 - tools lead, all54: counted over the 52 collected runs' session replies and stops.log; no code run.
+- tools lead: fire-average-0 12:01, go(to="JUAN") from Mauville walked (it did not fly, as it would for a place) past the 900 s tool limit and every call behind it hung, 16 in a row; the player filed it as a frozen game. CALL_SECONDS does not bound this; a trip to a person in another town should fly first.
