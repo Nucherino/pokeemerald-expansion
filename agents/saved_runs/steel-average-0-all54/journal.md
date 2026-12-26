@@ -78,3 +78,4 @@
 - [10:07, 7 badges, NewMauville_Entrance] (auto) Caught: TOGEDEMARU:49. Party: PERRSERKER:58 KINGAMBIT:57 KINGAMBIT:56 TINKATON:58 BRONZONG:56 KLINKLANG:59.
 - [10:19, 7 badges, NewMauville_Entrance] (auto) Caught: SKARMORY:49. Party: PERRSERKER:59 KINGAMBIT:58 KINGAMBIT:56 TINKATON:58 BRONZONG:56 KLINKLANG:59.
 - [10:34, 7 badges, NewMauville_Entrance] (auto) Caught: ARON:31. Party: KLINKLANG:60 KINGAMBIT:58 KINGAMBIT:57 TINKATON:59 BRONZONG:57 PERRSERKER:60.
+- [10:36, 7 badges, MauvilleCity_PokemonCenter_1F] [10:37, 7 badges, MauvilleCity_PokemonCenter_1F] Took over. Healed. Team: Klinklang L60, Kingambit L59 & L57, Tinkaton L59, Bronzong L57, Perrserker L60. Wild Skarmory killed at NewMauville_Entrance. Next: Sky Pillar trial 1 = Aggron in NewMauville_Inside.
