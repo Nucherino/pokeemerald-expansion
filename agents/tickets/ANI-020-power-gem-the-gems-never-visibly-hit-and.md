@@ -5,7 +5,7 @@ title: Power Gem: the gems never visibly hit, and the target does not react
 status: open
 needs_owner: yes
 size: normal
-seen: 13
+seen: 21
 found_by: animation-lead
 evidence: moves_all54.md: Power Gem 65 in 6 games; moves_r2x54.md: 72 in 7; sheet: uv run tests/play/anim_sheet.py "Power Gem"
 tokens: 25135
@@ -22,7 +22,7 @@ B. Keep the ring, cut the wait, and end with a burst on the target, screen shake
 Show each alternative to the owner as a sheet and GIF next to today's (`uv run tests/play/anim_sheet.py MOVE`, both sides). Script only (`app/data/battle_anim_scripts.s`), no new art, sounds or C code; end every blend and background as it started. Nothing is changed in the game before the owner picks.
 
 ## Log
-
+- Round 3 (r3x54): Power Gem 81 uses in 8 games. `seen` is now the games of all three rounds together.
 - Proposal on branch `t/ANI-013`, **not to be merged without the owner's yes**. Five jewels (pink, aqua, gold) are
   set round the user one by one, each is shot into the foe (splat and knock each time), then white flash, jewels
   bursting out of it and jolting platforms.

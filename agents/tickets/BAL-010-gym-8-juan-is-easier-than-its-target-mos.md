@@ -5,9 +5,9 @@ title: Gym 8, Juan, is easier than its target, most for bad matchups
 status: open
 needs_owner: yes
 size: normal
-seen: 74
+seen: 108
 found_by: balance lead
-evidence: agents/results/balance_all54.md, agents/results/bosses_all54.csv
+evidence: agents/results/balance_all54.md, agents/results/bosses_all54.csv, agents/results/balance_r3x54.md
 tokens: 0
 ---
 
@@ -22,3 +22,4 @@ None of these options was simulated or played. Numbers: agents/results/balance_a
 ## Log
 - Balance round on all54: filed from the digest. Nothing built.
 - Round 2 (r2x54), agents/results/balance_r2x54.md: 31/49 (63%): good 7/9, neutral 16/26, bad 8/14; players 1.9 levels lower (about 8 of the 16 points). Both rounds 74/103 (72%): good 83, neutral 68, bad 72, against about 55. Recommendation: option C (bad-matchup types only; about 5 points on that group).
+- Round 3 (r3x54), agents/results/balance_r3x54.md: Three rounds: mean 71 against about 55; good 85, neutral 65, bad 73. A Mega did not move it (68% with and without). Recommendation: one level back for types winning 8 or 9 of 9 (Flying, Ice, Grass, Electric, Ghost, Psychic), take Poison's +1 off (2/9); about 2 points on the mean. Closing the gap needs about 3 levels or smarter AI (not simulated).

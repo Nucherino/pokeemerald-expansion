@@ -5,7 +5,7 @@ title: Lost boss fights give no hint what to bring
 status: open
 needs_owner: yes
 size: normal
-seen: 46
+seen: 61
 found_by: text lead
 evidence: 24 games; Gyms and rival; the 54 games' reviews ('repeated losses... no hint')
 tokens: 0
@@ -27,3 +27,4 @@ Recommended: A now (cheap, gives nothing away), C if losses still hurt. The riva
 - text lead, round 2 (r2x54, 48 games): 22 games more. 13 asked how to beat a boss or what to bring (13 in round 1's
   same 48 runs); 12 reviews ask for a warning or a hint around a boss (some name Flannery, Norman, May or a Rock Gym).
   No change to the options.
+- text lead, round 3 (r3x54, 51 games): 15 games more. 6 asked how to beat a boss or what to bring; 12 games' reviews ask for a warning or a hint around a boss (union 15). New in them: which level to reach, which moves a boss is immune to or resists, and that the mentor's TM is only found by walking into the Center. One game says the mentor's TM turned three losses into a win. No change to the options.

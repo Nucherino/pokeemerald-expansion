@@ -5,7 +5,7 @@ title: Night Slash and Air Slash: a tiny claw mark in a long fade
 status: open
 needs_owner: yes
 size: normal
-seen: 31
+seen: 42
 found_by: animation lead
 evidence: moves_all54.md: Night Slash 86 uses in 4 games, Air Slash 81 in 16; sheet: uv run tests/play/anim_sheet.py "Night Slash" "Air Slash"
 tokens: 0
@@ -23,7 +23,7 @@ Show each alternative to the owner as a sheet and GIF next to today's (`uv run t
 
 ## Log
 - Round 2 (r2x54): Night Slash 26 uses in 3 games, Air Slash 84 in 15.
-
+- Round 3 (r3x54): Air Slash 113 uses in 11 games, Night Slash 107 in 9. `seen` is now the games of all three rounds together.
 - Proposals on branch `t/ANI-011`, **not to be merged without the owner's yes**. Night Slash: night falls (violet
   black), three black claws with a violet edge rake one way and then the other, the foe stands as a black shadow for
   a moment, then the cuts open (white-violet flash, splats, platforms). Air Slash: the field turns deep blue, two

@@ -5,7 +5,7 @@ title: Zen Headbutt: two seconds of a purple ball sitting on the user
 status: open
 needs_owner: yes
 size: normal
-seen: 13
+seen: 19
 found_by: animation-lead
 evidence: moves_all54.md: Zen Headbutt 49 in 6 games; moves_r2x54.md: 57 in 7; sheet: uv run tests/play/anim_sheet.py "Zen Headbutt"
 tokens: 25135
@@ -22,7 +22,7 @@ B. The user streaks across with afterimages, `invert_screen_color` at contact, a
 Show each alternative to the owner as a sheet and GIF next to today's (`uv run tests/play/anim_sheet.py MOVE`, both sides). Script only (`app/data/battle_anim_scripts.s`), no new art, sounds or C code; end every blend and background as it started. Nothing is changed in the game before the owner picks.
 
 ## Log
-
+- Round 3 (r3x54): Zen Headbutt 62 uses in 6 games. `seen` is now the games of all three rounds together.
 - Proposal on branch `t/ANI-013`, **not to be merged without the owner's yes**. The field turns deep blue, two rings
   close on the user's head where a light gathers (a third of a second), the user rushes in with afterimages, white
   flash, a large splat and two, upright shock rings, the foe squeezed and thrown back.

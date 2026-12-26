@@ -5,7 +5,7 @@ title: Psychic: a 90-power move where nothing strikes the target
 status: open
 needs_owner: yes
 size: normal
-seen: 33
+seen: 46
 found_by: animation-lead
 evidence: moves_all54.md: Psychic 119 in 13 games; moves_r2x54.md: 177 in 20; sheet: uv run tests/play/anim_sheet.py "Psychic"
 tokens: 25135
@@ -23,7 +23,7 @@ C. Smallest: keep it, add a white-pink flash, a large hit splash and a 10-pixel 
 Show each alternative to the owner as a sheet and GIF next to today's (`uv run tests/play/anim_sheet.py MOVE`, both sides). Script only (`app/data/battle_anim_scripts.s`), no new art, sounds or C code; end every blend and background as it started. Nothing is changed in the game before the owner picks.
 
 ## Log
-
+- Round 3 (r3x54): Psychic 96 uses in 13 games. `seen` is now the games of all three rounds together.
 - Proposal on branch `t/ANI-013`, **not to be merged without the owner's yes**. The user sparkles, three rings close
   on the foe, which is seized, lifted and tinted violet, squeezed thin and then flat (a splat each), and thrown down
   in a white flash with rings flying out, three splats and jolting platforms. The striped background is gone.

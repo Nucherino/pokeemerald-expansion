@@ -5,7 +5,7 @@ title: Aerial Ace: the slash is a hair-thin line, then a second of nothing
 status: open
 needs_owner: yes
 size: normal
-seen: 28
+seen: 41
 found_by: animation lead
 evidence: moves_all54.md: 103 uses in 14 games; sheet: uv run tests/play/anim_sheet.py "Aerial Ace"
 tokens: 0
@@ -24,7 +24,7 @@ Show each alternative to the owner as a sheet and GIF next to today's (`uv run t
 
 ## Log
 - Round 2 (r2x54): 68 uses in 14 games.
-
+- Round 3 (r3x54): Aerial Ace 105 uses in 13 games. `seen` is now the games of all three rounds together.
 - Proposal on branch `t/ANI-011`, **not to be merged without the owner's yes**. The sky turns blue, the user dashes
   and is gone, speed lines, one great cut down and one back up through the foe, a white flash, feathers, the user back.
 - Frames: 205 before, 203 now; foe side 241 before, 239 now (about as long: the dead second is now the strike).
