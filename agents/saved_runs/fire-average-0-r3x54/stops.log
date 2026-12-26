@@ -1,0 +1,1 @@
+noway 9417 Route112 {'index': 0, 'local': 255, 'x': 22, 'y': 34, 'elevation': 3, 'facing': 4, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='26,41' target=('tile', 'Route112', (26, 41), '(26, 41)') party=[('CHARMELEON', 70), ('GROWLITHE', 68), ('DARUMAKA', 82), ('VULPIX', 64)]

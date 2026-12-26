@@ -1,0 +1,2 @@
+noway 7293 DewfordTown_Gym {'index': 0, 'local': 255, 'x': 4, 'y': 4, 'elevation': 0, 'facing': 2, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='Lavaridge Town' target=('maps', {'LavaridgeTown'}, 'Lavaridge Town') party=[('COMBUSKEN', 47), ('GROWLITHE', 55)]
+loop 8827 SlateportCity_Mart {'index': 0, 'local': 255, 'x': 3, 'y': 7, 'elevation': 0, 'facing': 2, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='CAPT. STERN' target=('person', 'SlateportCity_OceanicMuseum_2F', 0, 'CaptStern') party=[('BRAIXEN', 52), ('COMBUSKEN', 76), ('GROWLITHE', 60)]
