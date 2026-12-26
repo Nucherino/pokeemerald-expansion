@@ -19,3 +19,12 @@ Reproduce first: bust a Mimikyu's Disguise in a battle and look at the picture a
 
 
 ## Log
+- Reproduced in a wild battle with BATTLE SCENE off (the players' saves): after the bust the game holds the busted species,
+  but the picture stays disguised on both sides until the battle screen is drawn again (the party menu and back).
+- Cause: `PlayAnimation` (`app/src/battle_script_commands.c`) skips animations when BATTLE SCENE is off, and
+  `B_ANIM_FORM_CHANGE_DISGUISE`, which loads the new picture, was not among the form changes it always plays. The rim
+  hook is not involved.
+- Change: that animation is now always played (the shake and the change of picture, with their two sounds).
+- Test: "Monotype: a busted Disguise changes the picture with BATTLE SCENE off" in `tests/unit/battle/ability/disguise.c`
+  (there because it needs the battle test macros); it failed before the fix (Unmatched ANIMATION) and passes with it.
+- Looked at before and after, both sides: the busted picture is there at the next turn's menu, rim included.

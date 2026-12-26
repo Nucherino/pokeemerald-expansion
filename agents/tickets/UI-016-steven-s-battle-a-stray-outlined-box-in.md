@@ -18,3 +18,8 @@ In the two-trainer party screen (your Pokemon on the left, Steven's on the right
 Draw the empty slot like the page behind it, or like an empty card, in app/dev_scripts/monotype_party_gfx.py. Look at the screen before and after.
 
 ## Log
+- Cause: the tag screen keeps the base's layout, whose empty box draws its outline with two colours of the old art (ids 27 and
+  28 of `graphics/party_menu/bg.png`: yellow and dark olive) that the flat redraw had not replaced.
+- Change: `app/dev_scripts/monotype_party_gfx.py` gives both the pale edge of an empty card; `bg.png` rebuilt with it.
+- Looked at before and after (Steven's battle with two of the player's three, the third cleared in memory): the yellow and
+  olive box is now a pale outline like the cards' edges. No unit test: colours only.

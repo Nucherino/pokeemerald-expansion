@@ -1317,6 +1317,7 @@ TEST("Monotype: the next step names the place and the way, at the points of the 
     SetBadges(6);
     FlagSet(FLAG_RECEIVED_RED_OR_BLUE_ORB);
     EXPECT(NextStepSays(COMPOUND_STRING("MAGMA EMBLEM")));
+    EXPECT(NextStepSays(COMPOUND_STRING("stop MAXIE")));  // what to do inside (TXT-013)
 
     // The summit sets both variables: the clash is still to be ended in the city.
     SetBadges(7);

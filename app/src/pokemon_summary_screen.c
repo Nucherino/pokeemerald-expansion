@@ -571,7 +571,7 @@ static const struct WindowTemplate sSummaryTemplate[] =
         .tilemapTop = 2,
         .width = 11,
         .height = 2,
-        .paletteNum = 15,
+        .paletteNum = 7, // Monotype: the dark text colours; 15 is never loaded here and left pale words on the white card
         .baseBlock = 800,
     },
     [PSS_LABEL_WINDOW_PORTRAIT_DEX_NUMBER] = {
