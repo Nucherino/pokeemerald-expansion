@@ -1,0 +1,13 @@
+- [2:15, 2 badges, SlateportCity_OceanicMuseum_2F] Captain Stern is not in the Slateport Oceanic Museum where the quest log says; I can't find him. Where is he and where do the Devon Goods go?
+- [5:17, 4 badges, PetalburgCity_Gym] In Petalburg, the path to Norman's gym (PetalburgCity_Gym) says there is no way on foot, and the gym's accuracy-room doors show signs; I have 4 badges and the quest log says Norman's gym is next.
+- [8:04, 6 badges, SlateportCity] Captain Stern at the Slateport harbor for the sea route to Mossdeep: I cannot find him on the Slateport map or in the shipyard (only a scientist there).
+- [8:58, 7 badges, SootopolisCity] Sootopolis City gym door (31,32) says 'The door is closed' and the path is blocked; what opens it, is it after the Team Aqua seafloor cavern / Dive on Route 128?
+- [9:18, 7 badges, SootopolisCity] In Sootopolis City, Archie stands in front of the Gym door at (31,33) and only repeats 'KYOGRE! It's no good!' when talked to, so the Gym (Juan, badge 8) can't be entered.
+- [9:43, 7 badges, NewMauville_Entrance] New Mauville entrance north door is locked ("The door is locked") and Aggron, the Sky Pillar trial, is said to wait inside NewMauville_Inside; unclear how to open it.
+- [9:45, 7 badges, MauvilleCity] Wattson is not at the Mauville Gym or in Mauville City (nobody there, 'story has them elsewhere'); where is he now to get the Basement Key for New Mauville's locked north door?
+- [9:54, 7 badges, NewMauville_Entrance] New Mauville's inner door (NewMauville_Entrance, door at 4,1) says "The door is locked" and the Aggron trial sits behind it; I have 7 badges, a Volt Switch, and the Klefki trial already seems done. What unlocks it?
+- [10:28, 7 badges, SootopolisCity] Archie and Maxie stand in front of the Sootopolis Gym door at (31,33); talking to Archie only repeats 'KYOGRE... It's no good! It's not responding at all!' and nothing moves them, so the gym cannot be entered.
+- [10:41, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road is gated: state says it opens after facing 3 legendary Pokemon and beating 4 gym leaders again (0 of 3, 0 of 4). Where are the legendaries, and where are the leader rematches?
+- [10:58, 8 badges, EverGrandeCity] Victory Road is closed: it needs 3 legendary Pokemon faced (only 1 done) and 4 Gym Leader rematches. Where are the other legendary Pokemon and what is the quest order?
+- [11:34, 8 badges, Route118] On Route 118 a Doublade stood at the door (9,6) to TerraCave; I beat it but the door tile still blocks walking up from (9,7). What blocks it?
+- [12:34, 8 badges, Route121] Victory Road needs one more legendary Pokémon faced (2 of 3 done: Celesteela in Marine Cave, and an earlier one). I cannot tell from the quest log which legend is left or where it is.

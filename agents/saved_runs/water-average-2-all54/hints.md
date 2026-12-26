@@ -1,0 +1,10 @@
+- [1:35, 2 badges, SlateportCity] Captain Stern is not in Stern's Shipyard in Slateport (Dock says he went off somewhere). Where is Capt. Stern to deliver the Devon Goods?
+- [1:37, 2 badges, SlateportCity_OceanicMuseum_2F] I beat the Team Aqua grunt on Oceanic Museum 2F and the Museum 1F, but Capt. Stern is not visible anywhere in the museum or Stern's Shipyard. Where exactly is Capt. Stern?
+- [2:59, 3 badges, FallarborTown_PokemonCenter_1F] Quest log says TEAM MAGMA was seen on the roads north of Mauville City, but I'm at Fallarbor Town with 3 badges. Where should I go next: Route 112/Mt. Chimney, or Norman's gym in Petalburg?
+- [3:41, 4 badges, PetalburgCity_Gym] Petalburg Gym: from the entrance area (y~81) there is no walkable route north to Norman; the doors at y=79 and y=72 seem not reachable. How do I reach Norman?
+- [8:03, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern after diving from Route 128 there is only a submarine sprite and four rival Brendan objects at the top; no Archie or exit is visible. Where does the story go next?
+- [9:41, 8 badges, SootopolisCity_PokemonCenter_1F] Where are the three Hoenn legendary Pokémon (LEGENDS entry) that Juan says must be faced before Victory Road opens, and how do I reach them from Sootopolis City?
+- [9:46, 8 badges, SootopolisCity_PokemonCenter_1F] After 8 badges, Next says Victory Road opens only after facing 3 legendary Pokemon and beating 4 Gym Leaders again. Where are the legendaries (LEGENDS entry) and is there a better order to do this?
+- [10:12, 8 badges, MauvilleCity_PokemonCenter_1F] Legendary encounter after Archie in Marine Cave: which legend is next, and where are the other two legends (Terra Cave / Sky Pillar / Weather Institute) for Victory Road
+- [11:03, 8 badges, MauvilleCity_PokemonCenter_1F] Where is the TOTEM DEN and its mentor, who takes the Gym Leader vouch item from Wattson, so the Victory Road can open?
+- [11:58, 8 badges, VictoryRoad_B1F] VictoryRoad_B1F: a pushable boulder at (21,25) and a breakable rock at (21,26) block the only way from the room at the left to the corridor toward the Pokemon League; how is this boulder puzzle solved?

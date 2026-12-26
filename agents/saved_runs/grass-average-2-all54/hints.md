@@ -1,0 +1,8 @@
+- [2:00, 2 badges, SlateportCity] Where is Captain Stern to deliver the Devon goods parcel in Slateport? Dock says he went off somewhere; I checked the Shipyard, Dock, a scientist and a sailor.
+- [2:10, 2 badges, MauvilleCity_PokemonCenter_1F] Mentor in Mauville Pokemon Center with TM for Wattson - which one? Just confirming the mentor step.
+- [7:21, 6 badges, MtChimney] Next step says Team Magma hides on Jagged Pass below Mt Chimney, but I walked Jagged Pass and Mt Chimney's trainers and saw no Magma grunt; where exactly do they appear?
+- [9:11, 7 badges, SootopolisCity] Sootopolis City Gym door says 'The door is closed' and cannot be entered; the Next line says Team Aqua went under the sea and to dive on Route 128 to reach the Seafloor Cavern. Not sure what opens the Sootopolis gym.
+- [10:45, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road gate needs 3 legendary Pokemon faced; where are the legends (LEGENDS entry in quest log) and which legendaries can a grass monotype catch or face?
+- [11:18, 8 badges, Underwater_Route126] Weather scientist on Route 119 says rain over Route 127; surf there and dive at the dark water to find legendary 2 and 3 (storm cave). Where is the dark water dive spot and the legendary?
+- [11:45, 8 badges, MauvilleCity] Victory Road gate needs 3 legendary Pokemon faced; after Virizion and the Marine Cave legend, where is the third legendary for this run, and does Zarude at Sky Pillar count?
+- [12:24, 8 badges, MauvilleCity_PokemonCenter_1F] After beating a gym leader in Monotype, the gym leader says to take the vouch to the mentor at the TOTEM DEN; I cannot find a Totem Den on the map list. Where is it?

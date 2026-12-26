@@ -1,0 +1,7 @@
+- [0:05, 0 badges, Route103] Next says meet PROF. BIRCH's child on Route 103 north of Oldale, but I walked Route 103 and found only a boy saying his Pokemon is tired; no rival appears.
+- [1:53, 2 badges, SlateportCity_SternsShipyard_2F] Captain Stern went off somewhere after Dock asked to deliver Devon Goods; I can't find him in Stern's Shipyard 1F/2F in Slateport.
+- [6:22, 6 badges, LavaridgeTown_PokemonCenter_1F] Quest says Team Magma hides on Jagged Pass below Mt. Chimney, but sweeping Jagged Pass found no Magma grunts; I'm not sure where the Magma/Aqua step leads to unblock the sea to Mossdeep.
+- [6:35, 6 badges, MtChimney] Next says Team Magma hides on Jagged Pass below Mt. Chimney, and the sea to Mossdeep is blocked; I walked Jagged Pass and saw no grunts. Where do I find Team Magma and what unblocks the sea?
+- [7:55, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern (reached by diving on Route 128) the only space is a small dead-end pool; four overlapping 'brendan' sprites form the SUBMARINE EXPLORER 1 object across the north, blocking the way, and interacting only shows its hull text. Where is Archie / how do I go on?
+- [9:19, 8 badges, SootopolisCity_Gym_1F] Victory Road gate needs 3 legendary Pokémon faced and 4 Gym Leader rematches; where are the legendaries and what is the quickest order to do this?
+- [9:49, 8 badges, Route119] Victory Road is gated on facing 3 legendary Pokémon and beating 4 gym leaders again; state says 2 of 3 legends faced but does not say which legends remain or where they are.

@@ -9,3 +9,15 @@ Things players and inspectors keep reporting that are the base game's own. Do no
 - The credits ending at the title screen; the save loads after them.
 - The dark Surf mount.
 - All outdoor pictures at night in the two pilot runs (they began before runs got their own hour of the day).
+
+Checked in the round of 54 games (Dec 26):
+
+- "The Stone Badge is missing" / "the Heat Badge is not counted": the count rises after the Leader's text box; the Badges were there.
+- Genesect or Lugia at the top of Sky Pillar that cannot be talked to and vanishes: part of the scene, which goes on in Sootopolis.
+- Ground moves missing Magnezone (Magnet Rise) or Eelektross (Levitate); Kecleon changing type (Color Change).
+- Brawly's Meditite and then a Hawlucha: both are on his team. A TM that stays in the bag: TMs can be used again.
+- A Pokédex page that names Galar; Lt. Surge as a mentor: mentors come from other regions by design.
+- Grunts blocking a road, Sootopolis's closed Gym door, Capt. Stern not giving the next step: the story's gates; the quest log says what opens them.
+- The play time going back by two minutes after the credits: the save is the one taken in the Hall of Fame.
+- "A Ball was thrown after the wild Pokémon had fainted": no Ball was thrown; the tool told a line of the bag's text (fixed, `TLS-030`).
+- "The save file is corrupted" after the Hall of Fame in one game: the players' harness loaded a snapshot taken in the middle of a save (fixed, `BUG-009`); not the game.
