@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 12:22
+# Agent reports, Dec 26 12:37
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -15,12 +15,13 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:30 SealedChamber_InnerRoom**: Sealed Chamber inner room: interacting with the back wall (after Dig into it) shows garbled, unreadable text ("ÊÉëàì ÂçÛÌà +ÀÉßçëÎわ ..."), then 'It sounded as if a door opened somewhere far away.' The text should be readable English.
 - **9:37 IslandCave**: IslandCave (Route 105 sealed inner wall, tile 8,20 area): interacting with the shut inner wall shows garbled text (random symbols like "àìÀご ÂßçàÌ ìç ìÒÌ") instead of a readable message.
 
-## Issues (9)
+## Issues (10)
 
 ### ice-average-0-r3x54 (8 badges, playing)
 - **1:26 DewfordTown_Gym**: Mr. Briney in his Route 104 house walks about constantly, so go("MR. BRINEY") and interact kept missing him and the player wandered around the room for several calls; the name lookup does not find him and only the kind "expert" worked. Making him stand still while talking, or letting go() find him by name, would save a lot of steps.
 - **4:03 LavaridgeTown_PokemonCenter_1F**: Wild Delibird (Ice/Flying, a Pokémon of my type) on Route 112 was knocked out by my Snorunt's Water Pulse before I could catch it, so the chance was lost. The Great Ball attempt was made while Glaceon was at 16 HP, and the auto-catch stopped there. A way to weaken it safely or a clearer prompt to catch first would help.
 - **9:29 CaveOfOrigin_B1F**: Wild Articuno in Cave of Origin B1F: catch(pokemon="ARTICUNO") only walked me beside it ("facing them, interact to talk") and threw no Balls; interact then started the battle and my attacks KO'd it before I could throw one. A legendary catch should throw Balls from the start, or the message should say to use battle(action="ball").
+- **10:41 RustboroCity_PokemonCenter_1F**: Brawly rematch (Dewford): Fighting-type foes OHKO our full-HP ice team in one Close Combat each (Beartic 223, Cryogonal 186, Glaceon 174 all killed in a single hit; Medicham's CC took Frosmoth from 107 to 0). Ice is weak to Fighting, so an all-Ice monotype team has no resist and no SE answer to Fighting; Brawly's team (Medicham, Machamp, Mienshao, Hitmonlee, Hitmontop, Hariyama L56-58) swept us. Feels unwinnable without big level or many Revives; consider softer damage or a Fighting-resist option for Ice-monotype players.
 
 ### ice-average-1-r3x54 (8 badges, playing)
 - **1:01 RustboroCity_PokemonCenter_1F**: Caught a wild Drowzee with a Poke Ball and it was sent straight to the PC because it is not Ice type. A ball is spent on a Pokémon that can never join the team; it would help if the game said before the throw that a non-Ice catch goes to the PC, or the ball was not wasted.
@@ -86,12 +87,13 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:16 FortreeCity_Gym**: The Fortree Gym battle has no clear visual of which team member is which in double battles: the status line 'asleep' and HP are shown only in text lists. Suggest a clearer party or battle status summary between turns.
 - **8:19 SootopolisCity_Gym_1F**: The battle report after a gym win lists the whole foe team but not the fainted state clearly; it would help to show remaining HP of your party at the end of a fight so the player knows who needs healing before the next trial.
 
-## Lost, and asked for help (11)
+## Lost, and asked for help (13)
 
 ### ice-average-0-r3x54 (8 badges, playing)
 - **3:55 LavaridgeTown_PokemonCenter_1F**: Flannery's Torkoal (Fire, Solar Beam/Lava Plume in sun) one-shots every ice Pokemon in Lavaridge gym; which ice-type (or Ice/Ground, Ice/Water) can I catch or teach a Rock/Ground/Water move to beat her?
 - **8:15 Underwater_SeafloorCavern**: After diving at Route 128 into Underwater_SeafloorCavern, the stolen submarine hull blocks the only way north and the room has just one door back; how do I surface inside the Seafloor Cavern?
 - **9:27 EverGrandeCity_PokemonCenter_1F**: Where is the legendary Pokémon sleeping in the Cave of Origin in Sootopolis City? The B1F I reached has only a Wailmer and Wallace is not there, and the quest log says one legend rests there.
+- **9:47 Route134**: Route 134 dive spot: where exactly do I DIVE to open the sealed ruins (Regi key under the sea)?
 
 ### ice-average-1-r3x54 (8 badges, playing)
 - **0:53 RustboroCity_PokemonCenter_1F**: Monotype ICE run: my only Ice/Ground Swinub lost to May's Pawniard (Steel, Metal Claw). Where can I catch Ice-type Pokémon early in this hack (Snorunt, Spheal, Snover, Swinub, etc.) before Dewford?
@@ -99,6 +101,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:25 Underwater_Route126**: After Groudon/Kyogre weather, where is the Cave of Origin / Wallace reached: the state says dive on Route 126 into Sootopolis, but the Sootopolis underwater area has no visible way to the cave.
 - **9:58 Underwater_Route126**: After Sootopolis is in danger (Kyogre/Groudon weather), where do I find Wallace at the Cave of Origin? The route to Cave of Origin is not on the map from Sootopolis.
 - **10:26 SkyPillar_Top**: At the Sky Pillar top (SkyPillar_Top) after Wallace says Kyurem is farther up; I can't find the next event or the way further up after the Sky Pillar climb.
+- **11:06 CaveOfOrigin_1F**: Which of the six legendary Pokémon are reachable now and where exactly is the legend in the Cave of Origin (only B1F and 1F visible)? Also is Sky Pillar (Route 131) the way to Rayquaza or Kyurem, and what does the Sealed Chamber back wall need?
 
 ### ice-average-2-r3x54 (8 badges, playing)
 - **5:47 MtChimney**: Where is the Magma Hideout entrance after the cable car: Jagged Pass shows no door to it, and Maxie is not reachable by foot from there.

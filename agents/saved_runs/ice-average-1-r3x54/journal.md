@@ -88,3 +88,7 @@
 - [10:39, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [10:39, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: BEARTIC:55 BEARTIC:58 CRABOMINABLE:54 ABOMASNOW:52 CRYOGONAL:53 PILOSWINE:58.
 - [10:40, 8 badges, SootopolisCity_PokemonCenter_1F] [10:40, 8 badges (Rain from Juan), Sootopolis PokeCenter] Juan beaten. Next: 3 legendaries (Kyurem clue at Sky Pillar / Cave of Origin per Wallace; check quest log LEGENDS via START>QUESTS), then rematch 4 gym leaders, then Victory Road. Party: Beartic L55, Beartic L58, Crabominable L54, Abomasnow L52 (Abomasite), Cryogonal L53, Piloswine L58. Glaceon, Arctozolt, Aurorus, Cloyster, Dewgong in PC.
+- [10:46, 8 badges, Route127] (auto) Caught: LAPRAS:55. Party: BEARTIC:57 BEARTIC:59 CRABOMINABLE:55 ABOMASNOW:53 CRYOGONAL:55 PILOSWINE:59.
+- [10:47, 8 badges, Route127] [10:50, 8 badges, Route127] Caught LAPRAS:55 (in PC, party full). Party: Beartic L57, Beartic L59, Crabominable L55, Abomasnow L53 (Abomasite), Cryogonal L55, Piloswine L59 (was at 0 HP, healing next). Next: find the 3 legendaries (quest log LEGENDS), rematch 4 gym leaders, Victory Road.
+- [10:50, 8 badges, Route130] (auto) Caught: CLOYSTER:55. Party: BEARTIC:58 BEARTIC:59 CRABOMINABLE:55 ABOMASNOW:54 CRYOGONAL:55 PILOSWINE:59.
+- [11:07, 8 badges, CaveOfOrigin_B1F] [10:55, 8 badges] Articuno (Cave of Origin B1F) beaten, legends 1 of 3 (fainted, not caught). Next: Weather Institute Route 119 (WeatherScientist 2F) for storm -> Terra/Marine cave legends, then rematch 4 gym leaders.

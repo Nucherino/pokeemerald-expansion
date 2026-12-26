@@ -3,3 +3,4 @@
 - [9:25, 7 badges, Underwater_Route126] After Groudon/Kyogre weather, where is the Cave of Origin / Wallace reached: the state says dive on Route 126 into Sootopolis, but the Sootopolis underwater area has no visible way to the cave.
 - [9:58, 7 badges, Underwater_Route126] After Sootopolis is in danger (Kyogre/Groudon weather), where do I find Wallace at the Cave of Origin? The route to Cave of Origin is not on the map from Sootopolis.
 - [10:26, 7 badges, SkyPillar_Top] At the Sky Pillar top (SkyPillar_Top) after Wallace says Kyurem is farther up; I can't find the next event or the way further up after the Sky Pillar climb.
+- [11:06, 8 badges, CaveOfOrigin_1F] Which of the six legendary Pokémon are reachable now and where exactly is the legend in the Cave of Origin (only B1F and 1F visible)? Also is Sky Pillar (Route 131) the way to Rayquaza or Kyurem, and what does the Sealed Chamber back wall need?
