@@ -7,3 +7,4 @@
 - [9:45, 7 badges, MauvilleCity] Wattson is not at the Mauville Gym or in Mauville City (nobody there, 'story has them elsewhere'); where is he now to get the Basement Key for New Mauville's locked north door?
 - [9:54, 7 badges, NewMauville_Entrance] New Mauville's inner door (NewMauville_Entrance, door at 4,1) says "The door is locked" and the Aggron trial sits behind it; I have 7 badges, a Volt Switch, and the Klefki trial already seems done. What unlocks it?
 - [10:28, 7 badges, SootopolisCity] Archie and Maxie stand in front of the Sootopolis Gym door at (31,33); talking to Archie only repeats 'KYOGRE... It's no good! It's not responding at all!' and nothing moves them, so the gym cannot be entered.
+- [10:41, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road is gated: state says it opens after facing 3 legendary Pokemon and beating 4 gym leaders again (0 of 3, 0 of 4). Where are the legendaries, and where are the leader rematches?

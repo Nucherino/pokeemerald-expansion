@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 01:25
+# Agent reports, Dec 26 01:26
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -66,7 +66,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **2:00 DewfordTown_Gym**: Battle move menu: the move list shows PP and type only in small text, and the type-effectiveness of each move against the foe is not shown, so it is easy to pick a stat move like Hone Claws in a fight. A short effectiveness hint next to each move would help.
 - **8:38 MossdeepCity_Gym**: Battle switch/choice menus in double battles are confusing: after choosing 'switch 3' the game asked what the active Pokémon would do instead of sending the new one in, and 'switch KINGAMBIT' errored saying it was already coming in. A clearer prompt would name the slot and the incoming Pokémon, and a summary of which switch is queued would help. I did not open the summary pages in this session.
 
-## Lost, and asked for help (23)
+## Lost, and asked for help (24)
 
 ### steel-average-0-all54 (7 badges, playing)
 - **0:53 Route104_MrBrineysHouse**: Devon's goods are returned; the quest says to deliver the letter to a sailor who goes to Dewford, but Mr. Briney's boat / sailor isn't visible at Route104_MrBrineysHouse. Where is the boat to Dewford?
@@ -84,6 +84,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:26 NewMauville_Entrance**: New Mauville entrance door is locked ("The door is locked.") from Route 110 side, and the Aggron trial is inside; not sure how to open it.
 - **9:30 MauvilleCity_Gym**: Wattson is not in Mauville Gym (his spot is empty) and the New Mauville door is locked; where does Wattson stand to give the Basement Key?
 - **9:46 NewMauville_Entrance**: New Mauville entrance door is locked ("The door is locked") and the Aggron trial inside is unreachable from Mauville or Entrance; I have 7 badges and need the Aggron trial for the Sky Pillar.
+- **10:24 SkyPillar_Top**: On the top floor of Sky Pillar, a wall maze; the way north is closed after a Dialga scene ('The awakened DIALGA set off'). Where do I go next?
 
 ### steel-average-2-all54 (8 badges, playing)
 - **2:15 SlateportCity_OceanicMuseum_2F**: Captain Stern is not in the Slateport Oceanic Museum where the quest log says; I can't find him. Where is he and where do the Devon Goods go?
