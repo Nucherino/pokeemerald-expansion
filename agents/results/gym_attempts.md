@@ -19,11 +19,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON rematch | 2 | 2 | 1.0 | 6.5 | 0.0 |
 | NORMAN rematch | 1 | 1 | 1.0 | 10.0 | 1.0 |
 | WINONA rematch | 2 | 1 | 2.5 | 7.5 | 2.5 |
-| SIDNEY | 1 | 1 | 2.0 | 5.0 | 7.0 |
-| PHOEBE | 1 | 0 | 2.0 | 5.0 | 0.0 |
-| GLACIA | 1 | 1 | 1.0 | 3.0 | 0.0 |
-| DRAKE | 1 | 1 | 1.0 | 8.0 | 0.0 |
-| WALLACE | 1 | 1 | 1.0 | 3.0 | 0.0 |
+| SIDNEY | 2 | 1 | 2.0 | 4.5 | 15.5 |
+| PHOEBE | 2 | 1 | 1.5 | 4.5 | 0.0 |
+| GLACIA | 2 | 2 | 1.0 | 2.5 | 0.0 |
+| DRAKE | 2 | 2 | 1.0 | 7.0 | 0.0 |
+| WALLACE | 2 | 2 | 1.0 | 2.0 | 0.0 |
 | ROXANNE rematch | 1 | 1 | 1.0 | 4.0 | 0.0 |
 
 ## electric-average-0-r3x54
@@ -142,6 +142,24 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY rematch, try 1: won** (+5 above; before: 0 wild, 0 trainers, 1 min)
   - LUXRAY:61 GALVANTULA:62 RAIKOU:53 MANECTRIC:58 ZEBSTRIKA:63 MORPEKO_FULL_BELLY:59
   - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **SIDNEY, try 1: lost** (+4 above; before: 23 wild, 25 trainers, 111 min)
+  - LUXRAY:70 GALVANTULA:72 RAIKOU:60 ZEBSTRIKA:71 MANECTRIC:66 RAGING_BOLT:59
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **SIDNEY, try 2: won** (+4 above; before: 1 wild, 0 trainers, 4 min)
+  - GALVANTULA:72 LUXRAY:71 RAIKOU:61 ZEBSTRIKA:72 MANECTRIC:66 RAGING_BOLT:60
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 3 min)
+  - GALVANTULA:73 LUXRAY:71 RAIKOU:62 ZEBSTRIKA:73 MANECTRIC:67 RAGING_BOLT:61
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - GALVANTULA:73 LUXRAY:71 RAIKOU:62 ZEBSTRIKA:73 MANECTRIC:67 RAGING_BOLT:61
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - GALVANTULA:73 LUXRAY:72 RAIKOU:62 ZEBSTRIKA:73 MANECTRIC:67 RAGING_BOLT:61
+  - against DRAMPA:60 APPLETUN:60 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67
+- **WALLACE, try 1: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - GALVANTULA:74 LUXRAY:73 RAIKOU:63 ZEBSTRIKA:74 MANECTRIC:68 RAGING_BOLT:62
+  - against WAILORD:67 TENTACRUEL:67 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73
 
 ## electric-average-2-r3x54
 
