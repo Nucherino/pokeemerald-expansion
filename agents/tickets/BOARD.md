@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Open (40)
+## Open (42)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -32,19 +32,21 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-021](ANI-021-acrobatics-hair-thin-scratch-lines-for-o.md) | animation | Acrobatics: hair-thin scratch lines for over a second | 14 | normal | **yes** |
 | [ANI-020](ANI-020-power-gem-the-gems-never-visibly-hit-and.md) | animation | Power Gem: the gems never visibly hit, and the target does not react | 13 | normal | **yes** |
 | [ANI-023](ANI-023-zen-headbutt-two-seconds-of-a-purple-bal.md) | animation | Zen Headbutt: two seconds of a purple ball sitting on the user | 13 | normal | **yes** |
+| [SPR-010](SPR-010-alternatives-for-the-looks-of-golem-grav.md) | sprites | Alternatives for the looks of Golem, Graveler, Noibat, Shuppet | 12 | normal | **yes** |
 | [TLS-062](TLS-062-small-faults-of-the-players-tools-from-r.md) | tools | Small faults of the players' tools from round 2: catch with no name takes any type, braille signs print as garbage, dropped or doubled battle lines | 12 | normal |  |
 | [UI-019](UI-019-pokedex-list-mostly-rows-the-type-s-own.md) | ui | Pokedex list: mostly '----------' rows, the type's own kinds are hard to find | 12 | normal | **yes** |
 | [UI-021](UI-021-town-map-nothing-shows-where-to-go-next.md) | ui | Town map: nothing shows where to go next, and your own spot is easy to miss | 12 | normal | **yes** |
 | [UI-022](UI-022-trainer-card-empty-badge-slots-look-like.md) | ui | Trainer Card: empty badge slots look like stray numbers, progress is not stated | 11 | normal | **yes** |
 | [UI-023](UI-023-quest-log-the-header-reads-done-0-after.md) | ui | Quest log: the header reads 'Done 0' after Badges and the Hall of Fame | 11 | small | **yes** |
+| [SPR-011](SPR-011-alternatives-for-the-looks-of-duskull-cu.md) | sprites | Alternatives for the looks of Duskull, Cubchoo, Swellow, Perrserker | 9 | normal | **yes** |
 | [UI-024](UI-024-town-map-no-key-to-its-marks-and-only-th.md) | ui | Town map: no key to its marks, and only the place under the cursor is named | 8 | normal | **yes** |
 | [UI-010](UI-010-grey-out-fly-and-flash-in-the-party-menu.md) | ui | Grey out Fly and Flash in the party menu where they can't be used | 5 | small | **yes** |
-| [SPR-004](SPR-004-alternatives-for-the-looks-of-dugtrio-be.md) | sprites | Alternatives for the looks of Dugtrio, Beartic, Dusclops, Mightyena | 2 | normal | **yes** |
-| [SPR-005](SPR-005-alternatives-for-the-looks-of-abomasnow.md) | sprites | Alternatives for the looks of Abomasnow, Cyclizar, Goodra, Granbull | 2 | normal | **yes** |
-| [SPR-006](SPR-006-alternatives-for-the-looks-of-roggenrola.md) | sprites | Alternatives for the looks of Roggenrola, Arbok, Poliwhirl, Dubwool | 2 | normal | **yes** |
-| [SPR-007](SPR-007-alternatives-for-the-looks-of-noctowl-az.md) | sprites | Alternatives for the looks of Noctowl, Azumarill, Banette, Emolga | 2 | normal | **yes** |
-| [SPR-008](SPR-008-alternatives-for-the-looks-of-nidorina-l.md) | sprites | Alternatives for the looks of Nidorina, Liepard, Grumpig, Machamp | 2 | normal | **yes** |
-| [SPR-009](SPR-009-alternatives-for-the-looks-of-golduck-sn.md) | sprites | Alternatives for the looks of Golduck, Snover, Coalossal, Avalugg | 2 | normal | **yes** |
+| [SPR-004](SPR-004-alternatives-for-the-looks-of-dugtrio-be.md) | sprites | Alternatives for the looks of Dugtrio, Beartic, Dusclops, Mightyena | 3 | normal | **yes** |
+| [SPR-005](SPR-005-alternatives-for-the-looks-of-abomasnow.md) | sprites | Alternatives for the looks of Abomasnow, Cyclizar, Goodra, Granbull | 3 | normal | **yes** |
+| [SPR-006](SPR-006-alternatives-for-the-looks-of-roggenrola.md) | sprites | Alternatives for the looks of Roggenrola, Arbok, Poliwhirl, Dubwool | 3 | normal | **yes** |
+| [SPR-007](SPR-007-alternatives-for-the-looks-of-noctowl-az.md) | sprites | Alternatives for the looks of Noctowl, Azumarill, Banette, Emolga | 3 | normal | **yes** |
+| [SPR-008](SPR-008-alternatives-for-the-looks-of-nidorina-l.md) | sprites | Alternatives for the looks of Nidorina, Liepard, Grumpig, Machamp | 3 | normal | **yes** |
+| [SPR-009](SPR-009-alternatives-for-the-looks-of-golduck-sn.md) | sprites | Alternatives for the looks of Golduck, Snover, Coalossal, Avalugg | 3 | normal | **yes** |
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
 
 ## Done (121)
