@@ -95,3 +95,40 @@
 - [11:27, 8 badges, LavaridgeTown_Gym_1F] [11:27, 8 badges, LavaridgeTown_Gym] Gym rematches done: Wattson, Flannery won (vouched 4 of 4 with Norman, Roxanne earlier). Victory Road open. Next: heal, stock REVIVES at League hall, then Victory Road -> Ever Grande -> Elite Four. Party: Garchomp L64, Hippowdon 63, Gastrodon 63, Steelix 62, Sandslash 67, Mudsdale 58.
 - [11:35, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
 - [12:00, 8 badges, VictoryRoad_B1F] (auto) Caught: STUNFISK:61. Party: GARCHOMP:67 HIPPOWDON:67 MUDSDALE:62 STEELIX:65 GASTRODON_WEST:66 SANDSLASH:70.
+- [12:06, 8 badges, EverGrandeCity_PokemonLeague_1F] Run ground-average-1-r2x54 taken over at Pokemon League hall (8 badges). Party: Garchomp L68, Hippowdon L67, Mudsdale L63, Steelix L66, Gastrodon L66, Sandslash L71. 8 Revives in bag. Next: Elite Four.
+- [12:06, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GARCHOMP:68 HIPPOWDON:67 MUDSDALE:63 STEELIX:66 GASTRODON_WEST:66 SANDSLASH:71. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:10, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:10, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GARCHOMP:68 HIPPOWDON:67 MUDSDALE:63 STEELIX:66 GASTRODON_WEST:67 SANDSLASH:71. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:14, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:15, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GARCHOMP:68 HIPPOWDON:68 MUDSDALE:64 STEELIX:67 GASTRODON_WEST:67 SANDSLASH:72. Theirs: BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69.
+- [12:19, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:20, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GARCHOMP:68 HIPPOWDON:68 MUDSDALE:64 STEELIX:67 GASTRODON_WEST:67 SANDSLASH:73. Theirs: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70.
+- [12:25, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70. Party: GARCHOMP:68 HIPPOWDON:69 MUDSDALE:65 STEELIX:67 GASTRODON_WEST:68 SANDSLASH:73.
+- [12:26, 8 badges, EverGrandeCity_PokemonLeague_1F] Lost to DRAKE (Shelgon, Altaria, Flygon, Druddigon, Dragonite, Salamence). Flying types immune to Ground moves. Taught Steelix ROCK TOMB (TM06 used). TM92 Brave Bird not compatible with Garchomp. Retrying the Elite Four from Sidney.
+- [12:26, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GARCHOMP:68 HIPPOWDON:69 MUDSDALE:65 STEELIX:67 GASTRODON_WEST:68 SANDSLASH:73. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:30, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:30, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GARCHOMP:69 HIPPOWDON:69 MUDSDALE:65 STEELIX:67 GASTRODON_WEST:68 SANDSLASH:73. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:35, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:35, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GARCHOMP:69 HIPPOWDON:70 MUDSDALE:66 STEELIX:68 GASTRODON_WEST:69 SANDSLASH:73. Theirs: BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69.
+- [12:40, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69. Party: GARCHOMP:69 HIPPOWDON:70 MUDSDALE:66 STEELIX:68 GASTRODON_WEST:69 SANDSLASH:74.
+- [12:40, 8 badges, EverGrandeCity_PokemonLeague_1F] Lost to GLACIA (auto led with Garchomp; ice does 4x to Dragon/Ground). Retry: lead Gastrodon (Ground/Water, ice is 1x on it), use EARTHQUAKE (2x on ice team) manually vs Glacia. Ground users take 2x from ice, Steelix 1x.
+- [12:40, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GASTRODON_WEST:69 HIPPOWDON:70 MUDSDALE:66 STEELIX:68 GARCHOMP:69 SANDSLASH:74. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:43, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:43, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GASTRODON_WEST:69 HIPPOWDON:71 MUDSDALE:67 STEELIX:69 GARCHOMP:69 SANDSLASH:74. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:49, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:49, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: GASTRODON_WEST:69 HIPPOWDON:71 MUDSDALE:67 STEELIX:69 GARCHOMP:70 SANDSLASH:74. Theirs: BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69.
+- [12:51, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: GASTRODON_WEST:69 HIPPOWDON:71 MUDSDALE:67 STEELIX:69 GARCHOMP:70 SANDSLASH:74. Theirs: BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69.
+- [12:53, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69. Party: GASTRODON_WEST:69 HIPPOWDON:72 MUDSDALE:67 STEELIX:69 GARCHOMP:70 SANDSLASH:75.
+- [12:54, 8 badges, EverGrandeCity_PokemonLeague_1F] [12:55] Lost to GLACIA again (2nd try). Cause: ice 2x/4x on Ground team, Mega Glalie (Ice/Rock) one-shotted Mudsdale and Garchomp, and Glalie's spikes killed Sandslash and Hippowdon on switch-in. Retry plan: lead Steelix (Steel/Ground, ice is 1x) and Gastrodon (Water/Ground, ice 1x), use EARTHQUAKE on Ice/Rock/Steel foes, switch Mudsdale/Garchomp/Hippowdon out early vs ice.
+- [12:54, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: STEELIX:69 HIPPOWDON:72 MUDSDALE:67 GASTRODON_WEST:69 GARCHOMP:70 SANDSLASH:75. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:57, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:58, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: STEELIX:69 HIPPOWDON:72 MUDSDALE:68 GASTRODON_WEST:70 GARCHOMP:71 SANDSLASH:75. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [13:03, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:03, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 3. Party: STEELIX:69 HIPPOWDON:73 MUDSDALE:69 GASTRODON_WEST:70 GARCHOMP:71 SANDSLASH:75. Theirs: BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69.
+- [13:05, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 3. Party: STEELIX:69 HIPPOWDON:73 MUDSDALE:69 GASTRODON_WEST:70 GARCHOMP:71 SANDSLASH:76. Theirs: BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69.
+- [13:06, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:07, 8 badges, EverGrandeCity_GlaciasRoom] [13:10, 8 badges, EverGrandeCity_GlaciasRoom] Beat GLACIA (try 3). Lead Sandslash swept Lapras, Cloyster, Glalie (EQ), then Mega Glalie's Body Slam was 'super effective' and KO'd Sandslash; Garchomp finished. Next: Drake, then Wallace/champion.
+- [13:07, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: STEELIX:69 HIPPOWDON:73 MUDSDALE:69 GASTRODON_WEST:70 GARCHOMP:71 SANDSLASH:76. Theirs: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70.
+- [13:12, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:12, 8 badges, EverGrandeCity_DrakesRoom] [13:12] Beat DRAKE (auto, 24 turns). Elite Four all beaten. Next: the CHAMPION (Wallace). Heal before walking in.
+- [13:12, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: STEELIX:70 HIPPOWDON:73 MUDSDALE:69 GASTRODON_WEST:70 GARCHOMP:72 SANDSLASH:76. Theirs: GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.

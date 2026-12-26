@@ -125,3 +125,6 @@
 - [12:31, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
 - [12:31, 8 badges, EverGrandeCity_DrakesRoom] [12:40] Beat DRAKE (auto). All 4 Elite Four beaten. Next: CHAMPION. Team fully healed before entering.
 - [12:31, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GOLEM:73 WORMADAM_SANDY:72 SANDSLASH:74 KROOKODILE:74 MUDSDALE:75 GROUDON:65. Theirs: GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [12:33, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GOLEM:74 WORMADAM_SANDY:72 SANDSLASH:74 KROOKODILE:74 MUDSDALE:75 GROUDON:65. Theirs: GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [12:36, 8 badges, EverGrandeCity_HallOfFame] [12:38] Became CHAMPION: beat WALLACE (Ludicolo, Milotic, Relicanth, Seaking, Gyarados; Groudon's Drought and EQ did the work, Golem EQ finished). Hall of Fame entered, credits rolling. Run goal reached.
+- [12:37, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER at 12:38. Champion WALLACE beaten; Hall of Fame entered and credits seen. Final team: Golem, Wormadam-Sandy, Sandslash, Krookodile, Mudsdale, Groudon.

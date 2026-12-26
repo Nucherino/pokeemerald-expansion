@@ -19,11 +19,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY rematch | 3 | 3 | 1.0 | 7.0 | 0.0 |
 | ROXANNE rematch | 3 | 3 | 1.0 | 7.0 | 0.0 |
 | BRAWLY rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
-| SIDNEY | 3 | 3 | 3.0 | 4.0 | 4.3 |
-| PHOEBE | 3 | 2 | 2.7 | 3.0 | 0.0 |
-| GLACIA | 3 | 2 | 1.5 | 3.5 | 0.0 |
-| DRAKE | 3 | 2 | 1.0 | 3.5 | 0.0 |
-| WALLACE | 2 | 2 | 1.0 | 3.5 | 0.0 |
+| SIDNEY | 3 | 3 | 3.3 | 4.3 | 4.3 |
+| PHOEBE | 3 | 2 | 3.3 | 3.7 | 0.0 |
+| GLACIA | 3 | 2 | 2.3 | 4.7 | 0.0 |
+| DRAKE | 3 | 2 | 1.3 | 4.3 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 4.3 | 0.0 |
 | NORMAN rematch | 1 | 1 | 1.0 | 6.0 | 6.0 |
 | TATE_AND_LIZA rematch | 1 | 0 | 2.0 | 5.0 | 10.0 |
 
@@ -173,6 +173,27 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **SIDNEY, try 3: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
   - GASTRODON_WEST:69 HIPPOWDON:70 MUDSDALE:66 STEELIX:68 GARCHOMP:69 SANDSLASH:74
   - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 3: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - GASTRODON_WEST:69 HIPPOWDON:71 MUDSDALE:67 STEELIX:69 GARCHOMP:69 SANDSLASH:74
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 3: lost** (+5 above; before: 0 wild, 0 trainers, 1 min)
+  - GASTRODON_WEST:69 HIPPOWDON:71 MUDSDALE:67 STEELIX:69 GARCHOMP:70 SANDSLASH:74
+  - against BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69
+- **SIDNEY, try 4: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - STEELIX:69 HIPPOWDON:72 MUDSDALE:67 GASTRODON_WEST:69 GARCHOMP:70 SANDSLASH:75
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 4: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - STEELIX:69 HIPPOWDON:72 MUDSDALE:68 GASTRODON_WEST:70 GARCHOMP:71 SANDSLASH:75
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 4: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - STEELIX:69 HIPPOWDON:73 MUDSDALE:69 GASTRODON_WEST:70 GARCHOMP:71 SANDSLASH:76
+  - against BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69
+- **DRAKE, try 2: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - STEELIX:69 HIPPOWDON:73 MUDSDALE:69 GASTRODON_WEST:70 GARCHOMP:71 SANDSLASH:76
+  - against SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70
+- **WALLACE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - STEELIX:70 HIPPOWDON:73 MUDSDALE:69 GASTRODON_WEST:70 GARCHOMP:72 SANDSLASH:76
+  - against GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70
 
 ## ground-average-2-r2x54
 
