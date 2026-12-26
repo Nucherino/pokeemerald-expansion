@@ -2,7 +2,7 @@
 # requires-python = ">=3.10"
 # dependencies = ["mcp>=2.3,<3", "pillow"]
 # ///
-"""Monotype: draws the options for nine screen tickets (UI-009, UI-010, UI-018 to UI-024) for the owner to pick from.
+"""Monotype: draws the options for eleven screen tickets (UI-009, UI-010, UI-018 to UI-026) for the owner to pick from.
 Nothing in the game changes: each sheet is a real picture of the screen with the change painted on it, in the game's own
 fonts.
 
@@ -12,7 +12,11 @@ fonts.
 The base pictures come from the save of water-average-0-all54 (saved_runs/). --app is the folder with the built
 pokeemerald.gba (default: app/). The save has 8 Badges; the pictures that need an earlier player have Badges and flags
 cleared in memory: 2 Badges for the Trainer Card (UI-009, UI-018 to UI-022 speak of such a player), 5 for UI-010, UI-023
-and UI-024."""
+and UI-024.
+
+UI-025 (the Mega trigger) and UI-026 (the Pokédex's "Weak to" line) come from the save of grass-average-0-r3x54: its
+VENUSAUR holds VENUSAURITE, and EXEGGUTOR (seven weaknesses) is marked as caught in memory for the Pokédex page.
+--capture takes only the base pictures that the --only tickets need."""
 import argparse
 import re
 import struct
@@ -24,20 +28,63 @@ from PIL import Image, ImageDraw, ImageFont
 APP = Path(__file__).resolve().parents[1]
 REPO = APP.parent
 RUN = "water-average-0-all54"
+GRASS_RUN = "grass-average-0-r3x54"  # UI-025 and UI-026
 
 
 # ---------------------------------------------------------------------------
 # Base pictures
 # ---------------------------------------------------------------------------
 
-def capture(shots: Path, app: Path) -> None:
+def capture(shots: Path, app: Path, tickets: list[str]) -> None:
     sys.path[:0] = [str(REPO / "agents" / "mcp"), str(REPO / "tests" / "play")]
     import mcp_server as gba
     gba.APP = app
     import screens
-    from play.common import MOVE_NAMES
 
     shots.mkdir(parents=True, exist_ok=True)
+    if "UI-025" in tickets:
+        capture_mega(screens, shots)
+    if "UI-026" in tickets:
+        capture_dex_info(screens, gba, shots)
+    if set(tickets) - {"UI-025", "UI-026"}:
+        capture_water(screens, gba, shots)
+
+
+def capture_mega(screens, shots: Path) -> None:
+    """The move menu of a Pokémon holding its Mega Stone, before and after START, in a wild battle."""
+    game = screens.Screens(REPO / "agents" / "saved_runs" / GRASS_RUN / "game.sav", shots, 2)
+    game.warp("ROUTE101", (3, 4))
+    party = game.emu.symbols["gParties"]
+    lead = game.emu.read(party, screens.gba.POKEMON_SIZE)
+    game.edit_mon(0, move="SWEET_SCENT")
+    game.menu("POKéMON"); game.press("A", release=30); game.press("DOWN", release=10); game.press("A", release=60)
+    game.emu.write(party, lead)
+    if not game.wait_for(lambda: game.screen() == "BattleMainCB2") or not game.wait_for(lambda: game.controller() == "HandleInputChooseAction", "B"):
+        sys.exit("no wild battle")
+    game.press("A", release=60); game.shot("mega")
+    game.press("START", release=60); game.shot("megaon")
+    game.emu.close()
+
+
+def capture_dex_info(screens, gba, shots: Path) -> None:
+    """The Pokédex's INFO page of EXEGGUTOR, marked as caught in memory: seven weaknesses, one of them x4."""
+    import subprocess
+    game = screens.Screens(REPO / "agents" / "saved_runs" / GRASS_RUN / "game.sav", shots, 2)
+    number, flag_bytes = 103, 129  # its national number; the size of dexSeen, which lies before dexCaught
+    for flags in (game.dex_at, game.dex_at - flag_bytes):
+        at = game.u32("gSaveBlock1Ptr") + flags + (number - 1) // 8
+        game.emu.write(at, bytes([game.emu.read(at, 1)[0] | 1 << (number - 1) % 8]))
+    listing = subprocess.run(["arm-none-eabi-nm", str(gba.APP / "pokeemerald.elf")], capture_output=True, text=True).stdout
+    at = next(int(line.split()[0], 16) for line in listing.splitlines() if line.endswith(" sLastSelectedPokemon"))
+    game.emu.write(at, (number - 3).to_bytes(2, "little"))  # the list opens with its cursor on #103
+    game.menu("POKéDEX"); game.emu.command("wait 60"); game.press("A", release=150); game.shot("dexinfo")
+    game.emu.close()
+
+
+def capture_water(screens, gba, shots: Path) -> None:
+    """The base pictures of UI-009, UI-010 and UI-018 to UI-024."""
+    from play.common import MOVE_NAMES
+
     game = screens.Screens(REPO / "agents" / "saved_runs" / RUN / "game.sav", shots, 2)
     emu = game.emu
 
@@ -161,7 +208,8 @@ def capture_party(game) -> None:
 # The game's fonts
 # ---------------------------------------------------------------------------
 
-FONTS = {"normal": "Normal", "narrow": "Narrow", "small": "Small", "small_narrow": "SmallNarrow"}
+FONTS = {"normal": "Normal", "narrow": "Narrow", "small": "Small", "small_narrow": "SmallNarrow", "narrower": "Narrower",
+         "small_narrower": "SmallNarrower"}
 
 
 class Font:
@@ -190,10 +238,24 @@ class Font:
             x += self.widths[code]
         return x
 
+    def ink_rows(self, text: str) -> list[int]:
+        """The rows of the text's cells that have ink."""
+        return [j for c in text for j in range(16) for i in range(self.widths[self.chars[c]])
+                if self.pixels[self.chars[c] % 16 * 16 + i, self.chars[c] // 16 * 16 + j] == 1]
+
     def ink_top(self, text: str) -> int:
         """Rows above the highest ink of the text in its cells."""
-        return min(j for c in text for j in range(16) for i in range(self.widths[self.chars[c]])
-                   if self.pixels[self.chars[c] % 16 * 16 + i, self.chars[c] // 16 * 16 + j] == 1)
+        return min(self.ink_rows(text))
+
+    def wrap(self, text: str, width: int) -> list[str]:
+        lines = [""]
+        for word in text.split():
+            longer = f"{lines[-1]} {word}".strip()
+            if self.width(longer) > width and lines[-1]:
+                lines.append(word)
+            else:
+                lines[-1] = longer
+        return lines
 
 
 def charmap() -> dict[str, int]:
@@ -789,6 +851,214 @@ class Art:
                 (c, "Dim shapes, count, and your team")]
 
 
+    # -----------------------------------------------------------------------
+    # UI-025: the Mega trigger
+    # -----------------------------------------------------------------------
+
+    def tiny(self, image, x, y, word, colour):
+        """Capitals five rows high, as on the L MOVE INFO tab."""
+        for c in word:
+            stamp(image, x, y, TINY[c], {"#": colour})
+            x += len(TINY[c][0]) + 1
+
+    def mega_tab(self, image):
+        """A START MEGA tab standing on the trigger, made of the L MOVE INFO tab's frame."""
+        source = Image.open(APP / "graphics" / "battle_interface" / "move_info_window_l.png")
+        frame = source.convert("RGB")
+        for y in range(source.height):
+            for x in range(source.width):
+                frame.putpixel((x, y), (0, 0, 0) if source.getpixel((x, y)) == 0 else gba_rgb(*frame.getpixel((x, y))))
+        left, top = 108, 61
+        nine_slice(image, frame, (0, 0, 31, 29), (left, top, left + 28, top + 23))
+        rect(image, (left + 2, top + 3, left + 26, top + 11), TAB_PILL, rounded=True)
+        rect(image, (left + 3, top + 10, left + 25, top + 11), TAB_GREY)
+        rect(image, (left + 25, top + 4, left + 26, top + 10), TAB_GREY)
+        self.tiny(image, left + 4, top + 4, "START", TAB_GREY)
+        self.tiny(image, left + 5, top + 13, "MEGA", TAB_INK)
+
+    def mega_chip(self, image):
+        """Option B, once armed: a MEGA chip in the trigger's colours on the rim of the PP and type box. Beside the type there
+        is no room for it with a long type name, and on the PP line it would hide the effectiveness arrow."""
+        small = self.font["small"]
+        rect(image, (165, 108, 203, 123), OUTLINE, rounded=True)
+        for x in range(166, 202):
+            place = (x - 166) / 35 * (len(RAINBOW) - 1)
+            step = min(int(place), len(RAINBOW) - 2)
+            rect(image, (x, 109, x + 1, 122), mix(RAINBOW[step], RAINBOW[step + 1], place - step))
+        x, y = 184 - small.width("MEGA") // 2, 115 - (min(small.ink_rows("MEGA")) + max(small.ink_rows("MEGA"))) // 2
+        for dx, dy in ((-1, 0), (1, 0), (0, -1), (0, 1), (1, 1), (-1, 1), (1, -1), (-1, -1)):
+            small.draw(image, x + dx, y + dy, "MEGA", OUTLINE)
+        small.draw(image, x, y, "MEGA", WHITE)
+
+    def lit_box(self, image):
+        """Option C, once armed: the move box's rim and the ground around it in VENUSAURITE's pink, and the words on the rim."""
+        rim, ground = (181, 189, 198), (239, 247, 247)
+        for y in range(112, 160):
+            for x in range(240):
+                colour = image.getpixel((x, y))
+                if colour == rim:
+                    image.putpixel((x, y), STONE)
+                elif colour == ground:
+                    image.putpixel((x, y), STONE_PALE)
+        small = self.font["small"]
+        words = "MEGA EVOLUTION READY"
+        width = small.width(words) + 6
+        rect(image, (238 - width, 109, 238, 122), OUTLINE, rounded=True)
+        rect(image, (239 - width, 110, 237, 121), STONE, rounded=True)
+        y = 115 - (min(small.ink_rows(words)) + max(small.ink_rows(words))) // 2
+        small.draw(image, 241 - width, y, words, WHITE, STONE_DEEP)
+
+    def ui025(self):
+        now, armed = self.shot("mega"), self.shot("megaon")
+        if now.getpixel((166, 115)) == now.getpixel((100, 135)):
+            raise SystemExit("mega: the move box is not where it was expected")
+        a = now.copy()
+        self.mega_tab(a)
+        b, c = armed.copy(), armed.copy()
+        self.mega_tab(b)
+        self.mega_chip(b)
+        self.lit_box(c)
+        self.mega_tab(c)
+        return [(now, "Now: a small DNA mark, nothing says START"),
+                (a, "A START MEGA tab stands on the mark"),
+                (b, "Tab; once on, a bright MEGA chip"),
+                (c, "Tab; once on, the move box lights up")]
+
+    def trigger_strips(self):
+        """The trigger after START, today and with A's tab: the DNA mark gets its colours."""
+        def strip(caption, image):
+            small = self.font["small"]
+            crop = image.crop((104, 60, 140, 104))
+            out = Image.new("RGB", (36 + crop.width, crop.height), PAPER)
+            for i, line in enumerate(caption.split("\n")):
+                small.draw(out, 0, 8 + 13 * i, line, DARK, SHADE)
+                if small.width(line) > 34:
+                    raise SystemExit(f"mega: the caption '{line}' does not fit")
+            out.paste(crop, (36, 0))
+            return out
+
+        armed = self.shot("megaon")
+        tabbed = armed.copy()
+        self.mega_tab(tabbed)
+        return strip("After\nSTART:", armed), strip("After\nSTART:", tabbed)
+
+    # -----------------------------------------------------------------------
+    # UI-026: the Pokédex's "Weak to" line
+    # -----------------------------------------------------------------------
+
+    # EXEGGUTOR's weaknesses in the page's order (x4 first), and its description.
+    WEAK = [("BUG", True), ("FLY", False), ("POI", False), ("GHO", False), ("FIR", False), ("ICE", False), ("DAR", False)]
+    ENTRY = ("Originally from the tropics, Exeggutor’s heads grow larger from exposure to strong sunlight. "
+             "It is said that when the heads fall, they group to form an Exeggcute.")
+
+    def weakness(self, image, x, y, weak, height=8, font="small_narrower"):
+        """One type's chip with its top left at (x, y), and "x4" beside it; returns the x for the next one."""
+        sys.path.insert(0, str(APP / "dev_scripts"))
+        from monotype_type_chips import SHEETS  # the type colours
+        kind, double = weak
+        face = self.font[font]
+        name = kind.title()
+        width = face.width(name) + 3
+        colour = gba_rgb(*dict(SHEETS[0] + SHEETS[1])[kind])
+        rect(image, (x, y, x + width - 1, y + height), colour)
+        rows = face.ink_rows(kind.title())
+        top = y + (height - (max(face.ink_rows("B")) - min(rows) + 1) + 1) // 2 - min(rows)
+        face.draw(image, x + 1, top, name, WHITE, colour)  # the shadow in the chip's colour, as the game draws it
+        if double:
+            face.draw(image, x + width, top, "x4", DARK, SHADE)
+            width += face.width("x4") + 1
+        return x + width + 1
+
+    def label_on_line(self, image, x, chip_top, font):
+        """"Weak to" on the baseline of the chips whose top is chip_top; returns the x after it."""
+        face = self.font[font]
+        return face.draw(image, x, chip_top + 7 - max(face.ink_rows("Wea")), "Weak to", DARK, SHADE)
+
+    def ui026(self):
+        now = self.shot("dexinfo")
+        page = now.getpixel((1, 88))
+        if now.getpixel((8, 96)) != WHITE or now.getpixel((2, 100)) == page:
+            raise SystemExit("dex: the description box is not where it was expected")
+        clean = now.copy()
+        rect(clean, (0, 82, 147, 92), page)  # the weakness line
+        for y in range(92, 94):  # its descenders, on the description box's top
+            rect(clean, (8, y, 147, y + 1), now.getpixel((200, y)))
+
+        # A: the box starts 16 lines lower and holds three lines in a narrower font; the row takes what it gave up
+        a = clean.copy()
+        top = 108
+        border = clean.crop((2, 92, 238, 96))
+        rect(a, (2, 92, 240, top), page)
+        a.paste(border, (2, top))
+        for y in range(top + 4, 160):  # the box without its text: each row as it is at the right margin
+            rect(a, (8, y, 231, y + 1), now.getpixel((231, y)))
+        face = self.font["narrow"] if len(self.font["narrow"].wrap(self.ENTRY, 224)) <= 3 else self.font["narrower"]
+        lines = face.wrap(self.ENTRY, 224)
+        if len(lines) > 3:
+            raise SystemExit("dex: the description needs more than three lines")
+        left = (240 - max(face.width(line) for line in lines)) // 2
+        for i, line in enumerate(lines):
+            face.draw(a, left, top + 3 + 14 * i, line, DARK, PALE_SHADE)
+        x = self.font["normal"].draw(a, 6, 92, "Weak to", DARK, PALE_SHADE) + 4
+        for weak in self.WEAK:
+            x = self.weakness(a, x, 93, weak, 14, "normal")
+        if x > 238:
+            raise SystemExit(f"dex A: the weakness row is {x - 238} pixels too wide")
+
+        # B: types up 3 lines, the footprint to the left, HT and WT on one line, two rows of chips under them
+        b = clean.copy()
+        types = now.crop((146, 49, 215, 63))
+        stats = now.crop((146, 64, 240, 92))
+        footprint = now.crop((119, 52, 139, 74))
+        rect(b, (116, 50, 145, 75), page)  # the footprint box and the lines that tie it to the HT box
+        b.paste(footprint, (94, 62))
+        rect(b, (146, 49, 215, 63), page)
+        b.paste(types, (146, 46))
+        rect(b, (146, 64, 240, 92), page)
+        edge = stats.getpixel((1, 10))
+        rect(b, (119, 60, 238, 74), edge, rounded=True)
+        rect(b, (120, 61, 237, 73), WHITE)
+        rect(b, (121, 61, 124, 73), now.getpixel((8, 8)))  # the green bar
+        face = self.font["narrow"]
+        x = 128
+        for text, gap in (("HT", 4), ("6’07”", 12), ("WT", 4), ("264.6 lbs.", 0)):
+            x = face.draw(b, x, 60, text, DARK, PALE_SHADE) + gap
+        if x > 237:
+            raise SystemExit(f"dex B: HT and WT are {x - 237} pixels too wide")
+        x = self.label_on_line(b, 121, 74, "small_narrow") + 3
+        for weak in self.WEAK[:3]:
+            x = self.weakness(b, x, 74, weak, 9, "small_narrow")
+        if x > 239:
+            raise SystemExit(f"dex B: the first row is {x - 239} pixels too wide")
+        x = 158
+        for weak in self.WEAK[3:]:
+            x = self.weakness(b, x, 83, weak, 9, "small_narrow")
+        if x > 239:
+            raise SystemExit(f"dex B: the second row is {x - 239} pixels too wide")
+
+        # C: the same place, a margin and a larger "Weak to"; the HT/WT box gives up the pixels on its left
+        c = clean.copy()
+        shift = 15
+        box = now.crop((146, 63, 240, 92))
+        rect(c, (146, 63, 240, 92), page)
+        c.paste(box.crop((0, 0, 8, 29)), (146 + shift, 63))           # its left edge with the green bar
+        c.paste(box.crop((8 + shift, 0, 94, 29)), (154 + shift, 63))  # the right part, where the values stand
+        for y in range(66, 90):  # the labels HT and WT, moved along
+            for x in range(154, 171):
+                colour = now.getpixel((x, y))
+                if colour in (DARK, PALE_SHADE):
+                    c.putpixel((x + shift, y), colour)
+        x = self.label_on_line(c, 8, 83, "narrow") + 3
+        for weak in self.WEAK:
+            x = self.weakness(c, x, 83, weak)
+        if x - 1 > 146 + shift:
+            raise SystemExit(f"dex C: the chips run {x - 147 - shift} pixels into the HT/WT box")
+        return [(now, "Now: \"Weak to\" is tiny and on the edge"),
+                (a, "Text box of three narrower lines; big row"),
+                (b, "\"Weak to\" on the right, under a one-line HT/WT"),
+                (c, "Bigger \"Weak to\" off the edge; narrower HT box")]
+
+
 # Pictures drawn for the mocks, one character a pixel.
 ICONS = {
     "POKéDEX": ["ooooooooo.", "oaaaaaaao.", "oawwaaaao.", "oawwaaaao.", "oaaaaaaao.", "ooooooooo.", "oaaoaoaao.", "oaaaaaaao.", "ooooooooo."],
@@ -829,6 +1099,14 @@ TOWNS = [("Fallarbor", 41, 13, True), ("Fortree", 93, 23, False), ("Lavaridge", 
          ("Mossdeep", 193, 46, False), ("Rustboro", 17, 48, True), ("Mauville", 66, 53, True), ("Verdanturf", 49, 72, True),
          ("Petalburg", 2, 76, True), ("Oldale", 49, 85, True), ("Littleroot", 27, 113, True), ("Slateport", 82, 100, True),
          ("Dewford", 35, 128, True), ("Pacifidlog", 130, 105, False), ("Sootopolis", 160, 81, False), ("Ever Grande", 184, 97, False)]
+# UI-025: the tab's colours (move_info_window_l.png), the armed trigger's, and VENUSAURITE's pink.
+TAB_PILL, TAB_GREY, TAB_INK = gba_rgb(249, 253, 255), gba_rgb(107, 115, 115), gba_rgb(82, 74, 90)
+RAINBOW = [(231, 90, 189), (148, 123, 255), (66, 173, 247), (41, 189, 156), (222, 189, 41), (247, 123, 74)]
+STONE, STONE_PALE, STONE_DEEP = gba_rgb(248, 80, 192), gba_rgb(255, 200, 236), gba_rgb(152, 32, 112)
+TINY = {"S": [".##", "#..", ".#.", "..#", "##."], "T": ["###", ".#.", ".#.", ".#.", ".#."],
+        "A": [".#.", "#.#", "###", "#.#", "#.#"], "R": ["##.", "#.#", "##.", "#.#", "#.#"],
+        "M": ["#...#", "##.##", "#.#.#", "#...#", "#...#"], "E": ["###", "#..", "##.", "#..", "###"],
+        "G": [".###", "#...", "#.##", "#..#", ".###"]}
 LABEL = {"2": [".####.", "##..##", "...##.", "..##..", ".##...", "######"],
          "8": [".####.", "##..##", ".####.", "##..##", "##..##", ".####."],
          "/": ["....##", "....##", "...##.", "..##..", ".##...", "##...."]}
@@ -840,9 +1118,11 @@ LABEL = {"2": [".####.", "##..##", "...##.", "..##..", ".##...", "######"],
 
 TITLES = {"UI-009": "Start menu", "UI-010": "Field moves in the party menu", "UI-018": "Bag pockets", "UI-019": "Pokédex list",
           "UI-020": "Move effectiveness", "UI-021": "Town map", "UI-022": "Trainer Card", "UI-023": "Quest log header",
-          "UI-024": "Town map marks"}
+          "UI-024": "Town map marks", "UI-025": "Battle: the Mega trigger", "UI-026": "Pokédex: Weak to"}
 PICKS = {"UI-009": 1, "UI-010": 3, "UI-018": 3, "UI-019": 1, "UI-020": 2, "UI-021": 3, "UI-022": 3, "UI-023": 2,
-         "UI-024": 2}  # 1 = A, 2 = B, 3 = C
+         "UI-024": 2, "UI-025": 3, "UI-026": 2}  # 1 = A, 2 = B, 3 = C
+FOOTNOTES = {"UI-025": "Any of A, B or C can also get the words: the trial's line and the quest log say "
+                       "\"Press START while choosing a move.\""}
 NAMES = ["Now", "A", "B", "C"]
 PAPER, TEXT = (244, 244, 246), (24, 24, 32)
 
@@ -882,10 +1162,16 @@ def panel(image, name, label, scale, size, extra=None):
     return out
 
 
-def grid(panels, title, columns=2, gap=16, head=64):
+def grid(panels, title, columns=2, gap=16, head=64, footnote=""):
     width = columns * panels[0].width + (columns + 1) * gap
     rows = [panels[i:i + columns] for i in range(0, len(panels), columns)]
-    height = head + sum(max(p.height for p in row) + gap for row in rows)
+    face, lines = type_face(28), []
+    for word in footnote.split():
+        if lines and face.getlength(f"{lines[-1]} {word}") <= width - 2 * gap:
+            lines[-1] += f" {word}"
+        else:
+            lines.append(word)
+    height = head + sum(max(p.height for p in row) + gap for row in rows) + (40 * len(lines) + gap if lines else 0)
     sheet = Image.new("RGB", (width, height), (200, 202, 210))
     draw = ImageDraw.Draw(sheet)
     draw.text((gap, 12), title, font=type_face(36), fill=TEXT)
@@ -894,6 +1180,9 @@ def grid(panels, title, columns=2, gap=16, head=64):
         for i, item in enumerate(row):
             sheet.paste(item, (gap + i * (item.width + gap), y))
         y += max(p.height for p in row) + gap
+    for line in lines:
+        draw.text((gap, y), line, font=face, fill=TEXT)
+        y += 40
     return sheet
 
 
@@ -910,10 +1199,12 @@ def draw_sheets(shots: Path, out: Path, tickets: list[str]) -> None:
         legends[("UI-024", 2)] = art.box_strips()
     if "UI-010" in tickets:
         legends[("UI-010", 3)] = art.party_strip()
+    if "UI-025" in tickets:
+        legends[("UI-025", 0)], legends[("UI-025", 1)] = art.trigger_strips()
     for ticket, pictures in screens.items():
         panels = [panel(image, NAMES[i], label.removeprefix("Now: "), 3, 28, legends.get((ticket, i)))
                   for i, (image, label) in enumerate(pictures)]
-        grid(panels, f"{ticket}  {TITLES[ticket]}").save(out / f"{ticket}.png")
+        grid(panels, f"{ticket}  {TITLES[ticket]}", footnote=FOOTNOTES.get(ticket, "")).save(out / f"{ticket}.png")
 
     pairs = []
     for ticket, pictures in screens.items():
@@ -939,7 +1230,7 @@ if __name__ == "__main__":
                         help="draw these tickets' sheets (default: all)")
     arguments = parser.parse_args()
     if arguments.capture:
-        capture(arguments.shots.resolve(), arguments.app.resolve())
+        capture(arguments.shots.resolve(), arguments.app.resolve(), arguments.only)
     if arguments.out:
         draw_sheets(arguments.shots.resolve(), arguments.out.resolve(), arguments.only)
     elif not arguments.capture:
