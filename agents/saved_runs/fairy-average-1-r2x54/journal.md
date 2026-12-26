@@ -19,3 +19,10 @@
 - [1:21, 1 badges, DewfordTown_PokemonCenter_1F] [1:20, 1 badge, DewfordTown PC] LOST to BRAWLY (Scraggy, Croagunk L17, Machop, Makuhita). Croagunk POISON/FIGHTING Venoshock is 2x on every fairy and outspeeds all of ours; one hit does ~30 and KOs. Flabebe/Snubbull/Clefairy/Ralts all died. Plan: level to ~Lv22 then rematch (Fairy Wind/Draining Kiss on Croagunk; consider Sing to sleep it). Team healed.
 - [1:25, 1 badges, GraniteCave_1F] (auto) Caught: SWIRLIX:15. Party: FLOETTE_RED:19 SNUBBULL:19 RALTS:17 CLEFAIRY:18 SWIRLIX:15.
 - [1:26, 1 badges, GraniteCave_1F] (auto) Caught: CUTIEFLY:15. Party: FLOETTE_RED:19 SNUBBULL:19 RALTS:17 CLEFAIRY:18 SWIRLIX:15 CUTIEFLY:15.
+- [1:27, 1 badges, DewfordTown_PokemonCenter_1F] [1:27, 1 badge, GraniteCave_1F] Resumed run. Team: Floette L19, Snubbull L19, Ralts L17, Clefairy L18, Swirlix L15, Cutiefly L15. Next: Brawly (Dewford gym). Croagunk Poison/Fighting is the threat; train team before retrying.
+- [1:36, 1 badges, GraniteCave_B1F] (auto) Caught: MIME_JR:16. Party: SNUBBULL:20 FLOETTE_RED:20 RALTS:18 CLEFAIRY:19 SWIRLIX:18 CUTIEFLY:18.
+- [1:37, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: SNUBBULL:20 FLOETTE_RED:20 RALTS:18 CLEFAIRY:19 SWIRLIX:18 CUTIEFLY:18. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:39, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:39, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SNUBBULL:21 FLOETTE_RED:21 RALTS:18 CLEFAIRY:20 SWIRLIX:18 CUTIEFLY:18.
+- [1:40, 2 badges, DewfordTown_PokemonCenter_1F] [1:35, 2 badges, DewfordTown_Gym] Beat Brawly (Knuckle Badge). Floette L21 carried with Draining Kiss/Magical Leaf (Magical Leaf never misses); Clefairy Disarming Voice finished Makuhita. Mime Jr. caught (in PC, party full). Next: Route 104/ Granite cave Steven letter, then Mauville/Wally route (Devon gym earlier? Check state).
+- [1:43, 2 badges, GraniteCave_StevensRoom] [1:42, 2 badges, GraniteCave_StevensRoom] Delivered Mr Stone's letter to Steven; got TM77 Alluring Voice (taught Floette, replaced Razor Leaf). Next: Wattson gym in Mauville (badge 3).

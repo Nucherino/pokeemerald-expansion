@@ -15,3 +15,6 @@
 - [1:12, 2 badges, DewfordTown_PokemonCenter_1F] [1:12, 2 badges, DewfordTown] Run taken over. Badges: Stone, Knuckle (Brawly). Team: Fidough L20, Clefairy L18 only. Next: deliver Mr. Stone's letter to Steven in Granite Cave (Route 106). Need more Fairy catches (team is only 2).
 - [1:16, 2 badges, GraniteCave_1F] (auto) Caught: SWIRLIX:16. Party: FIDOUGH:20 CLEFAIRY:19 SWIRLIX:16.
 - [1:18, 2 badges, GraniteCave_B1F] (auto) Caught: MIME_JR:17. Party: FIDOUGH:21 CLEFAIRY:20 SWIRLIX:16 MIME_JR:17.
+- [1:27, 2 badges, SlateportCity_Mart] [1:28, 2 badges, SlateportCity_Mart] Run taken over. Team: Fidough L23, Clefairy L21, Swirlix L18, Mime Jr L18 (all Fairy-ish). Money 20994. Next: Wattson, Mauville Gym (3rd badge). Only 1 Poke Ball left; stock up.
+- [1:34, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: EKANS:17 BEEDRILL:17 IVYSAUR:19. Party: FIDOUGH:24 CLEFAIRY:22 SWIRLIX:20 MIME_JR:20.
+- [1:34, 2 badges, SlateportCity_PokemonCenter_1F] [1:33, 2 badges, SlateportCity_PokemonCenter_1F] LOST to MAY on Route 110 (Ekans L17, Ivysaur L19, Beedrill L17). Fidough L24 (poisoned by Ivysaur), Clefairy L22 (fainted to Bug Bite/Knock Off), Swirlix L20, Mime Jr L20. Need 2 more Fairy catches and more levels; Poison/Bug foes are a problem. Bought 15 Poke Balls, 5 Super Potion, 5 Potion. Team healed.
