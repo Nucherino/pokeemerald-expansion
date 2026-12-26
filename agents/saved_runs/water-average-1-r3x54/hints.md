@@ -1,0 +1,1 @@
+- [7:49, 8 badges, Route134] Route 134 dive spot: where exactly is the dark patch to DIVE in the sea, which opens the sealed ruins (Legends quest)? Dive menu does not appear next to the water on Route 134.

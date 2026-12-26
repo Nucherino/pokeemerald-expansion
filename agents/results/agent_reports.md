@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 11:48
+# Agent reports, Dec 26 12:04
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -6,7 +6,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (3)
 
-### water-average-1-r3x54 (7 badges, playing)
+### water-average-1-r3x54 (8 badges, playing)
 - **3:29 Route119**: Wild Dracovish (Water/Dragon, Route 119, L34) hit hard and I weakened it with Play Rough, but it fainted before my Poké Ball was used, so it was lost. The catch tool threw 2 balls then stopped because my Feraligatr was low; I switched out and the next hit KO'd it. Not a bug, but a wild Pokémon of my type that hits this hard is easy to lose, so a Ball-first or a sleep/paralysis option would help.
 
 ### water-average-2-r3x54 (7 badges, playing)
@@ -15,7 +15,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (19)
+## Reviews (20)
 
 ### water-average-0-r3x54 (7 badges, playing)
 - **0:35 RustboroCity_Gym**: 8/10 for the opening so far: the first gym came quickly and the Exp Share keeps a two-Pokémon team levelling smoothly. Roxanne's Lileep/Geodude/Nosepass was easy for a Water-type Wartortle, so the water matchup felt rewarding rather than hard. The early trainer gauntlet on Routes 102-104 was fast to auto-battle. Team-building is where the monotype challenge shows: with only Water types the bench is thin, so I need to catch more water Pokémon before Brawly.
@@ -26,7 +26,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:41 FortreeCity_Gym**: 8/10. The Hoenn route from Petalburg to Fortree is fun, with a clear run of Gyms and a monotype Water team that feels distinct. Winona's flying team (Dodrio, Tropius, Swellow, Skarmory) punished my first try hard, but one Ice Beam on a levelled Blastoise turned the rematch, so the answer felt fair and learnable. The TM-compatibility rules (Volt Switch not learnable by Golduck or Pelipper) made the plan harder to set up than it should be. Wild Pokémon on Route 120 are too weak to level a team near L45, so grinding needs trainers or later routes.
 - **7:01 MossdeepCity_Gym**: 8/10. Since Winona the stretch has been fun: Mt. Pyre, Magma Hideout catches (Swampert, Rotom-Wash), Mossdeep's twins gave a real double battle, and Blastoise with Ice Beam carried a lot. The team felt powerful against Water-only rosters but thin in the Psychic/Fairy double battle: Gardevoir, Lunatone and Grumpig forced Goldduck and Pelipper to trade down, and a single Thunderbolt from Gardevoir cut through every Water type. Dragged a little on Mossdeep's Psychic trainers with no Dark or Bug coverage in my party, and the monotype limit makes Fairy/Psychic bosses feel like a coin flip. Fun moment: Blastoise finishing Gardevoir with a crit at 4 HP.
 
-### water-average-1-r3x54 (7 badges, playing)
+### water-average-1-r3x54 (8 badges, playing)
 - **0:39 RustboroCity_Gym**: 8/10. The first stretch is fun: Water-only catches come quickly on Route 104 (Psyduck, Wingull, Poliwag, Marill), and the type restriction makes every new catch feel meaningful. Losing to Roxanne with a lone Totodile was a fair lesson to go and build a team first. Once I had five Water types around level 12-17, Roxanne's rock team was easy and the Stone Badge felt earned. The starters and Water-type lines give a good variety of looks and moves.
 - **1:06 DewfordTown_Gym**: 8/10: The water-only run is fun. Briney's ferry, the Gym sweeps and rival May with Bayleef gave a good mix of challenge and story. Grass foes (Morelull, Bayleef) are the real pressure on a water-only team, and a critical Razor Leaf KO'd Croconaw, showing how fragile the line is. Brawly was easy with Azumarill's Fairy typing resisting Fighting. The team felt powerful against bosses, but water-only needs more early catch options.
 - **1:44 MauvilleCity_Gym**: 8/10. Three badges in, the water-only team has been fun: type matchups are generous, Azumarill and the evolving starters carry most fights, and the Team Aqua/Devon parts story moves briskly. Wattson's gym was a longer grind (Joltik, Charjabug, Electrike, Manectric all in one fight), and the auto play needed a heal in between. Rival May's Route 110 fight and the gym doors were good moments. The team felt sufficient against the bosses, though Azumarill carried a lot of weight.
@@ -34,6 +34,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:20 PetalburgCity_WallysHouse**: 8/10: Norman's gym was a real fight, Slaking and Kecleon's type-shifting made every turn tense, and winning after two losses felt earned. It dragged a little: sleep from Slaking's Yawn and Kecleon's Color Change turned fights into long switch-chains, and an all-Water team has few clean answers to Normal types. The team felt powerful when Azumarill and Goldduck took the KOs, though Feraligatr losing turns to sleep hurt. Surf from Norman was a nice reward.
 - **4:36 FortreeCity_Gym**: 6/10. The Winona fight was the highlight: her all-flying team rewards finding Ice Beam, and it felt like a real puzzle once I swapped in the ice users. Training was the dull part: Route 120 wilds were about L34 while my team was L40-44, so each battle gave almost nothing, and Route 128 is locked behind Team Aqua's hideout with no clear hint. Losing my first Winona attempt to a team at my level made the gap feel steep, though the Exp Share and the Lv44 Azumarill carried the second try. The team felt powerful when the right type was chosen (Ice Beam vs flyers, Play Rough vs dragons), but a few of my moves (Mud Shot, Earth Power offers) were nearly useless against this gym.
 - **6:11 Route123**: 8/10. Water-only team felt strong against the Mossdeep psychic twins: Golduck, Azumarill and Feraligatr carried most fights, and the gym trainers went down fast. The Fortree gym (Winona) was a real wall at L39-43 and needed a rematch with more levels, which felt fair. The Mossdeep gym layout with trick house statues and many small trainers is a bit sprawling, and the twins fight wiped most of the party, so a lot of walking back to the Pokémon Center.
+- **7:42 SootopolisCity_Gym_1F**: 8/10: The Rain Badge fight with Juan was a fun, themed water-only showdown, and the story around Maxie, Archie and Wallace at Sootopolis lands well. The late-game gating (three legendary trials plus four gym-leader rematches before Victory Road) is a long detour that feels like padding. The water team felt powerful, but Juan's Kingdra and Walrein still knocked out two of my Pokémon, so the fight was tighter than expected.
 
 ### water-average-2-r3x54 (7 badges, playing)
 - **0:32 RustboroCity_Gym**: 8/10: the monotype idea is fun, and the Water roster (Psyduck, Poliwag, Mudkip) felt strong enough to beat Roxanne with the type advantage. The rival fight at the start was harsh: a level 5 Mudkip lost to a Chikorita after its Water Gun was resisted and a critical hit landed, so the early game punishes a bad matchup hard. Wally's catch tutorial and the rival's gift of Poké Balls and the Exp. Share were pleasant beats. Roxanne was easy once the team was level 11-14, so the first Gym felt low on challenge.
@@ -42,7 +43,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:28 FortreeCity_Gym**: 8/10. The Winona fight was tense and rewarding: a lost first try taught the team a lesson, and one Ice Beam TM turned the all-flying roster into something winnable. The Exp. Share keeps the whole party levelling, which made the team feel strong, and Poliwhirl's Ice Beam carried the second half. The team felt powerful against a strong boss, though it leaned on the Ice Beam TM and few moves. Dragging parts were the long walks between towns and the rough Pokémon Center trips.
 - **7:30 MossdeepCity_PokemonCenter_1F**: 8/10 for the run so far: the water-only team feels strong against most bosses, and the Mossdeep twins were a real fight (30 turns, four of my six fainted), so it felt earned rather than easy. Psychic trainers with Gallade and Gardevoir hit hard, and I had to heal twice in the gym. The route to Mossdeep was the slow part: the sea stayed blocked until I beat Matt in the Team Aqua hideout, and that was not clearly explained in the quest text.
 
-## Screens and menus (11)
+## Screens and menus (12)
 
 ### water-average-0-r3x54 (7 badges, playing)
 - **1:35 DewfordTown_PokemonCenter_1F**: Pokémon summary, first page (POKéMON INFO): the page is readable, but the line under the sprite repeats the species ("Poliwag /Poliwag") when no nickname is set, and the TRAINER MEMO in dark red on the dark-blue-grey background is low-contrast and hard to read. Change: show the species name once, and use a higher-contrast colour (dark text on the white card) for the memo, in the style of the white cards elsewhere.
@@ -51,18 +52,22 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:41 FortreeCity_Gym**: The TM use prompt ('X wants to learn... should a move be deleted') shows no list of the four current moves to choose from, so I had to guess the slot number to forget. Show the four moves by name with their power when a TM is used.
 - **7:01 MossdeepCity_Gym**: The START menu has POKéDEX, POKéMON, BAG, POKéNAV, Aaa, SAVE, OPTION, but no DexNav entry that I could find, so the requested DexNav screen could not be opened. The POKéDEX list is clear, with the species name, number and type shown, though the list is cramped (only 4 names visible) and the "Seen / Own / caught" counts across the top are small. The change I'd want: a DexNav or hunt entry in the START menu, or a label on the POKéDEX that says what it is, so the player knows where to look.
 
-### water-average-1-r3x54 (7 badges, playing)
+### water-average-1-r3x54 (8 badges, playing)
 - **1:06 DewfordTown_Gym**: The battle screen shows only "HP about 62%" for foes, so you cannot judge exact damage. Showing the foe's HP as a bar with a number would help planning.
 - **1:44 MauvilleCity_Gym**: The party-full message when catching: Krabby went to the PC silently with only a box name shown. A line in the catch text saying "Your party is full, sent to PC" with a quick option to swap would be clearer. Also the Pokédex info page is fine but the Krabby 'Weak to' line in the small window is tiny.
 - **3:20 PetalburgCity_WallysHouse**: Battle sleep status: when a Pokémon is asleep the battle menu still shows all four moves as selectable, and the only sign is a small 'asleep' tag beside the HP. Clearer: grey out or label the turn as 'asleep, can't move' and show the turns left, so a player isn't spamming Fight into a sleeping Pokémon.
+- **7:42 SootopolisCity_Gym_1F**: The quest "Next" line in state is long and only says Legends faced 0 of 3; the LEGENDS entry is buried under START > QUESTS > DOWN. It would help if the state line named where each legendary waits and who the gym leaders are in one place.
 
 ### water-average-2-r3x54 (7 badges, playing)
 - **3:10 LavaridgeTown_Gym_1F**: The cable car ride screen (CB2_CableCar) has no prompt and needs several WAIT presses before it drops you off, so it is hard to tell when control returns. A short message or skip with the A button would make it clearer.
 - **5:28 FortreeCity_Gym**: Pokédex list screen (START > POKéDEX). The header reads "Seen 136 Own 15 Water caught 14/155", but the list shows every species, Sandshrew and Sandslash included, so a Water-type run has to scroll past many Pokémon it can never use to find the ones it can. The change I want: filter the list to Water-type species by default (or show only the ones you can catch) and make "Water caught" the headline progress. The layout and blue header are clean and readable otherwise.
 - **7:30 MossdeepCity_PokemonCenter_1F**: The Mossdeep Gym's entrance is hard to read: several doors and a Trick House layout with statues make it unclear which door leads to the leaders. The quest line said 'the twins' GYM is in MOSSDEEP CITY' with no pointer to the right door.
 
-## Lost, and asked for help (1)
+## Lost, and asked for help (2)
 
 ### water-average-0-r3x54 (7 badges, playing)
 - **6:31 LilycoveCity**: Team Aqua hides in the Lilycove cove; I cannot get my Pokemon onto the water there to Surf to their cave. Walking east into the cove water from the shore does nothing.
+
+### water-average-1-r3x54 (8 badges, playing)
+- **7:49 Route134**: Route 134 dive spot: where exactly is the dark patch to DIVE in the sea, which opens the sealed ruins (Legends quest)? Dive menu does not appear next to the water on Route 134.
 

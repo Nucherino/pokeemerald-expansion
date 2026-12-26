@@ -14,6 +14,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 1 | 2.0 | 1.7 | 11.3 |
 | WINONA | 3 | 0 | 2.0 | -1.0 | 10.0 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 2.3 | 9.3 |
+| JUAN | 1 | 1 | 1.0 | 1.0 | 20.0 |
 
 ## water-average-0-r3x54
 
@@ -86,6 +87,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+3 above; before: 4 wild, 48 trainers, 88 min)
   - GOLDUCK:48 POLIWHIRL:47 FERALIGATR:50 FLOATZEL:47 PELIPPER:49 AZUMARILL:54
   - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **JUAN, try 1: won** (+1 above; before: 20 wild, 25 trainers, 88 min)
+  - GRENINJA:54 FERALIGATR:56 PELIPPER:53 FLOATZEL:52 AZUMARILL:59 GOLDUCK:54
+  - against LANTURN:55 MANTINE:55 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
 
 ## water-average-2-r3x54
 
