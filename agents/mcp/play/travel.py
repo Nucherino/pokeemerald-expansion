@@ -9,7 +9,7 @@ import struct
 import time
 
 from .common import BOSS, BUTTON, FLAG_IDS, MENTOR, STEPS, TRAINER_IDS, squash
-from .maps import GYM_DOORS, LEAGUE, LEAGUE_HALL, OUTDOORS, STEP_ON_WARPS, WALLS, area, flies_first, is_center, journey, plan, storm
+from .maps import GYM_DOORS, LEAGUE, LEAGUE_HALL, OUTDOORS, STEP_ON_WARPS, WALLS, area, flies_first, is_center, journey, plan, same_level, storm
 from .game import Game, game
 from .story import (mentor_center, next_step, prop, rematch, rival_name, rival_now, rival_spot, shows, trial, way)
 from .replies import report
@@ -444,7 +444,8 @@ def go(name: str, to: str, fight: bool = True) -> str:
             # Only those you can walk up to: the nearest one behind a wall or a ledge sent `go` round in a loop
             # (Granite Cave, Jagged Pass: a dozen reports, Dec 18).
             came = a.reach((me["x"], me["y"]), me["elevation"], me["surfing"], in_the_way(g, a, me), can=g.can())
-            wild = [o for o in wild if a.beside(came, (o["x"], o["y"])) is not None]
+            # ...and on their level: one on a bridge over you shares your tile and is met from its end (BUG-010).
+            wild = [o for o in wild if a.beside(came, (o["x"], o["y"]), o["elevation"]) is not None]
             if not wild:  # none in view: walk about in the nearest tall grass until one shows
                 grass = [n for n in came if a.tile(n[0], n[1])[2] in ("MB_TALL_GRASS", "MB_LONG_GRASS", "MB_CAVE", "MB_INDOOR_ENCOUNTER")]
                 still += 1
@@ -481,10 +482,10 @@ def go(name: str, to: str, fight: bool = True) -> str:
             if not wild:
                 return f"The wild Pokémon is gone. `look` for another.\n" + report(g, *g.advance())
             it = min(wild, key=lambda o: abs(o["x"] - me["x"]) + abs(o["y"] - me["y"]))
-            if abs(it["x"] - me["x"]) + abs(it["y"] - me["y"]) == 1:
+            if abs(it["x"] - me["x"]) + abs(it["y"] - me["y"]) == 1 and same_level(me["elevation"], it["elevation"]):
                 walk(g, next(l for l, (dx, dy, _) in STEPS.items() if (me["x"] + dx, me["y"] + dy) == (it["x"], it["y"])))
             else:
-                walk_xy(g, it["x"], it["y"])
+                walk_xy(g, it["x"], it["y"], it["elevation"])
             why, said = g.advance()
             if why != "free" or said:
                 return report(g, why, said)
@@ -566,7 +567,9 @@ def go(name: str, to: str, fight: bool = True) -> str:
             rocks = set(boulders(g, a).values()) if "PUSHABLE_BOULDER" in g.can() else set()  # (those are dealt with below)
             if plan(folder, start, taken - rocks, g.can(), arrived) is None and plan(folder, start, taken, g.can() | {"MACH_BIKE"}, arrived) is not None:
                 return told() + f"No way to {label}: {need_bike(g)}" + g.poll()
-        if leg is None and a.width * a.height <= 2500:  # a Gym's barriers: step on a floor switch not tried yet, look again
+        # A Gym's barriers: step on a floor switch not tried yet, look again. Indoors only: a town's triggers are no
+        # switches, and with people walking about each state was new (60 legs on Littleroot's, before the boat, TLS-062).
+        if leg is None and a.width * a.height <= 2500 and a.json.get("map_type") not in OUTDOORS:
             came = a.reach((me["x"], me["y"]), me["elevation"], me["surfing"], in_the_way(g, a, me), can=g.can())
             # Once for each state of the doors: New Mauville's blue and green buttons undo each other, and its
             # way in needs a button pressed again after another (Psychic and Steel went round in loops, Dec 18).

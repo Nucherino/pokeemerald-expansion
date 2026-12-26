@@ -209,11 +209,13 @@ def use_item(name: str, item: str, pokemon: int = 1, forget: int = 0, hold: bool
         g.e.command("press A 4 40")
         why, more = g.advance()
         said += more
+    told = list(getattr(g, "learned", []))
     for _ in range(4):  # "replace a move?" (a TM, a level from a Rare Candy), answered as asked
         if not ("YesNo" in why or "ReplaceMove" in why) or not learn(g, " ".join(said[-4:]), forget or None):
             break
         why, more = g.advance()
         said += more
+    g.learned = told  # said here, in the game's own words: a later trip told it again (TLS-062)
     if why.startswith("screen") or why == "waiting" or re.search("ChooseMon|BagMenu|StartMenu", why):  # (the bag again: "not compatible")
         back_to_the_map(g)  # nothing more is asked (or it had no effect): close the bag and the menu
         why, more = g.advance()
