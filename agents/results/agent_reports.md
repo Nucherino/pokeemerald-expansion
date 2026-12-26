@@ -1,14 +1,14 @@
-# Agent reports, Dec 26 00:40
+# Agent reports, Dec 26 00:54
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (2)
 
-### bug-average-2-all54 (8 badges, playing)
+### bug-average-2-all54 (8 badges, done)
 - **0:30 PetalburgWoods**: Used TM08 (Bug Bite) from the bag on Silcoon: it learned the move, but the TM08 item stayed in the bag (state still lists 'TMs: TM08 Bug Bite'). Possibly the TM is not consumed.
 - **8:23 SootopolisCity**: On SkyPillar_Top, Wallace said GENESECT is farther up. A Genesect sprite was shown just north of me (about 2 tiles), but it was not in the map's people list, and when I walked to it and pressed A nothing happened; it then vanished. No battle or event followed. Sky Pillar top then seemed a dead end (wall at y=3). Only worked after going back to Sootopolis (the scene there played).
 
-## Issues (3)
+## Issues (4)
 
 ### bug-average-0-all54 (8 badges, playing)
 - **1:38 SlateportCity_OceanicMuseum_2F**: Devon goods: the quest log still said to deliver them to Capt. Stern, and Dock in Stern's Shipyard said Stern had gone off somewhere. Stern was not on Shipyard 1F/2F or in the Oceanic Museum; the Devon Parts went away after beating the Team Aqua grunt in the Museum 2F (it was then 'handed over'), with no clear sign of Stern. A clearer hint where Stern is (or that the parts were delivered) would help.
@@ -16,10 +16,11 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ### bug-average-1-all54 (8 badges, playing)
 - **6:57 SeafloorCavern_Room1**: Wild Volcarona (Lv49, Bug/Fire) in SeafloorCavern_Room1: catch() threw 3 Balls and missed/failed, then Butterfree fainted, and when Beautifly came in with one Aerial Ace the Volcarona fainted before another Ball could be thrown, so it was lost. The catch tool should weaken to a safe HP first, not KO it in one hit.
+- **10:07 PetalburgCity_PokemonCenter_1F**: Norman's rematch (Petalburg Gym): Blissey Lv56 knows Fire Blast, Thunderbolt, Ice Beam and used Full Restore mid-fight; its Fire Blast KOed a full-HP Pheromosa (158 HP) and Vespiquen (177 HP) in one hit, and its Thunderbolt KOed Golisopod. Tauros' Thrash took ~145 HP in two turns, and Kecleon's Rock Slide KOed a full Beautifly. The all-Normal team gives bug/flying mons no clean answer (only Fighting would hit Normal hard and our Monotype team has none), so the gym reads as a wall.
 
 ## Ideas (0)
 
-## Reviews (24)
+## Reviews (25)
 
 ### bug-average-0-all54 (8 badges, playing)
 - **0:48 RustboroCity_Gym**: Score 4. Fun: the bug-only team is a real puzzle, and watching Wurmple become Cascoon and Dustox, and Metapod become Butterfree, is satisfying; Bugsy's Mud Shot gift felt like a considerate hand-up for a type that is weak to Rock. Dragged: wild grass on Route 104 keeps knocking my lead out in one or two battles, so training means constant trips back to the Rustboro Center. Confusing: the Venipede's Poison moves were nearly useless against Geodude and nothing in the game warned me before the first gym loss, and the Exp Share spreads XP thinly. Team and type: Bug felt viable but tight; Surskit (Water Gun/Mud Shot) and Dustox (Confusion) carried the gym, and I want more Water and Ground options before the next gym.
@@ -41,7 +42,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:41 MossdeepCity_Gym**: 8/10. The Tate and Liza double battle was a good fight: their Psychic/Fairy mix forced real choices between Bug Buzz, Venoshock and Air Slash, and the Exp. Share kept the whole team levelling. The Hoenn stretch from Fortree to Mossdeep felt varied, with Mt. Pyre and the Magma hideout giving the story some weight. It dragged a little in the long walks between towns and the Trick House-style statue area, and the story hints (Wally, Aaa's beep about Vespiquen in Petalburg Woods) came thick and fast. Our bug team felt powerful against these bosses, although Ledian and Gardevoir's Psychic were rough on the Bug/Fighting type.
 - **8:28 SootopolisCity_Gym_1F**: 8/10 for the Bug-only monotype idea: it makes every Gym a real puzzle to plan around, and the team gets a satisfying shape (Charjabug and Ariados carried a lot). Juan's Gym was a fun, elegant fight, and Wallace's sequence with the Waterfall gift was a nice beat. The late game leans on the auto battle a lot, so the bosses feel less like choices than they should. The Maxie/Archie epilogue scene works but the dialogue repeats itself when you talk to them twice.
 
-### bug-average-2-all54 (8 badges, playing)
+### bug-average-2-all54 (8 badges, done)
 - **0:46 RustboroCity_Gym**: Roxanne's gym was a fair first test: her Geodude, Amaura and Nosepass fell to a bug team around L13-15 in seven turns. The bug-only restriction is a nice identity, and catching Wurmple, Nincada, Butterfree, Metapod and Silcoon along the early routes felt rewarding. The Mart's Bug Bite TM was a good early purchase. The main friction is that the Pokémon Center heal trip was needed twice just to walk through trainers on the road to the gym.
 - **1:11 DewfordTown_Gym**: Badge 2 (Knuckle) from Brawly: the Dewford gym trainers are quick to beat and Brawly's Scraggy/Croagunk/Machop/Makuhita line was manageable for an all-bug team at L17-19. Early on, the rival May with a Flying Corvisquire at Rustboro was a big wall: Pluck is super effective on every bug and wiped my team in a row, with no warning that the rival team had a Flying type. Honest feel so far: the story pacing is fine, but a bug-only team is fragile against Flying and Fire; it rewards carrying a Flying/Fire answer and levelling before gyms.
 - **1:52 MauvilleCity_Gym**: Score 4 of 5. Fun: the bug-only run is a real identity, and the gym trainer lineups feel fair, Wattson's Chinchou-led gym was a good fight. Dragged: long walks between towns and a lot of auto-battling with little for me to decide. Confusing: the Gym's door traps and the mid-battle Ninjask/Beautifly weaknesses to Electric weren't flagged anywhere. Team: bug-only is a strong identity, but Electric and Flying/Fire/Rock moves hit my whole team, so I need the mid-game Pokémon to carry.
@@ -50,6 +51,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:23 FortreeCity_Gym**: 6/10 so far. Bug-only team works through the early gyms, and Flannery/Wattson were fine, but Winona's Dodrio/Skarmory/Pelipper team needed a long auto battle (24 turns) since bug moves are weak against flying-types. The story gate (Kecleon blocking Fortree, Devon Scope needed) felt unclear until I got Steven's scope.
 - **6:55 MossdeepCity_Gym**: 8/10. Bug-type run is fun: Masquerain and Beautifly carry the team, and the gyms give a clear sense of progress. The Mossdeep gym is a long gauntlet of psychic trainers with many paired double battles, so it feels long, and the 'no way to them from this spot' messages are confusing when you have to walk back through the gym to reach the leaders. The Pokemon Center healed and saved cleanly.
 - **8:52 SootopolisCity_Gym_1F**: 6/10. Sky Pillar's three guardian trials (Vespiquen, Pinsir, Armaldo) were a good set-piece and gave a real sense of progress, and the Exp. Share keeps the whole team levelled. Juan was a wall for an all-bug team: three losses before a win, and the win only came by leaning on Masquerain's Giga Drain for super-effective damage on Water halves, with the rest of the team barely contributing. The Water/Ice/Electric mix made the gym feel like a type check rather than a fight I could plan for. Having to grind wild Pokémon between tries was slow, and the overall run is long (over 8 hours) for this stretch. The bug-only restriction gives the team a clear identity, which I liked, but it needs more bug answers to Water and Ice before the last gyms.
+- **11:32 EverGrandeCity_HallOfFame**: 8/10 for the Monotype run: the Bug team carried the League once Masquerain (Bug/Water) was L76+, and the Elite Four were fair with Bug's super-effective hits on Dark, Grass and Psychic. Friction: the Ever Grande rival May (all Flying types) beat the Bug team on the first try, since Bug is resisted by Flying and Ghost, and Phoebe's Ghost room has no good Bug answer, so a Fire or Rock move is needed. The Hall of Fame sequence is very long: the credits take dozens of button presses, and a skip-able credits roll would help. Wallace's battle started as you walked toward him, which was a little abrupt but clear.
 
 ## Screens and menus (11)
 
@@ -65,12 +67,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:46 FortreeCity_PokemonCenter_1F**: Pokémon summary, PKMN SKILLS page (stats: HP, Attack, Defense, Sp.Atk, Sp.Def, Speed, EXP). The stat arrows (red up for Attack, blue down for Sp.Def) show the nature with no legend, so a player can't tell what they mean. The EXP bar is a thin strip with no number for the level-up progress, only "NEXT LV. 3137" below. Change: label the arrows (e.g. "Nature: +Attack −Sp.Def"), and show a wider EXP bar with the number. Also the message box at the bottom of this page showed stray text "ラ73 ラ83 ラ66" (garbled, looks like the IV values in Japanese glyphs) when it should show plain IVs.
 - **6:41 MossdeepCity_Gym**: Bag screen: the pocket tabs are tiny greyed icons across the top, and only the current pocket's name is spelled out ("POKé BALLS"), so you cannot tell at a glance which other pockets exist or which one you are on. Also the Start menu opens with the cursor on the last used entry, which is easy to misread. A labelled tab row (or a clear name bar with left/right arrows and the pocket name always visible) would make it clearer.
 
-### bug-average-2-all54 (8 badges, playing)
+### bug-average-2-all54 (8 badges, done)
 - **1:52 MauvilleCity_Gym**: Start menu: the labels are clear, but the cursor-only layout (POKéDEX, POKéMON, BAG, POKéNAV, Aaa, SAVE, OPTION) gives no hint what "Aaa" is (it's the player's name shown as a menu entry, which reads like a placeholder). Change: show the trainer's real name or a clearer label like "TRAINER CARD", and add a short description line under the menu.
 - **3:00 LavaridgeTown_Gym_1F**: Party screen (START > POKéMON): the cards are readable, but fainted Pokémon show "0/93" in the same small grey text as healthy HP, with only a faint red FNT tag, so it is easy to miss who is down. Change: a bold red FAINT label or a full-width HP bar for fainted Pokémon, and a clearer cursor highlight for the Pokémon being moved.
 - **8:52 SootopolisCity_Gym_1F**: The Gym Leader battle intro and the post-badge text run as one long block of text in a small box, which is hard to follow because the message rolls on with no way to tell how much is left. A slower scroll or a clearer 'next' arrow would help, and the Juan post-badge speech about the three legendaries and the League could be split into shorter pages.
 
-## Lost, and asked for help (26)
+## Lost, and asked for help (28)
 
 ### bug-average-0-all54 (8 badges, playing)
 - **0:49 PetalburgCity_Gym**: How do I reach Dewford Town to challenge Brawly: Mr. Briney's house on Route 104 is empty and no boat is offered yet.
@@ -81,6 +83,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:42 SootopolisCity**: After the Sky Pillar top (Wallace speech, Genesect mention), the quest says return to Sootopolis, but Archie blocks the road to the Gym and the city; what is the next story step?
 - **8:59 SootopolisCity_PokemonCenter_1F**: Victory Road is gated: it opens after facing 3 legendary Pokemon and beating 4 gym leaders again, but the quest log does not say which legendaries or where they are.
 - **9:10 Route119_WeatherInstitute_2F**: Where are the second and third legendary Pokémon for the Victory Road gate? The scientist on Route 119 says heavy rain on Route 127 and to dive at dark water; I need the exact spot and the boss to beat first.
+- **9:40 MarineCave_End**: Golisopod in Marine Cave End at (9,25) stands in front of me; interact does nothing and it never starts a battle. Need to face the storm legend for Victory Road (legends 2 of 3).
+- **9:48 Route119_WeatherInstitute_1F**: Victory Road gate needs 3 legendary Pokémon faced; I have 2 of 3. Where is the third legendary, and who points to it (the Weather Institute 2F scientist only talks about drought on Route 115)?
 
 ### bug-average-1-all54 (8 badges, playing)
 - **2:11 Route111**: Two Magma grunts block the Route 112 cable car path at (26,30) and won't let me pass to Lavaridge/Flannery; the tool says come back after Team Magma at Meteor Falls. Is there a way to Lavaridge or Flannery without passing them, or what story step unblocks it?
@@ -94,7 +98,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:29 SootopolisCity_PokemonCenter_1F**: Victory Road is gated behind facing 3 legendary Pokemon and beating 4 Gym leaders again; the quest log says the LEGENDS entry lists where they are, but I can't find it. Where are the legendaries and which Gym leaders need rematches?
 - **8:57 Underwater_MarineCave**: Legend 2 of 3 for Victory Road: Weather Institute says rain over Route 105 and dive at the dark water; I dove to Underwater_Route105 and the Marine Cave at (17,66) is a dead-end pocket with no Pokémon. Where is the legendary?
 
-### bug-average-2-all54 (8 badges, playing)
+### bug-average-2-all54 (8 badges, done)
 - **1:20 SlateportCity_SternsShipyard_2F**: Devon's goods: Captain Stern is not in Stern's Shipyard (only scientists and Dock there). Where is Captain Stern now?
 - **6:00 LavaridgeTown_PokemonCenter_1F**: Next says Team Magma hides on Jagged Pass below Mt Chimney, but Jagged Pass shows no hideout door and the sea to Mossdeep is blocked by Team Aqua's Wailmer at Lilycove. Where is the hideout entrance?
 - **6:10 MtChimney**: Quest log says Team Magma hides on Jagged Pass below Mt Chimney and the sea to Mossdeep is blocked, but I am already inside the Magma Hideout at Mt Chimney area and cannot find the way to the sea; where exactly do I go next?

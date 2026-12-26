@@ -5,3 +5,6 @@
 - [8:31, 7 badges, MossdeepCity_StevensHouse] Where is the Armaldo trial guardian waiting in Mossdeep City for the Sky Pillar trials? The notes say it is in Mossdeep City but I cannot see it on the city map or in Steven's house.
 - [8:42, 7 badges, SootopolisCity] After the Sky Pillar top (Wallace speech, Genesect mention), the quest says return to Sootopolis, but Archie blocks the road to the Gym and the city; what is the next story step?
 - [8:59, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road is gated: it opens after facing 3 legendary Pokemon and beating 4 gym leaders again, but the quest log does not say which legendaries or where they are.
+- [9:10, 8 badges, Route119_WeatherInstitute_2F] Where are the second and third legendary Pokémon for the Victory Road gate? The scientist on Route 119 says heavy rain on Route 127 and to dive at dark water; I need the exact spot and the boss to beat first.
+- [9:40, 8 badges, MarineCave_End] Golisopod in Marine Cave End at (9,25) stands in front of me; interact does nothing and it never starts a battle. Need to face the storm legend for Victory Road (legends 2 of 3).
+- [9:48, 8 badges, Route119_WeatherInstitute_1F] Victory Road gate needs 3 legendary Pokémon faced; I have 2 of 3. Where is the third legendary, and who points to it (the Weather Institute 2F scientist only talks about drought on Route 115)?

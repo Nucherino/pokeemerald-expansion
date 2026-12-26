@@ -67,3 +67,32 @@
 - [9:22, 8 badges, Route119] (auto) Caught: LEDIAN:61. Party: MASQUERAIN:66 BEAUTIFLY:60 VOLCARONA:56 NINJASK:60 VESPIQUEN:57 PINSIR:57.
 - [9:33, 8 badges, MarineCave_End] (auto) Caught: GOLISOPOD:55. Party: MASQUERAIN:67 BEAUTIFLY:61 VOLCARONA:57 NINJASK:62 VESPIQUEN:58 PINSIR:58.
 - [9:46, 8 badges, TerraCave_End] [9:46, 8 badges] Legends 3/3 done (Maxie Terra Cave boss, then wild Slither Wing in cave). Next: win 4 Gym Leader rematches (0/4). Plan: Wattson (Mauville) first, then Flannery, Roxanne, Brawly, Norman, Winona, Tate&Liza. Only 2 Master Balls left, 0 Poke Balls. Vivillon Icy Snow (Lv61, Route118) escaped - not needed.
+- [9:47, 8 badges, MauvilleCity_Gym] [9:47, 8 badges, MauvilleCity_Gym] Resumed. Legends 3/3 done. Now doing Gym Leader rematches (0/4 of 8 needed: Wattson first, then Flannery, Roxanne, Brawly, Norman, Winona, Tate&Liza, Juan). Team: Masquerain L69, Beautifly L63, Volcarona L58, Ninjask L63, Vespiquen L60, Pinsir L59.
+- [9:47, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: PINSIR:59 BEAUTIFLY:63 VOLCARONA:58 NINJASK:63 VESPIQUEN:60 MASQUERAIN:69. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:50, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:51, 8 badges, MauvilleCity_PokemonCenter_1F] [9:50] Wattson rematch WON (1/4). Next Flannery at Lavaridge.
+- [9:52, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: PINSIR:59 BEAUTIFLY:63 VOLCARONA:58 NINJASK:64 VESPIQUEN:60 MASQUERAIN:70. Theirs: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:54, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:55, 8 badges, LavaridgeTown_PokemonCenter_1F] [9:55] Flannery rematch WON (2/4). Next Roxanne (Rustboro).
+- [9:57, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: PINSIR:59 BEAUTIFLY:64 VOLCARONA:59 NINJASK:65 VESPIQUEN:61 MASQUERAIN:71. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:59, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:00, 8 badges, RustboroCity_PokemonCenter_1F] [9:58] Roxanne rematch WON (3/4). Next Brawly (Dewford).
+- [10:06, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: PINSIR:60 BEAUTIFLY:64 VOLCARONA:59 NINJASK:66 VESPIQUEN:61 MASQUERAIN:71. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [10:09, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [10:10, 8 badges, DewfordTown_PokemonCenter_1F] [10:10, 8 badges, DewfordTown PC] Gym rematches done: Wattson, Flannery, Roxanne, Brawly (4/4). Victory Road open. Next: Ever Grande City, stock Revives/potions at League mart, then Victory Road and the League. Team: Masquerain L72, Beautifly L65, Volcarona L60, Ninjask L67, Vespiquen L62, Pinsir L60.
+- [10:30, 8 badges, MossdeepCity_PokemonCenter_1F] [10:35] Mossdeep Mart: bought 6 Revive, 15 Ultra Ball, 10 Hyper Potion, 4 Full Heal. Money ~265k. Heading to Victory Road / Ever Grande League (4 leader rematches done). Pinsir was knocked out in a wild fight during travel.
+- [10:36, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:38, 8 badges, VictoryRoad_B1F] (auto) Caught: SHUCKLE:61. Party: MASQUERAIN:74 BEAUTIFLY:66 VOLCARONA:61 NINJASK:69 VESPIQUEN:63 PINSIR:61.
+- [10:54, 8 badges, VictoryRoad_B1F] (auto) Caught: VIVILLON_ICY_SNOW:61. Party: VESPIQUEN:65 BEAUTIFLY:68 VOLCARONA:63 NINJASK:71 PINSIR:62 MASQUERAIN:75.
+- [11:04, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to MAY_EVER_GRANDE: SWELLOW:62 JUMPLUFF:62 SWANNA:62 TALONFLAME:62 NOIVERN:62 CORVIKNIGHT:64. Party: MASQUERAIN:76 BEAUTIFLY:69 VOLCARONA:64 NINJASK:72 PINSIR:63 VESPIQUEN:65.
+- [11:12, 8 badges, EverGrandeCity_PokemonLeague_1F] [11:15, 8 badges, EverGrandeCity] Rival MAY (Swellow/Swanna/Noivern/Talonflame/Jumpluff/Corviknight, all Flying-type, L62-64) beaten after a loss on auto. Lessons: Bug is 0.5x vs Flying, so Bug team struggles. Pinsir learned TM06 Rock Tomb (replaced Submission) and was the best vs flyers. Lost Pinsir, Ninjask, Volcarona, Beautifly, Masquerain in that fight; Vespiquen finished it. Next: Victory Road then Pokémon League. Consider healing fully before entering and rotating in Vespiquen/Pinsir.
+- [11:13, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: MASQUERAIN:76 BEAUTIFLY:70 VOLCARONA:64 NINJASK:72 PINSIR:63 VESPIQUEN:66. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:16, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:16, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: MASQUERAIN:76 BEAUTIFLY:70 VOLCARONA:65 NINJASK:73 PINSIR:64 VESPIQUEN:66. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:20, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:20, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: MASQUERAIN:76 BEAUTIFLY:70 VOLCARONA:66 NINJASK:74 PINSIR:64 VESPIQUEN:67. Theirs: ABOMASNOW:66 MAMOSWINE:66 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69.
+- [11:22, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:23, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: MASQUERAIN:77 BEAUTIFLY:71 VOLCARONA:66 NINJASK:74 PINSIR:65 VESPIQUEN:67. Theirs: DRAMPA:65 APPLETUN:65 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [11:28, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:28, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: MASQUERAIN:78 BEAUTIFLY:72 VOLCARONA:67 NINJASK:76 PINSIR:65 VESPIQUEN:68. Theirs: WAILORD:66 TENTACRUEL:66 LUDICOLO:67 SEAKING:67 MILOTIC:69 GYARADOS:72.
+- [11:32, 8 badges, EverGrandeCity_HallOfFame] [11:32, 8 badges, EverGrandeCity_HallOfFame] Elite Four cleared on auto: Sidney (Honchkrow/Drapion/Cacturne/Crawdaunt/Houndoom/Absol), Phoebe (Dusclops/Sableye/Drifblim/Mismagius/Dusknoir/Banette), Glacia (Abomasnow/Mamoswine/Cloyster/Walrein/Lapras/Glalie), Drake (Drampa/Appletun/Dragonair/Druddigon/Dragonite/Salamence), Champion Wallace (Wailord/Tentacruel/Ludicolo/Seaking/Milotic/Gyarados). Hall of Fame reached with Masquerain L78 carrying. Next: optional rematches (Wally, gym leaders).
