@@ -18,10 +18,10 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 8.0 | 5.0 |
 | ROXANNE rematch | 2 | 1 | 1.5 | 8.5 | 0.0 |
 | BRAWLY rematch | 2 | 2 | 1.0 | 9.0 | 2.5 |
-| WATTSON rematch | 2 | 2 | 1.0 | 8.5 | 5.5 |
-| FLANNERY rematch | 2 | 2 | 1.0 | 9.0 | 0.0 |
+| WATTSON rematch | 3 | 3 | 1.0 | 9.0 | 5.3 |
+| FLANNERY rematch | 3 | 3 | 1.0 | 9.7 | 0.0 |
+| SIDNEY | 2 | 2 | 1.5 | 8.0 | 7.5 |
 | NORMAN rematch | 1 | 0 | - | - | - |
-| SIDNEY | 1 | 1 | 2.0 | 9.0 | 7.0 |
 | PHOEBE | 1 | 1 | 2.0 | 9.0 | 0.0 |
 | GLACIA | 1 | 1 | 2.0 | 8.0 | 0.0 |
 | DRAKE | 1 | 1 | 2.0 | 7.0 | 0.0 |
@@ -101,6 +101,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 1 min)
   - CLEFAIRY:65 ENAMORUS_INCARNATE:54 GRANBULL:68 GARDEVOIR:61 AZUMARILL:67 TOGETIC:66
   - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **WATTSON rematch, try 1: won** (+10 above; before: 5 wild, 0 trainers, 10 min)
+  - TOGETIC:67 ENAMORUS_INCARNATE:55 GRANBULL:68 GARDEVOIR:62 AZUMARILL:68 CLEFAIRY:65
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+11 above; before: 0 wild, 0 trainers, 1 min)
+  - TOGETIC:67 ENAMORUS_INCARNATE:55 GRANBULL:69 GARDEVOIR:63 AZUMARILL:69 CLEFAIRY:65
+  - against MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **SIDNEY, try 1: won** (+7 above; before: 8 wild, 19 trainers, 59 min)
+  - GRANBULL:75 CLEFAIRY:70 ENAMORUS_INCARNATE:60 TOGETIC:71 GARDEVOIR:66 AZUMARILL:75
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
 
 ## fairy-average-1-r3x54
 
