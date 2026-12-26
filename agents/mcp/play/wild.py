@@ -102,7 +102,7 @@ def catch(name: str, pokemon: str = "", balls: int = 5, ball: str = "") -> str:
     stock = lambda: [(n, i) for i, n in g.bag()["Poké Balls"]  # the Master Ball only when asked for by name
                      if (plain(ITEM_NAMES[i]) == want if want else ITEM_NAMES[i] != "MASTER_BALL")]
     total = lambda: sum(n for n, _ in stock())
-    first, well = total(), {m["id"] for m in g.party() if m["hp"]}
+    first, well, had = total(), {m["id"] for m in g.party() if m["hp"]}, g.money()
     swings, acted, stop, rest, tried, shut = 0, False, "", "", set(), set()
     for _ in range(2 * balls + 20):
         why, said = g.advance()
@@ -157,7 +157,9 @@ def catch(name: str, pokemon: str = "", balls: int = 5, ball: str = "") -> str:
     outcome = "" if on else OUTCOMES.get(g.u8(g.at["gBattleOutcome"]) & 0x7F, "?")
     thrown = first - total()
     after = (rest or report(g, *g.advance())) if on else settle(name, g, *g.advance(), heard)
-    result = "caught" if outcome == "caught" else "NOT caught, " + ("the battle is still on" if on else {"won": "it fainted", "lost": "you lost"}.get(outcome, outcome))
+    gone = f" and were taken to a Pokémon Center (-¥{had - g.money()})" if outcome in ("lost", "drew") else ""
+    ended = {"won": "it fainted", "lost": "you lost" + gone, "drew": "a draw (both last Pokémon fainted): you lost" + gone}
+    result = "caught" if outcome == "caught" else "NOT caught, " + ("the battle is still on" if on else ended.get(outcome, outcome))
     left = ", ".join(f"{n} {ITEM_NAMES[i]}" for n, i in stock()) or "none"
     earlier = "".join(h + "\n" for h in heard if h.startswith("Beat ") or " against " in h)  # another fight on the way here
     boxed = next((" " + h for h in heard if h.startswith("(Your party is full")), "")

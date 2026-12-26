@@ -23,21 +23,21 @@
 | MATT | 54 | 54/54 (100%) | 54/54 (100%) | 50.1 | 47.3 | 39.0 | - | - | - | - | - |  |
 | MAXIE_MAGMA_HIDEOUT | 54 | 54/54 (100%) | 54/54 (100%) | 49.1 | 46.3 | 40.0 | - | - | - | - | - |  |
 | MAXIE_MOSSDEEP | 54 | 53/54 (98%) | 54/55 (98%) | 53.5 | 52.2 | 44.0 | 2 | 0 | 0 | 4 | 2 | poison-2 |
-| ARCHIE | 54 | 54/54 (100%) | 54/54 (100%) | 56.1 | 52.5 | 44.0 | - | - | - | - | - |  |
 | SHELLY_SEAFLOOR_CAVERN | 54 | 54/54 (100%) | 54/54 (100%) | 55.4 | 51.8 | 44.0 | - | - | - | - | - |  |
-| WINONA | 54 | 36/54 (66%) | 54/75 (72%) | 43.4 | 41.0 | 44.3 | 2 | 7 | 6 | 2 | 16 | bug-0 dark-0 dark-2 electric-0 electric-2 fairy-0 fairy-1 fairy-2 grass-0 grass-1 grass-2 ground-1 ground-2 poison-2 psychic-2 steel-0 water-1 water-2 |
+| ARCHIE | 54 | 54/54 (100%) | 54/54 (100%) | 56.1 | 52.5 | 44.0 | - | - | - | - | - |  |
+| WINONA | 54 | 36/54 (66%) | 54/75 (72%) | 43.4 | 41.0 | 44.3 | 2 | 6 | 6 | 2 | 15 | bug-0 dark-0 dark-2 electric-0 electric-2 fairy-0 fairy-1 fairy-2 grass-0 grass-1 grass-2 ground-1 ground-2 poison-2 psychic-2 steel-0 water-1 water-2 |
 | TATE_AND_LIZA | 54 | 44/54 (81%) | 54/70 (77%) | 52.4 | 49.5 | 50.6 | 2 | 0 | 0 | 1 | 9 | fairy-1 fire-0 grass-0 ground-0 ground-1 normal-0 normal-2 poison-1 poison-2 rock-0 |
 | MAXIE_TERRA_CAVE | 54 | 54/54 (100%) | 54/54 (100%) | 65.0 | 61.1 | 50.7 | - | - | - | - | - |  |
 | ARCHIE_MARINE_CAVE | 54 | 51/54 (94%) | 54/57 (94%) | 64.5 | 60.7 | 51.8 | 2 | 0 | 0 | 0 | 3 | dragon-1 fighting-1 poison-0 |
 | JUAN | 54 | 43/54 (79%) | 54/76 (71%) | 59.8 | 56.2 | 56.6 | 2 | 4 | 0 | 1 | 15 | bug-2 dark-1 dragon-2 fighting-0 fire-1 ground-2 normal-0 poison-1 poison-2 psychic-0 water-2 |
-| WATTSON rematch | 54 | 47/54 (87%) | 54/68 (79%) | 65.4 | 61.5 | 58.0 | 2 | 0 | 0 | 0 | 0 | dragon-0 flying-0 grass-2 rock-1 steel-1 water-1 water-2 |
-| ROXANNE rematch | 44 | 34/44 (77%) | 41/58 (70%) | 66.5 | 62.3 | 58.0 | 2 | 0 | 0 | 0 | 3 | bug-1 dark-0 dark-2 electric-2 fighting-1 fire-2 flying-1 poison-0 poison-1 rock-2 |
-| JUAN rematch | 14 | 13/14 (92%) | 14/15 (93%) | 64.1 | 61.1 | 58.0 | 2 | 0 | 0 | 0 | 2 | poison-1 |
+| WINONA rematch | 22 | 22/22 (100%) | 22/22 (100%) | 67.5 | 63.6 | 58.0 | - | - | - | - | - |  |
 | TATE_AND_LIZA rematch | 16 | 11/16 (68%) | 14/20 (70%) | 67.3 | 63.8 | 58.0 | 2 | 0 | 0 | 0 | 2 | dragon-1 grass-0 ground-0 psychic-1 rock-1 |
 | BRAWLY rematch | 32 | 27/32 (84%) | 30/41 (73%) | 66.8 | 62.5 | 58.0 | 3 | 0 | 1 | 0 | 8 | bug-1 dark-0 dark-1 ice-0 rock-1 |
-| NORMAN rematch | 41 | 38/41 (92%) | 38/42 (90%) | 66.8 | 62.9 | 58.0 | - | - | - | - | - | bug-1 electric-2 fairy-1 |
-| WINONA rematch | 22 | 22/22 (100%) | 22/22 (100%) | 67.5 | 63.6 | 58.0 | - | - | - | - | - |  |
+| WATTSON rematch | 54 | 47/54 (87%) | 54/68 (79%) | 65.4 | 61.5 | 58.0 | 2 | 0 | 0 | 0 | 0 | dragon-0 flying-0 grass-2 rock-1 steel-1 water-1 water-2 |
 | FLANNERY rematch | 53 | 46/53 (86%) | 51/62 (82%) | 66.2 | 62.2 | 58.0 | 2 | 0 | 0 | 0 | 4 | bug-0 bug-1 dark-0 electric-0 grass-1 normal-2 steel-1 |
+| JUAN rematch | 14 | 13/14 (92%) | 14/15 (93%) | 64.1 | 61.1 | 58.0 | 2 | 0 | 0 | 0 | 2 | poison-1 |
+| ROXANNE rematch | 44 | 34/44 (77%) | 41/58 (70%) | 66.5 | 62.3 | 58.0 | 2 | 0 | 0 | 0 | 3 | bug-1 dark-0 dark-2 electric-2 fighting-1 fire-2 flying-1 poison-0 poison-1 rock-2 |
+| NORMAN rematch | 41 | 38/41 (92%) | 38/42 (90%) | 66.8 | 62.9 | 58.0 | - | - | - | - | - | bug-1 electric-2 fairy-1 |
 | WALLY_VR | 54 | 43/54 (79%) | 53/74 (71%) | 69.2 | 64.9 | 61.4 | 2 | 0 | 0 | 0 | 9 | dark-0 dark-2 fire-1 flying-0 flying-2 grass-0 grass-1 grass-2 psychic-0 psychic-1 water-0 |
 | MAY_EVER_GRANDE | 54 | 43/54 (79%) | 55/68 (80%) | 72.5 | 68.1 | 64.2 | 2 | 3 | 1 | 1 | 11 | bug-2 dark-2 dragon-1 electric-2 fairy-0 fairy-1 fairy-2 fighting-2 fire-0 grass-2 ice-0 |
 | SIDNEY | 54 | 48/54 (88%) | 98/118 (83%) | 73.2 | 68.7 | 67.7 | 2 | 0 | 0 | 0 | 3 | dark-1 electric-1 ghost-2 grass-0 psychic-0 steel-2 |
@@ -422,47 +422,6 @@ The team that lost and the team it lost to, and what came before the next try.
 - psychic-0, try 1 (lost): GRUMPIG:63 HYPNO:56 ESPEON:54 ALAKAZAM:57 CHIMECHO:55 WYRDEER:55 against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58; next try after 0 wild, 0 trainers, 3 min, +1 levels: won
 - water-2, try 1 (lost): MASQUERAIN:57 PELIPPER:55 SWAMPERT:58 POLIWHIRL:54 SEISMITOAD:56 GRENINJA:52 against LANTURN:55 MANTINE:55 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58; next try after 0 wild, 0 trainers, 1 min, +1 levels: won
 
-### WATTSON rematch
-
-- dragon-0, try 1 (lost): GOODRA:62 DRAGONITE:59 TURTONATOR:59 CYCLIZAR:64 NOIVERN:63 DRAGAPULT:59 against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 0 min, +0 levels: won
-- flying-0, try 1 (lost): TOGEKISS:60 HAWLUCHA:62 CORVIKNIGHT:61 PIDGEOT:58 NOCTOWL:61 EMOLGA:64 against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 0 min, +0 levels: won
-- grass-2, try 1 (lost): BRELOOM:59 GLOOM:62 ROSELIA:61 NUZLEAF:61 LURANTIS:57 RILLABOOM:64 against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 4 min, +1 levels: lost
-- grass-2, try 2 (lost): RILLABOOM:65 GLOOM:63 ROSELIA:61 NUZLEAF:62 LURANTIS:57 BRELOOM:59 against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 4 min, +0 levels: lost
-- grass-2, try 3 (lost): RILLABOOM:65 GLOOM:64 ROSELIA:62 NUZLEAF:62 LURANTIS:58 BRELOOM:59 against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 3 min, +0 levels: lost
-- grass-2, try 4 (lost): RILLABOOM:65 GLOOM:64 ROSELIA:62 NUZLEAF:62 LURANTIS:58 BRELOOM:59 against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 0 min, +0 levels: lost
-- grass-2, try 5 (lost): RILLABOOM:65 GLOOM:64 ROSELIA:62 NUZLEAF:62 LURANTIS:58 BRELOOM:59 against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 2 min, +1 levels: won with help
-- grass-2, try 6 (won with help): RILLABOOM:66 GLOOM:64 ROSELIA:63 NUZLEAF:63 LURANTIS:59 BRELOOM:59 against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; no next try yet
-- rock-1, try 1 (lost): ROGGENROLA:62 GOLEM:63 LYCANROC_MIDDAY:62 GIGALITH:62 TYRANTRUM:53 COALOSSAL:58 against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 0 min, +0 levels: won
-- steel-1, try 1 (lost): KINGAMBIT:68 KLEFKI:64 LUCARIO:60 KLINKLANG:66 DOUBLADE:63 CELESTEELA:55 against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 2 min, +1 levels: won
-- water-1, try 1 (lost): KYOGRE:57 PELIPPER:63 GOLDUCK:63 WUGTRIO:60 FERALIGATR:65 POLIWHIRL:62 against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 1 min, +1 levels: won
-- water-2, try 1 (lost): SEISMITOAD:63 PELIPPER:62 SWAMPERT:65 POLIWHIRL:61 MASQUERAIN:64 GRENINJA:60 against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 1 min, +0 levels: lost
-- water-2, try 2 (lost): SWAMPERT:65 PELIPPER:63 SEISMITOAD:63 POLIWHIRL:61 MASQUERAIN:65 GRENINJA:60 against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 1 min, +0 levels: lost
-- water-2, try 3 (lost): SEISMITOAD:63 PELIPPER:63 SWAMPERT:65 POLIWHIRL:61 MASQUERAIN:65 GRENINJA:61 against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 2 min, +1 levels: won
-
-### ROXANNE rematch
-
-- bug-1, try 1 (lost): GOLISOPOD:56 CHARJABUG:67 BEAUTIFLY:62 VESPIQUEN:60 ARIADOS:59 BUTTERFREE:64 against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 0 wild, 0 trainers, 3 min, +0 levels: won
-- dark-0, try 1 (lost): HOUNDOOM:58 LIEPARD:63 MIGHTYENA:62 OBSTAGOON:61 THIEVUL:64 MIGHTYENA:62 against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 0 wild, 0 trainers, 2 min, +0 levels: won
-- dark-2, try 1 (lost): THIEVUL:63 SABLEYE:57 ZOROARK:52 LIEPARD:60 SCRAFTY:58 OBSTAGOON:57 against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 0 wild, 0 trainers, 5 min, +1 levels: lost
-- dark-2, try 2 (lost): SCRAFTY:59 SABLEYE:58 ZOROARK:53 LIEPARD:62 THIEVUL:64 OBSTAGOON:58 against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 2 wild, 0 trainers, 3 min, +0 levels: lost
-- dark-2, try 3 (lost): SCRAFTY:59 SABLEYE:58 ZOROARK:53 LIEPARD:62 THIEVUL:64 OBSTAGOON:58 against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 10 wild, 1 trainers, 15 min, +2 levels: lost
-- dark-2, try 4 (lost): SCRAFTY:61 SABLEYE:60 ZOROARK:55 LIEPARD:63 THIEVUL:66 OBSTAGOON:60 against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; no next try yet
-- electric-2, try 1 (lost): GALVANTULA:64 DEDENNE:62 AMPHAROS:64 MANECTRIC:59 BOLTUND:66 TADBULB:58 against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 0 wild, 0 trainers, 1 min, +0 levels: lost
-- electric-2, try 2 (lost): AMPHAROS:64 DEDENNE:62 GALVANTULA:64 MANECTRIC:59 BOLTUND:66 TADBULB:58 against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 0 wild, 0 trainers, 5 min, +0 levels: won
-- fighting-1, try 1 (lost): HAWLUCHA:60 MACHAMP:64 CRABRAWLER:64 HARIYAMA:59 SCRAFTY:61 CONKELDURR:67 against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 0 wild, 0 trainers, 1 min, +0 levels: won
-- fire-2, try 1 (lost): TALONFLAME:60 DARMANITAN_STANDARD:65 CENTISKORCH:63 BLAZIKEN:64 PYROAR:65 SCOVILLAIN:59 against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 0 wild, 0 trainers, 2 min, +1 levels: lost
-- fire-2, try 2 (lost): DARMANITAN_STANDARD:65 TALONFLAME:60 CENTISKORCH:64 BLAZIKEN:64 PYROAR:66 SCOVILLAIN:59 against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; no next try yet
-- flying-1, try 1 (lost): CROBAT:64 EMOLGA:66 HAWLUCHA:65 GLIGAR:66 NOCTOWL:63 FEAROW:63 against ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 0 wild, 0 trainers, 1 min, +0 levels: won
-- poison-0, try 1 (lost): TOXTRICITY_AMPED:63 TOXAPEX:59 CROBAT:64 VENUSAUR:63 MUK:61 SCOLIPEDE:62 against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 0 wild, 0 trainers, 4 min, +0 levels: lost
-- poison-0, try 2 (lost): SCOLIPEDE:63 TOXAPEX:60 CROBAT:64 VENUSAUR:64 MUK:62 TOXTRICITY_AMPED:63 against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 0 wild, 0 trainers, 1 min, +1 levels: won
-- poison-1, try 1 (lost): ARBOK:62 NIDORINA:60 GRAFAIAI:62 TOXICROAK:59 TOXAPEX:54 TOXTRICITY_AMPED:53 against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 0 wild, 0 trainers, 0 min, +0 levels: lost
-- poison-1, try 2 (lost): ARBOK:62 NIDORINA:60 GRAFAIAI:62 TOXICROAK:59 TOXAPEX:54 TOXTRICITY_AMPED:53 against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; no next try yet
-- rock-2, try 1 (lost): KLAWF:64 COALOSSAL:62 ROGGENROLA:64 GOLEM:63 STONJOURNER:61 RAMPARDOS:71 against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 1 wild, 0 trainers, 3 min, +0 levels: won
-
-### JUAN rematch
-
-- poison-1, try 1 (lost): TOXTRICITY_AMPED:51 NIDORINA:58 GRAFAIAI:59 ARBOK:59 TOXICROAK:56 TOXAPEX:52 against CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58; next try after 0 wild, 0 trainers, 2 min, +0 levels: won
-
 ### TATE_AND_LIZA rematch
 
 - dragon-1, try 1 (lost): NOIVERN:68 SALAMENCE:66 CYCLIZAR:66 DRAMPA:68 GOODRA:63 TURTONATOR:63 against CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58; next try after 0 wild, 0 trainers, 3 min, +1 levels: won
@@ -486,12 +445,22 @@ The team that lost and the team it lost to, and what came before the next try.
 - rock-1, try 1 (lost): ROGGENROLA:65 GOLEM:64 LYCANROC_MIDDAY:64 GIGALITH:64 TYRANTRUM:55 COALOSSAL:61 against HITMONCHAN:56 PANGORO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58; next try after 0 wild, 0 trainers, 1 min, +0 levels: lost
 - rock-1, try 2 (lost): ROGGENROLA:65 GOLEM:64 LYCANROC_MIDDAY:64 GIGALITH:64 TYRANTRUM:55 COALOSSAL:61 against HITMONCHAN:56 PANGORO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58; next try after 0 wild, 0 trainers, 7 min, +0 levels: won
 
-### NORMAN rematch
+### WATTSON rematch
 
-- bug-1, try 1 (lost): ARMALDO:56 CHARJABUG:67 BEAUTIFLY:63 VESPIQUEN:61 PHEROMOSA:53 GOLISOPOD:57 against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58; next try after 0 wild, 0 trainers, 0 min, +0 levels: lost
-- bug-1, try 2 (lost): CHARJABUG:67 ARMALDO:56 BEAUTIFLY:63 VESPIQUEN:61 PHEROMOSA:54 GOLISOPOD:58 against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58; no next try yet
-- electric-2, try 1 (lost): AMPHAROS:65 DEDENNE:63 GALVANTULA:66 MANECTRIC:60 BOLTUND:67 TADBULB:58 against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58; no next try yet
-- fairy-1, try 1 (lost): GARDEVOIR:63 GRANBULL:68 FLOETTE_RED:62 RAPIDASH_GALAR:61 DIANCIE:57 AZUMARILL:69 against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58; no next try yet
+- dragon-0, try 1 (lost): GOODRA:62 DRAGONITE:59 TURTONATOR:59 CYCLIZAR:64 NOIVERN:63 DRAGAPULT:59 against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 0 min, +0 levels: won
+- flying-0, try 1 (lost): TOGEKISS:60 HAWLUCHA:62 CORVIKNIGHT:61 PIDGEOT:58 NOCTOWL:61 EMOLGA:64 against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 0 min, +0 levels: won
+- grass-2, try 1 (lost): BRELOOM:59 GLOOM:62 ROSELIA:61 NUZLEAF:61 LURANTIS:57 RILLABOOM:64 against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 4 min, +1 levels: lost
+- grass-2, try 2 (lost): RILLABOOM:65 GLOOM:63 ROSELIA:61 NUZLEAF:62 LURANTIS:57 BRELOOM:59 against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 4 min, +0 levels: lost
+- grass-2, try 3 (lost): RILLABOOM:65 GLOOM:64 ROSELIA:62 NUZLEAF:62 LURANTIS:58 BRELOOM:59 against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 3 min, +0 levels: lost
+- grass-2, try 4 (lost): RILLABOOM:65 GLOOM:64 ROSELIA:62 NUZLEAF:62 LURANTIS:58 BRELOOM:59 against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 0 min, +0 levels: lost
+- grass-2, try 5 (lost): RILLABOOM:65 GLOOM:64 ROSELIA:62 NUZLEAF:62 LURANTIS:58 BRELOOM:59 against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 2 min, +1 levels: won with help
+- grass-2, try 6 (won with help): RILLABOOM:66 GLOOM:64 ROSELIA:63 NUZLEAF:63 LURANTIS:59 BRELOOM:59 against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; no next try yet
+- rock-1, try 1 (lost): ROGGENROLA:62 GOLEM:63 LYCANROC_MIDDAY:62 GIGALITH:62 TYRANTRUM:53 COALOSSAL:58 against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 0 min, +0 levels: won
+- steel-1, try 1 (lost): KINGAMBIT:68 KLEFKI:64 LUCARIO:60 KLINKLANG:66 DOUBLADE:63 CELESTEELA:55 against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 2 min, +1 levels: won
+- water-1, try 1 (lost): KYOGRE:57 PELIPPER:63 GOLDUCK:63 WUGTRIO:60 FERALIGATR:65 POLIWHIRL:62 against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 1 min, +1 levels: won
+- water-2, try 1 (lost): SEISMITOAD:63 PELIPPER:62 SWAMPERT:65 POLIWHIRL:61 MASQUERAIN:64 GRENINJA:60 against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 1 min, +0 levels: lost
+- water-2, try 2 (lost): SWAMPERT:65 PELIPPER:63 SEISMITOAD:63 POLIWHIRL:61 MASQUERAIN:65 GRENINJA:60 against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 1 min, +0 levels: lost
+- water-2, try 3 (lost): SEISMITOAD:63 PELIPPER:63 SWAMPERT:65 POLIWHIRL:61 MASQUERAIN:65 GRENINJA:61 against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 2 min, +1 levels: won
 
 ### FLANNERY rematch
 
@@ -506,6 +475,37 @@ The team that lost and the team it lost to, and what came before the next try.
 - grass-1, try 1 (lost): SCEPTILE:63 VENUSAUR:57 VILEPLUME:60 TREVENANT:56 SERPERIOR:58 DHELMISE:51 against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58; next try after 0 wild, 0 trainers, 4 min, +1 levels: won
 - normal-2, try 1 (lost): OINKOLOGNE_F:61 LOPUNNY:61 SWELLOW:62 PERSIAN:59 DUBWOOL:61 URSARING:64 against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58; next try after 0 wild, 0 trainers, 2 min, +0 levels: won
 - steel-1, try 1 (lost): LUCARIO:62 KLEFKI:66 KINGAMBIT:69 KLINKLANG:67 DOUBLADE:65 CELESTEELA:56 against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58; next try after 0 wild, 0 trainers, 1 min, +0 levels: won
+
+### JUAN rematch
+
+- poison-1, try 1 (lost): TOXTRICITY_AMPED:51 NIDORINA:58 GRAFAIAI:59 ARBOK:59 TOXICROAK:56 TOXAPEX:52 against CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58; next try after 0 wild, 0 trainers, 2 min, +0 levels: won
+
+### ROXANNE rematch
+
+- bug-1, try 1 (lost): GOLISOPOD:56 CHARJABUG:67 BEAUTIFLY:62 VESPIQUEN:60 ARIADOS:59 BUTTERFREE:64 against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 0 wild, 0 trainers, 3 min, +0 levels: won
+- dark-0, try 1 (lost): HOUNDOOM:58 LIEPARD:63 MIGHTYENA:62 OBSTAGOON:61 THIEVUL:64 MIGHTYENA:62 against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 0 wild, 0 trainers, 2 min, +0 levels: won
+- dark-2, try 1 (lost): THIEVUL:63 SABLEYE:57 ZOROARK:52 LIEPARD:60 SCRAFTY:58 OBSTAGOON:57 against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 0 wild, 0 trainers, 5 min, +1 levels: lost
+- dark-2, try 2 (lost): SCRAFTY:59 SABLEYE:58 ZOROARK:53 LIEPARD:62 THIEVUL:64 OBSTAGOON:58 against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 2 wild, 0 trainers, 3 min, +0 levels: lost
+- dark-2, try 3 (lost): SCRAFTY:59 SABLEYE:58 ZOROARK:53 LIEPARD:62 THIEVUL:64 OBSTAGOON:58 against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 10 wild, 1 trainers, 15 min, +2 levels: lost
+- dark-2, try 4 (lost): SCRAFTY:61 SABLEYE:60 ZOROARK:55 LIEPARD:63 THIEVUL:66 OBSTAGOON:60 against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; no next try yet
+- electric-2, try 1 (lost): GALVANTULA:64 DEDENNE:62 AMPHAROS:64 MANECTRIC:59 BOLTUND:66 TADBULB:58 against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 0 wild, 0 trainers, 1 min, +0 levels: lost
+- electric-2, try 2 (lost): AMPHAROS:64 DEDENNE:62 GALVANTULA:64 MANECTRIC:59 BOLTUND:66 TADBULB:58 against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 0 wild, 0 trainers, 5 min, +0 levels: won
+- fighting-1, try 1 (lost): HAWLUCHA:60 MACHAMP:64 CRABRAWLER:64 HARIYAMA:59 SCRAFTY:61 CONKELDURR:67 against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 0 wild, 0 trainers, 1 min, +0 levels: won
+- fire-2, try 1 (lost): TALONFLAME:60 DARMANITAN_STANDARD:65 CENTISKORCH:63 BLAZIKEN:64 PYROAR:65 SCOVILLAIN:59 against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 0 wild, 0 trainers, 2 min, +1 levels: lost
+- fire-2, try 2 (lost): DARMANITAN_STANDARD:65 TALONFLAME:60 CENTISKORCH:64 BLAZIKEN:64 PYROAR:66 SCOVILLAIN:59 against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; no next try yet
+- flying-1, try 1 (lost): CROBAT:64 EMOLGA:66 HAWLUCHA:65 GLIGAR:66 NOCTOWL:63 FEAROW:63 against ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 0 wild, 0 trainers, 1 min, +0 levels: won
+- poison-0, try 1 (lost): TOXTRICITY_AMPED:63 TOXAPEX:59 CROBAT:64 VENUSAUR:63 MUK:61 SCOLIPEDE:62 against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 0 wild, 0 trainers, 4 min, +0 levels: lost
+- poison-0, try 2 (lost): SCOLIPEDE:63 TOXAPEX:60 CROBAT:64 VENUSAUR:64 MUK:62 TOXTRICITY_AMPED:63 against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 0 wild, 0 trainers, 1 min, +1 levels: won
+- poison-1, try 1 (lost): ARBOK:62 NIDORINA:60 GRAFAIAI:62 TOXICROAK:59 TOXAPEX:54 TOXTRICITY_AMPED:53 against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 0 wild, 0 trainers, 0 min, +0 levels: lost
+- poison-1, try 2 (lost): ARBOK:62 NIDORINA:60 GRAFAIAI:62 TOXICROAK:59 TOXAPEX:54 TOXTRICITY_AMPED:53 against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; no next try yet
+- rock-2, try 1 (lost): KLAWF:64 COALOSSAL:62 ROGGENROLA:64 GOLEM:63 STONJOURNER:61 RAMPARDOS:71 against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58; next try after 1 wild, 0 trainers, 3 min, +0 levels: won
+
+### NORMAN rematch
+
+- bug-1, try 1 (lost): ARMALDO:56 CHARJABUG:67 BEAUTIFLY:63 VESPIQUEN:61 PHEROMOSA:53 GOLISOPOD:57 against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58; next try after 0 wild, 0 trainers, 0 min, +0 levels: lost
+- bug-1, try 2 (lost): CHARJABUG:67 ARMALDO:56 BEAUTIFLY:63 VESPIQUEN:61 PHEROMOSA:54 GOLISOPOD:58 against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58; no next try yet
+- electric-2, try 1 (lost): AMPHAROS:65 DEDENNE:63 GALVANTULA:66 MANECTRIC:60 BOLTUND:67 TADBULB:58 against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58; no next try yet
+- fairy-1, try 1 (lost): GARDEVOIR:63 GRANBULL:68 FLOETTE_RED:62 RAPIDASH_GALAR:61 DIANCIE:57 AZUMARILL:69 against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58; no next try yet
 
 ### WALLY_VR
 

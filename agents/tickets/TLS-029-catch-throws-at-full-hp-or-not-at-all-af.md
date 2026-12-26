@@ -2,7 +2,7 @@
 id: TLS-029
 team: tools
 title: `catch` throws at full HP, or not at all after a knock-out, without saying why it did not weaken
-status: open
+status: building
 needs_owner: no
 size: normal
 seen: 8

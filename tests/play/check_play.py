@@ -8,7 +8,7 @@ questions, leaves the lab by its mat, walks to Route 101, travels to Oldale with
 the shop what it sells, stops and resumes. It first checks the route planner on the maps alone, then, on the
 game it saved, `use_item` with Rare Candies, `fly`, a battle with three moves and `catch` (check_bag), then, on
 saves/cable-car.sav, `go` from Mt. Chimney's cable car station (check_cable_car), `catch` when the lead faints
-and who `battle` "auto" says fainted (check_faint), a lost or drawn battle as `train` tells it (check_lost), choice
+and who `battle` "auto" says fainted (check_faint), a lost or drawn battle as the tools tell and count it (check_lost), choice
 boxes as the screen shows them (check_boxes), `go` where the story shuts a road, on saves/wally.sav (check_blocked),
 that a reply carries what the game told during a long script: a beaten guardian that joins, an item handed over
 (check_told), a long box whole (check_long_text), which Pokémon Center `heal` picks (check_centers), the ways out of
@@ -22,6 +22,7 @@ minutes.
 Run it after changing play_tools.py, play/, harness.lua or mcp_server.py."""
 
 import asyncio
+import json
 import os
 import re
 import shutil
@@ -31,6 +32,7 @@ import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "agents" / "mcp"))
+sys.path.append(str(Path(__file__).resolve().parents[2] / "agents" / "players"))  # bosses.py, the tracker
 import play_tools
 from play.common import FLAG_IDS
 
@@ -227,9 +229,13 @@ def check_faint() -> None:
 
 def check_lost(save: Path) -> None:
     """A lost battle is said, on the game saved above (one Pokémon): by `train`, with and without `move`, and a draw
-    (both last Pokémon faint, by the foe's Explosion), which the game whites you out for too, by `train` and on a trip."""
+    (both last Pokémon faint, by the foe's Explosion), which the game whites you out for too, by `train`, on a trip and by
+    `catch`; and a drawn boss fight is a loss in the run's books (status.json, the journal, the five-losses rule) and a try
+    not won in the tracker (agents/players/bosses.py)."""
+    import bosses
     from play import wild
     from play.battles import settle
+    from play.common import ITEM_NAMES
     run = "check-lost"
     tools, call, g = continued(run, save)
     tools["go"](name=run, to="Route 101")
@@ -277,8 +283,45 @@ def check_lost(save: Path) -> None:
     rig(153)
     reply = settle(run, g, *g.advance(), [])
     assert reply.startswith("You lost and were taken to a Pokémon Center.\n") and "PokemonCenter_1F" in reply, reply
+
+    # `catch`: the Ball fails, then both faint.
+    again()
+    meet_wild(tools, g, run)
+    key = g.u32(g.save2() + g.key_at) & 0xFFFF
+    number = next(i for i, item in ITEM_NAMES.items() if item == "POKE_BALL")
+    g.e.write(g.save1() + g.bag_at + 4 * (g.pockets["Items"] + g.pockets["Key Items"]), struct.pack("<2H", number, 5 ^ key))
+    had = g.money()
+    rig(153)
+    reply = tools["catch"](name=run)
+    said = f"NOT caught, a draw (both last Pokémon fainted): you lost and were taken to a Pokémon Center (-¥{had - g.money()})."
+    assert had > g.money() and said in reply and "PokemonCenter_1F" in reply, f"wanted {said!r}, got:\n{reply}"
+
+    # A drawn boss fight: the draw is real; the books are told that the trainer was Roxanne, lost to four times before.
+    again()
+    meet_wild(tools, g, run)
+    g.battle = None
+    g.poll()
+    g.battle.update(kind="trainer", opponent="ROXANNE_1")
+    g.status["losses"]["ROXANNE_1"] = 4
+    rig(153)
+    reply = tools["battle"](name=run, action="auto")
+    reply += g.poll()  # the books are written by now, or are written here
+    assert not g.in_battle() and "Drew against" in reply, reply
+    status = json.loads((g.e.folder / "status.json").read_text())
+    journal = (g.e.folder / "journal.md").read_text()
+    assert status["losses"].get("ROXANNE_1") == 5, status["losses"]
+    assert "Lost to ROXANNE_1 (a draw): " in journal, journal
+    assert "that is loss 5 to ROXANNE_1" in reply, reply
     call("stop", "Stopped")
-    print("ok: a lost battle and a draw are said, by `train` and on a trip")
+
+    # The tracker: a draw is a try not won, it counts to the five losses, and it is no win over the Champion.
+    def fight(opponent: str, outcome: str) -> dict:
+        return {"kind": "trainer", "opponent": opponent, "outcome": outcome, "party": "A:50", "foe": "B:50", "start": "0", "end": "0"}
+
+    rows = [fight("ROXANNE_1", "drew")] * 5 + [fight("ROXANNE_1", "won"), fight("WALLACE", "drew")]
+    got = [t["result"] for t in bosses.tries("fire-average-0-check", rows, "", {"state": "done"})]
+    assert got == ["drew"] * 5 + ["won with help", "drew"], got
+    print("ok: a lost battle and a draw are said, by `train`, on a trip and by `catch`; a drawn boss fight is a loss")
 
 
 def check_blocked() -> None:
