@@ -16,9 +16,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | TATE_AND_LIZA | 3 | 2 | 1.7 | 2.3 | 15.0 |
 | JUAN | 3 | 2 | 2.3 | 2.7 | 17.7 |
 | WATTSON rematch | 3 | 3 | 1.0 | 5.0 | 8.7 |
+| JUAN rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
+| TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
+| FLANNERY rematch | 3 | 3 | 1.0 | 6.7 | 0.3 |
 | ROXANNE rematch | 2 | 1 | 1.0 | 1.0 | 2.0 |
 | BRAWLY rematch | 2 | 2 | 1.0 | 5.5 | 0.0 |
-| FLANNERY rematch | 2 | 2 | 1.0 | 5.5 | 0.0 |
 | NORMAN rematch | 1 | 1 | 1.0 | 5.0 | 0.0 |
 | WINONA rematch | 2 | 2 | 1.0 | 7.0 | 0.5 |
 | SIDNEY | 2 | 2 | 2.0 | 5.0 | 14.0 |
@@ -71,6 +73,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON rematch, try 1: won** (+7 above; before: 19 wild, 22 trainers, 96 min)
   - DELPHOX:64 VULPIX:61 CHARIZARD:65 CENTISKORCH:62 SCOVILLAIN:60 TALONFLAME:60
   - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **JUAN rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 20 min)
+  - TALONFLAME:60 VULPIX:62 CHARIZARD:66 CENTISKORCH:63 SCOVILLAIN:61 DELPHOX:64
+  - against CORSOLA:56 HUNTAIL:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **TATE_AND_LIZA rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 3 min)
+  - TALONFLAME:60 VULPIX:63 CHARIZARD:66 CENTISKORCH:63 SCOVILLAIN:61 DELPHOX:65
+  - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **FLANNERY rematch, try 1: won** (+9 above; before: 1 wild, 0 trainers, 5 min)
+  - TALONFLAME:61 VULPIX:63 CHARIZARD:67 CENTISKORCH:65 SCOVILLAIN:61 DELPHOX:65
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
 
 ## fire-average-1-all54
 
