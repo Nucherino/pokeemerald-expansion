@@ -15,12 +15,17 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 0 | 2.0 | 1.0 | 8.3 |
 | TATE_AND_LIZA | 3 | 2 | 1.3 | 2.3 | 11.7 |
 | JUAN | 3 | 3 | 1.0 | 3.0 | 9.3 |
-| WINONA rematch | 1 | 1 | 1.0 | 9.0 | 4.0 |
-| FLANNERY rematch | 2 | 2 | 1.0 | 9.5 | 0.0 |
-| WATTSON rematch | 2 | 2 | 1.0 | 9.5 | 2.0 |
-| NORMAN rematch | 2 | 1 | 1.0 | 11.0 | 0.0 |
+| WINONA rematch | 2 | 2 | 1.0 | 7.5 | 2.0 |
+| FLANNERY rematch | 3 | 3 | 1.0 | 8.3 | 0.0 |
+| WATTSON rematch | 3 | 3 | 1.0 | 8.0 | 4.0 |
+| NORMAN rematch | 3 | 2 | 1.0 | 9.0 | 0.0 |
 | ROXANNE rematch | 2 | 2 | 1.0 | 10.5 | 0.0 |
 | BRAWLY rematch | 2 | 2 | 1.0 | 11.5 | 0.0 |
+| SIDNEY | 2 | 2 | 1.5 | 8.0 | 16.5 |
+| PHOEBE | 2 | 2 | 1.5 | 7.5 | 0.0 |
+| GLACIA | 2 | 1 | 1.5 | 7.5 | 0.0 |
+| DRAKE | 2 | 2 | 1.0 | 6.0 | 0.0 |
+| WALLACE | 2 | 2 | 1.0 | 6.0 | 0.0 |
 
 ## fairy-average-0-all54
 
@@ -75,6 +80,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY rematch, try 1: won** (+12 above; before: 0 wild, 2 trainers, 4 min)
   - GARDEVOIR:63 AZUMARILL:68 CLEFAIRY:67 PRIMARINA:63 GRANBULL:70 GARDEVOIR:61
   - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **SIDNEY, try 1: won** (+5 above; before: 11 wild, 10 trainers, 51 min)
+  - AZUMARILL:72 GARDEVOIR:65 CLEFAIRY:71 PRIMARINA:66 GRANBULL:73 GARDEVOIR:66
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - AZUMARILL:72 GARDEVOIR:65 CLEFAIRY:72 PRIMARINA:67 GRANBULL:74 GARDEVOIR:66
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - AZUMARILL:73 GARDEVOIR:65 CLEFAIRY:72 PRIMARINA:67 GRANBULL:75 GARDEVOIR:67
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - AZUMARILL:74 GARDEVOIR:66 CLEFAIRY:73 PRIMARINA:68 GRANBULL:75 GARDEVOIR:67
+  - against KINGDRA:69 DURALUDON:69 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **WALLACE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - AZUMARILL:75 GARDEVOIR:66 CLEFAIRY:74 PRIMARINA:69 GRANBULL:76 GARDEVOIR:68
+  - against GOREBYSS:65 RELICANTH:65 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73
 
 ## fairy-average-1-all54
 
@@ -132,6 +152,30 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY rematch, try 1: won** (+11 above; before: 0 wild, 6 trainers, 7 min)
   - GARDEVOIR:63 GRANBULL:69 FLOETTE_RED:62 RAPIDASH_GALAR:61 DIANCIE:57 AZUMARILL:69
   - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **SIDNEY, try 1: won** (+9 above; before: 22 wild, 19 trainers, 90 min)
+  - GARDEVOIR:66 GRANBULL:77 RAPIDASH_GALAR:66 DIANCIE:62 FLOETTE_RED:69 AZUMARILL:75
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - GARDEVOIR:66 GRANBULL:78 RAPIDASH_GALAR:67 DIANCIE:62 FLOETTE_RED:69 AZUMARILL:75
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: lost** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - GARDEVOIR:66 GRANBULL:78 RAPIDASH_GALAR:67 DIANCIE:62 FLOETTE_RED:70 AZUMARILL:76
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **SIDNEY, try 2: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - GRANBULL:79 GARDEVOIR:66 RAPIDASH_GALAR:68 DIANCIE:63 FLOETTE_RED:71 AZUMARILL:77
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - GRANBULL:79 GARDEVOIR:66 RAPIDASH_GALAR:69 DIANCIE:63 FLOETTE_RED:71 AZUMARILL:77
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - GRANBULL:80 GARDEVOIR:67 RAPIDASH_GALAR:69 DIANCIE:64 FLOETTE_RED:72 AZUMARILL:78
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - GRANBULL:81 GARDEVOIR:67 RAPIDASH_GALAR:70 DIANCIE:64 FLOETTE_RED:72 AZUMARILL:78
+  - against KINGDRA:69 DURALUDON:69 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **WALLACE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 2 min)
+  - GRANBULL:82 GARDEVOIR:69 RAPIDASH_GALAR:71 DIANCIE:65 FLOETTE_RED:73 AZUMARILL:79
+  - against GOREBYSS:65 RELICANTH:65 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73
 
 ## fairy-average-2-all54
 
@@ -168,3 +212,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+2 above; before: 9 wild, 33 trainers, 84 min)
   - GRANBULL:60 DACHSBUN:55 CLEFAIRY:57 AZUMARILL:57 GRIMMSNARL:52 RAPIDASH_GALAR:56
   - against TENTACRUEL:55 LUDICOLO:56 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **WATTSON rematch, try 1: won** (+5 above; before: 8 wild, 11 trainers, 49 min)
+  - TAPU_FINI:56 DACHSBUN:60 GRANBULL:63 AZUMARILL:63 RAPIDASH_GALAR:62 CLEFAIRY:61
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 3 min)
+  - AZUMARILL:63 DACHSBUN:61 GRANBULL:64 TAPU_FINI:56 RAPIDASH_GALAR:63 CLEFAIRY:62
+  - against MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WINONA rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 5 min)
+  - CLEFAIRY:63 DACHSBUN:62 GRANBULL:64 TAPU_FINI:57 RAPIDASH_GALAR:64 AZUMARILL:64
+  - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **NORMAN rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 4 min)
+  - DACHSBUN:62 CLEFAIRY:63 GRANBULL:65 TAPU_FINI:57 RAPIDASH_GALAR:64 AZUMARILL:64
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58

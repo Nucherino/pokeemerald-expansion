@@ -7,3 +7,4 @@
 - [9:25, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road gate needs 3 legendary Pokemon faced (0 of 3) and 4 gym leader rematches; I don't know where the legendaries are or how the quest log counts them.
 - [9:44, 8 badges, Route115] Route 115 drought: the Weather Institute scientist says to go to Route 115 and look for a cave mouth, but I can't see a cave entrance on the Route 115 map.
 - [10:07, 8 badges, MarineCave_End] Where is the third legendary Pokemon needed to open Victory Road (legends faced 2 of 3 so far: Enamorus and Diancie)? Which legend is it and where do I find it?
+- [11:57, 8 badges, EverGrandeCity] Victory Road (B1F/B2F, Ever Grande) keeps looping back to Ever Grande City instead of reaching the Pokemon League; the Strength boulder at (22,25) on VictoryRoad_B1F won't push east from (21,25) and a breakable rock sits at (21,26).

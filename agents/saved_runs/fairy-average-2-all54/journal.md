@@ -73,3 +73,16 @@
 - [9:01, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GRANBULL:60 DACHSBUN:56 CLEFAIRY:58 AZUMARILL:58 GRIMMSNARL:53 RAPIDASH_GALAR:56.
 - [9:02, 8 badges, SootopolisCity_Gym_1F] [8:58, 8 badges (RAIN, Juan, Sootopolis), Sootopolis] Got Rain badge, TM95 Hydro Pump, HM07 Waterfall from Wallace. Caught Carbink (Rock/Fairy) -> in PC box1. Party: Granbull L60, Dachsbun L55, Clefairy L57, Azumarill L57, Grimmsnarl L52, Rapidash-Galar L56. Next: check state for next story step (Victory Road / Ever Grande / Elite Four).
 - [9:36, 8 badges, MarineCave_End] (auto) Caught: TAPU_FINI:55. Party: CLEFAIRY:61 DACHSBUN:59 GRANBULL:62 AZUMARILL:61 GRIMMSNARL:56 RAPIDASH_GALAR:60.
+- [9:45, 8 badges, Route118] Took over run at Route118, 8 badges, playtime 9:45. Team: Tapu Fini L56, Dachsbun L60, Granbull L63, Azumarill L62, Rapidash-Galar L61, Clefairy L61. Next: Victory Road needs 3 legends (2 of 3 done) and rematch 4 gym leaders (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan: 0 of 4 done).
+- [9:46, 8 badges, Route118] (auto) Caught: GRIMMSNARL:59. Party: TAPU_FINI:56 DACHSBUN:60 GRANBULL:63 AZUMARILL:62 RAPIDASH_GALAR:62 CLEFAIRY:61.
+- [9:47, 8 badges, Route118] (auto) Caught: MIME_JR:59. Party: TAPU_FINI:56 DACHSBUN:60 GRANBULL:63 AZUMARILL:62 RAPIDASH_GALAR:62 CLEFAIRY:61.
+- [9:48, 8 badges, Route118] (auto) Caught: DEDENNE:59. Party: TAPU_FINI:56 DACHSBUN:60 GRANBULL:63 AZUMARILL:63 RAPIDASH_GALAR:62 CLEFAIRY:61.
+- [9:51, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: TAPU_FINI:56 DACHSBUN:60 GRANBULL:63 AZUMARILL:63 RAPIDASH_GALAR:62 CLEFAIRY:61. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:55, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:58, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: AZUMARILL:63 DACHSBUN:61 GRANBULL:64 TAPU_FINI:56 RAPIDASH_GALAR:63 CLEFAIRY:62. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:01, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:07, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: CLEFAIRY:63 DACHSBUN:62 GRANBULL:64 TAPU_FINI:57 RAPIDASH_GALAR:64 AZUMARILL:64. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:11, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [10:16, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: DACHSBUN:62 CLEFAIRY:63 GRANBULL:65 TAPU_FINI:57 RAPIDASH_GALAR:64 AZUMARILL:64. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:20, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:27, 8 badges, TerraCave_End] (auto) Caught: DIANCIE:54. Party: AZUMARILL:66 CLEFAIRY:63 GRANBULL:67 TAPU_FINI:58 RAPIDASH_GALAR:65 DACHSBUN:62.

@@ -8,3 +8,4 @@
 - [8:49, 7 badges, SootopolisCity_PokemonCenter_1F] After reaching SkyPillar_Top (empty room, only stairs), the quest log still says climb the Sky Pillar to its top, then return to Sootopolis. I do not see Rayquaza or any event there.
 - [9:02, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokémon faced (0 of 3 so far) and 4 Gym Leaders rebeaten. Where are the legendaries (Kyogre/Groudon/Rayquaza/Latios/Regis/Jirachi/Deoxys etc.) and how do I find them?
 - [9:07, 8 badges, CaveOfOrigin_B1F] Victory Road is locked: it needs 3 legendary Pokémon faced and 4 gym leaders beaten again. I faced Enamorus here (1 of 3). Where are the other two legendaries, and where are the gym leaders to rematch?
+- [10:21, 8 badges, PetalburgCity_Gym] Victory Road needs 3 legendary Pokémon faced; the state says 2 of 3 are done and does not say where the third one is or how to face it.
