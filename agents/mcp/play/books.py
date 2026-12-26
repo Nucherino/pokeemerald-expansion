@@ -167,20 +167,22 @@ class KeepsBooks:
                     writer.writeheader()
                 writer.writerow(row)
             s["battles"] += 1
-            if outcome == "lost" and row["opponent"]:
+            lost = outcome in ("lost", "drew")  # a draw (both last Pokémon faint) whites you out like a loss
+            if lost and row["opponent"]:
                 s["losses"][row["opponent"]] = s["losses"].get(row["opponent"], 0) + 1
             if outcome == "caught" and row["kind"] == "wild" and getattr(self, "wild", 0) not in s.setdefault("owned", []):
                 s["owned"].append(self.wild)
-            if outcome in ("lost", "caught") and row["kind"] != "tutorial":
-                self.jot(f"(auto) {'Lost to ' + (row['opponent'] or 'a wild Pokémon') if outcome == 'lost' else 'Caught'}: {row['foe']}. Party: {row['party_after']}.")
+            if (lost or outcome == "caught") and row["kind"] != "tutorial":
+                told = f"Lost to {row['opponent'] or 'a wild Pokémon'}{' (a draw)' if outcome == 'drew' else ''}" if lost else "Caught"
+                self.jot(f"(auto) {told}: {row['foe']}. Party: {row['party_after']}.")
             if outcome == "won" and LEADER.match(row["opponent"]):
                 self.jot(f"(auto) Won against {row['opponent']}.")
             self.battle = None
-            if outcome == "lost" and row["opponent"] and s["losses"][row["opponent"]] >= STUCK_LOSSES:
+            if lost and row["opponent"] and s["losses"][row["opponent"]] >= STUCK_LOSSES:
                 self.warning = (f"\n\nNOTE: that is loss {s['losses'][row['opponent']]} to {row['opponent']}. It is recorded as a fight this team "
                                 "could not win. So the run can show the rest of the game, their Pokémon will have 1 HP from now on: heal, go back, "
                                 "win it and carry on with the story.")
-            elif outcome == "lost" and row["opponent"]:
+            elif lost and row["opponent"]:
                 # Said once, right after the loss: what a friend watching would say.
                 top = max((int(m.split(":")[1]) for m in row["foe"].split()), default=0)
                 self.warning = (f"\nNOTE: loss {s['losses'][row['opponent']]} of {STUCK_LOSSES} to {row['opponent']} ({row['foe']}). Change something before "

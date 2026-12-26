@@ -86,9 +86,16 @@ The redrawn screens come from scripts that read the original art from git, so th
 `monotype_summary_gfx.py`, `monotype_card_gfx.py`. `uv run tests/play/screens.py OUT` takes pictures of the menus from
 a saved game.
 
+Mock pictures of screen options, painted on real pictures and not built (the six screen tickets UI-009 and UI-018 to
+UI-022): `uv run app/dev_scripts/monotype_ui_options.py`; how to run it is at the top of the script.
+
 The Pokémon's richer colours are one rule in `app/dev_scripts/monotype_rich_palettes.py`; `make` applies it (nothing
 to run by hand, nothing to commit). `python3 app/dev_scripts/monotype_rich_palettes.py --check` puts every palette
 against the rule's guard rails and, where the game is built, compares the built palettes; CI runs it.
+
+Other looks for single Pokémon (tickets SPR-004 to 006, none in the game until the owner picks) are data in
+`app/dev_scripts/monotype_sprite_looks.py`: `uv run --with pillow app/dev_scripts/monotype_sprite_looks.py --sheet OUT`
+draws the comparison sheets, `--apply SPECIES VARIANT` writes one look into the game's pictures and palettes.
 
 A move's animation: `uv run tests/play/anim_sheet.py MOVE [MOVE…]` plays each move in a battle and writes a sheet (every
 fourth frame) and a GIF at the game's speed to `tests/play/results/anim/` (not in git). `--user` and `--target` pick the

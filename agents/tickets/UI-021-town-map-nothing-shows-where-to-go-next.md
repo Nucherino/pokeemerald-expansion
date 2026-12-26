@@ -18,3 +18,8 @@ tokens: 0
 Three options to draw: (A) a blinking mark on the next Gym or goal town; (B) a blinking ring around the player's icon; (C) both, with one line at the bottom naming the next goal, as the quest log's Next Step does.
 
 ## Log
+- Dec 26: options drawn (sheet UI-021.png, on the PokeNav's full map). A: a yellow arrow over the next Gym town.
+  B: a gold ring around your head icon. C: both, and 'Next: MAUVILLE GYM' where the bottom bar says POKeMON NAVIGATOR.
+  Both marks are meant to blink. The goal shown is an example for 2 Badges, taken from the Badge count as the quest
+  log's Next Step is. Zoomed view and Fly map not mocked. Suggested: C, it answers both complaints. Guess: A normal,
+  B small, C normal.

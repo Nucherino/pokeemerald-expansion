@@ -1,0 +1,24 @@
+---
+id: TXT-008
+team: text
+title: After Sky Pillar the log does not say where to go or stand
+status: building
+needs_owner: no
+size: small
+seen: 27
+found_by: text lead
+evidence: 27 games; Sootopolis; mentor.c badges == 7; SkyPillar_Top/scripts.inc:138
+tokens: 0
+---
+
+## What
+Two thin lines. (1) After the scene at the top of Sky Pillar, Next Step still says 'Climb the SKY PILLAR on ROUTE 131... Then return to SOOTOPOLIS CITY.', so players think the summit did nothing and climb again. (2) 'MAXIE and ARCHIE are still in the city. Hear them both out.' does not say they are the two at the Gym's door; some searched for Maxie. The rest of the 27 games' trouble is the tools' (TLS-043: the shut door and the Cave of Origin reported as a loop). Archie at the door is the story's. agents/results/agent_reports.md, 'Lost, and asked for help' (all54).
+
+## Proposed change
+Box: the quest log's text panel (app/src/monotype/quest_log.c): wraps itself at 220 px, about 38 characters a line, 4 lines a page, A turns the page. 
+1. badges == 7, VarGet(VAR_SKY_PILLAR_STATE) == 1 (set at the summit), before the 'Climb' line:
+   'The storm is not over. Go back to SOOTOPOLIS CITY.'
+   Check in play what the summit's scene shows, so the line agrees with it.
+2. 'The sky over SOOTOPOLIS is calm. MAXIE and ARCHIE stand by the GYM's door. Talk to them both.'
+
+## Log

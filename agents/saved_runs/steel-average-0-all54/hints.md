@@ -1,0 +1,7 @@
+- [0:53, 1 badges, Route104_MrBrineysHouse] Devon's goods are returned; the quest says to deliver the letter to a sailor who goes to Dewford, but Mr. Briney's boat / sailor isn't visible at Route104_MrBrineysHouse. Where is the boat to Dewford?
+- [2:37, 3 badges, RustboroCity_Gym] Rustboro Gym leader Roxanne is already beaten (flag set during an auto-played battle) but my trainer card shows only 3 badges, no Stone Badge. How do I get the Stone Badge now?
+- [8:35, 7 badges, Route128] Seafloor Cavern: after diving in, a submarine (4 tiles wide, labelled rival brendan objects) fills the only passage north; interacting says it is the stolen submarine. How do I get past it?
+- [8:55, 7 badges, SeafloorCavern_Room6] In Seafloor Cavern (Team Aqua), where do I find Archie or the next story step? Rooms 1, 5 and 6 explored; Room 6 is a water current maze with no visible trainer.
+- [9:41, 7 badges, NewMauville_Entrance] New Mauville's entrance door (NewMauville_Entrance, north) says 'The door is locked'; the quest says Aggron waits inside NewMauville_Inside for the Sky Pillar trials. How do I open this door?
+- [11:18, 7 badges, NewMauville_Entrance] New Mauville Entrance door (NewMauville_Entrance 4,1) says 'The door is locked' and the Sky Pillar trial 1 Aggron is inside NewMauville_Inside; how is the door unlocked?
+- [12:00, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokémon faced and 4 gym leaders re-beaten; where are the legends (the 'LEGENDS' entry) and what is the order to reach them?

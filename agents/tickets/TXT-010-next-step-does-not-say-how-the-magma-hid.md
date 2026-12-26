@@ -1,0 +1,21 @@
+---
+id: TXT-010
+team: text
+title: Next Step does not say how the Magma hideout on Jagged Pass opens
+status: building
+needs_owner: no
+size: small
+seen: 19
+found_by: text lead
+evidence: 19 games; Jagged Pass after Mt. Pyre; mentor.c badges == 6; JaggedPass/scripts.inc:39-63
+tokens: 0
+---
+
+## What
+Next Step says 'TEAM MAGMA hides on JAGGED PASS, below MT. CHIMNEY. Go there.' The entrance is a rock wall that opens only when you come by with the Magma Emblem, and the pass is walked downhill from the top, so players sweep it from below or see no door. The tools' hint says both ('ride the cable car... the Magma Emblem opens it'). agents/results/agent_reports.md, 'Lost, and asked for help' (all54).
+
+## Proposed change
+Box: the quest log's text panel (app/src/monotype/quest_log.c): wraps itself at 220 px, about 38 characters a line, 4 lines a page, A turns the page. 
+'The sea to MOSSDEEP is blocked. Ride the CABLE CAR up MT. CHIMNEY and walk down JAGGED PASS: the MAGMA EMBLEM opens their hideout.'
+
+## Log

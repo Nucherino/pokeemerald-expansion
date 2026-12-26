@@ -1,0 +1,24 @@
+---
+id: ANI-013
+team: animation
+title: Dragon Pulse and Water Pulse: the same thin rings, no hit at the end
+status: open
+needs_owner: yes
+size: normal
+seen: 12
+found_by: animation lead
+evidence: moves_all54.md: Dragon Pulse 94 uses in 9 games, Water Pulse 95 in 12; sheet: uv run tests/play/anim_sheet.py "Dragon Pulse" "Water Pulse"
+tokens: 0
+---
+
+## What
+Frames are those of the sheet at normal speed, Dragonite attacking Ampharos; frame 0 is the move's announcement. Two scripts (`gBattleAnimMove_DragonPulse`, `gBattleAnimMove_WaterPulse`) that look alike: small thin ovals travel from user to target. Dragon Pulse (305 frames): dim field, small blue rings one after another (144 to 216), the target turns red; no burst, no shake, for an 85-power move. Water Pulse (313 frames): turquoise field, tiny bubbles for a second (132 to 184), three white rings (188 to 232), a wobble; no splash on the target. Both about 5 s and soft.
+
+## Proposed change
+Each move gets its own shape; pick one per move.
+Dragon Pulse A: a stream of large rings and `gShadowBall`-sized orbs tinted violet, ending in a burst, screen shake and purple flash. B: dark background, the user glows, one big fast ball with trailing copies, inverted colours for 4 frames at the hit.
+Water Pulse A: shorter bubble start, bigger rings, then a water splash burst (the particles of Liquidation or Hydro Pump), blue flash, target shakes. B: one large ring that grows on the target three times, the screen rippling sideways, splash at the last.
+
+Show each alternative to the owner as a sheet and GIF next to today's (`uv run tests/play/anim_sheet.py MOVE`, both sides). Script only (`app/data/battle_anim_scripts.s`), no new art, sounds or C code; end every blend and background as it started. Nothing is changed in the game before the owner picks.
+
+## Log

@@ -8,7 +8,8 @@ questions, leaves the lab by its mat, walks to Route 101, travels to Oldale with
 the shop what it sells, stops and resumes. It first checks the route planner on the maps alone, then, on the
 game it saved, `use_item` with Rare Candies, `fly`, a battle with three moves and `catch` (check_bag), then, on
 saves/cable-car.sav, `go` from Mt. Chimney's cable car station (check_cable_car), `catch` when the lead faints
-and who `battle` "auto" says fainted (check_faint), a lost or drawn battle as `train` tells it (check_lost), choice
+and who `battle` "auto" says fainted (check_faint), what `catch` says when it did not weaken (check_weaken), a lost or
+drawn battle as the tools tell and count it (check_lost), choice
 boxes as the screen shows them (check_boxes), `go` where the story shuts a road, on saves/wally.sav (check_blocked),
 that a reply carries what the game told during a long script: a beaten guardian that joins, an item handed over
 (check_told), a long box whole (check_long_text), which Pokémon Center `heal` picks (check_centers), the ways out of
@@ -22,6 +23,7 @@ minutes.
 Run it after changing play_tools.py, play/, harness.lua or mcp_server.py."""
 
 import asyncio
+import json
 import os
 import re
 import shutil
@@ -31,8 +33,9 @@ import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "agents" / "mcp"))
+sys.path.append(str(Path(__file__).resolve().parents[2] / "agents" / "players"))  # bosses.py, the tracker
 import play_tools
-from play.common import FLAG_IDS
+from play.common import FLAG_IDS, MOVE_NAMES
 
 from mcp import ClientSession, StdioServerParameters
 from mcp.client.stdio import stdio_client
@@ -225,11 +228,62 @@ def check_faint() -> None:
     print("ok: catch stops when the lead faints; auto and a trip's lines say who fainted")
 
 
+def check_weaken() -> None:
+    """`catch` says why it throws at a wild Pokémon it did not weaken, passes a turn with no attack that could knock
+    it out, and says when the weakening hit did; on the cable car's save."""
+    run = "check-weaken"
+    tools, call, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
+    tools["go"](name=run, to="Route 112", fight=False)
+    meet_wild(tools, g, run)
+    start = g.e.folder / "states" / "weaken.ss"
+    g.e.command(f"savestate {start}")
+
+    def rig(move: int, hp: int = 0) -> int:
+        """Back to the start of the battle, the wild Pokémon rigged (and left with `hp` HP, of `hp`)."""
+        g.e.command(f"loadstate {start}")
+        g.e.command("wait 10")
+        g.fight, g.battle = False, None
+        mine = uncatchable(g, move)
+        if hp:
+            for field in (g.bm_hp, g.bm_max_hp):
+                g.e.write(mine + g.battle_mon_size + field, struct.pack("<H", hp))
+        return mine
+
+    mine = rig(45)  # MOVE_GROWL
+    g.e.write(mine + g.bm_level, bytes([120]))  # 20 levels over it
+    call("catch", "Balls: 1 thrown", balls=1)
+    mine = rig(45)
+    g.e.write(mine + g.bm_level, bytes([120]))
+    call("catch", "\nNot weakened: DRAGONAIR is 12 or more levels over it and might knock it out: send in a weaker one", balls=1)
+
+    # 4 HP, so that every attack might knock it out, and Dig, faster than yours: the Ball can't reach it the next turn,
+    # and the attack that passed that turn knocked it out.
+    mine = rig(91, hp=4)
+    g.e.write(mine + g.battle_mon_size + g.bm_moves - 6, struct.pack("<H", 999))  # Speed
+    reply = tools["catch"](name=run, balls=2)
+    for part in ("the battle is still on. Balls: 1 thrown", "Not weakened: any attack of DRAGONAIR might knock it out",
+                 "Stopped: A Ball can't reach it just now (Dig, Fly and the like), and no attack of yours is safe"):
+        assert part in reply, f"wanted {part!r}, got:\n{reply}"
+
+    # An attack worked out as harmless that knocks it out (as an Ability or a critical hit would)
+    rig(45, hp=4)
+    move = next(m for m, pp in g.battler(0)["moves"] if pp and g.damage(m))
+    g.damage = lambda m: 1.0 if m == move else 0.0
+    call("catch", f"DRAGONAIR's {MOVE_NAMES[move]} knocked it out")
+    del g.damage
+    call("stop", "Stopped")
+    print("ok: catch says why it did not weaken, and when its weakening knocked it out; no knock-out while a Ball can't reach")
+
+
 def check_lost(save: Path) -> None:
     """A lost battle is said, on the game saved above (one Pokémon): by `train`, with and without `move`, and a draw
-    (both last Pokémon faint, by the foe's Explosion), which the game whites you out for too, by `train` and on a trip."""
+    (both last Pokémon faint, by the foe's Explosion), which the game whites you out for too, by `train`, on a trip and by
+    `catch`; and a drawn boss fight is a loss in the run's books (status.json, the journal, the five-losses rule) and a try
+    not won in the tracker (agents/players/bosses.py)."""
+    import bosses
     from play import wild
     from play.battles import settle
+    from play.common import ITEM_NAMES
     run = "check-lost"
     tools, call, g = continued(run, save)
     tools["go"](name=run, to="Route 101")
@@ -277,8 +331,45 @@ def check_lost(save: Path) -> None:
     rig(153)
     reply = settle(run, g, *g.advance(), [])
     assert reply.startswith("You lost and were taken to a Pokémon Center.\n") and "PokemonCenter_1F" in reply, reply
+
+    # `catch`: the Ball fails, then both faint.
+    again()
+    meet_wild(tools, g, run)
+    key = g.u32(g.save2() + g.key_at) & 0xFFFF
+    number = next(i for i, item in ITEM_NAMES.items() if item == "POKE_BALL")
+    g.e.write(g.save1() + g.bag_at + 4 * (g.pockets["Items"] + g.pockets["Key Items"]), struct.pack("<2H", number, 5 ^ key))
+    had = g.money()
+    rig(153)
+    reply = tools["catch"](name=run)
+    said = f"NOT caught, a draw (both last Pokémon fainted): you lost and were taken to a Pokémon Center (-¥{had - g.money()})."
+    assert had > g.money() and said in reply and "PokemonCenter_1F" in reply, f"wanted {said!r}, got:\n{reply}"
+
+    # A drawn boss fight: the draw is real; the books are told that the trainer was Roxanne, lost to four times before.
+    again()
+    meet_wild(tools, g, run)
+    g.battle = None
+    g.poll()
+    g.battle.update(kind="trainer", opponent="ROXANNE_1")
+    g.status["losses"]["ROXANNE_1"] = 4
+    rig(153)
+    reply = tools["battle"](name=run, action="auto")
+    reply += g.poll()  # the books are written by now, or are written here
+    assert not g.in_battle() and "Drew against" in reply, reply
+    status = json.loads((g.e.folder / "status.json").read_text())
+    journal = (g.e.folder / "journal.md").read_text()
+    assert status["losses"].get("ROXANNE_1") == 5, status["losses"]
+    assert "Lost to ROXANNE_1 (a draw): " in journal, journal
+    assert "that is loss 5 to ROXANNE_1" in reply, reply
     call("stop", "Stopped")
-    print("ok: a lost battle and a draw are said, by `train` and on a trip")
+
+    # The tracker: a draw is a try not won, it counts to the five losses, and it is no win over the Champion.
+    def fight(opponent: str, outcome: str) -> dict:
+        return {"kind": "trainer", "opponent": opponent, "outcome": outcome, "party": "A:50", "foe": "B:50", "start": "0", "end": "0"}
+
+    rows = [fight("ROXANNE_1", "drew")] * 5 + [fight("ROXANNE_1", "won"), fight("WALLACE", "drew")]
+    got = [t["result"] for t in bosses.tries("fire-average-0-check", rows, "", {"state": "done"})]
+    assert got == ["drew"] * 5 + ["won with help", "drew"], got
+    print("ok: a lost battle and a draw are said, by `train`, on a trip and by `catch`; a drawn boss fight is a loss")
 
 
 def check_blocked() -> None:
@@ -937,6 +1028,7 @@ check_cable_car()
 with tempfile.TemporaryDirectory() as folder:
     check_boxes(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
 check_faint()
+check_weaken()
 with tempfile.TemporaryDirectory() as folder:
     check_lost(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
 check_blocked()

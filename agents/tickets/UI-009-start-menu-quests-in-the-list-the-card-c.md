@@ -8,7 +8,7 @@ size: small
 seen: 20
 found_by: the look after 18 finished games (Dec 24)
 evidence: git history: IDEAS.md at e6375810e8
-tokens: 0
+tokens: 253676
 ---
 
 ## What
@@ -20,3 +20,9 @@ Three options to draw: (A) QUESTS as a line in the list and the card listed as C
 ## Log
 - Dec 24: the owner did not pick it. Open it again if players keep asking.
 - Round of 54 games (ui lead): players keep asking. 20 games: the card is listed as the player's name (15), the QUESTS hint is easy to miss (11), the cursor's remembered place leads to Options or Save (5). Picture: screens.py START menu. agents/results/agent_reports.md 'Screens and menus'.
+- Dec 26: options drawn (sheet UI-009.png from app/dev_scripts/monotype_ui_options.py). A: QUESTS and CARD as lines in
+  the list, no corner box; eight rows fill the height exactly. OPTION is already last (EXIT is hidden once you have a
+  Pokemon). B: the corner box widened and given a second line, 'Next: WATTSON in MAUVILLE CITY'; the quest log's full
+  two-line goal does not fit one line, so short wordings are needed (all nine fit). C: an icon on every row, window one
+  tile wider, cursor on POKeMON. Suggested: A, it answers both big complaints (card under your name 15, hint missed
+  11) with the least new art. Guess: A small, B small, C normal.

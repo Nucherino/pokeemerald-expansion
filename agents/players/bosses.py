@@ -79,10 +79,10 @@ def tries(name: str, rows: list[dict], journal: str, status: dict) -> list[dict]
             result = r["outcome"]
             if result == "won" and lost.get(who, 0) >= 5:
                 result = "won with help"  # after five losses the game sets the boss's Pokémon to 1 HP
-            if who == "WALLACE" and result not in ("won", "lost", "won with help"):
+            if who == "WALLACE" and result not in ("won", "lost", "drew", "won with help"):
                 # The game goes from the Champion's last Pokémon to the credits, so the battle that won has no result.
                 result = "won" if "EverGrandeCity_HallOfFame]" in journal or status.get("state") == "done" else "unfinished"
-            lost[who] = lost.get(who, 0) + (result == "lost")
+            lost[who] = lost.get(who, 0) + (result in ("lost", "drew"))  # a draw whites you out too
             top = max(mine, default=0)
             out.append({"run": name, "type": kind.upper(), "starter": starter, "boss": who, "try": count[who], "result": result,
                         "party": r["party"], "boss_team": r["foe"], "top": top, "average": round(sum(mine) / max(1, len(mine)), 1),
@@ -168,7 +168,7 @@ def main() -> None:
         cost = []
         for ts in by_run.values():
             win = next((i for i, t in enumerate(ts) if t["result"] == "won"), None)
-            if ts[0]["result"] == "lost" and win:
+            if ts[0]["result"] in ("lost", "drew") and win:
                 cost.append((win + 1, sum(t["wild_before"] for t in ts[1:win + 1]), sum(t["trainers_before"] for t in ts[1:win + 1]),
                              ts[win]["top"] - ts[0]["top"], sum(t["minutes_before"] for t in ts[1:win + 1])))
         med = [median([c[k] for c in cost]) for k in range(5)]
