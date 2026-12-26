@@ -108,3 +108,8 @@
 - [10:23, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 3. Party: GARCHOMP:55 HUNTAIL:54 GOODRA:55 CYCLIZAR:55 DRAGONITE:59 NOIVERN:60. Theirs: AZUMARILL:53 LAPRAS:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56.
 - [10:24, 7 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to JUAN_1: AZUMARILL:53 LAPRAS:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56. Party: GARCHOMP:55 HUNTAIL:54 GOODRA:55 CYCLIZAR:56 DRAGONITE:59 NOIVERN:60.
 - [10:36, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 4. Party: GOODRA:57 HUNTAIL:56 GARCHOMP:56 CYCLIZAR:57 DRAGONITE:60 NOIVERN:61. Theirs: AZUMARILL:53 LAPRAS:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56.
+- [10:39, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 4. Party: GOODRA:57 HUNTAIL:56 GARCHOMP:57 CYCLIZAR:57 DRAGONITE:60 NOIVERN:61. Theirs: AZUMARILL:53 LAPRAS:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56.
+- [10:40, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [10:40, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GOODRA:58 HUNTAIL:57 GARCHOMP:57 CYCLIZAR:57 DRAGONITE:61 NOIVERN:62.
+- [10:41, 8 badges, SootopolisCity_Gym_1F] [Badge 8, Rain Badge from Juan] Juan beaten on try 5 with Noivern (Air Slash) finishing. Juan's post-battle text says the League now requires three Hoenn legendaries plus four Gym Leaders' vouching after a rematch; the Cave of Origin is the next stop. Party: Noivern 62, Dragonite 61, Goodra 58, Huntail 57, Garchomp 57, Cyclizar 57. Garchomp fainted in the last battle, needs healing.
+- [10:46, 8 badges, CaveOfOrigin_B1F] (auto) Caught: LATIOS:50. Party: NOIVERN:63 HUNTAIL:58 GARCHOMP:57 CYCLIZAR:58 DRAGONITE:62 GOODRA:59.
