@@ -1,0 +1,1 @@
+- [7:33, 6 badges, Route134] Next says CAPT. STERN needs me at the HARBOR in Slateport City, but Stern is not in the shipyard building, Route 109 or the Slateport streets I checked; where is he?

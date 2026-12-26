@@ -63,3 +63,15 @@
 - [5:54, 6 badges, MagmaHideout_4F] Beat Maxie at Magma Hideout (auto). Caught Charcadet (in PC box). Lost a wild Delphox by KO before catch—lesson: don't KO a catch target. Party: Rapidash 43, Vulpix 45, Darmanitan 44, Talonflame 43, Charizard 51, Growlithe 42. Next: heal, then Mossdeep via Surf.
 - [5:57, 6 badges, SlateportCity_PokemonCenter_1F] [5:57, 6 badges, SlateportCity_Harbor] Resumed. Team: Rapidash 43, Vulpix 45, Darmanitan 44, Talonflame 43, Charizard 51, Growlithe 42. Plan: heal, then Lilycove cove (Team Aqua, surf cave), then Mossdeep.
 - [6:06, 6 badges, LilycoveCity_PokemonCenter_1F] [6:05, 6 badges, LilycoveCity] Beat Aqua hideout (Matt, grunts). Archie left by sea toward cave under sea beyond Lilycove. Next: find Archie's cave by Surf (Mossdeep route). Healing.
+- [6:27, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: CHARIZARD:53 VULPIX:47 DARMANITAN_STANDARD:45 TALONFLAME:45 RAPIDASH:45 GROWLITHE:43. Theirs: CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51.
+- [6:32, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:32, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: CHARIZARD:53 VULPIX:47 DARMANITAN_STANDARD:47 TALONFLAME:45 RAPIDASH:46 GROWLITHE:45.
+- [6:32, 7 badges, MossdeepCity_Gym] [6:30, 7 badges, MossdeepCity_Gym] Beat Nicholas, Virgil, Hannah, Nate, Sylvia and the twins Tate&Liza (Mind Badge, TM45 Calm Mind). Auto battle with the twins took 4 fire types down; healed at Mossdeep PC first. Next: Blaine's call about a Talonflame guardian on Fiery Path (Route 112), then Archie's cave by Surf, Sootopolis/Seafloor side. Team: Charizard L53, Vulpix L47, Darmanitan L45, Talonflame L45, Rapidash L45, Growlithe L43.
+- [6:41, 7 badges, MossdeepCity_StevensHouse] [6:41, 7 badges, MossdeepCity_StevensHouse] Steven fight done (Maxie/Tabitha beaten at Space Center). Got HM08 Dive from Steven. Healed. Next: Dive on Route 128 to Seafloor Cavern (Team Aqua/Archie).
+- [6:42, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:43, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:05, 7 badges, SeafloorCavern_Room5] (auto) Boulders in SeafloorCavern_Room5 were in the way and the tool took them off the map (the pushes are not played).
+- [7:07, 7 badges, SeafloorCavern_Room5] (auto) Caught: HOUNDOOM:49. Party: CHARIZARD:56 VULPIX:48 DARMANITAN_STANDARD:49 TALONFLAME:48 RAPIDASH:48 GROWLITHE:47.
+- [7:11, 7 badges, SeafloorCavern_Room5] (auto) Caught: TURTONATOR:49. Party: CHARIZARD:57 VULPIX:49 DARMANITAN_STANDARD:49 TALONFLAME:48 RAPIDASH:48 GROWLITHE:47.
+- [7:13, 7 badges, SeafloorCavern_Room4] (auto) Caught: MAROWAK_ALOLA:49. Party: CHARIZARD:57 VULPIX:49 DARMANITAN_STANDARD:49 TALONFLAME:48 RAPIDASH:49 GROWLITHE:47.
+- [7:20, 7 badges, SeafloorCavern_Room1] (auto) Caught: INFERNAPE:49. Party: CHARIZARD:57 VULPIX:49 DARMANITAN_STANDARD:49 TALONFLAME:48 RAPIDASH:49 GROWLITHE:47.

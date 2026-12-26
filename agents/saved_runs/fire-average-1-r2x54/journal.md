@@ -69,3 +69,9 @@
 - [6:12, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: TYPHLOSION:46 NINETALES:43 TURTONATOR:40 ARCANINE:40 DELPHOX:42 PANSEAR:40.
 - [6:12, 6 badges, FortreeCity_Gym] [6:15, 6 badges, FortreeCity_Gym] Beat Winona (Feather Badge, TM92 Brave Bird). Won with Turtonator (Dragon Pulse/Flamethrower), Ninetales (Incinerate), Typhlosion (Lava Plume vs Tropius/Skarmory). Party: Typhlosion L46, Ninetales L43, Delphox L42, Turtonator L40, Arcanine L39, Pansear L40. Incineroar L34 in PC box. Next: Rustboro/Mossdeep or next story step via quest log.
 - [6:26, 6 badges, MtPyre_Exterior] (auto) Caught: RAPIDASH:42. Party: DELPHOX:44 NINETALES:44 TURTONATOR:42 ARCANINE:42 TYPHLOSION:48 PANSEAR:41.
+- [6:36, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:45, 6 badges, MagmaHideout_2F_1R] (auto) Caught: PYROAR:42. Party: TURTONATOR:43 NINETALES:45 DELPHOX:44 ARCANINE:42 TYPHLOSION:49 PANSEAR:42.
+- [6:54, 6 badges, MagmaHideout_2F_1R] (auto) Caught: TORKOAL:42. Party: TYPHLOSION:49 NINETALES:46 DELPHOX:45 ARCANINE:43 TURTONATOR:44 PANSEAR:42.
+- [6:59, 6 badges, MagmaHideout_2F_1R] (auto) Caught: PONYTA:39. Party: PANSEAR:43 NINETALES:46 DELPHOX:45 ARCANINE:43 TURTONATOR:44 TYPHLOSION:50.
+- [7:32, 6 badges, LavaridgeTown_PokemonCenter_1F] [7:30ish, 6 badges, MagmaHideout_4F] Beat Maxie (Magma Hideout). Delphox fainted in the fight, healing. Next story: Magma Emblem obtained; go to Mt Chimney cable car -> Jagged Pass -> Mossdeep route is blocked by sea until Surf/Dive? Check Next.
+- [7:42, 6 badges, LilycoveCity_PokemonCenter_1F] [7:42, 6 badges, LilycoveCity_PokemonCenter] Beat Maxie, Stern's submarine scene, Matt (Aqua Hideout). Aqua boss Archie is in underwater cave beyond Lilycove (optional chase per Next). Party: Delphox L47, Ninetales L48, Turtonator L45, Arcanine L45, Pansear L43, Typhlosion L51. Next: Mossdeep Gym (twins Tate & Liza, psychic).
