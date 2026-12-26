@@ -1,34 +1,39 @@
-# Agent reports, Dec 26 11:20
+# Agent reports, Dec 26 11:35
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (0)
 
-## Issues (4)
+## Issues (5)
 
-### ghost-average-0-r3x54 (5 badges, playing)
+### ghost-average-0-r3x54 (6 badges, playing)
 - **0:34 RustboroCity_PokemonCenter_1F**: Ghost/Poison Gastly L14 (35 HP) was KO'd in 2 turns by a wild Poochyena L10 on Route 104. Dark-type moves are super effective on Ghost, and the wild battle was not one I could choose; a monotype Ghost team gets hit hard by Dark (Poochyena, Houndour, Sableye, Mightyena) with few resistances.
 - **0:57 RustboroCity_PokemonCenter_1F**: Train on Route 104: lost to a wild Taillow (Lv11) after 58 turns with Duskull Lv14 (Ghost). Ghost moves against a Normal/Flying Taillow are weak, and the auto-train kept trading turns with no finish. A Ghost-only team has almost no damage against Normal types; more damaging Ghost moves or a clearer warning would help.
 - **4:07 RustboroCity_PokemonCenter_1F**: Petalburg Gym (Norman, all-Normal team) is a wall for a pure Ghost-type party: Normal moves do nothing to Ghost types, but Norman's Vigoroth/Slaking/Kecleon carry Dark moves (Feint Attack, Shadow Sneak) that are super effective on every Ghost, and Slaking's Feint Attack one-shots an 85 HP Corsola. Our only real damage is Dark (Payback/Thief) and Flying (Air Slash), since Ghost moves are useless vs Normal; TM99 Overheat cannot be learned by any Ghost. Lost three times (Lv32-34 team vs Lv31-35).
 
-### ghost-average-1-r3x54 (4 badges, playing)
+### ghost-average-1-r3x54 (5 badges, playing)
 - **1:26 GraniteCave_B2F**: catch(HOOTHOOT, balls=4) on a full-HP wild Hoothoot (Lv17, Ghost/Flying): the tool threw 4 Poké Balls without weakening it ("Not weakened: any attack might knock it out"), all failed, then the next Shadow Sneak fainted it. Wasted balls; better to weaken first or say so before throwing.
+
+### ghost-average-2-r3x54 (5 badges, playing)
+- **6:41 PetalburgCity_PokemonCenter_1F**: Rival MAY on Route 119 (Shiftry L28, Liepard L28, Linoone-Galar L28, Houndoom L30) beat a party of L40-43 Ghost types in 16 turns on auto play. Ghost moves are resisted by Dark types in this hack (Ghost vs Dark x0.5), and the Normal Linoone takes nothing from Ghost, so a monotype Ghost team has almost no good attack against this rival. Auto may have also chosen poorly; the rival deserves a clearer warning or a counter-pick option for ghost players.
 
 ## Ideas (0)
 
-## Reviews (12)
+## Reviews (14)
 
-### ghost-average-0-r3x54 (5 badges, playing)
+### ghost-average-0-r3x54 (6 badges, playing)
 - **1:26 RustboroCity_Gym**: 6/10. Beating Roxanne with an all-Ghost team felt good once the Thief TM and Payback gave us something to hit with, but Ghost is neutral against all her Rock types, so the early stretch is a grind of low-damage hits. Route 104 wilds (L6-11) give almost no experience at L17-20, so training sessions drag and get interrupted by fainting every few battles. The Exp Share helps, but levelling up for a Gym felt slow and repetitive. Our Ghost picks (Gastly, Shuppet, Duskull) are fun and look distinct, but the team felt underpowered against a boss whose team is only a few levels above, and I had to lose once to learn that.
 - **2:07 DewfordTown_Gym**: 6/10. Ghost monotype is fun in principle: Fighting moves can't touch our Ghosts, and Duskull's priority Shadow Sneak and Gastly's Lick carry fights. But Brawly's gym was a grind: Knock Off (Dark) from Makuhita and Machop one-shots Ghosts, and it hits 1.5x when the target holds an item, which we only learned after losing Gastly from full HP. The team felt weak at this stage because our only real damage is 30-40 power Ghost moves, and it took a near-wipe and a lucky Astonish crit to win. Our Ghosts look good, but more Ghost options (or a way to learn Night Shade/Shadow Ball earlier) would make bosses feel fair rather than a coin flip.
 - **2:40 MauvilleCity_Gym**: 8/10. Badge 3 (Dynamo) won vs Wattson with Drifloon and Shuppet, and the door-trap gym with the joke lines was a nice moment. The Ghost-only idea works: catching Drifloon, Noctowl and Bramblin on Route 110 felt rewarding, and Gastly evolving into Haunter mid-trip was a good surprise. Team felt strong against bosses once levelled (Wally, May, Wattson all went smoothly with auto), but Normal and Fighting foes are a real wall since Ghost moves do nothing to Normal and Ghost is resisted by Dark, so Payback/Thief carry a lot. Route 110 trainers chained me through several fights on one go, which was fine, though the Dark-type Knock Off from Brawly earlier was brutal on my fragile early team.
 - **3:37 LavaridgeTown_Gym_1F**: 8/10: the Ghost-only monotype is a fun, distinctive challenge, and the Gym leaders so far (Wattson, Flannery) felt beatable with careful team building. Flannery's fight was long (14 turns) and the Ghost team was ground down, so more healing options or a cleaner way to heal the party mid-gym would help. Lavaridge route trainers gave good XP. Ghosts are neutral to fire and electric, which makes the early gyms pleasant, though the team's weakness to Dark and frequent fainting in auto play is the main pressure point.
 - **4:52 PetalburgCity_WallysHouse**: 6/10 for the Balance Badge fight: Norman's Slaking (Lv35) is the wall, and our all-Ghost team has to grind to about Lv37-39 before it can win. The grind at Route 116 was steady and gave the team evolutions (Gengar, Dusclops, Banette) that felt like rewards. Losing four times to Norman before I understood the Normal immunity was frustrating, because nothing in the Gym tells you the Ghost team needs Dark/Psychic/Flying coverage. Once the team was around Lv38, the rematch was a clear win with auto battle. Our side felt strong enough at the end, but the Normal type matchup needed a lot of levelling to get over.
+- **5:50 FortreeCity_Gym**: 8/10. The Ghost monotype is fun once the team is built, and Winona's flying team feels like a real test. The stretch was long grinding: Norman's Slaking and May's Houndoom Dark moves wiped us several times because Ghost is weak to Dark. Winona's Pelipper and Swablu were won with Shadow Sneak priority and luck at low HP. Our Ghost moves are only neutral against flying types, so the team felt strong but thin against bosses; more Psychic or Dark options would help.
 
-### ghost-average-1-r3x54 (4 badges, playing)
+### ghost-average-1-r3x54 (5 badges, playing)
 - **1:01 RustboroCity_PokemonCenter_1F**: 6/10 — First gym was winnable with a ghost team, though Roxanne's rock team resists most of our ghost moves, so it felt like a grind. Duskull on Route 116 was a nice early catch. Team felt underpowered until Litwick hit L19; wild levels are quite low for the gym.
 - **2:05 MauvilleCity_Gym**: 6/10 for the third badge: the Mauville gym is fun, with rigged door traps and a Wattson who has a good line. The ghost monotype is a clever restriction, but in practice the team is only three Pokémon (Duskull, Lampent, Shuppet) and catches of ghosts are rare on the routes, so every fight leans on the same few and they faint a lot. Wally's Corsola Galar and Brambleghast hit ghosts hard with Hex and took out a full-HP Duskull in one turn, which felt unfair for a rival fight. The Exp. Share helped levels climb quickly, and the Pokémon Centers on the way made the trip easy. I'd like more ghost encounters early (e.g. Gastly/Haunter on a route) so the team can be built.
 - **4:12 LavaridgeTown_Gym_1F**: 6/10 The stretch from Mauville to Lavaridge was a grind of losses: Maxie and Flannery both beat us repeatedly, and it took several tries each to learn which of our Pokémon could actually hurt their all-Fire and all-Ground teams. Once we knew to bring a Water move (Scald) and Ghost/Shadow Ball, the fights became satisfying, and the Exp. Share kept the whole team levelling. What dragged was that many of our Ghost-type moves are neutral against Fire, so the team feels weak to bosses until you find the right TM. Our Ghost/Fire and Grass/Ghost Pokémon felt powerful once they had coverage, but Poltchageist died to one Lava Plume because Grass is weak to Fire.
+- **4:50 PetalburgCity_WallysHouse**: 8/10. Solving Norman's Normal-type gym was the best part: Ghost moves do nothing there, so you have to find Dark moves (Thief, Knock Off, Foul Play, Dark Pulse) and it felt like a real puzzle. The Ghost-only theme gives a distinct identity, and Lampent, Banette and Poltchageist feel strong. It dragged a bit with two losses to Norman because the Dark-move gap wasn't obvious until I had lost twice. Kecleon's Color Change flipping type mid-fight and Slaking's Feint Attack one-shotting a full Banette were surprising, and the team felt powerful but fragile against the boss's damage.
 
 ### ghost-average-2-r3x54 (5 badges, playing)
 - **0:38 RustboroCity_Gym**: 8/10. Roxanne's gym was a fun first fight, and the Ghost-only team made it feel like a real challenge. The Rock Tomb TM and the Stone Badge arrived at a good moment. The slow part was the Petalburg gym visit, where Norman tells you to come back later, so the gym sends you on without a battle. Ghost monotype felt thin with only Shuppet and Greavard so far, and Ghost moves are neutral against Rock, so the team relied on Lick and Night Shade. It felt powerful enough, but I want more Ghost catches before the next gym.
@@ -36,16 +41,18 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **2:10 MauvilleCity_Gym**: 8/10. Ghost monotype is a fun, distinctive constraint: the team feels like a real identity rather than a gimmick, and Brawly and Wattson were beatable with a mix of Ghost, Grass/Ghost and a Corsola. Wattson's Electric team was harder to read because Ghost moves are neutral against Electric, so the team leaned on Greavard's Dig and Corsola's Ancient Power and felt thin there. The rival fights at Mauville were tough and the Pokémon Center loop was the only way to keep up. Overall the progression feels rewarding and the pacing is fair.
 - **3:37 LavaridgeTown_PokemonCenter_1F**: 8/10. The monotype Ghost challenge is distinctive and fun, and evolving Phantump, Drifloon and Greavard into Trevenant, Drifblim and Houndstone gave a real sense of progress. Wally, Maxie and Flannery were tense fights that felt earned, with a sensible level curve. Downsides: Ghost teams are weak to Dark and Ghost moves, and a leader like Jace's Ponyta can knock out two Pokémon in a row, so healing trips are frequent. Once levels caught up, the team felt powerful against bosses.
 
-## Screens and menus (7)
+## Screens and menus (9)
 
-### ghost-average-0-r3x54 (5 badges, playing)
+### ghost-average-0-r3x54 (6 badges, playing)
 - **2:07 DewfordTown_PokemonCenter_1F**: Pokédex list screen: the header "Seen 37 Own 4 Ghost caught 3/67" is cramped and unexplained, and the counter means little to a monotype player (what counts as Ghost, and why 67?). The list shows dashes for unseen species with no sign which are Ghost types, so you scroll blind. Change: a clear "Ghost types: 3/67 caught" label, a Ghost-type filter or icon on each row, and the A INFO prompt pressed on a Nidoran shows nothing new, so the info page is hard to find.
 - **2:40 MauvilleCity_Gym**: The Pokédex info page (after a catch) shows types and weaknesses as small coloured tags in one line that are hard to read at a glance; a clearer weakness list with the 'x2 / x0.5' values would help a Ghost-type player choose moves.
 - **4:52 PetalburgCity_WallysHouse**: The battle party screen shows HP as 0/71 for fainted Pokémon, but the post-fight state list doesn't say which ones are fainted versus simply low. The "Able to fight" line is the only clear sign, and it is easy to miss during a loss. Suggest a fainted marker or a clearer heal reminder after a loss.
+- **5:50 FortreeCity_Gym**: Battle item use: in a battle, `item SUPER_POTION 1` was refused ("would have no effect, or can't be used here") even with a Pokémon at 22/107 HP, so there is no clear way to heal mid-fight through the bag. Could the bag in battle list and allow Potions on your party, or say why it is refused.
 
-### ghost-average-1-r3x54 (4 badges, playing)
+### ghost-average-1-r3x54 (5 badges, playing)
 - **2:05 MauvilleCity_Gym**: The battle switch prompt after a faint only says "Able to fight" and an unclear number; the party numbering in state (1. DUSKULL...) differs from what the switch menu shows, and when the Lampent showed 0/69 in state it was ambiguous whether it was fainted. Clearer: mark fainted Pokémon as FAINTED in state and list the switch menu by name with HP.
 - **4:12 LavaridgeTown_Gym_1F**: The battle move list shows PP but not the move's type effectiveness, and with several Ghost moves that are neutral vs Fire it is hard to tell which move to pick before a fight. A small type-effectiveness hint or the move's type colour on the battle move menu would help. I did not open the Options menu (rules).
+- **4:50 PetalburgCity_WallysHouse**: START menu: the list is clear, but QUESTS is only reachable by a SELECT hint in the top-left corner that is easy to miss, and the menu gives no icons or labels for what each entry does. Change: put QUESTS as a visible entry in the list with a short line under it of the current goal (like "Next: fifth badge"), and add small icons per entry in the game's card style.
 
 ### ghost-average-2-r3x54 (5 badges, playing)
 - **1:24 DewfordTown_Gym**: START menu: a plain vertical list (POKéDEX, POKéMON, BAG, POKéNAV, trainer name, SAVE, OPTION) with the QUESTS hint only in a small box at the top left when SELECT is pressed. The quest log is hidden behind SELECT, so a new player won't find it; a visible 'Quests' entry, with the current 'Next' line, would help. Icons next to each entry would make it look more modern.
@@ -53,6 +60,6 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Lost, and asked for help (1)
 
-### ghost-average-1-r3x54 (4 badges, playing)
+### ghost-average-1-r3x54 (5 badges, playing)
 - **1:04 PetalburgCity_Gym**: After Roxanne and Petalburg Gym (needs 4 badges), the quest says chase Team Aqua east along Route 116 but Verdanturf and Slateport are unreachable; where do I go next?
 

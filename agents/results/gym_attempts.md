@@ -11,7 +11,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | BRAWLY | 3 | 1 | 2.0 | 3.0 | 4.3 |
 | WATTSON | 3 | 3 | 1.0 | 1.7 | 2.7 |
 | FLANNERY | 3 | 2 | 1.7 | -0.3 | 19.0 |
-| NORMAN | 3 | 0 | 5.0 | 4.0 | 50.0 |
+| NORMAN | 3 | 0 | 4.3 | 3.7 | 34.0 |
+| WINONA | 1 | 1 | 1.0 | -1.0 | 4.0 |
 
 ## ghost-average-0-r3x54
 
@@ -51,6 +52,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 5: won** (+4 above; before: 74 wild, 0 trainers, 32 min)
   - GENGAR:39 DUSCLOPS:38 BANETTE:37 DRIFBLIM:35 NOCTOWL:37 CORSOLA_GALAR:36
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (-1 above; before: 4 wild, 28 trainers, 56 min)
+  - CURSOLA:43 DUSCLOPS:44 BANETTE:42 DRIFBLIM:40 NOCTOWL:42 GENGAR:44
+  - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## ghost-average-1-r3x54
 
@@ -77,6 +81,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34
 - **NORMAN, try 1: lost** (+2 above; before: 2 wild, 9 trainers, 18 min)
   - NOCTOWL:32 DUSKULL:36 POLTCHAGEIST_COUNTERFEIT:33 YAMASK:33 LAMPENT:37 SHUPPET:36
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 2: lost** (+3 above; before: 0 wild, 0 trainers, 3 min)
+  - NOCTOWL:33 DUSCLOPS:37 POLTCHAGEIST_COUNTERFEIT:33 COFAGRIGUS:34 LAMPENT:38 BANETTE:37
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 3: won** (+3 above; before: 0 wild, 0 trainers, 1 min)
+  - NOCTOWL:33 DUSCLOPS:37 POLTCHAGEIST_COUNTERFEIT:33 COFAGRIGUS:34 LAMPENT:38 BANETTE:37
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
 
 ## ghost-average-2-r3x54
