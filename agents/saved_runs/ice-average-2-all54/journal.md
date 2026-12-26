@@ -67,3 +67,4 @@
 - [6:52, 6 badges, MtPyre_Summit] [6:52, 6 badges, MtPyre_Summit] Got Magma Emblem (Archie took Red Orb at summit). Caught Arctibax (Dragon/Ice, in PC box 1). Next: Team Magma on Jagged Pass below Mt Chimney.
 - [6:53, 6 badges, MtPyre_1F] (auto) Caught: SANDSHREW_ALOLA:42. Party: WALREIN:49 BEARTIC:46 VANILLUXE:41 BEARTIC:45 BEARTIC:44 GLACEON:45.
 - [7:10, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:26, 6 badges, SlateportCity_Harbor] [7:26, 6 badges, Slateport Harbor] Beat Maxie at Magma Hideout (Mt Pyre side). Archie stole Submarine Explorer 1 in Slateport; Next says Team Aqua hides in Lilycove cove cave (Surf). Team: Walrein L52, Beartic L47/47/46, Vanilluxe L43, Glaceon L46. Remember Walrein Surf 0-15 PP.
