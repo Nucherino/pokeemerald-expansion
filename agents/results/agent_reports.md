@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 01:10
+# Agent reports, Dec 26 01:25
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -57,7 +57,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### normal-average-2-all54 (8 badges, playing)
 - **7:38 MossdeepCity_PokemonCenter_1F**: PokéNav Hoenn Map (full view): the map is clear, but the towns are only dots and red markers with no names until you move the cursor onto one, so you have to hunt for where you are and where the next gym is. The one change I'd make is to label the towns on the map, or show the current town and the next gym by name at a fixed spot. The bottom bar (ZOOM / CANCEL) is also tiny and hard to read.
 
-## Lost, and asked for help (24)
+## Lost, and asked for help (27)
 
 ### normal-average-0-all54 (8 badges, playing)
 - **0:07 Route103**: On Route 103 the rival (Prof. Birch's child, a boy) is there but when I talk to him he only says "My POKéMON is staggeringly tired… I should have brought a POTION…" and never starts a battle; he keeps walking around. How do I trigger the rival battle?
@@ -70,6 +70,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:23 CaveOfOrigin_B1F**: Cave of Origin in Sootopolis: where is Groudon, and how do I get past B1F to reach it (no B2F exit found, no Strength or Surf route shown)?
 - **10:32 Route111**: Desert Ruins door at Route 111 (29,87) is blocked by a big rock; the go tool says it is going round in a loop. Where do I find the three legendary Pokemon and how do I open this?
 - **10:37 Route115**: Which storm-revealed caves hold the three legendaries (Regi trio) needed to open Victory Road, and how do I reach them?
+- **12:44 EverGrandeCity**: Ever Grande City: after Victory Road, the way north to the Pokemon League is not found; go says the road to the League loops back into Victory Road and there is no walkable path from the town to (12,22).
+- **13:08 VictoryRoad_B1F**: Route from Ever Grande City south part to the Pokemon League: go tool loops through VictoryRoad_B1F boulder puzzle; rival Brendan stands at EverGrandeCity (18,6) blocking the way north.
 
 ### normal-average-1-all54 (8 badges, done)
 - **1:29 SlateportCity_SternsShipyard_2F**: Dock asks me to find Captain Stern to deliver Devon Goods, but Stern is not in Stern's Shipyard 1F or 2F. Where is he?
@@ -88,4 +90,5 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:21 EverGrandeCity**: Victory Road is closed: the League wants three Hoenn legendary Pokémon faced and four Gym Leaders rematched. Where are the legendaries (the 'LEGENDS' entry) and how do I find them?
 - **10:10 Route118**: Terra Cave (TerraCave_End) on Route 119 is blocked: going round in a loop. Which person or event opens the way to the second storm legend?
 - **11:18 MossdeepCity_Gym**: Is the Tate & Liza joint gym rematch in Mossdeep required before Victory Road and the Pokemon League, or is it optional?
+- **12:02 EverGrandeCity**: Pokemon League entrance: go keeps looping between Victory Road and Ever Grande City; which way is the path north to the League after the boulder puzzles?
 

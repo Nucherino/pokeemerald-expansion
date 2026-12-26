@@ -2,3 +2,5 @@
 - [7:54, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern a submarine (four 'rival brendan' sprites at the top, labelled SUBMARINE EXPLORER 1) fills the only way north; it cannot be passed and the quest log says to Dive on Route 128 to reach the Seafloor Cavern, though I am already inside.
 - [9:21, 8 badges, EverGrandeCity] Victory Road is closed: the League wants three Hoenn legendary Pokémon faced and four Gym Leaders rematched. Where are the legendaries (the 'LEGENDS' entry) and how do I find them?
 - [10:10, 8 badges, Route118] Terra Cave (TerraCave_End) on Route 119 is blocked: going round in a loop. Which person or event opens the way to the second storm legend?
+- [11:18, 8 badges, MossdeepCity_Gym] Is the Tate & Liza joint gym rematch in Mossdeep required before Victory Road and the Pokemon League, or is it optional?
+- [12:02, 8 badges, EverGrandeCity] Pokemon League entrance: go keeps looping between Victory Road and Ever Grande City; which way is the path north to the League after the boulder puzzles?

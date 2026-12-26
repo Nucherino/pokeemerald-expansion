@@ -19,9 +19,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY rematch | 3 | 2 | 1.3 | 6.7 | 0.0 |
 | ROXANNE rematch | 3 | 3 | 1.0 | 7.0 | 0.0 |
 | NORMAN rematch | 3 | 3 | 1.0 | 7.3 | 0.7 |
-| SIDNEY | 1 | 1 | 1.0 | 4.0 | 7.0 |
-| PHOEBE | 1 | 1 | 1.0 | 3.0 | 0.0 |
-| GLACIA | 1 | 1 | 1.0 | 5.0 | 0.0 |
+| SIDNEY | 3 | 3 | 2.3 | 5.0 | 12.3 |
+| PHOEBE | 3 | 1 | 2.0 | 3.3 | 0.0 |
+| GLACIA | 3 | 2 | 1.0 | 5.5 | 0.0 |
 | DRAKE | 1 | 1 | 1.0 | 3.0 | 0.0 |
 | WALLACE | 1 | 1 | 1.0 | 2.0 | 0.0 |
 | JUAN rematch | 1 | 1 | 1.0 | -1.0 | 0.0 |
@@ -85,6 +85,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 2 min)
   - SWELLOW:65 LOPUNNY:64 GREEDENT:65 KANGASKHAN:60 TERAPAGOS_NORMAL:56 SNORLAX:63
   - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **SIDNEY, try 1: won** (+3 above; before: 23 wild, 18 trainers, 84 min)
+  - SNORLAX:69 LOPUNNY:70 GREEDENT:71 KANGASKHAN:66 SWELLOW:69 ZOROARK_HISUI:63
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: lost** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - SNORLAX:69 LOPUNNY:71 GREEDENT:71 KANGASKHAN:66 SWELLOW:69 ZOROARK_HISUI:64
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **SIDNEY, try 2: won** (+4 above; before: 0 wild, 0 trainers, 1 min)
+  - SNORLAX:69 LOPUNNY:71 GREEDENT:72 KANGASKHAN:67 SWELLOW:70 ZOROARK_HISUI:64
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+3 above; before: 0 wild, 0 trainers, 1 min)
+  - SNORLAX:70 LOPUNNY:72 GREEDENT:72 KANGASKHAN:67 SWELLOW:70 ZOROARK_HISUI:64
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+6 above; before: 0 wild, 0 trainers, 3 min)
+  - SNORLAX:71 LOPUNNY:73 GREEDENT:73 KANGASKHAN:68 SWELLOW:71 ZOROARK_HISUI:65
+  - against DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE_MEGA:67
 
 ## normal-average-1-all54
 
@@ -202,3 +217,27 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA rematch, try 1: won** (+9 above; before: 9 wild, 0 trainers, 10 min)
   - OINKOLOGNE_F:65 LOPUNNY:66 SWELLOW:66 PERSIAN:63 DUBWOOL:64 URSARING:67
   - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **SIDNEY, try 1: won** (+4 above; before: 7 wild, 16 trainers, 44 min)
+  - URSARING:72 PERSIAN:67 SWELLOW:70 DUBWOOL:68 OINKOLOGNE_F:69 LOPUNNY:70
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: lost** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - URSARING:72 PERSIAN:68 SWELLOW:70 DUBWOOL:69 OINKOLOGNE_F:70 LOPUNNY:71
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **SIDNEY, try 2: won** (+4 above; before: 0 wild, 0 trainers, 4 min)
+  - URSARING:72 PERSIAN:68 SWELLOW:71 DUBWOOL:69 OINKOLOGNE_F:70 LOPUNNY:71
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: lost** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - URSARING:73 PERSIAN:68 SWELLOW:71 DUBWOOL:70 OINKOLOGNE_F:70 LOPUNNY:72
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **SIDNEY, try 3: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - URSARING:73 PERSIAN:69 SWELLOW:71 DUBWOOL:70 OINKOLOGNE_F:71 LOPUNNY:72
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 3: won** (+4 above; before: 0 wild, 0 trainers, 2 min)
+  - URSARING:73 PERSIAN:70 SWELLOW:72 DUBWOOL:71 OINKOLOGNE_F:71 LOPUNNY:73
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: lost** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - URSARING:74 PERSIAN:71 SWELLOW:72 DUBWOOL:71 OINKOLOGNE_F:72 LOPUNNY:74
+  - against DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE:67
+- **SIDNEY, try 4: won** (+7 above; before: 0 wild, 0 trainers, 3 min)
+  - URSARING:75 PERSIAN:71 SWELLOW:73 DUBWOOL:72 OINKOLOGNE_F:73 LOPUNNY:74
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL_MEGA:68

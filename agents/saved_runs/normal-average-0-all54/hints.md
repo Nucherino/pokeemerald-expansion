@@ -8,3 +8,5 @@
 - [10:23, 8 badges, CaveOfOrigin_B1F] Cave of Origin in Sootopolis: where is Groudon, and how do I get past B1F to reach it (no B2F exit found, no Strength or Surf route shown)?
 - [10:32, 8 badges, Route111] Desert Ruins door at Route 111 (29,87) is blocked by a big rock; the go tool says it is going round in a loop. Where do I find the three legendary Pokemon and how do I open this?
 - [10:37, 8 badges, Route115] Which storm-revealed caves hold the three legendaries (Regi trio) needed to open Victory Road, and how do I reach them?
+- [12:44, 8 badges, EverGrandeCity] Ever Grande City: after Victory Road, the way north to the Pokemon League is not found; go says the road to the League loops back into Victory Road and there is no walkable path from the town to (12,22).
+- [13:08, 8 badges, VictoryRoad_B1F] Route from Ever Grande City south part to the Pokemon League: go tool loops through VictoryRoad_B1F boulder puzzle; rival Brendan stands at EverGrandeCity (18,6) blocking the way north.
