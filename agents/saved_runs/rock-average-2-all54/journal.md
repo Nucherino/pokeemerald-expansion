@@ -75,3 +75,14 @@
 - [10:09, 8 badges, MauvilleCity_PokemonCenter_1F] [9:40ish, 8 badges, MauvilleCity_PokemonCenter] Archie beaten at Marine Cave (Whiscash, Walrein, Crobat, Muk, Sharpedo). Legends 2/3. Next: Route119 WeatherInstitute_2F weather scientist for last legend, then 4 leader rematches for Victory Road.
 - [10:13, 8 badges, Route118] Lesson: wild Armaldo (Rock/Bug, counts as ours) got KO'd by Rock Smash before I caught it. Catch with `catch` at full-ish HP of wild, use weak moves / ball directly. Continuing to Route 105 for dive legend.
 - [10:13, 8 badges, Route118] (auto) Caught: BARBARACLE:61. Party: KLAWF:63 COALOSSAL:61 ROGGENROLA:62 GOLEM:61 STONJOURNER:60 RAMPARDOS:69.
+- [10:20, 8 badges, Route116] Wild Gigalith (Rock, L61) fainted during catch attempt (ball thrown at full HP; Klawf fainted too). Lesson: use 'catch' only after weakening, or throw balls at lower HP. Healing then Route105 for dive legend.
+- [10:32, 8 badges, MarineCave_End] Legends 3/3 done (Nihilego from storm dive at Route105 / MarineCave_End). Next: 4 gym leader rematches (Wattson Mauville, Flannery Lavaridge, Roxanne, Brawly, Norman, Winona, Tate&Liza, Juan - pick 4), then Victory Road. Party full; Iron Boulder and Barbaracle in PC.
+- [10:34, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: KLAWF:63 COALOSSAL:61 ROGGENROLA:63 GOLEM:62 STONJOURNER:60 RAMPARDOS:69. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:36, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:39, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: STONJOURNER:60 COALOSSAL:62 ROGGENROLA:64 GOLEM:63 KLAWF:64 RAMPARDOS:70. Theirs: CAMERUPT:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:42, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:44, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: KLAWF:64 COALOSSAL:62 ROGGENROLA:64 GOLEM:63 STONJOURNER:61 RAMPARDOS:71. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:48, 8 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to ROXANNE_5: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: KLAWF:65 COALOSSAL:63 ROGGENROLA:65 GOLEM:64 STONJOURNER:61 RAMPARDOS:71.
+- [10:48, 8 badges, LavaridgeTown_PokemonCenter_1F] Lost rematch vs Roxanne (Gigalith, Archeops, Omastar, Kabutops, Aerodactyl, Probopass) on auto: our all-Rock team resists her Rock team. Retrying with manual battle, using Fire (Coalossal Incinerate) / Ground (Golem Earthquake, Klawf High Horsepower) moves. Flannery and Wattson rematches won.
+- [10:51, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: KLAWF:65 COALOSSAL:63 ROGGENROLA:65 GOLEM:64 STONJOURNER:61 RAMPARDOS:71. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:55, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.

@@ -69,3 +69,7 @@
 - [9:28, 7 badges, Route120] (auto) Caught: DWEBBLE:33. Party: LYCANROC_MIDDAY:56 GOLEM:58 KLAWF:53 ROGGENROLA:56 GIGALITH:57 COALOSSAL:55.
 - [9:33, 7 badges, SkyPillar_1F] (auto) Caught: TYRANTRUM:49. Party: LYCANROC_MIDDAY:57 GOLEM:58 KLAWF:53 ROGGENROLA:56 GIGALITH:57 COALOSSAL:55.
 - [9:33, 7 badges, SkyPillar_1F] (auto) Caught: ARCHEOPS:49. Party: LYCANROC_MIDDAY:57 GOLEM:58 KLAWF:54 ROGGENROLA:56 GIGALITH:57 COALOSSAL:55.
+- [9:41, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: LYCANROC_MIDDAY:57 GOLEM:58 ROGGENROLA:56 GIGALITH:57 COALOSSAL:55 TYRANTRUM:49. Theirs: CORSOLA:46 CLAMPERL:44 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54.
+- [9:44, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:44, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: LYCANROC_MIDDAY:57 GOLEM:58 ROGGENROLA:57 GIGALITH:58 COALOSSAL:56 TYRANTRUM:49.
+- [9:45, 8 badges, SootopolisCity_Gym_1F] [9:45, 8 badges] Beat Juan in Sootopolis (Rain Badge, TM95 Hydro Pump). Next: Victory Road, then Pokemon League. Team all rock L49-58.

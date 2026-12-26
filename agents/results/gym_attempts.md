@@ -14,7 +14,13 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 2 | 1.3 | -0.3 | 2.7 |
 | WINONA | 3 | 3 | 1.0 | -1.3 | 8.3 |
 | TATE_AND_LIZA | 3 | 2 | 1.3 | 0.7 | 8.3 |
-| JUAN | 1 | 1 | 1.0 | 8.0 | 10.0 |
+| JUAN | 2 | 2 | 1.0 | 6.0 | 16.0 |
+| WATTSON rematch | 1 | 1 | 1.0 | 11.0 | 13.0 |
+| FLANNERY rematch | 1 | 1 | 1.0 | 12.0 | 0.0 |
+| ROXANNE rematch | 1 | 0 | 2.0 | 13.0 | 1.0 |
+| NORMAN rematch | 1 | 1 | 1.0 | 14.0 | 0.0 |
+| SIDNEY | 1 | 1 | 1.0 | 10.0 | 5.0 |
+| PHOEBE | 1 | 1 | 1.0 | 9.0 | 0.0 |
 
 ## rock-average-0-all54
 
@@ -72,6 +78,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-1 above; before: 5 wild, 42 trainers, 102 min)
   - LYCANROC_MIDDAY:49 GOLEM:51 COALOSSAL:49 GIGALITH:51 ROGGENROLA:49 KLAWF:47
   - against CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: won** (+4 above; before: 22 wild, 40 trainers, 111 min)
+  - LYCANROC_MIDDAY:57 GOLEM:58 ROGGENROLA:56 GIGALITH:57 COALOSSAL:55 TYRANTRUM:49
+  - against CORSOLA:46 CLAMPERL:44 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
 
 ## rock-average-2-all54
 
@@ -105,3 +114,24 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+8 above; before: 10 wild, 42 trainers, 95 min)
   - STONJOURNER:57 COALOSSAL:55 ROGGENROLA:57 KLAWF:55 GOLEM:56 RAMPARDOS:62
   - against CORSOLA:46 CLAMPERL:44 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
+- **WATTSON rematch, try 1: won** (+11 above; before: 13 wild, 14 trainers, 76 min)
+  - KLAWF:63 COALOSSAL:61 ROGGENROLA:63 GOLEM:62 STONJOURNER:60 RAMPARDOS:69
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+12 above; before: 0 wild, 0 trainers, 3 min)
+  - STONJOURNER:60 COALOSSAL:62 ROGGENROLA:64 GOLEM:63 KLAWF:64 RAMPARDOS:70
+  - against CAMERUPT:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **ROXANNE rematch, try 1: lost** (+13 above; before: 0 wild, 0 trainers, 2 min)
+  - KLAWF:64 COALOSSAL:62 ROGGENROLA:64 GOLEM:63 STONJOURNER:61 RAMPARDOS:71
+  - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **ROXANNE rematch, try 2: won** (+13 above; before: 1 wild, 0 trainers, 3 min)
+  - KLAWF:65 COALOSSAL:63 ROGGENROLA:65 GOLEM:64 STONJOURNER:61 RAMPARDOS:71
+  - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **NORMAN rematch, try 1: won** (+14 above; before: 0 wild, 0 trainers, 1 min)
+  - KLAWF:65 COALOSSAL:64 ROGGENROLA:65 GOLEM:64 STONJOURNER:62 RAMPARDOS:72
+  - against GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **SIDNEY, try 1: won** (+10 above; before: 5 wild, 17 trainers, 46 min)
+  - COALOSSAL:67 ROGGENROLA:70 GOLEM:69 RAMPARDOS:78 KLAWF:71 STONJOURNER:65
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - COALOSSAL:67 ROGGENROLA:70 GOLEM:70 RAMPARDOS:78 KLAWF:72 STONJOURNER:66
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
