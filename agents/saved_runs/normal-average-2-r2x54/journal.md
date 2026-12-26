@@ -1,0 +1,17 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type NORMAL, starter TEDDIURSA:5. In Prof. Birch's lab in Littleroot.
+- [0:11, 0 badges, Route102] (auto) Caught: VULPIX:5. Party: TEDDIURSA:9.
+- [0:11, 0 badges, Route102] (auto) Caught: BUNEARY:5. Party: TEDDIURSA:9 BUNEARY:5.
+- [0:12, 0 badges, Route102] (auto) Caught: WOOLOO:5. Party: TEDDIURSA:10 BUNEARY:6 WOOLOO:5.
+- [0:12, 0 badges, Route102] (auto) Caught: SANDSHREW:6. Party: TEDDIURSA:10 BUNEARY:7 WOOLOO:5.
+- [0:38, 0 badges, PetalburgCity_Gym] Normal monotype run. Team: Teddiursa L10 (starter), Buneary L7, Wooloo L6, 3 Poke Balls. Caught Vulpix & Sandshrew by mistake (sent to PC). LESSON: use catch with explicit species name (e.g. pokemon="ZIGZAGOON") or check type before throwing. Met Norman in Petalburg Gym (not fought, he said go to Rustboro for Roxanne). Next: Route 104 -> Rustboro Gym.
+- [0:46, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to GINA_AND_MIA_1: SEEDOT:6 LOTAD:6. Party: TEDDIURSA:13 BUNEARY:10 WOOLOO:9.
+- [0:50, 0 badges, Route102] (auto) Caught: ZIGZAGOON:10. Party: TEDDIURSA:14 BUNEARY:13 WOOLOO:12 ZIGZAGOON:10.
+- [1:00, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: BUNEARY:13 TEDDIURSA:14 WOOLOO:12 ZIGZAGOON:10.
+- [1:11, 0 badges, Route116] (auto) Caught: TAILLOW:10. Party: BUNEARY:14 TEDDIURSA:15 ZIGZAGOON:12 WOOLOO:13 TAILLOW:10.
+- [1:12, 0 badges, RustboroCity_PokemonCenter_1F] Lost to TOMMY at Roxanne's gym (Geodude 10, Dwebble 10) after Rustboro trainers wore team down. Caught TAILLOW (Normal/Flying, counts as normal). Team: Buneary14 Teddiursa15 Zigzagoon12 Wooloo13 Taillow10. Plan: train on Route 116/Rustboro before Roxanne rematch. Note: PC has stray Vulpix and Sandshrew (other types, count for aide trade).
+- [1:27, 0 badges, Route116] (auto) Caught: WHISMUR:11. Party: TEDDIURSA:18 BUNEARY:17 ZIGZAGOON:15 WOOLOO:16 TAILLOW:16 WHISMUR:11.
+- [1:28, 0 badges, RustboroCity_PokemonCenter_1F] Caught WHISMUR (Normal). Party: Teddiursa18 Buneary17 Zigzagoon15 Wooloo16 Taillow16 Whismur11. Note: train tool finds no wild battles often; use go(to="wild") to get encounters. Catch needs lead healthy (weaken first). Heading to Roxanne rematch.
+- [1:33, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: WHISMUR:12 BUNEARY:17 ZIGZAGOON:15 WOOLOO:16 TAILLOW:16 TEDDIURSA:18. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [1:38, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:38, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: WHISMUR:12 BUNEARY:17 ZIGZAGOON:15 WOOLOO:16 TAILLOW:16 TEDDIURSA:18.
+- [1:38, 1 badges, RustboroCity_Gym] [1:38] Badge 1 (Stone) won vs Roxanne. Party: Whismur12 Buneary17 Zigzagoon15 Wooloo16 Taillow16 Teddiursa18. Next: Dewford Town (Brawly). Heal first, then go.

@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type NORMAL, starter LILLIPUP:5. In Prof. Birch's lab in Littleroot.
+- [0:14, 0 badges, Route102] (auto) Caught: VULPIX:6. Party: LILLIPUP:11.
+- [0:17, 0 badges, Route102] (auto) Caught: WOOLOO:7. Party: LILLIPUP:12 WOOLOO:7.
+- [0:21, 0 badges, Route104] (auto) Caught: WOOLOO:9. Party: LILLIPUP:14 WOOLOO:9 WOOLOO:9.
+- [0:27, 0 badges, PetalburgWoods] (auto) Caught: TAILLOW:11. Party: LILLIPUP:15 WOOLOO:12 WOOLOO:12 TAILLOW:11.
+- [0:28, 0 badges, PetalburgWoods] Took over the run at Petalburg Woods, 0 badges. Team: LILLIPUP L15, WOOLOO x2 L12, TAILLOW L11. Heading to Rustboro Gym (Roxanne).
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HERDIER:16 WOOLOO:13 WOOLOO:13 TAILLOW:12. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HERDIER:16 WOOLOO:13 WOOLOO:13 TAILLOW:13.
+- [0:36, 1 badges, RustboroCity_Gym] Stone Badge (1) earned, Roxanne beaten. Team: HERDIER L16, WOOLOO x2 L13, TAILLOW L13 (learned Wing Attack). Got TM06 Rock Tomb. Next: Dewford/Mauville via Devon/Rusturf; next Gym is Dewford? Check state.
+- [0:52, 1 badges, Route116] (auto) Caught: EKANS:14. Party: HERDIER:18 WOOLOO:15 WOOLOO:15 TAILLOW:15.
+- [1:07, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: TAILLOW:18 WOOLOO:17 WOOLOO:17 HERDIER:19. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:09, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:09, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: TAILLOW:18 WOOLOO:18 WOOLOO:17 HERDIER:20.
+- [1:09, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle, Brawly) earned at Dewford. Team: HERDIER L19, WOOLOO x2 L17, TAILLOW L18 (fainted, needs heal). Got TM44 Bulk Up. Next: Mr Briney back / Mauville area, Wattson, then Fortree/Lavaridge. Note: go(DewfordTown_Gym) fought the gym trainers before the leader.
+- [1:23, 2 badges, SlateportCity_OceanicMuseum_2F] [1:23, 2 badges, Slateport] Devon Parts delivered to Captain Stern at Oceanic Museum (Team Aqua grunt fight there, Archie appeared). Team: HERDIER L22, WOOLOO x2 L19, TAILLOW L19. Next: Wattson at Mauville Gym. Need more Normal-type catches.
+- [1:28, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: MACHOP:19 MAKUHITA:19 LUCARIO:21. Party: HERDIER:24 WOOLOO:21 WOOLOO:20 TAILLOW:20.
+- [1:29, 2 badges, SlateportCity_PokemonCenter_1F] [1:29, 2 badges, Slateport PC] Lost to rival MAY on Route 110 (Machop/Makuhita/Lucario). Healed. Team: HERDIER L24 (Play Rough), WOOLOO L21 (Headbutt), WOOLOO L20, TAILLOW L20. Next: Wattson at Mauville Gym; train a bit first if needed.
+- [1:30, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: MACHOP:19 MAKUHITA:19 LUCARIO:21. Party: HERDIER:24 WOOLOO:21 WOOLOO:20 TAILLOW:20.
+- [1:34, 2 badges, Route104] (auto) Caught: BUNEARY:21. Party: HERDIER:25 WOOLOO:22 WOOLOO:21 SWELLOW:22 BUNEARY:21.

@@ -1,0 +1,17 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type NORMAL, starter MUNCHLAX:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Run start: Normal monotype, starter Munchlax (Lv6 now). Got Pokedex, DexNav, Exp Share, 5 Poke Balls from Birch's lab. Rival May beaten on Route 103. Next: Petalburg Gym (Dad, Norman), then Route 104.
+- [0:19, 0 badges, Route104] (auto) Caught: WURMPLE:6. Party: MUNCHLAX:11.
+- [0:21, 0 badges, Route104] (auto) Caught: BUNEARY:8. Party: MUNCHLAX:12 BUNEARY:8.
+- [0:27, 0 badges, Route104] (auto) Caught: WOOLOO:10. Party: MUNCHLAX:14 BUNEARY:12 WOOLOO:10.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BUNEARY:15 WOOLOO:14 MUNCHLAX:16. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: BUNEARY:15 WOOLOO:14 MUNCHLAX:16.
+- [0:46, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1 (Stone) won vs Roxanne in Rustboro (Anorith, Nosepass, Dwebble). Party: Munchlax L16 (Bite useful vs Rock), Buneary L15, Woolloo L14 (caught Route104). Wurmple in PC. Next quest: trouble in Rustboro (walk by gym), then Dewford. Monotype Normal: Rock resists Normal, use Dark/Bite for Rock.
+- [1:06, 1 badges, Route116] (auto) Caught: WHISMUR:13. Party: BUNEARY:17 WOOLOO:15 MUNCHLAX:17 WHISMUR:13.
+- [1:18, 1 badges, RustboroCity_DevonCorp_3F] [1:18, 1 badge, Devon Corp Rustboro] Got Devon Parts back to Rustboro (Devon Corp), received POKENAV and Letter. Caught WHISMUR:13 (Rusturf area). Rusturf Tunnel east blocked by breakable rocks (need Rock Smash, badge 3), so Verdanturf not reachable yet. Team: Munchlax 18, Woolloo 16, Buneary 18, Whismur 15. Next: Mr Briney boat to Dewford, Brawly gym.
+- [1:31, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: WHISMUR:16 WOOLOO:17 MUNCHLAX:18 BUNEARY:19. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:33, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: WHISMUR:16 WOOLOO:18 MUNCHLAX:18 BUNEARY:19.
+- [1:44, 1 badges, GraniteCave_1F] (auto) Caught: LECHONK:15. Party: BUNEARY:19 WOOLOO:18 MUNCHLAX:19 WHISMUR:17 LECHONK:15.
+- [1:50, 1 badges, GraniteCave_B1F] (auto) Caught: MEOWTH:16. Party: MUNCHLAX:20 WOOLOO:19 BUNEARY:19 WHISMUR:18 LECHONK:17 MEOWTH:16.
+- [1:51, 1 badges, GraniteCave_1F] (auto) Caught: STARAVIA:16. Party: MUNCHLAX:20 WOOLOO:19 BUNEARY:19 WHISMUR:19 OINKOLOGNE_F:18 MEOWTH:16.
+- [1:53, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: MUNCHLAX:20 WOOLOO:19 BUNEARY:19 WHISMUR:19 OINKOLOGNE_F:18 MEOWTH:16. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.

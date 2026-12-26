@@ -1,0 +1,2 @@
+- [1:53, 1 badges, Route104_MrBrineysHouse] Where is Mr. Briney now so he sails me to Dewford Town? His boat sprite sits on water at Route 104 (12,54) and I cannot reach it; his cottage beach map has only an expert and Peeko.
+- [1:56, 1 badges, Route104_MrBrineysHouse] In Route 104 Mr. Briney's cottage, the bald 'expert' NPC keeps wandering away and interact always hits the Wingull Peeko instead, so I can't start the ferry talk to Mr. Briney. What should I do?
