@@ -106,3 +106,6 @@
 - [10:53, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
 - [10:54, 8 badges, LavaridgeTown_PokemonCenter_1F] [10:55] All 4 leader rematches done (Juan, Roxanne, Wattson, Flannery). Victory Road now open. Heading to Ever Grande City to challenge the League. Party: Lopunny62 Linoone63 Ursaring67 Swellow63 Kangaskhan61 Dubwool64.
 - [10:56, 8 badges, VictoryRoad_1F] (auto) Caught: CYCLIZAR:61. Party: DUBWOOL:64 LINOONE:63 URSARING:68 SWELLOW:63 KANGASKHAN:61 LOPUNNY:63.
+- [11:03, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:32, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to MAY_EVER_GRANDE: SAWK:61 HARIYAMA:61 MACHAMP:61 GRAPPLOCT:61 MIENSHAO:61 LUCARIO:63. Party: URSARING:71 LINOONE:67 DUBWOOL:67 SWELLOW:67 KANGASKHAN:64 LOPUNNY:66.
+- [11:33, 8 badges, EverGrandeCity_PokemonCenter_1F] [11:33] Revives used up on Victory Road (Swellow). Lost to rival MAY_EVER_GRANDE (Sawk, Hariyama, Machamp, Grapploct, Mienshao, Lucario, all FIGHTING; they hit normal 2x). Healed at EverGrande PC. Plan: retry League with turn-by-turn play; Swellow (flying) is the key vs fighting; buy revives at League mart.
