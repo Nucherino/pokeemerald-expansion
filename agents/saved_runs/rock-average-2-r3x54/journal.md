@@ -77,3 +77,5 @@
 - [9:55, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [9:55, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: KLAWF:56 RAMPARDOS:55 GIGALITH:55 ROGGENROLA:57 GOLEM:61 TYRANITAR:55.
 - [9:56, 8 badges, SootopolisCity_Gym_1F] [9:55, 7 badges (Rain badge = Juan, now 8 badges total)] Juan beaten. Golem fainted in the fight, heal before continuing. Next: Juan's note says the League now needs 3 legendary encounters (Cave of Origin stirring again) plus Gym Leader rematches to vouch; then Ever Grande.
+- [10:10, 8 badges, Route122] (auto) Caught: DREDNAW:58. Party: KLAWF:57 RAMPARDOS:57 GIGALITH:56 ROGGENROLA:58 GOLEM:62 TYRANITAR:56.
+- [11:12, 8 badges, TerraCave_End] (auto) Caught: TERRAKION:54. Party: KLAWF:63 RAMPARDOS:63 GOLEM:66 ROGGENROLA:63 TYRANITAR:59 GIGALITH:60.

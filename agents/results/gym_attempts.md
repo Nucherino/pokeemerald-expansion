@@ -15,7 +15,16 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 1 | 1.7 | 0.0 | 12.3 |
 | TATE_AND_LIZA | 3 | 1 | 2.0 | 0.0 | 9.7 |
 | JUAN | 3 | 2 | 1.7 | 4.7 | 13.3 |
+| FLANNERY rematch | 3 | 3 | 1.0 | 6.0 | 12.3 |
+| WATTSON rematch | 3 | 3 | 1.0 | 6.7 | 0.3 |
+| ROXANNE rematch | 2 | 2 | 1.0 | 6.0 | 0.0 |
+| NORMAN rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
 | JUAN rematch | 1 | 1 | 1.0 | -1.0 | 0.0 |
+| SIDNEY | 1 | 1 | 1.0 | 1.0 | 3.0 |
+| PHOEBE | 1 | 1 | 1.0 | 0.0 | 0.0 |
+| GLACIA | 1 | 1 | 1.0 | -2.0 | 0.0 |
+| DRAKE | 1 | 1 | 1.0 | -3.0 | 0.0 |
+| WALLACE | 1 | 1 | 1.0 | 0.0 | 0.0 |
 
 ## rock-average-0-r3x54
 
@@ -55,6 +64,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+5 above; before: 13 wild, 40 trainers, 111 min)
   - GOLEM:57 GARGANACL:57 GOLEM:59 RAMPARDOS:52 TYRANITAR:51 GOLEM:58
   - against CORSOLA:46 CLAMPERL:44 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
+- **FLANNERY rematch, try 1: won** (+6 above; before: 12 wild, 9 trainers, 60 min)
+  - RAMPARDOS:58 GARGANACL:62 GOLEM:64 TYRANITAR:55 GOLEM:64 GOLEM:62
+  - against CAMERUPT:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WATTSON rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - RAMPARDOS:58 GARGANACL:63 GOLEM:65 TYRANITAR:56 GOLEM:64 GOLEM:63
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **ROXANNE rematch, try 1: won** (+7 above; before: 0 wild, 1 trainers, 3 min)
+  - RAMPARDOS:58 GARGANACL:63 GOLEM:65 TYRANITAR:56 GOLEM:65 GOLEM:63
+  - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **NORMAN rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 1 min)
+  - RAMPARDOS:58 GARGANACL:64 GOLEM:66 TYRANITAR:56 GOLEM:66 GOLEM:63
+  - against GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
 
 ## rock-average-1-r3x54
 
@@ -106,6 +127,30 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN rematch, try 1: won** (-1 above; before: 0 wild, 0 trainers, 3 min)
   - GOLEM_ALOLA:57 LYCANROC_MIDDAY:55 GOLEM:57 COALOSSAL:55 BOLDORE:57 AERODACTYL:53
   - against CORSOLA:56 HUNTAIL:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **FLANNERY rematch, try 1: won** (+4 above; before: 6 wild, 25 trainers, 70 min)
+  - GIGALITH:62 LYCANROC_MIDDAY:60 GOLEM:61 COALOSSAL:60 GOLEM_ALOLA:61 AERODACTYL:57
+  - against CAMERUPT:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WATTSON rematch, try 1: won** (+5 above; before: 1 wild, 0 trainers, 3 min)
+  - GIGALITH:63 LYCANROC_MIDDAY:60 GOLEM:62 COALOSSAL:60 GOLEM_ALOLA:61 AERODACTYL:58
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **ROXANNE rematch, try 1: won** (+5 above; before: 0 wild, 0 trainers, 1 min)
+  - GIGALITH:63 LYCANROC_MIDDAY:61 GOLEM:63 COALOSSAL:61 GOLEM_ALOLA:62 AERODACTYL:58
+  - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **SIDNEY, try 1: won** (+1 above; before: 3 wild, 15 trainers, 36 min)
+  - GOLEM:69 LYCANROC_MIDDAY:66 COALOSSAL:65 GIGALITH:66 AERODACTYL:62 GOLEM_ALOLA:66
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+0 above; before: 0 wild, 0 trainers, 0 min)
+  - GOLEM:69 LYCANROC_MIDDAY:66 COALOSSAL:65 GIGALITH:67 AERODACTYL:63 GOLEM_ALOLA:67
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (-2 above; before: 0 wild, 0 trainers, 0 min)
+  - GOLEM:69 LYCANROC_MIDDAY:67 COALOSSAL:66 GIGALITH:67 AERODACTYL:63 GOLEM_ALOLA:67
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (-3 above; before: 0 wild, 0 trainers, 0 min)
+  - GOLEM:69 LYCANROC_MIDDAY:68 COALOSSAL:66 GIGALITH:68 AERODACTYL:64 GOLEM_ALOLA:68
+  - against SHELGON:67 ALTARIA:67 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **WALLACE, try 1: won** (+0 above; before: 0 wild, 0 trainers, 0 min)
+  - GOLEM:70 LYCANROC_MIDDAY:69 COALOSSAL:67 GIGALITH:69 AERODACTYL:64 GOLEM_ALOLA:69
+  - against GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70
 
 ## rock-average-2-r3x54
 
@@ -148,3 +193,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+7 above; before: 12 wild, 39 trainers, 104 min)
   - KLAWF:56 RAMPARDOS:54 GIGALITH:54 ROGGENROLA:57 GOLEM:61 TYRANITAR:55
   - against CORSOLA:46 CLAMPERL:44 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
+- **FLANNERY rematch, try 1: won** (+8 above; before: 19 wild, 11 trainers, 78 min)
+  - KLAWF:63 RAMPARDOS:63 GOLEM:66 ROGGENROLA:63 TYRANITAR:59 GIGALITH:60
+  - against CAMERUPT:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WATTSON rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 1 min)
+  - KLAWF:64 RAMPARDOS:63 GOLEM:66 ROGGENROLA:64 TYRANITAR:59 GIGALITH:60
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
