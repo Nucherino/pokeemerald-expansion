@@ -18,3 +18,9 @@
 - [1:20, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:20, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: BAGON:18 DRUDDIGON:13 NOIBAT:18 GOOMY:15.
 - [1:20, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle, Brawly) won at Dewford. Team: Bagon L18, Druddigon L13, Noibat L18, Goomy L15. Next: Mr. Stone's letter to Steven in Granite Cave (Route 106 near Dewford). Need more dragon catches.
+- [1:31, 2 badges, SlateportCity_SternsShipyard_1F] [1:31, 2 badges, SlateportCity_SternsShipyard_1F] Delivered Devon Parts to Stern (Slateport Museum, paid 50 entry). Team: Bagon L20, Druddigon L16, Noibat L19, Goomy L17. Next: Route 110 -> Mauville, Wattson gym (3rd badge). Need 2 more dragon catches.
+- [1:36, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: MINUN:15 FURRET:15 FROSLASS:17. Party: BAGON:21 DRUDDIGON:17 NOIBAT:20 GOOMY:18.
+- [1:39, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: MINUN:15 FURRET:15 FROSLASS:17. Party: BAGON:21 DRUDDIGON:17 NOIBAT:20 GOOMY:18.
+- [1:42, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: MINUN:15 FURRET:15 FROSLASS:17. Party: BAGON:21 DRUDDIGON:17 NOIBAT:20 GOOMY:18.
+- [1:43, 2 badges, SlateportCity_PokemonCenter_1F] [1:42, 2 badges, Slateport PokeCenter] Lost to MAY (Route110 rematch) 3 of 5 times: Minun (ELECTRIC/ICE) Icy Wind 2x-4x kills all our Dragon/Flying mons (Dragon weak to ICE). Team now Bagon L21, Druddigon L17, Noibat L20, Goomy L18, all healed. Plan: train up to ~L24-25 on Route 110/Slateport wilds before Mauville Wattson; keep potions for Ice threats. Druddigon Metal Claw is best vs Ice (steel).
+- [1:44, 2 badges, Route110] (auto) Caught: CYCLIZAR:17. Party: BAGON:22 DRUDDIGON:18 NOIBAT:21 GOOMY:19 CYCLIZAR:17.

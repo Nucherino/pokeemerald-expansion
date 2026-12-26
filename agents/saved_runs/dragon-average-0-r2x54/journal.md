@@ -18,3 +18,9 @@
 - [1:21, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:18 DRATINI:18 GOOMY:14. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
 - [1:21, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:18 DRATINI:18 GOOMY:14. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
 - [1:23, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: NOIBAT:18 DRATINI:18 GOOMY:15.
+- [1:38, 1 badges, RustboroCity_PokemonCenter_1F] Took over at 1:38, Rustboro PC. Team: Dratini L19, Noibat L19, Goomy L17. Lost to Brawly at Dewford (Meditite 15, Mienfoo 15, Machop 15, Makuhita 18). Plan: train a few levels on Route 104 with Exp Share, then rematch Brawly. Noibat's Flying moves (Gust, Aerial Ace) are super effective on the Fighting team.
+- [1:46, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: NOIBAT:20 DRATINI:20 GOOMY:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:49, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:49, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NOIBAT:20 DRATINI:20 GOOMY:18.
+- [1:50, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle, Brawly) won at ~1:50 with Dratini L20 after Super Potions. Team: Dratini L20, Noibat L20 (fainted to Rock Tomb), Goomy L18. Next: Mt Chimney / Fortree-Lavaridge route for Flannery, or Mauville for Wattson. Heal and train before Gyms; Super Potions are the emergency heal (5 left).
+- [2:08, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: MINUN:15 FURRET:15 FROSLASS:17. Party: GOOMY:21 DRATINI:22 NOIBAT:22.
