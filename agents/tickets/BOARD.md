@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Open (46)
+## Open (54)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -13,9 +13,13 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-010](BAL-010-gym-8-juan-is-easier-than-its-target-mos.md) | balance | Gym 8, Juan, is easier than its target, most for bad matchups | 74 | normal | **yes** |
 | [BAL-014](BAL-014-some-types-are-much-harder-than-others-a.md) | balance | Some types are much harder than others at single early Gyms | 54 | normal | **yes** |
 | [BAL-015](BAL-015-several-types-feel-thin-or-weak-early-fe.md) | balance | Several types feel thin or weak early: few catches and few moves of their type | 54 | normal | **yes** |
+| [TLS-057](TLS-057-catch-throws-balls-at-a-wild-pok-mon-sti.md) | tools | `catch` throws Balls at a wild Pokémon still over half HP instead of stopping first | 48 | small |  |
 | [BAL-006](BAL-006-roxanne-and-brawly-one-level-lower.md) | balance | Roxanne and Brawly one level lower | 46 | small | **yes** |
 | [TXT-012](TXT-012-lost-boss-fights-give-no-hint-what-to-br.md) | text | Lost boss fights give no hint what to bring | 46 | normal | **yes** |
+| [TLS-055](TLS-055-go-flies-past-whole-routes-later-gyms-ar.md) | tools | `go` flies past whole routes: later Gyms are reached with 30 fewer trainers beaten and 2 levels lower | 45 | normal | **yes** |
 | [TXT-014](TXT-014-the-legends-entry-does-not-say-how-the-s.md) | text | The LEGENDS entry does not say how the sealed ruins open | 44 | small |  |
+| [TLS-053](TLS-053-go-to-archie-says-not-out-now-in-the-sea.md) | tools | go(to="ARCHIE") says "not out now" in the Seafloor Cavern (TLS-039 did not hold) | 42 | small |  |
+| [TLS-054](TLS-054-go-to-the-three-sealed-ruins-says-going.md) | tools | `go` to the three sealed ruins says "going round in a loop" instead of that they are shut | 42 | small |  |
 | [UI-009](UI-009-start-menu-quests-in-the-list-the-card-c.md) | ui | Start menu: the quest log hides on SELECT, the Trainer Card is listed under your name | 42 | small | **yes** |
 | [ANI-017](ANI-017-psychic-a-90-power-move-where-nothing-st.md) | animation | Psychic: a 90-power move where nothing strikes the target | 33 | normal | **yes** |
 | [ANI-014](ANI-014-night-slash-and-air-slash-a-tiny-claw-ma.md) | animation | Night Slash and Air Slash: a tiny claw mark in a long fade | 31 | normal | **yes** |
@@ -35,16 +39,20 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-018](TXT-018-seafloor-cavern-next-step-does-not-say-t.md) | text | Seafloor Cavern: Next Step does not say to surface by the sunken submarine | 14 | small |  |
 | [ANI-020](ANI-020-power-gem-the-gems-never-visibly-hit-and.md) | animation | Power Gem: the gems never visibly hit, and the target does not react | 13 | normal | **yes** |
 | [ANI-023](ANI-023-zen-headbutt-two-seconds-of-a-purple-bal.md) | animation | Zen Headbutt: two seconds of a purple ball sitting on the user | 13 | normal | **yes** |
+| [TLS-060](TLS-060-a-trip-to-tate-and-liza-can-still-take-o.md) | tools | A trip to Tate and Liza can still take over two minutes (TLS-038 left over) | 13 | small |  |
 | [TXT-015](TXT-015-team-aqua-s-thief-next-step-does-not-say.md) | text | TEAM AQUA's thief: Next Step does not say he is inside Rusturf Tunnel | 12 | small |  |
 | [TXT-017](TXT-017-next-step-does-not-say-where-aqua-s-hide.md) | text | Next Step does not say where Aqua's hideout is, or that the WAILMER leaves by itself | 12 | small |  |
 | [UI-019](UI-019-pokedex-list-mostly-rows-the-type-s-own.md) | ui | Pokedex list: mostly '----------' rows, the type's own kinds are hard to find | 12 | normal | **yes** |
 | [UI-021](UI-021-town-map-nothing-shows-where-to-go-next.md) | ui | Town map: nothing shows where to go next, and your own spot is easy to miss | 12 | normal | **yes** |
+| [TLS-056](TLS-056-sootopolis-after-the-calm-go-to-juan-say.md) | tools | Sootopolis after the calm: `go` to Juan says "going round in a loop" while Wallace bars the Gym (TLS-043 did not hold) | 11 | small |  |
 | [UI-022](UI-022-trainer-card-empty-badge-slots-look-like.md) | ui | Trainer Card: empty badge slots look like stray numbers, progress is not stated | 11 | normal | **yes** |
 | [UI-023](UI-023-quest-log-the-header-reads-done-0-after.md) | ui | Quest log: the header reads 'Done 0' after Badges and the Hall of Fame | 11 | small | **yes** |
 | [TXT-016](TXT-016-next-step-does-not-say-where-the-harbor.md) | text | Next Step does not say where the HARBOR is | 9 | small |  |
 | [UI-024](UI-024-town-map-no-key-to-its-marks-and-only-th.md) | ui | Town map: no key to its marks, and only the place under the cursor is named | 8 | normal | **yes** |
+| [TLS-058](TLS-058-go-does-not-know-the-totem-den-which-the.md) | tools | `go` does not know the TOTEM DEN, which the game's own text names (TLS-046 left over) | 5 | small |  |
 | [TXT-020](TXT-020-after-a-rematch-take-that-to-your-mentor.md) | text | After a rematch, 'take that to your mentor at the TOTEM DEN' does not say where it is | 5 | small |  |
 | [UI-010](UI-010-grey-out-fly-and-flash-in-the-party-menu.md) | ui | Grey out Fly and Flash in the party menu where they can't be used | 5 | small | **yes** |
+| [TLS-059](TLS-059-go-to-terracave-end-still-loops-from-rou.md) | tools | `go(to="TerraCave_End")` still loops from Route 118 (TLS-044 did not hold) | 4 | small |  |
 | [SPR-004](SPR-004-alternatives-for-the-looks-of-dugtrio-be.md) | sprites | Alternatives for the looks of Dugtrio, Beartic, Dusclops, Mightyena | 2 | normal | **yes** |
 | [SPR-005](SPR-005-alternatives-for-the-looks-of-abomasnow.md) | sprites | Alternatives for the looks of Abomasnow, Cyclizar, Goodra, Granbull | 2 | normal | **yes** |
 | [SPR-006](SPR-006-alternatives-for-the-looks-of-roggenrola.md) | sprites | Alternatives for the looks of Roggenrola, Arbok, Poliwhirl, Dubwool | 2 | normal | **yes** |

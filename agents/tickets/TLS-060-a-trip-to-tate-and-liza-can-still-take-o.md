@@ -1,0 +1,21 @@
+---
+id: TLS-060
+team: tools
+title: A trip to Tate and Liza can still take over two minutes (TLS-038 left over)
+status: open
+needs_owner: no
+size: small
+seen: 13
+found_by: tools lead
+evidence: 32 go calls to TATE, TATE_AND_LIZA or LIZA passed 120 s after the 90 s deadline was in, 13 r2x54 games; all in MossdeepCity_Gym; travel.py, mossdeep() and the switch search
+tokens: 28752
+---
+
+## What
+The 90-second handback is looked at between steps, and the Mossdeep Gym's warp-and-switch solving runs past it. On these machines the client still backgrounded the call (the players' launcher was already running and kept its old setting), which made the overrun visible; with backgrounding off it only costs wall time.
+
+## Proposed change
+Let mossdeep() and its search look at the deadline and hand back. Check the time of go(to="TATE") on a copy of a run in the Gym.
+
+## Log
+- tools lead, r2x54: counted over the 48 games' session replies (both rounds); code read, nothing run in the game.
