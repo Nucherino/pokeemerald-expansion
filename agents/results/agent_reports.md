@@ -1,73 +1,88 @@
-# Agent reports, Dec 26 06:22
+# Agent reports, Dec 26 06:37
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (1)
+## Bugs (2)
 
-### ghost-average-0-r2x54 (4 badges, playing)
+### ghost-average-0-r2x54 (5 badges, playing)
 - **0:48 RustboroCity_Gym**: Roxanne's Amaura used Take Down (a Normal move) and it hit my Ghost-type Duskull and Shuppet for full damage, although the type chart says NORMAL vs GHOST is x0. Either Take Down has a different type in this hack or the immunity is not applied to it; please check.
 
-## Issues (7)
+### ghost-average-2-r2x54 (6 badges, playing)
+- **6:12 Route121**: In the wild Drakloak battle, the text 'It doesn't affect Houndstone…' showed before 'Houndstone used Play Rough!' (garbled/misplaced message, looks like a move-effect text for the wrong side).
 
-### ghost-average-0-r2x54 (4 badges, playing)
+## Issues (10)
+
+### ghost-average-0-r2x54 (5 badges, playing)
 - **0:32 RustboroCity_PokemonCenter_1F**: Walking to Roxanne with go() walked me into Rustboro Gym's trainers (Josh, Tommy) and fought them one after another with no chance to heal or switch; Gastly fainted on Josh and Duskull lost to Tommy's Geodude+Dwebble. A warning or a stop before entering the gym would help.
 - **1:07 RustboroCity_PokemonCenter_1F**: Rival MAY on Route 103/Rustboro (Purrloin L16 then Houndour L18, Treecko) beat a pure GHOST team (Duskull L17, Shuppets L14-15, Gastly L17). Ghost moves Astonish/Night Shade/Shadow Sneak are 'not very effective' vs Dark (Purrloin, Poochyena), and the only Dark moves on hand (Payback, Thief) are also resisted by Dark. A ghost-only team has almost no STAB damage vs the Dark rival, and Shuppets can learn no Shadow Ball early. Suggest a Ghost move like Shadow Ball or Lick/Shadow Punch earlier, or a clear warning that the rival is a bad matchup.
 - **2:23 SlateportCity_PokemonCenter_1F**: Monotype Ghost is badly exposed: Dark is super effective on every Ghost (Poochyena, Houndour, Sableye-line, Purrloin-line trainers), so a Lv25 Shuppet at 60 HP dies to one wild Route 110 hit, and May's Houndour (Black Glasses, Snarl) one-shots whole teams. Training is slow because each wild fight ends in a faint; the team has no Dark-resisting or neutral answer besides Hex-after-status. Consider a Ghost-type buff or an earlier, cheaper source of Ghost/Psychic-neutral moves.
 - **3:48 MauvilleCity_PokemonCenter_1F**: Maxie's Mightyena (L24, Intimidate, Howl, Swagger, Bite) outspeeds and one-shots or two-shots every Ghost on a mono-Ghost team (Shuppet L31 73HP and Haunter L31 79HP both died to one Bite, Dark is 2x on Ghost). Ghost-type Pokémon have almost no answer: Shadow Ball/Shadow Claw are halved by Dark, so Night Shade (fixed level damage) and Hex are the only real damage. Lost twice to Maxie at Mt. Chimney; the mono-Ghost run needs a Dark-counter or a much higher level before Mt. Chimney.
+- **5:10 PetalburgCity_PokemonCenter_1F**: Norman's gym (Petalburg) is nearly unwinnable for a pure Ghost team: Normal-type moves do 0 to Ghosts, but his team uses Dark-type Feint Attack (Vigoroth, Slaking) which is super effective and one-shots our 83-89 HP Shuppets and Duskull. Slaking (L35, Sitrus Berry) took about 8 hits to down, and Truant gives us only half the turns. Our Psychic/Dark attacks did ~15-25% per hit. Lost 5 times; needs more levels or a clear counter plan.
 
-### ghost-average-1-r2x54 (3 badges, playing)
+### ghost-average-1-r2x54 (5 badges, playing)
 - **0:57 RustboroCity_PokemonCenter_1F**: Rival May's Houndour (Dark/Fire, Lv18) one-shot my Duskull (37 HP) with Bite after a Howl, and Bite is super effective on Ghost types. A monotype Ghost team is very weak against Dark types and the rival uses Dark types heavily; Litwick at Lv19 also went from 53 to 3 HP in one turn. Ghost-only team gets few good options in the Route 103/Rustboro stretch.
 - **1:40 Route110**: Rival MAY's Houndour (Black Glasses, Dark/Fire) on Route 110 is brutal for a mono-Ghost team: Dark resists Ghost and Ghost moves do half damage, while its Snarl is super effective on every Ghost. A critical Snarl one-shot a full-HP Shuppet L22, and the Fire part resists Ember. Won only by switching and using Will-O-Wisp/Ember on Purrloin. Ghost monotype needs more answers (or a Dark-weak early option) before the Route 110 rival.
 
-### ghost-average-2-r2x54 (5 badges, playing)
+### ghost-average-2-r2x54 (6 badges, playing)
 - **3:56 LavaridgeTown_PokemonCenter_1F**: FLANNERY (Lavaridge Gym) is very hard for a pure Ghost team: all her Fire types take neutral Ghost damage, Torkoal's sun-boosted Lava Plume and Camerupt's repeated critical Lava Plume one-shot Shuppet and Duskull, and Rock Slide 2x kills Noctowl. Only Houndstone's Dig (ground) hits hard, and TM06 Rock Tomb can't be learned by any Ghost of ours. The gym feels like a wall for monotype Ghost at L32-35 with no typed answer on hand.
+- **5:40 FortreeCity_Gym**: Fortree Gym trainer battles against Flying/Normal teams are extremely long (Jared's Dodrio/Skarmory/Tropius took 98 turns, Flint's Swellow/Xatu took 81 turns): Ghost moves are neutral against most Flying and Normal types with no great coverage, so every trainer chews through the party. Ghost-type players need more Ghost-or-Dark coverage options or the grind becomes tedious.
+- **6:12 Route121**: catch(DRAKLOAK): the tool said 'not weakened' and then threw 5 Great Balls at a full-HP wild Drakloak (all missed/broke out), using up most of my Great Balls. Then one Play Rough from Houndstone (super effective) fainted it before I could ball it. Catch should not throw balls at full HP, and should warn when one hit would KO.
 
 ## Ideas (0)
 
-## Reviews (11)
+## Reviews (15)
 
-### ghost-average-0-r2x54 (4 badges, playing)
+### ghost-average-0-r2x54 (5 badges, playing)
 - **0:48 RustboroCity_Gym**: 8/10. A monotype Ghost run is a fun, distinct challenge, and catching Shuppets and Duskull on Route 104 felt rewarding. The Roxanne fight was tense: Rock Tomb hits hard and lowers Speed, which made the Ghost team feel fragile, but the Shadow Sneak priority finish felt clever. The team felt powerful enough once I had four Shuppets and a Duskull, though Ghost has thin dependable damage, so Rock and Ground bosses force a lot of swapping and healing. The dragging part was the constant healing and Super Potion use between trainers.
 - **1:32 DewfordTown_PokemonCenter_1F**: 8/10 Dewford's gym trainers and Brawly's Meditite, Mienfoo and Machop are fun for a ghost monotype, since Fighting and Normal moves whiff and the fight is a real puzzle of switching. Brawly's team felt tough at L15-18: the fight took 15 turns and three faints, which feels just strained enough. Ghost-only play rewards clever switching and makes the gym feel earned.
 - **2:47 MauvilleCity_Gym**: 8/10 — Badge 3 (Wattson): the ghost team won with type-neutral moves plus Haunter's Thief and Duskull's Payback; the Mauville gym trainers were fun but the electric leader was easy once the team was levelled. Route 110 May with a Dark/Fire Houndour was the hard wall: three losses before it clicked, which felt sharp for a ghost-only team with no good answer to Dark. Normal-type foes like Linoone gave us no damaging ghost move, so Thief and Payback carried; that felt like a monotype trap. Fly unlock and Morty's beeps keep the pace nice.
 - **4:25 LavaridgeTown_Gym_1F**: 6/10. The Ghost monotype has a fun identity (Haunter, Shuppet, Noctowl, Duskull all feel like a real team), and beating Flannery felt earned. But the stretch dragged: Mt Chimney's Tabitha and Maxie wiped me several times, since Dark types take half from Ghost moves and Mightyena's Bite one-shots most of the team. Fire-type bosses are rough for Ghosts too: Torkoal's Lava Plume with sun, Camerupt's Rock Slide/Magnitude, and Numel's burn turned the gym into a long potion slog, with the Noctowl burn ticking down each turn. The team felt powerful when Night Shade's fixed damage or Shadow Sneak's priority got the KO, but most of the time we were fishing for fixed-damage moves rather than using good attacks. More Ghost-usable coverage (a non-Dark, non-Fire option) before Mt Chimney would make it less of a grind.
+- **5:52 PetalburgCity_Gym**: 8/10. Being an all-Ghost run is a real puzzle: Norman's all-Normal team makes Ghost moves useless, so you have to lean on Psychic and Dark moves and level up. Fighting Norman felt fair once the team reached around L39-40; the frustration was losing repeatedly to Slaking's Dark-type Feint Attack, which one-shots every Ghost type, and having to grind to get past it. Wild Pokémon on Route 104 were too weak to train on at L40, which made the grind slow. The team felt powerful enough once Gengar got Psychic and Banette got Sucker Punch, but Ghost-types being weak to Dark leaves little room against bosses that carry Dark moves.
 
-### ghost-average-1-r2x54 (3 badges, playing)
+### ghost-average-1-r2x54 (5 badges, playing)
 - **0:46 RustboroCity_Gym**: 6/10. Beating Roxanne with Litwick (Hex) and a Duskull felt good, and the Litwick levelling fast from Exp Share is satisfying. But the early ghost hunt is thin: Route 104 wilds are Lv6 next to my Lv14, so training there gives almost nothing, and the few ghosts (Shuppet, Duskull) need luck to catch. Ghost moves are neutral against Roxanne's rock team, so Hex and Shadow Sneak carried, and Ember is weak to rock. Trainers like Gina refuse to battle a one-Pokemon team, which feels punishing for a monotype run. Team felt powerful only after two ghosts were on hand; a single Pokemon in the early game is fragile.
 - **1:14 DewfordTown_Gym**: 8/10. The Ghost-only team is a fun pick: Litwick evolving into Lampent mid-gym was a nice reward, and Exp Share keeps the bench levelling. The stretch dragged a little with the blackout sending me back to Rustboro's Pokémon Center after losing to Brawly, so the trip back across the sea costs time. Played turn by turn, the Ghost team felt powerful: Fighting attackers do nothing to Ghosts, though Rock Tomb hit the Fire/Ghost Lampent hard, so the bosses still punish a single weakness.
 - **2:00 MauvilleCity_Gym**: 6/10 Badge 3 (Dynamo) felt earned but grindy: a Ghost-only team gets chipped by Electric attacks (paralysis from Howl/Shock Wave and Supersonic confusion decided two fights), and the gym's Manectric and Magneton hit hard enough to KO a full-health Lampent in a few turns. Fun moments: the Gym's rigged doors and Wattson's joke, and Shadow Sneak priority finishing foes. The team felt strong against normal trainers but thin against bosses: only four Pokemon, and Ghost moves are neutral against all Electric and Steel targets, so there is no super-effective answer. Dark moves being super-effective on our team (Houndour, Sneasel-type rivals) also made the route fights swingy.
+- **4:12 LavaridgeTown_Gym_1F**: 8/10. The Flannery fight was a real wall: a fire-only team with sun and a White Herb Torkoal, where my Ghost moves are only neutral and Overheat/Lava Plume one-shot most of my team. It became fun when I switched to Trevenant with Rock Slide (TM37), which is super effective on nearly all of Flannery's Fire and Fire/Ground team, and it swept after four losses. The team felt powerful only with the right coverage: a pure-Ghost team has no edge against Fire bosses, so the monotype is hard and rewarding. Dusclops learning Shadow Punch after the evolution was a nice reward.
+- **4:50 PetalburgCity_WallysHouse**: 8/10: the Ghost-only rule makes every battle a puzzle, and finding Brick Break, Knock Off and Substitute to cover an all-Normal gym was satisfying. The Norman stretch dragged: Slaking's Feint Attack (+2 priority, super effective on every Ghost) cleaned up whole teams, and Ghost moves do nothing to Normal types with no warning. The team felt strong once it had Fighting, Dark and Psychic coverage, though Trevenant and Cofagrigus stay weak attackers. Shops sell TMs from a second clerk, which took some hunting to find.
 
-### ghost-average-2-r2x54 (5 badges, playing)
+### ghost-average-2-r2x54 (6 badges, playing)
 - **1:39 DewfordTown_PokemonCenter_1F**: 8/10 (Badge 2, Brawly with a ghost-only team). Brawly's Fighting and Normal moves cannot touch Ghost types, so the Knuckle Badge was a fair, satisfying fight once my Greavard and Duskull were around L20. The Monotype rule makes the team feel distinct, but Dark types (Purrloin, Poochyena) shrug off Shadow Sneak, and Torment or Sand Attack hurt a lot. Ghost-only options are thin, so catching Shuppet/Duskull in Petalburg Woods is the main loop. Norman's Normal gym looks like a real problem for a ghost team, since Ghost moves do nothing to Normal types.
 - **2:27 MauvilleCity_PokemonCenter_1F**: 8/10 so far: Ghost-only monotype is a fun constraint, Shuppet and Duskull are charming, and Wattson's door-trap gym is a nice touch. Ghost vs Dark (Purrloin, Houndour) and Normal (Zigzagoon Galar) immunities make some rivals hard, and the team felt strong enough against Wattson but took heavy damage from the Magnemite/Manectric line. Healing between fights is easy at Pokémon Centers.
 - **4:19 LavaridgeTown_Gym_1F**: 8/10. The Ghost monotype is a fun identity: Shuppet, Duskull, Noctowl and Houndstone feel distinct and the Exp. Share keeps the whole team levelling. Flannery was the hard part: her Fire team (Camerupt, Slugma, Numel) hits Ghosts neutrally and lands critical Lava Plumes that one-shot our 78-HP Shuppet and 64-HP Duskull, so Ghost teams feel underpowered against Fire bosses unless a Ground or Rock option is available. Winning came from Shadow Ball, Shadow Sneak priority to finish, and a Super Potion mid-fight, which felt tense and rewarding. Houndstone's Dig was the real answer, and it fainted early, so the team felt less powerful than the badge count suggests.
 - **4:29 PetalburgCity_WallysHouse**: 8/10 - A Ghost-only run is a fun, distinctive challenge, and Norman's gym (Spinda, Vigoroth, Kecleon, Linoone, Slaking) fell in one long auto fight since Normal moves do nothing to Ghosts. The Fire gym was the hard wall: Ponyta, Camerupt, Torkoal and Numel hit Ghosts with crit Lava Plume and Rock Slide, so the team needed grinding and a Ground hitter (Houndstone Dig) to get through. Route 112 wilds were rough for L35 Duskull while we were grinding. Norman's father-son scene and the Surf HM reward were nice touches.
+- **5:40 FortreeCity_Gym**: 8/10 Winona's Gym was a satisfying boss fight: Jumpluff opens, the flyers are varied, and Ghost types felt strong enough to beat the six-Pokémon roster. The trainer fights drag, though: Jared's Dodrio/Skarmory/Tropius took 98 turns and Flint's Swellow/Xatu 81, because Ghost moves are neutral against most Flying and Normal types. The Devon Scope errand via Steven on Route 120 was a nice small story beat, and an invisible Pokémon blocking the gym is a clever touch. Winona herself was fair, beaten on the second attempt with a heal between.
 
-## Screens and menus (7)
+## Screens and menus (10)
 
-### ghost-average-0-r2x54 (4 badges, playing)
+### ghost-average-0-r2x54 (5 badges, playing)
 - **0:48 RustboroCity_Gym**: The DexNav screen (opened from the gym map) shows a plain image with no visible text or labels on this screen, so it is not clear what to do; the screen needs visible instructions and labels for its options.
 - **1:32 DewfordTown_PokemonCenter_1F**: Battle report after a fight lists the Pokémon with "Fainted" but the auto-battle doesn't show which move each used; a short per-turn summary would help the player judge whether a switch was needed.
+- **5:52 PetalburgCity_Gym**: The move-learn screen ("Should another move be forgotten and replaced with Roost?") is hard to use: you must DOWN to the fifth line and press A, and it is not stated on screen which line is the new move. Clearer change: show the new move highlighted at the top of the list with a clear "Keep old move" option, and list each move's power and type next to its name.
 
-### ghost-average-1-r2x54 (3 badges, playing)
+### ghost-average-1-r2x54 (5 badges, playing)
 - **1:14 Route106**: Battle screen, FIGHT menu: the move list (SMOG, ASTONISH, EMBER, HEX with PP) is only shown as text in the battle log, not on the screen. The move names and types/power are not visible on the picture, so you cannot see the type of each move or its power without opening the FIGHT submenu. The change I would like: show the move type and power next to each move name in the FIGHT submenu, and show type effectiveness hints (e.g. a colour or 'super effective' marker) when you hover a move. Otherwise the layout is clear: HP bars, FIGHT/BAG/POKEMON/RUN are easy to read.
 - **2:01 MauvilleCity_PokemonCenter_1F**: Pokédex list screen: each row shows only number and name (unseen ones as dashes), with no type, Seen/Own mark or Ghost-only flag, so with a monotype run you cannot tell at a glance which species you can use or still need. The header "Ghost caught 4/67" is useful but small. Change: show a small type badge or a Seen/Own dot on each row, and a filter for Ghost types.
+- **4:12 LavaridgeTown_Gym_1F**: The move-replace screen after a level-up or evolution: the cursor starts on the first move and it is unclear which line is the new move, so pressing DOWN to pick the one to forget is easy to get wrong (I meant to drop Payback but Shadow Sneak was forgotten). Show the new move on its own line with a clear marker, and show each old move's power and PP next to it, so the choice to forget is visible before pressing A.
 
-### ghost-average-2-r2x54 (5 badges, playing)
+### ghost-average-2-r2x54 (6 badges, playing)
 - **2:27 MauvilleCity_PokemonCenter_1F**: The battle-end messages stack up (fainted list and badge text appear together) and the party HP display after a long fight shows 0/49 for fainted Pokémon without a clear 'fainted' tag, so it is easy to misread who is still standing. A clear 'FNT' marker in the party list would help.
 - **4:19 LavaridgeTown_Gym_1F**: Bag screen: the pocket tabs are tiny icons along the top (items, balls, TMs, berries, key items) and the current pocket is only shown by a small highlighted icon plus the word ITEMS. A label under the tabs or larger tab icons would make it faster to find TMs and Key Items. The item list is readable and the description box is clear, which is good. Also, the PokéNav opened from the start menu when I pressed DOWN twice from POKéMON, and the menu cursor remembers its last position, so the order of Start menu entries is easy to misread; a clearer label or wider spacing would help.
 - **4:29 PetalburgCity_WallysHouse**: The battle-start screen for a boss shows only the first Pokémon's name and the choice box; the full foe team is not visible until sent out, which makes planning a switch-in hard. A simple party-preview (foe species and levels) before a gym battle would help.
+- **5:40 FortreeCity_Gym**: The "Next" line in state and the go tool's "something unseen blocks the GYM" message do not say what to do except "Steven on Route 120" with no pointer to the Devon Scope usage; a clearer hint like "Use Devon Scope on an invisible Pokémon" would help. Also the Shedinja caught while the party was full went to BOX1 silently, which is fine but could show a notice in the Pokémon screen.
 
-## Lost, and asked for help (5)
+## Lost, and asked for help (7)
 
-### ghost-average-0-r2x54 (4 badges, playing)
+### ghost-average-0-r2x54 (5 badges, playing)
 - **0:32 RustboroCity_PokemonCenter_1F**: Where to find ghost-type Pokémon (Gastly, Shuppet, Duskull, Drifloon, Misdreavus) early in Hoenn for a ghost monotype team, and how to get the Rustboro gym leader Roxanne's team beaten with only two ghosts.
 - **1:00 Route116**: Team Aqua stole Devon's goods and fled east along Route 116, but the east part of Route 116 seems closed to me (no path to Verdanturf or the eastern tunnel door at 65,10). Where do I go to chase the thief?
 
-### ghost-average-1-r2x54 (3 badges, playing)
+### ghost-average-1-r2x54 (5 badges, playing)
 - **0:19 RustboroCity_PokemonCenter_1F**: Where are the early ghost-type Pokémon (Shuppet, Duskull, Gastly) to catch in this monotype ghost run, and how do I beat Roxanne with only one Litwick?
 - **2:49 FallarborTown_PokemonCenter_1F**: Tabitha on Mt. Chimney: Mightyena L26 (Dark) beats our Ghost team. Is there a better way than Shadow Sneak / Shadow Ball, or a Pokemon to catch for Tabitha's team?
+- **4:29 PetalburgCity_Mart**: Petalburg Gym leader Norman: Normal-type team (Spinda, Vigoroth, Kecleon, Linoone, Slaking). Our all-Ghost team has no super effective attack against Normal; how do we get past Slaking and Kecleon?
 
-### ghost-average-2-r2x54 (5 badges, playing)
+### ghost-average-2-r2x54 (6 badges, playing)
 - **0:07 OldaleTown**: Next says meet Prof. Birch's child on Route 103 north of Oldale, but I walked all of Route 103 and found only trainers and no rival. Where does the rival appear?
+- **7:00 LilycoveCity**: Team Aqua hideout cove in LilycoveCity: where do I Surf from to reach the cove cave; the sea route east (Route 124) is blocked by a Team Aqua Wailmer and I cannot find a water tile to surf from.
 

@@ -1,2 +1,3 @@
 - [0:19, 0 badges, RustboroCity_PokemonCenter_1F] Where are the early ghost-type Pokémon (Shuppet, Duskull, Gastly) to catch in this monotype ghost run, and how do I beat Roxanne with only one Litwick?
 - [2:49, 3 badges, FallarborTown_PokemonCenter_1F] Tabitha on Mt. Chimney: Mightyena L26 (Dark) beats our Ghost team. Is there a better way than Shadow Sneak / Shadow Ball, or a Pokemon to catch for Tabitha's team?
+- [4:29, 4 badges, PetalburgCity_Mart] Petalburg Gym leader Norman: Normal-type team (Spinda, Vigoroth, Kecleon, Linoone, Slaking). Our all-Ghost team has no super effective attack against Normal; how do we get past Slaking and Kecleon?

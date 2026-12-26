@@ -57,3 +57,11 @@
 - [4:28, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [4:28, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DUSKULL:36 SHUPPET:36 NOCTOWL:34 DUSKULL:36 HOUNDSTONE:38 TREVENANT:32.
 - [4:29, 5 badges, PetalburgCity_WallysHouse] [4:30, 5 badges (BALANCE), PetalburgCity_WallysHouse] Beat NORMAN (Petalburg Gym, auto, 3 Ghosts fainted; healed at Petalburg PC first). Got Surf HM03, Facade TM34. Next: Rustboro/Winona (Flying gym, Ghost-friendly vs Flying? Note Flying is weak vs Rock/Electric) or Mauville (Wattson). Need to heal Houndstone/Duskull; Trevenant in PC.
+- [4:43, 5 badges, DewfordTown_PokemonCenter_1F] Took over at Dewford PC, 5 badges (Balance). Team: Dusclops x2, Banette, Noctowl, Houndstone, Trevenant. Next story: Team Aqua at Weather Institute, Route 119. Then Winona (Rustboro/Fortree side, Flying gym).
+- [4:45, 5 badges, Route118] (auto) Caught: SHEDINJA:34. Party: DUSCLOPS:38 BANETTE:37 NOCTOWL:35 DUSCLOPS:37 HOUNDSTONE:39 TREVENANT:33.
+- [5:34, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DUSCLOPS:43 BANETTE:41 NOCTOWL:39 DUSCLOPS:41 HOUNDSTONE:43 TREVENANT:36. Theirs: JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:39, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:39, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DUSCLOPS:43 BANETTE:42 NOCTOWL:39 DUSCLOPS:42 HOUNDSTONE:43 TREVENANT:37.
+- [5:40, 6 badges, FortreeCity_PokemonCenter_1F] [6 badges, FORTREE] Beat Winona (Feather). Got TM92 Brave Bird, HM02 Fly, Devon Scope (Steven, Route 120). Shedinja caught (in PC BOX1). Castform given by Weather Inst (in PC). Party: Dusclops x2, Banette, Noctowl, Houndstone, Trevenant. Ghost mono struggles vs Flying trainers (80-98 turn fights).
+- [6:21, 6 badges, MtPyre_Summit] [6:21, 6 badges, MtPyre_Summit] Archie fled at Mt Pyre summit, got Magma Emblem. Bought 15 Great Balls at Lavaridge Mart (Mart sells GB, TMs). TM60 Shadow Ball taught to Noctowl, TM94 Poltergeist to Trevenant. Lost 2 wild catches to KO (Drakloak, Spiritomb) - Play Rough/Shadow Claw one-shots. Next: Mt Chimney cable car -> Jagged Pass -> Team Magma hideout.
+- [6:24, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
