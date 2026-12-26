@@ -94,3 +94,14 @@
 - [10:51, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
 - [10:56, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: HYPNO:64 MEDICHAM:63 ALAKAZAM:61 GRUMPIG:66 CHIMECHO:64 GRUMPIG:69. Theirs: DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
 - [10:58, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:59, 8 badges, PetalburgCity_PokemonCenter_1F] [11:00, 8 badges, Petalburg PokemonCenter] Session resumed by new agent. Gym rebeats done: Roxanne, Wattson, Flannery, Norman. Next: Brawly (Dewford), Winona, Tate&Liza, Juan, then Victory Road / League. Team: Hypno64 Medicham64 Alakazam62 Grumpig67 Chimecho65 Grumpig70 (6 Pokemon). Heal and go.
+- [11:00, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: HYPNO:64 MEDICHAM:64 ALAKAZAM:62 GRUMPIG:67 CHIMECHO:65 GRUMPIG:70. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [11:02, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [11:21, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: HYPNO:65 MEDICHAM:65 ALAKAZAM:62 GRUMPIG:67 CHIMECHO:66 GRUMPIG:71. Theirs: JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [11:24, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [11:26, 8 badges, Route120] (auto) Caught: MUNNA:61. Party: HYPNO:65 MEDICHAM:65 ALAKAZAM:63 GRUMPIG:68 CHIMECHO:66 GRUMPIG:72.
+- [11:34, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: CHIMECHO:66 MEDICHAM:65 ALAKAZAM:63 GRUMPIG:68 HYPNO:65 GRUMPIG:72. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [11:40, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [11:43, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: CHIMECHO:67 MEDICHAM:66 ALAKAZAM:63 GRUMPIG:69 HYPNO:66 GRUMPIG:72. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [11:45, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [11:46, 8 badges, SootopolisCity_PokemonCenter_1F] [~11:20, 8 badges, Sootopolis PokemonCenter] All 8 gym rebeats done (Brawly, Winona, Tate&Liza, Juan too). Caught Munna (PC box1). Next: Ever Grande City, Victory Road, League.
