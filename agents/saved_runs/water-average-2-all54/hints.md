@@ -6,3 +6,5 @@
 - [9:41, 8 badges, SootopolisCity_PokemonCenter_1F] Where are the three Hoenn legendary Pokémon (LEGENDS entry) that Juan says must be faced before Victory Road opens, and how do I reach them from Sootopolis City?
 - [9:46, 8 badges, SootopolisCity_PokemonCenter_1F] After 8 badges, Next says Victory Road opens only after facing 3 legendary Pokemon and beating 4 Gym Leaders again. Where are the legendaries (LEGENDS entry) and is there a better order to do this?
 - [10:12, 8 badges, MauvilleCity_PokemonCenter_1F] Legendary encounter after Archie in Marine Cave: which legend is next, and where are the other two legends (Terra Cave / Sky Pillar / Weather Institute) for Victory Road
+- [11:03, 8 badges, MauvilleCity_PokemonCenter_1F] Where is the TOTEM DEN and its mentor, who takes the Gym Leader vouch item from Wattson, so the Victory Road can open?
+- [11:58, 8 badges, VictoryRoad_B1F] VictoryRoad_B1F: a pushable boulder at (21,25) and a breakable rock at (21,26) block the only way from the room at the left to the corridor toward the Pokemon League; how is this boulder puzzle solved?

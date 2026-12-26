@@ -5,3 +5,5 @@
 - [10:44, 8 badges, EverGrandeCity] Victory Road is closed: I must face three Hoenn legendary Pokémon first, and I can't tell from the quest log where they are or how to reach them.
 - [11:11, 8 badges, Route114_FossilManiacsTunnel] Weather Institute says a drought on Route 114 means look for a cave mouth near Route 114, but I can't find the cave entrance on Route 114 (the north opening at its top is unreachable).
 - [11:21, 8 badges, MeteorFalls_1F_2R] Weather Institute scientist says a drought on Route 114 means a legendary is near; a cave mouth near Route 114 (Meteor Falls?) but I can't find the legendary Pokemon inside Meteor Falls yet. Where is it?
+- [11:54, 8 badges, Route114] Weather scientist says a drought on Route 114 means a cave mouth nearby (Groudon?); I can't find the cave mouth on Route 114 or a path to the northwest.
+- [12:10, 8 badges, MossdeepCity_Mart] Where is the third legendary Pokémon (of the 3 needed for Victory Road), after Suicune and Walking Wake at Terra Cave? The quest log says legends faced 2 of 3.
