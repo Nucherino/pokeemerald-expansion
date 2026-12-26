@@ -36,3 +36,16 @@
 - [3:16, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:16, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: BUTTERFREE:31 MASQUERAIN:32 NINJASK:28 BEAUTIFLY:32 SCOLIPEDE:32 BEAUTIFLY:31.
 - [3:17, 5 badges, PetalburgCity_PokemonCenter_1F] [Petalburg, 5 badges, Balance from Norman, HM Surf/Strength, Vs Seeker, Facade TM]. Norman's team (Slaking Lv34, Linoone, Vigoroth, Kecleon, Spinda) wiped most of the party in auto. Healed at Petalburg. Next: Team Aqua at Weather Institute Route 119; Next state line. Keep REVIVE for emergencies.
+- [3:33, 5 badges, MauvilleCity_PokemonCenter_1F] [3:33, 5 badges, Route118] Healed-ish; heading to Weather Institute on Route 119 (Team Aqua). Party Butterfree 33, Masquerain 33, Ninjask 29, Beautifly 33, Scolipede 33, Beautifly 32. Have Revive x1, Max Ether x2, Super Potion x4.
+- [3:53, 5 badges, FortreeCity_PokemonCenter_1F] [3:50, 5 badges, Route119] Team Aqua at Weather Inst cleared (Castform gift declined, sent to PC Box1). Beat May rival (auto) and got HM02 Fly. Butterfree & Masquerain fainted in her fight, healed. Next: Steven Route 120, Fortree Gym blocked.
+- [3:54, 5 badges, Route120] (auto) Caught: DWEBBLE:33. Party: BUTTERFREE:37 MASQUERAIN:36 NINJASK:33 BEAUTIFLY:36 SCOLIPEDE:36 BEAUTIFLY:35.
+- [4:13, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: BUTTERFREE:38 MASQUERAIN:38 NINJASK:35 BEAUTIFLY:38 SCOLIPEDE:39 BEAUTIFLY:36. Theirs: DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [4:17, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41. Party: BUTTERFREE:38 MASQUERAIN:38 NINJASK:35 BEAUTIFLY:38 SCOLIPEDE:39 BEAUTIFLY:37.
+- [4:19, 5 badges, FortreeCity_PokemonCenter_1F] [4:18, 5 badges, FortreeCity_PokemonCenter_1F] Lost to Winona (Dodrio39 Skarmory39 Swablu37 Tropius37 Pelipper38 Swellow41). Team all healed, levels 35-39. TM41 Volt Switch, TM99 Overheat, TM06 Rock Tomb are NOT learnable by most of team (checked all 6). Plan: train ~3-5 levels on Route 120 then rematch Winona.
+- [4:21, 5 badges, Route120] (auto) Caught: CHARJABUG:34. Party: MASQUERAIN:39 BUTTERFREE:38 NINJASK:36 BEAUTIFLY:38 SCOLIPEDE:39 BEAUTIFLY:37.
+- [4:23, 5 badges, Route120] (auto) Caught: CRUSTLE:34. Party: MASQUERAIN:39 BUTTERFREE:38 NINJASK:36 BEAUTIFLY:39 SCOLIPEDE:40 BEAUTIFLY:37.
+- [4:42, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: BUTTERFREE:40 SCOLIPEDE:41 BEAUTIFLY:40 CHARJABUG:36 CRUSTLE:36 MASQUERAIN:41. Theirs: DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [4:47, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:47, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: BUTTERFREE:40 SCOLIPEDE:42 BEAUTIFLY:41 CHARJABUG:38 CRUSTLE:37 MASQUERAIN:41.
+- [4:48, 6 badges, FortreeCity_PokemonCenter_1F] [4:48, 6 badges, FortreeCity_Gym] Won Badge 6 vs Winona (try 2). Party: Butterfree40 Scolipede42 Beautifly41 Charjabug38 Crustle37 Masquerain41. Next: Mt. Pyre summit (off Route 122) to unblock sea to Mossdeep.
+- [5:04, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

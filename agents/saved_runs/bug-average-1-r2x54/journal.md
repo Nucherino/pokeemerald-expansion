@@ -36,3 +36,17 @@
 - [3:15, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:15, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: BUTTERFREE:30 MASQUERAIN:31 BUTTERFREE:31 CHARJABUG:32 BUTTERFREE:32 BUTTERFREE:31.
 - [3:16, 4 badges, LavaridgeTown_PokemonCenter_1F] [3:16, 4 badges, LavaridgeTown] Badge 4 (Heat, Flannery) won. Team: Butterfree x4 L30-32, Masquerain L31 (Water Gun), Charjabug L32. TM99 Overheat. Next: Petalburg Gym (Norman, Normal). Bag pocket tabs are unlabeled (ui filed).
+- [3:21, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: BUTTERFREE:33 MASQUERAIN:32 BUTTERFREE:32 CHARJABUG:33 BUTTERFREE:31 BUTTERFREE:30. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:24, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: BUTTERFREE:33 MASQUERAIN:32 BUTTERFREE:32 CHARJABUG:34 BUTTERFREE:32 BUTTERFREE:31.
+- [3:24, 4 badges, PetalburgCity_PokemonCenter_1F] [~3:25, 4 badges, PetalburgCity_Gym] LOST to NORMAN (Spinda30, Vigoroth30, Kecleon31, Linoone32, Slaking34). All Normal-type: our Bug/Psychic hits are neutral. Plan: train to ~L36+ on Route 104 wild, then retry. Consider Energy Ball/Fighting-free coverage; Slaking is the wall.
+- [3:44, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: MASQUERAIN:34 BUTTERFREE:34 BUTTERFREE:33 CHARJABUG:36 BUTTERFREE:33 BUTTERFREE:35. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:47, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: MASQUERAIN:35 BUTTERFREE:34 BUTTERFREE:34 CHARJABUG:37 BUTTERFREE:34 BUTTERFREE:35. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:47, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:47, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MASQUERAIN:35 BUTTERFREE:34 BUTTERFREE:34 CHARJABUG:37 BUTTERFREE:34 BUTTERFREE:35.
+- [3:48, 5 badges, PetalburgCity_WallysHouse] [~3:50, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Balance, Norman) won on try 2 (auto, 1 turn). Got TM34 Facade, HM03 Surf (Surf usable with badge), Vs Seeker. Team Butterfree x4 L33-35, Masquerain L35, Charjabug L37. Next: check state for route to Fortree/Winona.
+- [3:55, 5 badges, Route118] (auto) Caught: ILLUMISE:33. Party: MASQUERAIN:36 BUTTERFREE:34 BUTTERFREE:34 CHARJABUG:37 BUTTERFREE:35 BUTTERFREE:36.
+- [4:37, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: MASQUERAIN:42 BUTTERFREE:40 BUTTERFREE:39 CHARJABUG:42 BUTTERFREE:39 BUTTERFREE:40. Theirs: DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [4:40, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:40, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: MASQUERAIN:42 BUTTERFREE:41 BUTTERFREE:40 CHARJABUG:44 BUTTERFREE:40 BUTTERFREE:41.
+- [4:41, 6 badges, FortreeCity_Gym] [~4:40, 6 badges, FortreeCity_Gym] Badge 6 (Feather, Winona) won with auto after Masquerain fainted; healed and retried. Got TM92 Brave Bird, HM02 Fly, Devon Scope (Steven, Route 120), Castform (sent to PC), Illumise (PC). Team: Masquerain L42, Butterfree x4 L38-40, Charjabug L42. Next: Mt Pyre / Team Magma, then Mossdeep/Sootopolis area, Victory Road later.
+- [4:52, 6 badges, MtPyre_Exterior] (auto) Caught: DURANT:41. Party: MASQUERAIN:45 BUTTERFREE:42 BUTTERFREE:42 CHARJABUG:45 BUTTERFREE:41 BUTTERFREE:42.
