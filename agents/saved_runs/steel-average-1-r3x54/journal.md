@@ -1,0 +1,16 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type STEEL, starter HONEDGE:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Start: Honedge (Steel/Ghost) L5 starter. Rival is MAY (beat her on Route 103, she had Charmander). Got Pokedex, Dexnav, Exp Share, 5 Poke Balls at Birch's lab. Wild Klink on Route 103 (no balls at the time). Plan: catch steel types (Klink, Magnemite, Aron etc.), head to Petalburg gym (Norman, dad).
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HONEDGE:14. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HONEDGE:15.
+- [0:30, 1 badges, RustboroCity_Gym] Stone Badge (Roxanne) won with a lone Honedge L15 (Metal Claw). Still ONLY Honedge in party: need steel catches (Klink, Aron, Magnemite, Beldum...). Gina & Mia (Route 104) refuse 1-Pokemon battles. Route 116 trainers hit hard; heal often. Next: Rustboro -> Route 104/116/Granite area for steel catches, then Dewford/Brawly. Note: I accidentally opened OPTION menu in gym once, backed out immediately.
+- [0:44, 1 badges, RusturfTunnel] (auto) Caught: KLINK:12. Party: HONEDGE:16 KLINK:12.
+- [0:49, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: FENNEKIN:15 CHARMELEON:17. Party: KLINK:12 HONEDGE:17.
+- [0:50, 1 badges, RustboroCity_PokemonCenter_1F] Lost to MAY (rival, Rustboro PokeCenter rematch on Route 104) with Klink L12 + Honedge L17 (Fennekin L15, Charmeleon L17). Team too weak; need more steel catches and levels. Got Devon Parts delivered, POKENAV, Klink caught.
+- [0:51, 1 badges, Route104] (auto) Caught: PAWNIARD:13. Party: KLINK:13 HONEDGE:17 PAWNIARD:13.
+- [1:34, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HONEDGE:22 KLINK:22 PAWNIARD:20. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:34, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HONEDGE:22 KLINK:22 PAWNIARD:20. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:35, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:35, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HONEDGE:22 KLINK:22 PAWNIARD:20.
+- [1:36, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 (Knuckle, Brawly) won at Dewford with Klink/Pawniard/Honedge (Honedge fainted, won anyway). Got TM44 Bulk Up. Next: Route 109/110 toward Mauville (Wattson), keep catching steel types and levelling.
+- [1:41, 2 badges, GraniteCave_B1F] (auto) Caught: BRONZOR:18. Party: HONEDGE:23 KLINK:22 PAWNIARD:20 BRONZOR:18.

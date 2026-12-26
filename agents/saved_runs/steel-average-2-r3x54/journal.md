@@ -1,0 +1,23 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type STEEL, starter MAGNEMITE:5. In Prof. Birch's lab in Littleroot.
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] Run steel-average-2-r3x54 (type STEEL). Starter: MAGNEMITE L5 (ELECTRIC/STEEL). Goal: meet rival on Route 103, then back to Birch's lab for Pokedex/balls.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MAGNEMITE:14. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:30, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:12 ARCHEN:11 NOSEPASS:14. Party: MAGNEMITE:14.
+- [0:31, 0 badges, RustboroCity_PokemonCenter_1F] Lost to ROXANNE_1 (Geodude 12, Archen 11, Nosepass 14) with lone Magnemite L14. Plan: train on Route 104/116 wilds, catch steel/electric-type mons (only Magnemite is steel-type so far; check types of wilds), then rematch.
+- [0:34, 0 badges, Route104] (auto) Caught: PAWNIARD:11. Party: MAGNEMITE:15 PAWNIARD:11.
+- [0:39, 0 badges, Route104] (auto) Caught: KLINK:11. Party: MAGNEMITE:16 PAWNIARD:12 KLINK:11.
+- [0:56, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: MAGNEMITE:19 PAWNIARD:16 KLINK:16. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:57, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:57, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: MAGNEMITE:19 PAWNIARD:16 KLINK:17.
+- [0:58, 1 badges, RustboroCity_Gym] [Stone Badge 1 won] Beat Roxanne with Magnemite L19 after training. Team: MAGNEMITE L19, PAWNIARD L16 (Dark/Steel), KLINK L16 (Steel). Bought 10 Poke Balls and 4 Super Potions in Rustboro Mart. Next: Route 104 is too low-level now; head toward Dewford/Petalburg or the next Gym (Brawly's/Wattson area).
+- [1:04, 1 badges, RustboroCity_DevonCorp_3F] Rescued Devon Parts from Team Aqua grunt in Rusturf Tunnel; got POKENAV, Great Ball, Letter. Next: Mr. Briney (Route104_MrBrineysHouse) sails to Dewford Town (Brawly gym). Party: MAGNEMITE L19, PAWNIARD L17, KLINK L17.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: PAWNIARD:18 KLINK:18 MAGNEMITE:20. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:17, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18. Party: PAWNIARD:19 KLINK:19 MAGNEMITE:20.
+- [1:20, 1 badges, GraniteCave_1F] (auto) Caught: MEOWTH_GALAR:16. Party: PAWNIARD:19 KLINK:19 MAGNEMITE:20 MEOWTH_GALAR:16.
+- [1:21, 1 badges, GraniteCave_1F] (auto) Caught: BRONZOR:16. Party: PAWNIARD:19 KLINK:19 MAGNEMITE:20 MEOWTH_GALAR:16 BRONZOR:16.
+- [1:23, 1 badges, GraniteCave_1F] (auto) Caught: ARON:16. Party: MAGNEMITE:20 KLINK:19 PAWNIARD:19 MEOWTH_GALAR:16 BRONZOR:16 ARON:16.
+- [1:23, 1 badges, GraniteCave_1F] Party all STEEL-type now: MAGNEMITE L20, KLINK L19, PAWNIARD L19, MEOWTH_GALAR L16 (steel, wild Granite Cave/Route106), BRONZOR L16 (steel/psychic), ARON L16 (steel/rock). Lost to Brawly at L18-19 (Dewford gym, Scraggy/Croagunk/Machop/Makuhita; fighting hits steel hard). Training in Granite Cave to ~L23-24 before rematch.
+- [1:40, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: MAGNEMITE:23 KLINK:21 PAWNIARD:21 MEOWTH_GALAR:19 BRONZOR:19 ARON:19. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:42, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:42, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MAGNEMITE:23 KLINK:21 PAWNIARD:21 MEOWTH_GALAR:20 BRONZOR:19 ARON:19.
+- [1:42, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won at Dewford. Lost first try: Magnemite (Electric/Steel) KO'd by Machop Low Sweep (fighting 2x). Aron (Steel/ROCK) was 4x weak to Fighting (Fighting hits Rock 2x too) - my mistake, check types. Won with Klink Charge Beam/Gear Grind after Aron fell to Makuhita. Party: MAGNEMITE L23, KLINK L21, PAWNIARD L21, MEOWTH_GALAR L20, BRONZOR L19, ARON L19. Money 13732. Next: Badge 3 Rustboro? (Mauville/Lavaridge - check Next in state). Lean on Steel vs Rock/Ice/Fairy gyms; Fighting-type gym leaders are the hard ones for us.
+- [1:51, 2 badges, SlateportCity_OceanicMuseum_2F] [Slateport] Devon Goods delivered to Capt. Stern in Oceanic Museum 2F (Aqua attacked, won with Magnemite). Badges 2. Party: MAGNEMITE L24, KLINK L22, PAWNIARD L22, MEOWTH_GALAR L20, BRONZOR L20, ARON L20. Next: Wattson gym in Mauville (Electric). Steel resists Electric.

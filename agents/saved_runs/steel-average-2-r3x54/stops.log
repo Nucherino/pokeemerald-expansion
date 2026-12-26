@@ -1,0 +1,1 @@
+loop 6592 SlateportCity {'index': 0, 'local': 255, 'x': 30, 'y': 28, 'elevation': 3, 'facing': 4, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='CAPT. STERN' target=('person', 'SlateportCity_OceanicMuseum_2F', 0, 'CaptStern') party=[('MAGNEMITE', 54), ('KLINK', 50), ('PAWNIARD', 54), ('MEOWTH_GALAR', 53), ('BRONZOR', 53), ('ARON', 50)]

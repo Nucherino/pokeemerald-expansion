@@ -1,0 +1,21 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type STEEL, starter TINKATINK:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, LittlerootTown_ProfessorBirchsLab] Started run steel-average-0-r3x54 (Tinkatink Fairy/Steel, L7). Got Pokedex, Dexnav, Exp Share, 5 Poke Balls from Birch/May. Beat May on Route 103. Next: Petalburg Gym (father Norman) before Route 104. Note: hack type chart has FAIRY vs FIRE = x0.5.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TINKATINK:14. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:26, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:12 ARCHEN:11 NOSEPASS:14. Party: TINKATINK:14.
+- [0:29, 0 badges, Route104] (auto) Caught: ELECTRIKE:11. Party: TINKATINK:15.
+- [0:30, 0 badges, Route104] (auto) Caught: MARILL:11. Party: TINKATINK:15.
+- [0:30, 0 badges, Route104] (auto) Caught: TAILLOW:11. Party: TINKATINK:15.
+- [0:34, 0 badges, Route104] (auto) Caught: PAWNIARD:11. Party: TINKATINK:16 PAWNIARD:11.
+- [0:35, 0 badges, RustboroCity_PokemonCenter_1F] Caught PAWNIARD (Dark/Steel, L11) on Route 104. Tinkatink L16. Electrike, Marill, Taillow are in PC for the Professor's aide trade (not my type). Plan: heal, train on Route 104 to ~17, then Roxanne gym.
+- [0:36, 0 badges, RustboroCity_PokemonCenter_1F] Traded Electrike+Marill+Taillow to Prof aide for SKARMORY (L5, Steel/Flying) - it is in party slot 3. Party: Tinkatink L16, Pawniard L11, Skarmory L5. Next: train Skarmory, then Roxanne.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: TINKATINK:18 PAWNIARD:13 SKARMORY:11. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:48, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:48, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TINKATINK:18 PAWNIARD:14 SKARMORY:12.
+- [0:49, 1 badges, RustboroCity_Gym] BADGE 1 (Stone) from Roxanne. Team: Tinkatink L18, Pawniard L14, Skarmory L12 (traded in from aide). TM06 Rock Tomb in bag. Next: 'trouble in Rustboro City' - walk by Roxanne's gym, then Dewford Town.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SKARMORY:17 PAWNIARD:18 TINKATINK:19. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SKARMORY:18 PAWNIARD:18 TINKATINK:20.
+- [1:14, 2 badges, DewfordTown_PokemonCenter_1F] Resumed run at Badge 2 (Knuckle, Dewford). Team: Skarmory L18, Pawniard L18, Tinkatink L20. Next: Mr. Stone's letter to Steven in Granite Cave (Route 106), then Mauville gym (Wattson).
+- [1:34, 2 badges, MauvilleCity_PokemonCenter_1F] Got Iron Head TM (Steven), Devon parts delivered to Stern (Slateport), beat Rival May on R110 (Dowsing Machine). Team: Skarmory L23, Pawniard L23, Tinkatuff L24. Next: Wattson gym Mauville.
+- [1:46, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: TINKATUFF:26 SKARMORY:25 PAWNIARD:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:49, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25. Party: TINKATUFF:26 SKARMORY:25 PAWNIARD:25.
