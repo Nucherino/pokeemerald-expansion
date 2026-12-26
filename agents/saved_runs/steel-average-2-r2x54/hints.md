@@ -1,0 +1,1 @@
+- [7:56, 7 badges, SeafloorCavern_Room5] In Seafloor Cavern (rooms 1-7 explored, boulders and grunts beaten), I cannot find Archie or the way to the deep room where Kyogre is; the quest log only says dive to Seafloor Cavern.
