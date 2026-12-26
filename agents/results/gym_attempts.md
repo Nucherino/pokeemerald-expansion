@@ -13,6 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 2 | 2.0 | 3.0 | 11.7 |
 | NORMAN | 3 | 2 | 1.7 | 2.0 | 5.0 |
 | WINONA | 3 | 3 | 1.0 | -4.0 | 3.3 |
+| TATE_AND_LIZA | 3 | 2 | 1.0 | -2.0 | 5.0 |
 
 ## water-average-0-r2x54
 
@@ -43,6 +44,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-3 above; before: 2 wild, 24 trainers, 48 min)
   - BLASTOISE:41 POLIWHIRL:40 POLIWHIRL:39 SEISMITOAD:39 AZUMARILL:42 GOLDUCK:38
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: lost** (-2 above; before: 3 wild, 38 trainers, 85 min)
+  - BLASTOISE:47 POLIWHIRL:47 POLIWHIRL:45 AZUMARILL:49 SEISMITOAD:45 GOLDUCK:44
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
 
 ## water-average-1-r2x54
 
@@ -70,6 +74,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-5 above; before: 4 wild, 34 trainers, 61 min)
   - ARAQUANID:38 MASQUERAIN:39 KINGLER:38 FERALIGATR:40 PELIPPER:39 AZUMARILL:40
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (-1 above; before: 6 wild, 27 trainers, 85 min)
+  - FERALIGATR:50 MASQUERAIN:47 KINGLER:45 ARAQUANID:46 PELIPPER:46 AZUMARILL:48
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
 
 ## water-average-2-r2x54
 
@@ -97,3 +104,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-4 above; before: 4 wild, 25 trainers, 49 min)
   - SWAMPERT:41 FLOATZEL:39 GOLDUCK:39 KINGLER:39 GOLDUCK:39 PELIPPER:39
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (-3 above; before: 4 wild, 41 trainers, 106 min)
+  - SWAMPERT:48 FLOATZEL:46 GOLDUCK:46 GOLDUCK:46 KINGLER:45 PELIPPER:44
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51

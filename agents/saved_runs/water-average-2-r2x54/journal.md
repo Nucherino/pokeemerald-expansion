@@ -49,3 +49,12 @@
 - [5:21, 6 badges, Route122] (auto) Caught: MANTINE:40. Party: GOLDUCK:42 FLOATZEL:42 GOLDUCK:41 KINGLER:41 PELIPPER:41 SWAMPERT:44.
 - [5:21, 6 badges, Route122] (auto) Caught: TENTACOOL:29. Party: GOLDUCK:42 FLOATZEL:42 GOLDUCK:41 KINGLER:41 PELIPPER:41 SWAMPERT:44.
 - [5:29, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:10, 6 badges, SlateportCity_SternsShipyard_1F] [5:30, 6 badges, SlateportCity_Harbor] Resumed run. Next: Capt. Stern at Slateport harbor (sea route to Mossdeep blocked). Team: Kingler L43, Floatzel L44, Goldduck L44 x2, Pelipper L42, Swampert L46.
+- [6:19, 6 badges, LilycoveCity_PokemonCenter_1F] [6:19, 6 badges, LilycoveCity_PokemonCenter_1F] Cleared Team Aqua hideout (Lilycove cove, B1F/B2F; Matt, Archie's boss escaped by sub). Next: Mossdeep Gym (twins). Kingler L43, Floatzel L45, Goldduck x2 L44-45, Pelipper L43, Swampert L47.
+- [6:43, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SWAMPERT:48 FLOATZEL:46 GOLDUCK:46 GOLDUCK:46 KINGLER:45 PELIPPER:44. Theirs: CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51.
+- [6:48, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:48, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SWAMPERT:49 FLOATZEL:47 GOLDUCK:47 GOLDUCK:47 KINGLER:46 PELIPPER:46.
+- [6:49, 7 badges, MossdeepCity_Gym] [6:40, 7 badges, MossdeepCity_Gym] Won Mind Badge vs TATE&LIZA (auto, 30 turns, most of team fainted but won), got TM45 Calm Mind. Gym trainers cleared except Blake and Samantha (no reachable path from gym interior per go). Next: Misty's call says Meteor Falls (Route 114) has an Azumarill guardian to beat or catch and bring back what it guards. Review filed 7/10.
+- [6:49, 7 badges, MossdeepCity_Gym] [6:40, 7 badges, MossdeepCity_Gym] Won Mind Badge vs TATE&LIZA (auto, 30 turns, most of team fainted but won), got TM45 Calm Mind. Gym trainers cleared except Blake and Samantha (no reachable path from gym interior per go). Next: Misty's call says Meteor Falls (Route 114) has an Azumarill guardian to beat or catch and bring back what it guards. Review filed 8/10.
+- [7:11, 7 badges, MeteorFalls_1F_1R] (auto) Caught: ARAQUANID:47. Party: SWAMPERT:52 FLOATZEL:48 GOLDUCK:49 GOLDUCK:48 KINGLER:48 PELIPPER:47.
+- [7:20, 7 badges, Route108] (auto) Caught: VELUZA:48. Party: SWAMPERT:52 FLOATZEL:49 GOLDUCK:49 GOLDUCK:49 KINGLER:48 PELIPPER:48.

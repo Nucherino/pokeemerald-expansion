@@ -45,3 +45,9 @@
 - [3:56, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: WARTORTLE:34 POLIWHIRL:35 POLIWHIRL:34 PALPITOAD:34 AZUMARILL:38 GOLDUCK:33.
 - [3:56, 5 badges, PetalburgCity_WallysHouse] [4:00, 5 badges (Balance), PetalburgCity_WallysHouse] Beat Norman via auto (31 turns, 5 fainted; healed before boss). Got HM03 Surf, TM34 Facade, Vs Seeker. Golduck fainted in gym trainer fights (Alexia Wigglytuff). Next: Surf and cross to next Gym (Rustboro done, Mossdeep/Sootopolis remain). Check state for next step.
 - [4:43, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: BLASTOISE:40 POLIWHIRL:40 POLIWHIRL:39 SEISMITOAD:39 AZUMARILL:42 GOLDUCK:38. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [4:45, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: BLASTOISE:41 POLIWHIRL:40 POLIWHIRL:39 SEISMITOAD:39 AZUMARILL:42 GOLDUCK:38. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [4:48, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:48, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: BLASTOISE:42 POLIWHIRL:41 POLIWHIRL:40 SEISMITOAD:40 AZUMARILL:43 GOLDUCK:39.
+- [4:48, 6 badges, FortreeCity_Gym] [Fortree] Beat Winona (Feather Badge, 6 badges), got TM92 Brave Bird. Azumarill L43 carried the fight with Super Potions (confusion + Aerial Ace risk). Next: check 'Next' in state for the route to Mossdeep / remaining Gyms.
+- [5:17, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:43, 6 badges, LavaridgeTown_PokemonCenter_1F] [5:40, 6 badges, Lavaridge PokemonCenter] Beat Team Magma hideout (Tabitha, Maxie) on Jagged Pass/Mt Chimney. Healed at Lavaridge. Next: Mossdeep via Surf (check state Next). Team: Goluck, Azumarill, Blastoise, Seismitoad, Poliwhirl x2.
