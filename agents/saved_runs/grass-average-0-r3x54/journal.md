@@ -102,3 +102,5 @@
 - [9:50, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [9:50, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: VENUSAUR:54 GLOOM:56 RILLABOOM:51 GOGOAT:56 DHELMISE:52 MEGANIUM:61.
 - [9:51, 8 badges, SootopolisCity_PokemonCenter_1F] [8 badges] Juan beaten (Rain Badge), auto battle. Got TM95 Hydro Pump, HM Waterfall from Wallace. Next: League requires 3 legendaries (Cave of Origin stirring again) + 4 gym leaders vouch after rematch. Then Ever Grande.
+- [10:19, 8 badges, DesertRuins] [DesertRuins 8,21] Regi chamber door (8,20) is barred; quest log gives no unlock method. Sign text garbled. Legends faced 0/6. Going to Cave of Origin (Sootopolis) for first legend, then storm caves (Terra/Marine) via Weather Institute on Route 119, Ancient Tomb Route 120 and Island Cave Route 105 later.
+- [10:26, 8 badges, SootopolisCity_PokemonCenter_1F] [9:55] Legend 1/3 done: Virizion (Cave of Origin B1F, beaten, Lv50). Next: Weather Institute (Route 119, upstairs scientist) for a storm -> Terra Cave / Marine Cave legends. Sealed ruins (Regi) doors unknown.

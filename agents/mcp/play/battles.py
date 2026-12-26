@@ -228,14 +228,23 @@ def learn(g: Game, text: str, forget: int | None = None) -> bool:
         return True
     if not chooser:
         g.e.command("press A 4 20")
-    for _ in range(60):  # the summary screen opens on the moves (its callback is MainCB2), the cursor on the first
-        if g.screen() == "MainCB2":
+    # The summary screen opens on the moves, the cursor on the first: after a line that waits for a button (from the
+    # party screen), and it takes none while it opens. DOWNs and the A pressed before that were lost, and the question
+    # was answered a second time (TLS-062: "learned X over Y" twice).
+    for _ in range(60):
+        if "Task_HandleReplaceMoveInput" in g.tasks() and g.wait_for("Task_HandleReplaceMoveInput", 60):
             break
+        if g.printers()[1]:
+            g.e.command("press A 2 6")
         g.e.command("wait 10")
     g.e.command("wait 40")
     for _ in range(forget - 1):
         g.e.command("press DOWN 4 12")
     g.e.command("press A 4 20")
+    for _ in range(60):  # until that screen has closed: read while it was fading, the question was answered again
+        if not any("ReplaceMove" in t for t in g.tasks()):
+            break
+        g.e.command("wait 8")
     g.learned = getattr(g, "learned", []) + [f"{mon['name'] if mon else '?'} learned {new.group(1) if new else MOVE_NAMES.get(move, '?')} over {MOVE_NAMES.get(mon['moves'][forget - 1][0], '?') if mon else 'a move'}"]
     return True
 

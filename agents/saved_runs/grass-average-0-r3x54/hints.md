@@ -2,3 +2,4 @@
 - [7:24, 6 badges, Route124] Mossdeep Gym (Tate and Liza, Psychic) is too hard for my all-Grass team (lost 3 times; Psychic hits 2x). Where is good land grass to level up to about 55, and do I need a Ghost/other answer?
 - [7:36, 6 badges, FortreeCity_Mart] Where are wild Pokemon around level 45-50 to train grass team before Mossdeep twins gym (Tate and Liza, Psychic); Route 119 wild is only Lv42.
 - [9:25, 7 badges, SootopolisCity] After diving on Route 126 into the underwater Sootopolis area, I cannot find the way to the Cave of Origin where Wallace is; the Sootopolis Gym is shut and go says no way to the Cave of Origin.
+- [10:19, 8 badges, DesertRuins] Desert Ruins on Route 111: the door at the north end of the room is a barred gate that won't open, and the sign beside it reads as garbled characters. How do I open the sealed ruins to reach the legend inside?
