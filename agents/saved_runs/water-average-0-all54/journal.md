@@ -116,3 +116,6 @@
 - [13:48, 8 badges, VictoryRoad_B2F] (auto) Caught: CLAWITZER:61. Party: PELIPPER:68 GOLDUCK:70 BARBARACLE:65 BLASTOISE:70 POLIWHIRL:67 AZUMARILL:76.
 - [13:52, 8 badges, VictoryRoad_B2F] (auto) Caught: SEAKING:61. Party: AZUMARILL:76 GOLDUCK:71 BARBARACLE:65 BLASTOISE:70 POLIWHIRL:67 PELIPPER:68.
 - [13:55, 8 badges, VictoryRoad_1F] (auto) Caught: INTELEON:61. Party: POLIWHIRL:67 GOLDUCK:71 BARBARACLE:66 BLASTOISE:70 AZUMARILL:76 PELIPPER:69.
+- [13:59, 8 badges, EverGrandeCity_PokemonCenter_1F] [13:59, 8 badges, EverGrandeCity] Took over run. Healing at Ever Grande PC, then Victory Road -> Pokemon League. Party: Azumarill L76, Goldduck L71, Barbaracle L66, Blastoise L70, Poliwhirl L67, Pelipper L69, plus Intelen/Seaking/Quagsire in PC or wherever (check state).
+- [14:01, 8 badges, VictoryRoad_B1F] (auto) Caught: QUAQUAVAL:61. Party: POLIWHIRL:68 GOLDUCK:71 BARBARACLE:66 BLASTOISE:70 AZUMARILL:77 PELIPPER:69.
+- [14:05, 8 badges, VictoryRoad_B1F] (auto) Caught: VAPOREON:61. Party: POLIWHIRL:68 GOLDUCK:71 BARBARACLE:66 BLASTOISE:71 AZUMARILL:77 PELIPPER:69.
