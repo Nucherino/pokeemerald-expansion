@@ -47,3 +47,5 @@
 - [6:05, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LYCANROC_MIDDAY:42 GOLEM:44 COALOSSAL:42 ROGGENROLA:42 GIGALITH:43 KLAWF:40.
 - [6:06, 6 badges, FortreeCity_Gym] [Fortree Gym, 6 badges, Feather Badge won (Winona), TM92 Brave Bird. Steven gave Devon Scope on Route120. Team L41-42 all rock: Lycanroc 42, Golem 42, Coalossal 40, Roggenrola 41, Gigalith 41, Klawf 39. Next: Mossdeep/Sootopolis route; check state.
 - [6:41, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:57, 6 badges, MagmaHideout_4F] [6:57, 6 badges, MagmaHideout_4F] Took over. Party L43-47 all rock. Maxie (MAGMA_HIDEOUT) still to beat; then Jagged Pass / Mossdeep route.
+- [7:02, 6 badges, LavaridgeTown_PokemonCenter_1F] [7:xx, 6 badges, MagmaHideout] Beat Maxie (Magma Hideout). Next: Jagged Pass / Mossdeep route; heal then go.
