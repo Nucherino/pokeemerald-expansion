@@ -1,8 +1,8 @@
-# Agent reports, Dec 26 13:07
+# Agent reports, Dec 26 13:22
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (5)
+## Bugs (6)
 
 ### fairy-average-0-r3x54 (8 badges, done)
 - **1:55 DewfordTown_Gym**: Brawly's Croagunk was shown as "fast asleep" after Clefairy's Sing, yet on the next turn it used Sucker Punch and KO'd Clefairy. A sleeping Pokemon should not attack. Battle: Croagunk (Poison/Fighting) used Venoshock, a 2x hit on every Fairy type, and one-shot or nearly one-shot the whole team (Snubbull 61hp, Ralts, Togepi, Marill), so the Brawly fight is a wall for an all-Fairy team.
@@ -10,6 +10,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ### fairy-average-1-r3x54 (8 badges, playing)
 - **9:19 SootopolisCity_PokemonCenter_1F**: Quest log ('Next') stayed on 'Climb the SKY PILLAR' after I reached SkyPillar_Top, and after the Xerneas scene it said 'storm not over, go back to Sootopolis'. Then it updated correctly to Maxie/Archie. Also: catch(XERNEAS, MASTER_BALL) walked into Xerneas and it just 'set off' and left with no catch possible; that is a scripted encounter, the tool should say so rather than report a catch attempt.
+- **11:19 VictoryRoad_1F**: VictoryRoad_1F (after Wally rematch): trainers KATELYNN and QUINCY are listed as NOT beaten and 'will challenge you on sight', but I stood right beside them (facing them) several times; interact does nothing, and sweep/go do not start a battle. Edgar and Wally_VR_2 are reported as unreachable from here. I skipped them and moved on to Ever Grande.
 
 ### fairy-average-2-r3x54 (8 badges, done)
 - **9:49 SealedChamber_InnerRoom**: SealedChamber_InnerRoom: facing the back wall with 8 badges and two Pokémon, interact shows garbled text ("ÊÉëàì ÂçÛÌà +ÀÉßçëÎわ ..." — unreadable glyphs) before the correct line "It sounded as if a door opened somewhere far away." Also the Dig prompt in the outer room says "escape ... return to UNDERWATER" which is confusing when you only want to use Dig to reach the inner room.

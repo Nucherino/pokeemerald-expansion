@@ -15,7 +15,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 2 | 2.0 | 3.3 | 7.7 |
 | TATE_AND_LIZA | 3 | 2 | 1.7 | 2.7 | 2.7 |
 | JUAN | 3 | 2 | 1.3 | 3.0 | 13.3 |
-| TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 8.0 | 5.0 |
+| TATE_AND_LIZA rematch | 2 | 2 | 1.0 | 8.5 | 3.5 |
 | ROXANNE rematch | 2 | 1 | 1.5 | 8.5 | 0.0 |
 | BRAWLY rematch | 2 | 2 | 1.0 | 9.0 | 2.5 |
 | WATTSON rematch | 3 | 3 | 1.0 | 9.0 | 5.3 |
@@ -183,6 +183,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 23 min)
   - MILOTIC:57 FLOETTE_RED:61 AZUMARILL:67 CLEFAIRY:67 GARDEVOIR:61 GRANBULL:64
   - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **TATE_AND_LIZA rematch, try 1: won** (+9 above; before: 2 wild, 2 trainers, 9 min)
+  - MILOTIC:57 FLOETTE_RED:62 AZUMARILL:67 CLEFAIRY:67 GARDEVOIR:61 GRANBULL:65
+  - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
 
 ## fairy-average-2-r3x54
 
