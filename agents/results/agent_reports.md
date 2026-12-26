@@ -1,18 +1,21 @@
-# Agent reports, Dec 26 06:22
+# Agent reports, Dec 26 06:37
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (2)
 
-### grass-average-1-r2x54 (5 badges, playing)
+### grass-average-1-r2x54 (6 badges, playing)
 - **1:10 DewfordTown_PokemonCenter_1F**: In a wild battle in Granite Cave B2F, vs a wild Snivy, my Grovyle (2/52 HP, no trapping move on either side) was refused a switch: 'Grovyle can't be switched out, your turn is not spent'. I used Quick Attack instead and Grovyle fainted, then switching to Oddish worked. Expected: the switch to a healthy Pokémon should be allowed.
 
 ### grass-average-2-r2x54 (5 badges, playing)
 - **2:50 RustboroCity_Gym**: Rustboro Gym: Roxanne (ROXANNE_1) is already flagged as beaten, but I never fought her and my badge count stays at 3 (no Stone Badge). Talking to her only repeats "Since you are so strong, you should challenge other GYM LEADERS", so there is no battle and no badge. The Rustboro gym leader is unreachable as a Badge source; please give the Stone Badge or let her be fought.
 
-## Issues (5)
+## Issues (9)
 
-### grass-average-1-r2x54 (5 badges, playing)
+### grass-average-0-r2x54 (5 badges, playing)
+- **6:24 Route120**: Caught-target Quilladin on Route 120 fainted to a final Brick Break before the Premier Ball was thrown; the catch flow gave no warning that a KO was near. Only 3 Poké Balls were in the bag, and 3 misses in a row used them all, so balls ran out fast.
+
+### grass-average-1-r2x54 (6 badges, playing)
 - **0:51 RustboroCity_PokemonCenter_1F**: Rival MAY's Venipede (Lv14, Bug/Poison) beat a Lv18 Grovyle and then a Shroomish in two Poison Tails: Poison is super effective on pure Grass and our whole team is Grass-type, so poison users are a hard counter in a grass monotype. Not a bug, but a dangerous match-up with little warning.
 - **1:42 PetalburgCity_WallysHouse**: go(to="WALLY", fight=False) from Mauville City Pokemon Center routed the player by Mr. Briney's boat from Route 109 to Dewford, then to Route 104, and ended in Petalburg City's Wally house. The trip was very long and not what was asked (Wally appears as a trainer in Mauville; the route was not shown first). Maybe travel to a named NPC should stop and report where they are before sailing.
 - **1:48 MauvilleCity_PokemonCenter_1F**: Wally's Sinistcha (Lv21, Grass/Ghost) at Mauville Gym is brutal for a grass-only team: Calm Mind then Hex one-shots 55-69 HP Pokemon, and Giga Drain resists and heals it. Grass attacks are resisted and Sleep/Stun Spore fail on a Grass type. Only Dark-type Assurance (Grovyle) hit hard. Lost twice, with no way to stop Hex. Maybe lower its Calm Mind use or give a fair counter for monotype teams.
@@ -20,10 +23,13 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### grass-average-2-r2x54 (5 badges, playing)
 - **2:01 SlateportCity_PokemonCenter_1F**: Rival WALLY in Mauville (Sinistcha L21, Skiddo L21, Roserade L23; all Grass-type) beat my six grass Pokémon at L23-25: every grass move is resisted by his team, so only Lombre's Bubble Beam and normal moves did real damage. Monotype grass gives no good answer to a grass rival, and he sits at the gym door so there is no way round. Worth a team-building note or a fairer level for Wally.
 - **4:35 Route119**: Route 119, rival MAY's second fight: my Rillaboom (L39, 132/132 HP, freshly sent in) fainted to ONE Poison Jab from her Beedrill (L26), which looked far too strong. Also Ninjask (L26, after Swords Dance) took Gloom from full to fainted in about three turns. Her team hits much harder than its levels suggest.
+- **5:30 FortreeCity_PokemonCenter_1F**: Fortree Gym (Winona) is nearly unwinnable for an all-Grass team at about L40-43. Her Tropius (Grass/Flying, L40) hits Grass Pokemon with Aerial Ace for about 100 damage (one-shots a 96 HP Roselia, takes Lombre 112 to 4), uses Synthesis and Sunny Day, and Swablu (Fairy/Flying) heals with Hyper Potion and uses Perish Song. Flying is 2x against Grass, so every Grass attacker loses to the flying types and grass STAB barely hurts them. Blacked out after Tropius, Swablu. Before this, TM06 Rock Tomb and TM99 Overheat were refused ('not compatible') on Rillaboom, Lombre and Nuzleaf, so the TMs in the bag don't help.
+- **5:35 FortreeCity_Gym**: Fortree Gym (Winona, flying) is very hard for a Grass monotype: grass is resisted or weak against every flyer, and Swellow (L44) Aerial Ace is super effective and outspeeds every team member, knocking out Rillaboom, Lombre and Nuzleaf in one or two hits. Lost 3 times (levels 40-43). Volt Switch cannot be taught to any grass Pokémon, so the Electric answer to Water/Flying and Wingull/Pelipper/Swellow is unavailable; Rock Tomb (TM06) is the only real answer and it has to be taught by replacing a move.
+- **6:12 FortreeCity_PokemonCenter_1F**: Winona (Fortree Gym) is a fourth loss for a grass team of L39-46. Her team is all Flying types (Swablu x2, Wingull, Tropius, Pelipper, Swellow L44), so Aerial Ace hits every grass mon for 2x and our grass answers (Acrobatics, Giga Drain, Bullet Seed) are resisted or weak. Swellow outspeeds everything and one-shot-ish Gloom, Roselia and Nuzleaf. A monotype grass run needs Rock or Electric coverage before this gym; the only ones available are a Nuzleaf Rock Slide and a Voltorb Hisui at L36. Also a Fortree Mart hint or a Flying-answer TM would help a lot.
 
 ## Ideas (0)
 
-## Reviews (13)
+## Reviews (14)
 
 ### grass-average-0-r2x54 (5 badges, playing)
 - **2:53 DewfordTown_Gym**: 8/10 for the Grass monotype so far: the early gyms are fair, Roxanne fell quickly and Brawly was a real wall at first but beatable once I levelled to the low 20s. The Croagunk poison double-hit on grass felt harsh, and the lost fights meant a grind back on Route 104 grass. Our team felt strong once it reached L22-25 and the Grass sustain (Absorb/Mega Drain) carried fights well. The rematch grind is slow with no clear trainer nearby, but the run felt rewarding.
@@ -31,11 +37,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:36 LavaridgeTown_Gym_1F**: 8/10. Fun: the Grass-only team works well with TMs like Giga Drain, Energy Ball and Petal Dance, and the Mt. Chimney Maxie fight was a satisfying close-out. Dragged: gym trainers in Lavaridge chip the team hard, and Torkoal under sun one-shots Grass Pokémon with a crit Overheat, so you need a heal break before the leader. Confusing: Meganium shows as GRASS/FAIRY and Moonblast is offered as a learnable move, which makes the monotype rules unclear. The team felt powerful against Flannery's bosses only with careful ordering: Roselia's Energy Ball on slow Torkoal worked, while Breloom and Meganium were KO'd by Fire moves.
 - **4:50 PetalburgCity_Gym**: 6/10. Petalburg's gym fight was the hardest since Wattson: Norman's Spinda and Slaking Yawn-chain my grass team to sleep (Breloom, Meganium and Roselia were each asleep at some point), and Vigoroth crit-Slashed Nuzleaf from 102 to 44 in one turn. Fun parts: Lavaridge and Mt. Chimney had good set-piece fights, and Badge 5 gave a nice story beat with Dad. What dragged: as a grass monotype only Breloom has a real Fighting move, so every Normal boss is an attrition fight in which I run out of healthy switch-ins. Team felt decent against the bosses but needed Items and switching to win, not raw power.
 
-### grass-average-1-r2x54 (5 badges, playing)
+### grass-average-1-r2x54 (6 badges, playing)
 - **0:35 RustboroCity_Gym**: 6/10 so far: the first gym was harder than it looked, and my first attempt was lost because the auto-battle played my team poorly. The Grass-only rule is a fun constraint, and catchable Budew and Shroomish give real choices. Roxanne's Rock team felt tense in a good way: Grass hits Rock hard, but Rock Throw nearly finished Grovyle. The team felt capable but thin, since Grass moves are few and Shroomish cannot learn Mega Drain, so more move variety for Grass Pokémon would help.
 - **2:10 MauvilleCity_Gym**: 6/10. The stretch from Slateport to Mauville had good moments (Route 110 May fight, Wally's Sinistcha, the Gym leader win), but it dragged with repeated losses on auto-battle, Route 110 especially. Grass-only was fun to build around, with Breloom and Shiinotic carrying, but several bosses (Sinistcha Grass/Ghost, Wattson's Chinchou line) felt built to punish single-type teams, and the Gym was only winnable by hand with Rock Slide and Seed Bomb. The team felt capable against the bosses once I played turn by turn, but not reliably on auto.
 - **3:24 LavaridgeTown_Gym_1F**: 6/10. Fun to build a grass-only team with evolutions, TMs and Exp Share levelling everyone along, and Mauville to Lavaridge felt like a real stretch with Team Magma and Maxie on Mt. Chimney. What dragged: every grass Pokémon is weak to Fire, so Flannery's gym was a wall, and my first try was lost to Torkoal's Overheat and Lava Plume. Torkoal's White Herb reset its stats mid-fight, which felt cheap. The team felt powerful against normal trainers, but against strong fire bosses it needed a rematch with healing and Rock/Ground coverage to win.
 - **3:44 PetalburgCity_WallysHouse**: 8/10 The Norman fight is a real gym battle: Slaking and Vigoroth hit hard and it felt like a proper test, and the Balance Badge scene with Wally's dad was a nice touch. The all-grass team felt powerful against Normal types with Fighting moves (Brick Break, Drain Punch) and Apple Acid, but Grovyle and Breloom went down fast and sleep piled up with only Full Heal to cure it. Grass has few answers to Normal bosses without Fighting or Dark moves, so the team needs more levels and variety before the next gyms.
+- **5:38 FortreeCity_Gym**: 8/10. The Route 120 wild catches (Seedot, Foongus, Quilladin, Decidueye) made the team feel alive, and the Exp. Share spread XP well. The Winona fight was the highlight: a grass team has to work for it, and Rock Slide plus Dragon Pulse on Appletun felt earned. Dragging moments: the first Winona attempts, where Flying moves hit every grass Pokémon 2x and Swellow out-sped us, and the long walks between Fortree trips. Confusing: a monotype grass run has very few answers to Flying and Water, so the team needs a Rock or Dragon mover to feel powerful against bosses. Team power was fine once we had Rock Slide and Brave Bird, but I wanted more Grass options against Flying.
 
 ### grass-average-2-r2x54 (5 badges, playing)
 - **0:37 RustboroCity_Gym**: 8/10 for the first stretch: the route from Littleroot through Petalburg Woods to Rustboro moves fast, with lots of small trainers to beat and a Pokémon Center close by, and the grass-only team (Grookey, Seedot, Lotad, Budew) felt fine against Roxanne's rock team, with Water Gun and Razor Leaf doing the work. The Wally catch lesson is charming, though it needs a few extra A presses to get through. Lombre and Nuzleaf evolving mid-route was a nice surprise. The gym leader fight was short, which is fine for a first badge but made the battle feel a bit easy at this level.
@@ -44,16 +51,17 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:54 LavaridgeTown_Gym_1F**: 8/10 for the Monotype grass run so far: four Gyms in and the story keeps the pace, and grass-only is a real identity (Rillaboom evolution, Morelull/Cottonee/Snover catches are fun). Wattson's Manectric was a hard wall for a team at L26 (Fire Fang on every grass Pokémon) but became easy after a level-up to about 30, which felt fair. Flannery fell to auto in 13 turns with the team at L33-34; grass is a comfortable matchup here. Gym leaders feel strong only when the team is well above their level, so the Monotype rules make early bosses a grind.
 - **4:02 PetalburgCity_WallysHouse**: 8/10 for the Monotype grass run through five Badges: Norman's Spinda/Slaking team was a fair fight, and the father-son scene in Wally's house with the Surf HM is a nice moment. Grass-only makes every Gym a matchup puzzle and the team feels strong once it is near L36, though early Gyms need grinding. Route and story pacing is brisk; the flights between towns make the world feel small in a good way.
 
-## Screens and menus (10)
+## Screens and menus (11)
 
 ### grass-average-0-r2x54 (5 badges, playing)
 - **2:53 DewfordTown_Gym**: The 'state' Next line is clear, but the battle prompt only shows move names and PP, not type or power, so picking a move against a Dark/Fighting foe means guessing. Showing move type and power next to each option would help.
 - **3:38 MauvilleCity_Gym**: The move-learn screen ("Should another move be forgotten...") is a bare prompt: it does not show the moves side by side with their power and PP, and the B/A keys are not labelled on screen, so it's unclear that B keeps the old four. Showing the four current moves plus the new one as a list with power/type, and a 'Keep current moves' row, would be clearer.
 
-### grass-average-1-r2x54 (5 badges, playing)
+### grass-average-1-r2x54 (6 badges, playing)
 - **0:35 RustboroCity_Gym**: Pokédex INFO page (Budew entry): the 'Weak to' row is tiny and its type chips are squeezed against the bottom of the screen, while the description box covers the lower half, so weaknesses are hard to read at a glance. A larger weakness row, or a separate page for type matchups, would be clearer.
 - **2:10 MauvilleCity_Gym**: POKéDEX list screen (START > POKéDEX): the header reads "Seen 59 Own 10 Grass caught 10/128" in small text, and it is unclear whether "Grass caught" counts only the grass-type species you own or the whole dex. The unseen entries show as "----------" with no hint of what they are. I'd change the header to "Grass: 10/128 owned" and show a silhouette or type icon for unseen entries. I could not find a DexNav screen in the START menu (only POKéDEX, POKéMON, BAG, POKéNAV, Aaa, SAVE, OPTION), so the DexNav is hard to find.
 - **3:44 PetalburgCity_WallysHouse**: Battle switch prompt: after a faint, the 'who comes in' list shows only numbers and names with HP, so it is unclear which party slot is which until you read the state. Also, sleeping Pokémon still show as selectable moves in the battle menu with no sign they cannot act this turn. A small marker for 'asleep: cannot act' on the move menu would help.
+- **5:38 FortreeCity_Gym**: PokéNav HOENN MAP FULL VIEW: the map is readable, with clear town markers and a cursor name box at the bottom. Hard to read: the small map icons (red, grey, blue dots) have no legend, so you cannot tell gyms, Pokémon Centers or dungeons apart. Change: add a small key next to the name box (gym icon, centre icon, cave icon), or let the name box show the town's gym leader and type, so the map shows what matters for a monotype run.
 
 ### grass-average-2-r2x54 (5 badges, playing)
 - **0:37 RustboroCity_Gym**: The Wally catch tutorial drops you into the bag menu with a Poké Ball already selected and a USE/CANCEL box, with no hint of what to press; a short prompt like 'Throw the Ball?' would be clearer. Also the party screen during battle shows PP but not move type clearly enough at a glance.
@@ -64,7 +72,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Lost, and asked for help (3)
 
-### grass-average-1-r2x54 (5 badges, playing)
+### grass-average-1-r2x54 (6 badges, playing)
 - **0:06 Route103**: Route 103 north of Oldale: the story says meet Prof. Birch's child there, but the boy at (20,12) only says 'My Pokemon is staggeringly tired' and won't battle. Where is the child?
 - **1:27 SlateportCity**: Where is Captain Stern to deliver Devon's goods in Slateport? Stern is not at the Shipyard now.
 

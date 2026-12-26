@@ -12,7 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 0 | 2.0 | 3.0 | 8.3 |
 | FLANNERY | 3 | 2 | 1.3 | 0.3 | 8.7 |
 | NORMAN | 3 | 1 | 1.7 | 0.7 | 0.0 |
-| WINONA | 1 | 0 | - | - | - |
+| WINONA | 3 | 0 | 2.0 | -2.0 | 27.0 |
 
 ## grass-average-0-r2x54
 
@@ -43,6 +43,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 2: won** (+0 above; before: 0 wild, 0 trainers, 0 min)
   - BRELOOM:34 MEGANIUM:34 ROSELIA:33 TSAREENA:33 NUZLEAF:33 GLOOM:33
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: lost** (-5 above; before: 4 wild, 24 trainers, 60 min)
+  - GLOOM:38 MEGANIUM:39 ROSELIA:38 TSAREENA:39 NUZLEAF:37 BRELOOM:39
+  - against SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **WINONA, try 2: lost** (-2 above; before: 9 wild, 9 trainers, 26 min)
+  - BRELOOM:42 MEGANIUM:41 ROSELIA:40 TSAREENA:41 NUZLEAF:39 GLOOM:41
+  - against SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
 
 ## grass-average-1-r2x54
 
@@ -73,6 +79,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 2: won** (+0 above; before: 0 wild, 0 trainers, 6 min)
   - ROSELIA:33 SHIINOTIC:33 APPLETUN:31 VILEPLUME:34 BRELOOM:33 GROVYLE:33
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: lost** (-4 above; before: 7 wild, 39 trainers, 92 min)
+  - ROSELIA:38 SHIINOTIC:39 APPLETUN:38 BRELOOM:38 VILEPLUME:40 SCEPTILE:39
+  - against SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **WINONA, try 2: won** (-2 above; before: 20 wild, 1 trainers, 18 min)
+  - BRELOOM:40 SHIINOTIC:41 APPLETUN:40 SCEPTILE:42 VILEPLUME:42 ROSELIA:40
+  - against SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
 
 ## grass-average-2-r2x54
 
@@ -99,4 +111,13 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 - **WINONA, try 1: lost** (-3 above; before: 3 wild, 22 trainers, 54 min)
   - JUMPLUFF:40 GLOOM:39 NUZLEAF:39 RILLABOOM:41 LOMBRE:37 ROSELIA:38
+  - against SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **WINONA, try 2: lost** (-1 above; before: 11 wild, 9 trainers, 26 min)
+  - JUMPLUFF:42 GLOOM:41 NUZLEAF:40 RILLABOOM:43 LOMBRE:39 ROSELIA:40
+  - against SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **WINONA, try 3: lost** (-1 above; before: 0 wild, 0 trainers, 2 min)
+  - JUMPLUFF:42 GLOOM:41 NUZLEAF:41 RILLABOOM:43 LOMBRE:39 ROSELIA:40
+  - against SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **WINONA, try 4: lost** (+2 above; before: 12 wild, 10 trainers, 35 min)
+  - RILLABOOM:46 GLOOM:43 NUZLEAF:43 JUMPLUFF:45 ROSELIA:43 VOLTORB_HISUI:36
   - against SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
