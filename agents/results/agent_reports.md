@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 00:55
+# Agent reports, Dec 26 01:10
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -13,7 +13,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (6)
 
-### grass-average-0-all54 (7 badges, playing)
+### grass-average-0-all54 (8 badges, playing)
 - **2:06 MauvilleCity**: Trainer Sinistcha (Lv21, Grass/Ghost) in Mauville City area: it used Calm Mind twice, then Hex (65 power, doubled-looking damage) one-shot or nearly one-shot every Grass party member (Gloom 68HP, Bayleef 66, Breloom 67, Steenee 58, Budew 62). Grass moves resist it, so my whole team could only do chip damage and it healed with Giga Drain; I whited out. Grass monotype has no good answer to Ghost, and the Gloom Acid trick did not last. Please check that trainer's level/Hex damage and whether a Ghost-resisting option (or a Poison/Fire member) is available earlier.
 - **8:30 MossdeepCity_PokemonCenter_1F**: Going into the Mossdeep Gym boss fight (Tate & Liza) the party was not healed after the earlier gym battles: 5 of 6 Pokémon were at 0 HP, so the boss fight was lost at once. `go` to a boss should heal first (or the game should warn). Also the double battle is very hard for an all-grass team: Psychic/Rock/Ground hit Roselia, Gloom and Breloom 2x.
 
@@ -27,9 +27,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (21)
+## Reviews (22)
 
-### grass-average-0-all54 (7 badges, playing)
+### grass-average-0-all54 (8 badges, playing)
 - **0:33 RustboroCity_Gym**: Stone Badge: Roxanne's Geodude/Archen/Nosepass fell to a grass team in 9 turns, so the Rock gym is a fair first test for a monotype grass run. The early Petalburg Woods area gave plenty of grass catches (Budew, Oddish). The go tool auto-fought about eight trainers on the way to Route 116 while my lead was at 13 HP, which felt risky; a heal stop before a long walk would help.
 - **1:35 DewfordTown_Gym**: Second badge. The grass-only team handled Brawly in 9 turns after a level-18 loss, so the gym felt fair once we were a few levels up. Dewford's Pokémon Center and the boat from Route 104 made the trip smooth. Choosing only grass types leaves few options against Fighting and Dark types, and I had to rely on levelling to make up for that.
 - **2:50 MauvilleCity_Gym**: Third badge (Dynamo) went fine: Wattson's team was Chinchou, Emolga, Electrike, Manectric, and grass moves handled them since electric hits grass hard only in theory. The Mauville gym's rigged doors and trainers (Vivian, Kirk, Ben, Angelo) were a fun maze, and Wally's rematch was tough because Sinistcha's Hex and Giga Drain beat my grass team. Mostly a good stretch; grass-only teams struggle against Ghost/Poison/Fire coverage.
@@ -37,6 +37,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:01 PetalburgCity_WallysHouse**: 8/10 Gym 5 Petalburg: a maze of rooms with trainers, reached through a 'CONFUSION ROOM' sign warp; a neat idea, though the sign's door position was confusing to find. Grass types carried it easily and Facade/Trop Kick hit hard. Norman's team (Spinda, Vigoroth, Kecleon, Linoone, Slaking) is a fair challenge for level 38s. Story beats between gyms felt quick.
 - **6:38 FortreeCity_PokemonCenter_1F**: 6/10 for this badge. Winona's flying team (Tropius, Pelipper, Swellow) punishes a grass-only team: Grass vs Grass/Flying is 0.25x, and Tropius healed itself with Synthesis and Solar Beam under sun, so the fight felt like a slog. Breloom's Rock Tomb (rock vs flying 2x) was the only thing that really worked, and the gym gave no hint of that. Losing once and winning on the retry with a changed plan was satisfying.
 - **8:51 MossdeepCity_Gym**: 6/10. The Mossdeep Gym fight against Tate & Liza was the best moment of this stretch: a real double battle with a Gym Leader pair who both use their team well, and winning it with a grass team felt earned. The Calm Mind and Mind Badge rewards are nice touches. What dragged was the run-up: two losses in a row because the automatic walk took a fully worn party straight into the boss without healing, and I only saw it once it was too late. Moves with the monotype typing are fun to think about (Shadow Ball on a Roselia is the only thing hitting Psychic types hard, so one Pokémon feels carried), but it makes switching and healing matter more than they should, and the team felt strong only when it was at full HP. Bosses are strong, which is good, but the game should warn you when a party is low before a Gym leader's second round.
+- **11:08 SootopolisCity_Gym_1F**: 8/10 Grass-only monotype makes the Gyms feel distinct: Juan's team (Lanturn, Mantine, Whiscash, Kingdra) was an easy win with Serperior and Meganium in mind. The Sky Pillar trials (guardian Breloom, Venusaur, Serperior) were a nice side quest that gave the run a goal. Story felt confusing at times: we were placed in Magma Hideout 4F with Maxie absent, and the Next line said 'Sootopolis' while the map was elsewhere. The Sootopolis cutscene with Maxie/Archie/Wallace/Steven was hard to advance until we talked to Archie directly.
 
 ### grass-average-1-all54 (8 badges, playing)
 - **1:22 DewfordTown_Gym**: Score 3/5. Badge 2 came after a close second try: Brawly's Makuhita used Bulk Up and Knock Off, and my grass/poison team (Budew, Oddish) went down fast, leaving Grovyle at 1 HP to finish it. Fun in the win, but the gym felt like a wall for a mono-grass team with few healing items. Fighting-type resistance on our Budew/Oddish made them feel sturdy on paper, but in practice they were fragile at level 19. The grass type itself felt good: Magical Leaf and Mega Drain carried, and catching Budew and Oddish on Route 116 was a pleasant bit of variety.
@@ -58,26 +59,29 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (3)
 
-### grass-average-0-all54 (7 badges, playing)
+### grass-average-0-all54 (8 badges, playing)
 - **8:51 MossdeepCity_PokemonCenter_1F**: Pokémon summary screens (START > POKéMON > pick one > SUMMARY), pages INFO, SKILLS and BATTLE MOVES. The pages are clear in colour, but the first frame of INFO is dim and hard to read until it finishes fading in, and on SKILLS the stat values (SP.ATK 79, SP.DEF 120, SPEED 112) sit tight against the right edge of their boxes while the box beside them is empty. The message line on SKILLS showed a stray Japanese-looking string ("ラ79 120 112") instead of a name or a sentence. On BATTLE MOVES, "(START) RELEARN" is squeezed into the header bar with no spacing. Change: show the stat values with a little margin, one line of readable text under the stat block, and drop the stray string so the page reads like a modern card.
 
 ### grass-average-2-all54 (8 badges, playing)
 - **2:31 MauvilleCity_Gym**: Battle menu for the item list: the Super Potion/item choice has no party slot shown, so I had to know the party number by heart to use it mid-fight. Showing the target name (e.g. 'Nuzleaf') in the item submenu would make emergency healing clearer.
 - **6:50 FortreeCity_PokemonCenter_1F**: The party screen (opened from the Pokémon Center heal prompt, "Choose a POKéMON") is cramped: the HP bars are thin and grey, and the fainted status is a small red "FNT" tag next to a "0/113" number that is hard to read at a glance. Change: show the current/max HP as a clear number and bar in a brighter colour, and give the fainted state a full-width label so it reads at a glance.
 
-## Lost, and asked for help (13)
+## Lost, and asked for help (18)
 
-### grass-average-0-all54 (7 badges, playing)
+### grass-average-0-all54 (8 badges, playing)
 - **3:46 RusturfTunnel**: Team Magma was seen on the roads north of Mauville City; the Next line doesn't say where the story goes after Rusturf Tunnel with 3 badges (Norman in Petalburg vs Flannery in Lavaridge, and Mt. Chimney/Magma)
 - **7:45 SlateportCity_SternsShipyard_2F**: Captain Stern for the Mossdeep sea trip is not found in Slateport: the quest log says he is at the harbor, but he is not in Stern's Shipyard or the city streets I searched.
 - **7:55 LilycoveCity**: Team Aqua's Wailmer blocks the water at (76,12) on the Lilycove sea route; talking to the Aqua member at (73,15) just says get lost and no battle starts. How do I get past the Wailmer and find Team Aqua's hideout cave?
 - **9:11 Underwater_SeafloorCavern**: In Seafloor Cavern, a submarine and four Brendan-looking NPCs block the north way; how do I get past to Archie / the next step?
+- **11:10 EverGrandeCity**: Victory Road is closed until three Hoenn legendary Pokemon are faced (0 of 3 so far) and four gym leaders are rematched; the Pokemon League man in Ever Grande City does not say where the legends are. Where are they and which ones count?
 
 ### grass-average-1-all54 (8 badges, playing)
 - **2:50 Route113**: Route 112 to Lavaridge: go says no way to Lavaridge because two Magma grunts block at the cable car (26,30); walking around on Route 112 I reached the west pocket but cannot find the path into Lavaridge. Which way leads to Lavaridge?
 - **4:02 LavaridgeTown_PokemonCenter_1F**: Flannery's Lavaridge gym (fire) with an all-grass team: Torkoal L33 under sun one-shots every grass Pokemon with Lava Plume; how do grass monotypes beat Flannery, and which moves or levels are needed?
 - **8:53 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern (a small closed pool with a submarine at the top and a door back to Route 128), no way to reach Archie or the next story step; what should I do here?
 - **10:01 Route119**: Quest log says 'The SKY PILLAR answers only who has passed the THREE TRIALS: 1 of 3. Next: VENUSAUR, waiting in Route119.' I see no Venusaur on Route119 in look; not sure what to do.
+- **11:53 LavaridgeTown_PokemonCenter_1F**: Victory Road needs 3 legendary Pokemon faced: the quest log says 'Legends faced 0 of 3' and points at a LEGENDS entry, but where are they and which ones count?
+- **12:13 Underwater_Route129**: Where is the next legendary Pokemon (Kyogre/Groudon/Rayquaza) for the Victory Road gate: Weather Institute scientist mentions rain on Route 129 and diving at dark water, but the underwater area at Route 129 shows nothing.
 
 ### grass-average-2-all54 (8 badges, playing)
 - **2:00 SlateportCity**: Where is Captain Stern to deliver the Devon goods parcel in Slateport? Dock says he went off somewhere; I checked the Shipyard, Dock, a scientist and a sailor.
@@ -85,4 +89,6 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:21 MtChimney**: Next step says Team Magma hides on Jagged Pass below Mt Chimney, but I walked Jagged Pass and Mt Chimney's trainers and saw no Magma grunt; where exactly do they appear?
 - **9:11 SootopolisCity**: Sootopolis City Gym door says 'The door is closed' and cannot be entered; the Next line says Team Aqua went under the sea and to dive on Route 128 to reach the Seafloor Cavern. Not sure what opens the Sootopolis gym.
 - **10:45 SootopolisCity_PokemonCenter_1F**: Victory Road gate needs 3 legendary Pokemon faced; where are the legends (LEGENDS entry in quest log) and which legendaries can a grass monotype catch or face?
+- **11:18 Underwater_Route126**: Weather scientist on Route 119 says rain over Route 127; surf there and dive at the dark water to find legendary 2 and 3 (storm cave). Where is the dark water dive spot and the legendary?
+- **11:45 MauvilleCity**: Victory Road gate needs 3 legendary Pokemon faced; after Virizion and the Marine Cave legend, where is the third legendary for this run, and does Zarude at Sky Pillar count?
 

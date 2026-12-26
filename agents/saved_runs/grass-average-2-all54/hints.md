@@ -3,3 +3,5 @@
 - [7:21, 6 badges, MtChimney] Next step says Team Magma hides on Jagged Pass below Mt Chimney, but I walked Jagged Pass and Mt Chimney's trainers and saw no Magma grunt; where exactly do they appear?
 - [9:11, 7 badges, SootopolisCity] Sootopolis City Gym door says 'The door is closed' and cannot be entered; the Next line says Team Aqua went under the sea and to dive on Route 128 to reach the Seafloor Cavern. Not sure what opens the Sootopolis gym.
 - [10:45, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road gate needs 3 legendary Pokemon faced; where are the legends (LEGENDS entry in quest log) and which legendaries can a grass monotype catch or face?
+- [11:18, 8 badges, Underwater_Route126] Weather scientist on Route 119 says rain over Route 127; surf there and dive at the dark water to find legendary 2 and 3 (storm cave). Where is the dark water dive spot and the legendary?
+- [11:45, 8 badges, MauvilleCity] Victory Road gate needs 3 legendary Pokemon faced; after Virizion and the Marine Cave legend, where is the third legendary for this run, and does Zarude at Sky Pillar count?

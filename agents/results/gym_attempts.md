@@ -14,9 +14,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 3 | 1.0 | 3.7 | 2.7 |
 | WINONA | 3 | 0 | 2.7 | 0.3 | 18.7 |
 | TATE_AND_LIZA | 3 | 2 | 1.3 | 1.3 | 9.3 |
-| JUAN | 2 | 2 | 1.0 | 1.5 | 16.0 |
+| JUAN | 3 | 3 | 1.0 | 2.7 | 21.0 |
 | ROXANNE rematch | 1 | 1 | 1.0 | 2.0 | 1.0 |
 | BRAWLY rematch | 1 | 1 | 1.0 | 3.0 | 2.0 |
+| WATTSON rematch | 2 | 1 | 1.0 | 4.0 | 0.0 |
+| FLANNERY rematch | 1 | 0 | 2.0 | 6.0 | 0.0 |
 
 ## grass-average-0-all54
 
@@ -50,6 +52,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 2: won** (+2 above; before: 3 wild, 11 trainers, 19 min)
   - TSAREENA:53 MEGANIUM:53 ROSELIA:50 GLOOM:52 SERPERIOR:47 BRELOOM:47
   - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **JUAN, try 1: won** (+5 above; before: 31 wild, 37 trainers, 133 min)
+  - SERPERIOR:54 MEGANIUM:59 ROSELIA:57 GLOOM:58 BRELOOM:55 TSAREENA:62
+  - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
 
 ## grass-average-1-all54
 
@@ -95,6 +100,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY rematch, try 1: won** (+3 above; before: 2 wild, 6 trainers, 9 min)
   - VENUSAUR:56 SERPERIOR:57 VILEPLUME:59 TREVENANT:55 SCEPTILE:61 DHELMISE:50
   - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **WATTSON rematch, try 1: won** (+4 above; before: 0 wild, 8 trainers, 14 min)
+  - SERPERIOR:58 VENUSAUR:56 VILEPLUME:60 TREVENANT:55 SCEPTILE:62 DHELMISE:51
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: lost** (+5 above; before: 0 wild, 0 trainers, 2 min)
+  - SCEPTILE:63 VENUSAUR:57 VILEPLUME:60 TREVENANT:56 SERPERIOR:58 DHELMISE:51
+  - against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **FLANNERY rematch, try 2: won** (+6 above; before: 0 wild, 0 trainers, 4 min)
+  - SCEPTILE:64 VENUSAUR:57 VILEPLUME:60 TREVENANT:56 SERPERIOR:59 DHELMISE:52
+  - against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
 
 ## grass-average-2-all54
 
@@ -140,3 +154,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+1 above; before: 11 wild, 51 trainers, 114 min)
   - RILLABOOM:58 GLOOM:56 ROSELIA:56 NUZLEAF:56 BRELOOM:55 LURANTIS:51
   - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **WATTSON rematch, try 1: lost** (+6 above; before: 13 wild, 14 trainers, 71 min)
+  - BRELOOM:59 GLOOM:62 ROSELIA:61 NUZLEAF:61 LURANTIS:57 RILLABOOM:64
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **WATTSON rematch, try 2: lost** (+7 above; before: 0 wild, 0 trainers, 4 min)
+  - RILLABOOM:65 GLOOM:63 ROSELIA:61 NUZLEAF:62 LURANTIS:57 BRELOOM:59
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58

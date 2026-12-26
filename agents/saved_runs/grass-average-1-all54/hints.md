@@ -2,3 +2,4 @@
 - [4:02, 3 badges, LavaridgeTown_PokemonCenter_1F] Flannery's Lavaridge gym (fire) with an all-grass team: Torkoal L33 under sun one-shots every grass Pokemon with Lava Plume; how do grass monotypes beat Flannery, and which moves or levels are needed?
 - [8:53, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern (a small closed pool with a submarine at the top and a door back to Route 128), no way to reach Archie or the next story step; what should I do here?
 - [10:01, 7 badges, Route119] Quest log says 'The SKY PILLAR answers only who has passed the THREE TRIALS: 1 of 3. Next: VENUSAUR, waiting in Route119.' I see no Venusaur on Route119 in look; not sure what to do.
+- [11:53, 8 badges, LavaridgeTown_PokemonCenter_1F] Victory Road needs 3 legendary Pokemon faced: the quest log says 'Legends faced 0 of 3' and points at a LEGENDS entry, but where are they and which ones count?
