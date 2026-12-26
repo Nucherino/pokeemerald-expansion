@@ -1,1 +1,4 @@
 - [7:36, 7 badges, SkyPillar_Top] Arceus appeared on Sky Pillar top and after I interacted it set off and vanished; how do I battle or catch it?
+- [8:56, 8 badges, CaveOfOrigin_1F] Legends quest says one legendary rests in the Cave of Origin in Sootopolis City, but I can't find it: the cave's B1F is a closed maze with no way down or on to a deeper floor, and no legendary is seen.
+- [9:02, 8 badges, Route134] Route 134 sea: where exactly is the dark patch in the water to DIVE for the item that opens the sealed ruins (Desert Ruins, Island Cave, Ancient Tomb)?
+- [9:42, 8 badges, Route134] Where is the dark patch on Route 134 to DIVE and open the sealed ruins (Regi legend)? Surf to (40,20) on Route134 is refused.

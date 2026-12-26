@@ -14,7 +14,10 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 2 | 2.0 | 1.3 | 3.7 |
 | WINONA | 3 | 2 | 1.3 | -2.0 | 8.3 |
 | TATE_AND_LIZA | 3 | 2 | 2.0 | 1.0 | 4.7 |
-| JUAN | 3 | 2 | 1.0 | -0.5 | 11.0 |
+| JUAN | 3 | 2 | 2.3 | -0.7 | 13.7 |
+| FLANNERY rematch | 1 | 1 | 1.0 | 3.0 | 13.0 |
+| WATTSON rematch | 1 | 1 | 1.0 | 4.0 | 0.0 |
+| WINONA rematch | 1 | 1 | 1.0 | 4.0 | 0.0 |
 
 ## normal-average-0-r2x54
 
@@ -57,6 +60,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (-2 above; before: 12 wild, 30 trainers, 86 min)
   - SNORLAX:56 EXPLOUD:54 OINKOLOGNE_F:53 DUBWOOL:54 LOPUNNY:54 STARAPTOR:54
   - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **FLANNERY rematch, try 1: won** (+3 above; before: 13 wild, 11 trainers, 68 min)
+  - STARAPTOR:60 EXPLOUD:60 BLISSEY:58 OINKOLOGNE_F:59 SNORLAX:61 LOPUNNY:60
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WATTSON rematch, try 1: won** (+4 above; before: 0 wild, 0 trainers, 1 min)
+  - STARAPTOR:60 EXPLOUD:61 BLISSEY:58 OINKOLOGNE_F:60 SNORLAX:62 LOPUNNY:61
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **WINONA rematch, try 1: won** (+4 above; before: 0 wild, 0 trainers, 1 min)
+  - STARAPTOR:61 EXPLOUD:61 BLISSEY:59 OINKOLOGNE_F:61 SNORLAX:62 LOPUNNY:62
+  - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
 
 ## normal-average-1-r2x54
 
@@ -92,6 +104,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
 - **JUAN, try 4: lost** (-1 above; before: 4 wild, 3 trainers, 12 min)
   - KANGASKHAN:51 SWELLOW:56 DUBWOOL:55 STOUTLAND:57 LOPUNNY:54 FARIGIRAF:51
+  - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **JUAN, try 5: won** (-1 above; before: 6 wild, 3 trainers, 21 min)
+  - KANGASKHAN:53 SWELLOW:56 DUBWOOL:56 STOUTLAND:57 LOPUNNY:55 FARIGIRAF:52
   - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
 
 ## normal-average-2-r2x54
