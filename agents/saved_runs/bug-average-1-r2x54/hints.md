@@ -1,0 +1,1 @@
+- [1:10, 1 badges, Route116] Team Aqua stole Devon's goods on Route 116 and the thief ran east; I can't find the path east or to Verdanturf from Route 116 (the tree or the tunnel is blocked).

@@ -1,0 +1,21 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type BUG, starter LARVESTA:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Run bug-average-2-r2x54, monotype BUG. Starter Larvesta (Bug/Fire). Got Pokedex, Dexnav, Exp Share, 5 Poke Balls from May after beating her on Route 103. Plan: catch Bug types (Caterpie on Route 103, Wurmple on 102/104), then Petalburg Gym (Norman, father).
+- [0:09, 0 badges, Route102] (auto) Caught: CATERPIE:3. Party: LARVESTA:7 CATERPIE:3.
+- [0:13, 0 badges, Route104] (auto) Caught: SURSKIT:4. Party: LARVESTA:8 CATERPIE:6 SURSKIT:4.
+- [0:16, 0 badges, Route104] Petalburg Gym not yet challenged (Norman inside; Wally there). Team: Larvesta L9, Metapod L7 (ex-Caterpie), Surskit L6 (caught Route 104). Healed in Petalburg Center. Training on Route 104 to ~L14 before Norman. Mentor in Rustboro PokeCenter has a TM vs Roxanne.
+- [0:22, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: MARILL:6. Party: METAPOD:9 LARVESTA:10 SURSKIT:8.
+- [0:25, 0 badges, Route104] (auto) Caught: METAPOD:7. Party: LARVESTA:11 BUTTERFREE:10 SURSKIT:9 METAPOD:7.
+- [0:36, 0 badges, PetalburgCity_Gym] Norman (Petalburg Gym) refuses a battle until 4 badges. Team: Butterfree L13, Larvesta L13, Surskit L12, Butterfree L11 (ex-Metapod, caught wild). Bought 10 balls, 5 potions. Next: Rustboro Gym (Roxanne, Rock). Mentor in Rustboro PokeCenter has a TM.
+- [0:42, 0 badges, RustboroCity_PokemonCenter_1F] Rustboro Center: Bugsy gave TM05 Mud Shot; taught to Surskit (Butterfree/Larvesta can't learn it). Team: Butterfree L14, Larvesta L13, Surskit L13, Butterfree L12. Next: Roxanne (Rock) at Rustboro Gym.
+- [0:46, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BUTTERFREE:13 LARVESTA:14 SURSKIT:13 BUTTERFREE:14. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:48, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 AMAURA:12 NOSEPASS:14. Party: BUTTERFREE:13 LARVESTA:14 SURSKIT:13 BUTTERFREE:14.
+- [0:48, 0 badges, RustboroCity_PokemonCenter_1F] LOST to Roxanne (Geodude 11, Amaura 12, Nosepass 14). Rock Tomb 2x on Bug, Larvesta 4x (Fire too). Gust/Tackle weak vs Rock. Need Water (Surskit Water Gun, 2x vs all three) or Ground (Mud Shot on Surskit). Plan: lead Surskit, train + catch a Bug/Ground (Nincada) or more Surskit; rematch at L18ish.
+- [1:03, 0 badges, PetalburgWoods] (auto) Caught: NINCADA:11. Party: SURSKIT:14 LARVESTA:14 BUTTERFREE:15 BUTTERFREE:14 NINCADA:11.
+- [1:04, 0 badges, PetalburgWoods] Caught NINCADA (Bug/Ground) L11 in Petalburg Woods. Taught it TM05 Mud Shot (replaced Sand Attack). Plan: train Surskit (Water Gun) + Nincada (Mud Shot) to ~L17, then rematch Roxanne (Geodude, Amaura, Nosepass).
+- [1:07, 0 badges, PetalburgWoods] (auto) Caught: CASCOON:9. Party: SURSKIT:15 LARVESTA:15 BUTTERFREE:15 BUTTERFREE:15 NINCADA:11 CASCOON:9.
+- [1:11, 0 badges, PetalburgWoods] (auto) Caught: WURMPLE:6. Party: SURSKIT:15 LARVESTA:15 BUTTERFREE:15 BUTTERFREE:15 NINCADA:12 DUSTOX:10.
+- [1:29, 0 badges, PetalburgCity_PokemonCenter_1F] [1:15] Training in Petalburg Woods: team now Surskit L17, Larvesta L18, Butterfree x2 L17, Nincada L14, Dustox L15 (ex-Cascoon). Caught Wurmple (in PC). Healed in Petalburg. Next: Roxanne rematch in Rustboro (Mud Shot / Water Gun / Ember vs rock types).
+- [1:30, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: SURSKIT:17 LARVESTA:18 BUTTERFREE:17 BUTTERFREE:17 NINCADA:14 DUSTOX:15. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [1:32, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:32, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SURSKIT:17 LARVESTA:18 BUTTERFREE:17 BUTTERFREE:17 NINCADA:15 DUSTOX:16.
+- [1:33, 1 badges, RustboroCity_Gym] [1:35] BADGE 1 STONE (Roxanne) won. Team: Surskit L17, Larvesta L18, Butterfree L17 x2 (Psybeam), Nincada L15 (Mud Shot = key vs rock), Dustox L16. Got TM06 Rock Tomb. Next: Brawly (Dewford Gym, via Route 104/Dewford) or Route 110/Mauville for Wattson. Need Psychic/Flying coverage vs Fighting gym.

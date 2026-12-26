@@ -1,0 +1,1 @@
+- [0:07, 0 badges, OldaleTown] On Route 103 I can't find Prof. Birch's child (the rival) to meet, as the quest log says. I walked the north and centre of Route 103 and only met a boy and a wild Poochyena; I couldn't find where to go next.

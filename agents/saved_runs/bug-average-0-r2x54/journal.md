@@ -1,0 +1,25 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type BUG, starter VENIPEDE:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, LittlerootTown_ProfessorBirchsLab] Start: Venipede (Bug/Poison). Met rival May on Route 103 north (her Rookidee). Got Pokedex, Dexnav, Exp Share, 5 Poke Balls from Birch's lab. Next: catch Bug types (Wurmple etc) on Route 102, then Petalburg Gym (father Norman). Hint: rival is at (10,3) north end of Route 103.
+- [0:12, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to ALLEN: ZIGZAGOON:4 TAILLOW:3. Party: VENIPEDE:9.
+- [0:15, 0 badges, Route102] (auto) Caught: SEEDOT:6. Party: VENIPEDE:10.
+- [0:15, 0 badges, Route102] (auto) Caught: WURMPLE:6. Party: VENIPEDE:11 WURMPLE:6.
+- [0:24, 0 badges, PetalburgWoods] (auto) Caught: METAPOD:9. Party: VENIPEDE:13 SILCOON:9 METAPOD:9.
+- [0:25, 0 badges, PetalburgWoods] (auto) Caught: WURMPLE:6. Party: VENIPEDE:13 SILCOON:9 METAPOD:9 WURMPLE:6.
+- [0:32, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOSH: GEODUDE:11. Party: VENIPEDE:14 BEAUTIFLY:10 BUTTERFREE:10 SILCOON:8.
+- [0:34, 0 badges, Route104] (auto) Caught: SURSKIT:10. Party: VENIPEDE:14 BEAUTIFLY:11 BUTTERFREE:10 SILCOON:9 SURSKIT:10.
+- [0:47, 0 badges, RustboroCity_PokemonCenter_1F] Lost to Josh (Geodude L11) in Rustboro gym at team L8-14. Trained on Route104 to Venipede17, Beautifly16, Surskit14, Butterfree14, Beautifly14 (caught Surskit). Bought 10 Poke Balls, 4 Super Potions. Now challenging Rustboro gym again.
+- [0:50, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BEAUTIFLY:16 SURSKIT:14 BUTTERFREE:14 BEAUTIFLY:14 VENIPEDE:17. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:51, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BEAUTIFLY:16 SURSKIT:15 BUTTERFREE:14 BEAUTIFLY:14 VENIPEDE:17. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: BEAUTIFLY:16 SURSKIT:15 BUTTERFREE:15 BEAUTIFLY:15 VENIPEDE:17.
+- [0:53, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1 (Stone Badge) won vs Roxanne at Rustboro. Team: Beautifly L15-16, Butterfree L15, Surskit L15, Beautifly L15 (Pecha), Venipede L17. Got TM06 Rock Tomb. Next: trouble in Rustboro, then Dewford (Brawly). Review filed 6/10.
+- [1:06, 1 badges, RustboroCity_PokemonCenter_1F] Got Pokenav, Devon Parts from Rusturf Tunnel grunt (Team Aqua thief). Party Beautifly L18, Surskit 16, Butterfree 16, Beautifly 16, Venipede 18. Next: Mr Briney boat to Dewford, Brawly gym.
+- [1:08, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: HOPPIP:17 CORVISQUIRE:19. Party: BEAUTIFLY:18 SURSKIT:16 BUTTERFREE:16 BEAUTIFLY:16 VENIPEDE:18.
+- [1:13, 1 badges, Route116] (auto) Caught: NINCADA:15. Party: BEAUTIFLY:19 SURSKIT:18 BUTTERFREE:17 BEAUTIFLY:17 VENIPEDE:19 NINCADA:15.
+- [1:20, 1 badges, RustboroCity_PokemonCenter_1F] Lost to May (Hoppip, Corvisquire, Treecko) at Briney's house at team ~18. Taught Venipede Rock Tomb (replaced Protect). Caught Nincada. Trained to Beautifly 20, Surskit 19, Butterfree 19. Venipede faints often in training. Next: Briney boat to Dewford, Brawly.
+- [1:25, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: BEAUTIFLY:20 SURSKIT:19 BUTTERFREE:19 VENIPEDE:20 BEAUTIFLY:20 NINCADA:17. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:26, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:26, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: BEAUTIFLY:20 SURSKIT:19 BUTTERFREE:19 VENIPEDE:20 BEAUTIFLY:20 NINCADA:18.
+- [1:27, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won vs Brawly at Dewford via Briney boat. Got TM44 Bulk Up. Next: Granite/Mt Pyre-ish route: Meteor Falls / Route 110 -> Mauville (Wattson) per Next. Team: Beautifly 20x2, Surskit 19, Butterfree 19, Venipede 20, Nincada 17.
+- [1:29, 2 badges, GraniteCave_StevensRoom] Delivered Stone's letter to Steven in Granite Cave (got TM39 U-turn, POKENAV registered). Heading to Mauville (Wattson) next.
+- [1:35, 2 badges, Route110] (auto) Caught: BURMY_PLANT:18. Party: BEAUTIFLY:22 SURSKIT:20 BUTTERFREE:20 VENIPEDE:21 BEAUTIFLY:21 NINCADA:18.

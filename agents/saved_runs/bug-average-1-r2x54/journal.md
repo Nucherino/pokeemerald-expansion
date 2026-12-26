@@ -1,0 +1,21 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type BUG, starter GRUBBIN:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_ProfessorBirchsLab] Start: starter Grubbin L5 (Bug). Rival May beaten on Route 103 (Rookidee). Got Pokedex, Dexnav, Exp Share, 5 Poke Balls from Birch's lab. Plan: catch Bug types (Surskit, Nincada on Route 103 nearby) to build a full bug team; then Petalburg/Rustboro gyms (Roxanne rock, Norman normal).
+- [0:08, 0 badges, Route103] (auto) Caught: SURSKIT:4. Party: GRUBBIN:7 SURSKIT:4.
+- [0:10, 0 badges, Route103] (auto) Caught: CATERPIE:3. Party: GRUBBIN:7 SURSKIT:5 CATERPIE:3.
+- [0:11, 0 badges, Route103] (auto) Caught: CATERPIE:4. Party: GRUBBIN:8 SURSKIT:5 CATERPIE:4 CATERPIE:4.
+- [0:11, 0 badges, OldaleTown_Mart] [0:11, 0 badges, OldaleTown_Mart] Party: GRUBBIN L8, SURSKIT L5, CATERPIE L4 x2. Money 3300, 2 Poke Balls. Next: Petalburg Gym (father Norman). Stocking up on balls first.
+- [0:40, 0 badges, PetalburgCity_Gym] [0:40, 0 badges, PetalburgCity_Gym] Wally's catch tutorial done (Wally caught Surskit-ish scene, I was the bystander). Norman not fought yet. Next: Roxanne in Rustboro. Plan: Petalburg Woods for bug catches (Silcoon/Cascoon/Caterpie) then Route 104 -> Rustboro.
+- [0:45, 0 badges, PetalburgWoods] (auto) Caught: TAILLOW:7. Party: GRUBBIN:12 SURSKIT:9 METAPOD:9 METAPOD:9.
+- [0:46, 0 badges, PetalburgWoods] (auto) Caught: METAPOD:8. Party: GRUBBIN:12 SURSKIT:10 METAPOD:9 METAPOD:9 METAPOD:8.
+- [0:46, 0 badges, PetalburgWoods] (auto) Caught: METAPOD:8. Party: GRUBBIN:12 SURSKIT:10 BUTTERFREE:10 BUTTERFREE:10 METAPOD:8 METAPOD:8.
+- [0:48, 0 badges, PetalburgCity_PokemonCenter_1F] [0:48, 0 badges, PetalburgWoods] Party: GRUBBIN L12, SURSKIT L10, BUTTERFREE L10 x2, METAPOD L8 x2. Taillow caught (in PC, not bug). Money 2640. Note: plain `catch` with pokemon="" catches ANY wild, including non-bug (Taillow). Use species names. Plan: heal, Route 104 -> Rustboro, Roxanne. Consider TM05 Mud Shot (ground, good vs rock) for Grubbin.
+- [0:57, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BUTTERFREE:10 SURSKIT:12 BUTTERFREE:11 BUTTERFREE:11 BUTTERFREE:10 GRUBBIN:13. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:57, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BUTTERFREE:10 SURSKIT:12 BUTTERFREE:11 BUTTERFREE:11 BUTTERFREE:10 GRUBBIN:13. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [1:00, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:00, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: BUTTERFREE:10 SURSKIT:13 BUTTERFREE:12 BUTTERFREE:13 BUTTERFREE:12 GRUBBIN:13.
+- [1:00, 1 badges, RustboroCity_Gym] Stone Badge (Roxanne) won. Team: Butterfree x3 (L12, Bug/Psychic; Struggle Bug, Gust, String Shot, Poison/Stun Spore learned), Surskit L12 (Water Gun is key vs Rock), Grubbin L13 (Mud Shot TM05), Metapod. Lesson: Rock gyms are hard for bugs: Bug/Flying/Psychic are 0.5x vs Rock; use Water Gun or Mud Shot. Next: heal, then Route 104/Devon/Mauville.
+- [1:13, 1 badges, RustboroCity_PokemonCenter_1F] Got Devon Parts from Grunt in Rusturf Tunnel, returned to Mr Stone (Devon 3F): got Letter for Dewford's Mr Briney? and POKENAV and Great Ball. Next: Route104 Mr Briney's house -> sail to Dewford (Brawly gym). Team: Butterfree x4 (L13-15), Surskit L15, Grubbin L15.
+- [1:16, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: HOPPIP:17 CORVISQUIRE:19. Party: GRUBBIN:15 SURSKIT:15 BUTTERFREE:14 BUTTERFREE:15 BUTTERFREE:14 BUTTERFREE:14.
+- [1:19, 1 badges, RustboroCity_Mart] Lost to MAY (Hoppip L17, Corvisquire L19 w/ Pluck one-shots) on way to Dewford near Rustboro. Healed at Rustboro Center. Bought TM14 Shock Wave->Grubbin (slot1), TM16 Icy Wind->Surskit (slot2), TM15 Psybeam->Butterfree slot4, 5 Super Potion, money 2444. Plan: train to ~L19-20 on Route 104 / wild before rematch; Shock Wave/Icy Wind hit Flying 2x.
+- [1:30, 1 badges, PetalburgWoods] (auto) Caught: CASCOON:9. Party: BUTTERFREE:20 SURSKIT:19 BUTTERFREE:18 GRUBBIN:19 BUTTERFREE:18 BUTTERFREE:18.
+- [1:34, 1 badges, DewfordTown] Reached Dewford via Mr Briney's boat (talk to 'expert m' wandering in Route104 house, pick Yes). Team: Butterfree x4 (L18-20), Surskit L19, Grubbin L19, Cascoon L9 in PC. Next: Brawly gym (Fighting; Psychic/Flying good).
