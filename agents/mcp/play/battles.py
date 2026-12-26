@@ -7,7 +7,7 @@ import re
 import struct
 import time
 
-from .common import BOSS, CALL_SECONDS, MOVE_NAMES, OUTCOMES, TRAINER_NAMES, squash
+from .common import BOSS, CALL_SECONDS, MOVE_NAMES, OUTCOMES, TRAINER_NAMES, is_mega, squash
 from .game import Game, game
 from .replies import report
 from .menus import bag_pick, battle_menu, item_id, move_cursor, party_pick, send_in
@@ -29,6 +29,8 @@ def battle(name: str, action: str, repeat: int = 1) -> str:
                                fight (up to 10). It stops early when a foe comes in that is not at least
                                3 levels under yours, your Pokémon changes or drops under a third of its
                                HP, the move runs out of PP, or the game asks anything.
+                               "fight 2 mega" Mega Evolves with that move, when the report says it can (your
+                               Pokémon holds its Mega Stone, you have the Mega Ring; once a battle). Do it in boss fights
       "ball POKE_BALL"         throw that Ball from your bag (wild battles; weaken the Pokémon first)
       "item POTION 1"          use that item from your bag on party Pokémon 1 (numbers as `state` lists them)
       "switch 2"               send in party Pokémon 2, or by name, "switch GASTLY" (also when the game asks who
@@ -37,7 +39,8 @@ def battle(name: str, action: str, repeat: int = 1) -> str:
       "run"                    try to flee (wild battles)
       "bag" or "pokemon"       only open that menu; then work it with `keys`, which returns a picture
       "auto"                   the rest of this battle is played for you as an average player would (best
-                               attack each turn, sensible switches, no items); one line comes back
+                               attack each turn, a Mega Evolution as soon as one can, sensible switches, no
+                               items); one line comes back
     After the choice the turn plays out, and the reply tells what happened and what is asked next.
     """
     g = game(name)
@@ -51,6 +54,9 @@ def battle(name: str, action: str, repeat: int = 1) -> str:
             return summary + "\n" + stop
         heard = [f'"{t}"' for t in g.field if len(t) >= 24]  # a scene that went on after the fight
         return summary + "\n" + (settle(name, g, *g.advance(), heard) or tell(g, heard, last=8) + report(g, "free", []))
+    mega = words[:1] == ["fight"] and "mega" in words
+    if mega:
+        words.remove("mega")
     if len(words) == 4 and words[2] == "foe" and words[3] in ("1", "2"):
         foe, words = int(words[3]), words[:2]
     if not g.in_battle():
@@ -104,6 +110,8 @@ def battle(name: str, action: str, repeat: int = 1) -> str:
             raise gba.ToolError(f"Give the move's number, 1 to {len(moves)}.")
         if not moves[int(words[1]) - 1][1] and any(pp for _, pp in moves):
             raise gba.ToolError("That move has no PP left.")
+        if mega and (refusal := g.mega_refusal(battler)):
+            raise gba.ToolError(f'No Mega Evolution now: {refusal}. Without it: "fight {words[1]}".')
     target = int(words.pop()) if verb == "item" and len(words) > 2 and words[-1].isdigit() else 1
     item = item_id(g, words[1:]) if verb in ("ball", "item") else 0
     held = lambda: sum(n for items in g.bag().values() for i, n in items if i == item)
@@ -112,11 +120,11 @@ def battle(name: str, action: str, repeat: int = 1) -> str:
         if turn:  # holding A: only while nothing has changed that a player would stop to think about
             mine, foe = g.battler(battler), g.battler(battler ^ 1)
             fresh = (foe["species"], foe["level"]) != same[1:]  # a new foe: go on only against one clearly weaker
-            if ("HandleInputChooseAction" not in why or not g.in_battle() or mine["species"] != same[0]
+            if ("HandleInputChooseAction" not in why or not g.in_battle() or plain(mine["name"]) != plain(same[0])
                     or (fresh and foe["level"] + 3 > mine["level"]) or (not fresh and foe["hp"] > foe_hp)
                     or mine["hp"] * 3 < mine["max_hp"] or not mine["moves"][int(words[1]) - 1][1]):
                 break
-        same, foe_hp = (g.battler(battler)["species"], g.battler(battler ^ 1)["species"], g.battler(battler ^ 1)["level"]), g.battler(battler ^ 1)["hp"]
+        same, foe_hp = (g.battler(battler)["name"], g.battler(battler ^ 1)["species"], g.battler(battler ^ 1)["level"]), g.battler(battler ^ 1)["hp"]
         move_cursor(g, g.at["gActionSelectionCursor"] + battler, box)
         g.e.command("press A 3 20")
         if verb == "fight":
@@ -125,6 +133,10 @@ def battle(name: str, action: str, repeat: int = 1) -> str:
                     break
                 g.e.command("wait 4")
             move_cursor(g, g.at["gMoveSelectionCursor"] + battler, int(words[1]) - 1)
+            if mega and not turn and not arm_mega(g, battler):
+                g.mega_used = True  # the game offers none: don't say it can again in this battle
+                g.e.command("press B 4 20")
+                raise gba.ToolError(f'The game offers no Mega Evolution here, and no turn was spent. Use "fight {words[1]}".')
             g.e.command("press A 3 20")
             if "ChooseTarget" in g.controller(battler):  # a double battle: foes are battlers 1 and 3
                 alive = [b for b in (1, 3) if g.battler(b)["hp"]]
@@ -159,6 +171,25 @@ def battle(name: str, action: str, repeat: int = 1) -> str:
             why, more = g.advance()
             said += more + ["(Nothing was used: it would have no effect, or can't be used here. Your turn is not spent.)"]
     return report(g, why, said + [f"(Not switched, and your turn is not spent: {refused})"] * bool(refused))
+
+
+def plain(name: str) -> str:
+    """A species' name without its Mega form: a Mega Evolution is not another Pokémon coming out."""
+    return name.split("_MEGA")[0] if is_mega(name) else name
+
+
+def arm_mega(g: Game, battler: int) -> bool:
+    """On the move list: START, so that the move picked next comes with a Mega Evolution. True once the game's symbol
+    shows it armed."""
+    for _ in range(20):
+        if "HandleInputChooseMove" in g.controller(battler) and g.mega_symbol() is not None:
+            break
+        g.e.command("wait 4")
+    for _ in range(3):
+        if g.mega_symbol() != 0:
+            break
+        g.e.command("press START 3 20")
+    return g.mega_symbol() == 1
 
 
 KEPT = {"CUT", "FLY", "SURF", "STRENGTH", "FLASH", "ROCK_SMASH", "WATERFALL", "DIVE"}  # the game may refuse to forget these
@@ -291,7 +322,14 @@ def auto_battle(name: str, g: Game, flee: bool = False) -> tuple[str, str]:
             move = next((i for i, (m, pp) in enumerate(g.battler(asking)["moves"], 1) if pp and m not in shut), 1)
         used, foe = g.battler(asking)["moves"][move - 1][0], g.battler((1, 3)[max(target, 1) - 1])["species"]
         turn = g.u8(g.at["gBattleTurnCounter"])
-        result = battle(name, f"fight {move}" + (f" foe {target}" if target else ""))
+        action = f"fight {move}" + (f" foe {target}" if target else "")
+        mega = not g.mega_refusal(asking)  # at the first turn it can, as an average player would
+        try:
+            result = battle(name, action + " mega" * mega)
+        except gba.ToolError:
+            if not mega or not g.mega_used:
+                raise
+            result = battle(name, action)
         if isinstance(result, str) and re.search("doesn’t affect|doesn't affect|had no effect", result):
             g.duds.add((used, foe))  # an ability the type table doesn't know (Levitate…): not that move again
         if (g.in_battle() and g.u8(g.at["gBattleTurnCounter"]) == turn and "InputChoose" in g.controller(asking)
