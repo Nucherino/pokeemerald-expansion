@@ -112,12 +112,17 @@ is lost, carry on from here:
   `playthrough.py --report`, `moves.py r3x54`). The second tool batch (`TLS-061`, most of
   `TLS-062`, `BUG-010`: not a game fault, a wild Pokémon on a bridge) is on `master` (`2426325a89`) and was sent to
   the 17 machines at 12:38 UTC.
-- In work when this was written: the seven team leads on round 3 (started 13:50 UTC; their briefs ask for the three
-  rounds pooled by kind of player, who Mega Evolved where, and at most eight more Pokémon and six more moves to
-  draw). After them: build the bug, tool and wording tickets, draw the new art options, then the owner's one report
-  (three rounds' numbers, every option sheet and clip, the ideas). Animation proposals for 16 moves sit on
-  `t/ANI-009`, `t/ANI-011` and `t/ANI-013` (not on `dev`; backed up on the session branch); sprite options for 24
-  Pokémon are in `monotype_sprite_looks.py`.
+- Round 3's seven team leads are done (Dec 26): no game fault (`BUG-011` dropped: two wild battles in a row,
+  each drawn right), nine tool tickets (`TLS-064` to `TLS-072`), three wording tickets (`TXT-021` to `TXT-023`),
+  two screens (`UI-025`, `UI-026`), eight more Pokémon (`SPR-010`, `SPR-011`), the Mega Evolution sequence and five
+  more moves (`ANI-024` to `ANI-029`), and the balance digest `agents/results/balance_r3x54.md` (three rounds
+  pooled by kind of player). Drawn and on `dev`: sprite options for 32 Pokémon in `monotype_sprite_looks.py`, the
+  option sheets of eleven screens in `app/dev_scripts/monotype_ui_options.py`.
+- In work when this was written: animation proposals (never on `dev` before the owner's yes): 16 moves on
+  `t/ANI-009`, `t/ANI-011`, `t/ANI-013` (backed up on the session branch), the Mega sequence on `t/ANI-024`, five
+  more moves on `t/ANI-025` (both on top of `t/ANI-013`); the wording batch `TXT-021` to `TXT-023` on `t/TXT-021`;
+  a second pass of ideas. Next: the tool tickets (`TLS-064`, `TLS-068`, `TLS-067` first), then the owner's one
+  report (three rounds' numbers, every option sheet and clip, the ideas), then the owner's picks.
 - GitHub's checks do not run: Actions is switched off for the repository (the API says so; no run since Dec 25,
   23:22 UTC, and the two before it were red on the document check, put right in `tests/docs_check.py`). Switching
   it on is the owner's; until then the checks are run by hand here before `dev` goes to `master`.
