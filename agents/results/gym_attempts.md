@@ -19,12 +19,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA rematch | 3 | 3 | 1.0 | 9.0 | 1.0 |
 | TATE_AND_LIZA rematch | 3 | 3 | 1.0 | 8.7 | 7.0 |
 | JUAN rematch | 3 | 2 | 1.3 | 10.3 | 0.0 |
+| SIDNEY | 3 | 2 | 1.7 | 12.7 | 7.7 |
+| PHOEBE | 3 | 3 | 1.0 | 12.3 | 0.0 |
+| GLACIA | 3 | 3 | 1.0 | 7.0 | 0.0 |
+| DRAKE | 3 | 3 | 1.0 | 8.7 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 7.3 | 0.0 |
 | NORMAN rematch | 2 | 1 | 1.5 | 11.5 | 0.0 |
-| SIDNEY | 1 | 1 | 1.0 | 13.0 | 4.0 |
-| PHOEBE | 1 | 1 | 1.0 | 12.0 | 0.0 |
-| GLACIA | 1 | 1 | 1.0 | 7.0 | 0.0 |
-| DRAKE | 1 | 1 | 1.0 | 9.0 | 0.0 |
-| WALLACE | 1 | 1 | 1.0 | 8.0 | 0.0 |
 
 ## psychic-average-0-r2x54
 
@@ -73,6 +73,27 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN rematch, try 2: won** (+10 above; before: 0 wild, 0 trainers, 4 min)
   - GRUMPIG:68 ESPEON:58 HYPNO:59 MEDICHAM:57 GOTHITELLE:58 ALAKAZAM:60
   - against CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **SIDNEY, try 1: lost** (+12 above; before: 10 wild, 36 trainers, 104 min)
+  - GRUMPIG:75 HYPNO:67 MEDICHAM:67 GOTHITELLE:66 METAGROSS:63 ALAKAZAM:67
+  - against MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL_MEGA:63
+- **SIDNEY, try 2: lost** (+12 above; before: 0 wild, 0 trainers, 5 min)
+  - MEDICHAM:67 HYPNO:67 GRUMPIG:75 GOTHITELLE:67 METAGROSS:63 ALAKAZAM:68
+  - against MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL_MEGA:63
+- **SIDNEY, try 3: won** (+12 above; before: 0 wild, 0 trainers, 0 min)
+  - MEDICHAM:67 HYPNO:67 GRUMPIG:75 GOTHITELLE:67 METAGROSS:63 ALAKAZAM:68
+  - against MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63
+- **PHOEBE, try 1: won** (+12 above; before: 0 wild, 0 trainers, 2 min)
+  - MEDICHAM:68 HYPNO:68 GRUMPIG:76 GOTHITELLE:67 METAGROSS:64 ALAKAZAM:68
+  - against DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE:64
+- **GLACIA, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - MEDICHAM:68 HYPNO:68 GRUMPIG:77 GOTHITELLE:67 METAGROSS:64 ALAKAZAM:68
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 1: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - MEDICHAM:69 HYPNO:68 GRUMPIG:77 GOTHITELLE:68 METAGROSS:65 ALAKAZAM:68
+  - against SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69
+- **WALLACE, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - MEDICHAM:69 HYPNO:69 GRUMPIG:78 GOTHITELLE:68 METAGROSS:65 ALAKAZAM:69
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71
 
 ## psychic-average-1-r2x54
 
@@ -124,6 +145,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN rematch, try 1: won** (+12 above; before: 0 wild, 0 trainers, 1 min)
   - MEOWSTIC_M:63 HATTERENE:62 HYPNO:65 GRUMPIG:70 SLOWPOKE_GALAR:61 LUNATONE:67
   - against DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **SIDNEY, try 1: won** (+13 above; before: 9 wild, 15 trainers, 48 min)
+  - GRUMPIG:76 HATTERENE:66 HYPNO:70 LUNATONE:74 ALAKAZAM:62 MEOWSTIC_M:66
+  - against MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63
+- **PHOEBE, try 1: won** (+13 above; before: 0 wild, 0 trainers, 0 min)
+  - GRUMPIG:77 HATTERENE:67 HYPNO:70 LUNATONE:74 ALAKAZAM:62 MEOWSTIC_M:66
+  - against DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE:64
+- **GLACIA, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - GRUMPIG:77 HATTERENE:67 HYPNO:71 LUNATONE:75 ALAKAZAM:62 MEOWSTIC_M:67
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - GRUMPIG:78 HATTERENE:67 HYPNO:71 LUNATONE:75 ALAKAZAM:63 MEOWSTIC_M:67
+  - against SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69
+- **WALLACE, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - GRUMPIG:78 HATTERENE:68 HYPNO:72 LUNATONE:76 ALAKAZAM:64 MEOWSTIC_M:68
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71
 
 ## psychic-average-2-r2x54
 

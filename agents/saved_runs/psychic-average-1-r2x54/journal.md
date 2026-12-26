@@ -107,3 +107,18 @@
 - [11:27, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
 - [11:28, 8 badges, PetalburgCity_PokemonCenter_1F] [11:30, 8 badges, Petalburg] All 3 legends done (Latias, Deoxys, Regirock-line? no: Cresselia beaten at Marine Cave end) and 4 gym rematches done (Tate&Liza, Juan, Winona, Norman). Next: Victory Road -> Ever Grande City -> Pokemon League. Party: MEOWSTIC_M L63, HATTERENE L63, HYPNO L65, GRUMPIG L71, SLOWPOKE_GALAR L61, LUNATONE L68. 5 REVIVE, 2 Hyper Potion, 2 Max Ether. Use Hatterene Dazzling Gleam vs Dark/Dragon types; avoid Psychic vs Dark (0x).
 - [11:32, 8 badges, VictoryRoad_1F] (auto) Caught: MEDICHAM:61. Party: MEOWSTIC_M:64 HATTERENE:63 HYPNO:66 GRUMPIG:71 SLOWPOKE_GALAR:61 LUNATONE:68.
+- [11:38, 8 badges, EverGrandeCity_PokemonCenter_1F] [11:38, 8 badges, EverGrandeCity_PokemonCenter] Beat Wally at Victory Road (Slowking team, 21 turns, wiped most of party but win). Healed in Ever Grande. Next: Pokemon League / Elite Four. Team: Meowstic M64, Hatterene 63, Hypno 66, Grumpig 72, Slowpoke Galar 62, Lunatone 69.
+- [11:38, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:51, 8 badges, VictoryRoad_B1F] (auto) Caught: ALAKAZAM:61. Party: GRUMPIG:74 HATTERENE:65 HYPNO:68 LUNATONE:71 SLOWPOKE_GALAR:62 MEOWSTIC_M:64.
+- [12:06, 8 badges, VictoryRoad_B1F] (auto) Caught: PONYTA_GALAR:41. Party: MEOWSTIC_M:65 HATTERENE:65 HYPNO:69 LUNATONE:72 ALAKAZAM:61 GRUMPIG:75.
+- [12:14, 8 badges, EverGrandeCity_PokemonLeague_1F] [11:55, EverGrandeCity_PokemonLeague] Caught ALAKAZAM (in box), PONYTA_GALAR (box). Balls ran out; bought 10 Ultra Balls + 3 Full Restore. Lesson: catch tool can't weaken when 12+ levels over; Rock Slide KO'd a Delphox. Stock: 5 Revive. Next: Elite Four.
+- [12:16, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GRUMPIG:76 HATTERENE:66 HYPNO:70 LUNATONE:74 ALAKAZAM:62 MEOWSTIC_M:66. Theirs: MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63.
+- [12:20, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:20, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GRUMPIG:77 HATTERENE:67 HYPNO:70 LUNATONE:74 ALAKAZAM:62 MEOWSTIC_M:66. Theirs: DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE:64.
+- [12:24, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:25, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GRUMPIG:77 HATTERENE:67 HYPNO:71 LUNATONE:75 ALAKAZAM:62 MEOWSTIC_M:67. Theirs: DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [12:27, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:28, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GRUMPIG:78 HATTERENE:67 HYPNO:71 LUNATONE:75 ALAKAZAM:63 MEOWSTIC_M:67. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69.
+- [12:30, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:31, 8 badges, EverGrandeCity_DrakesRoom] [12:30, 8 badges, Elite Four] Beat Sidney, Phoebe, Glacia, Drake with auto (team healed between rooms by the League). Next: Champion (Ever Grande Hall of Champion room). Team: Grumpig 78, Hatterene 67, Hypno 70, Lunatone 74, Alakazam 62, Meowstic M 66.
+- [12:31, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GRUMPIG:78 HATTERENE:68 HYPNO:72 LUNATONE:76 ALAKAZAM:64 MEOWSTIC_M:68. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71.
