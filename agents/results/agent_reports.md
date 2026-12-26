@@ -1,8 +1,11 @@
-# Agent reports, Dec 26 07:38
+# Agent reports, Dec 26 07:53
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (0)
+## Bugs (1)
+
+### dragon-average-0-r2x54 (8 badges, playing)
+- **11:07 Route105**: Route 105: the ISLAND CAVE door (sand islet north of the Route 105 sea, reached from the sand at about (9,21)) is blocked by a big rock formation. Walking up or pressing A on it does nothing, `go` says 'something blocks the way', and no field move or item was offered to break it (Rock Smash not known by anyone; I have the Stone Badge). The quest log names the Island Cave as a legendary spot, so the entrance looks unreachable for now.
 
 ## Issues (10)
 
@@ -76,7 +79,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:03 MossdeepCity_Gym**: Party screen (START > POKéMON) is clear: name, level, type badges, HP bar and numbers are easy to read on white cards. It could be more useful with a status marker (like a red PAR/CNF icon) and a small move-name preview on each card, so you don't have to open the summary to see what a Pokémon knows before a Gym.
 - **9:17 SootopolisCity_Gym_1F**: I did not open the Pokémon summary screen during this stretch, so no specific complaint from this session. Overall the battle and badge screens read clearly.
 
-## Lost, and asked for help (11)
+## Lost, and asked for help (14)
+
+### dragon-average-0-r2x54 (8 badges, playing)
+- **10:53 Route105**: Island Cave door on Route 105 (9,20) cannot be entered; walking up from the sand at (9,21) is blocked, and go loops.
+- **11:19 Route132**: Legends: the Desert Ruins, Island Cave and Ancient Tomb doors say something blocks them; the quest says what opens the ruins is under the sea, DIVE on Route 134 at the dark patch, but I don't see a dive spot on Route 134's map.
+- **11:27 Route105**: Island Cave door on Route 105 (the rock with a cave door in the sea) will not open when I walk up to it; the path up is blocked. Where is the Regi/Hoenn legend, and what unlocks Island Cave?
 
 ### dragon-average-1-r2x54 (8 badges, playing)
 - **6:06 SlateportCity_SternsShipyard_1F**: Where is Captain Stern at the Slateport harbor? The quest log says he needs me at the harbor, but I only see a scientist in Stern's Shipyard 1F.
