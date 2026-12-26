@@ -26,6 +26,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WALLACE | 2 | 2 | 1.0 | 9.5 | 0.0 |
 | NORMAN rematch | 2 | 2 | 1.0 | 9.0 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 11.0 | 1.0 |
+| TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 11.0 | 4.0 |
+| JUAN rematch | 1 | 1 | 1.0 | 12.0 | 1.0 |
 
 ## water-average-0-all54
 
@@ -152,6 +154,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA rematch, try 1: won** (+11 above; before: 1 wild, 0 trainers, 6 min)
   - FERALIGATR:69 PELIPPER:65 GOLDUCK:66 WUGTRIO:64 KYOGRE:59 POLIWHIRL:63
   - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **TATE_AND_LIZA rematch, try 1: won** (+11 above; before: 4 wild, 0 trainers, 10 min)
+  - FERALIGATR:69 PELIPPER:66 GOLDUCK:67 WUGTRIO:64 KYOGRE:60 POLIWHIRL:63
+  - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **JUAN rematch, try 1: won** (+12 above; before: 1 wild, 0 trainers, 2 min)
+  - FERALIGATR:70 PELIPPER:67 GOLDUCK:67 WUGTRIO:65 KYOGRE:60 POLIWHIRL:63
+  - against LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
 
 ## water-average-2-all54
 

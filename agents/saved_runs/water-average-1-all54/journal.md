@@ -119,3 +119,24 @@
 - [12:47, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
 - [12:48, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: POLIWHIRL:63 PELIPPER:64 GOLDUCK:64 WUGTRIO:62 KYOGRE:57 FERALIGATR:67. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
 - [12:52, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [12:54, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: POLIWHIRL:63 PELIPPER:64 GOLDUCK:65 WUGTRIO:62 KYOGRE:58 FERALIGATR:67. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [12:57, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [12:58, 8 badges, DewfordTown_Gym] [Dewford] Rematch Brawly won (Scrafty/Toxicroak/Machamp/Hitmonlee/Hitmontop/Hariyama L56-58). Next rematches: NORMAN, WINONA, TATE&LIZA, JUAN. Healing then heading to Norman (Petalburg).
+- [12:59, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: POLIWHIRL:63 PELIPPER:65 GOLDUCK:65 WUGTRIO:63 KYOGRE:59 FERALIGATR:68. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [13:03, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [13:03, 8 badges, PetalburgCity_PokemonCenter_1F] [Petalburg] Rematch Norman won (Tauros/Kangaskhan/Blissey/Kecleon/Zangoose/Slaking L56-58). Remaining rematches: WINONA, TATE&LIZA, JUAN.
+- [13:09, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: FERALIGATR:69 PELIPPER:65 GOLDUCK:66 WUGTRIO:64 KYOGRE:59 POLIWHIRL:63. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [13:11, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [13:12, 8 badges, FortreeCity_PokemonCenter_1F] [Fortree] Rematch Winona won (Dodrio/Skarmory/Tropius/Pelipper/Swellow/Altaria L56-58). Remaining: TATE&LIZA (Mossdeep), JUAN (Sootopolis).
+- [13:14, 8 badges, Route120] (auto) Caught: MARILL:26. Party: FERALIGATR:69 PELIPPER:66 GOLDUCK:66 WUGTRIO:64 KYOGRE:60 POLIWHIRL:63.
+- [13:16, 8 badges, Route121] (auto) Caught: SLOWBRO:61. Party: FERALIGATR:69 PELIPPER:66 GOLDUCK:66 WUGTRIO:64 KYOGRE:60 POLIWHIRL:63.
+- [13:22, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: FERALIGATR:69 PELIPPER:66 GOLDUCK:67 WUGTRIO:64 KYOGRE:60 POLIWHIRL:63. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [13:24, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [13:24, 8 badges, MossdeepCity_PokemonCenter_1F] [Mossdeep] Rematch Tate&Liza won (Claydol/Xatu/Grumpig/Gardevoir/Lunatone/Solrock L56-58). Feraligatr now L70, learned Hydro Pump (over Earthquake, auto). Caught Marill (BOX1) and Slowbro (BOX2) on Route 120/121. Last rematch: JUAN (Sootopolis). Then Victory Road -> League.
+- [13:27, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: FERALIGATR:70 PELIPPER:67 GOLDUCK:67 WUGTRIO:65 KYOGRE:60 POLIWHIRL:63. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [13:31, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [13:32, 8 badges, SootopolisCity_PokemonCenter_1F] [13:32, 8 badges, SootopolisCity_PokemonCenter_1F] Rematch Juan won (Lanturn/Mantine/Politoed/Whiscash/Gorebyss/Kingdra L56-58) in auto; Feraligatr, Pelipper, Goldduck fainted but all healed. All rematches done. Next: Victory Road, then Pokemon League; buy Revives at League mart first.
+- [13:33, 8 badges, Route128] (auto) Caught: MANTINE:61. Party: FERALIGATR:70 PELIPPER:68 GOLDUCK:67 WUGTRIO:66 KYOGRE:61 POLIWHIRL:64.
+- [13:40, 8 badges, VictoryRoad_1F] (auto) Caught: MAKUHITA:36. Party: FERALIGATR:71 PELIPPER:68 GOLDUCK:68 WUGTRIO:66 KYOGRE:61 POLIWHIRL:64.
+- [13:44, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [13:48, 8 badges, VictoryRoad_B2F] (auto) Caught: CLAWITZER:61. Party: FERALIGATR:72 PELIPPER:69 GOLDUCK:69 WUGTRIO:67 KYOGRE:62 POLIWHIRL:65.
