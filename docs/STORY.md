@@ -57,7 +57,8 @@ all of it for the 18 types (scene letters in brackets below).
     Caps). [t x]
 14. **The three trials** (after Badges 3, 5 and 7; needed for the Sky Pillar). Each is a guardian Pokémon of the
     type in a place that fits it; beaten or caught, it joins. Rewards: the type's Plate, then a Mega Stone with
-    the Mega Ring, then the Poké Flute; and a Master Ball each time. Where the place is New Mauville, the quest
+    the Mega Ring (the second trial's line says to have the guardian hold it and to press START when picking
+    a move), then the Poké Flute; and a Master Ball each time. Where the place is New Mauville, the quest
     log says that Wattson has its key. The guardian has the party's average level and perfect IVs. The quest log names the
     place of the next trial, and so does Wallace (Cave of Origin, Sky Pillar) while one is missing. Then "TRIAL PASSED! (1 of 3)" with the reward; a guardian that finds the party full goes to the PC, and the game says so. [t]
 15. **Mt. Chimney.** Maxie's speech rewritten. [b]
@@ -67,7 +68,8 @@ all of it for the 18 types (scene letters in brackets below).
     none, Emerald's line already says so). A shut door in his Gym says what opens it: talk to your father (the
     entrance's two), or beat the room's trainer. [p] He also gives the Vs. Seeker. Mentor scene 4 in Mauville (a TM against the rival's
     type). Second trial. [m t]
-17. **Route 119.** Team Aqua at the Weather Institute (Next Step says so); rival fight 4. [r]
+17. **Route 119.** Team Aqua at the Weather Institute (Next Step says so, and that their admin Shelly is on its
+    top floor); rival fight 4. [r]
 18. **Fortree.** Next Step points to Steven on Route 120 until he gives the Devon Scope. Wally rests in the Center and talks about the type (no battle). [p]
 19. **Lilycove.** Mentor scene 5 after Badge 6 (names the legendary); rival fight 5 (Lv40, lead 42); a type quest. [m r p]
 20. **Mt. Pyre, Magma Hideout, the Harbor, Aqua Hideout.** As Emerald, speeches rewritten (Maxie has type lines of his own
@@ -85,8 +87,8 @@ all of it for the 18 types (scene letters in brackets below).
 23. **Sootopolis.** Norman, Winona, Flannery, Wattson and the mentor hold the east shore. Next Step says to talk
     to Steven, who takes the player to the Cave of Origin and Wallace. [s]
 24. **Sky Pillar.** The summit is silent until the three trials are done. Then the player's legendary wakes,
-    flies to Sootopolis, and Groudon and Kyogre back away. The storm lasts until the legendary has been met (Next
-    Step: go back to Sootopolis). [s]
+    flies to Sootopolis (the line says it is headed there), and Groudon and Kyogre back away. The storm lasts until
+    the legendary has been met (Next Step: go back to Sootopolis). [s]
 25. **Sootopolis after the storm.** Maxie and Archie stay by the Gym until both are heard out (Next Step says so). Wallace
     gives HM Waterfall. The legendary waits on the Sky Pillar at Lv50; the quest log says the
     cracked floors need the Mach Bike. [s]

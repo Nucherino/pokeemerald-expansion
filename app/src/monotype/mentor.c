@@ -573,7 +573,7 @@ u32 BufferMonotypeQuestEntry(u32 quest)
             text = COMPOUND_STRING("TEAM MAGMA is on MT. CHIMNEY. Ride\nthe CABLE CAR on ROUTE 112 and stop\lthem. LAVARIDGE TOWN lies below.");
         else if (badges == 5 && !FlagGet(FLAG_HIDE_ROUTE_119_TEAM_AQUA))
             // their lookouts hold ROUTE 119's bridge until the INSTITUTE is cleared (a run lost two hours there)
-            text = COMPOUND_STRING("TEAM AQUA has taken over the\nWEATHER INSTITUTE on ROUTE 119.");
+            text = COMPOUND_STRING("TEAM AQUA has taken over the\nWEATHER INSTITUTE on ROUTE 119.\lTheir ADMIN SHELLY is on its top floor.");
         else if (badges == 5 && !FlagGet(FLAG_RECEIVED_DEVON_SCOPE))
             text = COMPOUND_STRING("Something unseen blocks the GYM in\nFORTREE CITY. STEVEN, on ROUTE 120\least of the city, can help.");
         else if (badges == 6 && !FlagGet(FLAG_RECEIVED_RED_OR_BLUE_ORB))
