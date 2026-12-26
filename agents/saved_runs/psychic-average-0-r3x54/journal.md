@@ -1,0 +1,17 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type PSYCHIC, starter ABRA:5. In Prof. Birch's lab in Littleroot.
+- [0:05, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: DROWZEE:3. Party: ABRA:5.
+- [0:09, 0 badges, LittlerootTown_ProfessorBirchsLab] Start: ABRA (Psychic) starter. Beat rival MAY on Route 103 (she has Gastly, Treecko). Got Pokedex, Dexnav, Exp Share, 5 Poke Balls. Oddity: Pound said 'not very effective' vs wild Spoink (chart says Normal x1 vs Psychic). Next: Petalburg Gym (Norman). Need Psychic-type catches only.
+- [0:10, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to CALVIN_1: POOCHYENA:5. Party: ABRA:8.
+- [0:16, 0 badges, Route104] (auto) Caught: DROWZEE:7. Party: ABRA:12 DROWZEE:7.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: ABRA:14 DROWZEE:11. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:26, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: ABRA:14 DROWZEE:11.
+- [0:27, 0 badges, Route104] (auto) Caught: SPOINK:10. Party: ABRA:14 DROWZEE:12 SPOINK:10.
+- [0:32, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: POOCHYENA:11. Party: DROWZEE:13 ABRA:15 SPOINK:12.
+- [0:48, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: DROWZEE:15 KADABRA:18 SPOINK:15. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:49, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:49, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DROWZEE:16 KADABRA:18 SPOINK:15.
+- [0:50, 1 badges, RustboroCity_PokemonCenter_1F] Stone Badge won (Roxanne) with Kadabra L18 finishing after Drowzee fainted to Amaura. Team: KADABRA L18, DROWZEE L16, SPOINK L15, all Psychic. Rock Tomb TM06 obtained. Next: Rustboro trouble, then Dewford (Brawly). Plan: catch more psychic types (Abra/Drowzee/Mr. Mime etc.) and train before Brawly (Fighting type: psychic is strong vs it).
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SPOINK:18 KADABRA:19 DROWZEE:18. Theirs: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19.
+- [1:12, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19. Party: SPOINK:18 KADABRA:20 DROWZEE:18.
+- [1:20, 1 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: POOCHYENA:16. Party: SPOINK:19 KADABRA:20 DROWZEE:19.
+- [1:23, 1 badges, Route104] (auto) Caught: SPOINK:16. Party: KADABRA:21 SPOINK:19 DROWZEE:19 SPOINK:16.

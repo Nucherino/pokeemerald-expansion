@@ -1,0 +1,19 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type PSYCHIC, starter SOLOSIS:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_ProfessorBirchsLab] Monotype PSYCHIC run. Starter Solosis (L7 now). Got Pokedex, Exp Share, 5 Poke Balls from Birch/May. Rival May beaten on Route 103. Next: Petalburg Gym (father Norman) then Route 104. Catch only PSYCHIC types.
+- [1:08, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to GRUNT_PETALBURG_WOODS: POOCHYENA:9. Party: SOLOSIS:12.
+- [1:08, 0 badges, PetalburgCity_PokemonCenter_1F] Lost to GRUNT in Petalburg Woods after chaining Route 104 trainers without healing (Solosis L12). Heal before long walks. Now healed in Petalburg; heading to Rustboro (Roxanne). Need more PSYCHIC catches.
+- [1:11, 0 badges, PetalburgWoods] (auto) Caught: SPOINK:9. Party: SOLOSIS:13 SPOINK:9.
+- [1:17, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SOLOSIS:14 SPOINK:12. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:18, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: SOLOSIS:14 SPOINK:13.
+- [1:19, 0 badges, RustboroCity_PokemonCenter_1F] [1:19, 0 badges, RustboroCity_PokemonCenter_1F] Lost to ROXANNE once (her Geodude/Amaura/Nosepass, team Solosis L14, Spoink L13). Plan: train on local wild Pokemon, catch psychic types, then rematch.
+- [1:24, 0 badges, Route116] (auto) Caught: NINCADA:11. Party: SOLOSIS:16 SPOINK:14.
+- [1:30, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: POOCHYENA:11. Party: SPOINK:15 SOLOSIS:16.
+- [1:33, 0 badges, Route116] (auto) Caught: DROWZEE:11. Party: SOLOSIS:17 SPOINK:15 DROWZEE:11.
+- [1:34, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: SOLOSIS:17 SPOINK:15 DROWZEE:11. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:34, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:34, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SOLOSIS:17 SPOINK:15 DROWZEE:12.
+- [1:35, 1 badges, RustboroCity_Gym] [1:35, 1 badge STONE, RustboroCity_Gym] Beat Roxanne with Solosis (Psybeam spam). Got TM06 Rock Tomb. Team: Solosis L17, Spoink L15, Drowzee L11 (caught). Nincada went to PC (not psychic). Next: Route 104/Dewford road to Dewford? Check state for next gym (Norman in Petalburg is the one we skipped? Check Next).
+- [1:52, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: DUOSION:19 SPOINK:18 DROWZEE:15. Theirs: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19.
+- [1:54, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:54, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: DUOSION:19 SPOINK:18 DROWZEE:16.
+- [1:54, 2 badges, DewfordTown_Gym] [Dewford, 1:5x, 2 badges] Beat MAY on Route 103/Rustboro, sailed with Briney to Dewford, beat Brawly (KNUCKLE). Team: Duosion L19, Spoink L18, Drowzee L16. Lesson: Brawly's Mienfoo U-turn (Bug) one-shot-ish Duosion; heal before the Gym run. Next: Route 104 / Mossdeep or Slateport road toward Norman (Petalburg gym done? no, Norman is Petalburg-side Gym in Slateport/Lavaridge area - check state). Need more Psychic catches.

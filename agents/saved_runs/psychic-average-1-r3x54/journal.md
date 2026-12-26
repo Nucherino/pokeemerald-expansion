@@ -1,0 +1,10 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type PSYCHIC, starter HATENNA:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, LittlerootTown_ProfessorBirchsLab] Started with Hatenna (Psychic). Got Pokedex, Dexnav, Exp Share, 5 Balls from May (rival beaten on Route 103 at Oldale). Next: Petalburg Gym (Norman), then Route 104. Catch Psychic-type only.
+- [0:09, 0 badges, Route101] (auto) Caught: DROWZEE:3. Party: HATENNA:7 DROWZEE:3.
+- [0:15, 0 badges, Route102] (auto) Caught: RALTS:4. Party: HATENNA:8 DROWZEE:7 RALTS:4.
+- [0:20, 0 badges, Route104] (auto) Caught: SPOINK:6. Party: HATENNA:10 DROWZEE:9 RALTS:7 SPOINK:6.
+- [1:13, 0 badges, Route104] Team: SPOINK L20 (caught Route104), DROWZEE L19, RALTS L17, HATENNA L17. Trained on Route104 (wild too weak now). Bought 8 balls, 4 potions. Next: Norman at Petalburg Gym.
+- [1:21, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SPOINK:20 RALTS:17 DROWZEE:19 HATENNA:17. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:22, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:22, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SPOINK:20 RALTS:17 DROWZEE:19 HATENNA:17.
+- [1:22, 1 badges, RustboroCity_Gym] Stone Badge (Roxanne) earned. Team: SPOINK L20, DROWZEE L19, HATENNA L17, RALTS L17. Norman says come back with 4 badges. Next: Route 104 / Rustboro -> Dewford/Mauville path toward Wattson (Mauville) or Flannery; check state Next.

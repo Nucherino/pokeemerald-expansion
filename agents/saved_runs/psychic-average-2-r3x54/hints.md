@@ -1,0 +1,1 @@
+- [1:38, 1 badges, RustboroCity_DevonCorp_1F] Devon Corp employees say a parcel was stolen by a robber; I don't know where the robber went or where the story continues from Rustboro City.
