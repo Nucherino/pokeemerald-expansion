@@ -15,3 +15,17 @@
 - [1:38, 2 badges, DewfordTown_Gym] Badge 2 KNUCKLE from Brawly (Dewford). Team: Drilbur L19, Sandshrew L18, Diglett L18. Got TM44 Bulk Up. Next: catch more Ground types (Route 111 desert: Trapinch/Sandshrew/Diglett; Route 113 Geodude), then Wattson (Mauville) and Norman rematch later.
 - [1:57, 2 badges, GraniteCave_1F] (auto) Caught: GEODUDE:16. Party: SANDSHREW:20 DRILBUR:20 DIGLETT:19 GEODUDE:16.
 - [1:59, 2 badges, GraniteCave_1F] (auto) Caught: ROLYCOLY:16. Party: SANDSHREW:21 DRILBUR:20 DIGLETT:19 GEODUDE:16 CUBONE:16.
+- [2:03, 2 badges, GraniteCave_B1F] (auto) Caught: MUDBRAY:17. Party: CUBONE:17 DRILBUR:21 DIGLETT:20 GEODUDE:18 SANDSHREW:21 MUDBRAY:17.
+- [2:05, 2 badges, DewfordTown_PokemonCenter_1F] [Granite Cave, Steven] Delivered Mr Stone's letter to Steven, got TM78 Earth Power, registered Steven. Caught MUDBRAY L17. Team: Cubone 17, Drilbur 21, Diglett 20, Geodude 18, Sandshrew 21, Mudbray 17. 2 badges. Next: Wattson (Mauville) and Norman rematch later.
+- [2:38, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SANDSLASH:25 DRILBUR:25 DIGLETT:25 GRAVELER:25 CUBONE:23 MUDBRAY:25. Theirs: CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25.
+- [2:38, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SANDSLASH:25 DRILBUR:25 DIGLETT:25 GRAVELER:25 CUBONE:23 MUDBRAY:25. Theirs: CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25.
+- [2:40, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:40, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SANDSLASH:26 DRILBUR:25 DIGLETT:25 GRAVELER:26 CUBONE:24 MUDBRAY:26.
+- [2:41, 3 badges, MauvilleCity_Gym] [2:45, 3 badges, MauvilleCity_Gym] Badge 3 DYNAMO from Wattson (auto). Party: Sandslash L26 (fainted), Drilbur 25, Diglett 25, Graveler 26, Cubone 24, Mudbray 26. Got TM41 Volt Switch. Next: Rustboro/Route 116 Mudsdale guardian (Rusturf Tunnel), Totem Den Route 118, then Norman rematch (Balance Badge). Heal Sandslash first.
+- [2:52, 3 badges, Route112] (auto) Caught: NUMEL:23. Party: SANDSLASH:27 DRILBUR:26 DUGTRIO:26 GRAVELER:27 CUBONE:25 MUDBRAY:27.
+- [2:53, 3 badges, Route112] (auto) Caught: DUNSPARCE:23. Party: SANDSLASH:27 DRILBUR:26 DUGTRIO:26 GRAVELER:27 CUBONE:26 MUDBRAY:27.
+- [3:25, 3 badges, LavaridgeTown_PokemonCenter_1F] [3:25, 3 badges, LavaridgeTown] Cleared Team Magma: Maxie on Mt Chimney beaten (auto). Caught NUMEL (Fire/Ground) and DUNSPARCE (Normal/Ground) on Route 112 — both in PC box1 (party full). Team: Mudsdale 30, Drilbur 29, Graveler 30, Sandslash 30, Marowak 28, Dugtrio 29. Next: Flannery gym (Lavaridge), then Route 116 Mudsdale guardian? (Mudsdale is ground, catch it), Norman rematch.
+- [3:28, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: MUDSDALE:30 DRILBUR:29 GRAVELER:30 SANDSLASH:30 MAROWAK:29 DUGTRIO:30. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:31, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:31, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: MUDSDALE:31 DRILBUR:30 GRAVELER:30 SANDSLASH:30 MAROWAK:29 DUGTRIO:31.
+- [3:32, 4 badges, LavaridgeTown_PokemonCenter_1F] [3:35, 4 badges, LavaridgeTown_Gym] HEAT badge from Flannery (auto-ish). Got TM99 Overheat. Team: Mudsdale 30, Drilbur 29, Graveler 30, Sandslash 30, Marowak 29, Dugtrio 30. Box: Numel, Dunsparce. Next: Route 116 Rusturf Tunnel Mudsdale guardian, Route 118 Totem Den, Norman rematch (Balance Badge, Petalburg), Dewford? Check state Next.

@@ -9,7 +9,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 |---|---|---|---|---|---|
 | ROXANNE | 3 | 3 | 1.0 | 1.3 | 18.3 |
 | BRAWLY | 3 | 2 | 1.3 | 3.0 | 16.3 |
-| WATTSON | 1 | 1 | 1.0 | 1.0 | 2.0 |
+| WATTSON | 3 | 3 | 1.0 | 1.0 | 4.3 |
+| FLANNERY | 2 | 2 | 1.0 | -4.0 | 5.5 |
+| NORMAN | 1 | 1 | 1.0 | -1.0 | 1.0 |
 
 ## ground-average-0-r2x54
 
@@ -19,6 +21,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+2 above; before: 1 wild, 14 trainers, 31 min)
   - SANDSHREW:18 DRILBUR:19 DIGLETT:18
   - against MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17
+- **WATTSON, try 1: won** (+0 above; before: 11 wild, 21 trainers, 59 min)
+  - SANDSLASH:25 DRILBUR:25 DIGLETT:25 GRAVELER:25 CUBONE:23 MUDBRAY:25
+  - against CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-5 above; before: 4 wild, 32 trainers, 47 min)
+  - MUDSDALE:30 DRILBUR:29 GRAVELER:30 SANDSLASH:30 MAROWAK:29 DUGTRIO:30
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
 
 ## ground-average-1-r2x54
 
@@ -43,3 +51,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 2: won** (+7 above; before: 44 wild, 1 trainers, 45 min)
   - SANDILE:24 SANDSLASH:22 MUDBRAY:20 CUBONE:20 GEODUDE:21
   - against MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17
+- **WATTSON, try 1: won** (+2 above; before: 0 wild, 15 trainers, 32 min)
+  - GRAVELER:26 SANDSLASH:26 MUDBRAY:25 CUBONE:25 SANDILE:27
+  - against CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-3 above; before: 7 wild, 37 trainers, 66 min)
+  - MUDSDALE:31 SANDSLASH:31 KROKOROK:32 WORMADAM_SANDY:29 MAROWAK:31 GRAVELER:30
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: won** (-1 above; before: 1 wild, 9 trainers, 16 min)
+  - MAROWAK:32 SANDSLASH:33 KROKOROK:33 WORMADAM_SANDY:31 MUDSDALE:33 GRAVELER:32
+  - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34

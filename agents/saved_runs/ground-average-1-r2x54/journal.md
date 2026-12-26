@@ -21,3 +21,4 @@
 - [1:51, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [1:51, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SANDSLASH:27 HIPPOPOTAS:23 DIGLETT:25 DIGLETT:25 CUBONE:23.
 - [1:52, 3 badges, MauvilleCity_Gym] [Mauville] Badge 3 (Dynamo) from Wattson; Wally beaten at Mauville (he blocks gym door until beaten). Party: Sandslash L26, Hippopotas L22, Diglett L23, Diglett L24, Cubone L22. Next: Badge 4 (Fortree/Rydel? check state), Route 110/111 trainers; Lost once to Wally with low HP team - heal before rivals.
+- [2:55, 3 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: WORMADAM_SANDY:26. Party: DUGTRIO:27 HIPPOPOTAS:25 DUGTRIO:27 CUBONE:26 SANDSLASH:30.
