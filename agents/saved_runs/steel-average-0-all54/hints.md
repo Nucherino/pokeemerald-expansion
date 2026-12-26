@@ -2,3 +2,4 @@
 - [2:37, 3 badges, RustboroCity_Gym] Rustboro Gym leader Roxanne is already beaten (flag set during an auto-played battle) but my trainer card shows only 3 badges, no Stone Badge. How do I get the Stone Badge now?
 - [8:35, 7 badges, Route128] Seafloor Cavern: after diving in, a submarine (4 tiles wide, labelled rival brendan objects) fills the only passage north; interacting says it is the stolen submarine. How do I get past it?
 - [8:55, 7 badges, SeafloorCavern_Room6] In Seafloor Cavern (Team Aqua), where do I find Archie or the next story step? Rooms 1, 5 and 6 explored; Room 6 is a water current maze with no visible trainer.
+- [9:41, 7 badges, NewMauville_Entrance] New Mauville's entrance door (NewMauville_Entrance, north) says 'The door is locked'; the quest says Aggron waits inside NewMauville_Inside for the Sky Pillar trials. How do I open this door?

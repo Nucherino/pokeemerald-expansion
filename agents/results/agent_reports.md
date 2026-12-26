@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 01:10
+# Agent reports, Dec 26 01:25
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -17,12 +17,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### steel-average-1-all54 (7 badges, playing)
 - **2:07 MauvilleCity_PokemonCenter_1F**: Ghost-type Shadow Sneak did "not very effective" against Pawniard (Dark/Steel) and the type chart says GHOST vs DARK/STEEL is x0.5, though Ghost should hit Dark for double damage. Honedge lost its ghost STAB advantage here and was KO'd by Knock Off, so the team's type matchups look off for Dark/Steel targets.
 
-### steel-average-2-all54 (7 badges, playing)
+### steel-average-2-all54 (8 badges, playing)
 - **6:06 MauvilleCity_PokemonCenter_1F**: May's rival fight on Route 119 (Fletchinder L32, Braixen L32, Oricorio L32, Charmeleon L34) wiped the steel team: every Fire move hits Steel types for double damage, and Fire Blast took out Magneton, Pawniard and Perrserker in one hit each. Nothing on a steel-only team could answer it before the Fortree area, and no hint said which TMs or types to bring. A warning or a type hint on the rival's team before the fight would help a monotype run.
 
 ## Ideas (0)
 
-## Reviews (20)
+## Reviews (21)
 
 ### steel-average-0-all54 (7 badges, playing)
 - **0:33 RustboroCity_Gym**: Score 4 of 5. Fun: the Steel-only run is a neat constraint; Pawniard (Dark/Steel) and Klink/Tinkatink are fun to get, and the Rustboro gym fight with Metal Claw against Rock types felt good. Dragged: a whole string of trainer fights on the way (Route 104 to Rustboro) that the auto-walk clears in one go, so I didn't feel the journey much. Confusing: the first Klink fight, a wild Steel with Bind/Gear Grind hit my Tinkatink from 24 HP to 1 with nothing warning me; a whiteout put me in Littleroot. Team: only two Steel types so far and both single-target fragile; Ground moves (Magnitude, Bulldoze) hit Steel super effectively, which felt harsh against Roxanne's team. Overall it's a solid, readable game.
@@ -41,7 +41,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:08 FortreeCity_Gym**: 8/10. Steel as a monotype works well: the Badge fights are fun to solve by type match-ups, and the Fire gyms (Flannery, Winona's flyers) are a real puzzle that rewards building a team around Ground and Fighting moves. The Slaking/Bibarel/Linoone sleep and Yawn chains in Petalburg felt unfair to a steel team with no answer to status. Winona's gym was straightforward once the Steel team was healthy. Boss fights against Fire and Flying types are where the difficulty is, and it is satisfying when the team wins.
 - **8:01 MossdeepCity_Gym**: 6/10 — The Mossdeep twin gym is fine in concept, with Psychic trainers and a clear Dark/Steel answer, but the maze of trainers before Tate and Liza is long and tedious to walk through. There is no healing point inside the gym, so my party ran down and two Pokémon fainted in the last fight. The leaders' double battle itself was enjoyable.
 
-### steel-average-2-all54 (7 badges, playing)
+### steel-average-2-all54 (8 badges, playing)
 - **0:27 RustboroCity_Gym**: Score 4. The stretch from Petalburg through Route 104 to Rustboro was fun: the Steel-only premise gives each trainer a clear theme, and Magnet Bomb carried the Roxanne fight, so the gym felt rewarding. It dragged a little on Route 104 where I had one Pokémon and lost to Josh's Geodude, and the Petalburg Dad scene (he just says go to Rustboro) was a long talk with little purpose. Being a single-Magnemite team with no other steel catch yet made the early game feel thin, though the Pokémon Centers and Mart stock made recovery easy.
 - **2:00 DewfordTown_Gym**: Score 3/5. Fun: the Steel-only team works, and Brawly's Fighting team is a real test that rewards switching and levelling. Dragged: losing twice to Brawly and the Lilith Crabrawler loss cost a lot of time, and Hone Claws-type choices are easy to waste turns on. Confusing: the Knuckle Badge text is long, and it is not clear that Steel is weak to Fighting until a loss. Team: Steel is great vs most early types, but Fighting moves hit all of it 2x, so Steel-only needs a plan for every Fighting gym.
 - **2:43 MauvilleCity_Gym**: Three badges in, the monotype steel challenge is working: Brawly and Wattson fell to Steel types with some grinding. Wattson's door traps were a fun touch. Captain Stern's errand felt confusing: the quest said he was in the Oceanic Museum but he was gone, and it only resolved once Team Aqua ran off, with no clear message. Mentor's Facade TM was a nice help against Wattson's fleeing electric team.
@@ -49,6 +49,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:28 PetalburgCity_WallysHouse**: 6/10 The steel-only run is fun: Norman's team (Girafarig, Bibarel, Kecleon, Linoone, Slaking) was an even fight that rewarded levelling the team. Steel resistances carried most of the early game, though Magneton and Bronzong had to be trained up by hand to keep pace with the mid-game fights. Getting Surf from Dad's house after the badge was a nice payoff. The Mt Chimney and Lavaridge stretch felt long with Maxie and Jagged Pass blocking the road, and a clearer hint of where to go next would have saved some wandering.
 - **6:43 FortreeCity_Gym**: 8/10. Steel monotype is a fun team: Klinklang, Perrserker and Magneton carry Gyms well, and the Devon Scope/Steven invisible-Pokemon scene is a nice touch. The Route 119 rival rematch was fair with leveling. Winona's fight took 31 turns from her six-Pokemon team, which felt long but was satisfying. Too many trainers on Route 120 and in the gym made travel feel slow.
 - **8:38 MossdeepCity_Gym**: 8/10. Mossdeep's twin gym was a fun double battle: Claydol, Xatu, Solrock, Gardevoir, Grumpig and Lunatone made me think about which Steel attack hits which Psychic-type, and a steel team felt strong against them. The stretch from Route 119 to Fortree was slow, with a few blackouts and long walks, and the Team Aqua/Magma story beats came in long stretches of text. My team (Klinklang, Magneton, Perrserker, Kingambit, Bronzong, Togedemaru) felt powerful with good Steel and Electric moves, though Bronzong's confusion and the 1-HP switch-in showed how much a team relies on Pokémon Center stops. The Exp Share keeps the whole team levelling, which I liked.
+- **10:41 SootopolisCity_Gym_1F**: 8/10 for the Hoenn run so far: the Sky Pillar and Sootopolis story beats land well, and the Steel-only team makes Juan's Water gym feel like a proper showcase. The Archie/Maxie/Wallace/Steven scene by the gym door repeats its lines on each talk and is slow to clear, and the quest log line was stale until I walked into the scene. Only a few dull moments for a long session; overall fun and clear.
 
 ## Screens and menus (7)
 
@@ -61,11 +62,11 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:26 LavaridgeTown_Gym_1F**: Quest log (START, QUESTS): every entry carries a "NEW" tag that never clears, and the header says "Open 7 / Done 0" even after a Gym Badge is won. The list shows only five lines with a scrollbar, and the text under it is small and cramped. Change: clear NEW once an entry is opened, show finished quests as Done with a tick, and give the description more room with a larger font.
 - **4:49 PetalburgCity_WallysHouse**: Start menu: the Trainer Card entry is labelled with the player's name "Aaa" (POKéDEX, POKéMON, BAG, POKéNAV, Aaa, SAVE, OPTION), so it is hard to tell what it opens. Also there is no DexNav entry in the menu, though the review asked for one. Change: label the entry "TRAINER" or "CARD", and show the DexNav in the menu if it exists in this hack.
 
-### steel-average-2-all54 (7 badges, playing)
+### steel-average-2-all54 (8 badges, playing)
 - **2:00 DewfordTown_Gym**: Battle move menu: the move list shows PP and type only in small text, and the type-effectiveness of each move against the foe is not shown, so it is easy to pick a stat move like Hone Claws in a fight. A short effectiveness hint next to each move would help.
 - **8:38 MossdeepCity_Gym**: Battle switch/choice menus in double battles are confusing: after choosing 'switch 3' the game asked what the active Pokémon would do instead of sending the new one in, and 'switch KINGAMBIT' errored saying it was already coming in. A clearer prompt would name the slot and the incoming Pokémon, and a summary of which switch is queued would help. I did not open the summary pages in this session.
 
-## Lost, and asked for help (20)
+## Lost, and asked for help (23)
 
 ### steel-average-0-all54 (7 badges, playing)
 - **0:53 Route104_MrBrineysHouse**: Devon's goods are returned; the quest says to deliver the letter to a sailor who goes to Dewford, but Mr. Briney's boat / sailor isn't visible at Route104_MrBrineysHouse. Where is the boat to Dewford?
@@ -82,8 +83,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:00 SootopolisCity**: Sootopolis Gym entrance at (31,32) is blocked by water and Archie at (31,33); I have HM03 Surf and the Badges but no Surf-capable Pokémon, and no way to reach the gym door on foot.
 - **9:26 NewMauville_Entrance**: New Mauville entrance door is locked ("The door is locked.") from Route 110 side, and the Aggron trial is inside; not sure how to open it.
 - **9:30 MauvilleCity_Gym**: Wattson is not in Mauville Gym (his spot is empty) and the New Mauville door is locked; where does Wattson stand to give the Basement Key?
+- **9:46 NewMauville_Entrance**: New Mauville entrance door is locked ("The door is locked") and the Aggron trial inside is unreachable from Mauville or Entrance; I have 7 badges and need the Aggron trial for the Sky Pillar.
 
-### steel-average-2-all54 (7 badges, playing)
+### steel-average-2-all54 (8 badges, playing)
 - **2:15 SlateportCity_OceanicMuseum_2F**: Captain Stern is not in the Slateport Oceanic Museum where the quest log says; I can't find him. Where is he and where do the Devon Goods go?
 - **5:17 PetalburgCity_Gym**: In Petalburg, the path to Norman's gym (PetalburgCity_Gym) says there is no way on foot, and the gym's accuracy-room doors show signs; I have 4 badges and the quest log says Norman's gym is next.
 - **8:04 SlateportCity**: Captain Stern at the Slateport harbor for the sea route to Mossdeep: I cannot find him on the Slateport map or in the shipyard (only a scientist there).
@@ -92,4 +94,6 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:43 NewMauville_Entrance**: New Mauville entrance north door is locked ("The door is locked") and Aggron, the Sky Pillar trial, is said to wait inside NewMauville_Inside; unclear how to open it.
 - **9:45 MauvilleCity**: Wattson is not at the Mauville Gym or in Mauville City (nobody there, 'story has them elsewhere'); where is he now to get the Basement Key for New Mauville's locked north door?
 - **9:54 NewMauville_Entrance**: New Mauville's inner door (NewMauville_Entrance, door at 4,1) says "The door is locked" and the Aggron trial sits behind it; I have 7 badges, a Volt Switch, and the Klefki trial already seems done. What unlocks it?
+- **10:28 SootopolisCity**: Archie and Maxie stand in front of the Sootopolis Gym door at (31,33); talking to Archie only repeats 'KYOGRE... It's no good! It's not responding at all!' and nothing moves them, so the gym cannot be entered.
+- **10:41 SootopolisCity_PokemonCenter_1F**: Victory Road is gated: state says it opens after facing 3 legendary Pokemon and beating 4 gym leaders again (0 of 3, 0 of 4). Where are the legendaries, and where are the leader rematches?
 

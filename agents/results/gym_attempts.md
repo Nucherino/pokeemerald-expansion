@@ -14,6 +14,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 3 | 1.0 | 0.3 | 0.7 |
 | WINONA | 3 | 2 | 1.3 | -1.3 | 10.0 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 0.0 | 10.3 |
+| JUAN | 1 | 1 | 1.0 | 9.0 | 40.0 |
 
 ## steel-average-0-all54
 
@@ -107,3 +108,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+0 above; before: 11 wild, 57 trainers, 112 min)
   - MAGNETON:52 PERRSERKER:50 KINGAMBIT:49 BRONZONG:47 KLINKLANG:52 TOGEDEMARU:46
   - against CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: won** (+9 above; before: 40 wild, 26 trainers, 117 min)
+  - MAGNEZONE:63 PERRSERKER:57 KINGAMBIT:56 KLINKLANG:58 AGGRON:55 METAGROSS:56
+  - against CRAWDAUNT:53 LUDICOLO:53 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54

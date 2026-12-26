@@ -5,3 +5,4 @@
 - [9:00, 7 badges, SootopolisCity] Sootopolis Gym entrance at (31,32) is blocked by water and Archie at (31,33); I have HM03 Surf and the Badges but no Surf-capable Pokémon, and no way to reach the gym door on foot.
 - [9:26, 7 badges, NewMauville_Entrance] New Mauville entrance door is locked ("The door is locked.") from Route 110 side, and the Aggron trial is inside; not sure how to open it.
 - [9:30, 7 badges, MauvilleCity_Gym] Wattson is not in Mauville Gym (his spot is empty) and the New Mauville door is locked; where does Wattson stand to give the Basement Key?
+- [9:46, 7 badges, NewMauville_Entrance] New Mauville entrance door is locked ("The door is locked") and the Aggron trial inside is unreachable from Mauville or Entrance; I have 7 badges and need the Aggron trial for the Sky Pillar.
