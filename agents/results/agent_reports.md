@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 02:40
+# Agent reports, Dec 26 02:55
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -71,7 +71,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **2:00 DewfordTown_Gym**: Battle move menu: the move list shows PP and type only in small text, and the type-effectiveness of each move against the foe is not shown, so it is easy to pick a stat move like Hone Claws in a fight. A short effectiveness hint next to each move would help.
 - **8:38 MossdeepCity_Gym**: Battle switch/choice menus in double battles are confusing: after choosing 'switch 3' the game asked what the active Pokémon would do instead of sending the new one in, and 'switch KINGAMBIT' errored saying it was already coming in. A clearer prompt would name the slot and the incoming Pokémon, and a summary of which switch is queued would help. I did not open the summary pages in this session.
 
-## Lost, and asked for help (29)
+## Lost, and asked for help (30)
 
 ### steel-average-0-all54 (7 badges, playing)
 - **0:53 Route104_MrBrineysHouse**: Devon's goods are returned; the quest says to deliver the letter to a sailor who goes to Dewford, but Mr. Briney's boat / sailor isn't visible at Route104_MrBrineysHouse. Where is the boat to Dewford?
@@ -79,6 +79,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:35 Route128**: Seafloor Cavern: after diving in, a submarine (4 tiles wide, labelled rival brendan objects) fills the only passage north; interacting says it is the stolen submarine. How do I get past it?
 - **8:55 SeafloorCavern_Room6**: In Seafloor Cavern (Team Aqua), where do I find Archie or the next story step? Rooms 1, 5 and 6 explored; Room 6 is a water current maze with no visible trainer.
 - **9:41 NewMauville_Entrance**: New Mauville's entrance door (NewMauville_Entrance, north) says 'The door is locked'; the quest says Aggron waits inside NewMauville_Inside for the Sky Pillar trials. How do I open this door?
+- **11:18 NewMauville_Entrance**: New Mauville Entrance door (NewMauville_Entrance 4,1) says 'The door is locked' and the Sky Pillar trial 1 Aggron is inside NewMauville_Inside; how is the door unlocked?
 
 ### steel-average-1-all54 (8 badges, done)
 - **0:05 Route103**: After getting the starter, the rival (Birch's child) should meet me on Route 103 north of Oldale, but I walked the route and nobody challenged me yet. Where does the rival trigger?
