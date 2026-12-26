@@ -8,3 +8,4 @@
 - [8:44, 8 badges, Route111] Route 111 Desert Ruins door (29,87) will not open: pressing UP from below it says something blocks the way; Regirock is said to sleep in the Desert Ruins.
 - [9:18, 8 badges, Route111] Route 111 Desert Ruins door at (29,87) directly north of me will not open; steps up are blocked and go reports a loop. Regirock is the legend there.
 - [9:35, 8 badges, Route105] Where is the dark patch to DIVE on Route 134 that opens the sealed ruins/Island Cave for the Regi legendaries? I can't see it on the map view.
+- [10:51, 8 badges, Route134] Route 134 dive spot: where exactly is the dark patch in the sea to DIVE and open the Sealed ruins for the Desert Ruins Regirock?

@@ -1,26 +1,29 @@
-# Agent reports, Dec 26 07:06
+# Agent reports, Dec 26 07:21
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (2)
+## Bugs (3)
 
 ### flying-average-1-r2x54 (6 badges, stuck)
 - **5:07 Route122**: On Route 122, a wild Mantine (Water/Flying, Lv42) could not be caught: every Great Ball throw returned "Nothing was used: it would have no effect, or can't be used here", even at 27% HP, and the tool counted 3 throws that did nothing. The Mantine also healed itself with Aqua Ring and Veil of Water each turn, so the fight was a long drain. I had to run after losing HP on Noctowl and Hawlucha. Either allow Balls on this wild Pokémon or tell the player why Balls are blocked.
 - **6:02 AquaHideout_1F**: AquaHideout_1F: two Aqua grunts stand in the only gap north of the water room (13,11)/(14,11). Talking to them only repeats a pre-battle line and never starts a battle, and they don't move, so the way north (and the sea to Mossdeep) is blocked. Tried: interacting from both tiles below, waiting, leaving via the Lilycove door and re-entering. The tool says the last grunt is not beaten but no route reaches it.
+
+### flying-average-2-r2x54 (8 badges, done)
+- **10:47 EverGrandeCity_HallOfFame**: After the Hall of Fame and credits ("THE END"), the game returned to the title screen with only "New Game" offered: no Continue entry, and state shows Badges 0 with a fresh start. The Hall of Fame save of the 8-badge champion seems to be gone (or was never written after the credits). Steps: beat Wallace, Hall of Fame, A through the records, credits played to THE END, then the title screen came back with no save to continue.
 
 ## Issues (4)
 
 ### flying-average-1-r2x54 (6 badges, stuck)
 - **0:50 RusturfTunnel**: Quest says 'Chase the thief east along ROUTE 116', and I beat the Grunt in Rusturf Tunnel (who had the Devon Parts), but the tunnel exit east is blocked by two breakable rocks at (24,4)/(24,5) that need Rock Smash, which only comes with Badge 3. Verdanturf is then unreachable, so the chase is stuck with no clear hint of what to do.
 
-### flying-average-2-r2x54 (8 badges, playing)
+### flying-average-2-r2x54 (8 badges, done)
 - **0:06 Route103**: Starly (Normal/Flying) has only Normal moves (Tackle, Growl, Quick Attack). Wild Hoothoot on Route 103 is Ghost/Flying, so Normal moves do 0 damage (immune) and it cannot be fought or weakened at all with the starter. For a Flying monotype, the starter line or early moves should have some way to hurt early Ghost/Flying wild Pokémon, or the Hoothoot should not be Ghost.
 - **0:10 OldaleTown_PokemonCenter_1F**: Tried catching a Wingull on Route 103 after weakening nothing: the catch routine fought a wild Hoothoot first, and since Starly's Normal moves cannot touch Ghost, I lost the battle (Starly was taken to the Pokémon Center). Early on, a Flying monotype player can get stuck with no damaging move on Route 103. Consider a Flying-type move on the starter or making the Hoothoot Normal/Flying.
 - **3:33 PetalburgCity_WallysHouse**: Norman's dialogue at Wally's house puts the player name placeholder "Aaa" into speech ("Let me borrow your Aaa for a minute"), which reads oddly; may be intended default name but looks like a placeholder.
 
 ## Ideas (0)
 
-## Reviews (21)
+## Reviews (23)
 
 ### flying-average-0-r2x54 (8 badges, playing)
 - **1:06 RustboroCity_Gym**: 6/10 — Stone Badge taken. The Flying monotype is a real challenge: Rock gyms punish flying moves, and Tommy's Geodude with Rock Polish + Rollout one-shot my Lv17 team, so the early gym felt like a wall until I caught Hawlucha (Fighting/Flying) and Wingull (Water/Flying, Water Gun is 4x on Geodude). Roxanne's team was fine once the team was Lv18-20; the fights rewarded catching varied flying types. Felt a bit grindy waiting for levels on Route 104 where wilds are Lv11 only.
@@ -38,7 +41,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **2:59 PetalburgCity_WallysHouse**: 8/10 The flying-only run is fun: Noctowl, Swellow and Hawlucha handle most trainers and Gym leaders, and each Gym has its own feel. Norman's team (Slaking L34, Linoone, Kecleon, Vigoroth) was a real fight that dropped two of my Pokémon, so the leaders feel strong. Walking through the Route trainers is repetitive, but the auto-battles keep it moving. My team felt powerful against bosses, though the Balance Badge fight was tight.
 - **4:50 FortreeCity_Gym**: 8/10: the Winona stretch was the most rewarding fight in the run so far, since three losses forced real team changes (Rock Tomb on Gligar, Brick Break on Hawlucha) and the final win felt earned. The flying-type roster (Swellow, Noctowl, Hawlucha, Altaria, Noibat, Gligar) looks distinct and the moves are varied enough to plan around. The dull part is the long walk-and-heal loop between retries, and auto mode lost Winona twice by wasting Hawlucha into 1 HP. Winona's Skarmory and Steel Wing were the real wall: a Steel and Fairy check was not obvious until it wiped us. Overall the team felt powerful but only after turn-by-turn play, not on auto.
 
-### flying-average-2-r2x54 (8 badges, playing)
+### flying-average-2-r2x54 (8 badges, done)
 - **0:46 RustboroCity_Gym**: 6/10. Winning Roxanne with an all-Flying team is a real puzzle: Rock resists Flying and Normal, so Wing Attack and Tackle did little, and I had to swap through my team and use Potions to scrape past Nosepass. Catching Taillow and Hoothoot on Route 104 and training them gave a satisfying sense of a team growing, and Aerial Ace on Hawlucha felt like a reward. The fights against Rock types felt more like attrition than skill, and I'd like a clearer hint in-game about which Flying-type answers exist for Rock gyms.
 - **1:18 DewfordTown_Gym**: 8/10. The monotype Flying challenge feels real: Hoothoot, Taillow, Staravia and Hawlucha each have a distinct role, and a single Flying move (Wing Attack, Air Slash, Aerial Ace) can carry a Gym fight when it hits the right type. Brawly's Fighting team was beatable by Staravia alone at L20-21, so the Flying types felt powerful against that Gym. The down side: Electric-type rivals (May with Raichu and Joltik) and Rock-type Gyms are hard to answer with only Flying types, and the middle stretch needed a lot of grinding before Roxanne.
 - **2:02 MauvilleCity_PokemonCenter_1F**: 8/10 for the Mauville/Wattson stretch: the monotype Flying team is fun, and the Route 110 trainer gauntlet and Gym trainers give good XP, but Electric hits all of our fliers for 2x and the Gym trainers wiped Swellow and Skiploom before the leader. Wattson himself was beatable once healed. The Gym's approach path is a real test of your team and it felt fair.
@@ -48,6 +51,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:37 MossdeepCity_Gym**: 8/10. Badge 7 (Tate and Liza) was a tense, fun double battle: Psychic bosses with Confuse Ray, Light Screen and Thunderbolt on Gardevoir made every turn matter, and beating them felt earned. My flying team (Jumpluff, Hawlucha, Staraptor, Swellow, Noctowl, Combee) felt powerful enough once levelled to L47-50, but the first attempt was lost, so the gym wants a level or two more than the trainers around it suggest. Confuse Ray on my Jumpluff and Hawlucha was the biggest swing; Hawlucha at 28 HP was left in too long. Route and trainer pacing since Lilycove was good, with the Team Aqua and Magma hideouts giving steady fights. Grinding for six team members is still the main work, and the Exp Share spreads it well.
 - **8:00 SootopolisCity_PokemonCenter_1F**: 8/10 for the Monotype run so far: the flying-type route through Mt Chimney, the Sky Pillar trials and Sootopolis felt like a real journey, and the Lugia/Wallace moments landed well. Juan's gym was a big fight though: an auto battle fainted 5 of my 6 Pokémon against a Water/Dark team, which felt steep for a gym that should be a warm-up. The story gates (Gym door shut until Groudon/Kyogre settle, then the Cave of Origin and three legendaries demanded before the League) are clear, and the NPC dialogue explained what to do next.
 - **9:28 MauvilleCity_PokemonCenter_1F**: 6/10 so far: the monotype flying team is fun to build and the rematches feel earned, but Wattson's electric team swept four of my flyers in one fight. Flying-type double weaknesses to Electric make it a grind until Landorus or Giga Drain luck turns it. Two Full Restores on the leader made the fight drag longer than it should.
+- **10:47 EverGrandeCity_HallOfFame**: 8/10. A monotype Flying run through the whole game felt rewarding: the Elite Four and Champion fights were tough but fair, and Hawlucha (Fighting/Flying with Flying Press and High Jump Kick) carried the League as a real centrepiece. The Ice gap was the weak point: Glacia and Drake were manageable, but without Ice coverage the team leaned on Hawlucha and Jumpluff, and Drake's Dragon line was neutral to all of our types so it took the whole team's levels to finish. Wallace's team was handled cleanly by auto. Overall a satisfying end: the Elite Four and Champion rooms are a good climax, and the healing between rooms being removed made each fight a real test.
+- **10:48 LittlerootTown_BrendansHouse_2F**: 8/10. The run reached the Hall of Fame as champion with a Flying-type team (Hawlucha, Noctowl, Staraptor, Jumpluff, Landorus-Incarnate, Skarmory) at levels 62 to 73, and the Elite Four and Wallace felt beatable without much grinding. The best part was the Flying-type identity: Hawlucha at L71 swept Glacia's Beartic, Walrein and Delibird, and the Elite Four and Champion fights went through with mostly auto battles. The worst part was that the save vanished after the credits, so the Hall of Fame progress and the title screen showed nothing to continue from. Against the strong bosses the team felt powerful but not safe: Phoebe's Dusknoir crit took out Noctowl, and Drake's Salamence and Dragonite needed Landorus and Jumpluff to carry. Single-type Flying restricts coverage, so Ice and Dragon bosses are where the team needs the most care.
 
 ## Screens and menus (12)
 
@@ -59,7 +64,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:42 MauvilleCity_Gym**: The Yes/No and battle screens are fine, but the state "Next" line is vague about the Stern errand: it said deliver to Capt. Stern in the Shipyard, while Dock sent the player to the Oceanic Museum, and the museum said Stern was elsewhere. A clearer quest line naming the current location would help.
 - **4:50 FortreeCity_Gym**: START menu: the menu is clear with white cards and dark text, and the SELECT QUESTS box at the top left is easy to read. Nothing here is hard to find. A small improvement would be to show the current quest or next objective right on this menu, so players do not have to leave to check where to go next.
 
-### flying-average-2-r2x54 (8 badges, playing)
+### flying-average-2-r2x54 (8 badges, done)
 - **1:18 DewfordTown_Gym**: Pokédex entry screen: I wanted to open a Pokédex entry to check the type and moves, but I have not found the path cleanly yet. Suggest a visible entry list with the type badges shown next to each name, and a clear page for stats and moves, so a monotype player can check types quickly.
 - **2:02 MauvilleCity_PokemonCenter_1F**: The go/travel tool and the Mauville Gym approach: walking through a Gym's trainers with no pause means a whole party can be knocked out before the leader, with no chance to heal in between. A pause or a prompt before entering the Gym's inner trainers would help a player.
 - **3:13 LavaridgeTown_PokemonCenter_1F**: The Pokémon Center's heal walks/flies you to the nearest centre, which can pull you away from a fight spot in the middle of a dungeon (I was beside Maxie and got flown to Mauville). A prompt or the option to stay would be clearer.
@@ -69,7 +74,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:00 SootopolisCity_PokemonCenter_1F**: The Sky Pillar top: after I walked up from the entrance, the quest log still said 'climb to its top' even while I stood on the SkyPillar_Top map; the Lugia event only triggered when I walked north through the open area. Nothing on screen says where the top is, so the quest line is misleading. Show the next waypoint (e.g. 'walk north to the summit') or update it when you arrive on the floor.
 - **9:45 EverGrandeCity_PokemonCenter_1F**: In battle the item menu lists MAX_ELIXIR as if it heals HP; it only restores PP, and a Max Elixir on a 47/193 Hawlucha just restored one move's PP and let the foe kill it. Items named by effect (e.g. 'Max Elixir: restores PP') would avoid this.
 
-## Lost, and asked for help (18)
+## Lost, and asked for help (19)
 
 ### flying-average-0-r2x54 (8 badges, playing)
 - **1:49 SlateportCity_OceanicMuseum_1F**: Captain Stern was said to be at the Oceanic Museum in Slateport, but the museum is full of Team Aqua members and I can't find him; how do I get to Captain Stern to deliver Devon Goods?
@@ -82,6 +87,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:44 Route111**: Route 111 Desert Ruins door (29,87) will not open: pressing UP from below it says something blocks the way; Regirock is said to sleep in the Desert Ruins.
 - **9:18 Route111**: Route 111 Desert Ruins door at (29,87) directly north of me will not open; steps up are blocked and go reports a loop. Regirock is the legend there.
 - **9:35 Route105**: Where is the dark patch to DIVE on Route 134 that opens the sealed ruins/Island Cave for the Regi legendaries? I can't see it on the map view.
+- **10:51 Route134**: Route 134 dive spot: where exactly is the dark patch in the sea to DIVE and open the Sealed ruins for the Desert Ruins Regirock?
 
 ### flying-average-1-r2x54 (6 badges, stuck)
 - **0:50 RusturfTunnel**: Rusturf Tunnel east exit is blocked by breakable rocks; quest says chase Team Aqua thief east along Route 116 to Verdanturf. What to do next?
@@ -89,7 +95,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:46 LilycoveCity**: Team Aqua's Wailmer blocks the sea route to Mossdeep at Lilycove (76,12); the Aqua member at (73,15) only says "There! WAILMER! Leap out of the water now!" and nothing appears, and the Aqua members in Aqua Hideout 1F block the corridor to the B1F door.
 - **5:49 LilycoveCity**: Team Aqua's Wailmer blocks the sea route to Mossdeep at Lilycove (water near 76,12); the aqua member next to it just says 'There! WAILMER! Leap out of the water now!' and nothing happens. How do I get past it?
 
-### flying-average-2-r2x54 (8 badges, playing)
+### flying-average-2-r2x54 (8 badges, done)
 - **5:52 SlateportCity_Harbor**: At Slateport Harbor, Capt Stern says Team Aqua stole his Submarine Explorer and Archie says they are back at their hideout in Lilycove. The quest says the sea to Mossdeep is blocked and Stern needs me at the harbor. Where does the story go next?
 - **8:00 SootopolisCity_PokemonCenter_1F**: Victory Road requires facing 3 legendary Pokemon and rematching 4 gym leaders; the quest log says 'Press DOWN for LEGENDS: it says where they wait' but I could not see how to open that view from the Pokemon Center. Where do the legends wait and how do I open that list?
 - **8:25 Route111**: Route 111 Desert Ruins door at (29,87) won't let me walk up into it: 'something blocks the next one' every time, from either side. I need Regirock here for the legends quest.

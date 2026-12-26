@@ -80,3 +80,7 @@
 - [8:44, 8 badges, Route111] (auto) Caught: VULLABY:39. Party: NOCTOWL:57 NOCTOWL:55 SWELLOW:54 TOGETIC:52 HAWLUCHA:55 CORVIKNIGHT:55.
 - [9:01, 8 badges, VerdanturfTown_PokemonCenter_1F] [8:50, 8 badges, TerraCave_End] Maxie beaten at Terra Cave end (Mightyena, Crobat, Weezing, Claydol, Numel, Mega Camerupt). Hawlucha fainted to Claydol Psychic (Flying Press did not hit well). Mega Camerupt Ancient Power 2x on flyers. Next: Victory Road needs 3 legends (1/3 done) and 4 leader rematches.
 - [9:19, 8 badges, TerraCave_End] (auto) Caught: LANDORUS_INCARNATE:54. Party: NOCTOWL:59 NOCTOWL:58 SWELLOW:57 CORVIKNIGHT:57 HAWLUCHA:57 TOGETIC:55.
+- [10:55, 8 badges, MarineCave_End] [11:00ish, 8 badges, Route125/MarineCave] Storm Articuno (legend 3 of 6) fainted to one Steel Wing before I could ball it (should have thrown a ball first next time). Legends done (3 faced). Now: 4 gym leader rematches (0/4). Plan: Juan (Sootopolis), Tate&Liza (Mossdeep), Winona (Fortree), Norman (Petalburg) or nearest.
+- [10:58, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: SWELLOW:60 NOCTOWL:61 HAWLUCHA:61 CORVIKNIGHT:61 NOCTOWL:63 LANDORUS_INCARNATE:56. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [11:02, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [11:04, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: SWELLOW:60 NOCTOWL:61 HAWLUCHA:61 CORVIKNIGHT:62 NOCTOWL:64 LANDORUS_INCARNATE:56. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.

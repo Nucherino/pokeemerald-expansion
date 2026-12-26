@@ -15,12 +15,19 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 2 | 1.7 | -1.3 | 11.7 |
 | TATE_AND_LIZA | 2 | 1 | 1.5 | -1.0 | 5.5 |
 | JUAN | 2 | 2 | 1.0 | 1.0 | 16.0 |
+| TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 5.0 | 14.0 |
+| JUAN rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
+| WINONA rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
+| FLANNERY rematch | 2 | 2 | 1.0 | 6.0 | 0.0 |
 | ROXANNE rematch | 1 | 1 | 1.0 | 2.0 | 4.0 |
 | BRAWLY rematch | 1 | 1 | 1.0 | 3.0 | 0.0 |
 | WATTSON rematch | 1 | 0 | 3.0 | 4.0 | 3.0 |
-| FLANNERY rematch | 1 | 1 | 1.0 | 5.0 | 0.0 |
 | NORMAN rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
-| SIDNEY | 1 | 1 | 1.0 | 0.0 | 8.0 |
+| SIDNEY | 1 | 1 | 3.0 | 2.0 | 8.0 |
+| PHOEBE | 1 | 0 | 2.0 | 1.0 | 0.0 |
+| GLACIA | 1 | 1 | 1.0 | 6.0 | 0.0 |
+| DRAKE | 1 | 1 | 1.0 | 0.0 | 0.0 |
+| WALLACE | 1 | 1 | 1.0 | 1.0 | 0.0 |
 
 ## flying-average-0-r2x54
 
@@ -48,6 +55,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+1 above; before: 20 wild, 30 trainers, 106 min)
   - CORVIKNIGHT:54 NOCTOWL:53 SWELLOW:53 TOGETIC:50 NOCTOWL:55 HAWLUCHA:53
   - against CRAWDAUNT:53 LUDICOLO:53 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
+- **TATE_AND_LIZA rematch, try 1: won** (+5 above; before: 14 wild, 47 trainers, 155 min)
+  - SWELLOW:60 NOCTOWL:61 HAWLUCHA:61 CORVIKNIGHT:61 NOCTOWL:63 LANDORUS_INCARNATE:56
+  - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **JUAN rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 3 min)
+  - SWELLOW:61 NOCTOWL:61 HAWLUCHA:61 CORVIKNIGHT:62 NOCTOWL:64 LANDORUS_INCARNATE:56
+  - against CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **WINONA rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 2 min)
+  - SWELLOW:61 NOCTOWL:62 HAWLUCHA:62 CORVIKNIGHT:63 NOCTOWL:64 LANDORUS_INCARNATE:57
+  - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **FLANNERY rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - SWELLOW:61 NOCTOWL:63 HAWLUCHA:62 CORVIKNIGHT:63 NOCTOWL:65 LANDORUS_INCARNATE:57
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
 
 ## flying-average-1-r2x54
 
@@ -129,3 +148,24 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **SIDNEY, try 1: won** (+0 above; before: 8 wild, 9 trainers, 39 min)
   - LANDORUS_INCARNATE:60 HAWLUCHA:67 STARAPTOR:66 JUMPLUFF:68 NOCTOWL:67 SKARMORY:58
   - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: lost** (+0 above; before: 0 wild, 0 trainers, 0 min)
+  - LANDORUS_INCARNATE:60 HAWLUCHA:68 STARAPTOR:67 JUMPLUFF:69 NOCTOWL:68 SKARMORY:59
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **SIDNEY, try 2: lost** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - LANDORUS_INCARNATE:61 HAWLUCHA:69 STARAPTOR:67 JUMPLUFF:69 NOCTOWL:68 SKARMORY:59
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **SIDNEY, try 3: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - LANDORUS_INCARNATE:61 HAWLUCHA:69 STARAPTOR:68 JUMPLUFF:70 NOCTOWL:68 SKARMORY:60
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - NOCTOWL:69 HAWLUCHA:70 STARAPTOR:68 JUMPLUFF:70 LANDORUS_INCARNATE:61 SKARMORY:60
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - HAWLUCHA:70 NOCTOWL:69 STARAPTOR:69 JUMPLUFF:71 LANDORUS_INCARNATE:61 SKARMORY:61
+  - against BEARTIC:58 DELIBIRD:58 CLOYSTER:61 WALREIN:62 LAPRAS:62 GLALIE:65
+- **DRAKE, try 1: won** (+0 above; before: 0 wild, 0 trainers, 0 min)
+  - HAWLUCHA:71 NOCTOWL:70 STARAPTOR:70 JUMPLUFF:71 LANDORUS_INCARNATE:62 SKARMORY:61
+  - against DRAMPA:64 APPLETUN:64 DRAGONAIR:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71
+- **WALLACE, try 1: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - HAWLUCHA:71 NOCTOWL:70 STARAPTOR:70 JUMPLUFF:72 LANDORUS_INCARNATE:62 SKARMORY:62
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71
