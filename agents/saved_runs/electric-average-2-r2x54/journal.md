@@ -78,3 +78,7 @@
 - [7:00, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [7:09, 7 badges, SeafloorCavern_Room1] (auto) Caught: RAICHU_ALOLA:49. Party: KILOWATTREL:50 AMPHAROS:54 MANECTRIC:48 EMOLGA:50 BOLTUND:52 GALVANTULA:51.
 - [7:14, 7 badges, Route128] [6:55, 7 badges] Seafloor Cavern: beat Archie (auto). Caught Togedemaru (in PC), Raichu-Alola (PC). Emolga learned Discharge, Manectric now Wild Charge (replaced Bite). Healed at Mossdeep PC. Steven's house has no gift (only talk). Next: Route 126 dive -> Sootopolis, Steven; Wallace at Cave of Origin; Rotom guardian on Route 110 (go to "guardian").
+- [7:28, 7 badges, MauvilleCity_PokemonCenter_1F] Took over the run at NewMauville_Entrance, 7 badges, play time 7:28. Sky Pillar trials: 1 of 3 done. Next trial is Eelektross in NewMauville_Inside. Party: Kilowattrel 51, Ampharos 54, Manectric 49, Emolga 51, Boltund 53, Galvantula 52.
+- [7:33, 7 badges, NewMauville_Entrance] (auto) Caught: ORICORIO_POM_POM:49. Party: KILOWATTREL:51 AMPHAROS:55 MANECTRIC:49 EMOLGA:51 BOLTUND:53 GALVANTULA:52.
+- [7:39, 7 badges, NewMauville_Entrance] (auto) Caught: EELEKTRIK:49. Party: KILOWATTREL:52 AMPHAROS:55 MANECTRIC:49 EMOLGA:52 BOLTUND:53 GALVANTULA:53.
+- [7:51, 7 badges, Route110] (auto) Caught: TADBULB:49. Party: KILOWATTREL:52 AMPHAROS:55 MANECTRIC:49 EMOLGA:52 BOLTUND:53 GALVANTULA:53.

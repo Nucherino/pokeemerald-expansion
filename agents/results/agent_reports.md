@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 07:07
+# Agent reports, Dec 26 07:22
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -72,21 +72,24 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:07 FortreeCity_PokemonCenter_1F**: Party screen at 6 Badges: it reads well. Fainted Pokémon get a red FNT tag and 0/HP, and the selected card is outlined, so no change is needed. One small wish: the HP bars are thin and hard to compare at a glance, so a bolder bar or a number next to the level would help.
 - **6:33 MossdeepCity_Gym**: Quest log (START > SELECT, the QUESTS page): the header says "Open 7 / Done 0" and every entry, even ones already finished, carries a NEW tag, so it is hard to tell what is new or what is done. The list only shows five rows and needs DOWN to scroll to the rest, with no visible count of which entry you are on. Change: show a Done section or a check mark on completed quests, clear NEW once read, and show the entry number like "3/7" so the list reads at a glance.
 
-## Lost, and asked for help (10)
+## Lost, and asked for help (13)
 
 ### electric-average-0-r2x54 (7 badges, playing)
 - **1:33 RusturfTunnel**: Rusturf Tunnel east end is blocked by two breakable rocks at (24,4)-(24,5) with no way around, and the story says chase Team Aqua east along Route 116 to Verdanturf. Is there another way past, or is Rock Smash (Badge 3) required here?
 - **5:34 Route119**: Fortree Gym is blocked by something unseen; the quest says STEVEN on Route 120 can help. What do I need to do?
 - **6:07 FortreeCity_PokemonCenter_1F**: Lost to Winona at Fortree Gym with a team of electric/bug types at levels 36-40 against her Gligar, Hawlucha, Swablu, Tropius, Pelipper, Swellow at levels 41-45. What should I train or bring?
 - **6:49 JaggedPass**: Mt Chimney cable car and Jagged Pass are done, but I can't find the Team Magma hideout entrance now that I have the Magma Emblem; where do I walk?
+- **8:34 SeafloorCavern_Room6**: In Seafloor Cavern (Mossdeep, after Dive), where is the Team Aqua boss (Archie) and how do I reach the deeper rooms? The quest log still says to dive to Seafloor Cavern.
 
 ### electric-average-1-r2x54 (7 badges, playing)
 - **1:38 DewfordTown_PokemonCenter_1F**: Electric-type wild Pokémon to catch in Hoenn before Wattson (Mauville), e.g. Electrike/Voltorb/Magnemite locations; rival May's Ground team beats Electric team.
 - **6:39 SlateportCity**: Quest says CAPT. STERN needs me at the HARBOR in Slateport City, but he is not in the Shipyard 1F or 2F; where is the harbor and Stern?
+- **8:09 SootopolisCity_PokemonCenter_1F**: In Sootopolis after the Seafloor Cavern, the quest says find Wallace in the Cave of Origin, but there is no path to the Cave of Origin or Wallace; I don't know where the story goes next.
 
 ### electric-average-2-r2x54 (7 badges, playing)
 - **1:16 Route116**: Team Aqua stole Devon's goods and I can't find the thief; Route 116 east and Verdanturf are blocked for me. Where do I go next?
 - **4:46 FortreeCity_PokemonCenter_1F**: Winona's Fortree Gym team (Gligar L43 Ground/Flying immune to Electric, Hawlucha, Swablu, Tropius, Pelipper, Swellow). What is the best way to get past her with an all-Electric team: which Pokémon to train or catch, and which moves to teach?
 - **6:54 MossdeepCity_StevensHouse**: Steven said to visit his home on Mossdeep island for a gift, but inside Steven's house in Mossdeep he only talks about the underwater cavern. Where is the gift, and where does the story go next after Team Magma and Team Aqua?
 - **7:23 Route128**: Quest says dive on Route 126 into Sootopolis and find Wallace in the Cave of Origin; I can't find the Cave of Origin or Wallace from Sootopolis or Route 128 - where is the way?
+- **7:49 NewMauville_Entrance**: New Mauville entrance door is locked ("The door is locked") and the Eelektross trial is inside NewMauville_Inside; unclear how to open it.
 

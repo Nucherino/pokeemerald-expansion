@@ -2,3 +2,4 @@
 - [5:34, 5 badges, Route119] Fortree Gym is blocked by something unseen; the quest says STEVEN on Route 120 can help. What do I need to do?
 - [6:07, 5 badges, FortreeCity_PokemonCenter_1F] Lost to Winona at Fortree Gym with a team of electric/bug types at levels 36-40 against her Gligar, Hawlucha, Swablu, Tropius, Pelipper, Swellow at levels 41-45. What should I train or bring?
 - [6:49, 6 badges, JaggedPass] Mt Chimney cable car and Jagged Pass are done, but I can't find the Team Magma hideout entrance now that I have the Magma Emblem; where do I walk?
+- [8:34, 7 badges, SeafloorCavern_Room6] In Seafloor Cavern (Mossdeep, after Dive), where is the Team Aqua boss (Archie) and how do I reach the deeper rooms? The quest log still says to dive to Seafloor Cavern.
