@@ -124,3 +124,4 @@
 - [11:02, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
 - [11:02, 8 badges, LavaridgeTown_PokemonCenter_1F] [11:03, Lavaridge] Flannery rematch WON: 4 vouches. Quest now: Victory Road -> Ever Grande City, League. Charizard L71, team healed. Next: go to EVER GRANDE CITY, stock revives at league shop, then challenge league. Wattson favour (Basement Key, New Mauville generator) unfinished, optional.
 - [11:17, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:30, 8 badges, EverGrandeCity_PokemonCenter_1F] [11:30, 8 badges, EverGrandeCity_PokemonCenter_1F] Passed Victory Road (healed via flight to Ever Grande). Party: Charizard L73, Talonflame L65, Scovillain L61, Darmanitan L67, Rapidash L63 (learned Flare Blitz), Entei L59. Next: buy revives at League shop, then challenge Elite Four.
