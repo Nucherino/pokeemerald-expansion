@@ -19,12 +19,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON rematch | 3 | 2 | 1.3 | 7.3 | 1.0 |
 | WINONA rematch | 1 | 0 | 2.0 | 11.0 | 0.0 |
 | ROXANNE rematch | 2 | 1 | 1.5 | 9.0 | 0.0 |
+| SIDNEY | 3 | 3 | 1.7 | 6.7 | 9.3 |
+| PHOEBE | 3 | 3 | 1.7 | 5.7 | 0.0 |
+| GLACIA | 3 | 2 | 1.7 | 4.7 | 0.0 |
+| DRAKE | 3 | 2 | 1.3 | 7.0 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 5.7 | 0.0 |
 | NORMAN rematch | 2 | 2 | 1.0 | 7.5 | 2.5 |
-| SIDNEY | 2 | 2 | 1.5 | 5.5 | 7.0 |
-| PHOEBE | 2 | 2 | 1.5 | 4.5 | 0.0 |
-| GLACIA | 2 | 1 | 1.5 | 3.5 | 0.0 |
-| DRAKE | 2 | 2 | 1.0 | 6.0 | 0.0 |
-| WALLACE | 2 | 2 | 1.0 | 4.5 | 0.0 |
 | JUAN rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
 
 ## dark-average-0-r2x54
@@ -101,6 +101,33 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE rematch, try 2: won** (+12 above; before: 0 wild, 0 trainers, 4 min)
   - MIGHTYENA:65 HOUNDOOM:61 ZOROARK:61 THIEVUL:70 LIEPARD:63 SHARPEDO:57
   - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **SIDNEY, try 1: won** (+7 above; before: 14 wild, 17 trainers, 62 min)
+  - MOLTRES_GALAR:51 HOUNDOOM:66 LIEPARD:68 THIEVUL:75 ZOROARK:67 MIGHTYENA:71
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - MOLTRES_GALAR:52 HOUNDOOM:67 LIEPARD:68 THIEVUL:76 ZOROARK:67 MIGHTYENA:72
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - MOLTRES_GALAR:53 HOUNDOOM:67 LIEPARD:69 THIEVUL:76 ZOROARK:68 MIGHTYENA:72
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: lost** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - MOLTRES_GALAR:53 HOUNDOOM:67 LIEPARD:70 THIEVUL:77 ZOROARK:69 MIGHTYENA:73
+  - against SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69
+- **SIDNEY, try 2: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - MIGHTYENA:73 HOUNDOOM:68 LIEPARD:70 THIEVUL:77 ZOROARK:69 MOLTRES_GALAR:53
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - MIGHTYENA:74 HOUNDOOM:68 LIEPARD:71 THIEVUL:77 ZOROARK:70 MOLTRES_GALAR:53
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - MIGHTYENA:75 HOUNDOOM:69 LIEPARD:72 THIEVUL:78 ZOROARK:71 MOLTRES_GALAR:54
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 2: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - MIGHTYENA:75 HOUNDOOM:69 LIEPARD:72 THIEVUL:78 ZOROARK:71 MOLTRES_GALAR:55
+  - against SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69
+- **WALLACE, try 1: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - MIGHTYENA:76 HOUNDOOM:70 LIEPARD:72 THIEVUL:79 ZOROARK:72 MOLTRES_GALAR:56
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71
 
 ## dark-average-1-r2x54
 

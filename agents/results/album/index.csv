@@ -1,0 +1,351 @@
+sheet,number,run,picture,map,played,label
+front-01.png,1,dark-average-0-r2x54,0001.png,Route101,0:00,HOUNDOUR against a wild ZIGZAGOON
+front-01.png,2,dark-average-0-r2x54,0024.png,Route101,0:04,HOUNDOUR against a wild RALTS
+front-01.png,3,dark-average-0-r2x54,0034.png,Route103,0:05,"HOUNDOUR against MAY_ROUTE_103_TREECKO, RIOLU"
+front-01.png,4,dark-average-0-r2x54,0097.png,Route103,0:07,HOUNDOUR against a wild PURRLOIN
+front-01.png,5,dark-average-0-r2x54,0103.png,Route102,0:08,"HOUNDOUR against CALVIN_1, POOCHYENA"
+front-01.png,6,dark-average-0-r2x54,0105.png,Route102,0:09,"HOUNDOUR against RICK, WURMPLE"
+front-01.png,7,dark-average-0-r2x54,0107.png,Route102,0:10,"HOUNDOUR against ALLEN, TAILLOW"
+front-01.png,8,dark-average-0-r2x54,0110.png,Route102,0:11,"HOUNDOUR against TIANA, SHROOMISH"
+front-01.png,9,dark-average-0-r2x54,0171.png,Route104,0:14,"HOUNDOUR against DARIAN, MAGIKARP"
+front-01.png,10,dark-average-0-r2x54,0173.png,Route104,0:15,HOUNDOUR against a wild NICKIT
+front-01.png,11,dark-average-0-r2x54,0204.png,PetalburgWoods,0:18,"HOUNDOUR against JAMES_1, NINCADA"
+front-01.png,12,dark-average-0-r2x54,0209.png,Route104,0:20,"HOUNDOUR against GINA_AND_MIA_1, SEEDOT"
+front-01.png,13,dark-average-0-r2x54,0214.png,RustboroCity_Gym,0:21,"HOUNDOUR against JOSH, GEODUDE"
+front-01.png,14,dark-average-0-r2x54,0229.png,Route116,0:23,"HOUNDOUR against JOEY, MACHOP"
+front-01.png,15,dark-average-0-r2x54,0234.png,Route116,0:26,"HOUNDOUR against JOHNSON, LOTAD"
+front-01.png,16,dark-average-0-r2x54,0245.png,RustboroCity_Gym,0:35,"HOUNDOUR against TOMMY, DWEBBLE"
+front-01.png,17,dark-average-0-r2x54,0270.png,RustboroCity_Gym,0:40,"HOUNDOUR against ROXANNE_1, NOSEPASS"
+front-01.png,18,dark-average-0-r2x54,0271.png,RustboroCity_Gym,0:42,"PURRLOIN against ROXANNE_1, AMAURA"
+front-01.png,19,dark-average-0-r2x54,0290.png,Route104,0:49,PURRLOIN against a wild WINGULL
+front-01.png,20,dark-average-0-r2x54,0291.png,Route104,0:49,PURRLOIN against a wild DIGLETT
+front-02.png,1,dark-average-0-r2x54,0294.png,Route104,0:51,HOUNDOUR against a wild DROWZEE
+front-02.png,2,dark-average-0-r2x54,0295.png,Route104,0:52,HOUNDOUR against a wild MAKUHITA
+front-02.png,3,dark-average-0-r2x54,0318.png,Route116,1:01,"HOUNDOUR against JANICE, MARILL"
+front-02.png,4,dark-average-0-r2x54,0418.png,Route104,1:12,HOUNDOUR against a wild ELECTRIKE
+front-02.png,5,dark-average-0-r2x54,0422.png,Route104,1:26,HOUNDOUR against a wild GROWLITHE
+front-02.png,6,dark-average-0-r2x54,0423.png,Route104,1:26,HOUNDOUR against a wild VULPIX
+front-02.png,7,dark-average-0-r2x54,0481.png,DewfordTown_Gym,1:37,"HOUNDOUR against LAURA, MIENFOO"
+front-02.png,8,dark-average-0-r2x54,0485.png,DewfordTown_Gym,1:38,"HOUNDOUR against LILITH, CRABRAWLER"
+front-02.png,9,dark-average-0-r2x54,0488.png,DewfordTown_Gym,1:39,"HOUNDOUR against JOCELYN, MEDITITE"
+front-02.png,10,dark-average-0-r2x54,0514.png,Route106,1:46,"MIGHTYENA against NED, TENTACOOL"
+front-02.png,11,dark-average-0-r2x54,0521.png,GraniteCave_B1F,1:47,MIGHTYENA against a wild ARON
+front-02.png,12,dark-average-0-r2x54,0562.png,Route109,1:53,"MIGHTYENA against LOLA_1, AZURILL"
+front-02.png,13,dark-average-0-r2x54,0602.png,SlateportCity_OceanicMuseum_2F,1:56,"MIGHTYENA against GRUNT_MUSEUM_1, CARVANHA"
+front-02.png,14,dark-average-0-r2x54,0605.png,SlateportCity_OceanicMuseum_2F,1:57,"MIGHTYENA against GRUNT_MUSEUM_2, ZUBAT"
+front-02.png,15,dark-average-0-r2x54,0662.png,Route110,1:59,"MIGHTYENA against ISABEL_1, PLUSLE"
+front-02.png,16,dark-average-0-r2x54,0663.png,Route110,1:59,"MIGHTYENA against ISABEL_1, MINUN"
+front-02.png,17,dark-average-0-r2x54,0674.png,Route110,2:03,"LIEPARD against MAY_ROUTE_110_TREECKO, LUCARIO"
+front-02.png,18,dark-average-0-r2x54,0677.png,Route110,2:05,MIGHTYENA against a wild MINCCINO
+front-02.png,19,dark-average-0-r2x54,0678.png,Route110,2:06,MIGHTYENA against a wild MURKROW
+front-02.png,20,dark-average-0-r2x54,0683.png,Route110,2:09,MIGHTYENA against a wild ODDISH
+front-03.png,1,dark-average-0-r2x54,0684.png,Route110,2:10,MIGHTYENA against a wild STUNKY
+front-03.png,2,dark-average-0-r2x54,0686.png,Route110,2:11,MIGHTYENA against a wild GULPIN
+front-03.png,3,dark-average-0-r2x54,0687.png,Route110,2:12,THIEVUL against a wild IMPIDIMP
+front-03.png,4,dark-average-0-r2x54,0700.png,Route110,2:18,"LIEPARD against EDWIN_1, LOMBRE"
+front-03.png,5,dark-average-0-r2x54,0701.png,Route110,2:18,"LIEPARD against EDWIN_1, NUZLEAF"
+front-03.png,6,dark-average-0-r2x54,0706.png,Route110,2:19,"LIEPARD against ALYSSA, MAGNEMITE"
+front-03.png,7,dark-average-0-r2x54,0708.png,Route110,2:20,"LIEPARD against EDWARD, ABRA"
+front-03.png,8,dark-average-0-r2x54,0710.png,Route110,2:20,"LIEPARD against DALE, WAILMER"
+front-03.png,9,dark-average-0-r2x54,0713.png,Route110,2:22,LIEPARD against a wild SKIDDO
+front-03.png,10,dark-average-0-r2x54,0716.png,Route110,2:23,"LIEPARD against JOSEPH, VOLTORB"
+front-03.png,11,dark-average-0-r2x54,0736.png,MauvilleCity,2:25,"HOUNDOOM against WALLY_MAUVILLE, THIEVUL"
+front-03.png,12,dark-average-0-r2x54,0737.png,MauvilleCity,2:25,"HOUNDOOM against WALLY_MAUVILLE, LIEPARD"
+front-03.png,13,dark-average-0-r2x54,0760.png,MauvilleCity_Gym,2:29,"LIEPARD against BEN, LINOONE"
+front-03.png,14,dark-average-0-r2x54,0762.png,MauvilleCity_Gym,2:30,"LIEPARD against ANGELO, ILLUMISE"
+front-03.png,15,dark-average-0-r2x54,0763.png,MauvilleCity_Gym,2:31,"HOUNDOOM against ANGELO, VOLBEAT"
+front-03.png,16,dark-average-0-r2x54,0775.png,MauvilleCity_Gym,2:34,"LIEPARD against WATTSON_1, MANECTRIC"
+front-03.png,17,dark-average-0-r2x54,0776.png,MauvilleCity_Gym,2:35,"THIEVUL against WATTSON_1, MAGNETON"
+front-03.png,18,dark-average-0-r2x54,0816.png,RusturfTunnel,2:37,LIEPARD against a wild GOOMY
+front-03.png,19,dark-average-0-r2x54,0830.png,Route111,2:41,"LIEPARD against CELINA, ROSELIA"
+front-03.png,20,dark-average-0-r2x54,0832.png,Route111,2:41,"LIEPARD against TYRON, SANDSHREW"
+front-04.png,1,dark-average-0-r2x54,0835.png,Route111,2:42,"LIEPARD against HAYDEN, NUMEL"
+front-04.png,2,dark-average-0-r2x54,0858.png,FieryPath,2:48,LIEPARD against a wild SEVIPER
+front-04.png,3,dark-average-0-r2x54,0862.png,Route112,2:51,HOUNDOOM against a wild MASCHIFF
+front-04.png,4,dark-average-0-r2x54,0867.png,Route112,2:53,"HOUNDOOM against BRYANT, SLUGMA"
+front-04.png,5,dark-average-0-r2x54,0879.png,Route113,2:56,"HOUNDOOM against LUNG, KOFFING"
+front-04.png,6,dark-average-0-r2x54,0880.png,Route113,2:56,"HOUNDOOM against LUNG, NINJASK"
+front-04.png,7,dark-average-0-r2x54,0882.png,Route113,2:57,"HOUNDOOM against LAWRENCE, BALTOY"
+front-04.png,8,dark-average-0-r2x54,0884.png,Route113,2:58,"HOUNDOOM against JAYLEN, TRAPINCH"
+front-04.png,9,dark-average-0-r2x54,0890.png,Route113,2:59,"HOUNDOOM against TORI_AND_TIA, SPINDA"
+front-04.png,10,dark-average-0-r2x54,0896.png,Route113,3:01,"LIEPARD against COBY, SKARMORY"
+front-04.png,11,dark-average-0-r2x54,0897.png,Route113,3:02,"LIEPARD against COBY, SWELLOW"
+front-04.png,12,dark-average-0-r2x54,0910.png,Route114,3:06,"LIEPARD against NOLAN, BARBOACH"
+front-04.png,13,dark-average-0-r2x54,0913.png,Route114,3:07,"LIEPARD against CLAUDE, GOLDEEN"
+front-04.png,14,dark-average-0-r2x54,0918.png,Route114,3:10,LIEPARD against a wild BOMBIRDIER
+front-04.png,15,dark-average-0-r2x54,0973.png,MtChimney,3:18,"LIEPARD against TABITHA_MT_CHIMNEY, MIGHTYENA"
+front-04.png,16,dark-average-0-r2x54,0974.png,MtChimney,3:20,"HOUNDOOM against TABITHA_MT_CHIMNEY, GOLBAT"
+front-04.png,17,dark-average-0-r2x54,1001.png,MtChimney,3:25,"HOUNDOOM against MAXIE_MT_CHIMNEY, CAMERUPT"
+front-04.png,18,dark-average-0-r2x54,1027.png,LavaridgeTown_Gym_B1F,3:30,"LIEPARD against JACE, PONYTA"
+front-04.png,19,dark-average-0-r2x54,1029.png,LavaridgeTown_Gym_1F,3:32,"LIEPARD against GERALD, KECLEON"
+front-04.png,20,dark-average-0-r2x54,1042.png,LavaridgeTown_Gym_1F,3:36,"THIEVUL against FLANNERY_1, TORKOAL"
+front-05.png,1,dark-average-0-r2x54,1097.png,PetalburgCity_Gym,3:51,"HOUNDOOM against MARY, DELCATTY"
+front-05.png,2,dark-average-0-r2x54,1109.png,PetalburgCity_Gym,3:55,"THIEVUL against ALEXIA, WIGGLYTUFF"
+front-05.png,3,dark-average-0-r2x54,1115.png,PetalburgCity_Gym,4:00,"THIEVUL against GEORGE, MILTANK"
+front-05.png,4,dark-average-0-r2x54,1120.png,PetalburgCity_Gym,4:07,"LIEPARD against JODY, ZANGOOSE"
+front-05.png,5,dark-average-0-r2x54,1133.png,PetalburgCity_Gym,4:11,"THIEVUL against NORMAN_1, SLAKING"
+front-05.png,6,dark-average-0-r2x54,1134.png,PetalburgCity_Gym,4:14,"MIGHTYENA against NORMAN_1, VIGOROTH"
+front-05.png,7,dark-average-0-r2x54,1184.png,Route118,4:19,"HOUNDOOM against DALTON_1, WHISMUR"
+front-05.png,8,dark-average-0-r2x54,1204.png,Route119,4:24,LIEPARD against a wild TROPIUS
+front-05.png,9,dark-average-0-r2x54,1207.png,Route119,4:25,"MURKROW against DONALD, BEAUTIFLY"
+front-05.png,10,dark-average-0-r2x54,1208.png,Route119,4:26,"MURKROW against DONALD, SILCOON"
+front-05.png,11,dark-average-0-r2x54,1211.png,Route119,4:27,"MURKROW against CATHERINE_1, GLOOM"
+front-05.png,12,dark-average-0-r2x54,1217.png,Route119,4:28,"MURKROW against JACKSON_1, BRELOOM"
+front-05.png,13,dark-average-0-r2x54,1222.png,Route119,4:29,MURKROW against a wild ELEKID
+front-05.png,14,dark-average-0-r2x54,1246.png,Route119_WeatherInstitute_2F,4:37,"HOUNDOOM against SHELLY_WEATHER_INSTITUTE, GRIMER"
+front-05.png,15,dark-average-0-r2x54,1247.png,Route119_WeatherInstitute_2F,4:37,"HOUNDOOM against SHELLY_WEATHER_INSTITUTE, SHARPEDO"
+front-05.png,16,dark-average-0-r2x54,1268.png,Route119,4:42,"MIGHTYENA against MAY_ROUTE_119_TREECKO, GRAPPLOCT"
+front-05.png,17,dark-average-0-r2x54,1272.png,Route119,4:44,"HOUNDOOM against TAYLOR, DUSTOX"
+front-05.png,18,dark-average-0-r2x54,1273.png,Route119,4:45,"HOUNDOOM against TAYLOR, CASCOON"
+front-05.png,19,dark-average-0-r2x54,1275.png,Route119,4:47,HOUNDOOM against a wild GLIGAR
+front-05.png,20,dark-average-0-r2x54,1276.png,Route119,4:49,MURKROW against a wild ZOROARK
+front-06.png,1,dark-average-0-r2x54,1279.png,Route119,4:51,"MURKROW against BRENT, SURSKIT"
+front-06.png,2,dark-average-0-r2x54,1280.png,Route119,4:53,"THIEVUL against MAY_ROUTE_119_TREECKO, HARIYAMA"
+front-06.png,3,dark-average-0-r2x54,1292.png,Route118,4:58,ZOROARK against a wild RATTATA_ALOLA
+front-06.png,4,dark-average-0-r2x54,1318.png,Route120,5:06,"ZOROARK against ROBERT_1, SWABLU"
+front-06.png,5,dark-average-0-r2x54,1350.png,FortreeCity_Gym,5:11,"MURKROW against JARED, DODRIO"
+front-06.png,6,dark-average-0-r2x54,1355.png,FortreeCity_Gym,5:17,"MURKROW against FLINT, XATU"
+front-06.png,7,dark-average-0-r2x54,1375.png,Route120,5:27,HOUNDOOM against a wild SCRAGGY
+front-06.png,8,dark-average-0-r2x54,1377.png,Route120,5:29,MIGHTYENA against a wild DEINO
+front-06.png,9,dark-average-0-r2x54,1380.png,Route120,5:30,"MIGHTYENA against COLIN, NATU"
+front-06.png,10,dark-average-0-r2x54,1384.png,Route120,5:31,"MIGHTYENA against ANGELICA, CASTFORM_RAINY"
+front-06.png,11,dark-average-0-r2x54,1385.png,Route120,5:32,"MIGHTYENA against ANGELICA, CASTFORM_NORMAL"
+front-06.png,12,dark-average-0-r2x54,1388.png,Route120,5:33,"MIGHTYENA against JENNIFER, SABLEYE"
+front-06.png,13,dark-average-0-r2x54,1398.png,Route120,5:38,"MIGHTYENA against CHIP, SANDSLASH"
+front-06.png,14,dark-average-0-r2x54,1409.png,FortreeCity_Gym,5:45,"HOUNDOOM against WINONA_1, PELIPPER"
+front-06.png,15,dark-average-0-r2x54,1411.png,Route119,5:49,MIGHTYENA against a wild ABSOL
+front-06.png,16,dark-average-0-r2x54,1412.png,Route119,5:52,ZOROARK against a wild QWILFISH_HISUI
+front-06.png,17,dark-average-0-r2x54,1447.png,Route119,6:00,ZOROARK against a wild SNEASEL
+front-06.png,18,dark-average-0-r2x54,1448.png,Route119,6:03,MIGHTYENA against a wild GRIMER_ALOLA
+front-06.png,19,dark-average-0-r2x54,1470.png,Route121,6:11,"MIGHTYENA against TAMMY, DUSKULL"
+front-06.png,20,dark-average-0-r2x54,1471.png,Route121,6:11,"MIGHTYENA against TAMMY, SHUPPET"
+front-07.png,1,dark-average-0-r2x54,1482.png,Route121,6:18,"HOUNDOOM against MARCEL, SHIFTRY"
+front-07.png,2,dark-average-0-r2x54,1484.png,Route121,6:19,"ZOROARK against VANESSA, PIKACHU"
+front-07.png,3,dark-average-0-r2x54,1487.png,Route121,6:19,"ZOROARK against CRISTIN_1, LOUDRED"
+front-07.png,4,dark-average-0-r2x54,1506.png,MtPyre_Exterior,6:26,MIGHTYENA against a wild CACTURNE
+front-07.png,5,dark-average-0-r2x54,1575.png,MagmaHideout_1F,6:48,MIGHTYENA against a wild AERODACTYL
+front-07.png,6,dark-average-0-r2x54,1576.png,MagmaHideout_2F_1R,6:48,MIGHTYENA against a wild SPIRITOMB
+front-07.png,7,dark-average-0-r2x54,1577.png,MagmaHideout_2F_1R,6:52,MIGHTYENA against a wild RHYHORN
+front-07.png,8,dark-average-0-r2x54,1596.png,MagmaHideout_4F,6:58,"MURKROW against TABITHA_MAGMA_HIDEOUT, WEEZING"
+front-07.png,9,dark-average-0-r2x54,1616.png,MagmaHideout_4F,7:24,"HOUNDOOM against MAXIE_MAGMA_HIDEOUT, CROBAT"
+front-07.png,10,dark-average-0-r2x54,1689.png,AquaHideout_B2F,7:33,"HOUNDOOM against MATT, MUK"
+front-07.png,11,dark-average-0-r2x54,1700.png,Route124,7:35,"ZOROARK against DECLAN, GYARADOS"
+front-07.png,12,dark-average-0-r2x54,1707.png,Route124,7:37,"ZOROARK against LILA_AND_ROY_1, CHINCHOU"
+front-07.png,13,dark-average-0-r2x54,1724.png,MossdeepCity_Gym,7:40,"MURKROW against PRESTON, GALLADE"
+front-07.png,14,dark-average-0-r2x54,1730.png,MossdeepCity_Gym,7:42,"MURKROW against BLAKE, GIRAFARIG"
+front-07.png,15,dark-average-0-r2x54,1733.png,MossdeepCity_Gym,7:42,"MURKROW against KATHLEEN, HYPNO"
+front-07.png,16,dark-average-0-r2x54,1735.png,MossdeepCity_Gym,7:44,"MURKROW against CLIFFORD, BRONZONG"
+front-07.png,17,dark-average-0-r2x54,1737.png,MossdeepCity_Gym,7:44,"MURKROW against MACEY, SIGILYPH"
+front-07.png,18,dark-average-0-r2x54,1741.png,MossdeepCity_Gym,7:45,"MURKROW against VIRGIL, GARDEVOIR"
+front-07.png,19,dark-average-0-r2x54,1745.png,MossdeepCity_Gym,7:49,"MURKROW against HANNAH, ESPEON"
+front-07.png,20,dark-average-0-r2x54,1756.png,MossdeepCity_Gym,7:54,"MURKROW against TATE_AND_LIZA_1, CLAYDOL"
+front-08.png,1,dark-average-0-r2x54,1790.png,MossdeepCity_SpaceCenter_2F,8:05,"THIEVUL against MAXIE_MOSSDEEP, CAMERUPT_MEGA"
+front-08.png,2,dark-average-0-r2x54,1819.png,Route127,8:10,"MURKROW against HENRY, TENTACRUEL"
+front-08.png,3,dark-average-0-r2x54,1829.png,Route127,8:12,"MURKROW against KOJI_1, MACHOKE"
+front-08.png,4,dark-average-0-r2x54,1833.png,Route127,8:13,"MURKROW against DONNY, STARYU"
+front-08.png,5,dark-average-0-r2x54,1838.png,Route128,8:14,"MURKROW against ALEXA, AZUMARILL"
+front-08.png,6,dark-average-0-r2x54,1847.png,Route128,8:18,"MIGHTYENA against CARLEE, SEAKING"
+front-08.png,7,dark-average-0-r2x54,1885.png,SeafloorCavern_Room3,8:26,"MIGHTYENA against SHELLY_SEAFLOOR_CAVERN, WHISCASH"
+front-08.png,8,dark-average-0-r2x54,1909.png,SeafloorCavern_Room9,8:36,"THIEVUL against ARCHIE, SHARPEDO_MEGA"
+front-08.png,9,dark-average-0-r2x54,1971.png,Route126,8:39,"MURKROW against NIKKI, SPHEAL"
+front-08.png,10,dark-average-0-r2x54,1978.png,Route126,8:42,"MIGHTYENA against SIENNA, LUVDISC"
+front-08.png,11,dark-average-0-r2x54,2003.png,RusturfTunnel,8:47,ZOROARK against a wild DRAPION
+front-08.png,12,dark-average-0-r2x54,2085.png,CaveOfOrigin_1F,8:56,ZOROARK against a wild SAMUROTT_HISUI
+front-08.png,13,dark-average-0-r2x54,2086.png,CaveOfOrigin_1F,8:57,SHARPEDO against a wild MABOSSTIFF
+front-08.png,14,dark-average-0-r2x54,2090.png,SeafloorCavern_Entrance,8:59,SHARPEDO against a wild GRENINJA
+front-08.png,15,dark-average-0-r2x54,2182.png,SootopolisCity_Gym_1F,9:15,"MIGHTYENA against JUAN_1, CRAWDAUNT"
+front-08.png,16,dark-average-0-r2x54,2183.png,SootopolisCity_Gym_1F,9:16,"LIEPARD against JUAN_1, GOREBYSS"
+front-08.png,17,dark-average-0-r2x54,2184.png,SootopolisCity_Gym_1F,9:18,"THIEVUL against JUAN_1, KINGDRA"
+front-08.png,18,dark-average-0-r2x54,2185.png,SootopolisCity_Gym_1F,9:19,"HOUNDOOM against JUAN_1, LUDICOLO"
+front-08.png,19,dark-average-0-r2x54,2204.png,SootopolisCity_Gym_1F,9:26,"THIEVUL against JUAN_1, WALREIN"
+front-08.png,20,dark-average-0-r2x54,2222.png,Route129,9:41,SHARPEDO against a wild WAILORD
+front-09.png,1,dark-average-0-r2x54,2275.png,CaveOfOrigin_1F,10:00,"MIGHTYENA against GRUNT_SPOT_12, HUNTAIL"
+front-09.png,2,dark-average-0-r2x54,2278.png,CaveOfOrigin_B1F,10:04,ZOROARK against a wild MOLTRES_GALAR
+front-09.png,3,dark-average-0-r2x54,2280.png,Route119,10:05,ZOROARK against a wild COMFEY
+front-09.png,4,dark-average-0-r2x54,2282.png,Route119,10:09,SHARPEDO against a wild MORPEKO_FULL_BELLY
+front-09.png,5,dark-average-0-r2x54,2314.png,MarineCave_End,10:25,LIEPARD against a wild CHIEN_PAO
+front-09.png,6,dark-average-0-r2x54,2328.png,TerraCave_Entrance,10:30,"LIEPARD against GRUNT_SPOT_1, RHYDON"
+front-09.png,7,dark-average-0-r2x54,2329.png,TerraCave_Entrance,10:32,"THIEVUL against GRUNT_SPOT_1, HOUNDOOM"
+front-09.png,8,dark-average-0-r2x54,2332.png,TerraCave_Entrance,10:34,"MIGHTYENA against GRUNT_SPOT_2, MAGMORTAR"
+front-09.png,9,dark-average-0-r2x54,2333.png,TerraCave_Entrance,10:35,"MIGHTYENA against GRUNT_SPOT_2, MAGCARGO"
+front-09.png,10,dark-average-0-r2x54,2352.png,TerraCave_End,10:49,SHARPEDO against a wild TING_LU
+front-09.png,11,dark-average-0-r2x54,2365.png,LavaridgeTown_Gym_1F,10:54,"SHARPEDO against FLANNERY_5, RAPIDASH"
+front-09.png,12,dark-average-0-r2x54,2366.png,LavaridgeTown_Gym_1F,10:56,"THIEVUL against FLANNERY_5, ARCANINE"
+front-09.png,13,dark-average-0-r2x54,2367.png,LavaridgeTown_Gym_1F,10:56,"THIEVUL against FLANNERY_5, TURTONATOR"
+front-09.png,14,dark-average-0-r2x54,2388.png,MauvilleCity_Gym,11:05,"SHARPEDO against WATTSON_5, ELECTRODE"
+front-09.png,15,dark-average-0-r2x54,2389.png,MauvilleCity_Gym,11:06,"THIEVUL against WATTSON_5, ELECTIVIRE"
+front-09.png,16,dark-average-0-r2x54,2390.png,MauvilleCity_Gym,11:07,"SHARPEDO against WATTSON_5, AMPHAROS"
+front-09.png,17,dark-average-0-r2x54,2391.png,MauvilleCity_Gym,11:07,"MIGHTYENA against WATTSON_5, MAGNEZONE"
+front-09.png,18,dark-average-0-r2x54,2392.png,MauvilleCity_Gym,11:08,"HOUNDOOM against WATTSON_5, RAICHU"
+front-09.png,19,dark-average-0-r2x54,2417.png,FortreeCity_Gym,11:22,"LIEPARD against WINONA_5, ALTARIA"
+front-09.png,20,dark-average-0-r2x54,2441.png,RustboroCity_Gym,11:26,"MIGHTYENA against ROXANNE_5, GOLEM"
+front-10.png,1,dark-average-0-r2x54,2442.png,RustboroCity_Gym,11:27,"MIGHTYENA against ROXANNE_5, AURORUS"
+front-10.png,2,dark-average-0-r2x54,2443.png,RustboroCity_Gym,11:28,"SHARPEDO against ROXANNE_5, KABUTOPS"
+front-10.png,3,dark-average-0-r2x54,2444.png,RustboroCity_Gym,11:29,"ZOROARK against ROXANNE_5, OMASTAR"
+front-10.png,4,dark-average-0-r2x54,2445.png,RustboroCity_Gym,11:30,"LIEPARD against ROXANNE_5, PROBOPASS"
+front-10.png,5,dark-average-0-r2x54,2456.png,VictoryRoad_1F,11:38,MIGHTYENA against a wild FERALIGATR
+front-10.png,6,dark-average-0-r2x54,2457.png,VictoryRoad_1F,11:39,MIGHTYENA against a wild INCINEROAR
+front-10.png,7,dark-average-0-r2x54,2468.png,VictoryRoad_1F,11:41,"LIEPARD against WALLY_VR_1, GRIMMSNARL"
+front-10.png,8,dark-average-0-r2x54,2469.png,VictoryRoad_1F,11:41,"HOUNDOOM against WALLY_VR_1, PANGORO"
+front-10.png,9,dark-average-0-r2x54,2470.png,VictoryRoad_1F,11:42,"HOUNDOOM against WALLY_VR_1, MEOWSCARADA"
+front-10.png,10,dark-average-0-r2x54,2471.png,VictoryRoad_1F,11:45,SHARPEDO against a wild SANDYGAST
+front-10.png,11,dark-average-0-r2x54,2474.png,VictoryRoad_1F,11:49,SHARPEDO against a wild LAIRON
+front-10.png,12,dark-average-0-r2x54,2479.png,VictoryRoad_B1F,11:52,"MIGHTYENA against SAMUEL, MAWILE"
+front-10.png,13,dark-average-0-r2x54,2480.png,VictoryRoad_B1F,11:53,"HOUNDOOM against SAMUEL, KADABRA"
+front-10.png,14,dark-average-0-r2x54,2484.png,VictoryRoad_B2F,11:55,"THIEVUL against JULIE, NINETALES"
+front-10.png,15,dark-average-0-r2x54,2489.png,VictoryRoad_B2F,12:00,"ZOROARK against FELIX, MEDICHAM"
+front-10.png,16,dark-average-0-r2x54,2492.png,VictoryRoad_B2F,12:02,"ZOROARK against DIANNE, LANTURN"
+front-10.png,17,dark-average-0-r2x54,2494.png,VictoryRoad_B2F,12:03,"SHARPEDO against OWEN, GRAVELER"
+front-10.png,18,dark-average-0-r2x54,2501.png,VictoryRoad_B1F,12:08,"MIGHTYENA against MITCHELL, LUNATONE"
+front-10.png,19,dark-average-0-r2x54,2502.png,VictoryRoad_B1F,12:08,"MIGHTYENA against MITCHELL, SOLROCK"
+front-10.png,20,dark-average-0-r2x54,2515.png,EverGrandeCity,12:12,"MIGHTYENA against MAY_EVER_GRANDE, SAWK"
+front-11.png,1,dark-average-0-r2x54,2516.png,EverGrandeCity,12:13,"LIEPARD against MAY_EVER_GRANDE, MACHAMP"
+front-11.png,2,dark-average-0-r2x54,2517.png,EverGrandeCity,12:15,"ZOROARK against MAY_EVER_GRANDE, MIENSHAO"
+front-11.png,3,dark-average-0-r2x54,2518.png,EverGrandeCity,12:16,"HOUNDOOM against MAY_EVER_GRANDE, LUCARIO_MEGA"
+front-11.png,4,dark-average-0-r2x54,2536.png,VictoryRoad_B1F,12:21,MOLTRES_GALAR against a wild SCRAFTY
+front-11.png,5,dark-average-0-r2x54,2550.png,VictoryRoad_1F,12:30,MOLTRES_GALAR against a wild MEOWTH_ALOLA
+front-11.png,6,dark-average-0-r2x54,2582.png,EverGrandeCity_SidneysRoom,12:41,"MIGHTYENA against SIDNEY, ABSOL_MEGA"
+front-11.png,7,dark-average-0-r2x54,2597.png,EverGrandeCity_PhoebesRoom,12:42,"MOLTRES_GALAR against PHOEBE, DUSCLOPS"
+front-11.png,8,dark-average-0-r2x54,2598.png,EverGrandeCity_PhoebesRoom,12:43,"MOLTRES_GALAR against PHOEBE, MISMAGIUS"
+front-11.png,9,dark-average-0-r2x54,2599.png,EverGrandeCity_PhoebesRoom,12:44,"HOUNDOOM against PHOEBE, DUSKNOIR"
+front-11.png,10,dark-average-0-r2x54,2600.png,EverGrandeCity_PhoebesRoom,12:44,"ZOROARK against PHOEBE, DRIFBLIM"
+front-11.png,11,dark-average-0-r2x54,2601.png,EverGrandeCity_PhoebesRoom,12:45,"ZOROARK against PHOEBE, BANETTE"
+front-11.png,12,dark-average-0-r2x54,2615.png,EverGrandeCity_GlaciasRoom,12:46,"MOLTRES_GALAR against GLACIA, DEWGONG"
+front-11.png,13,dark-average-0-r2x54,2616.png,EverGrandeCity_GlaciasRoom,12:47,"ZOROARK against GLACIA, CLOYSTER"
+front-11.png,14,dark-average-0-r2x54,2617.png,EverGrandeCity_GlaciasRoom,12:48,"THIEVUL against GLACIA, LAPRAS"
+front-11.png,15,dark-average-0-r2x54,2618.png,EverGrandeCity_GlaciasRoom,12:49,"LIEPARD against GLACIA, FROSLASS"
+front-11.png,16,dark-average-0-r2x54,2619.png,EverGrandeCity_GlaciasRoom,12:49,"LIEPARD against GLACIA, GLALIE"
+front-11.png,17,dark-average-0-r2x54,2620.png,EverGrandeCity_GlaciasRoom,12:49,"LIEPARD against GLACIA, GLALIE_MEGA"
+front-11.png,18,dark-average-0-r2x54,2634.png,EverGrandeCity_DrakesRoom,12:50,"MOLTRES_GALAR against DRAKE, SHELGON"
+front-11.png,19,dark-average-0-r2x54,2635.png,EverGrandeCity_DrakesRoom,12:52,"THIEVUL against DRAKE, FLYGON"
+front-11.png,20,dark-average-0-r2x54,2636.png,EverGrandeCity_DrakesRoom,12:52,"THIEVUL against DRAKE, DRAGONITE"
+front-12.png,1,dark-average-0-r2x54,2637.png,EverGrandeCity_DrakesRoom,12:53,"LIEPARD against DRAKE, DRUDDIGON"
+front-12.png,2,dark-average-0-r2x54,2638.png,EverGrandeCity_DrakesRoom,12:53,"LIEPARD against DRAKE, SALAMENCE"
+front-12.png,3,dark-average-0-r2x54,2639.png,EverGrandeCity_DrakesRoom,12:54,"ZOROARK against DRAKE, SALAMENCE_MEGA"
+front-12.png,4,dark-average-0-r2x54,2662.png,EverGrandeCity_ChampionsRoom,13:12,"ZOROARK against WALLACE, MILOTIC"
+front-12.png,5,dark-average-0-r2x54,2663.png,EverGrandeCity_ChampionsRoom,13:15,"LIEPARD against WALLACE, GYARADOS_MEGA"
+front-12.png,6,dark-average-1-r2x54,0283.png,PetalburgWoods,0:33,ZORUA against a wild NIDORAN_F
+front-12.png,7,dark-average-1-r2x54,0478.png,GraniteCave_1F,1:17,THIEVUL against a wild GOTHITA
+front-12.png,8,dark-average-1-r2x54,0480.png,GraniteCave_1F,1:19,THIEVUL against a wild ZIGZAGOON_GALAR
+front-12.png,9,dark-average-1-r2x54,0485.png,GraniteCave_1F,1:29,MIGHTYENA against a wild CUBONE
+front-12.png,10,dark-average-1-r2x54,1178.png,Route108,4:09,"THIEVUL against TARA, HORSEA"
+front-12.png,11,dark-average-1-r2x54,1205.png,Route119,4:34,"THIEVUL against CHRIS, FEEBAS"
+front-12.png,12,dark-average-1-r2x54,1419.png,Route120,5:38,SCRAGGY against a wild PONYTA_GALAR
+front-12.png,13,dark-average-1-r2x54,1421.png,Route120,5:41,ZOROARK against a wild ELGYEM
+front-12.png,14,dark-average-1-r2x54,1422.png,Route120,5:43,ZOROARK against a wild ARIADOS
+front-12.png,15,dark-average-1-r2x54,1543.png,MagmaHideout_1F,6:12,LIEPARD against a wild CARBINK
+front-12.png,16,dark-average-1-r2x54,1729.png,MossdeepCity_Gym,7:17,"ZOROARK against NICHOLAS, SLOWKING"
+front-12.png,17,dark-average-1-r2x54,1758.png,MossdeepCity_Gym,7:32,"LIEPARD against TATE_AND_LIZA_1, GRUMPIG"
+front-12.png,18,dark-average-1-r2x54,1888.png,SeafloorCavern_Room8,7:59,LIEPARD against a wild CLOBBOPUS
+front-12.png,19,dark-average-1-r2x54,2033.png,Route117,8:16,"OBSTAGOON against LYDIA_1, SKITTY"
+front-12.png,20,dark-average-1-r2x54,2274.png,Route111,9:35,ZOROARK against a wild VULLABY
+front-13.png,1,dark-average-1-r2x54,2338.png,PetalburgCity_Gym,10:05,"ZOROARK against NORMAN_5, TAUROS"
+front-13.png,2,dark-average-1-r2x54,2339.png,PetalburgCity_Gym,10:07,"OBSTAGOON against NORMAN_5, KANGASKHAN"
+front-13.png,3,dark-average-1-r2x54,2340.png,PetalburgCity_Gym,10:08,"DRAPION against NORMAN_5, BLISSEY"
+front-13.png,4,dark-average-1-r2x54,2376.png,Route111,10:27,ZOROARK against a wild WOOPER_PALDEA
+front-13.png,5,dark-average-1-r2x54,2423.png,Route115,10:39,"ZOROARK against KYRA, DODUO"
+front-13.png,6,dark-average-1-r2x54,2437.png,Route115,10:44,"ZOROARK against MARLENE, SPOINK"
+front-13.png,7,dark-average-2-r2x54,0436.png,Route104,1:28,THIEVUL against a wild EKANS
+front-13.png,8,dark-average-2-r2x54,0441.png,PetalburgWoods,1:37,SCRAGGY against a wild SNUBBULL
+front-13.png,9,dark-average-2-r2x54,0627.png,Route110,2:19,THIEVUL against a wild LINOONE_GALAR
+front-13.png,10,dark-average-2-r2x54,0629.png,Route110,2:25,THIEVUL against a wild SIZZLIPEDE
+front-13.png,11,dark-average-2-r2x54,0772.png,FieryPath,3:47,MIGHTYENA against a wild PAWNIARD
+front-13.png,12,dark-average-2-r2x54,0872.png,FieryPath,4:11,MIGHTYENA against a wild PANSEAR
+front-13.png,13,dark-average-2-r2x54,1476.png,MagmaHideout_2F_1R,7:22,ABSOL against a wild MANKEY
+front-13.png,14,dark-average-2-r2x54,1528.png,Route120,7:33,ABSOL against a wild MUK_ALOLA
+front-13.png,15,dark-average-2-r2x54,1529.png,Route120,7:34,MIGHTYENA against a wild ZWEILOUS
+front-13.png,16,dark-average-2-r2x54,1759.png,SeafloorCavern_Room1,8:38,MIGHTYENA against a wild UMBREON
+front-13.png,17,dark-average-2-r2x54,1766.png,SeafloorCavern_Room4,8:43,ABSOL against a wild SHIELDON
+front-13.png,18,dark-average-2-r2x54,2280.png,Route111,10:55,LIEPARD against a wild LOKIX
+front-13.png,19,dark-average-2-r2x54,2296.png,Route119,11:04,GRENINJA against a wild HAWLUCHA
+front-13.png,20,dark-average-2-r2x54,2352.png,NewMauville_Inside,11:35,DRAPION against a wild CROAGUNK
+front-14.png,1,dark-average-2-r2x54,2353.png,NewMauville_Inside,11:36,DRAPION against a wild OBSTAGOON
+front-14.png,2,dark-average-2-r2x54,2389.png,SootopolisCity_Gym_1F,11:50,"SKUNTANK against JUAN_5, POLITOED"
+front-14.png,3,dark-average-2-r2x54,2424.png,VictoryRoad_B1F,12:01,LIEPARD against a wild HYDREIGON
+back-01.png,1,dark-average-0-r2x54,0217.png,RustboroCity_Gym,0:21,"NICKIT against JOSH, GEODUDE"
+back-01.png,2,dark-average-0-r2x54,0218.png,RustboroCity_Gym,0:22,"PURRLOIN against JOSH, GEODUDE"
+back-01.png,3,dark-average-0-r2x54,0421.png,Route104,1:22,POOCHYENA against a wild MAKUHITA
+back-01.png,4,dark-average-0-r2x54,0490.png,DewfordTown_Gym,1:39,"THIEVUL against CRISTIAN, MAKUHITA"
+back-01.png,5,dark-average-0-r2x54,0492.png,DewfordTown_Gym,1:40,"MIGHTYENA against TAKAO, MACHOP"
+back-01.png,6,dark-average-0-r2x54,0673.png,Route110,2:02,"LIEPARD against MAY_ROUTE_110_TREECKO, MACHOP"
+back-01.png,7,dark-average-0-r2x54,0690.png,Route110,2:15,"MURKROW against MAY_ROUTE_110_TREECKO, MAKUHITA"
+back-01.png,8,dark-average-0-r2x54,0735.png,MauvilleCity,2:25,"HOUNDOOM against WALLY_MAUVILLE, IMPIDIMP"
+back-01.png,9,dark-average-0-r2x54,2534.png,VictoryRoad_1F,12:20,MOLTRES_GALAR against a wild FERALIGATR
+back-01.png,10,dark-average-1-r2x54,0001.png,Route101,0:00,ZORUA against a wild ZIGZAGOON
+back-01.png,11,dark-average-1-r2x54,0487.png,DewfordTown_Gym,1:35,"ZIGZAGOON_GALAR against BRAWLY_1, MACHOP"
+back-01.png,12,dark-average-1-r2x54,0549.png,Route109,1:46,"LINOONE_GALAR against EDMOND, WINGULL"
+back-01.png,13,dark-average-1-r2x54,0667.png,Route110,1:55,"RATTATA_ALOLA against MAY_ROUTE_110_TORCHIC, LUCARIO"
+back-01.png,14,dark-average-1-r2x54,1191.png,Route109,4:16,"OBSTAGOON against DAVID, TENTACOOL"
+back-01.png,15,dark-average-1-r2x54,2054.png,RusturfTunnel,8:19,SCRAFTY against a wild DRAPION
+back-01.png,16,dark-average-1-r2x54,2100.png,SeafloorCavern_Entrance,8:30,DRAPION against a wild GRENINJA
+back-01.png,17,dark-average-1-r2x54,2487.png,VictoryRoad_1F,11:04,"TING_LU against WALLY_VR_1, PANGORO"
+back-01.png,18,dark-average-2-r2x54,0628.png,Route110,2:23,"STUNKY against MAY_ROUTE_110_MUDKIP, MAKUHITA"
+back-01.png,19,dark-average-2-r2x54,1047.png,Route104,5:23,SKUNTANK against a wild MACHOP
+back-01.png,20,dark-average-2-r2x54,1342.png,Route121,6:47,"ABSOL against JESSICA_1, KECLEON"
+back-02.png,1,dark-average-2-r2x54,2151.png,SootopolisCity_Gym_1F,10:03,"GRENINJA against JUAN_1, WALREIN"
+evolve-01.png,1,dark-average-0-r2x54,0420.png,Route104,1:20,Congratulations! Your Nickit evolved into Thievul!
+evolve-01.png,2,dark-average-0-r2x54,0482.png,DewfordTown_Gym,1:37,Congratulations! Your Poochyena evolved into Mightyena!
+evolve-01.png,3,dark-average-0-r2x54,0556.png,Route109,1:50,Congratulations! Your Purrloin evolved into Liepard!
+evolve-01.png,4,dark-average-0-r2x54,0714.png,Route110,2:22,Congratulations! Your Houndour evolved into Houndoom!
+evolve-01.png,5,dark-average-1-r2x54,0547.png,Route109,1:45,Congratulations! Your Zigzagoon evolved into Linoone!
+evolve-01.png,6,dark-average-1-r2x54,0878.png,Route114,2:55,Congratulations! Your Zorua evolved into Zoroark!
+evolve-01.png,7,dark-average-1-r2x54,1181.png,Route108,4:12,Congratulations! Your Linoone evolved into Obstagoon!
+evolve-01.png,8,dark-average-1-r2x54,1588.png,MagmaHideout_4F,6:32,Congratulations! Your Scraggy evolved into Scrafty!
+evolve-01.png,9,dark-average-2-r2x54,1040.png,PetalburgCity_Gym,5:13,Congratulations! Your Stunky evolved into Skuntank!
+dex-01.png,1,dark-average-0-r2x54,0099.png,Route103,0:08,"The Pokédex page of a new catch, PURRLOIN"
+dex-01.png,2,dark-average-0-r2x54,0174.png,Route104,0:15,"The Pokédex page of a new catch, NICKIT"
+dex-01.png,3,dark-average-0-r2x54,0419.png,Route104,1:18,"The Pokédex page of a new catch, POOCHYENA"
+dex-01.png,4,dark-average-0-r2x54,0679.png,Route110,2:08,"The Pokédex page of a new catch, MURKROW"
+dex-01.png,5,dark-average-0-r2x54,0685.png,Route110,2:10,"The Pokédex page of a new catch, STUNKY"
+dex-01.png,6,dark-average-0-r2x54,0688.png,Route110,2:13,"The Pokédex page of a new catch, IMPIDIMP"
+dex-01.png,7,dark-average-0-r2x54,0860.png,FieryPath,2:50,"The Pokédex page of a new catch, SEVIPER"
+dex-01.png,8,dark-average-0-r2x54,0863.png,Route112,2:52,"The Pokédex page of a new catch, MASCHIFF"
+dex-01.png,9,dark-average-0-r2x54,1277.png,Route119,4:50,"The Pokédex page of a new catch, ZOROARK"
+dex-01.png,10,dark-average-0-r2x54,1293.png,Route118,4:58,"The Pokédex page of a new catch, RATTATA_ALOLA"
+dex-01.png,11,dark-average-0-r2x54,1376.png,Route120,5:28,"The Pokédex page of a new catch, SCRAGGY"
+dex-01.png,12,dark-average-0-r2x54,1378.png,Route120,5:30,"The Pokédex page of a new catch, DEINO"
+dex-01.png,13,dark-average-0-r2x54,1449.png,Route119,6:03,"The Pokédex page of a new catch, GRIMER_ALOLA"
+dex-01.png,14,dark-average-0-r2x54,2279.png,CaveOfOrigin_B1F,10:04,"The Pokédex page of a new catch, MOLTRES_GALAR"
+dex-01.png,15,dark-average-0-r2x54,2315.png,MarineCave_End,10:25,"The Pokédex page of a new catch, CHIEN_PAO"
+dex-01.png,16,dark-average-0-r2x54,2353.png,TerraCave_End,10:49,"The Pokédex page of a new catch, TING_LU"
+dex-01.png,17,dark-average-1-r2x54,0481.png,GraniteCave_1F,1:20,"The Pokédex page of a new catch, ZIGZAGOON_GALAR"
+dex-01.png,18,dark-average-1-r2x54,1568.png,MagmaHideout_2F_2R,6:19,"The Pokédex page of a new catch, SNEASEL"
+dex-01.png,19,dark-average-1-r2x54,2055.png,RusturfTunnel,8:21,"The Pokédex page of a new catch, DRAPION"
+dex-01.png,20,dark-average-1-r2x54,2076.png,Route108,8:24,"The Pokédex page of a new catch, QWILFISH_HISUI"
+dex-02.png,1,dark-average-1-r2x54,2150.png,SkyPillar_1F,8:46,"The Pokédex page of a new catch, SABLEYE"
+dex-02.png,2,dark-average-1-r2x54,2224.png,CaveOfOrigin_1F,8:59,"The Pokédex page of a new catch, PANGORO"
+dex-02.png,3,dark-average-2-r2x54,1118.png,Route118,5:36,"The Pokédex page of a new catch, MEOWTH_ALOLA"
+dex-02.png,4,dark-average-2-r2x54,1288.png,Route120,6:28,"The Pokédex page of a new catch, ABSOL"
+dex-02.png,5,dark-average-2-r2x54,1767.png,SeafloorCavern_Room4,8:43,"The Pokédex page of a new catch, SHIELDON"
+dex-02.png,6,dark-average-2-r2x54,2197.png,Route120,10:20,"The Pokédex page of a new catch, MABOSSTIFF"
+dex-02.png,7,dark-average-2-r2x54,2277.png,Route111,10:54,"The Pokédex page of a new catch, VULLABY"
+dex-02.png,8,dark-average-2-r2x54,2354.png,NewMauville_Inside,11:38,"The Pokédex page of a new catch, OBSTAGOON"
+boss-01.png,1,dark-average-0-r2x54,0269.png,RustboroCity_Gym,0:40,"PURRLOIN against ROXANNE_1, GEODUDE"
+boss-01.png,2,dark-average-0-r2x54,0411.png,RustboroCity,1:08,"HOUNDOUR against MAY_RUSTBORO_TREECKO, MAKUHITA"
+boss-01.png,3,dark-average-0-r2x54,0500.png,DewfordTown_Gym,1:42,"MIGHTYENA against BRAWLY_1, MEDITITE"
+boss-01.png,4,dark-average-0-r2x54,0672.png,Route110,2:01,"MIGHTYENA against MAY_ROUTE_110_TREECKO, MACHOP"
+boss-01.png,5,dark-average-0-r2x54,0734.png,MauvilleCity,2:24,"LIEPARD against WALLY_MAUVILLE, IMPIDIMP"
+boss-01.png,6,dark-average-0-r2x54,0774.png,MauvilleCity_Gym,2:34,"LIEPARD against WATTSON_1, VOLTORB"
+boss-01.png,7,dark-average-0-r2x54,1000.png,MtChimney,3:23,"LIEPARD against MAXIE_MT_CHIMNEY, MIGHTYENA"
+boss-01.png,8,dark-average-0-r2x54,1041.png,LavaridgeTown_Gym_1F,3:35,"LIEPARD against FLANNERY_1, PONYTA"
+boss-01.png,9,dark-average-0-r2x54,1132.png,PetalburgCity_Gym,4:09,"HOUNDOOM against NORMAN_1, SPINDA"
+boss-01.png,10,dark-average-0-r2x54,1365.png,FortreeCity_Gym,5:21,"HOUNDOOM against WINONA_1, DODRIO"
+boss-01.png,11,dark-average-0-r2x54,1615.png,MagmaHideout_4F,7:22,"ZOROARK against MAXIE_MAGMA_HIDEOUT, MIGHTYENA"
+boss-01.png,12,dark-average-0-r2x54,1789.png,MossdeepCity_SpaceCenter_2F,8:04,"THIEVUL against MAXIE_MOSSDEEP, MIGHTYENA"
+boss-01.png,13,dark-average-0-r2x54,1908.png,SeafloorCavern_Room9,8:32,"MURKROW against ARCHIE, MIGHTYENA"
+boss-01.png,14,dark-average-0-r2x54,2307.png,MarineCave_End,10:20,"LIEPARD against ARCHIE_MARINE_CAVE, GRIMER"
+boss-01.png,15,dark-average-0-r2x54,2345.png,TerraCave_End,10:43,"SHARPEDO against MAXIE_TERRA_CAVE, MIGHTYENA"
+boss-01.png,16,dark-average-0-r2x54,2399.png,FortreeCity_Gym,11:11,"SHARPEDO against WINONA_5, DODRIO"
+boss-01.png,17,dark-average-0-r2x54,2467.png,VictoryRoad_1F,11:40,"SHARPEDO against WALLY_VR_1, MIGHTYENA"
+boss-01.png,18,dark-average-0-r2x54,2581.png,EverGrandeCity_SidneysRoom,12:39,"MOLTRES_GALAR against SIDNEY, MIGHTYENA"
+boss-01.png,19,dark-average-0-r2x54,2661.png,EverGrandeCity_ChampionsRoom,13:11,"MIGHTYENA against WALLACE, WAILORD"
+boss-01.png,20,dark-average-1-r2x54,0036.png,Route103,0:06,"ZORUA against MAY_ROUTE_103_TORCHIC, RIOLU"
+boss-02.png,1,dark-average-1-r2x54,0407.png,RustboroCity,0:49,"NICKIT against MAY_RUSTBORO_TORCHIC, MAKUHITA"
+boss-02.png,2,dark-average-1-r2x54,0665.png,Route110,1:54,"LINOONE_GALAR against MAY_ROUTE_110_TORCHIC, MACHOP"
+boss-02.png,3,dark-average-1-r2x54,1244.png,Route119,4:48,"ZOROARK against MAY_ROUTE_119_TORCHIC, GRAPPLOCT"
+boss-02.png,4,dark-average-2-r2x54,0037.png,Route103,0:06,"SCRAGGY against MAY_ROUTE_103_MUDKIP, RIOLU"
+boss-02.png,5,dark-average-2-r2x54,0367.png,RustboroCity,0:53,"PURRLOIN against MAY_RUSTBORO_MUDKIP, MAKUHITA"
+boss-02.png,6,dark-average-2-r2x54,0622.png,Route110,2:03,"SCRAGGY against MAY_ROUTE_110_MUDKIP, MACHOP"
+boss-02.png,7,dark-average-2-r2x54,1187.png,Route119,5:53,"THIEVUL against MAY_ROUTE_119_MUDKIP, GRAPPLOCT"
+boss-02.png,8,dark-average-2-r2x54,2388.png,SootopolisCity_Gym_1F,11:48,"DRAPION against JUAN_5, CRAWDAUNT"
+levelup-01.png,1,dark-average-0-r2x54,0035.png,Route103,0:06,The level-up box

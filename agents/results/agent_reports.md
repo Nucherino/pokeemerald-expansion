@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 07:53
+# Agent reports, Dec 26 08:02
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -13,7 +13,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (10)
 
-### dark-average-0-r2x54 (8 badges, playing)
+### dark-average-0-r2x54 (8 badges, done)
 - **4:44 MauvilleCity_PokemonCenter_1F**: Rival May (Grapploct L27, Fighting/Water) ambushed me on Route 119 right after the Weather Institute fight left my whole party fainted, on the walk to the Pokémon Center. Dark types take 2x from Fighting, Brick Break hit my last Mightyena for 32-36 a turn, and I lost with no one left. Nothing warned me of the rival or the Fighting move; a rival fight after a wipe-level battle should either come after healing or give a chance to heal first.
 - **9:34 SootopolisCity_PokemonCenter_1F**: Juan's gym: Crawdaunt's Swords Dance plus a crit Crabhammer one-shot Sharpedo at full HP; Juan heals with Hyper Potion mid-fight and Kingdra's Rest + Chesto Berry undoes your damage. The gym feels much harder than the other 7 leaders, and the team has no Fairy/Ground coverage in the Dark-only rules to match it.
 
@@ -31,15 +31,17 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (22)
+## Reviews (24)
 
-### dark-average-0-r2x54 (8 badges, playing)
+### dark-average-0-r2x54 (8 badges, done)
 - **1:00 RustboroCity_Gym**: 8/10: The Roxanne fight was tense and rewarding. A DARK-only team at level 14 against Rock types with Normal and Dark moves is a real puzzle, and finding Mud Shot (TM05) on Houndour and Nickit was the key. Rock Tomb and Rock Throw hit hard, and the Super Potions ran out fast, so the fight dragged while I healed mid-battle. The team feels powerful against bosses only with one good coverage move per type; Normal moves are nearly useless against Rock. Exp Share spread XP nicely across the party.
 - **1:45 DewfordTown_Gym**: 8/10 for the Stone Badge to Knuckle Badge stretch: Route 104 sailing with Mr. Briney and the Pokenav call are charming, and Brawly's Dark-vs-Fighting gimmick is a fun touch. Brawly's team of Fighting/Psychic Pokemon was a real fight at L14-17 with my L18-20 Dark team, but Mightyena and Thievul each went down so the win took several heals and a Pokemon Center trip. Mentor Karen's TM34 Facade gave the team a usable Normal move, which helped. The letter's "Steven in Dewford" line from Mr. Briney was confusing: nobody in Dewford is Steven, and the real answer is Granite Cave on Route 106.
 - **4:15 PetalburgCity_WallysHouse**: 6/10 for Balance Badge. Story beats with Norman and Wally's family are warm and the Dad's gift (Surf) feels earned. The Petalburg gym is a long run of trainers (Alexia, George, Jody) and my dark team lost to a Lv30 Miltank first time because the party was already worn down, so the gym felt grindy. Norman's team of Normal types was neutral to my Dark team, but five of six Pokémon fainted in a 34-turn fight, so the gym leader felt strong against a team that had just cleared the gym. Next time I would heal between trainer groups, not after the whole gym.
 - **6:10 FortreeCity_Gym**: 8/10. Winona was the wall: two losses to her flyers (Dodrio, Skarmory, Swablu, Tropius, Pelipper, Swellow at L40-44) before a third try won, and it felt earned once Icy Wind, Ice Fang and Fire Fang came in. As a Dark type the team was strong against most bosses but thin against Steel and Flying, so TM coverage choices mattered a lot. Grinding the Route 119-121 trainers to catch up was a fair way to recover. The Feather Badge fight was a satisfying climax, and Mightyena, Houndoom and Murkrow looked good out front.
 - **7:59 MossdeepCity_Gym**: 8/10. Seven badges in, the Mind Badge fight with Tate & Liza was a fair test: a double battle with Claydol, Medicham, Grumpig, Gardevoir, Lunatone and Solrock, and our all-Dark team won through with real effort rather than a cakewalk. Dark types are super effective against most of their Psychic side, so the team felt strong, though Foul Play and Assurance carried most turns. The Hannah and Sylvia ambush at the gym entrance is a nice surprise. Auto-battle swapped Icy Wind out for Sucker Punch on Murkrow without asking, which is a small annoyance.
 - **9:56 SootopolisCity_Gym_1F**: 6/10. Beating Juan took six tries: his six-Pokémon water team (Crawdaunt, Ludicolo, Gorebyss, Whiscash, Walrein, Kingdra) got Ice Beam and Liquidation coverage that my Dark team could only answer by burning Hyper Potions, and most of the fight was healing turns rather than choices. My team did feel strong when it worked: Mightyena and Thievul carried the end, and Thievul's Mud Shot 4x on the Ice/Water and Water/Ground Pokémon is a good lesson in type coverage. The grind was the dull part, and Walrein's HP seemed to climb back from about 48% to 54% between my turns, which looked odd and could be a bug or an item I didn't see. Juan's rematch-and-legendaries speech is a nice bit of story, but the reward for six losses should feel earned sooner.
+- **13:16 EverGrandeCity_HallOfFame**: 8/10. Clearing the Elite Four and Champion Wallace with an all-Dark team (Mightyena, Houndoom, Liepard, Thievul, Zoroark, Galarian Moltres) felt like a real challenge, and the monotype rule forced clever choices like Ice Fang Mightyena for Dragons and Flygon-type coverage. Drake's Mega Salamence outspeeding us and one-shotting Houndoom/Thievul was the hardest moment; Sidney's Mega Absol is similar, so the Mega bosses need a warning or some counterplay. The credits roll long and fill with staff names one screen at a time, so a skip would be welcome. Overall the story beats (Wallace as Champion) landed and the run was satisfying from start to Hall of Fame.
+- **13:17 LittlerootTown_BrendansHouse_2F**: 8/10. Best: the all-Dark monotype made every battle a puzzle, and the team felt genuinely powerful once it had Ice Fang Mightyena for Dragons, Play Rough for Dark bosses, and Galarian Moltres for Flying coverage. Worst: the Mega bosses (Drake's Salamence, Sidney's Mega Absol) outspeed and one-shot our Houndoom and Thievul, with little warning, and the credits take a long time to skip. Against strong bosses the team held up well once the right move was chosen, and the Champion fight was winnable in 23 turns.
 
 ### dark-average-1-r2x54 (8 badges, done)
 - **1:37 DewfordTown_PokemonCenter_1F**: 8/10 so far (Stone and Rustboro gyms). Badge 2 came through a messy fight: Brawly's Fighting team crushed our all-Dark party because Dark is weak to Fighting and Dark moves are resisted by it, so the monotype challenge is interesting but tough without a good Normal-move plan. Blackout and heal at the Pokémon Center are quick and fair. The Knuckle Badge and TM44 Bulk Up reward felt good.
@@ -63,7 +65,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (9)
 
-### dark-average-0-r2x54 (8 badges, playing)
+### dark-average-0-r2x54 (8 badges, done)
 - **1:45 DewfordTown_Gym**: The battle and team screens are fine, but the Bag's TM teach prompt shows the move to forget only after you confirm, with no list of the four current moves to pick from. A list with the move names beside each number would be clearer than guessing which slot to give up.
 - **6:11 FortreeCity_PokemonCenter_1F**: The START menu (no DexNav exists on this screen; I looked at the main menu). The entry 'Aaa' is the trainer card, but it shows the player's name instead of a label, so it is hard to tell what it opens. Change: label it TRAINER or CARD, and keep the rest of the list as it is, which reads clearly in dark text on white.
 - **9:56 SootopolisCity_Gym_1F**: Battle bag: items used in a battle are picked from the bag with no clear list of which Pokémon can take them, and healing a bench Pokémon mid-battle is not offered at all, so you must switch in a fainted or 4-HP Pokémon to heal it. A clearer target list showing each party member's HP in the item menu would save many turns.
@@ -80,7 +82,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Lost, and asked for help (14)
 
-### dark-average-0-r2x54 (8 badges, playing)
+### dark-average-0-r2x54 (8 badges, done)
 - **1:34 Route104_MrBrineysHouse**: In Mr. Briney's house on Route 104, I cannot get Mr. Briney to talk to me: every interact only gets the Wingull (PEEKO) speaking, and the bald man keeps wandering away. How do I talk to Mr. Briney to take the ferry to Dewford?
 - **1:36 DewfordTown_Hall**: Mr. Briney says to deliver the LETTER from Devon to STEVEN in Dewford, but no one in Dewford Hall or the town seems to be Steven. Who is the letter for?
 - **8:22 SeafloorCavern_Entrance**: Seafloor Cavern: the stolen submarine hull blocks the only path north inside the underwater cavern (Underwater_SeafloorCavern), and I can't see how to reach Team Aqua or the next step.

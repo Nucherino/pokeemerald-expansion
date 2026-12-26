@@ -134,3 +134,4 @@
 - [12:52, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
 - [12:53, 8 badges, EverGrandeCity_DrakesRoom] Beat Elite Four GLACIA and DRAKE (auto, no losses). Party healed: Drapion 63, Thievul 75, Skuntank 71, Scrafty 73, Liepard 70, Greninja 68. Next: Champion (Steven/Wallace). Then Hall of Fame.
 - [12:53, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: DRAPION:63 THIEVUL:75 SKUNTANK:71 SCRAFTY:73 LIEPARD:70 GRENINJA:68. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [12:56, 8 badges, EverGrandeCity_HallOfFame] [run over] Reached Hall of Fame (EverGrandeCity_HallOfFame) with 8 badges. Team at finish: Drapion L63, Thievul L76, Skuntank L72, Scrafty L74, Liepard L70, Greninja L69. Elite Four and Champion were won by auto battle in earlier sessions; no losses recorded. Review filed (8/10).
