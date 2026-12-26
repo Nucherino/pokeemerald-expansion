@@ -1,2 +1,3 @@
 - [2:00, 2 badges, SlateportCity] Where is Captain Stern to deliver the Devon goods parcel in Slateport? Dock says he went off somewhere; I checked the Shipyard, Dock, a scientist and a sailor.
 - [2:10, 2 badges, MauvilleCity_PokemonCenter_1F] Mentor in Mauville Pokemon Center with TM for Wattson - which one? Just confirming the mentor step.
+- [7:21, 6 badges, MtChimney] Next step says Team Magma hides on Jagged Pass below Mt Chimney, but I walked Jagged Pass and Mt Chimney's trainers and saw no Magma grunt; where exactly do they appear?

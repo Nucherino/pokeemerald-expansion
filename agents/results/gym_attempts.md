@@ -12,7 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 2 | 1.3 | 3.7 | 17.3 |
 | FLANNERY | 3 | 1 | 2.0 | 2.3 | 21.3 |
 | NORMAN | 3 | 3 | 1.0 | 3.7 | 2.7 |
-| WINONA | 3 | 0 | 2.0 | 0.0 | 11.5 |
+| WINONA | 3 | 0 | 2.7 | 0.3 | 18.7 |
 
 ## grass-average-0-all54
 
@@ -108,4 +108,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
 - **WINONA, try 3: lost** (+1 above; before: 20 wild, 0 trainers, 15 min)
   - BRELOOM:42 GLOOM:45 ROSELIA:43 NUZLEAF:41 RILLABOOM:45 LURANTIS:35
+  - against SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **WINONA, try 4: won** (+1 above; before: 0 wild, 0 trainers, 3 min)
+  - BRELOOM:42 GLOOM:45 ROSELIA:44 NUZLEAF:41 RILLABOOM:45 LURANTIS:35
   - against SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
