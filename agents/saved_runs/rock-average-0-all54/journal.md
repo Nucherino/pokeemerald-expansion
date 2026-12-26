@@ -54,3 +54,10 @@
 - [7:55, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [8:12, 7 badges, SeafloorCavern_Room1] (auto) Caught: SHIELDON:34. Party: SOLROCK:56 GARGANACL:53 GEODUDE:54 COALOSSAL:53 GOLEM:53 ROGGENROLA:54.
 - [8:14, 7 badges, SeafloorCavern_Room1] (auto) Caught: GLALIE:49. Party: SOLROCK:56 GARGANACL:53 GEODUDE:54 COALOSSAL:53 GOLEM:54 ROGGENROLA:54.
+- [8:19, 7 badges, MossdeepCity_Mart] [8:19, 7 badges, MossdeepCity_PokemonCenter_1F] Resumed. Team: Golem 54, Garganacl 53, Geodude 54, Coalossal 53, Solrock 56, Roggenrola 54 (all Rock). No Poke Balls: buying at Mossdeep Mart, then Dive on Route 128 to Seafloor Cavern.
+- [8:22, 7 badges, SeafloorCavern_Room1] (auto) Caught: TYRANITAR:49. Party: GOLEM:54 GARGANACL:53 GEODUDE:54 COALOSSAL:53 SOLROCK:57 ROGGENROLA:54.
+- [8:28, 7 badges, SeafloorCavern_Room6] (auto) Caught: SHIELDON:31. Party: GOLEM:55 GARGANACL:54 GEODUDE:55 COALOSSAL:53 SOLROCK:57 ROGGENROLA:55.
+- [8:33, 7 badges, SeafloorCavern_Room6] (auto) Caught: LUNATONE:49. Party: GOLEM:55 GARGANACL:54 GEODUDE:55 COALOSSAL:54 SOLROCK:57 ROGGENROLA:55.
+- [8:35, 7 badges, MossdeepCity_PokemonCenter_1F] [8:30, 7 badges, MossdeepCity_PokemonCenter_1F] Caught LUNATONE:49 (sent to PC box1, party full; Ultra Balls now 0, only Premier Ball + 5 Net Balls left). Healed. Next: Team Aqua boss in Seafloor Cavern. Note: Garganacl dropped 152->29 in a turn vs Lunatone, Psychic/Stone Edge hit hard.
+- [8:40, 7 badges, Route128] [8:41, 7 badges, Route128] Beat Team Aqua leader Archie in Seafloor Cavern (Room9 south). Golem fainted in that fight, needs heal. Next: Wayne on Route 128, then Dive Route 126 to Sootopolis, Wallace in Cave of Origin (Next log).
+- [8:41, 7 badges, Route127] (auto) Caught: DREDNAW:49. Party: GOLEM:56 GARGANACL:55 GEODUDE:56 COALOSSAL:54 SOLROCK:58 ROGGENROLA:56.

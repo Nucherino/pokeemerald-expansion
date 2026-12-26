@@ -1,15 +1,16 @@
-# Agent reports, Dec 26 00:24
+# Agent reports, Dec 26 00:39
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (4)
+## Bugs (5)
 
 ### rock-average-1-all54 (7 badges, playing)
 - **0:54 RustboroCity_Gym**: After Roxanne's badge, the Badges count in state still said 0 until the text was dismissed; also the Rock Throw learn prompt auto-replaced a move without my choosing (Rock Polish was forgotten) when I pressed DOWN DOWN A. Not a blocker, just confusing.
 - **4:39 Route110**: Route 110 wild GRAVELER_ALOLA (Rock/Electric) used Stealth Rock every turn in battle and it "failed" each time, and the message even reads "The wild Graveler" while it is listed as Graveler Alola. Also the party screen during the trip showed several Pokémon at 0/HP FNT after the walk, though the party line said they were healed.
 - **5:32 Route119**: Route 119 Weather Institute area, rain: Golem (Rock/Ground, L40) used Earthquake on wild-trainer Magnezone (Electric/Steel, L32) and the game printed "It doesn't affect the opposing Magnezone..." though the type chart says Ground vs Electric/Steel is x4. Possibly a Levitate-like ability or a hack change; Golem then fainted to Signal Beam.
+- **9:25 LavaridgeTown_PokemonCenter_1F**: After the Shoal Cave trials, heal (Pokemon Center auto-route) got stuck: 'Something blocks the way to VerdanturfTown_PokemonCenter_1F: going round in a loop', twice. Also the fly to Lavaridge printed a stray 'Do what with this PKMN?' prompt after landing.
 
-### rock-average-2-all54 (7 badges, playing)
+### rock-average-2-all54 (8 badges, playing)
 - **5:12 Route119**: May's Magnezone (Electric/Steel, Lv32, Route 119 rival, rain up): Golem's Bulldoze (Ground) printed "It doesn't affect the opposing Magnezone…" though the type chart says Ground vs Electric/Steel is x4 and Golem took a Flash Cannon for "super effective". Also Flash Cannon one-shot a full-HP Roggenrola L40 (104 HP). Please check Magnezone's ability/immunity and the damage.
 
 ## Issues (2)
@@ -17,12 +18,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### rock-average-0-all54 (7 badges, playing)
 - **5:32 FortreeCity_PokemonCenter_1F**: Fortree mentor (Brock) gives TM71 Ice Beam as the counter for Winona's Flying team, but in this Rock monotype none of my six (Solrock, Garganacl, Geodude, Golem, Roggenrola, Coalossal) can learn it, so the gift is useless. A rock-type run needs a gift it can use, or the mentor should say which types can learn it.
 
-### rock-average-2-all54 (7 badges, playing)
+### rock-average-2-all54 (8 badges, playing)
 - **3:08 FallarborTown_PokemonCenter_1F**: Klawf learned X-Scissor automatically over Rock Blast, and Roggenrola's Rock Slide prompt went straight to a 'do not learn' keypress; no clear choice of which move to drop. A rock-only team loses its best rock STAB moves silently and the move screen is hard to read.
 
 ## Ideas (0)
 
-## Reviews (19)
+## Reviews (20)
 
 ### rock-average-0-all54 (7 badges, playing)
 - **0:36 RustboroCity_Gym**: Score 4. Roxanne's gym was a fair first test: a rock-only team with Mud Shot (ground) hitting Rock types for super effective damage felt clever and rewarding. The Exp. Share spread XP well and the early Roggenrola/Geodude caught on Route 116 gave a real team quickly. The team is all Rock, so the type's identity (Rock Tomb, Rock Throw, Mud Shot coverage) is fun, but I'll need to watch for flying and water coverage later. Early Rock Throw vs Archen felt a bit slow to kill; nothing else dragged.
@@ -40,7 +41,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:06 FortreeCity_Gym**: 6/10 for this stretch. Fun to run an all-rock team with a clear type plan: Rock Slide and Earthquake hit hard through most of the Hoenn routes. Winona's gym was a long 18-turn grind for a team that had to heal in between, and the gym's trainers chained into each other. Story hook for Fortree (Steven's Devon Scope revealing the hidden Pokémon) felt good and clear. Long walks between healing spots slowed things down.
 - **7:50 MossdeepCity_PokemonCenter_1F**: 6/10 so far: the Mossdeep gym double battles with Psychic trainers were a fun test for an all-rock team, and the Mind Badge fight went smoothly. Rock types carry well through mid-game, but Psychic and Fighting-heavy gyms feel like the same challenge repeated. The Monotype rule makes team building a real puzzle, which I enjoy.
 
-### rock-average-2-all54 (7 badges, playing)
+### rock-average-2-all54 (8 badges, playing)
 - **1:02 RustboroCity_Gym**: First badge (Stone Badge, Roxanne) after a loss and about 15 minutes of training. The Rock-only team works, and Cranidos' Rock Smash and Take Down carry, but the gym trainers are tough for a level-11 team and Cranidos ended up at 0 HP before the boss. Roxanne's pre-fight sets are easy to beat once you are around level 15.
 - **1:58 DewfordTown_Gym**: Score 4 of 5. Fun to push a rock-only team through Roxanne and Brawly; Cranidos with Take Down and Geodude with Bulldoze carried the fights well, and the Exp. Share keeps the backups levelled. The stretch from Rustboro to Dewford dragged a little with wild Pokémon and long walks, and a Pokémon Center loss to Cristian on the way was a surprise at level 17-19. Rock as a monotype is a flavourful choice but leaves Fighting and Ground-weak matchups to deal with, and Brawly's Machop and Makuhita hit the Rock team hard. Overall: enjoyable and clear, with the gym puzzles fair.
 - **2:32 MauvilleCity_Gym**: Score 4 of 5. Fun: the rock-only team is a real identity; Ground moves carry Graveler through Electric gyms, and the Exp. Share keeps the whole party close in level. Dull parts: long routes of single-trainer fights that make auto-battling go by without any thought, and a lot of Wally/May interruptions. Confusing: rival battles just stop mid-route with an odd 'boss' label (May's battle was a boss battle on Route 110 with a Mudkip name) and the Dowsing Machine appears without warning. Team: rock feels strong but Water and Steel/Fighting coverage gets thin, and Water Pulse from a L19 Tirtouga did 4x damage to Graveler and nearly wiped it.
@@ -48,6 +49,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:06 PetalburgCity**: Score 4 of 5. Fun: the Norman gym fight is a real test, and Balance badge plus the Dad scene land well. Dragged: losing to Norman's team of all Normal types cost a long retry, and our Rock team can only hit it neutrally. Confusing: nothing major, though it was unclear that Rock Smash is the only super-effective option vs Normal. Team of all-Rock monotype felt strong overall, but it lacks a Fighting or Steel answer for Normal-types (Rock Smash only). Slaking at L35 is the hardest piece; we need more Fighting moves before the Gym.
 - **5:41 FortreeCity_Gym**: 8/10 so far. The rock monotype concept is fun, and Rampardos and Coalossal carry the run well. The Devon Scope blocker at Fortree felt clunky, the Gym was easy on auto, and Norman was a real wall until I had a sixth Pokémon. Good pacing overall with the trainer fights between Gyms.
 - **7:40 MossdeepCity_PokemonCenter_1F**: 8/10 for the Mossdeep twins: a fun double-battle gym with a clear theme, and Tate and Liza's all-Psychic team plays well against a Rock team. The Trick House statues outside the gym are a nice touch but the layout around the gym entrances is confusing, and the walk to the leaders took several long tool calls to finish. The Mind Badge reward and TM45 Calm Mind were a welcome surprise. Overall the pacing of the Hoenn gyms feels good by now.
+- **9:18 SootopolisCity_Gym_1F**: 8/10 Rock monotype is a satisfying challenge and the Rock team carried most of the run; Juan's hall was a fair fight with the Rock types resisting his Water attacks. The trial/guardian structure for Sky Pillar is a nice touch but the path there is long. Sootopolis's Maxie/Archie scenes were short and atmospheric. Some tedium in backtracking across Hoenn for trials and Steven's errands.
 
 ## Screens and menus (5)
 
@@ -59,10 +61,10 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### rock-average-1-all54 (7 badges, playing)
 - **4:28 PetalburgCity_WallysHouse**: QUESTS screen (START > QUESTS via SELECT): every entry carries a NEW tag, even ones read long ago, and "Done 0" stays at 0 after five badges, so the list reads as if nothing is finished. Only one line of the Next Step text is visible at a time and the list scrolls off-screen with no count of pages. Change: clear NEW once an entry is opened, show a done tick per finished quest, and keep the list header count in step.
 
-### rock-average-2-all54 (7 badges, playing)
+### rock-average-2-all54 (8 badges, playing)
 - **1:58 DewfordTown_PokemonCenter_1F**: Pokémon summary screen (START > POKéMON > pick a Pokémon > SUMMARY), pages Info, Skills, Battle Moves. Mostly clear with white cards and type badges, but the header on the Battle Moves page crowds 'START RELEARN' into the top bar so it reads as one smear, and the Skills page shows a stray line of garbled Japanese-looking text ('ラ20 ラ19 ラ18') at the top when you first open it. The IVs are behind an extra A press with no hint on screen. Change: give the page-title bar room for its button hints, remove the stray text, and show a small 'A: IVs' label on the Skills page so the hidden page is discoverable.
 
-## Lost, and asked for help (10)
+## Lost, and asked for help (12)
 
 ### rock-average-0-all54 (7 badges, playing)
 - **1:34 SlateportCity_SternsShipyard_1F**: Captain Stern is not in Stern's Shipyard in Slateport; the dock says he went off somewhere with work to do. Where do I find him to deliver Devon Goods?
@@ -75,8 +77,10 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:25 LilycoveCity**: Team Aqua's Wailmer blocks the sea route from Lilycove to Mossdeep at (76,12) and says come back after Team Aqua's hideout; the quest log only says climb Mt Pyre summit, which I did. Where is the Aqua hideout and what triggers this?
 - **8:18 SootopolisCity**: Sootopolis City Gym door is closed ("The door is closed.") and the travel tool says the way is blocked; what opens the Sootopolis Gym and what is the story step after Seafloor Cavern?
 
-### rock-average-2-all54 (7 badges, playing)
+### rock-average-2-all54 (8 badges, playing)
 - **1:04 Route104_MrBrineysHouse**: After Roxanne's Stone Badge, Dewford, Slateport and Mauville all need a field move (Surf) or a boat ride from Mr. Briney; I cannot find how to continue on foot from Rustboro. Where does the story go next?
 - **8:03 Underwater_Route128**: After diving on Route 128 I reach Underwater_SeafloorCavern, a small room with the Aqua submarine (4 hull sprites, dead end, one door). I can't find the entrance into the real Seafloor Cavern to face Archie.
 - **8:25 SootopolisCity**: After healing at Sootopolis, the quest says to find Wallace in the Cave of Origin via Route 126 dive, but the Sootopolis Gym door (west side across water) and the Cave of Origin route are not clear; where exactly is the Cave of Origin entrance?
+- **9:18 SootopolisCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokémon faced and 4 gym leaders rematched (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate and Liza, Juan). Where are the three legendaries and how do I face them?
+- **9:45 Route114**: Weather scientist on Route 119 says a drought on Route 114 means a legend is at a cave mouth near Route 114; I visited Meteor Falls and Route 114 but found no legendary there. Where is the drought legend?
 

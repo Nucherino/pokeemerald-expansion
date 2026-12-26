@@ -14,6 +14,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 2 | 1.3 | -0.3 | 2.7 |
 | WINONA | 3 | 3 | 1.0 | -1.3 | 8.3 |
 | TATE_AND_LIZA | 3 | 2 | 1.3 | 0.7 | 8.3 |
+| JUAN | 1 | 1 | 1.0 | 8.0 | 10.0 |
 
 ## rock-average-0-all54
 
@@ -101,3 +102,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+3 above; before: 13 wild, 45 trainers, 113 min)
   - BOLDORE:48 COALOSSAL:51 ROGGENROLA:50 KLAWF:48 GOLEM:49 RAMPARDOS:55
   - against CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: won** (+8 above; before: 10 wild, 42 trainers, 95 min)
+  - STONJOURNER:57 COALOSSAL:55 ROGGENROLA:57 KLAWF:55 GOLEM:56 RAMPARDOS:62
+  - against CORSOLA:46 CLAMPERL:44 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
