@@ -1,0 +1,19 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GROUND, starter SANDILE:5. In Prof. Birch's lab in Littleroot.
+- [0:10, 0 badges, Route103] (auto) Caught: SANDSHREW:4. Party: SANDILE:9 SANDSHREW:4.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SANDILE:14 SANDSHREW:11. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SANDILE:14 SANDSHREW:13.
+- [0:31, 1 badges, RustboroCity_Gym] Got STONE BADGE (Roxanne, Rustboro) at ~0:25. Team: SANDILE L14 (Ground/Dark, Sand Tomb, Power Trip), SANDSHREW L13 (Fury Cutter, Rollout, Poison Sting). Norman in Petalburg refuses challenge until 4 badges. Next: Brawly (Dewford) or Wattson/route onward. Need more Ground-type catches (Diglett/Sandshrew/Geodude etc.) and levelling.
+- [0:45, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_MUDKIP: MAREANIE:14 WARTORTLE:16. Party: SANDILE:18 SANDSHREW:15.
+- [0:52, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SANDILE:18 SANDSHREW:16. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [0:53, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: SANDILE:18 SANDSHREW:16.
+- [0:58, 1 badges, Route116] (auto) Caught: POOCHYENA:15. Party: SANDSHREW:17 SANDILE:19.
+- [1:05, 1 badges, GraniteCave_1F] (auto) Caught: MUDBRAY:15. Party: SANDSHREW:17 SANDILE:19 MUDBRAY:15.
+- [1:06, 1 badges, GraniteCave_1F] (auto) Caught: CUBONE:15. Party: SANDSHREW:17 SANDILE:20 MUDBRAY:15 CUBONE:15.
+- [1:10, 1 badges, GraniteCave_1F] (auto) Caught: SANDSHREW:16. Party: SANDSHREW:18 SANDILE:20 MUDBRAY:16 CUBONE:16 GEODUDE:16.
+- [1:27, 1 badges, DewfordTown_PokemonCenter_1F] Granite Cave (Route 106 side, near Dewford) is a good ground-type farm: caught Mudbray, Cubone, Geodude there. Team now Sandshrew L21, Sandile L22, Mudbray L19, Cubone L19, Geodude L20. Training with train tool, heal at Dewford PC, then Brawly (all Fighting types; our ground moves are neutral).
+- [1:35, 1 badges, DewfordTown_PokemonCenter_1F] Sandshrew evolved to SANDSLASH L22. Team: Sandile L24, Sandslash L22, Mudbray L20, Cubone L20, Geodude L21. Granite Cave wild now too weak (Lv16). Heading to Brawly.
+- [1:39, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: SANDILE:24 SANDSLASH:22 MUDBRAY:20 CUBONE:20 GEODUDE:21. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:40, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:40, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SANDILE:24 SANDSLASH:22 MUDBRAY:21 CUBONE:20 GEODUDE:21.
+- [1:41, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle, Brawly) won at ~1:20. Team: Sandile L24, Sandslash L22, Mudbray L20, Cubone L20, Geodude L21. Next: Wattson in Mauville (Route 110/111 may need Rock Smash/Surf; check go). Poochyena in PC.

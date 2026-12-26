@@ -1,0 +1,10 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GROUND, starter DRILBUR:5. In Prof. Birch's lab in Littleroot.
+- [0:10, 0 badges, Route103] (auto) Caught: DIGLETT:3. Party: DRILBUR:7 DIGLETT:3.
+- [0:11, 0 badges, Route103] (auto) Caught: SANDSHREW:3. Party: DRILBUR:8 DIGLETT:4 SANDSHREW:3.
+- [0:17, 0 badges, PetalburgCity_Gym] Took over at Petalburg (Norman's gym, did Wally's tutorial scene - not ours). Team: DRILBUR L9, DIGLETT L6, SANDSHREW L6, EXP_SHARE held. Plan: Route 104 -> Rustboro, challenge Roxanne (Rock, ground is super effective).
+- [0:31, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: DRILBUR:13 DIGLETT:11 SANDSHREW:10.
+- [0:42, 0 badges, RustboroCity_PokemonCenter_1F] Lost to Tommy (Geodude+Dwebble L10 double) in Rustboro gym trainers after entering at low HP; lesson: heal before entering. Now training on Route 104 to ~L15 before Roxanne. Team DRILBUR L14, DIGLETT L13, SANDSHREW L13 (EXP_SHARE). Note: in this hack Rock hits GROUND 0.5x.
+- [1:02, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SANDSHREW:16 DIGLETT:15 DRILBUR:17. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [1:03, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:03, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SANDSHREW:16 DIGLETT:15 DRILBUR:17.
+- [1:04, 1 badges, RustboroCity_Gym] Beat Roxanne in Rustboro: STONE BADGE (1/8). Team: Sandshrew L16, Diglett L15, Drilbur L17. Got TM06 Rock Tomb. Next: Devon/Route 104 area, then Dewford/Aqua-Magma stuff; Norman rematch later for Balance Badge.

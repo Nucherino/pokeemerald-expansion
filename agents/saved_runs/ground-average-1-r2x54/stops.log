@@ -1,0 +1,1 @@
+noway 440 OldaleTown {'index': 0, 'local': 255, 'x': 1, 'y': 10, 'elevation': 3, 'facing': 4, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='Route103 22,5' target=('tile', 'Route103', (22, 5), '(22, 5) on Route103') party=[('HIPPOPOTAS', 19)]

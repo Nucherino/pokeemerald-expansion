@@ -1,0 +1,1 @@
+- [0:55, 1 badges, RustboroCity_PokemonCenter_1F] After Devon's Pokenav, how do I get to Mauville or Verdanturf from Rustboro? The road says it needs a field move I don't have.

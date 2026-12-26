@@ -1,0 +1,18 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GROUND, starter HIPPOPOTAS:5. In Prof. Birch's lab in Littleroot.
+- [0:10, 0 badges, Route103] (auto) Caught: DIGLETT:3. Party: HIPPOPOTAS:7 DIGLETT:3.
+- [0:13, 0 badges, Route103] (auto) Caught: SANDSHREW:4. Party: HIPPOPOTAS:7 DIGLETT:5 SANDSHREW:4.
+- [0:14, 0 badges, Route103] Started as Ground monotype. Starter Hippopotas. Beat rival May on Route103 (she gets Squirtle/Torchic). Got Pokedex, Dexnav, Exp Share, 5 Poke Balls. Caught Diglett, Sandshrew. Next: Petalburg Gym (Dad, Norman), Route 104. Lesson: weaken wild mon before throwing balls (go to wild mon fainted one).
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SANDSHREW:12 HIPPOPOTAS:11 DIGLETT:11. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SANDSHREW:13 HIPPOPOTAS:13 DIGLETT:13.
+- [0:39, 1 badges, RustboroCity_Gym] Badge 1 (Stone) from Roxanne. Team: Diglett L12 (Scratch, Sand Attack, Mud-Slap, Astonish), Hippopotas L12 (Sand Tomb, Tackle, Bite, Mud Shot TM05), Sandshrew L13 (Scratch, Rollout, Poison Sting, Fury Cutter). Bought TM05 Mud Shot, Poke Balls, Potions at Rustboro Mart. Next: Route104 / Petalburg Gym (Norman) or the next Gym by the quest log. Heal often: party was low after Roxanne.
+- [0:50, 1 badges, Route116] (auto) Caught: DIGLETT:11. Party: DIGLETT:15 HIPPOPOTAS:14 SANDSHREW:15 DIGLETT:11.
+- [0:55, 1 badges, RustboroCity_PokemonCenter_1F] Got Devon Parts from Grunt in Rusturf Tunnel, delivered to Mr. Stone in Rustboro, got POKENAV. Healed. Next: Mauville Gym (Wattson, Electric - Ground is strong). Team: Diglett L16, Hippopotas L14, Sandshrew L15, Diglett L11.
+- [0:57, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: MAREANIE:14 WARTORTLE:16. Party: SANDSHREW:15 HIPPOPOTAS:15 DIGLETT:16 DIGLETT:12.
+- [1:10, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SANDSHREW:17 HIPPOPOTAS:16 DIGLETT:14 DIGLETT:17. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SANDSHREW:18 HIPPOPOTAS:17 DIGLETT:15 DIGLETT:17.
+- [1:13, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) from Brawly, Dewford. Lost to May on Rustboro's rival fight earlier (auto). Got TM03 Aerial Ace (Sandshrew), TM44 Bulk Up. Party: Sandshrew L18 (Scratch, Aerial Ace, Rapid Spin, Bulldoze), Hippopotas L17 (Sand Tomb, Dig, Bite, Mud Shot), Diglett L15, Diglett L17. Next: Route 104 -> Slateport/Route 110 to Mauville Gym (Wattson). Heal first.
+- [1:16, 2 badges, GraniteCave_1F] (auto) Caught: CUBONE:14. Party: SANDSHREW:18 HIPPOPOTAS:17 DIGLETT:15 DIGLETT:18 CUBONE:14.
+- [1:17, 2 badges, DewfordTown_PokemonCenter_1F] Session resumed at GraniteCave_StevensRoom, 2 badges, play time 1:17. Next story: Devon's Goods to Captain Stern in Slateport shipyard. Then Mauville Gym (Wattson).
+- [1:25, 2 badges, SlateportCity_OceanicMuseum_1F] Slateport: Devon Parts handed over (story moved on; Stern not found in museum, quest now says Wattson gym). Heading to Mauville Gym. Team: Cubone L16, Hippopotas L18, Diglett L17, Diglett L19, Sandshrew L20.
