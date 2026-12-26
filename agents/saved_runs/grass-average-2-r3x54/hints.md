@@ -1,0 +1,1 @@
+- [4:12, 3 badges, MeteorFalls_1F_1R] Team Magma crew at Meteor Falls: where is the story after Fallarbor and Meteor Falls, and how do I get past the water here without Surf?

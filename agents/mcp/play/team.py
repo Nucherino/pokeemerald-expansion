@@ -1,15 +1,15 @@
-"""Changing who is in the team and what they have: the tools `pc`, `lead` and `use_item`, and the exchange aide's picks
-(send).
+"""Changing who is in the team and what they have: the tools `pc`, `lead` and `use_item` (which also gives and takes
+held items), and the exchange aide's picks (send).
 Needs common, maps, menus, walking, battles (learn), replies and Game."""
 
 import re
 import struct
 
-from .common import ITEM_IDS, ITEM_NAMES, source, squash
+from .common import ITEM_IDS, ITEM_NAMES, MEGA_STONES, decode, source, squash
 from .maps import area
 from .game import Game, game
 from .replies import report
-from .menus import bag_pick, item_id, party_cursor, party_pick, pc_cursor, start_menu
+from .menus import bag_goto, bag_pick, item_id, party_cursor, party_item, party_pick, pc_cursor, start_menu
 from .walking import back_to_the_map, free, ready, walk_xy
 from .battles import learn
 
@@ -118,10 +118,60 @@ def lead(name: str, pokemon: int) -> str:
     return "Order now: " + ", ".join(f"{i}. {m[0]} Lv{m[1]}" for i, m in enumerate(after, 1)) + "."
 
 
-def use_item(name: str, item: str, pokemon: int = 1, forget: int = 0):
+def take_item(g: Game, pokemon: int) -> str:
+    """The held item of party Pokémon `pokemon` back into the bag."""
+    mon = g.party()[pokemon - 1]
+    held = ITEM_NAMES.get(mon["item"], str(mon["item"]))
+    if not mon["item"]:
+        raise gba.ToolError(f"{mon['name']} holds nothing.")
+    if held.endswith("_MAIL"):
+        raise gba.ToolError(f"{mon['name']} holds mail, which this tool does not take: work the party screen with `keys`.")
+    if not party_item(g, pokemon, 1):
+        return "The item menu didn't open. Work it with `keys`; B goes back.\n" + report(g, *g.advance())
+    g.e.command("wait 30")
+    said = decode(g.e.read(g.at["gStringVar4"], 200))
+    back_to_the_map(g)
+    done = not g.party()[pokemon - 1]["item"]
+    return (f"Took {held} back from {mon['name']}: it is in your bag." if done else f"{mon['name']} still holds {held}. The game said: {said}") + "\n" + report(g, *g.advance())
+
+
+def give_item(g: Game, which: int, pokemon: int) -> str:
+    """Item `which` from the bag to party Pokémon `pokemon` to hold, or why that can't be."""
+    mon, item = g.party()[pokemon - 1], ITEM_NAMES.get(which, str(which))
+    pocket = next(name for name, items in g.bag().items() if any(i == which for i, _ in items))
+    if pocket in ("Key Items", "TMs") or item.endswith("_MAIL"):
+        raise gba.ToolError(f"{item} is not something a Pokémon can be given to hold with this tool.")
+    if mon["egg"]:
+        raise gba.ToolError("An Egg can't hold anything.")
+    if item in MEGA_STONES and mon["name"] not in MEGA_STONES[item]:
+        raise gba.ToolError(f"{item} only works on {' or '.join(sorted(MEGA_STONES[item]))}: {mon['name']} can't use it, so it was not given.")
+    if mon["item"]:
+        held = ITEM_NAMES.get(mon["item"], str(mon["item"]))
+        raise gba.ToolError(f'{mon["name"]} already holds {held}: use_item(item="take", pokemon={pokemon}) takes it back first.')
+    if not party_item(g, pokemon, 0) or bag_goto(g, which) is None:
+        return ["The bag didn't open on that item. Work it with `keys`; B goes back." + g.poll(), g.e.screenshot(2)]
+    for _ in range(4):  # a press too soon after the bag appears is lost
+        g.e.command("press A 4 20")
+        if "Task_BagMenu_HandleInput" not in g.tasks():
+            break
+    g.e.command("wait 90")
+    said = decode(g.e.read(g.at["gStringVar4"], 200))  # "was given the X to hold", or why not
+    back_to_the_map(g)
+    if g.party()[pokemon - 1]["item"] != which:
+        return f"{mon['name']} was not given {item}. The game said: {said}\n" + report(g, *g.advance())
+    note = ""
+    if item in MEGA_STONES:
+        ring = ITEM_IDS["MEGA_RING"] in [i for i, _ in g.bag()["Key Items"]]
+        note = (' In battle, battle(action="fight N mega") Mega Evolves it' if ring else " It Mega Evolves in battle once you have the MEGA RING") + "."
+    return f"{mon['name']} now holds {item}.{note}\n" + report(g, *g.advance())
+
+
+def use_item(name: str, item: str, pokemon: int = 1, forget: int = 0, hold: bool = False):
     """Outside battle: use an item from your bag on a party Pokémon: medicine, a TM, an evolution stone, a
     Rare Candy, a Repel. item: its name as `state` shows it ("POTION", "TM_DIG"). pokemon: the party number.
-    forget: for a TM when the Pokémon knows four moves, the move (1-4) it gives up; 0 gives up its weakest."""
+    forget: for a TM when the Pokémon knows four moves, the move (1-4) it gives up; 0 gives up its weakest.
+    It also gives things to hold: a Mega Stone is always given (to the species it is for), anything else with
+    hold=True ("SILK_SCARF"). item="take" takes back what that Pokémon holds."""
     g = game(name)
     if not ready(g):
         return "(Nothing was used: the game wants something else first.)\n" + report(g, *g.advance())
@@ -130,7 +180,11 @@ def use_item(name: str, item: str, pokemon: int = 1, forget: int = 0):
                 "for a team of any type. `go` uses them on the way; `fly` flies." + g.poll())
     if not 1 <= pokemon <= len(g.party()):
         raise gba.ToolError(f"Give a party number from 1 to {len(g.party())}.")
+    if squash(item) == "take":
+        return take_item(g, pokemon)
     which = item_id(g, item.split())
+    if hold or ITEM_NAMES.get(which) in MEGA_STONES:
+        return give_item(g, which, pokemon)
     count = lambda: sum(n for items in g.bag().values() for i, n in items if i == which)
     before = count()
     if not start_menu(g, 2) or not bag_pick(g, which):
@@ -171,5 +225,5 @@ def use_item(name: str, item: str, pokemon: int = 1, forget: int = 0):
         if on_one:  # the game's own "It won't have any effect." doesn't reach the text the tool reads
             m = g.party()[pokemon - 1]
             on = f" on {m['name']}, HP {m['hp']}/{m['max_hp']}" + ("" if m["hp"] else ": it has fainted, so use a REVIVE on it first")
-        note = f"(The item was not used up: it had no effect{on}.)\n"
+        note = f"(The item was not used up: it had no effect{on}.{'' if on_one else ' To give it to the Pokémon to hold: hold=True.'})\n"
     return note + report(g, why, said)

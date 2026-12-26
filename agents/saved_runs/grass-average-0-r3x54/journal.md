@@ -36,3 +36,17 @@
 - [2:51, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GLOOM:31 BAYLEEF:30 ROSELIA:29 BRELOOM:28 GLOOM:29 SKIDDO:28. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
 - [2:53, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:53, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GLOOM:31 BAYLEEF:30 ROSELIA:30 BRELOOM:29 GLOOM:30 SKIDDO:28.
+- [2:54, 3 badges, MauvilleCity_PokemonCenter_1F] [run takeover, 2:54] Badge 3 (Dynamo) won. Party GLOOM31 BAYLEEF30 ROSELIA30 BRELOOM29 GLOOM30 SKIDDO28. Next: Team Magma blocks road to Lavaridge; follow via Fiery Path to Fallarbor, Meteor Falls.
+- [3:32, 3 badges, MauvilleCity_PokemonCenter_1F] [run takeover, 3:32, 3 badges, Route112_CableCarStation] Party: GLOOM33, MEGANIUM33, ROSELIA32, BRELOOM31, SKIDDO30, GLOOM33. Next: Team Magma on Mt. Chimney; ride cable car, then Lavaridge gym (Flannery).
+- [3:42, 3 badges, MauvilleCity_PokemonCenter_1F] [3:45, 3 badges, MtChimney] Beat Maxie at top of Mt Chimney (Mightyena, Golbat, Koffing, Camerupt). Breloom fainted to Golbat Wing Attack (Flying hits Fighting). Next: Lavaridge gym (Flannery, Fire) - grass is strong vs Flannery's ground/rock? Check type chart.
+- [3:52, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GLOOM:35 MEGANIUM:34 ROSELIA:33 BRELOOM:32 SKIDDO:31 GLOOM:35. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:56, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: GLOOM:35 MEGANIUM:34 ROSELIA:34 BRELOOM:32 GOGOAT:32 GLOOM:35.
+- [3:57, 3 badges, LavaridgeTown_PokemonCenter_1F] [run takeover, 3:57, 3 badges, LavaridgeTown_PokemonCenter_1F] Lost once to Flannery (Magby, Vulpix, Numel, Slugma, Torkoal L33). Healed. Retrying Flannery with Gloom Moonblast / Megania / Roselia / Gogoat.
+- [3:58, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: GLOOM:35 MEGANIUM:34 ROSELIA:34 BRELOOM:32 GOGOAT:32 GLOOM:35. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [4:01, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:01, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GLOOM:36 MEGANIUM:35 ROSELIA:34 BRELOOM:32 GOGOAT:32 GLOOM:35.
+- [4:02, 4 badges, LavaridgeTown_PokemonCenter_1F] [4:01, 4 badges (Heat, Flannery won), LavaridgeTown_PokemonCenter] Flannery: Torkoal (sun + Lava Plume) one-shot a full Gloom; Gogoat/Breloom/Gloom fainted. Lesson: send in a fresh Pokemon and use the super-effective move; Gloom L36 Acid/Energy Ball plus Moonblast. Next: Petalburg Gym (Norman, Normal). Team L32-36. Overheat TM99 obtained.
+- [4:06, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GLOOM:35 MEGANIUM:35 ROSELIA:34 BRELOOM:33 GOGOAT:32 GLOOM:37. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:08, 4 badges, PetalburgCity] (auto) Won against NORMAN_1.
+- [4:08, 4 badges, PetalburgCity] (auto) Badge 5 won. Party: GLOOM:35 MEGANIUM:36 ROSELIA:35 BRELOOM:33 GOGOAT:33 GLOOM:37.
+- [4:10, 5 badges, PetalburgCity_WallysHouse] [4:25, 5 badges (Balance, Norman won by auto), Petalburg] Got HM03 Surf, TM34 Facade, Vs Seeker. Next: Dewford? Check state Next. Team L32-37 grass; Gloom/Breloom fainted in gym, healed at Petalburg Center.

@@ -29,3 +29,21 @@
 - [3:05, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: SINISTCHA_UNREMARKABLE:21 SKIDDO:21 ROSERADE:23. Party: THWACKEY:29 BUDEW:27 GLOOM:27 BUDEW:27 GLOOM:29 GLOOM:27.
 - [3:19, 2 badges, Route117] (auto) Caught: MORELULL:23. Party: GLOOM:28 SERVINE:24 GLOOM:29 GLOOM:28 SKIDDO:24 THWACKEY:29.
 - [3:20, 2 badges, Route117] (auto) Caught: PHANTUMP:23. Party: GLOOM:28 SERVINE:24 GLOOM:29 GLOOM:28 SKIDDO:24 THWACKEY:29.
+- [3:31, 2 badges, MauvilleCity_PokemonCenter_1F] Beat Wally at Mauville gym door (Sinistcha/Roserade/Skiddo) using turn-by-turn play: Gloom's Acid, Thwackey Slam. Healed in Mauville PC. Next: Wattson gym (Mauville). Team ~L25-30 grass/poison.
+- [3:37, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: THWACKEY:31 SERVINE:26 GLOOM:30 GLOOM:29 SKIDDO:26 GLOOM:30. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [3:37, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [3:37, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: THWACKEY:31 SERVINE:27 GLOOM:30 GLOOM:29 SKIDDO:26 GLOOM:30.
+- [3:38, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo) from Wattson in Mauville. Got TM41 Volt Switch. Team: Thwackey L31, Servine L26, Gloom L30/L29/L30, Skiddo L26 (learned Bulldoze). Next: Route 111/Fortree area; Badge 4 is Fortree gym (Winona? check quest log). Heal before big fights.
+- [3:39, 3 badges, PetalburgCity_Gym] Resumed session at 3:39 playtime, 3 badges, at Petalburg Gym (Next: Team Magma road to Lavaridge, Fiery Path, Fallarbor, Meteor Falls). Plan: heal, then head toward Lavaridge/Fiery Path area; keep building grass/poison team.
+- [3:50, 3 badges, Route112] (auto) Caught: BELLSPROUT:20. Party: GLOOM:31 SERVINE:28 GLOOM:31 GLOOM:30 SKIDDO:27 THWACKEY:32.
+- [3:51, 3 badges, Route112] (auto) Caught: COTTONEE:28. Party: GLOOM:31 SERVINE:28 GLOOM:31 GLOOM:30 SKIDDO:27 THWACKEY:32.
+- [4:11, 3 badges, MeteorFalls_1F_1R] (auto) Caught: APPLIN:30. Party: GLOOM:33 SERVINE:30 GLOOM:33 GLOOM:31 SKIDDO:29 THWACKEY:34.
+- [4:27, 3 badges, MauvilleCity_PokemonCenter_1F] [4:25, 3 badges, MtChimney] Beat Maxie (Magma leader) at Mt Chimney with auto: Mightyena/Golbat/Koffing/Camerupt. Team Gloom L32-34, Servine L31, Skiddo L30 (learned Seed Bomb), Thwackey L34. Healed. Next: Lavaridge Gym (Flannery, fire, grass is strong vs her).
+- [4:37, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GLOOM:32 SERVINE:32 GLOOM:34 GLOOM:35 SKIDDO:30 RILLABOOM:35. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [4:41, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:41, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GLOOM:33 SERVINE:32 GLOOM:34 GLOOM:35 SKIDDO:30 RILLABOOM:35.
+- [4:42, 4 badges, LavaridgeTown_Gym_1F] [4:40, 4 badges, LavaridgeTown_Gym] Badge 4 (Heat) from Flannery. Got TM99 Overheat. Thwackey evolved to Rillaboom L35 (Drum Beating). Party: Gloom L32/34/35, Servine L32, Skiddo L30. Next: Fortree gym (Winona) via Route 119 / Fallarbor side; or Meteor Falls/Fiery Path first. Heal before each boss.
+- [4:50, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: RILLABOOM:35 SERVINE:32 GLOOM:35 GLOOM:35 SKIDDO:31 GLOOM:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:53, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: RILLABOOM:36 SERVINE:33 GLOOM:35 GLOOM:36 SKIDDO:31 GLOOM:34.
+- [4:54, 4 badges, PetalburgCity_PokemonCenter_1F] Lost to Norman (Petalburg gym, Spinda/Vigoroth/Kecleon/Linoone/Slaking, all NORMAN types, grass neutral). Auto lost in 18 turns. Retry with X items and turn-by-turn play. Rillaboom L35, Gloom x3 L34-35, Servine L32, Skiddo L31.
+- [4:54, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: RILLABOOM:36 SERVINE:33 GLOOM:35 GLOOM:36 SKIDDO:31 GLOOM:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.

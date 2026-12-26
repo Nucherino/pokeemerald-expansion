@@ -33,3 +33,13 @@
 - [2:51, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GLOOM:31 ROSELIA:29 LUDICOLO:29 GROVYLE:29 TSAREENA:29 JUMPLUFF:28. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
 - [2:53, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:53, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GLOOM:31 ROSELIA:29 LUDICOLO:30 GROVYLE:30 TSAREENA:30 JUMPLUFF:29.
+- [2:55, 3 badges, MauvilleCity_PokemonCenter_1F] [run start of session 2] Resumed at 2:54 in Mauville Gym after Badge 3 (Wattson). Party: Gloom 31, Roselia 29, Ludicolo 30, Grovyle 30, Tsareena 30, Jumpluff 29. Plan: heal, head toward Lavaridge (Team Magma blocking road; Next says follow crew via Fiery Path to Fallarbor / Meteor Falls).
+- [3:40, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: TSAREENA:33 ROSELIA:33 LUDICOLO:33 GROVYLE:33 GLOOM:36 JUMPLUFF:33. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:42, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:42, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: TSAREENA:33 ROSELIA:33 LUDICOLO:33 GROVYLE:33 GLOOM:36 JUMPLUFF:33.
+- [3:43, 4 badges, LavaridgeTown_PokemonCenter_1F] [4 badges, Lavaridge] Badge 4 (Heat) won vs Flannery with Tsareena/Ludicolo/Grovyle auto. Team ~L33-36 all grass. Route: Fiery Path, Fallarbor, Meteor Falls, Mt Chimney (Maxie beaten), Lavaridge. Note: go() through Lavaridge gym trainers wore team down before the leader; heal before gym leader.
+- [3:50, 4 badges, Route111] (auto) Caught: CARNIVINE:32. Party: TSAREENA:35 ROSELIA:34 LUDICOLO:34 GROVYLE:34 GLOOM:36 JUMPLUFF:34.
+- [4:04, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: JUMPLUFF:35 ROSELIA:35 LUDICOLO:34 GROVYLE:34 GLOOM:37 TSAREENA:36. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:07, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:07, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: JUMPLUFF:35 ROSELIA:35 LUDICOLO:35 GROVYLE:35 GLOOM:38 TSAREENA:36.
+- [4:08, 5 badges, PetalburgCity_WallysHouse] [5 badges, Petalburg] Badge 5 (Balance) from Norman. Got HM03 Surf, HM04 Strength, Vs Seeker. Caught Carnivine (in PC box 1, party full). Team ~L34-36. Next: Dewford? Route 104 / Rustboro (Roxanne), then Winona etc. Check state.
