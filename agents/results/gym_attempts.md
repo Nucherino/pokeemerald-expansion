@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 0 | 2.7 | -0.3 | 18.0 |
 | NORMAN | 3 | 0 | 2.3 | 1.3 | 27.7 |
 | WINONA | 3 | 3 | 1.0 | -1.3 | 7.3 |
-| TATE_AND_LIZA | 2 | 2 | 1.0 | 2.0 | 5.5 |
+| TATE_AND_LIZA | 3 | 3 | 1.0 | 2.0 | 4.3 |
 
 ## ice-average-0-all54
 
@@ -89,6 +89,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-1 above; before: 10 wild, 53 trainers, 109 min)
   - ABOMASNOW:41 FURRET:43 VANILLISH:39 BEARTIC:43 GLACEON:41 PILOSWINE:44
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+2 above; before: 2 wild, 45 trainers, 86 min)
+  - ABOMASNOW:47 FURRET:50 VANILLUXE:46 BEARTIC:50 GLACEON:48 PILOSWINE:53
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
 
 ## ice-average-2-all54
 

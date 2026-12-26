@@ -74,3 +74,10 @@
 - [7:49, 6 badges, FortreeCity_Gym] [7:50, 6 badges, FortreeCity_Gym] BADGE 6 (FEATHER) won vs Winona: Abomasnow, then Beartic sweeps (Blizzard/Icicle Crash). Got TM92 Brave Bird. Vanillish evolved to Vanilluxe. Reviews & UI filed. Next: Mossdeep Gym (Tate & Liza, Psychic), then Sootopolis.
 - [8:27, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [8:57, 6 badges, LilycoveCity_PokemonCenter_1F] [8:30, 6 badges, LilycoveCity_PokemonCenter_1F] Beat Aqua Hideout B2F (Matt, Muk). Healed. Next: go to the Lilycove cove (Aqua cave, Surf) to chase Archie, then Mossdeep Gym (Tate & Liza).
+- [9:15, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ABOMASNOW:47 FURRET:50 VANILLUXE:46 BEARTIC:50 GLACEON:48 PILOSWINE:53. Theirs: CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51.
+- [9:20, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [9:20, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: ABOMASNOW:48 FURRET:51 VANILLUXE:46 BEARTIC:51 GLACEON:49 PILOSWINE:54.
+- [9:21, 7 badges, MossdeepCity_Gym] [Mossdeep Gym] Badge 7 (MIND) won vs Tate & Liza with auto. Team: Abomasnow, Furret, Vanilluxe, Beartic (learned Superpower), Glaceon, Piloswine. Next: Sootopolis (Wallace / Rustboro-style route), then Victory Road and Elite Four.
+- [9:44, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [9:47, 7 badges, SeafloorCavern_Room3] (auto) Caught: EMPOLEON:49. Party: GLACEON:51 FURRET:52 VANILLUXE:48 BEARTIC:54 ABOMASNOW:50 PILOSWINE:56.
+- [9:50, 7 badges, SeafloorCavern_Room3] (auto) Boulders in SeafloorCavern_Room3 were in the way and the tool took them off the map (the pushes are not played).

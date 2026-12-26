@@ -76,3 +76,9 @@
 - [8:06, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [8:06, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GLALIE:51 ABOMASNOW:46 AVALUGG:48 BEARTIC:49 ABOMASNOW:48 MINUN:49.
 - [8:07, 7 badges, MossdeepCity_PokemonCenter_1F] [8:10, 7 badges (MIND), MossdeepCity PC] Beat Tate & Liza (Mind Badge, TM45 Calm Mind). Healed and saved. Party: Glalie L51, Abomasnow L46 and L48, Avalugg L48, Beartic L49, Minun L49. Next: Team Magma raid on Mossdeep Space Center, Steven upstairs, then Maxie. Pryce says a Glaceon guards something at Meteor Falls (Route 114) and wants it beaten or caught. Pokedex info page for seen-not-owned species is empty (reported as ui).
+- [8:16, 7 badges, MossdeepCity_PokemonCenter_1F] [8:15, 7 badges, MossdeepCity PC] Team Magma raid on Space Center beaten (Maxie retreated, Steven helped with Metang/Skarmory/Aggron). Glalie fainted to Camerupt; healed. Next: Steven's house in Mossdeep for a gift, then Mt. Pyre/Magma follow-up or Meteor Falls/Sootopolis story. Party: Glalie L51, Abomasnow L46 & L48, Avalugg L48, Beartic L49, Minun L50.
+- [8:30, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [8:33, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [9:00, 7 badges, Route126] (auto) Caught: LAPRAS:49. Party: GLALIE:55 ABOMASNOW:49 AVALUGG:51 BEARTIC:52 ABOMASNOW:50 MINUN:52.
+- [9:05, 7 badges, CaveOfOrigin_B1F] [9:10, 7 badges, CaveOfOrigin_B1F] Steven led into Cave of Origin; Wallace says Kyurem is at Sky Pillar (picked answer 3). Three trials needed before Sky Pillar; first guardian Glaceon at Meteor Falls (Route 114). Party healthy after Sootopolis PC.
+- [9:22, 7 badges, MeteorFalls_1F_1R] (auto) Caught: CRYOGONAL:49. Party: GLALIE:56 ABOMASNOW:50 AVALUGG:52 BEARTIC:53 ABOMASNOW:51 MINUN:53.

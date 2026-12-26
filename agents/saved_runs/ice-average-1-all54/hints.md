@@ -1,2 +1,3 @@
 - [2:15, 2 badges, SlateportCity_SternsShipyard_1F] Captain Stern went off somewhere after Dock asked me to deliver the Devon Goods; I don't know where he is in Slateport.
 - [8:26, 6 badges, MtChimney] The state says Team Magma hides on Jagged Pass below Mt Chimney, but the Magma grunt is not at Jagged Pass now (go says the story has them elsewhere). What triggers them to appear, and where is the sea route to Mossdeep blocked?
+- [9:43, 7 badges, Underwater_SeafloorCavern] In the Seafloor Cavern after diving on Route 128, a submarine (SUBMARINE EXPLORER 1) blocks the way and four rival Brendan sprites stand by it; interacting only shows the hull text. Where does the story go next?

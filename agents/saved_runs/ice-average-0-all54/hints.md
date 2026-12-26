@@ -3,3 +3,5 @@
 - [3:51, 3 badges, Route112] Hiker Eli's Houndoom (Lv28, Dark/Fire) in Lavaridge beats every ice-type of my monotype Ice team on the way to Flannery's gym; where can I level or get a counter (Water/Rock/Ice-resisting option) before that fight?
 - [3:59, 3 badges, LavaridgeTown_Mart] Eli (rival Houndoom trainer) beat us twice in Lavaridge; now go says no way to ELI because a field move is needed. Where is Eli and how do we rematch him?
 - [7:08, 6 badges, MtChimney] Next says Team Magma hides on Jagged Pass below Mt Chimney and the sea to Mossdeep is blocked; I am at Mt Chimney's base and don't see where the Magma hideout entrance is.
+- [8:22, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern (after diving from Route 128) the only way forward is a submarine blocking the north side of a small water pocket; I can't get past it. What should I do to reach Archie / Kyogre?
+- [8:55, 7 badges, SootopolisCity_PokemonCenter_1F] In Sootopolis City the Gym entrance is blocked by Archie standing at (31,33), and the quest says to dive on Route 126 and find Wallace in the Cave of Origin; go() finds no path to the Cave of Origin from here.
