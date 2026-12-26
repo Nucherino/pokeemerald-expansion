@@ -1,0 +1,356 @@
+sheet,number,run,picture,map,played,label
+front-01.png,1,ice-average-0-all54,0001.png,Route101,0:00,SNORUNT against a wild ZIGZAGOON
+front-01.png,2,ice-average-0-all54,0034.png,Route103,0:05,"SNORUNT against MAY_ROUTE_103_TREECKO, TINKATINK"
+front-01.png,3,ice-average-0-all54,0099.png,Route102,0:07,"SNORUNT against CALVIN_1, POOCHYENA"
+front-01.png,4,ice-average-0-all54,0102.png,Route102,0:08,"SNORUNT against RICK, WURMPLE"
+front-01.png,5,ice-average-0-all54,0104.png,Route102,0:09,"SNORUNT against ALLEN, TAILLOW"
+front-01.png,6,ice-average-0-all54,0153.png,Route102,0:11,"SNORUNT against TIANA, SHROOMISH"
+front-01.png,7,ice-average-0-all54,0155.png,Route102,0:12,SNORUNT against a wild SNOVER
+front-01.png,8,ice-average-0-all54,0170.png,Route104,0:13,"SNORUNT against DARIAN, MAGIKARP"
+front-01.png,9,ice-average-0-all54,0202.png,PetalburgWoods,0:17,"SNORUNT against JAMES_1, NINCADA"
+front-01.png,10,ice-average-0-all54,0207.png,Route104,0:19,"SNORUNT against GINA_AND_MIA_1, SEEDOT"
+front-01.png,11,ice-average-0-all54,0218.png,RustboroCity_Gym,0:20,"SNORUNT against JOSH, GEODUDE"
+front-01.png,12,ice-average-0-all54,0226.png,RustboroCity_Gym,0:21,"SNOVER against TOMMY, DWEBBLE"
+front-01.png,13,ice-average-0-all54,0234.png,RustboroCity_Gym,0:24,"SNOVER against ROXANNE_1, ARCHEN"
+front-01.png,14,ice-average-0-all54,0235.png,RustboroCity_Gym,0:25,"SNORUNT against ROXANNE_1, NOSEPASS"
+front-01.png,15,ice-average-0-all54,0262.png,Route104,0:28,"SNOVER against HALEY_1, LOTAD"
+front-01.png,16,ice-average-0-all54,0265.png,PetalburgWoods,0:30,SNOVER against a wild DROWZEE
+front-01.png,17,ice-average-0-all54,0266.png,PetalburgWoods,0:31,SNOVER against a wild CUBCHOO
+front-01.png,18,ice-average-0-all54,0268.png,PetalburgWoods,0:34,SNORUNT against a wild SPOINK
+front-01.png,19,ice-average-0-all54,0270.png,PetalburgWoods,0:37,SNOVER against a wild CLEFFA
+front-01.png,20,ice-average-0-all54,0271.png,PetalburgWoods,0:38,SNOVER against a wild SNUBBULL
+front-02.png,1,ice-average-0-all54,0272.png,PetalburgWoods,0:39,SNORUNT against a wild CASCOON
+front-02.png,2,ice-average-0-all54,0273.png,PetalburgWoods,0:41,SNORUNT against a wild EKANS
+front-02.png,3,ice-average-0-all54,0287.png,Route104,0:47,SNORUNT against a wild RALTS
+front-02.png,4,ice-average-0-all54,0303.png,Route116,0:51,"SNORUNT against JOEY, MACHOP"
+front-02.png,5,ice-average-0-all54,0314.png,Route116,0:56,"SNOVER against JANICE, MARILL"
+front-02.png,6,ice-average-0-all54,0409.png,RustboroCity,1:03,"SNOVER against MAY_RUSTBORO_TREECKO, PAWNIARD"
+front-02.png,7,ice-average-0-all54,0438.png,DewfordTown_Gym,1:10,"SNOVER against CRISTIAN, MAKUHITA"
+front-02.png,8,ice-average-0-all54,0441.png,DewfordTown_Gym,1:11,"CUBCHOO against LILITH, CRABRAWLER"
+front-02.png,9,ice-average-0-all54,0444.png,DewfordTown_Gym,1:12,"CUBCHOO against JOCELYN, MEDITITE"
+front-02.png,10,ice-average-0-all54,0447.png,DewfordTown_Gym,1:14,"SNORUNT against LAURA, MIENFOO"
+front-02.png,11,ice-average-0-all54,0470.png,Route106,1:19,"SNORUNT against NED, TENTACOOL"
+front-02.png,12,ice-average-0-all54,0478.png,GraniteCave_B2F,1:21,SNORUNT against a wild GOTHITA
+front-02.png,13,ice-average-0-all54,0479.png,GraniteCave_B2F,1:22,SNORUNT against a wild SMOOCHUM
+front-02.png,14,ice-average-0-all54,0508.png,Route109,1:25,"CUBCHOO against EDMOND, WINGULL"
+front-02.png,15,ice-average-0-all54,0553.png,SlateportCity_OceanicMuseum_2F,1:30,"CUBCHOO against GRUNT_MUSEUM_1, CARVANHA"
+front-02.png,16,ice-average-0-all54,0556.png,SlateportCity_OceanicMuseum_2F,1:30,"CUBCHOO against GRUNT_MUSEUM_2, ZUBAT"
+front-02.png,17,ice-average-0-all54,0606.png,Route110,1:33,"CUBCHOO against ISABEL_1, PLUSLE"
+front-02.png,18,ice-average-0-all54,0607.png,Route110,1:33,"CUBCHOO against ISABEL_1, MINUN"
+front-02.png,19,ice-average-0-all54,0612.png,Route110,1:36,"CUBCHOO against TIMMY, ARON"
+front-02.png,20,ice-average-0-all54,0613.png,Route110,1:36,"SNORUNT against TIMMY, ELECTRIKE"
+front-03.png,1,ice-average-0-all54,0622.png,Route110,1:45,CUBCHOO against a wild BERGMITE
+front-03.png,2,ice-average-0-all54,0644.png,Route110,1:59,"CUBCHOO against ALYSSA, MAGNEMITE"
+front-03.png,3,ice-average-0-all54,0646.png,Route110,2:00,"BERGMITE against EDWARD, ABRA"
+front-03.png,4,ice-average-0-all54,0648.png,Route110,2:00,"BERGMITE against DALE, WAILMER"
+front-03.png,5,ice-average-0-all54,0649.png,Route110,2:02,SNORUNT against a wild IMPIDIMP
+front-03.png,6,ice-average-0-all54,0650.png,Route110,2:03,SNORUNT against a wild SIZZLIPEDE
+front-03.png,7,ice-average-0-all54,0652.png,Route110,2:03,"SNORUNT against EDWIN_1, LOMBRE"
+front-03.png,8,ice-average-0-all54,0653.png,Route110,2:03,"SNORUNT against EDWIN_1, NUZLEAF"
+front-03.png,9,ice-average-0-all54,0675.png,MauvilleCity,2:05,"SNORUNT against WALLY_MAUVILLE, VANILLITE"
+front-03.png,10,ice-average-0-all54,0676.png,MauvilleCity,2:06,"BERGMITE against WALLY_MAUVILLE, EISCUE_ICE"
+front-03.png,11,ice-average-0-all54,0677.png,MauvilleCity,2:06,"BERGMITE against WALLY_MAUVILLE, EISCUE_NOICE"
+front-03.png,12,ice-average-0-all54,0699.png,MauvilleCity_Gym,2:10,"CUBCHOO against KIRK, VOLTORB"
+front-03.png,13,ice-average-0-all54,0701.png,MauvilleCity_Gym,2:11,"CUBCHOO against BEN, LINOONE"
+front-03.png,14,ice-average-0-all54,0702.png,MauvilleCity_Gym,2:12,"CUBCHOO against BEN, GULPIN"
+front-03.png,15,ice-average-0-all54,0704.png,MauvilleCity_Gym,2:13,"SNOVER against ANGELO, ILLUMISE"
+front-03.png,16,ice-average-0-all54,0705.png,MauvilleCity_Gym,2:13,"SNOVER against ANGELO, VOLBEAT"
+front-03.png,17,ice-average-0-all54,0718.png,MauvilleCity_Gym,2:19,"SNOVER against WATTSON_1, MAGNETON"
+front-03.png,18,ice-average-0-all54,0719.png,MauvilleCity_Gym,2:22,"SNOVER against WATTSON_1, MANECTRIC"
+front-03.png,19,ice-average-0-all54,0742.png,Route111,2:24,"SNOVER against CELINA, ROSELIA"
+front-03.png,20,ice-average-0-all54,0744.png,Route111,2:25,"SNOVER against TYRON, SANDSHREW"
+front-04.png,1,ice-average-0-all54,0747.png,Route111,2:26,"SNOVER against HAYDEN, NUMEL"
+front-04.png,2,ice-average-0-all54,0783.png,Route112,2:34,"SNORUNT against BRYANT, SLUGMA"
+front-04.png,3,ice-average-0-all54,0795.png,Route113,2:38,"CUBCHOO against LUNG, KOFFING"
+front-04.png,4,ice-average-0-all54,0796.png,Route113,2:39,"CUBCHOO against LUNG, NINJASK"
+front-04.png,5,ice-average-0-all54,0798.png,Route113,2:40,"CUBCHOO against LAWRENCE, BALTOY"
+front-04.png,6,ice-average-0-all54,0800.png,Route113,2:41,"CUBCHOO against JAYLEN, TRAPINCH"
+front-04.png,7,ice-average-0-all54,0806.png,Route113,2:42,"CUBCHOO against TORI_AND_TIA, SPINDA"
+front-04.png,8,ice-average-0-all54,0812.png,Route114,2:44,"CUBCHOO against NOLAN, BARBOACH"
+front-04.png,9,ice-average-0-all54,0817.png,Route114,2:45,"CUBCHOO against CLAUDE, GOLDEEN"
+front-04.png,10,ice-average-0-all54,0832.png,Route114,2:50,CUBCHOO against a wild PINCURCHIN
+front-04.png,11,ice-average-0-all54,0833.png,Route114,2:52,MINUN against a wild CRYOGONAL
+front-04.png,12,ice-average-0-all54,0843.png,Route113,2:57,MINUN against a wild CRABOMINABLE
+front-04.png,13,ice-average-0-all54,0888.png,MtChimney,3:07,"CUBCHOO against TABITHA_MT_CHIMNEY, MIGHTYENA"
+front-04.png,14,ice-average-0-all54,0889.png,MtChimney,3:09,"SNORUNT against TABITHA_MT_CHIMNEY, GOLBAT"
+front-04.png,15,ice-average-0-all54,0912.png,MtChimney,3:15,"BERGMITE against MAXIE_MT_CHIMNEY, CAMERUPT"
+front-04.png,16,ice-average-0-all54,0932.png,JaggedPass,3:22,"CUBCHOO against DIANA_1, ODDISH"
+front-04.png,17,ice-average-0-all54,0933.png,JaggedPass,3:22,"CUBCHOO against DIANA_1, SWABLU"
+front-04.png,18,ice-average-0-all54,0946.png,LavaridgeTown_Gym_B1F,3:24,"CUBCHOO against JACE, PONYTA"
+front-04.png,19,ice-average-0-all54,0955.png,LavaridgeTown_Gym_B1F,3:32,"CUBCHOO against ELI, HOUNDOOM"
+front-04.png,20,ice-average-0-all54,0983.png,Route112,3:44,CUBCHOO against a wild LUNATONE
+front-05.png,1,ice-average-0-all54,0984.png,Route112,3:46,SNORUNT against a wild COTTONEE
+front-05.png,2,ice-average-0-all54,0985.png,Route112,3:47,SNORUNT against a wild BELLSPROUT
+front-05.png,3,ice-average-0-all54,0986.png,Route112,3:47,SNORUNT against a wild TORKOAL
+front-05.png,4,ice-average-0-all54,0987.png,Route112,3:55,SNORUNT against a wild CUFANT
+front-05.png,5,ice-average-0-all54,0988.png,Route112,3:56,CUBCHOO against a wild DUNSPARCE
+front-05.png,6,ice-average-0-all54,0989.png,Route112,3:56,CUBCHOO against a wild SOLROCK
+front-05.png,7,ice-average-0-all54,0999.png,Route112,4:03,CUBCHOO against a wild DELIBIRD
+front-05.png,8,ice-average-0-all54,1001.png,LavaridgeTown_Gym_1F,4:06,"CUBCHOO against GERALD, KECLEON"
+front-05.png,9,ice-average-0-all54,1012.png,LavaridgeTown_Gym_1F,4:09,"CUBCHOO against FLANNERY_1, MAGBY"
+front-05.png,10,ice-average-0-all54,1013.png,LavaridgeTown_Gym_1F,4:09,"CUBCHOO against FLANNERY_1, VULPIX"
+front-05.png,11,ice-average-0-all54,1045.png,Route111,4:20,"CUBCHOO against DUSTY_1, SANDSLASH"
+front-05.png,12,ice-average-0-all54,1065.png,Route117,4:29,"SNOVER against ISAAC_1, WHISMUR"
+front-05.png,13,ice-average-0-all54,1069.png,Route117,4:30,"SNORUNT against DYLAN_1, DODUO"
+front-05.png,14,ice-average-0-all54,1077.png,Route117,4:31,"SNORUNT against DEREK, DUSTOX"
+front-05.png,15,ice-average-0-all54,1078.png,Route117,4:32,"SNORUNT against DEREK, BEAUTIFLY"
+front-05.png,16,ice-average-0-all54,1083.png,Route117,4:34,"SNORUNT against LYDIA_1, SKITTY"
+front-05.png,17,ice-average-0-all54,1104.png,PetalburgCity_Gym,4:39,"SNORUNT against MARY, DELCATTY"
+front-05.png,18,ice-average-0-all54,1109.png,PetalburgCity_Gym,4:40,"CUBCHOO against RANDALL, SWELLOW"
+front-05.png,19,ice-average-0-all54,1113.png,PetalburgCity_Gym,4:41,"CUBCHOO against ALEXIA, WIGGLYTUFF"
+front-05.png,20,ice-average-0-all54,1118.png,PetalburgCity_Gym,4:42,"MINUN against BERKE, VIGOROTH"
+front-06.png,1,ice-average-0-all54,1131.png,PetalburgCity_Gym,4:44,"MINUN against NORMAN_1, SLAKING"
+front-06.png,2,ice-average-0-all54,1223.png,Route119,5:15,"MINUN against DONALD, SILCOON"
+front-06.png,3,ice-average-0-all54,1227.png,Route119,5:15,"GLALIE against CATHERINE_1, GLOOM"
+front-06.png,4,ice-average-0-all54,1233.png,Route119,5:16,"GLALIE against JACKSON_1, BRELOOM"
+front-06.png,5,ice-average-0-all54,1238.png,Route119,5:19,SNOVER against a wild PRINPLUP
+front-06.png,6,ice-average-0-all54,1244.png,Route110,5:22,SNOVER against a wild KRABBY
+front-06.png,7,ice-average-0-all54,1261.png,Route108,5:32,"SNOVER against TARA, HORSEA"
+front-06.png,8,ice-average-0-all54,1267.png,Route108,5:36,"MINUN against JEROME, TENTACRUEL"
+front-06.png,9,ice-average-0-all54,1275.png,Route109,5:40,"MINUN against LOLA_1, AZURILL"
+front-06.png,10,ice-average-0-all54,1280.png,Route109,5:41,"MINUN against ELIJAH, SKARMORY"
+front-06.png,11,ice-average-0-all54,1285.png,Route119,5:46,MINUN against a wild LAPRAS
+front-06.png,12,ice-average-0-all54,1288.png,Route119,5:47,"MINUN against HUGH, TROPIUS"
+front-06.png,13,ice-average-0-all54,1309.png,Route119_WeatherInstitute_2F,5:52,"MINUN against SHELLY_WEATHER_INSTITUTE, GRIMER"
+front-06.png,14,ice-average-0-all54,1310.png,Route119_WeatherInstitute_2F,5:52,"MINUN against SHELLY_WEATHER_INSTITUTE, SHARPEDO"
+front-06.png,15,ice-average-0-all54,1333.png,Route119,5:55,"SNOVER against MAY_ROUTE_119_TREECKO, MAGNEZONE"
+front-06.png,16,ice-average-0-all54,1335.png,Route119,6:05,"MINUN against MAY_ROUTE_119_TREECKO, LAIRON"
+front-06.png,17,ice-average-0-all54,1336.png,Route119,6:05,"MINUN against MAY_ROUTE_119_TREECKO, TINKATUFF"
+front-06.png,18,ice-average-0-all54,1392.png,FortreeCity_Gym,6:12,"MINUN against JARED, DODRIO"
+front-06.png,19,ice-average-0-all54,1397.png,FortreeCity_Gym,6:17,"MINUN against FLINT, XATU"
+front-06.png,20,ice-average-0-all54,1408.png,FortreeCity_Gym,6:21,"MINUN against WINONA_1, GLIGAR"
+front-07.png,1,ice-average-0-all54,1409.png,FortreeCity_Gym,6:21,"MINUN against WINONA_1, HAWLUCHA"
+front-07.png,2,ice-average-0-all54,1410.png,FortreeCity_Gym,6:22,"MINUN against WINONA_1, PELIPPER"
+front-07.png,3,ice-average-0-all54,1429.png,Route120,6:24,MINUN against a wild PONYTA_GALAR
+front-07.png,4,ice-average-0-all54,1431.png,Route120,6:25,"MINUN against COLIN, NATU"
+front-07.png,5,ice-average-0-all54,1437.png,Route120,6:27,"MINUN against ANGELICA, CASTFORM_RAINY"
+front-07.png,6,ice-average-0-all54,1441.png,Route120,6:27,"MINUN against JENNIFER, SABLEYE"
+front-07.png,7,ice-average-0-all54,1452.png,Route120,6:33,"ABOMASNOW against JEFFREY_1, SURSKIT"
+front-07.png,8,ice-average-0-all54,1459.png,Route121,6:35,"ABOMASNOW against TAMMY, DUSKULL"
+front-07.png,9,ice-average-0-all54,1460.png,Route121,6:35,"ABOMASNOW against TAMMY, SHUPPET"
+front-07.png,10,ice-average-0-all54,1464.png,Route121,6:36,"ABOMASNOW against JESSICA_1, SEVIPER"
+front-07.png,11,ice-average-0-all54,1476.png,Route121,6:42,"ABOMASNOW against MARCEL, SHIFTRY"
+front-07.png,12,ice-average-0-all54,1478.png,Route121,6:43,"ABOMASNOW against VANESSA, PIKACHU"
+front-07.png,13,ice-average-0-all54,1481.png,Route121,6:43,"ABOMASNOW against CRISTIN_1, LOUDRED"
+front-07.png,14,ice-average-0-all54,1534.png,Route123,6:55,"GLALIE against ED, ZANGOOSE"
+front-07.png,15,ice-average-0-all54,1545.png,Route123,6:57,"GLALIE against JACKI_1, KADABRA"
+front-07.png,16,ice-average-0-all54,1551.png,Route123,7:00,"GLALIE against JAZMYN, ABSOL"
+front-07.png,17,ice-average-0-all54,1553.png,Route123,7:00,"GLALIE against DAVIS, PINSIR"
+front-07.png,18,ice-average-0-all54,1576.png,MagmaHideout_1F,7:08,GLALIE against a wild MEOWTH_GALAR
+front-07.png,19,ice-average-0-all54,1601.png,MagmaHideout_4F,7:13,"GLALIE against TABITHA_MAGMA_HIDEOUT, CACTURNE"
+front-07.png,20,ice-average-0-all54,1602.png,MagmaHideout_4F,7:14,"GLALIE against TABITHA_MAGMA_HIDEOUT, WEEZING"
+front-08.png,1,ice-average-0-all54,1617.png,MagmaHideout_4F,7:17,"MINUN against MAXIE_MAGMA_HIDEOUT, CROBAT"
+front-08.png,2,ice-average-0-all54,1666.png,Route120,7:30,GLALIE against a wild ARCTOZOLT
+front-08.png,3,ice-average-0-all54,1697.png,AquaHideout_B2F,7:40,"GLALIE against MATT, MUK"
+front-08.png,4,ice-average-0-all54,1717.png,MossdeepCity_Gym,7:44,"GLALIE against PRESTON, GALLADE"
+front-08.png,5,ice-average-0-all54,1720.png,MossdeepCity_Gym,7:45,"GLALIE against MAURA, ALAKAZAM"
+front-08.png,6,ice-average-0-all54,1723.png,MossdeepCity_Gym,7:47,"MINUN against CLIFFORD, BRONZONG"
+front-08.png,7,ice-average-0-all54,1726.png,MossdeepCity_Gym,7:49,"MINUN against NICHOLAS, SLOWKING"
+front-08.png,8,ice-average-0-all54,1728.png,MossdeepCity_Gym,7:51,"GLALIE against MACEY, SIGILYPH"
+front-08.png,9,ice-average-0-all54,1732.png,MossdeepCity_Gym,7:52,"GLALIE against VIRGIL, GARDEVOIR"
+front-08.png,10,ice-average-0-all54,1736.png,MossdeepCity_Gym,7:56,"GLALIE against HANNAH, ESPEON"
+front-08.png,11,ice-average-0-all54,1746.png,MossdeepCity_Gym,8:01,"GLALIE against TATE_AND_LIZA_1, CLAYDOL"
+front-08.png,12,ice-average-0-all54,1785.png,MossdeepCity_SpaceCenter_2F,8:13,"MINUN against MAXIE_MOSSDEEP, CAMERUPT_MEGA"
+front-08.png,13,ice-average-0-all54,1815.png,Route127,8:19,"GLALIE against ROGER, GYARADOS"
+front-08.png,14,ice-average-0-all54,1817.png,Route127,8:20,"GLALIE against CAMDEN, STARYU"
+front-08.png,15,ice-average-0-all54,1819.png,Route127,8:20,"GLALIE against KOJI_1, MACHOKE"
+front-08.png,16,ice-average-0-all54,1839.png,SeafloorCavern_Entrance,8:22,GLALIE against a wild DEWGONG
+front-08.png,17,ice-average-0-all54,1845.png,Route128,8:26,"GLALIE against ALEXA, AZUMARILL"
+front-08.png,18,ice-average-0-all54,1852.png,Route128,8:29,"GLALIE against CARLEE, SEAKING"
+front-08.png,19,ice-average-0-all54,1861.png,SeafloorCavern_Room1,8:31,GLALIE against a wild MR_RIME
+front-08.png,20,ice-average-0-all54,1876.png,SeafloorCavern_Room3,8:35,"GLALIE against SHELLY_SEAFLOOR_CAVERN, WHISCASH"
+front-09.png,1,ice-average-0-all54,1896.png,SeafloorCavern_Room9,8:44,"MINUN against ARCHIE, SHARPEDO_MEGA"
+front-09.png,2,ice-average-0-all54,1962.png,Route126,8:49,"GLALIE against NIKKI, SPHEAL"
+front-09.png,3,ice-average-0-all54,1965.png,Route126,8:50,"GLALIE against SIENNA, LUVDISC"
+front-09.png,4,ice-average-0-all54,1990.png,Route124,8:57,"GLALIE against LILA_AND_ROY_1, CHINCHOU"
+front-09.png,5,ice-average-0-all54,2044.png,Route123,9:05,"MINUN against WENDY, MAWILE"
+front-09.png,6,ice-average-0-all54,2047.png,Route123,9:10,GLALIE against a wild ROTOM_FROST
+front-09.png,7,ice-average-0-all54,2065.png,Route115,9:17,"GLALIE against TIMOTHY_1, HARIYAMA"
+front-09.png,8,ice-average-0-all54,2073.png,MeteorFalls_1F_1R,9:21,GLALIE against a wild GLACEON
+front-09.png,9,ice-average-0-all54,2097.png,MtPyre_Summit,9:33,ABOMASNOW against a wild ABOMASNOW
+front-09.png,10,ice-average-0-all54,2122.png,Route125,9:38,"ABOMASNOW against AURON, MACHAMP"
+front-09.png,11,ice-average-0-all54,2130.png,ShoalCave_LowTideEntranceRoom,9:41,GLALIE against a wild AURORUS
+front-09.png,12,ice-average-0-all54,2146.png,Route128,9:50,GLALIE against a wild CLOYSTER
+front-09.png,13,ice-average-0-all54,2184.png,SkyPillar_1F,10:03,ABOMASNOW against a wild RAICHU
+front-09.png,14,ice-average-0-all54,2200.png,MagmaHideout_1F,10:12,ABOMASNOW against a wild GRAVELER
+front-09.png,15,ice-average-0-all54,2207.png,MagmaHideout_2F_1R,10:18,ABOMASNOW against a wild TURTONATOR
+front-09.png,16,ice-average-0-all54,2209.png,Route119,10:23,ABOMASNOW against a wild GRIMER_ALOLA
+front-09.png,17,ice-average-0-all54,2210.png,Route119,10:25,ABOMASNOW against a wild ELEKID
+front-09.png,18,ice-average-0-all54,2245.png,SootopolisCity_Gym_1F,10:30,"ABOMASNOW against JUAN_1, LANTURN"
+front-09.png,19,ice-average-0-all54,2246.png,SootopolisCity_Gym_1F,10:30,"ABOMASNOW against JUAN_1, MANTINE"
+front-09.png,20,ice-average-0-all54,2247.png,SootopolisCity_Gym_1F,10:31,"GLALIE against JUAN_1, GOREBYSS"
+front-10.png,1,ice-average-0-all54,2248.png,SootopolisCity_Gym_1F,10:32,"GLALIE against JUAN_1, KINGDRA"
+front-10.png,2,ice-average-0-all54,2249.png,SootopolisCity_Gym_1F,10:32,"GLALIE against JUAN_1, WALREIN"
+front-10.png,3,ice-average-0-all54,2294.png,SootopolisCity_Gym_1F,10:41,"ABOMASNOW against JUAN_5, POLITOED"
+front-10.png,4,ice-average-0-all54,2301.png,CaveOfOrigin_1F,10:45,"GLALIE against GRUNT_SPOT_11, CRAWDAUNT"
+front-10.png,5,ice-average-0-all54,2304.png,CaveOfOrigin_1F,10:47,"GLALIE against GRUNT_SPOT_12, HUNTAIL"
+front-10.png,6,ice-average-0-all54,2307.png,CaveOfOrigin_B1F,10:49,ABOMASNOW against a wild ARTICUNO
+front-10.png,7,ice-average-0-all54,2320.png,TerraCave_Entrance,11:04,"BEARTIC against GRUNT_SPOT_1, RHYDON"
+front-10.png,8,ice-average-0-all54,2323.png,TerraCave_Entrance,11:05,"ABOMASNOW against GRUNT_SPOT_2, MAGMORTAR"
+front-10.png,9,ice-average-0-all54,2324.png,TerraCave_Entrance,11:07,"BEARTIC against GRUNT_SPOT_2, MAGCARGO"
+front-10.png,10,ice-average-0-all54,2326.png,Route118,11:08,ABOMASNOW against a wild VULPIX_ALOLA
+front-10.png,11,ice-average-0-all54,2344.png,TerraCave_End,11:14,ABOMASNOW against a wild GLASTRIER
+front-10.png,12,ice-average-0-all54,2379.png,MarineCave_End,11:35,AVALUGG against a wild IRON_BUNDLE
+front-10.png,13,ice-average-0-all54,2383.png,Route121,11:42,AVALUGG against a wild BAXCALIBUR
+front-10.png,14,ice-average-0-all54,2391.png,RustboroCity_Gym,11:46,"AVALUGG against ROXANNE_5, GIGALITH"
+front-10.png,15,ice-average-0-all54,2392.png,RustboroCity_Gym,11:47,"AVALUGG against ROXANNE_5, OMASTAR"
+front-10.png,16,ice-average-0-all54,2393.png,RustboroCity_Gym,11:47,"ABOMASNOW against ROXANNE_5, ARCHEOPS"
+front-10.png,17,ice-average-0-all54,2394.png,RustboroCity_Gym,11:47,"ABOMASNOW against ROXANNE_5, KABUTOPS"
+front-10.png,18,ice-average-0-all54,2395.png,RustboroCity_Gym,11:48,"ABOMASNOW against ROXANNE_5, AERODACTYL"
+front-10.png,19,ice-average-0-all54,2396.png,RustboroCity_Gym,11:48,"ABOMASNOW against ROXANNE_5, PROBOPASS"
+front-10.png,20,ice-average-0-all54,2418.png,DewfordTown_Gym,11:57,"AVALUGG against BRAWLY_5, MEDICHAM"
+front-11.png,1,ice-average-0-all54,2419.png,DewfordTown_Gym,11:58,"ABOMASNOW against BRAWLY_5, MIENSHAO"
+front-11.png,2,ice-average-0-all54,2420.png,DewfordTown_Gym,11:58,"BEARTIC against BRAWLY_5, HITMONLEE"
+front-11.png,3,ice-average-0-all54,2421.png,DewfordTown_Gym,11:59,"BEARTIC against BRAWLY_5, HITMONTOP"
+front-11.png,4,ice-average-0-all54,2458.png,MauvilleCity_Gym,12:23,"GLALIE against WATTSON_5, ELECTRODE"
+front-11.png,5,ice-average-0-all54,2459.png,MauvilleCity_Gym,12:24,"BEARTIC against WATTSON_5, ELECTIVIRE"
+front-11.png,6,ice-average-0-all54,2460.png,MauvilleCity_Gym,12:24,"BEARTIC against WATTSON_5, AMPHAROS"
+front-11.png,7,ice-average-0-all54,2468.png,LavaridgeTown_Gym_1F,12:29,"ABOMASNOW against FLANNERY_5, ARCANINE"
+front-11.png,8,ice-average-0-all54,2477.png,PetalburgCity_Gym,12:37,"ABOMASNOW against NORMAN_5, TAUROS"
+front-11.png,9,ice-average-0-all54,2478.png,PetalburgCity_Gym,12:38,"BEARTIC against NORMAN_5, KANGASKHAN"
+front-11.png,10,ice-average-0-all54,2479.png,PetalburgCity_Gym,12:39,"ABOMASNOW against NORMAN_5, BLISSEY"
+front-11.png,11,ice-average-0-all54,2486.png,FortreeCity_Gym,12:49,"ABOMASNOW against WINONA_5, GLISCOR"
+front-11.png,12,ice-average-0-all54,2487.png,FortreeCity_Gym,12:51,"BEARTIC against WINONA_5, ALTARIA"
+front-11.png,13,ice-average-0-all54,2490.png,Route121,12:54,ABOMASNOW against a wild EMPOLEON
+front-11.png,14,ice-average-0-all54,2509.png,VictoryRoad_1F,13:04,"BEARTIC against WALLY_VR_1, VANILLUXE"
+front-11.png,15,ice-average-0-all54,2510.png,VictoryRoad_1F,13:05,"AVALUGG against WALLY_VR_1, ABOMASNOW_MEGA"
+front-11.png,16,ice-average-0-all54,2511.png,VictoryRoad_1F,13:07,"AVALUGG against WALLY_VR_1, WEAVILE"
+front-11.png,17,ice-average-0-all54,2521.png,VictoryRoad_B2F,13:11,"GLACEON against JULIE, NINETALES"
+front-11.png,18,ice-average-0-all54,2530.png,VictoryRoad_B2F,13:20,"ABOMASNOW against OWEN, WAILORD"
+front-11.png,19,ice-average-0-all54,2535.png,VictoryRoad_B1F,13:25,GLALIE against a wild BASTIODON
+front-11.png,20,ice-average-0-all54,2537.png,VictoryRoad_B1F,13:26,"GLALIE against MICHELLE, LUDICOLO"
+front-12.png,1,ice-average-0-all54,2541.png,VictoryRoad_B1F,13:33,GLALIE against a wild AVALUGG_HISUI
+front-12.png,2,ice-average-0-all54,2555.png,VictoryRoad_B1F,13:45,ABOMASNOW against a wild SANDSHREW_ALOLA
+front-12.png,3,ice-average-0-all54,2567.png,MossdeepCity_Gym,13:56,"ABOMASNOW against TATE_AND_LIZA_5, GRUMPIG"
+front-12.png,4,ice-average-0-all54,2589.png,VictoryRoad_1F,14:19,GLALIE against a wild VAROOM
+front-12.png,5,ice-average-0-all54,2600.png,EverGrandeCity,14:24,"ABOMASNOW against MAY_EVER_GRANDE, KINGAMBIT"
+front-12.png,6,ice-average-0-all54,2601.png,EverGrandeCity,14:25,"BEARTIC against MAY_EVER_GRANDE, AGGRON"
+front-12.png,7,ice-average-0-all54,2602.png,EverGrandeCity,14:25,"ABOMASNOW against MAY_EVER_GRANDE, AGGRON_MEGA"
+front-12.png,8,ice-average-0-all54,2603.png,EverGrandeCity,14:27,"AVALUGG against MAY_EVER_GRANDE, PERRSERKER"
+front-12.png,9,ice-average-0-all54,2604.png,EverGrandeCity,14:28,"GLACEON against MAY_EVER_GRANDE, TINKATON"
+front-12.png,10,ice-average-0-all54,2614.png,Route110,14:31,GLALIE against a wild SNOM
+front-12.png,11,ice-average-0-all54,2637.png,EverGrandeCity_SidneysRoom,14:55,"GLALIE against SIDNEY, HONCHKROW"
+front-12.png,12,ice-average-0-all54,2638.png,EverGrandeCity_SidneysRoom,14:57,"BEARTIC against SIDNEY, DRAPION"
+front-12.png,13,ice-average-0-all54,2653.png,EverGrandeCity_PhoebesRoom,14:59,"GLALIE against PHOEBE, DUSCLOPS"
+front-12.png,14,ice-average-0-all54,2654.png,EverGrandeCity_PhoebesRoom,14:59,"GLALIE against PHOEBE, MISMAGIUS"
+front-12.png,15,ice-average-0-all54,2655.png,EverGrandeCity_PhoebesRoom,15:00,"ABOMASNOW against PHOEBE, DRIFBLIM"
+front-12.png,16,ice-average-0-all54,2656.png,EverGrandeCity_PhoebesRoom,15:01,"BEARTIC against PHOEBE, DUSKNOIR"
+front-12.png,17,ice-average-0-all54,2657.png,EverGrandeCity_PhoebesRoom,15:02,"BEARTIC against PHOEBE, BANETTE"
+front-12.png,18,ice-average-0-all54,2658.png,EverGrandeCity_PhoebesRoom,15:02,"BEARTIC against PHOEBE, BANETTE_MEGA"
+front-12.png,19,ice-average-0-all54,2673.png,EverGrandeCity_GlaciasRoom,15:05,"BEARTIC against GLACIA, FROSLASS"
+front-12.png,20,ice-average-0-all54,2684.png,EverGrandeCity_SidneysRoom,15:11,"GLALIE against SIDNEY, ABSOL_MEGA"
+front-13.png,1,ice-average-0-all54,2685.png,EverGrandeCity_GlaciasRoom,15:18,"GLALIE against GLACIA, GLALIE"
+front-13.png,2,ice-average-0-all54,2686.png,EverGrandeCity_GlaciasRoom,15:18,"AVALUGG against GLACIA, GLALIE_MEGA"
+front-13.png,3,ice-average-0-all54,2700.png,EverGrandeCity_DrakesRoom,15:19,"GLALIE against DRAKE, SHELGON"
+front-13.png,4,ice-average-0-all54,2701.png,EverGrandeCity_DrakesRoom,15:20,"GLALIE against DRAKE, FLYGON"
+front-13.png,5,ice-average-0-all54,2702.png,EverGrandeCity_DrakesRoom,15:20,"ABOMASNOW against DRAKE, DRAGONITE"
+front-13.png,6,ice-average-0-all54,2703.png,EverGrandeCity_DrakesRoom,15:20,"ABOMASNOW against DRAKE, DRUDDIGON"
+front-13.png,7,ice-average-0-all54,2704.png,EverGrandeCity_DrakesRoom,15:21,"BEARTIC against DRAKE, SALAMENCE"
+front-13.png,8,ice-average-0-all54,2705.png,EverGrandeCity_DrakesRoom,15:22,"BEARTIC against DRAKE, SALAMENCE_MEGA"
+front-13.png,9,ice-average-0-all54,2729.png,EverGrandeCity_ChampionsRoom,15:24,"GLALIE against WALLACE, MILOTIC"
+front-13.png,10,ice-average-0-all54,2730.png,EverGrandeCity_ChampionsRoom,15:25,"ABOMASNOW against WALLACE, GYARADOS_MEGA"
+front-13.png,11,ice-average-1-all54,0191.png,Route102,0:18,SWINUB against a wild DIGLETT
+front-13.png,12,ice-average-1-all54,0200.png,Route102,0:27,SNOVER against a wild NIDORAN_F
+front-13.png,13,ice-average-1-all54,0201.png,Route102,0:27,SNOVER against a wild GROWLITHE
+front-13.png,14,ice-average-1-all54,0488.png,GraniteCave_1F,1:51,CUBCHOO against a wild ROLYCOLY
+front-13.png,15,ice-average-1-all54,0496.png,GraniteCave_B1F,1:55,CUBCHOO against a wild FURRET
+front-13.png,16,ice-average-1-all54,0831.png,Route113,3:14,CUBCHOO against a wild SILICOBRA
+front-13.png,17,ice-average-1-all54,0932.png,PetalburgWoods,3:52,CUBCHOO against a wild SLAKOTH
+front-13.png,18,ice-average-1-all54,0974.png,MeteorFalls_1F_1R,4:29,SNOVER against a wild CROAGUNK
+front-13.png,19,ice-average-1-all54,1284.png,Route119,6:23,PILOSWINE against a wild SNEASEL
+front-13.png,20,ice-average-1-all54,1318.png,Route119,6:59,PILOSWINE against a wild SNORUNT
+front-14.png,1,ice-average-1-all54,1515.png,Route121,7:59,ABOMASNOW against a wild GIRAFARIG
+front-14.png,2,ice-average-1-all54,1553.png,MtPyre_1F,8:08,PILOSWINE against a wild KIRLIA
+front-14.png,3,ice-average-1-all54,2077.png,CaveOfOrigin_1F,10:03,GLACEON against a wild CORSOLA_GALAR
+front-14.png,4,ice-average-1-all54,2144.png,ShoalCave_LowTideEntranceRoom,10:21,GLACEON against a wild CETODDLE
+front-14.png,5,ice-average-1-all54,2199.png,Underwater_Route126,10:49,PILOSWINE against a wild RELICANTH
+front-14.png,6,ice-average-1-all54,2385.png,Route110,12:09,GLACEON against a wild AVALUGG
+front-14.png,7,ice-average-2-all54,0913.png,RusturfTunnel,3:08,SEALEO against a wild ROGGENROLA
+front-14.png,8,ice-average-2-all54,0915.png,RusturfTunnel,3:09,SEALEO against a wild KLINK
+front-14.png,9,ice-average-2-all54,1224.png,Route118,5:31,WALREIN against a wild JYNX
+front-14.png,10,ice-average-2-all54,1475.png,MtPyre_Exterior,6:48,WALREIN against a wild ARCTIBAX
+front-14.png,11,ice-average-2-all54,1852.png,SeafloorCavern_Room1,8:24,GLACEON against a wild SPIRITOMB
+front-14.png,12,ice-average-2-all54,2137.png,Route119,9:47,GLACEON against a wild COMFEY
+back-01.png,1,ice-average-0-all54,0225.png,RustboroCity_Gym,0:21,"SNOVER against TOMMY, GEODUDE"
+back-01.png,2,ice-average-0-all54,0410.png,RustboroCity,1:04,"CUBCHOO against MAY_RUSTBORO_TREECKO, PAWNIARD"
+back-01.png,3,ice-average-0-all54,0624.png,Route110,1:51,"BERGMITE against MAY_ROUTE_110_TREECKO, TINKATINK"
+back-01.png,4,ice-average-0-all54,1311.png,Route119_WeatherInstitute_2F,5:53,"BEARTIC against SHELLY_WEATHER_INSTITUTE, MIGHTYENA"
+back-01.png,5,ice-average-0-all54,1334.png,Route119,5:55,"AVALUGG against MAY_ROUTE_119_TREECKO, MAGNEZONE"
+back-01.png,6,ice-average-0-all54,1448.png,Route120,6:31,"ABOMASNOW against CHIP, SANDSLASH"
+back-01.png,7,ice-average-0-all54,2095.png,Route122,9:29,GLACEON against a wild LAPRAS
+back-01.png,8,ice-average-1-all54,0001.png,Route101,0:00,SWINUB against a wild ZIGZAGOON
+back-01.png,9,ice-average-1-all54,0498.png,GraniteCave_B1F,1:58,VANILLITE against a wild FURRET
+back-01.png,10,ice-average-1-all54,0499.png,GraniteCave_B1F,2:01,FURRET against a wild FURRET
+back-01.png,11,ice-average-1-all54,1161.png,PetalburgCity_Gym,5:45,"PILOSWINE against NORMAN_1, SLAKING"
+back-01.png,12,ice-average-1-all54,1376.png,Route119,7:17,"VANILLISH against YASU, NINJASK"
+back-01.png,13,ice-average-1-all54,1736.png,AquaHideout_B1F,8:52,"VANILLUXE against GRUNT_AQUA_HIDEOUT_3, ZUBAT"
+back-01.png,14,ice-average-2-all54,0001.png,Route101,0:00,SPHEAL against a wild ZIGZAGOON
+back-01.png,15,ice-average-2-all54,0460.png,Route104,1:10,SEALEO against a wild SEEDOT
+back-01.png,16,ice-average-2-all54,1137.png,Route104,4:57,WALREIN against a wild ELECTRIKE
+evolve-01.png,1,ice-average-0-all54,1220.png,Route119,5:12,Congratulations! Your Snorunt evolved into Glalie!
+evolve-01.png,2,ice-average-0-all54,1282.png,Route109,5:41,Congratulations! Your Cubchoo evolved into Beartic!
+evolve-01.png,3,ice-average-0-all54,1312.png,Route119_WeatherInstitute_2F,5:54,Congratulations! Your Bergmite evolved into Avalugg!
+evolve-01.png,4,ice-average-0-all54,1398.png,FortreeCity_Gym,6:18,Congratulations! Your Snover evolved into Abomasnow!
+evolve-01.png,5,ice-average-1-all54,1147.png,PetalburgCity_Gym,5:40,Congratulations! Your Swinub evolved into Piloswine!
+evolve-01.png,6,ice-average-1-all54,1299.png,Route107,6:41,Congratulations! Your Vanillite evolved into Vanillish!
+evolve-01.png,7,ice-average-1-all54,1462.png,FortreeCity_Gym,7:48,Congratulations! Your Vanillish evolved into Vanilluxe!
+evolve-01.png,8,ice-average-2-all54,0459.png,Route104,1:10,Congratulations! Your Spheal evolved into Sealeo!
+evolve-01.png,9,ice-average-2-all54,1136.png,Route104,4:56,Congratulations! Your Sealeo evolved into Walrein!
+dex-01.png,1,ice-average-0-all54,0157.png,Route102,0:12,"The Pokédex page of a new catch, SNOVER"
+dex-01.png,2,ice-average-0-all54,0267.png,PetalburgWoods,0:32,"The Pokédex page of a new catch, WURMPLE"
+dex-01.png,3,ice-average-0-all54,0290.png,PetalburgWoods,0:50,"The Pokédex page of a new catch, CUBCHOO"
+dex-01.png,4,ice-average-0-all54,0623.png,Route110,1:47,"The Pokédex page of a new catch, BERGMITE"
+dex-01.png,5,ice-average-0-all54,0779.png,FieryPath,2:33,"The Pokédex page of a new catch, MINUN"
+dex-01.png,6,ice-average-0-all54,0844.png,Route113,3:00,"The Pokédex page of a new catch, VANILLITE"
+dex-01.png,7,ice-average-0-all54,1995.png,Route126,9:00,"The Pokédex page of a new catch, LAPRAS"
+dex-01.png,8,ice-average-0-all54,2090.png,MeteorFalls_1F_1R,9:22,"The Pokédex page of a new catch, CRYOGONAL"
+dex-01.png,9,ice-average-0-all54,2308.png,Route120,10:53,"The Pokédex page of a new catch, ARCTOZOLT"
+dex-01.png,10,ice-average-0-all54,2345.png,TerraCave_End,11:15,"The Pokédex page of a new catch, GLASTRIER"
+dex-01.png,11,ice-average-0-all54,2380.png,MarineCave_End,11:38,"The Pokédex page of a new catch, IRON_BUNDLE"
+dex-01.png,12,ice-average-1-all54,0487.png,GraniteCave_1F,1:51,"The Pokédex page of a new catch, ZUBAT"
+dex-01.png,13,ice-average-1-all54,0489.png,GraniteCave_1F,1:52,"The Pokédex page of a new catch, ROLYCOLY"
+dex-01.png,14,ice-average-1-all54,0497.png,GraniteCave_B1F,1:57,"The Pokédex page of a new catch, FURRET"
+dex-01.png,15,ice-average-1-all54,0908.png,MeteorFalls_1F_1R,3:34,"The Pokédex page of a new catch, GLACEON"
+dex-01.png,16,ice-average-1-all54,0929.png,PetalburgWoods,3:40,"The Pokédex page of a new catch, TAILLOW"
+dex-01.png,17,ice-average-1-all54,1084.png,Route112,5:00,"The Pokédex page of a new catch, DELIBIRD"
+dex-01.png,18,ice-average-1-all54,1320.png,Route119,6:59,"The Pokédex page of a new catch, SNORUNT"
+dex-01.png,19,ice-average-1-all54,1946.png,SeafloorCavern_Room3,9:47,"The Pokédex page of a new catch, EMPOLEON"
+dex-01.png,20,ice-average-1-all54,2143.png,ShoalCave_LowTideEntranceRoom,10:20,"The Pokédex page of a new catch, VULPIX_ALOLA"
+dex-02.png,1,ice-average-1-all54,2145.png,ShoalCave_LowTideEntranceRoom,10:21,"The Pokédex page of a new catch, CETODDLE"
+dex-02.png,2,ice-average-1-all54,2279.png,CaveOfOrigin_B1F,11:11,"The Pokédex page of a new catch, ARTICUNO"
+dex-02.png,3,ice-average-1-all54,2281.png,CaveOfOrigin_1F,11:13,"The Pokédex page of a new catch, GLALIE"
+dex-02.png,4,ice-average-2-all54,0145.png,Route102,0:17,"The Pokédex page of a new catch, ZIGZAGOON"
+dex-02.png,5,ice-average-2-all54,0147.png,Route102,0:17,"The Pokédex page of a new catch, EKANS"
+dex-02.png,6,ice-average-2-all54,1226.png,Route118,5:33,"The Pokédex page of a new catch, JYNX"
+dex-02.png,7,ice-average-2-all54,1228.png,Route118,5:35,"The Pokédex page of a new catch, EISCUE_ICE"
+dex-02.png,8,ice-average-2-all54,1476.png,MtPyre_Exterior,6:50,"The Pokédex page of a new catch, ARCTIBAX"
+dex-02.png,9,ice-average-2-all54,1505.png,MtPyre_1F,6:53,"The Pokédex page of a new catch, SANDSHREW_ALOLA"
+dex-02.png,10,ice-average-2-all54,2215.png,Route119,10:18,"The Pokédex page of a new catch, SNOM"
+dex-02.png,11,ice-average-2-all54,2401.png,Route128,11:58,"The Pokédex page of a new catch, CLOYSTER"
+boss-01.png,1,ice-average-0-all54,0233.png,RustboroCity_Gym,0:24,"SNOVER against ROXANNE_1, GEODUDE"
+boss-01.png,2,ice-average-0-all54,0456.png,DewfordTown_Gym,1:16,"SNORUNT against BRAWLY_1, MEDITITE"
+boss-01.png,3,ice-average-0-all54,0618.png,Route110,1:36,"CUBCHOO against MAY_ROUTE_110_TREECKO, ARON"
+boss-01.png,4,ice-average-0-all54,0717.png,MauvilleCity_Gym,2:19,"SNOVER against WATTSON_1, VOLTORB"
+boss-01.png,5,ice-average-0-all54,0911.png,MtChimney,3:14,"SNOVER against MAXIE_MT_CHIMNEY, MIGHTYENA"
+boss-01.png,6,ice-average-0-all54,1130.png,PetalburgCity_Gym,4:44,"MINUN against NORMAN_1, SPINDA"
+boss-01.png,7,ice-average-0-all54,1616.png,MagmaHideout_4F,7:15,"GLALIE against MAXIE_MAGMA_HIDEOUT, MIGHTYENA"
+boss-01.png,8,ice-average-0-all54,1783.png,MossdeepCity_SpaceCenter_2F,8:11,"GLALIE against MAXIE_MOSSDEEP, MIGHTYENA"
+boss-01.png,9,ice-average-0-all54,1895.png,SeafloorCavern_Room9,8:42,"GLALIE against ARCHIE, MIGHTYENA"
+boss-01.png,10,ice-average-0-all54,2293.png,SootopolisCity_Gym_1F,10:38,"ABOMASNOW against JUAN_5, LANTURN"
+boss-01.png,11,ice-average-0-all54,2337.png,TerraCave_End,11:11,"ABOMASNOW against MAXIE_TERRA_CAVE, MIGHTYENA"
+boss-01.png,12,ice-average-0-all54,2370.png,MarineCave_End,11:29,"GLALIE against ARCHIE_MARINE_CAVE, MIGHTYENA"
+boss-01.png,13,ice-average-0-all54,2467.png,LavaridgeTown_Gym_1F,12:28,"ABOMASNOW against FLANNERY_5, CAMERUPT"
+boss-01.png,14,ice-average-0-all54,2508.png,VictoryRoad_1F,13:02,"ABOMASNOW against WALLY_VR_1, RAICHU"
+boss-01.png,15,ice-average-0-all54,2566.png,MossdeepCity_Gym,13:55,"GLALIE against TATE_AND_LIZA_5, CLAYDOL"
+boss-01.png,16,ice-average-0-all54,2599.png,EverGrandeCity,14:23,"GLALIE against MAY_EVER_GRANDE, SKARMORY"
+boss-01.png,17,ice-average-0-all54,2672.png,EverGrandeCity_GlaciasRoom,15:03,"GLALIE against GLACIA, DEWGONG"
+boss-01.png,18,ice-average-0-all54,2728.png,EverGrandeCity_ChampionsRoom,15:22,"GLALIE against WALLACE, WAILORD"
+boss-01.png,19,ice-average-1-all54,0034.png,Route103,0:05,"SWINUB against MAY_ROUTE_103_TORCHIC, TINKATINK"
+boss-01.png,20,ice-average-1-all54,0391.png,RustboroCity,1:01,"CUBCHOO against MAY_RUSTBORO_TORCHIC, PAWNIARD"
+boss-02.png,1,ice-average-1-all54,0656.png,Route110,2:21,"CUBCHOO against MAY_ROUTE_110_TORCHIC, ARON"
+boss-02.png,2,ice-average-1-all54,1355.png,Route119,7:14,"FURRET against MAY_ROUTE_119_TORCHIC, MAGNEZONE"
+boss-02.png,3,ice-average-2-all54,0037.png,Route103,0:06,"SPHEAL against MAY_ROUTE_103_MUDKIP, TINKATINK"
+boss-02.png,4,ice-average-2-all54,0401.png,RustboroCity,0:47,"CUBCHOO against MAY_RUSTBORO_MUDKIP, PAWNIARD"
+boss-02.png,5,ice-average-2-all54,0648.png,Route110,1:59,"CUBCHOO against MAY_ROUTE_110_MUDKIP, ARON"
+boss-02.png,6,ice-average-2-all54,1313.png,Route119,6:03,"GLACEON against MAY_ROUTE_119_MUDKIP, MAGNEZONE"
+levelup-01.png,1,ice-average-0-all54,0100.png,Route102,0:08,The level-up box
