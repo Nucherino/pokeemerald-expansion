@@ -15,11 +15,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 3 | 1.0 | -0.7 | 8.3 |
 | TATE_AND_LIZA | 3 | 2 | 1.7 | 2.3 | 15.0 |
 | JUAN | 3 | 2 | 2.3 | 2.7 | 17.7 |
-| ROXANNE rematch | 1 | 1 | 1.0 | 1.0 | 2.0 |
-| BRAWLY rematch | 1 | 1 | 1.0 | 3.0 | 0.0 |
-| WATTSON rematch | 1 | 1 | 1.0 | 3.0 | 0.0 |
-| FLANNERY rematch | 1 | 1 | 1.0 | 5.0 | 0.0 |
+| ROXANNE rematch | 2 | 1 | 1.0 | 1.0 | 2.0 |
+| BRAWLY rematch | 2 | 2 | 1.0 | 5.5 | 0.0 |
+| WATTSON rematch | 2 | 2 | 1.0 | 4.0 | 3.5 |
+| FLANNERY rematch | 2 | 2 | 1.0 | 5.5 | 0.0 |
 | NORMAN rematch | 1 | 1 | 1.0 | 5.0 | 0.0 |
+| WINONA rematch | 2 | 2 | 1.0 | 7.0 | 0.5 |
 
 ## fire-average-0-all54
 
@@ -122,6 +123,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN rematch, try 1: won** (+5 above; before: 0 wild, 0 trainers, 5 min)
   - DELPHOX:60 SALAZZLE:57 CENTISKORCH:58 TYPHLOSION:63 ROTOM_HEAT:50 SCOVILLAIN:58
   - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **WINONA rematch, try 1: won** (+7 above; before: 1 wild, 0 trainers, 7 min)
+  - SCOVILLAIN:59 SALAZZLE:58 DELPHOX:61 TYPHLOSION:65 ROTOM_HEAT:52 CENTISKORCH:60
+  - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
 
 ## fire-average-2-all54
 
@@ -155,3 +159,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+2 above; before: 10 wild, 34 trainers, 94 min)
   - SCOVILLAIN:56 DARMANITAN_STANDARD:56 CENTISKORCH:57 PYROAR:58 TALONFLAME:56 BLAZIKEN:58
   - against CORSOLA:48 CLAMPERL:46 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **WATTSON rematch, try 1: won** (+5 above; before: 7 wild, 9 trainers, 44 min)
+  - TALONFLAME:60 DARMANITAN_STANDARD:62 CENTISKORCH:62 BLAZIKEN:62 PYROAR:63 SCOVILLAIN:57
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 2 min)
+  - TALONFLAME:60 DARMANITAN_STANDARD:63 CENTISKORCH:62 BLAZIKEN:63 PYROAR:64 SCOVILLAIN:58
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WINONA rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 3 min)
+  - TALONFLAME:60 DARMANITAN_STANDARD:64 CENTISKORCH:63 BLAZIKEN:63 PYROAR:65 SCOVILLAIN:58
+  - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **ROXANNE rematch, try 1: lost** (+7 above; before: 1 wild, 0 trainers, 3 min)
+  - TALONFLAME:60 DARMANITAN_STANDARD:65 CENTISKORCH:63 BLAZIKEN:64 PYROAR:65 SCOVILLAIN:59
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **ROXANNE rematch, try 2: lost** (+8 above; before: 0 wild, 0 trainers, 2 min)
+  - DARMANITAN_STANDARD:65 TALONFLAME:60 CENTISKORCH:64 BLAZIKEN:64 PYROAR:66 SCOVILLAIN:59
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 4 min)
+  - DARMANITAN_STANDARD:65 TALONFLAME:60 CENTISKORCH:64 BLAZIKEN:64 PYROAR:66 SCOVILLAIN:59
+  - against MEDICHAM:56 HAWLUCHA:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58

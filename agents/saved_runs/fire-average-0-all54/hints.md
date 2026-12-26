@@ -5,3 +5,6 @@
 - [9:17, 7 badges, FieryPath] Sky Pillar needs three trials; Scovillain is said to be waiting in ScorchedSlab but the map shows only water and nobody is there. Where is the trial and how do I reach it?
 - [10:05, 8 badges, SootopolisCity_Gym_1F] Victory Road gate: which 3 legendary Pokémon must be faced (Kyogre, Groudon, Ho-Oh, Rayquaza?) and where are they, plus the gym leader rematches.
 - [10:23, 8 badges, Underwater_Route128] Weather Institute scientist says heavy rain over Route 127 and to dive at the dark water near there for the storm legendary; I cannot find the dark water spot on Route 127 or the underwater routes.
+- [11:02, 8 badges, SkyPillar_2F] Sky Pillar: I cannot walk from the 2F entrance to the stairs at the left (door at 3,1) or up to 3F; the go tool says no way on foot. How do I reach Ho-Oh at the top?
+- [11:02, 8 badges, SkyPillar_1F] Sky Pillar 2F: the only way from the arrival stairs (10,2) down into the rest of the tower is row 5 (x 11-13), and every step there drops me back to 1F. How do I cross to the stairs to 3F (door at 3,1 on 2F)?
+- [11:33, 8 badges, SkyPillar_1F] Sky Pillar: how do I get from the 2F/1F floors up to the top where Ho-Oh is? Walking on the floor at row 5 drops me back to 1F, and go says there is no way to SkyPillar_3F.

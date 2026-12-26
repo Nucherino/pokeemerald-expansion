@@ -1,11 +1,13 @@
-# Agent reports, Dec 26 01:10
+# Agent reports, Dec 26 01:25
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (2)
+## Bugs (4)
 
 ### fire-average-0-all54 (8 badges, playing)
 - **10:18 Route119_WeatherInstitute_2F**: Route119_WeatherInstitute_2F: the WeatherScientist's dialogue is cut off mid-sentence ("...the rain stays un…") and does not finish even on a second talk, so the instruction on where to dive is unclear.
+- **11:02 SkyPillar_1F**: SkyPillar_2F: from the arrival stairs at (10,2) every step down into row 5 (tried x=11, x=12, x=13) drops me to SkyPillar_1F at the same column. The only way from the arrival area to the rest of the floor (door to 3F at (3,1)) seems to pass row 5, so Ho-Oh at the top is unreachable. The cracked-floor tiles look like plain floor, with no sign or hint. Tried: go tool (says no way), manual steps around the holes.
+- **11:33 SkyPillar_2F**: Sky Pillar: on 2F the whole row 5 (x 10-13) drops you to 1F when stepped on, and the top-right part of 2F (where the 1F stairs arrive) is walled off from the left side and from the 3F door at (3,1). go() says no way to SkyPillar_3F, and no ladder, ledge, or cuttable obstacle is visible. Ho-Oh (legend 3 of 3) seems unreachable, so Victory Road is blocked. I tried: walking from 1F to 2F via the stairs at (10,1), trying (13,5) and (12,5), and bumping the wall at (8,2).
 
 ### fire-average-1-all54 (8 badges, playing)
 - **2:52 SlateportCity_PokemonCenter_1F**: During a train call on Route 110 (6 wild battles, no shop visit, no trainer loss), money dropped from ¥7646 to ¥6950 (-¥696), and the run ended back at SlateportCity_PokemonCenter_1F with no message explaining the charge or the walk.
@@ -67,7 +69,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:58 DewfordTown_PokemonCenter_1F**: Quest log (START > QUESTS, or SELECT on the start menu): the list shows a NEW tag on every entry and the page says "Open 5 / Done 0", so it is hard to tell which quests are new and which are old. The description box is small and the list is dark text on pale orange, which is hard to read. The change I want: drop the NEW tag on every row, show only a single new-marker on changed quests, and give the description box more room with the quest title in it. Also, the in-game hint says START > QUESTS, but the menu only shows SELECT at the top left, so the hint and the screen disagree.
 - **7:21 FortreeCity_Gym**: Start menu (opened with START): the menu entries are plain text and the POKéNAV, POKéDEX and SAVE rows sit close together with no icons, so it is easy to press one too many times. Its readable as it is; a small icon per row or a highlighted current row would make it quicker to scan.
 
-## Lost, and asked for help (21)
+## Lost, and asked for help (27)
 
 ### fire-average-0-all54 (8 badges, playing)
 - **2:55 MeteorFalls_1F_1R**: Lavaridge is blocked by two Magma grunts at Route 112 before the cable car, and Meteor Falls B1F and Fortree need Surf or Waterfall. What is the next story step after Mauville with 3 badges?
@@ -77,6 +79,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:17 FieryPath**: Sky Pillar needs three trials; Scovillain is said to be waiting in ScorchedSlab but the map shows only water and nobody is there. Where is the trial and how do I reach it?
 - **10:05 SootopolisCity_Gym_1F**: Victory Road gate: which 3 legendary Pokémon must be faced (Kyogre, Groudon, Ho-Oh, Rayquaza?) and where are they, plus the gym leader rematches.
 - **10:23 Underwater_Route128**: Weather Institute scientist says heavy rain over Route 127 and to dive at the dark water near there for the storm legendary; I cannot find the dark water spot on Route 127 or the underwater routes.
+- **11:02 SkyPillar_2F**: Sky Pillar: I cannot walk from the 2F entrance to the stairs at the left (door at 3,1) or up to 3F; the go tool says no way on foot. How do I reach Ho-Oh at the top?
+- **11:02 SkyPillar_1F**: Sky Pillar 2F: the only way from the arrival stairs (10,2) down into the rest of the tower is row 5 (x 11-13), and every step there drops me back to 1F. How do I cross to the stairs to 3F (door at 3,1 on 2F)?
+- **11:33 SkyPillar_1F**: Sky Pillar: how do I get from the 2F/1F floors up to the top where Ho-Oh is? Walking on the floor at row 5 drops me back to 1F, and go says there is no way to SkyPillar_3F.
 
 ### fire-average-1-all54 (8 badges, playing)
 - **1:17 Route104_MrBrineysHouse**: How do I get from Rustboro / Route 104 to Dewford Town before I have Surf? Mr. Briney's house on Route 104 is empty.
@@ -84,6 +89,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:50 JaggedPass**: Next says Team Magma hides on Jagged Pass below Mt Chimney, but I see no Magma grunts on the map after sweeping; where exactly are they?
 - **8:28 Underwater_SeafloorCavern**: Seafloor Cavern entrance room (Underwater_SeafloorCavern, 14x9, submarine hull, water inside, only exit back to Route 128 underwater): no way forward found; Team Aqua not seen. Where do I go next?
 - **10:18 SootopolisCity_PokemonCenter_1F**: Victory Road needs 3 Hoenn legendaries faced (state says Legends faced 0 of 3) and 4 gym-leader rematches; I don't see where the legendary encounters are triggered or what the LEGENDS entry in the log lists.
+- **11:19 FortreeCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokemon faced; I have faced 1 of 3. Which legendaries are left to face in this hack and where are they?
+- **11:22 FortreeCity_PokemonCenter_1F**: Victory Road opens after facing 3 legendary Pokemon; I have faced 1 of 3. Where are the other legendaries and which ones are they in this hack?
 
 ### fire-average-2-all54 (8 badges, playing)
 - **1:07 Route116**: Team Aqua stole Devon's goods and the quest says chase the thief east along Route 116, but I can't find the thief or a way east to Verdanturf; the Route 116 explorer finds only dead ends and doors (Rusturf Tunnel at both ends).
@@ -95,4 +102,5 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **11:24 SootopolisCity_PokemonCenter_1F**: After reaching the top of Sky Pillar (Wallace event, 'HO-OH should be farther up'), the quest log still says climb the Sky Pillar and return to Sootopolis. What is the next story step?
 - **11:40 SootopolisCity_Gym_1F**: Victory Road needs 3 legendary Pokémon faced (Legends 0 of 3) plus 4 gym leader rematches. Which legendaries are these and where are they now?
 - **11:52 EverGrandeCity**: Where is Wallace and where are the legendary Pokemon (Groudon, Kyogre, Rayquaza) for the Victory Road gate; go(WALLACE) keeps routing to Ever Grande City, which only says Victory Road is closed.
+- **12:05 MauvilleCity_PokemonCenter_1F**: Victory Road is locked: the quest log says to face 3 legendary Pokémon and beat 4 Gym Leaders again, but it doesn't say which legendaries or where they are. Which legends are left to face in this hack?
 

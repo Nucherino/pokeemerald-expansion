@@ -6,3 +6,5 @@
 - [10:43, 7 badges, SootopolisCity_PokemonCenter_1F] In Sootopolis City after the Rayquaza/Groudon-Kyogre scene: where is Steven or Wallace, and how do I reach the Cave of Origin? Go says no way to Cave of Origin on foot or surf.
 - [11:24, 7 badges, SootopolisCity_PokemonCenter_1F] After reaching the top of Sky Pillar (Wallace event, 'HO-OH should be farther up'), the quest log still says climb the Sky Pillar and return to Sootopolis. What is the next story step?
 - [11:40, 8 badges, SootopolisCity_Gym_1F] Victory Road needs 3 legendary Pokémon faced (Legends 0 of 3) plus 4 gym leader rematches. Which legendaries are these and where are they now?
+- [11:52, 8 badges, EverGrandeCity] Where is Wallace and where are the legendary Pokemon (Groudon, Kyogre, Rayquaza) for the Victory Road gate; go(WALLACE) keeps routing to Ever Grande City, which only says Victory Road is closed.
+- [12:05, 8 badges, MauvilleCity_PokemonCenter_1F] Victory Road is locked: the quest log says to face 3 legendary Pokémon and beat 4 Gym Leaders again, but it doesn't say which legendaries or where they are. Which legends are left to face in this hack?

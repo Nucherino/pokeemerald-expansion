@@ -88,3 +88,18 @@
 - [10:17, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [10:17, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: SCOVILLAIN:56 CENTISKORCH:55 DELPHOX:56 TYPHLOSION:58 ROTOM_HEAT:45 SALAZZLE:54.
 - [10:17, 8 badges, SootopolisCity_Gym_1F] [10:30, 8 badges, SootopolisCity_Gym_1F] Juan beaten (Rain Badge, TM95 Hydro Pump). Winners: Kingdra fought by Scovillain Giga Drain + Typhlosion Earthquake (TM86 taught; Energy Ball/Thunderbolt not learnable by Typhlosion/Delphox). Walrein Surf wrecks fire types (2x). Item in battle uses PARTY number not battle slot (wasted a Hyper Potion on wrong mon). Next: Ever Grande / Victory Road for 8th badge already, then Elite Four. Need Water-resistant (Grass) attackers.
+- [10:29, 8 badges, FortreeCity_PokemonCenter_1F] Took over at Route119_WeatherInstitute_2F. 8 badges (Juan beaten, Rain Badge). Team: Centiskorch L56, Salazzle L55, Delphox L57, Typhlosion L59, Rotom-Heat L47, Scovillain L56 (holding Scovillainite). Next: Victory Road needs 3 legendaries faced (1/3) and 4 gym leaders rematched (0/4: Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan).
+- [10:32, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: CENTISKORCH:56 SALAZZLE:55 DELPHOX:57 TYPHLOSION:59 ROTOM_HEAT:47 SCOVILLAIN:56. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:34, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:42, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: DELPHOX:58 SALAZZLE:55 CENTISKORCH:56 TYPHLOSION:61 ROTOM_HEAT:47 SCOVILLAIN:57. Theirs: MEDICHAM:56 HAWLUCHA:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [10:45, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [10:50, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: SCOVILLAIN:57 SALAZZLE:56 CENTISKORCH:57 TYPHLOSION:61 ROTOM_HEAT:48 DELPHOX:59. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:53, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:56, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: DELPHOX:60 SALAZZLE:57 CENTISKORCH:58 TYPHLOSION:63 ROTOM_HEAT:49 SCOVILLAIN:57. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:58, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:04, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: DELPHOX:60 SALAZZLE:57 CENTISKORCH:58 TYPHLOSION:63 ROTOM_HEAT:50 SCOVILLAIN:58. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [11:08, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [11:16, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: SCOVILLAIN:59 SALAZZLE:58 DELPHOX:61 TYPHLOSION:65 ROTOM_HEAT:52 CENTISKORCH:60. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [11:18, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [11:24, 8 badges, Route119] (auto) Caught: MAGMAR:61. Party: CENTISKORCH:61 SALAZZLE:59 DELPHOX:61 TYPHLOSION:65 ROTOM_HEAT:52 SCOVILLAIN:59.
+- [12:05, 8 badges, MauvilleCity_PokemonCenter_1F] [11:xx, 8 badges, MauvilleCity_PokemonCenter] Killed wild VOLCANION in MarineCave_End (Salazzle Venoshock). Legends done. Healed. Next: Victory Road / Ever Grande, then League. Team: Typhlosion L68, Delphox L65, Salazzle L62, Centiskorch L63, Scovillain L61, Rotom Heat L55.
