@@ -1,15 +1,18 @@
-# Agent reports, Dec 26 00:25
+# Agent reports, Dec 26 00:40
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (1)
+## Bugs (2)
 
 ### psychic-average-1-all54 (7 badges, playing)
 - **8:09 SootopolisCity**: Quest log line stays stuck on 'DIVE on ROUTE 128 ... to reach the SEAFLOOR CAVERN' even after I visited the Seafloor Cavern (a tiny room with the submarine, nothing to do) and Underwater Route 128. Nothing in the cavern advanced the story, so I could not tell what the next real step was.
 
+### psychic-average-2-all54 (8 badges, playing)
+- **8:31 CaveOfOrigin_B1F**: After the Latias fight, state and the go report list Medicham and Reuniclus at 0 HP (0/148, 0/201), while the party screen image shows them full. Possibly a display bug in the HP readout; no real faint message appeared.
+
 ## Issues (3)
 
-### psychic-average-0-all54 (7 badges, playing)
+### psychic-average-0-all54 (8 badges, playing)
 - **1:59 MauvilleCity**: Wally's Butterfree (L18, Bug/Psychic) at Mauville wiped a six-Pokémon team of L20-25 Psychic types: Bug moves are super effective on every Psychic here, and Giga Drain heals it back, while Psychic moves are halved by its Psychic typing. Our only neutral attacks are Normal moves (Pound, Headbutt), so the monotype team has almost no answer to Bug/Psychic; a mid-game rival fight like this needs a Psychic-type answer or a tip.
 
 ### psychic-average-1-all54 (7 badges, playing)
@@ -20,13 +23,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (19)
+## Reviews (20)
 
-### psychic-average-0-all54 (7 badges, playing)
+### psychic-average-0-all54 (8 badges, playing)
 - **2:26 MauvilleCity_Gym**: Badge 3 (Dynamo) so far: the Mauville gym trainers were fine, and Wattson's Voltorb/Magneton team was an easy win for Psychic types. Wally's rematch in Mauville was a fair climb with the Gallade. Pleasant pacing, the door-trap gimmick was fun to read about.
 - **3:50 LavaridgeTown_Gym_1F**: Score 4 of 5. The Route 110 to Lavaridge stretch was fun: Meteor Falls trial gave a strong Espeon, and Flannery's fire team is a real test for a Psychic-type team. Dragged a bit when Butterfree was a poor pick (Bug is resisted by Fire, which I should have checked). The Flannery fight made Torkoal's Overheat/Lava Plume a clear threat; the switch-in order (a healthy fast Pokémon is key) was a satisfying puzzle. Monotype Psychic feels good: Psychic-type attacks are strong, but Bug-type partners are a liability against Fire gyms.
 - **4:10 PetalburgCity_WallysHouse**: Badge 5 (Balance) won vs Norman with Psychic team in about 23 turns. Fine fight, Dad's gym felt like a story beat. Psychic on the Normal-type gym is smooth; the team is carried by Hypno, Grumpig and Kadabra. The Vs. Seeker and Surf arriving after the badge are welcome.
 - **5:38 FortreeCity_PokemonCenter_1F**: 8/10 for the Monotype run so far: the Psychic-type team feels strong and fun, with Hypno, Grumpig and Alakazam carrying well, and the Gym trainers before each leader are a fair warm-up. The Fortree gym path was a nice surprise (the invisible Kecleon, solved with the Devon Scope), though a first-time player would need a hint for that. Winona's double-battle team (Jumpluff, Swellow, Pelipper, Tropius) was a real test, and her gym trainers are less interesting than the leader. Route 120's trainer chain felt long but the fights were quick.
+- **9:09 SootopolisCity_Gym_1F**: 8/10. Juan's Gym was a real fight: his Water team hits hard and our Psychic team had to rotate, which felt earned. The Sky Pillar trials and the Maxie/Archie scenes gave the late game a good sense of story. Team-building with a single type is satisfying, and Shock Wave/Psychic coverage kept Water foes manageable. Slight drag: the Gym's legendary-trial requirement appears only at the very end, so it was a surprise for the player.
 
 ### psychic-average-1-all54 (7 badges, playing)
 - **0:57 RustboroCity_Gym**: Score 4 of 5. Beating Roxanne with an all-Psychic team felt satisfying, and the Stone Badge and Rock Tomb TM are a nice reward. The early game is tight: Roxanne's Amaura Take Down knocked out two of my Pokémon, so the first Gym needed a fresh Pokémon to finish. The team is fun to build around, and catching Spoink and Ralts on Route 104 helped a lot. Psychic being neutral against Rock makes Gym 1 feel a bit random, with the teammate who comes in deciding the fight.
@@ -49,7 +53,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (4)
 
-### psychic-average-0-all54 (7 badges, playing)
+### psychic-average-0-all54 (8 badges, playing)
 - **3:50 LavaridgeTown_PokemonCenter_1F**: Pokédex INFO page (Butterfree): the "Weak to" row sits under the picture as tiny, cramped chips labelled with abbreviations (Fly, Roc, Bug, Gho, Fir, Dar), hard to read and easy to misread. Change: show full type names in full-size chips (wrap to a second line if needed), like the BUG/PSYCHIC chips above, and a bigger weakness heading. Also the list page's PSYCHIC chip is squashed to "PSYCHC". Otherwise the AREA and STATS pages read well.
 
 ### psychic-average-1-all54 (7 badges, playing)
@@ -59,13 +63,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### psychic-average-2-all54 (8 badges, playing)
 - **4:44 FortreeCity_Gym**: QUESTS screen: every entry carries a NEW tag and the header says "Open 7 / Done 0" even after the Feather Badge, so the NEW tags never clear and it's unclear what counts as done. Only five entries show at once with a thin scrollbar, and the long text box is tight. Suggest clearing NEW after reading, marking finished quests as done with a check, and showing the full list or a page count.
 
-## Lost, and asked for help (16)
+## Lost, and asked for help (18)
 
-### psychic-average-0-all54 (7 badges, playing)
+### psychic-average-0-all54 (8 badges, playing)
 - **0:07 LittlerootTown_ProfessorBirchsLab**: After getting the starter, the quest says to meet Prof. Birch's child on Route 103 north of Oldale, but I walked all of Route 103 and only found a boy who says he is tired; the rival never appeared and I have no Poke Balls.
 - **3:11 FallarborTown_PokemonCenter_1F**: Route 112 is blocked by two Team Magma grunts before the cable car, and the game says to come back after Team Magma at Meteor Falls; Fortree also says a field move is needed. Where should I go next for the 4th badge?
 - **8:05 Underwater_SeafloorCavern**: In the Seafloor Cavern under Route 128 there is only a submarine (SUBMARINE EXPLORER 1) blocking the north; the state says TEAM AQUA went ashore but I can't see where to go next.
 - **8:50 SkyPillar_Top**: On SkyPillar_Top, Mewtwo ('the awakened MEWTWO set off') ran away out of reach and I can't find a path up to it; the tiles above the wall row at y=3 look closed.
+- **9:09 SootopolisCity_PokemonCenter_1F**: Victory Road needs three legendary Pokemon faced first; the quest log says 'Legends faced: 0 of 3' but does not say which legends or where they are.
 
 ### psychic-average-1-all54 (7 badges, playing)
 - **0:59 Route104_MrBrineysHouse**: How do I reach Dewford Town for Brawly's gym? The go tool says no road yet, and Mr. Briney's house on Route 104 has nobody inside to ask for the boat.
@@ -82,4 +87,5 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:23 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern after diving on Route 128 there is only a submarine and a dead-end pool; the quest log says Team Aqua went under the sea, and Archie's Marine Cave is not reachable by go.
 - **8:13 SkyPillar_Top**: On Sky Pillar top, Mewtwo 'set off' and moved out of reach, and the way up from the top floor is blocked; the quest says climb the Sky Pillar to its top, but I can't find the route past the walls.
 - **8:25 SootopolisCity_PokemonCenter_1F**: Victory Road is gated: it opens after facing 3 legendary Pokémon and beating the 4 gym leaders again. Where are the legendaries and what is the first step?
+- **9:33 FortreeCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokemon faced (1 of 3 done); where are the legendary encounters in this hack and which one counts, and I have no LEGENDS entry in my notes.
 

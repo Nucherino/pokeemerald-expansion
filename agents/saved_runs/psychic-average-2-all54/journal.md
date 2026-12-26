@@ -66,3 +66,12 @@
 - [8:00, 7 badges, Route127] (auto) Caught: BRUXISH:49. Party: GRUMPIG:61 SLOWPOKE_GALAR:52 GARDEVOIR:50 MEDICHAM:53 HATTERENE:48 REUNICLUS:51.
 - [8:19, 7 badges, SootopolisCity] [7:59+, 7 badges, SootopolisCity] Story: Maxie/Archie/Wallace cutscene done (Wallace gave HM07 Waterfall). Next: Juan's gym (Sootopolis) for badge 8. Healing first.
 - [8:20, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: REUNICLUS:53 SLOWPOKE_GALAR:54 GARDEVOIR:51 MEDICHAM:54 HATTERENE:49 GRUMPIG:63. Theirs: CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58.
+- [8:24, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: REUNICLUS:54 SLOWPOKE_GALAR:54 GARDEVOIR:52 MEDICHAM:56 HATTERENE:50 GRUMPIG:63. Theirs: CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58.
+- [8:24, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:24, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: REUNICLUS:54 SLOWPOKE_GALAR:55 GARDEVOIR:52 MEDICHAM:56 HATTERENE:50 GRUMPIG:64.
+- [8:24, 8 badges, SootopolisCity_Gym_1F] [8:24, 8 badges, SootopolisCity_Gym_1F] Beat Juan (Rain Badge), got TM95 Hydro Pump. Party: Grumpig L64, Slowpoke-Galar L55 (Surf), Gardevoir L52, Medicham L56, Hatterene L50, Reuniclus L54. Next: Victory Road needs 3 legendaries faced (0/3) and 4 gym leaders rematched (0/4: Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan) before it opens. Heal first, then plan the legend/rematch route.
+- [8:33, 8 badges, Route120] (auto) Caught: BEHEEYEM:61. Party: GRUMPIG:65 SLOWPOKE_GALAR:56 GARDEVOIR:53 MEDICHAM:56 HATTERENE:51 REUNICLUS:54.
+- [8:44, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GRUMPIG:66 SLOWPOKE_GALAR:57 GARDEVOIR:54 MEDICHAM:57 HATTERENE:52 REUNICLUS:56. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [8:46, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [8:49, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: GRUMPIG:66 SLOWPOKE_GALAR:58 GARDEVOIR:56 MEDICHAM:59 HATTERENE:53 REUNICLUS:57. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [8:53, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.

@@ -1,3 +1,5 @@
 - [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] After getting the starter, the quest says to meet Prof. Birch's child on Route 103 north of Oldale, but I walked all of Route 103 and only found a boy who says he is tired; the rival never appeared and I have no Poke Balls.
 - [3:11, 3 badges, FallarborTown_PokemonCenter_1F] Route 112 is blocked by two Team Magma grunts before the cable car, and the game says to come back after Team Magma at Meteor Falls; Fortree also says a field move is needed. Where should I go next for the 4th badge?
 - [8:05, 7 badges, Underwater_SeafloorCavern] In the Seafloor Cavern under Route 128 there is only a submarine (SUBMARINE EXPLORER 1) blocking the north; the state says TEAM AQUA went ashore but I can't see where to go next.
+- [8:50, 7 badges, SkyPillar_Top] On SkyPillar_Top, Mewtwo ('the awakened MEWTWO set off') ran away out of reach and I can't find a path up to it; the tiles above the wall row at y=3 look closed.
+- [9:09, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road needs three legendary Pokemon faced first; the quest log says 'Legends faced: 0 of 3' but does not say which legends or where they are.

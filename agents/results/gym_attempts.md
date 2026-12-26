@@ -14,7 +14,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 3 | 1.0 | 4.3 | 0.7 |
 | WINONA | 3 | 2 | 1.3 | -0.7 | 4.0 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 6.3 | 8.3 |
-| JUAN | 1 | 1 | 1.0 | 5.0 | 7.0 |
+| JUAN | 2 | 1 | 1.5 | 5.5 | 8.0 |
+| WATTSON rematch | 1 | 1 | 1.0 | 8.0 | 3.0 |
+| FLANNERY rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
+| NORMAN rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
+| ROXANNE rematch | 1 | 1 | 1.0 | 10.0 | 1.0 |
+| BRAWLY rematch | 1 | 1 | 1.0 | 10.0 | 0.0 |
 
 ## psychic-average-0-all54
 
@@ -39,6 +44,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+6 above; before: 9 wild, 53 trainers, 121 min)
   - GRUMPIG:55 HYPNO:51 BUTTERFREE:49 ESPEON:48 ALAKAZAM:52 JYNX:49
   - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: lost** (+5 above; before: 9 wild, 27 trainers, 75 min)
+  - GRUMPIG:63 HYPNO:56 ESPEON:54 ALAKAZAM:57 CHIMECHO:55 WYRDEER:55
+  - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **JUAN, try 2: won** (+6 above; before: 0 wild, 0 trainers, 3 min)
+  - GRUMPIG:64 HYPNO:56 ESPEON:54 ALAKAZAM:57 CHIMECHO:56 WYRDEER:55
+  - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
 
 ## psychic-average-1-all54
 
@@ -99,3 +110,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+5 above; before: 7 wild, 34 trainers, 80 min)
   - REUNICLUS:54 SLOWPOKE_GALAR:54 GARDEVOIR:52 MEDICHAM:56 HATTERENE:50 GRUMPIG:63
   - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **WATTSON rematch, try 1: won** (+8 above; before: 3 wild, 4 trainers, 19 min)
+  - GRUMPIG:66 SLOWPOKE_GALAR:57 GARDEVOIR:54 MEDICHAM:57 HATTERENE:52 REUNICLUS:56
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 2 min)
+  - GRUMPIG:66 SLOWPOKE_GALAR:58 GARDEVOIR:56 MEDICHAM:59 HATTERENE:53 REUNICLUS:57
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **NORMAN rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 3 min)
+  - GRUMPIG:66 SLOWPOKE_GALAR:58 GARDEVOIR:57 MEDICHAM:59 HATTERENE:53 REUNICLUS:57
+  - against DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **ROXANNE rematch, try 1: won** (+10 above; before: 1 wild, 0 trainers, 3 min)
+  - HATTERENE:54 SLOWPOKE_GALAR:59 GARDEVOIR:57 MEDICHAM:60 REUNICLUS:58 GRUMPIG:68
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+10 above; before: 0 wild, 8 trainers, 8 min)
+  - REUNICLUS:59 SLOWPOKE_GALAR:60 GARDEVOIR:58 MEDICHAM:61 HATTERENE:54 GRUMPIG:68
+  - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58

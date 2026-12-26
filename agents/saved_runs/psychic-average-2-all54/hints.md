@@ -3,3 +3,4 @@
 - [6:14, 6 badges, LilycoveCity] Next says Team Aqua hides in the cove of Lilycove and to SURF to its cave, but I cannot Surf onto any water from the Lilycove shore (walking east into the water next to the Harbor is blocked); the route to Route 124 is blocked by a Team Aqua Wailmer.
 - [7:23, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern after diving on Route 128 there is only a submarine and a dead-end pool; the quest log says Team Aqua went under the sea, and Archie's Marine Cave is not reachable by go.
 - [8:13, 7 badges, SkyPillar_Top] On Sky Pillar top, Mewtwo 'set off' and moved out of reach, and the way up from the top floor is blocked; the quest says climb the Sky Pillar to its top, but I can't find the route past the walls.
+- [8:25, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road is gated: it opens after facing 3 legendary Pokémon and beating the 4 gym leaders again. Where are the legendaries and what is the first step?
