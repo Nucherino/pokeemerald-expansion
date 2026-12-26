@@ -8,3 +8,4 @@
 - [10:34, 8 badges, MossdeepCity_PokemonCenter_1F] Where are the three legendary Pokémon for the Victory Road requirement (Legends faced 0 of 3)? The state says the LEGENDS entry in the log says where they are, but I don't see that entry.
 - [10:52, 8 badges, PetalburgCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokémon faced (Legends faced: 1 of 3). Which legendaries are available, where are they, and which one was already faced?
 - [12:09, 8 badges, EverGrandeCity_PokemonCenter_1F] Wally on Victory Road (WALLY_VR_1) beat us twice: Grimmsnarl Play Rough wrecks our all-Dark team. What is the best way through, and which of our Pokemon should lead?
+- [13:04, 8 badges, EverGrandeCity] Victory Road (Ever Grande) keeps looping back outside; the way west past the breakable rocks and boulders at the south of VictoryRoad_B1F seems blocked, and the League is not reachable by go.

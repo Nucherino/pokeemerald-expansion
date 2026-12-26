@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 01:40
+# Agent reports, Dec 26 01:55
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -8,7 +8,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:15 Route120**: catch: for a wild Dark-type Absol at 40% HP it threw all remaining Balls (Great, Premier, 2 Poke) across successive calls, each reported as 'Balls: 1 thrown, left none', and missed every one, so 4 Balls went with no capture. Missing the ball count (ball limit per call) makes it look like only one Ball was used. Please check that the throws and the Ball count are right.
 - **10:15 Route116**: After heal at Rustboro Pokemon Center (reply said Healed), then go to Route 116, state still showed ZOROARK 0/147 HP; the heal may not have covered the party (Zoroark fainted during a train run just before). Untested cause; the Center reply and the party HP disagreed.
 
-## Issues (16)
+## Issues (17)
 
 ### dark-average-0-all54 (8 badges, playing)
 - **0:24 RustboroCity_PokemonCenter_1F**: Rustboro Gym: the trainer JOSH (Geodude L11) at the gym entrance beat a team of Houndour L11, Purrloin L9, Poochyena L9 in 8 turns. Rock-type gym trainers hit hard against an all-DARK team with mostly Normal moves; a DARK-type run may need extra levels or moves before Roxanne. Not a bug, just a steep early wall.
@@ -23,6 +23,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **2:28 SlateportCity_OceanicMuseum_1F**: Dock sent me to deliver the Devon goods to CAPT. STERN, but Stern was not in the Shipyard or in the Oceanic Museum 2F (only a disguised Team Aqua grunt there). The parcel vanished after beating that grunt and the quest moved on to Wattson with no sign of Stern; the handover is unclear to the player. Stern should be visibly placed in the museum, or the Dock/grunt text should say what happened.
 - **7:01 Route119**: Wild Qwilfish Hisui (Lv42) on Route 119: throwing 5 Balls (the catch call used all Poke Balls, Premier and Great included) did not catch it, and the bag then showed no Balls at all, although earlier it listed 3 Poke Balls. The Ball throws at full HP are wasted; the catch call should weaken first or stop when the Balls run out.
 - **11:44 SootopolisCity_Gym_1F**: Juan's Ludicolo (Lv55) KO'd my full-HP Sharpedo (161 HP) with one Giga Drain marked super effective, and Greninja died to one Giga Drain from 107 HP, so the Grass attacks feel far too strong for a Lv55 boss.
+- **13:18 RustboroCity_PokemonCenter_1F**: Brawly's rematch is a wall for a pure Dark-type team: Fighting hits every Dark/Water Pokemon for 2x, and Brawly's Medicham, Mienshao and Machamp one-shot our 185-196 HP Pokemon at L62-69 with Close Combat, while our Dark moves do half damage to Fighting types. Lost twice in Rustboro-side tries and again at Dewford (9 turns); no team member could counter it. Suggest a tool-friendly counter (a Flying or Psychic move, or lower Brawly's levels in the rematch) for Dark monotype runs.
 
 ### dark-average-2-all54 (8 badges, playing)
 - **2:16 Route112**: Route 112: two Magma grunts at (26,30)/(27,30) block the only road to Lavaridge and the cable car. They just repeat 'we're not to let anyone pass' and never start a battle when talked to or walked into. The travel tool says to come back after Meteor Falls, so the road is closed by story and the grunts give no way past. Nothing in the game says that clearly to the player.
@@ -76,7 +77,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:20 MossdeepCity_PokemonCenter_1F**: PokéNav > HOENN MAP (full view): the map is hard to read. Icons for towns, the player's position and the visited/unvisited spots look alike, the name box covers the sea in the bottom right, and there is no legend or highlight for places you can Fly to. Change: a small legend (town, Pokémon Center, gym, unvisited) and a cursor that marks the current position clearly, plus a mark on the flyable towns.
 - **11:58 EverGrandeCity_PokemonCenter_1F**: Battle text during Zorark's switch-in: game said "You're in charge, Liepard!" and then "Liepard used Night Daze" while the battle panel showed ZOROARK. Illusion makes the battle log name the wrong Pokémon, which is confusing for the player; the log should name the Pokémon that actually moved.
 
-## Lost, and asked for help (30)
+## Lost, and asked for help (34)
 
 ### dark-average-0-all54 (8 badges, playing)
 - **2:07 SlateportCity_SternsShipyard_1F**: Capt. Stern went off somewhere after DOCK asked me to find him with Devon's goods; I don't know where he is in Slateport.
@@ -87,6 +88,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:00 EverGrandeCity_PokemonCenter_1F**: Victory Road is closed until you face 3 Hoenn legendary Pokémon (Legends faced 0 of 3) and rematch 4 Gym Leaders; the state does not say where the legends are, and it is unclear which ones count and how to reach them.
 - **10:22 Underwater_Route126**: Where are the 2nd and 3rd legendary Pokémon for Victory Road (Weather Institute scientist talks about rain on Route 127, dive at dark water)? I explored Underwater Route 127, 128 and 126 near the dive spots and saw none yet.
 - **10:50 CaveOfOrigin_B1F**: Victory Road gate needs 3 legendary Pokémon faced; the note said Cave of Origin B1F at 9,13 holds one but nothing is there. Where are the Hoenn legends I must face, and what triggers them?
+- **12:00 DewfordTown_PokemonCenter_1F**: Quest says Victory Road opens after facing 3 legendary Pokemon (2 of 3 done) and beating 4 gym leaders again; which legendary is still missing and where is it, and does Brawly's rematch count or is it still needed?
+- **12:15 MauvilleCity_PokemonCenter_1F**: Where is the third legendary Pokemon for the Victory Road gate, and which legends have I already faced? The quest log only says 2 of 3 faced.
 
 ### dark-average-1-all54 (8 badges, playing)
 - **0:06 Route103**: Quest says meet Prof. Birch's child on Route 103 north of Oldale Town, but I walked Route 103 and only found trainers named boy, no child; where exactly is the rival?
@@ -101,6 +104,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:41 SootopolisCity**: In Sootopolis City, Archie stands in front of the Gym door and only says Kyogre is not responding; Maxie says Groudon; the quest log says to climb Sky Pillar then return to Sootopolis, which we did, but no Rayquaza or next step appears.
 - **11:45 SootopolisCity_PokemonCenter_1F**: Victory Road needs 3 Hoenn legendary Pokémon faced; the quest log says LEGENDS shows where they are, but I don't know where to find them or what the log entry says.
 - **12:11 Underwater_Route105**: Route 105 rain: the Weather Institute scientist says to dive at the dark water; I dove at Route 105's dive spot into Underwater_Route105 and Marine Cave, but the cave's northern dead end (9,5) is blocked by something unseen and no legendary appears. Where is the legendary?
+- **12:32 Route118**: The Weather Institute scientist on Route 119 says a drought is recorded on Route 118 and to go there and look for a cave mouth. I am on Route 118 but the only door-like tile (next to the berry trees at the west) does not open. Where is the cave mouth?
 
 ### dark-average-2-all54 (8 badges, playing)
 - **2:49 Route112**: The route to LavaridgeTown and its Gym is blocked: the go/route says two MAGMA grunts before the cable car on Route 112 must be dealt with, and to come back after Team Magma at Meteor Falls. Where is the story event, and how do I reach Lavaridge Gym?
@@ -113,4 +117,5 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:34 MossdeepCity_PokemonCenter_1F**: Where are the three legendary Pokémon for the Victory Road requirement (Legends faced 0 of 3)? The state says the LEGENDS entry in the log says where they are, but I don't see that entry.
 - **10:52 PetalburgCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokémon faced (Legends faced: 1 of 3). Which legendaries are available, where are they, and which one was already faced?
 - **12:09 EverGrandeCity_PokemonCenter_1F**: Wally on Victory Road (WALLY_VR_1) beat us twice: Grimmsnarl Play Rough wrecks our all-Dark team. What is the best way through, and which of our Pokemon should lead?
+- **13:04 EverGrandeCity**: Victory Road (Ever Grande) keeps looping back outside; the way west past the breakable rocks and boulders at the south of VictoryRoad_B1F seems blocked, and the League is not reachable by go.
 
