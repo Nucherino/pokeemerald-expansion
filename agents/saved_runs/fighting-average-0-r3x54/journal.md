@@ -1,0 +1,90 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIGHTING, starter RIOLU:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: MACHOP:4. Party: RIOLU:8 MACHOP:4.
+- [0:09, 0 badges, Route103] (auto) Caught: MAKUHITA:3. Party: RIOLU:8 MACHOP:4 MAKUHITA:3.
+- [0:09, 0 badges, Route103] Started with Riolu (Fighting). Got Pokedex, Exp Share, 5 balls from rival May after beating her on Route 103 (Togepi). Caught Machop and Makuhita on Route 103. Next: Petalburg Gym (father Norman, Normal type), via Route 104. Note: Oldale man blocks west until something.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: RIOLU:14 MACHOP:13 MAKUHITA:12. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: RIOLU:15 MACHOP:14 MAKUHITA:14.
+- [0:28, 1 badges, RustboroCity_Gym] Badge 1 (Stone) earned from Roxanne. Party: Riolu L15, Machop L13, Makuhita L13 (Makuhita knows Force Palm). Healed at Rustboro PC. Next: Route 116/ Dewford route or Petalburg Gym (Norman) - Norman's gym is open in Petalburg. Need more Fighting catches (Mankey, Machop, Makuhita). Great Ball obtained.
+- [0:43, 1 badges, Route116] Resumed on Route116 at L18/16/16, 1 badge. Story: Team Aqua stole Devon's goods; chasing thief east on Route 116. Plan: follow story, catch Fighting types (Mankey, Hariyama line, etc).
+- [0:51, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: WIGGLYTUFF:17 TOGEPI:19. Party: RIOLU:18 MACHOP:17 MAKUHITA:16.
+- [0:59, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MACHOP:18 MAKUHITA:17 RIOLU:19. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:02, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: MACHOP:19 MAKUHITA:18 RIOLU:19.
+- [1:22, 1 badges, PetalburgCity_PokemonCenter_1F] Petalburg: Norman's gym needs 4 badges (Dad says so). Lost to Brawly at L19 earlier; grinding on Route 104 to ~L23-24 (Machop L22, Riolu L23, Makuhita L21). Plan: return to Dewford and beat Brawly (Fighting team; Knock Off (Dark) hits Fighting/Psychic well).
+- [1:29, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: MAKUHITA:21 MACHOP:23 RIOLU:24. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:30, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:30, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MAKUHITA:22 MACHOP:23 RIOLU:24.
+- [1:31, 2 badges, DewfordTown_Gym] [Dewford] Badge 2 (Knuckle) won vs Brawly. Team: Machop L23, Makuhita L22 (Bulk Up TM44 learned/owned), Riolu L24 (Vacuum Wave, Rock Smash). Next: quest says deliver Mr. Stone's letter to STEVEN in Granite Cave (Route 106 area near Dewford). Then Norman needs 4 badges. Note: Dark (Knock Off) is NOT super effective vs Fighting; only vs Psychic/Ghost.
+- [1:33, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: MURKROW:20. Party: RIOLU:24 MACHOP:23 MAKUHITA:22.
+- [1:34, 2 badges, GraniteCave_StevensRoom] [1:35, 2 badges, GraniteCave_StevensRoom] Delivered Mr. Stone's letter to Steven; got TM23 Brick Break, Steven in PokeNav. Next: heal, head for Mauville/Wattson gym (3rd badge), catch Fighting types on the way.
+- [1:47, 2 badges, Route110] (auto) Caught: CRABRAWLER:21. Party: RIOLU:26 MACHOP:25 HARIYAMA:24 CRABRAWLER:21.
+- [2:00, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: MACHOP:27 RIOLU:27 HARIYAMA:26 CRABRAWLER:24. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:04, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25. Party: MACHOP:27 LUCARIO:28 HARIYAMA:26 CRABRAWLER:24.
+- [2:04, 2 badges, MauvilleCity_PokemonCenter_1F] [1:50, 2 badges, MauvilleCity_PokemonCenter_1F] Lost to WATTSON (gym, Mauville) in 20 turns on auto (Chinchou, Emolga, Electrike, Manectric L22-25). Riolu evolved to LUCARIO L28. Caught CRABRAWLER L21 (Fighting). Party: Lucario 28, Hariyama 26, Machop 27, Crabrawler 24. Retry with manual battle, Hariyama leading. Rival WALLY beaten in Mauville.
+- [2:05, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: HARIYAMA:26 LUCARIO:28 MACHOP:27 CRABRAWLER:24. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:05, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: HARIYAMA:26 LUCARIO:28 MACHOP:27 CRABRAWLER:24. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:07, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:07, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HARIYAMA:27 LUCARIO:29 MACHOP:27 CRABRAWLER:25.
+- [2:08, 3 badges, MauvilleCity_Gym] [2:10, 3 badges, Mauville] Won Wattson's gym (Dynamo Badge, TM41 Volt Switch). Hard fight: Electric team; rotated Hariyama->Lucario->Machop. Team: Hariyama 27, Lucario 29, Machop 27, Crabrawler 25. Next: Norman's gym needs 4 badges (Petalburg). Check quest log for the 4th badge route.
+- [2:33, 3 badges, Route114] (auto) Caught: SCRAGGY:27. Party: HARIYAMA:30 LUCARIO:31 CRABRAWLER:28 MACHOKE:30 SCRAGGY:27.
+- [2:55, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: HARIYAMA:32 LUCARIO:33 CRABRAWLER:31 MACHOKE:32 SCRAGGY:28. Theirs: PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34.
+- [2:59, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:59, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: HARIYAMA:32 LUCARIO:34 CRABRAWLER:31 MACHOKE:32 SCRAGGY:29.
+- [3:00, 4 badges, LavaridgeTown_PokemonCenter_1F] [2:5x, 4 badges, Lavaridge Gym] Beat Flannery (Heat Badge, TM99 Overheat). Team: Hariyama 32, Lucario 33, Crabrawler 31, Machoke 32, Scraggy 28. Next: Team Magma/Aqua story, then Norman (Petalburg) for 5th badge.
+- [3:01, 4 badges, Route111] (auto) Caught: PANCHAM:30. Party: HARIYAMA:32 LUCARIO:34 CRABRAWLER:31 MACHOKE:32 SCRAGGY:29 PANCHAM:30.
+- [3:23, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HARIYAMA:34 LUCARIO:36 MACHOKE:34 SCRAGGY:31 PANCHAM:31 CRABRAWLER:33. Theirs: GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35.
+- [3:25, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:25, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HARIYAMA:34 LUCARIO:37 MACHOKE:35 SCRAGGY:32 PANGORO:32 CRABRAWLER:34.
+- [3:30, 5 badges, PetalburgCity_PokemonCenter_1F] [3:30, 5 badges (Balance from Norman), Petalburg] Beat Norman, got Surf HM03, TM34 Facade. Bought TM86 Earthquake (taught Crabrawler) and TM87 Stone Edge (taught Lucario). Team: Hariyama 34, Lucario 37, Machoke 35, Scraggy 32, Pangoro 32 (ex-Pancham), Crabrawler 34. Next: Team Aqua at Weather Institute (Route 119), then Winona (Fortree, 6th badge).
+- [4:01, 5 badges, DewfordTown_PokemonCenter_1F] Took over run at 3:56, 5 badges. Team: Pangoro 34, Lucario 38, Machoke 36, Scraggy 33, Hariyama 36 (poisoned), Crabrawler 36. Next: Team Aqua at Weather Institute on Route 119.
+- [4:55, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: CRABRAWLER:41 LUCARIO:44 MACHAMP:41 SCRAGGY:38 HARIYAMA:40 PANGORO:38. Theirs: JUMPLUFF:38 CHATOT:38 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43.
+- [4:57, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:57, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: CRABRAWLER:41 LUCARIO:45 MACHAMP:42 SCRAFTY:39 HARIYAMA:41 PANGORO:39.
+- [4:58, 6 badges, FortreeCity_Gym] [~4:50, 6 badges, Fortree Gym] Beat Winona (Feather Badge, TM92 Brave Bird). Team Aqua at Weather Institute cleared; Castform given (Normal, stored in PC). Devon Scope from Steven. Scraggy evolved to Scrafty; Machoke->Machamp. Next: Team Magma at Mt Pyre / Mossdeep or Sootopolis route per quest log.
+- [5:18, 6 badges, LilycoveCity_PokemonCenter_1F] [4:58+ run taken over at 5:18, 6 badges, Lilycove PC] Scrafty fainted to a wild Breloom, healed. Next: Mt. Pyre summit (off Route 122), then Team Magma/Mossdeep. Team: Scrafty 42, Lucario 47, Machamp 43, Hariyama 43, Pangoro 41, Crabrawler 42.
+- [5:38, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:50, 6 badges, LavaridgeTown_PokemonCenter_1F] [5:50, 6 badges, Lavaridge PC] Cleared Mt Pyre summit (Archie took Red Orb, gave Magma Emblem), Mt Chimney/Jagged Pass, Magma Hideout (beat Maxie). Next: Capt Stern at Slateport harbor (Mossdeep route). Team: Scrafty 45, Lucario 49, Machamp 46, Hariyama 45, Pangoro 44, Crabrawler 45.
+- [6:07, 6 badges, AquaHideout_B1F] Took over at 6:07 play time, 6 badges, in AquaHideout_B1F (Lilycove cove). Next: finish Team Aqua hideout, then Mossdeep (Steven/Space Center). Team: Scrafty 46, Lucario 49, Machamp 46, Hariyama 45, Pangoro 44, Crabrawler 45.
+- [6:16, 6 badges, LilycoveCity_PokemonCenter_1F] 6:16 Team Aqua hideout cleared (Matt beaten; Archie-ish boss left for sea cave). Crabrawler fainted in Matt fight, healing. Next: Mossdeep (gym, Steven).
+- [6:36, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: PANGORO:46 LUCARIO:52 MACHAMP:48 HARIYAMA:47 CRABRAWLER:47 SCRAFTY:49. Theirs: CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:36, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: PANGORO:46 LUCARIO:52 MACHAMP:48 HARIYAMA:47 CRABRAWLER:47 SCRAFTY:49. Theirs: CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:38, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:38, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: PANGORO:47 LUCARIO:53 MACHAMP:49 HARIYAMA:48 CRABRAWLER:48 SCRAFTY:50.
+- [6:39, 7 badges, MossdeepCity_Gym] [6:40ish, 7 badges, MossdeepCity_Gym] Beat Tate and Liza (Mind Badge, TM45 Calm Mind). Pangoro fainted in fight, needs healing. Next: Chuck's request at Granite Cave (Route 106, Hawlucha guardian, catch or beat it, bring back item). Then Sootopolis / Steven, Victory Road.
+- [7:11, 7 badges, DewfordTown_PokemonCenter_1F] [7:10, 7 badges, DewfordTown_PokemonCenter_1F] Granite Cave trial 1 (Hawlucha) won by a near-wipe; caught as a Hawlucha in PC. Got Fist Plate and Master Ball. Next: Emboar guardian on Route 111 (Chuck call), then the 3rd guardian. Team all healed. Team: Hariyama 50, Lucario 55, Machamp 51, Crabrawler 51, Scrafty 52, Pangoro 47. Note Flying Press KOs us; keep HP high, bring Rock moves (Stone Edge).
+- [7:23, 7 badges, Route120] (auto) Caught: TAUROS_PALDEA_COMBAT:49. Party: HARIYAMA:50 LUCARIO:55 MACHAMP:51 CRABRAWLER:52 SCRAFTY:52 PANGORO:48.
+- [7:40, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:00, 7 badges, CaveOfOrigin_1F] (auto) Caught: CHESNAUGHT:49. Party: HARIYAMA:53 LUCARIO:58 MACHAMP:53 CRABRAWLER:54 SCRAFTY:54 PANGORO:50.
+- [8:08, 7 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: KOMMO_O:54. Party: HARIYAMA:53 LUCARIO:58 MACHAMP:53 CRABRAWLER:54 SCRAFTY:54 PANGORO:50.
+- [8:13, 7 badges, MagmaHideout_1F] [8:14, 7 badges, MagmaHideout_1F] Passed Kommo-o trial (3 of 3, Sky Pillar trials done). Kommo-o was caught but went to PC (party full). Machamp learned Dynamic Punch. Next: heal, then Sky Pillar (Rayquaza-area), then Steven/Victory Road/League.
+- [8:21, 7 badges, SkyPillar_Top] [8:22, 7 badges, SkyPillar_Top] Reached Sky Pillar top. ZAMAZENTA_HERO was there; catch tool walked into it, it 'set off' (awakened) and vanished without a battle, Master Ball NOT used (still x3). Next: return to Sootopolis per story. Maybe Zamazenta reappears later.
+- [8:25, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: LUCARIO:59 HARIYAMA:54 MACHAMP:54 CRABRAWLER:55 SCRAFTY:54 PANGORO:51. Theirs: LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57.
+- [8:29, 7 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to JUAN_1: LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57. Party: LUCARIO:59 HARIYAMA:54 MACHAMP:54 CRABRAWLER:55 SCRAFTY:55 PANGORO:51.
+- [8:32, 7 badges, SootopolisCity_PokemonCenter_1F] [8:30ish, 7 badges] Lost to Juan twice (auto). Taught TM06 Rock Tomb to Hariyama (replaced Seismic Toss) and Machamp (replaced Revenge) — Volt Switch not learnable by any of ours. Retrying Juan with turn-by-turn battle.
+- [8:32, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 2. Party: LUCARIO:59 HARIYAMA:54 MACHAMP:54 CRABRAWLER:55 SCRAFTY:55 PANGORO:51. Theirs: LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57.
+- [8:35, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:35, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: LUCARIO:60 HARIYAMA:55 MACHAMP:55 CRABRAWLER:56 SCRAFTY:56 PANGORO:52.
+- [8:35, 8 badges, SootopolisCity_Gym_1F] [8:35, 8 badges, SootopolisCity_Gym_1F] Juan beaten turn-by-turn (Lucario Close Combat). Rain Badge + TM95 Hydro Pump. Victory Road now needs 3 legendaries faced + 4 gym leaders rematched (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan). Checking LEGENDS quest entry next.
+- [8:40, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ZAPDOS_GALAR:50. Party: LUCARIO:62 HARIYAMA:55 MACHAMP:56 CRABRAWLER:57 SCRAFTY:57 PANGORO:53.
+- [8:40, 8 badges, CaveOfOrigin_B1F] [8:45, 8 badges, CaveOfOrigin_B1F] Legend 1 faced: ZAPDOS_GALAR (Master Ball caught, in PC box1). Remaining legends per quest log: Desert Ruins (Route 111), Island Cave (Route 105), Ancient Tomb (Route 120), storm caves (Route 119 Weather Institute tells where), sealed ruins under sea (Dive Route 134). Need 3 total + 4 gym leader rematches for Victory Road.
+- [9:17, 8 badges, DewfordTown_PokemonCenter_1F] [Dewford, 8 badges] Resumed. Legends faced 2 of 6, need 3. Plan: Island Cave (Route 105, Regice) first, then Desert Ruins (Route 111), Ancient Tomb (Route 120). Party L62-ish Lucario etc. Overwrote save at Dewford PokeCenter.
+- [9:18, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: SCRAFTY:58 HARIYAMA:57 MACHAMP:58 PANGORO:55 CRABRAWLER:59 LUCARIO:64. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:20, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:23, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: LUCARIO:65 HARIYAMA:58 MACHAMP:59 PANGORO:56 CRABRAWLER:60 SCRAFTY:58. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:28, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:38, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: LUCARIO:65 HARIYAMA:58 MACHAMP:60 PANGORO:57 CRABRAWLER:61 SCRAFTY:59. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:41, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:44, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: LUCARIO:65 HARIYAMA:59 MACHAMP:61 PANGORO:58 CRABRAWLER:61 SCRAFTY:59. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:47, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:19, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:37, 8 badges, EverGrandeCity_PokemonLeague_1F] [10:30, 8 badges, EverGrandeCity_PokemonLeague_1F] Victory Road cleared (Wally, Hope, Samuel, Shannon, Julie, Felix, Dianne, Owen, Caroline, Halle, Mitchell, Edgar, Quincy, Katelynn, May rival). Healed, bought 6 Revive, 5 Full Restore, 5 Max Potion. Next: Elite Four + Champion (Steven). Party: LUCARIO L72, HARIYAMA L63, MACHAMP L66, PANGORO L64, CRABRAWLER L67, SCRAFTY L65.
+- [10:38, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: LUCARIO:73 HARIYAMA:63 MACHAMP:66 PANGORO:64 CRABRAWLER:68 SCRAFTY:66. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [10:40, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:41, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: LUCARIO:73 HARIYAMA:64 MACHAMP:67 PANGORO:65 CRABRAWLER:69 SCRAFTY:67. Theirs: DUSCLOPS:62 COFAGRIGUS:62 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [10:44, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:44, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: LUCARIO:73 HARIYAMA:64 MACHAMP:67 PANGORO:66 CRABRAWLER:69 SCRAFTY:67. Theirs: ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [10:47, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:48, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: LUCARIO:74 HARIYAMA:65 MACHAMP:68 PANGORO:66 CRABRAWLER:70 SCRAFTY:68. Theirs: SHELGON:62 ALTARIA:62 DRAGONAIR:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67.
+- [10:51, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:51, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: LUCARIO:74 HARIYAMA:65 MACHAMP:69 PANGORO:67 CRABRAWLER:71 SCRAFTY:69. Theirs: WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70.
+- [10:59, 8 badges, EverGrandeCity_HallOfFame] [Final, 10:59 play time] Run complete: all 8 badges, Champion reached in EverGrandeCity_HallOfFame. Team: Lucario L74, Hariyama L66, Machamp L69, Pangoro L68, Crabrawler L71, Scrafty L70. Elite Four, Champion Wallace and Drake all beaten first try. Bug/issue noted: VictoryRoad_B1F boulders were removed by the tool rather than pushed. RUN OVER reached.
