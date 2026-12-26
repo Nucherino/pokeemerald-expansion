@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 01:24
+# Agent reports, Dec 26 01:26
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -74,7 +74,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:57 DewfordTown_Gym**: Start menu: the QUESTS entry is only reachable by pressing SELECT, and the hint shows just as a small box at the top-left ("SELECT) QUESTS") that is easy to miss. Add a QUESTS line to the Start menu itself, or make the quest log reachable from the bag or Pokénav, so the current goal is one glance away.
 - **4:53 LavaridgeTown_PokemonCenter_1F**: PC main menu (Aaa's PC): after choosing Aaa's PC the menu shows only ITEM STORAGE, MAILBOX, TURN OFF, with no Pokémon Storage entry, so the boxes can't be reached from the PC itself. The change: list POKéMON STORAGE first, as in the standard PC, and keep the box names and counts visible. The box list dialogue also says to use another route, which is confusing to a player.
 
-## Lost, and asked for help (22)
+## Lost, and asked for help (23)
 
 ### ghost-average-0-all54 (8 badges, done)
 - **2:06 SlateportCity_OceanicMuseum_1F**: Quest says bring Devon's Goods to CAPT. STERN in Slateport's Oceanic Museum, but he is not on either museum floor, harbor, or outside; where is he?
@@ -93,6 +93,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:06 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern there is only a small area with a submarine (SUBMARINE EXPLORER 1) blocking the way; the quest log still says to dive here. What is the next story step after reaching the Seafloor Cavern?
 - **10:47 SootopolisCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokemon faced (0 of 3 so far) and 4 gym leaders rebattled; the state does not say where the legendaries are or which ones count. Giratina flees at Sky Pillar top; where are Rayquaza, Kyogre, Groudon in this hack?
 - **12:05 SootopolisCity_Gym_1F**: Victory Road needs 3 legendary Pokémon faced; I have faced only 1 (Giratina at Sky Pillar). Which legendaries should I face next, and where are they in this hack?
+- **12:28 MauvilleCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokémon faced; I have faced 2 of 3 and don't know where the third legend is or which one it is.
 
 ### ghost-average-2-all54 (8 badges, done)
 - **1:50 DewfordTown_PokemonCenter_1F**: Brawly's team (Makuhita with Knock Off, Machop, Meditite, Mienfoo) beat my all-Ghost team (Greavard L21, Shuppet L19, Duskull L18) in a monotype Ghost run; where can I catch or train stronger Ghost types near Dewford?
