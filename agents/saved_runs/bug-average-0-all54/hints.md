@@ -2,3 +2,6 @@
 - [1:35, 2 badges, SlateportCity] Devon goods must go to Captain Stern, but Dock at Stern's Shipyard says Stern went off somewhere; I searched Shipyard 1F and 2F and Slateport City's people and cannot find Stern.
 - [7:05, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern the way north is blocked by four 'rival brendan' sprites that are really the Submarine Explorer hull; interacting only says it is the stolen submarine. Where is Archie / how do I continue the Team Aqua story here?
 - [7:26, 7 badges, SootopolisCity] Sootopolis City: the Gym door is blocked and the quest says find Wallace in the Cave of Origin. Where does the story go to reach Cave of Origin / Sootopolis Gym (Juan)?
+- [8:31, 7 badges, MossdeepCity_StevensHouse] Where is the Armaldo trial guardian waiting in Mossdeep City for the Sky Pillar trials? The notes say it is in Mossdeep City but I cannot see it on the city map or in Steven's house.
+- [8:42, 7 badges, SootopolisCity] After the Sky Pillar top (Wallace speech, Genesect mention), the quest says return to Sootopolis, but Archie blocks the road to the Gym and the city; what is the next story step?
+- [8:59, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road is gated: it opens after facing 3 legendary Pokemon and beating 4 gym leaders again, but the quest log does not say which legendaries or where they are.
