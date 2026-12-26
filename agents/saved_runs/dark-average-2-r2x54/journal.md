@@ -12,3 +12,11 @@
 - [0:56, 1 badges, RustboroCity_PokemonCenter_1F] Took over at Rustboro Mart. Team: Purrloin L15, Scraggy L16, Nickit L12, 10 Poke Balls. Badge 1. Next: Mr. Briney ferry to Dewford, Brawly gym. Nickit under-leveled, train it.
 - [1:04, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to LILITH: CRABRAWLER:15. Party: NICKIT:13 SCRAGGY:17 PURRLOIN:16.
 - [1:04, 1 badges, DewfordTown_PokemonCenter_1F] Dewford: lost to Lilith (Crabrawler L15, Fighting) in gym trainers sweep; team L13-17 too low for Brawly (Fighting hits Dark hard). Plan: train on Route 104 and catch Poochyena (Dark), then return to Brawly. Team: Nickit L13, Scraggy L17, Purrloin L16.
+- [1:23, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to LILITH: CRABRAWLER:15. Party: SCRAGGY:19 NICKIT:17 PURRLOIN:18.
+- [1:23, 1 badges, DewfordTown_PokemonCenter_1F] [1:23, 1 badge, DewfordTown_PokemonCenter_1F] Lost again to Lilith's Crabrawler L15 (Fighting, hits Dark team hard) in the Dewford gym trainers. Team Scraggy L19, Nickit L17, Purrloin L18. Plan: train on Route 104 / Dewford area, catch a Poochyena or Sableye, then retry Brawly. Brawly gym trainers: Takao Machop, Cristian Makuhita, Lilith Crabrawler.
+- [1:31, 1 badges, PetalburgWoods] (auto) Caught: PURRLOIN:16. Party: THIEVUL:19 SCRAGGY:20 PURRLOIN:19 PURRLOIN:16.
+- [1:40, 1 badges, PetalburgCity_PokemonCenter_1F] [1:40, 1 badge, PetalburgCity] Trained in Petalburg Woods. Team: Scraggy L22, Thievul L20 (ex-Nickit), Liepard L20 (ex-Purrloin), Purrloin L18 (caught in Woods). Healed. Next: return to Dewford, retry Brawly (Lilith Crabrawler is the threat).
+- [1:44, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SCRAGGY:22 THIEVUL:20 LIEPARD:20 PURRLOIN:18. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:46, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:46, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SCRAGGY:22 THIEVUL:20 LIEPARD:20 PURRLOIN:18.
+- [1:46, 2 badges, DewfordTown_Gym] [1:45, 2 badges, DewfordTown_Gym] Won KNUCKLE BADGE from Brawly with auto (Scraggy L22 lead, Thievul L20, Liepard L20, Purrloin L18). Got TM44 Bulk Up. Next: Mauville/Norman Petalburg? Check state Next.

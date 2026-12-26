@@ -14,3 +14,9 @@
 - [1:08, 1 badges, RustboroCity_PokemonCenter_1F] [~1:05, 1 badge STONE, Rustboro] Rescued Devon Parts from Team Aqua grunt in Rusturf Tunnel; returned to Mr Stone, got POKENAV + Letter (for Dewford sailor). Team: Houndour L15, Nickit L15, Purrloin L15, Purrloin L13. Next: Dewford Town via sailor / Briney boat.
 - [1:09, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: MAKUHITA:15 RIOLU:17. Party: HOUNDOUR:15 NICKIT:15 PURRLOIN:15 PURRLOIN:13.
 - [1:18, 1 badges, Route104] (auto) Caught: POOCHYENA:13. Party: HOUNDOUR:18 NICKIT:17 PURRLOIN:17 PURRLOIN:15 POOCHYENA:13.
+- [1:42, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MIGHTYENA:18 THIEVUL:20 PURRLOIN:19 PURRLOIN:19 HOUNDOUR:20. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:45, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:45, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MIGHTYENA:18 THIEVUL:20 PURRLOIN:19 PURRLOIN:19 HOUNDOUR:20.
+- [1:45, 2 badges, DewfordTown_Gym] [1:45, 2 badges STONE+KNUCKLE, DewfordTown_Gym] Beat Brawly (auto) with Mightyena L18 (evolved from Poochyena), Thievul L20 (taught Facade over Beat Up), Purrloins L19. Team healed at Dewford PokeCenter. Next: Granite Cave on Route 106 to deliver Mr Stone's letter to STEVEN, then Mauville/Gym 3 (Wattson, Electric). Note: Houndour L20 and Mightyena are low on HP; heal before Route 106 wilds.
+- [1:48, 2 badges, GraniteCave_StevensRoom] Taking over at 1:48, 2 badges (Stone, Knuckle). Currently in Granite Cave, Steven's room, to deliver Mr Stone's letter. Team: Mightyena L19, Thievul L20, Purrloin L19 x2, Houndour L20. Items: 12 Poke Balls, 3 Great, Premier, 5 Super Potions.
+- [1:58, 2 badges, SlateportCity_OceanicMuseum_2F] [1:58] Delivered Stern's letter (Steven, got TM42 Knock Off -> taught Thievul), Devon Goods/Parts delivered at Oceanic Museum 2F in Slateport. Purrloins evolved to Liepard. Next: Mauville, Wattson gym (3rd badge).

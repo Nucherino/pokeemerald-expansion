@@ -1,1 +1,2 @@
 - [1:34, 1 badges, Route104_MrBrineysHouse] In Mr. Briney's house on Route 104, I cannot get Mr. Briney to talk to me: every interact only gets the Wingull (PEEKO) speaking, and the bald man keeps wandering away. How do I talk to Mr. Briney to take the ferry to Dewford?
+- [1:36, 1 badges, DewfordTown_Hall] Mr. Briney says to deliver the LETTER from Devon to STEVEN in Dewford, but no one in Dewford Hall or the town seems to be Steven. Who is the letter for?
