@@ -59,3 +59,10 @@
 - [7:03, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [7:03, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: REUNICLUS:47 SLOWPOKE_GALAR:49 GARDEVOIR:48 MEDICHAM:50 HATTERENE:45 GRUMPIG:57.
 - [7:03, 7 badges, MossdeepCity_Gym] [7:00, 7 badges, MossdeepCity_Gym] Beat Tate & Liza (Mind Badge), got TM45 Calm Mind. Party: Grumpig L57, Slowpoke-Galar L49 (Surf), Gardevoir L47, Medicham L49, Hatterene L45, Reuniclus L47. Next: Sootopolis / Victory Road route; Mossdeep gym's trainers (Blake, Samantha) were unreachable from the boss area and skipped. Tip: auto-battle lost Grumpig in gym trainer fights; heal between.
+- [7:14, 7 badges, MossdeepCity_StevensHouse] [7:14] Helped Steven vs Maxie at Space Center (auto; Medicham fainted once, healed). Got HM08 Dive from Steven's house, Mossdeep. 7 badges. Next: Sootopolis Gym (8th badge), then Victory Road / League. Heal before boss.
+- [7:25, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:48, 7 badges, CaveOfOrigin_1F] (auto) Caught: WOOBAT:49. Party: GRUMPIG:60 SLOWPOKE_GALAR:52 GARDEVOIR:50 MEDICHAM:53 HATTERENE:47 REUNICLUS:51.
+- [7:59, 7 badges, MossdeepCity_PokemonCenter_1F] [7:59, 7 badges, MossdeepCity] Took over the run. Party: Grumpig L61, Slowpoke-Galar L52 (Surf), Gardevoir L50, Medicham L53, Hatterene L48, Reuniclus L51. Quest: climb Sky Pillar (Route 131), then return to Sootopolis Gym for badge 8.
+- [8:00, 7 badges, Route127] (auto) Caught: BRUXISH:49. Party: GRUMPIG:61 SLOWPOKE_GALAR:52 GARDEVOIR:50 MEDICHAM:53 HATTERENE:48 REUNICLUS:51.
+- [8:19, 7 badges, SootopolisCity] [7:59+, 7 badges, SootopolisCity] Story: Maxie/Archie/Wallace cutscene done (Wallace gave HM07 Waterfall). Next: Juan's gym (Sootopolis) for badge 8. Healing first.
+- [8:20, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: REUNICLUS:53 SLOWPOKE_GALAR:54 GARDEVOIR:51 MEDICHAM:54 HATTERENE:49 GRUMPIG:63. Theirs: CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58.

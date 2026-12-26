@@ -1,3 +1,5 @@
 - [0:27, 1 badges, Route104] How do we reach Dewford Town (Brawly) from Route 104? Route 105 and Slateport need Surf, and Mr. Briney's house on Route 104 is empty; where is the boat ride or Surf HM?
 - [1:01, 2 badges, SlateportCity_SternsShipyard_1F] Captain Stern is not in Stern's Shipyard in Slateport (Dock says he went off somewhere to work). Where is Captain Stern to deliver Devon Goods?
 - [6:14, 6 badges, LilycoveCity] Next says Team Aqua hides in the cove of Lilycove and to SURF to its cave, but I cannot Surf onto any water from the Lilycove shore (walking east into the water next to the Harbor is blocked); the route to Route 124 is blocked by a Team Aqua Wailmer.
+- [7:23, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern after diving on Route 128 there is only a submarine and a dead-end pool; the quest log says Team Aqua went under the sea, and Archie's Marine Cave is not reachable by go.
+- [8:13, 7 badges, SkyPillar_Top] On Sky Pillar top, Mewtwo 'set off' and moved out of reach, and the way up from the top floor is blocked; the quest says climb the Sky Pillar to its top, but I can't find the route past the walls.

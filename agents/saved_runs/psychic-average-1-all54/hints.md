@@ -2,3 +2,5 @@
 - [2:17, 2 badges, SlateportCity_SternsShipyard_1F] Devon's goods for Captain Stern at Slateport shipyard: talked to scientists on both floors, no Stern or Dock found. Where is Stern?
 - [3:38, 3 badges, PetalburgWoods] After 3 badges (Stone, Knuckle, Dynamo), the road to Fortree/Route 119 and Lavaridge is blocked: go gives up in Petalburg Woods, and Route 112 has Magma grunts. Which way is the story's next gym?
 - [6:51, 6 badges, MtChimney] Where exactly is the Team Magma hideout on Jagged Pass (quest says go there, no door visible near the Route 112 entrance)?
+- [8:10, 7 badges, SootopolisCity] Sootopolis City Gym door is closed ('The door is closed.') and the quest log still says dive to Seafloor Cavern; what opens the Sootopolis Gym and where does the story go next?
+- [8:37, 7 badges, SootopolisCity] In Sootopolis City, Archie and Maxie stand at the Gym door, blocking it; the quest says to find Wallace in the Cave of Origin after diving into Sootopolis from Route 126, but there is no way to the Cave of Origin from here.

@@ -13,7 +13,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 3 | 1.0 | 0.0 | 12.3 |
 | NORMAN | 3 | 3 | 1.0 | 4.3 | 0.7 |
 | WINONA | 3 | 2 | 1.3 | -0.7 | 4.0 |
-| TATE_AND_LIZA | 2 | 2 | 1.0 | 7.0 | 10.0 |
+| TATE_AND_LIZA | 3 | 3 | 1.0 | 6.3 | 8.3 |
+| JUAN | 1 | 1 | 1.0 | 5.0 | 7.0 |
 
 ## psychic-average-0-all54
 
@@ -65,6 +66,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-1 above; before: 2 wild, 33 trainers, 56 min)
   - HYPNO:42 GRUMPIG:44 ALAKAZAM:40 GARDEVOIR:38 GOTHORITA:40 HATTERENE:38
   - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+5 above; before: 5 wild, 41 trainers, 84 min)
+  - HATTERENE:46 GRUMPIG:54 HYPNO:49 ALAKAZAM:47 GOTHITELLE:48 GARDEVOIR:49
+  - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 
 ## psychic-average-2-all54
 
@@ -92,3 +96,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+8 above; before: 11 wild, 56 trainers, 133 min)
   - REUNICLUS:47 SLOWPOKE_GALAR:49 GARDEVOIR:47 MEDICHAM:49 HATTERENE:45 GRUMPIG:57
   - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: won** (+5 above; before: 7 wild, 34 trainers, 80 min)
+  - REUNICLUS:54 SLOWPOKE_GALAR:54 GARDEVOIR:52 MEDICHAM:56 HATTERENE:50 GRUMPIG:63
+  - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58

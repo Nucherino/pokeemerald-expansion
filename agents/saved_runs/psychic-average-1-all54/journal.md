@@ -57,3 +57,12 @@
 - [6:52, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [7:17, 6 badges, LilycoveCity_PokemonCenter_1F] Run takeover at 6:52-ish. State: LilycoveCity, surfing, 6 badges. Party Gardevoir 46, Grumpig 51, Hypno 47, Alakazam 45, Gothitelle 46, Hattrene 44. Next: Team Aqua in Lilycove cove (surf to cave), then Mossdeep.
 - [7:23, 6 badges, AquaHideout_B2F] Beat Team Aqua admin Matt at Aqua Hideout (Lilycove cove) — the sea route to Mossdeep should open. Next: Mossdeep Gym (Tate & Liza).
+- [7:41, 6 badges, MossdeepCity_PokemonCenter_1F] Run takeover (7:40 play time). At Mossdeep Gym, 6 badges. Party Hatterene 46, Grumpig 54, Hypno 49, Alakazam 47, Gothitelle 48, Gardevoir 49. Plan: heal, beat Tate & Liza (7th badge), then Sootopolis/Victory Road.
+- [7:42, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: HATTERENE:46 GRUMPIG:54 HYPNO:49 ALAKAZAM:47 GOTHITELLE:48 GARDEVOIR:49. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [7:46, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:46, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: HATTERENE:46 GRUMPIG:55 HYPNO:50 ALAKAZAM:48 GOTHITELLE:48 GARDEVOIR:50.
+- [7:47, 7 badges, MossdeepCity_Gym] Beat Tate & Liza (Mind Badge, 7 badges total), got TM45 Calm Mind, +10000. Next: Sootopolis (Steven/Wallace? check state), Victory Road path.
+- [7:56, 7 badges, MossdeepCity_PokemonCenter_1F] [~8:00, 7 badges, Mossdeep] Beat Tate&Liza (Mind), Maxie at Space Center (with Steven ally). Got HM08 Dive from Steven. Party: Hatterene 47, Grumpig 56, Hypno 50, Alakazam 49, Gothitelle 49, Gardevoir 50. Next: check state for quest; Sootopolis / Victory Road for 8th badge (Wallace/Steven).
+- [8:18, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:27, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [8:31, 7 badges, Route128] Run takeover (play time 8:31) at Route128, 7 badges. Party: Grumpig 59, Hypno 52, Alakazam 52, Gothitelle 51, Hatterene 50, Gardevoir 53. No Poke Balls. Next: Dive to Sootopolis, find Wallace in Cave of Origin.

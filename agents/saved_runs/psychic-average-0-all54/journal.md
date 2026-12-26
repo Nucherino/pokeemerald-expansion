@@ -51,3 +51,14 @@
 - [6:52, 6 badges, MagmaHideout_4F] [6:48] Lost to Tabitha with auto (Psychic types weak to Dark/Poison), then healed and beat her on a retry (9 turns). Next: Jagged Pass / Maxie. Note Maxie in MagmaHideout still unbeaten as of notes.
 - [6:56, 6 badges, MagmaHideout_4F] [6:55] Beat MAXIE at MagmaHideout_4F manually (Mightyena Crunch is 2x on Psychic types; Dark immune to Psychic, use Power Gem). Grumpig learned Psychic (replaced Psybeam). Next: Jagged Pass, then sea to Mossdeep.
 - [7:00, 6 badges, SlateportCity_Harbor] [7:00] Stern scene done at Slateport harbor (Aqua stole submarine). Next: Lilycove City, Team Aqua hideout in the cove (Surf). Healed at Lavaridge before Jagged Pass.
+- [7:16, 6 badges, LilycoveCity_PokemonCenter_1F] [7:16, 6 badges, LilycoveCity_PokemonCenter_1F] Beat Team Aqua hideout grunts and Admin Matt (Lilycove cove hideout). Next: Mossdeep Gym (twins), by sea.
+- [7:38, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GRUMPIG:55 HYPNO:51 BUTTERFREE:49 ESPEON:48 ALAKAZAM:52 JYNX:49. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [7:42, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:42, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GRUMPIG:56 HYPNO:52 BUTTERFREE:50 ESPEON:49 ALAKAZAM:52 JYNX:50.
+- [7:43, 7 badges, MossdeepCity_Gym] [7:43, 7 badges, MossdeepCity_Gym] Won MIND badge vs Tate&Liza (auto; Claydol/Xatu/Gardevoir/Lunatone/Solrock). Got TM45 Calm Mind. Next: Team Magma raiding Mossdeep Space Center, join Steven upstairs vs Maxie.
+- [7:51, 7 badges, MossdeepCity_SpaceCenter_2F] [7:51, 7 badges, MossdeepCity_SpaceCenter_2F] Beat Team Magma at Mossdeep Space Center: Steven joined (double battle), Maxie beaten (Dark immune to Psychic: used Grumpig Power Gem/Butterfree idea). Next: Steven's house in Mossdeep.
+- [7:52, 7 badges, MossdeepCity_StevensHouse] [7:51, 7 badges, MossdeepCity_PokemonCenter_1F] Resumed the run from notes. Next: Steven's house in Mossdeep. Have only a Master Ball, no regular Poke Balls: buy some in a Mart before catching.
+- [8:07, 7 badges, SeafloorCavern_Room1] (auto) Caught: METAGROSS:49. Party: GRUMPIG:59 HYPNO:53 BUTTERFREE:51 ESPEON:50 ALAKAZAM:54 JYNX:51.
+- [8:08, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:17, 7 badges, SeafloorCavern_Room1] (auto) Caught: SLOWPOKE_GALAR:49. Party: GRUMPIG:60 HYPNO:54 BUTTERFREE:51 ESPEON:51 ALAKAZAM:54 METAGROSS:49.
+- [8:28, 7 badges, CaveOfOrigin_1F] (auto) Caught: REUNICLUS:49. Party: GRUMPIG:61 HYPNO:55 BUTTERFREE:52 ESPEON:52 ALAKAZAM:55 METAGROSS:49.
