@@ -1,0 +1,5 @@
+- [3:38, 3 badges, LavaridgeTown_Gym_B1F] Lavaridge gym hiker Eli's Houndoom one-shots my whole Ice team; how do I get past Flannery's gym as an Ice-type monotype team at about Lv30?
+- [9:05, 7 badges, SeafloorCavern_Room6] In Seafloor Cavern (after Dive), where is the Team Aqua boss (Archie) and how do I reach him through the boulder rooms and current maze?
+- [9:55, 8 badges, Route105] Route 105 Island Cave entrance (the rock mound north of the sand at 9,21) will not open when walking up; need to know how to enter the cave for Regice (ICE legend sleeps there).
+- [10:26, 8 badges, SeafloorCavern_Entrance] Where exactly is the dark dive patch on Route 134 (the sealed chamber key for Island Cave on Route 105)? I surf the sea there and see no obvious dark patch.
+- [10:58, 8 badges, Route134] Legends: the sealed ruins and Island Cave need a DIVE on Route 134 at the dark patch, but I see no dark patch or dive warp on Route 134 map (only currents and rocks). Where exactly is the dive spot?

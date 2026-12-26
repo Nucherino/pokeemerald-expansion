@@ -1,0 +1,12 @@
+- [5:07, 6 badges, MtPyre_Summit] Mt. Pyre summit reached but the quest log still says the sea to Mossdeep is blocked; a Team Aqua Wailmer blocks the water at Lilycove. Where do I go next to clear it?
+- [5:26, 6 badges, LilycoveCity] Where is Team Aqua's hideout now, and how do I get past the Wailmer blocking the water route to Mossdeep from Lilycove? The quest log only says the sea to Mossdeep is blocked.
+- [6:34, 6 badges, MossdeepCity_PokemonCenter_1F] Mossdeep Gym twins Tate and Liza are too strong for a Fighting-only team (Psychic). Where should I level up next, and where is the Team Aqua hideout that the story sends me to after Mossdeep?
+- [7:04, 7 badges, Underwater_SeafloorCavern] Seafloor Cavern: after diving at Route 128 the underwater pocket has only a stolen submarine hull blocking the way north; how do I get into the Seafloor Cavern?
+- [7:25, 7 badges, SootopolisCity_PokemonCenter_1F] After Sootopolis is flooded by the weather, where do I find Wallace and the Cave of Origin? The quest says dive on Route 126 into Sootopolis City.
+- [7:55, 7 badges, SkyPillar_Top] On Sky Pillar top, ZAMAZENTA_HERO set off and vanished; the Next line still says climb to the top. Where do I find Zamazenta or Rayquaza?
+- [8:16, 8 badges, Route111] Desert Ruins door on Route 111 (tile 29,87 directly north of 29,88) won't let me walk in: 'something blocks the way', no NPC visible. Unsure how to open it for the Regirock legend.
+- [8:27, 8 badges, CaveOfOrigin_1F] Where is the legendary sleeping in the Cave of Origin in Sootopolis (Groudon), and how do I reach it? The B1F and 1F maps show no stairs down.
+- [8:31, 8 badges, Route134] On Route 134 at sea, where exactly is the dark patch to DIVE into that opens the sealed ruins (Desert Ruins, Route 111)? I see only open water in view.
+- [9:26, 8 badges, LilycoveCity_PokemonCenter_1F] Route 134 dark patch for DIVE: which exact water tile on Route 134 is the dive spot that opens the Desert Ruins / sealed ruins?
+- [9:29, 8 badges, Route111] Desert Ruins on Route 111: the door at its entrance is blocked (steps up say something blocks, go says going round in a loop). Not sure what opens it; the quest log says what opens the ruins is under the sea, DIVE on Route 134.
+- [11:50, 8 badges, Route105] How do I reach the Island Cave on Route 105 to get the sleeping legendary, and what opens the Desert Ruins?

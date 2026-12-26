@@ -1,0 +1,3 @@
+- [10:53, 8 badges, Route105] Island Cave door on Route 105 (9,20) cannot be entered; walking up from the sand at (9,21) is blocked, and go loops.
+- [11:19, 8 badges, Route132] Legends: the Desert Ruins, Island Cave and Ancient Tomb doors say something blocks them; the quest says what opens the ruins is under the sea, DIVE on Route 134 at the dark patch, but I don't see a dive spot on Route 134's map.
+- [11:27, 8 badges, Route105] Island Cave door on Route 105 (the rock with a cave door in the sea) will not open when I walk up to it; the path up is blocked. Where is the Regi/Hoenn legend, and what unlocks Island Cave?

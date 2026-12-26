@@ -1,0 +1,6 @@
+- [6:44, 7 badges, SeafloorCavern_Room6] In Seafloor Cavern (Team Aqua under the sea, after Dive on Route 128), I cannot find the way to Archie / the boss room; the water rooms with currents and boulders block the path, and the Sootopolis gym stays shut until Kyogre is calmed.
+- [6:57, 7 badges, DewfordTown_PokemonCenter_1F] Quest log says: The SKY PILLAR answers only who has passed the THREE TRIALS: 1 of 3. Next: EMBOAR, waiting in Route111. Unclear what the three trials are and what Emboar is for.
+- [8:10, 8 badges, Route134] Legends quest: where is the DIVE spot on Route 134 (the dark patch under the sea) that opens the sealed ruins for the legendary Pokémon, and how do I get the three Regis?
+- [9:03, 8 badges, Route111] The Desert Ruins door on Route 111 (29,87) does not open: stepping up from (29,88) says something blocks the way. Unclear what the ruins need.
+- [9:14, 8 badges, Route105] Where is the Island Cave on Route 105 where the legendary sleeps? I am surfing on Route 105 and cannot reach a cave entrance by Surf.
+- [9:35, 8 badges, Route111] Desert Ruins door on Route 111 is blocked; the quest says what opens the ruins is under the sea, DIVE on Route 134, but I can't find the dive spot (dark patch) on Route 134 by walking.

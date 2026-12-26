@@ -1,0 +1,7 @@
+- [1:38, 2 badges, DewfordTown_PokemonCenter_1F] Electric-type wild Pokémon to catch in Hoenn before Wattson (Mauville), e.g. Electrike/Voltorb/Magnemite locations; rival May's Ground team beats Electric team.
+- [6:39, 6 badges, SlateportCity] Quest says CAPT. STERN needs me at the HARBOR in Slateport City, but he is not in the Shipyard 1F or 2F; where is the harbor and Stern?
+- [8:09, 7 badges, SootopolisCity_PokemonCenter_1F] In Sootopolis after the Seafloor Cavern, the quest says find Wallace in the Cave of Origin, but there is no path to the Cave of Origin or Wallace; I don't know where the story goes next.
+- [8:46, 7 badges, NewMauville_Entrance] New Mauville entrance door is locked; Wallace says Eelektross waits inside NewMauville_Inside. How do I open the locked door?
+- [9:29, 8 badges, Route134] Route 134: where exactly is the dark patch to DIVE for the sealed ruins (Desert Ruins door blocked)? Dowsing Machine finds nothing at (0,14),(6,14),(14,14).
+- [10:48, 8 badges, Route105] Island Cave on Route 105 (legend sleeps there): the door tile at the rock above the beach is blocked; the go tool says something blocks the way and I can't enter.
+- [11:50, 8 badges, EverGrandeCity_PokemonCenter_1F] Lost to rival May at Ever Grande City (Diggersby, Dugtrio, Nincada, Quagsire, Seismitoad, Excadrill). Need a plan for the Elite Four and Champion with an all-Electric monotype team.

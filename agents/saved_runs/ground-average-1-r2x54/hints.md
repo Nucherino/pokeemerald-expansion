@@ -1,0 +1,6 @@
+- [0:55, 1 badges, RustboroCity_PokemonCenter_1F] After Devon's Pokenav, how do I get to Mauville or Verdanturf from Rustboro? The road says it needs a field move I don't have.
+- [7:57, 7 badges, SeafloorCavern_Entrance] Seafloor Cavern on Route 128: go keeps looping near the SeafloorCavern_Entrance; not sure where the cavern entrance is or how to Dive down there.
+- [8:09, 7 badges, SeafloorCavern_Room9] In Seafloor Cavern, the quest log still says dive to Seafloor Cavern, but I am inside. A sleeping Kyogre sits in a pool; I can't see Archie or the way on. Where does the story go next?
+- [10:08, 8 badges, CaveOfOrigin_B1F] Cave of Origin: on CaveOfOrigin_B1F I can't find the way down to the legendary Pokémon; the map shows no stairs or hole past the maze.
+- [10:16, 8 badges, Route134] Where is the dark patch on Route 134 to DIVE (Legends quest: ruins key under the sea)? Grid view shows only water.
+- [10:45, 8 badges, Route134] Route 134 dark patch in the sea where DIVE opens the sealed Desert Ruins (Route 111) entrance; I can't see where to dive.

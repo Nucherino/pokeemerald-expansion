@@ -1,0 +1,6 @@
+- [6:48, 6 badges, LilycoveCity] In Lilycove cove, a Team Aqua member (Wailmer trainer) at the rock blocks the sea to Mossdeep; talking to them only says 'get lost' and no battle starts, and Wailmer's tile can't be walked into.
+- [8:08, 7 badges, Route116] Sootopolis Gym door is shut: it says it opens when Groudon and Kyogre are calmed and Team Magma and Aqua have left, and the quest log says the Sky Pillar needs three trials (0 of 3) with Mudsdale waiting in Rusturf Tunnel. What is the next story step?
+- [8:59, 8 badges, CaveOfOrigin_B1F] Post-game Legends: where exactly does the legendary in the Cave of Origin wait, and how do I reach it (no way to CaveOfOrigin_B2F from B1F on foot)?
+- [9:04, 8 badges, Route111] On Route 111 the Desert Ruins door at the rock above (29,87) cannot be entered: walking up says something blocks the way. Where does Regirock wait and how do I reach it?
+- [9:29, 8 badges, Route111] Route 111 Desert Ruins door at (29,87) will not open when I walk up into it; the quest log says Regirock sleeps in the Desert Ruins and the ruins are opened by something found by diving on Route 134.
+- [9:29, 8 badges, Route134] Where exactly on Route 134 is the dive spot (dark patch in the sea) that gives what opens the Desert Ruins? I cannot see any dark patch on the map.

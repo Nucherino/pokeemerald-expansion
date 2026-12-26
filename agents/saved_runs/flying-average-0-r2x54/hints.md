@@ -1,0 +1,11 @@
+- [1:49, 2 badges, SlateportCity_OceanicMuseum_1F] Captain Stern was said to be at the Oceanic Museum in Slateport, but the museum is full of Team Aqua members and I can't find him; how do I get to Captain Stern to deliver Devon Goods?
+- [4:51, 6 badges, JaggedPass] Team Magma hideout location after the Magma Emblem: state says Magma Emblem opens it via Jagged Pass, but Mossdeep sea route is blocked by Team Aqua Wailmer in Lilycove; I do not see a hideout entrance on Jagged Pass map.
+- [4:55, 6 badges, MtChimney] Where is the Team Magma hideout entrance: I'm on Jagged Pass (30x46 map, doors only to Route112 and Mt Chimney cable car), the Mt Chimney guardian trial is done, and no route leads north or west from Jagged Pass by foot.
+- [5:01, 6 badges, AquaHideout_1F] In Team Aqua's hideout on Lilycove (AquaHideout_1F), two Aqua grunts stand in the only corridor at (13,11) and (14,11); talking to them only repeats 'Are you a TEAM MAGMA grunt?' and they never battle or move, so I cannot pass.
+- [5:56, 6 badges, SlateportCity] Captain Stern is not in the Slateport shipyard or harbor when we arrive; the quest says he needs us at the harbor in Slateport City to reach Mossdeep. Where is he and what triggers it?
+- [7:46, 7 badges, Underwater_Route128] Next says find Wallace in the Cave of Origin after diving on Route 126 into Sootopolis City, but no path to the Cave of Origin appears from Sootopolis, Route 126 or the underwater routes I checked.
+- [8:31, 8 badges, CaveOfOrigin_1F] Legends quest says one legendary rests in the CAVE OF ORIGIN in Sootopolis, but the cave's 1F and B1F show no legendary and no way deeper; where is it?
+- [8:44, 8 badges, Route111] Route 111 Desert Ruins door (29,87) will not open: pressing UP from below it says something blocks the way; Regirock is said to sleep in the Desert Ruins.
+- [9:18, 8 badges, Route111] Route 111 Desert Ruins door at (29,87) directly north of me will not open; steps up are blocked and go reports a loop. Regirock is the legend there.
+- [9:35, 8 badges, Route105] Where is the dark patch to DIVE on Route 134 that opens the sealed ruins/Island Cave for the Regi legendaries? I can't see it on the map view.
+- [10:51, 8 badges, Route134] Route 134 dive spot: where exactly is the dark patch in the sea to DIVE and open the Sealed ruins for the Desert Ruins Regirock?

@@ -1,0 +1,8 @@
+- [9:15, 8 badges, Route134] Route 134: quest says DIVE at the dark patch in the sea to open the sealed ruins; I can't see which water tile is the dark patch or what to face to dive.
+- [9:18, 8 badges, Route111] Desert Ruins door on Route 111 (directly above tile 29,88, in the big rock formation) will not open: stepping UP is blocked, so Regirock can't be reached. Is there a rock to smash or a condition needed?
+- [9:18, 8 badges, Route134] Route 134: where is the dive spot that opens the Desert Ruins (quest says DIVE on ROUTE 134)? I am surfing in the open sea and see no dark patch; how do I use Dive here?
+- [9:31, 8 badges, Route111] Desert Ruins door on Route 111 (29,87) will not open: steps up and interact do nothing, pathing says something blocks the way and loops. Regirock is inside.
+- [10:07, 8 badges, Route111] Where exactly is the dark patch on Route 134 to DIVE (the quest says 'At sea, DIVE at the dark patch' and 'DIVE on ROUTE 134' opens the Desert Ruins)?
+- [10:23, 8 badges, Route134] Route 134: where exactly is the dark patch in the sea to DIVE, to open the Desert Ruins on Route 111?
+- [10:38, 8 badges, Underwater_SealedChamber] Sealed Chamber under Route 134 (dived into): how do I get into the outer room and unseal Desert Ruins for Regirock? go says something blocks the way to SealedChamber_OuterRoom.
+- [10:55, 8 badges, SealedChamber_OuterRoom] Sealed Chamber on Route 134 (underwater, reached by DIVE): the outer room has braille signs and a water pool, no clear puzzle or way forward; how do I unseal the Desert Ruins (Regirock) on Route 111, and where is the Sealed Chamber's puzzle solved?

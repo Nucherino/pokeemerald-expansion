@@ -1,0 +1,9 @@
+- [1:05, 1 badges, RustboroCity_PokemonCenter_1F] Where can I catch more ICE-type Pokémon (Snorunt, Spheal, Sealeo, Snover, Swinub) in Hoenn before Dewford? Team is weak to Steel rivals (MAY's Pawniard beat me).
+- [4:26, 3 badges, LavaridgeTown_PokemonCenter_1F] Flannery's Fire gym as an all-Ice monotype team: which Ice-type Pokemon or moves beat Fire types, and where to catch them before Lavaridge gym?
+- [5:30, 3 badges, Route112] Flannery's gym in Lavaridge: her Torkoal (sun-boosted Lava Plume) and Numel/Slugma/Magby/Vulpix keep beating my all-ice team. What is the best way to build the team to beat her?
+- [7:47, 6 badges, JaggedPass] Where is the Team Magma hideout entrance now that I have the Magma Emblem, and how do I get to Mossdeep by sea?
+- [9:41, 7 badges, SeafloorCavern_Room6] In Seafloor Cavern (Team Aqua hideout under the sea), I cannot find the Team Aqua boss; the rooms are mazes with boulders and currents. Where do I go next?
+- [10:28, 8 badges, SootopolisCity_PokemonCenter_1F] Juan says the League needs three Hoenn legendary Pokémon faced first; quest log says Legends 0 of 3, and I do not know where the legendaries wait now (Kyurem flew off from Sky Pillar; Kyogre/Groudon were calmed?). Where do they wait and how do I open the quest log LEGENDS entry?
+- [11:00, 8 badges, Route105] Island Cave on Route 105 (Regice sleeps there): the cave door at the sand island won't let me in, moving up from the sand just stops with 'something blocks the way'.
+- [11:10, 8 badges, Route134] Where exactly is the dive spot on Route 134 (dark patch) that opens the Desert Ruins seal, and how do I dive there?
+- [11:10, 8 badges, Route134] Desert Ruins door on Route 111 is blocked; the quest log says what opens the ruins is under the sea, DIVE on Route 134. Which dark spot to dive into, and what item do I need?
