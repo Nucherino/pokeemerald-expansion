@@ -46,6 +46,8 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
         album = emulator.folder / "album" / "album.csv"
         self.seen = {row["key"] for row in csv.DictReader(open(album)) if row["key"]} if album.exists() else set()
         self.fresh: list[tuple[str, Path]] = []  # pictures the player has not been shown yet
+        self.deadline = float("inf")  # when the tool call that is running should hand back (play_tools.telling)
+        self.field: list[str] = []  # the field's last lines (screen.advance)
         self.news: list[str] = []  # what the game told that no reply has carried yet (screen.is_news)
         self.page, self.fight, self.roster = ("", 0), False, []
         self.picked: tuple[int, int, int] | None = None  # (turn, battler, party number) of the last switch (bench)
