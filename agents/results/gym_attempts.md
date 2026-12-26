@@ -12,7 +12,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 3 | 1.0 | 1.7 | 7.0 |
 | FLANNERY | 3 | 1 | 2.0 | -1.0 | 5.0 |
 | NORMAN | 3 | 2 | 1.7 | 0.7 | 13.7 |
-| WINONA | 3 | 0 | 2.5 | 0.0 | 14.5 |
+| WINONA | 3 | 0 | 2.3 | 0.0 | 12.7 |
+| TATE_AND_LIZA | 1 | 1 | 1.0 | -1.0 | 5.0 |
 
 ## dark-average-0-r2x54
 
@@ -76,6 +77,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (+0 above; before: 12 wild, 9 trainers, 32 min)
   - THIEVUL:43 SCRAGGY:35 MIGHTYENA:42 LIEPARD:40 ZOROARK:44 OBSTAGOON:41
   - against DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **TATE_AND_LIZA, try 1: won** (-1 above; before: 5 wild, 30 trainers, 95 min)
+  - ZOROARK:51 SCRAFTY:43 MIGHTYENA:47 THIEVUL:50 LIEPARD:46 OBSTAGOON:46
+  - against CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
 
 ## dark-average-2-r2x54
 
@@ -105,4 +109,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 - **WINONA, try 1: lost** (-1 above; before: 3 wild, 22 trainers, 46 min)
   - MIGHTYENA:40 THIEVUL:43 SKUNTANK:40 LIEPARD:39 SCRAFTY:42 LIEPARD:39
+  - against DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **WINONA, try 2: won** (+0 above; before: 6 wild, 0 trainers, 12 min)
+  - MIGHTYENA:41 THIEVUL:44 SKUNTANK:40 SCRAFTY:43 LIEPARD:40 ABSOL:34
   - against DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
