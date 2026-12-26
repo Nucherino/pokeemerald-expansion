@@ -1,0 +1,3 @@
+- [8:54, 7 badges, SeafloorCavern_Room6] Seafloor Cavern: where is the Team Aqua boss (Archie) and the way through the water currents and boulder rooms to reach him?
+- [9:06, 7 badges, SootopolisCity_PokemonCenter_1F] After Route 126 dive in Sootopolis, where is Wallace and how do I reach the Cave of Origin (weather gone mad)?
+- [9:14, 7 badges, Route120] Next says Sky Pillar trial 1 of 3: GARDEVOIR waiting in Route 120, but I see no Gardevoir on Route 120 map. Where is it and how do I get it?

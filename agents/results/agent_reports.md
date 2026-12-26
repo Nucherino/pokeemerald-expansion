@@ -1,10 +1,10 @@
-# Agent reports, Dec 26 07:08
+# Agent reports, Dec 26 07:23
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (0)
 
-## Issues (8)
+## Issues (11)
 
 ### fairy-average-0-r2x54 (7 badges, playing)
 - **4:22 PetalburgCity_PokemonCenter_1F**: Norman's gym is a wall for an all-Fairy team: all five of his Pokemon are Normal (neutral to us), and Spinda's Teeter Dance, Slaking's Yawn and Azumarill/Togetic/Clefairy falling asleep one after another left us unable to act. Linoone (Lv33) used Belly Drum and then one Slash/Headbutt killed a full 117-HP Clefairy and a 141-HP Azumarill's replacement; we lost 3 of 4 tries with 6 Pokemon at Lv35-39. Give Fairy/Monotype players a Normal-type answer (a Fighting TM or a sleep cure in the gym's reach) or lower the Belly Drum/Yawn damage.
@@ -16,9 +16,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:10 MtChimney**: Maxie's Camerupt (Mt. Chimney, Lv28, Fire/Ground) beat a Lv28-32 fairy team: Fairy attacks are resisted by Fire, so Draining Kiss/Fairy Wind/Disarming Voice do half damage, Bug and Fairy types get hit 2x by Incinerate and Rock Tomb, and Maxie heals with Super Potion between turns. Only Grass/Rock/Ice/Ground answers exist in our bag, so this boss needs a specific counter (Rock Tomb TM was in the bag) that the game never signposts. Lost 6 of 6 Pokémon at 85% boss HP.
 - **3:34 LavaridgeTown_Mart**: Lavaridge Mart TM clerk: buying TM12 with quantity 2 bought only one, and a second separate buy of TM12 then said 'Bought 0 TM12 for ¥0' (no explanation). Also the TM list shows 'nobody' for many TMs; the TM choice then needs a second move-forget prompt that's easy to misread. Could say why a purchase failed.
 - **4:06 DewfordTown_PokemonCenter_1F**: heal() from Route 119 (near Fortree, Team Aqua at the Weather Institute) healed me at the DEWFORD TOWN Pokémon Center, far to the south, not the nearest Center. The reply didn't say I flew. Expected: the nearest Pokémon Center on the route (or a clear note of the flight).
+- **8:32 LilycoveCity_PokemonCenter_1F**: Route 120 Gardevoir guardian (the Sky Pillar trial, L54) is far stronger than its level: its Moonblast OHKO'd our L57 Clefairy (162 HP) and a crit took a L51 Gardevoir from 143 to 1 HP. It fought with Calm Mind, Psychic and Moonblast, and it recovered with Wish. Our party ran out of answers after 4 battles; we had to run away and heal.
+- **8:34 LilycoveCity_PokemonCenter_1F**: Second try at the Route 120 Gardevoir guardian: its Moonblast took 172 of Granbull's 196 HP in one hit (Granbull L59, not crit), and Calm Mind was used when it had free turns. Crunch (2x on Psychic) only took about 19% off it, so it needs roughly five Crunches with no way to tank. The guardian looks far beyond L54 in power; the trial needs either much higher levels or a clear hint of what team it wants.
 
 ### fairy-average-2-r2x54 (7 badges, playing)
 - **1:57 MauvilleCity_PokemonCenter_1F**: Mauville Gym: Wattson's team (Voltorb, Magneton, Electrike, Manectric L22-25) beat a Fairy team at L24-27 in 34 turns; no Fairy-favouring counter exists for a Fairy-only monotype besides levels. Feels like a steep wall for a Fairy-only run; hard to tell what to catch to answer Electric.
+- **9:06 Route120**: The guardian Gardevoir on Route120 (Sky Pillar trial, Lv52, Psychic/Fairy) is far out of reach for a level 44-58 team: it uses Wish every other turn to heal half its HP and raises Sp. Def, and its Psychic one-shot Clefairy (161 HP), Misdreavus (151 HP) and Moonblast one-shot Dachsbun (152 HP). Auto fight lost in 16 turns and cost ¥5800. Nothing short of a Master Ball seems to get it; the trial gate feels much harsher than the Gyms.
 
 ## Ideas (0)
 
@@ -68,10 +71,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:03 PetalburgCity_WallysHouse**: QUESTS screen (SELECT from the Start menu): the list shows only five of seven quests and needs DOWN to scroll, the "Next Step" text is short but the others are hidden until you move. The quest log is also not listed in the Start menu itself, only as a hint at the top-left "SELECT) QUESTS", which is easy to miss. Change: show all open quests on one page with a short status line each, and list QUESTS as a Start menu entry.
 - **6:34 FortreeCity_PokemonCenter_1F**: Pokédex list screen (opened from START > POKéDEX): the header packs "Seen 142 Own 15 Fairy caught 14/75" into one cramped line, and the list shows the whole national dex (Bulbasaur, Ivysaur, ...) with many blank "----" rows, so in a monotype run it takes a lot of scrolling to find the Fairy species you need. The change I'd want: a Fairy-only filter or default view showing only Fairy-type species in the list, with the caught/seen counts in their own labelled boxes. The rest reads clearly, with dark text on white and the type colour.
 
-## Lost, and asked for help (6)
+## Lost, and asked for help (10)
 
 ### fairy-average-0-r2x54 (7 badges, playing)
 - **8:54 SeafloorCavern_Room6**: Seafloor Cavern: where is the Team Aqua boss (Archie) and the way through the water currents and boulder rooms to reach him?
+- **9:06 SootopolisCity_PokemonCenter_1F**: After Route 126 dive in Sootopolis, where is Wallace and how do I reach the Cave of Origin (weather gone mad)?
+- **9:14 Route120**: Next says Sky Pillar trial 1 of 3: GARDEVOIR waiting in Route 120, but I see no Gardevoir on Route 120 map. Where is it and how do I get it?
 
 ### fairy-average-1-r2x54 (7 badges, playing)
 - **7:59 LavaridgeTown_Mart**: In Seafloor Cavern (Room5), the way on is blocked by breakable rocks that need Rock Smash, and we have no Rock Smash; where do we get Rock Smash (or what is the intended route to Archie)?
@@ -81,4 +86,6 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **0:59 Route116**: Team Aqua stole Devon goods and the thief fled east through Rusturf Tunnel, but the tunnel's breakable rocks need Rock Smash (badge 3), so I cannot reach Verdanturf. Is there another way east, or do I just need more badges first?
 - **6:41 LavaridgeTown_PokemonCenter_1F**: The quest log says the sea route to Mossdeep is blocked and to ride the cable car up Mt. Chimney, but I already have the Magma Emblem and am at Jagged Pass. What is the next step?
 - **8:26 Underwater_Route128**: Underwater Route 128 after diving: where is the Seafloor Cavern entrance? The stolen submarine hull blocks the door at (38,26) and the open underwater area has no visible path.
+- **8:55 SootopolisCity**: Quest says find Wallace in the Cave of Origin after the weather went mad; I cannot find a way from Sootopolis by Surf or Dive to the cave.
+- **8:58 Route120**: Sky Pillar trials: the quest says next is GARDEVOIR waiting in Route120, but I can't see it on the map. Where is it and how do I start the trial?
 

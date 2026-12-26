@@ -85,3 +85,14 @@
 - [8:29, 7 badges, SeafloorCavern_Entrance] (auto) Caught: MILOTIC:49. Party: SYLVEON:50 TOGETIC:54 CLEFAIRY:55 CLEFAIRY:52 GRANBULL:55 AZUMARILL:57.
 - [8:30, 7 badges, SeafloorCavern_Entrance] (auto) Caught: MILOTIC:49. Party: SYLVEON:50 TOGETIC:54 CLEFAIRY:55 CLEFAIRY:52 GRANBULL:55 AZUMARILL:57.
 - [8:32, 7 badges, SeafloorCavern_Room1] (auto) Caught: WEEZING_GALAR:49. Party: SYLVEON:50 TOGETIC:54 CLEFAIRY:55 CLEFAIRY:52 GRANBULL:55 AZUMARILL:57.
+- [8:37, 7 badges, MossdeepCity_Mart] [8:37, 7 badges, MossdeepCity_Mart] Bought 10 Ultra Balls, 6 Hyper Potions (Mossdeep Mart has no Poke Balls; Ultra/Net/Dive only). Taught Togetic Air Slash (replaced Pound), Clefairy Dazzling Gleam (replaced Meteor Mash by mistake; other Clefairy keeps Meteor Mash). Next: Seafloor Cavern (Aqua) via dive, Route 128.
+- [8:41, 7 badges, SeafloorCavern_Room1] (auto) Caught: CARBINK:49. Party: SYLVEON:51 TOGETIC:54 CLEFAIRY:55 CLEFAIRY:53 GRANBULL:56 AZUMARILL:58.
+- [8:42, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:51, 7 badges, SeafloorCavern_Room1] (auto) Caught: DEDENNE:49. Party: CLEFAIRY:56 TOGETIC:54 SYLVEON:51 CLEFAIRY:53 GRANBULL:56 AZUMARILL:58.
+- [8:51, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [8:53, 7 badges, SeafloorCavern_Room5] (auto) Boulders in SeafloorCavern_Room5 were in the way and the tool took them off the map (the pushes are not played).
+- [9:00, 7 badges, MossdeepCity_PokemonCenter_1F] [9:00, 7 badges, MossdeepCity_PokemonCenter_1F] Taking over run. Next: dive Route 126 to Sootopolis, find Wallace in Cave of Origin. Party: Clefairy56, Togetic55, Sylveon51, Clefairy54, Granbull57, Azumarill59.
+- [9:12, 7 badges, Route117] (auto) Caught: RAPIDASH_GALAR:56. Party: CLEFAIRY:57 TOGETIC:55 SYLVEON:52 CLEFAIRY:55 GRANBULL:57 AZUMARILL:59.
+- [9:25, 7 badges, MossdeepCity_PokemonCenter_1F] Passed all 3 trials: Gardevoir (Route120 guardian, Mega Ring+Gardevoirite+Master Ball), Primarina (Shoal Cave Route125, Poke Flute). Party now: Clefairy58, Clefairy56, Granbull58, Azumarill60, Gardevoir56, Primarina57 (Sylveon, Togetic to PC). Next: Sky Pillar via Route 131 (SkyPillar_Top). Primarina's Hyper Voice hits very hard.
+- [9:40, 7 badges, SootopolisCity_PokemonCenter_1F] Took over at Sootopolis City (9:40 play). 7 badges. Next: Juan's Gym (last badge). Party: Primarina57, Clefairy56, Granbull59, Azumarill60, Gardevoir56, Clefairy59.
+- [9:48, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: PRIMARINA:58 CLEFAIRY:57 GRANBULL:59 AZUMARILL:61 GARDEVOIR:57 CLEFAIRY:60. Theirs: TENTACRUEL:55 LUDICOLO:56 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58.

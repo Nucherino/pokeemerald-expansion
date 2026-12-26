@@ -1,3 +1,5 @@
 - [0:59, 1 badges, Route116] Team Aqua stole Devon goods and the thief fled east through Rusturf Tunnel, but the tunnel's breakable rocks need Rock Smash (badge 3), so I cannot reach Verdanturf. Is there another way east, or do I just need more badges first?
 - [6:41, 6 badges, LavaridgeTown_PokemonCenter_1F] The quest log says the sea route to Mossdeep is blocked and to ride the cable car up Mt. Chimney, but I already have the Magma Emblem and am at Jagged Pass. What is the next step?
 - [8:26, 7 badges, Underwater_Route128] Underwater Route 128 after diving: where is the Seafloor Cavern entrance? The stolen submarine hull blocks the door at (38,26) and the open underwater area has no visible path.
+- [8:55, 7 badges, SootopolisCity] Quest says find Wallace in the Cave of Origin after the weather went mad; I cannot find a way from Sootopolis by Surf or Dive to the cave.
+- [8:58, 7 badges, Route120] Sky Pillar trials: the quest says next is GARDEVOIR waiting in Route120, but I can't see it on the map. Where is it and how do I start the trial?
