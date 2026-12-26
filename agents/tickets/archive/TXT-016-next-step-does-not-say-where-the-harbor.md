@@ -2,7 +2,7 @@
 id: TXT-016
 team: text
 title: Next Step does not say where the HARBOR is
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 9
@@ -25,3 +25,5 @@ north-east. agents/results/agent_reports.md (r2x54), 'Lost, and asked for help';
 
 
 ## Log
+- 2026-12-26 coder: the proposed line as written ('CAPT. STERN needs you at the HARBOR, the big building in the north-east of SLATEPORT CITY'), checked against the warp at (28,12) of 40x60 and a picture of the building. Test added.
+- Checks on the batch: `make -j4` built; `make check -j4` 5749 passed, 0 failed, exit 0; smoke 55/55; `story_check.py WATER -j 1` 1/1 clean; `check_server.py` and `check_play.py` passed (`check_faint` failed once on a loaded machine and passed on both reruns); `docs_check.py` 0 missing.

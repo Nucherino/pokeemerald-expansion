@@ -84,7 +84,7 @@ def tries(name: str, rows: list[dict], journal: str, status: dict) -> list[dict]
                 result = "won" if "EverGrandeCity_HallOfFame]" in journal or status.get("state") == "done" else "unfinished"
             lost[who] = lost.get(who, 0) + (result in ("lost", "drew"))  # a draw whites you out too
             top = max(mine, default=0)
-            out.append({"run": name, "type": kind.upper(), "starter": starter, "boss": who, "try": count[who], "result": result,
+            out.append({"run": name, "type": kind.upper(), "starter": starter, "boss": who, "try": count[who], "result": result, "travel": status.get("travel", ""),
                         "party": r["party"], "boss_team": r["foe"], "top": top, "average": round(sum(mine) / max(1, len(mine)), 1),
                         "boss_ace": max(theirs, default=0), "above_ace": top - max(theirs, default=0),
                         "levels_since_last_try": top - last_top[who] if who in last_top else "",
@@ -99,7 +99,7 @@ def tries(name: str, rows: list[dict], journal: str, status: dict) -> list[dict]
     if reached and "EverGrandeCity_HallOfFame]" in journal and not any(t["boss"] == "WALLACE" and t["result"] == "won" for t in out):
         mine, theirs = levels(reached[-1][0]), levels(reached[-1][1])
         top = max(mine, default=0)
-        out.append({"run": name, "type": kind.upper(), "starter": starter, "boss": "WALLACE", "try": count.get("WALLACE", 0) + 1,
+        out.append({"run": name, "type": kind.upper(), "starter": starter, "boss": "WALLACE", "try": count.get("WALLACE", 0) + 1, "travel": status.get("travel", ""),
                     "result": "won", "party": reached[-1][0], "boss_team": reached[-1][1], "top": top,
                     "average": round(sum(mine) / max(1, len(mine)), 1), "boss_ace": max(theirs, default=0),
                     "above_ace": top - max(theirs, default=0), "levels_since_last_try": top - last_top["WALLACE"] if "WALLACE" in last_top else "",
@@ -142,7 +142,7 @@ def main() -> None:
         writer.writerows(every)
 
     by_boss = collections.OrderedDict()
-    for boss in sorted({t["boss"] for t in every}, key=lambda b: st.mean(t["boss_ace"] for t in every if t["boss"] == b)):
+    for boss in sorted({t["boss"] for t in every}, key=lambda b: (st.mean(t["boss_ace"] for t in every if t["boss"] == b), b)):  # (by name where aces are level: the same order every time)
         by_run = collections.OrderedDict()
         for t in every:
             if t["boss"] == boss:
@@ -178,6 +178,20 @@ def main() -> None:
                      f"{mean([t['average'] for t in firsts])} | {mean([t['boss_ace'] for t in firsts])} | " + " | ".join(med) + f" | {losers} |")
         table.append(f"{boss:26}{len(by_run):5}{share(won_first, len(firsts)):>14}{share(won, len(all_tries)):>14}{mean([t['top'] for t in firsts]):>6}"
                      f"{mean([t['average'] for t in firsts]):>6}{mean([t['boss_ace'] for t in firsts]):>5} | " + " ".join(f"{m:>5}" for m in med))
+    kinds = sorted({t["travel"] for t in every if t["travel"]})
+    if len(kinds) > 1:  # a fleet started with TRAVEL=mixed: the difficulty figure is the mean of the two kinds of player
+        lines += ["", "## By kind of player", "",
+                  "An explorer's `go` walks past the trainers on the way; a flyer's flies first on far trips (`TRAVEL=mixed`, "
+                  "`playthrough.travel`). Won first try and the top level at that try, for each kind, and the mean of the kinds' rates.", "",
+                  "| Boss | " + " | ".join(f"{k}s | top" for k in kinds) + " | mean |", "|---|" + "---|---|" * len(kinds) + "---|"]
+        for boss, by_run in by_boss.items():
+            cells, rates = [], []
+            for k in kinds:
+                firsts = [ts[0] for ts in by_run.values() if ts[0]["travel"] == k]
+                won = sum(t["result"] == "won" for t in firsts)
+                cells += [f"{won}/{len(firsts)} ({100 * won // len(firsts)}%)" if firsts else "-", mean([t["top"] for t in firsts]) if firsts else "-"]
+                rates += [100 * won / len(firsts)] if firsts else []
+            lines.append(f"| {boss} | " + " | ".join(cells) + f" | {round(sum(rates) / len(rates))}% |")
     lines += [""] + scores(found)
     lines += ["## Every loss", "", "The team that lost and the team it lost to, and what came before the next try.", ""]
     for boss, by_run in by_boss.items():

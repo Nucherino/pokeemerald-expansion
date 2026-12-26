@@ -42,7 +42,7 @@ all of it for the 18 types (scene letters in brackets below).
 9. **Rustboro.** Mentor scene 2 after Badge 1 (the type's held item; says that field moves need only the Badge).
    Rival fight 2. A type quest in the Center (three different Pokémon of the type: 5 Great Balls). [m r p]
 10. **Devon goods.** As Emerald; the "goods recovered" flag is set with the item. The quest log's Next Step names
-    the trouble in Rustboro (by Roxanne's Gym, where the theft starts), the chase, Mr. Stone (and the sailor he
+    the trouble in Rustboro (by Roxanne's Gym, where the theft starts), the chase into Rusturf Tunnel, Mr. Stone (and the sailor he
     knows), Briney's boat from his cottage on Route 104, Steven's letter in Granite Cave after Badge 2 (Briney sails to
     Slateport only then; Steven's thanks is a TM of the player's type, not Steel Wing: `sStevenTms`), Capt. Stern
     upstairs in the Oceanic Museum (Team Aqua blocks Route 110 until he has the goods; Dock too says he is at the
@@ -73,13 +73,17 @@ all of it for the 18 types (scene letters in brackets below).
 20. **Mt. Pyre, Magma Hideout, the Harbor, Aqua Hideout.** As Emerald, speeches rewritten (Maxie has type lines of his own
     in the hideout, not those of Mt. Chimney again); at Mt. Pyre both
     leaders later apologise. Next Step lists the three in the game's order; for the Magma Hideout it says the
-    cable car, Jagged Pass, that the Magma Emblem opens it, and to stop Maxie on its lowest floor. [b p]
+    cable car, Jagged Pass, that the Magma Emblem opens it, and to stop Maxie on its lowest floor; for the Harbor,
+    that it is in Slateport's north-east; for the Aqua Hideout, that it is a cave in Lilycove's north-east and that
+    their Wailmer bars the sea until it is beaten. [b p]
 21. **Mossdeep.** The Gym guide explains the switches. Wally rests in the Center; a type quest. Third trial after
     Badge 7. [p t] Next Step names the Space Center (Steven against Maxie), then Steven's house (HM Dive), and only
-    then the Seafloor Cavern: a grunt bars its door until both are done.
+    then the Seafloor Cavern: a grunt bars its door until both are done. For the Cavern it says to come up beside
+    the sunken submarine, and inside its rooms that Archie is in the farthest one.
 22. **Seafloor Cavern.** No Strength boulder can block a room any more (two floor tiles, two Rock Smash rocks).
     Archie's speech rewritten. [b]
-23. **Sootopolis.** Norman, Winona, Flannery, Wattson and the mentor hold the east shore. [s]
+23. **Sootopolis.** Norman, Winona, Flannery, Wattson and the mentor hold the east shore. Next Step says to talk
+    to Steven, who takes the player to the Cave of Origin and Wallace. [s]
 24. **Sky Pillar.** The summit is silent until the three trials are done. Then the player's legendary wakes,
     flies to Sootopolis, and Groudon and Kyogre back away. The storm lasts until the legendary has been met (Next
     Step: go back to Sootopolis). [s]
@@ -90,10 +94,12 @@ all of it for the 18 types (scene letters in brackets below).
 ## After Badge 8: the road to the League
 26. **Juan** says what the League now asks. The quest log counts both parts and names the Leaders still to beat; a
     new entry, Legends, listed right under Next Step (which says to press Down for it), names the places still open
-    (the ruins with their routes, the storm, the dive that opens the ruins).
+    (the ruins with their routes, the storm, and, while their doors are shut, how to open the ruins).
 27. **Six legendary spots**, each with a legendary of the player's type (strong regular Pokémon where a type
     runs out): Cave of Origin (Lv50), Desert Ruins (51), Island Cave (52), Ancient Tomb (53), Terra Cave (54),
-    Marine Cave (55). The Sealed Chamber opens for any two Pokémon of the type; the weather caves are found
+    Marine Cave (55). The three ruins' doors open from the Sealed Chamber: Dive in the calm water amid Route 134's
+    currents, come up at the far end by the braille, use Dig at the far wall, and read the back wall of the next
+    room with two Pokémon in the party (any two of the type). The weather caves are found
     through the Weather Institute (its scientist upstairs names the route from Badge 8, not only after the
     credits, and says the storm waits until what is inside is caught or beaten [p]). The old man at the Cave of Origin's door steps aside at Badge 8 ("Something stirs inside once
     more."). The Cave of Origin's legendary rests where Wallace stood, at the edge of the pit (the pit itself can't
@@ -104,7 +110,8 @@ all of it for the 18 types (scene letters in brackets below).
 29. **Maxie in Terra Cave (ace Lv53) and Archie in Marine Cave (ace Lv55)**, each a last time, then they leave the
     legendary to the player and call their grunts back. [l]
 30. **Gym Leader rematches** (six Pokémon, Lv56, ace 58, one per Leader a day): four must be won. Wattson is back
-    in the Gym from Badge 8, New Mauville done or not. [x]
+    in the Gym from Badge 8, New Mauville done or not. A win's last words say that the mentor at the Totem Den on Route 118
+    can train a Pokémon with the Bottle Cap. [x]
 31. **The League official** at Victory Road's door in Ever Grande lets the player through after three spots and
     four rematches, and then says to stock up on REVIVES and potions in the lobby's shop. [l]
 32. **Victory Road.** Trainers Lv54 to 57; Wally Lv57 with a Mega. [r]

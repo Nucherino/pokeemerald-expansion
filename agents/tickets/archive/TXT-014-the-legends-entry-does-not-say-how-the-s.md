@@ -2,13 +2,13 @@
 id: TXT-014
 team: text
 title: The LEGENDS entry does not say how the sealed ruins open
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 44
 found_by: text lead
 evidence: 44 of 48 games asked about the ruin doors or the Route 134 dive (4 of 48 in round 1); no r2x54 battles.csv has a Regi; app/src/monotype/mentor.c:807-818
-tokens: 32520
+tokens: 284031
 ---
 
 ## What
@@ -33,3 +33,5 @@ into the SEALED CHAMBER, so part of the count is the tools'. Test: the unit test
 
 
 ## Log
+- 2026-12-26 coder: the entry says it before the three places, only while FLAG_REGI_DOORS_OPENED is unset: 'Their doors stay shut until you DIVE in the calm water amid the currents in ROUTE 134's south-east, swim to the far end and come up by the dots. Use DIG at the far wall, then, with two POKéMON, read the back wall of the room beyond.' The old last line is gone. Changed from the proposal after reading Underwater_SealedChamber/scripts.inc (surfacing anywhere but (12,44), by the dots, returns to Route 134), braille_puzzles.c (two Pokémon) and Route 134's map (the only deep water is a still patch at (59..62, 30..33) among the currents). The entry is 3 pages. Test: 'LEGENDS says how the sealed ruins open'; story.py names the entry. Open: inside each ruin a second wall in braille (Rock Smash, a lap along the walls, Flash) that LEGENDS says nothing of.
+- Checks on the batch: `make -j4` built; `make check -j4` 5749 passed, 0 failed, exit 0; smoke 55/55; `story_check.py WATER -j 1` 1/1 clean; `check_server.py` and `check_play.py` passed (`check_faint` failed once on a loaded machine and passed on both reruns); `docs_check.py` 0 missing.

@@ -8,7 +8,7 @@ size: normal
 seen: 22
 found_by: animation lead
 evidence: moves_all54.md: 94 uses in 13 games; sheet: uv run tests/play/anim_sheet.py "Take Down"
-tokens: 0
+tokens: 315971
 ---
 
 ## What

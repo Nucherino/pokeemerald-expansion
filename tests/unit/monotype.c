@@ -1279,7 +1279,8 @@ TEST("Monotype: the next step names the place and the way, at the points of the 
                                 FLAG_DELIVERED_STEVEN_LETTER, FLAG_DOCK_REJECTED_DEVON_GOODS, FLAG_DELIVERED_DEVON_GOODS,
                                 FLAG_MET_ARCHIE_METEOR_FALLS, FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY, FLAG_RECEIVED_RED_OR_BLUE_ORB,
                                 FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT, FLAG_RECEIVED_HM_DIVE, FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN,
-                                FLAG_WALLACE_GOES_TO_SKY_PILLAR, FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE};
+                                FLAG_WALLACE_GOES_TO_SKY_PILLAR, FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE,
+                                FLAG_MET_TEAM_AQUA_HARBOR, FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, FLAG_STEVEN_GUIDES_TO_CAVE_OF_ORIGIN};
 
     for (u32 i = 0; i < ARRAY_COUNT(flags); i++)
         FlagClear(flags[i]);
@@ -1295,7 +1296,7 @@ TEST("Monotype: the next step names the place and the way, at the points of the 
     SetBadges(1);
     EXPECT(NextStepSays(COMPOUND_STRING("Walk by ROXANNE's GYM")));
     FlagSet(FLAG_DEVON_GOODS_STOLEN);
-    EXPECT(NextStepSays(COMPOUND_STRING("Chase the thief")));
+    EXPECT(NextStepSays(COMPOUND_STRING("into RUSTURF TUNNEL")));  // where he is (TXT-015)
     FlagClear(FLAG_DEVON_GOODS_STOLEN);
     FlagSet(FLAG_RECOVERED_DEVON_GOODS);
     EXPECT(NextStepSays(COMPOUND_STRING("Take DEVON's GOODS")));
@@ -1318,12 +1319,28 @@ TEST("Monotype: the next step names the place and the way, at the points of the 
     FlagSet(FLAG_RECEIVED_RED_OR_BLUE_ORB);
     EXPECT(NextStepSays(COMPOUND_STRING("MAGMA EMBLEM")));
     EXPECT(NextStepSays(COMPOUND_STRING("stop MAXIE")));  // what to do inside (TXT-013)
+    FlagSet(FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT);
+    EXPECT(NextStepSays(COMPOUND_STRING("north-east of SLATEPORT CITY")));  // where the HARBOR is (TXT-016)
+    FlagSet(FLAG_MET_TEAM_AQUA_HARBOR);
+    EXPECT(NextStepSays(COMPOUND_STRING("WAILMER bars the sea")));          // TXT-017
+    EXPECT(NextStepSays(COMPOUND_STRING("a cave in the north-east")));
 
-    // The summit sets both variables: the clash is still to be ended in the city.
+    // Badge 7: under the sea, up beside the submarine, then on through the cavern (TXT-018).
     SetBadges(7);
     VarSet(VAR_MOSSDEEP_CITY_STATE, 3);
     FlagSet(FLAG_RECEIVED_HM_DIVE);
+    gMapHeader.regionMapSectionId = MAPSEC_UNDERWATER_SEAFLOOR_CAVERN;
+    EXPECT(NextStepSays(COMPOUND_STRING("beside the sunken sub")));
+    gMapHeader.regionMapSectionId = MAPSEC_SEAFLOOR_CAVERN;
+    EXPECT(NextStepSays(COMPOUND_STRING("ARCHIE is deep in this cave")));
+    gMapHeader.regionMapSectionId = MAPSEC_NONE;
+    // Then STEVEN, who alone can take the player to WALLACE (TXT-019).
     FlagSet(FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN);
+    EXPECT(NextStepSays(COMPOUND_STRING("Talk to STEVEN there")));
+    FlagSet(FLAG_STEVEN_GUIDES_TO_CAVE_OF_ORIGIN);
+    EXPECT(NextStepSays(COMPOUND_STRING("find WALLACE")));
+
+    // The summit sets both variables: the clash is still to be ended in the city.
     FlagSet(FLAG_WALLACE_GOES_TO_SKY_PILLAR);
     VarSet(VAR_MONOTYPE_TRIALS, 3);
     EXPECT(NextStepSays(COMPOUND_STRING("Climb the SKY PILLAR")));
@@ -1332,6 +1349,35 @@ TEST("Monotype: the next step names the place and the way, at the points of the 
     EXPECT(NextStepSays(COMPOUND_STRING("The storm is not over")));
     VarSet(VAR_SKY_PILLAR_STATE, 3);
     EXPECT(NextStepSays(COMPOUND_STRING("stand by the GYM's")));
+}
+
+// The doors are shut rock with no message (TXT-014): how to open them, until they are open.
+TEST("Monotype: LEGENDS says how the sealed ruins open, as long as they are shut")
+{
+    SetBadges(NUM_BADGES);
+    VarSet(VAR_MONOTYPE, TYPE_FIRE);
+    FlagClear(FLAG_DEFEATED_REGIROCK);
+    FlagClear(FLAG_DEFEATED_REGICE);
+    FlagClear(FLAG_DEFEATED_REGISTEEL);
+    FlagClear(FLAG_REGI_DOORS_OPENED);
+    EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_LEGENDS), 1);
+    EXPECT(TextContains(gStringVar4, COMPOUND_STRING("the calm water amid the currents")));
+    EXPECT(TextContains(gStringVar4, COMPOUND_STRING("Use DIG at the far wall")));
+    EXPECT(TextContains(gStringVar4, COMPOUND_STRING("back wall of the room beyond")));
+    FlagSet(FLAG_REGI_DOORS_OPENED);
+    BufferMonotypeQuestEntry(QUEST_LEGENDS);
+    EXPECT(TextContains(gStringVar4, COMPOUND_STRING("Sealed ruins hide others.")));
+    EXPECT(!TextContains(gStringVar4, COMPOUND_STRING("ROUTE 134")));
+    FlagClear(FLAG_REGI_DOORS_OPENED);
+}
+
+// "That" was the BOTTLE CAP, and players did not know where the DEN is (TXT-020).
+TEST("Monotype: a rematch's last words say where the TOTEM DEN is")
+{
+    extern const u8 Common_Text_GymRematchTomorrow[];
+
+    EXPECT(TextFits(Common_Text_GymRematchTomorrow));
+    EXPECT(TextContains(gStringVar4, COMPOUND_STRING("TOTEM DEN on ROUTE 118")));
 }
 
 // The Champion, the rival in Rustboro and Wally on Victory Road have a line for every type; Gym Leaders pick by matchup.
