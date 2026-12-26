@@ -1,0 +1,5 @@
+- [1:10, 1 badges, Route104] Mr. Briney's boat is at Route 104 on the water, south of the shore, and I can't reach or talk to Briney to get the ride to Dewford Town; the cottage at Route 104 has no Briney in it.
+- [9:31, 7 badges, NewMauville_Entrance] New Mauville entrance door (NewMauville_Entrance at Route 110) says 'The door is locked' and Eelektross guardian is inside NewMauville_Inside; how to open it?
+- [10:59, 8 badges, CaveOfOrigin_B1F] Cave of Origin B1F: no way down to B2F from here on foot; where is the legendary Pokemon in the Cave of Origin and how do I reach it?
+- [11:21, 8 badges, DesertRuins] Desert Ruins (Route 111): the sealed door at the top of the room has a braille sign saying LEFT, LEFT, DOWN, DOWN, THEN USE ROCK SMASH. We have no Rock Smash move or HM06 in the bag, and the door stays shut. Where do we get Rock Smash, or what opens the Regirock chamber?
+- [12:11, 8 badges, LilycoveCity_PokemonCenter_1F] Where do the remaining legendary Pokémon (Registeel, Ancient Tomb / Route 120) wait, and how do I reach them to fight? The Ancient Tomb inner wall needs Flash, which I have not checked for.
