@@ -142,3 +142,21 @@
 - [11:58, 8 badges, MossdeepCity_PokemonCenter_1F] [12:05] Won TATE&LIZA rematch (7 vouches). Last: JUAN (Sootopolis). Then Victory Road.
 - [11:59, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 2. Party: TYRANITAR:61 AGGRON:62 GARGANACL:69 RAMPARDOS:66 GLALIE:61 GOLEM:70. Theirs: CORSOLA:56 HUNTAIL:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
 - [12:01, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [12:09, 8 badges, VerdanturfTown_Mart] [12:10] Resumed at VerdanturfTown_Mart. All 8 badges, Juan done. Next: Victory Road -> Ever Grande -> League. Stocking up before League.
+- [12:16, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:21, 8 badges, VictoryRoad_1F] (auto) Caught: GRAVELER_ALOLA:37. Party: TYRANITAR:63 AGGRON:64 GARGANACL:70 RAMPARDOS:68 GLALIE:63 GOLEM:72.
+- [12:43, 8 badges, EverGrandeCity_PokemonLeague_1F] [12:30] Victory Road cleared (Wally, Julie, Felix etc). Rival May done. Healed at League nurse; bought 6 Revive + 4 Full Restore. Caught none (party full -> PC: Graveler Alola in BOX1). Next: challenge League (Elite Four). Heal between each.
+- [12:43, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GARGANACL:73 AGGRON:66 RAMPARDOS:70 GOLEM:73 GLALIE:65 TYRANITAR:64. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:47, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:47, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GARGANACL:73 AGGRON:66 RAMPARDOS:70 GOLEM:74 GLALIE:66 TYRANITAR:64. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:50, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:50, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GARGANACL:74 AGGRON:67 RAMPARDOS:71 GOLEM:74 GLALIE:66 TYRANITAR:64. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [12:51, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GARGANACL:74 AGGRON:67 RAMPARDOS:71 GOLEM:74 GLALIE:66 TYRANITAR:64. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [12:52, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:53, 8 badges, EverGrandeCity_GlaciasRoom] [12:55] Beat GLACIA (Elite Four 3 of 4) on auto, team fully healed. Next: DRAKE, then CHAMPION WALLACE. Heal before each.
+- [12:53, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GARGANACL:75 AGGRON:67 RAMPARDOS:71 GOLEM:75 GLALIE:67 TYRANITAR:65. Theirs: SHELGON:67 ALTARIA:67 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [12:56, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:56, 8 badges, EverGrandeCity_DrakesRoom] [13:00] Beat DRAKE (Elite Four 4 of 4) on auto, team healed. Next: CHAMPION WALLACE (Hall of Fame).
+- [12:56, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GARGANACL:75 AGGRON:68 RAMPARDOS:72 GOLEM:75 GLALIE:68 TYRANITAR:66. Theirs: GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [13:00, 8 badges, EverGrandeCity_HallOfFame] [13:03] CHAMPION reached: beat WALLACE and entered the HALL OF FAME (play time 13:02, 8 badges, ¥258166). Run goal met; team GARGANACL L75, GOLEM L75, RAMPARDOS L72, AGGRON L69, GLALIE L68, TYRANITAR L66.
+- [13:01, 8 badges, LittlerootTown_BrendansHouse_2F] [13:05] RUN OVER: Hall of Fame reached (Champion Wallace beaten, credits seen). Final: 8 badges, Garganacl L75, Golem L75, Rampardos L72, Aggron L69, Glalie L68, Tyranitar L66. Reviews filed.

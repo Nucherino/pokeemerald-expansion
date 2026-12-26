@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 08:06
+# Agent reports, Dec 26 08:09
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -9,7 +9,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (8)
 
-### rock-average-0-r2x54 (8 badges, playing)
+### rock-average-0-r2x54 (8 badges, done)
 - **3:53 VerdanturfTown_PokemonCenter_1F**: Wild Tirtouga (Water/Rock, L32) on Route 117: Golem/Naclstack/Roggenrola all took heavy Brine hits and I had to rotate, and then my attack KO'd it before the catch could start. The catch tool did not weaken it first and threw 3 Great Balls at full HP and missed. Tirtouga is a rock-type that should be a catch for a Rock monotype, so a clearer way to weaken-and-catch would help.
 - **12:02 SootopolisCity_PokemonCenter_1F**: After every gym rematch win the leader says 'Come back tomorrow for another!' and 'Take that to your mentor at the TOTEM DEN', even though we can rematch right away in the same session. Nothing at the TOTEM DEN was visible to me, so the text is confusing; either remove the 'tomorrow' line or add a real daily limit that is explained.
 
@@ -25,15 +25,17 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (23)
+## Reviews (25)
 
-### rock-average-0-r2x54 (8 badges, playing)
+### rock-average-0-r2x54 (8 badges, done)
 - **0:38 RustboroCity_Gym**: 8/10 so far: the rock-only theme is a fun hook, and rock/ground moves (Rock Tomb, Mud Shot, Bulldoze, Rollout) carry the early game well. Route 104 and Petalburg Woods gave steady XP, with the EXP Share helping the reserves level. Norman refuses a battle until 4 badges, which I found an odd gate for a Gym leader in the middle of a route, though it is understandable story-wise. Roxanne's gym was easy with a Geodude L14 on auto, so the first badge felt a bit light. The team is only three Pokémon at this point, so I need to catch more rock types.
 - **1:52 DewfordTown_Gym**: 8/10 so far: the monotype rock challenge is real and satisfying. Brawly's all-Fighting team punishes rock types (2x) and my first try at L19 was lost in two turns, but a few levels of training made the gym winnable. The training loop is slow because Route 104's wild levels drop off fast once you are around L20, so it becomes many calls of heal, go and train. Brawly's dialogue about rock vs fighting was a nice touch.
 - **4:00 PetalburgCity_PokemonCenter_1F**: 6/10 — The rock monotype is a real identity: Graveler/Golem, Stonjourner and Naclstack hit hard and carry the early game, and the Granite Cave guardian and Stone Plate add flavour. Norman's team was the wall: nearly everything is neutral to rock and Slaking is bulky, so I lost once at L36 and won only after a rebuild. Rock catches are scarce on the road (I had to hunt Aron and Carkol in Granite Cave), which makes the team feel thin before the mid-game.
 - **5:07 FortreeCity_Gym**: 6/10 for Winona's gym as a rock-team run: her whole six-Pokémon team fell to a Rock-type party with auto play, but it took 20 turns and several faints, so it felt more like a grind than a test. The Gligar opener and the Rock-vs-Flying matchups were clear and rewarding. Earlier, Norman and May were the real challenges; the rival fight at Route 119 felt unfair when Magnezone seemed to resist Earthquake.
 - **7:29 MossdeepCity_Gym**: 6/10. The Mossdeep twins (Tate and Liza) were the hardest fight so far: two losses to a double team at L47-52 with Psychic, Levitate and Hyper Potion stalling, and the win only came once Aggron's Dark Pulse and a fresh Garganacl grinded them down. Their Lunatone and Solrock have Levitate, so my Ground moves (Earthquake) did nothing, and nothing in the game warned me about it before the fight. The Exp. Share and the rock team carried the levels up quickly, and the gym's story beat (Mind Badge, TM45 Calm Mind, the Shoal Cave guardian call) was fun. Rock monotype felt strong against most bosses but thin against Psychic and Dark-resistant teams, and the Steel/Dark coverage from Aggron was the only thing that made the difference here.
 - **9:21 SootopolisCity_Gym_1F**: 6/10. Juan's water gym was a slog for an all-rock team: most of the party is 2x weak to water, and he kept healing his Walrein with Hyper Potions, so the fight turned into a war of attrition that took four tries and a lot of Max Potions. The Walrein/Clamperl fight at the end was the best moment, since it came down to picking the right super-effective move at the right time. The team felt powerful against normal bosses but fragile against water-types. The extra conditions after Juan (three legendaries plus four gym leaders vouching) are a welcome new goal, though they could be spelled out more clearly.
+- **13:00 EverGrandeCity_HallOfFame**: 8/10 Rock monotype felt coherent and powerful: Garganacl, Golem, Rampardos, Tyranitar, Aggron and Glalie carried every gym, Victory Road and the Elite Four, with Stone Edge/Earthquake/Head Smash hitting hard. The Elite Four and Wallace were beatable on auto with my team levelled 5-10 above theirs, so the final stretch felt more like a formality than a climax. The Victory Road and League path, the healing and the nurse/Mart stops between the Elite Four were convenient and clear. The Hall of Fame sequence and full credits worked fine, and the title-screen return is a nice touch. More variety in the last trainers' Pokémon would have made the end more exciting.
+- **13:01 LittlerootTown_BrendansHouse_2F**: 8/10 Best: a monotype run with Rock types is fun and the gym and Victory Road team-building worked, with Garganacl, Golem and Rampardos hitting hard all game. Worst: the final stretch (Elite Four, Champion) was too easy on auto when my team was levelled 5-10 above theirs, and the League's trainers had little variety. Yes, the team felt powerful against the strong bosses.
 
 ### rock-average-1-r2x54 (8 badges, done)
 - **0:39 RustboroCity_Gym**: 6/10 Stone Badge in hand. The stretch from Littleroot to Rustboro moved quickly: the trainers on Routes 102-104 went down in two or three turns each, and the story beats (Wally's catch, Scott's remark about the all-Rock theme) were a nice touch. The Rock-only team is a real identity, but it fights poorly against Gym Leader Roxanne: Archen (Rock/Flying) takes no damage from Normal or Ground moves and laughs off Rock Throw, so my Rockruff and Geodude went down to a Bulldoze and Wing Attack, and Nosepass Rock Throw wore down my Roggenrola. Wild Rock species are few on these routes (Geodude and Roggenrola only so far), so the team is thin at six slots. Being monotype means I had to lean on Super Potions and Mud-Slap to win; it felt tight but earned rather than powerful.
@@ -58,7 +60,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (13)
 
-### rock-average-0-r2x54 (8 badges, playing)
+### rock-average-0-r2x54 (8 badges, done)
 - **0:38 RustboroCity_Gym**: The battle report lists moves as NAME/TYPE/POWER/PP in state, which is fine, but the move names are given in caps with underscores (ROCK_TOMB, MUD_SHOT) and the party reads "[ROCK]" without showing the type colours. A clearer label for held items (@EVERSTONE) and for Stealth Rock/Mud-Slap in the list would help; this is minor.
 - **1:52 DewfordTown_Gym**: The battle-end money message showed 'Money: -¥304' after a loss in the Dewford gym, while state read 14812 then 14508; the money change after a loss is not explained anywhere, so it looks like a bug or at least confusing. Maybe show the amount lost and why.
 - **7:29 MossdeepCity_Gym**: Party screen (START > POKéMON, then A on a Pokémon): the list is clear, with HP bars and type tags, but the Pokémon action menu shows FLY and FLASH in blue above SWITCH, ITEM and CANCEL, for Aggron, which knows neither move. Blue reads as usable, so it is unclear what the field move does here. I would grey out or hide field moves a Pokémon cannot use, and show the HP numbers for fainted ones as a clear fainted label next to the bar.
@@ -79,7 +81,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Lost, and asked for help (23)
 
-### rock-average-0-r2x54 (8 badges, playing)
+### rock-average-0-r2x54 (8 badges, done)
 - **0:06 OldaleTown**: The quest says to meet Prof. Birch's child on Route 103 north of Oldale Town, but I walked Route 103 after getting my starter and found no rival there; where does the rival appear?
 - **1:01 Route116**: After beating Roxanne, the quest says chase the Team Aqua thief east along Route 116, but Verdanturf and Mauville are unreachable; I can't see the way east.
 - **6:06 SlateportCity_SternsShipyard_1F**: Quest says Captain Stern needs me at the harbor in Slateport City, but I can't find him in Stern's Shipyard (1F and 2F) or on Route 134/109; where is he?

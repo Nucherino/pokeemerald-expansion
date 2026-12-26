@@ -25,9 +25,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 12.0 | 0.0 |
 | SIDNEY | 3 | 3 | 1.0 | 5.3 | 9.3 |
 | PHOEBE | 3 | 3 | 1.0 | 5.3 | 0.0 |
-| GLACIA | 2 | 2 | 1.0 | 3.5 | 0.0 |
-| DRAKE | 2 | 2 | 1.0 | 3.5 | 0.0 |
-| WALLACE | 2 | 2 | 1.0 | 6.0 | 0.0 |
+| GLACIA | 3 | 3 | 1.0 | 3.3 | 0.0 |
+| DRAKE | 3 | 3 | 1.0 | 3.3 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 5.7 | 0.0 |
 
 ## rock-average-0-r2x54
 
@@ -127,6 +127,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **PHOEBE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
   - GARGANACL:73 AGGRON:66 RAMPARDOS:70 GOLEM:74 GLALIE:66 TYRANITAR:64
   - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - GARGANACL:74 AGGRON:67 RAMPARDOS:71 GOLEM:74 GLALIE:66 TYRANITAR:64
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - GARGANACL:75 AGGRON:67 RAMPARDOS:71 GOLEM:75 GLALIE:67 TYRANITAR:65
+  - against SHELGON:67 ALTARIA:67 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **WALLACE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - GARGANACL:75 AGGRON:68 RAMPARDOS:72 GOLEM:75 GLALIE:68 TYRANITAR:66
+  - against GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70
 
 ## rock-average-1-r2x54
 
