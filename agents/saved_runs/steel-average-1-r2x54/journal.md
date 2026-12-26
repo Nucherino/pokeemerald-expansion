@@ -67,3 +67,8 @@
 - [7:21, 7 badges, SeafloorCavern_Room1] (auto) Caught: STEELIX:49. Party: DOUBLADE:50 SKARMORY:47 KINGAMBIT:51 KINGAMBIT:50 BRONZONG:49 KINGAMBIT:55.
 - [7:22, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [7:39, 7 badges, SootopolisCity] [7:39, 7 badges, SootopolisCity] Kyogre fight: found asleep in SeafloorCavern_Room9 (south water); Archie came first (beaten, auto). Healed Mossdeep PC. Mossdeep Mart has no Poke Balls. Team: Kingambit L56, Skarmory L48, Kingambit L53, Kingambit L52, Bronzong L50, Doublade L51. Next: Wallace at Cave of Origin via Route 126 dive/Sootopolis; Sootopolis Gym (8th badge) after.
+- [7:42, 7 badges, RusturfTunnel] [7:45, 7 badges, RusturfTunnel] Trial 1 done: Klefki (caught, in PC; party full). Got Master Ball + Iron Plate. Bought 15 Great Balls at Verdanturf Mart (no Poke Balls sold there). Next: trial 2 = Aggron on Route 110 (New Mauville), catch/beat it, then trial 3 guardian; then Sky Pillar (Route 131).
+- [7:46, 7 badges, NewMauville_Entrance] (auto) Caught: SKARMORY:49. Party: KINGAMBIT:57 SKARMORY:49 KINGAMBIT:53 KINGAMBIT:52 BRONZONG:51 DOUBLADE:51.
+- [7:47, 7 badges, NewMauville_Entrance] (auto) Caught: ARON:31. Party: KINGAMBIT:57 SKARMORY:49 KINGAMBIT:53 KINGAMBIT:52 BRONZONG:51 DOUBLADE:51.
+- [7:49, 7 badges, NewMauville_Entrance] (auto) Caught: COPPERAJAH:49. Party: KINGAMBIT:57 SKARMORY:49 KINGAMBIT:53 KINGAMBIT:53 BRONZONG:51 DOUBLADE:51.
+- [7:54, 7 badges, NewMauville_Entrance] (auto) Caught: DUGTRIO_ALOLA:49. Party: KINGAMBIT:57 SKARMORY:49 KINGAMBIT:53 KINGAMBIT:53 BRONZONG:51 DOUBLADE:51.

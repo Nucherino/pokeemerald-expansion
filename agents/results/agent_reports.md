@@ -1,22 +1,25 @@
-# Agent reports, Dec 26 07:07
+# Agent reports, Dec 26 07:22
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (1)
+## Bugs (2)
 
 ### steel-average-1-r2x54 (7 badges, playing)
 - **1:29 SlateportCity**: Quest says DEVON GOODS go to CAPT. STERN. DOCK (Slateport Shipyard 1F) says Stern is at the OCEANIC MUSEUM. After the Team Aqua fight in the museum (got DEVON_PARTS key item), Stern is not visible on museum 1F or 2F, nor in Slateport shipyard or town. Talked to all people. Quest log still says to deliver Devon Goods to Stern, so the step seems stuck.
 
+### steel-average-2-r2x54 (8 badges, playing)
+- **10:07 Underwater_SealedChamber**: Underwater_SealedChamber sign at (12,43): reading it shows garbled, unreadable characters ("Ôç ぅá ÒÌëÌわ") instead of text. Tried facing it from (12,44) and pressing A.
+
 ## Issues (7)
 
-### steel-average-0-r2x54 (7 badges, playing)
+### steel-average-0-r2x54 (8 badges, playing)
 - **0:09 LittlerootTown_ProfessorBirchsLab**: Type chart in this hack makes FAIRY x0.5 against STEEL (Fairy Wind 'not very effective' vs wild Klink). Tinkatink is Fairy/Steel, so its Fairy moves are weak against the very Steel types a Steel-only team meets; the starter's STAB pair fights itself. Consider making Fairy neutral or super-effective vs Steel, or give a Steel starter a Steel move early.
 - **2:06 SlateportCity_PokemonCenter_1F**: Rival Wally in Mauville (ahead of the Wattson gym) suddenly has a Lv21 Pawniard with Brick Break and Knock Off, and a Lv19 Togedemaru, which wiped a Lv22-26 Steel team. A steel-only team has few answers to Dark/Steel and Fighting moves, and the rival fight came without a warning that Wally was this strong. Maybe warn the player or lower his levels.
 
 ### steel-average-1-r2x54 (7 badges, playing)
 - **5:37 Route120**: Wild Escavalier (Bug/Steel, a Steel-type we can use) fought me; I used Skarmory's Wing Attack, and it fainted before I could throw a ball, so the catch was lost. The catch tool stops at 25 HP without a clear way to weaken a foe safely; a 'catch' that weakens only to a bit above fainting would help.
 
-### steel-average-2-r2x54 (7 badges, playing)
+### steel-average-2-r2x54 (8 badges, playing)
 - **2:20 MauvilleCity_PokemonCenter_1F**: Wally's Mauville battle after Edward's double battle: auto played 30 turns and reported "Beat WALLY" but my whole party (Aron, Magnemite, Klink, Bronzor, Pawniard) ended at 0 HP with Meowth at 2 HP, so the win was close and the auto play took long. Not a crash, just a worrying near-wipe on a rival with Togedemaru; a Pokémon Center stop before the Gym would be wise.
 - **2:34 MauvilleCity_PokemonCenter_1F**: Wattson's gym: his team (Voltorb, Magneton, Electrike, Manectric L22-25) is Electric; in this hack Electric vs Steel is neutral (type_chart says x1), so the steel team gets no resistance and we have no Ground answer; the fight was a 32-turn loss. Gym feels like a level check, but the type plan is unclear to a steel-only player.
 - **6:11 MagmaHideout_1F**: catch() weakens wild Pokemon too far: Lucario (47% HP after one hit) and Tinkaton (39%) both fainted on the next attack before a ball could be thrown, so two rare Steel-types were lost. A rule like 'stop attacking once the foe is under 50% and throw' would keep them.
@@ -24,9 +27,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (18)
+## Reviews (20)
 
-### steel-average-0-r2x54 (7 badges, playing)
+### steel-average-0-r2x54 (8 badges, playing)
 - **0:29 RustboroCity_Gym**: 8/10: The first Badge came quickly and the all-Steel team feels fun and distinct, with Steel moves hitting Rock types hard and Roxanne's gym flowing well. Route 104 and Petalburg Woods trainers were easy and gave steady XP, so the team leveled up without much grinding. Roxanne's Geodude/Archen/Nosepass fell in 8 turns, though Tinkatink fainted, so the Steel-type rock matchup is strong but fragile against a leader with several Pokémon. The early Wally scene was confusing on resume (a battle with Wally's Zigzagoon showed up as ours), but it resolved on its own.
 - **1:40 DewfordTown_Gym**: 6/10: Brawly was a fun, tense fight, but it came down to one Makuhita that boosted itself with Bulk Up and hit hard, and most of our Steel team is weak to Fighting, so it felt like a coin flip. The Fairy move Draining Kiss was the only clearly good answer, and the Steel-only restriction makes type coverage thin. The long back-and-forth to Dewford by boat and the loss to Brawly with only three Pokémon dragged. Six Steel Pokémon felt workable against a strong boss, but only just.
 - **2:39 MauvilleCity_Gym**: 8/10: Wattson's gym was fun, and a steel-only team has to think about typing. Diglett Alola (Ground/Steel) swept the gym once switched in, since Electric can't touch Ground and Bulldoze is super effective on Magneton and Manectric. The dull part was grinding back up to level after the Wally loss, and the Steel team gets a lot of "not very effective" messages against Electric and Dark attackers. The team felt strong against bosses once I had a Ground pick, so the roster needs one counter-type on hand for each gym.
@@ -34,6 +37,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:17 PetalburgCity_PokemonCenter_1F**: 8/10 — Five badges in and the Steel-only idea holds up: Steel and Fairy typing resists most of what the gyms throw, and Dugtrio-Alola plus Tinkatuff carried the Electric and Normal gyms. Gym leaders are fair, but Norman's team went 35 turns with three of mine fainting, so a Ground or Fighting move that hits harder would make those fights less of a slog. The trainer route through Petalburg Gym (Parker, Alexia, Jody) is a nice warm-up. Surf and the Vs Seeker arriving from Norman felt like a good story beat.
 - **6:05 FortreeCity_Gym**: 8/10: the Winona fight was a real test and a satisfying win. Winona's team (Hawlucha, Tropius, Pelipper, Swellow) hit hard and used sun and Synthesis, and a Steel-type team with a few fresh attackers could still win by switching to the right answer each turn. The grind on Route 119 was slow (wild battles drained the party twice) but gave a clear reason to level up. My team felt powerful against Winona once it reached the mid-40s, though Togedemaru fell to one Solar Beam, so the Electric type was fragile.
 - **7:32 MossdeepCity_Gym**: 8/10 for the Mossdeep twins: the Steel-type team carried well through the Gym maze trainers (Nicholas, Virgil, Nate, Sylvia, Hannah) with little trouble, and the double battle against Tate & Liza was a fair challenge that Togedemaru lost to but Perrserker and Kingambit closed out. The statue maze in the Gym is a nice change of pace, though it isn't clear where the trainers are until you bump into them, so it reads as a bit of wandering. The double-battle format keeps the boss fight interesting and makes the type chart matter.
+- **9:29 SootopolisCity_PokemonCenter_1F**: 8/10 for the Rain Badge stretch (8 badges now). Flying a Steel team through Hoenn with Dialga, Excadrill, Wallace's trials and Juan's six-Pokémon troupe felt powerful and varied, and the Steel-type monotype makes Ground and Fire threats real choices. Dull stretch: long walks and repeated Seafloor Cavern boulders. Juan's gym was won with auto, but Perrserker/Togedemaru/Tinkaton/Bronzong all fainted, so the boss was tougher than the team's typing suggests. Wallace's trials and the Sky Pillar cutscene were a nice finale moment.
 
 ### steel-average-1-r2x54 (7 badges, playing)
 - **0:28 RustboroCity_Gym**: 8/10: The Stone Badge came fast with a steel-only team, and Roxanne's line about STEEL vs ROCK being a studied matchup was a fun touch. Early route trainers were frequent and quick to clear, so the first hour felt brisk rather than padded. The team felt powerful for Roxanne, though Honedge fainted in the final exchange, so Rock/Ground bosses hit hard. The team is only three members, so catching more steel-types early would make it feel more like a real monotype team.
@@ -43,16 +47,17 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:47 FortreeCity_Gym**: 8/10. The Steel team gets strong fast: Bisharp, Bronzong and Doublade carried the stretch from Petalburg to Fortree, and Bronzong's Rock Tomb and Bisharp's Night Slash/Metal Claw felt like real choices. Winona's team was the hard part: Tropius kept healing itself with Synthesis under Sunny Day, so the first attempt needed a switch to Bronzong to break its loop. Steel resisting Grass and hitting Fairy felt rewarding to play. The Feather Badge fight was a satisfying climax, and the team felt powerful against a strong boss, though low HP after the long fight meant leaning on Hyper Potion and switching.
 - **6:55 MossdeepCity_PokemonCenter_1F**: 8/10. The Steel-type run feels strong: Kingambit (ex-Bisharp) carried the double battle against Tate and Liza, and Night Slash hitting Psychic types for super effective damage made the Mind Badge fight feel earned rather than grindy. The stretch from Fortree (Winona retry) through Magma Hideout to Mossdeep was fun, with the Team Aqua and Magma beats giving variety. What dragged a little was the long walks between towns and the number of double-battle turns where you must pick for each Pokémon separately, which is easy to lose track of. The team felt powerful against strong bosses, and the Bisharp-to-Kingambit evolution is a highlight.
 
-### steel-average-2-r2x54 (7 badges, playing)
+### steel-average-2-r2x54 (8 badges, playing)
 - **0:42 RustboroCity_Gym**: 6/10 from me so far. Badge 1 came after a loss: a level 13 Magnemite alone could not handle Roxanne's Geodude, since Magnitude hits Steel and Electric hard. Training on Route 104 and catching Pawniard (Dark/Steel) and Klink (Steel) made the difference, and the steel types felt strong once levelled. Pure-Steel catches are thin early (only Klink and Pawniard so far on Route 104), so the monotype team is slow to build. The Roxanne fight was fair once the team was levelled, and the Exp Share spread XP across the team.
 - **1:49 DewfordTown_PokemonCenter_1F**: 6/10 Steel monotype is a fun, distinct challenge, and beating Brawly with Klink and Magnemite felt earned. The early game is punishing: Roxanne's Magnitude and May's fire starters beat my steel team more than once, and Route 104 training gives little XP per fight, so each level costs a lot of heals. The Dewford gym trainers were fine, and Brawly's Scraggy/Machop team felt manageable at level 23.
 - **2:54 MauvilleCity_Gym**: 8/10. The Steel-only rule makes each catch matter, and Wattson's electric team was a real test: Pawniard lost 37 HP to one Voltorb, so I had to switch to a Ground/Steel (Diglett Alola, whose Bulldoze carried the gym). Dragging: finding a Pokémon of my type costs a lot of walking and PC swapping, and the early Steel pool is thin on coverage. The team felt powerful once the right type was in the party, but Steel moves do half damage to Electric, so I learned the matchups by losing first. Also the Pokémon Center heal sent me back to Slateport from Route 110 without much warning.
 - **4:01 LavaridgeTown_Gym_1F**: 8/10. Steel-only is a fun constraint: Ground, Steel and Electric matchups carry the team, and Flannery's Fire team fell fast to Klang and Dugtrio. Several routes felt like long walks with back-to-back trainers (Route 112 and Mt. Chimney), and healing kept flying me back to Mauville, which breaks the flow. Bosses felt fair: Wattson and Maxie were beatable with the team you have, and the Gym leaders gave a clear reason to change the lineup.
 - **5:40 FortreeCity_Gym**: 8/10: the stretch from Lavaridge to Fortree (Badges 4 to 6) was fun, and the gyms work as real puzzles for a steel-only team. Winona's team is a proper test: Gligar's Bulldoze made Magneton and Klinklang look fragile, and Tropius kept healing itself with Synthesis and Solar Beam, which dragged the fight out. Winona heals her Pokémon with Hyper Potion mid-battle, which felt a little cheap but fair. The team felt powerful when type matchups clicked (Klinklang's Discharge on Pelipper and Swellow, Bronzong's Extrasensory on Hawlucha), but against Ground and Grass attackers the steel roster has little to hit back with.
+- **9:24 SootopolisCity_Gym_1F**: 6/10. Eight badges, the guardian trials and the Sky Pillar climb made the post-Badge stretch feel like a real adventure, and the Steel/Electric/Ground team we built has a good look and some strong moves. Juan's fight dragged: he kept healing Kingdra with Hyper Potion mid-battle, so a paralysis-and-Electro-Ball plan stretched over many turns. Juan's Water team hit my Steel types hard (Walrein's Earthquake one-shot Magneton, Ludicolo's Surf took out Togedemaru and Dugtrio), so the team felt powerful on paper but fragile against bosses that are strong too. The Badge gate (three legendaries, four Gym Leaders vouching) was a surprise that the story told well, but it came without a clear hint of where to go next.
 
-## Screens and menus (11)
+## Screens and menus (12)
 
-### steel-average-0-r2x54 (7 badges, playing)
+### steel-average-0-r2x54 (8 badges, playing)
 - **1:40 DewfordTown_Gym**: The start menu (START) lists POKéDEX, POKéMON, BAG, POKéNAV, the player's name, SAVE and OPTION, with no DexNav entry, so the menu the tester was asked to open does not exist here; the screen itself is readable. Nothing else on it is hard to read, but the trainer name shows as 'Aaa', which looks like a placeholder. The change: show a proper name or a clearer label on that entry.
 - **2:40 MauvilleCity_PokemonCenter_1F**: PC boot menu in a Pokémon Center: it shows "SOMEONE'S PC" and "Aaa's PC" with no label saying which one holds the Pokémon boxes. Aaa's PC opens only ITEM STORAGE, MAILBOX and TURN OFF, so it's easy to think the Pokémon boxes are missing. Change: label the first entry "Pokémon Storage" (or put the Pokémon box at the top of Aaa's PC menu), and add the box name to the menu header.
 - **4:01 LavaridgeTown_Gym_1F**: The heal-and-go flow: after healing, `go` silently flies or walks you to a different town than the one you healed in, so you can't tell where you are. A clear 'You are now in X' line before walking would help.
@@ -64,23 +69,33 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:13 LavaridgeTown_Gym_1F**: Party/stat info is fine; the Pokédex entry shows the type badges and 'Weak to Fire x4' in small text, which is readable, but the weakness line is hard to find under the species name. Suggest bigger weakness labels or a clear 'Weak to' header.
 - **5:47 FortreeCity_Gym**: I haven't opened the DexNav during this stretch yet; I'll look at it when it comes up. Nothing to report on that screen so far.
 
-### steel-average-2-r2x54 (7 badges, playing)
+### steel-average-2-r2x54 (8 badges, playing)
 - **2:54 MauvilleCity_Gym**: Start menu: the entry labelled "Aaa" sits between POKéNAV and SAVE with no explanation, and the "POKéNAV" entry next to it is hard to tell apart from it. Pokémon and item menus also hide the type/stat info I need for matchups (no type icons on the party list in the BAG or PC box screens). I'd relabel "Aaa" with the caller's name or hide it until it matters, and show each party Pokémon's types and HP on the PC/party screen.
 - **4:01 LavaridgeTown_Gym_1F**: The party status in the battle menu (state readout) shows move power as 1 for Magneton's Gyro Ball and Electro Ball, which reads like a bug. Show the real base power, or the variable-power note, so the choice is clear.
 - **5:40 FortreeCity_Gym**: PokéNav > HOENN MAP (full view): the map shows only small dots and icons for towns, and the name box at the bottom is the only label, so you cannot tell which dot is a Gym, a Pokémon Center or where you are without zooming. Change: label the towns on the full map (or mark your current position and the next Gym) and keep the zoom as it is.
+- **9:24 SootopolisCity_Gym_1F**: Start menu: clean white card with dark text, easy to read. One small thing: the QUESTS entry only appears as a tiny label at top-left with a SELECT hint, so it is easy to miss. A short icon per entry, or a bigger QUESTS button, would make the quest log easier to find.
 
-## Lost, and asked for help (7)
+## Lost, and asked for help (16)
 
-### steel-average-0-r2x54 (7 badges, playing)
+### steel-average-0-r2x54 (8 badges, playing)
 - **8:19 SeafloorCavern_Room7**: In Seafloor Cavern (Team Aqua hideout under the sea), the quest log still says to dive on Route 128, and I can't find Archie / Kyogre; which room holds the Archie/Kyogre fight and how do I reach it?
 - **8:45 Route110**: Jasmine says the Aggron guardian is at New Mauville on Route 110, but the New Mauville entrance door inside is locked ('The door is locked') and I cannot find the Aggron.
+- **9:22 SootopolisCity_PokemonCenter_1F**: After Sky Pillar top, Dialga appeared and vanished with 'The storm is not over. Go back to Sootopolis City.' What is the next story step, and where do I go for badge 8?
+- **9:36 CaveOfOrigin_1F**: Cave of Origin legendary: where does the legendary sleep in Cave of Origin (Sootopolis)? B1F and 1F have no visible legendary or stairs down; the quest log says one rests there.
+- **9:53 Route134**: Route 134: where is the dark patch in the sea to DIVE, to open the sealed Desert Ruins (quest says DIVE at the dark patch on Route 134)?
+- **10:04 MarineCave_End**: Marine Cave legend: where is the sleeping legendary in MarineCave_End; the lake there is blocked to walking/surf, and the quest says dive at the dark patch at sea.
 
 ### steel-average-1-r2x54 (7 badges, playing)
 - **1:29 SlateportCity_SternsShipyard_1F**: Quest says deliver DEVON GOODS to CAPT. STERN, who Dock says is at the OCEANIC MUSEUM, but Stern is not visible in the museum 1F or 2F after the Team Aqua fight; where is Captain Stern?
 - **6:09 LilycoveCity**: Mossdeep route is blocked by a Team Aqua Wailmer in the water at Lilycove, and the quest log says to clear Team Aqua's hideout first; I can't find where that hideout is or what opens it.
 - **7:41 RusturfTunnel**: The quest log says KLEFKI is waiting in RusturfTunnel for the Sky Pillar trials, but I see no Klefki on the map.
 
-### steel-average-2-r2x54 (7 badges, playing)
+### steel-average-2-r2x54 (8 badges, playing)
 - **7:56 SeafloorCavern_Room5**: In Seafloor Cavern (rooms 1-7 explored, boulders and grunts beaten), I cannot find Archie or the way to the deep room where Kyogre is; the quest log only says dive to Seafloor Cavern.
 - **8:30 NewMauville_Entrance**: New Mauville's entrance door is locked and the quest log says Aggron is waiting in NewMauville_Inside for the Sky Pillar trials; I don't know how to get in.
+- **9:35 Route134**: Route 134 dark patch for DIVE to open Desert Ruins (quest says: At sea, DIVE at the dark patch); where exactly is it?
+- **10:03 Route111**: Desert Ruins door on Route 111 (29,87) won't open; the tile above me is blocked with 'something blocks the next one' and interact does nothing. Need to reach Regirock.
+- **10:05 Route120**: Route 111 Desert Ruins door and Route 120 Ancient Tomb door are both blocked ('something blocks the next one'). The quest says what opens the ruins is under the sea on Route 134 (Sealed Chamber). What must I do there to open the ruins?
+- **10:14 Route111**: Desert Ruins door on Route 111 (29,87) does not open; quest says what opens the ruins is under the sea, DIVE on Route 134. I was in Underwater_SealedChamber but did not find the item or the way to open the door.
+- **10:25 Route111**: Desert Ruins door on Route 111 (29,87) won't open: stepping up from the tile below says something blocks the way, and A does nothing. Regirock is needed for Victory Road.
 
