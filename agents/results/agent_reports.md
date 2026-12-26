@@ -1,13 +1,16 @@
-# Agent reports, Dec 26 11:18
+# Agent reports, Dec 26 11:33
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (1)
+## Bugs (2)
 
 ### normal-average-1-r2x54 (8 badges, playing)
 - **0:12 PetalburgCity**: Petalburg City: walking west from the Gym area toward Route 104, the game keeps sending me back to (15,10) with the same 'Hiya! Are you maybe... A rookie TRAINER?' gentleman/sign text every time I step near (15,11)/(14,11), so travel to Route 104 keeps looping. Walking manually along the sand path at y=12 works.
 
-## Issues (7)
+### normal-average-2-r2x54 (8 badges, playing)
+- **10:02 Underwater_SealedChamber**: Underwater_SealedChamber: the sign at (12,43) shows garbled text ("Ôç ぅá ÒÌëÌわ") when read with A from (12,44).
+
+## Issues (8)
 
 ### normal-average-0-r2x54 (8 badges, playing)
 - **4:08 PetalburgCity_PokemonCenter_1F**: Training on Route 104 gives very few battles per call; the train tool stops every 1-2 battles (lead under half HP, or a report of Loudred going 103 -> 0 HP with no battle shown). Also, the wild Route 104 Dubwool was L29 and hit hard, so grinding to L35 is slow.
@@ -21,10 +24,11 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **0:46 PetalburgCity_PokemonCenter_1F**: Lost to trainer JOSH (Geodude L11) on Route 104 with Teddiursa L13 (after a string of wins). Normal monotype has no answer to Rock types (Normal hits Rock for half damage, and Teddiursa's Lick is Ghost-typed here), so the trainers with Geodude are a wall. Would like more Normal-type moves early or a clearer warning about Rock-type trainers.
 - **2:31 SlateportCity_PokemonCenter_1F**: Rival May's Route 110 battle came up while walking to Wattson's gym after a healed Slateport centre; the 'auto' policy lost (Mudkip-line rival Machop/Makuhita/Lucario vs my Normal team, Buneary was paralysed). No warning in the game that this was a hard rival fight; a heads-up or a chance to heal before it would help.
 - **9:55 SealedChamber_OuterRoom**: Sealed Chamber (reached by diving on Route 134): the outer room's north door (inner room) answers 'something blocks the next one' with no sign, hint, or visible switch saying how to open it; the quest log only says the ruins open under the sea, so the player is left guessing. Tried: walking straight up to the door from the corridor, reading the wall signs (no text came up).
+- **11:37 VictoryRoad_B1F**: Wild SABLEYE (Lv61, Victory Road B1F) used Foul Play and knocked out URSARING Lv71 from full HP 233/233 in one hit, with no other damage in the report. Foul Play uses the target's Attack, so a single hit like that feels far too strong. Also a Normal-only team has no answer to Ghost types here (Normal is immune), so the Ghost/Dark wilds on this floor are a steep wall.
 
 ## Ideas (0)
 
-## Reviews (19)
+## Reviews (20)
 
 ### normal-average-0-r2x54 (8 badges, playing)
 - **0:45 RustboroCity_Gym**: 8/10: a Normal-only run is charming, and the Stone Badge fight was a satisfying climb. Roxanne's Rock types resist Normal moves, so Pound and Tackle did half damage; finding Bite (Dark is neutral vs Rock) was the fun puzzle. The Exp Share levelled the whole team, and the Route 104 trainers and wild catches felt rewarding. A Normal team has few answers to Rock and Bug, so it felt less powerful than the boss was tough, and it needed more levels than the early route gives.
@@ -33,6 +37,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:27 PetalburgCity_Gym**: 6/10. Petalburg's Norman fight took four auto attempts and three losses to get past, with the grind between them slow; the Gym Leader's team (Slaking 34 and Linoone 32 especially) was much stronger than the levels suggested. Once the team hit the mid-30s it felt powerful and the bosses became beatable, with Lopunny, Dubwool and Snorlax doing most of the work. The moves (Close Combat, Facade, Overheat, Body Slam) gave real options, and the team looks varied enough to enjoy. The Balance Badge scene and the Whitney call about the Furfrou guardian on Route 117 were a nice story beat.
 - **6:30 FortreeCity_Gym**: 8/10. Winona's fight was fun: her Dodrio, Tropius, Swellow, Skarmory and Pelipper each needed a real plan, and the sunlight/Synthesis Tropius and the Steel-type Skarmory made me switch and think. The Normal-only team felt powerful but thin: Steel and Flying types blunt Normal moves, so Staraptor's Close Combat and Hyper Potions carried the fight. Pelipper's Aerial Ace hit Lopunny super effectively, which surprised me since Lopunny is Normal/Fighting, and I had to spend items to stay alive. Confusion and Sand Attack turns dragged a little, but the Badge and Brave Bird reward felt earned.
 - **7:55 MossdeepCity_Gym**: 6/10. The stretch from Fortree to Mossdeep has real variety: Mt. Pyre, Magma Hideout, the Aqua cove trouble and the Stern's sub errand give the map a story pull. The team felt powerful against Winona and most of the way through, with Dubwool, Snorlax and Lopunny carrying well. Tate and Liza's double battle was the hardest fight so far: Lunatone and Solrock both have Levitate, so Ground moves (High Horsepower, Earth Power) do nothing, and their Psychic hits Fighting and Normal teams hard. Nothing in the gym warned me about Levitate, and it cost a Snorlax and an Oinkologne.
+- **12:22 EverGrandeCity_HallOfFame**: 8/10: a full normal-type run that felt satisfying to finish, with the Elite Four and Champion needing real planning (Full Restores, Rock Tomb for the Drake fight). The Drake fight was the high point: Shelgon's Dragon Claw and Mega Salamence made it feel like a true test, and Exploud's Boomburst carried it. The weak spot was that no normal-type on my team could learn Dragon Claw, so Drake was a hard wall with no clean answer. Wallace's team was manageable with a level 70+ core, and the Hall of Fame sequence was pleasant to watch.
 
 ### normal-average-1-r2x54 (8 badges, playing)
 - **0:36 RustboroCity_Gym**: 8/10 for the first badge. Roxanne was easy with Herdier L16 and the Wooloo/Taillow team, and the Normal-only challenge line is a fun touch. Catching Wooloo and Taillow on the early routes felt natural.
@@ -69,7 +74,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:02 LavaridgeTown_Gym_1F**: Move-learn prompt in battle: when a Pokémon wants a 5th move, the game switches to a move screen with no clear on-screen hint of which key does what (A replaces, B keeps the old set). Suggest a plain 'Replace this move? Yes / No' box showing the new move's power and type, like modern games.
 - **8:49 SootopolisCity_Gym_1F**: I did not open the START menu yet; the Pokémon summary and bag screens are dense text lists of moves with PP and type labels in small type. The clearest change would be showing each Pokémon's HP and the level-up progress in larger numbers on the party screen, plus marking effectiveness of moves against a foe. This is a suggestion from the battle stats, not a specific screen fault.
 
-## Lost, and asked for help (18)
+## Lost, and asked for help (20)
 
 ### normal-average-0-r2x54 (8 badges, playing)
 - **8:46 Underwater_SootopolisCity**: Where is the Cave of Origin entrance to reach Wallace in Sootopolis? go can't find a path from Sootopolis City or the underwater Sootopolis area.
@@ -85,6 +90,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:02 Route134**: Route 134 sea: where exactly is the dark patch in the water to DIVE for the item that opens the sealed ruins (Desert Ruins, Island Cave, Ancient Tomb)?
 - **9:42 Route134**: Where is the dark patch on Route 134 to DIVE and open the sealed ruins (Regi legend)? Surf to (40,20) on Route134 is refused.
 - **9:55 Route111**: Desert Ruins door on Route 111 at (29,87) looks blocked by a rock mound; go says the way is blocked and loops. Unclear what opens it.
+- **10:06 NewMauville_Inside**: New Mauville generator: where is it and how do I get to it from the entrance room?
+- **10:14 Route134**: Where exactly is the DIVE spot on Route 134 (the dark patch in the sea) that opens the sealed ruins for the Desert Ruins Legend?
 
 ### normal-average-2-r2x54 (8 badges, playing)
 - **1:53 Route104_MrBrineysHouse**: Where is Mr. Briney now so he sails me to Dewford Town? His boat sprite sits on water at Route 104 (12,54) and I cannot reach it; his cottage beach map has only an expert and Peeko.

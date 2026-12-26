@@ -91,3 +91,18 @@
 - [9:35, 8 badges, Route111] (auto) Caught: PERSIAN:58. Party: DUBWOOL:59 LINOONE:58 KANGASKHAN:57 SWELLOW:58 URSARING:62 LOPUNNY:59.
 - [9:41, 8 badges, Route105] [Legends] Desert Ruins (Route111 door at 29,87) and Island Cave (Route105, door 9,20) both refuse entry ('something blocks'). Quest says sealed ruins are opened by a DIVE on ROUTE 134. Next: dive Route 134, then Ancient Tomb/regis or storm caves. Persian caught into PC.
 - [9:55, 8 badges, SealedChamber_OuterRoom] [Run takeover] State: SealedChamber_OuterRoom (surfing), 8 badges, 2 of 3 legends faced. Team: Ursaring63 Linoone59 Kangaskhan57 Swellow58 Dubwool60 Lopunny60. Next: find the 3rd legend, then beat 4 gym leaders again for Victory Road.
+- [10:19, 8 badges, TerraCave_End] (auto) Caught: SLAKING:54. Party: DUBWOOL:61 LINOONE:60 URSARING:64 SWELLOW:60 KANGASKHAN:59 LOPUNNY:61.
+- [10:22, 8 badges, SootopolisCity_PokemonCenter_1F] [10:20, 8 badges, Run takeover] Legends done (3). Now rematching 4 gym leaders for Victory Road. Starting with Juan in Sootopolis. Party: Lopunny61 Linoone60 Ursaring64 Swellow60 Kangaskhan59 Dubwool61.
+- [10:22, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: LOPUNNY:61 LINOONE:60 URSARING:64 SWELLOW:60 KANGASKHAN:59 DUBWOOL:61. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [10:25, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [10:26, 8 badges, SootopolisCity_PokemonCenter_1F] [10:26] Juan rematch won (1/4). Juan said: 'Take that to your mentor at the TOTEM DEN... come back tomorrow for another'. Checking what the mentor/Totem Den is for the leader-vouch step.
+- [10:30, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: LOPUNNY:62 LINOONE:61 URSARING:65 SWELLOW:61 KANGASKHAN:60 DUBWOOL:62. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:34, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:35, 8 badges, RustboroCity_PokemonCenter_1F] [10:35] Roxanne rematch won (2/4). Remaining: Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan done. Party healed.
+- [10:47, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: LOPUNNY:62 LINOONE:62 URSARING:66 SWELLOW:62 KANGASKHAN:60 DUBWOOL:62. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:49, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:50, 8 badges, MauvilleCity_PokemonCenter_1F] [10:45] Wattson rematch won (3/4): Juan, Roxanne, Wattson done. Next Flannery (Lavaridge). Then Norman, Winona, Tate&Liza... Note: each leader says 'come back tomorrow for another' - check if rematch limited per day.
+- [10:51, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: LOPUNNY:62 LINOONE:62 URSARING:67 SWELLOW:63 KANGASKHAN:61 DUBWOOL:63. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:53, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:54, 8 badges, LavaridgeTown_PokemonCenter_1F] [10:55] All 4 leader rematches done (Juan, Roxanne, Wattson, Flannery). Victory Road now open. Heading to Ever Grande City to challenge the League. Party: Lopunny62 Linoone63 Ursaring67 Swellow63 Kangaskhan61 Dubwool64.
+- [10:56, 8 badges, VictoryRoad_1F] (auto) Caught: CYCLIZAR:61. Party: DUBWOOL:64 LINOONE:63 URSARING:68 SWELLOW:63 KANGASKHAN:61 LOPUNNY:63.

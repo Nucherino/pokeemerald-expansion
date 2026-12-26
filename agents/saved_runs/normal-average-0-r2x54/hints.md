@@ -3,3 +3,4 @@
 - [9:26, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokémon encounters (Legends faced 0 of 3) and 4 gym leader rematches; I don't know where the legends wait beyond the Cave of Origin trial and the Route 120 Kangaskhan guardian.
 - [9:39, 8 badges, CaveOfOrigin_1F] Legends faced 0 of 6: where is the legendary resting in the Cave of Origin in Sootopolis (Groudon) and how do I reach it from the 1F/B1F floors? The Victory Road gate needs 3 legends.
 - [10:03, 8 badges, MossdeepCity_PokemonCenter_1F] Where is the third legendary Pokémon waiting for the Victory Road quest (Legends faced 2 of 3)? The quest log LEGENDS entry is hard to reach from the start menu.
+- [10:15, 8 badges, MeteorFalls_1F_2R] Where are the remaining legendary Pokémon (3rd of 3) for Victory Road? Quest log LEGENDS entry; I have faced Terapagos at Marine Cave and Meloetta at Cave of Origin.
