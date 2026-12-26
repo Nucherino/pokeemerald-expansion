@@ -25,7 +25,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | PHOEBE | 2 | 1 | 3.5 | 9.0 | 0.0 |
 | GLACIA | 2 | 1 | 2.5 | 9.5 | 0.0 |
 | DRAKE | 2 | 1 | 1.5 | 7.5 | 0.0 |
-| WALLACE | 1 | 1 | 1.0 | 6.0 | 0.0 |
+| WALLACE | 2 | 2 | 1.0 | 8.0 | 0.0 |
 
 ## bug-average-0-all54
 
@@ -197,6 +197,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **DRAKE, try 2: won** (+10 above; before: 0 wild, 0 trainers, 4 min)
   - CHARJABUG:82 PHEROMOSA:62 PINSIR:67 BEAUTIFLY:77 ARMALDO:78 GOLISOPOD:75
   - against DRAMPA:65 APPLETUN:65 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE_MEGA:72
+- **WALLACE, try 1: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - CHARJABUG:82 PHEROMOSA:62 PINSIR:67 BEAUTIFLY:77 ARMALDO:78 GOLISOPOD:75
+  - against WAILORD:66 TENTACRUEL:66 LUDICOLO:67 SEAKING:67 MILOTIC:69 GYARADOS:72
 
 ## bug-average-2-all54
 
