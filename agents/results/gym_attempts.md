@@ -10,8 +10,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 2 | 2.3 | 5.3 | 42.0 |
 | BRAWLY | 3 | 1 | 2.7 | 6.7 | 40.7 |
 | WATTSON | 3 | 2 | 1.3 | 4.0 | 10.7 |
-| FLANNERY | 3 | 0 | 2.0 | 2.0 | 9.0 |
-| NORMAN | 2 | 2 | 1.0 | 1.0 | 0.0 |
+| FLANNERY | 3 | 0 | 2.3 | 2.0 | 18.3 |
+| NORMAN | 3 | 3 | 1.0 | 1.7 | 0.3 |
+| WINONA | 2 | 1 | 1.5 | -2.0 | 13.0 |
 
 ## fire-average-0-r3x54
 
@@ -42,6 +43,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+0 above; before: 0 wild, 3 trainers, 5 min)
   - TURTONATOR:32 GROWLITHE:32 DARUMAKA:33 VULPIX:31 CHARMELEON:34 HOUNDOOM:31
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-4 above; before: 5 wild, 28 trainers, 65 min)
+  - VULPIX:38 GROWLITHE:37 DARMANITAN_STANDARD:39 CHARIZARD:41 HOUNDOOM:36 TURTONATOR:38
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## fire-average-1-r3x54
 
@@ -75,6 +79,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: lost** (-1 above; before: 3 wild, 35 trainers, 52 min)
   - LITLEO:30 ARCANINE:31 SLUGMA:28 QUILAVA:32 VULPIX:30
   - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 2: lost** (+0 above; before: 14 wild, 0 trainers, 22 min)
+  - ARCANINE:32 SLUGMA:29 QUILAVA:33 VULPIX:32 CENTISKORCH:28 LITLEO:32
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 3: won** (+2 above; before: 20 wild, 0 trainers, 22 min)
+  - ARCANINE:34 SLUGMA:32 CENTISKORCH:32 NUMEL:31 LITLEO:35 QUILAVA:35
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+3 above; before: 1 wild, 16 trainers, 23 min)
+  - ARCANINE:35 SLUGMA:33 CENTISKORCH:33 NUMEL:32 PYROAR:36 TYPHLOSION:37
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## fire-average-2-r3x54
 
@@ -99,3 +112,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+2 above; before: 0 wild, 2 trainers, 5 min)
   - COMBUSKEN:36 BRAIXEN:34 GROWLITHE:32 LITLEO:31 TALONFLAME:32 DARUMAKA:33
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: lost** (-3 above; before: 2 wild, 25 trainers, 52 min)
+  - DARMANITAN_STANDARD:40 DELPHOX:41 GROWLITHE:37 PYROAR:37 TALONFLAME:37 BLAZIKEN:42
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 2: won** (+0 above; before: 19 wild, 0 trainers, 17 min)
+  - BLAZIKEN:45 DELPHOX:42 GROWLITHE:39 PYROAR:39 TALONFLAME:39 DARMANITAN_STANDARD:42
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
