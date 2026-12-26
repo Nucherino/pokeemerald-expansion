@@ -44,3 +44,12 @@
 - [4:39, 3 badges, Route112] (auto) Caught: SMOOCHUM:28. Party: CRABOMINABLE:30 SNOVER:31 CUBCHOO:32 SWINUB:31 CUBCHOO:32 BERGMITE:24.
 - [4:40, 3 badges, Route112] (auto) Caught: SNOM:28. Party: CRABOMINABLE:30 SNOVER:31 CUBCHOO:32 SWINUB:31 CUBCHOO:32 BERGMITE:25.
 - [4:43, 3 badges, Route112] (auto) Caught: TURTONATOR:28. Party: CRABOMINABLE:31 SNOVER:31 CUBCHOO:32 SWINUB:31 CUBCHOO:33 BERGMITE:25.
+- [4:55, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 3. Party: CUBCHOO:34 CUBCHOO:34 CRABOMINABLE:33 SWINUB:32 SNOVER:32 CRYOGONAL:29. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [4:58, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:58, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: CUBCHOO:34 CUBCHOO:34 CRABOMINABLE:33 SWINUB:32 SNOVER:32 CRYOGONAL:30.
+- [4:58, 4 badges, LavaridgeTown_Gym_1F] Beat FLANNERY at Lavaridge Gym (auto, 13 turns, lost 4 fainted but won). HEAT BADGE = 4 badges. Party L32-34. Next: check quest log, heal, continue.
+- [5:23, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: CUBCHOO:35 CUBCHOO:35 CRABOMINABLE:34 CRYOGONAL:32 SNOVER:33 PILOSWINE:34. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [5:26, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [5:26, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: CUBCHOO:35 CUBCHOO:36 CRABOMINABLE:34 CRYOGONAL:33 SNOVER:34 PILOSWINE:34.
+- [5:27, 5 badges, PetalburgCity_WallysHouse] Beat FLANNERY (HEAT) and NORMAN (BALANCE, 5 badges) with the ice team. Got Surf HM03, Strength HM04, Facade TM34. Party: Piloswine L34, Cubchoo x2 L35, Crabominable L34, Cryogonal L32 (Night Slash), Snover L33. Next: Fortree (Winona, FEATHER) via Route 119 / Surf routes. Heal before any boss.
+- [6:23, 5 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_TORCHIC: MAGNEZONE:32 PAWNIARD:32 LAIRON:32 TINKATUFF:34. Party: CRYOGONAL:36 BEARTIC:39 CRABOMINABLE:37 SNOVER:36 PILOSWINE:38 CUBCHOO:36.

@@ -1,0 +1,1 @@
+- [5:47, 6 badges, MtChimney] Where is the Magma Hideout entrance after the cable car: Jagged Pass shows no door to it, and Maxie is not reachable by foot from there.
