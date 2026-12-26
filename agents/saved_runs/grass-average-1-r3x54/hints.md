@@ -1,2 +1,3 @@
 - [1:19, 2 badges, SlateportCity_Mart] Team Aqua members block the path at Slateport City (near the Oceanic Museum) so I cannot reach Captain Stern for Devon's goods; what do I do?
 - [9:53, 7 badges, SootopolisCity_PokemonCenter_1F] The quest log still says to climb the Sky Pillar on Route 131 after I reached its top (SkyPillar_Top, empty, one NPC-less room) and came back to Sootopolis. Where does the story go next (Rayquaza / Wallace / Sootopolis)?
+- [10:43, 8 badges, Route114] Weather Institute scientist says a drought on Route 114 means a cave mouth near Route 114 that is hidden until the drought is ended; I can't find the cave mouth on Route 114 (explored the north lake area and east side).

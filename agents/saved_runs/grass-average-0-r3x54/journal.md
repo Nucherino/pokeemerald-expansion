@@ -94,3 +94,11 @@
 - [8:59, 7 badges, SeafloorCavern_Room1] (auto) Caught: TANGELA:49. Party: MEGANIUM:58 GLOOM:53 RILLABOOM:47 GOGOAT:53 DHELMISE:48 VENUSAUR:50.
 - [9:00, 7 badges, SeafloorCavern_Room5] (auto) Boulders in SeafloorCavern_Room5 were in the way and the tool took them off the map (the pushes are not played).
 - [9:03, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [9:18, 7 badges, MossdeepCity_PokemonCenter_1F] Took over at Route 128, 7 badges (Mind Badge). Meganium fainted (0/185) at takeover; healing first. Next: Route 126 dive to Sootopolis, Wallace in Cave of Origin (weather event).
+- [9:29, 7 badges, CaveOfOrigin_B1F] Wallace (Cave of Origin) done: answered Sky Pillar. Two of three trials passed. Next: Serperior guardian on Route 120 (go to 'guardian'), then Sky Pillar. Gym (Juan) stays shut until Groudon/Kyogre calmed. Meganium revived in Cave (REVIVE used).
+- [9:33, 7 badges, LilycoveCity_PokemonCenter_1F] Took over at Route 120, 7 badges. Quest: climb SKY PILLAR on Route 131 (east of Pacifidlog), then back to Sootopolis. Healing first.
+- [9:46, 7 badges, SootopolisCity_PokemonCenter_1F] Sky Pillar top visited (Zarude woke and left). Maxie/Archie talked: weather calm. Next: Juan's Gym in Sootopolis (8th badge). Healed.
+- [9:47, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: VENUSAUR:53 GLOOM:55 RILLABOOM:50 GOGOAT:55 DHELMISE:51 MEGANIUM:60. Theirs: LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57.
+- [9:50, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:50, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: VENUSAUR:54 GLOOM:56 RILLABOOM:51 GOGOAT:56 DHELMISE:52 MEGANIUM:61.
+- [9:51, 8 badges, SootopolisCity_PokemonCenter_1F] [8 badges] Juan beaten (Rain Badge), auto battle. Got TM95 Hydro Pump, HM Waterfall from Wallace. Next: League requires 3 legendaries (Cave of Origin stirring again) + 4 gym leaders vouch after rematch. Then Ever Grande.

@@ -14,6 +14,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 2 | 1.0 | 3.0 | 0.5 |
 | WINONA | 3 | 1 | 2.7 | -0.7 | 21.7 |
 | TATE_AND_LIZA | 3 | 2 | 2.3 | 1.7 | 20.0 |
+| JUAN | 3 | 3 | 1.0 | 1.0 | 13.7 |
 
 ## grass-average-0-r3x54
 
@@ -53,6 +54,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 5: won** (+5 above; before: 0 wild, 0 trainers, 7 min)
   - MEGANIUM:56 GLOOM:52 RILLABOOM:46 GOGOAT:50 DHELMISE:47 VENUSAUR:49
   - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **JUAN, try 1: won** (+3 above; before: 6 wild, 19 trainers, 70 min)
+  - VENUSAUR:53 GLOOM:55 RILLABOOM:50 GOGOAT:55 DHELMISE:51 MEGANIUM:60
+  - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
 
 ## grass-average-1-r3x54
 
@@ -89,6 +93,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+0 above; before: 9 wild, 46 trainers, 104 min)
   - SCEPTILE:51 ROSELIA:50 TSAREENA:50 GLOOM:51 JUMPLUFF:49 LUDICOLO:51
   - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **JUAN, try 1: won** (+1 above; before: 22 wild, 30 trainers, 111 min)
+  - VENUSAUR:50 ROSELIA:56 TSAREENA:56 SCEPTILE:58 LUDICOLO:58 JUMPLUFF:57
+  - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
 
 ## grass-average-2-r3x54
 
@@ -119,3 +126,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+0 above; before: 12 wild, 47 trainers, 145 min)
   - RILLABOOM:51 SERPERIOR:49 GLOOM:48 LURANTIS:45 GOGOAT:47 GLOOM:51
   - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **JUAN, try 1: won** (-1 above; before: 13 wild, 20 trainers, 80 min)
+  - LURANTIS:51 SERPERIOR:55 GLOOM:54 GOGOAT:52 RILLABOOM:56 GLOOM:56
+  - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
