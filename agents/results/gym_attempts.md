@@ -10,7 +10,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 3 | 1.0 | 3.3 | 24.0 |
 | BRAWLY | 3 | 2 | 1.3 | 3.7 | 26.0 |
 | WATTSON | 3 | 3 | 1.0 | 2.3 | 9.3 |
-| FLANNERY | 3 | 1 | 1.0 | 1.0 | 7.0 |
+| FLANNERY | 3 | 1 | 1.7 | 1.3 | 18.0 |
+| NORMAN | 3 | 2 | 1.7 | 2.3 | 12.7 |
 
 ## electric-average-0-r3x54
 
@@ -29,6 +30,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (+1 above; before: 7 wild, 33 trainers, 55 min)
   - BOLTUND:33 MANECTRIC:30 JOLTIK:32 TADBULB:31 EMOLGA:30 RAICHU:34
   - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+1 above; before: 0 wild, 15 trainers, 21 min)
+  - TADBULB:32 MANECTRIC:32 JOLTIK:34 EMOLGA:32 RAICHU:36 BOLTUND:35
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
 
 ## electric-average-1-r3x54
 
@@ -44,6 +48,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: lost** (-2 above; before: 4 wild, 38 trainers, 54 min)
   - TYNAMO:26 JOLTIK:30 MANECTRIC:29 LUXRAY:31 ZEBSTRIKA:30 MORPEKO_FULL_BELLY:30
   - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 2: won** (+3 above; before: 28 wild, 0 trainers, 22 min)
+  - MANECTRIC:32 JOLTIK:33 LUXRAY:36 ZEBSTRIKA:34 MORPEKO_FULL_BELLY:33 EMOLGA:31
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+2 above; before: 0 wild, 2 trainers, 6 min)
+  - LUXRAY:37 JOLTIK:34 MANECTRIC:33 ZEBSTRIKA:35 MORPEKO_FULL_BELLY:34 EMOLGA:32
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
 
 ## electric-average-2-r3x54
 
@@ -59,3 +69,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: lost** (-1 above; before: 4 wild, 37 trainers, 58 min)
   - MANECTRIC:28 AMPHAROS:31 JOLTIK:30 MINUN:29 EMOLGA:32
   - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 2: won** (+0 above; before: 11 wild, 3 trainers, 21 min)
+  - EMOLGA:33 AMPHAROS:33 JOLTIK:32 MINUN:30 MANECTRIC:29 TYNAMO:29
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: lost** (+1 above; before: 1 wild, 18 trainers, 32 min)
+  - TYNAMO:31 AMPHAROS:36 JOLTIK:34 MINUN:33 MANECTRIC:32 EMOLGA:35
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 2: lost** (+1 above; before: 0 wild, 0 trainers, 2 min)
+  - AMPHAROS:36 TYNAMO:31 JOLTIK:34 MINUN:34 MANECTRIC:32 EMOLGA:36
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 3: won** (+4 above; before: 37 wild, 0 trainers, 16 min)
+  - AMPHAROS:39 TYNAMO:33 GALVANTULA:36 MINUN:35 MANECTRIC:34 EMOLGA:38
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
