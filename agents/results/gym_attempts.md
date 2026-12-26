@@ -9,6 +9,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 |---|---|---|---|---|---|
 | ROXANNE | 3 | 1 | 1.7 | 2.7 | 7.3 |
 | BRAWLY | 3 | 1 | 2.0 | 5.0 | 30.7 |
+| WATTSON | 3 | 2 | 1.3 | 2.0 | 3.7 |
+| FLANNERY | 3 | 2 | 1.3 | -1.3 | 5.3 |
+| NORMAN | 1 | 1 | 1.0 | 1.0 | 1.0 |
 
 ## fighting-average-0-r3x54
 
@@ -21,6 +24,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 2: won** (+7 above; before: 45 wild, 1 trainers, 26 min)
   - MAKUHITA:21 MACHOP:23 RIOLU:24
   - against MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17
+- **WATTSON, try 1: lost** (+2 above; before: 2 wild, 15 trainers, 29 min)
+  - MACHOP:27 RIOLU:27 HARIYAMA:26 CRABRAWLER:24
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **WATTSON, try 2: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - HARIYAMA:26 LUCARIO:28 MACHOP:27 CRABRAWLER:24
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-1 above; before: 5 wild, 30 trainers, 48 min)
+  - HARIYAMA:32 LUCARIO:33 CRABRAWLER:31 MACHOKE:32 SCRAGGY:28
+  - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **NORMAN, try 1: won** (+1 above; before: 1 wild, 13 trainers, 23 min)
+  - HARIYAMA:34 LUCARIO:36 MACHOKE:34 SCRAGGY:31 PANCHAM:31 CRABRAWLER:33
+  - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
 
 ## fighting-average-1-r3x54
 
@@ -39,6 +54,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 3: won** (+4 above; before: 8 wild, 0 trainers, 7 min)
   - TIMBURR:21 MAKUHITA:20 MACHOP:19 MACHOP:20
   - against MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17
+- **WATTSON, try 1: won** (+1 above; before: 4 wild, 16 trainers, 40 min)
+  - GURDURR:26 HARIYAMA:26 HITMONLEE:24 MACHOP:26 MACHOP:25 MANKEY:24
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-2 above; before: 6 wild, 37 trainers, 65 min)
+  - PRIMEAPE:31 HARIYAMA:31 HITMONLEE:30 MACHOKE:31 MACHOKE:31 GURDURR:32
+  - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34
 
 ## fighting-average-2-r3x54
 
@@ -51,3 +72,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+4 above; before: 26 wild, 11 trainers, 41 min)
   - MIENFOO:21 MAKUHITA:20 MACHOP:19
   - against MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17
+- **WATTSON, try 1: won** (+2 above; before: 5 wild, 17 trainers, 44 min)
+  - THROH:24 MACHOP:27 MIENFOO:26 HARIYAMA:26
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (-2 above; before: 5 wild, 32 trainers, 65 min)
+  - THROH:30 MACHOKE:32 HARIYAMA:31 MIENFOO:32
+  - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **FLANNERY, try 2: won** (-1 above; before: 0 wild, 0 trainers, 0 min)
+  - THROH:30 MACHOKE:33 HARIYAMA:31 MIENFOO:33
+  - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34

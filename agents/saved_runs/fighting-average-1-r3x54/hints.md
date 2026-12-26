@@ -1,0 +1,1 @@
+- [1:49, 2 badges, SlateportCity_PokemonCenter_1F] Quest log says next is Wattson's gym in Mauville, but my notes planned Rustboro (Roxanne). Which should I do first, and is the Rustboro road open?

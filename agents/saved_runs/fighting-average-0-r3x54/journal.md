@@ -16,3 +16,23 @@
 - [1:30, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MAKUHITA:22 MACHOP:23 RIOLU:24.
 - [1:31, 2 badges, DewfordTown_Gym] [Dewford] Badge 2 (Knuckle) won vs Brawly. Team: Machop L23, Makuhita L22 (Bulk Up TM44 learned/owned), Riolu L24 (Vacuum Wave, Rock Smash). Next: quest says deliver Mr. Stone's letter to STEVEN in Granite Cave (Route 106 area near Dewford). Then Norman needs 4 badges. Note: Dark (Knock Off) is NOT super effective vs Fighting; only vs Psychic/Ghost.
 - [1:33, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: MURKROW:20. Party: RIOLU:24 MACHOP:23 MAKUHITA:22.
+- [1:34, 2 badges, GraniteCave_StevensRoom] [1:35, 2 badges, GraniteCave_StevensRoom] Delivered Mr. Stone's letter to Steven; got TM23 Brick Break, Steven in PokeNav. Next: heal, head for Mauville/Wattson gym (3rd badge), catch Fighting types on the way.
+- [1:47, 2 badges, Route110] (auto) Caught: CRABRAWLER:21. Party: RIOLU:26 MACHOP:25 HARIYAMA:24 CRABRAWLER:21.
+- [2:00, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: MACHOP:27 RIOLU:27 HARIYAMA:26 CRABRAWLER:24. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:04, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25. Party: MACHOP:27 LUCARIO:28 HARIYAMA:26 CRABRAWLER:24.
+- [2:04, 2 badges, MauvilleCity_PokemonCenter_1F] [1:50, 2 badges, MauvilleCity_PokemonCenter_1F] Lost to WATTSON (gym, Mauville) in 20 turns on auto (Chinchou, Emolga, Electrike, Manectric L22-25). Riolu evolved to LUCARIO L28. Caught CRABRAWLER L21 (Fighting). Party: Lucario 28, Hariyama 26, Machop 27, Crabrawler 24. Retry with manual battle, Hariyama leading. Rival WALLY beaten in Mauville.
+- [2:05, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: HARIYAMA:26 LUCARIO:28 MACHOP:27 CRABRAWLER:24. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:05, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: HARIYAMA:26 LUCARIO:28 MACHOP:27 CRABRAWLER:24. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:07, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:07, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HARIYAMA:27 LUCARIO:29 MACHOP:27 CRABRAWLER:25.
+- [2:08, 3 badges, MauvilleCity_Gym] [2:10, 3 badges, Mauville] Won Wattson's gym (Dynamo Badge, TM41 Volt Switch). Hard fight: Electric team; rotated Hariyama->Lucario->Machop. Team: Hariyama 27, Lucario 29, Machop 27, Crabrawler 25. Next: Norman's gym needs 4 badges (Petalburg). Check quest log for the 4th badge route.
+- [2:33, 3 badges, Route114] (auto) Caught: SCRAGGY:27. Party: HARIYAMA:30 LUCARIO:31 CRABRAWLER:28 MACHOKE:30 SCRAGGY:27.
+- [2:55, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: HARIYAMA:32 LUCARIO:33 CRABRAWLER:31 MACHOKE:32 SCRAGGY:28. Theirs: PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34.
+- [2:59, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:59, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: HARIYAMA:32 LUCARIO:34 CRABRAWLER:31 MACHOKE:32 SCRAGGY:29.
+- [3:00, 4 badges, LavaridgeTown_PokemonCenter_1F] [2:5x, 4 badges, Lavaridge Gym] Beat Flannery (Heat Badge, TM99 Overheat). Team: Hariyama 32, Lucario 33, Crabrawler 31, Machoke 32, Scraggy 28. Next: Team Magma/Aqua story, then Norman (Petalburg) for 5th badge.
+- [3:01, 4 badges, Route111] (auto) Caught: PANCHAM:30. Party: HARIYAMA:32 LUCARIO:34 CRABRAWLER:31 MACHOKE:32 SCRAGGY:29 PANCHAM:30.
+- [3:23, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HARIYAMA:34 LUCARIO:36 MACHOKE:34 SCRAGGY:31 PANCHAM:31 CRABRAWLER:33. Theirs: GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35.
+- [3:25, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:25, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HARIYAMA:34 LUCARIO:37 MACHOKE:35 SCRAGGY:32 PANGORO:32 CRABRAWLER:34.
+- [3:30, 5 badges, PetalburgCity_PokemonCenter_1F] [3:30, 5 badges (Balance from Norman), Petalburg] Beat Norman, got Surf HM03, TM34 Facade. Bought TM86 Earthquake (taught Crabrawler) and TM87 Stone Edge (taught Lucario). Team: Hariyama 34, Lucario 37, Machoke 35, Scraggy 32, Pangoro 32 (ex-Pancham), Crabrawler 34. Next: Team Aqua at Weather Institute (Route 119), then Winona (Fortree, 6th badge).
