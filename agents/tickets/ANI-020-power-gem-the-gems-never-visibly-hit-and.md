@@ -22,3 +22,18 @@ B. Keep the ring, cut the wait, and end with a burst on the target, screen shake
 Show each alternative to the owner as a sheet and GIF next to today's (`uv run tests/play/anim_sheet.py MOVE`, both sides). Script only (`app/data/battle_anim_scripts.s`), no new art, sounds or C code; end every blend and background as it started. Nothing is changed in the game before the owner picks.
 
 ## Log
+
+- Proposal on branch `t/ANI-013`, **not to be merged without the owner's yes**. Five jewels (pink, aqua, gold) are
+  set round the user one by one, each is shot into the foe (splat and knock each time), then white flash, jewels
+  bursting out of it and jolting platforms.
+- Frames, announcement to the end of the HP bar: 349 before, 245 now (foe side 387, 283).
+- Weak: on the foe's side the jewels cover the user while they wait; they are blocky at twice their size; the last
+  burst shows the same jewels again, not shards.
+- Not script only: tasks and sprites are in `app/src/monotype/battle_anim.c` (block "Beam, pulse and mind moves"),
+  the game's own pictures, recoloured and scaled in code; no new art or sounds. Looked at: sheets before and after,
+  both sides, Dragonite and Ampharos only. Sprite cycles per line counted from OAM each frame, both sides: none over
+  the GBA's 1210. Not looked at: doubles by eye (only the leak tests), contests, other backgrounds, other back
+  sprites, real hardware. Not heard. Side by side (player's side): the session's `r2/report/site/img/ani-power_gem.gif`.
+- Checks for the batch of seven: "Move Animations" tests narrowed to the seven moves and switched on, 11/11
+  (narrowing reverted); full `make check -j4` exit 0, 5747 passed of 6185, none failed; smoke 55/55; docs check 0
+  missing paths.

@@ -23,3 +23,18 @@ C. Smallest: keep it, add a white-pink flash, a large hit splash and a 10-pixel 
 Show each alternative to the owner as a sheet and GIF next to today's (`uv run tests/play/anim_sheet.py MOVE`, both sides). Script only (`app/data/battle_anim_scripts.s`), no new art, sounds or C code; end every blend and background as it started. Nothing is changed in the game before the owner picks.
 
 ## Log
+
+- Proposal on branch `t/ANI-013`, **not to be merged without the owner's yes**. The user sparkles, three rings close
+  on the foe, which is seized, lifted and tinted violet, squeezed thin and then flat (a splat each), and thrown down
+  in a white flash with rings flying out, three splats and jolting platforms. The striped background is gone.
+- Frames, announcement to the end of the HP bar: 291 before, 245 now (foe side 327, 281).
+- Weak: the rings are thin lines; your own back sprite cannot be lifted, so on the foe's side only the squeeze and
+  the throw down show; the splats are the game's yellow ones.
+- Not script only: tasks and sprites are in `app/src/monotype/battle_anim.c` (block "Beam, pulse and mind moves"),
+  the game's own pictures, recoloured and scaled in code; no new art or sounds. Looked at: sheets before and after,
+  both sides, Dragonite and Ampharos only. Sprite cycles per line counted from OAM each frame, both sides: none over
+  the GBA's 1210. Not looked at: doubles by eye (only the leak tests), contests, other backgrounds, other back
+  sprites, real hardware. Not heard. Side by side (player's side): the session's `r2/report/site/img/ani-psychic.gif`.
+- Checks for the batch of seven: "Move Animations" tests narrowed to the seven moves and switched on, 11/11
+  (narrowing reverted); full `make check -j4` exit 0, 5747 passed of 6185, none failed; smoke 55/55; docs check 0
+  missing paths.

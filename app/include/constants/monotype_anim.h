@@ -12,4 +12,22 @@
 #define MONO_ACROBATICS_FOE       7
 #define MONO_BRICK_BREAK_FOE      8
 
+// The paths of AnimTask_MonotypeMindMoveMon (beam, pulse and mind moves).
+#define MONO_MIND_PSYCHIC_FOE     0
+#define MONO_MIND_PSYBEAM_FOE     1
+#define MONO_MIND_DRAKE_USER      2
+#define MONO_MIND_DRAKE_FOE       3
+#define MONO_MIND_WATER_FOE       4
+#define MONO_MIND_GEM_FOE         5
+#define MONO_MIND_MUD_USER        6
+#define MONO_MIND_MUD_FOE         7
+#define MONO_MIND_ZEN_USER        8
+#define MONO_MIND_ZEN_FOE         9
+
+// The colours of AnimTask_MonotypeRing.
+#define MONO_RING_PSYCHIC         0
+#define MONO_RING_BEAM            1
+#define MONO_RING_WATER           2
+#define MONO_RING_ZEN             3
+
 #endif // GUARD_CONSTANTS_MONOTYPE_ANIM_H
