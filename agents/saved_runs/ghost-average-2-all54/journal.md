@@ -59,3 +59,4 @@
 - [7:02, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [7:10, 6 badges, LavaridgeTown_PokemonCenter_1F] [7:10, 6 badges, LavaridgeTown_PokemonCenter_1F] Healed. Team: Trevenant L44, Dusclops L49, Houndstone L47, Brambleghast L45, Noctowl L45, Banette L50. Next: Team Magma on Jagged Pass below Mt. Chimney (blocks sea route to Mossdeep).
 - [7:19, 6 badges, Route120] (auto) Caught: MISDREAVUS:42. Party: TREVENANT:45 DUSCLOPS:50 HOUNDSTONE:47 BRAMBLEGHAST:45 NOCTOWL:45 BANETTE:51.
+- [7:54, 6 badges, SlateportCity_SternsShipyard_2F] [7:54, 6 badges, SlateportCity_SternsShipyard_2F] Resumed in Slateport. Team: Trevenant L46, Dusclops L51, Houndstone L48, Brambleghast L46, Noctowl L46, Banette L52. Next: Capt. Stern at the harbor in Slateport (sea route to Mossdeep).
