@@ -14,14 +14,19 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 3 | 1.0 | 1.3 | 1.3 |
 | WINONA | 3 | 2 | 1.3 | -2.3 | 9.3 |
 | TATE_AND_LIZA | 3 | 1 | 2.3 | 0.7 | 21.3 |
-| JUAN | 2 | 1 | 1.5 | -1.0 | 35.0 |
+| JUAN | 3 | 1 | 1.5 | -1.0 | 35.0 |
 | WATTSON rematch | 1 | 1 | 1.0 | 4.0 | 13.0 |
 | FLANNERY rematch | 1 | 1 | 1.0 | 5.0 | 0.0 |
-| NORMAN rematch | 1 | 1 | 1.0 | 5.0 | 0.0 |
-| ROXANNE rematch | 1 | 0 | 3.0 | 7.0 | 0.0 |
+| NORMAN rematch | 2 | 2 | 1.0 | 4.5 | 0.0 |
+| ROXANNE rematch | 2 | 0 | 3.0 | 7.0 | 0.0 |
 | BRAWLY rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 8.0 | 2.0 |
-| JUAN rematch | 1 | 0 | - | - | - |
+| SIDNEY | 1 | 1 | 1.0 | 1.0 | 6.0 |
+| PHOEBE | 1 | 1 | 1.0 | 1.0 | 0.0 |
+| GLACIA | 1 | 1 | 1.0 | 2.0 | 0.0 |
+| DRAKE | 1 | 1 | 1.0 | 4.0 | 0.0 |
+| WALLACE | 1 | 1 | 1.0 | -3.0 | 0.0 |
+| JUAN rematch | 1 | 0 | 2.0 | 1.0 | 0.0 |
 
 ## poison-average-0-all54
 
@@ -82,6 +87,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA rematch, try 1: won** (+8 above; before: 2 wild, 0 trainers, 6 min)
   - VENUSAUR:64 TOXAPEX:61 CROBAT:66 SCOLIPEDE:65 MUK:64 TOXTRICITY_AMPED:64
   - against JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **SIDNEY, try 1: won** (+1 above; before: 6 wild, 15 trainers, 40 min)
+  - TOXTRICITY_AMPED:67 TOXAPEX:66 CROBAT:69 VENUSAUR:68 SCOLIPEDE:69 MUK:68
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - TOXTRICITY_AMPED:67 TOXAPEX:67 CROBAT:70 VENUSAUR:68 SCOLIPEDE:70 MUK:69
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - TOXTRICITY_AMPED:68 TOXAPEX:67 CROBAT:70 VENUSAUR:69 SCOLIPEDE:70 MUK:70
+  - against DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68
+- **DRAKE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - TOXTRICITY_AMPED:69 TOXAPEX:68 CROBAT:71 VENUSAUR:69 SCOLIPEDE:71 MUK:70
+  - against SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67
+- **WALLACE, try 1: won** (-3 above; before: 0 wild, 0 trainers, 0 min)
+  - TOXTRICITY_AMPED:69 TOXAPEX:68 CROBAT:71 VENUSAUR:69 SCOLIPEDE:71 MUK:71
+  - against WAILORD:68 TENTACRUEL:68 LUDICOLO:69 SEAKING:69 MILOTIC:71 GYARADOS:74
 
 ## poison-average-1-all54
 
@@ -124,6 +144,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN rematch, try 1: lost** (+1 above; before: 0 wild, 0 trainers, 0 min)
   - TOXTRICITY_AMPED:51 NIDORINA:58 GRAFAIAI:59 ARBOK:59 TOXICROAK:56 TOXAPEX:52
   - against CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **JUAN rematch, try 2: won** (+1 above; before: 0 wild, 0 trainers, 2 min)
+  - TOXTRICITY_AMPED:51 NIDORINA:58 GRAFAIAI:59 ARBOK:59 TOXICROAK:56 TOXAPEX:52
+  - against CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **ROXANNE rematch, try 1: lost** (+4 above; before: 3 wild, 7 trainers, 27 min)
+  - ARBOK:62 NIDORINA:60 GRAFAIAI:62 TOXICROAK:59 TOXAPEX:54 TOXTRICITY_AMPED:53
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **ROXANNE rematch, try 2: lost** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - ARBOK:62 NIDORINA:60 GRAFAIAI:62 TOXICROAK:59 TOXAPEX:54 TOXTRICITY_AMPED:53
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **NORMAN rematch, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - ARBOK:62 NIDORINA:60 GRAFAIAI:62 TOXICROAK:59 TOXAPEX:55 TOXTRICITY_AMPED:53
+  - against DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
 
 ## poison-average-2-all54
 
@@ -163,3 +195,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 4: won** (+2 above; before: 23 wild, 1 trainers, 40 min)
   - SKUNTANK:39 MUK_ALOLA:44 TOXAPEX:52 TOXTRICITY_AMPED:49 ARBOK:53 NIDORINA:52
   - against CHIMECHO:46 GIRAFARIG:46 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **JUAN, try 1: lost** (+1 above; before: 13 wild, 56 trainers, 126 min)
+  - ARBOK:60 MUK_ALOLA:51 TOXAPEX:57 TOXTRICITY_AMPED:55 SKUNTANK:48 GENGAR:54
+  - against CRAWDAUNT:58 LUDICOLO:58 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59

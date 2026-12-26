@@ -83,3 +83,7 @@
 - [10:31, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [10:45, 7 badges, MossdeepCity_PokemonCenter_1F] Archie fight done (Seafloor Cavern, auto-ended after Sharpedo; Archie escaped). Healed in Mossdeep. Next: DIVE on Route 126 into Sootopolis, find Wallace in Cave of Origin. Team: Toxtricity L52 best hitter (Boomburst/Overdrive); Muk Alola L48 weak to Ground.
 - [10:52, 7 badges, SootopolisCity] Run taken over at 10:52, 7 badges, in SootopolisCity PokemonCenter. Next: dive Route 126 into Sootopolis, find Wallace in Cave of Origin.
+- [11:48, 7 badges, Route124] (auto) Caught: TENTACOOL:29. Party: ARBOK:59 MUK_ALOLA:51 TOXAPEX:57 TOXTRICITY_AMPED:54 SKUNTANK:48 GENGAR:54.
+- [11:52, 7 badges, MossdeepCity_PokemonCenter_1F] [11:52, 7 badges, Mossdeep PC] Run taken over (poison-average-2-all54). Next per quest log: climb Sky Pillar on Route 131 (east of Pacifidlog), then back to Sootopolis. Team: Arbok L59, Muk Alola L51, Toxapex L57, Toxtricity Amped L54, Skuntank L48, Gengar L54.
+- [12:01, 7 badges, SkyPillar_Top] [12:01] Sky Pillar top reached; Eternatus awakened (cutscene, it left). Next: Sootopolis, hear Maxie and Archie. Arbok took a Drapion fight via sweep (auto) — avoid sweep on Sky Pillar. Arbok 144/158.
+- [12:06, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ARBOK:60 MUK_ALOLA:51 TOXAPEX:57 TOXTRICITY_AMPED:54 SKUNTANK:48 GENGAR:54. Theirs: CRAWDAUNT:58 LUDICOLO:58 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59.

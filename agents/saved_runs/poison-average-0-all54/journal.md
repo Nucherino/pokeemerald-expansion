@@ -110,3 +110,17 @@
 - [11:53, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: VENUSAUR:64 TOXAPEX:61 CROBAT:66 SCOLIPEDE:65 MUK:64 TOXTRICITY_AMPED:64. Theirs: JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
 - [11:56, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
 - [11:56, 8 badges, FortreeCity_Gym] [11:55, 8 badges, FortreeCity_Gym] Rematches won: Roxanne, Brawly, Winona. Left: Tate&Liza (Mossdeep), Juan (Sootopolis). Then Victory Road. Note: a Qwilfish Hisui in water near Route106 wasn't catchable without Surf-ing out to it (go could not reach it).
+- [12:12, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:16, 8 badges, VictoryRoad_B2F] [12:16, 8 badges, VictoryRoad_B2F] Wally VR rematch won. Wild Revavroom (POISON/STEEL) met: 2 Ultra Balls thrown at full HP, both missed, then Scolipede Earthquake KO'd it (lesson: weaken before balls). Team: Muk66 Toxapex64 Crobat67 Venusaur65 Toxtricity65 Scolipede67. Heading to the League next.
+- [12:37, 8 badges, EverGrandeCity_PokemonLeague_1F] [12:40, 8 badges, EverGrandeCity_PokemonLeague_1F] Victory Road cleared, rival May beaten at Ever Grande (Brendan-looking sprite, named MAY). Bought 6 Revive, 4 Full Restore, 5 Ultra Ball at League mart; healed. Next: Elite Four challenge.
+- [12:37, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: TOXTRICITY_AMPED:67 TOXAPEX:66 CROBAT:69 VENUSAUR:68 SCOLIPEDE:69 MUK:68. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:40, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:40, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: TOXTRICITY_AMPED:67 TOXAPEX:67 CROBAT:70 VENUSAUR:68 SCOLIPEDE:70 MUK:69. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:46, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:47, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TOXTRICITY_AMPED:68 TOXAPEX:67 CROBAT:70 VENUSAUR:69 SCOLIPEDE:70 MUK:70. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
+- [12:49, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:49, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: TOXTRICITY_AMPED:69 TOXAPEX:68 CROBAT:71 VENUSAUR:69 SCOLIPEDE:71 MUK:70. Theirs: SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67.
+- [12:53, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:53, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: TOXTRICITY_AMPED:69 TOXAPEX:68 CROBAT:71 VENUSAUR:69 SCOLIPEDE:71 MUK:71. Theirs: WAILORD:68 TENTACRUEL:68 LUDICOLO:69 SEAKING:69 MILOTIC:71 GYARADOS:74.
+- [12:57, 8 badges, EverGrandeCity_HallOfFame] [12:58, 8 badges, Hall of Fame reached] Champion credits rolled. A move-learn prompt appeared mid-credits (see keys output), then the game returned to the title screen; state still shows EverGrandeCity_HallOfFame, play time 12:58 (was 13:00). Next: check for the run's end or rematches.
+- [12:58, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER. Champion reached at about 13:00 play time. Final save loads in Littleroot BrendansHouse_2F, not the Hall of Fame.

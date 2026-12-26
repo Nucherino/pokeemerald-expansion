@@ -2,3 +2,5 @@
 - [3:09, 3 badges, Route112] Two Team Magma grunts on Route 112 at the cable car block the road to Lavaridge and do not battle; they say they won't let anyone pass until the crew returns from Fallarbor. How do I get past them?
 - [9:06, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern there is only a submarine (SUBMARINE EXPLORER 1) blocking the cave, and the quest log says Dive to the Seafloor Cavern; nothing else happens. What should I do next?
 - [10:48, 7 badges, SootopolisCity] In Sootopolis City, Archie and Maxie stand in front of the Gym door (31,32) and repeat the Kyogre/Groudon lines whenever talked to; the Gym cannot be entered and the scene does not move on.
+- [11:39, 8 badges, SootopolisCity_Gym_1F] Victory Road needs 3 legendary Pokemon faced before it opens; the state says 'Legends faced: 0 of 3' and points to a LEGENDS entry in the log, but I don't know where the legendaries are or which ones count.
+- [11:47, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokémon faced and 4 gym leaders rematched; I don't know where the legendary Pokémon are in this hack or how to find them.

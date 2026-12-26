@@ -4,3 +4,4 @@
 - [10:30, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern (after diving on Route 128), the submarine sprite blocks the only way north at the top of a tiny water area; the four 'rival brendan' sprites are the sub hull and nothing happens when talking. Where do I go next?
 - [10:52, 7 badges, Route126] Quest log says dive on Route 126 into Sootopolis to find Wallace in the Cave of Origin, but we are already in Sootopolis City and go() says no way to Cave of Origin on foot or by Surf.
 - [11:41, 7 badges, DewfordTown_PokemonCenter_1F] go to the guardian Gengar at AbandonedShip_Deck on Route 108 keeps going round in a loop; the trip stops with 'something blocks the way' and I am back in Dewford.
+- [11:49, 7 badges, SeafloorCavern_Entrance] Sky Pillar trial 2 of 3 says DRAGALGE is waiting in SeafloorCavern_Entrance, but no Dragalge is visible there; my Dragalge is in the PC box.
