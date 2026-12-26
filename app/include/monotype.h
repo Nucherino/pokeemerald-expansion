@@ -86,7 +86,10 @@ u16 MonotypeTypeColor(u32 type);
 u16 MonotypeDexShade(u16 color, u32 toWhite, u32 toBlack); // toWhite and toBlack are out of 32
 // monotype/rim.c
 u16 GetMonotypeRimColor(enum BattlerId battler); // RGB_BLACK: this battler has no rim
+u16 GetMonotypeRimColorOfType(u32 type); // RGB_BLACK: no such type
 bool32 MonotypeAddRim(enum BattlerId battler, void *pic); // call once on a freshly loaded back picture and palette
+// monotype/mega_anim.c
+u32 GetMonotypeMessageWindow(u32 stringId); // for the message in gDisplayedStringBattle: the box, and whether it stands there at once
 // monotype/tm_facts.c
 bool32 CanMonotypeLearnTm(struct Pokemon *mon, enum Move move);
 u32 DrawMonotypeTypeBox(u32 windowId, u32 type, u32 x, u32 y, u32 palette, u32 fill, u32 white);

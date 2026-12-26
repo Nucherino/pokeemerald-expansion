@@ -31,6 +31,12 @@ u16 GetMonotypeRimColor(enum BattlerId battler)
     return sRimColors[type];
 }
 
+// The same colour by type, for whoever has no rim (mega_anim.c).
+u16 GetMonotypeRimColorOfType(u32 type)
+{
+    return type < NUMBER_OF_MON_TYPES ? sRimColors[type] : RGB_BLACK;
+}
+
 // One bit (the lowest of its nibble) for each of the word's pixels that is not transparent.
 static inline u32 OpaquePixels(u32 word)
 {

@@ -3856,7 +3856,9 @@ void BattlePutTextOnWindow(const u8 *text, u8 windowId)
     bool32 copyToVram;
     struct TextPrinterTemplate printerTemplate;
     u8 speed;
+    bool32 instant = (windowId & B_WIN_INSTANT) != 0; // Monotype: see B_WIN_INSTANT
 
+    windowId &= ~B_WIN_INSTANT;
     if (windowId & B_WIN_COPYTOVRAM)
     {
         windowId &= ~B_WIN_COPYTOVRAM;
@@ -3927,7 +3929,7 @@ void BattlePutTextOnWindow(const u8 *text, u8 windowId)
         gTextFlags.canABSpeedUpPrint = 0;
     }
 
-    AddTextPrinter(&printerTemplate, speed, NULL);
+    AddTextPrinter(&printerTemplate, instant ? 0 : speed, NULL);
 
     if (copyToVram)
     {
