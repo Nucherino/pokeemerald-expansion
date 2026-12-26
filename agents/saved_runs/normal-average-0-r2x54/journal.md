@@ -60,3 +60,14 @@
 - [6:30, 6 badges, FortreeCity_PokemonCenter_1F] [6:30, 6 badges, FortreeCity_Gym] Took over run. Won Badge 6 (Feather, Winona). Team: Dubwool44 Explould40 Oinkologne41 Lopunny43 Snorlax43 Staraptor41. Next: Mt. Pyre summit (Route 122), then Mossdeep via Surf.
 - [6:49, 6 badges, Route121] (auto) Caught: STOUTLAND:41. Party: SNORLAX:45 EXPLOUD:43 OINKOLOGNE_F:43 LOPUNNY:45 STARAPTOR:44 DUBWOOL:44.
 - [7:05, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:20, 6 badges, LilycoveCity] Took over at Slateport harbor (7:18). 6 badges. Team Aqua stole Stern's sub; sea to Mossdeep blocked until Aqua hideout in Lilycove cove beaten (Surf there). Flew to Lilycove.
+- [7:48, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SNORLAX:49 EXPLOUD:48 OINKOLOGNE_F:48 DUBWOOL:48 STARAPTOR:49 LOPUNNY:49. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:52, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SNORLAX:50 EXPLOUD:48 OINKOLOGNE_F:49 DUBWOOL:49 STARAPTOR:49 LOPUNNY:50. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:54, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:54, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SNORLAX:50 EXPLOUD:48 OINKOLOGNE_F:49 DUBWOOL:49 STARAPTOR:49 LOPUNNY:50.
+- [7:55, 7 badges, MossdeepCity_PokemonCenter_1F] [7:52, 7 badges, MossdeepCity_Gym] Won Badge 7 (Mind, Tate and Liza). Lost Snorlax and Oinkologne to their Lunatone/Solrock (both Levitate: Ground moves do nothing; Psychic hits Fighting/Normal). Dubwool's Reversal at low HP finished it. Got TM45 Calm Mind. Next: heal, then Mossdeep onward (Surf/Sea routes, Steven's area, Victory Road later).
+- [8:03, 7 badges, MossdeepCity_SpaceCenter_2F] [Mossdeep Space Center 2F] Helped Steven vs Maxie/Tabitha; Magma retreated. Snorlax Lv51 lead, Metang fainted (needs heal). Next: visit Steven's house on Mossdeep, then Mossdeep Gym done (badge 7). Remaining: Victory Road / Elite Four / Champion after 8th badge (Sootopolis/Ever Grande).
+- [8:11, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:12, 7 badges, SeafloorCavern_Room5] (auto) Boulders in SeafloorCavern_Room5 were in the way and the tool took them off the map (the pushes are not played).
+- [8:13, 7 badges, SeafloorCavern_Room4] (auto) Caught: GREEDENT:48. Party: SNORLAX:52 EXPLOUD:49 OINKOLOGNE_F:49 DUBWOOL:50 STARAPTOR:51 LOPUNNY:50.
+- [8:14, 7 badges, SeafloorCavern_Room2] (auto) Caught: PORYGON:48. Party: SNORLAX:52 EXPLOUD:50 OINKOLOGNE_F:49 DUBWOOL:50 STARAPTOR:51 LOPUNNY:50.

@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 2 | 1.3 | -2.3 | 4.7 |
 | NORMAN | 3 | 2 | 2.0 | 1.3 | 3.7 |
 | WINONA | 3 | 2 | 1.3 | -2.0 | 8.3 |
-| TATE_AND_LIZA | 1 | 1 | 1.0 | -1.0 | 2.0 |
+| TATE_AND_LIZA | 3 | 2 | 2.0 | 1.0 | 4.7 |
 
 ## normal-average-0-r2x54
 
@@ -50,6 +50,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-2 above; before: 9 wild, 42 trainers, 116 min)
   - DUBWOOL:43 EXPLOUD:40 OINKOLOGNE_F:40 LOPUNNY:42 SNORLAX:42 STARAPTOR:40
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+0 above; before: 5 wild, 37 trainers, 81 min)
+  - SNORLAX:50 EXPLOUD:48 OINKOLOGNE_F:49 DUBWOOL:49 STARAPTOR:49 LOPUNNY:50
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## normal-average-1-r2x54
 
@@ -101,3 +104,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (-2 above; before: 5 wild, 8 trainers, 29 min)
   - STARAPTOR:40 LINOONE:41 DUBWOOL:40 SWELLOW:41 LOPUNNY:41 URSARING:43
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: lost** (+0 above; before: 6 wild, 36 trainers, 82 min)
+  - URSARING:50 LINOONE:47 DUBWOOL:47 SWELLOW:47 LOPUNNY:48 BRAVIARY:43
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **TATE_AND_LIZA, try 2: lost** (+2 above; before: 0 wild, 0 trainers, 4 min)
+  - URSARING:52 LINOONE:48 DUBWOOL:48 SWELLOW:48 LOPUNNY:49 BRAVIARY:44
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **TATE_AND_LIZA, try 3: lost** (+3 above; before: 0 wild, 0 trainers, 4 min)
+  - URSARING:53 LINOONE:48 DUBWOOL:49 SWELLOW:49 LOPUNNY:49 BRAVIARY:45
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **TATE_AND_LIZA, try 4: won** (+4 above; before: 1 wild, 0 trainers, 5 min)
+  - URSARING:54 LINOONE:49 DUBWOOL:49 SWELLOW:49 LOPUNNY:50 BRAVIARY:45
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50

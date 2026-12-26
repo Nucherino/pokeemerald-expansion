@@ -51,3 +51,11 @@
 - [6:16, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [6:16, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: FURFROU_NATURAL:47 SWELLOW:48 LOPUNNY:47 STOUTLAND:51 DUBWOOL:48 DUBWOOL:45.
 - [6:16, 7 badges, MossdeepCity_Gym] [Mossdeep 6:30] Badge 7 Mind (Tate&Liza) won with auto. Got TM45 Calm Mind. Next: Whitney's call: Kangaskhan guardian on Route 120 (trial). Surf/Dive open. Team Aqua boss went undersea (Lilycove cove / sea).
+- [6:28, 7 badges, MossdeepCity_StevensHouse] [7:00-ish, 7 badges, Mossdeep] Steven battle at Space Center done (Maxie/Tabitha beaten, Magma gave up fuel). Got HM08 Dive from Steven. Healed. Next: Dive on Route 128 to Seafloor Cavern (Team Aqua). Then Sootopolis/Victory Road/Elite Four.
+- [6:50, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [6:59, 7 badges, SeafloorCavern_Room1] (auto) Caught: AUDINO:49. Party: STOUTLAND:53 SWELLOW:51 FURFROU_NATURAL:49 DUBWOOL:50 DUBWOOL:48 LOPUNNY:49.
+- [7:13, 7 badges, CaveOfOrigin_1F] (auto) Caught: MUNCHLAX:49. Party: LOPUNNY:50 SWELLOW:52 FURFROU_NATURAL:50 DUBWOOL:50 DUBWOOL:49 STOUTLAND:54.
+- [7:18, 7 badges, LilycoveCity_PokemonCenter_1F] [7:20, 7 badges, Route120] Sky Pillar trial 2 of 3 passed (Kangaskhan caught, sent to PC as party full; Kangaskhanite + Master Ball received). Next trial: Farigiraf guardian at Mossdeep City (beat or catch). Then bring back what it guards.
+- [7:20, 7 badges, MossdeepCity_PokemonCenter_1F] [7:25, 7 badges, Mossdeep] Sky Pillar trials 3 of 3 passed (Farigiraf guardian beaten by Dubwool; Farigiraf sent to PC; got Poke Flute + Master Ball). Note: Farigiraf Psychic hits very hard (Stoutland L54 fainted in 2 hits, Swellow fainted to Brave Bird recoil). Next: Sky Pillar.
+- [7:35, 7 badges, SkyPillar_3F] (auto) Caught: MUNCHLAX:49. Party: LOPUNNY:52 SWELLOW:53 FURFROU_NATURAL:51 DUBWOOL:51 DUBWOOL:50 STOUTLAND:55.
+- [7:38, 7 badges, SootopolisCity] [7:38, 7 badges, SootopolisCity] Sky Pillar top reached. Arceus (Normal) appeared on top floor but fled with no battle when interacted (filed issue). Whitney gave TM14 Shock Wave (taught to Stoutland replacing Take Down). Archie/Maxie/Wallace scene done, HM07 Waterfall received. Next: Juan's Gym (Sootopolis), water types. Then Victory Road / Elite Four.

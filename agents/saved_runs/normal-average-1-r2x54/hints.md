@@ -1,0 +1,1 @@
+- [7:36, 7 badges, SkyPillar_Top] Arceus appeared on Sky Pillar top and after I interacted it set off and vanished; how do I battle or catch it?
