@@ -1,0 +1,2 @@
+- [6:44, 7 badges, SeafloorCavern_Room6] In Seafloor Cavern (Team Aqua under the sea, after Dive on Route 128), I cannot find the way to Archie / the boss room; the water rooms with currents and boulders block the path, and the Sootopolis gym stays shut until Kyogre is calmed.
+- [6:57, 7 badges, DewfordTown_PokemonCenter_1F] Quest log says: The SKY PILLAR answers only who has passed the THREE TRIALS: 1 of 3. Next: EMBOAR, waiting in Route111. Unclear what the three trials are and what Emboar is for.

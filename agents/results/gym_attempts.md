@@ -13,7 +13,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 3 | 1.0 | -1.0 | 5.7 |
 | NORMAN | 3 | 3 | 1.0 | 0.0 | 0.0 |
 | WINONA | 3 | 1 | 1.7 | 0.3 | 6.3 |
-| TATE_AND_LIZA | 2 | 0 | 2.0 | 2.0 | 1.0 |
+| TATE_AND_LIZA | 3 | 1 | 1.7 | 2.0 | 6.0 |
+| JUAN | 1 | 0 | - | - | - |
 
 ## fighting-average-0-r2x54
 
@@ -44,6 +45,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 2: won** (+2 above; before: 0 wild, 0 trainers, 2 min)
   - LUCARIO:51 HARIYAMA:46 MACHAMP:48 TOXICROAK:44 MACHAMP:47 CONKELDURR:43
   - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: lost** (+0 above; before: 8 wild, 32 trainers, 89 min)
+  - MACHAMP:54 HARIYAMA:51 CONKELDURR:49 TOXICROAK:50 MACHAMP:53 LUCARIO:57
+  - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
 
 ## fighting-average-1-r2x54
 
@@ -70,6 +74,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against JUMPLUFF:38 CHATOT:38 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
 - **TATE_AND_LIZA, try 1: lost** (+1 above; before: 8 wild, 31 trainers, 105 min)
   - HARIYAMA:46 CONKELDURR:50 PRIMEAPE:48 HITMONCHAN:48 MACHAMP:48 LEDIAN:48
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **TATE_AND_LIZA, try 2: won** (+3 above; before: 0 wild, 8 trainers, 17 min)
+  - MACHAMP:50 CONKELDURR:52 PRIMEAPE:49 HITMONCHAN:49 LEDIAN:49 HARIYAMA:47
   - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 
 ## fighting-average-2-r2x54
@@ -98,3 +105,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (+0 above; before: 5 wild, 5 trainers, 18 min)
   - PRIMEAPE:40 MACHAMP:43 MIENSHAO:41 HARIYAMA:41 CRABRAWLER:40 LEDIAN:40
   - against JUMPLUFF:38 CHATOT:38 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
+- **TATE_AND_LIZA, try 1: won** (+1 above; before: 9 wild, 30 trainers, 96 min)
+  - CRABRAWLER:47 MACHAMP:50 MIENSHAO:48 LEDIAN:48 HARIYAMA:46 PRIMEAPE:49
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49

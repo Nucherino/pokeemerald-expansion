@@ -57,3 +57,8 @@
 - [5:34, 6 badges, MagmaHideout_1F] Jagged Pass: wild Lopunny (Normal/Fighting, Lv41) appeared; I KO'd it with Machamp by accident (repeat=3) before a ball was thrown. Lesson: use catch right after weakening, not fight repeat, when a catch target is in view.
 - [5:34, 6 badges, MagmaHideout_1F] (auto) Caught: RIOLU:41. Party: PRIMEAPE:43 MACHAMP:45 MIENSHAO:44 HARIYAMA:42 LEDIAN:43 CRABRAWLER:43.
 - [5:51, 6 badges, MagmaHideout_2F_1R] Magma Hideout: wild Fighting-type mons (Bewear, Conkeldurr, Breloom, Lopunny, Riolu) show up; catch often KOs them via my fight command. Riolu caught (PC box1). Heading for Magma leader in hideout.
+- [6:11, 6 badges, LavaridgeTown_PokemonCenter_1F] [5:58, 6 badges, Lavaridge PC] Magma Hideout 4F: beat Tabitha (Weezing, Mightyena, Camerupt). Primeape and Hariyama fainted in fights (Fire Fang, Swagger+confusion). Escaped hideout with Escape Rope (Maxie blocks the exit at 16,21 on 4F), healed at Lavaridge. Next: back to hideout, beat MAXIE.
+- [6:19, 6 badges, SlateportCity_Harbor] [6:19, 6 badges, SlateportCity_Harbor] Took over at Slateport harbor. Team: Machamp L48, Mienshao L46, Ledian L46, Primeape L45, Hariyama L44, Crabrawler L45. Next: talk to Captain Stern for the ship to Mossdeep.
+- [6:47, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: CRABRAWLER:47 MACHAMP:50 MIENSHAO:48 LEDIAN:48 HARIYAMA:46 PRIMEAPE:49. Theirs: CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:51, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:51, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: CRABRAWLER:47 MACHAMP:50 MIENSHAO:49 LEDIAN:49 HARIYAMA:46 PRIMEAPE:49.

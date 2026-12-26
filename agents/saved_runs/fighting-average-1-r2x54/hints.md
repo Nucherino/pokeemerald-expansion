@@ -1,2 +1,5 @@
 - [5:07, 6 badges, MtPyre_Summit] Mt. Pyre summit reached but the quest log still says the sea to Mossdeep is blocked; a Team Aqua Wailmer blocks the water at Lilycove. Where do I go next to clear it?
 - [5:26, 6 badges, LilycoveCity] Where is Team Aqua's hideout now, and how do I get past the Wailmer blocking the water route to Mossdeep from Lilycove? The quest log only says the sea to Mossdeep is blocked.
+- [6:34, 6 badges, MossdeepCity_PokemonCenter_1F] Mossdeep Gym twins Tate and Liza are too strong for a Fighting-only team (Psychic). Where should I level up next, and where is the Team Aqua hideout that the story sends me to after Mossdeep?
+- [7:04, 7 badges, Underwater_SeafloorCavern] Seafloor Cavern: after diving at Route 128 the underwater pocket has only a stolen submarine hull blocking the way north; how do I get into the Seafloor Cavern?
+- [7:25, 7 badges, SootopolisCity_PokemonCenter_1F] After Sootopolis is flooded by the weather, where do I find Wallace and the Cave of Origin? The quest says dive on Route 126 into Sootopolis City.

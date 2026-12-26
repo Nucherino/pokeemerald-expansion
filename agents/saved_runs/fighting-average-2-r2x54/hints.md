@@ -1,2 +1,3 @@
 - [0:56, 1 badges, Route104_MrBrineysHouse] Mr. Briney's cottage on Route 104 has only a Wingull (PEEKO) and an expert NPC; I can't find Mr. Briney to get the boat to Dewford. Where is he?
 - [1:36, 2 badges, Route110] Team Aqua members stand in a row at Route 110 (10,83) north of Slateport-Mauville road; they won't battle or let me pass, and the quest log only says to find Captain Stern in Slateport.
+- [6:19, 6 badges, SlateportCity_Harbor] At Slateport harbor, Captain Stern repeats that Team Aqua stole his Submarine Explorer 1 and talking to him does nothing more; Archie left. How do I get the ship/sea route to Mossdeep unblocked?
