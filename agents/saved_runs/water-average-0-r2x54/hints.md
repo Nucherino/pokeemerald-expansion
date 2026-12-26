@@ -1,1 +1,2 @@
 - [7:15, 7 badges, SeafloorCavern_Room6] In Seafloor Cavern (Room6, a water-current maze), which way leads on to Archie and Kyogre? The door at the top middle and the boulders on Room2 are unclear.
+- [8:45, 8 badges, Route111] Desert Ruins (Route 111) and Island Cave (Route 105) doors are blocked by big rock mountains; no Rock Smash or Strength in my bag. How do I get in?

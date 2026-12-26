@@ -4,3 +4,5 @@
 - [6:57, 7 badges, SootopolisCity] Sootopolis City: the way to Juan's Gym is blocked (go says it goes round in a loop); I can't find the Gym door after the Kyogre event.
 - [7:40, 8 badges, DewfordTown_PokemonCenter_1F] Where do the remaining legendary Pokémon wait for Victory Road (need 2 more faced), and how do I reach them?
 - [7:45, 8 badges, DewfordTown_PokemonCenter_1F] The Dewford Gym Leader Brawly gave a Bottle Cap and said to take it to my mentor at the TOTEM DEN; where is the Totem Den and how do I get the four gym vouchers for the League?
+- [8:24, 8 badges, Route111] Route 111 Desert Ruins door (29,87) is behind a big rock mound; walking up is blocked and A does nothing. Which move or item opens the way to the Desert Ruins (Regirock)?
+- [8:39, 8 badges, Route105] Island Cave door on Route 105 at the tile north of me is blocked ("something blocks the way"), I cannot step into it; not sure what opens it.

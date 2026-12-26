@@ -67,3 +67,26 @@
 - [8:43, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: KINGLER:54 FLOATZEL:54 GOLDUCK:54 GOLDUCK:54 PELIPPER:53 SWAMPERT:58. Theirs: LANTURN:55 MANTINE:55 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58.
 - [8:48, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [8:48, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: KINGLER:54 FLOATZEL:54 GOLDUCK:56 GOLDUCK:54 PELIPPER:54 SWAMPERT:58.
+- [8:54, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SUICUNE:50. Party: SWAMPERT:59 FLOATZEL:55 GOLDUCK:57 GOLDUCK:55 PELIPPER:55 KINGLER:55.
+- [8:54, 8 badges, CaveOfOrigin_B1F] Caught SUICUNE L50 with Master Ball in Cave of Origin B1F (legend 1 of 3; Suicune went to PC box1, team full). Next: Route119 Weather Institute 2F -> WeatherScientist for storm cave legend (Groudon/Kyogre), then 4 gym-leader rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan).
+- [9:33, 8 badges, MarineCave_End] [MarineCave_End] Caught/defeated Kyogre (wild, L55) in Marine Cave: Swampert Muddy Water got resisted (water vs water), switched to Goldduck Zen Headbutt, KO. Legend 3 of 3 likely. Next: check quest log; 4 gym leader rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan) before Victory Road.
+- [9:34, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: SWAMPERT:62 FLOATZEL:60 GOLDUCK:61 GOLDUCK:58 PELIPPER:60 KINGLER:58. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:37, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:38, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: SWAMPERT:62 FLOATZEL:60 GOLDUCK:61 GOLDUCK:59 PELIPPER:60 KINGLER:59. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:41, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:42, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: SWAMPERT:62 FLOATZEL:61 GOLDUCK:62 GOLDUCK:60 PELIPPER:61 KINGLER:60. Theirs: GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:46, 8 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to WATTSON_5: GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58. Party: SWAMPERT:63 FLOATZEL:61 GOLDUCK:62 GOLDUCK:60 PELIPPER:62 KINGLER:60.
+- [9:48, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 2. Party: SWAMPERT:63 FLOATZEL:61 GOLDUCK:62 GOLDUCK:60 PELIPPER:62 KINGLER:60. Theirs: GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:50, 8 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to WATTSON_5: GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58. Party: SWAMPERT:63 FLOATZEL:62 GOLDUCK:62 GOLDUCK:61 PELIPPER:62 KINGLER:61.
+- [9:51, 8 badges, DewfordTown_PokemonCenter_1F] [Mauville] Lost Wattson rematch (2 of 5 losses). Electric team destroys water mons; Vikavolt has Levitate (Earthquake immune). Taught Swampert Earthquake (TM86) replacing Rock Smash. Skipping Wattson for now: Victory Road needs ANY 4 gym leader rematches. Done: Roxanne, Brawly, Juan? (not yet). Plan: Flannery, Norman, Winona, Juan/Tate&Liza. Team heal needed.
+- [9:51, 8 badges, DewfordTown_PokemonCenter_1F] [9:51 session resumed, Dewford PC] Taking over run. Plan: skip Wattson (electric team bad for water), rematch Flannery (Lavaridge), Norman (Petalburg), Winona (Fortree), Tate&Liza (Mossdeep), Juan (Sootopolis) for Victory Road.
+- [9:52, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: SWAMPERT:63 FLOATZEL:62 GOLDUCK:62 GOLDUCK:61 PELIPPER:62 KINGLER:61. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:54, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:55, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: SWAMPERT:63 FLOATZEL:62 GOLDUCK:63 GOLDUCK:61 PELIPPER:63 KINGLER:62. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:57, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:59, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: SWAMPERT:63 FLOATZEL:63 GOLDUCK:64 GOLDUCK:62 PELIPPER:63 KINGLER:63. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:01, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [10:13, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:34, 8 badges, EverGrandeCity_PokemonLeague_1F] [10:30] Took over at Dewford PC. Rematched Flannery, Norman, Winona (all won, vouch 5). Skipped Wattson. Victory Road cleared (Wally, Hope etc. wild Vaporeon/Quagsire/Gyarados seen, not caught - team full, only 2 Master Balls). Beat May rival at Ever Grande. Healed at Ever Grande PC. Next: Pokemon League (Elite Four + Champion). Buy revives at League shop. Team ~L67-68.
+- [10:35, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: KINGLER:67 FLOATZEL:68 GOLDUCK:68 GOLDUCK:67 PELIPPER:68 SWAMPERT:68. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [10:39, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.

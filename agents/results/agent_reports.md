@@ -1,26 +1,29 @@
-# Agent reports, Dec 26 06:52
+# Agent reports, Dec 26 07:07
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (0)
 
-## Issues (4)
+## Issues (7)
 
-### water-average-0-r2x54 (7 badges, playing)
+### water-average-0-r2x54 (8 badges, playing)
 - **3:46 LavaridgeTown_Gym_1F**: Lavaridge Gym: Torkoal's Solar Beam in harsh sunlight (sun set by Torkoal itself, Ability Drought or its own move) skips the charge turn and one-shot a full-health Palpitoad. A Water monotype has no Grass-resisting type, so Water team needs something to shrug off grass attacks. Consider a clearer warning that Flannery's team sets sun, or less sunlight-boosted damage.
 
 ### water-average-1-r2x54 (8 badges, playing)
 - **2:37 LavaridgeTown_Gym_1F**: Flannery's Turtonator used Solar Beam with no charge turn in sunlight, so it hit the same turn it was chosen. That one-turn kill on Feraligatr and Azumarill felt unfair with no warning, and Turtonator's sun setup and Torkoal's Drought were not shown before the fight. Also Masquerain's 'Air Slash' learn prompt went straight to 'did not learn' with no visible choice when I pressed buttons.
 - **6:54 SkyPillar_Top**: At Sky Pillar top, walking up to the wild PALKIA and throwing a Master Ball only said 'The awakened PALKIA set off…' and Palkia vanished with no battle or catch; the legendary is lost (or scripted to come later) with no clear message. Maybe the game should say whether Palkia is catchable now or later.
+- **8:14 RustboroCity_PokemonCenter_1F**: Wattson's rematch (Galvantula, Vikavolt, Ampharos, Electivire, Raichu, Manectric, all Electric types at Lv56-58) is nearly unwinnable for a Water monotype team: Electric hits Water/Dark/Flying types 2x-4x and one Thunderbolt took out Greninja (173 HP) and Azumarill took most of its HP. Five losses in a row, with Wattson also using Full Restore mid-fight. A monotype Water team has no Electric resistance at all, so the gym needs a counter a Water team can actually field (or lower Electric damage).
 
 ### water-average-2-r2x54 (8 badges, playing)
 - **1:29 SlateportCity_PokemonCenter_1F**: Train on Route 110: one wild battle left Psyduck and Wingull at 0 HP (fainted) with no message explaining it, and Psyduck's Zen Headbutt did only ~3% to Morelull (Lv15) while Giga Drain kept hitting Water types for super-effective damage. Monotype Water teams have no answer to Grass foes on this route, so the May rival fight feels unwinnable below about Lv28.
+- **9:51 DewfordTown_PokemonCenter_1F**: Wattson's rematch (Mauville, L56 team Galvantula/Vikavolt/Ampharos/Raichu/Electivire/Manectric) one-shots most of an all-water team: Thunderbolt/Power Gem took Floatzel L62 (203 HP) and Golduck L61 (187 HP) out in a single hit, and Vikavolt's Levitate made Earthquake useless. Electric is 2x on every water type except Swampert, so a Water monotype has no answer there. Gym difficulty for monotype runs feels unfair at this point.
+- **9:54 LavaridgeTown_PokemonCenter_1F**: Flannery's rematch gave a vouch message "GYM LEADERS who vouch for you: 3. It asks for four" and "Come back tomorrow for another!" -- unclear whether the rematch counter is one per in-game day, and Wattson's loss left it unclear which leader is still needed. Also the Victory Road requirement shows 'LEADERS beaten again' with no list of which are done.
 
 ## Ideas (0)
 
-## Reviews (19)
+## Reviews (21)
 
-### water-average-0-r2x54 (7 badges, playing)
+### water-average-0-r2x54 (8 badges, playing)
 - **0:53 RustboroCity_Gym**: 8/10: the first stretch felt focused and fun, with a clear first gym and a satisfying win over Roxanne using Water Pulse on Nosepass. Water-type options early are decent (Squirtle, Poliwag, and Water Pulse TM12 from the Rustboro Mart is a great pickup), and the routes give Water Gun and Pulse a real role. The monotype rule makes catching feel meaningful, since every water Pokémon found is a real choice. Poliwag dropping to 8/35 HP after one Rock Throw shows the team is still thin, so the gym felt fair but tight at level 14 against level 13 rock types.
 - **1:24 DewfordTown_PokemonCenter_1F**: 8/10 after badge 2: the water-only rule makes the early team feel distinct, and catching Marill, Psyduck, Poliwag and Wingull on Route 104's grass was a satisfying loop. Brawly was beatable with a team of level 14-19 water types, though Wartortle took heavy damage in the gym's trainer run. Clearing the gym's trainers before the leader is a good pacing. I'd like a clearer hint on where water types can be found without Surf.
 - **2:07 MauvilleCity_PokemonCenter_1F**: 6/10 (3 badges so far). Water-only team is a fun, distinctive challenge: Poliwhirl, Azumarill and Wartortle carry well through Dewford and Mauville, and the Gym's rigged doors and trainers were a fun touch. Weak spot: the team is wide open to electric and grass, so the Wattson fight relied on a few Mud Shot users and took 19 turns, with several Pokémon fainting along the way. Healing trips between fights were frequent, which made the run feel grindy.
@@ -28,6 +31,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:56 PetalburgCity_WallysHouse**: 8/10 for Petalburg. Norman's Gym was a satisfying father-and-son story beat, ending with the Balance Badge, Surf and a gift for helping Wally. The gym trainers went quickly, but Norman's team was nearly a wipe for a Water team: five of six party members fainted over a 31-turn auto battle, so the boss felt strong. Water types hold up well, though the Normal and Fighting threats are harder than the Fire Gym was. It was fun to see the story around Wally and Norman, and the Surf reward feels like a real payoff.
 - **4:48 FortreeCity_Gym**: 8/10. Winona's gym was a satisfying fight: her Skarmory, Pelipper and Swablu each needed a real plan, and a Water team with Azumarill's Ice Beam and Play Rough carried it. The stretch from Lavaridge to Fortree was fun but the Flannery fight took several retries before the team's levels caught up. Winona's team felt strong, and my team felt powerful enough once Azumarill was at the front; Super Potions in battle were what kept it alive against confusion and Aerial Ace. Move-learn prompts interrupt battles a lot, which drags a little.
 - **6:26 MossdeepCity_Gym**: 8/10. The stretch from Fortree through Mossdeep was enjoyable: Magma Hideout on Jagged Pass, Surf routes, and boss fights that asked for thinking rather than just levels. Tate&Liza were a tough double battle (Gardevoir, Solrock, Lunatone and Grumpig's Confuse Ray kept my Azumarill confused), and switching to Seismitoad (Ground, immune to Thunderbolt) and Goldduck (Psychic resists Psychic) turned it around. The team felt powerful but strained: a Water-only roster has few answers to Psychic/Rock. Auto mode lost the first try because it does not switch on type matchups, so manual play mattered.
+- **8:29 SootopolisCity_Gym_1F**: 8/10. The water-only monotype makes the whole run feel like a real theme: the Seafloor Cavern, the Barbaracle guardian and the Juan gym fights all felt tuned for a water team, and catching Lapras, Veluza, Barraskewda and the rest was fun. Juan's gym was a real wall: his six water Pokémon with Confuse Ray, Scald and Air Slash ground my team down, and I had to rotate and use my last Hyper Potion to win. My team felt powerful against bosses when I had a Rock Tomb or Ice Beam to exploit the weaknesses, but single-type water teams have few answers to Ice and Electric matchups, so a couple of bosses are a grind. Tooling was smooth overall, with the battle item command and shops easy to use.
 
 ### water-average-1-r2x54 (8 badges, playing)
 - **0:31 RustboroCity_Gym**: 8/10 for the first gym: Roxanne's team (Lileep, Geodude, Nosepass) was beatable after a short grind, and the Water-vs-Rock matchup felt rewarding once Totodile was levelled. Fair challenge with a clear reason to train between attempts. A first loss to a leader at L11-13 with an L14 team felt harsher than expected, and the early wild levels look a bit low for the gyms.
@@ -36,6 +40,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:03 PetalburgCity_WallysHouse**: 8/10 for the Balance Badge fight: Norman's Spinda, Vigoroth, Kecleon, Linoone and Slaking were beatable at about L31-35 with a water-only team, and the 23-turn auto battle felt like a proper gym fight. Water-only is a real challenge but not a blocker, and the team felt powerful against him. Fainting Azumarill and Feraligatr in one fight with auto shows the team has no real defence against Normal moves though. The story scene with Wally's father and the gift of Surf/Facade felt warm and well placed.
 - **4:10 FortreeCity_Gym**: 8/10 - Water monotype is a fun and fairly strong route: Azumarill, Feraligatr and Kingler carried most gyms, and the team felt powerful against Flannery and Norman. Winona's gym was a long slog (33 turns, three fainted, Dodrio/Skarmory/Tropius at Lv43) and her Flying team is tough when most of your team is Water/Bug with weak answers to Flying and Ice. Clear badge-order hints would help, since the Fortree gym was described as blocked earlier. Fly and the Pokémon Centers make the back-and-forth painless.
 - **5:38 MossdeepCity_PokemonCenter_1F**: 8/10. The stretch from Fortree to Mossdeep was fun: Magma Hideout, the Mt. Pyre summit, the Aqua hideout in Lilycove and the twin gym all came one after another, and the Water-type team (Feraligatr, Azumarill, Kingler, Pelipper, Masquerain, Araquanid) felt strong and varied. Tate and Liza's double battle was hard: Feraligatr fell asleep and was KO'd early, Azumarill went down to a Gardevoir Thunderbolt, and it took Kingler and Araquanid to finish. Some of the middle stretch (long Route 120 to Mossdeep walks, repeated Team Aqua/Magma rooms) dragged a little, but the boss fights kept it interesting.
+- **8:18 MauvilleCity_Gym**: 6/10 Wattson's fight is a real wall for a water-only team: five of six of his Pokemon are Electric and one-shot our Water mons, and the auto play lost five times in a row. Winning took Earthquake from our Feraligatr, Extrasensory from Greninja and a Hyper Potion timing, so it felt earned, but only just. Wattson healed Ampharos and Electivire with Full Restore mid-fight, which made the battle drag. The Ground answer (Feraligatr's Earthquake) was the single best piece of the team, and the game gives no hint of it before the Gym.
 
 ### water-average-2-r2x54 (8 badges, playing)
 - **0:27 RustboroCity_Gym**: 8/10. The opening is charming: Wally's catching lesson, my father's gym scene, and Water types feel like a real theme. Route 104 trainers came one after another and were quick, so the walk was steady rather than dragging. Roxanne's gym was fair: her Lileep, Geodude and Nosepass all fell to Water moves, though Mudkip took a beating and fainted, so the team felt capable but not overpowered. The monotype limits are noticeable: Electric and Grass threats will be hard, and my only real option is to keep levelling and catching more Water types.
@@ -45,13 +50,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:56 FortreeCity_Gym**: 8/10 - Fortree is a fun gym idea: hidden trainers that only show up after Steven's Devon Scope gives a real sense of puzzle, and the Route 120 Steven scene is a nice moment. But the water team was nearly wiped by Winona's flying team (five of six fainted, won on turn 31 of auto), and the gym's doubles were long grinds (36 turns for one pair). The boss felt strong against a water team, but the back-and-forth to the Pokémon Center made it slow.
 - **6:49 MossdeepCity_Gym**: 8/10. The Mossdeep Gym was fun: the hidden trainers' doubles are a good test, and the twins' double battle with Claydol, Xatu, Grumpig, Gardevoir, Lunatone and Solrock felt like a real finale for the team. Water-only is a strong constraint and the team felt powerful for most of it, though the Psychic-heavy trainers here hit Floatzel and Pelipper hard and forced a second heal. The gym also gave a clear hint about the next trial at Meteor Falls, which keeps the story moving well.
 
-## Screens and menus (10)
+## Screens and menus (11)
 
-### water-average-0-r2x54 (7 badges, playing)
+### water-average-0-r2x54 (8 badges, playing)
 - **0:53 RustboroCity_Gym**: Pokémon summary screen (POKéMON > choose > SUMMARY, page 1 "POKéMON INFO"): the name line under the sprite reads "Squirtle /Squirtle" (nickname line and species line look duplicated, so it is unclear which is the nickname). The top-right "A RENAME" hint is the only prompt, and pressing A (which a player does to go to the next page) jumps into the nickname keyboard with no clear way out: B does nothing visible, and the only exit I found was START (accepting the name). Change: show the page arrows or "R/L for more" hints, show only one name line (e.g. nickname with species in small text), and make B always return to the summary from the rename keyboard, with a visible BACK.
 - **2:07 MauvilleCity_PokemonCenter_1F**: The `state` quest line, "Next: Earn your third BADGE. WATTSON'S GYM is in MAUVILLE CITY", still showed after the badge was won (at the Gym, before the heal). Making it update straight after the badge would stop the player checking the wrong goal.
 - **3:46 LavaridgeTown_Gym_1F**: Pokédex info page (Squirtle, INFO tab): the "Weak to" line sits below the sprite, outside the white card, in small text that is hard to read against the background. The description box covers the bottom of the screen, so the weakness is easy to miss. Change: put the type and weakness chips inside the card next to the type badge, with a clear "Weakness" label, so it reads as a summary rather than a footnote.
 - **6:26 MossdeepCity_Gym**: Not yet looked at the PC boxes in this session; the battle screens were clear. The move-replace prompt was read out as text ("use keys A on the move to forget...") with no on-screen list of which slot to forget, which was confusing when Hydro Pump was learned.
+- **8:29 SootopolisCity_Gym_1F**: The learn-move prompt in battle: when Greninja wanted Double Team, the game made me navigate a move screen with DOWN and A/B and no clear label of which button keeps the old moves; B worked but was not shown on screen. Clearer: show "Keep X / Learn Y" as two on-screen options with their button hints.
 
 ### water-average-1-r2x54 (8 badges, playing)
 - **2:38 LavaridgeTown_PokemonCenter_1F**: Pokédex list screen: the list shows 0024 to 0026 as bare '-----------' placeholders with no hint whether they are unseen or uncaught, and the header 'Water caught 11/155' is cramped at the top. Suggest a clearer status per entry (seen/caught icon, greyed silhouette), and a filter for Water types only, since this is a monotype run. The on-screen help line (A INFO, SELECT SEARCH, START MENU) is readable and fine.
@@ -63,10 +69,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:01 PetalburgCity_WallysHouse**: Party screen (START > POKéMON, then the action menu on one Pokémon): the status badge reads "SLP" on Swampert, Floatzel and Goldduck, who are awake, so it looks like they are asleep. The action menu mixes greyed-out entries (SUMMARY, SWITCH, ITEM, CANCEL) with blue ones (Rock Smash, Fly, Flash) with no clear meaning, so it is hard to tell what is usable. Change: show only real status icons (none when healthy), and label field moves as a separate group or grey them out when no Badge or Pokémon can use them.
 - **6:49 MossdeepCity_Gym**: The Pokémon status line shows HP as 'about 100%' for foes in battle, which is vague; showing exact HP bars or numbers for foes would help plan Pokémon swaps. This was seen during the Mossdeep twins double battle.
 
-## Lost, and asked for help (11)
+## Lost, and asked for help (16)
 
-### water-average-0-r2x54 (7 badges, playing)
+### water-average-0-r2x54 (8 badges, playing)
 - **7:15 SeafloorCavern_Room6**: In Seafloor Cavern (Room6, a water-current maze), which way leads on to Archie and Kyogre? The door at the top middle and the boulders on Room2 are unclear.
+- **8:45 Route111**: Desert Ruins (Route 111) and Island Cave (Route 105) doors are blocked by big rock mountains; no Rock Smash or Strength in my bag. How do I get in?
+- **8:56 Route105**: Island Cave on Route 105: the cave door is listed at (9,20) but a rock blocks it and the walk says something blocks the way, going round in a loop. How do you enter Island Cave for the legend?
 
 ### water-average-1-r2x54 (8 badges, playing)
 - **0:31 RustboroCity_PokemonCenter_1F**: Next says 'There is trouble in RUSTBORO CITY. Walk by ROXANNE's GYM before you set off for DEWFORD TOWN.' Not sure where to go next.
@@ -75,6 +83,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:57 SootopolisCity**: Sootopolis City: the way to Juan's Gym is blocked (go says it goes round in a loop); I can't find the Gym door after the Kyogre event.
 - **7:40 DewfordTown_PokemonCenter_1F**: Where do the remaining legendary Pokémon wait for Victory Road (need 2 more faced), and how do I reach them?
 - **7:45 DewfordTown_PokemonCenter_1F**: The Dewford Gym Leader Brawly gave a Bottle Cap and said to take it to my mentor at the TOTEM DEN; where is the Totem Den and how do I get the four gym vouchers for the League?
+- **8:24 Route111**: Route 111 Desert Ruins door (29,87) is behind a big rock mound; walking up is blocked and A does nothing. Which move or item opens the way to the Desert Ruins (Regirock)?
+- **8:39 Route105**: Island Cave door on Route 105 at the tile north of me is blocked ("something blocks the way"), I cannot step into it; not sure what opens it.
+- **9:01 Route105**: The Island Cave door on Route 105 (tile 9,20) will not open: stepping up from (9,21) is blocked by something with no visible person, and the quest log says a legend sleeps there.
 
 ### water-average-2-r2x54 (8 badges, playing)
 - **1:08 SlateportCity_OceanicMuseum_2F**: State says CAPT. STERN is upstairs in Slateport's Oceanic Museum, but the museum's 2F is empty and the Shipyard 1F only has a scientist; where is Captain Stern to hand over Devon Goods?
