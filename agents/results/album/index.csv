@@ -1,0 +1,364 @@
+sheet,number,run,picture,map,played,label
+front-01.png,1,rock-average-0-all54,0001.png,Route101,0:00,NACLI against a wild ZIGZAGOON
+front-01.png,2,rock-average-0-all54,0034.png,Route103,0:05,"NACLI against MAY_ROUTE_103_TREECKO, TINKATINK"
+front-01.png,3,rock-average-0-all54,0100.png,Route102,0:08,"NACLI against CALVIN_1, POOCHYENA"
+front-01.png,4,rock-average-0-all54,0102.png,Route102,0:08,"NACLI against RICK, WURMPLE"
+front-01.png,5,rock-average-0-all54,0104.png,Route102,0:09,"NACLI against ALLEN, TAILLOW"
+front-01.png,6,rock-average-0-all54,0107.png,Route102,0:10,"NACLI against TIANA, SHROOMISH"
+front-01.png,7,rock-average-0-all54,0110.png,Route102,0:11,NACLI against a wild SANDSHREW
+front-01.png,8,rock-average-0-all54,0167.png,Route104,0:14,"NACLI against DARIAN, MAGIKARP"
+front-01.png,9,rock-average-0-all54,0169.png,Route104,0:15,NACLI against a wild WINGULL
+front-01.png,10,rock-average-0-all54,0199.png,PetalburgWoods,0:17,"NACLI against JAMES_1, NINCADA"
+front-01.png,11,rock-average-0-all54,0214.png,RustboroCity_Gym,0:21,"NACLI against JOSH, GEODUDE"
+front-01.png,12,rock-average-0-all54,0216.png,RustboroCity_Gym,0:22,"NACLI against TOMMY, DWEBBLE"
+front-01.png,13,rock-average-0-all54,0219.png,RustboroCity_Gym,0:23,"NACLI against MARC, NOSEPASS"
+front-01.png,14,rock-average-0-all54,0230.png,RustboroCity_Gym,0:25,"NACLI against ROXANNE_1, ARCHEN"
+front-01.png,15,rock-average-0-all54,0245.png,Route104,0:27,"NACLI against HALEY_1, LOTAD"
+front-01.png,16,rock-average-0-all54,0247.png,Route116,0:28,NACLI against a wild MAKUHITA
+front-01.png,17,rock-average-0-all54,0248.png,Route116,0:29,NACLI against a wild CLEFFA
+front-01.png,18,rock-average-0-all54,0249.png,Route116,0:29,NACLI against a wild ROGGENROLA
+front-01.png,19,rock-average-0-all54,0251.png,Route116,0:31,NACLI against a wild GROWLITHE
+front-01.png,20,rock-average-0-all54,0253.png,Route116,0:33,NACLI against a wild DROWZEE
+front-02.png,1,rock-average-0-all54,0269.png,Route104,0:37,"NACLI against GINA_AND_MIA_1, SEEDOT"
+front-02.png,2,rock-average-0-all54,0284.png,Route116,0:41,"NACLI against JOEY, MACHOP"
+front-02.png,3,rock-average-0-all54,0293.png,Route116,0:44,"NACLI against JANICE, MARILL"
+front-02.png,4,rock-average-0-all54,0398.png,RustboroCity,0:54,"NACLI against MAY_RUSTBORO_TREECKO, PAWNIARD"
+front-02.png,5,rock-average-0-all54,0407.png,Route104,1:04,NACLI against a wild DIGLETT
+front-02.png,6,rock-average-0-all54,0408.png,Route104,1:09,NACLI against a wild ELECTRIKE
+front-02.png,7,rock-average-0-all54,0409.png,Route104,1:09,NACLI against a wild RALTS
+front-02.png,8,rock-average-0-all54,0411.png,Route104,1:11,NACLI against a wild EKANS
+front-02.png,9,rock-average-0-all54,0437.png,DewfordTown_Gym,1:17,"ROGGENROLA against LAURA, MIENFOO"
+front-02.png,10,rock-average-0-all54,0440.png,DewfordTown_Gym,1:18,"ROGGENROLA against LILITH, CRABRAWLER"
+front-02.png,11,rock-average-0-all54,0443.png,DewfordTown_Gym,1:20,"ROGGENROLA against JOCELYN, MEDITITE"
+front-02.png,12,rock-average-0-all54,0453.png,DewfordTown_Gym,1:22,"GEODUDE against BRAWLY_1, TYROGUE"
+front-02.png,13,rock-average-0-all54,0454.png,DewfordTown_Gym,1:22,"GEODUDE against BRAWLY_1, PANCHAM"
+front-02.png,14,rock-average-0-all54,0469.png,Route106,1:25,"GEODUDE against NED, TENTACOOL"
+front-02.png,15,rock-average-0-all54,0476.png,GraniteCave_B1F,1:27,GEODUDE against a wild ROLYCOLY
+front-02.png,16,rock-average-0-all54,0511.png,Route109,1:32,"GEODUDE against LOLA_1, AZURILL"
+front-02.png,17,rock-average-0-all54,0540.png,SlateportCity_OceanicMuseum_2F,1:34,"GEODUDE against GRUNT_MUSEUM_1, CARVANHA"
+front-02.png,18,rock-average-0-all54,0543.png,SlateportCity_OceanicMuseum_2F,1:34,"GEODUDE against GRUNT_MUSEUM_2, ZUBAT"
+front-02.png,19,rock-average-0-all54,0602.png,Route110,1:36,"GEODUDE against ISABEL_1, PLUSLE"
+front-02.png,20,rock-average-0-all54,0603.png,Route110,1:37,"GEODUDE against ISABEL_1, MINUN"
+front-03.png,1,rock-average-0-all54,0610.png,Route110,1:39,"CARKOL against TIMMY, ARON"
+front-03.png,2,rock-average-0-all54,0626.png,Route110,1:43,"ROGGENROLA against ALYSSA, MAGNEMITE"
+front-03.png,3,rock-average-0-all54,0628.png,Route110,1:44,"ROGGENROLA against EDWARD, ABRA"
+front-03.png,4,rock-average-0-all54,0630.png,Route110,1:44,"GEODUDE against DALE, WAILMER"
+front-03.png,5,rock-average-0-all54,0633.png,Route110,1:46,"CARKOL against EDWIN_1, LOMBRE"
+front-03.png,6,rock-average-0-all54,0634.png,Route110,1:46,"CARKOL against EDWIN_1, NUZLEAF"
+front-03.png,7,rock-average-0-all54,0638.png,Route110,1:47,"CARKOL against JOSEPH, VOLTORB"
+front-03.png,8,rock-average-0-all54,0675.png,MauvilleCity,1:50,"CARKOL against WALLY_MAUVILLE, TIRTOUGA"
+front-03.png,9,rock-average-0-all54,0696.png,MauvilleCity_Gym,1:52,"CARKOL against BEN, LINOONE"
+front-03.png,10,rock-average-0-all54,0697.png,MauvilleCity_Gym,1:53,"CARKOL against BEN, GULPIN"
+front-03.png,11,rock-average-0-all54,0714.png,MauvilleCity_Gym,2:03,"GRAVELER against WATTSON_1, MAGNETON"
+front-03.png,12,rock-average-0-all54,0715.png,MauvilleCity_Gym,2:03,"GRAVELER against WATTSON_1, MANECTRIC"
+front-03.png,13,rock-average-0-all54,0738.png,Route111,2:05,"ROGGENROLA against CELINA, ROSELIA"
+front-03.png,14,rock-average-0-all54,0743.png,Route111,2:07,"CARKOL against HAYDEN, NUMEL"
+front-03.png,15,rock-average-0-all54,0774.png,FieryPath,2:13,GRAVELER against a wild SOLROCK
+front-03.png,16,rock-average-0-all54,0780.png,Route112,2:14,"GRAVELER against BRYANT, SLUGMA"
+front-03.png,17,rock-average-0-all54,0792.png,Route113,2:20,"SOLROCK against LUNG, KOFFING"
+front-03.png,18,rock-average-0-all54,0793.png,Route113,2:20,"CARKOL against LUNG, NINJASK"
+front-03.png,19,rock-average-0-all54,0795.png,Route113,2:22,"SOLROCK against LAWRENCE, BALTOY"
+front-03.png,20,rock-average-0-all54,0797.png,Route113,2:23,"SOLROCK against JAYLEN, TRAPINCH"
+front-04.png,1,rock-average-0-all54,0803.png,Route113,2:23,"SOLROCK against TORI_AND_TIA, SPINDA"
+front-04.png,2,rock-average-0-all54,0809.png,Route113,2:26,"SOLROCK against COBY, SKARMORY"
+front-04.png,3,rock-average-0-all54,0810.png,Route113,2:26,"SOLROCK against COBY, SWELLOW"
+front-04.png,4,rock-average-0-all54,0812.png,Route113,2:27,SOLROCK against a wild SEVIPER
+front-04.png,5,rock-average-0-all54,0832.png,Route114,2:34,"SOLROCK against CLAUDE, BARBOACH"
+front-04.png,6,rock-average-0-all54,0833.png,Route114,2:34,"SOLROCK against CLAUDE, GOLDEEN"
+front-04.png,7,rock-average-0-all54,0867.png,MeteorFalls_1F_1R,2:37,SOLROCK against a wild CLOBBOPUS
+front-04.png,8,rock-average-0-all54,0869.png,MeteorFalls_1F_1R,2:42,SOLROCK against a wild LILEEP
+front-04.png,9,rock-average-0-all54,0871.png,Route113,2:47,SOLROCK against a wild OMANYTE
+front-04.png,10,rock-average-0-all54,0890.png,MtChimney,2:52,"GRAVELER against TABITHA_MT_CHIMNEY, MIGHTYENA"
+front-04.png,11,rock-average-0-all54,0891.png,MtChimney,2:53,"GRAVELER against TABITHA_MT_CHIMNEY, GOLBAT"
+front-04.png,12,rock-average-0-all54,0912.png,Route113,2:59,SOLROCK against a wild GRAVELER
+front-04.png,13,rock-average-0-all54,0932.png,MtChimney,3:02,"SOLROCK against MAXIE_MT_CHIMNEY, CAMERUPT"
+front-04.png,14,rock-average-0-all54,0952.png,JaggedPass,3:06,"SOLROCK against DIANA_1, ODDISH"
+front-04.png,15,rock-average-0-all54,0953.png,JaggedPass,3:06,"SOLROCK against DIANA_1, SWABLU"
+front-04.png,16,rock-average-0-all54,0967.png,LavaridgeTown_Gym_B1F,3:08,"SOLROCK against JACE, PONYTA"
+front-04.png,17,rock-average-0-all54,0969.png,LavaridgeTown_Gym_1F,3:09,"SOLROCK against GERALD, KECLEON"
+front-04.png,18,rock-average-0-all54,0980.png,LavaridgeTown_Gym_1F,3:11,"SOLROCK against FLANNERY_1, VULPIX"
+front-04.png,19,rock-average-0-all54,0981.png,LavaridgeTown_Gym_1F,3:12,"SOLROCK against FLANNERY_1, TORKOAL"
+front-04.png,20,rock-average-0-all54,1006.png,Route111,3:15,"SOLROCK against DUSTY_1, SANDSLASH"
+front-05.png,1,rock-average-0-all54,1026.png,Route117,3:23,"GRAVELER against ISAAC_1, WHISMUR"
+front-05.png,2,rock-average-0-all54,1030.png,Route117,3:25,"GRAVELER against DYLAN_1, DODUO"
+front-05.png,3,rock-average-0-all54,1038.png,Route117,3:26,"GRAVELER against DEREK, DUSTOX"
+front-05.png,4,rock-average-0-all54,1039.png,Route117,3:26,"GRAVELER against DEREK, BEAUTIFLY"
+front-05.png,5,rock-average-0-all54,1044.png,Route117,3:29,"GRAVELER against LYDIA_1, SKITTY"
+front-05.png,6,rock-average-0-all54,1053.png,RusturfTunnel,3:31,GRAVELER against a wild KLINK
+front-05.png,7,rock-average-0-all54,1077.png,PetalburgCity_Gym,3:33,"GRAVELER against MARY, DELCATTY"
+front-05.png,8,rock-average-0-all54,1089.png,PetalburgCity_Gym,3:36,"GRAVELER against ALEXIA, WIGGLYTUFF"
+front-05.png,9,rock-average-0-all54,1095.png,PetalburgCity_Gym,3:38,"GRAVELER against GEORGE, MILTANK"
+front-05.png,10,rock-average-0-all54,1100.png,PetalburgCity_Gym,3:42,"GRAVELER against BERKE, VIGOROTH"
+front-05.png,11,rock-average-0-all54,1112.png,PetalburgCity_Gym,3:43,"GRAVELER against NORMAN_1, GIRAFARIG"
+front-05.png,12,rock-average-0-all54,1113.png,PetalburgCity_Gym,3:43,"SOLROCK against NORMAN_1, SLAKING"
+front-05.png,13,rock-average-0-all54,1114.png,PetalburgCity_Gym,3:45,"GEODUDE against NORMAN_1, BIBAREL"
+front-05.png,14,rock-average-0-all54,1205.png,Route119,4:03,"GRAVELER against GREG, VOLBEAT"
+front-05.png,15,rock-average-0-all54,1206.png,Route119,4:03,"GRAVELER against GREG, ILLUMISE"
+front-05.png,16,rock-average-0-all54,1208.png,Route119,4:04,"GRAVELER against BRENT, SURSKIT"
+front-05.png,17,rock-average-0-all54,1212.png,Route119,4:05,"GRAVELER against CATHERINE_1, GLOOM"
+front-05.png,18,rock-average-0-all54,1219.png,Route119,4:08,"SOLROCK against JACKSON_1, BRELOOM"
+front-05.png,19,rock-average-0-all54,1228.png,Route119,4:10,"SOLROCK against HUGH, TROPIUS"
+front-05.png,20,rock-average-0-all54,1238.png,Route119,4:14,"SOLROCK against TAYLOR, CASCOON"
+front-06.png,1,rock-average-0-all54,1240.png,Route119,4:16,"SOLROCK against DONALD, SILCOON"
+front-06.png,2,rock-average-0-all54,1241.png,Route119,4:21,SOLROCK against a wild BINACLE
+front-06.png,3,rock-average-0-all54,1242.png,Route119,4:24,SOLROCK against a wild LYCANROC_MIDDAY
+front-06.png,4,rock-average-0-all54,1256.png,Route108,4:34,"ROGGENROLA against TARA, HORSEA"
+front-06.png,5,rock-average-0-all54,1259.png,Route119,4:37,"ROGGENROLA against CHRIS, FEEBAS"
+front-06.png,6,rock-average-0-all54,1260.png,Route119,4:38,ROGGENROLA against a wild CRUSTLE
+front-06.png,7,rock-average-0-all54,1275.png,Route108,4:50,"GOLEM against JEROME, TENTACRUEL"
+front-06.png,8,rock-average-0-all54,1283.png,Route110,4:58,SOLROCK against a wild PELIPPER
+front-06.png,9,rock-average-0-all54,1284.png,Route119,4:58,SOLROCK against a wild ZANGOOSE
+front-06.png,10,rock-average-0-all54,1301.png,Route119_WeatherInstitute_2F,5:03,"SOLROCK against SHELLY_WEATHER_INSTITUTE, GRIMER"
+front-06.png,11,rock-average-0-all54,1302.png,Route119_WeatherInstitute_2F,5:04,"GARGANACL against SHELLY_WEATHER_INSTITUTE, SHARPEDO"
+front-06.png,12,rock-average-0-all54,1323.png,Route119,5:06,"GEODUDE against MAY_ROUTE_119_TREECKO, MAGNEZONE"
+front-06.png,13,rock-average-0-all54,1324.png,Route119,5:07,"COALOSSAL against MAY_ROUTE_119_TREECKO, LAIRON"
+front-06.png,14,rock-average-0-all54,1325.png,Route119,5:08,"GOLEM against MAY_ROUTE_119_TREECKO, TINKATUFF"
+front-06.png,15,rock-average-0-all54,1349.png,Route119,5:13,SOLROCK against a wild HAWLUCHA
+front-06.png,16,rock-average-0-all54,1376.png,Route120,5:19,"SOLROCK against COLIN, NATU"
+front-06.png,17,rock-average-0-all54,1382.png,Route120,5:21,"SOLROCK against ANGELICA, CASTFORM_RAINY"
+front-06.png,18,rock-average-0-all54,1386.png,Route120,5:23,"GOLEM against JENNIFER, SABLEYE"
+front-06.png,19,rock-average-0-all54,1433.png,FortreeCity_Gym,5:32,"COALOSSAL against JARED, DODRIO"
+front-06.png,20,rock-average-0-all54,1440.png,FortreeCity_Gym,5:38,"COALOSSAL against FLINT, XATU"
+front-07.png,1,rock-average-0-all54,1450.png,FortreeCity_Gym,5:42,"COALOSSAL against WINONA_1, GLIGAR"
+front-07.png,2,rock-average-0-all54,1469.png,Route120,5:48,COALOSSAL against a wild PUPITAR
+front-07.png,3,rock-average-0-all54,1475.png,Route121,5:50,"SOLROCK against TAMMY, DUSKULL"
+front-07.png,4,rock-average-0-all54,1476.png,Route121,5:50,"SOLROCK against TAMMY, SHUPPET"
+front-07.png,5,rock-average-0-all54,1479.png,Route121,5:51,SOLROCK against a wild ROTOM
+front-07.png,6,rock-average-0-all54,1492.png,Route121,5:59,"ROGGENROLA against MARCEL, SHIFTRY"
+front-07.png,7,rock-average-0-all54,1495.png,Route121,5:59,"GOLEM against CRISTIN_1, LOUDRED"
+front-07.png,8,rock-average-0-all54,1503.png,Route121,6:01,"GOLEM against VANESSA, PIKACHU"
+front-07.png,9,rock-average-0-all54,1508.png,Route122,6:03,GOLEM against a wild DREDNAW
+front-07.png,10,rock-average-0-all54,1554.png,Route123,6:12,"GOLEM against WENDY, MAWILE"
+front-07.png,11,rock-average-0-all54,1563.png,Route123,6:14,"COALOSSAL against JACKI_1, KADABRA"
+front-07.png,12,rock-average-0-all54,1564.png,Route123,6:15,"COALOSSAL against JACKI_1, LUNATONE"
+front-07.png,13,rock-average-0-all54,1570.png,Route123,6:17,"COALOSSAL against JAZMYN, ABSOL"
+front-07.png,14,rock-average-0-all54,1572.png,Route123,6:17,"COALOSSAL against DAVIS, PINSIR"
+front-07.png,15,rock-average-0-all54,1619.png,MagmaHideout_4F,6:32,"GOLEM against TABITHA_MAGMA_HIDEOUT, WEEZING"
+front-07.png,16,rock-average-0-all54,1639.png,MagmaHideout_4F,6:37,"GOLEM against MAXIE_MAGMA_HIDEOUT, CROBAT"
+front-07.png,17,rock-average-0-all54,1680.png,Route110,6:45,COALOSSAL against a wild KRABBY
+front-07.png,18,rock-average-0-all54,1711.png,AquaHideout_B2F,6:57,"SOLROCK against MATT, MUK"
+front-07.png,19,rock-average-0-all54,1722.png,Route124,7:00,"COALOSSAL against DECLAN, GYARADOS"
+front-07.png,20,rock-average-0-all54,1729.png,Route124,7:02,"SOLROCK against LILA_AND_ROY_1, CHINCHOU"
+front-08.png,1,rock-average-0-all54,1746.png,MossdeepCity_Gym,7:06,"GOLEM against PRESTON, GALLADE"
+front-08.png,2,rock-average-0-all54,1749.png,MossdeepCity_Gym,7:08,"GOLEM against CLIFFORD, BRONZONG"
+front-08.png,3,rock-average-0-all54,1751.png,MossdeepCity_Gym,7:10,"GOLEM against MACEY, SIGILYPH"
+front-08.png,4,rock-average-0-all54,1753.png,MossdeepCity_Gym,7:12,"SOLROCK against NICHOLAS, SLOWKING"
+front-08.png,5,rock-average-0-all54,1757.png,MossdeepCity_Gym,7:13,"SOLROCK against VIRGIL, GARDEVOIR"
+front-08.png,6,rock-average-0-all54,1761.png,MossdeepCity_Gym,7:16,"SOLROCK against HANNAH, ESPEON"
+front-08.png,7,rock-average-0-all54,1771.png,MossdeepCity_Gym,7:24,"COALOSSAL against TATE_AND_LIZA_1, CHIMECHO"
+front-08.png,8,rock-average-0-all54,1772.png,MossdeepCity_Gym,7:29,"SOLROCK against TATE_AND_LIZA_1, GRUMPIG"
+front-08.png,9,rock-average-0-all54,1808.png,MossdeepCity_SpaceCenter_2F,7:43,"COALOSSAL against MAXIE_MOSSDEEP, CAMERUPT_MEGA"
+front-08.png,10,rock-average-0-all54,1838.png,Route127,7:48,"COALOSSAL against CAMDEN, STARYU"
+front-08.png,11,rock-average-0-all54,1840.png,Route127,7:49,"COALOSSAL against KOJI_1, MACHOKE"
+front-08.png,12,rock-average-0-all54,1865.png,SeafloorCavern_Room1,7:51,COALOSSAL against a wild TYRUNT
+front-08.png,13,rock-average-0-all54,1886.png,SeafloorCavern_Room3,7:58,"SOLROCK against SHELLY_SEAFLOOR_CAVERN, WHISCASH"
+front-08.png,14,rock-average-0-all54,1901.png,Route128,8:08,"SOLROCK against CARLEE, SEAKING"
+front-08.png,15,rock-average-0-all54,1910.png,Route128,8:10,"SOLROCK against ALEXA, AZUMARILL"
+front-08.png,16,rock-average-0-all54,1914.png,SeafloorCavern_Room1,8:12,SOLROCK against a wild SHIELDON
+front-08.png,17,rock-average-0-all54,1916.png,SeafloorCavern_Room1,8:13,SOLROCK against a wild CORSOLA_GALAR
+front-08.png,18,rock-average-0-all54,1917.png,SeafloorCavern_Room1,8:13,SOLROCK against a wild GLALIE
+front-08.png,19,rock-average-0-all54,1923.png,SeafloorCavern_Room8,8:16,GOLEM against a wild ARMALDO
+front-08.png,20,rock-average-0-all54,1924.png,SeafloorCavern_Room3,8:17,GOLEM against a wild RAMPARDOS
+front-09.png,1,rock-average-0-all54,1931.png,SeafloorCavern_Room1,8:22,GOLEM against a wild TYRANITAR
+front-09.png,2,rock-average-0-all54,1933.png,SeafloorCavern_Room6,8:24,GOLEM against a wild GLIMMET
+front-09.png,3,rock-average-0-all54,1934.png,SeafloorCavern_Room6,8:25,GOLEM against a wild MAGCARGO
+front-09.png,4,rock-average-0-all54,1937.png,SeafloorCavern_Room6,8:28,GOLEM against a wild SNEASEL
+front-09.png,5,rock-average-0-all54,1938.png,SeafloorCavern_Room6,8:29,GOLEM against a wild SPIRITOMB
+front-09.png,6,rock-average-0-all54,1953.png,SeafloorCavern_Room9,8:38,"GOLEM against ARCHIE, SHARPEDO_MEGA"
+front-09.png,7,rock-average-0-all54,2018.png,Route126,8:44,"GOLEM against NIKKI, SPHEAL"
+front-09.png,8,rock-average-0-all54,2025.png,Route126,8:46,"GOLEM against SIENNA, LUVDISC"
+front-09.png,9,rock-average-0-all54,2109.png,Route132,9:20,"SOLROCK against MAKAYLA, MEDICHAM"
+front-09.png,10,rock-average-0-all54,2112.png,Route133,9:21,"SOLROCK against CONOR, HARIYAMA"
+front-09.png,11,rock-average-0-all54,2120.png,GraniteCave_1F,9:28,COALOSSAL against a wild STONJOURNER
+front-09.png,12,rock-average-0-all54,2138.png,Route111,9:35,COALOSSAL against a wild AERODACTYL
+front-09.png,13,rock-average-0-all54,2155.png,Route120,9:37,COALOSSAL against a wild SCYTHER
+front-09.png,14,rock-average-0-all54,2164.png,Route125,9:44,"COALOSSAL against AURON, MACHAMP"
+front-09.png,15,rock-average-0-all54,2245.png,SootopolisCity_Gym_1F,10:02,"COALOSSAL against JUAN_1, CORSOLA"
+front-09.png,16,rock-average-0-all54,2246.png,SootopolisCity_Gym_1F,10:03,"SOLROCK against JUAN_1, GOREBYSS"
+front-09.png,17,rock-average-0-all54,2247.png,SootopolisCity_Gym_1F,10:05,"GOLEM against JUAN_1, KINGDRA"
+front-09.png,18,rock-average-0-all54,2248.png,SootopolisCity_Gym_1F,10:05,"GOLEM against JUAN_1, WALREIN"
+front-09.png,19,rock-average-0-all54,2249.png,SootopolisCity_Gym_1F,10:05,"GOLEM against JUAN_1, CLAMPERL"
+front-09.png,20,rock-average-0-all54,2274.png,CaveOfOrigin_1F,10:07,"COALOSSAL against GRUNT_SPOT_11, CRAWDAUNT"
+front-10.png,1,rock-average-0-all54,2278.png,CaveOfOrigin_1F,10:09,"ROGGENROLA against GRUNT_SPOT_12, HUNTAIL"
+front-10.png,2,rock-average-0-all54,2279.png,CaveOfOrigin_B1F,10:13,GOLEM against a wild IRON_BOULDER
+front-10.png,3,rock-average-0-all54,2280.png,CaveOfOrigin_1F,10:13,GOLEM against a wild ARCHEOPS
+front-10.png,4,rock-average-0-all54,2315.png,MarineCave_End,10:36,GOLEM against a wild NIHILEGO
+front-10.png,5,rock-average-0-all54,2359.png,Route115,10:46,"GOLEM against MARLENE, SPOINK"
+front-10.png,6,rock-average-0-all54,2364.png,TerraCave_Entrance,10:47,"GOLEM against GRUNT_SPOT_1, RHYDON"
+front-10.png,7,rock-average-0-all54,2365.png,TerraCave_Entrance,10:49,"GOLEM against GRUNT_SPOT_1, HOUNDOOM"
+front-10.png,8,rock-average-0-all54,2368.png,TerraCave_Entrance,10:51,"ROGGENROLA against GRUNT_SPOT_2, MAGMORTAR"
+front-10.png,9,rock-average-0-all54,2369.png,TerraCave_Entrance,10:52,"GEODUDE against GRUNT_SPOT_2, CLAYDOL"
+front-10.png,10,rock-average-0-all54,2371.png,Route118,10:54,COALOSSAL against a wild MINIOR_METEOR_RED
+front-10.png,11,rock-average-0-all54,2393.png,MauvilleCity_Gym,10:56,"COALOSSAL against WATTSON_5, ELECTRODE"
+front-10.png,12,rock-average-0-all54,2394.png,MauvilleCity_Gym,10:57,"GOLEM against WATTSON_5, RAICHU"
+front-10.png,13,rock-average-0-all54,2395.png,MauvilleCity_Gym,10:57,"GOLEM against WATTSON_5, ELECTIVIRE"
+front-10.png,14,rock-average-0-all54,2396.png,MauvilleCity_Gym,10:58,"SOLROCK against WATTSON_5, AMPHAROS"
+front-10.png,15,rock-average-0-all54,2401.png,Route111,11:01,ROGGENROLA against a wild TYRANTRUM
+front-10.png,16,rock-average-0-all54,2407.png,LavaridgeTown_Gym_1F,11:05,"GOLEM against FLANNERY_5, NINETALES"
+front-10.png,17,rock-average-0-all54,2408.png,LavaridgeTown_Gym_1F,11:06,"GOLEM against FLANNERY_5, ARCANINE"
+front-10.png,18,rock-average-0-all54,2409.png,LavaridgeTown_Gym_1F,11:06,"GOLEM against FLANNERY_5, TURTONATOR"
+front-10.png,19,rock-average-0-all54,2416.png,FortreeCity_Gym,11:12,"ROGGENROLA against WINONA_5, GLISCOR"
+front-10.png,20,rock-average-0-all54,2417.png,FortreeCity_Gym,11:14,"SOLROCK against WINONA_5, ALTARIA"
+front-11.png,1,rock-average-0-all54,2427.png,PetalburgCity_Gym,11:23,"GARGANACL against NORMAN_5, BLISSEY"
+front-11.png,2,rock-average-0-all54,2445.png,TerraCave_End,11:35,GARGANACL against a wild TERRAKION
+front-11.png,3,rock-average-0-all54,2448.png,Route121,11:36,COALOSSAL against a wild KLEAVOR
+front-11.png,4,rock-average-0-all54,2468.png,VictoryRoad_1F,11:45,"COALOSSAL against WALLY_VR_1, OMASTAR"
+front-11.png,5,rock-average-0-all54,2469.png,VictoryRoad_1F,11:46,"SOLROCK against WALLY_VR_1, GIGALITH"
+front-11.png,6,rock-average-0-all54,2470.png,VictoryRoad_1F,11:47,"SOLROCK against WALLY_VR_1, GLIMMORA"
+front-11.png,7,rock-average-0-all54,2471.png,VictoryRoad_1F,11:47,"SOLROCK against WALLY_VR_1, GOLEM"
+front-11.png,8,rock-average-0-all54,2472.png,VictoryRoad_1F,11:47,"SOLROCK against WALLY_VR_1, AGGRON"
+front-11.png,9,rock-average-0-all54,2473.png,VictoryRoad_1F,11:48,"GOLEM against WALLY_VR_1, CARRACOSTA"
+front-11.png,10,rock-average-0-all54,2476.png,VictoryRoad_1F,11:49,ROGGENROLA against a wild GRAVELER_ALOLA
+front-11.png,11,rock-average-0-all54,2478.png,VictoryRoad_1F,11:50,ROGGENROLA against a wild AVALUGG_HISUI
+front-11.png,12,rock-average-0-all54,2484.png,VictoryRoad_B1F,11:53,GOLEM against a wild GROWLITHE_HISUI
+front-11.png,13,rock-average-0-all54,2494.png,VictoryRoad_B2F,12:00,"SOLROCK against OWEN, WAILORD"
+front-11.png,14,rock-average-0-all54,2506.png,VictoryRoad_1F,12:08,"GARGANACL against EDGAR, CACTURNE"
+front-11.png,15,rock-average-0-all54,2511.png,VictoryRoad_B2F,12:12,"GARGANACL against DIANNE, LANTURN"
+front-11.png,16,rock-average-0-all54,2513.png,VictoryRoad_B1F,12:15,"SOLROCK against MICHELLE, LUDICOLO"
+front-11.png,17,rock-average-0-all54,2514.png,VictoryRoad_B1F,12:18,GOLEM against a wild VAROOM
+front-11.png,18,rock-average-0-all54,2515.png,VictoryRoad_B2F,12:29,GOLEM against a wild GOURGEIST_AVERAGE
+front-11.png,19,rock-average-0-all54,2516.png,VictoryRoad_B1F,12:30,GOLEM against a wild GOLEM_ALOLA
+front-11.png,20,rock-average-0-all54,2518.png,VictoryRoad_B1F,12:33,GOLEM against a wild SHUCKLE
+front-12.png,1,rock-average-0-all54,2530.png,EverGrandeCity,12:40,"GOLEM against MAY_EVER_GRANDE, KINGAMBIT"
+front-12.png,2,rock-average-0-all54,2531.png,EverGrandeCity,12:40,"GOLEM against MAY_EVER_GRANDE, PERRSERKER"
+front-12.png,3,rock-average-0-all54,2532.png,EverGrandeCity,12:42,"GEODUDE against MAY_EVER_GRANDE, TINKATON"
+front-12.png,4,rock-average-0-all54,2554.png,EverGrandeCity_SidneysRoom,12:47,"GEODUDE against SIDNEY, ABSOL_MEGA"
+front-12.png,5,rock-average-0-all54,2569.png,EverGrandeCity_PhoebesRoom,12:47,"GOLEM against PHOEBE, DUSCLOPS"
+front-12.png,6,rock-average-0-all54,2570.png,EverGrandeCity_PhoebesRoom,12:48,"GOLEM against PHOEBE, MISMAGIUS"
+front-12.png,7,rock-average-0-all54,2571.png,EverGrandeCity_PhoebesRoom,12:49,"GEODUDE against PHOEBE, DRIFBLIM"
+front-12.png,8,rock-average-0-all54,2572.png,EverGrandeCity_PhoebesRoom,12:50,"GARGANACL against PHOEBE, DUSKNOIR"
+front-12.png,9,rock-average-0-all54,2573.png,EverGrandeCity_PhoebesRoom,12:51,"GARGANACL against PHOEBE, BANETTE"
+front-12.png,10,rock-average-0-all54,2574.png,EverGrandeCity_PhoebesRoom,12:51,"ROGGENROLA against PHOEBE, BANETTE_MEGA"
+front-12.png,11,rock-average-0-all54,2589.png,EverGrandeCity_GlaciasRoom,12:52,"GOLEM against GLACIA, DEWGONG"
+front-12.png,12,rock-average-0-all54,2590.png,EverGrandeCity_GlaciasRoom,12:53,"GARGANACL against GLACIA, LAPRAS"
+front-12.png,13,rock-average-0-all54,2591.png,EverGrandeCity_GlaciasRoom,12:54,"SOLROCK against GLACIA, CLOYSTER"
+front-12.png,14,rock-average-0-all54,2592.png,EverGrandeCity_GlaciasRoom,12:54,"SOLROCK against GLACIA, FROSLASS"
+front-12.png,15,rock-average-0-all54,2593.png,EverGrandeCity_GlaciasRoom,12:55,"SOLROCK against GLACIA, GLALIE_MEGA"
+front-12.png,16,rock-average-0-all54,2607.png,EverGrandeCity_DrakesRoom,12:56,"GOLEM against DRAKE, SHELGON"
+front-12.png,17,rock-average-0-all54,2608.png,EverGrandeCity_DrakesRoom,12:57,"GOLEM against DRAKE, DRAGONITE"
+front-12.png,18,rock-average-0-all54,2609.png,EverGrandeCity_DrakesRoom,12:57,"GOLEM against DRAKE, DRUDDIGON"
+front-12.png,19,rock-average-0-all54,2610.png,EverGrandeCity_DrakesRoom,12:58,"GEODUDE against DRAKE, DRAGONAIR"
+front-12.png,20,rock-average-0-all54,2611.png,EverGrandeCity_DrakesRoom,12:58,"GEODUDE against DRAKE, SALAMENCE"
+front-13.png,1,rock-average-0-all54,2612.png,EverGrandeCity_DrakesRoom,12:58,"GARGANACL against DRAKE, SALAMENCE_MEGA"
+front-13.png,2,rock-average-0-all54,2635.png,EverGrandeCity_ChampionsRoom,13:00,"GOLEM against WALLACE, MILOTIC"
+front-13.png,3,rock-average-0-all54,2636.png,EverGrandeCity_ChampionsRoom,13:01,"GARGANACL against WALLACE, RELICANTH"
+front-13.png,4,rock-average-0-all54,2637.png,EverGrandeCity_ChampionsRoom,13:03,"ROGGENROLA against WALLACE, GYARADOS_MEGA"
+front-13.png,5,rock-average-1-all54,0453.png,GraniteCave_1F,1:43,ROGGENROLA against a wild CUBONE
+front-13.png,6,rock-average-1-all54,0454.png,GraniteCave_1F,1:45,ROGGENROLA against a wild GREAVARD
+front-13.png,7,rock-average-1-all54,0457.png,GraniteCave_1F,1:47,GEODUDE against a wild KLAWF
+front-13.png,8,rock-average-1-all54,0459.png,GraniteCave_1F,1:50,GEODUDE against a wild GOTHITA
+front-13.png,9,rock-average-1-all54,0463.png,GraniteCave_1F,1:57,CARKOL against a wild MURKROW
+front-13.png,10,rock-average-1-all54,0464.png,GraniteCave_1F,1:58,CARKOL against a wild MANKEY
+front-13.png,11,rock-average-1-all54,0819.png,Route112,3:09,ROGGENROLA against a wild CARBINK
+front-13.png,12,rock-average-1-all54,1033.png,Route111,4:11,BOLDORE against a wild YANMA
+front-13.png,13,rock-average-1-all54,1170.png,Route119,4:52,LYCANROC_MIDDAY against a wild COMFEY
+front-13.png,14,rock-average-1-all54,1229.png,Route118,5:21,LYCANROC_MIDDAY against a wild ANORITH
+front-13.png,15,rock-average-1-all54,1950.png,CaveOfOrigin_1F,8:44,LYCANROC_MIDDAY against a wild CRADILY
+front-13.png,16,rock-average-1-all54,2072.png,Route120,9:19,LYCANROC_MIDDAY against a wild ELEKID
+front-13.png,17,rock-average-1-all54,2244.png,Route118,10:07,TYRANTRUM against a wild MINIOR_CORE_RED
+front-13.png,18,rock-average-1-all54,2303.png,Route133,10:37,"GOLEM against LINDA, SEADRA"
+front-13.png,19,rock-average-1-all54,2336.png,RustboroCity_Gym,10:51,"GOLEM against ROXANNE_5, KABUTOPS"
+front-13.png,20,rock-average-1-all54,2337.png,RustboroCity_Gym,10:53,"GIGALITH against ROXANNE_5, PROBOPASS"
+front-14.png,1,rock-average-1-all54,2357.png,DewfordTown_Gym,11:01,"ROGGENROLA against BRAWLY_5, HITMONCHAN"
+front-14.png,2,rock-average-1-all54,2358.png,DewfordTown_Gym,11:02,"COALOSSAL against BRAWLY_5, PANGORO"
+front-14.png,3,rock-average-1-all54,2360.png,DewfordTown_Gym,11:09,"LYCANROC_MIDDAY against BRAWLY_5, HITMONLEE"
+front-14.png,4,rock-average-1-all54,2361.png,DewfordTown_Gym,11:09,"GIGALITH against BRAWLY_5, HITMONTOP"
+front-14.png,5,rock-average-1-all54,2417.png,Route120,11:44,GIGALITH against a wild PONYTA_GALAR
+front-14.png,6,rock-average-1-all54,2432.png,SootopolisCity_Gym_1F,12:09,"LYCANROC_MIDDAY against JUAN_5, POLITOED"
+front-14.png,7,rock-average-1-all54,2465.png,VictoryRoad_1F,12:19,LYCANROC_MIDDAY against a wild AURORUS
+front-14.png,8,rock-average-1-all54,2513.png,EverGrandeCity,12:45,"GIGALITH against MAY_EVER_GRANDE, AGGRON_MEGA"
+front-14.png,9,rock-average-2-all54,0326.png,RusturfTunnel,1:13,GEODUDE against a wild NIDORAN_F
+front-14.png,10,rock-average-2-all54,0500.png,GraniteCave_1F,1:59,GEODUDE against a wild CARKOL
+front-14.png,11,rock-average-2-all54,1074.png,Route104,3:57,RAMPARDOS against a wild BOLDORE
+front-14.png,12,rock-average-2-all54,1122.png,Route103,4:07,RAMPARDOS against a wild CATERPIE
+front-14.png,13,rock-average-2-all54,1414.png,Route121,5:56,KLAWF against a wild BARBARACLE
+front-14.png,14,rock-average-2-all54,1502.png,MagmaHideout_2F_1R,6:28,BOLDORE against a wild MEOWTH_GALAR
+front-14.png,15,rock-average-2-all54,1523.png,MagmaHideout_2F_1R,6:36,RAMPARDOS against a wild COALOSSAL
+front-14.png,16,rock-average-2-all54,1987.png,CaveOfOrigin_1F,8:26,GOLEM against a wild STUNFISK
+front-14.png,17,rock-average-2-all54,2192.png,CaveOfOrigin_1F,9:25,KLAWF against a wild GARGANACL
+front-14.png,18,rock-average-2-all54,2287.png,Route118,10:11,STONJOURNER against a wild SIZZLIPEDE
+front-14.png,19,rock-average-2-all54,2353.png,Route124,11:03,KLAWF against a wild SLOWPOKE
+back-01.png,1,rock-average-0-all54,0401.png,RustboroCity,0:54,"GEODUDE against MAY_RUSTBORO_TREECKO, PAWNIARD"
+back-01.png,2,rock-average-0-all54,0402.png,RustboroCity,0:55,"ROGGENROLA against MAY_RUSTBORO_TREECKO, TINKATINK"
+back-01.png,3,rock-average-0-all54,0631.png,Route110,1:45,"NACLSTACK against DALE, WAILMER"
+back-01.png,4,rock-average-0-all54,0713.png,MauvilleCity_Gym,2:03,"GRAVELER against WATTSON_1, VOLTORB"
+back-01.png,5,rock-average-0-all54,1213.png,Route119,4:05,"COALOSSAL against CATHERINE_1, GLOOM"
+back-01.png,6,rock-average-0-all54,1254.png,Route107,4:32,"GARGANACL against DENISE, WINGULL"
+back-01.png,7,rock-average-0-all54,1271.png,Route108,4:49,"GOLEM against CORY_1, WINGULL"
+back-01.png,8,rock-average-1-all54,0001.png,Route101,0:00,ROCKRUFF against a wild ZIGZAGOON
+back-01.png,9,rock-average-1-all54,0619.png,Route110,2:20,"KLAWF against TIMMY, ARON"
+back-01.png,10,rock-average-1-all54,0693.png,MauvilleCity_Gym,2:36,"BOLDORE against ANGELO, ILLUMISE"
+back-01.png,11,rock-average-1-all54,1024.png,Route111,4:06,"LYCANROC_MIDDAY against BRYAN, SANDSLASH"
+back-01.png,12,rock-average-1-all54,1271.png,Route119,5:34,"GIGALITH against MAY_ROUTE_119_TORCHIC, TINKATUFF"
+back-01.png,13,rock-average-1-all54,2176.png,SootopolisCity_Gym_1F,9:42,"TYRANTRUM against JUAN_1, WHISCASH"
+back-01.png,14,rock-average-2-all54,0001.png,Route101,0:00,CRANIDOS against a wild ZIGZAGOON
+back-01.png,15,rock-average-2-all54,0934.png,JaggedPass,3:19,"RAMPARDOS against ERIC, GEODUDE"
+back-01.png,16,rock-average-2-all54,2077.png,Route125,8:58,STONJOURNER against a wild TENTACOOL
+evolve-01.png,1,rock-average-0-all54,0507.png,Route109,1:31,Congratulations! Your Rolycoly evolved into Carkol!
+evolve-01.png,2,rock-average-0-all54,0605.png,Route110,1:38,Congratulations! Your Nacli evolved into Naclstack!
+evolve-01.png,3,rock-average-0-all54,0700.png,MauvilleCity_Gym,1:59,Congratulations! Your Geodude evolved into Graveler!
+evolve-01.png,4,rock-average-0-all54,1116.png,PetalburgCity_Gym,3:48,Congratulations! Your Carkol evolved into Coalossal!
+evolve-01.png,5,rock-average-0-all54,1252.png,Route107,4:32,Congratulations! Your Naclstack evolved into Garganacl!
+evolve-01.png,6,rock-average-0-all54,1268.png,Route108,4:48,Congratulations! Your Graveler evolved into Golem!
+evolve-01.png,7,rock-average-1-all54,0666.png,MauvilleCity,2:31,Congratulations! Your Roggenrola evolved into Boldore!
+evolve-01.png,8,rock-average-1-all54,0695.png,MauvilleCity_Gym,2:37,Congratulations! Your Rockruff evolved into Lycanroc!
+evolve-01.png,9,rock-average-1-all54,1214.png,Route108,5:11,Congratulations! Your Boldore evolved into Gigalith!
+evolve-01.png,10,rock-average-2-all54,0899.png,MtChimney,3:12,Congratulations! Your Cranidos evolved into Rampardos!
+dex-01.png,1,rock-average-0-all54,0250.png,Route116,0:30,"The Pokédex page of a new catch, ROGGENROLA"
+dex-01.png,2,rock-average-0-all54,0252.png,Route116,0:32,"The Pokédex page of a new catch, GEODUDE"
+dex-01.png,3,rock-average-0-all54,0478.png,GraniteCave_B1F,1:27,"The Pokédex page of a new catch, ROLYCOLY"
+dex-01.png,4,rock-average-0-all54,0776.png,FieryPath,2:14,"The Pokédex page of a new catch, SOLROCK"
+dex-01.png,5,rock-average-0-all54,0868.png,MeteorFalls_1F_1R,2:42,"The Pokédex page of a new catch, CLOBBOPUS"
+dex-01.png,6,rock-average-0-all54,0872.png,Route113,2:49,"The Pokédex page of a new catch, OMANYTE"
+dex-01.png,7,rock-average-0-all54,1867.png,SeafloorCavern_Room1,7:52,"The Pokédex page of a new catch, TYRUNT"
+dex-01.png,8,rock-average-0-all54,1915.png,SeafloorCavern_Room1,8:12,"The Pokédex page of a new catch, SHIELDON"
+dex-01.png,9,rock-average-0-all54,1918.png,SeafloorCavern_Room1,8:14,"The Pokédex page of a new catch, GLALIE"
+dex-01.png,10,rock-average-0-all54,1932.png,SeafloorCavern_Room1,8:22,"The Pokédex page of a new catch, TYRANITAR"
+dex-01.png,11,rock-average-0-all54,1939.png,SeafloorCavern_Room6,8:33,"The Pokédex page of a new catch, LUNATONE"
+dex-01.png,12,rock-average-0-all54,2013.png,Route127,8:41,"The Pokédex page of a new catch, DREDNAW"
+dex-01.png,13,rock-average-0-all54,2050.png,Route119,9:01,"The Pokédex page of a new catch, CRUSTLE"
+dex-01.png,14,rock-average-0-all54,2316.png,MarineCave_End,10:36,"The Pokédex page of a new catch, NIHILEGO"
+dex-01.png,15,rock-average-0-all54,2446.png,TerraCave_End,11:35,"The Pokédex page of a new catch, TERRAKION"
+dex-01.png,16,rock-average-0-all54,2485.png,VictoryRoad_B1F,11:54,"The Pokédex page of a new catch, GROWLITHE_HISUI"
+dex-01.png,17,rock-average-0-all54,2517.png,VictoryRoad_B1F,12:32,"The Pokédex page of a new catch, LYCANROC_MIDDAY"
+dex-01.png,18,rock-average-0-all54,2519.png,VictoryRoad_B1F,12:33,"The Pokédex page of a new catch, SHUCKLE"
+dex-01.png,19,rock-average-1-all54,0458.png,GraniteCave_1F,1:48,"The Pokédex page of a new catch, KLAWF"
+dex-01.png,20,rock-average-1-all54,0821.png,Route112,3:09,"The Pokédex page of a new catch, CARBINK"
+dex-02.png,1,rock-average-1-all54,0862.png,Route113,3:27,"The Pokédex page of a new catch, NOSEPASS"
+dex-02.png,2,rock-average-1-all54,2090.png,Route120,9:28,"The Pokédex page of a new catch, DWEBBLE"
+dex-02.png,3,rock-average-1-all54,2108.png,SkyPillar_1F,9:33,"The Pokédex page of a new catch, TYRANTRUM"
+dex-02.png,4,rock-average-1-all54,2110.png,SkyPillar_1F,9:33,"The Pokédex page of a new catch, ARCHEOPS"
+dex-02.png,5,rock-average-2-all54,0502.png,GraniteCave_1F,2:00,"The Pokédex page of a new catch, CARKOL"
+dex-02.png,6,rock-average-2-all54,1076.png,Route104,3:57,"The Pokédex page of a new catch, BOLDORE"
+dex-02.png,7,rock-average-2-all54,1306.png,Route120,5:23,"The Pokédex page of a new catch, SEEDOT"
+dex-02.png,8,rock-average-2-all54,1498.png,MagmaHideout_1F,6:27,"The Pokédex page of a new catch, PUPITAR"
+dex-02.png,9,rock-average-2-all54,1842.png,SeafloorCavern_Room1,8:12,"The Pokédex page of a new catch, MAGCARGO"
+dex-02.png,10,rock-average-2-all54,2191.png,CaveOfOrigin_B1F,9:25,"The Pokédex page of a new catch, IRON_BOULDER"
+dex-02.png,11,rock-average-2-all54,2202.png,Route111,9:33,"The Pokédex page of a new catch, GLIMMET"
+dex-02.png,12,rock-average-2-all54,2289.png,Route118,10:13,"The Pokédex page of a new catch, BARBARACLE"
+boss-01.png,1,rock-average-0-all54,0229.png,RustboroCity_Gym,0:25,"NACLI against ROXANNE_1, GEODUDE"
+boss-01.png,2,rock-average-0-all54,0615.png,Route110,1:40,"CARKOL against MAY_ROUTE_110_TREECKO, ARON"
+boss-01.png,3,rock-average-0-all54,0712.png,MauvilleCity_Gym,2:02,"ROGGENROLA against WATTSON_1, VOLTORB"
+boss-01.png,4,rock-average-0-all54,0931.png,MtChimney,3:01,"SOLROCK against MAXIE_MT_CHIMNEY, MIGHTYENA"
+boss-01.png,5,rock-average-0-all54,1638.png,MagmaHideout_4F,6:34,"COALOSSAL against MAXIE_MAGMA_HIDEOUT, MIGHTYENA"
+boss-01.png,6,rock-average-0-all54,1807.png,MossdeepCity_SpaceCenter_2F,7:41,"COALOSSAL against MAXIE_MOSSDEEP, MIGHTYENA"
+boss-01.png,7,rock-average-0-all54,1952.png,SeafloorCavern_Room9,8:37,"GOLEM against ARCHIE, MIGHTYENA"
+boss-01.png,8,rock-average-0-all54,2308.png,MarineCave_End,10:31,"ROGGENROLA against ARCHIE_MARINE_CAVE, MIGHTYENA"
+boss-01.png,9,rock-average-0-all54,2406.png,LavaridgeTown_Gym_1F,11:05,"COALOSSAL against FLANNERY_5, CAMERUPT"
+boss-01.png,10,rock-average-0-all54,2426.png,PetalburgCity_Gym,11:20,"COALOSSAL against NORMAN_5, GIRAFARIG"
+boss-01.png,11,rock-average-0-all54,2438.png,TerraCave_End,11:31,"GOLEM against MAXIE_TERRA_CAVE, MIGHTYENA"
+boss-01.png,12,rock-average-0-all54,2529.png,EverGrandeCity,12:39,"GOLEM against MAY_EVER_GRANDE, SKARMORY"
+boss-01.png,13,rock-average-0-all54,2553.png,EverGrandeCity_SidneysRoom,12:43,"GOLEM against SIDNEY, MIGHTYENA"
+boss-01.png,14,rock-average-0-all54,2634.png,EverGrandeCity_ChampionsRoom,12:59,"GOLEM against WALLACE, GOREBYSS"
+boss-01.png,15,rock-average-1-all54,0034.png,Route103,0:06,"ROCKRUFF against MAY_ROUTE_103_TORCHIC, TINKATINK"
+boss-01.png,16,rock-average-1-all54,0387.png,RustboroCity,1:14,"GEODUDE against MAY_RUSTBORO_TORCHIC, PAWNIARD"
+boss-01.png,17,rock-average-1-all54,0624.png,Route110,2:20,"KLAWF against MAY_ROUTE_110_TORCHIC, ARON"
+boss-01.png,18,rock-average-1-all54,1268.png,Route119,5:31,"LYCANROC_MIDDAY against MAY_ROUTE_119_TORCHIC, MAGNEZONE"
+boss-01.png,19,rock-average-1-all54,2334.png,RustboroCity_Gym,10:50,"ROGGENROLA against ROXANNE_5, GIGALITH"
+boss-01.png,20,rock-average-1-all54,2423.png,MossdeepCity_Gym,11:54,"GIGALITH against TATE_AND_LIZA_5, CHIMECHO"
+boss-02.png,1,rock-average-1-all54,2431.png,SootopolisCity_Gym_1F,12:09,"LYCANROC_MIDDAY against JUAN_5, CORSOLA"
+boss-02.png,2,rock-average-2-all54,0036.png,Route103,0:07,"CRANIDOS against MAY_ROUTE_103_MUDKIP, TINKATINK"
+boss-02.png,3,rock-average-2-all54,0410.png,RustboroCity,1:17,"GEODUDE against MAY_RUSTBORO_MUDKIP, PAWNIARD"
+boss-02.png,4,rock-average-2-all54,0642.png,Route110,2:12,"GRAVELER against MAY_ROUTE_110_MUDKIP, ARON"
+boss-02.png,5,rock-average-2-all54,1273.png,Route119,5:08,"BOLDORE against MAY_ROUTE_119_MUDKIP, MAGNEZONE"
+levelup-01.png,1,rock-average-0-all54,0035.png,Route103,0:06,The level-up box
