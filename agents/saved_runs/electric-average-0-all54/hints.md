@@ -1,2 +1,5 @@
 - [5:22, 4 badges, PetalburgCity_PokemonCenter_1F] Norman's Petalburg gym: Spinda, Vigoroth, Kecleon, Linoone, Slaking. Our all-electric team lost. What is the best way to beat Slaking and Kecleon?
 - [9:33, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern, four rival Brendan-looking objects sit in a row on the shore at y=4 (they are the submarine, interact says SUBMARINE EXPLORER 1); the water pool is enclosed and no Team Aqua trainer is visible. How do I proceed?
+- [12:02, 7 badges, NewMauville_Entrance] The New Mauville entrance door is locked (the Rotom trial is done, the Eelektross guardian is said to wait inside NewMauville_Inside). How do I open this door?
+- [12:04, 7 badges, MauvilleCity] Where does Wattson stand now? go(to=Wattson) says he is not at MauvilleCity_Gym (5,2). I need him for the BASEMENT KEY to New Mauville's locked door.
+- [12:05, 7 badges, MauvilleCity_Gym] Wattson is not in MauvilleCity_Gym at his usual spot (5,2) and is not in MauvilleCity or Route110 that I looked at. The locked New Mauville door needs his BASEMENT KEY. Where exactly is he now?
