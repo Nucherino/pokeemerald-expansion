@@ -4,3 +4,4 @@
 - [6:50, 7 badges, SootopolisCity_PokemonCenter_1F] After the Sky Pillar Genesect scene, the quest log says go back to Sootopolis City for the storm; I am not sure what to do there next.
 - [7:12, 8 badges, SkyPillar_1F] Sky Pillar top floors have cracked floors that need a MACH BIKE at full speed; where do I get a Mach Bike in this hack?
 - [7:48, 8 badges, Route105] Where is the Island Cave on Route 105 (the legendary sleeps there, the quest log says), and how do I reach it? The map shows no cave entrance from surfing.
+- [8:44, 8 badges, NewMauville_Inside] Inside NEW MAUVILLE after the Basement Key opens the entrance door, the first room is sealed by walls (x=23 column, north wall) with no way to the generator; how do you get past?
