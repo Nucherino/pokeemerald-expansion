@@ -19,12 +19,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY rematch | 3 | 2 | 1.3 | 5.0 | 0.0 |
 | ROXANNE rematch | 3 | 3 | 1.0 | 5.0 | 0.3 |
 | BRAWLY rematch | 2 | 2 | 1.0 | 4.5 | 2.0 |
-| SIDNEY | 3 | 2 | 3.7 | 5.0 | 10.0 |
-| PHOEBE | 3 | 3 | 2.5 | 4.5 | 0.0 |
-| GLACIA | 3 | 3 | 1.3 | 4.0 | 0.0 |
-| DRAKE | 3 | 1 | 1.5 | 3.0 | 0.0 |
+| SIDNEY | 3 | 2 | 4.0 | 5.3 | 10.0 |
+| PHOEBE | 3 | 3 | 3.3 | 5.3 | 0.0 |
+| GLACIA | 3 | 3 | 1.7 | 6.0 | 0.0 |
+| DRAKE | 3 | 1 | 1.7 | 3.7 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 4.7 | 0.0 |
 | JUAN rematch | 1 | 1 | 1.0 | 0.0 | 1.0 |
-| WALLACE | 1 | 1 | 1.0 | 1.0 | 0.0 |
 
 ## bug-average-0-r2x54
 
@@ -106,6 +106,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **DRAKE, try 2: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
   - BEAUTIFLY:71 MASQUERAIN:78 ARMALDO:76 CRUSTLE:66 SCOLIPEDE:71 BUTTERFREE:72
   - against DRAMPA:65 APPLETUN:65 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **WALLACE, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - BEAUTIFLY:71 MASQUERAIN:79 ARMALDO:77 CRUSTLE:66 SCOLIPEDE:71 BUTTERFREE:72
+  - against WAILORD:66 TENTACRUEL:66 LUDICOLO:67 SEAKING:67 MILOTIC:69 GYARADOS:72
 
 ## bug-average-1-r2x54
 
@@ -184,6 +187,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **PHOEBE, try 4: lost** (+6 above; before: 0 wild, 0 trainers, 3 min)
   - CHARJABUG:69 BUTTERFREE:72 BUTTERFREE:72 PINSIR:66 MASQUERAIN:75 BUTTERFREE:71
   - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **SIDNEY, try 7: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - CHARJABUG:69 BUTTERFREE:73 BUTTERFREE:72 PINSIR:66 MASQUERAIN:75 BUTTERFREE:71
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 5: won** (+7 above; before: 0 wild, 0 trainers, 7 min)
+  - CHARJABUG:70 BUTTERFREE:73 BUTTERFREE:72 PINSIR:67 MASQUERAIN:76 BUTTERFREE:72
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE_MEGA:69
+- **GLACIA, try 2: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - CHARJABUG:70 BUTTERFREE:73 BUTTERFREE:72 PINSIR:67 MASQUERAIN:76 BUTTERFREE:72
+  - against ABOMASNOW:66 MAMOSWINE:66 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69
+- **DRAKE, try 2: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - CHARJABUG:71 BUTTERFREE:74 BUTTERFREE:73 PINSIR:67 MASQUERAIN:77 BUTTERFREE:72
+  - against DRAMPA:65 APPLETUN:65 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **WALLACE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - CHARJABUG:71 BUTTERFREE:74 BUTTERFREE:74 PINSIR:67 MASQUERAIN:78 BUTTERFREE:72
+  - against WAILORD:66 TENTACRUEL:66 LUDICOLO:67 SEAKING:67 MILOTIC:69 GYARADOS:72
 
 ## bug-average-2-r2x54
 

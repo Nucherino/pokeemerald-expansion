@@ -1,0 +1,375 @@
+sheet,number,run,picture,map,played,label
+front-01.png,1,bug-average-0-r2x54,0001.png,Route101,0:00,VENIPEDE against a wild ZIGZAGOON
+front-01.png,2,bug-average-0-r2x54,0025.png,Route101,0:05,VENIPEDE against a wild MACHOP
+front-01.png,3,bug-average-0-r2x54,0040.png,Route103,0:07,"VENIPEDE against MAY_ROUTE_103_TREECKO, ROOKIDEE"
+front-01.png,4,bug-average-0-r2x54,0092.png,Route102,0:09,"VENIPEDE against CALVIN_1, POOCHYENA"
+front-01.png,5,bug-average-0-r2x54,0094.png,Route102,0:10,"VENIPEDE against RICK, WURMPLE"
+front-01.png,6,bug-average-0-r2x54,0114.png,Route102,0:15,VENIPEDE against a wild SEEDOT
+front-01.png,7,bug-average-0-r2x54,0177.png,Route104,0:18,"VENIPEDE against DARIAN, MAGIKARP"
+front-01.png,8,bug-average-0-r2x54,0184.png,PetalburgWoods,0:20,VENIPEDE against a wild DROWZEE
+front-01.png,9,bug-average-0-r2x54,0211.png,PetalburgWoods,0:22,"VENIPEDE against JAMES_1, NINCADA"
+front-01.png,10,bug-average-0-r2x54,0214.png,PetalburgWoods,0:23,VENIPEDE against a wild METAPOD
+front-01.png,11,bug-average-0-r2x54,0232.png,Route104,0:26,"VENIPEDE against HALEY_1, LOTAD"
+front-01.png,12,bug-average-0-r2x54,0233.png,Route104,0:26,"VENIPEDE against HALEY_1, SHROOMISH"
+front-01.png,13,bug-average-0-r2x54,0249.png,RustboroCity_Gym,0:31,"VENIPEDE against JOSH, GEODUDE"
+front-01.png,14,bug-average-0-r2x54,0262.png,Route104,0:33,VENIPEDE against a wild SURSKIT
+front-01.png,15,bug-average-0-r2x54,0264.png,Route104,0:34,VENIPEDE against a wild VULPIX
+front-01.png,16,bug-average-0-r2x54,0268.png,Route104,0:40,BEAUTIFLY against a wild MAKUHITA
+front-01.png,17,bug-average-0-r2x54,0269.png,Route104,0:41,BEAUTIFLY against a wild BUTTERFREE
+front-01.png,18,bug-average-0-r2x54,0270.png,Route104,0:45,BEAUTIFLY against a wild EKANS
+front-01.png,19,bug-average-0-r2x54,0271.png,Route104,0:46,BEAUTIFLY against a wild DIGLETT
+front-01.png,20,bug-average-0-r2x54,0275.png,RustboroCity_Gym,0:48,"BEAUTIFLY against TOMMY, DWEBBLE"
+front-02.png,1,bug-average-0-r2x54,0283.png,RustboroCity_Gym,0:50,"SURSKIT against ROXANNE_1, NOSEPASS"
+front-02.png,2,bug-average-0-r2x54,0284.png,RustboroCity_Gym,0:51,"BEAUTIFLY against ROXANNE_1, AMAURA"
+front-02.png,3,bug-average-0-r2x54,0315.png,Route116,0:58,"BEAUTIFLY against JANICE, MARILL"
+front-02.png,4,bug-average-0-r2x54,0347.png,RusturfTunnel,1:03,BEAUTIFLY against a wild SANDSHREW
+front-02.png,5,bug-average-0-r2x54,0412.png,RustboroCity,1:06,"BEAUTIFLY against MAY_RUSTBORO_TREECKO, HOPPIP"
+front-02.png,6,bug-average-0-r2x54,0413.png,RustboroCity,1:06,"BEAUTIFLY against MAY_RUSTBORO_TREECKO, CORVISQUIRE"
+front-02.png,7,bug-average-0-r2x54,0425.png,Route116,1:09,VENIPEDE against a wild TAILLOW
+front-02.png,8,bug-average-0-r2x54,0427.png,Route116,1:13,BEAUTIFLY against a wild CLEFFA
+front-02.png,9,bug-average-0-r2x54,0428.png,Route116,1:19,BEAUTIFLY against a wild GROWLITHE
+front-02.png,10,bug-average-0-r2x54,0458.png,DewfordTown_Gym,1:22,"BEAUTIFLY against LAURA, MIENFOO"
+front-02.png,11,bug-average-0-r2x54,0461.png,DewfordTown_Gym,1:23,"BEAUTIFLY against LILITH, CRABRAWLER"
+front-02.png,12,bug-average-0-r2x54,0464.png,DewfordTown_Gym,1:24,"BEAUTIFLY against JOCELYN, MEDITITE"
+front-02.png,13,bug-average-0-r2x54,0473.png,DewfordTown_Gym,1:25,"BEAUTIFLY against BRAWLY_1, SCRAGGY"
+front-02.png,14,bug-average-0-r2x54,0474.png,DewfordTown_Gym,1:26,"BEAUTIFLY against BRAWLY_1, CROAGUNK"
+front-02.png,15,bug-average-0-r2x54,0488.png,Route106,1:27,"BEAUTIFLY against NED, TENTACOOL"
+front-02.png,16,bug-average-0-r2x54,0521.png,Route109,1:30,"BEAUTIFLY against HUEY, WINGULL"
+front-02.png,17,bug-average-0-r2x54,0527.png,Route109,1:31,"BEAUTIFLY against LOLA_1, AZURILL"
+front-02.png,18,bug-average-0-r2x54,0544.png,Route110,1:34,BEAUTIFLY against a wild BURMY_PLANT
+front-02.png,19,bug-average-0-r2x54,0570.png,SlateportCity_OceanicMuseum_2F,1:36,"BEAUTIFLY against GRUNT_MUSEUM_1, CARVANHA"
+front-02.png,20,bug-average-0-r2x54,0573.png,SlateportCity_OceanicMuseum_2F,1:36,"BEAUTIFLY against GRUNT_MUSEUM_2, ZUBAT"
+front-03.png,1,bug-average-0-r2x54,0629.png,Route110,1:38,"BEAUTIFLY against ISABEL_1, PLUSLE"
+front-03.png,2,bug-average-0-r2x54,0630.png,Route110,1:39,"BEAUTIFLY against ISABEL_1, MINUN"
+front-03.png,3,bug-average-0-r2x54,0638.png,Route110,1:41,"BUTTERFREE against TIMMY, ARON"
+front-03.png,4,bug-average-0-r2x54,0639.png,Route110,1:42,"BUTTERFREE against TIMMY, ELECTRIKE"
+front-03.png,5,bug-average-0-r2x54,0644.png,Route110,1:42,"BUTTERFREE against MAY_ROUTE_110_TREECKO, DUCKLETT"
+front-03.png,6,bug-average-0-r2x54,0646.png,Route110,1:43,"WHIRLIPEDE against MAY_ROUTE_110_TREECKO, SKIPLOOM"
+front-03.png,7,bug-average-0-r2x54,0660.png,Route110,1:46,"BEAUTIFLY against EDWARD, ABRA"
+front-03.png,8,bug-average-0-r2x54,0677.png,MauvilleCity,1:48,"BEAUTIFLY against WALLY_MAUVILLE, NYMBLE"
+front-03.png,9,bug-average-0-r2x54,0678.png,MauvilleCity,1:48,"BEAUTIFLY against WALLY_MAUVILLE, MASQUERAIN"
+front-03.png,10,bug-average-0-r2x54,0679.png,MauvilleCity,1:49,"WHIRLIPEDE against WALLY_MAUVILLE, CUTIEFLY"
+front-03.png,11,bug-average-0-r2x54,0703.png,MauvilleCity_Gym,1:51,"BEAUTIFLY against KIRK, VOLTORB"
+front-03.png,12,bug-average-0-r2x54,0705.png,MauvilleCity_Gym,1:52,"BEAUTIFLY against BEN, LINOONE"
+front-03.png,13,bug-average-0-r2x54,0706.png,MauvilleCity_Gym,1:52,"BEAUTIFLY against BEN, GULPIN"
+front-03.png,14,bug-average-0-r2x54,0708.png,MauvilleCity_Gym,1:53,"BEAUTIFLY against ANGELO, ILLUMISE"
+front-03.png,15,bug-average-0-r2x54,0709.png,MauvilleCity_Gym,1:53,"BEAUTIFLY against ANGELO, VOLBEAT"
+front-03.png,16,bug-average-0-r2x54,0712.png,MauvilleCity_Gym,1:56,"NINJASK against SHAWN, MAGNEMITE"
+front-03.png,17,bug-average-0-r2x54,0722.png,MauvilleCity_Gym,1:58,"NINJASK against WATTSON_1, CHINCHOU"
+front-03.png,18,bug-average-0-r2x54,0723.png,MauvilleCity_Gym,1:59,"WHIRLIPEDE against WATTSON_1, EMOLGA"
+front-03.png,19,bug-average-0-r2x54,0724.png,MauvilleCity_Gym,1:59,"WHIRLIPEDE against WATTSON_1, MANECTRIC"
+front-03.png,20,bug-average-0-r2x54,0750.png,Route111,2:02,"NINJASK against CELINA, ROSELIA"
+front-04.png,1,bug-average-0-r2x54,0754.png,Route111,2:03,"NINJASK against HAYDEN, NUMEL"
+front-04.png,2,bug-average-0-r2x54,0769.png,Route112,2:06,"BEAUTIFLY against LARRY, NUZLEAF"
+front-04.png,3,bug-average-0-r2x54,0772.png,Route112,2:07,"BEAUTIFLY against CAROL, LOMBRE"
+front-04.png,4,bug-average-0-r2x54,0786.png,Route112,2:10,"BEAUTIFLY against BRYANT, SLUGMA"
+front-04.png,5,bug-average-0-r2x54,0788.png,Route111,2:10,"BEAUTIFLY against WILTON_1, WAILMER"
+front-04.png,6,bug-average-0-r2x54,0799.png,Route113,2:13,"BEAUTIFLY against LUNG, KOFFING"
+front-04.png,7,bug-average-0-r2x54,0800.png,Route113,2:13,"BEAUTIFLY against LUNG, NINJASK"
+front-04.png,8,bug-average-0-r2x54,0802.png,Route113,2:13,"BEAUTIFLY against LAWRENCE, BALTOY"
+front-04.png,9,bug-average-0-r2x54,0804.png,Route113,2:15,"BEAUTIFLY against JAYLEN, TRAPINCH"
+front-04.png,10,bug-average-0-r2x54,0805.png,Route113,2:15,BEAUTIFLY against a wild RELLOR
+front-04.png,11,bug-average-0-r2x54,0811.png,Route113,2:16,"BEAUTIFLY against TORI_AND_TIA, SPINDA"
+front-04.png,12,bug-average-0-r2x54,0817.png,Route114,2:18,"BEAUTIFLY against NOLAN, BARBOACH"
+front-04.png,13,bug-average-0-r2x54,0822.png,Route114,2:19,"BEAUTIFLY against CLAUDE, GOLDEEN"
+front-04.png,14,bug-average-0-r2x54,0836.png,Route114,2:24,BEAUTIFLY against a wild COTTONEE
+front-04.png,15,bug-average-0-r2x54,0864.png,MeteorFalls_1F_1R,2:25,BEAUTIFLY against a wild PARASECT
+front-04.png,16,bug-average-0-r2x54,0893.png,MtChimney,2:35,"MASQUERAIN against TABITHA_MT_CHIMNEY, GOLBAT"
+front-04.png,17,bug-average-0-r2x54,0894.png,MtChimney,2:35,"MASQUERAIN against TABITHA_MT_CHIMNEY, MIGHTYENA"
+front-04.png,18,bug-average-0-r2x54,0924.png,MtChimney,2:39,"BUTTERFREE against MAXIE_MT_CHIMNEY, CAMERUPT"
+front-04.png,19,bug-average-0-r2x54,0947.png,JaggedPass,2:45,"SCOLIPEDE against DIANA_1, SWABLU"
+front-04.png,20,bug-average-0-r2x54,0948.png,JaggedPass,2:46,"SCOLIPEDE against DIANA_1, ODDISH"
+front-05.png,1,bug-average-0-r2x54,0960.png,LavaridgeTown_Gym_B1F,2:47,"SCOLIPEDE against JACE, PONYTA"
+front-05.png,2,bug-average-0-r2x54,0962.png,LavaridgeTown_Gym_1F,2:48,"BEAUTIFLY against GERALD, KECLEON"
+front-05.png,3,bug-average-0-r2x54,0974.png,LavaridgeTown_Gym_1F,2:51,"BEAUTIFLY against FLANNERY_1, MAGBY"
+front-05.png,4,bug-average-0-r2x54,0975.png,LavaridgeTown_Gym_1F,2:52,"MASQUERAIN against FLANNERY_1, TORKOAL"
+front-05.png,5,bug-average-0-r2x54,1000.png,Route117,2:55,"BEAUTIFLY against ISAAC_1, WHISMUR"
+front-05.png,6,bug-average-0-r2x54,1007.png,Route117,2:57,"BEAUTIFLY against DYLAN_1, DODUO"
+front-05.png,7,bug-average-0-r2x54,1015.png,Route117,2:58,"BEAUTIFLY against DEREK, DUSTOX"
+front-05.png,8,bug-average-0-r2x54,1016.png,Route117,2:58,"BEAUTIFLY against DEREK, BEAUTIFLY"
+front-05.png,9,bug-average-0-r2x54,1018.png,Route117,2:59,"BEAUTIFLY against BRANDI, RALTS"
+front-05.png,10,bug-average-0-r2x54,1022.png,Route117,3:00,"BEAUTIFLY against LYDIA_1, SKITTY"
+front-05.png,11,bug-average-0-r2x54,1043.png,PetalburgCity_Gym,3:06,"BEAUTIFLY against RANDALL, SWELLOW"
+front-05.png,12,bug-average-0-r2x54,1048.png,PetalburgCity_Gym,3:07,"BEAUTIFLY against ALEXIA, WIGGLYTUFF"
+front-05.png,13,bug-average-0-r2x54,1053.png,PetalburgCity_Gym,3:08,"NINJASK against JODY, ZANGOOSE"
+front-05.png,14,bug-average-0-r2x54,1066.png,PetalburgCity_Gym,3:12,"BEAUTIFLY against NORMAN_1, SLAKING"
+front-05.png,15,bug-average-0-r2x54,1067.png,PetalburgCity_Gym,3:15,"NINJASK against NORMAN_1, VIGOROTH"
+front-05.png,16,bug-average-0-r2x54,1160.png,Route119,3:35,BUTTERFREE against a wild VENONAT
+front-05.png,17,bug-average-0-r2x54,1164.png,Route119,3:37,"BUTTERFREE against CATHERINE_1, GLOOM"
+front-05.png,18,bug-average-0-r2x54,1170.png,Route119,3:37,"BUTTERFREE against JACKSON_1, BRELOOM"
+front-05.png,19,bug-average-0-r2x54,1179.png,Route119,3:40,"BUTTERFREE against HUGH, TROPIUS"
+front-05.png,20,bug-average-0-r2x54,1198.png,Route119_WeatherInstitute_2F,3:44,"BUTTERFREE against SHELLY_WEATHER_INSTITUTE, GRIMER"
+front-06.png,1,bug-average-0-r2x54,1199.png,Route119_WeatherInstitute_2F,3:44,"BUTTERFREE against SHELLY_WEATHER_INSTITUTE, SHARPEDO"
+front-06.png,2,bug-average-0-r2x54,1217.png,Route119,3:47,"BUTTERFREE against DONALD, SILCOON"
+front-06.png,3,bug-average-0-r2x54,1222.png,Route119,3:48,"BUTTERFREE against TAYLOR, CASCOON"
+front-06.png,4,bug-average-0-r2x54,1228.png,Route119,3:49,"BUTTERFREE against MAY_ROUTE_119_TREECKO, FLETCHINDER"
+front-06.png,5,bug-average-0-r2x54,1229.png,Route119,3:50,"MASQUERAIN against MAY_ROUTE_119_TREECKO, JUMPLUFF"
+front-06.png,6,bug-average-0-r2x54,1287.png,FortreeCity_Gym,3:59,"BUTTERFREE against HUMBERTO, SKARMORY"
+front-06.png,7,bug-average-0-r2x54,1290.png,FortreeCity_Gym,4:00,"BEAUTIFLY against JARED, DODRIO"
+front-06.png,8,bug-average-0-r2x54,1300.png,FortreeCity_Gym,4:06,"SCOLIPEDE against FLINT, XATU"
+front-06.png,9,bug-average-0-r2x54,1310.png,FortreeCity_Gym,4:15,"MASQUERAIN against WINONA_1, PELIPPER"
+front-06.png,10,bug-average-0-r2x54,1339.png,Route120,4:20,MASQUERAIN against a wild GLIGAR
+front-06.png,11,bug-average-0-r2x54,1340.png,Route120,4:20,MASQUERAIN against a wild CHARJABUG
+front-06.png,12,bug-average-0-r2x54,1342.png,Route120,4:21,MASQUERAIN against a wild ELEKID
+front-06.png,13,bug-average-0-r2x54,1343.png,Route120,4:22,MASQUERAIN against a wild PONYTA_GALAR
+front-06.png,14,bug-average-0-r2x54,1344.png,Route120,4:22,MASQUERAIN against a wild CRUSTLE
+front-06.png,15,bug-average-0-r2x54,1350.png,Route120,4:26,CHARJABUG against a wild WORMADAM_PLANT
+front-06.png,16,bug-average-0-r2x54,1352.png,Route120,4:31,"BUTTERFREE against COLIN, NATU"
+front-06.png,17,bug-average-0-r2x54,1358.png,Route120,4:33,"BUTTERFREE against ANGELICA, CASTFORM_RAINY"
+front-06.png,18,bug-average-0-r2x54,1362.png,Route120,4:34,"BUTTERFREE against JENNIFER, SABLEYE"
+front-06.png,19,bug-average-0-r2x54,1369.png,Route120,4:37,"BUTTERFREE against CHIP, SANDSLASH"
+front-06.png,20,bug-average-0-r2x54,1398.png,Route121,4:49,"BUTTERFREE against TAMMY, DUSKULL"
+front-07.png,1,bug-average-0-r2x54,1399.png,Route121,4:49,"BUTTERFREE against TAMMY, SHUPPET"
+front-07.png,2,bug-average-0-r2x54,1403.png,Route121,4:51,"BUTTERFREE against JESSICA_1, SEVIPER"
+front-07.png,3,bug-average-0-r2x54,1419.png,Route121,4:55,"BUTTERFREE against MARCEL, SHIFTRY"
+front-07.png,4,bug-average-0-r2x54,1422.png,Route121,4:55,"BUTTERFREE against CRISTIN_1, LOUDRED"
+front-07.png,5,bug-average-0-r2x54,1501.png,MagmaHideout_4F,5:10,"MASQUERAIN against TABITHA_MAGMA_HIDEOUT, CACTURNE"
+front-07.png,6,bug-average-0-r2x54,1502.png,MagmaHideout_4F,5:11,"MASQUERAIN against TABITHA_MAGMA_HIDEOUT, WEEZING"
+front-07.png,7,bug-average-0-r2x54,1522.png,MagmaHideout_4F,5:13,"CRUSTLE against MAXIE_MAGMA_HIDEOUT, CROBAT"
+front-07.png,8,bug-average-0-r2x54,1566.png,Route121,5:18,"CRUSTLE against VANESSA, PIKACHU"
+front-07.png,9,bug-average-0-r2x54,1601.png,AquaHideout_B2F,5:25,"MASQUERAIN against MATT, MUK"
+front-07.png,10,bug-average-0-r2x54,1614.png,Route124,5:27,"MASQUERAIN against DECLAN, GYARADOS"
+front-07.png,11,bug-average-0-r2x54,1636.png,MossdeepCity_Gym,5:32,"MASQUERAIN against PRESTON, GALLADE"
+front-07.png,12,bug-average-0-r2x54,1639.png,MossdeepCity_Gym,5:34,"MASQUERAIN against CLIFFORD, BRONZONG"
+front-07.png,13,bug-average-0-r2x54,1641.png,MossdeepCity_Gym,5:35,"MASQUERAIN against MACEY, SIGILYPH"
+front-07.png,14,bug-average-0-r2x54,1643.png,MossdeepCity_Gym,5:36,"MASQUERAIN against NICHOLAS, SLOWKING"
+front-07.png,15,bug-average-0-r2x54,1647.png,MossdeepCity_Gym,5:37,"MASQUERAIN against VIRGIL, GARDEVOIR"
+front-07.png,16,bug-average-0-r2x54,1651.png,MossdeepCity_Gym,5:40,"MASQUERAIN against HANNAH, ESPEON"
+front-07.png,17,bug-average-0-r2x54,1662.png,MossdeepCity_Gym,5:48,"MASQUERAIN against TATE_AND_LIZA_1, CLAYDOL"
+front-07.png,18,bug-average-0-r2x54,1697.png,MossdeepCity_SpaceCenter_2F,5:59,"BEAUTIFLY against MAXIE_MOSSDEEP, CAMERUPT_MEGA"
+front-07.png,19,bug-average-0-r2x54,1729.png,Route127,6:03,"MASQUERAIN against HENRY, TENTACRUEL"
+front-07.png,20,bug-average-0-r2x54,1739.png,Route127,6:05,"MASQUERAIN against KOJI_1, MACHOKE"
+front-08.png,1,bug-average-0-r2x54,1743.png,Route127,6:06,"MASQUERAIN against DONNY, STARYU"
+front-08.png,2,bug-average-0-r2x54,1748.png,Route128,6:07,"MASQUERAIN against ALEXA, AZUMARILL"
+front-08.png,3,bug-average-0-r2x54,1756.png,Route128,6:10,"MASQUERAIN against CARLEE, SEAKING"
+front-08.png,4,bug-average-0-r2x54,1775.png,SeafloorCavern_Room1,6:12,MASQUERAIN against a wild VENOMOTH
+front-08.png,5,bug-average-0-r2x54,1780.png,SeafloorCavern_Room1,6:14,MASQUERAIN against a wild SNOM
+front-08.png,6,bug-average-0-r2x54,1782.png,SeafloorCavern_Room1,6:15,MASQUERAIN against a wild CARBINK
+front-08.png,7,bug-average-0-r2x54,1805.png,SeafloorCavern_Room3,6:20,"CRUSTLE against SHELLY_SEAFLOOR_CAVERN, WHISCASH"
+front-08.png,8,bug-average-0-r2x54,1810.png,SeafloorCavern_Room8,6:23,MASQUERAIN against a wild VOLCARONA
+front-08.png,9,bug-average-0-r2x54,1811.png,SeafloorCavern_Room2,6:24,MASQUERAIN against a wild SHIELDON
+front-08.png,10,bug-average-0-r2x54,1815.png,SeafloorCavern_Room1,6:28,MASQUERAIN against a wild GOLISOPOD
+front-08.png,11,bug-average-0-r2x54,1816.png,SeafloorCavern_Room1,6:28,MASQUERAIN against a wild PERRSERKER
+front-08.png,12,bug-average-0-r2x54,1817.png,SeafloorCavern_Room1,6:31,MASQUERAIN against a wild CLOBBOPUS
+front-08.png,13,bug-average-0-r2x54,1894.png,Route126,6:38,"MASQUERAIN against NIKKI, SPHEAL"
+front-08.png,14,bug-average-0-r2x54,1901.png,Route126,6:41,"MASQUERAIN against SIENNA, LUVDISC"
+front-08.png,15,bug-average-0-r2x54,1932.png,PetalburgWoods,6:47,MASQUERAIN against a wild VESPIQUEN
+front-08.png,16,bug-average-0-r2x54,1950.png,Route119,6:52,MASQUERAIN against a wild PINSIR
+front-08.png,17,bug-average-0-r2x54,1968.png,MossdeepCity,6:54,CRUSTLE against a wild ARMALDO
+front-08.png,18,bug-average-0-r2x54,2024.png,Route130,7:05,CRUSTLE against a wild SLOWPOKE
+front-08.png,19,bug-average-0-r2x54,2064.png,SkyPillar_5F,7:13,ARMALDO against a wild ORBEETLE
+front-08.png,20,bug-average-0-r2x54,2067.png,SkyPillar_3F,7:15,ARMALDO against a wild KLAWF
+front-09.png,1,bug-average-0-r2x54,2106.png,SootopolisCity_Gym_1F,7:22,"CRUSTLE against JUAN_1, LANTURN"
+front-09.png,2,bug-average-0-r2x54,2107.png,SootopolisCity_Gym_1F,7:23,"BUTTERFREE against JUAN_1, MANTINE"
+front-09.png,3,bug-average-0-r2x54,2108.png,SootopolisCity_Gym_1F,7:25,"MASQUERAIN against JUAN_1, KINGDRA"
+front-09.png,4,bug-average-0-r2x54,2109.png,SootopolisCity_Gym_1F,7:25,"MASQUERAIN against JUAN_1, WALREIN"
+front-09.png,5,bug-average-0-r2x54,2110.png,SootopolisCity_Gym_1F,7:25,"MASQUERAIN against JUAN_1, GOREBYSS"
+front-09.png,6,bug-average-0-r2x54,2138.png,CaveOfOrigin_1F,7:31,"MASQUERAIN against GRUNT_SPOT_11, CRAWDAUNT"
+front-09.png,7,bug-average-0-r2x54,2141.png,CaveOfOrigin_1F,7:32,"ARMALDO against GRUNT_SPOT_12, HUNTAIL"
+front-09.png,8,bug-average-0-r2x54,2158.png,CaveOfOrigin_B1F,7:42,MASQUERAIN against a wild PHEROMOSA
+front-09.png,9,bug-average-0-r2x54,2159.png,Route119,7:43,MASQUERAIN against a wild LOKIX
+front-09.png,10,bug-average-0-r2x54,2203.png,MarineCave_End,8:09,"CRUSTLE against ARCHIE_MARINE_CAVE, SHARPEDO_MEGA"
+front-09.png,11,bug-average-0-r2x54,2219.png,TerraCave_Entrance,8:16,"ARMALDO against GRUNT_SPOT_1, RHYDON"
+front-09.png,12,bug-average-0-r2x54,2220.png,TerraCave_Entrance,8:17,"MASQUERAIN against GRUNT_SPOT_1, HOUNDOOM"
+front-09.png,13,bug-average-0-r2x54,2223.png,TerraCave_Entrance,8:18,"BUTTERFREE against GRUNT_SPOT_2, MAGCARGO"
+front-09.png,14,bug-average-0-r2x54,2224.png,TerraCave_Entrance,8:19,"BUTTERFREE against GRUNT_SPOT_2, MAGMORTAR"
+front-09.png,15,bug-average-0-r2x54,2247.png,TerraCave_End,8:29,MASQUERAIN against a wild SLITHER_WING
+front-09.png,16,bug-average-0-r2x54,2267.png,MauvilleCity_Gym,8:36,"CRUSTLE against WATTSON_5, AMPHAROS"
+front-09.png,17,bug-average-0-r2x54,2268.png,MauvilleCity_Gym,8:36,"BUTTERFREE against WATTSON_5, ELECTIVIRE"
+front-09.png,18,bug-average-0-r2x54,2269.png,MauvilleCity_Gym,8:38,"ARMALDO against WATTSON_5, RAICHU"
+front-09.png,19,bug-average-0-r2x54,2285.png,LavaridgeTown_Gym_1F,8:46,"MASQUERAIN against FLANNERY_5, TURTONATOR"
+front-09.png,20,bug-average-0-r2x54,2286.png,LavaridgeTown_Gym_1F,8:46,"MASQUERAIN against FLANNERY_5, ARCANINE"
+front-10.png,1,bug-average-0-r2x54,2292.png,RustboroCity_Gym,8:49,"SCOLIPEDE against ROXANNE_5, GOLEM"
+front-10.png,2,bug-average-0-r2x54,2293.png,RustboroCity_Gym,8:49,"SCOLIPEDE against ROXANNE_5, AERODACTYL"
+front-10.png,3,bug-average-0-r2x54,2294.png,RustboroCity_Gym,8:50,"CRUSTLE against ROXANNE_5, OMASTAR"
+front-10.png,4,bug-average-0-r2x54,2295.png,RustboroCity_Gym,8:50,"MASQUERAIN against ROXANNE_5, KABUTOPS"
+front-10.png,5,bug-average-0-r2x54,2296.png,RustboroCity_Gym,8:51,"MASQUERAIN against ROXANNE_5, AURORUS"
+front-10.png,6,bug-average-0-r2x54,2297.png,RustboroCity_Gym,8:51,"MASQUERAIN against ROXANNE_5, PROBOPASS"
+front-10.png,7,bug-average-0-r2x54,2303.png,DewfordTown_Gym,8:53,"SCOLIPEDE against BRAWLY_5, SCRAFTY"
+front-10.png,8,bug-average-0-r2x54,2304.png,DewfordTown_Gym,8:53,"BEAUTIFLY against BRAWLY_5, MACHAMP"
+front-10.png,9,bug-average-0-r2x54,2305.png,DewfordTown_Gym,8:54,"BEAUTIFLY against BRAWLY_5, HITMONLEE"
+front-10.png,10,bug-average-0-r2x54,2306.png,DewfordTown_Gym,8:54,"BEAUTIFLY against BRAWLY_5, TOXICROAK"
+front-10.png,11,bug-average-0-r2x54,2307.png,DewfordTown_Gym,8:54,"BEAUTIFLY against BRAWLY_5, HITMONTOP"
+front-10.png,12,bug-average-0-r2x54,2308.png,DewfordTown_Gym,8:54,"BEAUTIFLY against BRAWLY_5, HARIYAMA"
+front-10.png,13,bug-average-0-r2x54,2324.png,VictoryRoad_1F,8:58,"SCOLIPEDE against ALBERT, MAGNETON"
+front-10.png,14,bug-average-0-r2x54,2335.png,VictoryRoad_1F,8:58,"SCOLIPEDE against WALLY_VR_1, BEEDRILL"
+front-10.png,15,bug-average-0-r2x54,2336.png,VictoryRoad_1F,8:59,"SCOLIPEDE against WALLY_VR_1, BEEDRILL_MEGA"
+front-10.png,16,bug-average-0-r2x54,2337.png,VictoryRoad_1F,8:59,"SCOLIPEDE against WALLY_VR_1, LEDIAN"
+front-10.png,17,bug-average-0-r2x54,2338.png,VictoryRoad_1F,9:01,"MASQUERAIN against WALLY_VR_1, RIBOMBEE"
+front-10.png,18,bug-average-0-r2x54,2345.png,VictoryRoad_B1F,9:04,SCOLIPEDE against a wild GRAVELER
+front-10.png,19,bug-average-0-r2x54,2348.png,VictoryRoad_B1F,9:05,"SCOLIPEDE against SAMUEL, KADABRA"
+front-10.png,20,bug-average-0-r2x54,2349.png,VictoryRoad_B1F,9:05,"SCOLIPEDE against SAMUEL, MAWILE"
+front-11.png,1,bug-average-0-r2x54,2353.png,VictoryRoad_B2F,9:06,"SCOLIPEDE against JULIE, NINETALES"
+front-11.png,2,bug-average-0-r2x54,2355.png,VictoryRoad_B2F,9:08,"BUTTERFREE against OWEN, WAILORD"
+front-11.png,3,bug-average-0-r2x54,2359.png,VictoryRoad_B2F,9:09,"ARMALDO against FELIX, MEDICHAM"
+front-11.png,4,bug-average-0-r2x54,2363.png,VictoryRoad_B1F,9:12,"BEAUTIFLY against HALLE, ABSOL"
+front-11.png,5,bug-average-0-r2x54,2365.png,VictoryRoad_B1F,9:13,"BEAUTIFLY against MITCHELL, LUNATONE"
+front-11.png,6,bug-average-0-r2x54,2366.png,VictoryRoad_B1F,9:13,"BEAUTIFLY against MITCHELL, SOLROCK"
+front-11.png,7,bug-average-0-r2x54,2375.png,VictoryRoad_B2F,9:18,"BEAUTIFLY against VITO, ELECTRODE"
+front-11.png,8,bug-average-0-r2x54,2377.png,VictoryRoad_B2F,9:20,SCOLIPEDE against a wild KINGLER
+front-11.png,9,bug-average-0-r2x54,2379.png,VictoryRoad_B1F,9:21,"SCOLIPEDE against MICHELLE, LUDICOLO"
+front-11.png,10,bug-average-0-r2x54,2394.png,EverGrandeCity,9:26,"CRUSTLE against MAY_EVER_GRANDE, SWANNA"
+front-11.png,11,bug-average-0-r2x54,2395.png,EverGrandeCity,9:27,"SCOLIPEDE against MAY_EVER_GRANDE, TALONFLAME"
+front-11.png,12,bug-average-0-r2x54,2396.png,EverGrandeCity,9:27,"ARMALDO against MAY_EVER_GRANDE, NOIVERN"
+front-11.png,13,bug-average-0-r2x54,2397.png,EverGrandeCity,9:29,"BEAUTIFLY against MAY_EVER_GRANDE, CORVIKNIGHT"
+front-11.png,14,bug-average-0-r2x54,2398.png,VictoryRoad_B1F,9:30,BUTTERFREE against a wild BASTIODON
+front-11.png,15,bug-average-0-r2x54,2399.png,VictoryRoad_B1F,9:33,BEAUTIFLY against a wild SHUCKLE
+front-11.png,16,bug-average-0-r2x54,2400.png,VictoryRoad_B1F,9:34,BEAUTIFLY against a wild ARIADOS
+front-11.png,17,bug-average-0-r2x54,2402.png,VictoryRoad_1F,9:36,BEAUTIFLY against a wild FORRETRESS
+front-11.png,18,bug-average-0-r2x54,2425.png,EverGrandeCity_SidneysRoom,9:45,"BEAUTIFLY against SIDNEY, HONCHKROW"
+front-11.png,19,bug-average-0-r2x54,2426.png,EverGrandeCity_SidneysRoom,9:47,"MASQUERAIN against SIDNEY, DRAPION"
+front-11.png,20,bug-average-0-r2x54,2427.png,EverGrandeCity_SidneysRoom,9:47,"ARMALDO against SIDNEY, ABSOL_MEGA"
+front-12.png,1,bug-average-0-r2x54,2442.png,EverGrandeCity_PhoebesRoom,9:48,"BEAUTIFLY against PHOEBE, DUSCLOPS"
+front-12.png,2,bug-average-0-r2x54,2443.png,EverGrandeCity_PhoebesRoom,9:49,"BEAUTIFLY against PHOEBE, DRIFBLIM"
+front-12.png,3,bug-average-0-r2x54,2444.png,EverGrandeCity_PhoebesRoom,9:49,"CRUSTLE against PHOEBE, MISMAGIUS"
+front-12.png,4,bug-average-0-r2x54,2445.png,EverGrandeCity_PhoebesRoom,9:50,"CRUSTLE against PHOEBE, DUSKNOIR"
+front-12.png,5,bug-average-0-r2x54,2446.png,EverGrandeCity_PhoebesRoom,9:51,"MASQUERAIN against PHOEBE, BANETTE"
+front-12.png,6,bug-average-0-r2x54,2447.png,EverGrandeCity_PhoebesRoom,9:52,"MASQUERAIN against PHOEBE, BANETTE_MEGA"
+front-12.png,7,bug-average-0-r2x54,2461.png,EverGrandeCity_GlaciasRoom,9:53,"BEAUTIFLY against GLACIA, ABOMASNOW"
+front-12.png,8,bug-average-0-r2x54,2462.png,EverGrandeCity_GlaciasRoom,9:53,"BEAUTIFLY against GLACIA, MAMOSWINE"
+front-12.png,9,bug-average-0-r2x54,2463.png,EverGrandeCity_GlaciasRoom,9:54,"MASQUERAIN against GLACIA, CLOYSTER"
+front-12.png,10,bug-average-0-r2x54,2464.png,EverGrandeCity_GlaciasRoom,9:54,"MASQUERAIN against GLACIA, LAPRAS"
+front-12.png,11,bug-average-0-r2x54,2465.png,EverGrandeCity_GlaciasRoom,9:55,"MASQUERAIN against GLACIA, GLALIE"
+front-12.png,12,bug-average-0-r2x54,2466.png,EverGrandeCity_GlaciasRoom,9:55,"MASQUERAIN against GLACIA, GLALIE_MEGA"
+front-12.png,13,bug-average-0-r2x54,2480.png,EverGrandeCity_DrakesRoom,9:56,"BEAUTIFLY against DRAKE, DRAMPA"
+front-12.png,14,bug-average-0-r2x54,2481.png,EverGrandeCity_DrakesRoom,9:56,"BEAUTIFLY against DRAKE, DRAGONITE"
+front-12.png,15,bug-average-0-r2x54,2482.png,EverGrandeCity_DrakesRoom,9:57,"CRUSTLE against DRAKE, APPLETUN"
+front-12.png,16,bug-average-0-r2x54,2483.png,EverGrandeCity_DrakesRoom,9:58,"BUTTERFREE against DRAKE, DRUDDIGON"
+front-12.png,17,bug-average-0-r2x54,2484.png,EverGrandeCity_DrakesRoom,9:59,"MASQUERAIN against DRAKE, DRAGONAIR"
+front-12.png,18,bug-average-0-r2x54,2485.png,EverGrandeCity_DrakesRoom,9:59,"MASQUERAIN against DRAKE, SALAMENCE"
+front-12.png,19,bug-average-0-r2x54,2486.png,EverGrandeCity_DrakesRoom,9:59,"MASQUERAIN against DRAKE, SALAMENCE_MEGA"
+front-12.png,20,bug-average-0-r2x54,2524.png,EverGrandeCity_ChampionsRoom,10:41,"BEAUTIFLY against WALLACE, MILOTIC"
+front-13.png,1,bug-average-0-r2x54,2525.png,EverGrandeCity_ChampionsRoom,10:43,"CRUSTLE against WALLACE, GYARADOS_MEGA"
+front-13.png,2,bug-average-1-r2x54,0089.png,Route103,0:09,GRUBBIN against a wild CATERPIE
+front-13.png,3,bug-average-1-r2x54,0514.png,GraniteCave_B1F,1:42,BUTTERFREE against a wild CUBONE
+front-13.png,4,bug-average-1-r2x54,0515.png,GraniteCave_B1F,1:43,BUTTERFREE against a wild KRICKETUNE
+front-13.png,5,bug-average-1-r2x54,0691.png,Route110,2:03,BUTTERFREE against a wild MOTHIM_PLANT
+front-13.png,6,bug-average-1-r2x54,0838.png,Route113,2:31,BUTTERFREE against a wild MASCHIFF
+front-13.png,7,bug-average-1-r2x54,0857.png,Route113,2:36,BUTTERFREE against a wild SWADLOON
+front-13.png,8,bug-average-1-r2x54,0901.png,Route114,2:47,BUTTERFREE against a wild JOLTIK
+front-13.png,9,bug-average-1-r2x54,0929.png,MeteorFalls_1F_1R,2:49,BUTTERFREE against a wild SILICOBRA
+front-13.png,10,bug-average-1-r2x54,0930.png,MeteorFalls_1F_1R,2:51,BUTTERFREE against a wild CUFANT
+front-13.png,11,bug-average-1-r2x54,0933.png,MeteorFalls_1F_1R,2:55,BUTTERFREE against a wild MISDREAVUS
+front-13.png,12,bug-average-1-r2x54,1074.png,Route104,3:27,BUTTERFREE against a wild NIDORAN_F
+front-13.png,13,bug-average-1-r2x54,1095.png,Route111,3:40,BUTTERFREE against a wild CACNEA
+front-13.png,14,bug-average-1-r2x54,1096.png,Route111,3:40,BUTTERFREE against a wild YANMA
+front-13.png,15,bug-average-1-r2x54,1097.png,Route111,3:41,BUTTERFREE against a wild GOLETT
+front-13.png,16,bug-average-1-r2x54,1098.png,Route111,3:42,BUTTERFREE against a wild IMPIDIMP
+front-13.png,17,bug-average-1-r2x54,1374.png,Route121,4:49,MASQUERAIN against a wild SCOLIPEDE
+front-13.png,18,bug-average-1-r2x54,1382.png,Route121,4:50,MASQUERAIN against a wild CHARCADET
+front-13.png,19,bug-average-1-r2x54,1388.png,MtPyre_Exterior,4:52,MASQUERAIN against a wild DURANT
+front-13.png,20,bug-average-1-r2x54,1465.png,MagmaHideout_2F_1R,5:25,BUTTERFREE against a wild DONPHAN
+front-14.png,1,bug-average-1-r2x54,1466.png,MagmaHideout_2F_1R,5:26,BUTTERFREE against a wild SHELMET
+front-14.png,2,bug-average-1-r2x54,1467.png,MagmaHideout_2F_1R,5:27,BUTTERFREE against a wild SIZZLIPEDE
+front-14.png,3,bug-average-1-r2x54,2102.png,SootopolisCity_Gym_1F,8:14,"BUTTERFREE against JUAN_5, POLITOED"
+front-14.png,4,bug-average-1-r2x54,2124.png,Route115,8:23,"MASQUERAIN against MARLENE, SPOINK"
+front-14.png,5,bug-average-1-r2x54,2155.png,Route133,8:38,"MASQUERAIN against FRANKLIN, SEALEO"
+front-14.png,6,bug-average-1-r2x54,2342.png,VictoryRoad_1F,9:48,BUTTERFREE against a wild VAROOM
+front-14.png,7,bug-average-1-r2x54,2346.png,VictoryRoad_B1F,9:50,BUTTERFREE against a wild SPIDOPS
+front-14.png,8,bug-average-1-r2x54,2350.png,VictoryRoad_B1F,9:51,BUTTERFREE against a wild GOLEM_ALOLA
+front-14.png,9,bug-average-1-r2x54,2384.png,VictoryRoad_B1F,10:17,CHARJABUG against a wild GOOMY
+front-14.png,10,bug-average-1-r2x54,2388.png,VictoryRoad_B1F,10:18,CHARJABUG against a wild LAIRON
+front-14.png,11,bug-average-2-r2x54,0305.png,PetalburgWoods,1:18,LARVESTA against a wild SLAKOTH
+front-14.png,12,bug-average-2-r2x54,0306.png,PetalburgWoods,1:19,LARVESTA against a wild PURRLOIN
+front-14.png,13,bug-average-2-r2x54,0308.png,PetalburgWoods,1:24,LARVESTA against a wild SNUBBULL
+front-14.png,14,bug-average-2-r2x54,0346.png,RusturfTunnel,1:37,SURSKIT against a wild NICKIT
+front-14.png,15,bug-average-2-r2x54,0516.png,GraniteCave_B1F,1:55,DUSTOX against a wild LEDYBA
+front-14.png,16,bug-average-2-r2x54,0803.png,FieryPath,2:38,MASQUERAIN against a wild PARAS
+front-14.png,17,bug-average-2-r2x54,0811.png,Route112,2:41,MASQUERAIN against a wild ARAQUANID
+front-14.png,18,bug-average-2-r2x54,1042.png,PetalburgCity_Gym,3:39,"BUTTERFREE against MARY, DELCATTY"
+front-14.png,19,bug-average-2-r2x54,1048.png,PetalburgCity_Gym,3:41,"MASQUERAIN against GEORGE, MILTANK"
+front-14.png,20,bug-average-2-r2x54,1174.png,Route119,4:25,"MASQUERAIN against CHRIS, FEEBAS"
+front-15.png,1,bug-average-2-r2x54,1175.png,Route119,4:26,DUSTOX against a wild SCYTHER
+front-15.png,2,bug-average-2-r2x54,1927.png,CaveOfOrigin_1F,7:31,BUTTERFREE against a wild VIVILLON_ICY_SNOW
+front-15.png,3,bug-average-2-r2x54,1929.png,CaveOfOrigin_1F,7:32,BUTTERFREE against a wild CORSOLA_GALAR
+front-15.png,4,bug-average-2-r2x54,1972.png,SkyPillar_5F,7:43,BUTTERFREE against a wild GOURGEIST_AVERAGE
+front-15.png,5,bug-average-2-r2x54,2060.png,Route110,8:03,BUTTERFREE against a wild KRABBY
+front-15.png,6,bug-average-2-r2x54,2278.png,VictoryRoad_1F,9:48,MASQUERAIN against a wild CENTISKORCH
+front-15.png,7,bug-average-2-r2x54,2320.png,VictoryRoad_B1F,10:12,DUSTOX against a wild SANDYGAST
+back-01.png,1,bug-average-0-r2x54,0252.png,RustboroCity_Gym,0:31,"SILCOON against JOSH, GEODUDE"
+back-01.png,2,bug-average-0-r2x54,0253.png,RustboroCity_Gym,0:32,"BUTTERFREE against JOSH, GEODUDE"
+back-01.png,3,bug-average-0-r2x54,0254.png,RustboroCity_Gym,0:32,"BEAUTIFLY against JOSH, GEODUDE"
+back-01.png,4,bug-average-0-r2x54,0267.png,Route104,0:37,SURSKIT against a wild SHROOMISH
+back-01.png,5,bug-average-0-r2x54,0632.png,Route110,1:40,"NINCADA against ISABEL_1, MINUN"
+back-01.png,6,bug-average-0-r2x54,0645.png,Route110,1:43,"WHIRLIPEDE against MAY_ROUTE_110_TREECKO, CORVISQUIRE"
+back-01.png,7,bug-average-0-r2x54,0711.png,MauvilleCity_Gym,1:55,"NINJASK against SHAWN, VOLTORB"
+back-01.png,8,bug-average-0-r2x54,0756.png,Route111,2:04,"MASQUERAIN against HAYDEN, NUMEL"
+back-01.png,9,bug-average-0-r2x54,0940.png,JaggedPass,2:43,"SCOLIPEDE against ERIC, GEODUDE"
+back-01.png,10,bug-average-0-r2x54,1349.png,Route120,4:25,CHARJABUG against a wild DWEBBLE
+back-01.png,11,bug-average-0-r2x54,1377.png,FortreeCity_Gym,4:42,"CRUSTLE against WINONA_1, DODRIO"
+back-01.png,12,bug-average-0-r2x54,2027.png,Route130,7:06,ARMALDO against a wild TENTACOOL
+back-01.png,13,bug-average-1-r2x54,0001.png,Route101,0:00,GRUBBIN against a wild ZIGZAGOON
+back-01.png,14,bug-average-1-r2x54,1955.png,MossdeepCity,7:32,PINSIR against a wild ARMALDO
+back-01.png,15,bug-average-2-r2x54,0001.png,Route101,0:00,LARVESTA against a wild ZIGZAGOON
+back-01.png,16,bug-average-2-r2x54,0174.png,Route104,0:18,METAPOD against a wild EKANS
+back-01.png,17,bug-average-2-r2x54,0486.png,DewfordTown_Gym,1:49,"DUSTOX against CRISTIAN, MAKUHITA"
+back-01.png,18,bug-average-2-r2x54,1715.png,SeafloorCavern_Room1,6:51,VOLCARONA against a wild VENOMOTH
+evolve-01.png,1,bug-average-0-r2x54,0180.png,Route104,0:18,Congratulations! Your Wurmple evolved into Silcoon!
+evolve-01.png,2,bug-average-0-r2x54,0234.png,Route104,0:26,Congratulations! Your Silcoon evolved into Beautifly!
+evolve-01.png,3,bug-average-0-r2x54,0236.png,Route104,0:28,Congratulations! Your Metapod evolved into Butterfree!
+evolve-01.png,4,bug-average-0-r2x54,0633.png,Route110,1:41,Congratulations! Your Venipede evolved into Whirlipede!
+evolve-01.png,5,bug-average-0-r2x54,0647.png,Route110,1:44,Congratulations! Your Nincada evolved into Ninjask!
+evolve-01.png,6,bug-average-0-r2x54,0661.png,Route110,1:46,Congratulations! Your Surskit evolved into Masquerain!
+evolve-01.png,7,bug-average-0-r2x54,0935.png,Route111,2:41,Congratulations! Your Whirlipede evolved into Scolipede!
+evolve-01.png,8,bug-average-1-r2x54,0123.png,Route102,0:15,Congratulations! Your Caterpie evolved into Metapod!
+evolve-01.png,9,bug-average-1-r2x54,0507.png,Route106,1:40,Congratulations! Your Grubbin evolved into Charjabug!
+evolve-01.png,10,bug-average-2-r2x54,0299.png,PetalburgWoods,1:08,Congratulations! Your Cascoon evolved into Dustox!
+evolve-01.png,11,bug-average-2-r2x54,1491.png,Route121,5:52,Congratulations! Your Larvesta evolved into Volcarona!
+dex-01.png,1,bug-average-0-r2x54,0116.png,Route102,0:15,"The Pokédex page of a new catch, SEEDOT"
+dex-01.png,2,bug-average-0-r2x54,0117.png,Route102,0:15,"The Pokédex page of a new catch, WURMPLE"
+dex-01.png,3,bug-average-0-r2x54,0215.png,PetalburgWoods,0:24,"The Pokédex page of a new catch, METAPOD"
+dex-01.png,4,bug-average-0-r2x54,0263.png,Route104,0:34,"The Pokédex page of a new catch, SURSKIT"
+dex-01.png,5,bug-average-0-r2x54,0426.png,Route116,1:13,"The Pokédex page of a new catch, NINCADA"
+dex-01.png,6,bug-average-0-r2x54,0546.png,Route110,1:35,"The Pokédex page of a new catch, BURMY_PLANT"
+dex-01.png,7,bug-average-0-r2x54,1254.png,Route120,3:54,"The Pokédex page of a new catch, DWEBBLE"
+dex-01.png,8,bug-average-0-r2x54,1341.png,Route120,4:21,"The Pokédex page of a new catch, CHARJABUG"
+dex-01.png,9,bug-average-0-r2x54,1345.png,Route120,4:23,"The Pokédex page of a new catch, CRUSTLE"
+dex-01.png,10,bug-average-0-r2x54,1777.png,SeafloorCavern_Room1,6:13,"The Pokédex page of a new catch, VENOMOTH"
+dex-01.png,11,bug-average-0-r2x54,1781.png,SeafloorCavern_Room1,6:14,"The Pokédex page of a new catch, SNOM"
+dex-01.png,12,bug-average-0-r2x54,1818.png,SeafloorCavern_Room1,6:33,"The Pokédex page of a new catch, GOLISOPOD"
+dex-01.png,13,bug-average-0-r2x54,1933.png,PetalburgWoods,6:48,"The Pokédex page of a new catch, VESPIQUEN"
+dex-01.png,14,bug-average-0-r2x54,1969.png,MossdeepCity,6:58,"The Pokédex page of a new catch, ARMALDO"
+dex-01.png,15,bug-average-0-r2x54,2065.png,SkyPillar_5F,7:14,"The Pokédex page of a new catch, ORBEETLE"
+dex-01.png,16,bug-average-0-r2x54,2248.png,TerraCave_End,8:29,"The Pokédex page of a new catch, SLITHER_WING"
+dex-01.png,17,bug-average-0-r2x54,2401.png,VictoryRoad_B1F,9:34,"The Pokédex page of a new catch, ARIADOS"
+dex-01.png,18,bug-average-1-r2x54,0090.png,Route103,0:10,"The Pokédex page of a new catch, CATERPIE"
+dex-01.png,19,bug-average-1-r2x54,0224.png,PetalburgWoods,0:45,"The Pokédex page of a new catch, TAILLOW"
+dex-01.png,20,bug-average-1-r2x54,0446.png,PetalburgWoods,1:30,"The Pokédex page of a new catch, CASCOON"
+dex-02.png,1,bug-average-1-r2x54,0517.png,GraniteCave_B1F,1:44,"The Pokédex page of a new catch, KRICKETUNE"
+dex-02.png,2,bug-average-1-r2x54,0520.png,GraniteCave_B2F,1:44,"The Pokédex page of a new catch, NYMBLE"
+dex-02.png,3,bug-average-1-r2x54,1167.png,Route118,3:55,"The Pokédex page of a new catch, ILLUMISE"
+dex-02.png,4,bug-average-1-r2x54,1390.png,MtPyre_Exterior,4:52,"The Pokédex page of a new catch, DURANT"
+dex-02.png,5,bug-average-1-r2x54,1481.png,MagmaHideout_2F_1R,5:37,"The Pokédex page of a new catch, SHELMET"
+dex-02.png,6,bug-average-1-r2x54,1932.png,Route119,7:27,"The Pokédex page of a new catch, PINSIR"
+dex-02.png,7,bug-average-1-r2x54,2116.png,Route119,8:21,"The Pokédex page of a new catch, LOKIX"
+dex-02.png,8,bug-average-1-r2x54,2347.png,VictoryRoad_B1F,9:50,"The Pokédex page of a new catch, SPIDOPS"
+dex-02.png,9,bug-average-1-r2x54,2357.png,VictoryRoad_B1F,9:54,"The Pokédex page of a new catch, SHUCKLE"
+dex-02.png,10,bug-average-2-r2x54,0518.png,GraniteCave_B1F,1:55,"The Pokédex page of a new catch, LEDYBA"
+dex-02.png,11,bug-average-2-r2x54,0805.png,FieryPath,2:38,"The Pokédex page of a new catch, PARAS"
+dex-02.png,12,bug-average-2-r2x54,0904.png,MeteorFalls_1F_1R,3:06,"The Pokédex page of a new catch, PARASECT"
+dex-02.png,13,bug-average-2-r2x54,1928.png,CaveOfOrigin_1F,7:31,"The Pokédex page of a new catch, VIVILLON_ICY_SNOW"
+dex-02.png,14,bug-average-2-r2x54,2057.png,Route119,8:01,"The Pokédex page of a new catch, LEDIAN"
+dex-02.png,15,bug-average-2-r2x54,2319.png,VictoryRoad_B1F,10:11,"The Pokédex page of a new catch, LAIRON"
+boss-01.png,1,bug-average-0-r2x54,0282.png,RustboroCity_Gym,0:50,"BEAUTIFLY against ROXANNE_1, GEODUDE"
+boss-01.png,2,bug-average-0-r2x54,0923.png,MtChimney,2:37,"WHIRLIPEDE against MAXIE_MT_CHIMNEY, MIGHTYENA"
+boss-01.png,3,bug-average-0-r2x54,1065.png,PetalburgCity_Gym,3:11,"BUTTERFREE against NORMAN_1, SPINDA"
+boss-01.png,4,bug-average-0-r2x54,1309.png,FortreeCity_Gym,4:13,"BUTTERFREE against WINONA_1, DODRIO"
+boss-01.png,5,bug-average-0-r2x54,1521.png,MagmaHideout_4F,5:12,"CRUSTLE against MAXIE_MAGMA_HIDEOUT, MIGHTYENA"
+boss-01.png,6,bug-average-0-r2x54,1696.png,MossdeepCity_SpaceCenter_2F,5:57,"BEAUTIFLY against MAXIE_MOSSDEEP, MIGHTYENA"
+boss-01.png,7,bug-average-0-r2x54,1832.png,SeafloorCavern_Room9,6:34,"MASQUERAIN against ARCHIE, MIGHTYENA"
+boss-01.png,8,bug-average-0-r2x54,2202.png,MarineCave_End,8:07,"ARMALDO against ARCHIE_MARINE_CAVE, MIGHTYENA"
+boss-01.png,9,bug-average-0-r2x54,2240.png,TerraCave_End,8:25,"MASQUERAIN against MAXIE_TERRA_CAVE, MIGHTYENA"
+boss-01.png,10,bug-average-0-r2x54,2266.png,MauvilleCity_Gym,8:35,"MASQUERAIN against WATTSON_5, LANTURN"
+boss-01.png,11,bug-average-0-r2x54,2284.png,LavaridgeTown_Gym_1F,8:46,"SCOLIPEDE against FLANNERY_5, CAMERUPT"
+boss-01.png,12,bug-average-0-r2x54,2393.png,EverGrandeCity,9:25,"BUTTERFREE against MAY_EVER_GRANDE, SWELLOW"
+boss-01.png,13,bug-average-0-r2x54,2523.png,EverGrandeCity_ChampionsRoom,10:40,"BEAUTIFLY against WALLACE, WAILORD"
+boss-01.png,14,bug-average-1-r2x54,0034.png,Route103,0:05,"GRUBBIN against MAY_ROUTE_103_TORCHIC, ROOKIDEE"
+boss-01.png,15,bug-average-1-r2x54,0403.png,RustboroCity,1:13,"GRUBBIN against MAY_RUSTBORO_TORCHIC, HOPPIP"
+boss-01.png,16,bug-average-1-r2x54,0669.png,Route110,1:59,"BUTTERFREE against MAY_ROUTE_110_TORCHIC, DUCKLETT"
+boss-01.png,17,bug-average-1-r2x54,1233.png,Route119,4:09,"MASQUERAIN against MAY_ROUTE_119_TORCHIC, FLETCHINDER"
+boss-01.png,18,bug-average-1-r2x54,2101.png,SootopolisCity_Gym_1F,8:12,"MASQUERAIN against JUAN_5, LANTURN"
+boss-01.png,19,bug-average-2-r2x54,0036.png,Route103,0:06,"LARVESTA against MAY_ROUTE_103_MUDKIP, ROOKIDEE"
+boss-01.png,20,bug-average-2-r2x54,0429.png,RustboroCity,1:41,"SURSKIT against MAY_RUSTBORO_MUDKIP, HOPPIP"
+boss-02.png,1,bug-average-2-r2x54,0661.png,Route110,2:08,"DUSTOX against MAY_ROUTE_110_MUDKIP, DUCKLETT"
+boss-02.png,2,bug-average-2-r2x54,1211.png,Route119,4:37,"LARVESTA against MAY_ROUTE_119_MUDKIP, FLETCHINDER"
+levelup-01.png,1,bug-average-0-r2x54,0026.png,Route101,0:05,The level-up box
