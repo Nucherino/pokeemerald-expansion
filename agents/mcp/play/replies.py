@@ -72,6 +72,9 @@ def report(g: Game, why: str, said: list[str]) -> str:
     elif why == "free":
         me = g.player()
         lines.append(f"You can move. {g.map_folder()} ({me['x']}, {me['y']}).")
+    elif g.screen() == "CB2_NamingScreen":  # "a menu or choice is open": a run of A's was typed looking for a way out
+        lines.append("The naming screen is up (a Pokémon's nickname): A types the letter under the cursor. `keys` \"B*12 START A\" "
+                     "leaves it with the old name.")
     elif why.startswith("menu"):
         if "YesNo" in why:
             lines.append("A Yes/No box is open. answer(choice=1) says Yes, answer(choice=2) No.")

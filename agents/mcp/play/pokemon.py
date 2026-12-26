@@ -19,7 +19,10 @@ RISKY = {"EXPLOSION", "SELF_DESTRUCT", "MISTY_EXPLOSION", "MEMENTO", "FINAL_GAMB
 # Never to weaken a Pokémon you want: these send it or yours away, go on by themselves, or hurt it again every turn.
 NOT_TO_WEAKEN = {"DRAGON_TAIL", "CIRCLE_THROW", "U_TURN", "VOLT_SWITCH", "FLIP_TURN", "OUTRAGE", "THRASH", "PETAL_DANCE", "RAGING_FURY",
                  "ROLLOUT", "ICE_BALL", "UPROAR", "WRAP", "BIND", "CLAMP", "FIRE_SPIN", "WHIRLPOOL", "SAND_TOMB", "INFESTATION",
-                 "MAGMA_STORM", "SNAP_TRAP", "THUNDER_CAGE", "SALT_CURE"}
+                 "MAGMA_STORM", "SNAP_TRAP", "THUNDER_CAGE", "SALT_CURE",
+                 # the fight can double their strength, which `damage` can't see: they passed for safe and knocked it out (TLS-062)
+                 "PAYBACK", "REVENGE", "AVALANCHE", "ASSURANCE", "VENOSHOCK", "HEX", "BRINE", "FACADE", "ACROBATICS", "STOMPING_TANTRUM",
+                 "TEMPER_FLARE", "LASH_OUT", "BOLT_BEAK", "FISHIOUS_REND", "WEATHER_BALL", "TERRAIN_PULSE", "RAGE_FIST", "LAST_RESPECTS"}
 
 
 class ReadsPokemon:
