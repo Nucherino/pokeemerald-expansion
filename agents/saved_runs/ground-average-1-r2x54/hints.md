@@ -1,1 +1,2 @@
 - [0:55, 1 badges, RustboroCity_PokemonCenter_1F] After Devon's Pokenav, how do I get to Mauville or Verdanturf from Rustboro? The road says it needs a field move I don't have.
+- [7:57, 7 badges, SeafloorCavern_Entrance] Seafloor Cavern on Route 128: go keeps looping near the SeafloorCavern_Entrance; not sure where the cavern entrance is or how to Dive down there.
