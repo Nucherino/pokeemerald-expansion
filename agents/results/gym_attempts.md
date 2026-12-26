@@ -12,7 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 3 | 1.0 | 6.0 | 60.0 |
 | FLANNERY | 3 | 2 | 1.3 | 2.3 | 6.7 |
 | NORMAN | 3 | 2 | 1.0 | 3.0 | 0.5 |
-| WINONA | 1 | 0 | - | - | - |
+| WINONA | 3 | 1 | 1.5 | -1.5 | 25.5 |
 
 ## grass-average-0-r3x54
 
@@ -34,6 +34,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+3 above; before: 0 wild, 3 trainers, 4 min)
   - GLOOM:35 MEGANIUM:35 ROSELIA:34 BRELOOM:33 GOGOAT:32 GLOOM:37
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-2 above; before: 6 wild, 25 trainers, 71 min)
+  - GOGOAT:37 MEGANIUM:42 BRELOOM:37 GLOOM:40 ROSELIA:39 GLOOM:41
+  - against SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
 
 ## grass-average-1-r3x54
 
@@ -54,6 +57,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 - **WINONA, try 1: lost** (-1 above; before: 3 wild, 48 trainers, 88 min)
   - GLOOM:43 ROSELIA:41 LUDICOLO:41 SCEPTILE:40 TSAREENA:42 JUMPLUFF:41
+  - against SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **WINONA, try 2: lost** (+0 above; before: 0 wild, 0 trainers, 3 min)
+  - GLOOM:44 ROSELIA:41 LUDICOLO:41 SCEPTILE:41 TSAREENA:42 JUMPLUFF:41
+  - against SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **WINONA, try 3: lost** (+0 above; before: 0 wild, 0 trainers, 2 min)
+  - GLOOM:44 ROSELIA:41 LUDICOLO:41 SCEPTILE:41 TSAREENA:42 JUMPLUFF:41
+  - against SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **WINONA, try 4: lost** (+0 above; before: 0 wild, 0 trainers, 4 min)
+  - SCEPTILE:41 ROSELIA:41 LUDICOLO:41 GLOOM:44 TSAREENA:43 JUMPLUFF:41
   - against SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
 
 ## grass-average-2-r3x54
@@ -76,3 +88,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 2: lost** (+3 above; before: 0 wild, 0 trainers, 4 min)
   - RILLABOOM:37 SERVINE:34 GLOOM:35 GLOOM:36 SKIDDO:32 GLOOM:35
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: lost** (-1 above; before: 45 wild, 24 trainers, 101 min)
+  - GLOOM:43 SERPERIOR:41 GLOOM:42 RILLABOOM:43 GLOOM:41 GOGOAT:40
+  - against SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **WINONA, try 2: won** (-1 above; before: 0 wild, 0 trainers, 1 min)
+  - GLOOM:43 SERPERIOR:41 GLOOM:43 RILLABOOM:43 GLOOM:41 GOGOAT:40
+  - against SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44

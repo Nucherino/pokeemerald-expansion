@@ -50,3 +50,15 @@
 - [4:08, 4 badges, PetalburgCity] (auto) Won against NORMAN_1.
 - [4:08, 4 badges, PetalburgCity] (auto) Badge 5 won. Party: GLOOM:35 MEGANIUM:36 ROSELIA:35 BRELOOM:33 GOGOAT:33 GLOOM:37.
 - [4:10, 5 badges, PetalburgCity_WallysHouse] [4:25, 5 badges (Balance, Norman won by auto), Petalburg] Got HM03 Surf, TM34 Facade, Vs Seeker. Next: Dewford? Check state Next. Team L32-37 grass; Gloom/Breloom fainted in gym, healed at Petalburg Center.
+- [4:10, 5 badges, PetalburgCity_PokemonCenter_1F] [run takeover, 4:10, 5 badges, PetalburgCity_PokemonCenter_1F] Team L32-37 grass, healthy. Next story: Team Aqua at Weather Institute on Route 119. Heading there.
+- [4:50, 5 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_TREECKO: NINJASK:26 LEDIAN:26 BEEDRILL:26 WHIRLIPEDE:28. Party: GLOOM:39 MEGANIUM:39 BRELOOM:35 GLOOM:37 GOGOAT:35 ROSELIA:37.
+- [4:51, 5 badges, MauvilleCity_PokemonCenter_1F] [4:52, 5 badges, MauvilleCity_PokemonCenter_1F] Lost to rival MAY_ROUTE_119_TREECKO (Ninjask L26, Ledian, Beedrill, Whirlipede L28) on auto: bug/flying hits our grass team 2x. Overheat/Rock Tomb TMs NOT compatible with Meganium/Gogoat. Next: Steven on Route 120 (Fortree gym blocker). Play rival turn by turn with Seed Bomb/Take Down/Moonblast.
+- [4:56, 5 badges, Route119] [5:00, 5 badges, Route119] Beat rival May (Beedrill, Whirlipede, Ledian) turn-by-turn: Moonblast on Ledian (fairy beats fighting), Tackle for Whirlipede; got HM02 Fly. Poison Jab / X-Scissor from Beedrill one-shot grass mons after Swords Dance. Next: heal, Steven on Route 120.
+- [4:59, 5 badges, Route120] (auto) Caught: VOLTORB_HISUI:34. Party: GLOOM:40 MEGANIUM:40 BRELOOM:36 GLOOM:38 GOGOAT:36 ROSELIA:37.
+- [5:20, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GOGOAT:37 MEGANIUM:42 BRELOOM:37 GLOOM:40 ROSELIA:39 GLOOM:41. Theirs: SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44.
+- [5:25, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:25, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GOGOAT:37 MEGANIUM:43 BRELOOM:38 GLOOM:40 ROSELIA:40 GLOOM:41.
+- [5:26, 6 badges, FortreeCity_Gym] [5:20 takeover, 6 badges, FortreeCity_Gym] Won Winona (Feather Badge) on auto after Steven's Devon Scope (Route 120). Got TM92 Brave Bird. Team: Gloom L41, Meganium L42, Gogoat L37, Breloom L37, Roselia L39, Gloom L40. Flying/Steel/Ice/Fire hit us hard. Next: Mt Pyre / Victory Road / Rustboro? check state.
+- [6:00, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:11, 6 badges, LilycoveCity_PokemonCenter_1F] (auto) Lost to TABITHA_MAGMA_HIDEOUT: GOLBAT:37 WEEZING:37 MIGHTYENA:37 CACTURNE:37 CAMERUPT:38. Party: BRELOOM:41 MEGANIUM:46 GLOOM:45 GLOOM:43 ROSELIA:43 GOGOAT:41.
+- [6:20, 6 badges, MagmaHideout_4F] [6:20, 6 badges, MagmaHideout_4F] Beat Tabitha (Weezing, Camerupt, Cacturne, Mightyena). Breloom and Gloom L44 fainted (no revives left). Revived Meganium with REVIVE, healed Meganium/Gogoat/Gloom3 with items. Going for MAXIE turn-by-turn with Meganium, Gloom3, Roselia, Gogoat.
