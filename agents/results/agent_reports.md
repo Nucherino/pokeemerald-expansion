@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 00:39
+# Agent reports, Dec 26 00:40
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -63,7 +63,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:59 MauvilleCity_Gym**: Start menu (POKéDEX, POKéMON, BAG, POKéNAV, Aaa, SAVE, OPTION): the Trainer Card is labelled only by the player's name "Aaa", so a new player can't tell it is the card, and the list has no icons. Change: label it "TRAINER" (or "CARD") and add small icons beside each entry, in the game's white-card style with the type colour.
 - **2:59 LavaridgeTown_Gym_1F**: START menu: the menu is clear, but the top-left QUESTS hint only appears as a faint SELECT label and the item names (POKéDEX, POKéMON, POKéNAV) are in a small font that is hard to scan. A modern option would show the Quest log as a visible menu entry with the current step, and a short icon next to each entry, in the game's white card style with the type colour as the highlight.
 
-## Lost, and asked for help (14)
+## Lost, and asked for help (15)
 
 ### flying-average-0-all54 (7 badges, playing)
 - **0:05 Route103**: Next says meet PROF. BIRCH's child on Route 103 north of Oldale, but I walked Route 103 and found only a boy saying his Pokemon is tired; no rival appears.
@@ -77,6 +77,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:10 SlateportCity_SternsShipyard_2F**: Next says CAPT. STERN needs me at the HARBOR in Slateport City, but I can't find him in the shipyard (1F/2F) or on the town map. Where is Captain Stern?
 - **8:06 SootopolisCity**: Sootopolis Gym door says 'The door is closed' and the quest log says to Dive on Route 128 to reach the Seafloor Cavern; not sure what unlocks the gym.
 - **8:32 SootopolisCity**: In Sootopolis City, ARCHIE stands on the only tile in front of the Gym door and repeats the same Kyogre line every time I talk to him; the quest line says to find WALLACE in the CAVE OF ORIGIN. How do I get past Archie to the Gym?
+- **9:18 SkyPillar_Entrance**: Victory Road requires facing 3 legendary Pokemon and beating 4 gym leaders again. Where are the legendaries (Lugia, and others) and where do I find them?
 
 ### flying-average-2-all54 (8 badges, playing)
 - **1:10 Route104_MrBrineysHouse**: After getting Devon Parts and the Letter from Team Aqua's grunt, where do I find Mr. Briney to get a boat to Dewford? Route104_MrBrineysHouse has no Briney inside.

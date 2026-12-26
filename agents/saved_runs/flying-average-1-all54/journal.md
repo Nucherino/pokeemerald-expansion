@@ -59,3 +59,8 @@
 - [8:39, 7 badges, Route111] [8:40, 7 badges, Route111] Taking over. Party Emolga L56, Crobat L54, Hawlucha L53, Gligar L56, Noctowl L54, Fearow L54. Sky Pillar trials: 0 of 3. Next: Skarmory trial at Mt Chimney (guardian), then the other two trials.
 - [8:41, 7 badges, MtChimney] [8:50, 7 badges] Sky Pillar trial 1 of 3 PASSED (Skarmory, now in PC). Got Sky Plate, Master Ball. Next trial: Pidgeot guardian on Route 119 (guarding something old). Then trial 3.
 - [8:56, 7 badges, PacifidlogTown] [8:50] Sky Pillar trials ALL 3 PASSED (Skarmory, Pidgeot, Togekiss; they went to PC). Got Mega Ring, Poke Flute, Master Balls x3, Pidgeotite, Sky Plate. Next: go to Sky Pillar (Lugia).
+- [8:59, 7 badges, SkyPillar_Top] [8:59, 7 badges, SkyPillar_Top] Took over. All 3 Sky Pillar trials passed. Party: Emolga L58, Crobat L55, Hawlucha L55, Gligar L57, Noctowl L55, Fearow L55. Next: Sootopolis, hear Maxie and Archie, then Lugia at Sky Pillar.
+- [9:12, 7 badges, SootopolisCity_PokemonCenter_1F] [9:12, 7 badges, Sootopolis] Maxie & Archie talked to (story scene done, Wallace gave HM07 Waterfall). Next: Juan's Gym in Sootopolis (8th badge). Emolga L59, Crobat L56, Hawlucha L55, Gligar L57, Noctowl L55, Fearow L55.
+- [9:12, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: EMOLGA:59 CROBAT:56 HAWLUCHA:55 GLIGAR:57 NOCTOWL:55 FEAROW:55. Theirs: CRAWDAUNT:53 LUDICOLO:53 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54.
+- [9:15, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:15, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: EMOLGA:59 CROBAT:56 HAWLUCHA:55 GLIGAR:58 NOCTOWL:55 FEAROW:56.
