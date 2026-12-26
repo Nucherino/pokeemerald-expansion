@@ -69,18 +69,18 @@ Per type: each species with the number of trainer battles it stood in the party 
 
 | species | trainer battles | final teams |
 |---|---|---|
-| DEDENNE | 695 | 3 |
-| MANECTRIC | 609 | 2 |
+| DEDENNE | 702 | 3 |
+| MANECTRIC | 616 | 2 |
 | BOLTUND | 450 | 2 |
 | JOLTIK | 342 | 0 |
-| GALVANTULA | 333 | 2 |
+| GALVANTULA | 340 | 2 |
 | AMPHAROS | 286 | 1 |
-| PIKACHU | 262 | 1 |
+| PIKACHU | 269 | 1 |
 | TADBULB | 244 | 1 |
+| ZEBSTRIKA | 204 | 1 |
 | EMOLGA | 203 | 0 |
 | LUXRAY | 202 | 1 |
 | ROTOM | 200 | 1 |
-| ZEBSTRIKA | 197 | 1 |
 | ELECTRIKE | 178 | 0 |
 | FLAAFFY | 62 | 0 |
 | LUXIO | 51 | 0 |
@@ -343,21 +343,21 @@ Per type: each species with the number of trainer battles it stood in the party 
 | species | trainer battles | final teams |
 |---|---|---|
 | PAWNIARD | 490 | 0 |
-| KLINKLANG | 383 | 3 |
+| KINGAMBIT | 428 | 3 |
+| KLINKLANG | 410 | 3 |
 | PERRSERKER | 379 | 1 |
-| KINGAMBIT | 374 | 3 |
-| BRONZONG | 247 | 1 |
+| BRONZONG | 274 | 1 |
 | KLANG | 189 | 0 |
+| TINKATON | 189 | 1 |
 | KLEFKI | 188 | 1 |
 | KLINK | 175 | 0 |
 | DOUBLADE | 175 | 1 |
-| TINKATON | 162 | 1 |
 | BRONZOR | 147 | 0 |
 | BISHARP | 131 | 0 |
 | MAGNETON | 124 | 0 |
+| METAGROSS | 109 | 2 |
 | LUCARIO | 108 | 1 |
 | TINKATUFF | 105 | 0 |
-| FERROSEED | 102 | 0 |
 
 ## water
 

@@ -1,14 +1,14 @@
 # The moves the players used (all54)
 
-6282 uses of 264 moves in 53 games, counted from the battle text the players were shown. Made by `agents/players/moves.py`.
+6421 uses of 267 moves in 54 games, counted from the battle text the players were shown. Made by `agents/players/moves.py`.
 
 | move | uses | games |
 |---|---|---|
-| Earthquake | 298 | 31 |
+| Earthquake | 301 | 32 |
 | Rock Slide | 160 | 16 |
 | Bite | 155 | 23 |
 | Crunch | 147 | 23 |
-| Discharge | 132 | 10 |
+| Discharge | 136 | 11 |
 | Shadow Ball | 127 | 10 |
 | Psychic | 119 | 13 |
 | Thunderbolt | 117 | 9 |
@@ -19,27 +19,29 @@
 | Take Down | 94 | 13 |
 | Dragon Pulse | 94 | 9 |
 | Play Rough | 91 | 13 |
+| Night Slash | 89 | 5 |
 | Seed Bomb | 89 | 10 |
-| Night Slash | 86 | 4 |
 | Psybeam | 85 | 13 |
 | Foul Play | 84 | 4 |
 | Air Slash | 81 | 16 |
+| Slash | 71 | 15 |
 | Mud Shot | 68 | 12 |
-| Slash | 68 | 14 |
+| Iron Head | 66 | 4 |
 | Moonblast | 65 | 10 |
+| Power Gem | 65 | 6 |
 | Flamethrower | 62 | 9 |
 | Fire Fang | 62 | 6 |
 | Brick Break | 62 | 11 |
 | Headbutt | 56 | 18 |
-| Power Gem | 56 | 5 |
 | Water Gun | 55 | 9 |
 | Ice Fang | 54 | 8 |
-| Scratch | 53 | 11 |
+| Scratch | 54 | 12 |
 | Knock Off | 52 | 8 |
 | Quick Attack | 52 | 14 |
 | Liquidation | 51 | 6 |
 | Giga Drain | 51 | 9 |
 | Spark | 50 | 6 |
+| Metal Claw | 50 | 7 |
 | Incinerate | 49 | 8 |
 | Zen Headbutt | 49 | 6 |
 | Shock Wave | 48 | 5 |
@@ -52,11 +54,13 @@
 | Petal Blizzard | 39 | 4 |
 | Bulldoze | 38 | 8 |
 | Confusion | 37 | 9 |
+| SURF | 37 | 33 |
 | Wing Attack | 37 | 10 |
 | Dragon Breath | 37 | 4 |
+| Draining Kiss | 37 | 5 |
 | Peck | 37 | 3 |
-| SURF | 36 | 32 |
 | Stomp | 36 | 2 |
+| Gear Grind | 36 | 3 |
 | Stone Edge | 35 | 8 |
 | Ice Shard | 35 | 3 |
 | Icy Wind | 35 | 3 |
@@ -68,7 +72,6 @@
 | Gust | 32 | 6 |
 | Venoshock | 32 | 6 |
 | Absorb | 32 | 7 |
-| Metal Claw | 32 | 6 |
 | Magical Leaf | 32 | 4 |
 | Overheat | 31 | 11 |
 | X-Scissor | 31 | 5 |
@@ -78,7 +81,6 @@
 | Extrasensory | 30 | 7 |
 | Swift | 30 | 4 |
 | Dragon Claw | 29 | 9 |
-| Iron Head | 29 | 3 |
 | Bug Bite | 28 | 7 |
 | Sucker Punch | 28 | 7 |
 | Acid | 28 | 3 |
@@ -89,13 +91,11 @@
 | Freeze-Dry | 27 | 3 |
 | Brine | 27 | 3 |
 | Electro Ball | 25 | 5 |
-| Draining Kiss | 25 | 4 |
+| Payback | 24 | 5 |
 | Hydro Pump | 23 | 6 |
-| Payback | 23 | 4 |
 | Icicle Crash | 22 | 4 |
 | Flash Cannon | 22 | 5 |
 | Mega Drain | 22 | 6 |
-| Gear Grind | 22 | 2 |
 | Body Slam | 21 | 7 |
 | Aura Sphere | 21 | 2 |
 | Wild Charge | 20 | 3 |
@@ -103,15 +103,18 @@
 | Psyshock | 20 | 4 |
 | Sludge Bomb | 19 | 4 |
 | Lunge | 18 | 4 |
+| Rock Smash | 18 | 8 |
 | Leaf Blade | 18 | 3 |
 | Wood Hammer | 18 | 4 |
 | Air Cutter | 17 | 8 |
 | Outrage | 17 | 5 |
+| Volt Switch | 17 | 2 |
 | Leafage | 17 | 3 |
 | Hyper Voice | 17 | 3 |
 | Great Ball | 16 | 9 |
 | Flame Charge | 16 | 5 |
 | Thunder Shock | 16 | 3 |
+| Thrash | 16 | 8 |
 | Aqua Tail | 16 | 3 |
 | Leaf Storm | 16 | 2 |
 | Rollout | 15 | 3 |
@@ -119,19 +122,17 @@
 | Razor Leaf | 15 | 5 |
 | Superpower | 14 | 7 |
 | Bubble Beam | 14 | 7 |
-| Thrash | 14 | 7 |
 | Stomping Tantrum | 14 | 2 |
 | Bounce | 13 | 5 |
 | Breaking Swipe | 13 | 3 |
-| Rock Smash | 13 | 7 |
 | Thunder | 13 | 7 |
 | Disarming Voice | 13 | 3 |
+| Meteor Mash | 13 | 5 |
 | Cross Chop | 13 | 4 |
 | Sand Tomb | 13 | 2 |
 | Razor Shell | 12 | 2 |
 | Snarl | 12 | 5 |
 | Shadow Sneak | 12 | 5 |
-| Meteor Mash | 12 | 4 |
 | Force Palm | 12 | 3 |
 | Mud-Slap | 12 | 4 |
 | Assurance | 11 | 4 |
@@ -165,6 +166,7 @@
 | Cross Poison | 7 | 3 |
 | Dragon Rush | 7 | 3 |
 | Parabolic Charge | 7 | 1 |
+| Fairy Wind | 7 | 3 |
 | Rock Throw | 7 | 3 |
 | Solar Beam | 7 | 3 |
 | Night Shade | 7 | 3 |
@@ -193,7 +195,6 @@
 | Premier Ball | 4 | 4 |
 | Twister | 4 | 1 |
 | Wrap | 4 | 2 |
-| Fairy Wind | 4 | 2 |
 | Sky Attack | 4 | 3 |
 | Reversal | 4 | 1 |
 | Flare Blitz | 4 | 2 |
@@ -215,6 +216,7 @@
 | Will-O-Wisp | 3 | 2 |
 | Shadow Claw | 3 | 2 |
 | Iron Tail | 3 | 2 |
+| Zap Cannon | 3 | 1 |
 | Zing Zap | 3 | 1 |
 | Drill Peck | 3 | 1 |
 | Ultra Ball | 2 | 2 |
@@ -232,6 +234,7 @@
 | Crush Claw | 2 | 1 |
 | Drill Run | 2 | 1 |
 | Heat Crash | 2 | 1 |
+| Kowtow Cleave | 2 | 1 |
 | Strength | 2 | 1 |
 | Heavy Slam | 2 | 1 |
 | Leech Life | 1 | 1 |
@@ -240,7 +243,6 @@
 | Leer | 1 | 1 |
 | Ruination | 1 | 1 |
 | Thunder Wave | 1 | 1 |
-| Volt Switch | 1 | 1 |
 | Nuzzle | 1 | 1 |
 | Thunder Fang | 1 | 1 |
 | X Accuracy | 1 | 1 |
@@ -263,6 +265,7 @@
 | Psycho Cut | 1 | 1 |
 | Life Dew | 1 | 1 |
 | Axe Kick | 1 | 1 |
+| Hyper Beam | 1 | 1 |
 | Charge Beam | 1 | 1 |
 | Sacred Sword | 1 | 1 |
 | Gyro Ball | 1 | 1 |

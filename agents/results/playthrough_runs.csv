@@ -8,6 +8,7 @@ dark-average-2-all54,DARK,average,2,done,,8,13.82,404,463,160,23,14,6.29,37,1619
 dragon-average-0-all54,DRAGON,average,0,done,,8,13.72,406,425,144,16,11,5.99,34,1434,4988,0.5,11,7
 dragon-average-1-all54,DRAGON,average,1,done,,8,15.18,418,432,152,17,13,6.25,33,1428,5075,0.51,15,13
 dragon-average-2-all54,DRAGON,average,2,done,,8,12.71,410,391,116,13,11,5.0,31,1291,4720,0.47,17,8
+electric-average-0-all54,ELECTRIC,average,0,done,,8,16.27,386,569,299,25,11,6.8,45,1945,6583,0.68,21,11
 electric-average-1-all54,ELECTRIC,average,1,done,,8,14.04,390,388,120,13,8,5.51,36,1498,5331,0.53,13,16
 electric-average-2-all54,ELECTRIC,average,2,done,,8,13.82,414,407,120,13,11,5.72,31,1364,4828,0.48,16,9
 fairy-average-0-all54,FAIRY,average,0,done,,8,12.43,408,416,143,18,11,5.45,28,1188,4148,0.41,12,5
@@ -46,6 +47,7 @@ psychic-average-2-all54,PSYCHIC,average,2,done,,8,11.48,415,362,85,19,8,4.92,28,
 rock-average-0-all54,ROCK,average,0,done,,8,13.08,416,400,121,20,3,5.63,28,1239,4165,0.44,13,9
 rock-average-1-all54,ROCK,average,1,done,,8,13.11,413,389,106,11,6,5.66,29,1329,4617,0.49,14,5
 rock-average-2-all54,ROCK,average,2,done,,8,12.1,405,405,143,13,6,5.02,25,1087,3670,0.37,14,6
+steel-average-0-all54,STEEL,average,0,done,,8,14.41,403,481,204,22,4,5.95,37,1576,5254,0.53,15,7
 steel-average-1-all54,STEEL,average,1,done,,8,13.3,410,429,154,15,7,5.58,34,1492,5301,0.57,14,11
 steel-average-2-all54,STEEL,average,2,done,,8,13.82,413,466,182,25,7,5.81,34,1476,4977,0.5,13,13
 water-average-0-all54,WATER,average,0,done,,8,14.84,408,429,149,33,7,6.04,32,1379,4737,0.47,12,11

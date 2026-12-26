@@ -26,3 +26,4 @@ Checked in the round of 54 games (Dec 26):
 - Terra Cave without Groudon in a Water game: Water's legend there is Walking Wake. The Totem Den: the quest log puts it on Route 118.
 - Mega Glalie's Body Slam super effective on Venusaur (Refrigerate). Ghost not very effective on Pawniard (Dark/Steel). A wild Hoothoot that is Ghost/Flying: the hack's retype.
 - "Only New Game" on the title screen after the credits: the SELECT shortcut's screen; START gives Continue, and both saves are whole.
+- "Ten Ultra Balls bought in Mossdeep vanished" (steel): the player threw all ten at a wild Steelix in the session before; the next session did not know.
