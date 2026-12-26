@@ -1,1 +1,2 @@
 - [0:59, 1 badges, Route116] Team Aqua stole Devon goods and the thief fled east through Rusturf Tunnel, but the tunnel's breakable rocks need Rock Smash (badge 3), so I cannot reach Verdanturf. Is there another way east, or do I just need more badges first?
+- [6:41, 6 badges, LavaridgeTown_PokemonCenter_1F] The quest log says the sea route to Mossdeep is blocked and to ride the cable car up Mt. Chimney, but I already have the Magma Emblem and am at Jagged Pass. What is the next step?
