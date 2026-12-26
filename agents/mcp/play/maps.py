@@ -96,6 +96,31 @@ def _gym_doors() -> None:
 _gym_doors()
 
 
+# The chambers' walls that a field move from the party menu opens, which `go` doesn't use: {map: (the flag set once it is
+# open, what to do there)}. Said on arriving, and by a road that wall shuts. With 8 Badges every Pokémon offers DIG and
+# ROCK SMASH in the party menu, learned or not (party_menu.c, sBadgeFieldMoves), and FLASH whatever its Badges.
+MENU = 'open the menu with `keys` "START", POKéMON, a Pokémon, {} (every Pokémon offers it with 8 Badges, learned or not){}'
+WALLS = {
+    "SealedChamber_OuterRoom": (0x8AF,  # FLAG_SYS_BRAILLE_DIG
+        'The back wall here is shut and opens to DIG: go(to="SealedChamber_OuterRoom 10,3"), then ' + MENU.format("DIG", ", and answer Yes") +
+        '. Then go(to="SealedChamber_InnerRoom 10,5"), face the back wall (`keys` "UP") and `interact`: with 8 Badges and two Pokémon the '
+        "three ruins' doors open."),
+    "SealedChamber_InnerRoom": (0xE4,  # FLAG_REGI_DOORS_OPENED
+        'go(to="SealedChamber_InnerRoom 10,5"), face the back wall (`keys` "UP") and `interact`: with 8 Badges and two Pokémon the three '
+        "ruins' doors open."),
+    "DesertRuins": (0x8B0,  # FLAG_SYS_REGIROCK_PUZZLE_COMPLETED
+        'The inner wall is shut and opens to ROCK SMASH: go(to="DesertRuins 6,23"), then ' + MENU.format("ROCK SMASH", "") + "."),
+    "IslandCave": (0x8B1,  # FLAG_SYS_BRAILLE_REGICE_COMPLETED
+        'The inner wall is shut and opens to a lap: go(to="IslandCave 8,21"), face the wall (`keys` "UP"), `interact`, then walk once round '
+        'the cave along its walls and back: `steps` "RRRRDDRDDDDLDDLLLLLLLLUULUUUURUURRRR".'),
+    "AncientTomb": (0x8B2,  # FLAG_SYS_REGISTEEL_PUZZLE_COMPLETED
+        'The inner wall is shut and opens to FLASH in the middle of the room: go(to="AncientTomb 8,25"), then ' +
+        'open the menu with `keys` "START", POKéMON, a Pokémon, FLASH (every Pokémon offers it).'),
+}
+SEALED_DOOR = ('SEALED: the back wall of the SEALED CHAMBER under ROUTE 134 opens all three ruins (with all 8 Badges and two Pokémon; no '
+               'Pokémon has to learn a move), and go(to="SealedChamber_OuterRoom") dives there and says what to do. The ruins are '
+               "optional: any three legends will do (the CAVE OF ORIGIN and the two storm caves are enough).")
+
 # Roads the story shuts with someone or something the map files don't count as fixed, so the planner read them as open,
 # walked up, turned back and went "round in a loop" (players of the first night): (the map, the flag that opens the
 # road, the tiles, who stands there, what to do), in story order. Game.refresh keeps Area.shut by it.
@@ -113,9 +138,22 @@ SHUT = [
     # Sootopolis's two doors: read as open, `go` walked up and back "in a loop" (35 games of 54, TLS-043).
     ("SootopolisCity", "FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE", {(31, 32)}, "the GYM's door is shut",
      "It opens when GROUDON and KYOGRE are calmed and Team Magma and Aqua have left."),
+    # Then WALLACE stands before it until he is spoken to; the map's file has him elsewhere (TLS-056). (The tile he stands
+    # on, not the door's: two entries on one tile can't be told apart.)
+    ("SootopolisCity", "FLAG_RECEIVED_HM_WATERFALL", {(31, 33)}, "WALLACE bars the GYM's door",
+     'go(to="SootopolisCity 31,33") and `interact`: he gives HM Waterfall and steps aside.'),
     # (not a flag: Game.refresh. Once Wallace has given HM Waterfall the old man bars the cave again until Badge 8)
     ("SootopolisCity", "CAVE_OF_ORIGIN", {(31, 16)}, "the CAVE OF ORIGIN is shut", "It opens again with the 8th Badge."),
+    # The three ruins' doors: on maps too big to be read live, so `go` walked up and back "in a loop" (42 games, TLS-054).
+    ("Route111", "FLAG_REGI_DOORS_OPENED", {(29, 87)}, "the door of the DESERT RUINS is shut", "It is " + SEALED_DOOR),
+    ("Route105", "FLAG_REGI_DOORS_OPENED", {(9, 20)}, "the door of the ISLAND CAVE is shut", "It is " + SEALED_DOOR),
+    ("Route120", "FLAG_REGI_DOORS_OPENED", {(7, 55)}, "the door of the ANCIENT TOMB is shut", "It is " + SEALED_DOOR),
+    ("SealedChamber_OuterRoom", WALLS["SealedChamber_OuterRoom"][0], {(10, 2)}, "the chamber's back wall is shut",
+     WALLS["SealedChamber_OuterRoom"][1]),
 ]
+# Surfacing under the Sealed Chamber leads into it from one tile only, and to Route 134 from all others (its OnDive script).
+_dive = source("data/maps/Underwater_SealedChamber/scripts.inc")
+SEALED_SURFACE = tuple(int(re.search(rf"goto_if_ne VAR_0x800{n}, (\d+)", _dive)[1]) for n in (4, 5))
 
 
 class Area:
@@ -207,6 +245,21 @@ class Area:
                 return cx, cy, 3, False
             x, y = cx, cy
         return None
+
+    @property
+    def one_way(self) -> bool:
+        """Whether an open route here is crossed by currents: a walk back from where you strayed may not exist."""
+        return self.json.get("map_type") == "MAP_TYPE_OCEAN_ROUTE" and any(
+            self.tile(x, y)[2] in CURRENTS for y in range(self.height) for x in range(self.width))
+
+    def swept(self, x: int, y: int) -> bool:
+        """Whether a current that brings you here carries you on off the map: the only way from this tile is across."""
+        behaviour = self.tile(x, y)[2]
+        if behaviour not in CURRENTS:
+            return False
+        dx, dy = CURRENTS[behaviour]
+        side = {(-1, 0): "left", (1, 0): "right", (0, -1): "up", (0, 1): "down"}[dx, dy]
+        return not self.inside(x + dx, y + dy) and any(c["direction"] == side for c in self.json.get("connections") or [])
 
     def step(self, x: int, y: int, elevation: int, surfing: bool, letter: str, taken: set, can: frozenset):
         """Where one step in a direction ends (a ledge carries you two tiles) and how it is made, or None if the
@@ -313,7 +366,7 @@ class Area:
             for there in moves:
                 if there and there[0] not in came:
                     came[there[0]] = (here, there[1], came[here][2] + (abs(there[0][1] - here[1]) if there[1] == "mU" else 1))
-                    if there[0][:2] not in holes:
+                    if there[0][:2] not in holes and not self.swept(*there[0][:2]):
                         queue.append(there[0])
         if taken is None:
             self.reached[key] = came
@@ -388,6 +441,8 @@ class Area:
             for there, spot in self.dive if "DIVE" in can else []:
                 b, behaviour = area(there), self.tile(x, y)[2]
                 tx, ty = spot or (x, y)
+                if self.folder == "Underwater_SealedChamber" and (there == "SealedChamber_OuterRoom") != ((x, y) == SEALED_SURFACE):
+                    continue
                 patch = bool(STORM_NOW) and STORM_NOW[0] == (self.folder, x, y, True)  # the storm makes it deep water
                 if (behaviour in ("MB_NO_SURFACING", "MB_SEAWEED_NO_SURFACING") or "WARP" in behaviour or "DOOR" in behaviour if self.underwater else  # (not on the cave mouth's own tile)
                         not place[3] or not patch and behaviour not in ("MB_INTERIOR_DEEP_WATER", "MB_DEEP_WATER", "MB_SOOTOPOLIS_DEEP_WATER")):
@@ -403,8 +458,12 @@ class Area:
             if w and w["dest_map"] == "MAP_DYNAMIC" and DYNAMIC and self.folder in ("TerraCave_Entrance", "Underwater_MarineCave"):
                 yield place, "", *DYNAMIC[0]
             route = self.folder.removeprefix("Underwater_")
-            if w and STORM_NOW and w["dest_map"] in STORM_CAVES and route.startswith("Route") and (STORM_NOW[0] or ("",))[0] != route:
-                w = None  # no storm on this route: its mouth is shut
+            if w and STORM_NOW and w["dest_map"] in STORM_CAVES and route.startswith("Route"):
+                # Shut unless the storm is here. On land a route has two mouths, both doors in its file, and one is open:
+                # Route 118's other one is where the totem stands, and `go` went round in a loop at it (TLS-059).
+                up = STORM_NOW[0]
+                if not up or up[0] != route or not self.folder.startswith("Underwater_") and up[1:3] != (x, y):
+                    w = None
             if w and w["dest_map"] in MAP_IDS:
                 there = area(MAP_IDS[w["dest_map"]]).json.get("warp_events", [])
                 if int(w["dest_warp_id"]) < len(there):
@@ -453,8 +512,14 @@ def spread(seeds: list, taken: set | None, can: frozenset):
             if step in "UDLR" and step and water != exit[3]:
                 continue  # a map edge is crossed as you are: on foot onto land, surfing onto water
             elevation = b.tile(x, y)[1]
+            elevation = exit[2] if elevation == 15 else elevation
+            if step and step in "UDLR" and b.tile(x, y)[2] in CURRENTS:  # a current takes you on from the edge (Route 134)
+                end = b.drift(x, y)
+                if not end:
+                    continue
+                x, y, elevation, water = end
             leg = mark or (exit[0], exit[1], step, there)
-            heapq.heappush(heap, (cost + came[exit][2] + 2, next(count), there, (x, y, exit[2] if elevation == 15 else elevation, water), leg))
+            heapq.heappush(heap, (cost + came[exit][2] + 2, next(count), there, (x, y, elevation, water), leg))
 
 
 def plan(folder: str, start: tuple, taken: set, can: frozenset, arrived):
