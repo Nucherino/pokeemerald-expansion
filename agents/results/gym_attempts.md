@@ -19,12 +19,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY rematch | 3 | 2 | 1.3 | 9.3 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 13.0 | 0.0 |
 | ROXANNE rematch | 3 | 2 | 1.7 | 10.7 | 0.0 |
+| SIDNEY | 3 | 2 | 2.3 | 7.7 | 9.3 |
+| PHOEBE | 3 | 3 | 1.7 | 7.0 | 0.0 |
+| GLACIA | 3 | 3 | 1.7 | 5.0 | 0.0 |
+| DRAKE | 3 | 1 | 1.7 | 10.0 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 4.7 | 0.0 |
 | NORMAN rematch | 2 | 1 | 1.0 | 9.0 | 0.0 |
-| SIDNEY | 2 | 1 | 2.5 | 5.5 | 9.0 |
-| PHOEBE | 2 | 2 | 1.5 | 5.0 | 0.0 |
-| GLACIA | 2 | 2 | 1.5 | 3.0 | 0.0 |
-| DRAKE | 2 | 1 | 1.5 | 8.0 | 0.0 |
-| WALLACE | 2 | 2 | 1.0 | 3.0 | 0.0 |
 | BRAWLY rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
 
 ## electric-average-0-all54
@@ -77,6 +77,33 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE rematch, try 1: won** (+14 above; before: 0 wild, 1 trainers, 5 min)
   - GALVANTULA:72 DEDENNE:65 EMOLGA:64 PIKACHU:65 MANECTRIC:64 ZEBSTRIKA:66
   - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **SIDNEY, try 1: won** (+10 above; before: 10 wild, 21 trainers, 76 min)
+  - MANECTRIC:68 DEDENNE:70 RAGING_BOLT:57 ZEBSTRIKA:71 PIKACHU:70 GALVANTULA:78
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - MANECTRIC:68 DEDENNE:70 RAGING_BOLT:58 ZEBSTRIKA:72 PIKACHU:70 GALVANTULA:78
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - MANECTRIC:68 DEDENNE:71 RAGING_BOLT:58 ZEBSTRIKA:72 PIKACHU:71 GALVANTULA:79
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: lost** (+12 above; before: 0 wild, 0 trainers, 0 min)
+  - MANECTRIC:68 DEDENNE:72 RAGING_BOLT:59 ZEBSTRIKA:73 PIKACHU:71 GALVANTULA:79
+  - against DRAMPA:60 APPLETUN:60 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67
+- **SIDNEY, try 2: won** (+12 above; before: 0 wild, 0 trainers, 1 min)
+  - MANECTRIC:68 DEDENNE:72 RAGING_BOLT:59 ZEBSTRIKA:73 PIKACHU:72 GALVANTULA:80
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - MANECTRIC:68 DEDENNE:72 RAGING_BOLT:60 ZEBSTRIKA:74 PIKACHU:72 GALVANTULA:80
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - MANECTRIC:68 DEDENNE:73 RAGING_BOLT:61 ZEBSTRIKA:74 PIKACHU:72 GALVANTULA:80
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 2: won** (+14 above; before: 0 wild, 0 trainers, 3 min)
+  - MANECTRIC:69 DEDENNE:73 RAGING_BOLT:62 ZEBSTRIKA:75 PIKACHU:73 GALVANTULA:81
+  - against DRAMPA:60 APPLETUN:60 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE_MEGA:67
+- **WALLACE, try 1: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - MANECTRIC:69 DEDENNE:73 RAGING_BOLT:62 ZEBSTRIKA:75 PIKACHU:73 GALVANTULA:81
+  - against WAILORD:67 TENTACRUEL:67 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73
 
 ## electric-average-1-all54
 
