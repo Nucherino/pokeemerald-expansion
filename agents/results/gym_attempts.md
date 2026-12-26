@@ -16,15 +16,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | TATE_AND_LIZA | 3 | 1 | 2.3 | 0.0 | 10.3 |
 | JUAN | 3 | 2 | 2.0 | 5.3 | 12.3 |
 | JUAN rematch | 1 | 0 | - | - | - |
-| ROXANNE rematch | 3 | 2 | 1.0 | 9.0 | 8.0 |
+| ROXANNE rematch | 3 | 2 | 2.3 | 8.0 | 6.0 |
 | WATTSON rematch | 2 | 2 | 1.0 | 9.0 | 0.0 |
 | FLANNERY rematch | 2 | 2 | 1.0 | 9.0 | 7.0 |
 | NORMAN rematch | 2 | 2 | 1.0 | 10.0 | 0.0 |
-| SIDNEY | 1 | 1 | 1.0 | 4.0 | 11.0 |
-| PHOEBE | 1 | 1 | 1.0 | 4.0 | 0.0 |
-| GLACIA | 1 | 1 | 1.0 | 2.0 | 0.0 |
-| DRAKE | 1 | 1 | 1.0 | 2.0 | 0.0 |
-| WALLACE | 1 | 1 | 1.0 | 4.0 | 0.0 |
+| SIDNEY | 2 | 2 | 1.0 | 5.5 | 9.0 |
+| PHOEBE | 2 | 2 | 1.0 | 5.5 | 0.0 |
+| GLACIA | 2 | 2 | 1.0 | 3.5 | 0.0 |
+| DRAKE | 2 | 2 | 1.0 | 3.5 | 0.0 |
+| WALLACE | 2 | 2 | 1.0 | 6.0 | 0.0 |
 
 ## rock-average-0-r2x54
 
@@ -84,6 +84,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
 - **ROXANNE rematch, try 2: lost** (+3 above; before: 0 wild, 0 trainers, 0 min)
   - GOLEM:61 AGGRON:54 GARGANACL:61 RAMPARDOS:56 TYRANITAR:55 STONJOURNER:49
+  - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **ROXANNE rematch, try 3: lost** (+4 above; before: 0 wild, 0 trainers, 2 min)
+  - GOLEM:62 AGGRON:54 GARGANACL:61 RAMPARDOS:57 TYRANITAR:56 STONJOURNER:50
+  - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **ROXANNE rematch, try 4: lost** (+5 above; before: 0 wild, 0 trainers, 3 min)
+  - GOLEM:63 AGGRON:55 GARGANACL:61 RAMPARDOS:58 TYRANITAR:56 GLALIE:55
+  - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **ROXANNE rematch, try 5: won** (+6 above; before: 0 wild, 0 trainers, 3 min)
+  - GOLEM:64 AGGRON:55 GARGANACL:62 RAMPARDOS:59 TYRANITAR:57 GLALIE:55
   - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
 
 ## rock-average-1-r2x54
@@ -181,3 +190,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 1 min)
   - GOLEM:64 AERODACTYL:61 GIGALITH:66 RAMPARDOS:68 GOLEM:64 TERRAKION:56
   - against GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **SIDNEY, try 1: won** (+7 above; before: 7 wild, 16 trainers, 42 min)
+  - GOLEM:70 AERODACTYL:66 RAMPARDOS:75 GOLEM:68 TERRAKION:62 GIGALITH:70
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - GOLEM:70 AERODACTYL:67 RAMPARDOS:76 GOLEM:69 TERRAKION:62 GIGALITH:71
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - GOLEM:70 AERODACTYL:67 RAMPARDOS:76 GOLEM:69 TERRAKION:63 GIGALITH:71
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - GOLEM:71 AERODACTYL:68 RAMPARDOS:77 GOLEM:70 TERRAKION:63 GIGALITH:72
+  - against SHELGON:67 ALTARIA:67 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **WALLACE, try 1: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - GOLEM:71 AERODACTYL:68 RAMPARDOS:78 GOLEM:71 TERRAKION:64 GIGALITH:73
+  - against GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70

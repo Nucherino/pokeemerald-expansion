@@ -83,3 +83,31 @@
 - [11:19, 8 badges, Route111] Desert Ruins door (29,87 Route111) is blocked. Quest log: 'What opens the ruins is under the sea: DIVE on ROUTE 134' (dark patch). Going to dive there.
 - [11:26, 8 badges, Underwater_MarineCave] [11:35, 8 badges, Underwater_MarineCave] Dove Route134 dark-water pool (MarineCave_Entrance) -> Underwater_MarineCave is a sealed dead end (no item/door found). Underwater_Route105 (dive from Route105) connects to the same cave via door (13,4); no Regice found there yet. Next: try Route 120 Ancient Tomb (Registeel) or Route 119 Weather Institute storm caves.
 - [11:27, 8 badges, Route120] [Taking over, Route120, 8 badges] Read notes. Legend 1/3 done (Cave of Origin Groudon/Kyogre? no: Iron Boulder/Tyrantrum/Growlithe-Hisui caught). Next: find Regice/Regirock/Registeel; Desert Ruins door (Route111) blocked, checking Underwater_Route105 dive route.
+- [11:49, 8 badges, TerraCave_End] (auto) Caught: TERRAKION:54. Party: GOLEM:62 AERODACTYL:60 GIGALITH:64 RAMPARDOS:66 AERODACTYL:59 GOLEM:62.
+- [11:49, 8 badges, TerraCave_End] [TerraCave_End] Legends 3/3 done: Terrakion Master Balled (sent to PC box1, party full). Now: 4 gym leader rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan) - quest says 'beaten 4 leaders again'. Plan: heal at nearest PokeCenter, swap Terrakion into party via pc, then rematch leaders.
+- [11:51, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: GOLEM:62 AERODACTYL:60 GIGALITH:64 RAMPARDOS:66 GOLEM:62 TERRAKION:54. Theirs: CAMERUPT:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [11:54, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:55, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GOLEM:63 AERODACTYL:60 GIGALITH:65 RAMPARDOS:67 GOLEM:63 TERRAKION:54. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [11:56, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [11:57, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: GOLEM:64 AERODACTYL:61 GIGALITH:65 RAMPARDOS:67 GOLEM:63 TERRAKION:55. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [12:00, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [12:01, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: GOLEM:64 AERODACTYL:61 GIGALITH:66 RAMPARDOS:68 GOLEM:64 TERRAKION:56. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [12:03, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [12:03, 8 badges, PetalburgCity_Gym] [Petalburg] Legends 3/3 (Terrakion now in party slot 6). 4/4 leader rematches done: Flannery, Wattson, Roxanne, Norman. Victory Road open. Next: heal, go Ever Grande City, Victory Road, Pokemon League. Wattson's Basement Key obtained (optional NewMauville generator errand).
+- [12:14, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:36, 8 badges, EverGrandeCity_PokemonCenter_1F] [12:35, 8 badges, VictoryRoad_1F] Resumed run. Healing, then Victory Road -> Ever Grande City -> Pokemon League. Stock up on Revives at league mart first.
+- [12:45, 8 badges, EverGrandeCity_PokemonLeague_1F] [12:45, 8 badges, EverGrandeCity_PokemonLeague] Beat MAY rival (Ever Grande, Skarmory/Kingambit/Perrserker/Aggron/Magnezone/Tinkaton). Terrakion fainted, revived by heal. Bought 6 REVIVE, 3 FULL_RESTORE. Team: Golem70, Aerodactyl66 (has Aerodactylite + Mega Ring: try mega in battle), Rampardos75, Golem68, Terrakion62, Gigalith70. Next: Elite Four (no shop past door). Weak spots: Ghost/Dark/Psychic-ish; Ground/Fighting coverage on Golem/Terrakion.
+- [12:45, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GOLEM:70 AERODACTYL:66 RAMPARDOS:75 GOLEM:68 TERRAKION:62 GIGALITH:70. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:48, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:48, 8 badges, EverGrandeCity_SidneysRoom] [12:50] Beat SIDNEY (Elite Four 1/4) with auto, team fully healed. Next: PHOEBE, then GLACIA, DRAKE, CHAMPION.
+- [12:48, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GOLEM:70 AERODACTYL:67 RAMPARDOS:76 GOLEM:69 TERRAKION:62 GIGALITH:71. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:53, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:53, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GOLEM:70 AERODACTYL:67 RAMPARDOS:76 GOLEM:69 TERRAKION:63 GIGALITH:71. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [12:57, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:57, 8 badges, EverGrandeCity_GlaciasRoom] [12:58] Beat PHOEBE and GLACIA (auto, healed between). Next: DRAKE, then CYNTHIA champion.
+- [12:57, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GOLEM:71 AERODACTYL:68 RAMPARDOS:77 GOLEM:70 TERRAKION:63 GIGALITH:72. Theirs: SHELGON:67 ALTARIA:67 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [13:01, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:01, 8 badges, EverGrandeCity_DrakesRoom] [13:02] All four Elite Four beaten (auto, healed between). Next: CYNTHIA champion, then Hall of Fame.
+- [13:01, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GOLEM:71 AERODACTYL:68 RAMPARDOS:78 GOLEM:71 TERRAKION:64 GIGALITH:73. Theirs: GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [13:03, 8 badges, EverGrandeCity_HallOfFame] (auto) Won against WALLACE.
+- [13:04, 8 badges, EverGrandeCity_HallOfFame] [13:06] CHAMPION reached. Beat Sidney, Phoebe, Glacia, Drake, Champion Wallace (all auto; Golem+Rampardos fainted in Wallace fight, then Hall of Fame entered). Hall of Fame recorded (play time 13:05). Remaining optional: Wally rematch, gym leader rematches.

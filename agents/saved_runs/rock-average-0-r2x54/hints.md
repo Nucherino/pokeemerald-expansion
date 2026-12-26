@@ -5,3 +5,4 @@
 - [8:26, 7 badges, Route126] After the Rayquaza scene in Sootopolis (Groudon and Kyogre calmed or fighting), where is the way to the Cave of Origin and Wallace: I dove on Route 126 and surfaced in Sootopolis but no path to the Cave of Origin is found.
 - [9:31, 8 badges, CaveOfOrigin_B1F] Cave of Origin B1F: where is the legendary (Groudon/Kyogre) for the Victory Road legend count? The quest says one rests in the Cave of Origin, but I only see a maze on B1F and the way to B2F says a story event/obstacle is in the way.
 - [9:40, 8 badges, Route134] Route 134: where exactly is the dark patch in the sea to DIVE, to open the sealed chamber for the desert ruins (Regirock) on Route 111?
+- [10:26, 8 badges, Route111] Desert Ruins door on Route 111 will not open (the step up is blocked, A does nothing); quest log says what opens the ruins is under the sea, DIVE on Route 134.
