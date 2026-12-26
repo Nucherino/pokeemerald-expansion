@@ -46,11 +46,11 @@ def battle(name: str, action: str, repeat: int = 1) -> str:
     if words == ["auto"]:
         if not g.in_battle():
             raise gba.ToolError("No battle is going on.")
-        heard: list[str] = []
         summary, stop = auto_battle(name, g)
         if stop:
             return summary + "\n" + stop
-        return summary + "\n" + (settle(name, g, *g.advance(), heard) or tell(g, heard) + report(g, "free", []))
+        heard = [f'"{t}"' for t in g.field if len(t) >= 24]  # a scene that went on after the fight
+        return summary + "\n" + (settle(name, g, *g.advance(), heard) or tell(g, heard, last=8) + report(g, "free", []))
     if len(words) == 4 and words[2] == "foe" and words[3] in ("1", "2"):
         foe, words = int(words[3]), words[:2]
     if not g.in_battle():
@@ -81,6 +81,11 @@ def battle(name: str, action: str, repeat: int = 1) -> str:
             out = number in [g.number_out(b) for b in g.own_battlers()]
             raise gba.ToolError(("That one has fainted." if not mon["hp"] or mon["egg"] else f"{mon['name']} is out already." if out
                                  else f"{mon['name']} is already coming in for your other Pokémon.") + " " + listed)
+    if verb in ("switch", "run") and "YesNo" in why and g.asks_use_next():  # "Use next Pokémon?": both answer it (TLS-041)
+        g.e.command("press A 4 20" if verb == "switch" else "press B 4 20")
+        why, said = said_after(g, said)
+        if verb == "run":
+            return report(g, why, said)
     if verb == "switch" and "PartyMenu" in g.screen():  # the game has already opened the party screen (after a faint)
         refused = send_in(g, number, mon)
         why, said = said_after(g, said)
@@ -216,18 +221,13 @@ def prompt(name: str, g: Game, why: str, said: list[str], tried: set) -> bool:
     if "YesNo" in why:
         if learn(g, text):
             return True
-        if "Use next" in text:
+        if "Use next" in text or g.asks_use_next():  # (its text may have been read by an earlier call: Ghost's catch, Dec 18)
             g.e.command("press A 4 20")
             return True
         if "nickname" in text:  # No
             g.e.command("press B 4 20")
             return True
         return False
-    if why == "waiting" and "use next" not in tried and g.in_battle() and not g.battler(0)["hp"]:
-        # "Use next Pokémon?" with its text read in an earlier call: Yes (Ghost's catch stopped here, Dec 18)
-        tried.add("use next")
-        g.e.command("press A 4 20")
-        return True
     if why.startswith("screen") and "PartyMenu" in why and g.in_battle():
         order = [n for n in g.best_switch() if n not in tried]
         if not order:
@@ -250,7 +250,9 @@ def auto_battle(name: str, g: Game, flee: bool = False) -> tuple[str, str]:
     who = TRAINER_NAMES.get(number, str(number)) if trainer else "a wild " + g.battler(1)["name"]
     foes = g.brief(g.party(enemy=True)) if trainer else f"Lv{g.battler(1)['level']}"
     turns, stop, tried, benched, runs, idle = 0, "", set(), set(), 0, 0
-    deadline = time.monotonic() + 2 * CALL_SECONDS
+    g.field = []
+    # The call's own time, with 30 seconds for a battle that begins as it runs out.
+    deadline = max(min(g.deadline, time.monotonic() + CALL_SECONDS), time.monotonic() + 30)
     while g.in_battle():
         why, said = g.advance()
         if os.environ.get("PLAY_DEBUG"):
@@ -297,6 +299,8 @@ def auto_battle(name: str, g: Game, flee: bool = False) -> tuple[str, str]:
             # The same choice is asked again in the same turn: the game refused the move (Disable, Torment, Taunt, Encore, a
             # Choice item). Another one this turn; without this the same move was picked until the turns ran out (Dec 22).
             g.refused = {r for r in getattr(g, "refused", set()) if r[0] == turn} | {(turn, asking, used)}
+    if g.in_battle() and stop:
+        return f"Still fighting {who} after {turns} turns: battle(action=\"auto\") goes on.", stop
     outcome = OUTCOMES.get(g.u8(g.at["gBattleOutcome"]) & 0x7F, "?")
     # Said, or the 0 HP that `state` shows later reads as a wrong readout. Not after a loss: all were down, and are healed.
     down = [] if outcome in ("lost", "drew") else [m["name"] for m in g.party() if not m["hp"] and m["id"] in well]
@@ -304,9 +308,9 @@ def auto_battle(name: str, g: Game, flee: bool = False) -> tuple[str, str]:
     return f"{'Beat' if outcome == 'won' else outcome.capitalize() + ' against'} {who} ({foes}) in {turns} turns.{fainted}", stop
 
 
-def tell(g: Game, heard: list[str], always: bool = False) -> str:
+def tell(g: Game, heard: list[str], always: bool = False, last: int = 3) -> str:
     """What happened on the way, in a few lines: trainers one line each, wild battles as a count, the last
-    things people said, and the party if there was any fighting."""
+    things people said (`last` of them: a scene keeps more), and the party if there was any fighting."""
     lines = []
     for h in heard:  # what people said stays whole; any other long line is cut before its "Fainted: ...", not through it
         head, mark, down = h.partition(" Fainted: ")
@@ -315,7 +319,7 @@ def tell(g: Game, heard: list[str], always: bool = False) -> str:
     wild, down = len(wilds), [h.partition(" Fainted: ")[2].rstrip(".") for h in wilds if " Fainted: " in h]
     fights = [h for h in lines if not h.startswith(("Beat a wild", "Ran against a wild", '"'))]
     counted = f"{wild} wild battles on the way." + (f" Fainted: {', '.join(down)}." if down else "")
-    out = fights[-14:] + ([counted] if wild else []) + [h for h in lines if h.startswith('"')][-3:]
+    out = fights[-14:] + ([counted] if wild else []) + [h for h in lines if h.startswith('"')][-last:]
     if fights or wild or always:
         out.append("Party: " + ", ".join(f"{m['name']} L{m['level']} {m['hp']}/{m['max_hp']}" for m in g.party() if not m["egg"]) + ".")
     return "".join(line + "\n" for line in out)
@@ -342,6 +346,7 @@ def settle(name: str, g: Game, why: str, said: list[str], heard: list[str]) -> s
             # On the way to a Pokémon Center wild Pokémon are run from: a team of one, out of PP, never got there (Dec 17).
             summary, stop = auto_battle(name, g, flee=not flags & 8 and (lead_hp["hp"] * 2 < lead_hp["max_hp"] or getattr(g, "healing", False)))
             heard.append(summary)
+            heard += [f'"{t}"' for t in g.field if len(t) >= 24]
             if stop:
                 return stop
             why, said = g.advance()
