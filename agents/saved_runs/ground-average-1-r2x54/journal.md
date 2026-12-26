@@ -34,3 +34,14 @@
 - [4:05, 5 badges, Route119] (auto) Caught: GLIGAR:32. Party: SANDSLASH:36 HIPPOPOTAS:31 DUGTRIO:34 DUGTRIO:34 MAROWAK:34 GLIGAR:32.
 - [5:18, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GLIGAR:40 HIPPOWDON:36 MAROWAK:39 SANDSLASH:41 DUGTRIO:39 DUGTRIO:38. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
 - [5:22, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42. Party: GLIGAR:40 HIPPOWDON:37 MAROWAK:40 SANDSLASH:41 DUGTRIO:39 DUGTRIO:39.
+- [5:24, 5 badges, Route120] (auto) Caught: STUNFISK_GALAR:34. Party: GLIGAR:40 HIPPOWDON:37 MAROWAK:40 SANDSLASH:41 DUGTRIO:39 DUGTRIO:39.
+- [5:30, 5 badges, Route120] (auto) Caught: EXCADRILL:34. Party: HIPPOWDON:37 SANDSLASH:42 MAROWAK:40 GLIGAR:41 DUGTRIO:40 DUGTRIO:39.
+- [5:32, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: SANDSLASH:42 HIPPOWDON:37 MAROWAK:40 GLIGAR:41 DUGTRIO:40 DUGTRIO:39. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:38, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: SANDSLASH:43 HIPPOWDON:39 MAROWAK:41 GLIGAR:42 DUGTRIO:40 DUGTRIO:40. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:38, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:38, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SANDSLASH:43 HIPPOWDON:39 MAROWAK:41 GLIGAR:42 DUGTRIO:40 DUGTRIO:40.
+- [5:39, 6 badges, FortreeCity_PokemonCenter_1F] [Fortree] Badge 6 (Feather) won vs Winona on try 3 with Marowak finishing. Got TM92 Brave Bird. Review filed. Next: heal, check Mart UI, then Route 121/ Mt Pyre / Sootopolis road / Victory Road per Next.
+- [5:47, 6 badges, FortreeCity_PokemonCenter_1F] [Route120] Badge 6 Feather done. Bought 5 Hyper Potion. Wormadam-Sandy (wild, Bug/Ground) fainted before catch: Infestation trap + tick wrecked Hippowdon/Gligar; ran out of Great Balls mid-catch (count confusing). Lesson: KO-free catch needs a bigger ball stock; keep Poke Balls. Next: Mt Pyre summit via Route 122 (Next says sea to Mossdeep blocked).
+- [5:55, 6 badges, Route121] (auto) Caught: RUNERIGUS:40. Party: SANDSLASH:45 HIPPOWDON:40 MAROWAK:42 GLIGAR:43 DUGTRIO:41 DUGTRIO:42.
+- [6:07, 6 badges, Route122] (auto) Caught: GASTRODON_WEST:41. Party: SANDSLASH:45 HIPPOWDON:41 MAROWAK:42 GLIGAR:44 DUGTRIO:43 DUGTRIO:42.
+- [6:18, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

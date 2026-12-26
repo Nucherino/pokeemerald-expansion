@@ -40,3 +40,18 @@
 - [4:58, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SANDSLASH:37 EXCADRILL:39 GRAVELER:37 MAROWAK:36 DUGTRIO:38 MUDSDALE:38. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
 - [5:01, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42. Party: SANDSLASH:37 EXCADRILL:39 GRAVELER:37 MAROWAK:36 DUGTRIO:38 MUDSDALE:38.
 - [5:03, 5 badges, FortreeCity_PokemonCenter_1F] Lost to WINONA_1 (Fortree gym, 5 badges). Her team is all Flying types (Dodrio, Skarmory, Swablu, Tropius, Pelipper, Swellow Lv38-42), so Ground moves do nothing. Need Rock moves (Rock Tomb/Rock Slide) and levels ~42. Taught Sandslash Rock Tomb (TM06). Volt Switch and Overheat are NOT learnable by any of my Ground types. Plan: catch rock-type Ground mons (Geodude/Onix/Graveler line), level to ~42, then rematch Winona from Fortree Center.
+- [5:25, 5 badges, Route120] (auto) Caught: HAWLUCHA:34. Party: DUGTRIO:41 EXCADRILL:40 GOLEM:39 MAROWAK:37 SANDSLASH:39 MUDSDALE:39.
+- [5:27, 5 badges, Route120] (auto) Caught: WORMADAM_SANDY:34. Party: EXCADRILL:40 DUGTRIO:41 GOLEM:39 MAROWAK:38 SANDSLASH:39 MUDSDALE:40.
+- [5:31, 5 badges, Route120] (auto) Caught: NIDOQUEEN:34. Party: EXCADRILL:41 DUGTRIO:42 GOLEM:39 MAROWAK:38 SANDSLASH:40 MUDSDALE:40.
+- [5:33, 5 badges, Route120] (auto) Caught: STUNFISK_GALAR:34. Party: EXCADRILL:41 DUGTRIO:42 GOLEM:40 MAROWAK:38 SANDSLASH:40 MUDSDALE:40.
+- [5:38, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: EXCADRILL:42 DUGTRIO:42 GOLEM:40 MAROWAK:38 SANDSLASH:40 MUDSDALE:40. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:42, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: EXCADRILL:43 DUGTRIO:42 GOLEM:40 MAROWAK:39 SANDSLASH:41 MUDSDALE:41. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:42, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:42, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: EXCADRILL:43 DUGTRIO:43 GOLEM:40 MAROWAK:39 SANDSLASH:41 MUDSDALE:41.
+- [5:43, 6 badges, FortreeCity_PokemonCenter_1F] [5:43, 6 badges (Feather), FortreeCity_Gym] Beat Winona (Skarmory, Swablu, etc.) with Sandslash Stone Edge + Dugtrio Rock Slide. Got TM92 Brave Bird. Team: Excadrill 43, Dugtrio 43, Golem 40, Marowak 39, Sandslash 41, Mudsdale 41. Next: Mt. Pyre summit, then Mossdeep sea route (Surf via HM03 available). Review filed (6/10).
+- [6:03, 6 badges, MtPyre_Exterior] (auto) Caught: GABITE:41. Party: EXCADRILL:46 DUGTRIO:44 GOLEM:42 MAROWAK:41 SANDSLASH:43 MUDSDALE:43.
+- [6:07, 6 badges, Route122] (auto) Caught: GASTRODON_WEST:42. Party: EXCADRILL:46 DUGTRIO:45 GOLEM:42 MAROWAK:41 SANDSLASH:43 MUDSDALE:43.
+- [6:13, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:14, 6 badges, MagmaHideout_1F] (auto) Caught: RUNERIGUS:42. Party: EXCADRILL:46 DUGTRIO:45 GOLEM:42 MAROWAK:41 SANDSLASH:43 MUDSDALE:43.
+- [6:44, 6 badges, LavaridgeTown_PokemonCenter_1F] Beat MAXIE at MagmaHideout_4F (Mightyena, Weezing (Levitate - Ground moves useless), Crobat, Camerupt). Marowak lost to Camerupt. Team: Excadrill 48, Dugtrio 46, Golem 44, Marowak 42, Sandslash 45, Mudsdale 44. Next: Mossdeep route via cable car.
+- [6:59, 6 badges, MossdeepCity_PokemonCenter_1F] Beat Team Aqua hideout (Matt, Lilycove cove, via Surf). Reached Mossdeep City, healed. Next: Mossdeep Gym (Tate&Liza, Psychic/Mind badge). Mentor in Mossdeep PokeCenter has TM for the Gym. Team: Excadrill 50, Dugtrio 47, Golem 45, Marowak 44, Sandslash 46, Mudsdale 45.

@@ -1,0 +1,1 @@
+- [6:48, 6 badges, LilycoveCity] In Lilycove cove, a Team Aqua member (Wailmer trainer) at the rock blocks the sea to Mossdeep; talking to them only says 'get lost' and no battle starts, and Wailmer's tile can't be walked into.

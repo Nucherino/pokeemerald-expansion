@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 06:21
+# Agent reports, Dec 26 06:36
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -6,26 +6,28 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (3)
 
-### ground-average-0-r2x54 (5 badges, playing)
+### ground-average-0-r2x54 (6 badges, playing)
 - **0:31 RustboroCity_PokemonCenter_1F**: Lost at Rustboro Gym's trainers (Tommy: Geodude L10 + Dwebble L10 double battle) after walking in with Drilbur at 6/39 HP from earlier fights; no way to heal mid-trip so the lead fainted at once. Also Rock moves do 0.5x to GROUND in this hack's table and Dwebble's Smack Down/Rollout showed "not very effective" against Diglett, so a Ground-only team has very few answers to Rock-types in Roxanne's gym.
 - **4:32 DewfordTown_PokemonCenter_1F**: Rival May's Lapras (L29, Ice Beam) on Route 119 is a wall for an all-Ground team: Ice is 2x on Ground and 4x on Rock/Ground, and it OHKO'd or nearly OHKO'd Dugtrio L36, Marowak L34 and Graveler. Our levels were 33-36 and it still beat a full party; the rival fight is very hard for a monotype. A hint or a Fire/Ice-resistant option before this battle would help. Lost the battle (rival healed us in Dewford after).
 - **5:03 FortreeCity_PokemonCenter_1F**: Winona's gym: all 6 of her Pokemon are Flying-type, so every Ground move is immune for a Ground-only team. Only Rock moves (TM06, Rock Slide/Rock Throw) and few others work, and the Tropius/Pelipper Ground-weakness (Grass/Water 2x) made it worse. Tried Volt Switch (TM41) and Overheat (TM99) on Dugtrio, Mudsdale, Marowak, Graveler, Excadrill: all say "not compatible", so the team has no way to hit Flying types except rock. Tough but it's a fair wall if the game wants rock-type teammates; maybe warn the player before the gym.
 
 ## Ideas (0)
 
-## Reviews (14)
+## Reviews (16)
 
-### ground-average-0-r2x54 (5 badges, playing)
+### ground-average-0-r2x54 (6 badges, playing)
 - **1:04 RustboroCity_Gym**: 8/10 so far. Roxanne's gym was winnable with a ground-only team of three: Ground hits Rock hard, and Lileep, Geodude and Nosepass all fell. The Tommy/Marc double in the Rustboro gym trainers was a real wall at low HP, which felt fair as a lesson. Monotype variety is limited early, so team building depends on catching ground types off the early routes.
 - **1:38 DewfordTown_Gym**: 8/10 (Stone and Knuckle badges so far). The Ground-only monotype gives a real identity; Roxanne and Brawly were beatable with L15-19 Ground types, though tough. Brawly's fight was long (16 turns) and Sandshrew got paralysed early. Gym trainers were fair. With only 3 Pokémon the team feels thin, so catching more Ground types earlier would help.
 - **3:32 LavaridgeTown_PokemonCenter_1F**: 8/10. A monotype Ground run has a real identity: the team feels powerful against most gyms (Wattson and Flannery went down easily) and the type's immunities make Thunder-type and fire-type leaders fun to plan around. Wild Ground-type catches are generous (Numel and Dunsparce count here, which is a nice surprise). The Team Magma chase is a clear story thread, though some blocked roads (cable car grunts, Maxie at the summit) are only explained by the quest log, not by the map. Gym battles are fair, and the auto battle handled them well. The long walks between towns are the main drag.
 - **3:56 PetalburgCity_WallysHouse**: 8/10 Five Badges in, and the Ground monotype carries well: Mudsdale, Excadrill, Sandslash and Dugtrio do real damage to most gym leaders, and Norman's team was a real fight that needed a full party. Flying to Petalburg from the tunnel worked smoothly, and the Pokémon Center healed everything on the way without fuss. Dad's scene and the Surf HM were a nice moment. Weak spots felt like Flying and Water foes that hit the team hard, and the Route 116/Rusturf Tunnel guardian fight is the one that drains a party fast.
+- **5:43 FortreeCity_Gym**: 6/10. Fun in bursts: the Ground team gets big Exp and Dugtrio, Sandslash and Excadrill carry well, and the Route 120 catches (Hawlucha, Nidoqueen, Stunfisk) made the roster feel varied. It dragged in the Winona stretch: she healed Skarmory mid-fight, and two losses plus a grind to level ~42 was needed, with the Ground-only moveset making Flying foes a wall until Rock moves (TM06, TM24, TM37, TM87) were found. Winona's flying team was a good test of a mono-type run, but the bottleneck was a Rock TM hunt rather than a clever fight. The team felt powerful against bosses only once Rock Slide/Stone Edge were in the lineup, and the Rock type coverage in Ground-only mono feels thin.
 
-### ground-average-1-r2x54 (5 badges, playing)
+### ground-average-1-r2x54 (6 badges, playing)
 - **0:39 RustboroCity_Gym**: 6/10. Getting the first Ground-type team going is fun: Diglett, Sandshrew and Hippopotas are charming, and the gym leaders' typing is a real puzzle. But the early Ground pool is thin: most of our moves are Normal and the Ground TMs (Mud Shot was the only one on sale) come late, so the team felt weak against Roxanne and had to be propped up with Potions. Two of my Pokémon dropped to 1-3 HP in the Gym and the party needed a long heal. A Ground-type Pokémon that learns Ground moves naturally early would help a lot.
 - **1:13 DewfordTown_Gym**: 8/10. The early story is brisk and readable: Roxanne, the Devon Parts run and Briney's boat all flow well, and the Pokénav and rival calls feel like part of the journey. Ground-only is a real challenge: Water rivals (May's Wartortle/Mareanie) beat my auto-played team, and I had to rely on TM Aerial Ace from Clay to cover Fighting types. Brawly was fair; his team of Fighting/Psychic types went down to Bulldoze and Sand Tomb once my team was around L17, and it felt powerful enough. The stretch from Route 104 to Dewford felt long without many Ground Pokémon to catch on the routes.
 - **1:52 MauvilleCity_Gym**: 8/10 for the first three badges. The Ground typing is fun: Electric gyms and Electric trainers do nothing to my team, and Diglett/Sandslash/Cubone level up fast from the EXP Share. Wattson's gym with door traps was a nice touch, and the story beats (Wally blocking the gym door, May on Route 110) felt alive. Rivals are a bit sudden: Wally at low HP beat my team, so a warning to heal first would help. Boss fights felt manageable when the team was healthy.
 - **3:40 LavaridgeTown_Gym_1F**: 8/10. Ground-only team is a fun, committed challenge: Flannery and Wattson fell to pure Dugtrio/Sandslash/Marowak, and the Magma chase on Route 112 and Mt. Chimney gave a good escalating story. Gym battles felt fair; the Wally fight and a wild Wormadam were rough when the team was under-levelled. Heavy grinding is needed between gyms, and healing trips (flying back to centers) are frequent. Route 112 cable car and Magma blocking the road were clear to follow.
+- **5:39 FortreeCity_Gym**: 6/10. Winona's fight was tense: Swablu's Aerial Ace kept chipping my Gligar, and the team of mostly Ground types can't touch the flying/fairy half of her roster, so I had to rely on Marowak to finish it. The Route 119-120 catches (Gligar, Stunfisk-Galar, Excadrill) made the team feel fresher, and the monotype constraint is a fun identity. Team felt powerful against normal bosses but flying-type coverage (Rock Tomb, Mud Shot) is thin against Winona's sky team, and the gym is a long walk with no nearby Center. Most of the story pacing felt fine.
 
 ### ground-average-2-r2x54 (6 badges, playing)
 - **0:31 RustboroCity_Gym**: 6/10 for the first badge: the monotype rule is a fun gimmick, and Routes 103-104 and Petalburg Woods gave steady trainer fights. Roxanne's Lileep/Geodude/Nosepass was winnable with Sandile around level 14 after healing, and go() handled the walk to Rustboro smoothly. Downsides: Norman in Petalburg Gym refuses to battle until four badges, which is confusing with no hint of that in the Gym, and the team is thin, with only two Ground-type Pokemon by Rustboro. Sandile dropping from full to 0 HP in one gym fight shows early ground options are fragile, so more Ground catches early would help.
@@ -35,24 +37,32 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:47 PetalburgCity_WallysHouse**: 8/10. Norman's gym was the best fight so far: his Slaking and Delcatty took 29 turns and wiped three of mine, so it finally felt like a real test. The Petalburg side trip (Route 117 trainers, Wally's house) has a lot of small trainers that make the walk feel busy. Mudsdale and Sandslash are carrying the team well, though Ground-only means I keep healing after each trainer.
 - **5:49 FortreeCity_Gym**: 6/10. Winona's gym was fun to climb, with the bird roster (Dodrio, Skarmory, Tropius, Swablu, Pelipper, Swellow) giving a real test, and getting TM92 Brave Bird at the end felt like a reward. But a Ground-only team gets almost nothing from Flying types: Earthquake, Bulldoze and Bone Rush are immune against most of this gym, so I had to lean on Golem's Rock moves, Krookodile's Foul Play and Wormadam's Psybeam, and I lost Golem and Krookodile to Steel Wing and Solar Beam. The team felt strong against normal bosses but the typing made the Flying gym a slog, and I had to switch often. Winona herself kept healing Skarmory with Hyper Potion, which made the fight drag.
 
-## Screens and menus (8)
+## Screens and menus (10)
 
-### ground-average-0-r2x54 (5 badges, playing)
+### ground-average-0-r2x54 (6 badges, playing)
 - **3:32 LavaridgeTown_Gym_1F**: The Pokemon Center PC / box messages say the caught Pokemon was "transferred to SOMEONE'S PC" when the party is full, with no clear hint how to bring it into the team. The aide's trade rule (three non-Ground catches in PC) is only shown when you talk to him, so it is easy to miss. A short note in the party or PC screen showing how many of your-type Pokemon are waiting would help.
 - **3:56 PetalburgCity_WallysHouse**: The `state` quest line ("Next") still shows the older goal (Earn your fifth BADGE) after the badge is won, and the trainer list shows names with no hint of which are beaten. A clearer Next line that names the town and the Gym leader to find would help.
+- **5:58 VerdanturfTown_Mart**: Mart buy list (the clerk's sell list, read with item "?" / the shop menu): all goods are crammed into one line of text with prices, e.g. "GREAT_BALL ¥600, NEST_BALL ¥1000, ...", and the TMs and evolution stones sit behind a second clerk, so you must know to ask for item="TM". Change: show the stock as a vertical list with name, price and a short description, and a note on the TM clerk, so the menu reads at a glance. Also the names use raw ALLCAPS_UNDERSCORE, which is hard to read on the card.
 
-### ground-average-1-r2x54 (5 badges, playing)
+### ground-average-1-r2x54 (6 badges, playing)
 - **0:50 Route116**: Battle FIGHT menu: the four move names are shown with a small type tag and PP, but power and accuracy are hidden until the cursor sits on each move and the info box at the right is read. The type label is a tiny grey tag ("Normal") that is hard to read, and there is no quick way to see a move's type vs the foe's type. Change: show power, accuracy and type in larger text for the highlighted move, and put the foe's types next to its name so the matchup is clear at a glance.
 - **1:13 DewfordTown_Gym**: The TM teach prompt ("Should a move be deleted...") asks for a move slot number (1-4) but nothing on screen shows which slot is which before confirming, so I accidentally made Sandshrew forget Rollout. A quick view of the four moves beside the choice would help.
 - **1:52 MauvilleCity_Gym**: The battle-start tool text and in-battle menus are fine, but the rival/gym-door dialogue asks Yes/No with no indication of what happens next (fight Wally now or later). Consider a short line like "Wally wants a battle" before the box.
+- **5:39 FortreeCity_Mart**: Mart buy list (CB2_BuyMenu): clean white card with dark text and the item description panel on the right, which reads well. Only 6 of the 10 items fit on screen, so the rest (Revive, Super Repel, Wood Mail) are hidden until you scroll, and nothing shows a scroll arrow or item count out of total. Suggest a small up/down arrow or "1/2" page marker at the list edge, and the price shown in the same colour as the name. Otherwise it is clear.
 
 ### ground-average-2-r2x54 (6 badges, playing)
 - **0:31 RustboroCity_Gym**: The party screen after a fight shows only HP bars and "FNT" for fainted members; there is no clear summary of which Pokemon are healthy versus worn down before the next battle. A quick "needs healing" marker on the Pokemon Center prompt would save a trip back and forth.
 - **1:41 DewfordTown_Gym**: The train tool's stop reason is hard to act on: it stops at half HP and reports "Heal it, or lead another" with no hint on which Pokémon is healthiest. A line listing each party member's HP would save a lot of lead/heal calls.
 - **5:53 NewMauville_Inside**: Battle FIGHT move menu: the four moves are plain white-on-tan text with no type colour or icon, and the selected move's type ("Rock") and PP sit in a tiny box at the far right, so it is hard to tell at a glance which move is which type or how strong it is. Please show each move's type as a coloured badge next to its name and display power and accuracy (and maybe a type-effectiveness hint against the foe) in the detail box when a move is highlighted.
 
-## Lost, and asked for help (1)
+## Lost, and asked for help (3)
 
-### ground-average-1-r2x54 (5 badges, playing)
+### ground-average-0-r2x54 (6 badges, playing)
+- **6:48 LilycoveCity**: In Lilycove cove, a Team Aqua member (Wailmer trainer) at the rock blocks the sea to Mossdeep; talking to them only says 'get lost' and no battle starts, and Wailmer's tile can't be walked into.
+
+### ground-average-1-r2x54 (6 badges, playing)
 - **0:55 RustboroCity_PokemonCenter_1F**: After Devon's Pokenav, how do I get to Mauville or Verdanturf from Rustboro? The road says it needs a field move I don't have.
+
+### ground-average-2-r2x54 (6 badges, playing)
+- **6:30 MauvilleCity_Gym**: Mauville Gym leader Wattson is standing in Mauville City, not in his Gym; the Gym interior has no leader, so how do I get the Badge?
 

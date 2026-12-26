@@ -1,0 +1,1 @@
+- [6:30, 6 badges, MauvilleCity_Gym] Mauville Gym leader Wattson is standing in Mauville City, not in his Gym; the Gym interior has no leader, so how do I get the Badge?
