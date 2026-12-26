@@ -82,3 +82,14 @@
 - [7:33, 7 badges, NewMauville_Entrance] (auto) Caught: ORICORIO_POM_POM:49. Party: KILOWATTREL:51 AMPHAROS:55 MANECTRIC:49 EMOLGA:51 BOLTUND:53 GALVANTULA:52.
 - [7:39, 7 badges, NewMauville_Entrance] (auto) Caught: EELEKTRIK:49. Party: KILOWATTREL:52 AMPHAROS:55 MANECTRIC:49 EMOLGA:52 BOLTUND:53 GALVANTULA:53.
 - [7:51, 7 badges, Route110] (auto) Caught: TADBULB:49. Party: KILOWATTREL:52 AMPHAROS:55 MANECTRIC:49 EMOLGA:52 BOLTUND:53 GALVANTULA:53.
+- [8:15, 7 badges, MauvilleCity_PokemonCenter_1F] [7:55, 7 badges, Mauville PC] Sky Pillar trial 2 of 3 done (Eelektross, Mega Ring + Eelektrossite obtained). Swapped Eelektross into party (Manectric to PC). Kilowattrel learned Brave Bird. Next trial: Magnezone guardian in MossdeepCity.
+- [8:19, 7 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: MAGNEZONE:53. Party: KILOWATTREL:53 AMPHAROS:55 EMOLGA:52 BOLTUND:54 GALVANTULA:53 EELEKTROSS:53.
+- [8:20, 7 badges, MossdeepCity] (auto) Caught: MAGNEZONE:53. Party: KILOWATTREL:53 AMPHAROS:55 EMOLGA:52 BOLTUND:54 GALVANTULA:53 EELEKTROSS:53.
+- [8:20, 7 badges, MossdeepCity] [8:05, 7 badges, Mossdeep] Lost to Magnezone guardian once (auto), then Master Ball caught it -> Sky Pillar trial 3 done (Poke Flute, Master Ball). Magnezone in PC box. Next: Sky Pillar.
+- [8:33, 7 badges, SkyPillar_Top] [8:35, 7 badges, SkyPillar_Top] Sky Pillar climbed: Zekrom appeared at top (14,7) and 'set off' (story event, no catch attempt). Next: back to Sootopolis per quest log. Kilowattrel learned Hurricane (dropped Spark).
+- [8:43, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: KILOWATTREL:56 AMPHAROS:57 EMOLGA:54 BOLTUND:56 GALVANTULA:55 EELEKTROSS:54. Theirs: CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57.
+- [8:47, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:47, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: KILOWATTREL:56 AMPHAROS:58 EMOLGA:55 BOLTUND:57 GALVANTULA:55 EELEKTROSS:54.
+- [8:48, 8 badges, SootopolisCity_Gym_1F] [8:48, 8 badges, SootopolisCity_Gym_1F] Beat Juan (auto, 4 of 6 party fainted, close). Rain Badge + Hydro Pump TM95 + Waterfall HM. Next: Victory Road needs 3 legendaries (Kyogre/Groudon/Zekrom-type story; check quest log LEGENDS entry via START > QUESTS > DOWN) and 4 leader rematches. Cave of Origin mentioned by Juan. Party all L54-58, heal before every big fight.
+- [8:57, 8 badges, CaveOfOrigin_B1F] (auto) Caught: RAIKOU:50. Party: BOLTUND:58 AMPHAROS:59 EMOLGA:56 GALVANTULA:56 KILOWATTREL:56 EELEKTROSS:55.
+- [8:58, 8 badges, SootopolisCity_PokemonCenter_1F] [8:58, 8 badges, Sootopolis PC] Caught RAIKOU (Master Ball) in Cave of Origin B1F (legend 1 of 3). Raikou in party slot 6, Emolga to PC. Victory Road needs 3 legends + 4 gym rematches. Next legends: Regice (Route 105 Island Cave), Regirock (Route 111 Desert Ruins), Registeel (Route 120 Ancient Tomb); Route 134 dive opens ruins.

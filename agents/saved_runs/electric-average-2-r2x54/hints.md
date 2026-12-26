@@ -3,3 +3,4 @@
 - [6:54, 7 badges, MossdeepCity_StevensHouse] Steven said to visit his home on Mossdeep island for a gift, but inside Steven's house in Mossdeep he only talks about the underwater cavern. Where is the gift, and where does the story go next after Team Magma and Team Aqua?
 - [7:23, 7 badges, Route128] Quest says dive on Route 126 into Sootopolis and find Wallace in the Cave of Origin; I can't find the Cave of Origin or Wallace from Sootopolis or Route 128 - where is the way?
 - [7:49, 7 badges, NewMauville_Entrance] New Mauville entrance door is locked ("The door is locked") and the Eelektross trial is inside NewMauville_Inside; unclear how to open it.
+- [9:05, 8 badges, Route105] Route 105: where exactly is the dark patch to DIVE for the Island Cave (Regice)? The look map shows only water.

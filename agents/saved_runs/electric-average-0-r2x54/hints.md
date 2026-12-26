@@ -3,3 +3,6 @@
 - [6:07, 5 badges, FortreeCity_PokemonCenter_1F] Lost to Winona at Fortree Gym with a team of electric/bug types at levels 36-40 against her Gligar, Hawlucha, Swablu, Tropius, Pelipper, Swellow at levels 41-45. What should I train or bring?
 - [6:49, 6 badges, JaggedPass] Mt Chimney cable car and Jagged Pass are done, but I can't find the Team Magma hideout entrance now that I have the Magma Emblem; where do I walk?
 - [8:34, 7 badges, SeafloorCavern_Room6] In Seafloor Cavern (Mossdeep, after Dive), where is the Team Aqua boss (Archie) and how do I reach the deeper rooms? The quest log still says to dive to Seafloor Cavern.
+- [9:07, 7 badges, NewMauville_Entrance] New Mauville entrance door is locked (NewMauville_Entrance at 4,1). How do I unlock it for the Eelektross guardian trial?
+- [9:21, 7 badges, MossdeepCity_StevensHouse] Where is the Magnezone guardian trial for the Sky Pillar in Mossdeep? The quest log says Magnezone is waiting in MossdeepCity, but I can't find who gives the trial.
+- [9:51, 8 badges, CaveOfOrigin_B1F] Legends quest says one legendary rests in the Cave of Origin in Sootopolis, but on Cave of Origin B1F and 1F I see no legendary Pokemon; where exactly is it?

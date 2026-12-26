@@ -82,3 +82,12 @@
 - [7:46, 7 badges, SeafloorCavern_Room2] (auto) Caught: STUNFISK:49. Party: AMPHAROS:48 DEDENNE:50 BOLTUND:51 ZEBSTRIKA:49 LUXRAY:55 PAWMOT:49.
 - [7:56, 7 badges, SeafloorCavern_Room3] (auto) Caught: TADBULB:49. Party: LUXRAY:56 DEDENNE:50 BOLTUND:52 ZEBSTRIKA:49 AMPHAROS:49 PAWMOT:49.
 - [7:57, 7 badges, SeafloorCavern_Room3] (auto) Caught: RAICHU_ALOLA:49. Party: LUXRAY:56 DEDENNE:50 BOLTUND:52 ZEBSTRIKA:49 AMPHAROS:49 PAWMOT:50.
+- [8:20, 7 badges, NewMauville_Entrance] (auto) Caught: ORICORIO_POM_POM:49. Party: LUXRAY:58 DEDENNE:51 BOLTUND:53 ZEBSTRIKA:50 AMPHAROS:51 PAWMOT:51.
+- [8:22, 7 badges, NewMauville_Entrance] (auto) Caught: VOLTORB:29. Party: LUXRAY:58 DEDENNE:51 BOLTUND:53 ZEBSTRIKA:50 AMPHAROS:51 PAWMOT:51.
+- [8:27, 7 badges, NewMauville_Entrance] (auto) Caught: EELEKTRIK:49. Party: LUXRAY:58 DEDENNE:51 BOLTUND:54 ZEBSTRIKA:50 AMPHAROS:51 PAWMOT:51.
+- [8:30, 7 badges, NewMauville_Entrance] (auto) Caught: MAGNEMITE:29. Party: LUXRAY:58 DEDENNE:52 BOLTUND:54 ZEBSTRIKA:50 AMPHAROS:51 PAWMOT:51.
+- [8:41, 7 badges, Route110] (auto) Caught: MINUN:49. Party: LUXRAY:58 DEDENNE:52 BOLTUND:54 ZEBSTRIKA:51 AMPHAROS:51 PAWMOT:51.
+- [8:58, 7 badges, MauvilleCity_PokemonCenter_1F] Wallace: Cave of Origin done; Sky Pillar trials: Eelektross (New Mauville, done, joined, now in party slot 6 instead of Pawmot). Next trial guardian Magnezone at Mossdeep. Caught Magnemite, Minun into PC. Sky Pillar door on Route 131.
+- [9:15, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: LUXRAY:60 DEDENNE:53 BOLTUND:55 ZEBSTRIKA:52 AMPHAROS:52 EELEKTROSS:53. Theirs: CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57.
+- [9:19, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:19, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: LUXRAY:61 DEDENNE:54 BOLTUND:56 ZEBSTRIKA:53 AMPHAROS:53 EELEKTROSS:54.
