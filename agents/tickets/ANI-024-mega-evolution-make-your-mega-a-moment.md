@@ -7,7 +7,7 @@ needs_owner: yes
 size: hard
 seen: 34
 found_by: animation-lead
-evidence: sheets /tmp/claude-0/s/907139168822/scratchpad/r3/leads/anim/mega-venusaur.png and /tmp/claude-0/s/907139168822/scratchpad/r3/leads/anim/mega-gardevoir.png, made with /tmp/claude-0/s/907139168822/scratchpad/r3/leads/anim/mega.py (a Mega Stone held, the Ring in the bag, START on the move list); seen = r3x54 games with a player's Mega
+evidence: sheets of Mega Venusaur and Mega Gardevoir, made with a scratch script, pictures kept outside the repository (a Mega Stone held, the Ring in the bag, START on the move list); seen = r3x54 games with a player's Mega
 tokens: 529363
 ---
 
@@ -19,4 +19,33 @@ For the owner, pictures first. The reveal should be the peak: a burst and a scre
 
 ## Log
 - Round 3 (r3x54): filed from the sheet; not yet drawn.
+- Proposal on branch `t/ANI-024`, **not to be merged without the owner's yes**. Three acts (`app/src/monotype/mega_anim.c`,
+  the game's own pictures recoloured, no new art). Charge, 1.2 s: the field goes dark, rings and balls of light close in,
+  the Pokémon shakes, swells and turns white. Reveal, 1.5 s: a hard white cut, then the new form alone at 1.7 times its
+  size before a burst in the team's colour (a foe: its first type's), shake, rings, sparks, the cry after the change, the
+  Mega symbol at twice its size on a pale stone. Landing, 0.4 s: it drops back to its place and the ground shakes.
+- Both lines stand there at once and are read while the animation plays; the second comes with the new form. A boss's first
+  line that ran to three lines stopped the game until A was pressed: it is now written in the narrow letters, in two.
+- Frames from the first line to the move's line, text speed Mid: player's side 882 before, 240 now (14.8 s, 4.0 s); foe's
+  side 984 before, 238 now (16.5 s, 4.0 s).
+- Primal Reversion with an orb and Ultra Burst: scripts untouched. (Primal without an orb, which cannot happen in the
+  game, still falls back on this animation.) Behind a substitute nothing plays, as before, and the lines are waited for.
+- Weak: the large picture is the small one enlarged, so its pixels show; the symbol's own picture is a scribble when
+  large; your Pokémon is still seen from the back; the landing is modest; the sequence cannot be skipped.
+- Looked at frame by frame: Venusaur (player; also double), Sableye (both sides), Metagross and Aggron (foe; Aggron also
+  double). The foe's battle was a wild one told to be Steven's, not a real boss fight. Not heard. Not looked at: other
+  battlefields, weather or terrain, a Pokémon behind a substitute, Rayquaza's line, partner battles.
+- Checks: `make -j4` builds; new test `tests/unit/battle/form_change/monotype_mega_anim.c` (both sides Mega Evolve in a
+  double battle with animations on; everything is back in its place), seen to fail when the field's place is not put back;
+  tests narrowed: "Mega" 20/20, "Primal" 15/15, "Ultra Burst" 5/5; full `make check -j4` exit 0, 5750 passed of 6188,
+  none failed; smoke 55/55; docs check 0 missing.
 - Dec 26, the owner's picks from the three-round report: yes to the new animation (the Mega Evolution sequence, the player's and a boss's). It comes from its proposal branch into dev.
+- Dec 26, the batch cut to what the owner approved (branch `t/ANI-yes`): Brick Break, Aerial Ace, Mud Shot and Knock
+  Off are back to dev's scripts, byte for byte, and the code only they used is gone (their tasks, sprites, palettes,
+  paths and constants; no art or tests of their own). The other 17 moves and the Mega sequence are as proposed.
+  Checks: `make -j4` builds; full `make check -j4` exit 0, 5752 passed of 6190, none failed; smoke 55/55; "Move
+  Animations" tests narrowed to Brick Break, Aerial Ace, Mud Shot, Knock Off, Rock Slide, Acrobatics and Foul Play,
+  11/11 (narrowing reverted); docs check 0 missing. Sheets, player's side: the four restored moves 303, 205, 293 and
+  199 frames as before; 16 approved moves as long as their proposals recorded, Zen Headbutt (none recorded) 241;
+  Venusaur's Mega 240 frames, looked at. Not looked at: the foe's side, the foe's Mega, doubles by eye. Pictures kept
+  outside the repository.

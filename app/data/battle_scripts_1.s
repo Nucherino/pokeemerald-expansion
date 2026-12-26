@@ -2606,6 +2606,20 @@ BattleScript_MegaEvolution::
 	flushtextbox
 	printstring STRINGID_MEGAEVOREACTING
 BattleScript_MegaEvolutionAfterString:
+	@ Monotype: no waiting round the animation. It plays under the first line and brings the second one with it
+	@ (src/monotype/mega_anim.c). Behind a substitute nothing plays, and the lines are waited for as before.
+	jumpifvolatile BS_SCRIPTING, VOLATILE_SUBSTITUTE, BattleScript_MegaEvolutionUnseen
+	waitmessage 1
+	handleformchange BS_SCRIPTING, 0
+	playanimation BS_SCRIPTING, B_ANIM_MEGA_EVOLUTION
+	waitanimation
+	handleformchange BS_SCRIPTING, 1
+	printstring STRINGID_MEGAEVOEVOLVED
+	waitmessage B_WAIT_TIME_SHORTEST
+	switchinabilities BS_SCRIPTING
+	effectsafterformchange
+	end3
+BattleScript_MegaEvolutionUnseen:
 	waitmessage B_WAIT_TIME_LONG
 	handleformchange BS_SCRIPTING, 0
 	playanimation BS_SCRIPTING, B_ANIM_MEGA_EVOLUTION

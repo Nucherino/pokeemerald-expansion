@@ -23,4 +23,17 @@ Show each alternative to the owner as a sheet and GIF next to today's (`uv run t
 
 ## Log
 - Round 3 (r3x54): Brick Break 63 uses in 11 games. `seen` is now the games of all three rounds together.
+- Proposal on branch `t/ANI-011`, **not to be merged without the owner's yes**. Two quick jabs, then a great red hand
+  rises over the foe, trembles and comes down: inversion, platforms jolt, the foe is flattened, brick bursts out.
+- Screens still break: with Reflect the wall stands until the hand lands, then shatters (checked by writing Reflect
+  into memory; player's side). Psychic Fangs and Raging Bull share `BreakScreens`, which is unchanged.
+- Frames: 303 before, 245 now; foe side 339 before, 281 now; with Reflect 381 before, 307 now.
+- Weak: the hand (the game's chop picture at twice the size, blocky) hides the foe while it is raised and lands;
+  the dim field is a muddy brown.
+- Not script only: sprites and tasks are in `app/src/monotype/battle_anim.c` (block "Contact and slash moves"),
+  the game's own pictures, recoloured and scaled in code; no new art or sounds. Looked at: sheets before and after,
+  both sides, Dragonite and Ampharos only. Not looked at: doubles by eye (only the leak tests), contests, other
+  backgrounds, other back sprites. Not heard. Pictures in the session's `r2/aniA/`; side by side `ani-brick_break.gif`.
+- Checks for the batch: "Move Animations" tests narrowed to the six moves and switched on, 11/11 (narrowing
+  reverted); smoke 55/55; docs check 0 missing; full `make check -j4` exit 0, 5747 passed of 6185, none failed.
 - Dec 26, the owner's picks from the three-round report: Brick Break keeps its current animation. Dropped; the proposal is not taken from its branch.

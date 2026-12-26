@@ -25,4 +25,16 @@ Show each alternative to the owner as a sheet and GIF next to today's (`uv run t
 ## Log
 - Round 2 (r2x54): 27 uses in 9 games.
 - Round 3 (r3x54): Take Down 68 uses in 12 games. `seen` is now the games of all three rounds together.
+- Proposal on branch `t/ANI-011`, **not to be merged without the owner's yes**. The user draws back and trembles,
+  charges with afterimages and dust, hits with a colour inversion, three splats and jolting platforms; the foe is
+  squeezed and thrown back; the user bounces off, flashes red with a splat (the recoil) and goes home.
+- Frames, announcement to the end of the HP bar: 251 before, 219 now; foe side 289 before, 257 now.
+- Weak: your own back sprite can only thrust sideways, so the contact is carried by the splats; a pale dim field;
+  on the foe's side the attacker covers most of your Pokémon for a few frames.
+- Not script only: sprites and tasks are in `app/src/monotype/battle_anim.c` (block "Contact and slash moves"),
+  the game's own pictures, recoloured and scaled in code; no new art or sounds. Looked at: sheets before and after,
+  both sides, Dragonite and Ampharos only. Not looked at: doubles by eye (only the leak tests), contests, other
+  backgrounds, other back sprites. Not heard. Pictures in the session's `r2/aniA/`; side by side `ani-take_down.gif`.
+- Checks for the batch: "Move Animations" tests narrowed to the six moves and switched on, 11/11 (narrowing
+  reverted); smoke 55/55; docs check 0 missing; full `make check -j4` exit 0, 5747 passed of 6185, none failed.
 - Dec 26, the owner's picks from the three-round report: yes to the new animation (Take Down). It comes from its proposal branch into dev.
