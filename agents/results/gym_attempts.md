@@ -14,7 +14,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 2 | 2.3 | 1.3 | 0.0 |
 | WINONA | 3 | 2 | 1.7 | -3.3 | 3.7 |
 | TATE_AND_LIZA | 3 | 2 | 1.3 | -0.3 | 9.7 |
-| JUAN | 3 | 0 | 2.0 | 0.0 | 41.0 |
+| JUAN | 3 | 0 | 2.0 | 0.0 | 35.0 |
+| TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 3.0 | 2.0 |
+| ROXANNE rematch | 2 | 1 | 1.5 | 5.5 | 3.5 |
+| BRAWLY rematch | 2 | 1 | 2.0 | 6.5 | 0.0 |
+| FLANNERY rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
 
 ## poison-average-0-r3x54
 
@@ -57,6 +61,27 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 2: won** (+0 above; before: 27 wild, 0 trainers, 23 min)
   - VENUSAUR:59 GENGAR:54 DRAGALGE:51 BEEDRILL:55 ARBOK:54 NIDORINA:59
   - against CRAWDAUNT:58 LUDICOLO:58 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59
+- **TATE_AND_LIZA rematch, try 1: won** (+3 above; before: 2 wild, 5 trainers, 32 min)
+  - BEEDRILL:58 GENGAR:57 DRAGALGE:54 NIDORINA:61 ARBOK:58 VENUSAUR:61
+  - against CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **ROXANNE rematch, try 1: lost** (+4 above; before: 0 wild, 1 trainers, 3 min)
+  - BEEDRILL:59 GENGAR:57 DRAGALGE:55 NIDORINA:62 ARBOK:59 VENUSAUR:62
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **ROXANNE rematch, try 2: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - VENUSAUR:62 GENGAR:58 DRAGALGE:55 NIDORINA:62 ARBOK:60 BEEDRILL:59
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: lost** (+5 above; before: 0 wild, 0 trainers, 1 min)
+  - VENUSAUR:63 GENGAR:58 DRAGALGE:56 NIDORINA:63 ARBOK:60 BEEDRILL:60
+  - against MEDICHAM:56 HAWLUCHA:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **BRAWLY rematch, try 2: lost** (+5 above; before: 0 wild, 0 trainers, 2 min)
+  - GENGAR:59 VENUSAUR:63 DRAGALGE:56 NIDORINA:63 ARBOK:61 BEEDRILL:60
+  - against MEDICHAM:56 HAWLUCHA:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **BRAWLY rematch, try 3: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - GENGAR:59 VENUSAUR:64 DRAGALGE:56 NIDORINA:63 ARBOK:61 BEEDRILL:60
+  - against MEDICHAM:56 HAWLUCHA:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **FLANNERY rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 2 min)
+  - GENGAR:59 VENUSAUR:64 DRAGALGE:57 NIDORINA:63 ARBOK:62 BEEDRILL:61
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
 
 ## poison-average-1-r3x54
 
@@ -95,6 +120,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against CRAWDAUNT:58 LUDICOLO:58 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59
 - **JUAN, try 2: lost** (+0 above; before: 0 wild, 0 trainers, 1 min)
   - NIDORINO:55 NIDOQUEEN:59 SKUNTANK:54 ARBOK:55 TOXICROAK:55 MUK_ALOLA:51
+  - against CRAWDAUNT:58 LUDICOLO:58 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59
+- **JUAN, try 3: lost** (+2 above; before: 7 wild, 4 trainers, 18 min)
+  - NIDOQUEEN:61 MUK_ALOLA:53 SKUNTANK:55 ARBOK:57 TOXICROAK:57 NIDORINO:56
+  - against CRAWDAUNT:58 LUDICOLO:58 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59
+- **JUAN, try 4: lost** (+3 above; before: 11 wild, 0 trainers, 12 min)
+  - NIDOQUEEN:62 MUK_ALOLA:54 SKUNTANK:56 ARBOK:58 TOXICROAK:57 NIDORINO:57
   - against CRAWDAUNT:58 LUDICOLO:58 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59
 
 ## poison-average-2-r3x54
@@ -135,3 +166,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: lost** (-2 above; before: 22 wild, 30 trainers, 84 min)
   - ARBOK:57 NIDORINA:54 VENOMOTH:52 GLOOM:51 MUK_ALOLA:50 TOXICROAK:50
   - against CRAWDAUNT:58 LUDICOLO:58 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59
+- **JUAN, try 2: won** (+0 above; before: 7 wild, 2 trainers, 26 min)
+  - ARBOK:59 NIDORINA:55 VENOMOTH:53 GLOOM:53 MUK_ALOLA:52 TOXICROAK:52
+  - against CRAWDAUNT:58 LUDICOLO:58 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59
+- **ROXANNE rematch, try 1: won** (+7 above; before: 7 wild, 9 trainers, 58 min)
+  - GLOOM:57 NIDORINA:60 MUK_ALOLA:57 VENOMOTH:58 ARBOK:65 TOXICROAK:58
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - ARBOK:65 NIDORINA:60 MUK_ALOLA:58 VENOMOTH:59 GLOOM:58 TOXICROAK:59
+  - against MEDICHAM:56 HAWLUCHA:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58

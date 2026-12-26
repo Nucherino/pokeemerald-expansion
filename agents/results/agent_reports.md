@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 12:04
+# Agent reports, Dec 26 12:19
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -7,7 +7,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### poison-average-0-r3x54 (8 badges, playing)
 - **0:36 RustboroCity_Gym**: In Roxanne's battle the first Geodude was announced as "The opposing Amaura fainted!" (wrong species name in the battle text).
 
-### poison-average-2-r3x54 (7 badges, playing)
+### poison-average-2-r3x54 (8 badges, playing)
 - **8:48 SootopolisCity**: In Sootopolis City, an Expert NPC stands at (31,18), the only path north to the Cave of Origin entrance (31,16). He says a line about two awakened Pokémon and then stays put; walking into him does nothing and he never moves, so the cave is blocked. Tried waiting and interacting again. (Juan's gym stays unreachable until the Wallace/Steven area finishes too, check if this blocks the story.)
 
 ## Issues (6)
@@ -16,7 +16,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:01 Route106**: Brawly's Gym: lost twice with Ivysaur L19, Ekans L17, two Nidorina L16 against Meditite 14, Hawlucha 14, Machop 13, Makuhita 16. Poison-type team has no good answer to Fighting/Psychic/Flying types, and the Gym's Fighting moves hit hard; the team seems underleveled or the type matchup is very hard for a monotype Poison run.
 - **7:57 DewfordTown_PokemonCenter_1F**: The Gengar guardian on AbandonedShip_Deck is far stronger than its level suggests: one Shadow Ball knocked out a full-HP Arbok (Lv50, 134 HP), and it dealt ~118 to Beedrill. The trial gives no warning and no chance to prepare, and the Gengar was then caught into the team with Gengarite. Maybe scale the guardian or warn the player.
 
-### poison-average-2-r3x54 (7 badges, playing)
+### poison-average-2-r3x54 (8 badges, playing)
 - **1:30 PetalburgCity_Gym**: Petalburg Gym: Norman says 'Those doors open at four BADGES' but the gym is not locked behind a visible door or message at the entrance; the rule is only told in dialogue after walking in, so it's easy to waste a trip. Maybe the sign/door should say so.
 - **3:51 PetalburgCity_PokemonCenter_1F**: Norman's Linoone uses Belly Drum and then one-shots my whole team (Slash/Headbutt took 85-98 HP Pokémon out in one hit, Facade from Slaking also one-shot a 108 HP Nidorina). Gym Leader Norman's team feels far stronger than the level 29-34 it shows; lost twice to it at Lv33-35 with full HP. Belly Drum on Normal types plus Facade looks like a difficulty spike with no counterplay except Fighting moves.
 - **4:36 MauvilleCity_PokemonCenter_1F**: Rival battle on Route 119 (after the rematch): the battle ended in a whiteout when my last Pokemon fainted; my party had been drained to 3 HP after a run of hits; the Slowbro Galar used Earthquake (super effective on Nidorina) and my fainted Venomoth was not replaced. Also the 'Quitting the battle is the same as losing' prompt appeared on a wild-looking Slowbro, which made fleeing impossible; the trainer kept the win money.
@@ -24,7 +24,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (18)
+## Reviews (19)
 
 ### poison-average-0-r3x54 (8 badges, playing)
 - **0:36 RustboroCity_Gym**: 8/10 for the stretch from the start to the Stone Badge: the pace is brisk, the trainers on the early routes give steady XP, and the Exp Share keeps the whole team levelling. The all-Poison theme is charming (the trainers even remark on it), but the poison-type pool on Hoenn's early routes is very thin, so after two catches I had only Ivysaur and Ekans and nothing to rotate in. Roxanne's Geodude and Nosepass fell to Razor Leaf with no real danger, so the first Gym felt fair but easy for a grass-type team. Granite Cave is closed until Cut, which splits the early map. The team felt powerful against the early bosses, but more poison-type catches on the early routes would make the monotype goal achievable.
@@ -41,7 +41,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:02 FortreeCity_Gym**: 8/10: Fortree's gym was the first real wall since Norman, and the fight felt earned rather than cheap. The Route 120 trainer gauntlet is fun for levelling, though one Nidoqueen fainted there after a long string of battles. Winona's flying team is strong: Swellow at Lv45 with Facade and Roost out-sustains a poison team, and Chatter confusion wrecked Skuntank twice. Our monotype team felt powerful with Ice Beam and Thunderbolt coverage, but few moves hit Flying hard, so several Pokémon came down to 3-30 HP before the win. The Brave Bird TM and the Feather Badge reward were a nice touch.
 - **6:54 MossdeepCity_PokemonCenter_1F**: 8/10: the stretch from Mt Pyre through Lavaridge and Slateport to the Mossdeep twins was fun, with a steady rhythm of gyms, hideouts and Surf routes. The Mossdeep double battle was tough: Tate and Liza's Chimecho, Gardevoir and Solrock with sunlight pressure took out Arbok, and I had to bring in a 42 HP Nidoqueen with no other healthy member to choose from in that slot. Calm Mind as a TM reward and the Mind Badge's Dive field use are nice touches. The team felt powerful for most fights, but a double battle with two strong specials and sun is where poison types get stretched thin.
 
-### poison-average-2-r3x54 (7 badges, playing)
+### poison-average-2-r3x54 (8 badges, playing)
 - **1:05 RustboroCity_Gym**: 8/10. The stretch from Littleroot to the first badge was fun: a mono-Poison team that is weak early (Poison Sting is barely useful) made grinding and TM choices matter, and Venoshock and Water Pulse changed fights a lot. Dragging parts: the trainer gauntlet on Route 104, Petalburg Woods and Route 116 is long, and Tommy at the Rustboro gym door beat my team once with no warning. The team felt OK against Roxanne once Water Pulse came in (Nosepass went down in two hits), but poison-only options against Rock and Ground leaders are thin, so a water TM from the Mart was the key.
 - **1:25 DewfordTown_Gym**: 6/10. Fun so far: the poison-only challenge gives each catch a reason, and Roxanne and Brawly were fair fights that a leveled Mareanie and Nidorina could win. It dragged in the gym-approach trainers (Dewford's gym hall took Mareanie from full to 17 HP before the leader, so you must heal twice), and the chase for Mr. Briney was confusing: he wanders the cottage and his talk-to target shifted until I found him. The team felt powerful against Brawly's Meditite and Machop, but Nidorina fainted to the whole gym, and with only three Pokémon and a narrow type pool, a single bad matchup (May's Psychic Spoink beat Mareanie in one turn of Rustboro's rematch) feels punishing.
 - **2:12 MauvilleCity_Gym**: 8/10 for the Mauville gym run so far: Wattson's rigged-door gym is fun, and the poison-only team is a real challenge with a few close wins. Monotype gating makes catching the right poison types feel important, and the Professor's aide trade is a nice touch. Wattson's Manectric and Chinchou were tough but fair, with Gloom's Giga Drain helping against water/electric. Gym trainers in a row with no healing spot in between made the run tiring. Overall the team felt capable against bosses at around level 25.
@@ -49,8 +49,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:08 PetalburgCity_WallysHouse**: 6/10. The Balance Badge fight was the high point: Slaking's Truant gave free turns, and Arbok's Intimidate and Linoone's Belly Drum made for a tense finish. The stretch dragged: Norman's all-Normal team beat a poison team five times, since poison is neutral to Normal and only Fighting (Toxicroak's Brick Break, bought late) hits hard. Our team felt strong on paper, but the type coverage was thin against Normal bosses, and Bug Buzz was blocked by Loudred's Soundproof, which was confusing.
 - **5:12 FortreeCity_Gym**: 8/10. The stretch from Norman through the Route 119 rivals to Winona was fun: Norman's Linoone and Slaking were a real puzzle, and Winona's flyers (Pelipper, Chatot, Swellow, Tropius, Swablu) felt like a proper test for a Poison team. Surf, Fly and the Exp Share made the grind feel less dull. Rival May's Psychic team (Slowbro Galar, Alakazam) was punishing for a pure Poison team, and I lost to it once. Our team felt powerful with Venoshock doubling on poisoned foes and Sludge Bomb hitting hard, but Psychic and Ground checks are thin.
 - **6:59 MossdeepCity_Gym**: 8/10 - The Poison team is a fun way to play, and the Mossdeep twins' gym was a good fight with a clear Psychic theme. Psychic-heavy leaders (Gardevoir, Grumpig, Lunatone) hit my team very hard, and Toxicroak at 153 HP was knocked out in one Psychic, which felt harsh even though it's a fair type matchup. Solid rewards: the Mind Badge, TM45 and the Abandoned Ship lead for the next step. My team felt strong enough but needed a Dark or Fairy type to stand up to the Psychic bosses.
+- **8:56 SootopolisCity_Gym_1F**: 8/10. The eighth badge with Juan felt earned: his Kingdra and Ludicolo were a real fight, and one Max Potion turn saved the run. The Sootopolis legendary trial chain (Sky Pillar, Dragalge trial) was fun and the story beats land. The grind is long: my Monotype team sat at 50-57 while Juan's team was 56-59, and I lost once before winning. Poison has good answers (Sludge Bomb vs grass and water, Crunch), but Gloom and Nidorina fainted fast, so the team felt less powerful against strong bosses than I'd like.
 
-## Screens and menus (13)
+## Screens and menus (14)
 
 ### poison-average-0-r3x54 (8 badges, playing)
 - **0:36 RustboroCity_Gym**: The START menu lists POKéDEX, POKéMON, BAG, Aaa (trainer card), SAVE, OPTION, with no DexNav entry, so the screen the prompt asked about is not there to inspect. The menu is clear as a list, but the trainer-card entry is just named "Aaa", which is the player's name and reads like a bug. I'd label it "TRAINER CARD" and add a DexNav or wild-area finder entry if that feature exists.
@@ -65,13 +66,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:02 FortreeCity_Gym**: Battle move-learn prompt: when a Pokémon already knows four moves, the "Should another move be forgotten" screen is only reachable through a raw key sequence; the message gives no visible list of the choices or which key does what. A simple on-screen Yes/No plus the four current moves with their PP would be clearer.
 - **6:54 MossdeepCity_PokemonCenter_1F**: Pokédex, Beedrill entry (INFO page): the screen is clear and the header reads well ("Seen 159 Own 13 Poison caught 12/81"), and the AREA map with markers is easy to follow. The one thing that confuses: Beedrill is marked seen but not owned, so the INFO page shows ????? POKéMON, ??'??" and an empty description box with no hint of how to unlock it. The change I'd want: a short grey line such as "Catch one to see its description" in that empty box, plus a count of Poison species still unseen in the list.
 
-### poison-average-2-r3x54 (7 badges, playing)
+### poison-average-2-r3x54 (8 badges, playing)
 - **2:12 MauvilleCity_Gym**: The PC via the professor's aide: the aide's text says 'three non-POISON Pokémon in your PC', but the PC screen just says 'none' with no hint of how to get them there. Clearer: show the count of qualifying Pokémon on the aide screen.
 - **3:28 LavaridgeTown_PokemonCenter_1F**: The `go` reply "No way to them from this spot now" for a Gym Leader gives no route. A short hint (e.g., "the way is through the basement stairs") would make the Gym maze clearer.
 - **4:08 PetalburgCity_WallysHouse**: START menu: the entry for the Trainer Card is labelled with the player's name ("Aaa") instead of "TRAINER" or "CARD", so it reads like an unknown option next to POKéDEX, POKéMON, BAG, POKéNAV. Change: label it "TRAINER" (or show an icon), and add small icons to each entry, as a modern menu would. Otherwise the menu is clear and easy to read.
 - **5:12 FortreeCity_Gym**: Party screen (START > POKéMON): it is clear and the white cards with type chips and HP bars read well. Hard to use: the START menu cursor remembers its last spot and SAVE sits right under Aaa, so my quick key presses opened the save prompt twice; and the save asks "overwrite?" with no hint that it is harmless. Change: show HP as numbers beside each bar (current/max, not only the bar, which is hard to read at 23/139), and add a confirm line for SAVE or reset the cursor to POKéMON when START is opened.
+- **8:56 SootopolisCity_Gym_1F**: Bag screen during battle: item names and PP are small and the pocket labels are hard to tell apart when several TMs and HMs are owned. A clearer layout with item descriptions shown on selection would help players find Max Potion or Revive quickly in the middle of a boss fight.
 
-## Lost, and asked for help (7)
+## Lost, and asked for help (9)
 
 ### poison-average-0-r3x54 (8 badges, playing)
 - **7:39 SootopolisCity_PokemonCenter_1F**: In Sootopolis City, the Gym door is shut and the quest says to find WALLACE in the CAVE OF ORIGIN after diving on Route 126; I cannot find a way to the Cave of Origin from the city on foot or Surf.
@@ -81,8 +83,10 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### poison-average-1-r3x54 (7 badges, playing)
 - **8:34 AbandonedShip_Deck**: Where is the Gengar trial guardian for the Sky Pillar on the Abandoned Ship (Route 108), and how do I reach it?
 
-### poison-average-2-r3x54 (7 badges, playing)
+### poison-average-2-r3x54 (8 badges, playing)
 - **6:28 SlateportCity**: Slateport: the quest says Captain Stern needs me at the harbor, but I can't find him; the sea route to Mossdeep is blocked.
 - **7:28 Route128**: Dove at Route 128 to Underwater_SeafloorCavern (small pool with Team Aqua's stolen submarine hull, dead end). No Archie or Aqua fight triggered. Where is Seafloor Cavern's Team Aqua event?
 - **8:13 AbandonedShip_Deck**: Where is the wild Gengar guardian on Abandoned Ship (Route 108) deck? I can't see it near the spot where I lost to it at deck (13,11); the deck area around is walled off from the east part.
+- **9:08 CaveOfOrigin_1F**: Legends quest: 'One rests in the CAVE OF ORIGIN in SOOTOPOLIS CITY' but Cave of Origin B1F and 1F show no legendary Pokémon or path onward (only dead ends and Aqua grunts). Where exactly is that legend and how do I reach it?
+- **9:32 MarineCave_End**: In MarineCave_End, the water pool north of me (9,25) cannot be entered; I have the Rain Badge and Surf; how do I reach the legendary in the pool?
 
