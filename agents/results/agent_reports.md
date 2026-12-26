@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 11:33
+# Agent reports, Dec 26 11:48
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -21,14 +21,15 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (16)
+## Reviews (17)
 
-### fire-average-0-r3x54 (6 badges, playing)
+### fire-average-0-r3x54 (7 badges, playing)
 - **0:46 RustboroCity_Gym**: 6/10. The fire-only run is a real challenge: Roxanne's Rock and Ground types resist Ember, so I had to lean on Dragon Breath, Bite and Potions and nearly lost Charmeleon to a paralysed Nosepass. Training on Route 104 was steady and the Exp Share kept the bench levelled. The team feels powerful only when it finds the right move; Fire types have few answers to Rock, and the choice of catches on this route is thin. Roxanne's gym itself is fair and the Stone Badge arrived cleanly.
 - **1:54 DewfordTown_Gym**: 8/10: Brawly's fight was fun once I had the right move; his Fighting team felt fair, and Fake Out and Bulk Up made me think rather than mash. Dragging: Route 104 wild Pokémon are L16, far too weak for a L25 team, so training between badges means walking to higher-level areas first. My fire-only team felt boxed in: Rock Tomb is 2x on every Fire type and there are few Fire Pokémon to catch early. The Mart's TM list was clear, and Aerial Ace (Flying, 2x on Fighting) made the difference and felt powerful against a strong leader.
 - **2:30 MauvilleCity_PokemonCenter_1F**: 8/10 so far. Mauville Gym's door traps and the Wally rival scene were fun, and Wattson's team was a fair fight for an all-Fire squad, though Charmeleon fainted on the way. The Fire-only restriction makes each catch feel meaningful, but there are few wild Fire types early so the team is thin at four. The Dynamo Badge plus Volt Switch reward feels good; the Gym Leader gave a clear payoff.
 - **3:49 LavaridgeTown_Gym_1F**: 8/10. The stretch from Mauville through Fiery Path, Meteor Falls and Lavaridge was fun: catching Houndoom, Turtonator, Pansear and Nosepass along the way gave the team variety, and the fire-only rule makes each catch feel meaningful. Flannery was a real fight: I lost the first try to Ponyta, Camerupt, Numel, Slugma and Torkoal, and only won the second time by switching to Turtonator, which resists Fire, and healing it mid-battle. The team felt powerful but not dominant; Fire-on-Fire is resisted, so Rock Tomb, Dragon Pulse and resist-switching carried the fight. The lack of Water, Ground and Rock partners made the Gym feel like a puzzle, which is fine, but a few more Fire catches earlier would have made the first attempt less punishing.
 - **4:00 PetalburgCity_WallysHouse**: 6/10. Since Lavaridge the story has been light on tension and the road to Petalburg was long; the flight helped. Petalburg Gym's trainers were a slog: Randall's Swellow, Alexia's Wigglytuff and Jody's Zangoose took out Houndoom and Charmeleon before Norman, so a fire-only team gets worn down before the leader. Norman's battle was winnable but long (25 turns on auto) and it fainted three of my Pokémon, so the team felt sturdy against regular trainers but not dominant against the leader's Normal types. The father-and-son scene and the Surf/Facade rewards were a nice moment.
+- **6:43 MossdeepCity_Gym**: 8/10. The Fire-only run is fun: Charizard, Darmanitan and Houndoom carry most fights, and Dark Pulse from Houndoom was a clean answer to the psychic gym. The Mossdeep twins were a memorable double battle with a good intro, though 'Gym' from a town resolves to the Trick House and the real gym takes some hunting. Growlithe folds quickly to psychic and fighting moves, so a Fire-only team needs Dark or Ground/Rock coverage to be safe.
 
 ### fire-average-1-r3x54 (5 badges, playing)
 - **1:56 RustboroCity_Gym**: 6/10 for the stretch since the start: the Roxanne gym was a grind of five attempts, and the fire-only team felt badly matched because Geodude, Amaura and Nosepass all resist Fire and Normal, so most of our moves hit for half damage and Nosepass's Rock Throw did 24-26 a turn. Winning came only by switching in a dark move, burning the Nosepass and using Flame Wheel, which felt clever but also like luck. Team power against bosses felt low at this point because only three Pokémon were on hand and Potions could not keep up with a super-effective attacker. Fun moments were the burn finish and the Stone Badge; the long retries and the lack of an early Fire-neutral option dragged.
@@ -47,7 +48,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (10)
 
-### fire-average-0-r3x54 (6 badges, playing)
+### fire-average-0-r3x54 (7 badges, playing)
 - **0:56 RustboroCity**: Battle FIGHT move menu: the four moves show names only, and the move's type and power appear only as a small tag beside PP for the highlighted move (here 'Normal' for Scratch), with no power or effectiveness. Trying to pick the right attack against a Rock or Ice foe means cycling each move. Change: show type colour chips next to every move name, plus power and PP, so a fire-only player can see at a glance which move is super effective.
 - **1:54 DewfordTown_Gym**: The TM-teach prompt: after picking Forget with a number, the game shows "1, 2, and… … … Poof!" with no list of the moves being forgotten, so it's easy to forget the wrong move (I replaced Vulpix's Ember instead of Tail Whip). Change: show the four current moves with their numbers on the prompt, or a "Which move to forget?" menu with move names, before the Poof.
 - **1:54 DewfordTown_Gym**: Pokédex list screen: the header "Seen 40 Own 4 Fire caught 4/81" is cryptic (what is 81, and is it Fire-type entries only?), and unseen entries show as bare numbers with dashes, so the list looks half-empty. Change: label the counter "Fire Pokémon caught: 4 of 81" and show a clearer "seen / caught" marker per entry; the A INFO prompt should also open the info page on the first press (it did not for me).
@@ -65,7 +66,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Lost, and asked for help (7)
 
-### fire-average-0-r3x54 (6 badges, playing)
+### fire-average-0-r3x54 (7 badges, playing)
 - **0:46 RustboroCity_PokemonCenter_1F**: Next says 'There is trouble in RUSTBORO CITY. Walk by ROXANNE's GYM before you set off for DEWFORD TOWN.' I am healed in the Rustboro Pokemon Center; where is the trouble and who causes it?
 
 ### fire-average-1-r3x54 (5 badges, playing)

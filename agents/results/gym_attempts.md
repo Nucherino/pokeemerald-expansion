@@ -13,6 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 0 | 2.3 | 2.0 | 18.3 |
 | NORMAN | 3 | 3 | 1.0 | 1.7 | 0.3 |
 | WINONA | 2 | 1 | 1.5 | -2.0 | 13.0 |
+| TATE_AND_LIZA | 1 | 1 | 1.0 | -2.0 | 4.0 |
 
 ## fire-average-0-r3x54
 
@@ -46,6 +47,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-4 above; before: 5 wild, 28 trainers, 65 min)
   - VULPIX:38 GROWLITHE:37 DARMANITAN_STANDARD:39 CHARIZARD:41 HOUNDOOM:36 TURTONATOR:38
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (-2 above; before: 4 wild, 48 trainers, 89 min)
+  - CHARIZARD:49 GROWLITHE:45 DARMANITAN_STANDARD:46 HOUNDOOM:43 CHARCADET:44 TURTONATOR:45
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
 
 ## fire-average-1-r3x54
 
