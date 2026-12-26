@@ -12,7 +12,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 3 | 1.0 | 4.0 | 3.0 |
 | FLANNERY | 3 | 1 | 2.3 | 0.3 | 9.0 |
 | NORMAN | 3 | 2 | 1.7 | 2.3 | 20.0 |
-| WINONA | 2 | 0 | 2.0 | -3.0 | 14.0 |
+| WINONA | 3 | 1 | 1.7 | 0.0 | 12.3 |
+| TATE_AND_LIZA | 1 | 0 | 2.0 | -3.0 | 15.0 |
 
 ## rock-average-0-r3x54
 
@@ -37,6 +38,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 3: won** (+5 above; before: 28 wild, 0 trainers, 17 min)
   - GOLEM:40 GOLEM:38 BONSLY:38 GOLEM:38 GRAVELER:37 NACLSTACK:37
   - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (+1 above; before: 5 wild, 47 trainers, 108 min)
+  - GARGANACL:43 GOLEM:44 BONSLY:44 GOLEM:44 GOLEM:46 GOLEM:46
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## rock-average-1-r3x54
 
@@ -70,6 +74,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (-3 above; before: 11 wild, 4 trainers, 18 min)
   - RAMPARDOS:34 LYCANROC_MIDDAY:41 ROGGENROLA:41 COALOSSAL:40 GOLEM_ALOLA:41 GOLEM:42
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: lost** (-3 above; before: 5 wild, 36 trainers, 86 min)
+  - GOLEM:48 LYCANROC_MIDDAY:47 ROGGENROLA:49 COALOSSAL:46 RAMPARDOS:42 GOLEM_ALOLA:48
+  - against CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **TATE_AND_LIZA, try 2: won** (-3 above; before: 10 wild, 0 trainers, 12 min)
+  - GOLEM_ALOLA:49 LYCANROC_MIDDAY:47 ROGGENROLA:49 COALOSSAL:47 RAMPARDOS:43 GOLEM:49
+  - against CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
 
 ## rock-average-2-r3x54
 
@@ -102,4 +112,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
 - **WINONA, try 1: lost** (-3 above; before: 6 wild, 33 trainers, 75 min)
   - KLAWF:38 GOLEM:42 GIGALITH:38 LAIRON:36 ROGGENROLA:41 RAMPARDOS:38
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 2: won** (+2 above; before: 12 wild, 27 trainers, 61 min)
+  - KLAWF:43 RAMPARDOS:44 GIGALITH:42 ROGGENROLA:45 LAIRON:41 GOLEM:47
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
