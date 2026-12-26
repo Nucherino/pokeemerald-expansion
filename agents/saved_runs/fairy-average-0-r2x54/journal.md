@@ -77,3 +77,11 @@
 - [7:16, 6 badges, Route120] (auto) Caught: COMFEY:42. Party: SYLVEON:44 TOGETIC:49 CLEFAIRY:50 CLEFAIRY:47 GRANBULL:50 AZUMARILL:51.
 - [7:20, 6 badges, LilycoveCity] [7:20 run taken over, LilycoveCity, 6 badges] Party: Sylveon45, Togetic49, Clefairy50, Clefairy47, Granbull51, Azumarill52. Next: Team Aqua in Lilycove cove (Surf), then Mossdeep.
 - [7:39, 6 badges, MossdeepCity_PokemonCenter_1F] [7:40] Beat Aqua hideout (Lilycove, Matt). Aqua boss fled by sea. Reached Mossdeep, healed. Next: Mossdeep Gym (Tate&Liza, psychic). Brick Break (Granbull) and Aqua Tail good vs rock/psychic.
+- [7:54, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SYLVEON:47 TOGETIC:52 CLEFAIRY:52 CLEFAIRY:49 GRANBULL:52 AZUMARILL:54. Theirs: CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52.
+- [7:59, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:59, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SYLVEON:48 TOGETIC:52 CLEFAIRY:52 CLEFAIRY:50 GRANBULL:54 AZUMARILL:55.
+- [8:00, 7 badges, MossdeepCity_Gym] [7:55, 7 badges, MossdeepCity_Gym] Won MIND badge (Tate&Liza) with auto; got TM45 Calm Mind. Next: Route 117 Rapidash guardian (Valerie's call), then Sootopolis/Victory Road. Heal at Mossdeep Center before moving on.
+- [8:11, 7 badges, MossdeepCity_PokemonCenter_1F] [8:11, 7 badges, Steven's house Mossdeep] Beat Maxie/Tabitha at Space Center with Steven (Clefairy+Azumarill). Got HM08 Dive from Steven. Next: Dive on Route 128 to Seafloor Cavern (Aqua). Party: Sylveon48 Togetic52 Clefairy53 Clefairy51 Granbull54 Azumarill56.
+- [8:29, 7 badges, SeafloorCavern_Entrance] (auto) Caught: MILOTIC:49. Party: SYLVEON:50 TOGETIC:54 CLEFAIRY:55 CLEFAIRY:52 GRANBULL:55 AZUMARILL:57.
+- [8:30, 7 badges, SeafloorCavern_Entrance] (auto) Caught: MILOTIC:49. Party: SYLVEON:50 TOGETIC:54 CLEFAIRY:55 CLEFAIRY:52 GRANBULL:55 AZUMARILL:57.
+- [8:32, 7 badges, SeafloorCavern_Room1] (auto) Caught: WEEZING_GALAR:49. Party: SYLVEON:50 TOGETIC:54 CLEFAIRY:55 CLEFAIRY:52 GRANBULL:55 AZUMARILL:57.

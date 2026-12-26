@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 0 | 2.3 | 1.7 | 10.0 |
 | NORMAN | 3 | 1 | 2.3 | 3.3 | 4.3 |
 | WINONA | 3 | 1 | 2.3 | 2.3 | 14.3 |
-| TATE_AND_LIZA | 1 | 0 | 2.0 | 4.0 | 14.0 |
+| TATE_AND_LIZA | 3 | 2 | 1.3 | 2.3 | 10.7 |
 
 ## fairy-average-0-r2x54
 
@@ -53,6 +53,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+2 above; before: 9 wild, 33 trainers, 86 min)
   - GRANBULL:46 TOGETIC:44 CLEFAIRY:46 SWIRLIX:40 AZUMARILL:47 CLEFAIRY:43
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+2 above; before: 14 wild, 39 trainers, 108 min)
+  - SYLVEON:47 TOGETIC:52 CLEFAIRY:52 CLEFAIRY:49 GRANBULL:52 AZUMARILL:54
+  - against CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
 
 ## fairy-average-1-r2x54
 
@@ -134,3 +137,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 4: won** (+4 above; before: 14 wild, 3 trainers, 32 min)
   - CLEFAIRY:49 FLOETTE_RED:34 SWIRLIX:43 MISDREAVUS:44 DACHSBUN:48 NINETALES:40
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+1 above; before: 4 wild, 21 trainers, 77 min)
+  - NINETALES:44 FLOETTE_RED:40 SWIRLIX:47 MISDREAVUS:49 DACHSBUN:52 CLEFAIRY:53
+  - against CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52

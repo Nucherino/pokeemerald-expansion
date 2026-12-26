@@ -1,0 +1,2 @@
+- [7:59, 7 badges, LavaridgeTown_Mart] In Seafloor Cavern (Room5), the way on is blocked by breakable rocks that need Rock Smash, and we have no Rock Smash; where do we get Rock Smash (or what is the intended route to Archie)?
+- [8:11, 7 badges, SootopolisCity_PokemonCenter_1F] After Seafloor Cavern and Archie in Sootopolis, the quest says dive on Route 126 into Sootopolis City and find Wallace in the Cave of Origin, but the Cave of Origin is not reachable from Sootopolis by walking or surfing.
