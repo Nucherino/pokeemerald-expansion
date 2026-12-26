@@ -19,15 +19,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | JUAN rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
 | FLANNERY rematch | 2 | 2 | 1.0 | 6.0 | 0.0 |
+| SIDNEY | 2 | 2 | 2.5 | 1.5 | 9.0 |
+| PHOEBE | 2 | 1 | 2.0 | 1.0 | 0.0 |
+| GLACIA | 2 | 1 | 1.5 | 5.5 | 0.0 |
+| DRAKE | 2 | 2 | 1.0 | 0.0 | 0.0 |
+| WALLACE | 2 | 2 | 1.0 | 1.0 | 0.0 |
 | ROXANNE rematch | 1 | 1 | 1.0 | 2.0 | 4.0 |
 | BRAWLY rematch | 1 | 1 | 1.0 | 3.0 | 0.0 |
 | WATTSON rematch | 1 | 0 | 3.0 | 4.0 | 3.0 |
 | NORMAN rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
-| SIDNEY | 1 | 1 | 3.0 | 2.0 | 8.0 |
-| PHOEBE | 1 | 0 | 2.0 | 1.0 | 0.0 |
-| GLACIA | 1 | 1 | 1.0 | 6.0 | 0.0 |
-| DRAKE | 1 | 1 | 1.0 | 0.0 | 0.0 |
-| WALLACE | 1 | 1 | 1.0 | 1.0 | 0.0 |
 
 ## flying-average-0-r2x54
 
@@ -67,6 +67,30 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
   - SWELLOW:61 NOCTOWL:63 HAWLUCHA:62 CORVIKNIGHT:63 NOCTOWL:65 LANDORUS_INCARNATE:57
   - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **SIDNEY, try 1: won** (+0 above; before: 10 wild, 11 trainers, 38 min)
+  - LANDORUS_INCARNATE:62 NOCTOWL:66 HAWLUCHA:66 CORVIKNIGHT:66 NOCTOWL:68 SWELLOW:65
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (-1 above; before: 0 wild, 0 trainers, 0 min)
+  - LANDORUS_INCARNATE:62 NOCTOWL:67 HAWLUCHA:67 CORVIKNIGHT:67 NOCTOWL:68 SWELLOW:65
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: lost** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - LANDORUS_INCARNATE:62 NOCTOWL:68 HAWLUCHA:68 CORVIKNIGHT:67 NOCTOWL:69 SWELLOW:66
+  - against BEARTIC:58 DELIBIRD:58 CLOYSTER:61 WALREIN:62 LAPRAS:62 GLALIE:65
+- **SIDNEY, try 2: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - CORVIKNIGHT:68 NOCTOWL:68 HAWLUCHA:68 LANDORUS_INCARNATE:62 NOCTOWL:69 SWELLOW:66
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - CORVIKNIGHT:68 NOCTOWL:69 HAWLUCHA:69 LANDORUS_INCARNATE:62 NOCTOWL:70 SWELLOW:66
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - CORVIKNIGHT:68 NOCTOWL:69 HAWLUCHA:70 LANDORUS_INCARNATE:63 NOCTOWL:70 SWELLOW:67
+  - against BEARTIC:58 DELIBIRD:58 CLOYSTER:61 WALREIN:62 LAPRAS:62 GLALIE:65
+- **DRAKE, try 1: won** (+0 above; before: 0 wild, 0 trainers, 0 min)
+  - CORVIKNIGHT:69 NOCTOWL:70 HAWLUCHA:70 LANDORUS_INCARNATE:63 NOCTOWL:71 SWELLOW:67
+  - against DRAMPA:64 APPLETUN:64 DRAGONAIR:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71
+- **WALLACE, try 1: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - CORVIKNIGHT:69 NOCTOWL:71 HAWLUCHA:71 LANDORUS_INCARNATE:63 NOCTOWL:72 SWELLOW:68
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71
 
 ## flying-average-1-r2x54
 

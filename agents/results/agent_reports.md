@@ -1,8 +1,11 @@
-# Agent reports, Dec 26 07:21
+# Agent reports, Dec 26 07:33
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (3)
+## Bugs (4)
+
+### flying-average-0-r2x54 (8 badges, done)
+- **12:30 LittlerootTown_BrendansHouse_2F**: After the Hall of Fame credits roll, the game returns to the title screen; choosing CONTINUE then loads the save at LittlerootTown_BrendansHouse_2F (4,2) rather than at the Hall of Fame or Ever Grande City. I did not reproduce it beyond this one continue, so it may be the save point used by the hack, but a player would expect to resume near the Champion's room.
 
 ### flying-average-1-r2x54 (6 badges, stuck)
 - **5:07 Route122**: On Route 122, a wild Mantine (Water/Flying, Lv42) could not be caught: every Great Ball throw returned "Nothing was used: it would have no effect, or can't be used here", even at 27% HP, and the tool counted 3 throws that did nothing. The Mantine also healed itself with Aqua Ring and Veil of Water each turn, so the fight was a long drain. I had to run after losing HP on Noctowl and Hawlucha. Either allow Balls on this wild Pokémon or tell the player why Balls are blocked.
@@ -23,15 +26,16 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (23)
+## Reviews (24)
 
-### flying-average-0-r2x54 (8 badges, playing)
+### flying-average-0-r2x54 (8 badges, done)
 - **1:06 RustboroCity_Gym**: 6/10 — Stone Badge taken. The Flying monotype is a real challenge: Rock gyms punish flying moves, and Tommy's Geodude with Rock Polish + Rollout one-shot my Lv17 team, so the early gym felt like a wall until I caught Hawlucha (Fighting/Flying) and Wingull (Water/Flying, Water Gun is 4x on Geodude). Roxanne's team was fine once the team was Lv18-20; the fights rewarded catching varied flying types. Felt a bit grindy waiting for levels on Route 104 where wilds are Lv11 only.
 - **2:15 MauvilleCity_Gym**: 8/10. Wattson's gym is fun: the door-trap puzzles are a cute detour, and the Flying-only team felt strong enough against his Joltik, Charjabug, Electrike and Manectric, though Electric hits Flying 2x so the Hawlucha fainted. Leveling via the EXP Share kept us ahead of the gym's levels without grinding. The story beats (Steven's letter, Team Aqua thief) are clear, and the Pokémon Center heal and save are convenient. Monotype Flying variety is still thin, so the team leans on Air Slash and Aerial Ace.
 - **3:17 LavaridgeTown_Gym_1F**: 8/10 for badges 1-4 so far with a flying-only team: Brawly, Wattson and Maxie were beatable with auto, and the story keeps pace with the team. Flannery was the hardest so far: three of six fainted at L31 against a L33 Ponyta, Camerupt, Numel, Slugma and Torkoal, so the gym needed a bit more levelling than the curve suggests. Cable car and Mt Chimney routing felt clear, and the Team Magma beats came with good dialogue. Flying-type identity is a fun constraint, and the Monotype rules make each catch feel meaningful.
 - **3:25 PetalburgCity_WallysHouse**: 8/10 at five badges: the flying-only team stays fun, and Norman's gym (Spinda, Vigoroth, Kecleon, Linoone, Slaking at L30-34) was a fair fight that a healed party won with auto. Hawlucha went down early both times, so Fighting/Flying coverage felt thin against Normal types. The Wally's house moment with HM Surf was a nice story beat. Levels rose quickly from the route trainers and gyms, which kept the team feeling strong against bosses.
 - **4:21 FortreeCity_Gym**: 8/10. Flying monotype with Noctowl, Swellow, Hawlucha, Pelipper and Corviknight felt strong: the gyms went down with auto, and the flying-type mix (Dodrio, Tropius, Swablu, Skarmory) made the Feather Badge fight fun. The Steven invisible-obstacle moment with the Devon Scope was a nice story beat. Winona's team sat around L41 against my L39-40, so the Gym needed a heal in between, but it stayed winnable without trouble.
 - **6:31 MossdeepCity_Gym**: 8/10 so far. Flying-only team with Noctowl, Swellow, Corviknight, Hawlucha and Pelipper gets through gyms well, and the Winona and Tate & Liza fights felt earned rather than trivial. The Mossdeep gym's trainer gauntlet (Clifford, Nicholas, Virgil, Hannah, then the twins) is long but fun, and the statue maze is a nice touch. Tate & Liza's double battle with Claydol, Xatu, Grumpig, Gardevoir, Lunatone and Solrock took 30 turns, so the final round drags a little. Flying types are weak to Rock and Electric in places, so variety matters, but the Monotype constraint still feels rewarding. The Falkner call about the Pidgeot guardian on Route 119 is a good story hook.
+- **12:30 LittlerootTown_BrendansHouse_2F**: 8/10. The run ended as Champion with 8 badges in about 12.5 hours, and the Flying-type team (Corviknight, Noctowl x2, Hawlucha, Swellow, Landorus-Incarnate) carried the Elite Four and Champion fights well once the Ice-type problem was handled. The best moment was the Glacia rematch: Corviknight's Steel typing resisted Ice and Hawlucha finished it, which rewarded thinking about type matchups rather than just grinding levels. The worst part was Glacia's Walrein and Glalie hitting the Ice-weak Landorus hard enough to lose a Pokémon on auto-battle, and the Champion's room gave no clear sign of the post-credits state. After the credits the game dropped back to the title screen, and Continue loaded the player in Brendan's house in Littleroot, not in the Hall of Fame or Ever Grande, which feels like a missing or confusing ending.
 
 ### flying-average-1-r2x54 (6 badges, stuck)
 - **0:32 RustboroCity_Gym**: 8/10. The first stretch is fun and quick: travel with go covers whole routes, and Roxanne was a fair first Badge. Ground-type Mud Shot (TM05, bought in Rustboro's Mart) cracked her Rock team, so a Flying-type team with a Ground move felt capable. Hoothoot fainted to a Geodude at level 9, so early-game levels felt thin for the first gym. Billy kept wandering off on Route 104, which made him annoying to reach.
@@ -56,7 +60,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (12)
 
-### flying-average-0-r2x54 (8 badges, playing)
+### flying-average-0-r2x54 (8 badges, done)
 - **2:15 MauvilleCity_Gym**: The Wattson gym's door-trap puzzles give no visible hint about which doors are rigged, so the path reads as trial and error. A clearer switch or indicator would help.
 
 ### flying-average-1-r2x54 (6 badges, stuck)
@@ -76,7 +80,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Lost, and asked for help (19)
 
-### flying-average-0-r2x54 (8 badges, playing)
+### flying-average-0-r2x54 (8 badges, done)
 - **1:49 SlateportCity_OceanicMuseum_1F**: Captain Stern was said to be at the Oceanic Museum in Slateport, but the museum is full of Team Aqua members and I can't find him; how do I get to Captain Stern to deliver Devon Goods?
 - **4:51 JaggedPass**: Team Magma hideout location after the Magma Emblem: state says Magma Emblem opens it via Jagged Pass, but Mossdeep sea route is blocked by Team Aqua Wailmer in Lilycove; I do not see a hideout entrance on Jagged Pass map.
 - **4:55 MtChimney**: Where is the Team Magma hideout entrance: I'm on Jagged Pass (30x46 map, doors only to Route112 and Mt Chimney cable car), the Mt Chimney guardian trial is done, and no route leads north or west from Jagged Pass by foot.
