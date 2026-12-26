@@ -10,8 +10,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 1 | 1.7 | 5.0 | 37.7 |
 | BRAWLY | 3 | 1 | 2.0 | 3.0 | 4.3 |
 | WATTSON | 3 | 3 | 1.0 | 1.7 | 2.7 |
-| FLANNERY | 2 | 2 | 1.0 | -1.5 | 16.5 |
-| NORMAN | 1 | 0 | - | - | - |
+| FLANNERY | 3 | 2 | 1.7 | -0.3 | 19.0 |
+| NORMAN | 3 | 0 | 5.0 | 4.0 | 50.0 |
 
 ## ghost-average-0-r3x54
 
@@ -39,6 +39,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: lost** (-2 above; before: 0 wild, 5 trainers, 10 min)
   - DRIFBLIM:31 DUSKULL:33 SHUPPET:32 NOCTOWL:32 HAUNTER:33 CORSOLA_GALAR:32
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 2: lost** (-2 above; before: 0 wild, 0 trainers, 1 min)
+  - DRIFBLIM:31 DUSKULL:33 SHUPPET:32 NOCTOWL:32 HAUNTER:33 CORSOLA_GALAR:32
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 3: lost** (-1 above; before: 1 wild, 0 trainers, 3 min)
+  - NOCTOWL:33 DUSKULL:34 SHUPPET:33 DRIFBLIM:32 HAUNTER:34 CORSOLA_GALAR:32
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 4: lost** (+0 above; before: 0 wild, 0 trainers, 9 min)
+  - NOCTOWL:34 DUSKULL:35 SHUPPET:34 DRIFBLIM:33 HAUNTER:34 CORSOLA_GALAR:33
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 5: won** (+4 above; before: 74 wild, 0 trainers, 32 min)
+  - GENGAR:39 DUSCLOPS:38 BANETTE:37 DRIFBLIM:35 NOCTOWL:37 CORSOLA_GALAR:36
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
 
 ## ghost-average-1-r3x54
 
@@ -54,6 +66,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+1 above; before: 2 wild, 20 trainers, 39 min)
   - SHUPPET:25 LAMPENT:26 DUSKULL:25
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (+0 above; before: 11 wild, 35 trainers, 80 min)
+  - POLTCHAGEIST_COUNTERFEIT:28 DUSKULL:32 SHUPPET:32 YAMASK:29 LAMPENT:34
+  - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **FLANNERY, try 2: lost** (+1 above; before: 6 wild, 4 trainers, 17 min)
+  - LAMPENT:35 DUSKULL:34 SHUPPET:34 YAMASK:30 POLTCHAGEIST_COUNTERFEIT:29
+  - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **FLANNERY, try 3: won** (+2 above; before: 7 wild, 7 trainers, 21 min)
+  - LAMPENT:36 DUSKULL:35 POLTCHAGEIST_COUNTERFEIT:31 YAMASK:32 SHUPPET:34
+  - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **NORMAN, try 1: lost** (+2 above; before: 2 wild, 9 trainers, 18 min)
+  - NOCTOWL:32 DUSKULL:36 POLTCHAGEIST_COUNTERFEIT:33 YAMASK:33 LAMPENT:37 SHUPPET:36
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
 
 ## ghost-average-2-r3x54
 
@@ -72,3 +96,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (+0 above; before: 28 wild, 35 trainers, 82 min)
   - HOUNDSTONE:34 SHUPPET:34 DRIFBLIM:30 CORSOLA_GALAR:34 BRAMBLIN:32 TREVENANT:30
   - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **NORMAN, try 1: lost** (+0 above; before: 0 wild, 5 trainers, 13 min)
+  - BRAMBLIN:34 SHUPPET:35 HOUNDSTONE:35 CORSOLA_GALAR:35 DRIFBLIM:31 TREVENANT:31
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 2: lost** (+1 above; before: 0 wild, 0 trainers, 4 min)
+  - HOUNDSTONE:36 SHUPPET:36 BRAMBLIN:34 CORSOLA_GALAR:36 DRIFBLIM:32 TREVENANT:32
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 3: lost** (+2 above; before: 25 wild, 0 trainers, 14 min)
+  - HOUNDSTONE:37 BANETTE:37 BRAMBLIN:35 CORSOLA_GALAR:37 DRIFBLIM:33 TREVENANT:34
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 4: drew** (+3 above; before: 0 wild, 0 trainers, 2 min)
+  - HOUNDSTONE:37 BANETTE:38 BRAMBLIN:35 CORSOLA_GALAR:37 DRIFBLIM:34 TREVENANT:35
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 5: won** (+4 above; before: 0 wild, 0 trainers, 2 min)
+  - HOUNDSTONE:37 BANETTE:39 BRAMBLIN:36 CORSOLA_GALAR:37 DRIFBLIM:34 TREVENANT:35
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
