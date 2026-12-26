@@ -76,3 +76,7 @@
 - [9:28, 7 badges, MossdeepCity_SpaceCenter_2F] [9:28, 7 badges, MossdeepCity_SpaceCenter_2F] Took over. Team: Liepard53, Zoroark52, Mightyena51, Thievul53, Thievul55, Sharpedo50. Next: Team Magma raid at Space Center, join Steven vs Maxie.
 - [9:38, 7 badges, SeafloorCavern_Room1] (auto) Caught: UMBREON:49. Party: LIEPARD:53 ZOROARK:53 MIGHTYENA:51 THIEVUL:53 THIEVUL:55 SHARPEDO:51.
 - [9:39, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [10:14, 7 badges, MossdeepCity_PokemonCenter_1F] [10:14, 7 badges, MossdeepCity_PokemonCenter] Sharpedo trial 3 done (Greninja guardian joined, got Poke Flute, Master Ball). Zoroark KO'd by Greninja Aerial Ace earlier, healed. Team: Liepard55, Zoroark55, Sharpedo52, Thievul58, Thievul55, Greninja55 (Mightyena swapped to PC; Drapion, Umbreon, Muk in PC). Next: Dive Route 126 -> Sootopolis, find Wallace in Cave of Origin.
+- [10:20, 7 badges, Route127] (auto) Caught: QWILFISH_HISUI:49. Party: LIEPARD:55 ZOROARK:55 SHARPEDO:52 THIEVUL:58 THIEVUL:55 GRENINJA:55.
+- [10:34, 7 badges, PacifidlogTown_PokemonCenter_1F] Took over at SkyPillar_Top, 7 badges, play 10:32. Team: Liepard56, Zoroark55, Sharpedo52, Thievul59, Thievul56, Greninja55. Next: Sky Pillar climb (Route 131), then Sootopolis.
+- [10:34, 7 badges, SkyPillar_3F] (auto) Caught: HOUNDOOM:49. Party: LIEPARD:56 ZOROARK:55 SHARPEDO:52 THIEVUL:59 THIEVUL:56 GRENINJA:55.
