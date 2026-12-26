@@ -52,3 +52,10 @@
 - [5:28, 6 badges, MtPyre_Summit] [run takeover, Mt Pyre summit] Got Magma Emblem from Archie (Red Orb taken by Archie/Magma). Snover evolved to Abomasnow. Lost a wild Lapras (ice type!) by knocking it out before catching it: always catch first. Next: Mt Chimney cable car, Jagged Pass, Magma hideout, then Mossdeep.
 - [5:33, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:01, 6 badges, SlateportCity_PokemonCenter_1F] [run takeover, Lavaridge PokeCenter] 6 badges. Team: Glaceon L46, Abomasnow L42, Beartic L45, Walrein L48, Avalugg L44, Jynx L43. Next per quest log: Slateport harbor (Capt. Stern) to unblock sea to Mossdeep.
+- [6:16, 6 badges, MossdeepCity_PokemonCenter_1F] [run takeover, Mossdeep PokeCenter] 6 badges. Team: Jynx L44, Abomasnow L43, Beartic L46, Walrein L49, Avalugg L45, Glaceon L48. Healed. Next: Mossdeep Gym (Tate and Liza).
+- [6:33, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GLACEON:49 ABOMASNOW:44 BEARTIC:47 WALREIN:50 AVALUGG:46 JYNX:45. Theirs: CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51.
+- [6:40, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_1: CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51. Party: GLACEON:49 ABOMASNOW:45 BEARTIC:48 WALREIN:50 AVALUGG:47 JYNX:46.
+- [6:41, 6 badges, MossdeepCity_PokemonCenter_1F] [6:41, 6 badges, Mossdeep PokeCenter] Lost to Tate&Liza (Claydol 47, Xatu 47, Grumpig 47, Gardevoir 48, Lunatone 51, Solrock 51) on auto. Retrying by hand. Team Glaceon 49, Abomasnow 45, Beartic 48, Walrein 50, Avalugg 47, Jynx 46.
+- [6:42, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: GLACEON:49 ABOMASNOW:45 BEARTIC:48 WALREIN:50 AVALUGG:47 JYNX:46. Theirs: CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51.
+- [6:47, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:47, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GLACEON:50 ABOMASNOW:46 BEARTIC:49 WALREIN:52 AVALUGG:47 JYNX:46.
