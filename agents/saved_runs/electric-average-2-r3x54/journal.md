@@ -120,3 +120,5 @@
 - [16:29, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: AMPHAROS:78 GALVANTULA:73 MINUN:73 EMOLGA:74 EELEKTROSS:70 LUXRAY:72. Theirs: DRAMPA:60 APPLETUN:60 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67.
 - [16:31, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
 - [16:32, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: AMPHAROS:78 GALVANTULA:74 MINUN:75 EMOLGA:74 EELEKTROSS:70 LUXRAY:73. Theirs: WAILORD:67 TENTACRUEL:67 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73.
+- [16:35, 8 badges, EverGrandeCity_HallOfFame] [16:40, 8 badges, Hall of Fame reached] Champion run complete: Sidney, Phoebe, Glacia, Drake, Wallace beaten on try 1 with Amapharos 78 / Galvantula 74 / Minun 75 / Emolga 75 / Eelektross 70 / Luxray 74. Credits rolled to the title screen. Run finished.
+- [16:36, 8 badges, LittlerootTown_BrendansHouse_2F] [final] RUN OVER. Champion reached in Hall of Fame (8 badges, play time ~16:40). Review filed 8/10. Save is in LittlerootTown_BrendansHouse_2F after loading.

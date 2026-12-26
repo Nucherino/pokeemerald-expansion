@@ -1,0 +1,368 @@
+sheet,number,run,picture,map,played,label
+front-01.png,1,electric-average-0-r3x54,0001.png,Route101,0:00,PIKACHU against a wild ZIGZAGOON
+front-01.png,2,electric-average-0-r3x54,0033.png,Route103,0:05,"PIKACHU against MAY_ROUTE_103_TREECKO, DRILBUR"
+front-01.png,3,electric-average-0-r3x54,0085.png,Route102,0:07,"PIKACHU against CALVIN_1, POOCHYENA"
+front-01.png,4,electric-average-0-r3x54,0088.png,Route102,0:07,"PIKACHU against RICK, WURMPLE"
+front-01.png,5,electric-average-0-r3x54,0104.png,Route102,0:09,"PIKACHU against ALLEN, TAILLOW"
+front-01.png,6,electric-average-0-r3x54,0107.png,Route102,0:10,"PIKACHU against TIANA, SHROOMISH"
+front-01.png,7,electric-average-0-r3x54,0167.png,Route104,0:13,"PIKACHU against BILLY, SEEDOT"
+front-01.png,8,electric-average-0-r3x54,0170.png,Route104,0:14,"PIKACHU against DARIAN, MAGIKARP"
+front-01.png,9,electric-average-0-r3x54,0175.png,PetalburgWoods,0:16,PIKACHU against a wild ELECTRIKE
+front-01.png,10,electric-average-0-r3x54,0202.png,PetalburgWoods,0:18,"PIKACHU against JAMES_1, NINCADA"
+front-01.png,11,electric-average-0-r3x54,0210.png,RustboroCity_Gym,0:20,"PIKACHU against JOSH, GEODUDE"
+front-01.png,12,electric-average-0-r3x54,0227.png,Route104,0:26,"PIKACHU against HALEY_1, LOTAD"
+front-01.png,13,electric-average-0-r3x54,0229.png,Route104,0:28,PIKACHU against a wild JOLTIK
+front-01.png,14,electric-average-0-r3x54,0237.png,Route104,0:41,ELECTRIKE against a wild MARILL
+front-01.png,15,electric-average-0-r3x54,0238.png,Route104,0:43,JOLTIK against a wild WINGULL
+front-01.png,16,electric-average-0-r3x54,0239.png,Route104,0:46,JOLTIK against a wild GROWLITHE
+front-01.png,17,electric-average-0-r3x54,0243.png,RustboroCity_Gym,0:49,"JOLTIK against TOMMY, DWEBBLE"
+front-01.png,18,electric-average-0-r3x54,0252.png,RustboroCity_Gym,0:51,"JOLTIK against ROXANNE_1, NOSEPASS"
+front-01.png,19,electric-average-0-r3x54,0253.png,RustboroCity_Gym,0:52,"PIKACHU against ROXANNE_1, AMAURA"
+front-01.png,20,electric-average-0-r3x54,0275.png,Route116,0:56,"JOLTIK against JOEY, MACHOP"
+front-02.png,1,electric-average-0-r3x54,0298.png,RusturfTunnel,1:02,JOLTIK against a wild WHISMUR
+front-02.png,2,electric-average-0-r3x54,0318.png,RusturfTunnel,1:03,JOLTIK against a wild PURRLOIN
+front-02.png,3,electric-average-0-r3x54,0382.png,RustboroCity,1:06,"JOLTIK against MAY_RUSTBORO_TREECKO, DIGLETT"
+front-02.png,4,electric-average-0-r3x54,0416.png,DewfordTown_Gym,1:11,"JOLTIK against LAURA, MIENFOO"
+front-02.png,5,electric-average-0-r3x54,0419.png,DewfordTown_Gym,1:12,"JOLTIK against LILITH, CRABRAWLER"
+front-02.png,6,electric-average-0-r3x54,0422.png,DewfordTown_Gym,1:13,"JOLTIK against JOCELYN, MEDITITE"
+front-02.png,7,electric-average-0-r3x54,0424.png,DewfordTown_Gym,1:14,"JOLTIK against CRISTIAN, MAKUHITA"
+front-02.png,8,electric-average-0-r3x54,0445.png,Route104,1:27,JOLTIK against a wild RALTS
+front-02.png,9,electric-average-0-r3x54,0465.png,Route104,1:46,JOLTIK against a wild EKANS
+front-02.png,10,electric-average-0-r3x54,0483.png,Route106,1:54,"RAICHU against NED, TENTACOOL"
+front-02.png,11,electric-average-0-r3x54,0490.png,GraniteCave_B1F,1:56,RAICHU against a wild EMOLGA
+front-02.png,12,electric-average-0-r3x54,0494.png,GraniteCave_B2F,1:56,RAICHU against a wild GOTHITA
+front-02.png,13,electric-average-0-r3x54,0512.png,GraniteCave_StevensRoom,1:57,RAICHU against a wild PAWMO
+front-02.png,14,electric-average-0-r3x54,0527.png,Route109,2:00,"RAICHU against LOLA_1, AZURILL"
+front-02.png,15,electric-average-0-r3x54,0571.png,SlateportCity_OceanicMuseum_2F,2:05,"RAICHU against GRUNT_MUSEUM_1, CARVANHA"
+front-02.png,16,electric-average-0-r3x54,0574.png,SlateportCity_OceanicMuseum_2F,2:05,"RAICHU against GRUNT_MUSEUM_2, ZUBAT"
+front-02.png,17,electric-average-0-r3x54,0630.png,Route110,2:07,"RAICHU against ISABEL_1, PLUSLE"
+front-02.png,18,electric-average-0-r3x54,0631.png,Route110,2:08,"RAICHU against ISABEL_1, MINUN"
+front-02.png,19,electric-average-0-r3x54,0636.png,Route110,2:11,"RAICHU against TIMMY, ARON"
+front-02.png,20,electric-average-0-r3x54,0643.png,Route110,2:14,RAICHU against a wild TADBULB
+front-03.png,1,electric-average-0-r3x54,0645.png,Route110,2:15,RAICHU against a wild YAMPER
+front-03.png,2,electric-average-0-r3x54,0647.png,Route110,2:17,RAICHU against a wild DEDENNE
+front-03.png,3,electric-average-0-r3x54,0649.png,Route110,2:18,RAICHU against a wild DARUMAKA
+front-03.png,4,electric-average-0-r3x54,0662.png,Route110,2:30,"RAICHU against EDWIN_1, LOMBRE"
+front-03.png,5,electric-average-0-r3x54,0663.png,Route110,2:30,"RAICHU against EDWIN_1, NUZLEAF"
+front-03.png,6,electric-average-0-r3x54,0667.png,Route110,2:31,"RAICHU against JOSEPH, VOLTORB"
+front-03.png,7,electric-average-0-r3x54,0670.png,Route110,2:32,"RAICHU against ALYSSA, MAGNEMITE"
+front-03.png,8,electric-average-0-r3x54,0672.png,Route110,2:32,"RAICHU against EDWARD, ABRA"
+front-03.png,9,electric-average-0-r3x54,0674.png,Route110,2:33,"RAICHU against DALE, WAILMER"
+front-03.png,10,electric-average-0-r3x54,0693.png,MauvilleCity,2:35,"RAICHU against WALLY_MAUVILLE, WATTREL"
+front-03.png,11,electric-average-0-r3x54,0695.png,MauvilleCity,2:36,"TADBULB against WALLY_MAUVILLE, BLITZLE"
+front-03.png,12,electric-average-0-r3x54,0719.png,MauvilleCity_Gym,2:39,"RAICHU against BEN, LINOONE"
+front-03.png,13,electric-average-0-r3x54,0720.png,MauvilleCity_Gym,2:39,"RAICHU against BEN, GULPIN"
+front-03.png,14,electric-average-0-r3x54,0723.png,MauvilleCity_Gym,2:40,"RAICHU against ANGELO, ILLUMISE"
+front-03.png,15,electric-average-0-r3x54,0724.png,MauvilleCity_Gym,2:41,"RAICHU against ANGELO, VOLBEAT"
+front-03.png,16,electric-average-0-r3x54,0735.png,MauvilleCity_Gym,2:43,"BOLTUND against WATTSON_1, CHINCHOU"
+front-03.png,17,electric-average-0-r3x54,0736.png,MauvilleCity_Gym,2:44,"BOLTUND against WATTSON_1, MANECTRIC"
+front-03.png,18,electric-average-0-r3x54,0762.png,Route111,2:46,"BOLTUND against CELINA, ROSELIA"
+front-03.png,19,electric-average-0-r3x54,0764.png,Route111,2:47,"BOLTUND against TYRON, SANDSHREW"
+front-03.png,20,electric-average-0-r3x54,0767.png,Route111,2:48,"BOLTUND against HAYDEN, NUMEL"
+front-04.png,1,electric-average-0-r3x54,0793.png,FieryPath,2:53,RAICHU against a wild TURTONATOR
+front-04.png,2,electric-average-0-r3x54,0799.png,Route112,2:56,"EMOLGA against BRYANT, SLUGMA"
+front-04.png,3,electric-average-0-r3x54,0811.png,Route113,2:58,"BOLTUND against LUNG, KOFFING"
+front-04.png,4,electric-average-0-r3x54,0812.png,Route113,2:59,"BOLTUND against LUNG, NINJASK"
+front-04.png,5,electric-average-0-r3x54,0814.png,Route113,3:00,"BOLTUND against LAWRENCE, BALTOY"
+front-04.png,6,electric-average-0-r3x54,0815.png,Route113,3:01,BOLTUND against a wild MASCHIFF
+front-04.png,7,electric-average-0-r3x54,0817.png,Route113,3:02,"TADBULB against JAYLEN, TRAPINCH"
+front-04.png,8,electric-average-0-r3x54,0818.png,Route113,3:03,TADBULB against a wild DUNSPARCE
+front-04.png,9,electric-average-0-r3x54,0824.png,Route113,3:04,"RAICHU against TORI_AND_TIA, SPINDA"
+front-04.png,10,electric-average-0-r3x54,0830.png,Route114,3:05,"RAICHU against NOLAN, BARBOACH"
+front-04.png,11,electric-average-0-r3x54,0835.png,Route114,3:06,"RAICHU against CLAUDE, GOLDEEN"
+front-04.png,12,electric-average-0-r3x54,0850.png,Route114,3:11,RAICHU against a wild PINCURCHIN
+front-04.png,13,electric-average-0-r3x54,0851.png,Route114,3:12,RAICHU against a wild ZEBSTRIKA
+front-04.png,14,electric-average-0-r3x54,0883.png,MeteorFalls_1F_1R,3:15,EMOLGA against a wild MORPEKO_FULL_BELLY
+front-04.png,15,electric-average-0-r3x54,0884.png,MeteorFalls_1F_1R,3:15,EMOLGA against a wild MORPEKO_HANGRY
+front-04.png,16,electric-average-0-r3x54,0886.png,MeteorFalls_1F_1R,3:16,EMOLGA against a wild CARBINK
+front-04.png,17,electric-average-0-r3x54,0896.png,Route113,3:20,EMOLGA against a wild TOGEDEMARU
+front-04.png,18,electric-average-0-r3x54,0914.png,MtChimney,3:25,"EMOLGA against TABITHA_MT_CHIMNEY, MIGHTYENA"
+front-04.png,19,electric-average-0-r3x54,0915.png,MtChimney,3:26,"JOLTIK against TABITHA_MT_CHIMNEY, GOLBAT"
+front-04.png,20,electric-average-0-r3x54,0943.png,MtChimney,3:29,"RAICHU against MAXIE_MT_CHIMNEY, CAMERUPT"
+front-05.png,1,electric-average-0-r3x54,0963.png,JaggedPass,3:35,"RAICHU against DIANA_1, ODDISH"
+front-05.png,2,electric-average-0-r3x54,0964.png,JaggedPass,3:35,"RAICHU against DIANA_1, SWABLU"
+front-05.png,3,electric-average-0-r3x54,0978.png,LavaridgeTown_Gym_B1F,3:37,"RAICHU against JACE, PONYTA"
+front-05.png,4,electric-average-0-r3x54,0980.png,LavaridgeTown_Gym_1F,3:39,"EMOLGA against GERALD, KECLEON"
+front-05.png,5,electric-average-0-r3x54,0993.png,LavaridgeTown_Gym_1F,3:42,"EMOLGA against FLANNERY_1, TORKOAL"
+front-05.png,6,electric-average-0-r3x54,1018.png,Route111,3:45,BOLTUND against a wild BRAMBLIN
+front-05.png,7,electric-average-0-r3x54,1021.png,Route111,3:48,"BOLTUND against BRYAN, SANDSLASH"
+front-05.png,8,electric-average-0-r3x54,1043.png,Route117,3:56,"RAICHU against DYLAN_1, DODUO"
+front-05.png,9,electric-average-0-r3x54,1051.png,Route117,3:57,"RAICHU against DEREK, DUSTOX"
+front-05.png,10,electric-average-0-r3x54,1052.png,Route117,3:57,"RAICHU against DEREK, BEAUTIFLY"
+front-05.png,11,electric-average-0-r3x54,1057.png,Route117,3:59,"RAICHU against LYDIA_1, SKITTY"
+front-05.png,12,electric-average-0-r3x54,1079.png,PetalburgCity_Gym,4:03,"RAICHU against RANDALL, SWELLOW"
+front-05.png,13,electric-average-0-r3x54,1083.png,PetalburgCity_Gym,4:04,"RAICHU against ALEXIA, WIGGLYTUFF"
+front-05.png,14,electric-average-0-r3x54,1088.png,PetalburgCity_Gym,4:05,"EMOLGA against JODY, ZANGOOSE"
+front-05.png,15,electric-average-0-r3x54,1101.png,PetalburgCity_Gym,4:07,"RAICHU against NORMAN_1, SLAKING"
+front-05.png,16,electric-average-0-r3x54,1102.png,PetalburgCity_Gym,4:10,"BOLTUND against NORMAN_1, VIGOROTH"
+front-05.png,17,electric-average-0-r3x54,1193.png,Route119,4:29,"BOLTUND against TAYLOR, CASCOON"
+front-05.png,18,electric-average-0-r3x54,1195.png,Route119,4:29,"BOLTUND against BRENT, SURSKIT"
+front-05.png,19,electric-average-0-r3x54,1199.png,Route119,4:31,"BOLTUND against CATHERINE_1, GLOOM"
+front-05.png,20,electric-average-0-r3x54,1205.png,Route119,4:32,"RAICHU against JACKSON_1, BRELOOM"
+front-06.png,1,electric-average-0-r3x54,1215.png,Route119,4:35,"RAICHU against HUGH, TROPIUS"
+front-06.png,2,electric-average-0-r3x54,1239.png,Route108,4:46,"RAICHU against TARA, HORSEA"
+front-06.png,3,electric-average-0-r3x54,1245.png,Route108,4:48,"RAICHU against JEROME, TENTACRUEL"
+front-06.png,4,electric-average-0-r3x54,1253.png,Route109,4:52,"RAICHU against ELIJAH, SKARMORY"
+front-06.png,5,electric-average-0-r3x54,1255.png,Route119,5:01,"RAICHU against DONALD, SILCOON"
+front-06.png,6,electric-average-0-r3x54,1270.png,Route119_WeatherInstitute_2F,5:05,"TADBULB against SHELLY_WEATHER_INSTITUTE, GRIMER"
+front-06.png,7,electric-average-0-r3x54,1271.png,Route119_WeatherInstitute_2F,5:06,"TADBULB against SHELLY_WEATHER_INSTITUTE, SHARPEDO"
+front-06.png,8,electric-average-0-r3x54,1293.png,Route119,5:07,"MANECTRIC against MAY_ROUTE_119_TREECKO, QUAGSIRE"
+front-06.png,9,electric-average-0-r3x54,1294.png,Route119,5:09,"EMOLGA against MAY_ROUTE_119_TREECKO, DUGTRIO"
+front-06.png,10,electric-average-0-r3x54,1295.png,Route119,5:09,"EMOLGA against MAY_ROUTE_119_TREECKO, EXCADRILL"
+front-06.png,11,electric-average-0-r3x54,1322.png,Route120,5:15,RAICHU against a wild ELEKID
+front-06.png,12,electric-average-0-r3x54,1353.png,FortreeCity_Gym,5:19,"RAICHU against JARED, DODRIO"
+front-06.png,13,electric-average-0-r3x54,1358.png,FortreeCity_Gym,5:23,"RAICHU against FLINT, XATU"
+front-06.png,14,electric-average-0-r3x54,1368.png,FortreeCity_Gym,5:28,"RAICHU against WINONA_1, GLIGAR"
+front-06.png,15,electric-average-0-r3x54,1369.png,FortreeCity_Gym,5:28,"RAICHU against WINONA_1, HAWLUCHA"
+front-06.png,16,electric-average-0-r3x54,1390.png,Route120,5:35,"RAICHU against COLIN, NATU"
+front-06.png,17,electric-average-0-r3x54,1396.png,Route120,5:37,"RAICHU against ANGELICA, CASTFORM_RAINY"
+front-06.png,18,electric-average-0-r3x54,1400.png,Route120,5:38,"RAICHU against JENNIFER, SABLEYE"
+front-06.png,19,electric-average-0-r3x54,1404.png,Route120,5:40,RAICHU against a wild SCYTHER
+front-06.png,20,electric-average-0-r3x54,1411.png,Route120,5:44,BOLTUND against a wild LUXRAY
+front-07.png,1,electric-average-0-r3x54,1433.png,Route120,5:52,MANECTRIC against a wild VOLTORB_HISUI
+front-07.png,2,electric-average-0-r3x54,1434.png,FortreeCity_Gym,5:59,"GALVANTULA against WINONA_1, PELIPPER"
+front-07.png,3,electric-average-0-r3x54,1457.png,Route121,6:06,"TADBULB against JESSICA_1, SEVIPER"
+front-07.png,4,electric-average-0-r3x54,1467.png,Route121,6:09,"RAICHU against VANESSA, PIKACHU"
+front-07.png,5,electric-average-0-r3x54,1470.png,Route121,6:09,"RAICHU against MARCEL, SHIFTRY"
+front-07.png,6,electric-average-0-r3x54,1473.png,Route121,6:10,"RAICHU against CRISTIN_1, LOUDRED"
+front-07.png,7,electric-average-0-r3x54,1477.png,Route121,6:10,RAICHU against a wild PINSIR
+front-07.png,8,electric-average-0-r3x54,1480.png,Route121,6:12,RAICHU against a wild TOXTRICITY_LOW_KEY
+front-07.png,9,electric-average-0-r3x54,1488.png,Route121,6:16,"RAICHU against TAMMY, DUSKULL"
+front-07.png,10,electric-average-0-r3x54,1489.png,Route121,6:16,"RAICHU against TAMMY, SHUPPET"
+front-07.png,11,electric-average-0-r3x54,1490.png,Route121,6:17,RAICHU against a wild AMPHAROS
+front-07.png,12,electric-average-0-r3x54,1508.png,MtPyre_1F,6:22,MANECTRIC against a wild SANDYGAST
+front-07.png,13,electric-average-0-r3x54,1523.png,MtPyre_Exterior,6:24,MANECTRIC against a wild PUMPKABOO_AVERAGE
+front-07.png,14,electric-average-0-r3x54,1528.png,Route123,6:24,"MANECTRIC against CAMERON_1, SOLROCK"
+front-07.png,15,electric-average-0-r3x54,1540.png,Route123,6:27,"MANECTRIC against WENDY, MAWILE"
+front-07.png,16,electric-average-0-r3x54,1549.png,Route123,6:29,"MANECTRIC against JACKI_1, KADABRA"
+front-07.png,17,electric-average-0-r3x54,1550.png,Route123,6:29,"MANECTRIC against JACKI_1, LUNATONE"
+front-07.png,18,electric-average-0-r3x54,1557.png,Route123,6:33,"TADBULB against JAZMYN, ABSOL"
+front-07.png,19,electric-average-0-r3x54,1560.png,Route111,6:34,TADBULB against a wild STUNFISK
+front-07.png,20,electric-average-0-r3x54,1593.png,MagmaHideout_1F,6:47,TADBULB against a wild GRAVELER
+front-08.png,1,electric-average-0-r3x54,1608.png,MagmaHideout_4F,6:52,"RAICHU against TABITHA_MAGMA_HIDEOUT, CACTURNE"
+front-08.png,2,electric-average-0-r3x54,1609.png,MagmaHideout_4F,6:53,"RAICHU against TABITHA_MAGMA_HIDEOUT, WEEZING"
+front-08.png,3,electric-average-0-r3x54,1625.png,MagmaHideout_4F,6:57,"RAICHU against MAXIE_MAGMA_HIDEOUT, CROBAT"
+front-08.png,4,electric-average-0-r3x54,1637.png,Route111,6:59,RAICHU against a wild HELIOPTILE
+front-08.png,5,electric-average-0-r3x54,1673.png,Route119,7:11,RAICHU against a wild MAGBY
+front-08.png,6,electric-average-0-r3x54,1674.png,Route119,7:12,RAICHU against a wild BOLTUND
+front-08.png,7,electric-average-0-r3x54,1705.png,AquaHideout_B2F,7:20,"BOLTUND against MATT, MUK"
+front-08.png,8,electric-average-0-r3x54,1722.png,Route124,7:22,"RAICHU against DECLAN, GYARADOS"
+front-08.png,9,electric-average-0-r3x54,1744.png,MossdeepCity_Gym,7:27,"RAICHU against PRESTON, GALLADE"
+front-08.png,10,electric-average-0-r3x54,1748.png,MossdeepCity_Gym,7:28,"RAICHU against CLIFFORD, BRONZONG"
+front-08.png,11,electric-average-0-r3x54,1750.png,MossdeepCity_Gym,7:30,"RAICHU against MACEY, SIGILYPH"
+front-08.png,12,electric-average-0-r3x54,1752.png,MossdeepCity_Gym,7:31,"RAICHU against NICHOLAS, SLOWKING"
+front-08.png,13,electric-average-0-r3x54,1756.png,MossdeepCity_Gym,7:32,"RAICHU against VIRGIL, GARDEVOIR"
+front-08.png,14,electric-average-0-r3x54,1760.png,MossdeepCity_Gym,7:35,"RAICHU against HANNAH, ESPEON"
+front-08.png,15,electric-average-0-r3x54,1770.png,MossdeepCity_Gym,7:44,"RAICHU against TATE_AND_LIZA_1, CLAYDOL"
+front-08.png,16,electric-average-0-r3x54,1771.png,MossdeepCity_Gym,7:46,"GALVANTULA against TATE_AND_LIZA_1, GRUMPIG"
+front-08.png,17,electric-average-0-r3x54,1806.png,MossdeepCity_SpaceCenter_2F,7:53,"RAICHU against MAXIE_MOSSDEEP, CAMERUPT_MEGA"
+front-08.png,18,electric-average-0-r3x54,1847.png,Route127,8:00,"TADBULB against KOJI_1, MACHOKE"
+front-08.png,19,electric-average-0-r3x54,1851.png,Route127,8:01,"TADBULB against DONNY, STARYU"
+front-08.png,20,electric-average-0-r3x54,1856.png,Route128,8:02,"RAICHU against ALEXA, AZUMARILL"
+front-09.png,1,electric-average-0-r3x54,1864.png,Route128,8:05,"RAICHU against CARLEE, SEAKING"
+front-09.png,2,electric-average-0-r3x54,1884.png,Route126,8:12,"RAICHU against NIKKI, SPHEAL"
+front-09.png,3,electric-average-0-r3x54,1891.png,Route126,8:15,"RAICHU against SIENNA, LUVDISC"
+front-09.png,4,electric-average-0-r3x54,1919.png,SeafloorCavern_Room3,8:21,"RAICHU against SHELLY_SEAFLOOR_CAVERN, WHISCASH"
+front-09.png,5,electric-average-0-r3x54,2075.png,Route110,8:55,RAICHU against a wild KRABBY
+front-09.png,6,electric-average-0-r3x54,2079.png,NewMauville_Entrance,9:06,RAICHU against a wild ORICORIO_POM_POM
+front-09.png,7,electric-average-0-r3x54,2080.png,NewMauville_Entrance,9:08,TADBULB against a wild GALVANTULA
+front-09.png,8,electric-average-0-r3x54,2083.png,Route110,9:24,MANECTRIC against a wild ROTOM
+front-09.png,9,electric-average-0-r3x54,2100.png,NewMauville_Entrance,9:31,MANECTRIC against a wild TYNAMO
+front-09.png,10,electric-average-0-r3x54,2121.png,NewMauville_Inside,9:50,MANECTRIC against a wild EELEKTROSS
+front-09.png,11,electric-average-0-r3x54,2160.png,NewMauville_Inside,9:52,MANECTRIC against a wild EELEKTRIK
+front-09.png,12,electric-average-0-r3x54,2163.png,MossdeepCity,9:57,MANECTRIC against a wild MAGNEZONE
+front-09.png,13,electric-average-0-r3x54,2230.png,SootopolisCity_Gym_1F,10:08,"RAICHU against JUAN_1, CRAWDAUNT"
+front-09.png,14,electric-average-0-r3x54,2231.png,SootopolisCity_Gym_1F,10:09,"RAICHU against JUAN_1, WALREIN"
+front-09.png,15,electric-average-0-r3x54,2232.png,SootopolisCity_Gym_1F,10:09,"RAICHU against JUAN_1, GOREBYSS"
+front-09.png,16,electric-average-0-r3x54,2233.png,SootopolisCity_Gym_1F,10:09,"RAICHU against JUAN_1, KINGDRA"
+front-09.png,17,electric-average-0-r3x54,2234.png,SootopolisCity_Gym_1F,10:10,"BOLTUND against JUAN_1, LUDICOLO"
+front-09.png,18,electric-average-0-r3x54,2263.png,CaveOfOrigin_1F,10:14,"RAICHU against GRUNT_SPOT_12, HUNTAIL"
+front-09.png,19,electric-average-0-r3x54,2264.png,CaveOfOrigin_B1F,10:15,RAICHU against a wild RAIKOU
+front-09.png,20,electric-average-0-r3x54,2282.png,TerraCave_Entrance,10:24,"EMOLGA against GRUNT_SPOT_1, RHYDON"
+front-10.png,1,electric-average-0-r3x54,2283.png,TerraCave_Entrance,10:25,"BOLTUND against GRUNT_SPOT_1, HOUNDOOM"
+front-10.png,2,electric-average-0-r3x54,2286.png,TerraCave_Entrance,10:28,"RAICHU against GRUNT_SPOT_2, MAGMORTAR"
+front-10.png,3,electric-average-0-r3x54,2287.png,TerraCave_Entrance,10:29,"RAICHU against GRUNT_SPOT_2, MAGCARGO"
+front-10.png,4,electric-average-0-r3x54,2306.png,Route119,10:35,TADBULB against a wild ELECTABUZZ
+front-10.png,5,electric-average-0-r3x54,2356.png,IslandCave,11:35,TADBULB against a wild TAPU_KOKO
+front-10.png,6,electric-average-0-r3x54,2363.png,LavaridgeTown_Gym_1F,11:41,"TADBULB against FLANNERY_5, RAPIDASH"
+front-10.png,7,electric-average-0-r3x54,2364.png,LavaridgeTown_Gym_1F,11:44,"RAICHU against FLANNERY_5, ARCANINE"
+front-10.png,8,electric-average-0-r3x54,2378.png,MauvilleCity_Gym,11:47,"TADBULB against WATTSON_5, LANTURN"
+front-10.png,9,electric-average-0-r3x54,2379.png,MauvilleCity_Gym,11:48,"BOLTUND against WATTSON_5, ELECTIVIRE"
+front-10.png,10,electric-average-0-r3x54,2380.png,MauvilleCity_Gym,11:50,"RAICHU against WATTSON_5, RAICHU"
+front-10.png,11,electric-average-0-r3x54,2390.png,PetalburgCity_Gym,11:54,"TADBULB against NORMAN_5, TAUROS"
+front-10.png,12,electric-average-0-r3x54,2391.png,PetalburgCity_Gym,11:56,"BOLTUND against NORMAN_5, KANGASKHAN"
+front-10.png,13,electric-average-0-r3x54,2392.png,PetalburgCity_Gym,11:57,"RAICHU against NORMAN_5, BLISSEY"
+front-10.png,14,electric-average-0-r3x54,2399.png,FortreeCity_Gym,12:02,"TADBULB against WINONA_5, GLISCOR"
+front-10.png,15,electric-average-0-r3x54,2400.png,FortreeCity_Gym,12:04,"RAICHU against WINONA_5, ALTARIA"
+front-10.png,16,electric-average-0-r3x54,2407.png,AncientTomb,12:13,MANECTRIC against a wild ZERAORA
+front-10.png,17,electric-average-0-r3x54,2421.png,VictoryRoad_1F,12:20,"MANECTRIC against ALBERT, MAGNETON"
+front-10.png,18,electric-average-0-r3x54,2422.png,VictoryRoad_1F,12:21,MANECTRIC against a wild CHARJABUG
+front-10.png,19,electric-average-0-r3x54,2434.png,VictoryRoad_1F,12:22,"MANECTRIC against WALLY_VR_1, PACHIRISU"
+front-10.png,20,electric-average-0-r3x54,2435.png,VictoryRoad_1F,12:23,"MANECTRIC against WALLY_VR_1, GOLEM_ALOLA"
+front-11.png,1,electric-average-0-r3x54,2436.png,VictoryRoad_1F,12:24,"RAICHU against WALLY_VR_1, MANECTRIC_MEGA"
+front-11.png,2,electric-average-0-r3x54,2437.png,VictoryRoad_1F,12:26,"RAICHU against WALLY_VR_1, KILOWATTREL"
+front-11.png,3,electric-average-0-r3x54,2450.png,VictoryRoad_B2F,12:32,"ROTOM against JULIE, NINETALES"
+front-11.png,4,electric-average-0-r3x54,2452.png,VictoryRoad_B2F,12:34,"BOLTUND against FELIX, MEDICHAM"
+front-11.png,5,electric-average-0-r3x54,2454.png,VictoryRoad_B2F,12:36,"RAICHU against OWEN, WAILORD"
+front-11.png,6,electric-average-0-r3x54,2464.png,VictoryRoad_1F,12:45,"BOLTUND against QUINCY, DUSCLOPS"
+front-11.png,7,electric-average-0-r3x54,2481.png,EverGrandeCity,12:50,"GALVANTULA against MAY_EVER_GRANDE, DIGGERSBY"
+front-11.png,8,electric-average-0-r3x54,2482.png,EverGrandeCity,12:51,"EMOLGA against MAY_EVER_GRANDE, SEISMITOAD"
+front-11.png,9,electric-average-0-r3x54,2483.png,EverGrandeCity,12:52,"EMOLGA against MAY_EVER_GRANDE, EXCADRILL_MEGA"
+front-11.png,10,electric-average-0-r3x54,2507.png,EverGrandeCity_SidneysRoom,12:56,"RAICHU against SIDNEY, ABSOL_MEGA"
+front-11.png,11,electric-average-0-r3x54,2523.png,EverGrandeCity_PhoebesRoom,12:57,"GALVANTULA against PHOEBE, MISMAGIUS"
+front-11.png,12,electric-average-0-r3x54,2524.png,EverGrandeCity_PhoebesRoom,12:59,"MANECTRIC against PHOEBE, DUSKNOIR"
+front-11.png,13,electric-average-0-r3x54,2525.png,EverGrandeCity_PhoebesRoom,13:00,"EMOLGA against PHOEBE, DRIFBLIM"
+front-11.png,14,electric-average-0-r3x54,2526.png,EverGrandeCity_PhoebesRoom,13:00,"EMOLGA against PHOEBE, BANETTE"
+front-11.png,15,electric-average-0-r3x54,2527.png,EverGrandeCity_PhoebesRoom,13:01,"ROTOM against PHOEBE, BANETTE_MEGA"
+front-11.png,16,electric-average-0-r3x54,2550.png,EverGrandeCity_GlaciasRoom,13:09,"BOLTUND against GLACIA, DEWGONG"
+front-11.png,17,electric-average-0-r3x54,2551.png,EverGrandeCity_GlaciasRoom,13:09,"BOLTUND against GLACIA, CLOYSTER"
+front-11.png,18,electric-average-0-r3x54,2552.png,EverGrandeCity_GlaciasRoom,13:10,"BOLTUND against GLACIA, LAPRAS"
+front-11.png,19,electric-average-0-r3x54,2553.png,EverGrandeCity_GlaciasRoom,13:11,"MANECTRIC against GLACIA, FROSLASS"
+front-11.png,20,electric-average-0-r3x54,2554.png,EverGrandeCity_GlaciasRoom,13:11,"MANECTRIC against GLACIA, GLALIE"
+front-12.png,1,electric-average-0-r3x54,2555.png,EverGrandeCity_GlaciasRoom,13:11,"MANECTRIC against GLACIA, GLALIE_MEGA"
+front-12.png,2,electric-average-0-r3x54,2569.png,EverGrandeCity_DrakesRoom,13:12,"BOLTUND against DRAKE, DRAMPA"
+front-12.png,3,electric-average-0-r3x54,2570.png,EverGrandeCity_DrakesRoom,13:12,"BOLTUND against DRAKE, FLYGON"
+front-12.png,4,electric-average-0-r3x54,2571.png,EverGrandeCity_DrakesRoom,13:13,"RAICHU against DRAKE, DRAGONITE"
+front-12.png,5,electric-average-0-r3x54,2572.png,EverGrandeCity_DrakesRoom,13:13,"RAICHU against DRAKE, DRUDDIGON"
+front-12.png,6,electric-average-0-r3x54,2573.png,EverGrandeCity_DrakesRoom,13:13,"RAICHU against DRAKE, APPLETUN"
+front-12.png,7,electric-average-0-r3x54,2574.png,EverGrandeCity_DrakesRoom,13:14,"RAICHU against DRAKE, SALAMENCE"
+front-12.png,8,electric-average-0-r3x54,2597.png,EverGrandeCity_ChampionsRoom,13:16,"EMOLGA against WALLACE, MILOTIC"
+front-12.png,9,electric-average-1-r3x54,0306.png,RusturfTunnel,0:44,LUXIO against a wild ROGGENROLA
+front-12.png,10,electric-average-1-r3x54,0325.png,RusturfTunnel,0:45,LUXIO against a wild SPOINK
+front-12.png,11,electric-average-1-r3x54,0326.png,RusturfTunnel,0:49,LUXIO against a wild GOOMY
+front-12.png,12,electric-average-1-r3x54,0400.png,Route116,1:16,LUXIO against a wild VULPIX
+front-12.png,13,electric-average-1-r3x54,0403.png,Route116,1:21,LUXIO against a wild CLEFFA
+front-12.png,14,electric-average-1-r3x54,0488.png,GraniteCave_B1F,1:34,ELECTRIKE against a wild TYROGUE
+front-12.png,15,electric-average-1-r3x54,0989.png,Route112,3:23,JOLTIK against a wild WYNAUT
+front-12.png,16,electric-average-1-r3x54,0990.png,Route112,3:26,JOLTIK against a wild COTTONEE
+front-12.png,17,electric-average-1-r3x54,0993.png,Route112,3:31,LUXRAY against a wild CUFANT
+front-12.png,18,electric-average-1-r3x54,1120.png,Route119,4:01,LUXRAY against a wild COMFEY
+front-12.png,19,electric-average-1-r3x54,1158.png,Route119,4:36,ZEBSTRIKA against a wild SNEASEL
+front-12.png,20,electric-average-1-r3x54,1163.png,Route119,4:50,ZEBSTRIKA against a wild GRIMER_ALOLA
+front-13.png,1,electric-average-1-r3x54,1168.png,Route119,5:14,"ZEBSTRIKA against CHRIS, FEEBAS"
+front-13.png,2,electric-average-1-r3x54,1169.png,Route119,5:15,ZEBSTRIKA against a wild ELGYEM
+front-13.png,3,electric-average-1-r3x54,1360.png,Route121,6:07,ZEBSTRIKA against a wild TOXTRICITY_AMPED
+front-13.png,4,electric-average-1-r3x54,1458.png,MagmaHideout_1F,6:34,EMOLGA against a wild AERODACTYL
+front-13.png,5,electric-average-1-r3x54,1656.png,SeafloorCavern_Room1,7:19,EMOLGA against a wild RAICHU_ALOLA
+front-13.png,6,electric-average-1-r3x54,1899.png,NewMauville_Entrance,8:33,ZEBSTRIKA against a wild CROAGUNK
+front-13.png,7,electric-average-1-r3x54,1904.png,NewMauville_Entrance,8:58,ZEBSTRIKA against a wild DRIFLOON
+front-13.png,8,electric-average-1-r3x54,2130.png,RustboroCity_Gym,10:17,"LUXRAY against ROXANNE_5, GOLEM"
+front-13.png,9,electric-average-1-r3x54,2131.png,RustboroCity_Gym,10:17,"LUXRAY against ROXANNE_5, OMASTAR"
+front-13.png,10,electric-average-1-r3x54,2132.png,RustboroCity_Gym,10:18,"ZEBSTRIKA against ROXANNE_5, KABUTOPS"
+front-13.png,11,electric-average-1-r3x54,2133.png,RustboroCity_Gym,10:18,"MANECTRIC against ROXANNE_5, AURORUS"
+front-13.png,12,electric-average-1-r3x54,2134.png,RustboroCity_Gym,10:20,"GALVANTULA against ROXANNE_5, PROBOPASS"
+front-13.png,13,electric-average-1-r3x54,2188.png,TerraCave_End,10:47,LUXRAY against a wild RAGING_BOLT
+front-13.png,14,electric-average-1-r3x54,2219.png,MarineCave_End,10:58,LUXRAY against a wild XURKITREE
+front-13.png,15,electric-average-1-r3x54,2230.png,VictoryRoad_1F,11:02,LUXRAY against a wild VAROOM
+front-13.png,16,electric-average-1-r3x54,2289.png,VictoryRoad_B2F,11:33,"LUXRAY against VITO, ELECTRODE"
+front-13.png,17,electric-average-1-r3x54,2337.png,VictoryRoad_B1F,12:02,RAGING_BOLT against a wild HARIYAMA
+front-13.png,18,electric-average-1-r3x54,2338.png,VictoryRoad_1F,12:04,GALVANTULA against a wild GRAVELER_ALOLA
+front-13.png,19,electric-average-1-r3x54,2340.png,VictoryRoad_1F,12:06,RAGING_BOLT against a wild LAIRON
+front-13.png,20,electric-average-1-r3x54,2341.png,VictoryRoad_1F,12:07,RAGING_BOLT against a wild BASTIODON
+front-14.png,1,electric-average-1-r3x54,2431.png,EverGrandeCity_DrakesRoom,12:46,"LUXRAY against DRAKE, SALAMENCE_MEGA"
+front-14.png,2,electric-average-2-r3x54,0266.png,Route116,0:59,FLAAFFY against a wild NIDORAN_F
+front-14.png,3,electric-average-2-r3x54,0313.png,Route116,1:20,FLAAFFY against a wild DROWZEE
+front-14.png,4,electric-average-2-r3x54,0978.png,Route112,3:50,AMPHAROS against a wild PANSEAR
+front-14.png,5,electric-average-2-r3x54,0995.png,Route112,3:58,MANECTRIC against a wild SILICOBRA
+front-14.png,6,electric-average-2-r3x54,0998.png,Route112,4:01,AMPHAROS against a wild BELLSPROUT
+front-14.png,7,electric-average-2-r3x54,1099.png,PetalburgCity_Gym,4:31,"TYNAMO against MARY, DELCATTY"
+front-14.png,8,electric-average-2-r3x54,1105.png,PetalburgCity_Gym,4:33,"MANECTRIC against GEORGE, MILTANK"
+front-14.png,9,electric-average-2-r3x54,1407.png,Route120,6:12,MANECTRIC against a wild PONYTA_GALAR
+front-14.png,10,electric-average-2-r3x54,1787.png,SeafloorCavern_Room1,8:34,AMPHAROS against a wild SPIRITOMB
+front-14.png,11,electric-average-2-r3x54,2000.png,NewMauville_Entrance,9:41,AMPHAROS against a wild YAMASK
+front-14.png,12,electric-average-2-r3x54,2012.png,NewMauville_Entrance,11:12,AMPHAROS against a wild STUNKY
+front-14.png,13,electric-average-2-r3x54,2024.png,NewMauville_Entrance,12:47,AMPHAROS against a wild MISDREAVUS
+front-14.png,14,electric-average-2-r3x54,2096.png,Route131,14:04,AMPHAROS against a wild SLOWPOKE
+front-14.png,15,electric-average-2-r3x54,2175.png,CaveOfOrigin_1F,14:23,EELEKTROSS against a wild JOLTEON
+front-14.png,16,electric-average-2-r3x54,2479.png,EverGrandeCity_ChampionsRoom,16:35,"EELEKTROSS against WALLACE, GYARADOS_MEGA"
+back-01.png,1,electric-average-0-r3x54,0233.png,Route104,0:34,JOLTIK against a wild ELECTRIKE
+back-01.png,2,electric-average-0-r3x54,0236.png,Route104,0:39,ELECTRIKE against a wild ELECTRIKE
+back-01.png,3,electric-average-0-r3x54,0464.png,Route104,1:36,RAICHU against a wild TAILLOW
+back-01.png,4,electric-average-0-r3x54,0642.png,Route110,2:12,"EMOLGA against MAY_ROUTE_110_TREECKO, DIGLETT"
+back-01.png,5,electric-average-0-r3x54,0650.png,Route110,2:22,YAMPER against a wild PAWMO
+back-01.png,6,electric-average-0-r3x54,0694.png,MauvilleCity,2:35,"TADBULB against WALLY_MAUVILLE, ELECTRIKE"
+back-01.png,7,electric-average-0-r3x54,0994.png,LavaridgeTown_Gym_1F,3:43,"MANECTRIC against FLANNERY_1, TORKOAL"
+back-01.png,8,electric-average-0-r3x54,1272.png,Route119_WeatherInstitute_2F,5:06,"GALVANTULA against SHELLY_WEATHER_INSTITUTE, SHARPEDO"
+back-01.png,9,electric-average-0-r3x54,2446.png,VictoryRoad_B1F,12:31,"ROTOM against SAMUEL, KADABRA"
+back-01.png,10,electric-average-1-r3x54,0001.png,Route101,0:00,SHINX against a wild ZIGZAGOON
+back-01.png,11,electric-average-1-r3x54,0258.png,RustboroCity_Gym,0:33,"LUXIO against ROXANNE_1, GEODUDE"
+back-01.png,12,electric-average-1-r3x54,0627.png,Route110,1:48,"BLITZLE against MAY_ROUTE_110_TORCHIC, NINCADA"
+back-01.png,13,electric-average-1-r3x54,0628.png,Route110,1:48,"MORPEKO_HANGRY against MAY_ROUTE_110_TORCHIC, DIGLETT"
+back-01.png,14,electric-average-1-r3x54,0629.png,Route110,1:48,"MORPEKO_FULL_BELLY against MAY_ROUTE_110_TORCHIC, DIGLETT"
+back-01.png,15,electric-average-1-r3x54,0797.png,Route113,2:35,"TYNAMO against JAYLEN, TRAPINCH"
+back-01.png,16,electric-average-1-r3x54,0800.png,Route113,2:36,"ZEBSTRIKA against MADELINE_1, NUMEL"
+back-01.png,17,electric-average-1-r3x54,0917.png,MtChimney,3:00,"LUXRAY against MAXIE_MT_CHIMNEY, CAMERUPT"
+back-01.png,18,electric-average-1-r3x54,2098.png,FortreeCity_Gym,9:49,"RAIKOU against WINONA_5, TROPIUS"
+back-01.png,19,electric-average-1-r3x54,2264.png,VictoryRoad_1F,11:15,"RAGING_BOLT against WALLY_VR_1, GOLEM_ALOLA"
+back-01.png,20,electric-average-2-r3x54,0001.png,Route101,0:00,MAREEP against a wild ZIGZAGOON
+back-02.png,1,electric-average-2-r3x54,0257.png,Route116,0:47,"FLAAFFY against KAREN_1, SHROOMISH"
+back-02.png,2,electric-average-2-r3x54,0628.png,Route110,2:18,"MINUN against MAY_ROUTE_110_MUDKIP, DRILBUR"
+back-02.png,3,electric-average-2-r3x54,0911.png,MtChimney,3:29,"AMPHAROS against MAXIE_MT_CHIMNEY, CAMERUPT"
+evolve-01.png,1,electric-average-0-r3x54,0455.png,PetalburgCity_Mart,1:34,Congratulations! Your Pikachu evolved into Raichu!
+evolve-01.png,2,electric-average-0-r3x54,0652.png,Route110,2:27,Congratulations! Your Yamper evolved into Boltund!
+evolve-01.png,3,electric-average-0-r3x54,0721.png,MauvilleCity_Gym,2:40,Congratulations! Your Electrike evolved into Manectric!
+evolve-01.png,4,electric-average-0-r3x54,1223.png,Route109,4:39,Congratulations! Your Joltik evolved into Galvantula!
+evolve-01.png,5,electric-average-1-r3x54,0250.png,RustboroCity_Gym,0:31,Congratulations! Your Shinx evolved into Luxio!
+evolve-01.png,6,electric-average-1-r3x54,0795.png,Route113,2:34,Congratulations! Your Blitzle evolved into Zebstrika!
+evolve-01.png,7,electric-average-1-r3x54,0890.png,MtChimney,2:55,Congratulations! Your Luxio evolved into Luxray!
+evolve-01.png,8,electric-average-2-r3x54,0254.png,Route116,0:45,Congratulations! Your Mareep evolved into Flaaffy!
+evolve-01.png,9,electric-average-2-r3x54,0865.png,Route112,3:19,Congratulations! Your Flaaffy evolved into Ampharos!
+evolve-01.png,10,electric-average-2-r3x54,1427.png,Route121,6:21,Congratulations! Your Tynamo evolved into Eelektrik!
+dex-01.png,1,electric-average-0-r3x54,0228.png,Route104,0:28,"The Pokédex page of a new catch, ELECTRIKE"
+dex-01.png,2,electric-average-0-r3x54,0230.png,Route104,0:29,"The Pokédex page of a new catch, JOLTIK"
+dex-01.png,3,electric-average-0-r3x54,0492.png,GraniteCave_B1F,1:56,"The Pokédex page of a new catch, EMOLGA"
+dex-01.png,4,electric-average-0-r3x54,0644.png,Route110,2:14,"The Pokédex page of a new catch, TADBULB"
+dex-01.png,5,electric-average-0-r3x54,0646.png,Route110,2:15,"The Pokédex page of a new catch, YAMPER"
+dex-01.png,6,electric-average-0-r3x54,0648.png,Route110,2:18,"The Pokédex page of a new catch, DEDENNE"
+dex-01.png,7,electric-average-0-r3x54,0651.png,Route110,2:23,"The Pokédex page of a new catch, PAWMO"
+dex-01.png,8,electric-average-0-r3x54,0885.png,MeteorFalls_1F_1R,3:16,"The Pokédex page of a new catch, MORPEKO_FULL_BELLY"
+dex-01.png,9,electric-average-0-r3x54,1482.png,Route121,6:14,"The Pokédex page of a new catch, TOXTRICITY_LOW_KEY"
+dex-01.png,10,electric-average-0-r3x54,1577.png,MagmaHideout_1F,6:40,"The Pokédex page of a new catch, AMPHAROS"
+dex-01.png,11,electric-average-0-r3x54,1638.png,Route111,6:59,"The Pokédex page of a new catch, HELIOPTILE"
+dex-01.png,12,electric-average-0-r3x54,2076.png,Route110,9:01,"The Pokédex page of a new catch, PLUSLE"
+dex-01.png,13,electric-average-0-r3x54,2081.png,NewMauville_Entrance,9:10,"The Pokédex page of a new catch, MAGNEMITE"
+dex-01.png,14,electric-average-0-r3x54,2161.png,NewMauville_Inside,9:53,"The Pokédex page of a new catch, EELEKTRIK"
+dex-01.png,15,electric-average-0-r3x54,2278.png,Route118,10:23,"The Pokédex page of a new catch, TOGEDEMARU"
+dex-01.png,16,electric-average-0-r3x54,2310.png,Route120,10:42,"The Pokédex page of a new catch, ELEKID"
+dex-01.png,17,electric-average-0-r3x54,2357.png,IslandCave,11:35,"The Pokédex page of a new catch, TAPU_KOKO"
+dex-01.png,18,electric-average-0-r3x54,2383.png,Route110,11:53,"The Pokédex page of a new catch, MINUN"
+dex-01.png,19,electric-average-1-r3x54,0495.png,GraniteCave_B2F,1:36,"The Pokédex page of a new catch, BLITZLE"
+dex-01.png,20,electric-average-1-r3x54,0774.png,Route112,2:26,"The Pokédex page of a new catch, TYNAMO"
+dex-02.png,1,electric-average-1-r3x54,0777.png,Route112,2:28,"The Pokédex page of a new catch, PINCURCHIN"
+dex-02.png,2,electric-average-1-r3x54,1156.png,Route119,4:29,"The Pokédex page of a new catch, BOLTUND"
+dex-02.png,3,electric-average-1-r3x54,1703.png,SeafloorCavern_Room1,7:40,"The Pokédex page of a new catch, RAICHU_ALOLA"
+dex-02.png,4,electric-average-1-r3x54,1705.png,SeafloorCavern_Room1,7:41,"The Pokédex page of a new catch, PIKACHU"
+dex-02.png,5,electric-average-1-r3x54,1897.png,NewMauville_Entrance,8:31,"The Pokédex page of a new catch, ORICORIO_POM_POM"
+dex-02.png,6,electric-average-1-r3x54,1902.png,NewMauville_Entrance,8:42,"The Pokédex page of a new catch, KILOWATTREL"
+dex-02.png,7,electric-average-1-r3x54,1941.png,MossdeepCity,9:08,"The Pokédex page of a new catch, MAGNEZONE"
+dex-02.png,8,electric-average-1-r3x54,2057.png,CaveOfOrigin_B1F,9:31,"The Pokédex page of a new catch, RAIKOU"
+dex-02.png,9,electric-average-1-r3x54,2189.png,TerraCave_End,10:47,"The Pokédex page of a new catch, RAGING_BOLT"
+dex-02.png,10,electric-average-1-r3x54,2339.png,VictoryRoad_1F,12:05,"The Pokédex page of a new catch, GRAVELER_ALOLA"
+dex-02.png,11,electric-average-1-r3x54,2343.png,VictoryRoad_1F,12:08,"The Pokédex page of a new catch, CHARJABUG"
+dex-02.png,12,electric-average-2-r3x54,1443.png,MtPyre_Exterior,6:26,"The Pokédex page of a new catch, LUXRAY"
+dex-02.png,13,electric-average-2-r3x54,1790.png,SeafloorCavern_Room1,8:37,"The Pokédex page of a new catch, STUNFISK"
+dex-02.png,14,electric-average-2-r3x54,1997.png,NewMauville_Entrance,9:31,"The Pokédex page of a new catch, VOLTORB"
+boss-01.png,1,electric-average-0-r3x54,0251.png,RustboroCity_Gym,0:51,"JOLTIK against ROXANNE_1, GEODUDE"
+boss-01.png,2,electric-average-0-r3x54,0432.png,DewfordTown_Gym,1:15,"ELECTRIKE against BRAWLY_1, MEDITITE"
+boss-01.png,3,electric-average-0-r3x54,0641.png,Route110,2:12,"RAICHU against MAY_ROUTE_110_TREECKO, NINCADA"
+boss-01.png,4,electric-average-0-r3x54,0942.png,MtChimney,3:29,"RAICHU against MAXIE_MT_CHIMNEY, MIGHTYENA"
+boss-01.png,5,electric-average-0-r3x54,0992.png,LavaridgeTown_Gym_1F,3:41,"BOLTUND against FLANNERY_1, PONYTA"
+boss-01.png,6,electric-average-0-r3x54,1100.png,PetalburgCity_Gym,4:07,"TADBULB against NORMAN_1, SPINDA"
+boss-01.png,7,electric-average-0-r3x54,1624.png,MagmaHideout_4F,6:56,"RAICHU against MAXIE_MAGMA_HIDEOUT, MIGHTYENA"
+boss-01.png,8,electric-average-0-r3x54,1805.png,MossdeepCity_SpaceCenter_2F,7:52,"RAICHU against MAXIE_MOSSDEEP, MIGHTYENA"
+boss-01.png,9,electric-average-0-r3x54,1937.png,SeafloorCavern_Room9,8:25,"RAICHU against ARCHIE, MIGHTYENA"
+boss-01.png,10,electric-average-0-r3x54,2299.png,TerraCave_End,10:31,"TADBULB against MAXIE_TERRA_CAVE, MIGHTYENA"
+boss-01.png,11,electric-average-0-r3x54,2506.png,EverGrandeCity_SidneysRoom,12:54,"GALVANTULA against SIDNEY, MIGHTYENA"
+boss-01.png,12,electric-average-0-r3x54,2522.png,EverGrandeCity_PhoebesRoom,12:57,"GALVANTULA against PHOEBE, DUSCLOPS"
+boss-01.png,13,electric-average-0-r3x54,2596.png,EverGrandeCity_ChampionsRoom,13:14,"BOLTUND against WALLACE, WAILORD"
+boss-01.png,14,electric-average-1-r3x54,0035.png,Route103,0:06,"SHINX against MAY_ROUTE_103_TORCHIC, DRILBUR"
+boss-01.png,15,electric-average-1-r3x54,0391.png,RustboroCity,1:03,"LUXIO against MAY_RUSTBORO_TORCHIC, DIGLETT"
+boss-01.png,16,electric-average-1-r3x54,0626.png,Route110,1:46,"ELECTRIKE against MAY_ROUTE_110_TORCHIC, NINCADA"
+boss-01.png,17,electric-average-1-r3x54,1208.png,Route119,5:24,"GALVANTULA against MAY_ROUTE_119_TORCHIC, QUAGSIRE"
+boss-01.png,18,electric-average-1-r3x54,2212.png,MarineCave_End,10:55,"LUXRAY against ARCHIE_MARINE_CAVE, MIGHTYENA"
+boss-01.png,19,electric-average-2-r3x54,0050.png,Route103,0:08,"MAREEP against MAY_ROUTE_103_MUDKIP, DRILBUR"
+boss-01.png,20,electric-average-2-r3x54,0401.png,RustboroCity,1:42,"FLAAFFY against MAY_RUSTBORO_MUDKIP, DIGLETT"
+boss-02.png,1,electric-average-2-r3x54,0624.png,Route110,2:10,"EMOLGA against MAY_ROUTE_110_MUDKIP, NINCADA"
+boss-02.png,2,electric-average-2-r3x54,1282.png,Route119,5:36,"EMOLGA against MAY_ROUTE_119_MUDKIP, QUAGSIRE"
+boss-02.png,3,electric-average-2-r3x54,2269.png,MossdeepCity_Gym,15:10,"AMPHAROS against TATE_AND_LIZA_5, CLAYDOL"
+levelup-01.png,1,electric-average-0-r3x54,0086.png,Route102,0:07,The level-up box

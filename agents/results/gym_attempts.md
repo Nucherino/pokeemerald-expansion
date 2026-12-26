@@ -23,7 +23,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | PHOEBE | 3 | 2 | 1.3 | 5.7 | 0.0 |
 | GLACIA | 3 | 3 | 1.0 | 3.7 | 0.0 |
 | DRAKE | 3 | 3 | 1.0 | 8.3 | 0.0 |
-| WALLACE | 2 | 2 | 1.0 | 2.0 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 3.0 | 0.0 |
 | ROXANNE rematch | 1 | 1 | 1.0 | 4.0 | 0.0 |
 | TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 16.0 | 11.0 |
 
@@ -224,3 +224,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **DRAKE, try 1: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
   - AMPHAROS:78 GALVANTULA:73 MINUN:73 EMOLGA:74 EELEKTROSS:70 LUXRAY:72
   - against DRAMPA:60 APPLETUN:60 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67
+- **WALLACE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - AMPHAROS:78 GALVANTULA:74 MINUN:75 EMOLGA:74 EELEKTROSS:70 LUXRAY:73
+  - against WAILORD:67 TENTACRUEL:67 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73
