@@ -149,3 +149,21 @@
 - [13:14, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GARCHOMP:67 NOIVERN:73 ZYGARDE_50:61 DRAGONITE:70 GOODRA:68 HUNTAIL:70. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
 - [13:16, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
 - [13:17, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: GARCHOMP:67 NOIVERN:73 ZYGARDE_50:62 DRAGONITE:70 GOODRA:69 HUNTAIL:71. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [13:18, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: GARCHOMP:68 NOIVERN:73 ZYGARDE_50:62 DRAGONITE:71 GOODRA:69 HUNTAIL:71. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [13:22, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:22, 8 badges, EverGrandeCity_PhoebesRoom] [EverGrande, Elite Four 2/4] Beat PHOEBE (try 2): Noivern Hurricane/Air Slash, Goodra EQ, Huntail Aqua Tail, Garchomp EQ finished Mega Banette. Team fully healed by game. Next: DRAKE, then WALLACE/champion. Watch Ice Punch (Dusknoir) 4x on Noivern.
+- [13:22, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GARCHOMP:68 NOIVERN:74 ZYGARDE_50:62 DRAGONITE:71 GOODRA:69 HUNTAIL:72. Theirs: BEARTIC:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE:67.
+- [13:25, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GARCHOMP:68 NOIVERN:74 ZYGARDE_50:62 DRAGONITE:71 GOODRA:69 HUNTAIL:72. Theirs: BEARTIC:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE:67.
+- [13:25, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: BEARTIC:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE:67. Party: GARCHOMP:68 NOIVERN:74 ZYGARDE_50:62 DRAGONITE:71 GOODRA:69 HUNTAIL:72.
+- [13:26, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: NOIVERN:74 GARCHOMP:68 ZYGARDE_50:62 DRAGONITE:71 GOODRA:69 HUNTAIL:72. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [13:29, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:29, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: NOIVERN:75 GARCHOMP:69 ZYGARDE_50:63 DRAGONITE:72 GOODRA:70 HUNTAIL:73. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [13:34, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:35, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: NOIVERN:75 GARCHOMP:69 ZYGARDE_50:63 DRAGONITE:72 GOODRA:70 HUNTAIL:74. Theirs: BEARTIC:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE:67.
+- [13:38, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:39, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: NOIVERN:75 GARCHOMP:69 ZYGARDE_50:63 DRAGONITE:72 GOODRA:71 HUNTAIL:74. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 DRAGONITE:65 SALAMENCE:68.
+- [13:42, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:42, 8 badges, EverGrandeCity_DrakesRoom] [EverGrande, Elite Four 4/4] Beat GLACIA (try 2) then DRAKE (auto, 13 turns, Noivern/Garchomp/Dragonite carry). Next: Champion (WALLACE). Team healed by game before champion room; heal at Pokemon Center if needed.
+- [13:42, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: NOIVERN:76 GARCHOMP:70 ZYGARDE_50:64 DRAGONITE:72 GOODRA:71 HUNTAIL:76. Theirs: SWAMPERT:68 PELIPPER:68 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [13:46, 8 badges, EverGrandeCity_HallOfFame] [Hall of Fame, Champion] Beat WALLACE (auto, 13 turns) and entered Hall of Fame at 13:47. Credits played. Run is at EverGrandeCity_HallOfFame; optional rematches remain (Wally, Gym Leaders).
+- [13:46, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER at 13:46, Hall of Fame reached as Champion with 8 badges. Final party: Noivern L76, Garchomp L70, Zygarde L64, Dragonite L73, Goodra L72, Huntail L76.

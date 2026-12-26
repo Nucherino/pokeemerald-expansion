@@ -1,15 +1,15 @@
-# Agent reports, Dec 26 08:08
+# Agent reports, Dec 26 08:13
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (1)
 
-### dragon-average-0-r2x54 (8 badges, playing)
+### dragon-average-0-r2x54 (8 badges, done)
 - **11:07 Route105**: Route 105: the ISLAND CAVE door (sand islet north of the Route 105 sea, reached from the sand at about (9,21)) is blocked by a big rock formation. Walking up or pressing A on it does nothing, `go` says 'something blocks the way', and no field move or item was offered to break it (Rock Smash not known by anyone; I have the Stone Badge). The quest log names the Island Cave as a legendary spot, so the entrance looks unreachable for now.
 
 ## Issues (11)
 
-### dragon-average-0-r2x54 (8 badges, playing)
+### dragon-average-0-r2x54 (8 badges, done)
 - **2:32 SlateportCity_PokemonCenter_1F**: Rival May on Route 110 (Minun, Furret, Froslass listed L15-17) beat our L23-25 dragon team twice. Froslass' Ice Fang crits one-shot Noibat and Goomy, and Minun's Icy Wind does ~30 to a L24 Dratini, so a dragon-only team has no answer to Ice. No Ice-resistant or Steel option is available early, so May is a wall right at the Mauville gate.
 - **2:39 SlateportCity_PokemonCenter_1F**: Going back through Route 110 to Mauville after the first loss, May's rematch (Minun, Furret, Froslass L15-17) sits in the way every time and beat our L24-25 team 5 times in total. The game's note calls this a fight the team cannot win, so the story blocks Mauville/Wattson for a dragon team with no Ice answer. More Dragon-type catches or a level boost before May would help, and her Minun's Icy Wind is the big problem.
 - **13:14 EverGrandeCity_PokemonLeague_1F**: Phoebe's Mismagius (Ghost/Fairy, Levitate) chains Confuse Ray and Dazzling Gleam; Dragon-type team takes 2x from Fairy and Ground does nothing to it. Confusion self-hits also cost turns. Fair as a boss, but a Dragon monotype has almost no clean answer; TM88 Phantom Force (the Ghost answer) is refused by every Dragon type.
@@ -28,9 +28,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (24)
+## Reviews (26)
 
-### dragon-average-0-r2x54 (8 badges, playing)
+### dragon-average-0-r2x54 (8 badges, done)
 - **0:51 RustboroCity_Gym**: 6/10. Beating Roxanne with a lone DRAGON team was a real fight: Dratini alone lost first time, and the grind on Route 116 (lots of low-level wilds, Dratini dropping to 6-12 HP every couple of battles) was slow and repetitive. The Noibat catch on Route 116 (FLYING/DRAGON, Dratini's type) was the highlight, and Water Pulse plus Exp Share carried the gym. Dragon monotype options look thin so far: one Dragon-type wild found in about 50 minutes, and the team felt fragile against bosses rather than powerful. Potions run out fast in a gym fight since the Pokemon Center is a walk away.
 - **1:50 DewfordTown_Gym**: 6/10. Dratini, Noibat and Goomy are a fun, distinctive trio, and Brawly's fight was a real test that I won only by spending Super Potions and switching in turn. The Dragon monotype is thin against Fighting-type gym leaders: Dragon moves hit them neutrally, so the team leans on Noibat's Flying moves and our fights drag. Brawly's Makuhita and Machop Rock Tomb/Force Palm hit hard enough to take down a 2x-weak Noibat in two turns, and Goomy at L18 had no good answer. Training on Route 104 was slow (wild Pokemon give little XP and one-battle grinding stops at low HP every time). The team felt powerful only when the Exp Share was spreading XP across all three; against a strong boss it feels like a grind rather than a build.
 - **3:54 MauvilleCity_Gym**: 6/10. Wattson's gym (door traps and all) was fun, and the Dragon-only team felt strong once I switched to the right Pokémon, but Manectric's Ice Fang hits almost every Dragon type for 2x (Noibat for 4x), so the gym was a grind-and-retry. Two earlier losses to Wattson at L26-28 felt more like a wall than a puzzle. Restricting to one type makes catches and coverage repetitive: most of the team's damage is neutral against Electric. Cyclizar's Breaking Swipe and Dragonair's Dragon Pulse did the real work; Wattson's Super Potion heals made the fight drag.
@@ -39,6 +39,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:21 FortreeCity_Gym**: 8/10. Winona's flying team beat us once at 30 turns, then a second try at level 45-47 with Ice Beam (Dragonite), Flamethrower (Noivern) and Dragon Pulse went through in about 12 turns, so the fight is fair and a level-up matters. Dragon moves are a good fit for the monotype idea, but Steel (Skarmory) resists Dragon Pulse and Fairy (Swablu here) makes Dragon moves useless, so the type chart asks for real coverage and it is interesting to plan around. The wild Pokémon on Route 120 are too low to train on at this stage, which made levelling slow. The team felt powerful against Winona once it had Ice and Fire coverage, and the Dragonite/Noivern evolutions gave a lot of satisfaction.
 - **8:29 MossdeepCity_Gym**: 8/10. The Mossdeep twins' double battle was fun, and the gym's statue and warp-style rooms add flavour. The Fortree-to-Mossdeep stretch dragged a little with wild grinding and long trainer lines. The team felt powerful: Dragonite L52 and Noivern carried most fights, and Dragon/Flying typing gave good coverage against Winona's flyers once Ice Beam and Rock Slide were taught. Bosses were still strong enough that move choice mattered, which I liked.
 - **10:41 SootopolisCity_Gym_1F**: 8/10. Juan's gym was the most demanding fight of the run: his all-water/ice team (Azumarill, Lapras, Gorebyss, Whiscash, Walrein, Kingdra) hit our Dragon/Flying Pokémon with 4x ice, so several rounds were lost before a switch-and-Air-Slash plan worked. Flying-type Noivern with Air Slash (flinch chance) carried the last three fights, which was satisfying. The dragon-only roster is strong but has very real weak spots to ice, and that makes the team feel less powerful than the badges suggest. Fun, but the repeated losses to the same wall were a grind.
+- **13:46 EverGrandeCity_HallOfFame**: 8/10 The Monotype Dragon run felt powerful: Noivern, Garchomp, Dragonite and Goodra carried every Elite Four and Champion fight, and Drake and Wallace went down in 13 turns each on auto. The Glacia rematch loss at Lv68-74 was the only real setback, and the second try won cleanly. The Ever Grande flow (heal between rooms via the bag, no Pokémon Center) is tense in a good way. Credits and Hall of Fame sequence all worked without a glitch.
+- **13:46 LittlerootTown_BrendansHouse_2F**: 8/10 Best: the Ever Grande finale, where Noivern, Garchomp, Dragonite and Goodra swept Phoebe, Glacia, Drake and Wallace, and the Hall of Fame and credits sequence ran cleanly. Worst: the Glacia room cost a loss at Lv68-74 on the first try, and the Ever Grande rooms give no Pokémon Center, so healing depends on the bag. The team felt powerful against the bosses, with Drake and Wallace each falling in 13 turns on auto.
 
 ### dragon-average-1-r2x54 (8 badges, done)
 - **0:35 RustboroCity_Gym**: 6/10. The first stretch was fun and fast: Wally's catch scene skipped cleanly, Roxanne's gym was short and the two Dragon-type starters (Bagon, Noibat) hit hard enough, with Breaking Swipe and Aerial Ace from the Mart as good upgrades. What dragged was that dragon-only teams have very few options early: with just two Pokémon, the Route 102-104 trainers all felt like the same fight, and I have had no chance to catch a second Dragon-type yet. The Mart's TM list marking which of my party can learn each TM was helpful. The team felt strong enough for Roxanne but I doubt it for the next gyms without more dragon types.
@@ -62,7 +64,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (15)
 
-### dragon-average-0-r2x54 (8 badges, playing)
+### dragon-average-0-r2x54 (8 badges, done)
 - **3:54 MauvilleCity_Gym**: PokéNav > HOENN MAP full view: the map is readable, but your own position is hard to spot (only a small cursor in a crowd of town icons), and the town names appear only in a small box at the bottom. Also the dark-blue tabs and small text in the footer (ZOOM / CANCEL) are cramped. Suggest a bright marker on the player's position and the current town name shown at the top.
 - **5:28 LavaridgeTown_Gym_1F**: Trainer card (not the Options menu, per my rules). I did not open the Options screen. For the trainer card, I'd suggest clearer badge display and a way to see the next gym leader or quest goal from it.
 - **5:28 LavaridgeTown_Gym_1F**: Correction to my last ui note: I had not actually opened the trainer card then. I've now looked: it is clear and readable (white card, dark text, badge slots, money, Pokédex and time). Only small improvement: the empty badge slots could show the leader names, so the next goal is visible. Nothing is broken. I did not open Options.
@@ -85,7 +87,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Lost, and asked for help (14)
 
-### dragon-average-0-r2x54 (8 badges, playing)
+### dragon-average-0-r2x54 (8 badges, done)
 - **10:53 Route105**: Island Cave door on Route 105 (9,20) cannot be entered; walking up from the sand at (9,21) is blocked, and go loops.
 - **11:19 Route132**: Legends: the Desert Ruins, Island Cave and Ancient Tomb doors say something blocks them; the quest says what opens the ruins is under the sea, DIVE on Route 134 at the dark patch, but I don't see a dive spot on Route 134's map.
 - **11:27 Route105**: Island Cave door on Route 105 (the rock with a cave door in the sea) will not open when I walk up to it; the path up is blocked. Where is the Regi/Hoenn legend, and what unlocks Island Cave?

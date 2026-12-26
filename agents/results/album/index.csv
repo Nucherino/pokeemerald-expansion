@@ -1,0 +1,353 @@
+sheet,number,run,picture,map,played,label
+front-01.png,1,dragon-average-0-r2x54,0001.png,Route101,0:00,DRATINI against a wild ZIGZAGOON
+front-01.png,2,dragon-average-0-r2x54,0024.png,Route101,0:04,DRATINI against a wild GOOMY
+front-01.png,3,dragon-average-0-r2x54,0035.png,Route103,0:06,"DRATINI against MAY_ROUTE_103_TREECKO, SNORUNT"
+front-01.png,4,dragon-average-0-r2x54,0098.png,Route103,0:09,DRATINI against a wild CATERPIE
+front-01.png,5,dragon-average-0-r2x54,0099.png,Route103,0:10,DRATINI against a wild GROWLITHE
+front-01.png,6,dragon-average-0-r2x54,0110.png,Route102,0:14,"DRATINI against CALVIN_1, POOCHYENA"
+front-01.png,7,dragon-average-0-r2x54,0112.png,Route102,0:14,"DRATINI against RICK, WURMPLE"
+front-01.png,8,dragon-average-0-r2x54,0114.png,Route102,0:16,"DRATINI against ALLEN, TAILLOW"
+front-01.png,9,dragon-average-0-r2x54,0117.png,Route102,0:16,"DRATINI against TIANA, SHROOMISH"
+front-01.png,10,dragon-average-0-r2x54,0177.png,Route104,0:19,"DRATINI against DARIAN, MAGIKARP"
+front-01.png,11,dragon-average-0-r2x54,0208.png,PetalburgWoods,0:22,"DRATINI against JAMES_1, NINCADA"
+front-01.png,12,dragon-average-0-r2x54,0235.png,RustboroCity_Gym,0:26,"DRATINI against JOSH, GEODUDE"
+front-01.png,13,dragon-average-0-r2x54,0237.png,RustboroCity_Gym,0:27,"DRATINI against TOMMY, DWEBBLE"
+front-01.png,14,dragon-average-0-r2x54,0240.png,RustboroCity_Gym,0:28,"DRATINI against MARC, NOSEPASS"
+front-01.png,15,dragon-average-0-r2x54,0248.png,RustboroCity_Gym,0:28,"DRATINI against ROXANNE_1, LILEEP"
+front-01.png,16,dragon-average-0-r2x54,0257.png,Route116,0:30,"DRATINI against JOEY, MACHOP"
+front-01.png,17,dragon-average-0-r2x54,0261.png,Route116,0:32,"DRATINI against JOHNSON, LOTAD"
+front-01.png,18,dragon-average-0-r2x54,0265.png,Route116,0:36,DRATINI against a wild NOIBAT
+front-01.png,19,dragon-average-0-r2x54,0267.png,Route116,0:37,DRATINI against a wild EKANS
+front-01.png,20,dragon-average-0-r2x54,0268.png,Route116,0:38,DRATINI against a wild NIDORAN_F
+front-02.png,1,dragon-average-0-r2x54,0270.png,Route116,0:39,DRATINI against a wild CLEFFA
+front-02.png,2,dragon-average-0-r2x54,0271.png,Route116,0:40,DRATINI against a wild WHISMUR
+front-02.png,3,dragon-average-0-r2x54,0272.png,Route116,0:40,DRATINI against a wild ELECTRIKE
+front-02.png,4,dragon-average-0-r2x54,0273.png,Route116,0:43,DRATINI against a wild SNUBBULL
+front-02.png,5,dragon-average-0-r2x54,0274.png,Route116,0:45,DRATINI against a wild MAKUHITA
+front-02.png,6,dragon-average-0-r2x54,0275.png,Route116,0:45,DRATINI against a wild VULPIX
+front-02.png,7,dragon-average-0-r2x54,0294.png,Route104,0:52,"NOIBAT against GINA_AND_MIA_1, SEEDOT"
+front-02.png,8,dragon-average-0-r2x54,0310.png,Route116,0:55,"NOIBAT against JANICE, MARILL"
+front-02.png,9,dragon-average-0-r2x54,0410.png,RustboroCity,1:07,"DRATINI against MAY_RUSTBORO_TREECKO, SENTRET"
+front-02.png,10,dragon-average-0-r2x54,0411.png,RustboroCity,1:07,"DRATINI against MAY_RUSTBORO_TREECKO, FROSLASS"
+front-02.png,11,dragon-average-0-r2x54,0444.png,DewfordTown_Gym,1:16,"DRATINI against LAURA, MIENFOO"
+front-02.png,12,dragon-average-0-r2x54,0447.png,DewfordTown_Gym,1:17,"DRATINI against LILITH, CRABRAWLER"
+front-02.png,13,dragon-average-0-r2x54,0450.png,DewfordTown_Gym,1:18,"DRATINI against JOCELYN, MEDITITE"
+front-02.png,14,dragon-average-0-r2x54,0465.png,Route116,1:28,DRATINI against a wild DROWZEE
+front-02.png,15,dragon-average-0-r2x54,0489.png,Route106,1:50,"NOIBAT against NED, TENTACOOL"
+front-02.png,16,dragon-average-0-r2x54,0495.png,GraniteCave_1F,1:52,NOIBAT against a wild DRUDDIGON
+front-02.png,17,dragon-average-0-r2x54,0525.png,Route109,1:57,"NOIBAT against HUEY, WINGULL"
+front-02.png,18,dragon-average-0-r2x54,0531.png,Route109,1:59,"NOIBAT against LOLA_1, AZURILL"
+front-02.png,19,dragon-average-0-r2x54,0572.png,SlateportCity_OceanicMuseum_2F,2:02,"NOIBAT against GRUNT_MUSEUM_1, CARVANHA"
+front-02.png,20,dragon-average-0-r2x54,0575.png,SlateportCity_OceanicMuseum_2F,2:02,"DRATINI against GRUNT_MUSEUM_2, ZUBAT"
+front-03.png,1,dragon-average-0-r2x54,0632.png,Route110,2:04,"NOIBAT against ISABEL_1, PLUSLE"
+front-03.png,2,dragon-average-0-r2x54,0633.png,Route110,2:04,"NOIBAT against ISABEL_1, MINUN"
+front-03.png,3,dragon-average-0-r2x54,0638.png,Route110,2:06,"GOOMY against TIMMY, ARON"
+front-03.png,4,dragon-average-0-r2x54,0657.png,Route110,2:20,DRATINI against a wild ODDISH
+front-03.png,5,dragon-average-0-r2x54,0658.png,Route110,2:20,DRATINI against a wild IMPIDIMP
+front-03.png,6,dragon-average-0-r2x54,0659.png,Route110,2:21,DRATINI against a wild DARUMAKA
+front-03.png,7,dragon-average-0-r2x54,0660.png,Route110,2:21,DRATINI against a wild DIGLETT_ALOLA
+front-03.png,8,dragon-average-0-r2x54,0661.png,Route110,2:23,GOOMY against a wild KECLEON
+front-03.png,9,dragon-average-0-r2x54,0663.png,Route110,2:25,GOOMY against a wild CYCLIZAR
+front-03.png,10,dragon-average-0-r2x54,0670.png,Route110,2:28,"DRATINI against MAY_ROUTE_110_TREECKO, FURRET"
+front-03.png,11,dragon-average-0-r2x54,0681.png,Route103,2:33,"NOIBAT against DAISY, ROSELIA"
+front-03.png,12,dragon-average-0-r2x54,0683.png,Route103,2:34,"NOIBAT against MARCOS, VOLTORB"
+front-03.png,13,dragon-average-0-r2x54,0689.png,Route103,2:36,"GOOMY against MIGUEL_1, SKITTY"
+front-03.png,14,dragon-average-0-r2x54,0707.png,Route110,2:42,"NOIBAT against ALYSSA, MAGNEMITE"
+front-03.png,15,dragon-average-0-r2x54,0709.png,Route110,2:43,"NOIBAT against EDWARD, ABRA"
+front-03.png,16,dragon-average-0-r2x54,0711.png,Route110,2:43,"NOIBAT against DALE, WAILMER"
+front-03.png,17,dragon-average-0-r2x54,0713.png,Route110,2:44,"NOIBAT against EDWIN_1, LOMBRE"
+front-03.png,18,dragon-average-0-r2x54,0714.png,Route110,2:44,"NOIBAT against EDWIN_1, NUZLEAF"
+front-03.png,19,dragon-average-0-r2x54,0740.png,Route111,2:50,"DRATINI against TYRON, SANDSHREW"
+front-03.png,20,dragon-average-0-r2x54,0743.png,Route111,2:50,"DRATINI against HAYDEN, NUMEL"
+front-04.png,1,dragon-average-0-r2x54,0745.png,Route110,2:52,DRATINI against a wild APPLIN
+front-04.png,2,dragon-average-0-r2x54,0753.png,MauvilleCity,2:55,"DRATINI against WALLY_MAUVILLE, FLAPPLE"
+front-04.png,3,dragon-average-0-r2x54,0777.png,MauvilleCity_Gym,2:59,"DRATINI against BEN, LINOONE"
+front-04.png,4,dragon-average-0-r2x54,0778.png,MauvilleCity_Gym,2:59,"DRATINI against BEN, GULPIN"
+front-04.png,5,dragon-average-0-r2x54,0780.png,MauvilleCity_Gym,3:00,"APPLIN against ANGELO, ILLUMISE"
+front-04.png,6,dragon-average-0-r2x54,0781.png,MauvilleCity_Gym,3:02,"NOIBAT against ANGELO, VOLBEAT"
+front-04.png,7,dragon-average-0-r2x54,0793.png,MauvilleCity_Gym,3:06,"GOOMY against WATTSON_1, CHINCHOU"
+front-04.png,8,dragon-average-0-r2x54,0794.png,MauvilleCity_Gym,3:07,"DRATINI against WATTSON_1, MANECTRIC"
+front-04.png,9,dragon-average-0-r2x54,0814.png,Route117,3:18,"DRATINI against DYLAN_1, DODUO"
+front-04.png,10,dragon-average-0-r2x54,0823.png,Route117,3:21,"DRATINI against DEREK, DUSTOX"
+front-04.png,11,dragon-average-0-r2x54,0824.png,Route117,3:21,"NOIBAT against DEREK, BEAUTIFLY"
+front-04.png,12,dragon-average-0-r2x54,0826.png,Route117,3:23,"NOIBAT against LYDIA_1, GOLDEEN"
+front-04.png,13,dragon-average-0-r2x54,0832.png,Route117,3:24,"CYCLIZAR against BRANDI, RALTS"
+front-04.png,14,dragon-average-0-r2x54,0841.png,Route117,3:34,NOIBAT against a wild STUNKY
+front-04.png,15,dragon-average-0-r2x54,0843.png,Route117,3:38,CYCLIZAR against a wild TADBULB
+front-04.png,16,dragon-average-0-r2x54,0844.png,Route117,3:48,NOIBAT against a wild AUDINO
+front-04.png,17,dragon-average-0-r2x54,0847.png,MauvilleCity_Gym,3:53,"CYCLIZAR against WATTSON_1, EMOLGA"
+front-04.png,18,dragon-average-0-r2x54,0890.png,FieryPath,3:59,NOIBAT against a wild DRAMPA
+front-04.png,19,dragon-average-0-r2x54,0896.png,FieryPath,4:04,NOIBAT against a wild SKARMORY
+front-04.png,20,dragon-average-0-r2x54,0900.png,Route112,4:06,"DRAGONAIR against BRYANT, SLUGMA"
+front-05.png,1,dragon-average-0-r2x54,0912.png,Route113,4:09,"CYCLIZAR against LUNG, KOFFING"
+front-05.png,2,dragon-average-0-r2x54,0913.png,Route113,4:10,"CYCLIZAR against LUNG, NINJASK"
+front-05.png,3,dragon-average-0-r2x54,0915.png,Route113,4:10,"CYCLIZAR against LAWRENCE, BALTOY"
+front-05.png,4,dragon-average-0-r2x54,0917.png,Route113,4:11,"CYCLIZAR against JAYLEN, TRAPINCH"
+front-05.png,5,dragon-average-0-r2x54,0923.png,Route113,4:12,"CYCLIZAR against TORI_AND_TIA, SPINDA"
+front-05.png,6,dragon-average-0-r2x54,0929.png,Route113,4:15,"CYCLIZAR against COBY, SWELLOW"
+front-05.png,7,dragon-average-0-r2x54,0935.png,Route114,4:16,"SLIGGOO against NOLAN, BARBOACH"
+front-05.png,8,dragon-average-0-r2x54,0984.png,MeteorFalls_1F_1R,4:25,SLIGGOO against a wild INKAY
+front-05.png,9,dragon-average-0-r2x54,0985.png,MeteorFalls_1F_1R,4:25,SLIGGOO against a wild TURTONATOR
+front-05.png,10,dragon-average-0-r2x54,0990.png,Route113,4:29,SLIGGOO against a wild SEVIPER
+front-05.png,11,dragon-average-0-r2x54,1008.png,MtChimney,4:32,"DRAGONAIR against TABITHA_MT_CHIMNEY, MIGHTYENA"
+front-05.png,12,dragon-average-0-r2x54,1009.png,MtChimney,4:32,"DRAGONAIR against TABITHA_MT_CHIMNEY, GOLBAT"
+front-05.png,13,dragon-average-0-r2x54,1037.png,MtChimney,4:36,"CYCLIZAR against MAXIE_MT_CHIMNEY, CAMERUPT"
+front-05.png,14,dragon-average-0-r2x54,1056.png,JaggedPass,4:40,"DRAGONAIR against DIANA_1, SWABLU"
+front-05.png,15,dragon-average-0-r2x54,1071.png,LavaridgeTown_Gym_B1F,4:43,"DRAGONAIR against JACE, PONYTA"
+front-05.png,16,dragon-average-0-r2x54,1085.png,LavaridgeTown_Gym_1F,4:50,"SLIGGOO against FLANNERY_1, TORKOAL"
+front-05.png,17,dragon-average-0-r2x54,1093.png,Route112,4:52,DRAGONAIR against a wild BELLSPROUT
+front-05.png,18,dragon-average-0-r2x54,1094.png,Route112,4:54,DRAGONAIR against a wild CARBINK
+front-05.png,19,dragon-average-0-r2x54,1095.png,Route112,4:57,CYCLIZAR against a wild SOLROCK
+front-05.png,20,dragon-average-0-r2x54,1096.png,Route112,4:59,CYCLIZAR against a wild DUNSPARCE
+front-06.png,1,dragon-average-0-r2x54,1097.png,Route112,5:00,CYCLIZAR against a wild PANSEAR
+front-06.png,2,dragon-average-0-r2x54,1098.png,Route112,5:05,DRAGONAIR against a wild COTTONEE
+front-06.png,3,dragon-average-0-r2x54,1139.png,PetalburgCity_Gym,5:30,"SLIGGOO against ALEXIA, WIGGLYTUFF"
+front-06.png,4,dragon-average-0-r2x54,1144.png,PetalburgCity_Gym,5:31,"DRAGONAIR against JODY, ZANGOOSE"
+front-06.png,5,dragon-average-0-r2x54,1157.png,PetalburgCity_Gym,5:33,"DRAGONAIR against NORMAN_1, SLAKING"
+front-06.png,6,dragon-average-0-r2x54,1158.png,PetalburgCity_Gym,5:35,"CYCLIZAR against NORMAN_1, VIGOROTH"
+front-06.png,7,dragon-average-0-r2x54,1229.png,Route119,5:42,"DRAGONAIR against TAYLOR, CASCOON"
+front-06.png,8,dragon-average-0-r2x54,1232.png,Route119,5:45,"DRAGONAIR against DONALD, SILCOON"
+front-06.png,9,dragon-average-0-r2x54,1235.png,Route119,5:46,"DRAGONAIR against CATHERINE_1, GLOOM"
+front-06.png,10,dragon-average-0-r2x54,1241.png,Route119,5:47,"DRAGONAIR against JACKSON_1, BRELOOM"
+front-06.png,11,dragon-average-0-r2x54,1251.png,Route119,5:50,"SLIGGOO against HUGH, TROPIUS"
+front-06.png,12,dragon-average-0-r2x54,1253.png,Route119,5:51,SLIGGOO against a wild ABSOL
+front-06.png,13,dragon-average-0-r2x54,1274.png,Route119_WeatherInstitute_2F,5:59,"SLIGGOO against SHELLY_WEATHER_INSTITUTE, GRIMER"
+front-06.png,14,dragon-average-0-r2x54,1275.png,Route119_WeatherInstitute_2F,6:00,"SLIGGOO against SHELLY_WEATHER_INSTITUTE, SHARPEDO"
+front-06.png,15,dragon-average-0-r2x54,1296.png,Route119,6:02,"CYCLIZAR against MAY_ROUTE_119_TREECKO, SMOOCHUM"
+front-06.png,16,dragon-average-0-r2x54,1323.png,Route120,6:07,SLIGGOO against a wild SLIGGOO
+front-06.png,17,dragon-average-0-r2x54,1344.png,Route120,6:08,"SLIGGOO against COLIN, NATU"
+front-06.png,18,dragon-average-0-r2x54,1351.png,Route120,6:11,"SLIGGOO against ANGELICA, CASTFORM_RAINY"
+front-06.png,19,dragon-average-0-r2x54,1355.png,Route120,6:12,"SLIGGOO against JENNIFER, SABLEYE"
+front-06.png,20,dragon-average-0-r2x54,1362.png,Route120,6:15,"SLIGGOO against CHIP, SANDSLASH"
+front-07.png,1,dragon-average-0-r2x54,1366.png,Route120,6:17,"SLIGGOO against JEFFREY_1, SURSKIT"
+front-07.png,2,dragon-average-0-r2x54,1371.png,Route120,6:18,SLIGGOO against a wild SCYTHER
+front-07.png,3,dragon-average-0-r2x54,1382.png,FortreeCity_Gym,6:21,"NOIVERN against JARED, DODRIO"
+front-07.png,4,dragon-average-0-r2x54,1387.png,FortreeCity_Gym,6:25,"NOIVERN against FLINT, XATU"
+front-07.png,5,dragon-average-0-r2x54,1417.png,Route120,6:34,NOIVERN against a wild DREEPY
+front-07.png,6,dragon-average-0-r2x54,1418.png,Route120,6:35,NOIVERN against a wild DRACOZOLT
+front-07.png,7,dragon-average-0-r2x54,1419.png,Route120,6:38,APPLIN against a wild FRIGIBAX
+front-07.png,8,dragon-average-0-r2x54,1420.png,Route120,6:39,CYCLIZAR against a wild ELEKID
+front-07.png,9,dragon-average-0-r2x54,1448.png,Route120,6:45,APPLIN against a wild DRACOVISH
+front-07.png,10,dragon-average-0-r2x54,1454.png,Route119,6:51,DRACOVISH against a wild HUNTAIL
+front-07.png,11,dragon-average-0-r2x54,1456.png,Route119,6:54,DRACOVISH against a wild EXEGGUTOR_ALOLA
+front-07.png,12,dragon-average-0-r2x54,1460.png,Route119,6:56,"APPLIN against CHRIS, FEEBAS"
+front-07.png,13,dragon-average-0-r2x54,1466.png,Route119,6:59,HUNTAIL against a wild DURALUDON
+front-07.png,14,dragon-average-0-r2x54,1470.png,Route119,7:00,HUNTAIL against a wild GABITE
+front-07.png,15,dragon-average-0-r2x54,1472.png,Route119,7:02,HUNTAIL against a wild ELGYEM
+front-07.png,16,dragon-average-0-r2x54,1473.png,Route119,7:03,HUNTAIL against a wild TYRUNT
+front-07.png,17,dragon-average-0-r2x54,1474.png,Route119,7:04,HUNTAIL against a wild AXEW
+front-07.png,18,dragon-average-0-r2x54,1475.png,Route120,7:10,NOIVERN against a wild PONYTA_GALAR
+front-07.png,19,dragon-average-0-r2x54,1476.png,Route120,7:11,NOIVERN against a wild MAGBY
+front-07.png,20,dragon-average-0-r2x54,1479.png,FortreeCity_Gym,7:19,"NOIVERN against WINONA_1, PELIPPER"
+front-08.png,1,dragon-average-0-r2x54,1502.png,Route121,7:23,"DRAGONITE against TAMMY, DUSKULL"
+front-08.png,2,dragon-average-0-r2x54,1503.png,Route121,7:23,"DRAGONITE against TAMMY, SHUPPET"
+front-08.png,3,dragon-average-0-r2x54,1515.png,Route121,7:27,"DRAGONITE against MARCEL, SHIFTRY"
+front-08.png,4,dragon-average-0-r2x54,1517.png,Route121,7:28,"DRAGONITE against VANESSA, PIKACHU"
+front-08.png,5,dragon-average-0-r2x54,1520.png,Route121,7:28,"DRAGONITE against CRISTIN_1, LOUDRED"
+front-08.png,6,dragon-average-0-r2x54,1583.png,MagmaHideout_2F_1R,7:39,DRAGONITE against a wild SLIGGOO_HISUI
+front-08.png,7,dragon-average-0-r2x54,1585.png,MagmaHideout_2F_1R,7:40,DRAGONITE against a wild SIZZLIPEDE
+front-08.png,8,dragon-average-0-r2x54,1618.png,MagmaHideout_4F,7:50,"DRAGONITE against TABITHA_MAGMA_HIDEOUT, WEEZING"
+front-08.png,9,dragon-average-0-r2x54,1619.png,MagmaHideout_4F,7:51,"DRAGONITE against TABITHA_MAGMA_HIDEOUT, CACTURNE"
+front-08.png,10,dragon-average-0-r2x54,1639.png,MagmaHideout_4F,7:52,"DRAGONITE against MAXIE_MAGMA_HIDEOUT, CROBAT"
+front-08.png,11,dragon-average-0-r2x54,1717.png,AquaHideout_B2F,8:04,"DRAGONITE against MATT, MUK"
+front-08.png,12,dragon-average-0-r2x54,1729.png,Route124,8:06,"DRAGONITE against DECLAN, GYARADOS"
+front-08.png,13,dragon-average-0-r2x54,1751.png,MossdeepCity_Gym,8:09,"DRAGONITE against PRESTON, GALLADE"
+front-08.png,14,dragon-average-0-r2x54,1754.png,MossdeepCity_Gym,8:11,"DRAGONITE against CLIFFORD, BRONZONG"
+front-08.png,15,dragon-average-0-r2x54,1756.png,MossdeepCity_Gym,8:12,"DRAGONITE against MACEY, SIGILYPH"
+front-08.png,16,dragon-average-0-r2x54,1758.png,MossdeepCity_Gym,8:13,"DRAGONITE against NICHOLAS, SLOWKING"
+front-08.png,17,dragon-average-0-r2x54,1762.png,MossdeepCity_Gym,8:14,"DRAGONITE against VIRGIL, GARDEVOIR"
+front-08.png,18,dragon-average-0-r2x54,1766.png,MossdeepCity_Gym,8:19,"DRAGONITE against HANNAH, ESPEON"
+front-08.png,19,dragon-average-0-r2x54,1776.png,MossdeepCity_Gym,8:24,"DRAGONITE against TATE_AND_LIZA_1, CHIMECHO"
+front-08.png,20,dragon-average-0-r2x54,1813.png,MossdeepCity_SpaceCenter_2F,8:36,"DRAGONITE against MAXIE_MOSSDEEP, CAMERUPT_MEGA"
+front-09.png,1,dragon-average-0-r2x54,1845.png,Route127,8:41,"DRAGONITE against HENRY, TENTACRUEL"
+front-09.png,2,dragon-average-0-r2x54,1855.png,Route127,8:43,"DRAGONITE against DONNY, STARYU"
+front-09.png,3,dragon-average-0-r2x54,1859.png,Route128,8:44,"DRAGONITE against ALEXA, AZUMARILL"
+front-09.png,4,dragon-average-0-r2x54,1869.png,Route128,8:48,"DRAGONITE against CARLEE, SEAKING"
+front-09.png,5,dragon-average-0-r2x54,1876.png,Route127,8:51,"DRAGONITE against KOJI_1, MACHOKE"
+front-09.png,6,dragon-average-0-r2x54,1914.png,SeafloorCavern_Room3,9:01,"DRAGONITE against SHELLY_SEAFLOOR_CAVERN, WHISCASH"
+front-09.png,7,dragon-average-0-r2x54,1932.png,SeafloorCavern_Room9,9:06,"NOIVERN against ARCHIE, SHARPEDO_MEGA"
+front-09.png,8,dragon-average-0-r2x54,1994.png,Route126,9:09,"DRAGONITE against NIKKI, SPHEAL"
+front-09.png,9,dragon-average-0-r2x54,2001.png,Route126,9:12,"DRAGONITE against SIENNA, LUVDISC"
+front-09.png,10,dragon-average-0-r2x54,2057.png,Route115,9:18,"DRAGONITE against MARLENE, SPOINK"
+front-09.png,11,dragon-average-0-r2x54,2067.png,Route115,9:19,"DRAGONITE against TIMOTHY_1, HARIYAMA"
+front-09.png,12,dragon-average-0-r2x54,2077.png,MeteorFalls_1F_1R,9:25,DRAGONITE against a wild DRAGALGE
+front-09.png,13,dragon-average-0-r2x54,2094.png,MtPyre_1F,9:27,DRAGONITE against a wild DRAGAPULT
+front-09.png,14,dragon-average-0-r2x54,2097.png,MtPyre_Summit,9:33,DRAGONITE against a wild GARCHOMP
+front-09.png,15,dragon-average-0-r2x54,2113.png,Route128,9:36,DRAGONITE against a wild TATSUGIRI_CURLY
+front-09.png,16,dragon-average-0-r2x54,2116.png,Route128,9:38,GARCHOMP against a wild KINGDRA
+front-09.png,17,dragon-average-0-r2x54,2172.png,SkyPillar_5F,9:53,NOIVERN against a wild CLAYDOL
+front-09.png,18,dragon-average-0-r2x54,2214.png,SootopolisCity_Gym_1F,10:02,"GOODRA against JUAN_1, WALREIN"
+front-09.png,19,dragon-average-0-r2x54,2215.png,SootopolisCity_Gym_1F,10:04,"NOIVERN against JUAN_1, LAPRAS"
+front-09.png,20,dragon-average-0-r2x54,2216.png,SootopolisCity_Gym_1F,10:04,"NOIVERN against JUAN_1, GOREBYSS"
+front-10.png,1,dragon-average-0-r2x54,2287.png,CaveOfOrigin_1F,10:43,"GOODRA against GRUNT_SPOT_11, CRAWDAUNT"
+front-10.png,2,dragon-average-0-r2x54,2293.png,CaveOfOrigin_B1F,10:46,NOIVERN against a wild LATIOS
+front-10.png,3,dragon-average-0-r2x54,2319.png,TerraCave_Entrance,10:56,"NOIVERN against GRUNT_SPOT_1, RHYDON"
+front-10.png,4,dragon-average-0-r2x54,2320.png,TerraCave_Entrance,10:56,"NOIVERN against GRUNT_SPOT_1, HOUNDOOM"
+front-10.png,5,dragon-average-0-r2x54,2324.png,TerraCave_Entrance,10:58,"LATIOS against GRUNT_SPOT_2, MAGMORTAR"
+front-10.png,6,dragon-average-0-r2x54,2325.png,TerraCave_Entrance,10:59,"LATIOS against GRUNT_SPOT_2, MAGCARGO"
+front-10.png,7,dragon-average-0-r2x54,2369.png,TerraCave_End,11:23,NOIVERN against a wild ZYGARDE_50
+front-10.png,8,dragon-average-0-r2x54,2406.png,MarineCave_End,11:40,ZYGARDE_50 against a wild WALKING_WAKE
+front-10.png,9,dragon-average-0-r2x54,2411.png,RustboroCity_Gym,11:43,"ZYGARDE_50 against ROXANNE_5, CRADILY"
+front-10.png,10,dragon-average-0-r2x54,2412.png,RustboroCity_Gym,11:44,"GARCHOMP against ROXANNE_5, OMASTAR"
+front-10.png,11,dragon-average-0-r2x54,2413.png,RustboroCity_Gym,11:44,"GARCHOMP against ROXANNE_5, GOLEM"
+front-10.png,12,dragon-average-0-r2x54,2414.png,RustboroCity_Gym,11:44,"GARCHOMP against ROXANNE_5, KABUTOPS"
+front-10.png,13,dragon-average-0-r2x54,2415.png,RustboroCity_Gym,11:44,"GARCHOMP against ROXANNE_5, AERODACTYL"
+front-10.png,14,dragon-average-0-r2x54,2416.png,RustboroCity_Gym,11:45,"GARCHOMP against ROXANNE_5, PROBOPASS"
+front-10.png,15,dragon-average-0-r2x54,2439.png,DewfordTown_Gym,11:48,"ZYGARDE_50 against BRAWLY_5, MEDICHAM"
+front-10.png,16,dragon-average-0-r2x54,2440.png,DewfordTown_Gym,11:49,"ZYGARDE_50 against BRAWLY_5, MIENSHAO"
+front-10.png,17,dragon-average-0-r2x54,2441.png,DewfordTown_Gym,11:49,"NOIVERN against BRAWLY_5, MACHAMP"
+front-10.png,18,dragon-average-0-r2x54,2442.png,DewfordTown_Gym,11:50,"DRAGONITE against BRAWLY_5, HITMONLEE"
+front-10.png,19,dragon-average-0-r2x54,2443.png,DewfordTown_Gym,11:50,"DRAGONITE against BRAWLY_5, HITMONTOP"
+front-10.png,20,dragon-average-0-r2x54,2462.png,MauvilleCity_Gym,11:52,"ZYGARDE_50 against WATTSON_5, LANTURN"
+front-11.png,1,dragon-average-0-r2x54,2463.png,MauvilleCity_Gym,11:52,"ZYGARDE_50 against WATTSON_5, RAICHU"
+front-11.png,2,dragon-average-0-r2x54,2464.png,MauvilleCity_Gym,11:53,"HUNTAIL against WATTSON_5, AMPHAROS"
+front-11.png,3,dragon-average-0-r2x54,2465.png,MauvilleCity_Gym,11:54,"GARCHOMP against WATTSON_5, ELECTIVIRE"
+front-11.png,4,dragon-average-0-r2x54,2481.png,LavaridgeTown_Gym_1F,12:11,"ZYGARDE_50 against FLANNERY_5, NINETALES"
+front-11.png,5,dragon-average-0-r2x54,2482.png,LavaridgeTown_Gym_1F,12:12,"GARCHOMP against FLANNERY_5, ARCANINE"
+front-11.png,6,dragon-average-0-r2x54,2493.png,VictoryRoad_1F,12:14,"ZYGARDE_50 against ALBERT, MAGNETON"
+front-11.png,7,dragon-average-0-r2x54,2504.png,VictoryRoad_1F,12:15,"DRAGONITE against WALLY_VR_1, ALTARIA"
+front-11.png,8,dragon-average-0-r2x54,2505.png,VictoryRoad_1F,12:16,"DRAGONITE against WALLY_VR_1, ALTARIA_MEGA"
+front-11.png,9,dragon-average-0-r2x54,2506.png,VictoryRoad_1F,12:16,"DRAGONITE against WALLY_VR_1, GOODRA"
+front-11.png,10,dragon-average-0-r2x54,2507.png,VictoryRoad_1F,12:17,"GOODRA against WALLY_VR_1, NOIVERN"
+front-11.png,11,dragon-average-0-r2x54,2511.png,VictoryRoad_1F,12:20,ZYGARDE_50 against a wild HYDREIGON
+front-11.png,12,dragon-average-0-r2x54,2512.png,VictoryRoad_1F,12:28,ZYGARDE_50 against a wild CHARIZARD
+front-11.png,13,dragon-average-0-r2x54,2518.png,VictoryRoad_B1F,12:31,"ZYGARDE_50 against SAMUEL, MAWILE"
+front-11.png,14,dragon-average-0-r2x54,2519.png,VictoryRoad_B1F,12:32,"ZYGARDE_50 against SAMUEL, KADABRA"
+front-11.png,15,dragon-average-0-r2x54,2522.png,VictoryRoad_B1F,12:33,NOIVERN against a wild SCEPTILE
+front-11.png,16,dragon-average-0-r2x54,2524.png,VictoryRoad_B1F,12:34,NOIVERN against a wild GOLEM_ALOLA
+front-11.png,17,dragon-average-0-r2x54,2526.png,VictoryRoad_B1F,12:36,HUNTAIL against a wild GRAVELER
+front-11.png,18,dragon-average-0-r2x54,2531.png,VictoryRoad_B2F,12:40,"GOODRA against OWEN, WAILORD"
+front-11.png,19,dragon-average-0-r2x54,2538.png,VictoryRoad_B2F,12:44,"GOODRA against VITO, ELECTRODE"
+front-11.png,20,dragon-average-0-r2x54,2541.png,VictoryRoad_B1F,12:46,"ZYGARDE_50 against MITCHELL, LUNATONE"
+front-12.png,1,dragon-average-0-r2x54,2559.png,EverGrandeCity,12:51,"GARCHOMP against MAY_EVER_GRANDE, AVALUGG"
+front-12.png,2,dragon-average-0-r2x54,2560.png,EverGrandeCity,12:54,"HUNTAIL against MAY_EVER_GRANDE, DARMANITAN_GALAR_STANDARD"
+front-12.png,3,dragon-average-0-r2x54,2561.png,EverGrandeCity,12:55,"DRAGONITE against MAY_EVER_GRANDE, JYNX"
+front-12.png,4,dragon-average-0-r2x54,2575.png,EverGrandeCity,13:03,"GOODRA against MAY_EVER_GRANDE, FROSLASS_MEGA"
+front-12.png,5,dragon-average-0-r2x54,2598.png,EverGrandeCity_SidneysRoom,13:05,"GARCHOMP against SIDNEY, HONCHKROW"
+front-12.png,6,dragon-average-0-r2x54,2599.png,EverGrandeCity_SidneysRoom,13:05,"GARCHOMP against SIDNEY, DRAPION"
+front-12.png,7,dragon-average-0-r2x54,2600.png,EverGrandeCity_SidneysRoom,13:07,"DRAGONITE against SIDNEY, ABSOL_MEGA"
+front-12.png,8,dragon-average-0-r2x54,2615.png,EverGrandeCity_PhoebesRoom,13:08,"GARCHOMP against PHOEBE, DUSCLOPS"
+front-12.png,9,dragon-average-0-r2x54,2616.png,EverGrandeCity_PhoebesRoom,13:08,"GARCHOMP against PHOEBE, MISMAGIUS"
+front-12.png,10,dragon-average-0-r2x54,2639.png,EverGrandeCity_PhoebesRoom,13:19,"NOIVERN against PHOEBE, DUSKNOIR"
+front-12.png,11,dragon-average-0-r2x54,2640.png,EverGrandeCity_PhoebesRoom,13:20,"HUNTAIL against PHOEBE, DRIFBLIM"
+front-12.png,12,dragon-average-0-r2x54,2641.png,EverGrandeCity_PhoebesRoom,13:21,"HUNTAIL against PHOEBE, BANETTE"
+front-12.png,13,dragon-average-0-r2x54,2642.png,EverGrandeCity_PhoebesRoom,13:21,"ZYGARDE_50 against PHOEBE, BANETTE_MEGA"
+front-12.png,14,dragon-average-0-r2x54,2656.png,EverGrandeCity_GlaciasRoom,13:22,"GARCHOMP against GLACIA, BEARTIC"
+front-12.png,15,dragon-average-0-r2x54,2657.png,EverGrandeCity_GlaciasRoom,13:23,"GARCHOMP against GLACIA, DELIBIRD"
+front-12.png,16,dragon-average-0-r2x54,2658.png,EverGrandeCity_GlaciasRoom,13:23,"GOODRA against GLACIA, CLOYSTER"
+front-12.png,17,dragon-average-0-r2x54,2659.png,EverGrandeCity_GlaciasRoom,13:38,"GOODRA against GLACIA, GLALIE"
+front-12.png,18,dragon-average-0-r2x54,2660.png,EverGrandeCity_GlaciasRoom,13:38,"GOODRA against GLACIA, GLALIE_MEGA"
+front-12.png,19,dragon-average-0-r2x54,2674.png,EverGrandeCity_DrakesRoom,13:39,"NOIVERN against DRAKE, SHELGON"
+front-12.png,20,dragon-average-0-r2x54,2675.png,EverGrandeCity_DrakesRoom,13:40,"NOIVERN against DRAKE, DRAGONITE"
+front-13.png,1,dragon-average-0-r2x54,2676.png,EverGrandeCity_DrakesRoom,13:41,"HUNTAIL against DRAKE, FLYGON"
+front-13.png,2,dragon-average-0-r2x54,2677.png,EverGrandeCity_DrakesRoom,13:41,"HUNTAIL against DRAKE, SALAMENCE"
+front-13.png,3,dragon-average-0-r2x54,2678.png,EverGrandeCity_DrakesRoom,13:41,"HUNTAIL against DRAKE, SALAMENCE_MEGA"
+front-13.png,4,dragon-average-0-r2x54,2700.png,EverGrandeCity_ChampionsRoom,13:42,"NOIVERN against WALLACE, SWAMPERT"
+front-13.png,5,dragon-average-0-r2x54,2701.png,EverGrandeCity_ChampionsRoom,13:43,"NOIVERN against WALLACE, MILOTIC"
+front-13.png,6,dragon-average-0-r2x54,2702.png,EverGrandeCity_ChampionsRoom,13:43,"NOIVERN against WALLACE, LUDICOLO"
+front-13.png,7,dragon-average-0-r2x54,2703.png,EverGrandeCity_ChampionsRoom,13:45,"GOODRA against WALLACE, GYARADOS_MEGA"
+front-13.png,8,dragon-average-1-r2x54,0108.png,Route103,0:17,BAGON against a wild DIGLETT
+front-13.png,9,dragon-average-1-r2x54,0638.png,Route110,1:37,BAGON against a wild SKIDDO
+front-13.png,10,dragon-average-1-r2x54,0884.png,MeteorFalls_1F_1R,3:04,CYCLIZAR against a wild SILICOBRA
+front-13.png,11,dragon-average-1-r2x54,1153.png,Route108,4:10,"SLIGGOO against TARA, HORSEA"
+front-13.png,12,dragon-average-1-r2x54,1636.png,MossdeepCity_Gym,6:46,"SLIGGOO against TATE_AND_LIZA_1, GRUMPIG"
+front-13.png,13,dragon-average-1-r2x54,1870.png,Underwater_Route126,7:53,DRUDDIGON against a wild CLAMPERL
+front-13.png,14,dragon-average-1-r2x54,2117.png,Route111,8:25,DRUDDIGON against a wild HEATMOR
+front-13.png,15,dragon-average-1-r2x54,2312.png,PetalburgCity_Gym,10:42,"DRAGAPULT against NORMAN_5, TAUROS"
+front-13.png,16,dragon-average-1-r2x54,2313.png,PetalburgCity_Gym,10:43,"DRUDDIGON against NORMAN_5, KANGASKHAN"
+front-13.png,17,dragon-average-1-r2x54,2348.png,VictoryRoad_B1F,11:04,GARCHOMP against a wild BAXCALIBUR
+front-13.png,18,dragon-average-1-r2x54,2390.png,VictoryRoad_1F,11:24,DRAGAPULT against a wild GIMMIGHOUL_CHEST
+front-13.png,19,dragon-average-1-r2x54,2445.png,VictoryRoad_B2F,12:07,DRUDDIGON against a wild SERPERIOR
+front-13.png,20,dragon-average-2-r2x54,0643.png,Route110,2:06,AXEW against a wild FOMANTIS
+front-14.png,1,dragon-average-2-r2x54,1045.png,PetalburgCity_Gym,4:01,"TURTONATOR against MARY, DELCATTY"
+front-14.png,2,dragon-average-2-r2x54,1055.png,PetalburgCity_Gym,4:03,"TURTONATOR against GEORGE, MILTANK"
+front-14.png,3,dragon-average-2-r2x54,1379.png,Route121,5:34,APPLIN against a wild HAKAMO_O
+front-14.png,4,dragon-average-2-r2x54,1475.png,MagmaHideout_1F,6:15,APPLIN against a wild DRAGONAIR
+front-14.png,5,dragon-average-2-r2x54,1707.png,Route128,7:20,HAXORUS against a wild CORSOLA
+front-14.png,6,dragon-average-2-r2x54,1749.png,SeafloorCavern_Room1,7:39,HAXORUS against a wild TYRANTRUM
+front-14.png,7,dragon-average-2-r2x54,1777.png,SeafloorCavern_Room1,7:57,HAXORUS against a wild STUNFISK
+front-14.png,8,dragon-average-2-r2x54,1778.png,SeafloorCavern_Room1,7:58,HAXORUS against a wild CORSOLA_GALAR
+front-14.png,9,dragon-average-2-r2x54,1779.png,SeafloorCavern_Room1,7:59,HAXORUS against a wild PUMPKABOO_AVERAGE
+front-14.png,10,dragon-average-2-r2x54,1780.png,SeafloorCavern_Room1,7:59,HAXORUS against a wild ESPURR
+front-14.png,11,dragon-average-2-r2x54,2115.png,SeafloorCavern_Room3,9:08,GARCHOMP against a wild GLIMMET
+back-01.png,1,dragon-average-0-r2x54,0277.png,Route116,0:47,NOIBAT against a wild VULPIX
+back-01.png,2,dragon-average-0-r2x54,0412.png,RustboroCity,1:07,"GOOMY against MAY_RUSTBORO_TREECKO, FROSLASS"
+back-01.png,3,dragon-average-0-r2x54,0754.png,MauvilleCity,2:56,"APPLIN against WALLY_MAUVILLE, GOOMY"
+back-01.png,4,dragon-average-0-r2x54,0846.png,MauvilleCity_Gym,3:51,"DRAGONAIR against WATTSON_1, CHINCHOU"
+back-01.png,5,dragon-average-0-r2x54,1452.png,Route119,6:48,"DRACOVISH against BRENT, SURSKIT"
+back-01.png,6,dragon-average-0-r2x54,1465.png,Route118,6:58,HUNTAIL against a wild CYCLIZAR
+back-01.png,7,dragon-average-0-r2x54,1478.png,FortreeCity_Gym,7:18,"DRAGONITE against WINONA_1, DODRIO"
+back-01.png,8,dragon-average-0-r2x54,1867.png,Route128,8:47,"GOODRA against HARRISON, TENTACRUEL"
+back-01.png,9,dragon-average-0-r2x54,2114.png,Route128,9:37,GARCHOMP against a wild TATSUGIRI_CURLY
+back-01.png,10,dragon-average-0-r2x54,2323.png,TerraCave_Entrance,10:58,"LATIOS against GRUNT_SPOT_2, WEEZING"
+back-01.png,11,dragon-average-0-r2x54,2398.png,MarineCave_End,11:34,"ZYGARDE_50 against ARCHIE_MARINE_CAVE, MIGHTYENA"
+back-01.png,12,dragon-average-1-r2x54,0001.png,Route101,0:00,BAGON against a wild ZIGZAGOON
+back-01.png,13,dragon-average-1-r2x54,0417.png,Route103,1:02,DRUDDIGON against a wild GOOMY
+back-01.png,14,dragon-average-1-r2x54,0904.png,MtChimney,3:10,"TURTONATOR against TABITHA_MT_CHIMNEY, MIGHTYENA"
+back-01.png,15,dragon-average-1-r2x54,0952.png,JaggedPass,3:20,"SHELGON against AUTUMN, SHROOMISH"
+back-01.png,16,dragon-average-1-r2x54,1908.png,SeafloorCavern_Room9,8:02,"SALAMENCE against ARCHIE, SHARPEDO_MEGA"
+back-01.png,17,dragon-average-1-r2x54,2079.png,SootopolisCity_Gym_1F,8:13,"DRAGAPULT against JUAN_1, KINGDRA"
+back-01.png,18,dragon-average-2-r2x54,0001.png,Route101,0:00,AXEW against a wild ZIGZAGOON
+back-01.png,19,dragon-average-2-r2x54,1320.png,FortreeCity_Gym,5:17,"FRAXURE against WINONA_1, SKARMORY"
+back-01.png,20,dragon-average-2-r2x54,1612.png,MossdeepCity_Gym,6:58,"HAXORUS against TATE_AND_LIZA_1, CHIMECHO"
+back-02.png,1,dragon-average-2-r2x54,2108.png,Route128,8:57,FLYGON against a wild KINGDRA
+evolve-01.png,1,dragon-average-0-r2x54,0845.png,Route117,3:49,Congratulations! Your Dratini evolved into Dragonair!
+evolve-01.png,2,dragon-average-0-r2x54,0894.png,FieryPath,4:02,Congratulations! Your Goomy evolved into Sliggoo!
+evolve-01.png,3,dragon-average-0-r2x54,1345.png,Route120,6:09,Congratulations! Your Noibat evolved into Noivern!
+evolve-01.png,4,dragon-average-0-r2x54,1477.png,Route120,7:13,Congratulations! Your Dragonair evolved into Dragonite!
+evolve-01.png,5,dragon-average-0-r2x54,1592.png,MagmaHideout_2F_2R,7:41,Congratulations! Your Sliggoo evolved into Goodra!
+evolve-01.png,6,dragon-average-1-r2x54,0893.png,MtChimney,3:08,Congratulations! Your Bagon evolved into Shelgon!
+evolve-01.png,7,dragon-average-1-r2x54,1666.png,Route128,6:56,Congratulations! Your Shelgon evolved into Salamence!
+evolve-01.png,8,dragon-average-2-r2x54,1302.png,FortreeCity_Gym,5:06,Congratulations! Your Axew evolved into Fraxure!
+evolve-01.png,9,dragon-average-2-r2x54,1611.png,Route124,6:55,Congratulations! Your Fraxure evolved into Haxorus!
+dex-01.png,1,dragon-average-0-r2x54,0266.png,Route116,0:37,"The Pokédex page of a new catch, NOIBAT"
+dex-01.png,2,dragon-average-0-r2x54,0321.png,RusturfTunnel,1:02,"The Pokédex page of a new catch, GOOMY"
+dex-01.png,3,dragon-average-0-r2x54,0746.png,Route110,2:53,"The Pokédex page of a new catch, APPLIN"
+dex-01.png,4,dragon-average-0-r2x54,0817.png,Route117,3:20,"The Pokédex page of a new catch, CYCLIZAR"
+dex-01.png,5,dragon-average-0-r2x54,1449.png,Route120,6:45,"The Pokédex page of a new catch, DRACOVISH"
+dex-01.png,6,dragon-average-0-r2x54,1455.png,Route119,6:51,"The Pokédex page of a new catch, HUNTAIL"
+dex-01.png,7,dragon-average-0-r2x54,1471.png,Route119,7:01,"The Pokédex page of a new catch, GABITE"
+dex-01.png,8,dragon-average-0-r2x54,2075.png,MeteorFalls_1F_1R,9:24,"The Pokédex page of a new catch, TURTONATOR"
+dex-01.png,9,dragon-average-0-r2x54,2294.png,CaveOfOrigin_B1F,10:46,"The Pokédex page of a new catch, LATIOS"
+dex-01.png,10,dragon-average-0-r2x54,2367.png,Route133,11:20,"The Pokédex page of a new catch, KINGDRA"
+dex-01.png,11,dragon-average-0-r2x54,2370.png,TerraCave_End,11:23,"The Pokédex page of a new catch, ZYGARDE_50"
+dex-01.png,12,dragon-average-0-r2x54,2469.png,Route110,11:59,"The Pokédex page of a new catch, DRUDDIGON"
+dex-01.png,13,dragon-average-0-r2x54,2513.png,VictoryRoad_1F,12:30,"The Pokédex page of a new catch, DRACOZOLT"
+dex-01.png,14,dragon-average-0-r2x54,2523.png,VictoryRoad_B1F,12:34,"The Pokédex page of a new catch, SCEPTILE"
+dex-01.png,15,dragon-average-1-r2x54,0089.png,Route103,0:11,"The Pokédex page of a new catch, EKANS"
+dex-01.png,16,dragon-average-1-r2x54,0400.png,Route104,0:55,"The Pokédex page of a new catch, MARILL"
+dex-01.png,17,dragon-average-1-r2x54,0402.png,Route104,0:59,"The Pokédex page of a new catch, DIGLETT"
+dex-01.png,18,dragon-average-1-r2x54,1801.png,MtPyre_Summit,7:33,"The Pokédex page of a new catch, GARCHOMP"
+dex-01.png,19,dragon-average-1-r2x54,2397.png,VictoryRoad_B1F,11:31,"The Pokédex page of a new catch, DRAGONITE"
+dex-01.png,20,dragon-average-1-r2x54,2446.png,VictoryRoad_B2F,12:08,"The Pokédex page of a new catch, SERPERIOR"
+dex-02.png,1,dragon-average-2-r2x54,1713.png,Route128,7:22,"The Pokédex page of a new catch, CORSOLA"
+dex-02.png,2,dragon-average-2-r2x54,1748.png,SeafloorCavern_Room1,7:38,"The Pokédex page of a new catch, FLYGON"
+dex-02.png,3,dragon-average-2-r2x54,1969.png,MtPyre_1F,8:25,"The Pokédex page of a new catch, DRAGAPULT"
+dex-02.png,4,dragon-average-2-r2x54,1987.png,Route127,8:28,"The Pokédex page of a new catch, TATSUGIRI_CURLY"
+dex-02.png,5,dragon-average-2-r2x54,2279.png,MarineCave_End,10:33,"The Pokédex page of a new catch, WALKING_WAKE"
+boss-01.png,1,dragon-average-0-r2x54,0460.png,DewfordTown_Gym,1:21,"NOIBAT against BRAWLY_1, MEDITITE"
+boss-01.png,2,dragon-average-0-r2x54,0643.png,Route110,2:07,"GOOMY against MAY_ROUTE_110_TREECKO, MINUN"
+boss-01.png,3,dragon-average-0-r2x54,0736.png,MauvilleCity,2:46,"NOIBAT against WALLY_MAUVILLE, CYCLIZAR"
+boss-01.png,4,dragon-average-0-r2x54,1036.png,MtChimney,4:34,"DRAGONAIR against MAXIE_MT_CHIMNEY, MIGHTYENA"
+boss-01.png,5,dragon-average-0-r2x54,1084.png,LavaridgeTown_Gym_1F,4:46,"DRAGONAIR against FLANNERY_1, VULPIX"
+boss-01.png,6,dragon-average-0-r2x54,1156.png,PetalburgCity_Gym,5:32,"DRAGONAIR against NORMAN_1, SPINDA"
+boss-01.png,7,dragon-average-0-r2x54,1397.png,FortreeCity_Gym,6:29,"NOIVERN against WINONA_1, DODRIO"
+boss-01.png,8,dragon-average-0-r2x54,1638.png,MagmaHideout_4F,7:52,"DRAGONITE against MAXIE_MAGMA_HIDEOUT, MIGHTYENA"
+boss-01.png,9,dragon-average-0-r2x54,1812.png,MossdeepCity_SpaceCenter_2F,8:33,"DRAGONITE against MAXIE_MOSSDEEP, MIGHTYENA"
+boss-01.png,10,dragon-average-0-r2x54,1931.png,SeafloorCavern_Room9,9:03,"DRAGONITE against ARCHIE, MIGHTYENA"
+boss-01.png,11,dragon-average-0-r2x54,2213.png,SootopolisCity_Gym_1F,9:59,"DRAGONITE against JUAN_1, AZUMARILL"
+boss-01.png,12,dragon-average-0-r2x54,2337.png,TerraCave_End,11:00,"GOODRA against MAXIE_TERRA_CAVE, MIGHTYENA"
+boss-01.png,13,dragon-average-0-r2x54,2480.png,LavaridgeTown_Gym_1F,12:10,"ZYGARDE_50 against FLANNERY_5, MAGMORTAR"
+boss-01.png,14,dragon-average-0-r2x54,2503.png,VictoryRoad_1F,12:15,"ZYGARDE_50 against WALLY_VR_1, GARCHOMP"
+boss-01.png,15,dragon-average-1-r2x54,0034.png,Route103,0:05,"BAGON against MAY_ROUTE_103_TORCHIC, SNORUNT"
+boss-01.png,16,dragon-average-1-r2x54,0392.png,RustboroCity,0:53,"NOIBAT against MAY_RUSTBORO_TORCHIC, SENTRET"
+boss-01.png,17,dragon-average-1-r2x54,0637.png,Route110,1:35,"BAGON against MAY_ROUTE_110_TORCHIC, MINUN"
+boss-01.png,18,dragon-average-1-r2x54,1217.png,Route119,4:29,"CYCLIZAR against MAY_ROUTE_119_TORCHIC, SMOOCHUM"
+boss-01.png,19,dragon-average-1-r2x54,2295.png,MossdeepCity_Gym,10:31,"DRAGAPULT against TATE_AND_LIZA_5, CHIMECHO"
+boss-01.png,20,dragon-average-1-r2x54,2302.png,FortreeCity_Gym,10:36,"DRAGAPULT against WINONA_5, DODRIO"
+boss-02.png,1,dragon-average-2-r2x54,0035.png,Route103,0:05,"AXEW against MAY_ROUTE_103_MUDKIP, SNORUNT"
+boss-02.png,2,dragon-average-2-r2x54,0367.png,RustboroCity,0:41,"AXEW against MAY_RUSTBORO_MUDKIP, SENTRET"
+boss-02.png,3,dragon-average-2-r2x54,0626.png,Route110,1:45,"APPLIN against MAY_ROUTE_110_MUDKIP, MINUN"
+boss-02.png,4,dragon-average-2-r2x54,1214.png,Route119,4:37,"NOIBAT against MAY_ROUTE_119_MUDKIP, SMOOCHUM"
+boss-02.png,5,dragon-average-2-r2x54,2143.png,SootopolisCity_Gym_1F,9:18,"GARCHOMP against JUAN_5, AZUMARILL"
+levelup-01.png,1,dragon-average-0-r2x54,0036.png,Route103,0:07,The level-up box
