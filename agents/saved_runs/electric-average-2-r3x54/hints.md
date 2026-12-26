@@ -3,3 +3,6 @@
 - [8:34, 7 badges, Underwater_Route128] Underwater Route 128 (dived from Route 128): where is the entrance to the Seafloor Cavern? I found only the submarine hull room (door at 38,26) and dead-end underwater pockets.
 - [12:33, 7 badges, NewMauville_Entrance] NewMauville_Entrance door (north, above the room) says 'The door is locked' and the Eelektross trial in NewMauville_Inside is the next step; the wild Pokemon in the entrance room keep interrupting every walk.
 - [13:31, 7 badges, NewMauville_Entrance] The door to NewMauville_Inside (the Eelektross trial door at the New Mauville entrance) says 'The door is locked' and won't open; I have 7 badges and the quest says to go to NewMauville_Inside for the Eelektross trial.
+- [14:21, 8 badges, CaveOfOrigin_1F] Cave of Origin in Sootopolis (Legend rests there per quest log): I cannot find stairs or a path deeper than B1F; where is the legendary inside the cave?
+- [14:24, 8 badges, CaveOfOrigin_Entrance] Cave of Origin: the quest log says one legendary rests in the Cave of Origin in Sootopolis City, but I only find B1F and 1F with no legendary Pokemon visible; where is it?
+- [14:46, 8 badges, Route105] Route 105: go says no way to Underwater_Route105 (dive exit) from here; where is the dive spot for the island cave with the Regice legendary?
