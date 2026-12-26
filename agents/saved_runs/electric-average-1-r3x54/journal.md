@@ -54,3 +54,6 @@
 - [7:42, 7 badges, SeafloorCavern_Room1] (auto) Caught: DEDENNE:49. Party: MORPEKO_FULL_BELLY:49 GALVANTULA:52 LUXRAY:53 EMOLGA:49 ZEBSTRIKA:50 MANECTRIC:49.
 - [7:47, 7 badges, Route128] Seafloor Cavern: beat ARCHIE (story), Team Aqua scene done. Caught Raichu Alola, Pikachu, Dedenne (all to PC, party full). Next: Sootopolis (rain/Kyogre story). Party L49-53.
 - [8:01, 7 badges, CaveOfOrigin_B1F] Cave of Origin: Wallace (story) said Sky Pillar (answered 3 after 1 wrong). Three trials needed for Sky Pillar; trial 1 = ROTOM on Route 110. Party L50-54. Party full, catches go to PC (Raichu, Pikachu, Dedenne in PC box1).
+- [8:15, 7 badges, Route110] [8:10] Sky Pillar trial 1 (Rotom, Route110) passed: got Zap Plate, Master Ball; Rotom joined and went to PC (party full). Trial 2 = Eelektross at New Mauville (Route110 area). Use Dark (Bite) vs Ghost; Electric is resisted by Electric types.
+- [8:31, 7 badges, NewMauville_Entrance] (auto) Caught: ORICORIO_POM_POM:49. Party: ZEBSTRIKA:53 GALVANTULA:55 LUXRAY:55 EMOLGA:50 MANECTRIC:51 MORPEKO_FULL_BELLY:51.
+- [8:32, 7 badges, NewMauville_Entrance] (auto) Caught: MAGNEMITE:29. Party: ZEBSTRIKA:53 GALVANTULA:55 LUXRAY:55 EMOLGA:50 MANECTRIC:51 MORPEKO_FULL_BELLY:51.

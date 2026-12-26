@@ -59,3 +59,15 @@
 - [6:12, 6 badges, FortreeCity_Gym] [6:10, 6 badges, FortreeCity_Gym] Won Winona's Feather Badge (Badge 6) with Galvantula/Emolga/Ampharos/Manectric after Tynamo fainted. Got TM92 Brave Bird. Gligar (Ground/Flying) is immune to Discharge: use Ice (Minun) or Rock. Winona heals a lot. Next: Mt. Pyre / Mossdeep. Party low: heal before moving on.
 - [6:26, 6 badges, MtPyre_Exterior] (auto) Caught: LUXRAY:42. Party: AMPHAROS:47 EELEKTRIK:39 GALVANTULA:43 MINUN:42 EMOLGA:45 MANECTRIC:42.
 - [6:38, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:56, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: MANECTRIC:46 GALVANTULA:48 MINUN:47 EMOLGA:49 LUXRAY:47 AMPHAROS:51. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [8:01, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_1: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50. Party: MANECTRIC:46 GALVANTULA:48 MINUN:47 EMOLGA:50 LUXRAY:48 AMPHAROS:51.
+- [8:02, 6 badges, MossdeepCity_PokemonCenter_1F] Lost to TATE_AND_LIZA (Mossdeep gym, double). Their team Claydol46 Xatu46 Lunatone50 Solrock50 (Psychic-heavy). Electric weak vs Psychic coverage; Claydol is Ground = Electric immune. Plan: Galvantula Bug Bite (2x vs Psychic/Claydol), Minun Ice Beam (2x vs Ground). Healed at MossdeepCity PC.
+- [8:04, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: MANECTRIC:46 GALVANTULA:48 MINUN:47 EMOLGA:50 LUXRAY:48 AMPHAROS:51. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [8:05, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: MANECTRIC:47 GALVANTULA:49 MINUN:47 EMOLGA:50 LUXRAY:48 AMPHAROS:52. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [8:07, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [8:07, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: MANECTRIC:47 GALVANTULA:49 MINUN:48 EMOLGA:51 LUXRAY:48 AMPHAROS:52.
+- [8:08, 7 badges, MossdeepCity_Gym] [8:10, 7 badges, MossdeepCity_Gym] Won Mind Badge (7) vs Tate&Liza on try 2 with Ampharos/Minun/Luxray/Emolga; lost Galvantula. Got TM45 Calm Mind. Next: Rotom guardian at Route 110 (Lt. Surge call), then Sootopolis / Victory Road.
+- [8:17, 7 badges, MossdeepCity_StevensHouse] [8:17, 7 badges, MossdeepCity_StevensHouse] Helped Steven vs Team Magma at Space Center (Maxie/Tabitha beaten), got HM08 Dive from Steven. Team: Manectric47 Galvantula50 Minun50 Emolga51 Luxray49 Ampharos53. Next: Sootopolis / Victory Road (Next line in state).
+- [8:36, 7 badges, SeafloorCavern_Room1] (auto) Caught: TOGEDEMARU:49. Party: AMPHAROS:54 GALVANTULA:51 MINUN:51 EMOLGA:52 LUXRAY:50 MANECTRIC:48.
+- [8:37, 7 badges, SeafloorCavern_Room1] (auto) Caught: STUNFISK:49. Party: AMPHAROS:55 GALVANTULA:51 MINUN:51 EMOLGA:52 LUXRAY:50 MANECTRIC:48.
+- [8:39, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
