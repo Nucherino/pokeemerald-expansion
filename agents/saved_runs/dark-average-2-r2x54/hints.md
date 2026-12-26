@@ -1,0 +1,1 @@
+- [8:51, 7 badges, Route127] Seafloor Cavern: I explored the rooms to Room9 (a dead end, no Archie), and the quest log still says to dive to the Seafloor Cavern. Where is Archie / what is the next story step after the Seafloor Cavern?

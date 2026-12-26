@@ -1,2 +1,4 @@
 - [0:45, 1 badges, Route116] Team Aqua stole Devon's goods; where is the thief on Route 116 / which way east is blocked in this hack
 - [7:53, 7 badges, Underwater_SeafloorCavern] At Underwater_SeafloorCavern there is only the stolen submarine hull, no Archie, and the quest log still says dive to the seafloor cavern. Where does the story go next?
+- [9:05, 8 badges, CaveOfOrigin_B1F] Quest log says one legendary rests in the Cave of Origin in Sootopolis City, but Cave of Origin B1F is a dead end with no way further down that I can see. Where is the legend or the way deeper?
+- [10:16, 8 badges, Route111] The Desert Ruins door on Route 111 (29,87) will not let me walk in; the way to Regirock is blocked and go says I loop.

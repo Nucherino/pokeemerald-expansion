@@ -14,7 +14,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 2 | 1.7 | 0.7 | 13.7 |
 | WINONA | 3 | 0 | 2.3 | 0.0 | 12.7 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | -0.7 | 6.0 |
-| JUAN | 1 | 1 | 1.0 | 1.0 | 10.0 |
+| JUAN | 3 | 2 | 2.3 | 2.7 | 11.3 |
+| WATTSON rematch | 1 | 0 | 2.0 | 5.0 | 3.0 |
+| FLANNERY rematch | 1 | 1 | 1.0 | 4.0 | 0.0 |
+| NORMAN rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
+| ROXANNE rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
 
 ## dark-average-0-r2x54
 
@@ -54,6 +58,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-2 above; before: 6 wild, 36 trainers, 104 min)
   - MURKROW:49 HOUNDOOM:46 LIEPARD:47 THIEVUL:50 MIGHTYENA:50 ZOROARK:44
   - against CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: lost** (+2 above; before: 8 wild, 36 trainers, 76 min)
+  - MIGHTYENA:55 HOUNDOOM:50 LIEPARD:52 THIEVUL:58 ZOROARK:50 SHARPEDO:52
+  - against CRAWDAUNT:55 LUDICOLO:55 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **JUAN, try 2: lost** (+3 above; before: 0 wild, 0 trainers, 5 min)
+  - SHARPEDO:52 HOUNDOOM:52 LIEPARD:53 THIEVUL:59 ZOROARK:51 MIGHTYENA:55
+  - against CRAWDAUNT:55 LUDICOLO:55 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **JUAN, try 3: lost** (+3 above; before: 0 wild, 0 trainers, 1 min)
+  - SHARPEDO:52 HOUNDOOM:52 LIEPARD:53 THIEVUL:59 ZOROARK:51 MIGHTYENA:55
+  - against CRAWDAUNT:55 LUDICOLO:55 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **JUAN, try 4: lost** (+3 above; before: 0 wild, 0 trainers, 1 min)
+  - SHARPEDO:52 HOUNDOOM:53 LIEPARD:54 THIEVUL:59 ZOROARK:51 MIGHTYENA:56
+  - against CRAWDAUNT:55 LUDICOLO:55 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **JUAN, try 5: won** (+4 above; before: 7 wild, 0 trainers, 14 min)
+  - SHARPEDO:53 HOUNDOOM:54 LIEPARD:54 THIEVUL:60 ZOROARK:52 MIGHTYENA:57
+  - against CRAWDAUNT:55 LUDICOLO:55 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
 
 ## dark-average-1-r2x54
 
@@ -87,6 +106,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+1 above; before: 10 wild, 34 trainers, 76 min)
   - OBSTAGOON:53 MIGHTYENA:53 DRAPION:52 ZOROARK:56 SCRAFTY:47 THIEVUL:57
   - against CRAWDAUNT:55 LUDICOLO:55 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **WATTSON rematch, try 1: lost** (+4 above; before: 3 wild, 23 trainers, 54 min)
+  - ZOROARK:60 MIGHTYENA:57 DRAPION:55 SCRAFTY:52 OBSTAGOON:57 THIEVUL:62
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+4 above; before: 0 wild, 0 trainers, 2 min)
+  - ZOROARK:60 MIGHTYENA:57 DRAPION:55 SCRAFTY:53 OBSTAGOON:57 THIEVUL:62
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WATTSON rematch, try 2: won** (+5 above; before: 0 wild, 0 trainers, 1 min)
+  - ZOROARK:61 MIGHTYENA:58 DRAPION:55 SCRAFTY:53 OBSTAGOON:57 THIEVUL:63
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **NORMAN rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 1 min)
+  - ZOROARK:62 MIGHTYENA:59 DRAPION:56 SCRAFTY:54 OBSTAGOON:58 THIEVUL:64
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **ROXANNE rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - ZOROARK:62 MIGHTYENA:60 DRAPION:57 SCRAFTY:54 OBSTAGOON:59 THIEVUL:64
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
 
 ## dark-average-2-r2x54
 
@@ -123,3 +157,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+1 above; before: 7 wild, 44 trainers, 94 min)
   - ABSOL:44 THIEVUL:53 SKUNTANK:47 SCRAFTY:51 LIEPARD:47 MIGHTYENA:49
   - against CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: won** (+3 above; before: 9 wild, 40 trainers, 105 min)
+  - SCRAFTY:57 THIEVUL:59 SKUNTANK:53 LIEPARD:53 DRAPION:53 GRENINJA:54
+  - against CRAWDAUNT:55 LUDICOLO:55 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
