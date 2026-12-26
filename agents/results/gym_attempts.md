@@ -10,6 +10,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 1 | 1.7 | 3.3 | 21.0 |
 | BRAWLY | 3 | 1 | 1.7 | 3.3 | 23.3 |
 | WATTSON | 3 | 0 | 2.0 | 3.0 | 8.3 |
+| FLANNERY | 3 | 2 | 1.3 | 0.3 | 8.7 |
+| NORMAN | 3 | 1 | 1.7 | 0.7 | 0.0 |
+| WINONA | 1 | 0 | - | - | - |
 
 ## grass-average-0-r2x54
 
@@ -31,6 +34,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 2: won** (+2 above; before: 0 wild, 0 trainers, 1 min)
   - BRELOOM:27 BAYLEEF:27 ROSELIA:27 STEENEE:26 NUZLEAF:26 GLOOM:27
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+0 above; before: 6 wild, 31 trainers, 54 min)
+  - GLOOM:32 MEGANIUM:32 ROSELIA:31 TSAREENA:31 NUZLEAF:31 BRELOOM:33
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: lost** (+0 above; before: 0 wild, 3 trainers, 5 min)
+  - BRELOOM:34 MEGANIUM:33 ROSELIA:33 TSAREENA:32 NUZLEAF:32 GLOOM:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 2: won** (+0 above; before: 0 wild, 0 trainers, 0 min)
+  - BRELOOM:34 MEGANIUM:34 ROSELIA:33 TSAREENA:33 NUZLEAF:33 GLOOM:33
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## grass-average-1-r2x54
 
@@ -49,6 +61,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 2: won** (+2 above; before: 0 wild, 0 trainers, 2 min)
   - BRELOOM:27 GLOOM:25 BUDEW:25 GROVYLE:26 APPLIN:23 SHIINOTIC:25
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (-1 above; before: 8 wild, 30 trainers, 62 min)
+  - BRELOOM:31 SHIINOTIC:31 BUDEW:31 VILEPLUME:32 APPLETUN:27 GROVYLE:31
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 2: won** (-1 above; before: 0 wild, 0 trainers, 2 min)
+  - BRELOOM:32 SHIINOTIC:31 BUDEW:31 VILEPLUME:32 APPLETUN:28 GROVYLE:31
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: lost** (-1 above; before: 0 wild, 3 trainers, 6 min)
+  - ROSELIA:33 SHIINOTIC:32 APPLETUN:29 VILEPLUME:33 BRELOOM:32 GROVYLE:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 2: won** (+0 above; before: 0 wild, 0 trainers, 6 min)
+  - ROSELIA:33 SHIINOTIC:33 APPLETUN:31 VILEPLUME:34 BRELOOM:33 GROVYLE:33
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## grass-average-2-r2x54
 
@@ -67,3 +91,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 2: won** (+5 above; before: 14 wild, 8 trainers, 28 min)
   - THWACKEY:30 GLOOM:29 NUZLEAF:28 ROSELIA:29 LOMBRE:28 JUMPLUFF:28
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+2 above; before: 12 wild, 29 trainers, 63 min)
+  - JUMPLUFF:34 GLOOM:34 NUZLEAF:33 ROSELIA:33 RILLABOOM:35 LOMBRE:32
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+2 above; before: 0 wild, 3 trainers, 4 min)
+  - RILLABOOM:36 GLOOM:34 NUZLEAF:33 ROSELIA:34 LOMBRE:33 JUMPLUFF:34
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: lost** (-3 above; before: 3 wild, 22 trainers, 54 min)
+  - JUMPLUFF:40 GLOOM:39 NUZLEAF:39 RILLABOOM:41 LOMBRE:37 ROSELIA:38
+  - against SWABLU:37 WINGULL:37 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44

@@ -31,3 +31,17 @@
 - [2:48, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: THWACKEY:30 GLOOM:29 NUZLEAF:29 ROSELIA:29 LOMBRE:29 JUMPLUFF:28.
 - [2:48, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo, Wattson) won at ~2:50 with Thwackey L30 Seed Bomb (Manectric 1x for grass, Emolga: use Knock Off). Caught Morelull L23 (went to PC, party full). Next: Dylan on Route 117 if any, then Route 118/Totem den or Petalburg Woods Breloom guardian (Roxanne's route, Badge 4 Rustboro). Keep levelling via trainers.
 - [2:58, 3 badges, Route112] (auto) Caught: COTTONEE:27. Party: THWACKEY:31 GLOOM:30 NUZLEAF:29 ROSELIA:30 LOMBRE:29 JUMPLUFF:29.
+- [3:20, 3 badges, MeteorFalls_1F_1R] (auto) Caught: SNOVER:29. Party: THWACKEY:33 GLOOM:32 NUZLEAF:31 ROSELIA:32 LOMBRE:31 JUMPLUFF:31.
+- [3:21, 3 badges, MeteorFalls_1F_1R] (auto) Caught: APPLIN:29. Party: THWACKEY:33 GLOOM:32 NUZLEAF:31 ROSELIA:32 LOMBRE:31 JUMPLUFF:31.
+- [3:48, 3 badges, LavaridgeTown_PokemonCenter_1F] [3:48, 3 badges, LavaridgeTown] Maxie beaten on Mt Chimney (Mightyena/Golbat/Koffing/Camerupt). Party: Jumpluff L33, Gloom L33, Nuzleaf L33, Roselia L33, Thwackey L34, Lombre L32. Healed at Lavaridge. Next: Flannery's Gym (fire, grass is strong).
+- [3:51, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: JUMPLUFF:34 GLOOM:34 NUZLEAF:33 ROSELIA:33 RILLABOOM:35 LOMBRE:32. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:54, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:54, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: JUMPLUFF:34 GLOOM:34 NUZLEAF:33 ROSELIA:34 RILLABOOM:35 LOMBRE:32.
+- [3:54, 4 badges, LavaridgeTown_Gym_1F] [3:55, 4 badges, LavaridgeTown_Gym] Badge 4 (Heat, Flannery) won with auto. Thwackey evolved to Rillaboom L35. Party: Rillaboom L35, Gloom L34, Nuzleaf L33, Roselia L33, Jumpluff L34, Lombre L32. Next: Fortree/Dewford route toward Gyms 5-8 as the quest log says.
+- [3:59, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: RILLABOOM:36 GLOOM:34 NUZLEAF:33 ROSELIA:34 LOMBRE:33 JUMPLUFF:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:00, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:00, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: RILLABOOM:37 GLOOM:35 NUZLEAF:34 ROSELIA:35 LOMBRE:34 JUMPLUFF:35.
+- [4:02, 5 badges, PetalburgCity_WallysHouse] [4:05, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Balance, Norman) won with auto. HM03 Surf obtained (no water mon needed for badge-field use). Party: Rillaboom L36, Gloom L34, Nuzleaf L33, Roselia L34, Jumpluff L34, Lombre L33. Next: Gyms 6-8 (Mossdeep/Dewford/Sootopolis per quest log).
+- [4:08, 5 badges, Route118] (auto) Caught: FOMANTIS:33. Party: RILLABOOM:37 GLOOM:35 NUZLEAF:34 ROSELIA:35 LOMBRE:34 JUMPLUFF:35.
+- [4:27, 5 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_MUDKIP: NINJASK:26 LEDIAN:26 BEEDRILL:26 WHIRLIPEDE:28. Party: JUMPLUFF:37 GLOOM:37 NUZLEAF:36 ROSELIA:37 LOMBRE:35 RILLABOOM:39.
+- [4:27, 5 badges, DewfordTown_PokemonCenter_1F] [4:27, 5 badges, DewfordTown_PokemonCenter] Lost to rival MAY on Route 119 (Ninjask/Ledian/Beedrill/Whirlipede L26-28) after the Weather Institute; auto did not use Rillaboom well. Party healed. Next: Steven on Route 120 for Fortree Gym blocker.
