@@ -36,3 +36,8 @@
 - [3:25, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:25, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HARIYAMA:34 LUCARIO:37 MACHOKE:35 SCRAGGY:32 PANGORO:32 CRABRAWLER:34.
 - [3:30, 5 badges, PetalburgCity_PokemonCenter_1F] [3:30, 5 badges (Balance from Norman), Petalburg] Beat Norman, got Surf HM03, TM34 Facade. Bought TM86 Earthquake (taught Crabrawler) and TM87 Stone Edge (taught Lucario). Team: Hariyama 34, Lucario 37, Machoke 35, Scraggy 32, Pangoro 32 (ex-Pancham), Crabrawler 34. Next: Team Aqua at Weather Institute (Route 119), then Winona (Fortree, 6th badge).
+- [4:01, 5 badges, DewfordTown_PokemonCenter_1F] Took over run at 3:56, 5 badges. Team: Pangoro 34, Lucario 38, Machoke 36, Scraggy 33, Hariyama 36 (poisoned), Crabrawler 36. Next: Team Aqua at Weather Institute on Route 119.
+- [4:55, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: CRABRAWLER:41 LUCARIO:44 MACHAMP:41 SCRAGGY:38 HARIYAMA:40 PANGORO:38. Theirs: JUMPLUFF:38 CHATOT:38 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43.
+- [4:57, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:57, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: CRABRAWLER:41 LUCARIO:45 MACHAMP:42 SCRAFTY:39 HARIYAMA:41 PANGORO:39.
+- [4:58, 6 badges, FortreeCity_Gym] [~4:50, 6 badges, Fortree Gym] Beat Winona (Feather Badge, TM92 Brave Bird). Team Aqua at Weather Institute cleared; Castform given (Normal, stored in PC). Devon Scope from Steven. Scraggy evolved to Scrafty; Machoke->Machamp. Next: Team Magma at Mt Pyre / Mossdeep or Sootopolis route per quest log.

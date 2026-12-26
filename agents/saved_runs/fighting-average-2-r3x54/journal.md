@@ -35,3 +35,10 @@
 - [3:20, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: THROH:30 MACHOKE:33 HARIYAMA:31 MIENFOO:33. Theirs: PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34.
 - [3:22, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:22, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: THROH:30 MACHOKE:33 HARIYAMA:32 MIENFOO:33.
+- [3:25, 4 badges, Route111] (auto) Caught: MEDITITE:29. Party: THROH:30 MACHOKE:33 HARIYAMA:32 MIENFOO:33 MEDITITE:29.
+- [3:47, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HARIYAMA:34 MACHOKE:34 MIENFOO:35 THROH:32 MEDITITE:30. Theirs: GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35.
+- [3:50, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:50, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HARIYAMA:35 MACHOKE:35 MIENFOO:35 THROH:33 MEDITITE:32.
+- [3:50, 5 badges, PetalburgCity_WallysHouse] [Petalburg, 5 badges] Beat Norman (Balance Badge) with auto. Got Surf (HM03), Facade TM34, Vs Seeker. Team: Hariyama L34, Machoke L34, Mienfoo L35 (Drain Punch), Throh L32, Meditite L30 (caught Route 111, Fighting/Psychic). Next: Surf routes, then Rustboro/Dewford/Fortree gyms for badges 6-8; Victory Road later.
+- [4:42, 5 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to SHELLY_WEATHER_INSTITUTE: GRIMER:30 GOLBAT:30 MIGHTYENA:30 SHARPEDO:31. Party: MIENSHAO:39 MACHAMP:39 THROH:36 HARIYAMA:39 MEDITITE:36.
+- [5:11, 5 badges, Route120] (auto) Caught: TAUROS_PALDEA_COMBAT:34. Party: MIENSHAO:41 MACHAMP:41 THROH:38 HARIYAMA:40 MEDICHAM:39 TAUROS_PALDEA_COMBAT:34.
