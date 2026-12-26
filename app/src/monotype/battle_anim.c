@@ -1,12 +1,16 @@
 #include "global.h"
+#include "battle.h"
 #include "battle_anim.h"
+#include "battle_util.h"
 #include "decompress.h"
 #include "malloc.h"
 #include "palette.h"
 #include "sound.h"
 #include "task.h"
 #include "trig.h"
+#include "constants/abilities.h"
 #include "constants/battle_anim.h"
+#include "constants/items.h"
 #include "constants/monotype_anim.h"
 #include "constants/rgb.h"
 #include "constants/songs.h"
@@ -2411,3 +2415,767 @@ void AnimTask_MonotypeForehead(u8 taskId)
 #undef sTimer
 #undef sLife
 #undef sSprite
+
+// Fairy, Dark, Bug and Electric moves
+
+// Moonblast, Bug Buzz, Foul Play, Spark and Knock Off. Each lands on the foe in a way of its own: a ball of moonlight
+// that bursts, jagged waves of sound that shake it, its own shadow swung into it, a charge wrapped in lightning, and a
+// dark swipe that sends something flying. The game's own pictures, recoloured and scaled here; no new art.
+
+static const struct MonotypeMonKey sMoonFoe[] =
+{
+    {44,  0,  0, 0},
+    { 3, 22, -8, 0}, // the blast
+    {10, 24, -6, 6},
+    { 8, 18,  0, 3},
+    { 8,  0,  0, 0},
+    {0},
+};
+static const struct MonotypeMonKey sBuzzUser[] =
+{
+    { 6,  0, 0, 1},
+    {36, -5, 0, 2}, // the whole body buzzes
+    { 6,  0, 0, 0},
+    {0},
+};
+static const struct MonotypeMonKey sBuzzFoe[] =
+{
+    {19,  0,  0, 0},
+    {12,  5,  0, 2}, // the waves arrive
+    {14, 11,  0, 4}, // and shake it harder and harder
+    { 3, 24, -8, 0},
+    {10, 22, -4, 6},
+    { 8,  0,  0, 0},
+    {0},
+};
+static const struct MonotypeMonKey sPlayFoe[] =
+{
+    {27,  0,  0, 0},
+    { 3, 30, -8, 0}, // struck by its own shadow
+    { 9, 28, -4, 6},
+    { 6, 20,  4, 3},
+    { 8,  0,  0, 0},
+    {0},
+};
+static const struct MonotypeMonKey sKnockUser[] =
+{
+    { 3, -9, 0, 0},
+    { 5, 64, 0, 0},
+    { 5, 64, 0, 0},
+    { 8,  0, 0, 0},
+    {0},
+};
+static const struct MonotypeMonKey sKnockFoe[] =
+{
+    {10,  0,  0, 0},
+    { 3, 30, -6, 0}, // swept aside
+    { 7, 28,  0, 4},
+    { 4, 18,  0, 2},
+    { 6,  0,  0, 0},
+    {0},
+};
+static const struct MonotypeMonKey sSparkUser[] =
+{
+    {10, -11, 0, 0},
+    {11, -12, 0, 2}, // charges up
+    { 4,  64, 0, 0}, // and hurls itself
+    { 7,  64, 0, 0},
+    { 9,   0, -10, 0},
+    { 3,   0, 0, 0},
+    {0},
+};
+static const struct MonotypeMonKey sSparkFoe[] =
+{
+    {24,  0,  0, 0},
+    { 3, 26, -8, 0},
+    { 8, 24, -4, 5},
+    {12, 18,  0, 2}, // twitching with the current
+    { 8,  0,  0, 0},
+    {0},
+};
+
+static const struct MonotypeMonKey *const sStrikePaths[] =
+{
+    [MONO_STRIKE_MOON_FOE]   = sMoonFoe,
+    [MONO_STRIKE_BUZZ_USER]  = sBuzzUser,
+    [MONO_STRIKE_BUZZ_FOE]   = sBuzzFoe,
+    [MONO_STRIKE_PLAY_FOE]   = sPlayFoe,
+    [MONO_STRIKE_KNOCK_USER] = sKnockUser,
+    [MONO_STRIKE_KNOCK_FOE]  = sKnockFoe,
+    [MONO_STRIKE_SPARK_USER] = sSparkUser,
+    [MONO_STRIKE_SPARK_FOE]  = sSparkFoe,
+};
+
+// args: ANIM_ATTACKER or ANIM_TARGET, a MONO_STRIKE_ path
+void AnimTask_MonotypeStrikeMoveMon(u8 taskId)
+{
+    StartMonPath(taskId, sStrikePaths[gBattleAnimArgs[1]]);
+}
+
+static const union AnimCmd sAnim_MonoPetal[] = {ANIMCMD_FRAME(0, 3), ANIMCMD_FRAME(1, 3), ANIMCMD_FRAME(2, 3), ANIMCMD_FRAME(3, 3), ANIMCMD_JUMP(0)};
+static const union AnimCmd *const sAnims_MonoPetal[] = {sAnim_MonoPetal};
+// Four 32x32 pictures, one after another, round and round.
+static const union AnimCmd sAnim_MonoCrackle[] = {ANIMCMD_FRAME(0, 2), ANIMCMD_FRAME(16, 2), ANIMCMD_FRAME(32, 2), ANIMCMD_FRAME(48, 2), ANIMCMD_JUMP(0)};
+static const union AnimCmd *const sAnims_MonoCrackle[] = {sAnim_MonoCrackle};
+static const union AnimCmd sAnim_MonoArc[] = {ANIMCMD_FRAME(0, 2), ANIMCMD_FRAME(4, 2), ANIMCMD_FRAME(8, 2), ANIMCMD_JUMP(0)};
+static const union AnimCmd *const sAnims_MonoArc[] = {sAnim_MonoArc};
+static const union AnimCmd sAnim_MonoSmoke[] = {ANIMCMD_FRAME(0, 3), ANIMCMD_FRAME(16, 4), ANIMCMD_FRAME(32, 4), ANIMCMD_FRAME(48, 4), ANIMCMD_END};
+static const union AnimCmd *const sAnims_MonoSmoke[] = {sAnim_MonoSmoke};
+
+// One stroke, drawn from its first spark to the whole cut.
+static const union AnimCmd sAnim_MonoSwipe[] =
+{
+    ANIMCMD_FRAME(16, 2),
+    ANIMCMD_FRAME(32, 2),
+    ANIMCMD_FRAME(48, 3),
+    ANIMCMD_FRAME(64, 8),
+    ANIMCMD_END,
+};
+static const union AnimCmd *const sAnims_MonoSwipe[] = {sAnim_MonoSwipe};
+
+static void AnimMonotypeMoonBall(struct Sprite *sprite);
+static void AnimMonotypeWave(struct Sprite *sprite);
+static void AnimMonotypeShadow(struct Sprite *sprite);
+static void AnimMonotypeSwipe(struct Sprite *sprite);
+static void AnimMonotypeKnocked(struct Sprite *sprite);
+
+MONO_TEMPLATE(sMoonBallTemplate, ANIM_TAG_ROUND_WHITE_HALO, gOamData_AffineNormal_ObjNormal_64x64, sAnims_MonoStill, AnimMonotypeMoonBall);
+MONO_TEMPLATE(sPetalTemplate, ANIM_TAG_PINK_PETAL, gOamData_AffineDouble_ObjNormal_8x8, sAnims_MonoPetal, AnimMonotypeParticle);
+MONO_TEMPLATE(sWaveTemplate, ANIM_TAG_METAL_SOUND_WAVES, gOamData_AffineDouble_ObjNormal_32x64, sAnims_MonoStill, AnimMonotypeWave);
+MONO_TEMPLATE(sNoiseTemplate, ANIM_TAG_NOISE_LINE, gOamData_AffineOff_ObjNormal_32x32, sAnims_MonoCrackle, AnimMonotypeParticle);
+MONO_TEMPLATE(sHandTemplate, ANIM_TAG_PURPLE_HAND_OUTLINE, gOamData_AffineDouble_ObjNormal_32x32, sAnims_MonoStill, AnimMonotypeGrow);
+MONO_TEMPLATE(sSmokeTemplate, ANIM_TAG_EXPLOSION_6, gOamData_AffineDouble_ObjNormal_32x32, sAnims_MonoSmoke, AnimMonotypeGrow);
+MONO_TEMPLATE(sCrackleTemplate, ANIM_TAG_ELECTRICITY, gOamData_AffineDouble_ObjNormal_32x32, sAnims_MonoCrackle, AnimMonotypeParticle);
+MONO_TEMPLATE(sArcTemplate, ANIM_TAG_SPARK_2, gOamData_AffineOff_ObjNormal_16x16, sAnims_MonoArc, AnimMonotypeParticle);
+MONO_TEMPLATE(sSwipeTemplate, ANIM_TAG_CLAW_SLASH, gOamData_AffineDouble_ObjNormal_32x32, sAnims_MonoSwipe, AnimMonotypeSwipe);
+MONO_TEMPLATE(sBagTemplate, ANIM_TAG_ITEM_BAG, gOamData_AffineDouble_ObjNormal_32x32, sAnims_MonoStill, AnimMonotypeKnocked);
+
+// Palettes, in the order of each picture's colours.
+static const u16 sMoonBallPalette[16] =
+{
+    [1] = RGB(31, 28, 31), [2] = RGB(31, 25, 31), [3] = RGB(31, 22, 30), [4] = RGB(31, 19, 29), [5] = RGB(31, 17, 27),
+    [6] = RGB(31, 15, 26), [7] = RGB(31, 13, 25), [8] = RGB(30, 11, 23), [9] = RGB(29, 9, 22), [10] = RGB(27, 7, 20),
+    [11] = RGB(25, 6, 18), [12] = RGB(23, 5, 17),
+};
+static const u16 sMoonRingPalette[16] = {[4] = RGB(31, 31, 31), [6] = RGB(31, 20, 28), [7] = RGB(30, 9, 22)};
+static const u16 sMoonGlintPalette[16] =
+{
+    [1] = RGB(31, 31, 31), [2] = RGB(31, 29, 31), [3] = RGB(31, 26, 30), [4] = RGB(31, 23, 29), [5] = RGB(31, 20, 28),
+    [6] = RGB(31, 17, 27), [7] = RGB(31, 14, 25), [8] = RGB(30, 12, 24), [9] = RGB(28, 10, 22), [10] = RGB(26, 8, 20),
+    [11] = RGB(24, 7, 19), [12] = RGB(20, 5, 16),
+};
+static const u16 sMoonSplatPalette[16] = {[2] = RGB(29, 7, 21), [3] = RGB(31, 17, 27), [4] = RGB(31, 29, 31)};
+static const u16 sWavePalette[16] = {[1] = RGB(3, 9, 0), [2] = RGB(7, 16, 0), [3] = RGB(14, 24, 0), [4] = RGB(27, 31, 4)};
+static const u16 sNoisePalette[16] =
+{
+    [1] = RGB(31, 31, 31), [2] = RGB(30, 31, 23), [3] = RGB(28, 31, 15), [4] = RGB(25, 31, 7), [5] = RGB(22, 30, 2),
+    [6] = RGB(18, 27, 0), [7] = RGB(14, 23, 0), [8] = RGB(11, 20, 0), [9] = RGB(9, 17, 0), [10] = RGB(7, 14, 0),
+    [11] = RGB(5, 11, 0), [12] = RGB(3, 8, 0),
+};
+static const u16 sBuzzRingPalette[16] = {[4] = RGB(31, 31, 20), [6] = RGB(21, 30, 0), [7] = RGB(9, 18, 0)};
+static const u16 sBuzzSplatPalette[16] = {[2] = RGB(9, 18, 0), [3] = RGB(21, 29, 3), [4] = RGB(30, 31, 21)};
+// Dark: black and violet with a pale edge.
+static const u16 sDarkSplatPalette[16] = {[2] = RGB(29, 18, 31), [3] = RGB(9, 0, 15), [4] = RGB(16, 3, 23)};
+static const u16 sDarkHandPalette[16] =
+{
+    [1] = RGB(31, 24, 31), [2] = RGB(24, 12, 29), [3] = RGB(20, 7, 27), [4] = RGB(17, 4, 24), [5] = RGB(14, 2, 21),
+    [6] = RGB(12, 1, 18), [7] = RGB(10, 0, 15), [8] = RGB(8, 0, 12), [9] = RGB(6, 0, 10), [10] = RGB(5, 0, 8),
+    [11] = RGB(4, 0, 7), [12] = RGB(3, 0, 5), [13] = RGB(2, 0, 4),
+};
+static const u16 sDarkSmokePalette[16] =
+{
+    [1] = RGB(2, 0, 4), [2] = RGB(8, 1, 13), [3] = RGB(17, 5, 24), [4] = RGB(29, 22, 31), [5] = RGB(14, 3, 20),
+    [6] = RGB(11, 2, 17), [7] = RGB(9, 1, 14), [8] = RGB(7, 0, 11), [9] = RGB(5, 0, 8), [10] = RGB(3, 0, 6),
+};
+static const u16 sDarkGlintPalette[16] =
+{
+    [1] = RGB(31, 27, 31), [2] = RGB(27, 15, 31), [3] = RGB(23, 8, 29), [4] = RGB(19, 4, 26), [5] = RGB(15, 2, 22),
+    [6] = RGB(12, 1, 19), [7] = RGB(10, 0, 16), [8] = RGB(8, 0, 13), [9] = RGB(6, 0, 11), [10] = RGB(5, 0, 9),
+    [11] = RGB(4, 0, 7), [12] = RGB(2, 0, 4),
+};
+static const u16 sDarkSwipePalette[16] =
+{
+    [1] = RGB(31, 31, 31), [2] = RGB(29, 21, 31), [3] = RGB(25, 14, 30), [4] = RGB(21, 7, 27), [5] = RGB(14, 3, 20),
+    [6] = RGB(9, 1, 14), [7] = RGB(2, 0, 4), [8] = RGB(31, 25, 31), [9] = RGB(24, 13, 29), [10] = RGB(18, 6, 25),
+    [11] = RGB(12, 3, 19), [12] = RGB(7, 1, 12),
+};
+// The thing knocked off: a leather pouch, so that it is seen against the dimmed field.
+static const u16 sBagPalette[16] =
+{
+    [1] = RGB(31, 31, 24), [2] = RGB(31, 27, 12), [3] = RGB(30, 23, 7), [4] = RGB(27, 19, 4), [5] = RGB(23, 15, 3),
+    [6] = RGB(19, 11, 2), [7] = RGB(13, 7, 1), [8] = RGB(6, 3, 0),
+};
+static const u16 sCracklePalette[16] =
+{
+    [1] = RGB(31, 31, 31), [2] = RGB(31, 31, 24), [3] = RGB(31, 31, 16), [4] = RGB(31, 31, 7), [5] = RGB(31, 29, 0),
+    [6] = RGB(31, 26, 0), [7] = RGB(30, 22, 0), [8] = RGB(28, 18, 0), [9] = RGB(25, 14, 0), [10] = RGB(21, 10, 0),
+};
+
+// The splats' own colours, changed for this move: every splat on the screen takes them.
+static void TintSplats(const u16 *palette)
+{
+    u32 slot = IndexOfSpritePaletteTag(ANIM_TAG_IMPACT);
+
+    if (slot != 0xFF)
+        LoadPalette(palette, OBJ_PLTT_ID(slot), PLTT_SIZE_4BPP);
+}
+
+static void CreateTintedSplat(s32 x, s32 y, u32 size, const u16 *palette)
+{
+    CreateHitSplat(x, y, size);
+    TintSplats(palette);
+}
+
+#define sTimer  data[0]
+
+// Moonblast: the ball of moonlight swells before the user, flies into the foe and bursts.
+#define MOON_GROW_FRAMES  26
+#define MOON_FLY_FRAMES   10
+#define MOON_BURST_FRAMES 11
+
+static void AnimMonotypeMoonBall(struct Sprite *sprite)
+{
+    s32 t = ++sprite->sTimer;
+    s32 x, y, targetX, targetY, size;
+
+    GetUserMouth(&x, &y);
+    GetTargetMiddle(&targetX, &targetY);
+    if (t <= MOON_GROW_FRAMES)
+    {
+        size = 12 + t * 60 / MOON_GROW_FRAMES + ((t & 4) ? 5 : 0);
+        sprite->x = x;
+        sprite->y = y;
+        sprite->x2 = t > MOON_GROW_FRAMES / 2 ? ((t & 2) ? 1 : -1) : 0;
+    }
+    else if (t <= MOON_GROW_FRAMES + MOON_FLY_FRAMES)
+    {
+        s32 step = t - MOON_GROW_FRAMES;
+        // Slow off the mark, then fast.
+        s32 part = (step * MOON_FLY_FRAMES + step * step) * 64 / (MOON_FLY_FRAMES * MOON_FLY_FRAMES);
+
+        size = 72 + step * 2;
+        sprite->x2 = 0;
+        sprite->x = x + (targetX - x) * part / 128;
+        sprite->y = y + (targetY - y) * part / 128;
+        if (step < MOON_FLY_FRAMES)
+        {
+            struct Sprite *petal = CreateParticle(&sPetalTemplate, sprite->x, sprite->y + ((step & 1) ? 12 : -12),
+                                                  0, (step & 1) ? 16 : -16, 0, 12);
+
+            if (petal != NULL)
+                SizeAndTurn(petal, 200, 200, step * 40);
+        }
+    }
+    else
+    {
+        s32 since = t - MOON_GROW_FRAMES - MOON_FLY_FRAMES;
+
+        size = min(92 + since * 16, 190);
+        sprite->oam.objMode = ST_OAM_OBJ_BLEND; // thins away, so that the foe is seen through it
+        sprite->x = targetX;
+        sprite->y = targetY;
+        if (since >= MOON_BURST_FRAMES)
+        {
+            DestroyAnimSprite(sprite);
+            return;
+        }
+    }
+    FitSize(sprite, size, size);
+}
+
+#undef sTimer
+
+void AnimTask_MonotypeMoonBall(u8 taskId)
+{
+    s32 x, y;
+    struct Sprite *sprite;
+
+    GetUserMouth(&x, &y);
+    sprite = CreateRockSprite(&sMoonBallTemplate, x, y, 2);
+    if (sprite != NULL)
+    {
+        Recolor(sprite, sMoonBallPalette);
+        FitSize(sprite, 12, 12);
+    }
+    DestroyAnimVisualTask(taskId);
+}
+
+// Light drawn out of the moon into the user's ball. args: x, y of the moon
+void AnimTask_MonotypeMoonGather(u8 taskId)
+{
+    static const s8 sFrom[][2] = {{-20, -6}, {18, 10}, {4, -22}, {-10, 18}, {22, -12}, {-24, 6}, {8, 20}, {-4, -14}};
+    s16 *data = gTasks[taskId].data;
+    s32 time = data[0]++;
+    s32 x, y;
+
+    if (time == 0)
+    {
+        data[1] = gBattleAnimArgs[0];
+        data[2] = gBattleAnimArgs[1];
+    }
+    if ((time & 1) == 0)
+    {
+        u32 i = time / 2 % ARRAY_COUNT(sFrom);
+        s32 fromX = data[1] + sFrom[i][0];
+        s32 fromY = data[2] + sFrom[i][1];
+        struct Sprite *sprite;
+
+        GetUserMouth(&x, &y);
+        sprite = CreateParticle(&sGlintTemplate, fromX, fromY, (x - fromX) * 16 / 11, (y - fromY) * 16 / 11, 0, 11);
+        if (sprite != NULL)
+            Recolor(sprite, sMoonGlintPalette);
+    }
+    if (time >= 18)
+        DestroyAnimVisualTask(taskId);
+}
+
+// The blast: rings, petals and sparks thrown all round, and splats.
+void AnimTask_MonotypeMoonBurst(u8 taskId)
+{
+    static const s8 sAway[][2] =
+    {
+        {-72, -44}, {70, -50}, {-84, 12}, {86, 6}, {-40, -76}, {38, -72}, {-52, 46}, {54, 42}, {0, -90}, {4, 62},
+    };
+    s32 x, y;
+    u32 i;
+
+    GetTargetMiddle(&x, &y);
+    for (i = 0; i < ARRAY_COUNT(sAway); i++)
+    {
+        struct Sprite *sprite = CreateParticle((i & 1) ? &sGlintTemplate : &sPetalTemplate, x + sAway[i][0] / 6,
+                                               y + sAway[i][1] / 6, sAway[i][0], sAway[i][1], 2, 22);
+
+        if (sprite == NULL)
+            continue;
+        if (i & 1)
+            Recolor(sprite, sMoonGlintPalette);
+        else
+            SizeAndTurn(sprite, 200, 200, i * 30);
+    }
+    CreateGrowing(&sRingTemplate, x, y, 3, 30, 30, 190, 190, 14, sMoonRingPalette);
+    CreateTintedSplat(x, y, 0, sMoonSplatPalette);
+    DestroyAnimVisualTask(taskId);
+}
+
+// A smaller burst of the same light beside the first. args: x, y from the target's middle
+void AnimTask_MonotypeMoonPop(u8 taskId)
+{
+    s32 x, y;
+
+    GetTargetMiddle(&x, &y);
+    x += gBattleAnimArgs[0];
+    y += gBattleAnimArgs[1];
+    CreateGrowing(&sMoonBallTemplate, x, y, 1, 14, 14, 46, 46, 9, sMoonBallPalette);
+    CreateGrowing(&sRingTemplate, x, y, 3, 20, 20, 90, 90, 12, sMoonRingPalette);
+    DestroyAnimVisualTask(taskId);
+}
+
+// Bug Buzz: jagged rings of sound that run from the user into the foe, growing as they go.
+#define WAVE_FRAMES 13
+
+#define sTimer  data[0]
+
+static void AnimMonotypeWave(struct Sprite *sprite)
+{
+    s32 t = ++sprite->sTimer;
+    s32 x, y, targetX, targetY, size;
+
+    GetUserMouth(&x, &y);
+    GetTargetMiddle(&targetX, &targetY);
+    if (t > WAVE_FRAMES + 2)
+    {
+        DestroyAnimSprite(sprite);
+        return;
+    }
+    sprite->x = x + (targetX - x) * t / WAVE_FRAMES;
+    sprite->y = y + (targetY - y) * t / WAVE_FRAMES + ((t & 2) ? 2 : -2);
+    size = 35 + t * 75 / WAVE_FRAMES + ((t & 1) ? 8 : 0);
+    // The picture stands upright: a quarter turn from the way it flies.
+    SizeAndTurn(sprite, size, size, TurnTowards(targetX - x, targetY - y) + 64);
+}
+
+#undef sTimer
+
+// args: how many rings, one every four frames
+void AnimTask_MonotypeBuzzWaves(u8 taskId)
+{
+    s16 *data = gTasks[taskId].data;
+    s32 time = data[0]++;
+
+    if (time == 0)
+        data[1] = gBattleAnimArgs[0];
+    if ((time & 3) == 0)
+    {
+        s32 x, y;
+        struct Sprite *sprite;
+
+        GetUserMouth(&x, &y);
+        sprite = CreateRockSprite(&sWaveTemplate, x, y, 3);
+        if (sprite != NULL)
+        {
+            Recolor(sprite, sWavePalette);
+            SizeAndTurn(sprite, 35, 35, 64);
+        }
+    }
+    if (time >= (data[1] - 1) * 4)
+        DestroyAnimVisualTask(taskId);
+}
+
+// The noise crackling over the foe while the waves hit it. args: frames
+void AnimTask_MonotypeBuzzNoise(u8 taskId)
+{
+    static const s8 sAt[][2] = {{-20, -12}, {18, 10}, {12, -22}, {-16, 16}, {22, -6}, {-24, 2}, {2, 22}, {-4, -26}};
+    s16 *data = gTasks[taskId].data;
+    s32 time = data[0]++;
+    s32 x, y;
+
+    if (time == 0)
+        data[1] = gBattleAnimArgs[0];
+    if ((time % 3) == 0)
+    {
+        u32 i = time / 3 % ARRAY_COUNT(sAt);
+        struct Sprite *sprite;
+
+        GetTargetMiddle(&x, &y);
+        sprite = CreateParticle(&sNoiseTemplate, x + sAt[i][0], y + sAt[i][1], 0, 0, 0, 9);
+        if (sprite != NULL)
+        {
+            Recolor(sprite, sNoisePalette);
+            sprite->hFlip = i & 1;
+        }
+    }
+    if (time >= data[1])
+        DestroyAnimVisualTask(taskId);
+}
+
+// The last, loudest note: it bursts out of the foe.
+void AnimTask_MonotypeBuzzBurst(u8 taskId)
+{
+    static const s8 sAway[][2] = {{-64, -40}, {64, -40}, {-80, 14}, {80, 14}, {-30, -70}, {30, -70}};
+    s32 x, y;
+    u32 i;
+
+    GetTargetMiddle(&x, &y);
+    for (i = 0; i < ARRAY_COUNT(sAway); i++)
+    {
+        struct Sprite *sprite = CreateParticle(&sNoiseTemplate, x + sAway[i][0] / 5, y + sAway[i][1] / 5,
+                                               sAway[i][0], sAway[i][1], 0, 17);
+
+        if (sprite == NULL)
+            continue;
+        Recolor(sprite, sNoisePalette);
+        sprite->hFlip = sAway[i][0] < 0;
+    }
+    CreateGrowing(&sRingTemplate, x, y, 3, 30, 30, 190, 190, 13, sBuzzRingPalette);
+    CreateGrowing(&sRingTemplate, x, y, 4, 24, 24, 160, 160, 13, sBuzzRingPalette);
+    CreateTintedSplat(x, y, 0, sBuzzSplatPalette);
+    DestroyAnimVisualTask(taskId);
+}
+
+// Sharp dark sparks thrown off a blow. args: how many of the eight ways, how fast in percent
+static void CreateDarkSparks(s32 x, s32 y, u32 count, s32 speed)
+{
+    static const s8 sAway[][2] = {{58, -50}, {74, -6}, {46, 38}, {16, -78}, {-52, -44}, {-70, 4}, {-30, -72}, {-40, 34}};
+    s32 direction = -DirectionToAttacker(); // the first ones fly on, away from the user
+    u32 i;
+
+    for (i = 0; i < count && i < ARRAY_COUNT(sAway); i++)
+    {
+        s32 velocityX = direction * sAway[i][0] * speed / 100;
+        s32 velocityY = sAway[i][1] * speed / 100;
+        struct Sprite *sprite = CreateParticle(&sGlintTemplate, x + direction * sAway[i][0] / 7, y + sAway[i][1] / 7,
+                                               velocityX, velocityY, 2, 15);
+
+        if (sprite != NULL)
+            Recolor(sprite, sDarkGlintPalette);
+    }
+}
+
+// Foul Play: a hand takes hold of the foe, drags its shadow out of it and swings the shadow back into it.
+#define SHADOW_TAG         0xD700 // a palette of our own, freed with the shadow
+#define SHADOW_PULL_FRAMES 13
+#define SHADOW_REAR_FRAMES 9
+#define SHADOW_SWING_FRAMES 5
+#define SHADOW_FADE_FRAMES 8
+#define SHADOW_REACH       54
+
+#define sTimer  data[0]
+#define sBaseX  data[1]
+#define sBaseY  data[2]
+
+static void AnimMonotypeShadow(struct Sprite *sprite)
+{
+    s32 t = ++sprite->sTimer;
+    s32 out, up = 0;
+
+    if (t <= SHADOW_PULL_FRAMES)
+    {
+        out = SHADOW_REACH * t * (2 * SHADOW_PULL_FRAMES - t) / (SHADOW_PULL_FRAMES * SHADOW_PULL_FRAMES);
+        up = 14 * t / SHADOW_PULL_FRAMES;
+    }
+    else if (t <= SHADOW_PULL_FRAMES + SHADOW_REAR_FRAMES)
+    {
+        out = SHADOW_REACH + (t - SHADOW_PULL_FRAMES) + ((t & 2) ? 2 : -2);
+        up = 14;
+    }
+    else if (t <= SHADOW_PULL_FRAMES + SHADOW_REAR_FRAMES + SHADOW_SWING_FRAMES)
+    {
+        s32 step = t - SHADOW_PULL_FRAMES - SHADOW_REAR_FRAMES;
+        s32 from = SHADOW_REACH + SHADOW_REAR_FRAMES;
+
+        out = from - (from + 6) * step * step / (SHADOW_SWING_FRAMES * SHADOW_SWING_FRAMES);
+        up = 14 - 14 * step / SHADOW_SWING_FRAMES;
+    }
+    else
+    {
+        out = -6;
+        sprite->invisible = t & 1;
+    }
+    sprite->x2 = sprite->sBaseX + DirectionToAttacker() * out;
+    // A back sprite never goes up: its cut edge would show.
+    sprite->y2 = sprite->sBaseY - (IsOnPlayerSide(gBattleAnimTarget) ? 0 : up);
+    if (t >= SHADOW_PULL_FRAMES + SHADOW_REAR_FRAMES + SHADOW_SWING_FRAMES + SHADOW_FADE_FRAMES)
+    {
+        FreeSpritePaletteByTag(SHADOW_TAG);
+        DestroySpriteWithActiveSheet(sprite); // the tiles and the matrix are the foe's
+        gAnimVisualTaskCount--;
+    }
+}
+
+void AnimTask_MonotypeShadow(u8 taskId)
+{
+    u32 spriteId = GetAnimBattlerSpriteId(ANIM_TARGET);
+    u32 i, slot, copy;
+
+    if (spriteId == SPRITE_NONE)
+    {
+        DestroyAnimVisualTask(taskId);
+        return;
+    }
+    slot = AllocSpritePalette(SHADOW_TAG);
+    for (copy = 0; copy < MAX_SPRITES && gSprites[copy].inUse; copy++)
+        ;
+    if (slot != 0xFF && copy < MAX_SPRITES)
+    {
+        struct Sprite *sprite = &gSprites[copy];
+        u16 colors[16];
+        u32 from = OBJ_PLTT_ID(gSprites[spriteId].oam.paletteNum);
+
+        // The foe's own colours, drowned in dark violet.
+        for (i = 0; i < 16; i++)
+        {
+            u32 color = gPlttBufferUnfaded[from + i];
+            u32 light = ((color & 31) + ((color >> 5) & 31) + ((color >> 10) & 31)) / 3;
+
+            colors[i] = RGB(light * light / 90 + 1, 0, light * light / 56 + 3);
+        }
+        LoadPalette(colors, OBJ_PLTT_ID(slot), PLTT_SIZE_4BPP);
+        *sprite = gSprites[spriteId];
+        sprite->usingSheet = TRUE;
+        sprite->oam.paletteNum = slot;
+        sprite->oam.objMode = ST_OAM_OBJ_BLEND;
+        sprite->subpriority = gSprites[spriteId].subpriority - 1;
+        sprite->callback = AnimMonotypeShadow;
+        sprite->invisible = FALSE;
+        sprite->sTimer = 0;
+        sprite->sBaseX = gSprites[spriteId].x2;
+        sprite->sBaseY = gSprites[spriteId].y2;
+        gAnimVisualTaskCount++;
+    }
+    else if (slot != 0xFF)
+    {
+        FreeSpritePaletteByTag(SHADOW_TAG);
+    }
+    DestroyAnimVisualTask(taskId);
+}
+
+#undef sTimer
+#undef sBaseX
+#undef sBaseY
+
+// The dark hand that closes on the foe.
+void AnimTask_MonotypeGrabHand(u8 taskId)
+{
+    s32 x, y;
+
+    GetTargetMiddle(&x, &y);
+    CreateGrowing(&sHandTemplate, x, y, 1, 190, 190, 90, 90, 13, sDarkHandPalette);
+    DestroyAnimVisualTask(taskId);
+}
+
+// The shadow strikes home: dark smoke, sparks and splats.
+void AnimTask_MonotypeDarkBurst(u8 taskId)
+{
+    static const s8 sClouds[][3] = {{0, 0, 100}, {-20, -12, 70}, {22, 10, 70}}; // x, y, size in percent of 64 pixels
+    s32 x, y;
+    u32 i;
+
+    GetTargetMiddle(&x, &y);
+    for (i = 0; i < ARRAY_COUNT(sClouds); i++)
+    {
+        s32 size = sClouds[i][2] * 2;
+
+        CreateGrowing(&sSmokeTemplate, x + sClouds[i][0], y + sClouds[i][1], 3, size / 2, size / 2, size, size, 15,
+                      sDarkSmokePalette);
+    }
+    CreateDarkSparks(x, y, 8, 100);
+    CreateTintedSplat(x, y, 0, sDarkSplatPalette);
+    CreateTintedSplat(x - 18, y + 14, 2, sDarkSplatPalette);
+    CreateTintedSplat(x + 18, y - 14, 2, sDarkSplatPalette);
+    DestroyAnimVisualTask(taskId);
+}
+
+// Knock Off: a broad dark swipe across the foe.
+#define sTimer  data[0]
+
+static void AnimMonotypeSwipe(struct Sprite *sprite)
+{
+    s32 t = ++sprite->sTimer;
+    s32 direction = -DirectionToAttacker();
+
+    // It drives on a little past where it cut.
+    sprite->x2 = direction * (min(t, 10) - 5);
+    sprite->y2 = min(t, 10) - 5;
+    if (t > 11)
+        sprite->invisible = t & 1;
+    if (t >= 16)
+        DestroyAnimSprite(sprite);
+}
+
+#undef sTimer
+
+void AnimTask_MonotypeSwipe(u8 taskId)
+{
+    s32 x, y;
+    struct Sprite *sprite;
+    s32 direction = -DirectionToAttacker();
+
+    GetTargetMiddle(&x, &y);
+    sprite = CreateRockSprite(&sSwipeTemplate, x + direction * 6, y, 2);
+    if (sprite != NULL)
+    {
+        Recolor(sprite, sDarkSwipePalette);
+        // The picture's cut runs from the upper left to the lower right: flattened, to go across.
+        SizeAndTurn(sprite, direction * 200, 200, -direction * 16);
+    }
+    DestroyAnimVisualTask(taskId);
+}
+
+// What is knocked loose tumbles up and away, turning.
+#define sTimer      data[0]
+#define sVelocityY  data[1] // 16ths of a pixel
+#define sPosY       data[2]
+
+static void AnimMonotypeKnocked(struct Sprite *sprite)
+{
+    s32 t = ++sprite->sTimer;
+    s32 direction = -DirectionToAttacker();
+
+    sprite->sVelocityY += 8;
+    sprite->sPosY += sprite->sVelocityY;
+    sprite->x += direction * 2;
+    sprite->x2 = direction * t / 2;
+    sprite->y = sprite->sPosY / 16;
+    SizeAndTurn(sprite, 145, 145, direction * t * 14);
+    if (t > 17)
+        sprite->invisible = t & 1;
+    if (t >= 22)
+        DestroyAnimSprite(sprite);
+}
+
+#undef sTimer
+#undef sVelocityY
+#undef sPosY
+
+// The blow lands: dark sparks, and whatever the foe was holding flies off.
+void AnimTask_MonotypeKnockAway(u8 taskId)
+{
+    s32 direction = -DirectionToAttacker();
+    s32 x, y;
+
+    GetTargetMiddle(&x, &y);
+    CreateDarkSparks(x, y, 6, 90);
+    CreateTintedSplat(x, y, 0, sDarkSplatPalette);
+    CreateTintedSplat(x + direction * 16, y - 12, 2, sDarkSplatPalette);
+    // The pouch only for a foe that holds something and can lose it: it must not tell of an item that is not there.
+    if (!IsContest() && gBattleMons[gBattleAnimTarget].item != ITEM_NONE && !gBattleMons[gBattleAnimTarget].volatiles.substitute
+     && GetBattlerAbility(gBattleAnimTarget) != ABILITY_STICKY_HOLD)
+    {
+        struct Sprite *bag = CreateRockSprite(&sBagTemplate, x, y - 6, 1);
+
+        if (bag != NULL)
+        {
+            Recolor(bag, sBagPalette);
+            bag->data[1] = -88;
+            bag->data[2] = bag->y * 16;
+            SizeAndTurn(bag, 145, 145, 0);
+        }
+    }
+    DestroyAnimVisualTask(taskId);
+}
+
+// Spark: arcs of current that jump about a battler, wherever it is just now.
+// args: ANIM_ATTACKER or ANIM_TARGET, frames
+void AnimTask_MonotypeCrackle(u8 taskId)
+{
+    static const s8 sAt[][2] = {{-18, -10}, {20, 8}, {6, -22}, {-14, 18}, {22, -12}, {-24, 6}, {10, 20}, {-6, -4}};
+    s16 *data = gTasks[taskId].data;
+    s32 time = data[0]++;
+    enum BattlerId battler;
+    u32 spriteId;
+
+    if (time == 0)
+    {
+        data[1] = gBattleAnimArgs[0];
+        data[2] = gBattleAnimArgs[1];
+    }
+    battler = data[1] == ANIM_ATTACKER ? gBattleAnimAttacker : gBattleAnimTarget;
+    spriteId = GetAnimBattlerSpriteId(data[1]);
+    if ((time & 1) == 0 && spriteId != SPRITE_NONE)
+    {
+        u32 i = time / 2 % ARRAY_COUNT(sAt);
+        s32 x = GetBattlerSpriteCoord(battler, BATTLER_COORD_X_2) + gSprites[spriteId].x2 + sAt[i][0];
+        s32 y = GetBattlerSpriteCoord(battler, BATTLER_COORD_Y_PIC_OFFSET) + gSprites[spriteId].y2 + sAt[i][1];
+        bool32 big = (i & 1) == 0;
+        struct Sprite *sprite = CreateParticle(big ? &sCrackleTemplate : &sArcTemplate, x, y, 0, 0, 0, big ? 7 : 9);
+
+        if (sprite != NULL)
+        {
+            sprite->subpriority = 2;
+            if (big)
+            {
+                Recolor(sprite, sCracklePalette);
+                SizeAndTurn(sprite, 130, 130, i * 40);
+            }
+            else
+            {
+                sprite->hFlip = sAt[i][0] < 0;
+            }
+        }
+    }
+    if (time >= data[2])
+        DestroyAnimVisualTask(taskId);
+}
+
+// The charge lands: a ball of current and bolts thrown off it.
+void AnimTask_MonotypeSparkHit(u8 taskId)
+{
+    static const s8 sBolts[][2] = {{-70, -38}, {70, -38}, {-84, 16}, {84, 16}, {-28, -74}, {28, -74}, {-40, 50}, {40, 50}};
+    s32 x, y;
+    u32 i;
+
+    GetTargetMiddle(&x, &y);
+    CreateGrowing(&sCrackleTemplate, x, y, 2, 110, 110, 200, 200, 13, sCracklePalette);
+    for (i = 0; i < ARRAY_COUNT(sBolts); i++)
+    {
+        struct Sprite *sprite = CreateParticle(&sArcTemplate, x + sBolts[i][0] / 5, y + sBolts[i][1] / 5,
+                                               sBolts[i][0], sBolts[i][1], 0, 16);
+
+        if (sprite != NULL)
+            sprite->hFlip = sBolts[i][0] < 0;
+    }
+    CreateHitSplat(x, y, 0);
+    CreateHitSplat(x - 18, y + 12, 2);
+    CreateHitSplat(x + 18, y - 12, 2);
+    DestroyAnimVisualTask(taskId);
+}
