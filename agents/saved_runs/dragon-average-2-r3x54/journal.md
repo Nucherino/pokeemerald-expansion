@@ -63,3 +63,9 @@
 - [6:02, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: FRAXURE:41 NOIVERN:44 APPLIN:42 CYCLIZAR:45 TURTONATOR:41 SLIGGOO:43.
 - [6:02, 6 badges, FortreeCity_Gym] [6 badges: FEATHER (Winona) won, TM92 Brave Bird. Team: CYCLIZAR L44, NOIVERN L43, SLIGGOO L43, FRAXURE L41, TURTONATOR L40, APPLIN L41. Fortree gym: invisible Kecleon at entrance needs Devon Scope (use interact -> Yes). Next: Victory Road / Mossdeep / Steven on Route 120 etc.]
 - [6:27, 6 badges, Route121] (auto) Caught: AMPHAROS:42. Party: TURTONATOR:44 NOIVERN:46 FRAXURE:43 CYCLIZAR:46 GOODRA:45 APPLIN:44.
+- [6:45, 6 badges, Route111] (auto) Caught: DRAMPA:42. Party: GOODRA:47 NOIVERN:48 FRAXURE:44 CYCLIZAR:47 APPLIN:45 TURTONATOR:44.
+- [6:50, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:00, 6 badges, MagmaHideout_4F] [6:55, 6 badges, MagmaHideout] Beat Maxie at Magma Hideout (auto). Drampa caught (in PC box1). Fraxure evolved to HAXORUS L45. Party: GOODRA L49, NOIVERN L49, HAXORUS L45, CYCLIZAR L48, APPLIN L46, TURTONATOR L45. Next: Mossdeep, Steven/Victory road later.
+- [7:17, 6 badges, LilycoveCity_MoveDeletersHouse] [7:16, 6 badges, LilycoveCity] Took over run. Team: GOODRA L49, NOIVERN L49, HAXORUS L45, CYCLIZAR L48, APPLIN L46, TURTONATOR L46. Next: Team Aqua cove in Lilycove (Surf) -> Mossdeep. Buying Poke Balls.
+- [7:31, 6 badges, MossdeepCity_PokemonCenter_1F] [7:31, 6 badges, MossdeepCity] Beat Matt at Aqua hideout (Lilycove, via AquaHideout 1F from the cove). Surfed Route124 to Mossdeep. Team: GOODRA L51, NOIVERN L50, HAXORUS L46, CYCLIZAR L50, APPLIN L48, TURTONATOR L47. Next: Mossdeep gym (Tate&Liza, Psychic).
+- [7:46, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: APPLIN:50 NOIVERN:52 HAXORUS:48 CYCLIZAR:51 TURTONATOR:48 GOODRA:52. Theirs: CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.

@@ -12,7 +12,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 2 | 2.3 | 3.7 | 40.7 |
 | FLANNERY | 3 | 1 | 2.0 | 0.0 | 22.0 |
 | NORMAN | 3 | 3 | 1.0 | 2.0 | 1.3 |
-| WINONA | 2 | 1 | 1.0 | -1.0 | 4.0 |
+| WINONA | 3 | 2 | 1.3 | -0.7 | 12.3 |
+| TATE_AND_LIZA | 1 | 1 | 1.0 | 3.0 | 5.0 |
 
 ## dragon-average-0-r3x54
 
@@ -43,6 +44,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+3 above; before: 2 wild, 15 trainers, 21 min)
   - SLIGGOO:38 NOIBAT:36 NOIBAT:33 TURTONATOR:34 DRAGONAIR:35 CYCLIZAR:38
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (+0 above; before: 2 wild, 48 trainers, 112 min)
+  - SLIGGOO:45 NOIVERN:44 NOIVERN:40 TURTONATOR:41 DRAGONAIR:41 CYCLIZAR:43
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## dragon-average-1-r3x54
 
@@ -75,6 +79,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
 - **WINONA, try 1: lost** (-6 above; before: 5 wild, 22 trainers, 44 min)
   - CYCLIZAR:38 SLIGGOO:37 NOIBAT:39 DRUDDIGON:37 SHELGON:37 SLIGGOO:38
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 2: won** (-1 above; before: 26 wild, 15 trainers, 45 min)
+  - DRACOZOLT:34 NOIVERN:44 CYCLIZAR:43 DRUDDIGON:41 SHELGON:41 SLIGGOO:42
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## dragon-average-2-r3x54
@@ -118,3 +125,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-1 above; before: 4 wild, 44 trainers, 83 min)
   - FRAXURE:41 NOIVERN:43 APPLIN:41 CYCLIZAR:44 TURTONATOR:40 SLIGGOO:43
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+3 above; before: 5 wild, 53 trainers, 105 min)
+  - APPLIN:51 NOIVERN:53 HAXORUS:49 CYCLIZAR:51 TURTONATOR:48 GOODRA:52
+  - against CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50

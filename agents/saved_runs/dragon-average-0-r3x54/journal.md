@@ -48,3 +48,14 @@
 - [5:42, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: SLIGGOO:37 NOIBAT:35 NOIBAT:32 TURTONATOR:33 DRAGONAIR:34 CYCLIZAR:37.
 - [5:42, 4 badges, LavaridgeTown_Gym_1F] [5:40] Beat Flannery with Sliggoo (Rock Slide x many) -> HEAT BADGE (4 badges). Got TM99 Overheat. Next: Petalburg gym (Norman, father) - the 5th badge. Route via Mt Chimney/Fortree/Route 119 etc as go decides. Team: Sliggoo37, Noibat35, Noibat32, Turtonator33, Dragonair34, Cyclizar37.
 - [5:43, 4 badges, Route111] (auto) Caught: TYRUNT:32. Party: SLIGGOO:37 NOIBAT:35 NOIBAT:32 TURTONATOR:33 DRAGONAIR:34 CYCLIZAR:37.
+- [6:04, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: SLIGGOO:38 NOIBAT:36 NOIBAT:33 TURTONATOR:34 DRAGONAIR:35 CYCLIZAR:38. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [6:07, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [6:07, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: SLIGGOO:38 NOIBAT:37 NOIBAT:34 TURTONATOR:35 DRAGONAIR:35 CYCLIZAR:39.
+- [6:08, 5 badges, PetalburgCity_WallysHouse] [6:10, 5 badges, PetalburgCity_WallysHouse] Beat NORMAN (Balance Badge, 5 badges). Got HM03 Surf, TM34 Facade, Vs Seeker. Team: Sliggoo38, Cyclizar38, Noibat36, Noibat33, Turtonator34, Dragonair35. Healed at Petalburg PC. Next: Rustboro? Check quest log in state (Wattson/Winona/Norman done; remaining 3 gyms + Elite Four).
+- [7:55, 5 badges, FortreeCity_PokemonCenter_1F] Took over at Fortree Gym (5 badges: Stone, Knuckle, Dynamo, Heat, Balance). Party: Sliggoo L45, Noivern L43, Noivern L40, Turtonator L40, Dragonair L40, Cyclizar L43. Next: Winona (Fortree Gym, 6th badge). Healing first.
+- [8:00, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SLIGGOO:45 NOIVERN:44 NOIVERN:40 TURTONATOR:41 DRAGONAIR:41 CYCLIZAR:43. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [8:04, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [8:04, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GOODRA:46 NOIVERN:44 NOIVERN:41 TURTONATOR:42 DRAGONAIR:41 CYCLIZAR:44.
+- [8:05, 6 badges, FortreeCity_PokemonCenter_1F] Badge 6 (Feather, Winona) won at 8:05. Team: Goodra L46 (Sliggoo evolved; Aqua Tail, Rock Slide, Dragon Pulse, Dragon Breath), Noivern L44, Noivern L41, Turtonator L42, Dragonair L41, Cyclizar L44. Brave Bird (TM92) is NOT learnable by Noivern (filed issue). PC holds Tyrunt, Applin, Castform. Next: Mossdeep; Mt Pyre summit needed per quest log.
+- [8:17, 6 badges, Route121] (auto) Caught: TYRANTRUM:42. Party: GOODRA:47 NOIVERN:46 NOIVERN:42 TURTONATOR:43 DRAGONAIR:42 CYCLIZAR:45.
+- [8:19, 6 badges, LilycoveCity_PokemonCenter_1F] Caught Tyrantrum L42 (Rock/Dragon) on Route 121; Tyrantrum now in party slot 6 in place of Dragonair (Dragonair + Tyrunt + Applin in PC). Team: Goodra L48, Noivern L46, Noivern L42, Turtonator L43, Cyclizar L45, Tyrantrum L42. Next: Mt Pyre summit, then Team Aqua/Mossdeep route.
