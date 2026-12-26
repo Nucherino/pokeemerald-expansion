@@ -1,0 +1,1 @@
+- [7:20, 5 badges, Route119_WeatherInstitute_1F] Team Aqua members stand at Route 119 (13,33) blocking the road east to Fortree and say 'stay away from the Weather Institute'; they are not trainers and won't move. Unclear what to do to get past them.

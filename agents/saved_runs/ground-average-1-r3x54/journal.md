@@ -43,3 +43,10 @@
 - [5:37, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: DUGTRIO_ALOLA:39 DUGTRIO:40 HIPPOWDON:38 SANDSLASH:41 MAROWAK:39 NIDOQUEEN:34. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
 - [5:44, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:44, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DUGTRIO_ALOLA:40 DUGTRIO:41 HIPPOWDON:39 SANDSLASH:42 MAROWAK:40 NIDOQUEEN:35.
+- [5:52, 6 badges, Route120] (auto) Caught: STUNFISK_GALAR:38. Party: DUGTRIO_ALOLA:41 DUGTRIO:41 HIPPOWDON:40 SANDSLASH:42 MAROWAK:41 NIDOQUEEN:36.
+- [5:52, 6 badges, Route120] [Fortree, 6 badges] Healed. Caught STUNFISK_GALAR (went to PC, team full). Party: Dugtrio-Alola 41, Dugtrio 41, Hippowdon 40, Sandslash 42, Marowak 41, Nidoqueen 36. Next: Mt. Pyre summit, then Surf to Mossdeep (Gym 7 = Mossdeep, Wallace/Juan area).
+- [6:09, 6 badges, MtPyre_1F] (auto) Caught: TOEDSCRUEL:40. Party: SANDSLASH:44 DUGTRIO:43 HIPPOWDON:41 MAROWAK:42 DUGTRIO_ALOLA:41 NIDOQUEEN:38.
+- [6:19, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:42, 6 badges, SlateportCity_SternsShipyard_1F] Resumed at 6:42 with 6 badges. Party: Sandslash 46, Dugtrio 45, Hippowdon 43, Marowak 44, Dugtrio-Alola 43, Nidoqueen 40. Next: talk to Captain Stern at Slateport harbor to get across to Mossdeep.
+- [6:57, 6 badges, MossdeepCity] Lilycove: beat Team Aqua hideout (Matt), sea opened; reached MossdeepCity at ~6:50 with 6 badges. Party Sandslash L48, Dugtrio L46, Hippowdon L44, Marowak L45, Dugtrio-Alola L44, Nidoqueen L42. Gastrodon West (Water/Ground) on Lilycove cove unreachable by walking; skipped. Next: Mossdeep Gym (Juan? / Tate&Liza is Mossdeep Gym 7? check).
+- [7:05, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to CLIFFORD: BRONZONG:45. Party: NIDOQUEEN:42 DUGTRIO:46 HIPPOWDON:44 MAROWAK:46 DUGTRIO_ALOLA:44 SANDSLASH:49.

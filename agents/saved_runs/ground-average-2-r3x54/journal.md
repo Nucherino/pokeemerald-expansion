@@ -35,3 +35,12 @@
 - [3:46, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:46, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: SANDSLASH:33 GRAVELER:32 MAROWAK:33 KROKOROK:34 DUDUNSPARCE_TWO_SEGMENT:32 DUGTRIO:28.
 - [3:48, 5 badges, PetalburgCity_PokemonCenter_1F] Beat Norman (Petalburg) -> BALANCE BADGE (5 badges). Got HM03 Surf, TM34 Facade, Vs Seeker. Dunsparce evolved to Dudunsparce (party label shows DUDUNSPARCE_TWO_SEGMENT, bug filed). Next: Team Aqua at Weather Institute Route 119, then Fortree (Winona, Flying) and beyond.
+- [4:55, 5 badges, Route119] (auto) Caught: SANDYGAST:34. Party: KROKOROK:38 GRAVELER:37 MAROWAK:37 DUDUNSPARCE_TWO_SEGMENT:36 SANDSLASH:37 DUGTRIO:33.
+- [5:36, 5 badges, Route119] (auto) Caught: SILICOBRA:34. Party: MAROWAK:37 GRAVELER:37 KROKOROK:39 DUDUNSPARCE_TWO_SEGMENT:37 SANDSLASH:37 DUGTRIO:33.
+- [7:28, 5 badges, FortreeCity_PokemonCenter_1F] [3:50ish, 5 badges, FortreeCity_PokemonCenter] Cleared Team Aqua at Weather Institute (Shelly etc), got Castform (sent to PC), beat May on R119 -> HM02 Fly. Golem learned Earthquake. Party: Golem L39, Krookodile L40, Marowak L39, Sandslash L39, Dugtrio L35, Dudunsparce L38. Next: Steven on Route 120 (Devon Scope), then Fortree Gym (Winona).
+- [7:31, 5 badges, Route120] (auto) Caught: STUNFISK_GALAR:34. Party: SANDSLASH:40 GOLEM:40 KROOKODILE:41 MAROWAK:40 DUDUNSPARCE_TWO_SEGMENT:38 DUGTRIO:35.
+- [7:58, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DUDUNSPARCE_TWO_SEGMENT:42 GOLEM:43 KROOKODILE:43 MAROWAK:42 SANDSLASH:42 DUGTRIO:37. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [8:02, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [8:02, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DUDUNSPARCE_TWO_SEGMENT:42 GOLEM:44 KROOKODILE:44 MAROWAK:43 SANDSLASH:43 DUGTRIO:38.
+- [8:03, 6 badges, FortreeCity_Gym] [7:56, 6 badges, FortreeCity] Beat Winona -> FEATHER BADGE (6). Got TM92 Brave Bird. Dugtrio learned Dig (replaced Sucker Punch), Krookodile learned Earthquake (replaced Bite). Team: Golem L44, Krookodile L44, Marowak L43, Sandslash L43, Dudunsparce L42, Dugtrio L38. Money ~14k. No Poke Balls (Fortree has none; buy at Petalburg/Oldale Mart). Next: Victory Road / Ever Grande (Elite Four, Wallace/Steven). Keep Ground team; Brave Bird TM is Flying, not ground-typed for team.
+- [8:41, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

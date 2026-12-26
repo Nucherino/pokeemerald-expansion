@@ -12,7 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 2 | 1.3 | 1.0 | 5.0 |
 | FLANNERY | 3 | 3 | 1.0 | -3.7 | 4.0 |
 | NORMAN | 3 | 3 | 1.0 | -1.0 | 0.0 |
-| WINONA | 2 | 0 | 2.0 | -0.5 | 8.0 |
+| WINONA | 3 | 1 | 1.7 | 0.0 | 13.7 |
 
 ## ground-average-0-r3x54
 
@@ -88,3 +88,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (-1 above; before: 0 wild, 17 trainers, 24 min)
   - SANDSLASH:33 GRAVELER:32 MAROWAK:32 KROKOROK:33 DUNSPARCE:30 DUGTRIO:27
   - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+1 above; before: 25 wild, 49 trainers, 250 min)
+  - DUDUNSPARCE_TWO_SEGMENT:42 GOLEM:43 KROOKODILE:43 MAROWAK:42 SANDSLASH:42 DUGTRIO:37
+  - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
