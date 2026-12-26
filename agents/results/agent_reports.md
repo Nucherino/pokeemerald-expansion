@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 12:20
+# Agent reports, Dec 26 12:35
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -7,7 +7,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### flying-average-0-r3x54 (8 badges, playing)
 - **8:50 SealedChamber_InnerRoom**: In SEALED CHAMBER INNER ROOM, facing the back wall and pressing A, the message shows as garbled characters ("ÊÉëàì ÂçÛÌà +ÀÉßçëÎわ ßÀàì...") before the readable line "It sounded as if a door opened somewhere far away." Also, using DIG from the outer room's menu asked to escape to UNDERWATER (it moved me to 9,3 and didn't open the wall).
 
-### flying-average-1-r3x54 (8 badges, playing)
+### flying-average-1-r3x54 (8 badges, done)
 - **0:13 PetalburgCity_PokemonCenter_1F**: During Wally's catching tutorial in Petalburg Gym (Route 102 battle), I threw a Poké Ball at the wild Hoothoot and got "Gotcha! Hoothoot was caught!" but afterwards the Hoothoot is in neither my party (only Gligar and Hawlucha) nor the Pokémon Center PC. The Pokémon seems to have vanished.
 
 ## Issues (6)
@@ -16,7 +16,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:29 MossdeepCity_PokemonCenter_1F**: Seafloor Cavern Room1: the tool said the boulders were a puzzle and took them off the map, so the push puzzle was skipped (Room1 and Room9 were reached without pushing). Worth checking the boulder room still works for a player who pushes them by hand.
 - **8:05 PetalburgCity_PokemonCenter_1F**: Roxanne's rematch (Rustboro) is very hard for an all-Flying team: five of six are Rock-based, Omastar's Ice Beam KOd Hawlucha in one hit (4x), and Aerodactyl's Stone Edge crits took out Noivern, Togekiss and Pidgeot. Our TMs Earthquake, Hydro Pump and Phantom Force are all 'not compatible' with every team member, so the only good counters are Steel Wing and Flying Press. Two losses in a row; consider a Ground/Water-capable flyer option or an easier rematch.
 
-### flying-average-1-r3x54 (8 badges, playing)
+### flying-average-1-r3x54 (8 badges, done)
 - **4:55 MagmaHideout_2F_1R**: Magma Hideout wild Staraptor (Normal/Flying, Lv42) used Agility then a strong attack and one-shot-ish a Hawlucha L42 at 122/138 HP in a single turn; wild flyers here hit hard for their level. Also a wild Oricorio Baile fainted from my attack at 13% before I could throw a ball, so weaken less than that.
 - **9:25 FortreeCity_PokemonCenter_1F**: Rematch with Winona (Dodrio, Skarmory, Tropius, Pelipper, Swellow, Altaria, all Lv56) beat our Lv60-65 flying team in 21 turns with auto play. Flying type is resisted by most of her team, and Mega Pidgeot still could not win; a monotype flyer has few good answers to flying-type leaders.
 
@@ -26,7 +26,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (20)
+## Reviews (22)
 
 ### flying-average-0-r3x54 (8 badges, playing)
 - **0:39 RustboroCity_Gym**: 6/10: Getting the Stone Badge felt good, but Roxanne's Nosepass and Dwebble made a Flying-only team feel weak. Rock types resist Flying and Rock Throw hits Flying 2x, so Hoothoot died to one hit and Hawlucha (Fighting/Flying) had no real Fighting move to use. The team felt strong only when Water Gun was in play. Exp Share spread the XP nicely and the healing trips in Rustboro were easy.
@@ -37,12 +37,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:53 MossdeepCity_Gym**: 8/10 for the Mossdeep gym: the trainers strung out before the twins are a long Psychic gauntlet (Slowking, Gardevoir, Espeon, Medicham), and Psychic hits flying types for big damage, so a monotype flyer team loses HP fast and needs a heal between rooms. The twins' double battle was a tough, satisfying fight, and Calm Mind plus the Mind Badge make a good reward. The heal-and-return loop works well, though the walk back to the Center is long.
 - **7:22 SootopolisCity_PokemonCenter_1F**: 8/10 Juan's gym was a fun, theatrical boss fight with a clear flying-themed troupe, and getting the Rain Badge after Wallace's HM handover felt like a satisfying climax. Togekiss and Corviknight both fainted against Juan's six (Crawdaunt through Kingdra, all around Lv51-54), so the gym leaders still hit hard for a flying-only team, though the auto battle carried it. The League's new requirement (three legendaries plus four Gym Leaders vouching at a rematch) is a nice story hook but is announced only in passing as a line of dialogue, so it's easy to miss.
 
-### flying-average-1-r3x54 (8 badges, playing)
+### flying-average-1-r3x54 (8 badges, done)
 - **2:27 LavaridgeTown_PokemonCenter_1F**: 8/10 after four badges. The flying-only restriction makes each gym feel like a real choice, and Gligar plus the Hawluchas carry well. Flannery was harder than expected: three of six Pokémon fainted under auto play, so Fire types hit the flyers harder than the type chart suggests. Messages like "Hawlucha did not learn Taunt" repeat during battles and clutter the screen. Maxie's team was an easy fight and the Magma storyline on Mt Chimney was a nice moment.
 - **2:51 PetalburgCity_PokemonCenter_1F**: 8/10 after five badges. Norman's Spinda, Vigoroth, Kecleon, Linoone and Slaking took three of my six flyers down under auto play, so the Balance Badge fight felt like a real test. The flying-only rule keeps every gym a choice, and the story beats (Wally, Dad's Surf HM, Mt Chimney) keep the pace. The Pokémon Center stop before each gym is needed every time, which is fine. Flannery's and Norman's fights were the most fun to plan for.
 - **4:10 FortreeCity_Mart**: 8/10. The Flying-type run is satisfying: Hawlucha, Swellow and Noctowl hit hard and Gligar carries well, and Winona's Dodrio/Skarmory/Tropius team went down in one auto battle without much risk. The stretch from Lavaridge to Fortree was mostly fine, with the Heat, Balance and Feather badges coming steadily. What dragged was the long walk-and-heal loop and auto-picked moves (Jumpluff learned U-Turn over Leech Seed, and an earlier auto battle picked Acrobatics over Sleep Powder), which I had to fix by hand. The team felt powerful against bosses: the gym leaders were beatable, though the whole party often faints together in gyms, which suggests the bosses hit harder than the level curve implies.
 - **5:57 MossdeepCity_Gym**: 8/10 for the run so far. The flying-only theme is fun and the Mossdeep twins were a good double battle, though the gym made you walk through a long line of trainers before the leaders. Hawlucha and Noctowl carried well against Psychic. The team felt powerful against bosses.
 - **7:31 SootopolisCity_Gym_1F**: 8/10. The Sky Pillar trials (Skarmory, Pidgeot, Togekiss guardians) and the Juan gym made the stretch feel like a real story beat, and an all-Flying team with Mega Pidgeot is a fun identity to play. What dragged: the boss fight was a long grind, Juan's Hyper Potion spam on Whiscash undid a lot of damage, and the team was battered by Ice Beam and Rock moves that hit Flying types 2x. Team felt powerful for most fights but fragile against Ice and Rock; Mega Pidgeot and Noctowl's Moonblast carried the second half. Confusing: the Sky Pillar requirements were only clear after the Wallace quiz, and it was not obvious the Sootopolis gym needs a fight at full strength later.
+- **11:17 EverGrandeCity_HallOfFame**: 8/10 A flying-only run through the Elite Four felt powerful: Gligar's Swords Dance and Noctowl's Moonblast carried the Drake fight, and bosses were beatable with a well-levelled team. The Elite Four lost some tension since there is no Pokémon Center between rooms, and Drake's Mega Salamence and Appletun hit hard enough to drop a team member each time. Glacia, Phoebe and Sidney were fine. The Hall of Fame sequence works and reads well.
+- **11:18 LittlerootTown_BrendansHouse_2F**: 8/10. I took over at the Hall of Fame, so I only saw the end of this run and judge it from the state and the notes. The team of Noctowl, Hawlucha, Pidgeot, Skarmory, Gligar and Swellow reached about level 70 to 78 and cleared the Elite Four and Champion Wallace, and the Flying-type theme gave them strong Brave Bird, Air Slash and Aerial Ace coverage. The best part was the Elite Four run: Drake's Dragonite and Salamence fell to clean Moonblast, Flying Press and Swords Dance plus Acrobatics, so the bosses felt beatable with thought rather than luck. The weakest part is that the run was mostly played by auto, so the boss fights were settled by a single tool call each and I could not feel the tension of them. The Wallace fight, which needed a Mega Gyarados from the opponent, looked fair. Overall the team felt powerful against the strong bosses, and the monotype constraint was clearly rewarding.
 
 ### flying-average-2-r3x54 (8 badges, done)
 - **1:06 DewfordTown_Gym**: 8/10. The flying monotype feels fun and the early route is well paced: Team Aqua's chase, Mr. Briney's boat and the rival rematch all feel like story beats. Brawly's gym was easy for a team around level 19, so the gym leaders may need more bite for flying teams. Electric attacks hit my flying team hard (Raichu's Thunderbolt took out Hawlucha in one hit), and that felt like the main risk so far. Overall it felt satisfying and I was never lost for long.
@@ -63,7 +65,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **2:50 LavaridgeTown_Gym_1F**: Bag screen (START > BAG): the pocket tabs are tiny unlabelled icons across the top, and only the current pocket's name (ITEMS) is shown, so you must press LEFT/RIGHT to discover which pocket holds TMs or Key Items. The list also only shows about eight rows with a small down-arrow, and the item description box is cramped. A clearer version would print all pocket names as text tabs, and show the item count and a scroll position, e.g. '3/20'.
 - **5:53 MossdeepCity_Gym**: The party summary after a battle only lists HP and the moves in a cramped list; the move-learn prompt makes you read a long instruction ("DOWN moves the cursor; the fifth line is the new move") to decline. A clear Yes/No "Forget a move? Keep Hypnosis?" would be easier.
 
-### flying-average-1-r3x54 (8 badges, playing)
+### flying-average-1-r3x54 (8 badges, done)
 - **2:27 LavaridgeTown_PokemonCenter_1F**: Battle auto-play messages "X did not learn Y" repeat for every move a Pokémon skips at level-up, and they show after the battle ends. Also, the heal from the Pokémon Center's PC step asks Yes/No about resting after a heal, which is extra pressing. Suggest hiding the skipped-move messages or collapsing them into one line.
 - **4:10 FortreeCity_Mart**: Party screen (START > POKéMON, the 'Choose a POKéMON' list): it shows each Pokémon's type tags but the HP appears only as a small bar and the 'FNT' tag, so it is hard to see at a glance which Pokémon are low. The type labels are small and the Gligar 'GRO' tag is cut short. A clearer version would show the HP number (e.g. 114/114) and the level in a larger font, and colour the HP bar by health (green, yellow, red).
 - **7:31 SootopolisCity_Gym_1F**: Start menu: the entries are only the words POKéDEX, POKéMON, BAG, POKéNAV, the trainer's name (shown as 'Aaa'), SAVE and OPTION, with no hint of what the trainer's name entry is or what the Quests line in the corner means. Trainer name entry is hard to find, so a labelled 'TRAINER CARD' and an icon per entry would make it clearer and more modern. I did not open Options (kept to the rules).
@@ -80,7 +82,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:39 CaveOfOrigin_B1F**: Wallace asks where LUGIA is (choices: Cave of Origin, Mt. Pyre, Sky Pillar, Don't remember) and keeps repeating the question; I don't know which place to pick to move the story on.
 - **8:59 DesertRuins**: Desert Ruins on Route 111: the door north at (8,20) is blocked by a sealed inscription; how do I reach the sleeping Regirock (legend #3)?
 
-### flying-average-1-r3x54 (8 badges, playing)
+### flying-average-1-r3x54 (8 badges, done)
 - **4:44 LavaridgeTown_PokemonCenter_1F**: Where is the Team Magma hideout after Mt. Pyre: the quest says ride the cable car up Mt. Chimney, walk down Jagged Pass, and the Magma Emblem opens the hideout where Maxie is on its lowest floor. Where do I go?
 - **7:39 CaveOfOrigin_1F**: Legends quest says one legendary rests in the Cave of Origin in Sootopolis City, but I cannot find it on Cave of Origin 1F or B1F, and B2F is not reachable on foot.
 - **7:56 Underwater_MarineCave**: Storm cave legend on Route 105: I am in Underwater_MarineCave (dead end, dark water at the north end) after diving at Underwater_Route105, but nothing happens when I interact or walk north. Where is the storm cave legend hidden?

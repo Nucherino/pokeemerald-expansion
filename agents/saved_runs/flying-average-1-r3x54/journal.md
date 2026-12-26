@@ -78,3 +78,45 @@
 - [8:58, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
 - [8:59, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: PIDGEOT:60 HAWLUCHA:62 SWELLOW:61 GLIGAR:66 SKARMORY:59 NOCTOWL:64. Theirs: GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
 - [9:03, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:08, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: PIDGEOT:60 HAWLUCHA:63 SWELLOW:62 GLIGAR:67 SKARMORY:60 NOCTOWL:64. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:12, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:12, 8 badges, PetalburgCity_PokemonCenter_1F] [9:10, Petalburg] Rematches won: Flannery, Wattson, Norman (3 of 4 leaders). Next: one more rematch (Winona at Fortree is closest by fly), then Victory Road. Pidgeot is Mega-capable (mega stone via Mega Ring).
+- [9:20, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: PIDGEOT:60 HAWLUCHA:63 SWELLOW:63 GLIGAR:67 SKARMORY:60 NOCTOWL:65. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [9:24, 8 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_5: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58. Party: PIDGEOT:60 HAWLUCHA:64 SWELLOW:63 GLIGAR:68 SKARMORY:60 NOCTOWL:65.
+- [9:33, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: PIDGEOT:60 HAWLUCHA:64 SWELLOW:63 GLIGAR:68 SKARMORY:60 NOCTOWL:65. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:35, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:36, 8 badges, DewfordTown_PokemonCenter_1F] [9:37, Dewford] Rematches done: Flannery, Wattson, Norman, Brawly (4 of 4 leaders). Winona rematch LOST (Dodrio/Skarmory/Tropius/Pelipper/Swellow/Altaria Lv56, reported). Next: Victory Road -> Ever Grande -> League. Party: Pidgeot L60 (mega), Hawlucha L64, Swellow L63, Gligar L68, Skarmory L61, Noctowl L66.
+- [9:54, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:59, 8 badges, VictoryRoad_B2F] (auto) Caught: FLAMIGO:61. Party: SKARMORY:62 HAWLUCHA:65 SWELLOW:65 GLIGAR:70 PIDGEOT:61 NOCTOWL:66.
+- [10:10, 8 badges, VictoryRoad_B2F] (auto) Caught: GYARADOS:61. Party: PIDGEOT:62 HAWLUCHA:66 SWELLOW:66 SKARMORY:63 NOCTOWL:67 GLIGAR:71.
+- [10:15, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to KATELYNN: GARDEVOIR:55 SLAKING:55. Party: SWELLOW:66 HAWLUCHA:67 PIDGEOT:62 SKARMORY:64 NOCTOWL:67 GLIGAR:71.
+- [10:29, 8 badges, EverGrandeCity_PokemonLeague_1F] [10:30, 8 badges, EverGrandeCity_PokemonLeague] Beat rival May (Electrode/Morpeko/Electivire/Mega Raichu X). Bought 6 Revive + 4 Full Restore at League Mart. Healed. Next: Elite Four (Katelynn lost earlier at E4 entry - Gardevoir/Slaking L55 seen). Party: Swellow, Hawlucha, Pidgeot(mega), Skarmory, Noctowl, Gligar.
+- [10:29, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: NOCTOWL:68 HAWLUCHA:69 PIDGEOT:63 SKARMORY:65 GLIGAR:73 SWELLOW:67. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [10:32, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: NOCTOWL:69 HAWLUCHA:70 PIDGEOT:64 SKARMORY:65 GLIGAR:73 SWELLOW:68. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL_MEGA:68.
+- [10:32, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:33, 8 badges, EverGrandeCity_SidneysRoom] [10:35] Elite Four 1/4: SIDNEY beaten with Swellow (Air Slash/Brave Bird). Team healed. Next: PHOEBE, then Glacia, Drake, Champion Wallace.
+- [10:33, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: NOCTOWL:69 HAWLUCHA:70 PIDGEOT:64 SKARMORY:65 GLIGAR:73 SWELLOW:68. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [10:38, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:39, 8 badges, EverGrandeCity_PhoebesRoom] [10:40] Elite Four 2/4: PHOEBE beaten (auto). Next: GLACIA, DRAKE, WALLACE.
+- [10:39, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: NOCTOWL:69 HAWLUCHA:71 PIDGEOT:64 SKARMORY:65 GLIGAR:74 SWELLOW:68. Theirs: BEARTIC:58 DELIBIRD:58 CLOYSTER:61 WALREIN:62 LAPRAS:62 GLALIE:65.
+- [10:42, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:43, 8 badges, EverGrandeCity_GlaciasRoom] [10:44] Elite Four 3/4: GLACIA beaten (auto). Next: DRAKE, then WALLACE (champion).
+- [10:43, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: NOCTOWL:69 HAWLUCHA:71 PIDGEOT:65 SKARMORY:66 GLIGAR:74 SWELLOW:68. Theirs: DRAMPA:64 APPLETUN:64 DRAGONAIR:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71.
+- [10:48, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: DRAMPA:64 APPLETUN:64 DRAGONAIR:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71. Party: NOCTOWL:69 HAWLUCHA:72 PIDGEOT:65 SKARMORY:66 GLIGAR:74 SWELLOW:69.
+- [10:48, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: NOCTOWL:69 HAWLUCHA:72 PIDGEOT:65 SKARMORY:66 GLIGAR:74 SWELLOW:69. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [10:51, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:51, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: NOCTOWL:69 HAWLUCHA:72 PIDGEOT:66 SKARMORY:66 GLIGAR:75 SWELLOW:69. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [10:56, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to PHOEBE: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69. Party: NOCTOWL:69 HAWLUCHA:73 PIDGEOT:66 SKARMORY:66 GLIGAR:75 SWELLOW:69.
+- [10:57, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: NOCTOWL:69 HAWLUCHA:73 PIDGEOT:66 SKARMORY:66 GLIGAR:75 SWELLOW:69. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [10:59, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:00, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: NOCTOWL:69 HAWLUCHA:74 PIDGEOT:67 SKARMORY:67 GLIGAR:75 SWELLOW:70. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:03, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: NOCTOWL:70 HAWLUCHA:74 PIDGEOT:67 SKARMORY:67 GLIGAR:76 SWELLOW:70. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:05, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:06, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: NOCTOWL:70 HAWLUCHA:74 PIDGEOT:67 SKARMORY:67 GLIGAR:76 SWELLOW:71. Theirs: BEARTIC:58 DELIBIRD:58 CLOYSTER:61 WALREIN:62 LAPRAS:62 GLALIE:65.
+- [11:09, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:09, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: NOCTOWL:70 HAWLUCHA:75 PIDGEOT:67 SKARMORY:67 GLIGAR:76 SWELLOW:71. Theirs: DRAMPA:64 APPLETUN:64 DRAGONAIR:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71.
+- [11:12, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:13, 8 badges, EverGrandeCity_DrakesRoom] [Elite Four 4/4 done] Beat PHOEBE (auto), GLACIA (auto), DRAKE (turn by turn: Moonblast on Dragonite, Flying Press on Appletun, Gligar Swords Dance + Acrobatics on Salamence). Next: WALLACE champion.
+- [11:13, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: NOCTOWL:71 HAWLUCHA:75 PIDGEOT:68 SKARMORY:68 GLIGAR:77 SWELLOW:72. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71.
+- [11:17, 8 badges, EverGrandeCity_HallOfFame] [Champion beaten, Hall of Fame reached, credits rolling] Wallace beaten by auto (Wailord, Tentacruel, Ludicolo, Seaking, Milotic, Gyarados; Mega Gyarados). Run finished.
+- [11:18, 8 badges, LittlerootTown_BrendansHouse_2F] Run finished: Champion, Hall of Fame reached at 11:17 play time 11:18, 8 badges. Final team: Noctowl L71, Hawlucha L75, Pidgeot L68 (Pidgeotite), Skarmory L68, Gligar L78, Swellow L72. Reviewed the game as 8/10. Run is over; no further play needed.

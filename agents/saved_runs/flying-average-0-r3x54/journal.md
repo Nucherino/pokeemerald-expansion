@@ -92,3 +92,5 @@
 - [8:25, 8 badges, Route119] (auto) Caught: MANTINE:59. Party: CORVIKNIGHT:63 NOCTOWL:61 NOIVERN:59 HAWLUCHA:61 PIDGEOT:58 TOGEKISS:60.
 - [8:26, 8 badges, Route119_WeatherInstitute_2F] [8:26] Weather Institute scientist: heavy rain over Route 125; SURF there and DIVE at the dark water (storm cave). Caught Mantine (Water/Flying) into PC Box1.
 - [8:44, 8 badges, MarineCave_End] (auto) Caught: ARTICUNO:55. Party: PIDGEOT:59 NOCTOWL:63 NOIVERN:60 HAWLUCHA:62 TOGEKISS:61 CORVIKNIGHT:64.
+- [9:11, 8 badges, Route111] (auto) Caught: MANDIBUZZ:61. Party: PIDGEOT:60 NOCTOWL:64 NOIVERN:61 HAWLUCHA:63 TOGEKISS:62 CORVIKNIGHT:65.
+- [9:12, 8 badges, Route111] Mistake: used the LAST MASTER BALL on a wild Mandibuzz (weaken=false) by accident. Don't Master Ball non-legends. Legend 3 of 3 must be caught with a normal ball after weakening (or the Regi trio via ball). Mandibuzz is in PC Box1.

@@ -22,12 +22,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY rematch | 3 | 2 | 1.0 | 6.5 | 9.0 |
 | WINONA rematch | 3 | 2 | 1.0 | 4.0 | 3.5 |
 | WATTSON rematch | 2 | 2 | 1.0 | 7.0 | 3.0 |
+| SIDNEY | 2 | 2 | 2.0 | 5.0 | 7.5 |
+| PHOEBE | 2 | 2 | 2.0 | 5.0 | 0.0 |
+| GLACIA | 2 | 2 | 1.5 | 9.0 | 0.0 |
+| DRAKE | 2 | 1 | 1.5 | 3.5 | 0.0 |
+| WALLACE | 2 | 2 | 1.0 | 4.0 | 0.0 |
 | JUAN rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
-| SIDNEY | 1 | 1 | 1.0 | 3.0 | 8.0 |
-| PHOEBE | 1 | 1 | 1.0 | 3.0 | 0.0 |
-| GLACIA | 1 | 1 | 1.0 | 7.0 | 0.0 |
-| DRAKE | 1 | 1 | 1.0 | 2.0 | 0.0 |
-| WALLACE | 1 | 1 | 1.0 | 2.0 | 0.0 |
 
 ## flying-average-0-r3x54
 
@@ -124,6 +124,39 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY rematch, try 1: won** (+10 above; before: 0 wild, 1 trainers, 8 min)
   - PIDGEOT:60 HAWLUCHA:64 SWELLOW:63 GLIGAR:68 SKARMORY:60 NOCTOWL:65
   - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **SIDNEY, try 1: won** (+5 above; before: 7 wild, 16 trainers, 56 min)
+  - NOCTOWL:69 HAWLUCHA:70 PIDGEOT:64 SKARMORY:65 GLIGAR:73 SWELLOW:68
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL_MEGA:68
+- **PHOEBE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - NOCTOWL:69 HAWLUCHA:70 PIDGEOT:64 SKARMORY:65 GLIGAR:73 SWELLOW:68
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - NOCTOWL:69 HAWLUCHA:71 PIDGEOT:64 SKARMORY:65 GLIGAR:74 SWELLOW:68
+  - against BEARTIC:58 DELIBIRD:58 CLOYSTER:61 WALREIN:62 LAPRAS:62 GLALIE:65
+- **DRAKE, try 1: lost** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - NOCTOWL:69 HAWLUCHA:71 PIDGEOT:65 SKARMORY:66 GLIGAR:74 SWELLOW:68
+  - against DRAMPA:64 APPLETUN:64 DRAGONAIR:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71
+- **SIDNEY, try 2: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - NOCTOWL:69 HAWLUCHA:72 PIDGEOT:65 SKARMORY:66 GLIGAR:74 SWELLOW:69
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: lost** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - NOCTOWL:69 HAWLUCHA:72 PIDGEOT:66 SKARMORY:66 GLIGAR:75 SWELLOW:69
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **SIDNEY, try 3: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - NOCTOWL:69 HAWLUCHA:73 PIDGEOT:66 SKARMORY:66 GLIGAR:75 SWELLOW:69
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 3: won** (+7 above; before: 0 wild, 0 trainers, 2 min)
+  - NOCTOWL:70 HAWLUCHA:74 PIDGEOT:67 SKARMORY:67 GLIGAR:76 SWELLOW:70
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - NOCTOWL:70 HAWLUCHA:74 PIDGEOT:67 SKARMORY:67 GLIGAR:76 SWELLOW:71
+  - against BEARTIC:58 DELIBIRD:58 CLOYSTER:61 WALREIN:62 LAPRAS:62 GLALIE:65
+- **DRAKE, try 2: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - NOCTOWL:70 HAWLUCHA:75 PIDGEOT:67 SKARMORY:67 GLIGAR:76 SWELLOW:71
+  - against DRAMPA:64 APPLETUN:64 DRAGONAIR:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71
+- **WALLACE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - NOCTOWL:71 HAWLUCHA:75 PIDGEOT:68 SKARMORY:68 GLIGAR:77 SWELLOW:72
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71
 
 ## flying-average-2-r3x54
 

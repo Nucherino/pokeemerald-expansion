@@ -1,2 +1,3 @@
 - [6:13, 7 badges, SeafloorCavern_Entrance] At Seafloor Cavern (underwater, reached by Dive from Route 128) there is only a small room with the stolen submarine hull blocking the top; the quest log still says to find Team Aqua at the Seafloor Cavern. Where do I go next?
 - [6:39, 7 badges, CaveOfOrigin_B1F] Wallace asks where LUGIA is (choices: Cave of Origin, Mt. Pyre, Sky Pillar, Don't remember) and keeps repeating the question; I don't know which place to pick to move the story on.
+- [8:59, 8 badges, DesertRuins] Desert Ruins on Route 111: the door north at (8,20) is blocked by a sealed inscription; how do I reach the sleeping Regirock (legend #3)?
