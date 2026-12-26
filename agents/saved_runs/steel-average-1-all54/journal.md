@@ -63,3 +63,7 @@
 - [8:00, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [8:00, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: TINKATON:46 KINGAMBIT:53 KLEFKI:50 DOUBLADE:52 KLINKLANG:52 LUCARIO:49.
 - [8:01, 7 badges, MossdeepCity_Gym] [~8:00, 7 badges, MossdeepCity_Gym] Won MIND BADGE from Tate&Liza (auto, Claydol/Xatu/Grumpig/Gardevoir/Lunatone/Solrock). Got TM45 Calm Mind. Party: Tinkaton L46, Kingambit L52, Klefki L49, Doubladé L51, Klinklang L52, Lucario L48. Next: Sootopolis / Victory Road per state.
+- [8:06, 7 badges, MossdeepCity_SpaceCenter_2F] [8:06, 7 badges, MossdeepCity_SpaceCenter_2F] Took over run (steel-average-1-all54). Team Magma raiding Space Center; Steven upstairs, join him vs Maxie. Party: Tinkaton L46, Kingambit L54, Klefki L50, Doubladé L52, Klinklang L52, Lucario L49.
+- [8:10, 7 badges, MossdeepCity_StevensHouse] [8:10, 7 badges, MossdeepCity_StevensHouse] Won Space Center vs Maxie/Tabitha with Steven (Kingambit+Lucario did it). Got HM08 Dive from Steven. Next: Sootopolis gym (8th badge), then Victory Road / League.
+- [8:28, 7 badges, Route127] [8:28, 7 badges, Route127] Took over run again (steel-average-1-all54). Party: Klinklang L54, Kingambit L56, Klefki L51, Doubladé L53, Lucario L50, Tinkaton L48. Next: Dive on Route 128 to Seafloor Cavern (Team Aqua), then Sootopolis gym (8th badge).
+- [8:32, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

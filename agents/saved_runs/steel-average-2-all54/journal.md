@@ -62,3 +62,9 @@
 - [7:00, 6 badges, Route121] (auto) Caught: DUGTRIO_ALOLA:41. Party: TOGEDEMARU:40 PERRSERKER:44 BISHARP:43 BRONZONG:41 MAGNETON:45 KLINKLANG:44.
 - [7:14, 6 badges, LilycoveCity_PokemonCenter_1F] [7:15, 6 badges, Lilycove PC] Healed. Mt Pyre summit: Archie took Red Orb, got Magma Emblem. Next: Jagged Pass below Mt Chimney (Team Magma). Missed catching Scizor (fainted it with Zing Zap — use a ball at low HP next time).
 - [7:40, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [8:04, 6 badges, SlateportCity_Harbor] Took over run at 8:04 play time, Slateport Harbor, 6 badges. Team: Klinklang L50, Perrserker L48, Kingambit L47, Bronzong L45, Magneton L49, Togedemaru L45. Next: Team Aqua hideout in Lilycove cove (Surf), then Mossdeep, badges 7 and 8.
+- [8:35, 6 badges, MossdeepCity_Gym] [8:33, 6 badges, Mossdeep] Took over run. Beat Hannah and Sylvia in Mossdeep Gym (Espeon fight). Healed at Mossdeep PC. Now heading to Tate and Liza (gym leaders, twins) for badge 7.
+- [8:35, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: MAGNETON:52 PERRSERKER:50 KINGAMBIT:49 BRONZONG:47 KLINKLANG:52 TOGEDEMARU:46. Theirs: CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52.
+- [8:38, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [8:38, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: MAGNETON:54 PERRSERKER:52 KINGAMBIT:50 BRONZONG:48 KLINKLANG:52 TOGEDEMARU:47.
+- [8:38, 7 badges, MossdeepCity_Gym] [~8:40, 7 badges (MIND from Tate&Liza), Mossdeep Gym] Badge 7 won vs Tate&Liza (Claydol, Xatu, Solrock, Gardevoir, Grumpig, Lunatone). Got TM45 Calm Mind. Next: Badge 8 (Sootopolis? check Next in state), Team Aqua hideout in Lilycove cove via Surf. Klefki guardian at Rusturf Tunnel (Route 116) is a Jasmine errand.

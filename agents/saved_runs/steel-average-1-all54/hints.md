@@ -1,3 +1,4 @@
 - [0:05, 0 badges, Route103] After getting the starter, the rival (Birch's child) should meet me on Route 103 north of Oldale, but I walked the route and nobody challenged me yet. Where does the rival trigger?
 - [0:41, 1 badges, Route104_MrBrineysHouse] Team Aqua stole Devon's goods and the quest says chase the thief east along Route 116, but Verdanturf and Dewford are blocked by field moves I don't have. Where do I go next?
 - [1:43, 2 badges, Route110] Team Aqua members stand in a row on Route 110 at (7-10, 82-83), block the road north to Mauville City, talk but never start a battle; the Next line says to get DEVON's goods to Captain Stern in Slateport first.
+- [8:31, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern (a tiny sealed area with a submarine, the sprites of rival Brendan at the top), I cannot find Team Aqua or the next step; the quest log still says Dive on Route 128 to reach the Seafloor Cavern.
