@@ -1,14 +1,17 @@
-# Agent reports, Dec 26 00:09
+# Agent reports, Dec 26 00:24
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (2)
 
-### poison-average-0-all54 (7 badges, playing)
+### poison-average-0-all54 (8 badges, playing)
 - **1:29 DewfordTown_Gym**: In the Brawly gym battle the foe was shown as MEDITITE Lv14 on the battle screen, but after one turn the messages said "The opposing Hawlucha used Hone Claws" and the foe was listed as HAWLUCHA Lv14 [FIGHTING/FLYING]. Then Brawly sent out MAKUHITA. The name/species seems to be mixed up: the Meditite fight was either swapped or displayed wrong.
 - **7:32 MossdeepCity_Gym**: Quest log said "Capt. Stern at Slateport Harbor (sea to Mossdeep)" but no Captain Stern is at Slateport Harbor or in Stern's Shipyard (1F/2F checked). The next step actually was Team Aqua's Matt in the Lilycove cove hideout, so the log was misleading.
 
-## Issues (5)
+## Issues (6)
+
+### poison-average-0-all54 (8 badges, playing)
+- **9:14 Route130**: catch(pokemon="wild") walked into and caught the nearest wild Pelipper (not Poison type) with 4 Ultra Balls before I could aim at the Qwilfish. Pelipper is not our type; the catch should refuse non-Poison targets, or the tool should say which wild Pokemon it is about to engage before throwing balls.
 
 ### poison-average-1-all54 (7 badges, playing)
 - **1:04 RustboroCity_Gym**: Roxanne's gym: Geodude L11 (rock/ground) beat our whole team (Nidorino L16, Nidoran F L14, Ekans L13). Poison moves are resisted by rock/ground (Poison Sting 0.25x, Peck and Scratch 0.5x), and Geodude's Rock Tomb hits for ~10-12 each turn while it Defense-Curls and out-heals with Potions. For an all-poison run, Roxanne needs a plan: either a rock-hitting ground/ bug/ or the team has to be far above level 16 to win before the gym.
@@ -21,9 +24,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (18)
+## Reviews (19)
 
-### poison-average-0-all54 (7 badges, playing)
+### poison-average-0-all54 (8 badges, playing)
 - **0:50 RustboroCity_Gym**: First Badge after a loss: the lost fight was fair because Roxanne's Rock team resists Poison, so I had to train up and rely on Ivysaur's Grass moves. Janine's Water Pulse TM was a nice touch, though it only fit Nidoran, which felt limited for a Poison-only run. Route 116's wild and trainer battles were easy to train on and gave a good level climb. The Poison-only restriction makes Rock and Ground gyms the main test, so it reads as a fun challenge.
 - **1:29 DewfordTown_Gym**: Score 4/5. Since Roxanne the stretch has been fun: Granite Cave and the Dewford sail gave new catches, and Brawly's gym was a real fight with a Bulk Up and Super Potion to work through. Dragging parts: the one-at-a-time grind for a poison-only team is slow, and there are few poison Pokémon before Route 104/105, so the team needs a lot of training to keep up. Confusing: the gym leader's team seemed to change mid-battle (Meditite, then Hawlucha, then Makuhita), see the bug report. Being all-poison feels good: Poison/Flying and Poison/Fighting matchups are interesting, and Zubat's resistance to Fighting was a nice surprise. Ivysaur and Nidorina carried the team.
 - **2:22 MauvilleCity_PokemonCenter_1F**: Badge 3 review: Wattson's gym was an easy win with poison and grass types against electric foes, and the team came together nicely. The Route 110 Treecko fight with a Slowbro and Alakazam was harsh though, since we had no answer to Psychic types early.
@@ -31,6 +34,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:09 PetalburgCity_WallysHouse**: Badge 5 (Balance) from Norman: his Delcatty, Loudred, Kecleon, Linoone and Slaking were beatable with Venusaur and the poison team, auto played it in 22 turns. The gym is a maze of rooms with many trainers and the boss feels like the reward at the end. Wild Slowbro-Galar on Route 111 took a few turns and got away after I knocked it out, which felt fair. Poison types are fun to build on, but this run had to heal a lot between fights.
 - **5:30 FortreeCity_Gym**: 6/10 for the Fortree gym stretch with a poison-only team: the trainers hit hard but winnable, and Winona's team (Jumpluff, Chatot, Swablu, Tropius, Pelipper, Swellow) was a long 36-turn grind on auto. Poison is neutral to most flying types so the fights are slow; the gym's tree-maze layout with trainers on sight adds walking. Healing and the Pokémon Center nearby make it painless.
 - **7:32 MossdeepCity_Gym**: 8/10. Tate and Liza's double battle is fun, and Janine's Crunch TM as a counter to Psychic is a nice touch for a monotype run. The gym gauntlet of many trainers before the leaders wore Venusaur and Muk down fast, so it needed several Pokémon Center trips. Finding the next step relied on a hint, since the quest log pointed at Captain Stern, who I could not find in Slateport.
+- **9:42 SootopolisCity_PokemonCenter_1F**: 8/10 so far. The monotype framing is strong: the three Monotype trials (Toxicroak, Gengar, Dragalge) gave each poison-type catch a real reason to exist, and Crobat/Toxtricity carried the run without feeling like a grind. Juan's Gym was a fun, flavorful finish with a clear Rain Badge reward and a good line about the troupe. The Drapion catch and ball-missing moments made catching feel tense in a good way, though wild poison catches are expensive in balls. Victory Road now asks for three legendaries and four gym-leader rematches, which is a surprise after the badge; the requirements are clearly listed in the quest log, which helps.
 
 ### poison-average-1-all54 (7 badges, playing)
 - **1:52 RustboroCity_Gym**: Score 3/5. Beating Roxanne was satisfying but took three tries, and the Poison type is badly matched against Rock and Ground gyms: most of my moves were "not very effective" and I leaned on Potions to stall. Route 104 and Petalburg Woods gave a fun early catch loop with Nidoran and Ekans, and the Exp Share kept the back row growing. The monotype rule is a real constraint and it makes the first gym a grind. Poison Sting and Scratch are thin tools for a Rock gym, so a Rock-Tomb TM or a Ground/Dark option earlier would help.
@@ -49,7 +53,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (6)
 
-### poison-average-0-all54 (7 badges, playing)
+### poison-average-0-all54 (8 badges, playing)
 - **1:29 DewfordTown_Gym**: QUESTS screen (START > SELECT): the header says "Open 5 / Done 0" and every entry keeps a NEW tag, even after two Gym Badges and a Devon errand are done. Nothing shows what is finished, so the page reads as if nothing was done. Change: tick or move finished quests to a Done section, drop NEW once read, and show the Badge count or the next Gym beside Three Trials.
 
 ### poison-average-1-all54 (7 badges, playing)
@@ -61,12 +65,13 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **2:51 MauvilleCity_Gym**: START menu: the list is clear, but the menu gives no hint of which entry is the quest log (it sits on SELECT, shown only as a small tag in the corner). Add a labelled QUESTS entry, or a one-line caption under the menu for the highlighted item, so a new player doesn't have to guess what SELECT does. Otherwise the white cards and dark text look fine.
 - **7:16 FortreeCity_Gym**: Bag screen (START > BAG): the pocket tabs across the top are small unlabelled icons, so you must move the cursor across them to learn which pocket is Items, Balls, TMs or Key Items. Change: show the pocket name under or beside the selected tab (e.g. "ITEMS", "BALLS", "TMs & HMs", "KEY ITEMS"). Otherwise the list, the item count and the description box read clearly.
 
-## Lost, and asked for help (8)
+## Lost, and asked for help (9)
 
-### poison-average-0-all54 (7 badges, playing)
+### poison-average-0-all54 (8 badges, playing)
 - **6:50 Route134**: Next says CAPT. STERN needs me at the HARBOR in SLATEPORT CITY, but I can't find him in Slateport or the Shipyard (only a scientist and a sailor talk); where exactly is the harbor and how do I get the sea route to Mossdeep?
 - **6:51 SlateportCity**: Captain Stern (Slateport Harbor) is not in Stern's Shipyard; where do I find him to get the sea route to Mossdeep?
 - **7:49 Underwater_SeafloorCavern**: In Seafloor Cavern (Underwater_SeafloorCavern) after diving on Route 128, the only area is a small pool with a submarine (labelled as four rival Brendan sprites at the top, 5-8,4) blocking the way north; interacting only shows the submarine text. What triggers the next step, and does the sub need something first?
+- **9:42 SootopolisCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokémon faced and 4 gym leader rematches; the quest log says Legends faced 0 of 3 but doesn't say which legendaries or where they are.
 
 ### poison-average-1-all54 (7 badges, playing)
 - **1:54 Route104_MrBrineysHouse**: How to get from Rustboro to Dewford Town for the Brawly gym: no field move yet (Surf is badge 5), and Mr. Briney's house on Route 104 is empty.
