@@ -12,7 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 3 | 1.0 | 2.7 | 2.7 |
 | FLANNERY | 3 | 0 | 3.0 | 1.3 | 15.7 |
 | NORMAN | 3 | 2 | 1.7 | 2.7 | 12.3 |
-| WINONA | 1 | 1 | 1.0 | 1.0 | 9.0 |
+| WINONA | 3 | 2 | 1.3 | -0.7 | 9.3 |
 
 ## fire-average-0-r2x54
 
@@ -73,6 +73,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+2 above; before: 0 wild, 3 trainers, 5 min)
   - TURTONATOR:32 NINETALES:33 BRAIXEN:33 TYPHLOSION:36 ARCANINE:31 PANSEAR:31
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: lost** (-3 above; before: 4 wild, 26 trainers, 55 min)
+  - PANSEAR:37 NINETALES:39 DELPHOX:38 ARCANINE:36 TURTONATOR:37 TYPHLOSION:42
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 2: won** (+0 above; before: 13 wild, 8 trainers, 26 min)
+  - TYPHLOSION:45 NINETALES:42 TURTONATOR:39 ARCANINE:39 DELPHOX:41 PANSEAR:39
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## fire-average-2-r2x54
 
@@ -109,3 +115,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 3: won** (+4 above; before: 37 wild, 0 trainers, 18 min)
   - BLAZIKEN:38 GROWLITHE:34 SLUGMA:33 DELPHOX:37 VULPIX:36 TALONFLAME:35
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-3 above; before: 2 wild, 21 trainers, 43 min)
+  - TALONFLAME:40 GROWLITHE:38 MAGCARGO:38 DELPHOX:40 VULPIX:40 BLAZIKEN:42
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45

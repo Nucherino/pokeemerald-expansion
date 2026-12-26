@@ -55,3 +55,15 @@
 - [4:23, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 3. Party: BLAZIKEN:38 GROWLITHE:34 SLUGMA:33 DELPHOX:37 VULPIX:36 TALONFLAME:35. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
 - [4:25, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [4:25, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: BLAZIKEN:39 GROWLITHE:35 SLUGMA:33 DELPHOX:37 VULPIX:36 TALONFLAME:36.
+- [4:49, 5 badges, Route119] [4:50] Beat Team Aqua at Weather Institute (Route 119). Got Castform (sent to PC, not our type). Talonflame learned Aerial Ace (replaced Flail). Team: Blaziken L40, Delphox L39, Growlithe L36, Vulpix L38, Slugma L35, Talonflame L38. Next: Winona at Fortree Gym (Flying; Rock Slide from Slugma helpful vs flyers). Team Magma heading to Mt. Pyre.
+- [5:10, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: TALONFLAME:40 GROWLITHE:38 MAGCARGO:38 DELPHOX:40 VULPIX:40 BLAZIKEN:42. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:10, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: TALONFLAME:40 GROWLITHE:38 MAGCARGO:38 DELPHOX:40 VULPIX:40 BLAZIKEN:42. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:14, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:14, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: TALONFLAME:41 GROWLITHE:38 MAGCARGO:38 DELPHOX:42 VULPIX:40 BLAZIKEN:43.
+- [5:14, 6 badges, FortreeCity_Gym] [Fortree Gym] Beat WINONA, Feather Badge (6 badges). Team: Blaziken L43 (lead, Blaze Kick), Delphox L42 (Psyshock/Mystical Fire), Talonflame L41, Growlithe ~38, Vulpix ~40, Magcargo fainted to Pelipper (Water 2x). Got TM92 Brave Bird. Next: Mt. Pyre/Route 120 toward Mossdeep/Sootopolis; heal first at Fortree PC.
+- [5:41, 6 badges, MtPyre_1F] (auto) Caught: CINDERACE:41. Party: VULPIX:44 GROWLITHE:40 MAGCARGO:40 DELPHOX:44 BLAZIKEN:45 TALONFLAME:42.
+- [5:48, 6 badges, MtPyre_Summit] [5:48, 6 badges, MtPyre_Summit] Archie fled with Red Orb (story). Got Magma Emblem. Caught CINDERACE L41 (Master Ball, now in PC box1 since party full). Balls all gone -> buy Poke Balls in Lilycove. Team: Blaziken L45, Delphox L44, Talonflame L43, Growlithe L41, Magcargo L41, Vulpix L44. Next: Mossdeep via sea (Surf).
+- [5:53, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:59, 6 badges, MagmaHideout_2F_1R] (auto) Caught: ROTOM_HEAT:41. Party: TALONFLAME:43 GROWLITHE:41 DELPHOX:44 BLAZIKEN:46 VULPIX:45 CINDERACE:41.
+- [6:06, 6 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to TABITHA_MAGMA_HIDEOUT: GOLBAT:37 WEEZING:37 MIGHTYENA:37 CACTURNE:37 CAMERUPT:38. Party: VULPIX:45 GROWLITHE:42 DELPHOX:45 BLAZIKEN:46 TALONFLAME:43 CINDERACE:41.
+- [6:26, 6 badges, LavaridgeTown_PokemonCenter_1F] [6:25, 6 badges, MagmaHideout_4F] Beat Tabitha and Maxie (Magma hideout). Team: Blaziken L46, Delphox L45, Talonflame L43, Growlithe L42, Vulpix L45, Cinderace L42. Next: Mossdeep blocked by Team Aqua Wailmer in Lilycove water; check story next (Mt Chimney/Jagged Pass/Lilycove).
