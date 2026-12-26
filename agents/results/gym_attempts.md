@@ -18,13 +18,14 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | JUAN rematch | 1 | 1 | 1.0 | 0.0 | 0.0 |
 | WATTSON rematch | 3 | 3 | 1.0 | 6.3 | 7.7 |
 | FLANNERY rematch | 3 | 2 | 1.0 | 7.5 | 1.0 |
-| TATE_AND_LIZA rematch | 2 | 2 | 1.0 | 7.0 | 1.5 |
+| TATE_AND_LIZA rematch | 3 | 3 | 1.0 | 8.3 | 1.3 |
 | ROXANNE rematch | 3 | 1 | 1.5 | 8.0 | 0.5 |
 | BRAWLY rematch | 3 | 1 | 1.0 | 7.0 | 0.0 |
-| SIDNEY | 1 | 1 | 1.0 | 7.0 | 19.0 |
-| PHOEBE | 1 | 1 | 1.0 | 6.0 | 0.0 |
-| GLACIA | 1 | 1 | 1.0 | 5.0 | 0.0 |
-| DRAKE | 1 | 1 | 1.0 | 8.0 | 0.0 |
+| SIDNEY | 3 | 2 | 2.5 | 9.0 | 21.0 |
+| PHOEBE | 2 | 2 | 2.5 | 8.5 | 0.0 |
+| GLACIA | 2 | 2 | 2.0 | 8.0 | 0.0 |
+| DRAKE | 2 | 1 | 2.0 | 11.0 | 0.0 |
+| WALLACE | 1 | 0 | 2.0 | 10.0 | 0.0 |
 
 ## dark-average-0-all54
 
@@ -85,6 +86,33 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY rematch, try 2: lost** (+7 above; before: 0 wild, 0 trainers, 4 min)
   - MURKROW:58 MIGHTYENA:63 OBSTAGOON:63 THIEVUL:65 MIGHTYENA:64 LIEPARD:64
   - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **SIDNEY, try 1: won** (+3 above; before: 23 wild, 21 trainers, 94 min)
+  - HOUNDOOM:62 MIGHTYENA:70 THIEVUL:71 LIEPARD:69 OBSTAGOON:70 MURKROW:62
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - HOUNDOOM:63 MIGHTYENA:70 THIEVUL:72 LIEPARD:70 OBSTAGOON:71 MURKROW:63
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+3 above; before: 0 wild, 0 trainers, 3 min)
+  - HOUNDOOM:64 MIGHTYENA:71 THIEVUL:74 LIEPARD:71 OBSTAGOON:72 MURKROW:63
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: lost** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - HOUNDOOM:64 MIGHTYENA:71 THIEVUL:74 LIEPARD:71 OBSTAGOON:72 MURKROW:63
+  - against SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69
+- **SIDNEY, try 2: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - LIEPARD:71 MIGHTYENA:72 THIEVUL:74 HOUNDOOM:65 OBSTAGOON:72 MURKROW:64
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - LIEPARD:71 MIGHTYENA:72 THIEVUL:75 HOUNDOOM:65 OBSTAGOON:73 MURKROW:64
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: lost** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - LIEPARD:71 MIGHTYENA:73 THIEVUL:75 HOUNDOOM:66 OBSTAGOON:73 MURKROW:65
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **SIDNEY, try 3: won** (+8 above; before: 0 wild, 0 trainers, 1 min)
+  - LIEPARD:71 MIGHTYENA:73 THIEVUL:76 HOUNDOOM:67 OBSTAGOON:73 MURKROW:65
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 3: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - LIEPARD:72 MIGHTYENA:74 THIEVUL:77 HOUNDOOM:67 OBSTAGOON:74 MURKROW:66
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
 
 ## dark-average-1-all54
 
@@ -148,6 +176,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY rematch, try 3: lost** (+11 above; before: 0 wild, 0 trainers, 2 min)
   - GRENINJA:62 ZOROARK:65 SHARPEDO:61 THIEVUL:69 LIEPARD:67 THIEVUL:66
   - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **TATE_AND_LIZA rematch, try 1: won** (+11 above; before: 1 wild, 0 trainers, 6 min)
+  - GRENINJA:62 ZOROARK:65 SHARPEDO:61 THIEVUL:69 LIEPARD:68 THIEVUL:67
+  - against CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **SIDNEY, try 1: lost** (+6 above; before: 11 wild, 17 trainers, 53 min)
+  - GRENINJA:65 ZOROARK:69 THIEVUL:74 LIEPARD:72 SHARPEDO:65 THIEVUL:71
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **SIDNEY, try 2: lost** (+7 above; before: 0 wild, 0 trainers, 6 min)
+  - THIEVUL:75 ZOROARK:70 GRENINJA:66 LIEPARD:73 SHARPEDO:65 THIEVUL:72
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL_MEGA:68
 
 ## dark-average-2-all54
 
@@ -217,3 +254,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **DRAKE, try 1: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
   - SCRAFTY:73 CHIEN_PAO:62 THIEVUL:77 DRAPION:60 LIEPARD:75 SABLEYE:72
   - against SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69
+- **WALLACE, try 1: lost** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - SCRAFTY:74 CHIEN_PAO:63 THIEVUL:77 DRAPION:60 LIEPARD:76 SABLEYE:72
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71
+- **SIDNEY, try 2: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - SCRAFTY:74 CHIEN_PAO:64 THIEVUL:78 DRAPION:61 LIEPARD:76 SABLEYE:72
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - SCRAFTY:74 CHIEN_PAO:64 THIEVUL:78 DRAPION:61 LIEPARD:76 SABLEYE:73
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - SCRAFTY:74 CHIEN_PAO:65 THIEVUL:79 DRAPION:62 LIEPARD:77 SABLEYE:73
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 2: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - SCRAFTY:75 CHIEN_PAO:65 THIEVUL:80 DRAPION:62 LIEPARD:77 SABLEYE:74
+  - against SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69
+- **WALLACE, try 2: won** (+10 above; before: 0 wild, 0 trainers, 6 min)
+  - SCRAFTY:76 CHIEN_PAO:67 THIEVUL:81 DRAPION:63 LIEPARD:78 SABLEYE:74
+  - against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS_MEGA:71

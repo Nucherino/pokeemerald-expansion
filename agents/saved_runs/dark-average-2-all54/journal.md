@@ -124,3 +124,26 @@
 - [13:12, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: SCRAFTY:71 CHIEN_PAO:61 THIEVUL:75 DRAPION:58 LIEPARD:74 SABLEYE:70. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
 - [13:15, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
 - [13:15, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SCRAFTY:72 CHIEN_PAO:61 THIEVUL:75 DRAPION:59 LIEPARD:74 SABLEYE:71. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [13:16, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SCRAFTY:72 CHIEN_PAO:61 THIEVUL:75 DRAPION:59 LIEPARD:74 SABLEYE:71. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [13:18, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:19, 8 badges, EverGrandeCity_PhoebesRoom] [13:2x] Beat ELITE FOUR PHOEBE (Liepard Dark Pulse, then Thievul Foul Play after Full Restore). Next: Glacia, Drake, then Champion Wallace. Team: Scrafty, Chien-Pao, Thievul, Drapion, Liepard, Sableye.
+- [13:19, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: SCRAFTY:72 CHIEN_PAO:62 THIEVUL:76 DRAPION:59 LIEPARD:75 SABLEYE:71. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [13:20, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:21, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: SCRAFTY:73 CHIEN_PAO:62 THIEVUL:77 DRAPION:60 LIEPARD:75 SABLEYE:72. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69.
+- [13:24, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:24, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: SCRAFTY:74 CHIEN_PAO:63 THIEVUL:77 DRAPION:60 LIEPARD:76 SABLEYE:72. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [13:28, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to WALLACE: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71. Party: SCRAFTY:74 CHIEN_PAO:64 THIEVUL:78 DRAPION:61 LIEPARD:76 SABLEYE:72.
+- [13:29, 8 badges, EverGrandeCity_PokemonLeague_1F] [13:3x] LOST to CHAMPION WALLACE (auto): WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71. Party healed, restart at Sidney. Plan: play manually; Liepard Seed Bomb (grass) for Water types, Drapion Cross Poison/X-Scissor for Ludicolo/Tentacruel; use Full Restore/Max Potion mid-battle.
+- [13:29, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: SCRAFTY:74 CHIEN_PAO:64 THIEVUL:78 DRAPION:61 LIEPARD:76 SABLEYE:72. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [13:32, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:32, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SCRAFTY:74 CHIEN_PAO:64 THIEVUL:78 DRAPION:61 LIEPARD:76 SABLEYE:73. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [13:35, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:36, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: SCRAFTY:74 CHIEN_PAO:65 THIEVUL:79 DRAPION:62 LIEPARD:77 SABLEYE:73. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [13:38, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:38, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: SCRAFTY:75 CHIEN_PAO:65 THIEVUL:80 DRAPION:62 LIEPARD:77 SABLEYE:74. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69.
+- [13:41, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:42, 8 badges, EverGrandeCity_DrakesRoom] Took over run dark-average-2-all54 (DARK monotype) at 13:42, 8 badges, all 4 Elite Four beaten. Next: WALLACE (lost to him twice before with Water team). Plan: heal, then play Wallace turn by turn; Liepard Seed Bomb vs water types, Sableye/Thievul/Scrafty for the rest.
+- [13:42, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: SCRAFTY:75 CHIEN_PAO:67 THIEVUL:80 DRAPION:63 LIEPARD:78 SABLEYE:74. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [13:48, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: SCRAFTY:76 CHIEN_PAO:67 THIEVUL:81 DRAPION:63 LIEPARD:78 SABLEYE:74. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS_MEGA:71.
+- [13:48, 8 badges, EverGrandeCity_HallOfFame] Beat WALLACE (try 2, turn by turn: Thievul Foul Play finished Gyarados Mega after Chien-Pao died to Waterfall) and the Hall of Fame/credits ran. Game then showed title logo. 8 badges, all Elite Four + Champion done.
+- [13:49, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER reached at Brendan's house 2F after the Hall of Fame. Beat Wallace on try 2 and completed the credits. Team at the end: Scrafty L76, Chien-Pao L67 (fainted in Wallace fight), Thievul L81, Drapion L63, Liepard L78, Sableye L74. Stop tool not available in this session.
