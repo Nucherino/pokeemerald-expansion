@@ -3,3 +3,20 @@
 - [0:13, 0 badges, Route104] (auto) Caught: GOOMY:5. Party: AXEW:8 GOOMY:5.
 - [0:14, 0 badges, Route104] (auto) Caught: NOIBAT:5. Party: AXEW:9 GOOMY:5 NOIBAT:5.
 - [0:26, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NOIBAT:11 GOOMY:11 AXEW:11. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NOIBAT:11 GOOMY:11 AXEW:11. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: NOIBAT:12 GOOMY:12 AXEW:12.
+- [0:29, 1 badges, RustboroCity_PokemonCenter_1F] [Rustboro] Badge 1 (Stone) won vs Roxanne. Got TM06 Rock Tomb. Team: Noibat L12, Goomy L11, Axew L12 (Axew can't learn Taunt; kept old moves). Healed at Rustboro PC. Next: Route 104/Devon/Mauville... check 'Next' in state. Dragon team is fragile at this level; catch more dragon types when found.
+- [0:43, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_MUDKIP: SENTRET:14 FROSLASS:16. Party: AXEW:14 GOOMY:14 NOIBAT:15.
+- [0:43, 1 badges, RustboroCity_PokemonCenter_1F] [0:43, 1 badge, Rustboro PC] Resumed run. Team Axew L14, Goomy L14, Noibat L15, healed. Lost once to May at Rustboro (Sentret/Froslass). Next: Mr. Briney ferry to Dewford for Brawly. Consider training a bit before Brawly (Fighting type is strong vs dragon-only? Dragon/Flying weak to Ice/Dragon). Keep catching dragon types.
+- [0:53, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:17 AXEW:15 GOOMY:16. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [0:55, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: NOIBAT:17 AXEW:16 GOOMY:16.
+- [0:56, 1 badges, DewfordTown_PokemonCenter_1F] [0:55, 1 badge, Dewford PC] LOST to Brawly (Meditite L15, Mienfoo, Machop, Makuhita L18) at ~L15-17 team. Need to train to ~L20 before rematch. Team: Noibat L17, Axew L15, Goomy L16. Plan: train on wild grass nearby and catch more dragon types.
+- [1:21, 1 badges, PetalburgCity_PokemonCenter_1F] [1:10, 1 badge, Petalburg PC] Trained on Route 104 to Axew L20, Noibat L21, Goomy L20. Learned Dragon Claw (Axew), Bite (Noibat), Flail (Goomy). Next: Briney -> Dewford rematch Brawly.
+- [1:23, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: GOOMY:20 NOIBAT:21 AXEW:20. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:23, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: GOOMY:20 NOIBAT:21 AXEW:20. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GOOMY:20 NOIBAT:21 AXEW:20.
+- [1:25, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle, Brawly) won at ~1:25. Team: Noibat L21, Axew L20, Goomy L20. Next: Route 110 / Mauville / Wattson. Noibat (Flying/Dragon) is the MVP vs Fighting.
+- [1:31, 2 badges, GraniteCave_B1F] (auto) Caught: APPLIN:18. Party: AXEW:22 NOIBAT:22 GOOMY:21 APPLIN:18.
+- [1:33, 2 badges, DewfordTown_PokemonCenter_1F] Got TM73 Dragon Pulse from Steven (delivered letter). Caught Applin L18 (Grass/Dragon). Druddigon wild L17 KO'd by Axew (Dragon vs Dragon is x2 - our monotype takes 2x from wild dragons; careful). Noibat now has Dragon Pulse (replaced Dragon Breath). Next: Mauville Gym (Wattson, Electric) — Dragon resists Electric.

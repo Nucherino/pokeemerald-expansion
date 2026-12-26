@@ -1,0 +1,1 @@
+noway 3614 RusturfTunnel {'index': 0, 'local': 255, 'x': 4, 'y': 1, 'elevation': 3, 'facing': 3, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='VerdanturfTown' target=('maps', {'VerdanturfTown'}, 'VerdanturfTown') party=[('NOIBAT', 24), ('DRATINI', 45)]

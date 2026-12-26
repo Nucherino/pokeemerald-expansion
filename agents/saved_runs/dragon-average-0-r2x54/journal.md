@@ -1,3 +1,20 @@
 - [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter DRATINI:5. In Prof. Birch's lab in Littleroot.
 - [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] Run start: DRAGON monotype. Starter Dratini L5 (WRAP, LEER, TWISTER). Heading to Route 103 to meet rival, then back to Birch's lab.
 - [0:08, 0 badges, LittlerootTown] Got Pokedex, Exp Share, 5 Poke Balls from May. Dratini L6. Goal: catch Goomy (DRAGON) on Route 103 (wild, seen near 16,12). Then Petalburg gym (Dad) and Route 104.
+- [0:14, 0 badges, OldaleTown_Mart] Goomy (DRAGON) fainted on Route 103 (no ball yet, none in bag). Healed at Oldale PC; bought 10 Poke Balls + 5 Potions at Oldale Mart. Dratini L8. Next: Petalburg (Dad's gym, see him before Route 104). Catch any DRAGON wilds on the way.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DRATINI:13. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:29, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: LILEEP:10 GEODUDE:9 NOSEPASS:12. Party: DRATINI:13.
+- [0:30, 0 badges, RustboroCity_PokemonCenter_1F] [0:30, 0 badges, RustboroCity_PokemonCenter_1F] Lost to Roxanne with lone Dratini L13 (only one Pokemon). Plan: train up on wild Pokemon, catch a second team member if any, then rematch with Water Pulse (vs Rock/Ground).
+- [0:37, 0 badges, Route116] (auto) Caught: NOIBAT:10. Party: DRATINI:14 NOIBAT:10.
+- [0:37, 0 badges, Route116] [0:40, 0 badges, Route116] Caught NOIBAT (FLYING/DRAGON, L10) on Route 116 -> party now Dratini L14 + Noibat L10. Noibat weak to Rock/Ice (Roxanne rocks hit it 2x). Keep training both on Route 116 with Exp Share, then rematch Roxanne.
+- [0:48, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: DRATINI:16 NOIBAT:13. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:50, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:50, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DRATINI:16 NOIBAT:14.
+- [0:51, 1 badges, RustboroCity_Gym] [0:55, 1 badge STONE, RustboroCity_Gym] Beat Roxanne with Dratini L16 (Water Pulse) after healing. Team: Dratini L16 (Dragon Tail, Swift, Twister, Water Pulse), Noibat L13 (Dragon Breath, Gust, Absorb, Supersonic). Items: 3 Potion, 9 Poke Ball, Great, Premier. Next: Route 104 -> Petalburg (Dad's gym, Norman). Catch more DRAGON types (Goomy on Route 103/104?, Swablu? no) and train to ~20.
+- [1:02, 1 badges, RusturfTunnel] (auto) Caught: GOOMY:13. Party: DRATINI:17 NOIBAT:16 GOOMY:13.
+- [1:03, 1 badges, RusturfTunnel] [1:03, 1 badge, RusturfTunnel] Caught GOOMY (DRAGON, L13) in Rusturf Tunnel. Party: Dratini L17, Noibat L16 (Wing Attack learned, Supersonic forgotten), Goomy L13. Used Potion on Noibat (was 2 HP) and Dratini. Next: Grunt + MIKE_2 in tunnel, then Verdanturf (story: chase Aqua thief east on Route 116).
+- [1:08, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: SENTRET:14 FROSLASS:16. Party: DRATINI:17 NOIBAT:16 GOOMY:13.
+- [1:11, 1 badges, RustboroCity_PokemonCenter_1F] Healed in Rustboro PC. Team: Dratini L17, Noibat L16, Goomy L13. Heading to Dewford (Briney, Route 104) for Brawly. Lost earlier to May's Treecko in Rustboro; team is healthy now.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:18 DRATINI:18 GOOMY:14. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:18 DRATINI:18 GOOMY:14. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:23, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: NOIBAT:18 DRATINI:18 GOOMY:15.

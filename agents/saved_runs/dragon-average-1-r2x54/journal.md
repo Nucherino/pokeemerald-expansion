@@ -1,3 +1,20 @@
 - [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter BAGON:5. In Prof. Birch's lab in Littleroot.
 - [0:11, 0 badges, Route103] (auto) Caught: EKANS:4. Party: BAGON:7.
 - [0:13, 0 badges, Route103] (auto) Caught: NOIBAT:3. Party: BAGON:8 NOIBAT:3.
+- [0:29, 0 badges, RustboroCity_Mart] [0:28, 0 badges, RustboroCity Mart] Team: BAGON L12 (Ember, Bite, Dragon Breath, Breaking Swipe), NOIBAT L10 (Tackle, Gust, Dragon Breath, Aerial Ace). Only 2 Pokemon so far; need more dragon types. Wally's catch tutorial skipped. Norman (Petalburg gym) says come back after badges. Next: Roxanne in Rustboro gym.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BAGON:13 NOIBAT:12. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: BAGON:13 NOIBAT:12.
+- [0:35, 1 badges, RustboroCity_PokemonCenter_1F] [0:35, 1 badge STONE (Roxanne), RustboroCity] Team BAGON L13 (Breaking Swipe, Ember, Bite, Dragon Breath), NOIBAT L12 (Tackle, Aerial Ace, Gust, Dragon Breath). Still only 2 Pokemon; need dragon-types. Next: Rustboro 'trouble', then Dewford.
+- [0:49, 1 badges, RustboroCity] Resumed at Rusturf Tunnel with BAGON L15 and NOIBAT L15, 1 badge. Heading to Rustboro to deliver Devon goods, then Dewford. Still need more DRAGON/monotype-eligible catches (only 2 Pokemon).
+- [0:54, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: SENTRET:14 FROSLASS:16. Party: NOIBAT:16 BAGON:15.
+- [0:55, 1 badges, Route104] (auto) Caught: MARILL:12. Party: NOIBAT:16 BAGON:16.
+- [0:56, 1 badges, Route104] (auto) Caught: GOOMY:12. Party: NOIBAT:16 BAGON:16 GOOMY:12.
+- [0:57, 1 badges, RustboroCity_PokemonCenter_1F] Lost to rival MAY in Rustboro (auto play, 2 mons). Caught MARILL (non-dragon -> PC) and GOOMY (dragon, party). PC has EKANS, MARILL (other types for aide trade; need 3). Plan: catch one more other-type on Route 104, then talk to PROFESSOR's aide in Rustboro PokeCenter for a dragon. Catch more dragon types.
+- [0:59, 1 badges, Route104] (auto) Caught: DIGLETT:12. Party: NOIBAT:16 BAGON:16 GOOMY:12.
+- [1:02, 1 badges, OldaleTown_PokemonCenter_1F] Aide in Oldale PokeCenter traded Ekans+Marill+Diglett (PC) for DRUDDIGON L5 (dragon). Party now: Goomy L12, Bagon L16, Noibat L16, Druddigon L5. Lost to May earlier. Next: train Druddigon, then Briney -> Dewford (Brawly).
+- [1:11, 1 badges, DewfordTown_PokemonCenter_1F] Reached Dewford via Briney. Team: Bagon L17, Noibat L17, Goomy L13, Druddigon L6 (Exp Share held). Heading to Brawly (Fighting gym). Note: train tool finds no wild encounters on Route 102 at fixed spot; walk into wild with go fight=true instead.
+- [1:17, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: BAGON:18 DRUDDIGON:10 NOIBAT:18 GOOMY:14. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:20, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:20, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: BAGON:18 DRUDDIGON:13 NOIBAT:18 GOOMY:15.
+- [1:20, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle, Brawly) won at Dewford. Team: Bagon L18, Druddigon L13, Noibat L18, Goomy L15. Next: Mr. Stone's letter to Steven in Granite Cave (Route 106 near Dewford). Need more dragon catches.
