@@ -229,13 +229,14 @@ def flyable(g) -> dict[str, str]:
     return {f: towns[squash(f)] for f in journey() if squash(f) in towns}
 
 
-def nearest_centers(g) -> list[tuple[str, str]]:
+def nearest_centers(g, only: set | None = None) -> list[tuple[str, str]]:
     """Where to heal from here, the best first, as (map, the town to `fly` to, or "" to walk): maps.centers, with the
-    Badges, the people in the way, the towns visited and the rival before the League's door of the game as it is."""
+    Badges, the people in the way, the towns visited and the rival before the League's door of the game as it is.
+    only: rank these alone."""
     me, folder = g.player(), g.map_folder()
     towns = flyable(g)
     ranked = centers(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, area(folder), me, wild=False), g.can(), set(towns),
-                     hall_open(g))
+                     hall_open(g), only)
     return [(center, towns[center] if flies else "") for center, flies in ranked]
 
 
@@ -270,19 +271,22 @@ def heal(name: str) -> str:
             if "(Flew to " in str(reply):
                 flew = " You flew there."
             # The one chosen can be behind people the story has not moved yet (Fortree's, past the lookouts on Route
-            # 119: a run with three fainted Pokémon was ended as stuck there): try the ones visited, the nearest first.
+            # 119: a run with three fainted Pokémon was ended as stuck there): try the ones visited, each time the one
+            # with the shortest way there and back among those left.
             visited = [m for m in reversed(g.status.get("maps", [])) if m.endswith("PokemonCenter_1F")]
             if place != "Pokemon Center" or not free(g) or is_center(g.map_folder()):
                 visited = []
-            ranked = [center for center, _ in nearest_centers(g)] if visited else []
-            for known in sorted(visited, key=lambda m: ranked.index(m) if m in ranked else len(ranked)):
-                if not free(g) or is_center(g.map_folder()) or time.monotonic() > g.deadline:
-                    break
+            while visited and free(g) and not is_center(g.map_folder()) and time.monotonic() <= g.deadline:
+                ranked = nearest_centers(g, set(visited))
+                known = ranked[0][0] if ranked else visited[0]  # (none found: the newest visited)
+                visited.remove(known)
                 g.healing = True
                 try:
                     reply = go(name, known)
                 finally:
                     g.healing = was
+                if "(Flew to " in str(reply):
+                    flew = " You flew there."
                 if shut_at(reply) and shut_at(reply) == shut_at(chosen):
                     break  # the same one shuts this way too: the others are behind them as well
             if not free(g) or not is_center(g.map_folder()):

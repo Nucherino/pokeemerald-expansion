@@ -260,6 +260,9 @@ def check_weaken() -> None:
         return mine
 
     mine = rig(45)  # MOVE_GROWL
+    # A move the fight can double (Payback, Venoshock, Revenge) is never the safe weakening hit (TLS-062)
+    ids = {name: move for move, name in MOVE_NAMES.items()}
+    assert g.damage(ids["TACKLE"]) and not any(g.damage(ids[name]) for name in ("PAYBACK", "VENOSHOCK", "REVENGE")), "a doubled move counts as safe"
     g.e.write(mine + g.bm_level, bytes([120]))  # 20 levels over it
     had = dict(g.bag()["Poké Balls"])
     call("catch", "Balls: 0 thrown, left ")
@@ -283,9 +286,29 @@ def check_weaken() -> None:
     g.damage = lambda m: 1.0 if m == move else 0.0
     call("catch", f"DRAGONAIR's {MOVE_NAMES[move]} knocked it out")
     del g.damage
+
+    # With no battle on and no name, `catch` takes a wild one of the run's type, never the nearest of any (TLS-062: a
+    # Seedot, a Wingull and a Lairon were caught and sent to the PC). The Pokémon in view are written here.
+    import mcp_server as gba
+    from play import wild
+    species = {name: number for number, name in gba.SPECIES_NAMES.items()}
+    me, asked = g.player(), []
+    near, far = ({"wild": species[name], "x": me["x"] + away, "y": me["y"]} for name, away in (("SEEDOT", 1), ("DRATINI", 5)))
+    walk, objects, g.status["type"] = wild.go, g.objects, "DRAGON"
+    wild.go = lambda name, to, fight=True: asked.append(to) or "Not walked here."
+    try:
+        g.objects = lambda: [me, near]
+        call("catch", "no wild DRAGON Pokémon is in view, so none was walked into")
+        assert not asked, asked
+        g.objects = lambda: [me, near, far]
+        call("catch", "Not walked here.")
+        call("catch", "Not walked here.", pokemon="SEEDOT")  # asked for by name: any type
+        assert asked == ["DRATINI", "SEEDOT"], asked
+    finally:
+        wild.go, g.objects = walk, objects
     call("stop", "Stopped")
     print("ok: catch says why it can't weaken before any Ball, throws when told, says when its weakening knocked it out; "
-          "no knock-out while a Ball can't reach")
+          "no knock-out while a Ball can't reach; no name takes one of the run's type")
 
 
 def check_lost(save: Path) -> None:
@@ -862,7 +885,8 @@ def check_tools() -> None:
     """Nine faults of the tools themselves (TLS-031 to 036, 045, 046, 052), on the cable car's save with badges, flags, the
     bag and the money written into memory."""
     from play import travel
-    from play.common import ITEM_IDS, TRAINER_IDS, VAR_IDS
+    from play.common import BRAILLE, ITEM_IDS, MOVE_NAMES, TRAINER_IDS, VAR_IDS
+    from play.menus import party_pick, start_menu
     from play.story import next_step
     from play.travel import find
     run = "check-tools"
@@ -974,9 +998,64 @@ def check_tools() -> None:
         flag(g.badge_flag + 8 + TOWNS.index(town), False)
     call("fly", "You flew to LILYCOVE", to="Lilycove")
     call("go", "not the hideout first", to="Route124", fight=False)
+    call("go", "LilycoveCity (74, 13)", to="LilycoveCity 74,13", fight=False)  # the WAILMER are tiles, not people: `look` marks them (TLS-062)
+    call("look", "Shut by the story (X): (76, 12) Team Aqua's WAILMER in the water")
+
+    # `heal` whose Center is shut tries the visited one with the shortest way there and back, not the first by name, and
+    # says it flew (TLS-061: from the Weather Institute to Dewford, past Mauville)
+    g.status["maps"] = ["MauvilleCity_PokemonCenter_1F", "DewfordTown_PokemonCenter_1F"]
+
+    def first_shut(name: str, to: str, fight: bool = True) -> str:
+        return shut(name, to) if to == "Pokemon Center" else walk(name, to, fight)
+
+    travel.go = first_shut
+    try:
+        call("heal", "in Mauville City. You flew there.")
+    finally:
+        travel.go = walk
+
+    # TLS-062. A TM over the move that was chosen: that one goes, and no later trip is told of it again
+    tm = ITEM_IDS["TM01"]
+    can = g.tm_learners(tm)
+    number, had = next((n, m["moves"]) for n, m in g.team() if m["name"] in can and len(m["moves"]) == 4)
+    call("use_item", "", item="TM01", pokemon=number, forget=3)
+    moves = [MOVE_NAMES[move] for move, _ in dict(g.team())[number]["moves"]]
+    assert moves == [MOVE_NAMES[had[0][0]], MOVE_NAMES[had[1][0]], "SWIFT", MOVE_NAMES[had[3][0]]] and not g.learned, (moves, g.learned)
+
+    # The naming screen is said to be one, with the way out that keeps the old name (a run typed A's looking for it)
+    start_menu(g, 1)
+    party_pick(g, 1)
+    for _ in range(2):  # SUMMARY, then A on its first page renames
+        g.e.command("press A 4 90")
+    nick = g.party()[0]["name"]
+    call("keys", "The naming screen is up", sequence="A")
+    call("keys", "", sequence="B*12 START A")
+    assert "Naming" not in g.screen(), (g.screen(), g.tasks())
+    assert g.party()[0]["name"] == nick, (nick, g.party()[0]["name"])
+    for _ in range(8):  # back out of the summary, the party and the START menu
+        if g.screen() == "CB2_Overworld" and not any("StartMenu" in task for task in g.tasks()):
+            break
+        call("keys", "", sequence="B WAIT")
+
+    # A braille sign is read as braille (GO UP HERE came as "Ôç ぅá ÒÌëÌわ"): its bytes where `braillemessage` puts them
+    g.said["gStringVar4"] = b""
+    g.e.write(g.at["gStringVar4"], next(code for code, text in BRAILLE.items() if text == "GO UP HERE.") + b"\xff")
+    assert g.new_text() == "(In braille) GO UP HERE.", g.said["gStringVar4"]
+
+    # A town's triggers are no floor switches: with no way on, `go` says so where it stands (from Littleroot with two
+    # Badges it walked from trigger to trigger for sixty legs, and never took the boat)
+    call("go", "You are on MauvilleCity.", to="MauvilleCity", fight=False)
+    call("fly", "You flew to LITTLEROOT", to="Littleroot")
+    for i in range(2, 8):
+        flag(g.badge_flag + i, False)
+    flag(0xBD, False)  # FLAG_DELIVERED_STEVEN_LETTER: no boat to Slateport
+    stood = g.player()
+    call("go", "No way to MauvilleCity yet", to="MauvilleCity", fight=False)
+    now = g.player()
+    assert (now["x"], now["y"]) == (stood["x"], stood["y"]), (stood, now)
     call("stop", "Stopped")
-    print("ok: badges by name, a walking trainer met, names and the rival, `buy` from anywhere and why not, `heal`'s reason, "
-          "the WAILMER's line")
+    print("ok: badges by name, a walking trainer met, names and the rival, `buy` from anywhere and why not, `heal`'s reason "
+          "and its next Center, the WAILMER's line, a TM's forgotten move, the naming screen, a braille sign, a town's triggers")
 
 
 async def main() -> None:

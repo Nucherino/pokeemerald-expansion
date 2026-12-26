@@ -548,13 +548,18 @@ def is_center(folder: str) -> bool:
     return folder.endswith("PokemonCenter_1F") or folder == LEAGUE_HALL
 
 
-def centers(folder: str, start: tuple, taken: set, can: frozenset, flyable: set = frozenset(), hall: bool = False) -> list[tuple[str, bool]]:
+def centers(folder: str, start: tuple, taken: set, can: frozenset, flyable: set = frozenset(), hall: bool = False,
+            only: set | None = None) -> list[tuple[str, bool]]:
     """The Pokémon Centers to heal at, the best first, as (map, whether to fly there): the best has the shortest
     way there and back to this spot, since the trip goes on from here and a lost battle returns to the Center.
     Counted one way, Meteor Falls sent players to Rustboro: down Route 115's ledges it is nearer than Fallarbor,
     and before Surf the walk back is six times as long. The rest that the search passed follow, the nearest on
     foot first (where no Center has a way back, so do they all). flyable: the Centers that `fly` can take you to.
-    hall: count the Pokémon League's hall as one (its nurse; not while your rival stands before its door)."""
+    hall: count the Pokémon League's hall as one (its nurse; not while your rival stands before its door).
+    only: choose among these (`heal`, when the chosen one is shut: the search stops at the best, so those it did not
+    walk to follow in no order but their names', and the next one tried was Dewford from Route 119, TLS-061)."""
+    if only is not None:
+        flyable = set(flyable) & only
     walks, out = {}, None  # {Center: steps on foot}, the steps to the nearest spot under the open sky
     best, total = None, float("inf")
     seeds = [(0, folder, start, None)]
@@ -575,7 +580,7 @@ def centers(folder: str, start: tuple, taken: set, can: frozenset, flyable: set 
             out = cost
             for center in sorted(flyable):
                 back(center, out + FLY_STEPS)
-        if is_center(a.folder) and (hall or a.folder != LEAGUE_HALL) and a.folder not in walks:
+        if is_center(a.folder) and (hall or a.folder != LEAGUE_HALL) and a.folder not in walks and (only is None or a.folder in only):
             walks[a.folder] = cost
             back(a.folder, cost)
     flights = set() if out is None else {c for c in flyable if c not in walks or out + FLY_STEPS < walks[c]}

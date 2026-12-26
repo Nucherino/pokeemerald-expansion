@@ -567,7 +567,9 @@ def go(name: str, to: str, fight: bool = True) -> str:
             rocks = set(boulders(g, a).values()) if "PUSHABLE_BOULDER" in g.can() else set()  # (those are dealt with below)
             if plan(folder, start, taken - rocks, g.can(), arrived) is None and plan(folder, start, taken, g.can() | {"MACH_BIKE"}, arrived) is not None:
                 return told() + f"No way to {label}: {need_bike(g)}" + g.poll()
-        if leg is None and a.width * a.height <= 2500:  # a Gym's barriers: step on a floor switch not tried yet, look again
+        # A Gym's barriers: step on a floor switch not tried yet, look again. Indoors only: a town's triggers are no
+        # switches, and with people walking about each state was new (60 legs on Littleroot's, before the boat, TLS-062).
+        if leg is None and a.width * a.height <= 2500 and a.json.get("map_type") not in OUTDOORS:
             came = a.reach((me["x"], me["y"]), me["elevation"], me["surfing"], in_the_way(g, a, me), can=g.can())
             # Once for each state of the doors: New Mauville's blue and green buttons undo each other, and its
             # way in needs a button pressed again after another (Psychic and Steel went round in loops, Dec 18).

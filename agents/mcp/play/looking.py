@@ -4,7 +4,7 @@ Needs common, maps, walking, story and Game."""
 import struct
 
 from .common import ASK_HINTS, ITEM_NAMES, MAP_IDS, MOVE_NAMES, clock, item_text
-from .maps import LEAGUE_HALL, area, journey, same_level, storm
+from .maps import LEAGUE_HALL, SHUT, area, journey, same_level, storm
 from .game import game
 from .story import gym_tip, next_step, prop, shows, story
 from .walking import in_the_way
@@ -61,8 +61,8 @@ def look(name: str, radius: int = 8) -> str:
     """The map around you as text: a grid of tiles, then the people, doors, signs and exits with their
     coordinates. Use the coordinates with walk_to. Costs far less than a screenshot.
     Grid: @ you, . floor, # wall, " tall grass, ~ water, v ^ < > ledges and water currents (one way), D door or stairs,
-    a letter for each person or thing (listed below the grid). radius: tiles shown each way (default 8, max 20);
-    the doors, signs and exits listed below the grid cover the whole map whatever the radius."""
+    X shut by the story, a letter for each person or thing (both listed below the grid). radius: tiles shown each
+    way (default 8, max 20); the doors, signs and exits listed below the grid cover the whole map whatever the radius."""
     g = game(name)
     try:
         me, a = g.player(), area(g.map_folder())
@@ -98,7 +98,10 @@ def look(name: str, radius: int = 8) -> str:
         legend.append(f"  {letter} ({o['x']}, {o['y']}) {what}")
     warps = {(w["x"], w["y"]): w for w in a.json.get("warp_events", [])}
     signs = {(b["x"], b["y"]): b for b in a.json.get("bg_events", []) if b["type"] == "sign"}
-    rows = []
+    # What the story shuts a road with is no person on the map: Lilycove's WAILMER are tiles, and read as open sea (TLS-062).
+    shut = {spot: who for folder, _, tiles, who, _ in SHUT if folder == a.folder for spot in tiles if spot in a.shut}
+    rows, seen = [], {}
+    near = lambda x, y: abs(x - me["x"]) <= radius and abs(y - me["y"]) <= radius  # the rest of the map: `go` knows it
     for y in range(me["y"] - radius, me["y"] + radius + 1):
         row = ""
         for x in range(me["x"] - radius, me["x"] + radius + 1):
@@ -108,6 +111,9 @@ def look(name: str, radius: int = 8) -> str:
                 row += letters[(x, y)]
             elif not a.inside(x, y):
                 row += " "
+            elif (x, y) in shut:
+                row += "X"
+                seen.setdefault(shut[x, y], (x, y))
             elif (x, y) in warps:
                 row += "D"
             else:
@@ -126,7 +132,8 @@ def look(name: str, radius: int = 8) -> str:
     out += rows
     if legend:
         out += ["People and things:"] + legend
-    near = lambda x, y: abs(x - me["x"]) <= radius and abs(y - me["y"]) <= radius  # the rest of the map: `go` knows it
+    if seen:
+        out.append("Shut by the story (X): " + ", ".join(f"({x}, {y}) {who}" for who, (x, y) in seen.items()))
     if any(near(*spot) for spot in warps):
         out += ["Doors: " + ", ".join(f"({x}, {y}) {MAP_IDS.get(w['dest_map'], w['dest_map'])}" for (x, y), w in sorted(warps.items()) if near(x, y)
                                        # (a Terra Cave mouth is only there while the storm is on it: Steel walked up to two closed ones, Dec 18)
