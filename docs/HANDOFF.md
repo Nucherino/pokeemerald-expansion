@@ -99,10 +99,15 @@ is lost, carry on from here:
   ideas with costs (top five: bosses that speak in the fight, the ace's and your last Pokémon's flare, the mentor
   after a loss, an aura that grows with Badges, double experience after a boss loss). Both are in the scratchpad
   (`r2/ideas/`) and go into the page; none is built without the owner's yes.
-- In work when this was written: coders on `t/TXT-014` (the seven wording tickets), `t/TLS-053` (seven tool
-  tickets) and `t/ANI-011` (new versions of six moves, on top of `t/ANI-009`); still to start: the other seven
-  moves (`ANI-013`, `017`, `018`, `020`, `022`, `023`), sprite options for `SPR-007` to `009`, `TLS-061`,
-  `TLS-062`, `BUG-010`. `TLS-055` is built as the fleet's `TRAVEL` setting.
+- On master since round 3 started (`14d8a10209`, Dec 26, about 11:25 UTC): the wording batch `TXT-014` to `020`
+  (a game change: round 3 plays without it), the tool batch `TLS-053`, `054`, `056` to `060`, and `TLS-063`: the
+  players could not Mega Evolve in rounds 1 and 2 (no tool gave a stone to hold or picked Mega in battle), so those
+  rounds' late win rates are players without a Mega. All 17 round-3 machines were told to take the tool fixes
+  (17 messages delivered at about 11:25 UTC; a game gets them at its next session).
+- In work when this was written: a coder on `t/ANI-013` (new versions of seven moves, on top of `t/ANI-011`'s six
+  and `t/ANI-009`'s three; all proposals, none on `dev`, backed up on the session branch). Done and waiting for
+  the owner: sprite options for 24 Pokémon (`monotype_sprite_looks.py`), nine screen option sheets, nine animation
+  clips, ten ideas. Still to start: `TLS-061`, `TLS-062`, `BUG-010`; round 3's leads when its games are in.
 - GitHub's checks do not run: Actions is switched off for the repository (the API says so; no run since Dec 25,
   23:22 UTC, and the two before it were red on the document check, put right in `tests/docs_check.py`). Switching
   it on is the owner's; until then the checks are run by hand here before `dev` goes to `master`.
