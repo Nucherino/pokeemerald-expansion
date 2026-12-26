@@ -14,7 +14,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 1 | 2.3 | 3.3 | 4.3 |
 | WINONA | 3 | 1 | 2.3 | 2.3 | 14.3 |
 | TATE_AND_LIZA | 3 | 2 | 1.3 | 2.3 | 10.7 |
-| JUAN | 3 | 0 | - | - | - |
+| JUAN | 3 | 0 | 2.5 | 4.5 | 15.0 |
+| BRAWLY rematch | 1 | 1 | 1.0 | 9.0 | 5.0 |
+| ROXANNE rematch | 2 | 1 | 1.5 | 9.5 | 2.5 |
+| NORMAN rematch | 1 | 1 | 1.0 | 10.0 | 0.0 |
+| WATTSON rematch | 1 | 1 | 1.0 | 10.0 | 0.0 |
 
 ## fairy-average-0-r2x54
 
@@ -60,6 +64,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: lost** (+4 above; before: 13 wild, 43 trainers, 113 min)
   - PRIMARINA:58 CLEFAIRY:58 GRANBULL:60 AZUMARILL:62 GARDEVOIR:57 CLEFAIRY:60
   - against TENTACRUEL:55 LUDICOLO:56 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **JUAN, try 2: won** (+5 above; before: 0 wild, 0 trainers, 6 min)
+  - PRIMARINA:59 CLEFAIRY:58 GRANBULL:61 AZUMARILL:63 GARDEVOIR:58 CLEFAIRY:61
+  - against TENTACRUEL:55 LUDICOLO:56 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **BRAWLY rematch, try 1: won** (+9 above; before: 5 wild, 23 trainers, 59 min)
+  - AZUMARILL:67 CLEFAIRY:64 GRANBULL:65 PRIMARINA:63 CLEFAIRY:64 GARDEVOIR:61
+  - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **ROXANNE rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 1 min)
+  - AZUMARILL:68 CLEFAIRY:65 GRANBULL:66 PRIMARINA:63 CLEFAIRY:65 GARDEVOIR:62
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **NORMAN rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 1 min)
+  - AZUMARILL:68 CLEFAIRY:65 GRANBULL:66 PRIMARINA:64 CLEFAIRY:66 GARDEVOIR:62
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **WATTSON rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 1 min)
+  - AZUMARILL:68 CLEFAIRY:66 GRANBULL:68 PRIMARINA:64 CLEFAIRY:66 GARDEVOIR:63
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
 
 ## fairy-average-1-r2x54
 
@@ -105,6 +124,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 2: lost** (+4 above; before: 0 wild, 0 trainers, 4 min)
   - GRANBULL:62 FLOETTE_RED:57 GARDEVOIR:54 CLEFAIRY:59 SWIRLIX:53 MILOTIC:52
   - against TENTACRUEL:55 LUDICOLO:56 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **JUAN, try 3: won** (+4 above; before: 0 wild, 0 trainers, 2 min)
+  - GRANBULL:62 FLOETTE_RED:57 GARDEVOIR:54 CLEFAIRY:59 SWIRLIX:54 MILOTIC:53
+  - against TENTACRUEL:55 LUDICOLO:56 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **ROXANNE rematch, try 1: lost** (+9 above; before: 5 wild, 21 trainers, 58 min)
+  - GRANBULL:67 FLOETTE_RED:61 GARDEVOIR:59 CLEFAIRY:64 MILOTIC:61 DIANCIE:54
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **ROXANNE rematch, try 2: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - GRANBULL:67 FLOETTE_RED:62 GARDEVOIR:60 CLEFAIRY:64 MILOTIC:62 DIANCIE:54
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
 
 ## fairy-average-2-r2x54
 
@@ -152,4 +180,13 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
 - **JUAN, try 1: lost** (+1 above; before: 10 wild, 42 trainers, 100 min)
   - CLEFAIRY:59 SWIRLIX:53 MISDREAVUS:55 NINETALES:50 DACHSBUN:57 GARDEVOIR:53
+  - against TENTACRUEL:55 LUDICOLO:56 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **JUAN, try 2: lost** (+1 above; before: 4 wild, 0 trainers, 9 min)
+  - CLEFAIRY:59 MISDREAVUS:56 DACHSBUN:57 GARDEVOIR:54 NINETALES_ALOLA:49 SYLVEON:42
+  - against TENTACRUEL:55 LUDICOLO:56 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **JUAN, try 3: lost** (+2 above; before: 6 wild, 1 trainers, 12 min)
+  - MISDREAVUS:57 NINETALES_ALOLA:49 DACHSBUN:58 GARDEVOIR:54 CLEFAIRY:60 MILOTIC:49
+  - against TENTACRUEL:55 LUDICOLO:56 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **JUAN, try 4: lost** (+3 above; before: 0 wild, 0 trainers, 9 min)
+  - GARDEVOIR:55 NINETALES_ALOLA:50 DACHSBUN:59 MISDREAVUS:58 CLEFAIRY:61 MILOTIC:51
   - against TENTACRUEL:55 LUDICOLO:56 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
