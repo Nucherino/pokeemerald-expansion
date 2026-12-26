@@ -118,3 +118,4 @@
 - [10:47, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ENAMORUS_INCARNATE:50. Party: MISDREAVUS:60 DACHSBUN:61 MILOTIC:54 GARDEVOIR:58 DEDENNE:50 CLEFAIRY:63.
 - [10:49, 8 badges, SootopolisCity_PokemonCenter_1F] Caught ENAMORUS_INCARNATE (legend 1 of 3, Cave of Origin B1F). Now in party slot 6, Dedenne moved to PC. Next: Weather Institute (Route119) for storm -> legend 2 and 3; then 4 gym rematches.
 - [10:53, 8 badges, Route118] [10:53, 8 badges, Route118] Took over. Enamorus caught (legend 1 of 3). Next: Weather Institute (Route119) for legends 2 and 3, then rematch 4 gym leaders, then Victory Road.
+- [12:45, 8 badges, Route111] (auto) Caught: TINKATON:61. Party: MISDREAVUS:64 DACHSBUN:64 MILOTIC:59 GARDEVOIR:61 CLEFAIRY:66 ENAMORUS_INCARNATE:53.

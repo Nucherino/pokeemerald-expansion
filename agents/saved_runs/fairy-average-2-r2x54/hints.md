@@ -5,3 +5,6 @@
 - [8:58, 7 badges, Route120] Sky Pillar trials: the quest says next is GARDEVOIR waiting in Route120, but I can't see it on the map. Where is it and how do I start the trial?
 - [10:38, 8 badges, Route120] Where exactly is the Ancient Tomb on Route 120 where a legendary sleeps; the quest says ruins are opened by something under the sea (Dive on Route 134). Go to Ancient Tomb says it is going round in a loop.
 - [11:01, 8 badges, Route118] Weather Institute scientist says a drought on Route 118 means a cave mouth near Route 118 holds a legend; where is that cave entrance?
+- [11:19, 8 badges, Route111] Desert Ruins on Route 111 entrance is blocked by a big rock in front of it; how do I reach the Regirock ruins?
+- [12:34, 8 badges, Route118] Scientist at Weather Institute (Route 119, 2F) says a drought on Route 118 means a cave mouth near Route 118 holds a legendary; I cannot see a cave entrance on Route 118 map. Where is it?
+- [12:46, 8 badges, Route111] Route 111 Desert Ruins door at (29,87) will not open: stepping up from (29,88) is blocked with nothing visible; the Legends log says one legend sleeps in the Desert Ruins on Route 111.

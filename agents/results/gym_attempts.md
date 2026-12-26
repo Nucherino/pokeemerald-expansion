@@ -15,15 +15,16 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 1 | 2.3 | 2.3 | 14.3 |
 | TATE_AND_LIZA | 3 | 2 | 1.3 | 2.3 | 10.7 |
 | JUAN | 3 | 0 | 3.3 | 4.3 | 22.7 |
-| BRAWLY rematch | 1 | 1 | 1.0 | 9.0 | 5.0 |
-| ROXANNE rematch | 2 | 1 | 1.5 | 9.5 | 2.5 |
-| NORMAN rematch | 1 | 1 | 1.0 | 10.0 | 0.0 |
-| WATTSON rematch | 1 | 1 | 1.0 | 10.0 | 0.0 |
+| BRAWLY rematch | 3 | 3 | 1.0 | 10.3 | 7.3 |
+| ROXANNE rematch | 3 | 2 | 1.3 | 9.7 | 1.7 |
+| NORMAN rematch | 2 | 2 | 1.0 | 12.0 | 0.0 |
+| WATTSON rematch | 3 | 2 | 1.3 | 10.7 | 2.3 |
 | SIDNEY | 1 | 0 | 3.0 | 9.0 | 15.0 |
 | PHOEBE | 1 | 1 | 2.0 | 8.0 | 0.0 |
 | GLACIA | 1 | 1 | 2.0 | 8.0 | 0.0 |
 | DRAKE | 1 | 1 | 2.0 | 6.0 | 0.0 |
-| WALLACE | 1 | 0 | - | - | - |
+| WALLACE | 1 | 0 | 2.0 | 6.0 | 0.0 |
+| FLANNERY rematch | 1 | 1 | 1.0 | 13.0 | 0.0 |
 
 ## fairy-average-0-r2x54
 
@@ -114,6 +115,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **DRAKE, try 2: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
   - PRIMARINA:72 CLEFAIRY:75 GRANBULL:78 CLEFAIRY:76 GARDEVOIR:69 AZUMARILL:78
   - against KINGDRA:69 DURALUDON:69 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **WALLACE, try 2: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - PRIMARINA:72 CLEFAIRY:76 GRANBULL:79 CLEFAIRY:77 GARDEVOIR:69 AZUMARILL:78
+  - against GOREBYSS:65 RELICANTH:65 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73
 
 ## fairy-average-1-r2x54
 
@@ -168,6 +172,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE rematch, try 2: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
   - GRANBULL:67 FLOETTE_RED:62 GARDEVOIR:60 CLEFAIRY:64 MILOTIC:62 DIANCIE:54
   - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **WATTSON rematch, try 1: lost** (+10 above; before: 7 wild, 1 trainers, 16 min)
+  - GRANBULL:68 FLOETTE_RED:62 GARDEVOIR:61 CLEFAIRY:65 MILOTIC:63 DIANCIE:55
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **WATTSON rematch, try 2: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - GRANBULL:69 FLOETTE_RED:62 GARDEVOIR:61 CLEFAIRY:65 MILOTIC:64 DIANCIE:55
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **BRAWLY rematch, try 1: won** (+12 above; before: 0 wild, 0 trainers, 1 min)
+  - GRANBULL:70 FLOETTE_RED:63 GARDEVOIR:62 CLEFAIRY:66 MILOTIC:64 DIANCIE:56
+  - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **FLANNERY rematch, try 1: won** (+13 above; before: 0 wild, 0 trainers, 1 min)
+  - GRANBULL:71 FLOETTE_RED:64 GARDEVOIR:62 CLEFAIRY:67 MILOTIC:65 DIANCIE:56
+  - against MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **NORMAN rematch, try 1: won** (+14 above; before: 0 wild, 0 trainers, 4 min)
+  - GRANBULL:72 FLOETTE_RED:65 GARDEVOIR:63 CLEFAIRY:68 MILOTIC:67 DIANCIE:57
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
 
 ## fairy-average-2-r2x54
 
@@ -228,3 +247,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 5: won** (+4 above; before: 18 wild, 0 trainers, 14 min)
   - CLEFAIRY:62 DACHSBUN:60 MISDREAVUS:59 GARDEVOIR:56 MILOTIC:52 DEDENNE:49
   - against TENTACRUEL:55 LUDICOLO:56 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **BRAWLY rematch, try 1: won** (+10 above; before: 17 wild, 34 trainers, 145 min)
+  - ENAMORUS_INCARNATE:55 DACHSBUN:66 MILOTIC:61 GARDEVOIR:62 CLEFAIRY:68 MISDREAVUS:65
+  - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **ROXANNE rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 1 min)
+  - ENAMORUS_INCARNATE:56 DACHSBUN:66 MILOTIC:62 GARDEVOIR:63 CLEFAIRY:68 MISDREAVUS:65
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **WATTSON rematch, try 1: won** (+11 above; before: 0 wild, 0 trainers, 1 min)
+  - ENAMORUS_INCARNATE:56 DACHSBUN:67 MILOTIC:63 GARDEVOIR:63 CLEFAIRY:69 MISDREAVUS:66
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58

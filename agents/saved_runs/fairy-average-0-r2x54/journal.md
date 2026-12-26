@@ -152,3 +152,5 @@
 - [12:53, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: PRIMARINA:72 CLEFAIRY:75 GRANBULL:78 CLEFAIRY:76 GARDEVOIR:69 AZUMARILL:78. Theirs: KINGDRA:69 DURALUDON:69 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
 - [12:57, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
 - [12:57, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: PRIMARINA:72 CLEFAIRY:76 GRANBULL:79 CLEFAIRY:77 GARDEVOIR:69 AZUMARILL:78. Theirs: GOREBYSS:65 RELICANTH:65 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73.
+- [12:59, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: PRIMARINA:72 CLEFAIRY:76 GRANBULL:79 CLEFAIRY:77 GARDEVOIR:69 AZUMARILL:78. Theirs: GOREBYSS:65 RELICANTH:65 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73.
+- [13:05, 8 badges, LittlerootTown_BrendansHouse_2F] Run complete: reached Champion in the Hall of Fame with 8 badges. Credits played through; Continue now loads Brendan's house 2F. Final party: Primarina L72, Clefairy L77, Granbull L80, Clefairy L78, Gardevoir L70, Azumarill L78. Wallace (Water team) was the hard fight; Fairy coverage is weak vs Water.

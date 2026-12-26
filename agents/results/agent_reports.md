@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 07:53
+# Agent reports, Dec 26 08:08
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -9,7 +9,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (12)
 
-### fairy-average-0-r2x54 (8 badges, playing)
+### fairy-average-0-r2x54 (8 badges, done)
 - **4:22 PetalburgCity_PokemonCenter_1F**: Norman's gym is a wall for an all-Fairy team: all five of his Pokemon are Normal (neutral to us), and Spinda's Teeter Dance, Slaking's Yawn and Azumarill/Togetic/Clefairy falling asleep one after another left us unable to act. Linoone (Lv33) used Belly Drum and then one Slash/Headbutt killed a full 117-HP Clefairy and a 141-HP Azumarill's replacement; we lost 3 of 4 tries with 6 Pokemon at Lv35-39. Give Fairy/Monotype players a Normal-type answer (a Fighting TM or a sleep cure in the gym's reach) or lower the Belly Drum/Yawn damage.
 - **4:34 PetalburgCity_WallysHouse**: Teaching a move with the move-replacement prompt is confusing through the keys tool: I pressed A meaning to replace Bounce, and it forgot Bubble Beam instead, with no screen to choose the slot. Also the Petalburg Mart sold only one TM23 at a time (quantity 2 bought one, then a second purchase returned 0), which made Brick Break hard to supply for the whole team.
 - **5:14 DewfordTown_PokemonCenter_1F**: Rival MAY's Venusaur (Lv35, grass/poison) Sludge Bomb one-shot or nearly one-shot every fairy of mine: Clefairy L42 130HP -> 10HP in one hit, Clefairy L39 118HP fainted in one hit, Swirlix 100HP fainted on a crit. Four Sludge Bombs took out my whole team on Route 119 rematch, and Venusaur was left at 9%. A fairy monotype has no answer to Poison; this rival fight feels like a wall, not a rival.
@@ -29,15 +29,16 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (22)
+## Reviews (23)
 
-### fairy-average-0-r2x54 (8 badges, playing)
+### fairy-average-0-r2x54 (8 badges, done)
 - **0:57 RustboroCity**: 8/10 for the first Badge. The opening is smooth: Birch's lab, the Route 103 catch, Petalburg with Norman, and the Fairy-type starter (Togepi, Cleffa, Snubbull) feels charming. Roxanne was an easy fight at Lv14 with Ice Fang and Fire Fang, which felt fair but a little low-stakes for a first Gym. Losing to Cindy's Zigzagoon at Lv7 early on was a good reminder that low-level Fairy team members need care. Roxanne's Gym trainers (Josh, Tommy) were quick and fair.
 - **3:59 LavaridgeTown_Gym_1F**: 6/10. The stretch from Mauville to Lavaridge has good variety (Route 117, Meteor Falls, Lavaridge) and the TMs and Klefki/Tinkatuff catches add fun. The Flannery fight dragged: the fire team out-sustains a fairy team, and Fairy attacks are halved against Fire here (checked with type_chart: FAIRY vs FIRE x0.5), so Clefairy and Swirlix could barely scratch Slugma, which recovers with Recover and Light Screen. Azumarill (water/fairy) carried the gym once healed with Super Potions, so the team felt powerful only with one Water-type. Bosses and gym leaders are strong, which was fun, but a fairy monotype needs more coverage for fire gyms.
 - **4:34 PetalburgCity_WallysHouse**: 8/10: the stretch since Badge 4 was fun, with real fights on Lavaridge and Petalburg and a satisfying comeback on Norman. Norman was the wall: his all-Normal team (Spinda, Slaking, Kecleon, Vigoroth, Linoone) shrugs off every Fairy move, so the auto-battler lost three times and the fix was one Fighting TM (Brick Break, sold at the Petalburg Mart). Dragging: Route 104 wild Pokémon are far too weak to train a Lv39 team, so levelling is slow until trainers or later routes. Sleep from Yawn/Teeter Dance was the other killer, and Awakening from the Mart fixed it. The team felt powerful once the right move was in, and the Fairy Pokémon look good, but a monotype Fairy team really needs one or two Fighting or Ground moves bought early.
 - **6:05 FortreeCity_Gym**: 8/10. Badge 6 (Feather, Winona) was won with the Fairy team leaning on Granbull, Clefairy and Azumarill, and the Gym leader fight felt like a real test: Winona's Dodrio, Skarmory, Swablu, Tropius, Pelipper and Swellow each brought something different, and three of my six fainted. Route 119's rival May with Venusaur (Sludge Bomb) was the hardest moment: Poison hits Fairy hard and the lost rematches cost time, but it made me rethink the team. Steven's Devon Scope scene on Route 120 is a nice touch. A single-type team with Fighting and Steel moves for the bug/poison matchups felt rewarding.
 - **8:00 MossdeepCity_Gym**: 8/10. Mossdeep's gym is a maze of trick-house statues where the twins' trainers hide behind walls, which is a fun change of pace, and the Psychic-type trainers (Gallade, Gardevoir, Espeon, Slowking) give real pressure to a fairy team. The double battle with the twins was tough: Claydol, Xatu, Lunatone and Solrock together took 32 turns and four of my six fainted, so the leaders' full team felt much stronger than the trainers. I'd like a clearer hint in the gym about which trainers are reachable, since the tool said 'no way to them' for several before the route opened.
 - **10:02 SootopolisCity_Gym_1F**: 8/10. The run since the last badge has been fun: the Gardevoir and Primarina trial-style legendary chases, the dives and Sootopolis's water-heavy Gym gave variety, and Juan's Gym felt like a real finale. It dragged in places with long walks and repeated wipes against Juan's all-water team, where the Fairy team is badly resisted and I had to fight the same Gym twice. The team felt powerful against bosses once Primarina and Granbull were trained, but Clefairy and Sylveon at 0 HP in the party made the lost fight worse; the Pokémon Center heal needs to be obvious before a Gym rematch. The sprites and Juan's dialogue about the legendary trials and the Cave of Origin were a nice hook.
+- **13:05 LittlerootTown_BrendansHouse_2F**: 6/10. The run ended as Champion in the Hall of Fame with 8 badges and a Fairy team (Primarina, two Clefairy, Granbull, Gardevoir, Azumarill) at levels 70-80. The best part is the Fairy-only concept: the team felt strong against Sidney, Phoebe, Glacia and Drake, who all fell in one or two battles each. The worst part is Wallace's team (Gorebyss, Relicanth, Ludicolo, Whiscash, Milotic, Gyarados): nearly all Water types, so Fairy moves hit them neutrally and the team lost 36 turns on auto at 5-8 levels higher. Coverage for Water is the weak spot of a Fairy monotype, and it made the last boss feel like a wall rather than a test. The credits also take a long time to get through with no quick skip, which felt like a drag after the fight.
 
 ### fairy-average-1-r2x54 (8 badges, playing)
 - **1:00 RustboroCity_Gym**: 8/10 for the stretch to the first Badge: a Fairy monotype team is a fun, quirky hook, and Flabebe's Razor Leaf turning Rock/Ground foes into easy wins makes the early game feel rewarding. Catching Poochyena, Snubbull, Ralts and Cleffa on Routes 102-104 gave a varied team, and the Exp Share spread XP so the bench kept pace. What dragged a little: the first rival fight (Flabebe's Tackle is too slow) and having to buy TM20 to get past it, and the team is thin on coverage against Rock-types. Against Roxanne the team felt capable once the right attacker was out, but a Pokémon that goes down to a Take Down with a few HP left is frustrating.
@@ -61,7 +62,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (13)
 
-### fairy-average-0-r2x54 (8 badges, playing)
+### fairy-average-0-r2x54 (8 badges, done)
 - **4:05 PetalburgCity_Gym**: Battle FIGHT menu: the four-move list is only shown in text at the bottom of the screen, while the picture shows just "What will Granbull do?" with FIGHT/BAG/POKéMON/RUN. Move names and PP are not visible in the picture, so you cannot see a move's type or power before picking it (type is only shown after use, e.g. "It's not very effective"). A clearer, more modern layout would show each move with its type colour, PP and power next to its name in the fight menu, and show the type effectiveness of the selected move against the foe. The white cards and dark text are easy to read otherwise.
 - **6:05 FortreeCity_Gym**: The party-status line in the battle/state output lists moves as name/type/power/PP with no clear separation between party members in a double battle; during the Fortree Gym doubles it was hard to tell which Clefairy was which (two Clefairy at different levels). Showing the species with level and a number on the party menu would help.
 - **8:00 MossdeepCity_Gym**: Battle party screen: during a fight the HP of each Pokémon is hard to compare at a glance when several have fainted; a clearer fainted/healthy marker and HP bars would help.
@@ -80,9 +81,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:03 PetalburgCity_WallysHouse**: QUESTS screen (SELECT from the Start menu): the list shows only five of seven quests and needs DOWN to scroll, the "Next Step" text is short but the others are hidden until you move. The quest log is also not listed in the Start menu itself, only as a hint at the top-left "SELECT) QUESTS", which is easy to miss. Change: show all open quests on one page with a short status line each, and list QUESTS as a Start menu entry.
 - **6:34 FortreeCity_PokemonCenter_1F**: Pokédex list screen (opened from START > POKéDEX): the header packs "Seen 142 Own 15 Fairy caught 14/75" into one cramped line, and the list shows the whole national dex (Bulbasaur, Ivysaur, ...) with many blank "----" rows, so in a monotype run it takes a lot of scrolling to find the Fairy species you need. The change I'd want: a Fairy-only filter or default view showing only Fairy-type species in the list, with the caught/seen counts in their own labelled boxes. The rest reads clearly, with dark text on white and the type colour.
 
-## Lost, and asked for help (17)
+## Lost, and asked for help (19)
 
-### fairy-average-0-r2x54 (8 badges, playing)
+### fairy-average-0-r2x54 (8 badges, done)
 - **8:54 SeafloorCavern_Room6**: Seafloor Cavern: where is the Team Aqua boss (Archie) and the way through the water currents and boulder rooms to reach him?
 - **9:06 SootopolisCity_PokemonCenter_1F**: After Route 126 dive in Sootopolis, where is Wallace and how do I reach the Cave of Origin (weather gone mad)?
 - **9:14 Route120**: Next says Sky Pillar trial 1 of 3: GARDEVOIR waiting in Route 120, but I see no Gardevoir on Route 120 map. Where is it and how do I get it?
@@ -104,4 +105,6 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:38 Route120**: Where exactly is the Ancient Tomb on Route 120 where a legendary sleeps; the quest says ruins are opened by something under the sea (Dive on Route 134). Go to Ancient Tomb says it is going round in a loop.
 - **11:01 Route118**: Weather Institute scientist says a drought on Route 118 means a cave mouth near Route 118 holds a legend; where is that cave entrance?
 - **11:19 Route111**: Desert Ruins on Route 111 entrance is blocked by a big rock in front of it; how do I reach the Regirock ruins?
+- **12:34 Route118**: Scientist at Weather Institute (Route 119, 2F) says a drought on Route 118 means a cave mouth near Route 118 holds a legendary; I cannot see a cave entrance on Route 118 map. Where is it?
+- **12:46 Route111**: Route 111 Desert Ruins door at (29,87) will not open: stepping up from (29,88) is blocked with nothing visible; the Legends log says one legend sleeps in the Desert Ruins on Route 111.
 
