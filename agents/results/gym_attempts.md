@@ -17,7 +17,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | JUAN | 3 | 2 | 1.7 | 8.3 | 70.0 |
 | BRAWLY rematch | 2 | 2 | 1.0 | 10.5 | 2.0 |
 | ROXANNE rematch | 3 | 3 | 1.0 | 9.7 | 0.0 |
-| FLANNERY rematch | 2 | 2 | 1.0 | 7.0 | 5.0 |
+| FLANNERY rematch | 3 | 3 | 1.0 | 10.3 | 3.3 |
 | NORMAN rematch | 2 | 2 | 1.0 | 7.0 | 0.0 |
 | SIDNEY | 2 | 2 | 1.5 | 3.5 | 7.0 |
 | PHOEBE | 2 | 2 | 1.5 | 3.5 | 0.0 |
@@ -141,6 +141,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON rematch, try 1: won** (+16 above; before: 0 wild, 0 trainers, 1 min)
   - KINGAMBIT:70 SKARMORY:64 KINGAMBIT:68 BRONZONG:67 DOUBLADE:67 KINGAMBIT:74
   - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+17 above; before: 0 wild, 0 trainers, 1 min)
+  - KINGAMBIT:71 SKARMORY:64 KINGAMBIT:68 BRONZONG:67 DOUBLADE:68 KINGAMBIT:75
+  - against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
 
 ## steel-average-2-r2x54
 
