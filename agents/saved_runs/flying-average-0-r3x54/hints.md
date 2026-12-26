@@ -1,0 +1,2 @@
+- [6:13, 7 badges, SeafloorCavern_Entrance] At Seafloor Cavern (underwater, reached by Dive from Route 128) there is only a small room with the stolen submarine hull blocking the top; the quest log still says to find Team Aqua at the Seafloor Cavern. Where do I go next?
+- [6:39, 7 badges, CaveOfOrigin_B1F] Wallace asks where LUGIA is (choices: Cave of Origin, Mt. Pyre, Sky Pillar, Don't remember) and keeps repeating the question; I don't know which place to pick to move the story on.
