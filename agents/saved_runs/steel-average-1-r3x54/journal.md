@@ -58,3 +58,8 @@
 - [7:27, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [7:27, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: KLINKLANG:48 KINGAMBIT:48 KLEFKI:51 FERROTHORN:46 DOUBLADE:48 BRONZONG:48.
 - [7:28, 7 badges, MossdeepCity_PokemonCenter_1F] [7:24, 7 badges, MossdeepCity_PokemonCenter_1F] Badge 7 (Mind) won vs Tate&Liza (Dark moves good). Healed. Got TM45 Calm Mind. Next: check state Next line; Jasmine/Aggron guardian at New Mauville Route 110 (Steel is 2x vs Aggron? Aggron Rock/Steel: Fire/Ground/Fight hurt). Party: Klinklang, Kingambit, Klefki L51, Ferrothorn L46, Doubladé L48, Bronzong L48.
+- [7:38, 7 badges, MossdeepCity_StevensHouse] Beat Maxie at Mossdeep Space Center with Steven (double battle; Klinklang fainted, Kingambit good). Got HM08 Dive from Steven's house. 7 badges. Next: check Next line; Sootopolis/Mauville road, Steel team, Ferrothorn/Klefki levels ~50.
+- [7:59, 7 badges, SeafloorCavern_Room1] (auto) Caught: STEELIX:49. Party: DOUBLADE:50 KINGAMBIT:50 KLEFKI:53 FERROTHORN:48 BRONZONG:50 KLINKLANG:49.
+- [7:59, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:26, 7 badges, NewMauville_Entrance] (auto) Caught: COPPERAJAH:49. Party: STEELIX:49 KINGAMBIT:51 KLEFKI:54 FERROTHORN:49 KLINKLANG:51 BRONZONG:51.
+- [8:32, 7 badges, NewMauville_Entrance] (auto) Caught: TOGEDEMARU:49. Party: STEELIX:49 KINGAMBIT:52 KLEFKI:54 FERROTHORN:49 KLINKLANG:51 BRONZONG:51.

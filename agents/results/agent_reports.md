@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 11:35
+# Agent reports, Dec 26 11:50
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -6,7 +6,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (4)
 
-### steel-average-0-r3x54 (6 badges, playing)
+### steel-average-0-r3x54 (7 badges, playing)
 - **3:49 LavaridgeTown_Gym_1F**: Lavaridge Gym: Torkoal under sun (Overheat/Lava Plume) is nearly unbeatable for a Steel-type team with sun-boosted STAB and 2x weakness on Steel/Flying. There is no counter for sun in the early game (no weather-setting or Fire-resist Steel option) so the boss is a coin flip for a monotype team.
 
 ### steel-average-1-r3x54 (7 badges, playing)
@@ -18,14 +18,15 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (18)
+## Reviews (20)
 
-### steel-average-0-r3x54 (6 badges, playing)
+### steel-average-0-r3x54 (7 badges, playing)
 - **0:49 RustboroCity_Gym**: 8/10 for the first badge: Roxanne's gym was winnable with a single-type Steel team at about level 18, and the auto battle cleared it in six turns, so the Steel-vs-Rock matchup feels rewarding. The Professor's aide trade (three other-type Pokémon for a Steel one, here Skarmory) is a nice way to get team members without grinding. Early routes give plenty of wild Steel-types to catch, which keeps a monotype run interesting. The traded-in Skarmory arrived at only level 5, which felt weak, so the gift could come in higher.
 - **2:04 MauvilleCity_Gym**: 8/10. Catching Steel types on the way (Diglett Alola, Meowth Galar, Ferroseed) was fun and made the monotype build feel like a real team, and Dugtrio's Ground coverage against Wattson's Electric team was a satisfying payoff. The early stretch felt gated: Route 111 to Route 112/113 is closed until Rock Smash and there was no tall grass nearby, so training meant a detour to Route 110. Against Wattson the team felt capable once levelled to the mid-20s, but the Steel line-up without Ground or Fire coverage makes early gyms a grind of picking the right lead.
 - **3:49 LavaridgeTown_Gym_1F**: 6/10. The Steel-only team is fun to build and the moves look good, but the stretch from Mauville to Lavaridge is a grind: Route 112 wild levelling took a long time. Flannery's Torkoal under sun was the hard spot: its Lava Plume one-shot Skarmory, Dugtrio and Perrserker, so every Steel Pokémon is essentially a one-hit kill for it. We only won by luck (Torkoal wasted a turn and was down to 25%), which felt more like a coin flip than a strategy. Team power against strong bosses depends on whether the team can take a Fire hit, and a steel-only roster struggles there.
 - **4:19 PetalburgCity_WallysHouse**: 8/10. Petalburg went well: Norman's Girafarig/Slaking team is beatable with the steel line, and Tinkatuff's evolution into Tinkaton felt like a reward. The Route 117 and Rustboro-area trainers are a steady stream of fights that were quick to clear with go, and the Vs. Seeker and Surf gift added to the adventure. The steel team felt solid against normal and psychic bosses, though it still needs a counter for fire and sun. The Pokémon Center heal loop between fights was smooth.
 - **5:54 FortreeCity_Gym**: 8/10. The stretch since Petalburg was fun: the Mt. Pyre-to-Route 119 rival fight with May was a real test, and Steven's Devon Scope reveal on Route 120 is a nice bit of story. Winona's six-Pokémon line-up (Gligar, Hawlucha, Swablu, Tropius, Pelipper, Swellow) took a whole team of L43 steel types and dropped Tinkaton, so the bosses feel strong. Our steel team felt powerful enough, though fire and flying attackers hit the steel types hard, so it's a constant juggling act with switches. The Fortree gym's invisible-obstacle block was clear enough once Steven was found. The Pokémon Center and the Fortree heal loop worked smoothly.
+- **7:44 MossdeepCity_Gym**: 8/10. Steel-type runs are satisfying: Skarmory, Kingambit, Tinkaton and Dugtrio carry most fights and the Psychic and Dark gyms fall to plain Steel moves. Mossdeep's gym is a long trainer gauntlet with statue puzzles, and the twin double battle with Claydol and Xatu was a fair fight that needed a heal in the middle. Aqua hideout's boss Matt was a bit of a slog with Golbat and Sharpedo, but fun. The sea route is clearer now with the Surf badge, and the mind badge gift of Calm Mind was welcome.
 
 ### steel-average-1-r3x54 (7 badges, playing)
 - **0:29 RustboroCity_Gym**: 6/10 — Beat Roxanne with a lone Honedge L15 after a heal, so the Stone Badge came easy, but it was a one-Pokémon run and that felt thin. Trainers like Gina and Mia refuse to battle a lone Pokémon, which is a strange way to lock out a monotype player; they should battle, or at least it should be explained. Route 116 trainers chip the single Honedge down a lot, so you have to heal constantly. The team needs more steel Pokémon badly before the next gym to feel powerful; right now the boss only felt beatable because Metal Claw is super effective on Rock.
@@ -43,13 +44,15 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:53 LavaridgeTown_Gym_1F**: 8/10 for Heat Badge run: Flannery's Magby/Vulpix/Numel/Slugma/Torkoal team was tougher than Wattson's, and Fire coverage forced a switch to Ground/Rock (Aron's Dig) to keep up, which felt good as a monotype problem. The monotype-Steel constraint makes every trainer a type puzzle: Normal moves get resisted by Steel, so Metal Claw/Iron Head/Flash Cannon and Ground/Electric carry the team. Frustrating parts were the catch tool wasting balls on full-HP targets and losing a Skarmory on overkill. Bosses have been fair so far and the auto battle plays them well when the party is healed.
 - **4:13 PetalburgCity_WallysHouse**: 8/10. Norman's gym was a hard fight for an all-Steel team: four of six fainted in auto mode (Girafarig, Bibarel, Kecleon, Linoone, Slaking), so the leader's team felt strong against us. Still, the Steel typing gives a clear identity, and the Balance Badge reward (Vs. Seeker, TM34 Facade, HM03 Surf) is a nice touch. The story beat with Wally's father was short and sweet. Walking back and forth between towns for healing is the main tedium.
 - **5:32 FortreeCity_PokemonCenter_1F**: 8/10. Winona's gym was a real fight: the trainers in the gym (Jared, Flint, Edwardo) and then Winona's six took my whole team down to one Pokémon at one point, and that felt earned rather than cheap. The Steel typing carries well through the Flying gym, and the Feather Badge plus the Brave Bird TM is a nice reward. The Fortree Pokémon Center heal-and-fly loop between trainers worked smoothly.
+- **7:31 MossdeepCity_Gym**: 8/10 for the Mind Badge fight: the twins' double battle is hard but fair, and a manual plan (Dark moves vs Psychic, Magneton immune to Ground) turned a loss into a clean win. Their L48-52 team outlevels my L46-49 team, so the gym wants a level or two of grinding first. Each gym has a clear Steel counter-plan, which feels good. The walk to Mossdeep between healing trips was long with trainers in a row.
 
-## Screens and menus (10)
+## Screens and menus (11)
 
-### steel-average-0-r3x54 (6 badges, playing)
+### steel-average-0-r3x54 (7 badges, playing)
 - **2:04 MauvilleCity_Gym**: The move-replace screen after a level-up or evolution: the choice of which move to forget is hard to read. I had to guess the cursor position (DOWN DOWN A) and forgot Bulldoze by mistake, with no preview of the move being dropped. Change: show the four current moves with their type and power in a clear list, highlight the selected one, and ask 'Forget Bulldoze?' before it is deleted.
 - **4:19 PetalburgCity_WallysHouse**: Battle screen (move list): the PP and type labels are small and cramped, so PP and move power are hard to read at a glance; it would help to show the move's type colour and effectiveness icon in the fight menu.
 - **5:54 FortreeCity_Gym**: PokéNav Hoenn Map Full View: the map is small and the town names are tiny at the bottom, with no clear marker for where you are or what is unvisited. The town label box covers part of the map's east side. A clearer version would mark the player's position with a blinking pointer, show a legend for the fly-able towns and the gym icons, and use the cursor to show the name in larger text.
+- **7:44 MossdeepCity_Gym**: The Mossdeep Gym trainer list: when you walk in, the trainers are only listed as "out of reach" by name, so it is unclear which ones remain and where the statues block the way. A simple remaining-trainers count on the map or in the menu would help.
 
 ### steel-average-1-r3x54 (7 badges, playing)
 - **0:30 RustboroCity_Gym**: Party screen (START > POKéMON, then pick a Pokémon): the card shows only name, level, type and HP, and the action box says "Do what with this PKMN?" with a tiny superscript glyph, so the abbreviation is hard to read. Moves and PP are hidden until you open SUMMARY and page through it. The change I'd want: show the four moves with PP on the card or in the action box, spell out "POKéMON" in full, and keep the type badges larger.
@@ -62,8 +65,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:42 DewfordTown_Gym**: Start menu: the entries are cryptic (the trainer card is just the name 'Aaa' in the list, and the Pokédex is not labelled as the DexNav). The save prompt reads 'There is already a saved file. Is it okay to overwrite it?' with YES highlighted by default, so a stray A saves over the old save. Change: label the trainer card as TRAINER CARD and keep the default on NO for overwrite prompts.
 - **3:53 LavaridgeTown_Gym_1F**: The TM/Mart list (buy item="TM") prints every TM with its user list in one long text block, which is hard to scan. A clearer list would show TM number, name, price and which party members can learn it in a grid or one row per TM, with the party's own Pokémon marked.
 
-## Lost, and asked for help (1)
+## Lost, and asked for help (3)
+
+### steel-average-0-r3x54 (7 badges, playing)
+- **8:39 Route116**: Quest log says 'Next: KLEFKI, waiting in RusturfTunnel' but no Klefki is visible in Rusturf Tunnel or Route 116; where is Klefki and how do I get the Sky Pillar trials started?
 
 ### steel-average-2-r3x54 (7 badges, playing)
 - **6:43 SlateportCity**: Next step says CAPT. STERN needs me at the harbor in Slateport City, but I can't find him in the shipyard or near the sailor by the sea. Where is he?
+- **8:27 Route110**: New Mauville's entrance door is locked ("The door is locked") and the trial Aggron is inside NewMauville_Inside; I don't know what opens it.
 

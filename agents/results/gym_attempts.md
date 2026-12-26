@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 1 | 1.7 | 2.0 | 22.0 |
 | NORMAN | 3 | 3 | 1.0 | 1.0 | 0.0 |
 | WINONA | 3 | 3 | 1.0 | -1.7 | 4.7 |
-| TATE_AND_LIZA | 2 | 1 | 1.5 | -2.0 | 5.5 |
+| TATE_AND_LIZA | 3 | 2 | 1.3 | -2.0 | 6.0 |
 
 ## steel-average-0-r3x54
 
@@ -44,6 +44,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+0 above; before: 3 wild, 44 trainers, 91 min)
   - TINKATON:45 DUGTRIO_ALOLA:43 BISHARP:41 FERROSEED:39 PERRSERKER:43 SKARMORY:42
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (-2 above; before: 7 wild, 47 trainers, 105 min)
+  - SKARMORY:50 DUGTRIO_ALOLA:50 KINGAMBIT:50 FERROTHORN:47 TINKATON:50 PERRSERKER:50
+  - against CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
 
 ## steel-average-1-r3x54
 

@@ -1,1 +1,2 @@
 - [6:43, 6 badges, SlateportCity] Next step says CAPT. STERN needs me at the harbor in Slateport City, but I can't find him in the shipyard or near the sailor by the sea. Where is he?
+- [8:27, 7 badges, Route110] New Mauville's entrance door is locked ("The door is locked") and the trial Aggron is inside NewMauville_Inside; I don't know what opens it.
