@@ -2,3 +2,6 @@
 - [7:10, 6 badges, SlateportCity_SternsShipyard_2F] Next says CAPT. STERN needs me at the HARBOR in Slateport City, but I can't find him in the shipyard (1F/2F) or on the town map. Where is Captain Stern?
 - [8:06, 7 badges, SootopolisCity] Sootopolis Gym door says 'The door is closed' and the quest log says to Dive on Route 128 to reach the Seafloor Cavern; not sure what unlocks the gym.
 - [8:32, 7 badges, SootopolisCity] In Sootopolis City, ARCHIE stands on the only tile in front of the Gym door and repeats the same Kyogre line every time I talk to him; the quest line says to find WALLACE in the CAVE OF ORIGIN. How do I get past Archie to the Gym?
+- [9:18, 8 badges, SkyPillar_Entrance] Victory Road requires facing 3 legendary Pokemon and beating 4 gym leaders again. Where are the legendaries (Lugia, and others) and where do I find them?
+- [9:41, 8 badges, Route115] Weather scientist says a drought is in Route 115 and to look for a cave mouth nearby. I can't see a cave mouth on Route 115 map; where exactly is the dark patch or cave entrance for the storm cave?
+- [9:50, 8 badges, MauvilleCity_PokemonCenter_1F] After the 8th badge and the Sky Pillar trials, the Next line says Victory Road opens after 3 legendaries and 4 gym leaders rematched; the Weather Institute on Route 119 is where I was heading. Which legendary is next and where should I go first?

@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 00:40
+# Agent reports, Dec 26 00:54
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -9,10 +9,11 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:12 EverGrandeCity**: Ever Grande City, League staff man at (17,43) (Victory Road closed speech): the dialogue stops mid-sentence at "So far…" and never says which legends or where; advancing with A does nothing more. Needs the rest of the text.
 - **8:27 Route119_WeatherInstitute_2F**: Route119 Weather Institute 2F, WeatherScientist: dialogue cuts off mid-sentence at "the drought stays until you…" (also truncated in the League man's line in EverGrandeCity). Text box never shows the rest, so the player does not know the condition.
 
-## Issues (4)
+## Issues (5)
 
-### flying-average-0-all54 (7 badges, playing)
+### flying-average-0-all54 (8 badges, playing)
 - **8:55 SkyPillar_Top**: At the top of Sky Pillar a LUGIA sprite stood at (14,7). Interact did nothing but say I can move; walking up to it, it was gone and no battle or dialogue happened. Unclear whether it was a scripted moment or a catchable legendary that got missed.
+- **9:19 SootopolisCity_Gym_1F**: Victory Road is gated behind 3 legendary Pokémon encounters and 4 Gym Leader rematches, but the quest line only says "Legends faced: 0 of 3" with a vague pointer to the LEGENDS log. It is not clear where the legendaries are or which Gym Leaders count, so I need to look up the requirements to know what to do next.
 
 ### flying-average-2-all54 (8 badges, playing)
 - **0:07 LittlerootTown_BrendansHouse_1F**: Starter Starly (NORMAL/FLYING) knows only Normal moves (Tackle, Growl, Quick Attack), so against a Ghost/Flying wild Hoothoot every hit does 0 damage (Normal vs Ghost immune). I lost to a Lv4 Hoothoot at Lv7 in 13 turns; the blackout also cost money (-¥56) and put me in Brendan's house rather than a Pokémon Center. A flying-monotype run needs a Flying-type attack early or the first route is a dead end.
@@ -21,15 +22,16 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (20)
+## Reviews (21)
 
-### flying-average-0-all54 (7 badges, playing)
+### flying-average-0-all54 (8 badges, playing)
 - **1:09 RustboroCity_Gym**: First Badge (Stone Badge) from Roxanne after training to L15-18; she was beatable at about L15 with flying types. The early Route 104 wild encounters hit hard for L13-15 (my Hoothoot and Rookidee kept fainting), so the grind was slow but it worked. Monotype flying gives a fun early team with Wingull and Rookidee evolving. Hoothoot's Ghost/Flying typing shows up in the Dex, which is a nice touch.
 - **1:41 DewfordTown_Gym**: Badge 2 (Knuckle) went smoothly with a flying-type team: Brawly's Fighting/Dark mons resist flying, so Corvisquire's Aerial Ace and Pluck carried. Mid-game feels fair: Route 116 gives a good spread of trainers and the Team Aqua thief chase was clear. The Dewford gym trainers hit hard though (Corvisquire went from full to 28/60 in the gym approach), which is a bit steep for a gym-approach gauntlet. Roxanne's Anorith/Dwebble stalling made the first gym a grind until I trained up.
 - **2:23 MauvilleCity_Gym**: Score 4. The Route 116 to Mauville stretch was fun: Granite Cave, Steven's letter and the catches (Noibat, Emolga) gave the team variety, and the flying roster feels distinct. What dragged a little was the Mauville gym: the rigged doors and Wattson's roster of electric types hit flying types hard (Manectric's Shock Wave one-shot Pelipper, Electrike's Quick Attack beat my Hawlucha). Being a flying monotype, Electric gym is a real wall; a hint or a Ground/Rock option would help. I liked the Wally rematch and the Pelipper evolution.
 - **3:18 LavaridgeTown_Gym_1F**: Score 4/5. Fun: the flying-only run feels distinct, and the Granite Cave, Mauville and Lavaridge sequence gives a good mix of story and catching. Dragged a little: the Wattson Electric gym hurt a flying team and the trip north through Team Magma roads was a long walk. Confusing: the post-battle status shows 0 HP for my team right after the win, which is worth checking. Type: flying is strong and the team's fighting/water/electric coverage holds up well, with Pelipper's Water Pulse the star against Flannery.
 - **3:44 PetalburgCity_WallysHouse**: Score 4/5. Fun: Petalburg's gym maze with its trainers felt like a real gym, and Norman's Spinda-Slaking team fell to the flyers without trouble. Dragged: the walk from Lavaridge to Petalburg passed a dozen trainers and two wild fights, which is long but the auto-battles made it quick. Confusing: the gym said "no way to Norman" from outside until I went in and cleared the trainers; a line saying so would help. Type: Flying with Fighting and Water coverage is carrying well; Noibat and Noctowl fainted in gym trainer fights, so a flying-only team needs more healing stops in gyms with many trainers.
 - **7:34 MossdeepCity_Gym**: 8/10 for the Mind Badge fight: the twins' double battle was fun, Claydol and Xatu gave a real test, and the Mossdeep trainers (Virgil, Nate, Hannah, Sylvia) were a fair warm-up for the rest of the team. The Mossdeep gym area is a maze of Trick House statues and walkways, and it was not clear which door led to the gym leaders' room. The walk to Tate&Liza ran several battles and left Pelipper at 0 HP without warning, so a heal stop before the gym would help. The Flying-type theme carried well, with Electric and Water covering the Psychic and Ground types.
+- **9:19 SootopolisCity_Gym_1F**: 8/10 A flying-only run through Juan's gym was a satisfying finish to the badge hunt, and the Sootopolis trip (Sky Pillar, Wallace, Waterfall) felt like a proper story arc. Tate and Liza's Mind Badge fight was a fun twist, with the Psychic-types being the real test for a flying team. The Victory Road gate now asks for three legendary encounters plus four rematches with Gym Leaders, which feels like a long grind after the badge itself. The Cave of Origin trials and the rematch requirement could use a clearer on-screen summary of what is still outstanding.
 
 ### flying-average-1-all54 (8 badges, playing)
 - **0:33 RustboroCity_Gym**: Early game is brisk and readable: the Route 102-104 trainers and the Rustboro gym came fast with a team of three flying types. Roxanne's team (Anorith, Dwebble, Nosepass) is a fair first gym. The flying-only theme is fun, though Hawlucha's only Fighting-type move is Tackle (Normal), so it hits Rock types poorly; a Fighting TM would help.
@@ -51,7 +53,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (6)
 
-### flying-average-0-all54 (7 badges, playing)
+### flying-average-0-all54 (8 badges, playing)
 - **3:45 PetalburgCity_PokemonCenter_1F**: Pokédex list screen (START > POKéDEX). The header 'Seen 99 Own 9 Flying caught 9/103' is cramped and 'Flying caught' is an unclear label (is it the count of your type?); spell it 'Flying types caught 9/103' or add a small progress bar. The list shows only number and name, no type icons, so a flying-only player cannot tell at a glance which entries are their type. Change: add type icons beside each name and a clearer header label. Otherwise the layout is clean and readable.
 
 ### flying-average-1-all54 (8 badges, playing)
@@ -63,14 +65,16 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:59 MauvilleCity_Gym**: Start menu (POKéDEX, POKéMON, BAG, POKéNAV, Aaa, SAVE, OPTION): the Trainer Card is labelled only by the player's name "Aaa", so a new player can't tell it is the card, and the list has no icons. Change: label it "TRAINER" (or "CARD") and add small icons beside each entry, in the game's white-card style with the type colour.
 - **2:59 LavaridgeTown_Gym_1F**: START menu: the menu is clear, but the top-left QUESTS hint only appears as a faint SELECT label and the item names (POKéDEX, POKéMON, POKéNAV) are in a small font that is hard to scan. A modern option would show the Quest log as a visible menu entry with the current step, and a short icon next to each entry, in the game's white card style with the type colour as the highlight.
 
-## Lost, and asked for help (15)
+## Lost, and asked for help (20)
 
-### flying-average-0-all54 (7 badges, playing)
+### flying-average-0-all54 (8 badges, playing)
 - **0:05 Route103**: Next says meet PROF. BIRCH's child on Route 103 north of Oldale, but I walked Route 103 and found only a boy saying his Pokemon is tired; no rival appears.
 - **1:53 SlateportCity_SternsShipyard_2F**: Captain Stern went off somewhere after Dock asked to deliver Devon Goods; I can't find him in Stern's Shipyard 1F/2F in Slateport.
 - **6:22 LavaridgeTown_PokemonCenter_1F**: Quest says Team Magma hides on Jagged Pass below Mt. Chimney, but sweeping Jagged Pass found no Magma grunts; I'm not sure where the Magma/Aqua step leads to unblock the sea to Mossdeep.
 - **6:35 MtChimney**: Next says Team Magma hides on Jagged Pass below Mt. Chimney, and the sea to Mossdeep is blocked; I walked Jagged Pass and saw no grunts. Where do I find Team Magma and what unblocks the sea?
 - **7:55 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern (reached by diving on Route 128) the only space is a small dead-end pool; four overlapping 'brendan' sprites form the SUBMARINE EXPLORER 1 object across the north, blocking the way, and interacting only shows its hull text. Where is Archie / how do I go on?
+- **9:19 SootopolisCity_Gym_1F**: Victory Road gate needs 3 legendary Pokémon faced and 4 Gym Leader rematches; where are the legendaries and what is the quickest order to do this?
+- **9:49 Route119**: Victory Road is gated on facing 3 legendary Pokémon and beating 4 gym leaders again; state says 2 of 3 legends faced but does not say which legends remain or where they are.
 
 ### flying-average-1-all54 (8 badges, playing)
 - **0:36 Route104_MrBrineysHouse**: How do I get to Dewford Town (Brawly's gym) from Route 104 at badge 1 - where is Mr. Briney's boat, since his house on Route 104 is empty?
@@ -78,6 +82,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:06 SootopolisCity**: Sootopolis Gym door says 'The door is closed' and the quest log says to Dive on Route 128 to reach the Seafloor Cavern; not sure what unlocks the gym.
 - **8:32 SootopolisCity**: In Sootopolis City, ARCHIE stands on the only tile in front of the Gym door and repeats the same Kyogre line every time I talk to him; the quest line says to find WALLACE in the CAVE OF ORIGIN. How do I get past Archie to the Gym?
 - **9:18 SkyPillar_Entrance**: Victory Road requires facing 3 legendary Pokemon and beating 4 gym leaders again. Where are the legendaries (Lugia, and others) and where do I find them?
+- **9:41 Route115**: Weather scientist says a drought is in Route 115 and to look for a cave mouth nearby. I can't see a cave mouth on Route 115 map; where exactly is the dark patch or cave entrance for the storm cave?
+- **9:50 MauvilleCity_PokemonCenter_1F**: After the 8th badge and the Sky Pillar trials, the Next line says Victory Road opens after 3 legendaries and 4 gym leaders rematched; the Weather Institute on Route 119 is where I was heading. Which legendary is next and where should I go first?
 
 ### flying-average-2-all54 (8 badges, playing)
 - **1:10 Route104_MrBrineysHouse**: After getting Devon Parts and the Letter from Team Aqua's grunt, where do I find Mr. Briney to get a boat to Dewford? Route104_MrBrineysHouse has no Briney inside.
@@ -85,4 +91,5 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:57 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern after diving from Route 128, the only space is a small water pocket with a 'SUBMARINE EXPLORER 1' hull (4 objects named rival brendan at the top row); I can't find a way further in to Team Aqua.
 - **7:28 CaveOfOrigin_1F**: After Steven's scene in Sootopolis, where is Wallace and what is the next story step (Cave of Origin / Juan's Gym)? Wallace is not in the Cave of Origin now.
 - **8:12 EverGrandeCity**: Victory Road is closed: need to face 3 Hoenn legendary Pokemon (where are they, which Cave of Origin/Wallace step comes first), and the route to Wallace in Cave of Origin seems to loop.
+- **8:47 Underwater_MarineCave**: Marine Cave (Underwater_MarineCave via Route129 dive) is an empty dead-end pool; where/how does the 3rd storm legend appear after the Weather Institute rain hint?
 

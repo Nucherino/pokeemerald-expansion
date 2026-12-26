@@ -59,3 +59,9 @@
 - [8:18, 7 badges, CaveOfOrigin_B1F] [8:18, 7 badges, CaveOfOrigin_B1F] Wallace met in Cave of Origin B1F (answered Sky Pillar). Sky Pillar needs THREE TRIALS; 1 of 3 done. Next guardian: Pidgeot waiting on Route 119. Team: Emolga L57, Pelipper L52, Hawlucha L53, Corvi L54, Noctowl L53, Skarmory L50.
 - [8:25, 7 badges, Route119] (auto) Caught: COMBEE:49. Party: EMOLGA:57 PELIPPER:52 HAWLUCHA:53 CORVIKNIGHT:54 NOCTOWL:54 SKARMORY:50.
 - [8:28, 7 badges, Route120] (auto) Caught: CRAMORANT:49. Party: SKARMORY:51 PELIPPER:52 HAWLUCHA:53 CORVIKNIGHT:55 NOCTOWL:54 EMOLGA:57.
+- [9:08, 7 badges, SootopolisCity] [9:08, 7 badges, SootopolisCity] Sky Pillar top visited (Lugia sprite vanished, reported). Archie, Maxie, Wallace all talked to in Sootopolis; got HM07 Waterfall. Next: Juan's gym (badge 8) in Sootopolis. Team: Pidgeot L55, Hawlucha L55, Corvi L56, Noctowl L55, Emolga L59, Togekiss L55. No normal Poke Balls (only MASTER_BALL x3).
+- [9:15, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: PIDGEOT:55 HAWLUCHA:56 CORVIKNIGHT:57 NOCTOWL:56 EMOLGA:59 TOGEKISS:56. Theirs: CRAWDAUNT:53 LUDICOLO:53 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54.
+- [9:19, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:19, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: PIDGEOT:55 HAWLUCHA:57 CORVIKNIGHT:58 NOCTOWL:57 EMOLGA:60 TOGEKISS:56.
+- [9:19, 8 badges, SootopolisCity_Gym_1F] [9:19, 8 badges, SootopolisCity_Gym_1F] Badge 8 RAIN (Juan) won, auto. Victory Road now gated: need 3 legendaries faced (0/3) and 4 gym-leader rematches (0/4: Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan listed). Party: Pidgeot L55, Hawlucha L57, Corvi L58, Noctowl L57, Emolga L60, Togekiss L56. Next: plan legendary encounters and gym rematches.
+- [9:27, 8 badges, CaveOfOrigin_B1F] (auto) Caught: TORNADUS_INCARNATE:50. Party: EMOLGA:61 HAWLUCHA:58 CORVIKNIGHT:58 NOCTOWL:58 PIDGEOT:56 TOGEKISS:57.

@@ -63,3 +63,12 @@
 - [8:09, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: HAWLUCHA:56 NINJASK:55 STARAPTOR:55 PELIPPER:59 KILOWATTREL:57 TOGEKISS:56.
 - [8:10, 8 badges, CaveOfOrigin_Entrance] [8:10, 8 badges, SootopolisCity_PokemonCenter_1F] Juan beaten, Badge 8. Victory Road needs 3 legends faced + 4 gym leader rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan). Next: Cave of Origin (Wallace/legends), then rematches.
 - [8:19, 8 badges, CaveOfOrigin_B1F] [8:19, 8 badges, CaveOfOrigin_B1F] Legend 1/3 done: Tornadus Incarnate (fainted in battle, not caught). Next: Route119 Weather Institute 2F (WeatherScientist) for storm caves -> Terra/Marine cave legends; then the 4 gym rematches.
+- [8:40, 8 badges, MauvilleCity_PokemonCenter_1F] 8:39 Legend 2/3 done (Landorus Incarnate, Terra Cave end; fainted Kilowattrel/Hawlucha, Staraptor low). Pelipper L62 learned Hydro Pump (forgot Shock Wave). Healed in Mauville PC. Next: Legend 3 (Route119 Weather Institute 2F WeatherScientist for storm caves -> Marine cave legend, Kyogre/Groudon-type?), then 4 gym leader rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan) -> Victory Road.
+- [8:43, 8 badges, Route119] (auto) Caught: TALONFLAME:58. Party: TOGEKISS:60 NINJASK:59 STARAPTOR:58 PELIPPER:62 KILOWATTREL:60 HAWLUCHA:60.
+- [9:12, 8 badges, MauvilleCity_PokemonCenter_1F] [8:45ish] Legend 3/3 done: Articuno (MarineCave_End, fainted, not caught; Electric best). Healed Mauville PC. Next: 4 gym leader rematches for Victory Road: Mauville=Wattson, Rustboro=Roxanne, Dewford=Brawly, Lavaridge=Flannery, etc. Pick the nearest ones.
+- [9:12, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: TOGEKISS:62 NINJASK:62 STARAPTOR:60 KILOWATTREL:62 HAWLUCHA:62 PELIPPER:63. Theirs: GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:16, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:18, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: PELIPPER:64 NINJASK:63 STARAPTOR:61 KILOWATTREL:63 HAWLUCHA:62 TOGEKISS:62. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:19, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:22, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: TOGEKISS:63 NINJASK:64 STARAPTOR:62 KILOWATTREL:64 HAWLUCHA:62 PELIPPER:65. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:24, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.

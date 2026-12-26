@@ -14,7 +14,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 3 | 1.0 | 1.7 | 1.0 |
 | WINONA | 3 | 3 | 1.0 | 0.7 | 8.3 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 3.0 | 11.7 |
-| JUAN | 2 | 2 | 1.0 | 4.5 | 12.5 |
+| JUAN | 3 | 3 | 1.0 | 4.7 | 14.0 |
+| WATTSON rematch | 1 | 1 | 1.0 | 5.0 | 10.0 |
+| FLANNERY rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
+| ROXANNE rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
+| NORMAN rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
 
 ## flying-average-0-all54
 
@@ -42,6 +46,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+3 above; before: 16 wild, 42 trainers, 128 min)
   - EMOLGA:52 PELIPPER:50 HAWLUCHA:49 CORVIKNIGHT:51 NOCTOWL:50 SKARMORY:47
   - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: won** (+5 above; before: 17 wild, 34 trainers, 101 min)
+  - PIDGEOT:55 HAWLUCHA:56 CORVIKNIGHT:57 NOCTOWL:56 EMOLGA:59 TOGEKISS:56
+  - against CRAWDAUNT:53 LUDICOLO:53 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
 
 ## flying-average-1-all54
 
@@ -99,3 +106,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+4 above; before: 12 wild, 31 trainers, 82 min)
   - HAWLUCHA:55 NINJASK:54 STARAPTOR:54 PELIPPER:58 KILOWATTREL:56 TOGEKISS:55
   - against CRAWDAUNT:53 LUDICOLO:53 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
+- **WATTSON rematch, try 1: won** (+5 above; before: 10 wild, 9 trainers, 62 min)
+  - TOGEKISS:62 NINJASK:62 STARAPTOR:60 KILOWATTREL:62 HAWLUCHA:62 PELIPPER:63
+  - against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 2 min)
+  - PELIPPER:64 NINJASK:63 STARAPTOR:61 KILOWATTREL:63 HAWLUCHA:62 TOGEKISS:62
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **ROXANNE rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - TOGEKISS:63 NINJASK:64 STARAPTOR:62 KILOWATTREL:64 HAWLUCHA:62 PELIPPER:65
+  - against ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **NORMAN rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - TOGEKISS:63 NINJASK:64 STARAPTOR:62 KILOWATTREL:64 HAWLUCHA:63 PELIPPER:65
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
