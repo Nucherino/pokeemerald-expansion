@@ -1,6 +1,6 @@
 # Boss fights of the runs tagged `r3x54`
 
-51 runs, 2309 tries at a boss. Badges so far: 1 runs with 7, 50 runs with 8. Made by `agents/players/bosses.py`; every try, with both teams, is in `bosses_r3x54.csv`.
+51 runs, 2314 tries at a boss. Badges so far: 1 runs with 7, 50 runs with 8. Made by `agents/players/bosses.py`; every try, with both teams, is in `bosses_r3x54.csv`.
 
 **Won first try**: runs that beat the boss at the first meeting. **Fights won**: of all tries. **Top, average**: the player's highest and mean level at the first try; **ace**: the boss's highest. **After a first loss**, the median of what came before the win: tries in all, wild battles, other trainers, levels the top Pokémon gained, minutes of play. A win "with help" (the game weakens a boss after five losses) counts as a loss.
 
@@ -32,14 +32,14 @@
 | ARCHIE_MARINE_CAVE | 39 | 38/39 (97%) | 39/40 (97%) | 62.7 | 58.9 | 51.8 | 2 | 0 | 0 | 1 | 4 | water-0 |
 | JUAN | 50 | 34/50 (68%) | 49/77 (63%) | 58.3 | 54.6 | 56.5 | 2 | 0 | 0 | 1 | 6 | bug-2 dark-0 dark-1 dragon-1 fairy-0 fighting-0 fighting-1 fire-0 fire-2 poison-0 poison-1 poison-2 rock-1 steel-2 water-0 water-2 |
 | BRAWLY rematch | 30 | 26/30 (86%) | 29/36 (80%) | 65.5 | 61.3 | 58.0 | 3 | 0 | 0 | 1 | 4 | bug-0 dark-0 ice-0 poison-0 |
-| FLANNERY rematch | 47 | 43/47 (91%) | 45/52 (86%) | 65.3 | 61.4 | 58.0 | 3 | 0 | 0 | 0 | 5 | dark-0 dark-2 flying-0 steel-1 |
+| FLANNERY rematch | 48 | 44/48 (91%) | 46/53 (86%) | 65.4 | 61.5 | 58.0 | 3 | 0 | 0 | 0 | 5 | dark-0 dark-2 flying-0 steel-1 |
 | JUAN rematch | 10 | 10/10 (100%) | 10/10 (100%) | 64.9 | 61.0 | 58.0 | - | - | - | - | - |  |
 | NORMAN rematch | 18 | 16/18 (88%) | 17/19 (89%) | 66.3 | 62.4 | 58.0 | 2 | 0 | 0 | 1 | 4 | fairy-2 ghost-1 |
 | ROXANNE rematch | 39 | 30/39 (76%) | 38/48 (79%) | 64.8 | 60.8 | 58.0 | 2 | 0 | 0 | 0 | 1 | bug-0 bug-2 fairy-0 flying-0 grass-2 ice-0 ice-2 poison-0 psychic-2 |
 | TATE_AND_LIZA rematch | 23 | 18/23 (78%) | 21/28 (75%) | 64.9 | 61.1 | 58.0 | 2 | 0 | 0 | 1 | 6 | fighting-2 fire-0 ground-0 ground-1 psychic-2 |
-| WATTSON rematch | 42 | 38/42 (90%) | 42/47 (89%) | 65.3 | 61.4 | 58.0 | 2 | 0 | 0 | 0 | 2 | dark-1 ghost-1 grass-2 water-2 |
+| WATTSON rematch | 43 | 38/43 (88%) | 43/50 (86%) | 65.4 | 61.4 | 58.0 | 2 | 0 | 0 | 0 | 1 | dark-1 ghost-1 grass-2 water-0 water-2 |
 | WINONA rematch | 24 | 19/24 (79%) | 22/30 (73%) | 65.8 | 62.0 | 58.0 | 3 | 0 | 0 | 1 | 7 | electric-1 fighting-2 flying-1 grass-0 grass-2 |
-| WALLY_VR | 48 | 39/48 (81%) | 48/60 (80%) | 67.4 | 63.5 | 61.7 | 2 | 0 | 0 | 1 | 4 | electric-1 fairy-0 fairy-1 fire-2 flying-0 grass-0 ice-0 rock-1 steel-0 |
+| WALLY_VR | 49 | 40/49 (81%) | 49/61 (80%) | 67.4 | 63.5 | 61.7 | 2 | 0 | 0 | 1 | 4 | electric-1 fairy-0 fairy-1 fire-2 flying-0 grass-0 ice-0 rock-1 steel-0 |
 | MAY_EVER_GRANDE | 49 | 35/49 (71%) | 49/67 (73%) | 70.8 | 66.6 | 64.2 | 2 | 2 | 0 | 1 | 6 | dark-0 dark-1 dragon-0 electric-1 fairy-0 fairy-1 fighting-1 fire-1 ghost-0 grass-0 grass-1 ice-0 psychic-1 steel-0 |
 | SIDNEY | 49 | 38/49 (77%) | 83/105 (79%) | 71.8 | 67.5 | 67.7 | 2 | 0 | 0 | 1 | 1 | bug-2 dark-0 dark-2 electric-1 fairy-1 ghost-0 ghost-1 ghost-2 poison-0 psychic-1 water-1 |
 | PHOEBE | 49 | 41/49 (83%) | 71/85 (83%) | 72.3 | 68.1 | 68.7 | 2 | 0 | 0 | 1 | 0 | bug-1 bug-2 electric-0 grass-0 grass-1 ground-1 psychic-0 psychic-2 |
@@ -79,14 +79,14 @@ An explorer's `go` walks past the trainers on the way; a flyer's flies first on 
 | ARCHIE_MARINE_CAVE | 19/20 (95%) | 63.0 | 19/19 (100%) | 62.3 | 98% |
 | JUAN | 18/24 (75%) | 59.3 | 16/26 (61%) | 57.5 | 68% |
 | BRAWLY rematch | 11/11 (100%) | 66.5 | 15/19 (78%) | 64.9 | 89% |
-| FLANNERY rematch | 23/23 (100%) | 65.5 | 20/24 (83%) | 65.1 | 92% |
+| FLANNERY rematch | 24/24 (100%) | 65.7 | 20/24 (83%) | 65.1 | 92% |
 | JUAN rematch | 4/4 (100%) | 67.2 | 6/6 (100%) | 63.3 | 100% |
 | NORMAN rematch | 9/10 (90%) | 67.1 | 7/8 (87%) | 65.4 | 89% |
 | ROXANNE rematch | 12/13 (92%) | 65.6 | 18/26 (69%) | 64.3 | 81% |
 | TATE_AND_LIZA rematch | 10/13 (76%) | 65.4 | 8/10 (80%) | 64.2 | 78% |
-| WATTSON rematch | 17/20 (85%) | 65.5 | 21/22 (95%) | 65.2 | 90% |
+| WATTSON rematch | 17/21 (80%) | 65.6 | 21/22 (95%) | 65.2 | 88% |
 | WINONA rematch | 10/12 (83%) | 67.2 | 9/12 (75%) | 64.4 | 79% |
-| WALLY_VR | 20/22 (90%) | 67.8 | 19/26 (73%) | 67.0 | 82% |
+| WALLY_VR | 21/23 (91%) | 67.9 | 19/26 (73%) | 67.0 | 82% |
 | MAY_EVER_GRANDE | 17/23 (73%) | 71.2 | 18/26 (69%) | 70.5 | 72% |
 | SIDNEY | 21/23 (91%) | 72.2 | 17/26 (65%) | 71.3 | 78% |
 | PHOEBE | 18/23 (78%) | 72.6 | 23/26 (88%) | 72.0 | 83% |
@@ -621,6 +621,8 @@ The team that lost and the team it lost to, and what came before the next try.
 - dark-1, try 2 (lost): THIEVUL:65 SABLEYE:60 SHARPEDO:59 MURKROW:61 ZOROARK:62 MOLTRES_GALAR:56 against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 1 min, +0 levels: won
 - ghost-1, try 1 (lost): DUSCLOPS:66 NOCTOWL:62 LAMPENT:64 BANETTE:69 FROSLASS:62 SPECTRIER:54 against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 1 wild, 0 trainers, 1 min, +0 levels: won
 - grass-2, try 1 (lost): GLOOM:59 SERPERIOR:60 VIRIZION:52 GLOOM:61 RILLABOOM:62 GOGOAT:58 against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 1 min, +0 levels: won
+- water-0, try 1 (lost): SEISMITOAD:63 GOLDUCK:64 PELIPPER:64 AZUMARILL:64 SUICUNE:57 BLASTOISE:68 against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 0 min, +0 levels: lost
+- water-0, try 2 (lost): SEISMITOAD:63 GOLDUCK:65 PELIPPER:65 AZUMARILL:65 SUICUNE:58 BLASTOISE:68 against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 0 min, +1 levels: won
 - water-2, try 1 (lost): PELIPPER:55 GASTRODON_WEST:60 GOLDUCK:60 POLIWHIRL:61 SWAMPERT:64 BARBARACLE:59 against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58; next try after 0 wild, 0 trainers, 3 min, +0 levels: won
 
 ### WINONA rematch
