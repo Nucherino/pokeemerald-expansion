@@ -12,7 +12,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 3 | 1.0 | 2.3 | 10.0 |
 | FLANNERY | 3 | 1 | 2.7 | 1.7 | 24.7 |
 | NORMAN | 3 | 1 | 2.0 | 3.0 | 0.0 |
-| WINONA | 1 | 1 | 1.0 | -2.0 | 5.0 |
+| WINONA | 2 | 2 | 1.0 | 0.0 | 6.0 |
+| TATE_AND_LIZA | 1 | 1 | 1.0 | 0.0 | 6.0 |
 
 ## ghost-average-0-r2x54
 
@@ -46,6 +47,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 6: won (their HP set to 1 after 5 losses)** (+5 above; before: 89 wild, 0 trainers, 40 min)
   - BANETTE:40 GENGAR:39 NOCTOWL:37 BANETTE:39 BANETTE:39 DUSCLOPS:39
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (+2 above; before: 7 wild, 30 trainers, 56 min)
+  - DUSCLOPS:46 GENGAR:45 NOCTOWL:42 BANETTE:45 BANETTE:45 BANETTE:47
+  - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## ghost-average-1-r2x54
 
@@ -112,3 +116,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-2 above; before: 5 wild, 24 trainers, 65 min)
   - DUSCLOPS:43 BANETTE:41 NOCTOWL:39 DUSCLOPS:41 HOUNDSTONE:43 TREVENANT:36
   - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+0 above; before: 6 wild, 38 trainers, 113 min)
+  - HOUNDSTONE:52 BANETTE:50 NOCTOWL:46 DUSCLOPS:49 DUSCLOPS:51 TREVENANT:44
+  - against CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
