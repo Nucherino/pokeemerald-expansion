@@ -18,3 +18,13 @@
 - [1:18, 2 badges, DewfordTown_Gym] [Dewford] Badge 2 KNUCKLE (Brawly) won with Staravia L21 (Wing Attack). Hoothoot lost to Payback crit. Party: Staravia L21, Hawlucha L18, Taillow L18, Hoothoot L18. Next: Mauville (Wattson, Electric: flying types take 2x from Electric, so grind Hawlucha/Staravia and consider Rock Tomb/other coverage). Reviews filed (8/10).
 - [1:24, 2 badges, GraniteCave_B1F] (auto) Caught: COMBEE:17. Party: STARAVIA:22 HAWLUCHA:19 TAILLOW:19 HOOTHOOT:18 COMBEE:17.
 - [1:27, 2 badges, GraniteCave_1F] (auto) Caught: SKIPLOOM:18. Party: TAILLOW:20 HAWLUCHA:19 STARAVIA:22 HOOTHOOT:18 COMBEE:17 SKIPLOOM:18.
+- [1:58, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: COMBEE:25 HAWLUCHA:25 STARAVIA:26 NOCTOWL:24 SKIPLOOM:25 SWELLOW:27. Theirs: JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24.
+- [2:01, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:01, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: COMBEE:25 HAWLUCHA:26 STARAVIA:26 NOCTOWL:25 SKIPLOOM:25 SWELLOW:27.
+- [2:02, 3 badges, MauvilleCity_PokemonCenter_1F] [Mauville] Badge 3 DYNAMO (Wattson) won. Team: Swellow L27, Staravia L26, Hawlucha L26, Noctowl L25, Combee L25, Skiploom L25. Wally rival beaten Mauville. Caught nothing new this stretch (have 20 Poke Balls, 2 Premier). Next: Team Magma blocks road to Lavaridge; Fiery Path -> Fallarbor -> Meteor Falls.
+- [2:10, 3 badges, MauvilleCity_PokemonCenter_1F] Took over at 2:10, 3 badges (Mauville). Team: Swellow L28, Hawlucha L26, Staravia L27, Noctowl L26, Skiploom L26, Combee L26. Next: Team Magma blocks road to Lavaridge; heading via Fiery Path to Fallarbor/Meteor Falls.
+- [2:35, 3 badges, Route114] (auto) Caught: SWABLU:25. Party: SWELLOW:30 HAWLUCHA:29 STARAVIA:29 JUMPLUFF:28 COMBEE:27 NOCTOWL:28.
+- [3:09, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: SWELLOW:33 HAWLUCHA:32 STARAVIA:31 JUMPLUFF:31 COMBEE:30 NOCTOWL:30. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:12, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:12, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: SWELLOW:33 HAWLUCHA:32 STARAVIA:32 JUMPLUFF:32 COMBEE:31 NOCTOWL:31.
+- [3:13, 4 badges, LavaridgeTown_PokemonCenter_1F] [3:14, 4 badges, Lavaridge] Badge 4 HEAT (Flannery) won, but near wipe: Fire/Ground team (Camerupt, Numel) hits Flying with Ground. Team: Swellow L33, Hawlucha L32, Staravia L32, Jumpluff L32, Combee L31, Noctowl L31. Maxie beaten on Mt Chimney. Next: Petalburg (Norman, 5th badge). Caught Swablu (PC box1). Trumbeak escaped during catch. Heal() flies to nearest center: careful, it moves you away from a fight spot.

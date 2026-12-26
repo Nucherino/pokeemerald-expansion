@@ -20,3 +20,14 @@
 - [1:41, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [1:41, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GLIGAR:28 NOCTOWL:25 SWELLOW:26 HAWLUCHA:25.
 - [1:42, 3 badges, MauvilleCity_Gym] Badge 3 DYNAMO (Wattson) won in Mauville. Party: Gligar L27, Noctowl L24, Swellow L25, Hawlucha L25. Got TM41 Volt Switch. Next: Route 111/Fortree/ Lilycove etc; Badge 4 Flannery (Lavaridge) or Winona (Fortree) - check state.
+- [2:10, 3 badges, Route114] (auto) Caught: SWABLU:27. Party: GLIGAR:31 NOCTOWL:29 HAWLUCHA:29 SWELLOW:30 SWABLU:27.
+- [2:12, 3 badges, MeteorFalls_1F_1R] (auto) Caught: NOIBAT:27. Party: GLIGAR:32 NOCTOWL:29 HAWLUCHA:29 SWELLOW:30 SWABLU:27 NOIBAT:27.
+- [2:32, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GLIGAR:34 NOCTOWL:31 HAWLUCHA:31 SWELLOW:32 SWABLU:28 NOIBAT:28. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [2:35, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:35, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GLIGAR:34 NOCTOWL:32 HAWLUCHA:31 SWELLOW:32 SWABLU:29 NOIBAT:28.
+- [2:36, 4 badges, LavaridgeTown_Gym_1F] [2:36, 4 badges, LavaridgeTown_Gym] Heat Badge from Flannery (auto, won). Got TM99 Overheat. Team: Gligar L34, Noctowl L32, Hawlucha L31, Swellow L32, Swablu L29 (Fairy/Flying here), Noibat L28. Caught Swablu, Noibat; Skarmory and Delibird fainted before catch. Maxie beaten on Mt Chimney. Heal at Lavaridge PC then Petalburg (Norman, badge 5). Use heal before each Gym.
+- [2:55, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GLIGAR:36 NOCTOWL:33 HAWLUCHA:32 SWELLOW:33 NOIBAT:30 SWABLU:30. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [2:58, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [2:58, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GLIGAR:36 NOCTOWL:33 HAWLUCHA:33 SWELLOW:34 NOIBAT:31 SWABLU:30.
+- [2:59, 5 badges, PetalburgCity_WallysHouse] [2:55, 5 badges] Balance Badge from Norman (Petalburg) won with auto. Gligar and Noctowl fainted in the fight, healed later. Got Vs Seeker, TM34 Facade, HM03 Surf. Next: check state, heal, then the next Gym/League route.
+- [3:15, 5 badges, Route118] (auto) Caught: DUCKLETT:33. Party: GLIGAR:37 NOCTOWL:34 HAWLUCHA:34 SWELLOW:35 NOIBAT:32 SWABLU:31.

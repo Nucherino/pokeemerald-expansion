@@ -21,3 +21,11 @@
 - [1:31, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:31, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: CORVISQUIRE:22 HOOTHOOT:18 TAILLOW:20 HOOTHOOT:18 HAWLUCHA:18 WINGULL:17.
 - [1:31, 2 badges, DewfordTown_Gym] [1:35, 2 badges, DewfordTown_Gym] Beat Brawly (Knuckle Badge) with auto. Got TM44 Bulk Up. Team: CORVISQUIRE L21, HOOTHOOT x2 L18, TAILLOW L19, HAWLUCHA L17, WINGULL L16. Next: Letter to Steven? Then Mt Chimney? Check state.
+- [1:39, 2 badges, GraniteCave_B2F] (auto) Caught: SPEAROW:18. Party: WINGULL:19 NOCTOWL:20 TAILLOW:20 HOOTHOOT:19 HAWLUCHA:19 CORVISQUIRE:23.
+- [1:44, 2 badges, GraniteCave_StevensRoom] [1:44, 2 badges, GraniteCave_StevensRoom] Delivered Mr Stone's letter to Steven, got TM35 Air Slash, Steven registered in PokeNav. Team: Taillow L21, Noctowl x2 L21, Hawlucha L20, Wingull L19, Corvisquire L23. Caught Spearow (in PC box1). Next: Mauville Gym (Wattson) for badge 3.
+- [2:13, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HAWLUCHA:25 NOCTOWL:25 NOCTOWL:25 PELIPPER:25 CORVISQUIRE:26 SWELLOW:25. Theirs: JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24.
+- [2:15, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:15, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HAWLUCHA:25 NOCTOWL:25 NOCTOWL:26 PELIPPER:25 CORVISQUIRE:27 SWELLOW:26.
+- [2:15, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo) won vs Wattson with auto; got TM41 Volt Switch. Team: Swellow, Noctowl x2, Hawlucha (learned Brick Break), Pelipper, Corvisquire, all ~L25. Next: Mauville/Route 117 etc., check state for next story step.
+- [2:24, 3 badges, FieryPath] (auto) Caught: DRIFLOON:23. Party: HAWLUCHA:27 NOCTOWL:26 NOCTOWL:27 PELIPPER:26 CORVISQUIRE:28 SWELLOW:27.
+- [2:49, 3 badges, MeteorFalls_1F_1R] (auto) Caught: MURKROW:26. Party: PELIPPER:29 NOCTOWL:29 NOCTOWL:29 CORVISQUIRE:30 SWELLOW:29 HAWLUCHA:28.

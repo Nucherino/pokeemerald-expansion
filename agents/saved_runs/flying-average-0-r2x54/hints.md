@@ -1,0 +1,1 @@
+- [1:49, 2 badges, SlateportCity_OceanicMuseum_1F] Captain Stern was said to be at the Oceanic Museum in Slateport, but the museum is full of Team Aqua members and I can't find him; how do I get to Captain Stern to deliver Devon Goods?
