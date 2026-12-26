@@ -1,0 +1,3 @@
+- [1:38, 1 badges, RustboroCity_DevonCorp_1F] Devon Corp employees say a parcel was stolen by a robber; I don't know where the robber went or where the story continues from Rustboro City.
+- [8:54, 7 badges, SootopolisCity_PokemonCenter_1F] Route to the Cave of Origin / Wallace from Sootopolis City: go(to Cave of Origin) says no way on foot or Surf. The quest log says find Wallace in the Cave of Origin, after diving on Route 126.
+- [9:59, 8 badges, CaveOfOrigin_1F] Cave of Origin in Sootopolis: the Legends quest says one legendary rests here, but the 1F and B1F are closed loops with no way deeper; where is the legendary and how do I reach it?
