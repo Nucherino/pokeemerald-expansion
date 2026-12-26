@@ -22,3 +22,5 @@
 - [1:29, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: ZIGZAGOON_GALAR:18 PURRLOIN:18 HOUNDOUR:20. Party: LAMPENT:24 DUSKULL:23 SHUPPET:21.
 - [1:31, 2 badges, Route104] (auto) Caught: ELECTRIKE:21. Party: LAMPENT:25 DUSKULL:23 SHUPPET:21.
 - [1:32, 2 badges, Route104] (auto) Caught: DUSKULL:21. Party: LAMPENT:25 DUSKULL:23 SHUPPET:22 DUSKULL:21.
+- [1:33, 2 badges, PetalburgCity_PokemonCenter_1F] [1:33, 2 badges, Route104] Took over. Team: Lampent L25, Duskull L23, Shuppet L22, Duskull L21 (new catch). Plan: heal, beat Billy on Route 104, then Wattson in Mauville (badge 3). Consider adding a non-Ghost-weak answer (Dark moves hurt us; Ghost is weak to Dark and Ghost).
+- [1:48, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: CORSOLA_GALAR:21 BRAMBLEGHAST:21 SHUPPET:23. Party: LAMPENT:27 DUSKULL:25 SHUPPET:24 DUSKULL:23.
