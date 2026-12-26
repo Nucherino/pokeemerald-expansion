@@ -13,6 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 1 | 1.7 | 1.3 | 18.0 |
 | NORMAN | 3 | 2 | 1.7 | 2.3 | 12.7 |
 | WINONA | 3 | 2 | 1.3 | -0.7 | 8.3 |
+| TATE_AND_LIZA | 1 | 1 | 1.0 | -1.0 | 3.0 |
 
 ## electric-average-0-r3x54
 
@@ -64,6 +65,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-1 above; before: 11 wild, 32 trainers, 121 min)
   - MORPEKO_FULL_BELLY:39 GALVANTULA:41 LUXRAY:44 MANECTRIC:39 EMOLGA:39 ZEBSTRIKA:41
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (-1 above; before: 3 wild, 29 trainers, 67 min)
+  - EMOLGA:46 GALVANTULA:48 LUXRAY:49 MANECTRIC:46 ZEBSTRIKA:47 MORPEKO_FULL_BELLY:45
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## electric-average-2-r3x54
 

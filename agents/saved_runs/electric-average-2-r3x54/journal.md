@@ -57,3 +57,5 @@
 - [6:11, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [6:11, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: MANECTRIC:41 TYNAMO:38 GALVANTULA:42 MINUN:41 EMOLGA:44 AMPHAROS:45.
 - [6:12, 6 badges, FortreeCity_Gym] [6:10, 6 badges, FortreeCity_Gym] Won Winona's Feather Badge (Badge 6) with Galvantula/Emolga/Ampharos/Manectric after Tynamo fainted. Got TM92 Brave Bird. Gligar (Ground/Flying) is immune to Discharge: use Ice (Minun) or Rock. Winona heals a lot. Next: Mt. Pyre / Mossdeep. Party low: heal before moving on.
+- [6:26, 6 badges, MtPyre_Exterior] (auto) Caught: LUXRAY:42. Party: AMPHAROS:47 EELEKTRIK:39 GALVANTULA:43 MINUN:42 EMOLGA:45 MANECTRIC:42.
+- [6:38, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
