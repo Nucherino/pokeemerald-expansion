@@ -1,1 +1,2 @@
 - [8:10, 7 badges, Underwater_Route128] After diving on Route 128 I reached Underwater_SeafloorCavern, a tiny area with a stolen submarine hull blocking the north wall; where is the Seafloor Cavern boss (Team Aqua) and how do I reach it?
+- [9:32, 8 badges, Route134] Legends: the quest says to DIVE at the dark patch at sea on Route 134 to open the sealed ruins, but I can't find or reach the dark patch with Surf from the shore.
