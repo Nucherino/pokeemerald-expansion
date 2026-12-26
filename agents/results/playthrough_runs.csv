@@ -151,7 +151,7 @@ steel-average-2-r2x54,STEEL,average,2,done,,8,12.23,383,428,159,18,8,5.95,31,135
 steel-average-2-r3x54,STEEL,average,2,done,,8,12.27,400,398,132,15,6,5.56,22,953,3350,0.33,16,4
 water-average-0-all54,WATER,average,0,done,,8,14.84,408,429,149,33,7,6.04,32,1379,4737,0.47,12,11
 water-average-0-r2x54,WATER,average,0,done,,8,10.97,370,337,84,15,7,4.93,30,1243,4492,0.45,15,4
-water-average-0-r3x54,WATER,average,0,playing,,8,11.86,383,370,122,29,8,4.87,34,1482,5472,0.55,13,4
+water-average-0-r3x54,WATER,average,0,playing,,8,11.86,383,370,122,29,8,4.87,38,1615,6054,0.61,13,4
 water-average-1-all54,WATER,average,1,done,,8,14.91,403,427,163,36,8,5.87,35,1554,5350,0.56,18,11
 water-average-1-r2x54,WATER,average,1,done,,8,10.44,373,308,63,17,10,4.64,30,1299,4975,0.5,14,9
 water-average-1-r3x54,WATER,average,1,done,,8,10.42,350,362,116,21,5,5.24,29,1253,4398,0.44,16,1

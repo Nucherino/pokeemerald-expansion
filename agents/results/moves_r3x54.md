@@ -1,6 +1,6 @@
 # The moves the players used (r3x54)
 
-6371 uses of 265 moves in 51 games, counted from the battle text the players were shown. Made by `agents/players/moves.py`.
+6388 uses of 265 moves in 51 games, counted from the battle text the players were shown. Made by `agents/players/moves.py`.
 
 | move | uses | games |
 |---|---|---|
@@ -11,11 +11,11 @@
 | Play Rough | 148 | 10 |
 | Crunch | 148 | 23 |
 | Rock Tomb | 145 | 25 |
-| Rock Slide | 134 | 16 |
+| Rock Slide | 137 | 16 |
 | Water Pulse | 133 | 16 |
 | Psybeam | 114 | 11 |
 | Air Slash | 113 | 11 |
-| Ice Beam | 108 | 10 |
+| Ice Beam | 111 | 10 |
 | Night Slash | 107 | 9 |
 | Aerial Ace | 105 | 13 |
 | Power Gem | 104 | 8 |
@@ -26,9 +26,9 @@
 | Foul Play | 68 | 7 |
 | Thunderbolt | 68 | 5 |
 | Acid | 67 | 3 |
-| Mud Shot | 65 | 9 |
+| Mud Shot | 66 | 9 |
+| Hydro Pump | 63 | 9 |
 | Brick Break | 63 | 11 |
-| Hydro Pump | 62 | 9 |
 | Zen Headbutt | 62 | 6 |
 | Energy Ball | 61 | 5 |
 | Extrasensory | 60 | 12 |
@@ -42,7 +42,7 @@
 | Sucker Punch | 49 | 12 |
 | Brave Bird | 49 | 10 |
 | Flamethrower | 49 | 7 |
-| Aqua Tail | 46 | 7 |
+| Aqua Tail | 47 | 7 |
 | Razor Leaf | 46 | 6 |
 | Venoshock | 45 | 5 |
 | Bug Buzz | 44 | 6 |
@@ -57,9 +57,9 @@
 | Bulldoze | 36 | 8 |
 | Iron Head | 36 | 5 |
 | Dragon Breath | 35 | 4 |
+| Rock Smash | 35 | 11 |
 | Wing Attack | 34 | 9 |
 | Metal Claw | 34 | 9 |
-| Rock Smash | 34 | 10 |
 | Confusion | 33 | 8 |
 | Dark Pulse | 32 | 6 |
 | Payback | 32 | 5 |
@@ -68,10 +68,10 @@
 | Power Whip | 31 | 6 |
 | Psyshock | 31 | 4 |
 | Sludge Bomb | 31 | 4 |
+| Double-Edge | 30 | 10 |
 | Facade | 30 | 4 |
 | Poison Jab | 30 | 4 |
 | Drain Punch | 30 | 5 |
-| Double-Edge | 29 | 10 |
 | Acrobatics | 28 | 6 |
 | Seed Bomb | 28 | 7 |
 | Icy Wind | 28 | 3 |
@@ -109,6 +109,7 @@
 | Air Cutter | 17 | 5 |
 | Poison Sting | 17 | 6 |
 | High Jump Kick | 17 | 6 |
+| Superpower | 16 | 9 |
 | Thief | 16 | 5 |
 | Meteor Mash | 16 | 5 |
 | Low Sweep | 16 | 3 |
@@ -117,9 +118,9 @@
 | Smack Down | 16 | 4 |
 | Bubble Beam | 15 | 6 |
 | SURF | 15 | 15 |
-| Superpower | 15 | 9 |
 | Drill Peck | 15 | 2 |
 | Lick | 15 | 2 |
+| Hurricane | 14 | 5 |
 | Flash Cannon | 14 | 4 |
 | Freeze-Dry | 14 | 2 |
 | Aurora Beam | 14 | 2 |
@@ -145,7 +146,6 @@
 | Disarming Voice | 10 | 2 |
 | Hyper Voice | 10 | 2 |
 | Surf | 10 | 2 |
-| Hurricane | 9 | 5 |
 | Twister | 9 | 1 |
 | Electro Ball | 9 | 2 |
 | Great Ball | 9 | 5 |
