@@ -1,0 +1,367 @@
+sheet,number,run,picture,map,played,label
+front-01.png,1,ghost-average-0-all54,0001.png,Route101,0:00,GASTLY against a wild WURMPLE
+front-01.png,2,ghost-average-0-all54,0026.png,Route103,0:05,GASTLY against a wild DUSKULL
+front-01.png,3,ghost-average-0-all54,0036.png,Route103,0:06,"GASTLY against MAY_ROUTE_103_TREECKO, HOUNDOUR"
+front-01.png,4,ghost-average-0-all54,0102.png,Route102,0:08,"GASTLY against CALVIN_1, POOCHYENA"
+front-01.png,5,ghost-average-0-all54,0105.png,Route102,0:10,"GASTLY against ALLEN, ZIGZAGOON"
+front-01.png,6,ghost-average-0-all54,0106.png,Route102,0:11,"GASTLY against ALLEN, TAILLOW"
+front-01.png,7,ghost-average-0-all54,0174.png,Route104,0:15,"GASTLY against DARIAN, MAGIKARP"
+front-01.png,8,ghost-average-0-all54,0177.png,Route104,0:17,GASTLY against a wild SHUPPET
+front-01.png,9,ghost-average-0-all54,0182.png,Route104,0:19,GASTLY against a wild ELECTRIKE
+front-01.png,10,ghost-average-0-all54,0184.png,Route104,0:23,GASTLY against a wild WINGULL
+front-01.png,11,ghost-average-0-all54,0186.png,Route104,0:27,GASTLY against a wild MARILL
+front-01.png,12,ghost-average-0-all54,0189.png,Route104,0:33,GASTLY against a wild MAKUHITA
+front-01.png,13,ghost-average-0-all54,0190.png,Route104,0:34,GASTLY against a wild SEEDOT
+front-01.png,14,ghost-average-0-all54,0191.png,Route104,0:35,GASTLY against a wild SHROOMISH
+front-01.png,15,ghost-average-0-all54,0192.png,Route104,0:39,GASTLY against a wild NIDORAN_F
+front-01.png,16,ghost-average-0-all54,0222.png,PetalburgWoods,0:41,"GASTLY against JAMES_1, NINCADA"
+front-01.png,17,ghost-average-0-all54,0236.png,RustboroCity_Gym,0:44,"GASTLY against JOSH, GEODUDE"
+front-01.png,18,ghost-average-0-all54,0240.png,RustboroCity_Gym,0:46,"SHUPPET against TOMMY, DWEBBLE"
+front-01.png,19,ghost-average-0-all54,0249.png,RustboroCity_Gym,0:49,"SHUPPET against ROXANNE_1, AMAURA"
+front-01.png,20,ghost-average-0-all54,0250.png,RustboroCity_Gym,0:50,"DUSKULL against ROXANNE_1, NOSEPASS"
+front-02.png,1,ghost-average-0-all54,0263.png,Route104,0:53,"SHUPPET against HALEY_1, LOTAD"
+front-02.png,2,ghost-average-0-all54,0265.png,Route104,0:56,GASTLY against a wild MACHOP
+front-02.png,3,ghost-average-0-all54,0266.png,Route104,1:03,DUSKULL against a wild EKANS
+front-02.png,4,ghost-average-0-all54,0267.png,Route104,1:04,DUSKULL against a wild DIGLETT
+front-02.png,5,ghost-average-0-all54,0268.png,Route104,1:09,DUSKULL against a wild VULPIX
+front-02.png,6,ghost-average-0-all54,0269.png,Route104,1:15,GASTLY against a wild DROWZEE
+front-02.png,7,ghost-average-0-all54,0293.png,Route116,1:25,GASTLY against a wild CLEFFA
+front-02.png,8,ghost-average-0-all54,0313.png,RusturfTunnel,1:32,GASTLY against a wild KLINK
+front-02.png,9,ghost-average-0-all54,0397.png,RustboroCity,1:40,"GASTLY against MAY_RUSTBORO_TREECKO, PURRLOIN"
+front-02.png,10,ghost-average-0-all54,0426.png,DewfordTown_Gym,1:45,"GASTLY against LAURA, MIENFOO"
+front-02.png,11,ghost-average-0-all54,0429.png,DewfordTown_Gym,1:46,"GASTLY against LILITH, CRABRAWLER"
+front-02.png,12,ghost-average-0-all54,0432.png,DewfordTown_Gym,1:47,"GASTLY against JOCELYN, MEDITITE"
+front-02.png,13,ghost-average-0-all54,0456.png,Route106,1:53,"GASTLY against NED, TENTACOOL"
+front-02.png,14,ghost-average-0-all54,0462.png,GraniteCave_1F,1:55,GASTLY against a wild TYROGUE
+front-02.png,15,ghost-average-0-all54,0463.png,GraniteCave_1F,1:56,GASTLY against a wild CORSOLA_GALAR
+front-02.png,16,ghost-average-0-all54,0506.png,Route109,2:01,"GASTLY against LOLA_1, AZURILL"
+front-02.png,17,ghost-average-0-all54,0546.png,SlateportCity_OceanicMuseum_2F,2:04,"GASTLY against GRUNT_MUSEUM_1, CARVANHA"
+front-02.png,18,ghost-average-0-all54,0549.png,SlateportCity_OceanicMuseum_2F,2:04,"GASTLY against GRUNT_MUSEUM_2, ZUBAT"
+front-02.png,19,ghost-average-0-all54,0608.png,Route110,2:07,"GASTLY against ISABEL_1, PLUSLE"
+front-02.png,20,ghost-average-0-all54,0609.png,Route110,2:07,"GASTLY against ISABEL_1, MINUN"
+front-03.png,1,ghost-average-0-all54,0613.png,Route110,2:08,GASTLY against a wild DRIFLOON
+front-03.png,2,ghost-average-0-all54,0633.png,Route110,2:11,"HAUNTER against TIMMY, ARON"
+front-03.png,3,ghost-average-0-all54,0638.png,Route110,2:12,"HAUNTER against MAY_ROUTE_110_TREECKO, ZIGZAGOON_GALAR"
+front-03.png,4,ghost-average-0-all54,0651.png,Route110,2:16,"DUSKULL against ALYSSA, MAGNEMITE"
+front-03.png,5,ghost-average-0-all54,0653.png,Route110,2:17,"DUSKULL against EDWARD, ABRA"
+front-03.png,6,ghost-average-0-all54,0655.png,Route110,2:17,"DUSKULL against DALE, WAILMER"
+front-03.png,7,ghost-average-0-all54,0657.png,Route110,2:19,"DUSKULL against EDWIN_1, LOMBRE"
+front-03.png,8,ghost-average-0-all54,0658.png,Route110,2:19,"DUSKULL against EDWIN_1, NUZLEAF"
+front-03.png,9,ghost-average-0-all54,0680.png,MauvilleCity,2:21,"HAUNTER against WALLY_MAUVILLE, BRAMBLEGHAST"
+front-03.png,10,ghost-average-0-all54,0703.png,MauvilleCity_Gym,2:24,"HAUNTER against KIRK, VOLTORB"
+front-03.png,11,ghost-average-0-all54,0705.png,MauvilleCity_Gym,2:25,"CORSOLA_GALAR against BEN, LINOONE"
+front-03.png,12,ghost-average-0-all54,0706.png,MauvilleCity_Gym,2:25,"CORSOLA_GALAR against BEN, GULPIN"
+front-03.png,13,ghost-average-0-all54,0708.png,MauvilleCity_Gym,2:27,"DUSKULL against ANGELO, ILLUMISE"
+front-03.png,14,ghost-average-0-all54,0709.png,MauvilleCity_Gym,2:27,"DUSKULL against ANGELO, VOLBEAT"
+front-03.png,15,ghost-average-0-all54,0721.png,MauvilleCity_Gym,2:31,"SHUPPET against WATTSON_1, MANECTRIC"
+front-03.png,16,ghost-average-0-all54,0722.png,MauvilleCity_Gym,2:32,"HAUNTER against WATTSON_1, MAGNETON"
+front-03.png,17,ghost-average-0-all54,0745.png,Route111,2:35,"SHUPPET against CELINA, ROSELIA"
+front-03.png,18,ghost-average-0-all54,0747.png,Route111,2:36,"SHUPPET against TYRON, SANDSHREW"
+front-03.png,19,ghost-average-0-all54,0750.png,Route111,2:36,"SHUPPET against HAYDEN, NUMEL"
+front-03.png,20,ghost-average-0-all54,0786.png,Route117,2:45,"CORSOLA_GALAR against ISAAC_1, WHISMUR"
+front-04.png,1,ghost-average-0-all54,0790.png,Route117,2:47,"CORSOLA_GALAR against DYLAN_1, DODUO"
+front-04.png,2,ghost-average-0-all54,0798.png,Route117,2:48,"CORSOLA_GALAR against DEREK, DUSTOX"
+front-04.png,3,ghost-average-0-all54,0799.png,Route117,2:48,"CORSOLA_GALAR against DEREK, BEAUTIFLY"
+front-04.png,4,ghost-average-0-all54,0801.png,Route117,2:49,"CORSOLA_GALAR against BRANDI, RALTS"
+front-04.png,5,ghost-average-0-all54,0805.png,Route117,2:52,"HAUNTER against LYDIA_1, GOLDEEN"
+front-04.png,6,ghost-average-0-all54,0806.png,Route117,2:52,"HAUNTER against LYDIA_1, SKITTY"
+front-04.png,7,ghost-average-0-all54,0830.png,Route110,2:59,SHUPPET against a wild NOCTOWL
+front-04.png,8,ghost-average-0-all54,0836.png,Route112,3:03,"CORSOLA_GALAR against BRYANT, SLUGMA"
+front-04.png,9,ghost-average-0-all54,0848.png,Route113,3:07,"SHUPPET against LUNG, KOFFING"
+front-04.png,10,ghost-average-0-all54,0849.png,Route113,3:07,"SHUPPET against LUNG, NINJASK"
+front-04.png,11,ghost-average-0-all54,0851.png,Route113,3:08,"SHUPPET against LAWRENCE, BALTOY"
+front-04.png,12,ghost-average-0-all54,0853.png,Route113,3:09,"SHUPPET against JAYLEN, TRAPINCH"
+front-04.png,13,ghost-average-0-all54,0859.png,Route113,3:10,"SHUPPET against TORI_AND_TIA, SPINDA"
+front-04.png,14,ghost-average-0-all54,0870.png,Route112,3:21,CORSOLA_GALAR against a wild YAMASK
+front-04.png,15,ghost-average-0-all54,0878.png,Route114,3:24,"CORSOLA_GALAR against NOLAN, BARBOACH"
+front-04.png,16,ghost-average-0-all54,0942.png,MtChimney,3:35,"CORSOLA_GALAR against TABITHA_MT_CHIMNEY, MIGHTYENA"
+front-04.png,17,ghost-average-0-all54,0943.png,MtChimney,3:37,"HAUNTER against TABITHA_MT_CHIMNEY, GOLBAT"
+front-04.png,18,ghost-average-0-all54,0968.png,MtChimney,3:42,"HAUNTER against MAXIE_MT_CHIMNEY, CAMERUPT"
+front-04.png,19,ghost-average-0-all54,0988.png,JaggedPass,3:47,"CORSOLA_GALAR against DIANA_1, ODDISH"
+front-04.png,20,ghost-average-0-all54,0989.png,JaggedPass,3:47,"CORSOLA_GALAR against DIANA_1, SWABLU"
+front-05.png,1,ghost-average-0-all54,1015.png,LavaridgeTown_Gym_B1F,3:50,"CORSOLA_GALAR against JACE, PONYTA"
+front-05.png,2,ghost-average-0-all54,1017.png,LavaridgeTown_Gym_1F,3:52,"CORSOLA_GALAR against GERALD, KECLEON"
+front-05.png,3,ghost-average-0-all54,1030.png,LavaridgeTown_Gym_1F,3:57,"HAUNTER against FLANNERY_1, TORKOAL"
+front-05.png,4,ghost-average-0-all54,1060.png,Route112,4:03,CORSOLA_GALAR against a wild CARBINK
+front-05.png,5,ghost-average-0-all54,1061.png,Route112,4:05,CORSOLA_GALAR against a wild SKARMORY
+front-05.png,6,ghost-average-0-all54,1062.png,Route112,4:08,HAUNTER against a wild MISDREAVUS
+front-05.png,7,ghost-average-0-all54,1063.png,Route112,4:10,HAUNTER against a wild COTTONEE
+front-05.png,8,ghost-average-0-all54,1064.png,Route112,4:10,HAUNTER against a wild TURTONATOR
+front-05.png,9,ghost-average-0-all54,1065.png,Route112,4:12,CORSOLA_GALAR against a wild SOLROCK
+front-05.png,10,ghost-average-0-all54,1066.png,Route112,4:13,CORSOLA_GALAR against a wild SILICOBRA
+front-05.png,11,ghost-average-0-all54,1067.png,Route112,4:14,CORSOLA_GALAR against a wild BELLSPROUT
+front-05.png,12,ghost-average-0-all54,1070.png,Route112,4:22,GENGAR against a wild LUNATONE
+front-05.png,13,ghost-average-0-all54,1096.png,Route111,4:36,"CORSOLA_GALAR against DUSTY_1, SANDSLASH"
+front-05.png,14,ghost-average-0-all54,1120.png,PetalburgCity_Gym,4:47,"YAMASK against MARY, DELCATTY"
+front-05.png,15,ghost-average-0-all54,1126.png,PetalburgCity_Gym,4:49,"COFAGRIGUS against RANDALL, SWELLOW"
+front-05.png,16,ghost-average-0-all54,1139.png,PetalburgCity_Gym,4:58,"COFAGRIGUS against ALEXIA, WIGGLYTUFF"
+front-05.png,17,ghost-average-0-all54,1144.png,PetalburgCity_Gym,5:06,"COFAGRIGUS against BERKE, VIGOROTH"
+front-05.png,18,ghost-average-0-all54,1158.png,PetalburgCity_Gym,5:12,"DUSCLOPS against NORMAN_1, SLAKING"
+front-05.png,19,ghost-average-0-all54,1240.png,Route118,5:34,DUSCLOPS against a wild SHEDINJA
+front-05.png,20,ghost-average-0-all54,1249.png,Route119,5:40,BANETTE against a wild HOUNDSTONE
+front-06.png,1,ghost-average-0-all54,1250.png,Route119,5:41,BANETTE against a wild TREVENANT
+front-06.png,2,ghost-average-0-all54,1251.png,Route119,5:41,BANETTE against a wild COMFEY
+front-06.png,3,ghost-average-0-all54,1254.png,Route119,5:43,BANETTE against a wild GOURGEIST_AVERAGE
+front-06.png,4,ghost-average-0-all54,1256.png,Route119,5:44,"BANETTE against DONALD, SILCOON"
+front-06.png,5,ghost-average-0-all54,1259.png,Route119,5:45,"BANETTE against CATHERINE_1, GLOOM"
+front-06.png,6,ghost-average-0-all54,1265.png,Route119,5:45,"BANETTE against JACKSON_1, BRELOOM"
+front-06.png,7,ghost-average-0-all54,1275.png,Route119,5:48,"BANETTE against HUGH, TROPIUS"
+front-06.png,8,ghost-average-0-all54,1294.png,Route119_WeatherInstitute_2F,5:53,"BANETTE against SHELLY_WEATHER_INSTITUTE, GRIMER"
+front-06.png,9,ghost-average-0-all54,1295.png,Route119_WeatherInstitute_2F,5:55,"GENGAR against SHELLY_WEATHER_INSTITUTE, SHARPEDO"
+front-06.png,10,ghost-average-0-all54,1316.png,Route119,5:56,"COFAGRIGUS against MAY_ROUTE_119_TREECKO, SHIFTRY"
+front-06.png,11,ghost-average-0-all54,1317.png,Route119,5:58,"DUSCLOPS against MAY_ROUTE_119_TREECKO, LINOONE_GALAR"
+front-06.png,12,ghost-average-0-all54,1318.png,Route119,6:03,"CURSOLA against MAY_ROUTE_119_TREECKO, LIEPARD"
+front-06.png,13,ghost-average-0-all54,1319.png,Route119,6:03,"CURSOLA against MAY_ROUTE_119_TREECKO, HOUNDOOM"
+front-06.png,14,ghost-average-0-all54,1379.png,FortreeCity_Gym,6:14,"CURSOLA against JARED, DODRIO"
+front-06.png,15,ghost-average-0-all54,1384.png,FortreeCity_Gym,6:19,"CURSOLA against FLINT, XATU"
+front-06.png,16,ghost-average-0-all54,1394.png,FortreeCity_Gym,6:23,"CURSOLA against WINONA_1, JUMPLUFF"
+front-06.png,17,ghost-average-0-all54,1395.png,FortreeCity_Gym,6:24,"GENGAR against WINONA_1, CHATOT"
+front-06.png,18,ghost-average-0-all54,1396.png,FortreeCity_Gym,6:27,"DUSCLOPS against WINONA_1, PELIPPER"
+front-06.png,19,ghost-average-0-all54,1417.png,Route120,6:29,"CURSOLA against COLIN, NATU"
+front-06.png,20,ghost-average-0-all54,1423.png,Route120,6:31,"CURSOLA against ANGELICA, CASTFORM_RAINY"
+front-07.png,1,ghost-average-0-all54,1427.png,Route120,6:32,"CURSOLA against JENNIFER, SABLEYE"
+front-07.png,2,ghost-average-0-all54,1437.png,Route120,6:38,"BANETTE against JEFFREY_1, SURSKIT"
+front-07.png,3,ghost-average-0-all54,1446.png,Route121,6:41,"BANETTE against JESSICA_1, SEVIPER"
+front-07.png,4,ghost-average-0-all54,1459.png,Route121,6:46,"GENGAR against CRISTIN_1, LOUDRED"
+front-07.png,5,ghost-average-0-all54,1467.png,Route121,6:47,"GENGAR against VANESSA, PIKACHU"
+front-07.png,6,ghost-average-0-all54,1474.png,Route122,6:51,GENGAR against a wild BASCULEGION_M
+front-07.png,7,ghost-average-0-all54,1476.png,Route122,6:53,CURSOLA against a wild DHELMISE
+front-07.png,8,ghost-average-0-all54,1507.png,Route121,6:59,DUSCLOPS against a wild SPIRITOMB
+front-07.png,9,ghost-average-0-all54,1520.png,Route123,7:03,"DUSCLOPS against ED, ZANGOOSE"
+front-07.png,10,ghost-average-0-all54,1529.png,Route123,7:07,"GENGAR against FREDRICK, MACHOKE"
+front-07.png,11,ghost-average-0-all54,1532.png,Route123,7:07,"GENGAR against JACKI_1, KADABRA"
+front-07.png,12,ghost-average-0-all54,1538.png,Route123,7:09,"GENGAR against JAZMYN, ABSOL"
+front-07.png,13,ghost-average-0-all54,1540.png,Route123,7:09,"GENGAR against DAVIS, PINSIR"
+front-07.png,14,ghost-average-0-all54,1571.png,MagmaHideout_2F_1R,7:17,GENGAR against a wild MEOWTH_GALAR
+front-07.png,15,ghost-average-0-all54,1589.png,MagmaHideout_4F,7:20,"GENGAR against TABITHA_MAGMA_HIDEOUT, WEEZING"
+front-07.png,16,ghost-average-0-all54,1590.png,MagmaHideout_4F,7:22,"CURSOLA against TABITHA_MAGMA_HIDEOUT, CACTURNE"
+front-07.png,17,ghost-average-0-all54,1613.png,MagmaHideout_4F,7:25,"CURSOLA against MAXIE_MAGMA_HIDEOUT, CROBAT"
+front-07.png,18,ghost-average-0-all54,1623.png,MagmaHideout_1F,7:27,BANETTE against a wild DRAKLOAK
+front-07.png,19,ghost-average-0-all54,1624.png,MagmaHideout_1F,7:28,BANETTE against a wild STUNKY
+front-07.png,20,ghost-average-0-all54,1662.png,Route120,7:39,GENGAR against a wild PALOSSAND
+front-08.png,1,ghost-average-0-all54,1697.png,AquaHideout_B2F,7:49,"GENGAR against MATT, MUK"
+front-08.png,2,ghost-average-0-all54,1709.png,Route124,7:53,"GENGAR against DECLAN, GYARADOS"
+front-08.png,3,ghost-average-0-all54,1714.png,Route124,7:54,"GENGAR against LILA_AND_ROY_1, CHINCHOU"
+front-08.png,4,ghost-average-0-all54,1733.png,MossdeepCity_Gym,7:58,"GENGAR against PRESTON, GALLADE"
+front-08.png,5,ghost-average-0-all54,1736.png,MossdeepCity_Gym,8:00,"PALOSSAND against CLIFFORD, BRONZONG"
+front-08.png,6,ghost-average-0-all54,1738.png,MossdeepCity_Gym,8:02,"PALOSSAND against MACEY, SIGILYPH"
+front-08.png,7,ghost-average-0-all54,1740.png,MossdeepCity_Gym,8:04,"GENGAR against NICHOLAS, SLOWKING"
+front-08.png,8,ghost-average-0-all54,1744.png,MossdeepCity_Gym,8:05,"GENGAR against VIRGIL, GARDEVOIR"
+front-08.png,9,ghost-average-0-all54,1746.png,MossdeepCity_Gym,8:07,"GENGAR against SYLVIA, MEDICHAM"
+front-08.png,10,ghost-average-0-all54,1749.png,MossdeepCity_Gym,8:08,"GENGAR against HANNAH, ESPEON"
+front-08.png,11,ghost-average-0-all54,1766.png,MossdeepCity_Gym,8:14,"GENGAR against TATE_AND_LIZA_1, CLAYDOL"
+front-08.png,12,ghost-average-0-all54,1767.png,MossdeepCity_Gym,8:16,"BANETTE against TATE_AND_LIZA_1, GRUMPIG"
+front-08.png,13,ghost-average-0-all54,1806.png,MossdeepCity_SpaceCenter_2F,8:24,"GENGAR against MAXIE_MOSSDEEP, CAMERUPT_MEGA"
+front-08.png,14,ghost-average-0-all54,1846.png,Route127,8:29,"GENGAR against DONNY, STARYU"
+front-08.png,15,ghost-average-0-all54,1851.png,Route128,8:30,"GENGAR against ALEXA, AZUMARILL"
+front-08.png,16,ghost-average-0-all54,1858.png,Route128,8:33,"GENGAR against HARRISON, TENTACRUEL"
+front-08.png,17,ghost-average-0-all54,1860.png,Route128,8:33,"GENGAR against CARLEE, SEAKING"
+front-08.png,18,ghost-average-0-all54,1895.png,SeafloorCavern_Room3,8:39,"GENGAR against SHELLY_SEAFLOOR_CAVERN, WHISCASH"
+front-08.png,19,ghost-average-0-all54,1903.png,SeafloorCavern_Room2,8:41,PALOSSAND against a wild COFAGRIGUS
+front-08.png,20,ghost-average-0-all54,1906.png,Route127,8:42,PALOSSAND against a wild JELLICENT
+front-09.png,1,ghost-average-0-all54,1929.png,SeafloorCavern_Room9,8:51,"BANETTE against ARCHIE, SHARPEDO_MEGA"
+front-09.png,2,ghost-average-0-all54,1991.png,Route126,8:54,"PALOSSAND against NIKKI, SPHEAL"
+front-09.png,3,ghost-average-0-all54,1998.png,Route126,8:57,"PALOSSAND against SIENNA, LUVDISC"
+front-09.png,4,ghost-average-0-all54,2059.png,Route133,9:08,"PALOSSAND against LINDA, HORSEA"
+front-09.png,5,ghost-average-0-all54,2060.png,Route133,9:09,"PALOSSAND against LINDA, SEADRA"
+front-09.png,6,ghost-average-0-all54,2069.png,Route120,9:19,PALOSSAND against a wild DRAGAPULT
+front-09.png,7,ghost-average-0-all54,2071.png,Route120,9:22,PALOSSAND against a wild POLTCHAGEIST_COUNTERFEIT
+front-09.png,8,ghost-average-0-all54,2091.png,Route129,9:31,PALOSSAND against a wild WAILORD
+front-09.png,9,ghost-average-0-all54,2112.png,Route133,9:42,"GENGAR against CONOR, HARIYAMA"
+front-09.png,10,ghost-average-0-all54,2137.png,GraniteCave_1F,9:56,DUSCLOPS against a wild MIMIKYU_DISGUISED
+front-09.png,11,ghost-average-0-all54,2138.png,GraniteCave_1F,9:56,DUSCLOPS against a wild MIMIKYU_BUSTED
+front-09.png,12,ghost-average-0-all54,2156.png,Route119,10:03,DUSCLOPS against a wild ELEKID
+front-09.png,13,ghost-average-0-all54,2159.png,MtPyre_Summit,10:06,DUSCLOPS against a wild FROSLASS
+front-09.png,14,ghost-average-0-all54,2178.png,Route121,10:09,MIMIKYU_DISGUISED against a wild GIRAFARIG
+front-09.png,15,ghost-average-0-all54,2190.png,Route125,10:16,"MIMIKYU_DISGUISED against AURON, MACHAMP"
+front-09.png,16,ghost-average-0-all54,2227.png,SkyPillar_1F,10:26,MIMIKYU_DISGUISED against a wild DOUBLADE
+front-09.png,17,ghost-average-0-all54,2268.png,SootopolisCity_Gym_1F,10:34,"MIMIKYU_DISGUISED against JUAN_1, CRAWDAUNT"
+front-09.png,18,ghost-average-0-all54,2269.png,SootopolisCity_Gym_1F,10:35,"BANETTE against JUAN_1, GOREBYSS"
+front-09.png,19,ghost-average-0-all54,2270.png,SootopolisCity_Gym_1F,10:36,"BANETTE against JUAN_1, KINGDRA"
+front-09.png,20,ghost-average-0-all54,2271.png,SootopolisCity_Gym_1F,10:37,"DUSCLOPS against JUAN_1, WALREIN"
+front-10.png,1,ghost-average-0-all54,2272.png,SootopolisCity_Gym_1F,10:38,"CURSOLA against JUAN_1, LUDICOLO"
+front-10.png,2,ghost-average-0-all54,2299.png,CaveOfOrigin_1F,10:42,"MIMIKYU_BUSTED against GRUNT_SPOT_12, HUNTAIL"
+front-10.png,3,ghost-average-0-all54,2302.png,CaveOfOrigin_B1F,10:46,MIMIKYU_DISGUISED against a wild SPECTRIER
+front-10.png,4,ghost-average-0-all54,2310.png,Route119,10:52,"MIMIKYU_DISGUISED against TAYLOR, CASCOON"
+front-10.png,5,ghost-average-0-all54,2311.png,Route110,10:52,MIMIKYU_DISGUISED against a wild KRABBY
+front-10.png,6,ghost-average-0-all54,2350.png,MarineCave_End,11:24,GENGAR against a wild FLUTTER_MANE
+front-10.png,7,ghost-average-0-all54,2361.png,TerraCave_Entrance,11:38,"MIMIKYU_DISGUISED against GRUNT_SPOT_1, RHYDON"
+front-10.png,8,ghost-average-0-all54,2374.png,TerraCave_Entrance,11:43,"GENGAR against GRUNT_SPOT_2, MAGMORTAR"
+front-10.png,9,ghost-average-0-all54,2375.png,TerraCave_Entrance,11:43,"GENGAR against GRUNT_SPOT_2, MAGCARGO"
+front-10.png,10,ghost-average-0-all54,2391.png,Route118,11:52,GENGAR against a wild DRIFBLIM
+front-10.png,11,ghost-average-0-all54,2392.png,TerraCave_End,11:53,GENGAR against a wild MARSHADOW
+front-10.png,12,ghost-average-0-all54,2411.png,MauvilleCity_Gym,11:55,"GENGAR against WATTSON_5, ELECTRODE"
+front-10.png,13,ghost-average-0-all54,2412.png,MauvilleCity_Gym,11:55,"GENGAR against WATTSON_5, ELECTIVIRE"
+front-10.png,14,ghost-average-0-all54,2413.png,MauvilleCity_Gym,11:56,"GENGAR against WATTSON_5, MAGNEZONE"
+front-10.png,15,ghost-average-0-all54,2414.png,MauvilleCity_Gym,11:56,"GENGAR against WATTSON_5, AMPHAROS"
+front-10.png,16,ghost-average-0-all54,2415.png,MauvilleCity_Gym,11:57,"MIMIKYU_BUSTED against WATTSON_5, RAICHU"
+front-10.png,17,ghost-average-0-all54,2424.png,LavaridgeTown_Gym_1F,12:00,"DUSCLOPS against FLANNERY_5, RAPIDASH"
+front-10.png,18,ghost-average-0-all54,2425.png,LavaridgeTown_Gym_1F,12:02,"CURSOLA against FLANNERY_5, ARCANINE"
+front-10.png,19,ghost-average-0-all54,2434.png,PetalburgCity_Gym,12:06,"GENGAR against NORMAN_5, TAUROS"
+front-10.png,20,ghost-average-0-all54,2435.png,PetalburgCity_Gym,12:07,"GENGAR against NORMAN_5, KANGASKHAN"
+front-11.png,1,ghost-average-0-all54,2436.png,PetalburgCity_Gym,12:08,"MIMIKYU_BUSTED against NORMAN_5, BLISSEY"
+front-11.png,2,ghost-average-0-all54,2442.png,RustboroCity_Gym,12:13,"BANETTE against ROXANNE_5, GOLEM"
+front-11.png,3,ghost-average-0-all54,2443.png,RustboroCity_Gym,12:13,"BANETTE against ROXANNE_5, AURORUS"
+front-11.png,4,ghost-average-0-all54,2444.png,RustboroCity_Gym,12:14,"CURSOLA against ROXANNE_5, KABUTOPS"
+front-11.png,5,ghost-average-0-all54,2445.png,RustboroCity_Gym,12:14,"CURSOLA against ROXANNE_5, AERODACTYL"
+front-11.png,6,ghost-average-0-all54,2446.png,RustboroCity_Gym,12:15,"CURSOLA against ROXANNE_5, OMASTAR"
+front-11.png,7,ghost-average-0-all54,2447.png,RustboroCity_Gym,12:15,"CURSOLA against ROXANNE_5, PROBOPASS"
+front-11.png,8,ghost-average-0-all54,2454.png,DewfordTown_Gym,12:19,"MIMIKYU_DISGUISED against BRAWLY_5, MIENSHAO"
+front-11.png,9,ghost-average-0-all54,2455.png,DewfordTown_Gym,12:19,"MIMIKYU_DISGUISED against BRAWLY_5, HITMONLEE"
+front-11.png,10,ghost-average-0-all54,2456.png,DewfordTown_Gym,12:20,"MIMIKYU_DISGUISED against BRAWLY_5, HITMONTOP"
+front-11.png,11,ghost-average-0-all54,2464.png,FortreeCity_Gym,12:28,"CURSOLA against WINONA_5, ALTARIA"
+front-11.png,12,ghost-average-0-all54,2467.png,Route120,12:28,DUSCLOPS against a wild GLIGAR
+front-11.png,13,ghost-average-0-all54,2481.png,SootopolisCity_Gym_1F,12:39,"BANETTE against JUAN_5, POLITOED"
+front-11.png,14,ghost-average-0-all54,2516.png,VictoryRoad_1F,12:50,"DUSCLOPS against WALLY_VR_1, CURSOLA"
+front-11.png,15,ghost-average-0-all54,2517.png,VictoryRoad_1F,12:50,"DUSCLOPS against WALLY_VR_1, TYPHLOSION_HISUI"
+front-11.png,16,ghost-average-0-all54,2518.png,VictoryRoad_1F,12:52,"GENGAR against WALLY_VR_1, BANETTE"
+front-11.png,17,ghost-average-0-all54,2521.png,VictoryRoad_1F,12:53,MIMIKYU_DISGUISED against a wild GOOMY
+front-11.png,18,ghost-average-0-all54,2527.png,VictoryRoad_B1F,12:54,"MIMIKYU_DISGUISED against SAMUEL, MAWILE"
+front-11.png,19,ghost-average-0-all54,2536.png,VictoryRoad_B2F,12:57,"MIMIKYU_DISGUISED against JULIE, NINETALES"
+front-11.png,20,ghost-average-0-all54,2539.png,VictoryRoad_B2F,12:59,"MIMIKYU_BUSTED against OWEN, GRAVELER"
+front-12.png,1,ghost-average-0-all54,2542.png,VictoryRoad_B2F,13:01,"CURSOLA against DIANNE, LANTURN"
+front-12.png,2,ghost-average-0-all54,2551.png,VictoryRoad_1F,13:07,"GENGAR against QUINCY, DUSCLOPS"
+front-12.png,3,ghost-average-0-all54,2562.png,EverGrandeCity,13:09,"DUSCLOPS against MAY_EVER_GRANDE, ARIADOS"
+front-12.png,4,ghost-average-0-all54,2563.png,EverGrandeCity,13:10,"MIMIKYU_DISGUISED against MAY_EVER_GRANDE, BOMBIRDIER"
+front-12.png,5,ghost-average-0-all54,2564.png,EverGrandeCity,13:11,"MIMIKYU_DISGUISED against MAY_EVER_GRANDE, OBSTAGOON"
+front-12.png,6,ghost-average-0-all54,2565.png,EverGrandeCity,13:11,"MIMIKYU_BUSTED against MAY_EVER_GRANDE, HOUNDOOM_MEGA"
+front-12.png,7,ghost-average-0-all54,2589.png,EverGrandeCity_SidneysRoom,13:15,"CURSOLA against SIDNEY, ABSOL_MEGA"
+front-12.png,8,ghost-average-0-all54,2605.png,EverGrandeCity_PhoebesRoom,13:18,"DUSCLOPS against PHOEBE, MISMAGIUS"
+front-12.png,9,ghost-average-0-all54,2606.png,EverGrandeCity_PhoebesRoom,13:19,"MIMIKYU_DISGUISED against PHOEBE, DUSKNOIR"
+front-12.png,10,ghost-average-0-all54,2607.png,EverGrandeCity_PhoebesRoom,13:20,"GENGAR against PHOEBE, BANETTE_MEGA"
+front-12.png,11,ghost-average-0-all54,2621.png,EverGrandeCity_GlaciasRoom,13:21,"DUSCLOPS against GLACIA, DEWGONG"
+front-12.png,12,ghost-average-0-all54,2622.png,EverGrandeCity_GlaciasRoom,13:22,"DUSCLOPS against GLACIA, CLOYSTER"
+front-12.png,13,ghost-average-0-all54,2623.png,EverGrandeCity_GlaciasRoom,13:24,"BANETTE against GLACIA, LAPRAS"
+front-12.png,14,ghost-average-0-all54,2624.png,EverGrandeCity_GlaciasRoom,13:24,"BANETTE against GLACIA, GLALIE"
+front-12.png,15,ghost-average-0-all54,2625.png,EverGrandeCity_GlaciasRoom,13:25,"BANETTE against GLACIA, GLALIE_MEGA"
+front-12.png,16,ghost-average-0-all54,2639.png,EverGrandeCity_DrakesRoom,13:26,"DUSCLOPS against DRAKE, SHELGON"
+front-12.png,17,ghost-average-0-all54,2640.png,EverGrandeCity_DrakesRoom,13:27,"DUSCLOPS against DRAKE, FLYGON"
+front-12.png,18,ghost-average-0-all54,2641.png,EverGrandeCity_DrakesRoom,13:27,"MIMIKYU_DISGUISED against DRAKE, DRAGONITE"
+front-12.png,19,ghost-average-0-all54,2642.png,EverGrandeCity_DrakesRoom,13:28,"MIMIKYU_DISGUISED against DRAKE, DRUDDIGON"
+front-12.png,20,ghost-average-0-all54,2643.png,EverGrandeCity_DrakesRoom,13:29,"MIMIKYU_BUSTED against DRAKE, SALAMENCE"
+front-13.png,1,ghost-average-0-all54,2644.png,EverGrandeCity_DrakesRoom,13:29,"CURSOLA against DRAKE, SALAMENCE_MEGA"
+front-13.png,2,ghost-average-0-all54,2664.png,EverGrandeCity_ChampionsRoom,13:31,"BANETTE against WALLACE, MILOTIC"
+front-13.png,3,ghost-average-0-all54,2665.png,EverGrandeCity_ChampionsRoom,13:33,"CURSOLA against WALLACE, GYARADOS_MEGA"
+front-13.png,4,ghost-average-1-all54,0272.png,PetalburgWoods,0:32,DUSKULL against a wild SNUBBULL
+front-13.png,5,ghost-average-1-all54,0277.png,Route104,0:40,LITWICK against a wild GROWLITHE
+front-13.png,6,ghost-average-1-all54,0429.png,PetalburgWoods,1:12,SHUPPET against a wild SLAKOTH
+front-13.png,7,ghost-average-1-all54,0432.png,PetalburgWoods,1:20,LAMPENT against a wild SPOINK
+front-13.png,8,ghost-average-1-all54,0498.png,GraniteCave_B2F,1:41,LAMPENT against a wild BRAMBLIN
+front-13.png,9,ghost-average-1-all54,0927.png,MeteorFalls_1F_1R,2:54,BRAMBLIN against a wild ORICORIO_SENSU
+front-13.png,10,ghost-average-1-all54,1026.png,Route112,3:33,LAMPENT against a wild CUFANT
+front-13.png,11,ghost-average-1-all54,1255.png,Route119,4:41,LAMPENT against a wild SCYTHER
+front-13.png,12,ghost-average-1-all54,1294.png,Route110,5:46,LAMPENT against a wild IMPIDIMP
+front-13.png,13,ghost-average-1-all54,1478.png,Route121,6:45,BRAMBLEGHAST against a wild ROTOM
+front-13.png,14,ghost-average-1-all54,1600.png,MagmaHideout_1F,7:24,LAMPENT against a wild RUNERIGUS
+front-13.png,15,ghost-average-1-all54,1661.png,MagmaHideout_1F,7:39,BRAMBLEGHAST against a wild SIZZLIPEDE
+front-13.png,16,ghost-average-1-all54,1697.png,Route119,7:50,BANETTE against a wild HAWLUCHA
+front-13.png,17,ghost-average-1-all54,1698.png,Route120,7:51,LAMPENT against a wild GENGAR
+front-13.png,18,ghost-average-1-all54,1702.png,Route120,7:56,LAMPENT against a wild PONYTA_GALAR
+front-13.png,19,ghost-average-1-all54,1947.png,SeafloorCavern_Room1,9:19,BRAMBLEGHAST against a wild CERULEDGE
+front-13.png,20,ghost-average-1-all54,1973.png,SeafloorCavern_Room1,9:35,BRAMBLEGHAST against a wild SHIELDON
+front-14.png,1,ghost-average-1-all54,2177.png,Route124,10:18,BRAMBLEGHAST against a wild SLOWPOKE
+front-14.png,2,ghost-average-1-all54,2212.png,ShoalCave_LowTideEntranceRoom,10:30,BRAMBLEGHAST against a wild GOLETT
+front-14.png,3,ghost-average-1-all54,2320.png,Route119,10:56,MIMIKYU_DISGUISED against a wild SNEASEL
+front-14.png,4,ghost-average-1-all54,2540.png,VictoryRoad_B1F,13:01,LAMPENT against a wild ZOROARK_HISUI
+front-14.png,5,ghost-average-1-all54,2548.png,VictoryRoad_B2F,13:06,MIMIKYU_DISGUISED against a wild ANNIHILAPE
+front-14.png,6,ghost-average-1-all54,2566.png,VictoryRoad_1F,13:22,NOCTOWL against a wild GHOLDENGO
+front-14.png,7,ghost-average-2-all54,0498.png,GraniteCave_1F,2:02,SHUPPET against a wild GOTHITA
+front-14.png,8,ghost-average-2-all54,0526.png,GraniteCave_1F,2:05,DUSKULL against a wild CUBONE
+front-14.png,9,ghost-average-2-all54,0659.png,Route110,2:45,BRAMBLIN against a wild PHANTUMP
+front-14.png,10,ghost-average-2-all54,1037.png,Route112,4:41,HOUNDSTONE against a wild DUNSPARCE
+front-14.png,11,ghost-average-2-all54,1038.png,Route112,4:43,HOUNDSTONE against a wild WYNAUT
+front-14.png,12,ghost-average-2-all54,1547.png,MagmaHideout_2F_2R,7:07,BANETTE against a wild DONPHAN
+front-14.png,13,ghost-average-2-all54,2013.png,CaveOfOrigin_1F,9:35,BANETTE against a wild MAROWAK_ALOLA
+front-14.png,14,ghost-average-2-all54,2038.png,CaveOfOrigin_1F,9:37,BANETTE against a wild DECIDUEYE
+front-14.png,15,ghost-average-2-all54,2148.png,ShoalCave_LowTideEntranceRoom,10:26,NOCTOWL against a wild RHYHORN
+front-14.png,16,ghost-average-2-all54,2279.png,CaveOfOrigin_1F,11:16,BRAMBLEGHAST against a wild WOBBUFFET
+front-14.png,17,ghost-average-2-all54,2400.png,Route119,12:27,BRAMBLEGHAST against a wild LAMPENT
+front-14.png,18,ghost-average-2-all54,2501.png,VictoryRoad_B1F,13:32,BRAMBLEGHAST against a wild GOLURK
+back-01.png,1,ghost-average-0-all54,0179.png,Route104,0:17,DUSKULL against a wild SHUPPET
+back-01.png,2,ghost-average-0-all54,0183.png,Route104,0:20,SHUPPET against a wild POOCHYENA
+back-01.png,3,ghost-average-0-all54,0639.png,Route110,2:13,"CORSOLA_GALAR against MAY_ROUTE_110_TREECKO, ZIGZAGOON_GALAR"
+back-01.png,4,ghost-average-0-all54,0886.png,Route114,3:27,"YAMASK against STEVE_1, ARON"
+back-01.png,5,ghost-average-0-all54,1069.png,Route112,4:20,GENGAR against a wild YAMASK
+back-01.png,6,ghost-average-0-all54,1105.png,Route111,4:41,"CURSOLA against BECKY, SANDSHREW"
+back-01.png,7,ghost-average-0-all54,1127.png,PetalburgCity_Gym,4:49,"DUSCLOPS against RANDALL, SWELLOW"
+back-01.png,8,ghost-average-0-all54,1248.png,Route119,5:39,"BANETTE against KENT, NINJASK"
+back-01.png,9,ghost-average-0-all54,1698.png,AquaHideout_B2F,7:50,"PALOSSAND against MATT, MIGHTYENA"
+back-01.png,10,ghost-average-0-all54,2177.png,Route121,10:08,MIMIKYU_DISGUISED against a wild MIGHTYENA
+back-01.png,11,ghost-average-0-all54,2179.png,Route121,10:09,MIMIKYU_BUSTED against a wild GIRAFARIG
+back-01.png,12,ghost-average-1-all54,0001.png,Route101,0:00,LITWICK against a wild WURMPLE
+back-01.png,13,ghost-average-1-all54,0431.png,PetalburgWoods,1:17,LAMPENT against a wild POOCHYENA
+back-01.png,14,ghost-average-1-all54,0644.png,Route110,1:54,"BRAMBLIN against MAY_ROUTE_110_TORCHIC, ZIGZAGOON_GALAR"
+back-01.png,15,ghost-average-1-all54,1030.png,LavaridgeTown_Gym_B1F,3:36,"NOCTOWL against ELI, HOUNDOOM"
+back-01.png,16,ghost-average-1-all54,1322.png,Route119_WeatherInstitute_2F,6:05,"SHEDINJA against GRUNT_WEATHER_INST_3, POOCHYENA"
+back-01.png,17,ghost-average-1-all54,1373.png,Route119,6:13,"BRAMBLEGHAST against YASU, NINJASK"
+back-01.png,18,ghost-average-2-all54,0001.png,Route101,0:00,GREAVARD against a wild WURMPLE
+back-01.png,19,ghost-average-2-all54,0665.png,Route110,2:56,PHANTUMP against a wild PLUSLE
+back-01.png,20,ghost-average-2-all54,0881.png,Route113,3:55,"HOUNDSTONE against SOPHIE, MARILL"
+back-02.png,1,ghost-average-2-all54,1041.png,Route112,4:46,TREVENANT against a wild CARBINK
+evolve-01.png,1,ghost-average-0-all54,0614.png,Route110,2:09,Congratulations! Your Gastly evolved into Haunter!
+evolve-01.png,2,ghost-average-0-all54,1068.png,Route112,4:19,Congratulations! Your Haunter evolved into Gengar!
+evolve-01.png,3,ghost-average-0-all54,1071.png,LavaridgeTown_Gym_1F,4:35,Congratulations! Your Duskull evolved into Dusclops!
+evolve-01.png,4,ghost-average-0-all54,1103.png,Route111,4:40,Congratulations! Your Corsola evolved into Cursola!
+evolve-01.png,5,ghost-average-0-all54,1121.png,PetalburgCity_Gym,4:49,Congratulations! Your Yamask evolved into Cofagrigus!
+evolve-01.png,6,ghost-average-0-all54,1159.png,PetalburgCity_Gym,5:18,Congratulations! Your Shuppet evolved into Banette!
+evolve-01.png,7,ghost-average-1-all54,0430.png,PetalburgWoods,1:13,Congratulations! Your Litwick evolved into Lampent!
+evolve-01.png,8,ghost-average-1-all54,1354.png,Route119,6:12,Congratulations! Your Bramblin evolved into Brambleghast!
+evolve-01.png,9,ghost-average-2-all54,0872.png,Route113,3:50,Congratulations! Your Aaaaaaaaaaaa evolved into Houndstone!
+evolve-01.png,10,ghost-average-2-all54,1029.png,LavaridgeTown_Gym_1F,4:32,Congratulations! Your Phantump evolved into Trevenant!
+dex-01.png,1,ghost-average-0-all54,0176.png,Route104,0:16,"The Pokédex page of a new catch, DUSKULL"
+dex-01.png,2,ghost-average-0-all54,0180.png,Route104,0:17,"The Pokédex page of a new catch, SHUPPET"
+dex-01.png,3,ghost-average-0-all54,0465.png,GraniteCave_1F,1:56,"The Pokédex page of a new catch, CORSOLA_GALAR"
+dex-01.png,4,ghost-average-0-all54,0872.png,Route112,3:21,"The Pokédex page of a new catch, YAMASK"
+dex-01.png,5,ghost-average-0-all54,1627.png,Route110,7:31,"The Pokédex page of a new catch, TREVENANT"
+dex-01.png,6,ghost-average-0-all54,1663.png,Route120,7:42,"The Pokédex page of a new catch, PALOSSAND"
+dex-01.png,7,ghost-average-0-all54,2180.png,Route121,10:11,"The Pokédex page of a new catch, SPIRITOMB"
+dex-01.png,8,ghost-average-0-all54,2181.png,Route121,10:12,"The Pokédex page of a new catch, HOUNDSTONE"
+dex-01.png,9,ghost-average-0-all54,2230.png,SkyPillar_5F,10:29,"The Pokédex page of a new catch, DOUBLADE"
+dex-01.png,10,ghost-average-0-all54,2393.png,TerraCave_End,11:53,"The Pokédex page of a new catch, MARSHADOW"
+dex-01.png,11,ghost-average-1-all54,0500.png,GraniteCave_B2F,1:42,"The Pokédex page of a new catch, BRAMBLIN"
+dex-01.png,12,ghost-average-1-all54,1028.png,Route112,3:34,"The Pokédex page of a new catch, NOCTOWL"
+dex-01.png,13,ghost-average-1-all54,1314.png,Route119,6:02,"The Pokédex page of a new catch, SHEDINJA"
+dex-01.png,14,ghost-average-1-all54,1480.png,Route121,6:45,"The Pokédex page of a new catch, ROTOM"
+dex-01.png,15,ghost-average-1-all54,1868.png,Route126,8:50,"The Pokédex page of a new catch, DHELMISE"
+dex-01.png,16,ghost-average-1-all54,1963.png,SeafloorCavern_Room3,9:27,"The Pokédex page of a new catch, POLTCHAGEIST_COUNTERFEIT"
+dex-01.png,17,ghost-average-1-all54,1968.png,SeafloorCavern_Room3,9:29,"The Pokédex page of a new catch, COFAGRIGUS"
+dex-01.png,18,ghost-average-1-all54,1970.png,Route127,9:33,"The Pokédex page of a new catch, BASCULEGION_M"
+dex-01.png,19,ghost-average-1-all54,2213.png,ShoalCave_LowTideEntranceRoom,10:30,"The Pokédex page of a new catch, GOLETT"
+dex-01.png,20,ghost-average-1-all54,2319.png,Route120,10:55,"The Pokédex page of a new catch, GENGAR"
+dex-02.png,1,ghost-average-1-all54,2433.png,Route124,12:10,"The Pokédex page of a new catch, JELLICENT"
+dex-02.png,2,ghost-average-1-all54,2457.png,MarineCave_End,12:27,"The Pokédex page of a new catch, FLUTTER_MANE"
+dex-02.png,3,ghost-average-1-all54,2567.png,VictoryRoad_1F,13:22,"The Pokédex page of a new catch, GHOLDENGO"
+dex-02.png,4,ghost-average-2-all54,0661.png,Route110,2:46,"The Pokédex page of a new catch, PHANTUMP"
+dex-02.png,5,ghost-average-2-all54,0844.png,FieryPath,3:42,"The Pokédex page of a new catch, ORICORIO_SENSU"
+dex-02.png,6,ghost-average-2-all54,1562.png,Route120,7:19,"The Pokédex page of a new catch, MISDREAVUS"
+dex-02.png,7,ghost-average-2-all54,2014.png,CaveOfOrigin_1F,9:35,"The Pokédex page of a new catch, MAROWAK_ALOLA"
+dex-02.png,8,ghost-average-2-all54,2441.png,Route121,13:02,"The Pokédex page of a new catch, LAMPENT"
+boss-01.png,1,ghost-average-0-all54,0248.png,RustboroCity_Gym,0:49,"SHUPPET against ROXANNE_1, GEODUDE"
+boss-01.png,2,ghost-average-0-all54,0442.png,DewfordTown_Gym,1:50,"GASTLY against BRAWLY_1, MEDITITE"
+boss-01.png,3,ghost-average-0-all54,0679.png,MauvilleCity,2:21,"DUSKULL against WALLY_MAUVILLE, CORSOLA_GALAR"
+boss-01.png,4,ghost-average-0-all54,0720.png,MauvilleCity_Gym,2:31,"SHUPPET against WATTSON_1, VOLTORB"
+boss-01.png,5,ghost-average-0-all54,0967.png,MtChimney,3:40,"YAMASK against MAXIE_MT_CHIMNEY, MIGHTYENA"
+boss-01.png,6,ghost-average-0-all54,1029.png,LavaridgeTown_Gym_1F,3:55,"CORSOLA_GALAR against FLANNERY_1, PONYTA"
+boss-01.png,7,ghost-average-0-all54,1156.png,PetalburgCity_Gym,5:09,"COFAGRIGUS against NORMAN_1, SPINDA"
+boss-01.png,8,ghost-average-0-all54,1612.png,MagmaHideout_4F,7:24,"CURSOLA against MAXIE_MAGMA_HIDEOUT, MIGHTYENA"
+boss-01.png,9,ghost-average-0-all54,1805.png,MossdeepCity_SpaceCenter_2F,8:22,"GENGAR against MAXIE_MOSSDEEP, MIGHTYENA"
+boss-01.png,10,ghost-average-0-all54,1928.png,SeafloorCavern_Room9,8:48,"PALOSSAND against ARCHIE, MIGHTYENA"
+boss-01.png,11,ghost-average-0-all54,2343.png,MarineCave_End,11:15,"MIMIKYU_DISGUISED against ARCHIE_MARINE_CAVE, GRIMER"
+boss-01.png,12,ghost-average-0-all54,2384.png,TerraCave_End,11:44,"GENGAR against MAXIE_TERRA_CAVE, MIGHTYENA"
+boss-01.png,13,ghost-average-0-all54,2453.png,DewfordTown_Gym,12:19,"MIMIKYU_DISGUISED against BRAWLY_5, MEDICHAM"
+boss-01.png,14,ghost-average-0-all54,2463.png,FortreeCity_Gym,12:26,"DUSCLOPS against WINONA_5, JUMPLUFF"
+boss-01.png,15,ghost-average-0-all54,2473.png,MossdeepCity_Gym,12:34,"DUSCLOPS against TATE_AND_LIZA_5, CLAYDOL"
+boss-01.png,16,ghost-average-0-all54,2480.png,SootopolisCity_Gym_1F,12:37,"DUSCLOPS against JUAN_5, CRAWDAUNT"
+boss-01.png,17,ghost-average-0-all54,2515.png,VictoryRoad_1F,12:49,"DUSCLOPS against WALLY_VR_1, TREVENANT"
+boss-01.png,18,ghost-average-0-all54,2588.png,EverGrandeCity_SidneysRoom,13:13,"DUSCLOPS against SIDNEY, MIGHTYENA"
+boss-01.png,19,ghost-average-0-all54,2604.png,EverGrandeCity_PhoebesRoom,13:17,"DUSCLOPS against PHOEBE, DUSCLOPS"
+boss-01.png,20,ghost-average-0-all54,2663.png,EverGrandeCity_ChampionsRoom,13:30,"DUSCLOPS against WALLACE, WAILORD"
+boss-02.png,1,ghost-average-1-all54,0038.png,Route103,0:05,"LITWICK against MAY_ROUTE_103_TORCHIC, HOUNDOUR"
+boss-02.png,2,ghost-average-1-all54,0423.png,RustboroCity,1:04,"LITWICK against MAY_RUSTBORO_TORCHIC, PURRLOIN"
+boss-02.png,3,ghost-average-1-all54,0643.png,Route110,1:54,"LAMPENT against MAY_ROUTE_110_TORCHIC, ZIGZAGOON_GALAR"
+boss-02.png,4,ghost-average-1-all54,1351.png,Route119,6:10,"BANETTE against MAY_ROUTE_119_TORCHIC, SHIFTRY"
+boss-02.png,5,ghost-average-2-all54,0033.png,Route103,0:05,"GREAVARD against MAY_ROUTE_103_MUDKIP, HOUNDOUR"
+boss-02.png,6,ghost-average-2-all54,0401.png,RustboroCity,1:28,"GREAVARD against MAY_RUSTBORO_MUDKIP, PURRLOIN"
+boss-02.png,7,ghost-average-2-all54,0644.png,Route110,2:17,"BRAMBLIN against MAY_ROUTE_110_MUDKIP, ZIGZAGOON_GALAR"
+boss-02.png,8,ghost-average-2-all54,1287.png,Route119,5:46,"DUSCLOPS against MAY_ROUTE_119_MUDKIP, SHIFTRY"
+levelup-01.png,1,ghost-average-0-all54,0027.png,Route103,0:05,The level-up box
