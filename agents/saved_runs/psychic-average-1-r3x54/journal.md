@@ -48,3 +48,14 @@
 - [5:32, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [5:36, 6 badges, MagmaHideout_2F_1R] (auto) Caught: SLOWBRO:42. Party: JYNX:41 HYPNO:44 HATTERENE:40 GOTHITELLE:41 GRUMPIG:47 GARDEVOIR:40.
 - [5:56, 6 badges, LavaridgeTown_PokemonCenter_1F] [5:55, 6 badges, LavaridgeTown_PokemonCenter_1F] Beat MAXIE on MagmaHideout_4F (Mightyena, Weezing, Crobat, Camerupt; auto). Gardevoir fainted, healed at Lavaridge. Next: Mossdeep/sea route, Badge 7 (Mossdeep gym). Team: Grumpig L48, Hypno L44, Gothitelle L42, Hattrene L41, Jynx L42, Gardevoir L41, Slowbro L42 in PC?
+- [6:16, 6 badges, MossdeepCity_PokemonCenter_1F] [6 badges, Mossdeep] Beat Matt in Aqua Hideout (Lilycove), then surfed the sea route to Mossdeep (trainers on the way beaten). Next: Mossdeep Gym (Badge 7, Tate & Liza).
+- [6:36, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GRUMPIG:51 HYPNO:48 HATTERENE:44 GOTHITELLE:45 GARDEVOIR:44 JYNX:44. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:42, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:42, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GRUMPIG:52 HYPNO:49 HATTERENE:45 GOTHITELLE:46 GARDEVOIR:45 JYNX:45.
+- [6:42, 7 badges, MossdeepCity_Gym] [7 badges, Mossdeep Gym] Badge 7 (Mind) won vs Tate & Liza after a heal. Got TM45 Calm Mind (use on Grumpig/Hypno). Sabrina quest: guardian Espeon at Meteor Falls (Route 114). Next: Meteor Falls Espeon, then Badge 8 (Sootopolis/ Sabrina?).
+- [6:51, 7 badges, MeteorFalls_1F_1R] (auto) Caught: BRONZONG:48. Party: GRUMPIG:52 HYPNO:49 HATTERENE:45 GOTHITELLE:46 GARDEVOIR:46 JYNX:45.
+- [6:52, 7 badges, MeteorFalls_1F_1R] (auto) Caught: ESPEON:48. Party: GRUMPIG:53 HYPNO:49 HATTERENE:45 GOTHITELLE:47 GARDEVOIR:46 JYNX:46.
+- [6:52, 7 badges, MeteorFalls_1F_1R] [6:52, 7 badges, MeteorFalls_1F_1R] Resumed run. Caught Espeon L48 and Bronzong L48. Next: Team Magma raid on Mossdeep Space Center, join Steven vs Maxie, then Sootopolis/Badge 8.
+- [7:19, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:31, 7 badges, MtPyre_Summit] (auto) Caught: CHIMECHO:51. Party: GRUMPIG:58 HYPNO:53 HATTERENE:48 GOTHITELLE:49 GARDEVOIR:49 JYNX:49.
+- [7:36, 7 badges, MossdeepCity_PokemonCenter_1F] [7:36, 7 badges, MossdeepCity_PokemonCenter_1F] Cave of Origin: Wallace quiz answer was SKY PILLAR (Cave of Origin rejected). Passed all 3 trials: Chimecho (Mt Pyre, got Chimechite+Master Ball+Mega Ring), Wyrdeer (Mossdeep, Poke Flute). Team now: Hypno53 Hatterene48 Gothitelle49 Gardevoir49 Grumpig58 Chimecho51 (holds Chimechite). Next: Sky Pillar on Route 131 (pillar climb), then Sootopolis for Badge 8.
