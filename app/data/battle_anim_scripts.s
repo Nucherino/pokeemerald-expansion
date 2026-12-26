@@ -20818,55 +20818,35 @@ gBattleAnimMove_RockThrow::
 	waitforvisualfinish
 	end
 
+@ Monotype (ANI-009): an avalanche in place of the swarm of pebbles. Three waves come down the slope on each foe,
+@ then one great rock each. The sprites and tasks are in src/monotype/battle_anim.c.
 gBattleAnimMove_RockSlide::
-	monbg ANIM_DEF_PARTNER
-	shake_mon_or_platform velocity=7, shake_timer=1, shake_duration=11, type=SHAKE_BG_Y
-	createsprite gFallingRockSpriteTemplate, ANIM_TARGET, 2, -5, 1, -5, 1
-	playsewithpan SE_M_ROCK_THROW, SOUND_PAN_TARGET
-	delay 2
-	createsprite gFallingRockSpriteTemplate, ANIM_TARGET, 2, 5, 0, 6, 1
-	playsewithpan SE_M_ROCK_THROW, SOUND_PAN_TARGET
-	delay 2
-	createsprite gFallingRockSpriteTemplate, ANIM_TARGET, 2, 19, 1, 10, 1
-	playsewithpan SE_M_ROCK_THROW, SOUND_PAN_TARGET
-	delay 2
-	createsprite gFallingRockSpriteTemplate, ANIM_TARGET, 2, -23, 2, -10, 1
-	playsewithpan SE_M_ROCK_THROW, SOUND_PAN_TARGET
-	createvisualtask AnimTask_ShakeMon, 2, ANIM_TARGET, 0, 5, 50, 1
-	createvisualtask AnimTask_ShakeMon, 2, ANIM_DEF_PARTNER, 0, 5, 50, 1
-	delay 2
-	call RockSlideRocks
-	call RockSlideRocks
+	simple_palette_blend selector=F_PAL_BG, delay=0, initial_blend_y=0, target_blend_y=7, color=RGB(8, 3, 0)
+	shake_battle_platforms x_offset=0, y_offset=2, shakes=14, delay=1
+	createvisualtask AnimTask_MonotypeRockSlide, 2
+	delay 14
+	createvisualtask AnimTask_ShakeMon2, 2, ANIM_TARGET, 3, 0, 14, 1
+	createvisualtask AnimTask_ShakeMon2, 2, ANIM_DEF_PARTNER, 3, 0, 14, 1
+	delay 33
+	createsprite gMonotypeBoulderSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, 4, 11, 16
+	createsprite gMonotypeBoulderSpriteTemplate, ANIM_TARGET, 2, ANIM_DEF_PARTNER, 4, 11, 16
+	delay 11
+	playsewithpan SE_M_STRENGTH, SOUND_PAN_TARGET
+	invert_screen_color scenery=1
+	shake_battle_platforms x_offset=0, y_offset=6, shakes=7, delay=1
+	createvisualtask AnimTask_MonotypeSquashMon, 2, ANIM_TARGET, 1
+	createvisualtask AnimTask_MonotypeSquashMon, 2, ANIM_DEF_PARTNER, 1
+	delay 4
+	invert_screen_color scenery=1
+	delay 14
+	createvisualtask AnimTask_ShakeMon2, 2, ANIM_TARGET, 5, 0, 6, 1
+	createvisualtask AnimTask_ShakeMon2, 2, ANIM_DEF_PARTNER, 5, 0, 6, 1
+	simple_palette_blend selector=F_PAL_BG, delay=0, initial_blend_y=7, target_blend_y=0, color=RGB(8, 3, 0)
 	waitforvisualfinish
-	clearmonbg ANIM_DEF_PARTNER
+	@ without this the game waits for the crash's tail with a still screen
+	delay 2
+	stopsound
 	end
-
-RockSlideRocks:
-	createsprite gFallingRockSpriteTemplate, ANIM_TARGET, 2, -20, 0, -10, 1
-	playsewithpan SE_M_ROCK_THROW, SOUND_PAN_TARGET
-	delay 2
-	createsprite gFallingRockSpriteTemplate, ANIM_TARGET, 2, 28, 1, 10, 1
-	playsewithpan SE_M_ROCK_THROW, SOUND_PAN_TARGET
-	delay 2
-	createsprite gFallingRockSpriteTemplate, ANIM_TARGET, 2, -10, 1, -5, 1
-	playsewithpan SE_M_ROCK_THROW, SOUND_PAN_TARGET
-	delay 2
-	createsprite gFallingRockSpriteTemplate, ANIM_TARGET, 2, 10, 0, 6, 1
-	playsewithpan SE_M_ROCK_THROW, SOUND_PAN_TARGET
-	delay 2
-	createsprite gFallingRockSpriteTemplate, ANIM_TARGET, 2, 24, 1, 10, 1
-	playsewithpan SE_M_ROCK_THROW, SOUND_PAN_TARGET
-	delay 2
-	createsprite gFallingRockSpriteTemplate, ANIM_TARGET, 2, -32, 2, -10, 1
-	playsewithpan SE_M_ROCK_THROW, SOUND_PAN_TARGET
-	delay 2
-	createsprite gFallingRockSpriteTemplate, ANIM_TARGET, 2, -20, 0, -10, 1
-	playsewithpan SE_M_ROCK_THROW, SOUND_PAN_TARGET
-	delay 2
-	createsprite gFallingRockSpriteTemplate, ANIM_TARGET, 2, 30, 2, 10, 1
-	playsewithpan SE_M_ROCK_THROW, SOUND_PAN_TARGET
-	delay 2
-	return
 
 gBattleAnimMove_Thief::
 	monbg ANIM_TARGET
@@ -23884,17 +23864,24 @@ gBattleAnimMove_RainDance::
 	waitforvisualfinish
 	end
 
+@ Monotype (ANI-010): the jaws hang open, snap shut on a darkened field and hold on, in place of the thin half-second
+@ snap. CreateBite below is still what other moves call.
 gBattleAnimMove_Bite::
-	monbg ANIM_TARGET
-	setalpha 12, 8
-	call CreateBite
+	@ blend tasks, not simple_palette_blend: that one drops a new fade while the last still runs
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 4, 10, RGB_BLACK
+	createsprite gMonotypeJawSpriteTemplate, ANIM_TARGET, 2, -1
+	createsprite gMonotypeJawSpriteTemplate, ANIM_TARGET, 2, 1
+	playsewithpan SE_M_BITE, SOUND_PAN_TARGET
+	delay 6
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 0, 12, 0, RGB_WHITE
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=-20, y=0, relative_to=ANIM_TARGET, animation=1
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=20, y=0, relative_to=ANIM_TARGET, animation=1
+	shake_battle_platforms x_offset=4, y_offset=0, shakes=5, delay=1
+	createvisualtask AnimTask_ShakeMon2, 2, ANIM_TARGET, 3, 0, 6, 1
+	createvisualtask AnimTask_MonotypeSquashMon, 2, ANIM_TARGET, 0
 	delay 10
-	create_basic_hitsplat_sprite ANIM_ATTACKER, 2, x=0, y=0, relative_to=ANIM_TARGET, animation=2
-	createvisualtask AnimTask_ShakeMon, 5, ANIM_TARGET, 0, 4, 7, 1
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 10, 0, RGB_BLACK
 	waitforvisualfinish
-	clearmonbg ANIM_TARGET
-	blendoff
-	delay 1
 	end
 
 CreateBite:
@@ -27642,33 +27629,25 @@ gBattleAnimMove_BlastBurn::
 	blendoff
 	end
 
+@ Monotype (ANI-015): two walls of stone break out of the ground and shut on the target, in place of the pile of
+@ pebbles with a red X over it.
 gBattleAnimMove_RockTomb::
-	shake_battle_platforms x_offset=2, y_offset=0, shakes=10, delay=1
-	waitforvisualfinish
-	createsprite gRockTombRockSpriteTemplate, ANIM_TARGET, 2, 20, 12, 64, 114, 0
-	delay 8
-	shake_battle_platforms x_offset=0, y_offset=2, shakes=3, delay=1
+	simple_palette_blend selector=F_PAL_BG, delay=0, initial_blend_y=0, target_blend_y=8, color=RGB_BLACK
+	shake_battle_platforms x_offset=2, y_offset=0, shakes=8, delay=1
 	playsewithpan SE_M_STRENGTH, SOUND_PAN_TARGET
-	delay 8
-	createsprite gRockTombRockSpriteTemplate, ANIM_TARGET, 2, -20, 12, 64, 98, 0
-	delay 8
-	shake_battle_platforms x_offset=0, y_offset=2, shakes=3, delay=1
+	createvisualtask AnimTask_MonotypeLoadTombSlabs, 2
+	createsprite gMonotypeTombSlabSpriteTemplate, ANIM_TARGET, 2, -1, 24, 66
+	createsprite gMonotypeTombSlabSpriteTemplate, ANIM_TARGET, 2, 1, 24, 66
+	delay 28
+	playsewithpan SE_M_ROCK_THROW, SOUND_PAN_TARGET
+	simple_palette_blend selector=F_PAL_BG | F_PAL_TARGET, delay=0, initial_blend_y=14, target_blend_y=0, color=RGB_WHITE
+	shake_battle_platforms x_offset=5, y_offset=0, shakes=7, delay=1
+	createvisualtask AnimTask_MonotypeSquashMon, 2, ANIM_TARGET, 0
+	createvisualtask AnimTask_ShakeMon2, 2, ANIM_TARGET, 3, 0, 8, 1
+	delay 36
 	playsewithpan SE_M_STRENGTH, SOUND_PAN_TARGET
-	delay 8
-	createsprite gRockTombRockSpriteTemplate, ANIM_TARGET, 66, 3, 6, 64, 82, 0
-	delay 8
-	shake_battle_platforms x_offset=0, y_offset=2, shakes=3, delay=1
-	playsewithpan SE_M_STRENGTH, SOUND_PAN_TARGET
-	delay 8
-	createsprite gRockTombRockSpriteTemplate, ANIM_TARGET, 2, -3, 13, 64, 66, 0
-	delay 8
-	shake_battle_platforms x_offset=0, y_offset=2, shakes=3, delay=1
-	playsewithpan SE_M_STRENGTH, SOUND_PAN_TARGET
-	delay 24
-	playsewithpan SE_M_HYPER_BEAM, SOUND_PAN_TARGET
-	createsprite gRedXSpriteTemplate, ANIM_TARGET, 5, ANIM_TARGET, 50
-	createvisualtask AnimTask_ShakeMon, 5, ANIM_TARGET, 3, 0, 20, 1
-	shake_battle_platforms x_offset=2, y_offset=0, shakes=10, delay=1
+	shake_battle_platforms x_offset=0, y_offset=4, shakes=5, delay=1
+	createvisualtask AnimTask_ShakeMon2, 2, ANIM_TARGET, 5, 0, 8, 1
 	waitforvisualfinish
 	end
 
