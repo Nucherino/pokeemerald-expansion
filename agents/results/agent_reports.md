@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 01:24
+# Agent reports, Dec 26 01:39
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -73,7 +73,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:09 FortreeCity_Gym**: Pressing START on the gym screen did not open the menu when I checked; the gym interior picture just showed the leader and the POKéNAV message. The TM notice ("Aaa put away the TM92 in the TMs & HMs POCKET") is clear, but the move-replace prompt after a level-up is hard to use: the screen says to press A on the fifth line or B to keep the old four, which is easy to misread. Clearer would be a Yes/No prompt that names the move being forgotten.
 - **9:38 SootopolisCity_Gym_1F**: Not opened a Mart list this time; the Gym badge text box is long and runs on for several screens with no skip, so the TM and the league-requirement lines are hard to take in. A faster text speed or a skip-on-B for these key-item dialogues would make it clearer.
 
-## Lost, and asked for help (20)
+## Lost, and asked for help (22)
 
 ### ground-average-0-all54 (8 badges, playing)
 - **1:00 Route116**: On Route 116 the road east and south to Verdanturf and Route 117 is closed to go/walk; the tool says it needs a field move I don't have, though I have Stone Badge. Which obstacle blocks it and how do I get past (Cut tree?) - Team Aqua thief went east.
@@ -92,6 +92,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:29 Route112**: On Route 112 heading west to Lavaridge Town: a row of one-way ledges (arrows pointing east) at x=10-17 blocks walking west, and go() says no way to Lavaridge until Maxie is beaten on Mt Chimney. How do you reach Lavaridge Gym from here?
 - **12:02 Underwater_SeafloorCavern**: Seafloor Cavern after diving on Route 128: I arrive in a small water pool with a submarine (four Brendan-like sprites, interact says SUBMARINE EXPLORER 1) and no obvious way further; not sure what triggers the next story step.
 - **13:43 SootopolisCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokemon faced and 4 gym leaders rematched; the state says 'the entry LEGENDS in this log says where they are' but I don't see such a log. Where are the legendaries to face?
+- **14:04 Underwater_Route129**: Weather Institute scientist says rain over Route 129, SURF there and DIVE at the dark water to find a legendary; Underwater_MarineCave is a small dead-end pool and the other door at (32,21) in Underwater_Route129 leads to an unreachable room. Where is the dark water and what triggers the legend?
+- **14:40 MauvilleCity_PokemonCenter_1F**: Legends faced 2 of 3 for Victory Road: which legendary Pokemon is the third one still to face, and where is it (Terra Cave / Marine Cave / Sky Pillar)?
 
 ### ground-average-2-all54 (8 badges, done)
 - **0:57 Route104_MrBrineysHouse**: After Roxanne's Stone Badge, Dewford Town (Brawly) is unreachable: no Surf yet. Where does the story send me next to reach Dewford, Mr. Briney's boat or another way?

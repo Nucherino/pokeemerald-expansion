@@ -16,11 +16,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | TATE_AND_LIZA | 3 | 1 | 2.7 | 3.0 | 9.7 |
 | JUAN | 3 | 2 | 1.3 | 1.0 | 14.7 |
 | TATE_AND_LIZA rematch | 1 | 0 | - | - | - |
-| WATTSON rematch | 1 | 1 | 1.0 | 5.0 | 6.0 |
-| FLANNERY rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
-| ROXANNE rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
+| WATTSON rematch | 2 | 2 | 1.0 | 5.0 | 9.0 |
+| FLANNERY rematch | 2 | 2 | 1.0 | 6.0 | 0.0 |
+| NORMAN rematch | 2 | 2 | 1.0 | 7.0 | 0.0 |
+| ROXANNE rematch | 2 | 2 | 1.0 | 7.0 | 0.0 |
 | BRAWLY rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
-| NORMAN rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
 | SIDNEY | 1 | 1 | 1.0 | 3.0 | 12.0 |
 | PHOEBE | 1 | 1 | 1.0 | 2.0 | 0.0 |
@@ -111,6 +111,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+1 above; before: 24 wild, 31 trainers, 122 min)
   - DUGTRIO:57 SANDSLASH:58 HIPPOWDON:54 DUGTRIO:57 MAROWAK:57 STEELIX:56
   - against CORSOLA:49 CLAMPERL:47 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **WATTSON rematch, try 1: won** (+5 above; before: 12 wild, 8 trainers, 62 min)
+  - DUGTRIO:62 SANDSLASH:63 HIPPOWDON:60 STEELIX:60 DUGTRIO:62 MAROWAK:63
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 1 min)
+  - DUGTRIO:64 SANDSLASH:64 HIPPOWDON:60 STEELIX:61 DUGTRIO:63 MAROWAK:63
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **NORMAN rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 4 min)
+  - MAROWAK:64 SANDSLASH:65 HIPPOWDON:61 STEELIX:61 DUGTRIO:63 DUGTRIO:65
+  - against DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **ROXANNE rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 1 min)
+  - MAROWAK:64 SANDSLASH:65 HIPPOWDON:61 STEELIX:61 DUGTRIO:64 DUGTRIO:66
+  - against CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
 
 ## ground-average-2-all54
 

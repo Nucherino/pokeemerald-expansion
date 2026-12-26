@@ -85,3 +85,17 @@
 - [13:49, 8 badges, CaveOfOrigin_1F] [CaveOfOrigin_1F] Lesson: wild Swampert (Water/Ground, Lv55) fainted to my attacks before I threw balls; catch only with ball when at low HP, never attack. Lost the chance. Next: heal, Cave of Origin legend at 9,13 on B1F.
 - [13:51, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SANDY_SHOCKS:50. Party: DUGTRIO:59 SANDSLASH:59 HIPPOWDON:56 STEELIX:57 MAROWAK:59 DUGTRIO:58.
 - [13:51, 8 badges, CaveOfOrigin_B1F] [CaveOfOrigin_B1F] Caught SANDY_SHOCKS (Master Ball) -> in PC box1. Legends 1/3. Next: Route119_WeatherInstitute_2F, WeatherScientist -> storm cave for legend 2 & 3 (TerraCave / MarineCave). Then 4 gym leader rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan) — need 4.
+- [13:57, 8 badges, FortreeCity_PokemonCenter_1F] [Route120, 8 badges, Lv59-60 team] Took over run. Excadrill wild defeated. Next: Route119 Weather Institute 2F (legend 2 & 3 via storm cave), then gym leader rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan) for Victory Road.
+- [14:21, 8 badges, MarineCave_End] (auto) Caught: ZYGARDE_50:55. Party: DUGTRIO:60 SANDSLASH:62 HIPPOWDON:58 STEELIX:59 DUGTRIO:61 MAROWAK:61.
+- [14:34, 8 badges, TerraCave_End] [14:34, 8 badges, TerraCave_End] Took over run (ground monotype). Team: Dugtrio x2 (L61), Sandslash L62, Hippowdon L59, Steelix L59, Marowak L62. Legends 2/3 faced. Still: Maxie in TerraCave, then 3rd legend, then 4 gym-leader rematches.
+- [14:44, 8 badges, MauvilleCity_PokemonCenter_1F] [14:45, 8 badges] Legends 3/3 done (Groudon beaten at TerraCave_End). Maxie beaten. Now: gym leader rematches 0/4. Plan: Wattson (Mauville), Flannery (Lavaridge), Norman (Petalburg), Roxanne, Brawly, Winona, Tate&Liza, Juan.
+- [14:45, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: DUGTRIO:62 SANDSLASH:63 HIPPOWDON:60 STEELIX:60 DUGTRIO:62 MAROWAK:63. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [14:46, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [14:48, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: DUGTRIO:64 SANDSLASH:64 HIPPOWDON:60 STEELIX:61 DUGTRIO:63 MAROWAK:63. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [14:50, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [14:55, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: MAROWAK:64 SANDSLASH:65 HIPPOWDON:61 STEELIX:61 DUGTRIO:63 DUGTRIO:65. Theirs: DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [14:57, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [14:58, 8 badges, PetalburgCity_PokemonCenter_1F] [15:00, 8 badges] Gym rematches won: Wattson, Flannery, Norman (3/4). Next: Roxanne (Rustboro) for 4th. Wattson gave Basement Key (New Mauville generator errand optional).
+- [14:59, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: MAROWAK:64 SANDSLASH:65 HIPPOWDON:61 STEELIX:61 DUGTRIO:64 DUGTRIO:66. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [15:01, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [15:02, 8 badges, RustboroCity_PokemonCenter_1F] [15:10, 8 badges] Gym rematches won: Wattson, Flannery, Norman, Roxanne (4/4 done). Next: Victory Road is open per quest log; go to Victory Road / League (Ever Grande). Consider 'Next' in state.
