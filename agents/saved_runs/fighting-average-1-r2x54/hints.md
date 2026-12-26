@@ -1,0 +1,2 @@
+- [5:07, 6 badges, MtPyre_Summit] Mt. Pyre summit reached but the quest log still says the sea to Mossdeep is blocked; a Team Aqua Wailmer blocks the water at Lilycove. Where do I go next to clear it?
+- [5:26, 6 badges, LilycoveCity] Where is Team Aqua's hideout now, and how do I get past the Wailmer blocking the water route to Mossdeep from Lilycove? The quest log only says the sea to Mossdeep is blocked.

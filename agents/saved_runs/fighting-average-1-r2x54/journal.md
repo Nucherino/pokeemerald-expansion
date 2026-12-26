@@ -50,3 +50,9 @@
 - [4:45, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LEDIAN:42 CONKELDURR:43 PRIMEAPE:40 HARIYAMA:40 MACHAMP:42 HITMONCHAN:40.
 - [4:49, 6 badges, FortreeCity_PokemonCenter_1F] [Fortree gym] Badge 6 (Feather, Winona) won after one loss to auto-play. Winona's team is Flying: Fighting is halved, so use Ice Punch (Hitmonchan), Thunder Punch, Rock Slide (Machamp now knows it via TM37, Conkeldurr and Hariyama have it). Play bosses turn-by-turn, not auto. Party: Ledian L42, Conkeldurr L43, Primeape L41, Hariyama L40, Machamp L42, Hitmonchan L41. Next: Mt Pyre / Route 120 onward; check quest log in state.
 - [5:03, 6 badges, MtPyre_Exterior] (auto) Caught: MIENSHAO:40. Party: HITMONCHAN:43 CONKELDURR:44 PRIMEAPE:42 HARIYAMA:41 MACHAMP:44 LEDIAN:44.
+- [5:10, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:13, 6 badges, MagmaHideout_1F] (auto) Caught: PASSIMIAN:41. Party: LEDIAN:45 CONKELDURR:45 PRIMEAPE:43 HARIYAMA:41 MACHAMP:44 HITMONCHAN:43.
+- [5:15, 6 badges, MagmaHideout_1F] (auto) Caught: LOPUNNY:41. Party: HITMONCHAN:44 CONKELDURR:45 PRIMEAPE:43 HARIYAMA:42 MACHAMP:44 LEDIAN:45.
+- [5:23, 6 badges, MagmaHideout_2F_2R] (auto) Caught: PASSIMIAN:41. Party: HITMONCHAN:44 CONKELDURR:45 PRIMEAPE:43 HARIYAMA:42 MACHAMP:45 LEDIAN:45.
+- [6:00, 6 badges, LavaridgeTown_PokemonCenter_1F] Magma hideout: beat Tabitha and Maxie (Maxie at MagmaHideout_4F, the bottom). Revived fainted team with REVIVE/MAX_REVIVE. Next: Capt. Stern at Slateport Harbor (Team Aqua scene), then Team Aqua hideout NE of Lilycove via Surf.
+- [6:28, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: HARIYAMA:45 CONKELDURR:49 PRIMEAPE:47 HITMONCHAN:48 MACHAMP:48 LEDIAN:47. Theirs: CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.

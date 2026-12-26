@@ -12,7 +12,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 3 | 1.0 | 2.3 | 11.3 |
 | FLANNERY | 3 | 3 | 1.0 | -1.0 | 5.7 |
 | NORMAN | 3 | 3 | 1.0 | 0.0 | 0.0 |
-| WINONA | 2 | 1 | 1.5 | 0.5 | 5.5 |
+| WINONA | 3 | 1 | 1.7 | 0.3 | 6.3 |
+| TATE_AND_LIZA | 2 | 0 | 2.0 | 2.0 | 1.0 |
 
 ## fighting-average-0-r2x54
 
@@ -37,6 +38,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+2 above; before: 9 wild, 38 trainers, 85 min)
   - GURDURR:36 HARIYAMA:39 MACHAMP:41 TOXICROAK:38 MACHAMP:40 LUCARIO:45
   - against JUMPLUFF:38 CHATOT:38 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
+- **TATE_AND_LIZA, try 1: lost** (+2 above; before: 1 wild, 32 trainers, 68 min)
+  - LUCARIO:51 HARIYAMA:45 MACHAMP:47 TOXICROAK:44 MACHAMP:46 CONKELDURR:43
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **TATE_AND_LIZA, try 2: won** (+2 above; before: 0 wild, 0 trainers, 2 min)
+  - LUCARIO:51 HARIYAMA:46 MACHAMP:48 TOXICROAK:44 MACHAMP:47 CONKELDURR:43
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 
 ## fighting-average-1-r2x54
 
@@ -61,6 +68,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (-1 above; before: 0 wild, 0 trainers, 1 min)
   - LEDIAN:41 CONKELDURR:42 PRIMEAPE:39 HARIYAMA:39 MACHAMP:41 HITMONCHAN:39
   - against JUMPLUFF:38 CHATOT:38 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
+- **TATE_AND_LIZA, try 1: lost** (+1 above; before: 8 wild, 31 trainers, 105 min)
+  - HARIYAMA:46 CONKELDURR:50 PRIMEAPE:48 HITMONCHAN:48 MACHAMP:48 LEDIAN:48
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 
 ## fighting-average-2-r2x54
 
@@ -82,3 +92,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (-1 above; before: 0 wild, 2 trainers, 4 min)
   - HARIYAMA:33 MACHOKE:34 MIENFOO:33 LEDIAN:33 PRIMEAPE:31 CRABRAWLER:33
   - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: lost** (-3 above; before: 3 wild, 25 trainers, 60 min)
+  - PRIMEAPE:37 MACHAMP:40 MIENSHAO:39 HARIYAMA:39 CRABRAWLER:37 LEDIAN:38
+  - against JUMPLUFF:38 CHATOT:38 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
+- **WINONA, try 2: won** (+0 above; before: 5 wild, 5 trainers, 18 min)
+  - PRIMEAPE:40 MACHAMP:43 MIENSHAO:41 HARIYAMA:41 CRABRAWLER:40 LEDIAN:40
+  - against JUMPLUFF:38 CHATOT:38 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
