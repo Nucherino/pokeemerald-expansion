@@ -1,46 +1,48 @@
-# Agent reports, Dec 26 11:49
+# Agent reports, Dec 26 12:05
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (3)
 
-### ground-average-0-r3x54 (7 badges, playing)
+### ground-average-0-r3x54 (8 badges, playing)
 - **1:38 GraniteCave_StevensRoom**: During the walk from Granite Cave to Steven's room, the game printed "Drilbur did not learn Sandstorm." with no move prompt or TM shown beforehand, so the message seems to come from nowhere (no item or level-up for that move was on screen).
 
-### ground-average-1-r3x54 (7 badges, playing)
+### ground-average-1-r3x54 (8 badges, playing)
 - **8:02 Route111**: During an auto `go` battle run on Route 111, the game's move-learn prompts were answered for me: HIPPOWDON learned DOUBLE_EDGE over TAKE_DOWN and DUGTRIO_ALOLA learned EARTHQUAKE over SUCKER_PUNCH, the only Dark move on that Pokemon, with no choice given. Before the Gym rematch with Psychic/Levitate foes this removed a needed answer; please ask or keep moves the player picked.
 
 ### ground-average-2-r3x54 (7 badges, playing)
 - **3:48 PetalburgCity_WallysHouse**: After Norman's badge, the party list printed the evolved Dunsparce as "DUDUNSPARCE_TWO_SEGMENT" (internal name) instead of "DUDUNSPARCE" in the party report, and the "Congratulations! Your Dunsparce evolved" message showed fine. Just a wrong species label in the party text.
 
-## Issues (7)
+## Issues (8)
 
-### ground-average-0-r3x54 (7 badges, playing)
+### ground-average-0-r3x54 (8 badges, playing)
 - **1:14 RustboroCity_PokemonCenter_1F**: Rival May's rematch in Rustboro came right after the Devon Corp scene, with no warning, and my Ground team (Drilbur 18, others 13-15) had no answer to Water-types (Ground is weak to Water). Sudden rival fights with a 2x-weak matchup felt harsh for an early monotype run; a heads-up or a wild-catch chance first would help.
 - **1:59 MauvilleCity**: Nincada evolved into Ninjask (pure Bug) and was silently sent to the PC ("doesn't match your type"), so my monotype team lost a member with no warning; the evolution screen should warn before it happens or let me keep it. Also Ninjask's learnset prompts ("did not learn Screech") appeared right after, which was confusing.
 - **6:31 MagmaHideout_4F**: Maxie fight: Maxie's team (Mightyena 38, Weezing, Crobat, Camerupt 40) was fine but Excadrill was at 90/180 going in and its ground moves ran out of PP (Dig and Rock Slide at 0), so the whole fight dragged 15 turns. Hard to tell what to do: nothing in the game warns that PP is low before a boss.
 
-### ground-average-1-r3x54 (7 badges, playing)
+### ground-average-1-r3x54 (8 badges, playing)
 - **1:54 SlateportCity_PokemonCenter_1F**: Route 110: rival May's Wartortle (L17) Water Pulse does 38 damage per hit to a Ground type, so a full-HP ground team lost to it in 4 turns (Psyduck, then Wartortle). Ground types take 2x from water, and the Route gives no cover or warning, so this felt unfair for a monotype ground run at 2 badges. Consider lowering the rival's damage or giving Hippo/Sandshrew a fair level lead.
 - **2:46 MauvilleCity_Gym**: After the Mauville gym fight, Dugtrio (evolved from Diglett) was offered Sand Tomb, and the bulk of the messages were out of order: 'Diglett grew to Lv. 24' appeared right after it had been Lv 26 earlier. Small, but the level text looks like it may have shown a different Diglett.
 - **7:38 MossdeepCity_PokemonCenter_1F**: TM88 Phantom Force said "not compatible" for all six of my Pokémon (Sandslash, Dugtrio, Marowak, Hippowdon), so the only Ghost-type answer to the Psychic-heavy Mossdeep Gym is unavailable. Ground-only teams get few answers to Levitate Lunatone/Solrock/Chimecho; please make sure the Gym's counters are learnable or add a Ground-compatible one.
 
 ### ground-average-2-r3x54 (7 badges, playing)
 - **0:19 OldaleTown_PokemonCenter_1F**: On Route 104 a L12 Sandile (single Pokémon) lost to LYLE's four Wurmple (L3) after 32 turns, following several trainer fights in a row without a heal in between; the trainer roster on the route felt tough for a lone monotype Pokémon with few Ground catches available yet.
+- **10:52 LavaridgeTown_PokemonCenter_1F**: Sky Pillar guardian Garchomp (Magma Hideout, Lv54) hits far harder than its level: Slash took ~130 HP from a Krookodile L56, Dig one-shot Sandslash L53 (166 HP) and Golem L55 went down in ~3 turns. It out-damaged a team of six L53-56 Ground types, and it had to be run from at 36%. Guardian is near-impossible for a Ground team with no Dragon-type answer; consider a lower level or a hint about Dragon Rush / Ice moves.
 
 ## Ideas (0)
 
-## Reviews (20)
+## Reviews (22)
 
-### ground-average-0-r3x54 (7 badges, playing)
+### ground-average-0-r3x54 (8 badges, playing)
 - **0:50 RustboroCity**: 8/10 so far (1 badge in): the monotype restriction makes the early game feel fresh, and Roxanne's Rock-type gym was a fun reversal where Ground is strong. Early Rustboro trainers (Tommy) were a bit tough for a level 10 Drilbur-only start, though Pokémon Center healing is close by. Catching Ground-type variants (Nincada) felt rewarding and the EXP Share helped the team keep up.
 - **1:33 DewfordTown_Gym**: 8/10 for the Knuckle Badge: a pure Ground team (Drilbur, Sandshrew, Diglett, Nincada) can take Brawly's Fighting-types with neutral hits, and the Dewford gym trainers were a fair challenge that Drilbur lost to before I healed. Briney's boat ride and the Dewford leg felt natural, and the Exp Share keeps the bench levelled. Weak point: Ground-only options are thin against Water and Grass, so the next gyms will need more planning and training.
 - **2:13 MauvilleCity_Gym**: 8/10. Badges 1 to 3 (Roxanne, Brawly, Wattson) have each felt like a fair step: Ground is strong early, and the Exp Share keeps the whole team levelling so the Gym fights stay manageable. The Dewford and Mauville Gym battles were clear and the trainers had readable teams. The rival rematch in Rustboro was a real wall (Water is 2x on Ground, and our Ground team had no answer to Mareanie and Wartortle), which made it memorable rather than frustrating. Ground-type variety is thin, so the team leans on Sandslash, Drilbur, Diglett, Cubone and Mudbray; they look good and the Earth Power / Bulldoze / Rock Tomb TMs help. Against Gym bosses the team felt powerful, though Flying and Electric foes (Emolga, Electrike) made Ground moves useless against some of them, which is a fair trade-off for a monotype.
 - **3:49 PetalburgCity_WallysHouse**: 8/10 A fun, well-paced run so far: five badges in about three hours, with Ground types feeling powerful against Wattson, Flannery and Norman once levelled. Ground's immunity to Electric and the Flying-type gaps make the monotype rule a real puzzle without being unfair. Trainer gauntlets on Route 117 and Jagged Pass wore the whole party down and sometimes cost two or three Pokémon before the gym, so a Pokémon Center on the way would help. Norman's team was tough at level 31-34 with no Fighting moves on my side, but auto-battle got it done. The Petalburg Dad scene and Surf reward are a nice touch.
 - **5:29 FortreeCity_Gym**: 8/10. Winona's gym was a satisfying fight: a Ground team had to switch to Excadrill because Swablu is Fairy/Flying and Ground moves do nothing to a Flying type, which made me think about type coverage instead of just hitting hard. The team felt powerful overall: Excadrill, Mudsdale and Sandslash carried the earlier Gym leaders, though the first Winona attempt was a loss to a Dodrio/Skarmory/Pelipper/Swellow team that outleveled my grind. The Ground-type identity is fun, but Flying gyms and Fairy coverage are the main gap; Rock moves and Fighting carry it. The Petalburg and Fortree stretch felt a little long, with no clear hint that Flying-type gyms need Rock or Electric answers.
 - **7:39 MossdeepCity_Gym**: 6/10. The Ground-only monotype makes every fight a grind: Tate and Liza's Chimecho, Lunatone and Gardevoir all have Levitate or Psychic answers, so Earthquake, Dig and Drill Run did nothing and I had to rely on Rock Slide and Rock Smash. The double battle was fun and tense, with the Gym leaders swapping Pokémon and Confuse Ray changing the flow, but a full team wipe (Sandslash, Marowak, Dugtrio, Diggersby) happened twice and the wins came down to one Excadrill. The team felt strong against normal trainers but thin against bosses, because a monotype needs more Rock, Steel and Fire-free coverage for Levitate and Psychic types. The Mind Badge reward and the TM45 Calm Mind feel like a fair payoff, and the story beats (Archie, Maxie, Clay's Rusturf guardian) keep the trip moving.
+- **9:04 SootopolisCity_Gym_1F**: 8/10 Ground monotype is a satisfying run: Earthquake, Rock Slide, Stone Edge and Hydro-less Water gyms are all handled by a team that keeps getting stronger from the Exp Share. The Mind Badge fight with Tate and Liza was a real test because Levitate blanks Ground, and needing Rock moves to answer it felt fair and taught me something. Story pacing around Sootopolis is clear, with the sky, Wallace and the Gym door tied together. Juan's Gym was fun, though his team's Water/Rock typing made Excadrill fall fast, so a Rock or Grass backup would help. The Legends requirement (three legends plus four leader rematches) is a long grind that I'd like shown more clearly in the quest log.
 
-### ground-average-1-r3x54 (7 badges, playing)
+### ground-average-1-r3x54 (8 badges, playing)
 - **0:57 RustboroCity_Gym**: 6/10 (provisional, first badge): Roxanne's fight was fair and won by auto with a team around L14, and Rock Tomb as a reward is a nice touch for a ground run. Norman in Petalburg refusing to fight until four badges felt odd and cut the route short, and the early wild levels spike fast so training is a grind with lots of fainting. The monotype restriction is fun: Diglett and Sandshrew on Route 102 were good catches.
 - **1:31 DewfordTown_Gym**: 8/10. Fun: the all-Ground monotype makes every route feel like a plan, and Brawly's gym (a row of trainers, then the leader) was satisfying. Dragged: the auto battle lost to rival May in Rustboro, and Hippopotas and Diglett were nearly wiped by Makuhita's Force Palm, so boss fights need careful turn-by-turn play. Confusing: the quest line sends you around a lot (Devon goods, Briney boat) without saying which steps are optional. The team felt decent against bosses but thin: Fighting types hit Ground neutrally and we have few answers, so it leans on Sandshrew's Bulldoze and Hippopotas' Sand Tomb.
 - **2:46 MauvilleCity_Gym**: 8/10: Mono-Ground is a fun challenge: Ground immunities make Wattson's Electric team harmless once you read the matchups, and TM06 Rock Tomb plus Bulldoze made the gym a puzzle I solved rather than a grind. The team felt powerful against Wattson when I played turn by turn; the auto-battle lost a whole party to the same gym, so bosses punish auto play hard. Weak spots: Wattson's Super Potion healed Emolga mid-fight, and Water-type rivals are the real danger for an all-Ground team.
@@ -48,6 +50,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:41 LavaridgeTown_Gym_1F**: 8/10 so far: Ground's walls are real, the Team Magma chase across Mt. Chimney feels like a story, and Maxie's Mightyena was an easy boss. Flannery's Camerupt/Torkoal team was tougher than the Ground badge should allow, but we won with heals. The route with the cable car and Jagged Pass has many grunt blockers that felt repetitive.
 - **3:53 PetalburgCity_WallysHouse**: 8/10: the ground-only theme is fun and the Gym leaders have been fair, and Wattson's Emolga forced a real rethink (Rock Tomb on Sandslash). Norman's team of Delcatty, Loudred, Kecleon, Linoone and Slaking took 30 turns with auto-battle, a satisfying fight. My team felt capable against bosses, but Ground-only means Flying and Electric gyms are the main pinch points. The walk through Petalburg gym trainers before Norman wears the party down; a Pokémon Center nearer the gym's inner trainers would help.
 - **8:09 MossdeepCity_Gym**: 6/10 after the Mind Badge (7th). The Mossdeep double battle is a fun puzzle: Tate and Liza are two minds with Psychic and Levitate foes, so Ground moves fail on Lunatone, Solrock and Chimecho and the fight turns on Dark (Crunch) and Earthquake timing. My Ground team felt strong against most trainers (Route 111 wiped them) but the Gym leaders' Psychic/Levitate wall was hard to answer with a monotype team: Phantom Force was not learnable by any of my six, Sucker Punch was lost to an automatic level-up overwrite, and Sandslash got Rock Tomb with no real choice. Training is slow for a level-up cap of 53-ish, and the wild Route 110/111 grind was the only route to a levelled team. Two lost tries at the Gym were fair; the monotype limits are what made it feel closed off.
+- **9:39 SootopolisCity_Gym_1F**: 8/10. Ground-only team is fun and feels powerful once you have Earthquake, Earth Power and a few levelled bulky Pokémon; the Gym Leaders' teams were beatable without much thought. Tate and Liza and Team Magma were the real tests and felt fair after a loss or two. The Sootopolis guardian trials are a good bit of story, but the Garchomp (Dragon/Ground) resisting our Ground moves was a sharp spike with no warning. Juan was a fine finale to the eight-badge run.
 
 ### ground-average-2-r3x54 (7 badges, playing)
 - **0:38 RustboroCity_Gym**: 6/10. Beating Roxanne with a Ground-only team felt satisfying once I healed up: Sand Tomb hits Rock and Ground types hard, and the Gym leader's dialogue about "the book" was a nice touch. The early stretch dragged, though: with only Sandile and Diglett I was carrying a whole team through Lyle's Wurmples and Tommy's Geodude/Dwebble, and I lost twice before getting there. Monotype means a very thin roster, so a few more Ground catches early (Sandshrew, Diglett routes) would make the team feel less fragile against bosses; right now one low-HP Pokémon walking into a Gym is a loss.
@@ -58,16 +61,18 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:03 FortreeCity_Gym**: 8/10 for the Feather Badge fight: Winona's flyers (Dodrio, Skarmory, Swablu, Tropius, Pelipper, Swellow) were all shrugged off by Ground moves, so the team felt powerful, though that is partly because a monotype Ground team makes Flying gyms easy. The gym trainers (Jared, Flint, Edwardo) were quick, and the Kecleon blocking the path in Fortree was a fun use of the Devon Scope. Winona's battle was tense enough at 29 turns with two faints. Dull part: auto-battle handles most fights, so the choices mostly come down to swapping Ground moves for Rock.
 - **9:51 MossdeepCity_Gym**: 8/10. The Fortree-to-Mossdeep stretch was fun: Winona's Gym felt fair, Team Aqua and May on Route 119 gave steady fights, and the team of Ground types (Golem, Krookodile, Marowak, Sandslash, Dugtrio) kept up well against strong bosses. Tate and Liza was a real fight: Gardevoir and Lunatone's Levitate forced a Smack Down to ground it before Earthquake could land, and Grumpig's Confuse Ray plus Psychic wore down Marowak and Sandslash. Golem went down to a single Psychic at 29 HP after I swapped it out too late, so Pokemon with low HP stay a risk in doubles. Monotype Ground gets few good answers to Psychic and Fairy types, so Dudunsparce and Krookodile's Foul Play carried more than I expected.
 
-## Screens and menus (9)
+## Screens and menus (11)
 
-### ground-average-0-r3x54 (7 badges, playing)
+### ground-average-0-r3x54 (8 badges, playing)
 - **2:13 MauvilleCity_Gym**: Pokédex, the list and INFO page for Squirtle (seen, not owned): the header reads "Seen 60 Own 8 Ground caught 7/78" with no key to what "Ground caught" counts, and the INFO page shows "????? POKéMON", "HT ??'??"" and an empty description box, so a seen Pokémon gives no hint of its type or where to find it. Change: show the type badges and a short "found in / where to catch" line for seen Pokémon, and label the header stats clearly (e.g. "Ground types owned 7/78"). The list also opened on entry 0007 rather than the top of the list, which is confusing.
 - **5:30 FortreeCity_PokemonCenter_1F**: The PC main menu ("What would you like to do?") shows only ITEM STORAGE, MAILBOX and TURN OFF, with no POKéMON STORAGE entry, so a player cannot see how to reach their Pokémon boxes from it. It also opens on "Someone's PC" or "Aaa's PC" with no label saying which is which or what each holds. The change I want: list POKéMON STORAGE SYSTEM first with its icon, and label the two PCs "Bill's PC / My PC" with a short description of each.
+- **9:04 SootopolisCity_Gym_1F**: Quest log/LEGENDS entry: the requirement "Legends faced 0 of 3" and "LEADERS beaten again 0 of 4" is shown only as a compact line. A clearer list with each legend's name and location (and which are done) would help a lot. Also after Wallace's gift the message 'Sandslash did not learn Sandstorm' appeared out of nowhere right after the Juan battle, which was confusing.
 
-### ground-average-1-r3x54 (7 badges, playing)
+### ground-average-1-r3x54 (8 badges, playing)
 - **2:46 MauvilleCity_Gym**: Party/level-up text after a fight: Diglett 'grew to Lv. 24' right after being Lv 26, which is confusing to read, and the evolution prompt for Dugtrio offering Sand Tomb reads as a choice with no way to see what each move does. Showing the move's power and type in the forget-move screen would make the choice clearer.
 - **3:41 LavaridgeTown_Gym_1F**: use_item with a party number: the numbers the state screen lists did not clearly match what the item went to on the field (I used 5 for Dugtrio Alola and it healed Dugtrio). Clearer: show the Pokemon's name in the use_item reply before healing, or a 'which Pokemon' list with names.
 - **8:09 MossdeepCity_Mart**: The Mart's item list (the clerk's "?" list) is a single line of text with names and prices run together, with no item icons or descriptions and no clear cursor for the price. Make it a vertical list with each item's name, price and a one-line description, styled like the party screen's white cards.
+- **9:39 SootopolisCity_Gym_1F**: The Pokémon Center heal and the Gym-leader PC flow are fine, but the Sootopolis Juan rematch and legendary requirement are only explained in a long wall of dialogue; a quest-log line naming the three legendaries and the Cave of Origin would help. The state "Next" line still says only "Earn your last BADGE" after the badge was taken, which is stale.
 
 ### ground-average-2-r3x54 (7 badges, playing)
 - **0:39 RustboroCity_PokemonCenter_1F**: PC boot choice: "SOMEONE'S PC" opens the Pokémon storage boxes, while "Aaa's PC" opens item storage, mailbox and turn off. The name "SOMEONE'S PC" is confusing for the Pokémon boxes, and the box screen is empty with no hint of how to move Pokémon. Change: label it "POKéMON STORAGE" (and "MY ITEMS PC" for the other), and show a one-line hint like "Press A to pick a Pokémon, then move it to a box or to the party."
@@ -75,16 +80,20 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:48 PetalburgCity_WallysHouse**: START menu: the entry named "Aaa" (the trainer card) is unlabelled and looks like a Pokémon or a menu item, so it's hard to find. Label it "TRAINER" or "CARD" with an icon, and show the player's name in the card itself. The rest of the white-card menu is clear.
 - **8:03 FortreeCity_Gym**: The move-learn screen after a level-up: the new move appears as a fifth line with no clear cursor hint, and the game says "Should another move be forgotten" but the list does not show which slot is which move unless you count DOWN presses by hand. Could show the four moves with a highlighted cursor and the new move's name marked "NEW" at the bottom.
 
-## Lost, and asked for help (6)
+## Lost, and asked for help (10)
 
-### ground-average-0-r3x54 (7 badges, playing)
+### ground-average-0-r3x54 (8 badges, playing)
 - **8:05 Underwater_SeafloorCavern**: Seafloor Cavern underwater: after diving on Route 128 I reached a tiny underwater pocket with the stolen submarine hull and no one to talk to; where does the story go next?
 - **8:19 SootopolisCity**: After the Rayquaza scene at Sootopolis, where is the Cave of Origin entrance to find Wallace, and how is it reached (surf or dive)?
+- **8:25 SootopolisCity**: Next says dive on Route 126 into Sootopolis City and find Wallace in the Cave of Origin, but Sootopolis is flooded and the Gym door is shut; I can't find the way to the Cave of Origin.
+- **9:11 CaveOfOrigin_1F**: Legends quest says one legend rests in the Cave of Origin, but in CaveOfOrigin_B1F and 1F I see no legendary Pokemon to fight; where is Groudon and how do I reach it?
 
-### ground-average-1-r3x54 (7 badges, playing)
+### ground-average-1-r3x54 (8 badges, playing)
 - **1:46 SlateportCity_SternsShipyard_1F**: Devon's goods are for Captain Stern, but Stern is not in Stern's Shipyard in Slateport City. Where is he, and who is Dock?
 - **1:46 SlateportCity_OceanicMuseum_2F**: In Oceanic Museum 2F I cannot find Captain Stern; only a scientist is visible. Is Stern hidden or inside the room behind the Aqua grunts on 1F?
 - **4:40 Route119**: Team Aqua lookouts block the road east from Route 119 to Fortree at the Weather Institute; interacting only gives dialogue, no battle. What do I do to get past?
+- **8:58 SeafloorCavern_Room9**: After Seafloor Cavern Room 9 the quest says Team Aqua went under the sea, but I don't see Archie or Kyogre; where is the next story step to calm Kyogre so Sootopolis Gym opens?
+- **9:47 CaveOfOrigin_1F**: Cave of Origin in Sootopolis: entrance, 1F and B1F are a closed ring with no way deeper; where does the legendary (quest 'Legends') wait and what opens the way?
 
 ### ground-average-2-r3x54 (7 badges, playing)
 - **7:20 Route119_WeatherInstitute_1F**: Team Aqua members stand at Route 119 (13,33) blocking the road east to Fortree and say 'stay away from the Weather Institute'; they are not trainers and won't move. Unclear what to do to get past them.

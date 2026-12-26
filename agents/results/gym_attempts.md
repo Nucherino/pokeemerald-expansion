@@ -14,6 +14,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 3 | 1.0 | -1.0 | 0.0 |
 | WINONA | 3 | 1 | 1.7 | 0.0 | 13.7 |
 | TATE_AND_LIZA | 3 | 1 | 2.0 | 3.3 | 16.0 |
+| JUAN | 2 | 2 | 1.0 | 2.0 | 11.5 |
 
 ## ground-average-0-r3x54
 
@@ -44,6 +45,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 2: won** (+3 above; before: 5 wild, 1 trainers, 10 min)
   - SANDSLASH:50 DIGGERSBY:46 MAROWAK:47 MUDSDALE:49 EXCADRILL:52 DUGTRIO:46
   - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: won** (+2 above; before: 12 wild, 28 trainers, 83 min)
+  - EXCADRILL:59 MAROWAK:52 MUDSDALE:54 SANDSLASH:55 DUGTRIO:51 STEELIX:52
+  - against CORSOLA:49 CLAMPERL:47 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
 
 ## ground-average-1-r3x54
 
@@ -80,6 +84,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 3: won** (+4 above; before: 21 wild, 6 trainers, 27 min)
   - HIPPOWDON:50 NIDOQUEEN:44 DUGTRIO:51 MAROWAK:49 DUGTRIO_ALOLA:48 SANDSLASH:53
   - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: won** (+2 above; before: 11 wild, 30 trainers, 86 min)
+  - HIPPOWDON:55 DUGTRIO:56 SWAMPERT:51 DUGTRIO_ALOLA:53 MAROWAK:55 SANDSLASH:59
+  - against CORSOLA:49 CLAMPERL:47 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
 
 ## ground-average-2-r3x54
 
