@@ -1,0 +1,29 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type WATER, starter TOTODILE:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Started with Totodile (water starter). Beat rival May on Route 103 (she has Chikorita), got Pokédex, DexNav, Exp Share, 5 Poké Balls. Totodile L7 knows Water Gun. Next: see Dad (Norman) at Petalburg Gym, then Route 104; catch water types (only water-type Pokémon allowed).
+- [0:14, 0 badges, Route104] (auto) Caught: WINGULL:6. Party: TOTODILE:11 WINGULL:6.
+- [0:23, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TOTODILE:14 WINGULL:11. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:24, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: LILEEP:11 GEODUDE:10 NOSEPASS:13. Party: TOTODILE:14 WINGULL:11.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: TOTODILE:15 WINGULL:12. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TOTODILE:15 WINGULL:13.
+- [0:31, 1 badges, RustboroCity_Gym] Beat ROXANNE (Rustboro Gym) for the STONE BADGE after healing and training Totodile to L15 on Route 104. Team: TOTODILE L15, WINGULL L12. Got TM06 Rock Tomb. Next: Route 116/ Devon/ Dad etc., then Wattson or Brawly route; keep catching water types.
+- [0:48, 1 badges, DewfordTown_PokemonCenter_1F] Got Devon goods back, Letter, POKENAV; rival May beaten (Route 104 Briney's house). Sailed to Dewford with Briney. Got TM03 Aerial Ace from Misty(mentor) -> taught Wingull (replaced Supersonic). Team: CROCONAW L18, WINGULL L16. Badges: 1 (Stone). Next: train/catch water types on Route 106/Dewford, then Brawly (Dewford Gym).
+- [0:53, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: WINGULL:18 CROCONAW:19. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [0:55, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [0:55, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: WINGULL:18 CROCONAW:20.
+- [0:56, 2 badges, DewfordTown_PokemonCenter_1F] Beat BRAWLY (Dewford Gym) for KNUCKLE BADGE (2 badges). Got TM44 Bulk Up. Team CROCONAW ~L19, WINGULL ~L18. Water-only catching is hard early: Route 106/105 water needs Surf, so training via trainers. Next: Mossdeep/Slateport (package for Steven? letter to Steven in Dewford->Mossdeep?), Mt. Chimney? Check quest log with state.
+- [0:56, 2 badges, DewfordTown_PokemonCenter_1F] Took over run at 0:56. 2 badges (Stone, Knuckle). Team: CROCONAW L20, WINGULL L18. Next: deliver Letter to Steven in Granite Cave (Route 106), then catch more water types and build a 6-mon team.
+- [0:59, 2 badges, GraniteCave_1F] (auto) Caught: SURSKIT:16. Party: WINGULL:19 CROCONAW:20 SURSKIT:16.
+- [1:03, 2 badges, DewfordTown_PokemonCenter_1F] Delivered Stone's letter to Steven (Granite Cave). Got TM79 Liquidation -> taught Croconaw (replaced Scratch). Caught SURSKIT L16 (Bug/Water). Team: CROCONAW L21, WINGULL L19, SURSKIT L16. Healed in Dewford. Next: Devon goods to Captain Stern in Slateport, then more water catches.
+- [1:11, 2 badges, SlateportCity_OceanicMuseum_2F] Delivered Devon Parts to Capt Stern (Oceanic Museum 2F, Slateport). Team: CROCONAW L22 (Liquidation), SURSKIT L18, WINGULL L20. 2 badges. Next: Wattson gym Mauville; keep catching water types on Route 110 / 117 etc.
+- [1:28, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to ANGELO: ILLUMISE:21 VOLBEAT:21. Party: WINGULL:24 MASQUERAIN:23 CROCONAW:26.
+- [1:33, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: MASQUERAIN:24 WINGULL:24 CROCONAW:26. Theirs: JOLTIK:20 CHARJABUG:20 ELECTRIKE:22 MANECTRIC:25.
+- [1:35, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: JOLTIK:20 CHARJABUG:20 ELECTRIKE:22 MANECTRIC:25. Party: MASQUERAIN:25 WINGULL:24 CROCONAW:27.
+- [1:36, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: CROCONAW:27 WINGULL:24 MASQUERAIN:25. Theirs: JOLTIK:20 CHARJABUG:20 ELECTRIKE:22 MANECTRIC:25.
+- [1:37, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:37, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: CROCONAW:27 PELIPPER:25 MASQUERAIN:25.
+- [1:38, 3 badges, MauvilleCity_Gym] [Mauville] Badge 3 (Dynamo) won vs Wattson, after a loss; lead Croconaw L27 (Liquidation) swept. Wingull evolved to Pelipper, Surskit evolved to Masquerain (Bug/Water). Got TM41 Volt Switch. Next: catch water types, Route 114 Azumarill guardian at Meteor Falls, Totem Den on Route 118 (after 3 badges).
+- [1:42, 3 badges, Route110] (auto) Caught: ILLUMISE:24. Party: CROCONAW:28 PELIPPER:26 MASQUERAIN:26 KRABBY:24.
+- [1:43, 3 badges, MauvilleCity_PokemonCenter_1F] Route 110 water catches: Krabby L24 caught (party 4). Tympole is Ground in Emerald (not water). Team: Croconaw L28, Pelipper L26, Masquerain L26, Krabby L24. Need 2 more water types. Next: find water catches (Route 110 water/ Route 119 / Surf). Then Route 114 Azumarill at Meteor Falls and Team Magma on Fiery path.
+- [1:49, 3 badges, FieryPath] (auto) Caught: ARAQUANID:25. Party: FERALIGATR:30 PELIPPER:26 MASQUERAIN:26 KRABBY:25 ARAQUANID:25.
+- [1:50, 3 badges, FieryPath] Caught ARAQUANID L25 (Water/Bug) on Route 114 approach (Fiery Path). Croconaw evolved to FERALIGATR L30. Team: Feraligatr 30, Pelipper 26, Masquerain 26, Krabby 25, Araquanid 25. 5 members, need 6th water type. Next: Meteor Falls Azumarill guardian, Route 114.

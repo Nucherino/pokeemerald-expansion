@@ -1,0 +1,23 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type WATER, starter SQUIRTLE:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: CHIKORITA:5. Party: SQUIRTLE:5.
+- [0:10, 0 badges, Route103] (auto) Caught: POLIWAG:4. Party: SQUIRTLE:8 POLIWAG:4.
+- [0:47, 0 badges, RustboroCity_Mart] Petalburg: Norman (Dad) Wally tutorial done in gym. Rustboro reached, healed. Bought 10 Poke Balls, 5 Potions, TM12 Water Pulse (taught to Poliwag, replaced Hypnosis). Team Squirtle L13, Poliwag L12. Next: catch more water types on Route 104 (Wingull, Magikarp, Tentacool, Goldeen...), then Roxanne.
+- [0:51, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SQUIRTLE:14 POLIWAG:13. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:53, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SQUIRTLE:15 POLIWAG:14. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:53, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:53, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SQUIRTLE:15 POLIWAG:14.
+- [0:54, 1 badges, RustboroCity_PokemonCenter_1F] Stone Badge (Roxanne) won at 0:53. Team Squirtle L15, Poliwag L14 (Poliwag was low). Got TM06 Rock Tomb. Next: Rustboro trouble, then Route 104 / Dewford (Brawly). Reviews filed: 8/10 after badge 1. UI note filed on Pokémon summary (A opens rename by accident). Keep team water-typed; catch more water types (Wingull, Magikarp, Tentacool).
+- [1:03, 1 badges, RusturfTunnel] [1:03, 1 badge, RusturfTunnel] Chased Team Aqua grunt in Rusturf Tunnel, got DEVON_PARTS back (Mr. Briney's PEEKO rescued). Team Wartortle L18, Poliwag L16. Next: deliver Devon Parts to Mr. Stone at Devon Corp in Rustboro; then catch water types, Dewford/Brawly.
+- [1:08, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: MORELULL:14 BAYLEEF:16. Party: WARTORTLE:18 POLIWAG:17.
+- [1:09, 1 badges, RustboroCity_PokemonCenter_1F] [1:08, 1 badge, RustboroCity_PokemonCenter] LOST to MAY (Route 104 rematch): Morelull L14 (grass/fairy) out-healed Wartortle L18 + Poliwag L17 via Mega Drain; water moves resisted. Team needs more water Pokémon (only 2). Next: catch Magikarp/Goldeen/Tentacool/Staryu/Psyduck on Route 104/105 etc., then Mr. Briney's cottage (Route 104) to Dewford/Brawly.
+- [1:10, 1 badges, Route104] (auto) Caught: MARILL:14. Party: WARTORTLE:18 POLIWAG:17 MARILL:14.
+- [1:11, 1 badges, Route104] (auto) Caught: PSYDUCK:14. Party: WARTORTLE:18 POLIWAG:17 MARILL:14 PSYDUCK:14.
+- [1:12, 1 badges, Route104] (auto) Caught: POLIWAG:14. Party: WARTORTLE:18 POLIWAG:18 MARILL:14 PSYDUCK:14 POLIWAG:14.
+- [1:13, 1 badges, Route104] (auto) Caught: WINGULL:14. Party: WARTORTLE:19 POLIWAG:18 MARILL:14 PSYDUCK:14 POLIWAG:14 WINGULL:14.
+- [1:13, 1 badges, Route104] Caught on Route 104 grass (NW part, around 4-6,7-11): Marill L14, Psyduck L14, Poliwag L14, Wingull L14. Team now full: Wartortle L19, Poliwag L18, Marill, Psyduck, Poliwag, Wingull (all L14). Weak to grass/electric (Marill, Wingull). Next: heal, Mr. Briney to Dewford, Brawly gym.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: WINGULL:15 POLIWAG:18 MARILL:16 PSYDUCK:15 POLIWAG:16 WARTORTLE:19. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: WINGULL:15 POLIWAG:19 MARILL:17 PSYDUCK:16 POLIWAG:17 WARTORTLE:20.
+- [1:24, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 (Knuckle, Brawly) won at 1:2x. Team: Wartortle L19+, Poliwag L18, Marill L16, Psyduck L15, Poliwag L16, Wingull L15. Got TM44 Bulk Up. Next: Mossdeep/Slateport route? Check state Next for the story path (Surf needs badge 5 per hack info).
+- [1:27, 2 badges, GraniteCave_B1F] (auto) Caught: TYMPOLE:16. Party: WINGULL:16 POLIWAG:19 MARILL:17 PSYDUCK:17 POLIWAG:18 WARTORTLE:20.
+- [1:38, 2 badges, SlateportCity] [1:38, 2 badges, Slateport] Devon Parts delivered (Oceanic Museum, Stern not findable there; quest advanced anyway). Team: Wartortle L22, Azumarill L19, Psyduck L18, Poliwag L21/L19, Tympole L18. Next: Mauville Gym (Wattson, electric). Mud Shot coverage from Poliwag/Tympole matters vs electric. Level up to ~L24 before gym.

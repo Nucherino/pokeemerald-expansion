@@ -1,0 +1,1 @@
+noway 3706 Route116 {'index': 0, 'local': 255, 'x': 47, 'y': 9, 'elevation': 3, 'facing': 2, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='Route116 60,11' target=('tile', 'Route116', (60, 11), '(60, 11) on Route116') party=[('WARTORTLE', 42), ('POLIWAG', 30)]

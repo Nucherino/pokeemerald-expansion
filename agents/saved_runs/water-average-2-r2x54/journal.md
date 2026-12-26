@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type WATER, starter MUDKIP:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: PSYDUCK:4. Party: MUDKIP:8 PSYDUCK:4.
+- [0:11, 0 badges, Route103] (auto) Caught: PSYDUCK:5. Party: MUDKIP:10 PSYDUCK:6 PSYDUCK:5.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MUDKIP:14 PSYDUCK:12 PSYDUCK:11. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: MUDKIP:14 PSYDUCK:13 PSYDUCK:12.
+- [0:27, 1 badges, RustboroCity_Gym] Badge 1 (Stone) won at Rustboro, Roxanne auto-battle. Party Mudkip L14, Psyduck L13, Psyduck L11, healed at Rustboro PC. Next: Route 104 -> Dewford/Mauville path toward Dewford... check Next in state. Need more Water Pokemon and Balls (have Great Ball, few Poke Balls).
+- [0:43, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_MUDKIP: MORELULL:14 BAYLEEF:16. Party: PSYDUCK:15 PSYDUCK:15 MARSHTOMP:16.
+- [0:43, 1 badges, RustboroCity_PokemonCenter_1F] Lost to rival MAY at Rustboro (Morelull L14, Bayleef L16, Grass types resist Water). Team healed. Team: Marshtomp L16 (WAT/GRO, immune to Electric), Psyduck L15 x2. Got Pokenav, Devon Parts delivered. Next: Mr Briney boat to Dewford (Brawly gym). Need Grass counters (Electric? none; Marshtomp Rock Smash/Mud Shot) and more Water catches.
+- [0:51, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MARSHTOMP:18 PSYDUCK:17 PSYDUCK:16. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [0:53, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [0:53, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MARSHTOMP:18 PSYDUCK:17 PSYDUCK:17.
+- [0:54, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 (Knuckle) won at Dewford, Brawly auto-battle. Team: Marshtomp L18, Psyduck L17 x2, healed at Dewford PC. Money 18592. Next: Mr Stone's letter to Steven in Granite Cave (Route 106), then Mauville/Wally path toward Badge 3. Need more Water-types (catch on Route 106/109/110 etc.) and Poke Balls (have 4 Poke, 3 Great).
+- [0:57, 2 badges, GraniteCave_1F] (auto) Caught: BUIZEL:15. Party: MARSHTOMP:20 PSYDUCK:18 PSYDUCK:18 BUIZEL:15.
+- [1:15, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: BUDEW:15 MORELULL:15 BAYLEEF:17. Party: MARSHTOMP:23 PSYDUCK:20 PSYDUCK:20 BUIZEL:18.
+- [1:16, 2 badges, SlateportCity_PokemonCenter_1F] [Slateport PC] Lost to rival MAY on Route 110: Budew L15, Morelull L15, Bayleef L17 (Grass). Mistake: I thought Grass resists Water; it is SUPER EFFECTIVE on Water. Marshtomp L23 fell to Giga Drain, then Psyduck died. Team healed at Slateport PC. Lesson: never send a low-HP Water into a Grass foe; heal before switching in. Next: rebuild levels, then Wattson in Mauville (Electric, weak to Ground).
+- [1:19, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: BUDEW:15 MORELULL:15 BAYLEEF:17. Party: MARSHTOMP:24 PSYDUCK:20 PSYDUCK:20 BUIZEL:18.
+- [1:19, 2 badges, SlateportCity_PokemonCenter_1F] [Slateport PC] Lost again to MAY on Route 110 (2nd time): Budew L15, Morelull L15 (Giga Drain SE on water, Zen Headbutt does ~3%), Bayleef L17. Water team is badly weak to Grass; Psyduck Zen Headbutt is weak damage. Plan: train on Route 110 wilds to ~L28, then retry; consider catching a Water with decent Atk (Corphish, Carvanha, Wailmer) and Electric/Ground coverage (Mud Shot). Marshtomp Mud Shot is best vs Budew.
+- [1:21, 2 badges, Route110] (auto) Caught: IMPIDIMP:20. Party: MARSHTOMP:24 PSYDUCK:21 PSYDUCK:21 BUIZEL:19 WINGULL:20.
+- [1:21, 2 badges, Route110] (auto) Caught: KRABBY:20. Party: MARSHTOMP:25 PSYDUCK:21 PSYDUCK:21 BUIZEL:19 WINGULL:20 KRABBY:20.
