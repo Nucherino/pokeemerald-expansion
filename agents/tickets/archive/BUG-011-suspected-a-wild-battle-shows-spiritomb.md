@@ -2,7 +2,7 @@
 id: BUG-011
 team: bugs
 title: Suspected: a wild battle shows Spiritomb's picture and box while its text and data are Rotom
-status: open
+status: dropped
 needs_owner: no
 size: normal
 seen: 1
@@ -21,3 +21,4 @@ First establish whether it happens: on Route 121 walk into visible wild Pokémon
 
 ## Log
 - bugs lead, r3x54: read the session's replies (catch SPIRITOMB found none; catch ROTOM answered "Ran against a wild SPIRITOMB" and then "ROTOM Lv42 ... the battle is still on"). The report's own picture is of the field, after the battle.
+- Dec 26, orchestrator: dropped as not a game fault. The round's album has both battles of that minute on Route 121 (index.csv of the Ghost sheets: a wild ROTOM at 7:59, a wild SPIRITOMB at 8:01), and the sprites lead looked at both pictures: each shows the right Pokémon. The player's report at 8:02 mixed the two; the tools' reply named the first battle's Pokémon in the second (passed to the tools team with TLS-062's dropped battle lines).
