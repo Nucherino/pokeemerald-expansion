@@ -43,3 +43,8 @@
 - [4:49, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [4:55, 6 badges, MagmaHideout_2F_1R] (auto) Caught: STARAPTOR:42. Party: HAWLUCHA:42 HAWLUCHA:46 SWELLOW:45 NOCTOWL:44 JUMPLUFF:43 GLIGAR:48.
 - [5:04, 6 badges, MagmaHideout_4F] [5:03, 6 badges, MagmaHideout_4F] Beat MAXIE (Mightyena, Crobat, Camerupt, Weezing) auto, no losses. Party: Jumpluff L44, Hawlucha L48, Swellow L46, Noctowl L45, Hawlucha L43, Gligar L49. Next: Mossdeep via Mt Chimney cable car / Jagged Pass; then Steven/Victory Road/Ever Grande.
+- [5:53, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: NOCTOWL:49 HAWLUCHA:51 SWELLOW:48 HAWLUCHA:45 JUMPLUFF:47 GLIGAR:52. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [5:56, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [5:56, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: NOCTOWL:50 HAWLUCHA:51 SWELLOW:49 HAWLUCHA:46 JUMPLUFF:47 GLIGAR:53.
+- [5:57, 7 badges, MossdeepCity_Gym] [~5:45, 7 badges, MossdeepCity_Gym] Beat Team Aqua admin MATT (Aqua hideout B2F, Lilycove) and TATE&LIZA (Mind Badge). Got TM45 Calm Mind. Party ~L46-51: Noctowl L49, Hawlucha L51, Swellow L48, Hawlucha L45, Jumpluff L47, Gligar L52. Next: Skarmory guardian at Mt Chimney (Falkner call) / Steven on Route 120 / Victory Road.
+- [6:06, 7 badges, MossdeepCity_StevensHouse] [~6:05, 7 badges, MossdeepCity_StevensHouse] Helped Steven vs Maxie/Tabitha at Space Center (double battle, won). Got HM08 Dive from Steven. Next: Sootopolis gym (8th badge), then Victory Road / Ever Grande. Party: Noctowl L51, Hawlucha L52, Swellow L49, Hawlucha L46, Jumpluff L47, Gligar L53.

@@ -13,6 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 3 | 1.0 | -1.7 | 6.0 |
 | NORMAN | 3 | 1 | 2.0 | 2.0 | 13.7 |
 | WINONA | 3 | 3 | 1.0 | -0.3 | 4.3 |
+| TATE_AND_LIZA | 3 | 3 | 1.0 | 1.7 | 4.0 |
 
 ## flying-average-0-r3x54
 
@@ -40,6 +41,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-2 above; before: 2 wild, 26 trainers, 53 min)
   - HAWLUCHA:41 NOCTOWL:40 PELIPPER:40 COMBEE:40 CORVIKNIGHT:41 NOIBAT:38
   - against DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
+- **TATE_AND_LIZA, try 1: won** (+1 above; before: 4 wild, 38 trainers, 84 min)
+  - BRAVIARY:43 NOCTOWL:48 PELIPPER:47 NOIVERN:45 CORVIKNIGHT:50 HAWLUCHA:47
+  - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 
 ## flying-average-1-r3x54
 
@@ -61,6 +65,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+1 above; before: 2 wild, 36 trainers, 72 min)
   - GLIGAR:44 HAWLUCHA:41 SWELLOW:40 HAWLUCHA:39 NOCTOWL:39 JUMPLUFF:38
   - against DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
+- **TATE_AND_LIZA, try 1: won** (+3 above; before: 6 wild, 46 trainers, 104 min)
+  - NOCTOWL:49 HAWLUCHA:51 SWELLOW:48 HAWLUCHA:45 JUMPLUFF:47 GLIGAR:52
+  - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 
 ## flying-average-2-r3x54
 
@@ -85,3 +92,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+0 above; before: 9 wild, 31 trainers, 83 min)
   - SWELLOW:42 NOCTOWL:42 NINJASK:37 NOIBAT:37 STARAPTOR:43 HAWLUCHA:40
   - against DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
+- **TATE_AND_LIZA, try 1: won** (+1 above; before: 2 wild, 35 trainers, 73 min)
+  - STARAPTOR:49 NOCTOWL:50 NOIVERN:43 HAWLUCHA:47 NINJASK:44 SWELLOW:48
+  - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49

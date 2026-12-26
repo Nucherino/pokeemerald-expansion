@@ -46,3 +46,12 @@
 - [4:19, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: HAWLUCHA:41 NOCTOWL:40 PELIPPER:40 COMBEE:40 CORVIKNIGHT:41 NOIBAT:38. Theirs: DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43.
 - [4:24, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [4:24, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: HAWLUCHA:41 NOCTOWL:41 PELIPPER:41 COMBEE:41 CORVIKNIGHT:42 NOIBAT:39.
+- [4:46, 6 badges, Route121] (auto) Caught: BRAVIARY:40. Party: CORVIKNIGHT:45 NOCTOWL:43 PELIPPER:42 COMBEE:43 NOIVERN:42 HAWLUCHA:43.
+- [4:55, 6 badges, MtPyre_Summit] [4:55, 6 badges, MtPyre_Summit] Archie (Aqua) left Red Orb at summit, gave Magma Emblem. Caught Braviary (in PC box1, Normal/Flying). Mandibuzz fainted by mistake (repeat=2 overkill, don't repeat during catch). Noivern evolved from Noibat. Next: Mt Chimney cable car, Jagged Pass, Magma hideout, stop Maxie.
+- [4:59, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:12, 6 badges, LavaridgeTown_PokemonCenter_1F] [5:12, 6 badges, LavaridgeTown_PokemonCenter] Beat Tabitha and Maxie at Magma Hideout (Maxie hideout done, Groudon fled). Swapped Combee for Braviary (Braviary now in team, Combee in PC). Team: Hawlucha 45, Noctowl 45, Pelipper 44, Noivern 43, Corviknight 47, Braviary 40. Next: Captain Stern at Slateport harbor, then Mossdeep.
+- [5:15, 6 badges, LilycoveCity] [takeover, 5:15, 6 badges, LilycoveCity] Took over. Team: Hawlucha 45, Noctowl 45, Pelipper 44, Noivern 43, Corvknight 47, Braviary 40. Next: Surf to Team Aqua cove cave in Lilycove, then sea to Mossdeep.
+- [5:48, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: BRAVIARY:43 NOCTOWL:48 PELIPPER:47 NOIVERN:45 CORVIKNIGHT:50 HAWLUCHA:47. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [5:52, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [5:52, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: BRAVIARY:43 NOCTOWL:50 PELIPPER:47 NOIVERN:46 CORVIKNIGHT:51 HAWLUCHA:48.
+- [5:53, 7 badges, MossdeepCity_Gym] [7 badges, MossdeepCity_Gym] Beat Tate&Liza (Mind Badge, TM45 Calm Mind). Gym trainers: Clifford(Bronzong), Macey(Sigilyph), Nicholas(Slowking, Psychic hits hard), Virgil(Gardevoir), Hannah(Espeon), Tate&Liza (Claydol, Xatu, Grumpig, Gardevoir, Lunatone, Solrock). Psychic-heavy: Fighting/Ghost-ish help. Next: Mt Chimney Skarmory guardian (Falkner's call), then Lilycove Team Aqua cove / Mossdeep Steven.
