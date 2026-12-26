@@ -2,3 +2,6 @@
 - [3:49, 5 badges, Route118] Next step says TEAM AQUA has taken over the WEATHER INSTITUTE on ROUTE 119; not sure where the story goes after Norman and HM03 Surf.
 - [5:24, 6 badges, MtChimney] Next step says Team Magma hides on Jagged Pass below Mt. Chimney, but I walked through Jagged Pass and saw no Magma hideout entrance or Magma grunts; where is the entrance?
 - [5:25, 6 badges, JaggedPass] Team Magma supposedly hides on Jagged Pass below Mt. Chimney, but I swept it and saw no Magma grunts, only trainers already beaten. Where do they appear, and how do I get the sea route to Mossdeep?
+- [6:54, 7 badges, Underwater_SeafloorCavern] After diving to the Seafloor Cavern on Route 128, the submarine says Team Aqua went ashore here, but I can't find Archie or Team Aqua; where do I go next?
+- [7:09, 7 badges, SeafloorCavern_Room5] In Seafloor Cavern (after diving on Route 128), I cannot find where Team Aqua's leader Archie is: the go tool says no walking route to ARCHIE_MARINE_CAVE, and boulders and breakable rocks block the rooms.
+- [7:21, 7 badges, SeafloorCavern_Room6] In Seafloor Cavern (Team Aqua sub, Route 128 dive), the currents maze in Room6/Room7 blocks the way; where do I find Archie / Kyogre route from here?

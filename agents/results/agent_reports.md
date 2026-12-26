@@ -1,4 +1,4 @@
-# Agent reports, Dec 25 23:54
+# Agent reports, Dec 26 00:09
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -7,22 +7,26 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### bug-average-2-all54 (7 badges, playing)
 - **0:30 PetalburgWoods**: Used TM08 (Bug Bite) from the bag on Silcoon: it learned the move, but the TM08 item stayed in the bag (state still lists 'TMs: TM08 Bug Bite'). Possibly the TM is not consumed.
 
-## Issues (1)
+## Issues (2)
 
-### bug-average-0-all54 (6 badges, playing)
+### bug-average-0-all54 (7 badges, playing)
 - **1:38 SlateportCity_OceanicMuseum_2F**: Devon goods: the quest log still said to deliver them to Capt. Stern, and Dock in Stern's Shipyard said Stern had gone off somewhere. Stern was not on Shipyard 1F/2F or in the Oceanic Museum; the Devon Parts went away after beating the Team Aqua grunt in the Museum 2F (it was then 'handed over'), with no clear sign of Stern. A clearer hint where Stern is (or that the parts were delivered) would help.
+
+### bug-average-1-all54 (7 badges, playing)
+- **6:57 SeafloorCavern_Room1**: Wild Volcarona (Lv49, Bug/Fire) in SeafloorCavern_Room1: catch() threw 3 Balls and missed/failed, then Butterfree fainted, and when Beautifly came in with one Aerial Ace the Volcarona fainted before another Ball could be thrown, so it was lost. The catch tool should weaken to a safe HP first, not KO it in one hit.
 
 ## Ideas (0)
 
-## Reviews (20)
+## Reviews (21)
 
-### bug-average-0-all54 (6 badges, playing)
+### bug-average-0-all54 (7 badges, playing)
 - **0:48 RustboroCity_Gym**: Score 4. Fun: the bug-only team is a real puzzle, and watching Wurmple become Cascoon and Dustox, and Metapod become Butterfree, is satisfying; Bugsy's Mud Shot gift felt like a considerate hand-up for a type that is weak to Rock. Dragged: wild grass on Route 104 keeps knocking my lead out in one or two battles, so training means constant trips back to the Rustboro Center. Confusing: the Venipede's Poison moves were nearly useless against Geodude and nothing in the game warned me before the first gym loss, and the Exp Share spreads XP thinly. Team and type: Bug felt viable but tight; Surskit (Water Gun/Mud Shot) and Dustox (Confusion) carried the gym, and I want more Water and Ground options before the next gym.
 - **1:21 DewfordTown_Gym**: Score 3/5. Badge 2 (Brawly) was a close, satisfying fight: he had Scraggy, Machop, Croagunk, Makuhita, and Makuhita's Knock Off plus Dustox's low HP made it a grind of Potions. The Bug type works through Gust and Psybeam but feels thin: Fighting, Dark and Poison foes resist or hit back hard, and Bug moves get few answers. Dewford's gym trainers were quick to clear and the Exp Share keeps the team levelling. Traveling by boat from Route 104 felt smooth; the story beats (Devon goods, May) are fine.
 - **2:10 MauvilleCity_Gym**: Score 4. Fun to build a bug team around Butterfree and Dustox, and the Wattson fight rewarded a turn-by-turn plan. Dragged: Manectric's Thunder Wave and Howl plus Wattson's Super Potions made the fight long, and Electric's 2x on Bug/Water Masquerain (one Shock Wave KO) felt harsh. Confusing: nothing signposts that Ground is the only answer to Electric, and only Masquerain can learn Mud Shot from TM05. Type: bug is solid, but a monotype with no Ground or Rock coverage for Electric gym leaders needs a clearer hint or an extra option.
 - **3:25 LavaridgeTown_Gym_1F**: Score 4/5. Fun: the Maxie fight at Mt. Chimney and the Lavaridge gym's trainers, and seeing Centiskorch, Masquerain and Spidops carry the team. Dragged: the gym's trainers wore a whole party down to 1-4 HP before Flannery, so healing trips were needed mid-gym. Bug-types take 2x from Fire, so Flannery's Torkoal, Numel and Vulpix each KO'd a team member; the Bug type feels very punished on Fire gyms with few neutral answers, and Fire and Ground coverage (Rock Tomb, Water Gun) is the only way through. The team felt strong and rewarding to build, but this stretch needs more Bug-typed answers to Fire before the gym.
 - **3:49 PetalburgCity_WallysHouse**: Petalburg Gym is a multi-floor gym where you must clear five trainers (Parker, Alexia, George, Jody, Berke) before Norman is reachable; the route is clear but the game never tells you this, so it looked blocked. Norman's Normal team is easy for a Bug team, and the team's levels were comfortably high by here. Fun so far, with the pacing a bit slow on the long Route walks.
 - **5:06 FortreeCity_Gym**: 8/10. Fortree's Winona was a real fight: her Flying and Fairy/Flying team punishes bug types, so I lost once and had to rethink the team, and that felt fair. Centiskorch (Fire/Bug) and Butterfree carried well once I had Overheat, Flame Wheel and Air Slash in the team. The Exp Share spread levels nicely, so the back half of the party stayed usable. The bug-only team has a thin spot against Flying and Steel, which makes the Gyms feel like a puzzle, and I liked that. Winona's Brave Bird TM is a good reward.
+- **6:49 MossdeepCity_Gym**: 8/10. The Mossdeep and Fortree stretch felt rewarding for a Bug player: Psychic-type gyms and Winona's flyers were fair fights once the team was levelled, and the Bug team looks distinct. Dragging parts were long walks between Gyms and the Maxie/Aqua side trips. Confusing: the Winona rematch needed the team rebuilt around Flying-resistant moves, and Rock Tomb/Brave Bird coverage was hard to find. The team felt powerful against bosses of level 46-50, with Dustox and Centiskorch carrying the fights.
 
 ### bug-average-1-all54 (7 badges, playing)
 - **0:44 RustboroCity_Gym**: Score 3 of 5. Fun: the Bug line is charming to build (Grubbin's Mud Shot/Mud Slap felt like the right answer to rock, and Exp Share spreads XP nicely). Dragged: Roxanne's gym was a grind for a bug team, since Gust and Harden are nearly useless against rock and Nosepass's Defense wall ate my Confusion and Tackle. Confusing: nothing in the Gym or the town says that Bug is weak to Rock and resisted by Fighting-type alternatives, so I learned the matchup only by losing HP. Team felt: Grubbin carried the early game, Butterfree/Dustox learned random status and psychic moves that were hard to use well; the new-move prompts made me pick a slot blind. Badge reward and the TM06 gift were nice.
@@ -42,12 +46,13 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:23 FortreeCity_Gym**: 6/10 so far. Bug-only team works through the early gyms, and Flannery/Wattson were fine, but Winona's Dodrio/Skarmory/Pelipper team needed a long auto battle (24 turns) since bug moves are weak against flying-types. The story gate (Kecleon blocking Fortree, Devon Scope needed) felt unclear until I got Steven's scope.
 - **6:55 MossdeepCity_Gym**: 8/10. Bug-type run is fun: Masquerain and Beautifly carry the team, and the gyms give a clear sense of progress. The Mossdeep gym is a long gauntlet of psychic trainers with many paired double battles, so it feels long, and the 'no way to them from this spot' messages are confusing when you have to walk back through the gym to reach the leaders. The Pokemon Center healed and saved cleanly.
 
-## Screens and menus (9)
+## Screens and menus (10)
 
-### bug-average-0-all54 (6 badges, playing)
+### bug-average-0-all54 (7 badges, playing)
 - **1:21 DewfordTown_Gym**: Battle move-learn screen: when a Pokémon wants a 5th move, the screen says "Should another move be forgotten" but gives no on-screen list of the four current moves with power/type; I had to press DOWN and A blindly to pick which move to forget. Showing the four moves plus the new one with a cursor and a Yes/No prompt would be clearer.
 - **3:25 LavaridgeTown_Gym_1F**: Start menu: the list is plain and clear, but the entries have no hint of what they hold, and the move-learn prompt is hard to use: the game asks which move to forget, and the only way is to count DOWN presses blind, with no list of the current four moves and their PP shown on that screen. Suggest showing the four current moves with a cursor and a short description of the new move before the choice.
 - **5:06 FortreeCity_Gym**: Pokémon summary screen (START > POKéMON > pick Pokémon > SUMMARY), the pages Profile, Skills and Battle Moves. The Skills page showed a stray line of Japanese katakana text ("ラ87 111 103") where a label should be, which looks garbled. On the Battle Moves page the PP text is cramped ("PP20/20", "PP10/10" with no space), and the Profile page repeats the species name under the nickname ("Dustox /Dustox"). Change: fix the stray text, add a space after PP, and show the species name only once; the rest reads well with the type colours.
+- **6:49 MossdeepCity_Gym**: Start menu (the PAUSE menu with POKEDEX, POKEMON, BAG, POKENAV, Aaa, SAVE, OPTION): the list is plain and readable, but the 'Aaa' entry (the trainer name) is cryptic and the Quests entry only appears as a tiny label at top-left on SELECT. Change: show the trainer name and a quest or next-step line in the start menu card so the player doesn't need to press SELECT to find their goal.
 
 ### bug-average-1-all54 (7 badges, playing)
 - **1:25 DewfordTown_Gym**: PokéNav > HOENN MAP full view: clear and readable, with town names in a box and the zoom/cancel hints at the bottom. One small change: the map does not show your current position clearly, so I had to read the town name at the bottom to know where I was. A small blinking marker on your current town (or the route you're on) would help.
@@ -59,20 +64,26 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:52 MauvilleCity_Gym**: Start menu: the labels are clear, but the cursor-only layout (POKéDEX, POKéMON, BAG, POKéNAV, Aaa, SAVE, OPTION) gives no hint what "Aaa" is (it's the player's name shown as a menu entry, which reads like a placeholder). Change: show the trainer's real name or a clearer label like "TRAINER CARD", and add a short description line under the menu.
 - **3:00 LavaridgeTown_Gym_1F**: Party screen (START > POKéMON): the cards are readable, but fainted Pokémon show "0/93" in the same small grey text as healthy HP, with only a faint red FNT tag, so it is easy to miss who is down. Change: a bold red FAINT label or a full-width HP bar for fainted Pokémon, and a clearer cursor highlight for the Pokémon being moved.
 
-## Lost, and asked for help (9)
+## Lost, and asked for help (15)
 
-### bug-average-0-all54 (6 badges, playing)
+### bug-average-0-all54 (7 badges, playing)
 - **0:49 PetalburgCity_Gym**: How do I reach Dewford Town to challenge Brawly: Mr. Briney's house on Route 104 is empty and no boat is offered yet.
 - **1:35 SlateportCity**: Devon goods must go to Captain Stern, but Dock at Stern's Shipyard says Stern went off somewhere; I searched Shipyard 1F and 2F and Slateport City's people and cannot find Stern.
+- **7:05 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern the way north is blocked by four 'rival brendan' sprites that are really the Submarine Explorer hull; interacting only says it is the stolen submarine. Where is Archie / how do I continue the Team Aqua story here?
 
 ### bug-average-1-all54 (7 badges, playing)
 - **2:11 Route111**: Two Magma grunts block the Route 112 cable car path at (26,30) and won't let me pass to Lavaridge/Flannery; the tool says come back after Team Magma at Meteor Falls. Is there a way to Lavaridge or Flannery without passing them, or what story step unblocks it?
 - **3:49 Route118**: Next step says TEAM AQUA has taken over the WEATHER INSTITUTE on ROUTE 119; not sure where the story goes after Norman and HM03 Surf.
 - **5:24 MtChimney**: Next step says Team Magma hides on Jagged Pass below Mt. Chimney, but I walked through Jagged Pass and saw no Magma hideout entrance or Magma grunts; where is the entrance?
 - **5:25 JaggedPass**: Team Magma supposedly hides on Jagged Pass below Mt. Chimney, but I swept it and saw no Magma grunts, only trainers already beaten. Where do they appear, and how do I get the sea route to Mossdeep?
+- **6:54 Underwater_SeafloorCavern**: After diving to the Seafloor Cavern on Route 128, the submarine says Team Aqua went ashore here, but I can't find Archie or Team Aqua; where do I go next?
+- **7:09 SeafloorCavern_Room5**: In Seafloor Cavern (after diving on Route 128), I cannot find where Team Aqua's leader Archie is: the go tool says no walking route to ARCHIE_MARINE_CAVE, and boulders and breakable rocks block the rooms.
+- **7:21 SeafloorCavern_Room6**: In Seafloor Cavern (Team Aqua sub, Route 128 dive), the currents maze in Room6/Room7 blocks the way; where do I find Archie / Kyogre route from here?
 
 ### bug-average-2-all54 (7 badges, playing)
 - **1:20 SlateportCity_SternsShipyard_2F**: Devon's goods: Captain Stern is not in Stern's Shipyard (only scientists and Dock there). Where is Captain Stern now?
 - **6:00 LavaridgeTown_PokemonCenter_1F**: Next says Team Magma hides on Jagged Pass below Mt Chimney, but Jagged Pass shows no hideout door and the sea to Mossdeep is blocked by Team Aqua's Wailmer at Lilycove. Where is the hideout entrance?
 - **6:10 MtChimney**: Quest log says Team Magma hides on Jagged Pass below Mt Chimney and the sea to Mossdeep is blocked, but I am already inside the Magma Hideout at Mt Chimney area and cannot find the way to the sea; where exactly do I go next?
+- **7:15 Underwater_SeafloorCavern**: Dove into Seafloor Cavern after Steven's house: only a submarine and empty water pool, no Team Aqua to find. Where does the story go next (Archie / Team Aqua)?
+- **8:20 SkyPillar_Top**: On the top of Sky Pillar (SkyPillar_Top) Genesect was visible next to me once, then disappeared when I walked toward it and interact did nothing. How do I get the Genesect battle or event?
 

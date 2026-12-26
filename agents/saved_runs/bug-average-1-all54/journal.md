@@ -50,3 +50,6 @@
 - [6:41, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [6:41, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: BUTTERFREE:51 LEDIAN:49 DUSTOX:50 CHARJABUG:53 BEAUTIFLY:50 ARIADOS:47.
 - [6:42, 7 badges, MossdeepCity_PokemonCenter_1F] [6:42, 7 badges, MossdeepCity_PokemonCenter_1F] Mind Badge won vs Tate&Liza (Claydol, Gardevoir, Grumpig, Solrock, Lunatone). Got TM45 Calm Mind. Healed. Party L49-53: Butterfree 51, Ledian 49, Dustox 50, Charjabug 53, Beautifly 50, Ariados 47. Next: Team Magma raid on Mossdeep Space Center; join Steven vs Maxie there.
+- [6:50, 7 badges, MossdeepCity_StevensHouse] [6:50, 7 badges, MossdeepCity_StevensHouse] Maxie beaten at Space Center with Steven (double, auto). Got HM08 Dive from Steven. Next: Team Aqua under the sea, dive on Route 128 to SEAFLOOR CAVERN. Party L50-54 healed.
+- [7:09, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:25, 7 badges, MossdeepCity_PokemonCenter_1F] [7:30, 7 badges, Route128] Seafloor Cavern: Surf needed in Room7/6 (Surf works via interact on water). Archie beaten at Room9 end (go 17,42). Next: Dive Route 126 -> Sootopolis, Steven, then Wallace at Cave of Origin. Healed in Mossdeep.
