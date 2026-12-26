@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 01:10
+# Agent reports, Dec 26 01:25
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -11,12 +11,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### water-average-1-all54 (8 badges, playing)
 - **11:03 Route120**: After a wild Pokémon faints (Suicune in Cave of Origin, Poochyena on Route 120), the message box says "Do what with this PKMN?" with no menu under it; it looks like a leftover prompt text. Happens after the Exp. Share messages. Play carried on normally after it.
 
-### water-average-2-all54 (8 badges, playing)
+### water-average-2-all54 (8 badges, done)
 - **5:46 FortreeCity_Gym**: Battle against WINONA_1 was reported as "Drew" by the auto battle, yet the game then moved me to the Pokémon Center with money deducted (-¥2816) as after a loss. Either the result text is wrong or the battle outcome was a whiteout; the rematch in the gym then worked normally.
 - **7:52 MossdeepCity**: Sootopolis City Gym door is closed ("The door is closed.") with no sign of why, and the quest log points to Mossdeep's Space Center instead. Walking to JUAN reported "going round in a loop". Nothing on the map says the Gym opens later, so it is unclear what unlocks it.
 - **9:55 Route119_WeatherInstitute_2F**: WeatherScientist on Route119_WeatherInstitute_2F (2F): his dialogue is cut off mid-word ("No hurry: the rain stays un…") and repeats the same truncated line on every talk, so it's unclear when the storm ends or what he means. Nothing else is offered after it.
 
-## Issues (9)
+## Issues (10)
 
 ### water-average-0-all54 (8 badges, playing)
 - **10:49 SootopolisCity_PokemonCenter_1F**: The Team Aqua grunt spot on the way to the Cave of Origin (Route 128 side) had five grunts in a row (Crobat, Tentacruel, Huntail, Walrein, Pelipper, Lv48-49) and my all-Water team (Lv56-62) blacked out in 8 turns after auto-play; water-only teams are weak to Water/Poison/Flying mixes like this, and there was no chance to heal between fights. Blacking out cost ¥7440.
@@ -26,16 +26,17 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:55 Route121**: catch(GASTRODON_WEST) on a wild Gastrodon at 34% HP: the catch stopped when Feraligatr dropped low, then the next Pokémon I sent KO'd the wild one with a normal attack, so the catch was lost. The catch tool does not say which move will bring it low enough to catch. A 'weaken to X%' option, or a message that the target is at risk of fainting, would help.
 - **11:13 SootopolisCity_PokemonCenter_1F**: Lost a fight to a Team Aqua grunt at Marine Cave entrance (Tentacruel L53, Muk, Pelipper, Huntail L54) after entering with most of the team at 0 HP left over from earlier auto-play; the whiteout sent us to Sootopolis. Our fault for not healing, but the game gives no warning about the cave's grunts or a low-HP team.
 
-### water-average-2-all54 (8 badges, playing)
+### water-average-2-all54 (8 badges, done)
 - **3:10 FallarborTown_PokemonCenter_1F**: The Meteor Falls guardian Azumarill (L29, Water/Fairy) is far stronger than its level: one Aqua Tail took about 70 HP off a Marshtomp L31 with 96 max HP, and a Play Rough critical KO'd a full-HP Palpitoad L29 (86 HP) in one hit. Mud Shot does only about 4% per use, so it cannot be worn down with a mid-30s team. The trial reads as a gate, but a player at this level has no realistic way through it; I ran away and healed in Fallarbor.
 - **8:33 MauvilleCity_PokemonCenter_1F**: Wild Octillery (Lv49) fell to a Mud Shot crit at 42% HP after my Greninja was KO'd in the same encounter with no clear message of how; catch(pokemon=OCTILLERY) also said Greninja fainted while still showing 146/146. Also the Azumarill guardian reward: with a full party it silently went to PC, the game should say so clearly.
 - **10:35 Route114**: Terra Cave: after beating Maxie, walking along the bottom row to 17,26 gave only a wild Walking Wake and no Groudon; then leaving the cave by go() printed "The intense sunshine appears to have subsided" and the quest count jumped to Legends 3 of 3 ("That is enough") without a Groudon battle or catch. The legend step seems to be skipped or unclear; a player would not know whether Groudon was faced.
 - **11:03 MauvilleCity_PokemonCenter_1F**: After beating Wattson's rematch the leader says the LEAGUE needs four Gym Leaders' vouches, to take the item to a mentor at the TOTEM DEN and come back tomorrow. Nothing on the map or in the quest log says where the Totem Den is, so the road to Victory Road is unclear.
 - **11:22 Route124**: A wild Jellicent (Destiny Bond) took my Seismitoad down with it when I knocked it out on Route 124. Nothing warned me, and it's a 'wild' Pokémon, so no real choice. Not a bug, but a surprise worth knowing about.
+- **12:41 EverGrandeCity_HallOfFame**: Calling heal() inside the Champion's room (Ever Grande League, with Wallace next) did not heal or give a choice: it talked to WALLACE, then the game went on to the Hall of Fame with no battle report, so I could not see whether Wallace was beaten by me. The League doors lock until the fight is over, so a heal call there should say that clearly, or the fight should be shown.
 
 ## Ideas (0)
 
-## Reviews (21)
+## Reviews (22)
 
 ### water-average-0-all54 (8 badges, playing)
 - **0:52 RustboroCity_Gym**: Badge 1 (Stone). Water team is fun: Water-only catches like Wingull and Marill are easy to find on Route 104 and the wild levels climb fast. Early gym feels fair but the first run lost to Roxanne with a 3-Pokémon team at L12-14, so you need a few more catches before the gym. Wild Pokémon on Route 104 hit hard (Squirtle dropped to 2/40 HP in a few fights), so healing trips are frequent. The Pokémon Center heal-and-return loop is smooth.
@@ -55,7 +56,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:27 FortreeCity_Gym**: 8/10. The Fortree gym fight was the highlight: Winona's all-Flying team (Dodrio, Skarmory, Tropius, Swellow) was a real puzzle for a water-only team, and needing Rock Tomb from TM06 and a rethink made it feel earned. It dragged a bit with two losses and repeated gym retries that each re-ran the walk and heal. Supersonic confusion chained into self-hits that cost me Golduck, which felt more random than strategic. The team felt powerful enough, but water-only limits answers to Flying and Fairy types, so TMs like Rock Tomb, Brave Bird and Volt Switch matter a lot.
 - **10:51 SootopolisCity_Gym_1F**: 8/10 for the run so far, with the caveat that I took it over mid-game. The water-only monotype is a fun constraint, and the Sky Pillar trials, Meteor Falls and Seafloor Cavern gave the run a real sense of place. Juan's gym was a clean win once the team was levelled, with his Water roster fully resisted by a team this deep. Badge-to-badge pacing felt fine, though the Pokémon Center and PC shuffling for the party of six was a bit fiddly.
 
-### water-average-2-all54 (8 badges, playing)
+### water-average-2-all54 (8 badges, done)
 - **0:51 RustboroCity_Gym**: Stone Badge: the first Gym was a fair fight once I had four water types around L14-19; a lone Mudkip at L15 lost, so a monotype run needs a team. Roxanne's line about the matchup was a nice touch. Catching Poliwag, Psyduck and Wingull on Route 104 went smoothly. Wild Route 104 levels drop off fast once you're near L17+, so training needs later routes.
 - **1:21 DewfordTown_Gym**: Score 4 of 5. Fun: the Devon Parts chase in Rusturf Tunnel and the Mr. Briney boat ride to Dewford felt like a story moving. Dragged: Brawly's gym was a long fight for a monotype water team, with the whole party going to 0 HP, and May's rematch on Devon's floor came out of nowhere and cost a loss at L20 that the trainer-side levels did not explain. Confusing: the quest line said 'chase east along Route 116' while the Verdanturf road was closed and the thief was actually in the tunnel to the north. Team: water types feel right; Psyduck (Zen Headbutt) and Poliwag (Bubble Beam) are the stars, Marshtomp carries the team but is slow to heal.
 - **2:03 MauvilleCity_Gym**: Third badge (Wattson) went smoothly with a water team; the gym's rigged-door puzzles and the double-battle trainers were fun and the tool-driven auto battles stayed quick. The Route 110 rival and the Wally challenge read well, and the Wally scene with his uncle was a nice touch. Using Surskit as a BUG/WATER Masquerain that then learns Air Cutter (FLYING) felt fine. Nothing felt unfair yet, though the Pokémon Centre heal before every gym is a lot of walking.
@@ -63,6 +64,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:46 FortreeCity_Gym**: 8/10 for the Fortree/Winona fight: a fair, flying-themed gym where Dodrio, Skarmory and Swellow gave a real challenge to a team around level 41-45. The first auto attempt reported "Drew" and then dropped me at the Pokémon Center with money lost, which read like a blackout rather than a draw. The second try won in 26 turns. Five badges' worth of route, Team Aqua, and the Petalburg Gym with Norman made the middle game feel long but rewarding; the Surf/Fly gating and the Devon Scope/Kecleon blocker were good moments.
 - **7:40 MossdeepCity_Gym**: 8/10 so far. The monotype water rule makes the Gyms feel like a fair puzzle, and Tate and Liza's double battle was a fun change of pace. Seven badges in, the team is well levelled and the Pokémon Center is never far. The Trick House statues in Mossdeep's Gym approach are a bit confusing to walk through. The long walk back and forth between Route 118 and Mossdeep felt slow. Overall the pacing has been good.
 - **9:40 SootopolisCity_Gym_1F**: 6/10 for this stretch. The Sky Pillar guardian trials and the Hoenn walk were the best part: each guardian felt like a real event and the Monotype team got stronger visibly. Juan's gym was a grind because he heals his Pokémon with Hyper Potions between turns, so a fight becomes a stall, and his Walrein and Kingdra hit hard in the 55-58 range. Our team felt powerful but the type chart gave us few clean hits on his Water/Dragon and Ice/Water team, so we had to rotate a lot. Finding out at the Gym that the League needs three legendaries first was a surprise. Winning the Rain Badge with Masquerain, which resists Ice and Water, felt satisfying.
+- **12:42 LittlerootTown_BrendansHouse_2F**: 8/10. The Hall of Fame is reached with an all-Water monotype team (Masquerain, Pelipper, Swampert, Poliwhirl, Seismitoad, Greninja), and the post-game and Champion ending work. Best: a satisfying climb through the Elite Four with a team that is clearly built for it. Worst: Drake was a real wall (Earthquake is useless against the Flying and Levitate dragons, Mega Salamence hits very hard), and the heal call in the Champion's room walked into Wallace with no battle shown. The team felt strong against the Elite Four and Sidney/Phoebe/Glacia, but Drake and Wallace (all Water-types, where Water moves are resisted) needed careful turn-by-turn play.
 
 ## Screens and menus (7)
 
@@ -75,11 +77,11 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:34 LavaridgeTown_Gym_1F**: Pokémon summary screens (Info, Skills). On the Info page the nickname line reads "Poliwhirl /Poliwhirl" with the species repeated and a stray space, which looks like a cramped name box. The Skills page has the stats crammed: SP.ATK's down-arrow for nature sits on the edge of its cell, and the top-right of the screen shows a stray string "ラ39 ラ39 ラ68" that is unreadable. The change I'd want: show the nickname once with the species below it in smaller text, and label nature arrows clearly (e.g. a "-" or colour) so the stat cells read at a glance.
 - **6:27 FortreeCity_Gym**: Battle screen with FIGHT open: I did not capture it with keys this time since the battle had ended before I could open it. From the battle text, the move list shows PP and type only in small text, with no effectiveness hint, so a player cannot see a move is super effective or immune before choosing. Suggested change: show the type effectiveness (e.g. 'Super effective' / 'No effect') next to each move name, or colour the move by its type.
 
-### water-average-2-all54 (8 badges, playing)
+### water-average-2-all54 (8 badges, done)
 - **1:24 GraniteCave_1F**: Pokédex INFO page (Surskit): it reads clearly, but the 'Weak to' row is tiny and crammed at the bottom edge beside the text box, and the type badges and weakness icons use different styles. Change: give 'Weak to' its own labelled row with the type badges at the same size as the BUG/WATER badges.
 - **9:40 SootopolisCity_Gym_1F**: Start menu: the cursor remembers its place and OPTION sits right under SAVE, so a player who presses DOWN or A too often drops straight into the Options screen (text speed, sound, battle style) and has to back out with B. The trainer card is reached through the player's name 'Aaa', which is not clear as a menu label. Change: label it 'TRAINER' or 'CARD' and put OPTION at the bottom with a gap above it. The trainer card itself is clear and easy to read.
 
-## Lost, and asked for help (27)
+## Lost, and asked for help (31)
 
 ### water-average-0-all54 (8 badges, playing)
 - **2:36 FallarborTown_PokemonCenter_1F**: Two Team Magma grunts at Route 112 (26,30) by the cable car block the road to Lavaridge and say 'until they come back, we're not to let anyone pass', and the game says to come back after Team Magma at Meteor Falls. Which story step lets us pass, and where is Meteor Falls from here?
@@ -91,6 +93,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **11:21 MeteorFalls_1F_2R**: Weather Institute scientist says a drought on Route 114 means a legendary is near; a cave mouth near Route 114 (Meteor Falls?) but I can't find the legendary Pokemon inside Meteor Falls yet. Where is it?
 - **11:54 Route114**: Weather scientist says a drought on Route 114 means a cave mouth nearby (Groudon?); I can't find the cave mouth on Route 114 or a path to the northwest.
 - **12:10 MossdeepCity_Mart**: Where is the third legendary Pokémon (of the 3 needed for Victory Road), after Suicune and Walking Wake at Terra Cave? The quest log says legends faced 2 of 3.
+- **14:16 VictoryRoad_1F**: Victory Road B1F: the only way to the Pokemon League seems blocked by a breakable rock (needs Rock Smash) behind a Strength boulder; where is the route north?
 
 ### water-average-1-all54 (8 badges, playing)
 - **0:44 Route104_MrBrineysHouse**: Next says Brawly's gym is in Dewford Town, but the road there is blocked by water (needs Surf, badge 5), and Mr. Briney's boat is not at his house on Route 104. How do I get to Dewford from Rustboro after the Stone Badge?
@@ -101,8 +104,11 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:06 SeafloorCavern_Room1**: Sky Pillar third trial: the state says the Greninja guardian is waiting in SeafloorCavern_Entrance, but no Greninja is visible there or on the nearby routes, and the wild Golisopod in the cave is not a guardian.
 - **10:31 SootopolisCity**: In Sootopolis the Gym door is blocked by Archie and Maxie standing by the Kyogre/Groudon story; the quest log still says climb Sky Pillar to its top though we reached SkyPillar_Top. What triggers the next step: Rayquaza event on Sky Pillar top, or Cave of Origin?
 - **10:52 SootopolisCity_PokemonCenter_1F**: Victory Road opens only after facing 3 legendary Pokémon and beating 4 gym leaders again; where are the 3 legendaries (Legends faced 0 of 3) and which gym leaders count for the 4 rematches?
+- **11:32 Underwater_MarineCave**: Weather Scientist said to surf to Route 105 and dive at the dark water to find the sea legendary; I dived into Underwater Route 105 and reached a small pool behind a door (Underwater_MarineCave) but nothing happens. What triggers the legend?
+- **11:59 MauvilleCity_PokemonCenter_1F**: Where is the next legendary Pokémon (the Marine Cave / Kyogre, after Suicune in Cave of Origin)? I dove to the Marine Cave's underwater pocket at (9,8) but nothing appeared, and the Weather Scientist says rain is over Route 105.
+- **12:22 Route118**: The Weather Institute scientist says a drought is recorded on Route 118 and to go near Route 118 and look for a cave mouth, but the dialogue cuts off at 'the drought stays until you…' and no cave mouth is visible on Route 118 itself; where is the Groudon cave entrance and what triggers it?
 
-### water-average-2-all54 (8 badges, playing)
+### water-average-2-all54 (8 badges, done)
 - **1:35 SlateportCity**: Captain Stern is not in Stern's Shipyard in Slateport (Dock says he went off somewhere). Where is Capt. Stern to deliver the Devon Goods?
 - **1:37 SlateportCity_OceanicMuseum_2F**: I beat the Team Aqua grunt on Oceanic Museum 2F and the Museum 1F, but Capt. Stern is not visible anywhere in the museum or Stern's Shipyard. Where exactly is Capt. Stern?
 - **2:59 FallarborTown_PokemonCenter_1F**: Quest log says TEAM MAGMA was seen on the roads north of Mauville City, but I'm at Fallarbor Town with 3 badges. Where should I go next: Route 112/Mt. Chimney, or Norman's gym in Petalburg?

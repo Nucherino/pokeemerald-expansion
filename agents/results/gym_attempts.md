@@ -24,6 +24,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | PHOEBE | 1 | 1 | 2.0 | 5.0 | 0.0 |
 | GLACIA | 1 | 1 | 2.0 | 4.0 | 0.0 |
 | DRAKE | 1 | 0 | 2.0 | 4.0 | 0.0 |
+| WALLACE | 1 | 1 | 1.0 | 7.0 | 0.0 |
 
 ## water-average-0-all54
 
@@ -201,3 +202,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **DRAKE, try 2: won** (+4 above; before: 0 wild, 0 trainers, 3 min)
   - MASQUERAIN:75 PELIPPER:73 SWAMPERT:75 POLIWHIRL:71 SEISMITOAD:73 GRENINJA:72
   - against SHELGON:66 ALTARIA:66 FLYGON:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71
+- **WALLACE, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - MASQUERAIN:75 PELIPPER:73 SWAMPERT:76 POLIWHIRL:72 SEISMITOAD:73 GRENINJA:72
+  - against WAILORD:63 TENTACRUEL:63 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69

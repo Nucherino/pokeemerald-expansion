@@ -100,3 +100,19 @@
 - [12:32, 8 badges, MauvilleCity_PokemonCenter_1F] 12:30 Legend 3 of 3 done: Kyogre caught with Master Ball (MarineCave_End, storm legend). Also caught Dracovish (PC box1). Balls: Ultra x4, Master x1. Next: 4 gym leader rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan) then Victory Road. Kyogre fights: Ice Beam hurts; Kyogre heals (Aqua ring/veil of water) so catch fast.
 - [12:33, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: BARBARACLE:61 GOLDUCK:64 PELIPPER:63 BLASTOISE:65 POLIWHIRL:61 AZUMARILL:69. Theirs: GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
 - [12:36, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [12:39, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: PELIPPER:63 GOLDUCK:65 BARBARACLE:61 BLASTOISE:65 POLIWHIRL:61 AZUMARILL:69. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [12:42, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [12:43, 8 badges, LavaridgeTown_Gym_1F] [Lavaridge] Beat FLANNERY rematch (auto, 12 turns). Leaders again: 2 of 4 done (Wattson, Flannery). Next: Roxanne, Brawly, Norman, Winona, Tate&Liza, Juan.
+- [12:45, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: POLIWHIRL:62 GOLDUCK:66 BARBARACLE:62 BLASTOISE:65 PELIPPER:63 AZUMARILL:70. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [12:49, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [12:57, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: PELIPPER:64 GOLDUCK:66 BARBARACLE:62 BLASTOISE:66 POLIWHIRL:62 AZUMARILL:71. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [12:59, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [12:59, 8 badges, DewfordTown_Gym] [Dewford 12:59] Leader rematches done: Wattson, Flannery, Roxanne, Brawly (4). Next says VICTORY ROAD open -> go Ever Grande City, stock Revives at League hall. Heal before walking in.
+- [13:13, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to WALLY_VR_1: CLOYSTER:57 WUGTRIO:57 SWANNA:57 DONDOZO:57 LANTURN:57 POLIWRATH:59. Party: AZUMARILL:72 GOLDUCK:67 BARBARACLE:63 BLASTOISE:67 POLIWHIRL:64 PELIPPER:65.
+- [13:16, 8 badges, EverGrandeCity_PokemonCenter_1F] [EverGrandeCity 13:15] LOST to WALLY_VR_1 at Victory Road entrance (all-water team: Cloyster, Wugtrio, Swanna, Dondozo, Lanturn, Poliwrath L57-59). Taught Ice Beam (Blastoise, Golduck, Azumarill) and Earthquake (Poliwhirl, Barbaracle). Retry Wally by hand (battle action, not auto). Keep Ice Beam/Earthquake/Stone Edge in play.
+- [13:22, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [13:40, 8 badges, EverGrandeCity_PokemonCenter_1F] [13:40, 8 badges, EverGrandeCity_PokemonCenter_1F] Beat KATELYNN, Quincy is flavor only. Wild Vaporeon Lv61 on VR_1F fainted to my Zen Headbutt before the ball (my mistake: weaken less). Healed. Next: WALLY_VR_2 then League.
+- [13:41, 8 badges, VictoryRoad_B1F] (auto) Caught: QUAGSIRE:61. Party: PELIPPER:67 GOLDUCK:70 BARBARACLE:65 BLASTOISE:69 POLIWHIRL:66 AZUMARILL:75.
+- [13:48, 8 badges, VictoryRoad_B2F] (auto) Caught: CLAWITZER:61. Party: PELIPPER:68 GOLDUCK:70 BARBARACLE:65 BLASTOISE:70 POLIWHIRL:67 AZUMARILL:76.
+- [13:52, 8 badges, VictoryRoad_B2F] (auto) Caught: SEAKING:61. Party: AZUMARILL:76 GOLDUCK:71 BARBARACLE:65 BLASTOISE:70 POLIWHIRL:67 PELIPPER:68.
+- [13:55, 8 badges, VictoryRoad_1F] (auto) Caught: INTELEON:61. Party: POLIWHIRL:67 GOLDUCK:71 BARBARACLE:66 BLASTOISE:70 AZUMARILL:76 PELIPPER:69.
