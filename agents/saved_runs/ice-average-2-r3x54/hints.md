@@ -1,2 +1,3 @@
 - [5:47, 6 badges, MtChimney] Where is the Magma Hideout entrance after the cable car: Jagged Pass shows no door to it, and Maxie is not reachable by foot from there.
 - [7:21, 7 badges, Underwater_SeafloorCavern] Seafloor Cavern underwater room at Route 128 has only a submarine hull and water; where is the way into the Team Aqua hideout / Seafloor Cavern proper?
+- [8:56, 8 badges, Route105] Where is the entrance to the Island Cave on Route 105 (Regice)? go says no way on foot or by Surf, and Route 105 shows no cave door.

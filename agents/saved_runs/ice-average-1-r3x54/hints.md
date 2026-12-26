@@ -1,2 +1,5 @@
 - [0:53, 1 badges, RustboroCity_PokemonCenter_1F] Monotype ICE run: my only Ice/Ground Swinub lost to May's Pawniard (Steel, Metal Claw). Where can I catch Ice-type Pokémon early in this hack (Snorunt, Spheal, Snover, Swinub, etc.) before Dewford?
 - [6:24, 5 badges, DewfordTown_PokemonCenter_1F] Fortree Gym is blocked by something unseen; Next says Steven on Route 120 can help. Where exactly is Steven and what does he give?
+- [9:25, 7 badges, Underwater_Route126] After Groudon/Kyogre weather, where is the Cave of Origin / Wallace reached: the state says dive on Route 126 into Sootopolis, but the Sootopolis underwater area has no visible way to the cave.
+- [9:58, 7 badges, Underwater_Route126] After Sootopolis is in danger (Kyogre/Groudon weather), where do I find Wallace at the Cave of Origin? The route to Cave of Origin is not on the map from Sootopolis.
+- [10:26, 7 badges, SkyPillar_Top] At the Sky Pillar top (SkyPillar_Top) after Wallace says Kyurem is farther up; I can't find the next event or the way further up after the Sky Pillar climb.

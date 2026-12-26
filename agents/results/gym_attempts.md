@@ -14,7 +14,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 2 | 2.0 | 1.7 | 33.7 |
 | WINONA | 3 | 3 | 1.0 | -2.3 | 5.0 |
 | TATE_AND_LIZA | 3 | 2 | 1.3 | -0.7 | 6.7 |
-| JUAN | 1 | 1 | 1.0 | 2.0 | 5.0 |
+| JUAN | 3 | 3 | 1.0 | 1.0 | 11.0 |
+| BRAWLY rematch | 1 | 1 | 1.0 | 7.0 | 13.0 |
 
 ## ice-average-0-r3x54
 
@@ -54,6 +55,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-2 above; before: 2 wild, 34 trainers, 74 min)
   - FROSMOTH:48 ABOMASNOW:45 CRYOGONAL:45 GLACEON:46 BEARTIC:48 GLALIE:49
   - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **JUAN, try 1: won** (+0 above; before: 11 wild, 36 trainers, 84 min)
+  - BEARTIC:56 ABOMASNOW:50 CRYOGONAL:51 GLALIE:54 FROSMOTH:55 GLACEON:52
+  - against LANTURN:53 MANTINE:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
 
 ## ice-average-1-r3x54
 
@@ -84,6 +88,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-1 above; before: 6 wild, 32 trainers, 88 min)
   - PILOSWINE:49 BEARTIC:50 CRABOMINABLE:46 ABOMASNOW:45 BEARTIC:48 CRYOGONAL:46
   - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **JUAN, try 1: won** (+1 above; before: 17 wild, 56 trainers, 111 min)
+  - BEARTIC:55 BEARTIC:57 CRABOMINABLE:53 ABOMASNOW:52 CRYOGONAL:53 PILOSWINE:57
+  - against LANTURN:53 MANTINE:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
 
 ## ice-average-2-r3x54
 
@@ -126,3 +133,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+2 above; before: 5 wild, 31 trainers, 69 min)
   - MR_RIME:51 ABOMASNOW:52 GLACEON:53 CRABOMINABLE:53 WALREIN:58 BEARTIC:57
   - against LANTURN:53 MANTINE:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **BRAWLY rematch, try 1: won** (+7 above; before: 13 wild, 20 trainers, 78 min)
+  - BEARTIC:65 ABOMASNOW:58 GLACEON:60 MR_RIME:55 WALREIN:63 CRABOMINABLE:60
+  - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
