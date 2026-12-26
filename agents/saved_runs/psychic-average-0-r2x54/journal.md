@@ -52,3 +52,10 @@
 - [4:09, 5 badges, Route119] (auto) Caught: JYNX:34. Party: GRUMPIG:40 ALAKAZAM:37 HYPNO:36 GOTHORITA:36 HYPNO:35 MEDITITE:34.
 - [4:47, 5 badges, Route119] (auto) Caught: PONYTA_GALAR:34. Party: GRUMPIG:42 ALAKAZAM:38 HYPNO:37 GOTHORITA:37 HYPNO:35 MEDITITE:34.
 - [5:09, 5 badges, Route119_WeatherInstitute_2F] [Mauville] Beat Shelly at Route119 Weather Institute 2F (won). Got Castform (not our type, not used). Wattson gave Basement Key: next task NEW MAUVILLE generator (reach via Surf from Route 110). Team healed at Mauville PC before. Psychic team L36-43 works vs Shelly.
+- [5:19, 5 badges, MauvilleCity_PokemonCenter_1F] [5:20, 5 badges, Mauville PC] Healed. Rabsca (wild, BUG/PSY) fainted, not caught. Next per state: Fortree gym blocked, Steven on Route 120 can help. Heading there.
+- [5:36, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: HYPNO:39 ALAKAZAM:41 HYPNO:40 GOTHORITA:39 GRUMPIG:45 MEDITITE:36. Theirs: JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:39, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:39, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: HYPNO:39 ALAKAZAM:43 HYPNO:41 GOTHORITA:40 GRUMPIG:45 MEDICHAM:37.
+- [5:40, 6 badges, FortreeCity_Gym] [5:40, 6 badges, Fortree] Beat Winona (Feather Badge), got TM92 Brave Bird. Meditite evolved into Medicham. Devon Scope from Steven (Route 120 invisible Kecleon). Team: Hypno x2, Alakazam, Grumpig, Gothorita, Medicham. Weak spot: Dark/Ghost/Bug types (Shelly's team, Noctowl). Next: Victory Road / Mossdeep area.
+- [6:05, 6 badges, Route122] (auto) Caught: VELUZA:42. Party: HYPNO:43 ALAKAZAM:45 GOTHITELLE:42 MEDICHAM:40 GRUMPIG:47 HYPNO:42.
+- [6:19, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

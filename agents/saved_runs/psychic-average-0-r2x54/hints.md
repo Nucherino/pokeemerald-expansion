@@ -1,0 +1,1 @@
+- [6:14, 6 badges, AquaHideout_1F] Team Aqua grunts in Lilycove Aqua Hideout block the way and say the boss is gone; Wailmer blocks the sea to Mossdeep. What is the next story step after Mt. Pyre summit?
