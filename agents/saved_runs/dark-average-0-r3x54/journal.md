@@ -1,0 +1,19 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DARK, starter HOUNDOUR:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_ProfessorBirchsLab] Started run as DARK type: starter Houndour (DARK/FIRE, L5). Beat rival MAY on Route 103 (she has Riolu). Got Pokedex, Exp Share, 5 Poke Balls at Birch's lab. Heading to Petalburg Gym (Norman).
+- [0:07, 0 badges, Route101] (auto) Caught: PURRLOIN:3. Party: HOUNDOUR:6 PURRLOIN:3.
+- [0:19, 0 badges, RustboroCity_PokemonCenter_1F] Team: Houndour L11 (DARK/FIRE), Purrloin L10 (DARK), Exp Share. Wally caught a Purrloin in Petalburg (story). Got Great Ball. Healed in Rustboro. Next: Roxanne (Rock) at Rustboro Gym.
+- [0:20, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOSH: GEODUDE:11. Party: HOUNDOUR:11 PURRLOIN:10.
+- [0:21, 0 badges, RustboroCity_PokemonCenter_1F] Party is only 2 (Houndour L11, Purrloin L10). Lost to Josh's Geodude on Rustboro route. Plan: heal, catch dark-type/any allowed Pokemon to reach 6, train a bit, then Roxanne (Rock) with Ember.
+- [0:24, 0 badges, Route104] (auto) Caught: NICKIT:8. Party: HOUNDOUR:12 PURRLOIN:11 NICKIT:8.
+- [0:48, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HOUNDOUR:14 NICKIT:15 PURRLOIN:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:48, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:48, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HOUNDOUR:15 NICKIT:15 PURRLOIN:14.
+- [0:49, 1 badges, RustboroCity_Gym] Badge 1 (Stone) won vs Roxanne with Houndour Mud Shot (TM05 from Karen). Team: Houndour L15, Nickit L15, Purrloin L14. Next: Dorm/Route 104 catches, then Devon/Wattson etc. Route 104 wild battles drain HP fast; heal often.
+- [1:03, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: MAKUHITA:15 RIOLU:17. Party: HOUNDOUR:17 NICKIT:17 PURRLOIN:16.
+- [1:04, 1 badges, RustboroCity_PokemonCenter_1F] Lost to rival MAY at Rustboro (Makuhita L15 Force Palm/Arm Thrust 2x on Dark types; team was 3 Pokemon L16-17). Got Devon Parts and POKENAV, Devon letter delivered. Next: Mr Briney sails to Dewford (Brawly, Fighting gym - bad matchup for DARK). Need 6 Dark Pokemon and levels before Dewford; catching on Route 104.
+- [1:22, 1 badges, Route104] (auto) Caught: POOCHYENA:16. Party: HOUNDOUR:19 THIEVUL:20 PURRLOIN:19 POOCHYENA:16.
+- [1:30, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: PURRLOIN:19 THIEVUL:21 POOCHYENA:17 HOUNDOUR:19. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:33, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: PURRLOIN:19 THIEVUL:21 POOCHYENA:17 HOUNDOUR:19.
+- [1:34, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: THIEVUL:21 PURRLOIN:19 POOCHYENA:17 HOUNDOUR:19. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:37, 1 badges, DewfordTown_PokemonCenter_1F] [1:37, 1 badge, Dewford] Lost to BRAWLY (Meditite14/Mienfoo14/Machop14/Makuhita17). Fighting moves hit Dark 2x and Dark hits Fighting 0.5x: very hard. Team now Thievul21, Purrloin19, Mightyena18 (ex-Poochyena, Snarl), Houndour19. Need levels ~23 before retry. Lead with Thievul; paralysis from Force Palm/Fake Out hurts.
+- [1:37, 1 badges, Route106] (auto) Won against BRAWLY_1.

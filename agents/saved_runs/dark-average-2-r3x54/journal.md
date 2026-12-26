@@ -1,0 +1,21 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DARK, starter SCRAGGY:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_ProfessorBirchsLab] Run dark-average-2-r3x54, DARK monotype. Starter Scraggy (Dark/Fighting). Got Pokedex, DexNav, Exp Share, 5 Poke Balls from Birch/May. Beat May on Route 103. Next: Petalburg Gym (Norman), then Route 104. Catch Dark-type Pokemon only (Poochyena, Murkrow, Sneasel, Sableye, etc.).
+- [0:13, 0 badges, Route104] (auto) Caught: POOCHYENA:5. Party: SCRAGGY:10 POOCHYENA:5.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SCRAGGY:13 POOCHYENA:11. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SCRAGGY:14 POOCHYENA:12.
+- [0:26, 1 badges, RustboroCity_Gym] Badge 1 (Stone) from Roxanne, with Scraggy alone via Low Kick (Scraggy now Lv14). Team: Scraggy Lv14, Poochyena Lv11. Only Poke Balls x4 + Great Ball. Next: Petalburg Gym (Norman), catch Dark types along the way (Route 104/116/Petalburg Woods have Dark like Poochyena, Sableye, Murkrow, Zigzagoon is Normal so no).
+- [0:42, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_MUDKIP: MAKUHITA:15 RIOLU:17. Party: SCRAGGY:17 POOCHYENA:14.
+- [0:42, 1 badges, RustboroCity_PokemonCenter_1F] Lost to rival MAY at Rustboro Mart/Route 104 area? (MAY_RUSTBORO_MUDKIP, Makuhita+Riolu Lv15/17). Cause: team only 2 Pokemon (Scraggy L17, Poochyena L14) - Riolu Fighting hits Dark hard. Need more Dark catches and levels. Badge 1 (Stone). Quest now: Mr Briney to Dewford (Brawly). Plan: catch Dark types (Poochyena/Mightyena, Sableye, Murkrow) on Route 104/Petalburg Woods; keep Scraggy's Facade/Low Kick.
+- [0:43, 1 badges, Route102] Resumed at Route 102 (6,6), badge 1. Party: Scraggy L17, Poochyena L14 only. Plan: catch more Dark types (Murkrow, Sneasel, Sableye, Poochyena) on Routes 102/104, then Petalburg Gym (Norman) via Route 104 before Dewford.
+- [0:44, 1 badges, Route104] (auto) Caught: NICKIT:13. Party: SCRAGGY:17 POOCHYENA:15 NICKIT:13.
+- [0:45, 1 badges, Route104] (auto) Caught: PURRLOIN:13. Party: SCRAGGY:17 POOCHYENA:15 NICKIT:13 PURRLOIN:13.
+- [0:52, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SCRAGGY:18 POOCHYENA:16 NICKIT:15 PURRLOIN:14. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [0:54, 1 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: SCRAGGY:18 POOCHYENA:16 NICKIT:15 PURRLOIN:14.
+- [0:55, 1 badges, PetalburgCity_PokemonCenter_1F] LOSS to BRAWLY (Dewford, 1st try): Meditite L14, Mienfoo L14 (Force Palm 2x kills us), Machop L14, Makuhita L17. All Brawly's Fighting moves are 2x on pure Dark types, Dark attacks neutral vs Fighting. Plan: level team to ~Lv20, Poochyena->Mightyena at 18, catch Sableye (Fighting-immune) / Murkrow (Flying resists Fighting) / Sneasel. Retry Brawly after.
+- [1:01, 1 badges, Route104] (auto) Caught: POOCHYENA:14. Party: MIGHTYENA:18 SCRAGGY:18 NICKIT:16 PURRLOIN:15 POOCHYENA:14.
+- [1:19, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: MIGHTYENA:20 SCRAGGY:20 THIEVUL:19 PURRLOIN:18 MIGHTYENA:18. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MIGHTYENA:21 SCRAGGY:20 THIEVUL:19 PURRLOIN:18 MIGHTYENA:18.
+- [1:22, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 (Knuckle) won from Brawly with Scraggy (Facade, normal-type). Dark moves are NOT very effective vs Fighting (0.5x) - Brawly's team is hard for pure Dark. Team: Mightyena L20, Scraggy L20, Thievul L19 (fainted vs Machop, healed), Purrloin L18, Mightyena L18. Next: Route 104/111 to Mauville / Lavaridge (Wattson) or Petalburg Gym? Check state Next.
+- [1:25, 2 badges, GraniteCave_B1F] (auto) Caught: MORPEKO_FULL_BELLY:17. Party: MIGHTYENA:22 SCRAGGY:21 THIEVUL:20 PURRLOIN:19 MIGHTYENA:19 MORPEKO_FULL_BELLY:17.

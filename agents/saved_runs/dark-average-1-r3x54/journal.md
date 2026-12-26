@@ -1,0 +1,4 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DARK, starter ZORUA:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, Route103] (auto) Caught: NICKIT:3. Party: ZORUA:7 NICKIT:3.
+- [1:09, 0 badges, PetalburgCity_Gym] Wally catch tutorial done on Route 102 (automatic, the Yes/No watch then bag Use advances). Norman spoke: head to Rustboro for Roxanne. Party Zorua L9, Nickit L6 (both DARK). Plan: catch more Dark types (Poochyena, Murkrow, Sneasel, Sableye) on the way.
+- [1:29, 0 badges, PetalburgWoods] (auto) Caught: PURRLOIN:10. Party: NICKIT:12 ZORUA:14 PURRLOIN:10.
