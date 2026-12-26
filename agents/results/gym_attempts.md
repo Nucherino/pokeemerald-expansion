@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 3 | 1.0 | -0.7 | 5.0 |
 | NORMAN | 3 | 2 | 1.3 | 2.7 | 0.0 |
 | WINONA | 3 | 3 | 1.0 | -0.7 | 11.0 |
-| TATE_AND_LIZA | 1 | 0 | - | - | - |
+| TATE_AND_LIZA | 3 | 0 | 2.7 | 5.0 | 5.3 |
 
 ## psychic-average-0-r2x54
 
@@ -38,6 +38,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+0 above; before: 23 wild, 26 trainers, 132 min)
   - HYPNO:39 ALAKAZAM:41 HYPNO:40 GOTHORITA:39 GRUMPIG:45 MEDITITE:36
   - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: lost** (+4 above; before: 5 wild, 45 trainers, 126 min)
+  - GRUMPIG:53 ALAKAZAM:49 HYPNO:48 MEDICHAM:45 GOTHITELLE:47 HYPNO:46
+  - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **TATE_AND_LIZA, try 2: won** (+5 above; before: 0 wild, 0 trainers, 9 min)
+  - GRUMPIG:54 ALAKAZAM:50 HYPNO:48 MEDICHAM:46 GOTHITELLE:49 HYPNO:48
+  - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 
 ## psychic-average-1-r2x54
 
@@ -71,6 +77,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 3: lost** (+5 above; before: 0 wild, 0 trainers, 2 min)
   - MEOWSTIC_M:46 HATTERENE:44 SLOWPOKE_GALAR:45 HYPNO:48 LUNATONE:49 GRUMPIG:54
   - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **TATE_AND_LIZA, try 4: won** (+6 above; before: 0 wild, 0 trainers, 9 min)
+  - MEOWSTIC_M:48 HATTERENE:45 SLOWPOKE_GALAR:47 HYPNO:49 LUNATONE:50 GRUMPIG:55
+  - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 
 ## psychic-average-2-r2x54
 
@@ -95,3 +104,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-2 above; before: 6 wild, 34 trainers, 93 min)
   - GRUMPIG:43 GRUMPIG:40 GARDEVOIR:35 REUNICLUS:39 MIME_JR:38 SLOWPOKE_GALAR:36
   - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: lost** (+2 above; before: 5 wild, 34 trainers, 119 min)
+  - GRUMPIG:51 GRUMPIG:50 MIME_JR:46 SLOWPOKE_GALAR:44 REUNICLUS:48 GARDEVOIR:43
+  - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **TATE_AND_LIZA, try 2: won** (+4 above; before: 0 wild, 0 trainers, 8 min)
+  - GRUMPIG:53 GRUMPIG:50 MIME_JR:46 SLOWPOKE_GALAR:45 REUNICLUS:49 GARDEVOIR:45
+  - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49

@@ -68,3 +68,4 @@
 - [8:05, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [8:05, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GRUMPIG:54 ALAKAZAM:50 HYPNO:48 MEDICHAM:46 GOTHITELLE:49 HYPNO:48.
 - [8:06, 7 badges, MossdeepCity_PokemonCenter_1F] [7:5x, 7 badges, MossdeepCity_Gym] Won vs TATE_AND_LIZA on try 2: Mind Badge, TM45 Calm Mind, Devon/Sabrina message about Espeon guarding something at Meteor Falls (Route 114). Team: Grumpig L54, Alakazam L50, Hypno x2 (L48), Medicham L46, Gothitelle L49. Next: heal, then seventh-badge path / Meteor Falls Espeon side quest. Filed review 6/10, ui on party HP bars, type chart note.
+- [8:16, 7 badges, MossdeepCity_StevensHouse] [8:16, 7 badges, Mossdeep] Helped Steven vs Maxie/Tabitha at Space Center (Grumpig fainted, auto won). Got HM08 Dive from Steven. Next: Seafloor Cavern via Dive on Route 128. Team: Grumpig L55, Alakazam L51, Hypno L49 x2, Medicham L46, Gothitelle L49. Healthy.
