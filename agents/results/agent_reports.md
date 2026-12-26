@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 00:40
+# Agent reports, Dec 26 00:55
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -59,13 +59,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:58 DewfordTown_PokemonCenter_1F**: Quest log (START > QUESTS, or SELECT on the start menu): the list shows a NEW tag on every entry and the page says "Open 5 / Done 0", so it is hard to tell which quests are new and which are old. The description box is small and the list is dark text on pale orange, which is hard to read. The change I want: drop the NEW tag on every row, show only a single new-marker on changed quests, and give the description box more room with the quest title in it. Also, the in-game hint says START > QUESTS, but the menu only shows SELECT at the top left, so the hint and the screen disagree.
 - **7:21 FortreeCity_Gym**: Start menu (opened with START): the menu entries are plain text and the POKéNAV, POKéDEX and SAVE rows sit close together with no icons, so it is easy to press one too many times. Its readable as it is; a small icon per row or a highlighted current row would make it quicker to scan.
 
-## Lost, and asked for help (12)
+## Lost, and asked for help (15)
 
 ### fire-average-0-all54 (7 badges, playing)
 - **2:55 MeteorFalls_1F_1R**: Lavaridge is blocked by two Magma grunts at Route 112 before the cable car, and Meteor Falls B1F and Fortree need Surf or Waterfall. What is the next story step after Mauville with 3 badges?
 - **6:48 MtChimney**: Team Magma's hideout on Jagged Pass below Mt. Chimney: I cannot find where Team Magma is now, and the road to Mossdeep is blocked.
 - **7:13 LilycoveCity**: Team Aqua's WAILMER blocks the water at (76,12) in Lilycove City and says to come back after Team Aqua's hideout; I can't find the hideout or a way past the Wailmer.
 - **8:34 Underwater_SeafloorCavern**: In the Seafloor Cavern (Underwater_SeafloorCavern) after diving from Route 128, the tiny water area is blocked by a Team Aqua submarine (SUBMARINE EXPLORER 1) and walls; no way forward is shown. What is the next step to reach Archie / Team Aqua?
+- **9:17 FieryPath**: Sky Pillar needs three trials; Scovillain is said to be waiting in ScorchedSlab but the map shows only water and nobody is there. Where is the trial and how do I reach it?
 
 ### fire-average-1-all54 (7 badges, playing)
 - **1:17 Route104_MrBrineysHouse**: How do I get from Rustboro / Route 104 to Dewford Town before I have Surf? Mr. Briney's house on Route 104 is empty.
@@ -78,4 +79,6 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:29 Route104**: Fire monotype run at Route 104 with Combusken L19, Growlithe L17, Vulpix L18 and Brawly's team of Fighting types next in Dewford. Which fire-type Pokemon can be caught before Dewford, and where is the best place to level up?
 - **2:08 SlateportCity_OceanicMuseum_1F**: Next says CAPT. STERN is in Slateport's Oceanic Museum with Devon's goods, but I searched both museum floors after Aqua fled and found no Stern. Where does he appear?
 - **8:47 LilycoveCity**: Team Aqua's Wailmer blocks the water at Lilycove (route 124 to Mossdeep). What clears it, and where is Team Aqua's hideout left to visit?
+- **10:24 Underwater_SeafloorCavern**: At Seafloor Cavern after diving on Route 128, the only things here are four sub-like 'brendan' objects with the submarine text; where is Team Aqua's boss (Archie) and how do I advance the story?
+- **10:43 SootopolisCity_PokemonCenter_1F**: In Sootopolis City after the Rayquaza/Groudon-Kyogre scene: where is Steven or Wallace, and how do I reach the Cave of Origin? Go says no way to Cave of Origin on foot or surf.
 

@@ -2,3 +2,5 @@
 - [1:29, 1 badges, Route104] Fire monotype run at Route 104 with Combusken L19, Growlithe L17, Vulpix L18 and Brawly's team of Fighting types next in Dewford. Which fire-type Pokemon can be caught before Dewford, and where is the best place to level up?
 - [2:08, 2 badges, SlateportCity_OceanicMuseum_1F] Next says CAPT. STERN is in Slateport's Oceanic Museum with Devon's goods, but I searched both museum floors after Aqua fled and found no Stern. Where does he appear?
 - [8:47, 6 badges, LilycoveCity] Team Aqua's Wailmer blocks the water at Lilycove (route 124 to Mossdeep). What clears it, and where is Team Aqua's hideout left to visit?
+- [10:24, 7 badges, Underwater_SeafloorCavern] At Seafloor Cavern after diving on Route 128, the only things here are four sub-like 'brendan' objects with the submarine text; where is Team Aqua's boss (Archie) and how do I advance the story?
+- [10:43, 7 badges, SootopolisCity_PokemonCenter_1F] In Sootopolis City after the Rayquaza/Groudon-Kyogre scene: where is Steven or Wallace, and how do I reach the Cave of Origin? Go says no way to Cave of Origin on foot or surf.
