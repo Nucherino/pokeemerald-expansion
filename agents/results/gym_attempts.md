@@ -10,7 +10,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 2 | 1.3 | 3.7 | 30.7 |
 | BRAWLY | 3 | 2 | 1.3 | 3.0 | 11.3 |
 | WATTSON | 3 | 3 | 1.0 | 2.3 | 10.0 |
-| FLANNERY | 1 | 0 | - | - | - |
+| FLANNERY | 3 | 1 | 2.5 | 1.0 | 23.5 |
+| NORMAN | 2 | 1 | 1.0 | 2.0 | 0.0 |
 
 ## ghost-average-0-r2x54
 
@@ -23,6 +24,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+2 above; before: 22 wild, 16 trainers, 71 min)
   - SHUPPET:26 HAUNTER:26 SHUPPET:27 SHUPPET:26 DUSKULL:27 PHANTUMP:24
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-1 above; before: 14 wild, 44 trainers, 92 min)
+  - DUSKULL:33 NOCTOWL:29 SHUPPET:33 HAUNTER:33 SHUPPET:32 SHUPPET:33
+  - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **NORMAN, try 1: lost** (-1 above; before: 0 wild, 3 trainers, 5 min)
+  - SHUPPET:34 NOCTOWL:31 SHUPPET:33 HAUNTER:34 SHUPPET:34 DUSKULL:34
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
 
 ## ghost-average-1-r2x54
 
@@ -38,6 +45,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+3 above; before: 5 wild, 17 trainers, 43 min)
   - LAMPENT:28 DUSKULL:27 SHUPPET:26 DUSKULL:25
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (+0 above; before: 11 wild, 40 trainers, 97 min)
+  - PHANTUMP:29 DUSKULL:34 DUSKULL:33 YAMASK:31 SHUPPET:33 LAMPENT:34
+  - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **FLANNERY, try 2: lost** (+0 above; before: 0 wild, 0 trainers, 0 min)
+  - PHANTUMP:29 DUSKULL:34 DUSKULL:33 YAMASK:31 SHUPPET:33 LAMPENT:34
+  - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34
 
 ## ghost-average-2-r2x54
 
@@ -56,3 +69,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: lost** (-2 above; before: 3 wild, 42 trainers, 64 min)
   - SHUPPET:31 HOUNDSTONE:32 DUSKULL:31 DUSKULL:30 SHUPPET:31 SHUPPET:30
   - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **FLANNERY, try 2: lost** (-1 above; before: 0 wild, 0 trainers, 1 min)
+  - HOUNDSTONE:33 SHUPPET:31 DUSKULL:32 DUSKULL:31 SHUPPET:31 SHUPPET:30
+  - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **FLANNERY, try 3: lost** (+0 above; before: 10 wild, 0 trainers, 12 min)
+  - HOUNDSTONE:34 SHUPPET:32 DUSKULL:33 DUSKULL:32 SHUPPET:32 NOCTOWL:29
+  - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **FLANNERY, try 4: won** (+3 above; before: 20 wild, 0 trainers, 20 min)
+  - HOUNDSTONE:37 SHUPPET:34 NOCTOWL:32 DUSKULL:35 SHUPPET:34 DUSKULL:36
+  - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **NORMAN, try 1: won** (+2 above; before: 0 wild, 3 trainers, 6 min)
+  - DUSKULL:36 SHUPPET:35 NOCTOWL:33 DUSKULL:36 HOUNDSTONE:37 TREVENANT:31
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
