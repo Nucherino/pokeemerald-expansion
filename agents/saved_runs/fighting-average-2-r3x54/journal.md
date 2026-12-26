@@ -1,0 +1,22 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIGHTING, starter MIENFOO:5. In Prof. Birch's lab in Littleroot.
+- [0:20, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MIENFOO:14. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:21, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 ARCHEN:10 NOSEPASS:13. Party: MIENFOO:14.
+- [0:21, 0 badges, RustboroCity_PokemonCenter_1F] Lost to Roxanne (Geodude, Archen, Nosepass) at Lv14 solo Mienfoo. Need more FIGHTING types before retry. Mienfoo's Pound is Normal; Reversal is the Fighting STAB. Plan: catch Fighting-types (Makuhita/Machop/Mankey/Meditite) and train before rematch.
+- [0:31, 0 badges, Route116] (auto) Caught: MAKUHITA:11. Party: MIENFOO:16 MAKUHITA:11.
+- [0:33, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: MACHOP:11. Party: MIENFOO:16 MAKUHITA:11.
+- [0:37, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: MAKUHITA:12 MIENFOO:17. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: MAKUHITA:13 MIENFOO:17.
+- [0:39, 1 badges, RustboroCity_Gym] Badge 1 (Stone) beaten at Rustboro, Roxanne, with Makuhita (Mud Shot) then Mienfoo (Reversal on low HP). Team: MAKUHITA L13 (Mud Shot, Force Palm, Arm Thrust, Fake Out), MIENFOO L17 (Reversal, Fury Swipes, Pound, Detect). Bought 10 Poke Balls, 8 Potions. Lesson: train tool with low HP party faints fast; heal before each battle. Next: Route 104/Petalburg, look for more Fighting types (Machop, Mankey, Meditite) and Rock Tomb/Mud Shot coverage.
+- [0:51, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: SPOINK:14. Party: MIENFOO:18 MAKUHITA:15.
+- [0:51, 1 badges, RustboroCity_PokemonCenter_1F] [0:52, 1 badge, RustboroCity_PokemonCenter_1F] Lost team to a wild SPOINK L14 in RusturfTunnel (Psychic: Fighting is 0.5x vs Psychic in this hack's chart, and Psychic hits Fighting super effectively). Mienfoo L18 + Makuhita L15 both fainted. Lesson: Psychic/Flying wild Pokemon are the danger; keep HP up, train before Tunnel, and consider a Rock/Steel or Normal-coverage option. Next: train on Route 116 then chase thief east.
+- [0:53, 1 badges, Route116] (auto) Caught: MACHOP:14. Party: MAKUHITA:16 MIENFOO:18 MACHOP:14.
+- [1:12, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_MUDKIP: WIGGLYTUFF:17 TOGEPI:19. Party: MACHOP:19 MAKUHITA:19 MIENFOO:20.
+- [1:12, 1 badges, RustboroCity_PokemonCenter_1F] Lost to MAY (Rustboro rematch on Route 103/Rustboro, Wigglytuff L17 Normal/Fairy + Togepi L19). Play Rough (Fairy, 2x vs Fighting) one-shot Machop L19, Makuhita L19, Mienfoo L20 each. Fighting is 0.5x vs Fairy, so every Fighting move is weak here. Team needs more levels (L22+) and an answer for Fairy: Mud Shot/Rock Tomb are only 1x. Healed at Rustboro PC. Next: Briney to Dewford (Brawly).
+- [1:19, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MIENFOO:21 MAKUHITA:20 MACHOP:19. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MIENFOO:21 MAKUHITA:20 MACHOP:19. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MIENFOO:21 MAKUHITA:20 MACHOP:20.
+- [1:22, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won at Dewford vs Brawly: Machop L20 Revenge finished Makuhita after a Potion. Mienfoo and Makuhita were nearly fainted; heal before the next town. Team: MIENFOO L21, MAKUHITA L20, MACHOP L20. Fighting is weak vs Psychic/Fairy, so keep a Ground/Rock-type-free plan for Fairy and Psychic (Wigglytuff, Spoink).
+- [1:26, 2 badges, GraniteCave_1F] Missed a Tyrogue catch in Granite Cave Route 106 area: 5 Poke Balls at full HP all failed, then Tyrogue fainted to Pound. Tyrogue is pure Fighting, good for the team; catch it weakened and with status next time. Now heading to Steven in Granite Cave.
+- [1:27, 2 badges, GraniteCave_B1F] (auto) Caught: THROH:17. Party: MIENFOO:22 MAKUHITA:21 MACHOP:21 THROH:17.

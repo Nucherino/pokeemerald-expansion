@@ -1,0 +1,18 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIGHTING, starter RIOLU:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: MACHOP:4. Party: RIOLU:8 MACHOP:4.
+- [0:09, 0 badges, Route103] (auto) Caught: MAKUHITA:3. Party: RIOLU:8 MACHOP:4 MAKUHITA:3.
+- [0:09, 0 badges, Route103] Started with Riolu (Fighting). Got Pokedex, Exp Share, 5 balls from rival May after beating her on Route 103 (Togepi). Caught Machop and Makuhita on Route 103. Next: Petalburg Gym (father Norman, Normal type), via Route 104. Note: Oldale man blocks west until something.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: RIOLU:14 MACHOP:13 MAKUHITA:12. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: RIOLU:15 MACHOP:14 MAKUHITA:14.
+- [0:28, 1 badges, RustboroCity_Gym] Badge 1 (Stone) earned from Roxanne. Party: Riolu L15, Machop L13, Makuhita L13 (Makuhita knows Force Palm). Healed at Rustboro PC. Next: Route 116/ Dewford route or Petalburg Gym (Norman) - Norman's gym is open in Petalburg. Need more Fighting catches (Mankey, Machop, Makuhita). Great Ball obtained.
+- [0:43, 1 badges, Route116] Resumed on Route116 at L18/16/16, 1 badge. Story: Team Aqua stole Devon's goods; chasing thief east on Route 116. Plan: follow story, catch Fighting types (Mankey, Hariyama line, etc).
+- [0:51, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: WIGGLYTUFF:17 TOGEPI:19. Party: RIOLU:18 MACHOP:17 MAKUHITA:16.
+- [0:59, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MACHOP:18 MAKUHITA:17 RIOLU:19. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:02, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: MACHOP:19 MAKUHITA:18 RIOLU:19.
+- [1:22, 1 badges, PetalburgCity_PokemonCenter_1F] Petalburg: Norman's gym needs 4 badges (Dad says so). Lost to Brawly at L19 earlier; grinding on Route 104 to ~L23-24 (Machop L22, Riolu L23, Makuhita L21). Plan: return to Dewford and beat Brawly (Fighting team; Knock Off (Dark) hits Fighting/Psychic well).
+- [1:29, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: MAKUHITA:21 MACHOP:23 RIOLU:24. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:30, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:30, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MAKUHITA:22 MACHOP:23 RIOLU:24.
+- [1:31, 2 badges, DewfordTown_Gym] [Dewford] Badge 2 (Knuckle) won vs Brawly. Team: Machop L23, Makuhita L22 (Bulk Up TM44 learned/owned), Riolu L24 (Vacuum Wave, Rock Smash). Next: quest says deliver Mr. Stone's letter to STEVEN in Granite Cave (Route 106 area near Dewford). Then Norman needs 4 badges. Note: Dark (Knock Off) is NOT super effective vs Fighting; only vs Psychic/Ghost.
+- [1:33, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: MURKROW:20. Party: RIOLU:24 MACHOP:23 MAKUHITA:22.

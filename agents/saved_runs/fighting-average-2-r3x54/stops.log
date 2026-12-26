@@ -1,0 +1,1 @@
+noway 2973 Route116 {'index': 0, 'local': 255, 'x': 47, 'y': 9, 'elevation': 3, 'facing': 2, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='Route116 95,14' target=('tile', 'Route116', (95, 14), '(95, 14) on Route116') party=[('MIENFOO', 20), ('MAKUHITA', 31)]

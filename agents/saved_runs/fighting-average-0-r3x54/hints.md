@@ -1,0 +1,1 @@
+- [0:05, 0 badges, Route103] After choosing the starter, the game says to meet Prof. Birch's child on Route 103 north of Oldale, but I walked the whole route and only found a boy with a tired Pokémon. Where exactly does the child appear?

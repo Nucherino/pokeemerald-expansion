@@ -1,0 +1,26 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIGHTING, starter TIMBURR:5. In Prof. Birch's lab in Littleroot.
+- [0:20, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TIMBURR:14. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:21, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 ARCHEN:10 NOSEPASS:13. Party: TIMBURR:14.
+- [0:28, 0 badges, Route116] (auto) Caught: EKANS:11. Party: TIMBURR:16.
+- [0:28, 0 badges, Route116] (auto) Caught: SEEDOT:11. Party: TIMBURR:16.
+- [0:29, 0 badges, Route116] (auto) Caught: MAKUHITA:11. Party: TIMBURR:16 MAKUHITA:11.
+- [0:30, 0 badges, Route116] (auto) Caught: MACHOP:11. Party: TIMBURR:16 MAKUHITA:11 MACHOP:11.
+- [0:30, 0 badges, Route116] (auto) Caught: MACHOP:11. Party: TIMBURR:16 MAKUHITA:12 MACHOP:11 MACHOP:11.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: TIMBURR:16 MAKUHITA:12 MACHOP:11 MACHOP:11. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TIMBURR:17 MAKUHITA:13 MACHOP:13 MACHOP:12.
+- [0:34, 1 badges, RustboroCity_Gym] [Rustboro] Beat ROXANNE, got STONE BADGE (1/8). Party: TIMBURR L17, MAKUHITA L13, MACHOP L13, MACHOP L12. Fighting is strong vs Rock gym. Next: heal, then toward Dewford/Mauville gyms as route allows (Rustboro -> Devon / Route 104 / Petalburg Gym for Norman later).
+- [0:52, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: WIGGLYTUFF:17 TOGEPI:19. Party: TIMBURR:18 MAKUHITA:16 MACHOP:15 MACHOP:15.
+- [0:52, 1 badges, RustboroCity_PokemonCenter_1F] [Rustboro, 0:55] Got DEVON GOODS back (Devon Parts), POKENAV, LETTER. Lost rival MAY (Wigglytuff L17 + Togepi L19, Fairy/Normal) while on auto. Need more levels (Lv19+) and a Flying/Psychic-resist? Fighting is neutral vs Fairy (x0.5 actually) - catch non-fighting not allowed, so rely on Fighting moves + levels. Next: Mr. Briney on Route 104 -> Dewford (Brawly).
+- [1:02, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MACHOP:17 MAKUHITA:18 MACHOP:17 TIMBURR:19. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:02, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MACHOP:17 MAKUHITA:18 MACHOP:17 TIMBURR:19. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:06, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: MACHOP:18 MAKUHITA:18 MACHOP:17 TIMBURR:20.
+- [1:06, 1 badges, DewfordTown_PokemonCenter_1F] Lost to BRAWLY at Dewford (party Machop17-18, Makuhita18, Timburr19). Brawly's team is all Fighting, so our Fighting moves are neutral; Knock Off (Dark) is the best. Plan: grind to ~Lv21 on Dewford-area routes, then rematch. Keep Potions for emergencies (3 left).
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: MAKUHITA:19 TIMBURR:20 MACHOP:18 MACHOP:19. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:18, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: MAKUHITA:19 TIMBURR:20 MACHOP:19 MACHOP:19.
+- [1:26, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 3. Party: TIMBURR:21 MAKUHITA:20 MACHOP:19 MACHOP:20. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:28, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:28, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: TIMBURR:21 MAKUHITA:20 MACHOP:20 MACHOP:20.
+- [1:29, 2 badges, DewfordTown_PokemonCenter_1F] [Dewford, 2 badges: Stone + Knuckle] Beat Brawly turn by turn on try 3 (Knock Off on Meditite, Low Sweep/Timburr Low Kick after). Team: Timburr L21, Makuhita L20, Machop L20, Machop L20 (all healed). Brawly's Mienfoo Force Palm paralyses; carry PARALYZE_HEAL. Next: Granite Cave on Route 106 for Steven (deliver Mr Stone's letter); Route 106 has no tall grass. Petalburg Gym (Norman) opens at 4 badges. Next gyms: Mauville (Wattson), Lavaridge (Flannery), etc.
+- [1:30, 2 badges, GraniteCave_1F] (auto) Caught: TYROGUE:17. Party: TIMBURR:22 MAKUHITA:20 MACHOP:20 MACHOP:20 TYROGUE:17.
+- [1:31, 2 badges, GraniteCave_1F] (auto) Caught: MANKEY:17. Party: TIMBURR:22 MAKUHITA:21 MACHOP:20 MACHOP:20 TYROGUE:17 MANKEY:17.
