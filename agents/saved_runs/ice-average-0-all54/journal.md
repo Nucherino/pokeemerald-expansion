@@ -133,3 +133,25 @@
 - [14:11, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
 - [14:11, 8 badges, DewfordTown_PokemonCenter_1F] [14:10, 8 badges, Dewford PC] Brawly rematch WON (auto, 13 turns, 3 fainted). Healed. All rematches done (Tate&Liza, Brawly). Next: Ever Grande City -> Victory Road -> Pokemon League (buy revives/full restores in League hall first), then Elite Four.
 - [14:28, 8 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_EVER_GRANDE: SKARMORY:61 KINGAMBIT:61 AGGRON:61 MAGNEZONE:61 PERRSERKER:61 TINKATON:63. Party: GLALIE:72 GLACEON:69 AVALUGG:72 BEARTIC:72 ABOMASNOW:65 ABOMASNOW:66.
+- [14:55, 8 badges, EverGrandeCity_PokemonLeague_1F] [14:58, 8 badges, EverGrandeCity_PokemonLeague_1F] Beat May's Ever Grande team (auto, 17 turns, 5 fainted; healed). Bought 6 REVIVE, 6 FULL_RESTORE, 5 ULTRA_BALL at League shop (no shop past the door). Party: GLALIE:73 GLACEON:70 AVALUGG:73 BEARTIC:73 ABOMASNOW:66 ABOMASNOW:67. Next: Elite Four behind the door, then Champion.
+- [14:55, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GLALIE:73 GLACEON:70 AVALUGG:73 BEARTIC:73 ABOMASNOW:66 ABOMASNOW:67. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [14:58, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [14:59, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GLALIE:73 GLACEON:71 AVALUGG:73 BEARTIC:74 ABOMASNOW:67 ABOMASNOW:67. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [15:03, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [15:03, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GLALIE:73 GLACEON:71 AVALUGG:74 BEARTIC:74 ABOMASNOW:67 ABOMASNOW:67. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [15:08, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71. Party: GLALIE:73 GLACEON:71 AVALUGG:74 BEARTIC:75 ABOMASNOW:67 ABOMASNOW:67.
+- [15:09, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GLALIE:73 GLACEON:71 AVALUGG:74 BEARTIC:75 ABOMASNOW:67 ABOMASNOW:67. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [15:11, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [15:12, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GLALIE:74 GLACEON:72 AVALUGG:75 BEARTIC:75 ABOMASNOW:68 ABOMASNOW:68. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [15:16, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [15:16, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: GLALIE:74 GLACEON:72 AVALUGG:75 BEARTIC:76 ABOMASNOW:68 ABOMASNOW:68. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [15:19, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: GLALIE:75 GLACEON:73 AVALUGG:75 BEARTIC:76 ABOMASNOW:69 ABOMASNOW:69. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE_MEGA:71.
+- [15:19, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [15:19, 8 badges, EverGrandeCity_GlaciasRoom] [15:20] Beat GLACIA (Elite Four 3/4 done). Team healed. Next: Champion room (Wallace/Steven, check state). Party GLALIE L75, GLACEON L73, AVALUGG L75, BEARTIC L76, ABOMASNOW x2 L69.
+- [15:19, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GLALIE:75 GLACEON:73 AVALUGG:75 BEARTIC:76 ABOMASNOW:69 ABOMASNOW:69. Theirs: SHELGON:67 ALTARIA:67 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [15:22, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [15:22, 8 badges, EverGrandeCity_DrakesRoom] [15:22] Beat DRAKE (Elite Four 4/4 done). Next: WALLACE the Champion. Team all healthy-ish. Heal before if needed.
+- [15:22, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GLALIE:75 GLACEON:74 AVALUGG:76 BEARTIC:77 ABOMASNOW:69 ABOMASNOW:69. Theirs: WAILORD:62 TENTACRUEL:62 LUDICOLO:63 WHISCASH:64 MILOTIC:65 GYARADOS:68.
+- [15:26, 8 badges, EverGrandeCity_HallOfFame] [15:30] Beat WALLACE (Champion), Hall of Fame reached, credits rolled. Title screen now shows only New Game (no Continue). Run goal (Hall of Fame) reached; further play would be a new run.
+- [15:26, 8 badges, EverGrandeCity_HallOfFame] [15:27] Hall of Fame reached: state reads 'You are the CHAMPION!' at EverGrandeCity_HallOfFame, 8 badges, play time 15:27. Title screen after credits offered only New Game (filed as issue). Goal of this run is complete.
+- [15:27, 8 badges, LittlerootTown_BrendansHouse_2F] Run ice-average-0-all54 complete: Hall of Fame reached at 15:27 with 8 badges. Final team: Glalie L76, Glaceon L74, Avalugg L76, Beartic L77, Abomasnow L70 x2. Post-credits title screen shows only New Game (filed earlier as issue). Run goal done; nothing further to play.

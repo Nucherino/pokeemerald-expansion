@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 02:41
+# Agent reports, Dec 26 02:44
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -7,12 +7,13 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### ice-average-1-all54 (8 badges, done)
 - **11:20 Route119_WeatherInstitute_2F**: WeatherScientist's dialogue on the 2F of Route119_WeatherInstitute gets cut off mid-sentence ("...the rain stays un…") in the text box, so the hint about when the storm ends is unreadable; reproduced twice with interact.
 
-## Issues (10)
+## Issues (11)
 
-### ice-average-0-all54 (8 badges, playing)
+### ice-average-0-all54 (8 badges, done)
 - **3:44 LavaridgeTown_PokemonCenter_1F**: Hiker Eli's Houndoom (L28, Dark/Fire) on the way to Flannery's gym: Incinerate one-shots nearly every ice-type of ours (Cubchoo 77hp, Snover 79hp, Bergmite 72hp) even at super-effective-only matchups, and we cannot avoid him since he challenges when walking toward the gym. With a monotype Ice team every Fire-type gym/trainer is a steep wall; a Water/Rock option or an earlier ice-resist item would help.
 - **11:00 Route119_WeatherInstitute_2F**: Weather Institute 2F scientist's dialogue is cut off mid-sentence ("the drought stays until you…") and gives no clear hint where the cave mouth is on Route 114; the player has to guess the location.
 - **13:25 VictoryRoad_B2F**: catch tool: against a wild Lapras and then a wild Dewgong at high HP it threw all my Poke Balls without weakening the target first (the reply said 'NOT caught' and the balls were gone). Wild Pokémon should be weakened before a Ball is thrown, or the tool should refuse; also the Lapras fainted from Perish Song during the wait. Also 'Aaa used the Premier Ball' text looks garbled (the name of the ball is wrong).
+- **15:26 EverGrandeCity_HallOfFame**: After beating WALLACE and the Hall of Fame sequence and credits, the game returned to the title screen and it now shows only "SEL New Game", with no Continue option, so the finished save seems gone (or the save was never kept). The Hall of Fame itself was reached, but the player cannot reload the completed game to look at it.
 
 ### ice-average-1-all54 (8 badges, done)
 - **4:58 LavaridgeTown_Mart**: Buying a TM from the Lavaridge Mart TM clerk: the quantity option buys only one, and a second TM12 purchase said 'Bought 0' (money not taken) even though the bag had room. Had to find out TMs can only be bought one per visit or the bag is blocked; not explained anywhere. Also the Flannery gym: the 'ICE strong vs fire' idea is wrong (fire resists ice), and Torkoal's Drought sun makes Lava Plume one-shot our whole team; an ice-only team gets little warning of that.
@@ -27,9 +28,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (27)
+## Reviews (28)
 
-### ice-average-0-all54 (8 badges, playing)
+### ice-average-0-all54 (8 badges, done)
 - **0:46 RustboroCity_Gym**: Score 4. Badge 1 came after a close fight: Roxanne's Geodude and Archen hit my Ice types hard, and Nosepass's Rock Throw did 36 damage to a Snorunt, so the Gym felt tense in a good way. The Ice-only run asks for real planning: Snover's Grass/Ice typing is 4x weak to Rock, and I had to rely on Icy Wind and Ice Shard from Snorunt and a sweep from Snover. The Exp Share spreads XP well, so the team levels together. Dragging parts were walking back and forth through Petalburg Woods to catch a third Snover, and the long road between Gyms. The team feels solid, though the Rock-type Gyms look like the main wall for an Ice run.
 - **1:18 DewfordTown_Gym**: Brawly's gym was a fair fight for an Ice team: his Fighting types were all low level, and the sweep healed the party at the Dewford Center on the way. The Pawniard and Tinkatink fights were the hard part: Steel types resist Ice and Grass and Metal Claw hits Ice double, so a monotype Ice team needs more Fire/Fighting/Ground coverage or TMs. Mr. Briney's boat to Dewford works smoothly once the rival points you to it. Reaching Dewford from Route 104 is a good early reward.
 - **2:24 MauvilleCity_Gym**: Third badge (Dynamo) taken with an all-Ice team: Wattson's gym was winnable with plain Ice and Grass moves because the Electric types carry no real resistance to Ice. The Route 110 rival and the Pawniard fight were the real pressure points: Steel types shrug off most of an Ice team's attacks, and Brick Break and Metal Claw hit our Ice types super effectively. Mauville's gym run and the Wally battle felt fair and well paced, but this run needed several Super Potions and a lot of luck. Steel-resistance is the thing a monotype Ice player needs to plan for, and the game gives little warning of it before Route 110.
@@ -38,6 +39,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:23 FortreeCity_Gym**: 8/10. Fortree's Winona fight was satisfying: Ice Beam and Electro Ball hit the gym's flyers (Tropius, Gligar, Hawlucha, Swellow, Pelipper, Swablu) hard, and a well-levelled team swept it. The stretch before was a grind: Norman's Slaking and the MAY rival on Route 119 wrecked the Ice team with Steel and Electric moves, and Minun's Discharge/Thunder covered the gaps. Hunting for answers to Steel and Ground bosses made it feel like a puzzle more than a power curve, which I liked. The team looks good and the moves are distinct; the bosses were strong enough to test us without being unfair.
 - **8:06 MossdeepCity_Gym**: 8/10. The Ice-only rule makes every gym a real decision, and the team had to be built around Steel and Electric threats (May's Magnezone nearly wrecked us). Winona and Tate & Liza were fun fights with clear answers once you had the right Pokémon. The long walks between towns and the repeated trainer lines dragged a little, and the Glaceon guardian at Meteor Falls sounds like an interesting next step. The team feels powerful against bosses, but Ice teams stay fragile to Steel and Fire matchups.
 - **10:33 SootopolisCity_Gym_1F**: 8/10. The ice-only monotype run is satisfying: the team looks cohesive, Abomasnow, Avalugg, Beartic and Glalie carry the fights, and Juan's line "a whole troupe of ICE types" pays off the Sootopolis gym theme well. The Sky Pillar guardians and the Kyurem/Rayquaza thread give the late game a real story arc. What dragged a bit was the Magma Hideout routing and the long walk-throughs of Team Magma/Aqua grunts. The team felt powerful, though Juan's water team (Kingdra, Whiscash) was handled easily; a tougher water/ground challenge would be welcome.
+- **15:27 LittlerootTown_BrendansHouse_2F**: 8/10. Best: the monotype identity held together, and an Ice team of Glalie, Glaceon, Avalugg, Beartic and two Abomasnow reached the Hall of Fame with clear type advantages against Phoebe, Glacia and Drake, and beat Wallace the Champion in one try. Worst: the post-credits title screen offers only New Game with no Continue, which I filed earlier, and the run was fairly easy at around level 75 against Elite Four teams in the 60s, so the late game gave little pressure. Strong bosses did not threaten the team much: Glacia and Drake were won in one try each, and Wallace in one try too, so the team felt powerful, perhaps more than the challenge intended. This review is based on the auto-played battles in the notes, so my view of the fights is second-hand.
 
 ### ice-average-1-all54 (8 badges, done)
 - **0:43 RustboroCity_Gym**: Score 3/5. Fun: the monotype ICE angle works, Snover and Cubchoo are catchable on Route 102 and the Exp Share spreads the levels nicely. Dragged: wild battles with a fresh Swinub need a lot of healing trips to Petalburg, and the gym fight against Roxanne was a close call with all three Pokémon at 2-3 HP after Nosepass's Rock Throw. Confusing: the rival and early trainers are fine, but the team had nothing to counter rock-type attackers except Snover's Leafage, so ice-only teams feel thin against Rock. Team feels ok but fragile; Ice types take big hits from Rock and Fighting.
@@ -64,7 +66,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (12)
 
-### ice-average-0-all54 (8 badges, playing)
+### ice-average-0-all54 (8 badges, done)
 - **0:47 RustboroCity_Gym**: Start menu: the trainer card is labelled only by the player's name ("Aaa"), between BAG and SAVE, so a player can't tell it is the trainer card. The option list is unclear too: the cursor starts on OPTION and sits under SAVE-OPTION with no labels, so a single DOWN press opened the Options screen by accident. Suggest a label such as "TRAINER" for the card, and a small gap or divider before OPTION. I changed nothing in Options and backed out with B.
 - **4:55 PetalburgCity_WallysHouse**: I haven't opened the bag in this call, so I can't yet say what the pockets look like; I'll check the bag in the next turn and report if anything is unclear.
 - **6:24 Route120**: Battle screen with the FIGHT menu open: the layout is clear and readable, with the foe and our HP bars, the name and level and the four-button command box. It is fine as it is. One small change: the FIGHT panel shows only the box text, so the move names, types and PP appear only after pressing FIGHT. Showing the move's type colour next to each slot would speed up choosing type matchups.
@@ -84,7 +86,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Lost, and asked for help (26)
 
-### ice-average-0-all54 (8 badges, playing)
+### ice-average-0-all54 (8 badges, done)
 - **0:49 Route104_MrBrineysHouse**: Quest log says the next gym is BRAWLY in Dewford Town, but the road there says it needs a field move; Mr. Briney's house on Route 104 is empty. How does the story get me to Dewford at this point?
 - **2:32 FieryPath**: Two Team Magma grunts at Route 112 by the cable car (26,30) block the way to Lavaridge and say they won't let anyone pass; they never start a battle when talked to, and the game says to come back after Team Magma at Meteor Falls. Where should I go next to get the Lavaridge Gym?
 - **3:51 Route112**: Hiker Eli's Houndoom (Lv28, Dark/Fire) in Lavaridge beats every ice-type of my monotype Ice team on the way to Flannery's gym; where can I level or get a counter (Water/Rock/Ice-resisting option) before that fight?

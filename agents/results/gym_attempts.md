@@ -25,9 +25,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | TATE_AND_LIZA rematch | 2 | 2 | 1.0 | 11.5 | 7.0 |
 | SIDNEY | 3 | 3 | 1.3 | 4.3 | 9.0 |
 | PHOEBE | 3 | 3 | 1.3 | 4.0 | 0.0 |
-| GLACIA | 3 | 2 | 1.0 | 1.0 | 0.0 |
-| DRAKE | 2 | 2 | 1.0 | 1.0 | 0.0 |
-| WALLACE | 2 | 2 | 1.0 | 6.0 | 0.0 |
+| GLACIA | 3 | 2 | 1.3 | 2.3 | 0.0 |
+| DRAKE | 3 | 3 | 1.0 | 2.0 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 7.0 | 0.0 |
 
 ## ice-average-0-all54
 
@@ -112,6 +112,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **PHOEBE, try 2: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
   - GLALIE:74 GLACEON:72 AVALUGG:75 BEARTIC:75 ABOMASNOW:68 ABOMASNOW:68
   - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: won** (+5 above; before: 0 wild, 0 trainers, 2 min)
+  - GLALIE:75 GLACEON:73 AVALUGG:75 BEARTIC:76 ABOMASNOW:69 ABOMASNOW:69
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE_MEGA:71
+- **DRAKE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - GLALIE:75 GLACEON:73 AVALUGG:75 BEARTIC:76 ABOMASNOW:69 ABOMASNOW:69
+  - against SHELGON:67 ALTARIA:67 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **WALLACE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - GLALIE:75 GLACEON:74 AVALUGG:76 BEARTIC:77 ABOMASNOW:69 ABOMASNOW:69
+  - against WAILORD:62 TENTACRUEL:62 LUDICOLO:63 WHISCASH:64 MILOTIC:65 GYARADOS:68
 
 ## ice-average-1-all54
 
