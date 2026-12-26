@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 12:48
+# Agent reports, Dec 26 13:03
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -7,7 +7,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### fire-average-1-r3x54 (8 badges, playing)
 - **1:51 RustboroCity_Gym**: Quilava (L22, 63/63 after a Petalburg Pokémon Center heal) fainted in one wild battle on Route 104 (wild Lv11) on the way to Rustboro; the walk reported 'Fainted: QUILAVA' and Flame Wheel PP dropped 25->12. Earlier, a train on Route 104 also took Quilava from full to 0/63 in 2 wild battles. A Lv22 with 63 HP should not faint to Lv11 wilds, so check the wild levels/damage on Route 104 or whether Flame Wheel recoil/self-damage is wrong.
 
-### fire-average-2-r3x54 (8 badges, playing)
+### fire-average-2-r3x54 (8 badges, done)
 - **0:56 RustboroCity_Gym**: In Roxanne's gym, when Roxanne's Geodude fainted the message said "The opposing Amaura fainted!" (wrong species name in the battle text).
 - **10:47 SealedChamber_OuterRoom**: SealedChamber_OuterRoom: facing the cracked wall at (10,2) and pressing A gives garbled text "ÎÉÔ ÒÌëÌわ" (unreadable glyphs). Door (10,2) to the inner room stays blocked; Rock Smash says "Can't use that here", Dig offers to escape to UNDERWATER. Nothing tells the player what opens it.
 
@@ -23,14 +23,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:19 RustboroCity_Gym**: Roxanne's gym for a fire-only team: Geodude, Nosepass use Rock Tomb / Rock Throw (super effective) and Nosepass's Harden plus Roxanne's mid-battle Potion (she heals Nosepass to ~70%) make it a long attrition fight; Quilava L20 and Vulpix L13 both lost. Fire-type moves are resisted by Rock/Ground, so a pure fire run has no answer until much higher levels; a hint about this or an earlier fire-friendly trainer would help.
 - **10:45 Route119**: On Route 119, a wild EMBOAR (Fire/Fighting) appeared and the tool said it was "of your type" to catch; after Camerupt KO'd it, my Ultra Ball throw missed the catch (the battle ended with it fainted, 2 balls left) — the foe was taken down before a catch chance. Also Emboar Heat Crash/Fighting hit Typhlosion from 171 to 15 in a few turns; a Fire-type's Fighting-type wild is a sudden threat.
 
-### fire-average-2-r3x54 (8 badges, playing)
+### fire-average-2-r3x54 (8 badges, done)
 - **3:36 FieryPath**: Talonflame guardian (Lv28, Fire/Flying) at Fiery Path: it used Flame Charge repeatedly, which raised its Speed each turn, then Acrobatics one-shot a full-HP Braixen (83 HP) and a Darumaka, and it wiped my whole team of 5 (Litleo, Darumaka, Combusken, Braixen, Growlithe) down to its last few percent. Fire moves are resisted by a Fire/Flying foe and Normal moves are only neutral, so a mono-Fire team has almost nothing super-effective here. Also it started at full HP and only the last Poké Ball was thrown; it would help to say in advance that this is a catch-or-beat boss and that a Rock or Electric move (Rock Tomb TM06 or Volt Switch TM41) is the real answer.
 - **9:03 MagmaHideout_1F**: Salazzle guardian at Magma Hideout 1F (Lv52, Poison/Fire) is far too strong for the Sky Pillar trial. It outspeeds the whole team and does about 110-170 damage per hit: Dragon Pulse KO'd a full 168 HP Emboar, Flamethrower/Incinerate took Pyroar 154->40 and KO'd fire-resisted Blaziken. Delphox (lvl54) fell to one Dragon Pulse after one Psyshock. I lost after it was reduced to ~15%, with Blaziken/Darmanitan/Emboar/Pyroar/Scovillain all KO'd before acting. Salazzle's power seems out of scale with the other trial guardians (Scovillain was easy, Tate&Liza were fine).
 - **9:47 CaveOfOrigin_B1F**: Cave of Origin B1F: a legendary Entei stands in the open with no warning. The go tool said 'beside ENTEI, facing them, interact to talk', and interact at once started a wild battle, so the Master Ball was never thrown and my Earthquake fainted it. Maybe a legend should start with a prompt or a clear 'Ball' step before the first attack.
 
 ## Ideas (0)
 
-## Reviews (23)
+## Reviews (25)
 
 ### fire-average-0-r3x54 (8 badges, done)
 - **0:46 RustboroCity_Gym**: 6/10. The fire-only run is a real challenge: Roxanne's Rock and Ground types resist Ember, so I had to lean on Dragon Breath, Bite and Potions and nearly lost Charmeleon to a paralysed Nosepass. Training on Route 104 was steady and the Exp Share kept the bench levelled. The team feels powerful only when it finds the right move; Fire types have few answers to Rock, and the choice of catches on this route is thin. Roxanne's gym itself is fair and the Stone Badge arrived cleanly.
@@ -52,7 +52,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:38 MossdeepCity_PokemonCenter_1F**: 8/10. The fire-only team keeps up well: Psychic gym leaders are a fun puzzle for Dark moves (Crunch/Bite) and Fire covers the rest, and our 50-ish fire types swept the twins' double battles. Mossdeep's Gym is a long stretch of trainers in a statue-puzzle layout that took a lot of walking to reach the leaders. The Mind Badge reward (TM45 Calm Mind) felt generous.
 - **12:10 SootopolisCity_Gym_1F**: 8/10. Since the last badge the stretch was fun: the Mind Badge fight, the Scorched Slab guardian, and the Sky Pillar with Ho-Oh were memorable, and Juan's gym ended in a tense Walrein fight. It dragged a little in the long walks between caves and the many trainers in each gym, and the Cave of Origin and Sootopolis steps were not always clear. The team felt powerful: fire types with Flame Wheel, Fire Lash, Crunch and Earthquake carried most fights, though Walrein's Surf took 110 HP off Centiskorch in one hit, so a surprise water move from a boss hits hard. Juan also asks for three legendaries and four leader votes before the League, which gives a clear goal.
 
-### fire-average-2-r3x54 (8 badges, playing)
+### fire-average-2-r3x54 (8 badges, done)
 - **0:56 RustboroCity_Gym**: 6/10. The Stone Badge fight was tense and fun, but Fire against a Rock gym is brutal: every Rock move hits hard and most of my Fire moves are resisted, so I had to lean on Growlithe's Bite (Dark) to get through Nosepass. The team felt less powerful than the boss; Combusken went down to 11 HP, and the only real answers were a non-Fire move and a lot of luck. Early wild Marill ambushes in Rustboro also made the stretch feel harsh. I'd like more Fire-type options or a fairer early Rock-type answer before this gym.
 - **2:01 DewfordTown_Gym**: 8/10. Brawly's gym was a fair fight: Combusken L24 with Aerial Ace swept his Meditite, Hawlucha, Machop and Makuhita in seven turns, so Flying moves against Fighting types feel rewarding. The Briney boat ride to Dewford worked smoothly with no story hiccup. The gym leader's team felt light for a Badge 2 boss, so the Fire-only route is comfortable but makes bosses easy. A two-Pokémon Fire team is thin for the next stretch, so I want more Fire catches before Wattson.
 - **3:25 MauvilleCity_Gym**: 8/10. Mono-Fire with Combusken, Braixen, Growlithe, Darumaka and Litleo feels fun and distinctive, and the fire evolutions look good. The Wattson fight was hard: Electric hits Fire neutrally, so the team had to lean on Flame Charge and Psybeam, and a paralysed Combusken got KO'd by Shock Wave at 4 HP. Magneton's Steel weakness rewarded the fire moves nicely. The team felt powerful enough once levels were up, but mono-Fire has few answers to Electric and Rock, and a Ground or Water partner would help the gyms.
@@ -60,6 +60,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:03 PetalburgCity_WallysHouse**: 8/10. Norman's gym was a fun father-son beat, and Blaziken finally made the fire team feel strong: Blaziken, Braixen and Talonflame carry the fights. Auto-battle against Norman's five-Pokémon team lasted 26 turns and wiped most of my party, so I'd want to play that one turn by turn next time. The team felt powerful against normal-type bosses, though it's thin on answers for Ground/Rock/Water gym leaders ahead.
 - **6:34 Route121**: 8/10. Winona's gym was a real fight: her flying team out-leveled us at first, and the second try, with Blaziken at L45, went through. Fire-type team building is rewarding, with Blaziken and Delphox carrying most fights. Planning Rock Tomb and Overheat coverage against the Fly-type gym was fun. Next: Mt. Pyre and the story sea route.
 - **9:38 SootopolisCity_Gym_1F**: 8/10. The Sky Pillar trials and the Sootopolis gym were memorable, and the Mega Ring/Scovillainite moment felt earned. Juan's gym was the hardest fight so far: his Water team (Kingdra, Gorebyss, Whiscash, Walrein) nearly one-shots fire types with crit Surf, so a monotype fire team felt weak there. Max Revive plus a Grass/Fire Mega carried the last fight, which felt tense rather than unfair. The team felt powerful against normal bosses but fragile against a strong Water team; more Water-resisting or Fire-coverage options would help.
+- **12:21 EverGrandeCity_HallOfFame**: 8/10. The run is complete: the Hall of Fame was reached at play time 12:23 with all 8 badges, and the fire-only team (Delphox, Blaziken, Scovillain, Darmanitan, Typhlosion, Heatran) carried every Elite Four room and the Champion Wallace. The Victory Road fight with Wally (a full-level team with Full Restore spam) was the only real spike; the Elite Four and Champion were comfortable with auto play at levels 63-71. The between-room heal in the League works well, and the Hall of Fame sequence landed nicely. Too easy at the end: nearly every room was won with no items used, so the late game gave little tension for a monotype run.
+- **12:22 LittlerootTown_BrendansHouse_2F**: 8/10 overall. Best: the fire-only identity held up all the way, and the team (Delphox, Blaziken, Scovillain mega, Darmanitan, Typhlosion, Heatran) beat every Elite Four room and Champion Wallace in auto play, with the League healing between rooms. Worst: the Victory Road fight with Wally (Full Restore spam, full-level team) was the only real challenge, and from the Elite Four on almost nothing needed items, so the end felt easy for a monotype run. Also, the post-credits title screen loads the save as CONTINUE with no clear marker that the game is finished, and the credits could be skipped faster. Against strong bosses the team felt powerful; the Champion and Elite Four were won without close calls.
 
 ## Screens and menus (14)
 
@@ -78,7 +80,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:38 MossdeepCity_PokemonCenter_1F**: The move-learn screen (Fire Spin prompt) asks you to pick a move to forget with no hint of which key does what; the B-to-keep-old-moves option only shows after pressing keys twice. Clearer: a Yes/No box "Forget a move? Keep the current four?" with the move list shown.
 - **12:10 SootopolisCity_Gym_1F**: Bag screen: the pocket name is never written. Only small icons across the top (bag, ball, TM disc, heart, key) show which pocket you are in, and it is hard to tell them apart. Change: write the pocket name (ITEMS, POKé BALLS, TMs & HMs, BERRIES, KEY ITEMS) in the header bar next to the icons, and keep the list in a single column so the scroll arrow and item count are easy to read.
 
-### fire-average-2-r3x54 (8 badges, playing)
+### fire-average-2-r3x54 (8 badges, done)
 - **0:56 RustboroCity_Gym**: Bag screen (START > BAG): the pocket tabs across the top are small unlabeled icons (ball, pot, gem, key), so you must cycle through them to find Items, Key Items, or TMs. Adding a short label under the active tab, e.g. "ITEMS" or "TMs", would make it faster to find things. Otherwise the list and the description box are clear.
 - **4:51 LavaridgeTown_Gym_1F**: Quest log (START > QUESTS, SELECT in the start menu): it reads "Open 7 / Done 0" even after Badge 4 was won, and every entry still carries a NEW tag. The list shows only five lines at a time with no scroll cue beyond a thin bar, and the description box below is small. Change: mark quests done when completed (moving them to Done with a check mark), clear NEW once viewed, and show a visible scroll arrow.
 - **5:03 PetalburgCity_WallysHouse**: I looked for the DexNav after Norman (START menu: POKéDEX, POKéMON, BAG, POKéNAV, Aaa, SAVE, OPTION; POKéNAV: HOENN MAP, CONDITION, MATCH CALL, SWITCH OFF). No DexNav entry is in either, and the Pokédex only shows a plain list with "Fire caught 10/81". Change: put a DexNav entry in the START menu (or in the Pokédex's START menu) with its search for wild species, or drop the mention if it isn't in this hack.
@@ -98,7 +100,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **11:10 Underwater_SeafloorCavern**: Seafloor Cavern underwater: a stolen submarine hull blocks the only path at the top of the small cave beneath Route 128; where does the story go next?
 - **12:17 CaveOfOrigin_1F**: Legends: 'One rests in the CAVE OF ORIGIN in SOOTOPOLIS CITY' - where in the Cave of Origin is the legendary, and how do I get past B1F to B2F? Only B1F reachable by go.
 
-### fire-average-2-r3x54 (8 badges, playing)
+### fire-average-2-r3x54 (8 badges, done)
 - **1:53 RustboroCity_PokemonCenter_1F**: Where do wild Fire-type Pokémon (Vulpix, Growlithe, Slugma, Numel, Ponyta) live in early Hoenn for a monotype Fire run? Route 104 and 116 gave only Vulpix once.
 - **8:54 Route120**: How do I reach the Scorched Slab door on Route 120 (the Sky Pillar trial)? The door at Route120 (19,23) is across water north of a wall, and the walk planner says it is going round in a loop.
 

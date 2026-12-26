@@ -16,15 +16,16 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | TATE_AND_LIZA | 3 | 2 | 1.3 | 0.7 | 8.3 |
 | JUAN | 3 | 1 | 2.0 | 3.0 | 11.0 |
 | TATE_AND_LIZA rematch | 1 | 0 | - | - | - |
-| ROXANNE rematch | 2 | 2 | 1.0 | 6.5 | 0.0 |
-| FLANNERY rematch | 2 | 2 | 1.0 | 7.0 | 0.0 |
-| WATTSON rematch | 2 | 2 | 1.0 | 7.0 | 6.0 |
+| ROXANNE rematch | 3 | 3 | 1.0 | 6.7 | 0.0 |
+| FLANNERY rematch | 3 | 3 | 1.0 | 7.0 | 0.0 |
+| WATTSON rematch | 3 | 3 | 1.0 | 6.7 | 8.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
 | SIDNEY | 2 | 2 | 1.0 | 2.5 | 6.5 |
 | PHOEBE | 2 | 2 | 1.0 | 2.0 | 0.0 |
-| GLACIA | 1 | 1 | 1.0 | 1.0 | 0.0 |
-| DRAKE | 1 | 1 | 1.0 | 2.0 | 0.0 |
-| WALLACE | 1 | 1 | 1.0 | 2.0 | 0.0 |
+| GLACIA | 2 | 2 | 1.0 | 0.0 | 0.0 |
+| DRAKE | 2 | 2 | 1.0 | 1.5 | 0.0 |
+| WALLACE | 2 | 2 | 1.0 | 1.0 | 0.0 |
+| BRAWLY rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
 | NORMAN rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
 
 ## fire-average-0-r3x54
@@ -164,6 +165,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+4 above; before: 14 wild, 24 trainers, 90 min)
   - CHARIZARD:53 CENTISKORCH:58 PYROAR:57 CAMERUPT:56 TYPHLOSION:60 SCOVILLAIN:56
   - against CORSOLA:48 CLAMPERL:46 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **WATTSON rematch, try 1: won** (+6 above; before: 12 wild, 8 trainers, 78 min)
+  - SCOVILLAIN:60 CENTISKORCH:63 CHARIZARD:57 CAMERUPT:61 PYROAR:61 TYPHLOSION:64
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 2 min)
+  - SCOVILLAIN:60 CENTISKORCH:64 CHARIZARD:58 CAMERUPT:61 PYROAR:62 TYPHLOSION:65
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **ROXANNE rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 2 min)
+  - SCOVILLAIN:60 CENTISKORCH:64 CHARIZARD:58 CAMERUPT:62 PYROAR:62 TYPHLOSION:65
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+8 above; before: 0 wild, 6 trainers, 10 min)
+  - TYPHLOSION:66 CENTISKORCH:65 CHARIZARD:58 CAMERUPT:62 PYROAR:63 SCOVILLAIN:60
+  - against MEDICHAM:56 HAWLUCHA:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
 
 ## fire-average-2-r3x54
 
@@ -227,3 +240,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **PHOEBE, try 1: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
   - DELPHOX:70 BLAZIKEN:70 SCOVILLAIN:66 DARMANITAN_STANDARD:69 TYPHLOSION_HISUI:64 HEATRAN:60
   - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (-1 above; before: 0 wild, 0 trainers, 0 min)
+  - DELPHOX:70 BLAZIKEN:70 SCOVILLAIN:67 DARMANITAN_STANDARD:69 TYPHLOSION_HISUI:65 HEATRAN:61
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - DELPHOX:70 BLAZIKEN:71 SCOVILLAIN:68 DARMANITAN_STANDARD:70 TYPHLOSION_HISUI:65 HEATRAN:61
+  - against DRAMPA:63 APPLETUN:63 DRAGONAIR:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70
+- **WALLACE, try 1: won** (+0 above; before: 0 wild, 0 trainers, 0 min)
+  - DELPHOX:71 BLAZIKEN:71 SCOVILLAIN:68 DARMANITAN_STANDARD:71 TYPHLOSION_HISUI:66 HEATRAN:62
+  - against GOREBYSS:63 DEWGONG:63 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71

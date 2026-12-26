@@ -110,3 +110,12 @@
 - [12:03, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
 - [12:03, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: DELPHOX:70 BLAZIKEN:70 SCOVILLAIN:66 DARMANITAN_STANDARD:69 TYPHLOSION_HISUI:64 HEATRAN:60. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
 - [12:07, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:08, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: DELPHOX:70 BLAZIKEN:70 SCOVILLAIN:67 DARMANITAN_STANDARD:69 TYPHLOSION_HISUI:65 HEATRAN:61. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [12:11, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:12, 8 badges, EverGrandeCity_GlaciasRoom] [12:1x, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Beat GLACIA (Dewgong, Froslass, Cloyster, Walrein, Lapras, Glalie). Next: DRAKE, then the Champion. Team healed by game between rooms.
+- [12:12, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: DELPHOX:70 BLAZIKEN:71 SCOVILLAIN:68 DARMANITAN_STANDARD:70 TYPHLOSION_HISUI:65 HEATRAN:61. Theirs: DRAMPA:63 APPLETUN:63 DRAGONAIR:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70.
+- [12:16, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:16, 8 badges, EverGrandeCity_DrakesRoom] [12:1x, 8 badges, EverGrandeCity_DrakesRoom] (auto) Beat DRAKE (Drampa, Appletun, Dragonair, Druddigon, Dragonite, Salamence). Next: CHAMPION (Wallace).
+- [12:16, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: DELPHOX:71 BLAZIKEN:71 SCOVILLAIN:68 DARMANITAN_STANDARD:71 TYPHLOSION_HISUI:66 HEATRAN:62. Theirs: GOREBYSS:63 DEWGONG:63 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71.
+- [12:21, 8 badges, EverGrandeCity_HallOfFame] [12:1x, 8 badges] Beat CHAMPION WALLACE (Gorebyss, Dewgong, Ludicolo, Seaking, Milotic, Gyarados). Hall of Fame reached. Run complete.
+- [12:22, 8 badges, LittlerootTown_BrendansHouse_2F] [12:2x, 8 badges, BrendansHouse_2F] RUN OVER: Hall of Fame reached (play time 12:23), Champion Wallace beaten, credits seen. Save continues post-game at Brendan's house.
