@@ -1,1 +1,3 @@
 - [0:41, 1 badges, Route116] Team Aqua thief fled east on Route 116; the road to Verdanturf (exit down) says there is no way yet. Where does the story go next?
+- [7:55, 7 badges, SootopolisCity_PokemonCenter_1F] After the Route 128 rain event, how do I reach Wallace in the Cave of Origin from Sootopolis City? The quest says DIVE on Route 126 into Sootopolis, but the Sootopolis map is underwater and I can't path to Wallace.
+- [7:56, 7 badges, SootopolisCity] In Sootopolis City, after healing, the quest says find Wallace in the Cave of Origin, but no path exists from town. Which person or spot triggers the next story step?

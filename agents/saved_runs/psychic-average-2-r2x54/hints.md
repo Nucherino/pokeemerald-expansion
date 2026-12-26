@@ -1,2 +1,3 @@
 - [1:39, 2 badges, SlateportCity_OceanicMuseum_1F] Dock asked me to take Devon Goods to Captain Stern, who he said was at the Oceanic Museum, but Stern is not on the museum floors I checked (1F and 2F); I need to find where Stern is.
 - [7:45, 7 badges, SeafloorCavern_Entrance] In SeafloorCavern (after diving on Route 128), I cannot find where Team Aqua's leader Archie or the next step is; the cavern rooms have boulders and water currents and I can't tell which way leads on.
+- [8:50, 8 badges, Underwater_Route128] Legends quest: the Desert Ruins door on Route 111 is blocked. The quest says what opens the sealed ruins is under the sea, DIVE on Route 134, but I dove to Underwater Route 128 and found no key item. Where is the dark patch to dive, and what opens the ruins?

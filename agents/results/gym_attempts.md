@@ -14,6 +14,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 2 | 1.3 | 2.7 | 0.0 |
 | WINONA | 3 | 3 | 1.0 | -0.7 | 11.0 |
 | TATE_AND_LIZA | 3 | 0 | 2.7 | 5.0 | 5.3 |
+| JUAN | 3 | 3 | 1.0 | 1.7 | 16.0 |
 
 ## psychic-average-0-r2x54
 
@@ -44,6 +45,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 2: won** (+5 above; before: 0 wild, 0 trainers, 9 min)
   - GRUMPIG:54 ALAKAZAM:50 HYPNO:48 MEDICHAM:46 GOTHITELLE:49 HYPNO:48
   - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: won** (+2 above; before: 7 wild, 23 trainers, 71 min)
+  - ESPEON:53 ALAKAZAM:54 HYPNO:52 MEDICHAM:50 GOTHITELLE:52 GRUMPIG:60
+  - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
 
 ## psychic-average-1-r2x54
 
@@ -80,6 +84,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 4: won** (+6 above; before: 0 wild, 0 trainers, 9 min)
   - MEOWSTIC_M:48 HATTERENE:45 SLOWPOKE_GALAR:47 HYPNO:49 LUNATONE:50 GRUMPIG:55
   - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: won** (+2 above; before: 29 wild, 39 trainers, 110 min)
+  - MEOWSTIC_M:55 HATTERENE:54 SLOWPOKE_GALAR:53 HYPNO:55 LUNATONE:57 GRUMPIG:60
+  - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
 
 ## psychic-average-2-r2x54
 
@@ -110,3 +117,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 2: won** (+4 above; before: 0 wild, 0 trainers, 8 min)
   - GRUMPIG:53 GRUMPIG:50 MIME_JR:46 SLOWPOKE_GALAR:45 REUNICLUS:49 GARDEVOIR:45
   - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: won** (+1 above; before: 12 wild, 29 trainers, 69 min)
+  - GARDEVOIR:52 GRUMPIG:55 MIME_JR:52 SLOWPOKE_GALAR:50 REUNICLUS:54 GRUMPIG:59
+  - against CRAWDAUNT:57 LUDICOLO:57 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
