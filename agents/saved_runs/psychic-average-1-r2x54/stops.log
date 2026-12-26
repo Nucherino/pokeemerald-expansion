@@ -1,0 +1,1 @@
+noway 7933 MauvilleCity_PokemonCenter_1F {'index': 0, 'local': 255, 'x': 7, 'y': 4, 'elevation': 3, 'facing': 2, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='Lavaridge Town' target=('maps', {'LavaridgeTown'}, 'Lavaridge Town') party=[('HYPNO', 86), ('KIRLIA', 54), ('HATTREM', 67), ('SPOINK', 80), ('SLOWPOKE_GALAR', 87), ('MEOWSTIC_M', 75)]

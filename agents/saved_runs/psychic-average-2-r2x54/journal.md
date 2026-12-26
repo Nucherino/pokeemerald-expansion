@@ -16,3 +16,20 @@
 - [1:22, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: SABLEYE:16. Party: SPOINK:20 DUOSION:19 SPOINK:18 RALTS:17.
 - [1:24, 2 badges, GraniteCave_B1F] (auto) Caught: MIME_JR:16. Party: RALTS:17 DUOSION:19 SPOINK:19 SPOINK:20 MIME_JR:16.
 - [1:25, 2 badges, GraniteCave_StevensRoom] [1:30, 2 badges] Delivered Mr Stone's letter to Steven in Granite Cave; got TM68 Zen Headbutt (taught to Duosion). Caught Mime Jr L16 in Granite Cave. Sableye (Dark/Ghost) beat team; psychic moves useless vs Dark. Next: Mauville / Wattson (Route 110 side) - need Surf via Briney or Route 106 ways.
+- [1:39, 2 badges, SlateportCity_SternsShipyard_1F] Took over at 1:39 in SlateportCity_SternsShipyard. 2 badges. Team: Spoink L22, Duosion L20, Spoink L20, Ralts L19, Mime Jr L18. Heading to Mauville for Wattson (badge 3).
+- [1:52, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: BUTTERFREE:18 SLOWBRO_GALAR:18 GALLADE:20. Party: SPOINK:25 DUOSION:24 SPOINK:23 KIRLIA:21 MIME_JR:21.
+- [1:53, 2 badges, Route110] (auto) Caught: SLOWPOKE_GALAR:21. Party: SPOINK:25 DUOSION:24 SPOINK:23 KIRLIA:21 MIME_JR:21 SLOWPOKE_GALAR:21.
+- [1:56, 2 badges, Route110] (auto) Caught: MEDITITE:22. Party: DUOSION:25 SPOINK:26 SPOINK:24 KIRLIA:22 MIME_JR:23 SLOWPOKE_GALAR:22.
+- [2:09, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SPOINK:28 MIME_JR:26 SPOINK:26 KIRLIA:25 DUOSION:26 SLOWPOKE_GALAR:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:13, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SPOINK:28 MIME_JR:26 SPOINK:27 KIRLIA:25 DUOSION:27 SLOWPOKE_GALAR:26. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:14, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25. Party: SPOINK:28 MIME_JR:26 SPOINK:27 KIRLIA:25 DUOSION:27 SLOWPOKE_GALAR:26.
+- [2:14, 2 badges, MauvilleCity_PokemonCenter_1F] [2:14, 2 badges, MauvilleCity_PokemonCenter_1F] Lost to Wattson (Magneton Steel resists psychic; Shock Wave one-shot a 16HP Slowpoke; Duosion died to Shock Wave at 30HP). Healed. Plan: retry Wattson with full team, playing turn by turn; lead Spoink L28 / Duosion.
+- [2:15, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: SPOINK:28 MIME_JR:26 SPOINK:27 KIRLIA:25 DUOSION:27 SLOWPOKE_GALAR:26. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:19, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:19, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SPOINK:29 MIME_JR:27 SPOINK:27 KIRLIA:25 DUOSION:28 SLOWPOKE_GALAR:26.
+- [2:20, 3 badges, MauvilleCity_PokemonCenter_1F] [2:20] Badge 3 (Wattson) won on try 2. Team: Spoink L29, Mime Jr L27, Spoink L27, Kirlia L25, Duosion L28, Slowpoke Galar L26. Next: Team Magma blocks road to Lavaridge; follow them via Fiery Path to Fallarbor, then Meteor Falls on Route 114.
+- [3:01, 3 badges, MauvilleCity_PokemonCenter_1F] [3:00] Beat Maxie on Mt Chimney (Mightyena Dark immune to psychic: used Kirlia Draining Kiss, then Spoink Power Gem). Spoink evolved to Grumpig L32. Team: Grumpig L34, Mime Jr L30, Grumpig L32, Kirlia L28, Duosion L31, Slowpoke Galar L30 (learned Surf). Next: Flannery, Lavaridge Gym (badge 4). Note: heal flew me to Mauville oddly once.
+- [3:12, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DUOSION:32 MIME_JR:31 GRUMPIG:32 KIRLIA:29 GRUMPIG:35 SLOWPOKE_GALAR:30. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:15, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:15, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DUOSION:32 MIME_JR:31 GRUMPIG:33 KIRLIA:29 GRUMPIG:36 SLOWPOKE_GALAR:30.
+- [3:16, 4 badges, LavaridgeTown_Gym_1F] [3:10] Badge 4 (Flannery) won. Team: Duosion L32, Mime Jr L31, Grumpig L32, Kirlia L29, Grumpig L35, Slowpoke Galar L30 (Surf). Got TM99 Overheat. Next: Badge 5 (Norman, Petalburg) via Rustboro/Route 104 etc. Check state Next.

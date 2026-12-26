@@ -1,58 +1,74 @@
-# Agent reports, Dec 26 05:52
+# Agent reports, Dec 26 06:07
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (1)
 
-### psychic-average-0-r2x54 (2 badges, playing)
+### psychic-average-0-r2x54 (5 badges, playing)
 - **1:36 Route110**: On Route 110, the battle screen showed a wild MIME JR. (Lv21), but the catch that followed reported "WINGULL Lv21: caught" and sent it to the PC because it isn't Psychic. The sprite and the caught Pokémon did not match, and Mime Jr. was gone afterwards.
 
-## Issues (6)
+## Issues (9)
 
-### psychic-average-0-r2x54 (2 badges, playing)
+### psychic-average-0-r2x54 (5 badges, playing)
 - **1:05 Route104**: On Route 104 a wild Poochyena (Dark, Lv16) with Roar and Bite beat a Psychic team: Psychic moves do nothing to Dark and Bite is super effective on Psychic, so the team has only Normal moves (Pound/Headbutt) to answer it. Psychic-monotype routes need more Psychic-compatible answers or a clearer warning about Dark types.
+- **2:42 Route113**: Wild INKAY is listed as a Psychic type for me (monotype run), but its Pokédex page shows DARK/PSYCHIC, so it is not pure Psychic. Either the monotype rule or the Dex type is off for it; the game counted it as one of my type.
+- **3:44 PetalburgCity_PokemonCenter_1F**: Monotype Psychic has x0 against every Dark type (type_chart PSYCHIC vs DARK = x0), and Team Aqua's Shelly uses Mightyena and Sharpedo: our Psychic attacks do nothing to them. Only the Fighting moves from Meditite and the Rock Power Gem can hurt them, so the team needs a Fighting/Rock answer or the Route 119 Weather Institute admin is a near wall. Suggest a Fighting or Rock TM, or a Dark-resist helper, in the Mart or the Institute.
 
-### psychic-average-1-r2x54 (2 badges, playing)
+### psychic-average-1-r2x54 (5 badges, playing)
 - **0:12 OldaleTown_PokemonCenter_1F**: On Route 102 the trainer CALVIN (Poochyena L5) beat my Lv7 Psychic Hatenna in 9 turns. Psychic is immune to Dark (type chart: PSYCHIC vs DARK x0), so my Confusion did nothing and I had only Normal Pound. A Psychic monotype has no real answer to Dark-type trainers early on, and no balls or Pokémon of other types to fall back on. Maybe give Psychic-monotype runs a Pokémon or move that hits Dark, or an earlier catch option.
 - **1:12 GraniteCave_B1F**: The type chart has PSYCHIC vs PSYCHIC at x0.5 (type_chart confirms), so Psychic moves are "not very effective" on every Psychic-type foe. For a Psychic monotype run that is a big handicap: Psychic-type wild Pokémon like Smoochum are hard to hurt. Also, I ran out of Poké Balls (3 thrown at a Smoochum) with no way to buy more here in Granite Cave.
 - **1:36 SlateportCity_PokemonCenter_1F**: Rival WALLY at the Mauville gym gate: his Butterfree (Bug/Psychic, Lv18) resists every Psychic move, and its Signal Beam is super effective, so a full all-Psychic team of L19-25 was swept after one heal. Fair as a monotype challenge, but there is little counterplay before the third badge, and the rival fight starts right after a long walk through trainers, so it feels harsh.
 - **1:46 SlateportCity_PokemonCenter_1F**: Rival WALLY at the Mauville gym door (Butterfree L18 Bug/Psychic, Slowbro-Galar, Gallade L20) beat a team of Drowzee 25, Spoink 25, Hattrem 22, Kirlia 20, Slowpoke-Galar 21, Espurr 21. Butterfree's Signal Beam is 2x on every Psychic here and it one-shot Hattrem and Espurr, and Giga Drain kept healing it; our Psychic moves hit it at 0.5x, so only Normal moves (Headbutt, Covet) do real damage. Lost twice now. Feels very hard for a monotype run with no Bug/Dark answer.
 
-### psychic-average-2-r2x54 (2 badges, playing)
+### psychic-average-2-r2x54 (5 badges, playing)
 - **1:23 DewfordTown_PokemonCenter_1F**: Granite Cave: a wild Sableye (Dark/Ghost, Lv16) beat my whole psychic team in a catch attempt for a Drowzee. Psychic moves do nothing to Dark, and Ghost and Dark are the big gaps for a psychic monotype; the team has only Ralts's Draining Kiss to hit back. Maybe give psychic types a way past Dark/Ghost early (a TM, or a Drowzee/Gastly-line spot earlier) or make the monotype note clearer in the cave.
+- **1:52 MauvilleCity_PokemonCenter_1F**: Rival Wally's Gallade (L20, Psychic/Fighting, Leaf Blade/Sacred Sword) one-shot our L21 Kirlia (49 HP) and took most of a L23 Spoink in one hit, while our Psychic moves barely scratch it (Psychic is resisted by Psychic and Fighting-type attacks are halved vs Psychic). Team has almost no way to hurt Mauville's Wally at this level; felt like a wall, not a fair rival fight. Lost 1 of 5 to Wally before the Wattson gym.
 
 ## Ideas (0)
 
-## Reviews (5)
+## Reviews (14)
 
-### psychic-average-0-r2x54 (2 badges, playing)
+### psychic-average-0-r2x54 (5 badges, playing)
 - **0:41 RustboroCity_Gym**: 6/10. The first stretch was fun: Abra evolving into Kadabra, catching a Psychic Drowzee on Route 116, and the Exp Share spreading XP kept the team moving. Psychic monotype is thin though: Dark types (Poochyena on Route 116) are immune to every Psychic move, so a Dark wild Pokémon can beat the team with only Pound and Growl to hit back. Roxanne's Rock team is neutral to Psychic, so the team had to be levelled to about L18 to beat her, and the first loss at L14 came from being underlevelled. The team looks good and Psybeam on Spoink was the best move against the gym; Kadabra's Pound and Confusion are weak, and the team lacks a physical or non-Psychic move for Dark and Rock types without a TM.
 - **1:11 DewfordTown_PokemonCenter_1F**: 8/10. Beating Brawly with a Drowzee after Mienfoo's Fake Out and U-turn was a fair, tense fight, and the Knuckle Badge moment reads well. The stretch from Rustboro to Dewford is a bit grindy: the wild Pokémon are weak and the team stays thin until you catch enough Psychic types. Psychic is a strong, fun type, with Confusion, Psybeam and Kadabra's Psycho Cut, but a monotype team with only three members felt fragile against the fighting bosses. Dark types like Poochyena are immune to Psychic, which is a real pinch in this run.
+- **2:10 MauvilleCity_Gym**: 6/10. Fun to catch a Psychic team (Hypno, Kadabra, Spoink, Gothita, Meditite) and the Steven letter and Devon Parts errands give a good story thread. The stretch dragged with Wally in Mauville losing repeatedly on auto (Gallade, Slowbro Galar, Butterfree) and the auto battles felt poor. Wattson's Manectric felt punishing: Howl stacked Attack, Thunder Wave paralysed my team, and Quick Attack finished a 39-HP Kadabra; monotype Psychic had no good answer to Electric/Steel (Magneton resists Psychic), so the team felt strong on paper but fragile against the bosses.
+- **3:13 LavaridgeTown_PokemonCenter_1F**: 8/10: the psychic-only team feels strong against Flannery, with Grumpig's Power Gem covering the Fire types and the Hypnos and Kadabra carrying the rest. Auto-battle handled a gym leader fine. Badge 4 done.
 
-### psychic-average-1-r2x54 (2 badges, playing)
+### psychic-average-1-r2x54 (5 badges, playing)
 - **0:31 RustboroCity_Gym**: 6/10. Beating Roxanne with a pure Psychic team was satisfying, and Confusion carried through Rock types, though Hatenna and Drowzee fell fast to Take Down and Rock Throw. The early game dragged a bit with Poochyena-style trainers that our type can't touch (Dark immune), so the team felt fragile until Spoink learned Psybeam. A wider Psychic-type roster on the routes would make the run feel more powerful against bosses.
 - **0:58 DewfordTown_Gym**: 6/10. The Dewford gym run was fun: the five trainers before Brawly and the Fighting-type gym leader give a satisfying punch-up with Psychic, and Brawly's team felt like a real test. It dragged a little in the long stretch of Route 104/Rusturf-type trips, and the Psychic monotype leans on Confusion and Psybeam with very few other moves, so later trainers' Dark moves (Knock Off, Fake Out-style tricks) hit hard. Our team felt powerful when levelled up, but the lineup is thin in move variety and Ralts/Hatenna went down fast to Dark coverage. Exp Share keeps everyone levelling, which is nice.
+- **2:12 MauvilleCity_PokemonCenter_1F**: 8/10 so far: the monotype concept is fun, and the Mauville gate rival fight and the Mauville gym (with its rigged doors and trainer lineup) felt like a proper step up. Bosses were beatable with auto-play once the team was healed, but the rival fight at the Mauville gate wiped the whole team the first time, which felt steep. Psychic/Fairy variety is thin, so catching off-type helpers from the PC aide matters a lot.
+- **3:12 LavaridgeTown_PokemonCenter_1F**: 8/10. The mono-Psychic rule makes every team feel distinct: Hypno, Grumpig, Meowstic and Galarian Slowpoke are fun to raise, and Flannery's fire team fell to a Psychic squad with some care. The friction is in the trips: Wally at the Mauville gate and the Pokémon Centers often send you to a far town to heal, and Psychic-only options get thin against Fire and Dark bosses. Maxie's Mightyena/Camerupt team was a fair fight for a level 30 psychic team. Good pacing between Badges.
+- **3:44 PetalburgCity_WallysHouse**: 6/10. Fun to watch the Psychic team grow, and the Norman fight with Slaking felt like a real test. It dragged in places: a full heal trip and a first loss to Norman cost time, and Slaking's Dark-type Feint Attack hit almost every Psychic on my team super effectively, which felt unfair for a mono-Psychic run with few options (no Dark or Fighting coverage in reach). Bosses felt strong enough to make my team work for it, but Hypno went down to one hit, so the balance between speed and bulk is tight. Story beats after the badge (Wally's dad, HM Surf) were nice and clear.
 
-### psychic-average-2-r2x54 (2 badges, playing)
+### psychic-average-2-r2x54 (5 badges, playing)
 - **1:17 DewfordTown_Gym**: 6/10. The stretch from Petalburg to Dewford was fun in bursts: the Route 116 loss and the Rusturf Tunnel catches made the team feel like it mattered. But the psychic monotype pool is thin early, so the team leaned on Spoink and Solosis with weak move sets (Confusion and Psybeam only), and the Sarah loss came from that. Against Brawly's Fighting team, Psychic types were strong on paper, and Spoink at Lv18 cleaned up his four Pokémon with Psybeam. It felt powerful against Brawly, but the early routes need more psychic options to keep the team from feeling thin.
+- **2:19 MauvilleCity_Gym**: 6/10. The Psychic-only restriction gives a clear identity, and the Dewford and Mauville gyms felt like real tests, but the team struggles against Steel and Electric bosses because Psychic is resisted by Steel and nothing hits Magneton hard. Wattson's Magneton Shock Wave did about 45 damage per hit, one-shotting Slowpoke after 43 damage and killing Duosion at 30 HP, so the mid-game gym felt like a wall that needed grinding. Winning came from a fresh Spoink, a Hypnosis/Confusion chip, and a lucky Mime Jr finish. The team looks charming and the Exp. Share keeps everyone levelling, but the Steel resistances make the team feel less powerful than the boss lineups warrant.
+- **2:37 FallarborTown**: 6/10 Badge 3 (Wattson) took two tries: the first loss came from Magneton and Shock Wave, and the second, with the team healed and played turn by turn, was won. Psychic types are fragile against this gym's Steel and Electric mix, so the team needed careful play, which felt fair but a little punishing. The team of Spoink, Duosion, Mime Jr and Kirlia felt decent against bosses once leveled, but took a lot of grinding to get there. Finding the next step was clear from the quest log.
+- **3:16 LavaridgeTown_Gym_1F**: 8/10 Badge 4 (Flannery) was won with the whole team, Duosion, Grumpig and Slowpoke fainting along the way to the gym and then in the fight. The Magma story chase (Meteor Falls, Mt Chimney, Maxie) is a good run of set pieces. Mightyena's Dark typing made Psychic useless, which was a fun puzzle that Draining Kiss and Power Gem solved. Psychic team felt strong once leveled, though it needs healing between fights.
+- **3:28 PetalburgCity_Mart**: 8/10 Psychic monotype has a clear identity: Spoink, Grumpig, Gardevoir and Mime Jr. feel strong, and the type chart gives a reason to build around them. Wattson and Flannery were fair fights that needed a second look, and Maxie's Dark Mightyena showed the monotype's limits in a fun way. Norman was fine, but auto-played battles keep wiping the party, so the team feels fragile without turn-by-turn play. Walking between towns is long without Fly, but Fly and Surf made the middle of the run smooth.
 
-## Screens and menus (4)
+## Screens and menus (8)
 
-### psychic-average-0-r2x54 (2 badges, playing)
+### psychic-average-0-r2x54 (5 badges, playing)
 - **1:11 DewfordTown_PokemonCenter_1F**: The PC main menu (Aaa's PC, opened from a Pokémon Center) lists only ITEM STORAGE, MAILBOX and TURN OFF, with no entry for Pokémon boxes, so a player can't tell where to store or swap Pokémon. The change: add a clearly labelled "POKéMON STORAGE" entry at the top, and show the menu in the game's white card style with a small Poké Ball icon. The text box under it says "What would you like to do?" and a box-less choice can't be read without guessing.
+- **3:13 LavaridgeTown_PokemonCenter_1F**: The review prompt rejected a score with no clear reason first: the tool says 7 is not allowed, but the text I wrote contained '7/10' inside a sentence, which was confusing. Clearer: state the allowed scores in the prompt itself.
 
-### psychic-average-1-r2x54 (2 badges, playing)
+### psychic-average-1-r2x54 (5 badges, playing)
 - **0:31 RustboroCity_Gym**: Trainer card: clean and readable (name, money, Pokédex count, time, badge slots). Small nit: money is shown with the Pokémon ₽ sign here while the state/menus use ¥, so the currency symbol looks inconsistent; one symbol everywhere would be clearer. Otherwise good as it is.
 - **0:58 DewfordTown_Gym**: Start menu: the trainer card entry is labelled with the player's name ("Aaa") instead of "TRAINER" or "CARD", so it is not obvious what it opens. The menu is otherwise readable, but a label like "TRAINER CARD" and a few icons next to each entry would make it quicker to scan. Also the SAVE/OPTION entries sit in the same list with no separation.
+- **2:12 MauvilleCity_PokemonCenter_1F**: The battle report after auto-play lists fainted Pokémon but not the level changes or move learns clearly; the party summary would be clearer if the state showed the HP bar as well as the numbers after each fight.
+- **3:12 LavaridgeTown_PokemonCenter_1F**: The Pokémon Center heal routine flies you to the nearest town by Fly rather than the Center closest on foot (from Mt. Chimney it flew to Mauville, and from Route 112 it flew to Fallarbor), with no sign of why. Clearer: show which Center will be used and the walk cost before flying.
+- **3:44 PetalburgCity_WallysHouse**: Bag screen: the pocket tabs are small grey-and-pink icons across the top, and the active one is only marked by a faint highlight, so it is hard to tell which pocket you are in or how many there are without pressing LEFT/RIGHT. Pocket names only appear in the title bar when you switch. Suggest bigger labelled tabs (ITEMS, BALLS, TMs, KEY ITEMS) with the active one clearly filled, and a pocket count, so the bag can be used with fewer presses. The white cards and the pocket graphic are otherwise clean.
 
-### psychic-average-2-r2x54 (2 badges, playing)
+### psychic-average-2-r2x54 (5 badges, playing)
 - **1:17 DewfordTown_Gym**: Party screen (START > POKéMON, then the list): the cards are clear, but the Pokédex and the menu are hard to leave. START from the Pokédex list opens a small menu that is easy to misread, and B does not close the Pokédex; you need START then CLOSE POKéDEX. Also the Pokémon menu shows FLASH as a blue option even though the Knuckle Badge was only just earned; it would help to show the field move list with a clear name. Change: make B close the Pokédex from the list, and show the Badge-unlocked moves as a plain line in the menu.
 
 ## Lost, and asked for help (2)
 
-### psychic-average-1-r2x54 (2 badges, playing)
+### psychic-average-1-r2x54 (5 badges, playing)
 - **0:41 Route116**: Team Aqua thief fled east on Route 116; the road to Verdanturf (exit down) says there is no way yet. Where does the story go next?
 
-### psychic-average-2-r2x54 (2 badges, playing)
+### psychic-average-2-r2x54 (5 badges, playing)
 - **1:39 SlateportCity_OceanicMuseum_1F**: Dock asked me to take Devon Goods to Captain Stern, who he said was at the Oceanic Museum, but Stern is not on the museum floors I checked (1F and 2F); I need to find where Stern is.
 
