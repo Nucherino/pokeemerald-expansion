@@ -1,3 +1,4 @@
 - [1:29, 2 badges, SlateportCity_SternsShipyard_1F] Quest says deliver DEVON GOODS to CAPT. STERN, who Dock says is at the OCEANIC MUSEUM, but Stern is not visible in the museum 1F or 2F after the Team Aqua fight; where is Captain Stern?
 - [6:09, 6 badges, LilycoveCity] Mossdeep route is blocked by a Team Aqua Wailmer in the water at Lilycove, and the quest log says to clear Team Aqua's hideout first; I can't find where that hideout is or what opens it.
 - [7:41, 7 badges, RusturfTunnel] The quest log says KLEFKI is waiting in RusturfTunnel for the Sky Pillar trials, but I see no Klefki on the map.
+- [10:33, 7 badges, NewMauville_Entrance] The New Mauville entrance door (NewMauville_Entrance, north door at 4,1) says "The door is locked" and Aggron's trial is inside NewMauville_Inside; how do I get in?

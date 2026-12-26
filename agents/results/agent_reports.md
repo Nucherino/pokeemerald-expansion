@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 09:07
+# Agent reports, Dec 26 09:22
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -78,7 +78,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:40 FortreeCity_Gym**: PokéNav > HOENN MAP (full view): the map shows only small dots and icons for towns, and the name box at the bottom is the only label, so you cannot tell which dot is a Gym, a Pokémon Center or where you are without zooming. Change: label the towns on the full map (or mark your current position and the next Gym) and keep the zoom as it is.
 - **9:24 SootopolisCity_Gym_1F**: Start menu: clean white card with dark text, easy to read. One small thing: the QUESTS entry only appears as a tiny label at top-left with a SELECT hint, so it is easy to miss. A short icon per entry, or a bigger QUESTS button, would make the quest log easier to find.
 
-## Lost, and asked for help (16)
+## Lost, and asked for help (17)
 
 ### steel-average-0-r2x54 (8 badges, done)
 - **8:19 SeafloorCavern_Room7**: In Seafloor Cavern (Team Aqua hideout under the sea), the quest log still says to dive on Route 128, and I can't find Archie / Kyogre; which room holds the Archie/Kyogre fight and how do I reach it?
@@ -92,6 +92,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:29 SlateportCity_SternsShipyard_1F**: Quest says deliver DEVON GOODS to CAPT. STERN, who Dock says is at the OCEANIC MUSEUM, but Stern is not visible in the museum 1F or 2F after the Team Aqua fight; where is Captain Stern?
 - **6:09 LilycoveCity**: Mossdeep route is blocked by a Team Aqua Wailmer in the water at Lilycove, and the quest log says to clear Team Aqua's hideout first; I can't find where that hideout is or what opens it.
 - **7:41 RusturfTunnel**: The quest log says KLEFKI is waiting in RusturfTunnel for the Sky Pillar trials, but I see no Klefki on the map.
+- **10:33 NewMauville_Entrance**: The New Mauville entrance door (NewMauville_Entrance, north door at 4,1) says "The door is locked" and Aggron's trial is inside NewMauville_Inside; how do I get in?
 
 ### steel-average-2-r2x54 (8 badges, done)
 - **7:56 SeafloorCavern_Room5**: In Seafloor Cavern (rooms 1-7 explored, boulders and grunts beaten), I cannot find Archie or the way to the deep room where Kyogre is; the quest log only says dive to Seafloor Cavern.
