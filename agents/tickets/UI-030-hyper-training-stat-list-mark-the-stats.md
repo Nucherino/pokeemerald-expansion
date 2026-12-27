@@ -2,7 +2,7 @@
 id: UI-030
 team: ui
 title: Hyper Training stat list: mark the stats that are already at their best
-status: open
+status: approved
 needs_owner: yes
 size: small
 seen: 6
@@ -19,3 +19,4 @@ Each line of the list says where the stat stands, for example "SP. ATK  MAX" for
 
 ## Log
 - Round 4 (Dec 27): filed as an upgrade.
+- Dec 27: the owner said yes ("Ya build G H I").

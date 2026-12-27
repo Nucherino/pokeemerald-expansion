@@ -2,19 +2,22 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Approved (7)
+## Approved (10)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [TLS-068](TLS-068-go-hands-back-still-on-the-way-again-and.md) | tools | `go` hands back 'Still on the way' again and again with no sign of where it is (TLS-060 left over) | 92 | normal |  |
+| [UI-030](UI-030-hyper-training-stat-list-mark-the-stats.md) | ui | Hyper Training stat list: mark the stats that are already at their best | 6 | small | **yes** |
 | [TXT-027](TXT-027-maxie-s-an-error-battle-line-reads-like.md) | text | Maxie's 'An error.' battle line reads like an error message | 3 | small | **yes** |
 | [BAL-018](BAL-018-rival-on-route-110-lower-for-the-types-s.md) | balance | Rival on Route 110: lower for the types she walls (Normal, Fighting, Ghost, Grass) | 1 | small | **yes** |
 | [BAL-019](BAL-019-gym-rematches-about-four-levels-higher.md) | balance | Gym rematches about four levels higher | 1 | small | **yes** |
 | [BAL-020](BAL-020-glacia-two-levels-higher.md) | balance | Glacia two levels higher | 1 | small | **yes** |
+| [BAL-021](BAL-021-the-rival-heals-the-player-s-team-before.md) | balance | The rival heals the player's team before her ambush on Route 119 | 1 | small |  |
+| [BUG-014](BUG-014-the-credits-parade-shows-the-base-form-n.md) | bugs | The credits parade shows the base form, not your regional form | 1 | small |  |
 | [TXT-028](TXT-028-the-mentor-speaks-after-a-loss-to-the-ri.md) | text | The mentor speaks after a loss to the rival, as after a Gym | 1 | normal | **yes** |
 | [UI-031](UI-031-totem-den-its-own-small-map-entered-thro.md) | ui | Totem Den: its own small map, entered through a gap in the trees on Route 118 | 1 | hard |  |
 
-## Open (13)
+## Open (11)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -23,11 +26,9 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-077](TLS-077-beside-maxie-in-the-magma-hideout-heal-a.md) | tools | Beside Maxie in the Magma Hideout, `heal` and `go` to a Pokemon Center say Maxie blocks the way | 68 | normal |  |
 | [TLS-075](TLS-075-the-players-tools-misread-game-text-stat.md) | tools | The players' tools misread game text: stat padding, POKéBLOCK, ORANGE MAIL | 11 | small |  |
 | [TLS-079](TLS-079-catch-answers-not-caught-after-a-catch-t.md) | tools | `catch` answers 'NOT caught' after a catch that worked, when another battle follows at once | 11 | small |  |
-| [UI-030](UI-030-hyper-training-stat-list-mark-the-stats.md) | ui | Hyper Training stat list: mark the stats that are already at their best | 6 | small | **yes** |
 | [SPR-012](SPR-012-alolan-dugtrio-steel-s-back-picture-is-s.md) | sprites | Alolan Dugtrio (Steel's) back picture is still two smooth yellow lumps | 5 | small | **yes** |
 | [TLS-080](TLS-080-go-fights-a-wild-pokemon-of-your-type-th.md) | tools | `go` fights a wild Pokemon of your type that you do not have, instead of handing it back | 5 | normal |  |
 | [ANI-031](ANI-031-aura-from-badge-6-dark-rock-and-bug-show.md) | animation | Aura from Badge 6: Dark, Rock and Bug show only a few specks beside Fire or Flying | 1 | small | **yes** |
-| [BUG-014](BUG-014-the-credits-parade-shows-the-base-form-n.md) | bugs | The credits parade shows the base form, not your regional form | 1 | small |  |
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
 | [TLS-081](TLS-081-shedinja-and-ninjask-share-a-party-numbe.md) | tools | Shedinja and Ninjask share a party number, so switching and the PC pick the wrong Pokemon | 1 | small |  |
 | [UI-029](UI-029-summary-info-page-stray-stat-names-drawn.md) | ui | Summary INFO page: stray stat names drawn across the page header (seen once) | 1 | small |  |

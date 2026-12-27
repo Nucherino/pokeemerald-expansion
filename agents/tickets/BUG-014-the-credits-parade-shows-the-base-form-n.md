@@ -2,7 +2,7 @@
 id: BUG-014
 team: bugs
 title: The credits parade shows the base form, not your regional form
-status: open
+status: approved
 needs_owner: no
 size: small
 seen: 1
@@ -19,3 +19,4 @@ Reproduce: watch the credits with a regional form in the Pokedex (run fighting-a
 Draw each number's form of the player's type where there is one (`GetMonotype`, the species' forms), else the base form.
 
 ## Log
+- Dec 27: the owner said yes ("Ya build G H I").
