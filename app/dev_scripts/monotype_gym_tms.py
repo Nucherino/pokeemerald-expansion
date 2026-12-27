@@ -40,6 +40,14 @@ WEAK = {"NORMAL": ["ROCK", "STEEL", "GHOST"], "FIGHTING": ["FLYING", "POISON", "
 AWKWARD = {"SOLAR_BEAM", "HYPER_BEAM", "GIGA_IMPACT", "FLING", "NATURAL_GIFT", "SKY_ATTACK", "FOCUS_PUNCH", "DREAM_EATER", "SELF_DESTRUCT", "EXPLOSION", "FALSE_SWIPE"}
 
 
+# The early wild kinds added on Dec 26 (BAL-015): the Badges from which the picks below count each one, None: never. Their
+# place in the tables would change the TMs of Fire, Dragon and Fairy (Fire would lose Metal Claw against Roxanne), and the
+# owner has not said yes to that. Druddigon, Sentret and Vanillite count from where they were wild before. So does Snover,
+# which changed places with Vanillite: from the start, not from the first Badge (STILL). Empty both after a yes.
+NOT_YET = {"DRUDDIGON": 1, "SENTRET": 1, "VANILLITE": 1, "SWABLU": None, "NUMEL": None, "TORKOAL": None}
+STILL = {"ICE": ["SNOVER"]}
+
+
 def number(text):
     m = re.search(r"\?\s*(\d+)", text) or re.search(r"(\d+)", text)
     return int(m.group(1)) if m else 0
@@ -71,8 +79,14 @@ def main():
     out, report, bare, steven = [], [], {}, {}
     for t in TYPES:
         base = re.findall(r"SPECIES_(\w+)", starters[t] + early[t])
+        waiting = [s for s in base if s in NOT_YET]
+        base = [s for s in base if s not in NOT_YET] + STILL.get(t, [])
         rows = [re.findall(r"SPECIES_(\w+)", row) for row in re.findall(r"\n        \{(.*)\},", segments[t])]
+        rows = [[s for s in row if s not in STILL.get(t, [])] for row in rows]
         assert len(rows) == 8, (t, len(rows))
+        for s in waiting:
+            if NOT_YET[s]:
+                rows[NOT_YET[s] - 1].append(s)
         used, picks = set(gifts[t]), []
         for g, gym in enumerate(GYMS):
             pool = [s for s in base + sum(rows[:g], []) if s in teach]

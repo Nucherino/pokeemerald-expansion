@@ -2,44 +2,43 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Approved (15)
-
-| Ticket | Team | Title | Seen | Size | Owner |
-|---|---|---|---|---|---|
-| [BAL-012](BAL-012-wallace-is-won-92-of-first-tries-target.md) | balance | Wallace is won 92% of first tries, target 70 to 75 | 118 | normal | **yes** |
-| [BAL-013](BAL-013-the-mandatory-and-early-rival-fights-are.md) | balance | The mandatory and early rival fights are lost far more often than their old targets | 117 | normal | **yes** |
-| [BAL-009](BAL-009-gym-7-tate-liza-is-much-easier-than-its.md) | balance | Gym 7, Tate & Liza, is much easier than its target | 111 | normal | **yes** |
-| [BAL-010](BAL-010-gym-8-juan-is-easier-than-its-target-mos.md) | balance | Gym 8, Juan, is easier than its target, most for bad matchups | 108 | normal | **yes** |
-| [BAL-006](BAL-006-roxanne-and-brawly-one-level-lower.md) | balance | Roxanne and Brawly one level lower | 77 | small | **yes** |
-| [BAL-015](BAL-015-several-types-feel-thin-or-weak-early-fe.md) | balance | Several types feel thin or weak early: few catches and few moves of their type | 76 | hard | **yes** |
-| [BAL-014](BAL-014-some-types-are-much-harder-than-others-a.md) | balance | Some types are much harder than others at single early Gyms | 68 | normal | **yes** |
-| [BAL-016](BAL-016-maxie-at-the-space-center-and-archie-in.md) | balance | Maxie at the Space Center and Archie in the Seafloor Cavern are beaten every time by players 8 to 11 levels above them | 50 | normal | **yes** |
-| [TXT-024](TXT-024-bosses-speak-in-the-fight-and-every-lead.md) | text | Bosses speak in the fight, and every Leader, the rival and the villains' bosses get the VS screen | 17 | hard | **yes** |
-| [TXT-025](TXT-025-after-the-second-trial-nobody-makes-the.md) | text | After the second trial nobody makes the player try their Mega: 17 of 50 players never Mega Evolved | 17 | normal | **yes** |
-| [TLS-073](TLS-073-the-tools-check-fails-by-chance-a-wild-p.md) | tools | The tools check fails by chance: a wild Pokémon walks into a trip that is meant to be undisturbed, or a wild fight ends early | 4 | small |  |
-| [BUG-012](BUG-012-a-repel-may-not-keep-away-the-wild-pok-m.md) | bugs | A Repel may not keep away the wild Pokémon that walk about, when their level was raised to the team's | 2 | small |  |
-| [ANI-030](ANI-030-hits-you-can-feel-music-that-turns.md) | animation | Hits you can feel, music that turns | 1 | normal | **yes** |
-| [TXT-026](TXT-026-the-one-that-beat-you-a-lost-boss-fight.md) | text | The one that beat you: a lost boss fight leaves nothing behind on the next try | 1 | normal | **yes** |
-| [UI-027](UI-027-your-aura-grows-with-your-badges.md) | ui | Your aura grows with your Badges | 1 | hard | **yes** |
-
-## Open (7)
+## Approved (13)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [TLS-069](TLS-069-catch-still-throws-its-balls-at-a-wild-p.md) | tools | `catch` still throws its Balls at a wild Pokémon over half HP after a weakening hit failed (TLS-057 left over) | 38 | small |  |
 | [TLS-072](TLS-072-the-move-forget-question-reaches-players.md) | tools | The move-forget question reaches players as text only, with no way to see which move goes | 23 | small |  |
 | [TLS-065](TLS-065-the-mega-hint-is-said-once-a-stone-whose.md) | tools | The Mega hint is said once: a stone whose Pokémon joins later is never given, and nothing speaks of it at a boss | 17 | normal |  |
+| [TXT-024](TXT-024-bosses-speak-in-the-fight-and-every-lead.md) | text | Bosses speak in the fight, and every Leader, the rival and the villains' bosses get the VS screen | 17 | hard | **yes** |
+| [TXT-025](TXT-025-after-the-second-trial-nobody-makes-the.md) | text | After the second trial nobody makes the player try their Mega: 17 of 50 players never Mega Evolved | 17 | normal | **yes** |
 | [TLS-062](TLS-062-small-faults-of-the-players-tools-from-r.md) | tools | Small faults of the players' tools from round 2: catch with no name takes any type, braille signs print as garbage, dropped or doubled battle lines | 12 | normal |  |
 | [TLS-068](TLS-068-go-hands-back-still-on-the-way-again-and.md) | tools | `go` hands back 'Still on the way' again and again with no sign of where it is (TLS-060 left over) | 9 | normal |  |
 | [TLS-070](TLS-070-an-explorer-walks-across-hoenn-to-the-re.md) | tools | An explorer walks across Hoenn to the rematches: should it fly when no unbeaten trainer is on the way? | 9 | small | **yes** |
-| [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
+| [TLS-073](TLS-073-the-tools-check-fails-by-chance-a-wild-p.md) | tools | The tools check fails by chance: a wild Pokémon walks into a trip that is meant to be undisturbed, or a wild fight ends early | 4 | small |  |
+| [BUG-012](BUG-012-a-repel-may-not-keep-away-the-wild-pok-m.md) | bugs | A Repel may not keep away the wild Pokémon that walk about, when their level was raised to the team's | 2 | small |  |
+| [ANI-030](ANI-030-hits-you-can-feel-music-that-turns.md) | animation | Hits you can feel, music that turns | 1 | normal | **yes** |
+| [TXT-026](TXT-026-the-one-that-beat-you-a-lost-boss-fight.md) | text | The one that beat you: a lost boss fight leaves nothing behind on the next try | 1 | normal | **yes** |
+| [UI-027](UI-027-your-aura-grows-with-your-badges.md) | ui | Your aura grows with your Badges | 1 | hard | **yes** |
 
-## Done (157)
+## Open (1)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
+| [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
+
+## Done (165)
+
+| Ticket | Team | Title | Seen | Size | Owner |
+|---|---|---|---|---|---|
+| [BAL-012](archive/BAL-012-wallace-is-won-92-of-first-tries-target.md) | balance | Wallace is won 92% of first tries, target 70 to 75 | 118 | normal | **yes** |
+| [BAL-013](archive/BAL-013-the-mandatory-and-early-rival-fights-are.md) | balance | The mandatory and early rival fights are lost far more often than their old targets | 117 | normal | **yes** |
+| [BAL-009](archive/BAL-009-gym-7-tate-liza-is-much-easier-than-its.md) | balance | Gym 7, Tate & Liza, is much easier than its target | 111 | normal | **yes** |
+| [BAL-010](archive/BAL-010-gym-8-juan-is-easier-than-its-target-mos.md) | balance | Gym 8, Juan, is easier than its target, most for bad matchups | 108 | normal | **yes** |
 | [UI-009](archive/UI-009-start-menu-quests-in-the-list-the-card-c.md) | ui | Start menu: the quest log hides on SELECT, the Trainer Card is listed under your name | 79 | small | **yes** |
+| [BAL-006](archive/BAL-006-roxanne-and-brawly-one-level-lower.md) | balance | Roxanne and Brawly one level lower | 77 | small | **yes** |
+| [BAL-015](archive/BAL-015-several-types-feel-thin-or-weak-early-fe.md) | balance | Several types feel thin or weak early: few catches and few moves of their type | 76 | hard | **yes** |
 | [ANI-015](archive/ANI-015-rock-tomb-a-flat-red-x-covers-the-target.md) | animation | Rock Tomb: a flat red X covers the target for most of a second | 69 | normal | **yes** |
+| [BAL-014](archive/BAL-014-some-types-are-much-harder-than-others-a.md) | balance | Some types are much harder than others at single early Gyms | 68 | normal | **yes** |
 | [ANI-010](archive/ANI-010-bite-a-half-second-snap-with-thin-white.md) | animation | Bite: a half-second snap with thin white teeth | 66 | normal | **yes** |
 | [TXT-012](archive/TXT-012-lost-boss-fights-give-no-hint-what-to-br.md) | text | Lost boss fights give no hint what to bring | 61 | normal | **yes** |
 | [TXT-014](archive/TXT-014-the-legends-entry-does-not-say-how-the-s.md) | text | The LEGENDS entry does not say how the sealed ruins open | 60 | small |  |
@@ -49,6 +48,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-005](archive/TXT-005-the-quest-log-points-to-legends-which-is.md) | text | The quest log points to LEGENDS, which is off the screen | 52 | small |  |
 | [TXT-006](archive/TXT-006-the-quest-log-does-not-say-magma-shuts-t.md) | text | The quest log does not say Magma shuts the road to Lavaridge | 52 | small |  |
 | [TLS-063](archive/TLS-063-the-players-cannot-mega-evolve-no-tool-g.md) | tools | The players cannot Mega Evolve: no tool gives a Mega Stone to hold or picks Mega in battle | 51 | normal |  |
+| [BAL-016](archive/BAL-016-maxie-at-the-space-center-and-archie-in.md) | balance | Maxie at the Space Center and Archie in the Seafloor Cavern are beaten every time by players 8 to 11 levels above them | 50 | normal | **yes** |
 | [TLS-037](archive/TLS-037-go-stops-at-the-pool-above-the-seafloor.md) | tools | `go` stops at the pool above the Seafloor Cavern and calls it arrived | 50 | normal |  |
 | [TLS-045](archive/TLS-045-buy-away-from-a-counter-only-says-there.md) | tools | `buy` away from a counter only says "There is no shop clerk here" | 50 | small |  |
 | [TLS-040](archive/TLS-040-go-to-pokemon-league-loops-in-ever-grand.md) | tools | `go(to="Pokemon League")` loops in Ever Grande: the rival at the League door is never met | 49 | small |  |

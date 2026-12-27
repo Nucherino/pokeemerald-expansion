@@ -2,7 +2,7 @@
 id: TLS-062
 team: tools
 title: Small faults of the players' tools from round 2: catch with no name takes any type, braille signs print as garbage, dropped or doubled battle lines
-status: open
+status: approved
 needs_owner: no
 size: normal
 seen: 12

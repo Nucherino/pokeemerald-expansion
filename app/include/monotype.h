@@ -31,7 +31,8 @@ enum MonotypeEvoResult
 };
 
 extern const u16 gMonotypeStarters[NUMBER_OF_MON_TYPES][3];
-extern const u16 gMonotypeEarlyWildMons[NUMBER_OF_MON_TYPES][2];
+#define MONOTYPE_EARLY_PICKS   4 // two for most types; empty places are SPECIES_NONE
+extern const u16 gMonotypeEarlyWildMons[NUMBER_OF_MON_TYPES][MONOTYPE_EARLY_PICKS];
 extern const u16 gMonotypeEggMons[NUMBER_OF_MON_TYPES];
 extern const u16 gMonotypeLegendaries[NUMBER_OF_MON_TYPES];
 
@@ -41,7 +42,7 @@ extern const u16 gMonotypeLegendaries[NUMBER_OF_MON_TYPES];
 #define MONOTYPE_PLACE_RARES   3
 #define MONOTYPE_RARE_PICKS    5
 #define MONOTYPE_MAX_MAP_PICKS (MONOTYPE_SEGMENT_PICKS + 2 + MONOTYPE_RARE_PICKS) // BuildPool holds all the rares in it too
-#define MONOTYPE_POOL_SIZE     (2 + NUM_BADGES * MONOTYPE_SEGMENT_PICKS + 3 + MONOTYPE_RARE_PICKS + 2) // early, picks, starters, rares, late finals
+#define MONOTYPE_POOL_SIZE     (MONOTYPE_EARLY_PICKS + NUM_BADGES * MONOTYPE_SEGMENT_PICKS + 3 + MONOTYPE_RARE_PICKS + 2) // early, picks, starters, rares, late finals
 
 struct MonotypeWildPick
 {
@@ -86,6 +87,11 @@ u32 GetMonotypeExchangeBadges(u32 type, u32 n);
 u16 RememberMonotypeExchangeMon(void);
 bool8 IsMonotypeExchangeMonSpecial(void);
 u16 DoMonotypeExchange(void);
+bool32 IsMonotypeGiftWaiting(void);
+bool8 IsMonotypeGiftHere(void);
+u16 DoMonotypeGift(void);
+bool32 IsMonotypeGiftLine(u32 type, u32 n);
+void BuildMonotypeGiftList(void);
 bool32 TryCreateMonotypeWildMon(u32 area, u32 level);
 bool32 MonotypeDexNavOpensHere(void);
 u32 GetMonotypeMapPicks(bool32 water, u16 *dst);

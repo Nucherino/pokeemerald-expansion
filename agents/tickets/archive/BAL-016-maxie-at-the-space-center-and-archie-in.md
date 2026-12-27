@@ -2,13 +2,13 @@
 id: BAL-016
 team: balance
 title: Maxie at the Space Center and Archie in the Seafloor Cavern are beaten every time by players 8 to 11 levels above them
-status: approved
+status: done
 needs_owner: yes
 size: normal
 seen: 50
 found_by: the ideas pass after round 3
 evidence: the three-round report, Ideas
-tokens: 0
+tokens: 36635
 ---
 
 ## What
@@ -19,3 +19,4 @@ Idea I2: their teams at the player's level, and a held item or two. Simulated fi
 
 ## Log
 - Dec 26, the owner's picks from the three-round report: yes to I2. Tried in the simulator first; the numbers go to the owner before it reaches dev.
+- Dec 27, built and simulated: Maxie at the Space Center Lv51 to 52 (was 42 to 44), Archie Lv47 to 50 (was 40 to 44); Sitrus Berry on both Crobat, Black Sludge on Archie's Muk. Simulated: Maxie 99 to 90%, Archie 100 to 88% (Grass 54, Fire and Fairy 71); forecast 90 and 88%. Tabitha, Steven, Shelly and Matt keep their levels. The simulator can now fight the tag battle. Checks: see BAL-006.

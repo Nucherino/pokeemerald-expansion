@@ -690,23 +690,23 @@ Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
 Mightyena
-Level: 41
+Level: 47
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Bite
 - Swagger
 - Taunt
 - Ice Fang
 
-Muk
-Level: 41
+Muk @ Black Sludge
+Level: 47
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Sludge Bomb
 - Mud Bomb
 - Disable
 - Minimize
 
-Crobat
-Level: 42
+Crobat @ Sitrus Berry
+Level: 48
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Cross Poison
 - Air Slash
@@ -714,7 +714,7 @@ IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Bite
 
 Whiscash
-Level: 40
+Level: 47
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Waterfall
 - Mud Bomb
@@ -722,7 +722,7 @@ IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Amnesia
 
 Sharpedo @ Sharpedonite
-Level: 44
+Level: 50
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Waterfall
 - Poison Fang
@@ -3290,7 +3290,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Machop
-Level: 15
+Level: 13
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_HITOSHI ===
@@ -5175,7 +5175,7 @@ AI: Basic Trainer
 Party Size: 3
 
 Geodude
-Level: 10
+Level: 8
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Tackle
 - Defense Curl
@@ -5183,7 +5183,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Rock Tomb
 
 Amaura
-Level: 11
+Level: 9
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Rock Throw
 - Take Down
@@ -5191,7 +5191,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Mist
 
 Nosepass
-Level: 13
+Level: 11
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Block
 - Harden
@@ -5199,7 +5199,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Rock Throw
 
 Geodude
-Level: 11
+Level: 9
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Magnitude
 - Rock Throw
@@ -5207,7 +5207,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Defense Curl
 
 Archen
-Level: 10
+Level: 8
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Wing Attack
 - Bulldoze
@@ -5215,7 +5215,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Quick Attack
 
 Anorith
-Level: 8
+Level: 6
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Scratch
 - Harden
@@ -5223,7 +5223,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Fury Cutter
 
 Dwebble
-Level: 8
+Level: 6
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Fury Cutter
 - Withdraw
@@ -5231,7 +5231,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Rock Polish
 
 Lileep
-Level: 11
+Level: 9
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Acid
 - Ancient Power
@@ -5239,7 +5239,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Ingrain
 
 Geodude
-Level: 10
+Level: 8
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Tackle
 - Defense Curl
@@ -5258,7 +5258,7 @@ AI: Basic Trainer
 Party Size: 4
 
 Meditite
-Level: 15
+Level: 13
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Force Palm
 - Confusion
@@ -5266,7 +5266,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Detect
 
 Mienfoo
-Level: 15
+Level: 13
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Force Palm
 - U-turn
@@ -5274,7 +5274,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Swift
 
 Machop
-Level: 15
+Level: 13
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Low Sweep
 - Knock Off
@@ -5282,7 +5282,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Bulk Up
 
 Makuhita @ Sitrus Berry
-Level: 18
+Level: 16
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Force Palm
 - Knock Off
@@ -5290,7 +5290,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Bulk Up
 
 Scraggy
-Level: 16
+Level: 14
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Low Kick
 - Payback
@@ -5298,7 +5298,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Rock Tomb
 
 Croagunk
-Level: 16
+Level: 14
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Venoshock
 - Revenge
@@ -5306,7 +5306,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Mud-Slap
 
 Tyrogue
-Level: 13
+Level: 11
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Tackle
 - Fake Out
@@ -5314,7 +5314,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Focus Energy
 
 Pancham
-Level: 13
+Level: 11
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Arm Thrust
 - Tackle
@@ -5322,7 +5322,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Work Up
 
 Meditite
-Level: 16
+Level: 14
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Psybeam
 - Rock Tomb
@@ -5330,7 +5330,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Fake Out
 
 Hawlucha
-Level: 16
+Level: 14
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Wing Attack
 - Karate Chop
@@ -5744,7 +5744,7 @@ Gender: Male
 Music: Female
 Items: Hyper Potion / Hyper Potion / Hyper Potion / Hyper Potion
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching
 Party Size: 6
 
 Claydol
@@ -5839,7 +5839,7 @@ AI: Basic Trainer
 Party Size: 6
 
 Crawdaunt @ Mystic Water
-Level: 57
+Level: 58
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Crabhammer
 - Night Slash
@@ -5847,7 +5847,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Aqua Jet
 
 Ludicolo @ Sitrus Berry
-Level: 57
+Level: 58
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Surf
 - Giga Drain
@@ -5855,7 +5855,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Ice Beam
 
 Gorebyss @ Sitrus Berry
-Level: 55
+Level: 56
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Surf
 - Psychic
@@ -5863,7 +5863,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Draining Kiss
 
 Whiscash @ Sitrus Berry
-Level: 55
+Level: 56
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Liquidation
 - Zen Headbutt
@@ -5871,7 +5871,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Earthquake
 
 Walrein @ Leftovers
-Level: 56
+Level: 57
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Surf
 - Ice Beam
@@ -5879,7 +5879,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Earthquake
 
 Kingdra @ Chesto Berry
-Level: 58
+Level: 59
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Surf
 - Dragon Pulse
@@ -5887,7 +5887,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Rest
 
 Lanturn @ Sitrus Berry
-Level: 55
+Level: 56
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Thunderbolt
 - Scald
@@ -5895,7 +5895,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Confuse Ray
 
 Mantine @ Sitrus Berry
-Level: 55
+Level: 56
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Air Slash
 - Scald
@@ -5903,7 +5903,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Confuse Ray
 
 Corsola
-Level: 50
+Level: 51
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Power Gem
 - Headbutt
@@ -5911,7 +5911,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Refresh
 
 Clamperl
-Level: 48
+Level: 49
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Water Gun
 - Iron Defense
@@ -5919,7 +5919,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Confuse Ray
 
 Tentacruel
-Level: 55
+Level: 56
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Sludge Bomb
 - Surf
@@ -5927,7 +5927,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Acid Spray
 
 Ludicolo
-Level: 56
+Level: 57
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Surf
 - Giga Drain
@@ -5935,7 +5935,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Ice Beam
 
 Azumarill @ Sitrus Berry
-Level: 55
+Level: 56
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Play Rough
 - Aqua Tail
@@ -5943,7 +5943,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Rollout
 
 Lapras @ Leftovers
-Level: 55
+Level: 56
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Ice Beam
 - Surf
@@ -6806,7 +6806,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Geodude
-Level: 11
+Level: 9
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Tackle
 - Rock Throw
@@ -6821,11 +6821,11 @@ Double Battle: No
 AI: Check Bad Move
 
 Geodude
-Level: 10
+Level: 8
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Dwebble
-Level: 10
+Level: 8
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_JOEY ===
@@ -7075,17 +7075,17 @@ Gender: Male
 Music: Male
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer / Ace Pokemon
+AI: Basic Trainer / Ace Pokemon / Smart Switching
 Mugshot: Yellow
 Party Size: 6
 
-Wailord @ Sitrus Berry
+Wailord @ Choice Scarf
 Level: 66
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Water Spout
-- Body Slam
+- Surf
 - Ice Beam
-- Heavy Slam
+- Earthquake
 
 Tentacruel @ Black Sludge
 Level: 66
@@ -7178,13 +7178,13 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rest
 - Safeguard
 
-Seaking @ Sitrus Berry
+Seaking @ Choice Band
 Level: 67
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pulse
-- Horn Attack
-- Supersonic
-- Aqua Ring
+- Waterfall
+- Megahorn
+- Drill Run
+- Poison Jab
 
 Gyarados @ Gyaradosite
 Ability: Intimidate
@@ -8737,7 +8737,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Meditite
-Level: 15
+Level: 13
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_LAURA ===
@@ -8750,7 +8750,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Mienfoo
-Level: 15
+Level: 13
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_CYNDY_1 ===
@@ -11470,11 +11470,11 @@ Double Battle: No
 AI: Check Bad Move
 
 Geodude
-Level: 10
+Level: 8
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Nosepass
-Level: 10
+Level: 8
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_BRENDEN ===
@@ -11487,7 +11487,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Timburr
-Level: 15
+Level: 13
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_LILITH ===
@@ -11500,7 +11500,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Crabrawler
-Level: 15
+Level: 13
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_CRISTIAN ===
@@ -11513,7 +11513,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Makuhita
-Level: 16
+Level: 14
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_SYLVIA ===
@@ -14551,15 +14551,15 @@ AI: Basic Trainer
 Multi Party: Half
 
 Mightyena
-Level: 42
+Level: 51
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
-Crobat
-Level: 43
+Crobat @ Sitrus Berry
+Level: 52
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 Camerupt @ Cameruptite
-Level: 44
+Level: 52
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_PETE ===

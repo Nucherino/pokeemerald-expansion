@@ -2,7 +2,7 @@
 id: TLS-069
 team: tools
 title: `catch` still throws its Balls at a wild Pokémon over half HP after a weakening hit failed (TLS-057 left over)
-status: open
+status: approved
 needs_owner: no
 size: small
 seen: 38

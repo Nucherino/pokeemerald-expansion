@@ -39,6 +39,7 @@ CENTERS = ["OldaleTown", "RustboroCity", "SlateportCity", "MauvilleCity", "Lilyc
 MENTOR_SPOT = (9, 5)
 SCENE_BADGES = (0, 1, 2, 5, 6, 8)  # sSceneBadges, src/monotype/mentor.c
 VAR_MONOTYPE_MENTOR, VAR_MONOTYPE_TRIALS, VAR_REPEL_STEP_COUNT, VAR_PETALBURG_GYM_STATE = 0x4091, 0x409B, 0x4021, 0x4085
+VAR_DAYS = 0x4040  # the day the daily events last ran for
 VAR_ABNORMAL_WEATHER_LOCATION, VAR_WEATHER_INSTITUTE_STATE = 0x4037, 0x40B3  # the storm's place: 0 none, 1-8 land, 9-16 sea
 
 
@@ -131,13 +132,14 @@ ROAD_TRAINERS = ("ROXANNE_5", "BRAWLY_5", "WATTSON_5", "FLANNERY_5", "NORMAN_5",
                  "MAXIE_TERRA_CAVE", "ARCHIE_MARINE_CAVE")  # the run starts with every trainer beaten
 # The mentor phones about the next trial after these three gyms: boss -> the trial it opens.
 CALLS = {"WATTSON_1": 0, "NORMAN_1": 1, "TATE_AND_LIZA_1": 2}
-PEOPLE_FLAGS = ("FLAG_DAILY_TOTEM_DEN", "FLAG_RECEIVED_GOLD_BOTTLE_CAP", "FLAG_DAILY_GYM_REMATCH_1", "FLAG_DAILY_GYM_REMATCH_5", "FLAG_SYS_POKEDEX_GET", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_BIRCH", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_UNKNOWN_0x380", "FLAG_NURSE_SAW_TYPE", "FLAG_QUEST_LEVEL", "FLAG_QUEST_LEVEL_DONE", "FLAG_QUEST_KINDS", "FLAG_QUEST_KINDS_DONE", "FLAG_HIDE_PETALBURG_CITY_WALLY", "FLAG_HIDE_PETALBURG_GYM_WALLY", "FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS", "FLAG_HIDE_MT_PYRE_SUMMIT_MAXIE", "FLAG_HIDE_MT_PYRE_SUMMIT_ARCHIE", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_RIVAL", "FLAG_MET_WALLY_FORTREE", "FLAG_MET_WALLY_MOSSDEEP", "FLAG_MENTOR_SAID_GOODBYE", "FLAG_SYS_GAME_CLEAR", "FLAG_DEFEATED_WALLY_MAUVILLE", "FLAG_BIRCH_CLOSED_STUDY", "FLAG_DOCK_REJECTED_DEVON_GOODS", "FLAG_DELIVERED_DEVON_GOODS")
+PEOPLE_FLAGS = ("FLAG_RECEIVED_PETALBURG_GIFT", "FLAG_DAILY_TOTEM_DEN", "FLAG_RECEIVED_GOLD_BOTTLE_CAP", "FLAG_DAILY_GYM_REMATCH_1", "FLAG_DAILY_GYM_REMATCH_5", "FLAG_SYS_POKEDEX_GET", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_BIRCH", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_UNKNOWN_0x380", "FLAG_NURSE_SAW_TYPE", "FLAG_QUEST_LEVEL", "FLAG_QUEST_LEVEL_DONE", "FLAG_QUEST_KINDS", "FLAG_QUEST_KINDS_DONE", "FLAG_HIDE_PETALBURG_CITY_WALLY", "FLAG_HIDE_PETALBURG_GYM_WALLY", "FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS", "FLAG_HIDE_MT_PYRE_SUMMIT_MAXIE", "FLAG_HIDE_MT_PYRE_SUMMIT_ARCHIE", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_RIVAL", "FLAG_MET_WALLY_FORTREE", "FLAG_MET_WALLY_MOSSDEEP", "FLAG_MENTOR_SAID_GOODBYE", "FLAG_SYS_GAME_CLEAR", "FLAG_DEFEATED_WALLY_MAUVILLE", "FLAG_BIRCH_CLOSED_STUDY", "FLAG_DOCK_REJECTED_DEVON_GOODS", "FLAG_DELIVERED_DEVON_GOODS")
 PEOPLE = flag_ids(*PEOPLE_FLAGS)
 QUEST_FLAGS = flag_ids("FLAG_QUEST_HARBOR_MAIL", "FLAG_WINGULL_SENT_ON_ERRAND", "FLAG_RECEIVED_COIN_CASE")
 QUEST_FLAGS = dict(zip(("FLAG_QUEST_HARBOR_MAIL", "FLAG_WINGULL_SENT_ON_ERRAND", "FLAG_RECEIVED_COIN_CASE"), QUEST_FLAGS.values()))
 # Two NPCs whose first talk adds a side quest: map, folder, where they stand, the quest's start flag.
 QUEST_GIVERS = (("MAUVILLE_CITY_HOUSE2", "MauvilleCity_House2", (4, 5), "FLAG_QUEST_HARBOR_MAIL"),
                 ("FORTREE_CITY_HOUSE4", "FortreeCity_House4", (1, 3), "FLAG_WINGULL_SENT_ON_ERRAND"))
+GIFT_TYPES = re.findall(r"TYPE_(\w+)", re.search(r"sGiftTypes\[\] = \{(.*?)\}", source("src/monotype/monotype.c"))[1])
 MENTOR_NAMES = dict(re.findall(r'#define MENTOR_NAME_(\w+) "([A-Z]+)', source("src/monotype/data/mentor_text.h")))  # first word
 
 
@@ -1096,8 +1098,62 @@ class Run:
         self.encounter("rival-rematch", "LittlerootTown_ProfessorBirchsLab", (5, 10), False, {0x40D3: 6}, False)  # VAR_DEX_UPGRADE_JOHTO_STARTER_STATE
         self.set_flag(PEOPLE["FLAG_SYS_GAME_CLEAR"], False)
 
+    def petalburg_gift(self) -> None:
+        """The aide in Petalburg gives the thin types one Pokémon for nothing, once, before the first Badge; the others
+        only hear of the exchange."""
+        folder, aide, flag = "PetalburgCity_PokemonCenter_1F", (13, 3), PEOPLE["FLAG_RECEIVED_PETALBURG_GIFT"]
+        badges = [self.flag(self.badge_flag + b) for b in range(8)]
+        for badge in range(8):
+            self.set_flag(self.badge_flag + badge, False)
+        self.set_flag(flag, False)
+        made, before = self.var(0x40BB), len(self.party())  # VAR_MONOTYPE_EXCHANGES
+        self.warp("PETALBURG_CITY_POKEMON_CENTER_1F", (aide[0] - 1, aide[1]))
+        self.press("RIGHT", hold=2, release=12)
+        self.press("RIGHT", hold=2, release=12)
+        self.emu.command("wait 30")
+        self.press("A", release=20)
+        for i in range(10):  # his two boxes, the list's first Pokémon, YES
+            if self.flag(flag):
+                break
+            self.emu.command("wait 110")
+            self.shot(f"gift-{i:02d}" + ("-room" if i in (2, 3) else ""))
+            self.press("A", release=20)
+        for i in range(4):
+            self.emu.command("wait 110")
+            self.shot(f"gift-done-{i:02d}")
+            self.press("B", release=20)
+        self.finish_scene("petalburg gift")
+        wanted = self.type in GIFT_TYPES
+        if self.flag(flag) != wanted or len(self.party()) != before + wanted:
+            self.problems.append(f"petalburg gift: {'none came' if wanted else 'a type that gets none was given one'} (party {self.party()})")
+        elif wanted and not (self.party()[-1].count("Lv5") and self.type in self.party()[-1].upper()):
+            self.problems.append(f"petalburg gift: it is {self.party()[-1]}, not a Lv5 {self.type} type")
+        if self.var(0x40BB) != made:
+            self.problems.append("petalburg gift: it was counted as an exchange")
+        if wanted and self.flag(flag):  # once: the second talk is the usual aide's, about the exchange
+            if self.talk("gift-again", folder, aide, 4):
+                self.said_type("Petalburg's aide after the gift")
+            if len(self.party()) != before + 1:
+                self.problems.append("petalburg gift: it came twice")
+        self.emu.write(self.emu.symbols["gParties"] + before * gba.POKEMON_SIZE, bytes(gba.POKEMON_SIZE))  # it leaves again
+        self.emu.write(self.emu.symbols["gPartiesCount"], bytes([before]))
+        for badge, on in enumerate(badges):
+            self.set_flag(self.badge_flag + badge, on)
+
     def systems(self) -> None:
-        """P7: the totem den's daily fight on Route 118, then the exchange center's aide."""
+        """Petalburg's gift, P7: the totem den's daily fight on Route 118, then the exchange center's aide."""
+        # The steps below read "once a day" flags. The game clears them when its clock passes midnight, and on a slow
+        # machine that fell into this scene (a rematch "not closed for the day"). A day count the clock cannot reach
+        # holds the day still; the real count goes back at the end, so a midnight in between is caught up afterwards.
+        days = self.var(VAR_DAYS)
+        self.var(VAR_DAYS, 0xFFFF)
+        try:
+            self.systems_steps()
+        finally:
+            self.var(VAR_DAYS, days)
+
+    def systems_steps(self) -> None:
+        self.petalburg_gift()
         mentor = next((o["x"], o["y"]) for o in json.loads(source("data/maps/Route118/map.json"))["object_events"] if o["script"] == "Common_EventScript_DenMentor")
         if sum(self.flag(self.badge_flag + b) for b in range(8)) < 3:  # before the den opens, nobody stands by the sign
             self.warp("ROUTE118", (mentor[0], mentor[1] + 1))

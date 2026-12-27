@@ -33,7 +33,12 @@ all of it for the 18 types (scene letters in brackets below).
      keep the greeting and the gift.
 6. **Petalburg.** Before Wally's catching lesson the game asks whether to watch. Wally catches one of the type's
    early Pokémon. [p] Until then the west exit walks you back; Next Step sends you to Dad's Gym.
-7. **Routes 101 to 104, Petalburg Woods, Route 116.** Two kinds of the player's type are in the grass.
+   - The exchange aide in the Center says "A TRAINER like you? Take this one!" to a Dragon, Fairy, Fire, Ice or Steel
+     player who has no Badge: any one Pokémon from the exchange list but the families the run is given later
+     (starters, Egg, guardians, legendaries), for nothing, once. Next Step tells of it, after Dad's
+     Gym, while it waits. After it, after a Badge, and for every other type he is the usual aide. [x]
+7. **Routes 101 to 104, Petalburg Woods, Route 116.** Two kinds of the player's type are in the grass (three for Dragon,
+   Fairy and Ice, four for Fire).
 8. **Rustboro Center, before the Gym.** The mentor waits with a TM that is good against Roxanne. The same happens
    in every Gym town's Center until that Badge is won (eight TMs, picked per type by
    `app/dev_scripts/monotype_gym_tms.py`). [x] In the Gym, the guide by the door adds "Their strongest is Lv N."
@@ -44,7 +49,8 @@ all of it for the 18 types (scene letters in brackets below).
    "Straight back to the LEADER?": Yes puts the player outside the Gym's door. [d]
 
 ## Badges 1 to 4
-9. **Rustboro.** Mentor scene 2 after Badge 1 (the type's held item; says that field moves need only the Badge).
+9. **Rustboro.** Mentor scene 2 after Badge 1 (the type's held item, or for Dragon and Fairy the strong TM, Dragon Claw or
+   Dazzling Gleam; says that field moves need only the Badge).
    Rival fight 2: lost or declined, the rival waits at the same spot until beaten once, however far the story has
    gone; beaten after the player has reached Dewford, the rival leaves (no boat hint). [d] A type quest in the Center (three different Pokémon of the type: 5 Great Balls). [m r p]
 10. **Devon goods.** As Emerald; the "goods recovered" flag is set with the item. The quest log's Next Step names
@@ -54,7 +60,7 @@ all of it for the 18 types (scene letters in brackets below).
     upstairs in the Oceanic Museum (Team Aqua blocks Route 110 until he has the goods; Dock too says he is at the
     Museum), then the road Team Magma shuts to Lavaridge (their crew: Fiery Path, Fallarbor, Meteor Falls) and Mt.
     Chimney by the cable car in turn.
-11. **Slateport.** Mentor scene 3 after Badge 2 (a same-type TM of 75 power or more). In the Oceanic Museum the
+11. **Slateport.** Mentor scene 3 after Badge 2 (a same-type TM of 75 power or more; for Dragon and Fairy the held item). In the Oceanic Museum the
     villain's speech is rewritten: wrong but sincere. [m b]
 12. **Route 110, rival fight 3.** From here the rival uses TM moves and items. **Mauville:** Wally's fight (his
     team is the player's type); a type quest in the Center. [r p]
@@ -146,7 +152,7 @@ all of it for the 18 types (scene letters in brackets below).
   Every other loss costs what it does in the base game.
 
 ## What the agents' tools know (`agents/mcp/play/story.py`)
-`state` prints the quest log's Next Step and adds: the story steps still in the way (`story`), the mentor's TM
+`state` prints the quest log's Next Step (Petalburg's gift with it, while it waits) and adds: the story steps still in the way (`story`), the mentor's TM
 before the next Gym (`gym_tip`, which also says what follows a lost Gym fight), a Rustboro rival fight still
 waiting (`rival_waits`), the open trial, and after Badge 8 the League's two counts with how to reach the
 spots, the grunts and the rematches. `fly` works from Badge 3. Change this file and those hints together.

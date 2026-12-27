@@ -2,7 +2,7 @@
 id: TLS-068
 team: tools
 title: `go` hands back 'Still on the way' again and again with no sign of where it is (TLS-060 left over)
-status: open
+status: approved
 needs_owner: no
 size: normal
 seen: 9

@@ -1,5 +1,6 @@
 #include "global.h"
 #include "battle.h"
+#include "battle_partner.h"
 #include "battle_setup.h"
 #include "battle_util.h"
 #include "data.h"
@@ -68,6 +69,7 @@ static const u16 sLeagueLevels[][2] =
     // Dec 24: 41 played games came to Sidney with 69 to 71, on the way through; the low end of what was seen.
     {TRAINER_SIDNEY, 66}, {TRAINER_PHOEBE, 67}, {TRAINER_GLACIA, 67}, {TRAINER_DRAKE, 68}, {TRAINER_WALLACE, 69},
     {TRAINER_MAXIE_TERRA_CAVE, 52}, {TRAINER_ARCHIE_MARINE_CAVE, 54},
+    {TRAINER_MAXIE_MOSSDEEP, 52}, {TRAINER_ARCHIE, 52}, // the team's average in 157 played games
     {TRAINER_ROXANNE_5, 55}, {TRAINER_BRAWLY_5, 55}, {TRAINER_WATTSON_5, 55}, {TRAINER_FLANNERY_5, 55},
     {TRAINER_NORMAN_5, 55}, {TRAINER_WINONA_5, 55}, {TRAINER_TATE_AND_LIZA_5, 55}, {TRAINER_JUAN_5, 55},
     // Dec 23: the team's average at the first try in 7 to 12 agent runs (12, 17, 24, 30, 32, 40, 48, 53), the first
@@ -162,6 +164,15 @@ bool32 MonotypeSim_TryStart(void)
         gBattleTypeFlags |= BATTLE_TYPE_DOUBLE;
     TRAINER_BATTLE_PARAM.opponentA = sim->trainerId;
     TRAINER_BATTLE_PARAM.opponentB = 0xFFFF;
+    if (sim->trainerId == TRAINER_MAXIE_MOSSDEEP) // the tag battle beside Steven
+    {
+        TRAINER_BATTLE_PARAM.opponentB = TRAINER_TABITHA_MOSSDEEP;
+        gBattleTypeFlags |= BATTLE_TYPE_DOUBLE | BATTLE_TYPE_TWO_OPPONENTS | BATTLE_TYPE_MULTI | BATTLE_TYPE_INGAME_PARTNER;
+        CreateNPCTrainerPartyFromTrainer(gParties[B_TRAINER_OPPONENT_B], GetTrainerStructFromId(TRAINER_TABITHA_MOSSDEEP));
+        for (u32 i = 0; i < PARTY_SIZE / 2; i++)
+            gSelectedOrderFromParty[i] = i + 1;
+        FillPartnerParty(gPartnerTrainerId);
+    }
     CreateNPCTrainerPartyFromTrainer(gParties[B_TRAINER_OPPONENT_A], trainer);
     CalculateEnemyPartyCount();
     gBattleEnvironment = BattleSetup_GetEnvironmentId();

@@ -1,4 +1,4 @@
-// The Pokemon the game gives each type: the three starters, the two early wild ones, Mr. Stone's Egg and the
+// The Pokemon the game gives each type: the three starters, the early wild ones, Mr. Stone's Egg and the
 // legendary on the Sky Pillar. Each table is indexed by the player's TYPE_*.
 // Read by tests/play/smoke.py and story_check.py, showcase/showcase_data.py and the exchange and Gym TM scripts
 // in dev_scripts/. No script writes it.
@@ -25,8 +25,10 @@ const u16 gMonotypeStarters[NUMBER_OF_MON_TYPES][3] =
     [TYPE_FAIRY]    = { SPECIES_TOGEPI,     SPECIES_FLABEBE,    SPECIES_FIDOUGH },
 };
 
-// Two catchable species per type, mixed into the grass before the first gym.
-const u16 gMonotypeEarlyWildMons[NUMBER_OF_MON_TYPES][2] =
+// The catchable species mixed into the grass before the first gym: two per type, and one or two more for the types that
+// were thin there (Fire, Ice, Dragon, Fairy). None shares a family with what the type's run is given (test: no family is
+// given twice). The first two are also what the in-game trades ask for (GetMonotypeTrade).
+const u16 gMonotypeEarlyWildMons[NUMBER_OF_MON_TYPES][MONOTYPE_EARLY_PICKS] =
 {
     [TYPE_NORMAL]   = { SPECIES_WOOLOO,     SPECIES_BUNEARY },
     [TYPE_FIGHTING] = { SPECIES_MACHOP,     SPECIES_MAKUHITA },
@@ -37,15 +39,15 @@ const u16 gMonotypeEarlyWildMons[NUMBER_OF_MON_TYPES][2] =
     [TYPE_BUG]      = { SPECIES_CATERPIE,   SPECIES_SURSKIT },
     [TYPE_GHOST]    = { SPECIES_SHUPPET,    SPECIES_DUSKULL },
     [TYPE_STEEL]    = { SPECIES_KLINK,      SPECIES_PAWNIARD },
-    [TYPE_FIRE]     = { SPECIES_VULPIX,     SPECIES_GROWLITHE },
+    [TYPE_FIRE]     = { SPECIES_VULPIX,     SPECIES_GROWLITHE,  SPECIES_NUMEL,      SPECIES_TORKOAL },
     [TYPE_WATER]    = { SPECIES_POLIWAG,    SPECIES_PSYDUCK },
     [TYPE_GRASS]    = { SPECIES_ODDISH,     SPECIES_BUDEW },
     [TYPE_ELECTRIC] = { SPECIES_ELECTRIKE,  SPECIES_JOLTIK },
     [TYPE_PSYCHIC]  = { SPECIES_DROWZEE,    SPECIES_SPOINK },
-    [TYPE_ICE]      = { SPECIES_SNOVER,     SPECIES_CUBCHOO },
-    [TYPE_DRAGON]   = { SPECIES_GOOMY,      SPECIES_NOIBAT },
+    [TYPE_ICE]      = { SPECIES_VANILLITE,  SPECIES_CUBCHOO,    SPECIES_SENTRET },
+    [TYPE_DRAGON]   = { SPECIES_GOOMY,      SPECIES_NOIBAT,     SPECIES_DRUDDIGON },
     [TYPE_DARK]     = { SPECIES_NICKIT,     SPECIES_PURRLOIN },
-    [TYPE_FAIRY]    = { SPECIES_SNUBBULL,   SPECIES_CLEFFA },
+    [TYPE_FAIRY]    = { SPECIES_SNUBBULL,   SPECIES_CLEFFA,     SPECIES_SWABLU },
 };
 
 // Mr. Stone's Egg (his thanks for the letter, about Badge 2): a strong Pokémon of your type that grows with the

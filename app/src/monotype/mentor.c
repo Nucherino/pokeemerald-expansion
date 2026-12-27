@@ -35,7 +35,8 @@ struct Mentor
     const u8 *name;
     const u8 *const *scenes; // MENTOR_SCENES texts, each ending just before the gift
     u16 gfx;
-    // Scene 1: the early STAB TM. 2: the type's held item. 3: the 75+ power STAB TM, a badge early.
+    // Scene 1: the early STAB TM. 2: the type's held item. 3: the 75+ power STAB TM, a badge early. Dragon and Fairy get
+    // 3's TM at 2, before BRAWLY, and the item at 3 (the owner, Dec 26: they lost the most there).
     // 4 and 5: TMs that are super effective against the rival's type (test/monotype.c checks that). Ground is the
     // exception: none of its Pokémon learn a TM that beats Water, so it gets Rock Slide and Swords Dance.
     u16 gifts[MENTOR_SCENES - 1];
@@ -79,11 +80,11 @@ static const struct Mentor sMentors[NUMBER_OF_MON_TYPES] =
     [TYPE_ICE] = MENTOR(ICE, OBJ_EVENT_GFX_OLD_MAN,
         ITEM_TM_ICY_WIND, ITEM_NEVER_MELT_ICE, ITEM_TM_ICE_BEAM, ITEM_TM_DIG, ITEM_TM_BRICK_BREAK),
     [TYPE_DRAGON] = MENTOR(DRAGON, OBJ_EVENT_GFX_WOMAN_2,
-        ITEM_TM_BREAKING_SWIPE, ITEM_DRAGON_FANG, ITEM_TM_DRAGON_CLAW, ITEM_TM_ROCK_SLIDE, ITEM_TM_IRON_HEAD),
+        ITEM_TM_BREAKING_SWIPE, ITEM_TM_DRAGON_CLAW, ITEM_DRAGON_FANG, ITEM_TM_ROCK_SLIDE, ITEM_TM_IRON_HEAD),
     [TYPE_DARK] = MENTOR(DARK, OBJ_EVENT_GFX_EXPERT_F,
         ITEM_TM_SNARL, ITEM_BLACK_GLASSES, ITEM_TM_DARK_PULSE, ITEM_TM_AERIAL_ACE, ITEM_TM_PLAY_ROUGH),
     [TYPE_FAIRY] = MENTOR(FAIRY, OBJ_EVENT_GFX_GIRL_3,
-        ITEM_TM_DRAINING_KISS, ITEM_FAIRY_FEATHER, ITEM_TM_DAZZLING_GLEAM, ITEM_TM_PSYCHIC, ITEM_TM_DIG),
+        ITEM_TM_DRAINING_KISS, ITEM_TM_DAZZLING_GLEAM, ITEM_FAIRY_FEATHER, ITEM_TM_PSYCHIC, ITEM_TM_DIG),
 };
 
 // The visit the mentor waits to make: the next one, or the latest the Badges have opened (seen in games: with eight
@@ -564,6 +565,8 @@ u32 BufferMonotypeQuestEntry(u32 quest)
         else if (badges == 0 && VarGet(VAR_PETALBURG_CITY_STATE) == 0)
             // a boy walks you back from the west exit until you have been in (all seven runs of Dec 23 were lost here)
             text = COMPOUND_STRING("Your father runs PETALBURG's GYM,\nwest of OLDALE TOWN. Go in and see\lhim before you leave for ROUTE 104.");
+        else if (badges == 0 && IsMonotypeGiftWaiting())
+            text = COMPOUND_STRING("Earn your first BADGE.\nROXANNE's GYM is in RUSTBORO CITY.\lBefore that, see the PROFESSOR's aide\lin PETALBURG's POKéMON CENTER. He\lhas a free POKéMON for you.");
         else if (badges == 1 && FlagGet(FLAG_DEVON_GOODS_STOLEN) && !FlagGet(FLAG_RECOVERED_DEVON_GOODS))
             // MR. BRINEY sails only after this (a run waited at his boat for half an hour)
             text = COMPOUND_STRING("TEAM AQUA stole DEVON's GOODS.\nThe thief ran east along ROUTE 116,\linto RUSTURF TUNNEL.");

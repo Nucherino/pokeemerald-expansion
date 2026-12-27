@@ -2,7 +2,7 @@
 id: TLS-070
 team: tools
 title: An explorer walks across Hoenn to the rematches: should it fly when no unbeaten trainer is on the way?
-status: open
+status: approved
 needs_owner: yes
 size: small
 seen: 9
@@ -22,3 +22,4 @@ Let an explorer's `go` fly when the walked way passes no unbeaten trainer. It ch
 ## Log
 
 - tools lead, r3x54: counted over the games' session replies; nothing run in the game.
+- Dec 27, the owner: "Allow explorers to fly if there aren't any unbeaten trainers." Built with the five small tool faults (TLS-062, 065, 068, 069, 072) before the last round of play testers.

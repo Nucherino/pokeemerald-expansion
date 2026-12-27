@@ -96,7 +96,8 @@ enum Species GetMonotypeFirstBattleMon(void)
 }
 
 // Wally picks your type: the Pokémon he catches in Petalburg and then leads his team with (teams.c).
-// Each is in that type's early grass. Ralts is Psychic/Fairy, so those two runs keep it.
+// Each is in that type's early grass, but Ice's Snover, wild from Dewford on (the owner, Dec 27: Wally keeps it).
+// Ralts is Psychic/Fairy, so those two runs keep it.
 static const u16 sWallyMons[NUMBER_OF_MON_TYPES] =
 {
     [TYPE_NONE]     = SPECIES_RALTS,
@@ -266,6 +267,7 @@ static enum Species GetWildLevelEvolution(struct Pokemon *mon, enum Species spec
 }
 
 // The strongest Pokémon ahead: each Gym's ace, and the Elite Four's first after Badge 8.
+// Roxanne's and Brawly's own went down two (11 and 16) and stay 13 and 18 here, so that a team arrives as strong as before.
 static const u8 sNextAces[NUM_BADGES + 1] = {13, 18, 25, 33, 34, 42, 50, 57, 63};
 
 static u32 CountBadges(void)
@@ -412,10 +414,10 @@ static u32 GetSegmentPicks(u32 type, s32 segment, bool32 water, u16 *dst)
 
     if (segment == 0)
     {
-        if (!water)
+        for (u32 i = 0; i < MONOTYPE_EARLY_PICKS && !water; i++)
         {
-            dst[count++] = gMonotypeEarlyWildMons[type][0];
-            dst[count++] = gMonotypeEarlyWildMons[type][1];
+            if (gMonotypeEarlyWildMons[type][i] != SPECIES_NONE)
+                dst[count++] = gMonotypeEarlyWildMons[type][i];
         }
         return count;
     }
@@ -441,7 +443,7 @@ static u32 GetPlaceShare(u32 count, u32 places)
 // take turns from place to place. Fixed per map, so DexNav and the mentor's hints hold.
 static u32 GetPlacePicks(u32 type, const struct MonotypePlace *place, bool32 water, bool32 back, u16 *dst)
 {
-    u16 all[2 + NUM_BADGES * MONOTYPE_SEGMENT_PICKS];
+    u16 all[MONOTYPE_EARLY_PICKS + NUM_BADGES * MONOTYPE_SEGMENT_PICKS];
     u32 count = 0, share, start, at = water ? place->water : place->land, places = sStretchPlaces[place->stretch][water];
 
     if (!back)
@@ -452,9 +454,13 @@ static u32 GetPlacePicks(u32 type, const struct MonotypePlace *place, bool32 wat
     }
     else
     {
+        bool32 alone = !water && GetSegmentPicks(type, place->stretch, water, all) == 1;
+
         for (u32 segment = 0; segment < place->stretch; segment++)
             count += GetSegmentPicks(type, segment, water, all + count);
         share = min(count, water ? MONOTYPE_BACK_PICKS_WATER : MONOTYPE_BACK_PICKS);
+        if (alone && share == count && share > 1)
+            share--; // the stretch has one pick for all its places (Dragon's first): leave one out, or they would be alike
         start = at * share + place->stretch;
     }
     if (share != 0 && count % share == 0)
@@ -825,7 +831,7 @@ static u32 AddToPool(u16 *dst, u32 count, u32 species)
     return count + 1;
 }
 
-// The type's Pokémon for a player with this many badges: the early two, the picks of every stretch reached,
+// The type's Pokémon for a player with this many badges: the early ones, the picks of every stretch reached,
 // the rares from badge 5 and (lateFinals) the finals above at eight. dst holds MONOTYPE_POOL_SIZE.
 static u32 BuildPool(u32 type, u32 badges, bool32 lateFinals, u16 *dst)
 {
@@ -975,9 +981,48 @@ u16 GetMonotypeExchangesLeft(void)
     return left;
 }
 
-// Special: puts what the aide has for the type at these Badges, by name, on the stack `dynmultistack` shows. The
-// choice comes back as the place in the type's list (not the species: 127 is both Pinsir and the B button).
-void BuildMonotypeExchangeList(void)
+static bool32 EvolvesInto(enum Species species, enum Species target)
+{
+    const struct Evolution *evolutions = GetSpeciesEvolutions(species);
+
+    if (species == target)
+        return TRUE;
+    for (u32 i = 0; evolutions != NULL && evolutions[i].method != EVOLUTIONS_END; i++)
+    {
+        if (EvolvesInto(evolutions[i].targetSpecies, target))
+            return TRUE;
+    }
+    return FALSE;
+}
+
+// Whether Petalburg's gift may be the nth line of the type's list: one from the start, and of no family the run is given
+// anyway (starters, Mr. Stone's Egg, the guardians, the legendary, the six spots). The exchange itself has them all.
+bool32 IsMonotypeGiftLine(u32 type, u32 n)
+{
+    const struct MonotypeExchangeLine *line = GetExchangeLine(type, n);
+    u16 given[3 + 1 + 1 + MONOTYPE_TRIALS + MONOTYPE_SPOTS];
+    u32 count = 0;
+
+    if (line == NULL || line->badges != 0)
+        return FALSE;
+    for (u32 i = 0; i < 3; i++)
+        given[count++] = gMonotypeStarters[type][i];
+    given[count++] = gMonotypeEggMons[type];
+    given[count++] = gMonotypeLegendaries[type];
+    for (u32 i = 0; i < MONOTYPE_TRIALS; i++)
+        given[count++] = GetMonotypeTrialInfo(type, i, 1);
+    for (u32 i = 0; i < MONOTYPE_SPOTS; i++)
+        given[count++] = GetMonotypeSpotLegendary(type, i);
+    for (u32 i = 0; i < count; i++)
+    {
+        if (EvolvesInto(line->species, given[i]) || EvolvesInto(given[i], line->species))
+            return FALSE;
+    }
+    return TRUE;
+}
+
+// gift: only what Petalburg's gift may be.
+static void BuildExchangeList(bool32 gift)
 {
     u32 type = GetMonotype(), badges = CountBadges(), total = sExchangeRanges[type][1], count = 0;
     u8 *order = Alloc(total);
@@ -987,7 +1032,7 @@ void BuildMonotypeExchangeList(void)
         const struct MonotypeExchangeLine *line = GetExchangeLine(type, n);
         u32 at;
 
-        if (line->badges > badges)
+        if (line->badges > badges || (gift && !IsMonotypeGiftLine(type, n)))
             continue;
         for (at = count++; at > 0 && StringCompare(GetExchangeName(GetExchangeLine(type, order[at - 1])), GetExchangeName(line)) > 0; at--)
             order[at] = order[at - 1];
@@ -1004,6 +1049,19 @@ void BuildMonotypeExchangeList(void)
         MultichoiceDynamic_PushElement(item);
     }
     Free(order);
+}
+
+// Special: puts what the aide has for the type at these Badges, by name, on the stack `dynmultistack` shows. The
+// choice comes back as the place in the type's list (not the species: 127 is both Pinsir and the B button).
+void BuildMonotypeExchangeList(void)
+{
+    BuildExchangeList(FALSE);
+}
+
+// Special: the same for Petalburg's gift.
+void BuildMonotypeGiftList(void)
+{
+    BuildExchangeList(TRUE);
 }
 
 // Special, with the list's choice in VAR_RESULT: notes it. Its name goes to STR_VAR_1, its level to STR_VAR_2.
@@ -1071,6 +1129,18 @@ static s32 TakeExchangeItems(void)
     return count;
 }
 
+// The Pokémon asked for arrives, in the party or the PC (MON_GIVEN_TO_PARTY and so on). Its name goes to STR_VAR_1.
+static u32 GiveExchangeLine(const struct MonotypeExchangeLine *line)
+{
+    sExchangeWanted = 0;
+    // Not CreateWildMon, which raises the level to the team's.
+    CreateScriptedWildMon(line->species, max(EXCHANGE_LEVEL, GetMonotypeWildMinLevel(line->species)), ITEM_NONE);
+    GetSetPokedexFlag(SpeciesToNationalPokedexNum(line->species), FLAG_SET_SEEN);
+    GetSetPokedexFlag(SpeciesToNationalPokedexNum(line->species), FLAG_SET_CAUGHT);
+    StringCopy(gStringVar1, GetExchangeName(line));
+    return GiveCapturedMonToPlayer(&gParties[B_TRAINER_OPPONENT_A][0]);
+}
+
 // Special: the three picked leave for good, their items go to the bag, and the Pokémon asked for arrives.
 // VAR_RESULT: MON_GIVEN_TO_PARTY, MON_GIVEN_TO_PC, or MON_CANT_GIVE if the bag has no room for the items (nothing
 // has happened then). VAR_0x8004: how many items came back.
@@ -1088,14 +1158,48 @@ u16 DoMonotypeExchange(void)
     for (u32 i = 0; i < EXCHANGE_MONS; i++)
         ZeroBoxMonAt(sExchangeMons[i][0], sExchangeMons[i][1]);
     sExchangeCount = 0;
-    sExchangeWanted = 0;
     VarSet(VAR_MONOTYPE_EXCHANGES, VarGet(VAR_MONOTYPE_EXCHANGES) + 1);
-    // Not CreateWildMon, which raises the level to the team's.
-    CreateScriptedWildMon(line->species, max(EXCHANGE_LEVEL, GetMonotypeWildMinLevel(line->species)), ITEM_NONE);
-    GetSetPokedexFlag(SpeciesToNationalPokedexNum(line->species), FLAG_SET_SEEN);
-    GetSetPokedexFlag(SpeciesToNationalPokedexNum(line->species), FLAG_SET_CAUGHT);
-    StringCopy(gStringVar1, GetExchangeName(line));
-    return GiveCapturedMonToPlayer(&gParties[B_TRAINER_OPPONENT_A][0]);
+    return GiveExchangeLine(line);
+}
+
+// --- The Petalburg gift (the owner, Dec 26): the types that are thin before the first Gym get one Pokémon from the
+// list for nothing from Petalburg's aide, once, before the first Badge. It is not one of the exchanges ---
+
+static const u8 sGiftTypes[] = {TYPE_DRAGON, TYPE_FAIRY, TYPE_FIRE, TYPE_ICE, TYPE_STEEL};
+
+// Whether the gift still waits for this player, wherever they are (the quest log's Next Step tells of it).
+bool32 IsMonotypeGiftWaiting(void)
+{
+    if (FlagGet(FLAG_RECEIVED_PETALBURG_GIFT) || CountBadges() != 0)
+        return FALSE;
+    for (u32 i = 0; i < ARRAY_COUNT(sGiftTypes); i++)
+    {
+        if (sGiftTypes[i] == GetMonotype())
+            return TRUE;
+    }
+    return FALSE;
+}
+
+// Special, on talking to an aide: TRUE if this is the one with the gift.
+bool8 IsMonotypeGiftHere(void)
+{
+    return gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_PETALBURG_CITY_POKEMON_CENTER_1F)
+        && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_PETALBURG_CITY_POKEMON_CENTER_1F) && IsMonotypeGiftWaiting();
+}
+
+// Special, after SetMonotypeExchangeWanted: hands it over. VAR_RESULT as for DoMonotypeExchange; MON_CANT_GIVE if
+// nothing was chosen or the PC is full too (nothing has happened then).
+u16 DoMonotypeGift(void)
+{
+    const struct MonotypeExchangeLine *line = GetExchangeLine(GetMonotype(), sExchangeWanted);
+    u32 result;
+
+    if (line == NULL || !IsMonotypeGiftWaiting() || !IsMonotypeGiftLine(GetMonotype(), sExchangeWanted))
+        return MON_CANT_GIVE;
+    result = GiveExchangeLine(line);
+    if (result != MON_CANT_GIVE)
+        FlagSet(FLAG_RECEIVED_PETALBURG_GIFT);
+    return result;
 }
 
 // The type a menu shows for one Pokemon's move. Raging Bull takes its user's form's type (Paldean Tauros); the base

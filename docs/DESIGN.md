@@ -23,28 +23,34 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 - Field moves need only their Badge (Fly from Badge 3). Dig and Rock Smash too.
 - Mega Evolution is the only battle gimmick. The type chart is the official one.
 - **Wild levels follow the team**: a wild Pokémon is never more than 4 levels under the party's
-  strongest, up to 2 under the next Gym's ace (59 after Badge 8), or 8 under it for Winona, Tate & Liza and
-  Juan (34, 42, 49, as their aces went up). It only raises, and not past the level before
+  strongest, up to a level per Badge (`sNextAces`): 11 before Badge 1, 16 before Badge 2, then 2 under the next Gym's ace
+  (59 after Badge 8), or 8 under it for Winona, Tate & Liza and Juan (34, 42, 49, as their aces went up). It only raises, and not past the level before
   the wild one's own evolution (no Lv30 Zigzagoon); the type's own picks evolve instead, as they already did.
   So a catch joins near the team and there is somewhere to train after a loss.
 - No level caps (a cap would hurt players who like to grind): scaled experience is
-  the brake. Before Badge 3 a Pokémon below the next Gym's ace gets double experience (less grinding for the
-  first three Gyms; `GetMonotypeExp`); at the ace it stops. The Exp. Share is a key item, on from the Pokédex scene.
+  the brake. Before Badge 3 a Pokémon below Lv13, 18 and 25 gets double experience (less grinding for the
+  first three Gyms; `GetMonotypeExp`); there it stops. Roxanne's and Brawly's aces went two levels lower, these limits did not:
+  a team arrives as strong as before. The Exp. Share is a key item, on from the Pokédex scene.
 
 ## Pokémon and moves
-- **Three starters per type**, two early wild kinds per type (Routes 101 to 104, Petalburg Woods, Route 116), and
+- **Three starters per type**, two early wild kinds per type (Routes 101 to 104, Petalburg Woods, Route 116; three
+  for Dragon, Fairy and Ice, with Druddigon, Swablu and Sentret, and four for Fire, with Numel and Torkoal), and
   up to six kinds per type for each stretch between Gyms (`gMonotypeSegmentMons`), plus rares and an Egg
   (`app/src/monotype/data/`; `tests/unit/monotype.c` checks every table). A run can catch 39 families of its type on average, from
   30 (Ice and Dragon) to 60 (Water), 15 of the stretches' kinds by Badge 4 (more choice, earlier; 29 and 8 before).
   Every starter can hurt the first forced trainers: Gastly has Smog and Abra, Hatenna and Solosis have Pound at level 1
   (Route 102's Normal and Dark Pokémon are immune to their only attacks).
 - **Every route has its own mix**: each place shows some of its stretch's kinds, three from
-  earlier stretches and, from Badge 5, three rares, fixed per map so DexNav is right (`sPlaces`, `GetPlacePicks`). A
+  earlier stretches (two around Dewford for Dragon, or its places would be alike) and, from Badge 5, three rares, fixed
+  per map so DexNav is right (`sPlaces`, `GetPlacePicks`). A
   stretch's first places show all its kinds between them; grass that needs Surf (Routes 115 and 118, New Mauville)
   and Mirage Tower never hold one alone. 40% of encounters are the player's type (25% before): 10 points are the
   earlier kinds, 10 the rares. The lists are on the showcase page, Part 2.
 - **No family is given twice**: starters, Egg, trial guardians, legendary and the six spots are all
-  different families, and no wild kind first appears after the run was given its family. A test holds both.
+  different families, and no wild kind first appears after the run was given its family. No early wild kind is of a
+  given family either. A test holds all three. One double is the owner's choice: Ice's Snover is wild from the
+  Dewford stretch on, and the second guardian is Abomasnow. Petalburg's gift
+  can't be of one either; what a player picks from the exchange aides is not checked against it.
 - **Retypes and stats** follow Renegade Platinum and Polished Crystal; every final form has 450 BST or more. A
   retype never drops a type from part of a line; Megas may add a type, never drop one.
 - **Six more retypes for Ice and Dragon** (30 families each, only with precedent in other hacks or
@@ -59,7 +65,9 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   Diancie comes with Diancite, Normal gets Arceus).
 
 ## Systems
-- **Mentor**: six scenes with gifts, a phone call for each trial, a TM against each Gym in that town's Center
+- **Mentor**: six scenes with gifts (an early TM of the type, the held item, a strong TM of the type, two TMs against
+  the rival's type; Dragon and Fairy get the strong one, Dragon Claw or Dazzling Gleam, after Badge 1 and the item after
+  Badge 2, because they lost the most before Badge 3), a phone call for each trial, a TM against each Gym in that town's Center
   (`app/dev_scripts/monotype_gym_tms.py`), Hyper Training at the Totem Den.
 - **A loss teaches** (owner, Dec 26): the Gym's guide says the Leader's strongest level before the first try. After a
   lost Gym fight the mentor speaks in the Center (type, level, the Pokémon that felled the most, one answer the player
@@ -86,7 +94,9 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   excepted, for three off-type Pokémon. Lv5, or the evolution level if only the evolved form has the type. One
   exchange from the start and one per Badge, nine in all. Starter lines, pseudo-legendaries and the type's own
   starters open at Badge 5 (sooner if wild sooner), evolved ones with the stretch they are wild in or their level.
-  Held items go back to the bag; a shiny or a legendary asks twice. The list is written by
+  Held items go back to the bag; a shiny or a legendary asks twice. **Petalburg's aide has a gift** for Dragon, Fairy,
+  Fire, Ice and Steel, the types with the smallest teams at Roxanne: one Pokémon from the same list, without the families the
+  run is given later, for nothing, once, before the first Badge (`DoMonotypeGift`). It is not one of the nine, and Next Step tells of it. The list is written by
   `python3 app/dev_scripts/monotype_exchange.py`: rerun it after a change to types, evolutions or the wild tables.
 - **Pokédex rewards** every 25 caught, and a Master Ball for all of the
   type's kinds; **in-game trades** stay inside the type.
@@ -120,6 +130,9 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   and the others may get other moves against that type. The rival and Wally have no swaps (their teams are
   built from the type tables), so their levels may go further down. `agents/sim/floor.py` moves the levels from
   sim readings.
+- **Maxie at the Space Center and Archie in the Seafloor Cavern** stand at the player's own level (team average 52 there): Maxie's team
+  Lv51 to 52, Archie's 47 to 50, each with a second held item. At the old levels (ace 44) players won 99% of first tries.
+  They stay easier than a Leader: about 85 to 90% of first tries.
 - **Levels after Badge 8**: legendary spots 50 to 55, their grunts 48 to 54, Maxie 53, Archie 55, Leader
   rematches 56 (ace 58), Victory Road 54 to 57, Wally 62, the rival 64 (lead 66), at Lilycove 40 (lead 42), Elite Four aces 67, 68, 69, 70,
   Wallace 72, each with a shift per type (20 of 20 beat Sidney at the first try; best Pokémon there 70, team average 65). The party is healed after each Elite Four room. **Calculated, not played:** by the game's experience formula a team that does the shortest road
@@ -128,14 +141,23 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 - **The League's per-type shifts were halved and put in order** so that no Elite Four member stood above the next one; a few types meet one or two that do (win rates came first): don't run
   `rival_shift.py` on them again. Results at these levels: `git show e6375810e8:playtest/FINDINGS.md`.
 
-- **Gym aces**: 13, 18, 25, 33, 34, 42, 50, 58. Flannery, Norman, Tate &
-  Liza went up two and Juan four; players arrived above them. The rival's first two fights are a level or two softer
+- **Gym aces**: 11, 16, 25, 33, 34, 42, 50, 59. Flannery, Norman, Tate &
+  Liza went up two and Juan five; players arrived above them. Roxanne and Brawly went down two (played: 65% and 58% of first tries won).
+  No Leader is raised against a type that loses to them (Winona against Grass and Dark, Flannery against Dragon, Norman against Ice,
+  Juan against Poison), and Tate & Liza are three levels up against Dark, Ghost and Steel and one against Bug, which won 34 of 36.
+  The rival's first two fights are a level or two softer
   for the types that lost most there. Route 103 again (a quarter of the players lost it): the one Pokémon there has no
   lead's bonus now: Lv5; Lv4 for Fighting, Ghost, Dragon, Dark, Steel; Lv3 for Fire, Grass, Electric, Ice, Fairy, Rock.
+  In Rustboro the team is Lv13 (lead 15). Neither the rival nor Wally in Mauville is raised against a type that lost most there:
+  Fighting, Bug and Ghost in Rustboro, Electric and Dark on Route 110, Grass and Dragon in Mauville. Two pairs were still hopeless and
+  have levels below the normal team: Fighting in Rustboro two (lead 13), Dark on Route 110 one (lead 19, so that it is still a Riolu:
+  as a Lucario, from Lv20, it won nearly every simulated fight).
+- **Tate & Liza and Wallace switch out of bad matchups** (`Smart Switching`); Juan does not. `Deep Partner Thinking` was tried on the
+  twins: no gain in the simulator, and it can freeze a double battle in this version of the base project (BAL-009).
 - **The trainers inside the Gyms** (about 890 played fights, none lost) stand two to five levels under their Leader's ace instead of
-  five to sixteen, evolved where the level says so: 10 or 11, 15 or 16, 21, 27 to 29, 30, 34 to 37, 44 or 45, 47 to 50. No trainer was taken out.
+  five to sixteen, evolved where the level says so: 8 or 9, 13 or 14, 21, 27 to 29, 30, 34 to 37, 44 or 45, 47 to 50. No trainer was taken out.
 - **Wattson against Grass, Dragon and Ground**: Manectric and Electrike bring Bite, Fire Fang and Ice Fang (`sMonotypeSwaps`).
-- **Juan**: Gorebyss, Whiscash and Walrein in place of Luvdisc, a weak Whiscash and Sealeo; ace 58; Kingdra has Dragon Pulse, not Double Team.
+- **Juan**: Gorebyss, Whiscash and Walrein in place of Luvdisc, a weak Whiscash and Sealeo; ace 59; Kingdra has Dragon Pulse, not Double Team.
   Every Pokémon of his own six holds an item (Sitrus Berries, Mystic Water, Leftovers, Kingdra's Chesto Berry).
 - **The League fields six Pokémon each**, the sixth just before the Mega ace, most with better moves and held items:
   - Sidney: Mightyena, Shiftry, Cacturne, Crawdaunt (Life Orb), **Houndoom** (Life Orb), Mega Absol.
@@ -144,8 +166,10 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   - Glacia: Dewgong, Froslass, Cloyster, Walrein, **Lapras**, Mega Glalie. Her own five are as they were; only the Mega holds an item.
   - Drake: Shelgon, Altaria, Flygon, Druddigon, **Dragonite**, Mega Salamence.
   - Wallace: Wailord, Tentacruel, Ludicolo (Life Orb), Whiscash, Milotic, Mega Gyarados, the same six a level higher, every one with an item.
+    Wailord brings a Choice Scarf with Water Spout, Surf, Ice Beam and Earthquake; Seaking, who stands in for Whiscash against ten types,
+    a Choice Band with Waterfall, Megahorn, Drill Run and Poison Jab.
   - The shifts per type give more relief than before to: Fighting, Poison and Electric (Drake), Fighting, Water and Ice (Wallace), Psychic (Sidney,
-    Phoebe), Poison (Glacia); and Flying, Rock, Bug, Ghost, Steel, Ice and Dragon (Juan).
+    Phoebe), Poison (Glacia); and Flying, Rock, Bug, Ghost, Steel, Ice and Dragon (Juan; Flying, Ice and Ghost gave a level of it back, see the table in `bosses.h`).
 - **No unevolved Pokémon in the League's soft pairs**: Shiftry, Cofagrigus, Beartic, Drampa, Appletun and Gorebyss, with mild moves.
 - **Steven's thanks in Granite Cave is a TM of the player's type** (`sStevenTms`, written by
   `app/dev_scripts/monotype_gym_tms.py`), one the mentor doesn't give.

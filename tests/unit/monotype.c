@@ -116,8 +116,12 @@ TEST("Every monotype starter and early wild mon line keeps its type, and every l
             continue;
         for (u32 i = 0; i < 3; i++)
             EXPECT_EQ(FindSpeciesWithoutType(gMonotypeStarters[type][i], type), SPECIES_NONE);
-        for (u32 i = 0; i < 2; i++)
-            EXPECT_EQ(FindSpeciesWithoutType(gMonotypeEarlyWildMons[type][i], type), SPECIES_NONE);
+        EXPECT_NE(gMonotypeEarlyWildMons[type][1], SPECIES_NONE); // two at least: the in-game trades ask for them
+        for (u32 i = 0; i < MONOTYPE_EARLY_PICKS; i++)
+        {
+            if (gMonotypeEarlyWildMons[type][i] != SPECIES_NONE)
+                EXPECT_EQ(FindSpeciesWithoutType(gMonotypeEarlyWildMons[type][i], type), SPECIES_NONE);
+        }
         EXPECT(HasType(gMonotypeLegendaries[type], type));
     }
 }
@@ -149,9 +153,9 @@ TEST("Monotype starters know a damaging move at Lv5, and early wild mons at Lv2"
             if (!KnowsDamagingMove(gMonotypeStarters[type][i], 5))
                 EXPECT_EQ(gMonotypeStarters[type][i], SPECIES_NONE); // prints the species
         }
-        for (u32 i = 0; i < 2; i++)
+        for (u32 i = 0; i < MONOTYPE_EARLY_PICKS; i++)
         {
-            if (!KnowsDamagingMove(gMonotypeEarlyWildMons[type][i], 2))
+            if (gMonotypeEarlyWildMons[type][i] != SPECIES_NONE && !KnowsDamagingMove(gMonotypeEarlyWildMons[type][i], 2))
                 EXPECT_EQ(gMonotypeEarlyWildMons[type][i], SPECIES_NONE);
         }
     }
@@ -203,9 +207,11 @@ TEST("Monotype: every starter and early wild mon line gets attacks of its type i
     {
         if (!IsValidMonotype(type))
             continue;
-        for (u32 i = 0; i < 5; i++)
+        for (u32 i = 0; i < 3 + MONOTYPE_EARLY_PICKS; i++)
         {
             enum Species species = i < 3 ? gMonotypeStarters[type][i] : gMonotypeEarlyWildMons[type][i - 3];
+            if (species == SPECIES_NONE)
+                continue;
             if (!LineGetsStabAttack(species, type, 1, 10, 0) || !LineGetsStabAttack(species, type, 75, 29, 3))
                 EXPECT_EQ(species, SPECIES_NONE); // prints the species
         }
@@ -361,7 +367,7 @@ static u32 CountPicks(u32 area, u32 level, const u16 *allowed, u32 count)
 
 TEST("Monotype: wild picks follow the map's place in its gym stretch and the habitat")
 {
-    static const u16 early[] = {SPECIES_VULPIX, SPECIES_GROWLITHE};
+    static const u16 early[] = {SPECIES_VULPIX, SPECIES_GROWLITHE, SPECIES_NUMEL, SPECIES_TORKOAL};
     u16 picks[MONOTYPE_MAX_MAP_PICKS];
     u32 count, hits;
 
@@ -480,6 +486,12 @@ TEST("Monotype: DexNav lists the map's picks by habitat")
     SetMap(MAP_ROUTE101);
     EXPECT_EQ(GetMonotypeMapPicks(FALSE, picks), 2);
     EXPECT_EQ(picks[0], SPECIES_POLIWAG);
+    VarSet(VAR_MONOTYPE, TYPE_FIRE);
+    EXPECT_EQ(GetMonotypeMapPicks(FALSE, picks), 4); // each early route shows them all
+    EXPECT_EQ(picks[2], SPECIES_NUMEL);
+    VarSet(VAR_MONOTYPE, TYPE_DRAGON);
+    EXPECT_EQ(GetMonotypeMapPicks(FALSE, picks), 3); // no empty place among them
+    EXPECT_EQ(picks[2], SPECIES_DRUDDIGON);
     SetMap(MAP_BATTLE_FRONTIER_OUTSIDE_WEST);
     EXPECT_EQ(GetMonotypeMapPicks(FALSE, picks), 0);
 }
@@ -566,7 +578,7 @@ TEST("No monotype starter is an early wild mon")
                 continue;
             for (u32 i = 0; i < 3; i++)
             {
-                for (u32 j = 0; j < 2; j++)
+                for (u32 j = 0; j < MONOTYPE_EARLY_PICKS; j++)
                     EXPECT_NE(gMonotypeStarters[starterType][i], gMonotypeEarlyWildMons[wildType][j]);
             }
         }
@@ -946,8 +958,10 @@ TEST("Monotype: tailored bosses keep their own team unless a pair is listed")
     VarSet(VAR_MONOTYPE, TYPE_NONE);
 }
 
-// Mentor gifts: scenes 1, 3, 4 and 5 give TMs. The first and third teach a move of the player's type, the last two
-// a move that is super effective against the rival's type (Ground has none it can learn: see src/monotype/mentor.c).
+// Mentor gifts: scenes 1, 3, 4 and 5 give TMs. The first and third teach a move of the player's type (the third one of
+// 75 power or more), the second is the type's held item; for Dragon and Fairy the second and third change places, so that
+// the strong TM comes before Brawly (the owner, Dec 26). The last two teach a move that is super effective against the
+// rival's type (Ground has none it can learn: see src/monotype/mentor.c).
 TEST("Monotype: mentor gifts are STAB TMs, a held item, then TMs that beat the rival's type")
 {
     for (u32 type = TYPE_NORMAL; type < NUMBER_OF_MON_TYPES; type++)
@@ -958,15 +972,20 @@ TEST("Monotype: mentor gifts are STAB TMs, a held item, then TMs that beat the r
         {
             enum Item gift = GetMonotypeMentorGift(type, scene);
             enum Type moveType = GetMoveType(GetItemTMHMMoveId(gift));
+            bool32 strongFirst = type == TYPE_DRAGON || type == TYPE_FAIRY;
 
-            if (scene == 1)
+            if (scene == (strongFirst ? 2 : 1))
             {
                 EXPECT_EQ(GetItemSecondaryId(gift), type); // the type's boosting item
                 continue;
             }
             EXPECT_EQ(GetItemPocket(gift), POCKET_TM_HM);
             if (scene < 3)
+            {
                 EXPECT_EQ(moveType, type);
+                if (scene != 0)
+                    EXPECT_GE(EffectivePower(GetItemTMHMMoveId(gift)), 75); // Dual Wingbeat hits twice
+            }
             else if (type != TYPE_GROUND)
                 EXPECT_GT(GetTypeModifier(moveType, GetMonotypeRivalType(type)), UQ_4_12(1.0));
         }
@@ -1710,8 +1729,10 @@ TEST("Monotype: the pool (totem den) grows with badges and holds only the type, 
         if (type == TYPE_NONE || type == TYPE_MYSTERY || type == TYPE_STELLAR)
             continue;
         VarSet(VAR_MONOTYPE, type);
-        EXPECT_EQ(GetMonotypePool(type, 0, pool), 2);
-        for (last = 2, badges = 1; badges <= NUM_BADGES; badges++, last = count)
+        for (last = 0, i = 0; i < MONOTYPE_EARLY_PICKS; i++)
+            last += gMonotypeEarlyWildMons[type][i] != SPECIES_NONE;
+        EXPECT_EQ(GetMonotypePool(type, 0, pool), last);
+        for (badges = 1; badges <= NUM_BADGES; badges++, last = count)
         {
             count = GetMonotypePool(type, badges, pool);
             EXPECT_GT(count, last);
@@ -1753,7 +1774,7 @@ TEST("Monotype: the exchange list has every type's lines, each once, from its ea
         }
         EXPECT_GE(n - 1, 30);
         EXPECT_GE(atStart, 10);
-        for (m = 0; m < 2; m++) // what is wild on the first routes is on it
+        for (m = 0; m < MONOTYPE_EARLY_PICKS && gMonotypeEarlyWildMons[type][m] != SPECIES_NONE; m++) // what is wild on the first routes is on it
         {
             for (n = 1; (species = GetMonotypeExchangeSpecies(type, n)) != SPECIES_NONE && species != gMonotypeEarlyWildMons[type][m]; n++)
                 ;
@@ -1833,6 +1854,88 @@ TEST("Monotype: the exchange takes three off-type Pokémon from the PC for the o
     FlagClear(FLAG_BADGE01_GET);
 }
 
+static void SetUpGiftTest(u32 type)
+{
+    VarSet(VAR_MONOTYPE, type);
+    VarSet(VAR_STARTER_MON, 0);
+    VarSet(VAR_MONOTYPE_EXCHANGES, 0);
+    FlagClear(FLAG_RECEIVED_PETALBURG_GIFT);
+    for (u32 i = 0; i < NUM_BADGES; i++)
+        FlagClear(FLAG_BADGE01_GET + i);
+    ZeroPlayerPartyMons();
+    ResetPokemonStorageSystem();
+    CreateMon(&gParties[B_TRAINER_PLAYER][0], gMonotypeStarters[type][0], 5, 0, OTID_STRUCT_PLAYER_ID);
+    SetMap(MAP_PETALBURG_CITY_POKEMON_CENTER_1F);
+}
+
+TEST("Monotype: Petalburg's aide has a gift for the five types that are thin early, before the first Badge, there alone")
+{
+    for (u32 type = TYPE_NORMAL; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        bool32 thin = type == TYPE_DRAGON || type == TYPE_FAIRY || type == TYPE_FIRE || type == TYPE_ICE || type == TYPE_STEEL;
+
+        if (!IsValidMonotype(type))
+            continue;
+        SetUpGiftTest(type);
+        EXPECT_EQ(IsMonotypeGiftHere(), thin);
+        gSpecialVar_Result = 1; // the first line of a type's list opens without a Badge
+        SetMonotypeExchangeWanted();
+        if (!thin)
+            EXPECT_EQ(DoMonotypeGift(), MON_CANT_GIVE);
+        SetMap(MAP_OLDALE_TOWN_POKEMON_CENTER_1F);
+        EXPECT(!IsMonotypeGiftHere());
+        SetMap(MAP_PETALBURG_CITY_POKEMON_CENTER_1F);
+        FlagSet(FLAG_BADGE02_GET); // any Badge
+        EXPECT(!IsMonotypeGiftHere());
+        EXPECT_EQ(DoMonotypeGift(), MON_CANT_GIVE);
+        FlagClear(FLAG_BADGE02_GET);
+    }
+}
+
+TEST("Monotype: Petalburg's gift is free, comes once, and leaves the exchange as it was")
+{
+    struct Pokemon *party = gParties[B_TRAINER_PLAYER];
+    struct Pokemon mon;
+
+    SetUpGiftTest(TYPE_DRAGON);
+    CreateMon(&mon, SPECIES_MUDKIP, 10, 0, OTID_STRUCT_PLAYER_ID);
+    SetBoxMonAt(0, 0, &mon.box);
+    EXPECT_EQ(DoMonotypeGift(), MON_CANT_GIVE); // nothing chosen: nothing happens
+    EXPECT(IsMonotypeGiftHere());
+    gSpecialVar_Result = FindExchangeLine(TYPE_DRAGON, SPECIES_DRATINI); // a starter line: not before its Badges
+    SetMonotypeExchangeWanted();
+    EXPECT_EQ(DoMonotypeGift(), MON_CANT_GIVE);
+    gSpecialVar_Result = FindExchangeLine(TYPE_DRAGON, SPECIES_DRUDDIGON);
+    SetMonotypeExchangeWanted();
+    EXPECT_EQ(DoMonotypeGift(), MON_GIVEN_TO_PARTY);
+    EXPECT_EQ(GetMonData(&party[1], MON_DATA_SPECIES), SPECIES_DRUDDIGON);
+    EXPECT_EQ(GetMonData(&party[1], MON_DATA_LEVEL), 5);
+    EXPECT_EQ(GetBoxMonDataAt(0, 0, MON_DATA_SPECIES), SPECIES_MUDKIP); // nothing was taken for it
+    EXPECT(!IsMonotypeGiftHere()); // once
+    gSpecialVar_Result = FindExchangeLine(TYPE_DRAGON, SPECIES_DRUDDIGON);
+    SetMonotypeExchangeWanted();
+    EXPECT_EQ(DoMonotypeGift(), MON_CANT_GIVE);
+    EXPECT_EQ(GetMonData(&party[2], MON_DATA_SPECIES), SPECIES_NONE);
+    EXPECT_EQ(VarGet(VAR_MONOTYPE_EXCHANGES), 0);
+    EXPECT_EQ(GetMonotypeExchangesLeft(), 1); // the exchange is still there
+    EXPECT_EQ(StartMonotypeExchange(), 1);
+}
+
+TEST("Monotype: the quest log's Next Step tells of Petalburg's gift while it waits, and it fits the message box")
+{
+    u8 with[1000];
+
+    SetUpGiftTest(TYPE_STEEL);
+    FlagSet(FLAG_SYS_POKEDEX_GET);
+    VarSet(VAR_PETALBURG_CITY_STATE, 1);
+    BufferMonotypeQuestEntry(QUEST_STORY);
+    StringCopy(with, gStringVar4);
+    EXPECT(TextFits(with));
+    FlagSet(FLAG_RECEIVED_PETALBURG_GIFT);
+    BufferMonotypeQuestEntry(QUEST_STORY);
+    EXPECT_GT(StringLength(with), StringLength(gStringVar4));
+}
+
 static bool32 EvolvesInto(enum Species species, enum Species target) // BaseForm is too slow for a loop
 {
     const struct Evolution *evolutions = GetSpeciesEvolutions(species);
@@ -1853,8 +1956,42 @@ static bool32 SharesFamily(enum Species a, enum Species b)
     return EvolvesInto(a, b) || EvolvesInto(b, a);
 }
 
+// The owner's condition (Dec 26): Petalburg's gift doubles nothing the run is given.
+TEST("Monotype: Petalburg's gift is never of a family the run is given later, and the exchange still has those")
+{
+    static const u8 types[] = {TYPE_DRAGON, TYPE_FAIRY, TYPE_FIRE, TYPE_ICE, TYPE_STEEL};
+
+    for (u32 i = 0; i < ARRAY_COUNT(types); i++)
+    {
+        u32 type = types[i], offered = 0, species;
+
+        for (u32 n = 1; (species = GetMonotypeExchangeSpecies(type, n)) != SPECIES_NONE; n++)
+        {
+            bool32 doubled = SharesFamily(species, gMonotypeEggMons[type]) || SharesFamily(species, gMonotypeLegendaries[type]);
+
+            for (u32 j = 0; j < 3; j++)
+                doubled |= SharesFamily(species, gMonotypeStarters[type][j]);
+            for (u32 j = 0; j < MONOTYPE_TRIALS; j++)
+                doubled |= SharesFamily(species, GetMonotypeTrialInfo(type, j, 1));
+            for (u32 j = 0; j < MONOTYPE_SPOTS; j++)
+                doubled |= SharesFamily(species, GetMonotypeSpotLegendary(type, j));
+            if (IsMonotypeGiftLine(type, n) && doubled)
+                EXPECT_EQ(species, SPECIES_NONE); // prints the species
+            if (GetMonotypeExchangeBadges(type, n) == 0 && !doubled)
+                EXPECT(IsMonotypeGiftLine(type, n));
+            offered += IsMonotypeGiftLine(type, n);
+        }
+        EXPECT_GE(offered, 10);
+    }
+    SetUpGiftTest(TYPE_STEEL);
+    gSpecialVar_Result = FindExchangeLine(TYPE_STEEL, SPECIES_DURALUDON); // the Egg: not as the gift, chosen some other way
+    SetMonotypeExchangeWanted();
+    EXPECT_EQ(DoMonotypeGift(), MON_CANT_GIVE);
+}
+
 // Nobody should get two of a kind. A run is given its starter, Mr. Stone's Egg, three guardians, the
-// Sky Pillar's legendary and the six spots': all of them different families.
+// Sky Pillar's legendary and the six spots': all of them different families. The early wild kinds are none of them either
+// (the owner, Dec 26).
 TEST("Monotype: no family is given twice, and no wild pick first appears after the run was given its family")
 {
     for (u32 type = TYPE_NORMAL; type < NUMBER_OF_MON_TYPES; type++)
@@ -1883,6 +2020,16 @@ TEST("Monotype: no family is given twice, and no wild pick first appears after t
             {
                 if (SharesFamily(given[i], given[j]))
                     EXPECT_EQ(given[i], SPECIES_NONE); // prints the species
+            }
+        }
+        for (u32 i = 0; i < count; i++)
+        {
+            for (u32 j = 0; j < MONOTYPE_EARLY_PICKS; j++)
+            {
+                enum Species early = gMonotypeEarlyWildMons[type][j];
+
+                if (early != SPECIES_NONE && SharesFamily(given[i], early))
+                    EXPECT_EQ(early, SPECIES_NONE);
             }
         }
         for (u32 i = 3; i < 4 + MONOTYPE_TRIALS; i++)
@@ -2038,7 +2185,7 @@ TEST("Monotype: Juan and the League have their harder teams: levels, held items,
 {
     static const struct { u16 trainer, sixth, sixthItem, ace, aceItem; u8 aceLevel; } bosses[] =
     {
-        {TRAINER_JUAN_1, SPECIES_WALREIN, ITEM_LEFTOVERS, SPECIES_KINGDRA, ITEM_CHESTO_BERRY, 58},
+        {TRAINER_JUAN_1, SPECIES_WALREIN, ITEM_LEFTOVERS, SPECIES_KINGDRA, ITEM_CHESTO_BERRY, 59},
         {TRAINER_SIDNEY, SPECIES_HOUNDOOM, ITEM_LIFE_ORB, SPECIES_ABSOL, ITEM_ABSOLITE, 67},
         {TRAINER_PHOEBE, SPECIES_DUSKNOIR, ITEM_LEFTOVERS, SPECIES_BANETTE, ITEM_BANETTITE, 68},
         {TRAINER_GLACIA, SPECIES_LAPRAS, ITEM_NONE, SPECIES_GLALIE, ITEM_GLALITITE, 69},
@@ -2047,7 +2194,7 @@ TEST("Monotype: Juan and the League have their harder teams: levels, held items,
     };
     static const struct { u16 trainer; u8 type; s8 shift; } shifts[] =
     {
-        {TRAINER_JUAN_1, TYPE_FLYING, -4}, {TRAINER_JUAN_1, TYPE_DRAGON, -2}, {TRAINER_SIDNEY, TYPE_PSYCHIC, -4}, {TRAINER_PHOEBE, TYPE_PSYCHIC, -4},
+        {TRAINER_JUAN_1, TYPE_FLYING, -3}, {TRAINER_JUAN_1, TYPE_DRAGON, -2}, {TRAINER_SIDNEY, TYPE_PSYCHIC, -4}, {TRAINER_PHOEBE, TYPE_PSYCHIC, -4},
         {TRAINER_GLACIA, TYPE_POISON, -1}, {TRAINER_DRAKE, TYPE_ELECTRIC, -3}, {TRAINER_WALLACE, TYPE_ICE, -4}, {TRAINER_WALLACE, TYPE_WATER, -3},
     };
 
@@ -2087,6 +2234,129 @@ TEST("Monotype: Roxanne and Brawly are a level higher against the types that bea
     EXPECT_EQ(GetMonotypeBossLevelShift(GetTrainerStructFromId(TRAINER_ROXANNE_1)), 0);
     VarSet(VAR_MONOTYPE, TYPE_NONE);
     EXPECT_EQ(GetMonotypeBossLevelShift(GetTrainerStructFromId(TRAINER_ROXANNE_1)), 0);
+}
+
+// The owner's picks after 159 played games (tickets BAL-006, 009, 010, 012 to 014 and 016).
+TEST("Monotype: Roxanne and Brawly are two levels lower, their Gyms' trainers still under them")
+{
+    static const struct { u16 leader; u8 ace; u16 trainers[6]; } gyms[] =
+    {
+        {TRAINER_ROXANNE_1, 11, {TRAINER_JOSH, TRAINER_TOMMY, TRAINER_MARC}},
+        {TRAINER_BRAWLY_1, 16, {TRAINER_TAKAO, TRAINER_JOCELYN, TRAINER_LAURA, TRAINER_BRENDEN, TRAINER_CRISTIAN, TRAINER_LILITH}},
+    };
+
+    for (u32 i = 0; i < ARRAY_COUNT(gyms); i++)
+    {
+        const struct Trainer *leader = &sGameTrainers[DIFFICULTY_NORMAL][gyms[i].leader];
+
+        EXPECT_EQ(leader->party[leader->partySize - 1].lvl, gyms[i].ace);
+        for (u32 j = 0; j < leader->poolSize; j++)
+            EXPECT_LE(leader->party[j].lvl, gyms[i].ace);
+        for (u32 j = 0; j < ARRAY_COUNT(gyms[i].trainers) && gyms[i].trainers[j] != TRAINER_NONE; j++)
+        {
+            const struct Trainer *trainer = &sGameTrainers[DIFFICULTY_NORMAL][gyms[i].trainers[j]];
+
+            for (u32 k = 0; k < trainer->partySize; k++)
+                EXPECT_LE(trainer->party[k].lvl + 2, gyms[i].ace);
+        }
+    }
+}
+
+TEST("Monotype: no Leader is raised against a type that loses to them, and Tate & Liza are against the types that always won")
+{
+    static const struct { u16 trainer; u8 type; s8 shift; } shifts[] =
+    {
+        {TRAINER_WINONA_1, TYPE_GRASS, 0}, {TRAINER_WINONA_1, TYPE_DARK, 0}, {TRAINER_FLANNERY_1, TYPE_DRAGON, 0}, {TRAINER_NORMAN_1, TYPE_ICE, 0},
+        {TRAINER_JUAN_1, TYPE_POISON, 0}, {TRAINER_JUAN_1, TYPE_ICE, -1}, {TRAINER_JUAN_1, TYPE_GRASS, 0}, {TRAINER_JUAN_1, TYPE_ELECTRIC, 0},
+        {TRAINER_JUAN_1, TYPE_GHOST, 0}, {TRAINER_JUAN_1, TYPE_PSYCHIC, 1}, {TRAINER_JUAN_1, TYPE_ROCK, -4},
+        {TRAINER_TATE_AND_LIZA_1, TYPE_DARK, 3}, {TRAINER_TATE_AND_LIZA_1, TYPE_GHOST, 3}, {TRAINER_TATE_AND_LIZA_1, TYPE_STEEL, 3},
+        {TRAINER_TATE_AND_LIZA_1, TYPE_BUG, 1}, {TRAINER_TATE_AND_LIZA_1, TYPE_FIRE, 1},
+    };
+
+    for (u32 i = 0; i < ARRAY_COUNT(shifts); i++)
+    {
+        VarSet(VAR_MONOTYPE, shifts[i].type);
+        EXPECT_EQ(GetMonotypeBossLevelShift(GetTrainerStructFromId(shifts[i].trainer)), shifts[i].shift);
+    }
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
+TEST("Monotype: the rival and Wally are not raised against the types that lose to them, and the rival in Rustboro is a level lower")
+{
+    // Fighting in Rustboro (two) and Dark on Route 110 (one) also have levels taken off: they still lost nearly every try.
+    // The lead, two levels above the rest, comes out last.
+    static const struct { u16 trainer; u8 type, size, ace; } fights[] =
+    {
+        {TRAINER_MAY_RUSTBORO_TORCHIC, TYPE_FIGHTING, 2, 13}, {TRAINER_MAY_RUSTBORO_TORCHIC, TYPE_BUG, 2, 15}, {TRAINER_BRENDAN_RUSTBORO_MUDKIP, TYPE_GHOST, 2, 15},
+        {TRAINER_MAY_RUSTBORO_TORCHIC, TYPE_WATER, 2, 15}, {TRAINER_MAY_RUSTBORO_TORCHIC, TYPE_NORMAL, 2, 16},
+        {TRAINER_MAY_ROUTE_110_TORCHIC, TYPE_ELECTRIC, 3, 20}, {TRAINER_MAY_ROUTE_110_TORCHIC, TYPE_DARK, 3, 19}, {TRAINER_MAY_ROUTE_110_TORCHIC, TYPE_NORMAL, 3, 21},
+        {TRAINER_WALLY_MAUVILLE, TYPE_GRASS, 3, 21}, {TRAINER_WALLY_MAUVILLE, TYPE_DRAGON, 3, 21}, {TRAINER_WALLY_MAUVILLE, TYPE_BUG, 3, 23},
+    };
+    struct Pokemon *party = gParties[B_TRAINER_OPPONENT_A];
+
+    for (u32 i = 0; i < ARRAY_COUNT(fights); i++)
+    {
+        VarSet(VAR_MONOTYPE, fights[i].type);
+        EXPECT_EQ(MonotypeBuildGeneratedBoss(party, GetTrainerStructFromId(fights[i].trainer)), fights[i].size);
+        EXPECT_EQ(GetMonData(&party[fights[i].size - 1], MON_DATA_LEVEL), fights[i].ace);
+    }
+    // At Lv20 the lead against Dark was a Lucario, and that fight was lost nearly every time.
+    VarSet(VAR_MONOTYPE, TYPE_DARK);
+    MonotypeBuildGeneratedBoss(party, GetTrainerStructFromId(TRAINER_BRENDAN_ROUTE_110_MUDKIP));
+    EXPECT_EQ(GetMonData(&party[2], MON_DATA_SPECIES), SPECIES_RIOLU);
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
+TEST("Monotype: Tate & Liza switch, and Wallace switches and has better held items on his two weakest Pokémon")
+{
+    static const struct { u16 species, item, move; } sets[] =
+    {
+        {SPECIES_WAILORD, ITEM_CHOICE_SCARF, MOVE_EARTHQUAKE}, {SPECIES_SEAKING, ITEM_CHOICE_BAND, MOVE_MEGAHORN},
+    };
+    const struct Trainer *twins = &sGameTrainers[DIFFICULTY_NORMAL][TRAINER_TATE_AND_LIZA_1];
+    const struct Trainer *wallace = &sGameTrainers[DIFFICULTY_NORMAL][TRAINER_WALLACE];
+
+    EXPECT(twins->aiFlags & AI_FLAG_SMART_SWITCHING);
+    EXPECT(wallace->aiFlags & AI_FLAG_SMART_SWITCHING);
+    for (u32 i = 0; i < ARRAY_COUNT(sets); i++)
+    {
+        const struct TrainerMon *mon = NULL;
+        bool32 knows = FALSE;
+
+        for (u32 j = 0; j < wallace->poolSize; j++)
+        {
+            if (wallace->party[j].species == sets[i].species)
+                mon = &wallace->party[j];
+        }
+        ASSUME(mon != NULL);
+        EXPECT_EQ(mon->heldItem, sets[i].item);
+        for (u32 j = 0; j < MAX_MON_MOVES; j++)
+            knows |= mon->moves[j] == sets[i].move;
+        EXPECT(knows);
+    }
+}
+
+TEST("Monotype: Maxie at the Space Center and Archie in the Seafloor Cavern stand at the player's level, under the next Leader")
+{
+    static const struct { u16 trainer; u8 ace, below; } bosses[] =
+    {
+        {TRAINER_MAXIE_MOSSDEEP, 52, 59}, {TRAINER_ARCHIE, 50, 59},
+    };
+
+    for (u32 i = 0; i < ARRAY_COUNT(bosses); i++)
+    {
+        const struct Trainer *trainer = &sGameTrainers[DIFFICULTY_NORMAL][bosses[i].trainer];
+        u32 items = 0;
+
+        EXPECT_EQ(trainer->party[trainer->partySize - 1].lvl, bosses[i].ace);
+        for (u32 j = 0; j < trainer->partySize; j++)
+        {
+            EXPECT_GE(trainer->party[j].lvl, 47);
+            EXPECT_LT(trainer->party[j].lvl, bosses[i].below);
+            items += trainer->party[j].heldItem != ITEM_NONE;
+        }
+        EXPECT_GE(items, 2);
+    }
 }
 
 TEST("Monotype: the four in-game trades ask for and give Pokémon of the player's type")
@@ -2782,10 +3052,10 @@ TEST("Monotype: the level to beat is the Leader's strongest against your type")
     enum Species species = SPECIES_NONE;
 
     VarSet(VAR_MONOTYPE, TYPE_WATER);
-    EXPECT_EQ(GetMonotypeGymAceLevel(0, roxanne, &species), 13);
+    EXPECT_EQ(GetMonotypeGymAceLevel(0, roxanne, &species), 11);
     EXPECT_EQ(species, SPECIES_NOSEPASS);
     VarSet(VAR_MONOTYPE, TYPE_FIRE); // a level higher against Fire
-    EXPECT_EQ(GetMonotypeGymAceLevel(0, roxanne, &species), 14);
+    EXPECT_EQ(GetMonotypeGymAceLevel(0, roxanne, &species), 12);
     VarSet(VAR_MONOTYPE, TYPE_NONE);
 }
 

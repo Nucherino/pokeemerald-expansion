@@ -338,6 +338,8 @@ def _next_steps() -> list[tuple[str, str]]:
 
 
 NEXT_STEPS = _next_steps()
+# The types that get one Pokémon for nothing from the aide in Petalburg's Center before the first Badge (IsMonotypeGiftWaiting).
+GIFT_TYPES = re.findall(r"TYPE_(\w+)", re.search(r"sGiftTypes\[\] = \{(.*?)\}", source("src/monotype/monotype.c"))[1])
 
 
 def _trial_adds() -> tuple[dict[str, str], str]:
@@ -402,6 +404,7 @@ def next_step(g: Game) -> str:
         return champion
     names = {"badges": badges, "trials": var(0x9B), "type": 0, "TYPE_NONE": -1, "VAR_SOOTOPOLIS_CITY_STATE": 0x405E, "VAR_PETALBURG_CITY_STATE": 0x4057, "VAR_MOSSDEEP_CITY_STATE": 0x405D,
              "VAR_SKY_PILLAR_STATE": 0x40CA, "FLAG_SYS_POKEDEX_GET": 0x861, "FLAG_VISITED_DEWFORD_TOWN": 0x871, "FlagGet": g.flag, "VarGet": var,
+             "IsMonotypeGiftWaiting": lambda: g.status.get("type", "") in GIFT_TYPES and not g.badges() and not g.flag(FLAG_IDS["FLAG_RECEIVED_PETALBURG_GIFT"]),
              "IsInSeafloorCavern": lambda: here.startswith("SeafloorCavern_")} | FLAG_IDS
     for test, text in NEXT_STEPS:
         if eval(test, {"__builtins__": {}}, names):

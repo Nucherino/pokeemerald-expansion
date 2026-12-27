@@ -651,6 +651,9 @@ gSpecials::
 	def_special SetMonotypeExchangeWanted
 	def_special IsMonotypeExchangeMonSpecial
 	def_special DoMonotypeExchange
+	def_special IsMonotypeGiftHere
+	def_special DoMonotypeGift
+	def_special BuildMonotypeGiftList
 	def_special SetUpMonotypeDen
 	def_special SetMonotypeDenBattle
 	def_special GetMonotypeDenState

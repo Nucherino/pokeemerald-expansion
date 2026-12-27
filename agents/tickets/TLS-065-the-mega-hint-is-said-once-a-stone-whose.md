@@ -2,7 +2,7 @@
 id: TLS-065
 team: tools
 title: The Mega hint is said once: a stone whose Pokémon joins later is never given, and nothing speaks of it at a boss
-status: open
+status: approved
 needs_owner: no
 size: normal
 seen: 17

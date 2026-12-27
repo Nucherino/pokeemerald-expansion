@@ -2,7 +2,7 @@
 id: TLS-072
 team: tools
 title: The move-forget question reaches players as text only, with no way to see which move goes
-status: open
+status: approved
 needs_owner: no
 size: small
 seen: 23

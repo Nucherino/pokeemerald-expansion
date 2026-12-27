@@ -67,9 +67,9 @@ BOSSES = {
     # The rival and Wally: their teams are built from the player's type (src/monotype/teams.c).
     "BRENDAN_ROUTE_103_MUDKIP": 0, "BRENDAN_RUSTBORO_MUDKIP": 1, "BRENDAN_ROUTE_110_MUDKIP": 2, "WALLY_MAUVILLE": 2,
     "BRENDAN_ROUTE_119_MUDKIP": 5, "BRENDAN_LILYCOVE_MUDKIP": 6, "WALLY_VR_1": 8, "BRENDAN_EVER_GRANDE": 8,
-    # Team Magma and Team Aqua. Not simulated: the Mossdeep tag battle beside Steven (shortcut: add it if it worries).
+    # Team Magma and Team Aqua. MAXIE_MOSSDEEP is the tag battle beside Steven, against Maxie and Tabitha.
     "TABITHA_MT_CHIMNEY": 3, "MAXIE_MT_CHIMNEY": 3, "SHELLY_WEATHER_INSTITUTE": 5, "MATT": 6,
-    "TABITHA_MAGMA_HIDEOUT": 6, "MAXIE_MAGMA_HIDEOUT": 6, "SHELLY_SEAFLOOR_CAVERN": 7, "ARCHIE": 7,
+    "TABITHA_MAGMA_HIDEOUT": 6, "MAXIE_MAGMA_HIDEOUT": 6, "MAXIE_MOSSDEEP": 7, "SHELLY_SEAFLOOR_CAVERN": 7, "ARCHIE": 7,
     "MAXIE_TERRA_CAVE": 8, "ARCHIE_MARINE_CAVE": 8,  # in the weather caves, before the League (Dec 18)
     # The Leaders' rematches: four are required before the League (Dec 18). Not in the long run's default list.
     **dict.fromkeys(REMATCHES, 8),
@@ -81,7 +81,7 @@ BOSS_SIZES = {
     "BRENDAN_ROUTE_103_MUDKIP": 1, "BRENDAN_RUSTBORO_MUDKIP": 2, "BRENDAN_ROUTE_110_MUDKIP": 3, "WALLY_MAUVILLE": 3,
     "BRENDAN_ROUTE_119_MUDKIP": 4, "BRENDAN_LILYCOVE_MUDKIP": 5, "WALLY_VR_1": 6, "BRENDAN_EVER_GRANDE": 6,
     "TABITHA_MT_CHIMNEY": 4, "MAXIE_MT_CHIMNEY": 4, "SHELLY_WEATHER_INSTITUTE": 4, "MATT": 4,
-    "TABITHA_MAGMA_HIDEOUT": 4, "MAXIE_MAGMA_HIDEOUT": 4, "SHELLY_SEAFLOOR_CAVERN": 4, "ARCHIE": 4,
+    "TABITHA_MAGMA_HIDEOUT": 4, "MAXIE_MAGMA_HIDEOUT": 4, "MAXIE_MOSSDEEP": 3, "SHELLY_SEAFLOOR_CAVERN": 4, "ARCHIE": 4,
     "MAXIE_TERRA_CAVE": 6, "ARCHIE_MARINE_CAVE": 6, **dict.fromkeys(REMATCHES, 6),
 }
 MOVE_NAMES = gba.parse_names("include/constants/moves.h", r"^\s+MOVE_(\w+) = (\d+),")
@@ -214,7 +214,7 @@ def main() -> None:
             seed = rng.getrandbits(32)
             # As many Pokémon as the boss has, and a full party in every battle after the fourth Gym
             # (user, Dec 19; until then one fewer to one more than the boss).
-            size = 6 if BOSSES[boss] >= 4 else BOSS_SIZES[boss]
+            size = 6 if BOSSES[boss] >= 4 and boss != "MAXIE_MOSSDEEP" else BOSS_SIZES[boss]  # beside Steven: three
             style, items = rng.randrange(len(STYLES)), rng.randrange(2)
             # The same team and dice at each skill: the difference is the play. Cut after the first long run (Dec 2026):
             # strong (within 1.4 points of average in every cell), carry teams (the Exp. Share is on from the start)

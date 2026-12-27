@@ -90,7 +90,7 @@
 #define FLAG_HIDE_MARINE_CAVE_ARCHIE 0x44 // Monotype: set by the map on entry
 #define FLAG_LEAGUE_GATE_OPEN        0x45 // Monotype: the official at Victory Road has let you through
 #define FLAG_HIDE_ORIGIN_GRUNTS       0x46 // Monotype: set by the map on entry (they come with Badge 8)
-#define FLAG_UNUSED_0x047    0x47 // Unused Flag
+#define FLAG_RECEIVED_PETALBURG_GIFT 0x47 // Monotype: the exchange aide in Petalburg has given the free Pokémon
 #define FLAG_UNUSED_0x048    0x48 // Unused Flag
 #define FLAG_UNUSED_0x049    0x49 // Unused Flag
 #define FLAG_UNUSED_0x04A    0x4A // Unused Flag

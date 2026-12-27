@@ -1,9 +1,13 @@
 @ The exchange center (src/monotype/monotype.c): one of Prof. Birch's aides stands by the PC in every Pokémon Center
 @ and swaps three Pokémon in the PC that are not the player's type for one that is, chosen from a list. One
-@ exchange from the start, one more for every Badge.
+@ exchange from the start, one more for every Badge. The one in Petalburg also has a gift for the types that are thin
+@ before the first Badge: one from the same list, for nothing (IsMonotypeGiftHere), without the families the run is
+@ given later (IsMonotypeGiftLine).
 EventScript_ExchangeAide::
 	lock
 	faceplayer
+	specialvar VAR_RESULT, IsMonotypeGiftHere
+	goto_if_eq VAR_RESULT, TRUE, EventScript_ExchangeAide_Gift
 	specialvar VAR_RESULT, GetMonotypeExchangesLeft
 	goto_if_eq VAR_RESULT, 0, EventScript_ExchangeAide_NoneLeft
 	specialvar VAR_RESULT, StartMonotypeExchange
@@ -80,6 +84,57 @@ EventScript_ExchangeAide_Declined:
 	msgbox EventScript_ExchangeAide_Text_Declined, MSGBOX_DEFAULT
 	release
 	end
+
+EventScript_ExchangeAide_Gift:
+	msgbox EventScript_ExchangeAide_Text_Gift, MSGBOX_DEFAULT
+EventScript_ExchangeAide_GiftList:
+	message EventScript_ExchangeAide_Text_GiftWhich
+	waitmessage
+	special BuildMonotypeGiftList
+	dynmultistack 0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_SHOW_EXCHANGE
+	goto_if_eq VAR_RESULT, MULTI_B_PRESSED, EventScript_ExchangeAide_GiftLater
+	special SetMonotypeExchangeWanted
+	msgbox EventScript_ExchangeAide_Text_GiftPick, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, EventScript_ExchangeAide_GiftList
+	specialvar VAR_RESULT, DoMonotypeGift
+	goto_if_eq VAR_RESULT, MON_CANT_GIVE, EventScript_ExchangeAide_GiftLater
+	playfanfare MUS_OBTAIN_ITEM
+	message EventScript_ExchangeAide_Text_GiftReceived
+	waitmessage
+	waitfanfare
+	call_if_eq VAR_RESULT, MON_GIVEN_TO_PC, EventScript_ExchangeAide_SentToPC
+	msgbox EventScript_ExchangeAide_Text_GiftThanks, MSGBOX_DEFAULT
+	release
+	end
+
+EventScript_ExchangeAide_GiftLater:
+	msgbox EventScript_ExchangeAide_Text_GiftLater, MSGBOX_DEFAULT
+	release
+	end
+
+EventScript_ExchangeAide_Text_Gift:
+	.string "I'm one of PROF. BIRCH's aides.\p"
+	.string "A TRAINER like you? Take this one!\n"
+	.string "It's free, and you choose which.$"
+
+EventScript_ExchangeAide_Text_GiftWhich:
+	.string "Which one would you like?$"
+
+EventScript_ExchangeAide_Text_GiftPick:
+	.string "{STR_VAR_1}, at Lv. {STR_VAR_2}?$"
+
+EventScript_ExchangeAide_Text_GiftReceived:
+	.string "{PLAYER} received {STR_VAR_1}!$"
+
+EventScript_ExchangeAide_Text_GiftThanks:
+	.string "Take good care of it!\p"
+	.string "After this one, I trade: three\n"
+	.string "POKéMON of other types from your PC\l"
+	.string "for one of yours.$"
+
+EventScript_ExchangeAide_Text_GiftLater:
+	.string "No hurry. It's yours until you earn\n"
+	.string "your first BADGE.$"
 
 EventScript_ExchangeAide_Text_Want:
 	.string "Exchanges you have left: {STR_VAR_1}.\n"
