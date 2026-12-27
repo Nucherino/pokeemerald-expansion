@@ -8,7 +8,7 @@ size: normal
 seen: 9
 found_by: tools-lead
 evidence: r3x54: bare handbacks 277 (170 TATE_AND_LIZA in 51 games, 63 WATTSON in 6); 17 chains of 3 or more in 9 games, 101 calls; fairy-average-1 sessions 22-23: 10 then 17 in a row from Route118 (43,11), position unchanged
-tokens: 0
+tokens: 30000
 ---
 
 ## What
@@ -28,3 +28,8 @@ Say the map and tile in the handback; after two with no movement give up with a 
   a search is about 1.7 times faster. The handback names the map and tile; the second in a row without a step gives
   the trip up and says why. Checks: a part in check_play `check_routes`.
 - Dec 26, orchestrator: taken into `dev` with the batch. Stays open: the stall on Route 118 (43, 11) was not reproduced; what changed is that a handback says where the player stands and a second one without a step gives the trip up.
+- coder, Dec 27: the handback no longer comes without a sign. A call cut while clearing a map now names the map and
+  tile and counts like any other; one cut in a room's search says how many places it has tried; a third call of one trip
+  that ends on the same tile gives up (the way leads back there). The Route118 stall itself is still not reproduced.
+  Checks: parts in check_tools and check_routes.
+- coder, Dec 27: on branch t/TLS-tools: check_play.py whole, twice in a row, both exit 0; check_server.py, check_harness.py, smoke.py (55/55) and docs_check.py passed.

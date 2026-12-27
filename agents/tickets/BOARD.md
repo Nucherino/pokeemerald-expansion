@@ -2,20 +2,13 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Approved (13)
+## Approved (6)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
-| [TLS-069](TLS-069-catch-still-throws-its-balls-at-a-wild-p.md) | tools | `catch` still throws its Balls at a wild Pokémon over half HP after a weakening hit failed (TLS-057 left over) | 38 | small |  |
-| [TLS-072](TLS-072-the-move-forget-question-reaches-players.md) | tools | The move-forget question reaches players as text only, with no way to see which move goes | 23 | small |  |
-| [TLS-065](TLS-065-the-mega-hint-is-said-once-a-stone-whose.md) | tools | The Mega hint is said once: a stone whose Pokémon joins later is never given, and nothing speaks of it at a boss | 17 | normal |  |
 | [TXT-024](TXT-024-bosses-speak-in-the-fight-and-every-lead.md) | text | Bosses speak in the fight, and every Leader, the rival and the villains' bosses get the VS screen | 17 | hard | **yes** |
 | [TXT-025](TXT-025-after-the-second-trial-nobody-makes-the.md) | text | After the second trial nobody makes the player try their Mega: 17 of 50 players never Mega Evolved | 17 | normal | **yes** |
-| [TLS-062](TLS-062-small-faults-of-the-players-tools-from-r.md) | tools | Small faults of the players' tools from round 2: catch with no name takes any type, braille signs print as garbage, dropped or doubled battle lines | 12 | normal |  |
 | [TLS-068](TLS-068-go-hands-back-still-on-the-way-again-and.md) | tools | `go` hands back 'Still on the way' again and again with no sign of where it is (TLS-060 left over) | 9 | normal |  |
-| [TLS-070](TLS-070-an-explorer-walks-across-hoenn-to-the-re.md) | tools | An explorer walks across Hoenn to the rematches: should it fly when no unbeaten trainer is on the way? | 9 | small | **yes** |
-| [TLS-073](TLS-073-the-tools-check-fails-by-chance-a-wild-p.md) | tools | The tools check fails by chance: a wild Pokémon walks into a trip that is meant to be undisturbed, or a wild fight ends early | 4 | small |  |
-| [BUG-012](BUG-012-a-repel-may-not-keep-away-the-wild-pok-m.md) | bugs | A Repel may not keep away the wild Pokémon that walk about, when their level was raised to the team's | 2 | small |  |
 | [ANI-030](ANI-030-hits-you-can-feel-music-that-turns.md) | animation | Hits you can feel, music that turns | 1 | normal | **yes** |
 | [TXT-026](TXT-026-the-one-that-beat-you-a-lost-boss-fight.md) | text | The one that beat you: a lost boss fight leaves nothing behind on the next try | 1 | normal | **yes** |
 | [UI-027](UI-027-your-aura-grows-with-your-badges.md) | ui | Your aura grows with your Badges | 1 | hard | **yes** |
@@ -26,7 +19,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 |---|---|---|---|---|---|
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
 
-## Done (165)
+## Done (172)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -63,6 +56,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-054](archive/TLS-054-go-to-the-three-sealed-ruins-says-going.md) | tools | `go` to the three sealed ruins says "going round in a loop" instead of that they are shut | 42 | small |  |
 | [ANI-013](archive/ANI-013-dragon-pulse-and-water-pulse-the-same-th.md) | animation | Dragon Pulse and Water Pulse: the same thin rings, no hit at the end | 40 | normal | **yes** |
 | [TLS-039](archive/TLS-039-go-to-archie-picks-the-marine-cave-archi.md) | tools | `go` by name picks someone who is not there: the Marine Cave Archie, Wattson's empty spot | 40 | small |  |
+| [TLS-069](archive/TLS-069-catch-still-throws-its-balls-at-a-wild-p.md) | tools | `catch` still throws its Balls at a wild Pokémon over half HP after a weakening hit failed (TLS-057 left over) | 38 | small |  |
 | [ANI-018](archive/ANI-018-psybeam-thin-yellow-hoops-and-no-hit-at.md) | animation | Psybeam: thin yellow hoops and no hit at the end | 35 | normal | **yes** |
 | [TLS-043](archive/TLS-043-a-shut-gym-or-cave-door-in-sootopolis-is.md) | tools | A shut Gym or cave door in Sootopolis is reported as "going round in a loop" | 35 | small |  |
 | [ANI-011](archive/ANI-011-take-down-a-90-power-tackle-that-is-one.md) | animation | Take Down: a 90-power tackle that is one small star | 34 | normal | **yes** |
@@ -76,6 +70,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-019](archive/TXT-019-next-step-does-not-say-steven-takes-you.md) | text | Next Step does not say STEVEN takes you to WALLACE | 27 | small |  |
 | [UI-012](archive/UI-012-quest-log-new-stays-on-every-row-until-e.md) | ui | Quest log: NEW stays on every row until each one is selected | 26 | small | **yes** |
 | [ANI-028](archive/ANI-028-bug-buzz-the-sound-waves-stay-on-the-use.md) | animation | Bug Buzz: the sound waves stay on the user and never reach the target | 24 | normal | **yes** |
+| [TLS-072](archive/TLS-072-the-move-forget-question-reaches-players.md) | tools | The move-forget question reaches players as text only, with no way to see which move goes | 23 | small |  |
 | [UI-015](archive/UI-015-credits-are-long-and-cannot-be-sped-up.md) | ui | Credits are long and cannot be sped up | 23 | small | **yes** |
 | [TLS-048](archive/TLS-048-replies-tell-of-screens-and-questions-th.md) | tools | Replies tell of screens and questions that are not there: a "move screen" after the credits, "Do what with this PKMN?" after `fly` | 22 | small |  |
 | [ANI-020](archive/ANI-020-power-gem-the-gems-never-visibly-hit-and.md) | animation | Power Gem: the gems never visibly hit, and the target does not react | 21 | normal | **yes** |
@@ -87,6 +82,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-010](archive/TXT-010-next-step-does-not-say-how-the-magma-hid.md) | text | Next Step does not say how the Magma hideout on Jagged Pass opens | 19 | small |  |
 | [ANI-029](archive/ANI-029-spark-a-tackle-that-is-one-tiny-star.md) | animation | Spark: a tackle that is one tiny star | 18 | small | **yes** |
 | [TXT-011](archive/TXT-011-petalburg-gym-s-locked-doors-do-not-say.md) | text | Petalburg Gym's locked doors do not say what opens them | 18 | small |  |
+| [TLS-065](archive/TLS-065-the-mega-hint-is-said-once-a-stone-whose.md) | tools | The Mega hint is said once: a stone whose Pokémon joins later is never given, and nothing speaks of it at a boss | 17 | normal |  |
 | [TXT-021](archive/TXT-021-the-trial-s-mega-stone-line-does-not-say.md) | text | The trial's Mega Stone line does not say to hold the stone or how to Mega Evolve | 17 | small |  |
 | [ANI-026](archive/ANI-026-foul-play-two-thin-pink-rings-and-no-blo.md) | animation | Foul Play: two thin pink rings and no blow | 15 | normal | **yes** |
 | [TLS-050](archive/TLS-050-capt-stern-shows-as-scientist-1-trainer.md) | tools | Capt. Stern shows as "scientist 1: trainer GRUNT_MUSEUM_1" and the delivery scene's lines are dropped | 15 | small |  |
@@ -98,6 +94,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [UI-022](archive/UI-022-trainer-card-empty-badge-slots-look-like.md) | ui | Trainer Card: empty badge slots look like stray numbers, progress is not stated | 14 | normal | **yes** |
 | [TLS-060](archive/TLS-060-a-trip-to-tate-and-liza-can-still-take-o.md) | tools | A trip to Tate and Liza can still take over two minutes (TLS-038 left over) | 13 | small |  |
 | [SPR-010](archive/SPR-010-alternatives-for-the-looks-of-golem-grav.md) | sprites | Alternatives for the looks of Golem, Graveler, Noibat, Shuppet | 12 | normal | **yes** |
+| [TLS-062](archive/TLS-062-small-faults-of-the-players-tools-from-r.md) | tools | Small faults of the players' tools from round 2: catch with no name takes any type, braille signs print as garbage, dropped or doubled battle lines | 12 | normal |  |
 | [TXT-016](archive/TXT-016-next-step-does-not-say-where-the-harbor.md) | text | Next Step does not say where the HARBOR is | 12 | small |  |
 | [TLS-031](archive/TLS-031-buy-answers-bought-0-tmxx-for-0-when-you.md) | tools | `buy` answers 'Bought 0 TMxx for 0' when you already own the TM | 11 | small |  |
 | [TLS-056](archive/TLS-056-sootopolis-after-the-calm-go-to-juan-say.md) | tools | Sootopolis after the calm: `go` to Juan says "going round in a loop" while Wallace bars the Gym (TLS-043 did not hold) | 11 | small |  |
@@ -108,6 +105,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [UI-003](archive/UI-003-dexnav-shows-empty-areas.md) | ui | DexNav shows empty areas | 10 | small | **yes** |
 | [SPR-011](archive/SPR-011-alternatives-for-the-looks-of-duskull-cu.md) | sprites | Alternatives for the looks of Duskull, Cubchoo, Swellow, Perrserker | 9 | normal | **yes** |
 | [TLS-009](archive/TLS-009-go-a-blocked-road-does-not-say-who-or-wh.md) | tools | go: a blocked road does not say who or what is in the way | 9 | normal |  |
+| [TLS-070](archive/TLS-070-an-explorer-walks-across-hoenn-to-the-re.md) | tools | An explorer walks across Hoenn to the rematches: should it fly when no unbeaten trainer is on the way? | 9 | small | **yes** |
 | [TXT-001](archive/TXT-001-late-mentor-visits-tell-old-news.md) | text | Late mentor visits tell old news | 9 | normal | **yes** |
 | [TLS-029](archive/TLS-029-catch-throws-at-full-hp-or-not-at-all-af.md) | tools | `catch` throws at full HP, or not at all after a knock-out, without saying why it did not weaken | 8 | normal |  |
 | [TXT-004](archive/TXT-004-the-weather-scientist-s-storm-line-reads.md) | text | The weather scientist's storm line reads as cut off | 8 | small | **yes** |
@@ -125,6 +123,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-018](archive/TLS-018-switching-in-a-double-battle-can-loop-on.md) | tools | Switching in a double battle can loop on the party screen | 4 | normal |  |
 | [TLS-030](archive/TLS-030-a-ball-is-used-after-the-wild-pokemon-ha.md) | tools | A Ball is used after the wild Pokemon has fainted ('Aaa used the Ultra Ball') | 4 | normal |  |
 | [TLS-059](archive/TLS-059-go-to-terracave-end-still-loops-from-rou.md) | tools | `go(to="TerraCave_End")` still loops from Route 118 (TLS-044 did not hold) | 4 | small |  |
+| [TLS-073](archive/TLS-073-the-tools-check-fails-by-chance-a-wild-p.md) | tools | The tools check fails by chance: a wild Pokémon walks into a trip that is meant to be undisturbed, or a wild fight ends early | 4 | small |  |
 | [TXT-003](archive/TXT-003-norman-before-four-badges-does-not-say-t.md) | text | Norman before four Badges does not say to come back with four | 4 | small | **yes** |
 | [SPR-004](archive/SPR-004-alternatives-for-the-looks-of-dugtrio-be.md) | sprites | Alternatives for the looks of Dugtrio, Beartic, Dusclops, Mightyena | 3 | normal | **yes** |
 | [SPR-005](archive/SPR-005-alternatives-for-the-looks-of-abomasnow.md) | sprites | Alternatives for the looks of Abomasnow, Cyclizar, Goodra, Granbull | 3 | normal | **yes** |
@@ -137,6 +136,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-023](archive/TXT-023-next-step-at-the-weather-institute-does.md) | text | Next Step at the Weather Institute does not say Team Aqua's boss is upstairs | 3 | small |  |
 | [UI-013](archive/UI-013-town-map-only-the-spot-under-the-cursor.md) | ui | Town map: only the spot under the cursor has a name | 3 | normal | **yes** |
 | [UI-014](archive/UI-014-pokedex-list-the-type-counter-does-not-s.md) | ui | Pokedex list: the type counter does not say what it counts | 3 | small | **yes** |
+| [BUG-012](archive/BUG-012-a-repel-may-not-keep-away-the-wild-pok-m.md) | bugs | A Repel may not keep away the wild Pokémon that walk about, when their level was raised to the team's | 2 | small |  |
 | [TLS-012](archive/TLS-012-heal-walks-to-a-far-pokemon-center.md) | tools | heal walks to a far Pokemon Center | 2 | normal |  |
 | [TLS-013](archive/TLS-013-lines-said-after-a-battle-are-dropped-a.md) | tools | Lines said after a battle are dropped: a guardian's joining was never shown | 2 | small |  |
 | [TLS-015](archive/TLS-015-go-cannot-climb-a-muddy-slope-so-one-sto.md) | tools | go cannot climb a muddy slope, so one storm cave is out of its reach | 2 | normal |  |

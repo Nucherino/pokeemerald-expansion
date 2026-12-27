@@ -1,10 +1,11 @@
 """The tools for people and boxes: `interact`, `advance`, `answer` and `keys`.
-Needs common, walking, team (send), replies and Game."""
+Needs common, walking, team (send), battles (forget_move), replies and Game."""
 
 from .common import BUTTON, STEPS
 from .game import game
 from .replies import report
 from .walking import walk_xy
+from .battles import forget_move
 from .team import send
 
 gba = None  # mcp_server, set by play_tools.register()
@@ -59,8 +60,11 @@ def advance(name: str) -> str:
 
 def answer(name: str, choice: int) -> str:
     """Answer the box that is open, without a picture: a Yes/No box (1 Yes, 2 No) or a choice box (the
-    number of the line, as the report listed them). Then the game goes on until it needs you again."""
+    number of the line, as the report listed them). On the move screen (a new move wants a slot): 1 to 4
+    forgets that move, 5 keeps the four. Then the game goes on until it needs you again."""
     g = game(name)
+    if "Task_HandleReplaceMoveInput" in g.tasks():
+        return forget_move(g, choice)
     why, _ = g.advance(120)
     options = g.choices()
     if "YesNo" in why:

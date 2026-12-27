@@ -181,7 +181,7 @@ def main() -> None:
     kinds = sorted({t["travel"] for t in every if t["travel"]})
     if len(kinds) > 1:  # a fleet started with TRAVEL=mixed: the difficulty figure is the mean of the two kinds of player
         lines += ["", "## By kind of player", "",
-                  "An explorer's `go` walks past the trainers on the way; a flyer's flies first on far trips (`TRAVEL=mixed`, "
+                  "An explorer's `go` walks while there are trainers to beat on the way; a flyer's flies first on far trips (`TRAVEL=mixed`, "
                   "`playthrough.travel`). Won first try and the top level at that try, for each kind, and the mean of the kinds' rates.", "",
                   "| Boss | " + " | ".join(f"{k}s | top" for k in kinds) + " | mean |", "|---|" + "---|---|" * len(kinds) + "---|"]
         for boss, by_run in by_boss.items():

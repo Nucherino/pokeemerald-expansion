@@ -195,6 +195,36 @@ def arm_mega(g: Game, battler: int) -> bool:
 KEPT = {"CUT", "FLY", "SURF", "STRENGTH", "FLASH", "ROCK_SMASH", "WATERFALL", "DIVE"}  # the game may refuse to forget these
 
 
+def move_cursor_to(g: Game, row: int) -> None:
+    """On the screen that asks which move to forget: the cursor to line `row` (0 to 4), from wherever it is."""
+    for at in range(8):
+        screen = g.move_screen()
+        if (screen[2] if screen else at) == row:  # (unread: counted from the top, where it starts)
+            return
+        g.e.command("press DOWN 4 12")
+
+
+def move_screen_closed(g: Game) -> None:
+    for _ in range(60):  # until it has gone: read while it was fading, the question was answered again
+        if not any("ReplaceMove" in t for t in g.tasks()):
+            return
+        g.e.command("wait 8")
+
+
+def forget_move(g: Game, choice: int) -> str:
+    """`answer` on the move screen: 1 to 4 forgets that move for the new one, 5 keeps the four."""
+    if not 1 <= choice <= 5:
+        raise gba.ToolError("answer(choice=1) to answer(choice=4) forgets that move for the new one; answer(choice=5) keeps the four.")
+    g.wait_for("Task_HandleReplaceMoveInput", 60)
+    if choice <= 4:
+        move_cursor_to(g, choice - 1)
+        g.e.command("press A 4 20")
+    else:
+        g.e.command("press B 4 20")
+    move_screen_closed(g)
+    return report(g, *g.advance())  # (a next move to learn is the player's to decide too)
+
+
 def learn(g: Game, text: str, forget: int | None = None) -> bool:
     """The Yes/No box "replace a move with NEW?" (or "give up on NEW?"), answered without a picture.
     forget: 1-4 drops that move, 0 keeps the four; None decides as an average player does: a new attack
@@ -238,13 +268,9 @@ def learn(g: Game, text: str, forget: int | None = None) -> bool:
             g.e.command("press A 2 6")
         g.e.command("wait 10")
     g.e.command("wait 40")
-    for _ in range(forget - 1):
-        g.e.command("press DOWN 4 12")
+    move_cursor_to(g, forget - 1)
     g.e.command("press A 4 20")
-    for _ in range(60):  # until that screen has closed: read while it was fading, the question was answered again
-        if not any("ReplaceMove" in t for t in g.tasks()):
-            break
-        g.e.command("wait 8")
+    move_screen_closed(g)
     g.learned = getattr(g, "learned", []) + [f"{mon['name'] if mon else '?'} learned {new.group(1) if new else MOVE_NAMES.get(move, '?')} over {MOVE_NAMES.get(mon['moves'][forget - 1][0], '?') if mon else 'a move'}"]
     return True
 
@@ -281,10 +307,11 @@ def prompt(name: str, g: Game, why: str, said: list[str], tried: set) -> bool:
 def auto_battle(name: str, g: Game, flee: bool = False) -> tuple[str, str]:
     """Play the battle that is on as an average player would, with the buttons: each turn the attack that should
     hurt most (power, type match-up, own-type bonus), a switch when nothing can hurt the foe, the best match-up in
-    after a faint. No items. Returns (one line on how it went, with who of yours went down unless it was lost,
+    after a faint. No items. Returns (one line on how it went, with who of yours went down or caught a status unless it was lost,
     "" if it is over, else the report of a question this doesn't answer)."""
     g.duds, g.refused = set(), set()
     well = {m["id"] for m in g.party() if m["hp"]}
+    clean = {m["id"] for m in g.party() if not m["status"]}
     trainer = bool(g.u32(g.at["gBattleTypeFlags"]) & 8)
     number = struct.unpack("<H", g.e.read(g.at["gTrainerBattleParameter"] + g.opponent_at, 2))[0]
     who = TRAINER_NAMES.get(number, str(number)) if trainer else "a wild " + g.battler(1)["name"]
@@ -352,6 +379,10 @@ def auto_battle(name: str, g: Game, flee: bool = False) -> tuple[str, str]:
     # Said, or the 0 HP that `state` shows later reads as a wrong readout. Not after a loss: all were down, and are healed.
     down = [] if outcome in ("lost", "drew") else [m["name"] for m in g.party() if not m["hp"] and m["id"] in well]
     fainted = f" Fainted: {', '.join(down)}." if down else ""
+    # A status outlasts the battle: unsaid, "badly poisoned" had no source a fight later (TLS-062).
+    ill = [] if outcome in ("lost", "drew") else [f"{m['name']}{g.status_text(m['status'])}" for m in g.party()
+                                                  if m["hp"] and m["status"] and m["id"] in clean]
+    fainted += f" Status now: {', '.join(ill)}." if ill else ""
     return f"{'Beat' if outcome == 'won' else outcome.capitalize() + ' against'} {who} ({foes}) in {turns} turns.{fainted}", stop
 
 
@@ -360,12 +391,16 @@ def tell(g: Game, heard: list[str], always: bool = False, last: int = 3) -> str:
     things people said (`last` of them: a scene keeps more), and the party if there was any fighting."""
     lines = []
     for h in heard:  # what people said stays whole; any other long line is cut before its "Fainted: ...", not through it
-        head, mark, down = h.partition(" Fainted: ")
-        lines.append(h if len(h) <= 150 or h.startswith('"') else head[:147 - len(mark + down)] + "…" + mark + down)
+        mark = re.search(" (Fainted|Status now): ", h)
+        tail = h[mark.start():] if mark else ""
+        lines.append(h if len(h) <= 150 or h.startswith('"') else h[:len(h) - len(tail)][:147 - len(tail)] + "…" + tail)
     wilds = [h for h in lines if h.startswith(("Beat a wild", "Ran against a wild"))]
-    wild, down = len(wilds), [h.partition(" Fainted: ")[2].rstrip(".") for h in wilds if " Fainted: " in h]
+    wild = len(wilds)
+    told = lambda what: [found[1] for h in wilds if (found := re.search(rf" {what}: ([^.]*)\.", h))]
+    down, ill = told("Fainted"), told("Status now")
     fights = [h for h in lines if not h.startswith(("Beat a wild", "Ran against a wild", '"'))]
-    counted = f"{wild} wild battles on the way." + (f" Fainted: {', '.join(down)}." if down else "")
+    counted = (f"{wild} wild battles on the way." + (f" Fainted: {', '.join(down)}." if down else "") +
+               (f" Status now: {', '.join(ill)}." if ill else ""))
     out = fights[-14:] + ([counted] if wild else []) + [h for h in lines if h.startswith('"')][-last:]
     if fights or wild or always:
         out.append("Party: " + ", ".join(f"{m['name']} L{m['level']} {m['hp']}/{m['max_hp']}" for m in g.party() if not m["egg"]) + ".")

@@ -88,13 +88,13 @@ def unweakened(me: dict, foe: dict, hits: list) -> str:
         return f"{who}'s attacks barely scratch it: {swap.format('a stronger')}"
     if not any(foe["max_hp"] / 10 <= h[0] < foe["hp"] / 2 for h in hits):
         return f"{who}'s attacks either might knock it out or barely scratch it: {swap.format('another')}"
-    return "it is still over half HP after three hits."
+    return "three hits were not enough: `catch` again to hit it more."
 
 
 def catch(name: str, pokemon: str = "", balls: int = 5, ball: str = "", weaken: bool = True) -> str:
     """Catch a wild Pokémon in one call: the one you are fighting, or first walk into `pokemon` (a species
     in view; "" for the nearest wild one of your type, and where none is in view, none is walked into). It is
-    weakened if that is safe, then at most `balls` Balls are thrown. Where it can't be weakened, no Ball is thrown:
+    weakened if that is safe, then at most `balls` Balls are thrown. Where it can't be brought to half HP, no Ball is thrown:
     the reply says why, the battle still on. weaken=false throws at it as it is (the Master Ball needs no asking).
     It stops sooner, the battle still on, if your Pokémon faints or is under a third of its HP.
     ball: the one kind to throw, by name ("ULTRA_BALL", "MASTER_BALL"). Without it, whichever you have most
@@ -140,7 +140,7 @@ def catch(name: str, pokemon: str = "", balls: int = 5, ball: str = "", weaken: 
     total = lambda: sum(n for n, _ in stock())
     first, well, had = total(), {m["id"] for m in g.party() if m["hp"]}, g.money()
     swings, acted, stop, rest, tried, shut = 0, False, "", "", set(), set()
-    full, knocked = "", ""  # why it stayed over half HP through three hits; the attack of yours that knocked it out
+    knocked = ""  # the attack of yours that knocked it out
 
     def attack(number: int, move: int) -> None:
         nonlocal knocked
@@ -190,11 +190,12 @@ def catch(name: str, pokemon: str = "", balls: int = 5, ball: str = "", weaken: 
                 shut.add(pick[2])  # refused (Disable, Taunt, Torment)
             continue
         if weaken and not thrown and want != "MASTERBALL" and foe["hp"] * 2 > foe["max_hp"]:
-            if not swings:  # said before the first Ball, not after the last: 785 Balls went that way (TLS-057)
-                stop = f"it can't be weakened, so no Ball was thrown: {unweakened(me, foe, hits)} catch(weaken=false) throws at it as it is."
-                rest = report(g, why, [])
-                break
-            full = unweakened(me, foe, hits)
+            # Said before the first Ball, not after the last: 785 Balls went that way (TLS-057), and 156 more where a
+            # weakening hit had been tried and left it over half (TLS-069).
+            tried_it = "it is still over half HP" if swings else "it can't be weakened"
+            stop = f"{tried_it}, so no Ball was thrown: {unweakened(me, foe, hits)} catch(weaken=false) throws at it as it is."
+            rest = report(g, why, [])
+            break
         held = total()
         battle(name, f"ball {ITEM_NAMES[max(stock())[1]]}")
         if g.in_battle() and total() == held:
@@ -223,7 +224,5 @@ def catch(name: str, pokemon: str = "", balls: int = 5, ball: str = "", weaken: 
     note = ""
     if outcome == "won" and knocked:
         note = f"\n{knocked} knocked it out: it hit harder than worked out (a critical hit, an Ability or an item)."
-    elif full and outcome != "caught":
-        note = f"\nNot weakened: {full}"
     return (f"{earlier}{target['name']} Lv{target['level']}: {result}. Balls: {thrown} thrown, left {left}.{boxed} "
             f"Party: {g.brief(g.party())}.{fainted}" + (f"\nStopped: {stop}" if stop else "") + note + "\n" + (after or report(g, "free", [])))

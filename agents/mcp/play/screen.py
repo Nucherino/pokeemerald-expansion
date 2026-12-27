@@ -15,6 +15,9 @@ gba = None  # mcp_server, set by play_tools.register()
 # EVOSTATE_REPLACE_MOVE's number in the evolution scene's list of states
 EVO_REPLACE_MOVE = re.findall(r"^\s+(EVOSTATE_\w+),", source("src/evolution_scene.c"), re.M).index("EVOSTATE_REPLACE_MOVE")
 MENU_TASK = re.compile(r"YesNo|Multichoice|ListMenu|Input|Shop|StartMenu|ScrollingMultichoice")
+# struct PokemonSummaryScreenData (src/pokemon_summary_screen.c): currentMon at 0x0C, the summary from 0x70 to 0xC0, four
+# pages of two 0x800 tilemaps, eight bytes of modes and page numbers, a byte of padding, newMove, then the cursor.
+NEW_MOVE_AT = 0x40CA
 
 
 MOVES = {squash(n) for n in MOVE_NAMES.values()}
@@ -89,7 +92,9 @@ class ReadsScreen:
                 if raw in BRAILLE:  # a sign in braille (braillemessage)
                     return f"(In braille) {BRAILLE[raw]}"
                 text = decode(raw + b"\xff")
-                return None if text.startswith("PP ") or len(text) < 3 else text  # (the move menu's labels pass through the same buffer)
+                # (the move menu's labels pass through the same buffer; "BADGES" is what the CONTINUE screen leaves in it,
+                # read as a line by the first walk, which it stopped, TLS-062)
+                return None if text.startswith("PP ") or text == "BADGES" or len(text) < 3 else text
         return None
 
     def evolving(self) -> tuple[int, int] | None:
@@ -102,6 +107,15 @@ class ReadsScreen:
                 values = struct.unpack_from("<16h", task, 8)
                 return (values[6], values[10]) if values[0] == EVO_REPLACE_MOVE else None
         return None
+
+    def move_screen(self) -> tuple[dict, int, int] | None:
+        """The summary screen that asks which move a new one replaces: (the Pokémon it shows, the new move, the line the
+        cursor is on: 0 to 3 its moves, 4 the new one). None when it isn't up."""
+        if "Task_HandleReplaceMoveInput" not in self.tasks():
+            return None
+        at = self.u32(self.at["sMonSummaryScreen"])
+        mon, (move, cursor) = self.mon(self.e.read(at + 0xC, 100)), struct.unpack("<HB", self.e.read(at + NEW_MOVE_AT, 3))
+        return (mon, move, cursor) if mon and len(mon["moves"]) == 4 and move in MOVE_NAMES and cursor <= 4 else None
 
     def tasks(self) -> list[str]:
         data = self.e.read(self.at["gTasks"], 16 * self.task_size)

@@ -45,6 +45,9 @@ from mcp.client.stdio import stdio_client
 
 REPO = Path(__file__).resolve().parents[2]
 RUN = "check-play"
+# A call hands back when its time is up, and a busy machine then fails a long trip (TLS-073): no such limit for the parts
+# that run the tools here. The parts that try the limit set their own.
+play_tools.CALL_SECONDS = 1800
 FIRE = re.findall(r"dynmultipush Route101_Text_Type\w+, TYPE_(\w+)", (REPO / "app/data/maps/Route101/scripts.inc").read_text()).index("FIRE")
 
 
@@ -75,6 +78,10 @@ def check_planner() -> None:
     assert trip("MossdeepCity", (28, 17, 5, False), "EverGrandeCity_PokemonCenter_1F", all_moves)[-2:] == ["EverGrandeCity", "EverGrandeCity_PokemonCenter_1F"]  # the waterfall
     assert trip("MossdeepCity", (28, 17, 5, False), "EverGrandeCity_PokemonCenter_1F", all_moves - {"WATERFALL"}) == ["no way"]
     assert trip("MossdeepCity", (28, 17, 5, False), "SootopolisCity_Gym_1F", all_moves)[-4:] == ["Underwater_Route126", "Underwater_SootopolisCity", "SootopolisCity", "SootopolisCity_Gym_1F"]  # Dive
+    # The whole walked way, which says what a flight would leave behind (TLS-070): `trip`'s maps, one search
+    from play.maps import walked
+    way = walked("Route104", (19, 67, 3, False), play_tools.area("Route104").fixed, none, lambda b, came: b.folder == "RustboroCity_Gym")
+    assert [folder for folder, _ in way] == ["Route104", "PetalburgWoods", "Route104", "RustboroCity", "RustboroCity_Gym"], way
     # A wild Pokémon on Victory Road's bridge, right over a player who passes under it: the way goes round to its level (BUG-010).
     bridge, tile = play_tools.area("VictoryRoad_B2F"), (35, 19)
     path, face, exact = bridge.route(tile, 3, tile, False, {tile}, set(), all_moves, level=4)
@@ -175,8 +182,14 @@ def check_bag(save: Path) -> None:
     if not g.in_battle():
         tools["go"](name=run, to="wild", fight=False)
     uncatchable(g, 45)  # a foe that only Growls: a wild Electrike's paralysis once kept Tackle from being used
+    foe_hp = [g.at["gBattleMons"] + g.battle_mon_size + field for field in (g.bm_hp, g.bm_max_hp)]
+    own = [g.e.read(at, 2) for at in foe_hp]
+    for at in foe_hp:  # HP that Tackle cannot take: a knock-out's long reply lost the move's own line (TLS-073)
+        g.e.write(at, struct.pack("<H", 999))
     for slot, move in ((3, "Smokescreen"), (2, "Leer"), (1, "Tackle")):  # from 3 to 2 is up, then right
         call("battle", f"Cyndaquil used {move}!", action=f"fight {slot}")
+    for at, was in zip(foe_hp, own):  # its own again, for the Pokémon that is caught
+        g.e.write(at, was)
 
     # `catch`, on a wild Pokémon made uncatchable (Beldum's catch rate, Lv100 against the few Badges) that only Growls.
     meet_wild(tools, g, run)
@@ -192,6 +205,20 @@ def check_bag(save: Path) -> None:
     # A catch whose experience brings a new move to decide on: the Ball is gone, so nothing may say that it was not used.
     reply = tools["battle"](name=run, action="ball MASTER_BALL")
     assert "move" in reply and "Nothing was used" not in reply, reply
+    # The move screen names the four moves and the new one, and `answer` takes the one to forget, wherever the cursor is
+    # (TLS-072: the text alone, and 23 games gave up a move without knowing which)
+    mon, new, cursor = g.move_screen()
+    assert cursor == 0 and new == g.u8(g.at["gMoveToLearn"]) + 256 * g.u8(g.at["gMoveToLearn"] + 1), (mon, new, cursor)
+    for part in (f"{mon['name']} wants to learn {MOVE_NAMES[new]} (", "and knows four moves:", "answer(choice=5) keeps the four",
+                 *(f"\n  {i}. {MOVE_NAMES[move]} (" for i, (move, _) in enumerate(mon["moves"], 1))):
+        assert part in reply, f"wanted {part!r}, got:\n{reply}"
+    call("keys", "the cursor is on line 3", sequence="DOWN DOWN")
+    call("answer", f"learned {MOVE_NAMES[new].replace('_', ' ').title()}", choice=2)
+    now = [move for move, _ in g.party()[0]["moves"]]
+    assert now == [mon["moves"][0][0], new, mon["moves"][2][0], mon["moves"][3][0]], (mon["moves"], now)
+    if g.move_screen():  # another new move: 5 keeps the four
+        call("answer", "did not learn", choice=5)
+        assert [move for move, _ in g.party()[0]["moves"]] == now, g.party()[0]
     call("catch", ": caught. Balls: 0 thrown, left 3 POKE_BALL.")
     # A Ball that fails, then a knock-out: the bag's own "used the ... Ball" was told after the faint (TLS-030).
     meet_wild(tools, g, run)
@@ -234,8 +261,20 @@ def check_faint() -> None:
     long = f"Beat GRUNT ({'CARVANHA:30 ' * 12}) in 9 turns. Fainted: DRAGONAIR."
     told = tell(g, [long, "Beat a wild Numel (Lv20) in 2 turns. Fainted: NOIBAT.", "Beat a wild Numel (Lv20) in 1 turns."])
     assert "… Fainted: DRAGONAIR.\n2 wild battles on the way. Fainted: NOIBAT.\n" in told, told
+    # ...and a status one of yours is left with (TLS-062: "badly poisoned" turned up with no source)
+    told = tell(g, ["Beat a wild Grimer (Lv20) in 2 turns. Status now: EMOLGA badly poisoned.", "Beat a wild Numel (Lv20) in 1 turns."])
+    assert "2 wild battles on the way. Status now: EMOLGA badly poisoned.\n" in told, told
+    g.e.command(f"loadstate {start}")
+    g.e.command("wait 10")
+    g.fight, g.battle = False, None
+    tools["lead"](name=run, pokemon=3)  # NOIBAT: nothing of its own cures a status, as DRAGONAIR's Shed Skin may
+    meet_wild(tools, g, run)
+    mine = uncatchable(g, 609)  # Nuzzle, which always paralyzes
+    g.e.write(mine + 6, struct.pack("<H", 1))  # its Speed: the foe moves first
+    g.e.write(g.at["gBattleMons"] + g.battle_mon_size + g.bm_hp, struct.pack("<H", 1))
+    call("battle", "Status now: NOIBAT paralyzed.", action="auto")
     call("stop", "Stopped")
-    print("ok: catch stops when the lead faints; auto and a trip's lines say who fainted")
+    print("ok: catch stops when the lead faints; auto and a trip's lines say who fainted and who is left with a status")
 
 
 def check_weaken() -> None:
@@ -279,6 +318,15 @@ def check_weaken() -> None:
     for part in ("the battle is still on. Balls: 1 thrown",
                  "Stopped: A Ball can't reach it just now (Dig, Fly and the like), and no attack of yours is safe"):
         assert part in reply, f"wanted {part!r}, got:\n{reply}"
+
+    # Weakening hits that leave it over half HP (999 HP, each hit said to take 200): no Ball goes (TLS-069: all of them did)
+    rig(45, hp=999)
+    move = next(m for m, pp in g.battler(0)["moves"] if pp and g.damage(m))
+    g.damage = lambda m: 200.0 if m == move else 0.0
+    had = dict(g.bag()["Poké Balls"])
+    call("catch", "Stopped: it is still over half HP, so no Ball was thrown: three hits were not enough")
+    assert dict(g.bag()["Poké Balls"]) == had and g.in_battle() and g.battler(1)["hp"] < 999, "a Ball went after the hits"
+    del g.damage
 
     # An attack worked out as harmless that knocks it out (as an Ability or a critical hit would)
     rig(45, hp=4)
@@ -599,7 +647,8 @@ def check_rematch() -> None:
         return reply
 
     flag(FLAG_IDS["FLAG_HAS_MATCH_CALL"], False)  # no phone calls
-    g.e.write(g.save1() + g.vars_at + 2 * 0x21, struct.pack("<H", 30000))  # VAR_REPEL_STEP_COUNT: no wild Pokémon
+    g.e.write(g.at["sWildEncountersDisabled"], b"\x01")  # no wild Pokémon: a Repel lets the sea's higher ones by
+    g.e.write(g.save1() + g.vars_at + 2 * 0x21, struct.pack("<H", 30000))  # VAR_REPEL_STEP_COUNT
     for trainer in ("JOSH", "TOMMY", "MARC"):  # Roxanne's three wait again: a fight on the way to her
         flag(g.trainer_flags + TRAINER_IDS[trainer], False)
     reply = visit("ROXANNE", "Rustboro", "beside ROXANNE_1, facing them. No rematch yet")  # it ended at "ROXANNE_1 is beaten."
@@ -905,6 +954,10 @@ def check_routes() -> None:
     call("go", f"(Now on {at}.)", to="TATE", fight=False)
     call("go", f"two calls in a row ran out of time without a step from {at}: working out the way took the whole call", to="TATE", fight=False)
     call("go", "Still on the way", to="TATE", fight=False)  # counted afresh
+    # ...so does a third call that runs out on one tile, though none stood still there: the way leads back to it
+    stood = g.player()
+    g.stalled = (g.stalled[0], [(("MossdeepCity", stood["x"], stood["y"]), False)] * 2)
+    call("go", "three calls ran out of time on MossdeepCity", to="TATE", fight=False)
     play_tools.CALL_SECONDS = seconds
     # ...and a Leader behind a puzzle costs one search of the whole world a leg, not three (it outlasted the call)
     from play import travel
@@ -1057,6 +1110,32 @@ def check_tools() -> None:
     call("go", "You are on OldaleTown.", to="OldaleTown", fight=False)
     call("fly", "You flew to DEWFORD", to="Dewford")
     refused("buy", 'Dewford Town has no shop. The nearest: go(to="', item="POKE_BALL")
+
+    # TLS-068: a trip cut in its clearing of a map said neither where it stood nor that nothing moved; one cut in a room's
+    # search says how far the search is
+    walking = travel.clear_map, travel.plan, travel.search
+    travel.clear_map = lambda *args: travel.TIME_UP
+
+    def spot() -> str:
+        me = g.player()
+        return f"{g.map_folder()} ({me['x']}, {me['y']})"
+
+    at, g.stalled = spot(), None
+    call("go", f"Call `go` again. (Now on {at}.)", to="Route101")
+    call("go", f"two calls in a row ran out of time without a step from {at}", to="Route101")
+    travel.clear_map = walking[0]
+    call("go", "You are on DewfordTown_PokemonCenter_1F.", to="DewfordTown_PokemonCenter_1F", fight=False)
+
+    def cut(game, spot, limit=1500):
+        game.unfinished = {"seen": set(range(42)), "folder": game.map_folder(), "start": spot}
+
+    travel.plan, travel.search = lambda *args: None, cut
+    g.stalled = None
+    call("go", f"(Now on {spot()}; the way through this room is being walked out, 42 places tried so far, and goes on from there.)",
+         to="nurse", fight=False)
+    travel.plan, travel.search = walking[1:]
+    g.pending = g.unfinished = None
+    call("go", "You are on DewfordTown.", to="DewfordTown", fight=False)
 
     # `heal` that cannot get there says why of the Center it chose, not of the last one it tried (TLS-036)
     walk, asked = travel.go, []
@@ -1528,10 +1607,23 @@ def check_mega() -> None:
             raise AssertionError(f"{tool} {arguments}: wanted a refusal with {expect!r}, got:\n{reply}")
 
     g.status.pop("mega_told", None)  # (said by the advance that `continued` made)
-    call("advance", "nobody holds your STEELIXITE: it is for STEELIX, not in your team now (`pc`)")
+    call("advance", 'nobody holds your STEELIXITE: your STEELIX is in the PC: at a Pokémon Center pc(take_out="STEELIX")')
     reply = tools["advance"](name=run)
     assert "MEGA RING" not in reply, f"said twice:\n{reply}"
-    call("pc", "6. STEELIX", take_out="STEELIX", put_in=5)
+    # Said again once the species is in the team (TLS-065: once, and 17 of 50 games never Mega Evolved)
+    call("pc", "nobody holds your STEELIXITE: use_item(item=\"STEELIXITE\", pokemon=6) gives it to your STEELIX", take_out="STEELIX", put_in=5)
+    reply = tools["advance"](name=run)
+    assert "MEGA RING" not in reply, f"said twice:\n{reply}"
+    # ...and what a younger one in the team has to become first, or that there is none
+    from play.replies import mega_slot, stone_owner
+    party, boxed = g.party, g.boxed
+    g.party, g.boxed = lambda: [{"name": "TYNAMO", "egg": False, "item": 0}], lambda own: []
+    near, give = stone_owner(g, "EELEKTROSSITE")
+    assert near == 2 and "TYNAMO at Lv39 into EELEKTRIK, EELEKTRIK with a THUNDER_STONE into EELEKTROSS" in give, (near, give)
+    g.party = lambda: []
+    assert stone_owner(g, "EELEKTROSSITE") == (4, "it is for EELEKTROSS, and you have none, in the team or the PC")
+    g.party, g.boxed = party, boxed
+    assert "no Pokémon of yours holds its Mega Stone" in mega_slot(g), mega_slot(g)
     no("STEELIXITE only works on STEELIX: DUGTRIO can't use it", "use_item", item="STEELIXITE", pokemon=1)
     call("use_item", "STEELIX now holds SOFT_SAND.", item="SOFT_SAND", pokemon=6, hold=True)
     no('already holds SOFT_SAND: use_item(item="take", pokemon=6)', "use_item", item="STEELIXITE", pokemon=6)
@@ -1539,15 +1631,35 @@ def check_mega() -> None:
     no("STEELIX holds nothing.", "use_item", item="take", pokemon=6)
     call("use_item", "STEELIX now holds STEELIXITE.", item="STEELIXITE", pokemon=6)  # a Mega Stone needs no hold=True
     assert ITEM_NAMES[g.party()[5]["item"]] == "STEELIXITE", g.party()[5]
+    # At a boss: who holds the Mega and in which slot, beside them and as their fight starts (TLS-065)
+    hall = g.e.folder / "states" / "hall.ss"
+    g.e.command(f"savestate {hall}")
+    call("go", "You are on EverGrandeCity_SidneysRoom", to="SIDNEY", fight=False)
+    call("go", "(Mega: your STEELIX in slot 6 holds its Mega Stone; `auto` does not send it out for that: lead(pokemon=6)",
+         to="SIDNEY", fight=False)
+    reply = tools["interact"](name=run)
+    for _ in range(5):
+        if g.in_battle():
+            break
+        reply = tools["advance"](name=run)
+    assert g.in_battle() and '(Mega: your STEELIX in slot 6 holds its Mega Stone; battle(action="switch 6") sends it in' in reply, reply
+    reply = tools["advance"](name=run)
+    assert "(Mega:" not in reply, f"said twice:\n{reply}"
+    g.e.command(f"loadstate {hall}")
+    g.e.command("wait 10")
+    g.fight, g.battle = False, None
     call("lead", "Order now: 1. STEELIX", pokemon=6)
     call("go", "You are on VictoryRoad_1F", to="Victory Road", fight=False)
     meet_wild(tools, g, run)
 
     def rig(hp: int) -> None:
-        """A foe that only Splashes, with `hp` HP."""
+        """A foe that only Splashes, with `hp` HP, and a Defense that lets no three hits take 999 (TLS-073: whichever
+        wild Pokémon was met, `repeat=3` gets its three turns)."""
         uncatchable(g, 150)
+        foe = g.at["gBattleMons"] + g.battle_mon_size
+        g.e.write(foe + 4, struct.pack("<H", 999))  # its Defense
         for field in (g.bm_hp, g.bm_max_hp):
-            g.e.write(g.at["gBattleMons"] + g.battle_mon_size + field, struct.pack("<H", hp))
+            g.e.write(foe + field, struct.pack("<H", hp))
 
     rig(999)
     start = g.e.folder / "states" / "mega.ss"
@@ -1585,8 +1697,8 @@ def check_mega() -> None:
     reply = with_news(g, None, "Two fights.")
     assert "Steelix Mega Evolved in 2 of these fights." in reply and "has Mega Evolved" not in reply, (told, reply)
     call("stop", "Stopped")
-    print("ok: held items are given and taken, the stone's line is said once, `fight N mega` and `auto` Mega Evolve, "
-          "two fights' Mega lines are one")
+    print("ok: held items are given and taken, the stone's line is said again when its species comes, a boss's holder is "
+          "named, `fight N mega` and `auto` Mega Evolve, two fights' Mega lines are one")
 
 
 def check_replies() -> None:
@@ -1627,17 +1739,44 @@ def check_replies() -> None:
     from play.common import FLAG_IDS
     number = FLAG_IDS["FLAG_HAS_MATCH_CALL"]  # no phone calls on the way
     g.e.write(g.save1() + g.flags_at + number // 8, bytes([g.u8(g.save1() + g.flags_at + number // 8) & ~(1 << number % 8)]))
-    from play import travel  # TLS-055: an explorer's `go` does not fly by itself
+    from play import travel  # TLS-055 and 070: an explorer's `go` flies only where the walk would meet no trainer
+    from play.common import TRAINER_IDS
+    trainers = g.save1() + g.flags_at + g.trainer_flags // 8
+
+    def beaten(trainer: str, value: bool) -> None:
+        number = g.trainer_flags + TRAINER_IDS[trainer]
+        at = g.save1() + g.flags_at + number // 8
+        g.e.write(at, bytes([g.u8(at) & ~(1 << number % 8) | value << number % 8]))
+
+    g.e.write(trainers, bytes(100))
     assert travel.far_town(g, {"PetalburgCity_Gym"}), "a flyer flies to Petalburg from Route 112"
     os.environ["PLAY_TRAVEL"] = "explorer"
-    assert travel.far_town(g, {"PetalburgCity_Gym"}) == "", "an explorer walks"
-    del os.environ["PLAY_TRAVEL"]
+    assert travel.far_town(g, {"PetalburgCity_Gym"}) == "", "an explorer walks while there are trainers on the way"
+    g.e.write(trainers, b"\xff" * 100)
+    assert travel.far_town(g, {"PetalburgCity_Gym"}), "an explorer flies with every trainer beaten"
+    beaten("TIANA", False)  # on Route 102, which the walk from Mauville to Petalburg crosses and the flight passes over
+    assert travel.far_town(g, {"PetalburgCity_Gym"}) == "", "one trainer left on the way, and it walks"
+    beaten("TIANA", True)
     seconds, play_tools.CALL_SECONDS = play_tools.CALL_SECONDS, 0
     call("go", "Still on the way to NORMAN: this call's time is up. Call `go` again.", to="NORMAN", fight=False)
     play_tools.CALL_SECONDS = seconds
     reply = tools["go"](name=run, to="NORMAN", fight=False)
-    assert "(Flew to PETALBURG" in reply and "facing them" in reply, reply
+    assert "(Flew to PETALBURG CITY: it leaves no trainer you have not beaten behind.)" in reply and "facing them" in reply, reply
     assert "Do what with" not in reply, reply
+    del os.environ["PLAY_TRAVEL"]
+
+    # TLS-062: a turn's lines are not cut to six (the foe's move and "badly poisoned" fell off), and what the CONTINUE
+    # screen leaves in the text's buffer is no line (it stopped the first walk)
+    turn = ["The wild Drakloak used Tackle!", "It doesn’t affect Houndstone…", "Houndstone used Play Rough!", "It’s super effective!",
+            "The wild Drakloak fainted!", "Houndstone gained 1307 Exp. Points!", "The rest of your team gained Exp. Points!",
+            "Houndstone grew to Lv. 47!"]
+    assert all(f'"{line}"' in report(g, "free", turn) for line in turn), report(g, "free", turn)
+    talk = [f"A box of talk, number {i}." for i in range(8)]
+    assert talk[1] not in report(g, "free", talk) and talk[2] in report(g, "free", talk), report(g, "free", talk)
+    codes = {char: code for code, char in reversed(list(CHARS.items()))}
+    g.said["gStringVar4"] = b""
+    g.e.write(g.at["gStringVar4"], bytes(codes[char] for char in "BADGES") + b"\xff")
+    assert g.new_text() is None, "the CONTINUE screen's label read as a line"
 
     # TLS-051: the battle report says what holds yours in.
     call("go", "You are on PetalburgCity", to="Petalburg", fight=False)
@@ -1646,6 +1785,8 @@ def check_replies() -> None:
     mine = uncatchable(g, 328)  # MOVE_SAND_TOMB
     foe = g.at["gBattleMons"] + g.battle_mon_size
     g.e.write(foe + 2, struct.pack("<H", 1))  # its Attack
+    for field in (g.bm_hp, g.bm_max_hp):  # HP no hit takes away: a fight won here never got to the trap (TLS-073)
+        g.e.write(foe + field, struct.pack("<H", 999))
     for _ in range(8):  # it can miss
         reply = tools["battle"](name=run, action="fight 1")
         if "trapped (Sand Tomb)" in reply:
@@ -1659,7 +1800,6 @@ def check_replies() -> None:
     g.map_folder = lambda: "EverGrandeCity_ChampionsRoom"
     g.e.write(g.at["sLockFieldControls"], b"\x01")
     call("heal", "a scene or a battle is running")
-    from play.common import TRAINER_IDS
     for number in [*range(g.badge_flag, g.badge_flag + 8), *range(0x4FB, 0x4FF), g.trainer_flags + TRAINER_IDS["WALLACE"]]:
         at = g.save1() + g.flags_at + number // 8
         g.e.write(at, bytes([g.u8(at) | 1 << number % 8]))

@@ -2,13 +2,13 @@
 id: TLS-069
 team: tools
 title: `catch` still throws its Balls at a wild Pokémon over half HP after a weakening hit failed (TLS-057 left over)
-status: approved
+status: done
 needs_owner: no
 size: small
 seen: 38
 found_by: tools-lead
 evidence: r3x54 after the fix arrived: 80 `catch` replies ending 'Not weakened' with Balls thrown, 156 Balls, 38 games; wild.py catch: the stop needs `not swings`
-tokens: 0
+tokens: 20000
 ---
 
 ## What
@@ -22,3 +22,6 @@ Stop with the reason before the first Ball there too, unless weaken=false. Test:
 ## Log
 
 - tools lead, r3x54: counted over the games' session replies; nothing run in the game.
+- coder, Dec 27: no Ball while the wild Pokémon is over half HP, also after weakening hits that left it there; the
+  reply says why, and `catch(weaken=false)` throws as before. Checks: check_weaken.
+- coder, Dec 27: on branch t/TLS-tools: check_play.py whole, twice in a row, both exit 0; check_server.py, check_harness.py, smoke.py (55/55) and docs_check.py passed.

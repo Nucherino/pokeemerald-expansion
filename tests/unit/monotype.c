@@ -28,6 +28,8 @@
 #include "test/overworld_script.h"
 #include "wild_encounter.h"
 #include "wild_encounter_ow.h"
+#include "overworld.h"
+#include "fieldmap.h"
 #include "script.h"
 #include "constants/trainer_types.h"
 #include "constants/regions.h"
@@ -2672,6 +2674,71 @@ TEST("Monotype: a wild Pokemon that walks into you waits while the field is take
     ScriptContext_Init();
     UnlockPlayerFieldControls();
     memset(gObjectEvents, 0, sizeof(gObjectEvents));
+}
+
+// The walking wild Pokemon on screen after up to two minutes of standing still (they come one at a time).
+static u32 WalkingWildAfterWaiting(void)
+{
+    for (u32 frame = 0; frame < 7200 && GetNumberOfActiveOWEs(OWE_GENERATED) == 0; frame++)
+        UpdateOverworldWildEncounter();
+    return GetNumberOfActiveOWEs(OWE_GENERATED);
+}
+
+TEST("Monotype: a Repel judges a walking wild Pokemon by the map's level, as in the grass, not by the raised one")
+{
+    struct MapHeader header = gMapHeader;
+    struct ObjectEvent *player = &gObjectEvents[0];
+
+    ZeroPlayerPartyMons();
+    for (u32 i = 0; i < NUM_BADGES; i++)
+        FlagClear(FLAG_BADGE01_GET + i);
+    VarSet(VAR_MONOTYPE, TYPE_FIRE);
+    // Route 101 is Lv2-3, but with a Lv20 in the party its wild ones walk about at Lv6 and more: the Lv5 lead's level is between.
+    CreatePartyMon(0, SPECIES_CHARMANDER);
+    SetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_LEVEL, &(u32){5});
+    CreatePartyMon(1, SPECIES_QUILAVA);
+
+    ResetSpriteData();
+    FreeAllSpritePalettes();
+    SetMap(MAP_ROUTE101);
+    gMapHeader = *Overworld_GetMapHeaderByGroupAndId(MAP_GROUP(MAP_ROUTE101), MAP_NUM(MAP_ROUTE101));
+    InitMap();
+    memset(gObjectEvents, 0, sizeof(gObjectEvents));
+    player->active = player->isPlayer = TRUE;
+    player->localId = LOCALID_PLAYER;
+    player->currentCoords.x = player->previousCoords.x = 10 + MAP_OFFSET;
+    player->currentCoords.y = player->previousCoords.y = 10 + MAP_OFFSET;
+    gPlayerAvatar.objectEventId = 0;
+    gPlayerAvatar.flags = PLAYER_AVATAR_FLAG_ON_FOOT;
+    FlagSet(FLAG_SYS_POKEMON_GET);
+    ScriptContext_Init();
+    UnlockPlayerFieldControls();
+
+    VarSet(VAR_REPEL_STEP_COUNT, 0);
+    EXPECT_EQ(WalkingWildAfterWaiting(), 1);
+
+    // Used with one already about: it leaves at the next step, and no other comes.
+    VarSet(VAR_REPEL_STEP_COUNT, 100);
+    DespawnAllOverworldWildEncounters(OWE_GENERATED, WILD_CHECK_REPEL);
+    EXPECT_EQ(GetNumberOfActiveOWEs(OWE_GENERATED), 0);
+    EXPECT_EQ(WalkingWildAfterWaiting(), 0);
+
+    // A lead no higher than the map's own level keeps none away.
+    SetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_LEVEL, &(u32){2});
+    EXPECT_EQ(WalkingWildAfterWaiting(), 1);
+    DespawnAllOverworldWildEncounters(OWE_GENERATED, WILD_CHECK_REPEL);
+    EXPECT_EQ(GetNumberOfActiveOWEs(OWE_GENERATED), 1);
+
+    DespawnAllOverworldWildEncounters(OWE_GENERATED, 0);
+    VarSet(VAR_REPEL_STEP_COUNT, 0);
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+    FlagClear(FLAG_SYS_POKEMON_GET);
+    memset(gObjectEvents, 0, sizeof(gObjectEvents));
+    gPlayerAvatar.flags = 0;
+    gMapHeader = header;
+    ResetSpriteData();
+    FreeAllSpritePalettes();
+    ZeroPlayerPartyMons();
 }
 
 static u32 PicPixel(const u8 *pic, s32 x, s32 y)

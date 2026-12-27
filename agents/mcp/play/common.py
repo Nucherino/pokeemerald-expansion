@@ -43,6 +43,14 @@ MEGA_STONES: dict[str, set[str]] = {}
 for _species, _stone in re.findall(r"FORM_CHANGE_BATTLE_MEGA_EVOLUTION_ITEM,\s*SPECIES_(\w+?)_MEGA(?:_[XYZ])?,\s*ITEM_(\w+)",
                                    source("src/data/pokemon/form_change_tables.h")):
     MEGA_STONES.setdefault(_stone, set()).add({"FLOETTE": "FLOETTE_ETERNAL", "ZYGARDE": "ZYGARDE_COMPLETE"}.get(_species, _species))
+# {a species: (the one it evolves from, how: "at Lv39", "with a THUNDER_STONE", or "" for another way)}
+EVOLVES_FROM: dict[str, tuple[str, str]] = {}
+for _path in sorted((REPO / "src/data/pokemon/species_info").glob("gen_*_families.h")):
+    for _species, _info in re.findall(r"^    \[SPECIES_(\w+)\] =(.*?)(?=^    \[SPECIES_|\Z)", _path.read_text(), re.M | re.S):
+        for _kind, _value, _into in re.findall(r"\{(EVO_\w+), (\w+), SPECIES_(\w+)", _info):
+            _how = (f"at Lv{_value}" if _kind == "EVO_LEVEL" and _value.isdigit() and int(_value) else
+                    f"with a {_value.removeprefix('ITEM_')}" if _kind == "EVO_ITEM" else "")
+            EVOLVES_FROM.setdefault(_into, (_species, _how))
 TRAINER_NAMES = numbered("include/constants/opponents.h", r"^#define TRAINER_(\w+)\s+(\d+)")
 TRAINER_IDS = {name: number for number, name in TRAINER_NAMES.items()}
 _groups = json.loads(source("data/maps/map_groups.json"))

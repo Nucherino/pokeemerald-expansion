@@ -504,14 +504,16 @@ class Area:
                     yield place, "R", b.folder, 0, y - off
 
 
-def spread(seeds: list, taken: set | None, can: frozenset):
+def spread(seeds: list, taken: set | None, can: frozenset, trail: dict | None = None):
     """Every way into a map that can be walked to, by the fewest steps: (the steps so far, its Area, the places
-    reached from there, the mark of the way). seeds: where to set out from, as (steps so far, map, place, mark); the
+    reached from there, the mark of the way, the place it was entered at). seeds: where to set out from, as (steps so far, map, place, mark); the
     caller may add more while it reads. A way keeps its seed's mark, but one marked None takes its first leg, as
     `plan` gives it, when it leaves its map. taken: who stands on that map (None: the map's fixed obstacles).
-    A way with a seed's own mark (a str) and one without are two searches: each may pass where the other has."""
+    A way with a seed's own mark (a str) and one without are two searches: each may pass where the other has.
+    trail: filled with {(map, place): (steps, (the map, the place) it was entered from)}, the seeds apart."""
     count = itertools.count()
     heap, seen, maps = [], set(), set(journey())
+    seeded = {(folder, place) for _, folder, place, _ in seeds}
     while heap or seeds:
         while seeds:
             cost, folder, place, mark = seeds.pop()
@@ -522,7 +524,7 @@ def spread(seeds: list, taken: set | None, can: frozenset):
         seen.add((name, place, isinstance(mark, str)))
         a = area(name)
         came = a.reach(place[:2], place[2], place[3], taken if mark is None else None, can=can)
-        yield cost, a, came, mark
+        yield cost, a, came, mark, place
         for exit, step, there, x, y in a.ways_out(came, can):
             b = area(there)
             if there not in maps or not b.inside(x, y) or b.tile(x, y)[0] and not b.tile(x, y)[2].endswith("_DOOR"):
@@ -538,16 +540,32 @@ def spread(seeds: list, taken: set | None, can: frozenset):
                     continue
                 x, y, elevation, water = end
             leg = mark or (exit[0], exit[1], step, there)
-            heapq.heappush(heap, (cost + came[exit][2] + 2, next(count), there, (x, y, elevation, water), leg))
+            entry, steps = (there, (x, y, elevation, water)), cost + came[exit][2] + 2
+            if trail is not None and entry not in seeded and (entry not in trail or steps < trail[entry][0]):
+                trail[entry] = (steps, (name, place))
+            heapq.heappush(heap, (steps, next(count), *entry, leg))
 
 
 def plan(folder: str, start: tuple, taken: set, can: frozenset, arrived):
     """The way across maps, by the fewest steps: the first leg as (x, y, last step, the next map), or () if the
     start already satisfies `arrived(area, came)`, or None if there is no way."""
-    for _, a, came, first in spread([(0, folder, start, None)], taken, can):
+    for _, a, came, first, _ in spread([(0, folder, start, None)], taken, can):
         if arrived(a, came) and (first is not None or a.folder == folder):
             return first or ()
     return None
+
+
+def walked(folder: str, start: tuple, taken: set, can: frozenset, arrived) -> list[tuple[str, tuple]]:
+    """The whole way `plan` takes, leg after leg: [(map, the place it is entered at)], the first (folder, start).
+    [] if there is no way."""
+    trail: dict = {}
+    for _, a, came, first, place in spread([(0, folder, start, None)], taken, can, trail):
+        if arrived(a, came) and (first is not None or a.folder == folder):
+            way = [(a.folder, place)]
+            while way[-1] in trail:
+                way.append(trail[way[-1]][1])
+            return way[::-1]
+    return []
 
 
 OUTDOORS = ("MAP_TYPE_TOWN", "MAP_TYPE_CITY", "MAP_TYPE_ROUTE", "MAP_TYPE_OCEAN_ROUTE")  # where `fly` works
@@ -579,7 +597,7 @@ def centers(folder: str, start: tuple, taken: set, can: frozenset, flyable: set 
         a, door = area(center), area(center).json["warp_events"][0]
         seeds.append((steps, center, (door["x"], door["y"], a.tile(door["x"], door["y"])[1], False), center))
 
-    for cost, a, came, mark in spread(seeds, taken, can):
+    for cost, a, came, mark, _ in spread(seeds, taken, can):
         if cost >= total:
             break
         if isinstance(mark, str):  # on the way back from the Center `mark`
@@ -605,7 +623,7 @@ def nearest(folder: str, start: tuple, taken: set, can: frozenset, flyable: set,
     """(the first map that satisfies `arrived(area, came)`, the Center of `flyable` to fly to first, on the way there,
     where that saves more than FLY_SAVES steps over walking, or ""); ("", "") if there is no way."""
     seeds, out = [(0, folder, start, None)], False
-    for cost, a, came, mark in spread(seeds, taken, can):
+    for cost, a, came, mark, _ in spread(seeds, taken, can):
         if arrived(a, came):
             return a.folder, mark if isinstance(mark, str) else ""
         if not out and a.json.get("map_type") in OUTDOORS:

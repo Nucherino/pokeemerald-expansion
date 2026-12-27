@@ -49,13 +49,14 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
         self.deadline = float("inf")  # when the tool call that is running should hand back (play_tools.telling)
         self.unfinished = None  # a search of a room cut short by that (walking.search)
         self.pending = None  # ...and the trip it belongs to (travel.go)
-        self.stalled = None  # ((label, map, x, y), how many calls in a row `go` handed back from there without a step)
+        self.stalled = None  # (label, [((map, x, y), without a step)]): where calls of this `go` ran out of time (travel.py)
         self.field: list[str] = []  # the field's last lines (screen.advance)
         self.news: list[str] = []  # what the game told that no reply has carried yet (screen.is_news)
         self.fight_news: set[str] = set()  # the news lines of the fight going on, so that none is kept twice
         self.page, self.fight, self.roster = ("", 0), False, []
         self.picked: tuple[int, int, int] | None = None  # (turn, battler, party number) of the last switch (bench)
         self.mega_used = False  # a Pokémon of yours has Mega Evolved in this battle (mega_refusal)
+        self.mega_at = 0  # the boss whose fight has been told who can Mega Evolve (replies.with_news)
         status = emulator.folder / "status.json"
         self.status = json.loads(status.read_text()) if status.exists() else {
             "state": "playing", "badges": 0, "trainers": 0, "maps": [], "playtime": 0, "progress_at": 0, "losses": {}, "battles": 0}

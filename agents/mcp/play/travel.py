@@ -9,10 +9,10 @@ import struct
 import time
 
 from .common import BOSS, BUTTON, FLAG_IDS, MENTOR, STEPS, TRAINER_IDS, squash
-from .maps import GYM_DOORS, LEAGUE, LEAGUE_HALL, OUTDOORS, STEP_ON_WARPS, WALLS, area, flies_first, is_center, journey, plan, same_level, storm
+from .maps import GYM_DOORS, LEAGUE, LEAGUE_HALL, OUTDOORS, STEP_ON_WARPS, WALLS, area, flies_first, is_center, journey, plan, same_level, storm, walked
 from .game import Game, game
 from .story import (mentor_center, next_step, prop, rematch, rival_name, rival_now, rival_spot, shows, trial, way)
-from .replies import report
+from .replies import mega_slot, report
 from .walking import (back_to_the_map, blocked_by, boulders, carried_on, folder_now, follow, free, in_the_way, mossdeep, need_bike, needed, plain_push,
     pressed_ice, push, pushed_note, ready, search, sootopolis, step_on, switch_order, walk, walk_xy)
 from .battles import settle, tell
@@ -21,6 +21,7 @@ from .team import lead
 from .talking import interact
 
 gba = None  # mcp_server, set by play_tools.register()
+TIME_UP = "This call's time is up: call it again."
 
 ASK_STORM = ('Ask for one: go(to="Route119_WeatherInstitute_2F"), go(to="WeatherScientist") and `interact`: '
              "he names where it is, and it stays there until its legendary is met (with both of them met there are no more).")
@@ -83,7 +84,10 @@ def met(g: Game, label: str, number: int) -> str:
         me = g.player()
         if abs(him["x"] - me["x"]) + abs(him["y"] - me["y"]) > 2:  # (two: across a counter)
             return f"{label} keeps walking about, near you. `interact` catches up with them.\n"
-        return f"You are beside {label}, facing them.{rematch(g, label) or ' `interact` to talk.'}\n"
+        again = rematch(g, label)
+        boss = label in TRAINER_IDS and BOSS.match(label) and (again or not g.beaten(label))
+        slot = mega_slot(g) if boss else ""
+        return f"You are beside {label}, facing them.{again or ' `interact` to talk.'}\n" + (f"{slot}\n" if slot else "")
     return f"This is where {label} stands, but nobody is here now: the story has them elsewhere, or not here yet.\n"
 
 
@@ -105,16 +109,42 @@ def ambush(g: Game, number: int) -> None:
         g.e.command("wait 8")
 
 
+def explores() -> bool:
+    """PLAY_TRAVEL=explorer (TLS-055): this player walks, and so meets the trainers on the way, as the players of the
+    first round of 54 did. It flies only where the walk would meet none (TLS-070, the owner's word). The flyer skips
+    about 40 trainers a game and reaches the last Gyms two levels lower."""
+    return os.environ.get("PLAY_TRAVEL") == "explorer"
+
+
+def left_behind(g: Game, way: list) -> list[str]:
+    """The trainers a flight would leave behind that walking `way` (maps.walked) meets: not beaten, there now and to be
+    walked up to from where the way enters their map. Not those up to the first map under the open sky (the flight
+    starts there, and `go` clears a map before it leaves it) nor on the map gone to: both are met either way."""
+    sky = next((n for n, (folder, _) in enumerate(way) if area(folder).json.get("map_type") in OUTDOORS), len(way))
+    left, walked_anyway = [], {folder for folder, _ in way[:sky + 1] + way[-1:]}
+    for folder, place in way[sky + 1:]:
+        a = area(folder)
+        if folder in walked_anyway:
+            continue
+        came = a.reach(place[:2], place[2], place[3], can=g.can())
+        left += [a.trainers[o["script"]] for o in a.json["object_events"]
+                 if o["script"] in a.trainers and not BOSS.match(a.trainers[o["script"]]) and not g.beaten(a.trainers[o["script"]])
+                 and present(g, folder, o) and a.beside(came, (o["x"], o["y"])) is not None]
+    return left
+
+
 def far_town(g: Game, wanted: set) -> str:
     """The town to fly to first, on the way to one of the maps `wanted`, where that is much shorter than walking; else ""."""
     me, folder = g.player(), g.map_folder()
     towns = flyable(g)
-    # PLAY_TRAVEL=explorer (TLS-055): this player walks, and so meets the trainers on the way, as the players of the
-    # first round of 54 did. The flyer skips about 40 trainers a game and reaches the last Gyms two levels lower.
-    if not towns or folder in LEAGUE or os.environ.get("PLAY_TRAVEL") == "explorer":
+    if not towns or folder in LEAGUE:
         return ""
-    start = (me["x"], me["y"], me["elevation"], me["surfing"])
-    return towns.get(flies_first(folder, start, in_the_way(g, area(folder), me, wild=False), g.can(), set(towns), lambda b, came: b.folder in wanted), "")
+    start, arrived = (me["x"], me["y"], me["elevation"], me["surfing"]), lambda b, came: b.folder in wanted
+    taken = in_the_way(g, area(folder), me, wild=False)
+    town = towns.get(flies_first(folder, start, taken, g.can(), set(towns), arrived), "")
+    if town and explores() and left_behind(g, walked(folder, start, taken, g.can(), arrived)):
+        return ""
+    return town
 
 
 def find(g: Game, to: str):
@@ -279,7 +309,8 @@ def go(name: str, to: str, fight: bool = True) -> str:
       a tile: "12,7" on this map, "FortreeCity 25,8" from anywhere
     On every map it passes through, the trip beats the trainers left there and picks up the item balls;
     battles are fought as an average player would (one line each in the reply) and a worn-out party is
-    healed at a Pokémon Center first. It flies first (from the 3rd Badge) where that is much shorter than the walk.
+    healed at a Pokémon Center first. It flies first (from the 3rd Badge) where that is much shorter than the walk (in
+    some games only where the walk would meet no trainer you have left to beat); the reply says that it flew.
     A long trip comes back "Still on the way": call `go` again. It hands back to you for what is yours to decide: a boss, a wild
     Pokémon of your type you don't have, a loss, a question. It knows the maps, not the story: where a
     story event or a missing Badge blocks the road, it says there is no way, and names who stands there if it can.
@@ -305,7 +336,7 @@ def go(name: str, to: str, fight: bool = True) -> str:
     target, label, still = find(g, to), to, 0
     if target[0] != "wild":
         need_storm(g, set(target[1]) if target[0] == "maps" else {target[1]})
-    flight = ""  # the town to fly to, as soon as the trip is under the open sky
+    flight, flight_note = "", ""  # the town to fly to, as soon as the trip is under the open sky; why, for an explorer
     # A trip to a trainer ends early if they are beaten on the way (they challenged you). One beaten before the call, as a
     # Leader asked for their rematch, is walked to: any other fight on the way ended the trip there, far from the Gym.
     unbeaten = target[0] == "person" and target[3] in TRAINER_IDS and not g.beaten(target[3])
@@ -315,6 +346,8 @@ def go(name: str, to: str, fight: bool = True) -> str:
         label, flight = target[2], target[3]
     elif target[0] != "wild" and not nested:  # anywhere else far off (a person, a map): by air first, as a player would
         flight = far_town(g, set(target[1]) if target[0] == "maps" else {target[1]})
+        if flight and explores():
+            flight_note = ": it leaves no trainer you have not beaten behind"  # (true where there is no way on foot too)
     pressed, been, weighed = set(), {}, set()  # (weighed: the boulders looked at, from where)
     views, arrived, spot = {}, None, None  # (for blocked_by: who stood where on each map of this trip)
     deadline, heals, cleared, halted = g.deadline, 0, set(), {}  # (one deadline for the whole call, trips inside it too)
@@ -328,17 +361,25 @@ def go(name: str, to: str, fight: bool = True) -> str:
         stalled, g.stalled = g.stalled, None
     def later(searching: bool = False) -> str:
         """The handback when the call's time is up. The second one running without a step gives the trip up: a plan that
-        outlasts the call, or a walk that doesn't get through, comes out the same every time (27 calls on one tile)."""
+        outlasts the call, or a walk that doesn't get through, comes out the same every time (27 calls on one tile). So
+        does the third that ends on one tile: the trip leads back there."""
         here = spot_now()
-        at = f"{here[0]} ({here[1]}, {here[2]})"
-        if not nested and not searching and here == began and not heard:  # (a room's search goes back to its start by design)
-            count = stalled[1] + 1 if stalled and stalled[0] == (label, here) else 1
-            if count == 2:
+        at, going = f"{here[0]} ({here[1]}, {here[2]})", ""
+        if searching:  # (a room's search goes back to its start by design: it says how far it is instead, TLS-068)
+            looked = len(g.unfinished["seen"]) if g.unfinished else 0
+            going = f"; the way through this room is being walked out, {looked} places tried so far, and goes on from there" if looked else ""
+        elif not nested:
+            ends = stalled[1] if stalled and stalled[0] == label else []  # [(where a call ran out, without a step)]
+            stood = here == began and not heard
+            stuck = stood and ends[-1:] == [(here, True)]
+            if stuck or sum(spot == here for spot, _ in ends) >= 2:
                 why = f"a step toward ({tried[-1][0]}, {tried[-1][1]}) doesn't get through" if tried else "working out the way took the whole call"
-                return (f"Gave up on the way to {label}: two calls in a row ran out of time without a step from {at}: {why}. "
+                ran = (f"two calls in a row ran out of time without a step from {at}: {why}" if stuck else
+                       f"three calls ran out of time on {at}: the way keeps leading back there")
+                return (f"Gave up on the way to {label}: {ran}. "
                         "`look` shows who stands near; go(to=...) a place or a tile closer by first, or `fly` to a town near it.")
-            g.stalled = ((label, here), count)
-        return f"Still on the way to {label}: this call's time is up. Call `go` again. (Now on {at}.)"
+            g.stalled = (label, ends + [(here, stood)])
+        return f"Still on the way to {label}: this call's time is up. Call `go` again. (Now on {at}{going}.)"
     def searched(number: int, spot: tuple) -> str:
         """The way to someone walked out in the room itself (walking.search), and what is found there."""
         found = search(g, spot)
@@ -412,8 +453,8 @@ def go(name: str, to: str, fight: bool = True) -> str:
                 and (not area(folder).one_way or target[0] in ("person", "tile") and target[1] == folder)):
             cleared.add(folder)  # every map on the way: its trainers and its items
             stop = clear_map(name, g, heard, deadline)
-            if stop:
-                return told() + stop
+            if stop:  # (its own handback says neither where you are nor that nothing moves: TLS-068)
+                return told() + (later() + g.poll() if stop == TIME_UP else stop)
             if g.map_folder() != folder:
                 cleared.discard(folder)  # left it to heal: the rest when the trip comes back through
             been.clear()
@@ -435,7 +476,7 @@ def go(name: str, to: str, fight: bool = True) -> str:
             town, flight = flight, ""
             try:
                 if "You flew to" in str(fly(name, town)):
-                    heard.append(f"(Flew to {town.replace('_', ' ')}.)")
+                    heard.append(f"(Flew to {town.replace('_', ' ')}{flight_note}.)")
             except gba.ToolError:
                 pass  # no Pokémon's menu offers it, or the cursor missed: walk
             back_to_the_map(g)  # a flight that didn't start leaves its menu open
@@ -968,7 +1009,7 @@ def clear_map(name: str, g: Game, heard: list[str], deadline: float) -> str:
             if not left or g.map_folder() != folder:
                 break
             if time.monotonic() > deadline:
-                return "This call's time is up: call it again."
+                return TIME_UP
             me = g.player()
             came = a.reach((me["x"], me["y"]), me["elevation"], me["surfing"], in_the_way(g, a, me), can=g.can())
             near = [t for t in left if a.beside(came, spots[t]) is not None]
@@ -1030,4 +1071,6 @@ def sweep(name: str) -> str:
     g.heard = heard
     stop = settle(name, g, *g.advance(), heard) if not ready(g) else ""
     stop = stop or clear_map(name, g, heard, g.deadline)
+    if stop == TIME_UP and free(g):  # say where you stand (TLS-068)
+        stop += "\n" + report(g, "free", [])
     return tell(g, heard, True) + (stop if stop else report(g, "free", []))

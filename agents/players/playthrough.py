@@ -160,7 +160,8 @@ def temper(kind: str, starter: int) -> str:
 
 def travel(kind: str, starter: int) -> str:
     """How this game's `go` travels: TRAVEL=flyer (the default: a far trip flies first), explorer (it walks, and meets
-    the trainers on the way) or mixed: half the games each way, by type and starter, so a fleet gives both numbers."""
+    the trainers on the way; it flies only where the walk would meet none) or mixed: half the games each way, by type and
+    starter, so a fleet gives both numbers."""
     wanted = os.environ.get("TRAVEL", "flyer")
     return ("explorer", "flyer")[(MENU_TYPES.index(kind) + starter) % 2] if wanted == "mixed" else wanted
 

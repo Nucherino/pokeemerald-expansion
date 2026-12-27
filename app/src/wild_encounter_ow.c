@@ -76,6 +76,7 @@ struct InfoOWE
     enum CategoryOWE category;
     u8 localId;
     u8 level;
+    u8 mapLevel; // Monotype: the level the map gave, before the team's rule raised it (`level`)
     bool8 isShiny;
     bool8 isFemale;
     bool8 noDespawn;
@@ -176,6 +177,9 @@ static void Task_OWEApproachForBattle(u8 taskId);
 static bool32 CheckValidOWESpecies(enum Species speciesId);
 
 static EWRAM_DATA u8 sOWESpawnCountdown = 0;
+// Monotype: each spawn's map level. A Repel is asked about it, as in the grass, not about the raised one.
+// Not saved: after a load it reads 0, and a Repel sends away those still standing.
+static EWRAM_DATA u8 sOWEMapLevels[OWE_SPAWNS_MAX] = {0};
 
 struct AgeSort
 {
@@ -242,6 +246,7 @@ void UpdateOverworldWildEncounter(void)
      || FlagGet(WE_OWE_FLAG_DISABLED)
      || FlagGet(WE_FLAG_NO_ENCOUNTER)
      || FlagGet(DN_FLAG_SEARCHING)
+     || AreWildEncountersDisabled()
      || !FlagGet(FLAG_SYS_POKEMON_GET) // Monotype: none on Route 101 before the starter, where one could reach an empty party
      || (gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_ROOM_WILD_MONS && !WE_OWE_BATTLE_PIKE)
      || (gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_PYRAMID_FLOOR && !WE_OWE_BATTLE_PYRAMID)
@@ -292,7 +297,7 @@ void UpdateOverworldWildEncounter(void)
 
     if (infoOWE.speciesId == SPECIES_NONE
      || (WE_OWE_SPECIAL_ONLY && infoOWE.category >= OWE_CATEGORY_WILD)
-     || !IsWildLevelAllowedByRepel(infoOWE.level)
+     || !IsWildLevelAllowedByRepel(infoOWE.mapLevel)
      || !IsAbilityAllowingEncounter(infoOWE.level)
      || !CheckCanLoadOWE(infoOWE.speciesId, infoOWE.isFemale, infoOWE.isShiny, x, y))
     {
@@ -328,6 +333,7 @@ void UpdateOverworldWildEncounter(void)
     owe->disableCoveringGroundEffects = TRUE;
     owe->sOverworldEncounterLevel = infoOWE.noDespawn ? (infoOWE.level | OWE_NO_DESPAWN_FLAG) : infoOWE.level;
     owe->sOverworldEncounterCategory = infoOWE.category;
+    sOWEMapLevels[spawnSlot] = infoOWE.mapLevel;
 
     ObjectEventTurn(owe, gStandardDirections[Random() & 3]);
     SetNewOWESpawnCountdown();
@@ -500,11 +506,13 @@ static bool32 CreateEnemyPartyOWE(struct InfoOWE *info, s32 x, s32 y)
         if (TryStartRoamerEncounter() && !OWE_DoesOWERoamerExist())
         {
             info->category = gEncounteredRoamerIndex;
+            gWildMapLevel = gSaveBlock1Ptr->roamer[gEncounteredRoamerIndex].level;
             return TRUE;
         }
         else if (WE_OWE_FEEBAS_SPOTS && MetatileBehavior_IsWaterWildEncounter(metatileBehavior) && CheckFeebasAtCoords(x, y))
         {
-            CreateWildMon(gWildFeebas.species, ChooseWildMonLevel(&gWildFeebas, 0, WILD_AREA_FISHING));
+            gWildMapLevel = ChooseWildMonLevel(&gWildFeebas, 0, WILD_AREA_FISHING);
+            CreateWildMon(gWildFeebas.species, gWildMapLevel);
             info->category = OWE_CATEGORY_FEEBAS;
             if (WE_OWE_PREVENT_FEEBAS_DESPAWN)
                 info->noDespawn = TRUE;
@@ -514,6 +522,7 @@ static bool32 CreateEnemyPartyOWE(struct InfoOWE *info, s32 x, s32 y)
         else if (DoMassOutbreakEncounterTest() && MetatileBehavior_IsLandWildEncounter(metatileBehavior))
         {
             SetUpMassOutbreakEncounter(0);
+            gWildMapLevel = gSaveBlock1Ptr->outbreakPokemonLevel;
             info->category = OWE_CATEGORY_MASS_OUTBREAK;
             return TRUE;
         }
@@ -860,6 +869,7 @@ static void SetSpeciesInfoForOWE(struct InfoOWE *info, u32 x, u32 y)
  
     info->speciesId = GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_SPECIES);
     info->level = GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_LEVEL);
+    info->mapLevel = gWildMapLevel;
     personality = GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_PERSONALITY);
 
     if (info->speciesId == SPECIES_UNOWN)
@@ -1092,7 +1102,10 @@ void DespawnAllOverworldWildEncounters(enum TypeOWE oweType, u32 flags)
             if (HasOWENoDespawnFlag(owe))
                 continue;
 
-            if (IsWildLevelAllowedByRepel(owe->sOverworldEncounterLevel & ~OWE_NO_DESPAWN_FLAG))
+            // Monotype: a spawned one by the level its map gave; one placed on the map by its own.
+            if (IsWildLevelAllowedByRepel(IS_LOCALID_GENERATED_OWE(owe->localId)
+                                        ? sOWEMapLevels[GetSpawnSlotByOWELocalId(owe->localId)]
+                                        : owe->sOverworldEncounterLevel & ~OWE_NO_DESPAWN_FLAG))
                 continue;
         }
 

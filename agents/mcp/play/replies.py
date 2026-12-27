@@ -3,9 +3,10 @@ And what a reply must not leave out (with_news): what the game told on the way, 
 Needs common and Game."""
 
 import re
+import struct
 from collections import Counter
 
-from .common import ITEM_IDS, ITEM_NAMES, MEGA_STONES, decode, item_text, squash
+from .common import BOSS, EVOLVES_FROM, ITEM_IDS, ITEM_NAMES, MEGA_STONES, MOVE_NAMES, TRAINER_NAMES, decode, item_text, squash
 from .game import Game
 
 
@@ -16,24 +17,86 @@ def holdings(g: Game) -> tuple[int, set[int]] | None:
     return g.money(), {item for item, _ in g.bag()["Key Items"]}
 
 
+def held_mega(mon: dict) -> bool:
+    """Whether this Pokémon holds the Mega Stone of its own species."""
+    return not mon["egg"] and mon["name"].split("_MEGA")[0] in MEGA_STONES.get(ITEM_NAMES.get(mon["item"], ""), ())
+
+
+def stone_owner(g: Game, stone: str) -> tuple[int, str]:
+    """(how near you are to using it, what to do): the species it is for in the team (0) or the PC (1), one that evolves
+    into it in the team (2) or the PC (3), or none (4)."""
+    species = sorted(MEGA_STONES[stone])
+    team = [(n, m) for n, m in enumerate(g.party(), 1) if not m["egg"]]
+    boxed = [name for _, _, name in g.boxed(True)]
+
+    def give(n: int | str) -> str:
+        return f'use_item(item="{stone}", pokemon={n})'
+
+    for n, mon in team:
+        if mon["name"] in species:
+            first = f'use_item(item="take", pokemon={n}), then ' if mon["item"] else ""
+            return 0, f"{first}{give(n)} gives it to your {mon['name']}"
+    for name in species:
+        if name in boxed:
+            return 1, (f'your {name} is in the PC: at a Pokémon Center pc(take_out="{name}") brings it (put_in=N too when the team '
+                       f"is full), then {give('N')} gives it")
+    for in_pc in (False, True):
+        for name in species:
+            younger, way = name, []
+            while younger in EVOLVES_FROM:
+                before, how = EVOLVES_FROM[younger]
+                way.insert(0, f"{before} {how or 'by a way of its own'} into {younger}")
+                younger = before
+                n = next((n for n, m in team if m["name"] == younger), 0)
+                if (younger in boxed) if in_pc else n:
+                    where = f"{younger} in the PC (`pc`)" if in_pc else younger
+                    return 2 + in_pc, f"it is for {name}, which your {where} evolves into ({', '.join(way)}); then {give('N' if in_pc else n)} gives it"
+    return 4, f"it is for {' or '.join(species)}, and you have none, in the team or the PC"
+
+
+def mega_slot(g: Game) -> str:
+    """At a boss: which of yours can Mega Evolve and in which slot, or that none can. In slot 1 it did in every boss
+    fight, further back in 93 of 132: `auto` does not send it out for that (TLS-065)."""
+    if ITEM_IDS["MEGA_RING"] not in [i for i, _ in g.bag()["Key Items"]]:
+        return ""
+    number, mon = next(((n, m) for n, m in g.team() if held_mega(m)), (0, None))
+    if not mon:
+        return "(Mega: no Pokémon of yours holds its Mega Stone, so none can Mega Evolve against them.)"
+    name = mon["name"].split("_MEGA")[0]
+    if g.in_battle():
+        out = number in [g.number_out(b) for b in g.own_battlers()]
+        how = 'it is out: "fight N mega"' if out else f'battle(action="switch {number}") sends it in, then "fight N mega"'
+    else:
+        how = ('it goes out first: "fight N mega" ("auto" does it by itself)' if number == 1 else
+               f'`auto` does not send it out for that: lead(pokemon={number}) before the fight, so that it starts')
+    return f"(Mega: your {name} in slot {number} holds its Mega Stone; {how}.)"
+
+
+def boss_battle(g: Game) -> int:
+    """The trainer's number while the battle on is a boss's, else 0."""
+    if not g.in_battle() or not g.u32(g.at["gBattleTypeFlags"]) & 8:
+        return 0
+    number = struct.unpack("<H", g.e.read(g.at["gTrainerBattleParameter"] + g.opponent_at, 2))[0]
+    return number if BOSS.match(TRAINER_NAMES.get(number, "")) else 0
+
+
 def mega_hint(g: Game) -> str:
-    """Once a run, when the Mega Ring is yours and your Mega Stone still lies in the bag: what to do with them.
-    (Two rounds of 54 games never Mega Evolved: nothing in the tools said the word, TLS-063.)"""
+    """When the Mega Ring is yours and nobody holds its stone: what to do with them. Said once for each way you stand to
+    it: again when its species shows up in the team, the PC or in a younger form (17 of 50 games never Mega Evolved,
+    TLS-065). (Two rounds of 54 games never Mega Evolved before the tools said the word at all, TLS-063.)"""
     # (only when you can move: in the middle of the trial's scene the guardian that may use the stone has not joined yet)
-    if g.status.get("mega_told") or g.in_battle() or g.screen() != "CB2_Overworld" or g.locked():
+    if g.in_battle() or g.screen() != "CB2_Overworld" or g.locked():
         return ""
     bag = g.bag()
-    stone = next((ITEM_NAMES[i] for i, _ in bag["Items"] if ITEM_NAMES.get(i) in MEGA_STONES), "")
-    if not stone or ITEM_IDS["MEGA_RING"] not in [i for i, _ in bag["Key Items"]]:
+    stones = [ITEM_NAMES[i] for i, _ in bag["Items"] if ITEM_NAMES.get(i) in MEGA_STONES]
+    if not stones or ITEM_IDS["MEGA_RING"] not in [i for i, _ in bag["Key Items"]] or any(map(held_mega, g.party())):
         return ""
-    g.status["mega_told"] = True  # (poll writes status.json)
-    species = " or ".join(sorted(MEGA_STONES[stone]))
-    number, mon = next(((n, m) for n, m in enumerate(g.party(), 1) if not m["egg"] and m["name"] in MEGA_STONES[stone]), (0, None))
-    if not mon:
-        give = f'it is for {species}, not in your team now (`pc`); then use_item(item="{stone}", pokemon=N) gives it'
-    else:
-        first = f'use_item(item="take", pokemon={number}), then ' if mon["item"] else ""
-        give = f'{first}use_item(item="{stone}", pokemon={number}) gives it to your {species}'
+    (near, give), stone = min((stone_owner(g, stone), stone) for stone in stones)
+    told = g.status.get("mega_told")
+    told = told if isinstance(told, list) else []
+    if f"{stone}:{near}" in told:
+        return ""
+    g.status["mega_told"] = told + [f"{stone}:{near}"]  # (poll writes status.json)
     return (f"You have the MEGA RING, and nobody holds your {stone}: {give}. Then Mega Evolve in boss fights: "
             'battle(action="fight N mega"); "auto" does it by itself.')
 
@@ -62,7 +125,30 @@ def with_news(g: Game, before: tuple[int, set[int]] | None, reply: str) -> str:
             heard.append(f"Money: {'+' if money > 0 else '-'}¥{abs(money)}.")
     if after and (hint := mega_hint(g)):
         heard.append(hint)
+    boss = boss_battle(g)  # said once, as its first reply
+    if boss and boss != g.mega_at and (slot := mega_slot(g)):
+        heard.append(slot)
+    g.mega_at = boss
     return "\n".join([reply.rstrip("\n")] + heard) if heard else reply
+
+
+# Lines of a battle: a turn or two of it is more than the six boxes of talk a reply keeps.
+BATTLE_LINE = re.compile(r" used .+!$|fainted!$|Exp\. Points|^What will .+ do\?$|super effective|not very effective|doesn.t affect|was hurt by")
+
+
+def move_screen(g: Game) -> str:
+    """Which move goes for the new one. The screen's own cursor is all that says it, and a text reply has none: 23 games
+    pressed A with no idea which move they gave up (TLS-072)."""
+    screen = g.move_screen()
+    if not screen:
+        return ("The move screen: a new move wants a slot. `screenshot` shows the moves; `keys` \"A\" on the move to forget "
+                "(DOWN moves the cursor; the fifth line is the new move: A there, or B, keeps the old four).")
+    mon, new, cursor = screen
+    name = MOVE_NAMES[new]
+    old = "".join(f"\n  {i}. {g.move_text(move, pp)}" for i, (move, pp) in enumerate(mon["moves"], 1))
+    return (f"The move screen: {mon['name']} wants to learn {g.move_text(new, g.move_pp(new))} and knows four moves:{old}\n"
+            f"answer(choice=1) to answer(choice=4) forgets that move for {name}, at once: there is no further question. "
+            f"answer(choice=5) keeps the four. (With `keys`: the cursor is on line {cursor + 1}, line 5 being {name}.)")
 
 
 def report(g: Game, why: str, said: list[str]) -> str:
@@ -70,7 +156,9 @@ def report(g: Game, why: str, said: list[str]) -> str:
     # The last few boxes, without the one-word ones (a cry's name). Each arrives whole: its end is often what to do, and
     # a box cut mid-sentence was filed as broken dialogue (TLS-025).
     heard = [t for t in said if " " in t or len(t) >= 20]
-    heard = [t for t in heard[:-6] if "Mega Ev" in t or "Mega Ring" in t] + heard[-6:]  # a Mega comes first in its turn
+    # A battle keeps more: with six, the foe's move and "badly poisoned" fell off the front of a turn (TLS-062).
+    keep = 16 if any(BATTLE_LINE.search(t) for t in heard) else 6
+    heard = [t for t in heard[:-keep] if "Mega Ev" in t or "Mega Ring" in t] + heard[-keep:]  # a Mega comes first in its turn
     lines = [f'"{text}"' for text in heard]
     able = lambda: ", ".join(f"{i}. {m['name']} Lv{m['level']} HP {m['hp']}/{m['max_hp']}" for i, m in g.bench()) or "none"
     if why.startswith("battle") and "YesNo" in why and g.asks_use_next():
@@ -125,8 +213,7 @@ def report(g: Game, why: str, said: list[str]) -> str:
     # The summary screen, here to pick the move a new one replaces (it cost runs a call or two each time, and one a scene).
     # Its callback is MainCB2, as the title screen's is: only with its task up (TLS-048).
     elif why == "screen: MainCB2" and "Task_HandleReplaceMoveInput" in g.tasks() or "ReplaceMove" in why:
-        lines.append("The move screen: a new move wants a slot. `keys` \"A\" on the move to forget (DOWN moves the cursor; the fifth line is the new move: "
-                     "A there, or B, keeps the old four), then `advance` until the battle's text is over.")
+        lines.append(move_screen(g))
     elif why == "screen: CB2_QuestLog":
         text = lambda name: " ".join(decode(g.e.read(g.at[name], 600).split(b"\xff")[0] + b"\xff").split())
         lines = [f"The quest log is open, on \"{text('gStringVar1')}\": {text('gStringVar4')}\n"

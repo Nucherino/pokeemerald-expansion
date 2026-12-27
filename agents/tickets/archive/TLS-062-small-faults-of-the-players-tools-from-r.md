@@ -2,13 +2,13 @@
 id: TLS-062
 team: tools
 title: Small faults of the players' tools from round 2: catch with no name takes any type, braille signs print as garbage, dropped or doubled battle lines
-status: approved
+status: done
 needs_owner: no
 size: normal
 seen: 12
 found_by: bugs-lead
 evidence: reports of r2x54: catch with no name takes the nearest wild of any type (bug-0, bug-2, psychic-0); braille signs print as garbage (grass-2, poison-0, poison-1); battle lines dropped (ghost-2 6:12; electric-0 about 2:00: 'badly poisoned' with no source shown) or repeated on move learning (dark-1 1:48); a route Littleroot to Mauville gives up (dark-2 3:38); the naming screen filled with A's (fighting-2); look does not show the Wailmer at Lilycove (fire-2 6:47); catch knocks the target out before a Ball (dragon-1, dragon-2, fire-1, grass-0, grass-1, poison-2, psychic-1, psychic-2: see TLS-029 and TLS-057).
-tokens: 0
+tokens: 40000
 ---
 
 ## What
@@ -41,3 +41,13 @@ tokens: 0
   stops a `go(fight=false)`.
 - Each fix has an assertion in check_tools or check_weaken (check_play.py).
 - Checks on the branch: check_play.py (whole, exit 0, first run), check_server.py, check_harness.py, docs_check.py all passed.
+- coder, Dec 27: the three leftovers.
+  - The dropped battle line: found. ghost-average-2's reply held exactly six boxes; a reply kept the last six, so the
+    foe's "used ..." fell off the front. A reply with battle lines now keeps 16.
+  - "Badly poisoned" with no source: Emolga brought it out of an earlier fight that `auto` told in one line. That line,
+    and the count of wild battles, now end with "Status now: EMOLGA badly poisoned."
+  - "BADGES" after CONTINUE (the menu's label, still in the text's buffer) is no line any more.
+  - `catch` knocking out from an Ability, item, critical hit or weather: not changed. The estimate can't see them without
+    the game's own damage routine; the reply says it when it happens.
+  - Checks: parts in check_replies (the eight-line turn, BADGES) and check_faint (the status).
+- coder, Dec 27: on branch t/TLS-tools: check_play.py whole, twice in a row, both exit 0; check_server.py, check_harness.py, smoke.py (55/55) and docs_check.py passed.

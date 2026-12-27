@@ -132,6 +132,10 @@ class ReadsPokemon:
         return (f"{MOVE_NAMES.get(move, move)} ({kind}, {category}" + (f", power {power}" if power else "") +
                 (f", accuracy {accuracy}" if accuracy else "") + f", PP {pp}/{self.e.rom[at + 14]})")
 
+    def move_pp(self, move: int) -> int:
+        """A move's full PP."""
+        return self.e.rom[self.at["gMovesInfo"] - gba.ROM_START + move * self.move_size + 14]
+
     @staticmethod
     def status_text(status: int) -> str:
         return next((f" {name}" for mask, name in STATUS if status & mask), "")
