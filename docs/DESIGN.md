@@ -72,7 +72,11 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 - **A loss teaches** (owner, Dec 26): the Gym's guide says the Leader's strongest level before the first try. After a
   lost Gym fight the mentor speaks in the Center (type, level, the Pokémon that felled the most, one answer the player
   has) and offers the way back to the Gym's door (`app/src/monotype/loss.c`, lines in
-  `app/data/scripts/monotype_mentor.inc`). The species that felled the most is kept per Gym until that Leader is
+  `app/data/scripts/monotype_mentor.inc`). The same after every lost fight against the rival (owner, Dec 27; not Wally
+  or Steven): the rival's type against the player's, the strongest level, the Pokémon that felled the most, and one
+  answer (a super effective move in the party or PC; else a TM in the Bag someone in the party can learn; else the
+  exchange aide, when an exchange is left and three off-type Pokémon are in the PC; else the level), with no way back
+  offered. The species that felled the most is kept per Gym until that Leader is
   beaten (`VAR_MONOTYPE_BEATEN_BY_1` to `_8`, 0x40F7 to 0x40FE).
 - **Friendship helps in battle, and stays** (owner, Dec 27): the base's `B_AFFECTION_MECHANICS` is on. A Pokémon of the
   player's at friendship 255 lands a critical hit about every other attack, has 1 chance in 5 to hang on at 1 HP, 1 in

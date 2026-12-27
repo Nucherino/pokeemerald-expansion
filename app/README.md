@@ -26,7 +26,7 @@ Build from the repository's root: `make -j4` (the ROM), `make check -j4` (the te
 | `src/monotype/trials.c` | the three trials and their guardians, the totem den, Hyper Training, the Gym rematches |
 | `src/monotype/mentor.c` | the mentor's visits and phone calls, the Gym TMs, and the quest log's next step |
 | `src/monotype/practice.c` | the practice fight after the second trial: the guardian is lent its Mega Stone, the party comes back as it was |
-| `src/monotype/loss.c` | after a lost fight: which foe felled the most, the mentor's corner in the Center, no money lost to a boss |
+| `src/monotype/loss.c` | after a lost fight: which foe felled the most, the mentor's corner in the Center (a Gym or the rival), no money lost to a boss |
 | `src/monotype/revenge.c` | "the one that beat you": the remembered Pokémon is named on the next try, its fall is "REVENGE!" and a line |
 | `src/monotype/lines.c` | what a boss says about the player's type before the battle and, sliding in, during it; who has the VS screen |
 | `src/monotype/party_grid.c` | the party screen's two columns of cards: a card's tiles, item name and EXP bar, and the cursor |

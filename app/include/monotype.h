@@ -166,6 +166,8 @@ enum MonotypeLossAnswer // the mentor's answer to the Pokémon that felled yours
     MONOTYPE_ANSWER_TM_GIVE,  // nobody: his TM for the Gym, not yet given
     MONOTYPE_ANSWER_TM_TEACH, // his TM, given, that someone could still learn
     MONOTYPE_ANSWER_TRAIN,    // nothing but levels
+    MONOTYPE_ANSWER_TM_BAG,   // after a rival fight: a TM in the Bag
+    MONOTYPE_ANSWER_TRADE,    // after a rival fight: the exchange aide
 };
 void MonotypeResetKnockouts(void);
 void MonotypeCountFaint(enum BattlerId battler);

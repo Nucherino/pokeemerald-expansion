@@ -3640,6 +3640,72 @@ TEST("Monotype: after a lost Gym fight the mentor names a move you have, or his 
     VarSet(VAR_MONOTYPE_GYM_TIPS, 0);
 }
 
+TEST("Monotype: after a lost rival fight the mentor names the one that felled yours, after a won one nothing")
+{
+    bool8 SetUpMonotypeLossTalk(void);
+    u16 BufferMonotypeLossFoe(void);
+    static const u16 fights[] = {TRAINER_BRENDAN_ROUTE_103_TORCHIC, TRAINER_MAY_RUSTBORO_TORCHIC, TRAINER_BRENDAN_EVER_GRANDE};
+
+    ZeroMonData(&gParties[B_TRAINER_OPPONENT_A][2]);
+    CreateMon(&gParties[B_TRAINER_OPPONENT_A][0], SPECIES_GEODUDE, 12, 0, OTID_STRUCT_PLAYER_ID);
+    CreateMon(&gParties[B_TRAINER_OPPONENT_A][1], SPECIES_NOSEPASS, 15, 0, OTID_STRUCT_PLAYER_ID);
+    gBattleTypeFlags = BATTLE_TYPE_TRAINER;
+    gBattlersCount = 2;
+    gBattlerPositions[0] = B_POSITION_PLAYER_LEFT;
+    gBattlerPositions[1] = B_POSITION_OPPONENT_LEFT;
+    VarSet(VAR_MONOTYPE_BEATEN_BY_OTHER, SPECIES_NONE);
+    for (u32 i = 0; i < ARRAY_COUNT(fights); i++)
+    {
+        LoseAndRemember(fights[i], 0); // Geodude, though Nosepass is the stronger
+        EXPECT(IsMonotypeLossTalkWaiting());
+        EXPECT(SetUpMonotypeLossTalk());
+        EXPECT_EQ(gSpecialVar_0x8004, MONOTYPE_MEMORY_RIVAL);
+        EXPECT_EQ(BufferMonotypeLossFoe(), 1);
+        EXPECT(StringCompare(gStringVar1, COMPOUND_STRING("15")) == 0); // the team's strongest
+        EXPECT(StringCompare(gStringVar2, GetSpeciesName(SPECIES_GEODUDE)) == 0);
+        WinAgainst(fights[i]);
+        EXPECT(!IsMonotypeLossTalkWaiting());
+    }
+    LoseAndRemember(TRAINER_WALLY_VR_1, 0); // the rival's class, not the rival
+    EXPECT(!IsMonotypeLossTalkWaiting());
+    MonotypeResetKnockouts(); // lost, and none of theirs felled one
+    TRAINER_BATTLE_PARAM.opponentA = TRAINER_MAY_RUSTBORO_TORCHIC;
+    MonotypeEndTrainerBattle(TRUE);
+    EXPECT(!IsMonotypeLossTalkWaiting());
+    gBattlersCount = 0;
+}
+
+TEST("Monotype: against the rival the answer is a move you have, a TM in the Bag, the exchange aide, or a level")
+{
+    ResetPokemonStorageSystem();
+    ZeroPlayerPartyMons();
+    ClearBag();
+    VarSet(VAR_MONOTYPE, TYPE_WATER);
+    VarSet(VAR_MONOTYPE_EXCHANGES, 0);
+    CreatePartyMon(0, SPECIES_MUDKIP);
+    SetMonMoveSlot(&gParties[B_TRAINER_PLAYER][0], MOVE_TACKLE, 0);
+    AddBagItem(ITEM_TM_WATER_PULSE, 1);
+    EXPECT_EQ(BufferMonotypeLossAnswerFor(MONOTYPE_MEMORY_RIVAL, SPECIES_GEODUDE, ABILITY_STURDY), MONOTYPE_ANSWER_TM_BAG);
+    EXPECT_EQ(gSpecialVar_0x8006, MOVE_WATER_PULSE);
+
+    ClearBag(); // nothing to teach, and nothing to give the aide
+    EXPECT_EQ(BufferMonotypeLossAnswerFor(MONOTYPE_MEMORY_RIVAL, SPECIES_GEODUDE, ABILITY_STURDY), MONOTYPE_ANSWER_TRAIN);
+    for (u32 i = 0; i < 3; i++)
+    {
+        CreatePartyMon(1, SPECIES_ZIGZAGOON);
+        CopyMonToPC(&gParties[B_TRAINER_PLAYER][1]);
+        ZeroMonData(&gParties[B_TRAINER_PLAYER][1]);
+    }
+    EXPECT_EQ(BufferMonotypeLossAnswerFor(MONOTYPE_MEMORY_RIVAL, SPECIES_GEODUDE, ABILITY_STURDY), MONOTYPE_ANSWER_TRADE);
+    VarSet(VAR_MONOTYPE_EXCHANGES, 9); // none left
+    EXPECT_EQ(BufferMonotypeLossAnswerFor(MONOTYPE_MEMORY_RIVAL, SPECIES_GEODUDE, ABILITY_STURDY), MONOTYPE_ANSWER_TRAIN);
+
+    SetMonMoveSlot(&gParties[B_TRAINER_PLAYER][0], MOVE_WATER_GUN, 0);
+    EXPECT_EQ(BufferMonotypeLossAnswerFor(MONOTYPE_MEMORY_RIVAL, SPECIES_GEODUDE, ABILITY_STURDY), MONOTYPE_ANSWER_PARTY);
+    VarSet(VAR_MONOTYPE_EXCHANGES, 0);
+    ResetPokemonStorageSystem();
+}
+
 TEST("Monotype: the level to beat is the Leader's strongest against your type")
 {
     const struct Trainer *roxanne = &sGameTrainers[DIFFICULTY_NORMAL][TRAINER_ROXANNE_1];
@@ -3672,10 +3738,11 @@ TEST("Monotype: every line the mentor says after a loss fits, for every Gym and 
     void BufferMonotypeLossBoss(void);
     extern const u8 Common_Text_LossBoss[], Common_Text_LossFoe[], Common_Text_LossAce[], Common_Text_LossParty[], Common_Text_LossPC[];
     extern const u8 Common_Text_LossTmGive[], Common_Text_LossTmTeach[], Common_Text_LossTrain[], Common_Text_LossAskBack[];
-    extern const u8 Common_Text_LossStay[], Common_Text_GymGuideLevel[];
+    extern const u8 Common_Text_LossStay[], Common_Text_GymGuideLevel[], Common_Text_LossTmBag[];
     static const u8 *const sTexts[] = {Common_Text_LossFoe, Common_Text_LossAce, Common_Text_LossParty, Common_Text_LossPC,
                                        Common_Text_LossTmGive, Common_Text_LossTmTeach, Common_Text_LossTrain,
-                                       Common_Text_LossAskBack, Common_Text_LossStay, Common_Text_GymGuideLevel};
+                                       Common_Text_LossAskBack, Common_Text_LossStay, Common_Text_GymGuideLevel,
+                                       Common_Text_LossTmBag};
     u32 species = SPECIES_NONE, move = MOVE_NONE, speciesWidth = 0, moveWidth = 0;
 
     for (u32 type = TYPE_NORMAL; type < NUMBER_OF_MON_TYPES; type++)
@@ -3689,6 +3756,29 @@ TEST("Monotype: every line the mentor says after a loss fits, for every Gym and 
             EXPECT(TextFits(Common_Text_LossBoss));
         }
     }
+    // after the rival: both names, every type
+    extern const u8 Common_Text_LossRival[], Common_Text_LossTrade[], Common_Text_LossRivalStay[];
+    for (u32 type = TYPE_NORMAL; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (GetMonotypeMentorName(type) == NULL)
+            continue;
+        VarSet(VAR_MONOTYPE, type);
+        for (gSaveBlock2Ptr->playerGender = MALE; gSaveBlock2Ptr->playerGender <= FEMALE; gSaveBlock2Ptr->playerGender++)
+        {
+            gSpecialVar_0x8004 = MONOTYPE_MEMORY_RIVAL;
+            BufferMonotypeLossBoss();
+            EXPECT(TextFits(Common_Text_LossRival));
+            EXPECT(TextFits(Common_Text_LossRivalStay));
+        }
+        StringCopy(gStringVar1, gTypesInfo[type].name);
+        for (u8 *c = gStringVar1; *c != EOS; c++)
+        {
+            if (*c >= CHAR_a && *c <= CHAR_z)
+                *c -= CHAR_a - CHAR_A;
+        }
+        EXPECT(TextFits(Common_Text_LossTrade));
+    }
+    gSaveBlock2Ptr->playerGender = MALE;
     VarSet(VAR_MONOTYPE, TYPE_NONE);
     for (u32 i = 1; i < NUM_SPECIES; i++)
     {

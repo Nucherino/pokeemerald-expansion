@@ -49,8 +49,11 @@ all of it for the 18 types (scene letters in brackets below).
    "teach it" if it is already in the Bag and someone can still learn it); else train up to the level. Then
    "Straight back to the LEADER?": Yes puts the player outside the Gym's door. [d] **The next try:** the Pokémon that
    won is named as it comes out ("GEODUDE. The one that beat you."); when it falls, "REVENGE!" and a line from the
-   boss, once. The rival, Maxie, Archie, the Elite Four and Wallace remember theirs the same way, without a mentor's
-   talk. [d]
+   boss, once. The rival, Maxie, Archie, the Elite Four and Wallace remember theirs the same way. **A lost rival
+   fight** (any of them): the mentor is there too: the rival's type against the player's, the level to aim for, the
+   Pokémon that felled the most, and one answer: a super effective move in the party or PC; else a TM in the Bag someone
+   in the party can learn; else Birch's aide's exchange (if one can be made now); else train up to the level. No
+   way back is offered. The others have no mentor's talk. [d]
 
 ## Badges 1 to 4
 9. **Rustboro.** Mentor scene 2 after Badge 1 (the type's held item, or for Dragon and Fairy the strong TM, Dragon Claw or
@@ -162,6 +165,6 @@ all of it for the 18 types (scene letters in brackets below).
 
 ## What the agents' tools know (`agents/mcp/play/story.py`)
 `state` prints the quest log's Next Step (Petalburg's gift with it, while it waits) and adds: the story steps still in the way (`story`), the mentor's TM
-before the next Gym (`gym_tip`, which also says what follows a lost Gym fight), a Rustboro rival fight still
+before the next Gym (`gym_tip`, which also says what follows a lost Gym or rival fight), a Rustboro rival fight still
 waiting (`rival_waits`), the open trial, and after Badge 8 the League's two counts with how to reach the
 spots, the grunts and the rematches. `fly` works from Badge 3. Change this file and those hints together.

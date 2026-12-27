@@ -1594,7 +1594,8 @@ class Run:
 
     def defeats(self) -> None:
         """A lost Gym fight: the mentor in the Center, no money gone, and back to the Gym's door (or not), and the next
-        try names the Pokemon that won. A lost rival fight in Rustboro: the rival is still there, can be fought, and the one that won is named."""
+        try names the Pokemon that won. A lost rival fight in Rustboro: the mentor speaks, the rival is still there, can be fought, and the one that won is
+        named."""
         kept = self.emu.read(self.emu.symbols["gParties"], 6 * gba.POKEMON_SIZE)
         count = self.emu.read(self.emu.symbols["gPartiesCount"], 1)
         self.emu.write(self.emu.symbols["gParties"] + gba.POKEMON_SIZE, bytes(5 * gba.POKEMON_SIZE))
@@ -1642,7 +1643,11 @@ class Run:
         money = self.money()
         if not self.talk("rival-lost", "RustboroCity", (16, 50), 30, until="BattleMainCB2"):
             return
-        self.lose("rival-lost")
+        self.emu.write(self.emu.symbols["gStringVar4"], b"\xff")
+        self.lose("rival-lost")  # no question: the talk has none
+        said = decode(self.emu.read(self.emu.symbols["gStringVar4"], 200))
+        if "whatyoucando" not in squash(said):
+            self.problems.append(f"rival: no mentor after the loss: {said!r}")
         if self.money() != money:
             self.problems.append(f"rival: the loss cost money ({money} to {self.money()})")
         if self.flag(flags["FLAG_DEFEATED_RIVAL_RUSTBORO"]):

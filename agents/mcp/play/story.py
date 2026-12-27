@@ -155,7 +155,8 @@ def gym_tip(g: Game) -> str:
         return ""
     return (f" Before that Gym: your mentor waits inside {GYM_TOWNS[gym]}'s Pokémon Center with a TM that is good against it"
             " (walk in, `look`, `interact` with them, then teach the TM with `use_item`). If you lose to a Leader it costs no money, and your mentor"
-            " speaks to you where you wake: \"Straight back to the LEADER?\", answered Yes, puts you at the Gym's door.")
+            " speaks to you where you wake: \"Straight back to the LEADER?\", answered Yes, puts you at the Gym's door."
+            " After a lost fight with your rival your mentor speaks there too (their type, and one answer to the Pokémon that beat you).")
 
 
 def rival_waits(g: Game) -> str:

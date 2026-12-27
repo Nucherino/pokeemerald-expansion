@@ -19,3 +19,5 @@ The same talk after a lost fight against the rival (all her fights): her type ag
 
 ## Log
 - Dec 27: the owner said yes ("I want all of A to F implemented").
+- Dec 27, coder: built in `app/src/monotype/loss.c` and `monotype_mentor.inc` for every rival fight (Route 103 too; not Wally or Steven); no way back offered.
+- Checks: make ok, Monotype tests 120/120, smoke 55/55, docs_check ok, story_check scene d clean for BUG and ELECTRIC (pictures looked at: no overflow). Not seen in pictures: the TM, aide and PC answers, BRENDAN (measured by tests only).

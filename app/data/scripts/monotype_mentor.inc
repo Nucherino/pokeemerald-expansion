@@ -159,14 +159,17 @@ Common_Text_MentorGoodbye:
 	.string "{STR_VAR_1}: I'll see you down the\n"
 	.string "road, {PLAYER}.$"
 
-@ After a lost Gym fight (src/monotype/loss.c) the mentor stands in the Center where you wake: the Leader's type and
-@ strongest level, the Pokemon that felled the most of yours, one answer you have, and a way back to the Gym's door.
-@ The answers are enum MonotypeLossAnswer.
+@ After a lost Gym or rival fight (src/monotype/loss.c) the mentor stands in the Center where you wake: the Leader's or
+@ the rival's type and strongest level, the Pokemon that felled the most of yours and one answer you have. After a Gym
+@ he also offers a way back to its door. The answers are enum MonotypeLossAnswer.
 .set LOSS_ANSWER_PARTY, 0
 .set LOSS_ANSWER_PC, 1
 .set LOSS_ANSWER_TM_GIVE, 2
 .set LOSS_ANSWER_TM_TEACH, 3
 .set LOSS_ANSWER_TRAIN, 4
+.set LOSS_ANSWER_TM_BAG, 5
+.set LOSS_ANSWER_TRADE, 6
+.set LOSS_TALK_RIVAL, 8 @ MONOTYPE_MEMORY_RIVAL, in VAR_0x8004
 
 Common_EventScript_MonotypeLossTalk::
 	specialvar VAR_RESULT, SetUpMonotypeLossTalk
@@ -175,7 +178,8 @@ Common_EventScript_MonotypeLossTalk::
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
 	waitmovement 0
 	special BufferMonotypeLossBoss
-	msgbox Common_Text_LossBoss
+	call_if_eq VAR_0x8004, LOSS_TALK_RIVAL, Common_EventScript_LossRival
+	call_if_ne VAR_0x8004, LOSS_TALK_RIVAL, Common_EventScript_LossGym
 	specialvar VAR_RESULT, BufferMonotypeLossFoe
 	call_if_ne VAR_RESULT, 0, Common_EventScript_LossFoe
 	call_if_eq VAR_RESULT, 0, Common_EventScript_LossAce
@@ -186,14 +190,38 @@ Common_EventScript_MonotypeLossTalk::
 	call_if_eq VAR_0x8008, LOSS_ANSWER_TM_GIVE, Common_EventScript_LossTmGive
 	call_if_eq VAR_0x8008, LOSS_ANSWER_TM_TEACH, Common_EventScript_LossTmTeach
 	call_if_eq VAR_0x8008, LOSS_ANSWER_TRAIN, Common_EventScript_LossTrain
+	call_if_eq VAR_0x8008, LOSS_ANSWER_TM_BAG, Common_EventScript_LossTmBag
+	call_if_eq VAR_0x8008, LOSS_ANSWER_TRADE, Common_EventScript_LossTrade
 	special ClearMonotypeLossTalk
+	goto_if_eq VAR_0x8004, LOSS_TALK_RIVAL, Common_EventScript_LossRivalEnd
 	msgbox Common_Text_LossAskBack, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, Common_EventScript_LossBack
 	msgbox Common_Text_LossStay
+Common_EventScript_LossMentorLeaves:
 	fadescreen FADE_TO_BLACK
 	removeobject LOCALID_MONOTYPE_LOSS_MENTOR
 	fadescreen FADE_FROM_BLACK
 Common_EventScript_LossTalkEnd:
+	return
+
+Common_EventScript_LossRivalEnd:
+	msgbox Common_Text_LossRivalStay
+	goto Common_EventScript_LossMentorLeaves
+
+Common_EventScript_LossGym:
+	msgbox Common_Text_LossBoss
+	return
+
+Common_EventScript_LossRival:
+	msgbox Common_Text_LossRival
+	return
+
+Common_EventScript_LossTmBag:
+	msgbox Common_Text_LossTmBag
+	return
+
+Common_EventScript_LossTrade:
+	msgbox Common_Text_LossTrade
 	return
 
 @ to the door of the Gym (VAR_0x8004), one step outside
@@ -275,6 +303,11 @@ Common_Text_LossBoss::
 	.string "{STR_VAR_1}: {STR_VAR_2}'s team\n"
 	.string "is {STR_VAR_3}-type.$"
 
+Common_Text_LossRival::
+	.string "{STR_VAR_1}: {RIVAL}'s team is\n"
+	.string "{STR_VAR_2}-type, to beat\l"
+	.string "your {STR_VAR_3} POKéMON.$"
+
 Common_Text_LossFoe::
 	.string "Aim for Lv {STR_VAR_1} before you\n"
 	.string "go back.\p"
@@ -306,6 +339,19 @@ Common_Text_LossTmTeach::
 Common_Text_LossTrain::
 	.string "No trick for this one. Train up\n"
 	.string "to Lv {STR_VAR_1}, then try again.$"
+
+Common_Text_LossTmBag::
+	.string "Teach the {STR_VAR_2} TM\n"
+	.string "to your {STR_VAR_1}.$"
+
+Common_Text_LossTrade::
+	.string "PROF. BIRCH's aide here will swap\n"
+	.string "three of your others for a new\l"
+	.string "{STR_VAR_1}-type partner.$"
+
+Common_Text_LossRivalStay::
+	.string "Take your time. Then show\n"
+	.string "{RIVAL} what you can do.$"
 
 Common_Text_LossAskBack::
 	.string "Straight back to the LEADER?$"
