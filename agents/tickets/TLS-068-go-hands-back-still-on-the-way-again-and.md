@@ -5,7 +5,7 @@ title: `go` hands back 'Still on the way' again and again with no sign of where 
 status: approved
 needs_owner: no
 size: normal
-seen: 9
+seen: 92
 found_by: tools-lead
 evidence: r3x54: bare handbacks 277 (170 TATE_AND_LIZA in 51 games, 63 WATTSON in 6); 17 chains of 3 or more in 9 games, 101 calls; fairy-average-1 sessions 22-23: 10 then 17 in a row from Route118 (43,11), position unchanged
 tokens: 30000
@@ -33,3 +33,4 @@ Say the map and tile in the handback; after two with no movement give up with a 
   that ends on the same tile gives up (the way leads back there). The Route118 stall itself is still not reproduced.
   Checks: parts in check_tools and check_routes.
 - coder, Dec 27: on branch t/TLS-tools: check_play.py whole, twice in a row, both exit 0; check_server.py, check_harness.py, smoke.py (55/55) and docs_check.py passed.
+- tools lead, round 4 (126 games, with the coder's changes of Dec 27): 2,167 'Still on the way' replies, 1,365 of them in the Mossdeep and Fortree Gym rooms being walked out (about 11 a game, some 30 hours of game time at up to 90 s each); 152 chains of 3 or more in 83 games, longest 6; the count of places tried went back down 492 times (117 games), so the search often starts over. Each handback now names the place. Next: keep the room's solved way, or solve the two Gyms from the map.

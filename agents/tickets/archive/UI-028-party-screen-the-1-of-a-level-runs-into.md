@@ -2,13 +2,13 @@
 id: UI-028
 team: ui
 title: Party screen: the 1 of a level runs into the Lv label (Lv16 reads as Lv6)
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 3
 found_by: ui lead
 evidence: agents/runs/fire-average-1-r4s/shots/bug-4.png; agents/runs/grass-average-0-r4s/shots/bug-2.png; app/src/party_menu.c:2681 DisplayPartyPokemonLevel
-tokens: 0
+tokens: 91969
 ---
 
 ## What

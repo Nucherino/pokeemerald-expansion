@@ -2,26 +2,34 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Approved (1)
+## Approved (2)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
-| [TLS-068](TLS-068-go-hands-back-still-on-the-way-again-and.md) | tools | `go` hands back 'Still on the way' again and again with no sign of where it is (TLS-060 left over) | 9 | normal |  |
+| [TLS-068](TLS-068-go-hands-back-still-on-the-way-again-and.md) | tools | `go` hands back 'Still on the way' again and again with no sign of where it is (TLS-060 left over) | 92 | normal |  |
+| [BUG-015](BUG-015-today-s-totem-stands-in-the-route-118-st.md) | bugs | Today's totem stands in the Route 118 storm cave's mouth | 1 | small |  |
 
-## Open (8)
+## Open (15)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
+| [TLS-076](TLS-076-catch-stops-with-no-ball-in-a-third-of-i.md) | tools | catch stops with no Ball in a third of its calls, and the player must switch or override by hand | 126 | normal |  |
+| [TLS-078](TLS-078-the-interviewer-asks-about-fights-the-pl.md) | tools | The interviewer asks about fights the player never saw: a quarter of the answers are 'I cannot say' | 121 | small |  |
+| [TLS-077](TLS-077-beside-maxie-in-the-magma-hideout-heal-a.md) | tools | Beside Maxie in the Magma Hideout, `heal` and `go` to a Pokemon Center say Maxie blocks the way | 68 | normal |  |
 | [TLS-075](TLS-075-the-players-tools-misread-game-text-stat.md) | tools | The players' tools misread game text: stat padding, POKéBLOCK, ORANGE MAIL | 11 | small |  |
+| [TLS-079](TLS-079-catch-answers-not-caught-after-a-catch-t.md) | tools | `catch` answers 'NOT caught' after a catch that worked, when another battle follows at once | 11 | small |  |
 | [UI-030](UI-030-hyper-training-stat-list-mark-the-stats.md) | ui | Hyper Training stat list: mark the stats that are already at their best | 6 | small | **yes** |
 | [SPR-012](SPR-012-alolan-dugtrio-steel-s-back-picture-is-s.md) | sprites | Alolan Dugtrio (Steel's) back picture is still two smooth yellow lumps | 5 | small | **yes** |
+| [TLS-080](TLS-080-go-fights-a-wild-pokemon-of-your-type-th.md) | tools | `go` fights a wild Pokemon of your type that you do not have, instead of handing it back | 5 | normal |  |
 | [TXT-027](TXT-027-maxie-s-an-error-battle-line-reads-like.md) | text | Maxie's 'An error.' battle line reads like an error message | 3 | small | **yes** |
-| [UI-028](UI-028-party-screen-the-1-of-a-level-runs-into.md) | ui | Party screen: the 1 of a level runs into the Lv label (Lv16 reads as Lv6) | 3 | small |  |
+| [BUG-013](BUG-013-at-full-friendship-your-pokemon-crit-eve.md) | bugs | At full friendship your Pokemon crit every other hit, dodge and hang on at 1 HP | 2 | small | **yes** |
 | [ANI-031](ANI-031-aura-from-badge-6-dark-rock-and-bug-show.md) | animation | Aura from Badge 6: Dark, Rock and Bug show only a few specks beside Fire or Flying | 1 | small | **yes** |
+| [BUG-014](BUG-014-the-credits-parade-shows-the-base-form-n.md) | bugs | The credits parade shows the base form, not your regional form | 1 | small |  |
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
+| [TLS-081](TLS-081-shedinja-and-ninjask-share-a-party-numbe.md) | tools | Shedinja and Ninjask share a party number, so switching and the PC pick the wrong Pokemon | 1 | small |  |
 | [UI-029](UI-029-summary-info-page-stray-stat-names-drawn.md) | ui | Summary INFO page: stray stat names drawn across the page header (seen once) | 1 | small |  |
 
-## Done (178)
+## Done (179)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -140,6 +148,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-023](archive/TXT-023-next-step-at-the-weather-institute-does.md) | text | Next Step at the Weather Institute does not say Team Aqua's boss is upstairs | 3 | small |  |
 | [UI-013](archive/UI-013-town-map-only-the-spot-under-the-cursor.md) | ui | Town map: only the spot under the cursor has a name | 3 | normal | **yes** |
 | [UI-014](archive/UI-014-pokedex-list-the-type-counter-does-not-s.md) | ui | Pokedex list: the type counter does not say what it counts | 3 | small | **yes** |
+| [UI-028](archive/UI-028-party-screen-the-1-of-a-level-runs-into.md) | ui | Party screen: the 1 of a level runs into the Lv label (Lv16 reads as Lv6) | 3 | small |  |
 | [BUG-012](archive/BUG-012-a-repel-may-not-keep-away-the-wild-pok-m.md) | bugs | A Repel may not keep away the wild Pokémon that walk about, when their level was raised to the team's | 2 | small |  |
 | [TLS-012](archive/TLS-012-heal-walks-to-a-far-pokemon-center.md) | tools | heal walks to a far Pokemon Center | 2 | normal |  |
 | [TLS-013](archive/TLS-013-lines-said-after-a-battle-are-dropped-a.md) | tools | Lines said after a battle are dropped: a guardian's joining was never shown | 2 | small |  |

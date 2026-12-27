@@ -54,3 +54,6 @@ Checked in round 3 (tag r3x54, Dec 26):
 - Wild encounters on Route 104 "stopped": 24 battles in a row from that game's save.
 - Desert Ruins "Rock Smash does nothing": walk left 2 and down 2 from the braille, then use it (Emerald's puzzle). Garbled braille was the tool's (fixed).
 - Ghost super effective on Psychic, and WALLACE (not Steven) as Champion: Emerald's own.
+- Archie in the Oceanic Museum: "you simps are held up by a mere child?": Emerald's own line.
+- "LT. SURGE: WINONA's team is FLYING-type" (WHITNEY, BUGSY and so on) after a lost Gym fight: the player's mentor
+  speaking about that Leader, not a wrong speaker name.
