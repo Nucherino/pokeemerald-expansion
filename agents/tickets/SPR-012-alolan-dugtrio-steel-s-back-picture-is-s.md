@@ -19,3 +19,4 @@ Give `dugtrio/alola/back.png` the touches the owner picked for Dugtrio (lit tops
 
 ## Log
 - Round 4 (animation and sprite pass): filed. Not offered in SPR-004 to 011, so not refused before.
+- Dec 27: the owner asked for it to be drawn for them to look at ("draw M for me"); not to go into the game before their pick.

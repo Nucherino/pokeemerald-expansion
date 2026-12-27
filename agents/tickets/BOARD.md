@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Approved (10)
+## Approved (12)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -15,6 +15,8 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-021](BAL-021-the-rival-heals-the-player-s-team-before.md) | balance | The rival heals the player's team before her ambush on Route 119 | 1 | small |  |
 | [BUG-014](BUG-014-the-credits-parade-shows-the-base-form-n.md) | bugs | The credits parade shows the base form, not your regional form | 1 | small |  |
 | [TXT-028](TXT-028-the-mentor-speaks-after-a-loss-to-the-ri.md) | text | The mentor speaks after a loss to the rival, as after a Gym | 1 | normal | **yes** |
+| [TXT-029](TXT-029-quest-log-counts-the-legends-two-ways-2.md) | text | Quest log counts the legends two ways (2 of 3, and 2 of 6) | 1 | small |  |
+| [TXT-030](TXT-030-the-weather-institute-s-scientist-says-c.md) | text | The Weather Institute's scientist says Castform can be traded at the exchange aide | 1 | small |  |
 | [UI-031](UI-031-totem-den-its-own-small-map-entered-thro.md) | ui | Totem Den: its own small map, entered through a gap in the trees on Route 118 | 1 | hard |  |
 
 ## Open (11)
