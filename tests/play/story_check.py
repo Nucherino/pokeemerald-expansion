@@ -1010,7 +1010,7 @@ class Run:
             self.problems.append(f"quest log: Next Step with eight Badges is {shown()!r}")
         self.press("DOWN", release=20)
         self.shot("quests-legends")
-        if not squash(shown()).startswith("legendsfaced0of6anythreewilldo"):
+        if not squash(shown()).startswith("legendsfaced0of3therearesixandanythreewilldo"):
             self.problems.append(f"quest log: LEGENDS is not right under Next Step: {shown()!r}")
         self.press("B", release=120)
         self.finish_scene("the log's legends")

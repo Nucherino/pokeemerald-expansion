@@ -19,3 +19,5 @@ One count in both places: faced N of the 3 needed, and the LEGENDS page says tha
 
 ## Log
 - Dec 27: the owner said yes ("Build J and K, draw M for me").
+- Dec 27: built. LEGENDS counts `N of 3` as Next Step does, then says there are six and any three will do; from 3 on, `N. That is enough.`
+- Checks: pictures at 0, 2 and 3 faced; story check qpr NORMAL and FIRE 2/2 clean; Monotype tests 120/120 (none pins the string).

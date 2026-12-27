@@ -836,7 +836,11 @@ u32 BufferMonotypeQuestEntry(u32 quest)
         }
         // Hints, not a walkthrough, and only for the spots still open.
         ConvertIntToDecimalStringN(gStringVar2, CountMonotypeSpots(), STR_CONV_MODE_LEFT_ALIGN, 1);
-        StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("Legends faced: {STR_VAR_2} of 6. Any\nthree will do. Those still waiting:"));
+        // The same count as Next Step's: three of the six are needed (two "of" counts side by side read like a mistake).
+        if (CountMonotypeSpots() < MONOTYPE_LEAGUE_SPOTS)
+            StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("Legends faced: {STR_VAR_2} of 3. There are\nsix, and any three will do. Those\lstill waiting:"));
+        else
+            StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("Legends faced: {STR_VAR_2}. That is enough.\nThose still waiting:"));
         if (!IsMonotypeSpotCleared(MONOTYPE_SPOT_CAVE_OF_ORIGIN))
             StringAppend(gStringVar4, COMPOUND_STRING("\lOne rests in the CAVE OF ORIGIN in\lSOOTOPOLIS CITY."));
         if (!IsMonotypeSpotCleared(MONOTYPE_SPOT_TERRA_CAVE) || !IsMonotypeSpotCleared(MONOTYPE_SPOT_MARINE_CAVE))
