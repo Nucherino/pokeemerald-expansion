@@ -2,7 +2,7 @@
 id: UI-029
 team: ui
 title: Summary INFO page: stray stat names drawn across the page header (seen once)
-status: open
+status: building
 needs_owner: no
 size: small
 seen: 1

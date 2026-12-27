@@ -2,16 +2,14 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Building (6)
+## Building (4)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [TLS-076](TLS-076-catch-stops-with-no-ball-in-a-third-of-i.md) | tools | catch stops with no Ball in a third of its calls, and the player must switch or override by hand | 126 | normal |  |
-| [TLS-078](TLS-078-the-interviewer-asks-about-fights-the-pl.md) | tools | The interviewer asks about fights the player never saw: a quarter of the answers are 'I cannot say' | 121 | small |  |
 | [TLS-068](TLS-068-go-hands-back-still-on-the-way-again-and.md) | tools | `go` hands back 'Still on the way' again and again with no sign of where it is (TLS-060 left over) | 92 | normal |  |
-| [TLS-075](TLS-075-the-players-tools-misread-game-text-stat.md) | tools | The players' tools misread game text: stat padding, POKéBLOCK, ORANGE MAIL | 11 | small |  |
 | [TLS-079](TLS-079-catch-answers-not-caught-after-a-catch-t.md) | tools | `catch` answers 'NOT caught' after a catch that worked, when another battle follows at once | 11 | small |  |
-| [TLS-081](TLS-081-shedinja-and-ninjask-share-a-party-numbe.md) | tools | Shedinja and Ninjask share a party number, so switching and the PC pick the wrong Pokemon | 1 | small |  |
+| [UI-029](UI-029-summary-info-page-stray-stat-names-drawn.md) | ui | Summary INFO page: stray stat names drawn across the page header (seen once) | 1 | small |  |
 
 ## Open (4)
 
@@ -20,12 +18,13 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-077](TLS-077-beside-maxie-in-the-magma-hideout-heal-a.md) | tools | Beside Maxie in the Magma Hideout, `heal` and `go` to a Pokemon Center say Maxie blocks the way | 68 | normal |  |
 | [TLS-080](TLS-080-go-fights-a-wild-pokemon-of-your-type-th.md) | tools | `go` fights a wild Pokemon of your type that you do not have, instead of handing it back | 5 | normal |  |
 | [ANI-031](ANI-031-aura-from-badge-6-dark-rock-and-bug-show.md) | animation | Aura from Badge 6: Dark, Rock and Bug show only a few specks beside Fire or Flying | 1 | small | **yes** |
-| [UI-029](UI-029-summary-info-page-stray-stat-names-drawn.md) | ui | Summary INFO page: stray stat names drawn across the page header (seen once) | 1 | small |  |
+| [TLS-082](TLS-082-the-simulator-prints-8-moves-and-two-ite.md) | tools | The simulator prints 8 moves and two items as numbers: its name maps miss constants given by another's name | 1 | small |  |
 
-## Done (195)
+## Done (198)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
+| [TLS-078](archive/TLS-078-the-interviewer-asks-about-fights-the-pl.md) | tools | The interviewer asks about fights the player never saw: a quarter of the answers are 'I cannot say' | 121 | small |  |
 | [BAL-012](archive/BAL-012-wallace-is-won-92-of-first-tries-target.md) | balance | Wallace is won 92% of first tries, target 70 to 75 | 118 | normal | **yes** |
 | [BAL-013](archive/BAL-013-the-mandatory-and-early-rival-fights-are.md) | balance | The mandatory and early rival fights are lost far more often than their old targets | 117 | normal | **yes** |
 | [BAL-009](archive/BAL-009-gym-7-tate-liza-is-much-easier-than-its.md) | balance | Gym 7, Tate & Liza, is much easier than its target | 111 | normal | **yes** |
@@ -103,6 +102,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-016](archive/TXT-016-next-step-does-not-say-where-the-harbor.md) | text | Next Step does not say where the HARBOR is | 12 | small |  |
 | [TLS-031](archive/TLS-031-buy-answers-bought-0-tmxx-for-0-when-you.md) | tools | `buy` answers 'Bought 0 TMxx for 0' when you already own the TM | 11 | small |  |
 | [TLS-056](archive/TLS-056-sootopolis-after-the-calm-go-to-juan-say.md) | tools | Sootopolis after the calm: `go` to Juan says "going round in a loop" while Wallace bars the Gym (TLS-043 did not hold) | 11 | small |  |
+| [TLS-075](archive/TLS-075-the-players-tools-misread-game-text-stat.md) | tools | The players' tools misread game text: stat padding, POKéBLOCK, ORANGE MAIL | 11 | small |  |
 | [TXT-022](archive/TXT-022-the-awakened-set-off-does-not-say-where.md) | text | 'The awakened ... set off' does not say where the legendary went | 11 | small |  |
 | [ANI-016](archive/ANI-016-moonblast-the-screen-is-blank-pale-blue.md) | animation | Moonblast: the screen is blank pale blue for 40 frames over the hit | 10 | normal |  |
 | [TLS-047](archive/TLS-047-the-hint-s-tile-25-8-is-taken-on-whateve.md) | tools | The hint's tile "25,8" is taken on whatever map you are in | 10 | small |  |
@@ -208,6 +208,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-051](archive/TLS-051-a-refused-switch-gives-no-reason-the-bat.md) | tools | A refused switch gives no reason: the battle reply never says your Pokemon is trapped | 1 | small |  |
 | [TLS-052](archive/TLS-052-hints-the-wailmer-line-sends-players-to.md) | tools | Hints: the Wailmer line sends players to the hideout too early; state never says the quest log has a LEGENDS entry | 1 | small |  |
 | [TLS-074](archive/TLS-074-interviewers-a-third-party-asks-the-runn.md) | tools | Interviewers: a third party asks the running players about bosses, party and fun | 1 | normal |  |
+| [TLS-081](archive/TLS-081-shedinja-and-ninjask-share-a-party-numbe.md) | tools | Shedinja and Ninjask share a party number, so switching and the PC pick the wrong Pokemon | 1 | small |  |
 | [TXT-002](archive/TXT-002-27-kinds-in-one-place-25-kinds-in-anothe.md) | text | "27 kinds" in one place, "25 kinds" in another | 1 | small |  |
 | [TXT-013](archive/TXT-013-next-step-does-not-say-what-to-do-inside.md) | text | Next Step does not say what to do inside the Magma Hideout | 1 | small |  |
 | [TXT-026](archive/TXT-026-the-one-that-beat-you-a-lost-boss-fight.md) | text | The one that beat you: a lost boss fight leaves nothing behind on the next try | 1 | normal | **yes** |

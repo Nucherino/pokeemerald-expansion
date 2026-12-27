@@ -2,13 +2,13 @@
 id: TLS-078
 team: tools
 title: The interviewer asks about fights the player never saw: a quarter of the answers are 'I cannot say'
-status: building
+status: done
 needs_owner: no
 size: small
 seen: 121
 found_by: tools-lead
 evidence: r4 (126 games), see What and below
-tokens: 0
+tokens: 102000
 ---
 
 ## What
