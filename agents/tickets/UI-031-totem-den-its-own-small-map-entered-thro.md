@@ -24,3 +24,4 @@ what the base game has, so the storm's Terra Cave mouth is the base's again. Two
 (plain, and shade or fog). Story check's den step, the players' map notes and the documents follow.
 
 ## Log
+- Dec 27: the owner saw the first pictures and picked the mood: shade ("Shade for the den").
