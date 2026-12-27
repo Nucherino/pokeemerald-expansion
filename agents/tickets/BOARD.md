@@ -2,19 +2,17 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Approved (12)
+## Approved (10)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [TLS-068](TLS-068-go-hands-back-still-on-the-way-again-and.md) | tools | `go` hands back 'Still on the way' again and again with no sign of where it is (TLS-060 left over) | 92 | normal |  |
 | [UI-030](UI-030-hyper-training-stat-list-mark-the-stats.md) | ui | Hyper Training stat list: mark the stats that are already at their best | 6 | small | **yes** |
-| [TXT-027](TXT-027-maxie-s-an-error-battle-line-reads-like.md) | text | Maxie's 'An error.' battle line reads like an error message | 3 | small | **yes** |
 | [BAL-018](BAL-018-rival-on-route-110-lower-for-the-types-s.md) | balance | Rival on Route 110: lower for the types she walls (Normal, Fighting, Ghost, Grass) | 1 | small | **yes** |
 | [BAL-019](BAL-019-gym-rematches-about-four-levels-higher.md) | balance | Gym rematches about four levels higher | 1 | small | **yes** |
 | [BAL-020](BAL-020-glacia-two-levels-higher.md) | balance | Glacia two levels higher | 1 | small | **yes** |
 | [BAL-021](BAL-021-the-rival-heals-the-player-s-team-before.md) | balance | The rival heals the player's team before her ambush on Route 119 | 1 | small |  |
 | [BUG-014](BUG-014-the-credits-parade-shows-the-base-form-n.md) | bugs | The credits parade shows the base form, not your regional form | 1 | small |  |
-| [TXT-028](TXT-028-the-mentor-speaks-after-a-loss-to-the-ri.md) | text | The mentor speaks after a loss to the rival, as after a Gym | 1 | normal | **yes** |
 | [TXT-029](TXT-029-quest-log-counts-the-legends-two-ways-2.md) | text | Quest log counts the legends two ways (2 of 3, and 2 of 6) | 1 | small |  |
 | [TXT-030](TXT-030-the-weather-institute-s-scientist-says-c.md) | text | The Weather Institute's scientist says Castform can be traded at the exchange aide | 1 | small |  |
 | [UI-031](UI-031-totem-den-its-own-small-map-entered-thro.md) | ui | Totem Den: its own small map, entered through a gap in the trees on Route 118 | 1 | hard |  |
@@ -35,7 +33,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-081](TLS-081-shedinja-and-ninjask-share-a-party-numbe.md) | tools | Shedinja and Ninjask share a party number, so switching and the PC pick the wrong Pokemon | 1 | small |  |
 | [UI-029](UI-029-summary-info-page-stray-stat-names-drawn.md) | ui | Summary INFO page: stray stat names drawn across the page header (seen once) | 1 | small |  |
 
-## Done (180)
+## Done (182)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -152,6 +150,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-028](archive/TLS-028-go-heal-loops-when-you-stand-on-a-cave-s.md) | tools | go/heal loops when you stand on a cave's exit door tile (Shoal Cave) | 3 | normal |  |
 | [TLS-049](archive/TLS-049-heal-in-the-champion-s-room-after-the-wi.md) | tools | `heal` in the Champion's room after the win plays the ending scene on inside its refusal | 3 | small |  |
 | [TXT-023](archive/TXT-023-next-step-at-the-weather-institute-does.md) | text | Next Step at the Weather Institute does not say Team Aqua's boss is upstairs | 3 | small |  |
+| [TXT-027](archive/TXT-027-maxie-s-an-error-battle-line-reads-like.md) | text | Maxie's 'An error.' battle line reads like an error message | 3 | small | **yes** |
 | [UI-013](archive/UI-013-town-map-only-the-spot-under-the-cursor.md) | ui | Town map: only the spot under the cursor has a name | 3 | normal | **yes** |
 | [UI-014](archive/UI-014-pokedex-list-the-type-counter-does-not-s.md) | ui | Pokedex list: the type counter does not say what it counts | 3 | small | **yes** |
 | [UI-028](archive/UI-028-party-screen-the-1-of-a-level-runs-into.md) | ui | Party screen: the 1 of a level runs into the Lv label (Lv16 reads as Lv6) | 3 | small |  |
@@ -213,6 +212,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-002](archive/TXT-002-27-kinds-in-one-place-25-kinds-in-anothe.md) | text | "27 kinds" in one place, "25 kinds" in another | 1 | small |  |
 | [TXT-013](archive/TXT-013-next-step-does-not-say-what-to-do-inside.md) | text | Next Step does not say what to do inside the Magma Hideout | 1 | small |  |
 | [TXT-026](archive/TXT-026-the-one-that-beat-you-a-lost-boss-fight.md) | text | The one that beat you: a lost boss fight leaves nothing behind on the next try | 1 | normal | **yes** |
+| [TXT-028](archive/TXT-028-the-mentor-speaks-after-a-loss-to-the-ri.md) | text | The mentor speaks after a loss to the rival, as after a Gym | 1 | normal | **yes** |
 | [UI-005](archive/UI-005-the-pok-dex-area-page-doesn-t-know-the-t.md) | ui | The Pokédex AREA page doesn't know the type's wild picks | 1 | normal | **yes** |
 | [UI-006](archive/UI-006-party-icons-touch-each-other.md) | ui | Party icons touch each other | 1 | normal | **yes** |
 | [UI-007](archive/UI-007-a-sliver-of-the-ball-shows-under-the-mes.md) | ui | A sliver of the Ball shows under the message while a move is taught | 1 | small |  |

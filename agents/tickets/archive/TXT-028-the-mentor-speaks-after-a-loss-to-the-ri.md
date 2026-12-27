@@ -2,13 +2,13 @@
 id: TXT-028
 team: text
 title: The mentor speaks after a loss to the rival, as after a Gym
-status: approved
+status: done
 needs_owner: yes
 size: normal
 seen: 1
 found_by: orchestrator, round 4
 evidence: three researchers on 959 interview answers: about 106 of 126 games name a boss they could not answer, about 50 add 'with no warning'; app/src/monotype/loss.c
-tokens: 0
+tokens: 228869
 ---
 
 ## What

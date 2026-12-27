@@ -2,13 +2,13 @@
 id: TXT-027
 team: text
 title: Maxie's 'An error.' battle line reads like an error message
-status: approved
+status: done
 needs_owner: yes
 size: small
 seen: 3
 found_by: the orchestrator
 evidence: none
-tokens: 0
+tokens: 20000
 ---
 
 ## What
