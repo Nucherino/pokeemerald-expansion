@@ -9,8 +9,8 @@ The game is tested, tuned and partly built by AI agents. This folder holds what 
 | `mcp/` | how an agent plays: `mcp_server.py` starts mGBA and offers the game as tools (look, walk, battle, buy...); `play_tools.py` and `play/` hold the tools of a whole game; `harness.lua` runs inside the emulator; `setup.sh` downloads mGBA |
 | `players/` | starts and looks after players: `playthrough.py` (the launcher), `backup.py` (saves runs into git), `talk.py` (read what a player did), `lab.py` (try a tool on a copy of a run), `album.py` (sheets of everything players saw) |
 | `sim/` | the balance simulator and tuning scripts: `sim.py` fights boss battles inside the ROM with no AI involved, `bands.py` reads the results against the targets, the rest move levels and teams |
-| `saved_runs/` | the games of the last round of players only (earlier rounds' are in git history; their numbers stay in `results/`). Per game: its save, the saves of its reports' moments, its notes, reports and battles. A new machine restores them with `backup.py restore` |
-| `results/` | digests: `agent_reports.md` (what players filed), `gym_attempts.md` (team and level at every boss), `rounds.md` (what each round cost) |
+| `saved_runs/` | the games of the last round of players only (earlier rounds' games and tables are in git history; what each brought stays in `results/rounds.md`). Per game: its save, the saves of its reports' moments, its notes, reports and battles. A new machine restores them with `backup.py restore` |
+| `results/` | the last round's digests: `agent_reports.md` (what players filed), `gym_attempts.md` (team and level at every boss), `bosses_r4`, `teams_r4` and `moves_r4` (win rates, teams and moves by boss); and `rounds.md` (what every round cost and brought) |
 | `runs/`, `mcp/mgba/` | working folders, not in git |
 
 The agents' roles (model, effort, limits) are defined in [`../.claude/agents/`](../.claude/agents); the project's own
