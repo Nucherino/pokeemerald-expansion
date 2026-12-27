@@ -35,7 +35,15 @@ this block first.
 
 ## A round of play testers
 
-Only on the owner's word. The next one is for bugs only, on the build of `master`. The three before it (`all54`,
+Only on the owner's word. **The fourth round runs now (started Dec 27 on the owner's word), on the build of `master`:**
+126 games, one a machine. Every type with each starter twice by Haiku at high effort, once as an explorer (tag `r4e`)
+and once as a flyer (tag `r4f`), and one game a type by Sonnet at low effort (tag `r4s`; starter and way of travel
+turn with the type's place in the menu). Sessions are titled `TAG TYPE N: travel`, branches `claude/TAG-TYPE-N`,
+games `TYPE-average-N-TAG`. Start line of a machine:
+`TYPES="TYPE" MODEL=haiku EFFORT=high TAG=r4e LEVELS=average STARTERS="N" J=1 TRAVEL=explorer HOLD_FIVE=0.85 HOLD_WEEK=0.80 sh agents/players/fleet.sh play`.
+The machines send no message at the end (only when something is broken): the round is collected from the branches.
+Afterwards every team's lead reads it, but the patch is due the same day: the owner is shown only tickets and ideas
+with a large payoff for the player. The three rounds before it (`all54`,
 `r2x54`, `r3x54`) were every type with each of its three starters, whole games from the first step, by Haiku at high
 effort, level `average`; their tables are in `agents/results` and their rows in `agents/results/rounds.md`.
 
