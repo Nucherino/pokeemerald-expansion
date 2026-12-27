@@ -2,12 +2,11 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Approved (2)
+## Approved (1)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [TLS-068](TLS-068-go-hands-back-still-on-the-way-again-and.md) | tools | `go` hands back 'Still on the way' again and again with no sign of where it is (TLS-060 left over) | 92 | normal |  |
-| [BUG-015](BUG-015-today-s-totem-stands-in-the-route-118-st.md) | bugs | Today's totem stands in the Route 118 storm cave's mouth | 1 | small |  |
 
 ## Open (15)
 
@@ -29,7 +28,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-081](TLS-081-shedinja-and-ninjask-share-a-party-numbe.md) | tools | Shedinja and Ninjask share a party number, so switching and the PC pick the wrong Pokemon | 1 | small |  |
 | [UI-029](UI-029-summary-info-page-stray-stat-names-drawn.md) | ui | Summary INFO page: stray stat names drawn across the page header (seen once) | 1 | small |  |
 
-## Done (179)
+## Done (180)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -181,6 +180,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BUG-008](archive/BUG-008-the-hall-of-fame-freezes-with-an-egg-in.md) | bugs | The Hall of Fame freezes with an Egg in the party | 1 | small |  |
 | [BUG-009](archive/BUG-009-after-the-hall-of-fame-one-save-slot-was.md) | bugs | After the Hall of Fame one save slot was damaged: 'The save file is corrupted' | 1 | hard |  |
 | [BUG-010](archive/BUG-010-a-wild-pokemon-on-victory-road-shares-th.md) | bugs | A wild Pokemon on Victory Road shares the player's tile and no battle starts | 1 | normal |  |
+| [BUG-015](archive/BUG-015-today-s-totem-stands-in-the-route-118-st.md) | bugs | Today's totem stands in the Route 118 storm cave's mouth | 1 | small |  |
 | [DOC-001](archive/DOC-001-the-hack-s-code-in-its-own-folder-tables.md) | docs | The hack's code in its own folder, tables apart from rules | 1 | hard |  |
 | [SPR-001](archive/SPR-001-a-cooler-look-for-the-team-s-sprites-thr.md) | sprites | A cooler look for the team's sprites: three samples, the owner picks | 1 | normal | **yes** |
 | [SPR-002](archive/SPR-002-richer-colours-for-every-pokemon-by-one.md) | sprites | Richer colours for every Pokemon by one rule (the owner's pick B) | 1 | normal |  |

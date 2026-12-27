@@ -2,13 +2,13 @@
 id: BUG-015
 team: bugs
 title: Today's totem stands in the Route 118 storm cave's mouth
-status: approved
+status: done
 needs_owner: no
 size: small
 seen: 1
 found_by: bug team lead, round 4
 evidence: agents/saved_runs/grass-average-0-r4s/shots/bug-15.png; app/data/maps/Route118/map.json (totem and warp both at 9,6)
-tokens: 0
+tokens: 189000
 ---
 
 ## What
