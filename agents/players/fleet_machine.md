@@ -35,3 +35,19 @@ Send an earlier message only if something is broken that you cannot put right: t
 or no game starts. A message from the orchestrator may ask you to take tool fixes from `master` (a checkout of named
 files, no rebuild, no stop of the games): do that and nothing more. The repository is public: nothing private in
 commits.
+
+## A machine with one game
+
+The orchestrator may give only six words, for example `TYPE=FIRE STARTER=1 TRAVEL=explorer TAG=r4e MODEL=haiku
+EFFORT=high`, and a commit. Then:
+
+- The game's name is the type in lower case, `average`, the starter and the tag: `fire-average-1-r4e`.
+- Step 1's smoke test is `uv run tests/play/smoke.py FIRE`.
+- Step 2's start line, with the six words filled in:
+  `TYPES="FIRE" MODEL=haiku EFFORT=high TAG=r4e LEVELS=average STARTERS="1" J=1 TRAVEL=explorer HOLD_FIVE=0.85 HOLD_WEEK=0.80 sh agents/players/fleet.sh play`.
+  `tail agents/results/batch.log` should show one session starting.
+- Step 4 names the game: `uv run agents/players/backup.py save fire-average-1-r4e` and
+  `uv run agents/players/album.py --kinds front,back,evolve,dex,boss,levelup fire-average-1-r4e`; the commit's message
+  is "Playtest: the game fire-average-1-r4e". Saved games of earlier rounds in the checkout are left alone.
+- Such a round is collected from the branches: no message at the end. A message goes to the session that created you
+  (`send_message`, session_id `@parent`) only when something is broken that you cannot put right.
