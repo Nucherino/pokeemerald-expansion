@@ -292,7 +292,8 @@ PokéNav map's full view show the places not visited yet in the FLY map's grey (
 `app/src/region_map.c`); the quest log's header reads "Badges 5/8"; the PC says "Choose a POKéMON." over an empty slot; a catch with a full party asks "Send X to
 the PC?", and No picks who goes instead, with a second question; START, or B held for a second, skips the credits to
 THE END (the Hall of Fame is saved before they start); the credits'
-Pokémon no longer sit on Emerald's coloured squares; the narrow capital X no longer reads as an N. `uv run tests/play/screens.py OUT` takes pictures of all of these from a saved run.
+Pokémon no longer sit on Emerald's coloured squares, and are shown in the form of the player's type where the species has
+one (Galarian Zapdos on a Fighting run); the narrow capital X no longer reads as an N. `uv run tests/play/screens.py OUT` takes pictures of all of these from a saved run.
 
 **Still in Emerald's style:** the PC's box wallpapers and data panel, the naming screen, the PokéNav's
 sub-screens, the Frontier Pass, contest and minigame screens, the city pictures in the map's zoom view, link and

@@ -64,6 +64,7 @@ extern const u8 gText_MonotypeStoneWarning[];
 bool32 IsSpeciesAllowedInParty(enum Species species);
 bool32 IsBoxMonAllowedInParty(struct BoxPokemon *boxMon);
 bool32 IsMonotypeSpecies(enum Species species);
+enum Species GetMonotypeDexSpecies(enum NationalDexOrder dexNum);
 bool32 IsPartyFormChangeBlocked(struct BoxPokemon *boxMon, enum Species targetSpecies);
 bool32 IsHeldItemBlockedByMonotype(struct Pokemon *mon, enum Item item);
 enum MonotypeEvoResult GetMonotypeEvolutionResult(u32 partyId, enum Species postEvoSpecies);

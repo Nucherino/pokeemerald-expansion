@@ -146,6 +146,45 @@ bool32 IsMonotypeSpecies(enum Species species)
     return type != TYPE_NONE && SpeciesHasType(species, type);
 }
 
+// No Mega, Gigantamax or other form that only a battle gives.
+static bool32 IsKeptForm(enum Species species)
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[species];
+
+    if (info->isMegaEvolution || info->isPrimalReversion || info->isUltraBurst || info->isGigantamax
+     || info->isTotem || info->isTeraForm)
+        return FALSE;
+    switch (species) // these have no flag of their own
+    {
+    case SPECIES_CASTFORM_SUNNY:
+    case SPECIES_CASTFORM_RAINY:
+    case SPECIES_CASTFORM_SNOWY:
+    case SPECIES_DARMANITAN_ZEN:
+    case SPECIES_DARMANITAN_GALAR_ZEN:
+    case SPECIES_MELOETTA_PIROUETTE:
+        return FALSE;
+    default:
+        return TRUE;
+    }
+}
+
+// For what only keeps a National Dex number (the credits' parade): the base form if it is of your type, else
+// the form that is (Galarian Zapdos for Fighting, Pom-Pom Oricorio for Electric), else the base form.
+enum Species GetMonotypeDexSpecies(enum NationalDexOrder dexNum)
+{
+    enum Species species = NationalPokedexNumToSpecies(dexNum);
+    const u16 *forms = GetSpeciesFormTable(species);
+
+    if (IsMonotypeSpecies(species))
+        return species;
+    for (u32 i = 0; forms != NULL && forms[i] != FORM_SPECIES_END; i++)
+    {
+        if (IsMonotypeSpecies(forms[i]) && IsKeptForm(forms[i]))
+            return forms[i];
+    }
+    return species;
+}
+
 // In battle, form and type changes never affect the party rule.
 static bool32 DropsMonotype(enum Species species, enum Species targetSpecies)
 {

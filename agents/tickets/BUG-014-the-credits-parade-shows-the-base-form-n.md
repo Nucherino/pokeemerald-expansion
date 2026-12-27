@@ -20,3 +20,5 @@ Draw each number's form of the player's type where there is one (`GetMonotype`, 
 
 ## Log
 - Dec 27: the owner said yes ("Ya build G H I").
+- Dec 27, built: `GetMonotypeDexSpecies` (monotype.c) draws the base form if it is of the type, else a form that is (no Mega, Gmax or battle-only one); credits.c uses it.
+- Checks: make; unit tests 122/122; story check's credits scene, Fighting (watched and skipped) clean, run from a script that also took pictures: Galarian Zapdos loads cleanly.

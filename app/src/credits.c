@@ -22,6 +22,7 @@
 #include "graphics.h"
 #include "pokedex.h"
 #include "event_data.h"
+#include "monotype.h"
 #include "random.h"
 
 #if !IS_FRLG
@@ -1546,7 +1547,13 @@ static u8 CreateCreditsMonSprite(enum NationalDexOrder nationalDexNum, s16 x, s1
     u8 monSpriteId;
     u8 bgSpriteId;
 
-    monSpriteId = CreateMonSpriteFromNationalDexNumber(nationalDexNum, x, y, position);
+    // Monotype: a National Dex number alone draws every regional form as its base form, often of another type.
+    enum Species species = GetMonotypeDexSpecies(nationalDexNum);
+
+    if (species == NationalPokedexNumToSpecies(nationalDexNum))
+        monSpriteId = CreateMonSpriteFromNationalDexNumber(nationalDexNum, x, y, position);
+    else // 0xFF: the default picture, as the Pokedex draws it
+        monSpriteId = CreateMonPicSprite(species, FALSE, 0xFF, TRUE, x, y, position, TAG_NONE);
     gSprites[monSpriteId].oam.priority = 1;
     gSprites[monSpriteId].sPosition = position + 1;
     gSprites[monSpriteId].invisible = TRUE;

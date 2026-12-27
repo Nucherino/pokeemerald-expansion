@@ -4151,3 +4151,17 @@ TEST("Monotype: the Hyper Training list marks a perfect or trained stat MAX and 
     BufferMonotypeHyperTrainLine(mon, STAT_HP, line);
     EXPECT_EQ(StringCompare(line, COMPOUND_STRING("HP{CLEAR_TO 56}4/31")), 0);
 }
+
+TEST("Monotype: a National Dex number stands for your type's form where there is one")
+{
+    VarSet(VAR_MONOTYPE, TYPE_FIGHTING);
+    EXPECT_EQ(GetMonotypeDexSpecies(NATIONAL_DEX_ZAPDOS), SPECIES_ZAPDOS_GALAR);
+    VarSet(VAR_MONOTYPE, TYPE_ELECTRIC);
+    EXPECT_EQ(GetMonotypeDexSpecies(NATIONAL_DEX_ZAPDOS), SPECIES_ZAPDOS);
+    EXPECT_EQ(GetMonotypeDexSpecies(NATIONAL_DEX_ORICORIO), SPECIES_ORICORIO_POM_POM);
+    VarSet(VAR_MONOTYPE, TYPE_WATER); // no Water form: the base one
+    EXPECT_EQ(GetMonotypeDexSpecies(NATIONAL_DEX_ZAPDOS), SPECIES_ZAPDOS);
+    VarSet(VAR_MONOTYPE, TYPE_DRAGON); // never a Mega Evolution
+    EXPECT_EQ(GetMonotypeDexSpecies(NATIONAL_DEX_CHARIZARD), SPECIES_CHARIZARD);
+}
+
