@@ -18,6 +18,8 @@ decisions. A round starts only when the owner says so.
 
 There is no team of coders: any approved ticket goes to a `coder`, whichever team filed it.
 
+The whole setup in one picture: [`docs/team-setup.png`](../../docs/team-setup.png).
+
 ## Who does what
 
 | Role | Runs as | Does | Never |

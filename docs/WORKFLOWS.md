@@ -181,3 +181,12 @@ after a change to the look.
    debug menu), and it skips its Pokédex step there and says so (no harness table).
 3. `python3 app/dev_scripts/make_bps.py emerald-base.gba app/pokeemerald-release.gba "Pokemon Emerald Monotype.bps"`
    (`emerald-base.gba` is a clean Emerald ROM, never in git).
+
+## The setup picture
+
+`docs/team-setup.png` is drawn from `docs/team-setup.html`. After an edit, take it again (680 wide, twice the
+pixels, the whole page):
+
+```sh
+node -e "const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:680,height:900},deviceScaleFactor:2});await p.goto('file://'+process.cwd()+'/docs/team-setup.html');await p.screenshot({path:'docs/team-setup.png',fullPage:true});await b.close()})()"
+```
