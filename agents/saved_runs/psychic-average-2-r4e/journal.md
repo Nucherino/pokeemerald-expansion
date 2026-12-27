@@ -113,3 +113,17 @@
 - [10:46, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
 - [10:50, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: BRUXISH:57 REUNICLUS:67 MEOWSTIC_M:67 CHIMECHO:69 LATIAS:57 GRUMPIG:76. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
 - [10:52, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [10:53, 8 badges, SootopolisCity_PokemonCenter_1F] Took over at 8 badges, Sootopolis Gym done. Party: Bruxish L58, Reuniclus L68, Meowstic-M L67, Chimecho L69, Latias L57, Grumpig L77. Next: Victory Road -> Ever Grande -> League. Heal and stock revives before entering.
+- [11:02, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:22, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: MEOWSTIC_M:70 REUNICLUS:71 CHIMECHO:72 GRUMPIG:80 LATIAS:59 BRUXISH:60. Theirs: MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63.
+- [11:26, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:27, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: MEOWSTIC_M:71 REUNICLUS:71 CHIMECHO:72 GRUMPIG:80 LATIAS:59 BRUXISH:61. Theirs: DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE:64.
+- [11:31, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:31, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: MEOWSTIC_M:71 REUNICLUS:71 CHIMECHO:73 GRUMPIG:81 LATIAS:60 BRUXISH:61. Theirs: DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [11:34, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:34, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: MEOWSTIC_M:71 REUNICLUS:72 CHIMECHO:73 GRUMPIG:82 LATIAS:60 BRUXISH:62. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69.
+- [11:38, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:38, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: MEOWSTIC_M:71 REUNICLUS:72 CHIMECHO:74 GRUMPIG:82 LATIAS:61 BRUXISH:62. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71.
+- [11:43, 8 badges, EverGrandeCity_HallOfFame] CHAMPION reached, Hall of Fame entered at 11:44 play time. Party L72-83 psychic team. Elite Four (Sidney, Phoebe, Glacia, Drake) and Wallace all beaten on auto; team healed between rooms by the League.
+- [11:43, 8 badges, EverGrandeCity_HallOfFame] [11:46, 8 badges, Hall of Fame done] Champion reached and Hall of Fame entered; credits ran through and game returned to title intro. Run is complete. Review filed.
+- [11:44, 8 badges, LittlerootTown_BrendansHouse_2F] [RUN OVER] Champion and Hall of Fame done at 11:44 play time, 8 badges, psychic team L72-83. Reviews filed. Continue save loads in LittlerootTown_BrendansHouse_2F. No stop tool was available; run ended by RUN OVER.

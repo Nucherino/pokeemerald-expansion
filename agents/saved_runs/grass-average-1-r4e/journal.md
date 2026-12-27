@@ -133,3 +133,30 @@
 - [12:05, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SCEPTILE:76 DHELMISE:78 VENUSAUR:70 TSAREENA:75 SERPERIOR:71 RILLABOOM:67. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
 - [12:10, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
 - [12:10, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: SCEPTILE:76 DHELMISE:78 VENUSAUR:71 TSAREENA:75 SERPERIOR:71 RILLABOOM:67. Theirs: BEARTIC:61 DELIBIRD:61 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
+- [12:13, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: SCEPTILE:76 DHELMISE:79 VENUSAUR:71 TSAREENA:75 SERPERIOR:72 RILLABOOM:67. Theirs: BEARTIC:61 DELIBIRD:61 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
+- [12:15, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: BEARTIC:61 DELIBIRD:61 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68. Party: SCEPTILE:76 DHELMISE:79 VENUSAUR:71 TSAREENA:75 SERPERIOR:72 RILLABOOM:67.
+- [12:17, 8 badges, EverGrandeCity_PokemonLeague_1F] Lost to GLACIA (Mega Glalie Ice Shard priority + Ice Beam 4x on Grass/Dragon wiped Serperior, Sceptile, Dhelmise, Venusaur). Taught TM86 Earthquake to Venusaur and Rillaboom (Sceptile and Dhelmise already know EQ). Plan: lead Dhelmise, EQ/Rock Tomb on ice/water/rock types, avoid sending Serperior into Ice. Rematch Glacia.
+- [12:17, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: DHELMISE:79 SCEPTILE:76 VENUSAUR:71 TSAREENA:75 SERPERIOR:72 RILLABOOM:67. Theirs: MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:20, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:20, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: DHELMISE:79 SCEPTILE:77 VENUSAUR:71 TSAREENA:76 SERPERIOR:72 RILLABOOM:67. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:22, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:23, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: DHELMISE:80 SCEPTILE:77 VENUSAUR:72 TSAREENA:76 SERPERIOR:73 RILLABOOM:68. Theirs: BEARTIC:61 DELIBIRD:61 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
+- [12:26, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: DHELMISE:80 SCEPTILE:77 VENUSAUR:72 TSAREENA:76 SERPERIOR:73 RILLABOOM:68. Theirs: BEARTIC:61 DELIBIRD:61 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
+- [12:27, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:28, 8 badges, EverGrandeCity_GlaciasRoom] [Glacia beaten, 3 of 4 E4 down at Ever Grande. Team fully healed by the room change. Lost Venusaur, Rillaboom, Tsareena to Glacia's mega Glalie Body Slam (bug filed). Next: DRAKE, then Wallace/Champion.]
+- [12:29, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 4. Party: DHELMISE:80 SCEPTILE:78 VENUSAUR:72 TSAREENA:76 SERPERIOR:73 RILLABOOM:68. Theirs: SHELGON:64 ALTARIA:64 DRAGONAIR:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69.
+- [12:32, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:32, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: DHELMISE:80 SCEPTILE:78 VENUSAUR:72 TSAREENA:77 SERPERIOR:74 RILLABOOM:69. Theirs: WAILORD:68 TENTACRUEL:68 LUDICOLO:69 WHISCASH:70 MILOTIC:71 GYARADOS:74.
+- [12:37, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to WALLACE: WAILORD:68 TENTACRUEL:68 LUDICOLO:69 WHISCASH:70 MILOTIC:71 GYARADOS:74. Party: DHELMISE:81 SCEPTILE:79 VENUSAUR:72 TSAREENA:77 SERPERIOR:74 RILLABOOM:69.
+- [12:38, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: DHELMISE:81 SCEPTILE:79 VENUSAUR:72 TSAREENA:77 SERPERIOR:74 RILLABOOM:69. Theirs: MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:41, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:41, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: DHELMISE:81 SCEPTILE:79 VENUSAUR:73 TSAREENA:77 SERPERIOR:74 RILLABOOM:69. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:44, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:44, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: DHELMISE:81 SCEPTILE:80 VENUSAUR:73 TSAREENA:78 SERPERIOR:75 RILLABOOM:70. Theirs: BEARTIC:61 DELIBIRD:61 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
+- [12:46, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: DHELMISE:81 SCEPTILE:80 VENUSAUR:73 TSAREENA:78 SERPERIOR:75 RILLABOOM:70. Theirs: BEARTIC:61 DELIBIRD:61 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
+- [12:47, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:47, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 4. Party: DHELMISE:81 SCEPTILE:80 VENUSAUR:74 TSAREENA:78 SERPERIOR:75 RILLABOOM:70. Theirs: SHELGON:64 ALTARIA:64 DRAGONAIR:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69.
+- [12:50, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:50, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: DHELMISE:82 SCEPTILE:80 VENUSAUR:74 TSAREENA:78 SERPERIOR:75 RILLABOOM:70. Theirs: WAILORD:68 TENTACRUEL:68 LUDICOLO:69 WHISCASH:70 MILOTIC:71 GYARADOS:74.
+- [12:54, 8 badges, EverGrandeCity_HallOfFame] [Hall of Fame reached] Beat Sidney, Phoebe, Glacia, Drake, then Champion Wallace (auto, no loss) with Dhelmise/Sceptile/Mega Venusaur/Tsareena/Serperior/Rillaboom. Credits rolling now.
+- [12:55, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached (champion Wallace beaten, 8 badges, play time ~12:55). Save resumes at Brendan's house in Littleroot.

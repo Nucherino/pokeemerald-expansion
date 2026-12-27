@@ -94,3 +94,34 @@
 - [10:49, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
 - [11:35, 8 badges, VictoryRoad_B2F] (auto) Caught: ORICORIO_POM_POM:61. Party: PAWMOT:71 LUXRAY:70 ZEBSTRIKA:67 MANECTRIC:61 RAGING_BOLT:58 EELEKTROSS:63.
 - [11:42, 8 badges, EverGrandeCity] Ever Grande: beat Excadrill-mega rival MAY (Ever Grande gym-area trainer, Manectric Ice Fang won). Golem Alola/Oricorio caught-ish (Oricorio in PC box1). Healed at League. Rival BRENDAN_EVER_GRANDE not findable by go (go takes BRENDAN to Littleroot house by mistake). Next: challenge Pokemon League.
+- [11:43, 8 badges, EverGrandeCity_Hall5] [resume] Took over at EverGrandeCity_Hall5, 8 badges, Next: Sidney (Elite Four). Team: Eelektross 63, Luxray 70, Zebstrika 68, Manectric 61, Raging Bolt 59, Pawmot 71. Healing before Sidney.
+- [11:43, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: EELEKTROSS:63 LUXRAY:70 ZEBSTRIKA:68 MANECTRIC:61 RAGING_BOLT:59 PAWMOT:71. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:45, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:46, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: EELEKTROSS:63 LUXRAY:71 ZEBSTRIKA:68 MANECTRIC:62 RAGING_BOLT:59 PAWMOT:72. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:49, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:50, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: EELEKTROSS:64 LUXRAY:72 ZEBSTRIKA:69 MANECTRIC:62 RAGING_BOLT:60 PAWMOT:72. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [11:53, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:54, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: EELEKTROSS:64 LUXRAY:72 ZEBSTRIKA:69 MANECTRIC:63 RAGING_BOLT:61 PAWMOT:73. Theirs: DRAMPA:60 APPLETUN:60 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67.
+- [11:59, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:59, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: EELEKTROSS:64 LUXRAY:73 ZEBSTRIKA:70 MANECTRIC:64 RAGING_BOLT:61 PAWMOT:73. Theirs: WAILORD:67 TENTACRUEL:67 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73.
+- [12:03, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to WALLACE: WAILORD:67 TENTACRUEL:67 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73. Party: EELEKTROSS:64 LUXRAY:73 ZEBSTRIKA:70 MANECTRIC:64 RAGING_BOLT:61 PAWMOT:73.
+- [12:04, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: EELEKTROSS:64 LUXRAY:73 ZEBSTRIKA:70 MANECTRIC:64 RAGING_BOLT:61 PAWMOT:73. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:07, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:07, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: EELEKTROSS:64 LUXRAY:74 ZEBSTRIKA:71 MANECTRIC:65 RAGING_BOLT:61 PAWMOT:74. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:11, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:11, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: EELEKTROSS:64 LUXRAY:75 ZEBSTRIKA:71 MANECTRIC:65 RAGING_BOLT:62 PAWMOT:74. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [12:15, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71. Party: EELEKTROSS:65 LUXRAY:75 ZEBSTRIKA:72 MANECTRIC:65 RAGING_BOLT:62 PAWMOT:74.
+- [12:16, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: EELEKTROSS:65 LUXRAY:75 ZEBSTRIKA:72 MANECTRIC:65 RAGING_BOLT:62 PAWMOT:74. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:19, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:19, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: EELEKTROSS:65 LUXRAY:75 ZEBSTRIKA:72 MANECTRIC:66 RAGING_BOLT:63 PAWMOT:75. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:23, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:23, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: EELEKTROSS:65 LUXRAY:76 ZEBSTRIKA:73 MANECTRIC:66 RAGING_BOLT:63 PAWMOT:76. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [12:24, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: EELEKTROSS_MEGA:65 LUXRAY:76 ZEBSTRIKA:73 MANECTRIC:66 RAGING_BOLT:63 PAWMOT:76. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [12:25, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:26, 8 badges, EverGrandeCity_GlaciasRoom] Beat GLACIA (Elite Four 3/4 done) with Eelektross Wild Charge, Luxray Discharge/Crunch, Pawmot Close Combat vs Mega Glalie. Next: DRAKE, then Champion WALLACE (beat him once before with Wailord/Milotic team).
+- [12:26, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: EELEKTROSS:66 LUXRAY:77 ZEBSTRIKA:73 MANECTRIC:67 RAGING_BOLT:64 PAWMOT:76. Theirs: DRAMPA:60 APPLETUN:60 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67.
+- [12:30, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:31, 8 badges, EverGrandeCity_DrakesRoom] Beat DRAKE (Elite Four 4/4). Used Manectric Ice Fang for Flygon/Dragonite/Appletun/Druddigon; Mega Salamence (Earthquake 150 dmg!) wrecked Luxray/Raging Bolt - Zebstrika Wild Charge finished it. Next: champion WALLACE (Water team: Wailord, Tentacruel, Ludicolo, Whiscash [ground: electric immune], Milotic, Gyarados). Keep Pawmot (Close Combat) and Manectric Ice Fang for Whiscash/Milotic/Gyarados.
+- [12:31, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: EELEKTROSS:66 LUXRAY:77 ZEBSTRIKA:74 MANECTRIC:67 RAGING_BOLT:64 PAWMOT:77. Theirs: WAILORD:67 TENTACRUEL:67 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73.
+- [12:31, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: EELEKTROSS_MEGA:66 LUXRAY:77 ZEBSTRIKA:74 MANECTRIC:67 RAGING_BOLT:64 PAWMOT:77. Theirs: WAILORD:67 TENTACRUEL:67 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73.
+- [12:35, 8 badges, LittlerootTown_BrendansHouse_2F] Run complete: Wallace beaten (Champion) at 12:31, Hall of Fame reached and credits seen; save at 12:35 (Aaa, 8 badges, 29 Pokédex caught). Final team: Eelektross, Luxray, Zebstrika, Manectric, Raging Bolt, Pawmot. Wallace's Ludicolo/Milotic/Whiscash/Tentacruel/Gyarados were the last fights, and Pawmot fell to a crit Surf.

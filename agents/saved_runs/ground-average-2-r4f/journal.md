@@ -122,3 +122,13 @@
 - [11:47, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
 - [11:47, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: KROOKODILE:74 MUDSDALE:73 DUDUNSPARCE_TWO_SEGMENT:70 GROUDON:68 ZYGARDE_50:64 GARCHOMP:66. Theirs: BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69.
 - [11:52, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69. Party: KROOKODILE:74 MUDSDALE:73 DUDUNSPARCE_TWO_SEGMENT:71 GROUDON:68 ZYGARDE_50:65 GARCHOMP:66.
+- [11:53, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: KROOKODILE:74 MUDSDALE:73 DUDUNSPARCE_TWO_SEGMENT:71 GROUDON:68 ZYGARDE_50:65 GARCHOMP:66. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:57, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:57, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: KROOKODILE:74 MUDSDALE:73 DUDUNSPARCE_TWO_SEGMENT:71 GROUDON:69 ZYGARDE_50:65 GARCHOMP:67. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:03, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:03, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: KROOKODILE:74 MUDSDALE:74 DUDUNSPARCE_TWO_SEGMENT:72 GROUDON:69 ZYGARDE_50:65 GARCHOMP:67. Theirs: BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69.
+- [12:09, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:09, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: KROOKODILE:75 MUDSDALE:74 DUDUNSPARCE_TWO_SEGMENT:72 GROUDON:69 ZYGARDE_50:66 GARCHOMP:67. Theirs: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70.
+- [12:13, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:13, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: KROOKODILE:75 MUDSDALE:75 DUDUNSPARCE_TWO_SEGMENT:73 GROUDON:70 ZYGARDE_50:66 GARCHOMP:68. Theirs: GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [12:18, 8 badges, LittlerootTown_BrendansHouse_2F] Run ground-average-2-r4f finished: Wallace (Champion) beaten on auto in 21 turns, Hall of Fame and credits done. Save loads via START > CONTINUE (8 badges, 12:18). Never press SELECT on the title screen: it starts a new game and erases the save.

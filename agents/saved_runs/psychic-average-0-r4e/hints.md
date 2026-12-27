@@ -1,1 +1,2 @@
 - [10:00, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road opens after facing 3 legendary Pokémon and beating 4 Gym Leaders again. Where do the legendaries wait, per the quest log LEGENDS entry?
+- [13:24, 8 badges, EverGrandeCity_PokemonLeague_1F] Elite Four Phoebe: her Ghost team (Dusclops, Cofagrigus, Drifblim, Mismagius, Dusknoir, Mega Banette with Sucker Punch and Shadow Claw) beats my all-Psychic team; what Pokémon or moves should I bring to beat her?

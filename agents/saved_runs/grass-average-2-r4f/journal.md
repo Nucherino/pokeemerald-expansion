@@ -106,3 +106,15 @@
 - [11:20, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
 - [11:20, 8 badges, EverGrandeCity_SidneysRoom] [Sidney beaten] Elite Four Sidney down. Key: Sidney's Mightyena/Houndoom/Crawdaunt/Cacturne/Shiftry/Absol. Grass moves are weak vs Fire/Water-Dark mixes; Vileplume Moonblast (Fairy) and Ogerpon Superpower/Power Whip did the work. Next Phoebe.
 - [11:20, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: VENUSAUR:68 VILEPLUME:70 RILLABOOM:69 OGERPON_TEAL:62 SHIFTRY:69 SERPERIOR:68. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:24, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: VENUSAUR:68 VILEPLUME:70 RILLABOOM:70 OGERPON_TEAL:62 SHIFTRY:70 SERPERIOR:68. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:25, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:26, 8 badges, EverGrandeCity_PhoebesRoom] [Phoebe beaten, Elite Four 2 of 4] Auto won in 6 turns; team fully healed. Next: Glacia (then Drake, then Champion). Remember Glacia likely Ice types; grass/poison team weak to Ice on Serperior/Shiftry/Venusaur.
+- [11:26, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: VENUSAUR:68 VILEPLUME:71 RILLABOOM:70 OGERPON_TEAL:62 SHIFTRY:70 SERPERIOR:68. Theirs: BEARTIC:61 DELIBIRD:61 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
+- [11:28, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:28, 8 badges, EverGrandeCity_GlaciasRoom] [Glacia beaten, Elite Four 3 of 4] Auto won in 9 turns, team healed. Next: Drake (Dragon), then Champion Cynthia. Note Serperior/Oger/Rillaboom good vs Dragon? Check Drake team types.
+- [11:29, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: VENUSAUR:68 VILEPLUME:71 RILLABOOM:70 OGERPON_TEAL:63 SHIFTRY:70 SERPERIOR:69. Theirs: SHELGON:64 ALTARIA:64 DRAGONAIR:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69.
+- [11:31, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:32, 8 badges, EverGrandeCity_DrakesRoom] [Drake beaten, Elite Four 4 of 4] Auto won in 14 turns, team healed. Next: Champion Cynthia. Save before entering (heal first).
+- [11:32, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: VENUSAUR:68 VILEPLUME:72 RILLABOOM:71 OGERPON_TEAL:63 SHIFTRY:71 SERPERIOR:69. Theirs: WAILORD:68 TENTACRUEL:68 LUDICOLO:69 WHISCASH:70 MILOTIC:71 GYARADOS:74.
+- [11:35, 8 badges, EverGrandeCity_HallOfFame] [Hall of Fame reached, 8 badges, play time 11:36] Champion Wallace beaten (13 turns auto) after Sidney/Phoebe/Glacia/Drake all auto-won with healing between. Credits rolled. Post-game: rematches with Wallace/Gym leaders/rival optional. Game says "You are the CHAMPION!"
+- [11:36, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: goal reached (Hall of Fame, Champion Wallace beaten, 8 badges, play time 11:36). Final review filed.

@@ -1,2 +1,3 @@
 - [7:26, 6 badges, SlateportCity_Harbor] After Team Aqua stole Captain Stern's submarine in Slateport harbor, where do I go next to reach Mossdeep, and is the sea route blocked?
 - [9:29, 7 badges, SootopolisCity] Next step says dive on Route 126 into Sootopolis City, but we already arrived; what does the quest log want now (Steven, Cave of Origin, weather)?
+- [13:21, 8 badges, EverGrandeCity_PokemonLeague_1F] Sidney's Elite Four team (Mightyena, Shiftry, Cacturne, Crawdaunt, Houndoom, Absol) beat our all-grass team twice-ish; what is the best lineup and approach against Sidney?

@@ -123,3 +123,31 @@
 - [12:13, 8 badges, LavaridgeTown_PokemonCenter_1F] [Lavaridge Gym] Rematch FLANNERY won (3 of 4). Next: ROXANNE (Rustboro) for 4th rematch, then Victory Road.
 - [12:13, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: STEELIX:62 DONPHAN:61 MUDSDALE:68 HIPPOWDON:63 RUNERIGUS:62 GROUDON:57. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
 - [12:17, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [12:18, 8 badges, RustboroCity_PokemonCenter_1F] [12:18, 8 badges, RustboroCity_PokemonCenter_1F] Roxanne rematch won (4 of 4 leader rematches done). Party healed. Next: Victory Road -> Pokemon League (buy Revives at League Mart first).
+- [12:27, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:28, 8 badges, VictoryRoad_B1F] (auto) Caught: CLODSIRE:61. Party: STEELIX:63 DONPHAN:63 MUDSDALE:70 HIPPOWDON:64 RUNERIGUS:63 GROUDON:59.
+- [12:32, 8 badges, VictoryRoad_B1F] (auto) Caught: GEODUDE:36. Party: STEELIX:63 DONPHAN:63 MUDSDALE:70 HIPPOWDON:64 RUNERIGUS:63 GROUDON:59.
+- [12:57, 8 badges, VictoryRoad_B1F] (auto) Caught: STUNFISK:61. Party: MUDSDALE:72 DONPHAN:65 RUNERIGUS:65 GROUDON:60 STEELIX:64 HIPPOWDON:65.
+- [13:05, 8 badges, EverGrandeCity_PokemonLeague_1F] [12:40, 8 badges, EverGrandeCity_PokemonLeague_1F] Victory Road cleared (Wally rival-boss, many trainers). Bought 10 Revive, 6 Full Restore, 6 Max Potion. Box has Clodsire, Geodude, Stunfisk (ground). Team: Hippowdon, Donphan, Runerigus, Groudon, Steelix, Mudsdale. Next: Elite Four (Pokemon League).
+- [13:05, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: HIPPOWDON:66 DONPHAN:66 RUNERIGUS:66 GROUDON:61 STEELIX:65 MUDSDALE:73. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [13:09, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:09, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: HIPPOWDON:66 DONPHAN:66 RUNERIGUS:66 GROUDON:61 STEELIX:65 MUDSDALE:73. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [13:13, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:14, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: HIPPOWDON:66 DONPHAN:67 RUNERIGUS:67 GROUDON:62 STEELIX:66 MUDSDALE:74. Theirs: BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69.
+- [13:18, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69. Party: HIPPOWDON:66 DONPHAN:67 RUNERIGUS:67 GROUDON:63 STEELIX:66 MUDSDALE:74.
+- [13:19, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: HIPPOWDON:66 DONPHAN:67 RUNERIGUS:67 GROUDON:63 STEELIX:66 MUDSDALE:74. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [13:23, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:23, 8 badges, EverGrandeCity_PhoebesRoom] Resumed at PhoebesRoom, Elite Four 1 of 4 beaten (Sidney). Team: Hippowdon66 Donphan68 Runerigus68 Groudon63 Steelix66 Mudsdale75. Plan: heal, fight Phoebe, then Glacia rematch, Drake, Champion.
+- [13:23, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: HIPPOWDON:66 DONPHAN:68 RUNERIGUS:68 GROUDON:63 STEELIX:66 MUDSDALE:75. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [13:28, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:28, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: HIPPOWDON:66 DONPHAN:68 RUNERIGUS:68 GROUDON:63 STEELIX:66 MUDSDALE:75. Theirs: BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69.
+- [13:32, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:32, 8 badges, EverGrandeCity_GlaciasRoom] Beat Phoebe and Glacia (E4 3 of 4 clear after Sidney; Glacia won by auto in 14 turns, team healed). Next: DRAKE, then Champion.
+- [13:32, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: HIPPOWDON:67 DONPHAN:69 RUNERIGUS:68 GROUDON:64 STEELIX:67 MUDSDALE:76. Theirs: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70.
+- [13:38, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:38, 8 badges, EverGrandeCity_DrakesRoom] Beat DRAKE by auto (27 turns), team healed. Only the CHAMPION remains. Team all Ground types, healed.
+- [13:38, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: HIPPOWDON:67 DONPHAN:70 RUNERIGUS:69 GROUDON:65 STEELIX:67 MUDSDALE:76. Theirs: GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [13:44, 8 badges, EverGrandeCity_HallOfFame] CHAMPION reached: beat Phoebe, Glacia, Drake (auto), then Champion Wallace (22 turns). Hall of Fame entered at play time 13:45, 8 badges, all-Ground team (Hippowdon, Donphan, Runerigus, Groudon, Steelix, Mudsdale). Run is at the Hall of Fame; keep pressing through credits.
+- [13:44, 8 badges, EverGrandeCity_HallOfFame] RUN COMPLETE: Hall of Fame reached and credits watched through to the title. Champion (8 badges, 13:45 play time). Save is at EverGrandeCity_HallOfFame.
+- [13:45, 8 badges, LittlerootTown_BrendansHouse_2F] RUN COMPLETE. Hall of Fame reached at 13:45 play time with 8 badges and an all-Ground team (Hippowdon, Donphan, Runerigus, Groudon, Steelix, Mudsdale). Review filed. Save is at EverGrandeCity_HallOfFame. No further play needed.
+- [13:45, 8 badges, LittlerootTown_BrendansHouse_2F] RUN COMPLETE. Hall of Fame reached at 13:45 play time with 8 badges and an all-Ground team (Hippowdon, Donphan, Runerigus, Groudon, Steelix, Mudsdale). Review filed. Save is at EverGrandeCity_HallOfFame. No further play needed.

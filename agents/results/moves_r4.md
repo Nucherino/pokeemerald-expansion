@@ -1,192 +1,195 @@
 # The moves the players used (r4)
 
-27113 uses of 341 moves in 126 games, counted from the battle text the players were shown. Made by `agents/players/moves.py`.
+28670 uses of 343 moves in 126 games, counted from the battle text the players were shown. Made by `agents/players/moves.py`.
 
 | move | uses | games |
 |---|---|---|
-| Earthquake | 1296 | 78 |
-| Rock Slide | 797 | 47 |
-| Crunch | 787 | 71 |
-| Shadow Ball | 700 | 37 |
-| Psychic | 634 | 44 |
-| Rock Tomb | 628 | 73 |
-| Play Rough | 549 | 31 |
+| Earthquake | 1459 | 79 |
+| Rock Slide | 835 | 48 |
+| Crunch | 830 | 71 |
+| Psychic | 795 | 44 |
+| Shadow Ball | 703 | 37 |
+| Rock Tomb | 633 | 74 |
+| Play Rough | 615 | 31 |
+| Discharge | 528 | 21 |
 | Bite | 524 | 52 |
-| Discharge | 492 | 21 |
 | Tackle | 490 | 110 |
-| Dig | 423 | 39 |
-| Power Gem | 422 | 20 |
-| Thunderbolt | 419 | 31 |
-| Psybeam | 395 | 26 |
-| Giga Drain | 385 | 24 |
-| Air Slash | 364 | 39 |
-| Stone Edge | 353 | 28 |
-| Aerial Ace | 348 | 43 |
-| Water Pulse | 332 | 30 |
-| Bug Buzz | 328 | 19 |
-| Brick Break | 322 | 32 |
-| Ice Beam | 315 | 26 |
+| Power Gem | 477 | 20 |
+| Thunderbolt | 472 | 31 |
+| Dig | 427 | 39 |
+| Giga Drain | 407 | 24 |
+| Psybeam | 400 | 26 |
+| Air Slash | 382 | 39 |
+| Stone Edge | 369 | 29 |
+| Aerial Ace | 350 | 43 |
+| Bug Buzz | 346 | 19 |
+| Water Pulse | 337 | 30 |
+| Brick Break | 328 | 32 |
+| Ice Beam | 326 | 27 |
+| Flamethrower | 316 | 23 |
+| Dragon Pulse | 306 | 18 |
 | Bulldoze | 304 | 26 |
 | Iron Head | 281 | 16 |
-| Flamethrower | 278 | 22 |
-| Dragon Pulse | 276 | 17 |
+| Moonblast | 274 | 23 |
+| Venoshock | 260 | 13 |
 | Slash | 260 | 33 |
-| Moonblast | 251 | 23 |
-| Venoshock | 242 | 13 |
-| Zen Headbutt | 236 | 24 |
+| Zen Headbutt | 243 | 24 |
 | Quick Attack | 221 | 33 |
 | Pound | 218 | 22 |
+| Brave Bird | 217 | 25 |
 | Foul Play | 216 | 17 |
 | Night Slash | 215 | 14 |
-| Take Down | 208 | 40 |
-| Brave Bird | 203 | 23 |
+| Power Whip | 214 | 14 |
+| Take Down | 211 | 41 |
+| Dragon Claw | 199 | 27 |
 | Headbutt | 197 | 33 |
+| Double-Edge | 195 | 39 |
 | Water Gun | 192 | 25 |
-| Dragon Claw | 191 | 26 |
-| Double-Edge | 187 | 38 |
 | Scratch | 186 | 27 |
-| Power Whip | 182 | 13 |
+| Earth Power | 181 | 24 |
 | Poison Jab | 180 | 9 |
-| Earth Power | 179 | 24 |
+| Aqua Tail | 178 | 16 |
 | Metal Claw | 177 | 32 |
+| Signal Beam | 168 | 6 |
+| Seed Bomb | 167 | 18 |
+| Dazzling Gleam | 167 | 12 |
+| Outrage | 166 | 15 |
+| Hydro Pump | 165 | 25 |
+| Bug Bite | 164 | 15 |
 | Shadow Claw | 164 | 15 |
-| Bug Bite | 161 | 15 |
-| Outrage | 155 | 15 |
-| Sludge Bomb | 152 | 14 |
-| Flash Cannon | 151 | 12 |
+| Sludge Bomb | 160 | 14 |
+| Flash Cannon | 157 | 12 |
+| Superpower | 153 | 31 |
 | Shadow Sneak | 151 | 13 |
-| Dark Pulse | 147 | 20 |
-| Dazzling Gleam | 147 | 12 |
-| Superpower | 146 | 30 |
+| Dark Pulse | 150 | 20 |
+| Ice Fang | 146 | 18 |
 | Ember | 143 | 16 |
-| Seed Bomb | 141 | 17 |
+| Sucker Punch | 141 | 35 |
+| Knock Off | 141 | 22 |
 | Bubble Beam | 138 | 19 |
-| Sucker Punch | 138 | 34 |
-| Aqua Tail | 138 | 16 |
-| Hydro Pump | 135 | 25 |
-| Rock Smash | 131 | 22 |
-| Knock Off | 129 | 22 |
+| Shock Wave | 135 | 13 |
+| Rock Smash | 134 | 24 |
 | Confusion | 128 | 14 |
+| High Jump Kick | 126 | 22 |
 | Swift | 124 | 13 |
-| Ice Fang | 123 | 18 |
 | Body Slam | 120 | 21 |
+| Surf | 117 | 7 |
 | Mud Shot | 114 | 18 |
 | Wing Attack | 113 | 22 |
-| Surf | 113 | 7 |
-| High Jump Kick | 111 | 22 |
-| Shock Wave | 110 | 13 |
 | X-Scissor | 108 | 15 |
+| Psyshock | 108 | 10 |
 | Thief | 103 | 10 |
+| Leaf Blade | 103 | 8 |
+| Draining Kiss | 99 | 14 |
+| Phantom Force | 98 | 11 |
 | Absorb | 98 | 14 |
 | Freeze-Dry | 98 | 6 |
 | Thunder Shock | 97 | 13 |
-| Signal Beam | 96 | 4 |
-| Extrasensory | 94 | 19 |
-| Phantom Force | 94 | 11 |
+| Extrasensory | 96 | 19 |
 | Drill Peck | 94 | 10 |
-| Psyshock | 93 | 10 |
+| Spark | 93 | 13 |
 | Poison Sting | 91 | 12 |
-| Spark | 90 | 13 |
-| Leaf Blade | 90 | 7 |
-| Slam | 88 | 18 |
+| Slam | 89 | 18 |
+| Facade | 87 | 13 |
+| Wood Hammer | 87 | 14 |
+| Close Combat | 85 | 17 |
 | Drain Punch | 85 | 13 |
 | Blizzard | 84 | 9 |
-| Facade | 84 | 12 |
+| Liquidation | 82 | 15 |
 | Steel Wing | 82 | 15 |
 | Acid | 82 | 9 |
-| Liquidation | 80 | 15 |
-| Hex | 79 | 9 |
-| Close Combat | 78 | 17 |
+| Hammer Arm | 81 | 14 |
+| Hex | 80 | 9 |
 | High Horsepower | 78 | 12 |
 | Incinerate | 77 | 11 |
 | Snarl | 77 | 7 |
-| Hammer Arm | 77 | 14 |
 | Air Cutter | 76 | 12 |
 | Astonish | 76 | 13 |
 | Kowtow Cleave | 75 | 7 |
-| Wood Hammer | 74 | 14 |
+| Overheat | 73 | 17 |
+| Iron Tail | 72 | 7 |
 | Stomp | 71 | 13 |
 | Payback | 69 | 12 |
+| Wild Charge | 69 | 8 |
 | Meteor Mash | 68 | 12 |
 | Brine | 67 | 8 |
+| Dragon Rush | 66 | 9 |
+| Magical Leaf | 66 | 7 |
 | Gear Grind | 66 | 5 |
 | Disarming Voice | 65 | 10 |
 | Heat Wave | 63 | 5 |
-| Draining Kiss | 63 | 14 |
-| Magical Leaf | 63 | 7 |
 | Razor Leaf | 63 | 13 |
 | Gust | 62 | 8 |
 | Great Ball | 62 | 23 |
-| Overheat | 62 | 16 |
-| Iron Tail | 59 | 7 |
+| Solar Beam | 62 | 12 |
 | Assurance | 57 | 14 |
+| Dragon Breath | 56 | 10 |
 | Peck | 56 | 11 |
-| Dragon Rush | 55 | 7 |
 | Flame Wheel | 54 | 9 |
 | Icy Wind | 54 | 9 |
-| Dragon Breath | 54 | 10 |
+| Thunder | 54 | 12 |
 | Aura Sphere | 54 | 7 |
 | Flying Press | 54 | 9 |
 | Icicle Crash | 54 | 6 |
 | Night Shade | 53 | 6 |
-| Solar Beam | 51 | 11 |
+| Thrash | 52 | 14 |
+| Lava Plume | 52 | 7 |
 | Master Ball | 50 | 35 |
 | Sing | 50 | 7 |
 | Fire Fang | 50 | 13 |
-| Lava Plume | 50 | 7 |
+| Hurricane | 48 | 11 |
+| Muddy Water | 48 | 9 |
 | Ice Punch | 48 | 7 |
 | Smog | 48 | 6 |
 | Lick | 48 | 6 |
-| Hurricane | 47 | 11 |
 | Energy Ball | 47 | 12 |
 | Force Palm | 47 | 9 |
 | Double Kick | 47 | 10 |
-| Thunder | 46 | 12 |
 | Reflect | 45 | 39 |
+| Leaf Storm | 45 | 7 |
 | Acrobatics | 45 | 7 |
 | Smack Down | 45 | 8 |
 | Poison Tail | 44 | 7 |
 | Strength | 44 | 6 |
 | Fairy Wind | 44 | 7 |
 | Fury Swipes | 43 | 9 |
+| Boomburst | 43 | 6 |
 | Ice Spinner | 43 | 5 |
 | Reversal | 42 | 6 |
 | Low Kick | 41 | 5 |
-| Muddy Water | 41 | 7 |
-| Wild Charge | 41 | 8 |
 | Petal Blizzard | 40 | 8 |
 | Sacred Sword | 40 | 5 |
 | Head Smash | 39 | 7 |
 | Rock Throw | 39 | 6 |
 | Covet | 38 | 10 |
 | Ancient Power | 35 | 9 |
+| Flare Blitz | 35 | 9 |
 | Rapid Spin | 35 | 8 |
 | Protect | 34 | 21 |
+| Fire Blast | 34 | 5 |
 | SURF | 34 | 33 |
 | Mud-Slap | 34 | 9 |
-| Thrash | 34 | 11 |
 | Vise Grip | 33 | 5 |
 | Light Screen | 32 | 31 |
 | Thunder Punch | 32 | 4 |
 | Bounce | 31 | 8 |
-| Flare Blitz | 31 | 8 |
 | Frost Breath | 31 | 6 |
-| Leaf Storm | 30 | 7 |
+| Electro Ball | 30 | 8 |
 | Vine Whip | 30 | 4 |
 | Pollen Puff | 29 | 2 |
 | Aurora Beam | 29 | 4 |
 | Rollout | 28 | 6 |
 | Ultra Ball | 28 | 11 |
 | Ice Shard | 28 | 8 |
-| Boomburst | 27 | 6 |
-| Electro Ball | 27 | 8 |
+| Uproar | 27 | 7 |
 | Low Sweep | 27 | 5 |
-| Fire Blast | 26 | 4 |
-| Uproar | 26 | 6 |
+| Petal Dance | 26 | 5 |
+| Razor Shell | 25 | 5 |
 | Hyper Voice | 25 | 6 |
 | Brutal Swing | 25 | 4 |
 | Volt Switch | 24 | 7 |
-| Petal Dance | 24 | 5 |
+| Wave Crash | 24 | 2 |
+| Lunge | 23 | 3 |
 | Thunder Fang | 23 | 6 |
 | Drill Run | 23 | 3 |
 | U-turn | 22 | 7 |
@@ -195,15 +198,14 @@
 | Struggle Bug | 21 | 3 |
 | Alluring Voice | 21 | 3 |
 | Sand Tomb | 21 | 3 |
-| Razor Shell | 20 | 5 |
+| Sky Attack | 20 | 5 |
+| Trop Kick | 20 | 3 |
 | Cross Chop | 19 | 5 |
 | Stun Spore | 18 | 9 |
-| Sky Attack | 18 | 5 |
 | Aqua Jet | 16 | 2 |
 | Powder Snow | 16 | 5 |
 | Parabolic Charge | 15 | 4 |
 | Fire Punch | 15 | 2 |
-| Lunge | 14 | 2 |
 | Toxic | 14 | 10 |
 | Bullet Seed | 14 | 3 |
 | Shadow Punch | 14 | 4 |
@@ -217,8 +219,8 @@
 | Mach Punch | 12 | 2 |
 | Poison Fang | 12 | 1 |
 | Breaking Swipe | 11 | 5 |
+| Coil | 11 | 4 |
 | Mega Drain | 11 | 4 |
-| Trop Kick | 11 | 3 |
 | Wrap | 10 | 2 |
 | Electroweb | 10 | 3 |
 | Seismic Toss | 10 | 4 |
@@ -232,6 +234,7 @@
 | Heavy Slam | 9 | 3 |
 | Skitter Smack | 9 | 1 |
 | Leech Life | 8 | 5 |
+| Aura Wheel | 8 | 2 |
 | Fake Out | 8 | 5 |
 | Inferno | 8 | 3 |
 | Mystical Fire | 8 | 3 |
@@ -240,7 +243,6 @@
 | Avalanche | 8 | 3 |
 | Charge Beam | 8 | 3 |
 | Arm Thrust | 7 | 6 |
-| Aura Wheel | 7 | 1 |
 | Round | 7 | 1 |
 | Retaliate | 7 | 3 |
 | Double Hit | 7 | 1 |
@@ -252,14 +254,15 @@
 | Axe Kick | 6 | 2 |
 | Branch Poke | 6 | 1 |
 | Make It Rain | 6 | 1 |
+| X Attack | 5 | 5 |
 | Night Daze | 5 | 2 |
 | Throat Chop | 5 | 2 |
 | Vital Throw | 5 | 2 |
 | Eruption | 5 | 1 |
+| Future Sight | 5 | 3 |
 | Hyper Drill | 5 | 1 |
 | Icicle Spear | 5 | 1 |
 | Heat Crash | 5 | 1 |
-| X Attack | 4 | 4 |
 | Attack Order | 4 | 1 |
 | Charm | 4 | 3 |
 | X Accuracy | 4 | 4 |
@@ -273,13 +276,12 @@
 | Tera Starstorm | 4 | 1 |
 | Sludge Wave | 4 | 1 |
 | Recover | 4 | 2 |
+| Nasty Plot | 3 | 2 |
 | Beat Up | 3 | 2 |
-| Coil | 3 | 3 |
 | Dual Wingbeat | 3 | 1 |
 | Sweet Kiss | 3 | 2 |
 | Life Dew | 3 | 2 |
 | Bind | 3 | 2 |
-| Future Sight | 3 | 2 |
 | Ingrain | 3 | 1 |
 | Echoed Voice | 3 | 1 |
 | Megahorn | 3 | 1 |
@@ -291,6 +293,7 @@
 | Fishious Rend | 2 | 1 |
 | Metal Sound | 2 | 2 |
 | Magnet Rise | 2 | 1 |
+| Dragon Hammer | 2 | 1 |
 | Confuse Ray | 2 | 2 |
 | Wish | 2 | 1 |
 | Fire Lash | 2 | 1 |
@@ -310,10 +313,10 @@
 | Power Trick | 1 | 1 |
 | Focus Energy | 1 | 1 |
 | Fiery Wrath | 1 | 1 |
-| Nasty Plot | 1 | 1 |
 | Pin Missile | 1 | 1 |
 | Leer | 1 | 1 |
-| Dragon Hammer | 1 | 1 |
+| Mirror Coat | 1 | 1 |
+| Double Shock | 1 | 1 |
 | Nuzzle | 1 | 1 |
 | Thunder Wave | 1 | 1 |
 | Copycat | 1 | 1 |
@@ -342,6 +345,5 @@
 | Trick Room | 1 | 1 |
 | Salt Cure | 1 | 1 |
 | Zap Cannon | 1 | 1 |
-| Wave Crash | 1 | 1 |
 | Rock Polish | 1 | 1 |
 | Shell Smash | 1 | 1 |

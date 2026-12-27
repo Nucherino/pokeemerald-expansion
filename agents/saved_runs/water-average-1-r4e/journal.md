@@ -92,3 +92,15 @@
 - [10:57, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
 - [11:11, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to MAY_EVER_GRANDE: VILEPLUME:63 SHIINOTIC:63 ROSERADE:63 GOURGEIST_AVERAGE:63 WHIMSICOTT:63 MEGANIUM:65. Party: KYOGRE:60 BARBARACLE:66 FERALIGATR:68 AZUMARILL:72 GOLDUCK:68 GASTRODON_WEST:64.
 - [11:20, 8 badges, VictoryRoad_1F] (auto) Caught: VAPOREON:61. Party: AZUMARILL:73 BARBARACLE:66 FERALIGATR:69 KYOGRE:61 GOLDUCK:69 GASTRODON_WEST:64.
+- [11:31, 8 badges, EverGrandeCity_PokemonLeague_1F] Took over at Ever Grande. Beat May again (Kyogre/Goldeen fainted, won). Healed at League hall, bought 10 Revive, 5 Full Restore, 5 Ultra Ball. Party: Azumarill L75, Barbaracle L67 (Mega stone), Feraligatr L70, Kyogre L62, Golduck L70, Gastrodon L66. Next: Elite Four.
+- [11:32, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: AZUMARILL:75 BARBARACLE:67 FERALIGATR:70 KYOGRE:62 GOLDUCK:70 GASTRODON_WEST:66. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:33, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:34, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: AZUMARILL:76 BARBARACLE:68 FERALIGATR:70 KYOGRE:63 GOLDUCK:70 GASTRODON_WEST:66. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:37, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:37, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: AZUMARILL:76 BARBARACLE:68 FERALIGATR:71 KYOGRE:63 GOLDUCK:71 GASTRODON_WEST:67. Theirs: ABOMASNOW:67 MAMOSWINE:67 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [11:40, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:40, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: AZUMARILL:77 BARBARACLE:69 FERALIGATR:72 KYOGRE:64 GOLDUCK:71 GASTRODON_WEST:68. Theirs: SHELGON:66 ALTARIA:66 FLYGON:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71.
+- [11:42, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:42, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: AZUMARILL:78 BARBARACLE:70 FERALIGATR:72 KYOGRE:64 GOLDUCK:72 GASTRODON_WEST:68. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69.
+- [11:45, 8 badges, EverGrandeCity_HallOfFame] CHAMPION REACHED: beat Sidney, Phoebe, Glacia, Drake (all with Azumarill auto, no losses), then the champion WALLACE (Wailord, Tentacruel, Ludicolo, Seaking, Milotic, Gyarados). Entered Hall of Fame at ~11:45 play time. Run continues: rematches (Wally, gym leaders) remain optional.
+- [11:45, 8 badges, LittlerootTown_BrendansHouse_2F] Run complete: Champion reached at ~11:45 play time, Hall of Fame entered, 8 badges. Team: Azumarill L79 (main sweeper), Barbaracle L70 (Mega Stone), Feraligatr L73, Kyogre L65, Golduck L73, Gastrodon L69. Elite Four and Champion Wallace were beaten without losses. Review filed (8/10). Run over.

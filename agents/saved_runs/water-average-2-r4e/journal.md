@@ -101,3 +101,24 @@
 - [10:50, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
 - [10:50, 8 badges, DewfordTown_Gym] [10:5x, 8 badges, DewfordTown_Gym] All 4 gym vouches done (Wattson, Flannery, Roxanne, Brawly). Legends faced 3. Next: Victory Road via Ever Grande; buy Revives at League hall. Party: Drednaw L63, Goldeck L66, Greninja L62, Floatzel L65, Swampert L65, Barbaracle L65 (Mega Stone). PC has Suicune, Kyogre, Araquanid, Tentacool, Carvanha.
 - [10:56, 8 badges, Route124] (auto) Caught: JELLICENT:61. Party: DREDNAW:63 GOLDUCK:66 GRENINJA:62 FLOATZEL:65 SWAMPERT:65 BARBARACLE:65.
+- [10:57, 8 badges, MossdeepCity_PokemonCenter_1F] [resumed] Route 128, 8 badges, 8 gym vouches done (Legends faced 3). Party: Drednaw L63, Goldeck L66, Greninja L62, Floatzel L65, Swampert L65, Barbaracle L65. Plan: heal, go to Ever Grande, Victory Road, League, buy Revives at League hall first.
+- [10:58, 8 badges, Route128] (auto) Caught: LUVDISC:61. Party: DREDNAW:63 GOLDUCK:66 GRENINJA:62 FLOATZEL:65 SWAMPERT:65 BARBARACLE:65.
+- [11:00, 8 badges, Route128] (auto) Caught: PELIPPER:61. Party: DREDNAW:63 GOLDUCK:66 GRENINJA:62 FLOATZEL:65 SWAMPERT:65 BARBARACLE:65.
+- [11:04, 8 badges, Route119] (auto) Caught: DRACOVISH:61. Party: DREDNAW:63 GOLDUCK:66 GRENINJA:62 FLOATZEL:65 SWAMPERT:65 BARBARACLE:65.
+- [11:17, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:28, 8 badges, VictoryRoad_B1F] (auto) Caught: BLASTOISE:61. Party: GRENINJA:65 GOLDUCK:69 FLOATZEL:68 DREDNAW:66 SWAMPERT:68 BARBARACLE:67.
+- [11:33, 8 badges, EverGrandeCity_PokemonCenter_1F] Victory Road: Clawitzer wild fainted (not caught, Bounce dodge). Caught BLASTOISE L61 on the way to Ever Grande (went to PC, party full). Party: Greninja65, Golduck69, Floatzel68, Drednaw66, Swampert68, Barbaracle67. Next: Ever Grande, Victory Road exit, League; buy Revives at League hall.
+- [11:39, 8 badges, VictoryRoad_B1F] Victory Road B1F: wild Feraligatr L61 fainted (not caught) after I ran out of balls; it hit Swampert for ~177 in one turn, be careful. ALL BALLS GONE now (0 left). Buy balls if a Mart is reached. Next: League.
+- [11:46, 8 badges, EverGrandeCity_PokemonLeague_1F] Ever Grande League hall: bought 10 Ultra Balls, 6 Revives, 5 Full Restores. Beat rival May (Vileplume/Meganium team) on Ever Grande steps with auto. Party all healthy at L66-69. Next: Elite Four.
+- [11:46, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GRENINJA:67 GOLDUCK:70 FLOATZEL:69 DREDNAW:67 SWAMPERT:69 BARBARACLE:69. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:50, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:50, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GRENINJA:67 GOLDUCK:71 FLOATZEL:69 DREDNAW:67 SWAMPERT:70 BARBARACLE:70. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:54, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:54, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GRENINJA:67 GOLDUCK:71 FLOATZEL:69 DREDNAW:67 SWAMPERT:70 BARBARACLE:70. Theirs: ABOMASNOW:67 MAMOSWINE:67 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [11:57, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:58, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GRENINJA:67 GOLDUCK:72 FLOATZEL:70 DREDNAW:67 SWAMPERT:71 BARBARACLE:71. Theirs: SHELGON:66 ALTARIA:66 FLYGON:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71.
+- [12:02, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:03, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GRENINJA:67 GOLDUCK:73 FLOATZEL:70 DREDNAW:68 SWAMPERT:72 BARBARACLE:72. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69.
+- [12:06, 8 badges, EverGrandeCity_HallOfFame] Elite Four beaten: Phoebe (Dusclops), Glacia (Abomasnow), Drake (Shelgon), then Champion Wallace (Wailord, Gyarados mega). Hall of Fame reached with Greninja L67, Golduck L73, Floatzel, Drednaw L68, Swampert, Barbaracle (mega). Next: continue past the Hall of Fame screen.
+- [12:06, 8 badges, EverGrandeCity_HallOfFame] Champion reached and Hall of Fame done (12:07 play time). After the credits the game went back to the title screen, which now offers only New Game; the 8-badge save no longer shows. Filed as a bug. No further play possible on this save.
+- [12:07, 8 badges, LittlerootTown_BrendansHouse_2F] [12:08, 8 badges, LittlerootTown_BrendansHouse_2F] Run finished: Elite Four and Champion Wallace beaten, Hall of Fame done at 12:07 play time. Review filed. The save no longer shows after the credits (title screen offers only New Game), already filed as a bug. Nothing more to play on this save.

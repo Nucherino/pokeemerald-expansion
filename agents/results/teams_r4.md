@@ -48,43 +48,43 @@ Per type: each species with the number of trainer battles it stood in the party 
 
 | species | trainer battles | final teams |
 |---|---|---|
-| DRUDDIGON | 1852 | 7 |
+| DRUDDIGON | 1876 | 7 |
 | NOIBAT | 718 | 0 |
-| NOIVERN | 558 | 4 |
-| CYCLIZAR | 556 | 2 |
+| CYCLIZAR | 563 | 2 |
+| NOIVERN | 563 | 4 |
 | DRAGALGE | 535 | 1 |
-| DRACOVISH | 397 | 1 |
+| DRACOVISH | 400 | 1 |
 | SLIGGOO | 382 | 0 |
 | GOOMY | 371 | 0 |
 | AXEW | 366 | 0 |
-| GARCHOMP | 350 | 6 |
+| GARCHOMP | 360 | 6 |
 | APPLIN | 345 | 0 |
-| GOODRA | 304 | 4 |
-| DRAMPA | 302 | 1 |
-| DRACOZOLT | 212 | 1 |
+| GOODRA | 316 | 4 |
+| DRAMPA | 314 | 1 |
+| DRACOZOLT | 217 | 1 |
 | DURALUDON | 200 | 1 |
-| DRATINI | 175 | 0 |
+| TURTONATOR | 177 | 1 |
 
 ## electric
 
 | species | trainer battles | final teams |
 |---|---|---|
-| MANECTRIC | 1155 | 5 |
-| GALVANTULA | 870 | 5 |
+| MANECTRIC | 1202 | 5 |
+| GALVANTULA | 897 | 4 |
 | JOLTIK | 804 | 0 |
-| PIKACHU | 576 | 2 |
-| LUXRAY | 485 | 3 |
-| PAWMOT | 479 | 3 |
-| DEDENNE | 439 | 2 |
-| AMPHAROS | 355 | 2 |
+| PIKACHU | 610 | 2 |
+| PAWMOT | 501 | 3 |
+| LUXRAY | 498 | 3 |
+| DEDENNE | 495 | 2 |
+| AMPHAROS | 386 | 2 |
+| MORPEKO_FULL_BELLY | 356 | 1 |
 | ELECTRIKE | 340 | 0 |
 | PAWMO | 340 | 1 |
-| MORPEKO_FULL_BELLY | 327 | 1 |
-| ZEBSTRIKA | 296 | 1 |
-| EELEKTROSS | 261 | 7 |
+| EELEKTROSS | 327 | 7 |
+| ZEBSTRIKA | 309 | 1 |
 | ROTOM_WASH | 244 | 1 |
+| ROTOM | 235 | 1 |
 | TADBULB | 227 | 0 |
-| ROTOM | 226 | 1 |
 
 ## fairy
 
@@ -132,21 +132,21 @@ Per type: each species with the number of trainer battles it stood in the party 
 
 | species | trainer battles | final teams |
 |---|---|---|
-| CAMERUPT | 999 | 6 |
+| CAMERUPT | 1045 | 6 |
 | TORKOAL | 895 | 2 |
 | GROWLITHE | 890 | 0 |
-| TURTONATOR | 649 | 3 |
-| VULPIX | 594 | 1 |
+| TURTONATOR | 662 | 3 |
+| VULPIX | 603 | 1 |
 | NUMEL | 561 | 0 |
-| DELPHOX | 431 | 3 |
-| TYPHLOSION | 416 | 3 |
-| CHARIZARD | 355 | 2 |
-| SCOVILLAIN | 329 | 7 |
-| TALONFLAME | 292 | 3 |
+| DELPHOX | 440 | 3 |
+| TYPHLOSION | 429 | 3 |
+| CHARIZARD | 379 | 2 |
+| SCOVILLAIN | 373 | 7 |
+| TALONFLAME | 316 | 3 |
 | QUILAVA | 285 | 0 |
 | ORICORIO_BAILE | 254 | 1 |
+| BLAZIKEN | 246 | 1 |
 | ROTOM_HEAT | 238 | 1 |
-| BLAZIKEN | 237 | 1 |
 | BRAIXEN | 226 | 0 |
 
 ## flying
@@ -195,20 +195,20 @@ Per type: each species with the number of trainer battles it stood in the party 
 
 | species | trainer battles | final teams |
 |---|---|---|
-| GLOOM | 1331 | 3 |
-| NUZLEAF | 704 | 2 |
+| GLOOM | 1395 | 3 |
+| NUZLEAF | 746 | 2 |
 | ROSELIA | 681 | 0 |
-| TSAREENA | 552 | 3 |
-| SERPERIOR | 505 | 5 |
-| MEGANIUM | 448 | 3 |
-| RILLABOOM | 443 | 5 |
-| VILEPLUME | 440 | 2 |
+| TSAREENA | 571 | 3 |
+| SERPERIOR | 568 | 5 |
+| RILLABOOM | 506 | 5 |
+| MEGANIUM | 470 | 3 |
+| VILEPLUME | 444 | 2 |
+| BRELOOM | 435 | 2 |
 | BUDEW | 410 | 0 |
-| BRELOOM | 387 | 2 |
-| SCEPTILE | 325 | 2 |
-| SHIFTRY | 317 | 2 |
-| VENUSAUR | 264 | 6 |
-| DHELMISE | 257 | 1 |
+| SCEPTILE | 336 | 2 |
+| SHIFTRY | 321 | 2 |
+| VENUSAUR | 313 | 6 |
+| DHELMISE | 268 | 1 |
 | LOMBRE | 251 | 0 |
 | BAYLEEF | 216 | 0 |
 
@@ -217,17 +217,17 @@ Per type: each species with the number of trainer battles it stood in the party 
 | species | trainer battles | final teams |
 |---|---|---|
 | SANDSLASH | 1461 | 2 |
-| MUDSDALE | 1308 | 7 |
+| MUDSDALE | 1346 | 7 |
 | DUGTRIO | 1304 | 2 |
-| MAROWAK | 597 | 1 |
-| KROOKODILE | 442 | 3 |
+| MAROWAK | 602 | 1 |
+| KROOKODILE | 447 | 3 |
 | DIGLETT | 413 | 0 |
 | EXCADRILL | 359 | 2 |
-| HIPPOWDON | 319 | 2 |
+| HIPPOWDON | 347 | 2 |
+| STEELIX | 303 | 6 |
 | CUBONE | 282 | 0 |
-| STEELIX | 280 | 6 |
 | SANDSHREW | 267 | 0 |
-| GARCHOMP | 233 | 4 |
+| GARCHOMP | 243 | 4 |
 | HIPPOPOTAS | 232 | 0 |
 | MUDBRAY | 230 | 0 |
 | DUGTRIO_ALOLA | 216 | 1 |
@@ -300,21 +300,21 @@ Per type: each species with the number of trainer battles it stood in the party 
 
 | species | trainer battles | final teams |
 |---|---|---|
-| HYPNO | 1458 | 3 |
-| GRUMPIG | 1321 | 7 |
+| HYPNO | 1606 | 3 |
+| GRUMPIG | 1417 | 7 |
 | SPOINK | 526 | 0 |
-| MEOWSTIC_M | 402 | 2 |
+| MEOWSTIC_M | 454 | 2 |
+| REUNICLUS | 417 | 2 |
 | GARDEVOIR | 384 | 2 |
-| REUNICLUS | 366 | 3 |
-| ALAKAZAM | 341 | 2 |
+| ALAKAZAM | 369 | 2 |
 | DROWZEE | 339 | 0 |
 | SLOWPOKE_GALAR | 324 | 0 |
+| CHIMECHO | 323 | 5 |
 | HATTERENE | 317 | 3 |
-| CHIMECHO | 291 | 6 |
 | HATTREM | 272 | 0 |
+| GOTHITELLE | 255 | 2 |
 | MEDICHAM | 219 | 1 |
 | MEDITITE | 216 | 0 |
-| GOTHITELLE | 211 | 2 |
 | KIRLIA | 208 | 0 |
 
 ## rock
@@ -363,20 +363,20 @@ Per type: each species with the number of trainer battles it stood in the party 
 
 | species | trainer battles | final teams |
 |---|---|---|
-| AZUMARILL | 1328 | 5 |
-| GOLDUCK | 1151 | 6 |
-| POLIWHIRL | 727 | 1 |
+| AZUMARILL | 1355 | 5 |
+| GOLDUCK | 1196 | 6 |
+| POLIWHIRL | 727 | 0 |
 | PSYDUCK | 634 | 0 |
-| SWAMPERT | 503 | 3 |
-| FLOATZEL | 373 | 2 |
-| FERALIGATR | 366 | 2 |
-| BARBARACLE | 333 | 6 |
-| BLASTOISE | 302 | 2 |
+| SWAMPERT | 540 | 4 |
+| FERALIGATR | 392 | 3 |
+| FLOATZEL | 391 | 2 |
+| BARBARACLE | 352 | 6 |
+| BLASTOISE | 324 | 2 |
 | WUGTRIO | 272 | 0 |
 | LAPRAS | 234 | 1 |
+| GRENINJA | 233 | 2 |
 | MARSHTOMP | 226 | 0 |
-| GRENINJA | 215 | 2 |
+| DREDNAW | 215 | 1 |
 | MASQUERAIN | 202 | 0 |
-| DREDNAW | 197 | 1 |
-| POLIWAG | 178 | 0 |
+| GASTRODON_WEST | 182 | 1 |
 
