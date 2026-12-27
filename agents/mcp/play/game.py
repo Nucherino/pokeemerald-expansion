@@ -9,7 +9,7 @@ import re
 import struct
 from pathlib import Path
 
-from .common import FLAG_IDS, ITEM_IDS, ITEM_NAMES, MAP_FOLDERS, TRAINER_IDS, TRAINER_NAMES
+from .common import FLAG_IDS, ITEM_IDS, MAP_FOLDERS, TRAINER_IDS, TRAINER_NAMES
 from .maps import DYNAMIC, GYM_DOORS, LOCKED, SHUT, SKY_CRACKED, STORM_NOW, area, storm
 from .pokemon import ReadsPokemon
 from .screen import TEXT_BYTES, ReadsScreen
@@ -39,7 +39,7 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
          self.bm_status, self.main_state, self.clear_flag, self.type_count, self.level_up_at) = info[16:]
         # gItemsInfo's entry size: the room up to the next symbol, shared among the items (the table above has no entry for it).
         after = min(a for a in self.at.values() if a > self.at["gItemsInfo"])
-        self.item_size = (after - self.at["gItemsInfo"]) // (max(ITEM_NAMES) + 1)
+        self.item_size = (after - self.at["gItemsInfo"]) // ITEM_IDS["FIELD_ARROW"]  # (= ITEMS_COUNT: an id past the table)
         self.battle: dict | None = None  # the battle being fought, for battles.csv
         # The last text seen in the field and in battle, so each box is reported once.
         self.said = {name: self.e.read(self.at[name], TEXT_BYTES).split(b"\xff")[0] for name in ("gStringVar4", "gDisplayedStringBattle")}

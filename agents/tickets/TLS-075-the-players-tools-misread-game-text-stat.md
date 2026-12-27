@@ -31,3 +31,10 @@ the summary screen is open. An assertion each in the tools' checks.
 
 ## Log
 - Dec 27, text lead, round 4: filed.
+- Dec 27, coder: fixed in `agents/mcp/play/` (`common.py`, `screen.py`, `game.py`). Byte 0x77 reads as a space, 55-59 as
+  "POKéBLOCK"; ITEM_NAMES follows aliases (ORANGE MAIL and CHERI BERRY were numbers; no other item, move or graphic
+  number is unnamed; species: only 1573, SPECIES_EGG's marker). Same kind, found on the way: `{LV}`, `{LV_2}` ("met at
+  È6"), the other two-byte signs, the named arrows. A text of numbers alone is no text box (by its shape: the summary's
+  memory stays allocated after it closes). The "$" in the Hall of Fame is the male sign on screen, not the tools'
+  (added to `known_not_faults.md`). Check: `check_play.py`, check_reading. Not changed: `agents/sim` reads move and item
+  names without aliases, so it prints a number for 8 moves, ORANGE MAIL and CHERI BERRY.

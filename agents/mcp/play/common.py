@@ -25,7 +25,10 @@ def numbered(path: str, pattern: str) -> dict[int, str]:
 def counted(path: str, prefix: str) -> dict[int, str]:
     """A C enum's names by number, counting through the entries that give none (MOVE_HONE_CLAWS = MOVES_COUNT_GEN4)."""
     values, n = {}, 0
-    for name, value in re.findall(r"^\s+(\w+)(?: = (\w+))?,", source(path), re.M):
+    for enum, name, value in re.findall(r"^(enum)\b|^\s+(\w+)(?: = (\w+))?,", source(path), re.M):
+        if enum:  # each enum counts from 0: items.h's later ones gave numbers past the last item to "USE_MAIL"
+            n = 0
+            continue
         n = int(value) if value.isdigit() else values.get(value, n)
         values[name], n = n, n + 1
     names: dict[int, str] = {}
@@ -36,7 +39,8 @@ def counted(path: str, prefix: str) -> dict[int, str]:
 
 
 MOVE_NAMES = counted("include/constants/moves.h", "MOVE_")
-ITEM_NAMES = numbered("include/constants/items.h", r"^\s+ITEM_(\w+) = (\d+),")
+# (counted: ORANGE MAIL and CHERI BERRY are given by name, = FIRST_MAIL_INDEX, and read as "199" and "514", TLS-075)
+ITEM_NAMES = counted("include/constants/items.h", "ITEM_")
 ITEM_IDS = {name: number for number, name in ITEM_NAMES.items()}
 # Who each Mega Stone is for, by the names of the item and the species: {"VENUSAURITE": {"VENUSAUR"}, ...}
 MEGA_STONES: dict[str, set[str]] = {}
@@ -62,6 +66,14 @@ VAR_IDS = {n: int(v, 16) for n, v in re.findall(r"^#define (VAR_\w+)\s+(0x[0-9A-
 CHARS: dict[int, str] = {0xFE: "\n", 0xFA: "\n", 0xFB: "\n", 0x53: "PK", 0x54: "MN"}  # (the PKMN sign read as ウエ: a run filed it as garbled text)
 for _char, _code in re.findall(r"^'(.|\\.)'\s*= ([0-9A-F]{2})\s*$", source("charmap.txt"), re.M):
     CHARS.setdefault(int(_code, 16), _char)  # the first wins: the Latin letters come before the Japanese ones that share codes
+# Codes the Latin font draws otherwise than the Japanese letter the charmap names first (TLS-075): the blank that pads a
+# number (CHAR_SPACER: the summary's stats read as "ラ19 ラ14"), {POKEBLOCK}'s five glyphs, one word ("オカキクケ"), and the
+# other signs the charmap names (LV, the arrows, the zero-width space, French superscripts).
+CHARS.update({0x77: " ", 0x55: "POKéBLOCK", 0x56: "", 0x57: "", 0x58: "", 0x59: "", 0x34: "Lv", 0x38: "↓", 0x3A: "",
+              0x79: "↑", 0x7A: "↓", 0x7B: "←", 0x7C: "→", 0x2C: "ᵉʳ", 0x84: "ᵉ", 0xA0: "ʳᵉ"})
+# Signs of two bytes (F8 a button's picture, F9 an extra sign): read one byte at a time, "met at Lv6" was "met at È6".
+SYMBOLS = {(0xF9, 0x05): "Lv", (0xF9, 0x06): "PP", (0xF9, 0x07): "ID", (0xF9, 0x08): "No",
+           **{(0xF8, number): button for number, button in enumerate(("A", "B", "L", "R", "START", "SELECT"))}}
 STEPS = {"U": (0, -1, "NORTH"), "D": (0, 1, "SOUTH"), "L": (-1, 0, "WEST"), "R": (1, 0, "EAST")}
 BUTTON = {"U": "UP", "D": "DOWN", "L": "LEFT", "R": "RIGHT"}
 OPPOSITE = {"NORTH": "SOUTH", "SOUTH": "NORTH", "EAST": "WEST", "WEST": "EAST"}
@@ -74,6 +86,9 @@ def decode(data: bytes) -> str:
         byte = data[i]
         if byte == 0xFC:  # a control code (colour, pause…): skip it and its arguments
             i += 1 + {1: 1, 2: 1, 3: 1, 4: 3, 5: 1, 6: 1, 8: 1, 0xB: 2, 0x10: 2, 0x11: 1, 0x12: 1, 0x13: 1, 0x14: 1}.get(data[i + 1] if i + 1 < len(data) else 0, 0)
+        elif byte in (0xF8, 0xF9):
+            i += 1
+            out.append(SYMBOLS.get((byte, data[i] if i < len(data) else 0), ""))
         else:
             out.append(CHARS.get(byte, ""))
         i += 1

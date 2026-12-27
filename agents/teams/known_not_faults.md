@@ -57,3 +57,8 @@ Checked in round 3 (tag r3x54, Dec 26):
 - Archie in the Oceanic Museum: "you simps are held up by a mere child?": Emerald's own line.
 - "LT. SURGE: WINONA's team is FLYING-type" (WHITNEY, BUGSY and so on) after a lost Gym fight: the player's mentor
   speaking about that Leader, not a wrong speaker name.
+
+Checked in round 4 (tag r4, Dec 27):
+
+- A "$" after a name in the Hall of Fame ("Scolipede/Scolipede$"): the male sign, which the record view draws against
+  the species (Emerald's own layout); at the screen's size it reads as "$". The female sign stands there too.

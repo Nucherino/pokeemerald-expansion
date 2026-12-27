@@ -93,8 +93,9 @@ class ReadsScreen:
                     return f"(In braille) {BRAILLE[raw]}"
                 text = decode(raw + b"\xff")
                 # (the move menu's labels pass through the same buffer; "BADGES" is what the CONTINUE screen leaves in it,
-                # read as a line by the first walk, which it stopped, TLS-062)
-                return None if text.startswith("PP ") or text == "BADGES" or len(text) < 3 else text
+                # read as a line by the first walk, which it stopped, TLS-062. Numbers alone, or PP and numbers, are a column of
+                # the summary's stats, which it composes there: told by their shape, as they stay after it closes, TLS-075)
+                return None if text.startswith("PP ") or text == "BADGES" or len(text) < 3 or re.fullmatch(r"(PP)?[\d /]+", text) else text
         return None
 
     def evolving(self) -> tuple[int, int] | None:

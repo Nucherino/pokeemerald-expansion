@@ -5,7 +5,8 @@
 """Check the playthrough tools (play_tools.py) the way an agent uses them: uv run tests/play/check_play.py
 From the save at Birch's bag it picks Fire, wins the first battle with `battle`, answers the two
 questions, leaves the lab by its mat, walks to Route 101, travels to Oldale with `go`, heals, saves, asks
-the shop what it sells, stops and resumes. It first checks the route planner on the maps alone, then, on the
+the shop what it sells, stops and resumes. It first checks, without the emulator, the route planner on the maps
+alone and how the game's text and names are read (check_reading), then, on the
 game it saved, `use_item` with Rare Candies, `fly`, a battle with three moves and `catch` (check_bag), then, on
 saves/cable-car.sav, `go` from Mt. Chimney's cable car station (check_cable_car), `catch` when the lead faints
 and who `battle` "auto" says fainted (check_faint), what `catch` says when it did not weaken (check_weaken), a lost or
@@ -35,6 +36,7 @@ import struct
 import sys
 import tempfile
 from pathlib import Path
+from types import SimpleNamespace
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "agents" / "mcp"))
 sys.path.append(str(Path(__file__).resolve().parents[2] / "agents" / "players"))  # bosses.py, the tracker
@@ -89,6 +91,36 @@ def check_planner() -> None:
     bridge, tile = play_tools.area("VictoryRoad_B2F"), (35, 19)
     path, face, exact = bridge.route(tile, 3, tile, False, {tile}, set(), all_moves, level=4)
     assert exact and path and face, (path, face, exact)
+
+
+def check_reading() -> None:
+    """Text the game shows right reaches the player so (TLS-075), without the emulator: the name maps and the decoder."""
+    from play.common import ITEM_IDS, decode
+    from play.screen import ReadsScreen
+    # a name for every number: ORANGE MAIL and CHERI BERRY, given by name in items.h, were "199" and "514"
+    assert (ITEM_NAMES[199], ITEM_NAMES[514]) == ("ORANGE_MAIL", "CHERI_BERRY")
+    for names, end in ((ITEM_NAMES, ITEM_IDS["FIELD_ARROW"]), (MOVE_NAMES, max(MOVE_NAMES))):
+        assert not [n for n in range(end) if n not in names], [n for n in range(end) if n not in names]
+    for raw, text in (("7777a2aaff", "19"), ("5556575859ff", "POKéBLOCK"), ("f905a7ff", "Lv6"), ("34a7ff", "Lv6"), ("bbffbcff", "A")):
+        assert decode(bytes.fromhex(raw)) == text, (raw, decode(bytes.fromhex(raw)))
+
+    class Field(ReadsScreen):
+        """The field's text buffer holding `raw`, whatever screen is up."""
+        def __init__(self, raw: str):
+            self.at, self.said = {"gStringVar4": 0}, {"gStringVar4": b""}
+            self.e = SimpleNamespace(read=lambda at, length: bytes.fromhex(raw + "ff"))
+
+        def in_battle(self) -> bool:
+            return False
+
+        def screen(self) -> str:
+            return "MainCB2"
+
+    # the summary's stats are no text box (they came as "ラ19 ラ14 ラ21"): a right column, a left one with its HP, a move's PP
+    for raw in ("77a2aafe77a2a5fe77a3a2", "77a5a4baa2a1a5fe777777a2aafe777777a2a5", "f906a2a6baa2a6"):
+        assert Field(raw).new_text() is None, Field(raw).new_text()
+    assert Field("c6e3e2d9e0ed").new_text() == "Lonely"  # words are
+    print("ok: stats, POKéBLOCK, Lv and every item and move are read as the screen shows them")
 
 
 def continued(run: str, save: Path) -> tuple:
@@ -1245,6 +1277,7 @@ def check_tools() -> None:
 
 async def main() -> None:
     check_planner()
+    check_reading()
     server = StdioServerParameters(command="uv", args=["run", "--quiet", "agents/mcp/mcp_server.py"],
                                    cwd=REPO, env={"DISPLAY": os.environ.get("DISPLAY", ":0")})
     async with stdio_client(server) as (read, write), ClientSession(read, write) as session:
