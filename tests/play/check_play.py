@@ -6,7 +6,8 @@
 From the save at Birch's bag it picks Fire, wins the first battle with `battle`, answers the two
 questions, leaves the lab by its mat, walks to Route 101, travels to Oldale with `go`, heals, saves, asks
 the shop what it sells, stops and resumes. It first checks, without the emulator, the route planner on the maps
-alone and how the game's text and names are read (check_reading), then, on the
+alone, how the game's text and names are read (check_reading) and that Ninjask and Shedinja keep a party number
+each (check_numbers), then, on the
 game it saved, `use_item` with Rare Candies, `fly`, a battle with three moves and `catch` (check_bag), then, on
 saves/cable-car.sav, `go` from Mt. Chimney's cable car station (check_cable_car), `catch` when the lead faints
 and who `battle` "auto" says fainted (check_faint), what `catch` says when it did not weaken (check_weaken), a lost or
@@ -121,6 +122,46 @@ def check_reading() -> None:
         assert Field(raw).new_text() is None, Field(raw).new_text()
     assert Field("c6e3e2d9e0ed").new_text() == "Lonely"  # words are
     print("ok: stats, POKéBLOCK, Lv and every item and move are read as the screen shows them")
+
+
+def check_numbers() -> None:
+    """Shedinja has its Ninjask's personality value and trainer id: each keeps its own party number (TLS-081), without
+    the emulator."""
+    import mcp_server as gba
+    from play import pokemon
+    pokemon.gba = gba
+    species = {name: number for number, name in gba.SPECIES_NAMES.items()}
+
+    def slot(name: str, personality: int) -> bytes:
+        """A party slot, encrypted as the game holds it (a multiple of 24: the four blocks in their own order)."""
+        words = [word ^ personality ^ 7 for word in (species[name], *[0] * 11)]
+        return struct.pack("<II11xB12x12I20x", personality, 7, 2, *words)
+
+    class Party(pokemon.ReadsPokemon):
+        """A party of these, in this order; the battle's numbers are those of its start (`roster`)."""
+        def __init__(self, *mons: bytes):
+            self.at, self.fight, self.roster = {"gParties": 0}, False, []
+            self.e = SimpleNamespace(read=lambda at, length: b"".join(mons).ljust(length, b"\0"))
+
+        def in_battle(self) -> bool:
+            return self.fight
+
+    def numbers(g: Party) -> list[tuple[int, str]]:
+        return [(number, m["name"]) for number, m in g.team()]
+
+    other, ninjask, shedinja = slot("HERACROSS", 24), slot("NINJASK", 48), slot("SHEDINJA", 48)
+    wanted = [(1, "HERACROSS"), (2, "NINJASK"), (3, "SHEDINJA")]
+    g = Party(other, ninjask, shedinja)
+    assert numbers(g) == wanted, numbers(g)
+    start = [m["id"] for m in g.party()]
+    g = Party(shedinja, other, ninjask)  # Shedinja is out: the game lists it first while its party screen is open
+    g.fight, g.roster = True, start
+    assert numbers(g) == wanted, numbers(g)
+    g = Party(slot("STEELIX", 72), other)
+    g.fight, g.roster = True, [m["id"] for m in g.party()]
+    g.e = Party(other, slot("STEELIX_MEGA", 72)).e  # it Mega Evolved, and another species is the same one still
+    assert numbers(g) == [(1, "STEELIX_MEGA"), (2, "HERACROSS")], numbers(g)
+    print("ok: Ninjask and Shedinja keep a number each, a Mega keeps its own")
 
 
 def continued(run: str, save: Path) -> tuple:
@@ -1278,6 +1319,7 @@ def check_tools() -> None:
 async def main() -> None:
     check_planner()
     check_reading()
+    check_numbers()
     server = StdioServerParameters(command="uv", args=["run", "--quiet", "agents/mcp/mcp_server.py"],
                                    cwd=REPO, env={"DISPLAY": os.environ.get("DISPLAY", ":0")})
     async with stdio_client(server) as (read, write), ClientSession(read, write) as session:

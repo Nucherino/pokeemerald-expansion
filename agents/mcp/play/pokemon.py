@@ -41,7 +41,10 @@ class ReadsPokemon:
         species = struct.unpack_from("<H", growth)[0] & 0x7FF
         moves = [m & 0x7FF for m in struct.unpack_from("<4H", attacks)]
         hp, max_hp = struct.unpack_from("<HH", slot, 86)
-        return {"id": (personality, ot_id), "species": species, "name": gba.SPECIES_NAMES.get(species, f"species {species}"), "egg": bool(slot[19] & 4),
+        name = gba.SPECIES_NAMES.get(species, f"species {species}")
+        # "id" tells them apart while the party is reordered. Shedinja is a copy of its Ninjask (personality and trainer
+        # id), so whether it is one is part of it (TLS-081). Not the species: a Mega is another, and the same Pokémon.
+        return {"id": (personality, ot_id, name == "SHEDINJA"), "species": species, "name": name, "egg": bool(slot[19] & 4),
                 "level": slot[84], "hp": hp, "max_hp": max_hp, "status": struct.unpack_from("<I", slot, 80)[0],
                 "item": struct.unpack_from("<I", growth)[0] >> 16 & 0x3FF,
                 "moves": [(m, attacks[8 + i] & 0x7F) for i, m in enumerate(moves) if m]}

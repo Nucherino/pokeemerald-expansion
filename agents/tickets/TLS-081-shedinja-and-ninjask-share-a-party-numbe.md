@@ -20,3 +20,7 @@ Key party members by personality and species (or slot) wherever numbers are give
 ## Log
 
 - tools lead, round 4: filed. Evidence: bug-average-2-r4s, `state` replies from session 3 on (17 replies) and its bug notes at 1:44, 1:57, 2:46, 3:06. `agents/mcp/play/pokemon.py` builds `id` from `(personality, ot_id)`.
+- Dec 27, coder: a member's `id` is (personality, OT id, is it Shedinja) in `agents/mcp/play/pokemon.py`; every place
+  that gives or matches numbers uses it. Not the species itself: a Mega Evolution changes it mid-battle. Check:
+  `check_play.py`, check_numbers (no emulator); it lists 1, 2, 2 without the change. Also tried on bug-average-2-r4s's save, both taken from the PC:
+  `pc`, `lead` and the list name the right one.
