@@ -1181,7 +1181,7 @@ class Run:
         institute, hidden_aqua = self.var(VAR_WEATHER_INSTITUTE_STATE), self.flag(aqua)
         self.var(VAR_WEATHER_INSTITUTE_STATE, 1)
         self.set_flag(aqua)
-        self.set_flag(flag_ids("FLAG_RECEIVED_CASTFORM")["FLAG_RECEIVED_CASTFORM"])  # or he hands it over first
+        self.castform_gift()  # first: until he has given it, that is all he talks of
         # The weather scientist's storm, on land and at sea: the last box says that it waits for the player.
         for flag in ("FLAG_DEFEATED_GROUDON", "FLAG_DEFEATED_KYOGRE"):
             self.set_flag(ROAD[flag], False)
@@ -1214,6 +1214,28 @@ class Run:
                 self.problems.append("Prof. Birch's study: the scene was not recorded")
         self.encounter("rival-rematch", "LittlerootTown_ProfessorBirchsLab", (5, 10), False, {0x40D3: 6}, False)  # VAR_DEX_UPGRADE_JOHTO_STARTER_STATE
         self.set_flag(PEOPLE["FLAG_SYS_GAME_CLEAR"], False)
+
+    def castform_gift(self) -> None:
+        """The scientist's CASTFORM: a type that can't use it then hears that the exchange aide takes it (TXT-030)."""
+        received = flag_ids("FLAG_RECEIVED_CASTFORM")["FLAG_RECEIVED_CASTFORM"]
+        self.set_flag(received, False)
+        count = len(self.party())
+        self.emu.write(self.emu.symbols["gStringVar4"], b"\xff")
+        self.warp("ROUTE119_WEATHER_INSTITUTE_2F", (5, 6))
+        self.press("LEFT", hold=2, release=12)
+        self.press("LEFT", hold=2, release=12)  # the first turn can be missed
+        self.emu.command("wait 30")
+        self.press("A", release=20)
+        self.read_text("castform", 14)  # B: no nickname
+        self.finish_scene("castform")
+        said = decode(self.emu.read(self.emu.symbols["gStringVar4"], 600))
+        words = "go ahead and take it." if self.type == "NORMAL" else "and gives you one that is."
+        if not squash(said).endswith(squash(words)):
+            self.problems.append(f"castform: the talk ends {said[-90:]!r}, not on {words!r}")
+        if not self.flag(received):
+            self.problems.append("castform: the gift was not given")
+        self.emu.write(self.emu.symbols["gParties"] + count * gba.POKEMON_SIZE, bytes(gba.POKEMON_SIZE))  # NORMAL's joined the party
+        self.emu.write(self.emu.symbols["gPartiesCount"], bytes([count]))
 
     def petalburg_gift(self) -> None:
         """The aide in Petalburg gives the thin types one Pokémon for nothing, once, before the first Badge; the others

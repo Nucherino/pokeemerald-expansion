@@ -121,6 +121,11 @@ Route119_WeatherInstitute_2F_EventScript_ReceivedCastformFanfare::
 Route119_WeatherInstitute_2F_EventScript_ExplainCastform::
 	msgbox Route119_WeatherInstitute_2F_Text_PokemonChangesWithWeather, MSGBOX_DEFAULT
 	setflag FLAG_RECEIVED_CASTFORM
+	@ Monotype: CASTFORM is a NORMAL type, so anyone else is told what it is still good for
+	goto_if_eq VAR_MONOTYPE, TYPE_NONE, Route119_WeatherInstitute_2F_EventScript_ExplainCastformEnd
+	goto_if_eq VAR_MONOTYPE, TYPE_NORMAL, Route119_WeatherInstitute_2F_EventScript_ExplainCastformEnd
+	msgbox Route119_WeatherInstitute_2F_Text_ExchangeCastform, MSGBOX_DEFAULT
+Route119_WeatherInstitute_2F_EventScript_ExplainCastformEnd:
 	release
 	end
 
@@ -297,6 +302,14 @@ Route119_WeatherInstitute_2F_Text_PokemonChangesWithWeather:
 	.string "to the weather conditions.\p"
 	.string "There're plenty of them in the\n"
 	.string "INSTITUTE--go ahead and take it.$"
+
+Route119_WeatherInstitute_2F_Text_ExchangeCastform:
+	.string "Oh, but CASTFORM won't fight beside\n"
+	.string "your type, will it?\p"
+	.string "The exchange aide in any POKéMON\n"
+	.string "CENTER takes three POKéMON in the PC\l"
+	.string "that aren't your type, this one too,\l"
+	.string "and gives you one that is.$"
 
 Route119_WeatherInstitute_2F_Text_ChangingWeatherRidiculous:
 	.string "I've been researching rain for many\n"

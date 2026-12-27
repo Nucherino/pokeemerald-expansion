@@ -19,3 +19,5 @@ For a player whose type is not Normal, one added line from the scientist after t
 
 ## Log
 - Dec 27: the owner said yes ("Build J and K, draw M for me").
+- Dec 27: built. After the gift, a type other than Normal (and not TYPE_NONE) hears that the exchange aide takes CASTFORM with two more from the PC; story check `p` now plays the gift.
+- Checks: story check qpr NORMAL (base text) and FIRE (new line) 2/2 clean, boxes looked at; Monotype tests 120/120.
