@@ -2777,6 +2777,7 @@ static void BattleStartClearSetData(void)
     memset(&gSideTimers, 0, sizeof(gSideTimers));
     memset(&gBattleResults, 0, sizeof(gBattleResults));
     MonotypeResetKnockouts(); // Monotype: counted per foe, for the mentor after a lost Gym fight
+    MonotypeFeelReset();
     ClearSetBScriptingStruct();
 
     for (i = 0; i < MAX_BATTLERS_COUNT; i++)

@@ -534,6 +534,7 @@ static void AnimTask_MegaRevealStep(u8 taskId)
         m4aMPlayStop(&gMPlayInfo_SE1); // the charge's sounds: the burst cuts them off
         m4aMPlayStop(&gMPlayInfo_SE2);
         PlaySE12WithPanning(SE_M_EXPLOSION, BattleAnimAdjustPanning(SOUND_PAN_ATTACKER));
+        MonotypeMegaBeat(gBattleAnimAttacker, BattleAnimAdjustPanning(SOUND_PAN_ATTACKER));
         for (i = 0; i < 12; i++)
             CreateMegaSpark(x, y, i * 256 / 12 + 8, i & 1 ? 160 : 115, 34);
     }

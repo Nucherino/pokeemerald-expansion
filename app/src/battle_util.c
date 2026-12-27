@@ -11418,6 +11418,7 @@ void SetValuesOnFaint(enum BattlerId battler)
             gBattleResults.opponentFaintCounter++;
         gBattleResults.lastOpponentSpecies = GetMonData(GetBattlerMon(battler), MON_DATA_SPECIES);
         gSideTimers[B_SIDE_OPPONENT].retaliateTimer = 2;
+        MonotypeTryLastStand(); // Monotype: in a double battle the boss's last one may be out already
     }
 }
 

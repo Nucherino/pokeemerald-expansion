@@ -2841,6 +2841,8 @@ static void Cmd_switchinanim(void)
 
     BtlController_EmitSwitchInAnim(battler, B_COMM_TO_CONTROLLER, gBattlerPartyIndexes[battler], cmd->dontClearTransform, shouldClearSub);
     MarkBattlerForControllerExec(battler);
+    if (!IsOnPlayerSide(battler))
+        MonotypeTryLastStand(); // Monotype: a boss's last Pokemon brings new music
 
     gBattlescriptCurrInstr = cmd->nextInstr;
 

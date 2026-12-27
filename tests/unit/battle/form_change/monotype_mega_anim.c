@@ -1,5 +1,6 @@
 #include "global.h"
 #include "battle_anim.h"
+#include "monotype.h"
 #include "constants/battle_anim.h"
 #include "test/battle.h"
 
@@ -23,6 +24,7 @@ DOUBLE_BATTLE_TEST("Monotype: the Mega Evolution animation leaves the field as i
         EXPECT_EQ(playerLeft->species, SPECIES_VENUSAUR_MEGA);
         EXPECT_EQ(opponentLeft->species, SPECIES_METAGROSS_MEGA);
         EXPECT_EQ(gLoadFail, FALSE);
+        EXPECT_EQ(gMonotypeFeel.megaBeats, 1); // the player's Mega Evolution alone has the thud
         EXPECT_EQ(GetSpriteTileStartByTag(ANIM_TAG_MEGA_SYMBOL), 0xFFFF);
         EXPECT_EQ(gBattle_BG3_X, 0);
         EXPECT_EQ(gBattle_BG3_Y, 0);

@@ -210,6 +210,19 @@ void BS_SetMonotypeRevengeLine(void);
 const u8 *GetMonotypeGymLeaderName(u32 gym);
 u32 GetMonotypeMentorGfx(u32 type);
 u32 GetMonotypeGymTmChoice(u32 type, u32 gym, u32 i);
+// monotype/feel.c: the hit, the last stand, the Mega Evolution's thud
+struct MonotypeFeel // what this battle has done; also for the tests
+{
+    u8 jolts;
+    u16 joltColor;
+    u16 lastStandSong; // 0 until the boss is down to one
+    u8 megaBeats;
+};
+extern struct MonotypeFeel gMonotypeFeel;
+void MonotypeFeelReset(void);
+void MonotypeSuperHit(enum BattlerId attacker, enum Move move, u32 hit);
+void MonotypeTryLastStand(void);
+void MonotypeMegaBeat(enum BattlerId battler, s8 pan);
 // monotype/teams.c
 u32 MonotypeBuildTeam(struct Pokemon *party, u32 type, u32 badges, u32 level, u32 partySize, u32 style, bool32 items, u32 seed);
 u32 MonotypeBuildPlayerTeam(struct Pokemon *party, u32 type, u32 badges, u32 level, u32 partySize, u32 style, bool32 items, u32 seed, bool32 carry, u32 sure);

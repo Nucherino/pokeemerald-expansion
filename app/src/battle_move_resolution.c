@@ -13,6 +13,7 @@
 #include "battle_anim_scripts.h"
 #include "item.h"
 #include "battle_controllers.h"
+#include "monotype.h"
 #include "move.h"
 #include "test_runner.h"
 #include "overworld.h"
@@ -3089,6 +3090,8 @@ static enum CancelerResult CancelerEffectivenessSound(struct BattleCalcValues *c
 
 static enum CancelerResult CancelerHitAnimation(struct BattleCalcValues *cv)
 {
+    u32 hit = 0; // Monotype: who is hit, for the jolt of a super effective one
+
     for (enum BattlerId battlerDef = 0; battlerDef < gBattlersCount; battlerDef++)
     {
         if (ShouldSkipBattlerForDamage(cv->battlerAtk, battlerDef))
@@ -3099,8 +3102,11 @@ static enum CancelerResult CancelerHitAnimation(struct BattleCalcValues *cv)
         {
             BtlController_EmitHitAnimation(battlerDef, B_COMM_TO_CONTROLLER);
             MarkBattlerForControllerExec(battlerDef);
+            if (!DoesBattlerNegateDamage(battlerDef, cv->abilities[battlerDef], cv->move))
+                hit |= 1u << battlerDef;
         }
     }
+    MonotypeSuperHit(cv->battlerAtk, cv->move, hit);
 
     return CANCELER_RESULT_RUN_SCRIPT_AND_INCREMENT;
 }

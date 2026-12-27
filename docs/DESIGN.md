@@ -219,6 +219,27 @@ and sparser. The effect goes away while a move or any other battle animation pla
 animation has every sprite, tile and palette it had before; it costs one sprite and 96 tiles for each own Pokémon and one
 palette for both.
 
+**Hits you can feel, music that turns** (`app/src/monotype/feel.c`; the owner's pick). With BATTLE SCENE off there is
+none of it, so the simulator's battles have none either, and nothing waits for it.
+
+- The player's own super effective hit on a foe: as the foe starts to blink, the field and the Pokémon jolt sideways
+  and the field (not the Pokémon or the health boxes) is tinted the move's type's colour, for a sixth of a second. A move
+  that strikes several times does it on its first strike only. A partner trainer's hits and the foe's have none.
+- A boss with one Pokémon left, and that one out (in a double battle it may be out already): the music changes to the
+  theme one step above the one the fight had, once. Victory music and the low HP beeping are as ever.
+
+  | Boss | Fought to | The last one |
+  |---|---|---|
+  | Gym Leaders, rematches too | Gym Leader | Frontier Brain |
+  | May or Brendan, Wally, Steven | rival (Wally: trainer) | Elite Four |
+  | Maxie, Archie | Aqua and Magma leader | Groudon and Kyogre |
+  | Elite Four | Elite Four | Champion |
+  | Champion | Champion | FireRed's Champion |
+
+  The admins have none.
+- The player's Mega Evolution has one low thud under the burst's explosion (the sound of walking into a wall, louder and
+  three semitones down).
+
 While the Mega trigger shows in the move menu, a
 START MEGA tab in the style of the L MOVE INFO tab stands on it, so the screen says which button to press; the mark
 gets its colours on START. For a double battle's second Pokémon the tab stands beside the mark, to its left, where the
