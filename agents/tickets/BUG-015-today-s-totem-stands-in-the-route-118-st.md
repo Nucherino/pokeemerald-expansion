@@ -19,3 +19,5 @@ Reproduce: Route 118 with the storm on its west side and the den open (3 Badges,
 Hide the totem while `VAR_ABNORMAL_WEATHER_LOCATION` is `ABNORMAL_WEATHER_ROUTE_118_WEST`, or never send the storm to that mouth. Check too that clearing the storm does not wipe the den's cave from the map (not checked).
 
 ## Log
+- Fixed: the den's cave mouth (drawn at 9,5-6) is the storm's west Terra Cave mouth; the totem moved to (9,8), and the storm's end now leaves the cave mouth drawn instead of bare rock. One den only; no guardian or other hack object is on a storm tile.
+- Checks: make; make check TESTS=Monotype 118/118 (full make check stopped, machine too loaded); story_check --scenes x NORMAL (new step: fails on the old build, clean now); smoke 55/55; pictures looked at (the totem's sprite hides a player standing right behind it, at 9,7). Full story check not run.

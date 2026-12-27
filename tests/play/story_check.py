@@ -45,6 +45,7 @@ SCENE_BADGES = (0, 1, 2, 5, 6, 8)  # sSceneBadges, src/monotype/mentor.c
 VAR_MONOTYPE_MENTOR, VAR_MONOTYPE_TRIALS, VAR_REPEL_STEP_COUNT, VAR_PETALBURG_GYM_STATE = 0x4091, 0x409B, 0x4021, 0x4085
 VAR_DAYS = 0x4040  # the day the daily events last ran for
 VAR_ABNORMAL_WEATHER_LOCATION, VAR_WEATHER_INSTITUTE_STATE = 0x4037, 0x40B3  # the storm's place: 0 none, 1-8 land, 9-16 sea
+VAR_SHOULD_END_ABNORMAL_WEATHER, STORM_ROUTE_118_WEST = 0x4039, 8
 
 
 def source(path: str) -> str:
@@ -1252,6 +1253,29 @@ class Run:
         for badge, on in enumerate(badges):
             self.set_flag(self.badge_flag + badge, on)
 
+    def den_in_a_storm(self) -> None:
+        """The legendary storm opens its west cave on Route 118 in the den's own mouth: the waiting totem leaves the
+        way in free (BUG-015), and the storm's end leaves the den's cave drawn there, not bare rock."""
+        area = MapData("Route118")
+        x, y = min((w["x"], w["y"]) for w in json.loads(source("data/maps/Route118/map.json"))["warp_events"])
+        self.var(VAR_ABNORMAL_WEATHER_LOCATION, STORM_ROUTE_118_WEST)
+        self.warp("ROUTE118", (x, y + 1))
+        self.shot("den-storm")
+        self.press("UP", hold=16, release=200)
+        if self.map() != MAPS["TERRA_CAVE_ENTRANCE"]:
+            self.problems.append("totem den: the storm's cave cannot be entered while the totem waits")
+        self.var(VAR_SHOULD_END_ABNORMAL_WEATHER, 1)
+        self.warp("ROUTE118", (x, y + 1))
+        self.finish_scene("the storm's end by the den")
+        self.shot("den-storm-over")
+        width, tiles = self.u32("gBackupMapLayout"), self.u32("gBackupMapLayout", 8)
+        for row in (y - 1, y):  # +7: the map's border around it (MAP_OFFSET)
+            now, = struct.unpack("<H", self.emu.read(tiles + 2 * ((row + 7) * width + x + 7), 2))
+            drawn, = struct.unpack_from("<H", area.blocks, 2 * (row * area.width + x))
+            if now & 0x3FF != drawn & 0x3FF or not now & 0xC00:
+                self.problems.append(f"totem den: after the storm the cave mouth is gone at {(x, row)}")
+        self.var(VAR_ABNORMAL_WEATHER_LOCATION, 0)
+
     def systems(self) -> None:
         """Petalburg's gift, P7: the totem den's daily fight on Route 118, then the exchange center's aide."""
         # The steps below read "once a day" flags. The game clears them when its clock passes midnight, and on a slow
@@ -1278,10 +1302,12 @@ class Run:
             self.set_flag(self.badge_flag + badge)
         self.set_flag(PEOPLE["FLAG_DAILY_TOTEM_DEN"], False)
         totem = next(o for o in json.loads(source("data/maps/Route118/map.json"))["object_events"] if o["script"] == "Common_EventScript_DenTotem")
-        if self.talk("den-sign", "Route118", (totem["x"] + 1, totem["y"] + 1), 5):
+        sign = next((b["x"], b["y"]) for b in json.loads(source("data/maps/Route118/map.json"))["bg_events"] if b.get("script") == "Route118_EventScript_DenSign")
+        if self.talk("den-sign", "Route118", sign, 5):
             self.said_type("the totem den's sign")
         if self.talk("den-mentor", "Route118", mentor, 4):  # without a Bottle Cap the mentor explains Hyper Training
             self.said_type("the mentor at the den")
+        self.den_in_a_storm()
         self.warp("ROUTE118", (totem["x"], totem["y"] + 1))
         self.press("UP", hold=2, release=12)
         self.press("UP", hold=2, release=12)

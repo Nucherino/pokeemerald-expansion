@@ -256,8 +256,9 @@ AbnormalWeather_EventScript_CleanupRoute118East::
 	return
 
 AbnormalWeather_EventScript_CleanupRoute118West::
-	setmetatile 9, 5, METATILE_General_RockWall_RockBase, TRUE
-	setmetatile 9, 6, METATILE_General_RockWall_GrassBase, TRUE
+	@ Monotype: this mouth is the totem den's too (drawn in the layout), so it stays, shut, when the storm ends
+	setmetatile 9, 5, METATILE_General_CaveEntrance_Top, TRUE
+	setmetatile 9, 6, METATILE_General_CaveEntrance_Bottom, TRUE
 	return
 
 AbnormalWeather_EventScript_CleanupRoute105North::
