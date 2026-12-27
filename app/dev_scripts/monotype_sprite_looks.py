@@ -15,12 +15,9 @@ no rim, as in the summary. No battle boxes, and no screen filter.
 only changed in the colour slots named in "shiny" (a copy of another shiny colour, or a colour), but the
 touches show on shiny ones too, since the pictures are shared. Apply to a clean tree: the touches are written for today's pixels.
 
-The owner's picks of Dec 26 are in the game (IN_GAME below): those eight are no longer drawn or applied, since
-their looks were written for the pictures as they were before. The other 24 stay as they are in the game; their
-looks stay here.
-
-Alolan Dugtrio (SPR-012) waits for the owner's pick: `--apply dugtrio_alola A`, `B` or `C` writes it. Its sheet is
-wider: the plain picture, two battlefields with the rim of each type that fields it, and the ordinary Dugtrio beside.
+The owner's picks of Dec 26, and Alolan Dugtrio's back (SPR-012, look C, Dec 27), are in the game (IN_GAME
+below): those nine are no longer drawn or applied, since their looks were written for the pictures as they were
+before. The other 24 stay as they are in the game; their looks stay here.
 
 Needs Pillow. The build does not run this.
 """
@@ -257,7 +254,8 @@ GLINT = ["..9..", "..9..", "99D99", "..9..", "..9.."]
 GLINT_SMALL = [".9.", "9D9", ".9."]
 
 # In the game since the owner's picks of Dec 26: species -> the look that was applied.
-IN_GAME = {"dugtrio": "C", "beartic": "B", "dusclops": "B", "abomasnow": "A", "snover": "A", "avalugg": "A", "graveler": "A", "duskull": "A"}
+IN_GAME = {"dugtrio": "C", "beartic": "B", "dusclops": "B", "abomasnow": "A", "snover": "A", "avalugg": "A", "graveler": "A", "duskull": "A",
+           "dugtrio_alola": "C"}
 
 LOOKS = {
     "dugtrio": {"name": "Dugtrio", "type": "GROUND", "best": "B", "variants": [
