@@ -18,3 +18,5 @@ In the Totem Den a plain `fadescreen` around the totem's fight left the shaded m
 See it first (a picture before and after a guardian's fight in Petalburg Woods). If it shows, use the fade that keeps the weather's shade in those scripts, and add a story-check step as the den has.
 
 ## Log
+- Seen in Petalburg Woods (BUG's first guardian): darker after the fight. No change seen in fog (Rusturf Tunnel, Mt. Pyre) or on Route 119 by day; the Abandoned Ship's guardians stand on the deck, which has no weather. The mentor's own fades run only in Pokémon Centers (no weather): left.
+- Fixed: the guardian's and the practice fight's fades are `fadescreenswapbuffers`. The story check's trial scene now compares a shaded place's colours after the fight with a fresh visit (failed before the fix). Not seen: a rainy or night-time route.

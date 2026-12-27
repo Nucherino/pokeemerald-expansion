@@ -518,6 +518,11 @@ class Run:
         party = self.party()
         if len(party) != min(before + 1, 6) and before < 6:
             self.problems.append(f"trial {stage + 1}: {species} did not join: {party}")
+        if area.json["weather"] == "WEATHER_SHADE":  # a plain fadescreen put the shade on twice (BUG-016)
+            after = self.map_colours()
+            self.warp(map_name, spot)
+            if self.map_colours() != after:
+                self.problems.append(f"trial {stage + 1} ({species} at {map_name}): the place was left in other colours (its shade, put on twice)")
 
     def practice(self, label: str, species: str, advance: str) -> None:
         """The mentor's practice fight (src/monotype/practice.c): the guardian alone with its stone, START for the Mega

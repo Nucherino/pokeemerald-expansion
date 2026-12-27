@@ -67,10 +67,10 @@ Common_EventScript_TrialGuardianJoins:
 	call_if_eq VAR_RESULT, MON_GIVEN_TO_PC, Common_EventScript_TrialGuardianToPC
 Common_EventScript_TrialPassed:
 	special SetMonotypeTrialBattle
-	fadescreen FADE_TO_BLACK
+	fadescreenswapbuffers FADE_TO_BLACK @ (a plain fadescreen leaves a shaded place in twice its shade)
 	removeobject VAR_LAST_TALKED
 	setflag FLAG_TEMP_1D
-	fadescreen FADE_FROM_BLACK
+	fadescreenswapbuffers FADE_FROM_BLACK
 	call Common_EventScript_TrialPassedMessage
 	msgbox Common_Text_TrialLeftSomething, MSGBOX_DEFAULT
 	giveitem VAR_0x8005
@@ -170,18 +170,18 @@ Common_EventScript_MegaPractice::
 	specialvar VAR_RESULT, IsMonotypeMegaPracticeDue
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_TrialReturn
 	setflag FLAG_MONOTYPE_MEGA_PRACTICE
-	fadescreen FADE_TO_BLACK
+	fadescreenswapbuffers FADE_TO_BLACK @ (trial places have weather)
 	special ShowMonotypePracticeMentor
-	fadescreen FADE_FROM_BLACK
+	fadescreenswapbuffers FADE_FROM_BLACK
 	special BufferMonotypeMegaPractice
 	setvar VAR_RESULT, 0
 	special BufferMonotypeMegaLine
 	msgbox gStringVar4, MSGBOX_DEFAULT
 	call Common_EventScript_MegaPracticeFight
 	closemessage
-	fadescreen FADE_TO_BLACK
+	fadescreenswapbuffers FADE_TO_BLACK
 	removeobject LOCALID_MONOTYPE_PRACTICE_MENTOR
-	fadescreen FADE_FROM_BLACK
+	fadescreenswapbuffers FADE_FROM_BLACK
 	return
 
 Common_EventScript_MegaPracticeOffer::
