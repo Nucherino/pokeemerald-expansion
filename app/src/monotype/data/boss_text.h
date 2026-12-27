@@ -267,7 +267,7 @@ static const struct BossSlides sBossSlides[] =
         [SLIDE_HIT] = {
             COMPOUND_STRING("{STR_VAR_1} types. I had calculated\nthe blow. Not its force.{PAUSE_UNTIL_PRESS}"),
             COMPOUND_STRING("Hm. A flaw in my plan, and\n{STR_VAR_1} types found it.{PAUSE_UNTIL_PRESS}"),
-            COMPOUND_STRING("An error. {STR_VAR_1} types should\nbreak against the land.{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("A miscalculation. {STR_VAR_1} types\nshould break against the land.{PAUSE_UNTIL_PRESS}"),
         },
         [SLIDE_LAST] = {
             COMPOUND_STRING("One remains. Must {STR_VAR_1} types\nstand in the way of new land?{PAUSE_UNTIL_PRESS}"),

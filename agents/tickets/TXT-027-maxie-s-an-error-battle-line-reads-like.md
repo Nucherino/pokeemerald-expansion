@@ -28,3 +28,5 @@ it is. Then run the script.
 
 ## Log
 - Dec 27, text lead, round 4: filed.
+- Dec 27, coder: line 232 is now "A miscalculation. {T} types should break against the land." (owner's yes).
+- Script run, header regenerated; the fit test "a boss's lines during the fight" passed for every type (Monotype tests 120/120).

@@ -229,7 +229,7 @@ SLIDES = [
  ("MAXIE_MOSSDEEP", "GROUND", {
   HIT: ("{T} types. I had calculated the blow. Not its force.",
         "Hm. A flaw in my plan, and {T} types found it.",
-        "An error. {T} types should break against the land."),
+        "A miscalculation. {T} types should break against the land."),
   LAST: ("One remains. Must {T} types stand in the way of new land?",
          "One remains. Your {T} types do not know what they prevent!",
          "One remains? {T} types were never part of the equation!"),
