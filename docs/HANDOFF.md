@@ -4,8 +4,8 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Now (Dec 27, night): round 4 is read and its picks are built; next the first release patch (REL-001), on the
-owner's word.** Read this block first.
+**Now (Dec 27, night): version 1.0 is released ("Release" below). Round 4 is read and its picks are built.**
+Read this block first.
 - Round 4 (126 games, all with 8 Badges; tags `r4e`, `r4f`, `r4s`): tables in `agents/results` (`bosses_r4`,
   `teams_r4`, `moves_r4`), its row in `agents/results/rounds.md`. Six leads and three research agents read it; no
   crash, softlock or lost save was confirmed.
@@ -83,15 +83,14 @@ same branch with the same line, `uv run agents/players/backup.py restore` first;
 
 `docs/WORKFLOWS.md`, "Release", and `agents/teams/release.md` (ticket REL-001). Only on the owner's word.
 
-**Version 1.0 (Dec 27, on the owner's word): built and checked, not public yet.** The release ROM was built from
-clean at `0c49bec5f0` (SHA-1 `07cba2f0cf642ec824863182f5291b6e7d0490e2`; the commits after it change no source of
-the game). Checked: the whole check set on the same sources (see the first block), the smoke test on the release ROM
-(54 of 54, the Pokédex step skipped as it must be), the patch rebuilt the ROM in the script's own check and in Flips.
-The base was built from `pret/pokeemerald` (`make compare`: OK). The patch is 21 MB.
-A cloud session may not create a GitHub release (403: "not permitted for this session type"), so the patch reaches
-the public by the owner's hand or as a file in the repository: their choice, asked Dec 27. The patch itself is not in
-git; if this machine is gone, the five steps make it again in about 20 minutes, with the same bytes. Waiting in the
-same answer: `README.md`'s "Play it" (drafted) and the showcase's two lines that say the release is still to come.
+**Version 1.0 is out (Dec 27, on the owner's word):** the release `monotype/1.0.0` on GitHub, made by the owner (a
+cloud session may not: 403), with `Pokemon-Emerald-Monotype-v1.0.bps` (21 MB). The release ROM was built from clean
+at `0c49bec5f0` (SHA-1 `07cba2f0cf642ec824863182f5291b6e7d0490e2`; the commits after it change no source of the
+game). Checked: the whole check set on the same sources (see the first block), the smoke test on the release ROM (54
+of 54, the Pokédex step skipped as it must be), the patch rebuilt the ROM in the script's own check and in Flips, and
+the file downloaded from the release is the checked one, byte for byte. The base was built from `pret/pokeemerald`
+(`make compare`: OK). `README.md`'s "Play it" and the showcase say so. The release's notes lost their headings and
+links when pasted (plain text); the owner may paste them again from the ticket's draft.
 
 ## Where things are
 
@@ -124,7 +123,6 @@ same answer: `README.md`'s "Play it" (drafted) and the showcase's two lines that
 
 ## Open with the owner
 
-- `REL-001`, the first release patch: theirs to start.
 - Theirs if they wish: the wording of the bosses', practice-fight and revenge lines; the showcase's data after the
   level changes (`showcase/data.js` is regenerated, the page itself is updated only on their word).
 - Named before and never made a ticket: Winona as the late wall, two guardians that resist the player's own type; from

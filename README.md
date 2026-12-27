@@ -34,11 +34,15 @@ that choice: your starters, the wild Pokémon, the bosses, your rival, a mentor 
 
 ## Play it
 
-The game is playable from the first step to the Hall of Fame and beyond. **A patch has not been released yet.** When
-it is, you will apply one `.bps` file to your own copy of Pokémon Emerald (US) and play it in any Game Boy Advance
-emulator.
+The game is playable from the first step to the Hall of Fame and beyond.
 
-Until then you can build it yourself. This repository holds no ROM.
+1. Download the patch, `Pokemon-Emerald-Monotype-v1.0.bps`, from the
+   [latest release](https://github.com/nucherino/pokeemerald-expansion/releases/latest).
+2. Apply it to your own copy of Pokémon Emerald (USA, Europe) with [Flips](https://github.com/Alcaro/Flips/releases)
+   or an online BPS patcher. The patcher checks that your ROM is the right one (CRC32 `1F1C08FB`).
+3. Play the patched ROM in a Game Boy Advance emulator. It is tested in mGBA.
+
+This repository holds no ROM. To build the game yourself instead:
 
 1. Set up the tools as [`docs/expansion/INSTALL.md`](docs/expansion/INSTALL.md) describes.
 2. `make -j$(nproc)` builds `app/pokeemerald.gba`.

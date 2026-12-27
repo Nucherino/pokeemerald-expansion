@@ -2,7 +2,7 @@
 id: REL-001
 team: release
 title: First release patch
-status: approved
+status: done
 needs_owner: yes
 size: normal
 seen: 1
@@ -59,3 +59,5 @@ The first release. Pick one of the 18 types at the start and play Hoenn with it,
 
 No ROM is offered here. Pokémon is a trademark of Nintendo, Creatures and GAME FREAK; this is a fan project, not for sale, and not endorsed by them.
 ````
+
+- Dec 27: public. The owner made the release `monotype/1.0.0` with the patch; the downloaded file is the checked one (SHA-1 ce48ad34). README's "Play it" and the showcase's lines are in.

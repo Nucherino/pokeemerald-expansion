@@ -186,7 +186,7 @@ after a change to the look.
    21 MB.
 4. Apply it once with the patcher players use: `flips --apply PATCH emerald-base.gba out.gba` (Flips, built from
    `Alcaro/Flips` with `make TARGET=cli`) and compare `out.gba` with the release ROM.
-5. The release on GitHub, on the owner's word: a tag `vN.N` on `master`, the patch attached as
+5. The release on GitHub, on the owner's word: a tag `monotype/N.N.N` on `master` (the first is `monotype/1.0.0`; a cloud session may not create a release, so the owner does, with the notes and the file handed over), the patch attached as
    `Pokemon-Emerald-Monotype-vN.N.bps`, and in the notes the base's CRC32 (`1F1C08FB`) and the patched ROM's SHA-1.
    Then `README.md`'s "Play it", the showcase's two lines about the release, and a line in `docs/HANDOFF.md`.
 

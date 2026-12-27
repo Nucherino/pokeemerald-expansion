@@ -183,9 +183,9 @@ footer{background:#06130e;color:#c5d8ce;font-size:14px}footer a{color:var(--acc)
 </ul>
 </details>
 
-<details id="progress"><summary><h3>Where it stands</h3><small>Playable from start to Champion; the release is next</small></summary>
+<details id="progress"><summary><h3>Where it stands</h3><small>Version 1.0 is out</small></summary>
 <div class="cols"><p>The story, systems and bosses are built. AI agents have played every type from the starter to the Hall of Fame, and a simulator has fought more than 200,000 boss battles to tune the teams.</p>
-<p>The later Gyms were raised after those runs, and the League now heals you between rooms. The bosses' balance will be checked once more before the release. Planned for later: battles against the mentors, and dual-type and random-type modes.</p></div>
+<p>The later Gyms were raised after those runs, and the League now heals you between rooms. Planned for later: battles against the mentors, and dual-type and random-type modes.</p></div>
 </details>
 
 </div>
@@ -387,7 +387,7 @@ const tier=b=>b?`${b} badge${b>1?'s':''}`:'No badges';
 let tm=0;$('tmrows').innerHTML=(MT.tms||[]).map(([b,moves])=>`<div><span>${tier(b)}</span><span>${moves.map(m=>`TM${String(++tm).padStart(2,'0')} ${m}`).join(', ')}</span></div>`).join('');
 $('evorows').innerHTML=(MT.evoItems||[]).map(([b,items])=>`<div><span>${tier(b)}</span><span>${items.join(', ')}</span></div>`).join('');
 
-const F=[["Can I play it now?","Not as a release yet. The game is playable from start to Champion, and a .bps patch for a US Emerald ROM comes with version 1.0."],
+const F=[["Can I play it now?","Yes. Download the .bps patch from the project's GitHub releases and apply it to a US Emerald ROM."],
 ["Can I catch Pokémon that aren't my type?","Yes, and they're twice as easy to catch. They go to the PC and count for the Pokédex, but they can't join your party. An aide in every Pokémon Center trades three of them for one of your type, and you choose which: once at the start and once more per Badge."],
 ["What if my Pokémon evolves out of my type?","The game warns you, and B cancels it. If you let it evolve, it goes to the PC. Your last Pokémon that can battle always stays."],
 ["The next Gym beats my type. Am I stuck?","No. The Leader brings a softer pair against types that struggle, your mentor hands you a TM for that Gym, and the TM counter sells moves that cover your weak spots."],
