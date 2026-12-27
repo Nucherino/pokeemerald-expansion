@@ -20,7 +20,7 @@ play)
     mkdir -p agents/results
     sh agents/players/batch.sh
     sleep 5
-    ROUNDS=100 setsid nohup sh agents/players/keep.sh > agents/results/keep.log 2>&1 < /dev/null &
+    pgrep -f "players/keep.sh" > /dev/null || ROUNDS=100 setsid nohup sh agents/players/keep.sh > agents/results/keep.log 2>&1 < /dev/null &  # one keeper for every line
     sleep 60; tail -n 8 agents/results/batch.log ;;
 *) echo "check or play"; exit 1 ;;
 esac

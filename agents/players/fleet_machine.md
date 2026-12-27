@@ -36,18 +36,17 @@ or no game starts. A message from the orchestrator may ask you to take tool fixe
 files, no rebuild, no stop of the games): do that and nothing more. The repository is public: nothing private in
 commits.
 
-## A machine with one game
+## A machine with several start lines
 
-The orchestrator may give only six words, for example `TYPE=FIRE STARTER=1 TRAVEL=explorer TAG=r4e MODEL=haiku
-EFFORT=high`, and a commit. Then:
+About 19 cloud machines run at one time, so a large round puts several games on a machine: the orchestrator gives a
+type and several start lines, each with its own `TAG` (and its own `TRAVEL`, model or starters). Then:
 
-- The game's name is the type in lower case, `average`, the starter and the tag: `fire-average-1-r4e`.
-- Step 1's smoke test is `uv run tests/play/smoke.py FIRE`.
-- Step 2's start line, with the six words filled in:
-  `TYPES="FIRE" MODEL=haiku EFFORT=high TAG=r4e LEVELS=average STARTERS="1" J=1 TRAVEL=explorer HOLD_FIVE=0.85 HOLD_WEEK=0.80 sh agents/players/fleet.sh play`.
-  `tail agents/results/batch.log` should show one session starting.
-- Step 4 names the game: `uv run agents/players/backup.py save fire-average-1-r4e` and
-  `uv run agents/players/album.py --kinds front,back,evolve,dex,boss,levelup fire-average-1-r4e`; the commit's message
-  is "Playtest: the game fire-average-1-r4e". Saved games of earlier rounds in the checkout are left alone.
+- Step 1's smoke test is `uv run tests/play/smoke.py TYPE`.
+- Step 2: run the lines one after the other. A line is refused only while a launcher with the same `TAG` runs; one
+  keeper serves them all. `tail -n 30 agents/results/batch.log` should show one session starting for every game.
+- A game's name is the type in lower case, `average`, the starter and its line's tag: `fire-average-1-r4e`.
+- Step 3: a launcher that died with games unfinished is started again with its own line (it resumes its games).
+- Step 4 waits for every game of every line and names them all to `backup.py save` and `album.py`; the commit's
+  message is "Playtest: the games of TYPE". Saved games of earlier rounds in the checkout are left alone.
 - Such a round is collected from the branches: no message at the end. A message goes to the session that created you
   (`send_message`, session_id `@parent`) only when something is broken that you cannot put right.

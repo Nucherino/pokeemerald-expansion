@@ -36,11 +36,15 @@ this block first.
 ## A round of play testers
 
 Only on the owner's word. **The fourth round runs now (started Dec 27 on the owner's word), on the build of `master`:**
-126 games, one a machine. Every type with each starter twice by Haiku at high effort, once as an explorer (tag `r4e`)
-and once as a flyer (tag `r4f`), and one game a type by Sonnet at low effort (tag `r4s`; starter and way of travel
-turn with the type's place in the menu). Sessions are titled `TAG TYPE N: travel`, branches `claude/TAG-TYPE-N`,
-games `TYPE-average-N-TAG`. Start line of a machine:
-`TYPES="TYPE" MODEL=haiku EFFORT=high TAG=r4e LEVELS=average STARTERS="N" J=1 TRAVEL=explorer HOLD_FIVE=0.85 HOLD_WEEK=0.80 sh agents/players/fleet.sh play`.
+126 games at once. The owner asked for a machine a game, but only about 19 cloud sessions run at one time (the 20th
+start was refused), so each of 18 machines plays its type's seven games: each starter by Haiku at high effort as an
+explorer (tag `r4e`) and as a flyer (tag `r4f`), and one game by Sonnet at low effort (tag `r4s`; starter = the type's
+place in the menu modulo 3, explorer on even places, flyer on odd). Sessions are titled `r4e TYPE 0: explorer` (they
+were started for one game), branches `claude/r4e-TYPE-0`, games `TYPE-average-N-TAG`. A machine's three lines
+(`fleet_machine.md`, "A machine with several start lines"):
+`TYPES="TYPE" MODEL=haiku EFFORT=high TAG=r4e LEVELS=average STARTERS="0 1 2" J=3 TRAVEL=explorer HOLD_FIVE=0.85 HOLD_WEEK=0.80 sh agents/players/fleet.sh play`,
+the same with `TAG=r4f TRAVEL=flyer`, and
+`TYPES="TYPE" MODEL=sonnet EFFORT=low TAG=r4s LEVELS=average STARTERS="N" J=1 TRAVEL=explorer` (or `flyer`) with the same holds.
 The machines send no message at the end (only when something is broken): the round is collected from the branches.
 Afterwards every team's lead reads it, but the patch is due the same day: the owner is shown only tickets and ideas
 with a large payoff for the player. The three rounds before it (`all54`,
