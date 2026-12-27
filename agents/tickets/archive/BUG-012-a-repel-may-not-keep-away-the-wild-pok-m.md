@@ -31,3 +31,4 @@ Confirm in the game. If so, ask the Repel about the map's own level for walking 
 - Checks (Dec 27): `make -j4`; `make check -j4` 5755 passed of 6193, none failed (18 known failing, 18 assumptions
   failed, 393 to do, 9 expected fails); `smoke.py` 55 of 55; `docs_check.py` no missing paths; `check_play.py` three
   passes in a row (with TLS-073). Not run: `story_check.py`. No document described the old behaviour.
+- Dec 27, the owner: Keen Eye and Intimidate stay as they are for the walking wild Pokémon (they judge the raised level); only the Repel follows the map's level.
