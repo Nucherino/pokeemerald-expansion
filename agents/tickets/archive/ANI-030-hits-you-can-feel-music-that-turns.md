@@ -35,3 +35,4 @@ Idea I12, three separate pieces: the player's super effective hit jolts the scre
 - Clips for the owner made (neutral and super effective hit, Roxanne's last Pokemon, the Mega burst); only the Gym
   Leader's track change was seen in the built game. Not checked: how any of it sounds (nobody has listened), the other
   bosses' changes in play, a double battle in play.
+- Dec 27, the owner saw the clips and the list of tracks: yes.
