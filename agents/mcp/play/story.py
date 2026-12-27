@@ -290,7 +290,7 @@ def story(g: Game) -> str:
                     "Two Team Magma or Aqua grunts stand at each of the six spots (Lv48-54): fight them, they are the experience for the League. "
                     + ("(2) The four Gym Leader rematches are won: nothing more to do there." if vouch >= 4 else
                        f"(2) Win four Gym Leader rematches: {vouch} of 4 so far. Go into a Gym you have beaten, go(to=\"<the Leader>\"), `interact`, answer Yes "
-                       "(six Pokémon around level 50; a lost rematch can be tried again at once; a Leader you have beaten only talks). "
+                       "(six Pokémon around level 60; a lost rematch can be tried again at once; a Leader you have beaten only talks). "
                        f"Not yet won: {open_now}. START > QUESTS lists both."))
     steps = {1: STORY_STEPS_1, 2: STORY_STEPS_2, 3: STORY_STEPS_3, 5: STORY_STEPS_5, 6: STORY_STEPS, 7: STORY_STEPS_7}.get(g.badges(), [])
     done = max((i for i, (flag, _) in enumerate(steps) if g.flag(flag)), default=-1)  # a later step done: the earlier ones are behind you

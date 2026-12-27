@@ -19,3 +19,5 @@ Raise the rematch teams by about four levels (Lv60, ace 62), with whatever follo
 
 ## Log
 - Dec 27: the owner said yes ("I want all of A to F implemented").
+- Dec 27: the eight _5 teams in trainers.party 56 to 60, aces 58 to 62; check_sets.py clean; sim, all 18 types at player Lv62, 144 battles each: 58 to 36% won.
+- Unsure: the sim reads low (real first tries 79 to 94% where it says 58%), but four rematches are required before the League: watch players who arrive under Lv60.

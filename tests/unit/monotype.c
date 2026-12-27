@@ -2590,6 +2590,24 @@ TEST("Monotype: Juan and the League have their harder teams: levels, held items,
     VarSet(VAR_MONOTYPE, TYPE_NONE);
 }
 
+TEST("Monotype: the Leaders' rematch teams are Lv60, their aces Lv62")
+{
+    static const u16 rematches[] =
+    {
+        TRAINER_ROXANNE_5, TRAINER_BRAWLY_5, TRAINER_WATTSON_5, TRAINER_FLANNERY_5,
+        TRAINER_NORMAN_5, TRAINER_WINONA_5, TRAINER_TATE_AND_LIZA_5, TRAINER_JUAN_5,
+    };
+
+    for (u32 i = 0; i < ARRAY_COUNT(rematches); i++)
+    {
+        const struct Trainer *trainer = &sGameTrainers[DIFFICULTY_NORMAL][rematches[i]];
+
+        for (u32 j = 0; j < max(trainer->partySize, trainer->poolSize); j++)
+            EXPECT(trainer->party[j].lvl == 60 || trainer->party[j].lvl == 62); // the swaps too
+        EXPECT_EQ(trainer->party[PARTY_SIZE - 1].lvl, 62);
+    }
+}
+
 TEST("Monotype: Roxanne and Brawly are a level higher against the types that beat them over 90%, the first fight only")
 {
     VarSet(VAR_MONOTYPE, TYPE_ICE);

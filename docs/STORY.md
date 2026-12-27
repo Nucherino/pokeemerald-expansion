@@ -137,7 +137,7 @@ all of it for the 18 types (scene letters in brackets below).
     for the League. [l]
 29. **Maxie in Terra Cave (ace Lv53) and Archie in Marine Cave (ace Lv55)**, each a last time, then they leave the
     legendary to the player and call their grunts back. [l]
-30. **Gym Leader rematches** (six Pokémon, Lv56, ace 58, one per Leader a day): four must be won. Wattson is back
+30. **Gym Leader rematches** (six Pokémon, Lv60, ace 62, one per Leader a day): four must be won. Wattson is back
     in the Gym from Badge 8, New Mauville done or not. A win's last words say that the mentor at the Totem Den on Route 118
     can train a Pokémon with the Bottle Cap. [x]
 31. **The League official** at Victory Road's door in Ever Grande lets the player through after three spots and
