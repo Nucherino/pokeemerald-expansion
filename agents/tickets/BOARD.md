@@ -2,11 +2,12 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Approved (1)
+## Approved (2)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [TLS-068](TLS-068-go-hands-back-still-on-the-way-again-and.md) | tools | `go` hands back 'Still on the way' again and again with no sign of where it is (TLS-060 left over) | 92 | normal |  |
+| [UI-031](UI-031-totem-den-its-own-small-map-entered-thro.md) | ui | Totem Den: its own small map, entered through a gap in the trees on Route 118 | 1 | hard |  |
 
 ## Open (15)
 
