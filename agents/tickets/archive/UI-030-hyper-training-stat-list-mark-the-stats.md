@@ -2,13 +2,13 @@
 id: UI-030
 team: ui
 title: Hyper Training stat list: mark the stats that are already at their best
-status: approved
+status: done
 needs_owner: yes
 size: small
 seen: 6
 found_by: ui lead
 evidence: app/data/scripts/monotype_trials.inc:378-389; app/src/monotype/trials.c:300 MonotypeHyperTrain; notes of bug-2, dark-0, electric-1, fire-1 (r4s)
-tokens: 0
+tokens: 110000
 ---
 
 ## What

@@ -2,13 +2,13 @@
 id: BUG-014
 team: bugs
 title: The credits parade shows the base form, not your regional form
-status: approved
+status: done
 needs_owner: no
 size: small
 seen: 1
 found_by: bug team lead, round 4
 evidence: fighting-average-0-r4s bug-17 note; app/src/credits.c DeterminePokemonToShow
-tokens: 0
+tokens: 81231
 ---
 
 ## What
