@@ -2,7 +2,7 @@
 id: TLS-078
 team: tools
 title: The interviewer asks about fights the player never saw: a quarter of the answers are 'I cannot say'
-status: open
+status: building
 needs_owner: no
 size: small
 seen: 121
