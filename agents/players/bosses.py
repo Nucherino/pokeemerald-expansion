@@ -4,7 +4,7 @@ Reads the runs named *-TAG from the saved games of this checkout and of every ma
 fetched first), so it works while a fleet plays. Writes agents/results/bosses_TAG.csv (every try) and bosses_TAG.md,
 which also has the scores out of 10 from the players' reviews, and teams_TAG.md: the species the players' teams were
 made of, for the teams that look at what the player has in front of them all game (sprites, animation, balance)."""
-import collections, csv, io, json, re, statistics as st, subprocess, sys
+import collections, csv, io, json, os, re, statistics as st, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -26,12 +26,13 @@ def boss_name(opponent: str) -> str:
 
 def runs(tag: str) -> dict:
     """{run: (battle rows, journal, status)} from every place the run is saved; the longest record wins."""
-    refs = ["HEAD"] + [r for r in git("for-each-ref", "--format=%(refname:short)", f"refs/remotes/origin/claude/{tag}-*").split()]
+    tags = tag.split(",")  # a round with several start lines (r4e,r4f,r4s) is read as one
+    refs = ["HEAD"] + [r for t in tags for r in git("for-each-ref", "--format=%(refname:short)", f"refs/remotes/origin/claude/{t}-*").split()]
     found = {}
     for ref in refs:
         for folder in git("ls-tree", "--name-only", ref, "agents/saved_runs/").split():
             name = folder.rsplit("/", 1)[-1]
-            if not name.endswith(f"-{tag}"):
+            if not name.endswith(tuple(f"-{t}" for t in tags)):
                 continue
             rows = list(csv.DictReader(io.StringIO(git("show", f"{ref}:{folder}/battles.csv"))))
             if name not in found or len(rows) > len(found[name][0]):
@@ -129,9 +130,11 @@ def main() -> None:
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     tag = args[0] if args else "r3x54"
     if "--no-fetch" not in sys.argv:
-        subprocess.run(("git", "-C", str(ROOT), "fetch", "-q", "--depth", "1", "origin",
-                        f"+refs/heads/claude/{tag}-*:refs/remotes/origin/claude/{tag}-*"), capture_output=True)
+        for t in tag.split(","):
+            subprocess.run(("git", "-C", str(ROOT), "fetch", "-q", "--depth", "1", "origin",
+                            f"+refs/heads/claude/{t}-*:refs/remotes/origin/claude/{t}-*"), capture_output=True)
     found = runs(tag)
+    tag = os.path.commonprefix(tag.split(","))  # the files' name: r4 for r4e,r4f,r4s
     every = [t for name in sorted(found) for t in tries(name, *found[name][:3])]
     if not every:
         sys.exit(f"no boss fight yet in the runs tagged {tag} ({len(found)} runs found)")

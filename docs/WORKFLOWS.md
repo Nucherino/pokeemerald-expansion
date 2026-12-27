@@ -148,6 +148,8 @@ Players cost tokens: **never start one without the owner's word.**
   ace, what a loss cost in wild battles, levels and minutes; every loss with both teams; the players' scores),
   `bosses_TAG.csv` (every try) and `teams_TAG.md` (per type, the species the players' teams were made of). After each Badge and at the end a player files a review that starts with a score out
   of 10; the tool refuses a 7.
+  A round with several start lines is read as one: `bosses.py r4e,r4f,r4s` writes `bosses_r4.md`, and
+  `python3 agents/players/moves.py 'r4?'` writes `moves_r4.md` (the moves used, from the sessions in `agents/runs`).
 - Several machines: `agents/players/fleet.sh` and `batch.sh` (`TAG`, `STARTERS`, `LEVELS`, `TYPES`, `STOP_AT`;
   `TRAVEL=flyer`, `explorer` or `mixed`: a flyer's `go` flies first on far trips; an explorer's flies only where the way it
   would walk passes no trainer left to beat, and else walks past them and beats them (to a Pokémon Center either of them

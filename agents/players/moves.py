@@ -11,7 +11,7 @@ ITEM = re.compile(r"(Potion|Restore|Revive|Heal|Ether|Elixir|Soda Pop|Lemonade|F
 
 
 def main() -> None:
-    tag = sys.argv[1] if len(sys.argv) > 1 else "r3x54"
+    tag = sys.argv[1] if len(sys.argv) > 1 else "r3x54"  # 'r4?' reads a round with several start lines as one
     times, games = collections.Counter(), collections.defaultdict(set)
     for folder in sorted((ROOT / "agents" / "runs").glob(f"*-{tag}.sessions")):
         for log in folder.glob("session-*.json"):
@@ -25,10 +25,10 @@ def main() -> None:
                                 continue
                             times[move] += 1
                             games[move].add(folder.name)
-    lines = [f"# The moves the players used ({tag})", "", f"{sum(times.values())} uses of {len(times)} moves in {len({g for s in games.values() for g in s})} games,"
+    lines = [f"# The moves the players used ({tag.rstrip('?*')})", "", f"{sum(times.values())} uses of {len(times)} moves in {len({g for s in games.values() for g in s})} games,"
              " counted from the battle text the players were shown. Made by `agents/players/moves.py`.", "", "| move | uses | games |", "|---|---|---|"]
     lines += [f"| {move} | {n} | {len(games[move])} |" for move, n in times.most_common()]
-    (ROOT / "agents" / "results" / f"moves_{tag}.md").write_text("\n".join(lines) + "\n")
+    (ROOT / "agents" / "results" / f"moves_{tag.rstrip('?*')}.md").write_text("\n".join(lines) + "\n")
     print("\n".join(lines[:36]))
 
 
