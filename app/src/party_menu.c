@@ -2682,6 +2682,8 @@ static void DisplayPartyPokemonLevel(u8 level, struct PartyMenuBox *menuBox)
 {
     ConvertIntToDecimalStringN(gStringVar2, level, STR_CONV_MODE_LEFT_ALIGN, 3);
     StringCopy(gStringVar1, gText_LevelSymbol);
+    if (PartyGridLayout()) // Monotype: a gap, or a narrow 1 reads as part of "Lv" ("Lv16" as "Lv6")
+        StringAppend(gStringVar1, COMPOUND_STRING("{CLEAR 2}"));
     StringAppend(gStringVar1, gStringVar2);
     if (PartyGridLayout()) // Monotype: centred under the icon
     {

@@ -19,3 +19,5 @@ Put 1 or 2 pixels between "Lv" and the number on the party cards (the grid layou
 
 ## Log
 - Round 4 (Dec 27): filed. Picture looked at (fire-average-1-r4s bug-4).
+- Dec 27: {CLEAR 2} between "Lv" and the number on the grid cards (`DisplayPartyPokemonLevel`), field and battle party screens alike.
+  Pictures with levels 1, 5, 11, 16, 19 and 100 looked at (field and battle): 100 fits. Build and smoke (55/55) pass; `make check` not run.
