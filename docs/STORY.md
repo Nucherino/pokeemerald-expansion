@@ -16,7 +16,8 @@ all of it for the 18 types (scene letters in brackets below).
 - **The player's type's legendary takes Rayquaza's part** (Dragon keeps Rayquaza; Ground gets Landorus, Water
   Palkia, because Groudon and Kyogre are the ones fighting).
 - **People talk about the type**: every boss before the fight (three lines by matchup; the Champion, the rival in
-  Rustboro and Wally on Victory Road one per type), Mom, Birch, Norman, Scott, Wally, Wallace, the first Nurse
+  Rustboro and Wally on Victory Road one per type), the bosses during the fight (first super effective hit, last
+  Pokémon, Mega Evolution; not Wally and not Maxie's or Archie's other fights), Mom, Birch, Norman, Scott, Wally, Wallace, the first Nurse
   and one person in each town.
 
 ## Before Badge 1

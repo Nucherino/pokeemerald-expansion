@@ -23,6 +23,7 @@
 #include "test_runner.h"
 #include "text.h"
 #include "trainer_hill.h"
+#include "monotype.h"
 #include "trainer_slide.h"
 #include "trainer_tower.h"
 #include "window.h"
@@ -2808,6 +2809,7 @@ void BufferStringBattle(enum StringID stringID, enum BattlerId battler)
         }
         break;
     case STRINGID_TRAINERSLIDE:
+        BufferMonotypeSlideTypes(); // for the bosses' lines (monotype/lines.c)
         stringPtr = gBattleStruct->trainerSlideMsg;
         break;
     default: // load a string from the table

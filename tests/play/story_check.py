@@ -12,7 +12,8 @@ three trials, sets the story variable, warps there with the debug menu, walks to
 and plays the scene (after the second trial the mentor's practice fight too, with its Mega Evolution, and once
 more as the mentor offers it to a save already past that trial). It checks that the scene advanced its variable (the gift was given, the script ended) and
 that a guardian joined the party; then it talks to every Gym Leader, villain boss and League member and checks
-their type line came up before the battle. After the Champion it plays the Hall of Fame and the credits twice,
+their type line came up before the battle, that the VS screen did where they have one, and their lines during the
+fight (their last Pokémon, their Mega Evolution, and, with a Water move, Roxanne's first super effective hit). After the Champion it plays the Hall of Fame and the credits twice,
 watched and skipped with START, and compares the two. It screenshots every text box into runs/story-TYPE/shots/ and one
 contact sheet per type into results/story/TYPE.png, for a person to read.
 """
@@ -30,7 +31,9 @@ from concurrent.futures import ThreadPoolExecutor
 
 import os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "agents", "mcp"))  # the emulator server
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "app", "dev_scripts"))
 import mcp_server as gba
+import monotype_boss_text as boss_text
 from check_save import damage
 from play.common import decode, squash
 from PIL import Image
@@ -61,6 +64,7 @@ LEGENDARIES = dict(re.findall(r"\[TYPE_(\w+)\]\s*=\s*SPECIES_(\w+),",
 TRIALS = {t: [(m1, s1), (m2, s2), (m3, s3)] for t, m1, s1, m2, s2, m3, s3 in re.findall(
     r"\[TYPE_(\w+)\]\s*= TRIALS\((\w+), (\w+), \w+, (\w+), (\w+), \w+, (\w+), (\w+)\)", source("src/monotype/trials.c"))}
 STRUGGLE = int(re.search(r"MOVE_STRUGGLE = (\d+),", source("include/constants/moves.h")).group(1))
+WATER_GUN = int(re.search(r"MOVE_WATER_GUN = (\d+),", source("include/constants/moves.h")).group(1))
 SPLASH = int(re.search(r"MOVE_SPLASH = (\d+),", source("include/constants/moves.h")).group(1))
 VAR_MONOTYPE_GYM_TIPS, VAR_MONOTYPE_BEATEN_BY_1 = 0x40A1, 0x40F7
 SUICIDE_MOVES = {int(n) for n in re.findall(r"MOVE_(?:SELF_DESTRUCT|EXPLOSION|MISTY_EXPLOSION|FINAL_GAMBIT|MIND_BLOWN|STEEL_BEAM) = (\d+),", source("include/constants/moves.h"))}
@@ -90,6 +94,7 @@ def find_bosses() -> dict[str, tuple[str, tuple[int, int]]]:
 
 
 BOSSES = find_bosses()
+SLIDES = {trainer: moments for trainer, _, moments in boss_text.SLIDES}  # what each boss says during the fight
 ONLY_BOSSES: list[str] = []
 # label, map folder, the tile they stand on or that starts their scene, step on it?, variables the scene needs, type line?
 RIVAL_AND_WALLY = [
@@ -210,6 +215,8 @@ class Run:
         self.shots, self.problems, self.sheet = 0, [], []
         self.sturdy = False  # from the Lv91 lead on
         self.losing = False  # the next fight is to be lost
+        self.strike = STRUGGLE  # the sturdy lead's move
+        self.heard, self.vs = [], False  # the texts of the last battle; was the VS screen up before it
         info = self.emu.symbols["gMonotypeHarnessInfo"] - gba.ROM_START
         self.warp_destination = WARP_DESTINATION
         (self.vars_at, self.flags_at, self.badge_flag, self.object_size, self.coords_at,
@@ -302,11 +309,30 @@ class Run:
             self.shot(f"{label}-{i + 1:02d}")
             self.press("B", release=20)
 
+    def battle_begins(self) -> bool:
+        """Is the battle on? Until it is, note whether the VS screen has been seen."""
+        self.vs = self.vs or "Task_Mugshot" in self.tasks()
+        return self.screen() == "BattleMainCB2"
+
+    def spoke(self, label: str, lines: dict, vs: bool = True) -> None:
+        """After a fight: the VS screen was up, and one of the boss's lines was read at each of these moments."""
+        if vs != self.vs:
+            self.problems.append(f"{label}: {'no' if vs else 'a'} VS screen before the battle")
+        heard = [squash(text) for text in self.heard]
+        for moment, lines in lines.items():
+            wanted = [squash(line.replace("{T}", self.type).split("{F}")[0]) for line in ([lines] if isinstance(lines, str) else lines) if line]
+            if not any(line in text for line in wanted for text in heard):
+                self.problems.append(f"{label}: no line at the moment {moment}")
+
     def fight(self) -> None:
         turn = 0
+        self.heard = []
         for step in range(4000):
             if self.screen() != "BattleMainCB2":
                 return
+            text = decode(self.emu.read(self.emu.symbols["gDisplayedStringBattle"], 200))
+            if text and text not in self.heard[-1:]:
+                self.heard.append(text)
             if step % 25 == 0:
                 self.shot("battle", keep=False)
             if DEBUG_LOG:
@@ -328,7 +354,7 @@ class Run:
                 hp = struct.unpack("<H", self.emu.read(mon + 42, 2))[0]
                 if battler % 2 == 0 and hp > 0:  # the player's side can't faint and has Struggle, which hits every type,
                     self.emu.write(mon + 42, struct.pack("<H", 999)); self.emu.write(mon + 46, struct.pack("<H", 999))
-                    self.emu.write(mon + 12, struct.pack("<H", STRUGGLE)); self.emu.write(mon + 37, bytes([20] * 4))
+                    self.emu.write(mon + 12, struct.pack("<H", self.strike)); self.emu.write(mon + 37, bytes([20] * 4))
                 elif battler % 2 == 1 and hp > 1:  # and the other side falls to one hit
                     self.emu.write(mon + 42, struct.pack("<H", 1))
             # The player's battlers: 0, and 2 in a double battle.
@@ -587,8 +613,9 @@ class Run:
             if not self.walk_to(folder, (bx, by)):
                 return
         self.press("A", release=30)
+        self.vs = False
         for i in range(60):
-            if self.screen() == "BattleMainCB2":
+            if self.battle_begins():
                 break
             self.emu.command("wait 50")
             self.shot(f"boss-{name}-{i:02d}")
@@ -599,7 +626,13 @@ class Run:
         said = self.emu.read(self.emu.symbols["gStringVar1"], len(self.type))
         if said != bytes(0xBB + ord(c) - ord("A") for c in self.type):
             self.problems.append(f"boss {name}: no type line before the battle")
+        self.strike = WATER_GUN if name == "ROXANNE_1" else STRUGGLE  # no type beats every Pokémon of another boss
         self.fight()
+        self.strike = STRUGGLE
+        lines = SLIDES.get(name, {})
+        lead = next((i for i, text in enumerate(self.heard) if "about to send out" in text), 0)
+        hit = any("effective!" in text and "not very" not in text for text in self.heard[:lead])  # (not every type's Roxanne leads with a Pokémon weak to Water)
+        self.spoke(f"boss {name}", {m: l for m, l in lines.items() if m != "HIT" or hit}, bool(lines))
         if name == "WALLACE":  # the Hall of Fame and the credits follow: the run ends here
             self.credits()
             return
@@ -1445,8 +1478,9 @@ class Run:
             self.var(var, value)
         self.press(face, hold=16 if step else 2, release=12)
         self.press(face, hold=16 if step else 2, release=12)  # a second step, or the turn again: the first can be missed
+        self.vs = False
         for i in range(80):
-            if self.screen() == "BattleMainCB2":
+            if self.battle_begins():
                 break
             self.emu.command("wait 50")
             self.shot(f"{label}-{i:02d}")
@@ -1458,6 +1492,10 @@ class Run:
         if line and said != bytes(0xBB + ord(c) - ord("A") for c in self.type):
             self.problems.append(f"{label}: no type line before the battle")
         self.fight()
+        rival = [e[0] for e in RIVAL_AND_WALLY if e[0].startswith("rival")]
+        rival.append("rival-rematch")  # in the lab, with Ever Grande's words
+        fight = min(rival.index(label), 5) if label in rival else 0  # Route 103: the VS screen, but no words
+        self.spoke(label, {"LAST": boss_text.RIVAL_SLIDES["LAST"][fight - 1]} if fight else {}, label in rival)
         for i in range(12):  # what they say after losing
             self.emu.command("wait 50")
             self.shot(f"{label}-after-{i:02d}")

@@ -15,6 +15,7 @@
 #include "item.h"
 #include "link.h"
 #include "menu.h"
+#include "monotype.h"
 #include "palette.h"
 #include "party_menu.h"
 #include "recorded_battle.h"
@@ -134,6 +135,9 @@ static const u8* const *GetTrainerSlideArray(enum DifficultyLevel difficulty, u3
 
 static bool32 DoesTrainerHaveSlideMessage(enum DifficultyLevel difficulty, u32 trainerId, u32 slideId)
 {
+    if (GetMonotypeSlideLine(trainerId, slideId, VarGet(VAR_MONOTYPE)) != NULL) // Monotype: the bosses' lines are not in the tables above
+        return TRUE;
+
     const u8* const *trainerSlides = GetTrainerSlideArray(difficulty, trainerId, slideId);
     const u8* const *trainerSlidesNormal = GetTrainerSlideArray(DIFFICULTY_NORMAL, trainerId, slideId);
 
@@ -159,6 +163,14 @@ static bool32 DoesTrainerHaveSlideMessage(enum DifficultyLevel difficulty, u32 t
 
 void SetTrainerSlideMessage(enum DifficultyLevel difficulty, u32 trainerId, u32 slideId)
 {
+    const u8 *line = GetMonotypeSlideLine(trainerId, slideId, VarGet(VAR_MONOTYPE));
+
+    if (line != NULL)
+    {
+        gBattleStruct->trainerSlideMsg = line;
+        return;
+    }
+
     const u8* const *trainerSlides = GetTrainerSlideArray(difficulty, trainerId, slideId);
     const u8* const *trainerSlidesNormal = GetTrainerSlideArray(DIFFICULTY_NORMAL, trainerId, slideId);
 
@@ -177,7 +189,9 @@ static bool32 ShouldRunTrainerSlideFirstSuperEffectiveHit(enum BattlerId battler
 {
     if (slideId == TRAINER_SLIDE_DEFENDER_TAKES_FIRST_SUPER_EFFECTIVE_HIT)
     {
-        if (GetBattlerSide(battler) == GetBattlerSide(gBattlerAttacker))
+        // Monotype: the base also asks here that the last to attack was on the other side, which lost the line for good in
+        // every turn the boss moved second. That the slide is initialized already says who was hit.
+        if (gBattleOutcome != 0)
             return FALSE;
     }
     else
@@ -419,6 +433,13 @@ enum TrainerSlideTargets ShouldDoTrainerSlide(enum BattlerId battler, enum Train
     if (GetBattlerTrainer(battler) == GetBattlerTrainer(GetPartnerBattler(battler)))
         MarkTrainerSlideAsPlayed(GetPartnerBattler(battler), slideId);
 
+    // Monotype: one line at a time. The hit that brought out a boss's last Pokémon is not spoken of as well.
+    if (slideId == TRAINER_SLIDE_SELF_LAST_SWITCHIN && GetMonotypeSlideLine(trainerId, slideId, VarGet(VAR_MONOTYPE)) != NULL)
+    {
+        MarkInitializedTrainerSlidesAsPlayed(battler, TRAINER_SLIDE_DEFENDER_TAKES_FIRST_SUPER_EFFECTIVE_HIT);
+        MarkInitializedTrainerSlidesAsPlayed(GetPartnerBattler(battler), TRAINER_SLIDE_DEFENDER_TAKES_FIRST_SUPER_EFFECTIVE_HIT);
+    }
+
     MarkTrainerSlideAsPlayed(battler, slideId);
     SetTrainerSlideMessage(difficulty,trainerId,slideId);
     gBattleScripting.battler = battler;
@@ -523,6 +544,10 @@ void TryInitializeTrainerSlideLandsFirstSuperEffectiveHit(enum BattlerId battler
 
     slideId = TRAINER_SLIDE_DEFENDER_TAKES_FIRST_SUPER_EFFECTIVE_HIT;
     slideBattler = battlerDef;
+
+    // Monotype: the bosses' lines speak of the player's team, so Steven's hits in the tag battle don't count.
+    if (GetBattlerTrainer(battlerAtk) == B_TRAINER_PARTNER && GetMonotypeSlideLine(TRAINER_BATTLE_PARAM.opponentA, slideId, VarGet(VAR_MONOTYPE)) != NULL)
+        return;
 
     if (IsSlideInitalizedOrPlayed(slideBattler, slideId))
         return;

@@ -927,7 +927,7 @@ enum BattleTransition GetTrainerBattleTransition(void)
     u32 trainerId = SanitizeTrainerId(TRAINER_BATTLE_PARAM.opponentA);
     enum TrainerClassID trainerClass = GetTrainerClassFromId(TRAINER_BATTLE_PARAM.opponentA);
 
-    if (DoesTrainerHaveMugshot(trainerId))
+    if (GetMonotypeVsColor(trainerId) != MUGSHOT_COLOR_NONE) // Monotype: the League's and more (monotype/lines.c)
         return B_TRANSITION_MUGSHOT;
 
     if (trainerClass == TRAINER_CLASS_TEAM_MAGMA

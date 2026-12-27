@@ -176,6 +176,12 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 - **Steven's thanks in Granite Cave is a TM of the player's type** (`sStevenTms`, written by
   `app/dev_scripts/monotype_gym_tms.py`), one the mentor doesn't give.
 
+**Bosses speak during the fight** (`GetMonotypeSlideLine` in `app/src/monotype/lines.c`; no effect on the fight itself):
+they slide in with one box at the player's first super effective hit, with their last Pokémon and before their Mega
+Evolution. Leaders, Maxie, Archie, the Elite Four and Wallace have a line per matchup of the player's type with theirs;
+a rematch has one for everybody; the rival's go by the fight (none on Route 103). When the hit brings out the last Pokémon, only
+that is spoken of. Steven's hits don't count. The balance simulator's bosses keep quiet.
+
 ## Look
 One style everywhere it was redrawn: white cards on a flat page, dark text, the player's type colour as the
 accent (`MonotypeTypeColor`). Drawn by scripts from the original art, so each can be rerun:
@@ -196,6 +202,11 @@ lowest row stands at the top. While a TM, a stone or a choice of three is asked 
 battles with three Pokémon each keep Emerald's arrangement. A field move in a card's menu is blue where it works and
 pale grey where choosing it would only say that it can't be used (`src/monotype/field_moves.c`); choosing it answers
 as it did.
+
+**The VS screen** (the engine's mugshot transition with the trainers' own battle pictures) opens the fights with the eight
+Leaders and their rematches, the rival (every fight, Route 103 too), Maxie at the Space Center (with Tabitha beside him
+and Steven beside the player), Archie in the Seafloor Cavern, the Elite Four and Wallace. Tate and Liza share one
+picture. Who has it and in which of the engine's five colours: `sVsColors` in `app/src/monotype/lines.c` (the League's: `trainers.party`).
 
 **Richer colours**, every Pokémon, yours and the foe's, normal and shiny, in battle, the summary and the Pokédex: one
 rule (`app/dev_scripts/monotype_rich_palettes.py`): deeper shadows, brighter highlights, fuller colour, cooler greys,
@@ -258,6 +269,7 @@ and random-type modes, a Nuzlocke mode, Exp. Candy rewards.
 - The old man at the Cave of Origin steps aside at Badge 8 with a new line, and the Weather Institute's scientist
   tells of the storms from Badge 8 (both were still on Emerald's after-the-credits rule and closed the League).
 - Seafloor Cavern: Rooms 2 and 5 got a Rock Smash rock for one boulder where one opened tile was not enough.
+- The rival's VS screen comes from Route 103 on, not only from Rustboro.
 - The battle health box lost its "EXP" label (three pixels high, unreadable); the bar stays.
 
 ## Open (carried over from the old notes; none blocks a run)

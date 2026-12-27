@@ -1,6 +1,8 @@
 #ifndef GUARD_MONOTYPE_H
 #define GUARD_MONOTYPE_H
 
+#include "constants/trainer_slide.h"
+
 // The start menu's window: its width in tiles, and the BG palette of its own (monotype/start_menu.c).
 #define MONOTYPE_START_MENU_WIDTH   8
 #define MONOTYPE_START_MENU_PALETTE 13
@@ -171,6 +173,10 @@ u32 GetMonotypeGymTm(u32 type, u32 gym);
 const u8 *GetMonotypeMentorSceneText(u32 type, u32 scene);
 s32 GetMonotypeRivalFight(u32 trainerId);
 const u8 *GetMonotypeBossLine(u32 trainerId, u32 type);
+// monotype/lines.c
+u32 GetMonotypeVsColor(u32 trainerId);
+const u8 *GetMonotypeSlideLine(u32 trainerId, enum TrainerSlideType slideId, u32 type);
+void BufferMonotypeSlideTypes(void);
 bool8 SetUpMonotypeMentor(void);
 bool8 BufferMonotypeMentorOwedGift(void);
 // monotype/trials.c

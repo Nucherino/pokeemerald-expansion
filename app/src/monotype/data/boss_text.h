@@ -165,6 +165,344 @@ static const u8 *const sWallyLines[NUMBER_OF_MON_TYPES] =
     [TYPE_DARK] = COMPOUND_STRING("WALLY: Your DARK types look so\ntough, {PLAYER}.\pI've gotten tough, too. Let me\nprove it!"),
     [TYPE_FAIRY] = COMPOUND_STRING("WALLY: Your FAIRY types are gentle\nand strong at once. I think that's\lwhat I want to be.\pHere goes!"),
 };
+static const struct BossSlides sBossSlides[] =
+{
+    {TRAINER_ROXANNE_1, TYPE_ROCK, {
+        [SLIDE_HIT] = {
+            COMPOUND_STRING("Super effective! {STR_VAR_1} against\nROCK, just as the book says.{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("You found ROCK's weak point. No\n{STR_VAR_1} chapter mentions that!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("A fine answer from {STR_VAR_1} types!\nBut ROCK keeps the advantage.{PAUSE_UNTIL_PRESS}"),
+        },
+        [SLIDE_LAST] = {
+            COMPOUND_STRING("My last POKéMON. {STR_VAR_1} types\ndeserve their high marks.{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("One POKéMON left? I must study\n{STR_VAR_1} types more closely.{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("My last one? But ROCK beats\n{STR_VAR_1}. That is what I teach!{PAUSE_UNTIL_PRESS}"),
+        },
+    }},
+    {TRAINER_BRAWLY_1, TYPE_FIGHTING, {
+        [SLIDE_HIT] = {
+            COMPOUND_STRING("Whoa! That {STR_VAR_1} wave hits\nhard! I saw it coming, too!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Nice hit! Your {STR_VAR_1} team knows\nhow to read the water!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("You landed one with {STR_VAR_1}\ntypes? In this surf? Respect!{PAUSE_UNTIL_PRESS}"),
+        },
+        [SLIDE_LAST] = {
+            COMPOUND_STRING("Down to my last one! Your {STR_VAR_1}\nwave is a monster!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("One left! Let's see your {STR_VAR_1}\ntypes ride this out!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("One left? {STR_VAR_1} types shouldn't\nbe able to paddle this far!{PAUSE_UNTIL_PRESS}"),
+        },
+    }},
+    {TRAINER_WATTSON_1, TYPE_ELECTRIC, {
+        [SLIDE_HIT] = {
+            COMPOUND_STRING("Wahahahah! {STR_VAR_1} types do know\nwhere to hit an old man!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Wahahahah! What a jolt! And from\n{STR_VAR_1} types, no less!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Wahahahah! {STR_VAR_1} types,\nshocking ME? That's a good one!{PAUSE_UNTIL_PRESS}"),
+        },
+        [SLIDE_LAST] = {
+            COMPOUND_STRING("My last spark! Your {STR_VAR_1} types\nnearly put my lights out!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("One left! Your {STR_VAR_1} team is no\njoke! Wahahahah!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Down to one, by {STR_VAR_1} types?\nThen here comes the big shock!{PAUSE_UNTIL_PRESS}"),
+        },
+    }},
+    {TRAINER_FLANNERY_1, TYPE_FIRE, {
+        [SLIDE_HIT] = {
+            COMPOUND_STRING("Ow! {STR_VAR_1} types really do hurt!\nI mean… That was nothing!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Uh… That one burned! Your {STR_VAR_1}\ntypes have some fire!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("What? {STR_VAR_1} types can hit like\nthat? I… I'm still winning!{PAUSE_UNTIL_PRESS}"),
+        },
+        [SLIDE_LAST] = {
+            COMPOUND_STRING("My last one! I knew {STR_VAR_1} types\nwould be… No! I'm not scared!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Only one left! I'll show your\n{STR_VAR_1} types all my passion!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("One left? But FIRE beats {STR_VAR_1}!\nGrandfather, watch me!{PAUSE_UNTIL_PRESS}"),
+        },
+    }},
+    {TRAINER_NORMAN_1, TYPE_NORMAL, {
+        [SLIDE_HIT] = {
+            COMPOUND_STRING("A clean hit. {STR_VAR_1} types know\nwhere NORMAL gives way.{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Good. You planned for more than\nyour {STR_VAR_1} types alone.{PAUSE_UNTIL_PRESS}"),
+            NULL,
+        },
+        [SLIDE_LAST] = {
+            COMPOUND_STRING("One left. {STR_VAR_1} types, and my\nown child behind them. Come.{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("My last POKéMON. You raised that\n{STR_VAR_1} team well. Finish it.{PAUSE_UNTIL_PRESS}"),
+            NULL,
+        },
+    }},
+    {TRAINER_WINONA_1, TYPE_FLYING, {
+        [SLIDE_HIT] = {
+            COMPOUND_STRING("Your {STR_VAR_1} types strike like a\nstorm. Still, we will not fall.{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("You struck true. Your {STR_VAR_1}\ntypes have found our wings.{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Your {STR_VAR_1} types reached us?\nThe sky is still ours.{PAUSE_UNTIL_PRESS}"),
+        },
+        [SLIDE_LAST] = {
+            COMPOUND_STRING("One pair of wings remains. Your\n{STR_VAR_1} storm is fierce.{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("My last POKéMON. Your {STR_VAR_1}\ntypes have a grace of their own.{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Only one still flies. How did\n{STR_VAR_1} types climb this high?{PAUSE_UNTIL_PRESS}"),
+        },
+    }},
+    {TRAINER_TATE_AND_LIZA_1, TYPE_PSYCHIC, {
+        [SLIDE_HIT] = {
+            COMPOUND_STRING("TATE: {STR_VAR_1} types hurt, LIZA!\nLIZA: We knew that, TATE!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("TATE: Did you see that coming?\nLIZA: From {STR_VAR_1} types? No!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("TATE: {STR_VAR_1} types did that?\nLIZA: It won't happen twice!{PAUSE_UNTIL_PRESS}"),
+        },
+        [SLIDE_LAST] = {
+            COMPOUND_STRING("TATE: Nobody's left to call!\nLIZA: {STR_VAR_1} types are scary!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("TATE: Nobody's left to call!\nLIZA: {STR_VAR_1} types are good!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("TATE: Nobody's left to call!\nLIZA: But we beat {STR_VAR_1} types!{PAUSE_UNTIL_PRESS}"),
+        },
+    }},
+    {TRAINER_JUAN_1, TYPE_WATER, {
+        [SLIDE_HIT] = {
+            COMPOUND_STRING("Ah, a bold stroke! {STR_VAR_1} types\ndo know how to trouble WATER.{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Exquisite! I expected no such\nflourish from {STR_VAR_1} types.{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Oh? {STR_VAR_1} types made a splash\nin my hall. How charming.{PAUSE_UNTIL_PRESS}"),
+        },
+        [SLIDE_LAST] = {
+            COMPOUND_STRING("My final performer. Your {STR_VAR_1}\ntypes have stolen the scene!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("The last act, my friend! Your\n{STR_VAR_1} troupe performs well.{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("One performer left? My sea did not\nwash your {STR_VAR_1} types away!{PAUSE_UNTIL_PRESS}"),
+        },
+    }},
+    {TRAINER_MAXIE_MOSSDEEP, TYPE_GROUND, {
+        [SLIDE_HIT] = {
+            COMPOUND_STRING("{STR_VAR_1} types. I had calculated\nthe blow. Not its force.{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Hm. A flaw in my plan, and\n{STR_VAR_1} types found it.{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("An error. {STR_VAR_1} types should\nbreak against the land.{PAUSE_UNTIL_PRESS}"),
+        },
+        [SLIDE_LAST] = {
+            COMPOUND_STRING("One remains. Must {STR_VAR_1} types\nstand in the way of new land?{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("One remains. Your {STR_VAR_1} types\ndo not know what they prevent!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("One remains? {STR_VAR_1} types were\nnever part of the equation!{PAUSE_UNTIL_PRESS}"),
+        },
+        [SLIDE_MEGA] = {
+            COMPOUND_STRING("{STR_VAR_1} types have the advantage.\nMEGA EVOLUTION erases it.{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Enough. MEGA EVOLUTION will settle\nthis with your {STR_VAR_1} types.{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("GROUND already rules {STR_VAR_1}.\nMEGA EVOLUTION will end this.{PAUSE_UNTIL_PRESS}"),
+        },
+    }},
+    {TRAINER_ARCHIE, TYPE_WATER, {
+        [SLIDE_HIT] = {
+            COMPOUND_STRING("Bwahaha! Those {STR_VAR_1} types\nsting, scamp! Worse than salt!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Oof! Your {STR_VAR_1} crew hits below\nthe waterline, scamp!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("What?! {STR_VAR_1} types don't punch\nholes in MY ship, scamp!{PAUSE_UNTIL_PRESS}"),
+        },
+        [SLIDE_LAST] = {
+            COMPOUND_STRING("Last one aboard! Your {STR_VAR_1}\ntypes won't stop the sea now!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("One left! It takes more than\n{STR_VAR_1} types to sink ARCHIE!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("One left?! The sea should've\nswallowed your {STR_VAR_1} types!{PAUSE_UNTIL_PRESS}"),
+        },
+        [SLIDE_MEGA] = {
+            COMPOUND_STRING("Let's see your {STR_VAR_1} types dry\nTHIS up! MEGA EVOLUTION!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Let's see your {STR_VAR_1} types swim\nnow! MEGA EVOLUTION!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("The tide's rising on your {STR_VAR_1}\ntypes! MEGA EVOLUTION!{PAUSE_UNTIL_PRESS}"),
+        },
+    }},
+    {TRAINER_SIDNEY, TYPE_DARK, {
+        [SLIDE_HIT] = {
+            COMPOUND_STRING("Hahaha! {STR_VAR_1} types! Yeah,\nthat's the stuff that hurts!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Nice one! Your {STR_VAR_1} types\nfight dirty. I like it!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Hahaha! You got me, with {STR_VAR_1}\ntypes! You ARE crazy!{PAUSE_UNTIL_PRESS}"),
+        },
+        [SLIDE_LAST] = {
+            COMPOUND_STRING("Last one! Your {STR_VAR_1} types\nkicked my door right in, huh?{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Down to my last! Your {STR_VAR_1}\ntypes sure know how to brawl!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Last one? And DARK beats {STR_VAR_1}!\nWhat a fight!{PAUSE_UNTIL_PRESS}"),
+        },
+        [SLIDE_MEGA] = {
+            COMPOUND_STRING("Your {STR_VAR_1} types want a piece\nof me? Try MEGA EVOLUTION!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Let's give your {STR_VAR_1} types a\nreal fight! MEGA EVOLUTION!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Time to scare your {STR_VAR_1} types\nfor real! MEGA EVOLUTION!{PAUSE_UNTIL_PRESS}"),
+        },
+    }},
+    {TRAINER_PHOEBE, TYPE_GHOST, {
+        [SLIDE_HIT] = {
+            COMPOUND_STRING("Ahahaha! {STR_VAR_1} types give even\nGHOST POKéMON a chill!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Ahahaha! We felt that one! Your\n{STR_VAR_1} types mean it!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Oh! {STR_VAR_1} types never spook my\nPOKéMON. That one did!{PAUSE_UNTIL_PRESS}"),
+        },
+        [SLIDE_LAST] = {
+            COMPOUND_STRING("One left! The spirits did warn me\nabout {STR_VAR_1} types!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("One left! But our bond won't break\nfor {STR_VAR_1} types!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("One left? My POKéMON were so sure\nabout {STR_VAR_1} types!{PAUSE_UNTIL_PRESS}"),
+        },
+        [SLIDE_MEGA] = {
+            COMPOUND_STRING("Here's something {STR_VAR_1} types\ncan't chase off! MEGA EVOLUTION!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Our bond against yours and your\n{STR_VAR_1} types! MEGA EVOLUTION!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Boo! Did your {STR_VAR_1} types jump?\nNow, MEGA EVOLUTION!{PAUSE_UNTIL_PRESS}"),
+        },
+    }},
+    {TRAINER_GLACIA, TYPE_ICE, {
+        [SLIDE_HIT] = {
+            COMPOUND_STRING("There it is. The blow I hoped\n{STR_VAR_1} types would bring.{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("A crack in my ICE. Your {STR_VAR_1}\ntypes strike with purpose.{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("You cracked my ICE, with {STR_VAR_1}\ntypes? How very rare.{PAUSE_UNTIL_PRESS}"),
+        },
+        [SLIDE_LAST] = {
+            COMPOUND_STRING("One left. Your {STR_VAR_1} types have\nall but broken my ICE.{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("One left. My ICE has not met\n{STR_VAR_1} types like yours.{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("One left? The cold should have\nstopped {STR_VAR_1} types by now.{PAUSE_UNTIL_PRESS}"),
+        },
+        [SLIDE_MEGA] = {
+            COMPOUND_STRING("Not even {STR_VAR_1} types shall\nbreak this. MEGA EVOLUTION!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Your {STR_VAR_1} types have yet to\nfeel true cold. MEGA EVOLUTION!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Let the cold close over your\n{STR_VAR_1} types. MEGA EVOLUTION!{PAUSE_UNTIL_PRESS}"),
+        },
+    }},
+    {TRAINER_DRAKE, TYPE_DRAGON, {
+        [SLIDE_HIT] = {
+            COMPOUND_STRING("Hah! The wind turns! {STR_VAR_1}\ntypes do bite through scales!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("A fair blow! Your {STR_VAR_1} crew\nfound a gap in the scales!{PAUSE_UNTIL_PRESS}"),
+            NULL,
+        },
+        [SLIDE_LAST] = {
+            COMPOUND_STRING("One DRAGON left to face your\n{STR_VAR_1} types. It is enough!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("My last DRAGON! Your {STR_VAR_1} crew\nsails well. Hold fast!{PAUSE_UNTIL_PRESS}"),
+            NULL,
+        },
+        [SLIDE_MEGA] = {
+            COMPOUND_STRING("Your {STR_VAR_1} wind can't ground\nthis DRAGON! MEGA EVOLUTION!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Your {STR_VAR_1} crew has yet to see\nthe storm! MEGA EVOLUTION!{PAUSE_UNTIL_PRESS}"),
+            NULL,
+        },
+    }},
+    {TRAINER_WALLACE, TYPE_WATER, {
+        [SLIDE_HIT] = {
+            COMPOUND_STRING("Splendid! {STR_VAR_1} types ripple my\nwater so beautifully.{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Elegantly struck. Your {STR_VAR_1}\ntypes surprise even me.{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("{STR_VAR_1} types, parting my waters?\nWhat a marvelous sight.{PAUSE_UNTIL_PRESS}"),
+        },
+        [SLIDE_LAST] = {
+            COMPOUND_STRING("My last POKéMON. {STR_VAR_1} types\nnever shone brighter here.{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("My last POKéMON. What a show your\n{STR_VAR_1} types have made!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("My last POKéMON, brought out by\n{STR_VAR_1} types. Magnificent!{PAUSE_UNTIL_PRESS}"),
+        },
+        [SLIDE_MEGA] = {
+            COMPOUND_STRING("{STR_VAR_1} types deserve my very\nbest. MEGA EVOLUTION!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Now, a grand illusion for your\n{STR_VAR_1} types. MEGA EVOLUTION!{PAUSE_UNTIL_PRESS}"),
+            COMPOUND_STRING("Let my waters rise over your\n{STR_VAR_1} types. MEGA EVOLUTION!{PAUSE_UNTIL_PRESS}"),
+        },
+    }},
+    {TRAINER_ROXANNE_5, TYPE_ROCK, {
+        [SLIDE_HIT] = {
+            NULL,
+            COMPOUND_STRING("Super effective again! I took\nnotes on your {STR_VAR_1} types.{PAUSE_UNTIL_PRESS}"),
+            NULL,
+        },
+        [SLIDE_LAST] = {
+            NULL,
+            COMPOUND_STRING("My last POKéMON. {STR_VAR_1} types\nhave earned their own chapter.{PAUSE_UNTIL_PRESS}"),
+            NULL,
+        },
+    }},
+    {TRAINER_BRAWLY_5, TYPE_FIGHTING, {
+        [SLIDE_HIT] = {
+            NULL,
+            COMPOUND_STRING("There's that {STR_VAR_1} punch! I've\nbeen waiting for it!{PAUSE_UNTIL_PRESS}"),
+            NULL,
+        },
+        [SLIDE_LAST] = {
+            NULL,
+            COMPOUND_STRING("Last one! Your {STR_VAR_1} wave just\nkeeps on growing!{PAUSE_UNTIL_PRESS}"),
+            NULL,
+        },
+    }},
+    {TRAINER_WATTSON_5, TYPE_ELECTRIC, {
+        [SLIDE_HIT] = {
+            NULL,
+            COMPOUND_STRING("Wahahahah! Your {STR_VAR_1} types\nstill know all my jokes!{PAUSE_UNTIL_PRESS}"),
+            NULL,
+        },
+        [SLIDE_LAST] = {
+            NULL,
+            COMPOUND_STRING("One left! Your {STR_VAR_1} types keep\nthis old man young!{PAUSE_UNTIL_PRESS}"),
+            NULL,
+        },
+    }},
+    {TRAINER_FLANNERY_5, TYPE_FIRE, {
+        [SLIDE_HIT] = {
+            NULL,
+            COMPOUND_STRING("That's the {STR_VAR_1} team I\nremember! This time I'm ready!{PAUSE_UNTIL_PRESS}"),
+            NULL,
+        },
+        [SLIDE_LAST] = {
+            NULL,
+            COMPOUND_STRING("One left! And I'm not nervous\nabout {STR_VAR_1} types anymore!{PAUSE_UNTIL_PRESS}"),
+            NULL,
+        },
+    }},
+    {TRAINER_NORMAN_5, TYPE_NORMAL, {
+        [SLIDE_HIT] = {
+            NULL,
+            COMPOUND_STRING("That's the {STR_VAR_1} team that beat\nme. It has grown.{PAUSE_UNTIL_PRESS}"),
+            NULL,
+        },
+        [SLIDE_LAST] = {
+            NULL,
+            COMPOUND_STRING("One left. Your {STR_VAR_1} types have\ncome far. So have you.{PAUSE_UNTIL_PRESS}"),
+            NULL,
+        },
+    }},
+    {TRAINER_WINONA_5, TYPE_FLYING, {
+        [SLIDE_HIT] = {
+            NULL,
+            COMPOUND_STRING("Your {STR_VAR_1} types strike with\nmore grace than last time.{PAUSE_UNTIL_PRESS}"),
+            NULL,
+        },
+        [SLIDE_LAST] = {
+            NULL,
+            COMPOUND_STRING("One pair of wings remains. How far\nyour {STR_VAR_1} types have come.{PAUSE_UNTIL_PRESS}"),
+            NULL,
+        },
+    }},
+    {TRAINER_TATE_AND_LIZA_5, TYPE_PSYCHIC, {
+        [SLIDE_HIT] = {
+            NULL,
+            COMPOUND_STRING("TATE: {STR_VAR_1} types again, LIZA!\nLIZA: We practiced for this!{PAUSE_UNTIL_PRESS}"),
+            NULL,
+        },
+        [SLIDE_LAST] = {
+            NULL,
+            COMPOUND_STRING("TATE: Nobody's left to call!\nLIZA: {STR_VAR_1} types did it again!{PAUSE_UNTIL_PRESS}"),
+            NULL,
+        },
+    }},
+    {TRAINER_JUAN_5, TYPE_WATER, {
+        [SLIDE_HIT] = {
+            NULL,
+            COMPOUND_STRING("Encore! Your {STR_VAR_1} types strike\nfiner than before!{PAUSE_UNTIL_PRESS}"),
+            NULL,
+        },
+        [SLIDE_LAST] = {
+            NULL,
+            COMPOUND_STRING("The curtain falls soon. What stars\nyour {STR_VAR_1} types are!{PAUSE_UNTIL_PRESS}"),
+            NULL,
+        },
+    }},
+};
+static const u8 *const sRivalSlides[SLIDE_MOMENTS][5] =
+{
+    [SLIDE_HIT] = {
+        COMPOUND_STRING("Hey! {STR_VAR_2} is supposed to beat\n{STR_VAR_1}! How did you do that?{PAUSE_UNTIL_PRESS}"),
+        COMPOUND_STRING("Ugh. Did you train those {STR_VAR_1}\ntypes just to get past {STR_VAR_2}?{PAUSE_UNTIL_PRESS}"),
+        COMPOUND_STRING("Again? Everyone says {STR_VAR_2}\nstops {STR_VAR_1}. Everyone but you.{PAUSE_UNTIL_PRESS}"),
+        COMPOUND_STRING("I drilled for that hit! And your\n{STR_VAR_1} types still landed it!{PAUSE_UNTIL_PRESS}"),
+        COMPOUND_STRING("There it is. I knew your {STR_VAR_1}\ntypes had one of those ready.{PAUSE_UNTIL_PRESS}"),
+    },
+    [SLIDE_LAST] = {
+        COMPOUND_STRING("My last one? No way. {STR_VAR_1}\ntypes shouldn't get this far!{PAUSE_UNTIL_PRESS}"),
+        COMPOUND_STRING("One left. That's fine. {STR_VAR_2}\nonly needs one against {STR_VAR_1}!{PAUSE_UNTIL_PRESS}"),
+        COMPOUND_STRING("Down to one. Your {STR_VAR_1} team\nisn't the only stubborn one!{PAUSE_UNTIL_PRESS}"),
+        COMPOUND_STRING("One left?! I had an answer for\nevery one of your {STR_VAR_1} types!{PAUSE_UNTIL_PRESS}"),
+        COMPOUND_STRING("My last one. All that work, just\nfor your {STR_VAR_1} types. Come on!{PAUSE_UNTIL_PRESS}"),
+    },
+    [SLIDE_MEGA] = {
+        NULL,
+        NULL,
+        NULL,
+        NULL,
+        COMPOUND_STRING("You've got your {STR_VAR_1} types.\nI've got this. MEGA EVOLUTION!{PAUSE_UNTIL_PRESS}"),
+    },
+};
 static const u8 *const sStoryLine_MOM[NUMBER_OF_MON_TYPES] =
 {
     [TYPE_NORMAL] = COMPOUND_STRING("MOM: NORMAL types are such good\ncompany. No fuss, no surprises.\pA little like your father, really."),

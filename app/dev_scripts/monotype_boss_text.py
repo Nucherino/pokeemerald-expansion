@@ -1,7 +1,7 @@
 """The bosses' type lines and the rival's dialogue: python3 app/dev_scripts/monotype_boss_text.py
 
-Writes src/monotype/data/boss_text.h (the line a boss says just before the battle and what ordinary people
-say about the player's type, src/monotype/lines.c), include/constants/monotype_lines.h, and rewrites the rival's text in the six maps they fight in. Edit the dialogue here and run it again.
+Writes src/monotype/data/boss_text.h (the lines a boss says just before the battle and during it, and what ordinary
+people say about the player's type, src/monotype/lines.c), include/constants/monotype_lines.h, and rewrites the rival's text in the six maps they fight in. Edit the dialogue here and run it again.
 {T} is the player's type in capitals. Text is wrapped as in monotype_mentor_text.py.
 """
 import re
@@ -161,6 +161,174 @@ BY_TYPE = {
   "DARK": "WALLY: Your DARK types look so tough, {PLAYER}.|I've gotten tough, too. Let me prove it!",
   "FAIRY": "WALLY: Your FAIRY types are gentle and strong at once. I think that's what I want to be.|Here goes!",
  },
+}
+
+# What a boss says during the fight, sliding in (src/monotype/lines.c, GetMonotypeSlideLine): trainers, their type, then
+# for the player's first super effective hit, for the boss's last Pokémon and, where the boss has one, for the Mega
+# Evolution: the line when the player's type has the edge, when neither has, and when the boss's has. One box each, two
+# lines of text. The hit may come from a move of any type, so a line speaks of the player's team and not of the move's
+# type. None: no type of player gets there (nothing beats Normal's weakness back). A rematch says one line a moment to everyone.
+HIT, LAST, MEGA = "HIT", "LAST", "MEGA"
+SLIDES = [
+ ("ROXANNE_1", "ROCK", {
+  HIT: ("Super effective! {T} against ROCK, just as the book says.",
+        "You found ROCK's weak point. No {T} chapter mentions that!",
+        "A fine answer from {T} types! But ROCK keeps the advantage."),
+  LAST: ("My last POKéMON. {T} types deserve their high marks.",
+         "One POKéMON left? I must study {T} types more closely.",
+         "My last one? But ROCK beats {T}. That is what I teach!")}),
+ ("BRAWLY_1", "FIGHTING", {
+  HIT: ("Whoa! That {T} wave hits hard! I saw it coming, too!",
+        "Nice hit! Your {T} team knows how to read the water!",
+        "You landed one with {T} types? In this surf? Respect!"),
+  LAST: ("Down to my last one! Your {T} wave is a monster!",
+         "One left! Let's see your {T} types ride this out!",
+         "One left? {T} types shouldn't be able to paddle this far!")}),
+ ("WATTSON_1", "ELECTRIC", {
+  HIT: ("Wahahahah! {T} types do know where to hit an old man!",
+        "Wahahahah! What a jolt! And from {T} types, no less!",
+        "Wahahahah! {T} types, shocking ME? That's a good one!"),
+  LAST: ("My last spark! Your {T} types nearly put my lights out!",
+         "One left! Your {T} team is no joke! Wahahahah!",
+         "Down to one, by {T} types? Then here comes the big shock!")}),
+ ("FLANNERY_1", "FIRE", {
+  HIT: ("Ow! {T} types really do hurt! I mean… That was nothing!",
+        "Uh… That one burned! Your {T} types have some fire!",
+        "What? {T} types can hit like that? I… I'm still winning!"),
+  LAST: ("My last one! I knew {T} types would be… No! I'm not scared!",
+         "Only one left! I'll show your {T} types all my passion!",
+         "One left? But FIRE beats {T}! Grandfather, watch me!")}),
+ ("NORMAN_1", "NORMAL", {
+  HIT: ("A clean hit. {T} types know where NORMAL gives way.",
+        "Good. You planned for more than your {T} types alone.",
+        None),
+  LAST: ("One left. {T} types, and my own child behind them. Come.",
+         "My last POKéMON. You raised that {T} team well. Finish it.",
+         None)}),
+ ("WINONA_1", "FLYING", {
+  HIT: ("Your {T} types strike like a storm. Still, we will not fall.",
+        "You struck true. Your {T} types have found our wings.",
+        "Your {T} types reached us? The sky is still ours."),
+  LAST: ("One pair of wings remains. Your {T} storm is fierce.",
+         "My last POKéMON. Your {T} types have a grace of their own.",
+         "Only one still flies. How did {T} types climb this high?")}),
+ ("TATE_AND_LIZA_1", "PSYCHIC", {
+  HIT: ("TATE: {T} types hurt, LIZA!\nLIZA: We knew that, TATE!",
+        "TATE: Did you see that coming?\nLIZA: From {T} types? No!",
+        "TATE: {T} types did that?\nLIZA: It won't happen twice!"),
+  LAST: ("TATE: Nobody's left to call!\nLIZA: {T} types are scary!",
+         "TATE: Nobody's left to call!\nLIZA: {T} types are good!",
+         "TATE: Nobody's left to call!\nLIZA: But we beat {T} types!")}),
+ ("JUAN_1", "WATER", {
+  HIT: ("Ah, a bold stroke! {T} types do know how to trouble WATER.",
+        "Exquisite! I expected no such flourish from {T} types.",
+        "Oh? {T} types made a splash in my hall. How charming."),
+  LAST: ("My final performer. Your {T} types have stolen the scene!",
+         "The last act, my friend! Your {T} troupe performs well.",
+         "One performer left? My sea did not wash your {T} types away!")}),
+ ("MAXIE_MOSSDEEP", "GROUND", {
+  HIT: ("{T} types. I had calculated the blow. Not its force.",
+        "Hm. A flaw in my plan, and {T} types found it.",
+        "An error. {T} types should break against the land."),
+  LAST: ("One remains. Must {T} types stand in the way of new land?",
+         "One remains. Your {T} types do not know what they prevent!",
+         "One remains? {T} types were never part of the equation!"),
+  MEGA: ("{T} types have the advantage. MEGA EVOLUTION erases it.",
+         "Enough. MEGA EVOLUTION will settle this with your {T} types.",
+         "GROUND already rules {T}. MEGA EVOLUTION will end this.")}),
+ ("ARCHIE", "WATER", {
+  HIT: ("Bwahaha! Those {T} types sting, scamp! Worse than salt!",
+        "Oof! Your {T} crew hits below the waterline, scamp!",
+        "What?! {T} types don't punch holes in MY ship, scamp!"),
+  LAST: ("Last one aboard! Your {T} types won't stop the sea now!",
+         "One left! It takes more than {T} types to sink ARCHIE!",
+         "One left?! The sea should've swallowed your {T} types!"),
+  MEGA: ("Let's see your {T} types dry THIS up! MEGA EVOLUTION!",
+         "Let's see your {T} types swim now! MEGA EVOLUTION!",
+         "The tide's rising on your {T} types! MEGA EVOLUTION!")}),
+ ("SIDNEY", "DARK", {
+  HIT: ("Hahaha! {T} types! Yeah, that's the stuff that hurts!",
+        "Nice one! Your {T} types fight dirty. I like it!",
+        "Hahaha! You got me, with {T} types! You ARE crazy!"),
+  LAST: ("Last one! Your {T} types kicked my door right in, huh?",
+         "Down to my last! Your {T} types sure know how to brawl!",
+         "Last one? And DARK beats {T}! What a fight!"),
+  MEGA: ("Your {T} types want a piece of me? Try MEGA EVOLUTION!",
+         "Let's give your {T} types a real fight! MEGA EVOLUTION!",
+         "Time to scare your {T} types for real! MEGA EVOLUTION!")}),
+ ("PHOEBE", "GHOST", {
+  HIT: ("Ahahaha! {T} types give even GHOST POKéMON a chill!",
+        "Ahahaha! We felt that one! Your {T} types mean it!",
+        "Oh! {T} types never spook my POKéMON. That one did!"),
+  LAST: ("One left! The spirits did warn me about {T} types!",
+         "One left! But our bond won't break for {T} types!",
+         "One left? My POKéMON were so sure about {T} types!"),
+  MEGA: ("Here's something {T} types can't chase off! MEGA EVOLUTION!",
+         "Our bond against yours and your {T} types! MEGA EVOLUTION!",
+         "Boo! Did your {T} types jump? Now, MEGA EVOLUTION!")}),
+ ("GLACIA", "ICE", {
+  HIT: ("There it is. The blow I hoped {T} types would bring.",
+        "A crack in my ICE. Your {T} types strike with purpose.",
+        "You cracked my ICE, with {T} types? How very rare."),
+  LAST: ("One left. Your {T} types have all but broken my ICE.",
+         "One left. My ICE has not met {T} types like yours.",
+         "One left? The cold should have stopped {T} types by now."),
+  MEGA: ("Not even {T} types shall break this. MEGA EVOLUTION!",
+         "Your {T} types have yet to feel true cold. MEGA EVOLUTION!",
+         "Let the cold close over your {T} types. MEGA EVOLUTION!")}),
+ ("DRAKE", "DRAGON", {
+  HIT: ("Hah! The wind turns! {T} types do bite through scales!",
+        "A fair blow! Your {T} crew found a gap in the scales!",
+        None),
+  LAST: ("One DRAGON left to face your {T} types. It is enough!",
+         "My last DRAGON! Your {T} crew sails well. Hold fast!",
+         None),
+  MEGA: ("Your {T} wind can't ground this DRAGON! MEGA EVOLUTION!",
+         "Your {T} crew has yet to see the storm! MEGA EVOLUTION!",
+         None)}),
+ ("WALLACE", "WATER", {
+  HIT: ("Splendid! {T} types ripple my water so beautifully.",
+        "Elegantly struck. Your {T} types surprise even me.",
+        "{T} types, parting my waters? What a marvelous sight."),
+  LAST: ("My last POKéMON. {T} types never shone brighter here.",
+         "My last POKéMON. What a show your {T} types have made!",
+         "My last POKéMON, brought out by {T} types. Magnificent!"),
+  MEGA: ("{T} types deserve my very best. MEGA EVOLUTION!",
+         "Now, a grand illusion for your {T} types. MEGA EVOLUTION!",
+         "Let my waters rise over your {T} types. MEGA EVOLUTION!")}),
+ # The rematches, after Badge 8.
+ ("ROXANNE_5", "ROCK", {HIT: "Super effective again! I took notes on your {T} types.",
+                        LAST: "My last POKéMON. {T} types have earned their own chapter."}),
+ ("BRAWLY_5", "FIGHTING", {HIT: "There's that {T} punch! I've been waiting for it!",
+                           LAST: "Last one! Your {T} wave just keeps on growing!"}),
+ ("WATTSON_5", "ELECTRIC", {HIT: "Wahahahah! Your {T} types still know all my jokes!",
+                            LAST: "One left! Your {T} types keep this old man young!"}),
+ ("FLANNERY_5", "FIRE", {HIT: "That's the {T} team I remember! This time I'm ready!",
+                         LAST: "One left! And I'm not nervous about {T} types anymore!"}),
+ ("NORMAN_5", "NORMAL", {HIT: "That's the {T} team that beat me. It has grown.",
+                         LAST: "One left. Your {T} types have come far. So have you."}),
+ ("WINONA_5", "FLYING", {HIT: "Your {T} types strike with more grace than last time.",
+                         LAST: "One pair of wings remains. How far your {T} types have come."}),
+ ("TATE_AND_LIZA_5", "PSYCHIC", {HIT: "TATE: {T} types again, LIZA!\nLIZA: We practiced for this!",
+                                 LAST: "TATE: Nobody's left to call!\nLIZA: {T} types did it again!"}),
+ ("JUAN_5", "WATER", {HIT: "Encore! Your {T} types strike finer than before!",
+                      LAST: "The curtain falls soon. What stars your {T} types are!"}),
+]
+# The rival's type always beats the player's, so theirs go by the fight instead: Rustboro (or Route 104), Route 110,
+# Route 119, Lilycove, Ever Grande (and the lab after the credits). {F} is the rival's own type. On Route 103 they say
+# nothing: one Pokémon, no last one to send out.
+RIVAL_SLIDES = {
+ HIT: ("Hey! {F} is supposed to beat {T}! How did you do that?",
+       "Ugh. Did you train those {T} types just to get past {F}?",
+       "Again? Everyone says {F} stops {T}. Everyone but you.",
+       "I drilled for that hit! And your {T} types still landed it!",
+       "There it is. I knew your {T} types had one of those ready."),
+ LAST: ("My last one? No way. {T} types shouldn't get this far!",
+        "One left. That's fine. {F} only needs one against {T}!",
+        "Down to one. Your {T} team isn't the only stubborn one!",
+        "One left?! I had an answer for every one of your {T} types!",
+        "My last one. All that work, just for your {T} types. Come on!"),
+ MEGA: (None, None, None, None, "You've got your {T} types. I've got this. MEGA EVOLUTION!"),
 }
 
 # The rival: competitive, a bit cocky, after the Champion's title. Map -> {label ending: text}; May's and Brendan's
@@ -554,7 +722,7 @@ TEXTS = {
   "Text_WallyMossdeepCrossedSea": "WALLY: {PLAYER}! Over here!|I crossed the sea on my own POKéMON. Can you believe it?|A year ago, I couldn't cross PETALBURG without stopping to rest.|My first POKéMON has evolved. I have a whole team now, and they all trust me.",
  },
 }
-STAND_INS = {"{PLAYER}": "PLAYERX", "{RIVAL}": "RIVALXX", "{T}": "TYPEXXXX", "{M}": "MENTORXXX", "{W}": "WEAKXXXX", "{WM}": "WALLYMONXX"}
+STAND_INS = {"{PLAYER}": "PLAYERX", "{RIVAL}": "RIVALXX", "{T}": "TYPEXXXX", "{M}": "MENTORXXX", "{W}": "WEAKXXXX", "{WM}": "WALLYMONXX", "{F}": "RIVALTYP"}
 
 
 def balance(lines: list[str], width: int) -> list[str]:
@@ -595,6 +763,15 @@ def one_string(text: str) -> str:
     return "\\p".join(out).replace("{T}", "{STR_VAR_1}").replace("{M}", "{STR_VAR_2}").replace("{W}", "{STR_VAR_3}")
 
 
+def slide(line: str | None) -> str:
+    """A line of the fight: one box, which waits for a button like the words after a defeat."""
+    if line is None:
+        return "NULL"
+    boxes = wrap(line)
+    assert len(boxes) == 1 and len(boxes[0]) <= 2, line
+    return f'COMPOUND_STRING("{one_string(line).replace("{F}", "{STR_VAR_2}")}{{PAUSE_UNTIL_PRESS}}")'
+
+
 def header() -> str:
     out = ["// Generated by dev_scripts/monotype_boss_text.py: edit the dialogue there."]
     out.append("static const struct BossLines sBossLines[] =\n{")
@@ -609,6 +786,24 @@ def header() -> str:
         out.append(f"static const u8 *const s{who}Lines[NUMBER_OF_MON_TYPES] =\n{{")
         out += [f'    [TYPE_{t}] = COMPOUND_STRING("{one_string(line)}"),' for t, line in lines.items()]
         out.append("};")
+    out.append("static const struct BossSlides sBossSlides[] =\n{")
+    for trainer, boss_type, moments in SLIDES:
+        out.append(f"    {{TRAINER_{trainer}, TYPE_{boss_type}, {{")
+        for moment, lines in moments.items():
+            lines = (None, lines, None) if isinstance(lines, str) else lines
+            assert len(lines) == 3 and lines[1], trainer
+            out.append(f"        [SLIDE_{moment}] = {{")
+            out += [f"            {slide(line)}," for line in lines]
+            out.append("        },")
+        out.append("    }},")
+    out.append("};")
+    out.append("static const u8 *const sRivalSlides[SLIDE_MOMENTS][5] =\n{")
+    for moment, lines in RIVAL_SLIDES.items():
+        assert len(lines) == 5, moment
+        out.append(f"    [SLIDE_{moment}] = {{")
+        out += [f"        {slide(line)}," for line in lines]
+        out.append("    },")
+    out.append("};")
     for name, lines in STORY.items():
         if isinstance(lines, dict):
             assert len(lines) == 18, name

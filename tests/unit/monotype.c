@@ -22,6 +22,8 @@
 #include "battle_gimmick.h"
 #include "field_effect.h"
 #include "battle_setup.h"
+#include "battle_transition.h"
+#include "trainer_slide.h"
 #include "constants/battle_ai.h"
 #include "data.h"
 #include "constants/opponents.h"
@@ -2183,6 +2185,183 @@ static const struct Trainer sGameTrainers[DIFFICULTY_COUNT][TRAINERS_COUNT] =
 {
 #include "../src/data/trainers.h"
 };
+
+// Everyone who has the VS screen and speaks in the fight, beside the rival.
+static const u16 sSpeakers[] =
+{
+    TRAINER_ROXANNE_1, TRAINER_BRAWLY_1, TRAINER_WATTSON_1, TRAINER_FLANNERY_1, TRAINER_NORMAN_1, TRAINER_WINONA_1, TRAINER_TATE_AND_LIZA_1, TRAINER_JUAN_1,
+    TRAINER_ROXANNE_5, TRAINER_BRAWLY_5, TRAINER_WATTSON_5, TRAINER_FLANNERY_5, TRAINER_NORMAN_5, TRAINER_WINONA_5, TRAINER_TATE_AND_LIZA_5, TRAINER_JUAN_5,
+    TRAINER_MAXIE_MOSSDEEP, TRAINER_ARCHIE, TRAINER_SIDNEY, TRAINER_PHOEBE, TRAINER_GLACIA, TRAINER_DRAKE, TRAINER_WALLACE,
+};
+#define RIVALS(place) TRAINER_BRENDAN_##place##_MUDKIP, TRAINER_BRENDAN_##place##_TREECKO, TRAINER_BRENDAN_##place##_TORCHIC, \
+                      TRAINER_MAY_##place##_MUDKIP, TRAINER_MAY_##place##_TREECKO, TRAINER_MAY_##place##_TORCHIC
+static const u16 sRivalFights[] = // Route 103 first
+{
+    RIVALS(ROUTE_103), RIVALS(RUSTBORO), RIVALS(ROUTE_110), RIVALS(ROUTE_119), RIVALS(LILYCOVE), TRAINER_BRENDAN_EVER_GRANDE, TRAINER_MAY_EVER_GRANDE,
+};
+#undef RIVALS
+
+TEST("Monotype: the Leaders, the rival, Maxie at the Space Center, Archie in his cavern and the League have the VS screen")
+{
+    u32 league = 0;
+
+    for (u32 i = 0; i < ARRAY_COUNT(sSpeakers); i++)
+    {
+        if (sGameTrainers[DIFFICULTY_NORMAL][sSpeakers[i]].mugshotColor != MUGSHOT_COLOR_NONE)
+        {
+            league++; // from trainers.party, which the tests' own trainers stand in front of
+            continue;
+        }
+        TRAINER_BATTLE_PARAM.opponentA = sSpeakers[i];
+        EXPECT_EQ(GetTrainerBattleTransition(), B_TRANSITION_MUGSHOT);
+    }
+    for (u32 i = 0; i < ARRAY_COUNT(sRivalFights); i++)
+    {
+        TRAINER_BATTLE_PARAM.opponentA = sRivalFights[i];
+        EXPECT_EQ(GetTrainerBattleTransition(), B_TRANSITION_MUGSHOT);
+    }
+    EXPECT_EQ(league, 5); // the Elite Four and Wallace
+    EXPECT_EQ(GetMonotypeVsColor(TRAINER_CALVIN_1), MUGSHOT_COLOR_NONE);
+    EXPECT_EQ(GetMonotypeVsColor(TRAINER_MAXIE_MT_CHIMNEY), MUGSHOT_COLOR_NONE);
+    EXPECT_EQ(GetMonotypeVsColor(TRAINER_NONE), MUGSHOT_COLOR_NONE);
+}
+
+// The bosses' lines are one box: two lines, which TextFits measures.
+static bool32 SlideFits(const u8 *line, const u8 *typeName)
+{
+    u32 breaks = 0;
+
+    if (!TextFits(line) || !TextContains(gStringVar4, typeName))
+        return FALSE;
+    for (const u8 *text = gStringVar4; *text != EOS; text++)
+        breaks += *text == CHAR_NEWLINE || *text == CHAR_PROMPT_CLEAR || *text == CHAR_PROMPT_SCROLL;
+    return breaks <= 1;
+}
+
+TEST("Monotype: a boss's lines during the fight name the player's type and fit one box, for every type and moment")
+{
+    u32 type;
+
+    PARAMETRIZE { type = TYPE_NONE; }
+    for (u32 j = TYPE_NORMAL; j < NUMBER_OF_MON_TYPES; j++)
+    {
+        if (gMonotypeStarters[j][0] != SPECIES_NONE)
+            PARAMETRIZE { type = j; }
+    }
+    if (type == TYPE_NONE) // no type, no lines
+    {
+        EXPECT(GetMonotypeSlideLine(TRAINER_ROXANNE_1, TRAINER_SLIDE_SELF_LAST_SWITCHIN, TYPE_NONE) == NULL);
+        return;
+    }
+    VarSet(VAR_MONOTYPE, type);
+    BufferMonotypeSlideTypes();
+    u8 name[16];
+    StringCopy(name, gStringVar1);
+    for (u32 i = 0; i < ARRAY_COUNT(sSpeakers); i++)
+    {
+        const struct Trainer *trainer = &sGameTrainers[DIFFICULTY_NORMAL][sSpeakers[i]];
+        const u8 *mega = GetMonotypeSlideLine(sSpeakers[i], TRAINER_SLIDE_SELF_MEGA_EVOLUTION, type);
+        bool32 hasMega = FALSE;
+
+        for (u32 j = 0; j < max(trainer->partySize, trainer->poolSize); j++)
+            hasMega |= gItemsInfo[trainer->party[j].heldItem].holdEffect == HOLD_EFFECT_MEGA_STONE;
+        EXPECT(SlideFits(GetMonotypeSlideLine(sSpeakers[i], TRAINER_SLIDE_DEFENDER_TAKES_FIRST_SUPER_EFFECTIVE_HIT, type), name));
+        EXPECT(SlideFits(GetMonotypeSlideLine(sSpeakers[i], TRAINER_SLIDE_SELF_LAST_SWITCHIN, type), name));
+        EXPECT_EQ(mega != NULL, hasMega);
+        if (mega != NULL)
+            EXPECT(SlideFits(mega, name));
+    }
+    for (u32 i = 0; i < ARRAY_COUNT(sRivalFights); i++)
+    {
+        u32 fight = GetMonotypeRivalFight(sRivalFights[i]);
+        const u8 *hit = GetMonotypeSlideLine(sRivalFights[i], TRAINER_SLIDE_DEFENDER_TAKES_FIRST_SUPER_EFFECTIVE_HIT, type);
+        const u8 *last = GetMonotypeSlideLine(sRivalFights[i], TRAINER_SLIDE_SELF_LAST_SWITCHIN, type);
+        const u8 *mega = GetMonotypeSlideLine(sRivalFights[i], TRAINER_SLIDE_SELF_MEGA_EVOLUTION, type);
+
+        EXPECT_EQ(hit != NULL, fight != 0); // Route 103: a first lesson, and one Pokémon
+        EXPECT_EQ(last != NULL, fight != 0);
+        EXPECT_EQ(mega != NULL, fight == 5);
+        if (fight != 0)
+            EXPECT(SlideFits(hit, name) && SlideFits(last, name));
+        if (mega != NULL)
+            EXPECT(SlideFits(mega, name));
+    }
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
+TEST("Monotype: a boss's line during the fight follows the matchup; ordinary trainers and the simulator have none")
+{
+    static const u8 moments[] = {TRAINER_SLIDE_DEFENDER_TAKES_FIRST_SUPER_EFFECTIVE_HIT, TRAINER_SLIDE_SELF_LAST_SWITCHIN};
+
+    for (u32 i = 0; i < ARRAY_COUNT(moments); i++)
+    {
+        const u8 *edge = GetMonotypeSlideLine(TRAINER_ROXANNE_1, moments[i], TYPE_WATER);
+        const u8 *even = GetMonotypeSlideLine(TRAINER_ROXANNE_1, moments[i], TYPE_NORMAL);
+        const u8 *behind = GetMonotypeSlideLine(TRAINER_ROXANNE_1, moments[i], TYPE_FIRE);
+
+        EXPECT(edge != even && even != behind && edge != behind);
+        EXPECT(edge == GetMonotypeSlideLine(TRAINER_ROXANNE_1, moments[i], TYPE_GRASS));
+        EXPECT(GetMonotypeSlideLine(TRAINER_ROXANNE_5, moments[i], TYPE_WATER) != edge); // the rematch has its own
+        EXPECT(GetMonotypeSlideLine(TRAINER_MAY_RUSTBORO_TORCHIC, moments[i], TYPE_WATER) != GetMonotypeSlideLine(TRAINER_MAY_LILYCOVE_TORCHIC, moments[i], TYPE_WATER));
+        EXPECT(GetMonotypeSlideLine(TRAINER_CALVIN_1, moments[i], TYPE_WATER) == NULL);
+        gMonotypeSim.state = MONOTYPE_SIM_RUNNING;
+        EXPECT(GetMonotypeSlideLine(TRAINER_ROXANNE_1, moments[i], TYPE_WATER) == NULL);
+        gMonotypeSim.state = MONOTYPE_SIM_IDLE;
+    }
+    EXPECT(GetMonotypeSlideLine(TRAINER_ROXANNE_1, TRAINER_SLIDE_BEFORE_FIRST_TURN, TYPE_WATER) == NULL);
+}
+
+TEST("Monotype: the line for a super effective hit comes when the boss moved second, once, not for Steven's hit, and not on top of the last Pokemon's")
+{
+    const enum TrainerSlideType hit = TRAINER_SLIDE_DEFENDER_TAKES_FIRST_SUPER_EFFECTIVE_HIT, last = TRAINER_SLIDE_SELF_LAST_SWITCHIN;
+    u32 flags = gBattleTypeFlags;
+
+    ZeroMonData(&gParties[B_TRAINER_OPPONENT_A][1]);
+    CreateMon(&gParties[B_TRAINER_OPPONENT_A][0], SPECIES_GEODUDE, 12, 0, OTID_STRUCT_PLAYER_ID);
+    gBattlersCount = 2;
+    gBattlerPositions[0] = B_POSITION_PLAYER_LEFT;
+    gBattlerPositions[1] = B_POSITION_OPPONENT_LEFT;
+    gBattlerPartyIndexes[1] = 0;
+    gBattleOutcome = 0;
+    gBattleMons[1].hp = 10;
+    VarSet(VAR_MONOTYPE, TYPE_WATER);
+
+    gBattleTypeFlags = BATTLE_TYPE_TRAINER;
+    TRAINER_BATTLE_PARAM.opponentA = TRAINER_ROXANNE_1;
+    gBattleStruct = AllocZeroed(sizeof(*gBattleStruct));
+    EXPECT(!ShouldDoTrainerSlide(1, hit)); // not hit yet
+    TryInitializeTrainerSlideLandsFirstSuperEffectiveHit(1, 0);
+    gBattlerAttacker = 1; // the boss had the turn's last move
+    EXPECT(ShouldDoTrainerSlide(1, hit));
+    EXPECT(gBattleStruct->trainerSlideMsg == GetMonotypeSlideLine(TRAINER_ROXANNE_1, hit, TYPE_WATER));
+    TryInitializeTrainerSlideLandsFirstSuperEffectiveHit(1, 0);
+    EXPECT(!ShouldDoTrainerSlide(1, hit));
+    Free(gBattleStruct);
+
+    gBattleStruct = AllocZeroed(sizeof(*gBattleStruct)); // the hit brings out the last one: only that is spoken of
+    TryInitializeTrainerSlideLandsFirstSuperEffectiveHit(1, 0);
+    EXPECT(ShouldDoTrainerSlide(1, last));
+    EXPECT(!ShouldDoTrainerSlide(1, hit));
+    Free(gBattleStruct);
+
+    gBattleTypeFlags = BATTLE_TYPE_TRAINER | BATTLE_TYPE_DOUBLE | BATTLE_TYPE_MULTI | BATTLE_TYPE_INGAME_PARTNER | BATTLE_TYPE_TWO_OPPONENTS;
+    gBattlersCount = 4;
+    gBattlerPositions[2] = B_POSITION_PLAYER_RIGHT;
+    gBattlerPositions[3] = B_POSITION_OPPONENT_RIGHT;
+    TRAINER_BATTLE_PARAM.opponentA = TRAINER_MAXIE_MOSSDEEP;
+    TRAINER_BATTLE_PARAM.opponentB = TRAINER_TABITHA_MOSSDEEP;
+    gBattleStruct = AllocZeroed(sizeof(*gBattleStruct));
+    TryInitializeTrainerSlideLandsFirstSuperEffectiveHit(1, 2);
+    EXPECT(!ShouldDoTrainerSlide(1, hit)); // Steven's
+    TryInitializeTrainerSlideLandsFirstSuperEffectiveHit(1, 0);
+    EXPECT(ShouldDoTrainerSlide(1, hit));
+    TRY_FREE_AND_SET_NULL(gBattleStruct);
+
+    TRAINER_BATTLE_PARAM.opponentB = TRAINER_NONE;
+    gBattleTypeFlags = flags;
+    gBattlersCount = 0;
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
 
 TEST("Monotype: Juan and the League have their harder teams: levels, held items, a sixth Pokémon and the shifts per type")
 {

@@ -2,11 +2,10 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Approved (5)
+## Approved (4)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
-| [TXT-024](TXT-024-bosses-speak-in-the-fight-and-every-lead.md) | text | Bosses speak in the fight, and every Leader, the rival and the villains' bosses get the VS screen | 17 | hard | **yes** |
 | [TLS-068](TLS-068-go-hands-back-still-on-the-way-again-and.md) | tools | `go` hands back 'Still on the way' again and again with no sign of where it is (TLS-060 left over) | 9 | normal |  |
 | [ANI-030](ANI-030-hits-you-can-feel-music-that-turns.md) | animation | Hits you can feel, music that turns | 1 | normal | **yes** |
 | [TXT-026](TXT-026-the-one-that-beat-you-a-lost-boss-fight.md) | text | The one that beat you: a lost boss fight leaves nothing behind on the next try | 1 | normal | **yes** |
@@ -18,7 +17,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 |---|---|---|---|---|---|
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
 
-## Done (173)
+## Done (174)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -83,6 +82,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-011](archive/TXT-011-petalburg-gym-s-locked-doors-do-not-say.md) | text | Petalburg Gym's locked doors do not say what opens them | 18 | small |  |
 | [TLS-065](archive/TLS-065-the-mega-hint-is-said-once-a-stone-whose.md) | tools | The Mega hint is said once: a stone whose Pokémon joins later is never given, and nothing speaks of it at a boss | 17 | normal |  |
 | [TXT-021](archive/TXT-021-the-trial-s-mega-stone-line-does-not-say.md) | text | The trial's Mega Stone line does not say to hold the stone or how to Mega Evolve | 17 | small |  |
+| [TXT-024](archive/TXT-024-bosses-speak-in-the-fight-and-every-lead.md) | text | Bosses speak in the fight, and every Leader, the rival and the villains' bosses get the VS screen | 17 | hard | **yes** |
 | [TXT-025](archive/TXT-025-after-the-second-trial-nobody-makes-the.md) | text | After the second trial nobody makes the player try their Mega: 17 of 50 players never Mega Evolved | 17 | normal | **yes** |
 | [ANI-026](archive/ANI-026-foul-play-two-thin-pink-rings-and-no-blo.md) | animation | Foul Play: two thin pink rings and no blow | 15 | normal | **yes** |
 | [TLS-050](archive/TLS-050-capt-stern-shows-as-scientist-1-trainer.md) | tools | Capt. Stern shows as "scientist 1: trainer GRUNT_MUSEUM_1" and the delivery scene's lines are dropped | 15 | small |  |

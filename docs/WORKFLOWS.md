@@ -72,7 +72,7 @@ after a balance change, and the documents that a story change touches.
 
 - The mentor: `app/dev_scripts/monotype_mentor_text.py` (prints the header:
   `python3 app/dev_scripts/monotype_mentor_text.py > app/src/monotype/data/mentor_text.h`).
-- Bosses, the rival, people's type lines, the rewritten villain scenes: `app/dev_scripts/monotype_boss_text.py`. The same
+- Bosses (before the fight, and `SLIDES` during it), the rival, people's type lines, the rewritten villain scenes: `app/dev_scripts/monotype_boss_text.py`. The same
   script rewrites the rival's, Wally's and field-move lines in the maps (`RIVAL`, `SCENES`, `TEXTS`): edit them
   there, not in `scripts.inc`.
 - The exchange aides' lists: `python3 app/dev_scripts/monotype_exchange.py`, after a change to types, evolutions or

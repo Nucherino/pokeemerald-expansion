@@ -10,6 +10,7 @@
 #include "field_weather.h"
 #include "gpu_regs.h"
 #include "main.h"
+#include "monotype.h"
 #include "malloc.h"
 #include "overworld.h"
 #include "palette.h"
@@ -2278,7 +2279,7 @@ static bool8 Mugshot_SetGfx(struct Task *task)
     s16 i, j;
     u16 *tilemap, *tileset;
     const u16 *mugshotsMap = sMugshotsTilemap;
-    enum MugshotColor mugshotColor = GetTrainerMugshotColorFromId(TRAINER_BATTLE_PARAM.opponentA);
+    enum MugshotColor mugshotColor = GetMonotypeVsColor(TRAINER_BATTLE_PARAM.opponentA);
 
     GetBg0TilesDst(&tilemap, &tileset);
     CpuSet(sEliteFour_Tileset, tileset, 0xF0);
@@ -2595,7 +2596,7 @@ static void Mugshots_CreateTrainerPics(struct Task *task)
         task->tOpponentSpriteBId = CreateTrainerSprite(trainerBPicId,
                                                     mugshotCoordsB.x - 240,
                                                     mugshotCoordsB.y + 42,
-                                                    0, NULL);
+                                                    1, NULL); // Monotype: behind the first (Tabitha's fist hid Maxie's face)
         opponentSpriteB = &gSprites[task->tOpponentSpriteBId];
         opponentSpriteB->callback = SpriteCB_MugshotTrainerPicPartner;
         opponentSpriteB->oam.affineMode = ST_OAM_AFFINE_DOUBLE;
