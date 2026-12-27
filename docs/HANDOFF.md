@@ -12,6 +12,9 @@ this block first.
   screens (TXT-024); the Mega practice fight (TXT-025); the one that beat you (TXT-026); hits you can feel and the
   music at a boss's last Pokémon (ANI-030); the Repel fix and the players' tools (BUG-012, TLS-062, 065, 069, 070,
   072, 073).
+- `master` has all of it (Dec 27, late). The whole set by hand before the push: unit tests 5794 passed and 0 failed,
+  smoke 55 of 55, rich palettes, sets, documents 0 missing, the three tool checks, and the story check 18 of 18 types
+  clean (nine on the final build, nine on the build just before the aura's tag battle fix).
 - The owner's order: `dev` to `master` when the whole check set has passed; the owner deletes the old branches;
   **one more round of play testers, for bugs only** (the owner's word is given: start it when `master` is updated;
   afterwards only the bugs and tools leads read it); then the release patch (REL-001), on the owner's word.
