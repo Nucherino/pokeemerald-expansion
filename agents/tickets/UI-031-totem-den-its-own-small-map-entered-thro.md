@@ -25,3 +25,13 @@ what the base game has, so the storm's Terra Cave mouth is the base's again. Two
 
 ## Log
 - Dec 27: the owner saw the first pictures and picked the mood: shade ("Shade for the den").
+- Built: map `TotemDen` (18 by 20, tree pieces and tilesets of Petalburg Woods, own map name TOTEM DEN, shade as the
+  owner picked). Entrance: a two-tile gap in the trees at Route 118 (2-3,3), sign at (4,5). Rock wall and the storm's
+  end are the base game's again. Three unused duplicate metatiles of Mauville's tileset now hold the gap's shadow tiles
+  (copies of Rustboro's, which Route 104's gaps use).
+- The win's fade uses `fadescreenswapbuffers`: a plain `fadescreen` left the shaded den twice as dark until the next map.
+  The trial guardian's script (and the practice fight after a trial) still has the plain one, so shaded trial places
+  such as Petalburg Woods probably darken the same way: not changed here.
+- Checks: `make`; `make check` (whole); smoke 54 of 54, in six batches (disk space); story check NORMAL whole (before the
+  fade fix), scene x for NORMAL, WATER and GRASS after it; `check_play.py`; `docs_check.py`. A rebuild with every changed
+  source touched gave the same ROM, byte for byte.

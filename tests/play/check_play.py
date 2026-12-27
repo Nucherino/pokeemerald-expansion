@@ -79,6 +79,8 @@ def check_planner() -> None:
     assert trip("MossdeepCity", (28, 17, 5, False), "EverGrandeCity_PokemonCenter_1F", all_moves)[-2:] == ["EverGrandeCity", "EverGrandeCity_PokemonCenter_1F"]  # the waterfall
     assert trip("MossdeepCity", (28, 17, 5, False), "EverGrandeCity_PokemonCenter_1F", all_moves - {"WATERFALL"}) == ["no way"]
     assert trip("MossdeepCity", (28, 17, 5, False), "SootopolisCity_Gym_1F", all_moves)[-4:] == ["Underwater_Route126", "Underwater_SootopolisCity", "SootopolisCity", "SootopolisCity_Gym_1F"]  # Dive
+    assert trip("MauvilleCity", (22, 6, 3, False), "TotemDen", none) == ["Route118", "TotemDen"]  # the gap in the trees
+    assert trip("TotemDen", (9, 6, 3, False), "MauvilleCity", none) == ["Route118", "MauvilleCity"]
     # The whole walked way, which says what a flight would leave behind (TLS-070): `trip`'s maps, one search
     from play.maps import walked
     way = walked("Route104", (19, 67, 3, False), play_tools.area("Route104").fixed, none, lambda b, came: b.folder == "RustboroCity_Gym")
@@ -834,7 +836,7 @@ def check_routes() -> None:
     # A storm's cave: shut without a storm, and with one walked to by its own route's mouth (TLS-044)
     var(0x4037, 0)
     refused("go", "No storm is up now, so Terra Cave is shut", to="TerraCave_End")
-    var(0x4037, 7)  # a drought on Route 118 at its east mouth: its west one, where the totem stands, is shut (TLS-059)
+    var(0x4037, 7)  # a drought on Route 118 at its east mouth: its west one is shut (TLS-059)
     g.refresh()
     mouth = plan("Route118", (0, 7, 3, False), set(), g.can(), lambda b, came: b.folder == "TerraCave_End")
     assert mouth[:2] == (42, 6), mouth
@@ -1054,7 +1056,7 @@ def check_tools() -> None:
     for town in range(16):  # everywhere visited, to fly there
         flag(g.badge_flag + 8 + town)
 
-    assert find(g, "TOTEM DEN") == ("tile", "Route118", (9, 7), "the TOTEM DEN")  # the game's text names it (TLS-058)
+    assert find(g, "TOTEM DEN") == ("tile", "TotemDen", (9, 6), "the TOTEM DEN")  # the game's text names it (TLS-058)
 
     # The Badges by name (TLS-032), and the quest log's LEGENDS entry said to be one (TLS-052)
     call("state", "Badges 5 (Stone, Knuckle, Dynamo, Heat, Balance), ¥")

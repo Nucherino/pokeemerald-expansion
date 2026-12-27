@@ -480,6 +480,7 @@ gStdScripts_End::
 	.include "data/maps/TerraCave_End/scripts.inc"
 	.include "data/maps/AlteringCave/scripts.inc"
 	.include "data/maps/MeteorFalls_StevensCave/scripts.inc"
+	.include "data/maps/TotemDen/scripts.inc"
 	.include "data/scripts/shared_secret_base.inc"
 	.include "data/scripts/tm_shop.inc"
 	.include "data/maps/BattleColosseum_2P/scripts.inc"

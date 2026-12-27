@@ -5,7 +5,6 @@ Route118_MapScripts::
 	.byte 0
 
 Route118_OnTransition:
-	call Common_EventScript_SetUpDen
 	call GabbyAndTy_EventScript_UpdateLocation
 	call_if_eq VAR_SHOULD_END_ABNORMAL_WEATHER, 1, AbnormalWeather_EventScript_HideMapNamePopup
 	call_if_eq VAR_ABNORMAL_WEATHER_LOCATION, ABNORMAL_WEATHER_ROUTE_118_EAST, AbnormalWeather_StartGroudonWeather
@@ -53,7 +52,7 @@ Route118_EventScript_Girl::
 	msgbox Route118_Text_CanCrossRiversWithSurf, MSGBOX_NPC
 	end
 
-@ The sign by the totem den's cave (src/monotype/trials.c): what the den is, and how it stands today.
+@ The sign by the gap in the trees that leads to the Totem Den (src/monotype/trials.c): what the den is, and how it stands today.
 Route118_EventScript_DenSign::
 	lockall
 	typeline LINE_DEN_SIGN
@@ -77,15 +76,15 @@ Route118_EventScript_DenSignGone:
 	return
 
 Route118_Text_DenSignClosed:
-	.string "The cave is silent. You don't have\n"
+	.string "The den is silent. You don't have\n"
 	.string "three BADGES yet.$"
 
 Route118_Text_DenSignWaiting:
-	.string "Something stirs in the cave.\n"
+	.string "Something stirs in the den.\n"
 	.string "Today's totem is waiting!$"
 
 Route118_Text_DenSignGone:
-	.string "The cave is empty. Today's totem has\n"
+	.string "The den is empty. Today's totem has\n"
 	.string "gone. Another comes tomorrow.$"
 
 Route118_EventScript_RouteSignMauville::

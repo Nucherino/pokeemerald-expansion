@@ -72,8 +72,8 @@ all of it for the 18 types (scene letters in brackets below).
 12. **Route 110, rival fight 3.** From here the rival uses TM moves and items. **Mauville:** Wally's fight (his
     team is the player's type); a type quest in the Center. [r p]
 13. **Badge 3 (Wattson).** Fly works from this Badge (Emerald: Badge 6). The mentor phones: the first trial. The
-    Totem Den on Route 118 opens (a daily totem of the type; the mentor does Hyper Training there for Bottle
-    Caps). [t x]
+    Totem Den opens, a clearing behind the gap in the trees at Route 118's west end (a daily totem of the type in a
+    ring of flowers; the mentor near the entrance does Hyper Training for Bottle Caps). [t x]
 14. **The three trials** (after Badges 3, 5 and 7; needed for the Sky Pillar). Each is a guardian Pokémon of the
     type in a place that fits it; beaten or caught, it joins. Rewards: the type's Plate, then a Mega Stone with
     the Mega Ring (the second trial's line says to have the guardian hold it and to press START when picking

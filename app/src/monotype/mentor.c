@@ -873,7 +873,7 @@ u32 BufferMonotypeQuestEntry(u32 quest)
         }
         else
         {
-            text = COMPOUND_STRING("A totem POKéMON of your type waits\nat the TOTEM DEN, a cave on ROUTE\l118 just east of MAUVILLE CITY.\lBeat it or catch it for a reward.\lYour mentor there trains a stat\lfor a BOTTLE CAP.");
+            text = COMPOUND_STRING("A totem POKéMON of your type waits\nat the TOTEM DEN, in the woods on\lROUTE 118, just east of MAUVILLE\lCITY. Beat it or catch it for a\lreward. Your mentor there trains a\lstat for a BOTTLE CAP.");
         }
         break;
     default:

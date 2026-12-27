@@ -577,9 +577,9 @@ class Run:
 
     def late_practice(self) -> None:
         """A save already past the second trial: the mentor at the den asks, once."""
-        mentor = next((o["x"], o["y"]) for o in json.loads(source("data/maps/Route118/map.json"))["object_events"] if o["script"] == "Common_EventScript_DenMentor")
+        mentor = next((o["x"], o["y"]) for o in json.loads(source("data/maps/TotemDen/map.json"))["object_events"] if o["script"] == "Common_EventScript_DenMentor")
         self.set_flag(PRACTICE["FLAG_MONOTYPE_MEGA_PRACTICE"], False)
-        self.warp("ROUTE118", (mentor[0], mentor[1] + 1))
+        self.warp("TOTEM_DEN", (mentor[0], mentor[1] + 1))
         self.press("UP", hold=2, release=12)
         self.press("A", release=60)
         self.practice("late-practice", TRIALS[self.type][1][1], "A")
@@ -1279,31 +1279,50 @@ class Run:
         for badge, on in enumerate(badges):
             self.set_flag(self.badge_flag + badge, on)
 
-    def den_in_a_storm(self) -> None:
-        """The legendary storm opens its west cave on Route 118 in the den's own mouth: the waiting totem leaves the
-        way in free (BUG-015), and the storm's end leaves the den's cave drawn there, not bare rock."""
-        area = MapData("Route118")
-        x, y = min((w["x"], w["y"]) for w in json.loads(source("data/maps/Route118/map.json"))["warp_events"])
+    def storm_by_the_den(self) -> None:
+        """The legendary storm's west cave on Route 118 (the totem den's old place, BUG-015) is the base game's: it can
+        be entered while a totem waits, and the storm's end leaves a shut rock wall."""
+        x, y = min((w["x"], w["y"]) for w in json.loads(source("data/maps/Route118/map.json"))["warp_events"] if w["dest_map"] == "MAP_TERRA_CAVE_ENTRANCE")
         self.var(VAR_ABNORMAL_WEATHER_LOCATION, STORM_ROUTE_118_WEST)
         self.warp("ROUTE118", (x, y + 1))
         self.shot("den-storm")
         self.press("UP", hold=16, release=200)
         if self.map() != MAPS["TERRA_CAVE_ENTRANCE"]:
-            self.problems.append("totem den: the storm's cave cannot be entered while the totem waits")
+            self.problems.append("totem den: the storm's west cave on Route 118 cannot be entered")
         self.var(VAR_SHOULD_END_ABNORMAL_WEATHER, 1)
         self.warp("ROUTE118", (x, y + 1))
-        self.finish_scene("the storm's end by the den")
+        self.finish_scene("the storm's end on Route 118")
         self.shot("den-storm-over")
         width, tiles = self.u32("gBackupMapLayout"), self.u32("gBackupMapLayout", 8)
-        for row in (y - 1, y):  # +7: the map's border around it (MAP_OFFSET)
+        for row, wall in ((y - 1, 0x7C), (y, 0x79)):  # METATILE_General_RockWall_RockBase, _GrassBase; +7: the map's border (MAP_OFFSET)
             now, = struct.unpack("<H", self.emu.read(tiles + 2 * ((row + 7) * width + x + 7), 2))
-            drawn, = struct.unpack_from("<H", area.blocks, 2 * (row * area.width + x))
-            if now & 0x3FF != drawn & 0x3FF or not now & 0xC00:
-                self.problems.append(f"totem den: after the storm the cave mouth is gone at {(x, row)}")
+            if now & 0x3FF != wall or not now & 0xC00:
+                self.problems.append(f"totem den: after the storm there is no rock wall at {(x, row)}")
         self.var(VAR_ABNORMAL_WEATHER_LOCATION, 0)
 
+    def map_colours(self) -> bytes:
+        """The palettes of the map's tiles as they are shown (twelve)."""
+        return self.emu.read(self.emu.symbols["gPlttBufferFaded"], 12 * 32)
+
+    def den_doors(self) -> None:
+        """Through the gap in Route 118's trees into the totem den, and out again."""
+        gap = next(w for w in json.loads(source("data/maps/Route118/map.json"))["warp_events"] if w["dest_map"] == "MAP_TOTEM_DEN")
+        self.warp("ROUTE118", (gap["x"], gap["y"] + 3))
+        self.shot("den-gap")
+        self.press("UP", times=4, hold=16, release=10)
+        self.emu.command("wait 200")
+        self.shot("den-inside")
+        if self.map() != MAPS["TOTEM_DEN"]:
+            self.problems.append("totem den: the gap in the trees on Route 118 does not lead in")
+            return
+        self.press("DOWN", times=2, hold=16, release=10)
+        self.emu.command("wait 200")
+        self.shot("den-outside")
+        if self.map() != MAPS["ROUTE118"] or self.position() != (gap["x"], gap["y"] + 1):
+            self.problems.append(f"totem den: the way out does not end before the gap ({self.position()})")
+
     def systems(self) -> None:
-        """Petalburg's gift, P7: the totem den's daily fight on Route 118, then the exchange center's aide."""
+        """Petalburg's gift, P7: the totem den's daily fight behind Route 118's trees, then the exchange center's aide."""
         # The steps below read "once a day" flags. The game clears them when its clock passes midnight, and on a slow
         # machine that fell into this scene (a rematch "not closed for the day"). A day count the clock cannot reach
         # holds the day still; the real count goes back at the end, so a midnight in between is caught up afterwards.
@@ -1316,9 +1335,9 @@ class Run:
 
     def systems_steps(self) -> None:
         self.petalburg_gift()
-        mentor = next((o["x"], o["y"]) for o in json.loads(source("data/maps/Route118/map.json"))["object_events"] if o["script"] == "Common_EventScript_DenMentor")
-        if sum(self.flag(self.badge_flag + b) for b in range(8)) < 3:  # before the den opens, nobody stands by the sign
-            self.warp("ROUTE118", (mentor[0], mentor[1] + 1))
+        mentor = next((o["x"], o["y"]) for o in json.loads(source("data/maps/TotemDen/map.json"))["object_events"] if o["script"] == "Common_EventScript_DenMentor")
+        if sum(self.flag(self.badge_flag + b) for b in range(8)) < 3:  # before the den opens, nobody stands in it
+            self.warp("TOTEM_DEN", (mentor[0], mentor[1] + 1))
             self.press("UP", hold=2, release=12)
             self.press("A", release=60)
             if self.emu.read(FIELD_LOCK, 1)[0]:
@@ -1327,14 +1346,15 @@ class Run:
         for badge in range(3):
             self.set_flag(self.badge_flag + badge)
         self.set_flag(PEOPLE["FLAG_DAILY_TOTEM_DEN"], False)
-        totem = next(o for o in json.loads(source("data/maps/Route118/map.json"))["object_events"] if o["script"] == "Common_EventScript_DenTotem")
+        totem = next(o for o in json.loads(source("data/maps/TotemDen/map.json"))["object_events"] if o["script"] == "Common_EventScript_DenTotem")
         sign = next((b["x"], b["y"]) for b in json.loads(source("data/maps/Route118/map.json"))["bg_events"] if b.get("script") == "Route118_EventScript_DenSign")
         if self.talk("den-sign", "Route118", sign, 5):
             self.said_type("the totem den's sign")
-        if self.talk("den-mentor", "Route118", mentor, 4):  # without a Bottle Cap the mentor explains Hyper Training
+        if self.talk("den-mentor", "TotemDen", mentor, 4):  # without a Bottle Cap the mentor explains Hyper Training
             self.said_type("the mentor at the den")
-        self.den_in_a_storm()
-        self.warp("ROUTE118", (totem["x"], totem["y"] + 1))
+        self.storm_by_the_den()
+        self.den_doors()
+        self.warp("TOTEM_DEN", (totem["x"], totem["y"] + 1))
         self.press("UP", hold=2, release=12)
         self.press("UP", hold=2, release=12)
         self.shot("den-00-room")
@@ -1357,8 +1377,16 @@ class Run:
         self.read_text("den", 6)
         self.finish_scene("totem den")
         self.shot("den-09-room")
+        after = self.map_colours()
         if not self.flag(PEOPLE["FLAG_DAILY_TOTEM_DEN"]):
             self.problems.append("totem den: beating the totem did not close the den for the day")
+        self.warp("TOTEM_DEN", (totem["x"], totem["y"] + 1))  # come back the same day: the ring is empty
+        self.shot("den-10-gone")
+        if self.map_colours() != after:
+            self.problems.append("totem den: after the win the den was left in other colours (its shade, put on twice)")
+        self.press("UP", hold=16, release=10)
+        if self.position() != (totem["x"], totem["y"]):
+            self.problems.append("totem den: something still stands in the ring after today's totem is gone")
         # The exchange: with nothing to send, the aide explains.
         if self.talk("exchange-explain", "OldaleTown_PokemonCenter_1F", (13, 3), 4):
             self.said_type("the exchange aide")
@@ -1443,7 +1471,7 @@ class Run:
         self.set_flag(PEOPLE["FLAG_DAILY_GYM_REMATCH_5"], False)
         self.var(VAR_PETALBURG_GYM_STATE, state)
         for label in ("hyper-gold", "hyper"):  # the Gold Bottle Cap is offered first: all six stats, no menu
-            if not self.talk(label, "Route118", mentor, 6, until="CB2_UpdatePartyMenu"):
+            if not self.talk(label, "TotemDen", mentor, 6, until="CB2_UpdatePartyMenu"):
                 continue
             self.emu.command("wait 60")
             for _ in range(20):  # the first Pokémon

@@ -274,8 +274,8 @@ Common_Text_MentorTrialCallDen:
 	.string "it, and bring back what it guards.\p"
 	.string "One more thing. With three BADGES,\n"
 	.string "the TOTEM DEN will answer you. It's\l"
-	.string "the cave on ROUTE 118, just east of\l"
-	.string "MAUVILLE CITY.\p"
+	.string "in the woods on ROUTE 118, just\l"
+	.string "east of MAUVILLE CITY.\p"
 	.string "A totem comes out once a day, and\n"
 	.string "I'll be there too. If one leaves you\l"
 	.string "a BOTTLE CAP, bring it to me.\p"
@@ -296,7 +296,7 @@ Common_Text_MentorTrialCall:
 	.string "… … … … … …\n"
 	.string "… … … … … Click!$"
 
-@ The totem den (src/monotype/trials.c): Route 118's ON_TRANSITION calls SetUpDen, and its totem object
+@ The totem den (src/monotype/trials.c): the map TotemDen's ON_TRANSITION calls SetUpDen, and its totem object
 @ (OBJ_EVENT_GFX_VAR_6, hidden by FLAG_TEMP_1C) runs DenTotem.
 Common_EventScript_SetUpDen::
 	special SetMonotypeMentorGfx
@@ -332,11 +332,11 @@ Common_EventScript_DenTotem::
 
 Common_EventScript_DenCleared:
 	special SetMonotypeDenBattle @ the item and the name again
-	fadescreen FADE_TO_BLACK
+	fadescreenswapbuffers FADE_TO_BLACK @ (a plain fadescreen leaves the den in twice its shade)
 	removeobject VAR_LAST_TALKED
 	setflag FLAG_TEMP_1C
 	setflag FLAG_DAILY_TOTEM_DEN
-	fadescreen FADE_FROM_BLACK
+	fadescreenswapbuffers FADE_FROM_BLACK
 	msgbox Common_Text_DenLeftSomething, MSGBOX_DEFAULT
 	giveitem VAR_0x8005
 	msgbox Common_Text_DenTomorrow, MSGBOX_DEFAULT
@@ -355,7 +355,7 @@ Common_Text_DenTomorrow:
 	.string "The den is quiet now. Another totem\n"
 	.string "will come tomorrow.$"
 
-@ The mentor beside the den (OBJ_EVENT_GFX_VAR_4, hidden by FLAG_TEMP_1B until the den opens) Hyper Trains
+@ The mentor in the den (OBJ_EVENT_GFX_VAR_4, hidden by FLAG_TEMP_1B until the den opens) Hyper Trains
 @ one stat of a party Pokémon for a BOTTLE CAP. The den leaves one every fourth day; Gym rematches give them.
 Common_EventScript_HideDenMentor::
 	setflag FLAG_TEMP_1B

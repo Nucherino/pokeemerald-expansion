@@ -480,7 +480,7 @@ class Area:
                 yield place, "", *DYNAMIC[0]
             if w and STORM_NOW and w["dest_map"] in STORM_CAVES and route.startswith("Route"):
                 # Shut unless the storm is here. On land a route has two mouths, both doors in its file, and one is open:
-                # Route 118's other one is the totem den's mouth, and `go` went round in a loop at it (TLS-059).
+                # Route 118's other one is shut, and `go` went round in a loop at it (TLS-059).
                 up = STORM_NOW[0]
                 if not up or up[0] != route or not self.folder.startswith("Underwater_") and up[1:3] != (x, y):
                     w = None

@@ -230,9 +230,11 @@ u32 GetMonotypeTrialInfo(u32 type, u32 stage, u32 field)
     return field == 0 ? trial->map : field == 1 ? trial->species : field == 2 ? trial->relic : sTrialLevels[stage];
 }
 
-// --- The totem den: from badge 3, once a day, a totem Pokémon of the player's type stands before the cave mouth on
-// Route 118's west bank (with a sign: Route118_EventScript_DenSign), taken from the pool (GetMonotypePool) and as strong as the last Gym's ace. Beaten or caught it
-// leaves the day's item; FLAG_DAILY_TOTEM_DEN keeps it away until tomorrow. ---
+// --- The totem den: from badge 3, once a day, a totem Pokémon of the player's type stands in the Totem Den,
+// a clearing in the woods behind the gap in the trees on Route 118's west bank (map TotemDen; the sign by the gap is
+// Route118_EventScript_DenSign). It is taken from the pool (GetMonotypePool) and as strong as the last Gym's ace. The
+// tiles around it are tall grass, so the battle is drawn in grass. Beaten or caught it leaves the day's
+// item; FLAG_DAILY_TOTEM_DEN keeps it away until tomorrow. ---
 
 // TRUE if this species is the target or evolves into it.
 static bool32 LineReaches(u32 species, u32 target)
@@ -294,7 +296,7 @@ u32 GetMonotypeDenInfo(u32 badges, u32 day, u32 field)
     }
 }
 
-// Special, the mentor beside the den: Hyper Trains stat VAR_RESULT (STAT_HP...; NUM_STATS for all six, the
+// Special, the mentor in the den: Hyper Trains stat VAR_RESULT (STAT_HP...; NUM_STATS for all six, the
 // Gold Bottle Cap) of party slot VAR_0x8004. FALSE, with nothing changed, if there is nothing left to raise
 // or the slot holds an Egg.
 bool32 MonotypeHyperTrain(void)

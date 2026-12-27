@@ -187,8 +187,8 @@ def find(g: Game, to: str):
             raise gba.ToolError(f"No storm is up now. {ASK_STORM}")
         route, x, y, sea = up
         return "tile", route, (x, y if sea else y + 1), "the storm's dark patch" if sea else "the storm's cave mouth"
-    if want in ("totemden", "thetotemden", "totem"):  # the cave on Route 118, as the quest log and the Leaders name it (TLS-058)
-        return "tile", "Route118", (9, 7), "the TOTEM DEN"
+    if want in ("totemden", "thetotemden", "totem"):  # as the quest log and the Leaders name it (TLS-058)
+        return "tile", "TotemDen", (9, 6), "the TOTEM DEN"  # before the totem's ring; in through the gap in Route 118's trees
     if want in ("guardian", "trialguardian"):
         site = trial(g)
         if not site:
@@ -305,7 +305,7 @@ def go(name: str, to: str, fight: bool = True) -> str:
       someone on this map by kind: "nurse", "mentor", "aide" (kinds as `look` lists them). Then `interact`.
       a wild Pokémon you can see: "ZIGZAGOON", or "wild" for the nearest. You walk into it and the battle starts.
         (Wild Pokémon appear in tall grass, caves and water as you walk around in them; `look` lists those in view.)
-      "TOTEM DEN": the cave on Route 118; "storm": the storm's cave mouth or dark patch
+      "TOTEM DEN": the clearing behind the gap in Route 118's trees, by its west end; "storm": the storm's cave mouth or dark patch
       a tile: "12,7" on this map, "FortreeCity 25,8" from anywhere
     On every map it passes through, the trip beats the trainers left there and picks up the item balls;
     battles are fought as an average player would (one line each in the reply) and a worn-out party is
@@ -905,8 +905,8 @@ def go(name: str, to: str, fight: bool = True) -> str:
                                                   "Dive) and walks in past the grunts; then go(to=\"MarineCave_End 9,26\"): the boss, then the legendary.\n",
                         "the storm's cave mouth": "The storm's cave mouth is right above you. Now go(to=\"TerraCave_End\"): it walks in past the grunts; "
                                                   "then go(to=\"TerraCave_End 17,26\"): the boss, then the legendary.\n",
-                        "the TOTEM DEN": "The TOTEM DEN is the cave right above you: today's totem waits in it (`interact`; one a day, from the 3rd "
-                                         "Badge). Your mentor beside it trains a stat for a BOTTLE CAP: go(to=\"mentor\").\n"}
+                        "the TOTEM DEN": "You are in the TOTEM DEN, at the ring of flowers: today's totem stands right above you (`interact`; one a day, from the 3rd "
+                                         "Badge). Your mentor near the way out trains a stat for a BOTTLE CAP: go(to=\"mentor\").\n"}
                 now = g.player()
                 there_now = g.map_folder() == there and (now["x"], now["y"]) == tuple(spot)
                 if why == "free" and not said and not there_now and (now["x"], now["y"]) != (me["x"], me["y"]) and (label in then or "cut" not in pressed):
