@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Monotype: other looks for single Pokemon's battle pictures (tickets SPR-004 to SPR-011).
+"""Monotype: other looks for single Pokemon's battle pictures (tickets SPR-004 to SPR-012).
 
 Each look is data below: a few colours of normal.pal, and where a recolour is not enough, a few pixel touches.
 
@@ -12,12 +12,15 @@ channel, and on the back the rim of src/monotype/rim.c, on the real tall grass b
 no rim, as in the summary. No battle boxes, and no screen filter.
 
 --apply writes normal.pal and the touched pictures (a female's own pictures take the same touches). shiny.pal is
-only given a value for a colour slot the look starts to use (a copy of the shiny colour named in "shiny"), but the
+only changed in the colour slots named in "shiny" (a copy of another shiny colour, or a colour), but the
 touches show on shiny ones too, since the pictures are shared. Apply to a clean tree: the touches are written for today's pixels.
 
 The owner's picks of Dec 26 are in the game (IN_GAME below): those eight are no longer drawn or applied, since
 their looks were written for the pictures as they were before. The other 24 stay as they are in the game; their
 looks stay here.
+
+Alolan Dugtrio (SPR-012) waits for the owner's pick: `--apply dugtrio_alola A`, `B` or `C` writes it. Its sheet is
+wider: the plain picture, two battlefields with the rim of each type that fields it, and the ordinary Dugtrio beside.
 
 Needs Pillow. The build does not run this.
 """
@@ -39,7 +42,7 @@ APP = rich.APP
 #   ("poly", index, over, points)   fill a polygon        ("line", index, over, points)   a one pixel line
 #   ("px", index, over, points)     single pixels         ("stamp", x, y, rows)           rows of hex indices, . keeps
 # over: the hex indices that may be painted over ("*": any pixel of the Pokemon, "" also the empty ones).
-# "shiny": for a slot no picture uses today, the index whose shiny colour it takes.
+# "shiny": the slots of shiny.pal that change too: the index whose shiny colour it takes, or a colour.
 
 
 def stamps(rows, *places):
@@ -68,6 +71,116 @@ DUG_LIGHT = [
 ]
 DUG_WARM = {12: (248, 200, 128), 13: (224, 152, 80), 14: (168, 104, 56), 15: (80, 40, 16)}
 NOSE = ["555.", "2235", "3345", "3445", "555."]
+
+# Alolan Dugtrio (SPR-012). Its colours: 2 gold, 11 (B) hair in shade, 6 white, 5 dark brown, 8 9 10 the nose, and the
+# grey rubble of its front picture, 14 (E) light, 13 (D) dark, 12 (C) the edge. 15 (F) is a second copy of 3 which only
+# the back picture uses, so looks B and C can make it the deep shade of the hair without a change to the front.
+ALOLA_DEEP = {15: (144, 88, 16)}
+ALOLA_NOSE = ["888.", "99A8", "9AA8", "AAA8", "888."]
+RUBBLE_BIG = ["..CCC..", ".CEEDC.", "CEEEDDC", "CEEDDDC", ".CCCCC."]
+RUBBLE_MID = [".CCC.", "CEEDC", "CEDDC", ".CCC."]
+RUBBLE_SMALL = [".CC.", "CEDC", ".CC."]
+RUBBLE = (stamps(RUBBLE_MID, (13, 41), (26, 42), (42, 41)) + stamps(RUBBLE_BIG, (4, 42), (34, 42), (52, 42))
+          + stamps(RUBBLE_BIG, (18, 42), (45, 43)) + stamps(RUBBLE_SMALL, (0, 44), (11, 44), (31, 44), (41, 44), (59, 44))
+          + [("line", 12, "12567BF", [(1, 46), (61, 46)]), ("line", 12, "B", [(14, 45), (17, 45)])])
+ALOLA_LIGHT = [
+    # the flat white bars become short glints that follow the round of each head
+    ("line", 2, "6F", [(5, 24), (6, 25), (16, 25)]),
+    ("line", 2, "F6", [(17, 25), (27, 22)]),
+    ("px", 6, "2", [(8, 23), (9, 22), (10, 21), (11, 21), (8, 24), (9, 23)]),
+    # the light runs down the hair in locks
+    ("poly", 2, "BF", [(16, 24), (21, 21), (20, 24), (19, 29), (17, 34), (16, 30), (14, 37), (13, 34)]),
+    ("line", 11, "2", [(8, 30), (7, 37)]),
+    ("line", 11, "2", [(12, 28), (11, 37)]),
+    # a stray thin line of light in the shade of the left head goes
+    ("poly", 11, "2F", [(21, 23), (26, 21), (26, 24), (21, 25)]), ("line", 2, "B", [(17, 24), (20, 23)]),
+    ("line", 11, "1", [(25, 40), (25, 44)]),
+    # dark seams between the heads
+    ("line", 5, "*", [(26, 20), (28, 23), (30, 27)]),
+    ("line", 5, "*", [(31, 30), (32, 33), (32, 37), (34, 40), (36, 43), (37, 46)]),
+    ("line", 5, "*", [(35, 26), (37, 24), (40, 23), (46, 22), (50, 23)]),
+    ("line", 2, "1F", [(36, 27), (38, 25), (40, 24), (44, 23)]), ("px", 2, "1BF", [(47, 25), (48, 25), (47, 24)]),
+    # the ragged hem of the light on the right head, and two locks in its shade
+    ("poly", 2, "BF", [(36, 31), (40, 30), (38, 36)]),
+    ("poly", 2, "BF", [(45, 28), (50, 29), (48, 35)]),
+    ("poly", 2, "BF", [(54, 28), (57, 29), (56, 33)]),
+]
+# look B: slot 15 is now the deep shade, so its old soft edges turn gold first
+WHOLE = [(0, 0), (63, 0), (63, 63), (0, 63)]
+ALOLA_EDGE = [(12, 17), (21, 17), (33, 17), (41, 17), (10, 18), (23, 18), (29, 19), (45, 19), (47, 20), (53, 24), (55, 25), (4, 27), (59, 29), (1, 44), (0, 45)]
+ALOLA_THIRD = [
+    # one dark edge all round, in place of the rosy one with its soft corners
+    ("px", 5, "F", ALOLA_EDGE), ("px", 5, "B", [(3, 36), (13, 17)]), ("line", 11, "1", [(25, 40), (25, 44)]), ("px", 2, "1BF", [(47, 25), (48, 25), (47, 24)]), ("px", 5, "*", [(37, 24), (38, 24), (36, 25), (37, 25)]),
+    ("line", 2, "1F", [(36, 27), (38, 25), (40, 24), (44, 23)]),
+    ("poly", 5, "17", WHOLE), ("poly", 2, "F", WHOLE), ("line", 11, "2", [(55, 34), (60, 34)]), ("line", 11, "2", [(55, 35), (60, 35)]),
+    # the third head stands four pixels taller, with a lit cap and its own shade
+    ("poly", 11, "*", [(29, 24), (29, 17), (31, 15), (34, 13), (43, 13), (46, 15), (48, 18), (49, 22), (40, 23), (36, 25), (34, 27), (31, 27)]),
+    ("poly", 11, "", [(29, 21), (29, 17), (31, 15), (34, 13), (43, 13), (46, 15), (48, 18), (49, 22), (40, 23)]),
+    ("poly", 2, "B", [(30, 22), (30, 17), (34, 14), (41, 14), (39, 16), (38, 20), (36, 18), (35, 22), (33, 19), (32, 23)]),
+    ("poly", 15, "B", [(43, 14), (46, 16), (48, 21), (44, 21), (45, 18)]),
+    ("poly", 15, "2B", [(31, 26), (32, 24), (36, 22), (40, 21), (44, 21), (40, 23), (36, 24), (33, 27)]),
+    ("line", 5, "", [(29, 20), (29, 17), (31, 15), (34, 13), (43, 13), (46, 15), (48, 18), (49, 22)]),
+    ("line", 5, "*", [(29, 20), (29, 17), (31, 15), (34, 13), (43, 13), (46, 15), (48, 18), (49, 22)]),
+    ("px", 6, "2B", [(32, 17), (33, 16), (34, 16), (32, 18)]),
+    ("poly", 15, "2B", [(29, 25), (32, 25), (33, 27), (30, 27)]),
+] + stamps(ALOLA_NOSE, (47, 16)) + ALOLA_LIGHT + [
+    # the shaded side of the two heads in front, in locks
+    ("poly", 15, "B", [(26, 22), (28, 25), (31, 32), (32, 38), (36, 46), (29, 46), (29, 38), (27, 42), (27, 33), (25, 36), (26, 28)]),
+    ("poly", 15, "B", [(60, 31), (60, 46), (52, 46), (54, 39), (55, 43), (57, 35), (58, 38)]),
+    ("line", 15, "B", [(22, 29), (21, 36), (21, 42)]),
+    ("line", 15, "B", [(43, 33), (42, 41)]),
+    ("line", 15, "B", [(49, 36), (48, 42)]),
+    # the seam between them, two pixels wide at the foot
+    ("line", 5, "*", [(33, 34), (33, 37), (35, 40), (37, 43), (38, 46)]),
+    # specks left where the old edge was
+    ("px", 2, "5", [(39, 25)]), ("px", 5, "B", [(38, 24)]), ("px", 15, "2B", [(33, 27), (34, 27), (33, 28)]),
+]
+# look C: the same three heads drawn again as three manes, in the order the eye meets them from the back
+MANE_REAR = [(24, 30), (24, 17), (26, 13), (29, 10), (33, 8), (40, 8), (44, 10), (47, 13), (49, 17), (50, 23), (50, 30)]
+MANE_RIGHT = [(33, 46), (32, 34), (34, 29), (37, 25), (41, 22), (49, 22), (53, 24), (56, 27), (58, 31), (59, 36), (60, 40), (62, 43), (60, 46)]
+MANE_LEFT = [(0, 46), (2, 43), (4, 39), (4, 26), (6, 22), (9, 19), (13, 16), (21, 16), (25, 18), (28, 21), (30, 25), (31, 30), (32, 35),
+             (34, 41), (36, 46)]
+ALOLA_MANES = [
+    ("poly", 0, "*", WHOLE),
+    # the third head
+    ("poly", 11, "", MANE_REAR),
+    ("poly", 2, "B", [(25, 24), (25, 17), (28, 12), (33, 9), (39, 9), (41, 12), (39, 18), (37, 14), (36, 21), (33, 15), (31, 24), (28, 17), (27, 25)]),
+    ("poly", 15, "B", [(45, 11), (48, 16), (49, 23), (43, 23), (44, 19), (46, 21), (46, 14)]),
+    ("poly", 15, "2B", [(31, 28), (30, 24), (34, 26), (37, 23), (41, 20), (49, 20), (49, 24), (40, 24), (36, 30)]),
+    ("line", 6, "2", [(27, 17), (29, 14), (31, 12)]), ("line", 6, "2", [(28, 17), (30, 14)]), ("line", 6, "2", [(33, 11), (35, 11)]),
+    ("line", 11, "2", [(35, 10), (33, 14), (32, 18)]), ("line", 15, "B", [(42, 13), (41, 19)]), ("line", 15, "B", [(39, 17), (38, 21)]),
+    ("line", 5, "*", MANE_REAR),
+    *stamps(ALOLA_NOSE, (48, 15)),
+    # the right head
+    ("poly", 11, "*", MANE_RIGHT), ("poly", 11, "", MANE_RIGHT),
+    ("poly", 2, "B", [(34, 38), (34, 30), (38, 25), (42, 23), (48, 23), (50, 26), (48, 31), (46, 27), (45, 36), (42, 30), (40, 40), (38, 32), (36, 41)]),
+    ("poly", 15, "B", [(54, 25), (57, 31), (58, 36), (60, 42), (59, 46), (47, 46), (48, 38), (50, 43), (51, 33), (53, 39), (54, 30)]),
+    ("line", 6, "2", [(35, 31), (37, 28), (39, 26)]), ("line", 6, "2", [(36, 31), (38, 28)]), ("line", 6, "2", [(41, 25), (43, 25)]),
+    ("line", 11, "2", [(43, 24), (41, 28), (40, 33)]), ("line", 15, "B", [(47, 32), (45, 38), (44, 45)]), ("line", 15, "B", [(51, 26), (51, 32)]),
+    ("line", 5, "F", [(56, 33), (56, 38), (55, 45)]), ("line", 5, "F", [(53, 40), (51, 45)]),
+    ("line", 5, "*", MANE_RIGHT),
+    *stamps(ALOLA_NOSE, (58, 31), (30, 28)),
+    # the left head, nearest
+    ("poly", 11, "*", MANE_LEFT), ("poly", 11, "", MANE_LEFT),
+    ("poly", 2, "B", [(5, 38), (5, 26), (8, 21), (14, 17), (20, 17), (23, 20), (22, 24), (20, 30), (18, 25), (17, 36), (15, 29), (13, 42), (11, 33), (9, 43), (7, 34)]),
+    ("poly", 2, "B", [(1, 45), (4, 41), (5, 37), (6, 42), (4, 46)]),
+    ("poly", 15, "B", [(27, 21), (30, 26), (31, 32), (33, 40), (35, 46), (20, 46), (21, 38), (23, 43), (24, 32), (26, 39), (26, 27)]),
+    ("line", 6, "2", [(6, 27), (8, 23), (11, 20)]), ("line", 6, "2", [(7, 27), (9, 23), (11, 21)]), ("line", 6, "2", [(13, 19), (16, 18)]),
+    ("line", 11, "2", [(16, 18), (13, 22), (11, 28), (11, 36)]), ("line", 11, "2", [(7, 29), (7, 38)]),
+    ("line", 15, "B", [(22, 27), (20, 33), (18, 44)]), ("line", 15, "B", [(24, 21), (25, 28)]),
+    ("line", 5, "F", [(28, 26), (29, 33), (31, 44)]), ("line", 5, "F", [(26, 38), (27, 45)]),
+    ("line", 5, "*", MANE_LEFT),
+]
+RUBBLE_SLAB = ["...CCCC..", ".CCE6EDC.", "CEEEEDDDC", "CEEEDDDDC", "CEEDDDCC.", ".CCCCC..."]
+RUBBLE_SHARD = ["..CC..", ".CEEC.", "CEEDC.", "CEEDDC", "CEDDDC", "CCCCCC"]
+RUBBLE_BANK = (stamps(RUBBLE_SHARD, (26, 40), (47, 40)) + stamps(RUBBLE_MID, (17, 42), (38, 42), (59, 42))
+               + stamps(RUBBLE_SLAB, (8, 41), (30, 42), (51, 41)) + stamps(RUBBLE_BIG, (14, 43), (21, 42), (41, 43))
+               + stamps(RUBBLE_SMALL, (38, 44), (27, 44), (48, 44), (59, 44))
+               + [("poly", 12, "25BF", [(6, 45), (62, 45), (62, 46), (6, 46)])]
+               # the ends of the hair lie over the stones
+               + [("poly", 2, "*", [(5, 37), (3, 42), (1, 45), (5, 45), (8, 42), (8, 37)]),
+                  ("line", 11, "2", [(6, 39), (5, 43), (3, 45)]),
+                  ("line", 5, "", [(4, 37), (3, 41), (0, 45), (1, 46), (6, 46), (9, 42), (9, 40)])])
 
 # Beartic's ice: 7 dark, 8 mid, 9 light, 5 the glint
 CREST = [
@@ -152,6 +265,14 @@ LOOKS = {
         {"key": "B", "label": "A, and broken soil along the bottom", "palette": DUG_WARM, "back": DUG_LIGHT + SOIL},
         {"key": "C", "label": "B, and a nose tip on two heads", "palette": DUG_WARM,
          "back": DUG_LIGHT + stamps(NOSE, (46, 21), (55, 34)) + SOIL},
+    ]},
+    "dugtrio_alola": {"name": "Alolan Dugtrio", "folder": "dugtrio/alola", "type": "STEEL", "best": "C",
+                      "beside": "dugtrio", "variants": [
+        {"key": "A", "label": "light: lit locks, dark seams, broken rock along the bottom", "palette": {}, "back": ALOLA_LIGHT + RUBBLE},
+        {"key": "B", "label": "A, the third head taller with its nose, strong seams and edge",
+         "palette": ALOLA_DEEP, "shiny": ALOLA_DEEP, "back": ALOLA_THIRD + RUBBLE},
+        {"key": "C", "label": "drawn again: three glossy manes, hair and noses over a bank of rock",
+         "palette": ALOLA_DEEP, "shiny": ALOLA_DEEP, "back": ALOLA_MANES + RUBBLE_BANK},
     ]},
     "beartic": {"name": "Beartic", "type": "ICE", "best": "A", "variants": [
         {"key": "A", "label": "deep blue shadow planes, white edge light",
@@ -1140,7 +1261,7 @@ def back_of(rows, variant):
 
 # --- a species and its looks ------------------------------------------------
 def files(species):
-    folder = rich.GFX / species
+    folder = rich.GFX / LOOKS[species].get("folder", species)
     front = folder / ("anim_front.png" if (folder / "anim_front.png").exists() else "front.png")
     return folder, front, folder / "back.png"
 
@@ -1261,12 +1382,12 @@ def back_offset(species):
 BACKGROUNDS = {}
 
 
-def scene(species, key, ground):
+def scene(species, key, ground, type_name=None):
     """The player's side of the battle screen: x 36-108, y 48-112 (the text box starts at 112). No ground: dark."""
     if ground not in BACKGROUNDS:
         BACKGROUNDS[ground] = background(ground) if ground else Image.new("RGB", (240, 160), (40, 40, 56))
     pal, _, back, loaded = made(species, key)
-    rows, rimmed = with_rim(back, loaded, rim_colour(LOOKS[species]["type"]))
+    rows, rimmed = with_rim(back, loaded, rim_colour(type_name or LOOKS[species]["type"]))
     screen = BACKGROUNDS[ground].copy()
     pic = sprite(rows, rimmed)
     screen.paste(pic, (40, 48 + back_offset(species)), pic)
@@ -1346,6 +1467,47 @@ def sheet(species):
     return img
 
 
+def sheet_beside(species):
+    """For a look that must go with another Pokemon: every back plain and on two battlefields, and the other's own."""
+    entry, other = LOOKS[species], LOOKS[species]["beside"]
+    columns = [(species, key) for key in ["Now"] + [v["key"] for v in entry["variants"]]] + [(other, "Now")]
+    width = COLUMN * len(columns) + 2 * EDGE
+    probe = ImageDraw.Draw(Image.new("RGB", (1, 1)))
+    text = font(26)
+    labels = [wrap(probe, look(s, k)["label"], text, COLUMN - 2 * EDGE) for s, k in columns]
+    labels[-1] = wrap(probe, "for comparison: the look picked before, in the game", text, COLUMN - 2 * EDGE)
+    caption = wrap(probe, "Backs with the build's richer colours. In battle: put together from the game's own backgrounds "
+                   "and its rules for the place and the type rim, down to the text box; not a screenshot. The front "
+                   "does not change in any look.", font(24), width - 2 * EDGE)
+    top = 140 + max(len(lines) for lines in labels) * 32 + 12
+    rows = [("back picture", 256), ("battle: Steel team, grass", 256), ("battle: Ground team, cave", 256), ("front", 256)]
+    img = Image.new("RGB", (width, top + sum(h + 44 for _, h in rows) + len(caption) * 30 + 24), PAPER)
+    draw = ImageDraw.Draw(img)
+    draw.text((EDGE, 14), entry["name"] + ": back picture", font=font(46), fill=INK)
+    draw.rectangle((EDGE + COLUMN * (len(columns) - 1) - 8, 76, width - 1, img.height - len(caption) * 30 - 24), fill=(232, 236, 244))
+    for n, (name, key) in enumerate(columns):
+        x, y = EDGE + n * COLUMN, top
+        draw.text((x + 144, 108), key if name == species else "Ordinary", font=font(40), fill=INK, anchor="mm")
+        for i, line in enumerate(labels[n]):
+            draw.text((x + 4, 140 + i * 32), line, font=text, fill=INK)
+        _, _, back, loaded = made(name, key)
+        plain = Image.new("RGB", (72, 64), (200, 208, 200))
+        pic = sprite(back, loaded)
+        plain.paste(pic, (4, 8), pic)
+        own = "GROUND" if name == other else "STEEL"
+        front = Image.new("RGB", (72, 64), (236, 236, 228))
+        front.paste(front_card(name, key), (4, 0))
+        for (title, height), pane in zip(rows, (plain, scene(name, key, "tall_grass", own), scene(name, key, "cave", "GROUND"), front)):
+            if name == other:
+                title = title.replace("Steel", "Ground")
+            draw.text((x + 4, y + 8), title, font=font(18), fill=(80, 80, 96))
+            img.paste(big(pane, 4), (x, y + 34))
+            y += height + 44
+    for i, line in enumerate(caption):
+        draw.text((EDGE, img.height - 14 - (len(caption) - i) * 30), line, font=font(24), fill=(70, 70, 80))
+    return img
+
+
 def overview(names):
     cell_w, cell_h = 216 * 2 + 40, 192 + 110
     species = list(names or LOOKS)
@@ -1368,7 +1530,7 @@ def sheets(out, names):
     names = names or [name for name in LOOKS if name not in IN_GAME]
     out.mkdir(parents=True, exist_ok=True)
     for name in names:
-        sheet(name).save(out / f"{name}.png")
+        (sheet_beside if "beside" in LOOKS[name] else sheet)(name).save(out / f"{name}.png")
         print(out / f"{name}.png")
     if len(names) != 1:
         overview(names).save(out / "overview.png")
@@ -1408,7 +1570,7 @@ def apply(species, key):
     shiny = rich.read_pal(folder / "shiny.pal")
     shiny += [(0, 0, 0)] * (size - len(shiny))
     for index, like in variant.get("shiny", {}).items():
-        shiny[index] = shiny[like]
+        shiny[index] = like if isinstance(like, tuple) else shiny[like]
     pictures = [(front_file, front, "front"), (back_file, back, "back")]
     # a female with pictures of her own takes the same touches
     female_front, female_back = folder / "anim_frontf.png", folder / "backf.png"
