@@ -7,7 +7,7 @@
 | `play/` | those tools and what they stand on, one module by job (below), and each run's books |
 | `harness.lua` | the script inside mGBA: takes text commands on a socket, reads memory, presses buttons |
 | `setup.sh` | downloads mGBA into `mgba/` (once per machine); `cloud_setup.sh` is a copy of the cloud environment's setup script |
-| `saves/` | the save every new game starts from (Route 101, before the type is picked), and two more for `check_play.py`: Mt. Chimney's cable car station, and Mauville at 2 Badges with the roads the story shuts |
+| `saves/` | the save every new game starts from (Route 101, before the type is picked), and four more for `check_play.py`: Mt. Chimney's cable car station (`cable-car`), Mauville at 2 Badges with the roads the story shuts (`wally`), Victory Road's boulders (`victory-road`) and the League's door (`league`) |
 
 ## play/: the player tools by job
 

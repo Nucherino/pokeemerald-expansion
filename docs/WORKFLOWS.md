@@ -89,10 +89,6 @@ The redrawn screens come from scripts that read the original art from git, so th
 Pokémon) need no Pillow: `python3 app/dev_scripts/monotype_aura_gfx.py` (`--show` prints them). `uv run tests/play/screens.py OUT` takes pictures of the menus from
 a saved game.
 
-`app/dev_scripts/monotype_ui_options.py` drew the options of the screen tickets UI-009, UI-010 and UI-018 to UI-026, all
-decided. It stays for its drawing helpers (the START MEGA tab uses them); the save behind most of its base pictures is
-no longer kept.
-
 The Pokémon's richer colours are one rule in `app/dev_scripts/monotype_rich_palettes.py`; `make` applies it (nothing
 to run by hand, nothing to commit). `python3 app/dev_scripts/monotype_rich_palettes.py --check` puts every palette
 against the rule's guard rails and, where the game is built, compares the built palettes; CI runs it.
@@ -103,7 +99,8 @@ draws every comparison sheet and an overview (name species after `OUT` for those
 writes one look into the game's pictures and palettes, a female's own pictures included. The owner picked eight on Dec 26 (Dugtrio C,
 Beartic B, Dusclops B, Abomasnow A, Snover A, Avalugg A, Graveler A, Duskull A): those are in the game, and the
 script no longer draws or applies them (`IN_GAME`). Alolan Dugtrio's back picture (SPR-012: `dugtrio_alola`, look C,
-the owner's pick of Dec 27) is in the game too: do not apply a look to it again.
+the owner's pick of Dec 27) is in the game too, and the script refuses it the same way. The looks not picked stay
+in the script: it is the sprites team's tool for the next Pokémon a player calls dull.
 
 A move's animation: `uv run tests/play/anim_sheet.py MOVE [MOVE…]` plays each move in a battle and writes a sheet (every
 fourth frame) and a GIF at the game's speed to `tests/play/results/anim/` (not in git). `--user` and `--target` pick the

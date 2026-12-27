@@ -4,13 +4,46 @@ the L MOVE INFO tab: its frame, its white key box and its colour numbers, so bot
 Run from the repo root: uv run --with pillow app/dev_scripts/monotype_mega_tab_gfx.py"""
 import os
 from PIL import Image
-from monotype_ui_options import TINY, nine_slice, rect, stamp  # the option the owner picked was drawn with these
 
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))  # paths are from app/
 
 G = "graphics/battle_interface/"
 # Colour numbers of the tab's palette: the key's white box, the grey of "L", a dark ink.
 WHITE, GREY, INK = 7, 10, 11
+# The letters of START and MEGA, five rows high.
+TINY = {"S": [".##", "#..", ".#.", "..#", "##."], "T": ["###", ".#.", ".#.", ".#.", ".#."],
+        "A": [".#.", "#.#", "###", "#.#", "#.#"], "R": ["##.", "#.#", "##.", "#.#", "#.#"],
+        "M": ["#...#", "##.##", "#.#.#", "#...#", "#...#"], "E": ["###", "#..", "##.", "#..", "###"],
+        "G": [".###", "#...", "#.##", "#..#", ".###"]}
+
+
+def rect(image, box, colour, rounded=False):
+    """Fill box = (left, top, right, bottom), right and bottom not included; rounded cuts the four corner pixels."""
+    left, top, right, bottom = box
+    for y in range(top, bottom):
+        for x in range(left, right):
+            if not (rounded and x in (left, right - 1) and y in (top, bottom - 1)):
+                image.putpixel((x, y), colour)
+
+
+def stamp(image, x, y, rows, colours):
+    for j, line in enumerate(rows):
+        for i, dot in enumerate(line):
+            if dot in colours:
+                image.putpixel((x + i, y + j), colours[dot])
+
+
+def nine_slice(image, source, frame, box, corner=6):
+    """Draw a copy of the window `frame` of `source` at `box`, its edges and middle stretched."""
+    sl, st, sr, sb = frame
+    left, top, right, bottom = box
+    for y in range(top, bottom):
+        sy = st + (y - top) if y - top < corner else sb - (bottom - y) if bottom - y <= corner else st + corner
+        for x in range(left, right):
+            sx = sl + (x - left) if x - left < corner else sr - (right - x) if right - x <= corner else sl + corner
+            colour = source.getpixel((sx, sy))
+            if colour != (0, 0, 0):  # outside the frame's round corners
+                image.putpixel((x, y), colour)
 
 
 def word(image, x, y, text, colour):
