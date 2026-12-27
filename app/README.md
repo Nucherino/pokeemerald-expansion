@@ -31,9 +31,10 @@ Build from the repository's root: `make -j4` (the ROM), `make check -j4` (the te
 | `src/monotype/party_grid.c` | the party screen's two columns of cards: a card's tiles, item name and EXP bar, and the cursor |
 | `src/monotype/quest_log.c` | the quest log's page: what to collect, what is open, what is done |
 | `src/monotype/start_menu.c` | the start menu's icons and the palette they are drawn in |
-| `src/monotype/trainer_card.c` | the Trainer Card's Badge row: the count, and each empty slot's Gym type (its picture: `dev_scripts/monotype_card_gfx.py`) |
+| `src/monotype/trainer_card.c` | the Trainer Card's Badge row: the count, each empty slot's Gym type, and the aura's stage as a title (its picture: `dev_scripts/monotype_card_gfx.py`) |
 | `src/monotype/tm_facts.c` | a TM's type box and who in the party can learn it, for the TM shop and the Bag |
 | `src/monotype/rim.c` | the rim in the team type's colour round the player's own Pokémon in battle, drawn into the loaded back picture |
+| `src/monotype/aura.c` | what the Badges add to the rim: the flash and the glow from Badge 3, the type's effect behind the Pokémon from Badge 6, the stage's name |
 | `src/monotype/dex_chip.c` | the chip behind a number of the player's type in the Pokédex list |
 | `src/monotype/field_moves.c` | whether a field move works where the player stands: the party menu greys it where it doesn't |
 | `src/monotype/mega_tab.c` | the START MEGA tab on the Mega trigger in battle |
@@ -54,6 +55,7 @@ The tables those files read are in `src/monotype/data/`, included where they are
 | `legendary_spots.h` | by type: the six legendaries before the League | hand |
 | `rivals.h` | the rival's type, the rival's and Wally's fights and level shifts | hand and `agents/sim/` |
 | `rim_colors.h` | by type: the colour of the rim round the player's Pokémon | hand |
+| `aura_gfx.h` | the aura's colours by type and its small pictures (leaves, drops, stones...) | `dev_scripts/monotype_aura_gfx.py` |
 | `quests.h` | the story goals and side quests of the quest log | hand |
 | `boss_text.h`, `mentor_text.h` | generated dialogue | `dev_scripts/monotype_boss_text.py`, `monotype_mentor_text.py` only |
 | `exchange.h`, `gym_tms.h` | generated lists: the exchange aides', the mentor's Gym TMs | `dev_scripts/monotype_exchange.py`, `monotype_gym_tms.py` only |

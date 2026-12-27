@@ -1416,6 +1416,8 @@ void AllocateMonSpritesGfx(void)
 
 void FreeMonSpritesGfx(void)
 {
+    MonotypeAuraEnd(); // Monotype: whatever is left of the aura behind the player's Pokémon
+
     if (gMonSpritesGfxPtr == NULL)
         return;
 

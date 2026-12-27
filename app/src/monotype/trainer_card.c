@@ -1,7 +1,12 @@
 #include "global.h"
 #include "bg.h"
+#include "event_data.h"
+#include "international_string_util.h"
+#include "menu.h"
 #include "monotype.h"
 #include "palette.h"
+#include "string_util.h"
+#include "text.h"
 #include "window.h"
 #include "constants/rgb.h"
 
@@ -17,6 +22,10 @@
 #define SLOT_HEIGHT 16
 #define COUNT_X   (72 - WINDOW_X)
 #define COUNT_Y   (114 - WINDOW_Y)
+
+// The title, in the card's text window.
+#define TITLE_RIGHT 208
+#define TITLE_Y     100
 
 // badge_slots.png (dev_scripts/monotype_card_gfx.py): a chip per Gym, 16 rows each, then "012345678/" in 8x8 cells.
 #define SHEET_WIDTH     24
@@ -47,6 +56,19 @@ void ClearMonotypeBadgeSlots(u16 *frontTilemap, const u8 *badges)
             line[4 + 3 * i] = line[5 + 3 * i] = line[3 + 3 * i];
         }
     }
+}
+
+// "Fire Master" at the right of the Badge label: what the Badges make of the team's aura in battle (aura.c).
+void PrintMonotypeAuraTitle(u32 windowId, const u8 *colors)
+{
+    u8 title[24];
+    u32 type = VarGet(VAR_MONOTYPE);
+
+    if (!MONOTYPE_TEAM_RIM || GetMonotypeRimColorOfType(type) == RGB_BLACK)
+        return;
+    BufferMonotypeAuraTitle(title, type, GetMonotypeAuraStage());
+    AddTextPrinterParameterized3(windowId, FONT_SMALL, GetStringRightAlignXOffset(FONT_SMALL, title, TITLE_RIGHT), TITLE_Y,
+                                 colors, TEXT_SKIP_DRAW, title);
 }
 
 // Seven parts of the type's colour and three of the band behind it.

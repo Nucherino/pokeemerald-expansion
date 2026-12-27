@@ -13,6 +13,7 @@
 #include "gpu_regs.h"
 #include "graphics.h"
 #include "main.h"
+#include "monotype.h"
 #include "malloc.h"
 #include "menu.h"
 #include "m4a.h"
@@ -373,6 +374,8 @@ void LaunchBattleAnimation(u32 animType, u32 animId)
             }
         }
     }
+
+    MonotypeAuraLetGo(); // Monotype: an animation finds as many sprites, tiles and palettes free as ever
 
     sAnimHideHpBoxes = !(animType == ANIM_TYPE_MOVE && animId == MOVE_TRANSFORM);
     if (animType != ANIM_TYPE_MOVE)

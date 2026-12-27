@@ -1,5 +1,6 @@
 #include "global.h"
 #include "battle.h"
+#include "battle_anim.h"
 #include "event_data.h"
 #include "field_player_avatar.h"
 #include "item.h"
@@ -42,6 +43,7 @@
 #include "malloc.h"
 #include "palette.h"
 #include "constants/rgb.h"
+#include "util.h"
 
 static bool32 HasType(enum Species species, enum Type type)
 {
@@ -3534,4 +3536,297 @@ TEST("Monotype: every line the mentor says after a loss fits, for every Gym and 
         StringCopy(gStringVar3, COMPOUND_STRING("three"));
         EXPECT(TextFits(sTexts[i]));
     }
+}
+
+TEST("Monotype: the aura's stage follows the Badges, and has a name for the Trainer Card")
+{
+    static const u8 stages[] = {MONOTYPE_AURA_ROOKIE, MONOTYPE_AURA_ROOKIE, MONOTYPE_AURA_ROOKIE,
+                                MONOTYPE_AURA_EXPERT, MONOTYPE_AURA_EXPERT, MONOTYPE_AURA_EXPERT,
+                                MONOTYPE_AURA_MASTER, MONOTYPE_AURA_MASTER, MONOTYPE_AURA_MASTER};
+    u8 title[32];
+    u32 badges, type, stage;
+
+    for (badges = 0; badges <= NUM_BADGES; badges++)
+    {
+        SetBadges(badges);
+        EXPECT_EQ(GetMonotypeAuraStage(), stages[badges]);
+    }
+    SetBadges(0);
+
+    BufferMonotypeAuraTitle(title, TYPE_FIRE, MONOTYPE_AURA_MASTER);
+    EXPECT_EQ(StringCompare(title, COMPOUND_STRING("Fire Master")), 0);
+    for (type = TYPE_NORMAL; type < TYPE_STELLAR; type++)
+    {
+        if (!IsValidMonotype(type))
+            continue;
+        for (stage = MONOTYPE_AURA_ROOKIE; stage <= MONOTYPE_AURA_MASTER; stage++)
+        {
+            BufferMonotypeAuraTitle(title, type, stage);
+            EXPECT_LE(StringLength(title), 15);
+            EXPECT_LE(GetStringWidth(FONT_SMALL, title, 0), 96); // right of the word BADGES and its count
+        }
+    }
+}
+
+// The player's Pokemon as it stands in battle, its sprite included.
+static void PutAuraMon(enum BattlerId battler, enum Species species)
+{
+    enum BattlerPosition position = GetBattlerPosition(battler);
+    struct Sprite *sprite;
+
+    CreatePartyMon(0, species);
+    BattleLoadMonSpriteGfx(&gParties[B_TRAINER_PLAYER][0], battler);
+    SetMultiuseSpriteTemplateToPokemon(species, position);
+    gBattlerSpriteIds[battler] = CreateSprite(&gMultiuseSpriteTemplate, position == B_POSITION_PLAYER_RIGHT ? 90 : 72, 90, 30);
+    sprite = &gSprites[gBattlerSpriteIds[battler]];
+    sprite->oam.paletteNum = battler;
+    sprite->callback = SpriteCallbackDummy;
+    sprite->data[0] = battler;
+    sprite->invisible = FALSE;
+}
+
+static void RunAura(u32 frames)
+{
+    while (frames-- != 0)
+        MonotypeAuraUpdate();
+}
+
+static u32 CountSprites(void)
+{
+    u32 i, count = 0;
+
+    for (i = 0; i < MAX_SPRITES; i++)
+        count += gSprites[i].inUse;
+    return count;
+}
+
+// A number for what is drawn in the aura's tiles; 0: nothing.
+static u32 AuraTilesSum(u32 tag)
+{
+    u32 i, sum = 0, start = GetSpriteTileStartByTag(tag);
+    const u32 *tiles = (const u32 *)(OBJ_VRAM0 + start * TILE_SIZE_4BPP);
+
+    if (start == TAG_NONE)
+        return 0;
+    for (i = 0; i < 96 * TILE_SIZE_4BPP / 4; i++)
+        sum = sum * 31 + tiles[i];
+    return sum;
+}
+
+static bool32 HasAura(void)
+{
+    return GetSpriteTileStartByTag(MONOTYPE_AURA_TAG) != TAG_NONE || GetSpriteTileStartByTag(MONOTYPE_AURA_TAG + 1) != TAG_NONE
+        || IndexOfSpritePaletteTag(MONOTYPE_AURA_TAG) != 0xFF;
+}
+
+static void StartAuraTest(void)
+{
+    u32 i;
+
+    ResetSpriteData();
+    FreeAllSpritePalettes();
+    ResetPaletteFade();
+    gReservedSpritePaletteCount = MAX_BATTLERS_COUNT;
+    AllocateBattleSpritesData();
+    AllocateMonSpritesGfx();
+    gBattleStruct = AllocZeroed(sizeof(*gBattleStruct));
+    gMain.inBattle = TRUE; // IsContest() says yes outside a battle
+    gAnimScriptActive = FALSE;
+    gBattleTypeFlags = 0;
+    gBattlersCount = 2;
+    for (i = 0; i < MAX_BATTLERS_COUNT; i++)
+    {
+        gBattlerPositions[i] = i;
+        gBattlerPartyIndexes[i] = i / 2;
+        gBattlerSpriteIds[i] = MAX_SPRITES;
+    }
+}
+
+static void EndAuraTest(void)
+{
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+    SetBadges(0);
+    gBattleTypeFlags = 0;
+    gMain.inBattle = FALSE;
+    gBattlersCount = 0;
+    TRY_FREE_AND_SET_NULL(gBattleStruct);
+    FreeMonSpritesGfx();
+    FreeBattleSpritesData();
+    ResetSpriteData();
+    FreeAllSpritePalettes();
+    gReservedSpritePaletteCount = 0;
+}
+
+TEST("Monotype: from Badge 6 on each type has an effect of its own behind the player's Pokemon, and gives everything back")
+{
+    u32 sums[NUMBER_OF_MON_TYPES] = {0};
+    u32 type, other;
+    struct Sprite *mon;
+
+    StartAuraTest();
+    for (type = TYPE_NORMAL; type < TYPE_STELLAR; type++)
+    {
+        if (!IsValidMonotype(type))
+            continue;
+        VarSet(VAR_MONOTYPE, type);
+        SetBadges(6);
+        ResetSpriteData();
+        PutAuraMon(B_BATTLER_0, SPECIES_CHARIZARD);
+        RunAura(80);
+        sums[type] = AuraTilesSum(MONOTYPE_AURA_TAG);
+        EXPECT_NE(sums[type], 0);
+        for (other = TYPE_NORMAL; other < type; other++)
+            EXPECT_NE(sums[type], sums[other]);
+        EXPECT_EQ(CountSprites(), 2);
+        MonotypeAuraLetGo();
+        EXPECT_EQ(CountSprites(), 1);
+        EXPECT(!HasAura());
+    }
+    EXPECT_EQ(GetMonotypeAuraEffect(TYPE_FIRE), MONOTYPE_AURA_FLAMES);
+    EXPECT_EQ(GetMonotypeAuraEffect(TYPE_GHOST), MONOTYPE_AURA_VEIL);
+    EXPECT_EQ(GetMonotypeAuraEffect(TYPE_ELECTRIC), MONOTYPE_AURA_SPARKS);
+    EXPECT_EQ(GetMonotypeAuraEffect(TYPE_DRAGON), MONOTYPE_AURA_BITS);
+
+    // Not before the sixth Badge.
+    SetBadges(5);
+    PutAuraMon(B_BATTLER_0, SPECIES_CHARIZARD);
+    RunAura(80);
+    EXPECT(!HasAura());
+
+    // It is hidden with its Pokemon, and gone while an animation runs.
+    SetBadges(8);
+    ResetSpriteData();
+    PutAuraMon(B_BATTLER_0, SPECIES_CHARIZARD);
+    mon = &gSprites[gBattlerSpriteIds[B_BATTLER_0]];
+    RunAura(80);
+    for (other = 0; other < MAX_SPRITES && (!gSprites[other].inUse || &gSprites[other] == mon); other++)
+        ;
+    ASSUME(other < MAX_SPRITES);
+    EXPECT(!gSprites[other].invisible);
+    EXPECT_EQ(gSprites[other].x, mon->x);
+    mon->y2 = 2;
+    RunAura(1);
+    EXPECT_EQ(gSprites[other].y2, 2);
+    mon->invisible = TRUE;
+    RunAura(1);
+    EXPECT(gSprites[other].invisible);
+    mon->invisible = FALSE;
+    gBattleSpritesDataPtr->battlerData[B_BATTLER_0].behindSubstitute = TRUE;
+    RunAura(20);
+    EXPECT(gSprites[other].invisible);
+    gBattleSpritesDataPtr->battlerData[B_BATTLER_0].behindSubstitute = FALSE;
+    MonotypeAuraLetGo();
+    gAnimScriptActive = TRUE;
+    RunAura(80);
+    EXPECT(!HasAura());
+    gAnimScriptActive = FALSE;
+    RunAura(80);
+    EXPECT(HasAura());
+
+    // The last free palette is not the aura's to keep.
+    for (type = 0; LoadSpritePaletteWithTag(gPlttBufferUnfaded, 0x7000 + type) != 0xFF; type++)
+        ;
+    RunAura(1);
+    EXPECT(!HasAura());
+
+    // The battle's end takes the rest.
+    ResetSpriteData();
+    FreeAllSpritePalettes();
+    PutAuraMon(B_BATTLER_0, SPECIES_CHARIZARD);
+    RunAura(80);
+    EXPECT(HasAura());
+    EndAuraTest();
+    EXPECT(!HasAura());
+}
+
+TEST("Monotype: both own Pokemon have an aura in a double battle, no foe, no partner and no one without a rim has")
+{
+    StartAuraTest();
+    VarSet(VAR_MONOTYPE, TYPE_WATER);
+    SetBadges(8);
+    gBattleTypeFlags = BATTLE_TYPE_DOUBLE;
+    gBattlersCount = MAX_BATTLERS_COUNT;
+    PutAuraMon(B_BATTLER_0, SPECIES_GYARADOS);
+    PutAuraMon(B_BATTLER_2, SPECIES_GYARADOS);
+    RunAura(80);
+    EXPECT_NE(AuraTilesSum(MONOTYPE_AURA_TAG), 0);
+    EXPECT_NE(AuraTilesSum(MONOTYPE_AURA_TAG + 1), 0);
+    EXPECT_EQ(CountSprites(), 4);
+
+    MonotypeAuraEnd();
+    ResetSpriteData();
+    gBattlerSpriteIds[B_BATTLER_0] = gBattlerSpriteIds[B_BATTLER_2] = MAX_SPRITES;
+    PutAuraMon(B_BATTLER_1, SPECIES_GYARADOS);
+    RunAura(80);
+    EXPECT(!HasAura());
+
+    gBattlerSpriteIds[B_BATTLER_1] = MAX_SPRITES;
+    gBattleTypeFlags = BATTLE_TYPE_DOUBLE | BATTLE_TYPE_TRAINER | BATTLE_TYPE_MULTI; // the right one is a partner's
+    PutAuraMon(B_BATTLER_2, SPECIES_GYARADOS);
+    RunAura(80);
+    EXPECT(!HasAura());
+
+    gBattleTypeFlags = 0;
+    VarSet(VAR_MONOTYPE, TYPE_NONE); // as with MONOTYPE_TEAM_RIM off: no rim
+    PutAuraMon(B_BATTLER_0, SPECIES_GYARADOS);
+    RunAura(80);
+    EXPECT(!HasAura());
+    EndAuraTest();
+}
+
+TEST("Monotype: from Badge 3 on the rim flashes at the send-out and then glows, and leaves the palette to others")
+{
+    u32 index, i, changes = 0, white = 0;
+    u16 color, *shown, last;
+    struct Sprite *mon;
+
+    StartAuraTest();
+    VarSet(VAR_MONOTYPE, TYPE_FIGHTING);
+    SetBadges(2);
+    PutAuraMon(B_BATTLER_0, SPECIES_MACHAMP);
+    color = GetMonotypeRimColor(B_BATTLER_0);
+    for (index = 1; index < 16 && gPlttBufferUnfaded[OBJ_PLTT_ID(B_BATTLER_0) + index] != color; index++)
+        ;
+    ASSUME(index < 16);
+    shown = &gPlttBufferFaded[OBJ_PLTT_ID(B_BATTLER_0) + index];
+    RunAura(60);
+    EXPECT_EQ(*shown, color);
+
+    SetBadges(3);
+    ResetSpriteData();
+    PutAuraMon(B_BATTLER_0, SPECIES_MACHAMP);
+    mon = &gSprites[gBattlerSpriteIds[B_BATTLER_0]];
+    mon->callback = SpriteCB_PlayerMonFromBall;
+    RunAura(5);
+    EXPECT_EQ(*shown, color); // not yet
+    mon->callback = SpriteCallbackDummy;
+    RunAura(5);
+    EXPECT_EQ(*shown, RGB(31, 31, 27));
+    RunAura(130);
+    for (i = 0, last = *shown; i < 120; i++, last = *shown)
+    {
+        RunAura(1);
+        changes += *shown != last;
+        white += *shown == RGB(31, 31, 27);
+        EXPECT_EQ(*shown, gPlttBufferUnfaded[OBJ_PLTT_ID(B_BATTLER_0) + index]);
+    }
+    EXPECT_GT(changes, 10);
+    EXPECT_EQ(white, 0);
+    EXPECT(!HasAura());
+
+    // A tint of the whole Pokemon stays as it is, and the glow goes on once it is over.
+    BlendPalette(OBJ_PLTT_ID(B_BATTLER_0), 16, 16, RGB_RED);
+    RunAura(40);
+    EXPECT_EQ(*shown, RGB_RED);
+    BlendPalette(OBJ_PLTT_ID(B_BATTLER_0), 16, 0, RGB_RED);
+    last = *shown;
+    RunAura(40);
+    EXPECT_NE(*shown, last);
+
+    // Out of sight it does not change.
+    mon->invisible = TRUE;
+    last = *shown;
+    RunAura(40);
+    EXPECT_EQ(*shown, last);
+    EndAuraTest();
 }

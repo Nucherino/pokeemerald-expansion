@@ -83,7 +83,8 @@ after a balance change, and the documents that a story change touches.
 The redrawn screens come from scripts that read the original art from git, so they can be rerun:
 `uv run --with pillow app/dev_scripts/monotype_frame_gfx.py`, and the same for `monotype_battle_gfx.py`,
 `monotype_party_gfx.py`, `monotype_dex_gfx.py`, `monotype_font.py`, `monotype_pokenav_gfx.py`, `monotype_bag_gfx.py`,
-`monotype_summary_gfx.py`, `monotype_card_gfx.py`. `uv run tests/play/screens.py OUT` takes pictures of the menus from
+`monotype_summary_gfx.py`, `monotype_card_gfx.py`. The aura's pictures and colours (Badge 6 and up, behind the player's
+Pokémon) need no Pillow: `python3 app/dev_scripts/monotype_aura_gfx.py` (`--show` prints them). `uv run tests/play/screens.py OUT` takes pictures of the menus from
 a saved game.
 
 Mock pictures of screen options, painted on real pictures and not built (the eleven screen tickets UI-009, UI-010 and

@@ -139,11 +139,15 @@ bool32 MonotypeAddRim(enum BattlerId battler, void *pic)
     u32 index;
 
     if (color == RGB_BLACK)
+    {
+        MonotypeAuraStart(battler, 0, RGB_BLACK, pic);
         return FALSE;
+    }
 
     index = TakeColor(pic, &gPlttBufferUnfaded[OBJ_PLTT_ID(battler)]);
     DrawRim(pic, index);
     LoadPalette(&color, OBJ_PLTT_ID(battler) + index, PLTT_SIZEOF(1));
     LoadPalette(&color, BG_PLTT_ID(8) + BG_PLTT_ID(battler) + index, PLTT_SIZEOF(1));
+    MonotypeAuraStart(battler, index, color, pic); // what the Badges add (aura.c)
     return TRUE;
 }

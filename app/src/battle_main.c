@@ -1742,6 +1742,7 @@ static void CB2_HandleStartMultiBattle(void)
 void BattleMainCB2(void)
 {
     AnimateSprites();
+    MonotypeAuraUpdate(); // the player's own Pokémon's aura follows them
     BuildOamBuffer();
     RunTextPrinters();
     UpdatePaletteFade();

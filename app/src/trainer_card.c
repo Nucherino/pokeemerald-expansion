@@ -1048,6 +1048,8 @@ static void PrintNameOnCardFront(void)
         AddTextPrinterParameterized3(WIN_CARD_TEXT, FONT_NORMAL, 20, 28, sTrainerCardTextColors, TEXT_SKIP_DRAW, buffer);
     else
         AddTextPrinterParameterized3(WIN_CARD_TEXT, FONT_NORMAL, 16, 33, sTrainerCardTextColors, TEXT_SKIP_DRAW, buffer);
+    if (!sData->isLink) // Monotype: a friend's card doesn't say which type they play
+        PrintMonotypeAuraTitle(WIN_CARD_TEXT, sTrainerCardTextColors);
 }
 
 static void PrintIdOnCard(void)

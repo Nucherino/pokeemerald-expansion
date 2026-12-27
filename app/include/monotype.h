@@ -116,10 +116,33 @@ void DrawMonotypeStartMenuIcon(u32 windowId, enum MonotypeMenuIcon icon, u32 x, 
 // monotype/trainer_card.c
 void ClearMonotypeBadgeSlots(u16 *frontTilemap, const u8 *badges);
 void DrawMonotypeBadgeSlots(u32 windowId, const u8 *badges);
+void PrintMonotypeAuraTitle(u32 windowId, const u8 *colors);
 // monotype/rim.c
 u16 GetMonotypeRimColor(enum BattlerId battler); // RGB_BLACK: this battler has no rim
 u16 GetMonotypeRimColorOfType(u32 type); // RGB_BLACK: no such type
 bool32 MonotypeAddRim(enum BattlerId battler, void *pic); // call once on a freshly loaded back picture and palette
+// monotype/aura.c: what the Badges add to the rim
+enum MonotypeAuraStage
+{
+    MONOTYPE_AURA_ROOKIE, // Badges 0-2: the rim alone
+    MONOTYPE_AURA_EXPERT, // 3-5: it flashes at the send-out, then glows
+    MONOTYPE_AURA_MASTER, // 6-8: the type's own effect behind the Pokémon as well
+};
+enum MonotypeAuraEffect
+{
+    MONOTYPE_AURA_BITS,   // small pictures round the upper outline: leaves, drops, stones...
+    MONOTYPE_AURA_FLAMES, // the other three follow the outline
+    MONOTYPE_AURA_VEIL,
+    MONOTYPE_AURA_SPARKS,
+};
+#define MONOTYPE_AURA_TAG 0xE725 // of its palette and the left Pokémon's tiles; the right one's tiles have the next one
+enum MonotypeAuraStage GetMonotypeAuraStage(void);
+enum MonotypeAuraEffect GetMonotypeAuraEffect(u32 type);
+u8 *BufferMonotypeAuraTitle(u8 *dest, u32 type, enum MonotypeAuraStage stage); // "Fire Master"
+void MonotypeAuraStart(enum BattlerId battler, u32 rimIndex, u16 color, const void *pic); // color RGB_BLACK: this battler has none
+void MonotypeAuraUpdate(void);
+void MonotypeAuraLetGo(void); // gives its sprites, tiles and palette back; it returns when the field is quiet
+void MonotypeAuraEnd(void);
 // monotype/mega_anim.c
 u32 GetMonotypeMessageWindow(u32 stringId); // for the message in gDisplayedStringBattle: the box, and whether it stands there at once
 // monotype/tm_facts.c

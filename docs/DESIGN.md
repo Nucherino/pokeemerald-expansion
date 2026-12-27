@@ -189,7 +189,26 @@ accent (`MonotypeTypeColor`). Drawn by scripts from the original art, so each ca
 `monotype_battle_gfx.py`, `monotype_party_gfx.py`, `monotype_frame_gfx.py` (the one text frame), `monotype_mega_tab_gfx.py`. Recoloured in
 code: summary screen (with stat bars), bag, Options, trainer card, PokéNav menu, PC background. In battle the player's
 own Pokémon (no one else's) wear a solid one-pixel rim in the team type's colour (`app/src/monotype/rim.c`, colours in
-`app/src/monotype/data/rim_colors.h`, off with `MONOTYPE_TEAM_RIM`). While the Mega trigger shows in the move menu, a
+`app/src/monotype/data/rim_colors.h`, off with `MONOTYPE_TEAM_RIM`).
+
+**The aura grows with the Badges** (`app/src/monotype/aura.c`; the owner's pick, off together with the rim). The stage's
+name stands on the player's own Trainer Card, to the right of the Badge count:
+
+| Badges | Name | In battle |
+|---|---|---|
+| 0 to 2 | <Type> Rookie | the rim |
+| 3 to 5 | <Type> Expert | and it flashes white and gold when the Pokémon is sent out, then breathes to a lighter colour and back, about two seconds a time |
+| 6 to 8 | <Type> Master | and the type's effect moves behind the Pokémon |
+
+The effects: an aura along the whole outline for Fire (standing flames), Ghost (a veil with curling tails and two little
+faces) and Electric (a crackling line with arcs). Loose bits round the upper outline for the others: Normal orbs, Fighting heat
+lines, Flying wind streaks, Poison stingers, Ground dust, Rock stones, Bug butterflies, Steel nuts, Water drops, Grass
+leaves, Psychic rings, Ice crystals, Dragon scales, Dark clouds, Fairy stars and hearts. In a double battle they are lower
+and sparser. The effect goes away while a move or any other battle animation plays and grows back after it, so an
+animation has every sprite, tile and palette it had before; it costs one sprite and 96 tiles for each own Pokémon and one
+palette for both.
+
+While the Mega trigger shows in the move menu, a
 START MEGA tab in the style of the L MOVE INFO tab stands on it, so the screen says which button to press; the mark
 gets its colours on START. For a double battle's second Pokémon the tab stands beside the mark, to its left, where the
 partner's health box leaves room (`app/src/monotype/mega_tab.c`).
