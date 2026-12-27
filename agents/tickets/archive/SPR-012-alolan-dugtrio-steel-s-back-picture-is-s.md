@@ -2,13 +2,13 @@
 id: SPR-012
 team: sprites
 title: Alolan Dugtrio (Steel's) back picture is still two smooth yellow lumps
-status: building
+status: done
 needs_owner: yes
 size: small
 seen: 5
 found_by: sprite-lead
 evidence: "round 4 album: steel/front-09.png #10, steel/front-12.png #1 (player's side); app/graphics/pokemon/dugtrio/alola/back.png; seen = 4 Steel and 1 Ground games whose Gym tables field DUGTRIO_ALOLA"
-tokens: 0
+tokens: 165000
 ---
 
 ## What
@@ -21,3 +21,4 @@ Give `dugtrio/alola/back.png` the touches the owner picked for Dugtrio (lit tops
 - Round 4 (animation and sprite pass): filed. Not offered in SPR-004 to 011, so not refused before.
 - Dec 27: the owner asked for it to be drawn for them to look at ("draw M for me"); not to go into the game before their pick.
 - Dec 27: three looks drawn on a cloud machine (the script takes `--apply dugtrio_alola A|B|C`); the owner picked C ("C"): drawn again, three manes over a bank of rock. Applied; one palette colour changes with it (normal and shiny), so the front is to be looked at in a real battle with the back before this is done.
+- Dec 27: looked at in a real battle on the build of dev, back and front, normal and shiny: fine; the front does not use the changed colour. Done.
