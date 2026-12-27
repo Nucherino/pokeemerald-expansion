@@ -149,12 +149,14 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   Lv51 to 52, Archie's 47 to 50, each with a second held item. At the old levels (ace 44) players won 99% of first tries.
   They stay easier than a Leader: about 85 to 90% of first tries.
 - **Levels after Badge 8**: legendary spots 50 to 55, their grunts 48 to 54, Maxie 53, Archie 55, Leader
-  rematches 60 (ace 62), Victory Road 54 to 57, Wally 62, the rival 64 (lead 66), at Lilycove 40 (lead 42), Elite Four aces 67, 68, 69, 70,
+  rematches 60 (ace 62), Victory Road 54 to 57, Wally 62, the rival 64 (lead 66), at Lilycove 40 (lead 42), Elite Four aces 67, 68, 71, 70,
   Wallace 72, each with a shift per type (20 of 20 beat Sidney at the first try; best Pokémon there 70, team average 65). The party is healed after each Elite Four room. **Calculated, not played:** by the game's experience formula a team that does the shortest road
   (three spots, four rematches, six grunts) meets Sidney at Lv60 to 61 and Wallace at about 63; one that does
   everything meets Wallace at 66 to 67.
 - **The League's per-type shifts were halved and put in order** so that no Elite Four member stood above the next one; a few types meet one or two that do (win rates came first): don't run
   `rival_shift.py` on them again. Results at these levels: `git show e6375810e8:playtest/FINDINGS.md`.
+  Glacia is two levels higher (the owner, Dec 27: she was won at the first try by 95% of games) and so stands a level
+  above Drake.
   The rematches went up four levels (the owner, Dec 27; players arrive at Lv60 to 68).
 
 - **Gym aces**: 11, 16, 25, 33, 34, 42, 50, 59. Flannery, Norman, Tate &
