@@ -1,0 +1,87 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DARK, starter HOUNDOUR:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route101] (auto) Caught: NICKIT:3. Party: HOUNDOUR:6 NICKIT:3.
+- [0:12, 0 badges, Route102] (auto) Caught: VULPIX:4. Party: HOUNDOUR:8 NICKIT:7.
+- [0:13, 0 badges, Route102] (auto) Caught: POOCHYENA:4. Party: HOUNDOUR:9 NICKIT:7 POOCHYENA:4.
+- [0:13, 0 badges, Route102] (auto) Caught: VULPIX:5. Party: HOUNDOUR:9 NICKIT:8 POOCHYENA:5.
+- [0:14, 0 badges, Route102] (auto) Caught: TAILLOW:5. Party: HOUNDOUR:9 NICKIT:8 POOCHYENA:6.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CARVANHA:10 NICKIT:12 POOCHYENA:10 HOUNDOUR:12. Theirs: GEODUDE:8 AMAURA:9 NOSEPASS:11.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CARVANHA:11 NICKIT:13 POOCHYENA:11 HOUNDOUR:13.
+- [0:47, 1 badges, Route104] (auto) Caught: PURRLOIN:12. Party: CARVANHA:15 NICKIT:16 POOCHYENA:14 HOUNDOUR:15 PURRLOIN:12.
+- [0:48, 1 badges, Route104] (auto) Caught: VULPIX:12. Party: CARVANHA:15 NICKIT:16 POOCHYENA:14 HOUNDOUR:15 PURRLOIN:12.
+- [0:49, 1 badges, PetalburgWoods] (auto) Caught: SHROOMISH:12. Party: CARVANHA:15 NICKIT:17 POOCHYENA:15 HOUNDOUR:15 PURRLOIN:12.
+- [0:50, 1 badges, PetalburgWoods] (auto) Caught: POOCHYENA:12. Party: CARVANHA:16 NICKIT:17 POOCHYENA:15 HOUNDOUR:15 PURRLOIN:13.
+- [1:07, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MURKROW:18 THIEVUL:18 POOCHYENA:17 HOUNDOUR:17 PURRLOIN:16 CARVANHA:18. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:08, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:08, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MURKROW:19 THIEVUL:19 MIGHTYENA:18 HOUNDOUR:17 PURRLOIN:17 CARVANHA:18.
+- [1:20, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: MACHOP:17 MAKUHITA:17 RIOLU:19. Party: CARVANHA:19 THIEVUL:21 MIGHTYENA:19 HOUNDOUR:18 PURRLOIN:18 MURKROW:20.
+- [1:40, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: MIGHTYENA:24 THIEVUL:26 MURKROW:25 CARVANHA:22 LIEPARD:22 HOUNDOUR:22. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:43, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:43, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: MIGHTYENA:24 THIEVUL:26 MURKROW:26 CARVANHA:23 LIEPARD:24 HOUNDOOM:24.
+- [1:53, 3 badges, Route117] (auto) Caught: MEOWTH_ALOLA:23. Party: HOUNDOOM:24 THIEVUL:27 MURKROW:27 CARVANHA:24 MIGHTYENA:25 LIEPARD:24.
+- [1:56, 3 badges, RusturfTunnel] (auto) Caught: DRAPION:25. Party: HOUNDOOM:25 THIEVUL:27 MURKROW:27 CARVANHA:24 MIGHTYENA:26 LIEPARD:25.
+- [2:44, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: CARVANHA:28 THIEVUL:32 MURKROW:31 MIGHTYENA:30 HOUNDOOM:28 DRAPION:31. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [2:47, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: CARVANHA:28 THIEVUL:32 MURKROW:31 MIGHTYENA:30 HOUNDOOM:28 DRAPION:31.
+- [3:04, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: SHARPEDO:30 DRAPION:32 MURKROW:32 MIGHTYENA:31 HOUNDOOM:30 THIEVUL:34. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:05, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: SHARPEDO:30 DRAPION:32 MURKROW:32 MIGHTYENA:31 HOUNDOOM:30 THIEVUL:34. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:07, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:07, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: SHARPEDO:30 DRAPION:32 MURKROW:33 MIGHTYENA:32 HOUNDOOM:30 THIEVUL:34.
+- [3:14, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MIGHTYENA:32 DRAPION:33 MURKROW:33 HOUNDOOM:31 THIEVUL:35 SHARPEDO:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:17, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:17, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MIGHTYENA:33 DRAPION:34 MURKROW:34 HOUNDOOM:32 THIEVUL:35 SHARPEDO:31.
+- [3:18, 5 badges, PetalburgCity_PokemonCenter_1F] 5 badges. Flannery and Norman beaten. Sharpedo has Surf, Houndoom Overheat. Next: Weather Institute (Route 119, Shelly).
+- [3:58, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SHARPEDO:36 DRAPION:38 THIEVUL:37 HOUNDOOM:36 MIGHTYENA:36 MURKROW:38. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:03, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:03, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SHARPEDO:36 DRAPION:39 THIEVUL:38 HOUNDOOM:37 MIGHTYENA:37 MURKROW:39.
+- [4:15, 6 badges, Route120] (auto) Caught: ABSOL:36. Party: MIGHTYENA:38 DRAPION:39 THIEVUL:39 HOUNDOOM:38 SHARPEDO:37 MURKROW:40.
+- [4:36, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:27, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DRAPION:44 THIEVUL:48 HOUNDOOM:43 ABSOL:43 MURKROW:45 SHARPEDO:44. Theirs: CLAYDOL:49 MEDICHAM:50 GRUMPIG:49 GARDEVOIR:50 LUNATONE:53 SOLROCK:53.
+- [5:31, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [5:31, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DRAPION:46 THIEVUL:49 HOUNDOOM:45 ABSOL:44 MURKROW:46 SHARPEDO:45.
+- [5:49, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [6:25, 7 badges, DewfordTown_PokemonCenter_1F] Trials 2/3 passed (Sharpedo, got Mega Ring + Sharpedonite, held by Sharpedo). Next: Greninja in SeafloorCavern_Entrance, then Sky Pillar.
+- [6:48, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: SHARPEDO:49 THIEVUL:55 HOUNDOOM:49 ABSOL:49 DRAPION:52 MURKROW:51. Theirs: CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57.
+- [6:49, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: SHARPEDO:49 THIEVUL:55 HOUNDOOM:49 ABSOL:49 DRAPION:52 MURKROW:51. Theirs: CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57.
+- [6:52, 7 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to JUAN_1: CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57. Party: SHARPEDO:49 THIEVUL:56 HOUNDOOM:49 ABSOL:49 DRAPION:52 MURKROW:51.
+- [7:11, 7 badges, SkyPillar_1F] (auto) Caught: HYDREIGON:49. Party: ABSOL:50 THIEVUL:57 HOUNDOOM:50 SHARPEDO:51 DRAPION:52 MURKROW:52.
+- [7:28, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 2. Party: HYDREIGON:50 HOUNDOOM:52 SHARPEDO:52 DRAPION:54 MURKROW:54 THIEVUL:58. Theirs: CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57.
+- [7:30, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 2. Party: HYDREIGON:51 HOUNDOOM:52 SHARPEDO_MEGA:53 DRAPION:54 MURKROW:54 THIEVUL:58. Theirs: CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57.
+- [7:32, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:32, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: HYDREIGON:51 HOUNDOOM:53 SHARPEDO:53 DRAPION:55 MURKROW:55 THIEVUL:59.
+- [7:34, 8 badges, SootopolisCity_PokemonCenter_1F] 8 badges. Plan: talk to KAREN (Ever Grande Center), get Mach Bike (Mauville), Dark legend atop Sky Pillar, then 3 legends (Cave of Origin, ...) and 4 Gym rematches.
+- [7:44, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MOLTRES_GALAR:50. Party: THIEVUL:61 HOUNDOOM:54 SHARPEDO:54 DRAPION:56 MURKROW:56 HYDREIGON:51.
+- [7:53, 8 badges, Route119] (auto) Caught: QWILFISH_HISUI:57. Party: HYDREIGON:52 HOUNDOOM:54 SHARPEDO:55 DRAPION:56 THIEVUL:61 MOLTRES_GALAR:50.
+- [8:17, 8 badges, TerraCave_End] (auto) Caught: TING_LU:54. Party: HYDREIGON:53 HOUNDOOM:56 SHARPEDO:57 DRAPION:58 MOLTRES_GALAR:52 THIEVUL:63.
+- [8:46, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: SHARPEDO:58 HOUNDOOM:57 HYDREIGON:54 DRAPION:59 MOLTRES_GALAR:53 THIEVUL:65. Theirs: CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [8:49, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [8:50, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: SHARPEDO:58 HOUNDOOM:57 HYDREIGON:54 DRAPION:60 MOLTRES_GALAR:54 THIEVUL:66. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:54, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [8:56, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: SHARPEDO:58 HOUNDOOM:57 HYDREIGON:55 DRAPION:61 MOLTRES_GALAR:55 THIEVUL:66. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [8:59, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:01, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: DRAPION:61 HOUNDOOM:58 HYDREIGON:56 SHARPEDO:59 MOLTRES_GALAR:55 THIEVUL:67. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:02, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:09, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:32, 8 badges, EverGrandeCity_PokemonLeague_1F] At Pokémon League hall, stocked revives/full restores; Thievul has Play Rough, Houndoom Dark Pulse. Now challenging Elite Four turn by turn/auto.
+- [9:32, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: THIEVUL:72 HOUNDOOM:63 MOLTRES_GALAR:60 SHARPEDO:64 HYDREIGON:60 DRAPION:65. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [9:36, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [9:36, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: THIEVUL:72 HOUNDOOM:64 MOLTRES_GALAR:60 SHARPEDO:64 HYDREIGON:60 DRAPION:66. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [9:38, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [9:39, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: THIEVUL:73 HOUNDOOM:64 MOLTRES_GALAR:61 SHARPEDO:65 HYDREIGON:61 DRAPION:66. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [9:41, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [9:42, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: THIEVUL:74 HOUNDOOM:65 MOLTRES_GALAR:61 SHARPEDO:65 HYDREIGON:61 DRAPION:67. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69.
+- [9:46, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69. Party: THIEVUL:75 HOUNDOOM:65 MOLTRES_GALAR:62 SHARPEDO:66 HYDREIGON:62 DRAPION:67.
+- [9:47, 8 badges, EverGrandeCity_PokemonLeague_1F] Lost to Drake once on auto (SHELGON ALTARIA FLYGON DRUDDIGON DRAGONITE SALAMENCE-mega 69). Rematch manual with Full Restores/Revives.
+- [9:47, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: THIEVUL:75 HOUNDOOM:65 MOLTRES_GALAR:62 SHARPEDO:66 HYDREIGON:62 DRAPION:67. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [9:50, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [9:51, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: THIEVUL:75 HOUNDOOM:66 MOLTRES_GALAR:62 SHARPEDO:66 HYDREIGON:63 DRAPION:68. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [9:53, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [9:54, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: THIEVUL:76 HOUNDOOM:66 MOLTRES_GALAR:63 SHARPEDO:67 HYDREIGON:63 DRAPION:68. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [9:56, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [9:56, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: THIEVUL:77 HOUNDOOM:67 MOLTRES_GALAR:64 SHARPEDO:67 HYDREIGON:64 DRAPION:69. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69.
+- [9:57, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: THIEVUL:77 HOUNDOOM:67 MOLTRES_GALAR:64 SHARPEDO:67 HYDREIGON:64 DRAPION:69. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69.
+- [10:01, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:01, 8 badges, EverGrandeCity_DrakesRoom] Beat Drake on try 2 manually (Thievul Play Rough, mega Sharpedo + Drapion on Salamence). Champion next, fought manually with Full Restores/Revives.
+- [10:01, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: THIEVUL:78 HOUNDOOM:67 MOLTRES_GALAR:64 SHARPEDO:68 HYDREIGON:64 DRAPION:69. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [10:04, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: THIEVUL:78 HOUNDOOM:68 MOLTRES_GALAR:64 SHARPEDO:68 HYDREIGON:65 DRAPION:70. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [10:05, 8 badges, EverGrandeCity_HallOfFame] Beat Wallace; Hall of Fame recorded and credits finished (THE END). Game is complete; now back at the intro/title screen.
+- [10:06, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: goal reached (Champion beaten, Hall of Fame). Final review filed; nothing left to do.

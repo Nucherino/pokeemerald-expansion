@@ -1,0 +1,2 @@
+- [6:47, 7 badges, Route128] Route 128 dive spot to the Seafloor Cavern: where exactly is the dark water patch to dive into, and how do I find it?
+- [9:44, 8 badges, VictoryRoad_B1F] Victory Road B1F (Ever Grande): from the lower-left pocket at (20,25), the only way east to the north corridor at x=22 is blocked by a pushable boulder at (21,25), a boulder at (20,26), and a breakable rock at (21,26). Pushing the boulder east just lands it on the corridor entrance (22,25). How is this puzzle solved?

@@ -1,0 +1,1 @@
+- [9:35, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road opens after facing 3 legendary Pokémon and beating 4 Gym Leaders again; where do the legendaries wait in this hack (quest log LEGENDS entry), and which ones are they?

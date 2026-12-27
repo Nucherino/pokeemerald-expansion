@@ -1,0 +1,2 @@
+- [0:27, 1 badges, RustboroCity_Mart] Next says "There is trouble in RUSTBORO CITY" after Roxanne's badge, but I cannot find what it is; which building or person starts it?
+- [5:36, 6 badges, LilycoveCity] Team Aqua's Wailmer blocks the water at Lilycove (76,12); the aqua member at (73,15) says 'Leap out of the water now' but nothing happens; where is the hideout and how do I get past the Wailmer?

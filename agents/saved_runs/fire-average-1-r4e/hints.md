@@ -1,0 +1,1 @@
+- [10:05, 8 badges, DesertRuins] Desert Ruins (Route 111): the sealed inner wall reads in braille LEFT, LEFT, DOWN, DOWN, THEN USE ROCK SMASH, but Rock Smash is greyed out in the field menu when facing the wall at the door (8,20); I don't see which rock to smash.

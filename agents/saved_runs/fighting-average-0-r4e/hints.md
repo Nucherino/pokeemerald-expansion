@@ -1,0 +1,1 @@
+- [8:46, 8 badges, PacifidlogTown_PokemonCenter_1F] Which of the three Regi ruins (Regirock, Regice, Registeel) is the remaining legendary I need for Victory Road, and where do they wait?

@@ -1,0 +1,3 @@
+- [4:19, 5 badges, Route120] Next says something unseen blocks the gym in Fortree City; the quest log points to STEVEN on Route 120. Which story step opens Fortree Gym?
+- [8:59, 8 badges, Underwater_MarineCave] Legend at sea: the Weather Institute says to SURF on Route 129 and DIVE at the dark water. Where exactly is the dark patch on Route 129 and what is underwater there?
+- [9:42, 8 badges, NewMauville_Inside] New Mauville inside: after using the Basement Key at the entrance, the first room is walled off on the west (x=23 column) with no visible way on or generator; how do I get past it to the generator?

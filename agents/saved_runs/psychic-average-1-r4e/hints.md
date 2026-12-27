@@ -1,0 +1,3 @@
+- [0:59, 1 badges, RustboroCity_DevonCorp_2F] Where do I deliver the Devon Parts (key item) in Devon Corp in Rustboro? I can't find Devon himself on 1F, 2F or 3F.
+- [5:29, 6 badges, LilycoveCity_PokemonCenter_1F] How to get from Lilycove to Mossdeep now: the quest log says the sea route is blocked and to ride the Mt. Chimney cable car, then Jagged Pass to the Magma hideout and Maxie.
+- [6:44, 6 badges, LilycoveCity_PokemonCenter_1F] Team Aqua hideout: quest log says a cave in the north-east of Lilycove City; I need the door/entrance to reach it and Surf to Mossdeep.

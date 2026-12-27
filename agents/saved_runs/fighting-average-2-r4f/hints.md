@@ -1,0 +1,3 @@
+- [4:32, 6 badges, LilycoveCity_PokemonCenter_1F] Quest log says climb Mt Pyre to the summit first, but I am already at the summit and Mossdeep sea route is blocked by Team Aqua's Wailmer at Lilycove; what triggers the next step?
+- [7:08, 8 badges, SootopolisCity_PokemonCenter_1F] Where are the three legendary Pokémon for Victory Road in this Monotype hack, and how do I find them in the quest log LEGENDS entry?
+- [7:44, 8 badges, CaveOfOrigin_B1F] Cave of Origin B1F in Sootopolis-area cave: no stairs down visible, where is the legendary (Groudon/Kyogre) and how is it reached for the Legends quest?

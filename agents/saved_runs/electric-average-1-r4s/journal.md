@@ -1,0 +1,76 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ELECTRIC, starter SHINX:5. In Prof. Birch's lab in Littleroot.
+- [0:12, 0 badges, Route102] (auto) Caught: SEEDOT:6. Party: SHINX:10.
+- [0:13, 0 badges, Route102] (auto) Caught: DIGLETT:6. Party: SHINX:11.
+- [0:14, 0 badges, Route102] (auto) Caught: JOLTIK:7. Party: SHINX:11 JOLTIK:7.
+- [0:14, 0 badges, Route102] (auto) Caught: MAKUHITA:7. Party: SHINX:12 JOLTIK:7.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SHINX:14 JOLTIK:11 ROTOM_WASH:10. Theirs: GEODUDE:8 AMAURA:9 NOSEPASS:11.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SHINX:14 JOLTIK:12 ROTOM_WASH:12.
+- [0:39, 1 badges, Route116] (auto) Caught: GROWLITHE:13. Party: LUXIO:17 JOLTIK:14 ROTOM_WASH:14.
+- [0:41, 1 badges, Route116] (auto) Caught: ELECTRIKE:13. Party: LUXIO:18 JOLTIK:15 ROTOM_WASH:14 ELECTRIKE:13.
+- [0:50, 1 badges, Route116] (auto) Caught: DROWZEE:14. Party: LUXIO:18 JOLTIK:16 ROTOM_WASH:16 ELECTRIKE:14.
+- [0:56, 1 badges, PetalburgWoods] (auto) Caught: SILCOON:9. Party: LUXIO:19 JOLTIK:17 ROTOM_WASH:17 ELECTRIKE:15.
+- [1:03, 1 badges, GraniteCave_1F] (auto) Caught: BLITZLE:16. Party: LUXIO:20 JOLTIK:18 ROTOM_WASH:17 ELECTRIKE:16 ROTOM_FAN:10 BLITZLE:16.
+- [1:05, 1 badges, GraniteCave_1F] (auto) Caught: PAWMI:16. Party: LUXIO:20 JOLTIK:18 ROTOM_WASH:17 ELECTRIKE:16 ROTOM_FAN:11 BLITZLE:16.
+- [1:07, 1 badges, GraniteCave_B1F] (auto) Caught: MORPEKO_FULL_BELLY:16. Party: ROTOM_WASH:18 JOLTIK:18 LUXIO:21 ELECTRIKE:17 ROTOM_FAN:14 BLITZLE:17.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: ROTOM_WASH:19 JOLTIK:18 LUXIO:21 ELECTRIKE:17 ROTOM_FAN:15 BLITZLE:18. Theirs: MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: ROTOM_WASH:19 JOLTIK:19 LUXIO:21 ELECTRIKE:18 ROTOM_FAN:16 BLITZLE:18.
+- [1:35, 2 badges, Route110] (auto) Caught: MINUN:20. Party: LUXIO:25 JOLTIK:22 ROTOM_WASH:24 ELECTRIKE:22 ROTOM_FAN:21 BLITZLE:21.
+- [1:51, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: ROTOM_WASH:25 JOLTIK:25 ELECTRIKE:24 BLITZLE:24 ROTOM_FAN:24 LUXIO:26. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:53, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: ROTOM_WASH:25 JOLTIK:25 ELECTRIKE:24 BLITZLE:24 ROTOM_FAN:24 LUXIO:26. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:54, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:54, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: ROTOM_WASH:26 JOLTIK:25 ELECTRIKE:25 BLITZLE:25 ROTOM_FAN:25 LUXIO:26.
+- [2:02, 3 badges, Route118] (auto) Caught: YAMPER:24. Party: ROTOM_WASH:26 JOLTIK:26 ELECTRIKE:25 BLITZLE:25 ROTOM_FAN:26 LUXIO:27.
+- [2:51, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: ROTOM_WASH:32 JOLTIK:30 MANECTRIC:29 ZEBSTRIKA:30 ROTOM_FAN:30 LUXRAY:31. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [2:54, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:54, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: ROTOM_WASH:33 JOLTIK:31 MANECTRIC:30 ZEBSTRIKA:30 ROTOM_FAN:31 LUXRAY:32.
+- [3:16, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: ROTOM_WASH:35 JOLTIK:32 MANECTRIC:31 ZEBSTRIKA:31 ROTOM_FAN:33 LUXRAY:33. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [3:22, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:22, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: ROTOM_WASH:36 JOLTIK:33 MANECTRIC:32 ZEBSTRIKA:32 ROTOM_FAN:33 LUXRAY:35.
+- [3:23, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Norman) won first try. Review and Rotom back-sprite bug filed. Next: Surf is open, follow state's Next; use aide trades/PC when other-type catches exist.
+- [4:32, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: ROTOM_WASH:43 GALVANTULA:38 MANECTRIC:37 ZEBSTRIKA:39 ROTOM_FAN:40 LUXRAY:41. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [4:36, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:36, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ROTOM_WASH:44 GALVANTULA:39 MANECTRIC:38 ZEBSTRIKA:40 ROTOM_FAN:40 LUXRAY:41.
+- [4:38, 6 badges, Route120] (auto) Caught: VOLTORB_HISUI:40. Party: ROTOM_WASH:44 GALVANTULA:39 MANECTRIC:38 ZEBSTRIKA:40 ROTOM_FAN:41 LUXRAY:41.
+- [5:09, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:08, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ROTOM_WASH:51 GALVANTULA:48 MANECTRIC:44 ZEBSTRIKA:46 LUXRAY:49 ROTOM_FAN:48. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:08, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ROTOM_WASH:51 GALVANTULA:48 MANECTRIC:44 ZEBSTRIKA:46 LUXRAY:49 ROTOM_FAN:48. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:11, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:11, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: ROTOM_WASH:52 GALVANTULA:49 MANECTRIC:45 ZEBSTRIKA:47 LUXRAY:50 ROTOM_FAN:49.
+- [6:19, 7 badges, MossdeepCity_SpaceCenter_2F] Badge 7 won, Maxie (Space Center) beaten with Steven. Next: follow state's Next (Steven's house in Mossdeep, then likely Dive). Lt. Surge guardian trial: Eelektross at New Mauville (Route 110) - optional, catch it (Electric).
+- [7:10, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:27, 7 badges, Underwater_Route126] (auto) Caught: CHINCHOU:29. Party: ROTOM_FAN:55 GALVANTULA:54 ZEBSTRIKA:53 LUXRAY:54 EELEKTROSS:53 ROTOM_WASH:58.
+- [7:33, 7 badges, MossdeepCity] (auto) Caught: MAGNEZONE:55. Party: LUXRAY:55 GALVANTULA:54 ZEBSTRIKA:53 ROTOM_FAN:55 EELEKTROSS:53 ROTOM_WASH:58.
+- [7:39, 7 badges, SkyPillar_5F] (auto) Caught: JOLTEON:49. Party: LUXRAY:55 GALVANTULA:55 ROTOM_FAN:55 EELEKTROSS:53 ROTOM_WASH:59 MAGNEZONE:55.
+- [7:43, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: EELEKTROSS:53 GALVANTULA:55 ROTOM_FAN:55 LUXRAY:55 ROTOM_WASH:59 MAGNEZONE:55. Theirs: CRAWDAUNT:58 LUDICOLO:58 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59.
+- [7:47, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:47, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: EELEKTROSS:54 GALVANTULA:56 ROTOM_FAN:56 LUXRAY:57 ROTOM_WASH:60 MAGNEZONE:56.
+- [7:55, 8 badges, CaveOfOrigin_B1F] (auto) Caught: RAIKOU:50. Party: ROTOM_WASH:61 GALVANTULA:57 ROTOM_FAN:57 LUXRAY:58 EELEKTROSS:54 MAGNEZONE:57.
+- [8:06, 8 badges, TerraCave_End] (auto) Caught: RAGING_BOLT:54. Party: ROTOM_WASH:64 GALVANTULA:59 ROTOM_FAN:59 LUXRAY:59 EELEKTROSS:56 MAGNEZONE:58.
+- [8:24, 8 badges, MarineCave_End] (auto) Caught: XURKITREE:55. Party: ROTOM_WASH:66 GALVANTULA:61 ROTOM_FAN:61 LUXRAY:61 EELEKTROSS:57 MAGNEZONE:60.
+- [8:24, 8 badges, MarineCave_End] Caught Raging Bolt and Xurkitree (Master Balls, now 0) -> 3 legends done. Next: rematch 4 gym leaders (Winona, Flannery, Juan, Roxanne), then Victory Road.
+- [8:42, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: ROTOM_WASH:66 GALVANTULA:61 LUXRAY:61 EELEKTROSS:58 RAGING_BOLT:54 XURKITREE:55. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [8:45, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [8:49, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: ROTOM_WASH:66 GALVANTULA:62 LUXRAY:62 EELEKTROSS:58 RAGING_BOLT:54 XURKITREE:55. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [8:52, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [8:58, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: ROTOM_WASH:67 GALVANTULA:63 LUXRAY:62 EELEKTROSS:59 RAGING_BOLT:55 XURKITREE:56. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [9:00, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [9:06, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: ROTOM_WASH:68 GALVANTULA:64 LUXRAY:63 EELEKTROSS:59 RAGING_BOLT:56 XURKITREE:57. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:08, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:08, 8 badges, RustboroCity_Gym] 4 gym rematches won (Winona, Flannery, Juan, Roxanne); auto battles fine. Team: Rotom-Wash, Galvantula, Luxray, Eelektross, Raging Bolt, Xurkitree. Next: Victory Road / League.
+- [9:22, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:50, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: ROTOM_WASH:71 GALVANTULA:69 EELEKTROSS:63 LUXRAY:67 XURKITREE:61 RAGING_BOLT:59. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [9:54, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to SIDNEY: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68. Party: ROTOM_WASH:72 GALVANTULA:69 EELEKTROSS:63 LUXRAY:68 XURKITREE:61 RAGING_BOLT:59.
+- [9:55, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 2. Party: GALVANTULA:69 ROTOM_WASH:72 EELEKTROSS:63 LUXRAY:68 XURKITREE:61 RAGING_BOLT:59. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [9:58, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [9:58, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GALVANTULA:70 ROTOM_WASH:72 EELEKTROSS:64 LUXRAY:68 XURKITREE:62 RAGING_BOLT:59. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [10:02, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:03, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GALVANTULA:70 ROTOM_WASH:73 EELEKTROSS:64 LUXRAY:69 XURKITREE:62 RAGING_BOLT:60. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [10:05, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:06, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GALVANTULA:71 ROTOM_WASH:74 EELEKTROSS:65 LUXRAY:70 XURKITREE:63 RAGING_BOLT:61. Theirs: DRAMPA:60 APPLETUN:60 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67.
+- [10:09, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:10, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GALVANTULA:72 ROTOM_WASH:74 EELEKTROSS:65 LUXRAY:71 XURKITREE:63 RAGING_BOLT:61. Theirs: WAILORD:67 TENTACRUEL:67 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73.
+- [10:10, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GALVANTULA:72 ROTOM_WASH:74 EELEKTROSS:65 LUXRAY:71 XURKITREE:63 RAGING_BOLT:61. Theirs: WAILORD:67 TENTACRUEL:67 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73.
+- [10:14, 8 badges, EverGrandeCity_HallOfFame] Beat Champion WALLACE first try; Hall of Fame recorded, credits rolling. Run goal reached.
+- [10:15, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached (Champion beaten first try, play time 10:14). Final review filed; nothing left to do.

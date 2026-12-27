@@ -1,0 +1,2 @@
+- [8:53, 8 badges, MarineCave_End] In MarineCave_End after beating Archie, where is the sleeping legendary (Kyogre)? The water north of the cave floor cannot be walked or surfed onto from (9,26); the quest log still says 2 of 6 legends faced.
+- [9:32, 8 badges, NewMauville_Inside] Wattson's Favor: where is the New Mauville generator switch and the locked door for the BASEMENT_KEY inside New Mauville?

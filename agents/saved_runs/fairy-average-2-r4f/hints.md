@@ -1,0 +1,2 @@
+- [4:16, 5 badges, Route119] Fortree City Gym is blocked by something unseen; the state says Steven on Route 120 can help. Where do I go next?
+- [5:27, 6 badges, Route112] Where is the entrance to the Magma Hideout (Maxie) after the Mt. Chimney cable car and Jagged Pass? The quest says to use the Magma Emblem there but I can't find a way on foot from Route 112 or Jagged Pass.

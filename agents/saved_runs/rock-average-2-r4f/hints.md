@@ -1,0 +1,1 @@
+- [6:00, 6 badges, LilycoveCity] Where is the Team Aqua hideout (Lilycove north-east cave) reached from Lilycove; the Wailmer blocks the route to Route 124 at (76,12).

@@ -1,0 +1,3 @@
+- [7:18, 7 badges, SeafloorCavern_Room9] In the Archie battle in Seafloor Cavern, after my last Pokemon fell the game keeps asking who comes in for DUBWOOL, but Dubwool (10 HP) cannot be selected and every choice loops back to the same prompt. How do I get out of this?
+- [8:09, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokémon faced; the quest log LEGENDS entry doesn't say where they are. Where do the legends wait in this hack?
+- [9:16, 8 badges, Route114] Weather Institute scientist says a drought on Route 114 means a storm cave mouth is somewhere near Route 114, but I cannot find a cave mouth there; the cave that only storms reveal is not visible.

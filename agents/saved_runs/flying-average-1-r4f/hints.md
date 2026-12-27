@@ -1,0 +1,3 @@
+- [4:18, 6 badges, Route121] The quest log says the sea to Mossdeep is blocked by Team Aqua's Wailmer in Lilycove and to climb Mt Pyre summit first; I was already at the Mt Pyre summit and am unsure what step remains there.
+- [4:51, 6 badges, LilycoveCity_PokemonCenter_1F] After beating Aqua Admin Matt, the game says the boss went to a cave under the sea beyond Lilycove, and my quest log says to Surf at a cave north-east of Lilycove. Where exactly is the Aqua boss now, and how do I reach it?
+- [7:32, 8 badges, Route114] Where is the cave mouth for the drought on Route 114 (the legendary behind the drought, the Weather Institute scientist said to look near Route 114 for a cave mouth)? I can't reach the north part of Route 114 on foot.

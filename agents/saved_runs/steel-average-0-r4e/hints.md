@@ -1,0 +1,2 @@
+- [8:10, 7 badges, SootopolisCity_PokemonCenter_1F] After the Sky Pillar trials at 7 badges, the quest log still says climb Sky Pillar and return to Sootopolis; not clear what the next story step is in Sootopolis.
+- [8:54, 8 badges, SealedChamber_OuterRoom] Sealed Chamber back wall: Dig from the Pokémon menu says "Can't use that here" at the wall, though it once offered an escape to Underwater; which legends wait where (Regice, Regirock, Registeel, Cobalion) and how to reach the storm caves for the Legends step of Victory Road.

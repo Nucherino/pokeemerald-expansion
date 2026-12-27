@@ -1,0 +1,3 @@
+- [0:50, 1 badges, Route104_MrBrineysHouse] Mr. Briney's house on Route 104: the expert man keeps wandering away and interact only reaches the Wingull (PEEKO), so I cannot talk to Mr. Briney to get the boat to Dewford.
+- [1:09, 2 badges, SlateportCity_PokemonCenter_1F] Where is Captain Stern in Slateport? The quest says ask DOCK where he is, in STERN's SHIPYARD.
+- [10:50, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokémon faced first; the quest log's LEGENDS entry doesn't say where the legends wait. Where are they?

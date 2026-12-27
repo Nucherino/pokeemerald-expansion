@@ -1,0 +1,1 @@
+- [8:42, 8 badges, Underwater_MarineCave] Weather Scientist at Fortree says dive at the dark water near Route 129 to find the legendary causing the rain; the Underwater_Route129 area I reached is a closed pocket with only the Marine Cave doors, so where is the dark patch?

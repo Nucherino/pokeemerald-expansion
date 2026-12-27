@@ -1,0 +1,69 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GRASS, starter CHIKORITA:5. In Prof. Birch's lab in Littleroot.
+- [0:12, 0 badges, Route102] (auto) Caught: LOTAD:7. Party: CHIKORITA:11 LOTAD:7.
+- [0:14, 0 badges, Route102] (auto) Caught: SEEDOT:7. Party: CHIKORITA:11 LOTAD:7 SEEDOT:7.
+- [0:22, 0 badges, PetalburgWoods] (auto) Caught: BUDEW:9. Party: CHIKORITA:13 LOTAD:11 SEEDOT:11 BUDEW:9.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CHIKORITA:14 LOTAD:13 SEEDOT:13 BUDEW:12. Theirs: GEODUDE:9 ARCHEN:8 NOSEPASS:11.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CHIKORITA:15 LOTAD:13 SEEDOT:13 BUDEW:13.
+- [0:46, 1 badges, PetalburgWoods] (auto) Caught: ODDISH:14. Party: BAYLEEF:18 LOMBRE:16 NUZLEAF:16 BUDEW:16 ODDISH:14.
+- [0:57, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: BUDEW:18 LOMBRE:18 NUZLEAF:18 BAYLEEF:19 ODDISH:16. Theirs: SCRAGGY:14 CROAGUNK:14 MACHOP:13 MAKUHITA:16.
+- [0:59, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [0:59, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: BUDEW:18 LOMBRE:18 NUZLEAF:18 BAYLEEF:19 ODDISH:17.
+- [1:19, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: BEEDRILL:16 LEDYBA:16 VENIPEDE:18. Party: BAYLEEF:22 LOMBRE:21 NUZLEAF:20 BUDEW:22 ODDISH:20.
+- [1:23, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: BEEDRILL:16 LEDYBA:16 VENIPEDE:18. Party: NUZLEAF:20 LOMBRE:21 BAYLEEF:23 BUDEW:23 ODDISH:20.
+- [1:46, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: BAYLEEF:26 LOMBRE:25 BUDEW:26 GLOOM:25 NUZLEAF:26. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:48, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:48, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: BAYLEEF:26 LOMBRE:26 BUDEW:26 GLOOM:26 NUZLEAF:27.
+- [2:00, 3 badges, FieryPath] (auto) Caught: SKIDDO:24. Party: NUZLEAF:28 LOMBRE:27 BAYLEEF:27 GLOOM:27 BUDEW:26 SKIDDO:24.
+- [2:51, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: SKIDDO:27 VILEPLUME:32 BAYLEEF:30 BUDEW:30 SHIFTRY:31 LUDICOLO:29. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [2:53, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:53, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: SKIDDO:28 VILEPLUME:32 BAYLEEF:31 BUDEW:30 SHIFTRY:31 LUDICOLO:30.
+- [2:58, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: SHIFTRY:32 VILEPLUME:33 BAYLEEF:31 BUDEW:31 SKIDDO:28 LUDICOLO:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:02, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: SHIFTRY:32 VILEPLUME:33 MEGANIUM:32 BUDEW:32 SKIDDO:29 LUDICOLO:32.
+- [3:08, 4 badges, MeteorFalls_1F_1R] (auto) Caught: DOLLIV:30. Party: VILEPLUME:34 SKIDDO:29 MEGANIUM:32 BUDEW:32 SHIFTRY:33 LUDICOLO:32.
+- [3:11, 4 badges, MeteorFalls_1F_1R] (auto) Caught: SNOVER:30. Party: VILEPLUME:34 SKIDDO:30 MEGANIUM:33 ROSELIA:33 SHIFTRY:33 LUDICOLO:33.
+- [3:18, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: VILEPLUME:35 SKIDDO:31 MEGANIUM:34 ROSELIA:33 SHIFTRY:34 LUDICOLO:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:22, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: VILEPLUME:36 SKIDDO:32 MEGANIUM:35 ROSELIA:34 SHIFTRY:34 LUDICOLO:35. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:23, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:23, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: VILEPLUME:36 GOGOAT:32 MEGANIUM:35 ROSELIA:34 SHIFTRY:34 LUDICOLO:35.
+- [4:17, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SHIFTRY:39 GOGOAT:38 ROSELIA:39 VILEPLUME:42 MEGANIUM:40 LUDICOLO:39. Theirs: SWABLU:35 WINGULL:35 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:20, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:20, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SHIFTRY:40 GOGOAT:38 ROSELIA:40 VILEPLUME:43 MEGANIUM:41 LUDICOLO:39.
+- [4:40, 6 badges, MtPyre_Exterior] (auto) Caught: ROTOM_MOW:40. Party: MEGANIUM:43 GOGOAT:41 ROSELIA:42 VILEPLUME:44 LUDICOLO:42 SHIFTRY:42.
+- [4:52, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:43, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SHIFTRY:47 LUDICOLO:47 MEGANIUM:47 VILEPLUME:47 GOGOAT:45 ROTOM_MOW:44. Theirs: CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51.
+- [5:46, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [5:46, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SHIFTRY:48 LUDICOLO:48 MEGANIUM:48 VILEPLUME:48 GOGOAT:46 ROTOM_MOW:45.
+- [5:59, 7 badges, MossdeepCity_SpaceCenter_2F] Beat Maxie at Space Center (tag with Steven). Next: Steven's house in Mossdeep.
+- [6:10, 7 badges, SeafloorCavern_Room1] (auto) Caught: RILLABOOM:46. Party: ROTOM_MOW:46 LUDICOLO:50 MEGANIUM:49 VILEPLUME:49 GOGOAT:48 SHIFTRY:50.
+- [6:10, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [6:19, 7 badges, Route128] Beat Archie (Seafloor). Caught Rillaboom 46. Next: Sootopolis.
+- [6:31, 7 badges, RustboroCity_PokemonCenter_1F] Trial 1/3 (Breloom, Petalburg Woods) passed. Got Master Ball + Meadow Plate (on Rillaboom, taught EQ). Next: Venusaur Route 119.
+- [6:56, 7 badges, PacifidlogTown_PokemonCenter_1F] All 3 trials done, woke Zarude at Sky Pillar; now back to Sootopolis. Team: Rillaboom, Meganium, Rotom-Mow, Shiftry, Ludicolo, Mega Venusaur. 3 Master Balls.
+- [6:59, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: VENUSAUR:51 MEGANIUM:52 ROTOM_MOW:48 SHIFTRY:54 LUDICOLO:54 RILLABOOM:48. Theirs: LANTURN:56 MANTINE:56 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59.
+- [7:03, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:03, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: VENUSAUR:52 MEGANIUM:53 ROTOM_MOW:50 SHIFTRY:55 LUDICOLO:54 RILLABOOM:49.
+- [7:12, 8 badges, CaveOfOrigin_B1F] (auto) Caught: VIRIZION:50. Party: LUDICOLO:55 MEGANIUM:54 ROTOM_MOW:51 SHIFTRY:56 VENUSAUR:52 RILLABOOM:50.
+- [7:35, 8 badges, MarineCave_End] (auto) Caught: KARTANA:55. Party: SHIFTRY:58 MEGANIUM:56 ROTOM_MOW:53 RILLABOOM:52 VENUSAUR:55 LUDICOLO:57.
+- [7:45, 8 badges, TerraCave_End] 3/3 legends faced (Virizion, Kartana, Ogerpon caught, in PC). Next: beat 4 gym leaders again, then Victory Road.
+- [7:45, 8 badges, MauvilleCity] (auto) Caught: OGERPON_TEAL:54. Party: SHIFTRY:60 MEGANIUM:58 ROTOM_MOW:54 RILLABOOM:54 VENUSAUR:57 LUDICOLO:59.
+- [7:47, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: VENUSAUR:57 MEGANIUM:58 ROTOM_MOW:54 RILLABOOM:54 SHIFTRY:60 LUDICOLO:59. Theirs: LANTURN:56 EMOLGA:56 EMOLGA:56 LANTURN:56 ELECTIVIRE:56 MANECTRIC:58.
+- [7:51, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [7:53, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: VENUSAUR:57 MEGANIUM:59 ROTOM_MOW:55 RILLABOOM:54 SHIFTRY:60 LUDICOLO:60. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [7:55, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [7:57, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: VENUSAUR:57 MEGANIUM:59 ROTOM_MOW:56 RILLABOOM:55 SHIFTRY:61 LUDICOLO:60. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [8:01, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [8:02, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: VENUSAUR:57 MEGANIUM:60 ROTOM_MOW:56 RILLABOOM:55 SHIFTRY:62 LUDICOLO:61. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [8:06, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [8:19, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [8:49, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: RILLABOOM:60 KARTANA:59 LUDICOLO:66 SHIFTRY:65 VENUSAUR:61 MEGANIUM:66. Theirs: MIGHTYENA:61 SHIFTRY:62 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [8:54, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [8:54, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SHIFTRY:66 KARTANA:60 LUDICOLO:67 RILLABOOM:60 VENUSAUR:62 MEGANIUM:66. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [8:57, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [8:57, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: KARTANA:61 SHIFTRY:66 LUDICOLO:67 RILLABOOM:61 VENUSAUR:62 MEGANIUM:66. Theirs: BEARTIC:61 DELIBIRD:61 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
+- [9:00, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [9:01, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: LUDICOLO:68 SHIFTRY:67 KARTANA:61 RILLABOOM:62 VENUSAUR:63 MEGANIUM:67. Theirs: SHELGON:64 ALTARIA:64 DRAGONAIR:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69.
+- [9:04, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [9:05, 8 badges, EverGrandeCity_DrakesRoom] Beat all Elite Four (Sidney, Phoebe, Glacia, Drake). Now: Champion (30 Revives, 40 Full Restores in bag).
+- [9:05, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: VENUSAUR:64 SHIFTRY:68 KARTANA:61 RILLABOOM:62 LUDICOLO:69 MEGANIUM:68. Theirs: WAILORD:68 TENTACRUEL:68 LUDICOLO:69 WHISCASH:70 MILOTIC:71 GYARADOS:74.
+- [9:09, 8 badges, EverGrandeCity_HallOfFame] RUN OVER: Champion beaten, in Hall of Fame at 9:09 with 8 badges; review filed. Nothing left to do.

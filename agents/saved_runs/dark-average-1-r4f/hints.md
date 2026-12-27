@@ -1,0 +1,3 @@
+- [5:52, 6 badges, LilycoveCity] Where is Team Aqua's hideout cave in the north-east of Lilycove City? The quest says to Surf there but I cannot find a path to the north-east water.
+- [7:30, 7 badges, AbandonedShip_Corridors_B1F] Sky Pillar trial 3: where is the Sharpedo guardian on Abandoned Ship (Route 108) and how do I reach it? Route 108 deck area and corridors are a maze; the B1F room door (11,4) is blocked.
+- [8:17, 8 badges, FortreeCity_PokemonCenter_1F] Weather Institute scientist on Route 119 says where the storm is for the storm caves holding legendary Pokémon; I need to know which cave and how to reach it for the Legends quest (3 legendaries needed for Victory Road).

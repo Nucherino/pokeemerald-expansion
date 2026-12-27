@@ -1,0 +1,1 @@
+- [7:17, 7 badges, SootopolisCity_PokemonCenter_1F] After reaching Sootopolis City, the Next line still says to dive on Route 126 and talk to Steven; unclear whether the Sootopolis visit is already done and what the weather storm story asks now.

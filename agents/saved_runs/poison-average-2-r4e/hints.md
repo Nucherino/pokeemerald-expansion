@@ -1,0 +1,2 @@
+- [0:56, 1 badges, RustboroCity_PokemonCenter_1F] Next says there is trouble in Rustboro City after the Stone Badge; I need to know where the story goes next.
+- [9:34, 7 badges, SootopolisCity_PokemonCenter_1F] Juan's Gym in Sootopolis (Water): his team is Crawdaunt, Ludicolo, Gorebyss, Whiscash, Walrein, Kingdra at Lv56-59. Our all-Poison team lost to Earthquake and Psychic. What team or moves beat him?

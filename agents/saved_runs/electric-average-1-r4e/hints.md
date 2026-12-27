@@ -1,0 +1,4 @@
+- [5:48, 6 badges, MtPyre_Summit] The sea route to Mossdeep is blocked by Team Aqua's Wailmer at Lilycove; where is the Team Aqua hideout I must beat first?
+- [5:48, 6 badges, FortreeCity_PokemonCenter_1F] Quest says climb Mt Pyre to its summit before the sea to Mossdeep opens, but I am already on the Mt Pyre summit (23,11) and Team Aqua's Wailmer still blocks the sea at Lilycove; what triggers the next step?
+- [7:21, 7 badges, SootopolisCity] After diving on Route 128 and coming up at SeafloorCavern_Entrance beside the sunken sub, nothing happens; the quest log still says go to the Seafloor Cavern. Where does the story go next (Sootopolis gym door is shut)?
+- [7:39, 7 badges, SootopolisCity] Sootopolis: the EXPERT at the Cave of Origin entrance (31,18) says "Please leave" and blocks the door, and Wallace bars the Gym. What must happen next (Kyogre/Groudon scene, Seafloor Cavern event)?

@@ -1,0 +1,2 @@
+- [7:25, 7 badges, Route128] Route 128: where is the dive spot (dark water) to reach the Seafloor Cavern entrance? The go tool can't find a path to Underwater_Route128.
+- [7:51, 7 badges, SootopolisCity] In Sootopolis City after the dive: Steven is not in town and the Gym is shut by Wallace. The quest says talk to Steven in Sootopolis to reach the Cave of Origin. Where is Steven?

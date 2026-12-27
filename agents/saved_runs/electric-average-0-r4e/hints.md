@@ -1,0 +1,4 @@
+- [1:17, 2 badges, DewfordTown_PokemonCenter_1F] Route 110 and Mauville are unreachable from Dewford and Route 104 with 2 badges; where do I find electric Pokémon (Voltorb, Magnemite, Plusle/Minun) and the way on?
+- [6:26, 6 badges, MtChimney] Next says the Magma Emblem opens the Team Magma hideout and to stop Maxie on its lowest floor, but Maxie is not reachable from Jagged Pass or Mt Chimney by walking; where is the hideout entrance?
+- [9:00, 7 badges, SootopolisCity_PokemonCenter_1F] The quest says: the Sky Pillar answers only those who have passed three trials (1 of 3), next is Eelektross waiting in New Mauville, and Wattson in Mauville City has the key. Where do I go and what do I do for the trials?
+- [9:51, 8 badges, SootopolisCity_PokemonCenter_1F] After Juan's badge, the quest says Victory Road opens after 3 legendary Pokemon and 4 gym leader rematches. Where are the legendaries waiting, and which gym leaders should I rematch first?

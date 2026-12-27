@@ -1,0 +1,2 @@
+- [5:20, 6 badges, LilycoveCity] Where is Team Aqua's hideout in the north-east of Lilycove City (the one that unlocks the Wailmer route to Mossdeep)? I can't find its entrance.
+- [7:40, 8 badges, Underwater_MarineCave] Legend: 'At sea, DIVE at the dark patch' on Route 127 area. Dove from Route 127 surface into the underwater seabed, found only a Marine Cave pocket with nothing in it. Where exactly is the dark patch dive spot?

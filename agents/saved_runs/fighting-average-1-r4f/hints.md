@@ -1,0 +1,2 @@
+- [6:21, 6 badges, MossdeepCity_PokemonCenter_1F] Mossdeep Gym (Tate and Liza double battle): Chimecho, Girafarig, Grumpig, Gardevoir, Lunatone, Solrock at level 44-49 beat my Fighting team at L44-51. What should I train or bring?
+- [9:34, 8 badges, MauvilleCity_PokemonCenter_1F] Tate and Liza in Mossdeep Gym use all-Psychic team (Chimecho, Girafarig, Grumpig, Gardevoir, Lunatone, Solrock, some with Levitate). Our all-Fighting team loses twice. What is the best way to beat them?

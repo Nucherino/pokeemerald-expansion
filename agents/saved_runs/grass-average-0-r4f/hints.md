@@ -1,0 +1,3 @@
+- [6:39, 6 badges, LilycoveCity] Where is the Team Aqua hideout cave north-east of Lilycove City? The route east (Route 124) is blocked by a Wailmer in the water and I cannot find the cave entrance.
+- [8:42, 7 badges, CaveOfOrigin_B1F] The quest line says SKY PILLAR answers only who has passed THE THREE TRIALS (0 of 3), and also mentions BRELOOM waiting in PetalburgWoods; I am in Cave of Origin B1F and do not know where the three trials are or what to do next.
+- [10:06, 8 badges, Underwater_MarineCave] Weather Institute says rain over Route 127 and to DIVE at the dark water; I dove at Route 127 and found only Marine Cave (empty dead-end room at Underwater_MarineCave). Where is the storm cave that hides a legendary?

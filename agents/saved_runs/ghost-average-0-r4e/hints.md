@@ -1,0 +1,1 @@
+- [5:44, 6 badges, MtChimney_CableCarStation] Next says ride the cable car up Mt Chimney then walk down Jagged Pass to reach the Magma hideout, but go finds no way to the hideout; I can't tell where the hideout entrance is.

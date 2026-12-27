@@ -1,0 +1,3 @@
+- [1:25, 2 badges, Route110] Team Aqua members stand on Route 110 at Mauville's south side and do not battle or move; interacting only gives a flavor line. How do I get past them to Mauville City Gym?
+- [4:02, 5 badges, Route120] Fortree Gym is blocked by something unseen; the state says Steven on Route 120 can help. Where do I find Steven and what do I do?
+- [7:21, 7 badges, Route128] Route 128 seafloor cavern: where exactly is the dive spot (dark water patch) to reach Underwater_Route128, and the way blocked by a loop

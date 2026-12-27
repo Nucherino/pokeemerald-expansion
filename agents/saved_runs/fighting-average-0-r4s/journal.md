@@ -1,0 +1,86 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIGHTING, starter RIOLU:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: MAKUHITA:4. Party: RIOLU:8 MAKUHITA:4.
+- [0:23, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: RIOLU:14 MAKUHITA:13. Theirs: GEODUDE:9 ARCHEN:8 NOSEPASS:11.
+- [0:24, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:24, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: RIOLU:15 MAKUHITA:13.
+- [0:34, 1 badges, RusturfTunnel] (auto) Caught: PURRLOIN:13. Party: RIOLU:18 MAKUHITA:16.
+- [0:35, 1 badges, RusturfTunnel] (auto) Caught: SANDSHREW:13. Party: RIOLU:18 MAKUHITA:16.
+- [0:36, 1 badges, RusturfTunnel] (auto) Caught: SPOINK:13. Party: RIOLU:18 MAKUHITA:16.
+- [0:59, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HAWLUCHA:17 MAKUHITA:18 RIOLU:20. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:00, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:00, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HAWLUCHA:18 MAKUHITA:19 RIOLU:20.
+- [1:01, 2 badges, DewfordTown_Gym] Badge 2 won easily (Hawlucha 18, Makuhita 19, Riolu 20). Next: Slateport (Devon Goods to Capt. Stern via Dock in shipyard). Buy balls; catch 3 off-type for aide trade, and Fighting types.
+- [1:27, 2 badges, Route117] (auto) Caught: FALINKS:21. Party: HAWLUCHA:26 HARIYAMA:25 RIOLU:25 FALINKS:21.
+- [1:29, 2 badges, Route117] (auto) Caught: MARILL:17. Party: HAWLUCHA:26 HARIYAMA:25 RIOLU:25 FALINKS:21.
+- [1:29, 2 badges, Route117] (auto) Caught: GULPIN:22. Party: HAWLUCHA:26 HARIYAMA:25 RIOLU:25 FALINKS:21.
+- [1:30, 2 badges, Route117] (auto) Caught: POOCHYENA:17. Party: HAWLUCHA:26 HARIYAMA:25 RIOLU:25 FALINKS:21.
+- [1:39, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HARIYAMA:27 HAWLUCHA:27 RIOLU:27 HERACROSS:16 FALINKS:24. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:42, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:42, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HARIYAMA:27 HAWLUCHA:27 RIOLU:27 HERACROSS:18 FALINKS:25.
+- [1:43, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 (Wattson) won. Team Hariyama/Hawlucha/Riolu 27, Falinks 25, Heracross 18 (from aide; 1 exchange left, need 3 off-type). Next: Route 111/Fiery Path -> Fallarbor -> Meteor Falls (Route 114). Optional: Totem den Route 118, Granite Cave Hawlucha trial.
+- [2:23, 3 badges, Route112] (auto) Caught: CROAGUNK:27. Party: HERACROSS:25 HAWLUCHA:31 LUCARIO:31 FALINKS:28 HARIYAMA:31 CROAGUNK:27.
+- [2:28, 3 badges, MtChimney] Beat Maxie at Mt Chimney. Caught Croagunk 27. Team: Hariyama/Hawlucha/Lucario 31, Falinks 28, Croagunk 27, Heracross 25. Next: Lavaridge Gym (Flannery).
+- [2:41, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: HARIYAMA:32 HAWLUCHA:32 LUCARIO:32 FALINKS:30 HERACROSS:26 CROAGUNK:29. Theirs: PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34.
+- [2:44, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:44, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: HARIYAMA:32 HAWLUCHA:32 LUCARIO:33 FALINKS:30 HERACROSS:26 CROAGUNK:29.
+- [2:46, 4 badges, LavaridgeTown_PokemonCenter_1F] Badge 4 (Flannery) won; review+PC ui filed. Team 26-33, all good. Next: Norman (Petalburg). Reusable TMs at Lavaridge Mart. Optional: desert (Go-Goggles).
+- [3:06, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: CROAGUNK:31 HAWLUCHA:33 LUCARIO:34 FALINKS:32 HERACROSS:28 HARIYAMA:34. Theirs: GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35.
+- [3:08, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:08, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: CROAGUNK:31 HAWLUCHA:34 LUCARIO:35 FALINKS:33 HERACROSS:29 HARIYAMA:34.
+- [3:10, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 (Norman) won, review+ui filed. Team Hariyama/Hawlucha 34, Lucario 35, Falinks 33, Heracross 29, Croagunk 31. Next: Weather Institute (Route 119). Side: Chuck's trial totem Hawlucha in Granite Cave (Route 106).
+- [4:23, 5 badges, Route120] (auto) Caught: SCRAGGY:34. Party: CROAGUNK:36 HAWLUCHA:39 LUCARIO:40 HERACROSS:35 FALINKS:38 HARIYAMA:40.
+- [4:44, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: HARIYAMA:42 HAWLUCHA:42 LUCARIO:43 HERACROSS:37 TOXICROAK:38 FALINKS:39. Theirs: JUMPLUFF:38 CHATOT:38 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43.
+- [4:48, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:48, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: HARIYAMA:43 HAWLUCHA:43 LUCARIO:44 HERACROSS:38 TOXICROAK:39 FALINKS:40.
+- [4:50, 6 badges, FortreeCity_Mart] Badge 6 (Winona) won; review+PokeNav ui+interview filed. Caught Scraggy (PC box). Hawlucha learned Brave Bird. Next: Route 121/122 -> Mt. Pyre summit.
+- [5:15, 6 badges, Route119] (auto) Caught: POLIWRATH:41. Party: TOXICROAK:42 HAWLUCHA:45 LUCARIO:46 HERACROSS:40 FALINKS:42 HARIYAMA:45.
+- [5:21, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:41, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: HERACROSS:45 LUCARIO:51 HAWLUCHA:51 HARIYAMA:49 SCRAGGY:37 POLIWRATH:45. Theirs: CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:44, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:44, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: HERACROSS:45 LUCARIO:52 HAWLUCHA:51 HARIYAMA:49 SCRAGGY:38 POLIWRATH:46.
+- [6:58, 7 badges, SeafloorCavern_Room1] (auto) Caught: ELECTIVIRE:49. Party: HERACROSS:46 LUCARIO:52 HAWLUCHA:53 HARIYAMA:50 SCRAFTY:39 POLIWRATH:47.
+- [7:02, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:35, 7 badges, MagmaHideout_1F] (auto) Caught: KOMMO_O:52. Party: HAWLUCHA:55 LUCARIO:55 HARIYAMA:52 POLIWRATH:49 ELECTIVIRE:51 EMBOAR:52.
+- [7:36, 7 badges, MagmaHideout_1F] All 3 trials passed (Emboar in party w/ Mega; Kommo-o caught with Master Ball, in PC). Have Poke Flute, 2 Master Balls. Now following state Next (Sky Pillar).
+- [7:38, 7 badges, Route119] (auto) Caught: LOPUNNY:49. Party: HAWLUCHA:55 LUCARIO:56 HARIYAMA:52 POLIWRATH:49 ELECTIVIRE:51 EMBOAR:52.
+- [8:17, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ELECTIVIRE:53 HAWLUCHA:58 HARIYAMA:54 POLIWRATH:52 LUCARIO:58 KOMMO_O:52. Theirs: LANTURN:55 MANTINE:55 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58.
+- [8:21, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:21, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ELECTIVIRE:54 HAWLUCHA:58 HARIYAMA:55 POLIWRATH:53 LUCARIO:59 KOMMO_O:53.
+- [8:22, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 won (Juan). Now per Juan: face 3 legendaries (Cave of Origin etc.) + 4 Gym Leader rematches vouch before League. Team: ELECTIVIRE HAWLUCHA HARIYAMA POLIWRATH LUCARIO KOMMO-O; EMBOAR (mega) in PC.
+- [8:28, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ZAPDOS_GALAR:50. Party: KOMMO_O:54 HAWLUCHA:59 HARIYAMA:56 POLIWRATH:54 LUCARIO:60 ELECTIVIRE:55.
+- [8:54, 8 badges, TerraCave_End] (auto) Caught: TERRAKION:54. Party: ZAPDOS_GALAR:51 HAWLUCHA:61 HARIYAMA:57 KOMMO_O:55 ELECTIVIRE:57 LUCARIO:62.
+- [9:31, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: ZAPDOS_GALAR:52 HAWLUCHA:63 HARIYAMA:59 KOMMO_O:57 ELECTIVIRE:59 LUCARIO:63. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:35, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:36, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: ZAPDOS_GALAR:53 HAWLUCHA:64 HARIYAMA:59 KOMMO_O:57 ELECTIVIRE:59 LUCARIO:64. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:38, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:44, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: ZAPDOS_GALAR:53 HAWLUCHA:64 HARIYAMA:60 KOMMO_O:58 ELECTIVIRE:60 LUCARIO:65. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:47, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:48, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: ZAPDOS_GALAR:53 HAWLUCHA:65 HARIYAMA:60 KOMMO_O:58 ELECTIVIRE:61 LUCARIO:66. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:52, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:04, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:30, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: LUCARIO:71 HAWLUCHA:70 HARIYAMA:64 ZAPDOS_GALAR:59 KOMMO_O:61 ELECTIVIRE:65. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [10:33, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:33, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: LUCARIO:72 HAWLUCHA:70 HARIYAMA:65 ZAPDOS_GALAR:59 KOMMO_O:62 ELECTIVIRE:66. Theirs: DUSCLOPS:62 COFAGRIGUS:62 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [10:37, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to PHOEBE: DUSCLOPS:62 COFAGRIGUS:62 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69. Party: LUCARIO:72 HAWLUCHA:71 HARIYAMA:65 ZAPDOS_GALAR:59 KOMMO_O:62 ELECTIVIRE:66.
+- [10:39, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: LUCARIO:72 HAWLUCHA:71 HARIYAMA:65 ZAPDOS_GALAR:59 KOMMO_O:62 ELECTIVIRE:66. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [10:42, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:43, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: ELECTIVIRE:67 HAWLUCHA:71 HARIYAMA:65 ZAPDOS_GALAR:60 KOMMO_O:62 LUCARIO:72. Theirs: DUSCLOPS:62 COFAGRIGUS:62 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [10:47, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:47, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: LUCARIO:73 HAWLUCHA:72 HARIYAMA:66 ZAPDOS_GALAR:61 KOMMO_O:63 ELECTIVIRE:68. Theirs: ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [10:51, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:51, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: LUCARIO:73 HAWLUCHA:73 HARIYAMA:66 ZAPDOS_GALAR:61 KOMMO_O:63 ELECTIVIRE:68. Theirs: SHELGON:62 ALTARIA:62 DRAGONAIR:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67.
+- [10:55, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:55, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: LUCARIO:73 HAWLUCHA:73 HARIYAMA:67 ZAPDOS_GALAR:62 KOMMO_O:64 ELECTIVIRE:69. Theirs: WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70.
+- [10:59, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to WALLACE: WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70. Party: LUCARIO:73 HAWLUCHA:73 HARIYAMA:67 ZAPDOS_GALAR:62 KOMMO_O:64 ELECTIVIRE:69.
+- [11:00, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: LUCARIO:73 HAWLUCHA:73 HARIYAMA:67 ZAPDOS_GALAR:62 KOMMO_O:64 ELECTIVIRE:69. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:03, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:03, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: HAWLUCHA:74 LUCARIO:73 HARIYAMA:67 ZAPDOS_GALAR:63 KOMMO_O:65 ELECTIVIRE:70. Theirs: DUSCLOPS:62 COFAGRIGUS:62 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:06, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:07, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: HAWLUCHA:74 LUCARIO:74 HARIYAMA:68 ZAPDOS_GALAR:63 KOMMO_O:65 ELECTIVIRE:70. Theirs: ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [11:10, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:10, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: HAWLUCHA:74 LUCARIO:75 HARIYAMA:68 ZAPDOS_GALAR:64 KOMMO_O:66 ELECTIVIRE:70. Theirs: SHELGON:62 ALTARIA:62 DRAGONAIR:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67.
+- [11:13, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:13, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: ELECTIVIRE:71 LUCARIO:76 HARIYAMA:69 ZAPDOS_GALAR:64 KOMMO_O:66 HAWLUCHA:74. Theirs: WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70.
+- [11:14, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: ELECTIVIRE:71 LUCARIO:76 HARIYAMA:69 ZAPDOS_GALAR:64 KOMMO_O:66 HAWLUCHA:74. Theirs: WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70.
+- [11:17, 8 badges, EverGrandeCity_HallOfFame] Beat Champion Wallace (try 2); Hall of Fame recorded, credits rolling. Run essentially complete.
+- [11:18, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Fighting run is Champion (Wallace beaten on try 2), game saved after Hall of Fame. Final review filed; nothing left to do.

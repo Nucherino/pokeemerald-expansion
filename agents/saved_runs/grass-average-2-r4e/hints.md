@@ -1,0 +1,4 @@
+- [6:31, 6 badges, JaggedPass] Quest says the sea to Mossdeep is blocked and to walk down Jagged Pass with the Magma Emblem to open the hideout, but I can't find a way from Jagged Pass to Maxie's hideout on foot.
+- [9:00, 7 badges, SootopolisCity] In Sootopolis City after the Groudon/Kyogre scene, Maxie and Archie are standing by the shut Gym door, and I cannot find Steven; go to STEVEN keeps taking me to Steven's house in Mossdeep. Where does Steven appear and what triggers the Cave of Origin trip?
+- [10:28, 8 badges, SootopolisCity_PokemonCenter_1F] Where do the three Hoenn legendary Pokémon wait for the LEGENDS challenge after Juan's Rain Badge, and what is the quest log's LEGENDS entry saying?
+- [10:45, 8 badges, Route114] Route 114 has a drought but I see no cave mouth; where exactly is the cave hidden on Route 114 (or nearby) for the drought legendary?

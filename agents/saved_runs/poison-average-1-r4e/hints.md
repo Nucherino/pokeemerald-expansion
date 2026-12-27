@@ -1,0 +1,1 @@
+- [1:16, 1 badges, Route104_MrBrineysHouse] In Route 104 Mr. Briney's cottage, I cannot get the Mr. Briney NPC to talk; interact only gives Peeko the Wingull's cry and I get moved around. How do I get Briney's boat to Dewford Town?

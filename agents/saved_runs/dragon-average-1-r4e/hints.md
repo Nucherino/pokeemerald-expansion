@@ -1,0 +1,1 @@
+- [6:14, 6 badges, SlateportCity_PokemonCenter_1F] Where is the Team Aqua hideout in the north-east of Lilycove City, and how do I get there? The quest says Wailmer blocks the sea to Mossdeep.

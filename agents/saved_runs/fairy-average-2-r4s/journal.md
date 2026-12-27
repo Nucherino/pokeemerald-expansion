@@ -1,0 +1,76 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FAIRY, starter FIDOUGH:5. In Prof. Birch's lab in Littleroot.
+- [0:12, 0 badges, Route102] (auto) Caught: SNUBBULL:6. Party: FIDOUGH:11 SNUBBULL:6.
+- [0:12, 0 badges, Route102] (auto) Caught: CLEFFA:6. Party: FIDOUGH:11 SNUBBULL:6 CLEFFA:6.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: FIDOUGH:14 SNUBBULL:12 CLEFFA:11. Theirs: GEODUDE:8 AMAURA:9 NOSEPASS:11.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: FIDOUGH:14 SNUBBULL:13 CLEFAIRY:12.
+- [0:39, 1 badges, RusturfTunnel] (auto) Caught: RALTS:13. Party: FIDOUGH:17 SNUBBULL:15 CLEFAIRY:14 RALTS:13.
+- [0:51, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: FIDOUGH:18 SNUBBULL:17 CLEFAIRY:16 RALTS:14. Theirs: SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17.
+- [0:54, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [0:54, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: FIDOUGH:19 SNUBBULL:17 CLEFAIRY:17 RALTS:14.
+- [0:58, 2 badges, GraniteCave_B1F] (auto) Caught: SWABLU:16. Party: FIDOUGH:20 SNUBBULL:18 CLEFAIRY:18 RALTS:15 SWABLU:16.
+- [1:00, 2 badges, GraniteCave_B1F] (auto) Caught: MORELULL:16. Party: CLEFAIRY:19 SNUBBULL:19 RALTS:16 FIDOUGH:20 SWABLU:16 MORELULL:16.
+- [1:36, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GRANBULL:25 SHIINOTIC:24 KIRLIA:23 FIDOUGH:25 SWABLU:22 CLEFABLE:27. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:39, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:39, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GRANBULL:25 SHIINOTIC:25 KIRLIA:24 DACHSBUN:26 SWABLU:23 CLEFABLE:27.
+- [1:40, 3 badges, MauvilleCity_Gym] Badge 3 won (Wattson), Fidough->Dachsbun. Next: check state/Next; phone quest: guardian Rapidash on Route 117, Totem Den on Route 118.
+- [1:49, 3 badges, Route117] (auto) Caught: RAPIDASH_GALAR:26. Party: GRANBULL:27 SHIINOTIC:26 KIRLIA:25 DACHSBUN:27 SWABLU:24 CLEFABLE:28.
+- [2:44, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GRANBULL:34 SHIINOTIC:31 KIRLIA:29 SWABLU:28 DACHSBUN:31 CLEFABLE:33. Theirs: VULPIX:33 TURTONATOR:34 NUMEL:30 SLUGMA:30 TORKOAL:34.
+- [2:45, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GRANBULL:34 SHIINOTIC:31 KIRLIA:29 SWABLU:28 DACHSBUN:32 CLEFABLE:33. Theirs: VULPIX:33 TURTONATOR:34 NUMEL:30 SLUGMA:30 TORKOAL:34.
+- [2:49, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:33 TURTONATOR:34 NUMEL:30 SLUGMA:30 TORKOAL:34. Party: GRANBULL:34 SHIINOTIC:31 KIRLIA:29 SWABLU:28 DACHSBUN:32 CLEFABLE:34.
+- [2:52, 3 badges, FieryPath] (auto) Caught: SEVIPER:30. Party: GRANBULL:34 SHIINOTIC:31 KIRLIA:29 SWABLU:28 DACHSBUN:32 CLEFABLE:34.
+- [2:52, 3 badges, FieryPath] (auto) Caught: NUMEL:30. Party: GRANBULL:34 SHIINOTIC:31 KIRLIA:29 SWABLU:29 DACHSBUN:32 CLEFABLE:34.
+- [2:53, 3 badges, FieryPath] (auto) Caught: SLUGMA:30. Party: GRANBULL:34 SHIINOTIC:32 KIRLIA:29 SWABLU:29 DACHSBUN:32 CLEFABLE:34.
+- [3:29, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: DACHSBUN:35 GRANBULL:38 SWABLU:32 GARDEVOIR:33 CLEFABLE:39 CARBINK:24. Theirs: VULPIX:33 TURTONATOR:34 NUMEL:30 SLUGMA:30 TORKOAL:34.
+- [3:33, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:33, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DACHSBUN:36 GRANBULL:38 SWABLU:32 GARDEVOIR:34 CLEFABLE:39 CARBINK:25.
+- [3:34, 4 badges, LavaridgeTown_PokemonCenter_1F] Badge 4 won (Flannery). Carbink joined via aide (Shiinotic in PC). Next: Norman at Petalburg Gym; train on trainers on the way.
+- [3:38, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: CLEFABLE:39 GRANBULL:39 SWABLU:33 GARDEVOIR:34 CARBINK:26 DACHSBUN:36. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [3:42, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:42, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: CLEFABLE:40 GRANBULL:39 SWABLU:34 GARDEVOIR:35 CARBINK:27 DACHSBUN:37.
+- [4:04, 5 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_MUDKIP: FOONGUS:33 BEEDRILL:33 ARBOK:33 VENUSAUR:35. Party: CARBINK:29 GRANBULL:41 ALTARIA:36 GARDEVOIR:36 DACHSBUN:39 CLEFABLE:41.
+- [4:31, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GRANBULL:44 GARDEVOIR:39 ALTARIA:39 CARBINK:33 DACHSBUN:42 CLEFABLE:44. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [4:35, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45. Party: GRANBULL:44 GARDEVOIR:39 ALTARIA:39 CARBINK:34 DACHSBUN:42 CLEFABLE:44.
+- [5:00, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: CLEFABLE:47 GARDEVOIR:41 ALTARIA:41 CARBINK:36 DACHSBUN:44 GRANBULL:46. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:04, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:04, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: CLEFABLE:47 GARDEVOIR:41 ALTARIA:42 CARBINK:37 DACHSBUN:45 GRANBULL:46.
+- [5:05, 6 badges, FortreeCity_PokemonCenter_1F] Badge 6 won (Winona), reviews filed. Next: Mt. Pyre summit (Route 122), then Mossdeep.
+- [5:14, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:15, 6 badges, MagmaHideout_1F] (auto) Caught: SYLVEON:42. Party: CLEFABLE:48 GARDEVOIR:42 ALTARIA:43 CARBINK:38 DACHSBUN:45 GRANBULL:47.
+- [6:02, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: CLEFABLE:53 GARDEVOIR:44 ALTARIA:47 CARBINK:41 GRANBULL:51 DACHSBUN:48. Theirs: CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52.
+- [6:07, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:07, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: CLEFABLE:55 GARDEVOIR:44 ALTARIA:49 CARBINK:42 GRANBULL:51 DACHSBUN:49.
+- [6:27, 7 badges, SeafloorCavern_Room1] (auto) Caught: TINKATON:49. Party: CLEFABLE:57 GARDEVOIR:45 ALTARIA:51 CARBINK:43 GRANBULL:53 DACHSBUN:50.
+- [6:27, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [6:28, 7 badges, SeafloorCavern_Room6] (auto) Caught: MILOTIC:49. Party: CLEFABLE:57 GARDEVOIR:45 ALTARIA:51 CARBINK:43 GRANBULL:53 DACHSBUN:50.
+- [7:06, 7 badges, ShoalCave_LowTideEntranceRoom] (auto) Caught: PRIMARINA:52. Party: DACHSBUN:52 GARDEVOIR:47 ALTARIA:53 CARBINK:45 GRANBULL:56 CLEFABLE:59.
+- [7:32, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GARDEVOIR:50 CLEFABLE:61 ALTARIA:55 CARBINK:47 GRANBULL:58 DACHSBUN:54. Theirs: TENTACRUEL:56 LUDICOLO:57 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59.
+- [7:36, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:36, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GARDEVOIR:50 CLEFABLE:62 ALTARIA:57 CARBINK:48 GRANBULL:59 DACHSBUN:55.
+- [7:36, 8 badges, SootopolisCity_Gym_1F] Badge 8 (Juan) won, review filed. Now post-badge requirement: beat 3 Hoenn legendaries (start Cave of Origin) and 4 Gym Leader rematches, then League. Have 3 Master Balls, Mega Ring + Gardevoirite on Gardevoir (lead).
+- [7:41, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ENAMORUS_INCARNATE:50. Party: DACHSBUN:56 CLEFABLE:63 ALTARIA:58 CARBINK:49 GRANBULL:60 GARDEVOIR:52.
+- [8:03, 8 badges, MarineCave_End] (auto) Caught: TAPU_FINI:55. Party: GARDEVOIR:55 CLEFABLE:65 ALTARIA:61 CARBINK:51 GRANBULL:62 DACHSBUN:58.
+- [8:33, 8 badges, TerraCave_End] (auto) Caught: DIANCIE:54. Party: DACHSBUN:59 CLEFABLE:67 ALTARIA:63 CARBINK:53 GRANBULL:64 GARDEVOIR:57.
+- [8:34, 8 badges, TerraCave_End] All 3 legends done (Enamorus, Tapu Fini, Diancie caught, in PC). Next: 4 gym rematches (Brawly, Roxanne, Juan, Winona), swap Tapu Fini for Carbink, then Victory Road + League. 0 Master Balls left.
+- [8:35, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: DACHSBUN:59 CLEFABLE:67 ALTARIA:63 CARBINK:53 GRANBULL:64 GARDEVOIR:57. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [8:37, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [8:39, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: GARDEVOIR:58 CLEFABLE:67 ALTARIA:64 GRANBULL:64 DACHSBUN:59 TAPU_FINI:55. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:43, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [8:45, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: GARDEVOIR:59 CLEFABLE:68 ALTARIA:65 GRANBULL:65 DACHSBUN:60 TAPU_FINI:55. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [8:48, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [8:49, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: GARDEVOIR:59 CLEFABLE:68 ALTARIA:66 GRANBULL:65 DACHSBUN:60 TAPU_FINI:55. Theirs: TENTACRUEL:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [8:51, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [8:52, 8 badges, SootopolisCity_Gym_1F] 4 gym rematches done (Brawly, Roxanne, Winona, Juan). Now Victory Road -> League. Team: Gardevoir59, Clefable68, Altaria66, Granbull65, Dachsbun60, Tapu Fini55. Have 4 Bottle Caps.
+- [9:02, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:29, 8 badges, EverGrandeCity_PokemonLeague_1F] At League hall, healed/saved, bought 20 Revives + 30 Full Restores. Beat May at Ever Grande. Next: Elite Four.
+- [9:29, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GARDEVOIR:64 CLEFABLE:73 ALTARIA:72 DACHSBUN:66 TAPU_FINI:59 GRANBULL:71. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [9:32, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [9:33, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GARDEVOIR:65 CLEFABLE:73 ALTARIA:72 DACHSBUN:67 TAPU_FINI:59 GRANBULL:71. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [9:36, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [9:37, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GARDEVOIR:65 CLEFABLE:74 ALTARIA:73 DACHSBUN:67 TAPU_FINI:60 GRANBULL:72. Theirs: DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [9:39, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [9:40, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GARDEVOIR:66 CLEFABLE:75 ALTARIA:74 DACHSBUN:68 TAPU_FINI:60 GRANBULL:72. Theirs: KINGDRA:69 DURALUDON:69 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [9:43, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [9:43, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GARDEVOIR:67 CLEFABLE:75 ALTARIA:75 DACHSBUN:69 TAPU_FINI:61 GRANBULL:73. Theirs: GOREBYSS:65 RELICANTH:65 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73.
+- [9:47, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (beat E4 + Wallace first try). Credits rolling.
+- [9:48, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame done with Gardevoir, Clefable, Altaria, Granbull, Dachsbun, Tapu Fini. Final review filed.

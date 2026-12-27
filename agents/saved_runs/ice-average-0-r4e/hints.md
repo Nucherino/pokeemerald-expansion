@@ -1,0 +1,2 @@
+- [0:59, 2 badges, Route107] Monotype ICE run: where are the ice-type wild Pokemon (Snorunt, Spheal, Snover, Bergmite, Cubchoo) found early, before Surf? I only have Lapras, Snorunt, Cryogonal and need more ice catches.
+- [6:57, 7 badges, MeteorFalls_1F_1R] In Meteor Falls (Route 114 side), the cave's water blocks the way to Steven's Cave and the Glaceon guardian; walking into the water does not offer Surf, and no Pokemon in the party menu lists Surf. How do I cross?

@@ -1,0 +1,2 @@
+- [5:36, 6 badges, FortreeCity_PokemonCenter_1F] The next step says the sea to Mossdeep is blocked and to climb Mt. Pyre off Route 122 first; not sure of the route from Fortree to Mt. Pyre and what the Mossdeep route needs.
+- [10:22, 8 badges, Route105] Route 105 Island Cave door (9,20) is shut by the story; how do I open it to reach Regice?

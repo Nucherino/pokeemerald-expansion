@@ -1,0 +1,2 @@
+- [0:44, 1 badges, Route104] Quest log says 'There is trouble in RUSTBORO CITY. Walk by ROXANNE's GYM before you set off for DEWFORD TOWN' after the Stone Badge; unclear where the trouble is and how to reach Dewford (no Surf yet).
+- [2:51, 4 badges, PetalburgCity] Petalburg Gym: both doors inside the entry hall (at x=1 and x=7, y=105) stay shut; the man says they open when you beat the awaiting trainers, but the trainers are behind those doors. Which trainers open them and how do I reach Norman?

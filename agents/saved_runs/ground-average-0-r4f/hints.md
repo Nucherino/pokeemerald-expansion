@@ -1,0 +1,3 @@
+- [5:43, 6 badges, Route112] Where is the Team Magma hideout entrance to reach Maxie, after the Magma Emblem; the quest says ride the cable car up Mt Chimney and walk down Jagged Pass, but I can't find a way to the hideout from Route 112 or Jagged Pass.
+- [6:57, 6 badges, LilycoveCity] After the Team Aqua submarine theft at Slateport, where is the Team Aqua hideout and what do I do next to reach Sootopolis and the seventh badge area, and how do I get my Ground team to level 49 for the Mossdeep twins?
+- [9:58, 8 badges, Route105] Island Cave on Route 105 for the legendary Regice: I cannot find a way to reach it from Route 105 on foot or by Surf.

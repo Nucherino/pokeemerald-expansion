@@ -1,0 +1,94 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type WATER, starter TOTODILE:5. In Prof. Birch's lab in Littleroot.
+- [0:05, 0 badges, Route103] Run start: water-average-1-r4e, Water monotype. Starter TOTODILE L5 chosen in Birch's lab. Heading to Route 103 for the rival, then back to the lab.
+- [0:10, 0 badges, Route102] (auto) Caught: POLIWAG:5. Party: TOTODILE:10 POLIWAG:5.
+- [0:11, 0 badges, Route102] (auto) Caught: PSYDUCK:5. Party: TOTODILE:10 POLIWAG:6 PSYDUCK:5.
+- [0:11, 0 badges, Route102] Got rival MAY battle on Route 103 (won), Pokedex+5 balls+Exp Share from lab. Caught Poliwag and Psyduck on Route 102. Team: Totodile L10, Poliwag L6, Psyduck L5. 3 balls left. Next: Petalburg Gym (father Norman), then Route 104.
+- [0:26, 0 badges, RustboroCity_PokemonCenter_1F] Resumed in RustboroCity Pokemon Center at 0:26. Team: Totodile L14, Poliwag L13, Psyduck L11. 0 badges. Next: Roxanne (Rustboro Gym, rock type, water moves good).
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TOTODILE:14 POLIWAG:13 PSYDUCK:11. Theirs: LILEEP:9 GEODUDE:8 NOSEPASS:11.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TOTODILE:14 POLIWAG:13 PSYDUCK:12.
+- [0:29, 1 badges, RustboroCity_PokemonCenter_1F] Stone Badge (Roxanne) won at 0:30. TM06 Rock Tomb obtained. Team: Totodile L14, Poliwag L13, Psyduck L12 (learned WATER_PULSE). Next: Route 104 / Petalburg Gym (Norman).
+- [0:31, 1 badges, PetalburgCity_Gym] Norman (Petalburg Gym) says doors open at 4 badges. Next target: Brawly, Dewford Town (across sea, needs Surf). Team: Totodile L14, Poliwag L13, Psyduck L12. Need more Water catches.
+- [0:45, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: MORELULL:13 CHIKORITA:15. Party: PSYDUCK:15 POLIWAG:16 TOTODILE:16.
+- [0:48, 1 badges, DewfordTown_PokemonCenter_1F] Resumed at DewfordTown 0:48, 1 badge. Team: Totodile L17, Poliwag L16, Psyduck L15. Next: Brawly (Dewford Gym, fighting type; Water/Flying... use Water and Psychic/Flying).
+- [0:53, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: CROCONAW:18 POLIWAG:17 PSYDUCK:16. Theirs: SCRAGGY:14 CROAGUNK:14 MACHOP:13 MAKUHITA:16.
+- [0:55, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [0:55, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: CROCONAW:18 POLIWAG:18 PSYDUCK:17.
+- [0:56, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 (Knuckle, Brawly) won at 0:56. TM44 Bulk Up obtained. Team: Croconaw L18, Poliwag L18 (Bubble Beam), Psyduck L17. Next: deliver Mr. Stone's letter to Steven in Granite Cave (Route 106). Need more water catches (only 3 Pokemon). 4 POKE_BALL, 3 GREAT_BALL.
+- [0:58, 2 badges, GraniteCave_StevensRoom] Delivered Mr Stone's letter to Steven in Granite Cave. Got TM79 Liquidation (taught to Croconaw replacing Leer). Next: find more Water catches, then Wattson (Mauville) or the next gym per Next line.
+- [1:11, 2 badges, SlateportCity_OceanicMuseum_2F] Delivered Devon parts to Capt Stern in Slateport Museum after beating Team Aqua grunts (Croconaw L23). Team: Croconaw L23, Poliwag L21, Psyduck L20. Next: catch more Water types (need 6), then Wattson (Mauville) or Route 110 path.
+- [1:27, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: CROCONAW:26 POLIWHIRL:25 PSYDUCK:23. Theirs: JOLTIK:20 CHARJABUG:20 ELECTRIKE:22 MANECTRIC:25.
+- [1:29, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: JOLTIK:20 CHARJABUG:20 ELECTRIKE:22 MANECTRIC:25. Party: CROCONAW:26 POLIWHIRL:25 PSYDUCK:23.
+- [1:35, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: ELECTRIKE:23. Party: CROCONAW:27 POLIWHIRL:26 PSYDUCK:24.
+- [1:37, 2 badges, Route110] (auto) Caught: TYMPOLE:23. Party: CROCONAW:27 POLIWHIRL:26 PSYDUCK:24 TYMPOLE:23.
+- [1:39, 2 badges, Route110] [1:40] Lost to Wattson 1:29 (electric team; all Water types weak). Caught TYMPOLE L23 (Water; evolves to Palpitoad Water/Ground = immune to Electric). Team: Croconaw L27, Poliwhirl L26 (Mud Shot = ground), Psyduck L24, Tympole L23. Training on Route 110 for catches; then Wattson again.
+- [1:44, 2 badges, Route110] (auto) Caught: SHELLOS_WEST:23. Party: POLIWHIRL:27 CROCONAW:28 PSYDUCK:25 TYMPOLE:24 SHELLOS_WEST:23.
+- [1:45, 2 badges, Route110] (auto) Caught: KRABBY:23. Party: POLIWHIRL:27 CROCONAW:28 PSYDUCK:25 PALPITOAD:25 SHELLOS_WEST:23 KRABBY:23.
+- [1:59, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: CROCONAW:29 PALPITOAD:26 PSYDUCK:26 POLIWHIRL:28 SHELLOS_WEST:25 KRABBY:25. Theirs: JOLTIK:20 CHARJABUG:20 ELECTRIKE:22 MANECTRIC:25.
+- [2:01, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:01, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: FERALIGATR:30 PALPITOAD:27 PSYDUCK:27 POLIWHIRL:28 SHELLOS_WEST:26 KRABBY:25.
+- [2:03, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo, Wattson) won at 2:02. Team: Feraligator L30 (Croconaw evolved), Palpitoad L27 (Water/Ground, immune to electric), Psyduck L27, Poliwhirl L28, Shellos L26, Krabby L25. Only 3 Great Balls, no Poke Balls: buy some at Mauville Mart. Next: Team Magma shut road to Lavaridge; go via Fiery Path / Fallarbor to Meteor Falls (Azumarill guardian). Filed review 8/10 and ui note on bag pocket tabs.
+- [2:13, 3 badges, Route112] (auto) Caught: FROGADIER:26. Party: POLIWHIRL:29 PALPITOAD:28 PSYDUCK:27 SHELLOS_WEST:27 KRABBY:26 FERALIGATR:30.
+- [2:56, 3 badges, LavaridgeTown_Gym_1F] Took over run at Lavaridge Gym (Flannery, 4th badge). Party: Azumarill L32 (not in old notes), Palpitoad L32, Psyduck L31, Poliwhirl L31, Feraligator L33, Gastrodon L30 (0 HP, needs healing). Plan: heal at Lavaridge Pokémon Center, then beat Flannery (Fire type: Water and Ground moves are strong).
+- [2:57, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: AZUMARILL:32 PALPITOAD:32 PSYDUCK:31 POLIWHIRL:31 FERALIGATR:33 GASTRODON_WEST:30. Theirs: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:00, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:00, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: AZUMARILL:32 PALPITOAD:32 PSYDUCK:31 POLIWHIRL:32 FERALIGATR:34 GASTRODON_WEST:31.
+- [3:00, 4 badges, LavaridgeTown_Gym_1F] Badge 4 (Heat, Flannery) won. Team: Azumarill L32, Palpitoad L32, Psyduck L31, Poliwhirl L32, Feraligator L34, Gastrodon L31. Next: heal, then Team Magma/Aqua story and toward Badge 5 (Winona's Gym is Flying, use Electric/Rock vs her; Water moves are fine vs Flying-type? no—Electric is the risk). Check quest log.
+- [3:21, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: AZUMARILL:34 PALPITOAD:33 PSYDUCK:32 POLIWHIRL:33 FERALIGATR:35 GASTRODON_WEST:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:25, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [3:25, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: AZUMARILL:34 PALPITOAD:34 GOLDUCK:33 POLIWHIRL:34 FERALIGATR:35 GASTRODON_WEST:33.
+- [3:26, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Balance, Norman) won, Surf HM03 + Vs Seeker obtained, Psyduck evolved into Golduck. Team: Azumarill L34, Palpitoad L34, Golduck L33, Poliwhirl L34, Feraligator L35, Gastrodon L33. Next: Heal in Petalburg, then head to the Rustboro/Fortree/Mossdeep region; Surf now works for Water routes.
+- [3:58, 5 badges, Route119_WeatherInstitute_2F] Team Aqua at Weather Institute cleared; Shelly beaten, got Castform (non-Water, keep in PC or ignore). Team: Azumarill L38, Seismitoad L37, Golduck L36, Poliwhirl L36, Feraligator L37, Gastrodon L35. Next: heal, then Team Magma at Mt. Pyre / Fortree.
+- [4:02, 5 badges, FortreeCity_PokemonCenter_1F] Beat May rival on Route119 (got HM02 Fly). Shelly/Weather Institute cleared. Next: Fortree Gym blocked per Next line; Steven on Route 120 can help. Heal first.
+- [4:31, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GASTRODON_WEST:38 SEISMITOAD:40 GOLDUCK:38 POLIWHIRL:39 FERALIGATR:40 AZUMARILL:42. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [4:36, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:36, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GASTRODON_WEST:38 SEISMITOAD:40 GOLDUCK:39 POLIWHIRL:40 FERALIGATR:41 AZUMARILL:43.
+- [4:37, 6 badges, FortreeCity_PokemonCenter_1F] [Fortree] Badge 6 (Feather, Winona) won with auto. Team: Azumarill L43, Seismitoad L40, Golduck L39, Poliwhirl L40, Feraligator L41, Gastrodon L38. Got TM92 Brave Bird. Next: Badge 7 (Mossdeep/Mr Stone? check state Next), Team Magma at Mt Pyre / Steven on Route 120.
+- [4:38, 6 badges, Route120] (auto) Caught: INTELEON:39. Party: GASTRODON_WEST:38 SEISMITOAD:41 GOLDUCK:40 POLIWHIRL:41 FERALIGATR:42 AZUMARILL:43.
+- [5:16, 6 badges, MauvilleCity_Mart] [5:17, 6 badges, MauvilleCity_Mart] Mt Pyre summit: Archie took Red Orb, got Magma Emblem. Caught nothing (Pelipper ran out of balls: used all 7 Poke Balls on it, lesson: catch with balls=2 first). Bought 20 Poke Balls + 10 Great Balls. Only Master Ball kept (for Kyogre). Team: Feraligatr L46, Seismitoad L44, Golduck L43, Poliwhirl L44, Azumarill L47, Gastrodon L41 (Gastrodon is ~5 levels behind; weakest). Next: Mt Chimney cable car, Jagged Pass, Magma hideout, stop Maxie.
+- [5:19, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:32, 6 badges, MagmaHideout_3F_1R] [5:30, 6 badges, MagmaHideout_3F_1R] Run taken over by me. Team: Feraligator L46, Seismitoad L45, Golduck L44, Poliwhirl L45, Gastrodon L42, Azumarill L48. Next: find Maxie on lowest Magma Hideout floor, then Mossdeep via Mt Chimney cable car / Jagged Pass.
+- [5:39, 6 badges, Route110] (auto) Caught: TENTACOOL:29. Party: FERALIGATR:47 SEISMITOAD:45 GOLDUCK:45 POLIWHIRL:45 GASTRODON_WEST:42 AZUMARILL:48.
+- [5:40, 6 badges, Route110] (auto) Caught: KINGLER:42. Party: FERALIGATR:47 SEISMITOAD:45 GOLDUCK:45 POLIWHIRL:46 GASTRODON_WEST:42 AZUMARILL:48.
+- [5:45, 6 badges, SlateportCity_PokemonCenter_1F] [5:46, 6 badges, SlateportCity_Harbor] Maxie beaten at Magma Hideout (Groudon fled, Maxie leaves). Caught Tentacool L29 and Kingler L42 (both in PC box1, party full). Team Aqua stole Stern's sub; next Team Aqua hideout NE of Lilycove cave, then Surf to Mossdeep. Party: Feraligatr 47, Seismitoad 45, Golduck 45, Poliwhirl 46, Gastrodon 43, Azumarill 48.
+- [6:04, 6 badges, LilycoveCity_PokemonCenter_1F] [6:04, 6 badges, LilycoveCity_PokemonCenter_1F] Aqua hideout cleared (Matt beaten; Aqua boss left for a sea cave). Next: Mossdeep Gym (twins), Surf route. Gastrodon fainted vs Matt, healed.
+- [6:33, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GASTRODON_WEST:45 SEISMITOAD:48 GOLDUCK:48 FERALIGATR:50 AZUMARILL:51 INTELEON:42. Theirs: CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51.
+- [6:38, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:38, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GASTRODON_WEST:45 SEISMITOAD:48 GOLDUCK:49 FERALIGATR:51 AZUMARILL:52 INTELEON:43.
+- [6:39, 7 badges, MossdeepCity_Gym] [6:40, 7 badges, MossdeepCity_Gym] Mind Badge won vs Tate&Liza (double, auto). Team: Feraligator L51, Azumarill L52, Golduck L49, Gastrodon L45, Seismitoad L48, Inteleon L43. Got TM45 Calm Mind. Next: Misty asks about Barbaracle guarding ABANDONED SHIP on Route 108 (catch or beat, then return what it guards). Then Victory Road / Sootopolis.
+- [7:15, 7 badges, Route109] (auto) Caught: WAILMER:39. Party: SEISMITOAD:51 GOLDUCK:52 GASTRODON_WEST:48 AZUMARILL:54 FERALIGATR:54 BARBARACLE:50.
+- [7:25, 7 badges, Route119] (auto) Caught: DRACOVISH:49. Party: BARBARACLE:50 GOLDUCK:52 GASTRODON_WEST:49 AZUMARILL:55 FERALIGATR:55 SEISMITOAD:52.
+- [7:47, 7 badges, Route127] (auto) Caught: PELIPPER:49. Party: AZUMARILL:56 GOLDUCK:53 GASTRODON_WEST:49 BARBARACLE:51 FERALIGATR:56 SEISMITOAD:52.
+- [7:53, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:00, 7 badges, MossdeepCity_PokemonCenter_1F] [7:58 info, 7 badges, Mossdeep PC] Seafloor Cavern cleared (Greninja guardian gave Poke Flute, Master Ball; Archie beaten). Greninja swapped in for Seismitoad (Seismitoad, Pelipper in PC). Next: Sootopolis via Route 126 dive, Steven, Cave of Origin, Wallace. Note: Lombre fainted before catch (catch tool stopped at low HP; weaken more carefully).
+- [8:08, 7 badges, CaveOfOrigin_B1F] [8:08, 7 badges, CaveOfOrigin_B1F] Steven led to Cave of Origin; Wallace quiz on where PALKIA is: answer SKY PILLAR (Cave of Origin answer rejected). Azumarill was fainted, revived with MAX_REVIVE. Next: Sky Pillar on Route 131, then back to Sootopolis.
+- [8:11, 7 badges, Route127] (auto) Caught: CARVANHA:29. Party: AZUMARILL:57 GOLDUCK:55 GASTRODON_WEST:51 BARBARACLE:53 FERALIGATR:57 GRENINJA:54.
+- [8:16, 7 badges, Route131] (auto) Caught: VELUZA:49. Party: GRENINJA:54 GOLDUCK:55 GASTRODON_WEST:51 BARBARACLE:53 FERALIGATR:57 AZUMARILL:58.
+- [8:20, 7 badges, Route131] (auto) Caught: WINGULL:25. Party: GRENINJA:54 GOLDUCK:55 GASTRODON_WEST:52 BARBARACLE:53 FERALIGATR:57 AZUMARILL:58.
+- [8:24, 7 badges, SootopolisCity] [8:25, 7 badges, SootopolisCity] Resumed run. Next: talk to Maxie and Archie by Sootopolis Gym door.
+- [8:25, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GRENINJA:54 GOLDUCK:55 GASTRODON_WEST:52 BARBARACLE:53 FERALIGATR:57 AZUMARILL:58. Theirs: LANTURN:56 MANTINE:56 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59.
+- [8:29, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:29, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GRENINJA:54 GOLDUCK:56 GASTRODON_WEST:52 BARBARACLE:54 FERALIGATR:58 AZUMARILL:59.
+- [8:30, 8 badges, SootopolisCity_PokemonCenter_1F] [8:40, 8 badges, SootopolisCity_PokemonCenter] Juan beaten (Rain Badge, TM95 Hydro Pump). Team healed. League now needs 3 legendaries + 4 leader rematches; Juan will vouch after rematch. Next: check state's Next line, Sky Pillar / Cave of Origin legendaries.
+- [8:39, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SUICUNE:50. Party: GRENINJA:55 GOLDUCK:57 GASTRODON_WEST:53 BARBARACLE:55 FERALIGATR:59 AZUMARILL:60.
+- [8:49, 8 badges, Route128] (auto) Caught: CORSOLA:56. Party: GOLDUCK:57 GASTRODON_WEST:54 BARBARACLE:56 FERALIGATR:59 AZUMARILL:60 SUICUNE:50.
+- [9:16, 8 badges, VerdanturfTown_PokemonCenter_1F] Walking Wake (legend 2 of 6 faced, fainted not caught) beaten on Terra Cave end. Healed at Verdanturf PC. Legends faced 2 of 3 needed. Remaining options: Regirock Desert Ruins (Route 111), Regice Island Cave (Route 105), Registeel Ancient Tomb (Route 120). Suicune at low level-ish 51, Azumarill 63, Golduck 60.
+- [9:18, 8 badges, Route119] (auto) Caught: WUGTRIO:59. Party: SUICUNE:51 GASTRODON_WEST:56 BARBARACLE:58 FERALIGATR:61 AZUMARILL:63 GOLDUCK:60.
+- [9:21, 8 badges, Route119] (auto) Caught: LAPRAS:59. Party: SUICUNE:52 GASTRODON_WEST:56 BARBARACLE:58 FERALIGATR:61 AZUMARILL:63 GOLDUCK:60.
+- [9:25, 8 badges, Route124] (auto) Caught: JELLICENT:59. Party: SUICUNE:52 GASTRODON_WEST:56 BARBARACLE:58 FERALIGATR:61 AZUMARILL:63 GOLDUCK:60.
+- [9:52, 8 badges, Route128] (auto) Caught: MANTINE:61. Party: GOLDUCK:62 GASTRODON_WEST:58 BARBARACLE:59 FERALIGATR:63 AZUMARILL:65 SUICUNE:53.
+- [9:58, 8 badges, MarineCave_End] (auto) Caught: KYOGRE:55. Party: SUICUNE:54 GASTRODON_WEST:59 BARBARACLE:60 FERALIGATR:63 AZUMARILL:65 GOLDUCK:63.
+- [10:00, 8 badges, MossdeepCity_PokemonCenter_1F] [10:00, 8 badges, Mossdeep PC] Legends faced 3 (Walking Wake, Suicune, Kyogre). Caught KYOGRE L55 (Master Ball, sits in PC box1 -> swapped into party slot 6 via pc; Suicune and Mantine in PC). Beat ARCHIE at Marine Cave. Next: beat 4 gym leaders again (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan) for Victory Road. Party: GASTRODON_WEST59 BARBARACLE60 FERALIGATR63 AZUMARILL65 GOLDUCK63 KYOGRE55. Balls: 1 Master, 2 Nest.
+- [10:15, 8 badges, Route122] [resume] Run picked up on Route122 after beating a wild Dondozo. Team: AZUMARILL 66, FERALIGATR 64, GOLDUCK 63, BARBARACLE 61, GASTRODON_WEST 59, KYOGRE 55 (in party slot 6). 8 badges. Next: rematch 4 gym leaders (Roxanne, Brawly, Wattson, Flannery) and Norman, Winona, Tate&Liza; then 3 legends faced already, Victory Road opens.
+- [10:15, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: GASTRODON_WEST:60 BARBARACLE:61 FERALIGATR:64 AZUMARILL:66 GOLDUCK:63 KYOGRE:55. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:18, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:25, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: GASTRODON_WEST:60 BARBARACLE:62 FERALIGATR:64 AZUMARILL:67 GOLDUCK:64 KYOGRE:55. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [10:28, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [10:34, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GASTRODON_WEST:60 BARBARACLE:62 FERALIGATR:65 AZUMARILL:67 GOLDUCK:64 KYOGRE:56. Theirs: GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:37, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:39, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: GASTRODON_WEST:60 BARBARACLE:62 FERALIGATR:65 AZUMARILL:68 GOLDUCK:65 KYOGRE:57. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:42, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:42, 8 badges, LavaridgeTown_PokemonCenter_1F] [10:42, 8 badges, LavaridgeTown PC] All 4 gym leader rematches done (Roxanne, Brawly, Wattson, Flannery) plus Juan earlier. Next: Victory Road -> Ever Grande, League. Party: GASTRODON_WEST 61, BARBARACLE 62, FERALIGATR 66, AZUMARILL 69, GOLDUCK 66, KYOGRE 57. Wattson's team (electric) wiped 5 of 6; consider more Grass/Ground-proof or ice options before League.
+- [10:57, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:11, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to MAY_EVER_GRANDE: VILEPLUME:63 SHIINOTIC:63 ROSERADE:63 GOURGEIST_AVERAGE:63 WHIMSICOTT:63 MEGANIUM:65. Party: KYOGRE:60 BARBARACLE:66 FERALIGATR:68 AZUMARILL:72 GOLDUCK:68 GASTRODON_WEST:64.
+- [11:20, 8 badges, VictoryRoad_1F] (auto) Caught: VAPOREON:61. Party: AZUMARILL:73 BARBARACLE:66 FERALIGATR:69 KYOGRE:61 GOLDUCK:69 GASTRODON_WEST:64.

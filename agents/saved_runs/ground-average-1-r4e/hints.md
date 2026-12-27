@@ -1,0 +1,2 @@
+- [6:57, 6 badges, LilycoveCity_PokemonCenter_1F] Where is the Team Aqua hideout cave in the north-east of Lilycove City? The Next line says SURF there, but I can't find the entrance.
+- [7:37, 6 badges, MossdeepCity_Gym] Mossdeep Gym (Tate and Liza): the maze of trick house statues, warp pads and arrow tiles; the go tool loops and I can't reach the leaders' room at the top (door at 11,3). Which route through the Gym do I take?

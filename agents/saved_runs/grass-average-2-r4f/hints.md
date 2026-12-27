@@ -1,0 +1,2 @@
+- [0:28, 1 badges, RustboroCity] Quest log says: There is trouble in RUSTBORO CITY. Walk by ROXANNE's GYM before you set off for DEWFORD TOWN. I am not sure where the trouble event is or how to trigger it.
+- [8:30, 8 badges, CaveOfOrigin_1F] Legends quest: where is the legendary Pokemon in the Cave of Origin (Sootopolis), which stair/room leads deeper from CaveOfOrigin_B1F? Only one door found there.

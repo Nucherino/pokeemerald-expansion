@@ -1,0 +1,5 @@
+- [1:10, 2 badges, DewfordTown_PokemonCenter_1F] Dewford Town is an island with no land road out; the state says Mauville, Slateport and Route 106 need Surf (Badge 5), and Mr Briney's boat is not here. How do I leave Dewford now?
+- [6:33, 7 badges, MossdeepCity_PokemonCenter_1F] Steven said to come see him at home on this island after the Space Center; I need to find where Steven's house is in Mossdeep City.
+- [8:57, 8 badges, SeafloorCavern_Room9] Legends quest: Kyogre-type legend 'At sea, DIVE at the dark patch' — where exactly is the dark patch in the sea, and where do the storm caves (Kyogre/Groudon) lie? I'm in Seafloor Cavern Room 9 and see no legend.
+- [9:01, 8 badges, MarineCave_End] Storm dark patch on Route 127 dives into MarineCave_End; I walked the bottom row (y 26-27) from x 5 to 20 and saw no boss and no legendary. Where is the boss or the sleeping legendary in this cave?
+- [9:08, 8 badges, NewMauville_Inside] New Mauville interior: the room past the entrance door is walled off at x=23 (a solid wall, nothing to interact with); how do I reach the generator to finish Wattson's favor?

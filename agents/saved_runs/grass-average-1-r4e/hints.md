@@ -1,0 +1,2 @@
+- [5:59, 6 badges, LilycoveCity] Team Aqua Wailmer blocks the water at Lilycove (76,12); the NE cave hideout entrance is not reachable from the land I can see, and the Aqua grunt by the Wailmer only repeats 'Leap out of the water now' and won't battle.
+- [8:37, 8 badges, Route128] Legends: where is the dark patch in the sea (DIVE spot) that the Weather Institute storm points to, near Route 127/128, that opens the storm cave with a legendary?

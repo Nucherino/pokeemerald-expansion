@@ -1,0 +1,4 @@
+- [1:23, 2 badges, SlateportCity_SternsShipyard_2F] Devon's Goods for Captain Stern in Slateport's Stern's Shipyard: I can't find Captain Stern in the shipyard floors; the quest log says ask DOCK where he is.
+- [5:36, 6 badges, Route112] Quest says to ride the Mt Chimney cable car up and walk down Jagged Pass to the Magma hideout with Maxie, but I can't find the way into the hideout from Jagged Pass or Route 112.
+- [6:19, 6 badges, MossdeepCity_Gym] Mossdeep Gym: inside the statue room (trick house style) I can't find the way to Tate and Liza; walking keeps bringing me back to the same tile.
+- [10:02, 8 badges, EverGrandeCity_PokemonCenter_1F] Rival May before the Pokemon League door has an all-Ground team (Diggersby, Dugtrio, Nincada, Quagsire, Seismitoad, Excadrill); my Electric-only team cannot hurt them and I lost twice; which Electric-type Pokemon or TM answers Ground?

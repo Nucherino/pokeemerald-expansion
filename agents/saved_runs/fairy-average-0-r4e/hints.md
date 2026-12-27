@@ -1,0 +1,2 @@
+- [1:44, 2 badges, SlateportCity] Where is Captain Stern / Dock in Slateport after getting Devon Parts; the quest says ask DOCK where he is.
+- [8:56, 8 badges, Route125] Route 125 storm: the Weather Scientist says to SURF on Route 125 and DIVE at the dark water, but I cannot see any dark patch on the sea or find the dive spot.

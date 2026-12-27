@@ -1,0 +1,94 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type POISON, starter NIDORAN_M:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to CALVIN_1: POOCHYENA:5. Party: NIDORAN_M:7.
+- [0:14, 0 badges, Route102] (auto) Caught: EKANS:6. Party: NIDORAN_M:11 EKANS:6.
+- [0:15, 0 badges, Route102] (auto) Caught: MAKUHITA:7. Party: NIDORAN_M:11 EKANS:6.
+- [0:22, 0 badges, PetalburgWoods] (auto) Caught: NINCADA:9. Party: NIDORAN_M:13 EKANS:9.
+- [0:31, 0 badges, RusturfTunnel] (auto) Caught: MACHOP:11. Party: NIDORAN_M:15 EKANS:12.
+- [0:37, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NIDORINO:16 EKANS:13 GASTLY:11. Theirs: GEODUDE:9 AMAURA:10 NOSEPASS:12.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: NIDORINO:16 EKANS:13 GASTLY:12.
+- [0:45, 1 badges, RusturfTunnel] (auto) Caught: SPOINK:14. Party: NIDORINO:18 EKANS:15 GASTLY:15.
+- [0:46, 1 badges, RusturfTunnel] (auto) Caught: POOCHYENA:14. Party: NIDORINO:18 EKANS:15 GASTLY:15.
+- [0:46, 1 badges, RusturfTunnel] (auto) Caught: MAKUHITA:14. Party: NIDORINO:18 EKANS:16 GASTLY:15.
+- [0:59, 1 badges, GraniteCave_B1F] (auto) Caught: NIDORAN_F:15. Party: NIDORINO:19 EKANS:17 GASTLY:17 WOOPER_PALDEA:9 NIDORAN_F:15.
+- [1:08, 1 badges, GraniteCave_1F] (auto) Caught: EKANS:15. Party: NIDORINO:20 EKANS:18 GASTLY:18 WOOPER_PALDEA:13 NIDORINA:17 BEEDRILL:15.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NIDORINO:20 EKANS:18 GASTLY:18 WOOPER_PALDEA:14 NIDORINA:17 BEEDRILL:15. Theirs: MEDITITE:12 HAWLUCHA:12 MACHOP:11 MAKUHITA:14.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NIDORINO:21 EKANS:18 GASTLY:19 WOOPER_PALDEA:15 NIDORINA:18 BEEDRILL:16.
+- [1:47, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: NIDOKING:27 ARBOK:23 HAUNTER:25 CLODSIRE:24 BEEDRILL:25 NIDOQUEEN:25. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:49, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:49, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: NIDOKING:28 ARBOK:25 HAUNTER:26 CLODSIRE:25 BEEDRILL:25 NIDOQUEEN:26.
+- [2:03, 3 badges, FieryPath] (auto) Caught: CROAGUNK:25. Party: NIDOKING:29 ARBOK:26 GENGAR:27 CLODSIRE:26 BEEDRILL:26 NIDOQUEEN:27.
+- [2:32, 3 badges, Route113] (auto) Caught: SALANDIT:27. Party: NIDOKING:31 ARBOK:29 GENGAR:29 BEEDRILL:28 NIDOQUEEN:30 CLODSIRE:28.
+- [2:55, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: CLODSIRE:30 ARBOK:30 GENGAR:31 BEEDRILL:30 NIDOQUEEN:31 NIDOKING:33. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
+- [2:58, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:58, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: CLODSIRE:30 ARBOK:31 GENGAR:31 BEEDRILL:30 NIDOQUEEN:31 NIDOKING:33.
+- [3:05, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: NIDOKING:34 ARBOK:31 GENGAR:32 BEEDRILL:31 NIDOQUEEN:32 CLODSIRE:30. Theirs: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:08, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:08, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: NIDOKING:34 ARBOK:32 GENGAR:34 BEEDRILL:32 NIDOQUEEN:33 CLODSIRE:31.
+- [3:09, 5 badges, PetalburgCity_PokemonCenter_1F] 5 badges. Taught TMs (Thunderbolt/Shadow Ball/Sludge Bomb/Wisp Gengar; Brick Break; Rock Slide). Salandit in PC. Next: Weather Institute, Route 119, then Winona.
+- [3:45, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: CLODSIRE:37 ARBOK:36 GENGAR:38 BEEDRILL:36 NIDOQUEEN:38 NIDOKING:40. Theirs: JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [3:50, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [3:50, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: CLODSIRE:37 ARBOK:38 GENGAR:39 BEEDRILL:37 NIDOQUEEN:39 NIDOKING:40.
+- [3:50, 6 badges, FortreeCity_Gym] 6 badges (Winona won first try). Review filed. Next: Lilycove (Mentor Janine in Center, Dept Store), then Mt. Pyre summit off Route 122.
+- [4:14, 6 badges, Route121] (auto) Caught: TOXTRICITY_AMPED:38. Party: NIDOKING:42 ARBOK:39 GENGAR:41 BEEDRILL:39 CLODSIRE:40 NIDOQUEEN:41.
+- [4:24, 6 badges, LilycoveCity_PokemonCenter_1F] (auto) Lost to MAY_LILYCOVE_TORCHIC: EXEGGUTOR:40 GRUMPIG:40 SLOWBRO_GALAR:40 MALAMAR:40 ALAKAZAM:42. Party: NIDOKING:43 ARBOK:40 GENGAR:41 BEEDRILL:40 CLODSIRE:41 NIDOQUEEN:42.
+- [4:24, 6 badges, LilycoveCity_PokemonCenter_1F] Lost to MAY (Lilycove, all Psychic types Lv40-42, loss 1/5). Plan: catch SKUNTANK (Dark/Poison) on Route 121, swap for Beedrill, use Dark Pulse Gengar, Crunch Arbok, Megahorn Clodsire.
+- [4:27, 6 badges, Route121] (auto) Caught: SKUNTANK:40. Party: NIDOKING:44 ARBOK:41 GENGAR:42 BEEDRILL:40 CLODSIRE:41 NIDOQUEEN:42.
+- [4:45, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:38, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SKUNTANK:45 ARBOK:46 GENGAR:46 NIDOKING:48 NIDOQUEEN:46 CLODSIRE:45. Theirs: CHIMECHO:46 GIRAFARIG:46 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51.
+- [5:40, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SKUNTANK:46 ARBOK:46 GENGAR:46 NIDOKING:48 NIDOQUEEN:46 CLODSIRE:46. Theirs: CHIMECHO:46 GIRAFARIG:46 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51.
+- [5:41, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [5:41, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SKUNTANK:47 ARBOK:46 GENGAR:48 NIDOKING:49 NIDOQUEEN:47 CLODSIRE:46.
+- [5:42, 7 badges, MossdeepCity_Gym] Badge 7 won (Tate&Liza first try). Janine called: Toxicroak guardian at Petalburg Woods (Route 104), optional trial. Next: check state quest line, Dive available.
+- [5:53, 7 badges, PetalburgWoods] (auto) Caught: TOXICROAK:48. Party: SKUNTANK:47 ARBOK:47 GENGAR:49 NIDOKING:50 NIDOQUEEN:49 CLODSIRE:46.
+- [6:06, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [6:32, 7 badges, CaveOfOrigin_B1F] Sky Pillar needs 3 trials; 1 done. Heading to Gengar trial on Abandoned Ship deck (Route 108).
+- [6:44, 7 badges, AbandonedShip_Deck] Trial 2/3 passed, got Mega Gengar (given) + 2nd Master Ball. Next trial: Dragalge at Seafloor Cavern (Route 128).
+- [6:52, 7 badges, SeafloorCavern_Entrance] All 3 trials done (Poke Flute, 3 Master Balls). Next: Sky Pillar.
+- [7:07, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GENGAR:54 ARBOK:50 NIDOKING:55 CLODSIRE:51 SKUNTANK:51 NIDOQUEEN:53. Theirs: CRAWDAUNT:58 LUDICOLO:58 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59.
+- [7:14, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GENGAR:55 ARBOK:51 NIDOKING:55 CLODSIRE:51 SKUNTANK:51 NIDOQUEEN:54. Theirs: CRAWDAUNT:58 LUDICOLO:58 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59.
+- [7:14, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:14, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GENGAR:55 ARBOK:51 NIDOKING:55 CLODSIRE:51 SKUNTANK:51 NIDOQUEEN:54.
+- [7:15, 8 badges, SootopolisCity_Gym_1F] Badge 8 won (Juan). Next per Juan: 3 legendaries + 4 gym leader rematches, start at Cave of Origin. Still owe a UI report on FIGHT screen in next battle.
+- [7:20, 8 badges, CaveOfOrigin_1F] (auto) Caught: TOXAPEX:52. Party: GENGAR:57 ARBOK:53 NIDOKING:56 CLODSIRE:53 SKUNTANK:52 NIDOQUEEN:55.
+- [7:20, 8 badges, CaveOfOrigin_B1F] (auto) Caught: FEZANDIPITI:50. Party: GENGAR:57 ARBOK:53 NIDOKING:56 CLODSIRE:53 SKUNTANK:52 NIDOQUEEN:55.
+- [7:41, 8 badges, TerraCave_End] (auto) Caught: OKIDOGI:54. Party: NIDOQUEEN:57 ARBOK:55 NIDOKING:58 GENGAR:59 SKUNTANK:54 CLODSIRE:55.
+- [8:04, 8 badges, MarineCave_End] (auto) Caught: NIHILEGO:55. Party: CLODSIRE:57 NIDOKING:60 GENGAR:61 FEZANDIPITI:51 NIDOQUEEN:58 OKIDOGI:54.
+- [8:04, 8 badges, MarineCave_End] 3 legends faced (Fezandipiti, Okidogi, Nihilego all caught). Next: 4 gym rematches (plan Roxanne, Brawly, Wattson, Flannery), then Victory Road. Team: NidoQueen, NidoKing, Gengar, Clodsire, Fezandipiti, Okidogi.
+- [8:06, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: CLODSIRE:57 NIDOKING:60 GENGAR:61 FEZANDIPITI:51 NIDOQUEEN:58 OKIDOGI:54. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:09, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [8:10, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: FEZANDIPITI:52 NIDOKING:60 GENGAR:62 CLODSIRE:57 NIDOQUEEN:58 OKIDOGI:55. Theirs: MEDICHAM:56 HAWLUCHA:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [8:14, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [8:16, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GENGAR:62 FEZANDIPITI:52 NIDOKING:61 CLODSIRE:57 NIDOQUEEN:59 OKIDOGI:55. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [8:19, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [8:20, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: NIDOKING:62 FEZANDIPITI:52 GENGAR:63 CLODSIRE:58 NIDOQUEEN:60 OKIDOGI:56. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [8:22, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [8:29, 8 badges, Route128] (auto) Caught: QWILFISH_HISUI:60. Party: NIDOKING:63 FEZANDIPITI:53 GENGAR:64 CLODSIRE:59 NIDOQUEEN:60 OKIDOGI:57.
+- [8:35, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:06, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: NIDOKING:67 FEZANDIPITI:58 GENGAR:68 OKIDOGI:60 NIDOQUEEN:65 CLODSIRE:63. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [9:10, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [9:11, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: NIDOKING:67 FEZANDIPITI:58 GENGAR:68 OKIDOGI:61 NIDOQUEEN:65 CLODSIRE:64. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [9:16, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [9:16, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: NIDOKING:68 FEZANDIPITI:59 GENGAR:69 OKIDOGI:61 NIDOQUEEN:66 CLODSIRE:64. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
+- [9:19, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [9:20, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: NIDOKING:68 FEZANDIPITI:59 GENGAR:69 OKIDOGI:62 NIDOQUEEN:67 CLODSIRE:65. Theirs: SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67.
+- [9:24, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67. Party: NIDOKING:68 FEZANDIPITI:60 GENGAR:70 OKIDOGI:62 NIDOQUEEN:67 CLODSIRE:65.
+- [9:25, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: NIDOKING:68 FEZANDIPITI:60 GENGAR:70 OKIDOGI:62 NIDOQUEEN:67 CLODSIRE:65. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [9:28, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [9:28, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: NIDOKING:68 FEZANDIPITI:60 GENGAR:71 OKIDOGI:63 NIDOQUEEN:67 CLODSIRE:66. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [9:34, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [9:34, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: NIDOKING:69 FEZANDIPITI:61 GENGAR:71 OKIDOGI:63 NIDOQUEEN:68 CLODSIRE:66. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
+- [9:39, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68. Party: NIDOKING:69 FEZANDIPITI:62 GENGAR:71 OKIDOGI:64 NIDOQUEEN:68 CLODSIRE:67.
+- [9:39, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: NIDOKING:69 FEZANDIPITI:62 GENGAR:71 OKIDOGI:64 NIDOQUEEN:68 CLODSIRE:67. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [9:43, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [9:44, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: NIDOKING:69 FEZANDIPITI:62 GENGAR:72 OKIDOGI:64 NIDOQUEEN:68 CLODSIRE:67. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [9:49, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [9:49, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: NIDOKING:69 FEZANDIPITI:62 GENGAR:73 OKIDOGI:64 NIDOQUEEN:69 CLODSIRE:67. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
+- [9:51, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [9:52, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: NIDOKING:70 FEZANDIPITI:63 GENGAR:73 OKIDOGI:65 NIDOQUEEN:69 CLODSIRE:68. Theirs: SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67.
+- [9:52, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: NIDOKING:70 FEZANDIPITI:63 GENGAR:73 OKIDOGI:65 NIDOQUEEN:69 CLODSIRE:68. Theirs: SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67.
+- [9:54, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [9:55, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: NIDOKING:70 FEZANDIPITI:64 GENGAR:74 OKIDOGI:65 NIDOQUEEN:70 CLODSIRE:69. Theirs: WAILORD:68 TENTACRUEL:68 LUDICOLO:69 SEAKING:69 MILOTIC:71 GYARADOS:74.
+- [9:57, 8 badges, EverGrandeCity_HallOfFame] RUN COMPLETE: Champion Wallace beaten with Mega Gengar, Hall of Fame recorded and saved, credits at THE END. Review filed.
+- [9:58, 8 badges, LittlerootTown_BrendansHouse_2F] Took over after RUN COMPLETE: state confirms 8 badges, Champion, RUN OVER. The final review was already filed (9:57), so not filed again. No `stop` tool is available in this session.

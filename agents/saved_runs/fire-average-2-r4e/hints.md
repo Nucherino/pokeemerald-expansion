@@ -1,0 +1,2 @@
+- [6:32, 6 badges, LilycoveCity_PokemonCenter_1F] Where is the Team Aqua hideout cave north-east of Lilycove City that blocks the sea route to Mossdeep (Wailmer bars the way)?
+- [8:41, 7 badges, Route128] Route 128: where is the dive spot (dark water) to reach the Seafloor Cavern; go and look do not show it

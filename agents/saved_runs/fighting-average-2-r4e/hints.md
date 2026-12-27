@@ -1,0 +1,1 @@
+- [6:38, 6 badges, MossdeepCity_PokemonCenter_1F] Mossdeep Gym twins Tate and Liza (Psychic, double battle): our Fighting team lost at Lv44-49 with Chimecho, Girafarig, Grumpig, Gardevoir, Lunatone, Solrock. Which of our Pokemon should lead and which moves to use?

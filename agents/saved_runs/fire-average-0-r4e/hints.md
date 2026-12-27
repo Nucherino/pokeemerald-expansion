@@ -1,0 +1,4 @@
+- [0:47, 1 badges, Route104] Route 104 and Route 116 are shut by breakable rocks for Slateport, Verdanturf, Mauville and Dewford, and the Devon goods thief ran into Rusturf Tunnel; what should I do next with only Badge 1?
+- [2:09, 3 badges, SlateportCity_PokemonCenter_1F] Team Magma shuts the road to Lavaridge and the Fiery Path guardian Talonflame blocks Route 112 / Mt Chimney; what is the best way past with a fire-only team?
+- [5:57, 6 badges, MossdeepCity_Gym] Mossdeep Gym maze of warp pads: stepping through the door at (23,20) warps me back to (9,18); how do I reach the twins Tate and Liza?
+- [7:43, 7 badges, Route120] How do I reach the Scorched Slab door on Route 120 (Scovillain trial)? The door at (19,23) seems surrounded by water and walls; go says no way or loops.

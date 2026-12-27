@@ -1,0 +1,2 @@
+- [1:14, 2 badges, SlateportCity_PokemonCenter_1F] Where to catch Ghost-type Pokémon (Shuppet, Duskull, Sableye, Banette, Misdreavus) early in the Hoenn route area near Slateport, Mauville, Route 110-120.
+- [8:52, 8 badges, Underwater_Route105] Weather Institute scientist says rain over Route 105, surf there and dive at the dark water. Diving at Route 105 leads to an underwater pocket with no legendary visible. Where is the dark patch to dive for the storm cave legend?

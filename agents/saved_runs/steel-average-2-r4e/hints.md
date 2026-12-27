@@ -1,0 +1,4 @@
+- [0:48, 1 badges, Route104] Where can I catch Steel-type Pokemon early (Aron, Magnemite, etc.) in this monotype run, to build a team before Brawly and rival May?
+- [1:04, 1 badges, Route102] Where to find Steel-type Pokemon before Brawly in this monotype hack: Klink appeared on Route 104 and Magnemite/Pawniard were found; I need more Steel catches (Aron, Klink, Beldum, Skarmory...) and don't know which routes have them.
+- [8:12, 7 badges, MauvilleCity_PokemonCenter_1F] Quest log says SKY PILLAR needs the three trials (2 of 3 done) and Metagross waits in Mossdeep City, while we have 7 badges and no clear next gym or Wallace route. Which way does the story go next?
+- [11:31, 8 badges, EverGrandeCity_HallOfFame] Nothing blocks the run now; the Hall of Fame is reached. Is there anything left worth doing after the Champion?

@@ -1,0 +1,3 @@
+- [4:54, 6 badges, MtPyre_1F] On Mt. Pyre 1F the stairs at (20,9) to MtPyre_2F do not warp; stepping on the tile and bumping it does nothing, and the pathing says the way is blocked. What must be done to climb to the summit?
+- [4:59, 6 badges, LilycoveCity_PokemonCenter_1F] The quest log says the sea to Mossdeep is blocked; I healed in Lilycove and there is a mentor here. Where does the story go next after Mt Pyre?
+- [5:22, 6 badges, Route120] Scorched Slab door on Route 120 (19,23) is across water with no obvious path; go(guardian) says the way is blocked in a loop.

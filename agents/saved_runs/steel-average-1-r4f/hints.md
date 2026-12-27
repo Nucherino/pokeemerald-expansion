@@ -1,0 +1,1 @@
+- [6:58, 7 badges, Route128] Route 128 dive spot to the Seafloor Cavern: where exactly is the dark patch of water to dive into (the sunken sub)?

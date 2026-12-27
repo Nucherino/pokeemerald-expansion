@@ -1,0 +1,1 @@
+- [9:03, 8 badges, RusturfTunnel] Weather Institute scientist says a drought on Route 116 means a cave mouth nearby to look for; I can't find the cave mouth on Route 116 or Rusturf Tunnel. Where is it?

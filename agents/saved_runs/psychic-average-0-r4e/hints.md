@@ -1,0 +1,1 @@
+- [10:00, 8 badges, SootopolisCity_PokemonCenter_1F] Victory Road opens after facing 3 legendary Pokémon and beating 4 Gym Leaders again. Where do the legendaries wait, per the quest log LEGENDS entry?

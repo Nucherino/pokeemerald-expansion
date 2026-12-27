@@ -1,0 +1,1 @@
+- [8:38, 8 badges, Underwater_Route125] Where is the dark patch to DIVE at on Route 125 for the storm legendary (Weather Institute says heavy rain over Route 125, dive at the dark water)? I dove at the Route 125 dive spot and found only an empty underwater room.

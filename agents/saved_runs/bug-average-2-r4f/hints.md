@@ -1,0 +1,1 @@
+- [7:05, 8 badges, Underwater_Route105] Where is the Island Cave on Route 105 (Regice legend) and how do I reach it, and where is the dark patch to dive at for the storm/legend? I can surf Route 105 but found only a Marine Cave door underwater.

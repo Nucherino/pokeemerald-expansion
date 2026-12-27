@@ -1,0 +1,4 @@
+- [5:44, 6 badges, LilycoveCity] Where is the Team Aqua hideout cave in the north-east of Lilycove City, and how do I reach it? Route 124 is blocked by a Wailmer in water.
+- [6:38, 7 badges, Route128] On Route 128 the Seafloor Cavern entrance needs DIVE; I can't find the dive spot (dark patch of water) to dive into, `go` loops.
+- [8:29, 8 badges, Underwater_Route129] Route 129 dive dark patch leads to an underwater area with doors (Underwater_MarineCave) but the room I reach is closed; where is the dark patch and the legendary in the sea caves?
+- [8:31, 8 badges, Underwater_Route129] Route 129 storm legend: the weather scientist says heavy rain is over Route 129, SURF there and DIVE at the dark water. I dove at the Underwater_Route129 entrance but cannot find the dark patch or the legend; where is it?

@@ -1,0 +1,79 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type STEEL, starter HONEDGE:5. In Prof. Birch's lab in Littleroot.
+- [0:12, 0 badges, Route102] (auto) Caught: LOTAD:4. Party: HONEDGE:8.
+- [0:12, 0 badges, Route102] (auto) Caught: PAWNIARD:4. Party: HONEDGE:9 PAWNIARD:4.
+- [0:13, 0 badges, Route102] (auto) Caught: ZIGZAGOON:4. Party: HONEDGE:9 PAWNIARD:4.
+- [0:13, 0 badges, Route102] (auto) Caught: CLEFFA:5. Party: HONEDGE:9 PAWNIARD:5.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HONEDGE:13 PAWNIARD:11 SKARMORY:9 DURALUDON:10. Theirs: GEODUDE:10 ARCHEN:9 NOSEPASS:12.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HONEDGE:13 PAWNIARD:12 SKARMORY:11 DURALUDON:11.
+- [0:44, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: TORKOAL:14 CHARMELEON:16. Party: HONEDGE:17 PAWNIARD:15 SKARMORY:13 DURALUDON:15.
+- [0:51, 1 badges, GraniteCave_1F] (auto) Caught: BRONZOR:13. Party: HONEDGE:18 PAWNIARD:15 SKARMORY:14 DURALUDON:15 BRONZOR:13.
+- [0:54, 1 badges, GraniteCave_B1F] (auto) Caught: KLINK:14. Party: HONEDGE:18 PAWNIARD:16 SKARMORY:14 DURALUDON:16 BRONZOR:13 KLINK:14.
+- [1:01, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HONEDGE:18 PAWNIARD:17 SKARMORY:15 DURALUDON:18 BRONZOR:15 KLINK:16. Theirs: SCRAGGY:14 CROAGUNK:14 MACHOP:13 MAKUHITA:16.
+- [1:01, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HONEDGE:18 PAWNIARD:17 SKARMORY:15 DURALUDON:18 BRONZOR:15 KLINK:16. Theirs: SCRAGGY:14 CROAGUNK:14 MACHOP:13 MAKUHITA:16.
+- [1:04, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:04, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HONEDGE:18 PAWNIARD:18 SKARMORY:16 DURALUDON:18 BRONZOR:16 KLINK:17.
+- [1:05, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 won (Brawly, auto). Review filed. Heading on per quest log.
+- [1:23, 2 badges, Route110] (auto) Caught: DIGLETT_ALOLA:18. Party: KLINK:21 PAWNIARD:21 SKARMORY:20 DURALUDON:21 BRONZOR:19 HONEDGE:22.
+- [1:44, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: DIGLETT_ALOLA:20 PAWNIARD:25 KLINK:24 SKARMORY:23 HONEDGE:25 DURALUDON:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:45, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: DIGLETT_ALOLA:21 PAWNIARD:25 KLINK:24 SKARMORY:23 HONEDGE:25 DURALUDON:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:48, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:48, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DIGLETT_ALOLA:21 PAWNIARD:26 KLINK:25 SKARMORY:24 HONEDGE:25 DURALUDON:25.
+- [1:57, 3 badges, Route117] (auto) Caught: FERROSEED:22. Party: DURALUDON:26 PAWNIARD:26 KLINK:26 SKARMORY:24 HONEDGE:26 DIGLETT_ALOLA:22.
+- [2:03, 3 badges, RusturfTunnel] (auto) Caught: KLEFKI:25. Party: DURALUDON:27 PAWNIARD:27 KLINK:26 SKARMORY:25 HONEDGE:26 DIGLETT_ALOLA:22.
+- [2:13, 3 badges, FieryPath] (auto) Caught: TOGEDEMARU:24. Party: DURALUDON:28 PAWNIARD:27 SKARMORY:25 HONEDGE:27 DIGLETT_ALOLA:23 KLEFKI:26.
+- [2:55, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DURALUDON:33 PAWNIARD:31 SKARMORY:28 HONEDGE:30 DUGTRIO_ALOLA:28 KLEFKI:29. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [2:58, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:58, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DURALUDON:33 PAWNIARD:31 SKARMORY:29 HONEDGE:30 DUGTRIO_ALOLA:28 KLEFKI:30.
+- [2:59, 4 badges, LavaridgeTown_Gym_1F] Badge 4 (Flannery) won manually first try; review filed. Next: file battle FIGHT-menu ui report, then follow quest log.
+- [3:12, 4 badges, Route111] (auto) Caught: DURANT:30. Party: KLEFKI:32 PAWNIARD:32 SKARMORY:30 HONEDGE:31 DUGTRIO_ALOLA:29 DURALUDON:34.
+- [3:17, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: PAWNIARD:33 SKARMORY:30 HONEDGE:32 DUGTRIO_ALOLA:30 DURALUDON:34 DURANT:30. Theirs: GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35.
+- [3:19, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: PAWNIARD:34 SKARMORY:30 HONEDGE:32 DUGTRIO_ALOLA:30 DURALUDON:35 DURANT:30. Theirs: GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35.
+- [3:21, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:21, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: PAWNIARD:35 SKARMORY:31 HONEDGE:33 DUGTRIO_ALOLA:31 DURALUDON:36 DURANT:31.
+- [3:24, 5 badges, Route102] (auto) Caught: GROWLITHE:32. Party: PAWNIARD:35 SKARMORY:31 HONEDGE:33 DUGTRIO_ALOLA:31 DURALUDON:36 DURANT:31.
+- [3:25, 5 badges, Route102] (auto) Caught: RALTS:19. Party: PAWNIARD:35 SKARMORY:31 HONEDGE:33 DUGTRIO_ALOLA:31 DURALUDON:36 DURANT:31.
+- [4:15, 5 badges, FortreeCity_PokemonCenter_1F] Beat Weather Inst (Shelly) and May on Rt119 (hard, 4 fainted). Team: Bisharp38, Skarmory, Doublade36, Duraludon39, Durant, Dugtrio. 20 Great Balls. Next: Fortree heal, Steven on Rt120.
+- [4:27, 5 badges, Route120] (auto) Caught: ESCAVALIER:34. Party: DUGTRIO_ALOLA:35 SKARMORY:35 DOUBLADE:36 DURALUDON:39 MAGNEMITE:17 BISHARP:39.
+- [4:39, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: BISHARP:41 SKARMORY:38 DOUBLADE:38 DURALUDON:41 MAGNEMITE:25 DUGTRIO_ALOLA:37. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [4:44, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:44, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: BISHARP:42 SKARMORY:39 DOUBLADE:39 DURALUDON:42 MAGNEMITE:28 DUGTRIO_ALOLA:38.
+- [5:17, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:26, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: KINGAMBIT:50 SKARMORY:46 AEGISLASH_SHIELD:46 DUGTRIO_ALOLA:45 MAGNETON:40 ARCHALUDON:49. Theirs: CLAYDOL:49 XATU:49 GRUMPIG:49 GARDEVOIR:50 LUNATONE:53 SOLROCK:53.
+- [6:29, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:29, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: KINGAMBIT:52 SKARMORY:46 AEGISLASH_SHIELD:47 DUGTRIO_ALOLA:47 MAGNETON:42 ARCHALUDON:50.
+- [6:51, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:00, 7 badges, MossdeepCity_PokemonCenter_1F] Beat Maxie (tag) and Archie at Seafloor Cavern. Now: DIVE Route126 into Sootopolis, Steven -> Wallace. Dive HM got.
+- [7:12, 7 badges, CaveOfOrigin_1F] (auto) Caught: EXCADRILL:49. Party: ARCHALUDON:54 SKARMORY:48 AEGISLASH_SHIELD:50 DUGTRIO_ALOLA:51 MAGNETON:46 KINGAMBIT:55.
+- [7:45, 7 badges, MauvilleCity_PokemonCenter_1F] Got AGGRON (trial 2/3, Mega Ring). Team: Kingambit, Skarmory, Aegislash, Dugtrio, Archaludon, Aggron (mega). Next: METAGROSS in MossdeepCity.
+- [7:50, 7 badges, Route119] (auto) Caught: ORTHWORM:49. Party: KINGAMBIT:57 SKARMORY:50 AEGISLASH_SHIELD:52 DUGTRIO_ALOLA:53 ARCHALUDON:56 AGGRON:53.
+- [7:55, 7 badges, MossdeepCity] (auto) Caught: METAGROSS:54. Party: KINGAMBIT:57 SKARMORY:50 AEGISLASH_SHIELD:52 DUGTRIO_ALOLA:53 ARCHALUDON:56 AGGRON:53.
+- [7:56, 7 badges, MossdeepCity_PokemonCenter_1F] Trials 3/3 done, METAGROSS in team (Skarmory to PC). Next: Sky Pillar (Route131, east of Pacifidlog), then Sootopolis.
+- [8:05, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ARCHALUDON:56 AEGISLASH_SHIELD:53 KINGAMBIT:57 AGGRON:53 METAGROSS:54 MAGNETON:48. Theirs: CRAWDAUNT:54 LUDICOLO:54 GOREBYSS:52 WHISCASH:52 WALREIN:53 KINGDRA:55.
+- [8:08, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:08, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ARCHALUDON:57 AEGISLASH_SHIELD:54 KINGAMBIT:58 AGGRON:53 METAGROSS:54 MAGNETON:50.
+- [8:21, 8 badges, CaveOfOrigin_B1F] (auto) Caught: COBALION:50. Party: METAGROSS:55 AEGISLASH_SHIELD:55 KINGAMBIT:59 AGGRON:54 MAGNETON:51 ARCHALUDON:58.
+- [8:48, 8 badges, TerraCave_End] (auto) Caught: HEATRAN:54. Party: ARCHALUDON:60 AEGISLASH_SHIELD:57 KINGAMBIT:61 AGGRON:56 MAGNETON:54 METAGROSS:56.
+- [9:20, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: AGGRON:57 AEGISLASH_SHIELD:59 KINGAMBIT:63 METAGROSS:57 MAGNETON:58 ARCHALUDON:61. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:22, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:24, 8 badges, Route116] (auto) Caught: KLINKLANG:59. Party: AGGRON:58 AEGISLASH_SHIELD:60 KINGAMBIT:63 METAGROSS:58 MAGNETON:59 ARCHALUDON:62.
+- [9:27, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: AGGRON:58 AEGISLASH_SHIELD:60 KINGAMBIT:63 METAGROSS:58 MAGNETON:59 ARCHALUDON:62. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [9:31, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [9:34, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: KINGAMBIT:63 AEGISLASH_SHIELD:60 AGGRON:58 METAGROSS:58 MAGNETON:59 ARCHALUDON:63. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [9:36, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [9:46, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: AEGISLASH_SHIELD:61 KINGAMBIT:64 AGGRON:58 METAGROSS:58 MAGNETON:60 ARCHALUDON:64. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:49, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:09, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:28, 8 badges, VictoryRoad_B1F] (auto) Caught: TINKATON:61. Party: ARCHALUDON:68 KINGAMBIT:68 AGGRON:61 MAGNETON:67 AEGISLASH_SHIELD:66 METAGROSS:61.
+- [10:33, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to MAY_EVER_GRANDE: TYPHLOSION:62 TORKOAL:62 CAMERUPT:62 SIMISEAR:62 INCINEROAR:62 CHARIZARD:64. Party: ARCHALUDON:68 KINGAMBIT:68 AGGRON:62 MAGNETON:67 AEGISLASH_SHIELD:66 METAGROSS:61.
+- [10:41, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: MAGNETON:68 KINGAMBIT:68 ARCHALUDON:69 AGGRON:62 METAGROSS:62 HEATRAN:54. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [10:45, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:46, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KINGAMBIT:69 MAGNETON:68 ARCHALUDON:70 AGGRON:63 METAGROSS:62 HEATRAN:55. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [10:48, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:49, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: KINGAMBIT:70 MAGNETON:69 ARCHALUDON:70 AGGRON:63 METAGROSS:63 HEATRAN:56. Theirs: ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [10:52, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:53, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: KINGAMBIT:70 MAGNETON:70 ARCHALUDON:71 AGGRON:64 METAGROSS:63 HEATRAN:56. Theirs: SHELGON:67 ALTARIA:67 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [10:57, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:57, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: MAGNETON:71 KINGAMBIT:71 ARCHALUDON:72 AGGRON:64 METAGROSS:64 HEATRAN:57. Theirs: GOREBYSS:65 RELICANTH:65 LUDICOLO:68 SEAKING:68 MILOTIC:70 GYARADOS:73.
+- [11:01, 8 badges, EverGrandeCity_HallOfFame] Beat Elite Four and Wallace first try; Hall of Fame reached, credits rolling.
+- [11:02, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached with 8 badges, Elite Four and Wallace beaten first try; final review filed.

@@ -1,0 +1,1 @@
+- [8:34, 8 badges, Route125] Where do the 3 legendary Pokémon wait for Victory Road (quest log LEGENDS entry), and which ones remain after Zamazenta?

@@ -1,0 +1,83 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ROCK, starter NACLI:5. In Prof. Birch's lab in Littleroot.
+- [0:26, 0 badges, Route116] (auto) Caught: ROGGENROLA:11. Party: NACLI:15 ROGGENROLA:11.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NACLI:18 ROGGENROLA:16. Theirs: GEODUDE:9 ARCHEN:8 NOSEPASS:11.
+- [0:46, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:46, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: NACLI:18 ROGGENROLA:16.
+- [0:55, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: PAWNIARD:15 TINKATINK:17. Party: NACLI:19 ROGGENROLA:17.
+- [0:56, 1 badges, Route116] (auto) Caught: EKANS:15. Party: NACLI:19 ROGGENROLA:17.
+- [0:56, 1 badges, Route116] (auto) Caught: WHISMUR:15. Party: NACLI:19 ROGGENROLA:17.
+- [0:57, 1 badges, Route116] (auto) Caught: TAILLOW:15. Party: NACLI:19 ROGGENROLA:17.
+- [1:07, 1 badges, GraniteCave_B1F] (auto) Caught: BONSLY:15. Party: NACLI:20 ROGGENROLA:18 AERODACTYL:11 BONSLY:15.
+- [1:15, 1 badges, GraniteCave_1F] (auto) Caught: KLAWF:16. Party: AERODACTYL:13 NACLI:20 BONSLY:17 ROGGENROLA:19 KLAWF:16.
+- [1:25, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: AERODACTYL:15 NACLI:21 ROGGENROLA:19 KLAWF:18 BONSLY:18. Theirs: TYROGUE:11 PANCHAM:11 MACHOP:13 MAKUHITA:16.
+- [1:26, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:26, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: AERODACTYL:16 NACLI:21 ROGGENROLA:20 KLAWF:18 BONSLY:18.
+- [1:47, 2 badges, Route110] (auto) Caught: BINACLE:21. Party: AERODACTYL:22 NACLSTACK:25 ROGGENROLA:23 KLAWF:22 BONSLY:23 BINACLE:21.
+- [1:57, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: NACLSTACK:26 BINACLE:23 BOLDORE:25 KLAWF:24 BONSLY:25 AERODACTYL:24. Theirs: VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23.
+- [1:59, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:59, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: NACLSTACK:27 BINACLE:24 BOLDORE:26 KLAWF:25 BONSLY:25 AERODACTYL:25.
+- [2:53, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: BONSLY:31 BINACLE:30 BOLDORE:30 AERODACTYL:29 NACLSTACK:31 KLAWF:30. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [2:57, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: BONSLY:31 BINACLE:30 BOLDORE:31 AERODACTYL:29 NACLSTACK:32 KLAWF:30.
+- [2:58, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: AERODACTYL:29 BINACLE:30 BOLDORE:31 BONSLY:31 NACLSTACK:32 KLAWF:30. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:03, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: AERODACTYL:29 BINACLE:30 BOLDORE:31 BONSLY:32 NACLSTACK:32 KLAWF:31. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:03, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: AERODACTYL:29 BINACLE:30 BOLDORE:31 BONSLY:32 NACLSTACK:32 KLAWF:31.
+- [3:19, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 3. Party: BOLDORE:32 AERODACTYL:30 KLAWF:31 BONSLY:32 NACLSTACK:32 BINACLE:30. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:22, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:22, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: BOLDORE:32 AERODACTYL:31 KLAWF:32 BONSLY:33 NACLSTACK:32 BINACLE:30.
+- [3:32, 4 badges, Route111] (auto) Caught: TYRUNT:29. Party: BINACLE:31 AERODACTYL:31 KLAWF:32 BONSLY:33 NACLSTACK:33 BOLDORE:33.
+- [3:33, 4 badges, LavaridgeTown_PokemonCenter_1F] Badge 4 won (try 3, played by hand: Mud Shot, Water Gun, Aerodactyl). Caught Tyrunt in the desert (Route111), in team for Bonsly. Next: Norman in Petalburg.
+- [3:40, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: NACLSTACK:33 AERODACTYL:32 KLAWF:33 TYRUNT:29 BOLDORE:34 BINACLE:32. Theirs: GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35.
+- [3:45, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:45, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: NACLSTACK:33 AERODACTYL:33 KLAWF:33 TYRUNT:29 BOLDORE:34 BINACLE:32.
+- [4:21, 5 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_TREECKO: MAGNEZONE:32 PAWNIARD:32 LAIRON:32 TINKATUFF:34. Party: NACLSTACK:36 AERODACTYL:35 KLAWF:35 BOLDORE:36 BINACLE:34 TYRUNT:33.
+- [4:28, 5 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_TREECKO: MAGNEZONE:32 PAWNIARD:32 LAIRON:32 TINKATUFF:34. Party: NACLSTACK:36 AERODACTYL:36 KLAWF:35 BOLDORE:36 BINACLE:34 TYRUNT:33.
+- [4:33, 5 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_TREECKO: MAGNEZONE:32 PAWNIARD:32 LAIRON:32 TINKATUFF:34. Party: NACLSTACK:37 AERODACTYL:36 KLAWF:35 BOLDORE:36 BINACLE:34 TYRUNT:33.
+- [4:44, 5 badges, Route120] Beat May on Rte119 (try 4): Flamethrower Aerodactyl (lead) + Binacle Brick Break/EQ. Mauville Mart 2nd clerk sells TMs (EQ, Brick Break). Next: Steven on Rte120, then Fortree gym (Winona, flying: Rock is great).
+- [5:01, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GARGANACL:40 TYRUNT:36 KLAWF:38 AERODACTYL:39 BINACLE:36 BOLDORE:37. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:06, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45. Party: GARGANACL:40 TYRUNT:36 KLAWF:38 AERODACTYL:39 BINACLE:37 BOLDORE:37.
+- [5:51, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: BARBARACLE:41 TYRANTRUM:40 KLAWF:42 AERODACTYL:43 GIGALITH:42 GARGANACL:45. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:54, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:54, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: BARBARACLE:42 TYRANTRUM:41 KLAWF:43 AERODACTYL:44 GIGALITH:43 GARGANACL:45.
+- [5:55, 6 badges, FortreeCity_PokemonCenter_1F] Badge 6 (Winona) won, turn by turn: Barbaracle vs Gligar, Aerodactyl vs Tropius/Hawlucha, Tyrantrum vs Pelipper/Swellow/Swablu. Barbaracle learned Shell Smash. Have 19 Hyper Potions, 10 Revives. Next: follow quest log.
+- [6:04, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:20, 6 badges, MagmaHideout_1F] (auto) Caught: RHYHORN:41. Party: BARBARACLE:43 TYRANTRUM:43 KLAWF:44 AERODACTYL:45 GIGALITH:45 GARGANACL:47.
+- [7:03, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: BARBARACLE:46 TYRANTRUM:45 KLAWF:47 AERODACTYL:47 GIGALITH:47 GARGANACL:50. Theirs: CHIMECHO:47 GIRAFARIG:47 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52.
+- [7:08, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:08, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: BARBARACLE:46 TYRANTRUM:45 KLAWF:47 AERODACTYL:49 GIGALITH:49 GARGANACL:52.
+- [7:19, 7 badges, MossdeepCity_PokemonCenter_1F] 7:19 Beat Maxie+Tabitha multi battle at Mossdeep Space Center. Next: Steven's house in Mossdeep (gift, likely HM Dive), then follow quest log.
+- [7:25, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:27, 7 badges, Route111] Trial 2 (Aerodactyl) passed, Mega Ring + Aerodactylite held by party Aerodactyl. Next: Shoal Cave (Route125) Tyranitar guardian.
+- [8:40, 7 badges, Route124] (auto) Caught: SLOWPOKE:36. Party: BARBARACLE:52 TYRANTRUM:51 KLAWF:53 AERODACTYL:55 GIGALITH:54 GARGANACL:56.
+- [8:41, 7 badges, Route124] (auto) Caught: WINGULL:24. Party: BARBARACLE:52 TYRANTRUM:51 KLAWF:53 AERODACTYL:55 GIGALITH:54 GARGANACL:56.
+- [8:42, 7 badges, MossdeepCity_PokemonCenter_1F] Sky Pillar/Diancie/Sootopolis story done. Traded for Lv5 Lileep (in PC, spare anti-Water). Next: Juan gym in Sootopolis with current 6.
+- [8:52, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: TYRANTRUM:51 BARBARACLE:53 KLAWF:54 AERODACTYL:55 GIGALITH:55 GARGANACL:56. Theirs: CORSOLA:47 CLAMPERL:45 GOREBYSS:52 WHISCASH:52 WALREIN:53 KINGDRA:55.
+- [8:57, 7 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to JUAN_1: CORSOLA:47 CLAMPERL:45 GOREBYSS:52 WHISCASH:52 WALREIN:53 KINGDRA:55. Party: TYRANTRUM:52 BARBARACLE:53 KLAWF:54 AERODACTYL:56 GIGALITH:55 GARGANACL:57.
+- [9:01, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 2. Party: TYRANTRUM:52 BARBARACLE:53 KLAWF:54 AERODACTYL:56 GIGALITH:55 GARGANACL:57. Theirs: CORSOLA:47 CLAMPERL:45 GOREBYSS:52 WHISCASH:52 WALREIN:53 KINGDRA:55.
+- [9:03, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 2. Party: TYRANTRUM:52 BARBARACLE:53 KLAWF:55 AERODACTYL:56 GIGALITH:55 GARGANACL:57. Theirs: CORSOLA:47 CLAMPERL:45 GOREBYSS:52 WHISCASH:52 WALREIN:53 KINGDRA:55.
+- [9:05, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:05, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: TYRANTRUM:53 BARBARACLE:54 KLAWF:55 AERODACTYL:56 GIGALITH:56 GARGANACL:57.
+- [9:07, 8 badges, SootopolisCity_PokemonCenter_1F] 8 badges (Juan won; reviews/UI filed). Next: face 3 legends (Cave of Origin here, 2 storm caves via Weather Institute scientist) + rematch 4 leaders (Flannery, Winona, Wattson, Norman).
+- [9:12, 8 badges, CaveOfOrigin_B1F] (auto) Caught: IRON_BOULDER:50. Party: GARGANACL:58 BARBARACLE:55 KLAWF:56 AERODACTYL:57 GIGALITH:57 TYRANTRUM:54.
+- [9:35, 8 badges, MarineCave_End] (auto) Caught: NIHILEGO:55. Party: AERODACTYL:59 BARBARACLE:58 KLAWF:58 TYRANTRUM:56 GIGALITH:59 GARGANACL:59.
+- [9:58, 8 badges, TerraCave_End] (auto) Caught: TERRAKION:54. Party: AERODACTYL:60 BARBARACLE:60 KLAWF:60 TYRANTRUM:57 GIGALITH:60 GARGANACL:61.
+- [9:59, 8 badges, TerraCave_End] 3/3 legends done (Iron Boulder, Nihilego, Terrakion caught). Next: rematch 4 leaders (Flannery, Winona, Wattson, Norman). Got Mach Bike.
+- [10:05, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: AERODACTYL:60 BARBARACLE:60 TYRANTRUM:57 GIGALITH:60 GARGANACL:61 TERRAKION:54. Theirs: CAMERUPT:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:08, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:12, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: AERODACTYL:60 BARBARACLE:61 TYRANTRUM:58 GIGALITH:61 GARGANACL:62 TERRAKION:54. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:14, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [10:16, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: AERODACTYL:61 BARBARACLE:61 TYRANTRUM:59 GIGALITH:62 GARGANACL:62 TERRAKION:55. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:20, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:26, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: TERRAKION:55 BARBARACLE:62 TYRANTRUM:60 GIGALITH:62 GARGANACL:62 AERODACTYL:61. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:28, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:46, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:17, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: TERRAKION:61 BARBARACLE:67 TYRANTRUM:66 GARGANACL:68 AERODACTYL:65 GIGALITH:68. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:19, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:20, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GIGALITH:69 BARBARACLE:68 TYRANTRUM:66 GARGANACL:69 AERODACTYL:66 TERRAKION:61. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:23, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:24, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TERRAKION:61 BARBARACLE:68 TYRANTRUM:67 GARGANACL:70 AERODACTYL:66 GIGALITH:69. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [11:26, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:27, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GARGANACL:70 BARBARACLE:69 TYRANTRUM:67 TERRAKION:62 AERODACTYL:67 GIGALITH:70. Theirs: SHELGON:67 ALTARIA:67 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [11:30, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:30, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GARGANACL:71 BARBARACLE:70 TYRANTRUM:68 TERRAKION:63 AERODACTYL:67 GIGALITH:71. Theirs: GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [11:32, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (Wallace beaten, first try, ~11:30). Rock team L63-71. Credits skipped; at title screen. Nothing more required.
+- [11:33, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached, review filed. Nothing left to do.

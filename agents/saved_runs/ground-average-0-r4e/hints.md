@@ -1,0 +1,2 @@
+- [0:25, 0 badges, RustboroCity_PokemonCenter_1F] Which Ground-type Pokemon can I catch on the way to Roxanne in Rustboro, and where do Ground types live in Hoenn early on?
+- [10:58, 8 badges, CaveOfOrigin_B1F] Cave of Origin B1F: the centre of the cave (where the legend sleeps) is walled off; the quest log's Legends entry says the legend sleeps there. How do I get to it?

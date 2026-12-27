@@ -1,0 +1,3 @@
+- [8:19, 7 badges, SootopolisCity] After the Maxie/Archie scene in Sootopolis, what is the next story step? The quest log says only to talk to them; Steven and Wallace are standing outside the Gym.
+- [8:36, 8 badges, Route115] Scientist at Weather Institute (Route 119) says a drought is on Route 115 and to look for a cave mouth near there, but I can't find any cave on Route 115. Where is the cave?
+- [8:52, 8 badges, Route115] Route 115: the quest log says the legendary above a muddy slope needs the Mach Bike, but I cannot find the slope or a path north of the grass area (the open ledge at the top, around x31-36 y2, is unreachable on foot or by bike from the south).

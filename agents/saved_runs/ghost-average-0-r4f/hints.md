@@ -1,0 +1,4 @@
+- [3:59, 4 badges, Route104] Where can I catch new Ghost-type Pokémon (Sableye, Shuppet, Duskull, Gastly) on the way to Norman's Petalburg Gym, and how to beat a Normal-type gym with a Ghost-only team?
+- [4:00, 4 badges, PetalburgCity_PokemonCenter_1F] Monotype Ghost run: all my Ghost moves do nothing to Normal-type Gym Leader Norman's team (Spinda, Vigoroth, Kecleon, Linoone, Slaking). Where can I catch a Ghost or Psychic-move Pokemon before the Petalburg Gym, and is there a better Ghost-type that can hit Normal?
+- [8:26, 8 badges, SootopolisCity_PokemonCenter_1F] Where do the three Hoenn legendary Pokémon wait for the Legends requirement before Victory Road? I need the exact locations to plan the trip.
+- [9:11, 8 badges, Route115] Route 114 has a drought; the Weather Institute scientist says to look for a cave mouth there, but I can't find it on the Route 114 map (the north-west passage near x=21 seems closed). Where is the drought cave entrance?

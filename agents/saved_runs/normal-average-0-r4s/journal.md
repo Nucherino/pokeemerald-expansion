@@ -1,0 +1,78 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type NORMAL, starter MUNCHLAX:5. In Prof. Birch's lab in Littleroot.
+- [0:21, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to WINSTON_1: ZIGZAGOON:7. Party: MUNCHLAX:11.
+- [0:32, 0 badges, Route116] (auto) Caught: EKANS:9. Party: MUNCHLAX:13.
+- [0:32, 0 badges, Route116] (auto) Caught: GROWLITHE:9. Party: MUNCHLAX:14.
+- [0:33, 0 badges, Route116] (auto) Caught: SHROOMISH:9. Party: MUNCHLAX:14.
+- [0:37, 0 badges, Route116] (auto) Caught: WOOLOO:10. Party: MUNCHLAX:14 SMOLIV:10 TAILLOW:10.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SMOLIV:13 MUNCHLAX:15 TAILLOW:12. Theirs: ANORITH:6 DWEBBLE:6 NOSEPASS:11.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SMOLIV:14 MUNCHLAX:15 TAILLOW:13.
+- [0:50, 1 badges, RusturfTunnel] (auto) Caught: DUSKULL:12. Party: SMOLIV:15 MUNCHLAX:16 TAILLOW:14.
+- [0:51, 1 badges, RusturfTunnel] (auto) Caught: GOOMY:12. Party: SMOLIV:16 MUNCHLAX:16 TAILLOW:14.
+- [0:53, 1 badges, Route116] (auto) Caught: BUNEARY:12. Party: SMOLIV:16 MUNCHLAX:16 TAILLOW:15 BUNEARY:12.
+- [0:54, 1 badges, Route116] (auto) Caught: VULPIX:12. Party: SMOLIV:17 MUNCHLAX:16 TAILLOW:15 BUNEARY:12.
+- [1:03, 1 badges, GraniteCave_B1F] (auto) Caught: LITLEO:14. Party: SMOLIV:18 MUNCHLAX:17 TAILLOW:16 BUNEARY:13 INDEEDEE_M:10 LITLEO:14.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: INDEEDEE_M:15 MUNCHLAX:18 TAILLOW:17 BUNEARY:15 LITLEO:15 SMOLIV:18. Theirs: MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: INDEEDEE_M:15 MUNCHLAX:18 TAILLOW:17 BUNEARY:15 LITLEO:15 SMOLIV:18. Theirs: MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: INDEEDEE_M:17 MUNCHLAX:18 TAILLOW:18 BUNEARY:16 LITLEO:16 SMOLIV:18.
+- [1:29, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: MACHOP:19 MAKUHITA:19 LUCARIO:21. Party: INDEEDEE_M:21 MUNCHLAX:20 TAILLOW:20 BUNEARY:18 LITLEO:19 SMOLIV:21.
+- [1:52, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: MUNCHLAX:25 INDEEDEE_M:27 SWELLOW:25 LITLEO:25 DOLLIV:25 BUNEARY:23. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:54, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:54, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SNORLAX:26 INDEEDEE_M:27 SWELLOW:26 LITLEO:26 DOLLIV:26 BUNEARY:24.
+- [1:55, 3 badges, MauvilleCity_Gym] Badge 3 won (Snorlax Dig swept Wattson). Review+ui filed. Plan: Route117 guardian Furfrou, then Totem den (Route118), then Fiery Path -> Fallarbor -> Meteor Falls.
+- [2:06, 3 badges, Route117] (auto) Caught: FURFROU_NATURAL:26. Party: LITLEO:27 INDEEDEE_M:28 SWELLOW:27 DOLLIV:26 BUNEARY:26 SNORLAX:26.
+- [2:58, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: SNORLAX:32 INDEEDEE_M:34 SWELLOW:31 DOLLIV:31 LITLEO:32 BUNEARY:31. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [2:58, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: SNORLAX:32 INDEEDEE_M:34 SWELLOW:31 DOLLIV:31 LITLEO:32 BUNEARY:31. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:02, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:02, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: SNORLAX:32 INDEEDEE_M:34 SWELLOW:31 DOLLIV:32 LITLEO:32 BUNEARY:32.
+- [3:02, 4 badges, LavaridgeTown_Gym_1F] Badge 4 (Heat) won vs Flannery turn by turn (Dig, Endeavor, Hyper Potion). Review filed; next: ui report on a Mart list, then Norman (Petalburg) per Next.
+- [3:11, 4 badges, Route111] (auto) Caught: GLIMMET:31. Party: LITLEO:33 INDEEDEE_M:35 SWELLOW:32 SNORLAX:33 BUNEARY:32 DOLLIV:32.
+- [3:13, 4 badges, Route111] (auto) Caught: HEATMOR:31. Party: LITLEO:33 INDEEDEE_M:35 SWELLOW:32 SNORLAX:33 BUNEARY:32 DOLLIV:33.
+- [3:15, 4 badges, Route113] (auto) Caught: CUFANT:31. Party: SNORLAX:33 INDEEDEE_M:35 SWELLOW:32 LITLEO:33 BUNEARY:32 DOLLIV:33.
+- [3:32, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: SNORLAX:34 INDEEDEE_M:36 SWELLOW:33 LITLEO:34 DOLLIV:33 STUFFUL:17. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:35, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:35, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: SNORLAX:34 INDEEDEE_M:37 SWELLOW:34 LITLEO:34 DOLLIV:34 STUFFUL:21.
+- [3:37, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 won (auto). Stufful (from aide trade, 2 exchanges left) in team for Buneary. Next: Weather Institute, Route 119 (Shelly).
+- [4:40, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SNORLAX:39 INDEEDEE_M:44 BEWEAR:33 ARBOLIVA:39 PYROAR:40 SWELLOW:38. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [4:44, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:44, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SNORLAX:39 INDEEDEE_M:45 BEWEAR:34 ARBOLIVA:40 PYROAR:40 SWELLOW:39.
+- [4:45, 6 badges, FortreeCity_PokemonCenter_1F] Badge 6 won. Swellow has Brave Bird. Next: Mt. Pyre (Route122) summit.
+- [5:22, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:27, 6 badges, MagmaHideout_2F_1R] (auto) Caught: STOUTLAND:42. Party: SNORLAX:42 INDEEDEE_M:49 BEWEAR:39 PYROAR:44 SWELLOW:43 ARBOLIVA:45.
+- [6:25, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ARBOLIVA:49 SNORLAX:45 BEWEAR:43 PYROAR:47 SWELLOW:46 INDEEDEE_M:53. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:29, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:29, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: ARBOLIVA:50 SNORLAX:47 BEWEAR:44 PYROAR:48 SWELLOW:47 INDEEDEE_M:54.
+- [6:30, 7 badges, MossdeepCity_Gym] Badge 7 (Tate&Liza) won first try; Arboliva+Snorlax lead. Review+UI+crit-rate bug filed. Now: Whitney's call: guardian Kangaskhan on Route 120 guards something; then check Next in state.
+- [6:48, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:14, 7 badges, MossdeepCity_PokemonCenter_1F] All 3 Trials passed (Farigiraf caught, in PC; Poke Flute + 2 Master Balls). Next: follow state's Next (Sky Pillar).
+- [7:36, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: KANGASKHAN:52 SNORLAX:51 BEWEAR:50 PYROAR:52 ARBOLIVA:53 INDEEDEE_M:60. Theirs: CRAWDAUNT:58 LUDICOLO:58 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59.
+- [7:40, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:40, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: KANGASKHAN:54 SNORLAX:52 BEWEAR:51 PYROAR:53 ARBOLIVA:55 INDEEDEE_M:61.
+- [7:40, 8 badges, SootopolisCity_Gym_1F] Badge 8 (Juan) won first try, fainted Bewear+Snorlax. New League requirement (per Juan): 3 legendaries + rematch 4 Gym Leaders; start at Cave of Origin.
+- [7:49, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MELOETTA_ARIA:50. Party: ARBOLIVA:56 SNORLAX:53 BEWEAR:52 PYROAR:54 INDEEDEE_M:62 KANGASKHAN:54.
+- [8:30, 8 badges, MarineCave_End] (auto) Caught: TERAPAGOS_TERASTAL:55. Party: ARBOLIVA:59 KANGASKHAN:58 BEWEAR:57 PYROAR:58 INDEEDEE_M:65 SNORLAX:56.
+- [8:30, 8 badges, MarineCave_End] Legends 3/3 done (Meloetta, Terapagos caught in PC; Slaking beaten). Now: 4 Gym rematches (Roxanne, Wattson, Flannery, Brawly planned), then Victory Road.
+- [8:44, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: ARBOLIVA:60 KANGASKHAN:58 BEWEAR:57 PYROAR:58 INDEEDEE_M:66 SNORLAX:57. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:48, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [8:49, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: SNORLAX:57 KANGASKHAN:59 BEWEAR:58 PYROAR:59 ARBOLIVA:60 INDEEDEE_M:66. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [8:52, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [8:54, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: SNORLAX:57 KANGASKHAN:59 BEWEAR:59 PYROAR:60 ARBOLIVA:60 INDEEDEE_M:67. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [8:58, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:15, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: INDEEDEE_M:67 KANGASKHAN:60 BEWEAR:60 PYROAR:61 ARBOLIVA:61 SNORLAX:58. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:18, 8 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to BRAWLY_5: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58. Party: INDEEDEE_M:67 KANGASKHAN:61 BEWEAR:61 PYROAR:61 ARBOLIVA:61 SNORLAX:58.
+- [9:31, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: BEWEAR:61 KANGASKHAN:61 INDEEDEE_M:68 PYROAR:61 ARBOLIVA:61 SNORLAX:58. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:36, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:36, 8 badges, PetalburgCity_Gym] 4 rematches done (Norman). Now: Victory Road -> League.
+- [9:52, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:15, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: BEWEAR:66 KANGASKHAN:66 ARBOLIVA:64 PYROAR:65 SNORLAX:62 INDEEDEE_M:72. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [10:19, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:19, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KANGASKHAN:66 BEWEAR:66 ARBOLIVA:65 PYROAR:66 SNORLAX:63 INDEEDEE_M:73. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [10:23, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:24, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: BEWEAR:67 KANGASKHAN:66 ARBOLIVA:65 PYROAR:67 SNORLAX:63 INDEEDEE_M:73. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 LAPRAS:64 GLALIE:67.
+- [10:27, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:28, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: INDEEDEE_M:74 KANGASKHAN:67 ARBOLIVA:66 PYROAR:67 SNORLAX:64 BEWEAR:68. Theirs: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70.
+- [10:31, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:31, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: ARBOLIVA:67 KANGASKHAN:68 INDEEDEE_M:74 PYROAR:68 SNORLAX:65 BEWEAR:69. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71.
+- [10:35, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached: Elite Four and Wallace beaten first try. Credits at THE END.
+- [10:36, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Champion with NORMAL team at 10:36. Final review filed.

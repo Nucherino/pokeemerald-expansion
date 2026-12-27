@@ -1,0 +1,3 @@
+- [0:48, 1 badges, Route104_MrBrineysHouse] Mr. Briney's cottage on Route 104: I cannot find Mr. Briney to talk to; the expert NPC inside keeps moving away and only Peeko the Wingull answers. The boat is in the water near the cottage with no land path.
+- [8:09, 8 badges, SootopolisCity_PokemonCenter_1F] Cave of Origin: the quest says the legend waits in the Cave of Origin, but from CaveOfOrigin_1F and B1F I can't find a way deeper (no B2F route on foot). Where is the legendary and what opens the way?
+- [8:59, 8 badges, DesertRuins] Desert Ruins inner wall at (8,20) under the braille sign: Rock Smash is greyed out in the Pokémon field-move menu, so I can't open the wall to reach the legendary Chi-Yu at (8,7).

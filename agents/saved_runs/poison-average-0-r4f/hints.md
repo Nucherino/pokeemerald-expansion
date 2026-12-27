@@ -1,0 +1,3 @@
+- [5:24, 6 badges, LilycoveCity] Where is the Team Aqua hideout cave in north-east of Lilycove City (the next step in the quest log)? Which route or map name should I walk to?
+- [5:31, 6 badges, LilycoveCity_PokemonCenter_1F] After Matt, the Team Aqua boss went to an undersea cave. How do I reach it, and what is the quest log step now?
+- [8:27, 8 badges, TerraCave_End] Victory Road needs 3 legendary Pokemon faced; quest says 2 of 3 faced, storm caves still hide two, but the Terra cave end (Maxie fight) has no Groudon left and the drought at Route 114 cave is not found. Where is the Groudon/Kyogre to face?

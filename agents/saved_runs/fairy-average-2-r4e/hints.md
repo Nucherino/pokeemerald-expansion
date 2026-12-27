@@ -1,0 +1,4 @@
+- [5:36, 6 badges, Route112_CableCarStation] Where is the Magma Hideout entrance after the cable car and Jagged Pass? The quest says the Magma Emblem opens the hideout, but no way to Magma Hideout is found on foot.
+- [6:28, 6 badges, Route124] Team Aqua's boss fled to a cave under the sea, the state says a cave in the north-east of Lilycove City reached by Surf; I cannot find which cave or entrance it is.
+- [8:21, 7 badges, Route128] Where to train a Fairy team from Lv55 to Lv60 before Juan's Sootopolis gym rematch (Kingdra L59, Walrein L57); which wild or trainer areas give Lv 55+ fights near Sootopolis?
+- [9:46, 8 badges, DesertRuins] Desert Ruins on Route 111: the sealed door north of the lower room (sign in braille: LEFT, LEFT, DOWN, DOWN, THEN USE ROCK SMASH) — where exactly is the rock to Rock Smash, and how do I reach Tapu Bulu / Regirock?

@@ -1,0 +1,1 @@
+- [8:10, 8 badges, SootopolisCity_PokemonCenter_1F] Where do the three Hoenn legendary Pokémon wait for the Victory Road requirement, and which gym leaders must be rematched at full strength?

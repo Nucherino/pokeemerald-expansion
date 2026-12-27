@@ -1,0 +1,1 @@
+- [7:56, 8 badges, SootopolisCity_PokemonCenter_1F] After Juan's Rain Badge, the League wants three Hoenn legendaries and four Gym Leader vouches; which legendaries, and where is the Cave of Origin entrance and how do I reach Ever Grande?

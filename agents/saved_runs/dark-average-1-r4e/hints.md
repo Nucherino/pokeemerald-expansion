@@ -1,0 +1,1 @@
+- [10:28, 8 badges, Route105] Which legendary Pokémon can I reach for the Victory Road requirement? Island Cave on Route 105 is sealed; the quest log LEGENDS entry says where the other legends wait (Regirock, Registeel, storm caves).

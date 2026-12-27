@@ -1,0 +1,86 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type PSYCHIC, starter HATENNA:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to CALVIN_1: POOCHYENA:5. Party: HATENNA:6.
+- [0:11, 0 badges, Route103] (auto) Caught: VULPIX:2. Party: HATENNA:6.
+- [0:11, 0 badges, Route103] (auto) Caught: SNUBBULL:2. Party: HATENNA:7.
+- [0:12, 0 badges, Route103] (auto) Caught: MAKUHITA:3. Party: HATENNA:7.
+- [0:15, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to CALVIN_1: POOCHYENA:5. Party: HATENNA:7 MEDITITE:5.
+- [0:16, 0 badges, Route103] (auto) Caught: RALTS:3. Party: HATENNA:7 MEDITITE:5 RALTS:3.
+- [0:16, 0 badges, Route103] (auto) Caught: SPOINK:4. Party: HATENNA:8 MEDITITE:6 RALTS:4 SPOINK:4.
+- [0:21, 0 badges, Route103] (auto) Caught: DROWZEE:5. Party: HATENNA:9 MEDITITE:8 RALTS:7 SPOINK:7 DROWZEE:5.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HATENNA:13 MEDITITE:12 RALTS:11 SPOINK:12 DROWZEE:11. Theirs: GEODUDE:8 AMAURA:9 NOSEPASS:11.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HATENNA:13 MEDITITE:13 RALTS:12 SPOINK:13 DROWZEE:12.
+- [1:00, 1 badges, PetalburgWoods] (auto) Caught: SNUBBULL:12. Party: DROWZEE:15 MEDITITE:15 RALTS:14 SPOINK:15 HATENNA:16.
+- [1:01, 1 badges, PetalburgWoods] (auto) Caught: CASCOON:9. Party: SPOINK:16 MEDITITE:16 RALTS:14 DROWZEE:15 HATENNA:16.
+- [1:01, 1 badges, PetalburgWoods] (auto) Caught: NIDORAN_F:12. Party: SPOINK:16 MEDITITE:16 RALTS:14 DROWZEE:15 HATENNA:16.
+- [1:03, 1 badges, RustboroCity_PokemonCenter_1F] Traded aide for BRUXISH (team full: Spoink, Meditite, Ralts, Drowzee, Hatenna, Bruxish). Next: Briney to Dewford. After Badge 2 use exchange for BALTOY (electric gym).
+- [1:09, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SPOINK:18 MEDITITE:17 RALTS:15 DROWZEE:16 HATENNA:17 BRUXISH:10. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:10, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:10, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SPOINK:18 MEDITITE:17 RALTS:16 DROWZEE:17 HATENNA:17 BRUXISH:12.
+- [1:14, 2 badges, GraniteCave_B1F] (auto) Caught: GOTHITA:15. Party: BRUXISH:14 MEDITITE:18 RALTS:16 DROWZEE:17 HATTREM:18 SPOINK:19.
+- [1:16, 2 badges, GraniteCave_B2F] (auto) Caught: BRONZOR:15. Party: BRUXISH:15 MEDITITE:18 RALTS:16 DROWZEE:17 HATTREM:18 SPOINK:19.
+- [1:32, 2 badges, Route110] (auto) Caught: BUTTERFREE:18. Party: HATTREM:22 MEDITITE:22 RALTS:19 DROWZEE:21 BRUXISH:19 SPOINK:22.
+- [2:01, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: BRUXISH:25 SPOINK:27 KIRLIA:23 DROWZEE:25 MEDITITE:26 HATTREM:26. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:03, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:03, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: BRUXISH:25 SPOINK:27 KIRLIA:24 HYPNO:26 MEDITITE:27 HATTREM:26.
+- [2:22, 3 badges, Route113] (auto) Caught: DOTTLER:25. Party: HATTREM:28 SPOINK:29 KIRLIA:26 HYPNO:28 MEDITITE:29 BRUXISH:28.
+- [2:27, 3 badges, Route113] (auto) Caught: LUNATONE:25. Party: HATTREM:28 SPOINK:29 KIRLIA:26 HYPNO:28 MEDITITE:29 BRUXISH:28.
+- [2:40, 3 badges, Route114] (auto) Caught: RABSCA:26. Party: HATTREM:29 SPOINK:30 KIRLIA:27 HYPNO:29 MEDITITE:29 BRUXISH:29.
+- [2:43, 3 badges, MeteorFalls_1F_1R] (auto) Caught: ESPEON:29. Party: HATTREM:29 SPOINK:31 KIRLIA:27 HYPNO:29 MEDITITE:30 BRUXISH:30.
+- [3:08, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GRUMPIG:32 HATTREM:31 ESPEON:30 MEDITITE:31 KIRLIA:28 BRUXISH:31. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:11, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:11, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GRUMPIG:32 HATTREM:31 ESPEON:31 MEDITITE:31 KIRLIA:29 BRUXISH:32.
+- [3:23, 4 badges, Route111] (auto) Caught: SIGILYPH:29. Party: GRUMPIG:33 HATTREM:32 ESPEON:32 MEDITITE:32 BRUXISH:32 GARDEVOIR:30.
+- [3:26, 4 badges, Route111] (auto) Caught: DURANT:29. Party: GRUMPIG:33 HATTREM:32 ESPEON:32 MEDITITE:32 BRUXISH:33 GARDEVOIR:30.
+- [3:26, 4 badges, Route111] (auto) Caught: SANDSHREW:21. Party: GRUMPIG:33 HATTREM:32 ESPEON:32 MEDITITE:32 BRUXISH:33 GARDEVOIR:30.
+- [3:34, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MEDITITE:33 HATTREM:33 ESPEON:32 GARDEVOIR:31 BRUXISH:33 GRUMPIG:34. Theirs: DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33.
+- [3:39, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:39, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MEDITITE:33 HATTREM:33 ESPEON:34 GARDEVOIR:31 BRUXISH:34 GRUMPIG:35.
+- [3:55, 5 badges, Route118] (auto) Caught: MEOWSTIC_F:31. Party: ESPEON:35 HATTREM:33 MEDITITE:33 GARDEVOIR:32 BRUXISH:35 GRUMPIG:35.
+- [4:16, 5 badges, FortreeCity_PokemonCenter_1F] Beat May on R119, got Fly. Traded Durant/Sandshrew/Castform for BELDUM L5 (swapped in for Bruxish). Meowstic in PC. Next: Steven on Route 120 for Gym, then Winona.
+- [4:42, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GRUMPIG:41 HATTERENE:38 MEDICHAM:38 ESPEON:41 METANG:24 GARDEVOIR:37. Theirs: JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [4:43, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GRUMPIG:41 HATTERENE:39 MEDICHAM:38 ESPEON:41 METANG:24 GARDEVOIR:37. Theirs: JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [4:48, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:48, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GRUMPIG:42 HATTERENE:39 MEDICHAM:38 ESPEON:42 METANG:25 GARDEVOIR:37.
+- [5:07, 6 badges, Route122] (auto) Caught: VELUZA:41. Party: HATTERENE:41 GRUMPIG:45 MEDICHAM:40 ESPEON:43 METANG:29 GARDEVOIR:39.
+- [5:33, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:45, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: CHIMECHO:45 GRUMPIG:52 MEDICHAM:46 METANG:37 HATTERENE:46 ESPEON:49. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:50, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:50, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: CHIMECHO:46 GRUMPIG:52 MEDICHAM:47 METANG:38 HATTERENE:47 ESPEON:50.
+- [7:16, 7 badges, SeafloorCavern_Room1] (auto) Caught: RAICHU_ALOLA:49. Party: CHIMECHO:49 GRUMPIG:55 MEDICHAM:48 METANG:39 HATTERENE:49 ESPEON:51.
+- [7:21, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:44, 7 badges, MossdeepCity] (auto) Caught: WYRDEER:52. Party: RAICHU_ALOLA:50 GRUMPIG:57 MEDICHAM:50 HATTERENE:51 ESPEON:52 CHIMECHO:51.
+- [7:59, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: CHIMECHO:52 GRUMPIG:57 MEDICHAM:51 HATTERENE:51 ESPEON:53 RAICHU_ALOLA:51. Theirs: CRAWDAUNT:59 LUDICOLO:59 GOREBYSS:57 WHISCASH:57 WALREIN:58 KINGDRA:60.
+- [8:01, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: CHIMECHO:52 GRUMPIG:58 MEDICHAM:51 HATTERENE:51 ESPEON:53 RAICHU_ALOLA:52. Theirs: CRAWDAUNT:59 LUDICOLO:59 GOREBYSS:57 WHISCASH:57 WALREIN:58 KINGDRA:60.
+- [8:04, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:04, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: CHIMECHO:53 GRUMPIG:59 MEDICHAM:51 HATTERENE:53 ESPEON:54 RAICHU_ALOLA:52.
+- [8:14, 8 badges, CaveOfOrigin_B1F] (auto) Caught: LATIAS:50. Party: GRUMPIG:60 RAICHU_ALOLA:52 MEDICHAM:53 HATTERENE:54 ESPEON:55 CHIMECHO:54.
+- [8:22, 8 badges, Route124] (auto) Caught: SLOWPOKE:36. Party: LATIAS:50 RAICHU_ALOLA:52 MEDICHAM:53 HATTERENE:54 CHIMECHO:54 GRUMPIG:61.
+- [8:28, 8 badges, Route124] (auto) Caught: BRUXISH:57. Party: LATIAS:50 RAICHU_ALOLA:52 MEDICHAM:53 HATTERENE:54 CHIMECHO:54 GRUMPIG:61.
+- [8:44, 8 badges, MarineCave_End] (auto) Caught: CRESSELIA:55. Party: GRUMPIG:63 RAICHU_ALOLA:55 MEDICHAM:56 HATTERENE:56 CHIMECHO:57 LATIAS:52.
+- [9:03, 8 badges, TerraCave_End] (auto) Caught: DEOXYS_NORMAL:54. Party: RAICHU_ALOLA:57 LATIAS:54 MEDICHAM:58 HATTERENE:58 CHIMECHO:58 GRUMPIG:65.
+- [9:12, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: RAICHU_ALOLA:57 LATIAS:54 MEDICHAM:58 HATTERENE:58 CHIMECHO:58 GRUMPIG:65. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:14, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:15, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: RAICHU_ALOLA:57 LATIAS:55 MEDICHAM:59 HATTERENE:58 CHIMECHO:59 GRUMPIG:66. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:17, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:18, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: RAICHU_ALOLA:57 LATIAS:55 MEDICHAM:60 HATTERENE:59 CHIMECHO:60 GRUMPIG:66. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:21, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:22, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: RAICHU_ALOLA:57 LATIAS:55 MEDICHAM:61 HATTERENE:59 CHIMECHO:60 GRUMPIG:67. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:26, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:39, 8 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to WALLY_VR_1: SLOWKING:57 SLOWBRO_GALAR:57 BUTTERFREE:57 VELUZA:57 GALLADE:57 GARDEVOIR:59. Party: RAICHU_ALOLA:58 MEDICHAM:63 HATTERENE:61 CHIMECHO:62 GRUMPIG:68 LATIAS:56.
+- [9:42, 8 badges, Route119] (auto) Caught: RAPIDASH_GALAR:61. Party: RAICHU_ALOLA:58 MEDICHAM:63 HATTERENE:61 CHIMECHO:62 GRUMPIG:68 LATIAS:56.
+- [9:55, 8 badges, VictoryRoad_1F] (auto) Caught: BRAVIARY_HISUI:61. Party: MEDICHAM:64 RAICHU_ALOLA:58 HATTERENE:62 CHIMECHO:62 GRUMPIG:69 LATIAS:57.
+- [9:57, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:23, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: HATTERENE:65 RAICHU_ALOLA:60 MEDICHAM:67 CHIMECHO:66 LATIAS:59 GRUMPIG:72. Theirs: MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63.
+- [10:23, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: HATTERENE:65 RAICHU_ALOLA:60 MEDICHAM:67 CHIMECHO:66 LATIAS:59 GRUMPIG:72. Theirs: MIGHTYENA:56 SHIFTRY:57 CACTURNE:59 LIEPARD:59 SKUNTANK:58 ABSOL:63.
+- [10:26, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:26, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: HATTERENE:65 RAICHU_ALOLA:61 MEDICHAM:67 CHIMECHO:67 LATIAS:60 GRUMPIG:72. Theirs: DUSCLOPS:57 COFAGRIGUS:57 DRIFBLIM:60 MISMAGIUS:61 DUSKNOIR:62 BANETTE:64.
+- [10:31, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:31, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: HATTERENE:65 RAICHU_ALOLA:61 MEDICHAM:67 CHIMECHO:68 LATIAS:60 GRUMPIG:73. Theirs: DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [10:34, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:35, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: HATTERENE:66 RAICHU_ALOLA:62 MEDICHAM:68 CHIMECHO:69 LATIAS:61 GRUMPIG:73. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69.
+- [10:39, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:39, 8 badges, EverGrandeCity_DrakesRoom] Elite Four (Sidney, Phoebe, Glacia, Drake) beaten first try with auto; next is the Champion. Party L61-72.
+- [10:39, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: HATTERENE:66 RAICHU_ALOLA:63 MEDICHAM:69 CHIMECHO:69 LATIAS:61 GRUMPIG:74. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71.
+- [10:44, 8 badges, EverGrandeCity_HallOfFame] Hall of Fame reached: Wallace beaten first try. Run complete; review filed. Pressing past THE END.
+- [10:45, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached, whole-game review filed. Nothing left to do.

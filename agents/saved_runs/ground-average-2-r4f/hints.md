@@ -1,0 +1,2 @@
+- [5:40, 6 badges, LilycoveCity] Team Aqua hideout in north-east of Lilycove City: which cave/route is it, and how do I get in?
+- [6:22, 6 badges, MossdeepCity_Gym] Mossdeep Gym (Tate and Liza): the route inside is a warp maze; go() keeps looping between the south corridor (15,34) and the door at (23,20), and I can't reach Tate and Liza's room.

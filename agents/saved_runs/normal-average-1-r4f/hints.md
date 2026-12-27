@@ -1,0 +1,1 @@
+- [6:27, 7 badges, MossdeepCity_PokemonCenter_1F] After Mossdeep, the next step: Steven's gift at his house in Mossdeep, then Sootopolis gym (Wallace) and Victory Road. Want to confirm the route from Mossdeep to Sootopolis and where Steven's house is.

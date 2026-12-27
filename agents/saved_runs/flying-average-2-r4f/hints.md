@@ -1,0 +1,1 @@
+- [7:29, 7 badges, SootopolisCity] Sootopolis Gym door is shut ('opens when Groudon and Kyogre are calmed'), Steven says he has never been to the Sky Pillar, and the quest log wants three trials before the Sky Pillar and a Skarmory near Mt Chimney's cable car. Where do I go next?

@@ -1,0 +1,4 @@
+- [0:33, 1 badges, Route104_MrBrineysHouse] Next says 'There is trouble in RUSTBORO CITY' after the Stone Badge; where do I go and who do I talk to?
+- [5:24, 6 badges, MossdeepCity_Gym] Mossdeep Gym maze of statues and warp doors: how do I reach the twins Tate and Liza (the gym leaders)? The go tool keeps looping back to the entrance.
+- [6:44, 7 badges, MagmaHideout_1F] How to beat the Kommo-o guarding Magma Hideout 1F (trial 3, Sky Pillar): it one-shots my Lv50-58 team with Outrage, Dragon Claw and Drain Punch, and drains back to full.
+- [7:13, 8 badges, MauvilleCity_PokemonCenter_1F] Where do the three legendary Pokémon of the Legends quest wait, and which are closest to Mauville for the Regirock/Regice/Registeel trio?

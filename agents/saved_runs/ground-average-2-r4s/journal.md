@@ -1,0 +1,75 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GROUND, starter SANDILE:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to CALVIN_1: POOCHYENA:5. Party: SANDILE:8.
+- [0:12, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to ALLEN: ZIGZAGOON:4 TAILLOW:3. Party: SANDILE:9.
+- [0:13, 0 badges, Route102] (auto) Caught: RALTS:5. Party: SANDILE:10.
+- [0:13, 0 badges, Route102] (auto) Caught: SANDSHREW:6. Party: SANDILE:10 SANDSHREW:6.
+- [0:14, 0 badges, Route102] (auto) Caught: DIGLETT:6. Party: SANDILE:11 SANDSHREW:6 DIGLETT:6.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SANDILE:14 SANDSHREW:11 DIGLETT:11. Theirs: LILEEP:9 GEODUDE:8 NOSEPASS:11.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SANDILE:15 SANDSHREW:12 DIGLETT:11.
+- [0:53, 1 badges, GraniteCave_1F] (auto) Caught: CUBONE:14. Party: SANDILE:19 SANDSHREW:16 DIGLETT:15 CUBONE:14.
+- [1:01, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SANDSHREW:17 DIGLETT:16 SANDILE:19 CUBONE:15. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:04, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:04, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SANDSHREW:17 DIGLETT:17 SANDILE:19 CUBONE:16.
+- [1:40, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: CUBONE:24 SANDSLASH:24 SANDILE:25 DIGLETT:23. Theirs: CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25.
+- [1:40, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: CUBONE:24 SANDSLASH:24 SANDILE:25 DIGLETT:23. Theirs: CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25.
+- [1:43, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:43, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: CUBONE:24 SANDSLASH:25 SANDILE:26 DIGLETT:24.
+- [2:14, 3 badges, MeteorFalls_1F_1R] (auto) Caught: WORMADAM_SANDY:25. Party: KROKOROK:29 SANDSLASH:28 DUGTRIO:26 CUBONE:27 WORMADAM_SANDY:25.
+- [2:43, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: KROKOROK:33 SANDSLASH:30 MAROWAK:30 WORMADAM_SANDY:27 DUGTRIO:29. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [2:46, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:46, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: KROKOROK:33 SANDSLASH:31 MAROWAK:31 WORMADAM_SANDY:27 DUGTRIO:29.
+- [2:54, 4 badges, Route111] (auto) Caught: GOLETT:30. Party: KROKOROK:34 SANDSLASH:32 MAROWAK:31 WORMADAM_SANDY:27 DUGTRIO:29 GOLETT:30.
+- [3:13, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GOLETT:30 SANDSLASH:33 MAROWAK:32 DUGTRIO:30 WORMADAM_SANDY:29 KROKOROK:35. Theirs: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:18, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34. Party: GOLETT:31 SANDSLASH:34 MAROWAK:33 DUGTRIO:31 WORMADAM_SANDY:30 KROKOROK:35.
+- [3:24, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: SANDSLASH:34 GOLETT:32 MAROWAK:33 DUGTRIO:31 WORMADAM_SANDY:30 KROKOROK:35. Theirs: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:24, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: SANDSLASH:34 GOLETT:32 MAROWAK:33 DUGTRIO:31 WORMADAM_SANDY:30 KROKOROK:35. Theirs: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:27, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:27, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: SANDSLASH:35 GOLETT:33 MAROWAK:34 DUGTRIO:32 WORMADAM_SANDY:31 KROKOROK:36.
+- [3:32, 5 badges, RusturfTunnel] (auto) Caught: MUDSDALE:34. Party: SANDSLASH:35 GOLETT:33 MAROWAK:34 DUGTRIO:32 WORMADAM_SANDY:31 KROKOROK:36.
+- [3:34, 5 badges, VerdanturfTown_PokemonCenter_1F] 5 badges. Caught guardian Mudsdale (trial 1/3 passed: Earth Plate, Master Ball), swapped for Dugtrio. Next: Weather Institute, Route 119.
+- [3:58, 5 badges, VerdanturfTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_MUDKIP: LAPRAS:29 MAREANIE:29 PSYDUCK:29 WARTORTLE:31. Party: KROKOROK:38 GOLETT:35 MAROWAK:36 WORMADAM_SANDY:33 MUDSDALE:36 SANDSLASH:38.
+- [4:26, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: MUDSDALE:38 GOLETT:38 MAROWAK:39 WORMADAM_SANDY:36 SANDSLASH:40 KROKOROK:39. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:30, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: MUDSDALE:38 GOLETT:38 MAROWAK:39 WORMADAM_SANDY:36 SANDSLASH:40 KROKOROK:40. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:30, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:30, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: MUDSDALE:38 GOLETT:38 MAROWAK:39 WORMADAM_SANDY:37 SANDSLASH:40 KROOKODILE:40.
+- [4:32, 6 badges, Route120] (auto) Caught: GABITE:36. Party: MUDSDALE:39 GOLETT:38 MAROWAK:40 WORMADAM_SANDY:37 SANDSLASH:41 KROOKODILE:40.
+- [5:19, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:25, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: KROOKODILE:49 GOLURK:45 SANDSLASH:48 MAROWAK:47 MUDSDALE:45 GABITE:41. Theirs: CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:27, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:27, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: KROOKODILE:50 GOLURK:46 SANDSLASH:49 MAROWAK:48 MUDSDALE:46 GABITE:42.
+- [6:51, 7 badges, SeafloorCavern_Room1] (auto) Caught: SWAMPERT:49. Party: KROOKODILE:54 GOLURK:48 SANDSLASH:51 MAROWAK:49 MUDSDALE:49 GABITE:43.
+- [6:53, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:47, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: STEELIX:51 SANDSLASH:54 KROOKODILE:57 MUDSDALE:51 GARCHOMP:51 SWAMPERT:49. Theirs: CORSOLA:50 CLAMPERL:48 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58.
+- [7:51, 7 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to JUAN_1: CORSOLA:50 CLAMPERL:48 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58. Party: STEELIX:52 SANDSLASH:54 KROOKODILE:57 MUDSDALE:52 GARCHOMP:52 SWAMPERT:49.
+- [7:53, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 2. Party: STEELIX:52 SANDSLASH:54 KROOKODILE:57 MUDSDALE:52 GARCHOMP:52 SWAMPERT:49. Theirs: CORSOLA:50 CLAMPERL:48 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58.
+- [7:53, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 2. Party: STEELIX_MEGA:52 SANDSLASH:54 KROOKODILE:57 MUDSDALE:52 GARCHOMP:52 SWAMPERT:49. Theirs: CORSOLA:50 CLAMPERL:48 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58.
+- [7:58, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:58, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: STEELIX:52 SANDSLASH:55 KROOKODILE:58 MUDSDALE:52 GARCHOMP:52 SWAMPERT:49.
+- [8:00, 8 badges, SootopolisCity_PokemonCenter_1F] Post-8-badge plan: face 3 legends (Cave of Origin in Sootopolis, 2 storm caves via Weather Institute scientist) and beat 4 gym rematches, then Victory Road.
+- [8:07, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SANDY_SHOCKS:50. Party: KROOKODILE:59 SANDSLASH:56 GARCHOMP:53 MUDSDALE:53 STEELIX:52 SWAMPERT:49.
+- [8:26, 8 badges, TerraCave_End] (auto) Caught: GROUDON:54. Party: GARCHOMP:55 SANDSLASH:58 STEELIX:54 MUDSDALE:55 SWAMPERT:51 KROOKODILE:61.
+- [8:58, 8 badges, MarineCave_End] (auto) Caught: ZYGARDE_50:55. Party: KROOKODILE:63 STEELIX:56 MUDSDALE:57 SWAMPERT:53 GARCHOMP:56 GROUDON:55.
+- [8:59, 8 badges, MarineCave_End] 3 legends done (Sandy Shocks, Groudon in team, Zygarde in PC). Now 4 gym rematches: Wattson, Flannery, Roxanne, Norman.
+- [9:20, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: STEELIX:57 KROOKODILE:64 MUDSDALE:58 SWAMPERT:53 GARCHOMP:56 GROUDON:56. Theirs: LANTURN:56 EMOLGA:56 EMOLGA:56 LANTURN:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:22, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:23, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: KROOKODILE:64 STEELIX:57 MUDSDALE:58 SWAMPERT:54 GARCHOMP:57 GROUDON:56. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:25, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:27, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: SWAMPERT:54 STEELIX:57 MUDSDALE:59 KROOKODILE:65 GARCHOMP:58 GROUDON:57. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:30, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:31, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: MUDSDALE:60 STEELIX:57 SWAMPERT:54 KROOKODILE:66 GARCHOMP:58 GROUDON:57. Theirs: DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:34, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:35, 8 badges, PetalburgCity_Gym] 4 rematches won (Wattson, Flannery, Roxanne, Norman); 3 legends done. Now: Victory Road -> Ever Grande League. 5 Bottle Caps in bag (Totem Den, one a day).
+- [9:54, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:18, 8 badges, EverGrandeCity] Beat May outside League. Now stocking revives in League hall then E4. Lead Garchomp/Krookodile; Mega Steelix in slot 2.
+- [10:20, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: MUDSDALE:66 STEELIX:62 SWAMPERT:59 KROOKODILE:70 GROUDON:61 GARCHOMP:62. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [10:23, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:24, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KROOKODILE:70 STEELIX:62 SWAMPERT:59 MUDSDALE:66 GROUDON:62 GARCHOMP:63. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [10:28, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:28, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: STEELIX:63 KROOKODILE:70 SWAMPERT:60 MUDSDALE:67 GROUDON:62 GARCHOMP:63. Theirs: BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69.
+- [10:32, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:33, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GARCHOMP:64 KROOKODILE:71 SWAMPERT:60 MUDSDALE:67 GROUDON:63 STEELIX:63. Theirs: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70.
+- [10:37, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:38, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GROUDON:64 KROOKODILE:71 SWAMPERT:61 MUDSDALE:68 GARCHOMP:64 STEELIX:63. Theirs: GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [10:40, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GROUDON:64 KROOKODILE:71 SWAMPERT:61 MUDSDALE:68 GARCHOMP:64 STEELIX:64. Theirs: GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [10:42, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Ground team beat Wallace and entered the Hall of Fame (about 10:42); review filed. Nothing left to do.

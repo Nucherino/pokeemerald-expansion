@@ -1,0 +1,2 @@
+- [7:00, 7 badges, SootopolisCity_PokemonCenter_1F] Sootopolis Gym door is shut; quest log still says climb Sky Pillar to top though I'm at the top (SkyPillar_Top). What triggers Groudon/Kyogre calming so the Gym opens?
+- [7:52, 8 badges, MossdeepCity_PokemonCenter_1F] Victory Road needs 3 legendary Pokemon faced and 4 gym leaders beaten again; I have 2 of 3 legends and 0 of 4 leaders. Where are the remaining legend and the leaders' rematch locations?

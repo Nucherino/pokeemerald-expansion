@@ -1,0 +1,102 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DARK, starter SCRAGGY:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Started: Scraggy (DARK/FIGHTING) starter. Beat rival May on Route 103 (she has Riolu). Got Pokedex, Dexnav, Exp Share, 5 Poke Balls. Monotype DARK: only catch Dark-type Pokemon (Dark-only). Next: see Dad in Petalburg Gym, then Route 104.
+- [0:15, 0 badges, Route104] (auto) Caught: NICKIT:6. Party: SCRAGGY:10 NICKIT:6.
+- [0:24, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SCRAGGY:13 NICKIT:11. Theirs: GEODUDE:8 AMAURA:9 NOSEPASS:11.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SCRAGGY:13 NICKIT:12.
+- [0:34, 1 badges, Route116] Took over at 0:26, Badge 1 (Stone) won. Team SCRAGGY L13, NICKIT L12. Plan: Route 116 / Rusturf Tunnel (Team Aqua thief), catch Dark-types only, then Mauville gym.
+- [0:40, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_MUDKIP: MAKUHITA:14 RIOLU:16. Party: NICKIT:15 SCRAGGY:15.
+- [0:40, 1 badges, RustboroCity_PokemonCenter_1F] LOSS to MAY (Route 104) with Makuhita L14 + Riolu. Scraggy & Nickit both fell to Fighting moves (Dark resists Fighting, Fighting hits Dark/Fighting hard). Team only 2 Pokemon L15. Plan: catch more Dark types (Poochyena, Murkrow, Stunky, Sneasel), train up, avoid Fighting-heavy fights. Devon Parts delivered to Devon? got POKENAV, Letter.
+- [0:43, 1 badges, Route104] (auto) Caught: PURRLOIN:12. Party: NICKIT:16 SCRAGGY:16 PURRLOIN:12.
+- [0:51, 1 badges, RustboroCity_PokemonCenter_1F] Took over at 0:51: Rustboro healed. Team PURRLOIN L13, SCRAGGY L16, THIEVUL L18 (Nickit evolved). Need 3 more Dark types. Next: Mr Briney to Dewford (Brawly). Catch Poochyena/Murkrow/Sneasel/Stunky/Sableye/Carvanha on the way.
+- [1:01, 1 badges, DewfordTown] Took over 0:58 at Route104 Briney's house; sailed to DEWFORD (Brawly next). Team THIEVUL L18, SCRAGGY L17, PURRLOIN L13. Registered DAD in PokeNav. Need more levels + Dark catches before Brawly.
+- [1:08, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SCRAGGY:18 PURRLOIN:15 THIEVUL:19. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:09, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SCRAGGY:18 PURRLOIN:15 THIEVUL:19. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:11, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15. Party: SCRAGGY:18 PURRLOIN:15 THIEVUL:20.
+- [1:29, 1 badges, PetalburgCity_PokemonCenter_1F] [1:30, 1 badge, PetalburgCity PC] Lost to Brawly at Dewford (Makuhita L15 Force Palm wrecked Dark team). Grinded on Route 104: Thievul L22, Scraggy L21, Purrloin L19 (Facade TM34 taught to Purrloin). Healed. Next: rematch Brawly at Dewford (Gym). Dark types take 2x from Fighting; Facade/Normal for neutral hits. Route104 at (21,57) had no wild encounters.
+- [1:31, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: THIEVUL:22 PURRLOIN:19 SCRAGGY:21. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:32, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: THIEVUL:22 PURRLOIN:19 SCRAGGY:21. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:33, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:33, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: THIEVUL:22 PURRLOIN:19 SCRAGGY:21.
+- [1:34, 2 badges, DewfordTown_Gym] [1:35, 2 badges, DewfordTown_Gym] Won Badge 2 (Knuckle) vs Brawly on try 2 with Thievul L22, Scraggy L21, Purrloin L19. Got TM44 Bulk Up. Next: Route 104 / Briney back toward Mauville or Rusturf; Team needs Dark catches and levels before Wattson/Mauville.
+- [1:36, 2 badges, GraniteCave_1F] (auto) Caught: ZIGZAGOON_GALAR:18. Party: THIEVUL:22 PURRLOIN:19 SCRAGGY:21 ZIGZAGOON_GALAR:18.
+- [1:37, 2 badges, GraniteCave_1F] [1:40, 2 badges, GraniteCave_1F] Got TM42 Knock Off (taught to Thievul over Beat Up). Stevens letter delivered. Caught ZIGZAGOON_GALAR L18 (Dark/Normal, a valid Dark-monotype catch). Team: Thievul 22, Scraggy 21, Purrloin 19, Zigzagoon-Galar 18. Next: more Dark catches, then Mauville (Wattson).
+- [1:47, 2 badges, SlateportCity_OceanicMuseum_2F] [1:47, 2 badges, SlateportCity_OceanicMuseum_2F] Stern's Devon parts delivered (Team Aqua grunts beaten with Scraggy Low Kick/Facade; Archie met). Route 110 open. Team: Thievul L23, Scraggy L22, Liepard L20, Zigzagoon-Galar L19. Next: Wattson at Mauville (3rd badge). Catch Dark types (Poochyena, Murkrow, Sneasel) on the way.
+- [2:10, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: LIEPARD:25 LINOONE_GALAR:24 THIEVUL:26 SCRAGGY:26. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:13, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:13, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: LIEPARD:26 LINOONE_GALAR:25 THIEVUL:26 SCRAGGY:26.
+- [2:13, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo) won vs Wattson with auto; Liepard fainted, Scraggy paralyzed. Got TM41 Volt Switch. Next: heal, catch Dark types, Rusturf Tunnel guardian Drapion (Route 116), Route 118 totem.
+- [2:23, 3 badges, RusturfTunnel] Rusturf Tunnel guardian Drapion (Poison/Dark) passed: now have DRAPION L27 (Dark monotype valid), Dread Plate, Master Ball. Two more guardians wait further on. Party: Liepard 27, Linoone-Galar 25, Thievul 28, Scraggy 27, Drapion 27. Heal next.
+- [3:13, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DRAPION:30 LINOONE_GALAR:30 SCRAGGY:31 LIEPARD:31 THIEVUL:33. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:16, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: DRAPION:30 LINOONE_GALAR:30 SCRAGGY:31 LIEPARD:31 THIEVUL:34.
+- [3:19, 3 badges, Route112] (auto) Caught: MALAMAR:30. Party: DRAPION:31 LINOONE_GALAR:31 SCRAGGY:32 LIEPARD:31 THIEVUL:34 MALAMAR:30.
+- [3:20, 3 badges, Route112] Lost to Flannery 1st try (Fire team: Ponyta31 Camerupt31 Numel29 Slugma29 Torkoal33). Taught Rock Tomb to Drapion (replaced Pin Missile) and Dig to Linoone-Galar (replaced Snarl). Caught MALAMAR L30 (Dark/Psychic). Training on Route 112 to ~L34 before Flannery rematch. Team: Linoone-G 31, Drapion 31, Scraggy 32, Liepard 31, Thievul 34, Malamar 30.
+- [3:23, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: THIEVUL:34 DRAPION:31 SCRAGGY:32 LIEPARD:31 LINOONE_GALAR:31 MALAMAR:30. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:26, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:26, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: THIEVUL:34 DRAPION:31 SCRAGGY:33 LIEPARD:32 LINOONE_GALAR:31 MALAMAR:30.
+- [3:26, 4 badges, LavaridgeTown_Gym_1F] Badge 4 (Heat) won vs Flannery with auto after healing; Thievul, Drapion, Linoone-Galar fainted but won in 13 turns. Got TM99 Overheat. Party around L31-34. Next: heal, Route 118 totem / Fortree (Winona).
+- [3:39, 4 badges, Route116] (auto) Caught: POOCHYENA:17. Party: THIEVUL:35 DRAPION:32 SCRAGGY:33 LIEPARD:32 MALAMAR:31 LINOONE_GALAR:32.
+- [3:44, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MALAMAR:31 DRAPION:32 SCRAGGY:34 LIEPARD:33 LINOONE_GALAR:32 THIEVUL:35. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:49, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: MALAMAR:31 DRAPION:33 SCRAGGY:34 LIEPARD:33 LINOONE_GALAR:32 THIEVUL:36.
+- [3:58, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: DRAPION:34 SCRAGGY:35 MALAMAR:33 LIEPARD:34 LINOONE_GALAR:33 THIEVUL:37. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:02, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:02, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DRAPION:34 SCRAGGY:35 MALAMAR:33 LIEPARD:35 LINOONE_GALAR:34 THIEVUL:37.
+- [4:03, 5 badges, PetalburgCity_PokemonCenter_1F] Session resumed at 5 badges (Petalburg Wally's house, 4:03). Party: Drapion L34, Scraggy L35, Malamar L33, Liepard L35, Linoone-Galar L34, Thievul L37. Next: Team Aqua at Weather Institute (Route 119 top floor, admin Shelly).
+- [4:44, 5 badges, Route120] (auto) Caught: GRIMER_ALOLA:34. Party: DRAPION:37 SCRAGGY:38 MALAMAR:37 LIEPARD:38 THIEVUL:41 OBSTAGOON:37.
+- [4:59, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DRAPION:39 SCRAFTY:39 MALAMAR:39 LIEPARD:39 THIEVUL:42 OBSTAGOON:39. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:03, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:03, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DRAPION:39 SCRAFTY:39 MALAMAR:40 LIEPARD:40 THIEVUL:43 OBSTAGOON:40.
+- [5:03, 6 badges, FortreeCity_Gym] [4:57+, 6 badges] Won FEATHER badge vs Winona (auto, 26 turns; Drapion+Malamar fainted). Got TM92 Brave Bird, Devon Scope (Steven), HM02 Fly (May), Scrafty (Scraggy evolved), Obstagoon (Linoone-Galar evolved). Caught Grimer-Alola L34 (in PC box 1, party full). Party: Drapion L39 (Cross Poison), Scrafty L39, Malamar L39 (Foul Play), Liepard L39, Thievul L42, Obstagoon L39. Next: Mt. Pyre / Team Magma? Check state Next. Heal at Fortree center.
+- [5:34, 6 badges, MtPyre_Summit] [5:35, 6 badges, Mt Pyre summit] Beat Archie (Aqua took Red Orb), got Magma Emblem. Party: Drapion L42, Scrafty L42 (Crunch learned), Malamar L42, Thievul L46 (Foul Play), Liepard L41, Obstagoon L43. Obstagoon needed healing. Next: Mossdeep (sea route).
+- [5:47, 6 badges, LavaridgeTown_PokemonCenter_1F] Resumed at 6 badges, Route112 cable car station (5:46). Party: Drapion L42, Scrafty L44, Malamar L43, Thievul L47, Liepard L43, Obstagoon L44. Next per state: cable car up Mt Chimney, walk down Jagged Pass, stop Maxie in Magma hideout (lowest floor), then Mossdeep.
+- [5:48, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:49, 6 badges, MagmaHideout_2F_1R] (auto) Caught: SNEASEL:42. Party: DRAPION:43 SCRAFTY:44 MALAMAR:43 THIEVUL:47 LIEPARD:43 OBSTAGOON:44.
+- [6:05, 6 badges, MagmaHideout_4F] [6:05] Beat Magma hideout; Maxie defeated (Mightyena, Crobat, Weezing, Camerupt). Thievul L49 Foul Play MVP. Party: Obstagoon L45, Scrafty L46, Malamar L44, Thievul L49, Liepard L44, Drapion L44. Caught Sneasel (in PC box1). Next: heal, then Mossdeep via Surf.
+- [6:21, 6 badges, Route121] (auto) Caught: SPIRITOMB:42. Party: DRAPION:44 SCRAFTY:46 MALAMAR:45 THIEVUL:49 LIEPARD:45 OBSTAGOON:46.
+- [6:46, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DRAPION:47 SCRAFTY:49 MALAMAR:46 THIEVUL:51 LIEPARD:47 OBSTAGOON:47. Theirs: CLAYDOL:49 MEDICHAM:50 GRUMPIG:49 GARDEVOIR:50 LUNATONE:53 SOLROCK:53.
+- [6:50, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_1: CLAYDOL:49 MEDICHAM:50 GRUMPIG:49 GARDEVOIR:50 LUNATONE:53 SOLROCK:53. Party: DRAPION:48 SCRAFTY:49 MALAMAR:47 THIEVUL:52 LIEPARD:47 OBSTAGOON:48.
+- [6:54, 6 badges, Route124] (auto) Caught: QWILFISH_HISUI:42. Party: DRAPION:48 SCRAFTY:49 MALAMAR:47 THIEVUL:52 OBSTAGOON:48 SPIRITOMB:42.
+- [6:54, 6 badges, Route124] [6:50, 6 badges, Mossdeep] Lost 1st try vs Tate&Liza (Claydol49, Medicham50, Grumpig49, Gardevoir50, Lunatone53, Solrock53). Our team L47-52, need ~L53+. Swapped Liepard->Spiritomb L42 (Liepard in PC). Caught Qwilfish-Hisui L42 (PC box1). Route124 wild too weak (L25-36). Next: find L45-50 wild areas (Route 127/128/131) or trainers, then rematch Tate&Liza.
+- [7:21, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: DRAPION:50 SCRAFTY:51 MALAMAR:49 THIEVUL:54 SPIRITOMB:44 OBSTAGOON:50. Theirs: CLAYDOL:49 MEDICHAM:50 GRUMPIG:49 GARDEVOIR:50 LUNATONE:53 SOLROCK:53.
+- [7:25, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:25, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DRAPION:51 SCRAFTY:52 MALAMAR:49 THIEVUL:55 SPIRITOMB:46 OBSTAGOON:51.
+- [7:26, 7 badges, MossdeepCity_PokemonCenter_1F] [7:20, 7 badges, Mossdeep] Won MIND badge vs Tate&Liza after leveling on Routes 127-131 trainers (surf-only trainers, great XP). Party: Drapion L51, Scrafty L52, Malamar L49, Thievul L55, Spiritomb L46 (Shadow Ball), Obstagoon L51. Got TM45 Calm Mind. Next: Karen says Sharpedo guards Abandoned Ship (Route 108) - beat or catch and bring back the item. Then Sootopolis (Dive now usable via Mind badge) and Wallace gym.
+- [7:36, 7 badges, MossdeepCity_PokemonCenter_1F] [7:35, 7 badges, Mossdeep Space Center] Stopped Team Magma raid: beat grunts + Maxie (double battle with Steven, Metang partner). Thievul fainted in the fight, healed at Mossdeep PC. Next: visit Steven at his house in Mossdeep for a gift, then Mossdeep/Sootopolis, Elite Four.
+- [7:39, 7 badges, SeafloorCavern_Room1] (auto) Caught: UMBREON:49. Party: DRAPION:52 SCRAFTY:52 MALAMAR:50 THIEVUL:56 SPIRITOMB:46 OBSTAGOON:51.
+- [7:39, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:00, 7 badges, CaveOfOrigin_B1F] [8:00, 7 badges, CaveOfOrigin_B1F] Met Steven (Sootopolis) and Wallace. Sky Pillar trials: 1 of 3 (next Sharpedo at Abandoned Ship, Route 108). Party: Drapion L53, Scrafty L53, Malamar L51, Thievul L58 (Dread Plate), Spiritomb L47, Obstagoon L53. Mossdeep Steven's house was empty (fine). Next: Sky Pillar.
+- [8:20, 7 badges, DewfordTown_PokemonCenter_1F] [Dewford PC] 7 badges. Sharpedo L53 now holds SHARPEDONITE (mega). Healed. Next: Sky Pillar trial 3 = Grenninja at SeafloorCavern_Entrance; then Sky Pillar. Party: Obstagoon54 Scrafty54 Malamar52 Drapion53 Thievul59(Dread Plate) Sharpedo53.
+- [8:31, 7 badges, MossdeepCity_PokemonCenter_1F] [Mossdeep PC] Sky Pillar trials 3/3 PASSED: got Poke Flute, Master Ball. Greninja (L54) joined; swapped in for Obstagoon (Obstagoon now in PC). Party: Scrafty55 Malamar52 Drapion53 Thievul59 Sharpedo53(mega, Sharpedonite) Greninja54. Next: Sky Pillar.
+- [8:38, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: SCRAFTY:55 MALAMAR:52 DRAPION:54 THIEVUL:59 SHARPEDO:53 GRENINJA:54. Theirs: CRAWDAUNT:56 LUDICOLO:56 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57.
+- [8:40, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:40, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: SCRAFTY:57 MALAMAR:53 DRAPION:54 THIEVUL:60 SHARPEDO:54 GRENINJA:54.
+- [8:40, 8 badges, SootopolisCity_Gym_1F] [Sootopolis] Got RAIN badge (8/8) from Juan (auto, won with Scrafty etc). Got HM07 Waterfall, TM95 Hydro Pump. Next: League needs 3 legendaries (Cave of Origin etc.) + 4 gym leaders rematch vouch. Check state Next.
+- [9:28, 8 badges, IslandCave] (auto) Caught: WO_CHIEN:52. Party: GRENINJA:58 MALAMAR:56 DRAPION:57 THIEVUL:63 SHARPEDO:56 SCRAFTY:60.
+- [9:28, 8 badges, IslandCave] [9:28, 8 badges, IslandCave] Legend 2/3: caught WO_CHIEN (Dark/Grass, L52) with Master Ball; it's in PC BOX1 (party full). Next legend: Desert Ruins Route 111 or Ancient Tomb Route 120 (Regis). Then 4 gym leader rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan). Master Balls left: 2.
+- [9:37, 8 badges, DesertRuins] (auto) Caught: CHI_YU:51. Party: GRENINJA:59 MALAMAR:57 DRAPION:58 THIEVUL:64 SHARPEDO:57 SCRAFTY:61.
+- [9:37, 8 badges, DesertRuins] Legend 3/3 done: caught CHI_YU (Master Ball, L51, Dark/Fire) on Desert Ruins (rock-smash the wall north of the door via menu). Victory Road needs 4 gym leader rematches: plan Flannery (Lavaridge), Wattson (Mauville), Roxanne (Rustboro), Winona or Norman. Party full; Wo-Chien and Chi-Yu in PC BOX1.
+- [9:38, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: GRENINJA:59 MALAMAR:57 DRAPION:58 THIEVUL:64 SHARPEDO:57 SCRAFTY:61. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:41, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:42, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GRENINJA:59 MALAMAR:58 DRAPION:58 THIEVUL:65 SHARPEDO:57 SCRAFTY:62. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:46, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:47, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: GRENINJA:59 MALAMAR:59 DRAPION:59 THIEVUL:65 SHARPEDO:58 SCRAFTY:62. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:50, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:51, 8 badges, RustboroCity_PokemonCenter_1F] Rematch Roxanne done (3/4 vouched after Flannery, Wattson, Roxanne). Auto battle: Greninja, Thievul, Sharpedo fainted but won. Next: one more rematch (Norman Petalburg or Brawly Dewford or Winona Fortree), then Victory Road. Healed at Rustboro.
+- [9:51, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: GRENINJA:59 MALAMAR:60 DRAPION:59 THIEVUL:66 SHARPEDO:58 SCRAFTY:63. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:54, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:55, 8 badges, PetalburgCity_PokemonCenter_1F] Norman rematch won: 4/4 gym leader vouches (Flannery, Wattson, Roxanne, Norman). Healed at Petalburg. Next: Victory Road / League.
+- [10:12, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:37, 8 badges, EverGrandeCity_PokemonLeague_1F] Victory Road cleared; League hall reached. Bought 10 Revive + 6 Full Restore at league shop. Heal done. Party: Thievul L71, Malamar L66, Greninja L63, Sharpedo L61 (mega), Scrafty L68, Drapion L65. Next: Elite Four then Champion.
+- [10:37, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: THIEVUL:71 MALAMAR:66 GRENINJA:63 SHARPEDO:61 SCRAFTY:68 DRAPION:65. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [10:40, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:40, 8 badges, EverGrandeCity_SidneysRoom] [10:4x, 8 badges, EverGrandeCity_SidneysRoom] Sidney beaten (auto, 12 turns, team fully healed). Next: Phoebe, Glacia, Drake, then Champion Wallace/Steven.
+- [10:40, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: THIEVUL:71 MALAMAR:66 GRENINJA:64 SHARPEDO:62 SCRAFTY:69 DRAPION:66. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [10:44, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:44, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: THIEVUL:71 MALAMAR:67 GRENINJA:64 SHARPEDO:62 SCRAFTY:69 DRAPION:66. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [10:47, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:48, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: THIEVUL:72 MALAMAR:68 GRENINJA:65 SHARPEDO:63 SCRAFTY:70 DRAPION:67. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 DRAGONITE:66 SALAMENCE:69.
+- [10:52, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:52, 8 badges, EverGrandeCity_DrakesRoom] [10:5x, 8 badges, EverGrandeCity_DrakesRoom] Elite Four Sidney, Phoebe, Glacia, Drake all beaten by auto with team fully healed between rooms. Next: Champion (Steven/Wallace).
+- [10:52, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: THIEVUL:72 MALAMAR:69 GRENINJA:66 SHARPEDO:63 SCRAFTY:71 DRAPION:68. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [10:56, 8 badges, EverGrandeCity_HallOfFame] [10:56, 8 badges, EverGrandeCity_HallOfFame] CHAMPION reached: Wallace beaten by auto, Hall of Fame entered, credits done. Game goal achieved. Remaining optional: rematches with Wally and Gym leaders. Review filed (8/10).
+- [10:56, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Champion reached and Hall of Fame entered (8 badges, 10:56 play time). Team: Thievul L72, Malamar L69, Greninja L66, Sharpedo L64, Scrafty L71, Drapion L68. Review filed (8/10). Rematches with Wally and the Gym leaders remain optional.

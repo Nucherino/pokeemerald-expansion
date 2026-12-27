@@ -1,0 +1,1 @@
+- [6:56, 6 badges, MossdeepCity_Gym] Mossdeep Gym (Tate and Liza) is a maze of trick house statues and teleport tiles; I can't find the route to the Gym Leader room. The go walker keeps looping.

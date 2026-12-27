@@ -1,0 +1,3 @@
+- [5:25, 6 badges, SlateportCity_SternsShipyard_1F] Quest says CAPT. STERN needs me at the HARBOR, the big building in the north-east of Slateport, but I can't find Stern in Sterns Shipyard (1F and 2F talk to scientists only) and no sea path is open to the NE.
+- [8:59, 8 badges, CaveOfOrigin_B1F] Cave of Origin B1F: the centre (around 8-10, 8-12) is blocked by rock formations I can't pass on foot; where is the legendary and how do I get in (Strength? Rock Smash?)
+- [9:29, 8 badges, Route125] Victory Road needs 3 legendary Pokémon faced; 2 of 3 done. Where are the remaining legends (Regis in sealed ruins needing Dig/puzzle, or storm caves?) and how do I reach them?

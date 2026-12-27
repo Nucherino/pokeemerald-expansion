@@ -1,0 +1,1 @@
+- [5:54, 6 badges, SlateportCity_Harbor] After the Team Aqua submarine theft at Slateport Harbor (Archie left, Captain Stern is still talking), what do I do next to reach Mossdeep by sea?

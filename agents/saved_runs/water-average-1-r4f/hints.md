@@ -1,0 +1,1 @@
+- [7:49, 8 badges, Route125] Scientist at Weather Institute says rain over Route 125 and to SURF there and DIVE at the dark water; I dove at the Route 125 dive exit and only reached a small underwater room with the Marine Cave door, no legend found. Where exactly is the dark patch?

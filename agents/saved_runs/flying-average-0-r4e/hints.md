@@ -1,0 +1,2 @@
+- [0:50, 1 badges, RustboroCity_PokemonCenter_1F] Next step says 'There is trouble in RUSTBORO CITY, walk by Roxanne's gym before you set off for Dewford Town'; unclear what the trouble is or where to go.
+- [8:38, 8 badges, Route119_WeatherInstitute_2F] Victory Road needs 3 legendary Pokémon faced; I have 2 of 3 (Tornadus, Articuno). Where is the third legendary, and what is the LEGENDS quest log entry saying? I am at the Route 119 Weather Institute.

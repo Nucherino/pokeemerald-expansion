@@ -1,0 +1,115 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type WATER, starter SQUIRTLE:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Started as Squirtle (water monotype). Got Pokedex, Dexnav, Exp Share, 5 Poke Balls from rival May. Beat May on Route 103. Next: visit father at Petalburg Gym, then Route 104. Need to catch more WATER types.
+- [0:16, 0 badges, Route104] (auto) Caught: MARILL:7. Party: SQUIRTLE:12 MARILL:7.
+- [0:19, 0 badges, PetalburgWoods] (auto) Caught: PSYDUCK:9. Party: SQUIRTLE:13 MARILL:9 PSYDUCK:9.
+- [0:20, 0 badges, PetalburgCity_PokemonCenter_1F] Team: Squirtle L13, Marill L9 (Water/Fairy), Psyduck L9 caught in Petalburg Woods. Heading to Rustboro for Roxanne gym. Need more water catches.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SQUIRTLE:14 MARILL:11 PSYDUCK:10. Theirs: LILEEP:9 GEODUDE:8 NOSEPASS:11.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SQUIRTLE:15 MARILL:12 PSYDUCK:11.
+- [0:27, 1 badges, RustboroCity_Gym] Badge 1 (Stone, Roxanne) earned. Team: Squirtle L15, Marill L12, Psyduck L11. TM06 Rock Tomb. Next: heal, then continue to Mauville/Dewford route for more water catches and gym 2 (Wattson/Flannery per story).
+- [0:40, 1 badges, RustboroCity_DevonCorp_3F] [0:40, 1 badge, RustboroCity_DevonCorp] Recovered Devon Parts from Team Aqua grunt in Rusturf Tunnel, delivered to Mr Stone; got POKENAV and Letter. Team: Wartortle L18, Marill L15, Psyduck L13. Next: Mr Briney (cottage on Route 104) sails us to Dewford for Brawly gym.
+- [0:48, 1 badges, DewfordTown] [0:48, 1 badge, DewfordTown] Briney sailed us to Dewford. Team: Psyduck L14, Marill L16, Wartortle L18. Next: catch water types on Routes 105/106/108 (Tentacool, Wingull, Luvdisc...), then Brawly gym (Fighting). Heal first.
+- [0:53, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: PSYDUCK:17 MARILL:17 WARTORTLE:19. Theirs: SCRAGGY:14 CROAGUNK:14 MACHOP:13 MAKUHITA:16.
+- [0:55, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [0:55, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: PSYDUCK:18 AZUMARILL:18 WARTORTLE:19.
+- [0:55, 2 badges, DewfordTown_Gym] [0:55, 2 badges, DewfordTown_Gym] Beat Brawly (Knuckle badge). Marill evolved into AZUMARILL L18. Team: Psyduck L18 (learned Zen Headbutt), Azumarill L18, Wartortle L19. Got TM44 Bulk Up. Next: Steven letter (Dewford/Mossdeep?), Route 104 Briney package to Slateport, Route 105/108 water catches need Surf. Heal at a Pokemon Center next.
+- [0:58, 2 badges, GraniteCave_1F] (auto) Caught: SURSKIT:15. Party: PSYDUCK:19 AZUMARILL:18 WARTORTLE:19 SURSKIT:15.
+- [1:00, 2 badges, DewfordTown_PokemonCenter_1F] [0:59, 2 badges, GraniteCave_StevensRoom] Resumed run. Team: Psyduck L19, Azumarill L18, Wartortle L19, Surskit L15. Next: deliver Devon Goods to Capt. Stern in Slateport (ask Dock at Stern's Shipyard). Healing first.
+- [1:20, 2 badges, MauvilleCity_PokemonCenter_1F] [1:20, 2 badges, MauvilleCity] Delivered Devon goods to Stern (Team Aqua fight in Oceanic Museum won; Archie appeared, story). Got Dowsing Machine from May (rival). Team: Psyduck L23, Azumarill L23, Wartortle L23, Surskit L20. Next: Wattson gym (Electric; our water types weak to Electric/Grass). Need 2 more water catches (Route 110 had Tentacool/Wailmer trainers, no catch yet).
+- [1:33, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: PSYDUCK:25 AZUMARILL:25 MASQUERAIN:23 WARTORTLE:25. Theirs: JOLTIK:20 CHARJABUG:20 ELECTRIKE:22 MANECTRIC:25.
+- [1:36, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:36, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: PSYDUCK:25 AZUMARILL:25 MASQUERAIN:25 WARTORTLE:25.
+- [1:36, 3 badges, MauvilleCity_Gym] [1:35, 3 badges, MauvilleCity_Gym] Beat Wattson (Dynamo badge), TM41 Volt Switch. Team: Psyduck L25, Azumarill L25, Masquerain L23, Wartortle L25. Next: heal, then Meteor Falls guardian Azumarill (Route 114) / Totem den Route 118 / water catches; Fortree gym (Flannery? Norman later).
+- [2:00, 3 badges, Route113] (auto) Caught: ARAQUANID:25. Party: MASQUERAIN:28 AZUMARILL:29 PSYDUCK:27 WARTORTLE:28 ARAQUANID:25.
+- [2:11, 3 badges, MeteorFalls_1F_1R] (auto) Caught: AZUMARILL:28. Party: MASQUERAIN:30 AZUMARILL:30 PSYDUCK:28 WARTORTLE:29 ARAQUANID:26 AZUMARILL:28.
+- [2:12, 3 badges, FallarborTown_PokemonCenter_1F] Resumed at Meteor Falls 1F, 3 badges, team Masquerain L30, Azumarill L30 & L28, Psyduck L28, Wartortle L29, Araquanid L26. Plan: heal, then Route 112 cable car / Team Magma at Mt. Chimney, then Lavaridge gym.
+- [2:31, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: AZUMARILL:30 AZUMARILL:32 PSYDUCK:30 WARTORTLE:31 MASQUERAIN:31 ARAQUANID:29. Theirs: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [2:35, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:35, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: AZUMARILL:30 AZUMARILL:32 PSYDUCK:30 WARTORTLE:31 MASQUERAIN:32 ARAQUANID:30.
+- [2:36, 4 badges, LavaridgeTown_PokemonCenter_1F] [2:40, 4 badges] Beat Flannery (Heat badge, TM99 Overheat). Team: Azumarill L32, Azumarill L30, Psyduck L30, Wartortle L31, Masquerain L32 (Air Slash), Araquanid L30. Maxie beaten on Mt Chimney (Team Magma); Tabitha too. Next: Fortree gym (Winona is Flying; Fortree is Route 120s area) / Mossdeep / Route 119 etc. Check state Next.
+- [2:40, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: ARAQUANID:30 AZUMARILL:33 PSYDUCK:31 WARTORTLE:31 MASQUERAIN:32 AZUMARILL:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [2:44, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: ARAQUANID:30 AZUMARILL:33 PSYDUCK:31 WARTORTLE:32 MASQUERAIN:33 AZUMARILL:32.
+- [2:48, 4 badges, Route104] (auto) Caught: POLIWHIRL:30. Party: AZUMARILL:34 ARAQUANID:31 PSYDUCK:32 WARTORTLE:32 MASQUERAIN:33 AZUMARILL:32.
+- [2:51, 4 badges, PetalburgCity_PokemonCenter_1F] [2:50, 4 badges, Petalburg PokemonCenter] Caught Poliwhirl (went to PC box, party full). Trained Azumarill to L35, healed. Plan: re-challenge Norman at Petalburg Gym (lost before to Slaking L34 etc.), Azumarill lead. Interview answered: I did not witness Maxie fight this session.
+- [2:52, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: AZUMARILL:35 ARAQUANID:31 PSYDUCK:32 WARTORTLE:33 MASQUERAIN:33 AZUMARILL:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [2:57, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: AZUMARILL:35 ARAQUANID:32 GOLDUCK:33 WARTORTLE:34 MASQUERAIN:34 AZUMARILL:33.
+- [2:58, 4 badges, Route104] (auto) Caught: WINGULL:24. Party: AZUMARILL:35 ARAQUANID:32 GOLDUCK:33 WARTORTLE:34 MASQUERAIN:34 AZUMARILL:33.
+- [3:07, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 3. Party: AZUMARILL:37 ARAQUANID:33 GOLDUCK:33 WARTORTLE:35 MASQUERAIN:35 AZUMARILL:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:11, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 3. Party: AZUMARILL:37 ARAQUANID:34 GOLDUCK:33 WARTORTLE:35 MASQUERAIN:35 AZUMARILL:35. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:11, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:11, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: AZUMARILL:38 ARAQUANID:34 GOLDUCK:33 BLASTOISE:36 MASQUERAIN:36 AZUMARILL:35.
+- [3:13, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Balance) won vs Norman on 4th try after 3 losses (Slaking L34). Got HM03 Surf, Vs Seeker, TM34 Facade. Blastoise (ex-Wartortle) L36, Azumarill L38, Masquerain L36, Araquanid, Goldduck, Psyduck area. Next: Fortree Gym (Winona, flying). Filed review 6/10 and ui on start menu.
+- [3:47, 5 badges, Route119] (auto) Caught: PELIPPER:34. Party: AZUMARILL:40 ARAQUANID:37 GOLDUCK:37 BLASTOISE:38 AZUMARILL:39 MASQUERAIN:39.
+- [4:11, 5 badges, FortreeCity_PokemonCenter_1F] [Run water-average-0-r4f] Took over at Fortree Gym with 5 badges. Party: Masquerain L41, Araquanid L40 (fainted, healing), Goldduck L39, Blastoise L42, Azumarill L41, Azumarill L43. Next: Winona (Fortree Gym, flying). Heal first, then challenge.
+- [4:12, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: MASQUERAIN:41 ARAQUANID:40 GOLDUCK:39 BLASTOISE:42 AZUMARILL:41 AZUMARILL:43. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [4:17, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:17, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: MASQUERAIN:42 ARAQUANID:41 GOLDUCK:40 BLASTOISE:42 AZUMARILL:42 AZUMARILL:44.
+- [4:18, 6 badges, FortreeCity_PokemonCenter_1F] [Run water-average-0-r4f] Badge 6 (Feather) won vs Winona. Party: Masquerain L42, Araquanid L41, Goldduck L40 (Hydro Pump), Blastoise L42, Azumarill L42, Azumarill L44. Got TM92 Brave Bird. Next: Mt. Pyre summit (via Route 122) to unblock the sea to Mossdeep (Surf is available).
+- [4:22, 6 badges, Route120] (auto) Caught: INTELEON:40. Party: MASQUERAIN:42 ARAQUANID:41 GOLDUCK:40 BLASTOISE:42 AZUMARILL:43 AZUMARILL:45.
+- [4:38, 6 badges, Route122] (auto) Caught: KRABBY:33. Party: MASQUERAIN:44 ARAQUANID:43 GOLDUCK:41 BLASTOISE:44 AZUMARILL:44 AZUMARILL:46.
+- [4:42, 6 badges, FortreeCity_PokemonCenter_1F] [4:45, 6 badges, MtPyre_Summit] Got MAGMA_EMBLEM from Archie (Archie took Red Orb). Next: cable car on Mt Chimney, walk down Jagged Pass, Magma hideout lowest floor to stop Maxie. Team: Masquerain L44, Araquanid L43, Goldduck L41, Blastoise L44, Azumarill L44, Azumarill L46.
+- [4:46, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:00, 6 badges, LavaridgeTown_PokemonCenter_1F] [5:00, 6 badges, LavaridgeTown_PokemonCenter] Beat Maxie at Magma Hideout bottom (25 turns; Azumarill/Goldduck/Blastoise fainted, Mightyena/Crobat/Camerupt). Next: Capt. Stern at Slateport harbor, then sea to Mossdeep.
+- [5:33, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: MASQUERAIN:47 ARAQUANID:46 GOLDUCK:45 BLASTOISE:47 AZUMARILL:47 AZUMARILL:51. Theirs: CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51.
+- [5:36, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [5:36, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: MASQUERAIN:49 ARAQUANID:47 GOLDUCK:46 BLASTOISE:48 AZUMARILL:48 AZUMARILL:52.
+- [5:37, 7 badges, MossdeepCity_Gym] [5:31, 7 badges, MossdeepCity_Gym] Badge 7 (Mind) won vs Tate&Liza. Party healthy after Mossdeep Center. Got TM45 Calm Mind, Misty's call: Barbaracle guards Abandoned Ship on Route 108 (sea). Next: Abandoned Ship (Barbaracle), then Victory Road/Sootopolis-side Steven flow as the story goes.
+- [5:48, 7 badges, MossdeepCity_StevensHouse] [Mossdeep] Beat Maxie at Space Center (Steven double battle; Blastoise+Azumarill fainted, healed). Got HM08 Dive from Steven. Team: Masquerain L49, Araquanid L47, Goldduck L46, Blastoise L50, Azumarill L48, Azumarill L53. Next: Abandoned Ship (Barbaracle, Route 108) then Victory Road.
+- [6:07, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [6:16, 7 badges, MossdeepCity_PokemonCenter_1F] [Seafloor Cavern] Beat ARCHIE (Mightyena, Muk, Crobat, Whiscash, Mega Sharpedo) after heavy losses (Goldduck, Blastoise, Masquerain fainted). Healed in Mossdeep. Got TM86 Earthquake. Story: Sootopolis rain/Kyogre-Groudon event; next go to Sootopolis (Victory Road / Surf route). Party: Azumarill L56, Araquanid L50, Goldduck L48, Blastoise L51, Azumarill L50, Masquerain L50.
+- [6:18, 7 badges, Route127] (auto) Caught: JELLICENT:49. Party: AZUMARILL:57 ARAQUANID:50 GOLDUCK:49 BLASTOISE:52 AZUMARILL:51 MASQUERAIN:51.
+- [6:26, 7 badges, CaveOfOrigin_B1F] [7 badges, CaveOfOrigin_B1F] Talked to Steven and Wallace (answer Sky Pillar for Palkia). Trials: next guardian Barbaracle at Abandoned Ship (Route 108). Jellicent caught (in PC box 1). Azumarill L57 at party slot 6.
+- [6:35, 7 badges, Route108] (auto) Caught: VELUZA:49. Party: MASQUERAIN:52 ARAQUANID:51 GOLDUCK:50 BLASTOISE:52 AZUMARILL:52 AZUMARILL:57.
+- [6:40, 7 badges, DewfordTown_PokemonCenter_1F] [6:45, 7 badges, DewfordTown_PokemonCenter_1F] Trial 2 of 3 done: Barbaracle joined, gave Barbaracite (holding it now), Mega Ring, Master Ball. Veluza caught (PC box1). Team: Masquerain L52, Araquanid L51, Goldduck L50, Blastoise L52, Azumarill L58, Barbaracle L53 (holds Barbaracite). Next: Greninja guardian at SeafloorCavern_Entrance (Route 128), then Sky Pillar with Steven/Wallace.
+- [6:45, 7 badges, Route127] (auto) Caught: WAILMER:39. Party: MASQUERAIN:53 ARAQUANID:51 GOLDUCK:51 BLASTOISE:53 AZUMARILL:58 BARBARACLE:53.
+- [6:47, 7 badges, Route128] (auto) Caught: MANTINE:49. Party: MASQUERAIN:53 ARAQUANID:51 GOLDUCK:51 BLASTOISE:53 AZUMARILL:58 BARBARACLE:53.
+- [7:06, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: BARBARACLE:54 ARAQUANID:52 GOLDUCK:51 BLASTOISE:54 AZUMARILL:59 MASQUERAIN:54. Theirs: LANTURN:56 MANTINE:56 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59.
+- [7:09, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: BARBARACLE_MEGA:54 ARAQUANID:53 GOLDUCK:52 BLASTOISE:54 AZUMARILL:59 MASQUERAIN:55. Theirs: LANTURN:56 MANTINE:56 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59.
+- [7:11, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:11, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: BARBARACLE:55 ARAQUANID:53 GOLDUCK:53 BLASTOISE:55 AZUMARILL:60 MASQUERAIN:55.
+- [7:12, 8 badges, SootopolisCity_Gym_1F] [7:10, 8 badges, SootopolisCity_Gym_1F] Juan beaten, RAIN BADGE (8/8), TM95 Hydro Pump. Team: Barbaracle (mega stone) L55, Azumarill L60, Goldduck L53, Blastoise L55, Araquanid, Masquerain L55 (fainted to Mantine, confusion). Next: Victory Road needs 3 of 6 legends (quest 'Legends') plus rematch of 4 gym leaders (Juan, etc.). Cave of Origin holds one legend near Sootopolis.
+- [7:22, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SUICUNE:50. Party: AZUMARILL:61 ARAQUANID:54 GOLDUCK:54 BLASTOISE:56 MASQUERAIN:56 BARBARACLE:55.
+- [7:33, 8 badges, Route114] (auto) Caught: FEEBAS:58. Party: MASQUERAIN:57 ARAQUANID:55 GOLDUCK:55 BLASTOISE:57 AZUMARILL:62 BARBARACLE:56.
+- [7:39, 8 badges, TerraCave_End] (auto) Caught: WALKING_WAKE:54. Party: AZUMARILL:64 ARAQUANID:56 GOLDUCK:56 BLASTOISE:58 MASQUERAIN:58 BARBARACLE:57.
+- [7:55, 8 badges, MarineCave_End] (auto) Caught: KYOGRE:55. Party: BARBARACLE:59 ARAQUANID:58 GOLDUCK:58 BLASTOISE:60 MASQUERAIN:59 AZUMARILL:66.
+- [7:58, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: BARBARACLE:59 ARAQUANID:58 GOLDUCK:58 BLASTOISE:60 MASQUERAIN:59 AZUMARILL:66. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [8:00, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [8:02, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: BARBARACLE:59 ARAQUANID:59 GOLDUCK:59 BLASTOISE:61 AZUMARILL:66 KYOGRE:55. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [8:06, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [8:08, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: BARBARACLE:59 ARAQUANID:60 GOLDUCK:60 BLASTOISE:61 AZUMARILL:67 KYOGRE:55. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [8:11, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [8:12, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: BARBARACLE:60 ARAQUANID:60 GOLDUCK:60 BLASTOISE:62 AZUMARILL:68 KYOGRE:56. Theirs: GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [8:16, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [8:17, 8 badges, MauvilleCity_PokemonCenter_1F] [8:17, 8 badges, MauvilleCity] Legends 3/3 done (Kyogre caught via Master Ball in Marine Cave, now in party slot 6). Gym rematches 4/4 done: Tate&Liza (Mossdeep), Juan (Sootopolis), Flannery (Lavaridge), Wattson (Mauville). Next: Victory Road -> Ever Grande, League. Wattson's generator errand in New Mauville optional. Team: Barbaracle L60 (mega), Araquanid 61, Goldduck 61, Blastoise 62, Azumarill 69, Kyogre 56 (weak level).
+- [8:27, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [8:50, 8 badges, EverGrandeCity_PokemonLeague_1F] [Ever Grande, 8 badges] Beat Wally (VR), Victory Road trainers, rival May at league door. Bought 10 Revive, 5 Full Restore, 5 Ultra Ball at league mart. Party: Barbaracle L63 (mega stone), Araquanid 65, Goldduck 64, Blastoise 66, Kyogre 60, Azumarill 73. Next: Elite Four.
+- [8:50, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: BARBARACLE:63 ARAQUANID:65 GOLDUCK:65 BLASTOISE:66 KYOGRE:60 AZUMARILL:74. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [8:54, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [8:54, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: BARBARACLE:63 ARAQUANID:66 GOLDUCK:66 BLASTOISE:67 KYOGRE:61 AZUMARILL:74. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [8:58, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [8:58, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: BARBARACLE:64 ARAQUANID:67 GOLDUCK:66 BLASTOISE:67 KYOGRE:61 AZUMARILL:75. Theirs: ABOMASNOW:67 MAMOSWINE:67 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [9:03, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [9:04, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: BARBARACLE:64 ARAQUANID:67 GOLDUCK:67 BLASTOISE:68 KYOGRE:62 AZUMARILL:76. Theirs: SHELGON:66 ALTARIA:66 FLYGON:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71.
+- [9:08, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:66 ALTARIA:66 FLYGON:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71. Party: BARBARACLE:64 ARAQUANID:67 GOLDUCK:68 BLASTOISE:68 KYOGRE:62 AZUMARILL:76.
+- [9:09, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: BARBARACLE:64 ARAQUANID:67 GOLDUCK:68 BLASTOISE:68 KYOGRE:62 AZUMARILL:76. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [9:10, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: BARBARACLE_MEGA:64 ARAQUANID:67 GOLDUCK:68 BLASTOISE:68 KYOGRE:62 AZUMARILL:76. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [9:12, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [9:12, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: BARBARACLE:64 ARAQUANID:68 GOLDUCK:68 BLASTOISE:69 KYOGRE:63 AZUMARILL:77. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [9:16, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [9:17, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: BARBARACLE:64 ARAQUANID:69 GOLDUCK:69 BLASTOISE:69 KYOGRE:64 AZUMARILL:77. Theirs: ABOMASNOW:67 MAMOSWINE:67 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [9:23, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: ABOMASNOW:67 MAMOSWINE:67 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70. Party: BARBARACLE:64 ARAQUANID:69 GOLDUCK:69 BLASTOISE:70 KYOGRE:64 AZUMARILL:78.
+- [9:25, 8 badges, EverGrandeCity_PokemonLeague_1F] [9:25, 8 badges, Ever Grande League hall] Lost to GLACIA (Abomasnow, Mamoswine, Cloyster, Walrein, Lapras, Glalie) on auto. Taught TM06 Rock Tomb to Blastoise (replaced Aqua Tail), TM23 Brick Break to Goldduck (replaced Water Pulse) and Azumarill (replaced Liquidation). Plan: Glacia counters water with Water/Ice mons, so Stone Edge/Rock Tomb/Brick Break (Fighting, 2x on Ice) are the answer. Use battle turn by turn; Barbaracle mega first. Rematch from Sidney.
+- [9:25, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: BARBARACLE:64 ARAQUANID:69 GOLDUCK:69 BLASTOISE:70 KYOGRE:64 AZUMARILL:78. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [9:28, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [9:28, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: BARBARACLE:65 ARAQUANID:70 GOLDUCK:70 BLASTOISE:70 KYOGRE:64 AZUMARILL:78. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [9:31, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [9:32, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: BARBARACLE:65 ARAQUANID:70 GOLDUCK:70 BLASTOISE:70 KYOGRE:65 AZUMARILL:79. Theirs: ABOMASNOW:67 MAMOSWINE:67 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [9:35, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: BARBARACLE_MEGA:65 ARAQUANID:71 GOLDUCK:71 BLASTOISE:71 KYOGRE:65 AZUMARILL:79. Theirs: ABOMASNOW:67 MAMOSWINE:67 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [9:36, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [9:36, 8 badges, EverGrandeCity_GlaciasRoom] Beat GLACIA (Elite Four 3/4) with Azumarill Brick Break (2x on Walrein, Glalie). Next: DRAKE then champion.
+- [9:36, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: BARBARACLE:66 ARAQUANID:71 GOLDUCK:71 BLASTOISE:71 KYOGRE:65 AZUMARILL:79. Theirs: SHELGON:66 ALTARIA:66 FLYGON:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71.
+- [9:39, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [9:39, 8 badges, EverGrandeCity_DrakesRoom] Beat DRAKE (Elite Four 4/4). Goldduck Ice Beam carried the Dragon types. Next: CHAMPION (Wallace?) in the Hall of Champions.
+- [9:39, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: BARBARACLE:66 ARAQUANID:71 GOLDUCK:73 BLASTOISE:72 KYOGRE:66 AZUMARILL:80. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69.
+- [9:46, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached at 9:48 play time, champion Wallace beaten on auto. Credits rolled. Review filed (8/10). Run continues until a tool says RUN OVER: game may offer rematches (Wally, gym leaders).
+- [9:47, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached at 9:48 play time, 8 badges, Champion Wallace beaten. Review filed (8/10). Final party: Barbaracle L67, Araquanid L72, Golduck L73, Blastoise L72, Kyogre L66, Azumarill L80. Run complete.

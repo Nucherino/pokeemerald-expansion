@@ -1,0 +1,3 @@
+- [6:14, 6 badges, Route112] Where is the Magma Hideout entrance that the Magma Emblem opens, after the Mt. Chimney cable car and Jagged Pass; go says no way to MAXIE_MAGMA_HIDEOUT.
+- [10:47, 8 badges, MossdeepCity_PokemonCenter_1F] Where are the legendary Pokémon (Regice, Registeel, Regirock, and the storm cave one) and what must I do to reach Victory Road? I'm at 8 badges with Ghost team.
+- [11:06, 8 badges, MarineCave_End] In MarineCave_End (sea cave on Route 127 storm), I walked the bottom row (y=26) from x=5 to 14 and no legendary appeared. Legends faced 2 of 6, need 3. How does the legendary wake, and do I need to Surf into the pond?

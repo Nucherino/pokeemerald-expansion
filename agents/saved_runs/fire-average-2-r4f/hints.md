@@ -1,0 +1,2 @@
+- [8:38, 8 badges, CaveOfOrigin_Entrance] Cave of Origin: the Cave of Origin entrance map in Sootopolis is a dead end with no way in; where is the way into the cave to find the legendary?
+- [8:49, 8 badges, Route127] Legend 'Caves that only storms reveal' on Route 127 rain: the scientist says SURF there and DIVE at the dark water, but the dive from Route127 at the dark patch only leads to a small underwater pocket with no cave; where is the storm cave entrance?

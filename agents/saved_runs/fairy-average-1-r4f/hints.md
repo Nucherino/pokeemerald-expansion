@@ -1,0 +1,2 @@
+- [8:11, 8 badges, Underwater_Route126] Weather Institute scientist says: surf near Route 127 and DIVE at the dark water (rain stays until the legend is caught). I dove at Route127's dive spot and reached Underwater_Route127, 126 and 128 with no legend seen; which dark water spot is the right one?
+- [8:23, 8 badges, MarineCave_End] Which of the three legendaries (Regi trio or storm/weather legend) is left to face for Victory Road, and where do they wait? The quest log LEGENDS entry only says 2 of 3 faced.

@@ -1,0 +1,1 @@
+- [11:10, 8 badges, ScorchedSlab] Where is the Ancient Tomb / Registeel on Route 120? The quest log says One sleeps in the ANCIENT TOMB on ROUTE 120, but I only see a water room called Scorched Slab (dive?) and no tomb door on the map.

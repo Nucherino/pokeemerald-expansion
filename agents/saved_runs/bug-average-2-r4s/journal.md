@@ -1,0 +1,72 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type BUG, starter LARVESTA:5. In Prof. Birch's lab in Littleroot.
+- [0:26, 0 badges, Route116] (auto) Caught: POOCHYENA:9. Party: LARVESTA:13.
+- [0:27, 0 badges, Route116] (auto) Caught: SKITTY:9. Party: LARVESTA:13.
+- [0:27, 0 badges, Route116] (auto) Caught: EKANS:9. Party: LARVESTA:13.
+- [0:30, 0 badges, Route102] (auto) Caught: METAPOD:9. Party: LARVESTA:13 HERACROSS:7 METAPOD:9.
+- [0:32, 0 badges, Route102] (auto) Caught: SURSKIT:9. Party: LARVESTA:14 HERACROSS:8 METAPOD:9 SURSKIT:9.
+- [0:41, 0 badges, Route116] (auto) Caught: NINCADA:10. Party: LARVESTA:14 HERACROSS:11 BUTTERFREE:12 SURSKIT:12 NINCADA:10.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SURSKIT:13 HERACROSS:12 BUTTERFREE:13 LARVESTA:15 NINCADA:11. Theirs: GEODUDE:9 AMAURA:10 NOSEPASS:12.
+- [0:46, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:46, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SURSKIT:13 HERACROSS:13 BUTTERFREE:13 LARVESTA:15 NINCADA:11.
+- [0:57, 1 badges, Route116] (auto) Caught: BUTTERFREE:12. Party: NINCADA:14 HERACROSS:14 BUTTERFREE:14 LARVESTA:16 SURSKIT:15 BUTTERFREE:12.
+- [1:10, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: LARVESTA:17 HERACROSS:16 BUTTERFREE:16 NINCADA:15 SURSKIT:16. Theirs: SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: LARVESTA:17 HERACROSS:17 BUTTERFREE:17 NINCADA:15 SURSKIT:17.
+- [1:16, 2 badges, GraniteCave_1F] (auto) Caught: CUTIEFLY:13. Party: SURSKIT:17 HERACROSS:17 BUTTERFREE:17 NINCADA:16 LARVESTA:18 CUTIEFLY:13.
+- [1:53, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SHEDINJA:22 HERACROSS:25 NINJASK:20 MASQUERAIN:25 LARVESTA:24 BUTTERFREE:25. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:53, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SHEDINJA:22 HERACROSS:25 NINJASK:20 MASQUERAIN:25 LARVESTA:24 BUTTERFREE:25. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:57, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:57, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SHEDINJA:22 HERACROSS:25 NINJASK:21 MASQUERAIN:25 LARVESTA:24 BUTTERFREE:26.
+- [2:03, 3 badges, PetalburgWoods] (auto) Caught: VESPIQUEN:25. Party: SHEDINJA:23 HERACROSS:25 NINJASK:22 MASQUERAIN:25 LARVESTA:24 BUTTERFREE:27.
+- [2:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: MASQUERAIN:30 HERACROSS:29 NINJASK:27 LARVESTA:28 BUTTERFREE:33 SHEDINJA:26. Theirs: MAGBY:28 VULPIX:28 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [2:53, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: MAGBY:28 VULPIX:28 NUMEL:31 SLUGMA:31 TORKOAL:35. Party: MASQUERAIN:30 HERACROSS:29 NINJASK:27 LARVESTA:28 BUTTERFREE:33 SHEDINJA:26.
+- [2:54, 3 badges, Route102] (auto) Caught: MACHOP:27. Party: MASQUERAIN:30 HERACROSS:29 NINJASK:27 LARVESTA:28 BUTTERFREE:33 SHEDINJA:26.
+- [3:04, 3 badges, Route116] (auto) Caught: DROWZEE:25. Party: MASQUERAIN:31 HERACROSS:30 NINJASK:28 LARVESTA:29 BUTTERFREE:33 SHEDINJA:26.
+- [3:04, 3 badges, Route116] (auto) Caught: RALTS:19. Party: MASQUERAIN:31 HERACROSS:30 NINJASK:28 LARVESTA:29 BUTTERFREE:33 SHEDINJA:26.
+- [3:25, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: MASQUERAIN:34 BUTTERFREE:37 NINJASK:31 HERACROSS:33 ARAQUANID:25 LARVESTA:32. Theirs: MAGBY:28 VULPIX:28 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:26, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: MASQUERAIN:34 BUTTERFREE:37 NINJASK:31 HERACROSS:33 ARAQUANID:25 LARVESTA:32. Theirs: MAGBY:28 VULPIX:28 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:28, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:28, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: MASQUERAIN:35 BUTTERFREE:37 NINJASK:31 HERACROSS:34 ARAQUANID:25 LARVESTA:32.
+- [3:32, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HERACROSS:34 BUTTERFREE:38 NINJASK:32 MASQUERAIN:35 ARAQUANID:26 LARVESTA:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:35, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:35, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HERACROSS:35 BUTTERFREE:39 NINJASK:33 MASQUERAIN:36 ARAQUANID:28 LARVESTA:33.
+- [4:23, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: MASQUERAIN:44 BUTTERFREE:42 NINJASK:38 HERACROSS:39 ARAQUANID:36 LARVESTA:38. Theirs: DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [4:27, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: MASQUERAIN:44 BUTTERFREE:42 NINJASK:39 HERACROSS:40 ARAQUANID:36 LARVESTA:38. Theirs: DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [4:28, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:28, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: MASQUERAIN:45 BUTTERFREE:42 NINJASK:39 HERACROSS:40 ARAQUANID:36 LARVESTA:38.
+- [4:30, 6 badges, FortreeCity_PokemonCenter_1F] Badge 6 (Winona) won. Next: climb Mt. Pyre summit (off Route 122).
+- [4:41, 6 badges, MtPyre_Exterior] (auto) Caught: DURANT:42. Party: MASQUERAIN:47 BUTTERFREE:43 NINJASK:40 HERACROSS:41 ARAQUANID:38 LARVESTA:39.
+- [4:49, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:38, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ARAQUANID:43 BUTTERFREE:49 NINJASK:46 HERACROSS:45 VOLCARONA:44 MASQUERAIN:52. Theirs: CLAYDOL:47 MEDICHAM:48 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51.
+- [5:40, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [5:40, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: ARAQUANID:44 BUTTERFREE:49 NINJASK:47 HERACROSS:46 VOLCARONA:45 MASQUERAIN:53.
+- [5:41, 7 badges, MossdeepCity_Gym] Badge 7 won. Bugsy phoned: Pinsir guardian on Route 119 is a trial (beat or catch it). Teaching done: Heracross Close Combat/Rock Slide, etc.
+- [6:03, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:04, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [6:46, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: PINSIR:51 BUTTERFREE:54 HERACROSS:50 VOLCARONA:49 ARAQUANID:50 MASQUERAIN:59. Theirs: LANTURN:55 MANTINE:55 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58.
+- [6:50, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [6:50, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: PINSIR:52 BUTTERFREE:55 HERACROSS:51 VOLCARONA:50 ARAQUANID:51 MASQUERAIN:60.
+- [6:50, 8 badges, SootopolisCity_Gym_1F] Badge 8 won (Juan) first try. Next per Juan: 3 legendaries + 4 gym leader rematches before League; start at Cave of Origin (Sootopolis). Heal and go.
+- [6:56, 8 badges, CaveOfOrigin_B1F] (auto) Caught: PHEROMOSA:50. Party: MASQUERAIN:61 BUTTERFREE:56 HERACROSS:52 VOLCARONA:51 ARAQUANID:52 PINSIR:53.
+- [7:05, 8 badges, TerraCave_End] (auto) Caught: SLITHER_WING:54. Party: MASQUERAIN:64 BUTTERFREE:58 HERACROSS:54 VOLCARONA:53 ARAQUANID:54 PINSIR:54.
+- [7:22, 8 badges, MarineCave_End] (auto) Caught: GOLISOPOD:55. Party: MASQUERAIN:66 BUTTERFREE:60 HERACROSS:56 VOLCARONA:55 ARAQUANID:56 PINSIR:56.
+- [7:24, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: MASQUERAIN:66 BUTTERFREE:60 HERACROSS:56 VOLCARONA:55 ARAQUANID:56 PINSIR:56. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [7:26, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [7:27, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: BUTTERFREE:61 MASQUERAIN:67 HERACROSS:56 VOLCARONA:55 ARAQUANID:57 PINSIR:56. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [7:29, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [7:30, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: ARAQUANID:58 MASQUERAIN:68 HERACROSS:57 VOLCARONA:56 BUTTERFREE:62 PINSIR:57. Theirs: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [7:32, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [7:33, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: HERACROSS:58 MASQUERAIN:68 ARAQUANID:59 VOLCARONA:57 BUTTERFREE:62 PINSIR:57. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [7:36, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [7:54, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [8:16, 8 badges, EverGrandeCity_PokemonLeague_1F] 8:15 At League 1F, stocked 40 Full Restore + 50 Revive, healed. Heracross got Rock Slide. Starting Elite Four. PINSIR mega.
+- [8:16, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: HERACROSS:60 MASQUERAIN:70 ARAQUANID:64 BUTTERFREE:66 PINSIR:61 VOLCARONA:62. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [8:18, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [8:19, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: HERACROSS:60 MASQUERAIN:70 ARAQUANID:65 BUTTERFREE:67 PINSIR:62 VOLCARONA:63. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [8:22, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [8:22, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: VOLCARONA:63 MASQUERAIN:71 ARAQUANID:66 BUTTERFREE:67 PINSIR:62 HERACROSS:60. Theirs: ABOMASNOW:66 MAMOSWINE:66 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69.
+- [8:26, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [8:27, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: MASQUERAIN:72 VOLCARONA:64 ARAQUANID:67 BUTTERFREE:68 PINSIR:63 HERACROSS:61. Theirs: DRAMPA:65 APPLETUN:65 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [8:29, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [8:30, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: MASQUERAIN:73 VOLCARONA:64 ARAQUANID:68 BUTTERFREE:69 PINSIR:63 HERACROSS:62. Theirs: WAILORD:66 TENTACRUEL:66 LUDICOLO:67 SEAKING:67 MILOTIC:69 GYARADOS:72.
+- [8:35, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER 8:36: Hall of Fame reached (BUG). League won first try. Final review filed. Nothing left to do.

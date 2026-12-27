@@ -1,0 +1,2 @@
+- [2:10, 2 badges, PetalburgCity_PokemonCenter_1F] Rival May's Lucario (Fighting/Steel) on Route 110 beat our all-Normal team three times. Which route to Mauville City avoids her or what should I train?
+- [9:08, 8 badges, Route105] Route 105 island cave (Regice, Underwater_Route105): the dive exit is not reachable by walking or Surf from the Route 105 water; where is the dive spot to use Dive?

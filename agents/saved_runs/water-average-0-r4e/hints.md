@@ -1,0 +1,2 @@
+- [6:26, 6 badges, MossdeepCity_Gym] Mossdeep Gym (Tate and Liza): after beating Psychic Hannah, Hex Maniac Sylvia, Virgil and Nate, the room is walled by statues and beaten trainers, and the tool says there is no way to TATE_AND_LIZA_1 from here. How do you reach the twins?
+- [8:06, 7 badges, SootopolisCity_PokemonCenter_1F] Sootopolis Gym door is shut (needs Groudon and Kyogre calmed and Team Magma and Aqua gone), quest log still says climb Sky Pillar and return to Sootopolis although we reached the Sky Pillar top; what is the next story step?

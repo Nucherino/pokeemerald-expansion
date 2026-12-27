@@ -1,0 +1,4 @@
+- [0:38, 1 badges, Route104_MrBrineysHouse] After the Stone Badge, the quest says there is trouble in Rustboro City and to walk by Roxanne's gym before going to Dewford. Mr. Briney's house on Route 104 is empty and Dewford is not reachable on foot. Where does the story go next?
+- [5:40, 6 badges, MtChimney_CableCarStation] Magma hideout on Jagged Pass / Mt Chimney: the quest says ride the cable car up Mt Chimney and walk down Jagged Pass to Maxie, but the cable car attendant only offers a ride down and go(MAXIE) finds no way.
+- [7:45, 7 badges, SootopolisCity] In Sootopolis City after the Mossdeep Steven/Groudon events, Maxie and Archie are standing by the water with Kyogre/Groudon but Steven is not found where the quest log says (talk to Steven in Sootopolis); how do I trigger the next step?
+- [8:46, 8 badges, Route119_WeatherInstitute_2F] Where are the remaining 3 legendary Pokémon for Victory Road (2 of 3 faced so far), and which storm cave holds them?

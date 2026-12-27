@@ -1,0 +1,2 @@
+- [0:06, 0 badges, OldaleTown] Next says meet Prof. Birch's child on Route 103, but the boy on Route 103 only says his Pokémon is tired and no battle starts; I don't know how to trigger the child's meeting.
+- [3:26, 3 badges, LavaridgeTown_PokemonCenter_1F] Flannery's Lavaridge gym: our ice team lost to Magby, Vulpix, Numel, Slugma and Torkoal. Which Pokémon or training should we use to beat her?

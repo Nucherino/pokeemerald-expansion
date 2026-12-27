@@ -1,0 +1,80 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FLYING, starter ROOKIDEE:5. In Prof. Birch's lab in Littleroot.
+- [0:13, 0 badges, Route102] (auto) Caught: MAKUHITA:6. Party: ROOKIDEE:11.
+- [0:13, 0 badges, Route102] (auto) Caught: RALTS:6. Party: ROOKIDEE:11.
+- [0:14, 0 badges, Route102] (auto) Caught: HOOTHOOT:7. Party: ROOKIDEE:11 HOOTHOOT:7.
+- [0:14, 0 badges, Route102] (auto) Caught: MAKUHITA:7. Party: ROOKIDEE:12 HOOTHOOT:7.
+- [0:27, 0 badges, Route104] (auto) Caught: TAILLOW:10. Party: ROOKIDEE:14 HOOTHOOT:11 HAWLUCHA:10 TAILLOW:10.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TAILLOW:13 HOOTHOOT:13 HAWLUCHA:13 ROOKIDEE:15. Theirs: ANORITH:7 DWEBBLE:7 NOSEPASS:12.
+- [0:38, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: ANORITH:7 DWEBBLE:7 NOSEPASS:12. Party: TAILLOW:13 HOOTHOOT:13 HAWLUCHA:13 ROOKIDEE:15.
+- [0:59, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: CORVISQUIRE:19 HOOTHOOT:16 HAWLUCHA:15 TAILLOW:17. Theirs: ANORITH:7 DWEBBLE:7 NOSEPASS:12.
+- [1:01, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:01, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CORVISQUIRE:19 HOOTHOOT:16 HAWLUCHA:16 TAILLOW:17.
+- [1:04, 1 badges, Route116] (auto) Caught: MACHOP:15. Party: CORVISQUIRE:19 HOOTHOOT:16 HAWLUCHA:16 TAILLOW:17.
+- [1:05, 1 badges, Route116] (auto) Caught: CLEFFA:15. Party: CORVISQUIRE:19 HOOTHOOT:17 HAWLUCHA:16 TAILLOW:18.
+- [1:06, 1 badges, Route116] (auto) Caught: SKITTY:15. Party: CORVISQUIRE:19 HOOTHOOT:17 HAWLUCHA:16 TAILLOW:18.
+- [1:19, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: CORVISQUIRE:21 HOOTHOOT:18 HAWLUCHA:18 TAILLOW:18 AERODACTYL:12. Theirs: SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17.
+- [1:20, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:20, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: CORVISQUIRE:21 HOOTHOOT:18 HAWLUCHA:18 TAILLOW:19 AERODACTYL:13.
+- [1:23, 2 badges, GraniteCave_B1F] (auto) Caught: COMBEE:17. Party: CORVISQUIRE:22 HOOTHOOT:19 HAWLUCHA:18 TAILLOW:19 AERODACTYL:14 COMBEE:17.
+- [1:54, 2 badges, Route117] (auto) Caught: AUDINO:21. Party: NOCTOWL:26 CORVISQUIRE:26 HAWLUCHA:24 SWELLOW:25 AERODACTYL:21 COMBEE:25.
+- [1:56, 2 badges, Route117] (auto) Caught: DRIFLOON:22. Party: NOCTOWL:26 CORVISQUIRE:26 HAWLUCHA:25 SWELLOW:25 AERODACTYL:22 COMBEE:25.
+- [1:57, 2 badges, Route117] (auto) Caught: MEDITITE:22. Party: NOCTOWL:26 CORVISQUIRE:26 HAWLUCHA:25 SWELLOW:25 AERODACTYL:22 COMBEE:25.
+- [2:03, 2 badges, RusturfTunnel] (auto) Caught: SHUPPET:23. Party: COMBEE:25 CORVISQUIRE:26 HAWLUCHA:25 SWELLOW:26 AERODACTYL:23 NOCTOWL:27.
+- [2:05, 2 badges, VerdanturfTown_PokemonCenter_1F] Traded Audino/Meditite/Shuppet to aide for GYARADOS L20 (replaces Combee). 0 trades left until badge 3. Next: Mauville, Wattson.
+- [2:15, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: NOCTOWL:27 CORVISQUIRE:27 SWELLOW:27 AERODACTYL:25 GYARADOS:23 HAWLUCHA:26. Theirs: JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24.
+- [2:16, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: NOCTOWL:28 CORVISQUIRE:27 SWELLOW:27 AERODACTYL:25 GYARADOS:23 HAWLUCHA:26. Theirs: JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24.
+- [2:17, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:17, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: NOCTOWL:28 CORVISQUIRE:28 SWELLOW:27 AERODACTYL:25 GYARADOS:23 HAWLUCHA:27.
+- [2:25, 3 badges, FieryPath] (auto) Caught: FEAROW:25. Party: NOCTOWL:29 CORVISQUIRE:28 SWELLOW:28 AERODACTYL:26 GYARADOS:24 HAWLUCHA:28.
+- [2:46, 3 badges, Route114] (auto) Caught: SWABLU:28. Party: NOCTOWL:32 CORVISQUIRE:31 SWELLOW:30 AERODACTYL:28 GYARADOS:26 HAWLUCHA:29.
+- [2:48, 3 badges, Route114] (auto) Caught: TOUCANNON:28. Party: NOCTOWL:32 CORVISQUIRE:31 SWELLOW:30 AERODACTYL:28 GYARADOS:26 HAWLUCHA:29.
+- [3:09, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GYARADOS:28 CORVISQUIRE:32 SWELLOW:31 AERODACTYL:29 HAWLUCHA:31 NOCTOWL:33. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:12, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:12, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GYARADOS:30 CORVISQUIRE:33 SWELLOW:32 AERODACTYL:29 HAWLUCHA:31 NOCTOWL:34.
+- [3:18, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: NOCTOWL:34 CORVISQUIRE:33 SWELLOW:32 AERODACTYL:30 GYARADOS:30 HAWLUCHA:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:20, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: NOCTOWL:35 CORVISQUIRE:34 SWELLOW:33 AERODACTYL:30 GYARADOS:31 HAWLUCHA:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:21, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:21, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: NOCTOWL:35 CORVISQUIRE:34 SWELLOW:33 AERODACTYL:31 GYARADOS:31 HAWLUCHA:32.
+- [3:32, 5 badges, Route118] (auto) Caught: KILOWATTREL:32. Party: GYARADOS:32 CORVISQUIRE:35 SWELLOW:34 AERODACTYL:31 NOCTOWL:36 HAWLUCHA:33.
+- [4:21, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: AERODACTYL:36 CORVIKNIGHT:40 GYARADOS:37 HAWLUCHA:39 KILOWATTREL:36 NOCTOWL:41. Theirs: DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43.
+- [4:26, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:26, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: AERODACTYL:38 CORVIKNIGHT:41 GYARADOS:38 HAWLUCHA:39 KILOWATTREL:37 NOCTOWL:42.
+- [4:46, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:28, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GYARADOS:42 CORVIKNIGHT:48 NOCTOWL:47 HAWLUCHA:45 KILOWATTREL:43 AERODACTYL:44. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [5:31, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GYARADOS:43 CORVIKNIGHT:48 NOCTOWL:48 HAWLUCHA:46 KILOWATTREL:43 AERODACTYL:45. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [5:33, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [5:33, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GYARADOS:43 CORVIKNIGHT:49 NOCTOWL:49 HAWLUCHA:46 KILOWATTREL:44 AERODACTYL:45.
+- [6:00, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [6:44, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: KILOWATTREL:50 CORVIKNIGHT:53 NOCTOWL:53 HAWLUCHA:51 AERODACTYL:50 PIDGEOT:50. Theirs: CRAWDAUNT:55 LUDICOLO:55 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56.
+- [6:48, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [6:48, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: KILOWATTREL:50 CORVIKNIGHT:54 NOCTOWL:54 HAWLUCHA:51 AERODACTYL:51 PIDGEOT:50.
+- [6:53, 8 badges, EverGrandeCity_PokemonCenter_1F] Post-game: 8 badges, visited Falkner in Ever Grande (TM Earth Power etc). Plan: 3 legends (Cave of Origin first, then storm caves via Weather Institute, ruins, Sky Pillar own legend needs Mach Bike), then 4 gym rematches, Victory Road.
+- [7:00, 8 badges, CaveOfOrigin_B1F] (auto) Caught: TORNADUS_INCARNATE:50. Party: AERODACTYL:52 CORVIKNIGHT:55 NOCTOWL:55 HAWLUCHA:53 PIDGEOT:51 KILOWATTREL:50.
+- [7:05, 8 badges, Route120] (auto) Caught: CRAMORANT:51. Party: AERODACTYL:53 CORVIKNIGHT:55 NOCTOWL:55 HAWLUCHA:53 PIDGEOT:52 KILOWATTREL:50.
+- [7:23, 8 badges, MarineCave_End] (auto) Caught: ARTICUNO:55. Party: PIDGEOT:53 CORVIKNIGHT:56 NOCTOWL:57 HAWLUCHA:55 AERODACTYL:55 KILOWATTREL:52.
+- [8:04, 8 badges, TerraCave_End] 3 legends faced (Landorus KO'd). Now: 4 gym rematches (Brawly, Norman, Roxanne, Winona), then Victory Road. Bought Ultra balls (22 left), Master Ball saved.
+- [8:05, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: PIDGEOT:56 CORVIKNIGHT:59 NOCTOWL:59 HAWLUCHA:57 AERODACTYL:57 KILOWATTREL:54. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [8:08, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [8:09, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: HAWLUCHA:58 CORVIKNIGHT:59 NOCTOWL:60 KILOWATTREL:54 AERODACTYL:58 PIDGEOT:56. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [8:14, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [8:15, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: HAWLUCHA:59 CORVIKNIGHT:60 NOCTOWL:60 KILOWATTREL:55 AERODACTYL:59 PIDGEOT:57. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:18, 8 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to ROXANNE_5: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: HAWLUCHA:59 CORVIKNIGHT:60 NOCTOWL:61 KILOWATTREL:56 AERODACTYL:59 PIDGEOT:57.
+- [8:19, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: CORVIKNIGHT:60 HAWLUCHA:59 NOCTOWL:61 KILOWATTREL:56 AERODACTYL:59 PIDGEOT:57. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:21, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: CORVIKNIGHT:61 HAWLUCHA:59 NOCTOWL:61 KILOWATTREL:56 AERODACTYL:59 PIDGEOT:57. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:24, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [8:25, 8 badges, RustboroCity_PokemonCenter_1F] Beat ROXANNE rematch (3/4). Next: WINONA rematch (Aerodactyl Stone Edge, Kilowattrel Electric), then Victory Road.
+- [8:27, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: AERODACTYL:59 HAWLUCHA:60 NOCTOWL:61 KILOWATTREL:57 CORVIKNIGHT:61 PIDGEOT:58. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [8:30, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [8:38, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:08, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: HAWLUCHA:64 AERODACTYL:63 KILOWATTREL:62 CORVIKNIGHT:66 NOCTOWL:66 PIDGEOT:63. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [9:11, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [9:11, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: NOCTOWL:67 AERODACTYL:64 KILOWATTREL:63 CORVIKNIGHT:66 HAWLUCHA:65 PIDGEOT:63. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [9:15, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [9:15, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: HAWLUCHA:66 AERODACTYL:64 KILOWATTREL:64 CORVIKNIGHT:67 NOCTOWL:68 PIDGEOT:64. Theirs: BEARTIC:58 DELIBIRD:58 CLOYSTER:61 WALREIN:62 LAPRAS:62 GLALIE:65.
+- [9:17, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [9:18, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: NOCTOWL:68 AERODACTYL:65 KILOWATTREL:64 CORVIKNIGHT:68 HAWLUCHA:67 PIDGEOT:64. Theirs: DRAMPA:64 APPLETUN:64 DRAGONAIR:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71.
+- [9:22, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [9:22, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: NOCTOWL:68 AERODACTYL:66 KILOWATTREL:65 CORVIKNIGHT:68 HAWLUCHA:68 PIDGEOT:65. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71.
+- [9:23, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: NOCTOWL:68 AERODACTYL:66 KILOWATTREL:65 CORVIKNIGHT:68 HAWLUCHA:68 PIDGEOT:65. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71.
+- [9:27, 8 badges, EverGrandeCity_HallOfFame] Beat WALLACE first try (auto finish); Hall of Fame reached ~9:25; credits rolling.
+- [9:28, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Champion with Flying team at 9:28; final review filed.

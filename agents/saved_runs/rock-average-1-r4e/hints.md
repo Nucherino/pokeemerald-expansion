@@ -1,0 +1,1 @@
+- [6:53, 7 badges, Route128] Route 128: where exactly is the dive spot to Seafloor Cavern; go keeps looping near Route128 (40,33)

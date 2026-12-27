@@ -1,0 +1,2 @@
+- [1:32, 2 badges, SlateportCity_SternsShipyard_2F] Devon Goods for Captain Stern in Slateport Shipyard: I cannot find Captain Stern or the Dock in the shipyard; only scientists there.
+- [5:56, 6 badges, Route112_CableCarStation] After the Magma Emblem story at Mt Pyre, the quest says ride the cable car up Mt Chimney and walk down Jagged Pass to the Magma hideout, but I rode the cable car and ended at Route 112 with no way to Maxie. Where does the hideout entrance lie?

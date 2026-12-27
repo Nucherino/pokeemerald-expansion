@@ -1,0 +1,3 @@
+- [1:10, 1 badges, Route104_MrBrineysHouse] Quest log says 'There is trouble in RUSTBORO CITY. Walk by ROXANNE's GYM before you set off for DEWFORD TOWN' after the Stone Badge; I can't find the trouble, and Mr. Briney's boat is not at Route104_MrBrineysHouse.
+- [6:10, 6 badges, LilycoveCity] Quest says the sea to Mossdeep is blocked and to climb Mt. Pyre to its summit, but we were already at the Mt. Pyre summit; unclear which Team Aqua or Magma step comes next and where the Aqua hideout is.
+- [8:48, 7 badges, SootopolisCity] After the Mossdeep Steven event, the quest log says to dive on Route 126 into Sootopolis and talk to Steven there, but I'm already in Sootopolis and Steven isn't visible; Wallace bars the Gym door and Brock says the storm needs a rock trainer.

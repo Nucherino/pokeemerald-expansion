@@ -1,0 +1,3 @@
+- [6:29, 6 badges, Route134] Quest says Captain Stern needs me at the HARBOR, the big building in the north-east of Slateport City, but I can't find a harbor building there; Stern's shipyard room has only a scientist.
+- [9:13, 8 badges, SootopolisCity_Gym_1F] Victory Road gate needs 3 legendary Pokemon faced and 4 Gym Leader rematches; I have Sky Pillar trial 3 left (Magnezone guardian on Route 131 per my notes). I want to know where the legends wait and whether the quest log's LEGENDS entry lists them.
+- [10:02, 8 badges, Route105] Where is the Island Cave on Route 105 (the Regi legend), and how do I reach it from the sea? Quest log says one legend sleeps there; go to ISLAND CAVE finds no way.

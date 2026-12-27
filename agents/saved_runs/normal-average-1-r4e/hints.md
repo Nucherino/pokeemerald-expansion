@@ -1,0 +1,1 @@
+- [9:43, 8 badges, RustboroCity_PokemonCenter_1F] Rematch with Roxanne in Rustboro Gym: her Rock team (Armaldo, Crustle, Omastar, Kabutops, Aerodactyl, Probopass) beats my Normal monotype team four times in a row. Which of my Pokémon and moves should I use against her?

@@ -1,0 +1,2 @@
+- [3:15, 3 badges, MauvilleCity_PokemonCenter_1F] Next objective is Flannery's Gym in Lavaridge; I need the route from Mauville through Team Magma's area (Lavaridge/Fallarbor, Meteor Falls) to reach it.
+- [7:30, 7 badges, SootopolisCity] After diving on Route 128 I reached the sunken submarine room (Underwater_SeafloorCavern) but it is a small closed room with only a door back to Route 128 and the hull; the quest still says to find the Seafloor Cavern. Where do I go next to find Team Aqua?

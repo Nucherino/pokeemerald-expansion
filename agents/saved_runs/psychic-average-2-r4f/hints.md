@@ -1,0 +1,1 @@
+- [9:30, 8 badges, Route105] Which of the legendary Pokémon (Regice in Island Cave on Route 105) can I reach, and how do I get into the Island Cave on Route 105 with the Surf and Dive badges?

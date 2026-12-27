@@ -1,0 +1,3 @@
+- [6:20, 6 badges, LilycoveCity] Team Aqua grunt at Lilycove water (73,15) keeps saying Leap out of the water WAILMER and will not battle; the shut Wailmer blocks the sea route to Mossdeep. Where is the Team Aqua hideout trainer/boss to beat?
+- [7:50, 7 badges, MossdeepCity_StevensHouse] After Mossdeep, the quest says dive on Route 126 into Sootopolis and talk to Steven there, but Steven is not at his house in Mossdeep or visible in Sootopolis; where is he?
+- [8:36, 8 badges, Route105] Island Cave on Route 105 (Regice's cave, the Legends quest) cannot be reached by Surf or on foot; the tool says no way from Route105. Where is its entrance and what is needed to get there?
