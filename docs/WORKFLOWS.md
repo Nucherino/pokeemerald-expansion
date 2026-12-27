@@ -180,7 +180,15 @@ after a change to the look.
    normal three aside and put them back), then `uv run tests/play/smoke.py`. Only the smoke test can play it (no
    debug menu), and it skips its Pokédex step there and says so (no harness table).
 3. `python3 app/dev_scripts/make_bps.py emerald-base.gba app/pokeemerald-release.gba "Pokemon Emerald Monotype.bps"`
-   (`emerald-base.gba` is a clean Emerald ROM, never in git).
+   (`emerald-base.gba` is a clean Emerald ROM, never in git: a player's own, or `make compare` in a clone of
+   `pret/pokeemerald` with `pret/agbcc` installed, which builds the same bytes). The script copies from the base what
+   the base already holds, wherever it now sits, and proves that the patch rebuilds the ROM; version 1.0's patch is
+   21 MB.
+4. Apply it once with the patcher players use: `flips --apply PATCH emerald-base.gba out.gba` (Flips, built from
+   `Alcaro/Flips` with `make TARGET=cli`) and compare `out.gba` with the release ROM.
+5. The release on GitHub, on the owner's word: a tag `vN.N` on `master`, the patch attached as
+   `Pokemon-Emerald-Monotype-vN.N.bps`, and in the notes the base's CRC32 (`1F1C08FB`) and the patched ROM's SHA-1.
+   Then `README.md`'s "Play it", the showcase's two lines about the release, and a line in `docs/HANDOFF.md`.
 
 ## The setup picture
 
