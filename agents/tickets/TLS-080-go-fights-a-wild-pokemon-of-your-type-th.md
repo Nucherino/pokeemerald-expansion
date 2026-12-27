@@ -2,7 +2,7 @@
 id: TLS-080
 team: tools
 title: `go` fights a wild Pokemon of your type that you do not have, instead of handing it back
-status: open
+status: building
 needs_owner: no
 size: normal
 seen: 5
