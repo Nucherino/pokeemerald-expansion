@@ -46,6 +46,9 @@ were started for one game), branches `claude/r4e-TYPE-0`, games `TYPE-average-N-
 the same with `TAG=r4f TRAVEL=flyer`, and
 `TYPES="TYPE" MODEL=sonnet EFFORT=low TAG=r4s LEVELS=average STARTERS="N" J=1 TRAVEL=explorer` (or `flyer`) with the same holds.
 The machines send no message at the end (only when something is broken): the round is collected from the branches.
+From about an hour in, one Sonnet interviewer a machine (`agents/players/interview.py`, TLS-074, the owner's wish) asks
+each player a question every 20 minutes or so; the answers are in each game's `interview.md`, the cost in
+`agents/results/interview_cost.csv`. At the end a few Sonnet agents compare the answers with what players say online.
 Afterwards every team's lead reads it, but the patch is due the same day: the owner is shown only tickets and ideas
 with a large payoff for the player. The three rounds before it (`all54`,
 `r2x54`, `r3x54`) were every type with each of its three starters, whole games from the first step, by Haiku at high
