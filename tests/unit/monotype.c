@@ -3352,6 +3352,18 @@ TEST("Monotype: every type's practice fight has a guardian that can Mega Evolve 
         EXPECT_NE(foe, SPECIES_NONE);
         EXPECT_NE(GetTypeModifier(type, GetSpeciesType(foe, 0)), UQ_4_12(0.0));
         EXPECT_NE(GetTypeModifier(type, GetSpeciesType(foe, 1)), UQ_4_12(0.0));
+        // No attack the guardian comes with does nothing to the foe: a player who picks the strongest one must not
+        // read "It doesn't affect..." in the fight that is to show the Mega (Psychic's Double-Edge met a Ghost).
+        for (u32 i = 0; i < MAX_MON_MOVES; i++)
+        {
+            enum Move move = GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_MOVE1 + i);
+
+            if (move != MOVE_NONE && GetMovePower(move) != 0)
+            {
+                EXPECT_NE(GetTypeModifier(GetMoveType(move), GetSpeciesType(foe, 0)), UQ_4_12(0.0));
+                EXPECT_NE(GetTypeModifier(GetMoveType(move), GetSpeciesType(foe, 1)), UQ_4_12(0.0));
+            }
+        }
         ReturnMonotypePracticeParty();
         ZeroEnemyPartyMons();
         VarSet(VAR_MONOTYPE, TYPE_NONE);

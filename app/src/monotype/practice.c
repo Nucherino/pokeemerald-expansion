@@ -49,9 +49,9 @@ static const u16 sFoes[NUMBER_OF_MON_TYPES] =
     [TYPE_WATER]    = SPECIES_WINGULL,   // Abandoned Ship
     [TYPE_GRASS]    = SPECIES_MARILL,    // Route 119
     [TYPE_ELECTRIC] = SPECIES_WINGULL,   // New Mauville, off Route 110
-    [TYPE_PSYCHIC]  = SPECIES_SHUPPET,   // Mt. Pyre
+    [TYPE_PSYCHIC]  = SPECIES_VULPIX,    // Mt. Pyre (not its Ghosts: the guardian's Double-Edge would do nothing)
     [TYPE_ICE]      = SPECIES_SHUPPET,   // Mt. Pyre
-    [TYPE_DRAGON]   = SPECIES_SHUPPET,   // Mt. Pyre
+    [TYPE_DRAGON]   = SPECIES_MEDITITE,  // Mt. Pyre (not its Ghosts, as for Psychic)
     [TYPE_DARK]     = SPECIES_TENTACOOL, // Abandoned Ship
     [TYPE_FAIRY]    = SPECIES_LINOONE,   // Route 120
 };
