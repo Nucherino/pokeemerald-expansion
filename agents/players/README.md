@@ -7,6 +7,7 @@ Starts Claude sessions that play the game through the tools in `../mcp`, and loo
 |---|---|
 | `playthrough.py` | the launcher: starts a type's games, resumes them after a crash, collects reports (`--report`) |
 | `batch.sh`, `fleet.sh`, `keep.sh` | many games on one machine, or one machine of a fleet |
+| `interview.py` | a third party that asks the running players about bosses, party and fun (`INTERVIEW=1` with `fleet.sh play`; `--once`: one round); answers in the run's `interview.md`, cost in `../results/interview_cost.csv` |
 | `fleet_machine.md` | the brief of the cloud session that looks after one machine of a fleet |
 | `backup.py save` / `restore` / `prune` | copy runs into `../saved_runs` (in git) and back onto a new machine; `prune` drops the pictures and talk of runs whose round has been read |
 | `move_run.sh NAME` | put a run on the current build of the ROM |

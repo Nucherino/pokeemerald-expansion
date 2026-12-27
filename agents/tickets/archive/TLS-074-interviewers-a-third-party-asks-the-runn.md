@@ -2,13 +2,13 @@
 id: TLS-074
 team: tools
 title: Interviewers: a third party asks the running players about bosses, party and fun
-status: approved
+status: done
 needs_owner: no
 size: normal
 seen: 1
 found_by: owner
 evidence: none
-tokens: 0
+tokens: 162520
 ---
 
 ## What
@@ -61,3 +61,21 @@ puts an `ask.txt` into a test run, sees the NOTE in a tool reply, files the answ
 call and its questions shown in the report; `python3 tests/docs_check.py`.
 
 ## Log
+
+Built. `ask.txt` is added to the reply by `play_tools` (the tools' outer wrapper) through `KeepsBooks.interview` in
+`books.py`, not inside `poll`: a tool that calls another, and `bug`, `hint` and `note`, throw a `poll` reply away, and
+the question would be lost with it. Two additions to the ticket: an unanswered `ask.asked.txt` older than an hour
+stops holding up the next question (its session may have ended), and the interviewer copies `interview.md` into
+`saved_runs/` each round (a launcher already running has the old `backup.FILES` loaded).
+
+On a machine whose games run: take `agents/mcp/play_tools.py`, `agents/mcp/play/books.py`,
+`agents/mcp/play/notes.py`, `agents/players/interview.py`, `backup.py` and `keep.sh`, then start the interviewer by
+hand (`setsid nohup uv run agents/players/interview.py > agents/results/interview.log 2>&1 < /dev/null &`). A keeper
+already running does not commit `interview_cost.csv`; the machine's last commit of `agents/results` does.
+
+Checks: `check_play.py` passed, with the new step (before the last one-line guard in `play_tools.py`);
+`check_server.py` and `docs_check.py` passed after it. A player-style session (`PLAY_RUN`) got the NOTE once and filed
+the answer; the same script on the tools as they were gave no NOTE and refused the kind. `interview.py --once`: one
+real call, two made-up runs, 3,083 weighted tokens, $0.0062. Loop: ends with no launcher, and with a stand-in one.
+Not run: `fleet.sh play` with `INTERVIEW=1`, and no real player has answered yet.
+- Dec 27, review: the question is added to a reply inside a guard, so a fault in it never costs a tool its reply; `check_play.py` (21 ok, with the interview step) and `check_server.py` passed on the final change. Not checked before it went out: a real player answering on a fleet machine.

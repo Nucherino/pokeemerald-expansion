@@ -104,6 +104,23 @@ class KeepsBooks:
         with open(self.e.folder / "journal.md", "a") as journal:
             journal.write(f"- [{clock(self.status['playtime'])}, {self.status['badges']} badges, {self.map_folder()}] {' '.join(text.split())}\n")
 
+    def interview(self, reply: str) -> str:
+        """The interviewer's question (agents/players/interview.py) for `reply` to carry, said once: ask.txt in the run's
+        folder, renamed ask.asked.txt. Not beside another NOTE, and not on a run that is over. play_tools adds it to what
+        the player is sent, not `poll`: a tool that calls another throws that one's reply away."""
+        if self.status.get("state") != "playing" or getattr(self, "warning", "") or "NOTE:" in reply:
+            return ""
+        ask = self.e.folder / "ask.txt"
+        try:
+            question = " ".join(ask.read_text().split())
+            if not question:
+                return ""
+            ask.replace(ask.with_name("ask.asked.txt"))
+        except (OSError, ValueError):  # no question, or a file that can't be read: a game is never stopped by it
+            return ""
+        return (f"\nNOTE: someone who has not seen your game asks: {question} Answer now with bug(kind=\"interview\"), "
+                "up to six sentences, honest and specific, then play on.")
+
     def poll(self) -> str:
         """Called after every tool: notes battles that began or ended and progress made, and applies the stuck rule.
         Returns a notice for the agent when the run is over, else ""."""

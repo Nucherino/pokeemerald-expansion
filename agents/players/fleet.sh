@@ -3,6 +3,7 @@
 #   sh agents/players/fleet.sh check   story check and the short boss sim of its types -> agents/results/fleet/ (about 25 minutes)
 #   sh agents/players/fleet.sh play    its games, four at once, until STOP_AT; backups are pushed every 15 minutes without the session
 #   TRAVEL=mixed: half the games walk past the trainers (explorers), half fly first on far trips (flyers); playthrough.py, travel()
+# INTERVIEW=1: one interviewer a machine asks the running players about bosses, party and fun (interview.py).
 # The session that started the fleet collects both: git fetch, checkout of saved_runs and results/fleet, backup.py restore, --report.
 cd "$(dirname "$0")/../.." || exit 1
 [ -n "$TYPES" ] || { echo 'TYPES="FIRE WATER" is missing'; exit 1; }
@@ -20,6 +21,9 @@ play)
     mkdir -p agents/results
     sh agents/players/batch.sh
     sleep 5
+    if [ "${INTERVIEW:-0}" = 1 ] && ! pgrep -f "players/interview.py" > /dev/null; then  # asks the players questions (costs tokens)
+        setsid nohup uv run agents/players/interview.py > agents/results/interview.log 2>&1 < /dev/null &
+    fi
     pgrep -f "players/keep.sh" > /dev/null || ROUNDS=100 setsid nohup sh agents/players/keep.sh > agents/results/keep.log 2>&1 < /dev/null &  # one keeper for every line
     sleep 60; tail -n 8 agents/results/batch.log ;;
 *) echo "check or play"; exit 1 ;;

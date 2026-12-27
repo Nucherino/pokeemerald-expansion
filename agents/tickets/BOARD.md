@@ -2,12 +2,11 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Approved (2)
+## Approved (1)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [TLS-068](TLS-068-go-hands-back-still-on-the-way-again-and.md) | tools | `go` hands back 'Still on the way' again and again with no sign of where it is (TLS-060 left over) | 9 | normal |  |
-| [TLS-074](TLS-074-interviewers-a-third-party-asks-the-runn.md) | tools | Interviewers: a third party asks the running players about bosses, party and fun | 1 | normal |  |
 
 ## Open (1)
 
@@ -15,7 +14,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 |---|---|---|---|---|---|
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
 
-## Done (177)
+## Done (178)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -187,6 +186,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-035](archive/TLS-035-a-drawn-boss-fight-is-not-counted-as-a-l.md) | tools | A drawn boss fight is not counted as a loss in the run's books | 1 | small |  |
 | [TLS-051](archive/TLS-051-a-refused-switch-gives-no-reason-the-bat.md) | tools | A refused switch gives no reason: the battle reply never says your Pokemon is trapped | 1 | small |  |
 | [TLS-052](archive/TLS-052-hints-the-wailmer-line-sends-players-to.md) | tools | Hints: the Wailmer line sends players to the hideout too early; state never says the quest log has a LEGENDS entry | 1 | small |  |
+| [TLS-074](archive/TLS-074-interviewers-a-third-party-asks-the-runn.md) | tools | Interviewers: a third party asks the running players about bosses, party and fun | 1 | normal |  |
 | [TXT-002](archive/TXT-002-27-kinds-in-one-place-25-kinds-in-anothe.md) | text | "27 kinds" in one place, "25 kinds" in another | 1 | small |  |
 | [TXT-013](archive/TXT-013-next-step-does-not-say-what-to-do-inside.md) | text | Next Step does not say what to do inside the Magma Hideout | 1 | small |  |
 | [TXT-026](archive/TXT-026-the-one-that-beat-you-a-lost-boss-fight.md) | text | The one that beat you: a lost boss fight leaves nothing behind on the next try | 1 | normal | **yes** |

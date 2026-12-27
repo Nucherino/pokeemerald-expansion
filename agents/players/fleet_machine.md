@@ -16,7 +16,9 @@ or the tools, and does not open a pull request. Players cost tokens: a fleet sta
    then wait again. Keeper gone while games run:
    `ROUNDS=100 setsid nohup sh agents/players/keep.sh > agents/results/keep.log 2>&1 < /dev/null &`. Launcher dead
    with games unfinished: the starting line again (it resumes the games). A log line saying a game waits for the
-   plan's window is normal: leave it. Never run `make` or anything else that rebuilds the ROM once games run. Keep
+   plan's window is normal: leave it. Where the orchestrator's line says `INTERVIEW=1`, one interviewer a machine
+   runs beside the keeper (`interview.py`; its log is `interview.log` beside `batch.log`): it asks the players questions and ends
+   with the games. Never run `make` or anything else that rebuilds the ROM once games run. Keep
    your own turns short and few: do not read the players' talk or pictures.
 4. **When every game has ended** (`done`, `stuck` or `parked` in the table of
    `uv run agents/players/playthrough.py --report`): run that report and `uv run agents/players/backup.py save`,

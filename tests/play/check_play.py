@@ -22,7 +22,8 @@ may come in: `switch` in a single battle, against twins and in STEVEN's tag batt
 given and taken and a Mega Evolution, on saves/league.sav (check_mega), and where
 `go` must end up: a tile by map, who is there now, a storm's cave, shut doors, the Seafloor Cavern, Petalburg Gym
 and the League's rival (check_routes), and names, `buy` away from a counter, a walking trainer and what the replies
-say (check_tools). About fifteen minutes.
+say (check_tools). The interviewer's question
+(ask.txt) reaches a reply once and its answer is filed. About fifteen minutes.
 Run it after changing play_tools.py, play/, harness.lua or mcp_server.py."""
 
 import asyncio
@@ -1319,6 +1320,19 @@ async def main() -> None:
         await call("bug", "score out of 10", text="Check: fun so far.", kind="review")
         await call("bug", "7 is not allowed", text="7/10. Check: fun so far.", kind="review")
         await call("bug", "Reported", text="8/10. Check: fun so far.", kind="review")
+        # The interviewer's question (TLS-074): an empty or unreadable one is nothing, a real one comes with the next
+        # reply, once, and its answer goes to interview.md, not bugs.md
+        folder = REPO / "agents/runs" / RUN
+        for nothing in (b"", b"\xff\xfe\x00"):
+            (folder / "ask.txt").write_bytes(nothing)
+            assert "NOTE:" not in await call("state", "Route101"), nothing
+        (folder / "ask.txt").write_text("Was the last\nfight fair?\n")
+        await call("state", "NOTE: someone who has not seen your game asks: Was the last fight fair? Answer now with bug(kind=\"interview\")")
+        assert "NOTE:" not in await call("state", "Route101") and not (folder / "ask.txt").exists()
+        reports = (folder / "bugs.md").read_text()
+        await call("bug", "Reported", text="Check: quite fair.", kind="interview")
+        assert (folder / "interview.md").read_text().endswith("] Q: Was the last fight fair? | A: Check: quite fair.\n")
+        assert (folder / "bugs.md").read_text() == reports and not (folder / "ask.asked.txt").exists()
         await call("wait", "frame", frames=1900)                                    # past a snapshot (every 1800 frames)
         await call("stop", "Stopped")
         await call("start", "Back at the last snapshot", resume=True)

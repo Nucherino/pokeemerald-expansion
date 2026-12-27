@@ -21,7 +21,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent.parent  # agents/
 RUNS, SAVED = HERE / "runs", HERE / "saved_runs"
-FILES = ("game.sav", "game.sav.note", "status.json", "journal.md", "bugs.md", "hints.md", "battles.csv", "stops.log")
+FILES = ("game.sav", "game.sav.note", "status.json", "journal.md", "bugs.md", "interview.md", "hints.md", "battles.csv", "stops.log")
 SCRATCH = re.compile(r"(smoke|story|check|cloud-demo)\b|.*\.sessions$|.*-lab$")  # the test scripts' runs are made anew each time
 
 

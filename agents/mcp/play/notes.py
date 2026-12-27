@@ -17,9 +17,21 @@ def bug(name: str, text: str, kind: str = "bug") -> str:
     (what you did and what happened). kind "issue": it works, but it is unfair, confusing, boring, too hard
     or too easy. kind "idea": something the game should add or change. kind "review": your opinion after a
     Badge, up to six sentences, starting with your score out of 10 like 8/10 (7 is not allowed). kind "ui": a screen or menu that could be clearer or look more modern: name it, say
-    what is wrong and the change you want, and file it while the screen is up. A picture of the screen is kept with it. Then play on."""
-    if kind not in ("bug", "issue", "idea", "review", "ui"):
-        return 'kind is "bug", "issue", "idea", "review" or "ui".'
+    what is wrong and the change you want, and file it while the screen is up. A picture of the screen is kept with it. kind "interview": your answer
+    to the question a NOTE asked. Then play on."""
+    if kind not in ("bug", "issue", "idea", "review", "ui", "interview"):
+        return 'kind is "bug", "issue", "idea", "review", "ui" or "interview".'
+    if kind == "interview":  # an answer, not a report: no picture, snapshot or limit, and not in bugs.md
+        g = game(name)
+        asked = g.e.folder / "ask.asked.txt"
+        try:
+            question = " ".join(asked.read_text().split())
+        except (OSError, ValueError):
+            question = ""
+        with open(g.e.folder / "interview.md", "a") as file:
+            file.write(f"- [{clock(g.status['playtime'])}, {g.status['badges']} badges] Q: {question} | A: {' '.join(text.split())}\n")
+        asked.unlink(missing_ok=True)
+        return "Reported."
     if kind == "review":  # a score the makers can count; 7 is the answer of a player who has not decided
         score = re.match(r"\D{0,20}?(\d+)\s*/\s*10\b", text)
         if not score or not 1 <= int(score[1]) <= 10:

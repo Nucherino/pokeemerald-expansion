@@ -130,9 +130,16 @@ def register(server) -> None:
             before = holdings(g)
             reply = fn(name, *args, **kw)
             g = game(name)
+            def asks(words):  # the interviewer's question, if one waits; a fault in it never costs a tool its reply
+                try:  # (getattr: a running machine may take these files one at a time)
+                    return getattr(g, "interview", lambda _: "")(words)
+                except Exception:
+                    return ""
             if isinstance(reply, list):  # words and a picture
-                return [with_news(g, before, reply[0])] + reply[1:]
-            return with_news(g, before, reply)
+                words = with_news(g, before, reply[0])
+                return [words + asks(words)] + reply[1:]
+            words = with_news(g, before, reply)
+            return words + asks(words)
         return tool
 
     # In the order an agent's tool list shows them.

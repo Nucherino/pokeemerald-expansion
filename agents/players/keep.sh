@@ -7,6 +7,7 @@ while pgrep -f "playthrough.py .*[-]-tag" > /dev/null && [ $n -lt "${ROUNDS:-7}"
     sleep 900; n=$((n + 1))
     uv run agents/players/playthrough.py --report > agents/results/batch-table.txt 2>/dev/null
     git add agents/saved_runs agents/results/agent_reports.md agents/results/gym_attempts.* agents/results/playthrough_runs.csv
+    [ -f agents/results/interview_cost.csv ] && git add agents/results/interview_cost.csv
     git diff --cached --quiet || git commit -q --author="$(git log -1 --format='%an <%ae>' origin/master)" -m "Playtest: backup and reports of the running games
 
 Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
