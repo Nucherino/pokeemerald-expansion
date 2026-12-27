@@ -20,3 +20,7 @@ Ask only about what the running session saw: take the fights since the session b
 ## Log
 
 - tools lead, round 4: filed. Evidence: `agents/players/interview.py` around line 84-100 (`since_fights`, `bosses(folder)`). Example: bug-average-0-r4e, `interview.md`, [6:14] and [8:00]: 'I did not watch the Archie fight myself: it was played automatically by an earlier session'. Count by pattern match over the 126 `interview.md` files.
+- Dec 27, coder: `interview.py` tells of boss fights only since the running session began (the play time in the first
+  reply of the newest session log: a log has no timestamp; all 3,672 round 4 logs have it), else asks for a general
+  question; its brief says the same. To the minute, so a fight the session before played in that same minute counts.
+  Check: `check_play.py`, check_interview. No player or model call was made: the questions themselves are not tried.

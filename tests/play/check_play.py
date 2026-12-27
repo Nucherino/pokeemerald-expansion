@@ -6,8 +6,8 @@
 From the save at Birch's bag it picks Fire, wins the first battle with `battle`, answers the two
 questions, leaves the lab by its mat, walks to Route 101, travels to Oldale with `go`, heals, saves, asks
 the shop what it sells, stops and resumes. It first checks, without the emulator, the route planner on the maps
-alone, how the game's text and names are read (check_reading) and that Ninjask and Shedinja keep a party number
-each (check_numbers), then, on the
+alone, how the game's text and names are read (check_reading), that Ninjask and Shedinja keep a party number
+each (check_numbers) and which fights the interviewer is told of (check_interview), then, on the
 game it saved, `use_item` with Rare Candies, `fly`, a battle with three moves and `catch` (check_bag), then, on
 saves/cable-car.sav, `go` from Mt. Chimney's cable car station (check_cable_car), `catch` when the lead faints
 and who `battle` "auto" says fainted (check_faint), what `catch` says when it did not weaken (check_weaken), a lost or
@@ -162,6 +162,36 @@ def check_numbers() -> None:
     g.e = Party(other, slot("STEELIX_MEGA", 72)).e  # it Mega Evolved, and another species is the same one still
     assert numbers(g) == [(1, "STEELIX_MEGA"), (2, "HERACROSS")], numbers(g)
     print("ok: Ninjask and Shedinja keep a number each, a Mega keeps its own")
+
+
+def check_interview() -> None:
+    """The interviewer (agents/players/interview.py) is told of the fights the running session played and no others, and
+    asks a general question when there are none (TLS-078): the facts it writes, with no player and no model."""
+    import interview
+    kept = interview.RUNS, interview.status
+    with tempfile.TemporaryDirectory() as made:
+        interview.RUNS = Path(made)
+        interview.status = lambda name: {"state": "playing", "type": "BUG", "travel": "flyer", "badges": 2, "playtime": 7300}
+        run, sessions = Path(made) / "one", Path(made) / "one.sessions"
+        run.mkdir()
+        sessions.mkdir()
+        (run / "battles.csv").write_text("start,kind,opponent,outcome,party_after\n" + "".join(
+            f"{start},trainer,{who},won,VENIPEDE:20\n" for start, who in ((100, "ROXANNE_1"), (3700, "BRAWLY_1"))))
+
+        def session(number: int, clock: str) -> str:
+            reply = {"type": "user", "message": {"content": [{"type": "tool_result", "content": f"Badges 2, play time {clock}."}]}}
+            (sessions / f"session-{number}.json").write_text(json.dumps(reply) + "\n")
+            told, mark = interview.facts("one")
+            assert mark["bosses"] == 2, mark
+            return told
+
+        session(2, "0:00")
+        told = session(10, "1:00")  # the newest by its number
+        assert "BRAWLY_1" in told and "ROXANNE_1" not in told and "general question" not in told, told
+        told = session(11, "2:00")
+        assert "boss fight:" not in told and "ask a general question" in told, told
+    interview.RUNS, interview.status = kept
+    print("ok: the interviewer asks only about the running session's fights, else a general question")
 
 
 def continued(run: str, save: Path) -> tuple:
@@ -1320,6 +1350,7 @@ async def main() -> None:
     check_planner()
     check_reading()
     check_numbers()
+    check_interview()
     server = StdioServerParameters(command="uv", args=["run", "--quiet", "agents/mcp/mcp_server.py"],
                                    cwd=REPO, env={"DISPLAY": os.environ.get("DISPLAY", ":0")})
     async with stdio_client(server) as (read, write), ClientSession(read, write) as session:

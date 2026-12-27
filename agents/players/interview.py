@@ -4,7 +4,8 @@
 """Ask the running players what they think: uv run agents/players/interview.py [--once]
 
 A third party that has not seen the game puts one question to each run of this machine that has something new to tell
-(a boss fight, a Badge, 40 minutes of play). One headless call writes the questions of all runs together; each goes to
+(a boss fight, a Badge, 40 minutes of play). A run's sessions share only its notes, so a fight is asked about only if the
+running session played it; else the question is a general one. One headless call writes the questions of all runs together; each goes to
 the run's ask.txt, a tool reply carries it to the player, and bug(kind="interview") files the answer in the run's
 interview.md. It loops every EVERY minutes (default 20) while a launcher runs and ends with them; --once: one round, the
 questions printed. Its cost is added to agents/results/interview_cost.csv. It costs tokens: started only on the owner's
@@ -30,6 +31,9 @@ FORGOTTEN = 60 * 60  # seconds after which a question nobody answered (its sessi
 BRIEF = """You have not seen the game. You interview players of a monotype ROM hack of Pokemon Emerald for its makers.
 You get a few facts about each run. For every run, ask ONE question, at most two sentences, about what just happened to
 that player.
+
+A player remembers only the session it is in now. Ask about a fight only when the facts give it as a `boss fight` line;
+when they give none, ask a general question: the choice of Pokemon, the pace, what they would change.
 
 Over a run's questions, cover: the last boss fight (too hard, too easy or fair, and why); whether the battle looked and
 felt exciting (the animations, the type aura, the VS screen, the boss's lines, a Mega Evolution); whether there were
@@ -58,6 +62,16 @@ def bosses(folder) -> list[dict]:
             return [r for r in csv.DictReader(file) if r.get("kind") == "trainer" and BOSS.match(r.get("opponent") or "")]
     except (OSError, csv.Error):
         return []
+
+
+def session_began(name: str) -> int | None:
+    """The game clock (seconds, to the minute) when the run's running session began: the play time in the first reply of
+    the newest log, NAME.sessions/session-N.json (every session calls `state` first). None: it has said none yet."""
+    logs = sorted((RUNS / f"{name}.sessions").glob("session-*.json"), key=lambda p: int(re.sub(r"\D", "", p.stem) or 0))
+    for line in lines(logs[-1]) if logs else []:
+        if '"tool_result"' in line and (said := re.search(r"play time (\d+):(\d\d)", line)):
+            return 3600 * int(said[1]) + 60 * int(said[2])
+    return None
 
 
 def pending(folder) -> bool:
@@ -96,7 +110,11 @@ def facts(name: str) -> tuple[str, dict] | None:
         party = "?"
     told = [f"## {name}", f"type {now.get('type', '?')}, starter {starter}, travels as a {now.get('travel', '?')}, "
             f"{now['badges']} badges, {clock(now['playtime'])} of play", f"party (species:level): {party}"]
-    for row in fights[since_fights:][-6:]:
+    began = session_began(name)  # fights before it were another session's: the player cannot say anything of them
+    seen = [r for r in fights[since_fights:] if began is not None and (r.get("start") or "").isdigit() and int(r["start"]) >= began]
+    if not seen:
+        told.append("no boss fight to ask about: ask a general question (choice of Pokemon, pace, what they would change)")
+    for row in seen[-6:]:
         told.append(f"boss fight: {row.get('opponent')}, {row.get('outcome')}; their team {row.get('foe')}; the player's {row.get('party')}")
     review = [line for line in lines(folder / "bugs.md") if "] (review) " in line]
     if review:
