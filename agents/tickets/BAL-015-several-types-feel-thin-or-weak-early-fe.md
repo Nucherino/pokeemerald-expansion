@@ -42,3 +42,4 @@ None of these options was simulated or played. Numbers: agents/results/balance_a
   - Tried in the simulator together with BAL-006 (Roxanne and Brawly two levels lower); the numbers go to the owner
     before it reaches dev.
 - Dec 26, the owner on Ice's early Snover doubling the second guardian Abomasnow: "I would change the early Snover if possible otherwise it's fine." Vanillite moves up in its place; Snover leaves Ice's grass.
+- Dec 27, the owner on the swap's side effects (Ice at 29 wild families; Wally without a Mega against Ice): "Put the Snover in somewhere else for both vanillite and Snover available for 30. Wally keeps his Snover and Abomasnow." Snover goes to the Dewford stretch in Vanillite's old place.
