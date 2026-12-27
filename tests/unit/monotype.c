@@ -951,6 +951,22 @@ TEST("Monotype: the rival's team beats your type and only grows; Wally's is your
     EXPECT_GT(megaTeams, 6); // most rival types have a Pokémon that can Mega Evolve
 }
 
+// The rival's lead on Route 110 is Lv20 plus the shift (the owner, Dec 27). Against Normal it is still a Riolu.
+TEST("Monotype: the rival on Route 110 is lower for the types she walled")
+{
+    static const struct { u8 type, lead; } leads[] = {{TYPE_NORMAL, 19}, {TYPE_FIGHTING, 18}, {TYPE_GHOST, 19}, {TYPE_GRASS, 17}};
+    struct Pokemon *party = gParties[B_TRAINER_OPPONENT_A];
+
+    for (u32 i = 0; i < ARRAY_COUNT(leads); i++)
+    {
+        VarSet(VAR_MONOTYPE, leads[i].type);
+        EXPECT_EQ(MonotypeBuildGeneratedBoss(party, GetTrainerStructFromId(TRAINER_BRENDAN_ROUTE_110_MUDKIP)), 3);
+        EXPECT_EQ(GetMonData(&party[2], MON_DATA_LEVEL), leads[i].lead);
+        EXPECT_NE(GetMonData(&party[2], MON_DATA_SPECIES), SPECIES_LUCARIO);
+    }
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
 // Tailored bosses: only the listed bosses are tailored, and without a pair the team is the boss's own.
 // (The pairs live in trainers.party, which the test build replaces: agents/sim/boss_teams.py shows the real teams.)
 TEST("Monotype: tailored bosses keep their own team unless a pair is listed")
@@ -2641,7 +2657,7 @@ TEST("Monotype: the rival and Wally are not raised against the types that lose t
     {
         {TRAINER_MAY_RUSTBORO_TORCHIC, TYPE_FIGHTING, 2, 13}, {TRAINER_MAY_RUSTBORO_TORCHIC, TYPE_BUG, 2, 15}, {TRAINER_BRENDAN_RUSTBORO_MUDKIP, TYPE_GHOST, 2, 15},
         {TRAINER_MAY_RUSTBORO_TORCHIC, TYPE_WATER, 2, 15}, {TRAINER_MAY_RUSTBORO_TORCHIC, TYPE_NORMAL, 2, 16},
-        {TRAINER_MAY_ROUTE_110_TORCHIC, TYPE_ELECTRIC, 3, 20}, {TRAINER_MAY_ROUTE_110_TORCHIC, TYPE_DARK, 3, 19}, {TRAINER_MAY_ROUTE_110_TORCHIC, TYPE_NORMAL, 3, 21},
+        {TRAINER_MAY_ROUTE_110_TORCHIC, TYPE_ELECTRIC, 3, 20}, {TRAINER_MAY_ROUTE_110_TORCHIC, TYPE_DARK, 3, 19}, {TRAINER_MAY_ROUTE_110_TORCHIC, TYPE_NORMAL, 3, 19},
         {TRAINER_WALLY_MAUVILLE, TYPE_GRASS, 3, 21}, {TRAINER_WALLY_MAUVILLE, TYPE_DRAGON, 3, 21}, {TRAINER_WALLY_MAUVILLE, TYPE_BUG, 3, 23},
     };
     struct Pokemon *party = gParties[B_TRAINER_OPPONENT_A];

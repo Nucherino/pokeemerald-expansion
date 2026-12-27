@@ -19,3 +19,5 @@ Lower her Route 110 team for these four types by two or three levels in the riva
 
 ## Log
 - Dec 27: the owner said yes ("I want all of A to F implemented").
+- Dec 27: Route 110 shifts in rivals.h: Normal +1 to -1, Fighting -1 to -2, Ghost 0 to -1, Grass -2 to -3 (sim, 48 battles each: 6 to 90, 40 to 54, 46 to 56, 52 to 69%).
+- The Normal cliff is the lead: Riolu becomes Lucario at Lv20 (lead = 18 + shift + 2); at shift 0 it won 3 of 24, so -1 is the smallest drop that passes it, though above the 50 to 80% aim.

@@ -58,12 +58,14 @@ static const struct TeamStage sWallyStages[] =
 // Levels the rival and Wally gain (or, below zero, give up) against each type of player, fight by fight. Like the
 // gyms' swap pairs this is one rule for all 18 types: each cell is placed by that type's sim win rate, so a type
 // its rival's type crushes meets a rival who is further behind. Written by agents/sim/rival_shift.py.
+// Route 110 by hand since (the owner, Dec 27): lower for Normal, Fighting, Ghost and Grass, who lost it most in play.
+// Against Normal the lead must stay under Lv20, a Riolu: as a Lucario it walls the type.
 static const s8 sRivalLevelShifts[ARRAY_COUNT(sRivalStages)][NUMBER_OF_MON_TYPES] =
 {
     // RIVAL SHIFTS BEGIN
     {[TYPE_FIGHTING] = -1, [TYPE_GHOST] = -1, [TYPE_DRAGON] = -1, [TYPE_DARK] = -1, [TYPE_STEEL] = -1, [TYPE_FIRE] = -2, [TYPE_GRASS] = -2, [TYPE_ELECTRIC] = -2, [TYPE_ICE] = -2, [TYPE_FAIRY] = -2, [TYPE_ROCK] = -2}, // the lower six lost 22 of 39 first tries at one level up or two
     {[TYPE_NORMAL] = 1, [TYPE_FIGHTING] = -2, [TYPE_FLYING] = -3, [TYPE_POISON] = -1, [TYPE_ROCK] = 2, [TYPE_STEEL] = 1, [TYPE_FIRE] = 1, [TYPE_GRASS] = -2, [TYPE_ELECTRIC] = 2, [TYPE_PSYCHIC] = -1, [TYPE_DARK] = 1, [TYPE_FAIRY] = 1},
-    {[TYPE_NORMAL] = 1, [TYPE_FIGHTING] = -1, [TYPE_FLYING] = -4, [TYPE_POISON] = -3, [TYPE_GROUND] = -3, [TYPE_ROCK] = -1, [TYPE_STEEL] = -3, [TYPE_FIRE] = -1, [TYPE_WATER] = -3, [TYPE_GRASS] = -2, [TYPE_PSYCHIC] = -1, [TYPE_ICE] = -1, [TYPE_DRAGON] = -3, [TYPE_DARK] = -1, [TYPE_FAIRY] = -1},
+    {[TYPE_NORMAL] = -1, [TYPE_FIGHTING] = -2, [TYPE_FLYING] = -4, [TYPE_POISON] = -3, [TYPE_GROUND] = -3, [TYPE_ROCK] = -1, [TYPE_GHOST] = -1, [TYPE_STEEL] = -3, [TYPE_FIRE] = -1, [TYPE_WATER] = -3, [TYPE_GRASS] = -3, [TYPE_PSYCHIC] = -1, [TYPE_ICE] = -1, [TYPE_DRAGON] = -3, [TYPE_DARK] = -1, [TYPE_FAIRY] = -1},
     {[TYPE_NORMAL] = 1, [TYPE_FIGHTING] = -4, [TYPE_FLYING] = -3, [TYPE_POISON] = -2, [TYPE_GROUND] = -1, [TYPE_ROCK] = 2, [TYPE_BUG] = 3, [TYPE_GHOST] = -2, [TYPE_STEEL] = 2, [TYPE_FIRE] = 1, [TYPE_WATER] = -1, [TYPE_GRASS] = -4, [TYPE_PSYCHIC] = -1, [TYPE_ICE] = 2, [TYPE_DARK] = -3, [TYPE_FAIRY] = 3, [TYPE_DRAGON] = -2},
     {[TYPE_GROUND] = 1, [TYPE_ROCK] = 1, [TYPE_BUG] = 1, [TYPE_STEEL] = 1, [TYPE_FIRE] = 1, [TYPE_WATER] = 1, [TYPE_GRASS] = -1, [TYPE_PSYCHIC] = 1, [TYPE_ICE] = 1, [TYPE_FAIRY] = 1},
     {[TYPE_NORMAL] = -3, [TYPE_FIGHTING] = -4, [TYPE_FLYING] = -4, [TYPE_ROCK] = -3, [TYPE_STEEL] = -2, [TYPE_FIRE] = -1, [TYPE_WATER] = -1, [TYPE_GRASS] = -2, [TYPE_ELECTRIC] = -2, [TYPE_PSYCHIC] = -3, [TYPE_ICE] = -3, [TYPE_DARK] = -2, [TYPE_FAIRY] = -1, [TYPE_BUG] = -2},

@@ -167,6 +167,9 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   Fighting, Bug and Ghost in Rustboro, Electric and Dark on Route 110, Grass and Dragon in Mauville. Two pairs were still hopeless and
   have levels below the normal team: Fighting in Rustboro two (lead 13), Dark on Route 110 one (lead 19, so that it is still a Riolu:
   as a Lucario, from Lv20, it won nearly every simulated fight).
+  Lower again on Route 110 (the owner, Dec 27) for the four types whose players lost it most (first tries: Normal 0 of 7,
+  Fighting 1 of 7, Ghost 2 of 6, Grass 2 of 7): Normal two levels (lead 19, a Riolu, as against Dark), Fighting, Ghost and
+  Grass one (leads 18, 19, 17). Simulated wins: Normal 6 to 90%, Fighting 40 to 54%, Ghost 46 to 56%, Grass 52 to 69%.
 - **Tate & Liza and Wallace switch out of bad matchups** (`Smart Switching`); Juan does not. `Deep Partner Thinking` was tried on the
   twins: no gain in the simulator, and it can freeze a double battle in this version of the base project (BAL-009).
 - **The trainers inside the Gyms** (about 890 played fights, none lost) stand two to five levels under their Leader's ace instead of
