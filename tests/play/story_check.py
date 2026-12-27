@@ -1665,6 +1665,12 @@ def run(type_name: str, functions, move_power, scenes: str) -> list[str]:
     case = Run(type_name, functions, move_power)
     try:
         case.start()
+        if any(problem.startswith("setup:") for problem in case.problems):
+            # Seen once: the type menu took its keys before it was up, and a Poison run was played as Normal, 33
+            # faults that were none. A game that starts wrong is started once more.
+            case.emu.close()
+            case = Run(type_name, functions, move_power)
+            case.start()
         if "m" in scenes:
             for scene in range(6):
                 case.mentor_scene(scene)
