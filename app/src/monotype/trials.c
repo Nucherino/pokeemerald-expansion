@@ -4,10 +4,12 @@
 #include "battle_setup.h"
 #include "constants/opponents.h"
 #include "event_data.h"
+#include "malloc.h"
 #include "monotype.h"
 #include "move.h"
 #include "pokemon.h"
 #include "rtc.h"
+#include "script_menu.h"
 #include "script_pokemon_util.h"
 #include "string_util.h"
 #include "constants/event_objects.h"
@@ -319,6 +321,54 @@ bool32 MonotypeHyperTrain(void)
     }
     CalculateMonStats(mon);
     return trained;
+}
+
+// One line of the mentor's list: the stat and where it stands, MAX where a Bottle Cap has nothing left to raise.
+void BufferMonotypeHyperTrainLine(struct Pokemon *mon, u32 stat, u8 *dst)
+{
+    static const u8 *const names[NUM_STATS] =
+    {
+        [STAT_HP]    = COMPOUND_STRING("HP{CLEAR_TO 56}"),
+        [STAT_ATK]   = COMPOUND_STRING("ATTACK{CLEAR_TO 56}"),
+        [STAT_DEF]   = COMPOUND_STRING("DEFENSE{CLEAR_TO 56}"),
+        [STAT_SPEED] = COMPOUND_STRING("SPEED{CLEAR_TO 56}"),
+        [STAT_SPATK] = COMPOUND_STRING("SP. ATK{CLEAR_TO 56}"),
+        [STAT_SPDEF] = COMPOUND_STRING("SP. DEF{CLEAR_TO 56}"),
+    };
+    u32 iv = GetMonData(mon, MON_DATA_HP_IV + stat);
+
+    dst = StringCopy(dst, names[stat]);
+    if (iv >= MAX_PER_STAT_IVS || GetMonData(mon, MON_DATA_HYPER_TRAINED_HP + stat))
+    {
+        StringCopy(dst, COMPOUND_STRING("MAX"));
+    }
+    else
+    {
+        dst = ConvertIntToDecimalStringN(dst, iv, STR_CONV_MODE_LEFT_ALIGN, 2);
+        dst = StringCopy(dst, COMPOUND_STRING("/"));
+        ConvertIntToDecimalStringN(dst, MAX_PER_STAT_IVS, STR_CONV_MODE_LEFT_ALIGN, 2);
+    }
+}
+
+// Special: puts the six lines for party slot VAR_0x8004 on the stack `dynmultistack` shows; the choice comes back
+// as the stat. FALSE, with no list, for an Egg.
+bool32 BuildMonotypeHyperTrainList(void)
+{
+    static const u8 order[NUM_STATS] = {STAT_HP, STAT_ATK, STAT_DEF, STAT_SPATK, STAT_SPDEF, STAT_SPEED};
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][gSpecialVar_0x8004];
+
+    if (gSpecialVar_0x8004 >= PARTY_SIZE || GetMonData(mon, MON_DATA_IS_EGG))
+        return FALSE;
+    MultichoiceDynamic_InitStack(NUM_STATS);
+    for (u32 i = 0; i < NUM_STATS; i++)
+    {
+        u8 *name = Alloc(32); // the menu frees it
+        struct ListMenuItem item = {.name = name, .id = order[i]};
+
+        BufferMonotypeHyperTrainLine(mon, order[i], name);
+        MultichoiceDynamic_PushElement(item);
+    }
+    return TRUE;
 }
 
 static const u16 sGymRematches[NUM_BADGES] =

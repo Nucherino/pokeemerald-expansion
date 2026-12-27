@@ -68,7 +68,8 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 - **Mentor**: six scenes with gifts (an early TM of the type, the held item, a strong TM of the type, two TMs against
   the rival's type; Dragon and Fairy get the strong one, Dragon Claw or Dazzling Gleam, after Badge 1 and the item after
   Badge 2, because they lost the most before Badge 3), a phone call for each trial, a TM against each Gym in that town's Center
-  (`app/dev_scripts/monotype_gym_tms.py`), Hyper Training at the Totem Den.
+  (`app/dev_scripts/monotype_gym_tms.py`), Hyper Training at the Totem Den (the list says where each stat stands, MAX or
+  its IV out of 31; picking a MAX stat goes back to the list).
 - **A loss teaches** (owner, Dec 26): the Gym's guide says the Leader's strongest level before the first try. After a
   lost Gym fight the mentor speaks in the Center (type, level, the Pokémon that felled the most, one answer the player
   has) and offers the way back to the Gym's door (`app/src/monotype/loss.c`, lines in

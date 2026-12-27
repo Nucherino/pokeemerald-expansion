@@ -658,6 +658,7 @@ gSpecials::
 	def_special SetMonotypeDenBattle
 	def_special GetMonotypeDenState
 	def_special MonotypeHyperTrain
+	def_special BuildMonotypeHyperTrainList
 	def_special CheckMonotypeAllRematches
 	def_special BufferMonotypeWallyMon
 	def_special SetUpMonotypeMentor

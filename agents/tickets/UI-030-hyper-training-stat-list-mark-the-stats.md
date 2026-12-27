@@ -20,3 +20,5 @@ Each line of the list says where the stat stands, for example "SP. ATK  MAX" for
 ## Log
 - Round 4 (Dec 27): filed as an upgrade.
 - Dec 27: the owner said yes ("Ya build G H I").
+- Dec 27, built: the list says MAX (perfect or trained) or the IV as N/31 (trials.c `BuildMonotypeHyperTrainList`); a MAX pick goes back to the list; an Egg is turned down before it.
+- Checks: make; make check TESTS=Monotype 122/122; smoke 55/55; docs_check; list looked at in game (MAX pick, training, list again). Not run: story check's Totem Den scene.

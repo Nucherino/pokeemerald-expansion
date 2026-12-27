@@ -4130,3 +4130,24 @@ TEST("Monotype: from Badge 3 on the rim flashes at the send-out and then glows, 
     EXPECT_EQ(*shown, last);
     EndAuraTest();
 }
+
+TEST("Monotype: the Hyper Training list marks a perfect or trained stat MAX and shows the other IVs")
+{
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][0];
+    u32 perfect = 31, low = 4;
+    bool32 trained = TRUE;
+    u8 line[32];
+
+    CreatePartyMon(0, SPECIES_MACHOP);
+    for (u32 stat = 0; stat < NUM_STATS; stat++)
+        SetMonData(mon, MON_DATA_HP_IV + stat, &low);
+    SetMonData(mon, MON_DATA_ATK_IV, &perfect);
+    SetMonData(mon, MON_DATA_HYPER_TRAINED_SPATK, &trained);
+
+    BufferMonotypeHyperTrainLine(mon, STAT_ATK, line);
+    EXPECT_EQ(StringCompare(line, COMPOUND_STRING("ATTACK{CLEAR_TO 56}MAX")), 0);
+    BufferMonotypeHyperTrainLine(mon, STAT_SPATK, line);
+    EXPECT_EQ(StringCompare(line, COMPOUND_STRING("SP. ATK{CLEAR_TO 56}MAX")), 0);
+    BufferMonotypeHyperTrainLine(mon, STAT_HP, line);
+    EXPECT_EQ(StringCompare(line, COMPOUND_STRING("HP{CLEAR_TO 56}4/31")), 0);
+}

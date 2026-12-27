@@ -102,6 +102,8 @@ struct WildEncounterTypes;
 bool32 IsMonotypePickOfMap(u32 mapGroup, u32 mapNum, const struct WildEncounterTypes *table, enum Species species);
 struct Trainer;
 bool32 MonotypeHyperTrain(void);
+void BufferMonotypeHyperTrainLine(struct Pokemon *mon, u32 stat, u8 *dst);
+bool32 BuildMonotypeHyperTrainList(void);
 u32 CountMonotypeGymRematches(void);
 bool32 IsMonotypeGymRematchWon(u32 gym);
 enum Species GetMonotypeSpotLegendary(u32 type, u32 spot);

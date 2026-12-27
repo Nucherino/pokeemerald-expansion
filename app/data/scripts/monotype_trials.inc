@@ -375,18 +375,15 @@ Common_EventScript_DenMentorSilver::
 	special ChoosePartyMon @ (waits by itself)
 	goto_if_ge VAR_0x8004, PARTY_SIZE, Common_EventScript_DenMentorEnd
 	bufferpartymonnick STR_VAR_1, VAR_0x8004
+Common_EventScript_DenMentorStats:
+	specialvar VAR_RESULT, BuildMonotypeHyperTrainList @ each stat and where it stands
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_DenMentorAlready
 	message Common_Text_HyperTrainWhichStat
 	waitmessage
-	dynmultipush Common_Text_StatHP, STAT_HP
-	dynmultipush Common_Text_StatAttack, STAT_ATK
-	dynmultipush Common_Text_StatDefense, STAT_DEF
-	dynmultipush Common_Text_StatSpAtk, STAT_SPATK
-	dynmultipush Common_Text_StatSpDef, STAT_SPDEF
-	dynmultipush Common_Text_StatSpeed, STAT_SPEED
 	dynmultistack 0, 0, FALSE, 6, FALSE, STAT_HP, DYN_MULTICHOICE_CB_NONE
 	goto_if_eq VAR_RESULT, MULTI_B_PRESSED, Common_EventScript_DenMentorEnd
 	specialvar VAR_RESULT, MonotypeHyperTrain
-	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_DenMentorAlready
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_DenMentorStatMaxed
 	removeitem ITEM_BOTTLE_CAP
 	playfanfare MUS_LEVEL_UP
 	msgbox Common_Text_HyperTrainDone, MSGBOX_DEFAULT
@@ -416,6 +413,10 @@ Common_EventScript_DenMentorExplain::
 Common_EventScript_DenMentorEnd::
 	release
 	end
+
+Common_EventScript_DenMentorStatMaxed:
+	msgbox Common_Text_HyperTrainAlready, MSGBOX_DEFAULT
+	goto Common_EventScript_DenMentorStats @ another stat, or B
 
 Common_EventScript_DenMentorAlready::
 	msgbox Common_Text_HyperTrainAlready, MSGBOX_DEFAULT
@@ -500,18 +501,6 @@ Common_Text_VsSeekerExplain:
 	.string "From now on, TRAINERS won't phone\n"
 	.string "you for rematches. You decide when.$"
 
-Common_Text_StatHP:
-	.string "HP$"
-Common_Text_StatAttack:
-	.string "ATTACK$"
-Common_Text_StatDefense:
-	.string "DEFENSE$"
-Common_Text_StatSpAtk:
-	.string "SP. ATK$"
-Common_Text_StatSpDef:
-	.string "SP. DEF$"
-Common_Text_StatSpeed:
-	.string "SPEED$"
 
 @ WALLACE, in the CAVE OF ORIGIN and at the SKY PILLAR's door: how many trials are left, and where the next one is
 @ (nothing in the story said that the PILLAR stays silent without them).
