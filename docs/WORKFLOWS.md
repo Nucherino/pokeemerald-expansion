@@ -46,6 +46,8 @@ in git).
 
 ## The checks on GitHub
 
+While Actions is switched off for the repository (`docs/HANDOFF.md`), these checks are run by hand instead.
+
 Work lands on `dev`, checked on the machine that made it (the table above). When a batch is ready, `dev` is merged
 into `master` (`git push origin dev:master`, a fast-forward), and that push starts `.github/workflows/ci.yml` on
 GitHub's machines (free for a public repository). The tick on `master`'s commit is the result; a red one is put right
@@ -83,12 +85,13 @@ after a balance change, and the documents that a story change touches.
 The redrawn screens come from scripts that read the original art from git, so they can be rerun:
 `uv run --with pillow app/dev_scripts/monotype_frame_gfx.py`, and the same for `monotype_battle_gfx.py`,
 `monotype_party_gfx.py`, `monotype_dex_gfx.py`, `monotype_font.py`, `monotype_pokenav_gfx.py`, `monotype_bag_gfx.py`,
-`monotype_summary_gfx.py`, `monotype_card_gfx.py`. The aura's pictures and colours (Badge 6 and up, behind the player's
+`monotype_summary_gfx.py`, `monotype_card_gfx.py`, `monotype_mega_tab_gfx.py`. The aura's pictures and colours (Badge 6 and up, behind the player's
 Pokémon) need no Pillow: `python3 app/dev_scripts/monotype_aura_gfx.py` (`--show` prints them). `uv run tests/play/screens.py OUT` takes pictures of the menus from
 a saved game.
 
-Mock pictures of screen options, painted on real pictures and not built (the eleven screen tickets UI-009, UI-010 and
-UI-018 to UI-026): `uv run app/dev_scripts/monotype_ui_options.py`; how to run it is at the top of the script.
+`app/dev_scripts/monotype_ui_options.py` drew the options of the screen tickets UI-009, UI-010 and UI-018 to UI-026, all
+decided. It stays for its drawing helpers (the START MEGA tab uses them); the save behind most of its base pictures is
+no longer kept.
 
 The Pokémon's richer colours are one rule in `app/dev_scripts/monotype_rich_palettes.py`; `make` applies it (nothing
 to run by hand, nothing to commit). `python3 app/dev_scripts/monotype_rich_palettes.py --check` puts every palette

@@ -24,7 +24,7 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 - Mega Evolution is the only battle gimmick. The type chart is the official one.
 - **Wild levels follow the team**: a wild Pokémon is never more than 4 levels under the party's
   strongest, up to a level per Badge (`sNextAces`): 11 before Badge 1, 16 before Badge 2, then 2 under the next Gym's ace
-  (59 after Badge 8), or 8 under it for Winona, Tate & Liza and Juan (34, 42, 49, as their aces went up). It only raises, and not past the level before
+  (61 after Badge 8), or 8 under it for Winona, Tate & Liza and Juan (34, 42, 49, as their aces went up). It only raises, and not past the level before
   the wild one's own evolution (no Lv30 Zigzagoon); the type's own picks evolve instead, as they already did.
   So a catch joins near the team and there is somewhere to train after a loss.
 - No level caps (a cap would hurt players who like to grind): scaled experience is
@@ -274,7 +274,7 @@ multi-battle party layouts, the Safari health box.
 - `agents/players/playthrough.py`: agent runs with the tools in `agents/mcp/play_tools.py` and `agents/mcp/play/`.
 
 ## Dropped
-Act 2 with extra Gyms, raids, mentors as optional Leaders, past champions, new sprites and animations, dual-type
+Act 2 with extra Gyms, raids, mentors as optional Leaders, past champions, dual-type
 and random-type modes, a Nuzlocke mode, Exp. Candy rewards.
 
 ## Defaults the orchestrator chose (the owner may overrule any)
@@ -311,7 +311,3 @@ and random-type modes, a Nuzlocke mode, Exp. Candy rewards.
   Needs the place, the time of day and the device.
 - **Not played by agents:** the legendary's fight on the Sky Pillar after the storm (the tools can't ride the Mach
   Bike over the cracked floors; the story check plays the fight).
-
-## Next
-1. Agent playthroughs to hunt story bugs on this build.
-2. A sim of the stretch after Badge 8, then League shifts (`agents/sim/rival_shift.py`).

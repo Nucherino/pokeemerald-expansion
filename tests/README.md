@@ -2,7 +2,7 @@
 
 | Folder | What | Run it | Time on 4 cores |
 |---|---|---|---|
-| `unit/` | about 6,000 tests that run inside the game: battles, moves, abilities, items, saves. The hack's own are in `unit/monotype.c`; the rest came with the expansion | `make check -j4` | the longest build step, then a few minutes |
+| `unit/` | about 6,000 tests that run inside the game: battles, moves, abilities, items, saves. The hack's own are in `unit/monotype.c`, `unit/battle/monotype_practice.c` and `unit/battle/form_change/monotype_mega_anim.c`; the rest came with the expansion | `make check -j4` | the longest build step, then a few minutes |
 | `play/` | checks that play the built ROM in the mGBA emulator | below | |
 | `docs_check.py` | checks that every file a document names exists | `python3 tests/docs_check.py` | a second |
 
@@ -13,7 +13,7 @@
 | Script | What it plays | When to run it | Time |
 |---|---|---|---|
 | `smoke.py` | every type with every starter through the first battle (54 games), and the Pokédex's search results (which way A, B and START lead) | after any change to the game | 1 minute |
-| `story_check.py -j 4` | every scene of the hack for all 18 types: the mentor, the quest log, the trials, the rival, bosses, the road to the League, the credits (watched and skipped; the save file is whole), New Game+. Writes a sheet of text boxes per type to `play/results/story/` (not in git) | after a change to dialogue, scenes or scripts | about 85 minutes here; GitHub plays the 18 types at once |
+| `story_check.py -j 4` | every scene of the hack for all 18 types: the mentor, the quest log, the trials, the rival, lost fights, bosses, the road to the League, the credits (watched and skipped; the save file is whole), New Game+. Writes a sheet of text boxes per type to `play/results/story/` (not in git) | after a change to dialogue, scenes or scripts | about 85 minutes here; GitHub plays the 18 types at once |
 | `check_harness.py` | the commands of the script that runs inside mGBA (`agents/mcp/harness.lua`), and that a snapshot taken in the middle of a save does not damage the save file | after changing `harness.lua` | 1 minute |
 | `check_save.py GAME.sav …` | nothing: it reads save files and names the damaged sectors (plain `python3`, no ROM) | when a game says its save is corrupted | a second |
 | `check_play.py`, `check_server.py` | the players' tools and the emulator server | after changing `agents/mcp/play_tools.py`, `play/` or `mcp_server.py` | 8 minutes, 1 minute |

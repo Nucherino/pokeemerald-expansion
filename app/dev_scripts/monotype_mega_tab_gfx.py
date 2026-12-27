@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Monotype (UI-025): the START MEGA tab that stands on the Mega trigger in battle (src/monotype/mega_tab.c). It is made of
 the L MOVE INFO tab: its frame, its white key box and its colour numbers, so both wear one palette.
-Run from the repo root: uv run --with pillow app/dev_scripts/monotype_mega_tab.py"""
+Run from the repo root: uv run --with pillow app/dev_scripts/monotype_mega_tab_gfx.py"""
 import os
 from PIL import Image
 from monotype_ui_options import TINY, nine_slice, rect, stamp  # the option the owner picked was drawn with these
