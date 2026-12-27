@@ -2,13 +2,13 @@
 id: TXT-029
 team: text
 title: Quest log counts the legends two ways (2 of 3, and 2 of 6)
-status: approved
+status: done
 needs_owner: no
 size: small
 seen: 1
 found_by: orchestrator, round 4
 evidence: app/src/monotype/mentor.c:668 and :839; fighting-average-0-r4f
-tokens: 0
+tokens: 60000
 ---
 
 ## What

@@ -2,13 +2,13 @@
 id: TXT-030
 team: text
 title: The Weather Institute's scientist says Castform can be traded at the exchange aide
-status: approved
+status: done
 needs_owner: no
 size: small
 seen: 1
 found_by: orchestrator, round 4
 evidence: 3 games (bug-average-1-r4f, ground-average-1-r4f): a gift the run cannot use; app/data/maps/Route119_WeatherInstitute_2F/scripts.inc:82
-tokens: 0
+tokens: 85742
 ---
 
 ## What
