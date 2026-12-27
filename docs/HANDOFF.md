@@ -4,28 +4,30 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Now (Dec 26, evening): building the owner's picks from the three-round report.** Read this block first; the older
+**Now (Dec 27): the owner's picks are built; what is left before the release.** Read this block first; the older
 blocks below are history.
-- The picks are on the tickets (each Log has a line "Dec 26, the owner's picks"); `agents/tickets/BOARD.md` shows
-  what is approved. Dropped on the owner's word: UI-018, 020, 021, 024, 026 (screens stay as they are), SPR-006 to
-  008, ANI-012, 019, 022, 027 (those moves keep their animation), BAL-011 (Flannery, Norman, Winona stay).
-- Built on side branches, each waits for my review before `dev`: `t/SPR-004` (eight sprite picks, checked, ready);
-  `t/ANI-yes` (the two proposal branches merged; a coder takes the four dropped moves out again); `t/UI-009` (start
-  menu C, quest log header B, Trainer Card B); `t/UI-019` (Pokédex chips A, grey field moves A, START MEGA tab A).
-- Balance (BAL-006, 009, 010, 012, 013, 014, 016): approved options are in the tickets. They are built on one
-  branch, tried in the simulator, and **the numbers go to the owner before the branch reaches `dev`**. The owner said
-  no to idea I3 as a whole, so smarter play is only for Tate & Liza (B2 E) and Wallace (B5 D), not Juan.
-- BAL-015 (more early kinds and a TM for Dragon, Fairy, Fire, Ice; a second early exchange, idea I10): a draft of the
-  exact Pokémon, moves and places goes to the owner for a yes first. Nothing of it is built.
-- Ideas with a yes, in build order: TXT-024 (bosses speak, VS screens; hard), TXT-012 (the mentor after a loss),
-  TXT-026 (the one that beat you; after TXT-024), BAL-017 (no money lost to a boss, May in Rustboro again), TXT-025
-  (the Mega practice fight), ANI-030 (hits you can feel; a clip to the owner first), UI-027 (the aura: three drawn
-  versions to the owner first). The owner said no to I3, I5, I9, I11 and I14 to I17.
-- GitHub's automatic checks are off, so the whole set is run by hand before `dev` goes to `master`.
-- `master` is at `68bd250a39` (Dec 26, 20:25 UTC): round 3's wording and tool fixes, checked by hand (unit tests 5751
-  passed and 0 failed, smoke 55 of 55, the three tool checks, story check 18 of 18 types clean, documents 0 missing).
-  One command may run two hours at most here: the story check for all 18 types takes longer when coders share the
-  machine, so run it in two halves.
+- In `dev`, checked on one combined build (unit tests 5785 passed and 0 failed, smoke 55 of 55, story check clean for
+  Water, Fire, Grass, Dark and, on the balance build, Dragon, Fairy, Ice, Steel; the three tool checks; documents):
+  the sprites, 19 animations and six screens; the mentor after a lost Gym fight and no money lost to a boss (TXT-012,
+  BAL-017); balance B1 to B8 with the thin types' early Pokémon and the Petalburg gift (BAL-006, 009, 010, 012 to
+  016); the aura (UI-027); bosses' lines and VS screens (TXT-024); the Mega practice fight (TXT-025); the Repel fix
+  and the players' tools (BUG-012, TLS-062, 065, 069, 070, 072, 073).
+- Being built, each on its own branch and worktree: `t/TXT-026` (the one that beat you; on top of TXT-024),
+  `t/ANI-030` (hits you can feel, the music at a boss's last Pokémon; **a clip goes to the owner before `dev`**),
+  `t/UI-027b` (the aura's looks that were not checked: a faint, dark backgrounds, a tag battle, the release build).
+- The owner's order for what follows: everything into `dev`; finished tickets archived and old files cleaned up;
+  the whole check set (the story check for all 18 types, in two halves); `dev` to `master`; the owner deletes the old
+  branches; **one more round of play testers, for bugs only** (the owner's word is given: start it when `master` is
+  updated); then the release patch (REL-001).
+- Waiting for the owner: whether Keen Eye and Intimidate judge the walking wild Pokémon by the map's level, as the
+  Repel now does (BUG-012's Log); the wording of the 133 bosses' lines and the 36 practice-fight lines is the
+  builders' and theirs to change; the showcase's own wording (it says nothing yet of the aura, the VS screens, the
+  practice fight or the Petalburg gift; its data is regenerated). `showcase/look.png` shows the look before the aura.
+- TLS-068 stays approved: the Route 118 stall was not reproduced.
+- The story check's once-a-day steps hold the game's day still: on a slow machine a midnight fell into them.
+- GitHub's automatic checks are off, so the whole set is run by hand before `dev` goes to `master`. One command may
+  run two hours at most here; with three builders on the machine every check takes about three times as long.
+- `master` is at `68bd250a39` (Dec 26).
 
 
 **Dec 24, late.** The repository was reorganised for readers: `app/` the game, `tests/` the checks, `agents/` the AI
