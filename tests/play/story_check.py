@@ -1532,15 +1532,50 @@ class Run:
         self.problems.append(f"{label}: the scene never ended ({self.screen()})")
         return False
 
+    def challenge_roxanne(self, label: str) -> bool:
+        folder, (bx, by) = BOSSES["ROXANNE_1"]
+        self.warp("RUSTBORO_CITY_GYM", (bx, by + 1))
+        self.emu.command("wait 60")
+        self.press("UP", hold=2, release=12); self.press("A", release=30)
+        for _ in range(60):
+            if self.screen() == "BattleMainCB2":
+                return True
+            self.emu.command("wait 50")
+            self.press("B", release=20)
+        self.problems.append(f"{label}: no battle started")
+        return False
+
+    def heard_line(self, line: str) -> bool:
+        return any(squash(line) in squash(text) for text in self.heard)
+
+    def revenge(self) -> None:
+        """After a lost Gym fight, the next try: the Pokemon that won is named as it comes out, its fall is revenge,
+        and then it is forgotten. The game is put back as it was."""
+        state = self.emu.folder / "before-revenge.state"
+        self.emu.command(f"savestate {state}")
+        self.strike = WATER_GUN  # (as in boss(): it takes all of Roxanne's)
+        if self.challenge_roxanne("revenge"):
+            self.fight()
+            for what, line in (("the one that beat you was not named", "that beat you"), ("no REVENGE!", "REVENGE!"),
+                               ("no word from the boss about the revenge", boss_text.REVENGE["MONOTYPE_MEMORY_ROXANNE"])):
+                if not self.heard_line(line):
+                    self.problems.append(f"revenge: {what}")
+            self.finish_scene("revenge")  # (the variables can be read once the field is back)
+            if self.var(VAR_MONOTYPE_BEATEN_BY_1):
+                self.problems.append("revenge: still remembered")
+        self.strike = STRUGGLE
+        self.emu.command(f"loadstate {state}")
+
     def defeats(self) -> None:
-        """A lost Gym fight: the mentor in the Center, no money gone, and back to the Gym's door (or not). A lost
-        rival fight in Rustboro: the rival is still there, and can be fought."""
+        """A lost Gym fight: the mentor in the Center, no money gone, and back to the Gym's door (or not), and the next
+        try names the Pokemon that won. A lost rival fight in Rustboro: the rival is still there, can be fought, and the one that won is named."""
         kept = self.emu.read(self.emu.symbols["gParties"], 6 * gba.POKEMON_SIZE)
         count = self.emu.read(self.emu.symbols["gPartiesCount"], 1)
         self.emu.write(self.emu.symbols["gParties"] + gba.POKEMON_SIZE, bytes(5 * gba.POKEMON_SIZE))
         self.emu.write(self.emu.symbols["gPartiesCount"], b"\x01")
         for badge in range(8):
             self.set_flag(self.badge_flag + badge, False)
+        self.var(VAR_MONOTYPE_BEATEN_BY_1, 0)  # as if Roxanne had not won before
         for answer in ("yes", "no"):
             label = f"lost-{answer}"
             self.var(VAR_MONOTYPE_GYM_TIPS, 0)
@@ -1553,21 +1588,13 @@ class Run:
                 if "strongestislv" not in squash(said):
                     self.problems.append(f"{label}: the Gym guide did not say the level: {said!r}")
             money = self.money()
-            folder, (bx, by) = BOSSES["ROXANNE_1"]
-            self.warp("RUSTBORO_CITY_GYM", (bx, by + 1))
-            self.emu.command("wait 60")
-            self.press("UP", hold=2, release=12); self.press("A", release=30)
-            for _ in range(60):
-                if self.screen() == "BattleMainCB2":
-                    break
-                self.emu.command("wait 50")
-                self.press("B", release=20)
-            else:
-                self.problems.append(f"{label}: no battle started")
+            if not self.challenge_roxanne(label):
                 break
             if not self.lose(label):
                 self.problems.append(f"{label}: no mentor asking after the loss")
                 break
+            if self.heard_line("that beat you") != (answer == "no"):  # the second try is the one that remembers
+                self.problems.append(f"{label}: the one that beat you was {'not named' if answer == 'no' else 'named with nothing lost'}")
             if self.money() != money:
                 self.problems.append(f"{label}: the loss cost money ({money} to {self.money()})")
             if not self.var(VAR_MONOTYPE_BEATEN_BY_1):
@@ -1579,6 +1606,7 @@ class Run:
             where, spot = (MAPS["RUSTBORO_CITY"], (27, 20)) if answer == "yes" else (MAPS["RUSTBORO_CITY_POKEMON_CENTER_1F"], None)
             if self.map() != where or spot and self.position() != spot:
                 self.problems.append(f"{label}: ended on map {self.map()} at {self.position()}")
+        self.revenge()
 
         flags = flag_ids("FLAG_DEFEATED_RIVAL_RUSTBORO", "FLAG_MET_RIVAL_RUSTBORO", "FLAG_HIDE_RUSTBORO_CITY_RIVAL",
                          "FLAG_RECEIVED_POKENAV", "FLAG_VISITED_DEWFORD_TOWN")
@@ -1601,9 +1629,14 @@ class Run:
         if not self.talk("rival-again", "RustboroCity", (16, 50), 30, until="BattleMainCB2"):
             return
         self.fight()
+        for what, line in (("was not named", "that beat you"), ("fell without REVENGE!", "REVENGE!"),
+                           ("fell without a word from the rival", boss_text.REVENGE["MONOTYPE_MEMORY_RIVAL"])):
+            if not self.heard_line(line):
+                self.problems.append(f"rival: the one that beat you {what}")
         self.finish_scene("rival-again")
         if not self.flag(flags["FLAG_DEFEATED_RIVAL_RUSTBORO"]):
             self.problems.append("rival: the second fight did not count")
+        self.var(VAR_MONOTYPE_BEATEN_BY_1, 0)  # the later Roxanne scene is a first try
         for badge in range(8):
             self.set_flag(self.badge_flag + badge)
 

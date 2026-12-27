@@ -37,6 +37,7 @@ void MonotypeResetKnockouts(void)
 {
     memset(sKnockouts, 0, sizeof(sKnockouts));
     memset(sFoes, 0, sizeof(sFoes));
+    MonotypeResetRevenge();
 }
 
 // Called as one of your side's Pokémon faints: the trainer's Pokémon that did it gets the knock-out. Recoil, poison
@@ -81,20 +82,21 @@ static u32 GetGymAce(u32 gym, enum Species *species)
     return GetMonotypeGymAceLevel(gym, GetTrainerStructFromId(GetMonotypeGymTrainerId(gym)), species);
 }
 
-// Called as a trainer battle ends. A lost Gym fight keeps the species that felled the most of yours (of equals, the
-// strongest) until that Leader is beaten.
+// Called as a trainer battle ends. A lost fight against a Gym Leader, the rival, Maxie, Archie or the League keeps the
+// species that felled the most of yours (of equals, the strongest) until that fight is won (revenge.c).
 void MonotypeEndTrainerBattle(bool32 lost)
 {
-    s32 gym = GetMonotypeGym(TRAINER_BATTLE_PARAM.opponentA);
+    s32 gym = GetMonotypeMemory(TRAINER_BATTLE_PARAM.opponentA); // the Gym, for the first eight
     u32 best = 0, bestScore = 0;
     enum Species species;
 
     if (gym < 0)
         return;
-    sTalkGym = 0;
+    if (gym < NUM_BADGES)
+        sTalkGym = 0;
     if (!lost)
     {
-        VarSet(VAR_MONOTYPE_BEATEN_BY_1 + gym, SPECIES_NONE);
+        SetMonotypeRemembered(gym, SPECIES_NONE);
         return;
     }
     for (u32 i = 0; i < PARTY_SIZE; i++)
@@ -108,6 +110,11 @@ void MonotypeEndTrainerBattle(bool32 lost)
         }
     }
     species = sFoes[best].species;
+    if (gym >= NUM_BADGES) // no mentor's talk for the others, and nothing to remember if none of theirs felled one
+    {
+        SetMonotypeRemembered(gym, sKnockouts[best] != 0 ? species : SPECIES_NONE);
+        return;
+    }
     sTalkAbility = sFoes[best].ability;
     sTalkKnockouts = sKnockouts[best];
     if (sTalkKnockouts == 0) // yours went down some other way: the Leader's strongest

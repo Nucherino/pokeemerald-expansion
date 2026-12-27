@@ -182,6 +182,17 @@ Evolution. Leaders, Maxie, Archie, the Elite Four and Wallace have a line per ma
 a rematch has one for everybody; the rival's go by the fight (none on Route 103). When the hit brings out the last Pokémon, only
 that is spoken of. Steven's hits don't count. The balance simulator's bosses keep quiet.
 
+**The one that beat you** (owner, Dec 26; `app/src/monotype/revenge.c`; no effect on the fight itself): a lost fight
+against a Leader (the first fight), the rival (after Route 103), Maxie, Archie, the Elite Four or Wallace remembers the
+boss's Pokémon that felled the most of the player's. On the next try it is named as it comes out ("TORKOAL. The one that
+beat you."; after the boss's last-Pokémon line when it is the last one). When it falls and the player still has a
+Pokémon standing: a fanfare (`MUS_SLOTS_WIN`), "REVENGE!" and one line from the boss (`REVENGE` in
+`app/dev_scripts/monotype_boss_text.py`), in place of a super effective line the same turn, and the memory is gone. A
+win clears it too; a later loss makes a new one. It is found by species, a Mega or other form counting as itself, else
+an earlier or later stage, and never while Illusion hides it. The Leaders' memories are the mentor's eight variables
+(see "A loss teaches"); the others share `VAR_MONOTYPE_BEATEN_BY_OTHER` (0x40FF: who and which species), so only the
+last of them to beat the player is remembered.
+
 ## Look
 One style everywhere it was redrawn: white cards on a flat page, dark text, the player's type colour as the
 accent (`MonotypeTypeColor`). Drawn by scripts from the original art, so each can be rerun:

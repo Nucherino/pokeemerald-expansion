@@ -322,6 +322,28 @@ BattleScript_TrainerSlideMsg::
 	handletrainerslidemsg BS_SCRIPTING, RESTORE_BATTLER_SLIDE_CONTROL
 	end3
 
+@ Monotype (src/monotype/revenge.c): the boss's Pokémon that felled the most of yours last time is named as it comes out,
+@ and when it falls: a fanfare, "REVENGE!" and the boss's word.
+BattleScript_MonotypeBeatYou::
+	handletrainerslidemsg BS_OPPONENT1, PRINT_SLIDE_MESSAGE
+	waitstate
+	waitmessage B_WAIT_TIME_LONG
+	return
+
+BattleScript_MonotypeRevenge::
+	fanfare MUS_SLOTS_WIN
+	handletrainerslidemsg BS_OPPONENT1, PRINT_SLIDE_MESSAGE
+	waitstate
+	waitfanfare
+	callnative BS_SetMonotypeRevengeLine
+	trainerslidein BS_OPPONENT1
+	handletrainerslidemsg BS_OPPONENT1, PRINT_SLIDE_MESSAGE
+	waitstate
+	trainerslideout BS_OPPONENT1
+	waitstate
+	handletrainerslidemsg BS_OPPONENT1, RESTORE_BATTLER_SLIDE_CONTROL
+	return
+
 BattleScript_GhostBallDodge::
 	waitmessage B_WAIT_TIME_LONG
 	printstring STRINGID_ITDODGEDBALL

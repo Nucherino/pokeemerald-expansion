@@ -72,7 +72,7 @@ static const struct
 };
 
 // "FIRE", as the game's dialogue writes types.
-static void BufferUpperCase(u8 *dest, const u8 *name)
+void BufferMonotypeCapitals(u8 *dest, const u8 *name)
 {
     StringCopy(dest, name);
     for (; *dest != EOS; dest++)
@@ -84,7 +84,7 @@ static void BufferUpperCase(u8 *dest, const u8 *name)
 
 static void BufferTypeName(u8 *dest, u32 type)
 {
-    BufferUpperCase(dest, gTypesInfo[type].name);
+    BufferMonotypeCapitals(dest, gTypesInfo[type].name);
 }
 
 // Special: {STR_VAR_1} becomes the Pokémon Wally caught, for his lines that name it: as it is in his team at Mauville
@@ -102,7 +102,7 @@ void BufferMonotypeWallyMon(void)
             species = GetMonData(&party[count - 1], MON_DATA_SPECIES);
         Free(party);
     }
-    BufferUpperCase(gStringVar1, GetSpeciesName(species));
+    BufferMonotypeCapitals(gStringVar1, GetSpeciesName(species));
 }
 
 // Which of a boss's three lines: 0 if the player's type beats theirs, 1 if neither beats the other or both do, 2 if theirs beats it.
@@ -147,8 +147,21 @@ u32 GetMonotypeVsColor(u32 trainerId)
     return GetMonotypeRivalFight(trainerId) >= 0 ? MUGSHOT_COLOR_GREEN : MUGSHOT_COLOR_NONE;
 }
 
+// The simulator's bosses keep quiet, and so do those of the facilities and of link and recorded battles.
+bool32 IsMonotypeBossQuiet(void)
+{
+    return gMonotypeSim.state == MONOTYPE_SIM_RUNNING
+        || HasAnyBattleFlags(BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL | BATTLE_TYPE_EREADER_TRAINER | BATTLE_TYPE_LINK | BATTLE_TYPE_RECORDED);
+}
+
+// The boss's words when the Pokémon that beat you last time falls (revenge.c).
+const u8 *GetMonotypeRevengeLine(u32 memory)
+{
+    return sRevengeLines[memory];
+}
+
 // What this trainer says at this moment of the fight to a player of `type`, or NULL. {STR_VAR_1} and {STR_VAR_2} are
-// still in it: BufferMonotypeSlideTypes fills them as it is printed. The simulator's bosses keep quiet.
+// still in it: BufferMonotypeSlideTypes fills them as it is printed.
 const u8 *GetMonotypeSlideLine(u32 trainerId, enum TrainerSlideType slideId, u32 type)
 {
     u32 moment;
@@ -168,8 +181,7 @@ const u8 *GetMonotypeSlideLine(u32 trainerId, enum TrainerSlideType slideId, u32
     default:
         return NULL;
     }
-    if (trainerId == TRAINER_NONE || type == TYPE_NONE || type >= NUMBER_OF_MON_TYPES || gMonotypeSim.state == MONOTYPE_SIM_RUNNING
-     || HasAnyBattleFlags(BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL | BATTLE_TYPE_EREADER_TRAINER | BATTLE_TYPE_LINK | BATTLE_TYPE_RECORDED))
+    if (trainerId == TRAINER_NONE || type == TYPE_NONE || type >= NUMBER_OF_MON_TYPES || IsMonotypeBossQuiet())
         return NULL;
     for (u32 i = 0; i < ARRAY_COUNT(sBossSlides); i++)
     {

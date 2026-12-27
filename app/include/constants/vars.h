@@ -278,7 +278,7 @@
 #define VAR_MONOTYPE_BEATEN_BY_6                         0x40FC
 #define VAR_MONOTYPE_BEATEN_BY_7                         0x40FD
 #define VAR_MONOTYPE_BEATEN_BY_8                         0x40FE
-#define VAR_UNUSED_0x40FF                                0x40FF // Unused Var
+#define VAR_MONOTYPE_BEATEN_BY_OTHER                     0x40FF // Monotype: the same for the rival, Maxie, Archie and the League, for the last of them to beat you: who << 11 | species (monotype/revenge.c)
 
 #define VARS_END                                         0x40FF
 #define VARS_COUNT                                       (VARS_END - VARS_START + 1)

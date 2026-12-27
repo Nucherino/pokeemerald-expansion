@@ -177,6 +177,35 @@ u32 GetMonotypeBeatenBy(u32 gym);
 bool32 IsMonotypeLossTalkWaiting(void);
 void MonotypeShowLossMentor(bool32 atHome);
 enum MonotypeLossAnswer BufferMonotypeLossAnswerFor(u32 gym, enum Species foe, enum Ability ability);
+// monotype/revenge.c: "the one that beat you"
+enum MonotypeMemory // whose lost fight is remembered; the eight Leaders are 0-7, their Gym
+{
+    MONOTYPE_MEMORY_ROXANNE,
+    MONOTYPE_MEMORY_BRAWLY,
+    MONOTYPE_MEMORY_WATTSON,
+    MONOTYPE_MEMORY_FLANNERY,
+    MONOTYPE_MEMORY_NORMAN,
+    MONOTYPE_MEMORY_WINONA,
+    MONOTYPE_MEMORY_TATE_AND_LIZA,
+    MONOTYPE_MEMORY_JUAN,
+    MONOTYPE_MEMORY_RIVAL, // here on they share one var (NUM_BADGES of them are Gyms)
+    MONOTYPE_MEMORY_MAXIE,
+    MONOTYPE_MEMORY_ARCHIE,
+    MONOTYPE_MEMORY_SIDNEY,
+    MONOTYPE_MEMORY_PHOEBE,
+    MONOTYPE_MEMORY_GLACIA,
+    MONOTYPE_MEMORY_DRAKE,
+    MONOTYPE_MEMORY_WALLACE,
+    MONOTYPE_MEMORIES,
+};
+s32 GetMonotypeMemory(u32 trainerId);
+enum Species GetMonotypeRemembered(u32 memory);
+void SetMonotypeRemembered(u32 memory, enum Species species);
+void MonotypeResetRevenge(void);
+bool32 TakeMonotypeBeatYouLine(enum BattlerId battler);
+bool32 TakeMonotypeRevenge(enum BattlerId battler);
+bool32 TryMonotypeBeatYouLine(void);
+void BS_SetMonotypeRevengeLine(void);
 // monotype/mentor.c
 const u8 *GetMonotypeGymLeaderName(u32 gym);
 u32 GetMonotypeMentorGfx(u32 type);
@@ -200,6 +229,9 @@ const u8 *GetMonotypeBossLine(u32 trainerId, u32 type);
 u32 GetMonotypeVsColor(u32 trainerId);
 const u8 *GetMonotypeSlideLine(u32 trainerId, enum TrainerSlideType slideId, u32 type);
 void BufferMonotypeSlideTypes(void);
+bool32 IsMonotypeBossQuiet(void);
+const u8 *GetMonotypeRevengeLine(u32 memory);
+void BufferMonotypeCapitals(u8 *dest, const u8 *name);
 bool8 SetUpMonotypeMentor(void);
 bool8 BufferMonotypeMentorOwedGift(void);
 // monotype/trials.c

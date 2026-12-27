@@ -47,7 +47,10 @@ all of it for the 18 types (scene letters in brackets below).
    Nurse, gives the Leader's type and strongest level, the Pokémon that felled the most of the player's, and one
    answer: a super effective move someone in the party or PC knows; else the TM for that Gym (handed over, or
    "teach it" if it is already in the Bag and someone can still learn it); else train up to the level. Then
-   "Straight back to the LEADER?": Yes puts the player outside the Gym's door. [d]
+   "Straight back to the LEADER?": Yes puts the player outside the Gym's door. [d] **The next try:** the Pokémon that
+   won is named as it comes out ("GEODUDE. The one that beat you."); when it falls, "REVENGE!" and a line from the
+   boss, once. The rival, Maxie, Archie, the Elite Four and Wallace remember theirs the same way, without a mentor's
+   talk. [d]
 
 ## Badges 1 to 4
 9. **Rustboro.** Mentor scene 2 after Badge 1 (the type's held item, or for Dragon and Fairy the strong TM, Dragon Claw or

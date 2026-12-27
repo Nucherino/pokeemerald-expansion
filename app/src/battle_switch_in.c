@@ -7,6 +7,7 @@
 #include "battle_switch_in.h"
 #include "battle_controllers.h"
 #include "config_changes.h"
+#include "monotype.h"
 #include "constants/battle.h"
 #include "constants/moves.h"
 
@@ -30,6 +31,8 @@ bool32 DoSwitchInEvents(void)
     switch (gBattleStruct->eventState.switchIn)
     {
     case SWITCH_IN_EVENTS_ORDER_BY_SPEED:
+        if (TryMonotypeBeatYouLine()) // Monotype: a boss's Pokémon that beat you last time is named as it comes out
+            return TRUE;
         for (enum BattlerId i = 0; i < gBattlersCount; i++)
             gBattlersBySpeed[i] = i;
         SortBattlersBySpeed(gBattlersBySpeed, FALSE);

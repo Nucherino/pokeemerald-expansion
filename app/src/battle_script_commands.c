@@ -6607,6 +6607,11 @@ static bool32 DoFaintedEffectsBlock(void)
             break;
         case FAINTED_EFFECTS_BLOCK_TRAINER_SLIDE:
             gBattleScripting.battler = gBattlerFainted;
+            if (TakeMonotypeRevenge(gBattlerFainted)) // Monotype: "REVENGE!" first; then back here for the base's slides
+            {
+                BattleScriptCall(BattleScript_MonotypeRevenge);
+                return TRUE;
+            }
             switch (gBattlerFainted)
             {
             case B_BATTLER_0:

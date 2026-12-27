@@ -2365,6 +2365,174 @@ TEST("Monotype: the line for a super effective hit comes when the boss moved sec
     VarSet(VAR_MONOTYPE, TYPE_NONE);
 }
 
+// A boss fight as far as "the one that beat you" looks: theirs on the field is battler 1, yours has one left.
+static void SetUpRememberedFight(u32 trainerId, const enum Species *theirs, u32 count)
+{
+    ZeroEnemyPartyMons();
+    ZeroPlayerPartyMons();
+    CreateMonWithIVs(&gParties[B_TRAINER_PLAYER][0], SPECIES_WOBBUFFET, 20, 0, OTID_STRUCT_PLAYER_ID, 31);
+    for (u32 i = 0; i < count; i++)
+        CreateMon(&gParties[B_TRAINER_OPPONENT_A][i], theirs[i], 20, 0, OTID_STRUCT_PLAYER_ID);
+    gBattleTypeFlags = BATTLE_TYPE_TRAINER;
+    gBattlersCount = 2;
+    gBattlerPositions[0] = B_POSITION_PLAYER_LEFT;
+    gBattlerPositions[1] = B_POSITION_OPPONENT_LEFT;
+    gAbsentBattlerFlags = 0;
+    gBattleMons[1].hp = 10;
+    TRAINER_BATTLE_PARAM.opponentA = trainerId;
+    gBattleStruct = AllocZeroed(sizeof(*gBattleStruct));
+    MonotypeResetKnockouts();
+}
+
+static bool32 IsNamedInSlot(u32 slot)
+{
+    gBattlerPartyIndexes[1] = slot;
+    return TakeMonotypeBeatYouLine(1);
+}
+
+static bool32 IsRevengeOnSlot(u32 slot, u32 hp)
+{
+    gBattlerPartyIndexes[1] = slot;
+    gBattleMons[1].hp = hp;
+    return TakeMonotypeRevenge(1);
+}
+
+TEST("Monotype: the Pokemon that beat you is named once when it comes out, and only its fall is revenge")
+{
+    static const enum Species theirs[] = {SPECIES_GEODUDE, SPECIES_NOSEPASS};
+
+    SetUpRememberedFight(TRAINER_ROXANNE_1, theirs, ARRAY_COUNT(theirs));
+    VarSet(VAR_MONOTYPE_BEATEN_BY_1, SPECIES_NONE);
+    EXPECT(!IsNamedInSlot(1)); // nothing to remember
+    VarSet(VAR_MONOTYPE_BEATEN_BY_1, SPECIES_NOSEPASS);
+    EXPECT(!IsNamedInSlot(0));
+    EXPECT(!TakeMonotypeBeatYouLine(0)); // yours
+    EXPECT(!IsRevengeOnSlot(1, 0));      // it has not been named
+    gBattleMons[1].hp = 10;
+    gMonotypeSim.state = MONOTYPE_SIM_RUNNING;
+    EXPECT(!IsNamedInSlot(1));
+    gMonotypeSim.state = MONOTYPE_SIM_IDLE;
+    gBattleStruct->illusion[1].state = ILLUSION_ON; // it looks like another one
+    EXPECT(!IsNamedInSlot(1));
+    gBattleStruct->illusion[1].state = ILLUSION_NOT_SET;
+    EXPECT(IsNamedInSlot(1));
+    EXPECT(TextContains(gBattleStruct->trainerSlideMsg, COMPOUND_STRING("NOSEPASS.\nThe one that beat you.")));
+    EXPECT(!IsNamedInSlot(1)); // once
+
+    EXPECT(!IsRevengeOnSlot(1, 3)); // still standing
+    EXPECT(!IsRevengeOnSlot(0, 0)); // something else fell
+    EXPECT_EQ(GetMonotypeRemembered(MONOTYPE_MEMORY_ROXANNE), SPECIES_NOSEPASS);
+    ZeroPlayerPartyMons();
+    EXPECT(!IsRevengeOnSlot(1, 0)); // the fight is lost all the same
+    CreateMonWithIVs(&gParties[B_TRAINER_PLAYER][0], SPECIES_WOBBUFFET, 20, 0, OTID_STRUCT_PLAYER_ID, 31);
+    EXPECT(IsRevengeOnSlot(1, 0));
+    EXPECT(TextContains(gBattleStruct->trainerSlideMsg, COMPOUND_STRING("REVENGE!")));
+    EXPECT_EQ(GetMonotypeRemembered(MONOTYPE_MEMORY_ROXANNE), SPECIES_NONE);
+    EXPECT(!IsRevengeOnSlot(1, 0)); // once
+    TRY_FREE_AND_SET_NULL(gBattleStruct);
+    gBattlersCount = 0;
+}
+
+TEST("Monotype: the remembered Pokemon is found in another form or stage, never in a cousin")
+{
+    enum Species remembered, first, second;
+    u32 named; // the slot, 2 for neither
+
+    PARAMETRIZE { remembered = SPECIES_AGGRON_MEGA; first = SPECIES_GEODUDE; second = SPECIES_AGGRON; named = 1; }
+    PARAMETRIZE { remembered = SPECIES_LAIRON; first = SPECIES_GEODUDE; second = SPECIES_AGGRON; named = 1; }
+    PARAMETRIZE { remembered = SPECIES_AGGRON_MEGA; first = SPECIES_ARON; second = SPECIES_GEODUDE; named = 0; }
+    PARAMETRIZE { remembered = SPECIES_MAGNETON; first = SPECIES_MAGNEMITE; second = SPECIES_MAGNETON; named = 1; } // itself first
+    PARAMETRIZE { remembered = SPECIES_VAPOREON; first = SPECIES_JOLTEON; second = SPECIES_FLAREON; named = 2; }
+    PARAMETRIZE { remembered = SPECIES_NOSEPASS; first = SPECIES_GEODUDE; second = SPECIES_ARON; named = 2; }
+
+    const enum Species theirs[] = {first, second};
+
+    SetUpRememberedFight(TRAINER_ROXANNE_1, theirs, ARRAY_COUNT(theirs));
+    VarSet(VAR_MONOTYPE_BEATEN_BY_1, remembered);
+    EXPECT_EQ(IsNamedInSlot(0), named == 0);
+    EXPECT_EQ(IsNamedInSlot(1), named == 1);
+    VarSet(VAR_MONOTYPE_BEATEN_BY_1, SPECIES_NONE);
+    TRY_FREE_AND_SET_NULL(gBattleStruct);
+    gBattlersCount = 0;
+}
+
+static void LoseAndRemember(u32 trainerId, u32 slot)
+{
+    MonotypeResetKnockouts();
+    TRAINER_BATTLE_PARAM.opponentA = trainerId;
+    gBattlerAttacker = 1;
+    gBattlerPartyIndexes[1] = slot;
+    MonotypeCountFaint(0);
+    MonotypeEndTrainerBattle(TRUE);
+}
+
+static void WinAgainst(u32 trainerId)
+{
+    TRAINER_BATTLE_PARAM.opponentA = trainerId;
+    MonotypeEndTrainerBattle(FALSE);
+}
+
+TEST("Monotype: the rival, Maxie, Archie and the League are remembered too, the last of them to beat you")
+{
+    static const enum Species theirs[] = {SPECIES_GEODUDE, SPECIES_NOSEPASS};
+
+    SetUpRememberedFight(TRAINER_SIDNEY, theirs, ARRAY_COUNT(theirs));
+    VarSet(VAR_MONOTYPE_BEATEN_BY_OTHER, SPECIES_NONE);
+    EXPECT_EQ(GetMonotypeMemory(TRAINER_ROXANNE_1), MONOTYPE_MEMORY_ROXANNE);
+    EXPECT_EQ(GetMonotypeMemory(TRAINER_JUAN_1), MONOTYPE_MEMORY_JUAN);
+    EXPECT_EQ(GetMonotypeMemory(TRAINER_ROXANNE_5), -1);
+    EXPECT_EQ(GetMonotypeMemory(TRAINER_CALVIN_1), -1);
+    EXPECT_EQ(GetMonotypeMemory(TRAINER_MAY_ROUTE_103_TORCHIC), -1);
+    EXPECT_EQ(GetMonotypeMemory(TRAINER_MAY_RUSTBORO_TORCHIC), MONOTYPE_MEMORY_RIVAL);
+    EXPECT_EQ(GetMonotypeMemory(TRAINER_BRENDAN_EVER_GRANDE), MONOTYPE_MEMORY_RIVAL);
+    EXPECT_EQ(GetMonotypeMemory(TRAINER_MAXIE_MOSSDEEP), MONOTYPE_MEMORY_MAXIE);
+    EXPECT_EQ(GetMonotypeMemory(TRAINER_WALLACE), MONOTYPE_MEMORY_WALLACE);
+
+    LoseAndRemember(TRAINER_SIDNEY, 1);
+    EXPECT_EQ(GetMonotypeRemembered(MONOTYPE_MEMORY_SIDNEY), SPECIES_NOSEPASS);
+    EXPECT_EQ(GetMonotypeRemembered(MONOTYPE_MEMORY_DRAKE), SPECIES_NONE);
+    WinAgainst(TRAINER_DRAKE); // another's win forgets nothing
+    EXPECT_EQ(GetMonotypeRemembered(MONOTYPE_MEMORY_SIDNEY), SPECIES_NOSEPASS);
+    WinAgainst(TRAINER_SIDNEY);
+    EXPECT_EQ(GetMonotypeRemembered(MONOTYPE_MEMORY_SIDNEY), SPECIES_NONE);
+
+    LoseAndRemember(TRAINER_MAY_RUSTBORO_TORCHIC, 0);
+    EXPECT_EQ(GetMonotypeRemembered(MONOTYPE_MEMORY_RIVAL), SPECIES_GEODUDE);
+    LoseAndRemember(TRAINER_ARCHIE, 1); // the one var: now Archie's
+    EXPECT_EQ(GetMonotypeRemembered(MONOTYPE_MEMORY_RIVAL), SPECIES_NONE);
+    EXPECT_EQ(GetMonotypeRemembered(MONOTYPE_MEMORY_ARCHIE), SPECIES_NOSEPASS);
+    MonotypeResetKnockouts(); // lost, and none of theirs felled one
+    MonotypeEndTrainerBattle(TRUE);
+    EXPECT_EQ(VarGet(VAR_MONOTYPE_BEATEN_BY_OTHER), SPECIES_NONE);
+    TRY_FREE_AND_SET_NULL(gBattleStruct);
+    gBattlersCount = 0;
+}
+
+TEST("Monotype: every boss has a word for your revenge, and it and the name line fit the box")
+{
+    for (u32 memory = 0; memory < MONOTYPE_MEMORIES; memory++)
+    {
+        const u8 *line = GetMonotypeRevengeLine(memory);
+        u32 breaks = 0;
+
+        EXPECT(line != NULL && TextFits(line));
+        for (const u8 *text = gStringVar4; *text != EOS; text++)
+            breaks += *text == CHAR_NEWLINE || *text == CHAR_PROMPT_CLEAR || *text == CHAR_PROMPT_SCROLL;
+        EXPECT_LE(breaks, 1);
+    }
+    for (u32 species = SPECIES_NONE + 1; species < NUM_SPECIES; species++)
+    {
+        u8 name[64];
+
+        if (!IsSpeciesEnabled(species))
+            continue;
+        BufferMonotypeCapitals(name, GetSpeciesName(species));
+        StringAppend(name, COMPOUND_STRING("."));
+        EXPECT(TextFits(name));
+    }
+    EXPECT(TextFits(COMPOUND_STRING("The one that beat you.")));
+}
+
 TEST("Monotype: Juan and the League have their harder teams: levels, held items, a sixth Pokémon and the shifts per type")
 {
     static const struct { u16 trainer, sixth, sixthItem, ace, aceItem; u8 aceLevel; } bosses[] =

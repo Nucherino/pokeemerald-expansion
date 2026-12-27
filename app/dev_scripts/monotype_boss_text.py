@@ -1,7 +1,7 @@
 """The bosses' type lines and the rival's dialogue: python3 app/dev_scripts/monotype_boss_text.py
 
-Writes src/monotype/data/boss_text.h (the lines a boss says just before the battle and during it, and what ordinary
-people say about the player's type, src/monotype/lines.c), include/constants/monotype_lines.h, and rewrites the rival's text in the six maps they fight in. Edit the dialogue here and run it again.
+Writes src/monotype/data/boss_text.h (the lines a boss says just before the battle, during it and when the Pokémon
+that beat the player last time falls, and what ordinary people say about the player's type, src/monotype/lines.c), include/constants/monotype_lines.h, and rewrites the rival's text in the six maps they fight in. Edit the dialogue here and run it again.
 {T} is the player's type in capitals. Text is wrapped as in monotype_mentor_text.py.
 """
 import re
@@ -329,6 +329,27 @@ RIVAL_SLIDES = {
         "One left?! I had an answer for every one of your {T} types!",
         "My last one. All that work, just for your {T} types. Come on!"),
  MEGA: (None, None, None, None, "You've got your {T} types. I've got this. MEGA EVOLUTION!"),
+}
+
+# What a boss says when the Pokémon that felled the most of the player's in the lost fight before this one falls
+# (src/monotype/revenge.c, after "REVENGE!"): one box, two lines of text, by enum MonotypeMemory (monotype.h).
+REVENGE = {
+ "MONOTYPE_MEMORY_ROXANNE": "You reviewed your loss and found the answer. Full marks!",
+ "MONOTYPE_MEMORY_BRAWLY": "Same wave, and this time you rode it! Nice comeback!",
+ "MONOTYPE_MEMORY_WATTSON": "Wahahahah! You paid that one back with interest!",
+ "MONOTYPE_MEMORY_FLANNERY": "You got it back?! And I thought it had your number!",
+ "MONOTYPE_MEMORY_NORMAN": "It stopped you once. You did not let it stop you twice.",
+ "MONOTYPE_MEMORY_WINONA": "You fell to it, yet faced it again. That was gracefully done.",
+ "MONOTYPE_MEMORY_TATE_AND_LIZA": "TATE: They got it back, LIZA!\nLIZA: I saw that coming, TATE.",
+ "MONOTYPE_MEMORY_JUAN": "Ah, the encore goes to you! What a splendid reversal.",
+ "MONOTYPE_MEMORY_RIVAL": "Tch. You remembered that one? I was counting on it!",
+ "MONOTYPE_MEMORY_MAXIE": "The same variable, another result. You have adapted.",
+ "MONOTYPE_MEMORY_ARCHIE": "Ha! You had a score to settle, and you settled it!",
+ "MONOTYPE_MEMORY_SIDNEY": "Oh, that's cold! You came back just for that one, huh?",
+ "MONOTYPE_MEMORY_PHOEBE": "Ahahaha! The spirits said you'd be back for that one!",
+ "MONOTYPE_MEMORY_GLACIA": "So a defeat only sharpened you. How very fine.",
+ "MONOTYPE_MEMORY_DRAKE": "Hah! You looked your defeat in the eye. Well sailed!",
+ "MONOTYPE_MEMORY_WALLACE": "You have turned a defeat into something beautiful.",
 }
 
 # The rival: competitive, a bit cocky, after the Champion's title. Map -> {label ending: text}; May's and Brendan's
@@ -796,6 +817,10 @@ def header() -> str:
             out += [f"            {slide(line)}," for line in lines]
             out.append("        },")
         out.append("    }},")
+    out.append("};")
+    assert len(REVENGE) == 16
+    out.append("static const u8 *const sRevengeLines[MONOTYPE_MEMORIES] =\n{")
+    out += [f"    [{memory}] = {slide(line)}," for memory, line in REVENGE.items()]
     out.append("};")
     out.append("static const u8 *const sRivalSlides[SLIDE_MOMENTS][5] =\n{")
     for moment, lines in RIVAL_SLIDES.items():

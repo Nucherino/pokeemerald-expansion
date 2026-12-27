@@ -479,6 +479,25 @@ static const struct BossSlides sBossSlides[] =
         },
     }},
 };
+static const u8 *const sRevengeLines[MONOTYPE_MEMORIES] =
+{
+    [MONOTYPE_MEMORY_ROXANNE] = COMPOUND_STRING("You reviewed your loss and found\nthe answer. Full marks!{PAUSE_UNTIL_PRESS}"),
+    [MONOTYPE_MEMORY_BRAWLY] = COMPOUND_STRING("Same wave, and this time you rode\nit! Nice comeback!{PAUSE_UNTIL_PRESS}"),
+    [MONOTYPE_MEMORY_WATTSON] = COMPOUND_STRING("Wahahahah! You paid that one back\nwith interest!{PAUSE_UNTIL_PRESS}"),
+    [MONOTYPE_MEMORY_FLANNERY] = COMPOUND_STRING("You got it back?! And I thought it\nhad your number!{PAUSE_UNTIL_PRESS}"),
+    [MONOTYPE_MEMORY_NORMAN] = COMPOUND_STRING("It stopped you once. You did not\nlet it stop you twice.{PAUSE_UNTIL_PRESS}"),
+    [MONOTYPE_MEMORY_WINONA] = COMPOUND_STRING("You fell to it, yet faced it\nagain. That was gracefully done.{PAUSE_UNTIL_PRESS}"),
+    [MONOTYPE_MEMORY_TATE_AND_LIZA] = COMPOUND_STRING("TATE: They got it back, LIZA!\nLIZA: I saw that coming, TATE.{PAUSE_UNTIL_PRESS}"),
+    [MONOTYPE_MEMORY_JUAN] = COMPOUND_STRING("Ah, the encore goes to you! What a\nsplendid reversal.{PAUSE_UNTIL_PRESS}"),
+    [MONOTYPE_MEMORY_RIVAL] = COMPOUND_STRING("Tch. You remembered that one? I\nwas counting on it!{PAUSE_UNTIL_PRESS}"),
+    [MONOTYPE_MEMORY_MAXIE] = COMPOUND_STRING("The same variable, another result.\nYou have adapted.{PAUSE_UNTIL_PRESS}"),
+    [MONOTYPE_MEMORY_ARCHIE] = COMPOUND_STRING("Ha! You had a score to settle, and\nyou settled it!{PAUSE_UNTIL_PRESS}"),
+    [MONOTYPE_MEMORY_SIDNEY] = COMPOUND_STRING("Oh, that's cold! You came back\njust for that one, huh?{PAUSE_UNTIL_PRESS}"),
+    [MONOTYPE_MEMORY_PHOEBE] = COMPOUND_STRING("Ahahaha! The spirits said you'd be\nback for that one!{PAUSE_UNTIL_PRESS}"),
+    [MONOTYPE_MEMORY_GLACIA] = COMPOUND_STRING("So a defeat only sharpened you.\nHow very fine.{PAUSE_UNTIL_PRESS}"),
+    [MONOTYPE_MEMORY_DRAKE] = COMPOUND_STRING("Hah! You looked your defeat in the\neye. Well sailed!{PAUSE_UNTIL_PRESS}"),
+    [MONOTYPE_MEMORY_WALLACE] = COMPOUND_STRING("You have turned a defeat into\nsomething beautiful.{PAUSE_UNTIL_PRESS}"),
+};
 static const u8 *const sRivalSlides[SLIDE_MOMENTS][5] =
 {
     [SLIDE_HIT] = {
