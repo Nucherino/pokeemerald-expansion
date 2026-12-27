@@ -10,7 +10,7 @@ alone, how the game's text and names are read (check_reading), that Ninjask and 
 each (check_numbers) and which fights the interviewer is told of (check_interview), then, on the
 game it saved, `use_item` with Rare Candies, `fly`, a battle with three moves and `catch` (check_bag), then, on
 saves/cable-car.sav, `go` from Mt. Chimney's cable car station (check_cable_car), `catch` when the lead faints
-and who `battle` "auto" says fainted (check_faint), what `catch` says when it did not weaken (check_weaken), a lost or
+and who `battle` "auto" says fainted (check_faint), what `catch` says when it did not weaken (check_weaken) and when another battle follows a catch (check_next_battle), a lost or
 drawn battle as the tools tell and count it (check_lost), choice
 boxes as the screen shows them (check_boxes), `go` where the story shuts a road, on saves/wally.sav (check_blocked),
 that a reply carries what the game told during a long script: a beaten guardian that joins, an item handed over
@@ -497,6 +497,51 @@ def check_weaken() -> None:
     call("stop", "Stopped")
     print("ok: catch sends one in to weaken, says why it can't before any Ball, throws when told or far under yours, says when its weakening knocked it out; "
           "no knock-out while a Ball can't reach; no name takes one of the run's type")
+
+
+def check_next_battle() -> None:
+    """`catch` says caught where another battle begins before it reads the result (TLS-079): the decision by itself, then in
+    a game, on the cable car's save, where the next wild battle is walked into as soon as the Ball has caught."""
+    from play import wild
+    for on, another, has_it, outcome, wanted in (
+            (True, False, False, "", "on"), (False, False, False, "won", "won"), (False, False, False, "caught", "caught"),
+            (True, True, True, "", "caught"), (False, False, True, "won", "caught"), (True, False, True, "", "caught"),
+            (True, True, False, "", "")):
+        assert wild.fate(on, another, has_it, outcome) == wanted, (on, another, has_it, outcome, wild.fate(on, another, has_it, outcome))
+    run = "check-next"
+    tools, call, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
+    tools["go"](name=run, to="Route 112", fight=False)
+    meet_wild(tools, g, run)
+    number = next(i for i, item in ITEM_NAMES.items() if item == "MASTER_BALL")
+
+    def ball() -> None:  # the pocket holds one Master Ball and nothing else (the save blocks move, with a new key)
+        key = g.u32(g.save2() + g.key_at) & 0xFFFF
+        g.e.write(g.save1() + g.bag_at + 4 * (g.pockets["Items"] + g.pockets["Key Items"]), struct.pack("<2H", number, 1 ^ key) + struct.pack("<2H", 0, key) * (g.pockets["Poké Balls"] - 1))
+
+    ball()
+    first, advance, began = g.battler(1), g.advance, []
+
+    def next_battle(*args):
+        why, said = advance(*args)
+        if not g.in_battle() and not began:
+            began.append(True)
+            ball()  # a Trial's reward is a Master Ball: the bag holds as many as before the throw
+            meet_wild(tools, g, run)
+            why, more = advance()
+            said += more
+        return why, said
+
+    g.advance = next_battle
+    try:
+        reply = tools["catch"](name=run, ball="MASTER_BALL")
+    finally:
+        del g.advance
+    for part in (f"{first['name']} Lv{first['level']}: caught. Balls: 1 thrown, left 1 MASTER_BALL.",
+                 "Another battle began at once", "Battle, your turn"):
+        assert part in reply, f"wanted {part!r}, got:\n{reply}"
+    assert began and g.in_battle() and first["species"] in g.status["owned"], (began, g.status.get("owned"))
+    call("stop", "Stopped")
+    print("ok: catch says caught when another battle follows at once, and throws nothing at it")
 
 
 def check_lost(save: Path) -> None:
@@ -1979,6 +2024,7 @@ with tempfile.TemporaryDirectory() as folder:
     check_boxes(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
 check_faint()
 check_weaken()
+check_next_battle()
 with tempfile.TemporaryDirectory() as folder:
     check_lost(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
 check_blocked()

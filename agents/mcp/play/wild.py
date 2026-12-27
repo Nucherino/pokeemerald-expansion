@@ -127,13 +127,37 @@ def unweakened(me: dict, foe: dict, hits: list) -> str:
     return f"{who}'s attacks either might knock it out or barely scratch it"
 
 
+def fate(on: bool, another: bool, has_it: bool, outcome: str) -> str:
+    """What became of the wild Pokémon `catch` was after: "caught", "on" (its battle goes on), or how its battle ended
+    ("" where another has begun since, so that can't be read). on: a battle is on; another: not the one that was being
+    thrown at; has_it: the party or the PC holds it; outcome: the game's last outcome in words, read with no battle on."""
+    if has_it or not on and outcome == "caught":
+        return "caught"
+    if on:
+        return "" if another else "on"
+    return outcome
+
+
+def holds(g, personality: int) -> bool:
+    """Is the Pokémon with this personality, which a caught one keeps, in the party or in the PC?"""
+    if any(mon["id"][0] == personality for mon in g.party()):
+        return True
+    start, size = g.u32(g.at["gPokemonStoragePtr"]) + g.boxes_at, g.box_mon_size
+    for box in range(14):
+        data = g.e.read(start + box * 30 * size, 30 * size)
+        if any(struct.unpack_from("<I", data, at)[0] == personality and data[at + 19] & 2 for at in range(0, len(data), size)):
+            return True
+    return False
+
+
 def catch(name: str, pokemon: str = "", balls: int = 5, ball: str = "", weaken: bool = True) -> str:
     """Catch a wild Pokémon in one call: the one you are fighting, or first walk into `pokemon` (a species
     in view; "" for the nearest wild one of your type, and where none is in view, none is walked into). It is
     weakened if that is safe, by another of yours sent in where the one out can't, then at most `balls` Balls are thrown. Where
     no one can bring it to half HP, no Ball is thrown: the reply says why, the battle still on; only one 12 or more levels
     under yours is then thrown at as it is. weaken=false throws at it as it is (the Master Ball needs no asking).
-    It stops sooner, the battle still on, if your Pokémon faints or is under a third of its HP.
+    It stops sooner, the battle still on, if your Pokémon faints or is under a third of its HP. Where the catch is followed
+    at once by another battle (a trainer, a Trial), the reply says caught and shows that battle, at which nothing was thrown.
     ball: the one kind to throw, by name ("ULTRA_BALL", "MASTER_BALL"). Without it, whichever you have most
     of, never the Master Ball."""
     g = game(name)
@@ -175,8 +199,16 @@ def catch(name: str, pokemon: str = "", balls: int = 5, ball: str = "", weaken: 
     stock = lambda: [(n, i) for i, n in g.bag()["Poké Balls"]  # the Master Ball only when asked for by name
                      if (plain(ITEM_NAMES[i]) == want if want else ITEM_NAMES[i] != "MASTER_BALL")]
     total = lambda: sum(n for n, _ in stock())
-    first, well, had = total(), {m["id"] for m in g.party() if m["hp"]}, g.money()
-    swings, acted, stop, rest, tried, shut = 0, False, "", "", set(), set()
+    well, had = {m["id"] for m in g.party() if m["hp"]}, g.money()
+    # The wild one's personality, which it keeps when caught. None is read once a battle is over, as in the evolution
+    # that follows it.
+    first_foe = lambda: [m["id"][0] for m in g.party(enemy=True)][:1]
+    mark = first_foe()
+    # The battle on now is not the one thrown at: a trainer or a Trial began before the catch was read, and the reply said
+    # 'NOT caught' while `catch` threw at the new foe (TLS-079).
+    another = lambda: g.in_battle() and (bool(g.u32(g.at["gBattleTypeFlags"]) & 8) or first_foe() not in ([], mark))
+    thrown = swings = 0  # counted by the throw: a Trial's reward is a Ball, and the bag then held as many as before
+    acted, stop, rest, tried, shut = False, "", "", set(), set()
     lead, sent, notes = g.battler(0), False, []  # the one out as the Balls' turn begins; one is sent in to weaken, once
     knocked = ""  # the attack of yours that knocked it out
 
@@ -184,12 +216,12 @@ def catch(name: str, pokemon: str = "", balls: int = 5, ball: str = "", weaken: 
         nonlocal knocked
         who = g.battler(0)["name"]
         battle(name, f"fight {number}")
-        if not g.in_battle() or not g.battler(1)["hp"]:
+        if not g.in_battle() or another() or not g.battler(1)["hp"]:
             knocked = f"{who}'s {MOVE_NAMES.get(move, move)}"
 
     for _ in range(2 * balls + 20):
         why, said = g.advance()
-        if not g.in_battle():
+        if not g.in_battle() or another():
             break
         # A careful player stops to think when their Pokémon is down or nearly
         if acted and "PartyMenu" in why and not g.battler(0)["hp"]:
@@ -202,7 +234,6 @@ def catch(name: str, pokemon: str = "", balls: int = 5, ball: str = "", weaken: 
             break
         tried = set()
         me, foe = g.battler(0), g.battler(1)
-        thrown = first - total()
         if acted and me["hp"] * 3 < me["max_hp"]:
             stop = f"{me['name']} is at {me['hp']}/{me['max_hp']} HP: switch or heal with `battle`, or `catch` again for one more Ball."
         elif thrown >= max(1, balls):
@@ -255,7 +286,7 @@ def catch(name: str, pokemon: str = "", balls: int = 5, ball: str = "", weaken: 
             notes += [full] * (full not in notes)
         held = total()
         battle(name, f"ball {ITEM_NAMES[max(stock())[1]]}")
-        if g.in_battle() and total() == held:
+        if g.in_battle() and not another() and total() == held:
             # it is out of reach (Bounce, Dig, Fly): the game gives the Ball back, so let its turn pass
             # (Dec 23: "15 Balls thrown" with none gone, in three runs). Only with an attack that leaves it standing:
             # the weakest one knocked out a Diglett that came up first.
@@ -265,13 +296,19 @@ def catch(name: str, pokemon: str = "", balls: int = 5, ball: str = "", weaken: 
                 rest = report(g, *g.advance())
                 break
             attack(*hits[0][1:])
-    on = g.in_battle()
-    outcome = "" if on else OUTCOMES.get(g.u8(g.at["gBattleOutcome"]) & 0x7F, "?")
-    thrown = first - total()
+        else:
+            thrown += 1
+    on, moved = g.in_battle(), another()
+    became = fate(on, moved, any(holds(g, m) for m in mark), "" if on else OUTCOMES.get(g.u8(g.at["gBattleOutcome"]) & 0x7F, "?"))
+    if moved and became == "caught" and target["species"] not in g.status.setdefault("owned", []):
+        g.status["owned"].append(target["species"])  # the books saw no end to that battle
+    if not became and knocked:
+        became = "won"
     after = (rest or report(g, *g.advance())) if on else settle(name, g, *g.advance(), heard)
-    gone = f" and were taken to a Pokémon Center (-¥{had - g.money()})" if outcome in ("lost", "drew") else ""
-    ended = {"won": "it fainted", "lost": "you lost" + gone, "drew": "a draw (both last Pokémon fainted): you lost" + gone}
-    result = "caught" if outcome == "caught" else "NOT caught, " + ("the battle is still on" if on else ended.get(outcome, outcome))
+    gone = f" and were taken to a Pokémon Center (-¥{had - g.money()})" if became in ("lost", "drew") else ""
+    ended = {"on": "the battle is still on", "": "its battle is over", "won": "it fainted", "lost": "you lost" + gone,
+             "drew": "a draw (both last Pokémon fainted): you lost" + gone}
+    result = "caught" if became == "caught" else "NOT caught, " + ended.get(became, became)
     left = ", ".join(f"{n} {ITEM_NAMES[i]}" for n, i in stock()) or "none"
     earlier = "".join(h + "\n" for h in heard if h.startswith("Beat ") or " against " in h)  # another fight on the way here
     earlier += "".join(n + "\n" for n in notes)
@@ -280,7 +317,8 @@ def catch(name: str, pokemon: str = "", balls: int = 5, ball: str = "", weaken: 
     boxed = next((" " + h for h in heard if h.startswith("(Your party is full")), "")
     fainted = "".join(f" {m['name']} fainted." for m in g.party() if not m["hp"] and m["id"] in well)
     note = ""
-    if outcome == "won" and knocked:
+    if became == "won" and knocked:
         note = f"\n{knocked} knocked it out: it hit harder than worked out (a critical hit, an Ability or an item)."
     return (f"{earlier}{target['name']} Lv{target['level']}: {result}. Balls: {thrown} thrown, left {left}.{boxed} "
-            f"Party: {g.brief(g.party())}.{fainted}" + (f"\nStopped: {stop}" if stop else "") + note + "\n" + (after or report(g, "free", [])))
+            f"Party: {g.brief(g.party())}.{fainted}" + (f"\nStopped: {stop}" if stop else "") + note + "\n"
+            + ("Another battle began at once: it is the one below, and no Ball was thrown at it.\n" if moved else "") + (after or report(g, "free", [])))
