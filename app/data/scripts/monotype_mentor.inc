@@ -67,6 +67,7 @@ Common_EventScript_GymTip:
 	buffermovename STR_VAR_2, VAR_0x8009
 	special SetMonotypeGymTipGiven
 	msgbox Common_Text_GymTipGoodbye, MSGBOX_DEFAULT
+	call Common_EventScript_MegaPracticeOffer
 	closemessage
 	fadescreen FADE_TO_BLACK
 	removeobject VAR_LAST_TALKED
@@ -132,6 +133,7 @@ Common_EventScript_MentorScene:
 	special BufferMonotypeMentorScene @ the gift's text used STR_VAR_1: the mentor's name again
 	addvar VAR_MONOTYPE_MENTOR, 1
 	msgbox Common_Text_MentorGoodbye, MSGBOX_DEFAULT
+	call Common_EventScript_MegaPracticeOffer
 	closemessage
 	fadescreen FADE_TO_BLACK
 	removeobject VAR_LAST_TALKED

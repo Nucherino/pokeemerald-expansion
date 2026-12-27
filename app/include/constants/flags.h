@@ -91,7 +91,7 @@
 #define FLAG_LEAGUE_GATE_OPEN        0x45 // Monotype: the official at Victory Road has let you through
 #define FLAG_HIDE_ORIGIN_GRUNTS       0x46 // Monotype: set by the map on entry (they come with Badge 8)
 #define FLAG_RECEIVED_PETALBURG_GIFT 0x47 // Monotype: the exchange aide in Petalburg has given the free Pokémon
-#define FLAG_UNUSED_0x048    0x48 // Unused Flag
+#define FLAG_MONOTYPE_MEGA_PRACTICE 0x48 // Monotype: the mentor's practice fight has been had or declined
 #define FLAG_UNUSED_0x049    0x49 // Unused Flag
 #define FLAG_UNUSED_0x04A    0x4A // Unused Flag
 #define FLAG_UNUSED_0x04B    0x4B // Unused Flag

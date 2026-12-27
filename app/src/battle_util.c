@@ -8180,7 +8180,7 @@ s32 GetAdjustedDamage(struct DamageContext *ctx, s32 damage)
         enduredHit = TRUE;
         AddBattlerMoveResultFlag(ctx->battlerDef, MOVE_RESULT_FOE_ENDURED);
     }
-    else if (GetMoveEffect(ctx->move) == EFFECT_FALSE_SWIPE)
+    else if (GetMoveEffect(ctx->move) == EFFECT_FALSE_SWIPE || MonotypePracticeFoeHoldsOn(ctx->battlerDef))
     {
         enduredHit = TRUE;
     }
@@ -11076,6 +11076,9 @@ bool32 IsBattlerInvalidForSpreadMove(enum BattlerId battlerAtk, enum BattlerId b
 
 bool32 IsAllowedToUseBag(void)
 {
+    if (IsMonotypePracticeBattle()) // Monotype: nothing is used up and nothing caught in the mentor's practice
+        return FALSE;
+
     switch (VarGet(B_VAR_NO_BAG_USE))
     {
     case NO_BAG_RESTRICTION:

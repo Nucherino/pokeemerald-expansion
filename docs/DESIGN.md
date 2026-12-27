@@ -77,6 +77,8 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 - **Three trials** (Badges 3, 5, 7): guardian, relic, Master Ball. A guardian meets the player at the party's average level (25, 36 or
   46 at least) with perfect IVs, and joins like that (it joins the party, so no high fixed level). Its aura counts only in the
   battle: +1 to +2 a stat at the first trial, +2 to +3 at the second and third (1 or 2 hits felled them before).
+- **Trying the Mega** (owner, Dec 26): after the second trial the mentor lends the guardian its stone for one short fight
+  that costs and gives nothing (`app/src/monotype/practice.c`). A save past that trial is asked once, at the next mentor.
 - **Start menu:** an icon by each line; QUESTS and CARD (the Trainer Card) are lines of it, and each time it opens the
   cursor is on POKéMON. One tile wider than Emerald's, with its own palette (`app/src/monotype/start_menu.c`).
 - **Quest log** (QUESTS in the start menu, or SELECT there): Next Step, the mentor, the trials, rewards to collect, side quests (after Badge 8, Legends right under Next Step). One full page

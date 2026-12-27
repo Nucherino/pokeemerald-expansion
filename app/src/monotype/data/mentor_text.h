@@ -9,6 +9,11 @@ static const u8 *const sMentorScenes_NORMAL[] =
     COMPOUND_STRING("WHITNEY: LILYCOVE! I love the\nDEPARTMENT STORE here.\pOh, and your rival's in town. They\nthink they've got you figured out.\pThey say ARCEUS shaped the whole\nworld, and it's a NORMAL type. So\lwho's plain now?\pHere's PLAY ROUGH. FIGHTING types\ncan't stand it. It's adorable!"),
     COMPOUND_STRING("WHITNEY: The POKéMON LEAGUE… Oh\nno, I'm going to cry.\pNo! I'm not crying! You're crying!\pYour rival's at the door with six\nPOKéMON and a MEGA STONE. Six!\pWaaah! Just win, okay?! You and\nyour NORMAL types are the best\lever! Take these!"),
 };
+static const u8 *const sMentorMega_NORMAL[] =
+{
+    COMPOUND_STRING("WHITNEY: {PLAYER}! That's a MEGA\nRING! You have to try it.\lRight now!"),
+    COMPOUND_STRING("WHITNEY: Eeee! So cute AND so\nstrong! I'm jealous!"),
+};
 #define MENTOR_NAME_FIGHTING "CHUCK"
 static const u8 *const sMentorScenes_FIGHTING[] =
 {
@@ -18,6 +23,11 @@ static const u8 *const sMentorScenes_FIGHTING[] =
     COMPOUND_STRING("CHUCK: Five BADGES! My wife would\nsay you train more than I do!\pYour rival's FAIRY types are on\nROUTE 119. Fists alone won't do\lit there.\pEven I know when to change my\nstance. Don't tell anyone!\pPOISON JAB! FAIRY types hate\nPOISON. Most FIGHTING types can\llearn it. Jab, jab, jab!"),
     COMPOUND_STRING("CHUCK: LILYCOVE! Good sea air!\nGood for the lungs!\pYour rival's here, strutting\nabout. They want the CHAMPION's\lseat as bad as you do.\pThey say ZAMAZENTA stood alone\nagainst an army and never took a\lstep back. That's a FIGHTING type!\pOne more for those FAIRY types.\nIRON HEAD! Use your\lskull! WAHAHAH!"),
     COMPOUND_STRING("CHUCK: The LEAGUE! Look at\nyou, {PLAYER}!\pWhen I met you, I could have\nthrown you with one arm. Now? Two\larms. Maybe.\pYour rival's at the door. Six\nPOKéMON and a MEGA STONE. A real\lfight at last!\pI've got nothing left to teach. So\ntake these, and go hit something!\lWAHAHAHAH!"),
+};
+static const u8 *const sMentorMega_FIGHTING[] =
+{
+    COMPOUND_STRING("CHUCK: WAHAHAH! A MEGA RING! Don't\njust wear it. Try it now!"),
+    COMPOUND_STRING("CHUCK: WAHAHAH! Now THAT is\nmuscle! Years of training in\lone second!"),
 };
 #define MENTOR_NAME_FLYING "FALKNER"
 static const u8 *const sMentorScenes_FLYING[] =
@@ -29,6 +39,11 @@ static const u8 *const sMentorScenes_FLYING[] =
     COMPOUND_STRING("FALKNER: LILYCOVE. The wind is\ngood here.\pYour rival is in town, and certain\nof victory. They want the title as\lyou do.\pThey say LUGIA calms storms with\none beat of its wings. No bolt has\lever brought it down.\pEARTH POWER. One more answer to\ntheir thunder. Fly well."),
     COMPOUND_STRING("FALKNER: The POKéMON LEAGUE. This\nis as high as it goes.\pYour rival waits at the door, with\nsix POKéMON and a MEGA STONE.\pI wanted to prove my father's\nbirds were the best. You have done\lit for me.\pI have nothing more to teach you,\n{PLAYER}. Take these. Now soar."),
 };
+static const u8 *const sMentorMega_FLYING[] =
+{
+    COMPOUND_STRING("FALKNER: A MEGA RING. Don't wait\nfor a real storm. Try it now."),
+    COMPOUND_STRING("FALKNER: Magnificent. I have never\nseen wings rise like that."),
+};
 #define MENTOR_NAME_POISON "JANINE"
 static const u8 *const sMentorScenes_POISON[] =
 {
@@ -38,6 +53,11 @@ static const u8 *const sMentorScenes_POISON[] =
     COMPOUND_STRING("JANINE: Five BADGES! Father had\nsix at your age. I asked.\pYour rival's PSYCHIC types are on\nROUTE 119. POISON moves will\lbarely touch them.\pA ninja fights from the shadows.\nSo bring a shadow!\pSHADOW BALL. Many POISON types\nlearn it, and PSYCHIC types\lfear it."),
     COMPOUND_STRING("JANINE: LILYCOVE. So many places\nto hide!\pYour rival is in town and very\nsure of themselves. They want to\lbe CHAMPION, too.\pThey say ETERNATUS fell from the\nsky and poisoned a whole land.\lEven Father went quiet at that.\pDARK PULSE. A second blade for\nthose PSYCHIC types. A ninja\lalways carries two."),
     COMPOUND_STRING("JANINE: The LEAGUE. My father\nstood in a hall like this one.\pYour rival is at the door with six\nPOKéMON and a MEGA STONE. No\lmore hiding.\pI said I'd surpass my father. I\nthink you'll get there\lfirst, {PLAYER}.\pI'm not jealous! Take these and\ngo! Fwahaha!"),
+};
+static const u8 *const sMentorMega_POISON[] =
+{
+    COMPOUND_STRING("JANINE: Fwahaha! A MEGA RING! A\nninja tests a new blade first. Try\lit now!"),
+    COMPOUND_STRING("JANINE: Whoa! Father never showed\nme one that strong! Fwahaha!"),
 };
 #define MENTOR_NAME_GROUND "CLAY"
 static const u8 *const sMentorScenes_GROUND[] =
@@ -49,6 +69,11 @@ static const u8 *const sMentorScenes_GROUND[] =
     COMPOUND_STRING("CLAY: LILYCOVE. Too much water for\nmy likin'.\pYour rival's in town, talkin' big.\nWants the CHAMPION's chair. So do\lyou, I reckon.\pThey say LANDORUS makes the fields\ngrow wherever it lands. Folks call\lit the Guardian of the Fields.\pStill no trick for WATER. So get\nstronger. SWORDS DANCE. Twice the\lmuscle. Go on, take it."),
     COMPOUND_STRING("CLAY: The LEAGUE. Hrmph. Never\nthought I'd walk a kid this far.\pYour rival's at the door. Six\nPOKéMON, one MEGA STONE. They mean\lbusiness.\pYou never had a fair deal against\nthat WATER, and you never once\lcomplained.\pThat's worth more'n any mine I\nown. Take these, {PLAYER}. Go dig\lup a title."),
 };
+static const u8 *const sMentorMega_GROUND[] =
+{
+    COMPOUND_STRING("CLAY: Hrmph. A MEGA RING. No sense\nownin' a tool you ain't tried. Do\lit now."),
+    COMPOUND_STRING("CLAY: Hrmph. Now that's what I\ncall a return on investment."),
+};
 #define MENTOR_NAME_ROCK "BROCK"
 static const u8 *const sMentorScenes_ROCK[] =
 {
@@ -58,6 +83,11 @@ static const u8 *const sMentorScenes_ROCK[] =
     COMPOUND_STRING("BROCK: Five BADGES. You've grown,\nand so have your POKéMON.\pYour rival's STEEL types are on\nROUTE 119. ROCK moves will bounce\lright off.\pA good breeder knows what every\nPOKéMON can really do. ROCK types\lcan do this.\pDIG. Most of yours can learn it,\nand STEEL has no defense against\lthe ground."),
     COMPOUND_STRING("BROCK: LILYCOVE. I picked up\ngroceries. Want some stew later?\pYour rival's in town, and very\nconfident. They want to be\lCHAMPION, same as you.\pThey say DIANCIE makes diamonds\nwith its bare hands, deep\lunderground. A ROCK type, shining\llike that.\pEARTH POWER. One more answer for\nSTEEL. And eat something first."),
     COMPOUND_STRING("BROCK: The POKéMON LEAGUE. I\nremember my first time here.\pYour rival's at the door with six\nPOKéMON and a MEGA STONE.\pYou took every hit this region\nhad, and you're still standing.\lThat's a ROCK-type TRAINER.\pI've got nothing left to teach\nyou, {PLAYER}. Just these, and some\lstew for after."),
+};
+static const u8 *const sMentorMega_ROCK[] =
+{
+    COMPOUND_STRING("BROCK: {PLAYER}, a MEGA RING! Let's\ntry it together, right now."),
+    COMPOUND_STRING("BROCK: Did you see that?\nRock-solid. You two were made\lfor it."),
 };
 #define MENTOR_NAME_BUG "BUGSY"
 static const u8 *const sMentorScenes_BUG[] =
@@ -69,6 +99,11 @@ static const u8 *const sMentorScenes_BUG[] =
     COMPOUND_STRING("BUGSY: LILYCOVE! I caught three\nnew specimens on the way!\pYour rival's in town. They want to\nbe CHAMPION. So do you, right?\pScientists rebuilt GENESECT from a\nfossil three hundred million years\lold. The first hunter was a\lBUG type!\pVOLT SWITCH! It zaps a bird and\nswaps you out safely. I tested it\lforty times."),
     COMPOUND_STRING("BUGSY: The POKéMON LEAGUE! I've\nonly read about it!\pYour rival's at the door with six\nPOKéMON and a MEGA STONE.\pI said I was the authority on BUG\nPOKéMON. I think you know more\lthan me now.\pI'm writing that down, too. Take\nthese, {PLAYER}! Go prove my\lresearch right!"),
 };
+static const u8 *const sMentorMega_BUG[] =
+{
+    COMPOUND_STRING("BUGSY: A MEGA RING!! I've only\nread about them! Try it\lnow, please!"),
+    COMPOUND_STRING("BUGSY: It changed shape right\nthere! I'm going to need a bigger\lnotebook!"),
+};
 #define MENTOR_NAME_GHOST "MORTY"
 static const u8 *const sMentorScenes_GHOST[] =
 {
@@ -78,6 +113,11 @@ static const u8 *const sMentorScenes_GHOST[] =
     COMPOUND_STRING("MORTY: Five BADGES. The future\ngets clearer.\pYour rival's DARK types are on\nROUTE 119. GHOST moves won't\lfrighten them.\pWhat does the dark fear? I\nmeditated on it for a week.\pLight. DAZZLING GLEAM. Not many\nGHOST types learn it. Find the\lones that do."),
     COMPOUND_STRING("MORTY: LILYCOVE. The sea is loud\nhere. I can't see far.\pYour rival is in town. They want\nthe CHAMPION's title. I can't see\lwhich of you gets it.\pThey say GIRATINA was cast out to\na world on the other side of this\lone. I've looked for it for years.\pBRICK BREAK. A plain, solid blow.\nEven the dark feels it."),
     COMPOUND_STRING("MORTY: The POKéMON LEAGUE. This is\nwhere my sight ends.\pYour rival is at the door, with\nsix POKéMON and a MEGA STONE.\pI've spent my life trying to see\nwhat comes next. With you, I'd\lrather just watch.\pTake these, {PLAYER}. Show me\nsomething I haven't seen."),
+};
+static const u8 *const sMentorMega_GHOST[] =
+{
+    COMPOUND_STRING("MORTY: I saw this ring in a\nvision. Try it now. I want\lto watch."),
+    COMPOUND_STRING("MORTY: Yes. That is the shape I\nsaw. Even I felt a chill."),
 };
 #define MENTOR_NAME_STEEL "JASMINE"
 static const u8 *const sMentorScenes_STEEL[] =
@@ -89,6 +129,11 @@ static const u8 *const sMentorScenes_STEEL[] =
     COMPOUND_STRING("JASMINE: LILYCOVE has a\nlighthouse, too. …I like it here.\pYour rival is in town. They want\nto be the CHAMPION. …So do you,\lI think.\pThey say DIALGA's heart beats, and\ntime moves forward. A STEEL type.\l…Isn't that lovely?\p…DIG. One more for the FIRE types.\nI'm sorry I can't do more."),
     COMPOUND_STRING("JASMINE: …The POKéMON LEAGUE. It's\nso big.\pYour rival is at the door with six\nPOKéMON and a MEGA STONE.\pI was scared for you every single\ntime. You never needed me to be.\p…Thank you, {PLAYER}. Please take\nthese. I'll be watching. Quietly."),
 };
+static const u8 *const sMentorMega_STEEL[] =
+{
+    COMPOUND_STRING("JASMINE: …A MEGA RING. Um… would\nyou try it now? I'd like to see."),
+    COMPOUND_STRING("JASMINE: …Oh. It shone brighter\nthan my lighthouse."),
+};
 #define MENTOR_NAME_FIRE "BLAINE"
 static const u8 *const sMentorScenes_FIRE[] =
 {
@@ -98,6 +143,11 @@ static const u8 *const sMentorScenes_FIRE[] =
     COMPOUND_STRING("BLAINE: Five BADGES! Top of\nthe class!\pYour rival's ROCK types are on\nROUTE 119. Fire won't crack them.\lTrick question!\pWhat beats a rock that fire can't\nburn? Think! …Give up?\pThe ground under a rock! DIG!\nPlenty of FIRE types learn it.\lFull marks!"),
     COMPOUND_STRING("BLAINE: LILYCOVE! Too damp!\nTerrible for my complexion!\pYour rival's in town, sure they've\nwon already. They want the title,\lsame as you!\pQuiz! What rises from its own\nashes on rainbow wings? …HO-OH! A\lFIRE type! Hah!\pBonus answer for those rocks!\nBRICK BREAK! Smash them to gravel!"),
     COMPOUND_STRING("BLAINE: The POKéMON LEAGUE!\nFinal exam!\pYour rival's at the door! Six\nPOKéMON! One MEGA STONE! No\lmultiple choice!\pLast question. Who's the hottest\nTRAINER I ever taught? …Don't\lanswer. I know.\pHah! Take these, {PLAYER}! Go and\nburn the place down! …Not really!"),
+};
+static const u8 *const sMentorMega_FIRE[] =
+{
+    COMPOUND_STRING("BLAINE: Hah! A MEGA RING!\nPractical exam! Try it right now!"),
+    COMPOUND_STRING("BLAINE: Correct!! Full marks! I\nfelt the heat from over here!"),
 };
 #define MENTOR_NAME_WATER "MISTY"
 static const u8 *const sMentorScenes_WATER[] =
@@ -109,6 +159,11 @@ static const u8 *const sMentorScenes_WATER[] =
     COMPOUND_STRING("MISTY: LILYCOVE! Finally, a\nreal beach!\pYour rival's in town and awfully\nsmug. They want to be CHAMPION,\ltoo, you know.\pThey say PALKIA can bend space\nitself, and it lives where no one\lcan reach. A WATER type!\pSIGNAL BEAM! One more for the\nGRASS types. Some of ours learn\lit. Look for them!"),
     COMPOUND_STRING("MISTY: The POKéMON LEAGUE. Wow.\nI'm not getting emotional!\pYour rival's at the door with six\nPOKéMON and a MEGA STONE.\pI've taught a lot of swimmers.\nNone of them made it this far out.\pTake these, {PLAYER}. And if you\nlose, I'll never forgive you! Go!"),
 };
+static const u8 *const sMentorMega_WATER[] =
+{
+    COMPOUND_STRING("MISTY: A MEGA RING?! Well, don't\njust stare at it. Try it now!"),
+    COMPOUND_STRING("MISTY: Okay, WOW. That's a WATER\ntype at high tide!"),
+};
 #define MENTOR_NAME_GRASS "ERIKA"
 static const u8 *const sMentorScenes_GRASS[] =
 {
@@ -118,6 +173,11 @@ static const u8 *const sMentorScenes_GRASS[] =
     COMPOUND_STRING("ERIKA: Five BADGES. You have\nbloomed, {PLAYER}.\pYour rival's BUG types wait on\nROUTE 119. They will chew through\lGRASS moves.\pI asked my gardener what he does\nabout insects. He said birds.\pAERIAL ACE. A few GRASS types may\nlearn it. Do find out which."),
     COMPOUND_STRING("ERIKA: LILYCOVE. The sea breeze\nmakes me sleepy… Pardon me.\pYour rival is in town, and quite\nsure of the title. As are you,\lI hope.\pThey say ZARUDE heals the whole\nforest it swings through. A GRASS\ltype, of course. How lovely.\pROCK SLIDE. It is not graceful.\nAgainst BUG types it need not be."),
     COMPOUND_STRING("ERIKA: The POKéMON LEAGUE. Oh, my.\nI am wide awake.\pYour rival is at the door, with\nsix POKéMON and a MEGA STONE.\pI have tended many gardens. I have\nnever watched one grow like\lyou did.\pPlease take these, {PLAYER}. And do\ncome to tea when you are CHAMPION."),
+};
+static const u8 *const sMentorMega_GRASS[] =
+{
+    COMPOUND_STRING("ERIKA: Oh! A MEGA RING. That woke\nme up. Do try it now."),
+    COMPOUND_STRING("ERIKA: How splendid. I have never\nseen anything bloom so fast."),
 };
 #define MENTOR_NAME_ELECTRIC "LT. SURGE"
 static const u8 *const sMentorScenes_ELECTRIC[] =
@@ -129,6 +189,11 @@ static const u8 *const sMentorScenes_ELECTRIC[] =
     COMPOUND_STRING("LT. SURGE: LILYCOVE! Shore leave!\nHah, just kidding!\pYour rival's in town, cocky as a\ngeneral. Wants that CHAMPION title\lbad. So do you!\pThey say ZEKROM's tail is a\ngenerator, and it flies inside the\lthunderclouds. A real\lELECTRIC type!\pSCALD! Hose 'em down! A few of\nyours can learn it! One more for\lthe dirt!"),
     COMPOUND_STRING("LT. SURGE: The POKéMON LEAGUE!\nFront line, kid!\pYour rival's at the gate! Six\nPOKéMON and a MEGA STONE! That's a\lreal army!\pI never said this to a rookie.\nYou're the best I ever trained.\pTake these, {PLAYER}! Now go\nelectrify 'em! That's an order!"),
 };
+static const u8 *const sMentorMega_ELECTRIC[] =
+{
+    COMPOUND_STRING("LT. SURGE: A MEGA RING! New\nweapon, soldier! Test fire\lit, now!"),
+    COMPOUND_STRING("LT. SURGE: BOOM, baby! Now that's\nwhat I call full power!"),
+};
 #define MENTOR_NAME_PSYCHIC "SABRINA"
 static const u8 *const sMentorScenes_PSYCHIC[] =
 {
@@ -138,6 +203,11 @@ static const u8 *const sMentorScenes_PSYCHIC[] =
     COMPOUND_STRING("SABRINA: Five BADGES. Exactly as\nI saw.\pYour rival's GHOST types are on\nROUTE 119. Your PSYCHIC moves will\ldo, but not enough.\pTo fight a ghost, I looked into\nthe dark. I did not enjoy it.\pSHADOW BALL. Most PSYCHIC types\ncan learn it. Turn their own\lshadow on them."),
     COMPOUND_STRING("SABRINA: LILYCOVE. So many loud\nminds here.\pYour rival is in town. They are\ncertain they will be CHAMPION. I\lcannot see which of you is right.\pMEWTWO was made by people who\nwanted the strongest mind in the\lworld. They got it. It did not\lthank them.\pDARK PULSE. One more answer to the\nGHOST types. I would rather not\ltouch it again."),
     COMPOUND_STRING("SABRINA: The POKéMON LEAGUE. My\nvisions stop at that door.\pYour rival waits there, with six\nPOKéMON and a MEGA STONE.\pI see the future. It has been a\nlong time since I looked forward\lto it.\p…Take these, {PLAYER}. Surprise me."),
+};
+static const u8 *const sMentorMega_PSYCHIC[] =
+{
+    COMPOUND_STRING("SABRINA: The ring. I foresaw it.\nYou are about to try it. Now."),
+    COMPOUND_STRING("SABRINA: Its mind just grew\ntenfold. I heard it from here."),
 };
 #define MENTOR_NAME_ICE "PRYCE"
 static const u8 *const sMentorScenes_ICE[] =
@@ -149,6 +219,11 @@ static const u8 *const sMentorScenes_ICE[] =
     COMPOUND_STRING("PRYCE: LILYCOVE. Too warm. My\nknees prefer it, I admit.\pYour rival is in town, and sure of\nthe title. The young are\lalways sure.\pThey say KYUREM is what was left\nbehind when a greater dragon split\lin two. It waits, frozen, to\lbe whole.\pBRICK BREAK. A plain blow. Steel\nremembers it."),
     COMPOUND_STRING("PRYCE: The POKéMON LEAGUE. Hm. I\nwas here once, long ago.\pYour rival is at the door, with\nsix POKéMON and a MEGA STONE.\pI have taught for fifty years.\nMost gave up by the first snow.\lYou did not.\pTake these, {PLAYER}. Winter is\nover. Go."),
 };
+static const u8 *const sMentorMega_ICE[] =
+{
+    COMPOUND_STRING("PRYCE: Hm. A MEGA RING. At my age\none does not wait. Try it now."),
+    COMPOUND_STRING("PRYCE: Hm! In fifty years I have\nseen few winters so fierce."),
+};
 #define MENTOR_NAME_DRAGON "CLAIR"
 static const u8 *const sMentorScenes_DRAGON[] =
 {
@@ -158,6 +233,11 @@ static const u8 *const sMentorScenes_DRAGON[] =
     COMPOUND_STRING("CLAIR: Five BADGES. …Not bad.\nDon't let it go to your head.\pYour rival's ICE types are on\nROUTE 119. They'll freeze you\lsolid if you only bring\ldragon moves.\pI asked my cousin LANCE what he\ndoes about ICE types. He was\linsufferable about it.\pROCK SLIDE. Many DRAGON types\nlearn it. It shatters ice."),
     COMPOUND_STRING("CLAIR: LILYCOVE. Hmph. Crowded.\pYour rival is in town, saying\nthey'll be CHAMPION. As if that\lseat weren't yours.\pRAYQUAZA has lived above the\nclouds for hundreds of millions of\lyears. It answers to no one. I\lrespect that.\pIRON HEAD. One more for the ICE\ntypes. I expect you to use it\lproperly."),
     COMPOUND_STRING("CLAIR: The POKéMON LEAGUE. I\nshould have been CHAMPION here.\lI'm aware.\pYour rival is at the door with six\nPOKéMON and a MEGA STONE.\pI don't say this. Ever. You're\nbetter than I was at your age.\pTake these and go, {PLAYER}, before\nI change my mind."),
+};
+static const u8 *const sMentorMega_DRAGON[] =
+{
+    COMPOUND_STRING("CLAIR: A MEGA RING. Hmph. Don't\nmake me wait. Try it now."),
+    COMPOUND_STRING("CLAIR: …Hmph. That was actually\nimpressive. Don't quote me."),
 };
 #define MENTOR_NAME_DARK "KAREN"
 static const u8 *const sMentorScenes_DARK[] =
@@ -169,6 +249,11 @@ static const u8 *const sMentorScenes_DARK[] =
     COMPOUND_STRING("KAREN: LILYCOVE. I like a town\nwith a little night life.\pYour rival's here, telling\neveryone they'll be\lCHAMPION. Cute.\pYVELTAL takes the life around it\nwhen its own runs out. People call\lthat evil. I call it honest.\pPLAY ROUGH. Sweet name. FIGHTING\ntypes find it less sweet."),
     COMPOUND_STRING("KAREN: The POKéMON LEAGUE. I've\nstood on the other side of\lthat door.\pYour rival's waiting. Six POKéMON,\none MEGA STONE. They mean it.\pStrong POKéMON, weak POKéMON.\nTruly skilled TRAINERS win with\ltheir favorites.\pYou did, all the way here. I like\nthat. Take these, {PLAYER}. Go\lget them."),
 };
+static const u8 *const sMentorMega_DARK[] =
+{
+    COMPOUND_STRING("KAREN: A MEGA RING. You're not\nputting that away untried. Now."),
+    COMPOUND_STRING("KAREN: Mm. Wild, tough and\ngorgeous. Just how I like them."),
+};
 #define MENTOR_NAME_FAIRY "VALERIE"
 static const u8 *const sMentorScenes_FAIRY[] =
 {
@@ -178,4 +263,9 @@ static const u8 *const sMentorScenes_FAIRY[] =
     COMPOUND_STRING("VALERIE: Five BADGES. You are\nbecoming something lovely.\pYour rival's POISON types wait on\nROUTE 119. FAIRY moves will not\ltrouble them.\pThe mind is stronger than any\nvenom. I am almost sure I\lread that.\pPSYCHIC. Many FAIRY types can\nlearn it. A most refined answer."),
     COMPOUND_STRING("VALERIE: LILYCOVE. The sea is the\nsame blue as my favorite silk.\pYour rival is in town, and says\nthe CHAMPION's seat is theirs.\lHow bold.\pXERNEAS shares its life with the\nwhole forest, then sleeps as a\ltree for a thousand years. I envy\lit terribly.\pDIG. It is not elegant. POISON\ntypes deserve no elegance."),
     COMPOUND_STRING("VALERIE: The POKéMON LEAGUE. Such\na serious place.\pYour rival is at the door, with\nsix POKéMON and a MEGA STONE.\pI wished to become a POKéMON.\nWatching you with yours, I think I\lunderstand them a little now.\pTake these, {PLAYER}. Go, and be\ndazzling."),
+};
+static const u8 *const sMentorMega_FAIRY[] =
+{
+    COMPOUND_STRING("VALERIE: A MEGA RING! How it\nsparkles. Do try it on at once."),
+    COMPOUND_STRING("VALERIE: Oh, what a\ntransformation. No kimono\lcould compare."),
 };

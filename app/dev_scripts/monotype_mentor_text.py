@@ -162,6 +162,29 @@ M["FAIRY"] = ("VALERIE", [
  ["VALERIE: The POKéMON LEAGUE. Such a serious place.", "Your rival is at the door, with six POKéMON and a MEGA STONE.", "I wished to become a POKéMON. Watching you with yours, I think I understand them a little now.", "Take these, {PLAYER}. Go, and be dazzling."],
 ])
 
+# After the second trial, the practice fight (src/monotype/practice.c): what they say as they appear, and after
+# the Mega Evolution. The words about the button are the same for all (data/scripts/monotype_trials.inc).
+MEGA = {
+    "NORMAL": ("WHITNEY: {PLAYER}! That's a MEGA RING! You have to try it. Right now!", "WHITNEY: Eeee! So cute AND so strong! I'm jealous!"),
+    "FIGHTING": ("CHUCK: WAHAHAH! A MEGA RING! Don't just wear it. Try it now!", "CHUCK: WAHAHAH! Now THAT is muscle! Years of training in one second!"),
+    "FLYING": ("FALKNER: A MEGA RING. Don't wait for a real storm. Try it now.", "FALKNER: Magnificent. I have never seen wings rise like that."),
+    "POISON": ("JANINE: Fwahaha! A MEGA RING! A ninja tests a new blade first. Try it now!", "JANINE: Whoa! Father never showed me one that strong! Fwahaha!"),
+    "GROUND": ("CLAY: Hrmph. A MEGA RING. No sense ownin' a tool you ain't tried. Do it now.", "CLAY: Hrmph. Now that's what I call a return on investment."),
+    "ROCK": ("BROCK: {PLAYER}, a MEGA RING! Let's try it together, right now.", "BROCK: Did you see that? Rock-solid. You two were made for it."),
+    "BUG": ("BUGSY: A MEGA RING!! I've only read about them! Try it now, please!", "BUGSY: It changed shape right there! I'm going to need a bigger notebook!"),
+    "GHOST": ("MORTY: I saw this ring in a vision. Try it now. I want to watch.", "MORTY: Yes. That is the shape I saw. Even I felt a chill."),
+    "STEEL": ("JASMINE: …A MEGA RING. Um… would you try it now? I'd like to see.", "JASMINE: …Oh. It shone brighter than my lighthouse."),
+    "FIRE": ("BLAINE: Hah! A MEGA RING! Practical exam! Try it right now!", "BLAINE: Correct!! Full marks! I felt the heat from over here!"),
+    "WATER": ("MISTY: A MEGA RING?! Well, don't just stare at it. Try it now!", "MISTY: Okay, WOW. That's a WATER type at high tide!"),
+    "GRASS": ("ERIKA: Oh! A MEGA RING. That woke me up. Do try it now.", "ERIKA: How splendid. I have never seen anything bloom so fast."),
+    "ELECTRIC": ("LT. SURGE: A MEGA RING! New weapon, soldier! Test fire it, now!", "LT. SURGE: BOOM, baby! Now that's what I call full power!"),
+    "PSYCHIC": ("SABRINA: The ring. I foresaw it. You are about to try it. Now.", "SABRINA: Its mind just grew tenfold. I heard it from here."),
+    "ICE": ("PRYCE: Hm. A MEGA RING. At my age one does not wait. Try it now.", "PRYCE: Hm! In fifty years I have seen few winters so fierce."),
+    "DRAGON": ("CLAIR: A MEGA RING. Hmph. Don't make me wait. Try it now.", "CLAIR: …Hmph. That was actually impressive. Don't quote me."),
+    "DARK": ("KAREN: A MEGA RING. You're not putting that away untried. Now.", "KAREN: Mm. Wild, tough and gorgeous. Just how I like them."),
+    "FAIRY": ("VALERIE: A MEGA RING! How it sparkles. Do try it on at once.", "VALERIE: Oh, what a transformation. No kimono could compare."),
+}
+
 def wrap_box(box: str) -> str:
     lines = balance(textwrap.wrap(box.replace("{PLAYER}", "PLAYERX"), WIDTH, break_long_words=False, break_on_hyphens=False), WIDTH)
     lines = [line.replace("PLAYERX", "{PLAYER}") for line in lines]
@@ -179,4 +202,8 @@ if __name__ == "__main__":
         print(f"static const u8 *const sMentorScenes_{type_name}[] =\n{{")
         for scene in scenes:
             print('    COMPOUND_STRING("' + "\\p".join(wrap_box(box) for box in scene) + '"),')
+        print("};")
+        print(f"static const u8 *const sMentorMega_{type_name}[] =\n{{")
+        for box in MEGA[type_name]:
+            print(f'    COMPOUND_STRING("{wrap_box(box)}"),')
         print("};")

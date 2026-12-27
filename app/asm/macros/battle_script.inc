@@ -1576,6 +1576,11 @@
 	.endm
 
 	@ Monotype: jumps if the trainer is a boss (monotype/loss.c)
+	.macro jumpifmonotypepractice jumpInstr:req
+	callnative BS_JumpIfMonotypePractice
+	.4byte \jumpInstr
+	.endm
+
 	.macro jumpifmonotypeboss jumpInstr:req
 	callnative BS_JumpIfMonotypeBoss
 	.4byte \jumpInstr

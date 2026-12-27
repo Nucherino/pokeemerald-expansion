@@ -1562,6 +1562,12 @@ BattleScript_EndTurnEvents::
 	endturnevents
 	end
 
+@ Monotype: the first turn of the mentor's practice went by without a Mega Evolution.
+BattleScript_MonotypePracticeReminder::
+	printstring STRINGID_MONOTYPEPRACTICEMEGA
+	waitmessage B_WAIT_TIME_LONG
+	return
+
 BattleScript_LocalTrainerBattleWon::
 	jumpifbattletype BATTLE_TYPE_TWO_OPPONENTS, BattleScript_LocalTwoTrainersDefeated
 	printstring STRINGID_PLAYERDEFEATEDTRAINER1
@@ -1601,6 +1607,7 @@ BattleScript_RivalBattleLostSkipMonRecall::
 	end
 
 BattleScript_LocalBattleLost::
+	jumpifmonotypepractice BattleScript_LocalBattleLostEnd_ @ Monotype: the mentor's practice costs nothing
 	jumpifbattletype BATTLE_TYPE_DOME, BattleScript_CheckDomeDrew
 	jumpifbattletype BATTLE_TYPE_FRONTIER, BattleScript_LocalBattleLostPrintTrainersWinText
 	jumpifbattletype BATTLE_TYPE_TRAINER_HILL, BattleScript_LocalBattleLostPrintTrainersWinText

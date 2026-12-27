@@ -5220,6 +5220,8 @@ static void HandleEndTurn_FinishBattle(void)
 {
     if (gCurrentActionFuncId == B_ACTION_TRY_FINISH || gCurrentActionFuncId == B_ACTION_FINISHED)
     {
+        MonotypeEndPracticeBattle(); // Monotype: the mentor's practice is not on TV or in the Pokédex
+
         if (!HasAnyBattleFlags(BATTLE_TYPE_LINK
                                   | BATTLE_TYPE_RECORDED_LINK
                                   | BATTLE_TYPE_FIRST_BATTLE
@@ -5227,6 +5229,7 @@ static void HandleEndTurn_FinishBattle(void)
                                   | BATTLE_TYPE_EREADER_TRAINER
                                   | BATTLE_TYPE_CATCH_TUTORIAL
                                   | BATTLE_TYPE_FRONTIER)
+            && !IsMonotypePracticeBattle()
             && !(HasAnyBattleFlags(BATTLE_TYPE_GHOST) && IsGhostBattleWithoutScope()))
         {
             for (enum BattlerId battler = 0; battler < gBattlersCount; battler++)
@@ -5255,7 +5258,8 @@ static void HandleEndTurn_FinishBattle(void)
                                   | BATTLE_TYPE_EREADER_TRAINER
                                   | BATTLE_TYPE_RECORDED_LINK
                                   | BATTLE_TYPE_TRAINER_HILL
-                                  | BATTLE_TYPE_FRONTIER))
+                                  | BATTLE_TYPE_FRONTIER)
+            && !IsMonotypePracticeBattle())
         {
             for (enum BattleTrainer trainer = B_TRAINER_PLAYER; trainer < MAX_BATTLE_TRAINERS; trainer++)
             {

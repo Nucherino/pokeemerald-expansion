@@ -34,6 +34,7 @@ struct Mentor
 {
     const u8 *name;
     const u8 *const *scenes; // MENTOR_SCENES texts, each ending just before the gift
+    const u8 *const *mega;   // the practice fight (practice.c): "try it", and after the Mega Evolution
     u16 gfx;
     // Scene 1: the early STAB TM. 2: the type's held item. 3: the 75+ power STAB TM, a badge early. Dragon and Fairy get
     // 3's TM at 2, before BRAWLY, and the item at 3 (the owner, Dec 26: they lost the most there).
@@ -46,7 +47,7 @@ struct Mentor
 // Oldale, Rustboro, Slateport, Mauville (for Route 119), Lilycove, Ever Grande.
 static const u8 sSceneBadges[MENTOR_SCENES] = {0, 1, 2, 5, 6, 8};
 
-#define MENTOR(type, mentorGfx, ...) {.name = COMPOUND_STRING(MENTOR_NAME_##type), .scenes = sMentorScenes_##type, .gfx = mentorGfx, .gifts = {__VA_ARGS__}}
+#define MENTOR(type, mentorGfx, ...) {.name = COMPOUND_STRING(MENTOR_NAME_##type), .scenes = sMentorScenes_##type, .mega = sMentorMega_##type, .gfx = mentorGfx, .gifts = {__VA_ARGS__}}
 static const struct Mentor sMentors[NUMBER_OF_MON_TYPES] =
 {
     [TYPE_NORMAL] = MENTOR(NORMAL, OBJ_EVENT_GFX_LASS,
@@ -461,6 +462,11 @@ const u8 *GetMonotypeMentorSceneText(u32 type, u32 scene)
 const u8 *GetMonotypeMentorName(u32 type)
 {
     return sMentors[type].name;
+}
+
+const u8 *GetMonotypeMentorMegaLine(u32 type, bool32 after)
+{
+    return sMentors[type].mega[after != FALSE];
 }
 
 enum { QUEST_HIDDEN, QUEST_OPEN, QUEST_DONE, QUEST_READY }; // ready: a reward is waiting

@@ -285,6 +285,10 @@ class ReadsPokemon:
             return f" trapped ({MOVE_NAMES.get(second & 0x3FF, 'a binding move').replace('_', ' ').title()})"
         return " trapped (can't switch or run)" if second >> 26 & 1 else ""
 
+    def practice(self) -> bool:
+        """Is this the mentor's practice fight (src/monotype/practice.c)? The guardian is borrowed for it."""
+        return "gMonotypePracticeBattle" in self.at and bool(self.u8(self.at["gMonotypePracticeBattle"]))
+
     def mega_refusal(self, battler: int) -> str:
         """"" if the Pokémon that is out as this battler of yours can Mega Evolve this turn, else why not: what the game
         asks (CanMegaEvolve, src/battle_util.c): the Mega Ring, the stone of its species held, no Mega yet this battle."""

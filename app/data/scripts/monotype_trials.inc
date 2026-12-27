@@ -82,6 +82,7 @@ Common_EventScript_TrialPassed:
 	call_if_eq VAR_MONOTYPE_TRIALS, 2, Common_EventScript_TrialDone2
 	call_if_eq VAR_MONOTYPE_TRIALS, 3, Common_EventScript_TrialDone3
 	closemessage
+	call_if_eq VAR_MONOTYPE_TRIALS, 2, Common_EventScript_MegaPractice
 	call Common_EventScript_MentorTrialCall @ if the next trial is open already
 	release
 	end
@@ -162,6 +163,86 @@ Common_Text_TrialDone3:
 	.string "The POKé FLUTE hums in your hand.\n"
 	.string "Something far above the sea is\l"
 	.string "listening.$"
+
+@ The mentor's practice fight (src/monotype/practice.c): once, after the second trial. A save already past it is
+@ asked at the next talk with the mentor (Common_EventScript_MegaPracticeOffer).
+Common_EventScript_MegaPractice::
+	specialvar VAR_RESULT, IsMonotypeMegaPracticeDue
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_TrialReturn
+	setflag FLAG_MONOTYPE_MEGA_PRACTICE
+	fadescreen FADE_TO_BLACK
+	special ShowMonotypePracticeMentor
+	fadescreen FADE_FROM_BLACK
+	special BufferMonotypeMegaPractice
+	setvar VAR_RESULT, 0
+	special BufferMonotypeMegaLine
+	msgbox gStringVar4, MSGBOX_DEFAULT
+	call Common_EventScript_MegaPracticeFight
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_MONOTYPE_PRACTICE_MENTOR
+	fadescreen FADE_FROM_BLACK
+	return
+
+Common_EventScript_MegaPracticeOffer::
+	specialvar VAR_RESULT, IsMonotypeMegaPracticeDue
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_TrialReturn
+	setflag FLAG_MONOTYPE_MEGA_PRACTICE
+	special BufferMonotypeMegaPractice
+	msgbox Common_Text_MegaPracticeOffer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Common_EventScript_MegaPracticeDeclined
+	call Common_EventScript_MegaPracticeFight
+	return
+
+Common_EventScript_MegaPracticeDeclined:
+	msgbox Common_Text_MegaPracticeLater, MSGBOX_DEFAULT
+	return
+
+@ STR_VAR_1-3 buffered by BufferMonotypeMegaPractice; the battle overwrites them.
+Common_EventScript_MegaPracticeFight:
+	msgbox Common_Text_MegaPracticeHow, MSGBOX_DEFAULT
+	closemessage
+	special StartMonotypeMegaPractice
+	waitstate
+	special BufferMonotypeMegaPractice
+	specialvar VAR_RESULT, DidMonotypePracticeMega
+	goto_if_eq VAR_RESULT, TRUE, Common_EventScript_MegaPracticePraise
+	msgbox Common_Text_MegaPracticeNoHarm, MSGBOX_DEFAULT
+	return
+
+Common_EventScript_MegaPracticePraise:
+	setvar VAR_RESULT, 1
+	special BufferMonotypeMegaLine
+	msgbox gStringVar4, MSGBOX_DEFAULT
+	msgbox Common_Text_MegaPracticeKeep, MSGBOX_DEFAULT
+	return
+
+Common_Text_MegaPracticeHow::
+	.string "{STR_VAR_1}: {STR_VAR_2} has its stone\n"
+	.string "for this. When you pick a move,\l"
+	.string "press START first: START MEGA.$"
+
+Common_Text_MegaPracticeKeep::
+	.string "{STR_VAR_1}: Now have {STR_VAR_2}\n"
+	.string "hold the {STR_VAR_3}, and you\l"
+	.string "can do that in any battle.$"
+
+Common_Text_MegaPracticeNoHarm::
+	.string "{STR_VAR_1}: No harm done, it was\n"
+	.string "only practice.\p"
+	.string "Have {STR_VAR_2} hold the\n"
+	.string "{STR_VAR_3}, then press START\l"
+	.string "when you pick a move.$"
+
+Common_Text_MegaPracticeOffer::
+	.string "{STR_VAR_1}: That MEGA RING…\n"
+	.string "Want a practice round with\l"
+	.string "{STR_VAR_2}?$"
+
+Common_Text_MegaPracticeLater::
+	.string "{STR_VAR_1}: All right. Have it hold\n"
+	.string "the {STR_VAR_3}, then press\l"
+	.string "START when you pick a move.$"
 
 @ The mentor phones about the open trial. Called by the gyms that give badges 3, 5 and 7.
 Common_EventScript_MentorTrialCall::
@@ -283,6 +364,7 @@ Common_EventScript_HideDenMentor::
 Common_EventScript_DenMentor::
 	lock
 	faceplayer
+	call Common_EventScript_MegaPracticeOffer @ a save already past the second trial
 	checkitem ITEM_GOLD_BOTTLE_CAP
 	goto_if_eq VAR_RESULT, TRUE, Common_EventScript_DenMentorGold
 Common_EventScript_DenMentorSilver::

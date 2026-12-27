@@ -148,7 +148,7 @@ static const struct {
 };
 
 // The guardian fights with, and joins with, an attack of the player's type: if it knows none, the one above replaces its weakest move.
-static void GiveGuardianAttack(struct Pokemon *mon)
+void GiveMonotypeGuardianAttack(struct Pokemon *mon)
 {
     u32 type = VarGet(VAR_MONOTYPE), species = GetMonData(mon, MON_DATA_SPECIES), weakest = 0, least = UINT32_MAX;
 
@@ -185,7 +185,15 @@ void SetMonotypeTrialBattle(void)
     StringCopy(gStringVar1, GetSpeciesName(trial->species));
     CreateScriptedWildMon(trial->species, gSpecialVar_0x8007, ITEM_NONE);
     SetPerfectIVs(&gParties[B_TRAINER_OPPONENT_A][0]);
-    GiveGuardianAttack(&gParties[B_TRAINER_OPPONENT_A][0]);
+    GiveMonotypeGuardianAttack(&gParties[B_TRAINER_OPPONENT_A][0]);
+}
+
+// A guardian as it joins: perfect IVs and an attack of the type.
+void CreateMonotypeGuardian(struct Pokemon *mon, u32 species, u32 level)
+{
+    CreateRandomMon(mon, species, level);
+    SetPerfectIVs(mon);
+    GiveMonotypeGuardianAttack(mon);
 }
 
 // Special: a beaten guardian joins the player (party, or the PC when full), as a caught one does.
@@ -193,9 +201,7 @@ void GiveMonotypeTrialMon(void)
 {
     struct Pokemon mon;
 
-    CreateRandomMon(&mon, gSpecialVar_0x8004, gSpecialVar_0x8007);
-    SetPerfectIVs(&mon);
-    GiveGuardianAttack(&mon);
+    CreateMonotypeGuardian(&mon, gSpecialVar_0x8004, gSpecialVar_0x8007);
     gSpecialVar_Result = GiveScriptedMonToPlayer(&mon, PARTY_SIZE);
 }
 

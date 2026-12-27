@@ -909,6 +909,7 @@ const u8 *const gBattleStringsTable[STRINGID_COUNT] =
     // monotype: why a catch skips the party (testers, Dec 17). STR_VAR_3 is your type's name.
     [STRINGID_PKMNOFFTYPESOMEONESPC]                = COMPOUND_STRING("{STR_VAR_2} isn't {STR_VAR_3} type, so it was sent to someone's PC, in box “{STR_VAR_1}.”"),
     [STRINGID_PKMNOFFTYPELANETTESPC]                = COMPOUND_STRING("{STR_VAR_2} isn't {STR_VAR_3} type, so it was sent to LANETTE's PC, in box “{STR_VAR_1}.”"),
+    [STRINGID_MONOTYPEPRACTICEMEGA]                 = COMPOUND_STRING("Your mentor: “Press START when\nyou pick your move!”"), // Monotype
 };
 
 const u16 gTrainerUsedItemStringIds[] =

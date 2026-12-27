@@ -1636,7 +1636,9 @@ FEATURE_FLAG_ASSERT(I_EXP_SHARE_FLAG, YouNeedToSetTheExpShareFlagToAnUnusedFlag)
 
 static bool32 BattleTypeAllowsExp(void)
 {
-    if (IsRecordedWildBattle())
+    if (IsMonotypePracticeBattle()) // no experience and no EVs
+        return FALSE;
+    else if (IsRecordedWildBattle())
         return TRUE;
     else if (HasAnyBattleFlags(BATTLE_TYPE_LINK
               | BATTLE_TYPE_RECORDED_LINK
@@ -7677,6 +7679,16 @@ void BS_JumpIfNoWhiteOut(void)
 }
 
 // Monotype: no line about money after a boss took none.
+void BS_JumpIfMonotypePractice(void)
+{
+    NATIVE_ARGS(const u8 *jumpInstr);
+
+    if (IsMonotypePracticeBattle())
+        gBattlescriptCurrInstr = cmd->jumpInstr;
+    else
+        gBattlescriptCurrInstr = cmd->nextInstr;
+}
+
 void BS_JumpIfMonotypeBoss(void)
 {
     NATIVE_ARGS(const u8 *jumpInstr);
@@ -8864,6 +8876,12 @@ void BS_EndTurnEvents(void)
 
     if (gBattleOutcome != 0)
         return;
+
+    if (MonotypePracticeNeedsReminder())
+    {
+        BattleScriptCall(BattleScript_MonotypePracticeReminder);
+        return;
+    }
 
     if (HasAnyBattleFlags(BATTLE_TYPE_PALACE))
         BattleScriptCall(BattleScript_PalacePrintFlavorTextRet);

@@ -25,6 +25,7 @@
 #include "constants/battle_ai.h"
 #include "data.h"
 #include "constants/opponents.h"
+#include "money.h"
 #include "test/overworld_script.h"
 #include "wild_encounter.h"
 #include "wild_encounter_ow.h"
@@ -3031,6 +3032,171 @@ TEST("Monotype: START MEGA stands on the trigger only while a Mega Evolution is 
     ResetSpriteData();
     FreeAllSpritePalettes();
     TRY_FREE_AND_SET_NULL(gBattleStruct);
+}
+
+// The mentor's practice fight (TXT-025, src/monotype/practice.c).
+static void GivePracticeMon(u32 slot, enum Species species, u32 level)
+{
+    CreateRandomMon(&gParties[B_TRAINER_PLAYER][slot], species, level);
+    CalculatePlayerPartyCount();
+}
+
+TEST("Monotype: the practice fight is due once, from the second trial on, with the Mega Ring")
+{
+    VarSet(VAR_MONOTYPE, TYPE_FIRE);
+    VarSet(VAR_MONOTYPE_TRIALS, 1);
+    FlagClear(FLAG_MONOTYPE_MEGA_PRACTICE);
+    AddBagItem(ITEM_MEGA_RING, 1);
+    EXPECT(!IsMonotypeMegaPracticeDue());
+    VarSet(VAR_MONOTYPE_TRIALS, 2);
+    EXPECT(IsMonotypeMegaPracticeDue());
+    VarSet(VAR_MONOTYPE_TRIALS, 3); // a save from before it
+    EXPECT(IsMonotypeMegaPracticeDue());
+    FlagSet(FLAG_MONOTYPE_MEGA_PRACTICE);
+    EXPECT(!IsMonotypeMegaPracticeDue());
+    FlagClear(FLAG_MONOTYPE_MEGA_PRACTICE);
+    RemoveBagItem(ITEM_MEGA_RING, 1);
+    EXPECT(!IsMonotypeMegaPracticeDue());
+    VarSet(VAR_MONOTYPE_TRIALS, 0);
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
+TEST("Monotype: the practice party is the guardian with its stone, and the real party comes back as it was")
+{
+    static EWRAM_DATA struct Pokemon before[PARTY_SIZE];
+    u32 hp = 3, status = STATUS1_POISON, pp = 0, item = ITEM_POTION, held, money = 1234;
+    struct Pokemon *party = gParties[B_TRAINER_PLAYER];
+
+    VarSet(VAR_MONOTYPE, TYPE_FIRE);
+    ZeroPlayerPartyMons();
+    GivePracticeMon(0, SPECIES_CHARMANDER, 30);
+    GivePracticeMon(1, SPECIES_TORCHIC, 41);
+    GivePracticeMon(2, SPECIES_SCOVILLAIN, 40); // the second guardian, not in the lead
+    SetMonData(&party[2], MON_DATA_HP, &hp);
+    SetMonData(&party[2], MON_DATA_STATUS, &status);
+    SetMonData(&party[2], MON_DATA_PP1, &pp);
+    SetMonData(&party[2], MON_DATA_HELD_ITEM, &item);
+    SetMonData(&party[0], MON_DATA_HP, &hp);
+    SetMoney(&gSaveBlock1Ptr->money, money);
+    memcpy(before, party, sizeof(before));
+
+    BorrowMonotypePracticeParty();
+    EXPECT(IsMonotypePracticeBattle());
+    EXPECT_EQ(gPartiesCount[B_TRAINER_PLAYER], 1);
+    EXPECT_EQ(GetMonData(&party[0], MON_DATA_PERSONALITY), GetMonData(&before[2], MON_DATA_PERSONALITY));
+    EXPECT_EQ(GetMonData(&party[0], MON_DATA_HELD_ITEM), ITEM_SCOVILLAINITE);
+    EXPECT_EQ(GetMonData(&party[0], MON_DATA_HP), GetMonData(&party[0], MON_DATA_MAX_HP));
+    EXPECT_EQ(GetMonData(&party[0], MON_DATA_STATUS), 0);
+    EXPECT_NE(GetMonData(&party[0], MON_DATA_PP1), 0);
+    EXPECT_EQ(GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_LEVEL), 35); // a little below
+    EXPECT_EQ(GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_MOVE1), MOVE_TACKLE);
+    EXPECT_EQ(GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_MOVE2), MOVE_NONE);
+    EXPECT(!IsAllowedToUseBag()); // no Ball and no item
+
+    // whatever the fight does to them
+    held = ITEM_NONE;
+    SetMonData(&party[0], MON_DATA_HP, &hp);
+    SetMonData(&party[0], MON_DATA_HELD_ITEM, &held);
+    SetMoney(&gSaveBlock1Ptr->money, 999999);
+    ReturnMonotypePracticeParty();
+    EXPECT(!IsMonotypePracticeBattle());
+    EXPECT(IsAllowedToUseBag());
+    EXPECT_EQ(gPartiesCount[B_TRAINER_PLAYER], 3);
+    EXPECT_EQ(memcmp(before, party, sizeof(before)), 0);
+    EXPECT_EQ(GetMoney(&gSaveBlock1Ptr->money), money);
+    ZeroPlayerPartyMons();
+    ZeroEnemyPartyMons();
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
+TEST("Monotype: the practice fight finds a guardian that went to the PC, and leaves it there as it was")
+{
+    u8 nickname[] = _("BOXED");
+    u8 found[POKEMON_NAME_BUFFER_SIZE];
+    struct BoxPokemon *boxed = GetBoxedMonPtr(2, 7);
+
+    ResetPokemonStorageSystem();
+    VarSet(VAR_MONOTYPE, TYPE_WATER);
+    ZeroPlayerPartyMons();
+    for (u32 i = 0; i < PARTY_SIZE; i++)
+        GivePracticeMon(i, SPECIES_SQUIRTLE, 30);
+    {
+        struct Pokemon mon;
+
+        CreateRandomMon(&mon, SPECIES_BARBARACLE, 37);
+        SetMonData(&mon, MON_DATA_NICKNAME, nickname);
+        *boxed = mon.box;
+    }
+    BorrowMonotypePracticeParty();
+    GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_NICKNAME, found);
+    EXPECT_EQ(StringCompare(found, nickname), 0);
+    EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_LEVEL), 37);
+    EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_HELD_ITEM), ITEM_BARBARACITE);
+    ReturnMonotypePracticeParty();
+    EXPECT_EQ(GetBoxMonData(boxed, MON_DATA_SPECIES), SPECIES_BARBARACLE);
+    EXPECT_EQ(GetBoxMonData(boxed, MON_DATA_HELD_ITEM), ITEM_NONE);
+    EXPECT_EQ(gPartiesCount[B_TRAINER_PLAYER], PARTY_SIZE);
+    ResetPokemonStorageSystem();
+    ZeroPlayerPartyMons();
+    ZeroEnemyPartyMons();
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
+TEST("Monotype: every type's practice fight has a guardian that can Mega Evolve and a foe it can hit")
+{
+    u32 type = TYPE_NONE;
+
+    for (u32 i = TYPE_NORMAL; i < NUMBER_OF_MON_TYPES; i++)
+        PARAMETRIZE_LABEL("%d", i) { type = i; }
+    if (gMonotypeStarters[type][0] != SPECIES_NONE)
+    {
+        const struct FormChange *changes;
+        enum Species guardian, foe;
+        bool32 mega = FALSE;
+
+        VarSet(VAR_MONOTYPE, type);
+        ZeroPlayerPartyMons();
+        BorrowMonotypePracticeParty(); // the guardian was released: one like it stands in
+        guardian = GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_SPECIES);
+        foe = GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_SPECIES);
+        EXPECT_EQ(guardian, GetMonotypeTrialInfo(type, 1, 1));
+        changes = GetSpeciesFormChanges(guardian);
+        for (u32 i = 0; changes != NULL && changes[i].method != FORM_CHANGE_TERMINATOR; i++)
+        {
+            if (changes[i].method == FORM_CHANGE_BATTLE_MEGA_EVOLUTION_ITEM
+             && changes[i].param1 == GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_HELD_ITEM))
+                mega = TRUE;
+        }
+        EXPECT(mega);
+        EXPECT_NE(foe, SPECIES_NONE);
+        EXPECT_NE(GetTypeModifier(type, GetSpeciesType(foe, 0)), UQ_4_12(0.0));
+        EXPECT_NE(GetTypeModifier(type, GetSpeciesType(foe, 1)), UQ_4_12(0.0));
+        ReturnMonotypePracticeParty();
+        ZeroEnemyPartyMons();
+        VarSet(VAR_MONOTYPE, TYPE_NONE);
+    }
+}
+
+TEST("Monotype: every line of the practice fight fits the message box, for every type")
+{
+    extern const u8 Common_Text_MegaPracticeHow[], Common_Text_MegaPracticeKeep[], Common_Text_MegaPracticeNoHarm[],
+                    Common_Text_MegaPracticeOffer[], Common_Text_MegaPracticeLater[];
+    static const u8 *const sTexts[] = {Common_Text_MegaPracticeHow, Common_Text_MegaPracticeKeep, Common_Text_MegaPracticeNoHarm,
+                                       Common_Text_MegaPracticeOffer, Common_Text_MegaPracticeLater};
+
+    StringCopy(gSaveBlock2Ptr->playerName, COMPOUND_STRING("WWWWWWW"));
+    for (u32 type = TYPE_NORMAL; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (gMonotypeStarters[type][0] == SPECIES_NONE)
+            continue;
+        EXPECT(TextFits(GetMonotypeMentorMegaLine(type, FALSE)));
+        EXPECT(TextFits(GetMonotypeMentorMegaLine(type, TRUE)));
+        StringCopy(gStringVar1, GetMonotypeMentorName(type));
+        StringCopy(gStringVar2, COMPOUND_STRING("WWWWWWWWWW")); // the widest nickname
+        CopyItemName(GetMonotypeTrialInfo(type, 1, 2), gStringVar3);
+        for (u32 i = 0; i < ARRAY_COUNT(sTexts); i++)
+            EXPECT(TextFits(sTexts[i]));
+    }
 }
 
 TEST("Monotype: a lost Gym fight keeps the Pokemon that felled the most of yours until the Leader is beaten")

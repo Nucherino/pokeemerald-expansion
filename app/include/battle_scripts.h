@@ -499,6 +499,7 @@ extern const u8 BattleScript_ItDoesntAffectEffBattler[];
 extern const u8 BattleScript_ButItFailedRet[];
 extern const u8 BattleScript_FirstTurnSwitchInEvents[];
 extern const u8 BattleScript_EndTurnEvents[];
+extern const u8 BattleScript_MonotypePracticeReminder[]; // Monotype
 extern const u8 BattleScript_QuestionForfeitBattle[];
 extern const u8 BattleScript_ForfeitBattleGaveMoney[];
 extern const u8 BattleScript_AbilityPopUp[];

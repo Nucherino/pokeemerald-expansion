@@ -538,6 +538,15 @@ void StartOldManTutorialBattle(void)
     CreateBattleStartTask(B_TRANSITION_SLICE, 0);
 }
 
+// Monotype (TXT-025): the mentor's practice fight, against a foe already made. `end` gives the party back.
+void BattleSetup_StartMonotypePractice(void (*end)(void))
+{
+    LockPlayerFieldControls();
+    gMain.savedCallback = end;
+    gBattleTypeFlags = 0;
+    CreateBattleStartTask(GetWildBattleTransition(), 0);
+}
+
 void BattleSetup_StartScriptedWildBattle(void)
 {
     LockPlayerFieldControls();

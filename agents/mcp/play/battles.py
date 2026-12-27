@@ -315,6 +315,8 @@ def auto_battle(name: str, g: Game, flee: bool = False) -> tuple[str, str]:
     trainer = bool(g.u32(g.at["gBattleTypeFlags"]) & 8)
     number = struct.unpack("<H", g.e.read(g.at["gTrainerBattleParameter"] + g.opponent_at, 2))[0]
     who = TRAINER_NAMES.get(number, str(number)) if trainer else "a wild " + g.battler(1)["name"]
+    if g.practice():
+        who = "the mentor's practice fight against " + g.battler(1)["name"]
     foes = g.brief(g.party(enemy=True)) if trainer else f"Lv{g.battler(1)['level']}"
     turns, stop, tried, benched, runs, idle = 0, "", set(), set(), 0, 0
     g.field = []
@@ -417,6 +419,9 @@ def settle(name: str, g: Game, why: str, said: list[str], heard: list[str]) -> s
             flags = g.u32(g.at["gBattleTypeFlags"])
             foe = g.battler(1)
             number = struct.unpack("<H", g.e.read(g.at["gTrainerBattleParameter"] + g.opponent_at, 2))[0]
+            if g.practice():  # src/monotype/practice.c: not a wild Pokémon to run from or to catch
+                return ('The mentor\'s practice fight, to try your Mega Evolution: nothing is gained or lost and the Bag stays shut. '
+                        'Play it with battle(action="fight N mega") (or action="auto").\n' + report(g, *g.advance()))
             if flags & 8 and BOSS.match(TRAINER_NAMES.get(number, "")):
                 return f"A boss battle: {TRAINER_NAMES[number]}. Play it (battle(action=\"auto\") lets the usual policy play it).\n" + report(g, *g.advance())
             mine = {m["species"] for m in g.party()} | set(g.status.get("owned", []))

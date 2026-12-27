@@ -70,7 +70,12 @@ all of it for the 18 types (scene letters in brackets below).
 14. **The three trials** (after Badges 3, 5 and 7; needed for the Sky Pillar). Each is a guardian Pokémon of the
     type in a place that fits it; beaten or caught, it joins. Rewards: the type's Plate, then a Mega Stone with
     the Mega Ring (the second trial's line says to have the guardian hold it and to press START when picking
-    a move), then the Poké Flute; and a Master Ball each time. Where the place is New Mauville, the quest
+    a move), then the Poké Flute; and a Master Ball each time.
+    Straight after the second trial the mentor appears, and a short practice fight follows with the
+    guardian, lent its stone (the Bag shut; the foe holds on at 1 HP through a first turn without the Mega, and the
+    mentor calls out to press START). The party, money and Pokédex are as before afterwards, and a loss ends it with a kind
+    line. A save already past that trial is asked once (yes or no) the next time the mentor is talked to: in a Center, at
+    a Gym tip or at the Totem Den. [t] Where the place is New Mauville, the quest
     log says that Wattson has its key. The guardian has the party's average level and perfect IVs. The quest log names the
     place of the next trial, and so does Wallace (Cave of Origin, Sky Pillar) while one is missing. Then "TRIAL PASSED! (1 of 3)" with the reward; a guardian that finds the party full goes to the PC, and the game says so. [t]
 15. **Mt. Chimney.** Maxie's speech rewritten. [b]

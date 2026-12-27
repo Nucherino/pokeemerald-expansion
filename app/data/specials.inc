@@ -677,6 +677,12 @@ gSpecials::
 	def_special SetMonotypeMentorGfx
 	def_special BufferMonotypeMentorScene
 	def_special SetUpMonotypeTrial
+	def_special IsMonotypeMegaPracticeDue
+	def_special BufferMonotypeMegaPractice
+	def_special BufferMonotypeMegaLine
+	def_special ShowMonotypePracticeMentor
+	def_special StartMonotypeMegaPractice
+	def_special DidMonotypePracticeMega
 	def_special BufferMonotypeTrialCall
 	def_special BufferMonotypeTrialsLeft
 	def_special BufferMonotypeBossLine

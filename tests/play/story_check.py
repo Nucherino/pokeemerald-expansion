@@ -9,7 +9,8 @@
 One emulator per type. From saves/route101-bag.sav it picks the type, takes the type's legendary at Lv91 from
 the debug menu (so it wins every fight), gets all badges, and then, for each of the six mentor scenes and the
 three trials, sets the story variable, warps there with the debug menu, walks to the mentor or guardian,
-and plays the scene. It checks that the scene advanced its variable (the gift was given, the script ended) and
+and plays the scene (after the second trial the mentor's practice fight too, with its Mega Evolution, and once
+more as the mentor offers it to a save already past that trial). It checks that the scene advanced its variable (the gift was given, the script ended) and
 that a guardian joined the party; then it talks to every Gym Leader, villain boss and League member and checks
 their type line came up before the battle. After the Champion it plays the Hall of Fame and the credits twice,
 watched and skipped with START, and compares the two. It screenshots every text box into runs/story-TYPE/shots/ and one
@@ -120,6 +121,7 @@ def flag_ids(*names: str) -> dict[str, int]:
     return {name: eval(value) for name, value in re.findall(r'^"(\w+)" = (.+)$', out, re.M)}
 
 
+PRACTICE = flag_ids("FLAG_MONOTYPE_MEGA_PRACTICE")
 STILL, = flag_ids("FLAG_HIDE_SKY_PILLAR_TOP_RAYQUAZA_STILL").values()
 SKY = flag_ids("FLAG_HIDE_SKY_PILLAR_TOP_RAYQUAZA", "FLAG_DEFEATED_RAYQUAZA", "FLAG_HIDE_SOOTOPOLIS_CITY_GROUDON", "FLAG_HIDE_SOOTOPOLIS_CITY_KYOGRE")
 VAR_SKY_PILLAR_STATE, VAR_SKY_PILLAR_CRY_DONE = 0x40CA, 0x40D7
@@ -444,6 +446,8 @@ class Run:
         folder = MAP_FOLDERS[map_name]
         guardian = next(o for o in json.loads(source(f"data/maps/{folder}/map.json"))["object_events"] if o["script"] == "Common_EventScript_TrialGuardian")
         self.var(VAR_MONOTYPE_TRIALS, stage)
+        if stage == 1:
+            self.set_flag(PRACTICE["FLAG_MONOTYPE_MEGA_PRACTICE"], False)
         before = len(self.party())
         area, (gx, gy) = MapData(folder), (guardian["x"], guardian["y"])
         sides = [(face, (gx - dx, gy - dy)) for face, (dx, dy) in (("UP", (0, -1)), ("DOWN", (0, 1)), ("LEFT", (-1, 0)), ("RIGHT", (1, 0)))
@@ -473,13 +477,88 @@ class Run:
             if self.screen() == "CB2_Overworld":
                 break
             self.press("B", hold=2, release=20)
-        self.read_text(f"trial{stage + 1}", 30)
-        self.press("B", 6, release=40)
+        if stage == 1:
+            self.practice(f"trial{stage + 1}", species, "B")
+        else:
+            self.read_text(f"trial{stage + 1}", 30)
+            self.press("B", 6, release=40)
         if self.var(VAR_MONOTYPE_TRIALS) != stage + 1:
             self.problems.append(f"trial {stage + 1} ({species} at {map_name}): not passed (variable is {self.var(VAR_MONOTYPE_TRIALS)})")
         party = self.party()
         if len(party) != min(before + 1, 6) and before < 6:
             self.problems.append(f"trial {stage + 1}: {species} did not join: {party}")
+
+    def practice(self, label: str, species: str, advance: str) -> None:
+        """The mentor's practice fight (src/monotype/practice.c): the guardian alone with its stone, START for the Mega
+        Evolution, and afterwards the party as it was before. `advance` is the button that reads on to the fight (A where
+        it has to answer YES)."""
+        parties, borrowed = self.emu.symbols["gParties"], self.emu.symbols["gMonotypePracticeBattle"]
+        kept = lambda: (self.emu.read(parties, 6 * gba.POKEMON_SIZE), self.money())
+        before = None
+        for i in range(60):
+            if self.screen() == "BattleMainCB2":
+                break
+            if not self.emu.read(borrowed, 1)[0]:
+                before = kept()
+            self.emu.command("wait 70")
+            self.shot(f"{label}-{i + 1:02d}")
+            self.press(advance, release=20)
+        else:
+            self.problems.append(f"{label}: the mentor's practice fight did not start")
+            return
+        if not self.emu.read(borrowed, 1)[0] or len(self.party()) != 1 or species.replace("_", " ") not in self.party()[0].upper().replace("_", " "):
+            self.problems.append(f"{label}: the practice party is {self.party()}, wanted {species} alone")
+        mega = False
+        for step in range(600):
+            if self.screen() != "BattleMainCB2":
+                break
+            mon = self.emu.read(self.emu.symbols["gBattleMons"], self.battle_mon_size)
+            mega = mega or struct.unpack_from("<H", mon, 0)[0] not in (0, SPECIES_IDS[species])
+            control = self.functions.get(self.u32("gBattlerControllerFuncs") & ~1, "?")
+            if control == "HandleInputChooseMove":
+                moves, pp = struct.unpack_from("<4H", mon, 12), mon[37:41]
+                best = max(range(4), key=lambda i: self.move_power(moves[i]) if pp[i] and moves[i] not in SUICIDE_MOVES else -1)
+                self.press("UP"); self.press("LEFT")
+                for button in ("RIGHT",) * (best & 1) + ("DOWN",) * (best >> 1):
+                    self.press(button)
+                self.shot(f"{label}-move")
+                if not mega:
+                    self.press("START", release=20)
+                    self.shot(f"{label}-mega-armed")
+                self.press("A", hold=2, release=10)
+            elif control == "HandleInputChooseAction":
+                self.press("UP"); self.press("LEFT")
+                self.press("A", hold=2, release=10)
+            else:
+                if step % 3 == 0:
+                    self.shot("practice", keep=False)
+                self.press("B", hold=2, release=10)
+        else:
+            self.problems.append(f"{label}: the practice fight did not end")
+            return
+        if not mega:
+            self.problems.append(f"{label}: {species} did not Mega Evolve in the practice fight")
+        self.finish_scene(f"{label} practice", shots=f"{label}-after")
+        if before is None or kept() != before:
+            self.problems.append(f"{label}: the party or the money is not as before the practice fight")
+        if not self.flag(PRACTICE["FLAG_MONOTYPE_MEGA_PRACTICE"]):
+            self.problems.append(f"{label}: the practice fight was not recorded")
+
+    def late_practice(self) -> None:
+        """A save already past the second trial: the mentor at the den asks, once."""
+        mentor = next((o["x"], o["y"]) for o in json.loads(source("data/maps/Route118/map.json"))["object_events"] if o["script"] == "Common_EventScript_DenMentor")
+        self.set_flag(PRACTICE["FLAG_MONOTYPE_MEGA_PRACTICE"], False)
+        self.warp("ROUTE118", (mentor[0], mentor[1] + 1))
+        self.press("UP", hold=2, release=12)
+        self.press("A", release=60)
+        self.practice("late-practice", TRIALS[self.type][1][1], "A")
+        self.press("UP", hold=2, release=12)
+        self.press("A", release=60)
+        for _ in range(8):
+            self.press("A", release=40)  # A says YES to the offer: it must not come again
+        if self.emu.read(self.emu.symbols["gMonotypePracticeBattle"], 1)[0]:
+            self.problems.append("late practice: the mentor offered it a second time")
+        self.finish_scene("den mentor after the practice")
 
     def boss(self, name: str) -> None:
         """Talk to a boss, check their type line was put up (STR_VAR_1 holds the type in capitals), and win."""
@@ -1522,6 +1601,7 @@ def run(type_name: str, functions, move_power, scenes: str) -> list[str]:
         if "t" in scenes:
             for stage in range(3):
                 case.trial(stage)
+            case.late_practice()
         if "q" in scenes:
             case.quest_log()
         if "s" in scenes:
