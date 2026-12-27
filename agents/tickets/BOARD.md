@@ -8,11 +8,18 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 |---|---|---|---|---|---|
 | [TLS-068](TLS-068-go-hands-back-still-on-the-way-again-and.md) | tools | `go` hands back 'Still on the way' again and again with no sign of where it is (TLS-060 left over) | 9 | normal |  |
 
-## Open (1)
+## Open (8)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
+| [TLS-075](TLS-075-the-players-tools-misread-game-text-stat.md) | tools | The players' tools misread game text: stat padding, POKéBLOCK, ORANGE MAIL | 11 | small |  |
+| [UI-030](UI-030-hyper-training-stat-list-mark-the-stats.md) | ui | Hyper Training stat list: mark the stats that are already at their best | 6 | small | **yes** |
+| [SPR-012](SPR-012-alolan-dugtrio-steel-s-back-picture-is-s.md) | sprites | Alolan Dugtrio (Steel's) back picture is still two smooth yellow lumps | 5 | small | **yes** |
+| [TXT-027](TXT-027-maxie-s-an-error-battle-line-reads-like.md) | text | Maxie's 'An error.' battle line reads like an error message | 3 | small | **yes** |
+| [UI-028](UI-028-party-screen-the-1-of-a-level-runs-into.md) | ui | Party screen: the 1 of a level runs into the Lv label (Lv16 reads as Lv6) | 3 | small |  |
+| [ANI-031](ANI-031-aura-from-badge-6-dark-rock-and-bug-show.md) | animation | Aura from Badge 6: Dark, Rock and Bug show only a few specks beside Fire or Flying | 1 | small | **yes** |
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
+| [UI-029](UI-029-summary-info-page-stray-stat-names-drawn.md) | ui | Summary INFO page: stray stat names drawn across the page header (seen once) | 1 | small |  |
 
 ## Done (178)
 
@@ -202,12 +209,12 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [BAL-011](archive/BAL-011-gyms-4-and-5-flannery-and-norman-sit-abo.md) | balance | Gyms 4 and 5: Flannery and Norman sit above or below target by matchup | 190 | normal | **yes** |
+| [UI-018](archive/UI-018-bag-the-other-pockets-are-only-tiny-unla.md) | ui | Bag: the other pockets are only tiny unlabelled icons | 53 | normal | **yes** |
+| [UI-020](archive/UI-020-battle-how-well-a-move-works-shows-only.md) | ui | Battle: how well a move works shows only as a small arrow for the chosen move | 47 | normal | **yes** |
 | [ANI-012](archive/ANI-012-aerial-ace-the-slash-is-a-hair-thin-line.md) | animation | Aerial Ace: the slash is a hair-thin line, then a second of nothing | 41 | normal | **yes** |
 | [ANI-019](archive/ANI-019-brick-break-three-little-taps-and-a-smal.md) | animation | Brick Break: three little taps and a small grey fist in a long dim | 33 | normal | **yes** |
 | [ANI-022](archive/ANI-022-mud-shot-pale-see-through-dots-that-bare.md) | animation | Mud Shot: pale see-through dots that barely show | 33 | normal | **yes** |
 | [ANI-027](archive/ANI-027-knock-off-a-small-yellow-scratch-above-t.md) | animation | Knock Off: a small yellow scratch above the target's head | 29 | small | **yes** |
-| [UI-020](archive/UI-020-battle-how-well-a-move-works-shows-only.md) | ui | Battle: how well a move works shows only as a small arrow for the chosen move | 27 | normal | **yes** |
-| [UI-018](archive/UI-018-bag-the-other-pockets-are-only-tiny-unla.md) | ui | Bag: the other pockets are only tiny unlabelled icons | 23 | normal | **yes** |
 | [BAL-002](archive/BAL-002-hideouts-and-mossdeep-s-warp-puzzle-feel.md) | balance | Hideouts and Mossdeep's warp puzzle feel long | 18 | normal | **yes** |
 | [BAL-007](archive/BAL-007-legends-before-the-league-two-spots-inst.md) | balance | Legends before the League: two spots instead of three | 18 | small | **yes** |
 | [UI-021](archive/UI-021-town-map-nothing-shows-where-to-go-next.md) | ui | Town map: nothing shows where to go next, and your own spot is easy to miss | 15 | normal | **yes** |

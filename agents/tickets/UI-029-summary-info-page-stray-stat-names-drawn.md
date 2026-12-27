@@ -1,0 +1,21 @@
+---
+id: UI-029
+team: ui
+title: Summary INFO page: stray stat names drawn across the page header (seen once)
+status: open
+needs_owner: no
+size: small
+seen: 1
+found_by: ui lead
+evidence: agents/runs/ghost-average-1-r4f/shots/bug-12.png
+tokens: 0
+---
+
+## What
+One picture of the summary INFO page has pale words (ATTACK, DEFENSE, HP and others, cut in half) drawn over the header bar, above "POKéMON INFO"; the A button there is also cut. Mimikyu, 8 Badges, Sootopolis Center. The other INFO pictures of the round and a fresh run of screens.py on the same save are clean, so it is not reproduced. It may be a frame taken while the page was still loading.
+
+## Proposed change
+Try on that save: open the summary from the party menu after visiting the SKILLS page (and its IVs/EVs view) and after a mentor or level-up stat window, taking a picture after 60 frames or more. Fix only if it stays on screen.
+
+## Log
+- Round 4 (Dec 27): filed, not reproduced. 1 game.

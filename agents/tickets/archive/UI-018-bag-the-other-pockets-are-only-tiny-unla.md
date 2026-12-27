@@ -5,7 +5,7 @@ title: Bag: the other pockets are only tiny unlabelled icons
 status: dropped
 needs_owner: yes
 size: normal
-seen: 23
+seen: 53
 found_by: ui lead
 evidence: agents/results/agent_reports.md 'Screens and menus' (bug-1, dragon-2, fighting-0, fire-0, ground-2, poison-2, psychic-1); screens.py bag-1.png to bag-5.png
 tokens: 0
@@ -27,3 +27,4 @@ Three options to draw: (A) a taller icon row with larger, coloured icons, the cu
   pocket's name shows)" (bug-1).
 - Dec 26, round 3 (tag r3x54, 51 games, 49 finished): 8 games more. "the pocket name is never written. Only small icons across the top" (fire-1). The current pocket's name is above the icons; the ask is for the other four.
 - Dec 26, the owner's picks from the three-round report: U2: the owner keeps the screen as it is now. Dropped; the option sheet stays in app/dev_scripts/monotype_ui_options.py.
+- Round 4 (Dec 27, 126 games): about 30 games wrote of the unlabelled pocket icons (keyword count). The owner's choice stands.
