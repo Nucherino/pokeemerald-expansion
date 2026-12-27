@@ -2,7 +2,7 @@
 id: TXT-027
 team: text
 title: Maxie's 'An error.' battle line reads like an error message
-status: open
+status: approved
 needs_owner: yes
 size: small
 seen: 3

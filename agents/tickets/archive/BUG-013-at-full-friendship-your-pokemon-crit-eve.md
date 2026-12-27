@@ -2,7 +2,7 @@
 id: BUG-013
 team: bugs
 title: At full friendship your Pokemon crit every other hit, dodge and hang on at 1 HP
-status: open
+status: dropped
 needs_owner: yes
 size: small
 seen: 2

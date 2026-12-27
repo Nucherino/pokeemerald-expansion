@@ -2,14 +2,19 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Approved (2)
+## Approved (7)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [TLS-068](TLS-068-go-hands-back-still-on-the-way-again-and.md) | tools | `go` hands back 'Still on the way' again and again with no sign of where it is (TLS-060 left over) | 92 | normal |  |
+| [TXT-027](TXT-027-maxie-s-an-error-battle-line-reads-like.md) | text | Maxie's 'An error.' battle line reads like an error message | 3 | small | **yes** |
+| [BAL-018](BAL-018-rival-on-route-110-lower-for-the-types-s.md) | balance | Rival on Route 110: lower for the types she walls (Normal, Fighting, Ghost, Grass) | 1 | small | **yes** |
+| [BAL-019](BAL-019-gym-rematches-about-four-levels-higher.md) | balance | Gym rematches about four levels higher | 1 | small | **yes** |
+| [BAL-020](BAL-020-glacia-two-levels-higher.md) | balance | Glacia two levels higher | 1 | small | **yes** |
+| [TXT-028](TXT-028-the-mentor-speaks-after-a-loss-to-the-ri.md) | text | The mentor speaks after a loss to the rival, as after a Gym | 1 | normal | **yes** |
 | [UI-031](UI-031-totem-den-its-own-small-map-entered-thro.md) | ui | Totem Den: its own small map, entered through a gap in the trees on Route 118 | 1 | hard |  |
 
-## Open (15)
+## Open (13)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -21,8 +26,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [UI-030](UI-030-hyper-training-stat-list-mark-the-stats.md) | ui | Hyper Training stat list: mark the stats that are already at their best | 6 | small | **yes** |
 | [SPR-012](SPR-012-alolan-dugtrio-steel-s-back-picture-is-s.md) | sprites | Alolan Dugtrio (Steel's) back picture is still two smooth yellow lumps | 5 | small | **yes** |
 | [TLS-080](TLS-080-go-fights-a-wild-pokemon-of-your-type-th.md) | tools | `go` fights a wild Pokemon of your type that you do not have, instead of handing it back | 5 | normal |  |
-| [TXT-027](TXT-027-maxie-s-an-error-battle-line-reads-like.md) | text | Maxie's 'An error.' battle line reads like an error message | 3 | small | **yes** |
-| [BUG-013](BUG-013-at-full-friendship-your-pokemon-crit-eve.md) | bugs | At full friendship your Pokemon crit every other hit, dodge and hang on at 1 HP | 2 | small | **yes** |
 | [ANI-031](ANI-031-aura-from-badge-6-dark-rock-and-bug-show.md) | animation | Aura from Badge 6: Dark, Rock and Bug show only a few specks beside Fire or Flying | 1 | small | **yes** |
 | [BUG-014](BUG-014-the-credits-parade-shows-the-base-form-n.md) | bugs | The credits parade shows the base form, not your regional form | 1 | small |  |
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
@@ -214,7 +217,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [UI-025](archive/UI-025-battle-nothing-says-that-start-arms-mega.md) | ui | Battle: nothing says that START arms Mega Evolution, and the trigger has no label | 1 | small | **yes** |
 | [UI-027](archive/UI-027-your-aura-grows-with-your-badges.md) | ui | Your aura grows with your Badges | 1 | hard | **yes** |
 
-## Dropped (19)
+## Dropped (20)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -234,6 +237,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [SPR-006](archive/SPR-006-alternatives-for-the-looks-of-roggenrola.md) | sprites | Alternatives for the looks of Roggenrola, Arbok, Poliwhirl, Dubwool | 3 | normal | **yes** |
 | [SPR-007](archive/SPR-007-alternatives-for-the-looks-of-noctowl-az.md) | sprites | Alternatives for the looks of Noctowl, Azumarill, Banette, Emolga | 3 | normal | **yes** |
 | [SPR-008](archive/SPR-008-alternatives-for-the-looks-of-nidorina-l.md) | sprites | Alternatives for the looks of Nidorina, Liepard, Grumpig, Machamp | 3 | normal | **yes** |
+| [BUG-013](archive/BUG-013-at-full-friendship-your-pokemon-crit-eve.md) | bugs | At full friendship your Pokemon crit every other hit, dodge and hang on at 1 HP | 2 | small | **yes** |
 | [BAL-003](archive/BAL-003-lavaridge-gym-s-fog-sets-misty-terrain-w.md) | balance | Lavaridge Gym's fog sets Misty Terrain, which stops Flannery's burns | 1 | small | **yes** |
 | [BAL-004](archive/BAL-004-steven-s-tm57-fits-nobody-on-some-rock-t.md) | balance | Steven's TM57 fits nobody on some Rock teams | 1 | small | **yes** |
 | [BUG-011](archive/BUG-011-suspected-a-wild-battle-shows-spiritomb.md) | bugs | Suspected: a wild battle shows Spiritomb's picture and box while its text and data are Rotom | 1 | normal |  |

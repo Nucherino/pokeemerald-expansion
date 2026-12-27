@@ -74,6 +74,11 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   has) and offers the way back to the Gym's door (`app/src/monotype/loss.c`, lines in
   `app/data/scripts/monotype_mentor.inc`). The species that felled the most is kept per Gym until that Leader is
   beaten (`VAR_MONOTYPE_BEATEN_BY_1` to `_8`, 0x40F7 to 0x40FE).
+- **Friendship helps in battle, and stays** (owner, Dec 27): the base's `B_AFFECTION_MECHANICS` is on. A Pokémon of the
+  player's at friendship 255 lands a critical hit about every other attack, has 1 chance in 5 to hang on at 1 HP, 1 in
+  10 to dodge and 1 in 5 to shake off a status; from 220 a smaller hang-on and more experience; a Mega gets none. Nearly
+  every game reaches it before the League (121 of 126 in round 4). It is part of the player feeling powerful, and the
+  real games' win rates include it. The simulator's teams do not have it, so its League figures read lower than real games.
 - **Three trials** (Badges 3, 5, 7): guardian, relic, Master Ball. A guardian meets the player at the party's average level (25, 36 or
   46 at least) with perfect IVs, and joins like that (it joins the party, so no high fixed level). Its aura counts only in the
   battle: +1 to +2 a stat at the first trial, +2 to +3 at the second and third (1 or 2 hits felled them before).
