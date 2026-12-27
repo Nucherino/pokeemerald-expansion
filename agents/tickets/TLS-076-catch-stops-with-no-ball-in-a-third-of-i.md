@@ -20,3 +20,10 @@ Since TLS-057 and TLS-069, `catch` throws no Ball while the wild Pokemon is over
 ## Log
 
 - tools lead, round 4: filed. Evidence: Counted over the session replies of the 126 games. Code: `agents/mcp/play/wild.py`, `catch`, the branch that sets `it can't be weakened` and `it is still over half HP` (`unweakened`). Example: bug-average-0-r4e, `catch(BUTTERFREE)`: 'VENIPEDE was under half HP: send in a healthier one'.
+- coder, Dec 27: branch t/TLS-076. `catch` sends in one of yours to weaken where the one out can't (`wild.weakener`,
+  once a call); where none fits it stops as before, but throws at full HP, saying so, when the wild one is 12 or more
+  levels under yours. Added beyond the ticket: the one sent in is never weak to the wild one's types (in a lab copy of
+  bug-average-0-r4e a Pinsir 10 levels over a Volcarona fainted), nor more than 5 levels under it. `Game.damage` takes
+  one that is not out (its numbers matched the in-battle ones for five party members). Checks: check_weaken (the
+  full-HP throw and the send-in parts fail on the old code), and tried in the same lab copy (Magby, Marill thrown at;
+  Charjabug weakened by the Pinsir and caught).

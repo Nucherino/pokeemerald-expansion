@@ -43,9 +43,11 @@ inside a room's search too (`walking.search`, Mossdeep's Gym): the next `go` car
 `go`'s handback names the map and tile; the second handback in a row without a step gives the trip up and says whether
 the way took too long to work out or a step doesn't get through.
 
-`catch` weakens a wild Pokémon before it throws. Where that isn't safe or no attack can do it, it throws no Ball and
-says why; `catch(weaken=false)` throws at it as it is. A move whose strength the fight can double (Payback,
-Venoshock...) is never the weakening one. With no name and no battle on, it walks only into a wild one of the run's
+`catch` weakens a wild Pokémon before it throws. Where the one out can't do it safely, it sends in one of yours that
+can (`wild.weakener`: half HP or more, awake, from 5 levels under the wild one to 11 over, not weak to its types, with
+an attack that dents it and can't knock it out; one a call). Where none can, it throws no Ball and says why, unless the
+wild one is 12 or more levels under yours: then it throws at full HP and says so. `catch(weaken=false)` throws at it as
+it is. A move whose strength the fight can double (Payback, Venoshock...) is never the weakening one. With no name and no battle on, it walks only into a wild one of the run's
 type in view; where there is none, it says who is in view and does nothing.
 
 `go` says what bars a shut road where the tools know it (`maps.SHUT`, `maps.WALLS`): a story door (New Mauville's, and

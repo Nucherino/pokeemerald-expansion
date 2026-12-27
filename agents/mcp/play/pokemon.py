@@ -187,16 +187,17 @@ class ReadsPokemon:
         value *= (accuracy or 100) / 100 * (1.5 if gba.TYPE_NAMES.get(kind) in own_types else 1)
         return value * self.matchup(kind, foe_types) if foe_types is not None else value
 
-    def damage(self, move: int) -> float:
+    def damage(self, move: int, by: dict | None = None) -> float:
         """About the HP your attack takes off the foe, without a critical hit. 0 when that can't be told: a status
-        move, several hits, a strength set in the fight, one that costs the user or is no good for catching."""
+        move, several hits, a strength set in the fight, one that costs the user or is no good for catching.
+        by: one of yours that is not out, as {"level", "types", "attack": (physical, special)}."""
         word, hits = struct.unpack_from("<I8xI", self.e.rom, self.at["gMovesInfo"] - gba.ROM_START + move * self.move_size + 8)
         kind, category, power = gba.TYPE_NAMES.get(word >> 16 & 31), word >> 21 & 3, word >> 23
         if category not in (1, 2) or power <= 1 or MOVE_NAMES.get(move) in RISKY | NOT_TO_WEAKEN or hits >> 8 & 1 or (hits >> 4 & 15) > 1:
             return 0.0
-        me, foe = self.battler(0), self.battler(1)
+        me, foe = by or self.battler(0), self.battler(1)
         stat = 2 if category == 1 else 8  # BattlePokemon: attack and defense at 2, spAttack and spDefense at 8
-        attack, _ = struct.unpack("<HH", self.e.read(self.at["gBattleMons"] + stat, 4))
+        attack = by["attack"][category - 1] if by else struct.unpack("<H", self.e.read(self.at["gBattleMons"] + stat, 2))[0]
         _, defense = struct.unpack("<HH", self.e.read(self.at["gBattleMons"] + self.battle_mon_size + stat, 4))
         base = (2 * me["level"] // 5 + 2) * power * attack / max(1, defense) / 50 + 2
         return base * (1.5 if kind in me["types"] else 1) * self.matchup(word >> 16 & 31, foe["types"])

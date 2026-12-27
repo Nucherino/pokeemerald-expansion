@@ -384,12 +384,14 @@ def check_faint() -> None:
 
 
 def check_weaken() -> None:
-    """`catch` says why it can't weaken a wild Pokémon before it throws any Ball (and throws with weaken=False), passes
-    a turn with no attack that could knock it out, and says when the weakening hit did; on the cable car's save."""
+    """`catch` sends in one of yours to weaken where the one out can't, says why before it throws any Ball where none can
+    (and throws with weaken=False, or unasked where it is far under yours), passes a turn with no attack that could knock
+    it out, and says when the weakening hit did; on the cable car's save (six Pokémon)."""
     run = "check-weaken"
     tools, call, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
     tools["go"](name=run, to="Route 112", fight=False)
     meet_wild(tools, g, run)
+    import mcp_server as gba
     start = g.e.folder / "states" / "weaken.ss"
     g.e.command(f"savestate {start}")
 
@@ -408,18 +410,51 @@ def check_weaken() -> None:
     # A move the fight can double (Payback, Venoshock, Revenge) is never the safe weakening hit (TLS-062)
     ids = {name: move for move, name in MOVE_NAMES.items()}
     assert g.damage(ids["TACKLE"]) and not any(g.damage(ids[name]) for name in ("PAYBACK", "VENOSHOCK", "REVENGE")), "a doubled move counts as safe"
+    # Far under yours and no one else fit for it (the others are Lv34-39, the wild one Lv100): thrown at as it is, and said
     g.e.write(mine + g.bm_level, bytes([120]))  # 20 levels over it
     had = dict(g.bag()["Poké Balls"])
-    call("catch", "Balls: 0 thrown, left ")
-    assert dict(g.bag()["Poké Balls"]) == had and g.in_battle(), "a Ball went before the reason was said"
-    call("catch", "Stopped: it can't be weakened, so no Ball was thrown: DRAGONAIR is 12 or more levels over it and might knock it out: send in a weaker one")
+    reply = tools["catch"](name=run, balls=1)
+    for part in ("(Thrown at full HP, as it is 12 or more levels under your DRAGONAIR: DRAGONAIR is 12 or more levels over it and might knock it "
+                 "out, and no one else in your party is fit to weaken it", "Balls: 1 thrown, left "):
+        assert part in reply, f"wanted {part!r}, got:\n{reply}"
+    assert sum(dict(g.bag()["Poké Balls"]).values()) == sum(had.values()) - 1, "the limit of one Ball was not kept"
+
+    # Under half HP, the wild one near its level: one that fits is sent in, weakens it, and the Ball goes (TLS-076)
+    ids = {name: number for number, name in gba.TYPE_NAMES.items()}
+    mine = rig(45)
+    g.e.write(mine + g.battle_mon_size + g.bm_types, bytes([ids["NORMAL"]] * 2))  # its types are the met one's otherwise
+    g.e.write(mine + g.battle_mon_size + g.bm_level, bytes([35]))
+    g.e.write(mine + g.battle_mon_size + g.bm_hp, struct.pack("<H", 110))
+    g.e.write(mine + g.battle_mon_size + g.bm_max_hp, struct.pack("<H", 200))
+    g.e.write(mine + g.bm_hp, struct.pack("<H", g.battler(0)["max_hp"] // 4))
+    reply = tools["catch"](name=run, balls=1)
+    for part in ("(DRAGONAIR was under half HP: ", " was sent in to weaken it.)", "Balls: 1 thrown, left "):
+        assert part in reply, f"wanted {part!r}, got:\n{reply}"
+    assert g.u8(g.at["gBattlerPartyIndexes"]) and g.battler(1)["hp"] <= 100, "the one sent in did not weaken it"
+
+    # ...but none whose types the wild one hits double: a Dragon one, the party all Dragon
+    mine = rig(45, hp=999)
+    g.e.write(mine + g.battle_mon_size + g.bm_level, bytes([35]))
+    g.e.write(mine + g.battle_mon_size + g.bm_types, bytes([ids["DRAGON"]] * 2))
+    g.e.write(mine + g.bm_hp, struct.pack("<H", g.battler(0)["max_hp"] // 4))
+    call("catch", "no Ball was thrown: DRAGONAIR was under half HP, and no one else in your party is fit")
+    assert not g.u8(g.at["gBattlerPartyIndexes"]), "one weak to it was sent in"
+
+    # Under half HP and every attack of the others would knock it out: no Ball goes (TLS-057)
+    mine = rig(45, hp=4)
+    g.e.write(mine + g.battle_mon_size + g.bm_types, bytes([ids["NORMAL"]] * 2))
+    g.e.write(mine + g.battle_mon_size + g.bm_level, bytes([35]))
+    g.e.write(mine + g.bm_hp, struct.pack("<H", g.battler(0)["max_hp"] // 4))
+    had = dict(g.bag()["Poké Balls"])
+    call("catch", "Stopped: it can't be weakened, so no Ball was thrown: DRAGONAIR was under half HP, and no one else in your party is fit")
+    assert dict(g.bag()["Poké Balls"]) == had and g.in_battle() and not g.u8(g.at["gBattlerPartyIndexes"]), "a Ball went before the reason was said"
     call("catch", "Balls: 1 thrown", balls=1, weaken=False)
 
     # 4 HP, so that every attack might knock it out, and Dig, faster than yours: the Ball can't reach it the next turn,
     # and the attack that passed that turn knocked it out.
     mine = rig(91, hp=4)
     g.e.write(mine + g.battle_mon_size + g.bm_moves - 6, struct.pack("<H", 999))  # Speed
-    call("catch", "no Ball was thrown: any attack of DRAGONAIR might knock it out")
+    call("catch", "no Ball was thrown: any attack of DRAGONAIR might knock it out, and no one else in your party is fit")
     reply = tools["catch"](name=run, balls=2, weaken=False)
     for part in ("the battle is still on. Balls: 1 thrown",
                  "Stopped: A Ball can't reach it just now (Dig, Fly and the like), and no attack of yours is safe"):
@@ -428,7 +463,7 @@ def check_weaken() -> None:
     # Weakening hits that leave it over half HP (999 HP, each hit said to take 200): no Ball goes (TLS-069: all of them did)
     rig(45, hp=999)
     move = next(m for m, pp in g.battler(0)["moves"] if pp and g.damage(m))
-    g.damage = lambda m: 200.0 if m == move else 0.0
+    g.damage = lambda m, by=None: 200.0 if m == move else 0.0
     had = dict(g.bag()["Poké Balls"])
     call("catch", "Stopped: it is still over half HP, so no Ball was thrown: three hits were not enough")
     assert dict(g.bag()["Poké Balls"]) == had and g.in_battle() and g.battler(1)["hp"] < 999, "a Ball went after the hits"
@@ -437,13 +472,12 @@ def check_weaken() -> None:
     # An attack worked out as harmless that knocks it out (as an Ability or a critical hit would)
     rig(45, hp=4)
     move = next(m for m, pp in g.battler(0)["moves"] if pp and g.damage(m))
-    g.damage = lambda m: 1.0 if m == move else 0.0
+    g.damage = lambda m, by=None: 1.0 if m == move else 0.0
     call("catch", f"DRAGONAIR's {MOVE_NAMES[move]} knocked it out")
     del g.damage
 
     # With no battle on and no name, `catch` takes a wild one of the run's type, never the nearest of any (TLS-062: a
     # Seedot, a Wingull and a Lairon were caught and sent to the PC). The Pokémon in view are written here.
-    import mcp_server as gba
     from play import wild
     species = {name: number for number, name in gba.SPECIES_NAMES.items()}
     me, asked = g.player(), []
@@ -461,7 +495,7 @@ def check_weaken() -> None:
     finally:
         wild.go, g.objects = walk, objects
     call("stop", "Stopped")
-    print("ok: catch says why it can't weaken before any Ball, throws when told, says when its weakening knocked it out; "
+    print("ok: catch sends one in to weaken, says why it can't before any Ball, throws when told or far under yours, says when its weakening knocked it out; "
           "no knock-out while a Ball can't reach; no name takes one of the run's type")
 
 

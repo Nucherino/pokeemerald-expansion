@@ -1,6 +1,7 @@
 """The tools for wild Pokémon: `train` and `catch`.
 Needs common, travel, services, battles, replies and Game."""
 
+import struct
 import time
 
 from .common import CALL_SECONDS, ITEM_NAMES, MOVE_NAMES, OUTCOMES, squash
@@ -73,29 +74,65 @@ def train(name: str, move: int = 0, battles: int = 10, until_level: int = 0) -> 
     return f"Trained: {fought} wild battles, {first} -> {mine['name']} Lv{mine['level']}.{why} Team: {team}." + (f"\nStopped here:\n{last}" if last else "")
 
 
+# The one `catch` sends in to weaken: this many levels under the wild one at most (lower ones go down to its hit).
+UNDER = 5
+NONE_FITS = (f"no one else in your party is fit to weaken it (half HP or more, awake, from {UNDER} levels under it to 11 over, "
+             "not weak to its types, with an attack that can't knock it out)")
+
+
+def hits_of(g, moves: list, shut: set, by: dict | None = None) -> list:
+    """(damage, number, move) of the attacks with PP whose damage can be told (Game.damage), weakest first."""
+    return sorted((d, i, m) for i, (m, pp) in enumerate(moves, 1) if pp and m not in shut for d in [g.damage(m, by)] if d)
+
+
+def dents(hits: list, foe: dict) -> list:
+    """Those of `hits` that are worth a turn and can't knock it out, even with a critical hit."""
+    return [h for h in hits if foe["max_hp"] / 10 <= h[0] < foe["hp"] / 2]
+
+
+def weakener(g, foe: dict, shut: set) -> int:
+    """The party number of the one to send in to weaken the wild Pokémon, 0 where none fits: half HP or more, awake,
+    from UNDER levels under it to 11 over, its types not hit double by the wild one's (a PINSIR 10 levels over a
+    VOLCARONA fainted in two turns), with an attack that dents it and can't knock it out. The one its types hurt least
+    comes first, then the healthiest."""
+    data = g.e.read(g.at["gParties"], 600)
+    slots = {mon["id"]: slot for i in range(6) if (mon := g.mon(slot := data[i * 100:(i + 1) * 100]))}
+    ids, fit = {n: i for i, n in gba.TYPE_NAMES.items()}, []
+    for number, mon in g.bench():
+        if (mon["hp"] * 2 < mon["max_hp"] or mon["status"] & 0x27  # asleep or frozen: it would not attack
+                or not foe["level"] - UNDER <= mon["level"] < foe["level"] + 12):
+            continue
+        types, slot = g.e.types_of(mon["species"]), slots[mon["id"]]
+        by = {"level": mon["level"], "types": types,  # struct Pokemon: attack at 90, spAttack at 96
+              "attack": (struct.unpack_from("<H", slot, 90)[0], struct.unpack_from("<H", slot, 96)[0])}
+        danger = max(g.matchup(ids.get(t, 0), types) for t in foe["types"])
+        if danger < 2 and dents(hits_of(g, mon["moves"], shut, by), foe):
+            fit.append((danger, -mon["hp"] / mon["max_hp"], number))
+    return min(fit)[2] if fit else 0
+
+
 def unweakened(me: dict, foe: dict, hits: list) -> str:
-    """Why `catch` did not bring a wild Pokémon under half HP, and what a player can do about it."""
-    who, swap = me["name"], 'send in {} one (`battle` "switch N"), then `catch` again.'
+    """Why the Pokémon that is out can't bring a wild one under half HP."""
+    who = me["name"]
     if me["level"] >= foe["level"] + 12:
-        return f"{who} is 12 or more levels over it and might knock it out: {swap.format('a weaker')}"
+        return f"{who} is 12 or more levels over it and might knock it out"
     if me["hp"] * 2 < me["max_hp"]:
-        return f"{who} was under half HP: {swap.format('a healthier')}"
+        return f"{who} was under half HP"
     if not hits:
-        return f"{who} has no attack that is fit to weaken it: {swap.format('another')}"
+        return f"{who} has no attack that is fit to weaken it"
     if all(h[0] >= foe["hp"] / 2 for h in hits):
-        return f"any attack of {who} might knock it out: {swap.format('a weaker')}"
+        return f"any attack of {who} might knock it out"
     if all(h[0] < foe["max_hp"] / 10 for h in hits):
-        return f"{who}'s attacks barely scratch it: {swap.format('a stronger')}"
-    if not any(foe["max_hp"] / 10 <= h[0] < foe["hp"] / 2 for h in hits):
-        return f"{who}'s attacks either might knock it out or barely scratch it: {swap.format('another')}"
-    return "three hits were not enough: `catch` again to hit it more."
+        return f"{who}'s attacks barely scratch it"
+    return f"{who}'s attacks either might knock it out or barely scratch it"
 
 
 def catch(name: str, pokemon: str = "", balls: int = 5, ball: str = "", weaken: bool = True) -> str:
     """Catch a wild Pokémon in one call: the one you are fighting, or first walk into `pokemon` (a species
     in view; "" for the nearest wild one of your type, and where none is in view, none is walked into). It is
-    weakened if that is safe, then at most `balls` Balls are thrown. Where it can't be brought to half HP, no Ball is thrown:
-    the reply says why, the battle still on. weaken=false throws at it as it is (the Master Ball needs no asking).
+    weakened if that is safe, by another of yours sent in where the one out can't, then at most `balls` Balls are thrown. Where
+    no one can bring it to half HP, no Ball is thrown: the reply says why, the battle still on; only one 12 or more levels
+    under yours is then thrown at as it is. weaken=false throws at it as it is (the Master Ball needs no asking).
     It stops sooner, the battle still on, if your Pokémon faints or is under a third of its HP.
     ball: the one kind to throw, by name ("ULTRA_BALL", "MASTER_BALL"). Without it, whichever you have most
     of, never the Master Ball."""
@@ -140,6 +177,7 @@ def catch(name: str, pokemon: str = "", balls: int = 5, ball: str = "", weaken: 
     total = lambda: sum(n for n, _ in stock())
     first, well, had = total(), {m["id"] for m in g.party() if m["hp"]}, g.money()
     swings, acted, stop, rest, tried, shut = 0, False, "", "", set(), set()
+    lead, sent, notes = g.battler(0), False, []  # the one out as the Balls' turn begins; one is sent in to weaken, once
     knocked = ""  # the attack of yours that knocked it out
 
     def attack(number: int, move: int) -> None:
@@ -176,26 +214,45 @@ def catch(name: str, pokemon: str = "", balls: int = 5, ball: str = "", weaken: 
         if stop:
             rest = report(g, why, [])
             break
-        hits = sorted((d, i, m) for i, (m, pp) in enumerate(me["moves"], 1) if pp and m not in shut for d in [g.damage(m)] if d)
+        hits = hits_of(g, me["moves"], shut)
         # Weaken only when safe: no knock-out even with a critical hit, enough of a dent to be worth a turn ("lost, 0 Balls
         # thrown": turn after turn of a move that barely scratched), a healthy Pokémon, three turns at most.
-        safe = [h for h in hits if foe["max_hp"] / 10 <= h[0] < foe["hp"] / 2]
+        safe = dents(hits, foe)
         acted = True
-        if (safe and weaken and want != "MASTERBALL" and not thrown and swings < 3 and foe["hp"] * 2 > foe["max_hp"] and me["hp"] * 2 >= me["max_hp"]
-                and me["level"] < foe["level"] + 12):
+        unweak = weaken and not thrown and want != "MASTERBALL" and foe["hp"] * 2 > foe["max_hp"]
+        if unweak and safe and swings < 3 and me["hp"] * 2 >= me["max_hp"] and me["level"] < foe["level"] + 12:
             pick, turn = next((h for h in safe if h[0] >= foe["max_hp"] / 4), safe[-1]), g.u8(g.at["gBattleTurnCounter"])
             attack(*pick[1:])
             swings += 1
             if g.in_battle() and g.u8(g.at["gBattleTurnCounter"]) == turn and "ChooseMove" in g.controller(0):
                 shut.add(pick[2])  # refused (Disable, Taunt, Torment)
             continue
-        if weaken and not thrown and want != "MASTERBALL" and foe["hp"] * 2 > foe["max_hp"]:
+        if unweak:
+            # One of yours that can is sent in, as the reply used to advise: a third of all calls ended there, and the
+            # player switched by hand or threw at full HP (TLS-076).
+            held_in = g.held(0)
+            other = weakener(g, foe, shut) if swings < 3 and not held_in and g.u8(g.at["gBattlersCount"]) == 2 else 0
+            if other and not sent:
+                sent, out = True, g.u8(g.at["gBattlerPartyIndexes"])
+                battle(name, f"switch {other}")
+                if g.u8(g.at["gBattlerPartyIndexes"]) != out:
+                    notes.append(f"({unweakened(me, foe, hits)}: {g.battler(0)['name']} was sent in to weaken it.)")
+                continue
+            if swings >= 3:
+                cannot = "three hits were not enough: `catch` again to hit it more."
+            else:
+                cannot = (f"{unweakened(me, foe, hits)}, and " +
+                          (f"{me['name']} is{held_in}, so no one can be sent in." if held_in
+                           else "`catch` sends in one a call: call it again for another." if other else NONE_FITS + "."))
             # Said before the first Ball, not after the last: 785 Balls went that way (TLS-057), and 156 more where a
-            # weakening hit had been tried and left it over half (TLS-069).
-            tried_it = "it is still over half HP" if swings else "it can't be weakened"
-            stop = f"{tried_it}, so no Ball was thrown: {unweakened(me, foe, hits)} catch(weaken=false) throws at it as it is."
-            rest = report(g, why, [])
-            break
+            # weakening hit had been tried and left it over half (TLS-069). Far below yours, a Ball at full HP is worth it.
+            if swings or other or lead["level"] < foe["level"] + 12:
+                tried_it = "it is still over half HP" if swings else "it can't be weakened"
+                stop = f"{tried_it}, so no Ball was thrown: {cannot} catch(weaken=false) throws at it as it is."
+                rest = report(g, why, [])
+                break
+            full = f"(Thrown at full HP, as it is 12 or more levels under your {lead['name']}: {cannot})"
+            notes += [full] * (full not in notes)
         held = total()
         battle(name, f"ball {ITEM_NAMES[max(stock())[1]]}")
         if g.in_battle() and total() == held:
@@ -217,6 +274,7 @@ def catch(name: str, pokemon: str = "", balls: int = 5, ball: str = "", weaken: 
     result = "caught" if outcome == "caught" else "NOT caught, " + ("the battle is still on" if on else ended.get(outcome, outcome))
     left = ", ".join(f"{n} {ITEM_NAMES[i]}" for n, i in stock()) or "none"
     earlier = "".join(h + "\n" for h in heard if h.startswith("Beat ") or " against " in h)  # another fight on the way here
+    earlier += "".join(n + "\n" for n in notes)
     if walked:
         earlier = f"(No battle was on: walked into a wild {mine} Pokémon, {walked}.)\n" + earlier
     boxed = next((" " + h for h in heard if h.startswith("(Your party is full")), "")
