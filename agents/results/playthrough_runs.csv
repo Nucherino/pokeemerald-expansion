@@ -51,7 +51,7 @@ electric-average-0-all54,ELECTRIC,average,0,done,,8,16.27,386,569,299,25,11,6.8,
 electric-average-0-r2x54,ELECTRIC,average,0,done,,8,12.82,346,408,165,18,15,5.98,36,1570,5757,0.58,23,10
 electric-average-0-r3x54,ELECTRIC,average,0,done,,8,13.32,403,425,163,19,5,5.43,32,1436,5103,0.51,19,5
 electric-average-0-r4e,ELECTRIC,average,0,done,,8,12.68,380,380,112,18,12,6.0,34,1439,5543,0.55,16,4
-electric-average-0-r4f,ELECTRIC,average,0,playing,,8,14.36,355,497,232,20,26,6.58,42,1884,7493,0.75,23,3
+electric-average-0-r4f,ELECTRIC,average,0,done,,8,15.26,360,510,232,20,28,7.27,46,2007,7993,0.8,25,3
 electric-average-1-all54,ELECTRIC,average,1,done,,8,14.04,390,388,120,13,8,5.51,36,1498,5331,0.53,13,16
 electric-average-1-r2x54,ELECTRIC,average,1,done,,8,12.82,356,393,155,23,12,5.24,40,1681,6185,0.62,19,7
 electric-average-1-r3x54,ELECTRIC,average,1,done,,8,12.86,320,393,165,21,12,5.68,33,1421,5124,0.51,19,1
@@ -157,7 +157,7 @@ grass-average-1-r4f,GRASS,average,1,done,,8,12.15,351,336,81,19,15,6.39,34,1499,
 grass-average-2-all54,GRASS,average,2,done,,8,14.33,391,452,176,18,14,5.96,39,1717,6414,0.67,13,8
 grass-average-2-r2x54,GRASS,average,2,done,,8,16.43,397,414,121,25,19,7.89,44,1964,7828,0.82,26,16
 grass-average-2-r3x54,GRASS,average,2,done,,8,13.61,347,389,153,21,16,6.17,40,1666,6359,0.64,16,3
-grass-average-2-r4e,GRASS,average,2,playing,,8,15.11,409,426,132,16,20,7.14,38,1660,6916,0.69,18,4
+grass-average-2-r4e,GRASS,average,2,done,,8,15.5,411,432,132,16,21,7.45,40,1745,7293,0.73,21,4
 grass-average-2-r4f,GRASS,average,2,done,,8,11.61,357,346,99,16,10,5.59,33,1457,5688,0.57,18,2
 ground-average-0-all54,GROUND,average,0,done,,8,14.13,403,417,141,20,8,6.1,32,1419,5027,0.55,17,8
 ground-average-0-r2x54,GROUND,average,0,done,,8,11.26,339,356,118,23,5,5.11,32,1358,5009,0.5,17,6

@@ -69,18 +69,18 @@ Per type: each species with the number of trainer battles it stood in the party 
 
 | species | trainer battles | final teams |
 |---|---|---|
-| MANECTRIC | 1202 | 5 |
+| MANECTRIC | 1215 | 5 |
 | GALVANTULA | 897 | 4 |
 | JOLTIK | 804 | 0 |
-| PIKACHU | 610 | 2 |
+| PIKACHU | 623 | 2 |
+| DEDENNE | 508 | 2 |
 | PAWMOT | 501 | 3 |
 | LUXRAY | 498 | 3 |
-| DEDENNE | 495 | 2 |
 | AMPHAROS | 386 | 2 |
 | MORPEKO_FULL_BELLY | 356 | 1 |
 | ELECTRIKE | 340 | 0 |
 | PAWMO | 340 | 1 |
-| EELEKTROSS | 327 | 7 |
+| EELEKTROSS | 338 | 7 |
 | ZEBSTRIKA | 309 | 1 |
 | ROTOM_WASH | 244 | 1 |
 | ROTOM | 235 | 1 |
@@ -195,19 +195,19 @@ Per type: each species with the number of trainer battles it stood in the party 
 
 | species | trainer battles | final teams |
 |---|---|---|
-| GLOOM | 1395 | 3 |
-| NUZLEAF | 746 | 2 |
+| GLOOM | 1401 | 3 |
+| NUZLEAF | 752 | 2 |
 | ROSELIA | 681 | 0 |
+| SERPERIOR | 574 | 5 |
 | TSAREENA | 571 | 3 |
-| SERPERIOR | 568 | 5 |
-| RILLABOOM | 506 | 5 |
+| RILLABOOM | 512 | 5 |
 | MEGANIUM | 470 | 3 |
 | VILEPLUME | 444 | 2 |
-| BRELOOM | 435 | 2 |
+| BRELOOM | 441 | 2 |
 | BUDEW | 410 | 0 |
 | SCEPTILE | 336 | 2 |
 | SHIFTRY | 321 | 2 |
-| VENUSAUR | 313 | 6 |
+| VENUSAUR | 318 | 6 |
 | DHELMISE | 268 | 1 |
 | LOMBRE | 251 | 0 |
 | BAYLEEF | 216 | 0 |

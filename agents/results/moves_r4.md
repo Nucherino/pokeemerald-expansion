@@ -1,17 +1,17 @@
 # The moves the players used (r4)
 
-28670 uses of 343 moves in 126 games, counted from the battle text the players were shown. Made by `agents/players/moves.py`.
+28712 uses of 343 moves in 126 games, counted from the battle text the players were shown. Made by `agents/players/moves.py`.
 
 | move | uses | games |
 |---|---|---|
-| Earthquake | 1459 | 79 |
+| Earthquake | 1469 | 79 |
 | Rock Slide | 835 | 48 |
 | Crunch | 830 | 71 |
 | Psychic | 795 | 44 |
 | Shadow Ball | 703 | 37 |
 | Rock Tomb | 633 | 74 |
-| Play Rough | 615 | 31 |
-| Discharge | 528 | 21 |
+| Play Rough | 620 | 31 |
+| Discharge | 529 | 21 |
 | Bite | 524 | 52 |
 | Tackle | 490 | 110 |
 | Power Gem | 477 | 20 |
@@ -30,13 +30,13 @@
 | Dragon Pulse | 306 | 18 |
 | Bulldoze | 304 | 26 |
 | Iron Head | 281 | 16 |
-| Moonblast | 274 | 23 |
+| Moonblast | 278 | 23 |
 | Venoshock | 260 | 13 |
 | Slash | 260 | 33 |
 | Zen Headbutt | 243 | 24 |
 | Quick Attack | 221 | 33 |
+| Brave Bird | 219 | 25 |
 | Pound | 218 | 22 |
-| Brave Bird | 217 | 25 |
 | Foul Play | 216 | 17 |
 | Night Slash | 215 | 14 |
 | Power Whip | 214 | 14 |
@@ -55,10 +55,10 @@
 | Dazzling Gleam | 167 | 12 |
 | Outrage | 166 | 15 |
 | Hydro Pump | 165 | 25 |
+| Flash Cannon | 165 | 12 |
 | Bug Bite | 164 | 15 |
 | Shadow Claw | 164 | 15 |
 | Sludge Bomb | 160 | 14 |
-| Flash Cannon | 157 | 12 |
 | Superpower | 153 | 31 |
 | Shadow Sneak | 151 | 13 |
 | Dark Pulse | 150 | 20 |
@@ -107,10 +107,10 @@
 | Astonish | 76 | 13 |
 | Kowtow Cleave | 75 | 7 |
 | Overheat | 73 | 17 |
+| Wild Charge | 72 | 8 |
 | Iron Tail | 72 | 7 |
 | Stomp | 71 | 13 |
 | Payback | 69 | 12 |
-| Wild Charge | 69 | 8 |
 | Meteor Mash | 68 | 12 |
 | Brine | 67 | 8 |
 | Dragon Rush | 66 | 9 |
@@ -122,12 +122,12 @@
 | Gust | 62 | 8 |
 | Great Ball | 62 | 23 |
 | Solar Beam | 62 | 12 |
+| Thunder | 59 | 12 |
 | Assurance | 57 | 14 |
 | Dragon Breath | 56 | 10 |
 | Peck | 56 | 11 |
 | Flame Wheel | 54 | 9 |
 | Icy Wind | 54 | 9 |
-| Thunder | 54 | 12 |
 | Aura Sphere | 54 | 7 |
 | Flying Press | 54 | 9 |
 | Icicle Crash | 54 | 6 |
@@ -145,15 +145,15 @@
 | Energy Ball | 47 | 12 |
 | Force Palm | 47 | 9 |
 | Double Kick | 47 | 10 |
+| Boomburst | 46 | 6 |
+| Leaf Storm | 46 | 7 |
 | Reflect | 45 | 39 |
-| Leaf Storm | 45 | 7 |
 | Acrobatics | 45 | 7 |
 | Smack Down | 45 | 8 |
 | Poison Tail | 44 | 7 |
 | Strength | 44 | 6 |
 | Fairy Wind | 44 | 7 |
 | Fury Swipes | 43 | 9 |
-| Boomburst | 43 | 6 |
 | Ice Spinner | 43 | 5 |
 | Reversal | 42 | 6 |
 | Low Kick | 41 | 5 |
