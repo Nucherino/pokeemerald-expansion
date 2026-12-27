@@ -2,11 +2,12 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Approved (1)
+## Approved (2)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [TLS-068](TLS-068-go-hands-back-still-on-the-way-again-and.md) | tools | `go` hands back 'Still on the way' again and again with no sign of where it is (TLS-060 left over) | 9 | normal |  |
+| [TLS-074](TLS-074-interviewers-a-third-party-asks-the-runn.md) | tools | Interviewers: a third party asks the running players about bosses, party and fun | 1 | normal |  |
 
 ## Open (1)
 
