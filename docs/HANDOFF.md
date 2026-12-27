@@ -83,6 +83,16 @@ same branch with the same line, `uv run agents/players/backup.py restore` first;
 
 `docs/WORKFLOWS.md`, "Release", and `agents/teams/release.md` (ticket REL-001). Only on the owner's word.
 
+**Version 1.0 (Dec 27, on the owner's word): built and checked, not public yet.** The release ROM was built from
+clean at `0c49bec5f0` (SHA-1 `07cba2f0cf642ec824863182f5291b6e7d0490e2`; the commits after it change no source of
+the game). Checked: the whole check set on the same sources (see the first block), the smoke test on the release ROM
+(54 of 54, the Pokédex step skipped as it must be), the patch rebuilt the ROM in the script's own check and in Flips.
+The base was built from `pret/pokeemerald` (`make compare`: OK). The patch is 21 MB.
+A cloud session may not create a GitHub release (403: "not permitted for this session type"), so the patch reaches
+the public by the owner's hand or as a file in the repository: their choice, asked Dec 27. The patch itself is not in
+git; if this machine is gone, the five steps make it again in about 20 minutes, with the same bytes. Waiting in the
+same answer: `README.md`'s "Play it" (drafted) and the showcase's two lines that say the release is still to come.
+
 ## Where things are
 
 - `dev` and `master` are the lasting branches; every commit has the owner as author. No pull request unless the owner
