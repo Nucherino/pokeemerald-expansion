@@ -1,5 +1,5 @@
 """The players' boss fights as they stand: who won, with which Pokémon at which levels, and what a loss cost in training.
-    python3 agents/players/bosses.py [TAG]        (default all54; --no-fetch to read only what is here)
+    python3 agents/players/bosses.py [TAG]        (default r3x54, the last round kept; --no-fetch to read only what is here)
 Reads the runs named *-TAG from the saved games of this checkout and of every machine's branch (origin/claude/TAG-*,
 fetched first), so it works while a fleet plays. Writes agents/results/bosses_TAG.csv (every try) and bosses_TAG.md,
 which also has the scores out of 10 from the players' reviews, and teams_TAG.md: the species the players' teams were
@@ -127,7 +127,7 @@ def teams(found: dict) -> list[str]:
 
 def main() -> None:
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
-    tag = args[0] if args else "all54"
+    tag = args[0] if args else "r3x54"
     if "--no-fetch" not in sys.argv:
         subprocess.run(("git", "-C", str(ROOT), "fetch", "-q", "--depth", "1", "origin",
                         f"+refs/heads/claude/{tag}-*:refs/remotes/origin/claude/{tag}-*"), capture_output=True)
