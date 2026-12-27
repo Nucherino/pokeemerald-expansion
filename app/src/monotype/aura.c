@@ -820,7 +820,7 @@ static bool32 TakeHold(struct Aura *aura)
     if (gPaletteFade.active
      || (!hasPalette && CountFreePalettes() <= SPARE_PALETTES)
      || CountFreeSprites() <= SPARE_SPRITES + 1
-     || !CanAllocSpriteTiles(CANVAS_TILES + SPARE_TILES))
+     || !CanAllocSpriteTiles(CANVAS_TILES))
         return FALSE;
 
     if (!hasPalette)
@@ -834,6 +834,13 @@ static bool32 TakeHold(struct Aura *aura)
     LoadSpriteSheet(&sheet); // for the room only (a tile sheet is as large as the canvas): nobody sees them before they are drawn
     template.tileTag = sheet.tag;
     aura->held = TRUE;
+    // The spare tiles need not be beside the canvas: in a tag battle the free ones are in pieces.
+    if (!CanAllocSpriteTiles(SPARE_TILES))
+    {
+        LetGo(aura);
+        aura->wait = AURA_WAIT;
+        return FALSE;
+    }
     aura->spriteId = CreateSprite(&template, 0, 0, AURA_SUBPRIORITY);
     if (aura->spriteId == MAX_SPRITES)
     {

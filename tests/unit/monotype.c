@@ -3954,6 +3954,36 @@ TEST("Monotype: both own Pokemon have an aura in a double battle, no foe, no par
     EndAuraTest();
 }
 
+TEST("Monotype: the aura finds its room when the free sprite tiles are in pieces, and still leaves some")
+{
+    // As in a tag battle: 290 free, in holes of 148 and 142, so nowhere the canvas' 96 and the 64 spare in a row.
+    struct SpriteSheet first = {(const void *)ROM_START, 148 * TILE_SIZE_4BPP, 0x7100};
+    struct SpriteSheet second = {(const void *)ROM_START, 142 * TILE_SIZE_4BPP, 0x7101};
+
+    StartAuraTest();
+    VarSet(VAR_MONOTYPE, TYPE_FIRE);
+    SetBadges(6);
+    PutAuraMon(B_BATTLER_0, SPECIES_CHARIZARD);
+    LoadSpriteSheet(&first);
+    AllocSpriteTiles(8);
+    LoadSpriteSheet(&second);
+    while (AllocSpriteTiles(1) >= 0)
+        ;
+    FreeSpriteTilesByTag(first.tag);
+    FreeSpriteTilesByTag(second.tag);
+    RunAura(80);
+    EXPECT(HasAura());
+
+    // With no room left for the others, it gives way.
+    MonotypeAuraLetGo();
+    LoadSpriteSheet(&first);
+    AllocSpriteTiles(90);
+    FreeSpriteTilesByTag(first.tag);
+    RunAura(80);
+    EXPECT(!HasAura());
+    EndAuraTest();
+}
+
 TEST("Monotype: from Badge 3 on the rim flashes at the send-out and then glows, and leaves the palette to others")
 {
     u32 index, i, changes = 0, white = 0;

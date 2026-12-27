@@ -8,7 +8,7 @@ size: hard
 seen: 1
 found_by: the ideas pass after round 3
 evidence: the three-round report, Ideas
-tokens: 498876
+tokens: 860771
 ---
 
 ## What
@@ -28,3 +28,4 @@ Idea I7: today's rim up to Badge 2, brighter as you send out from Badge 3, a slo
   Cost at Badge 6: one sprite (two in hardware), 96 tiles and one palette; in a double battle two sprites, 192 tiles, the same palette. All of it is given back before every battle animation, Mega Evolution and weather included, and the aura grows back after it (about half a second). It also gives way when sprites or palettes run short. Tightest moment filmed: the move menu of a double battle with START MEGA, 78 tiles (70 in a row) and one palette still free. No frame lost in 240 at the action menu, singles (Fire, Electric, Bug, Ghost) and doubles (Fire, Ghost, Electric, Water), in the build with the debug menu.
   Apart from the drawings: doubles keep the full auras, lower; flames under a health box are shorter; Ghost's faces are left off in doubles for the left Pokémon; the effect is away during every animation, the foe's too.
   Checks: `make` ok; `make check` 5763 passed, 0 failed (18 known failing, 18 assumptions, 393 to do), four new tests in `tests/unit/monotype.c`; smoke 55/55; rich palettes, check_server and docs_check ok; check_play stopped once in its first part (the emulator's display was closed) and once in `check_long_text` (a wild fight on the way), after which that part and every later one passed run by themselves. Filmed: send-out at Badges 3 and 6, moves, a switch, Substitute, Fly, Dig, Earthquake, Surf, sun and sandstorm, Mega Evolution, doubles. Not filmed: a Pokémon fainting closely, a tag battle, a link battle, the release build.
+- Dec 27, the looks left unchecked, filmed in the game: a faint (Fire, Ghost, Electric, Water, and one of two in a double battle), the backgrounds (all 18 types), a Mega Evolution, a double-battle switch and the release build were right. **Steven's tag battle was not:** no effect at all. Its free sprite tiles are in pieces (350 free, at most 148 in a row) and the canvas was asked for together with the 64 spare ones, 160 in a row. Fixed in `aura.c`: the canvas needs 96 in a row, and 64 more must be free anywhere in a row after it; with one new test in `tests/unit/monotype.c`. Checks: `make` ok; `make check` 5786 passed, 0 failed (18 known failing, 18 assumptions, 393 to do); smoke 55/55; rich palettes ok; the release build built, its smoke test 54/54 (1 skipped, as on every release). Not filmed: a link battle.
