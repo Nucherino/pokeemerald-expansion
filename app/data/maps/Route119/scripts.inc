@@ -60,6 +60,14 @@ Route119_EventScript_RivalEncounter::
 	releaseall
 	end
 
+@ Monotype: there is no Center between the Weather Institute's fights and this one, so the rival heals the team first.
+Route119_EventScript_RivalHealsParty::
+	closemessage
+	playfanfare MUS_HEAL
+	waitfanfare
+	special HealPlayerParty
+	return
+
 Route119_EventScript_PlayMayMusic::
 	playbgm MUS_ENCOUNTER_MAY, TRUE
 	return
@@ -70,6 +78,8 @@ Route119_EventScript_PlayBrendanMusic::
 
 Route119_EventScript_BattleMay::
 	msgbox Route119_Text_MayIntro, MSGBOX_DEFAULT
+	call Route119_EventScript_RivalHealsParty
+	msgbox Route119_Text_MayLetsGo, MSGBOX_DEFAULT
 	switch VAR_STARTER_MON
 	case 0, Route119_EventScript_BattleMayTreecko
 	case 1, Route119_EventScript_BattleMayTorchic
@@ -100,6 +110,8 @@ Route119_EventScript_DefeatedMay::
 
 Route119_EventScript_BattleBrendan::
 	msgbox Route119_Text_BrendanIntro, MSGBOX_DEFAULT
+	call Route119_EventScript_RivalHealsParty
+	msgbox Route119_Text_BrendanLetsGo, MSGBOX_DEFAULT
 	switch VAR_STARTER_MON
 	case 0, Route119_EventScript_BattleBrendanTreecko
 	case 1, Route119_EventScript_BattleBrendanTorchic
@@ -484,7 +496,13 @@ Route119_Text_MayIntro:
 	.string "to be CHAMPION.\p"
 	.string "My team's bigger, meaner, and\n"
 	.string "built to beat yours.\p"
-	.string "Ready? Too late. Go!$"
+	.string "…Wait. You've just come out of the\n"
+	.string "WEATHER INSTITUTE.\p"
+	.string "I want a fair fight, not a tired\n"
+	.string "one. Hold still.$"
+
+Route119_Text_MayLetsGo:
+	.string "{RIVAL}: Ready? Too late. Go!$"
 
 Route119_Text_MayDefeat:
 	.string "Argh!\n"
@@ -515,7 +533,13 @@ Route119_Text_BrendanIntro:
 	.string "to be CHAMPION.\p"
 	.string "My team's bigger, meaner, and\n"
 	.string "built to beat yours.\p"
-	.string "Ready? Too late. Go!$"
+	.string "…Wait. You've just come out of the\n"
+	.string "WEATHER INSTITUTE.\p"
+	.string "I want a fair fight, not a tired\n"
+	.string "one. Hold still.$"
+
+Route119_Text_BrendanLetsGo:
+	.string "{RIVAL}: Ready? Too late. Go!$"
 
 Route119_Text_BrendanDefeat:
 	.string "Argh!\n"

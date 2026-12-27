@@ -262,6 +262,10 @@ class Run:
         mons = [gba.describe_pokemon(self.emu.read(self.emu.symbols["gParties"] + i * gba.POKEMON_SIZE, gba.POKEMON_SIZE), self.emu.types_of) for i in range(6)]
         return [m for m in mons if m]
 
+    def party_hp(self) -> list[tuple[int, int]]:
+        """HP and most HP of everyone in the party (struct Pokemon: hp at 86, maxHP at 88)."""
+        return [struct.unpack("<HH", self.emu.read(self.emu.symbols["gParties"] + i * gba.POKEMON_SIZE + 86, 4)) for i in range(len(self.party()))]
+
     # --- the game ---
     def debug_menu(self) -> None:
         self.press("B", 2, release=20)
@@ -1502,6 +1506,10 @@ class Run:
         self.warp(json.loads(source(f"data/maps/{folder}/map.json"))["id"].removeprefix("MAP_"), spot)
         for var, value in variables.items():
             self.var(var, value)
+        heals = label == "rival-route119"  # no Center after the Institute, so she heals first (BAL-021): walk in hurt
+        if heals:
+            for i in range(len(self.party())):
+                self.emu.write(self.emu.symbols["gParties"] + i * gba.POKEMON_SIZE + 86, struct.pack("<H", 1))
         self.press(face, hold=16 if step else 2, release=12)
         self.press(face, hold=16 if step else 2, release=12)  # a second step, or the turn again: the first can be missed
         self.vs = False
@@ -1514,6 +1522,8 @@ class Run:
         else:
             self.problems.append(f"{label}: no battle started")
             return
+        if heals and any(hp != most for hp, most in self.party_hp()):
+            self.problems.append(f"{label}: the battle began with a hurt party, {self.party_hp()}")
         said = self.emu.read(self.emu.symbols["gStringVar1"], len(self.type))
         if line and said != bytes(0xBB + ord(c) - ord("A") for c in self.type):
             self.problems.append(f"{label}: no type line before the battle")

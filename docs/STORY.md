@@ -93,7 +93,8 @@ all of it for the 18 types (scene letters in brackets below).
     entrance's two), or beat the room's trainer. [p] He also gives the Vs. Seeker. Mentor scene 4 in Mauville (a TM against the rival's
     type). Second trial. [m t]
 17. **Route 119.** Team Aqua at the Weather Institute (Next Step says so, and that their admin Shelly is on its
-    top floor); rival fight 4. [r]
+    top floor). Rival fight 4: they heal the team
+    first (a fair fight wanted: no Center lies between it and the Institute's). [r]
 18. **Fortree.** Next Step points to Steven on Route 120 until he gives the Devon Scope. Wally rests in the Center and talks about the type (no battle). [p]
 19. **Lilycove.** Mentor scene 5 after Badge 6 (names the legendary); rival fight 5 (Lv40, lead 42); a type quest. [m r p]
 20. **Mt. Pyre, Magma Hideout, the Harbor, Aqua Hideout.** As Emerald, speeches rewritten (Maxie has type lines of his own

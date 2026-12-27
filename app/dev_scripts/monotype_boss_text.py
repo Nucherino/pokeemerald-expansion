@@ -377,7 +377,8 @@ RIVAL = {
   "ExplainItemfinder": "{RIVAL}: That's a DOWSING MACHINE. If there's an item you can't see, it makes a sound.|Use it. You'll need all the help you can get, because I'm training twice as hard from today.|See you, {PLAYER}!",
  },
  "Route119": {
-  "Intro": "{RIVAL}: {PLAYER}! Finally! I've been looking all over for you.|I'm headed for the POKéMON LEAGUE, same as you. Only one of us gets to be CHAMPION.|My team's bigger, meaner, and built to beat yours.|Ready? Too late. Go!",
+  "Intro": "{RIVAL}: {PLAYER}! Finally! I've been looking all over for you.|I'm headed for the POKéMON LEAGUE, same as you. Only one of us gets to be CHAMPION.|My team's bigger, meaner, and built to beat yours.|…Wait. You've just come out of the WEATHER INSTITUTE.|I want a fair fight, not a tired one. Hold still.",
+  "LetsGo": "{RIVAL}: Ready? Too late. Go!",
   "Defeat": "Argh!\nHow do you keep doing that?!",
   "MayPresentForYou/BrendanIllGiveYouThis": "{RIVAL}: …Okay. You're good. I'll say it once.|Take this. I found two, so don't go thinking it's a prize.",
   "ExplainFly": "{RIVAL}: That's the HM for FLY. You've flown from town to town since MAUVILLE's BADGE, sure.|But taught as a move, it strikes from the sky in battle too.|Go and see your mom or something. I'll be training.|Next time, {PLAYER}, I win. Write it down.",

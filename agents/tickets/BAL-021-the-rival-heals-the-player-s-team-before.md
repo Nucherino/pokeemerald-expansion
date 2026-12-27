@@ -19,3 +19,5 @@ She heals the player's team before the fight, with a line that fits her (a fair 
 
 ## Log
 - Dec 27: the owner said yes ("Ya build G H I").
+- Dec 27: built. May and Brendan heal the team (MUS_HEAL and `HealPlayerParty`, as at the League's door) after a new line, shared by both like their other lines there; story check `r` walks in at 1 HP.
+- Checks: story check qpr NORMAL and FIRE 2/2 clean; the step fails with the heal cut out of a ROM copy; Monotype tests 120/120. Brendan's scene was not seen (the story check plays the boy).
