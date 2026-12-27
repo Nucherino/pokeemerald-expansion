@@ -2,7 +2,7 @@
 id: SPR-012
 team: sprites
 title: Alolan Dugtrio (Steel's) back picture is still two smooth yellow lumps
-status: open
+status: building
 needs_owner: yes
 size: small
 seen: 5
@@ -20,3 +20,4 @@ Give `dugtrio/alola/back.png` the touches the owner picked for Dugtrio (lit tops
 ## Log
 - Round 4 (animation and sprite pass): filed. Not offered in SPR-004 to 011, so not refused before.
 - Dec 27: the owner asked for it to be drawn for them to look at ("draw M for me"); not to go into the game before their pick.
+- Dec 27: three looks drawn on a cloud machine (the script takes `--apply dugtrio_alola A|B|C`); the owner picked C ("C"): drawn again, three manes over a bank of rock. Applied; one palette colour changes with it (normal and shiny), so the front is to be looked at in a real battle with the back before this is done.
