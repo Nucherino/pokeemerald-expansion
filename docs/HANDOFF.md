@@ -15,15 +15,16 @@ this block first.
 - `master` has all of it (Dec 27, late). The whole set by hand before the push: unit tests 5794 passed and 0 failed,
   smoke 55 of 55, rich palettes, sets, documents 0 missing, the three tool checks, and the story check 18 of 18 types
   clean (nine on the final build, nine on the build just before the aura's tag battle fix).
-- The owner's order: `dev` to `master` when the whole check set has passed; the owner deletes the old branches;
+- The owner's order from here: the owner deletes the old branches (54 on GitHub: `claude/all54-*`, `claude/r2x54-*`,
+  `claude/r3x54-*` and this session's);
   **one more round of play testers, for bugs only** (the owner's word is given: start it when `master` is updated;
   afterwards only the bugs and tools leads read it); then the release patch (REL-001), on the owner's word.
 - The owner's answers of Dec 27: Keen Eye and Intimidate stay as they are for the walking wild Pokémon; the showcase
   text names the aura, the bosses that talk back, the practice fight and Petalburg's gift. Theirs to change if they
   wish: the wording of the 133 bosses' lines, the 36 practice-fight lines and the 16 revenge lines (the builders').
 - Not checked by anyone: how ANI-030's tracks and the revenge fanfare sound; a link battle with the aura; Maxie,
-  Archie and the League in a real fight for TXT-026 (unit tests only). `showcase/look.png` shows the look before
-  the aura: retake it.
+  Archie and the League in a real fight for TXT-026 (unit tests only). The showcase page is updated with the new data and text; `showcase/look.png` shows the look
+  before the aura: retake it.
 - TLS-068 stays approved: the Route 118 stall was not reproduced.
 - Faults of the checks found on a loaded machine, both put right in `tests/play/story_check.py`: a midnight of the
   game's clock in the once-a-day steps, and a type menu that took its keys too early (a Poison run played as Normal).
