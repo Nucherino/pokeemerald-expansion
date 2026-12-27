@@ -73,12 +73,10 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 - **A loss teaches** (owner, Dec 26): the Gym's guide says the Leader's strongest level before the first try. After a
   lost Gym fight the mentor speaks in the Center (type, level, the Pokémon that felled the most, one answer the player
   has) and offers the way back to the Gym's door (`app/src/monotype/loss.c`, lines in
-  `app/data/scripts/monotype_mentor.inc`). The same after every lost fight against the rival (owner, Dec 27; not Wally
-  or Steven): the rival's type against the player's, the strongest level, the Pokémon that felled the most, and one
-  answer (a super effective move in the party or PC; else a TM in the Bag someone in the party can learn; else the
-  exchange aide, when an exchange is left and three off-type Pokémon are in the PC; else the level), with no way back
-  offered. The species that felled the most is kept per Gym until that Leader is
-  beaten (`VAR_MONOTYPE_BEATEN_BY_1` to `_8`, 0x40F7 to 0x40FE).
+  `app/data/scripts/monotype_mentor.inc`). The mentor speaks the same way after every lost fight against the rival
+  (owner, Dec 27; not Wally or Steven), with no way back offered; what he says in each case is in `STORY.md`, step 8.
+  The species that felled the most is kept per Gym until that Leader is beaten (`VAR_MONOTYPE_BEATEN_BY_1` to `_8`,
+  0x40F7 to 0x40FE).
 - **Friendship helps in battle, and stays** (owner, Dec 27): the base's `B_AFFECTION_MECHANICS` is on. A Pokémon of the
   player's at friendship 255 lands a critical hit about every other attack, has 1 chance in 5 to hang on at 1 HP, 1 in
   10 to dodge and 1 in 5 to shake off a status; from 220 a smaller hang-on and more experience; a Mega gets none. Nearly
@@ -149,15 +147,14 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   Lv51 to 52, Archie's 47 to 50, each with a second held item. At the old levels (ace 44) players won 99% of first tries.
   They stay easier than a Leader: about 85 to 90% of first tries.
 - **Levels after Badge 8**: legendary spots 50 to 55, their grunts 48 to 54, Maxie 53, Archie 55, Leader
-  rematches 60 (ace 62), Victory Road 54 to 57, Wally 62, the rival 64 (lead 66), at Lilycove 40 (lead 42), Elite Four aces 67, 68, 71, 70,
-  Wallace 72, each with a shift per type (20 of 20 beat Sidney at the first try; best Pokémon there 70, team average 65). The party is healed after each Elite Four room. **Calculated, not played:** by the game's experience formula a team that does the shortest road
+  rematches 60 (ace 62; up four on the owner's word, Dec 27: players arrive at Lv60 to 68), Victory Road 54 to 57, Wally 62, the rival 64 (lead 66), at Lilycove 40 (lead 42), Elite Four aces 67, 68, 71, 70,
+  Wallace 72, each with a shift per type (20 of 20 beat Sidney at the first try; best Pokémon there 70, team average 65). The party is healed after each Elite Four room. **Calculated, not played:** by the game's experience formula, before the rematches went up, a team that does the shortest road
   (three spots, four rematches, six grunts) meets Sidney at Lv60 to 61 and Wallace at about 63; one that does
   everything meets Wallace at 66 to 67.
 - **The League's per-type shifts were halved and put in order** so that no Elite Four member stood above the next one; a few types meet one or two that do (win rates came first): don't run
   `rival_shift.py` on them again. Results at these levels: `git show e6375810e8:playtest/FINDINGS.md`.
   Glacia is two levels higher (the owner, Dec 27: she was won at the first try by 95% of games) and so stands a level
   above Drake.
-  The rematches went up four levels (the owner, Dec 27; players arrive at Lv60 to 68).
 
 - **Gym aces**: 11, 16, 25, 33, 34, 42, 50, 59. Flannery, Norman, Tate &
   Liza went up two and Juan five; players arrived above them. Roxanne and Brawly went down two (played: 65% and 58% of first tries won).
@@ -286,7 +283,7 @@ shade that would merge with another, change places with the darkest or lightest,
 colour. The PC's icons and the overworld followers keep today's colours (the few followers without a palette of their
 own take the richer one).
 
-the PokéNav menu is white cards with the chosen line in the
+The PokéNav menu is white cards with the chosen line in the
 accent colour (`monotype_pokenav_gfx.py`); the Bag has a picture per pocket and never opens on an empty one
 (`monotype_bag_gfx.py`); the summary's labels are centred, a move's text shows at once and arrows mark the nature's
 stats (`monotype_summary_gfx.py`); learning a fifth move says what A and B do; the trainer card counts caught out of all
@@ -305,7 +302,7 @@ one (Galarian Zapdos on a Fighting run); the narrow capital X no longer reads as
 sub-screens, the Frontier Pass, contest and minigame screens, the city pictures in the map's zoom view, link and
 multi-battle party layouts, the Safari health box.
 
-## Tools (see CLAUDE.md for commands)
+## Tools (commands: `WORKFLOWS.md`)
 - `make check`: the engine's tests plus `tests/unit/monotype.c`.
 - `tests/play/smoke.py`: every type and starter through the first battle.
 - `tests/play/story_check.py`: every scene in STORY.md for the 18 types, with sheets of the text boxes.

@@ -102,8 +102,8 @@ Other looks for single Pokémon (tickets SPR-004 to 012) are data in
 draws every comparison sheet and an overview (name species after `OUT` for those only), `--apply SPECIES VARIANT`
 writes one look into the game's pictures and palettes, a female's own pictures included. The owner picked eight on Dec 26 (Dugtrio C,
 Beartic B, Dusclops B, Abomasnow A, Snover A, Avalugg A, Graveler A, Duskull A): those are in the game, and the
-script no longer draws or applies them (`IN_GAME`). Alolan Dugtrio's back picture (SPR-012: `dugtrio_alola`, looks A,
-B and C) is drawn and waits for the owner's pick; it is not in the game.
+script no longer draws or applies them (`IN_GAME`). Alolan Dugtrio's back picture (SPR-012: `dugtrio_alola`, look C,
+the owner's pick of Dec 27) is in the game too: do not apply a look to it again.
 
 A move's animation: `uv run tests/play/anim_sheet.py MOVE [MOVE…]` plays each move in a battle and writes a sheet (every
 fourth frame) and a GIF at the game's speed to `tests/play/results/anim/` (not in git). `--user` and `--target` pick the

@@ -34,7 +34,7 @@ Checked in round 2 (tag r2x54, Dec 26):
 - The Desert Ruins, Island Cave and Ancient Tomb doors shut: the Sealed Chamber opens them (8 Badges, Dig on its wall, two Pokémon; any Pokémon offers Dig). The hint is `TXT-014`, the route finder `TLS-054`.
 - "No one is left to send in" in a double battle while Pokémon are alive: the others had fainted, or the line names a second Pokémon of the same kind.
 - "Made it ineffective!": Flash Fire meeting a second fire move. Earthquake "doesn't affect" a wild Glalie: it has Levitate in this hack.
-- "My whole party was at 0 HP and the rival attacked": some were still standing. May's Route 119 fight starts as you walk past, healed or not.
+- "My whole party was at 0 HP and the rival attacked": some were still standing. The rival's Route 119 fight starts as you walk past (and heals the team before it).
 - "Winona, I... I lost!" before Winona is fought: a Gym trainer's defeat line. "Let me borrow your (name)": Emerald's line.
 - Wally's catching lesson: the party reads as a Zigzagoon, and the Pokémon he catches is not yours.
 - A nickname of many A's: the player pressed A on the naming screen.

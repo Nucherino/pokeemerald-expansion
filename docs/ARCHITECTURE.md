@@ -21,8 +21,8 @@ The base is pokeemerald-expansion 1.18.1 (a decompilation of Emerald with modern
 version. The hack's C code is in `app/src/monotype/` (the rules in its `.c` files, the tables they read in `data/`);
 its other new files are named `monotype*`. It changes the base where it must.
 
-- **The type** is a save variable (`VAR_MONOTYPE`), picked on Route 101. Tables in `app/src/monotype/data/` are indexed by
-  it: starters, wild lists per stretch of the road, the legendary. Hooks in the base code ask those tables: wild
+- **The type** is a save variable (`VAR_MONOTYPE`), picked in Birch's speech. Tables in `app/src/monotype/data/` are
+  indexed by it: starters, wild lists per stretch of the road, the legendary. Hooks in the base code ask those tables: wild
   encounters, gift Pokémon, trades, what may stay in the party.
 - **Bosses** keep their type. `sMonotypeBosses` swaps two team slots and shifts levels by the player's type;
   `teams.c` builds the rival's and Wally's teams from what a player of that type could have caught.
@@ -60,7 +60,7 @@ flowchart TD
     W -- no --> X[Dropped, with the reason]
     A --> C[A coder builds it on a branch<br/>and runs the checks for what it touched]
     C --> R[Orchestrator reviews,<br/>runs the full checks for the batch]
-    R --> M[Merged to master<br/>documents updated, ticket done, cost recorded]
+    R --> M[Merged to dev, then master in batches<br/>documents updated, ticket done, cost recorded]
 ```
 
 - **Owner**: the person. Decides what the game should be.
