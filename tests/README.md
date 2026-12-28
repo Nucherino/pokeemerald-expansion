@@ -12,7 +12,7 @@
 
 | Script | What it plays | When to run it | Time |
 |---|---|---|---|
-| `smoke.py` | every type with every starter through the first battle (54 games), and the Pokédex's search results (which way A, B and START lead) | after any change to the game | 1 minute |
+| `smoke.py` | every type with every starter through the first battle (54 games), the summary's header with stray data past its windows, and the Pokédex's search results (which way A, B and START lead) | after any change to the game | 1 minute |
 | `story_check.py -j 4` | every scene of the hack for all 18 types: the mentor, the quest log, the trials, the rival, lost fights, bosses, the road to the League, the credits (watched and skipped; the save file is whole), New Game+. Writes a sheet of text boxes per type to `play/results/story/` (not in git) | after a change to dialogue, scenes or scripts | about 85 minutes here; GitHub plays the 18 types at once |
 | `check_harness.py` | the commands of the script that runs inside mGBA (`agents/mcp/harness.lua`), and that a snapshot taken in the middle of a save does not damage the save file | after changing `harness.lua` | 1 minute |
 | `check_save.py GAME.sav …` | nothing: it reads save files and names the damaged sectors (plain `python3`, no ROM) | when a game says its save is corrupted | a second |

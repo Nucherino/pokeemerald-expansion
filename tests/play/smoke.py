@@ -12,6 +12,8 @@ Zigzagoon with the starter's strongest move. It checks:
   - the starter is the one gMonotypeStarters lists, and has the picked type;
   - the battle is won;
   - the game gets back to the overworld afterwards.
+The first of these games then opens its starter's summary with stray data where a battle's aura leaves it, and
+checks that the header stays clean (UI-029).
 One more game opens the Pokédex, searches, and checks that A and START in the results lead back to them, and
 that B goes from the results to the full list, and only from there out.
 No AI involved: it reads the game's state from memory, so it is fast and repeatable.
@@ -112,11 +114,40 @@ class Case:
         while not done():
             self.step(command, limit)
 
+    def tasks(self) -> set[str]:
+        raw = self.emu.read(self.emu.symbols["gTasks"], 16 * 40)  # struct Task: func, isActive
+        return {self.functions.get(struct.unpack_from("<I", raw, i)[0] & ~1) for i in range(0, len(raw), 40) if raw[i + 4]}
+
     def shot(self, label: str) -> None:
         self.emu.command(f"screenshot {self.emu.folder / 'shots' / label}.png")
 
 
-def run_case(type_name: str, type_index: int, ball: int, expected: str, functions, move_power, aliases) -> str:
+def summary_header(case: Case) -> str:
+    """The summary put its empty window places on screen too, as window 255: 12 bytes far past gWindows. A battle's aura
+    leaves its picture there, which drew stray words over the header (UI-029). Returns "" or what is wrong."""
+    emu, case.frames = case.emu, 0
+    at = emu.symbols["gWindows"] + 255 * 12  # sizeof(struct Window)
+    kept = emu.read(at, 8)
+    emu.write(at, struct.pack("<6BH", 0, 0, 0, 30, 1, 0, 192))  # BG0, the top row, palette 0, tiles from 192 on
+    for i in range(200):  # through Prof. Birch's talk until START opens the menu; mostly B, and A for the Yes he insists on
+        case.step(f"press {'A' if i % 8 == 7 else 'B'} 2 30", 200000)
+        case.step("press START 4 40", 200000)
+        if "Task_ShowStartMenu" in case.tasks():
+            break
+    case.step("press A 4 150")   # POKéMON, the menu's first line before the Pokédex
+    case.step("press A 4 30")    # the starter
+    case.step("press A 4 150")   # SUMMARY
+    case.shot("4-summary")
+    screen_base = (emu.read(0x04000008, 2)[1] & 0x1F) * 0x800  # BG0CNT
+    top = struct.unpack("<30H", emu.read(0x06000000 + screen_base, 60))  # the top row of BG0's map
+    emu.write(at, kept)
+    stray = sum(1 for tile in top if tile & 0x3FF and not tile >> 12)
+    if stray:
+        return f"{stray} stray tiles over the summary's header"
+    return "" if top[0] >> 12 == 6 else f"the summary did not open ({case.screen()})"  # its title, in the text palette
+
+
+def run_case(type_name: str, type_index: int, ball: int, expected: str, functions, move_power, aliases, check_summary=False) -> str:
     emu = gba.launch(f"smoke-{type_name.lower()}-{ball}", str(SAVE))
     case = Case(emu, functions)
     try:
@@ -181,6 +212,8 @@ def run_case(type_name: str, type_index: int, ball: int, expected: str, function
         party = gba.describe_pokemon(emu.read(emu.symbols["gParties"], gba.POKEMON_SIZE), emu.types_of)
         if outcome != 1:
             return f"FAIL battle outcome {outcome} (1 = won) after {turns} turns: {party}"
+        if check_summary and (wrong := summary_header(case)):
+            return f"FAIL {wrong}"
         if turns > LONG_FIGHT_TURNS:
             return f"WARN won, but took {turns} turns: {party}"
         return f"ok   {party} ({turns} turns)"
@@ -196,15 +229,11 @@ def pokedex_search_case(functions) -> str:
     emu = gba.launch("smoke-pokedex-search", str(SAVE))
     case = Case(emu, functions)
 
-    def tasks() -> set[str]:
-        raw = emu.read(emu.symbols["gTasks"], 16 * 40)  # struct Task: func, isActive
-        return {functions.get(struct.unpack_from("<I", raw, i)[0] & ~1) for i in range(0, len(raw), 40) if raw[i + 4]}
-
     def press(button: str, expected: str, after: str) -> None:
         case.step(f"press {button} 4 180")
-        if expected not in tasks():
+        if expected not in case.tasks():
             case.shot("error")
-            found = ", ".join(sorted(t for t in tasks() if t and ("Pok" in t or "Search" in t))) or case.screen()
+            found = ", ".join(sorted(t for t in case.tasks() if t and ("Pok" in t or "Search" in t))) or case.screen()
             raise AssertionError(f"{after}: expected {expected}, got {found}")
 
     try:
@@ -262,7 +291,7 @@ def main() -> None:
     with ThreadPoolExecutor(args.j) as pool:
         # The Pokédex case writes into the save through gMonotypeHarnessInfo; a release build drops that unused table.
         search = pool.submit(pokedex_search_case, functions) if "gMonotypeHarnessInfo" in probe else None
-        results = list(pool.map(lambda c: (c, run_case(*c, functions, move_power, aliases)), cases))
+        results = list(pool.map(lambda c: (c, run_case(*c, functions, move_power, aliases, c == cases[0])), cases))
     failed = 0
     for (type_name, _, ball, species), result in results:
         failed += result.startswith("FAIL")

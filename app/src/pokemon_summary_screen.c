@@ -3458,7 +3458,12 @@ static void PutPageWindowTilemaps(u8 page)
     PutReplaceHint();
 
     for (i = 0; i < ARRAY_COUNT(sMonSummaryScreen->windowIds); i++)
-        PutWindowTilemap(sMonSummaryScreen->windowIds[i]);
+    {
+        // Monotype: not the empty places. Window 255 is whatever lies past gWindows, here the battle aura's canvas,
+        // whose pixels drew stray words over the header after a fight.
+        if (sMonSummaryScreen->windowIds[i] != WINDOW_NONE)
+            PutWindowTilemap(sMonSummaryScreen->windowIds[i]);
+    }
 
     ScheduleBgCopyTilemapToVram(0);
 }
