@@ -18,6 +18,10 @@ done, and commit it with the work. The repository is public: no names, addresses
   its settings as words for this). That commit (`7dcb8a79e5`) went onto `master` by itself and was merged into
   `dev`; the Bug machine was started again from it at 12:06 UTC. (`master`'s copy of this note says every machine
   was refused: only Bug's refusal was seen.)
+  Found by the round: BUG-017, a double battle that froze after a knock-out (base code: the target cursor's blink cut
+  off a foe's knock-out animation and the next status move waited for it for ever). Fixed in `dev` with
+  `tests/play/check_double_ko.py`; in review until the whole check set has run (it is not in the GitHub workflow yet).
+  Seen and left: `BtlController_HandleFaintAnimation` starts each knock-out animation twice.
   A first start at 04:35 UTC (tag `r5e`, weekly mark 0.80) played nothing: the week stood at the mark, the
   orchestrator tried to raise it to 0.90 without the owner, each machine's permission check refused, and all were
   archived (about $5 of the mid model for set-up). The branches `claude/r5e-*` of 15 types hold nothing of use.
