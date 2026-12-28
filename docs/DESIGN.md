@@ -28,9 +28,8 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   the wild one's own evolution (no Lv30 Zigzagoon); the type's own picks evolve instead, as they already did.
   So a catch joins near the team and there is somewhere to train after a loss.
 - No level caps (a cap would hurt players who like to grind): scaled experience is
-  the brake. Before Badge 3 a Pokémon below Lv13, 18 and 25 gets double experience (less grinding for the
-  first three Gyms; `GetMonotypeExp`); there it stops. Roxanne's and Brawly's aces went two levels lower, these limits did not:
-  a team arrives as strong as before. The Exp. Share is a key item, on from the Pokédex scene.
+  the brake, with no early boost (owner, Dec 28: the opening felt too easy). The Exp. Share is a key item, on from the
+  Pokédex scene.
 
 ## Pokémon and moves
 - **Three starters per type**, two early wild kinds per type (Routes 101 to 104, Petalburg Woods, Route 116; three

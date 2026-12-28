@@ -20,3 +20,4 @@ tokens: 0
 ## Log
 - Dec 28, the owner: B. One and a half times instead of double; the levels where it stops stay.
 - Dec 28, the owner, on second thought: no boost at all ("return the exp gain to base emerald instead of 1.5"). The early boost goes; the rest of the experience rules (scaled by level, the Exp. Share) stay.
+- Dec 28, coder: the boost is gone (GetMonotypeExp and its line in battle_script_commands.c removed; the base's function is as the base has it). The test (no extra experience below the ace with no Badge) failed with 1.5 (151 against 101). docs/DESIGN.md with it. showcase/index.html:395 still says "double experience" (the owner's wording). The simulator's levels for Roxanne and Brawly (sim.c, 13 and 18) were set "a level higher for the double experience": numbers left as they are, the comment says so.

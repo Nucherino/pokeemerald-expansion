@@ -318,17 +318,6 @@ static u32 CountBadges(void)
     return badges;
 }
 
-// Less grinding before the first three Gyms: a Pokémon below the next Gym's ace gets double
-// experience until Badge 3. It ends at the ace, so it brings a team level and no further; there is no cap.
-u32 GetMonotypeExp(u32 level, u32 exp)
-{
-    u32 badges = CountBadges();
-
-    if (GetMonotype() == TYPE_NONE || badges >= 3 || level >= sNextAces[badges])
-        return exp;
-    return exp * 2;
-}
-
 // Wild levels follow the team: a wild Pokémon is never more than 4 levels under the party's
 // strongest, up to 2 under the next Gym's ace (the Elite Four's first after Badge 8), or 8 under it for the three
 // Leaders raised later (Winona, Tate and Liza, Juan). A catch joins near the

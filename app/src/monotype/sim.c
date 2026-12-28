@@ -73,7 +73,7 @@ static const u16 sLeagueLevels[][2] =
     {TRAINER_ROXANNE_5, 55}, {TRAINER_BRAWLY_5, 55}, {TRAINER_WATTSON_5, 55}, {TRAINER_FLANNERY_5, 55},
     {TRAINER_NORMAN_5, 55}, {TRAINER_WINONA_5, 55}, {TRAINER_TATE_AND_LIZA_5, 55}, {TRAINER_JUAN_5, 55},
     // Dec 23: the team's average at the first try in 7 to 12 agent runs (12, 17, 24, 30, 32, 40, 48, 53), the first
-    // two a level higher for the double experience before Badge 3.
+    // two a level higher for the double experience there was before Badge 3 then (none now, BAL-022).
     {TRAINER_ROXANNE_1, 13}, {TRAINER_BRAWLY_1, 18}, {TRAINER_WATTSON_1, 24}, {TRAINER_FLANNERY_1, 30},
     {TRAINER_NORMAN_1, 32}, {TRAINER_WINONA_1, 40}, {TRAINER_TATE_AND_LIZA_1, 48}, {TRAINER_JUAN_1, 53},
 };

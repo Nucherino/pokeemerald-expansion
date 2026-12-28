@@ -332,25 +332,24 @@ TEST("Monotype: wild levels follow the team, under the next Gym's ace and under 
     ZeroPlayerPartyMons();
 }
 
-// Less grinding before the first three Gyms, and no cap.
-TEST("Monotype: experience is doubled below the next Gym's ace until Badge 3, never above it")
+// The owner, playing 1.0: the opening felt too easy, so the early boost went (BAL-022). No cap either.
+TEST("Monotype: a Pokémon below the next Gym's ace with no Badge gets no extra experience")
 {
+    void ApplyExperienceMultipliers(s32 *expAmount, enum PartySlot expGetterMonId, enum BattlerId faintedBattler);
+    s32 without = 100, with = 100;
+
     for (u32 i = 0; i < NUM_BADGES; i++)
         FlagClear(FLAG_BADGE01_GET + i);
-    VarSet(VAR_MONOTYPE, TYPE_FIRE);
-    EXPECT_EQ(GetMonotypeExp(12, 100), 200);
-    EXPECT_EQ(GetMonotypeExp(13, 100), 100); // Roxanne's ace
-    FlagSet(FLAG_BADGE01_GET);
-    EXPECT_EQ(GetMonotypeExp(17, 100), 200);
-    EXPECT_EQ(GetMonotypeExp(40, 100), 100);
-    FlagSet(FLAG_BADGE02_GET);
-    FlagSet(FLAG_BADGE03_GET);
-    EXPECT_EQ(GetMonotypeExp(5, 100), 100);
-    FlagClear(FLAG_BADGE01_GET);
-    FlagClear(FLAG_BADGE02_GET);
-    FlagClear(FLAG_BADGE03_GET);
+    ZeroPlayerPartyMons();
+    CreateMon(&gParties[B_TRAINER_PLAYER][0], SPECIES_TORCHIC, 5, 0, OTID_STRUCT_PLAYER_ID);
+    gBattleMons[B_BATTLER_1].level = 5;
     VarSet(VAR_MONOTYPE, TYPE_NONE);
-    EXPECT_EQ(GetMonotypeExp(5, 100), 100);
+    ApplyExperienceMultipliers(&without, PARTY_SLOT_0, B_BATTLER_1);
+    VarSet(VAR_MONOTYPE, TYPE_FIRE);
+    ApplyExperienceMultipliers(&with, PARTY_SLOT_0, B_BATTLER_1);
+    EXPECT_EQ(with, without);
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+    ZeroPlayerPartyMons();
 }
 
 // How many of 400 tries spawn a pick, and whether each one is a species from the list (after evolving).
