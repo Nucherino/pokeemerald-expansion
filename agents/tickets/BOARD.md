@@ -10,6 +10,12 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BUG-017](BUG-017-a-battle-freezes-on-the-opposing-whiscas.md) | bugs | A battle freezes on "The opposing Whiscash used Amnesia!" (Seafloor Cavern, Shelly; Electric game 0 of round 5) | 1 | hard |  |
 | [TLS-087](TLS-087-story-check-the-credits-step-fails-by-ch.md) | tools | Story check: the credits step fails by chance when the game's clock passes midnight | 1 | small |  |
 
+## Approved (1)
+
+| Ticket | Team | Title | Seen | Size | Owner |
+|---|---|---|---|---|---|
+| [BAL-024](BAL-024-the-simulator-s-teams-and-player-match-t.md) | balance | The simulator's teams and player match the real games, early and late | 1 | hard |  |
+
 ## Open (1)
 
 | Ticket | Team | Title | Seen | Size | Owner |
