@@ -53,16 +53,22 @@ Pictures are looked at before the report. Size: normal.
 **Built (coder, Dec 28), branch `claude/BAL-027`.** Scripts in `agents/sim/calibration/` (`agents/sim/README.md`, "`calibration/`");
 the report on the 18 `r5t` files in `agents/results/calibration_r5t/`. No game file, `sim.py`, target or baseline touched.
 
-- Checks: `python3 -m unittest discover -s agents/sim/calibration/tests` 17 passed; `check.py` 1 folder, 0 faults;
+- Checks: `python3 -m unittest discover -s agents/sim/calibration/tests` 24 passed; `check.py` 1 folder, 0 faults;
   `tests/docs_check.py` 32 documents, 0 missing paths; pictures looked at. No ROM build (Python only).
 - Matchups from the grid: 94 strong (67 unsure), 199 neutral (143 unsure), 85 weak (54 unsure).
 - The `r5t` files are the run the owner's tables were made from (all 378 as-played cells equal), and none of their fights
   is at a level against the ace: **no cell has a verdict yet**; all 27-cell tables say "not measured".
-- Not done: controlled runs are tested on made-up rows only (BAL-026 had pushed nothing yet). Check `plan.py`'s flags
-  (`--mode controlled`, `--advice full partial none`, `--delta`, `-n` as teams for each delta) against the real `sim.py`.
-- To settle with BAL-026: `config` must hash only what makes a fight (commit, ROM, shapes, mode, skill, seeds' scheme),
-  not `--types`, `--bosses` or `-n`; else pools across machines stay incomplete and top-ups cannot be added.
-- Choices to confirm: no band for all types together (bands are by matchup); a pool counts the same number of fights
+- Read against BAL-026's `sim.py` at `9b91815d` (controlled rows have `phase` `controlled`; "impossible" rows mark
+  levels no team can stand at, and `plan.py` does not ask for them again). Not done: no real controlled CSV has been
+  read, only made-up rows with those columns, and no `plan.py` line has been run.
+- Settled by the orchestrator and built: `config` hashes only what makes a fight, so machines and top-ups are added;
+  files without it are one configuration named by their tag (`r5t`); the same (config, boss, type, advice, way, delta,
+  pair) twice is one fight, and the report says how many were dropped; all types together gets no verdict; the matchup
+  from the grid is preliminary, and `matchup.py` and `matchups.csv` show beside it what 250 or more new as-played fights
+  a cell say (none today: 50 a cell).
+- Choices to confirm: a pool counts the same number of fights
   of each type; "full" for a real player means the advised Pokémon with their TMs (no real team had that; 9% had all
   the Pokémon).
-- Size of the job: 250 fights in every cell is 823,500 fights, about 25 hours on 18 machines at 0.5 battles a second.
+- Follow-up (orchestrator): `plan.py` plans pooled cells by default (`--by type` as before) and `--first N` a flat pass;
+  `REPORT.md` lists pooled cells first under "Out of band". With nothing fought, on 18 machines at 0.5 fights a second:
+  `--first 40` is 131,760 fights, `--by pool` 522 pooled cells and 132,411 fights, each about 4.1 hours.

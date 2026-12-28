@@ -28,7 +28,10 @@ SHOWN = 30
 
 def side(paths: str, config: str | None, rules, matchups) -> dict:
     """{key: cell} of one configuration."""
-    fights, _ = data.read_fights([paths], rules.level_of)
+    fights, left_out = data.read_fights([paths], rules.level_of)
+    for why in (data.TWICE, data.DISAGREED):
+        if left_out[why]:
+            print(f"{paths}: {left_out[why]:,} rows dropped: {why}", file=sys.stderr)
     if config:
         fights = [f for f in fights if f.config == config]
     if not fights:

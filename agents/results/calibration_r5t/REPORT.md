@@ -8,7 +8,7 @@ Made by `agents/sim/calibration/report.py` from 18 CSV files, 33,300 fights coun
 - **measured**: fights in the files given to this run.
 - **predicted**: none. Nothing here is worked out from other rates.
 - **These files are the run the owner's tables were made from**: all 378 as-played cells are equal. So "now" is the same measurement as "then", not a second one.
-- Configurations: `unrecorded`. Cells of two are never added.
+- Configurations: `r5t`. Cells of two are never added.
 
 ## Out of band, worst first
 
@@ -23,9 +23,11 @@ The corners the owner meant to be extreme: a rate there is no fault while it is 
 | strong · full advice · at ace level | 95–100 | not measured | not measured |
 | weak · no advice · 3-4 below | 0–10 | not measured | not measured |
 
-## Matchups
+## Matchups (preliminary)
 
-From the historical grid: of 378 boss × type cells 94 strong (67 unsure), 199 neutral (143 unsure), 85 weak (54 unsure). Unsure: the cell's 50-fight interval reaches across the 10-point line.
+From the historical grid, the classes the bands are read with: of 378 boss × type cells 94 strong (67 unsure), 199 neutral (143 unsure), 85 weak (54 unsure). Unsure: the cell's 50-fight interval reaches across the 10-point line.
+
+No cell has been read again: that takes 250 or more as-played fights for the boss and type, and all 18 types of the boss.
 
 ## As players arrived, all types (no band applies)
 
@@ -75,7 +77,7 @@ Cells have 50 fights each: read the intervals.
 
 ## Files
 
-`report.csv` and `report.json` (every cell), `dashboard.csv`, `TABLES.md` (the 27 cells for each boss).
+`report.csv` and `report.json` (every cell), `dashboard.csv`, `matchups.csv`, `TABLES.md` (the 27 cells for each boss).
 - As played · levels players arrived with: [PNG](heatmap_as_played_arrived.png), [SVG](heatmap_as_played_arrived.svg)
 - Full advice · levels players arrived with: [PNG](heatmap_full_arrived.png), [SVG](heatmap_full_arrived.svg)
 - No advice · levels players arrived with: [PNG](heatmap_none_arrived.png), [SVG](heatmap_none_arrived.svg)

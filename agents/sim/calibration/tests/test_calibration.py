@@ -7,7 +7,7 @@ import contextlib
 import csv
 import importlib.util
 import io
-import shutil
+import math
 import sys
 import tempfile
 import unittest
@@ -25,6 +25,7 @@ import plan  # noqa: E402
 import report  # noqa: E402
 import stats  # noqa: E402
 import targets  # noqa: E402
+import writing  # noqa: E402
 
 FIXTURE = HERE / "TEST_FIXTURE_made_up_controlled.csv"
 RULES = targets.load()
@@ -94,15 +95,30 @@ class Rules(unittest.TestCase):
         self.assertEqual(MATCHUPS["ROXANNE_1", "FIRE"], ("weak", False))
         self.assertEqual(MATCHUPS["ROXANNE_1", "NORMAL"], ("strong", False))
 
+    def test_matchups_read_again(self):
+        def boss_fights(fire, fights_each):
+            return [f for t in data.TYPES
+                    for f in fights("ROXANNE_1", t, "as_played", "arrived", fire if t == "FIRE" else 125, fights_each, "new", None)]
+        again, unread = matchup.reread(boss_fights(225, 250), RULES)
+        self.assertEqual((len(again), unread), (18, 0))
+        self.assertEqual(again["ROXANNE_1", "FIRE"][0]["matchup"], "strong")  # 90% against about 52%
+        self.assertEqual(MATCHUPS["ROXANNE_1", "FIRE"][0], "weak")  # the preliminary class is not touched
+        self.assertEqual(matchup.reread(boss_fights(125, 200), RULES), ({}, 0))  # under 250 fights
+        lacking = [f for f in boss_fights(225, 250) if f.type != "ICE"]
+        self.assertEqual(matchup.reread(lacking, RULES), ({}, 17))
+
     def test_the_owners_tables(self):
         self.assertEqual(check.baseline(), [])
 
 
 class Reading(unittest.TestCase):
     def test_fixture(self):
-        found, left_out = data.read_fights([FIXTURE], RULES.level_of)
+        impossible = set()
+        found, left_out = data.read_fights([FIXTURE], RULES.level_of, impossible)
         self.assertEqual(len(found), 13)
-        self.assertEqual(sum(left_out.values()), 4, left_out)
+        self.assertEqual((sum(left_out.values()), left_out[data.TWICE]), (6, 1), left_out)
+        self.assertEqual(impossible, {("ROXANNE_1", "GHOST", "none", -3), ("ROXANNE_1", "GHOST", "none", -4)})
+        self.assertEqual(C.no_step(impossible, RULES), {("ROXANNE_1", "GHOST", "none", "below_3_4")})
         self.assertEqual({f.level for f in found}, {"at", "below_1_2", "below_3_4", "over"})
 
     def test_played_files(self):
@@ -115,9 +131,34 @@ class Reading(unittest.TestCase):
             self.assertEqual([(f.advice, f.level) for f in found],
                              [("full", "arrived"), ("none", "arrived"), ("as_played", "arrived"), ("as_played", "arrived")])
             self.assertEqual(sum(left_out.values()), 2)
-            two = Path(folder) / "two.csv"
-            shutil.copy(one, two)  # two runs that don't say which they are: not to be added
-            self.assertRaises(ValueError, data.read_fights, [one, two], RULES.level_of)
+            self.assertEqual({f.config for f in found}, {"one"})
+
+    def test_files_without_a_config_are_named_by_their_tag(self):
+        with tempfile.TemporaryDirectory() as folder:
+            head = "phase,type,boss,advice,outcome,seed\n"
+            names = ("sim_r5b_FIRE.csv", "sim_r5t_FIRE.csv", "sim_r5t_WATER.csv", "again/sim_r5t_FIRE.csv")
+            (Path(folder) / "again").mkdir()
+            for name in names:
+                (Path(folder) / name).write_text(head + f"sample,{name.split('_')[-1][:-4]},ROXANNE_1,played,won,1\n")
+            found, left_out = data.read_fights([Path(folder) / n for n in names], RULES.level_of)
+            self.assertEqual(sorted((f.config, f.type) for f in found), [("r5b", "FIRE"), ("r5t", "FIRE"), ("r5t", "WATER")])
+            self.assertEqual(left_out[data.TWICE], 1)
+
+    def test_a_pair_is_one_fight(self):
+        with tempfile.TemporaryDirectory() as folder:
+            head = "phase,type,boss,advice,advice_way,mode,delta,config,pair,seed,battle_seed,shape,outcome\n"
+            row = lambda advice, way, delta, pair, seed, outcome, config="c": (
+                f"sample,FIRE,ROXANNE_1,{advice},{way},controlled,{delta},{config},{pair},{seed},{seed},x,{outcome}\n")
+            one, two = Path(folder) / "machine.csv", Path(folder) / "topup.csv"
+            one.write_text(head + row("full", "", 0, 1, 10, "won") + row("full", "", 0, 2, 11, "lost"))
+            # pair 1 again (same outcome), pair 2 with another; then fights that are not the same: a new pair, another
+            # step, another advice, another way, another configuration.
+            two.write_text(head + row("full", "", 0, 1, 99, "won") + row("full", "", 0, 2, 11, "won") + row("full", "", 0, 3, 12, "won")
+                           + row("full", "", -1, 1, 10, "won") + row("none", "", 0, 1, 10, "won") + row("partial", "mons", 0, 1, 10, "won")
+                           + row("partial", "tms", 0, 1, 10, "won") + row("full", "", 0, 1, 10, "won", "d"))
+            found, left_out = data.read_fights([one, two], RULES.level_of)
+            self.assertEqual(len(found), 8)
+            self.assertEqual((left_out[data.TWICE], left_out[data.DISAGREED]), (1, 1))
 
 
 class Cells(unittest.TestCase):
@@ -147,7 +188,22 @@ class Cells(unittest.TestCase):
         self.assertEqual(len(empty), (len(data.STORY) + 1) * 27)
         self.assertTrue(all(c.rate is None and c.fights is None for c in empty))
         route103 = [c for c in empty if c.boss == "BRENDAN_ROUTE_103_MUDKIP" and c.advice != "none"]
-        self.assertEqual({c.status for c in route103}, {C.NO_ADVICE})
+        self.assertEqual({c.status for c in route103}, {C.NO_CELL})
+
+    def test_a_level_that_cannot_exist(self):
+        cells = C.build([], RULES, MATCHUPS, {("ROXANNE_1", "GHOST", "none", -3), ("ROXANNE_1", "GHOST", "none", -4)})
+        self.assertEqual(find(cells, boss="ROXANNE_1", type="GHOST", advice="none", level="below_3_4").status, C.NO_CELL)
+        group = MATCHUPS["ROXANNE_1", "GHOST"][0]  # its pool does not wait for it
+        others = [t for t in data.TYPES if MATCHUPS["ROXANNE_1", t][0] == group and t != "GHOST"]
+        some = [f for t in others for f in fights("ROXANNE_1", t, "none", "below_3_4", 5, 10, delta=-3)]
+        gone = C.no_step({("ROXANNE_1", "GHOST", "none", d) for d in (-3, -4)}, RULES)
+        pool = find(C.measured(some, MATCHUPS, RULES, gone), boss="ROXANNE_1", type=C.ALL, matchup=group)
+        self.assertNotEqual(pool.status, C.INCOMPLETE)
+        only_three = {("ROXANNE_1", "FIRE", "none", -4)}
+        units, _ = plan.by_type([], RULES, 1000, ["ROXANNE_1"], ["FIRE"], only_three)
+        self.assertEqual([u[4:6] for u in units if u[2:4] == ("below_3_4", "none")], [(250, (-3,))])
+        units, _ = plan.by_type([], RULES, 1000, ["ROXANNE_1"], ["FIRE"], only_three | {("ROXANNE_1", "FIRE", "none", -3)})
+        self.assertFalse([u for u in units if u[2:4] == ("below_3_4", "none")])
 
     def test_historical_blanks(self):
         old = C.historical(MATCHUPS, RULES)
@@ -180,7 +236,7 @@ class Scripts(unittest.TestCase):
             self.assertIn("heatmap_partial_below_1_2.png", made)
             self.assertNotIn("heatmap_partial_at.png", made)  # nothing measured there
 
-    def test_plan(self):
+    def test_plan_by_type(self):
         band = RULES.band("weak", "none", "at")
         cell = lambda wins, total: C.judge(C.Cell(C.MEASURED, "aaaa", "ROXANNE_1", "FIRE", "weak", False, "none", "at",
                                                   fights=total, wins=wins), RULES)
@@ -190,12 +246,59 @@ class Scripts(unittest.TestCase):
         self.assertEqual(plan.wanted(cell(25, 250), 1000, 250, 1000), 0)  # below, for sure
         self.assertEqual(plan.wanted(cell(380, 1000), 1000, 250, 1000), 0)  # at the limit
         self.assertEqual(plan.wanted(cell(380, 1000), 5000, 250, 1000), 5000)
-        units, stuck = plan.needs([], RULES, 1000, ["ROXANNE_1", "BRENDAN_ROUTE_103_MUDKIP"], ["FIRE"])
+        units, stuck = plan.by_type([], RULES, 1000, ["ROXANNE_1", "BRENDAN_ROUTE_103_MUDKIP"], ["FIRE"])
+        self.assertIn("--mode controlled", "\n".join(plan.commands(RULES, units, 1)))
         self.assertEqual(len(units), 9 + 3)  # before Roxanne there is no advice to follow
         self.assertEqual({u[4] for u in units}, {250, 125})  # a step of two levels: half the teams at each
         self.assertEqual(sum(len(part) for part in plan.split(units, 5)), 12)
         lines = plan.commands(RULES, units, 1)
         self.assertIn("--delta -3 -4 -n 125", "\n".join(lines))
+
+    def test_plan_by_pool(self):
+        weak = [t for t in data.TYPES if MATCHUPS["ROXANNE_1", t][0] == "weak"]
+        share = math.ceil(250 / len(weak))
+        units, pools, stuck = plan.by_pool([], MATCHUPS, RULES, 1000, ["ROXANNE_1"], data.TYPES)
+        self.assertEqual((pools, stuck), (27, 0))
+        mine = [u for u in units if u[1:4] == ("ROXANNE_1", "at", "none") and u[0] in weak]
+        self.assertEqual({(u[0], u[4], u[6]) for u in mine}, {(t, share, share) for t in weak})
+        half = next(u for u in units if u[0] == weak[0] and u[2:4] == ("below_1_2", "none"))
+        self.assertEqual((half[4], half[5], half[6]), (math.ceil(share / 2), (-1, -2), 2 * math.ceil(share / 2)))
+        # A pool is judged as cells.py counts it: here 38% with its interval across the edge at 40, so it goes to 1,000.
+        def fought(wins, each):
+            return C.measured([f for t in weak for f in fights("ROXANNE_1", t, "none", "at", wins, each)], MATCHUPS, RULES)
+        at = lambda found: [u for u in plan.by_pool(found, MATCHUPS, RULES, 1000, ["ROXANNE_1"], data.TYPES)[0]
+                            if u[1:4] == ("ROXANNE_1", "at", "none") and u[0] in weak]
+        found = fought(19, 50)
+        self.assertEqual(find(found, boss="ROXANNE_1", type=C.ALL, matchup="weak").status, stats.UNSURE)
+        self.assertEqual({u[6] for u in at(found)}, {math.ceil(1000 / len(weak)) - 50})
+        self.assertEqual(at(fought(5, 50)), [])  # 10%: below, for sure
+        # One type lacking: the pool is not measured, and only that type has fights to catch up on.
+        lacking = C.measured([f for t in weak[1:] for f in fights("ROXANNE_1", t, "none", "at", 25, 250)], MATCHUPS, RULES)
+        self.assertEqual([(u[0], u[6]) for u in at(lacking)], [(weak[0], share)])
+        only, _, _ = plan.by_pool([], MATCHUPS, RULES, 1000, ["ROXANNE_1"], [weak[0]])
+        self.assertEqual({u[0] for u in only}, {weak[0]})
+
+    def test_first_pass(self):
+        units = plan.first_pass(RULES, 40, data.STORY, data.TYPES)
+        self.assertEqual(len(units), (21 * 9 - 6) * 18)  # before Roxanne there is only "no advice"
+        self.assertEqual({(u[2], u[4], len(u[5])) for u in units}, {("at", 40, 1), ("below_1_2", 20, 2), ("below_3_4", 20, 2)})
+        self.assertEqual(sum(u[6] for u in units), 40 * len(units))
+        with contextlib.redirect_stdout(io.StringIO()) as printed:
+            plan.main(["--first", "40", "--machines", "18"])
+        self.assertIn(f"{40 * len(units):,} fights", printed.getvalue())
+        self.assertIn("# machine 18:", printed.getvalue())
+        named = plan.commands(RULES, [u for u in units if u[0] in ("NORMAL", "FIRE")], 3, "r/c_{type}.csv")
+        self.assertEqual({line.split("--out ")[1].split()[0] for line in named}, {"r/c_NORMAL.csv", "r/c_FIRE.csv"})
+        for line in named:
+            self.assertEqual(line.split("--types ")[1].split()[1], "--advice")  # one type a line, into its file
+
+    def test_report_lists_pools_first(self):
+        found = [f for t in data.TYPES for f in fights("ROXANNE_1", t, "none", "at", 5, 250)]
+        cells = C.build(found, RULES, MATCHUPS)
+        lines = "\n".join(writing.out_of_band([c for c in cells if c.source == C.MEASURED and c.fights and c.band], RULES))
+        self.assertLess(lines.index("### Pooled cells"), lines.index("all weak types"))
+        self.assertLess(lines.index("all weak types"), lines.index("### Boss x type cells"))
+        self.assertIn("Roxanne · Normal (strong", lines[lines.index("### Boss x type cells"):])
 
     def test_compare(self):
         weak = ("ROXANNE_1", "FIRE", "none", "at")  # band 40 to 55

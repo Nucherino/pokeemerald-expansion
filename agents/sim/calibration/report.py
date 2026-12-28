@@ -7,12 +7,11 @@
     uv run agents/sim/calibration/report.py CSV… --out DIR [--config HASH] [--no-pictures]
 
 CSV is sim.py's output: files, folders or quoted globs. DIR gets report.csv and report.json (a row a cell),
-dashboard.csv, TABLES.md (the 27-cell tables), REPORT.md and the pictures, PNG and SVG. --config reads only one
+dashboard.csv, matchups.csv, TABLES.md (the 27-cell tables), REPORT.md and the pictures, PNG and SVG. --config reads only one
 configuration's fights. A cell nothing measured says "not measured". The same input gives the same files.
 """
 import argparse
 import sys
-from collections import Counter
 from pathlib import Path
 
 import cells as C
@@ -53,7 +52,7 @@ def squares(now: dict, advice: str, level: str, bosses: list, few: int) -> tuple
             found = now.get(key, [])
             if len(found) > 1:
                 square = Square(word=f"x{len(found)}")
-            elif not found and boss != C.ALL and not C.exists(boss, advice):
+            elif (found and found[0].status == C.NO_CELL) or (not found and boss != C.ALL and not C.exists(boss, advice)):
                 square = Square(word="n/a")
             elif not found or found[0].status == C.INCOMPLETE:
                 square = Square()
@@ -117,7 +116,8 @@ def main(argv: list | None = None) -> None:
     rules = targets.load()
     try:
         inputs = data.expand(args.csv)
-        fights, left_out = data.read_fights(inputs, rules.level_of)
+        impossible = set()
+        fights, left_out = data.read_fights(inputs, rules.level_of, impossible)
     except (ValueError, FileNotFoundError) as error:
         sys.exit(str(error))
     if args.config:
@@ -125,19 +125,20 @@ def main(argv: list | None = None) -> None:
     if not fights:
         sys.exit("no fight to count in these files")
     matchups = matchup.from_baseline()
-    cells = C.build(fights, rules, matchups)
+    cells = C.build(fights, rules, matchups, impossible)
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
     for old in [*out.glob("heatmap_*"), *out.glob("difficulty_*")]:  # a picture of an earlier run is not this run's
         old.unlink()
+    reread, unread = matchup.reread(fights, rules)
     facts = {"inputs": [relative(p) for p in inputs], "fights": len(fights), "left_out": dict(left_out),
              "configs": sorted({f.config for f in fights}), "same_as_baseline": same_as_baseline(cells),
-             "cells": len(matchups), "matchups": Counter(k for k, _ in matchups.values()),
-             "unsure": Counter(k for k, u in matchups.values() if u)}
+             "matchups": matchups, "reread": reread, "unread": unread}
     pictures = [] if args.no_pictures else draw(out, cells, rules)
     writing.long_tables(out, cells, facts["inputs"], args.config)
     writing.dashboard(out, cells, rules)
     writing.tables(out, cells, rules)
+    writing.matchups_table(out, matchups, reread)
     writing.report(out, cells, rules, facts, pictures)
     print(f"{len(fights):,} fights, {len(cells):,} rows, {len(pictures)} pictures -> {out}")
 

@@ -1,10 +1,13 @@
 """Reads what the reports are made of: the owner's baseline tables, the simulator's CSVs and the real first tries.
 
-A simulated fight keeps its source file's `config`, and fights of two configurations are never added together
-(cells.py). Nothing here computes a rate. A column a file does not have is left unknown, never given a value.
+A simulated fight keeps its row's `config` (a hash of what makes a fight, the same on every machine and top-up), and
+fights of two configurations are never added together (cells.py). A file from before the column is one configuration
+named by its file tag: sim_r5t_FIRE.csv is "r5t". Nothing here computes a rate. A column a file does not have is left
+unknown, never given a value.
 """
 import csv
 import glob
+import re
 from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
@@ -34,7 +37,7 @@ NO_ADVICE_EXISTS = ("BRENDAN_ROUTE_103_MUDKIP",)
 PLAYED_ADVICE = {"on": "full", "off": "none", "played": "as_played", "-": "as_played",
                  "full": "full", "partial": "partial", "none": "none"}
 ARRIVED = "arrived"  # the level of a fight that was not placed against the ace: the levels real players arrived with
-UNRECORDED = "unrecorded"  # the config of a file from before the column
+TWICE, DISAGREED = "the same fight twice (kept once)", "the same fight twice with another outcome (the first kept)"
 
 
 def label(boss: str) -> str:
@@ -120,16 +123,23 @@ def expand(paths) -> list[Path]:
     return out
 
 
-def read_fights(paths, level_of=None) -> tuple[list[Fight], Counter]:
+def file_tag(path: Path) -> str:
+    """The configuration of a file without the column: the word after "sim_", else the whole name."""
+    found = re.match(r"sim_([^_]+)", path.stem)
+    return found[1] if found else "_".join(path.stem.split())
+
+
+def read_fights(paths, level_of=None, impossible: set | None = None) -> tuple[list[Fight], Counter]:
     """(the fights the reports count, {why a row was left out: how many}).
 
-    Counted: a sampled team's one fight, average hands, won, lost or drew. level_of(delta) names a controlled
-    fight's level step (targets.py's, by default). A run without the `mode` column is a played one."""
+    Counted: a sampled or controlled team's one fight, average hands, won, lost or drew. level_of(delta) names a
+    controlled fight's level step (targets.py's, by default). A run without the `mode` column is a played one.
+    A controlled row "impossible" (no team can stand that far below the ace) is no fight: (boss, type, advice, delta)
+    goes into `impossible`, if given."""
     if level_of is None:
         import targets
         level_of = targets.load().level_of
-    fights, left_out, seen = [], Counter(), set()
-    unrecorded = {}  # cell -> the file that holds it, for files without a config
+    fights, left_out, seen = [], Counter(), {}  # seen: what makes a fight the same one -> its outcome
     for path in expand(paths):
         with open(path, newline="") as file:
             reader = csv.DictReader(file)
@@ -137,13 +147,13 @@ def read_fights(paths, level_of=None) -> tuple[list[Fight], Counter]:
             if not needed <= set(reader.fieldnames or ()):
                 raise ValueError(f"{path}: not a simulator CSV (no column {', '.join(sorted(needed - set(reader.fieldnames or ())))})")
             for row in reader:
-                if row["phase"] != "sample":  # best and worst teams fought again, and replays of real teams
+                if row["phase"] not in ("sample", "controlled"):  # best and worst teams fought again, replays of real teams
                     left_out["not a sampled team's first fight"] += 1
                     continue
                 if row.get("skill", "average") not in ("", "average"):
                     left_out["not average hands"] += 1
                     continue
-                if row["outcome"] not in ("won", "lost", "drew"):
+                if row["outcome"] not in ("won", "lost", "drew", "impossible"):
                     left_out["no result (a timeout or a fault)"] += 1
                     continue
                 delta = None
@@ -163,19 +173,20 @@ def read_fights(paths, level_of=None) -> tuple[list[Fight], Counter]:
                 if advice is None:
                     left_out["after a loss, or an unknown advice"] += 1
                     continue
-                config = (row.get("config") or "").strip() or UNRECORDED
-                if config == UNRECORDED:
-                    cell = (row["boss"], row["type"], advice, level)
-                    if unrecorded.setdefault(cell, path) != path:
-                        raise ValueError(f"{unrecorded[cell]} and {path} both hold {cell} and neither names its configuration: "
-                                         "they may be two runs, so give only one of them")
-                # The same team, dice and settings twice is one fight that was written twice, not two.
-                key = (config, row["boss"], row["type"], advice, row.get("advice_way") or "", delta, row.get("seed"),
-                       row.get("battle_seed"), row.get("shape"), row.get("level"), row.get("pair") or "")
-                if row.get("seed") and key in seen:
-                    left_out["the same fight twice"] += 1
+                if row["outcome"] == "impossible":
+                    left_out["a level no team can stand at (impossible)"] += 1
+                    if impossible is not None and delta is not None:
+                        impossible.add((row["boss"], row["type"], advice, delta))
                     continue
-                seen.add(key)
+                config = (row.get("config") or "").strip() or file_tag(path)
+                # A pair number is one team and seed, however many were asked for. Without it: the team, dice and level.
+                same = (row.get("pair"),) if row.get("pair") else tuple(row.get(k) for k in ("seed", "battle_seed", "shape", "level"))
+                key = (config, row["boss"], row["type"], advice, row.get("advice_way") or "", delta, *same)
+                if row.get("pair") or row.get("seed"):
+                    if key in seen:
+                        left_out[TWICE if seen[key] == row["outcome"] else DISAGREED] += 1
+                        continue
+                    seen[key] = row["outcome"]
                 fights.append(Fight(row["boss"], row["type"], advice, level, row["outcome"] == "won", config, delta,
                                     (row.get("advice_way") or "") if advice == "partial" else ""))
     return fights, left_out

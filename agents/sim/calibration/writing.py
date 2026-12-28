@@ -106,13 +106,53 @@ def dashboard(out, cells: list, rules: targets.Targets):
                     for advice in DASHBOARD_ADVICE:
                         cell = mine[advice]
                         if cell is None:
-                            row += ["", "", "", "", "", stats.UNMEASURED if C.exists(boss, advice) else C.NO_ADVICE]
+                            none = next((c.status for c in now.get(key(advice), []) if not c.config),
+                                        stats.UNMEASURED if C.exists(boss, advice) else C.NO_CELL)
+                            row += ["", "", "", "", "", none]
                         else:
                             row += [two(cell.rate), cell.fights, two(cell.low), two(cell.high), two(cell.distance), cell.status]
                     rows.append(row)
     with open(out / "dashboard.csv", "w", newline="") as file:
         writer = csv.writer(file, lineterminator="\n")
         writer.writerows([header, *rows])
+
+
+# -- matchups.csv: the preliminary class beside the one read again --
+
+def matchups_table(out, matchups: dict, reread: dict):
+    header = ["boss", "type", "preliminary", "preliminary_unsure", "config", "as_played_fights", "rate", "all_types_rate",
+              "reread", "reread_unsure", "differs"]
+    rows = []
+    for (boss, type_name), (kind, unsure) in matchups.items():
+        first = [data.label(boss), type_name, kind, "yes" if unsure else ""]
+        for r in reread.get((boss, type_name), [None]):
+            rows.append(first + ([""] * 7 if r is None else [r["config"], r["fights"], round(r["rate"], 2), round(r["over_all"], 2), r["matchup"],
+                                                             "yes" if r["unsure"] else "", "yes" if r["matchup"] != kind else ""]))
+    with open(out / "matchups.csv", "w", newline="") as file:
+        writer = csv.writer(file, lineterminator="\n")
+        writer.writerows([header, *rows])
+
+
+def matchup_lines(matchups: dict, reread: dict, unread: int, points: int) -> list:
+    count, unsure = Counter(k for k, _ in matchups.values()), Counter(k for k, u in matchups.values() if u)
+    out = ["", "## Matchups (preliminary)", "",
+           f"From the historical grid, the classes the bands are read with: of {len(matchups)} boss × type cells " + ", ".join(
+               f"{count[g]} {g} ({unsure[g]} unsure)" for g in targets.MATCHUPS) +
+           f". Unsure: the cell's 50-fight interval reaches across the {points}-point line.", ""]
+    changed = [[f"{data.label(boss)} · {type_name.capitalize()}", matchups[boss, type_name][0],
+                r["matchup"] + (" (unsure)" if r["unsure"] else ""), f"{whole(r['rate'])} of {r['fights']}", whole(r["over_all"])]
+               for (boss, type_name), readings in reread.items() for r in readings if r["matchup"] != matchups[boss, type_name][0]]
+    if not reread:
+        out.append("No cell has been read again: that takes 250 or more as-played fights for the boss and type, and all 18 types "
+                   "of the boss.")
+    else:
+        out.append(f"{len(reread)} cells were read again from 250 or more as-played fights; {len(changed)} readings differ. The bands "
+                   "are still read with the preliminary class; both are in `matchups.csv`.")
+        if changed:
+            out += ["", *table(["cell", "preliminary", "read again", "rate", "all types"], changed)]
+    if unread:
+        out.append(f"{unread} cells have the fights but not every type of their boss.")
+    return out
 
 
 # -- TABLES.md: the 27-cell tables --
@@ -137,7 +177,7 @@ def tables(out, cells: list, rules: targets.Targets):
                 for level in rules.steps:
                     found = now.get((boss, C.ALL, group, advice, level), [])
                     row.append(f"{shown(found)} [{band_words(rules.band(group, advice, level))}]")
-                row.append(shown(now.get((boss, C.ALL, group, advice, data.ARRIVED), [])) if C.exists(boss, advice) else C.NO_ADVICE)
+                row.append(shown(now.get((boss, C.ALL, group, advice, data.ARRIVED), [])) if C.exists(boss, advice) else C.NO_CELL)
                 rows.append(row)
         lines += table(["matchup · advice", *steps, "As players arrived (no band)"], rows)
         played = [f"{group} {shown(now.get((boss, C.ALL, group, 'as_played', data.ARRIVED), []))}" for group in (C.ALL, *targets.MATCHUPS)]
@@ -152,6 +192,26 @@ def place(cell: C.Cell, rules: targets.Targets) -> str:
     kind = cell.type.capitalize() if cell.type != C.ALL else f"all {cell.matchup} types" if cell.matchup != C.ALL else "all types"
     matchup = f" ({cell.matchup}{', unsure' if cell.unsure else ''})" if cell.type != C.ALL and cell.matchup else ""
     return f"{boss} · {kind}{matchup} · {ADVICE_WORDS[cell.advice]} · {rules.labels[cell.level].lower()}"
+
+
+def out_of_band(banded: list, rules: targets.Targets) -> list:
+    """The pooled cells first, which the bands are for; then the boss x type cells. Both furthest out first."""
+    lines = []
+    for title, kind, pooled in (("### Pooled cells (boss or all bosses, matchup class, advice, level)", "pooled cells", True),
+                                ("### Boss x type cells, the breakdown", "boss x type cells", False)):
+        own = [c for c in banded if (c.type == C.ALL) == pooled]
+        status = Counter(c.status for c in own)
+        out = sorted((c for c in own if c.status in (stats.BELOW, stats.ABOVE)),
+                     key=lambda c: (-abs(c.distance), c.boss, c.type, c.matchup, c.advice, c.level, c.config))
+        lines += [title, "", f"Of {len(own):,} measured {kind} with a band: {status[stats.WITHIN]} within, {status[stats.BELOW]} below, "
+                             f"{status[stats.ABOVE]} above, {status[stats.UNSURE]} too few fights to say, {status[C.INCOMPLETE]} incomplete.", ""]
+        if out:
+            lines += table(["cell", "rate", "band", "points"],
+                           [[place(c, rules), measure(c), band_words(c.band), f"{c.distance:+.0f}"] for c in out[:WORST]])
+            if len(out) > WORST:
+                lines += ["", f"{len(out) - WORST} more in `report.csv`."]
+            lines.append("")
+    return lines[:-1] if lines[-1] == "" else lines
 
 
 def report(out, cells: list, rules: targets.Targets, facts: dict, pictures: list):
@@ -175,21 +235,12 @@ def report(out, cells: list, rules: targets.Targets, facts: dict, pictures: list
     for why, n in sorted(facts["left_out"].items()):
         lines.append(f"- {n:,} rows left out: {why}.")
     lines += ["", "## Out of band, worst first", ""]
-    out_of_band = sorted((c for c in banded if c.status in (stats.BELOW, stats.ABOVE)),
-                         key=lambda c: (-abs(c.distance), c.boss, c.type, c.matchup, c.advice, c.level, c.config))
     status = Counter(c.status for c in banded)
     if not banded:
         lines.append("**Nothing has been measured against a band yet.** A band belongs to a level against the boss's ace, and these "
                      "fights were at the levels players arrived with. All the cells with a band are \"not measured\" (`TABLES.md`).")
     else:
-        lines.append(f"Of {len(banded):,} measured cells with a band (types and pools): {status[stats.WITHIN]} within, "
-                     f"{status[stats.BELOW]} below, {status[stats.ABOVE]} above, {status[stats.UNSURE]} too few fights to say, "
-                     f"{status[C.INCOMPLETE]} incomplete.")
-        if out_of_band:
-            lines += ["", *table(["cell", "rate", "band", "points"],
-                                 [[place(c, rules), measure(c), band_words(c.band), f"{c.distance:+.0f}"] for c in out_of_band[:WORST]])]
-            if len(out_of_band) > WORST:
-                lines += ["", f"{len(out_of_band) - WORST} more in `report.csv`."]
+        lines += out_of_band(banded, rules)
     lines += ["", "## Intended extremes", "",
               "The corners the owner meant to be extreme: a rate there is no fault while it is in its band.", ""]
     corners = [(group, advice, level) for level in rules.steps for group in targets.MATCHUPS for advice in targets.ADVICE
@@ -203,18 +254,14 @@ def report(out, cells: list, rules: targets.Targets, facts: dict, pictures: list
                      shown(pooled), ", ".join(f"{n} {s}" for s, n in sorted(count.items())) or stats.UNMEASURED])
     lines += table(["corner", "band", "all bosses", "boss × type cells"], rows)
 
-    lines += ["", "## Matchups", "",
-              f"From the historical grid: of {facts['cells']} boss × type cells " + ", ".join(
-                  f"{facts['matchups'][g]} {g} ({facts['unsure'][g]} unsure)" for g in targets.MATCHUPS) +
-              f". Unsure: the cell's 50-fight interval reaches across the {rules.points}-point line."]
-
+    lines += matchup_lines(facts["matchups"], facts["reread"], facts["unread"], rules.points)
     lines += ["", "## As players arrived, all types (no band applies)", "",
               "Real: the players' first tries. Then: the historical tables. Now, full and none: measured. "
               "No partial advice has been fought at these levels unless a number stands there.", ""]
     rows = []
     for boss in (*data.STORY, C.ALL):
         old = lambda advice: shown_old(then.get((boss, C.ALL, C.ALL, advice, data.ARRIVED), []))
-        new = lambda advice: (C.NO_ADVICE if not C.exists(boss, advice) else shown(now.get((boss, C.ALL, C.ALL, advice, data.ARRIVED), [])))
+        new = lambda advice: (C.NO_CELL if not C.exists(boss, advice) else shown(now.get((boss, C.ALL, C.ALL, advice, data.ARRIVED), [])))
         name = "All bosses" if boss == C.ALL else data.label(boss)
         rows.append([name, old("real"), old("as_played"), new("as_played"), new("full"), new("partial"), new("none")])
     lines += table(["boss", "real", "as played then", "as played now", "full", "partial", "none"], rows)
@@ -230,7 +277,8 @@ def report(out, cells: list, rules: targets.Targets, facts: dict, pictures: list
     if any(c.left_out for c in found):
         lines += ["", "A pool counts as many fights of each type as its least-fought one has; `left_out` in `report.csv` says how many "
                       "that sets aside."]
-    lines += ["", "## Files", "", "`report.csv` and `report.json` (every cell), `dashboard.csv`, `TABLES.md` (the 27 cells for each boss)."]
+    lines += ["", "## Files", "", "`report.csv` and `report.json` (every cell), `dashboard.csv`, `matchups.csv`, `TABLES.md` (the 27 cells "
+                                  "for each boss)."]
     for name, words in pictures:
         lines.append(f"- {words}: [PNG]({name}.png), [SVG]({name}.svg)")
     (out / "REPORT.md").write_text("\n".join(lines) + "\n")

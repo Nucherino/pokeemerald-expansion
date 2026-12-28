@@ -19,7 +19,7 @@ MEASURED, HISTORICAL, PREDICTED = "measured", "historical", "predicted"
 SOURCES = (HISTORICAL, MEASURED, PREDICTED)
 BASELINE = "baseline_r5t"  # the config of the owner's own tables
 ALL = "all"
-NO_BAND, INCOMPLETE, NO_ADVICE, NO_TYPE = "no band", "incomplete", "does not exist", "no type in this class"
+NO_BAND, INCOMPLETE, NO_CELL, NO_TYPE = "no band", "incomplete", "does not exist", "no type in this class"
 
 
 @dataclass
@@ -78,12 +78,22 @@ def exists(boss: str, advice: str) -> bool:
     return not (boss in data.NO_ADVICE_EXISTS and advice in ("full", "partial"))
 
 
-def members(boss: str, type_name: str, group: str, advice: str, matchups: dict) -> list:
-    """The (boss, type) cells a pool is made of."""
+def no_step(impossible: set, rules: targets.Targets) -> set:
+    """(boss, type, advice, level step) where no team can stand at any level of the step."""
+    out = set()
+    for step in rules.steps:
+        low, high = rules.deltas[step]
+        out |= {(boss, t, advice, step) for boss, t, advice, _ in impossible
+                if all((boss, t, advice, d) in impossible for d in range(low, high + 1))}
+    return out
+
+
+def members(boss: str, type_name: str, group: str, advice: str, matchups: dict, level: str = "", gone: set = frozenset()) -> list:
+    """The (boss, type) cells a pool is made of. `gone` (no_step) are the ones that cannot exist."""
     bosses = data.STORY if boss == ALL else (boss,)
     types = data.TYPES if type_name == ALL else (type_name,)
     return [(b, t) for b in bosses for t in types
-            if exists(b, advice) and (group == ALL or matchups.get((b, t), ("",))[0] == group)]
+            if exists(b, advice) and (b, t, advice, level) not in gone and (group == ALL or matchups.get((b, t), ("",))[0] == group)]
 
 
 def count(fights: list) -> dict:
@@ -96,7 +106,7 @@ def count(fights: list) -> dict:
     return {"deltas": " ".join(map(str, deltas)), "ways": " ".join(f"{w}:{n}" for w, n in sorted(ways.items()))}
 
 
-def measured(fights: list, matchups: dict, rules: targets.Targets) -> list[Cell]:
+def measured(fights: list, matchups: dict, rules: targets.Targets, gone: set = frozenset()) -> list[Cell]:
     """Every type's cell and every pool, for each configuration."""
     groups = defaultdict(list)  # (config, advice, level) -> {(boss, type): fights}
     for f in fights:
@@ -116,7 +126,7 @@ def measured(fights: list, matchups: dict, rules: targets.Targets) -> list[Cell]
         pools = [(boss, ALL, group) for boss in bosses for group in (ALL, *targets.MATCHUPS)]
         pools += [(ALL, t, ALL) for t in data.TYPES] + [(ALL, ALL, group) for group in (ALL, *targets.MATCHUPS)]
         for boss, type_name, group in pools:
-            wanted = members(boss, type_name, group, advice, matchups)
+            wanted = members(boss, type_name, group, advice, matchups, level, gone)
             present = [by_member[m] for m in wanted if m in by_member]
             if not present:
                 continue
@@ -128,18 +138,24 @@ def measured(fights: list, matchups: dict, rules: targets.Targets) -> list[Cell]
     return out
 
 
-def unmeasured(cells: list, matchups: dict, rules: targets.Targets) -> list[Cell]:
+def unmeasured(cells: list, matchups: dict, rules: targets.Targets, gone: set = frozenset()) -> list[Cell]:
     """A row for every one of the 27 cells, for each boss and for all of them, that no configuration has measured."""
     have = {c.key for c in cells if c.source == MEASURED}
     out = []
+    for boss, type_name, advice, level in sorted(gone):
+        kind, unsure = matchups.get((boss, type_name), ("", False))
+        cell = Cell(MEASURED, "", boss, type_name, kind, unsure, advice, level, status=NO_CELL)
+        if cell.key not in have:
+            out.append(cell)
     for boss in (*data.STORY, ALL):
         for group in targets.MATCHUPS:
             for advice in targets.ADVICE:
                 for level in rules.steps:
                     if (boss, ALL, group, advice, level) in have:
                         continue
-                    status = (NO_ADVICE if not exists(boss, advice)
-                              else NO_TYPE if not members(boss, ALL, group, advice, matchups) else stats.UNMEASURED)
+                    status = (NO_CELL if not exists(boss, advice)
+                              else NO_TYPE if not members(boss, ALL, group, advice, matchups)
+                              else NO_CELL if not members(boss, ALL, group, advice, matchups, level, gone) else stats.UNMEASURED)
                     out.append(Cell(MEASURED, "", boss, ALL, group, False, advice, level,
                                     band=rules.band(group, advice, level), status=status))
     return out
@@ -199,6 +215,7 @@ def index(cells: list, source: str) -> dict:
     return out
 
 
-def build(fights: list, rules: targets.Targets, matchups: dict) -> list[Cell]:
-    found = measured(fights, matchups, rules)
-    return historical(matchups, rules) + found + unmeasured(found, matchups, rules)
+def build(fights: list, rules: targets.Targets, matchups: dict, impossible: set = frozenset()) -> list[Cell]:
+    gone = no_step(impossible, rules)
+    found = measured(fights, matchups, rules, gone)
+    return historical(matchups, rules) + found + unmeasured(found, matchups, rules, gone)
