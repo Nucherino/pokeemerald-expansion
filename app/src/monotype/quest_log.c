@@ -164,12 +164,13 @@ static void SetSeen(u32 quest)
 }
 
 // The entry at a place in the page's order: by id (which the "seen" bits keep), but LEGENDS right under Next Step,
-// which sends the player to it (it came below the last row, and 52 playtest games missed it).
+// which sends the player to it (it came below the last row, and 52 playtest games missed it), and Field Moves right
+// under the mentor, on the first page.
 static u32 QuestAtPlace(u32 place)
 {
-    if (place == QUEST_STORY + 1)
-        return QUEST_LEGENDS;
-    return place > QUEST_STORY + 1 && place <= QUEST_LEGENDS ? place - 1 : place;
+    static const u8 first[] = {QUEST_STORY, QUEST_LEGENDS, QUEST_MENTOR, QUEST_FIELD_MOVES, QUEST_TRIALS, QUEST_POKEDEX, QUEST_TYPE_DEX, QUEST_DEN};
+
+    return place < ARRAY_COUNT(first) ? first[place] : place - ARRAY_COUNT(first) + QUEST_SIDE;
 }
 
 // Which entries there are, in the order the page lists them.
@@ -233,14 +234,17 @@ static void DrawList(void)
     }
 }
 
-// Lays the text out again for the page's own width. Returns how many lines it takes.
-static u32 WrapText(u8 *text)
+// Lays the text out again for the page's own width: as one run of text, or with each of its boxes (\p) on a line of its
+// own, for an entry that is a list. Returns how many lines it takes.
+static u32 WrapText(u8 *text, bool32 isList)
 {
     u8 *line = text, *space = NULL;
     u32 lines = 1;
 
     for (u8 *at = text; ; at++)
     {
+        bool32 breaks = isList && *at == CHAR_PROMPT_CLEAR;
+
         if (*at == CHAR_NEWLINE || *at == CHAR_PROMPT_SCROLL || *at == CHAR_PROMPT_CLEAR)
             *at = CHAR_SPACE;
         if (*at != CHAR_SPACE && *at != EOS)
@@ -259,6 +263,13 @@ static u32 WrapText(u8 *text)
         space = at;
         if (end == EOS)
             return lines;
+        if (breaks)
+        {
+            *at = CHAR_NEWLINE;
+            line = at + 1;
+            space = NULL;
+            lines++;
+        }
     }
 }
 
@@ -277,7 +288,7 @@ static void DrawText(void)
     FillBox(INK_EDGE, 4, PANEL_TOP, 232, FOOTER_TOP - PANEL_TOP - 2);
     FillBox(INK_WHITE, 5, PANEL_TOP + 1, 230, FOOTER_TOP - PANEL_TOP - 4);
     BufferMonotypeQuestEntry(sLog->entries[sLog->cursor]);
-    lines = WrapText(gStringVar4);
+    lines = WrapText(gStringVar4, sLog->entries[sLog->cursor] == QUEST_FIELD_MOVES);
     sLog->pages = (lines + PANEL_LINES - 1) / PANEL_LINES;
     for (u32 i = 0; i < lines; i++)
     {

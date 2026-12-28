@@ -24,7 +24,7 @@ Build from the repository's root: `make -j4` (the ROM), `make check -j4` (the te
 | `src/monotype/monotype.c` | the rules of the chosen type: which Pokémon may stay in the party, wild encounters, the bosses' swaps and level shifts, the exchange |
 | `src/monotype/teams.c` | the teams a player of a type could have by each Badge: the simulator's player side, and the rival's and Wally's teams |
 | `src/monotype/trials.c` | the three trials and their guardians, the totem den, Hyper Training, the Gym rematches |
-| `src/monotype/mentor.c` | the mentor's visits and phone calls, the advice before a Gym, the Gym TMs after a loss, and the quest log's next step |
+| `src/monotype/mentor.c` | the mentor's visits and phone calls, the advice before a Gym, the Gym TMs after a loss, and what the quest log's entries say |
 | `src/monotype/practice.c` | the practice fight after the second trial: the guardian is lent its Mega Stone, the party comes back as it was |
 | `src/monotype/loss.c` | after a lost fight: which foe felled the most, the mentor's corner in the Center (a Gym or the rival), no money lost to a boss |
 | `src/monotype/revenge.c` | "the one that beat you": the remembered Pokémon is named on the next try, its fall is "REVENGE!" and a line |
@@ -58,7 +58,7 @@ The tables those files read are in `src/monotype/data/`, included where they are
 | `rivals.h` | the rival's type, the rival's and Wally's fights and level shifts | hand and `agents/sim/` |
 | `rim_colors.h` | by type: the colour of the rim round the player's Pokémon | hand |
 | `aura_gfx.h` | the aura's colours by type and its small pictures (leaves, drops, stones...) | `dev_scripts/monotype_aura_gfx.py` |
-| `quests.h` | the story goals and side quests of the quest log | hand |
+| `quests.h` | the story's steps (Next Step), the field moves' HMs and the side quests of the quest log | hand |
 | `boss_text.h`, `mentor_text.h` | generated dialogue | `dev_scripts/monotype_boss_text.py`, `monotype_mentor_text.py` only |
 | `exchange.h`, `gym_tms.h`, `gym_advice.h` | generated lists: the exchange aides', the mentor's TMs after a lost Gym fight, the Pokémon and TMs he advises before a Gym | `dev_scripts/monotype_exchange.py`, `monotype_gym_tms.py`, `monotype_gym_advice.py` only |
 

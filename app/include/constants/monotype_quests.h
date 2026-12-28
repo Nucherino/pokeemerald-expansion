@@ -26,7 +26,9 @@
 #define QUEST_MOVE           19
 #define QUEST_LEVEL          20
 #define QUEST_SIX            21
-#define QUEST_COUNT          22
+#define QUEST_SIDE_END       22 // the first id after the side quests
+#define QUEST_FIELD_MOVES    22 // each field move's Badge, and where its HM is (last: the ids are kept in the save)
+#define QUEST_COUNT          23
 
 // The six legendary spots, in the order of sSpotLegendaries (src/monotype/data/legendary_spots.h).
 #define MONOTYPE_SPOT_TERRA_CAVE     0

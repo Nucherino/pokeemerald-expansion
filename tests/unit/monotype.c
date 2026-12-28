@@ -2,6 +2,7 @@
 #include "battle.h"
 #include "battle_anim.h"
 #include "event_data.h"
+#include "field_move.h"
 #include "field_player_avatar.h"
 #include "item.h"
 #include "item_use.h"
@@ -1437,87 +1438,272 @@ TEST("Monotype: the quest log's Mentor entry names every meeting of the game in 
     FlagClear(FLAG_MENTOR_SAID_GOODBYE);
 }
 
-// The stretches where the playtests of Dec 26 lost their way (tickets TXT-006 to TXT-010).
-TEST("Monotype: the next step names the place and the way, at the points of the story where players got lost")
+// The whole story in play order: what Next Step has to say (words of it), then what the player does to end that stage.
+#define STAGE_CAVERN 0xF000 // walks into the SEAFLOOR CAVERN (value: the map section)
+#define STAGE_ROOM   0xF001 // walks into a room of the LEAGUE (value: the map)
+
+struct StoryStage
 {
-    static const u16 flags[] = {FLAG_DEVON_GOODS_STOLEN, FLAG_RECOVERED_DEVON_GOODS, FLAG_RECEIVED_POKENAV, FLAG_VISITED_DEWFORD_TOWN,
-                                FLAG_DELIVERED_STEVEN_LETTER, FLAG_DOCK_REJECTED_DEVON_GOODS, FLAG_DELIVERED_DEVON_GOODS,
-                                FLAG_MET_ARCHIE_METEOR_FALLS, FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY, FLAG_RECEIVED_RED_OR_BLUE_ORB,
-                                FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT, FLAG_RECEIVED_HM_DIVE, FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN,
-                                FLAG_WALLACE_GOES_TO_SKY_PILLAR, FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE,
-                                FLAG_MET_TEAM_AQUA_HARBOR, FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, FLAG_STEVEN_GUIDES_TO_CAVE_OF_ORIGIN,
-                                FLAG_HIDE_ROUTE_119_TEAM_AQUA};
+    const u8 *words;
+    u16 done;  // a flag, a variable (set to value), or one of the two above
+    u16 value;
+};
+
+static const struct StoryStage sStoryStages[] =
+{
+    {COMPOUND_STRING("BIRCH's child on ROUTE"), FLAG_DEFEATED_RIVAL_ROUTE103},
+    {COMPOUND_STRING("Go back to PROF. BIRCH in his LAB"), FLAG_SYS_POKEDEX_GET},
+    {COMPOUND_STRING("Your father runs PETALBURG's GYM"), VAR_PETALBURG_CITY_STATE, 2},
+    {COMPOUND_STRING("north through PETALBURG WOODS"), FLAG_VISITED_RUSTBORO_CITY},
+    {COMPOUND_STRING("Earn your first BADGE"), FLAG_BADGE01_GET},
+    // the errand that brings MR. BRINEY home, then his boat
+    {COMPOUND_STRING("Walk by ROXANNE's GYM"), VAR_RUSTBORO_CITY_STATE, 2},
+    {COMPOUND_STRING("into RUSTURF TUNNEL"), FLAG_RECOVERED_DEVON_GOODS},        // where he is (TXT-015)
+    {COMPOUND_STRING("Take DEVON's GOODS"), FLAG_RECEIVED_POKENAV},
+    {COMPOUND_STRING("MR. BRINEY will sail you"), FLAG_VISITED_DEWFORD_TOWN},
+    {COMPOUND_STRING("Earn your second BADGE"), FLAG_BADGE02_GET},
+    {COMPOUND_STRING("deep in GRANITE CAVE"), FLAG_DELIVERED_STEVEN_LETTER},
+    {COMPOUND_STRING("sails to SLATEPORT CITY"), FLAG_VISITED_SLATEPORT_CITY},
+    {COMPOUND_STRING("Ask DOCK where he is"), FLAG_DOCK_REJECTED_DEVON_GOODS},
+    {COMPOUND_STRING("CAPT. STERN is upstairs"), FLAG_DELIVERED_DEVON_GOODS},
+    {COMPOUND_STRING("The way north is free"), FLAG_VISITED_MAUVILLE_CITY},
+    {COMPOUND_STRING("WALLY stands before the GYM's door"), FLAG_DEFEATED_WALLY_MAUVILLE},
+    {COMPOUND_STRING("Earn your third BADGE"), FLAG_BADGE03_GET},
+    {COMPOUND_STRING("shuts the road"), FLAG_VISITED_FALLARBOR_TOWN},
+    {COMPOUND_STRING("TEAM MAGMA went to METEOR FALLS"), FLAG_MET_ARCHIE_METEOR_FALLS},
+    {COMPOUND_STRING("CABLE CAR on ROUTE 112"), FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY},
+    {COMPOUND_STRING("Follow JAGGED PASS"), FLAG_VISITED_LAVARIDGE_TOWN},
+    {COMPOUND_STRING("Earn your fourth BADGE"), FLAG_BADGE04_GET},
+    {COMPOUND_STRING("Earn your fifth BADGE"), FLAG_BADGE05_GET},
+    {COMPOUND_STRING("ADMIN SHELLY is on"), FLAG_HIDE_ROUTE_119_TEAM_AQUA},      // who to beat, and where (TXT-023)
+    {COMPOUND_STRING("The bridge by the INSTITUTE"), FLAG_VISITED_FORTREE_CITY},
+    {COMPOUND_STRING("STEVEN, on ROUTE 120"), FLAG_RECEIVED_DEVON_SCOPE},
+    {COMPOUND_STRING("STEVEN's DEVON SCOPE"), FLAG_KECLEON_FLED_FORTREE},
+    {COMPOUND_STRING("Earn your sixth BADGE"), FLAG_BADGE06_GET},
+    {COMPOUND_STRING("climb MT. PYRE to its summit"), FLAG_RECEIVED_RED_OR_BLUE_ORB},
+    {COMPOUND_STRING("stop MAXIE on its lowest floor"), FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT}, // what to do inside (TXT-013)
+    {COMPOUND_STRING("north-east of SLATEPORT CITY"), FLAG_MET_TEAM_AQUA_HARBOR},             // where the HARBOR is (TXT-016)
+    {COMPOUND_STRING("WAILMER bars the sea"), FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE},           // TXT-017
+    {COMPOUND_STRING("The sea is open"), FLAG_VISITED_MOSSDEEP_CITY},
+    {COMPOUND_STRING("Earn your seventh BADGE"), FLAG_BADGE07_GET},
+    {COMPOUND_STRING("raiding the SPACE"), VAR_MOSSDEEP_CITY_STATE, 3},
+    {COMPOUND_STRING("STEVEN has something for you"), FLAG_RECEIVED_HM_DIVE},
+    // under the sea, up beside the submarine, then on through the cavern (TXT-018)
+    {COMPOUND_STRING("beside the sunken sub"), STAGE_CAVERN, MAPSEC_SEAFLOOR_CAVERN},
+    {COMPOUND_STRING("ARCHIE is deep in this cave"), FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN},
+    // then STEVEN, who alone can take the player to WALLACE (TXT-019)
+    {COMPOUND_STRING("come up inside the city"), FLAG_VISITED_SOOTOPOLIS_CITY},
+    {COMPOUND_STRING("Talk to STEVEN in SOOTOPOLIS"), FLAG_STEVEN_GUIDES_TO_CAVE_OF_ORIGIN},
+    {COMPOUND_STRING("Find WALLACE at the bottom"), FLAG_WALLACE_GOES_TO_SKY_PILLAR},
+    {COMPOUND_STRING("THREE TRIALS: 0 of 3"), VAR_MONOTYPE_TRIALS, 1},
+    {COMPOUND_STRING("THREE TRIALS: 1 of 3"), VAR_MONOTYPE_TRIALS, 2},
+    {COMPOUND_STRING("THREE TRIALS: 2 of 3"), VAR_MONOTYPE_TRIALS, 3},
+    {COMPOUND_STRING("WALLACE waits at the SKY PILLAR"), VAR_SOOTOPOLIS_CITY_STATE, 4},
+    // the summit's scene ends the climb: the clash is still to be ended in the city
+    {COMPOUND_STRING("Climb the SKY PILLAR"), VAR_SKY_PILLAR_STATE, 1},
+    {COMPOUND_STRING("The storm is not over"), VAR_SKY_PILLAR_STATE, 3},
+    {COMPOUND_STRING("stand by the GYM's"), FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE},
+    {COMPOUND_STRING("WALLACE stands before the GYM's"), FLAG_RECEIVED_HM_WATERFALL},
+    {COMPOUND_STRING("Earn your last BADGE"), FLAG_BADGE08_GET},
+    {COMPOUND_STRING("Legends faced: 0 of 3"), FLAG_DEFEATED_ORIGIN_LEGEND},
+    {COMPOUND_STRING("Legends faced: 1 of 3"), FLAG_DEFEATED_GROUDON},
+    {COMPOUND_STRING("Legends faced: 2 of 3"), FLAG_DEFEATED_KYOGRE},
+    {COMPOUND_STRING("LEADERS beaten again: 0 of 4"), TRAINER_FLAGS_START + TRAINER_ROXANNE_5},
+    {COMPOUND_STRING("LEADERS beaten again: 1 of 4"), TRAINER_FLAGS_START + TRAINER_BRAWLY_5},
+    {COMPOUND_STRING("LEADERS beaten again: 2 of 4"), TRAINER_FLAGS_START + TRAINER_WATTSON_5},
+    {COMPOUND_STRING("LEADERS beaten again: 3 of 4"), TRAINER_FLAGS_START + TRAINER_FLANNERY_5},
+    {COMPOUND_STRING("official at VICTORY ROAD"), FLAG_LEAGUE_GATE_OPEN},
+    {COMPOUND_STRING("Cross VICTORY ROAD"), FLAG_HIDE_EVER_GRANDE_CITY_RIVAL},
+    {COMPOUND_STRING("Challenge the POKéMON LEAGUE"), STAGE_ROOM, MAP_EVER_GRANDE_CITY_POKEMON_LEAGUE_1F},
+    {COMPOUND_STRING("behind the door in\nthis hall"), STAGE_ROOM, MAP_EVER_GRANDE_CITY_SIDNEYS_ROOM},
+    {COMPOUND_STRING("Next: SIDNEY"), FLAG_DEFEATED_ELITE_4_SIDNEY},
+    {COMPOUND_STRING("Next: PHOEBE"), FLAG_DEFEATED_ELITE_4_PHOEBE},
+    {COMPOUND_STRING("Next: GLACIA"), FLAG_DEFEATED_ELITE_4_GLACIA},
+    {COMPOUND_STRING("Next: DRAKE"), FLAG_DEFEATED_ELITE_4_DRAKE},
+    {COMPOUND_STRING("Next: WALLACE"), FLAG_SYS_GAME_CLEAR},
+    // after the credits
+    {COMPOUND_STRING("You are the CHAMPION! Your father"), FLAG_RECEIVED_SS_TICKET},
+    {COMPOUND_STRING("Your mentor has come"), FLAG_MENTOR_SAID_GOODBYE},
+    {COMPOUND_STRING("PROF. BIRCH's study is finished"), FLAG_BIRCH_CLOSED_STUDY},
+    {COMPOUND_STRING("WALLY wants a rematch"), TRAINER_FLAGS_START + TRAINER_WALLY_VR_2},
+    {COMPOUND_STRING("4 of 8"), TRAINER_FLAGS_START + TRAINER_NORMAN_5},
+    {COMPOUND_STRING("5 of 8"), TRAINER_FLAGS_START + TRAINER_WINONA_5},
+    {COMPOUND_STRING("6 of 8"), TRAINER_FLAGS_START + TRAINER_TATE_AND_LIZA_5},
+    {COMPOUND_STRING("7 of 8"), TRAINER_FLAGS_START + TRAINER_JUAN_5},
+    {COMPOUND_STRING("Faced: 3 of 6"), FLAG_DEFEATED_REGIROCK},
+    {COMPOUND_STRING("Faced: 4 of 6"), FLAG_DEFEATED_REGICE},
+    {COMPOUND_STRING("Faced: 5 of 6"), FLAG_DEFEATED_REGISTEEL},
+    {COMPOUND_STRING("top of the SKY PILLAR"), FLAG_DEFEATED_RAYQUAZA},
+    {COMPOUND_STRING("STEVEN trains in METEOR FALLS"), FLAG_DEFEATED_METEOR_FALLS_STEVEN},
+    {COMPOUND_STRING("Board it at the HARBOR"), FLAG_MET_SCOTT_ON_SS_TIDAL},
+    {COMPOUND_STRING("to the BATTLE\nFRONTIER"), FLAG_LANDMARK_BATTLE_FRONTIER},
+};
+
+static void SetStoryStage(const struct StoryStage *stage, bool32 done)
+{
+    if (stage->done == STAGE_CAVERN)
+    {
+        gMapHeader.regionMapSectionId = done ? stage->value : MAPSEC_NONE;
+    }
+    else if (stage->done == STAGE_ROOM)
+    {
+        gSaveBlock1Ptr->location.mapGroup = done ? stage->value >> 8 : MAP_GROUP(MAP_ROUTE101);
+        gSaveBlock1Ptr->location.mapNum = done ? stage->value & 0xFF : MAP_NUM(MAP_ROUTE101);
+    }
+    else if (stage->done >= VARS_START)
+    {
+        VarSet(stage->done, done ? stage->value : 0);
+    }
+    else if (done)
+    {
+        FlagSet(stage->done);
+        if (stage->done == FLAG_SYS_GAME_CLEAR) // the credits end at home
+            SetStoryStage(&(struct StoryStage){.done = STAGE_ROOM, .value = MAP_LITTLEROOT_TOWN}, TRUE);
+    }
+    else
+    {
+        FlagClear(stage->done);
+    }
+}
+
+// The owner after version 1.0: the player can follow it step by step until the game is beaten completely (TXT-033).
+TEST("Monotype: Next Step leads from the lab to the credits and on, with a line of its own for every stage of the story")
+{
+    u32 shown[ARRAY_COUNT(sStoryStages) + 1]; // each line's sum: two stages must not show the same one
+    u32 i, j;
+
+    VarSet(VAR_MONOTYPE, TYPE_FIRE);
+    for (i = 0; i < ARRAY_COUNT(sStoryStages); i++)
+        SetStoryStage(&sStoryStages[i], FALSE);
+    for (i = 0; i <= ARRAY_COUNT(sStoryStages); i++)
+    {
+        u32 state = BufferMonotypeQuestEntry(QUEST_STORY);
+
+        if (i == ARRAY_COUNT(sStoryStages)) // nothing left: the entry is done, and still says something
+        {
+            EXPECT_EQ(state, 2);
+            EXPECT(TextContains(gStringVar4, COMPOUND_STRING("You have done it all")));
+        }
+        else
+        {
+            EXPECT_EQ(state, 1);
+            if (!TextContains(gStringVar4, sStoryStages[i].words))
+                Test_MgbaPrintf("stage %d wants \"%S\", Next Step is \"%S\"", i, sStoryStages[i].words, gStringVar4);
+            EXPECT(TextContains(gStringVar4, sStoryStages[i].words));
+        }
+        shown[i] = 5381;
+        for (j = 0; gStringVar4[j] != EOS; j++)
+            shown[i] = shown[i] * 33 + gStringVar4[j];
+        for (j = 0; j < i; j++)
+            EXPECT_NE(shown[i], shown[j]);
+        if (!TextFits(gStringVar4))
+            Test_MgbaPrintf("stage %d is too wide: \"%S\"", i, gStringVar4);
+        EXPECT(TextFits(gStringVar4));
+        if (i < ARRAY_COUNT(sStoryStages))
+            SetStoryStage(&sStoryStages[i], TRUE);
+    }
+    for (i = 0; i < ARRAY_COUNT(sStoryStages); i++)
+        SetStoryStage(&sStoryStages[i], FALSE);
+}
+
+static void SetFieldMoveHms(bool32 received)
+{
+    static const u16 flags[] = {FLAG_RECEIVED_HM_CUT, FLAG_RECEIVED_HM_FLASH, FLAG_RECEIVED_HM_ROCK_SMASH, FLAG_RECEIVED_HM_FLY,
+                                FLAG_RECEIVED_HM_STRENGTH, FLAG_RECEIVED_HM_SURF, FLAG_RECEIVED_HM_DIVE, FLAG_RECEIVED_HM_WATERFALL};
 
     for (u32 i = 0; i < ARRAY_COUNT(flags); i++)
-        FlagClear(flags[i]);
-    VarSet(VAR_MONOTYPE, TYPE_FIRE);
-    VarSet(VAR_PETALBURG_CITY_STATE, 2);
-    VarSet(VAR_SKY_PILLAR_STATE, 0);
-    VarSet(VAR_SOOTOPOLIS_CITY_STATE, 0);
-    FlagSet(FLAG_SYS_POKEDEX_GET);
-    FlagClear(FLAG_SYS_GAME_CLEAR);
-    FlagClear(FLAG_LEAGUE_GATE_OPEN);
+    {
+        if (received)
+            FlagSet(flags[i]);
+        else
+            FlagClear(flags[i]);
+    }
+}
 
-    // Badge 1: the errand that brings MR. BRINEY home, then his boat.
-    SetBadges(1);
-    EXPECT(NextStepSays(COMPOUND_STRING("Walk by ROXANNE's GYM")));
-    FlagSet(FLAG_DEVON_GOODS_STOLEN);
-    EXPECT(NextStepSays(COMPOUND_STRING("into RUSTURF TUNNEL")));  // where he is (TXT-015)
-    FlagClear(FLAG_DEVON_GOODS_STOLEN);
-    FlagSet(FLAG_RECOVERED_DEVON_GOODS);
-    EXPECT(NextStepSays(COMPOUND_STRING("Take DEVON's GOODS")));
-    FlagSet(FLAG_RECEIVED_POKENAV);
-    EXPECT(NextStepSays(COMPOUND_STRING("MR. BRINEY will sail you")));
-    FlagSet(FLAG_VISITED_DEWFORD_TOWN);
-    EXPECT(NextStepSays(COMPOUND_STRING("Earn your second BADGE")));
+TEST("Monotype: Field Moves names the Badge that unlocks each move, as the field asks for it")
+{
+    static const struct { u8 fieldMove; const u8 *name; } moves[] =
+    {
+        {FIELD_MOVE_CUT, COMPOUND_STRING("CUT")}, {FIELD_MOVE_FLASH, COMPOUND_STRING("FLASH")},
+        {FIELD_MOVE_ROCK_SMASH, COMPOUND_STRING("ROCK SMASH")}, {FIELD_MOVE_FLY, COMPOUND_STRING("FLY")},
+        {FIELD_MOVE_STRENGTH, COMPOUND_STRING("STRENGTH")}, {FIELD_MOVE_SURF, COMPOUND_STRING("SURF")},
+        {FIELD_MOVE_DIVE, COMPOUND_STRING("DIVE")}, {FIELD_MOVE_WATERFALL, COMPOUND_STRING("WATERFALL")},
+    };
+    u32 badge[ARRAY_COUNT(moves)], next;
+    u8 text[1000], *end;
 
-    SetBadges(2);
-    FlagSet(FLAG_DELIVERED_STEVEN_LETTER);
-    FlagSet(FLAG_DOCK_REJECTED_DEVON_GOODS);
-    EXPECT(NextStepSays(COMPOUND_STRING("CAPT. STERN is upstairs")));
+    for (u32 i = 0; i < ARRAY_COUNT(moves); i++)
+    {
+        for (badge[i] = 1, SetBadges(1); !IsFieldMoveUnlocked(moves[i].fieldMove); SetBadges(++badge[i]))
+            ;
+    }
+    SetFieldMoveHms(TRUE);
+    for (u32 badges = 0; badges < NUM_BADGES; badges++)
+    {
+        next = NUM_BADGES;
+        for (u32 i = 0; i < ARRAY_COUNT(moves); i++)
+        {
+            if (badge[i] > badges && badge[i] < next)
+                next = badge[i];
+        }
+        SetBadges(badges);
+        EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_FIELD_MOVES), 1);
+        EXPECT(TextContains(gStringVar4, COMPOUND_STRING("The BADGE alone is enough")));
+        EXPECT(!TextContains(gStringVar4, COMPOUND_STRING("HMs to collect"))); // every HM is in the bag
+        for (u32 i = 0; i < ARRAY_COUNT(moves); i++)
+            EXPECT(TextContains(gStringVar4, moves[i].name)); // each is somewhere: next, working or later
+        StringCopy(text, gStringVar4);
+        for (end = text; *end != CHAR_NEWLINE; end++) // the first line: the next Badge's moves and no other
+            ;
+        *end = EOS;
+        EXPECT(TextContains(text, COMPOUND_STRING("Next, with BADGE ")));
+        EXPECT_EQ(text[StringLength(COMPOUND_STRING("Next, with BADGE "))], CHAR_0 + next);
+        for (u32 i = 0; i < ARRAY_COUNT(moves); i++)
+            EXPECT_EQ(TextContains(text, moves[i].name), badge[i] == next);
+    }
+    SetBadges(NUM_BADGES);
+    EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_FIELD_MOVES), 2); // all work, every HM is collected
+    SetBadges(0);
+    SetFieldMoveHms(FALSE);
+}
+
+TEST("Monotype: Field Moves says where the HMs within reach are handed over, until they are collected")
+{
+    SetBadges(0);
+    SetFieldMoveHms(FALSE);
+    EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_FIELD_MOVES), 1);
+    EXPECT(TextContains(gStringVar4, COMPOUND_STRING("in the CUTTER's house in\nRUSTBORO CITY")));
+    EXPECT(!TextContains(gStringVar4, COMPOUND_STRING("GRANITE CAVE"))); // a Badge further on
+    FlagSet(FLAG_RECEIVED_HM_CUT);
+    BufferMonotypeQuestEntry(QUEST_FIELD_MOVES);
+    EXPECT(!TextContains(gStringVar4, COMPOUND_STRING("CUTTER")));
 
     SetBadges(3);
-    EXPECT(NextStepSays(COMPOUND_STRING("shuts the road")));
-    FlagSet(FLAG_MET_ARCHIE_METEOR_FALLS);
-    EXPECT(NextStepSays(COMPOUND_STRING("CABLE CAR on ROUTE 112")));
+    BufferMonotypeQuestEntry(QUEST_FIELD_MOVES);
+    EXPECT(TextContains(gStringVar4, COMPOUND_STRING("GRANITE CAVE")));
+    EXPECT(TextContains(gStringVar4, COMPOUND_STRING("MAUVILLE CITY")));
+    EXPECT(TextContains(gStringVar4, COMPOUND_STRING("RUSTURF TUNNEL")));
+    EXPECT(!TextContains(gStringVar4, COMPOUND_STRING("WALLACE")));
 
-    SetBadges(5);
-    EXPECT(NextStepSays(COMPOUND_STRING("SHELLY is on its top floor")));          // who to beat, and where (TXT-023)
+    // Every text fits, and the longest leaves room in gStringVar4 (1000 bytes).
+    SetFieldMoveHms(FALSE);
+    for (u32 badges = 0; badges <= NUM_BADGES; badges++)
+    {
+        SetBadges(badges);
+        EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_FIELD_MOVES), 1);
+        EXPECT_LT(StringLength(gStringVar4), 950);
+        if (!TextFits(gStringVar4))
+            Test_MgbaPrintf("%d Badges, too wide: \"%S\"", badges, gStringVar4);
+        EXPECT(TextFits(gStringVar4));
+    }
 
-    SetBadges(6);
-    FlagSet(FLAG_RECEIVED_RED_OR_BLUE_ORB);
-    EXPECT(NextStepSays(COMPOUND_STRING("MAGMA EMBLEM")));
-    EXPECT(NextStepSays(COMPOUND_STRING("stop MAXIE")));  // what to do inside (TXT-013)
-    FlagSet(FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT);
-    EXPECT(NextStepSays(COMPOUND_STRING("north-east of SLATEPORT CITY")));  // where the HARBOR is (TXT-016)
-    FlagSet(FLAG_MET_TEAM_AQUA_HARBOR);
-    EXPECT(NextStepSays(COMPOUND_STRING("WAILMER bars the sea")));          // TXT-017
-    EXPECT(NextStepSays(COMPOUND_STRING("a cave in the north-east")));
-
-    // Badge 7: under the sea, up beside the submarine, then on through the cavern (TXT-018).
-    SetBadges(7);
-    VarSet(VAR_MOSSDEEP_CITY_STATE, 3);
-    FlagSet(FLAG_RECEIVED_HM_DIVE);
-    gMapHeader.regionMapSectionId = MAPSEC_UNDERWATER_SEAFLOOR_CAVERN;
-    EXPECT(NextStepSays(COMPOUND_STRING("beside the sunken sub")));
-    gMapHeader.regionMapSectionId = MAPSEC_SEAFLOOR_CAVERN;
-    EXPECT(NextStepSays(COMPOUND_STRING("ARCHIE is deep in this cave")));
-    gMapHeader.regionMapSectionId = MAPSEC_NONE;
-    // Then STEVEN, who alone can take the player to WALLACE (TXT-019).
-    FlagSet(FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN);
-    EXPECT(NextStepSays(COMPOUND_STRING("Talk to STEVEN there")));
-    FlagSet(FLAG_STEVEN_GUIDES_TO_CAVE_OF_ORIGIN);
-    EXPECT(NextStepSays(COMPOUND_STRING("find WALLACE")));
-
-    // The summit sets both variables: the clash is still to be ended in the city.
-    FlagSet(FLAG_WALLACE_GOES_TO_SKY_PILLAR);
-    VarSet(VAR_MONOTYPE_TRIALS, 3);
-    EXPECT(NextStepSays(COMPOUND_STRING("Climb the SKY PILLAR")));
-    VarSet(VAR_SKY_PILLAR_STATE, 1);
-    VarSet(VAR_SOOTOPOLIS_CITY_STATE, 5);
-    EXPECT(NextStepSays(COMPOUND_STRING("The storm is not over")));
-    VarSet(VAR_SKY_PILLAR_STATE, 3);
-    EXPECT(NextStepSays(COMPOUND_STRING("stand by the GYM's")));
+    // WATTSON before BRAWLY: ROCK SMASH works, FLASH is still the next one.
+    SetBadges(3);
+    FlagClear(FLAG_BADGE02_GET);
+    BufferMonotypeQuestEntry(QUEST_FIELD_MOVES);
+    EXPECT(TextContains(gStringVar4, COMPOUND_STRING("Next, with BADGE 2: FLASH.")));
+    EXPECT(TextContains(gStringVar4, COMPOUND_STRING("Working now:\nCUT, ROCK SMASH, FLY.")));
+    SetBadges(0);
 }
 
 // The doors are shut rock with no message (TXT-014): how to open them, until they are open.
@@ -1688,7 +1874,7 @@ TEST("Monotype: every quest log entry fits the message box, in every state")
                             FlagClear(spots[flag]);
                     }
                 }
-                for (quest = QUEST_SIDE; quest < QUEST_COUNT; quest++)
+                for (quest = QUEST_SIDE; quest < QUEST_SIDE_END; quest++)
                 {
                     FlagSet(GetMonotypeQuestFlag(quest, 0));
                     for (flag = 1; flag <= 2; flag++)
@@ -1711,7 +1897,7 @@ TEST("Monotype: every quest log entry fits the message box, in every state")
                         EXPECT_EQ(state, 0); // no trial yet, and none passed
                     else if (quest == QUEST_LEGENDS && badges < NUM_BADGES)
                         EXPECT_EQ(state, 0); // the legendary spots open with the eighth
-                    else if (i == 2 && quest != QUEST_STORY)
+                    else if (i == 2 && quest != QUEST_STORY && quest != QUEST_FIELD_MOVES) // (those two have more flags)
                         EXPECT_EQ(state, 2);
                     else
                         EXPECT(state == 1 || state == 3); // open, or a reward is waiting
@@ -1857,7 +2043,7 @@ TEST("Monotype: a side quest is not in the log until its NPC gives it")
 {
     u32 quest;
 
-    for (quest = QUEST_SIDE; quest < QUEST_COUNT; quest++)
+    for (quest = QUEST_SIDE; quest < QUEST_SIDE_END; quest++)
     {
         FlagClear(GetMonotypeQuestFlag(quest, 0));
         EXPECT_EQ(BufferMonotypeQuestEntry(quest), 0);
@@ -2074,7 +2260,9 @@ TEST("Monotype: the quest log's Next Step tells of Petalburg's gift while it wai
     u8 with[1000];
 
     SetUpGiftTest(TYPE_STEEL);
+    FlagSet(FLAG_DEFEATED_RIVAL_ROUTE103);
     FlagSet(FLAG_SYS_POKEDEX_GET);
+    FlagClear(FLAG_VISITED_RUSTBORO_CITY);
     VarSet(VAR_PETALBURG_CITY_STATE, 1);
     BufferMonotypeQuestEntry(QUEST_STORY);
     StringCopy(with, gStringVar4);
@@ -2082,6 +2270,17 @@ TEST("Monotype: the quest log's Next Step tells of Petalburg's gift while it wai
     FlagSet(FLAG_RECEIVED_PETALBURG_GIFT);
     BufferMonotypeQuestEntry(QUEST_STORY);
     EXPECT_GT(StringLength(with), StringLength(gStringVar4));
+    // Still told of in RUSTBORO, with the GYM: the way there first, then the first BADGE.
+    FlagClear(FLAG_RECEIVED_PETALBURG_GIFT);
+    FlagClear(FLAG_VISITED_RUSTBORO_CITY);
+    EXPECT(NextStepSays(COMPOUND_STRING("has a free POKéMON")));
+    EXPECT(NextStepSays(COMPOUND_STRING("PETALBURG WOODS")));
+    FlagSet(FLAG_VISITED_RUSTBORO_CITY);
+    EXPECT(NextStepSays(COMPOUND_STRING("Before that, see the PROFESSOR's aide")));
+    FlagSet(FLAG_RECEIVED_PETALBURG_GIFT);
+    EXPECT(NextStepSays(COMPOUND_STRING("Earn your first BADGE")));
+    EXPECT(!NextStepSays(COMPOUND_STRING("PROFESSOR's aide")));
+    FlagClear(FLAG_VISITED_RUSTBORO_CITY);
 }
 
 static bool32 EvolvesInto(enum Species species, enum Species target) // BaseForm is too slow for a loop
@@ -3116,14 +3315,10 @@ TEST("Monotype: rematch wins are counted, the eighth pays a Gold Bottle Cap once
     {
         EXPECT_EQ(CountMonotypeGymRematches(), i);
         EXPECT(!CheckMonotypeAllRematches());
-        EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_STORY), 1); // open: the goal is the rematches now
-        EXPECT(TextFits(gStringVar4));
         FlagSet(TRAINER_FLAGS_START + rematches[i]);
     }
     EXPECT(CheckMonotypeAllRematches());
     EXPECT(!CheckMonotypeAllRematches());
-    EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_STORY), 2);
-    EXPECT(TextFits(gStringVar4));
     for (u32 i = 0; i < ARRAY_COUNT(rematches); i++)
         FlagClear(TRAINER_FLAGS_START + rematches[i]);
     FlagClear(FLAG_SYS_GAME_CLEAR);

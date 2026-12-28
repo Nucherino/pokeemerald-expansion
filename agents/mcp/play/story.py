@@ -322,24 +322,23 @@ def story(g: Game) -> str:
     return " The story's next step (nothing later opens before it is done, so do not try the later ones first): " + left[0] + "." + after + quest
 
 
-def _next_steps() -> list[tuple[str, str]]:
-    """The quest log's "Next Step" lines that stand in for a Badge goal: (condition, text), in the order
-    BufferMonotypeQuestEntry (src/monotype/mentor.c) tries them. Read from the source, so they can't drift apart."""
-    code = source("src/monotype/mentor.c")
-    code = code[code.index("text = sStoryGoals[badges];"):code.index("// Badge 8 is not the last step")]
-    # The one step that is put together from parts: how many trials are done, and where the next guardian waits (next_step fills those in).
-    code, found = re.subn(r"\{\s*//[^\n]*\n\s*BufferMonotypeTrialsLeft\(\);.*?COMPOUND_STRING\(\"(.*?)\"\).*?return state;\s*\}",
-                          lambda m: f'text = COMPOUND_STRING("{m[1]}{{STR_VAR_3}}");', code, flags=re.S)
-    assert found == 1, "src/monotype/mentor.c: the trials' step of BufferMonotypeQuestEntry looks different now: fit _next_steps to it"
-    steps = []
-    for test, text in re.findall(r"if \((.*?)\)\s*(?://[^\n]*\s*)*text = COMPOUND_STRING\(\"(.*?)\"\);", code, re.S):
-        test = " ".join(test.split()).replace("&&", "and").replace("||", "or").replace("!FlagGet", "not FlagGet")
-        compile(test, "src/monotype/mentor.c", "eval")  # a condition cut wrong must fail here, not in the middle of a game (Dec 24: `state` broke in 20 runs)
-        steps.append((test, re.sub(r"\\[nlp]", " ", text)))
+STORY_WHEN = re.findall(r"STEP_(\w+),", re.search(r"enum\n\{\n(    STEP_ALWAYS,.*?)\};", source("src/monotype/data/quests.h"), re.S)[1])
+
+
+def story_steps(rom: bytes, at: int) -> list[tuple[int, str, int, int, str]]:
+    """The quest log's story table as the built ROM holds it (sStorySteps, src/monotype/data/quests.h; `at` is its address):
+    (Badges held, `when`, the flag or variable that ends the step, the variable's value, the text). Its last row is never done."""
+    steps, at = [], at - gba.ROM_START
+    while not steps or steps[-1][1:3] != ("ALWAYS", 0):
+        badges, when, done, value, text = struct.unpack_from("<BBHHxxI", rom, at)
+        text -= gba.ROM_START
+        # {STR_VAR_2} and {STR_VAR_3}, which decode leaves out, go through as <2> and <3>
+        raw = rom[text:rom.index(b"\xff", text)].replace(b"\xfd\x03", b"\x85\xa3\x86").replace(b"\xfd\x04", b"\x85\xa4\x86")
+        steps.append((badges, STORY_WHEN[when], done, value, decode(raw)))
+        at += 12
     return steps
 
 
-NEXT_STEPS = _next_steps()
 # The types that get one Pokémon for nothing from the aide in Petalburg's Center before the first Badge (IsMonotypeGiftWaiting).
 GIFT_TYPES = re.findall(r"TYPE_(\w+)", re.search(r"sGiftTypes\[\] = \{(.*?)\}", source("src/monotype/monotype.c"))[1])
 
@@ -376,11 +375,10 @@ def next_step(g: Game) -> str:
         here = g.map_folder()
     except (KeyError, StopIteration):
         here = ""
-    champion = "You are the CHAMPION! Your rival, WALLY and the GYM LEADERS all want rematches."
     clear = g.flag(0x864)  # FLAG_SYS_GAME_CLEAR
     # The Hall of Fame first: its script clears the Elite Four's flags, so during the credits `state` read "0 of 4, SIDNEY next".
     if badges == 8 and here == "EverGrandeCity_HallOfFame":
-        return champion
+        return "You are the CHAMPION! The credits come next."
     # BufferLeagueStep, which the log asks first. (`state` puts "Next: " before this.) After the credits only the rooms
     # have a next one, on another round.
     if badges == 8 and (here in LEAGUE or here.startswith("EverGrandeCity_Hall")) and not (clear and here == LEAGUE_HALL):
@@ -392,9 +390,9 @@ def next_step(g: Game) -> str:
         return (("You are the CHAMPION, on another round of the League. " if clear else "")
                 + f"{('SIDNEY and his DARK types', 'PHOEBE and her GHOST types', 'GLACIA and her ICE types', 'DRAKE and his DRAGON types', 'WALLACE, the CHAMPION')[beaten]}. "
                 f"ELITE FOUR beaten: {beaten} of 4. Your team is healed after each win. If you lose, you start again at SIDNEY.")
+    spots = sum(g.flag(f) for f in (0x41, 0x1BB, 0x1BC, 0x1BD, 0x1BE, 0x1BF))
+    again = sum(g.flag(g.trainer_flags + TRAINER_IDS[leader + "_5"]) for leader in LEADER_NAMES)
     if badges == 8 and not clear and not g.flag(0x45):  # FLAG_LEAGUE_GATE_OPEN
-        spots = sum(g.flag(f) for f in (0x41, 0x1BB, 0x1BC, 0x1BD, 0x1BE, 0x1BF))
-        again = sum(g.flag(g.trainer_flags + TRAINER_IDS[leader + "_5"]) for leader in LEADER_NAMES)
         if spots < 3 or again < 4:
             left = ", ".join(leader.replace("_", " ").replace("TATE AND LIZA", "TATE and LIZA") for leader in LEADER_NAMES
                              if not g.flag(g.trainer_flags + TRAINER_IDS[leader + "_5"]))
@@ -402,19 +400,17 @@ def next_step(g: Game) -> str:
             text += f"Legends faced: {spots} of 3. The quest log's LEGENDS entry (`keys` \"START\", QUESTS, then DOWN) says where they wait. " if spots < 3 else f"Legends faced: {spots}. That is enough. "
             return text + (f"LEADERS beaten again: {again} of 4. They wait in their GYMS. Still to face: {left}." if again < 4
                            else f"LEADERS beaten again: {again}. That is enough.")
-    if badges == 8 and clear:
-        return champion
-    names = {"badges": badges, "trials": var(0x9B), "type": 0, "TYPE_NONE": -1, "VAR_SOOTOPOLIS_CITY_STATE": 0x405E, "VAR_PETALBURG_CITY_STATE": 0x4057, "VAR_MOSSDEEP_CITY_STATE": 0x405D,
-             "VAR_SKY_PILLAR_STATE": 0x40CA, "FLAG_SYS_POKEDEX_GET": 0x861, "FLAG_VISITED_DEWFORD_TOWN": 0x871, "FlagGet": g.flag, "VarGet": var,
-             "IsMonotypeGiftWaiting": lambda: g.status.get("type", "") in GIFT_TYPES and not g.badges() and not g.flag(FLAG_IDS["FLAG_RECEIVED_PETALBURG_GIFT"]),
-             "IsInSeafloorCavern": lambda: here.startswith("SeafloorCavern_")} | FLAG_IDS
-    for test, text in NEXT_STEPS:
-        if eval(test, {"__builtins__": {}}, names):
-            site = trial(g) if "{STR_VAR_3}" in text else None
-            return text.replace("{STR_VAR_2}", str(names["trials"])).replace(
-                "{STR_VAR_3}", f"{site[1].replace('_', ' ')}, waiting in {site[0]}.{after_trial(g, site)}" if site else "a guardian.")
-    goal = struct.unpack_from("<I", g.e.rom, g.at["sStoryGoals"] - gba.ROM_START + 4 * badges)[0] - gba.ROM_START
-    return decode(g.e.rom[goal:goal + 400])
+    if clear:
+        badges = 9  # STEP_AFTER_CREDITS
+    hidden = {"GIFT_WAITING": not (g.status.get("type", "") in GIFT_TYPES and not g.badges() and not g.flag(FLAG_IDS["FLAG_RECEIVED_PETALBURG_GIFT"])),
+              "IN_CAVERN": not here.startswith("SeafloorCavern_"), "REMATCHES": again >= 8, "SPOTS": spots >= 6}
+    for held, when, done, value, text in story_steps(g.e.rom, g.at["sStorySteps"]):  # as StoryStepDone (src/monotype/mentor.c) asks
+        if held != badges or hidden.get(when, False) or (when not in ("REMATCHES", "SPOTS") and (var(done) >= value if done >= 0x4000 else done and g.flag(done))):
+            continue
+        site = trial(g) if when == "TRIALS" else None
+        return text.replace("<2>", str({"REMATCHES": again, "SPOTS": spots}.get(when, var(0x9B)))).replace(
+            "<3>", f"{site[1].replace('_', ' ')}, waiting in {site[0]}.{after_trial(g, site)}" if site else "a guardian.")
+    raise AssertionError("sStorySteps has no step for this moment")
 
 
 def way(g: Game) -> str:

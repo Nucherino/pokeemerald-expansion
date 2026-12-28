@@ -1033,6 +1033,15 @@ def check_rematch() -> None:
     for cleared in (True, False):
         flag(0x864, cleared)
         assert next_step(g).startswith("You are the CHAMPION!") and "SIDNEY" not in next_step(g), next_step(g)
+    # After the credits the line goes on (TXT-033): the counts come out of the ROM's placeholders.
+    g.map_folder = lambda: "LittlerootTown"
+    flag(0x864)
+    for name, value in (("RECEIVED_SS_TICKET", False), ("MENTOR_SAID_GOODBYE", True), ("BIRCH_CLOSED_STUDY", True)):
+        flag(FLAG_IDS["FLAG_" + name], value)
+    assert next_step(g) == "You are the CHAMPION! Your father has something for you at home in LITTLEROOT TOWN.", next_step(g)
+    flag(FLAG_IDS["FLAG_RECEIVED_SS_TICKET"])
+    flag(g.trainer_flags + TRAINER_IDS["WALLY_VR_2"])
+    assert re.search(r"Beaten: [0-7] of 8\. Each win earns a BOTTLE CAP\.$", next_step(g)), next_step(g)
     call("stop", "Stopped")
     print("ok: a beaten Leader is walked to, the reply tells of their rematch; the quest line at the League and after the Champion")
 
@@ -1625,7 +1634,7 @@ def check_tools() -> None:
     # `state` says the quest log's line whole while a trial is open: where its guardian stands, who has the key (TLS-071)
     for i in range(8):
         flag(g.badge_flag + i, i < 7)
-    for done in (0x7B, 0x81, 0x137):  # FLAG_RECEIVED_HM_DIVE, FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN, FLAG_WALLACE_GOES_TO_SKY_PILLAR
+    for done in (0x7B, 0x81, 0x133, 0x137):  # FLAG_RECEIVED_HM_DIVE, FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN, FLAG_STEVEN_GUIDES_TO_CAVE_OF_ORIGIN, FLAG_WALLACE_GOES_TO_SKY_PILLAR
         flag(done)
     flag(0x9E, False)  # FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE
     var("VAR_MOSSDEEP_CITY_STATE", 3)

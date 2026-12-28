@@ -35,6 +35,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 import mcp_server as gba
 import monotype_boss_text as boss_text
 from check_save import damage
+from play import story as play_story
 from play.common import decode, squash
 from PIL import Image
 
@@ -115,14 +116,16 @@ MENU_TYPES = re.findall(r"dynmultipush Route101_Text_Type\w+, TYPE_(\w+)", sourc
 NM = subprocess.run(["nm", str(REPO / "pokeemerald.elf")], capture_output=True, text=True, check=True).stdout
 WARP_DESTINATION, FIELD_LOCK = (int(re.search(rf"^([0-9a-f]{{8}}) b {name}$", NM, re.M).group(1), 16)
                                 for name in ("sWarpDestination", "sLockFieldControls"))
+QUEST_LOG, STORY_TABLE = (int(re.search(rf"^([0-9a-f]{{8}}) \w {name}$", NM, re.M).group(1), 16) for name in ("sLog", "sStorySteps"))
+QUEST_COUNT = int(re.search(r"#define QUEST_COUNT\s+(\d+)", source("include/constants/monotype_quests.h"))[1])
 MENU_CURSOR, MENU_COUNT, MENU_LINES = (int(re.search(rf"^([0-9a-f]{{8}}) \w {name}$", NM, re.M).group(1), 16)
                                        for name in ("sStartMenuCursorPos", "sNumStartMenuActions", "sCurrentStartMenuActions"))
 MENU_ACTIONS = re.findall(r"MENU_ACTION_(\w+),", source("src/start_menu.c").split("// Menu actions")[1].split("};")[0])
 
 
 def flag_ids(*names: str) -> dict[str, int]:
-    """Flag numbers, worked out by the C preprocessor (flags.h defines them as sums)."""
-    program = '#include "constants/flags.h"\n' + "\n".join(f'"{name}" = {name}' for name in names)
+    """Flag (and variable) numbers, worked out by the C preprocessor (flags.h defines them as sums)."""
+    program = '#include "constants/flags.h"\n#include "constants/vars.h"\n' + "\n".join(f'"{name}" = {name}' for name in names)
     out = subprocess.run(["arm-none-eabi-cpp", "-P", "-I", str(REPO / "include"), "-"], input=program, capture_output=True, text=True, check=True).stdout
     return {name: eval(value) for name, value in re.findall(r'^"(\w+)" = (.+)$', out, re.M)}
 
@@ -154,6 +157,53 @@ MENTOR_NAMES = dict(re.findall(r'#define MENTOR_NAME_(\w+) "([A-Z]+)', source("s
 # Rival and Wally objects the story brings out later.
 SHOWN = flag_ids("FLAG_HIDE_RUSTBORO_CITY_RIVAL", "FLAG_HIDE_MAUVILLE_CITY_WALLY", "FLAG_HIDE_LILYCOVE_CITY_RIVAL",
                  "FLAG_HIDE_VICTORY_ROAD_ENTRANCE_WALLY", "FLAG_HIDE_EVER_GRANDE_CITY_RIVAL", "FLAG_HIDE_ROUTE_103_RIVAL")
+
+
+# The quest log's Next Step after a scene of this check: the step its script has to have ended (the flag or variable of its
+# row in sStorySteps, src/monotype/data/quests.h) and words of the line the player then reads (TXT-033; Run.next_step).
+NEXT_STEP = {
+    "lab": ("FLAG_DEFEATED_RIVAL_ROUTE103", "BIRCH's child on ROUTE 103"),
+    "rival-route103": ("FLAG_DEFEATED_RIVAL_ROUTE103", "Go back to PROF. BIRCH in his LAB"),
+    "Wally's lesson": ("VAR_PETALBURG_CITY_STATE", "north through PETALBURG WOODS"),
+    "before the gift": ("FLAG_VISITED_RUSTBORO_CITY", "has a free POKéMON for you"),
+    "petalburg gift": ("FLAG_VISITED_RUSTBORO_CITY", "Go to RUSTBORO CITY"),
+    "ROXANNE_1": ("FLAG_BADGE01_GET", "Walk by ROXANNE's GYM"),
+    "BRAWLY_1": ("FLAG_BADGE02_GET", "He is deep in GRANITE CAVE"),
+    "before dock": ("FLAG_DOCK_REJECTED_DEVON_GOODS", "Ask DOCK where he is"),
+    "dock": ("FLAG_DOCK_REJECTED_DEVON_GOODS", "CAPT. STERN is upstairs"),
+    "wally-mauville": ("FLAG_DEFEATED_WALLY_MAUVILLE", "WATTSON's GYM is in MAUVILLE CITY"),
+    "WATTSON_1": ("FLAG_BADGE03_GET", "TEAM MAGMA shuts the road"),
+    "MAXIE_MT_CHIMNEY": ("FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY", "Follow JAGGED PASS"),
+    "FLANNERY_1": ("FLAG_BADGE04_GET", "Your father battles you now"),
+    "NORMAN_1": ("FLAG_BADGE05_GET", "ADMIN SHELLY is on its top floor"),
+    "SHELLY_WEATHER_INSTITUTE": ("FLAG_HIDE_ROUTE_119_TEAM_AQUA", "The bridge by the INSTITUTE is free"),
+    "WINONA_1": ("FLAG_BADGE06_GET", "First climb MT. PYRE"),
+    "MAXIE_MAGMA_HIDEOUT": ("FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT", "CAPT. STERN needs you at the HARBOR"),
+    "MATT": ("FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE", "The sea is open"),
+    "TATE_AND_LIZA_1": ("FLAG_BADGE07_GET", "TEAM MAGMA is raiding the SPACE CENTER"),
+    "ARCHIE": ("FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN", "The weather has gone mad"),
+    "trial 1": ("VAR_MONOTYPE_TRIALS", "THREE TRIALS: 1 of 3"),
+    "trial 2": ("VAR_MONOTYPE_TRIALS", "THREE TRIALS: 2 of 3"),
+    "trial 3": ("VAR_MONOTYPE_TRIALS", "WALLACE waits at the SKY PILLAR"),
+    "sky pillar with 3 trials": ("VAR_SKY_PILLAR_STATE", "The storm is not over"),
+    "sootopolis": ("VAR_SKY_PILLAR_STATE", "MAXIE and ARCHIE stand by the GYM's door"),
+    "JUAN_1": ("FLAG_BADGE08_GET", "VICTORY ROAD opens once you have"),
+    "league gate closed": ("FLAG_LEAGUE_GATE_OPEN", "Legends faced: 0 of 3"),
+    "league gate no-leaders": ("FLAG_LEAGUE_GATE_OPEN", "LEADERS beaten again: 0 of 4"),
+    "before league gate open": ("FLAG_LEAGUE_GATE_OPEN", "The official at VICTORY ROAD lets you in now"),
+    "league gate open": ("FLAG_LEAGUE_GATE_OPEN", "Cross VICTORY ROAD"),
+    "wally-victory-road": ("FLAG_HIDE_EVER_GRANDE_CITY_RIVAL", "Cross VICTORY ROAD"),
+    "rival-ever-grande": ("FLAG_HIDE_EVER_GRANDE_CITY_RIVAL", "Challenge the POKéMON LEAGUE"),
+    "SIDNEY": ("FLAG_SYS_GAME_CLEAR", "Next: PHOEBE"),
+    "PHOEBE": ("FLAG_SYS_GAME_CLEAR", "Next: GLACIA"),
+    "GLACIA": ("FLAG_SYS_GAME_CLEAR", "Next: DRAKE"),
+    "DRAKE": ("FLAG_SYS_GAME_CLEAR", "Next: WALLACE"),
+    "credits": ("FLAG_SYS_GAME_CLEAR", "You are the CHAMPION! Your father"),
+    "mentor-goodbye": ("FLAG_MENTOR_SAID_GOODBYE", "PROF. BIRCH's study is finished"),
+    "birch-study": ("FLAG_BIRCH_CLOSED_STUDY", "WALLY wants a rematch"),
+}
+STORY_IDS = flag_ids(*{step for step, _ in NEXT_STEP.values()})
+play_story.gba = gba
 
 
 def function_names() -> dict[int, str]:
@@ -248,6 +298,46 @@ class Run:
         if value is not None:
             self.emu.write(at, struct.pack("<H", value))
         return struct.unpack("<H", self.emu.read(at, 2))[0]
+
+    def next_step(self, scene: str) -> None:
+        """What the quest log's Next Step says right after `scene` (NEXT_STEP). The run holds every Badge and hardly any
+        story flag, so for the moment of the look the story is put where the scene belongs: the steps before the one it
+        ends are done, the later ones are not. That one step is left as the scene's own script has left it."""
+        name, words = NEXT_STEP[scene]
+        ends, steps = STORY_IDS[name], play_story.story_steps(self.emu.rom, STORY_TABLE)
+        clear, credits = self.badge_flag - 3, 9  # FLAG_SYS_GAME_CLEAR, STEP_AFTER_CREDITS
+        at = next(i for i, step in enumerate(steps) if step[2] == ends)
+        held = steps[at][0] + (ends in (clear, *range(self.badge_flag, self.badge_flag + 8)) and self.flag(ends))  # this scene won the Badge
+        before = self.emu.read(self.u32("gSaveBlock1Ptr") + self.flags_at, self.vars_at + 0x200 - self.flags_at)
+        for badge in range(8):
+            if self.badge_flag + badge != ends:
+                self.set_flag(self.badge_flag + badge, badge < held)
+        if clear != ends:
+            self.set_flag(clear, held == credits)
+        rows = [(i, done, value) for i, (group, _, done, value, _) in enumerate(steps) if group == held and done and done != ends
+                and done != clear and not self.badge_flag <= done < self.badge_flag + 8]
+        for past in (False, True):  # the past last: a variable can stand in an earlier and in a later row
+            for i, done, value in rows:
+                if (i < at) != past:
+                    continue
+                if done >= 0x4000:
+                    self.var(done, value if past else 0)
+                else:
+                    self.set_flag(done, past)
+        self.press("START", release=30)
+        self.press("SELECT", release=120)
+        if self.screen() == "CB2_QuestLog":
+            log = struct.unpack("<I", self.emu.read(QUEST_LOG, 4))[0]
+            self.press("DOWN", self.emu.read(log, QUEST_COUNT).index(0), release=20)  # QUEST_STORY: rewards that wait come first
+            self.shot(f"next-{scene.replace(' ', '-')}-room")
+            said = decode(self.emu.read(self.emu.symbols["gStringVar4"], 1000))
+            if squash(words) not in squash(said):
+                self.problems.append(f"Next Step after {scene}: wanted {words!r}, the log says {said!r}")
+            self.press("B", release=120)
+        else:
+            self.problems.append(f"Next Step after {scene}: the quest log did not open ({self.screen()})")
+        self.finish_scene(f"the log after {scene}")
+        self.emu.write(self.u32("gSaveBlock1Ptr") + self.flags_at, before)  # (the save block can have moved)
 
     def set_flag(self, flag: int, on: bool = True) -> None:
         at = self.u32("gSaveBlock1Ptr") + self.flags_at + flag // 8
@@ -425,6 +515,7 @@ class Run:
             if "friendofmine" in squash(decode(said)):  # Birch names the mentor (TXT-031): kept for mentor_introduced
                 self.birch_said = decode(said)
         self.press("B", 8, release=50)                                                 # B closes a repeat
+        self.next_step("lab")
         # The type's legendary at Lv91, to the front of the party.
         number = SPECIES_IDS[LEGENDARIES[self.type]] - 1
         self.shot("setup-lab", keep=False)
@@ -531,6 +622,7 @@ class Run:
         party = self.party()
         if len(party) != min(before + 1, 6) and before < 6:
             self.problems.append(f"trial {stage + 1}: {species} did not join: {party}")
+        self.next_step(f"trial {stage + 1}")
         if area.json["weather"] == "WEATHER_SHADE":  # a plain fadescreen put the shade on twice (BUG-016)
             after = self.map_colours()
             self.warp(map_name, spot)
@@ -622,6 +714,8 @@ class Run:
             return
         if name in CALLS:  # as if the earlier trials were done and this one is not open yet
             self.var(VAR_MONOTYPE_TRIALS, CALLS[name])
+        if name in NEXT_STEP and (won := STORY_IDS[NEXT_STEP[name][0]]) in range(self.badge_flag, self.badge_flag + 8):
+            self.set_flag(won, False)  # the win has to bring it (next_step asks)
         if name == "NORMAN_1":
             self.var(0x4085, 6)  # VAR_PETALBURG_GYM_STATE: four badges, he accepts
             self.set_flag(self.badge_flag + 7, False)  # with Badge 8 he waits at the entrance for a rematch
@@ -665,6 +759,8 @@ class Run:
             if caller != bytes(0xBB + ord(c) - ord("A") for c in MENTOR_NAMES[self.type]):
                 self.problems.append(f"boss {name}: the mentor did not phone about trial {CALLS[name] + 1}")
             self.var(VAR_MONOTYPE_TRIALS, 3)
+        if name in NEXT_STEP:
+            self.next_step(name)
         self.debug_menu(); self.press("DOWN", 2); self.press("A", release=30)  # Party > Heal party: HP and PP for the next one
         self.press("DOWN", 2); self.shot("heal-menu", keep=False); self.press("A", release=40); self.press("B", 3, release=30)
         self.shot("healed", keep=False)
@@ -727,6 +823,7 @@ class Run:
                          "party": self.party()}
             if save.read_bytes() != saved:
                 self.problems.append(f"credits {how}: the save file changed after the Hall of Fame")
+        self.next_step("credits")
         for what in ends["watched"]:
             if ends["watched"][what] != ends["skipped"][what]:
                 self.problems.append(f"credits: skipping them leaves a different {what}")
@@ -745,10 +842,12 @@ class Run:
             self.finish_scene(f"sky pillar with {trials} trials", shots=f"sky{trials}")
             if self.var(VAR_SKY_PILLAR_STATE) != state:
                 self.problems.append(f"sky pillar with {trials} trials: VAR_SKY_PILLAR_STATE is {self.var(VAR_SKY_PILLAR_STATE)}, wanted {state}")
+        self.next_step("sky pillar with 3 trials")
         self.warp("SOOTOPOLIS_CITY", (43, 32))  # as if stepping out of the Pokémon Center: it arrives and ends the clash
         self.finish_scene("sootopolis", shots="sootopolis", every=8)
         if self.var(VAR_SKY_PILLAR_STATE) != 3:
             self.problems.append(f"sootopolis: VAR_SKY_PILLAR_STATE is {self.var(VAR_SKY_PILLAR_STATE)} after the scene, wanted 3")
+        self.next_step("sootopolis")
         self.warp("SKY_PILLAR_TOP", (14, 7))
         self.press("UP", hold=2, release=12)
         self.shot("sky-legendary-00-room")
@@ -775,11 +874,14 @@ class Run:
             self.set_flag(flag, False)  # (the run starts with eight Badges and every trainer beaten)
 
         def gate(label: str, opens: bool) -> None:
+            if opens:
+                self.next_step(f"before league gate {label}")
             self.warp("EVER_GRANDE_CITY", (18, 44))
             self.press("UP", hold=16, release=12); self.press("UP", hold=16, release=12)
             self.finish_scene(f"league gate {label}", shots=f"gate-{label}")
             if self.flag(ROAD["FLAG_LEAGUE_GATE_OPEN"]) != opens or (self.position() == (18, 42)) != opens:
                 self.problems.append(f"league gate {label}: open flag {self.flag(ROAD['FLAG_LEAGUE_GATE_OPEN'])}, player at {self.position()}")
+            self.next_step(f"league gate {label}")
 
         def legend(label: str, spot: int, level: int, flag: str) -> None:
             for _ in range(60):
@@ -953,7 +1055,7 @@ class Run:
                 if visit == 0 and not self.flag(flag):
                     self.problems.append(f"quest log: {folder}'s NPC did not give the quest")
         self.set_flag(QUEST_FLAGS["FLAG_RECEIVED_COIN_CASE"])  # one done: it moves below the open ones
-        entries = 5  # story, mentor, trials and the two given
+        entries = 6  # story, mentor, field moves, trials and the two given
         self.start_menu_lines()
         self.press("START", release=30)
         self.press("SELECT", release=120)   # SELECT still opens the quest log from the start menu
@@ -1094,9 +1196,11 @@ class Run:
         flags = self.badge_flag + 6, PEOPLE["FLAG_DOCK_REJECTED_DEVON_GOODS"], PEOPLE["FLAG_DELIVERED_DEVON_GOODS"]
         for flag in flags:
             self.set_flag(flag, False)
+        self.next_step("before dock")
         # As many A presses as there are boxes: one more would start the talk again.
         self.ends_on("dock-first", "SlateportCity_SternsShipyard_1F", (5, 5), "Could you take that to CAPT. STERN for me?", 9)
         self.ends_on("dock-again", "SlateportCity_SternsShipyard_1F", (5, 5), "Could you deliver that parcel to him there?", 2)
+        self.next_step("dock")
         self.set_flag(flags[0])
 
     def people(self) -> None:
@@ -1183,6 +1287,7 @@ class Run:
         self.finish_scene("Wally's lesson")
         if self.var(0x4057) != 3:
             self.problems.append("Wally's lesson: the scene did not finish")
+        self.next_step("Wally's lesson")
         self.var(0x4057, states[0]); self.var(0x4085, states[1])
         self.var(0x405E, 0)  # VAR_SOOTOPOLIS_CITY_STATE: no scene starts
         # Norman with one to three Badges says what opens his doors (gym states 3 to 5; he stands at the entrance).
@@ -1224,12 +1329,14 @@ class Run:
             self.said_type("the mentor's goodbye")
             if not self.flag(PEOPLE["FLAG_MENTOR_SAID_GOODBYE"]):
                 self.problems.append("the mentor's goodbye was not recorded")
+            self.next_step("mentor-goodbye")
         self.set_flag(PEOPLE["FLAG_BIRCH_CLOSED_STUDY"], False)
         self.var(0x40D3, 6)
         if self.talk("birch-study", "LittlerootTown_ProfessorBirchsLab", (6, 4), 9):  # the Champion hears what the study found
             self.said_type("Prof. Birch's study")
             if not self.flag(PEOPLE["FLAG_BIRCH_CLOSED_STUDY"]):
                 self.problems.append("Prof. Birch's study: the scene was not recorded")
+            self.next_step("birch-study")
         self.encounter("rival-rematch", "LittlerootTown_ProfessorBirchsLab", (5, 10), False, {0x40D3: 6}, False)  # VAR_DEX_UPGRADE_JOHTO_STARTER_STATE
         self.set_flag(PEOPLE["FLAG_SYS_GAME_CLEAR"], False)
 
@@ -1264,6 +1371,9 @@ class Run:
             self.set_flag(self.badge_flag + badge, False)
         self.set_flag(flag, False)
         made, before = self.var(0x40BB), len(self.party())  # VAR_MONOTYPE_EXCHANGES
+        self.set_flag(STORY_IDS["FLAG_VISITED_RUSTBORO_CITY"], False)  # the run has been there: Next Step would be past it
+        if self.type in GIFT_TYPES:
+            self.next_step("before the gift")
         self.warp("PETALBURG_CITY_POKEMON_CENTER_1F", (aide[0] - 1, aide[1]))
         self.press("RIGHT", hold=2, release=12)
         self.press("RIGHT", hold=2, release=12)
@@ -1280,6 +1390,7 @@ class Run:
             self.shot(f"gift-done-{i:02d}")
             self.press("B", release=20)
         self.finish_scene("petalburg gift")
+        self.next_step("petalburg gift")
         wanted = self.type in GIFT_TYPES
         if self.flag(flag) != wanted or len(self.party()) != before + wanted:
             self.problems.append(f"petalburg gift: {'none came' if wanted else 'a type that gets none was given one'} (party {self.party()})")
@@ -1611,6 +1722,8 @@ class Run:
             self.shot(f"{label}-after-{i:02d}")
             self.press("B", release=20)
         self.finish_scene(label)
+        if label in NEXT_STEP:
+            self.next_step(label)
 
     def money(self) -> int:
         word = lambda block, at: struct.unpack("<I", self.emu.read(self.u32(block) + at, 4))[0]

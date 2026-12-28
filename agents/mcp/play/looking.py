@@ -36,7 +36,7 @@ def state(name: str) -> str:
                          "no way to them from this spot now: " + ", ".join(dict.fromkeys(far)) if far else ""])) + ".")
     except (gba.ToolError, KeyError, FileNotFoundError, StopIteration):
         lines.append(f"Screen: {g.screen()}. {badges}, ¥{g.money()}.")
-    if "sStoryGoals" in g.at:  # the "Next Step" entry of START > QUESTS: one line per Badge count
+    if "sStorySteps" in g.at:  # the "Next Step" entry of START > QUESTS
         lines.append(f"Next: {next_step(g)}" + ("" if ASK_HINTS else story(g) + gym_tip(g)))
     if g.map_folder() == LEAGUE_HALL:
         lines.append("This hall has a nurse and a shop counter (`buy`: Potions, Revives). Past the door there is neither until the Champion is beaten.")

@@ -1,6 +1,7 @@
 #include "global.h"
 #include "battle_main.h"
 #include "event_data.h"
+#include "field_move.h"
 #include "monotype.h"
 #include "overworld.h"
 #include "region_map.h"
@@ -721,6 +722,171 @@ static bool32 IsInSeafloorCavern(void)
     return gMapHeader.regionMapSectionId == MAPSEC_SEAFLOOR_CAVERN;
 }
 
+// Badge 8 is not the last step: three legendary spots and four rematches open Victory Road. FALSE once both are done.
+static bool32 BufferGateStep(void)
+{
+    u8 *end;
+
+    if (FlagGet(FLAG_LEAGUE_GATE_OPEN)
+     || (CountMonotypeSpots() >= MONOTYPE_LEAGUE_SPOTS && CountMonotypeGymRematches() >= MONOTYPE_LEAGUE_REMATCHES))
+        return FALSE;
+    ConvertIntToDecimalStringN(gStringVar2, CountMonotypeSpots(), STR_CONV_MODE_LEFT_ALIGN, 1);
+    ConvertIntToDecimalStringN(gStringVar3, CountMonotypeGymRematches(), STR_CONV_MODE_LEFT_ALIGN, 1);
+    // What to do, where to read more, and which Leaders are left (players did not know what came next).
+    end = StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("VICTORY ROAD opens once you have\nfaced 3 legendary POKéMON and\lbeaten 4 GYM LEADERS again."));
+    if (CountMonotypeSpots() < MONOTYPE_LEAGUE_SPOTS)
+        end = StringExpandPlaceholders(end, COMPOUND_STRING("\lLegends faced: {STR_VAR_2} of 3. Press\lDOWN for LEGENDS: it says where\lthey wait."));
+    else
+        end = StringExpandPlaceholders(end, COMPOUND_STRING("\lLegends faced: {STR_VAR_2}. That is enough."));
+    if (CountMonotypeGymRematches() < MONOTYPE_LEAGUE_REMATCHES)
+    {
+        static const u8 *const sLeaders[NUM_BADGES] = {COMPOUND_STRING("ROXANNE"), COMPOUND_STRING("BRAWLY"), COMPOUND_STRING("WATTSON"), COMPOUND_STRING("FLANNERY"),
+                                                       COMPOUND_STRING("NORMAN"), COMPOUND_STRING("WINONA"), COMPOUND_STRING("TATE and LIZA"), COMPOUND_STRING("JUAN")};
+        u32 named = 0;
+
+        end = StringExpandPlaceholders(end, COMPOUND_STRING("\lLEADERS beaten again: {STR_VAR_3} of 4.\lThey wait in their GYMS. Still to\lface:"));
+        for (u32 i = 0; i < NUM_BADGES; i++)
+        {
+            if (IsMonotypeGymRematchWon(i))
+                continue;
+            end = StringCopy(end, named == 0 ? COMPOUND_STRING(" ") : named % 3 == 0 ? COMPOUND_STRING(",\l") : COMPOUND_STRING(", "));
+            end = StringCopy(end, sLeaders[i]);
+            named++;
+        }
+        StringCopy(end, COMPOUND_STRING("."));
+    }
+    else
+    {
+        StringExpandPlaceholders(end, COMPOUND_STRING("\lLEADERS beaten again: {STR_VAR_3}. That is enough."));
+    }
+    return TRUE;
+}
+
+static bool32 StoryStepDone(const struct StoryStep *step)
+{
+    switch (step->when)
+    {
+    case STEP_GIFT_WAITING:
+        if (!IsMonotypeGiftWaiting())
+            return TRUE;
+        break;
+    case STEP_IN_CAVERN:
+        if (!IsInSeafloorCavern())
+            return TRUE;
+        break;
+    case STEP_TRIALS:
+        if (VarGet(VAR_MONOTYPE) == TYPE_NONE)
+            return TRUE;
+        break;
+    case STEP_REMATCHES:
+        return CountMonotypeGymRematches() >= NUM_BADGES;
+    case STEP_SPOTS:
+        return CountMonotypeSpots() >= MONOTYPE_SPOTS;
+    }
+    return step->done >= VARS_START ? VarGet(step->done) >= step->value : FlagGet(step->done);
+}
+
+// The first step of these Badges that is not done, into gStringVar4 (data/quests.h, sStorySteps). Returns the entry's state.
+static u32 BufferStoryStep(u32 badges)
+{
+    const struct StoryStep *step = sStorySteps;
+    u32 map, species;
+
+    // Every group of rows ends on one that holds as long as the group is asked for: its Badge, or nothing at all.
+    while (step->badges != badges || StoryStepDone(step))
+        step++;
+    if (step->when == STEP_TRIALS)
+        BufferMonotypeTrialsLeft();
+    else if (step->when == STEP_REMATCHES || step->when == STEP_SPOTS)
+        ConvertIntToDecimalStringN(gStringVar2, step->when == STEP_SPOTS ? CountMonotypeSpots() : CountMonotypeGymRematches(), STR_CONV_MODE_LEFT_ALIGN, 1);
+    StringExpandPlaceholders(gStringVar4, step->text);
+    if (step->when == STEP_TRIALS && GetMonotypeOpenTrial(&map, &species))
+    {
+        AppendTrialSpot(map);
+        if (map == MAP_NEW_MAUVILLE_INSIDE && !CheckBagHasItem(ITEM_BASEMENT_KEY, 1))
+            StringAppend(gStringVar4, COMPOUND_STRING("\pWATTSON in MAUVILLE CITY has the\nkey to that place."));
+    }
+    return step->when == STEP_ALWAYS && step->done == 0 ? QUEST_DONE : QUEST_OPEN;
+}
+
+enum { MOVE_WORKS, MOVE_NEXT, MOVE_LATER };
+
+// Which Badge unlocks a field move, 1 to 8.
+static u32 FieldMoveBadge(u32 i)
+{
+    return gFieldMoveInfo[sFieldMoveHms[i].fieldMove].arg + 1;
+}
+
+static u32 FieldMoveStatus(u32 i, u32 nextBadge)
+{
+    if (IsFieldMoveUnlocked(sFieldMoveHms[i].fieldMove))
+        return MOVE_WORKS;
+    return FieldMoveBadge(i) == nextBadge ? MOVE_NEXT : MOVE_LATER;
+}
+
+// "CUT, FLASH", or "SURF (BADGE 5), DIVE (7)" for the later ones; `perLine` to a line.
+static u8 *AppendFieldMoves(u8 *end, u32 status, u32 nextBadge, u32 perLine)
+{
+    u32 named = 0;
+
+    for (u32 i = 0; i < ARRAY_COUNT(sFieldMoveHms); i++)
+    {
+        if (FieldMoveStatus(i, nextBadge) != status)
+            continue;
+        if (named != 0)
+            end = StringCopy(end, named % perLine == 0 ? COMPOUND_STRING(",\l") : COMPOUND_STRING(", "));
+        BufferMonotypeCapitals(end, GetMoveName(FieldMove_GetMoveId(sFieldMoveHms[i].fieldMove)));
+        end += StringLength(end);
+        if (status == MOVE_LATER)
+        {
+            end = StringCopy(end, named == 0 ? COMPOUND_STRING(" (BADGE ") : COMPOUND_STRING(" ("));
+            end = ConvertIntToDecimalStringN(end, FieldMoveBadge(i), STR_CONV_MODE_LEFT_ALIGN, 1);
+            end = StringCopy(end, COMPOUND_STRING(")"));
+        }
+        named++;
+    }
+    return StringCopy(end, COMPOUND_STRING("."));
+}
+
+// The next Badge's field moves, what works already, where the HMs within reach are handed over, and what comes later.
+static u32 BufferFieldMovesEntry(void)
+{
+    u32 nextBadge = 0, count[3] = {0}, toCollect = 0, i;
+    u8 *end = gStringVar4;
+
+    for (i = ARRAY_COUNT(sFieldMoveHms); i-- > 0;)
+    {
+        if (!IsFieldMoveUnlocked(sFieldMoveHms[i].fieldMove))
+            nextBadge = FieldMoveBadge(i);
+    }
+    for (i = 0; i < ARRAY_COUNT(sFieldMoveHms); i++)
+        count[FieldMoveStatus(i, nextBadge)]++;
+    if (count[MOVE_NEXT] != 0)
+    {
+        ConvertIntToDecimalStringN(gStringVar2, nextBadge, STR_CONV_MODE_LEFT_ALIGN, 1);
+        end = StringExpandPlaceholders(end, COMPOUND_STRING("Next, with BADGE {STR_VAR_2}: "));
+        end = AppendFieldMoves(end, MOVE_NEXT, nextBadge, 4);
+        end = StringCopy(end, COMPOUND_STRING("\nThe BADGE alone is enough: any of\lyour POKéMON can do it, and none has\lto learn it."));
+        if (count[MOVE_WORKS] != 0)
+            end = AppendFieldMoves(StringCopy(end, COMPOUND_STRING("\pWorking now:\n")), MOVE_WORKS, nextBadge, 4);
+    }
+    else
+    {
+        end = StringCopy(end, COMPOUND_STRING("Your BADGES unlock every field move.\nThey alone are enough: any of your\lPOKéMON can do them, and none has to\llearn them. DIG works like that too\lnow."));
+    }
+    for (i = 0; i < ARRAY_COUNT(sFieldMoveHms); i++)
+    {
+        if (FieldMoveStatus(i, nextBadge) == MOVE_LATER || FlagGet(sFieldMoveHms[i].received))
+            continue;
+        if (toCollect++ == 0)
+            end = StringCopy(end, COMPOUND_STRING("\pHMs to collect, for use in battle\nonly:"));
+        end = StringCopy(end, sFieldMoveHms[i].where);
+    }
+    if (count[MOVE_LATER] != 0)
+        end = AppendFieldMoves(StringCopy(end, COMPOUND_STRING("\pLater:\n")), MOVE_LATER, nextBadge, 2);
+    return count[MOVE_WORKS] == ARRAY_COUNT(sFieldMoveHms) && toCollect == 0 ? QUEST_DONE : QUEST_OPEN;
+}
+
 // The entry's title goes to gStringVar1 and what to do next to gStringVar4.
 u32 BufferMonotypeQuestEntry(u32 quest)
 {
@@ -735,150 +901,19 @@ u32 BufferMonotypeQuestEntry(u32 quest)
     switch (quest)
     {
     case QUEST_STORY:
-        StringCopy(gStringVar1, COMPOUND_STRING("Next Step"));
         // The first Badge missing, not the count: a player can beat WATTSON before BRAWLY.
         for (badges = 0; badges < NUM_BADGES && FlagGet(FLAG_BADGE01_GET + badges); badges++)
             ;
-        text = sStoryGoals[badges];
-        // The story steps a Badge goal hides (the playthroughs lost hours at both).
-        if (!FlagGet(FLAG_SYS_POKEDEX_GET))
-            text = COMPOUND_STRING("Meet PROF. BIRCH's child on ROUTE 103,\nnorth of OLDALE TOWN, then go back\lto the LAB in LITTLEROOT TOWN.");
-        else if (badges == 0 && VarGet(VAR_PETALBURG_CITY_STATE) == 0)
-            // a boy walks you back from the west exit until you have been in (all seven runs of Dec 23 were lost here)
-            text = COMPOUND_STRING("Your father runs PETALBURG's GYM,\nwest of OLDALE TOWN. Go in and see\lhim before you leave for ROUTE 104.");
-        else if (badges == 0 && IsMonotypeGiftWaiting())
-            text = COMPOUND_STRING("Earn your first BADGE.\nROXANNE's GYM is in RUSTBORO CITY.\lBefore that, see the PROFESSOR's aide\lin PETALBURG's POKéMON CENTER. He\lhas a free POKéMON for you.");
-        else if (badges == 1 && FlagGet(FLAG_DEVON_GOODS_STOLEN) && !FlagGet(FLAG_RECOVERED_DEVON_GOODS))
-            // MR. BRINEY sails only after this (a run waited at his boat for half an hour)
-            text = COMPOUND_STRING("TEAM AQUA stole DEVON's GOODS.\nThe thief ran east along ROUTE 116,\linto RUSTURF TUNNEL.");
-        else if (badges == 1 && FlagGet(FLAG_RECOVERED_DEVON_GOODS) && !FlagGet(FLAG_RECEIVED_POKENAV))
-            text = COMPOUND_STRING("Take DEVON's GOODS to RUSTBORO CITY.\nMR. STONE of DEVON CORP. knows a\lsailor who goes to DEWFORD TOWN.");
-        // MR. BRINEY is at home only after DEVON's errand, which starts on the street just west of ROXANNE's GYM (players
-        // went to his empty cottage). "Walk by the GYM", not "walk east": the way to ROUTE 116 need not cross that street.
-        else if (badges == 1 && !FlagGet(FLAG_DEVON_GOODS_STOLEN) && !FlagGet(FLAG_RECOVERED_DEVON_GOODS) && !FlagGet(FLAG_RECEIVED_POKENAV))
-            text = COMPOUND_STRING("There is trouble in RUSTBORO CITY.\nWalk by ROXANNE's GYM before you\lset off for DEWFORD TOWN.");
-        else if (badges == 1 && FlagGet(FLAG_RECEIVED_POKENAV) && !FlagGet(FLAG_VISITED_DEWFORD_TOWN))
-            text = COMPOUND_STRING("MR. BRINEY will sail you to DEWFORD\nTOWN, where BRAWLY's GYM is. His\lcottage is on ROUTE 104, by the sea.");
-        // Hints, not a walkthrough: agent runs lost hours at Slateport and on the way to Lavaridge.
-        else if (badges == 2 && !FlagGet(FLAG_DELIVERED_STEVEN_LETTER))
-            // until then MR. BRINEY doesn't sail to SLATEPORT
-            text = COMPOUND_STRING("MR. STONE's LETTER is for STEVEN.\nHe is deep in GRANITE CAVE (on\lROUTE 106), near DEWFORD TOWN.");
-        // Two steps (15 of 18 games asked for help here): until DOCK has spoken a line of grunts bars the MUSEUM.
-        else if (badges == 2 && !FlagGet(FLAG_DOCK_REJECTED_DEVON_GOODS) && !FlagGet(FLAG_DELIVERED_DEVON_GOODS))
-            text = COMPOUND_STRING("DEVON's GOODS are for CAPT. STERN.\nAsk DOCK where he is, in STERN's\lSHIPYARD in SLATEPORT CITY.");
-        else if (badges == 2 && !FlagGet(FLAG_DELIVERED_DEVON_GOODS))
-            text = COMPOUND_STRING("CAPT. STERN is upstairs in\nSLATEPORT's OCEANIC MUSEUM. Bring\lhim DEVON's GOODS. TEAM AQUA blocks\lROUTE 110 until he has them.");
-        else if (badges == 3 && !FlagGet(FLAG_MET_ARCHIE_METEOR_FALLS))
-            text = COMPOUND_STRING("TEAM MAGMA shuts the road to\nLAVARIDGE. Follow their crew:\lthrough FIERY PATH to FALLARBOR\lTOWN, then METEOR FALLS on\lROUTE 114.");
-        else if (badges == 3 && !FlagGet(FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY))
-            text = COMPOUND_STRING("TEAM MAGMA is on MT. CHIMNEY. Ride\nthe CABLE CAR on ROUTE 112 and stop\lthem. LAVARIDGE TOWN lies below.");
-        else if (badges == 5 && !FlagGet(FLAG_HIDE_ROUTE_119_TEAM_AQUA))
-            // their lookouts hold ROUTE 119's bridge until the INSTITUTE is cleared (a run lost two hours there)
-            text = COMPOUND_STRING("TEAM AQUA has taken over the\nWEATHER INSTITUTE on ROUTE 119.\lTheir ADMIN SHELLY is on its top floor.");
-        else if (badges == 5 && !FlagGet(FLAG_RECEIVED_DEVON_SCOPE))
-            text = COMPOUND_STRING("Something unseen blocks the GYM in\nFORTREE CITY. STEVEN, on ROUTE 120\least of the city, can help.");
-        else if (badges == 6 && !FlagGet(FLAG_RECEIVED_RED_OR_BLUE_ORB))
-            text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nClimb MT. PYRE, off ROUTE 122, to\lits summit first.");
-        // The hideout before the HARBOR: its last floor starts CAPT. STERN's scene (a run waited at the HARBOR for hours).
-        else if (badges == 6 && !FlagGet(FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT))
-            text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nRide the CABLE CAR up MT. CHIMNEY\land walk down JAGGED PASS. Your\lMAGMA EMBLEM opens the hideout:\lstop MAXIE on its lowest floor.");  // (a run left after the first floor, TXT-013)
-        // FLAG_MET_TEAM_AQUA_HARBOR: the scene itself. (Stern's own flag is set only after the hideout: the log never moved on.)
-        else if (badges == 6 && !FlagGet(FLAG_MET_TEAM_AQUA_HARBOR))
-            text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nCAPT. STERN needs you at the\lHARBOR, the big building in the\lnorth-east of SLATEPORT CITY.");
-        else if (badges == 6 && !FlagGet(FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE))
-            text = COMPOUND_STRING("TEAM AQUA's WAILMER bars the sea to\nMOSSDEEP until you beat their\lhideout, a cave in the north-east\lof LILYCOVE CITY. SURF there.");
-        // A grunt bars the cavern's door until both are done (Dec 23: four runs of four stood there, three for good).
-        // The variable, not FLAG_DEFEATED_MAGMA_SPACE_CENTER: the rival's call soon after clears that flag again.
-        else if (badges == 7 && VarGet(VAR_MOSSDEEP_CITY_STATE) < 3)
-            text = COMPOUND_STRING("TEAM MAGMA is raiding the SPACE\nCENTER in MOSSDEEP CITY. STEVEN is\lupstairs. Join him against MAXIE.");
-        else if (badges == 7 && !FlagGet(FLAG_RECEIVED_HM_DIVE))
-            text = COMPOUND_STRING("STEVEN has something for you at his\nhouse in MOSSDEEP CITY.");
-        else if (badges == 7 && !FlagGet(FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN) && IsInSeafloorCavern())
-            text = COMPOUND_STRING("ARCHIE is deep in this cave. Go on\nto its farthest room.");
-        // The dive ends in a small room with the stolen submarine and nothing else: nothing there says to come up.
-        else if (badges == 7 && !FlagGet(FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN))
-            text = COMPOUND_STRING("TEAM AQUA went under the sea. DIVE\non ROUTE 128, south of MOSSDEEP,\land come up beside the sunken sub:\lthe SEAFLOOR CAVERN is there.");
-        // The CAVE OF ORIGIN can't be entered until STEVEN has walked the player there.
-        else if (badges == 7 && !FlagGet(FLAG_WALLACE_GOES_TO_SKY_PILLAR) && !FlagGet(FLAG_STEVEN_GUIDES_TO_CAVE_OF_ORIGIN))
-            text = COMPOUND_STRING("The weather has gone mad. DIVE on\nROUTE 126 into SOOTOPOLIS CITY.\lTalk to STEVEN there: he takes you\lto the CAVE OF ORIGIN and WALLACE.");
-        else if (badges == 7 && !FlagGet(FLAG_WALLACE_GOES_TO_SKY_PILLAR))
-            text = COMPOUND_STRING("The weather has gone mad. DIVE on\nROUTE 126 into SOOTOPOLIS CITY and\lfind WALLACE in the CAVE OF ORIGIN.");
-        else if (badges == 7 && !FlagGet(FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE) && VarGet(VAR_SKY_PILLAR_STATE) == 1)
-            // The summit's scene ends the climb, but the clash goes on until the player is back in the city. Before the
-            // next line: the summit sets VAR_SOOTOPOLIS_CITY_STATE to 5 too.
-            text = COMPOUND_STRING("The storm is not over. Go back to\nSOOTOPOLIS CITY.");
-        else if (badges == 7 && !FlagGet(FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE) && VarGet(VAR_SOOTOPOLIS_CITY_STATE) == 5)
-            // the GYM's door opens once both have spoken (nothing in the scene says so)
-            text = COMPOUND_STRING("The sky over SOOTOPOLIS is calm.\nMAXIE and ARCHIE stand by the GYM's\ldoor. Talk to them both.");
-        else if (badges == 7 && !FlagGet(FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE) && trials < 3 && type != TYPE_NONE)
-            // the summit stays silent until the trials are done (Fire 2, Dec 17: two hours at the Gym door with 2 of 3)
-        {
-            // where, and how many are done (players looked for the trials for hours)
-            BufferMonotypeTrialsLeft();
-            StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("The SKY PILLAR answers only who has\npassed the THREE TRIALS: {STR_VAR_2} of 3.\pNext: "));
-            StringAppend(gStringVar4, gStringVar3);
-            if (GetMonotypeOpenTrial(&map, &species))
-                AppendTrialSpot(map);
-            if (GetMonotypeOpenTrial(&map, &species) && map == MAP_NEW_MAUVILLE_INSIDE && !CheckBagHasItem(ITEM_BASEMENT_KEY, 1))
-                StringAppend(gStringVar4, COMPOUND_STRING("\pWATTSON in MAUVILLE CITY has the\nkey to that place."));
-            StringCopy(gStringVar1, COMPOUND_STRING("Next Step"));
-            return state;
-        }
-        else if (badges == 7 && !FlagGet(FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE))
-            text = COMPOUND_STRING("Climb the SKY PILLAR on ROUTE 131,\neast of PACIFIDLOG TOWN, to its top.\lThen return to SOOTOPOLIS CITY.");
-        if (badges == NUM_BADGES && BufferLeagueStep())
-        {
-            StringCopy(gStringVar1, COMPOUND_STRING("Next Step"));
-            return state;
-        }
-        // Badge 8 is not the last step: three legendary spots and four rematches open Victory Road.
-        if (badges == NUM_BADGES && type != TYPE_NONE && !FlagGet(FLAG_LEAGUE_GATE_OPEN)
-         && (CountMonotypeSpots() < MONOTYPE_LEAGUE_SPOTS || CountMonotypeGymRematches() < MONOTYPE_LEAGUE_REMATCHES))
-        {
-            ConvertIntToDecimalStringN(gStringVar2, CountMonotypeSpots(), STR_CONV_MODE_LEFT_ALIGN, 1);
-            ConvertIntToDecimalStringN(gStringVar3, CountMonotypeGymRematches(), STR_CONV_MODE_LEFT_ALIGN, 1);
-            // What to do, where to read more, and which Leaders are left (players did not know what came next).
-            end = StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("VICTORY ROAD opens once you have\nfaced 3 legendary POKéMON and\lbeaten 4 GYM LEADERS again."));
-            if (CountMonotypeSpots() < MONOTYPE_LEAGUE_SPOTS)
-                end = StringExpandPlaceholders(end, COMPOUND_STRING("\lLegends faced: {STR_VAR_2} of 3. Press\lDOWN for LEGENDS: it says where\lthey wait."));
-            else
-                end = StringExpandPlaceholders(end, COMPOUND_STRING("\lLegends faced: {STR_VAR_2}. That is enough."));
-            if (CountMonotypeGymRematches() < MONOTYPE_LEAGUE_REMATCHES)
-            {
-                static const u8 *const sLeaders[NUM_BADGES] = {COMPOUND_STRING("ROXANNE"), COMPOUND_STRING("BRAWLY"), COMPOUND_STRING("WATTSON"), COMPOUND_STRING("FLANNERY"),
-                                                               COMPOUND_STRING("NORMAN"), COMPOUND_STRING("WINONA"), COMPOUND_STRING("TATE and LIZA"), COMPOUND_STRING("JUAN")};
-                u32 named = 0;
-
-                end = StringExpandPlaceholders(end, COMPOUND_STRING("\lLEADERS beaten again: {STR_VAR_3} of 4.\lThey wait in their GYMS. Still to\lface:"));
-                for (u32 i = 0; i < NUM_BADGES; i++)
-                {
-                    if (IsMonotypeGymRematchWon(i))
-                        continue;
-                    end = StringCopy(end, named == 0 ? COMPOUND_STRING(" ") : named % 3 == 0 ? COMPOUND_STRING(",\l") : COMPOUND_STRING(", "));
-                    end = StringCopy(end, sLeaders[i]);
-                    named++;
-                }
-                StringCopy(end, COMPOUND_STRING("."));
-            }
-            else
-            {
-                StringExpandPlaceholders(end, COMPOUND_STRING("\lLEADERS beaten again: {STR_VAR_3}. That is enough."));
-            }
-            StringCopy(gStringVar1, COMPOUND_STRING("Next Step"));
-            return state;
-        }
         if (FlagGet(FLAG_SYS_GAME_CLEAR))
-        {
-            // After the League the goal is the rematches: the rival (Birch's lab), Wally (Victory Road), the Leaders.
-            ConvertIntToDecimalStringN(gStringVar2, CountMonotypeGymRematches(), STR_CONV_MODE_LEFT_ALIGN, 1);
-            text = COMPOUND_STRING("You are the CHAMPION! Your rival,\nWALLY and the GYM LEADERS all want\lrematches. GYM LEADERS beaten: {STR_VAR_2}\lof 8. Each win earns a BOTTLE CAP.");
-            if (CountMonotypeGymRematches() >= NUM_BADGES)
-            {
-                state = QUEST_DONE;
-                text = COMPOUND_STRING("You are the CHAMPION, and every GYM\nLEADER has lost a rematch to you.\lThey still take challenges daily.");
-            }
-        }
-        break;
+            badges = STEP_AFTER_CREDITS;
+        // The LEAGUE's rooms, and before VICTORY ROAD the three legendary spots and four rematches, write their own text.
+        if (badges < NUM_BADGES || !(BufferLeagueStep() || (badges == NUM_BADGES && type != TYPE_NONE && BufferGateStep())))
+            state = BufferStoryStep(badges);
+        StringCopy(gStringVar1, COMPOUND_STRING("Next Step"));
+        return state;
+    case QUEST_FIELD_MOVES:
+        StringCopy(gStringVar1, COMPOUND_STRING("Field Moves"));
+        return BufferFieldMovesEntry();
     case QUEST_MENTOR:
         if (type >= NUMBER_OF_MON_TYPES || sMentors[type].name == NULL)
             return QUEST_HIDDEN;
@@ -1038,7 +1073,7 @@ u32 BufferMonotypeQuestEntry(u32 quest)
         }
         break;
     default:
-        if (quest >= QUEST_COUNT)
+        if (quest >= QUEST_SIDE_END)
             return QUEST_HIDDEN;
         side = &sSideQuests[quest - QUEST_SIDE];
         if (!FlagGet(side->startFlag))

@@ -20,6 +20,15 @@ all of it for the 18 types (scene letters in brackets below).
   Pokémon, Mega Evolution; not Wally and not Maxie's or Archie's other fights), Mom, Birch, Norman, Scott, Wally, Wallace, the first Nurse
   and one person in each town.
 
+## Next Step, the thread through the story
+The quest log's Next Step has one line for every thing the player has to do, from the lab to what is left after the
+credits, with the place and the way there. A line goes when its step is done, by a flag or variable the game sets itself.
+The lines, in play order, are the rows of `sStorySteps` (`app/src/monotype/data/quests.h`). Before the League its two
+counts, and inside the League the next opponent, take its place (`mentor.c`). Only the points that need explaining are
+named below. Where one line covers more than one moment, because no flag that has to be set tells them apart: crossing Route
+118 and reaching the Weather Institute; Wally and the way through Victory Road. The rival's rematch in the lab leaves no
+flag either, so Birch's line and the mentor's goodbye speak of it.
+
 ## Before Badge 1
 1. **New game.** Birch's speech asks for the type (18 choices) after the name. [n]
 2. **Littleroot.** As Emerald. On a New Game+ the player steps off the truck with the clock set and the house
@@ -36,11 +45,12 @@ all of it for the 18 types (scene letters in brackets below).
    - Once a visit's rival fight is won the mentor says less: Oldale drops its Route 103 lines, the later ones
      keep the greeting and the gift.
 6. **Petalburg.** Before Wally's catching lesson the game asks whether to watch. Wally catches one of the type's
-   early Pokémon. [p] Until then the west exit walks you back; Next Step sends you to Dad's Gym.
+   early Pokémon. [p] Until then the west exit walks you back; Next Step sends you to Dad's Gym, and after it through Petalburg
+   Woods to Rustboro.
    - The exchange aide in the Center says "A TRAINER like you? Take this one!" to a Dragon, Fairy, Fire, Ice or Steel
      player who has no Badge: any one Pokémon from the exchange list but the families the run is given later
      (starters, Egg, guardians, legendaries), for nothing, once. Next Step tells of it, after Dad's
-     Gym, while it waits. After it, after a Badge, and for every other type he is the usual aide. [x]
+     Gym, while it waits, with the way to Rustboro (there, with Roxanne's Gym). After it, after a Badge, and for every other type he is the usual aide. [x]
 7. **Routes 101 to 104, Petalburg Woods, Route 116.** Two kinds of the player's type are in the grass (three for Dragon,
    Fairy and Ice, four for Fire).
 8. **Rustboro's Gym.** No mentor before it (Oldale's scene had the advice). Before Gyms 2 to 8 the mentor waits in the Gym
@@ -66,9 +76,9 @@ all of it for the 18 types (scene letters in brackets below).
    Rival fight 2: lost or declined, the rival waits at the same spot until beaten once, however far the story has
    gone; beaten after the player has reached Dewford, the rival leaves (no boat hint). [d] A type quest in the Center (three different Pokémon of the type: 5 Great Balls). [m r p]
 10. **Devon goods.** As Emerald; the "goods recovered" flag is set with the item. The quest log's Next Step names
-    the trouble in Rustboro (by Roxanne's Gym, where the theft starts), the chase into Rusturf Tunnel, Mr. Stone (and the sailor he
+    the trouble in Rustboro (by Roxanne's Gym, where the theft starts), the chase into Rusturf Tunnel, the worker who waits in Rustboro's north-east, Mr. Stone (and the sailor he
     knows), Briney's boat from his cottage on Route 104, Steven's letter in Granite Cave after Badge 2 (Briney sails to
-    Slateport only then; Steven's thanks is a TM of the player's type, not Steel Wing: `sStevenTms`), Capt. Stern
+    Slateport only then; Steven's thanks is a TM of the player's type, not Steel Wing: `sStevenTms`), the boat to Slateport, Dock, Capt. Stern
     upstairs in the Oceanic Museum (Team Aqua blocks Route 110 until he has the goods; Dock too says he is at the
     Museum), then the road Team Magma shuts to Lavaridge (their crew: Fiery Path, Fallarbor, Meteor Falls) and Mt.
     Chimney by the cable car in turn.
@@ -102,11 +112,11 @@ all of it for the 18 types (scene letters in brackets below).
     top floor). Its scientist upstairs gives Castform; a player of any other type than Normal then hears that the
     exchange aide takes it, with two more from the PC, for one of the type. [p] Rival fight 4: they heal the team
     first (a fair fight wanted: no Center lies between it and the Institute's). [r]
-18. **Fortree.** Next Step points to Steven on Route 120 until he gives the Devon Scope. Wally rests in the Center and talks about the type (no battle). [p]
+18. **Fortree.** Next Step points to Steven on Route 120 until he gives the Devon Scope, then to the unseen thing before the Gym. Wally rests in the Center and talks about the type (no battle). [p]
 19. **Lilycove.** Mentor scene 5 after Badge 6 (names the legendary); rival fight 5 (Lv40, lead 42); a type quest. [m r p]
 20. **Mt. Pyre, Magma Hideout, the Harbor, Aqua Hideout.** As Emerald, speeches rewritten (Maxie has type lines of his own
     in the hideout, not those of Mt. Chimney again); at Mt. Pyre both
-    leaders later apologise. Next Step lists the three in the game's order; for the Magma Hideout it says the
+    leaders later apologise. Next Step gives the way to Mt. Pyre and lists the other three in the game's order; for the Magma Hideout it says the
     cable car, Jagged Pass, that the Magma Emblem opens it, and to stop Maxie on its lowest floor; for the Harbor,
     that it is in Slateport's north-east; for the Aqua Hideout, that it is a cave in Lilycove's north-east and that
     their Wailmer bars the sea until it is beaten. [b p]
@@ -116,13 +126,13 @@ all of it for the 18 types (scene letters in brackets below).
     the sunken submarine, and inside its rooms that Archie is in the farthest one.
 22. **Seafloor Cavern.** No Strength boulder can block a room any more (two floor tiles, two Rock Smash rocks).
     Archie's speech rewritten. [b]
-23. **Sootopolis.** Norman, Winona, Flannery, Wattson and the mentor hold the east shore. Next Step says to talk
-    to Steven, who takes the player to the Cave of Origin and Wallace. [s]
+23. **Sootopolis.** Norman, Winona, Flannery, Wattson and the mentor hold the east shore. Next Step says where to dive
+    into the city, then to talk to Steven, who takes the player to the Cave of Origin and Wallace. [s]
 24. **Sky Pillar.** The summit is silent until the three trials are done. Then the player's legendary wakes,
     flies to Sootopolis (the line says it is headed there), and Groudon and Kyogre back away. The storm lasts until
     the legendary has been met (Next Step: go back to Sootopolis). [s]
 25. **Sootopolis after the storm.** Maxie and Archie stay by the Gym until both are heard out (Next Step says so). Wallace
-    gives HM Waterfall. The legendary waits on the Sky Pillar at Lv50; the quest log says the
+    then stands before the Gym's door until he is spoken to (Next Step again) and gives HM Waterfall. The legendary waits on the Sky Pillar at Lv50; the quest log says the
     cracked floors need the Mach Bike. [s]
 
 ## After Badge 8: the road to the League
@@ -160,7 +170,10 @@ all of it for the 18 types (scene letters in brackets below).
     the party, boxes, bag, money and Badges do not). The trainer card's back counts the finished types and
     Birch's list marks them. [p n]
 36. **The rival** offers a rematch in the lab. The Leaders' daily rematches, the Totem Den (Lv66), the Battle
-    Frontier, Trainer Hill and Steven at Meteor Falls are open.
+    Frontier, Trainer Hill and Steven at Meteor Falls are open. Next Step goes on: Dad's S.S. Ticket at home, the
+    mentor's goodbye, Birch's study (the rival is there), Wally at Victory Road's exit, the eight rematches and the six
+    legendary spots (both counted), the type's legendary on the Sky Pillar, Steven, Scott on the ferry and the Battle
+    Frontier. Then the entry is done and says what can be played again, and that Birch can start a new study.
 
 ## Things that are the same everywhere
 - **Exchange aides** in every Pokémon Center: three Pokémon that are not the type for one that is, chosen from a
@@ -168,12 +181,15 @@ all of it for the 18 types (scene letters in brackets below).
 - **Emerald's four in-game trades** ask for an early catch of the type and give one found later.
 - **Quest log**: QUESTS in the start menu (SELECT there opens it too). Its Mentor entry names the next meeting from Oldale
   to the goodbye in Littleroot: who, where, when and what for (the order is in `GetMentorMeeting`, `mentor.c`). **DexNav**: R on the Pokédex list.
-- **Field moves** need only their Badge; no Pokémon has to learn an HM.
+- **Field moves** need only their Badge; no Pokémon has to learn an HM: Cut 1, Flash 2, Rock Smash and Fly 3, Strength 4,
+  Surf 5, Dive 7, Waterfall 8 (with eight, Dig too; Secret Power needs only its gift on Route 111). The HMs are handed
+  over where Emerald has them, to teach the move for battle. The quest log's **Field Moves** entry, there from the
+  start, names the next Badge's moves first, says that the Badge alone is enough, and where the HMs within reach are.
 - **A lost boss fight costs no money:** Gym Leaders, the rival, Wally, the villains' leaders and admins, the League.
   Every other loss costs what it does in the base game.
 
 ## What the agents' tools know (`agents/mcp/play/story.py`)
-`state` prints the quest log's Next Step (Petalburg's gift with it, while it waits) and adds: the story steps still in the way (`story`), the mentor's advice
+`state` prints the quest log's Next Step (read from the built ROM's `sStorySteps`; Petalburg's gift with it, while it waits) and adds: the story steps still in the way (`story`), the mentor's advice
 before the next Gym (`gym_tip`, which also says what follows a lost Gym or rival fight), a Rustboro rival fight still
 waiting (`rival_waits`), the open trial, and after Badge 8 the League's two counts with how to reach the
 spots, the grunts and the rematches. `fly` works from Badge 3. Change this file and those hints together.
