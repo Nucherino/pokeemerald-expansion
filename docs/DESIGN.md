@@ -66,12 +66,18 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 ## Systems
 - **Mentor**: six scenes with gifts (an early TM of the type, the held item, a strong TM of the type, two TMs against
   the rival's type; Dragon and Fairy get the strong one, Dragon Claw or Dazzling Gleam, after Badge 1 and the item after
-  Badge 2, because they lost the most before Badge 3), a phone call for each trial, a TM against each Gym in that town's Center
-  (`app/dev_scripts/monotype_gym_tms.py`), Hyper Training at the Totem Den (the list says where each stat stands, MAX or
+  Badge 2, because they lost the most before Badge 3), a phone call for each trial, advice before each Gym (the
+  first in Oldale's scene, the others in that town's Center), Hyper Training at the Totem Den (the list says where each stat stands, MAX or
   its IV out of 31; picking a MAX stat goes back to the list).
+- **The advice before a Gym** (owner, Dec 28; it was a free TM): two or three Pokémon of the type the player can catch by then
+  and for each a TM the Mart sells at that Badge count, for the player to buy (1000 to 5000 a TM). One rule for all types in
+  `app/dev_scripts/monotype_gym_advice.py`: the type's wild kinds whose places are open (before Roxanne the starters
+  too), rated with the damage formula against the team the Leader really sends; no TM the player has for nothing by then, no
+  move the Pokémon learns itself; super effective TMs first. The table is `app/src/monotype/data/gym_advice.h`; the
+  mentor's words are made from it, and Oldale's hand-written box is checked against it.
 - **A loss teaches** (owner, Dec 26): the Gym's guide says the Leader's strongest level before the first try. After a
   lost Gym fight the mentor speaks in the Center (type, level, the Pokémon that felled the most, one answer the player
-  has) and offers the way back to the Gym's door (`app/src/monotype/loss.c`, lines in
+  has, or that Gym's TM for free, `app/dev_scripts/monotype_gym_tms.py`) and offers the way back to the Gym's door (`app/src/monotype/loss.c`, lines in
   `app/data/scripts/monotype_mentor.inc`). The mentor speaks the same way after every lost fight against the rival
   (owner, Dec 27; not Wally or Steven), with no way back offered; what he says in each case is in `STORY.md`, step 8.
   The species that felled the most is kept per Gym until that Leader is beaten (`VAR_MONOTYPE_BEATEN_BY_1` to `_8`,
@@ -88,7 +94,7 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   that costs and gives nothing (`app/src/monotype/practice.c`). A save past that trial is asked once, at the next mentor.
 - **Start menu:** an icon by each line; QUESTS and CARD (the Trainer Card) are lines of it, and each time it opens the
   cursor is on POKéMON. One tile wider than Emerald's, with its own palette (`app/src/monotype/start_menu.c`).
-- **Quest log** (QUESTS in the start menu, or SELECT there): Next Step, the mentor, the trials (from the first one on), rewards to collect, side quests (after Badge 8, Legends right under Next Step). One full page
+- **Quest log** (QUESTS in the start menu, or SELECT there): Next Step, the mentor (always the next meeting, with its place and what for), the trials (from the first one on), rewards to collect, side quests (after Badge 8, Legends right under Next Step). One full page
   (`app/src/monotype/quest_log.c`): the list with NEW, REWARD and DONE marks, the text of the chosen quest below. A trial's entry says where on the route or in the town its guardian stands, and inside the League Next
   Step names the next opponent and counts the Elite Four beaten.
 - **Bag:** the Items pocket has 43 slots (30 before). They took the unused room after the bag in the save, so nothing else moved;
@@ -329,7 +335,7 @@ and random-type modes, a Nuzlocke mode, Exp. Candy rewards.
 - Wild levels: the type's own picks are raised to the team's level and evolve (a Wurmple capped at 6 would not
   help a Bug team at 16); the cap under the evolution level holds for every other wild Pokémon.
 - The exchange aides leave out Bloodmoon Ursaluna and Eternal Floette (event Pokémon) and battle-only forms.
-- The Gym TM has two spares a Gym: the mentor gives the first of the three that someone in the party can learn.
+- The TM after a lost Gym fight has spares: the mentor gives the first of the five that someone in the party can learn.
 - The Cave of Origin's legendary rests at the pit's edge, where Wallace stood (9, 13). It was put inside the pit
   (9, 7), which is a floor lower and can't be walked into: eight agent runs stood before it. The story
   check warped in beside it and so missed that; it now walks from the room's door.

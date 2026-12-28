@@ -29,7 +29,8 @@ all of it for the 18 types (scene letters in brackets below).
    and will be waiting in Oldale's Center. Until the first meeting the quest log's Mentor entry says the same. [m]
 4. **Route 103, rival fight 1.** A lesson: the rival's starter holds back its super effective attacks, and it is one or
    two levels under yours (Lv3 to 5, by type) where the test players lost most. [r]
-5. **Oldale Center, mentor scene 1.** Gift: an early same-type TM. [m]
+5. **Oldale Center, mentor scene 1.** The introduction, the rival on Route 103 and the advice for Roxanne in one: two or
+   three Pokémon of the type to have by then and the TM the Mart sells for each. Gift: an early same-type TM. [m]
    - A visit walked past is not played late, at any of the six: once the Badges open a later one, the mentor waits
      there instead and hands over the missed gifts first.
    - Once a visit's rival fight is won the mentor says less: Oldale drops its Route 103 lines, the later ones
@@ -42,12 +43,14 @@ all of it for the 18 types (scene letters in brackets below).
      Gym, while it waits. After it, after a Badge, and for every other type he is the usual aide. [x]
 7. **Routes 101 to 104, Petalburg Woods, Route 116.** Two kinds of the player's type are in the grass (three for Dragon,
    Fairy and Ice, four for Fire).
-8. **Rustboro Center, before the Gym.** The mentor waits with a TM that is good against Roxanne. The same happens
-   in every Gym town's Center until that Badge is won (eight TMs, picked per type by
-   `app/dev_scripts/monotype_gym_tms.py`). [x] In the Gym, the guide by the door adds "Their strongest is Lv N."
+8. **Rustboro's Gym.** No mentor before it (Oldale's scene had the advice). Before Gyms 2 to 8 the mentor waits in the Gym
+   town's Center until that Badge is won, and hands over nothing: the Leader's type, then two or three Pokémon of the
+   player's type with the place where the grass has them and a TM each can learn, and that the Mart sells them (Dewford
+   has none: Rustboro's). Where a TM is not super effective the mentor says so. Once a Gym; from the table of
+   `app/dev_scripts/monotype_gym_advice.py`. [x] In the Gym, the guide by the door adds "Their strongest is Lv N."
    to his advice (every Gym). **A lost Gym fight:** the mentor is in the Center where the player wakes and, after the
    Nurse, gives the Leader's type and strongest level, the Pokémon that felled the most of the player's, and one
-   answer: a super effective move someone in the party or PC knows; else the TM for that Gym (handed over, or
+   answer: a super effective move someone in the party or PC knows; else the TM for that Gym (from `app/dev_scripts/monotype_gym_tms.py`; handed over, or
    "teach it" if it is already in the Bag and someone can still learn it); else train up to the level. Then
    "Straight back to the LEADER?": Yes puts the player outside the Gym's door. [d] **The next try:** the Pokémon that
    won is named as it comes out ("GEODUDE. The one that beat you."); when it falls, "REVENGE!" and a line from the
@@ -163,13 +166,14 @@ all of it for the 18 types (scene letters in brackets below).
 - **Exchange aides** in every Pokémon Center: three Pokémon that are not the type for one that is, chosen from a
   list. One exchange from the start, one more per Badge; after the ninth the aide says the Professor is done. [x]
 - **Emerald's four in-game trades** ask for an early catch of the type and give one found later.
-- **Quest log**: QUESTS in the start menu (SELECT there opens it too). **DexNav**: R on the Pokédex list.
+- **Quest log**: QUESTS in the start menu (SELECT there opens it too). Its Mentor entry names the next meeting from Oldale
+  to the goodbye in Littleroot: who, where, when and what for (the order is in `GetMentorMeeting`, `mentor.c`). **DexNav**: R on the Pokédex list.
 - **Field moves** need only their Badge; no Pokémon has to learn an HM.
 - **A lost boss fight costs no money:** Gym Leaders, the rival, Wally, the villains' leaders and admins, the League.
   Every other loss costs what it does in the base game.
 
 ## What the agents' tools know (`agents/mcp/play/story.py`)
-`state` prints the quest log's Next Step (Petalburg's gift with it, while it waits) and adds: the story steps still in the way (`story`), the mentor's TM
+`state` prints the quest log's Next Step (Petalburg's gift with it, while it waits) and adds: the story steps still in the way (`story`), the mentor's advice
 before the next Gym (`gym_tip`, which also says what follows a lost Gym or rival fight), a Rustboro rival fight still
 waiting (`rival_waits`), the open trial, and after Badge 8 the League's two counts with how to reach the
 spots, the grunts and the rematches. `fly` works from Badge 3. Change this file and those hints together.

@@ -33,6 +33,7 @@
 #include "wild_encounter.h"
 #include "wild_encounter_ow.h"
 #include "overworld.h"
+#include "region_map.h"
 #include "fieldmap.h"
 #include "script.h"
 #include "constants/trainer_types.h"
@@ -516,6 +517,17 @@ TEST("Monotype: the Pokédex offers the DexNav only once it is given, on a map w
 static bool32 PickOfMap(u32 map, const struct WildEncounterTypes *table, enum Species species)
 {
     return IsMonotypePickOfMap(MAP_GROUP(map), MAP_NUM(map), table, species);
+}
+
+// The same with the map's own table, at any time of day.
+static bool32 IsPickOf(u32 map, enum Species species)
+{
+    for (u32 i = 0; gWildMonHeaders[i].mapGroup != MAP_GROUP(MAP_UNDEFINED); i++)
+    {
+        if (gWildMonHeaders[i].mapGroup == MAP_GROUP(map) && gWildMonHeaders[i].mapNum == MAP_NUM(map))
+            return PickOfMap(map, &gWildMonHeaders[i].encounterTypes[0], species);
+    }
+    return FALSE;
 }
 
 TEST("Monotype: the Pokédex's AREA page marks the maps of the type's picks")
@@ -1346,6 +1358,85 @@ static void SetBadges(u32 count)
     }
 }
 
+// The owner, Dec 28 (TXT-032): the log points to every meeting in turn, never only "will look for you again".
+TEST("Monotype: the quest log's Mentor entry names every meeting of the game in order, with its place")
+{
+    static const struct
+    {
+        u8 badges, scenes, trials;
+        u8 heard;          // advice heard for the Gyms up to this one
+        bool8 cavern, shore, champion, goodbye;
+        const u8 *words[2];
+    } sStages[] =
+    {
+        {0, 0, 0, 0, .words = {COMPOUND_STRING("BLAINE has trained FIRE"), COMPOUND_STRING("OLDALE TOWN's")}},
+        {0, 1, 0, 0, .words = {COMPOUND_STRING("ROXANNE's BADGE"), COMPOUND_STRING("RUSTBORO CITY's")}},
+        {1, 1, 0, 0, .words = {COMPOUND_STRING("is waiting"), COMPOUND_STRING("RUSTBORO CITY")}},
+        {1, 2, 0, 0, .words = {COMPOUND_STRING("DEWFORD TOWN"), COMPOUND_STRING("before BRAWLY")}},
+        {1, 2, 0, 1, .words = {COMPOUND_STRING("BRAWLY's BADGE"), COMPOUND_STRING("SLATEPORT CITY's")}},
+        {2, 2, 0, 1, .words = {COMPOUND_STRING("SLATEPORT CITY"), COMPOUND_STRING("ROUTE 110")}},
+        {2, 3, 0, 1, .words = {COMPOUND_STRING("MAUVILLE CITY"), COMPOUND_STRING("before WATTSON")}},
+        {2, 3, 0, 2, .words = {COMPOUND_STRING("will phone you"), COMPOUND_STRING("WATTSON's BADGE")}},
+        {3, 3, 0, 2, .words = {COMPOUND_STRING("LAVARIDGE TOWN"), COMPOUND_STRING("before FLANNERY")}},
+        {3, 3, 1, 3, .words = {COMPOUND_STRING("FLANNERY's BADGE"), COMPOUND_STRING("PETALBURG CITY's")}},
+        {4, 3, 1, 3, .words = {COMPOUND_STRING("is waiting"), COMPOUND_STRING("before NORMAN")}},
+        {4, 3, 1, 4, .words = {COMPOUND_STRING("will phone you"), COMPOUND_STRING("NORMAN's BADGE")}},
+        {5, 3, 1, 4, .words = {COMPOUND_STRING("MAUVILLE CITY"), COMPOUND_STRING("ROUTE 119")}},
+        {5, 4, 1, 4, .words = {COMPOUND_STRING("FORTREE CITY"), COMPOUND_STRING("before WINONA")}},
+        {5, 4, 1, 5, .words = {COMPOUND_STRING("second trial"), COMPOUND_STRING("MEGA EVOLUTION")}},
+        {5, 4, 2, 5, .words = {COMPOUND_STRING("WINONA's BADGE"), COMPOUND_STRING("LILYCOVE CITY's")}},
+        {6, 4, 2, 5, .words = {COMPOUND_STRING("is waiting"), COMPOUND_STRING("LILYCOVE CITY")}},
+        {6, 5, 2, 5, .words = {COMPOUND_STRING("MOSSDEEP CITY"), COMPOUND_STRING("before TATE AND LIZA")}},
+        {6, 5, 2, 6, .words = {COMPOUND_STRING("will phone you"), COMPOUND_STRING("TATE AND LIZA's BADGE")}},
+        {7, 5, 2, 6, .words = {COMPOUND_STRING("will be on SOOTOPOLIS"), COMPOUND_STRING("SEAFLOOR CAVERN")}},
+        {7, 5, 3, 6, .cavern = TRUE, .shore = TRUE, .words = {COMPOUND_STRING("east shore"), COMPOUND_STRING("four GYM LEADERS")}},
+        {7, 5, 3, 6, .cavern = TRUE, .words = {COMPOUND_STRING("SOOTOPOLIS CITY"), COMPOUND_STRING("before JUAN")}},
+        {7, 5, 3, 7, .cavern = TRUE, .words = {COMPOUND_STRING("JUAN's BADGE"), COMPOUND_STRING("EVER GRANDE CITY's")}},
+        {8, 5, 3, 7, .cavern = TRUE, .words = {COMPOUND_STRING("is waiting"), COMPOUND_STRING("EVER GRANDE CITY")}},
+        {8, 6, 3, 7, .cavern = TRUE, .words = {COMPOUND_STRING("will be in LITTLEROOT"), COMPOUND_STRING("once you are the CHAMPION")}},
+        {8, 6, 3, 7, .cavern = TRUE, .champion = TRUE, .words = {COMPOUND_STRING("waits in LITTLEROOT"), COMPOUND_STRING("say goodbye")}},
+        {8, 6, 3, 7, .cavern = TRUE, .champion = TRUE, .goodbye = TRUE, .words = {COMPOUND_STRING("has taught you"), COMPOUND_STRING("up to you")}},
+    };
+    u8 *text = Alloc(1000), *before = AllocZeroed(1000);
+    u32 state;
+
+    VarSet(VAR_MONOTYPE, TYPE_FIRE);
+    before[0] = EOS;
+    for (u32 i = 0; i < ARRAY_COUNT(sStages); i++)
+    {
+        SetBadges(sStages[i].badges);
+        VarSet(VAR_MONOTYPE_MENTOR, sStages[i].scenes);
+        VarSet(VAR_MONOTYPE_TRIALS, sStages[i].trials);
+        VarSet(VAR_MONOTYPE_GYM_TIPS, sStages[i].heard == 0 ? 0 : ((2 << sStages[i].heard) - 2) << 8);
+        sStages[i].cavern ? FlagSet(FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN) : FlagClear(FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN);
+        sStages[i].shore ? FlagClear(FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS) : FlagSet(FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS);
+        sStages[i].champion ? FlagSet(FLAG_SYS_GAME_CLEAR) : FlagClear(FLAG_SYS_GAME_CLEAR);
+        sStages[i].goodbye ? FlagSet(FLAG_MENTOR_SAID_GOODBYE) : FlagClear(FLAG_MENTOR_SAID_GOODBYE);
+        state = BufferMonotypeQuestEntry(QUEST_MENTOR);
+        EXPECT_EQ(state, sStages[i].goodbye ? 2 : 1);
+        StringCopy(text, gStringVar4);
+        EXPECT(TextFits(text));
+        for (u8 *c = text; *c != EOS; c++)
+        {
+            if (*c == CHAR_NEWLINE || *c == CHAR_PROMPT_SCROLL || *c == CHAR_PROMPT_CLEAR)
+                *c = CHAR_SPACE;
+        }
+        EXPECT_NE(StringCompare(text, before), 0); // its own line
+        EXPECT(TextContains(text, sStages[i].words[0]));
+        EXPECT(TextContains(text, sStages[i].words[1]));
+        StringCopy(before, text);
+    }
+    Free(text);
+    Free(before);
+    SetBadges(0);
+    VarSet(VAR_MONOTYPE_MENTOR, 0);
+    VarSet(VAR_MONOTYPE_TRIALS, 0);
+    VarSet(VAR_MONOTYPE_GYM_TIPS, 0);
+    FlagClear(FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN);
+    FlagClear(FLAG_SYS_GAME_CLEAR);
+    FlagClear(FLAG_MENTOR_SAID_GOODBYE);
+}
+
 // The stretches where the playtests of Dec 26 lost their way (tickets TXT-006 to TXT-010).
 TEST("Monotype: the next step names the place and the way, at the points of the story where players got lost")
 {
@@ -1568,6 +1659,10 @@ TEST("Monotype: every quest log entry fits the message box, in every state")
             for (i = 0; i < 3; i++)
             {
                 VarSet(VAR_MONOTYPE_MENTOR, i == 0 ? 0 : i == 1 ? (badges >= 6 ? 4 : badges >= 5 ? 3 : badges >= 2 ? 2 : badges) : 6);
+                VarSet(VAR_MONOTYPE_GYM_TIPS, i == 2 ? 0xFFFF : 0);
+                i == 2 ? FlagSet(FLAG_MENTOR_SAID_GOODBYE) : FlagClear(FLAG_MENTOR_SAID_GOODBYE);
+                i == 2 ? FlagSet(FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN) : FlagClear(FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN);
+                i == 2 ? FlagSet(FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS) : FlagClear(FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS);
                 VarSet(VAR_MONOTYPE_TRIALS, i == 0 ? 0 : i == 1 ? (badges >= 7 ? 2 : badges >= 5 ? 1 : 0) : 3);
                 VarSet(VAR_TRICK_HOUSE_LEVEL, i == 2 ? 8 : 0);
                 FlagSet(FLAG_SYS_POKEDEX_GET);
@@ -2797,12 +2892,8 @@ TEST("Monotype: the four in-game trades ask for and give Pokémon of the player'
     VarSet(VAR_MONOTYPE, TYPE_NONE);
 }
 
-TEST("Monotype: the mentor hands over a TM before each Gym, once, while that Gym is the next one")
+TEST("Monotype: the mentor's TMs for a lost Gym fight are all different attacks, and a party that can't learn one gets another")
 {
-    bool8 SetUpMonotypeGymTip(void);
-    void BufferMonotypeGymTip(void);
-    void SetMonotypeGymTipGiven(void);
-
     ZeroPlayerPartyMons(); // with nobody to teach, each Gym's first TM: those are all different
     for (u32 type = 0; type < NUMBER_OF_MON_TYPES; type++)
     {
@@ -2819,31 +2910,160 @@ TEST("Monotype: the mentor hands over a TM before each Gym, once, while that Gym
                 EXPECT_NE(tm, GetMonotypeMentorGift(type, scene));
         }
     }
-    VarSet(VAR_MONOTYPE, TYPE_WATER);
-    VarSet(VAR_MONOTYPE_GYM_TIPS, 0);
-    gSpecialVar_0x8004 = 4; // Petalburg, passed through at the start: not before four Badges
-    EXPECT(!SetUpMonotypeGymTip());
-    gSpecialVar_0x8004 = 0;
-    EXPECT(SetUpMonotypeGymTip());
-    BufferMonotypeGymTip();
-    EXPECT_EQ(gSpecialVar_0x8005, GetMonotypeGymTm(TYPE_WATER, 0));
     // A party that can't learn the first TM gets a spare it can learn (Ralts: no Water Pulse).
-    ZeroPlayerPartyMons();
     EXPECT(!CanLearnTeachableMove(SPECIES_RALTS, GetItemTMHMMoveId(GetMonotypeGymTm(TYPE_FAIRY, 0))));
     CreateMon(&gParties[B_TRAINER_PLAYER][0], SPECIES_RALTS, 10, 0, OTID_STRUCT_PLAYER_ID);
     EXPECT(CanLearnTeachableMove(SPECIES_RALTS, GetItemTMHMMoveId(GetMonotypeGymTm(TYPE_FAIRY, 0))));
     ZeroPlayerPartyMons();
-    SetMonotypeGymTipGiven();
-    EXPECT(!SetUpMonotypeGymTip()); // once
-    gSpecialVar_0x8004 = 1;
-    EXPECT(!SetUpMonotypeGymTip()); // Dewford's waits for one Badge
+}
+
+// The owner, Dec 28 (TXT-032): before a Gym the mentor advises, and hands over nothing.
+TEST("Monotype: the mentor advises once before Gyms 2 to 8, while that Gym is the next one, and still has the TM for a loss")
+{
+    bool8 SetUpMonotypeGymTip(void);
+    void SetMonotypeGymAdviceHeard(void);
+    u32 gym;
+
+    VarSet(VAR_MONOTYPE, TYPE_WATER);
     VarSet(VAR_MONOTYPE_GYM_TIPS, 0);
-    FlagSet(FLAG_BADGE01_GET);
-    gSpecialVar_0x8004 = 0;
-    EXPECT(!SetUpMonotypeGymTip()); // the Badge is won: no TM for that Gym any more
-    gSpecialVar_0x8004 = 1;
-    EXPECT(SetUpMonotypeGymTip());
-    FlagClear(FLAG_BADGE01_GET);
+    SetBadges(0);
+    for (gym = 0; gym < NUM_BADGES; gym++) // Roxanne's is part of Oldale's scene
+    {
+        gSpecialVar_0x8004 = gym;
+        EXPECT(!SetUpMonotypeGymTip());
+    }
+    for (gym = 1; gym < NUM_BADGES; gym++)
+    {
+        SetBadges(gym);
+        gSpecialVar_0x8004 = gym == 7 ? 1 : gym + 1; // the Gym after it, or one already won
+        EXPECT(!SetUpMonotypeGymTip());
+        gSpecialVar_0x8004 = gym;
+        EXPECT(SetUpMonotypeGymTip());
+        SetMonotypeGymAdviceHeard();
+        EXPECT(!SetUpMonotypeGymTip()); // once
+        EXPECT_EQ(VarGet(VAR_MONOTYPE_GYM_TIPS) & 0xFF, 0); // no TM is counted as handed over
+    }
+    // Having heard the advice doesn't cost the TM after a loss.
+    ZeroPlayerPartyMons();
+    ResetPokemonStorageSystem();
+    EXPECT_EQ(BufferMonotypeLossAnswerFor(4, SPECIES_SNORLAX, ABILITY_THICK_FAT), MONOTYPE_ANSWER_TM_GIVE);
+    SetBadges(0);
+    VarSet(VAR_MONOTYPE_GYM_TIPS, 0);
+}
+
+static bool32 IsAdvisedMonOfType(u32 type, u32 gym, enum Species species)
+{
+    for (u32 i = 0; i < MONOTYPE_EARLY_PICKS; i++)
+    {
+        if (gMonotypeEarlyWildMons[type][i] == species || (gym == 0 && i < 3 && gMonotypeStarters[type][i] == species))
+            return TRUE;
+    }
+    for (u32 stretch = 0; stretch < gym; stretch++)
+    {
+        for (u32 i = 0; i < MONOTYPE_SEGMENT_PICKS; i++)
+        {
+            if (gMonotypeSegmentMons[type][stretch][i].species == species)
+                return TRUE;
+        }
+    }
+    return FALSE;
+}
+
+TEST("Monotype: the mentor's advice before a Gym holds for every type: catchable by then, on sale by then, learnable")
+{
+    for (u32 type = 0; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (GetMonotypeMentorName(type) == NULL)
+            continue;
+        VarSet(VAR_MONOTYPE, type);
+        for (u32 gym = 0; gym < NUM_BADGES; gym++)
+        {
+            const struct MonotypeGymAdvice *advice = GetMonotypeGymAdvice(type, gym);
+
+            EXPECT_NE(advice[1].species, SPECIES_NONE); // two or three
+            for (u32 i = 0; i < MONOTYPE_ADVICE_PICKS && advice[i].species != SPECIES_NONE; i++)
+            {
+                enum Move move = GetItemTMHMMoveId(advice[i].tm);
+
+                EXPECT(IsAdvisedMonOfType(type, gym, advice[i].species));
+                EXPECT_EQ(GetItemPocket(advice[i].tm), POCKET_TM_HM);
+                EXPECT_LE(GetItemTMHMIndex(advice[i].tm), gTMsForSaleByBadges[gym]);
+                EXPECT(CanLearnTeachableMove(advice[i].species, move));
+                EXPECT_NE(GetMovePower(move), 0);
+                if (gym != 0)
+                    EXPECT_NE(advice[i].map, 0);
+                if (advice[i].map != 0)
+                    EXPECT(IsPickOf(advice[i].map, advice[i].species));
+                for (u32 scene = 0; scene < 5; scene++) // never one the mentor has given by then
+                {
+                    static const u8 sBadges[] = {0, 1, 2, 5, 6};
+
+                    if (sBadges[scene] <= gym)
+                        EXPECT_NE(advice[i].tm, GetMonotypeMentorGift(type, scene));
+                }
+            }
+        }
+    }
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
+TEST("Monotype: the mentor's words before a Gym name the table's Pokémon, places and TMs, and fit the message box")
+{
+    void BufferMonotypeGymTip(void);
+    u32 type, first = 0;
+    u8 *text, name[40];
+
+    PARAMETRIZE { first = 0; } // in sixths: all types at once passes the test's time limit
+    PARAMETRIZE { first = 4; }
+    PARAMETRIZE { first = 8; }
+    PARAMETRIZE { first = 12; }
+    PARAMETRIZE { first = 16; }
+    PARAMETRIZE { first = 20; }
+    text = Alloc(1000);
+    StringCopy(gSaveBlock2Ptr->playerName, COMPOUND_STRING("WWWWWWW"));
+    ZeroPlayerPartyMons(); // no team: the wild Pokémon are the table's own forms
+    for (type = first; type < min(first + 4, NUMBER_OF_MON_TYPES); type++)
+    {
+        if (GetMonotypeMentorName(type) == NULL)
+            continue;
+        VarSet(VAR_MONOTYPE, type);
+        for (u32 gym = 1; gym < NUM_BADGES; gym++)
+        {
+            const struct MonotypeGymAdvice *advice = GetMonotypeGymAdvice(type, gym);
+            u32 picks = 0, said = 0;
+
+            SetBadges(gym);
+            gSpecialVar_0x8004 = gym;
+            BufferMonotypeGymTip();
+            EXPECT_LT(StringLength(gStringVar4), 1000);
+            StringCopy(text, gStringVar4);
+            EXPECT(TextFits(text));
+            // the sentences may break anywhere: spaces for the breaks
+            for (u8 *c = text; *c != EOS; c++)
+            {
+                if (*c == CHAR_NEWLINE || *c == CHAR_PROMPT_SCROLL || *c == CHAR_PROMPT_CLEAR)
+                    *c = CHAR_SPACE;
+            }
+            for (; picks < MONOTYPE_ADVICE_PICKS && advice[picks].species != SPECIES_NONE; picks++)
+            {
+                u8 *end = StringCopy(name, COMPOUND_STRING("can learn "));
+
+                BufferMonotypeCapitals(end, GetMoveName(GetItemTMHMMoveId(advice[picks].tm)));
+                EXPECT(TextContains(text, name));
+                BufferMonotypeCapitals(name, GetSpeciesName(advice[picks].species));
+                EXPECT(TextContains(text, name));
+                GetMapNameGeneric(name, Overworld_GetMapHeaderByGroupAndId(MAP_GROUP(advice[picks].map), MAP_NUM(advice[picks].map))->regionMapSectionId);
+                EXPECT(TextContains(text, name));
+            }
+            for (u8 *c = text; *c != EOS; c++)
+                said += StringCompareN(c, COMPOUND_STRING("can learn "), 10) == 0;
+            EXPECT_EQ(said, picks); // and no others
+            EXPECT(TextContains(text, COMPOUND_STRING("sells")));
+        }
+    }
+    Free(text);
+    SetBadges(0);
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
 }
 
 TEST("Monotype: the mentor's Hyper Training raises one stat once, and not an Egg's")

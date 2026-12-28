@@ -77,6 +77,7 @@ u32 GetMonotypeWildMinLevel(enum Species species);
 u32 GetMonotypeWildLevel(enum Species species, u32 level);
 void CreateMonotypeWildMon(enum Species species, u32 level);
 enum Species CreateMonotypePoolMon(enum Species species, u32 level);
+enum Species GetMonotypeWildForm(enum Species species);
 u32 GetMonotypePool(u32 type, u32 badges, u16 *dst);
 u32 GetMonotypeTypeDex(u32 type, u32 *caught);
 bool32 IsMonotypeExchangeMon(struct BoxPokemon *boxMon);
@@ -239,6 +240,15 @@ bool32 GetMonotypeTrade(u32 trade, u16 *give, u16 *want);
 u32 GetMonotypeFinishedTypes(void);
 u32 GetMonotypeMentorGift(u32 type, u32 scene);
 u32 GetMonotypeGymTm(u32 type, u32 gym);
+struct MonotypeGymAdvice // what to catch and teach before a Gym (dev_scripts/monotype_gym_advice.py)
+{
+    u16 species; // SPECIES_NONE ends a list of two
+    u16 tm;
+    u16 map;     // where the grass has it, 0 for a starter
+    bool8 water; // it is fished or met on the water there
+};
+#define MONOTYPE_ADVICE_PICKS 3
+const struct MonotypeGymAdvice *GetMonotypeGymAdvice(u32 type, u32 gym); // MONOTYPE_ADVICE_PICKS of them
 const u8 *GetMonotypeMentorSceneText(u32 type, u32 scene);
 s32 GetMonotypeRivalFight(u32 trainerId);
 const u8 *GetMonotypeBossLine(u32 trainerId, u32 type);

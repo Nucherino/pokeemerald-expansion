@@ -675,6 +675,7 @@ gSpecials::
 	def_special BufferMonotypeGymTip
 	def_special BufferMonotypeStevenTm
 	def_special SetMonotypeGymTipGiven
+	def_special SetMonotypeGymAdviceHeard
 	def_special SetMonotypeMentorGfx
 	def_special BufferMonotypeMentorScene
 	def_special SetUpMonotypeTrial

@@ -1,7 +1,7 @@
 // The wild picks: by the player's TYPE_*, then the gym stretch (badges - 1), up to MONOTYPE_SEGMENT_PICKS species;
 // the rares, by TYPE_*, up to MONOTYPE_RARE_PICKS.
-// Read by showcase/showcase_data.py and the exchange and Gym TM scripts in dev_scripts/: rerun those two after a
-// change (they write data/exchange.h and data/gym_tms.h).
+// Read by showcase/showcase_data.py and the exchange, Gym TM and Gym advice scripts in dev_scripts/: rerun those three
+// after a change (they write data/exchange.h, data/gym_tms.h and data/gym_advice.h).
 
 #define WATER(species) {species, TRUE}
 

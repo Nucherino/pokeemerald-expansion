@@ -80,7 +80,11 @@ after a balance change, and the documents that a story change touches.
   script rewrites the rival's, Wally's and field-move lines in the maps (`RIVAL`, `SCENES`, `TEXTS`): edit them
   there, not in `scripts.inc`.
 - The exchange aides' lists: `python3 app/dev_scripts/monotype_exchange.py`, after a change to types, evolutions or
-  wild tables. The mentor's Gym TMs: `python3 app/dev_scripts/monotype_gym_tms.py`.
+  wild tables. The mentor's TMs after a lost Gym fight:
+  `python3 app/dev_scripts/monotype_gym_tms.py`.
+- The mentor's advice before a Gym: `python3 app/dev_scripts/monotype_gym_advice.py`, after a change to the wild tables,
+  the shops' TMs, moves, learnsets or a Leader's team (`--markdown` prints the table with prices). Then run
+  `monotype_mentor_text.py`: it stops if Oldale's box about Roxanne names something else than the table.
 
 ## The look
 

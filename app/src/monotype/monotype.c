@@ -379,6 +379,13 @@ enum Species CreateMonotypePoolMon(enum Species species, u32 level)
     return species;
 }
 
+// What a pick has become in the wild at the team's level now, for whoever names it (the mentor). Overwrites the foe's
+// party, as CreateMonotypePoolMon does.
+enum Species GetMonotypeWildForm(enum Species species)
+{
+    return CreateMonotypePoolMon(species, GetTeamWildLevel(2));
+}
+
 // A wild pick: the level rule, except that P1's early mons keep their slot's level and form.
 void CreateMonotypeWildMon(enum Species species, u32 level)
 {

@@ -18,8 +18,8 @@ Common_EventScript_Mentor_\name\():
 	mentor_site Lilycove, 4
 	mentor_site EverGrande, 5
 
-@ The mentor's TM before a Gym: in the Gym city's Center while that Gym is the next one.
-@ `site` is the Center's rival-fight scene above, if it has one: the same object plays both.
+@ The mentor's advice before a Gym: in the Gym city's Center while that Gym is the next one (Roxanne's is part of
+@ Oldale's scene). `site` is the Center's rival-fight scene above, if it has one: the same object plays both.
 .macro mentor_gym name:req, gym:req, site
 	.global Common_EventScript_SetUpGymTip_\name
 Common_EventScript_SetUpGymTip_\name\():
@@ -44,7 +44,6 @@ Common_EventScript_GymTip_\name\():
 	.endif
 .endm
 
-	mentor_gym Rustboro, 0, Rustboro
 	mentor_gym Dewford, 1
 	mentor_gym Mauville, 2, Mauville
 	mentor_gym Lavaridge, 3
@@ -57,16 +56,8 @@ Common_EventScript_GymTip:
 	lock
 	faceplayer
 	special BufferMonotypeGymTip
-	msgbox Common_Text_GymTip, MSGBOX_DEFAULT
-	call_if_eq VAR_0x8007, TRUE, Common_EventScript_GymTipStrong
-	call_if_eq VAR_0x8007, FALSE, Common_EventScript_GymTipPlain
-	copyvar VAR_0x8009, VAR_0x8006 @ the move given: asked again, the TM is owned and another one's turn (20 players)
-	giveitem VAR_0x8005
-	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_MentorBagFull
-	special BufferMonotypeGymTip @ the gift's text used STR_VAR_1: the mentor's name again
-	buffermovename STR_VAR_2, VAR_0x8009
-	special SetMonotypeGymTipGiven
-	msgbox Common_Text_GymTipGoodbye, MSGBOX_DEFAULT
+	msgbox gStringVar4, MSGBOX_DEFAULT
+	special SetMonotypeGymAdviceHeard
 	call Common_EventScript_MegaPracticeOffer
 	closemessage
 	fadescreen FADE_TO_BLACK
@@ -75,36 +66,6 @@ Common_EventScript_GymTip:
 	fadescreen FADE_FROM_BLACK
 	release
 	end
-
-Common_Text_GymTip:
-	.string "{STR_VAR_1}: {PLAYER}! Good, I caught\n"
-	.string "you before the GYM.\p"
-	.string "{STR_VAR_2}'s team is all\n"
-	.string "{STR_VAR_3}-type POKéMON.$"
-
-Common_EventScript_GymTipStrong:
-	msgbox Common_Text_GymTipStrong, MSGBOX_DEFAULT
-	return
-
-Common_EventScript_GymTipPlain:
-	msgbox Common_Text_GymTipPlain, MSGBOX_DEFAULT
-	return
-
-Common_Text_GymTipStrong:
-	.string "I brought a move that is super\n"
-	.string "effective against them.$"
-
-@ no super effective TM of this strength that the type can learn
-Common_Text_GymTipPlain:
-	.string "This one isn't super effective,\n"
-	.string "but it hits well.$"
-
-Common_Text_GymTipGoodbye:
-	.string "{STR_VAR_1}: That TM is {STR_VAR_2}.\n"
-	.string "Teach it to whoever on your team\l"
-	.string "can learn it.\p"
-	.string "It won't win the BADGE for you,\n"
-	.string "but it evens the odds. Good luck!$"
 
 Common_EventScript_SetUpMentor:
 	specialvar VAR_RESULT, SetUpMonotypeMentor
