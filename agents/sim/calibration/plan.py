@@ -31,7 +31,7 @@ import matchup
 import stats
 import targets
 
-PER_SECOND = 0.5  # battles a second on one machine of four cores (agents/sim/README.md)
+PER_SECOND = 2.5  # battles a second on one machine of four cores in the controlled mode (BAL-026: 130 to 220 a minute)
 OUT = "agents/results/calibration_m{machine}.csv"
 
 

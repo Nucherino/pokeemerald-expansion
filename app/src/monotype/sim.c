@@ -15,6 +15,7 @@
 #include "pokemon.h"
 #include "random.h"
 #include "regions.h"
+#include "rtc.h"
 #include "shop_criteria.h"
 #include "wild_encounter.h"
 #include "constants/battle_ai.h"
@@ -39,12 +40,42 @@ static u32 PartyHpPercent(struct Pokemon *party)
     return maxHp != 0 ? hp * 100 / maxHp : 0;
 }
 
+// Twice the median of `levels`, which it sorts: twice, because the median of an even number can lie between two levels.
+s32 MonotypeSim_TwiceMedian(s32 *levels, u32 count)
+{
+    s32 temp;
+
+    for (u32 i = 1; i < count; i++)
+    {
+        for (u32 j = i; j > 0 && levels[j] < levels[j - 1]; j--)
+            SWAP(levels[j], levels[j - 1], temp);
+    }
+    return count != 0 ? levels[(count - 1) / 2] + levels[count / 2] : 0;
+}
+
+static u32 GetAceLevel(void)
+{
+    u32 ace = 0;
+
+    for (u32 i = 0; i < PARTY_SIZE; i++)
+    {
+        if (GetMonData(&gParties[B_TRAINER_OPPONENT_A][i], MON_DATA_SPECIES) != SPECIES_NONE)
+            ace = max(ace, GetMonData(&gParties[B_TRAINER_OPPONENT_A][i], MON_DATA_LEVEL));
+        if (HasAnyBattleFlags(BATTLE_TYPE_TWO_OPPONENTS) && GetMonData(&gParties[B_TRAINER_OPPONENT_B][i], MON_DATA_SPECIES) != SPECIES_NONE)
+            ace = max(ace, GetMonData(&gParties[B_TRAINER_OPPONENT_B][i], MON_DATA_LEVEL));
+    }
+    return ace;
+}
+
 // The battle clears the opponent's party before it hands back control. It calls this on several frames,
 // so only the first one, with the party still there, counts.
 void MonotypeSim_RecordFoeHp(void)
 {
     if (gMonotypeSim.state == MONOTYPE_SIM_RUNNING && GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_SPECIES) != SPECIES_NONE)
+    {
         gMonotypeSim.foeHp = PartyHpPercent(gParties[B_TRAINER_OPPONENT_A]);
+        gMonotypeSim.aceLevel = GetAceLevel(); // of the team that was fought, not of the one that was planned with
+    }
 }
 
 static void CB2_EndSimBattle(void)
@@ -133,11 +164,20 @@ static void BuildReplayTeam(const struct MonotypeSim *sim)
     }
 }
 
+// What the mentor has said to this player before the fight, or NULL.
+static const struct MonotypeGymAdvice *GetSimAdvice(const struct MonotypeSim *sim, u32 trainerClass)
+{
+    if (sim->controlled) // away from the Gyms: what he said at the last one
+        return sim->adviceGym != 0 ? GetMonotypeGymAdvice(sim->type, sim->adviceGym - 1) : NULL;
+    // before a Gym's first fight, not before the rematches or any other boss
+    return trainerClass == TRAINER_CLASS_LEADER && sim->badges < NUM_BADGES ? GetMonotypeGymAdvice(sim->type, sim->badges) : NULL;
+}
+
 // The player's team for this request, at `level`, against a trainer of this class.
 void MonotypeSim_BuildTeam(const struct MonotypeSim *sim, u32 level, u32 trainerClass)
 {
     bool32 league = trainerClass == TRAINER_CLASS_ELITE_FOUR || trainerClass == TRAINER_CLASS_CHAMPION;
-    // the mentor speaks before a Gym's first fight, not before the rematches or any other boss
+    const struct MonotypeGymAdvice *advice = GetSimAdvice(sim, trainerClass);
     bool32 gym = trainerClass == TRAINER_CLASS_LEADER && sim->badges < NUM_BADGES;
 
     if (sim->team == MONOTYPE_SIM_TEAM_REPLAY)
@@ -146,13 +186,70 @@ void MonotypeSim_BuildTeam(const struct MonotypeSim *sim, u32 level, u32 trainer
         return;
     }
     if (sim->team == MONOTYPE_SIM_TEAM_SHAPED)
-        MonotypeBuildShapedTeam(gParties[B_TRAINER_PLAYER], sim, level, gym ? GetMonotypeGymAdvice(sim->type, sim->badges) : NULL);
+        MonotypeBuildShapedTeam(gParties[B_TRAINER_PLAYER], sim, level, advice);
     else
         MonotypeBuildPlayerTeam(gParties[B_TRAINER_PLAYER], sim->type, sim->badges, level, sim->partySize, sim->style, sim->items, sim->seed, sim->carry,
                                 league ? 2 + ((sim->seed >> 9) & 1) : 0, // the League: two or three guardians and legendaries
-                                gym && (sim->mentor & MONOTYPE_SIM_ADVISED) ? GetMonotypeGymAdvice(sim->type, sim->badges) : NULL);
+                                sim->mentor & MONOTYPE_SIM_ADVISED ? advice : NULL);
     if (gym && (sim->mentor & MONOTYPE_SIM_GYM_TM))
         MonotypeSim_TeachGymTm(sim->type, sim->badges);
+}
+
+// The trainers' parties, as the game builds them against this type.
+static void BuildFoes(const struct MonotypeSim *sim, const struct Trainer *trainer)
+{
+    gBattleTypeFlags = BATTLE_TYPE_TRAINER;
+    if (GetTrainerBattleType(sim->trainerId) == TRAINER_BATTLE_TYPE_DOUBLES)
+        gBattleTypeFlags |= BATTLE_TYPE_DOUBLE;
+    TRAINER_BATTLE_PARAM.opponentA = sim->trainerId;
+    TRAINER_BATTLE_PARAM.opponentB = 0xFFFF;
+    if (sim->trainerId == TRAINER_MAXIE_MOSSDEEP) // the tag battle beside Steven
+    {
+        TRAINER_BATTLE_PARAM.opponentB = TRAINER_TABITHA_MOSSDEEP;
+        gBattleTypeFlags |= BATTLE_TYPE_DOUBLE | BATTLE_TYPE_TWO_OPPONENTS | BATTLE_TYPE_MULTI | BATTLE_TYPE_INGAME_PARTNER;
+        CreateNPCTrainerPartyFromTrainer(gParties[B_TRAINER_OPPONENT_B], GetTrainerStructFromId(TRAINER_TABITHA_MOSSDEEP));
+        for (u32 i = 0; i < PARTY_SIZE / 2; i++)
+            gSelectedOrderFromParty[i] = i + 1;
+        FillPartnerParty(gPartnerTrainerId);
+    }
+    CreateNPCTrainerPartyFromTrainer(gParties[B_TRAINER_OPPONENT_A], trainer);
+    CalculateEnemyPartyCount();
+}
+
+// The level of a controlled fight's team: the strongest foe's (it differs by type), and `delta`. The team is built
+// twice, now to be read and later, with the same dice, to be fought.
+static s32 GetControlledLevel(struct MonotypeSim *sim, const struct Trainer *trainer)
+{
+    gPartnerTrainerId = TRAINER_PARTNER(PARTNER_STEVEN);
+    SeedRng(sim->battleSeed);
+    SeedRng2(sim->battleSeed);
+    BuildFoes(sim, trainer);
+    sim->aceLevel = GetAceLevel();
+    return sim->aceLevel + sim->delta;
+}
+
+// Did the team come out at that level? Not if one of its Pokémon had to stay above it (a starter) or below (Lv100).
+static bool32 IsMedianLevel(s32 level)
+{
+    s32 levels[PARTY_SIZE];
+    u32 count = 0;
+
+    for (u32 i = 0; i < PARTY_SIZE; i++)
+    {
+        struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][i];
+
+        if (GetMonData(mon, MON_DATA_SPECIES) != SPECIES_NONE && GetMonData(mon, MON_DATA_HP) != 0)
+            levels[count++] = GetMonData(mon, MON_DATA_LEVEL);
+    }
+    return MonotypeSim_TwiceMedian(levels, count) == 2 * level;
+}
+
+// A controlled fight starts without the field's transition: it shows nothing, and the frames it takes hang on what
+// stands on the map, so the same fight would not have the same dice again.
+static void CB2_StartControlledBattle(void)
+{
+    CleanupOverworldWindowsAndTilemaps();
+    SetMainCallback2(CB2_InitBattle);
 }
 
 // Called each frame the player could move. Starts the requested battle; TRUE if it did.
@@ -160,10 +257,11 @@ bool32 MonotypeSim_TryStart(void)
 {
     struct MonotypeSim *sim = &gMonotypeSim;
     const struct Trainer *trainer = GetTrainerStructFromId(sim->trainerId);
-    u32 level = 1;
+    s32 level = 1;
 
     if (sim->state != MONOTYPE_SIM_REQUEST)
         return FALSE;
+    sim->state = MONOTYPE_SIM_RUNNING; // before the foes are built: the rival and Wally then have a team by the seed, not this save's
     VarSet(VAR_MONOTYPE, sim->type); // tailored boss teams follow it
     for (u32 i = 0; i < NUM_BADGES; i++)
     {
@@ -183,7 +281,9 @@ bool32 MonotypeSim_TryStart(void)
     }
     if (sim->level != 0)
         level = sim->level; // from played games
-    level = min(max((s32)level + sim->levelOffset, 2), MAX_LEVEL);
+    level = min(max(level + sim->levelOffset, 2), MAX_LEVEL);
+    if (sim->controlled)
+        level = GetControlledLevel(sim, trainer);
     MonotypeSim_BuildTeam(sim, level, trainer->trainerClass);
     if (sim->badges >= GetMonotypeTrialBadges(1) && !CheckBagHasItem(ITEM_MEGA_RING, 1))
         AddBagItem(ITEM_MEGA_RING, 1); // the second trial gives it with the Mega Stone
@@ -193,9 +293,18 @@ bool32 MonotypeSim_TryStart(void)
     {
         sim->party[i].species = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_SPECIES);
         sim->party[i].level = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_LEVEL);
+        sim->party[i].hp = (GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_HP) * 100 + GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_MAX_HP) - 1)
+                         / GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_MAX_HP);
         sim->party[i].item = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_HELD_ITEM);
         for (u32 j = 0; j < MAX_MON_MOVES; j++)
             sim->party[i].moves[j] = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_MOVE1 + j);
+    }
+    MonotypeCountAdvice(gParties[B_TRAINER_PLAYER], GetSimAdvice(sim, trainer->trainerClass), &sim->advisedMons, &sim->advisedTms);
+    if (sim->controlled && !IsMedianLevel(level))
+    {
+        sim->outcome = MONOTYPE_SIM_NO_SUCH_STEP;
+        sim->state = MONOTYPE_SIM_DONE;
+        return FALSE;
     }
 
     // The bag a player brings to a boss: what the Marts sell by then, and more of it the better they play
@@ -216,25 +325,15 @@ bool32 MonotypeSim_TryStart(void)
     gPartnerTrainerId = TRAINER_PARTNER(PARTNER_STEVEN); // AI-vs-AI shows the player's side as a trainer: it needs a name, class and picture
     SeedRng(sim->battleSeed);
     SeedRng2(sim->battleSeed);
-    gBattleTypeFlags = BATTLE_TYPE_TRAINER;
-    if (GetTrainerBattleType(sim->trainerId) == TRAINER_BATTLE_TYPE_DOUBLES)
-        gBattleTypeFlags |= BATTLE_TYPE_DOUBLE;
-    TRAINER_BATTLE_PARAM.opponentA = sim->trainerId;
-    TRAINER_BATTLE_PARAM.opponentB = 0xFFFF;
-    if (sim->trainerId == TRAINER_MAXIE_MOSSDEEP) // the tag battle beside Steven
-    {
-        TRAINER_BATTLE_PARAM.opponentB = TRAINER_TABITHA_MOSSDEEP;
-        gBattleTypeFlags |= BATTLE_TYPE_DOUBLE | BATTLE_TYPE_TWO_OPPONENTS | BATTLE_TYPE_MULTI | BATTLE_TYPE_INGAME_PARTNER;
-        CreateNPCTrainerPartyFromTrainer(gParties[B_TRAINER_OPPONENT_B], GetTrainerStructFromId(TRAINER_TABITHA_MOSSDEEP));
-        for (u32 i = 0; i < PARTY_SIZE / 2; i++)
-            gSelectedOrderFromParty[i] = i + 1;
-        FillPartnerParty(gPartnerTrainerId);
-    }
-    CreateNPCTrainerPartyFromTrainer(gParties[B_TRAINER_OPPONENT_A], trainer);
-    CalculateEnemyPartyCount();
+    BuildFoes(sim, trainer);
     gBattleEnvironment = BattleSetup_GetEnvironmentId();
     BattleSetup_StartTrainerBattle_Debug();
     gMain.savedCallback = CB2_EndSimBattle;
-    sim->state = MONOTYPE_SIM_RUNNING;
+    if (sim->controlled)
+    {
+        gSaveBlock2Ptr->optionsFastBattles = TRUE;
+        RtcInitLocalTimeOffset(12, 0); // always noon: Moonlight and Morning Sun heal by the clock
+        SetMainCallback2(CB2_StartControlledBattle);
+    }
     return TRUE;
 }

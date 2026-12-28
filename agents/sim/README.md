@@ -1,6 +1,7 @@
 # agents/sim: the balance simulator
 
-Boss fights played inside the ROM by the game itself: no AI agent, no tokens, about 0.5 battles a second on four cores.
+Boss fights played inside the ROM by the game itself: no AI agent, no tokens, about 60 battles a minute on four cores
+(over 100 in the controlled mode).
 `app/src/monotype/sim.c` builds the player's team for a type and level and runs the battle; `sim.py` asks for fights
 and writes one CSV row per battle.
 
@@ -34,11 +35,64 @@ and his TM almost never.
 
 `--replay` fights with the real games' own teams instead: what is left between its wins and theirs is the player's
 skill, not the team. `--teams sampled` builds the random teams of before (`sim_r5b_*.csv`): all at one level, with one of
-four kinds of movesets, no effort values or friendship. The rival's and Wally's teams are the game's own (`AddMons` in `teams.c`) and share none of this.
+four kinds of movesets, no effort values or friendship. The rival's and Wally's teams are the game's own (`AddMons` in `teams.c`) and share none of this:
+one team for each seed. **The rival's and Wally's rates in `sim_r5b_*.csv` and `sim_r5t_*.csv` are against a single team a
+type** (this save file's), whatever the seed: a fault of the simulator until BAL-026.
+
+The same command builds the same teams, but **its fights do not repeat**: two runs of one ROM differed in 8 of 60 outcomes. The
+game draws a random number every frame, and how many frames pass hangs on what the emulator did before: the frames before the
+script takes over, who walks about on the map, the fights fought since. The controlled mode has none of this.
+
+## The controlled mode
+
+`--mode controlled` measures instead of imitating (BAL-026; the owner's bands are in `agents/sim/calibration/targets.json`).
+For each boss, type, advice and level step it fights `-n` teams, shaped like real ones as above. It works nothing out:
+every number is a fight in the game's engine.
+
+- **Level.** `--delta 0 -1 -2 -3 -4` (any whole numbers): the median level of the team's Pokémon that can fight is the
+  level of the boss's strongest Pokémon plus this. The game reads that level from the team it builds against the type.
+  The spread of the shape stays, but for one level: where the two in the middle of an even team are an odd number of
+  levels apart, the lower one comes up a level. Evolution and moves follow the new levels. `sim.py` checks the team that
+  came back and stops the run if its median is another. Where no team can stand (Route 103: a starter is given at Lv5 and
+  the rival can have Lv3) the row's `outcome` is `impossible` and nothing was fought: leave those rows out of a rate.
+- **Advice**, `--advice full partial none` (all three without the option). `full`: every advised Pokémon, each with its
+  advised TM, as `on` above. `none`: as `off`. `partial`, in equal thirds, `advice_way` says which: `mons` (all the
+  advised Pokémon, none of their TMs), `tms` (none of the Pokémon; each advised TM goes to one of the player's own, the
+  strongest that can learn it and has none yet; nobody if nobody can), `one` (one advised Pokémon with its TM). Take
+  `-n` as a multiple of 3. `advised_mons` and `advised_tms` count what the team really has: a Pokémon may also know such
+  a move by level or by a TM its player bought, and a type with little else to catch has the mentor's Pokémon anyway.
+- **Carried advice.** The mentor speaks before Gyms only. Against anyone else the advice is that of the last Gym before
+  the fight (`advice_gym` names it), so it was not meant for this boss. Before Roxanne there is none: only `none` is
+  fought on Route 103.
+- **Pairs.** `pair` names one shape with one seed for the team and one for the battle's dice; it is fought under every
+  advice and level step. A place that no advised Pokémon takes holds the same Pokémon under each advice step. Between
+  level steps a place can change hands: an evolved form is not in the grass at every level. The rival's and Wally's team
+  is the same for the whole pair.
+- **HP** at the start is the shape's, as above (`--healed`: full).
+- **Columns:** `mode`, `ace_level` (of the team that was fought), `delta`, `median_level`, `mean_level`, `max_level`,
+  `min_level`, `size`, the advice columns, `pair`, `config`. `level` and `level_offset` mean nothing here (0). The usual
+  mode fills the level columns too; its `delta` is what came out (it can be a half).
+
+**Settings and repeating.** Beside each CSV a JSON of the same name lists its runs: every option, the commit, sha1 of the
+ROM, the save file, the shapes, the emulator and the scripts, and a hash of the seeds. `config` in a row is the hash of what
+decides how a fight goes; which bosses, types, steps and how many are not in it, so more fights can be added to a cell
+(`-n` higher, same `--out`: the first ones are the same) and machines can share the types. Never add up rows of two
+configs. A CSV takes one config only. `--config FILE.json --out OTHER.csv` fights its runs again, and refuses if the ROM or
+a script is another. `--seed 1` gives other teams and dice.
+A controlled fight is exact. Its dice are drawn by the battle alone, not every frame (the game does the same in a recorded
+battle), so it goes the same way whatever the speed. Each emulator starts the game with fixed dice, takes a snapshot on the
+map and loads it before every fight; the fight starts without the field's transition and always at noon.
+
+**Speed** (four cores): 30 fights a minute before BAL-026; now about 60 in the usual mode and 130 to 220 here, 150 over all bosses
+for one type. Over half the processor had gone into painting windows on a display nobody sees: they are taken off it. A
+controlled battle also runs 8 steps in a frame (the player's FAST option runs 2; `STEPS_A_FRAME` in `sim.py`) and builds no
+sprites. 320 fights at 8 steps and at 1 were the same in every column but `frames`. What is left is the game's own work.
+
+## The scripts
 
 | Script | What |
 |---|---|
-| `sim.py` | run fights: `uv run agents/sim/sim.py -j 4 --bosses ROXANNE_1 --types FIRE` |
+| `sim.py` | run fights: `uv run agents/sim/sim.py -j 4 --bosses ROXANNE_1 --types FIRE` (add `--mode controlled` for level and advice steps) |
 | `real_teams.py TAG` | the teams a round's players really brought to each boss, and how they played: what the simulator's are shaped like |
 | `fit.py TAG CSV…` | the simulator against the real first tries, boss by boss and by type |
 | `levels_from_games.py TAG…` | the levels the players of a round arrived with, for `sim.py --levels` |

@@ -38,6 +38,7 @@ FILES
 """
 
 import atexit
+import ctypes
 import io
 import os
 import re
@@ -239,10 +240,31 @@ def ensure_display() -> None:
         os.environ["DISPLAY"] = f":{number}"
 
 
+def hide_windows() -> None:
+    """Takes the emulators' windows off our own hidden display: a window that is not there is not painted, and the
+    painting took as much of the processor as the game."""
+    if hidden_display is None:
+        return  # a real screen: leave it alone
+    try:
+        x11 = ctypes.CDLL("libX11.so.6")
+    except OSError:
+        return  # slower, nothing worse
+    x11.XOpenDisplay.restype, x11.XDefaultRootWindow.restype = ctypes.c_void_p, ctypes.c_ulong
+    display = ctypes.c_void_p(x11.XOpenDisplay(os.environ["DISPLAY"].encode()))
+    if not display:
+        return
+    root, parent, children, count = ctypes.c_ulong(), ctypes.c_ulong(), ctypes.POINTER(ctypes.c_ulong)(), ctypes.c_uint()
+    x11.XQueryTree(display, ctypes.c_ulong(x11.XDefaultRootWindow(display)), *(ctypes.byref(v) for v in (root, parent, children, count)))
+    for i in range(count.value):
+        x11.XUnmapWindow(display, ctypes.c_ulong(children[i]))
+    x11.XSync(display, 0)
+    x11.XCloseDisplay(display)
+
+
 def launch(name: str, save: str | None, keep: bool = False, unseen: bool = False) -> Emulator:
     """Copy the current build into runs/NAME/, start mGBA with harness.lua, and connect to it.
     With keep, runs/NAME/ is used as it is: its own copy of the ROM, its game.sav and its snapshots.
-    unseen: draw one frame in ten (the simulator: nobody looks, and it plays a quarter faster)."""
+    unseen: draw nothing (the simulator: nobody looks, and it plays twice as fast). A screenshot shows an old frame."""
     if not MGBA.exists():
         raise ToolError(f"No emulator at {MGBA}. Run agents/mcp/setup.sh first.")
     folder = RUNS / name
@@ -268,12 +290,15 @@ def launch(name: str, save: str | None, keep: bool = False, unseen: bool = False
     # "offscreen" mode, so where there is no screen, ensure_display gives it a hidden one.
     ensure_display()
     env = dict(os.environ, HARNESS_PORT=str(port), XDG_CONFIG_HOME=str(folder / "config"))
+    if unseen:  # the plain way of painting the window: the usual one (OpenGL, without a graphics card) took more of the processor than the game
+        (folder / "config" / "mgba").mkdir(parents=True, exist_ok=True)
+        (folder / "config" / "mgba" / "qt.ini").write_text("[General]\ndisplayDriver=0\n")
     with open(folder / "mgba.log", "w") as log:
         process = subprocess.Popen(
             [str(MGBA), "--script", str(HARNESS),
              "-C", "mute=1",                             # no sound
              "-C", "audioSync=0", "-C", "videoSync=0",   # don't hold the game to 60 fps: waits finish sooner
-             *(("-C", "frameskip=9") if unseen else ()),
+             *(("-C", "frameskip=100000") if unseen else ()),
              str(folder / "game.gba")],
             env=env, stdin=subprocess.DEVNULL, stdout=log, stderr=subprocess.STDOUT)
 
@@ -294,6 +319,8 @@ def launch(name: str, save: str | None, keep: bool = False, unseen: bool = False
     emulator = Emulator(name, folder, process, connection)
     emulator.command("ping")
     emulator.check_layout()
+    if unseen:
+        hide_windows()
     return emulator
 
 

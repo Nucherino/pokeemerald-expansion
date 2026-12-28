@@ -2,19 +2,20 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Review (2)
+## Review (3)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [ANI-031](ANI-031-aura-from-badge-6-dark-rock-and-bug-show.md) | animation | Aura from Badge 6: Dark, Rock and Bug show only a few specks beside Fire or Flying | 1 | small | **yes** |
+| [BAL-026](BAL-026-simulator-every-boss-by-level-against-th.md) | balance | Simulator: every boss by level against the ace and by full, partial or no advice | 1 | hard |  |
 | [BAL-027](BAL-027-calibration-reports-the-simulator-s-resu.md) | balance | Calibration reports: the simulator's results against the owner's bands | 1 | normal |  |
 
-## Approved (2)
+## Building (2)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [ANI-032](ANI-032-every-type-s-aura-moves-a-little-flames.md) | animation | Every type's aura moves a little: flames flicker, wings flap | 1 | normal |  |
-| [BAL-026](BAL-026-simulator-every-boss-by-level-against-th.md) | balance | Simulator: every boss by level against the ace and by full, partial or no advice | 1 | hard |  |
+| [ANI-033](ANI-033-electric-s-aura-three-stronger-ideas-for.md) | animation | Electric's aura: three stronger ideas for the owner to choose from | 1 | normal |  |
 
 ## Done (218)
 

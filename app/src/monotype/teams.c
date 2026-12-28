@@ -11,6 +11,7 @@
 #include "monotype_sim.h" // the moveset styles; a running sim seeds the rival
 #include "new_game.h"
 #include "overworld.h"
+#include "party_menu.h"
 #include "pokemon.h"
 #include "random.h"
 #include "regions.h"
@@ -719,22 +720,105 @@ static bool32 IsAdvised(const struct MonotypeGymAdvice *advice, enum Species spe
     return FALSE;
 }
 
+// How much of the mentor's advice this team holds: Pokémon of the lines he named, and moves of the TMs he named.
+void MonotypeCountAdvice(struct Pokemon *party, const struct MonotypeGymAdvice *advice, u8 *mons, u8 *tms)
+{
+    *mons = *tms = 0;
+    for (u32 i = 0; i < PARTY_SIZE && advice != NULL; i++)
+    {
+        enum Species species = GetMonData(&party[i], MON_DATA_SPECIES);
+
+        if (species == SPECIES_NONE)
+            continue;
+        *mons += IsAdvised(advice, species);
+        for (u32 j = 0; j < MAX_MON_MOVES; j++)
+        {
+            enum Move move = GetMonData(&party[i], MON_DATA_MOVE1 + j);
+
+            for (u32 k = 0; k < MONOTYPE_ADVICE_PICKS && advice[k].species != SPECIES_NONE; k++)
+            {
+                if (move == GetItemTMHMMoveId(advice[k].tm))
+                {
+                    (*tms)++;
+                    break; // two Pokémon can be advised the same TM
+                }
+            }
+        }
+    }
+}
+
+// Each advised TM goes to one of the player's own Pokémon: the strongest that can learn it and has none of them yet
+// (one that knows the move already keeps it). Nobody, if nobody can.
+static void TeachAdviceToOwn(struct Pokemon *party, u32 count, const struct MonotypeGymAdvice *advice)
+{
+    u32 taught = 0;
+
+    for (u32 i = 0; advice != NULL && i < MONOTYPE_ADVICE_PICKS && advice[i].species != SPECIES_NONE; i++)
+    {
+        enum Move move = GetItemTMHMMoveId(advice[i].tm);
+        u32 best = PARTY_SIZE;
+
+        for (u32 k = 0; k < count; k++)
+        {
+            if ((taught & (1 << k)) || GetMonData(&party[k], MON_DATA_HP) == 0
+             || !CanLearnTeachableMove(GetMonData(&party[k], MON_DATA_SPECIES), move))
+                continue;
+            if (best == PARTY_SIZE || GetMonData(&party[k], MON_DATA_LEVEL) > GetMonData(&party[best], MON_DATA_LEVEL))
+                best = k;
+        }
+        if (best == PARTY_SIZE)
+            continue;
+        taught |= 1 << best;
+        if (!MonKnowsMove(&party[best], move))
+            TeachAdvisedTm(&party[best], GetMonData(&party[best], MON_DATA_SPECIES), move);
+    }
+}
+
+// Moves the places of a team so that the median level of those that can fight is `target`: returns the level the slots'
+// own distances count from. The spread stays as it was, but for one level: where the two in the middle of an even team
+// are an odd number of levels apart no whole level is their median, and the lower of them comes one level up.
+static s32 PlaceSlots(struct MonotypeSimSlot *slots, u32 size, s32 target)
+{
+    s32 levels[PARTY_SIZE], twice;
+    u32 count = 0;
+
+    for (u32 i = 0; i < size; i++)
+    {
+        if (slots[i].hp != 0)
+            levels[count++] = slots[i].level;
+    }
+    if (count == 0)
+        return target;
+    twice = MonotypeSim_TwiceMedian(levels, count);
+    for (u32 i = 0; i < size && twice % 2 != 0; i++)
+    {
+        if (slots[i].hp != 0 && slots[i].level == levels[(count - 1) / 2])
+            slots[i].level++, twice++;
+    }
+    return target - twice / 2;
+}
+
 // Fills a party with a team this player could have: a Pokémon for each of sim->slots, at `level` and the slot's own
 // distance from it. Returns its size. The same request always builds the same team.
 // `advice`: what the mentor advises for the next Gym (NULL: he has said nothing). By sim->mentor:
 //   MONOTYPE_SIM_ADVISED    all his Pokémon are on the team, in the form this level gives, with their TMs, and an advised
 //                           starter is the one picked. They take other catches' places; a team too small for them grows.
 //   MONOTYPE_SIM_AS_PLAYED  as many of them as the real team had (the slots' `advised`), without the TMs.
-//   neither                 none of them, unless the type has nothing else to catch.
+//   MONOTYPE_SIM_ADVICE_*   a part of the advice: see monotype_sim.h.
+//   none of these           none of them, unless the type has nothing else to catch.
+// sim->controlled: `level` is the median level the team is to have, instead of the one the slots count from.
 u32 MonotypeBuildShapedTeam(struct Pokemon *party, const struct MonotypeSim *sim, u32 level, const struct MonotypeGymAdvice *advice)
 {
     rng_value_t rng = LocalRandomSeed(sim->seed + sim->badges);
     enum Species starter, advisedStarter = SPECIES_NONE;
     struct MonotypeSimSlot slots[PARTY_SIZE];
     const struct MonotypeGymAdvice *taught[PARTY_SIZE] = {NULL};
-    u16 pool[POOL_SIZE], team[PARTY_SIZE] = {SPECIES_NONE}, temp; // team: as they were caught
+    u16 pool[POOL_SIZE], team[PARTY_SIZE] = {SPECIES_NONE}, own[PARTY_SIZE] = {SPECIES_NONE}, temp; // team: as they were caught
     u32 poolCount, size = 0, count = 0, next = 1, pass = 0, pick = LocalRandom(&rng) % 3;
-    bool32 full = sim->mentor & MONOTYPE_SIM_ADVISED, played = sim->mentor & MONOTYPE_SIM_AS_PLAYED, wanted = full;
+    u32 only = MONOTYPE_ADVICE_PICKS, advised = 0; // only: the one advised Pokémon of MONOTYPE_SIM_ADVICE_ONE
+    bool32 one = sim->mentor & MONOTYPE_SIM_ADVICE_ONE, played = sim->mentor & MONOTYPE_SIM_AS_PLAYED;
+    bool32 full = sim->mentor & (MONOTYPE_SIM_ADVISED | MONOTYPE_SIM_ADVICE_MONS), wanted = full;
+    s32 from = level;
 
     for (u32 i = 0; i < PARTY_SIZE; i++)
     {
@@ -745,6 +829,13 @@ u32 MonotypeBuildShapedTeam(struct Pokemon *party, const struct MonotypeSim *sim
     {
         if (advice[i].map == 0)
             advisedStarter = advice[i].species;
+        advised++;
+    }
+    if (one && advised != 0)
+    {
+        only = (sim->seed >> 8) % advised; // (not a draw of rng: the rest of the team is the same as without advice)
+        wanted = advice[only].map == 0;
+        full = TRUE;
     }
     // The advised ones the real team had: its starter if the mentor names one of this type's, else another catch.
     for (u32 i = 0; played && i < size; i++)
@@ -771,6 +862,8 @@ u32 MonotypeBuildShapedTeam(struct Pokemon *party, const struct MonotypeSim *sim
     {
         u32 at = PARTY_SIZE;
 
+        if (only != MONOTYPE_ADVICE_PICKS && i != only)
+            continue;
         for (u32 k = 0; k < size; k++) // the starter's own place, else the first catch's
         {
             u32 kind = advice[i].species == starter ? MONOTYPE_SIM_SLOT_STARTER : MONOTYPE_SIM_SLOT_CATCH;
@@ -791,7 +884,7 @@ u32 MonotypeBuildShapedTeam(struct Pokemon *party, const struct MonotypeSim *sim
         }
         if (at != PARTY_SIZE)
         {
-            taught[at] = full ? &advice[i] : NULL;
+            taught[at] = sim->mentor & (MONOTYPE_SIM_ADVISED | MONOTYPE_SIM_ADVICE_ONE) ? &advice[i] : NULL;
             team[at] = advice[i].species;
         }
     }
@@ -803,10 +896,13 @@ u32 MonotypeBuildShapedTeam(struct Pokemon *party, const struct MonotypeSim *sim
 
         SWAP(pool[i], pool[j], temp);
     }
+    if (sim->controlled)
+        from = PlaceSlots(slots, size, level);
     ZeroPartyMons(party);
     for (u32 i = 0; i < size; i++)
     {
-        u32 monLevel = min(max((s32)level + slots[i].level, 2), MAX_LEVEL);
+        s32 lowest = sim->controlled && slots[i].kind == MONOTYPE_SIM_SLOT_STARTER ? MONOTYPE_SIM_STARTER_LEVEL : 2;
+        u32 monLevel = min(max(from + slots[i].level, lowest), MAX_LEVEL);
 
         if (team[i] == SPECIES_NONE)
         {
@@ -817,7 +913,9 @@ u32 MonotypeBuildShapedTeam(struct Pokemon *party, const struct MonotypeSim *sim
             else if (slots[i].kind >= MONOTYPE_SIM_SLOT_GUARDIAN)
                 team[i] = GetMonotypeTrialInfo(sim->type, slots[i].kind - MONOTYPE_SIM_SLOT_GUARDIAN, 1);
         }
-        for (u32 tried = 0; team[i] == SPECIES_NONE && poolCount > 1 && tried < 3 * poolCount; tried++)
+        // A controlled team draws for an advised Pokémon's place too, so that the other places hold who they hold without him.
+        for (u32 tried = 0; (team[i] == SPECIES_NONE || (sim->controlled && slots[i].kind == MONOTYPE_SIM_SLOT_CATCH)) && own[i] == SPECIES_NONE
+             && poolCount > 1 && tried < 3 * poolCount; tried++)
         {
             bool32 skip;
 
@@ -830,13 +928,19 @@ u32 MonotypeBuildShapedTeam(struct Pokemon *party, const struct MonotypeSim *sim
             // Two of one line are one Pokémon at two ages: the grass has its evolved forms too.
             for (u32 k = 0; k < size && pass < 2; k++)
                 skip |= team[k] != SPECIES_NONE && (CanGrowInto(team[k], pool[next], 0) || CanGrowInto(pool[next], team[k], 0));
+            for (u32 k = 0; k < i && pass < 2; k++)
+                skip |= own[k] != SPECIES_NONE && (CanGrowInto(own[k], pool[next], 0) || CanGrowInto(pool[next], own[k], 0));
             if (!skip && GetMonotypeWildMinLevel(pool[next]) <= monLevel)
-                team[i] = pool[next];
+                own[i] = pool[next];
             next++;
         }
+        if (team[i] == SPECIES_NONE)
+            team[i] = own[i];
         if (team[i] != SPECIES_NONE)
             BuildPlayerMon(&party[count++], team[i], monLevel, sim, &slots[i], taught[i]);
     }
+    if (sim->mentor & MONOTYPE_SIM_ADVICE_TMS)
+        TeachAdviceToOwn(party, count, advice);
     return count;
 }
 

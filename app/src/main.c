@@ -22,6 +22,7 @@
 #include "text.h"
 #include "intro.h"
 #include "main.h"
+#include "monotype_sim.h"
 #include "trainer_hill.h"
 #include "test_runner.h"
 #include "constants/rgb.h"
@@ -202,11 +203,15 @@ static void CallCallbacks(void)
     if (gMain.inBattle && gSaveBlock2Ptr->optionsFastBattles && !(gBattleTypeFlags & BATTLE_TYPE_LINK) && gMain.callback2)
     {
         u16 newKeys = gMain.newKeys, repeated = gMain.newAndRepeatedKeys;
+        u32 steps = MonotypeSim_IsControlledFight() ? gMonotypeSim.steps : 2; // the simulator's controlled fights
 
         gMain.newKeys = gMain.newAndRepeatedKeys = 0;
-        if (gMain.callback1)
-            gMain.callback1();
-        gMain.callback2();
+        for (u32 i = 1; i < steps && gMain.inBattle && gMain.callback2; i++)
+        {
+            if (gMain.callback1)
+                gMain.callback1();
+            gMain.callback2();
+        }
         gMain.newKeys = newKeys;
         gMain.newAndRepeatedKeys = repeated;
     }
@@ -387,7 +392,8 @@ static void VBlankIntr(void)
     m4aSoundMain();
     TryReceiveLinkBattleData();
 
-    if (!gTestRunnerEnabled && (!gMain.inBattle || !HasAnyBattleFlags(BATTLE_TYPE_LINK | BATTLE_TYPE_FRONTIER | BATTLE_TYPE_RECORDED)))
+    if (!gTestRunnerEnabled && (!gMain.inBattle || !HasAnyBattleFlags(BATTLE_TYPE_LINK | BATTLE_TYPE_FRONTIER | BATTLE_TYPE_RECORDED))
+     && !MonotypeSim_IsControlledFight()) // like them: a fight's dice must not hang on its frames
         AdvanceRandom();
 
     UpdateWirelessStatusIndicatorSprite();

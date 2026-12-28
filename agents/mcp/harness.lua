@@ -15,8 +15,8 @@
 --   holds mGBA inside a frame callback (see onFrame) and waits for the next line.
 --   So the game is frozen while an agent thinks and uses no CPU.
 --   Runs are close to repeatable, but not exactly: a few frames pass before this
---   script takes over, and the game's clock follows the PC's. Making them exact
---   (a reset when we connect, a fixed clock) is left for later.
+--   script takes over, and the game's clock follows the PC's. "reset" takes away the
+--   first (agents/sim/sim.py uses it); a fixed clock is left for later.
 --
 -- WHICH mGBA
 --   Needs mGBA 0.11 (a development build; agents/mcp/setup.sh downloads it).
@@ -394,6 +394,12 @@ end
 
 function commands.screenshot(path)
     emu:screenshot(path)
+    return "ok"
+end
+
+-- reset: the console off and on again. Before it a few frames passed that nobody counted, after it every frame is ours.
+function commands.reset()
+    emu:reset()
     return "ok"
 end
 

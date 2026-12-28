@@ -1743,7 +1743,8 @@ void BattleMainCB2(void)
 {
     AnimateSprites();
     MonotypeAuraUpdate(); // the player's own Pokémon's aura follows them
-    BuildOamBuffer();
+    if (!MonotypeSim_IsControlledFight()) // the simulator's fights: nobody sees the sprites, and this took a fifth of the time
+        BuildOamBuffer();
     RunTextPrinters();
     UpdatePaletteFade();
     RunTasks();
@@ -1802,8 +1803,8 @@ void CB2_QuitRecordedBattle(void)
 
 void VBlankCB_Battle(void)
 {
-    // Change gRngSeed every vblank unless the battle could be recorded.
-    if (!HasAnyBattleFlags(BATTLE_TYPE_LINK | BATTLE_TYPE_FRONTIER | BATTLE_TYPE_RECORDED))
+    // Change gRngSeed every vblank unless the battle could be recorded (or is a controlled one of the simulator's).
+    if (!HasAnyBattleFlags(BATTLE_TYPE_LINK | BATTLE_TYPE_FRONTIER | BATTLE_TYPE_RECORDED) && !MonotypeSim_IsControlledFight())
         AdvanceRandom();
 
     SetGpuReg(REG_OFFSET_BG0HOFS, gBattle_BG0_X);

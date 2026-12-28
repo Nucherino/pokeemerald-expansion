@@ -1226,6 +1226,203 @@ TEST("Monotype sim: a shaped team holds all the advised Pokémon with their TMs,
     VarSet(VAR_MONOTYPE, TYPE_NONE);
 }
 
+// A shape whose places are at these levels from the team's, the starter first; `down`: this one has no HP left.
+static void ShapedLevels(struct MonotypeSim *sim, u32 type, u32 badges, u32 seed, const s8 *levels, u32 size, u32 down)
+{
+    ShapedSim(sim, type, badges, size, seed);
+    sim->controlled = TRUE;
+    for (u32 i = 0; i < size; i++)
+    {
+        sim->slots[i].level = levels[i];
+        sim->slots[i].hp = i == down ? 0 : 100;
+    }
+}
+
+// BAL-026: the median level of those that can fight is the one asked for, and the spread of the real team stays.
+TEST("Monotype sim: a controlled team's median level is the one asked for, and it keeps its spread")
+{
+    static const struct { s8 levels[PARTY_SIZE]; u8 size, down; u8 expected[PARTY_SIZE]; } sCases[] =
+    {
+        {{4, -1, 0, -3, -2}, 5, PARTY_SIZE, {35, 30, 31, 28, 29}},        // the third of five
+        {{5, 1, -1, -6}, 4, PARTY_SIZE, {35, 31, 29, 24}},                // between two: 1 and -1
+        {{5, 2, -1, -6}, 4, PARTY_SIZE, {34, 31, 29, 23}},                // 2 and -1 have no whole level between them: -1 comes up one
+        {{5, 1, 0, -8}, 4, 3, {34, 30, 29, 21}},                          // who cannot fight does not count
+        {{7}, 1, PARTY_SIZE, {30}},
+    };
+    struct Pokemon *party = gParties[B_TRAINER_PLAYER];
+    struct MonotypeSim sim;
+    u32 c = 0, target = 0;
+
+    for (u32 i = 0; i < ARRAY_COUNT(sCases); i++)
+        PARAMETRIZE { c = i; target = 30; }
+    for (u32 i = 0; i < ARRAY_COUNT(sCases); i++)
+        PARAMETRIZE { c = i; target = 41; }
+    ShapedLevels(&sim, TYPE_FIRE, 4, 77, sCases[c].levels, sCases[c].size, sCases[c].down);
+    EXPECT_EQ(MonotypeBuildShapedTeam(party, &sim, target, NULL), sCases[c].size);
+    for (u32 i = 0; i < sCases[c].size; i++)
+        EXPECT_EQ(GetMonData(&party[i], MON_DATA_LEVEL), sCases[c].expected[i] + target - 30);
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
+TEST("Monotype sim: a controlled team evolves by its new level, and a starter is never below the level it is given at")
+{
+    static const s8 sLevels[] = {0};
+    struct Pokemon *party = gParties[B_TRAINER_PLAYER];
+    struct MonotypeSim sim;
+    enum Species low, high;
+
+    ShapedLevels(&sim, TYPE_FIRE, 4, 77, sLevels, 1, PARTY_SIZE);
+    MonotypeBuildShapedTeam(party, &sim, 10, NULL);
+    low = GetMonData(&party[0], MON_DATA_SPECIES);
+    MonotypeBuildShapedTeam(party, &sim, 40, NULL);
+    high = GetMonData(&party[0], MON_DATA_SPECIES);
+    EXPECT_NE(low, high);
+    EXPECT(IsGrownFrom(high, low, 0));
+    MonotypeBuildShapedTeam(party, &sim, 3, NULL);
+    EXPECT_EQ(GetMonData(&party[0], MON_DATA_LEVEL), 5);
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
+// The three partial ways. The rest of the team is the one without advice, wherever an advised Pokémon has not taken its place.
+TEST("Monotype sim: partial advice is the Pokémon alone, the TMs alone, or one Pokémon with its TM")
+{
+    static const u8 sLevels[NUM_BADGES] = {12, 17, 24, 30, 32, 40, 48, 53};
+    struct Pokemon *party = gParties[B_TRAINER_PLAYER];
+    struct MonotypeSim sim;
+    u32 gym = 4;
+    u32 taughtTeams = 0, bare = 0, full = 0;
+
+    for (u32 i = 4; i < NUM_BADGES; i++) // (before it a type may have nothing but the mentor's Pokémon to catch)
+        PARAMETRIZE { gym = i; }
+    for (u32 type = 0; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        const struct MonotypeGymAdvice *advice;
+        u16 plain[PARTY_SIZE], plainMoves[PARTY_SIZE][MAX_MON_MOVES];
+        u32 picks = 0, held = 0, same = 0, able = 0, added = 0;
+        u8 mons, tms, plainTms;
+
+        if (GetMonotypeMentorName(type) == NULL)
+            continue;
+        ShapedSim(&sim, type, gym, PARTY_SIZE, type + 256);
+        sim.controlled = TRUE;
+        advice = GetMonotypeGymAdvice(type, gym);
+        while (picks < MONOTYPE_ADVICE_PICKS && advice[picks].species != SPECIES_NONE)
+            picks++;
+
+        MonotypeBuildShapedTeam(party, &sim, sLevels[gym], advice);
+        MonotypeCountAdvice(party, advice, &mons, &plainTms);
+        EXPECT_EQ(mons, 0);
+        for (u32 i = 0; i < PARTY_SIZE; i++)
+        {
+            plain[i] = GetMonData(&party[i], MON_DATA_SPECIES);
+            for (u32 j = 0; j < MAX_MON_MOVES; j++)
+                plainMoves[i][j] = GetMonData(&party[i], MON_DATA_MOVE1 + j);
+        }
+
+        sim.mentor = MONOTYPE_SIM_ADVICE_MONS;
+        MonotypeBuildShapedTeam(party, &sim, sLevels[gym], advice);
+        MonotypeCountAdvice(party, advice, &mons, &tms);
+        EXPECT_EQ(mons, picks);
+        bare += tms; // (some learn that move by level)
+        sim.mentor = MONOTYPE_SIM_ADVISED;
+        MonotypeBuildShapedTeam(party, &sim, sLevels[gym], advice);
+        MonotypeCountAdvice(party, advice, &mons, &tms);
+        EXPECT_EQ(mons, picks);
+        EXPECT_GE(tms, picks);
+        full += tms;
+
+        sim.mentor = MONOTYPE_SIM_ADVICE_TMS;
+        MonotypeBuildShapedTeam(party, &sim, sLevels[gym], advice);
+        MonotypeCountAdvice(party, advice, &mons, &tms);
+        EXPECT_EQ(mons, 0);
+        for (u32 i = 0; i < PARTY_SIZE; i++)
+        {
+            EXPECT_EQ(GetMonData(&party[i], MON_DATA_SPECIES), plain[i]); // the player's own team
+            for (u32 j = 0; j < picks; j++)
+            {
+                enum Move move = GetItemTMHMMoveId(advice[j].tm);
+                bool32 knew = FALSE;
+
+                for (u32 k = 0; k < MAX_MON_MOVES; k++)
+                    knew |= plainMoves[i][k] == move;
+                able += !knew && CanLearnTeachableMove(plain[i], move);
+                if (MonKnowsMove(&party[i], move) && !knew)
+                {
+                    added++;
+                    EXPECT(CanLearnTeachableMove(plain[i], move));
+                    break;
+                }
+            }
+        }
+        EXPECT_LE(added, picks);
+        if (able != 0 && plainTms == 0)
+        {
+            EXPECT_GE(tms, 1);
+            taughtTeams++;
+        }
+
+        sim.mentor = MONOTYPE_SIM_ADVICE_ONE;
+        MonotypeBuildShapedTeam(party, &sim, sLevels[gym], advice);
+        for (u32 i = 0; i < PARTY_SIZE; i++)
+        {
+            same += GetMonData(&party[i], MON_DATA_SPECIES) == plain[i];
+            for (u32 j = 0; j < picks; j++)
+            {
+                if (IsGrownFrom(GetMonData(&party[i], MON_DATA_SPECIES), advice[j].species, 0))
+                {
+                    held += MonKnowsMove(&party[i], GetItemTMHMMoveId(advice[j].tm)) ? 1 : 10;
+                    break;
+                }
+            }
+        }
+        EXPECT_EQ(held, 1);
+        EXPECT_GE(same, PARTY_SIZE - 1);
+    }
+    EXPECT_GT(taughtTeams, 0);
+    EXPECT_LT(bare * 3, full);
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
+// Away from the Gyms a controlled team carries the advice of the last one; the usual mode has none there.
+TEST("Monotype sim: the rival meets a team with the last Gym's advice when it is controlled, and only then")
+{
+    struct MonotypeSim sim;
+    const struct MonotypeGymAdvice *advice;
+    u32 type, trainerClass;
+    u8 mons, tms;
+
+    PARAMETRIZE { type = TYPE_FIRE; trainerClass = TRAINER_CLASS_RIVAL; }
+    PARAMETRIZE { type = TYPE_WATER; trainerClass = TRAINER_CLASS_CHAMPION; }
+    PARAMETRIZE { type = TYPE_GHOST; trainerClass = TRAINER_CLASS_ELITE_FOUR; }
+    ShapedSim(&sim, type, 6, PARTY_SIZE, 31);
+    sim.mentor = MONOTYPE_SIM_ADVISED;
+    sim.controlled = TRUE;
+    sim.adviceGym = 6; // Winona, the sixth
+    advice = GetMonotypeGymAdvice(type, 5);
+    MonotypeSim_BuildTeam(&sim, 44, trainerClass);
+    MonotypeCountAdvice(gParties[B_TRAINER_PLAYER], advice, &mons, &tms);
+    for (u32 i = 0; i < MONOTYPE_ADVICE_PICKS && advice[i].species != SPECIES_NONE; i++)
+    {
+        u32 found = 0;
+
+        for (u32 k = 0; k < PARTY_SIZE; k++)
+            found += IsGrownFrom(GetMonData(&gParties[B_TRAINER_PLAYER][k], MON_DATA_SPECIES), advice[i].species, 0)
+                  && MonKnowsMove(&gParties[B_TRAINER_PLAYER][k], GetItemTMHMMoveId(advice[i].tm));
+        EXPECT_EQ(found, 1);
+    }
+    EXPECT_GE(mons, 2);
+    EXPECT_GE(tms, 2);
+
+    sim.adviceGym = 0; // nobody has advised this player
+    MonotypeSim_BuildTeam(&sim, 44, trainerClass);
+    enum Species controlled = GetMonData(&gParties[B_TRAINER_PLAYER][1], MON_DATA_SPECIES);
+    sim.controlled = FALSE;
+    sim.adviceGym = 6;
+    MonotypeSim_BuildTeam(&sim, 44, trainerClass);
+    EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][1], MON_DATA_SPECIES), controlled);
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
 static enum Species BaseForm(enum Species species)
 {
     while (GetSpeciesPreEvolution(species) != SPECIES_NONE)

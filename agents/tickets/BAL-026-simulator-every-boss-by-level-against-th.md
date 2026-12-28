@@ -2,7 +2,7 @@
 id: BAL-026
 team: balance
 title: Simulator: every boss by level against the ace and by full, partial or no advice
-status: approved
+status: review
 needs_owner: no
 size: hard
 seen: 1
@@ -56,3 +56,20 @@ Nothing about a boss, a wild list, the advice table or experience changes in thi
 Not in this ticket: the reports (BAL-027), changing any lever. Size: hard.
 
 ## Log
+- Dec 28: built on `claude/BAL-026` (senior coder), `dev` merged in. `sim.py --mode controlled` with `--delta` and
+  `--advice full partial none`, the columns asked for, a JSON of the settings beside the CSV, `--config` to fight it again.
+  How it works and what the columns mean: `agents/sim/README.md`, "The controlled mode".
+- Settled with the orchestrator: an even team with no whole-level median has its lower middle Pokémon come up a level; way
+  `tms` gives each advised TM to one own Pokémon; `config` hashes what a fight is, not which cells or how many.
+- Exact: 216 fights (one Gym, one rival, one League fight; the second half added as a top-up), fought again from the JSON
+  on 3 emulators for 4 and with the emulator's clock 11 hours on: 0 differences. 8 steps a frame against 1: 320 fights, 0
+  differences but `frames`. Before that 19 of 113 outcomes differed: the game drew a random number every frame (in `main.c`
+  and in the battle's own interrupt); a controlled fight is now treated as a recorded battle is.
+- The usual mode, same command before and after: 60 of 60 teams, levels and seeds the same; outcomes differ in 6 to 8 of
+  60, as two runs of the old build do (8). Its rival and Wally had one team a type whatever the seed; put right in a commit
+  of its own, so their rows are not comparable with `sim_r5b_*` and `sim_r5t_*`.
+- Speed on four cores: 30 fights a minute before; usual mode about 60, controlled 130 to 220 (150 over the planner's bosses).
+- `plan.py --first 40 --machines 18`: its first two lines fought with `-n 3` (183 fights), read by `report.py` without a fault.
+- Checks: `make check TESTS=Monotype` 141 of 141 (4 new, each fails with its change taken out), `docs_check.py` 0 missing,
+  `check_sets.py` clean, `smoke.py` 55 of 55, the calibration tests 24 of 24.
+- Not checked: the same run on a second machine (the ROM built there must have the same sha1; `--config` refuses otherwise).

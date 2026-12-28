@@ -43,20 +43,35 @@ The team level is the median of the type's games in --shapes (of all games for a
 (agents/sim/levels_from_games.py). --offsets shifts around whichever is used. A boss no real game met gets the shapes
 of the boss met nearest to it, and the level built in (sLeagueLevels in sim.c, else its own highest).
 
+--mode controlled (BAL-026) measures instead of imitating: for each boss, type, advice and level step it fights -n teams.
+  --delta 0 -1 -2 ...  the median level of the team's Pokémon that can fight is the level of the boss's strongest
+                 Pokémon plus this. The game reads that level from the team it builds against the type; this script checks
+                 the team that came back. A step no team can stand at (a starter below Lv5) gets a row "impossible".
+  --advice full partial none   (all three without the option) the advised Pokémon, each with its advised TM; a part of
+                 the advice, in equal thirds: only the Pokémon ("mons"), only the TMs, on Pokémon of the player's own
+                 ("tms"), or one Pokémon with its TM ("one"); nothing of it. Away from the Gyms: the last Gym's advice.
+  One `pair` is one shape, one seed for the draws and one for the battle's dice, under every advice and level step.
+  A controlled fight starts from a snapshot of the game: the same request always gives the same fight.
+
+Beside the CSV a JSON of the same name keeps the settings of each run into it; --config FILE.json fights those runs again.
+
 One CSV row per battle is appended to agents/results/sim.csv as it finishes. At the end it
 prints, and writes to agents/results/summary.csv, each type's weak, average and strong win
 rate against each boss. The same seed builds the same team, but a battle's dice still differ
-from run to run.
+from run to run (not in the controlled mode).
 """
 
 import argparse
 import csv
+import hashlib
 import itertools
+import json
 import os
 import queue
 import random
 import statistics
 import struct
+import subprocess
 import threading
 import time
 from collections import defaultdict
@@ -72,9 +87,12 @@ SHAPES = RESULTS / "real_teams_r5b.csv"  # the last round of players
 # struct MonotypeSim (include/monotype_sim.h): the request and the result, the six party slots, the request for a team that is not sampled.
 # The game's compiler settings (-mabi=apcs-gnu) pad every struct to a multiple of 4 bytes: hence the x's.
 HEADER = struct.Struct("<BBBbBBHIIBBBBBBBBB3x")
-SLOT = struct.Struct("<H4HBxH2x")
+SLOT = struct.Struct("<H4HBBH2x")
 SHAPED = struct.Struct("<BBBx4H")
 PLACE = struct.Struct("<BbBBBBHB3x")
+CONTROLLED = struct.Struct("<BbBBBBBx")
+STEPS_A_FRAME = 8  # of a controlled battle: at 2 (what the game's own FAST option does) it took a third longer, at 16 no less than at 8
+SIZE = HEADER.size + 6 * SLOT.size + SHAPED.size + 6 * PLACE.size + CONTROLLED.size
 TEAMS = {"sampled": 0, "real": 1, "replay": 2}  # MONOTYPE_SIM_TEAM_*
 # The game heals the party before these fights (the League after each member of it; the rival and Wally on the owner's
 # word, Dec 28), whatever the measured games began them with.
@@ -90,9 +108,13 @@ MIN_FREE_MB = 3000
 LEVEL_OFFSETS = {"real": (0,), "sampled": (-3, -2, -1, 0, 1, 2)}  # from the team level; real shapes already hold the games that came stronger or weaker
 STYLES = ("stab", "coverage", "mixed", "random")  # of sampled teams
 SKILLS = ("weak", "average", "strong")  # MONOTYPE_SIM_SKILL_*: move choice and switching
-OUTCOMES = {1: "won", 2: "lost", 3: "drew"}
+IMPOSSIBLE = 255  # MONOTYPE_SIM_NO_SUCH_STEP
+OUTCOMES = {1: "won", 2: "lost", 3: "drew", IMPOSSIBLE: "impossible"}
 WAYS = {"on": 1, "off": 0, "played": 4, "-": 0}  # MONOTYPE_SIM_ADVISED, MONOTYPE_SIM_AS_PLAYED
 GYM_TM = 2  # MONOTYPE_SIM_GYM_TM
+STEPS = ("full", "partial", "none")  # the advice in the controlled mode
+PARTIAL = ("mons", "tms", "one")
+STEP_WAYS = {"full": 1, "none": 0, "mons": 8, "tms": 16, "one": 32}  # MONOTYPE_SIM_ADVISED, MONOTYPE_SIM_ADVICE_*
 # Boss -> badges the player has when they meet. The gyms are tailored (2026-12-12); the League is still
 # vanilla, and S8 adds the rival, Wally and admins.
 # The fights the mentor advises for: the eight Gyms, the first time.
@@ -129,9 +151,26 @@ MOVE_IDS = {name: number for number, name in MOVE_NAMES.items()}
 TYPES = [t for t in TYPE_IDS if t not in ("NONE", "MYSTERY", "STELLAR")]
 FIELDS = ["phase", "type", "boss", "advice", "badges", "level", "level_offset", "style", "items", "skill", "shape", "seed", "battle_seed", "outcome",
           "turns", "player_hp", "foe_hp", "size", "frames", "team"]
+OLD_FIELDS = list(FIELDS)  # before BAL-026: a file that begins with these goes on with them
+FIELDS += ["mode", "advice_way", "advice_gym", "advised_mons", "advised_tms", "ace_level", "delta", "median_level", "mean_level", "max_level",
+           "min_level", "pair", "config"]
+CONTROLLED_KEY = ("mode", "config", "type", "boss", "pair", "advice", "advice_way", "delta", "skill", "shape", "seed", "battle_seed")
 
 
 KEY = ("phase", "type", "boss", "seed", "battle_seed", "skill", "shape", "advice", "level", "level_offset")  # what makes a battle the same one
+
+
+def key_of(row: dict) -> tuple:
+    return tuple(str(row[k]) for k in CONTROLLED_KEY) if row.get("mode") == "controlled" else tuple(row[k] for k in KEY)
+
+
+def advice_gym(boss: str) -> str:
+    """The Gym whose advice a player has when they meet this boss: its own, else the last one before; "" before Roxanne."""
+    return boss if boss in GYMS else GYMS[BOSSES[boss] - 1] if BOSSES[boss] else ""
+
+
+def number(value: float) -> str:
+    return f"{value:.2f}".rstrip("0").rstrip(".")
 
 
 def free_mb() -> int:
@@ -139,6 +178,9 @@ def free_mb() -> int:
         if line.startswith("MemAvailable"):
             return int(line.split()[1]) // 1024
     return MIN_FREE_MB
+
+
+wrong: list = []  # what a check of a fight's team found; the run ends with it
 
 
 def worker(index: int, jobs: queue.Queue, rows: list, lock: threading.Lock, writer, file) -> None:
@@ -149,6 +191,22 @@ def worker(index: int, jobs: queue.Queue, rows: list, lock: threading.Lock, writ
         except gba.ToolError as error:  # mGBA died (this PC's RAM): a fresh emulator goes on; the lost battle is fought on the next start
             print(f"sim-{index}: {error}; starting again", flush=True)
             time.sleep(5)
+        except AssertionError as error:  # a row would not say what was fought: nobody goes on
+            wrong.append(str(error))
+            while not jobs.empty():
+                jobs.get_nowait()
+
+
+def request_of(job: dict) -> bytes:
+    """struct MonotypeSim for this fight."""
+    advice, controlled = job["advice"], job["mode"] == "controlled"
+    way, _, after = advice.partition("+")
+    mentor = STEP_WAYS[job["advice_way"] or advice] if controlled else WAYS[way] | (GYM_TM if after else 0)
+    gym = GYMS.index(job["advice_gym"]) + 1 if controlled and job["advice_gym"] else 0
+    return (HEADER.pack(REQUEST, TYPE_IDS[job["type"]], BOSSES[job["boss"]], job["level_offset"], job["size"], STYLES.index(job["style"]) if job["style"] in STYLES else 0,
+                        TRAINER_IDS[job["boss"]], job["seed"], job["battle_seed"], job["items"], 0, 0, 0, 0, SKILLS.index(job["skill"]), 0, mentor, job["level"])
+            + job["party"].ljust(6 * SLOT.size, b"\0") + SHAPED.pack(TEAMS[job["team"]], *job["evolved"], *job["bag"]) + job["places"].ljust(6 * PLACE.size, b"\0")
+            + CONTROLLED.pack(controlled, job["delta"] if controlled else 0, STEPS_A_FRAME, gym, 0, 0, 0))
 
 
 def one_emulator(index: int, jobs: queue.Queue, rows: list, lock: threading.Lock, writer, file) -> bool:
@@ -161,10 +219,18 @@ def one_emulator(index: int, jobs: queue.Queue, rows: list, lock: threading.Lock
     def screen() -> int:
         return struct.unpack("<I", emu.read(main, 4))[0] & ~1
 
+    controlled = any(job["mode"] == "controlled" for job in list(jobs.queue)[:1])
     try:
+        if controlled:  # from here every frame is ours, and so are the dice: every emulator's snapshot is the same game
+            emu.command("reset")
         while screen() != overworld:
+            if controlled:
+                emu.write(emu.symbols["gRngValue"], bytes(range(16)))
             emu.command("press A 4 30")  # through the title screen, then CONTINUE
         emu.command("wait 60")
+        start_state = emu.folder / "states" / "start.ss"  # a controlled fight begins here, whatever was fought before it
+        if controlled:
+            emu.command(f"savestate {start_state}")
         for _ in range(BATTLES_PER_EMULATOR):
             if free_mb() < MIN_FREE_MB:
                 print(f"sim-{index}: under {MIN_FREE_MB} MB of memory free, stopping", flush=True)
@@ -173,34 +239,46 @@ def one_emulator(index: int, jobs: queue.Queue, rows: list, lock: threading.Lock
                 job = jobs.get_nowait()
             except queue.Empty:
                 return False
-            start = int(emu.command("frame"))
             type_name, boss, advice = job["type"], job["boss"], job["advice"]
-            way, _, after = advice.partition("+")
-            request = HEADER.pack(REQUEST, TYPE_IDS[type_name], BOSSES[boss], job["level_offset"], job["size"], STYLES.index(job["style"]) if job["style"] in STYLES else 0,
-                                  TRAINER_IDS[boss], job["seed"], job["battle_seed"], job["items"], 0, 0, 0, 0, SKILLS.index(job["skill"]), 0,
-                                  WAYS[way] | (GYM_TM if after else 0), job["level"])
-            request += job["party"].ljust(6 * SLOT.size, b"\0") + SHAPED.pack(TEAMS[job["team"]], *job["evolved"], *job["bag"]) + job["places"].ljust(6 * PLACE.size, b"\0")
+            if controlled:
+                emu.command(f"loadstate {start_state}")
+            start = int(emu.command("frame"))
+            request = request_of(job)
             emu.write(sim + 1, request[1:])
             emu.write(sim, request[:1])  # the state byte last: it starts the battle
             frames = int(emu.command(f"until {sim:x} {DONE} {BATTLE_TIMEOUT_FRAMES} B")) - start
-            data = emu.read(sim, HEADER.size + 6 * SLOT.size)
+            data = emu.read(sim, SIZE)
             state, *_, outcome, turns, player_hp, foe_hp, _, _, _, _ = HEADER.unpack_from(data)
             if state == DONE and outcome not in OUTCOMES:
                 emu.command(f"screenshot {emu.folder / 'shots' / f'outcome-{job["seed"]}.png'}")
-            team = []
+            *_, ace, advised_mons, advised_tms = CONTROLLED.unpack_from(data, SIZE - CONTROLLED.size)
+            team, levels, able = [], [], []
             for i in range(6):
-                species, *moves, level, item = SLOT.unpack_from(data, HEADER.size + i * SLOT.size)
+                species, *moves, level, hp, item = SLOT.unpack_from(data, HEADER.size + i * SLOT.size)
                 if species:
+                    levels.append(level)
+                    able += [level] if hp else []
                     names = "/".join(MOVE_NAMES.get(m, str(m)) for m in moves if m)
                     held = f" @{ITEM_NAMES.get(item, item)}" if item else ""
                     team.append(f"{gba.SPECIES_NAMES.get(species, species)} L{level}{held} {names}")
-            row = dict({key: job[key] for key in (*KEY, "style", "items")}, badges=BOSSES[boss], turns=turns, player_hp=player_hp, foe_hp=foe_hp,
+            median = statistics.median(able)
+            if controlled and state == DONE and outcome != IMPOSSIBLE and median != ace + job["delta"]:
+                raise AssertionError(f"{job['pair']} {advice} {job['delta']}: the median level is {median} against an ace of {ace}: {team}")
+            advised = controlled and job["advice_gym"] or not controlled and advice != "-"
+            row = dict({key: job[key] for key in (*KEY, "style", "items", "mode", "advice_way", "advice_gym", "pair", "config")}, badges=BOSSES[boss], turns=turns, player_hp=player_hp, foe_hp=foe_hp,
                        size=len(team), frames=frames, team="; ".join(team),
+                       advised_mons=advised_mons if advised else "", advised_tms=advised_tms if advised else "", ace_level=ace,
+                       delta=job["delta"] if controlled else number(median - ace), median_level=number(median), mean_level=number(statistics.mean(levels)),
+                       max_level=max(levels), min_level=min(levels),
                        outcome=OUTCOMES.get(outcome, f"outcome {outcome}") if state == DONE else "timeout")
             with lock:
                 rows.append(row)
                 writer.writerow(row)  # as it happens, so a long run can be watched and loses nothing if stopped
                 file.flush()
+            if controlled:
+                if state != DONE:
+                    emu.command(f"screenshot {emu.folder / 'shots' / 'timeout.png'}")
+                continue  # the next one starts from the snapshot
             if state != DONE:  # stuck battle: this emulator can't take another request
                 emu.command(f"screenshot {emu.folder / 'shots' / 'timeout.png'}")
                 return True
@@ -216,7 +294,7 @@ def run(job_list: list, workers: int, writer, file, done: dict) -> list:
     jobs: queue.Queue = queue.Queue()
     rows, lock = [], threading.Lock()
     for job in job_list:
-        key = tuple(job[k] for k in KEY)
+        key = key_of(job)
         if key in done:
             rows.append(done[key])
         else:
@@ -228,6 +306,8 @@ def run(job_list: list, workers: int, writer, file, done: dict) -> list:
         thread.start()
     for thread in threads:
         thread.join()
+    if wrong:
+        sys.exit("STOPPED, a team is not what was asked for: " + "; ".join(wrong))
     return rows
 
 
@@ -277,7 +357,7 @@ def read_shapes(path: str, healed: bool = False) -> tuple[dict, dict]:
             held = MEGA_STONE if worth == "mega" else TYPE_ITEM if worth == "type" else ITEM_IDS[item] if worth else 0
             places += PLACE.pack(KINDS[kind], int(own) - level, int(effort) // 6, int(friendship), int(tms), int(advised), held, 100 if healed or r["boss"].startswith(HEALED) else int(hp))
             moves = [MOVE_IDS[m] for m in rest[0].split("/") if m] if rest else []
-            party += SLOT.pack(SPECIES_IDS[name], *(moves + [0] * 4)[:4], int(own), ITEM_IDS.get(item, 0))
+            party += SLOT.pack(SPECIES_IDS[name], *(moves + [0] * 4)[:4], int(own), 0, ITEM_IDS.get(item, 0))
         done, could, met, had = chances[r["boss"]]
         shapes[r["boss"]].append({"run": r["run"], "type": r["type"], "places": places, "party": party,
                                   "listed": r["listed"] == r["size"], "evolved": (100 * done // max(1, could), 100 * met // max(1, had)),
@@ -304,31 +384,108 @@ def skills_of(args, i: int) -> tuple:
     return (args.skill, "weak") if args.weak and i % args.weak == 0 else (args.skill,)
 
 
-def main() -> None:
-    parser = argparse.ArgumentParser()
-    parser.add_argument("-j", type=int, default=6, help="emulators at once")
-    parser.add_argument("-n", type=int, default=120, help="sampled teams per type and boss")
-    parser.add_argument("--rerun", type=int, default=5, help="how many of the best, and of the worst, teams fight again")
-    parser.add_argument("--fights", type=int, default=10, help="battles for each of those teams")
-    parser.add_argument("--bosses", nargs="*", default=[b for b in BOSSES if b not in REMATCHES])
-    parser.add_argument("--types", nargs="*", default=TYPES)
-    parser.add_argument("--offsets", nargs="*", type=int, help="levels from the team level")
-    parser.add_argument("--advice", choices=("on", "off", "played", "both", "all"), default="on", help="the mentor's Pokémon and TMs at the Gyms")
-    parser.add_argument("--teams", choices=("real", "sampled"), default="real", help="shaped like the real games' teams, or random ones as before BAL-024")
-    parser.add_argument("--after-loss", action="store_true", help="at the Gyms the team also has the Gym TM")
-    parser.add_argument("--levels", help="CSV with boss,type,level: the team levels to fight at")
-    parser.add_argument("--shapes", default=str(SHAPES), help="the real teams the samples are shaped like (real_teams.py)")
-    parser.add_argument("--healed", action="store_true", help="every team at full HP: the boss without the road before it (use another --out)")
-    parser.add_argument("--replay", action="store_true", help="fight with the real games' own teams, -n times each")
-    parser.add_argument("--skill", choices=SKILLS, default="average", help="how well the player picks moves and switches")
-    parser.add_argument("--weak", type=int, default=3, help="every Nth team also fights in weak hands (0: none)")
-    parser.add_argument("--out", default=str(RESULTS / "sim.csv"))
-    parser.add_argument("--summary", default=str(RESULTS / "summary.csv"))
-    args = parser.parse_args()
-    args.offsets = args.offsets or list(LEVEL_OFFSETS[args.teams])
-    if args.teams == "sampled" and (args.replay or args.advice in ("played", "all")):
-        parser.error("--replay and the advice as played need --teams real")
-    shapes, levels = read_shapes(args.shapes, args.healed) if args.teams == "real" else ({}, {})
+def sha1(path) -> str:
+    return hashlib.sha1(open(path, "rb").read()).hexdigest()
+
+
+def git(*words: str) -> str:
+    return subprocess.run(["git", *words], cwd=gba.REPO, capture_output=True, text=True).stdout.strip()
+
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+NOT_SAVED = ("j", "out", "summary", "config")  # how and where a run was fought, not what
+
+
+def settings_of(args) -> dict:
+    """All that decides how one fight goes. Its hash is the `config` column: equal hashes, equal fights. Which cells were
+    fought and how often is not in it, so that more fights of a cell can be added to those it has."""
+    settings = {k: getattr(args, k) for k in ("mode", "seed", "skill", "healed")}
+    if args.mode != "controlled":
+        settings.update({k: getattr(args, k) for k in ("teams", "replay", "after_loss")}, levels=sha1(args.levels) if args.levels else "")
+    settings.update(rom=sha1(gba.APP / "pokeemerald.gba"), save=sha1(SAVE), shapes=sha1(args.shapes) if args.teams == "real" else "", emulator=sha1(gba.MGBA.resolve()),
+                    scripts=[sha1(os.path.join(HERE, name)) for name in ("sim.py", "real_teams.py")])
+    return settings
+
+
+def hash_of(what) -> str:
+    return hashlib.sha1(json.dumps(what, sort_keys=True).encode()).hexdigest()[:12]
+
+
+def save_run(args, settings: dict, config: str, jobs: list) -> None:
+    """Adds this run to the JSON beside the CSV: its options, what it was fought with, and a hash of its seeds and shapes."""
+    path = os.path.splitext(args.out)[0] + ".json"
+    saved = json.load(open(path)) if os.path.exists(path) else {"runs": []}
+    others = {run["config"] for run in saved["runs"]} - {config}
+    if others and args.mode == "controlled":
+        sys.exit(f"{path}: the fights of {args.out} had other settings ({' '.join(others)}, now {config}). Name another --out")
+    options = {k: v for k, v in vars(args).items() if k not in NOT_SAVED}
+    options.update({k: os.path.relpath(options[k], gba.REPO) for k in ("shapes", "levels") if options[k]})  # (run from the repo root)
+    seeds = hash_of([[job["type"], job["boss"], job["shape"], job["seed"], job["battle_seed"]] for job in jobs])
+    run = {"config": config, "settings": settings, "options": options, "commit": git("rev-parse", "HEAD"),
+           "uncommitted": bool(git("status", "--porcelain", "-uno")), "fights": len(jobs), "seeds": seeds}
+    run["run"] = hash_of(run)
+    if run["run"] not in [r["run"] for r in saved["runs"]]:
+        saved["runs"].append(run)
+        with open(path, "w") as file:
+            json.dump(saved, file, indent=1)
+    print(f"config {config}, saved in {path}", flush=True)
+
+
+def controlled_jobs(args, shapes: dict, config: str) -> list:
+    """The fights of --mode controlled. A pair is one shape, one team seed and one battle seed under every advice and level."""
+    jobs = []
+    for boss, type_name in itertools.product(args.bosses, args.types):
+        rng = random.Random(cell_seed(args, type_name, boss))
+        near = nearest(shapes, boss, type_name == args.types[0])
+        gym = advice_gym(boss)
+        steps = [step for step in args.advice if gym or step == "none"]
+        if type_name == args.types[0] and len(steps) < len(args.advice):
+            print(f"{boss}: nobody has advised the player yet, so only `none` is fought" if steps else f"{boss}: nobody has advised the player yet: not fought")
+        for i in range(args.n):
+            seed, shape = rng.getrandbits(32), rng.choice(shapes[near])
+            pair = dict(type=type_name, boss=boss, level=0, level_offset=0, size=0, style="real", items=1, party=b"", phase="controlled", team="real", seed=seed,
+                        battle_seed=seed, skill=args.skill, shape=shape["run"], mode="controlled", config=config, pair=f"{type_name}-{boss}-{i}",
+                        advice_gym=gym, **{k: shape[k] for k in ("places", "bag", "evolved")})
+            jobs += [dict(pair, advice=step, advice_way=PARTIAL[i % 3] if step == "partial" else "", delta=delta) for step in steps for delta in args.delta]
+    return jobs
+
+
+def controlled_table(args, rows: list) -> None:
+    """Win rates by advice and level, printed and written to --summary. (The reports with intervals: agents/sim/calibration/.)"""
+    cells = defaultdict(list)
+    for row in rows:
+        cells[row["boss"], row["type"], row["advice"], int(row["delta"])].append(row)
+    table = []
+    for boss, type_name, step in itertools.product(args.bosses, args.types, args.advice):
+        line = dict(boss=boss, type=type_name, advice=step)
+        for delta in args.delta:
+            cell = cells[boss, type_name, step, delta]
+            fought = [r for r in cell if r["outcome"] in ("won", "lost", "drew")]
+            line.update({f"d{delta}": rate(fought) or ("-" if cell else ""), f"fights{delta}": len(fought)})
+        if any(line[f"d{delta}"] for delta in args.delta):
+            table.append(line)
+    with open(args.summary, "w", newline="") as file:
+        writer = csv.DictWriter(file, ["boss", "type", "advice", *(f"{k}{d}" for k in ("d", "fights") for d in args.delta)])
+        writer.writeheader()
+        writer.writerows(table)
+    print("win % (- : no team can stand there)  " + "".join(f"{f'ace{d:+d}' if d else 'ace':>7}" for d in args.delta))
+    for line in table:
+        print(f"{line['boss']:25}{line['type']:9}{line['advice']:8}" + "".join(f"{line[f'd{d}']:>7}" for d in args.delta))
+
+
+def cell_seed(args, type_name: str, boss: str) -> str:
+    return f"{type_name} {boss}" + (f" {args.seed}" if args.seed else "")  # the same command line samples the same teams
+
+
+def nearest(shapes: dict, boss: str, say: bool) -> str:
+    near = boss if boss in shapes else min(shapes, key=lambda b: (abs(BOSSES[b] - BOSSES[boss]), b))
+    if near != boss and say:
+        print(f"no real game met {boss}: the teams of {near}")
+    return near
+
+
+def played_jobs(args, shapes: dict, levels: dict, config: str) -> tuple[list, list, dict]:
+    """The fights of the usual mode, the cells its table has a line for, and the team levels."""
     if args.levels:
         levels = read_levels(args.levels)
     if args.levels:
@@ -339,8 +496,9 @@ def main() -> None:
 
     sample = []
     for boss, type_name in itertools.product(args.bosses, args.types):
-        rng = random.Random(f"{type_name} {boss}")  # the same command line samples the same teams
-        cell = dict(type=type_name, boss=boss, level=level_of(levels, boss, type_name), size=0, style="real", items=1, party=b"", evolved=(0, 0), bag=[0] * 4, places=b"")
+        rng = random.Random(cell_seed(args, type_name, boss))
+        cell = dict(type=type_name, boss=boss, level=level_of(levels, boss, type_name), size=0, style="real", items=1, party=b"", evolved=(0, 0), bag=[0] * 4, places=b"",
+                    mode="played", advice_way="", advice_gym=boss if boss in GYMS and not args.replay else "", pair="", config=config)
         if args.teams == "sampled":
             for i in range(args.n):
                 seed = rng.getrandbits(32)
@@ -351,9 +509,7 @@ def main() -> None:
                 sample += [dict(cell, phase="sample", team="sampled", level_offset=args.offsets[i % len(args.offsets)], size=size, style=STYLES[style], items=items,
                                 seed=seed, battle_seed=seed, skill=skill, shape="even", advice=advice) for skill in skills_of(args, i) for advice in ways[boss]]
             continue
-        near = boss if boss in shapes else min(shapes, key=lambda b: (abs(BOSSES[b] - BOSSES[boss]), b))
-        if near != boss and type_name == args.types[0]:
-            print(f"no real game met {boss}: the teams of {near}")
+        near = nearest(shapes, boss, type_name == args.types[0])
         if args.replay:
             for shape in (s for s in shapes[near] if s["type"] == type_name and s["listed"]):
                 for _ in range(args.n):
@@ -365,34 +521,101 @@ def main() -> None:
             seed, shape = rng.getrandbits(32), rng.choice(shapes[near])
             sample += [dict(cell, phase="sample", team="real", level_offset=args.offsets[i % len(args.offsets)], seed=seed, battle_seed=seed, skill=skill, advice=advice,
                             shape=shape["run"], **{k: shape[k] for k in ("places", "bag", "evolved")}) for skill in skills_of(args, i) for advice in ways[boss]]
+    return sample, cells, levels
 
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--mode", choices=("played", "controlled"), default="played", help="teams at the levels players had, or at a chosen level against the ace")
+    parser.add_argument("--delta", nargs="+", type=int, help="controlled: the team's median level against the ace's (0 -1 -2 -3 -4)")
+    parser.add_argument("--seed", type=int, default=0, help="another number: other teams and dice")
+    parser.add_argument("--config", help="the JSON beside a CSV: fight its runs again (with another --out)")
+    parser.add_argument("-j", type=int, default=6, help="emulators at once")
+    parser.add_argument("-n", type=int, default=120, help="sampled teams per type and boss")
+    parser.add_argument("--rerun", type=int, default=5, help="how many of the best, and of the worst, teams fight again")
+    parser.add_argument("--fights", type=int, default=10, help="battles for each of those teams")
+    parser.add_argument("--bosses", nargs="*", default=[b for b in BOSSES if b not in REMATCHES])
+    parser.add_argument("--types", nargs="*", default=TYPES)
+    parser.add_argument("--offsets", nargs="*", type=int, help="levels from the team level")
+    parser.add_argument("--advice", nargs="+", choices=("on", "off", "played", "both", "all", *STEPS), help="the mentor's Pokémon and TMs at the Gyms (on); controlled: full, partial, none")
+    parser.add_argument("--teams", choices=("real", "sampled"), default="real", help="shaped like the real games' teams, or random ones as before BAL-024")
+    parser.add_argument("--after-loss", action="store_true", help="at the Gyms the team also has the Gym TM")
+    parser.add_argument("--levels", help="CSV with boss,type,level: the team levels to fight at")
+    parser.add_argument("--shapes", default=str(SHAPES), help="the real teams the samples are shaped like (real_teams.py)")
+    parser.add_argument("--healed", action="store_true", help="every team at full HP: the boss without the road before it (use another --out)")
+    parser.add_argument("--replay", action="store_true", help="fight with the real games' own teams, -n times each")
+    parser.add_argument("--skill", choices=SKILLS, default="average", help="how well the player picks moves and switches")
+    parser.add_argument("--weak", type=int, default=3, help="every Nth team also fights in weak hands (0: none)")
+    parser.add_argument("--out", default=str(RESULTS / "sim.csv"))
+    parser.add_argument("--summary", default=str(RESULTS / "summary.csv"))
+    args = parser.parse_args()
+    if args.config:
+        runs = json.load(open(args.config))["runs"]
+        if os.path.abspath(args.config) == os.path.abspath(os.path.splitext(args.out)[0] + ".json"):
+            parser.error("--config fights the runs again: name another --out")
+        for run in runs:
+            again = argparse.Namespace(**run["options"], **{k: getattr(args, k) for k in NOT_SAVED})
+            if (now := settings_of(again)) != run["settings"]:
+                sys.exit(f"{args.config}: not the same any more: {' '.join(k for k in now if now[k] != run['settings'].get(k))}. Check out commit {run['commit'][:10]} and build it")
+            fight(again)
+        return
+    if args.mode == "controlled":
+        args.advice = [step for step in STEPS if step in (args.advice or STEPS) or "all" in (args.advice or ())]
+        args.delta = args.delta or [0, -1, -2, -3, -4]
+        if not args.advice or args.replay or args.teams != "real" or args.levels or args.offsets or args.after_loss:
+            parser.error("--mode controlled takes --advice full, partial, none and --delta, and no --replay, --teams, --levels, --offsets or --after-loss")
+    else:
+        args.advice = args.advice[0] if args.advice else "on"
+        if args.advice in STEPS or args.delta:
+            parser.error("--advice full, partial, none and --delta need --mode controlled")
+    args.offsets = args.offsets or list(LEVEL_OFFSETS[args.teams])
+    if args.teams == "sampled" and (args.replay or args.advice in ("played", "all")):
+        parser.error("--replay and the advice as played need --teams real")
+    fight(args)
+
+
+def fight(args) -> None:
+    settings = settings_of(args)
+    config = hash_of(settings)
+    shapes, levels = read_shapes(args.shapes, args.healed) if args.teams == "real" else ({}, {})
+    if args.mode == "controlled":
+        sample = controlled_jobs(args, shapes, config)
+    else:
+        sample, cells, levels = played_jobs(args, shapes, levels, config)
     RESULTS.mkdir(exist_ok=True)
     new_file = not gba.Path(args.out).exists()
-    done = {}
+    done, fields = {}, FIELDS
     if not new_file:
         reader = csv.DictReader(open(args.out, newline=""))
-        if reader.fieldnames != FIELDS:
+        if reader.fieldnames == OLD_FIELDS and args.mode == "played":
+            fields = OLD_FIELDS
+        elif reader.fieldnames != FIELDS:
             sys.exit(f"{args.out} has other columns (an older sim.py): delete it or name another --out")
         for row in reader:
             row["level"] = int(row["level"] or 0)
             for field in ("level_offset", "items", "seed", "battle_seed", "turns", "player_hp", "foe_hp", "size"):
-                row[field] = int(row[field])
+                row[field] = int(row[field] or 0)
             if row["outcome"] in OUTCOMES.values():
-                done[tuple(row[k] for k in KEY)] = row
-    start = time.monotonic()
+                done[key_of(row)] = row
     os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)
+    save_run(args, settings, config, sample)
+    start = time.monotonic()
     with open(args.out, "a", newline="") as file:
-        writer = csv.DictWriter(file, FIELDS, extrasaction="ignore")
+        writer = csv.DictWriter(file, fields, extrasaction="ignore")
         if new_file:
             writer.writeheader()
         rows = run(sample, args.j, writer, file, done)
+        again = []
+        if args.mode == "controlled":
+            controlled_table(args, rows)
+            finish(args, rows, sample, done, start)
+            return
 
         # The best and worst teams of each cell, by one battle: a win beats a loss, then the HP margin.
         by_cell = defaultdict(list)
         for row in rows:
             if row["outcome"] in ("won", "lost") and row["skill"] == args.skill and not args.replay:
                 by_cell[row["boss"], row["type"], row["advice"]].append(row)
-        again = []
         asked = {tuple(job[k] for k in KEY): job for job in sample}
         for (boss, type_name, advice), cell in by_cell.items():
             cell.sort(key=lambda r: (r["outcome"] == "won", r["player_hp"] - r["foe_hp"]))
@@ -402,7 +625,6 @@ def main() -> None:
                 for _ in range(args.fights):
                     again.append(dict(asked[tuple(r[k] for k in KEY)], phase=phase, battle_seed=rng.getrandbits(32)))
         rows += run(again, args.j, writer, file, done)
-    seconds = time.monotonic() - start
 
     # Weak = the worst teams' win rate over their extra fights, strong = the best teams', average = the sample.
     # Then the sample split by skill and level offset, and the best and worst team.
@@ -433,11 +655,15 @@ def main() -> None:
     for line in table:
         print(f"{line['boss']:16}{line['type']:9}{line['advice']:12}{line['weak']:>5}{line['average']:>6}{line['strong']:>7} |"
               + "".join(f"{line[f'lv{o}']:>5}" for o in args.offsets))
+    finish(args, rows, sample + again, done, start)
+
+
+def finish(args, rows: list, jobs: list, done: dict, start: float) -> None:
+    seconds, new = time.monotonic() - start, len(rows) - sum(key_of(job) in done for job in jobs)
     for row in rows:
-        if row["outcome"] not in ("won", "lost"):
+        if row["outcome"] not in ("won", "lost", "impossible"):
             print("CHECK", row["phase"], row["type"], row["boss"], row["seed"], row["battle_seed"], row["outcome"])
-    total = len(sample) + len(again)
-    print(f"\n{len(rows)}/{total} battles ({len(done)} from earlier runs) in {seconds:.0f}s; "
+    print(f"\n{len(rows)}/{len(jobs)} battles ({len(rows) - new} from earlier runs) in {seconds:.0f}s, {60 * new / max(1, seconds):.0f} a minute; "
           f"rows added to {args.out}, summary in {args.summary}")
 
 

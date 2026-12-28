@@ -118,9 +118,14 @@ move's script. The printed line and the sheet's title say from which frame the m
 
 ## Balance
 
-- One fight: `uv run agents/sim/sim.py -j 4 --bosses ROXANNE_1 --types FIRE`. No arguments: every type and boss (about
-  12 hours on four cores). About 0.5 battles a second there; run long batches in the background, inside a detached tmux session,
+- One fight: `uv run agents/sim/sim.py -j 4 --bosses ROXANNE_1 --types FIRE`. No arguments: every type and boss.
+  About 60 battles a minute on four cores; run long batches in the background, inside a detached tmux session,
   under 90% CPU.
+- Win rates at a level against the ace, by advice: `uv run agents/sim/sim.py -j 4 --mode controlled --types FIRE -n 250
+  --delta 0 -1 -2 -3 -4 --advice full partial none --out agents/results/sim_ctl_FIRE.csv --summary agents/results/summary_ctl_FIRE.csv`
+  (every boss but the rematches; `--bosses` for some). It goes on where it stopped with the same line, and a higher `-n` adds
+  fights. The JSON beside the CSV holds the settings: `--config FILE.json --out OTHER.csv` fights the same run again. What
+  the steps and columns mean: `agents/sim/README.md`, "The controlled mode".
 - Rows go to `agents/results/sim.csv`, the weak, average and strong table to `agents/results/summary.csv`. Delete
   `sim.csv` after a rebuild that changes teams, moves or stats.
 - The mentor's advice (the Gyms' first fights; who is on the team: `agents/sim/README.md`): `--advice on` (default),
