@@ -2,7 +2,7 @@
 id: ANI-031
 team: animation
 title: Aura from Badge 6: Dark, Rock and Bug show only a few specks beside Fire or Flying
-status: open
+status: approved
 needs_owner: yes
 size: small
 seen: 1
@@ -20,3 +20,4 @@ For Dark, Rock and Bug only: larger and more pieces (`sBits` and `DrawBit` in `a
 ## Log
 - Round 4 (animation and sprite pass): filed from the album pictures. Not filmed; Bug was already noted as weakest in UI-027.
 - Dec 28: drawn for the owner, never shown before. Three looks each (A bigger and more, B a second row, C a new idea: smoke bank, standing crags, powder band) on branch `claude/ANI-031` (`AURA_DARK_LOOK`, `AURA_ROCK_LOOK`, `AURA_BUG_LOOK` in `aura.c`: 0 now, 1 A, 2 B, 3 C). The coder's own pick: Dark C, Rock A, Bug C. Its checks: build, unit tests 5,813 passed, smoke 55 of 55, no frames lost at the action menu. Also on the branch: `PutPicture` draws a row at a time (larger pictures lost frames); not pictured for the other types. Not checked: dark backgrounds, send-out and move animations. Waits for the owner's pick.
+- Dec 28, the owner's pick: Dark C (the smoke bank), Rock B (a second row), Bug as it is now.
