@@ -386,8 +386,8 @@ void BufferMonotypeGymTip(void)
     }
     count = tms == 1 ? COMPOUND_STRING("that TM") : tms == 2 ? COMPOUND_STRING("both TMs") : COMPOUND_STRING("all three TMs");
     StringCopy(gStringVar1, count);
-    AppendBox(gym == 1 // Dewford has no Mart
-        ? COMPOUND_STRING("There's no POKé MART in DEWFORD. The one in RUSTBORO sells {STR_VAR_1}.")
+    AppendBox(gym == 1 // Dewford has no Mart; Petalburg's is the nearest to MR. BRINEY's cottage
+        ? COMPOUND_STRING("DEWFORD has no POKé MART. The one in PETALBURG sells {STR_VAR_1}.")
         : COMPOUND_STRING("The POKé MART sells {STR_VAR_1}."));
     AppendBox(COMPOUND_STRING("It won't win the BADGE for you, but it evens the odds. Good luck!"));
 }

@@ -46,7 +46,7 @@ all of it for the 18 types (scene letters in brackets below).
 8. **Rustboro's Gym.** No mentor before it (Oldale's scene had the advice). Before Gyms 2 to 8 the mentor waits in the Gym
    town's Center until that Badge is won, and hands over nothing: the Leader's type, then two or three Pokémon of the
    player's type with the place where the grass has them and a TM each can learn, and that the Mart sells them (Dewford
-   has none: Rustboro's). Where a TM is not super effective the mentor says so. Once a Gym; from the table of
+   has none: Petalburg's, the nearest to Mr. Briney's cottage). Where a TM is not super effective the mentor says so. Once a Gym; from the table of
    `app/dev_scripts/monotype_gym_advice.py`. [x] In the Gym, the guide by the door adds "Their strongest is Lv N."
    to his advice (every Gym). **A lost Gym fight:** the mentor is in the Center where the player wakes and, after the
    Nurse, gives the Leader's type and strongest level, the Pokémon that felled the most of the player's, and one

@@ -2,7 +2,7 @@
 id: BAL-023
 team: balance
 title: The simulator's player team is what the mentor advises: the Pokemon named for that Gym, with an advised TM, at the levels the 54 explorer games arrive with
-status: approved
+status: building
 needs_owner: no
 size: normal
 seen: 1
