@@ -27,6 +27,13 @@ done, and commit it with the work. The repository is public: no names, addresses
   The owner (Dec 28): spread both over the 18 cloud machines, one type a machine: its three games, and later its
   share of the simulator's fights (each machine builds the commit it is told, simulates its type and sends back the
   CSV by message; the orchestrator joins them).
+- The owner's word for the night of Dec 28 (they sleep; go on as if all is as intended, without waiting for their read
+  of the mentor's advice table, the Next Step list and the pictures; those are put before them in the morning):
+  merge TXT-032 and TXT-033 when they pass review and their checks; the whole check set; `dev` to `master`; then the 54
+  explorer games (small model, high effort, one type a machine, three starters, `TRAVEL=explorer`, a new tag) by
+  `agents/players/fleet_machine.md`; while they play, BAL-023 (the simulator's team from the advice table); when all
+  games have 8 Badges, `bosses.py TAG` for the arrival levels, the simulator on the 18 machines with them, and the
+  win rates as a report for the morning. No level is changed before the owner's new bands.
 - Lesson: three coders' emulators and the orchestrator's own checks at once crash mGBA on four cores ("mGBA
   stopped"). Run your own emulator checks when no coder runs theirs.
 
