@@ -33,8 +33,15 @@ done, and commit it with the work. The repository is public: no names, addresses
   columns for both with and without the advice." That is **BAL-024**, with a senior coder on its own cloud machine
   since 17:04 UTC (branch `claude/BAL-024`; at high effort and watched, on the owner's word: it reports at three
   checkpoints, and the orchestrator reads its work every 25 minutes and steers): measure the real teams from the saved games, make the simulator's teams
-  and player like them, validate against `bosses_r5b.md`. After review: merge into `dev`, run the 18 machines again,
+  and player like them, validate against `bosses_r5b.md`. After review: merge into `dev`,
   bring the owner the new table. **Then the owner gives new bands. No level changes before them.**
+  Checkpoint 2 (18:01 UTC, `claude/BAL-024` at `54fc939b30`): built and tested; each simulated team takes the shape
+  of one real game's team; `--advice played` is the third reading (the advised Pokémon as often as the real team
+  had them, no TM); `--teams sampled` keeps the old teams; a replay of the real games' own teams wins about as often
+  as the real players did (13 bosses, within about 10 points), so the player's skill stays "average". The 18
+  machines run that commit since 18:05 UTC (branches `claude/r5t-TYPE`, files `sim_r5t_TYPE.csv`, 1,850 fights a
+  type: `--advice all`, 50 teams a boss; about an hour): started before the merge to save the hour, so if the
+  review changes how teams are built they run again. The coder's own smaller validation runs beside them.
   The whole check set passed on `dev` at `89fb95ae2c` (four cloud machines, 16:52 to 17:20 UTC: unit tests 5,809
   passed and 0 failed, smoke 55 of 55, the double-battle check 3 of 3, the three tool checks, palettes, sets,
   documents, showcase data unchanged, story check 18 of 18 types clean at once). BAL-023, TLS-087 and BUG-017 are
