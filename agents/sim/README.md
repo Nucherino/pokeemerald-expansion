@@ -9,7 +9,7 @@ and writes one CSV row per battle.
 | `sim.py` | run fights: `uv run agents/sim/sim.py -j 4 --bosses ROXANNE_1 --types FIRE` |
 | `bands.py CSV…` | read results against the balance bands |
 | `boss_teams.py TYPE` | print the teams the game really builds against a type |
-| `check_sets.py` | list boss moves their Pokémon cannot learn |
+| `check_sets.py` | list boss moves their Pokémon cannot learn, and fail on a move or item in `trainers.party` the simulator has no name for |
 | `gym_round.py ROUND.py` | apply a round of new teams and swap pairs to the Gyms |
 | `gym_level.py CSV…` | move each Gym's team a level or two toward its target |
 | `rival_shift.py CSV…` | rewrite the rival's, Wally's and the League's level shifts (once per simulation) |

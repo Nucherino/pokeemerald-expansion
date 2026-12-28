@@ -2,12 +2,18 @@
 
 Checks every Pokémon of the tailored bosses in trainers.party (or of the trainers named) against
 all_learnables.json (every move the species learns in any official game), this hack's level-up, egg and
-teachable tables, and the same for its earlier evolution stages. Prints nothing when every set is fair.
+teachable tables, and the same for its earlier evolution stages. Also checks that every move and held item in
+trainers.party has a name in the tables the simulator prints with, and fails if one has none. Prints nothing
+when every set is fair.
 """
 import glob
 import json
 import re
 import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "mcp"))
+from play.common import ITEM_NAMES, MOVE_NAMES  # what sim.py and boss_teams.py print a number's name with
 
 DEFAULT = ["ROXANNE_1", "BRAWLY_1", "WATTSON_1", "FLANNERY_1", "NORMAN_1", "WINONA_1", "TATE_AND_LIZA_1", "JUAN_1",
            "SIDNEY", "PHOEBE", "GLACIA", "DRAKE", "WALLACE"]
@@ -32,6 +38,9 @@ for path in glob.glob("app/src/data/pokemon/species_info/*.h"):
             before.setdefault(target, name)
 
 text = open("app/src/data/trainers.party").read()
+for written, names in ((r"^- (.+?)[ \t]*$", MOVE_NAMES), (r"^[^\n:=]+ @ (.+?)[ \t]*$", ITEM_NAMES)):
+    unnamed = {re.sub(r"^(MOVE|ITEM)_", "", key(re.sub("['’]", "", name))) for name in re.findall(written, text, re.M)} - set(names.values())
+    assert not unnamed, f"no name to print these with: {sorted(unnamed)}"
 for trainer in sys.argv[1:] or DEFAULT:
     block = re.search(r"=== TRAINER_%s ===\n(.*?)(?=\n=== |\Z)" % trainer, text, re.S).group(1)
     for mon in block.strip().split("\n\n")[1:]:

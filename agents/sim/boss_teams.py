@@ -17,10 +17,10 @@ import sys
 import os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "mcp"))  # the emulator server
 import mcp_server as gba
+from play.common import MOVE_NAMES  # counted: names given by another's name too (check_sets.py)
 
 # Where the moves block sits among a Pokémon's four encrypted blocks, by personality % 24 (see describe_pokemon).
 BLOCK_ORDERS = "GAEM GAME GEAM GEMA GMAE GMEA AGEM AGME AEGM AEMG AMGE AMEG EGAM EGMA EAGM EAMG EMGA EMAG MGAE MGEA MAGE MAEG MEGA MEAG".split()
-MOVE_NAMES = gba.parse_names("include/constants/moves.h", r"^\s+MOVE_(\w+) = (\d+),")
 
 
 def moves_of(slot: bytes) -> str:

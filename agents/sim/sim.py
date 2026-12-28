@@ -40,6 +40,7 @@ from collections import defaultdict
 import os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "mcp"))  # the emulator server
 import mcp_server as gba
+from play.common import ITEM_NAMES, MOVE_NAMES  # counted: names given by another's name too (check_sets.py)
 
 SAVE = gba.SAVES / "route101-bag.sav"
 RESULTS = gba.RESULTS
@@ -84,8 +85,6 @@ BOSS_SIZES = {
     "TABITHA_MAGMA_HIDEOUT": 4, "MAXIE_MAGMA_HIDEOUT": 4, "MAXIE_MOSSDEEP": 3, "SHELLY_SEAFLOOR_CAVERN": 4, "ARCHIE": 4,
     "MAXIE_TERRA_CAVE": 6, "ARCHIE_MARINE_CAVE": 6, **dict.fromkeys(REMATCHES, 6),
 }
-MOVE_NAMES = gba.parse_names("include/constants/moves.h", r"^\s+MOVE_(\w+) = (\d+),")
-ITEM_NAMES = gba.parse_names("include/constants/items.h", r"^\s+ITEM_(\w+) = (\d+),")
 TRAINER_IDS = {name: number for number, name in
                gba.parse_names("include/constants/opponents.h", r"^#define TRAINER_(\w+)\s+(\d+)$").items()}
 TYPE_IDS = {name: number for number, name in gba.TYPE_NAMES.items()}
