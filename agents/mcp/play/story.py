@@ -1,5 +1,5 @@
 """What the story wants next: the quest log's own line (next_step), the longer hints for stretches where players got lost
-(story), the trials, the mentor's Gym tip and what a Leader's rematch needs (rematch). After a story change, update these with docs/STORY.md.
+(story), the trials, the mentor's Gym advice and what a Leader's rematch needs (rematch). After a story change, update these with docs/STORY.md.
 Also who stands behind a picture that a variable chooses (shows): a guardian, a legendary, your rival...
 Needs common, maps and Game."""
 
@@ -148,13 +148,14 @@ GYM_TOWNS = ("Rustboro City", "Dewford Town", "Mauville City", "Lavaridge Town",
 
 
 def gym_tip(g: Game) -> str:
-    """The mentor's TM against the next Gym (src/monotype/mentor.c, SetUpMonotypeGymTip): one per Gym, handed over in
-    that Gym's town's Pokémon Center until the Badge is won."""
+    """The mentor's advice for the next Gym (src/monotype/mentor.c, SetUpMonotypeGymTip): once per Gym, in that Gym's
+    town's Pokémon Center until the Badge is won. Roxanne's is part of the first talk, in Oldale."""
     gym = next((i for i in range(8) if not g.flag(g.badge_flag + i)), 8)  # the first Badge missing, as the quest log picks it
-    if gym >= 8 or g.badges() < gym or struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * 0xA1, 2))[0] >> gym & 1:  # VAR_MONOTYPE_GYM_TIPS
+    heard = struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * 0xA1, 2))[0] >> 8  # VAR_MONOTYPE_GYM_TIPS: bits 8 to 15
+    if gym in (0, 8) or heard >> gym & 1:
         return ""
-    return (f" Before that Gym: your mentor waits inside {GYM_TOWNS[gym]}'s Pokémon Center with a TM that is good against it"
-            " (walk in, `look`, `interact` with them, then teach the TM with `use_item`). If you lose to a Leader it costs no money, and your mentor"
+    return (f" Before that Gym: your mentor waits inside {GYM_TOWNS[gym]}'s Pokémon Center with advice: which Pokémon of your type"
+            " to catch for it, where, and which TMs from the Poké Mart to teach them (walk in, `look`, `interact` with them). If you lose to a Leader it costs no money, and your mentor"
             " speaks to you where you wake: \"Straight back to the LEADER?\", answered Yes, puts you at the Gym's door."
             " After a lost fight with your rival your mentor speaks there too (their type, and one answer to the Pokémon that beat you).")
 
@@ -172,14 +173,14 @@ LEADER_NAMES = ("ROXANNE", "BRAWLY", "WATTSON", "FLANNERY", "NORMAN", "WINONA", 
 
 
 def mentor_center(g: Game) -> str:
-    """The Pokémon Center where your mentor waits now: with the next Gym's TM (gym_tip), else for the quest log's
-    scene (GetNextMentorScene, src/monotype/mentor.c); "" if they wait nowhere."""
-    town = GYM_TOWNS[g.badges()] if gym_tip(g) else ""
-    if not town:
-        scene = struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * (VAR_IDS["VAR_MONOTYPE_MENTOR"] - 0x4000), 2))[0]
-        while scene + 1 < len(SCENE_BADGES) and g.badges() >= SCENE_BADGES[scene + 1]:
-            scene += 1
-        town = SCENE_TOWNS[scene].title() if scene < len(SCENE_BADGES) and g.badges() >= SCENE_BADGES[scene] else ""
+    """The Pokémon Center where your mentor waits now, in the quest log's order (GetMentorMeeting, src/monotype/mentor.c):
+    for a scene of the story, else with the advice for the next Gym (gym_tip); "" if they wait nowhere."""
+    scene = struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * (VAR_IDS["VAR_MONOTYPE_MENTOR"] - 0x4000), 2))[0]
+    while scene + 1 < len(SCENE_BADGES) and g.badges() >= SCENE_BADGES[scene + 1]:
+        scene += 1
+    town = SCENE_TOWNS[scene].title() if scene < len(SCENE_BADGES) and g.badges() >= SCENE_BADGES[scene] else ""
+    if not town and gym_tip(g):
+        town = GYM_TOWNS[next(i for i in range(8) if not g.flag(g.badge_flag + i))]
     return town.replace(" ", "") + "_PokemonCenter_1F" if town else ""
 
 

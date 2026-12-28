@@ -1530,19 +1530,25 @@ class Run:
                 self.talk("stone-egg", "RustboroCity_DevonCorp_3F", stone, 9)
         if len(self.party()) != before + 1 or not self.flag(0x110):
             self.problems.append("stone-egg: Mr. Stone gave no Egg")
-        # The mentor's TM before a Gym (user, Dec 18): in the Gym city's Center while its Badge is missing, once.
-        # VAR_MONOTYPE_GYM_TIPS 0x40A1 has a bit per Gym. Rustboro's Center shares the mentor with the rival scene.
-        self.var(0x40A1, 0)
-        for gym, folder, npc in ((0, "RustboroCity_PokemonCenter_1F", (9, 5)), (1, "DewfordTown_PokemonCenter_1F", (6, 6)), (7, "SootopolisCity_PokemonCenter_1F", (6, 6))):
+        # The mentor's advice before a Gym (the owner, Dec 28: it was a TM): in the Gym city's Center while its Badge is missing,
+        # once, and nothing is handed over. VAR_MONOTYPE_GYM_TIPS: bits 0-7 a TM handed over, 8-15 the advice heard.
+        advised = re.search(r"\[TYPE_%s\] =\n    \{\n(.*?)\n    \}" % self.type, source("src/monotype/data/gym_advice.h"), re.S)[1].split("\n")
+        self.var(VAR_MONOTYPE_GYM_TIPS, 0)
+        for gym, folder, npc in ((1, "DewfordTown_PokemonCenter_1F", (6, 6)), (7, "SootopolisCity_PokemonCenter_1F", (6, 6))):
             self.set_flag(self.badge_flag + gym, False)
-            self.talk(f"gym-tip-{gym}", folder, npc, 7)
-            if not self.var(0x40A1) >> gym & 1:
-                self.problems.append(f"gym tip {gym}: the mentor gave no TM in {folder}")
+            self.emu.write(self.emu.symbols["gStringVar4"], b"\xff")
+            self.talk(f"gym-tip-{gym}", folder, npc, 12)
+            said = squash(decode(self.emu.read(self.emu.symbols["gStringVar4"], 1000)))
+            for tm in re.findall(r"ITEM_TM_(\w+)", advised[gym]):
+                if squash("can learn " + tm) not in said:
+                    self.problems.append(f"gym tip {gym}: the mentor did not advise {tm} in {folder}: {said!r}")
+            if self.var(VAR_MONOTYPE_GYM_TIPS) >> 8 & 1 << gym == 0 or self.var(VAR_MONOTYPE_GYM_TIPS) & 0xFF:
+                self.problems.append(f"gym tip {gym}: heard and handed over are {self.var(VAR_MONOTYPE_GYM_TIPS):#x}")
             self.set_flag(self.badge_flag + gym)
         self.warp("DEWFORD_TOWN_POKEMON_CENTER_1F", (6, 7))
         self.press("UP", hold=2, release=12); self.press("A", release=60)
         if self.emu.read(FIELD_LOCK, 1)[0]:
-            self.problems.append("gym tip: the mentor is in Dewford's Center after the TM and the Badge")
+            self.problems.append("gym tip: the mentor is in Dewford's Center after the advice and the Badge")
             self.finish_scene("gym tip, again")
 
     def finish_scene(self, what: str, shots: str | None = None, every: int = 30) -> None:
