@@ -464,7 +464,7 @@ STORY = {
  "MOM_CHAMPION": "MOM: My child, the CHAMPION, with nothing but {T} types!|I've told everyone in LITTLEROOT. Some of them twice.",
  "BIRCH": "PROF. BIRCH: And you're sticking to {T} types, all the way?|Nobody has ever sent me field notes like that. Whatever you learn about {T} types out there, I want to hear it!",
  # In the LAB, after the starter: nobody else speaks of the mentor before they wait in OLDALE (TXT-031).
- "BIRCH_MENTOR": "PROF. BIRCH: Oh, and I wrote to a friend of mine, {M}, who has trained {T} types all their life.|{M} will be waiting in OLDALE TOWN's POKéMON CENTER. It's on your way!",
+ "BIRCH_MENTOR": "PROF. BIRCH: Oh, and I wrote to a friend of mine, {M}.|{M} has trained {T} types all their life.|Look for them in OLDALE TOWN's POKéMON CENTER. It's on your way!",  # three boxes of two lines: no sentence is cut by a scroll
  "NORMAN_WAIT": "DAD: {T} types, hm? One type means one set of weak points, and every TRAINER will know them. {W} types above all.|Don't hide from that. Prepare for it.",
  "NORMAN_BEATEN": "DAD: I tell my challengers about the TRAINER who came through here with only {T} types.|They never believe the part where I lost.",
  "NORMAN_CHAMPION": "DAD: The CHAMPION uses {T} types, and took a BADGE from this GYM on the way.|…I may have mentioned whose child that is. Once or twice.",

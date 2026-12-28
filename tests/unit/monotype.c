@@ -2550,6 +2550,7 @@ TEST("Monotype: the rival, Maxie, Archie and the League are remembered too, the 
     MonotypeResetKnockouts(); // lost, and none of theirs felled one
     MonotypeEndTrainerBattle(TRUE);
     EXPECT_EQ(VarGet(VAR_MONOTYPE_BEATEN_BY_OTHER), SPECIES_NONE);
+    { void ClearMonotypeLossTalk(void); ClearMonotypeLossTalk(); } // or the mentor's talk about this loss waits in the tests that follow on this runner
     TRY_FREE_AND_SET_NULL(gBattleStruct);
     gBattlersCount = 0;
 }
