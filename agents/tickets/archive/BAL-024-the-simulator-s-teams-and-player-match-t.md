@@ -8,7 +8,7 @@ size: hard
 seen: 1
 found_by: owner
 evidence: agents/results/sim_r5b.md against agents/results/bosses_r5b.md: Gyms 1-3 read 82-93% (real 66-74%), Juan 28% (real 75%), the League 43-63% (real 83-96%)
-tokens: 611000
+tokens: 1102000
 ---
 
 ## What
