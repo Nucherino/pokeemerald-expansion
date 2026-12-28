@@ -92,6 +92,9 @@ jobs:
       - name: The players' tools
         if: ${{ !cancelled() }}
         run: uv run tests/play/check_play.py
+      - name: A double battle after a knock-out (BUG-017)
+        if: ${{ !cancelled() }}
+        run: uv run tests/play/check_double_ko.py
       # Last, because the release ROM takes the normal one's place for its smoke test.
       - name: Build the release ROM
         if: ${{ !cancelled() }}
