@@ -7,7 +7,9 @@ done, and commit it with the work. The repository is public: no names, addresses
 **Now (Dec 28): after 1.0, the owner plays it and steers. Read this block first, then the Dec 27 block.**
 - **Running (started Dec 28, 04:35 UTC): the fifth round, tag `r5e`**, on `dev` at `75438dd7f4` (TXT-032 and TXT-033
   merged; unit tests 131 of 131 here). One cloud machine a type, three starters each, the small model at high effort,
-  explorers, branches `claude/r5e-TYPE`, holds 0.85 of the five-hour window and 0.80 of the week (as round 4). Fifteen
+  explorers, branches `claude/r5e-TYPE`, holds 0.85 of the five-hour window and 0.90 of the week. (Started with 0.80 as
+  round 4: the week stood at 80% (it begins again Dec 31, 19:00 UTC), so the games only waited; the orchestrator moved
+  the mark to 0.90 so that the round the owner asked for runs that night, a tenth of the week kept back. Tell the owner.) Fifteen
   machines started at once with four check machines (the whole check set on that commit, by the cloud check pattern);
   Dragon, Dark and Fairy start when the check machines are archived (about 19 sessions run at one time). The games
   were started beside the checks to gain half an hour: a fault of the game that the checks find means the games are
