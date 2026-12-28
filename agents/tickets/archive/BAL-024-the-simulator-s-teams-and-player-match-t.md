@@ -100,10 +100,10 @@ orchestrator starts it after review).
   asked for is worth about 18 points there.
 - **Checks**: `make check -j4 TESTS=Monotype` 137 of 137; `boss_teams.py` the same before and after for three types and eleven fights;
   `check_sets.py`, `tests/docs_check.py`.
-- **The fit** (`agents/results/sim_fit_r5b.md`; 15 types from the 18 machines, `sim_r5t_*.csv` on `dev`; Fighting, Rock and Steel to come). Mean gap to the
-  real first tries, as played: early 6 points, middle 7, late 3, before 11, 7 and 36. Made again with all the types by
+- **The fit** (`agents/results/sim_fit_r5b.md`; all 18 types, 33,300 fights, `sim_r5t_*.csv`; Rock's and Steel's files joined from their machine and
+  two helpers each). Mean gap to the real first tries, as played: early 6 points, middle 8, late 5, before 10, 7 and 37. Made by
   `python3 agents/sim/fit.py r5b agents/results/sim_r5t_*.csv --before agents/results/sim_r5b_*.csv --replay agents/results/sim_replay_r5b.csv`.
-- **Brawly** reads 15 points low (50 as played, real 64 in the 15 types' 45 games). The simulated and the real teams there are alike in
+- **Brawly** reads 12 points low (54 as played, real 67; when 15 types were in: 50 and 64 over their 45 games, the figures below). The simulated and the real teams there are alike in
   size (4.0 and 4.0), level (15.4 both), base stats (322 and 324), stages, best attack (54 and 53) and Pokémon with an attack that hurts Fighting (30 and
   29%), so no part of the team explains it; the real teams replayed win 60. Likeliest chance: 45 games are good to 7 points, and one boss in twenty is
   two of those off. Not tuned.

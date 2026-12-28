@@ -18,16 +18,16 @@ done, and commit it with the work. The repository is public: no names, addresses
   18 of 18 types clean at once). Both tickets are done, and `dev` went to `master` with the result files after it.
   The simulator's rule for HP: a team begins a fight with the HP the real game's team had there, except where the game
   heals first (the rival, Wally, the League after Sidney: full HP; `HEALED` in `agents/sim/sim.py`).
-  The 18 machines' run (`sim_r5t_TYPE.csv`, 1,850 fights a type, two passes: the second refought the fights whose
-  real team began worn) is in `dev` for 17 types (Steel's own machine was last); Fighting, Rock and Steel were slow (Rock and Steel about 9 fights a
-  minute) and four helper machines took Rock's and Steel's League and rival fights at 20:07 UTC (branches
-  `claude/r5t-rock-a`, `-b`, `claude/r5t-steel-a`, `-b`, files `sim_r5t_TYPE_a.csv`, `_b.csv`: to be joined to the
-  type's own file, which keeps the Gyms and Sidney). When all 18 are in: `python3 agents/sim/fit.py r5b
-  agents/results/sim_r5t_*.csv --before agents/results/sim_r5b_*.csv --replay agents/results/sim_replay_r5b.csv`
-  writes `agents/results/sim_fit_r5b.md` again (it says "15 types" now, and so does BAL-024's Log), and the table goes
-  to the owner. **The owner then gives new bands. No boss's level, team or move changes before them.**
-  First reading (15 types): the simulator as played is within 5 points of the real first tries on average (20 before),
-  3 points late (36 before). Round 5's games cannot rank the types (5 points apart, chance alone gives 6).
+  The 18 machines' run is whole and in `master`: `agents/results/sim_r5t_TYPE.csv`, 1,850 fights a type (33,300), two
+  passes (the second refought the fights whose real team began worn). Rock and Steel were slow (about 9 fights a
+  minute), so four helper machines fought their League and rival fights and the files were joined here (the
+  simulator, run on each joined file, found all 1,850 there). `agents/results/sim_fit_r5b.md` is made from all 18:
+  as played, the simulator is within 6 points of the real first tries on average (20 before): early 6, middle 8,
+  late 5 (37 before). Round 5's games cannot rank the types (5 points apart, chance alone gives 5). Brawly reads 12
+  low and Norman 11 high; the rival's rows read high where the real games met him worn (Route 110: 61 against 31).
+  **The table went to the owner at 20:50 UTC. They give new bands next. No boss's level, team or move changes before
+  them.** Every machine of the day is archived (the coder's too); its branches (`claude/r5t-*`, `claude/BAL-024`)
+  hold nothing that is not in `master`.
 - **The fifth round runs (tag `r5b`), on the owner's word of Dec 28, 11:45 UTC** ("run the 54 explorer games now",
   to the question that named the weekly mark 0.90). 18 cloud machines, one a type, started 11:49 UTC on `master` at
   `1cb32aea80`: three starters each, the small model at high effort, explorers, branches `claude/r5b-TYPE`, holds
