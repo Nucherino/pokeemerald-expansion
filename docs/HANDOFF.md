@@ -12,12 +12,14 @@ done, and commit it with the work. The repository is public: no names, addresses
 - **Where it stands (Dec 28, 20:15 UTC).** BAL-024 is merged into `dev` (the coder's branch `claude/BAL-024` at
   `3c848e93e6`, squashed; here: build, 137 of 137 Monotype unit tests, documents, sets, a short simulator trial, smoke
   55 of 55). BAL-025 is in `dev` too (the owner, Dec 28: the rival and Wally heal the team before every fight,
-  `EventScript_RivalHealsParty`; story check clean on three types). Both are in review until the whole check set has
-  run on `dev` (four cloud machines), then `dev` goes to `master`.
+  `EventScript_RivalHealsParty`; story check clean on three types). The whole check set passed on `dev` at
+  `c0f1ba9637` (four cloud machines, 20:13 to 20:41 UTC: unit tests 5,813 passed and 0 failed, smoke 55 of 55, the
+  double-battle check 3 of 3, the three tool checks, palettes, sets, documents, showcase data unchanged, story check
+  18 of 18 types clean at once). Both tickets are done, and `dev` went to `master` with the result files after it.
   The simulator's rule for HP: a team begins a fight with the HP the real game's team had there, except where the game
   heals first (the rival, Wally, the League after Sidney: full HP; `HEALED` in `agents/sim/sim.py`).
   The 18 machines' run (`sim_r5t_TYPE.csv`, 1,850 fights a type, two passes: the second refought the fights whose
-  real team began worn) is in `dev` for 15 types; Fighting, Rock and Steel were slow (Rock and Steel about 9 fights a
+  real team began worn) is in `dev` for 17 types (Steel's own machine was last); Fighting, Rock and Steel were slow (Rock and Steel about 9 fights a
   minute) and four helper machines took Rock's and Steel's League and rival fights at 20:07 UTC (branches
   `claude/r5t-rock-a`, `-b`, `claude/r5t-steel-a`, `-b`, files `sim_r5t_TYPE_a.csv`, `_b.csv`: to be joined to the
   type's own file, which keeps the Gyms and Sidney). When all 18 are in: `python3 agents/sim/fit.py r5b

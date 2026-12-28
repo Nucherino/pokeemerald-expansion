@@ -2,20 +2,13 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Review (2)
-
-| Ticket | Team | Title | Seen | Size | Owner |
-|---|---|---|---|---|---|
-| [BAL-024](BAL-024-the-simulator-s-teams-and-player-match-t.md) | balance | The simulator's teams and player match the real games, early and late | 1 | hard |  |
-| [BAL-025](BAL-025-the-rival-and-wally-heal-the-team-before.md) | balance | The rival and Wally heal the team before every fight | 1 | small |  |
-
 ## Open (1)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [ANI-031](ANI-031-aura-from-badge-6-dark-rock-and-bug-show.md) | animation | Aura from Badge 6: Dark, Rock and Bug show only a few specks beside Fire or Flying | 1 | small | **yes** |
 
-## Done (216)
+## Done (218)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -173,6 +166,8 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-021](archive/BAL-021-the-rival-heals-the-player-s-team-before.md) | balance | The rival heals the player's team before her ambush on Route 119 | 1 | small |  |
 | [BAL-022](archive/BAL-022-the-opening-feels-too-easy-a-starter-goe.md) | balance | The opening feels too easy: a starter goes from Lv5 to Lv9 by the end of the first rival fight | 1 | small | **yes** |
 | [BAL-023](archive/BAL-023-the-simulator-s-player-team-is-what-the.md) | balance | The simulator's player team is what the mentor advises: the Pokemon named for that Gym, with an advised TM, at the levels the 54 explorer games arrive with | 1 | normal |  |
+| [BAL-024](archive/BAL-024-the-simulator-s-teams-and-player-match-t.md) | balance | The simulator's teams and player match the real games, early and late | 1 | hard |  |
+| [BAL-025](archive/BAL-025-the-rival-and-wally-heal-the-team-before.md) | balance | The rival and Wally heal the team before every fight | 1 | small |  |
 | [BUG-001](archive/BUG-001-a-wild-low-key-toxtricity-becomes-amped.md) | bugs | A wild Low Key Toxtricity becomes Amped once caught | 1 | small |  |
 | [BUG-002](archive/BUG-002-raging-bull-shows-normal.md) | bugs | Raging Bull shows NORMAL | 1 | small |  |
 | [BUG-003](archive/BUG-003-raging-bull-counts-as-a-normal-attack-wh.md) | bugs | Raging Bull counts as a Normal attack where the hack asks for an attack of your type | 1 | small |  |

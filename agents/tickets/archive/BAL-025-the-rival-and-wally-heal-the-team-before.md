@@ -2,7 +2,7 @@
 id: BAL-025
 team: balance
 title: The rival and Wally heal the team before every fight
-status: review
+status: done
 needs_owner: no
 size: small
 seen: 1
