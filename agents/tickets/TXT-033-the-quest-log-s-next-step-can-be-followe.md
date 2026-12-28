@@ -32,4 +32,4 @@ tokens: 0
   rival on Route 119, Dive from Steven in Mossdeep, Waterfall from Wallace in Sootopolis. To build, unless the owner
   says townspeople instead: a quest log entry "Field Moves" that says, for each, which Badge makes it work and where
   its HM is, the next one first.
-
+- Dec 28, the owner: the quest log entry (not townspeople).

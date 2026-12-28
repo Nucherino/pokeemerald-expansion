@@ -19,3 +19,4 @@ tokens: 0
 
 ## Log
 - Dec 28, the owner: B. One and a half times instead of double; the levels where it stops stay.
+- Dec 28, the owner, on second thought: no boost at all ("return the exp gain to base emerald instead of 1.5"). The early boost goes; the rest of the experience rules (scaled by level, the Exp. Share) stay.
