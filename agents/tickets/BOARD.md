@@ -16,20 +16,20 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-084](TLS-084-keys-can-return-while-the-summary-is-sti.md) | tools | keys can return while the summary is still fading in, so the next press is lost | 1 | small |  |
 | [UI-029](UI-029-summary-info-page-stray-stat-names-drawn.md) | ui | Summary INFO page: stray stat names drawn across the page header (seen once) | 1 | small |  |
 
-## Building (1)
+## Building (3)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
+| [BAL-022](BAL-022-the-opening-feels-too-easy-a-starter-goe.md) | balance | The opening feels too easy: a starter goes from Lv5 to Lv9 by the end of the first rival fight | 1 | small | **yes** |
 | [TLS-086](TLS-086-check-play-fails-on-dev-with-all-of-dec.md) | tools | check_play fails on dev with all of Dec 28's tool fixes together: three runs, three failures, each after a loaded state | 1 | hard |  |
+| [TXT-031](TXT-031-the-mentor-s-first-visit-comes-from-nowh.md) | text | The mentor's first visit comes from nowhere, and the quest log lists the mentor and the Three Trials before anyone has spoken of them | 1 | normal | **yes** |
 
-## Open (4)
+## Open (2)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [ANI-031](ANI-031-aura-from-badge-6-dark-rock-and-bug-show.md) | animation | Aura from Badge 6: Dark, Rock and Bug show only a few specks beside Fire or Flying | 1 | small | **yes** |
-| [BAL-022](BAL-022-the-opening-feels-too-easy-a-starter-goe.md) | balance | The opening feels too easy: a starter goes from Lv5 to Lv9 by the end of the first rival fight | 1 | small | **yes** |
 | [TLS-085](TLS-085-go-says-no-way-from-jagged-pass-to-the-m.md) | tools | go says 'No way' from Jagged Pass to the Magma Hideout (21 games of round 4) | 1 | normal |  |
-| [TXT-031](TXT-031-the-mentor-s-first-visit-comes-from-nowh.md) | text | The mentor's first visit comes from nowhere, and the quest log lists the mentor and the Three Trials before anyone has spoken of them | 1 | normal | **yes** |
 
 ## Done (198)
 

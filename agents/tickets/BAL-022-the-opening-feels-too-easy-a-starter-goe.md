@@ -2,7 +2,7 @@
 id: BAL-022
 team: balance
 title: The opening feels too easy: a starter goes from Lv5 to Lv9 by the end of the first rival fight
-status: open
+status: building
 needs_owner: yes
 size: small
 seen: 1
@@ -18,3 +18,4 @@ tokens: 0
 
 
 ## Log
+- Dec 28, the owner: B. One and a half times instead of double; the levels where it stops stay.
