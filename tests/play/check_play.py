@@ -1882,13 +1882,14 @@ def check_switch() -> None:
     no("DRAGONAIR is out already. Can come in: 2. SLIGGOO, 3. NOIBAT", "switch 1")
     call("battle", "What will Sliggoo do?", action="switch 2")
 
-    state("start.ss")  # "Use next Pokémon?" answered No: a flight (it can fail, and then the game asks again)
+    # "Use next Pokémon?" answered No: a flight. It can fail: the game then asks again, or goes straight to the choice of
+    # who comes in (the reply says so; seen Dec 28 once the tools waited out the fade between the two)
     call("go", "You are on Route112", to="Route 112", fight=False)
     meet_wild(tools, g, run)
     g.e.write(uncatchable(g, 201) + g.bm_hp, struct.pack("<H", 1))
     call("battle", "Use next Pokémon?", action="fight 1")
     reply = tools["battle"](name=run, action="run")
-    assert "You can move" in reply or "Use next Pokémon?" in reply, reply
+    assert "You can move" in reply or "Use next Pokémon?" in reply or ("get away" in reply and "who comes in" in reply), reply
 
     state("start.ss")  # after a faint, one against one
     call("go", "You are on Route112", to="Route 112", fight=False)
