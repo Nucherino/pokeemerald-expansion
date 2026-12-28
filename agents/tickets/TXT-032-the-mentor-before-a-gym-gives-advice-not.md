@@ -2,7 +2,7 @@
 id: TXT-032
 team: text
 title: The mentor before a Gym gives advice, not a TM: a few Pokemon of your type to catch for that Gym and TMs for them that the Mart sells; the first meeting and Roxanne's are one
-status: approved
+status: building
 needs_owner: yes
 size: hard
 seen: 1

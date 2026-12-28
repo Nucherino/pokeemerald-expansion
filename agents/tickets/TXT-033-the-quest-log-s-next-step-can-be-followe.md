@@ -2,7 +2,7 @@
 id: TXT-033
 team: text
 title: The quest log's Next Step can be followed step by step from the lab to the credits and the post-game: every story step has its own line that says where to go and how to get there
-status: approved
+status: building
 needs_owner: no
 size: hard
 seen: 1
