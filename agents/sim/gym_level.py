@@ -28,6 +28,7 @@ for path in sys.argv[1:]:
     fresh = defaultdict(lambda: [0, 0])
     for row in csv.DictReader(open(path, newline="")):
         if (row["boss"] in TARGETS and row["phase"] == "sample" and int(row["level_offset"]) in (-1, 0, 1)
+                and row.get("advice", "-") in ("-", "on")  # tuned for a player who takes the mentor's advice
                 and row.get("skill", "average") == "average" and row["outcome"] in ("won", "lost", "drew")):
             fresh[row["boss"], row["type"]][0] += row["outcome"] == "won"
             fresh[row["boss"], row["type"]][1] += 1

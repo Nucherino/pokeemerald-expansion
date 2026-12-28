@@ -230,7 +230,9 @@ void MonotypeTryLastStand(void);
 void MonotypeMegaBeat(enum BattlerId battler, s8 pan);
 // monotype/teams.c
 u32 MonotypeBuildTeam(struct Pokemon *party, u32 type, u32 badges, u32 level, u32 partySize, u32 style, bool32 items, u32 seed);
-u32 MonotypeBuildPlayerTeam(struct Pokemon *party, u32 type, u32 badges, u32 level, u32 partySize, u32 style, bool32 items, u32 seed, bool32 carry, u32 sure);
+struct MonotypeGymAdvice;
+u32 MonotypeBuildPlayerTeam(struct Pokemon *party, u32 type, u32 badges, u32 level, u32 partySize, u32 style, bool32 items, u32 seed, bool32 carry, u32 sure,
+                            const struct MonotypeGymAdvice *advice);
 u32 MonotypeBuildGeneratedBoss(struct Pokemon *party, const struct Trainer *trainer);
 u32 GetMonotypeGeneratedBossLevel(const struct Trainer *trainer);
 u32 GetMonotypeRivalType(u32 type);

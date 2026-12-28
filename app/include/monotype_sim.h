@@ -22,6 +22,10 @@ enum
     MONOTYPE_SIM_STYLE_LEVEL_UP = MONOTYPE_SIM_STYLES, // the last four moves learned by level, like any early trainer
 };
 
+// What the simulated player took from the mentor, at a first try against a Gym (every other boss: nothing changes).
+#define MONOTYPE_SIM_ADVISED (1 << 0) // caught the Pokémon advised for this Gym and taught each its advised TM
+#define MONOTYPE_SIM_GYM_TM  (1 << 1) // also has the Gym TM, which the mentor hands over after a loss
+
 struct MonotypeSimMon
 {
     u16 species;
@@ -50,6 +54,8 @@ struct MonotypeSim
     u8 foeHp;
     u8 skill;       // MONOTYPE_SIM_SKILL_*: how well the simulated player picks moves, switches and heals
     bool8 carry;    // one over-levelled Pokémon and a weak bench (see MonotypeBuildPlayerTeam)
+    u8 mentor;      // MONOTYPE_SIM_ADVISED | MONOTYPE_SIM_GYM_TM
+    u8 level;       // the team's level before levelOffset (agents/sim/sim.py --levels); 0: the built-in one
     struct MonotypeSimMon party[PARTY_SIZE];
 };
 
@@ -59,6 +65,7 @@ extern struct MonotypeSim gMonotypeSim;
 extern u16 gMonotypeSimBag[4]; // the simulated player's healing items for this battle (MAX_TRAINER_ITEMS)
 
 bool32 MonotypeSim_TryStart(void);
+void MonotypeSim_BuildTeam(const struct MonotypeSim *sim, u32 level, u32 trainerClass);
 u32 MonotypeSim_TeachGymTm(u32 type, u32 gym);
 void MonotypeSim_RecordFoeHp(void);
 

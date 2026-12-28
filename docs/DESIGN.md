@@ -312,8 +312,8 @@ multi-battle party layouts, the Safari health box.
 - `tests/play/smoke.py`: every type and starter through the first battle.
 - `tests/play/story_check.py`: every scene in STORY.md for the 18 types, with sheets of the text boxes.
 - `agents/sim/sim.py` and the tuning scripts: boss win rates. The sim's player has as many Pokémon
-  as the boss up to the fourth Gym and six after it, knows the mentor's TM at each Gym (everyone who can learn it), and brings two or three trial
-  guardians or legendaries to the Elite Four and the Champion.
+  as the boss up to the fourth Gym and six after it, has the Pokémon the mentor advises before each Gym with their TMs
+  (`agents/sim/README.md`), and brings two or three trial guardians or legendaries to the Elite Four and the Champion.
 - `agents/players/playthrough.py`: agent runs with the tools in `agents/mcp/play_tools.py` and `agents/mcp/play/`.
 
 ## Dropped

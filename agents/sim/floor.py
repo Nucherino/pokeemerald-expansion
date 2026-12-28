@@ -37,7 +37,8 @@ def cells(paths: list) -> dict:
     for path in paths:
         won, total = defaultdict(int), defaultdict(int)
         for row in csv.DictReader(open(path, newline="")):
-            if row["outcome"] in ("won", "lost", "drew"):
+            # tuned for a player who takes the mentor's advice (sim.py --advice)
+            if row["outcome"] in ("won", "lost", "drew") and row.get("advice", "-") in ("-", "on"):
                 total[row["boss"], row["type"]] += 1
                 won[row["boss"], row["type"]] += row["outcome"] == "won"
         for key in total:

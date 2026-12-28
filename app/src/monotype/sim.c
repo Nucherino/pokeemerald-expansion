@@ -58,9 +58,10 @@ static void CB2_EndSimBattle(void)
     gFieldCallback = FieldCB_ReturnToFieldNoScriptCheckMusic;
 }
 
-// The levels players are sampled around, where not the boss's own highest level. The League is fought in a row,
-// and the player gains about a level a fight whatever levels the team in front of them has. The Gyms raised on
-// Dec 16 keep the old ace's level: that is where players arrive (the routes did not change), so the raise shows.
+// The built-in levels players are sampled around, where not the boss's own highest level; agents/sim/sim.py --levels
+// replaces them for the run with levels read from played games (agents/sim/levels_from_games.py). The League is fought
+// in a row, and the player gains about a level a fight whatever levels the team in front of them has. The Gyms raised
+// on Dec 16 keep the old ace's level: that is where players arrive (the routes did not change), so the raise shows.
 static const u16 sLeagueLevels[][2] =
 {
     // Dec 18, after the legendary spots and rematches moved before the League: calculated with the game's
@@ -78,7 +79,7 @@ static const u16 sLeagueLevels[][2] =
     {TRAINER_NORMAN_1, 32}, {TRAINER_WINONA_1, 40}, {TRAINER_TATE_AND_LIZA_1, 48}, {TRAINER_JUAN_1, 53},
 };
 
-// The mentor's TM for this Gym: TMs can be used again and again, so everyone in the party who can
+// The mentor's Gym TM, handed over after a loss: TMs can be used again and again, so everyone in the party who can
 // learn the move knows it, in a free slot or in place of the move picked last. Returns the move.
 u32 MonotypeSim_TeachGymTm(u32 type, u32 gym)
 {
@@ -98,13 +99,26 @@ u32 MonotypeSim_TeachGymTm(u32 type, u32 gym)
     return move;
 }
 
+// The player's team for this request, at `level`, against a trainer of this class.
+void MonotypeSim_BuildTeam(const struct MonotypeSim *sim, u32 level, u32 trainerClass)
+{
+    bool32 league = trainerClass == TRAINER_CLASS_ELITE_FOUR || trainerClass == TRAINER_CLASS_CHAMPION;
+    // the mentor speaks before a Gym's first fight, not before the rematches or any other boss
+    bool32 gym = trainerClass == TRAINER_CLASS_LEADER && sim->badges < NUM_BADGES;
+
+    MonotypeBuildPlayerTeam(gParties[B_TRAINER_PLAYER], sim->type, sim->badges, level, sim->partySize, sim->style, sim->items, sim->seed, sim->carry,
+                            league ? 2 + ((sim->seed >> 9) & 1) : 0, // the League: two or three guardians and legendaries
+                            gym && (sim->mentor & MONOTYPE_SIM_ADVISED) ? GetMonotypeGymAdvice(sim->type, sim->badges) : NULL);
+    if (gym && (sim->mentor & MONOTYPE_SIM_GYM_TM))
+        MonotypeSim_TeachGymTm(sim->type, sim->badges);
+}
+
 // Called each frame the player could move. Starts the requested battle; TRUE if it did.
 bool32 MonotypeSim_TryStart(void)
 {
     struct MonotypeSim *sim = &gMonotypeSim;
     const struct Trainer *trainer = GetTrainerStructFromId(sim->trainerId);
-    u32 level = 1, trainerClass = trainer->trainerClass;
-    bool32 league = trainerClass == TRAINER_CLASS_ELITE_FOUR || trainerClass == TRAINER_CLASS_CHAMPION;
+    u32 level = 1;
 
     if (sim->state != MONOTYPE_SIM_REQUEST)
         return FALSE;
@@ -125,11 +139,10 @@ bool32 MonotypeSim_TryStart(void)
         if (sLeagueLevels[i][0] == sim->trainerId)
             level = sLeagueLevels[i][1];
     }
+    if (sim->level != 0)
+        level = sim->level; // from played games
     level = min(max((s32)level + sim->levelOffset, 2), MAX_LEVEL);
-    MonotypeBuildPlayerTeam(gParties[B_TRAINER_PLAYER], sim->type, sim->badges, level, sim->partySize, sim->style, sim->items, sim->seed, sim->carry,
-                            league ? 2 + ((sim->seed >> 9) & 1) : 0); // the League: two or three guardians and legendaries
-    if (trainerClass == TRAINER_CLASS_LEADER && sim->badges < NUM_BADGES) // not the rematches: no TM comes with those
-        MonotypeSim_TeachGymTm(sim->type, sim->badges);
+    MonotypeSim_BuildTeam(sim, level, trainer->trainerClass);
     if (sim->badges >= GetMonotypeTrialBadges(1) && !CheckBagHasItem(ITEM_MEGA_RING, 1))
         AddBagItem(ITEM_MEGA_RING, 1); // the second trial gives it with the Mega Stone
     CalculatePlayerPartyCount();

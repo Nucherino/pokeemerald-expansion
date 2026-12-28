@@ -18,3 +18,9 @@ tokens: 0
 
 
 ## Log
+- Dec 28, coder: the simulated team holds the mentor's Pokémon with their TMs at a Gym's first fight (`--advice on|off|both`,
+  `--after-loss` for the Gym TM), `--levels` with `agents/sim/levels_from_games.py`, `bands.py` a table per advice value,
+  `gym_level.py` and `floor.py` skip the rows that ignored the advice. Checks: `make check TESTS=Monotype` 131 of 131 (the new
+  two-type test fails with the old team rule), `check_sets.py` and `docs_check.py` clean, smoke run of 80 battles at round 4's
+  levels, resumed from its CSV. Not checked: a full type's run, the speed on a free machine, `gym_level.py` and `floor.py` run.
+  Unsure: the level is the team's average, bench included; `gym_level.py` still bounds a Gym by `sLeagueLevels`, not by the file.

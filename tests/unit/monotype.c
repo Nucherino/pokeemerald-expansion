@@ -800,7 +800,7 @@ TEST("Monotype: off-type catches go to the PC")
     EXPECT_EQ(GiveCapturedMonToPlayer(&mon), MON_GIVEN_TO_PARTY);
 }
 
-// The sim's rules: the mentor's TM is on the team at a Gym, guardians and legendaries in the League.
+// The sim's rules: the Gym TM of a team that lost once, guardians and legendaries in the League.
 TEST("Monotype sim: the mentor's Gym TM is taught, and a League team has its guardians or legendaries")
 {
     for (enum Type type = TYPE_NONE + 1; type < NUMBER_OF_MON_TYPES; type++)
@@ -822,7 +822,7 @@ TEST("Monotype sim: the mentor's Gym TM is taught, and a League team has its gua
             EXPECT_NE(GetMonData(mon, MON_DATA_MOVE1), MOVE_NONE);
         }
 
-        MonotypeBuildPlayerTeam(gParties[B_TRAINER_PLAYER], type, NUM_BADGES, 62, 5, type % MONOTYPE_SIM_STYLES, FALSE, type, FALSE, 2);
+        MonotypeBuildPlayerTeam(gParties[B_TRAINER_PLAYER], type, NUM_BADGES, 62, 5, type % MONOTYPE_SIM_STYLES, FALSE, type, FALSE, 2, NULL);
         for (u32 i = 1; i < 5; i++)
         {
             enum Species species = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_SPECIES);
@@ -836,6 +836,143 @@ TEST("Monotype sim: the mentor's Gym TM is taught, and a League team has its gua
         }
         EXPECT_GE(special, 2);
     }
+}
+
+// Is `species` the Pokémon `from`, or something it evolves into?
+static bool32 IsGrownFrom(enum Species species, enum Species from, u32 depth)
+{
+    const struct Evolution *evolutions = GetSpeciesEvolutions(from);
+
+    if (species == from)
+        return TRUE;
+    for (u32 i = 0; depth < 3 && evolutions != NULL && evolutions[i].method != EVOLUTIONS_END; i++)
+    {
+        if (IsGrownFrom(species, evolutions[i].targetSpecies, depth + 1))
+            return TRUE;
+    }
+    return FALSE;
+}
+
+// The sim's first try at a Gym: the Pokémon the mentor advises, each with its advised TM, and no Gym TM (BAL-023).
+TEST("Monotype sim: at a Gym the team holds the advised Pokémon with their TMs, and the Gym TM only after a loss")
+{
+    static const struct { u16 type, gym, level; } sCases[] =
+    {
+        {TYPE_FIRE, 0, 13}, {TYPE_WATER, 0, 13}, {TYPE_FIRE, 2, 24}, {TYPE_WATER, 2, 24},
+        {TYPE_POISON, 0, 13}, {TYPE_POISON, 4, 32}, {TYPE_FAIRY, 0, 13}, {TYPE_DRAGON, 7, 53},
+    };
+    struct MonotypeSim sim = {0};
+    const struct MonotypeGymAdvice *advice;
+    u16 moves[PARTY_SIZE][MAX_MON_MOVES];
+    u32 c = 0, seed = 0, extra = 0;
+    enum Move gymTm;
+
+    for (u32 i = 0; i < ARRAY_COUNT(sCases); i++)
+    {
+        for (u32 j = 0; j < 2; j++) // with and without the trial guardians (bit 8 of the seed)
+            PARAMETRIZE { c = i; seed = 12345 + j * 256; }
+    }
+    sim.type = sCases[c].type;
+    sim.badges = sCases[c].gym;
+    sim.partySize = sCases[c].gym == 0 ? 3 : sCases[c].gym == 2 ? 4 : 6;
+    sim.style = MONOTYPE_SIM_STYLE_STAB;
+    sim.seed = seed;
+    VarSet(VAR_MONOTYPE, sim.type);
+    advice = GetMonotypeGymAdvice(sim.type, sim.badges);
+
+    sim.mentor = MONOTYPE_SIM_ADVISED;
+    MonotypeSim_BuildTeam(&sim, sCases[c].level, TRAINER_CLASS_LEADER);
+    EXPECT_EQ(CalculatePlayerPartyCount(), sim.partySize);
+    for (u32 i = 0; i < MONOTYPE_ADVICE_PICKS && advice[i].species != SPECIES_NONE; i++)
+    {
+        u32 found = 0;
+
+        for (u32 k = 0; k < sim.partySize; k++)
+        {
+            struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][k];
+
+            if (IsGrownFrom(GetMonData(mon, MON_DATA_SPECIES), advice[i].species, 0))
+                found += MonKnowsMove(mon, GetItemTMHMMoveId(advice[i].tm)) ? 1 : 10;
+        }
+        EXPECT_EQ(found, 1); // one of it, and it knows the move
+    }
+
+    // Ignored advice: the team as it is sampled, with no TM taught by the sim.
+    sim.mentor = 0;
+    MonotypeSim_BuildTeam(&sim, sCases[c].level, TRAINER_CLASS_LEADER);
+    for (u32 k = 0; k < PARTY_SIZE; k++)
+    {
+        for (u32 j = 0; j < MAX_MON_MOVES; j++)
+            moves[k][j] = GetMonData(&gParties[B_TRAINER_PLAYER][k], MON_DATA_MOVE1 + j);
+    }
+    MonotypeBuildTeam(gParties[B_TRAINER_PLAYER], sim.type, sim.badges, sCases[c].level, sim.partySize, sim.style, FALSE, seed);
+    for (u32 k = 0; k < PARTY_SIZE; k++)
+    {
+        for (u32 j = 0; j < MAX_MON_MOVES; j++)
+            EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][k], MON_DATA_MOVE1 + j), moves[k][j]);
+    }
+
+    // Any other boss: the mentor has said nothing, so the flags change nothing.
+    sim.mentor = MONOTYPE_SIM_ADVISED | MONOTYPE_SIM_GYM_TM;
+    MonotypeSim_BuildTeam(&sim, sCases[c].level, TRAINER_CLASS_RIVAL);
+    for (u32 k = 0; k < PARTY_SIZE; k++)
+    {
+        for (u32 j = 0; j < MAX_MON_MOVES; j++)
+            EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][k], MON_DATA_MOVE1 + j), moves[k][j]);
+    }
+
+    // After a loss the Gym TM comes on top, and the advised TMs stay.
+    sim.mentor = MONOTYPE_SIM_ADVISED;
+    MonotypeSim_BuildTeam(&sim, sCases[c].level, TRAINER_CLASS_LEADER);
+    gymTm = GetItemTMHMMoveId(GetMonotypeGymTm(sim.type, sim.badges)); // picked by what this team knows, as the sim does
+    sim.mentor = MONOTYPE_SIM_ADVISED | MONOTYPE_SIM_GYM_TM;
+    MonotypeSim_BuildTeam(&sim, sCases[c].level, TRAINER_CLASS_LEADER);
+    for (u32 k = 0; k < sim.partySize; k++)
+    {
+        struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][k];
+        if (CanLearnTeachableMove(GetMonData(mon, MON_DATA_SPECIES), gymTm))
+            EXPECT(MonKnowsMove(mon, gymTm));
+        for (u32 i = 0; i < MONOTYPE_ADVICE_PICKS && advice[i].species != SPECIES_NONE; i++)
+        {
+            if (IsGrownFrom(GetMonData(mon, MON_DATA_SPECIES), advice[i].species, 0))
+                extra += !MonKnowsMove(mon, GetItemTMHMMoveId(advice[i].tm));
+        }
+    }
+    EXPECT_EQ(extra, 0);
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
+TEST("Monotype sim: every type's advised Pokémon fit its team at every Gym and learn their TMs")
+{
+    static const u8 sLevels[NUM_BADGES] = {12, 17, 24, 30, 32, 40, 48, 53}, sSizes[NUM_BADGES] = {3, 4, 4, 5, 6, 6, 6, 6};
+    u32 gym = 0, type;
+
+    for (u32 i = 0; i < NUM_BADGES; i++)
+        PARAMETRIZE { gym = i; }
+    for (type = 0; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        const struct MonotypeGymAdvice *advice;
+
+        if (GetMonotypeMentorName(type) == NULL)
+            continue;
+        VarSet(VAR_MONOTYPE, type);
+        advice = GetMonotypeGymAdvice(type, gym);
+        // bit 8 of the seed: the trial guardians are taken, and must not push an advised one out
+        MonotypeBuildPlayerTeam(gParties[B_TRAINER_PLAYER], type, gym, sLevels[gym], sSizes[gym], type % MONOTYPE_SIM_STYLES, FALSE, type + 256, FALSE, 0, advice);
+        for (u32 i = 0; i < MONOTYPE_ADVICE_PICKS && advice[i].species != SPECIES_NONE; i++)
+        {
+            u32 found = 0;
+
+            for (u32 k = 0; k < sSizes[gym]; k++)
+            {
+                struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][k];
+
+                found += IsGrownFrom(GetMonData(mon, MON_DATA_SPECIES), advice[i].species, 0) && MonKnowsMove(mon, GetItemTMHMMoveId(advice[i].tm));
+            }
+            EXPECT_EQ(found, 1);
+        }
+    }
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
 }
 
 // T2: the balance simulator's random teams must be ones a player could really have.

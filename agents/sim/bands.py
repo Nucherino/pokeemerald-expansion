@@ -1,7 +1,9 @@
 """Compare sim results with the balance bands (docs/DESIGN.md): python3 agents/sim/bands.py CSV [CSV...]
 
 Later files replace earlier ones for the type x boss cells they hold, so a check run of two gyms can be read
-on top of the last full run. Win rates are for sampled teams 1 below to 1 above the ace's level (user, Dec 16:
+on top of the last full run; the CSVs of several machines (one type each) are read by naming them all.
+The advice column (sim.py --advice) is never mixed: a table for each way the Gyms were fought, and the other
+bosses ("-", and CSVs from before the column) in each of them. Win rates are for sampled teams 1 below to 1 above the ace's level (user, Dec 16:
 the bands are read at level; until then they were read 3 to 1 levels below, with targets 5 points lower).
 After each rate: + your type counters the gym's, - the gym's counters yours, ! outside the hard limits.
 """
@@ -59,40 +61,51 @@ def matchup(mine: str, gym: str) -> str:
     return " "
 
 
-cells = {}
+cells = {}  # (advice, boss, type) -> [won, fought]
 for path in sys.argv[1:]:
     fresh = defaultdict(lambda: [0, 0])
     for row in csv.DictReader(open(path, newline="")):
         if (row["phase"] == "sample" and int(row["level_offset"]) in OFFSETS and row.get("skill", "average") == "average"
                 and row["outcome"] in ("won", "lost", "drew")):  # the bands are for an average player
-            fresh[row["boss"], row["type"]][0] += row["outcome"] == "won"
-            fresh[row["boss"], row["type"]][1] += 1
+            key = row.get("advice") or "-", row["boss"], row["type"]
+            fresh[key][0] += row["outcome"] == "won"
+            fresh[key][1] += 1
     cells.update(fresh)
 
-types = sorted({t for _, t in cells})
-bad = 0
-by_class = defaultdict(list)
-print("boss      avg target  n  " + "  ".join(f"{t[:4]:>4}" for t in types))
-for boss in dict.fromkeys(b for b, _ in cells):
-    gym_type, target = GYMS.get(boss, ("NORMAL", 50))
-    rates = {t: round(100 * cells[boss, t][0] / cells[boss, t][1]) for t in types if (boss, t) in cells}
-    marks = []
-    for t in types:
-        if t not in rates:
-            marks.append("     ")
-            continue
-        kind = matchup(t, gym_type)
-        if gym_type:
-            by_class[kind].append(rates[t])
-        outside = boss not in KEPT and not FLOORS.get(boss, LOW) <= rates[t] <= HIGH
-        bad += outside
-        marks.append(f"{rates[t]:>3}{kind}{'!' if outside else ' '}")
-    average = round(sum(rates.values()) / len(rates))
-    print(f"{boss.replace('BRENDAN_', 'RIVAL_')[:9]:9} {average:>3} {target:>5} {min(cells[boss, t][1] for t in rates):>3}  {' '.join(marks)}")
-print(f"{bad} Gym and League cells outside {LOW}-{HIGH}% (the League: {FLOORS['SIDNEY']}-{HIGH}%)")
-for kind, name in (("+", "counters the gym"), (" ", "neutral"), ("-", "countered")):
-    rates = by_class[kind]
-    if rates:
-        low, high = BANDS[kind]
-        inside = sum(low <= r <= high for r in rates)
-        print(f"{name:17} average {round(sum(rates) / len(rates))}% (band {low}-{high}), {inside}/{len(rates)} cells in band")
+
+def report(cells: dict) -> None:
+    """The table of (boss, type) -> [won, fought] against the targets and bands."""
+    types = sorted({t for _, t in cells})
+    bad = 0
+    by_class = defaultdict(list)
+    print("boss      avg target  n  " + "  ".join(f"{t[:4]:>4}" for t in types))
+    for boss in dict.fromkeys(b for b, _ in cells):
+        gym_type, target = GYMS.get(boss, ("NORMAL", 50))
+        rates = {t: round(100 * cells[boss, t][0] / cells[boss, t][1]) for t in types if (boss, t) in cells}
+        marks = []
+        for t in types:
+            if t not in rates:
+                marks.append("     ")
+                continue
+            kind = matchup(t, gym_type)
+            if gym_type:
+                by_class[kind].append(rates[t])
+            outside = boss not in KEPT and not FLOORS.get(boss, LOW) <= rates[t] <= HIGH
+            bad += outside
+            marks.append(f"{rates[t]:>3}{kind}{'!' if outside else ' '}")
+        average = round(sum(rates.values()) / len(rates))
+        print(f"{boss.replace('BRENDAN_', 'RIVAL_')[:9]:9} {average:>3} {target:>5} {min(cells[boss, t][1] for t in rates):>3}  {' '.join(marks)}")
+    print(f"{bad} Gym and League cells outside {LOW}-{HIGH}% (the League: {FLOORS['SIDNEY']}-{HIGH}%)")
+    for kind, name in (("+", "counters the gym"), (" ", "neutral"), ("-", "countered")):
+        rates = by_class[kind]
+        if rates:
+            low, high = BANDS[kind]
+            inside = sum(low <= r <= high for r in rates)
+            print(f"{name:17} average {round(sum(rates) / len(rates))}% (band {low}-{high}), {inside}/{len(rates)} cells in band")
+
+
+ways = sorted({advice for advice, _, _ in cells} - {"-"}, key=lambda a: (not a.startswith("on"), a))
+for way in ways or ["-"]:
+    if ways:
+        print(f"\n== the Gyms with advice {way} ==")
+    report({(boss, t): counts for (advice, boss, t), counts in cells.items() if advice in (way, "-")})

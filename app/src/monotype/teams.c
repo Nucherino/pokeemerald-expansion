@@ -340,6 +340,47 @@ static enum Species PickStarter(u32 type, u32 seed)
     return gMonotypeStarters[type][LocalRandom(&rng) % 3];
 }
 
+// The mentor's advised TM, as a player who took it would teach it: in a free slot, else in place of the weakest move
+// by ScoreMove (a status move counts as nothing), so the best attacks stay. It goes to the first slot: the Gym TM
+// that a player gets after a loss takes the last one (MonotypeSim_TeachGymTm).
+static void TeachAdvisedTm(struct Pokemon *mon, enum Species species, enum Move move)
+{
+    u32 slot = 0, weakest = UINT32_MAX;
+    enum Move first;
+
+    for (u32 i = 0; i < MAX_MON_MOVES; i++)
+    {
+        enum Move known = GetMonData(mon, MON_DATA_MOVE1 + i);
+        u32 score = known == MOVE_NONE ? 0 : ScoreMove(known, species);
+
+        if (known == move || known == MOVE_NONE)
+        {
+            slot = i;
+            break;
+        }
+        if (score <= weakest)
+            slot = i, weakest = score;
+    }
+    first = GetMonData(mon, MON_DATA_MOVE1);
+    SetMonMoveSlot(mon, first, slot);
+    SetMonMoveSlot(mon, move, 0);
+}
+
+// Is `into` what `from` can evolve into, in one or more steps (or `from` itself)?
+static bool32 CanGrowInto(enum Species from, enum Species into, u32 depth)
+{
+    const struct Evolution *evolutions = GetSpeciesEvolutions(from);
+
+    if (from == into)
+        return TRUE;
+    for (u32 i = 0; depth < 3 && evolutions != NULL && evolutions[i].method != EVOLUTIONS_END; i++)
+    {
+        if (CanGrowInto(evolutions[i].targetSpecies, into, depth + 1))
+            return TRUE;
+    }
+    return FALSE;
+}
+
 struct Team
 {
     struct Pokemon *party;
@@ -355,6 +396,7 @@ struct Team
     u16 lead;     // one of the type's three starters, or for Wally the Pokémon he caught in Petalburg
     u8 aceLevels; // how far above the rest the lead is (bosses)
     u8 sure;      // this many of the type's trial guardians and legendaries are surely on the team (the sim's League)
+    const struct MonotypeGymAdvice *advice; // not NULL: the mentor's Pokémon for the next Gym are on the team, with their TMs
 };
 
 // Adds Pokémon the type could have caught with `poolBadges` badges, at `poolLevel`, until the party holds
@@ -365,7 +407,8 @@ static u32 AddMons(const struct Team *team, u32 count, u32 poolBadges, u32 poolL
     rng_value_t rng = LocalRandomSeed(team->seed + poolBadges);
     u16 pool[POOL_SIZE], temp;
     u32 poolCount = GetPool(team->type, poolBadges, team->lead, team->legendary, team->gifts, pool);
-    u32 taken = 0; // the guardians right behind the lead keep their places
+    u32 taken = 0; // the advised Pokémon and the guardians right behind the lead keep their places
+    u32 advised = 0;
     enum Species guardians[MONOTYPE_TRIALS] = {SPECIES_NONE, SPECIES_NONE, SPECIES_NONE};
 
     for (u32 stage = 0; stage < MONOTYPE_TRIALS && team->gifts != GIFTS_NONE; stage++)
@@ -373,9 +416,26 @@ static u32 AddMons(const struct Team *team, u32 count, u32 poolBadges, u32 poolL
         if (poolBadges >= GetMonotypeTrialBadges(stage))
             guardians[stage] = GetMonotypeTrialInfo(team->type, stage, 1);
     }
-    while (team->gifts == GIFTS_TAKEN && taken < MONOTYPE_TRIALS && 1 + taken < poolCount
-        && (pool[1 + taken] == guardians[0] || pool[1 + taken] == guardians[1] || pool[1 + taken] == guardians[2]))
+    // The advised Pokémon move in right behind the lead (a starter among them is the lead already).
+    for (u32 i = 0; team->advice != NULL && i < MONOTYPE_ADVICE_PICKS && team->advice[i].species != SPECIES_NONE; i++)
+    {
+        u32 at = 1;
+
+        if (team->advice[i].species == team->lead)
+            continue;
+        AddUnique(pool, &poolCount, POOL_SIZE, team->advice[i].species);
+        while (at < poolCount && pool[at] != team->advice[i].species)
+            at++;
+        if (at == poolCount)
+            continue; // no room in the pool (it is far from full)
+        for (; at > 1 + advised; at--)
+            SWAP(pool[at], pool[at - 1], temp); // the others keep their order
+        advised++;
+    }
+    while (team->gifts == GIFTS_TAKEN && taken < MONOTYPE_TRIALS && 1 + advised + taken < poolCount
+        && (pool[1 + advised + taken] == guardians[0] || pool[1 + advised + taken] == guardians[1] || pool[1 + advised + taken] == guardians[2]))
         taken++;
+    taken += advised;
     // The League: whoever gets that far has trial guardians and legendaries, and brings some.
     // They move to the front of the pool and the seed picks `sure` of them, right behind the lead.
     if (team->sure != 0)
@@ -411,8 +471,9 @@ static u32 AddMons(const struct Team *team, u32 count, u32 poolBadges, u32 poolL
         bool32 onTeam = FALSE;
 
         SWAP(pool[i], pool[j], temp);
-        if (GetMonotypeWildMinLevel(pool[i]) > poolLevel && pool[i] != guardians[0] && pool[i] != guardians[1] && pool[i] != guardians[2])
-            continue; // an evolved form found in the wild above this level (a guardian is caught as it is)
+        if (GetMonotypeWildMinLevel(pool[i]) > poolLevel && pool[i] != guardians[0] && pool[i] != guardians[1] && pool[i] != guardians[2]
+            && !(i != 0 && i <= advised))
+            continue; // an evolved form found in the wild above this level (a guardian or an advised one is caught as it is)
         if (count != 0 && pool[i] == team->lead)
             continue; // already there, and maybe a stage ahead of a second one
         if (pool[i] == gMonotypeLegendaries[team->type])
@@ -429,11 +490,22 @@ static u32 AddMons(const struct Team *team, u32 count, u32 poolBadges, u32 poolL
             if (GetMonData(&team->party[k], MON_DATA_SPECIES) == species)
                 onTeam = TRUE; // two pool entries evolved into the same species
         }
+        // no double of an advised one: the grass also has its evolved forms, and a lower level leaves it unevolved
+        for (u32 k = 0; i > advised && team->advice != NULL && k < MONOTYPE_ADVICE_PICKS && team->advice[k].species != SPECIES_NONE; k++)
+        {
+            if (CanGrowInto(team->advice[k].species, species, 0) || CanGrowInto(species, team->advice[k].species, 0))
+                onTeam = TRUE;
+        }
         if (onTeam)
             continue;
         CreateMonWithIVs(&team->party[count], species, monLevel, LocalRandom32(&monRng), OTID_STRUCT_PLAYER_ID, 15);
         GiveMonInitialMoveset(&team->party[count]); // CreateMon gives no moves, and GiveMoves may keep these
         GiveMoves(&team->party[count], species, monLevel, team->badges, team->style, &monRng);
+        for (u32 k = 0; team->advice != NULL && k < MONOTYPE_ADVICE_PICKS && team->advice[k].species != SPECIES_NONE; k++)
+        {
+            if (team->advice[k].species == pool[i]) // the pre-evolution could learn it, so the form it is now keeps it
+                TeachAdvisedTm(&team->party[count], species, GetItemTMHMMoveId(team->advice[k].tm));
+        }
         if (team->items)
             GiveItem(&team->party[count], count, team->type, team->badges);
         if (team->items && count != 0 && pool[i] == guardians[1] && pool[i] != SPECIES_NONE)
@@ -451,18 +523,26 @@ static u32 AddMons(const struct Team *team, u32 count, u32 poolBadges, u32 poolL
 // The same arguments always build the same team.
 u32 MonotypeBuildTeam(struct Pokemon *party, u32 type, u32 badges, u32 level, u32 partySize, u32 style, bool32 items, u32 seed)
 {
-    return MonotypeBuildPlayerTeam(party, type, badges, level, partySize, style, items, seed, FALSE, 0);
+    return MonotypeBuildPlayerTeam(party, type, badges, level, partySize, style, items, seed, FALSE, 0, NULL);
 }
 
 // The same, for the simulator. Half the teams (by the seed) took the trial guardians, the rest may have caught one.
 // `carry`: the shape the agent playthroughs showed, one Pokémon 5 levels over `level` and the rest at two thirds of it.
 // `sure`: this many trial guardians and legendaries are on the team whatever the seed (see AddMons).
-u32 MonotypeBuildPlayerTeam(struct Pokemon *party, u32 type, u32 badges, u32 level, u32 partySize, u32 style, bool32 items, u32 seed, bool32 carry, u32 sure)
+// `advice`: what the mentor advises for the next Gym (NULL: not taken). Those Pokémon are on the team, in the form
+// this level gives, with their TMs; an advised starter is the one the player picked. The rest is sampled as always.
+u32 MonotypeBuildPlayerTeam(struct Pokemon *party, u32 type, u32 badges, u32 level, u32 partySize, u32 style, bool32 items, u32 seed, bool32 carry, u32 sure,
+                            const struct MonotypeGymAdvice *advice)
 {
     struct Team team = {.party = party, .seed = seed, .type = type, .badges = badges, .level = level, .style = style,
-                        .items = items, .legendary = TRUE, .lead = PickStarter(type, seed), .sure = sure,
+                        .items = items, .legendary = TRUE, .lead = PickStarter(type, seed), .sure = sure, .advice = advice,
                         .gifts = (seed >> 8) & 1 ? GIFTS_TAKEN : GIFTS_POOL};
 
+    for (u32 i = 0; advice != NULL && i < MONOTYPE_ADVICE_PICKS && advice[i].species != SPECIES_NONE; i++)
+    {
+        if (advice[i].map == 0) // a starter: the mentor's advice is followed, so that one was picked
+            team.lead = advice[i].species;
+    }
     if (carry)
     {
         team.aceLevels = min(5, MAX_LEVEL - level);
