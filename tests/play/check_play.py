@@ -26,9 +26,11 @@ given and taken and a Mega Evolution, on saves/league.sav (check_mega), and wher
 `go` must end up: a tile by map, who is there now, a storm's cave, shut doors, the Seafloor Cavern, Petalburg Gym
 and the League's rival (check_routes), Fortree's and Mossdeep's Leaders in one call each (check_rooms), and names, `buy` away from a counter, a walking trainer and what the replies
 say (check_tools). The interviewer's question
-(ask.txt) reaches a reply once and its answer is filed. About fifteen minutes.
+(ask.txt) reaches a reply once and its answer is filed. About fifteen minutes; `--only check_switch,check_faint` runs
+those parts alone (check_bag, check_boxes and check_lost need the save an earlier "main" left in agents/runs).
 Run it after changing play_tools.py, play/, harness.lua or mcp_server.py."""
 
+import argparse
 import asyncio
 import csv
 import json
@@ -368,6 +370,7 @@ def check_bag(save: Path) -> None:
 def check_faint() -> None:
     """`catch` stops when the Pokémon out faints, and `battle` "auto" and a trip's lines say who did; on the cable
     car's save (six Pokémon, Balls)."""
+    import mcp_server as gba
     from play.battles import tell
     run = "check-faint"
     tools, call, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
@@ -388,6 +391,10 @@ def check_faint() -> None:
     g.e.write(mine + g.bm_hp, struct.pack("<H", 1))
     g.e.write(mine + g.bm_status, struct.pack("<I", 7))  # asleep, so it can't win first: the sandstorm takes it
     g.e.write(mine + g.battle_mon_size + g.bm_hp, struct.pack("<H", 1))  # and whoever comes in next wins at once
+    # Beldum's own types, which its sandstorm spares: with the met one's (a faster Fire one) it fell to its own storm first,
+    # and the battle was won with DRAGONAIR still asleep (TLS-086)
+    steel, psychic = (next(i for i, name in gba.TYPE_NAMES.items() if name == kind) for kind in ("STEEL", "PSYCHIC"))
+    g.e.write(mine + g.battle_mon_size + g.bm_types, bytes([steel, psychic]))
     call("battle", " turns. Fainted: DRAGONAIR.\n", action="auto")
     long = f"Beat GRUNT ({'CARVANHA:30 ' * 12}) in 9 turns. Fainted: DRAGONAIR."
     told = tell(g, [long, "Beat a wild Numel (Lv20) in 2 turns. Fainted: NOIBAT.", "Beat a wild Numel (Lv20) in 1 turns."])
@@ -402,6 +409,8 @@ def check_faint() -> None:
     meet_wild(tools, g, run)
     mine = uncatchable(g, 609)  # Nuzzle, which always paralyzes
     g.e.write(mine + 6, struct.pack("<H", 1))  # its Speed: the foe moves first
+    # The foe's Attack: two turns lost to the paralysis, and the third Nuzzle knocked NOIBAT out (1 in 50, TLS-086)
+    g.e.write(mine + g.battle_mon_size + 2, struct.pack("<H", 1))
     g.e.write(g.at["gBattleMons"] + g.battle_mon_size + g.bm_hp, struct.pack("<H", 1))
     call("battle", "Status now: NOIBAT paralyzed.", action="auto")
     call("stop", "Stopped")
@@ -1882,14 +1891,20 @@ def check_switch() -> None:
     no("DRAGONAIR is out already. Can come in: 2. SLIGGOO, 3. NOIBAT", "switch 1")
     call("battle", "What will Sliggoo do?", action="switch 2")
 
-    # "Use next Pokémon?" answered No: a flight. It can fail: the game then asks again, or goes straight to the choice of
-    # who comes in (the reply says so; seen Dec 28 once the tools waited out the fade between the two)
-    call("go", "You are on Route112", to="Route 112", fight=False)
-    meet_wild(tools, g, run)
-    g.e.write(uncatchable(g, 201) + g.bm_hp, struct.pack("<H", 1))
-    call("battle", "Use next Pokémon?", action="fight 1")
-    reply = tools["battle"](name=run, action="run")
-    assert "You can move" in reply or "Use next Pokémon?" in reply or ("get away" in reply and "who comes in" in reply), reply
+    # "Use next Pokémon?" answered No: a flight, sure or hopeless by the two Speeds. After a failed one the game does not ask
+    # again: it goes straight to the choice of who comes in (BattleScript_HandleFaintedMon, data/battle_scripts_1.s; TLS-086)
+    for speeds, expect, then in (((100, 1), "You got away safely!", "You can move"), ((1, 999), "get away!", "the game asks who comes in")):
+        state("start.ss")
+        call("go", "You are on Route112", to="Route 112", fight=False)
+        meet_wild(tools, g, run)
+        mine = uncatchable(g, 201)
+        g.e.write(mine + g.bm_hp, struct.pack("<H", 1))
+        for side, speed in enumerate(speeds):
+            g.e.write(mine + side * g.battle_mon_size + 6, struct.pack("<H", speed))
+        call("battle", "Use next Pokémon?", action="fight 1")
+        reply = tools["battle"](name=run, action="run")
+        assert expect in reply and then in reply, (speeds, reply)
+    call("battle", "Sliggoo!", action="switch 2")
 
     state("start.ss")  # after a faint, one against one
     call("go", "You are on Route112", to="Route 112", fight=False)
@@ -2201,32 +2216,28 @@ def check_replies() -> None:
           "trainer or fight that is not there")
 
 
-asyncio.run(main())
-with tempfile.TemporaryDirectory() as folder:  # a copy of the save made at Oldale's Center above (`start` empties its folder)
-    check_bag(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
-check_cable_car()
-check_hideout()
-check_settled()
-with tempfile.TemporaryDirectory() as folder:
-    check_boxes(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
-check_faint()
-check_weaken()
-check_next_battle()
-check_wanted()
-with tempfile.TemporaryDirectory() as folder:
-    check_lost(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
-check_blocked()
-check_told()
-check_long_text()
-check_centers()
-check_arrows()
-check_rematch()
-check_faults()
-check_muddy_slope()
-check_pictures()
-check_switch()
-check_routes()
-check_rooms()
-check_tools()
-check_replies()
-check_mega()
+def on_save(check) -> None:
+    """A check that plays on from the save made at Oldale's Center by main(): on a copy, as `start` empties its folder."""
+    with tempfile.TemporaryDirectory() as folder:
+        check(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
+
+
+PARTS = {  # in the order they run
+    "main": lambda: asyncio.run(main()), "check_bag": lambda: on_save(check_bag), "check_cable_car": check_cable_car,
+    "check_hideout": check_hideout, "check_settled": check_settled, "check_boxes": lambda: on_save(check_boxes),
+    "check_faint": check_faint, "check_weaken": check_weaken, "check_next_battle": check_next_battle, "check_wanted": check_wanted,
+    "check_lost": lambda: on_save(check_lost), "check_blocked": check_blocked, "check_told": check_told,
+    "check_long_text": check_long_text, "check_centers": check_centers, "check_arrows": check_arrows, "check_rematch": check_rematch,
+    "check_faults": check_faults, "check_muddy_slope": check_muddy_slope, "check_pictures": check_pictures,
+    "check_switch": check_switch, "check_routes": check_routes, "check_rooms": check_rooms, "check_tools": check_tools,
+    "check_replies": check_replies, "check_mega": check_mega}
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--only", type=lambda text: text.split(","), metavar="NAME,NAME",
+                        help=f"these parts and no others, one named twice runs twice: {', '.join(PARTS)}")
+    only = parser.parse_args().only
+    if unknown := [name for name in only or [] if name not in PARTS]:
+        parser.error(f"no part named {', '.join(unknown)}; there are {', '.join(PARTS)}")
+    for name in only or PARTS:
+        PARTS[name]()

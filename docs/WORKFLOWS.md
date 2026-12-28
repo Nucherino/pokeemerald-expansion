@@ -39,6 +39,8 @@ After every build on the owner's PC, look at `git status`: its faulty RAM has cu
 
 **Never rebuild the ROM while a simulation, a story check or a player runs**: the emulators load it.
 
+`check_play.py --only check_switch,check_faint` runs only those parts of the check on the players' tools.
+
 `story_check.py --scenes LETTERS` plays only some parts (`m` mentor, `q` quest log, `t` trials, `s` Sky Pillar, `p`
 story-pass scenes, `r` rival and Wally, `x` systems, `l` the road to the League, `d` lost fights, `b` bosses, `n` New
 Game+), and type names after it play only those types. Its sheets of text boxes go to `tests/play/results/story/` (not
