@@ -1,0 +1,350 @@
+boss,level,types,config,real,as_played_then,as_played_now,as_played_now_fights,as_played_now_low,as_played_now_high,full,full_fights,full_low,full_high,full_distance,full_status,partial,partial_fights,partial_low,partial_high,partial_distance,partial_status,none,none_fights,none_low,none_high,none_distance,none_status
+Rival Route 103,As players arrived,all,unrecorded,77.78,89.67,89.67,900,87.51,91.49,,,,,,does not exist,,,,,,does not exist,,,,,,not measured
+Rival Route 103,As players arrived,strong,unrecorded,,100.0,100.0,300,98.74,100.0,,,,,,does not exist,,,,,,does not exist,,,,,,not measured
+Rival Route 103,As players arrived,neutral,unrecorded,,88.89,88.89,450,85.65,91.47,,,,,,does not exist,,,,,,does not exist,,,,,,not measured
+Rival Route 103,As players arrived,weak,unrecorded,,71.33,71.33,150,63.64,77.97,,,,,,does not exist,,,,,,does not exist,,,,,,not measured
+Rival Route 103,At ace level,all,,77.78,89.67,,,,,,,,,,does not exist,,,,,,does not exist,,,,,,not measured
+Rival Route 103,At ace level,strong,,,100.0,,,,,,,,,,does not exist,,,,,,does not exist,,,,,,not measured
+Rival Route 103,At ace level,neutral,,,88.89,,,,,,,,,,does not exist,,,,,,does not exist,,,,,,not measured
+Rival Route 103,At ace level,weak,,,71.33,,,,,,,,,,does not exist,,,,,,does not exist,,,,,,not measured
+Rival Route 103,1-2 below,all,,77.78,89.67,,,,,,,,,,does not exist,,,,,,does not exist,,,,,,not measured
+Rival Route 103,1-2 below,strong,,,100.0,,,,,,,,,,does not exist,,,,,,does not exist,,,,,,not measured
+Rival Route 103,1-2 below,neutral,,,88.89,,,,,,,,,,does not exist,,,,,,does not exist,,,,,,not measured
+Rival Route 103,1-2 below,weak,,,71.33,,,,,,,,,,does not exist,,,,,,does not exist,,,,,,not measured
+Rival Route 103,3-4 below,all,,77.78,89.67,,,,,,,,,,does not exist,,,,,,does not exist,,,,,,not measured
+Rival Route 103,3-4 below,strong,,,100.0,,,,,,,,,,does not exist,,,,,,does not exist,,,,,,not measured
+Rival Route 103,3-4 below,neutral,,,88.89,,,,,,,,,,does not exist,,,,,,does not exist,,,,,,not measured
+Rival Route 103,3-4 below,weak,,,71.33,,,,,,,,,,does not exist,,,,,,does not exist,,,,,,not measured
+Roxanne,As players arrived,all,unrecorded,66.67,68.22,68.22,900,65.11,71.18,86.67,900,84.29,88.73,,no band,,,,,,not measured,58.11,900,54.86,61.29,,no band
+Roxanne,As players arrived,strong,unrecorded,,86.0,86.0,400,82.26,89.06,92.75,400,89.78,94.9,,no band,,,,,,not measured,74.25,400,69.75,78.29,,no band
+Roxanne,As players arrived,neutral,unrecorded,,69.2,69.2,250,63.22,74.6,90.8,250,86.57,93.79,,no band,,,,,,not measured,53.6,250,47.41,59.68,,no band
+Roxanne,As players arrived,weak,unrecorded,,38.8,38.8,250,32.97,44.97,72.8,250,66.97,77.94,,no band,,,,,,not measured,36.8,250,31.06,42.94,,no band
+Roxanne,At ace level,all,,66.67,68.22,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Roxanne,At ace level,strong,,,86.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Roxanne,At ace level,neutral,,,69.2,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Roxanne,At ace level,weak,,,38.8,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Roxanne,1-2 below,all,,66.67,68.22,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Roxanne,1-2 below,strong,,,86.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Roxanne,1-2 below,neutral,,,69.2,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Roxanne,1-2 below,weak,,,38.8,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Roxanne,3-4 below,all,,66.67,68.22,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Roxanne,3-4 below,strong,,,86.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Roxanne,3-4 below,neutral,,,69.2,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Roxanne,3-4 below,weak,,,38.8,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Rustboro,As players arrived,all,unrecorded,64.0,75.56,75.56,900,72.64,78.25,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Rustboro,As players arrived,strong,unrecorded,,95.67,95.67,300,92.73,97.45,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Rustboro,As players arrived,neutral,unrecorded,,77.71,77.71,350,73.07,81.76,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Rustboro,As players arrived,weak,unrecorded,,48.4,48.4,250,42.28,54.57,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Rustboro,At ace level,all,,64.0,75.56,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Rustboro,At ace level,strong,,,95.67,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Rustboro,At ace level,neutral,,,77.71,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Rustboro,At ace level,weak,,,48.4,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Rustboro,1-2 below,all,,64.0,75.56,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Rustboro,1-2 below,strong,,,95.67,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Rustboro,1-2 below,neutral,,,77.71,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Rustboro,1-2 below,weak,,,48.4,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Rustboro,3-4 below,all,,64.0,75.56,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Rustboro,3-4 below,strong,,,95.67,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Rustboro,3-4 below,neutral,,,77.71,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Rustboro,3-4 below,weak,,,48.4,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Brawly,As players arrived,all,unrecorded,66.67,54.33,54.33,900,51.07,57.56,77.56,900,74.72,80.16,,no band,,,,,,not measured,49.22,900,45.97,52.48,,no band
+Brawly,As players arrived,strong,unrecorded,,76.0,76.0,400,71.58,79.93,94.75,400,92.11,96.54,,no band,,,,,,not measured,66.5,400,61.74,70.95,,no band
+Brawly,As players arrived,neutral,unrecorded,,58.0,58.0,150,50.0,65.6,68.0,150,60.17,74.94,,no band,,,,,,not measured,51.33,150,43.4,59.2,,no band
+Brawly,As players arrived,weak,unrecorded,,28.0,28.0,350,23.55,32.92,62.0,350,56.81,66.93,,no band,,,,,,not measured,28.57,350,24.09,33.52,,no band
+Brawly,At ace level,all,,66.67,54.33,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Brawly,At ace level,strong,,,76.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Brawly,At ace level,neutral,,,58.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Brawly,At ace level,weak,,,28.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Brawly,1-2 below,all,,66.67,54.33,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Brawly,1-2 below,strong,,,76.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Brawly,1-2 below,neutral,,,58.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Brawly,1-2 below,weak,,,28.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Brawly,3-4 below,all,,66.67,54.33,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Brawly,3-4 below,strong,,,76.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Brawly,3-4 below,neutral,,,58.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Brawly,3-4 below,weak,,,28.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Route 110,As players arrived,all,unrecorded,31.48,60.67,60.67,900,57.44,63.81,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Route 110,As players arrived,strong,unrecorded,,83.25,83.25,400,79.28,86.59,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Route 110,As players arrived,neutral,unrecorded,,59.33,59.33,150,51.33,66.87,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Route 110,As players arrived,weak,unrecorded,,35.43,35.43,350,30.6,40.57,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Route 110,At ace level,all,,31.48,60.67,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Route 110,At ace level,strong,,,83.25,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Route 110,At ace level,neutral,,,59.33,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Route 110,At ace level,weak,,,35.43,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Route 110,1-2 below,all,,31.48,60.67,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Route 110,1-2 below,strong,,,83.25,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Route 110,1-2 below,neutral,,,59.33,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Route 110,1-2 below,weak,,,35.43,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Route 110,3-4 below,all,,31.48,60.67,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Route 110,3-4 below,strong,,,83.25,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Route 110,3-4 below,neutral,,,59.33,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Route 110,3-4 below,weak,,,35.43,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wally Mauville,As players arrived,all,unrecorded,59.26,62.56,62.56,900,59.35,65.66,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wally Mauville,As players arrived,strong,unrecorded,,89.75,89.75,400,86.39,92.35,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wally Mauville,As players arrived,neutral,unrecorded,,58.0,58.0,200,51.07,64.63,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wally Mauville,As players arrived,weak,unrecorded,,29.33,29.33,300,24.47,34.72,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wally Mauville,At ace level,all,,59.26,62.56,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wally Mauville,At ace level,strong,,,89.75,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wally Mauville,At ace level,neutral,,,58.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wally Mauville,At ace level,weak,,,29.33,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wally Mauville,1-2 below,all,,59.26,62.56,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wally Mauville,1-2 below,strong,,,89.75,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wally Mauville,1-2 below,neutral,,,58.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wally Mauville,1-2 below,weak,,,29.33,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wally Mauville,3-4 below,all,,59.26,62.56,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wally Mauville,3-4 below,strong,,,89.75,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wally Mauville,3-4 below,neutral,,,58.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wally Mauville,3-4 below,weak,,,29.33,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wattson,As players arrived,all,unrecorded,74.07,72.22,72.22,900,69.21,75.05,81.89,900,79.24,84.27,,no band,,,,,,not measured,62.0,900,58.78,65.11,,no band
+Wattson,As players arrived,strong,unrecorded,,89.14,89.14,350,85.45,91.99,91.14,350,87.7,93.69,,no band,,,,,,not measured,84.29,350,80.1,87.72,,no band
+Wattson,As players arrived,neutral,unrecorded,,74.0,74.0,250,68.23,79.04,84.0,250,78.95,88.02,,no band,,,,,,not measured,54.0,250,47.81,60.07,,no band
+Wattson,As players arrived,weak,unrecorded,,51.0,51.0,300,45.37,56.61,69.33,300,63.9,74.28,,no band,,,,,,not measured,42.67,300,37.2,48.32,,no band
+Wattson,At ace level,all,,74.07,72.22,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wattson,At ace level,strong,,,89.14,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wattson,At ace level,neutral,,,74.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wattson,At ace level,weak,,,51.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wattson,1-2 below,all,,74.07,72.22,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wattson,1-2 below,strong,,,89.14,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wattson,1-2 below,neutral,,,74.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wattson,1-2 below,weak,,,51.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wattson,3-4 below,all,,74.07,72.22,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wattson,3-4 below,strong,,,89.14,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wattson,3-4 below,neutral,,,74.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wattson,3-4 below,weak,,,51.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Flannery,As players arrived,all,unrecorded,53.7,56.0,56.0,900,52.74,59.21,71.44,900,68.41,74.3,,no band,,,,,,not measured,52.56,900,49.29,55.8,,no band
+Flannery,As players arrived,strong,unrecorded,,74.0,74.0,250,68.23,79.04,76.8,250,71.19,81.6,,no band,,,,,,not measured,75.2,250,69.49,80.14,,no band
+Flannery,As players arrived,neutral,unrecorded,,55.56,55.56,450,50.94,60.08,80.22,450,76.29,83.64,,no band,,,,,,not measured,50.0,450,45.4,54.6,,no band
+Flannery,As players arrived,weak,unrecorded,,34.5,34.5,200,28.26,41.32,45.0,200,38.26,51.92,,no band,,,,,,not measured,30.0,200,24.07,36.68,,no band
+Flannery,At ace level,all,,53.7,56.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Flannery,At ace level,strong,,,74.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Flannery,At ace level,neutral,,,55.56,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Flannery,At ace level,weak,,,34.5,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Flannery,1-2 below,all,,53.7,56.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Flannery,1-2 below,strong,,,74.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Flannery,1-2 below,neutral,,,55.56,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Flannery,1-2 below,weak,,,34.5,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Flannery,3-4 below,all,,53.7,56.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Flannery,3-4 below,strong,,,74.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Flannery,3-4 below,neutral,,,55.56,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Flannery,3-4 below,weak,,,34.5,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Norman,As players arrived,all,unrecorded,61.11,72.44,72.44,900,69.43,75.26,86.78,900,84.41,88.84,,no band,,,,,,not measured,72.0,900,68.98,74.84,,no band
+Norman,As players arrived,strong,unrecorded,,90.0,90.0,250,85.65,93.13,93.2,250,89.38,95.71,,no band,,,,,,not measured,88.8,250,84.29,92.14,,no band
+Norman,As players arrived,neutral,unrecorded,,72.0,72.0,450,67.68,75.95,85.56,450,82.01,88.5,,no band,,,,,,not measured,69.56,450,65.15,73.63,,no band
+Norman,As players arrived,weak,unrecorded,,51.5,51.5,200,44.61,58.33,81.5,200,75.54,86.27,,no band,,,,,,not measured,56.5,200,49.57,63.18,,no band
+Norman,At ace level,all,,61.11,72.44,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Norman,At ace level,strong,,,90.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Norman,At ace level,neutral,,,72.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Norman,At ace level,weak,,,51.5,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Norman,1-2 below,all,,61.11,72.44,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Norman,1-2 below,strong,,,90.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Norman,1-2 below,neutral,,,72.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Norman,1-2 below,weak,,,51.5,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Norman,3-4 below,all,,61.11,72.44,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Norman,3-4 below,strong,,,90.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Norman,3-4 below,neutral,,,72.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Norman,3-4 below,weak,,,51.5,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Route 119,As players arrived,all,unrecorded,98.15,96.67,96.67,900,95.28,97.66,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Route 119,As players arrived,neutral,unrecorded,,97.41,97.41,850,96.11,98.28,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Route 119,As players arrived,weak,unrecorded,,84.0,84.0,50,71.49,91.66,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Route 119,At ace level,all,,98.15,96.67,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Route 119,At ace level,strong,,,,,,,,,,,,,no type in this class,,,,,,no type in this class,,,,,,no type in this class
+Rival Route 119,At ace level,neutral,,,97.41,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Route 119,At ace level,weak,,,84.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Route 119,1-2 below,all,,98.15,96.67,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Route 119,1-2 below,strong,,,,,,,,,,,,,no type in this class,,,,,,no type in this class,,,,,,no type in this class
+Rival Route 119,1-2 below,neutral,,,97.41,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Route 119,1-2 below,weak,,,84.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Route 119,3-4 below,all,,98.15,96.67,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Route 119,3-4 below,strong,,,,,,,,,,,,,no type in this class,,,,,,no type in this class,,,,,,no type in this class
+Rival Route 119,3-4 below,neutral,,,97.41,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Route 119,3-4 below,weak,,,84.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Winona,As players arrived,all,unrecorded,77.78,70.56,70.56,900,67.5,73.44,91.33,900,89.32,93.0,,no band,,,,,,not measured,68.0,900,64.88,70.97,,no band
+Winona,As players arrived,strong,unrecorded,,87.5,87.5,200,82.2,91.39,95.5,200,91.67,97.61,,no band,,,,,,not measured,89.0,200,83.91,92.62,,no band
+Winona,As players arrived,neutral,unrecorded,,73.0,73.0,500,68.94,76.71,92.6,500,89.97,94.58,,no band,,,,,,not measured,69.6,500,65.43,73.47,,no band
+Winona,As players arrived,weak,unrecorded,,47.5,47.5,200,40.69,54.4,84.0,200,78.29,88.43,,no band,,,,,,not measured,43.0,200,36.33,49.93,,no band
+Winona,At ace level,all,,77.78,70.56,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Winona,At ace level,strong,,,87.5,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Winona,At ace level,neutral,,,73.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Winona,At ace level,weak,,,47.5,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Winona,1-2 below,all,,77.78,70.56,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Winona,1-2 below,strong,,,87.5,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Winona,1-2 below,neutral,,,73.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Winona,1-2 below,weak,,,47.5,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Winona,3-4 below,all,,77.78,70.56,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Winona,3-4 below,strong,,,87.5,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Winona,3-4 below,neutral,,,73.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Winona,3-4 below,weak,,,47.5,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Lilycove,As players arrived,all,unrecorded,62.5,74.67,74.67,900,71.72,77.4,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Lilycove,As players arrived,strong,unrecorded,,92.67,92.67,150,87.35,95.86,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Lilycove,As players arrived,neutral,unrecorded,,77.6,77.6,500,73.74,81.04,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Lilycove,As players arrived,weak,unrecorded,,58.0,58.0,250,51.81,63.95,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Lilycove,At ace level,all,,62.5,74.67,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Lilycove,At ace level,strong,,,92.67,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Lilycove,At ace level,neutral,,,77.6,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Lilycove,At ace level,weak,,,58.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Lilycove,1-2 below,all,,62.5,74.67,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Lilycove,1-2 below,strong,,,92.67,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Lilycove,1-2 below,neutral,,,77.6,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Lilycove,1-2 below,weak,,,58.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Lilycove,3-4 below,all,,62.5,74.67,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Lilycove,3-4 below,strong,,,92.67,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Lilycove,3-4 below,neutral,,,77.6,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Lilycove,3-4 below,weak,,,58.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Tate and Liza,As players arrived,all,unrecorded,74.07,80.89,80.89,900,78.19,83.32,91.67,900,89.68,93.3,,no band,,,,,,not measured,81.44,900,78.77,83.85,,no band
+Tate and Liza,As players arrived,strong,unrecorded,,95.0,95.0,200,91.04,97.26,95.5,200,91.67,97.61,,no band,,,,,,not measured,95.5,200,91.67,97.61,,no band
+Tate and Liza,As players arrived,neutral,unrecorded,,83.6,83.6,500,80.1,86.59,92.4,500,89.74,94.41,,no band,,,,,,not measured,80.8,500,77.12,84.01,,no band
+Tate and Liza,As players arrived,weak,unrecorded,,60.0,60.0,200,53.08,66.54,86.0,200,80.51,90.13,,no band,,,,,,not measured,69.0,200,62.28,75.0,,no band
+Tate and Liza,At ace level,all,,74.07,80.89,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Tate and Liza,At ace level,strong,,,95.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Tate and Liza,At ace level,neutral,,,83.6,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Tate and Liza,At ace level,weak,,,60.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Tate and Liza,1-2 below,all,,74.07,80.89,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Tate and Liza,1-2 below,strong,,,95.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Tate and Liza,1-2 below,neutral,,,83.6,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Tate and Liza,1-2 below,weak,,,60.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Tate and Liza,3-4 below,all,,74.07,80.89,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Tate and Liza,3-4 below,strong,,,95.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Tate and Liza,3-4 below,neutral,,,83.6,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Tate and Liza,3-4 below,weak,,,60.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Juan,As players arrived,all,unrecorded,75.47,70.11,70.11,900,67.04,73.01,87.22,900,84.88,89.25,,no band,,,,,,not measured,72.22,900,69.21,75.05,,no band
+Juan,As players arrived,strong,unrecorded,,88.4,88.4,250,83.84,91.8,95.6,250,92.29,97.53,,no band,,,,,,not measured,86.4,250,81.6,90.1,,no band
+Juan,As players arrived,neutral,unrecorded,,69.33,69.33,450,64.92,73.42,85.56,450,82.01,88.5,,no band,,,,,,not measured,70.67,450,66.3,74.68,,no band
+Juan,As players arrived,weak,unrecorded,,49.0,49.0,200,42.16,55.88,80.5,200,74.46,85.39,,no band,,,,,,not measured,58.0,200,51.07,64.63,,no band
+Juan,At ace level,all,,75.47,70.11,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Juan,At ace level,strong,,,88.4,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Juan,At ace level,neutral,,,69.33,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Juan,At ace level,weak,,,49.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Juan,1-2 below,all,,75.47,70.11,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Juan,1-2 below,strong,,,88.4,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Juan,1-2 below,neutral,,,69.33,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Juan,1-2 below,weak,,,49.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Juan,3-4 below,all,,75.47,70.11,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Juan,3-4 below,strong,,,88.4,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Juan,3-4 below,neutral,,,69.33,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Juan,3-4 below,weak,,,49.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wally Victory Road,As players arrived,all,unrecorded,92.45,93.78,93.78,900,92.01,95.18,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wally Victory Road,As players arrived,neutral,unrecorded,,95.5,95.5,800,93.83,96.73,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wally Victory Road,As players arrived,weak,unrecorded,,80.0,80.0,100,71.12,86.66,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wally Victory Road,At ace level,all,,92.45,93.78,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wally Victory Road,At ace level,strong,,,,,,,,,,,,,no type in this class,,,,,,no type in this class,,,,,,no type in this class
+Wally Victory Road,At ace level,neutral,,,95.5,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wally Victory Road,At ace level,weak,,,80.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wally Victory Road,1-2 below,all,,92.45,93.78,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wally Victory Road,1-2 below,strong,,,,,,,,,,,,,no type in this class,,,,,,no type in this class,,,,,,no type in this class
+Wally Victory Road,1-2 below,neutral,,,95.5,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wally Victory Road,1-2 below,weak,,,80.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wally Victory Road,3-4 below,all,,92.45,93.78,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wally Victory Road,3-4 below,strong,,,,,,,,,,,,,no type in this class,,,,,,no type in this class,,,,,,no type in this class
+Wally Victory Road,3-4 below,neutral,,,95.5,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wally Victory Road,3-4 below,weak,,,80.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Ever Grande,As players arrived,all,unrecorded,92.45,82.22,82.22,900,79.59,84.58,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Ever Grande,As players arrived,strong,unrecorded,,95.5,95.5,200,91.67,97.61,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Ever Grande,As players arrived,neutral,unrecorded,,82.2,82.2,500,78.61,85.3,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Ever Grande,As players arrived,weak,unrecorded,,69.0,69.0,200,62.28,75.0,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Ever Grande,At ace level,all,,92.45,82.22,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Ever Grande,At ace level,strong,,,95.5,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Ever Grande,At ace level,neutral,,,82.2,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Ever Grande,At ace level,weak,,,69.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Ever Grande,1-2 below,all,,92.45,82.22,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Ever Grande,1-2 below,strong,,,95.5,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Ever Grande,1-2 below,neutral,,,82.2,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Ever Grande,1-2 below,weak,,,69.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Ever Grande,3-4 below,all,,92.45,82.22,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Ever Grande,3-4 below,strong,,,95.5,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Ever Grande,3-4 below,neutral,,,82.2,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Rival Ever Grande,3-4 below,weak,,,69.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Sidney,As players arrived,all,unrecorded,83.02,89.44,89.44,900,87.27,91.29,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Sidney,As players arrived,strong,unrecorded,,100.0,100.0,50,92.87,100.0,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Sidney,As players arrived,neutral,unrecorded,,90.67,90.67,750,88.37,92.55,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Sidney,As players arrived,weak,unrecorded,,75.0,75.0,100,65.7,82.45,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Sidney,At ace level,all,,83.02,89.44,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Sidney,At ace level,strong,,,100.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Sidney,At ace level,neutral,,,90.67,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Sidney,At ace level,weak,,,75.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Sidney,1-2 below,all,,83.02,89.44,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Sidney,1-2 below,strong,,,100.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Sidney,1-2 below,neutral,,,90.67,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Sidney,1-2 below,weak,,,75.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Sidney,3-4 below,all,,83.02,89.44,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Sidney,3-4 below,strong,,,100.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Sidney,3-4 below,neutral,,,90.67,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Sidney,3-4 below,weak,,,75.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Phoebe,As players arrived,all,unrecorded,94.34,90.44,90.44,900,88.35,92.2,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Phoebe,As players arrived,strong,unrecorded,,100.0,100.0,200,98.12,100.0,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Phoebe,As players arrived,neutral,unrecorded,,93.83,93.83,600,91.62,95.49,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Phoebe,As players arrived,weak,unrecorded,,51.0,51.0,100,41.35,60.58,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Phoebe,At ace level,all,,94.34,90.44,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Phoebe,At ace level,strong,,,100.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Phoebe,At ace level,neutral,,,93.83,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Phoebe,At ace level,weak,,,51.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Phoebe,1-2 below,all,,94.34,90.44,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Phoebe,1-2 below,strong,,,100.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Phoebe,1-2 below,neutral,,,93.83,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Phoebe,1-2 below,weak,,,51.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Phoebe,3-4 below,all,,94.34,90.44,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Phoebe,3-4 below,strong,,,100.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Phoebe,3-4 below,neutral,,,93.83,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Phoebe,3-4 below,weak,,,51.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Glacia,As players arrived,all,unrecorded,96.23,91.56,91.56,900,89.56,93.2,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Glacia,As players arrived,neutral,unrecorded,,93.62,93.62,800,91.71,95.12,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Glacia,As players arrived,weak,unrecorded,,75.0,75.0,100,65.7,82.45,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Glacia,At ace level,all,,96.23,91.56,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Glacia,At ace level,strong,,,,,,,,,,,,,no type in this class,,,,,,no type in this class,,,,,,no type in this class
+Glacia,At ace level,neutral,,,93.62,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Glacia,At ace level,weak,,,75.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Glacia,1-2 below,all,,96.23,91.56,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Glacia,1-2 below,strong,,,,,,,,,,,,,no type in this class,,,,,,no type in this class,,,,,,no type in this class
+Glacia,1-2 below,neutral,,,93.62,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Glacia,1-2 below,weak,,,75.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Glacia,3-4 below,all,,96.23,91.56,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Glacia,3-4 below,strong,,,,,,,,,,,,,no type in this class,,,,,,no type in this class,,,,,,no type in this class
+Glacia,3-4 below,neutral,,,93.62,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Glacia,3-4 below,weak,,,75.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Drake,As players arrived,all,unrecorded,88.68,89.22,89.22,900,87.03,91.08,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Drake,As players arrived,strong,unrecorded,,100.0,100.0,250,98.49,100.0,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Drake,As players arrived,neutral,unrecorded,,90.67,90.67,450,87.62,93.02,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Drake,As players arrived,weak,unrecorded,,72.5,72.5,200,65.93,78.22,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Drake,At ace level,all,,88.68,89.22,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Drake,At ace level,strong,,,100.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Drake,At ace level,neutral,,,90.67,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Drake,At ace level,weak,,,72.5,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Drake,1-2 below,all,,88.68,89.22,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Drake,1-2 below,strong,,,100.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Drake,1-2 below,neutral,,,90.67,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Drake,1-2 below,weak,,,72.5,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Drake,3-4 below,all,,88.68,89.22,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Drake,3-4 below,strong,,,100.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Drake,3-4 below,neutral,,,90.67,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Drake,3-4 below,weak,,,72.5,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wallace,As players arrived,all,unrecorded,90.57,88.44,88.44,900,86.19,90.37,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wallace,As players arrived,strong,unrecorded,,100.0,100.0,150,97.5,100.0,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wallace,As players arrived,neutral,unrecorded,,90.36,90.36,550,87.61,92.56,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wallace,As players arrived,weak,unrecorded,,74.5,74.5,200,68.04,80.04,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wallace,At ace level,all,,90.57,88.44,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wallace,At ace level,strong,,,100.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wallace,At ace level,neutral,,,90.36,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wallace,At ace level,weak,,,74.5,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wallace,1-2 below,all,,90.57,88.44,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wallace,1-2 below,strong,,,100.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wallace,1-2 below,neutral,,,90.36,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wallace,1-2 below,weak,,,74.5,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wallace,3-4 below,all,,90.57,88.44,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wallace,3-4 below,strong,,,100.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wallace,3-4 below,neutral,,,90.36,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+Wallace,3-4 below,weak,,,74.5,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+All bosses,As players arrived,all,unrecorded,,77.6,77.6,18900,77.0,78.19,84.32,7200,83.46,85.14,,incomplete,,,,,,not measured,64.44,7200,63.33,65.54,,incomplete
+All bosses,As players arrived,strong,unrecorded,,89.68,89.68,4700,88.78,90.52,91.96,2300,90.77,93.0,,incomplete,,,,,,not measured,80.57,2300,78.9,82.13,,incomplete
+All bosses,As players arrived,neutral,unrecorded,,83.21,83.21,9950,82.46,83.93,86.5,3000,85.23,87.68,,incomplete,,,,,,not measured,65.13,3000,63.41,66.82,,incomplete
+All bosses,As players arrived,weak,unrecorded,,51.13,51.13,4250,49.63,52.63,71.63,1900,69.56,73.61,,incomplete,,,,,,not measured,43.84,1900,41.63,46.08,,incomplete
+All bosses,At ace level,all,,,77.6,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+All bosses,At ace level,strong,,,89.68,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+All bosses,At ace level,neutral,,,83.21,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+All bosses,At ace level,weak,,,51.13,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+All bosses,1-2 below,all,,,77.6,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+All bosses,1-2 below,strong,,,89.68,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+All bosses,1-2 below,neutral,,,83.21,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+All bosses,1-2 below,weak,,,51.13,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+All bosses,3-4 below,all,,,77.6,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+All bosses,3-4 below,strong,,,89.68,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+All bosses,3-4 below,neutral,,,83.21,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
+All bosses,3-4 below,weak,,,51.13,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured

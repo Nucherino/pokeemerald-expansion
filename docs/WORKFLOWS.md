@@ -36,7 +36,8 @@ After every build on the owner's PC, look at `git status`: its faulty RAM has cu
 | teams, moves, stats, levels | also `python3 agents/sim/check_sets.py`, a simulation of the fights touched, and delete `agents/results/sim.csv` |
 | `agents/mcp/harness.lua` | `uv run tests/play/check_harness.py`, then the smoke test |
 | `agents/mcp/play_tools.py`, `play/`, `mcp_server.py` | `uv run tests/play/check_play.py` and `uv run tests/play/check_server.py` |
-| documents, or anything moved or renamed | `python3 tests/docs_check.py` (every path a document names must exist), and the commands they name |
+| the calibration reports' scripts (`agents/sim/calibration/`) | `python3 -m unittest discover -s agents/sim/calibration/tests`, then `report.py` again and look at its pictures |
+| documents, or anything moved or renamed | `python3 tests/docs_check.py` (every path a document names must exist), `python3 agents/sim/calibration/check.py` (the committed calibration reports still say what their fights say), and the commands they name |
 
 **Never rebuild the ROM while a simulation, a story check or a player runs**: the emulators load it.
 
@@ -140,7 +141,12 @@ move's script. The printed line and the sheet's title say from which frame the m
   (`python3 agents/sim/bands.py agents/results/sim_*.csv`); for one file, `awk 'FNR>1||NR==1' agents/results/sim_*.csv`.
   Every boss but the rematches is about 10,400 battles a type with `both`; the bands alone read from
   `-n 60 --rerun 0 --weak 0`, about 2,400.
-- `python3 agents/sim/bands.py CSV…` reads results against the bands; `uv run agents/sim/boss_teams.py FIRE` shows the
+- Against the owner's bands (what each script says: `agents/sim/README.md`, "`calibration/`"):
+  `uv run agents/sim/calibration/report.py agents/results/sim_r5t_*.csv --out agents/results/calibration_r5t`, then
+  `python3 agents/sim/calibration/plan.py CSV… --machines 18` for what still needs fights,
+  `python3 agents/sim/calibration/compare.py BEFORE AFTER` after a change, and
+  `python3 agents/sim/calibration/real_levels.py` for how often real players meet each cell.
+- `python3 agents/sim/bands.py CSV…` reads results against the bands from before; `uv run agents/sim/boss_teams.py FIRE` shows the
   teams the game really builds; `python3 agents/sim/check_sets.py` lists boss moves a Pokémon can't learn.
 - A tuning round: `python3 agents/sim/gym_round.py ROUND.py` applies teams and swap pairs;
   `python3 agents/sim/gym_level.py CSV…` moves each Gym's team a level or two toward its target;

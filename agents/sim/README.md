@@ -53,3 +53,38 @@ four kinds of movesets, no effort values or friendship. The rival's and Wally's 
 
 Never while the ROM is being rebuilt. The targets are in `docs/DESIGN.md`, "Win targets"; the commands in
 `docs/WORKFLOWS.md`, "Balance".
+
+## `calibration/`: the results against the owner's bands
+
+The owner's targets of Dec 28 are a band for each of 27 cells (`targets.json`: matchup by the mentor's advice by the
+party's level against the boss's ace). `baseline_r5t_grid.csv` and `baseline_r5t_bosses.csv` are the owner's own
+tables: never changed, blanks stay blank. These scripts only read CSVs; no ROM and no emulator. `bands.py` above still
+reads the targets from before.
+
+| Script | What |
+|---|---|
+| `report.py CSV… --out DIR` | every cell (`report.csv`, `report.json`), `dashboard.csv`, the 27-cell tables for each boss (`TABLES.md`), what is out of band (`REPORT.md`), heatmaps and the difficulty curve (PNG, SVG). `uv run`; `--config HASH`, `--no-pictures` |
+| `matchup.py` | strong, neutral or weak for each boss and type, from the owner's grid; `?` marks the unsure ones |
+| `plan.py [CSV…] --machines M` | which cells still need fights to reach a verdict, as `sim.py` lines for M machines (`--limit 1000`) |
+| `compare.py BEFORE AFTER` | two runs cell by cell: rates, intervals, the change, better or worse; `--out DIR` |
+| `real_levels.py` | how often round 5's real players stood in each level step and held the mentor's Pokémon |
+| `check.py` | rates are wins over fights, intervals are Wilson's, no cell mixes configurations, the blanks are blank |
+
+`data.py` reads, `targets.py` holds the bands, `stats.py` the Wilson interval and the verdicts, `cells.py` counts,
+`pictures.py` draws, `writing.py` writes. Tests: `python3 -m unittest discover -s agents/sim/calibration/tests`.
+
+How to read a report (the last one: `agents/results/calibration_r5t/`):
+
+- **Source.** `historical` is the owner's tables, `measured` the files given to the run, `predicted` is kept for a
+  model and nothing makes it. The files of the `r5t` run are the ones the owner's tables were made from, so there
+  "now" and "then" are the same fights.
+- **Level.** A band belongs to a level step (`at`, `below_1_2`, `below_3_4`), which only a controlled run sets
+  (`mode`, `delta`). Other runs are "as players arrived": `on` is read as full advice, `off` as none, `played` and `-`
+  as "as played", and none of them has a band. A cell nothing fought says "not measured".
+- **Verdict.** `below`, `within` or `above` once the whole Wilson 95% interval is; until then "too few fights to say".
+  A draw is not a win.
+- **Pools.** All types of a matchup, all bosses: the same number of fights of each member (`left_out` counts the rest),
+  and no verdict while a member is missing. All types together has no band: bands are by matchup.
+- **Configurations.** Fights with different `config` values are never added: a cell fought twice is two rows. Files
+  without the column that hold the same cell are refused.
+- **Matchup unsure** (`?`): the owner's 50-fight interval reaches across the 10-point line.

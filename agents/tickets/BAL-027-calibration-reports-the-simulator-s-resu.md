@@ -2,7 +2,7 @@
 id: BAL-027
 team: balance
 title: Calibration reports: the simulator's results against the owner's bands
-status: approved
+status: review
 needs_owner: no
 size: normal
 seen: 1
@@ -49,3 +49,20 @@ missing column as "not measured", never as a value).
 Pictures are looked at before the report. Size: normal.
 
 ## Log
+
+**Built (coder, Dec 28), branch `claude/BAL-027`.** Scripts in `agents/sim/calibration/` (`agents/sim/README.md`, "`calibration/`");
+the report on the 18 `r5t` files in `agents/results/calibration_r5t/`. No game file, `sim.py`, target or baseline touched.
+
+- Checks: `python3 -m unittest discover -s agents/sim/calibration/tests` 17 passed; `check.py` 1 folder, 0 faults;
+  `tests/docs_check.py` 32 documents, 0 missing paths; pictures looked at. No ROM build (Python only).
+- Matchups from the grid: 94 strong (67 unsure), 199 neutral (143 unsure), 85 weak (54 unsure).
+- The `r5t` files are the run the owner's tables were made from (all 378 as-played cells equal), and none of their fights
+  is at a level against the ace: **no cell has a verdict yet**; all 27-cell tables say "not measured".
+- Not done: controlled runs are tested on made-up rows only (BAL-026 had pushed nothing yet). Check `plan.py`'s flags
+  (`--mode controlled`, `--advice full partial none`, `--delta`, `-n` as teams for each delta) against the real `sim.py`.
+- To settle with BAL-026: `config` must hash only what makes a fight (commit, ROM, shapes, mode, skill, seeds' scheme),
+  not `--types`, `--bosses` or `-n`; else pools across machines stay incomplete and top-ups cannot be added.
+- Choices to confirm: no band for all types together (bands are by matchup); a pool counts the same number of fights
+  of each type; "full" for a real player means the advised Pokémon with their TMs (no real team had that; 9% had all
+  the Pokémon).
+- Size of the job: 250 fights in every cell is 823,500 fights, about 25 hours on 18 machines at 0.5 battles a second.
