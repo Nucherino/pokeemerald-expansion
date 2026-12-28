@@ -2,13 +2,13 @@
 id: ANI-031
 team: animation
 title: Aura from Badge 6: Dark, Rock and Bug show only a few specks beside Fire or Flying
-status: approved
+status: review
 needs_owner: yes
 size: small
 seen: 1
 found_by: animation-lead
 evidence: "round 4 album: dark/front-11.png #3 and #4, rock/front-11.png #13 and #15 (player's side, Ever Grande, Badge 8)"
-tokens: 245723
+tokens: 415723
 ---
 
 ## What
