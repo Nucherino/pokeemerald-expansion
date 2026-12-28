@@ -31,7 +31,8 @@ done, and commit it with the work. The repository is public: no names, addresses
   The owner then asked why the simulator and the real games disagree (too high at Gyms 1 to 3, far too low from Juan
   on) and said: "Make the sim more closely aligned with the actual player runs both early and late game, maintain
   columns for both with and without the advice." That is **BAL-024**, with a senior coder on its own cloud machine
-  since 17:02 UTC (branch `claude/BAL-024`): measure the real teams from the saved games, make the simulator's teams
+  since 17:04 UTC (branch `claude/BAL-024`; at high effort and watched, on the owner's word: it reports at three
+  checkpoints, and the orchestrator reads its work every 25 minutes and steers): measure the real teams from the saved games, make the simulator's teams
   and player like them, validate against `bosses_r5b.md`. After review: merge into `dev`, run the 18 machines again,
   bring the owner the new table. **Then the owner gives new bands. No level changes before them.**
   The whole check set runs on `dev` at `89fb95ae2c` (four cloud machines, 16:52 UTC) for BAL-023, TLS-087 and BUG-017;
