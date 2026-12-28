@@ -5086,7 +5086,7 @@ TEST("Monotype: both own Pokemon have an aura in a double battle, no foe, no par
 }
 
 // ANI-031, the owner's pick: beside the others, Dark's six little clouds and Rock's seven stones read as specks. Behind
-// a Charizard they drew 372 and 236 pixels; the smoke bank draws 2113, the two rows of stones 395.
+// a Charizard they drew 372 and 236 pixels; the smoke band draws about 1460, the two rows of stones 395.
 TEST("Monotype: Dark's aura is a bank of smoke and Rock's has a second row of stones")
 {
     u32 dark, rock;
@@ -5096,8 +5096,36 @@ TEST("Monotype: Dark's aura is a bank of smoke and Rock's has a second row of st
     dark = AuraPixels(TYPE_DARK, SPECIES_CHARIZARD);
     rock = AuraPixels(TYPE_ROCK, SPECIES_CHARIZARD);
     EndAuraTest();
-    EXPECT_GE(dark, 1200);
+    EXPECT_GE(dark, 900);
     EXPECT_GE(rock, 320);
+}
+
+// ANI-032: the pieces that only drifted change shape as they go. How many different pictures one turn of every movement
+// (240 frames) draws; without the movements: Flying 3, Poison 3, Rock 3, Water 2. Dark's two clouds already differed
+// one from the other, so curling adds no picture: only the eye sees it.
+TEST("Monotype: the aura's drifting pieces change shape as they go: ripples, venom, tumbling stones, wobbling drops")
+{
+    static const u8 types[] = {TYPE_FLYING, TYPE_POISON, TYPE_ROCK, TYPE_WATER};
+    u32 i, id, drawn[ARRAY_COUNT(types)] = {0};
+
+    StartAuraTest();
+    SetBadges(6);
+    for (i = 0; i < ARRAY_COUNT(types); i++)
+    {
+        VarSet(VAR_MONOTYPE, types[i]);
+        ResetSpriteData();
+        PutAuraMon(B_BATTLER_0, SPECIES_CHARIZARD);
+        gMonotypeAuraPictures = 0;
+        RunAura(80 + 240);
+        for (id = 0; id < 64; id++)
+            drawn[i] += (gMonotypeAuraPictures >> id) & 1;
+        MonotypeAuraLetGo();
+    }
+    EndAuraTest();
+    EXPECT_EQ(drawn[0], 5); // a small streak, and two that ripple
+    EXPECT_EQ(drawn[1], 4); // a stinger up, one up-left, one sideways, and the drop
+    EXPECT_EQ(drawn[2], 6); // three stones, each both ways up
+    EXPECT_EQ(drawn[3], 4); // two drops, each squashed too
 }
 
 TEST("Monotype: the aura finds its room when the free sprite tiles are in pieces, and still leaves some")

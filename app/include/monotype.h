@@ -147,6 +147,9 @@ void MonotypeAuraStart(enum BattlerId battler, u32 rimIndex, u16 color, const vo
 void MonotypeAuraUpdate(void);
 void MonotypeAuraLetGo(void); // gives its sprites, tiles and palette back; it returns when the field is quiet
 void MonotypeAuraEnd(void);
+#if TESTING
+extern u64 gMonotypeAuraPictures; // a bit for each small picture drawn
+#endif
 // monotype/mega_anim.c
 u32 GetMonotypeMessageWindow(u32 stringId); // for the message in gDisplayedStringBattle: the box, and whether it stands there at once
 // monotype/tm_facts.c

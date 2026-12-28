@@ -50,10 +50,14 @@ PICTURES = {
     "WIND_CURL": "..........cccc.. ..cccccccc.aaac. ccaaaaaaaac..cac .cccccccccaccac. ...........ccc..",
     "WIND_LONG": "...cccccccc. ccaaaaaaaaac .cccbbbbbcc. ....ccccc...",
     "WIND_SMALL": "..ccccc. ccaaaaac ..ccccc.",
+    # ANI-032: the two streaks rippling, their tails down
+    "WIND_CURL_RIPPLE": "..........cccc.. .....ccccc.aaac. ..cccaaaaac..cac ccaaacccccaccac. .ccc.......ccc..",
+    "WIND_LONG_RIPPLE": ".......cccc. ...cccaaaaac ccaaabbbbcc. .ccccccc....",
     # Poison: stingers up, up-left and left; mirrored for the other side
     "STING_UP": "..c.. ..a.. .cac. .cac. .cbc. cbbbc cbbbc .ccc.",
     "STING_DIAGONAL": "c....... .a...... ..aac... ..caac.. ...cbbc. ...cbbbc ....cbbc .....cc.",
     "STING_SIDE": "......cc. ...cccbbc caaaabbbc ...cccbbc ......cc.",
+    "VENOM": ".cc. caac caac .cc.",  # ANI-032: the drop that leaves a stinger's tip
     # Ground: rising dust
     "DUST_SMALL": "...b.b... ..babab.. .baaaaab. babaaabab .b.bbb.b. ..c...c..",
     "DUST_CLOUD": "....b.b.b.... ..bbababab... .baaaaaaaabb. babaaabaaaaab .baabbbaaaab. b.bbbbbbbbb.b .b.b.b.b.b.b. ..c...c...c..",
@@ -62,6 +66,10 @@ PICTURES = {
     "STONE_LARGE": "...cccc.. ..caaaac. .caaaabbc caaabbbbc cabbbbbbc cbbbcbbbc .cbbbcbc. ..cccccc.",
     "STONE": "..ccc.. .caaac. caaabbc cabbbbc cbbbbc. .cccc..",
     "STONE_SMALL": ".cc. caac cbbc .cc.",
+    # ANI-032: the same three tumbled, in the same order
+    "STONE_LARGE_TURNED": "..cccc.. .caaacc. caaaaabc caaabbbc caabbbbc cabbcbbc cbbbbcbc .cbbbbc. ..cccc..",
+    "STONE_TURNED": ".ccc.. caaac. caabbc cabcbc cbbbbc .cbbc. ..cc..",
+    "STONE_SMALL_TURNED": ".c.. cac. cabc .cc.",
     # Bug: butterflies, wings open and shut
     "BUTTERFLY_OPEN": "...c.....c... ....c...c.... .ccc.c.c.ccc. cbbbc.c.cbbbc cbaabcccbaabc cbaabcccbaabc .cbbbbcbbbbc. "
                       "..cccbcbccc.. ..cbbbcbbbc.. ..cbabcbabc.. ...cc...cc...",
@@ -73,6 +81,9 @@ PICTURES = {
     # Water: rising drops
     "DROP": "...c... ...c... ..cbc.. .cbbbc. cbabbbc cbabbbc cbbbbbc .cbbbc. ..ccc..",
     "DROP_SMALL": "..c.. .cbc. cbabc cbbbc .ccc.",
+    # ANI-032: the two drops squashed, as they wobble on the way up
+    "DROP_WOBBLE": "....c.... ...cbc... .ccbbbcc. cbabbbbbc cbaabbbbc .cbbbbbc. ..ccccc..",
+    "DROP_SMALL_WOBBLE": "...c... .ccbcc. cbabbbc .ccccc.",
     # Grass: drifting leaves
     "LEAF_UP": ".....ccc ...ccaac ..caaabc .caabbac caabbbc. cabbbc.. cbbcc... c.......",
     "LEAF_FLAT": "........ ..ccccc. .caaaaac cabbbbbc cccccccc .cbbbbc. ..cccc.. ........",
@@ -90,8 +101,8 @@ PICTURES = {
     "SCALE_EDGE": "..c.. .cac. cabac cbabc cbbbc .cbc. .cbc. ..c..",
     "SCALE_TILTED": "...cccc ..caabc .cabbac cabbbac cbbabc. cbbbbc. cbbcc.. ccc....",
     # Dark: little clouds
-    "CLOUD": "....aaa..... ..aabbbaa... .abbbbbbbaa. abbccbbbbbba abbbbbccbbbb cbbbbbbbbbbc .cccbbbcccc. ....ccc.....",
-    "CLOUD_TWO": "...aa....... ..abba.aaa.. .abbbbabbba. abbbccbbbbba abbbbbbbccbb cbbbbbbbbbbc .ccbbbcbbbc. ...ccc.ccc..",
+    "CLOUD": "...aaa... .aabbbaa. abbccbbba abbbbccbb cbbbbbbbc .ccbbbcc.",
+    "CLOUD_TWO": ".aaa..... abbbaaa.. abccbbbaa abbbbbccb cbbbbbbbc .ccc.ccc.",
     "CLOUD_SMALL": ".aaa. abbba abcbb cbbbc .ccc.",
     # Fairy: stars and hearts
     "STAR": "....c.... ...cac... ...cac... .cccbccc. caabaabac .cccbccc. ...cac... ...cac... ....c....",

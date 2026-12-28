@@ -2,7 +2,7 @@
 id: ANI-032
 team: animation
 title: Every type's aura moves a little: flames flicker, wings flap
-status: building
+status: review
 needs_owner: no
 size: normal
 seen: 1

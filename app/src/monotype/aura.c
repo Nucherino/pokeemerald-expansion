@@ -90,6 +90,9 @@ static EWRAM_DATA u16 sClock = 0;
 static EWRAM_DATA u16 sDrawTime = 0; // the clock when the picture was begun
 static EWRAM_DATA u8 sPending = 0; // whose picture is on the canvas and not in its tiles yet: 1 left, 2 right
 static EWRAM_DATA bool8 sHalfDrawn = FALSE; // and half of it is still to come
+#if TESTING
+EWRAM_DATA u64 gMonotypeAuraPictures = 0; // the pieces change shape as they move: the tests see which were drawn
+#endif
 
 static void SpriteCB_Aura(struct Sprite *sprite)
 {
@@ -314,6 +317,9 @@ static void PutPicture(const struct Aura *aura, enum AuraPictureId id, s32 x, s3
     s32 screen = gSprites[aura->spriteId].x - CANVAS_WIDTH / 2; // the canvas' left edge there
     u32 i, j;
 
+#if TESTING
+    gMonotypeAuraPictures |= 1ull << id;
+#endif
     left = max(left, max(0, -screen));
     left = min(left, CANVAS_WIDTH - picture->width);
     top = max(top, 0);
@@ -623,20 +629,21 @@ static void DrawElectric(const struct Aura *aura, s32 down, u32 size, u32 time)
     PutEdge(FALSE);
 }
 
-// Dark: a bank of black smoke along the whole outline, its bumps lit from above, and little clouds rising off it.
+// Dark: a band of black smoke hugging the whole outline, about as deep as Fire's flames are tall, its bumps lit from
+// above, and a few small clouds rising off it.
 HOT static void DrawSmoke(const struct Aura *aura, s32 down, u32 size, u32 full, u32 time)
 {
     s32 turn = time * 256 / 120, k;
     u32 thick = Scale(128 + full / 2, size); // in a double battle not so much smaller: the puffs stay one bank
     u32 x, y;
 
-    for (k = 0; k < AURA_POINTS; k += 2)
+    for (k = 0; k < AURA_POINTS; k++)
     {
         const struct AuraPoint *point = &aura->points[k];
-        s32 radius = Scale(14 + Scale(13, abs(Wave(k * 21 - turn / 2))), thick); // quarters of a pixel
-        s32 atY = max(down + point->y + (point->ny * 3 >> 7), radius / 4 + 1); // under the health box: lower, not cut off
+        s32 radius = Scale(9 + Scale(9, abs(Wave(k * 32 - turn / 2))), thick); // quarters of a pixel
+        s32 atY = max(down + point->y + (point->ny * 2 >> 7) - 1, radius / 4 + 1); // under the health box: lower, not cut off
 
-        PutDisc(CANVAS_LEFT + point->x + (point->nx * 3 >> 7), atY, radius, INK_MIDDLE);
+        PutDisc(CANVAS_LEFT + point->x + (point->nx * 2 >> 7), atY, radius, INK_MIDDLE);
     }
     for (y = 2; y < CANVAS_HEIGHT; y++) // the light on top: what has nothing two pixels above it
     {
@@ -644,13 +651,14 @@ HOT static void DrawSmoke(const struct Aura *aura, s32 down, u32 size, u32 full,
             sCanvas[INK_LIGHT][y][x] = sCanvas[INK_MIDDLE][y][x] & ~sCanvas[INK_MIDDLE][y - 2][x];
     }
     PutEdge(FALSE);
-    for (k = 0; k < 6 && aura->growth == AURA_FULL; k++)
+    for (k = 0; k < 4 && aura->growth == AURA_FULL; k++)
     {
-        const struct AuraPoint *point = &aura->points[3 + k * 8];
-        s32 p = (turn / 2 + k * 110) & 0xFF, out = PX(8) + Scale(PX(5), p);
+        const struct AuraPoint *point = &aura->points[6 + k * 12];
+        s32 p = (turn / 2 + k * 110) & 0xFF, out = PX(4) + Scale(PX(5), p);
 
-        PutPicture(aura, p > 190 ? AURA_CLOUD_SMALL : AURA_CLOUD + k % 2, PX(CANVAS_LEFT + point->x) + (point->nx * out >> 7),
-                   PX(down + point->y) + (point->ny * out >> 7) - Scale(PX(5), p), k % 2);
+        PutPicture(aura, p > 190 ? AURA_CLOUD_SMALL : AURA_CLOUD + (time + k * 23) / 30 % 2, // they curl on the way
+                   PX(CANVAS_LEFT + point->x) + (point->nx * out >> 7) + Scale(PX(2), Wave(p * 2 + k * 43)),
+                   PX(down + point->y) + (point->ny * out >> 7) - Scale(PX(4), p), k % 2);
     }
 }
 
@@ -699,7 +707,10 @@ static void DrawBit(const struct Aura *aura, const struct AuraPoint *point, s32 
     case TYPE_FLYING:
         p = (fast + i * 95) & 0xFF;
         picture = p < 38 || p > 218 ? AURA_WIND_SMALL : AURA_WIND_CURL + i % 2;
+        if (picture != AURA_WIND_SMALL && (time + i * 13) / 30 % 2) // and ripples
+            picture += AURA_WIND_CURL_RIPPLE - AURA_WIND_CURL;
         x = PX(8) - Scale(PX(16), p); // the air blows past, toward the back
+        y = Scale(PX(1.5), Wave(fast + i * 64));
         break;
     case TYPE_POISON:
         if (-point->ny * 100 > abs(point->nx) * 225)
@@ -720,6 +731,8 @@ static void DrawBit(const struct Aura *aura, const struct AuraPoint *point, s32 
         break;
     case TYPE_ROCK:
         picture = sStones[i % ARRAY_COUNT(sStones)];
+        if ((time + i * 17) / 30 % 2) // they tumble
+            picture += AURA_STONE_LARGE_TURNED - AURA_STONE_LARGE;
         if (i % 2 == 0)
             out += PX(2);
         y = Scale(PX(3), Wave(slow + i * 95));
@@ -740,6 +753,8 @@ static void DrawBit(const struct Aura *aura, const struct AuraPoint *point, s32 
     case TYPE_WATER:
         p = (fast + i * 110) & 0xFF;
         picture = i % 2 || p < 31 || p > 220 ? AURA_DROP_SMALL : AURA_DROP;
+        if ((time + i * 17) / 24 % 2) // they wobble
+            picture += AURA_DROP_WOBBLE - AURA_DROP;
         y = PX(5) - Scale(PX(11), p);
         break;
     case TYPE_GRASS:
@@ -786,6 +801,16 @@ static void DrawBit(const struct Aura *aura, const struct AuraPoint *point, s32 
     out = Scale(out, 128 + size / 2);
     PutPicture(aura, picture, PX(CANVAS_LEFT + point->x) + (point->nx * out >> 7) + x,
                PX(down + point->y) + (point->ny * out >> 7) + y, mirrored);
+    if (aura->type == TYPE_POISON) // venom drips: from the tip outward, and falls
+    {
+        p = (fast + i * 73) & 0xFF;
+        if (p < 160)
+        {
+            out += PX(4) + Scale(PX(5), p);
+            PutPicture(aura, AURA_VENOM, PX(CANVAS_LEFT + point->x) + (point->nx * out >> 7),
+                       PX(down + point->y) + (point->ny * out >> 7) + Scale(PX(7), Scale(p, p)), FALSE);
+        }
+    }
 }
 
 // The outermost pixel of a row of the Pokemon's picture, as a place for a small picture.
