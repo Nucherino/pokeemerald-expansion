@@ -5,10 +5,21 @@ done, and commit it with the work. The repository is public: no names, addresses
 
 
 **Now (Dec 28): after 1.0, the owner plays it and steers. Read this block first, then the Dec 27 block.**
-- `dev` is ahead of `master`. In `dev`, in review until the tool check passes with all of them together (TLS-086, a
-  senior coder): the play testers' tool fixes TLS-068, 075 to 084, and the summary screen's stray words (UI-029, a
-  game fix: 1.0 ships with the fault). `dev` goes to `master` when the whole check set has passed; the owner makes
-  the next release themselves when they are ready (do not ask about 1.0.1).
+- **Running (started Dec 28, 04:35 UTC): the fifth round, tag `r5e`**, on `dev` at `75438dd7f4` (TXT-032 and TXT-033
+  merged; unit tests 131 of 131 here). One cloud machine a type, three starters each, the small model at high effort,
+  explorers, branches `claude/r5e-TYPE`, holds 0.85 of the five-hour window and 0.80 of the week (as round 4). Fifteen
+  machines started at once with four check machines (the whole check set on that commit, by the cloud check pattern);
+  Dragon, Dark and Fairy start when the check machines are archived (about 19 sessions run at one time). The games
+  were started beside the checks to gain half an hour: a fault of the game that the checks find means the games are
+  stopped and started again on the fix. Collect with `python3 agents/players/bosses.py r5e`. A machine sends a
+  message only when something is broken or its games wait for the plan's window.
+- `dev` is ahead of `master`: the tool fixes TLS-068 and 075 to 086, UI-029, BAL-022, TXT-031, and TXT-032 and
+  TXT-033 in review until the check machines report. `dev` goes to `master` when the whole check set has passed; the
+  owner makes the next release themselves when they are ready (do not ask about 1.0.1).
+- For the owner in the morning: the mentor's advice table with TM prices, the Next Step list and the pictures (the
+  coders wrote them to the scratchpad: put them in the report), and new wording for the showcase, which is wrong in
+  three places once this is on `master` ("earns double experience", "Your mentor brings a TM for each", "your mentor
+  hands you a TM for that Gym"): the showcase's wording is the owner's.
 - The owner's decisions from their own play (Dec 28), each a ticket:
   - BAL-022: no early experience boost at all (the opening felt too easy). Scaled experience and the Exp. Share stay.
   - TXT-031: Birch introduces the mentor in the lab; the Mentor entry says who they are; the Three Trials entry is
