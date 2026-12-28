@@ -140,7 +140,16 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   that won over 90%.
 - **The rival and Wally** are built from the tables a player of their type catches from
   (`app/src/monotype/teams.c`), with per-type level shifts. **The League** has pairs and per-type level shifts too.
-- **Win targets:** first tries won by real players, for a type with a good / even / bad
+- **Win targets (the owner, Dec 28): a band for each of 27 cells**, in `agents/sim/calibration/targets.json`: the
+  matchup (strong, neutral, weak: a type 10 points or more above, within 9 of, or 10 or more below that boss's rate
+  over all types) by the mentor's advice (all of it, some, none) by the party's median level against the boss's
+  highest (at it, 1 to 2 below, 3 to 4 below). The corners: 95 to 100% for strong, all advice, at the level; 0 to 10%
+  for weak, no advice, 3 to 4 below. A neutral team at the level: 88 to 95 with all advice, 78 to 88 with some, 60 to
+  75 with none. They are bands to land in, not numbers to hit, and only measured fights count; a boss is moved
+  toward them by what the game really does (what can be caught, the advice, the boss's team, how it plays, how
+  levels come), never by a hidden thumb on the scale. No boss is changed before its cells are measured (BAL-026,
+  BAL-027). The paragraph below is the targets before these, kept until the new measurements replace it.
+- **Win targets before Dec 28:** first tries won by real players, for a type with a good / even / bad
   matchup. Gyms 1 to 3 as they were (81 to 91%), one level up for the types the Leader beats; Gyms 4 to 6 75 / 65 / 50; Gyms 7 and 8
   70 / 55 / 40; each Elite Four fight about 80, Wallace 70 to 75 (the Champion is a little harder); the rival and Wally
   in the same band; Magma, Aqua and route trainers easier. A little grinding in particular spots is meant, not everywhere. The sim's teams

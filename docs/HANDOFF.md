@@ -34,7 +34,19 @@ done, and commit it with the work. The repository is public: no names, addresses
   so the page's stale lines are corrected and the showcase is updated: the mentor names Pokémon and TMs before each
   Gym and hands a TM over only after a loss, and experience is Emerald's (no early boost). ANI-031 was never drawn
   for them: a coder is drawing three options each for Dark, Rock and Bug on branch `claude/ANI-031` (pictures to the
-  scratchpad, nothing lands before the owner picks). Still waited for: the new bands.
+  scratchpad, nothing lands before the owner picks).
+- **The owner's new bands came (Dec 28, about 21:40 UTC)** as a long brief: 27 bands (matchup by advice by level
+  against the ace), fights measured in the game's engine at 250 and then 1,000 a cell, Wilson intervals, saved and
+  repeatable runs, five levers to test one at a time (what can be caught, the advice, the boss's team, how it plays,
+  how levels come), reports and heatmaps, and "do not apply changes silently". Saved as given in
+  `agents/sim/calibration/` (`targets.json`, `baseline_r5t_grid.csv`, `baseline_r5t_bosses.csv`; the grid's All
+  Types column equals As Played on all 21 bosses) and in `docs/DESIGN.md`, "Win targets". Two tickets, each on its
+  own cloud machine: **BAL-026** (senior coder, medium effort: the simulator places a team at a level against the
+  ace and fights full, partial and no advice, with carried advice away from the Gyms and a saved configuration for
+  each run) and **BAL-027** (coder: the reports against the bands). Next, in order: review and merge both; an
+  exploratory run of 250 fights a cell on the 18 machines; top up to 1,000 where a verdict is not yet sure; the
+  report to the owner; then the lever tests (a third ticket, not written yet). **No boss, wild list, advice or
+  experience changes without the owner's yes to a named proposal.**
 - **The fifth round runs (tag `r5b`), on the owner's word of Dec 28, 11:45 UTC** ("run the 54 explorer games now",
   to the question that named the weekly mark 0.90). 18 cloud machines, one a type, started 11:49 UTC on `master` at
   `1cb32aea80`: three starters each, the small model at high effort, explorers, branches `claude/r5b-TYPE`, holds

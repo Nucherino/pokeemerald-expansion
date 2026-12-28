@@ -2,6 +2,13 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
+## Approved (2)
+
+| Ticket | Team | Title | Seen | Size | Owner |
+|---|---|---|---|---|---|
+| [BAL-026](BAL-026-simulator-every-boss-by-level-against-th.md) | balance | Simulator: every boss by level against the ace and by full, partial or no advice | 1 | hard |  |
+| [BAL-027](BAL-027-calibration-reports-the-simulator-s-resu.md) | balance | Calibration reports: the simulator's results against the owner's bands | 1 | normal |  |
+
 ## Open (1)
 
 | Ticket | Team | Title | Seen | Size | Owner |
