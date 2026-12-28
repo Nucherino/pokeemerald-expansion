@@ -2,18 +2,23 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
+## Review (1)
+
+| Ticket | Team | Title | Seen | Size | Owner |
+|---|---|---|---|---|---|
+| [BAL-025](BAL-025-the-rival-and-wally-heal-the-team-before.md) | balance | The rival and Wally heal the team before every fight | 1 | small |  |
+
 ## Approved (1)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [BAL-024](BAL-024-the-simulator-s-teams-and-player-match-t.md) | balance | The simulator's teams and player match the real games, early and late | 1 | hard |  |
 
-## Open (2)
+## Open (1)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [ANI-031](ANI-031-aura-from-badge-6-dark-rock-and-bug-show.md) | animation | Aura from Badge 6: Dark, Rock and Bug show only a few specks beside Fire or Flying | 1 | small | **yes** |
-| [BAL-025](BAL-025-the-rival-and-wally-heal-the-team-before.md) | balance | The rival and Wally heal the team before every fight | 1 | small |  |
 
 ## Done (216)
 

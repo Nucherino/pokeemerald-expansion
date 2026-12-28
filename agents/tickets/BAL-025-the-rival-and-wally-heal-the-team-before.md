@@ -2,7 +2,7 @@
 id: BAL-025
 team: balance
 title: The rival and Wally heal the team before every fight
-status: building
+status: review
 needs_owner: no
 size: small
 seen: 1
@@ -33,3 +33,4 @@ after other trainers: Route 110's rival at 79% HP on average (`agents/results/re
 
 
 ## Log
+- Dec 28: built by the orchestrator. `make -j4` ok; story check FIRE GRASS PSYCHIC, 3 of 3 clean in 1038s (every rival and Wally fight entered at 1 HP and begun healed); smoke run after it. Not run against the build without the change: the same step has guarded Route 119's heal since BAL-021. Whole check set before `master`.
