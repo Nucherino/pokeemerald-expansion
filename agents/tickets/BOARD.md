@@ -9,11 +9,12 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-023](BAL-023-the-simulator-s-player-team-is-what-the.md) | balance | The simulator's player team is what the mentor advises: the Pokemon named for that Gym, with an advised TM, at the levels the 54 explorer games arrive with | 1 | normal |  |
 | [TLS-087](TLS-087-story-check-the-credits-step-fails-by-ch.md) | tools | Story check: the credits step fails by chance when the game's clock passes midnight | 1 | small |  |
 
-## Open (1)
+## Open (2)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [ANI-031](ANI-031-aura-from-badge-6-dark-rock-and-bug-show.md) | animation | Aura from Badge 6: Dark, Rock and Bug show only a few specks beside Fire or Flying | 1 | small | **yes** |
+| [BUG-017](BUG-017-a-battle-freezes-on-the-opposing-whiscas.md) | bugs | A battle freezes on "The opposing Whiscash used Amnesia!" (Seafloor Cavern, Shelly; Electric game 0 of round 5) | 1 | hard |  |
 
 ## Done (213)
 
