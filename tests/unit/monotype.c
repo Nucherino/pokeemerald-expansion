@@ -1037,6 +1037,35 @@ TEST("Monotype: the mentor's scenes play in order, each once its badges are won"
     VarSet(VAR_MONOTYPE_MENTOR, 0);
 }
 
+// The owner, playing 1.0: the log named a mentor and THREE TRIALS that nobody had spoken of (TXT-031).
+TEST("Monotype: the quest log says who the mentor is until they are met, and lists the trials from the first one on")
+{
+    u32 i;
+
+    VarSet(VAR_MONOTYPE, TYPE_FIRE);
+    VarSet(VAR_MONOTYPE_MENTOR, 0);
+    VarSet(VAR_MONOTYPE_TRIALS, 0);
+    for (i = 0; i < NUM_BADGES; i++)
+        FlagClear(FLAG_BADGE01_GET + i);
+    EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_MENTOR), 1);
+    EXPECT_EQ(StringCompareN(gStringVar4, COMPOUND_STRING("BLAINE has trained FIRE"), 23), 0);
+    EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_TRIALS), 0);
+    FlagSet(FLAG_BADGE01_GET);
+    FlagSet(FLAG_BADGE02_GET);
+    EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_TRIALS), 0);
+    VarSet(VAR_MONOTYPE_MENTOR, 2);
+    EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_MENTOR), 1);
+    EXPECT_EQ(StringCompareN(gStringVar4, COMPOUND_STRING("BLAINE is waiting"), 17), 0);
+    FlagSet(FLAG_BADGE03_GET); // the first trial opens, and the mentor phones
+    EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_TRIALS), 1);
+    VarSet(VAR_MONOTYPE_TRIALS, 1); // passed: the entry stays while the next one waits for its Badges
+    EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_TRIALS), 1);
+    for (i = 0; i < NUM_BADGES; i++)
+        FlagClear(FLAG_BADGE01_GET + i);
+    VarSet(VAR_MONOTYPE_MENTOR, 0);
+    VarSet(VAR_MONOTYPE_TRIALS, 0);
+}
+
 // A player who walks past visits (agents, Dec 24: the first Badge's talk with eight) gets the latest one the Badges have
 // opened, after the gifts of those passed.
 TEST("Monotype: the mentor skips the visits the player walked past and still owes their gifts")
@@ -1583,6 +1612,8 @@ TEST("Monotype: every quest log entry fits the message box, in every state")
 
                     if (quest == QUEST_DEN && badges < 3)
                         EXPECT_EQ(state, 0); // the den opens with the third badge
+                    else if (quest == QUEST_TRIALS && badges < 3 && i != 2)
+                        EXPECT_EQ(state, 0); // no trial yet, and none passed
                     else if (quest == QUEST_LEGENDS && badges < NUM_BADGES)
                         EXPECT_EQ(state, 0); // the legendary spots open with the eighth
                     else if (i == 2 && quest != QUEST_STORY)

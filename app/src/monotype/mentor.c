@@ -718,6 +718,11 @@ u32 BufferMonotypeQuestEntry(u32 quest)
         {
             StringCopy(gStringVar2, sMentorTowns[scene]);
             text = COMPOUND_STRING("{STR_VAR_1} is waiting for you.\nPOKéMON CENTER, {STR_VAR_2}.");
+            if (VarGet(VAR_MONOTYPE_MENTOR) == 0) // not met yet: who they are, as PROF. BIRCH told it in the LAB
+            {
+                BufferMonotypeCapitals(gStringVar3, gTypesInfo[type].name);
+                text = COMPOUND_STRING("{STR_VAR_1} has trained {STR_VAR_3}\nPOKéMON for a lifetime.\lPROF. BIRCH's friend waits in\l{STR_VAR_2}'s\lPOKéMON CENTER.");
+            }
         }
         else
         {
@@ -730,7 +735,9 @@ u32 BufferMonotypeQuestEntry(u32 quest)
         TitleCase(gStringVar1);
         return state;
     case QUEST_TRIALS:
-        if (type >= NUMBER_OF_MON_TYPES || sMentors[type].name == NULL)
+        // Not listed until the first trial opens: the mentor phones then, and nobody speaks of trials before (TXT-031).
+        if (type >= NUMBER_OF_MON_TYPES || sMentors[type].name == NULL
+         || (trials == 0 && !GetMonotypeOpenTrial(&map, &species)))
             return QUEST_HIDDEN;
         StringCopy(gStringVar1, COMPOUND_STRING("Three Trials"));
         if (trials >= 3)

@@ -218,6 +218,7 @@ class Run:
         self.losing = False  # the next fight is to be lost
         self.strike = STRUGGLE  # the sturdy lead's move
         self.heard, self.vs = [], False  # the texts of the last battle; was the VS screen up before it
+        self.birch_said = ""             # Prof. Birch's words about the mentor, in the lab
         info = self.emu.symbols["gMonotypeHarnessInfo"] - gba.ROM_START
         self.warp_destination = WARP_DESTINATION
         (self.vars_at, self.flags_at, self.badge_flag, self.object_size, self.coords_at,
@@ -418,7 +419,12 @@ class Run:
             if self.screen() == "CB2_Overworld":
                 break
             self.press("B", hold=2, release=20)
-        self.press("A", 60, release=50); self.press("B", 8, release=50)                 # his speech; B closes a repeat
+        for _ in range(60):                                                            # his speech
+            self.press("A", release=50)
+            said = self.emu.read(self.emu.symbols["gStringVar4"], 300).split(b"\xff")[0]
+            if "friendofmine" in squash(decode(said)):  # Birch names the mentor (TXT-031): kept for mentor_introduced
+                self.birch_said = decode(said)
+        self.press("B", 8, release=50)                                                 # B closes a repeat
         # The type's legendary at Lv91, to the front of the party.
         number = SPECIES_IDS[LEGENDARIES[self.type]] - 1
         self.shot("setup-lab", keep=False)
@@ -458,6 +464,13 @@ class Run:
         self.press("B", 6, release=40)
         if self.var(VAR_MONOTYPE_MENTOR) != scene + 1:
             self.problems.append(f"mentor scene {scene + 1}: the scene did not finish (variable is {self.var(VAR_MONOTYPE_MENTOR)})")
+
+    def mentor_introduced(self) -> None:
+        """TXT-031: in the lab, with the starter, Prof. Birch says who the mentor is and where they wait."""
+        said = squash(self.birch_said)
+        wanted = [f"friendofmine{squash(MENTOR_NAMES[self.type])}", f"{squash(self.type)}types", "oldaletown"]
+        if not all(words in said for words in wanted):
+            self.problems.append(f"lab: Prof. Birch did not introduce the mentor, he said {self.birch_said!r}")
 
     def late_mentor(self) -> None:
         """All eight Badges and no visit made: the mentor is at the last Center, with the passed visits' gifts."""
@@ -1768,6 +1781,7 @@ def run(type_name: str, functions, move_power, scenes: str) -> list[str]:
             case = Run(type_name, functions, move_power)
             case.start()
         if "m" in scenes:
+            case.mentor_introduced()
             for scene in range(6):
                 case.mentor_scene(scene)
             case.late_mentor()

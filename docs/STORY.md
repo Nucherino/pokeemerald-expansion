@@ -24,7 +24,9 @@ all of it for the 18 types (scene letters in brackets below).
 1. **New game.** Birch's speech asks for the type (18 choices) after the name. [n]
 2. **Littleroot.** As Emerald. On a New Game+ the player steps off the truck with the clock set and the house
    tour, clock and TV scenes skipped. [n]
-3. **Route 101.** Birch's bag holds three starters of the type.
+3. **Route 101.** Birch's bag holds three starters of the type. Back in the LAB, after he sends the player to the
+   rival, Birch introduces the mentor (on a New Game+ too): a friend of his who has trained the type all their life
+   and will be waiting in Oldale's Center. Until the first meeting the quest log's Mentor entry says the same. [m]
 4. **Route 103, rival fight 1.** A lesson: the rival's starter holds back its super effective attacks, and it is one or
    two levels under yours (Lv3 to 5, by type) where the test players lost most. [r]
 5. **Oldale Center, mentor scene 1.** Gift: an early same-type TM. [m]
@@ -71,7 +73,8 @@ all of it for the 18 types (scene letters in brackets below).
     villain's speech is rewritten: wrong but sincere. [m b]
 12. **Route 110, rival fight 3.** From here the rival uses TM moves and items. **Mauville:** Wally's fight (his
     team is the player's type); a type quest in the Center. [r p]
-13. **Badge 3 (Wattson).** Fly works from this Badge (Emerald: Badge 6). The mentor phones: the first trial. The
+13. **Badge 3 (Wattson).** Fly works from this Badge (Emerald: Badge 6). The mentor phones: the first trial, and
+    nobody speaks of trials before this (the quest log's Three Trials entry appears when the trial opens). The
     Totem Den opens, a clearing behind the gap in the trees at Route 118's west end (a daily totem of the type in a
     ring of flowers; the mentor near the entrance does Hyper Training for Bottle Caps). [t x]
 14. **The three trials** (after Badges 3, 5 and 7; needed for the Sky Pillar). Each is a guardian Pokémon of the

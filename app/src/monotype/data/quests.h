@@ -3,7 +3,7 @@
 // No script reads or writes this file (the players' tools find the story goals in the built ROM).
 
 // --- The quest log (QUESTS in the start menu; data/scripts/monotype_quests.inc lists the entries) ---
-// Story goal, mentor and trials are always there. A side quest is added when its NPC asks (`startquest` in their
+// Story goal and mentor are always there, the trials from the first one on. A side quest is added when its NPC asks (`startquest` in their
 // script sets its start flag and says so), and is done when the game's own flag for the reward is set.
 // Titles are written like item names; the texts follow the dialogue's style (names in capitals).
 static const u8 *const sStoryGoals[NUM_BADGES + 1] =
