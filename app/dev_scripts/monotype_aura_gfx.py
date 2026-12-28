@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Monotype (UI-027): the art of the aura behind the player's own Pokemon from Badge 6 on (src/monotype/aura.c).
 Writes src/monotype/data/aura_gfx.h: the small pictures, the three colours of each type, and the number tables of the
-three auras that follow the outline (Fire, Ghost, Electric). The look was the owner's pick, from drawings.
+three auras that follow the outline (Fire, Ghost, Electric). Dark's smoke (ANI-031) rises with the little clouds here.
+The look was the owner's pick, from drawings.
 Run from the repo root: python3 app/dev_scripts/monotype_aura_gfx.py     (no packages needed)
 --show prints every picture as text and writes nothing.
 

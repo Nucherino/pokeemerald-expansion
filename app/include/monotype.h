@@ -134,9 +134,10 @@ enum MonotypeAuraStage
 enum MonotypeAuraEffect
 {
     MONOTYPE_AURA_BITS,   // small pictures round the upper outline: leaves, drops, stones...
-    MONOTYPE_AURA_FLAMES, // the other three follow the outline
+    MONOTYPE_AURA_FLAMES, // the other four follow the outline
     MONOTYPE_AURA_VEIL,
     MONOTYPE_AURA_SPARKS,
+    MONOTYPE_AURA_SMOKE,
 };
 #define MONOTYPE_AURA_TAG 0xE725 // of its palette and the left Pokémon's tiles; the right one's tiles have the next one
 enum MonotypeAuraStage GetMonotypeAuraStage(void);

@@ -16,8 +16,8 @@
 //  0-2  the rim of rim.c, as it is;
 //  3-5  the rim flashes white and gold when the Pokémon is sent out, then breathes between the type's colour and a
 //       lighter one. Only that one colour of the Pokémon's palette changes;
-//  6-8  behind the Pokémon the type's own effect as well: Fire, Ghost and Electric follow the outline, the other
-//       types have small pictures round its upper half.
+//  6-8  behind the Pokémon the type's own effect as well: Fire, Ghost, Electric and Dark follow the outline, the other
+//       types have small pictures round its upper half (Rock has a second row of them down the sides).
 //
 // The effect is drawn into a canvas, one for each own Pokémon, behind the sprite: two hardware sprites, 96 tiles, and
 // one palette for both. None of it is held while an animation runs: LaunchBattleAnimation takes it away before the
@@ -153,6 +153,8 @@ enum MonotypeAuraEffect GetMonotypeAuraEffect(u32 type)
         return MONOTYPE_AURA_VEIL;
     case TYPE_ELECTRIC:
         return MONOTYPE_AURA_SPARKS;
+    case TYPE_DARK:
+        return MONOTYPE_AURA_SMOKE;
     default:
         return MONOTYPE_AURA_BITS;
     }
@@ -621,6 +623,37 @@ static void DrawElectric(const struct Aura *aura, s32 down, u32 size, u32 time)
     PutEdge(FALSE);
 }
 
+// Dark: a bank of black smoke along the whole outline, its bumps lit from above, and little clouds rising off it.
+HOT static void DrawSmoke(const struct Aura *aura, s32 down, u32 size, u32 full, u32 time)
+{
+    s32 turn = time * 256 / 120, k;
+    u32 thick = Scale(128 + full / 2, size); // in a double battle not so much smaller: the puffs stay one bank
+    u32 x, y;
+
+    for (k = 0; k < AURA_POINTS; k += 2)
+    {
+        const struct AuraPoint *point = &aura->points[k];
+        s32 radius = Scale(14 + Scale(13, abs(Wave(k * 21 - turn / 2))), thick); // quarters of a pixel
+        s32 atY = max(down + point->y + (point->ny * 3 >> 7), radius / 4 + 1); // under the health box: lower, not cut off
+
+        PutDisc(CANVAS_LEFT + point->x + (point->nx * 3 >> 7), atY, radius, INK_MIDDLE);
+    }
+    for (y = 2; y < CANVAS_HEIGHT; y++) // the light on top: what has nothing two pixels above it
+    {
+        for (x = 0; x < ROW_WORDS; x++)
+            sCanvas[INK_LIGHT][y][x] = sCanvas[INK_MIDDLE][y][x] & ~sCanvas[INK_MIDDLE][y - 2][x];
+    }
+    PutEdge(FALSE);
+    for (k = 0; k < 6 && aura->growth == AURA_FULL; k++)
+    {
+        const struct AuraPoint *point = &aura->points[3 + k * 8];
+        s32 p = (turn / 2 + k * 110) & 0xFF, out = PX(8) + Scale(PX(5), p);
+
+        PutPicture(aura, p > 190 ? AURA_CLOUD_SMALL : AURA_CLOUD + k % 2, PX(CANVAS_LEFT + point->x) + (point->nx * out >> 7),
+                   PX(down + point->y) + (point->ny * out >> 7) - Scale(PX(5), p), k % 2);
+    }
+}
+
 // How many small pictures a type has round its Pokémon, and how far from the outline.
 static const u8 sBits[NUMBER_OF_MON_TYPES][2] =
 {
@@ -637,16 +670,15 @@ static const u8 sBits[NUMBER_OF_MON_TYPES][2] =
     [TYPE_PSYCHIC]  = {6, PX(4)},
     [TYPE_ICE]      = {6, PX(6)},
     [TYPE_DRAGON]   = {7, PX(5)},
-    [TYPE_DARK]     = {6, PX(4)},
     [TYPE_FAIRY]    = {8, PX(4)},
 };
 
-static void DrawBit(const struct Aura *aura, s32 down, u32 size, u32 time, u32 i, u32 count)
+// One small picture, the `i`th, at its place on the outline.
+static void DrawBit(const struct Aura *aura, const struct AuraPoint *point, s32 down, u32 size, u32 time, u32 i)
 {
     static const u8 sStones[] = {AURA_STONE_LARGE, AURA_STONE_SMALL, AURA_STONE, AURA_STONE_SMALL, AURA_STONE_LARGE, AURA_STONE, AURA_STONE};
     static const u8 sNuts[] = {AURA_NUT, AURA_NUT, AURA_NUT, AURA_NUT_GLEAM, AURA_NUT_GLEAM, AURA_NUT, AURA_NUT_TURNED, AURA_NUT_TURNED};
     static const u8 sScales[] = {AURA_SCALE, AURA_SCALE_TILTED, AURA_SCALE_EDGE, AURA_SCALE_TILTED};
-    const struct AuraPoint *point = &aura->points[(i * (AURA_POINTS - 1) * 2 + count - 1) / ((count - 1) * 2)];
     s32 slow = time * 256 / 240, fast = time * 256 / 120; // a turn, 256, in four seconds and in two
     s32 out = sBits[aura->type][1], x = 0, y = 0, p;
     bool32 mirrored = FALSE;
@@ -734,14 +766,6 @@ static void DrawBit(const struct Aura *aura, s32 down, u32 size, u32 time, u32 i
         mirrored = (time / 20 + i) % ARRAY_COUNT(sScales) == 3;
         y = PX(4) - Scale(PX(9), p);
         break;
-    case TYPE_DARK:
-        p = (slow + i * 110) & 0xFF;
-        picture = p < 38 || p > 218 ? AURA_CLOUD_SMALL : AURA_CLOUD + i % 2;
-        out += Scale(PX(3), p);
-        x = Scale(PX(1.5), Wave(p));
-        y = PX(2) - Scale(PX(8), p);
-        mirrored = i % 2;
-        break;
     case TYPE_FAIRY:
     default:
         if (i % 2)
@@ -762,6 +786,43 @@ static void DrawBit(const struct Aura *aura, s32 down, u32 size, u32 time, u32 i
     out = Scale(out, 128 + size / 2);
     PutPicture(aura, picture, PX(CANVAS_LEFT + point->x) + (point->nx * out >> 7) + x,
                PX(down + point->y) + (point->ny * out >> 7) + y, mirrored);
+}
+
+// The outermost pixel of a row of the Pokemon's picture, as a place for a small picture.
+static bool32 FindSide(const struct Aura *aura, s32 row, bool32 right, struct AuraPoint *point)
+{
+    s32 i;
+
+    for (i = 0; i < MON_PIC_WIDTH; i++)
+    {
+        s32 x = right ? MON_PIC_WIDTH - 1 - i : i;
+
+        if (IsSolid(aura, x, row))
+        {
+            *point = (struct AuraPoint){x, row, right ? 127 : -127, 0};
+            return TRUE;
+        }
+    }
+    return FALSE;
+}
+
+// Rock: as many stones again, left and right in turn, over the lower half of what is seen of the Pokemon.
+static void DrawLowerBits(const struct Aura *aura, s32 down, u32 full, u32 count)
+{
+    s32 bottom = min(CANVAS_HEIGHT - down, MON_PIC_HEIGHT), top = bottom, levels = (count + 1) / 2;
+    u32 i;
+
+    for (i = 0; i < AURA_POINTS; i++)
+        top = min(top, aura->points[i].y);
+    for (i = 0; i < count; i++)
+    {
+        s32 middle = (top + bottom) / 2;
+        s32 row = middle + (bottom - middle) * (s32)(i / 2 * 2 + 1) / (levels * 2) + (i % 2) * 2;
+        struct AuraPoint point;
+
+        if (i * AURA_FULL < aura->growth * count && FindSide(aura, row, i % 2, &point))
+            DrawBit(aura, &point, down, full, sClock + 60, i + 1); // a second on, and the next size of stone
+    }
 }
 
 // The sprite, its tiles and the palette.
@@ -980,14 +1041,21 @@ static void DrawAura(struct Aura *aura, enum BattlerId battler)
     case MONOTYPE_AURA_SPARKS:
         DrawElectric(aura, down, size, sClock);
         break;
+    case MONOTYPE_AURA_SMOKE:
+        DrawSmoke(aura, down, aura->growth, full, sClock);
+        break;
     case MONOTYPE_AURA_BITS:
         count = sBits[aura->type][0];
         if (full != AURA_FULL)
             count = max(count * 2 / 3, 3);
+        if (aura->type == TYPE_ROCK)
+            DrawLowerBits(aura, down, full, count);
         for (i = 0; i < count; i++)
         {
+            const struct AuraPoint *point = &aura->points[(i * (AURA_POINTS - 1) * 2 + count - 1) / ((count - 1) * 2)];
+
             if (i * AURA_FULL < aura->growth * count) // they come one after the other
-                DrawBit(aura, down, full, sClock, i, count);
+                DrawBit(aura, point, down, full, sClock, i);
         }
         break;
     }
@@ -1004,6 +1072,8 @@ static u32 GetDrawInterval(u32 type)
         return 8;
     case MONOTYPE_AURA_SPARKS:
         return 10;
+    case MONOTYPE_AURA_SMOKE:
+        return 8;
     case MONOTYPE_AURA_BITS:
     default:
         return 5;

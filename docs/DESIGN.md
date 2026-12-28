@@ -247,10 +247,10 @@ name stands on the player's own Trainer Card, to the right of the Badge count:
 | 6 to 8 | <Type> Master | and the type's effect moves behind the Pokémon |
 
 The effects: an aura along the whole outline for Fire (standing flames), Ghost (a veil with curling tails and two little
-faces) and Electric (a crackling line with arcs). Loose bits round the upper outline for the others: Normal orbs, Fighting heat
-lines, Flying wind streaks, Poison stingers, Ground dust, Rock stones, Bug butterflies, Steel nuts, Water drops, Grass
-leaves, Psychic rings, Ice crystals, Dragon scales, Dark clouds, Fairy stars and hearts. In a double battle they are lower
-and sparser. The effect goes away while a move or any other battle animation plays and grows back after it, so an
+faces), Electric (a crackling line with arcs) and Dark (a bank of black smoke with little clouds rising off it). Loose
+bits round the upper outline for the others: Normal orbs, Fighting heat lines, Flying wind streaks, Poison stingers,
+Ground dust, Rock stones (and as many again down both sides), Bug butterflies, Steel nuts, Water drops, Grass leaves,
+Psychic rings, Ice crystals, Dragon scales, Fairy stars and hearts. In a double battle they are lower and sparser. The effect goes away while a move or any other battle animation plays and grows back after it, so an
 animation has every sprite, tile and palette it had before; it costs one sprite and 96 tiles for each own Pokémon and one
 palette for both.
 

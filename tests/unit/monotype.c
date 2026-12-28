@@ -4708,6 +4708,24 @@ static u32 AuraTilesSum(u32 tag)
     return sum;
 }
 
+// How many pixels of the aura's tiles are drawn, those behind the Pokemon too.
+static u32 AuraPixels(u32 type, enum Species species)
+{
+    u32 i, count = 0, start;
+    const u32 *tiles;
+
+    VarSet(VAR_MONOTYPE, type);
+    ResetSpriteData();
+    PutAuraMon(B_BATTLER_0, species);
+    RunAura(80);
+    start = GetSpriteTileStartByTag(MONOTYPE_AURA_TAG);
+    tiles = (const u32 *)(OBJ_VRAM0 + start * TILE_SIZE_4BPP);
+    for (i = 0; start != TAG_NONE && i < 96 * TILE_SIZE_4BPP * 2; i++)
+        count += (tiles[i / 8] >> (i % 8 * 4)) % 16 != 0;
+    MonotypeAuraLetGo();
+    return count;
+}
+
 static bool32 HasAura(void)
 {
     return GetSpriteTileStartByTag(MONOTYPE_AURA_TAG) != TAG_NONE || GetSpriteTileStartByTag(MONOTYPE_AURA_TAG + 1) != TAG_NONE
@@ -4780,6 +4798,7 @@ TEST("Monotype: from Badge 6 on each type has an effect of its own behind the pl
     EXPECT_EQ(GetMonotypeAuraEffect(TYPE_FIRE), MONOTYPE_AURA_FLAMES);
     EXPECT_EQ(GetMonotypeAuraEffect(TYPE_GHOST), MONOTYPE_AURA_VEIL);
     EXPECT_EQ(GetMonotypeAuraEffect(TYPE_ELECTRIC), MONOTYPE_AURA_SPARKS);
+    EXPECT_EQ(GetMonotypeAuraEffect(TYPE_DARK), MONOTYPE_AURA_SMOKE);
     EXPECT_EQ(GetMonotypeAuraEffect(TYPE_DRAGON), MONOTYPE_AURA_BITS);
 
     // Not before the sixth Badge.
@@ -4867,6 +4886,21 @@ TEST("Monotype: both own Pokemon have an aura in a double battle, no foe, no par
     RunAura(80);
     EXPECT(!HasAura());
     EndAuraTest();
+}
+
+// ANI-031, the owner's pick: beside the others, Dark's six little clouds and Rock's seven stones read as specks. Behind
+// a Charizard they drew 372 and 236 pixels; the smoke bank draws 2113, the two rows of stones 395.
+TEST("Monotype: Dark's aura is a bank of smoke and Rock's has a second row of stones")
+{
+    u32 dark, rock;
+
+    StartAuraTest();
+    SetBadges(6);
+    dark = AuraPixels(TYPE_DARK, SPECIES_CHARIZARD);
+    rock = AuraPixels(TYPE_ROCK, SPECIES_CHARIZARD);
+    EndAuraTest();
+    EXPECT_GE(dark, 1200);
+    EXPECT_GE(rock, 320);
 }
 
 TEST("Monotype: the aura finds its room when the free sprite tiles are in pieces, and still leaves some")
