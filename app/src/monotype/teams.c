@@ -29,7 +29,7 @@
 #define LEGENDARY_BADGES 7  // caught at the Sky Pillar before Juan
 #define LEGENDARY_LEVEL 50
 #define SURF_BADGES 5
-
+#define EVOLUTION_STEPS 3
 
 static bool32 HasType(enum Species species, u32 type)
 {
@@ -59,8 +59,9 @@ static void AddWildMons(u16 *pool, u32 *count, const struct WildPokemonInfo *inf
 // Every species a run of this type can have caught with this many badges, as it is caught.
 // shortcut: fishing, Rock Smash, gift and fossil Pokémon are left out; add them if a type looks short of options.
 // `gifts`: the guardians of the trials passed by then (badges 3, 5, 7), which the player may catch: GIFTS_POOL adds
-// them like any catch, GIFTS_TAKEN right behind the lead, where the team always has room for them.
-enum { GIFTS_NONE, GIFTS_POOL, GIFTS_TAKEN };
+// them like any catch, GIFTS_TAKEN right behind the lead, where the team always has room for them. GIFTS_EGG: only
+// Mr. Stone's Egg (MonotypeBuildShapedTeam has places of their own for the guardians).
+enum { GIFTS_NONE, GIFTS_EGG, GIFTS_POOL, GIFTS_TAKEN };
 
 static u32 GetPool(u32 type, u32 badges, enum Species lead, bool32 legendary, u32 gifts, u16 *pool)
 {
@@ -68,7 +69,7 @@ static u32 GetPool(u32 type, u32 badges, enum Species lead, bool32 legendary, u3
     bool32 starters = lead == gMonotypeStarters[type][0] || lead == gMonotypeStarters[type][1] || lead == gMonotypeStarters[type][2];
 
     AddUnique(pool, &count, POOL_SIZE, lead); // slot 0 leads the team
-    for (u32 stage = 0; stage < MONOTYPE_TRIALS && gifts != GIFTS_NONE; stage++)
+    for (u32 stage = 0; stage < MONOTYPE_TRIALS && gifts >= GIFTS_POOL; stage++)
     {
         if (badges >= GetMonotypeTrialBadges(stage) && GetMonotypeTrialInfo(type, stage, 1) != SPECIES_NONE)
             AddUnique(pool, &count, POOL_SIZE, GetMonotypeTrialInfo(type, stage, 1));
@@ -125,17 +126,29 @@ static bool32 IsRegionLocked(const struct Evolution *evolution)
     return FALSE;
 }
 
+// How a simulated player's Pokémon grew: the forms it had, and the level at which it became each. `itemUsed`: its
+// player gave it the evolution item it needs; `otherMet`: it met a condition that is not a level (friendship, a move).
+struct Growth
+{
+    u16 forms[EVOLUTION_STEPS + 1];
+    u8 levels[EVOLUTION_STEPS + 1];
+    u8 count;
+    bool8 itemUsed;
+    bool8 otherMet;
+};
+
 // The form a player would have at this level: level evolutions, and item evolutions once shops sell the item.
 // Never evolves out of the type. A branch (Eevee) picks one at random.
 // shortcut: evolutions with a condition but no level (friendship, a known move) are assumed done by Lv 20,
 // and evolution items no shop sells count as owned; refine if a type's win rates hang on one of them.
-static enum Species Evolve(enum Species species, u32 level, u32 type, u32 badges, rng_value_t *rng)
+// `growth`: for the simulated player, whose Pokémon evolve that way only as often as real players' did, at any level.
+static enum Species Evolve(enum Species species, u32 level, u32 type, u32 badges, rng_value_t *rng, struct Growth *growth)
 {
-    for (u32 stage = 0; stage < 3; stage++)
+    for (u32 stage = 0; stage < EVOLUTION_STEPS; stage++)
     {
         const struct Evolution *evolutions = GetSpeciesEvolutions(species);
         u16 targets[16];
-        u32 count = 0;
+        u32 count = 0, evolvedAt = 0;
 
         for (u32 i = 0; evolutions != NULL && evolutions[i].method != EVOLUTIONS_END; i++)
         {
@@ -143,17 +156,26 @@ static enum Species Evolve(enum Species species, u32 level, u32 type, u32 badges
             bool32 reached;
 
             if (evo->method == EVO_LEVEL || evo->method == EVO_LEVEL_BATTLE_ONLY)
-                reached = (evo->param != 0 ? evo->param : 20) <= level;
+                reached = growth != NULL && evo->param == 0 ? growth->otherMet : (evo->param != 0 ? evo->param : 20) <= level;
             else if (evo->method == EVO_ITEM) // not before Lv 10: there is no shop to buy the item in before Rustboro
-                reached = level >= 10 && GetEvoItemShopBadges(evo->param) <= badges;
+                reached = (growth != NULL ? growth->itemUsed : level >= 10) && GetEvoItemShopBadges(evo->param) <= badges;
             else
                 reached = FALSE;
             if (reached && HasType(evo->targetSpecies, type) && !IsRegionLocked(evo))
+            {
                 AddUnique(targets, &count, ARRAY_COUNT(targets), evo->targetSpecies);
+                evolvedAt = evo->method == EVO_ITEM ? level : evo->param != 0 ? evo->param : min(level, 20);
+            }
         }
         if (count == 0)
             break;
         species = targets[LocalRandom(rng) % count];
+        if (growth != NULL)
+        {
+            growth->forms[growth->count] = species;
+            growth->levels[growth->count] = max(evolvedAt, growth->levels[growth->count - 1]);
+            growth->count++;
+        }
     }
     return species;
 }
@@ -484,7 +506,7 @@ static u32 AddMons(const struct Team *team, u32 count, u32 poolBadges, u32 poolL
                 monLevel = max(monLevel, GetMonotypeTrialInfo(team->type, stage, 3)); // caught at the trial's level
         }
         monRng = LocalRandomSeed(team->seed + pool[i] * 256);
-        species = Evolve(pool[i], monLevel, team->type, team->badges, &monRng);
+        species = Evolve(pool[i], monLevel, team->type, team->badges, &monRng, NULL);
         for (u32 k = 0; k < count; k++)
         {
             if (GetMonData(&team->party[k], MON_DATA_SPECIES) == species)
@@ -550,6 +572,272 @@ u32 MonotypeBuildPlayerTeam(struct Pokemon *party, u32 type, u32 badges, u32 lev
     }
     ZeroPartyMons(party);
     return AddMons(&team, 0, badges, level, partySize);
+}
+
+// --- The simulated player as real players were (BAL-024). The places of its team (who, how strong, holding what, how
+// many TMs) come from one real game's (agents/sim/real_teams.py); which Pokémon of the type fill them hangs on the seed. ---
+
+// Never kept for their power: they work only now and then, or cost the Pokémon the fight. The list, and the two
+// numbers below, are the players' tool's (RISKY and move_value in agents/mcp/play/pokemon.py, learn in battles.py):
+// it picked their moves, and this rule gives 83 to 98 of 100 moves that the real Pokémon had learned by level.
+static const u16 sRiskyMoves[] =
+{
+    MOVE_EXPLOSION, MOVE_SELF_DESTRUCT, MOVE_MISTY_EXPLOSION, MOVE_MEMENTO, MOVE_FINAL_GAMBIT, MOVE_FOCUS_PUNCH,
+    MOVE_DREAM_EATER, MOVE_LAST_RESORT, MOVE_BELCH, MOVE_SNORE, MOVE_FAKE_OUT, MOVE_FIRST_IMPRESSION, MOVE_COUNTER,
+    MOVE_MIRROR_COAT, MOVE_METAL_BURST, MOVE_BIDE, MOVE_SPIT_UP, MOVE_NATURAL_GIFT,
+};
+#define MOVE_WORTH(points) ((points) * 200) // power x accuracy (of 100) x 2, x 3 for the Pokémon's own type
+#define STATUS_MOVE_WORTH MOVE_WORTH(12)
+#define BETTER_BY MOVE_WORTH(5)
+
+static u32 MoveWorth(enum Move move, enum Species species)
+{
+    u32 power = GetMovePower(move) > 1 ? GetMovePower(move) : 50; // 1: decided in the battle
+    u32 accuracy = GetMoveAccuracy(move) != 0 ? GetMoveAccuracy(move) : 100;
+
+    if (GetMoveCategory(move) == DAMAGE_CATEGORY_STATUS)
+        return STATUS_MOVE_WORTH;
+    for (u32 i = 0; i < ARRAY_COUNT(sRiskyMoves); i++)
+    {
+        if (sRiskyMoves[i] == move)
+            power = 5;
+    }
+    return power * accuracy * (HasType(species, GetMoveType(move)) ? 3 : 2);
+}
+
+// The slot a new move would take: a free one, else the weakest move's if the new one is clearly better. MAX_MON_MOVES: none.
+static u32 GetSlotForMove(const u16 *moves, enum Move move, enum Species species)
+{
+    u32 slot = 0, weakest = UINT32_MAX;
+
+    for (u32 i = 0; i < MAX_MON_MOVES; i++)
+    {
+        if (moves[i] == move)
+            return MAX_MON_MOVES;
+        if (moves[i] == MOVE_NONE)
+            return i;
+        if (MoveWorth(moves[i], species) < weakest)
+            slot = i, weakest = MoveWorth(moves[i], species);
+    }
+    return MoveWorth(move, species) > weakest + BETTER_BY ? slot : MAX_MON_MOVES;
+}
+
+static void OfferMove(u16 *moves, enum Move move, enum Species species)
+{
+    u32 slot = GetSlotForMove(moves, move, species);
+
+    if (slot != MAX_MON_MOVES)
+        moves[slot] = move;
+}
+
+// The moves a Pokémon has kept while it grew up, each offered at its level, then `tms` attacks from the TMs on sale
+// that this player would have taught it.
+static void LearnMoves(struct Pokemon *mon, const struct Growth *growth, u32 level, u32 badges, u32 tms, rng_value_t *rng)
+{
+    u16 moves[MAX_MON_MOVES] = {MOVE_NONE, MOVE_NONE, MOVE_NONE, MOVE_NONE};
+    enum Species species = growth->forms[growth->count - 1];
+
+    for (u32 form = 0; form < growth->count; form++)
+    {
+        const struct LevelUpMove *learnset = GetSpeciesLevelUpLearnset(growth->forms[form]);
+        u32 until = form + 1 < growth->count ? growth->levels[form + 1] : level + 1; // it evolves before it learns that level's
+
+        for (u32 i = 0; learnset[i].move != LEVEL_UP_MOVE_END; i++)
+        {
+            // level 0: the move it learns by evolving
+            if (learnset[i].level == 0 ? form != 0 : learnset[i].level >= growth->levels[form] && learnset[i].level < until)
+                OfferMove(moves, learnset[i].move, growth->forms[form]);
+        }
+    }
+    for (u32 n = 0; n < tms; n++)
+    {
+        enum Move move = MOVE_NONE;
+        u32 count = 0;
+
+        for (u32 i = 1; i <= gTMsForSaleByBadges[badges]; i++)
+        {
+            enum Move tm = GetTMHMMoveId(i);
+
+            if (GetMoveCategory(tm) != DAMAGE_CATEGORY_STATUS && CanLearnTeachableMove(species, tm)
+                && GetSlotForMove(moves, tm, species) != MAX_MON_MOVES && LocalRandom(rng) % ++count == 0)
+                move = tm; // each as likely as the others
+        }
+        if (move != MOVE_NONE)
+            OfferMove(moves, move, species);
+    }
+    for (u32 i = 0; i < MAX_MON_MOVES; i++)
+        SetMonMoveSlot(mon, moves[i], i);
+}
+
+static void BuildPlayerMon(struct Pokemon *mon, enum Species caught, u32 level, const struct MonotypeSim *sim,
+                           const struct MonotypeSimSlot *slot, const struct MonotypeGymAdvice *advised)
+{
+    // The same species is the same Pokémon whatever place it has.
+    rng_value_t rng = LocalRandomSeed(sim->seed + caught * 256);
+    struct Growth growth = {.forms = {caught}, .levels = {1}, .count = 1, .itemUsed = LocalRandom(&rng) % 100 < sim->itemPercent,
+                            .otherMet = LocalRandom(&rng) % 100 < sim->otherPercent};
+    enum Species species = Evolve(caught, level, sim->type, sim->badges, &rng, &growth);
+    u32 item = slot->item == MONOTYPE_SIM_TYPE_ITEM ? sTypeItems[sim->type]
+             : slot->item == MONOTYPE_SIM_MEGA_STONE ? GetMonotypeTrialInfo(sim->type, 1, 2) : slot->item;
+    // A guardian joins with perfect IVs, a legendary with three of six; a catch's are average.
+    u32 ivs = slot->kind >= MONOTYPE_SIM_SLOT_GUARDIAN ? MAX_PER_STAT_IVS : slot->kind == MONOTYPE_SIM_SLOT_LEGENDARY ? 23 : 15;
+
+    CreateMonWithIVs(mon, species, level, LocalRandom32(&rng), OTID_STRUCT_PLAYER_ID, ivs);
+    LearnMoves(mon, &growth, level, sim->badges, slot->tms, &rng);
+    if (advised != NULL) // the pre-evolution could learn it, so the form it is now keeps it
+        TeachAdvisedTm(mon, species, GetItemTMHMMoveId(advised->tm));
+    SetMonData(mon, MON_DATA_HELD_ITEM, &item);
+    MonotypeSim_FinishMon(mon, slot);
+}
+
+static enum Species PickLegendary(u32 type, const u16 *team, u32 count, rng_value_t *rng)
+{
+    u16 left[MONOTYPE_SPOTS + 1];
+    u32 found = 0;
+
+    for (u32 i = 0; i <= MONOTYPE_SPOTS; i++)
+    {
+        enum Species species = i == MONOTYPE_SPOTS ? gMonotypeLegendaries[type] : GetMonotypeSpotLegendary(type, i);
+        bool32 taken = FALSE;
+
+        for (u32 k = 0; k < count; k++)
+            taken |= team[k] == species;
+        if (!taken)
+            left[found++] = species;
+    }
+    return left[LocalRandom(rng) % found];
+}
+
+// Is this one of the mentor's Pokémon for the next Gym, or of their line?
+static bool32 IsAdvised(const struct MonotypeGymAdvice *advice, enum Species species)
+{
+    for (u32 i = 0; advice != NULL && i < MONOTYPE_ADVICE_PICKS && advice[i].species != SPECIES_NONE; i++)
+    {
+        if (CanGrowInto(advice[i].species, species, 0) || CanGrowInto(species, advice[i].species, 0))
+            return TRUE;
+    }
+    return FALSE;
+}
+
+// Fills a party with a team this player could have: a Pokémon for each of sim->slots, at `level` and the slot's own
+// distance from it. Returns its size. The same request always builds the same team.
+// `advice`: what the mentor advises for the next Gym (NULL: he has said nothing). By sim->mentor:
+//   MONOTYPE_SIM_ADVISED    all his Pokémon are on the team, in the form this level gives, with their TMs, and an advised
+//                           starter is the one picked. They take other catches' places; a team too small for them grows.
+//   MONOTYPE_SIM_AS_PLAYED  as many of them as the real team had (the slots' `advised`), without the TMs.
+//   neither                 none of them, unless the type has nothing else to catch.
+u32 MonotypeBuildShapedTeam(struct Pokemon *party, const struct MonotypeSim *sim, u32 level, const struct MonotypeGymAdvice *advice)
+{
+    rng_value_t rng = LocalRandomSeed(sim->seed + sim->badges);
+    enum Species starter, advisedStarter = SPECIES_NONE;
+    struct MonotypeSimSlot slots[PARTY_SIZE];
+    const struct MonotypeGymAdvice *taught[PARTY_SIZE] = {NULL};
+    u16 pool[POOL_SIZE], team[PARTY_SIZE] = {SPECIES_NONE}, temp; // team: as they were caught
+    u32 poolCount, size = 0, count = 0, next = 1, pass = 0, pick = LocalRandom(&rng) % 3;
+    bool32 full = sim->mentor & MONOTYPE_SIM_ADVISED, played = sim->mentor & MONOTYPE_SIM_AS_PLAYED, wanted = full;
+
+    for (u32 i = 0; i < PARTY_SIZE; i++)
+    {
+        if (sim->slots[i].kind != MONOTYPE_SIM_SLOT_NONE)
+            slots[size++] = sim->slots[i];
+    }
+    for (u32 i = 0; advice != NULL && i < MONOTYPE_ADVICE_PICKS && advice[i].species != SPECIES_NONE; i++)
+    {
+        if (advice[i].map == 0)
+            advisedStarter = advice[i].species;
+    }
+    // The advised ones the real team had: its starter if the mentor names one of this type's, else another catch.
+    for (u32 i = 0; played && i < size; i++)
+    {
+        if (slots[i].kind != MONOTYPE_SIM_SLOT_STARTER || !slots[i].advised)
+            continue;
+        wanted = advisedStarter != SPECIES_NONE;
+        for (u32 k = 0; k < size && !wanted; k++)
+        {
+            if (slots[k].kind == MONOTYPE_SIM_SLOT_CATCH && !slots[k].advised)
+            {
+                slots[k].advised = TRUE;
+                break;
+            }
+        }
+    }
+    starter = gMonotypeStarters[sim->type][pick];
+    if (wanted && advisedStarter != SPECIES_NONE)
+        starter = advisedStarter;
+    for (u32 i = 1; !wanted && i < 3 && IsAdvised(advice, starter); i++)
+        starter = gMonotypeStarters[sim->type][(pick + i) % 3];
+
+    for (u32 i = 0; (full || played) && advice != NULL && size != 0 && i < MONOTYPE_ADVICE_PICKS && advice[i].species != SPECIES_NONE; i++)
+    {
+        u32 at = PARTY_SIZE;
+
+        for (u32 k = 0; k < size; k++) // the starter's own place, else the first catch's
+        {
+            u32 kind = advice[i].species == starter ? MONOTYPE_SIM_SLOT_STARTER : MONOTYPE_SIM_SLOT_CATCH;
+
+            if (at == PARTY_SIZE && team[k] == SPECIES_NONE && slots[k].kind == kind && (full || slots[k].advised))
+                at = k;
+        }
+        for (u32 k = 0; full && k < size && at == PARTY_SIZE; k++)
+        {
+            if (team[k] == SPECIES_NONE && slots[k].kind != MONOTYPE_SIM_SLOT_STARTER)
+                at = k;
+        }
+        if (full && at == PARTY_SIZE && size < PARTY_SIZE)
+        {
+            slots[size] = slots[size - 1];
+            slots[size].kind = MONOTYPE_SIM_SLOT_CATCH;
+            at = size++;
+        }
+        if (at != PARTY_SIZE)
+        {
+            taught[at] = full ? &advice[i] : NULL;
+            team[at] = advice[i].species;
+        }
+    }
+
+    poolCount = GetPool(sim->type, sim->badges, starter, FALSE, GIFTS_EGG, pool);
+    for (u32 i = 1; i < poolCount; i++) // the starter stays in front
+    {
+        u32 j = i + LocalRandom(&rng) % (poolCount - i);
+
+        SWAP(pool[i], pool[j], temp);
+    }
+    ZeroPartyMons(party);
+    for (u32 i = 0; i < size; i++)
+    {
+        u32 monLevel = min(max((s32)level + slots[i].level, 2), MAX_LEVEL);
+
+        if (team[i] == SPECIES_NONE)
+        {
+            if (slots[i].kind == MONOTYPE_SIM_SLOT_STARTER)
+                team[i] = starter;
+            else if (slots[i].kind == MONOTYPE_SIM_SLOT_LEGENDARY)
+                team[i] = PickLegendary(sim->type, team, size, &rng);
+            else if (slots[i].kind >= MONOTYPE_SIM_SLOT_GUARDIAN)
+                team[i] = GetMonotypeTrialInfo(sim->type, slots[i].kind - MONOTYPE_SIM_SLOT_GUARDIAN, 1);
+        }
+        for (u32 tried = 0; team[i] == SPECIES_NONE && poolCount > 1 && tried < 3 * poolCount; tried++)
+        {
+            bool32 skip;
+
+            if (next == poolCount) // nothing else left: the mentor's after all, then a second one of a kind, as real players had
+            {
+                next = 1;
+                pass++;
+            }
+            skip = pass == 0 && IsAdvised(advice, pool[next]);
+            // Two of one line are one Pokémon at two ages: the grass has its evolved forms too.
+            for (u32 k = 0; k < size && pass < 2; k++)
+                skip |= team[k] != SPECIES_NONE && (CanGrowInto(team[k], pool[next], 0) || CanGrowInto(pool[next], team[k], 0));
+            if (!skip && GetMonotypeWildMinLevel(pool[next]) <= monLevel)
+                team[i] = pool[next];
+            next++;
+        }
+        if (team[i] != SPECIES_NONE)
+            BuildPlayerMon(&party[count++], team[i], monLevel, sim, &slots[i], taught[i]);
+    }
+    return count;
 }
 
 #include "data/rivals.h"

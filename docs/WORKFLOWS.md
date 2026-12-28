@@ -118,22 +118,28 @@ move's script. The printed line and the sheet's title say from which frame the m
 ## Balance
 
 - One fight: `uv run agents/sim/sim.py -j 4 --bosses ROXANNE_1 --types FIRE`. No arguments: every type and boss (about
-  5 hours on the PC). About 3 battles a second; run long batches in the background, inside a detached tmux session,
+  12 hours on four cores). About 0.5 battles a second there; run long batches in the background, inside a detached tmux session,
   under 90% CPU.
 - Rows go to `agents/results/sim.csv`, the weak, average and strong table to `agents/results/summary.csv`. Delete
   `sim.csv` after a rebuild that changes teams, moves or stats.
 - The mentor's advice (the Gyms' first fights; who is on the team: `agents/sim/README.md`): `--advice on` (default),
-  `off`, or `both`; `--after-loss` adds the Gym TM. The `advice` column says which; `-` is a boss it doesn't touch.
+  `off`, `played` (as real players took it: the reading to set beside real win rates), `both` or `all`; `--after-loss` adds the Gym TM. The `advice` column says which; `-` is a boss it doesn't touch.
+- The simulator's teams are shaped like real ones: `python3 agents/sim/real_teams.py TAG` measures a round's games
+  (`real_teams_TAG.csv` and `.md`; it needs `bosses.py`'s branches with their history), and `sim.py --shapes FILE` uses them
+  (by default the last round's, `SHAPES` in `sim.py`: change it after a round). `sim.py --replay -n 1` refights the real
+  games with their own teams; `python3 agents/sim/fit.py TAG CSV… --before OLD… --replay REPLAY` sets the simulator beside the real first
+  tries (`sim_fit_TAG.md`).
 - Levels from play: `python3 agents/players/bosses.py TAG`, then `python3 agents/sim/levels_from_games.py TAG`
   writes `levels_TAG.csv` beside `bosses_TAG.csv` (per boss and type the median team level at the first try; under two
   games of a type, the boss's median over all types). `sim.py --levels FILE` fights at those levels, `--offsets` around them, and
   names the bosses and types the file lacks, which keep the built-in level (`sLeagueLevels` in `sim.c`, else the ace's).
+  Without `--levels` the levels are the medians of the games in `--shapes`.
 - One type on each machine of a fleet (the cloud setup script, then `make -j4`):
   `uv run agents/sim/sim.py -j 4 --types FIRE --levels LEVELS.csv --advice both --out agents/results/sim_FIRE.csv --summary agents/results/summary_FIRE.csv`
   A run that stopped goes on with the same line. Nothing needs joining: `bands.py` takes all the CSVs
   (`python3 agents/sim/bands.py agents/results/sim_*.csv`); for one file, `awk 'FNR>1||NR==1' agents/results/sim_*.csv`.
   Every boss but the rematches is about 10,400 battles a type with `both`; the bands alone read from
-  `-n 60 --rerun 0 --weak 0 --offsets -1 0 1`, about 2,400.
+  `-n 60 --rerun 0 --weak 0`, about 2,400.
 - `python3 agents/sim/bands.py CSV…` reads results against the bands; `uv run agents/sim/boss_teams.py FIRE` shows the
   teams the game really builds; `python3 agents/sim/check_sets.py` lists boss moves a Pokémon can't learn.
 - A tuning round: `python3 agents/sim/gym_round.py ROUND.py` applies teams and swap pairs;

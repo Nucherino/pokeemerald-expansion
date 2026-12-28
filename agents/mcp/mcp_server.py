@@ -239,9 +239,10 @@ def ensure_display() -> None:
         os.environ["DISPLAY"] = f":{number}"
 
 
-def launch(name: str, save: str | None, keep: bool = False) -> Emulator:
+def launch(name: str, save: str | None, keep: bool = False, unseen: bool = False) -> Emulator:
     """Copy the current build into runs/NAME/, start mGBA with harness.lua, and connect to it.
-    With keep, runs/NAME/ is used as it is: its own copy of the ROM, its game.sav and its snapshots."""
+    With keep, runs/NAME/ is used as it is: its own copy of the ROM, its game.sav and its snapshots.
+    unseen: draw one frame in ten (the simulator: nobody looks, and it plays a quarter faster)."""
     if not MGBA.exists():
         raise ToolError(f"No emulator at {MGBA}. Run agents/mcp/setup.sh first.")
     folder = RUNS / name
@@ -272,6 +273,7 @@ def launch(name: str, save: str | None, keep: bool = False) -> Emulator:
             [str(MGBA), "--script", str(HARNESS),
              "-C", "mute=1",                             # no sound
              "-C", "audioSync=0", "-C", "videoSync=0",   # don't hold the game to 60 fps: waits finish sooner
+             *(("-C", "frameskip=9") if unseen else ()),
              str(folder / "game.gba")],
             env=env, stdin=subprocess.DEVNULL, stdout=log, stderr=subprocess.STDOUT)
 

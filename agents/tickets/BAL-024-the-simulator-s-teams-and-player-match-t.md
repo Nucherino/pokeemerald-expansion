@@ -76,3 +76,38 @@ orchestrator starts it after review).
 
 
 ## Log
+
+- **Dec 28, measured** (`agents/sim/real_teams.py`, `agents/results/real_teams_r5b.md`). The sessions hold the movesets, held items
+  and bags, and git holds about ten saves a game, so nothing had to be guessed from battle counts. What the old simulator had wrong:
+  movesets twice as strong early (sampled from all TMs on sale; the real ones are level-up moves plus 0.1 TM a Pokémon at Roxanne,
+  0.6 in the League); no effort values (real: 455 to 465 of 510 in the League) and no friendship (255 on 57% of the Pokémon at Juan,
+  40 to 44% in the League); every evolution by item done (real: none to 7% before Juan, a third after); legendaries 1.75 a League team
+  (real 0.2); six held items on half the teams (real: the Mega Stone from Juan on, next to nothing before); three healing items
+  (72% of the real fights were left to the tool's `auto`, which uses none).
+- **Replay** (`sim.py --replay`, `agents/results/sim_replay_r5b.csv`): the simulator's average hands with the real games' own teams,
+  one fight each, simulator / real: Roxanne 58/65, Brawly 58/66, Wattson 72/75, Flannery 69/54, Norman 72/61, Winona 73/76, Tate and
+  Liza 85/74, Juan 67/76, Sidney 87/83, Phoebe 90/94, Glacia 87/96, Drake 88/88, Wallace 88/90. The player's skill is left as it was.
+- **HP at the start** (measured after the first simulated fights won 61% on Route 110, real 31%): the rival there was met on the road at
+  79% HP, 49 of 54 teams worn; Wally on Victory Road at 93% (27 of 53), Archie at 86%, Tate and Liza 95%, Route 103 94%, everyone else
+  97 to 100%. Route 119 was first reported at 72%: wrong, that is the HP before the game heals the party by script there
+  (`Route119_EventScript_RivalHealsParty`); on the battle's own screen it is full. The script now checks every fight against that
+  screen. No Gym has such a heal. The owner had the game heal the party before every fight with the rival and Wally, so the simulator
+  fights those, and the League after Sidney, at full HP (`HEALED` in `sim.py`); a gap to the measured games on Route 110 is expected.
+- **The replays done** (`sim_replay_r5b.csv`, 1,043 fights, 15 to 54 a boss; the rival, Wally and the League after Sidney at full HP). Simulator / real in the
+  same games: Roxanne 63/65, Brawly 60/66, Wattson 72/75, Flannery 67/54, Norman 72/61, Winona 73/76, Tate and Liza 81/74, Juan 67/76, Sidney 87/83,
+  Phoebe 90/94, Glacia 87/96, Drake 90/88, Wallace 90/90, Route 103 89/78, Rustboro 76/64, Mauville 49/55, Route 119 94/98, Lilycove 67/60,
+  Victory Road 98/92, Ever Grande 90/92. Route 110: 37% at the HP those teams really had and 55% at full HP (real 29%), so the healing the owner
+  asked for is worth about 18 points there.
+- **Checks**: `make check -j4 TESTS=Monotype` 137 of 137; `boss_teams.py` the same before and after for three types and eleven fights;
+  `check_sets.py`, `tests/docs_check.py`.
+- **The fit** (`agents/results/sim_fit_r5b.md`; 15 types from the 18 machines, `sim_r5t_*.csv` on `dev`; Fighting, Rock and Steel to come). Mean gap to the
+  real first tries, as played: early 6 points, middle 7, late 3, before 11, 7 and 36. Made again with all the types by
+  `python3 agents/sim/fit.py r5b agents/results/sim_r5t_*.csv --before agents/results/sim_r5b_*.csv --replay agents/results/sim_replay_r5b.csv`.
+- **Brawly** reads 15 points low (50 as played, real 64 in the 15 types' 45 games). The simulated and the real teams there are alike in
+  size (4.0 and 4.0), level (15.4 both), base stats (322 and 324), stages, best attack (54 and 53) and Pokémon with an attack that hurts Fighting (30 and
+  29%), so no part of the team explains it; the real teams replayed win 60. Likeliest chance: 45 games are good to 7 points, and one boss in twenty is
+  two of those off. Not tuned.
+- **Not settled**: the order of the types. The real rates differ by no more than chance (5 points, chance gives 6), so round 5 cannot say
+  whether the simulator ranks the types well.
+- **Known small error in the machines' files**: 0.9% of their fights were shaped on 7 Gym and Sidney games whose HP was corrected afterwards; without them no
+  rate moves by more than a point, so they are left in.

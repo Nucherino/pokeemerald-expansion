@@ -99,6 +99,40 @@ u32 MonotypeSim_TeachGymTm(u32 type, u32 gym)
     return move;
 }
 
+// What the slot says of a Pokémon beside its species, level and moves: what its games so far have done for it.
+void MonotypeSim_FinishMon(struct Pokemon *mon, const struct MonotypeSimSlot *slot)
+{
+    u16 hp;
+
+    for (u32 stat = 0; stat < NUM_STATS; stat++)
+        SetMonData(mon, MON_DATA_HP_EV + stat, &slot->effort);
+    SetMonData(mon, MON_DATA_FRIENDSHIP, &slot->friendship);
+    CalculateMonStats(mon);
+    hp = GetMonData(mon, MON_DATA_MAX_HP);
+    if (slot->hp < 100)
+        hp = slot->hp == 0 ? 0 : max(1, hp * slot->hp / 100);
+    SetMonData(mon, MON_DATA_HP, &hp);
+}
+
+// The team of a played game, as `party` lists it.
+static void BuildReplayTeam(const struct MonotypeSim *sim)
+{
+    rng_value_t rng = LocalRandomSeed(sim->seed);
+
+    ZeroPartyMons(gParties[B_TRAINER_PLAYER]);
+    for (u32 i = 0; i < PARTY_SIZE && sim->party[i].species != SPECIES_NONE; i++)
+    {
+        struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][i];
+
+        CreateMonWithIVs(mon, sim->party[i].species, sim->party[i].level, LocalRandom32(&rng), OTID_STRUCT_PLAYER_ID,
+                         sim->slots[i].kind >= MONOTYPE_SIM_SLOT_GUARDIAN ? MAX_PER_STAT_IVS : 15);
+        for (u32 j = 0; j < MAX_MON_MOVES; j++)
+            SetMonMoveSlot(mon, sim->party[i].moves[j], j);
+        SetMonData(mon, MON_DATA_HELD_ITEM, &sim->party[i].item);
+        MonotypeSim_FinishMon(mon, &sim->slots[i]);
+    }
+}
+
 // The player's team for this request, at `level`, against a trainer of this class.
 void MonotypeSim_BuildTeam(const struct MonotypeSim *sim, u32 level, u32 trainerClass)
 {
@@ -106,9 +140,17 @@ void MonotypeSim_BuildTeam(const struct MonotypeSim *sim, u32 level, u32 trainer
     // the mentor speaks before a Gym's first fight, not before the rematches or any other boss
     bool32 gym = trainerClass == TRAINER_CLASS_LEADER && sim->badges < NUM_BADGES;
 
-    MonotypeBuildPlayerTeam(gParties[B_TRAINER_PLAYER], sim->type, sim->badges, level, sim->partySize, sim->style, sim->items, sim->seed, sim->carry,
-                            league ? 2 + ((sim->seed >> 9) & 1) : 0, // the League: two or three guardians and legendaries
-                            gym && (sim->mentor & MONOTYPE_SIM_ADVISED) ? GetMonotypeGymAdvice(sim->type, sim->badges) : NULL);
+    if (sim->team == MONOTYPE_SIM_TEAM_REPLAY)
+    {
+        BuildReplayTeam(sim);
+        return;
+    }
+    if (sim->team == MONOTYPE_SIM_TEAM_SHAPED)
+        MonotypeBuildShapedTeam(gParties[B_TRAINER_PLAYER], sim, level, gym ? GetMonotypeGymAdvice(sim->type, sim->badges) : NULL);
+    else
+        MonotypeBuildPlayerTeam(gParties[B_TRAINER_PLAYER], sim->type, sim->badges, level, sim->partySize, sim->style, sim->items, sim->seed, sim->carry,
+                                league ? 2 + ((sim->seed >> 9) & 1) : 0, // the League: two or three guardians and legendaries
+                                gym && (sim->mentor & MONOTYPE_SIM_ADVISED) ? GetMonotypeGymAdvice(sim->type, sim->badges) : NULL);
     if (gym && (sim->mentor & MONOTYPE_SIM_GYM_TM))
         MonotypeSim_TeachGymTm(sim->type, sim->badges);
 }
@@ -157,10 +199,12 @@ bool32 MonotypeSim_TryStart(void)
     }
 
     // The bag a player brings to a boss: what the Marts sell by then, and more of it the better they play
-    // (2, 3 or 4 uses: the AI's item list holds 4).
+    // (2, 3 or 4 uses: the AI's item list holds 4). A team shaped like a real one brings what its player used.
     for (u32 i = 0; i < ARRAY_COUNT(gMonotypeSimBag); i++)
     {
-        if (i >= 2 + min(sim->skill, MONOTYPE_SIM_SKILL_STRONG))
+        if (sim->team != MONOTYPE_SIM_TEAM_SAMPLED)
+            gMonotypeSimBag[i] = sim->bag[i];
+        else if (i >= 2 + min(sim->skill, MONOTYPE_SIM_SKILL_STRONG))
             gMonotypeSimBag[i] = ITEM_NONE;
         else
             gMonotypeSimBag[i] = sim->badges < 2 ? ITEM_POTION : sim->badges < 5 ? ITEM_SUPER_POTION : sim->badges < 8 ? ITEM_HYPER_POTION : ITEM_FULL_RESTORE;

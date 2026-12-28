@@ -85,8 +85,9 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 - **Friendship helps in battle, and stays** (owner, Dec 27): the base's `B_AFFECTION_MECHANICS` is on. A Pokémon of the
   player's at friendship 255 lands a critical hit about every other attack, has 1 chance in 5 to hang on at 1 HP, 1 in
   10 to dodge and 1 in 5 to shake off a status; from 220 a smaller hang-on and more experience; a Mega gets none. Nearly
-  every game reaches it before the League (121 of 126 in round 4). It is part of the player feeling powerful, and the
-  real games' win rates include it. The simulator's teams do not have it, so its League figures read lower than real games.
+  every game has one there before the League (121 of 126 in round 4); in round 5 it was two of five Pokémon in the League and a
+  quarter of them at Tate & Liza (`agents/results/real_teams_r5b.md`). It is part of the player feeling powerful, and the
+  real games' win rates include it; so do the simulator's, whose teams have it as often.
 - **Three trials** (Badges 3, 5, 7): guardian, relic, Master Ball. A guardian meets the player at the party's average level (25, 36 or
   46 at least) with perfect IVs, and joins like that (it joins the party, so no high fixed level). Its aura counts only in the
   battle: +1 to +2 a stat at the first trial, +2 to +3 at the second and third (1 or 2 hits felled them before).
@@ -142,8 +143,9 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 - **Win targets:** first tries won by real players, for a type with a good / even / bad
   matchup. Gyms 1 to 3 as they were (81 to 91%), one level up for the types the Leader beats; Gyms 4 to 6 75 / 65 / 50; Gyms 7 and 8
   70 / 55 / 40; each Elite Four fight about 80, Wallace 70 to 75 (the Champion is a little harder); the rival and Wally
-  in the same band; Magma, Aqua and route trainers easier. A little grinding in particular spots is meant, not everywhere. The sim compares
-  types, played games set each boss's level (first tries won in the last 52 played games: Route 103 72%, Roxanne 76, Brawly 75, Wattson 95, Flannery 80, Norman 75,
+  in the same band; Magma, Aqua and route trainers easier. A little grinding in particular spots is meant, not everywhere. The sim's teams
+  are shaped like real players' and it wins about as often as they do (within 5 points on average, `agents/results/sim_fit_r5b.md`; read it with the
+  advice as played); played games set each boss's level (first tries won in the last 52 played games: Route 103 72%, Roxanne 76, Brawly 75, Wattson 95, Flannery 80, Norman 75,
   the rival on Route 119 80, Winona 95, Tate & Liza 85, Juan 94, Drake 10 of 12; players reach the League at about Lv70). `agents/players/grind.py` reads what a loss costs. The owner's measure (Dec 25): about 20 minutes of training between a loss and the win is fine; the aim is slightly difficult but very fun, a player who feels powerful against enemies that are powerful too.
 - **A trial guardian always knows an attack of the player's type**: `sGuardianAttacks` in `app/src/monotype/trials.c`.
 - **How a boss is eased against a type:** levels first, never more than four down. Past that it

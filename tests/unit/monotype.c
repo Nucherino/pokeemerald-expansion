@@ -1018,6 +1018,214 @@ TEST("Monotype sim: every team is on-type, has no repeats, and every Pokémon ha
     }
 }
 
+// A request for the simulator: a team shaped as asked (BAL-024), here the starter and ordinary catches, every place alike.
+static void ShapedSim(struct MonotypeSim *sim, u32 type, u32 badges, u32 size, u32 seed)
+{
+    memset(sim, 0, sizeof(*sim));
+    sim->team = MONOTYPE_SIM_TEAM_SHAPED;
+    sim->type = type;
+    sim->badges = badges;
+    sim->seed = seed;
+    for (u32 i = 0; i < size; i++)
+    {
+        sim->slots[i].kind = i == 0 ? MONOTYPE_SIM_SLOT_STARTER : MONOTYPE_SIM_SLOT_CATCH;
+        sim->slots[i].hp = 100;
+    }
+    VarSet(VAR_MONOTYPE, type);
+}
+
+// BAL-024: the simulated player's team has the shape of a real one, place by place.
+TEST("Monotype sim: each place of the player's team gets its Pokémon, level, effort values, friendship and item")
+{
+    static const struct MonotypeSimSlot sSlots[PARTY_SIZE] =
+    {
+        {MONOTYPE_SIM_SLOT_CATCH, -4, 60, 201, 0, 0, ITEM_NONE, 100},
+        {MONOTYPE_SIM_SLOT_STARTER, 5, 85, 255, 1, 0, MONOTYPE_SIM_TYPE_ITEM, 50},
+        {MONOTYPE_SIM_SLOT_GUARDIAN + 1, 1, 40, 180, 0, 0, MONOTYPE_SIM_MEGA_STONE, 100},
+        {MONOTYPE_SIM_SLOT_LEGENDARY, 0, 20, 90, 0, 0, ITEM_LEFTOVERS, 0},
+        {MONOTYPE_SIM_SLOT_GUARDIAN + 2, 0, 41, 220, 2, 0, ITEM_NONE, 100},
+        {MONOTYPE_SIM_SLOT_LEGENDARY, -2, 10, 70, 0, 0, ITEM_NONE, 1},
+    };
+    struct Pokemon *party = gParties[B_TRAINER_PLAYER];
+    struct MonotypeSim sim;
+    u32 type = TYPE_FIRE;
+
+    PARAMETRIZE { type = TYPE_FIRE; }
+    PARAMETRIZE { type = TYPE_WATER; }
+    PARAMETRIZE { type = TYPE_GHOST; }
+    ShapedSim(&sim, type, NUM_BADGES, 0, 99);
+    memcpy(sim.slots, sSlots, sizeof(sSlots));
+    EXPECT_EQ(MonotypeBuildShapedTeam(party, &sim, 60, NULL), PARTY_SIZE);
+    for (u32 i = 0; i < PARTY_SIZE; i++)
+    {
+        EXPECT_EQ(GetMonData(&party[i], MON_DATA_LEVEL), 60 + sSlots[i].level);
+        EXPECT_EQ(GetMonData(&party[i], MON_DATA_FRIENDSHIP), sSlots[i].friendship);
+        for (u32 stat = 0; stat < NUM_STATS; stat++)
+            EXPECT_EQ(GetMonData(&party[i], MON_DATA_HP_EV + stat), sSlots[i].effort);
+    }
+    EXPECT_EQ(GetMonData(&party[0], MON_DATA_HP), GetMonData(&party[0], MON_DATA_MAX_HP));
+    EXPECT_EQ(GetMonData(&party[1], MON_DATA_HP), GetMonData(&party[1], MON_DATA_MAX_HP) / 2);
+    EXPECT_EQ(GetMonData(&party[3], MON_DATA_HP), 0);
+    EXPECT_GT(GetMonData(&party[5], MON_DATA_HP), 0);
+    EXPECT(IsGrownFrom(GetMonData(&party[1], MON_DATA_SPECIES), gMonotypeStarters[type][0], 0)
+        || IsGrownFrom(GetMonData(&party[1], MON_DATA_SPECIES), gMonotypeStarters[type][1], 0)
+        || IsGrownFrom(GetMonData(&party[1], MON_DATA_SPECIES), gMonotypeStarters[type][2], 0));
+    EXPECT_NE(GetMonData(&party[1], MON_DATA_HELD_ITEM), ITEM_NONE);
+    EXPECT_EQ(GetMonData(&party[2], MON_DATA_SPECIES), GetMonotypeTrialInfo(type, 1, 1));
+    EXPECT_EQ(GetMonData(&party[2], MON_DATA_HELD_ITEM), GetMonotypeTrialInfo(type, 1, 2));
+    EXPECT_EQ(GetMonData(&party[3], MON_DATA_HELD_ITEM), ITEM_LEFTOVERS);
+    EXPECT_NE(GetMonData(&party[3], MON_DATA_SPECIES), GetMonData(&party[5], MON_DATA_SPECIES));
+    EXPECT_EQ(GetMonData(&party[4], MON_DATA_SPECIES), GetMonotypeTrialInfo(type, 2, 1));
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
+// Its moves are those a player keeps while a Pokémon grows up, not the best it could know.
+TEST("Monotype sim: the player's Pokémon know moves of their level, and evolve by item only when it was used")
+{
+    struct Pokemon *party = gParties[B_TRAINER_PLAYER];
+    struct MonotypeSim sim;
+    u32 evolved = 0, tms;
+
+    PARAMETRIZE { tms = 0; }
+    PARAMETRIZE { tms = 1; }
+    for (u32 seed = 0; seed < 12; seed++) // Brawly's time, Fire: Vulpix and Growlithe evolve by a stone
+    {
+        u32 count;
+
+        ShapedSim(&sim, TYPE_FIRE, 1, 5, seed);
+        for (u32 i = 0; i < 5; i++)
+            sim.slots[i].tms = tms;
+        sim.itemPercent = seed < 6 ? 0 : 100;
+        count = MonotypeBuildShapedTeam(party, &sim, 16, NULL);
+        for (u32 i = 0; i < count; i++)
+        {
+            enum Species species = GetMonData(&party[i], MON_DATA_SPECIES);
+            u32 foreign = 0;
+
+            for (u32 j = 0; j < MAX_MON_MOVES; j++)
+            {
+                enum Move move = GetMonData(&party[i], MON_DATA_MOVE1 + j);
+                bool32 own = move == MOVE_NONE;
+
+                for (enum Species form = species; form != SPECIES_NONE; form = GetSpeciesPreEvolution(form))
+                {
+                    const struct LevelUpMove *learnset = GetSpeciesLevelUpLearnset(form);
+
+                    for (u32 k = 0; learnset[k].move != LEVEL_UP_MOVE_END; k++)
+                        own |= learnset[k].move == move && learnset[k].level <= 16;
+                }
+                foreign += !own;
+            }
+            EXPECT_LE(foreign, tms);
+            if (species == SPECIES_NINETALES || species == SPECIES_ARCANINE)
+            {
+                EXPECT_GE(seed, 6);
+                evolved++;
+            }
+        }
+    }
+    EXPECT_GT(evolved, 0);
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
+TEST("Monotype sim: every shaped team is on-type, full, and has attacks")
+{
+    struct MonotypeSim sim;
+
+    for (enum Type type = TYPE_NONE + 1; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (!IsValidMonotype(type))
+            continue;
+        for (u32 badges = type % 4; badges <= NUM_BADGES; badges += 4) // a sample: each build takes a while
+        {
+            u32 level = 12 + badges * 5, count, attackers = 0;
+
+            ShapedSim(&sim, type, badges, PARTY_SIZE, type * 100 + badges);
+            count = MonotypeBuildShapedTeam(gParties[B_TRAINER_PLAYER], &sim, level, NULL);
+            EXPECT_EQ(count, PARTY_SIZE);
+            for (u32 i = 0; i < count; i++)
+            {
+                struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][i];
+                bool32 attacks = FALSE;
+
+                EXPECT(HasType(GetMonData(mon, MON_DATA_SPECIES), type));
+                EXPECT_EQ(GetMonData(mon, MON_DATA_LEVEL), level);
+                for (u32 j = 0; j < MAX_MON_MOVES; j++)
+                {
+                    enum Move move = GetMonData(mon, MON_DATA_MOVE1 + j);
+                    if (move != MOVE_NONE && GetMoveCategory(move) != DAMAGE_CATEGORY_STATUS)
+                        attacks = TRUE;
+                }
+                attackers += attacks;
+            }
+            EXPECT_GE(attackers, count - 1); // a cocoon caught as one has none
+            if (type != TYPE_FIRE)
+                continue;
+            // The same request builds the same team.
+            enum Species last = GetMonData(&gParties[B_TRAINER_PLAYER][count - 1], MON_DATA_SPECIES);
+            MonotypeBuildShapedTeam(gParties[B_TRAINER_PLAYER], &sim, level, NULL);
+            EXPECT_EQ(last, GetMonData(&gParties[B_TRAINER_PLAYER][count - 1], MON_DATA_SPECIES));
+        }
+    }
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
+// The three ways a shaped team takes the mentor's advice differ in nothing else.
+TEST("Monotype sim: a shaped team holds all the advised Pokémon with their TMs, as many as were played, or none")
+{
+    static const u8 sLevels[NUM_BADGES] = {12, 17, 24, 30, 32, 40, 48, 53}, sSizes[NUM_BADGES] = {1, 4, 4, 5, 6, 6, 6, 6};
+    struct Pokemon *party = gParties[B_TRAINER_PLAYER];
+    struct MonotypeSim sim;
+    u32 gym = 0;
+
+    for (u32 i = 0; i < NUM_BADGES; i++)
+        PARAMETRIZE { gym = i; }
+    for (u32 type = 0; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        const struct MonotypeGymAdvice *advice;
+        u32 count, held;
+
+        if (GetMonotypeMentorName(type) == NULL)
+            continue;
+        ShapedSim(&sim, type, gym, sSizes[gym], type + 256);
+        advice = GetMonotypeGymAdvice(type, gym);
+
+        sim.mentor = MONOTYPE_SIM_ADVISED;
+        count = MonotypeBuildShapedTeam(party, &sim, sLevels[gym], advice); // (a team of one grows for them)
+        for (u32 i = 0; i < MONOTYPE_ADVICE_PICKS && advice[i].species != SPECIES_NONE; i++)
+        {
+            u32 found = 0;
+
+            for (u32 k = 0; k < count; k++)
+                found += IsGrownFrom(GetMonData(&party[k], MON_DATA_SPECIES), advice[i].species, 0) && MonKnowsMove(&party[k], GetItemTMHMMoveId(advice[i].tm));
+            EXPECT_EQ(found, 1);
+        }
+
+        if (gym < 4)
+            continue; // a type may have nothing but the mentor's Pokémon to catch so early
+        for (u32 played = 0; played < 2; played++)
+        {
+            sim.mentor = played ? MONOTYPE_SIM_AS_PLAYED : 0;
+            sim.slots[2].advised = played;
+            EXPECT_EQ(MonotypeBuildShapedTeam(party, &sim, sLevels[gym], advice), PARTY_SIZE);
+            held = 0;
+            for (u32 k = 0; k < PARTY_SIZE; k++)
+            {
+                for (u32 i = 0; i < MONOTYPE_ADVICE_PICKS && advice[i].species != SPECIES_NONE; i++)
+                {
+                    if (IsGrownFrom(GetMonData(&party[k], MON_DATA_SPECIES), advice[i].species, 0))
+                    {
+                        held++;
+                        break;
+                    }
+                }
+            }
+            EXPECT_EQ(held, played);
+        }
+    }
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
 static enum Species BaseForm(enum Species species)
 {
     while (GetSpeciesPreEvolution(species) != SPECIES_NONE)
