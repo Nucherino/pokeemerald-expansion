@@ -32,6 +32,7 @@ WHERE WHAT IS (all in play/; each module's header says more, and what it needs f
   Doing things with the buttons
     replies.py    what every tool that acts answers, and the news a reply must carry
     menus.py      battle boxes, START menu, bag, party screen, PC boxes
+    rooms.py      the way through Fortree's gates and Mossdeep's statues, worked out before a step
     walking.py    walk_to, steps; field moves, floor switches, the rooms with a puzzle
     travel.py     go, sweep
     battles.py    battle; the automatic battler; new moves

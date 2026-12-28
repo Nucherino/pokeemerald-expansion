@@ -1,15 +1,17 @@
 """Getting about on one map: walking planned steps and field moves, the Mach Bike up a muddy slope, floor switches and
-the rooms with a puzzle (Fortree's gates, Sootopolis's ice, Mossdeep's statues), and the tools `walk_to` and `steps`.
+the rooms with a puzzle (Sootopolis's ice; Fortree's gates and Mossdeep's statues, solved in rooms.py), and the tools `walk_to` and `steps`.
 `go` (travel.py) builds on these.
-Needs common, maps, menus, replies, story and Game."""
+Needs common, maps, menus, replies, rooms, story and Game."""
 
 import heapq
 import re
 import struct
 import time
+import zlib
 
 from .common import BUTTON, CALL_SECONDS, FLAG_IDS, ITEM_IDS, REPO, STEPS, source
 from .maps import CURRENTS, Area, area, ice_path, plan, same_level, shut_by
+from . import rooms
 from .game import Game, game
 from .menus import bag_pick, start_menu
 from .replies import report
@@ -61,22 +63,22 @@ def walk(g: Game, steps: str) -> tuple[int, str]:
 
 
 def search(g: Game, spot: tuple[int, int], limit: int = 1500) -> bool | None:
-    """A room whose way changes as you walk it (Fortree's turning gates, ice that cracks): find the way by
-    walking it. A search over real steps, nearest to `spot` first, with a snapshot at each new
+    """A room whose way is not in its map's file and that nothing here can work out (rooms.py does Fortree's gates and
+    Mossdeep's statues): find the way by walking it. A search over real steps, nearest to `spot` first, with a snapshot at each new
     place-and-room-state. Stops where a step starts something (a trainer's eyes): the
     game is left there. False, back at the start, if `limit` places (or four calls' time) don't reach it.
     None, back at the start, when this call's time is up (a search passed two minutes inside one leg, TLS-060):
-    it is kept in g.unfinished, and the same search from the same state goes on where it stopped.
-    shortcut: the room's state is its tiles, the 16 temporary variables (the gates' positions) and where its
-    people and things stand (Mossdeep's sliding blocks); add what another puzzle keeps elsewhere."""
+    it is kept in g.unfinished, and the same search from the same state goes on where it stopped, in the player's next
+    session too (Game.keep_search).
+    shortcut: the room's state is its tiles, the 16 temporary variables and where its people and things stand; add
+    what another puzzle keeps elsewhere."""
     folder, states = g.map_folder(), g.e.folder / "states"
     def key():
         me = g.player()
         g.refresh()
         people = len(area(folder).json.get("object_events", []))  # (not the Pokémon that follows you)
-        # shortcut: only the people and things on screen count (all of them makes Mossdeep Gym 180,000 states),
-        # so a switch that moves things off screen can be missed: see mossdeep()
-        return (me["x"], me["y"], area(folder).blocks, g.e.read(g.save1() + g.vars_at, 32),
+        # shortcut: only the people and things on screen count, so a switch that moves things off screen can be missed
+        return (me["x"], me["y"], zlib.crc32(area(folder).blocks), g.e.read(g.save1() + g.vars_at, 32),
                 tuple(sorted((o["local"], o["x"], o["y"]) for o in g.objects() if o["here"] and 0 < o["local"] <= people)))
 
     def walls(x: int, y: int) -> str:
@@ -91,6 +93,7 @@ def search(g: Game, spot: tuple[int, int], limit: int = 1500) -> bool | None:
     # (all that a snapshot would take back: nothing of it may have changed since, a healed or used-up thing least of all)
     held = lambda: (g.money(), str(g.bag()), [(m["id"], m["hp"], m["status"], m["moves"]) for m in g.party()])
     kept, g.unfinished = g.unfinished, None
+    g.keep_search()  # (the snapshots change from here on)
     if kept and (kept["folder"], kept["spot"], kept["start"], kept["held"]) == (folder, spot, start, held()):
         seen, queue, spent = kept["seen"], kept["queue"], kept["spent"]
     else:
@@ -255,39 +258,25 @@ def sootopolis(g: Game) -> bool:
     return False
 
 
-def mossdeep(g: Game) -> str | bool | None:
-    """Mossdeep Gym's last lock: the green switch at (15, 34) turns the statues in the small room at (11-13, 32-35),
-    which is entered from the pad at (11, 3) and left by the pad at (13, 32) into the Leaders' room.
-    Returns a report if something stopped the walk (a trainer), "" once in the Leaders' room, None if it can't, False
-    when this call's time is up in one of its searches (call again: it goes on there).
-    shortcut: a route written by hand for this one room, because the search can't see statues off screen."""
-    # Cut in the second search: the switch of the first is done, and going back to it would turn the statues again.
-    second = bool(g.unfinished) and g.unfinished["spot"] == (11, 3)
-    for attempt in range(3):
-        for spot in ((11, 3),) if second and not attempt else ((15, 34), (11, 3)):
-            me = g.player()
-            if 11 <= me["x"] <= 13 and me["y"] >= 32:
+def set_off(g: Game, spot: tuple[int, int]) -> bool:
+    """After a step onto a switch or pad of Mossdeep's Gym: wait until its statues or the warp have come to rest.
+    False if you are not free then (a trainer)."""
+    folder = g.map_folder()
+    for again in (False, True):
+        now = last = None
+        for _ in range(80):  # the same free tile twice running
+            g.e.command("wait 8")
+            now = (g.player()["x"], g.player()["y"]) if free(g) else None
+            if now and now == last or g.in_battle():
                 break
-            if (me["x"], me["y"]) != spot:
-                found = search(g, spot)
-                if found is None:
-                    return False
-                if not found:
-                    return None
-            why, said = g.advance()
-            if why != "free":
-                return report(g, why, said)
-            for _ in range(5 if spot == (15, 34) else 1):  # onto the switch until the way past the statues is clear
-                walk_xy(g, *spot)
-                g.advance()
-                if spot != (15, 34) or not {(o["x"], o["y"]) for o in g.objects() if o["here"]} & {(12, 34), (13, 34), (13, 33)}:
-                    break
-                walk(g, "R")
-        walk(g, "RURUU")
-        g.advance()
-        if g.player()["x"] > 14 and g.player()["y"] < 12:
-            return ""
-    return None
+            last = now
+        if not now or g.map_folder() != folder:
+            return False
+        if now == spot and spot in rooms.pads() and not again:  # (the walk let go of the button as it landed)
+            step_on(g, folder, *spot)
+        else:
+            break
+    return True
 
 
 def ride(g: Game, on: bool) -> bool:
@@ -576,16 +565,20 @@ ARROWS = {"MB_NORTH_ARROW_WARP": "U", "MB_STAIRS_OUTSIDE_ABANDONED_SHIP": "U", "
 def walk_xy(g: Game, x: int, y: int, level: int = 0) -> tuple[str, bool]:
     """Walk to a tile of this map, or beside it if it can't be stood on, or as near as the map allows.
     level: the level of what stands there, if something does: you can be under it, on the same tile, and not there.
+    In the Gyms of rooms.py by the way worked out there, through their gates, switches and pads.
     Returns how the walk ended (done, or what stopped it) and whether it got there."""
     a, avoid, why, exact = area(g.map_folder()), set(), "done", True
-    for _ in range(12):
+    missed: set = set()
+    for _ in range(40 if a.folder == rooms.STATUES else 12):  # (a leg to each switch and pad)
         me = g.player()
         if (me["x"], me["y"]) == (x, y) and same_level(me["elevation"], level):
             # An exit mat (the way out of most buildings) only works when you push against the wall behind it.
             if a.tile(x, y)[2] in ARROWS:
                 walk(g, ARROWS[a.tile(x, y)[2]])
             break
-        steps, face, exact = a.route((me["x"], me["y"]), me["elevation"], (x, y), me["surfing"],
+        solved = rooms.way(g, a, me, (x, y), level, avoid)
+        steps, face, exact = (*solved[:2], True) if solved else a.route(
+                                     (me["x"], me["y"]), me["elevation"], (x, y), me["surfing"],
                                      in_the_way(g, a, me) - (live_switches(a) & {(x, y)}), avoid, g.can(), level)  # (a switch asked for by name is stepped on)
         if not exact and any(o["wild"] for o in g.objects()):  # a wild Pokémon shuts the only way: into it
             through = a.route((me["x"], me["y"]), me["elevation"], (x, y), me["surfing"],
@@ -597,9 +590,17 @@ def walk_xy(g: Game, x: int, y: int, level: int = 0) -> tuple[str, bool]:
                 g.e.command(f"press {BUTTON[face]} 2 10")
             break
         done, why = follow(g, steps)
-        if why == "blocked":
+        if solved and solved[2] and why != "blocked":
+            if not set_off(g, solved[2]):
+                why = "stop"
+                break
+            why = "done"
+        elif why == "blocked":
             at = g.player()
-            avoid.add((at["x"], at["y"], steps[done].upper()))  # the game refused this step: plan around it
+            refused = (at["x"], at["y"], steps[done].upper())
+            # The game refused this step: plan around it. (By a way worked out only the second time there: `path` counts a
+            # ledge as two steps, so what follows one can go astray, and another state of the room allows the step.)
+            (missed if solved and refused not in missed else avoid).add(refused)
         elif why != "done":
             break
     return why, exact

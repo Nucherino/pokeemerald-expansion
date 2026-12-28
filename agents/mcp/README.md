@@ -27,6 +27,7 @@ module that uses `gba` (the server) also goes into `PARTS` there.
 | `replies.py` | what every tool that acts answers, and the news a reply must carry (a Pokémon joined, an item received or handed over, money, a Mega Evolution, counted where a trip has the same one several times; once a run, what to do with the Mega Stone) |
 | `menus.py` | battle boxes, START menu, bag, party screen (`party_cursor`: two columns of three, a tag battle in one line), PC boxes |
 | `walking.py` | `walk_to`, `steps`; field moves, the Mach Bike up muddy slopes, floor switches, rooms with a puzzle |
+| `rooms.py` | the way through Fortree's gates and Mossdeep's statues, switches and pads, worked out from the map and memory before a step is taken |
 | `travel.py` | `go`, `sweep` |
 | `battles.py` | `battle` (`"fight N mega"` Mega Evolves), the automatic battler (Mega Evolves at the first turn it can), new moves |
 | `wild.py` | `train`, `catch` |
@@ -39,7 +40,10 @@ module that uses `gba` (the server) also goes into `PARTS` there.
 
 A trip, `train` or an automatic battle hands back after about 90 seconds (`CALL_SECONDS`), saying to call again:
 Claude Code moves a call that takes 2 minutes to the background, and the next ones would hang behind it. This holds
-inside a room's search too (`walking.search`, Mossdeep's Gym): the next `go` carries the search on where it stopped.
+inside a room's search too (`walking.search`, for a room whose way no file tells): the next `go` carries the search on
+where it stopped, in the player's next session as well (`states/search.txt` and the snapshots beside it). Fortree's and
+Mossdeep's Gyms are not searched: `rooms.py` works their way out, again after every fight, in a second or two. Where
+Fortree's gates stand so that nobody can be reached (down the ledges from Winona), `go` leaves by the door and comes in again.
 `go`'s handback names the map and tile; the second handback in a row without a step gives the trip up and says whether
 the way took too long to work out or a step doesn't get through.
 

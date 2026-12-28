@@ -3,6 +3,7 @@ people, money, bag and flags. Its other methods are in pokemon.py, screen.py and
 of a running emulator. Nothing here presses a button.
 Needs common, maps and those three."""
 
+import ast
 import csv
 import json
 import re
@@ -47,8 +48,12 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
         self.seen = {row["key"] for row in csv.DictReader(open(album)) if row["key"]} if album.exists() else set()
         self.fresh: list[tuple[str, Path]] = []  # pictures the player has not been shown yet
         self.deadline = float("inf")  # when the tool call that is running should hand back (play_tools.telling)
-        self.unfinished = None  # a search of a room cut short by that (walking.search)
-        self.pending = None  # ...and the trip it belongs to (travel.go)
+        # A search of a room cut short by that (walking.search), and the trip it belongs to (travel.go). Kept in the run's
+        # folder too: a new session of the same game started the search over (TLS-068).
+        self.unfinished = self.pending = None
+        self.search_file = emulator.folder / "states" / "search.txt"
+        if self.search_file.exists():
+            self.unfinished, self.pending = ast.literal_eval(self.search_file.read_text())
         self.stalled = None  # (label, [((map, x, y), without a step)]): where calls of this `go` ran out of time (travel.py)
         self.field: list[str] = []  # the field's last lines (screen.advance)
         self.news: list[str] = []  # what the game told that no reply has carried yet (screen.is_news)
@@ -60,6 +65,13 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
         status = emulator.folder / "status.json"
         self.status = json.loads(status.read_text()) if status.exists() else {
             "state": "playing", "badges": 0, "trainers": 0, "maps": [], "playtime": 0, "progress_at": 0, "losses": {}, "battles": 0}
+
+    def keep_search(self) -> None:
+        """Write the search cut short to the run's folder, or take it away there if there is none."""
+        if self.unfinished:
+            self.search_file.write_text(repr((self.unfinished, self.pending)))
+        else:
+            self.search_file.unlink(missing_ok=True)
 
     # -- memory --
     def refresh(self) -> None:

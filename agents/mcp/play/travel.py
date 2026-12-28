@@ -1,6 +1,6 @@
 """The tools `go` and `sweep`: trips across maps to a place or a person, clearing the trainers and item balls on the way
 and healing when the party is worn out.
-Needs common, maps, walking, battles, replies, story, team (lead), talking (interact), services (heal) and Game."""
+Needs common, maps, rooms, walking, battles, replies, story, team (lead), talking (interact), services (heal) and Game."""
 
 import difflib
 import os
@@ -10,10 +10,11 @@ import time
 
 from .common import BOSS, BUTTON, FLAG_IDS, MENTOR, STEPS, TRAINER_IDS, squash
 from .maps import GYM_DOORS, LEAGUE, LEAGUE_HALL, OUTDOORS, STEP_ON_WARPS, WALLS, area, flies_first, is_center, journey, plan, same_level, storm, walked
+from . import rooms
 from .game import Game, game
 from .story import (mentor_center, next_step, prop, rematch, rival_name, rival_now, rival_spot, shows, trial, way)
 from .replies import mega_slot, report
-from .walking import (back_to_the_map, blocked_by, boulders, carried_on, folder_now, follow, free, in_the_way, mossdeep, need_bike, needed, plain_push,
+from .walking import (back_to_the_map, blocked_by, boulders, carried_on, folder_now, follow, free, in_the_way, need_bike, needed, plain_push,
     pressed_ice, push, pushed_note, ready, search, sootopolis, step_on, switch_order, walk, walk_xy)
 from .battles import settle, tell
 from .services import center_name, fly, flyable, hall_open, heal, nearest_centers
@@ -385,35 +386,22 @@ def go(name: str, to: str, fight: bool = True) -> str:
         found = search(g, spot)
         if found is None:
             g.pending = {"target": target, "number": number, "spot": spot}
+            g.keep_search()
             return told() + later(True) + g.poll()
         if not found:
             return ""
         walk_xy(g, *spot)
         why, said = g.advance()
         return (met(g, label, number) if why == "free" and not said else "") + report(g, why, said)
-    def maze() -> str | None:
-        """walking.mossdeep: a reply where something stops it (or its time), else None and the trip goes on."""
-        nonlocal deadline
-        said = mossdeep(g)
-        if said is False:
-            g.pending = {"target": target, "spot": None}
-            return told() + later(True) + g.poll()
-        if said is None:
-            deadline = float("inf")  # it failed: go on to say so, not "call again" for ever
-        return said or None
     # A search of this room that the last call's time cut short goes on first: any step taken before it would undo it.
     cut, g.pending = (None, g.pending) if nested else (g.pending, None)
     if g.unfinished and not nested and not (cut and cut["target"] == target and g.map_folder() == g.unfinished["folder"]
             and (g.player()["x"], g.player()["y"]) == g.unfinished["start"][:2]):
         g.unfinished = None  # asked for something else, or moved since: from the start
     if cut and g.unfinished and free(g):
-        if cut["spot"] is None:
-            pressed.add("maze")
-            reply = maze()
-        else:
-            pressed.add("searched")
-            label = target[3]  # (as the loop below has it: `met` asks by the trainer's name)
-            reply = searched(cut["number"], cut["spot"]) or None
+        pressed.add("searched")
+        label = target[3]  # (as the loop below has it: `met` asks by the trainer's name)
+        reply = searched(cut["number"], cut["spot"])
         if reply:
             return reply
     def kept(kind: str) -> None:
@@ -619,7 +607,25 @@ def go(name: str, to: str, fight: bool = True) -> str:
             arrived = lambda b, came: b.folder == "MauvilleCity"  # first to the city: its Gym's door is taken
         # Without the wild Pokémon: one in a corridor one tile wide sent the trip back out by another ladder and in again
         # (Victory Road's loop, all 18 games of Dec 23). walk_xy goes round one where it can, else into it: a battle.
-        leg = plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me, wild=False), g.can(), arrived)
+        # In Fortree's and Mossdeep's Gyms the whole way is worked out from gates, switches and pads (rooms.py), and walk_xy walks it.
+        within = folder in (rooms.GATES, rooms.STATUES) and target[0] in ("person", "tile") and target[1] == folder
+        solved = within and rooms.way(g, a, me, spot)
+        if within and not solved and folder == rooms.GATES and "gates" not in pressed:
+            # The gates can stand so that nobody inside can be reached (down the ledges from Winona): the door sets them anew.
+            walk_xy(g, a.json["warp_events"][0]["x"], a.json["warp_events"][0]["y"])
+            why, said = g.advance()
+            if why != "free":
+                stop = settle(name, g, why, said, heard) if fight else report(g, why, said)
+                if stop:
+                    return told() + stop
+                continue
+            pressed.add("gates")
+            if g.map_folder() != folder:
+                walk(g, "U")
+                g.advance()
+            been.clear()
+            continue
+        leg = () if solved else plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me, wild=False), g.can(), arrived)
         if os.environ.get("PLAY_DEBUG"):
             print("LEG", folder, me["x"], me["y"], to, sorted(in_the_way(g, a, me)), sorted(g.can()), leg if leg is None else leg[:12] if isinstance(leg, (list, str)) else leg, file=open(os.environ["PLAY_DEBUG"], "a"))
         # A Leader behind the Gym's switches or puzzle can't be planned to from outside (Wattson from Mauville's Center:
@@ -679,12 +685,6 @@ def go(name: str, to: str, fight: bool = True) -> str:
         if leg is None and folder != "SootopolisCity_Gym_1F" and target[0] == "person" and target[1] == "SootopolisCity_Gym_1F":
             # Juan can't be planned to until the ice is walked: first to his floor (from the basement: down the slides, up the ladder)
             leg = plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me), g.can(), lambda b, came: b.folder == "SootopolisCity_Gym_1F")
-        if leg is None and folder == "MossdeepCity_Gym" and target[0] == "person" and target[1] == folder and "maze" not in pressed and not nested:
-            pressed.add("maze")
-            reply = maze()
-            if reply:
-                return reply
-            continue
         if "PUSHABLE_BOULDER" in g.can():  # (also when a way round through other rooms was planned: it led back here, in a loop)
             # Strength boulders (Seafloor Cavern, Victory Road). Where one push opens the way, it is pushed. shortcut: the
             # tools can't solve harder pushes (a search by real steps ran past ten minutes), and an agent jams them. So
@@ -760,7 +760,7 @@ def go(name: str, to: str, fight: bool = True) -> str:
             continue
         if leg is None and target[0] == "person" and target[1] == folder and a.width * a.height <= 2500 and "searched" not in pressed and not nested \
                 and a.json["map_type"] == "MAP_TYPE_INDOOR":  # (outdoors it is a tree to Cut or water: Route 116 took minutes, Dec 23)
-            pressed.add("searched")  # a maze of warp pads and spin tiles (Mossdeep Gym): find the way by walking it
+            pressed.add("searched")  # a maze that rooms.py does not know: find the way by walking it
             reply = searched(number, spot)
             if reply:
                 return reply

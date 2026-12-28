@@ -23,7 +23,7 @@ stands behind a picture the game chooses at run time: a guardian and your rival 
 may come in: `switch` in a single battle, against twins and in STEVEN's tag battle (check_switch), held items
 given and taken and a Mega Evolution, on saves/league.sav (check_mega), and where
 `go` must end up: a tile by map, who is there now, a storm's cave, shut doors, the Seafloor Cavern, Petalburg Gym
-and the League's rival (check_routes), and names, `buy` away from a counter, a walking trainer and what the replies
+and the League's rival (check_routes), Fortree's and Mossdeep's Leaders in one call each (check_rooms), and names, `buy` away from a counter, a walking trainer and what the replies
 say (check_tools). The interviewer's question
 (ask.txt) reaches a reply once and its answer is filed. About fifteen minutes.
 Run it after changing play_tools.py, play/, harness.lua or mcp_server.py."""
@@ -36,6 +36,7 @@ import shutil
 import struct
 import sys
 import tempfile
+import time
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -1098,7 +1099,14 @@ def check_routes() -> None:
     looked = len(g.unfinished["seen"])
     assert search(g, (-9, -9)) is None and len(g.unfinished["seen"]) > looked > 1, (looked, g.unfinished)
     assert (g.player()["x"], g.player()["y"]) == (here["x"], here["y"])
-    g.deadline, g.unfinished = float("inf"), None
+    # ...the player's next session too, which starts the tools anew: it began the search over (TLS-068)
+    looked, g.pending = len(g.unfinished["seen"]), {"target": ("person", "PetalburgCity", 0, "X"), "number": 0, "spot": (-9, -9)}
+    g.keep_search()
+    again = type(g)(g.e)
+    again.deadline = 0
+    assert again.pending == g.pending and search(again, (-9, -9)) is None and len(again.unfinished["seen"]) > looked, (looked, again.unfinished)
+    assert not g.search_file.exists()  # (its snapshots have changed since)
+    g.deadline, g.unfinished, g.pending = float("inf"), None, None
 
     def arrives(expect: str, **arguments) -> None:
         for _ in range(4):
@@ -1199,6 +1207,54 @@ def check_routes() -> None:
     print("ok: go to a tile by map, to who is there now, into a storm's cave and the Seafloor Cavern, through Petalburg Gym, "
           "past the League's rival, into the Sealed Chamber, through Rusturf Tunnel; shut doors are said to be shut; a room's "
           "search hands back; a far legendary is listed; a trip that takes no step is given up")
+
+
+def check_rooms() -> None:
+    """The two Gyms whose way changes as you walk it, Fortree's gates and Mossdeep's statues and pads: `go` reaches the
+    Leader in one call by the way rooms.py works out, without walking.search, which took up to 90 seconds a call and
+    began again after every fight (TLS-068). From the door, from inside, and out again; on the cable car's save."""
+    from play import travel
+    from play.common import TRAINER_IDS
+    from play.services import TOWNS
+    run = "check-rooms"
+    _, call, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
+
+    def flag(number: int, value: bool = True) -> None:
+        at = g.save1() + g.flags_at + number // 8
+        g.e.write(at, bytes([g.u8(at) & ~(1 << number % 8) | value << number % 8]))
+
+    for badge in range(6):
+        flag(g.badge_flag + badge)
+    for town in ("FORTREE_CITY", "MOSSDEEP_CITY"):
+        flag(g.badge_flag + 8 + TOWNS.index(town))
+    for name in ("RECEIVED_DEVON_SCOPE", "HIDE_FORTREE_CITY_KECLEON"):
+        flag(FLAG_IDS["FLAG_" + name])
+    flag(FLAG_IDS["FLAG_HAS_MATCH_CALL"], False)
+    g.e.write(g.at["sWildEncountersDisabled"], b"\x01")
+    for gym, leader in (("FortreeCity_Gym", "WINONA_1"), ("MossdeepCity_Gym", "TATE_AND_LIZA_1")):
+        for trainer in play_tools.area(gym).trainers.values():  # no fights: they are other checks' business
+            flag(g.trainer_flags + TRAINER_IDS[trainer], trainer != leader)
+
+    def searched(*args):
+        raise AssertionError(f"the room was searched by walking it, on {g.map_folder()}")
+
+    search, travel.search = travel.search, searched
+    try:
+        for gym, leader, others in (("FortreeCity_Gym", "WINONA_1", ("HUMBERTO", "DARIUS", "FLINT")),
+                                    ("MossdeepCity_Gym", "TATE_AND_LIZA_1", ("BLAKE", "SYLVIA", "NICHOLAS"))):
+            call("go", f"You are on {gym}", to=gym, fight=False)
+            began = time.monotonic()
+            call("go", f"You are beside {leader}", to=leader)
+            print(f"{leader} from the door: one call, {time.monotonic() - began:.0f} s")
+            for trainer in others:  # each from where the last one left the gates and statues
+                call("go", f"You are beside {trainer}", to=trainer, fight=False)
+            call("go", f"You are beside {leader}", to=leader, fight=False)
+            town = gym.removesuffix("_Gym")
+            call("go", f"You are on {town}.", to=town, fight=False)
+    finally:
+        travel.search = search
+    call("stop", "Stopped")
+    print("ok: Fortree's gates and Mossdeep's statues are worked out, not searched")
 
 
 def check_tools() -> None:
@@ -2038,6 +2094,7 @@ check_muddy_slope()
 check_pictures()
 check_switch()
 check_routes()
+check_rooms()
 check_tools()
 check_replies()
 check_mega()
