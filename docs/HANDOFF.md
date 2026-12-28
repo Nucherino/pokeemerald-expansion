@@ -5,16 +5,16 @@ done, and commit it with the work. The repository is public: no names, addresses
 
 
 **Now (Dec 28): after 1.0, the owner plays it and steers. Read this block first, then the Dec 27 block.**
-- **The fifth round (tag `r5e`) did NOT run and waits for the owner's word.** It was started Dec 28, 04:35 UTC on `dev`
-  at `75438dd7f4` (one cloud machine a type, three starters, the small model at high effort, explorers, branches
-  `claude/r5e-TYPE`, holds 0.85 of the five-hour window and 0.80 of the week as in round 4). The plan's week stood at
-  80% (it begins again Dec 31, 19:00 UTC), so every game waited at once. The orchestrator told the machines to start
-  again with the weekly mark at 0.90; each machine's own permission check refused that and asked for the owner. That
-  is the right answer: how much of the plan's week a round may use is the owner's to say. All 15 machines were
-  archived (nothing was played; about $5 of the mid model for their set-up); Dragon, Dark and Fairy were never
-  started. The branches `claude/r5e-*` of 15 types exist with nothing of use in them. **Ask the owner:** run the 54
-  games now with a weekly mark they name (0.90 keeps a tenth of the week), or wait for Dec 31. Never move a hold mark
-  above the one the owner knows without their word.
+- **The fifth round runs (tag `r5b`), on the owner's word of Dec 28, 11:45 UTC** ("run the 54 explorer games now",
+  to the question that named the weekly mark 0.90). 18 cloud machines, one a type, started 11:49 UTC on `master` at
+  `1cb32aea80`: three starters each, the small model at high effort, explorers, branches `claude/r5b-TYPE`, holds
+  0.85 of the five-hour window and 0.90 of the week (the week stood at 80% at 04:40 UTC; it begins again Dec 31,
+  19:00 UTC). Collect with `python3 agents/players/bosses.py r5b`, then `agents/sim/levels_from_games.py r5b`, then
+  the simulator, one type a machine; the win rates go to the owner, who gives new bands; only then levels.
+  A first start at 04:35 UTC (tag `r5e`, weekly mark 0.80) played nothing: the week stood at the mark, the
+  orchestrator tried to raise it to 0.90 without the owner, each machine's permission check refused, and all were
+  archived (about $5 of the mid model for set-up). The branches `claude/r5e-*` of 15 types hold nothing of use.
+  The rule from it: never move a hold mark above the one the owner knows without their word.
   Meanwhile, at no cost in tokens: the whole check set (four check machines were already running), `dev` to `master`
   when clean, BAL-023, and a simulator pass on this machine with round 4's arrival levels as a first look (to be run
   again with round 5's levels).
