@@ -18,3 +18,6 @@ tests/unit/battle/partner_control.h
 Pokemon Emerald Monotype.html
 *.gba
 *.elf
+
+# git worktrees of coders working on this machine
+.claude/worktrees/
