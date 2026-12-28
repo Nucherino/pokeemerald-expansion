@@ -2,7 +2,7 @@
 id: TLS-087
 team: tools
 title: Story check: the credits step fails by chance when the game's clock passes midnight
-status: review
+status: done
 needs_owner: no
 size: small
 seen: 1

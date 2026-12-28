@@ -2,14 +2,6 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Review (3)
-
-| Ticket | Team | Title | Seen | Size | Owner |
-|---|---|---|---|---|---|
-| [BAL-023](BAL-023-the-simulator-s-player-team-is-what-the.md) | balance | The simulator's player team is what the mentor advises: the Pokemon named for that Gym, with an advised TM, at the levels the 54 explorer games arrive with | 1 | normal |  |
-| [BUG-017](BUG-017-a-battle-freezes-on-the-opposing-whiscas.md) | bugs | A battle freezes on "The opposing Whiscash used Amnesia!" (Seafloor Cavern, Shelly; Electric game 0 of round 5) | 1 | hard |  |
-| [TLS-087](TLS-087-story-check-the-credits-step-fails-by-ch.md) | tools | Story check: the credits step fails by chance when the game's clock passes midnight | 1 | small |  |
-
 ## Approved (1)
 
 | Ticket | Team | Title | Seen | Size | Owner |
@@ -22,7 +14,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 |---|---|---|---|---|---|
 | [ANI-031](ANI-031-aura-from-badge-6-dark-rock-and-bug-show.md) | animation | Aura from Badge 6: Dark, Rock and Bug show only a few specks beside Fire or Flying | 1 | small | **yes** |
 
-## Done (213)
+## Done (216)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -179,6 +171,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-020](archive/BAL-020-glacia-two-levels-higher.md) | balance | Glacia two levels higher | 1 | small | **yes** |
 | [BAL-021](archive/BAL-021-the-rival-heals-the-player-s-team-before.md) | balance | The rival heals the player's team before her ambush on Route 119 | 1 | small |  |
 | [BAL-022](archive/BAL-022-the-opening-feels-too-easy-a-starter-goe.md) | balance | The opening feels too easy: a starter goes from Lv5 to Lv9 by the end of the first rival fight | 1 | small | **yes** |
+| [BAL-023](archive/BAL-023-the-simulator-s-player-team-is-what-the.md) | balance | The simulator's player team is what the mentor advises: the Pokemon named for that Gym, with an advised TM, at the levels the 54 explorer games arrive with | 1 | normal |  |
 | [BUG-001](archive/BUG-001-a-wild-low-key-toxtricity-becomes-amped.md) | bugs | A wild Low Key Toxtricity becomes Amped once caught | 1 | small |  |
 | [BUG-002](archive/BUG-002-raging-bull-shows-normal.md) | bugs | Raging Bull shows NORMAL | 1 | small |  |
 | [BUG-003](archive/BUG-003-raging-bull-counts-as-a-normal-attack-wh.md) | bugs | Raging Bull counts as a Normal attack where the hack asks for an attack of your type | 1 | small |  |
@@ -192,6 +185,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BUG-014](archive/BUG-014-the-credits-parade-shows-the-base-form-n.md) | bugs | The credits parade shows the base form, not your regional form | 1 | small |  |
 | [BUG-015](archive/BUG-015-today-s-totem-stands-in-the-route-118-st.md) | bugs | Today's totem stands in the Route 118 storm cave's mouth | 1 | small |  |
 | [BUG-016](archive/BUG-016-after-a-guardian-s-fight-a-shaded-place.md) | bugs | After a guardian's fight a shaded place stays twice as dark | 1 | small |  |
+| [BUG-017](archive/BUG-017-a-battle-freezes-on-the-opposing-whiscas.md) | bugs | A battle freezes on "The opposing Whiscash used Amnesia!" (Seafloor Cavern, Shelly; Electric game 0 of round 5) | 1 | hard |  |
 | [DOC-001](archive/DOC-001-the-hack-s-code-in-its-own-folder-tables.md) | docs | The hack's code in its own folder, tables apart from rules | 1 | hard |  |
 | [DOC-002](archive/DOC-002-before-the-release-remove-files-nothing.md) | docs | Before the release: remove files nothing uses (app, agents) and bring the documents in step | 1 | normal |  |
 | [REL-001](archive/REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
@@ -222,6 +216,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-084](archive/TLS-084-keys-can-return-while-the-summary-is-sti.md) | tools | keys can return while the summary is still fading in, so the next press is lost | 1 | small |  |
 | [TLS-085](archive/TLS-085-go-says-no-way-from-jagged-pass-to-the-m.md) | tools | go says 'No way' from Jagged Pass to the Magma Hideout (21 games of round 4) | 1 | normal |  |
 | [TLS-086](archive/TLS-086-check-play-fails-on-dev-with-all-of-dec.md) | tools | check_play fails on dev with all of Dec 28's tool fixes together: three runs, three failures, each after a loaded state | 1 | hard |  |
+| [TLS-087](archive/TLS-087-story-check-the-credits-step-fails-by-ch.md) | tools | Story check: the credits step fails by chance when the game's clock passes midnight | 1 | small |  |
 | [TXT-002](archive/TXT-002-27-kinds-in-one-place-25-kinds-in-anothe.md) | text | "27 kinds" in one place, "25 kinds" in another | 1 | small |  |
 | [TXT-013](archive/TXT-013-next-step-does-not-say-what-to-do-inside.md) | text | Next Step does not say what to do inside the Magma Hideout | 1 | small |  |
 | [TXT-026](archive/TXT-026-the-one-that-beat-you-a-lost-boss-fight.md) | text | The one that beat you: a lost boss fight leaves nothing behind on the next try | 1 | normal | **yes** |

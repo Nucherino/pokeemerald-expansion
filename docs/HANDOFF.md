@@ -35,8 +35,11 @@ done, and commit it with the work. The repository is public: no names, addresses
   checkpoints, and the orchestrator reads its work every 25 minutes and steers): measure the real teams from the saved games, make the simulator's teams
   and player like them, validate against `bosses_r5b.md`. After review: merge into `dev`, run the 18 machines again,
   bring the owner the new table. **Then the owner gives new bands. No level changes before them.**
-  The whole check set runs on `dev` at `89fb95ae2c` (four cloud machines, 16:52 UTC) for BAL-023, TLS-087 and BUG-017;
-  clean means those three are done and that commit goes to `master`.
+  The whole check set passed on `dev` at `89fb95ae2c` (four cloud machines, 16:52 to 17:20 UTC: unit tests 5,809
+  passed and 0 failed, smoke 55 of 55, the double-battle check 3 of 3, the three tool checks, palettes, sets,
+  documents, showcase data unchanged, story check 18 of 18 types clean at once). BAL-023, TLS-087 and BUG-017 are
+  done, and `dev` went to `master` with the commits after it (tickets, this note, the players' weekly mark: no
+  change to the game).
   Found by the round: BUG-017, a double battle that froze after a knock-out (base code: the target cursor's blink cut
   off a foe's knock-out animation and the next status move waited for it for ever). Fixed in `dev` with
   `tests/play/check_double_ko.py`; in review until the whole check set has run (it is not in the GitHub workflow yet).
