@@ -25,4 +25,9 @@ tokens: 0
   `app/dev_scripts/`). (3) Unchanged unless the owner says otherwise: the six story scenes' gifts, and the talk after a
   lost Gym fight, which still hands over that Gym's TM. (4) Balance: the Gym TM was free and now costs money; the coder
   reports each advised TM's price against what round 4's players had in hand there. Built after TXT-031 (same files).
+- Dec 28, the owner, added: "make sure the mentor questline is point the user to all 17 interactions not just 'he will
+  find you after the gym'." (5) The quest log's Mentor entry always names the next meeting: who, where, when and what
+  for (a Center's advice before a Gym, a story scene after a Badge, a phone call for a trial, the practice fight, the
+  shore at Sootopolis, the send-off, the goodbye), never only "will look for you again after BADGE number N"; a unit
+  test walks every meeting in order and fails on a stage without its own line.
 
