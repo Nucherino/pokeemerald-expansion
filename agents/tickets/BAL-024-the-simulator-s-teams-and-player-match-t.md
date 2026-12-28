@@ -2,7 +2,7 @@
 id: BAL-024
 team: balance
 title: The simulator's teams and player match the real games, early and late
-status: approved
+status: review
 needs_owner: no
 size: hard
 seen: 1

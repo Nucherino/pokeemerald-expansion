@@ -9,6 +9,23 @@ done, and commit it with the work. The repository is public: no names, addresses
   going to 100% this week"). `playthrough.py` and `fleet.sh` no longer hold at a weekly mark (`HOLD_WEEK` defaults to
   1; a start line needs no `HOLD_WEEK`); the five-hour mark stays at 0.85. The week begins again Dec 31, 19:00 UTC:
   whether next week has a mark is the owner's to say. A round still starts only on their word.
+- **Where it stands (Dec 28, 20:15 UTC).** BAL-024 is merged into `dev` (the coder's branch `claude/BAL-024` at
+  `3c848e93e6`, squashed; here: build, 137 of 137 Monotype unit tests, documents, sets, a short simulator trial, smoke
+  55 of 55). BAL-025 is in `dev` too (the owner, Dec 28: the rival and Wally heal the team before every fight,
+  `EventScript_RivalHealsParty`; story check clean on three types). Both are in review until the whole check set has
+  run on `dev` (four cloud machines), then `dev` goes to `master`.
+  The simulator's rule for HP: a team begins a fight with the HP the real game's team had there, except where the game
+  heals first (the rival, Wally, the League after Sidney: full HP; `HEALED` in `agents/sim/sim.py`).
+  The 18 machines' run (`sim_r5t_TYPE.csv`, 1,850 fights a type, two passes: the second refought the fights whose
+  real team began worn) is in `dev` for 15 types; Fighting, Rock and Steel were slow (Rock and Steel about 9 fights a
+  minute) and four helper machines took Rock's and Steel's League and rival fights at 20:07 UTC (branches
+  `claude/r5t-rock-a`, `-b`, `claude/r5t-steel-a`, `-b`, files `sim_r5t_TYPE_a.csv`, `_b.csv`: to be joined to the
+  type's own file, which keeps the Gyms and Sidney). When all 18 are in: `python3 agents/sim/fit.py r5b
+  agents/results/sim_r5t_*.csv --before agents/results/sim_r5b_*.csv --replay agents/results/sim_replay_r5b.csv`
+  writes `agents/results/sim_fit_r5b.md` again (it says "15 types" now, and so does BAL-024's Log), and the table goes
+  to the owner. **The owner then gives new bands. No boss's level, team or move changes before them.**
+  First reading (15 types): the simulator as played is within 5 points of the real first tries on average (20 before),
+  3 points late (36 before). Round 5's games cannot rank the types (5 points apart, chance alone gives 6).
 - **The fifth round runs (tag `r5b`), on the owner's word of Dec 28, 11:45 UTC** ("run the 54 explorer games now",
   to the question that named the weekly mark 0.90). 18 cloud machines, one a type, started 11:49 UTC on `master` at
   `1cb32aea80`: three starters each, the small model at high effort, explorers, branches `claude/r5b-TYPE`, holds
