@@ -31,3 +31,15 @@ tokens: 0
   shore at Sootopolis, the send-off, the goodbye), never only "will look for you again after BADGE number N"; a unit
   test walks every meeting in order and fails on a stage without its own line.
 - Dec 28, the orchestrator: (6) the advice (per type and Gym: the Pokémon named and the TM for each) is written by its generator as a table in `app/src/monotype/data/` that the game's text and the simulator both read (BAL-023 builds the simulator's team from it).
+- Dec 28, coder: built. Oldale's scene is the introduction and Roxanne's advice; Rustboro's Center has no visit before her
+  Gym. Before Gyms 2 to 8 the mentor names two or three Pokémon of the type, where the grass has them and a TM each, sold
+  by then, and hands over nothing. One rule in `app/dev_scripts/monotype_gym_advice.py`, table in
+  `app/src/monotype/data/gym_advice.h` (`GetMonotypeGymAdvice` for BAL-023). Oldale's box stays hand-written;
+  `monotype_mentor_text.py` stops if it names something else than the table; 17 of 18 boxes changed (Psychic's fitted).
+  Five of the old ones (Normal, Ghost, Fire, Water, Electric) sent the player to Route 115's grass, which needs Surf.
+  "Advice heard" and "TM handed over after a loss" are now separate bits of `VAR_MONOTYPE_GYM_TIPS`: a player who heard
+  the advice still gets the TM after a loss. The Mentor entry names the next meeting at every stage (`GetMentorMeeting`).
+  No cell with a super effective TM: Fighting for Norman, Ground and Grass for Wattson, Rock for Brawly, Electric for
+  Roxanne; the mentor says so. Checks: make check TESTS=Monotype 129 of 129; story check FIRE FLYING FAIRY 3 of 3; smoke
+  55 of 55; check_play, whole: every part ok (a first try died on a package download); docs check clean. Not pictured: Gyms 3 to 7 and
+  the other 15 types on screen (a unit test measures all of them).
