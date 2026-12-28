@@ -2,7 +2,7 @@
 id: TLS-082
 team: tools
 title: The simulator prints 8 moves and two items as numbers: its name maps miss constants given by another's name
-status: building
+status: review
 needs_owner: no
 size: small
 seen: 1

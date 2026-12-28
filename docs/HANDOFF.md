@@ -21,6 +21,11 @@ Read this block first.
 - The owner's decisions of Dec 27: the friendship bonus stays as the base has it (`docs/DESIGN.md`, "Friendship helps
   in battle, and stays"; BUG-013 dropped); win rates need not be exact, the changes follow the game's idea; the den
   is shaded, and its dark look at night stays; the rematches stay at four levels up.
+- Round 4's battle books are short (found Dec 28, TLS-083, fixed for the next round): a battle over in one turn got
+  no row in `battles.csv`, and of two battles in one call only one did. 8,788 of the 37,735 trainer battles told in
+  the replies have no row (8,248 of them one-turn), and four boss wins are missing (the rival on Route 110 twice and
+  at Ever Grande, Shelly at the Seafloor Cavern). The bosses' first-try rates stand within that; the counts of
+  trainers and wild Pokémon fought before a boss, and `teams_r4`'s counts, read low.
 - Not built, open on the board: bigger auras for Dark, Rock and Bug (ANI-031), stray stat names on the summary seen
   once and not reproduced (UI-029), and the play testers' tools (TLS-068, TLS-075 to 081: for a later round).
 - The whole check set runs before `dev` goes to `master`, by hand (GitHub's automatic checks are off). It is quickest
