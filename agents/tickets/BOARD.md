@@ -2,10 +2,11 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Building (2)
+## Building (3)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
+| [TLS-085](TLS-085-go-says-no-way-from-jagged-pass-to-the-m.md) | tools | go says 'No way' from Jagged Pass to the Magma Hideout (21 games of round 4) | 1 | normal |  |
 | [TXT-032](TXT-032-the-mentor-before-a-gym-gives-advice-not.md) | text | The mentor before a Gym gives advice, not a TM: a few Pokemon of your type to catch for that Gym and TMs for them that the Mart sells; the first meeting and Roxanne's are one | 1 | hard | **yes** |
 | [TXT-033](TXT-033-the-quest-log-s-next-step-can-be-followe.md) | text | The quest log's Next Step can be followed step by step from the lab to the credits and the post-game: every story step has its own line that says where to go and how to get there | 1 | hard |  |
 
@@ -15,12 +16,11 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 |---|---|---|---|---|---|
 | [BAL-023](BAL-023-the-simulator-s-player-team-is-what-the.md) | balance | The simulator's player team is what the mentor advises: the Pokemon named for that Gym, with an advised TM, at the levels the 54 explorer games arrive with | 1 | normal |  |
 
-## Open (2)
+## Open (1)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [ANI-031](ANI-031-aura-from-badge-6-dark-rock-and-bug-show.md) | animation | Aura from Badge 6: Dark, Rock and Bug show only a few specks beside Fire or Flying | 1 | small | **yes** |
-| [TLS-085](TLS-085-go-says-no-way-from-jagged-pass-to-the-m.md) | tools | go says 'No way' from Jagged Pass to the Magma Hideout (21 games of round 4) | 1 | normal |  |
 
 ## Done (210)
 

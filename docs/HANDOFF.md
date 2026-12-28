@@ -34,6 +34,9 @@ done, and commit it with the work. The repository is public: no names, addresses
   `agents/players/fleet_machine.md`; while they play, BAL-023 (the simulator's team from the advice table); when all
   games have 8 Badges, `bosses.py TAG` for the arrival levels, the simulator on the 18 machines with them, and the
   win rates as a report for the morning. No level is changed before the owner's new bands.
+  Bugs and tool faults that the games show are fixed during the round without asking (the owner, Dec 28): a coder
+  each, review, then the machines take the named tool files from `master` (no rebuild, no stop of the games); a fix
+  to the game itself waits in `dev` until the games have ended, since they play the build they started with.
 - Lesson: three coders' emulators and the orchestrator's own checks at once crash mGBA on four cores ("mGBA
   stopped"). Run your own emulator checks when no coder runs theirs.
 

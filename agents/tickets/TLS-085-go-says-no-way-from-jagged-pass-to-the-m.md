@@ -2,7 +2,7 @@
 id: TLS-085
 team: tools
 title: go says 'No way' from Jagged Pass to the Magma Hideout (21 games of round 4)
-status: open
+status: building
 needs_owner: no
 size: normal
 seen: 1
