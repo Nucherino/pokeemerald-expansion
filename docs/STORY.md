@@ -37,7 +37,8 @@ flag either, so Birch's line and the mentor's goodbye speak of it.
    rival, Birch introduces the mentor (on a New Game+ too): a friend of his who has trained the type all their life
    and will be waiting in Oldale's Center. Until the first meeting the quest log's Mentor entry says the same. [m]
 4. **Route 103, rival fight 1.** A lesson: the rival's starter holds back its super effective attacks, and it is one or
-   two levels under yours (Lv3 to 5, by type) where the test players lost most. [r]
+   two levels under yours (Lv3 to 5, by type) where the test players lost most. Before this and every later fight
+   with the rival or with Wally the team is healed (a jingle, no words), so each is fought at full strength. [r]
 5. **Oldale Center, mentor scene 1.** The introduction, the rival on Route 103 and the advice for Roxanne in one: two or
    three Pokémon of the type to have by then and the TM the Mart sells for each. Gift: an early same-type TM. [m]
    - A visit walked past is not played late, at any of the six: once the Badges open a later one, the mentor waits
@@ -110,8 +111,8 @@ flag either, so Birch's line and the mentor's goodbye speak of it.
     type). Second trial. [m t]
 17. **Route 119.** Team Aqua at the Weather Institute (Next Step says so, and that their admin Shelly is on its
     top floor). Its scientist upstairs gives Castform; a player of any other type than Normal then hears that the
-    exchange aide takes it, with two more from the PC, for one of the type. [p] Rival fight 4: they heal the team
-    first (a fair fight wanted: no Center lies between it and the Institute's). [r]
+    exchange aide takes it, with two more from the PC, for one of the type. [p] Rival fight 4 (no Center lies
+    between it and the Institute's). [r]
 18. **Fortree.** Next Step points to Steven on Route 120 until he gives the Devon Scope, then to the unseen thing before the Gym. Wally rests in the Center and talks about the type (no battle). [p]
 19. **Lilycove.** Mentor scene 5 after Badge 6 (names the legendary); rival fight 5 (Lv40, lead 42); a type quest. [m r p]
 20. **Mt. Pyre, Magma Hideout, the Harbor, Aqua Hideout.** As Emerald, speeches rewritten (Maxie has type lines of his own
@@ -159,7 +160,7 @@ flag either, so Birch's line and the mentor's goodbye speak of it.
 31. **The League official** at Victory Road's door in Ever Grande lets the player through after three spots and
     four rematches, and then says to stock up on REVIVES and potions in the lobby's shop. [l]
 32. **Victory Road.** Trainers Lv54 to 57; Wally Lv62 with a Mega, a shift per type. [r]
-33. **Ever Grande.** Mentor scene 6 (a send-off). The rival stands at the League's door, heals the party and
+33. **Ever Grande.** Mentor scene 6 (a send-off). The rival stands at the League's door and
     fights with six Pokémon and a Mega (Lv64, lead 66, a shift per type). [m r]
 34. **The League.** Six Pokémon each, the last a Mega: Elite Four aces Lv67, 68, 71, 70, Wallace Lv72. The party is healed after each
     of the Elite Four's rooms. [b]

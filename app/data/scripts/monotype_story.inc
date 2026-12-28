@@ -165,9 +165,20 @@ EventScript_MentorGoodbye::
 	release
 	end
 
+@ Monotype (owner, Dec 28): the team is healed before every fight with the rival and with Wally, so each of them is
+@ fought at full strength, wherever the road before it left the team. The first two to do it were Route 119's (no
+@ Center after the Weather Institute) and Ever Grande's.
+EventScript_RivalHealsParty::
+	closemessage
+	playfanfare MUS_HEAL
+	waitfanfare
+	special HealPlayerParty
+	return
+
 EventScript_RivalOfferRematch::
 	msgbox Text_RivalRematchOffer, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, EventScript_RivalRematchDeclined
+	call EventScript_RivalHealsParty
 	checkplayergender
 	goto_if_eq VAR_RESULT, MALE, EventScript_RivalRematchMay
 	trainerbattle_no_intro TRAINER_BRENDAN_EVER_GRANDE, Text_RivalRematchDefeat

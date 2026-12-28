@@ -60,14 +60,6 @@ Route119_EventScript_RivalEncounter::
 	releaseall
 	end
 
-@ Monotype: there is no Center between the Weather Institute's fights and this one, so the rival heals the team first.
-Route119_EventScript_RivalHealsParty::
-	closemessage
-	playfanfare MUS_HEAL
-	waitfanfare
-	special HealPlayerParty
-	return
-
 Route119_EventScript_PlayMayMusic::
 	playbgm MUS_ENCOUNTER_MAY, TRUE
 	return
@@ -78,7 +70,7 @@ Route119_EventScript_PlayBrendanMusic::
 
 Route119_EventScript_BattleMay::
 	msgbox Route119_Text_MayIntro, MSGBOX_DEFAULT
-	call Route119_EventScript_RivalHealsParty
+	call EventScript_RivalHealsParty
 	msgbox Route119_Text_MayLetsGo, MSGBOX_DEFAULT
 	switch VAR_STARTER_MON
 	case 0, Route119_EventScript_BattleMayTreecko
@@ -110,7 +102,7 @@ Route119_EventScript_DefeatedMay::
 
 Route119_EventScript_BattleBrendan::
 	msgbox Route119_Text_BrendanIntro, MSGBOX_DEFAULT
-	call Route119_EventScript_RivalHealsParty
+	call EventScript_RivalHealsParty
 	msgbox Route119_Text_BrendanLetsGo, MSGBOX_DEFAULT
 	switch VAR_STARTER_MON
 	case 0, Route119_EventScript_BattleBrendanTreecko

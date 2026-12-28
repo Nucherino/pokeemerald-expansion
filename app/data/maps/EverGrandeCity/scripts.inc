@@ -95,7 +95,7 @@ EverGrandeCity_EventScript_Rival::
 	goto_if_eq VAR_RESULT, MALE, EverGrandeCity_EventScript_May
 	playbgm MUS_ENCOUNTER_BRENDAN, TRUE
 	msgbox EverGrandeCity_Text_BrendanIntro, MSGBOX_DEFAULT
-	call EverGrandeCity_EventScript_RivalHealsParty
+	call EventScript_RivalHealsParty
 	msgbox EverGrandeCity_Text_BrendanLetsGo, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_BRENDAN_EVER_GRANDE, EverGrandeCity_Text_BrendanDefeat
 	msgbox EverGrandeCity_Text_BrendanPostBattle, MSGBOX_DEFAULT
@@ -105,19 +105,12 @@ EverGrandeCity_EventScript_Rival::
 EverGrandeCity_EventScript_May::
 	playbgm MUS_ENCOUNTER_MAY, TRUE
 	msgbox EverGrandeCity_Text_MayIntro, MSGBOX_DEFAULT
-	call EverGrandeCity_EventScript_RivalHealsParty
+	call EventScript_RivalHealsParty
 	msgbox EverGrandeCity_Text_MayLetsGo, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_MAY_EVER_GRANDE, EverGrandeCity_Text_MayDefeat
 	msgbox EverGrandeCity_Text_MayPostBattle, MSGBOX_DEFAULT
 	goto EverGrandeCity_EventScript_RivalEntersLeague
 	end
-
-EverGrandeCity_EventScript_RivalHealsParty::
-	closemessage
-	playfanfare MUS_HEAL
-	waitfanfare
-	special HealPlayerParty
-	return
 
 EverGrandeCity_EventScript_RivalEntersLeague::
 	closemessage

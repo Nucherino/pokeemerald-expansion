@@ -131,6 +131,9 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 ## Bosses and balance
 - **A lost boss fight costs no money** (owner, Dec 26): Leaders, the rival, Wally, the villains' leaders and admins,
   the League (by trainer class, `IsMonotypeBossClass`). The rival's Rustboro fight can be had again until won.
+- **The rival and Wally heal the team before every fight** (owner, Dec 28; `EventScript_RivalHealsParty`): each of
+  them is fought at full strength, wherever the road before left the team. Round 5's players had met the Route 110
+  rival at 79% HP and won 31% of first tries. The simulator starts those fights at full HP.
 - **Gyms** keep their type; team sizes 3/4/4/5/5/6/6/6. Three spare pairs per Gym; the player's type decides
   which pair fills the first two slots (`sMonotypeBosses`). Some whole teams are a level higher against types
   that won over 90%.

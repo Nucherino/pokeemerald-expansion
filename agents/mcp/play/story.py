@@ -255,7 +255,7 @@ def rematch(g: Game, label: str) -> str:
 def story(g: Game) -> str:
     """What the story still wants before the road ahead opens, or ""."""
     if not g.flag(0x861):  # FLAG_SYS_POKEDEX_GET
-        return (" But first: your rival stands at the north end of Route 103, near (10, 3). Walk up to them and `interact` (a battle),"
+        return (" But first: your rival stands at the north end of Route 103, near (10, 3). Walk up to them and `interact` (a battle; before every fight with your rival or with Wally your team is healed),"
                 " then go back to Prof. Birch's lab in Littleroot for the Pokédex. Until then the man in Oldale blocks the way west.")
     # Ten Haiku runs (Dec 17) spent seven sessions each at Petalburg's west exit: the boy there walks you back to the Gym until you go in.
     if not g.badges() and not struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * 0x57, 2))[0]:  # VAR_PETALBURG_CITY_STATE
