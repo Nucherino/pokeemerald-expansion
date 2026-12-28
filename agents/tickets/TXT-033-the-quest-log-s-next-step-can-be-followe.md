@@ -33,3 +33,12 @@ tokens: 0
   says townspeople instead: a quest log entry "Field Moves" that says, for each, which Badge makes it work and where
   its HM is, the next one first.
 - Dec 28, the owner: the quest log entry (not townspeople).
+- Dec 28, coder: Next Step is a table of 64 lines (`sStorySteps`, `quests.h`), first undone row of the first missing
+  Badge, and goes on after the credits to the Battle Frontier; 40 lines are new or changed, no flag or variable was added.
+  One line covers two moments where no flag tells them apart: Route 118 with the Weather Institute, Wally with Victory
+  Road. New entry Field Moves (Cut 1, Flash 2, Rock Smash and Fly 3, Strength 4, Surf 5, Dive 7, Waterfall 8; Dig with
+  eight; Secret Power is not in it); its list keeps one item to a line. Checks: unit 127 of 127; smoke 55 of 55;
+  check_play whole, 29 parts ok; docs_check clean. Story check, all scenes, FIRE WATER GROUND: one fault each, the
+  check's own (the Petalburg gift's scene with Rustboro already visited); put right, scene x then clean for the three,
+  and m and q again after the last text change; the whole check was not played again, nor the other 15 types.
+  `story.py`'s own hints partly repeat the lines now (they carry the tool calls). Fly's place is told from Badge 3 on.

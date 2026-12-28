@@ -1634,7 +1634,7 @@ def check_tools() -> None:
     # `state` says the quest log's line whole while a trial is open: where its guardian stands, who has the key (TLS-071)
     for i in range(8):
         flag(g.badge_flag + i, i < 7)
-    for done in (0x7B, 0x81, 0x133, 0x137):  # FLAG_RECEIVED_HM_DIVE, FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN, FLAG_STEVEN_GUIDES_TO_CAVE_OF_ORIGIN, FLAG_WALLACE_GOES_TO_SKY_PILLAR
+    for done in (0x7B, 0x81, 0x87D, 0x133, 0x137):  # FLAG_RECEIVED_HM_DIVE, FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN, FLAG_VISITED_SOOTOPOLIS_CITY, FLAG_STEVEN_GUIDES_TO_CAVE_OF_ORIGIN, FLAG_WALLACE_GOES_TO_SKY_PILLAR
         flag(done)
     flag(0x9E, False)  # FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE
     var("VAR_MOSSDEEP_CITY_STATE", 3)
