@@ -785,6 +785,7 @@ class Run:
         saved = save.read_bytes()  # the Hall of Fame's save
         self.problems += [f"credits: the Hall of Fame left a damaged save: {fault}" for fault in damage(saved)]
         ends, frames = {}, {}
+        day, days = self.var(VAR_DAYS), {}  # the day the Hall of Fame's save holds, and the day after each CONTINUE
         for how in ("watched", "skipped"):
             self.emu.command(f"loadstate {state}")
             self.emu.command("wait 120")
@@ -821,10 +822,17 @@ class Run:
             ends[how] = {"RAM at THE END": ram, "place after CONTINUE": self.emu.read(save1, 6),  # x, y, map group and number
                          "flags and variables": self.emu.read(save1 + self.flags_at, self.vars_at + 0x200 - self.flags_at),
                          "party": self.party()}
+            days[how] = self.var(VAR_DAYS)
             if save.read_bytes() != saved:
                 self.problems.append(f"credits {how}: the save file changed after the Hall of Fame")
         self.next_step("credits")
+        # The game's clock is the machine's. Where it passed midnight after the save, CONTINUE ran the daily events
+        # (flags cleared, a new daily seed and lottery number): the flags and variables then differ by the day, not by
+        # the credits, and are not compared (as in systems(), which holds the day still for the same reason).
+        midnight = any(d != day for d in days.values())
         for what in ends["watched"]:
+            if what == "flags and variables" and midnight:
+                continue
             if ends["watched"][what] != ends["skipped"][what]:
                 where = ""
                 if what == "flags and variables":  # name them: flag numbers, then variables with both values
