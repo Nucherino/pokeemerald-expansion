@@ -2,7 +2,7 @@
 id: BUG-017
 team: bugs
 title: A battle freezes on "The opposing Whiscash used Amnesia!" (Seafloor Cavern, Shelly; Electric game 0 of round 5)
-status: open
+status: approved
 needs_owner: no
 size: hard
 seen: 1
