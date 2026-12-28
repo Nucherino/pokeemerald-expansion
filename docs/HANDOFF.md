@@ -11,6 +11,11 @@ done, and commit it with the work. The repository is public: no names, addresses
   0.85 of the five-hour window and 0.90 of the week (the week stood at 80% at 04:40 UTC; it begins again Dec 31,
   19:00 UTC). Collect with `python3 agents/players/bosses.py r5b`, then `agents/sim/levels_from_games.py r5b`, then
   the simulator, one type a machine; the win rates go to the owner, who gives new bands; only then levels.
+  The 11:49 machines did not play: each machine's permission check refused the start line, also after reading the
+  owner's word here. The owner then chose a rule in the repository over allowing it in 18 sessions:
+  `.claude/settings.json` allows `agents/players/fleet.sh play NAME=value ...`, run alone (`fleet.sh` takes its
+  settings as words for this). That commit went onto `master` by itself and was merged into `dev`; the machines were
+  started again from it.
   A first start at 04:35 UTC (tag `r5e`, weekly mark 0.80) played nothing: the week stood at the mark, the
   orchestrator tried to raise it to 0.90 without the owner, each machine's permission check refused, and all were
   archived (about $5 of the mid model for set-up). The branches `claude/r5e-*` of 15 types hold nothing of use.
