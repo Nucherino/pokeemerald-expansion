@@ -826,7 +826,17 @@ class Run:
         self.next_step("credits")
         for what in ends["watched"]:
             if ends["watched"][what] != ends["skipped"][what]:
-                self.problems.append(f"credits: skipping them leaves a different {what}")
+                where = ""
+                if what == "flags and variables":  # name them: flag numbers, then variables with both values
+                    w, s, names = ends["watched"][what], ends["skipped"][what], []
+                    for i in range(self.vars_at - self.flags_at):
+                        names += [f"flag 0x{i * 8 + bit:X}" for bit in range(8) if (w[i] ^ s[i]) >> bit & 1]
+                    for i in range(self.vars_at - self.flags_at, len(w) - 1, 2):
+                        if w[i:i + 2] != s[i:i + 2]:
+                            names.append(f"var 0x{0x4000 + (i - (self.vars_at - self.flags_at)) // 2:X} "
+                                         f"watched {int.from_bytes(w[i:i + 2], 'little')} skipped {int.from_bytes(s[i:i + 2], 'little')}")
+                    where = ": " + ", ".join(names[:12])
+                self.problems.append(f"credits: skipping them leaves a different {what}{where}")
         print(f"{self.type} credits: {frames['watched'] / 60:.0f}s to THE END watched, {frames['skipped'] / 60:.1f}s with START", flush=True)
 
     def sky_pillar(self) -> None:
