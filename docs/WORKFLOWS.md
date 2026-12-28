@@ -32,6 +32,7 @@ After every build on the owner's PC, look at `git status`: its faulty RAM has cu
 | a screen | also a picture of it: `uv run tests/play/screens.py OUT`, and look at it |
 | the Pokémon's colours, or a Pokémon's picture or palette | also `python3 app/dev_scripts/monotype_rich_palettes.py --check` (after `make`), and look at the sprites |
 | a move's animation | its sheet before and after: `uv run tests/play/anim_sheet.py MOVE`, and look at it (and the GIF, for the timing) |
+| the battle's turns, its menus or the knock-out animations | also `uv run tests/play/check_double_ko.py` |
 | teams, moves, stats, levels | also `python3 agents/sim/check_sets.py`, a simulation of the fights touched, and delete `agents/results/sim.csv` |
 | `agents/mcp/harness.lua` | `uv run tests/play/check_harness.py`, then the smoke test |
 | `agents/mcp/play_tools.py`, `play/`, `mcp_server.py` | `uv run tests/play/check_play.py` and `uv run tests/play/check_server.py` |

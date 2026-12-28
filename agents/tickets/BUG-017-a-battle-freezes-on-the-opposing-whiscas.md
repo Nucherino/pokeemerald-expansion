@@ -13,8 +13,19 @@ tokens: 0
 
 ## What
 
+A double battle (Shelly and the Grunt together). One of the player's last two Pokemon falls to the turn's last action, so
+nobody is sent out and the menu comes at once, while the foes still play their knock-out animation. The target cursor
+(HandleInputChooseMove) puts its blink over the sprite's callback, and choosing leaves SpriteCallbackDummy_2 there. The
+animation's tasks (Task_HandleMonAnimation) end only on SpriteCallbackDummy, so battlerKOAnimsRunning never falls to 0
+and the next waitanimation waits for ever. Damaging moves and items do not wait there; a status move does: Amnesia.
+The fault is the base game's (expansion 1.18.1), not the hack's.
 
 ## Proposed change
 
+The turn's choice waits until the knock-out animations are over (half a second in the case measured).
 
 ## Log
+
+- Dec 28: found in the run's snapshot, played again on the built ROM, fixed in HandleTurnActionSelectionState
+  (app/src/battle_main.c). Check: tests/play/check_double_ko.py (stands still without the fix, goes on with it). The
+  unit tests cannot show it: their battles have no target cursor.

@@ -3818,6 +3818,11 @@ static void HandleTurnActionSelectionState(void)
 {
     s32 i;
 
+    // The target cursor's blink takes over a foe's sprite. Over a knock-out animation still playing there, it left that
+    // animation without an end, and the next waitanimation waited for ever (BUG-017). So the menu waits for it.
+    if (gBattleStruct->battlerKOAnimsRunning != 0)
+        return;
+
     gBattleCommunication[ACTIONS_CONFIRMED_COUNT] = 0;
     for (enum BattlerId battlerIndex = 0; battlerIndex < gBattlersCount; battlerIndex++)
     {
