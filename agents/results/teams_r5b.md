@@ -6,20 +6,20 @@ Per type: each species with the number of trainer battles it stood in the party 
 
 | species | trainer battles | final teams |
 |---|---|---|
-| BUTTERFREE | 1758 | 3 |
-| MASQUERAIN | 746 | 1 |
+| BUTTERFREE | 1799 | 3 |
+| MASQUERAIN | 754 | 1 |
 | DUSTOX | 332 | 1 |
-| BEAUTIFLY | 290 | 1 |
+| BEAUTIFLY | 301 | 0 |
+| CHARJABUG | 288 | 1 |
+| NINJASK | 279 | 1 |
 | RIBOMBEE | 275 | 1 |
-| NINJASK | 271 | 1 |
 | BEEDRILL | 257 | 0 |
-| CHARJABUG | 255 | 1 |
-| SCOLIPEDE | 246 | 1 |
-| VOLCARONA | 178 | 2 |
+| SCOLIPEDE | 254 | 1 |
+| VOLCARONA | 211 | 2 |
 | LARVESTA | 178 | 0 |
-| FROSMOTH | 158 | 1 |
+| PINSIR | 168 | 3 |
+| FROSMOTH | 166 | 1 |
 | SURSKIT | 142 | 0 |
-| PINSIR | 129 | 3 |
 | SNOM | 117 | 0 |
 | GRUBBIN | 53 | 0 |
 
@@ -48,22 +48,22 @@ Per type: each species with the number of trainer battles it stood in the party 
 
 | species | trainer battles | final teams |
 |---|---|---|
-| DRUDDIGON | 966 | 3 |
+| DRUDDIGON | 975 | 3 |
 | CYCLIZAR | 658 | 1 |
-| DRAGALGE | 481 | 2 |
+| DRAGALGE | 490 | 2 |
 | SLIGGOO | 445 | 0 |
 | NOIBAT | 412 | 0 |
 | GOOMY | 337 | 0 |
+| GOODRA | 318 | 2 |
 | NOIVERN | 311 | 2 |
-| GOODRA | 300 | 2 |
-| GARCHOMP | 278 | 3 |
+| GARCHOMP | 287 | 3 |
 | AXEW | 166 | 0 |
 | TURTONATOR | 155 | 0 |
 | APPLIN | 136 | 0 |
 | SHELGON | 129 | 0 |
+| DRAGONITE | 120 | 1 |
 | DRATINI | 118 | 0 |
 | DRAGONAIR | 114 | 0 |
-| HAXORUS | 114 | 1 |
 
 ## electric
 
@@ -174,41 +174,41 @@ Per type: each species with the number of trainer battles it stood in the party 
 
 | species | trainer battles | final teams |
 |---|---|---|
-| BANETTE | 832 | 3 |
+| BANETTE | 876 | 2 |
 | SHUPPET | 514 | 0 |
-| DUSCLOPS | 465 | 2 |
+| DUSCLOPS | 497 | 2 |
+| CURSOLA | 403 | 1 |
 | DUSKULL | 390 | 0 |
-| CURSOLA | 378 | 1 |
-| LAMPENT | 311 | 1 |
-| HOUNDSTONE | 254 | 1 |
+| LAMPENT | 338 | 1 |
+| HOUNDSTONE | 279 | 1 |
 | GOURGEIST_AVERAGE | 245 | 0 |
 | POLTCHAGEIST_COUNTERFEIT | 229 | 0 |
+| GENGAR | 226 | 1 |
 | DRIFBLIM | 225 | 0 |
-| GENGAR | 221 | 1 |
 | COFAGRIGUS | 200 | 0 |
 | CORSOLA_GALAR | 190 | 0 |
+| DHELMISE | 182 | 2 |
+| FROSLASS | 173 | 3 |
 | BRAMBLIN | 159 | 0 |
-| RUNERIGUS | 150 | 1 |
-| DHELMISE | 133 | 2 |
 
 ## grass
 
 | species | trainer battles | final teams |
 |---|---|---|
-| ROSELIA | 944 | 3 |
-| GLOOM | 883 | 1 |
-| NUZLEAF | 618 | 2 |
+| ROSELIA | 1018 | 3 |
+| GLOOM | 899 | 1 |
+| NUZLEAF | 684 | 2 |
 | BRELOOM | 377 | 0 |
-| VILEPLUME | 326 | 1 |
-| SHIINOTIC | 301 | 1 |
-| LOMBRE | 289 | 1 |
+| LOMBRE | 347 | 1 |
+| VILEPLUME | 334 | 1 |
+| SHIINOTIC | 309 | 1 |
 | BUDEW | 280 | 0 |
-| SCEPTILE | 246 | 1 |
-| RILLABOOM | 245 | 1 |
-| MEGANIUM | 200 | 1 |
-| VENUSAUR | 192 | 3 |
-| GOGOAT | 180 | 1 |
-| DHELMISE | 138 | 1 |
+| VENUSAUR | 266 | 3 |
+| MEGANIUM | 258 | 1 |
+| SCEPTILE | 254 | 1 |
+| RILLABOOM | 253 | 1 |
+| GOGOAT | 238 | 1 |
+| DHELMISE | 146 | 1 |
 | ODDISH | 123 | 0 |
 | SKIDDO | 113 | 0 |
 
@@ -216,22 +216,22 @@ Per type: each species with the number of trainer battles it stood in the party 
 
 | species | trainer battles | final teams |
 |---|---|---|
-| SANDSLASH | 934 | 3 |
-| MAROWAK | 562 | 2 |
-| DUGTRIO | 423 | 2 |
-| DUGTRIO_ALOLA | 395 | 1 |
+| SANDSLASH | 1076 | 3 |
+| MAROWAK | 636 | 2 |
+| DUGTRIO | 541 | 2 |
+| DUGTRIO_ALOLA | 463 | 1 |
 | DIGGERSBY | 296 | 0 |
+| KROOKODILE | 279 | 2 |
+| EXCADRILL | 257 | 1 |
 | DIGLETT | 244 | 0 |
-| EXCADRILL | 207 | 1 |
+| STEELIX | 211 | 3 |
+| HIPPOWDON | 202 | 1 |
 | HIPPOPOTAS | 199 | 0 |
-| KROOKODILE | 192 | 2 |
 | CUBONE | 179 | 0 |
 | CLODSIRE | 146 | 0 |
-| HIPPOWDON | 134 | 1 |
 | SANDSHREW | 121 | 0 |
 | DRILBUR | 119 | 0 |
 | GOLEM | 106 | 0 |
-| KROKOROK | 89 | 0 |
 
 ## ice
 

@@ -18,6 +18,11 @@ done, and commit it with the work. The repository is public: no names, addresses
   its settings as words for this). That commit (`7dcb8a79e5`) went onto `master` by itself and was merged into
   `dev`; the Bug machine was started again from it at 12:06 UTC. (`master`'s copy of this note says every machine
   was refused: only Bug's refusal was seen.)
+  The games ended by 15:25 UTC: 53 done (the League beaten), 1 stuck on BUG-017. `agents/results/bosses_r5b.*`,
+  `teams_r5b.md` and `levels_r5b.csv` (the arrival levels) are in `dev`. The simulator then ran on 18 cloud machines,
+  one a type (branches `claude/r5s-TYPE`, files `agents/results/sim_r5b_TYPE.csv`): 21 bosses (Gyms, League, the
+  rival and Wally), 50 teams each, at the games' levels, the mentor's advice on and off. Its win rates go to the
+  owner; no level changes before their new bands.
   Found by the round: BUG-017, a double battle that froze after a knock-out (base code: the target cursor's blink cut
   off a foe's knock-out animation and the next status move waited for it for ever). Fixed in `dev` with
   `tests/play/check_double_ko.py`; in review until the whole check set has run (it is not in the GitHub workflow yet).
