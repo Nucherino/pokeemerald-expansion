@@ -9,7 +9,7 @@ from .game import game
 from .replies import report
 from .travel import go
 from .services import plain
-from .battles import auto_battle, battle, prompt, settle, tell
+from .battles import auto_battle, battle, prompt, settle, tell, wanted
 
 gba = None  # mcp_server, set by play_tools.register()
 
@@ -17,7 +17,8 @@ gba = None  # mcp_server, set by play_tools.register()
 def train(name: str, move: int = 0, battles: int = 10, until_level: int = 0) -> str:
     """Train your first Pokémon on the wild Pokémon of this map, one battle after another in one call, with
     its best attack (or move `move`, 1-4). Stops after `battles` battles (at most 30), at `until_level`,
-    under half its HP, when no wild Pokémon shows, at a lost battle, or at a question. `lead` chooses who trains."""
+    under half its HP, when no wild Pokémon shows, at a lost battle, at a question, or at a wild one of your type that you
+    don't have (every time). `lead` chooses who trains."""
     g = game(name)
     first, fought, last, why, foes = None, 0, "", "", []
     deadline = time.monotonic() + CALL_SECONDS
@@ -38,10 +39,8 @@ def train(name: str, move: int = 0, battles: int = 10, until_level: int = 0) -> 
         if not g.in_battle():
             break
         foe = g.battler(1)
-        if (g.status.get("type") in foe["types"] and foe["species"] not in {m["species"] for m in g.party()} | set(g.status.get("owned", [])) | getattr(g, "offered", set())
-                and g.bag()["Poké Balls"]):  # a player would look twice (Dec 23: it beat the Goomy a Dragon player was after)
-            g.offered = getattr(g, "offered", set()) | {foe["species"]}
-            last = f"A wild {foe['name']} of your type, which you don't have: `catch` it, or battle(action=\"auto\").\n" + report(g, *g.advance())
+        if line := wanted(g):  # a player would look twice (Dec 23: it beat the Goomy a Dragon player was after)
+            last = line + "\n" + report(g, *g.advance())
             break
         fought += 1
         foes.append(foe["level"])
@@ -189,8 +188,7 @@ def catch(name: str, pokemon: str = "", balls: int = 5, ball: str = "", weaken: 
                  or walked and mine not in g.e.types_of(g.battler(1)["species"]))  # another walked into you on the way
         if not g.u32(g.at["gBattleTypeFlags"]) & 8 and not wrong:
             break
-        g.offered = getattr(g, "offered", set()) | {g.battler(1)["species"]}
-        stop = settle(name, g, *g.advance(), heard)  # a trainer saw you, or another wild Pokémon walked in: that fight first
+        stop = settle(name, g, *g.advance(), heard)  # a trainer saw you, or another wild Pokémon walked in: that fight first (yours to decide: handed back)
         if stop:
             return tell(g, heard) + stop
     else:

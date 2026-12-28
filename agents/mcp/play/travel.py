@@ -313,7 +313,8 @@ def go(name: str, to: str, fight: bool = True) -> str:
     healed at a Pokémon Center first. It flies first (from the 3rd Badge) where that is much shorter than the walk (in
     some games only where the walk would meet no trainer you have left to beat); the reply says that it flew.
     A long trip comes back "Still on the way": call `go` again. It hands back to you for what is yours to decide: a boss, a wild
-    Pokémon of your type you don't have, a loss, a question. It knows the maps, not the story: where a
+    Pokémon of your type you don't have (each time you meet one, with a Ball in the bag; it says first when one is in view,
+    and `go` again walks on), a loss, a question. It knows the maps, not the story: where a
     story event or a missing Badge blocks the road, it says there is no way, and names who stands there if it can.
     A Strength boulder in the way is pushed where one push does it; where it is a puzzle, the boulders are taken off
     that map until it is entered again, and the reply says so.
@@ -417,6 +418,20 @@ def go(name: str, to: str, fight: bool = True) -> str:
             return told() + later() + g.poll()
         if free(g):
             carried_on(g)
+        # A wild Pokémon of your type in view that you don't have: yours to catch. Said once while you stay on its map (the
+        # next call goes on past it), again when you have been elsewhere or have more Balls; met, `settle` hands it back.
+        # Not in the trips `go` makes itself (to a map's trainers): their replies are dropped, and the notice was (TLS-080).
+        if fight and target[0] != "wild" and not nested and not getattr(g, "healing", False) and free(g):
+            folder, balls = g.map_folder(), sum(n for _, n in g.bag()["Poké Balls"])
+            g.in_view = {species: (where, had) for species, (where, had) in g.in_view.items() if where == folder}
+            mine = {m["species"] for m in g.party()} | set(g.status.get("owned", []))
+            new = next((o["wild"] for o in g.objects() if o["wild"] and o["wild"] not in mine and balls > g.in_view.get(o["wild"], ("", 0))[1]
+                        and g.status.get("type") in g.e.types_of(o["wild"])), 0)
+            if new:
+                g.in_view[new] = (folder, balls)
+                species = gba.SPECIES_NAMES.get(new, "?")
+                return told() + (f"A wild {species} of your type, which you don't have, is in view: catch(pokemon=\"{species}\")"
+                                 f" ({balls} Balls in the bag), then `go` on.\n") + report(g, "free", [])
         if fight and target[0] != "wild" and not getattr(g, "healing", False):
             front(name, g)
             # (not inside the League: no Center can be reached there, and the trip must go on to the next room. Ground and Grass sat there, Dec 18)
@@ -447,16 +462,6 @@ def go(name: str, to: str, fight: bool = True) -> str:
                 cleared.discard(folder)  # left it to heal: the rest when the trip comes back through
             been.clear()
             continue
-        if fight and target[0] != "wild" and not getattr(g, "healing", False):
-            # A wild Pokémon of your type in view that you don't have: yours to catch (said once a species a session).
-            mine = {m["species"] for m in g.party()} | set(g.status.get("owned", [])) | getattr(g, "offered", set())
-            new = next((o["wild"] for o in g.objects() if o["wild"] and o["wild"] not in mine and g.status.get("type") in g.e.types_of(o["wild"])), 0)
-            balls = sum(n for _, n in g.bag()["Poké Balls"])
-            if new and balls:  # (without Balls there is nothing to decide)
-                g.offered = getattr(g, "offered", set()) | {new}
-                species = gba.SPECIES_NAMES.get(new, "?")
-                return told() + (f"A wild {species} of your type, which you don't have, is in view: catch(pokemon=\"{species}\")"
-                                 f" ({balls} Balls in the bag{'' if balls else ': buy some first'}), then `go` on.\n") + report(g, "free", [])
         g.refresh()
         g.snap_place()
         a = area(folder)

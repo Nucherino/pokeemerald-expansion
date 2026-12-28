@@ -64,6 +64,7 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
         self.page, self.fight, self.roster = ("", 0), False, []
         self.picked: tuple[int, int, int] | None = None  # (turn, battler, party number) of the last switch (bench)
         self.mega_used = False  # a Pokémon of yours has Mega Evolved in this battle (mega_refusal)
+        self.in_view: dict[int, tuple[str, int]] = {}  # wild species `go` has said are in view: (map, Balls then)
         self.mega_at = 0  # the boss whose fight has been told who can Mega Evolve (replies.with_news)
         status = emulator.folder / "status.json"
         self.status = json.loads(status.read_text()) if status.exists() else {

@@ -10,7 +10,7 @@ alone, how the game's text and names are read (check_reading), that Ninjask and 
 each (check_numbers) and which fights the interviewer is told of (check_interview), then, on the
 game it saved, `use_item` with Rare Candies, `fly`, a battle with three moves and `catch` (check_bag), then, on
 saves/cable-car.sav, `go` from Mt. Chimney's cable car station (check_cable_car), `catch` when the lead faints
-and who `battle` "auto" says fainted (check_faint), what `catch` says when it did not weaken (check_weaken) and when another battle follows a catch (check_next_battle), a lost or
+and who `battle` "auto" says fainted (check_faint), what `catch` says when it did not weaken (check_weaken) and when another battle follows a catch (check_next_battle), that no tool fights a wild Pokémon of your type you lack (check_wanted), a lost or
 drawn battle as the tools tell and count it (check_lost), choice
 boxes as the screen shows them (check_boxes), `go` where the story shuts a road, on saves/wally.sav (check_blocked),
 that a reply carries what the game told during a long script: a beaten guardian that joins, an item handed over
@@ -543,6 +543,52 @@ def check_next_battle() -> None:
     assert began and g.in_battle() and first["species"] in g.status["owned"], (began, g.status.get("owned"))
     call("stop", "Stopped")
     print("ok: catch says caught when another battle follows at once, and throws nothing at it")
+
+
+def check_wanted() -> None:
+    """No tool fights a wild Pokémon of the run's type that the player lacks (TLS-080). The notice that one is in view is
+    not lost in the trips `go` makes itself to a map's trainers (it was, and the Pokémon was fought when walked into), is
+    said again once more Balls are in the bag, and one that walks in on a `catch` for another, or is handed back and left,
+    is handed back; on the cable car's save, a trainer of Route 112 unbeaten again."""
+    import mcp_server as gba
+    from play.common import TRAINER_IDS
+    run = "check-wanted"
+    tools, call, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
+    tools["go"](name=run, to="Route 112", fight=False)
+    for flag in (g.trainer_flags + TRAINER_IDS["BRICE"], FLAG_IDS["FLAG_HAS_MATCH_CALL"]):  # (no phone call stops the walk)
+        at = g.save1() + g.flags_at + flag // 8
+        g.e.write(at, bytes([g.u8(at) & ~(1 << flag % 8)]))
+    g.e.write(g.at["sWildEncountersDisabled"], b"\x01")
+    objects = g.objects
+    seen = {"index": 15, "local": 254, "x": 0, "y": 0, "elevation": 3, "facing": 1, "here": True, "gfx": 0,
+            "wild": next(number for number, name in gba.SPECIES_NAMES.items() if name == "DRATINI")}
+    g.objects = lambda: objects() + [seen]  # one in view, as if it stood in the far corner
+    notice = "A wild DRATINI of your type, which you don't have, is in view"
+    call("go", notice, to="Route 112")
+    assert not g.beaten("BRICE"), "the walk went on past the notice"
+    reply = tools["go"](name=run, to="Route 112")  # asked again: go on
+    assert "is in view" not in reply and g.beaten("BRICE"), reply
+    at = g.save1() + g.bag_at + 4 * (g.pockets["Items"] + g.pockets["Key Items"]) + 2  # the first Ball's count: ten more
+    key = g.u32(g.save2() + g.key_at) & 0xFFFF  # (the counts are stored XORed with it)
+    g.e.write(at, struct.pack("<H", (struct.unpack("<H", g.e.read(at, 2))[0] ^ key) + 10 ^ key))
+    call("go", notice, to="Route 112")
+    g.objects = objects
+
+    g.e.write(g.at["sWildEncountersDisabled"], b"\x00")
+    meet_wild(tools, g, run)
+    foe = g.at["gBattleMons"] + g.battle_mon_size  # made a Dratini: the grass here holds Sliggoo, and there is one in the party
+    g.e.write(foe, struct.pack("<H", seen["wild"]))
+    g.e.write(foe + g.bm_types, bytes([next(number for number, name in gba.TYPE_NAMES.items() if name == "DRAGON")] * 2))
+    handed = "A wild DRATINI of your type, which you don't have: `catch` it"
+    start = g.e.folder / "states" / "wanted.ss"
+    g.e.command(f"savestate {start}")
+    for tool, arguments in (("catch", {"pokemon": "SEEDOT"}), ("go", {"to": "Route 112"}), ("go", {"to": "Route 112"}),
+                            ("train", {}), ("sweep", {})):
+        call(tool, handed, **arguments)
+        assert g.in_battle(), f"{tool} {arguments} fought it"
+    call("stop", "Stopped")
+    print("ok: a wild one of the run's type that the player lacks is told of and handed back by catch, go, train and sweep, "
+          "never fought")
 
 
 def check_lost(save: Path) -> None:
@@ -2081,6 +2127,7 @@ with tempfile.TemporaryDirectory() as folder:
 check_faint()
 check_weaken()
 check_next_battle()
+check_wanted()
 with tempfile.TemporaryDirectory() as folder:
     check_lost(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
 check_blocked()

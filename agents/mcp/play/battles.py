@@ -409,6 +409,21 @@ def tell(g: Game, heard: list[str], always: bool = False, last: int = 3) -> str:
     return "".join(line + "\n" for line in out)
 
 
+def wanted(g: Game) -> str:
+    """The reply's line for a wild Pokémon of this battle that is the player's to decide: of the run's type, not yet
+    theirs, and a Ball in the bag; "" for any other battle. No tool fights such a one: it is handed back each time it is
+    met, however often it was before (TLS-080: told once, then fought)."""
+    flags = g.u32(g.at["gBattleTypeFlags"])
+    if flags & (8 | 0x200) or not g.bag()["Poké Balls"]:  # 8: a trainer's; 0x200: Wally's catching lesson
+        return ""
+    mine = {m["species"] for m in g.party()} | set(g.status.get("owned", []))
+    for battler in (1, 3)[:g.u8(g.at["gBattlersCount"]) // 2]:  # (a double battle has a second wild one)
+        foe = g.battler(battler)
+        if g.status.get("type") in foe["types"] and foe["species"] not in mine and foe["hp"]:
+            return f"A wild {foe['name']} of your type, which you don't have: `catch` it, or battle(action=\"auto\")."
+    return ""
+
+
 def settle(name: str, g: Game, why: str, said: list[str], heard: list[str]) -> str:
     """Something happened on a trip or after a talk: read on, fight ordinary battles with the usual policy, answer
     the new-move question. Returns "" when you stand free again; else the report of what is yours to decide: a
@@ -417,18 +432,14 @@ def settle(name: str, g: Game, why: str, said: list[str], heard: list[str]) -> s
         heard += [f'"{t}"' for t in said if len(t) >= 24 and not g.in_battle()]
         if g.in_battle():
             flags = g.u32(g.at["gBattleTypeFlags"])
-            foe = g.battler(1)
             number = struct.unpack("<H", g.e.read(g.at["gTrainerBattleParameter"] + g.opponent_at, 2))[0]
             if g.practice():  # src/monotype/practice.c: not a wild Pokémon to run from or to catch
                 return ('The mentor\'s practice fight, to try your Mega Evolution: nothing is gained or lost and the Bag stays shut. '
                         'Play it with battle(action="fight N mega") (or action="auto").\n' + report(g, *g.advance()))
             if flags & 8 and BOSS.match(TRAINER_NAMES.get(number, "")):
                 return f"A boss battle: {TRAINER_NAMES[number]}. Play it (battle(action=\"auto\") lets the usual policy play it).\n" + report(g, *g.advance())
-            mine = {m["species"] for m in g.party()} | set(g.status.get("owned", []))
-            if (not flags & 8 and g.status.get("type") in foe["types"] and foe["species"] not in mine and foe["species"] not in getattr(g, "offered", set())
-                    and g.bag()["Poké Balls"]):
-                g.offered = getattr(g, "offered", set()) | {foe["species"]}
-                return f"A wild {foe['name']} of your type, which you don't have: `catch` it, or battle(action=\"auto\").\n" + report(g, *g.advance())
+            if line := wanted(g):
+                return line + "\n" + report(g, *g.advance())
             lead_hp = g.battler(0)
             # On the way to a Pokémon Center wild Pokémon are run from: a team of one, out of PP, never got there (Dec 17).
             summary, stop = auto_battle(name, g, flee=not flags & 8 and (lead_hp["hp"] * 2 < lead_hp["max_hp"] or getattr(g, "healing", False)))
