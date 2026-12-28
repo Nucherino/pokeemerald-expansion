@@ -2,7 +2,7 @@
 id: TLS-084
 team: tools
 title: keys can return while the summary is still fading in, so the next press is lost
-status: open
+status: building
 needs_owner: no
 size: small
 seen: 1

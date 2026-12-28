@@ -53,7 +53,10 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
         self.unfinished = self.pending = None
         self.search_file = emulator.folder / "states" / "search.txt"
         if self.search_file.exists():
-            self.unfinished, self.pending = ast.literal_eval(self.search_file.read_text())
+            try:
+                self.unfinished, self.pending = ast.literal_eval(self.search_file.read_text())
+            except (ValueError, SyntaxError):  # cut short when a machine was lost: the search starts again, the game goes on
+                self.unfinished = self.pending = None
         self.stalled = None  # (label, [((map, x, y), without a step)]): where calls of this `go` ran out of time (travel.py)
         self.field: list[str] = []  # the field's last lines (screen.advance)
         self.news: list[str] = []  # what the game told that no reply has carried yet (screen.is_news)

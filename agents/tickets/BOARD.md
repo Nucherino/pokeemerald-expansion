@@ -2,30 +2,30 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Review (3)
+## Review (4)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [TLS-076](TLS-076-catch-stops-with-no-ball-in-a-third-of-i.md) | tools | catch stops with no Ball in a third of its calls, and the player must switch or override by hand | 126 | normal |  |
+| [TLS-068](TLS-068-go-hands-back-still-on-the-way-again-and.md) | tools | `go` hands back 'Still on the way' again and again with no sign of where it is (TLS-060 left over) | 92 | normal |  |
 | [TLS-079](TLS-079-catch-answers-not-caught-after-a-catch-t.md) | tools | `catch` answers 'NOT caught' after a catch that worked, when another battle follows at once | 11 | small |  |
 | [UI-029](UI-029-summary-info-page-stray-stat-names-drawn.md) | ui | Summary INFO page: stray stat names drawn across the page header (seen once) | 1 | small |  |
 
-## Building (4)
-
-| Ticket | Team | Title | Seen | Size | Owner |
-|---|---|---|---|---|---|
-| [TLS-068](TLS-068-go-hands-back-still-on-the-way-again-and.md) | tools | `go` hands back 'Still on the way' again and again with no sign of where it is (TLS-060 left over) | 92 | normal |  |
-| [TLS-080](TLS-080-go-fights-a-wild-pokemon-of-your-type-th.md) | tools | `go` fights a wild Pokemon of your type that you do not have, instead of handing it back | 5 | normal |  |
-| [TLS-082](TLS-082-the-simulator-prints-8-moves-and-two-ite.md) | tools | The simulator prints 8 moves and two items as numbers: its name maps miss constants given by another's name | 1 | small |  |
-| [TLS-083](TLS-083-two-battles-back-to-back-are-booked-as-o.md) | tools | Two battles back to back are booked as one: the first one's end is missed, so a loss to the second may be booked wrongly | 1 | small |  |
-
-## Open (3)
+## Building (5)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [TLS-077](TLS-077-beside-maxie-in-the-magma-hideout-heal-a.md) | tools | Beside Maxie in the Magma Hideout, `heal` and `go` to a Pokemon Center say Maxie blocks the way | 68 | normal |  |
-| [ANI-031](ANI-031-aura-from-badge-6-dark-rock-and-bug-show.md) | animation | Aura from Badge 6: Dark, Rock and Bug show only a few specks beside Fire or Flying | 1 | small | **yes** |
+| [TLS-080](TLS-080-go-fights-a-wild-pokemon-of-your-type-th.md) | tools | `go` fights a wild Pokemon of your type that you do not have, instead of handing it back | 5 | normal |  |
+| [TLS-082](TLS-082-the-simulator-prints-8-moves-and-two-ite.md) | tools | The simulator prints 8 moves and two items as numbers: its name maps miss constants given by another's name | 1 | small |  |
+| [TLS-083](TLS-083-two-battles-back-to-back-are-booked-as-o.md) | tools | Two battles back to back are booked as one: the first one's end is missed, so a loss to the second may be booked wrongly | 1 | small |  |
 | [TLS-084](TLS-084-keys-can-return-while-the-summary-is-sti.md) | tools | keys can return while the summary is still fading in, so the next press is lost | 1 | small |  |
+
+## Open (1)
+
+| Ticket | Team | Title | Seen | Size | Owner |
+|---|---|---|---|---|---|
+| [ANI-031](ANI-031-aura-from-badge-6-dark-rock-and-bug-show.md) | animation | Aura from Badge 6: Dark, Rock and Bug show only a few specks beside Fire or Flying | 1 | small | **yes** |
 
 ## Done (198)
 
