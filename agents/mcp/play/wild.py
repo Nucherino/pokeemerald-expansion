@@ -298,8 +298,6 @@ def catch(name: str, pokemon: str = "", balls: int = 5, ball: str = "", weaken: 
             thrown += 1
     on, moved = g.in_battle(), another()
     became = fate(on, moved, any(holds(g, m) for m in mark), "" if on else OUTCOMES.get(g.u8(g.at["gBattleOutcome"]) & 0x7F, "?"))
-    if moved and became == "caught" and target["species"] not in g.status.setdefault("owned", []):
-        g.status["owned"].append(target["species"])  # the books saw no end to that battle
     if not became and knocked:
         became = "won"
     after = (rest or report(g, *g.advance())) if on else settle(name, g, *g.advance(), heard)

@@ -22,7 +22,7 @@ module that uses `gba` (the server) also goes into `PARTS` there.
 | `game.py` | `Game`, one emulator's memory: the player, people, bag, flags |
 | `pokemon.py` | `Game` on Pokémon: party, PC, the battle as it stands, how hard a move hits |
 | `screen.py` | `Game` on the screen: text, menus, and running on to the next decision |
-| `books.py` | `Game` on the run's books: album, journal, `battles.csv`, `status.json`, the stuck rule |
+| `books.py` | `Game` on the run's books: album, journal, `battles.csv`, `status.json`, the stuck rule. `poll` runs after every tool; `screen.advance` also books a battle where it begins and ends, so that none is missed or merged |
 | `story.py` | the quest log's line, the longer hints, what a Gym Leader's rematch needs, and who stands behind a picture the game chooses at run time |
 | `replies.py` | what every tool that acts answers, and the news a reply must carry (a Pokémon joined, an item received or handed over, money, a Mega Evolution, counted where a trip has the same one several times; once a run, what to do with the Mega Stone) |
 | `menus.py` | battle boxes, START menu, bag, party screen (`party_cursor`: two columns of three, a tag battle in one line), PC boxes |

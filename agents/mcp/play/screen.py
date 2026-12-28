@@ -194,6 +194,8 @@ class ReadsScreen:
             battle, screen = self.in_battle(), self.screen()
             if not battle:
                 self.fight_news.clear()
+                if self.battle and screen == "CB2_Overworld":
+                    self.book()  # ended: written here, as another may begin before this returns (TLS-083)
             if text and is_news(text, decode(self.e.read(self.save2(), 8))) and text not in self.fight_news:
                 self.news = self.news[-59:] + [text]  # kept for the reply, however much is said after it (replies.with_news)
                 if battle:  # the Mega Evolution sequence puts its line up twice: once a fight is enough
@@ -220,6 +222,7 @@ class ReadsScreen:
                 controls = [self.controller(b) for b in range(self.u8(self.at["gBattlersCount"]))]
                 ask = next((c for c in controls[::2] if "Input" in c), None)
                 if ask:
+                    self.book()  # begun: one over in this turn is in no `poll` (TLS-083)
                     self.snap_battle()
                     return f"battle: {ask}", said
                 quiet = all(c in ("PlayerBufferRunCommand", "OpponentBufferRunCommand", "BattleControllerDummy", "?") or "BufferRunCommand" in c

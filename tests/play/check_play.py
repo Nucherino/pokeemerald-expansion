@@ -29,6 +29,7 @@ say (check_tools). The interviewer's question
 Run it after changing play_tools.py, play/, harness.lua or mcp_server.py."""
 
 import asyncio
+import csv
 import json
 import os
 import re
@@ -502,8 +503,11 @@ def check_weaken() -> None:
 
 def check_next_battle() -> None:
     """`catch` says caught where another battle begins before it reads the result (TLS-079): the decision by itself, then in
-    a game, on the cable car's save, where the next wild battle is walked into as soon as the Ball has caught."""
+    a game, on the cable car's save, where the next wild battle is walked into as soon as the Ball has caught. battles.csv
+    holds both as their own (TLS-083), and a battle over in one turn, which no `poll` saw, has its row too."""
+    import mcp_server as gba
     from play import wild
+    from play.battles import settle
     for on, another, has_it, outcome, wanted in (
             (True, False, False, "", "on"), (False, False, False, "won", "won"), (False, False, False, "caught", "caught"),
             (True, True, True, "", "caught"), (False, False, True, "won", "caught"), (True, False, True, "", "caught"),
@@ -512,6 +516,14 @@ def check_next_battle() -> None:
     run = "check-next"
     tools, call, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
     tools["go"](name=run, to="Route 112", fight=False)
+    rows = lambda: list(csv.DictReader(open(g.e.folder / "battles.csv"))) if (g.e.folder / "battles.csv").exists() else []
+    meet_wild(tools, g, run)
+    g.battle = None  # as `settle` finds one a walk has run into: nothing has booked it yet
+    foe = g.at["gBattleMons"] + g.battle_mon_size  # 1 HP, and Normal: none of the run's type, which `settle` would hand back
+    g.e.write(foe + g.bm_hp, struct.pack("<H", 1))
+    g.e.write(foe + g.bm_types, bytes([next(number for number, name in gba.TYPE_NAMES.items() if name == "NORMAL")] * 2))
+    settle(run, g, *g.advance(), [])
+    assert [row["outcome"] for row in rows()] == ["won"] and g.battle is None, (rows(), g.battle)
     meet_wild(tools, g, run)
     number = next(i for i, item in ITEM_NAMES.items() if item == "MASTER_BALL")
 
@@ -541,8 +553,11 @@ def check_next_battle() -> None:
                  "Another battle began at once", "Battle, your turn"):
         assert part in reply, f"wanted {part!r}, got:\n{reply}"
     assert began and g.in_battle() and first["species"] in g.status["owned"], (began, g.status.get("owned"))
+    booked, open_one = rows()[1:], g.battle
+    assert [(row["foe"], row["outcome"]) for row in booked] == [(f"{first['name']}:{first['level']}", "caught")], booked
+    assert open_one and open_one["start"] >= int(booked[0]["end"]), (open_one, booked)
     call("stop", "Stopped")
-    print("ok: catch says caught when another battle follows at once, and throws nothing at it")
+    print("ok: catch says caught when another battle follows at once, and throws nothing at it; battles.csv has each, and a one-turn one")
 
 
 def check_wanted() -> None:

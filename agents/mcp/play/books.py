@@ -121,6 +121,68 @@ class KeepsBooks:
         return (f"\nNOTE: someone who has not seen your game asks: {question} Answer now with bug(kind=\"interview\"), "
                 "up to six sentences, honest and specific, then play on.")
 
+    def book(self, playtime: int = 0, badges: int = 0, folder: str = "") -> None:
+        """Open the record of a battle that is on, or write the one that has ended to battles.csv. `poll` calls it after
+        every tool, and `advance` where it sees a battle wait for a choice or the map come back: a battle over in one turn
+        was in no file, and of two that followed each other in one call only one was, as the first one's (TLS-083: a loss
+        to the second went uncounted)."""
+        if self.in_battle() == (self.battle is not None):
+            return
+        playtime, badges, folder = playtime or self.playtime(), badges or self.badges(), folder or self.map_folder()
+        s = self.status
+        if self.battle is None:
+            self.wild = self.battler(1)["species"]
+            flags = self.u32(self.at["gBattleTypeFlags"])
+            trainer = struct.unpack("<H", self.e.read(self.at["gTrainerBattleParameter"] + self.opponent_at, 2))[0] if flags & 8 else 0
+            # 0x200 is BATTLE_TYPE_CATCH_TUTORIAL: Wally's catching lesson is not the player's battle.
+            self.battle = {"start": playtime, "map": folder, "kind": "tutorial" if flags & 0x200 else "trainer" if flags & 8 else "wild",
+                           "opponent": TRAINER_NAMES.get(trainer, str(trainer)) if flags & 8 else "", "badges": badges,
+                           "party": self.brief(self.party()), "foe": self.brief(self.party(enemy=True))}
+            if LEADER.match(self.battle["opponent"]):  # (playthrough.py's gym report reads battles.csv; these lines are for whoever watches)
+                self.jot(f"(auto) Reached {self.battle['opponent']}, try {s['losses'].get(self.battle['opponent'], 0) + 1}. Party: {self.battle['party']}. Theirs: {self.battle['foe']}.")
+            if s["losses"].get(self.battle["opponent"], 0) >= STUCK_LOSSES:
+                # A walkover (user, Dec 2026): five losses are the finding; the run goes on to show the rest of
+                # the game. The foe's Pokémon are left with 1 HP, so the game's own scripts hand out the Badge.
+                base = self.at["gParties"] + 600
+                for i in range(6):
+                    if self.e.read(base + 100 * i + 86, 2) != b"\0\0":
+                        self.e.write(base + 100 * i + 86, b"\1\0")
+                for b in range(1, self.u8(self.at["gBattlersCount"]), 2):
+                    at = self.at["gBattleMons"] + b * self.battle_mon_size + self.bm_hp
+                    if self.e.read(at, 2) != b"\0\0":
+                        self.e.write(at, b"\1\0")
+        else:
+            outcome = OUTCOMES.get(self.u8(self.at["gBattleOutcome"]) & 0x7F, "?")
+            row = {**self.battle, "end": playtime, "outcome": outcome, "party_after": self.brief(self.party())}
+            path = self.e.folder / "battles.csv"
+            new = not path.exists()
+            with open(path, "a", newline="") as file:
+                writer = csv.DictWriter(file, fieldnames=list(row))
+                if new:
+                    writer.writeheader()
+                writer.writerow(row)
+            s["battles"] += 1
+            lost = outcome in ("lost", "drew")  # a draw (both last Pokémon faint) whites you out like a loss
+            if lost and row["opponent"]:
+                s["losses"][row["opponent"]] = s["losses"].get(row["opponent"], 0) + 1
+            if outcome == "caught" and row["kind"] == "wild" and getattr(self, "wild", 0) not in s.setdefault("owned", []):
+                s["owned"].append(self.wild)
+            if (lost or outcome == "caught") and row["kind"] != "tutorial":
+                told = f"Lost to {row['opponent'] or 'a wild Pokémon'}{' (a draw)' if outcome == 'drew' else ''}" if lost else "Caught"
+                self.jot(f"(auto) {told}: {row['foe']}. Party: {row['party_after']}.")
+            if outcome == "won" and LEADER.match(row["opponent"]):
+                self.jot(f"(auto) Won against {row['opponent']}.")
+            self.battle = None
+            if lost and row["opponent"] and s["losses"][row["opponent"]] >= STUCK_LOSSES:
+                self.warning = (f"\n\nNOTE: that is loss {s['losses'][row['opponent']]} to {row['opponent']}. It is recorded as a fight this team "
+                                "could not win. So the run can show the rest of the game, their Pokémon will have 1 HP from now on: heal, go back, "
+                                "win it and carry on with the story.")
+            elif lost and row["opponent"]:
+                # Said once, right after the loss: what a friend watching would say.
+                top = max((int(m.split(":")[1]) for m in row["foe"].split()), default=0)
+                self.warning = (f"\nNOTE: loss {s['losses'][row['opponent']]} of {STUCK_LOSSES} to {row['opponent']} ({row['foe']}). Change something before "
+                                f"the rematch: more Pokémon near Lv{top}, a catch or a TM that covers the weakness.")
+
     def poll(self) -> str:
         """Called after every tool: notes battles that began or ended and progress made, and applies the stuck rule.
         Returns a notice for the agent when the run is over, else ""."""
@@ -153,58 +215,7 @@ class KeepsBooks:
             low, high = self.e.read(at, 2)
             speed, bits = (int(x, 0) for x in os.environ.get("PLAY_OPTIONS", "3,0b00110").split(","))
             self.e.write(at, bytes([low & 0xF8 | speed, high & ~0b10110 | bits]))
-        if self.in_battle() and self.battle is None:
-            self.wild = self.battler(1)["species"]
-            flags = self.u32(self.at["gBattleTypeFlags"])
-            trainer = struct.unpack("<H", self.e.read(self.at["gTrainerBattleParameter"] + self.opponent_at, 2))[0] if flags & 8 else 0
-            # 0x200 is BATTLE_TYPE_CATCH_TUTORIAL: Wally's catching lesson is not the player's battle.
-            self.battle = {"start": playtime, "map": folder, "kind": "tutorial" if flags & 0x200 else "trainer" if flags & 8 else "wild",
-                           "opponent": TRAINER_NAMES.get(trainer, str(trainer)) if flags & 8 else "", "badges": badges,
-                           "party": self.brief(self.party()), "foe": self.brief(self.party(enemy=True))}
-            if LEADER.match(self.battle["opponent"]):  # (playthrough.py's gym report reads battles.csv; these lines are for whoever watches)
-                self.jot(f"(auto) Reached {self.battle['opponent']}, try {s['losses'].get(self.battle['opponent'], 0) + 1}. Party: {self.battle['party']}. Theirs: {self.battle['foe']}.")
-            if s["losses"].get(self.battle["opponent"], 0) >= STUCK_LOSSES:
-                # A walkover (user, Dec 2026): five losses are the finding; the run goes on to show the rest of
-                # the game. The foe's Pokémon are left with 1 HP, so the game's own scripts hand out the Badge.
-                base = self.at["gParties"] + 600
-                for i in range(6):
-                    if self.e.read(base + 100 * i + 86, 2) != b"\0\0":
-                        self.e.write(base + 100 * i + 86, b"\1\0")
-                for b in range(1, self.u8(self.at["gBattlersCount"]), 2):
-                    at = self.at["gBattleMons"] + b * self.battle_mon_size + self.bm_hp
-                    if self.e.read(at, 2) != b"\0\0":
-                        self.e.write(at, b"\1\0")
-        elif not self.in_battle() and self.battle is not None:
-            outcome = OUTCOMES.get(self.u8(self.at["gBattleOutcome"]) & 0x7F, "?")
-            row = {**self.battle, "end": playtime, "outcome": outcome, "party_after": self.brief(self.party())}
-            path = self.e.folder / "battles.csv"
-            new = not path.exists()
-            with open(path, "a", newline="") as file:
-                writer = csv.DictWriter(file, fieldnames=list(row))
-                if new:
-                    writer.writeheader()
-                writer.writerow(row)
-            s["battles"] += 1
-            lost = outcome in ("lost", "drew")  # a draw (both last Pokémon faint) whites you out like a loss
-            if lost and row["opponent"]:
-                s["losses"][row["opponent"]] = s["losses"].get(row["opponent"], 0) + 1
-            if outcome == "caught" and row["kind"] == "wild" and getattr(self, "wild", 0) not in s.setdefault("owned", []):
-                s["owned"].append(self.wild)
-            if (lost or outcome == "caught") and row["kind"] != "tutorial":
-                told = f"Lost to {row['opponent'] or 'a wild Pokémon'}{' (a draw)' if outcome == 'drew' else ''}" if lost else "Caught"
-                self.jot(f"(auto) {told}: {row['foe']}. Party: {row['party_after']}.")
-            if outcome == "won" and LEADER.match(row["opponent"]):
-                self.jot(f"(auto) Won against {row['opponent']}.")
-            self.battle = None
-            if lost and row["opponent"] and s["losses"][row["opponent"]] >= STUCK_LOSSES:
-                self.warning = (f"\n\nNOTE: that is loss {s['losses'][row['opponent']]} to {row['opponent']}. It is recorded as a fight this team "
-                                "could not win. So the run can show the rest of the game, their Pokémon will have 1 HP from now on: heal, go back, "
-                                "win it and carry on with the story.")
-            elif lost and row["opponent"]:
-                # Said once, right after the loss: what a friend watching would say.
-                top = max((int(m.split(":")[1]) for m in row["foe"].split()), default=0)
-                self.warning = (f"\nNOTE: loss {s['losses'][row['opponent']]} of {STUCK_LOSSES} to {row['opponent']} ({row['foe']}). Change something before "
-                                f"the rematch: more Pokémon near Lv{top}, a catch or a TM that covers the weakness.")
+        self.book(playtime, badges, folder)
         levels = sum(m["level"] for m in self.party())  # training is progress too: a team that grows is not stuck
         if badges > s["badges"] or trainers > s["trainers"] or levels > s.get("levels", 0) or (folder not in s["maps"] and not folder.startswith("map ")):
             s["progress_at"] = playtime
