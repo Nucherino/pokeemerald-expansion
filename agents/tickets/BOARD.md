@@ -24,10 +24,11 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-086](TLS-086-check-play-fails-on-dev-with-all-of-dec.md) | tools | check_play fails on dev with all of Dec 28's tool fixes together: three runs, three failures, each after a loaded state | 1 | hard |  |
 | [TXT-031](TXT-031-the-mentor-s-first-visit-comes-from-nowh.md) | text | The mentor's first visit comes from nowhere, and the quest log lists the mentor and the Three Trials before anyone has spoken of them | 1 | normal | **yes** |
 
-## Approved (2)
+## Approved (3)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
+| [BAL-023](BAL-023-the-simulator-s-player-team-is-what-the.md) | balance | The simulator's player team is what the mentor advises: the Pokemon named for that Gym, with an advised TM, at the levels the 54 explorer games arrive with | 1 | normal |  |
 | [TXT-032](TXT-032-the-mentor-before-a-gym-gives-advice-not.md) | text | The mentor before a Gym gives advice, not a TM: a few Pokemon of your type to catch for that Gym and TMs for them that the Mart sells; the first meeting and Roxanne's are one | 1 | hard | **yes** |
 | [TXT-033](TXT-033-the-quest-log-s-next-step-can-be-followe.md) | text | The quest log's Next Step can be followed step by step from the lab to the credits and the post-game: every story step has its own line that says where to go and how to get there | 1 | hard |  |
 

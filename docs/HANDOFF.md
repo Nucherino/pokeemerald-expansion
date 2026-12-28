@@ -4,6 +4,29 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
+**Now (Dec 28): after 1.0, the owner plays it and steers. Read this block first, then the Dec 27 block.**
+- `dev` is ahead of `master`. In `dev`, in review until the tool check passes with all of them together (TLS-086, a
+  senior coder): the play testers' tool fixes TLS-068, 075 to 084, and the summary screen's stray words (UI-029, a
+  game fix: 1.0 ships with the fault). `dev` goes to `master` when the whole check set has passed; the owner makes
+  the next release themselves when they are ready (do not ask about 1.0.1).
+- The owner's decisions from their own play (Dec 28), each a ticket:
+  - BAL-022: no early experience boost at all (the opening felt too easy). Scaled experience and the Exp. Share stay.
+  - TXT-031: Birch introduces the mentor in the lab; the Mentor entry says who they are; the Three Trials entry is
+    hidden until the mentor speaks of the trials.
+  - TXT-032: the mentor is met too often. Oldale's scene is the introduction and Roxanne's advice in one (no visit in
+    Rustboro before her Gym); before Gyms 2 to 8 the mentor hands over no TM but names Pokémon of the type to catch
+    for that Gym and TMs for them that the Mart sells; the Mentor entry always names the next meeting. Kept unless the
+    owner says otherwise: the story scenes' gifts, and the Gym's TM handed over after a lost Gym fight. The advice is
+    to be a table the simulator can read too.
+  - TXT-033: the Next Step entry can be followed step by step from the lab to the credits and after; a new quest log
+    entry "Field Moves" (which Badge makes each work, where its HM is).
+- Then, in this order, on the owner's word (Dec 28): (1) 54 explorer games on the small model, on the build with all
+  of the above, to gather the levels players arrive with; (2) the simulator with those levels, its player team being
+  the Pokémon the mentor advises with an advised TM (BAL-023); (3) the win rates go to the owner, who gives new
+  bands; (4) only then are levels adjusted.
+- Lesson: three coders' emulators and the orchestrator's own checks at once crash mGBA on four cores ("mGBA
+  stopped"). Run your own emulator checks when no coder runs theirs.
+
 **Now (Dec 27, night): version 1.0 is released ("Release" below). Round 4 is read and its picks are built.**
 Read this block first.
 - Round 4 (126 games, all with 8 Badges; tags `r4e`, `r4f`, `r4s`): tables in `agents/results` (`bosses_r4`,
@@ -26,8 +49,7 @@ Read this block first.
   the replies have no row (8,248 of them one-turn), and four boss wins are missing (the rival on Route 110 twice and
   at Ever Grande, Shelly at the Seafloor Cavern). The bosses' first-try rates stand within that; the counts of
   trainers and wild Pokémon fought before a boss, and `teams_r4`'s counts, read low.
-- Not built, open on the board: bigger auras for Dark, Rock and Bug (ANI-031), stray stat names on the summary seen
-  once and not reproduced (UI-029), and the play testers' tools (TLS-068, TLS-075 to 081: for a later round).
+- Not built, open on the board: bigger auras for Dark, Rock and Bug (ANI-031). (UI-029 and the tools: see Dec 28.)
 - The whole check set runs before `dev` goes to `master`, by hand (GitHub's automatic checks are off). It is quickest
   on other cloud machines: three sessions each play six types of the story check from a clean build (about 25
   minutes), a fourth runs `make check`, the smoke test, the three tool checks, the palettes, the sets and the

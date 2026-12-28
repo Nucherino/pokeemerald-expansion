@@ -30,4 +30,4 @@ tokens: 0
   for (a Center's advice before a Gym, a story scene after a Badge, a phone call for a trial, the practice fight, the
   shore at Sootopolis, the send-off, the goodbye), never only "will look for you again after BADGE number N"; a unit
   test walks every meeting in order and fails on a stage without its own line.
-
+- Dec 28, the orchestrator: (6) the advice (per type and Gym: the Pokémon named and the TM for each) is written by its generator as a table in `app/src/monotype/data/` that the game's text and the simulator both read (BAL-023 builds the simulator's team from it).
