@@ -38,7 +38,7 @@ class KeepsBooks:
             return
         self.e.command(f"wait {settle}") if settle else None
         for _ in range(30):  # a screen that is still fading in is black
-            if not self.u8(self.at["gPaletteFade"] + 7) & 0x80:
+            if not self.fading():
                 break
             self.e.command("wait 4")
         folder = self.e.folder / "album"

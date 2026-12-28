@@ -99,6 +99,7 @@ def keys(name: str, sequence: str = "", look: bool = False):
     if len(presses) > 40:
         raise gba.ToolError("Give at most 40 presses.")
     for button in presses:
+        g.wait_settled()  # (the summary after SUMMARY: the next press of the sequence fell into its fade)
         g.e.command("wait 30" if button == "WAIT" else f"press {button} 4 14")
     why, said = g.advance(900)
     text = report(g, why, said)

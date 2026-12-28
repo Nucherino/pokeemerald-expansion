@@ -67,6 +67,10 @@ spawned them, near you). `go` tries floor switches indoors only, and not where t
 `heal` flies to or walks to the nearest Center; where that one is shut, it tries the visited ones, the one with the
 shortest way there and back first.
 
+A screen that fades, is being set up or is changing reads no button. `keys` waits for that before each press, and no
+menu or screen is reported while it fades (`screen.wait_settled`, `advance`), so a press sent right after a reply is
+read.
+
 `state`'s "Next:" line is the quest log's, with where the open trial's guardian stands and who has New Mauville's key.
 
 A braille sign is said in ordinary letters, as "(In braille) ...". On the naming screen the reply says so, and the keys

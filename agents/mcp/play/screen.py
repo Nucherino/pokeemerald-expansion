@@ -24,6 +24,14 @@ MOVES = {squash(n) for n in MOVE_NAMES.values()}
 # How much of a text buffer is read: all of gStringVar4 (0x3E8, app/include/string_util.h). The longest field box is
 # about 850 letters; 400 cut 90 of them. (A battle's buffer is smaller; either text ends at its 0xFF.)
 TEXT_BYTES = 1000
+# A screen still being set up reads no button, between the fade that hid the last one and its own (the summary: 13 frames).
+LOADING = re.compile(r"CB2_(Init|Show|SetUp|Load|Open)")
+# ...nor does the summary while it changes to the Pokémon above or below (longer than a press and its release) or slides
+# to another page: its input task's place is taken by one of these.
+BUSY_TASK = re.compile(r"Task_ChangeSummaryMon|PssScroll")
+# gPaletteFade's `active` bit (include/palette.h, struct PaletteFadeControl): the top bit of the word after multipurpose1
+# and the two time-of-day pointers. Byte 7, read until TLS-084, is in one of the pointers, and no fade was ever seen.
+FADE_ACTIVE = 15
 
 
 def is_news(text: str, me: str) -> bool:
@@ -39,6 +47,24 @@ def is_news(text: str, me: str) -> bool:
 
 class ReadsScreen:
     """Game's reading of the screen, and `advance`."""
+
+    # -- whether the screen takes a button --
+    def fading(self) -> bool:
+        """A screen fade is under way (gPaletteFade.active): a screen that fades reads no button."""
+        return bool(self.u8(self.at["gPaletteFade"] + FADE_ACTIVE) & 0x80)
+
+    def wait_settled(self, frames: int = 120) -> None:
+        """Before a button: wait while the screen is fading, being set up or busy, or the press is lost (TLS-084). A
+        settled screen costs three reads and no frame. After a wait the screen must be found settled twice, 4 frames
+        apart: one frame lies between the fade out and the next screen's set-up."""
+        calm, waited = 0, False
+        for _ in range(frames // 4):
+            busy = self.fading() or bool(LOADING.match(self.screen())) or any(map(BUSY_TASK.match, self.tasks()))
+            calm = 0 if busy else calm + 1
+            if not busy and (not waited or calm == 2):
+                return
+            waited = True
+            self.e.command("wait 4")
 
     # -- text on screen --
     def printers(self) -> tuple[bool, bool]:
@@ -282,7 +308,8 @@ class ReadsScreen:
                 continue
             if not battle and not active:
                 menu = [t for t in self.tasks() if MENU_TASK.search(t) and "Dummy" not in t]
-                if menu and idle >= 16:
+                # (a menu's task is there before its screen has faded in; 200: in case a fade never ends)
+                if menu and idle >= 16 and (idle >= 200 or not self.fading()):
                     if "WaitForFade" not in menu[0]:  # (START's own fade: dark)
                         self.snap(f"menu:{menu[0]}:{zlib.crc32(self.said['gStringVar4']):08x}", f"{menu[0]}: {said[-1] if said else ''}")
                     return f"menu: {', '.join(menu)}", said
@@ -290,7 +317,7 @@ class ReadsScreen:
             idle = idle + 8 if quiet and not active else 0
             if "LoadMap" in screen or "ChangeMap" in screen:
                 idle = 0  # between two maps: not a screen to work
-            if idle >= 120 and screen not in ("CB2_Overworld", "BattleMainCB2"):
+            if idle >= 120 and screen not in ("CB2_Overworld", "BattleMainCB2") and (idle >= 240 or not self.fading()):
                 self.snap(f"screen:{screen}", f"The screen {screen}")
                 return f"screen: {screen}", said
             if screen == "CB2_Overworld" and not active and not self.locked():

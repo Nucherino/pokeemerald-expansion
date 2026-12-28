@@ -205,8 +205,7 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
     def wait_for(self, pattern: str, frames: int = 240) -> bool:
         """Wait until a task or the screen has a name that matches: the menu is ready for its next button."""
         for _ in range(frames // 6):
-            # (gPaletteFade.active, the top bit of its second word: a screen that is fading in takes no buttons yet)
-            if re.search(pattern, " ".join(self.tasks()) + " " + self.screen()) and not self.u8(self.at["gPaletteFade"] + 7) & 0x80:
+            if re.search(pattern, " ".join(self.tasks()) + " " + self.screen()) and not self.fading():
                 return True
             self.e.command("wait 6")
         return False

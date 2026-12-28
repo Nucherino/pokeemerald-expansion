@@ -10,7 +10,7 @@ alone, how the game's text and names are read (check_reading), that Ninjask and 
 each (check_numbers) and which fights the interviewer is told of (check_interview), then, on the
 game it saved, `use_item` with Rare Candies, `fly`, a battle with three moves and `catch` (check_bag), then, on
 saves/cable-car.sav, `go` from Mt. Chimney's cable car station (check_cable_car), `heal` from beside Maxie in the Magma
-Hideout (check_hideout), `catch` when the lead faints
+Hideout (check_hideout), that no button is lost on a screen that fades or changes (check_settled), `catch` when the lead faints
 and who `battle` "auto" says fainted (check_faint), what `catch` says when it did not weaken (check_weaken) and when another battle follows a catch (check_next_battle), that no tool fights a wild Pokémon of your type you lack (check_wanted), a lost or
 drawn battle as the tools tell and count it (check_lost), choice
 boxes as the screen shows them (check_boxes), `go` where the story shuts a road, on saves/wally.sav (check_blocked),
@@ -218,6 +218,28 @@ def continued(run: str, save: Path) -> tuple:
         tools["press"](name=run, buttons="A", release=45)
     call("advance", "You can move")
     return tools, call, g
+
+
+def check_settled() -> None:
+    """A button pressed while a screen fades, is set up or changes is lost (TLS-084): `keys` came back while the summary
+    was still fading in, and the next RIGHT did nothing. On the cable car's save: START, the party, SUMMARY."""
+    _, call, g = continued("check-settled", REPO / "agents/mcp/saves/cable-car.sav")
+
+    def page() -> int:  # PokemonSummaryScreenData.currPageIndex (src/pokemon_summary_screen.c): 0 INFO, 1 SKILLS
+        return g.u8(g.u32(g.at["sMonSummaryScreen"]) + 0x40C5)
+
+    call("keys", "Task_ShowStartMenu", sequence="START")
+    call("keys", "Task_HandleChooseMonInput", sequence="A")
+    call("keys", "Task_HandleSelectionMenuInput", sequence="A")  # (pressed into the party screen's fade)
+    call("keys", "Task_HandleInput", sequence="A")  # SUMMARY
+    call("keys", "Task_HandleInput", sequence="RIGHT")
+    assert page() == 1, page()
+    for sequence in ("A RIGHT", "A DOWN RIGHT"):  # in one call: into the fade, and while the next Pokémon loads
+        call("keys", "Task_HandleSelectionMenuInput", sequence="B")
+        call("keys", "Task_HandleInput", sequence=sequence)
+        assert page() == 1, (sequence, page())
+    call("stop", "Stopped")
+    print("ok: a button after the summary opens or changes Pokémon is not lost")
 
 
 def check_cable_car() -> None:
@@ -2183,6 +2205,7 @@ with tempfile.TemporaryDirectory() as folder:  # a copy of the save made at Olda
     check_bag(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
 check_cable_car()
 check_hideout()
+check_settled()
 with tempfile.TemporaryDirectory() as folder:
     check_boxes(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
 check_faint()
