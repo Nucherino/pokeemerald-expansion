@@ -2,13 +2,13 @@
 id: TXT-033
 team: text
 title: The quest log's Next Step can be followed step by step from the lab to the credits and the post-game: every story step has its own line that says where to go and how to get there
-status: review
+status: done
 needs_owner: no
 size: hard
 seen: 1
 found_by: the owner, playing 1.0, Dec 28
 evidence: Owner: 'make sure the user can follow it step by step to the next part of the game until they beat it completely.' Today the Next Step entry (BufferMonotypeQuestEntry, QUEST_STORY, src/monotype/mentor.c) has a line per Badge (sStoryGoals: 'Earn your third BADGE. WATTSON's GYM is in MAUVILLE CITY.') and about 30 lines for steps the agents' runs lost time at; between them a step can go unsaid or give no way there (after Petalburg: nothing of Route 104 and Petalburg Woods; after Stern has the goods: nothing of Route 110; after Mt. Chimney, after Norman, after the Champion: to be audited against docs/STORY.md's 35 steps).
-tokens: 117496
+tokens: 234992
 ---
 
 ## What

@@ -2,14 +2,12 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Review (4)
+## Review (2)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [BAL-023](BAL-023-the-simulator-s-player-team-is-what-the.md) | balance | The simulator's player team is what the mentor advises: the Pokemon named for that Gym, with an advised TM, at the levels the 54 explorer games arrive with | 1 | normal |  |
 | [TLS-087](TLS-087-story-check-the-credits-step-fails-by-ch.md) | tools | Story check: the credits step fails by chance when the game's clock passes midnight | 1 | small |  |
-| [TXT-032](TXT-032-the-mentor-before-a-gym-gives-advice-not.md) | text | The mentor before a Gym gives advice, not a TM: a few Pokemon of your type to catch for that Gym and TMs for them that the Mart sells; the first meeting and Roxanne's are one | 1 | hard | **yes** |
-| [TXT-033](TXT-033-the-quest-log-s-next-step-can-be-followe.md) | text | The quest log's Next Step can be followed step by step from the lab to the credits and the post-game: every story step has its own line that says where to go and how to get there | 1 | hard |  |
 
 ## Open (1)
 
@@ -17,7 +15,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 |---|---|---|---|---|---|
 | [ANI-031](ANI-031-aura-from-badge-6-dark-rock-and-bug-show.md) | animation | Aura from Badge 6: Dark, Rock and Bug show only a few specks beside Fire or Flying | 1 | small | **yes** |
 
-## Done (211)
+## Done (213)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -224,6 +222,8 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-029](archive/TXT-029-quest-log-counts-the-legends-two-ways-2.md) | text | Quest log counts the legends two ways (2 of 3, and 2 of 6) | 1 | small |  |
 | [TXT-030](archive/TXT-030-the-weather-institute-s-scientist-says-c.md) | text | The Weather Institute's scientist says Castform can be traded at the exchange aide | 1 | small |  |
 | [TXT-031](archive/TXT-031-the-mentor-s-first-visit-comes-from-nowh.md) | text | The mentor's first visit comes from nowhere, and the quest log lists the mentor and the Three Trials before anyone has spoken of them | 1 | normal | **yes** |
+| [TXT-032](archive/TXT-032-the-mentor-before-a-gym-gives-advice-not.md) | text | The mentor before a Gym gives advice, not a TM: a few Pokemon of your type to catch for that Gym and TMs for them that the Mart sells; the first meeting and Roxanne's are one | 1 | hard | **yes** |
+| [TXT-033](archive/TXT-033-the-quest-log-s-next-step-can-be-followe.md) | text | The quest log's Next Step can be followed step by step from the lab to the credits and the post-game: every story step has its own line that says where to go and how to get there | 1 | hard |  |
 | [UI-005](archive/UI-005-the-pok-dex-area-page-doesn-t-know-the-t.md) | ui | The Pokédex AREA page doesn't know the type's wild picks | 1 | normal | **yes** |
 | [UI-006](archive/UI-006-party-icons-touch-each-other.md) | ui | Party icons touch each other | 1 | normal | **yes** |
 | [UI-007](archive/UI-007-a-sliver-of-the-ball-shows-under-the-mes.md) | ui | A sliver of the Ball shows under the message while a move is taught | 1 | small |  |

@@ -2,13 +2,13 @@
 id: TXT-032
 team: text
 title: The mentor before a Gym gives advice, not a TM: a few Pokemon of your type to catch for that Gym and TMs for them that the Mart sells; the first meeting and Roxanne's are one
-status: review
+status: done
 needs_owner: yes
 size: hard
 seen: 1
 found_by: the owner, playing 1.0, Dec 28
 evidence: Owner: the mentor is involved too often (20 meetings; three before Badge 2, two of them about Roxanne). 'I would combine the introduction and before gym 1 parts. I would also say instead of him giving a TM he recommends a few pokemon to catch strong vs the gym and then a few TMs that go well with those pokemon vs the gym for the player to buy in the mart, like in the Roxanne advice.' Today: Oldale's scene has the Roxanne advice written by hand per type (monotype_mentor_text.py); Rustboro's Center repeats her type and hands a TM; Gyms 2 to 8 hand a TM picked by monotype_gym_tms.py; TMs are sold by Badge count (gTMsForSaleByBadges).
-tokens: 303030
+tokens: 606060
 ---
 
 ## What

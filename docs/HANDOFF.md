@@ -18,9 +18,16 @@ done, and commit it with the work. The repository is public: no names, addresses
   Meanwhile, at no cost in tokens: the whole check set (four check machines were already running), `dev` to `master`
   when clean, BAL-023, and a simulator pass on this machine with round 4's arrival levels as a first look (to be run
   again with round 5's levels).
-- `dev` is ahead of `master`: the tool fixes TLS-068 and 075 to 086, UI-029, BAL-022, TXT-031, and TXT-032 and
-  TXT-033 in review until the check machines report. `dev` goes to `master` when the whole check set has passed; the
-  owner makes the next release themselves when they are ready (do not ask about 1.0.1).
+- `master` = `1cb32aea80` (Dec 28): the tool fixes TLS-068 and 075 to 086, UI-029, BAL-022, TXT-031, TXT-032, TXT-033.
+  The whole check set passed on it (four cloud machines; unit tests 5,807 passed and 0 failed, smoke 55 of 55, the
+  three tool checks, palettes, sets, documents, showcase data unchanged; story check 17 of 18 types clean at once and
+  Ground clean twice when run again: its one failure, in the credits step, is TLS-087, a guard in the check, in
+  review). `dev` is ahead of it by BAL-023 (the simulator's team from the mentor's advice, levels from a file; unit
+  tests 133 of 133 here, in review until the next whole check) and the story check's guard.
+  The owner makes the next release themselves when they are ready (do not ask about 1.0.1).
+- A first look at win rates runs on the orchestrator's machine (no tokens): `sim.py --advice both --levels` with round
+  4's explorer levels (which still had the early boost), Gyms and League, 30 teams a cell; results in the scratchpad
+  (`r5/sim_first.csv`), to be told to the owner as a first look only.
 - For the owner in the morning: the mentor's advice table with TM prices, the Next Step list and the pictures (the
   coders wrote them to the scratchpad: put them in the report), and new wording for the showcase, which is wrong in
   three places once this is on `master` ("earns double experience", "Your mentor brings a TM for each", "your mentor
