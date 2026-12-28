@@ -9,8 +9,9 @@ the shop what it sells, stops and resumes. It first checks, without the emulator
 alone, how the game's text and names are read (check_reading), that Ninjask and Shedinja keep a party number
 each (check_numbers) and which fights the interviewer is told of (check_interview), then, on the
 game it saved, `use_item` with Rare Candies, `fly`, a battle with three moves and `catch` (check_bag), then, on
-saves/cable-car.sav, `go` from Mt. Chimney's cable car station (check_cable_car), `heal` from beside Maxie in the Magma
-Hideout (check_hideout), that no button is lost on a screen that fades or changes (check_settled), `catch` when the lead faints
+saves/cable-car.sav, `go` from Mt. Chimney's cable car station (check_cable_car), `go` into the Magma Hideout with and
+without the emblem that opens its door, and `heal` from beside Maxie in it (check_hideout),
+that no button is lost on a screen that fades or changes (check_settled), `catch` when the lead faints
 and who `battle` "auto" says fainted (check_faint), what `catch` says when it did not weaken (check_weaken) and when another battle follows a catch (check_next_battle), that no tool fights a wild Pokémon of your type you lack (check_wanted), a lost or
 drawn battle as the tools tell and count it (check_lost), choice
 boxes as the screen shows them (check_boxes), `go` where the story shuts a road, on saves/wally.sav (check_blocked),
@@ -858,11 +859,13 @@ def check_long_text() -> None:
 
 
 def check_hideout() -> None:
-    """Heal from beside Maxie on the hideout's lowest floor (TLS-077), on the cable car's save. He fills the corridor to
-    the short way out, so the way is the one that came in; read as gone when off screen, the plan came back through him."""
-    from play.common import TRAINER_IDS
+    """The way into Team Magma's hideout (TLS-085) and out again (TLS-077), on the cable car's save. Its door is rock
+    until a player with the Magma Emblem steps near it: without the emblem `go` says so; with it, `go` to MAXIE opens
+    the door on the way, also after a visit to Jagged Pass that saw the rock (the players' "No way", 34 games). Then
+    `heal` from beside Maxie, who fills the corridor to the short way out, so the way is the one that came in."""
+    from play.common import ITEM_IDS, TRAINER_IDS
     from play.maps import area
-    area.cache_clear()  # the maps as the files have them: the cable car's walk left Jagged Pass with its entrance shut
+    area.cache_clear()  # the maps as the files have them
     tools, call, g = continued("check-hideout", REPO / "agents/mcp/saves/cable-car.sav")
 
     def flag(number, value: bool = True) -> None:
@@ -877,13 +880,14 @@ def check_hideout() -> None:
     flag(g.trainer_flags + TRAINER_IDS["MAXIE_MAGMA_HIDEOUT"], False)
     for i in range(8):
         flag(g.badge_flag + i, i < 7)
-    flag(0xD4)  # Team Magma's raid on Mt. Pyre is done, the guard before the hideout gone
+    flag(0xD4, False)  # Team Magma's raid on Mt. Pyre is to come: no emblem, the guard before the hideout
     flag(0x6F, False)
-    flag("HIDE_JAGGED_PASS_MAGMA_GUARD")
+    flag("HIDE_JAGGED_PASS_MAGMA_GUARD", False)
     flag("HIDE_MAGMA_HIDEOUT_GRUNTS", False)  # Maxie and his grunts are there
     for name in ("DEFEATED_EVIL_TEAM_MT_CHIMNEY", "HIDE_MT_CHIMNEY_TEAM_MAGMA", "HIDE_MT_CHIMNEY_TEAM_AQUA"):
         flag(name)
-    g.e.write(g.save1() + g.vars_at + 2 * 0xC8, struct.pack("<H", 2))  # VAR_JAGGED_PASS_STATE: the entrance is open
+    jagged = lambda: struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * 0xC8, 2))[0]  # VAR_JAGGED_PASS_STATE
+    assert jagged() == 0, jagged()
 
     def arrives(expect: str, tool: str, **arguments) -> None:
         for _ in range(4):
@@ -892,13 +896,38 @@ def check_hideout() -> None:
                 break
         assert expect in reply, f"{tool} {arguments}: wanted {expect!r}, got:\n{reply}"
 
+    arrives("You can move. JaggedPass (13, 8).", "go", to="JaggedPass 13,8")  # the door is rock, as it is all this while
+    arrives("No way to MagmaHideout_1F: Team Magma's hideout in the rock face is shut at (16, 18) on JaggedPass. It opens to "
+            "the MAGMA EMBLEM", "go", to="MagmaHideout_1F")
+    arrives("You can move. MtChimney (", "go", to="MtChimney 14,36")  # off the pass, the rock seen
+    flag(0xD4)  # the raid: the emblem is yours, the guard before the hideout gone
+    flag("HIDE_JAGGED_PASS_MAGMA_GUARD")
+    slot = g.pockets["Items"] + len(g.bag()["Key Items"])  # the first empty one among the Key Items
+
+    def emblem(count: int) -> None:
+        item = ITEM_IDS["MAGMA_EMBLEM"] if count else 0
+        key = g.u32(g.save2() + g.key_at) & 0xFFFF  # (it and the save blocks move with every map loaded)
+        g.e.write(g.save1() + g.bag_at + 4 * slot, struct.pack("<2H", item, count ^ key))
+
+    emblem(1)
     arrives("You can move. MagmaHideout_4F (15, 21).", "go", to="MAXIE")
+    assert jagged() == 2, jagged()  # opened on the way, not written
+    arrives("Healed at the Pokémon Center and saved, in Lavaridge Town.", "heal")
+    # Below the triggers of row 15, where the shortest way to the door steps on none of them: onto one first
+    emblem(0)
+    g.e.write(g.save1() + g.vars_at + 2 * 0xC8, struct.pack("<H", 0))
+    arrives("You can move. JaggedPass (13, 18).", "go", to="JaggedPass 13,18")
+    emblem(1)
+    g.e.write(g.save1() + g.vars_at + 2 * 0xC8, struct.pack("<H", 1))  # as with the emblem on the way in
+    arrives("You can move. MagmaHideout_4F (15, 21).", "go", to="MAXIE")
+    assert jagged() == 2, jagged()
     arrives("Healed at the Pokémon Center and saved, in Lavaridge Town.", "heal")
     flag("HIDE_MAGMA_HIDEOUT_GRUNTS")  # beaten: he is gone, and his tile is a way like any other
     g.refresh()
     assert not play_tools.area("MagmaHideout_4F").shut, play_tools.area("MagmaHideout_4F").shut
     call("stop", "Stopped")
-    print("ok: from beside Maxie in the Magma Hideout, heal leaves by the way that came in")
+    print("ok: the Magma Hideout's door is found with the emblem and named without it, and from beside Maxie heal leaves "
+          "by the way that came in")
 
 
 def check_centers() -> None:

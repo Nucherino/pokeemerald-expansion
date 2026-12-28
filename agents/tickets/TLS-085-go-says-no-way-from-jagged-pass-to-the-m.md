@@ -18,3 +18,10 @@ tokens: 0
 
 
 ## Log
+- Dec 28, coder. Cause: Jagged Pass was read live, so the hideout's door was rock until one of five triggers was
+  stepped on (planned before any step, so "No way"), and the rock stayed cached for plans from other maps. Round 4's
+  `stops.log`: 68 "noway" stops toward the hideout in 34 games, 53 on Jagged Pass (31 games), 15 elsewhere (13 games);
+  the title's 21 was not reproduced. Fixed: the map is no longer read live, `maps.SHUT` bars the door without the
+  emblem and says so, `go` steps onto a trigger before the door. `check_hideout` fails with the old tools and with the
+  trigger step taken out. `check_play.py`, `check_server.py`, `check_harness.py`, `docs_check.py`: all pass. Not
+  examined: whether other maps read live go stale the same way.

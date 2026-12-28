@@ -933,6 +933,13 @@ def go(name: str, to: str, fight: bool = True) -> str:
                     pressed.add(("moved",) + moved)
                     continue
             return told() + (met(g, label, number) if why == "free" and not said else "") + report(g, why, said)
+        # The hideout's door is planned as open (Game.refresh) but is rock until, with the Magma Emblem, you step on one of
+        # Jagged Pass's triggers: onto the nearest of them first.
+        if folder == "JaggedPass" and leg[3] == "MagmaHideout_1F" and struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * 0xC8, 2))[0] < 2:
+            triggers = {(c["x"], c["y"]) for c in a.json["coord_events"] if c.get("script", "").endswith("_OpenMagmaHideout")}
+            came = a.reach((me["x"], me["y"]), me["elevation"], me["surfing"], in_the_way(g, a, me), can=g.can())  # (nearest first)
+            opener = next((place[:2] for place in came if place[:2] in triggers and place[:2] != (me["x"], me["y"])), None)
+            leg = (*opener, "", folder) if opener else leg
         x, y, step, _ = leg
         tried.append((x, y))
         why, exact = walk_xy(g, x, y)

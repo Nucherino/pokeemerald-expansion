@@ -102,6 +102,9 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
             elif flag == "NEW_MAUVILLE_DOOR":  # VAR_NEW_MAUVILLE_STATE: 0 until opened; with the key `go` walks up and it asks
                 opened = (struct.unpack("<H", self.e.read(self.save1() + self.vars_at + 2 * 0xBA, 2))[0] > 0
                           or ITEM_IDS["BASEMENT_KEY"] in [i for i, _ in self.bag()["Key Items"]])
+            elif flag == "MAGMA_EMBLEM":  # VAR_JAGGED_PASS_STATE 2: the hideout's door has opened (travel.go opens it)
+                opened = (struct.unpack("<H", self.e.read(self.save1() + self.vars_at + 2 * 0xC8, 2))[0] >= 2
+                          or ITEM_IDS["MAGMA_EMBLEM"] in [i for i, _ in self.bag()["Key Items"]])
             else:
                 opened = self.flag(flag if isinstance(flag, int) else FLAG_IDS[flag])
             closed.setdefault(folder, set()).update(set() if opened else tiles)
@@ -138,6 +141,10 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
                 a.reached.clear()
         width, grid = self.u32(self.at["gBackupMapLayout"]), self.u32(self.at["gBackupMapLayout"] + 8)
         # (a storm's cave mouth or dark patch is put on the route by a script: that route is read live too)
+        # Never Jagged Pass: all its script changes there is the hideout's door, open in the map's file. Read live it was rock
+        # until a trigger was stepped on, and was kept so for plans from other maps: "No way" to the hideout (TLS-085).
+        if a.folder == "JaggedPass":
+            return
         if a.width * a.height > 2500 and not (up and up[0] == a.folder) or width != a.width + 15 or not 0x02000000 <= grid < 0x04000000:
             return
         raw = self.e.read(grid, width * (a.height + 14) * 2)

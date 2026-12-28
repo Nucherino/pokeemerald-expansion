@@ -134,6 +134,9 @@ SHUT = [
      "Come back after Team Magma at Meteor Falls."),
     ("MtChimney", "FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY", {(x, 39) for x in range(19, 23)},
      "both teams' grunts, across the way down Jagged Pass", "Beat Maxie at the top first."),
+    # The hideout's door and the grunt before it (not a flag: Game.refresh). The map's file has the door open.
+    ("JaggedPass", "MAGMA_EMBLEM", {(16, 18), (16, 19)}, "Team Magma's hideout in the rock face is shut",
+     "It opens to the MAGMA EMBLEM, which the old couple at the top of Mt. Pyre give you."),
     ("FortreeCity", "FLAG_RECEIVED_DEVON_SCOPE", {(25, 8)}, "something unseen", "Get the DEVON SCOPE from Steven on Route 120."),
     # Maxie fills the corridor to the short way out. Off screen he was read as gone, so `go` and `heal` from beside him
     # left the floor by the way in, came back through his tile and went round "in a loop" (68 games of 126, TLS-077).

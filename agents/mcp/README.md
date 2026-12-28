@@ -64,6 +64,10 @@ and trees to Cut before their Badge. `look` marks the tiles `maps.SHUT` closes n
 legendary, a trial's guardian or a totem of the map however far off it stands (other people only once the game has
 spawned them, near you). `go` tries floor switches indoors only, and not where the Gym asked for can be walked to.
 
+The Magma Hideout's door on Jagged Pass is rock until a player with the Magma Emblem steps near it. Jagged Pass's tiles
+are never read live: the door is planned (and drawn by `look`) as the map's file has it, open; without the emblem
+`maps.SHUT` closes it and says so; with it, `go` first steps onto one of the map's triggers, which opens it.
+
 `heal` flies to or walks to the nearest Center; where that one is shut, it tries the visited ones, the one with the
 shortest way there and back first.
 
