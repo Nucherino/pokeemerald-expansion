@@ -25,4 +25,11 @@ tokens: 0
   pixels); the post-game too (the League again, rematches, what is left). A test that fails on a gap: the story check
   reads the Next Step at each of its scenes and compares it with an ordered list. With it: `agents/mcp/play/story.py`,
   the lines `tests/play/check_play.py` expects, and docs/STORY.md (rule 6).
+- Dec 28, the owner, added: "we should give the player hints of where to find the HMs in the houses in the town."
+  Facts: a field move needs only its Badge (no HM, no Pokémon that knows it); the HMs are still handed over where
+  Emerald has them, as moves to teach: Cut in the Cutter's house in Rustboro, Flash from the hiker in Granite Cave,
+  Rock Smash in a house in Mauville, Strength in Rusturf Tunnel, Surf from Wally's father in Petalburg, Fly from the
+  rival on Route 119, Dive from Steven in Mossdeep, Waterfall from Wallace in Sootopolis. To build, unless the owner
+  says townspeople instead: a quest log entry "Field Moves" that says, for each, which Badge makes it work and where
+  its HM is, the next one first.
 
