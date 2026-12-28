@@ -23,8 +23,15 @@ done, and commit it with the work. The repository is public: no names, addresses
   one a type, 15:29 to 16:50 UTC (branches `claude/r5s-TYPE`, files `agents/results/sim_r5b_TYPE.csv`): 21 bosses
   (Gyms, League, the rival and Wally), 50 teams each, at the games' levels, the mentor's advice on and off: 26,100
   fights, every machine exit 0 (Steel ran its line twice after one emulator died). The table is
-  `agents/results/sim_r5b.md` and went to the owner at 16:55 UTC; **the next step is theirs: new bands. No level
-  changes before them.** The machines are archived.
+  `agents/results/sim_r5b.md` and went to the owner at 16:55 UTC. The machines are archived.
+  The owner then asked why the simulator and the real games disagree (too high at Gyms 1 to 3, far too low from Juan
+  on) and said: "Make the sim more closely aligned with the actual player runs both early and late game, maintain
+  columns for both with and without the advice." That is **BAL-024**, with a senior coder on its own cloud machine
+  since 17:02 UTC (branch `claude/BAL-024`): measure the real teams from the saved games, make the simulator's teams
+  and player like them, validate against `bosses_r5b.md`. After review: merge into `dev`, run the 18 machines again,
+  bring the owner the new table. **Then the owner gives new bands. No level changes before them.**
+  The whole check set runs on `dev` at `89fb95ae2c` (four cloud machines, 16:52 UTC) for BAL-023, TLS-087 and BUG-017;
+  clean means those three are done and that commit goes to `master`.
   Found by the round: BUG-017, a double battle that froze after a knock-out (base code: the target cursor's blink cut
   off a foe's knock-out animation and the next status move waited for it for ever). Fixed in `dev` with
   `tests/play/check_double_ko.py`; in review until the whole check set has run (it is not in the GitHub workflow yet).
