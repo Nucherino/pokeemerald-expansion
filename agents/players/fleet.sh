@@ -26,7 +26,7 @@ check)
     tail -n 5 "agents/results/fleet/story-$name.txt"; wc -l "agents/results/fleet/sim-$name.csv" ;;
 play)
     export MODEL="${MODEL:-sonnet}" EFFORT="${EFFORT:-medium}" TAG="${TAG:-sonnet}" LEVELS="${LEVELS:-average novice expert}" STARTERS="${STARTERS:-1 2}"
-    export HOLD_FIVE="${HOLD_FIVE:-0.90}" HOLD_WEEK="${HOLD_WEEK:-0.98}" STOP_AT="${STOP_AT:-0}"
+    export HOLD_FIVE="${HOLD_FIVE:-0.90}" HOLD_WEEK="${HOLD_WEEK:-1}" STOP_AT="${STOP_AT:-0}"
     mkdir -p agents/results
     sh agents/players/batch.sh
     sleep 5

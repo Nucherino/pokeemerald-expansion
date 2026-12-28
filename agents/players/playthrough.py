@@ -361,9 +361,11 @@ def usage(name: str) -> dict:
 
 def hold(name: str) -> bool:
     """Wait for the plan's window to begin again when it is nearly used: the user works on the same plan. True: it waited.
-    HOLD_FIVE and HOLD_WEEK (0 to 1) move the two marks. A session the plan refused counts as a window used up."""
+    HOLD_FIVE and HOLD_WEEK (0 to 1) move the two marks. A session the plan refused counts as a window used up.
+    The week has no mark of its own any more (the owner, Dec 28: the week may be used to the end), so it only waits
+    there once the plan refuses; HOLD_WEEK below 1 puts a mark back for one run."""
     waited = False
-    for window, most in (("five_hour", float(os.environ.get("HOLD_FIVE", 0.85))), ("seven_day", float(os.environ.get("HOLD_WEEK", 0.90)))):
+    for window, most in (("five_hour", float(os.environ.get("HOLD_FIVE", 0.85))), ("seven_day", float(os.environ.get("HOLD_WEEK", 1.0)))):
         used, resets = usage(name).get(window, (0, 0))
         if used >= most and resets > time.time():
             resets = min(resets, STOP_AT or resets)

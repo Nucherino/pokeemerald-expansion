@@ -5,6 +5,10 @@ done, and commit it with the work. The repository is public: no names, addresses
 
 
 **Now (Dec 28): after 1.0, the owner plays it and steers. Read this block first, then the Dec 27 block.**
+- **The plan's week may be used to the end** (the owner, Dec 28, 17:05 UTC: "remove the 90% weekly limit check we're
+  going to 100% this week"). `playthrough.py` and `fleet.sh` no longer hold at a weekly mark (`HOLD_WEEK` defaults to
+  1; a start line needs no `HOLD_WEEK`); the five-hour mark stays at 0.85. The week begins again Dec 31, 19:00 UTC:
+  whether next week has a mark is the owner's to say. A round still starts only on their word.
 - **The fifth round runs (tag `r5b`), on the owner's word of Dec 28, 11:45 UTC** ("run the 54 explorer games now",
   to the question that named the weekly mark 0.90). 18 cloud machines, one a type, started 11:49 UTC on `master` at
   `1cb32aea80`: three starters each, the small model at high effort, explorers, branches `claude/r5b-TYPE`, holds
