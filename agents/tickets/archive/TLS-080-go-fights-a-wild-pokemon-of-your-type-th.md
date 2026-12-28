@@ -2,13 +2,13 @@
 id: TLS-080
 team: tools
 title: `go` fights a wild Pokemon of your type that you do not have, instead of handing it back
-status: review
+status: done
 needs_owner: no
 size: normal
 seen: 5
 found_by: tools-lead
 evidence: r4 (126 games), see What and below
-tokens: 0
+tokens: 38608
 ---
 
 ## What

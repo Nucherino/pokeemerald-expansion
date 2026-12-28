@@ -2,27 +2,10 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Review (9)
+## Building (2)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
-| [TLS-076](TLS-076-catch-stops-with-no-ball-in-a-third-of-i.md) | tools | catch stops with no Ball in a third of its calls, and the player must switch or override by hand | 126 | normal |  |
-| [TLS-068](TLS-068-go-hands-back-still-on-the-way-again-and.md) | tools | `go` hands back 'Still on the way' again and again with no sign of where it is (TLS-060 left over) | 92 | normal |  |
-| [TLS-077](TLS-077-beside-maxie-in-the-magma-hideout-heal-a.md) | tools | Beside Maxie in the Magma Hideout, `heal` and `go` to a Pokemon Center say Maxie blocks the way | 68 | normal |  |
-| [TLS-079](TLS-079-catch-answers-not-caught-after-a-catch-t.md) | tools | `catch` answers 'NOT caught' after a catch that worked, when another battle follows at once | 11 | small |  |
-| [TLS-080](TLS-080-go-fights-a-wild-pokemon-of-your-type-th.md) | tools | `go` fights a wild Pokemon of your type that you do not have, instead of handing it back | 5 | normal |  |
-| [TLS-082](TLS-082-the-simulator-prints-8-moves-and-two-ite.md) | tools | The simulator prints 8 moves and two items as numbers: its name maps miss constants given by another's name | 1 | small |  |
-| [TLS-083](TLS-083-two-battles-back-to-back-are-booked-as-o.md) | tools | Two battles back to back are booked as one: the first one's end is missed, so a loss to the second may be booked wrongly | 1 | small |  |
-| [TLS-084](TLS-084-keys-can-return-while-the-summary-is-sti.md) | tools | keys can return while the summary is still fading in, so the next press is lost | 1 | small |  |
-| [UI-029](UI-029-summary-info-page-stray-stat-names-drawn.md) | ui | Summary INFO page: stray stat names drawn across the page header (seen once) | 1 | small |  |
-
-## Building (5)
-
-| Ticket | Team | Title | Seen | Size | Owner |
-|---|---|---|---|---|---|
-| [BAL-022](BAL-022-the-opening-feels-too-easy-a-starter-goe.md) | balance | The opening feels too easy: a starter goes from Lv5 to Lv9 by the end of the first rival fight | 1 | small | **yes** |
-| [TLS-086](TLS-086-check-play-fails-on-dev-with-all-of-dec.md) | tools | check_play fails on dev with all of Dec 28's tool fixes together: three runs, three failures, each after a loaded state | 1 | hard |  |
-| [TXT-031](TXT-031-the-mentor-s-first-visit-comes-from-nowh.md) | text | The mentor's first visit comes from nowhere, and the quest log lists the mentor and the Three Trials before anyone has spoken of them | 1 | normal | **yes** |
 | [TXT-032](TXT-032-the-mentor-before-a-gym-gives-advice-not.md) | text | The mentor before a Gym gives advice, not a TM: a few Pokemon of your type to catch for that Gym and TMs for them that the Mart sells; the first meeting and Roxanne's are one | 1 | hard | **yes** |
 | [TXT-033](TXT-033-the-quest-log-s-next-step-can-be-followe.md) | text | The quest log's Next Step can be followed step by step from the lab to the credits and the post-game: every story step has its own line that says where to go and how to get there | 1 | hard |  |
 
@@ -39,20 +22,23 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-031](ANI-031-aura-from-badge-6-dark-rock-and-bug-show.md) | animation | Aura from Badge 6: Dark, Rock and Bug show only a few specks beside Fire or Flying | 1 | small | **yes** |
 | [TLS-085](TLS-085-go-says-no-way-from-jagged-pass-to-the-m.md) | tools | go says 'No way' from Jagged Pass to the Magma Hideout (21 games of round 4) | 1 | normal |  |
 
-## Done (198)
+## Done (210)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
+| [TLS-076](archive/TLS-076-catch-stops-with-no-ball-in-a-third-of-i.md) | tools | catch stops with no Ball in a third of its calls, and the player must switch or override by hand | 126 | normal |  |
 | [TLS-078](archive/TLS-078-the-interviewer-asks-about-fights-the-pl.md) | tools | The interviewer asks about fights the player never saw: a quarter of the answers are 'I cannot say' | 121 | small |  |
 | [BAL-012](archive/BAL-012-wallace-is-won-92-of-first-tries-target.md) | balance | Wallace is won 92% of first tries, target 70 to 75 | 118 | normal | **yes** |
 | [BAL-013](archive/BAL-013-the-mandatory-and-early-rival-fights-are.md) | balance | The mandatory and early rival fights are lost far more often than their old targets | 117 | normal | **yes** |
 | [BAL-009](archive/BAL-009-gym-7-tate-liza-is-much-easier-than-its.md) | balance | Gym 7, Tate & Liza, is much easier than its target | 111 | normal | **yes** |
 | [BAL-010](archive/BAL-010-gym-8-juan-is-easier-than-its-target-mos.md) | balance | Gym 8, Juan, is easier than its target, most for bad matchups | 108 | normal | **yes** |
+| [TLS-068](archive/TLS-068-go-hands-back-still-on-the-way-again-and.md) | tools | `go` hands back 'Still on the way' again and again with no sign of where it is (TLS-060 left over) | 92 | normal |  |
 | [UI-009](archive/UI-009-start-menu-quests-in-the-list-the-card-c.md) | ui | Start menu: the quest log hides on SELECT, the Trainer Card is listed under your name | 79 | small | **yes** |
 | [BAL-006](archive/BAL-006-roxanne-and-brawly-one-level-lower.md) | balance | Roxanne and Brawly one level lower | 77 | small | **yes** |
 | [BAL-015](archive/BAL-015-several-types-feel-thin-or-weak-early-fe.md) | balance | Several types feel thin or weak early: few catches and few moves of their type | 76 | hard | **yes** |
 | [ANI-015](archive/ANI-015-rock-tomb-a-flat-red-x-covers-the-target.md) | animation | Rock Tomb: a flat red X covers the target for most of a second | 69 | normal | **yes** |
 | [BAL-014](archive/BAL-014-some-types-are-much-harder-than-others-a.md) | balance | Some types are much harder than others at single early Gyms | 68 | normal | **yes** |
+| [TLS-077](archive/TLS-077-beside-maxie-in-the-magma-hideout-heal-a.md) | tools | Beside Maxie in the Magma Hideout, `heal` and `go` to a Pokemon Center say Maxie blocks the way | 68 | normal |  |
 | [ANI-010](archive/ANI-010-bite-a-half-second-snap-with-thin-white.md) | animation | Bite: a half-second snap with thin white teeth | 66 | normal | **yes** |
 | [TXT-012](archive/TXT-012-lost-boss-fights-give-no-hint-what-to-br.md) | text | Lost boss fights give no hint what to bring | 61 | normal | **yes** |
 | [TXT-014](archive/TXT-014-the-legends-entry-does-not-say-how-the-s.md) | text | The LEGENDS entry does not say how the sealed ruins open | 60 | small |  |
@@ -122,6 +108,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-031](archive/TLS-031-buy-answers-bought-0-tmxx-for-0-when-you.md) | tools | `buy` answers 'Bought 0 TMxx for 0' when you already own the TM | 11 | small |  |
 | [TLS-056](archive/TLS-056-sootopolis-after-the-calm-go-to-juan-say.md) | tools | Sootopolis after the calm: `go` to Juan says "going round in a loop" while Wallace bars the Gym (TLS-043 did not hold) | 11 | small |  |
 | [TLS-075](archive/TLS-075-the-players-tools-misread-game-text-stat.md) | tools | The players' tools misread game text: stat padding, POKéBLOCK, ORANGE MAIL | 11 | small |  |
+| [TLS-079](archive/TLS-079-catch-answers-not-caught-after-a-catch-t.md) | tools | `catch` answers 'NOT caught' after a catch that worked, when another battle follows at once | 11 | small |  |
 | [TXT-022](archive/TXT-022-the-awakened-set-off-does-not-say-where.md) | text | 'The awakened ... set off' does not say where the legendary went | 11 | small |  |
 | [ANI-016](archive/ANI-016-moonblast-the-screen-is-blank-pale-blue.md) | animation | Moonblast: the screen is blank pale blue for 40 frames over the hit | 10 | normal |  |
 | [TLS-047](archive/TLS-047-the-hint-s-tile-25-8-is-taken-on-whateve.md) | tools | The hint's tile "25,8" is taken on whatever map you are in | 10 | small |  |
@@ -144,6 +131,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-027](archive/TLS-027-battle-auto-does-not-say-who-fainted-so.md) | tools | `battle` auto does not say who fainted, so a won fight reads as a display bug | 5 | small |  |
 | [TLS-058](archive/TLS-058-go-does-not-know-the-totem-den-which-the.md) | tools | `go` does not know the TOTEM DEN, which the game's own text names (TLS-046 left over) | 5 | small |  |
 | [TLS-061](archive/TLS-061-four-round-1-fixes-showed-their-old-faul.md) | tools | Four round-1 fixes showed their old fault again late in round 2: Bought 0 TM, heal flies far, a wandering grunt, go(MAY) to her house | 5 | normal |  |
+| [TLS-080](archive/TLS-080-go-fights-a-wild-pokemon-of-your-type-th.md) | tools | `go` fights a wild Pokemon of your type that you do not have, instead of handing it back | 5 | normal |  |
 | [UI-008](archive/UI-008-coloured-boxes-behind-the-pok-mon-in-the.md) | ui | Coloured boxes behind the Pokémon in the credits | 5 | small |  |
 | [UI-010](archive/UI-010-grey-out-fly-and-flash-in-the-party-menu.md) | ui | Grey out Fly and Flash in the party menu where they can't be used | 5 | small | **yes** |
 | [TLS-018](archive/TLS-018-switching-in-a-double-battle-can-loop-on.md) | tools | Switching in a double battle can loop on the party screen | 4 | normal |  |
@@ -190,6 +178,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-019](archive/BAL-019-gym-rematches-about-four-levels-higher.md) | balance | Gym rematches about four levels higher | 1 | small | **yes** |
 | [BAL-020](archive/BAL-020-glacia-two-levels-higher.md) | balance | Glacia two levels higher | 1 | small | **yes** |
 | [BAL-021](archive/BAL-021-the-rival-heals-the-player-s-team-before.md) | balance | The rival heals the player's team before her ambush on Route 119 | 1 | small |  |
+| [BAL-022](archive/BAL-022-the-opening-feels-too-easy-a-starter-goe.md) | balance | The opening feels too easy: a starter goes from Lv5 to Lv9 by the end of the first rival fight | 1 | small | **yes** |
 | [BUG-001](archive/BUG-001-a-wild-low-key-toxtricity-becomes-amped.md) | bugs | A wild Low Key Toxtricity becomes Amped once caught | 1 | small |  |
 | [BUG-002](archive/BUG-002-raging-bull-shows-normal.md) | bugs | Raging Bull shows NORMAL | 1 | small |  |
 | [BUG-003](archive/BUG-003-raging-bull-counts-as-a-normal-attack-wh.md) | bugs | Raging Bull counts as a Normal attack where the hack asks for an attack of your type | 1 | small |  |
@@ -228,18 +217,24 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-052](archive/TLS-052-hints-the-wailmer-line-sends-players-to.md) | tools | Hints: the Wailmer line sends players to the hideout too early; state never says the quest log has a LEGENDS entry | 1 | small |  |
 | [TLS-074](archive/TLS-074-interviewers-a-third-party-asks-the-runn.md) | tools | Interviewers: a third party asks the running players about bosses, party and fun | 1 | normal |  |
 | [TLS-081](archive/TLS-081-shedinja-and-ninjask-share-a-party-numbe.md) | tools | Shedinja and Ninjask share a party number, so switching and the PC pick the wrong Pokemon | 1 | small |  |
+| [TLS-082](archive/TLS-082-the-simulator-prints-8-moves-and-two-ite.md) | tools | The simulator prints 8 moves and two items as numbers: its name maps miss constants given by another's name | 1 | small |  |
+| [TLS-083](archive/TLS-083-two-battles-back-to-back-are-booked-as-o.md) | tools | Two battles back to back are booked as one: the first one's end is missed, so a loss to the second may be booked wrongly | 1 | small |  |
+| [TLS-084](archive/TLS-084-keys-can-return-while-the-summary-is-sti.md) | tools | keys can return while the summary is still fading in, so the next press is lost | 1 | small |  |
+| [TLS-086](archive/TLS-086-check-play-fails-on-dev-with-all-of-dec.md) | tools | check_play fails on dev with all of Dec 28's tool fixes together: three runs, three failures, each after a loaded state | 1 | hard |  |
 | [TXT-002](archive/TXT-002-27-kinds-in-one-place-25-kinds-in-anothe.md) | text | "27 kinds" in one place, "25 kinds" in another | 1 | small |  |
 | [TXT-013](archive/TXT-013-next-step-does-not-say-what-to-do-inside.md) | text | Next Step does not say what to do inside the Magma Hideout | 1 | small |  |
 | [TXT-026](archive/TXT-026-the-one-that-beat-you-a-lost-boss-fight.md) | text | The one that beat you: a lost boss fight leaves nothing behind on the next try | 1 | normal | **yes** |
 | [TXT-028](archive/TXT-028-the-mentor-speaks-after-a-loss-to-the-ri.md) | text | The mentor speaks after a loss to the rival, as after a Gym | 1 | normal | **yes** |
 | [TXT-029](archive/TXT-029-quest-log-counts-the-legends-two-ways-2.md) | text | Quest log counts the legends two ways (2 of 3, and 2 of 6) | 1 | small |  |
 | [TXT-030](archive/TXT-030-the-weather-institute-s-scientist-says-c.md) | text | The Weather Institute's scientist says Castform can be traded at the exchange aide | 1 | small |  |
+| [TXT-031](archive/TXT-031-the-mentor-s-first-visit-comes-from-nowh.md) | text | The mentor's first visit comes from nowhere, and the quest log lists the mentor and the Three Trials before anyone has spoken of them | 1 | normal | **yes** |
 | [UI-005](archive/UI-005-the-pok-dex-area-page-doesn-t-know-the-t.md) | ui | The Pokédex AREA page doesn't know the type's wild picks | 1 | normal | **yes** |
 | [UI-006](archive/UI-006-party-icons-touch-each-other.md) | ui | Party icons touch each other | 1 | normal | **yes** |
 | [UI-007](archive/UI-007-a-sliver-of-the-ball-shows-under-the-mes.md) | ui | A sliver of the Ball shows under the message while a move is taught | 1 | small |  |
 | [UI-016](archive/UI-016-steven-s-battle-a-stray-outlined-box-in.md) | ui | Steven's battle: a stray outlined box in the party screen's empty slot | 1 | small |  |
 | [UI-025](archive/UI-025-battle-nothing-says-that-start-arms-mega.md) | ui | Battle: nothing says that START arms Mega Evolution, and the trigger has no label | 1 | small | **yes** |
 | [UI-027](archive/UI-027-your-aura-grows-with-your-badges.md) | ui | Your aura grows with your Badges | 1 | hard | **yes** |
+| [UI-029](archive/UI-029-summary-info-page-stray-stat-names-drawn.md) | ui | Summary INFO page: stray stat names drawn across the page header (seen once) | 1 | small |  |
 | [UI-031](archive/UI-031-totem-den-its-own-small-map-entered-thro.md) | ui | Totem Den: its own small map, entered through a gap in the trees on Route 118 | 1 | hard |  |
 
 ## Dropped (20)

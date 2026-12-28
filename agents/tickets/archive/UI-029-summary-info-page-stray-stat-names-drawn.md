@@ -2,13 +2,13 @@
 id: UI-029
 team: ui
 title: Summary INFO page: stray stat names drawn across the page header (seen once)
-status: review
+status: done
 needs_owner: no
 size: small
 seen: 1
 found_by: ui lead
 evidence: agents/runs/ghost-average-1-r4f/shots/bug-12.png
-tokens: 0
+tokens: 226675
 ---
 
 ## What

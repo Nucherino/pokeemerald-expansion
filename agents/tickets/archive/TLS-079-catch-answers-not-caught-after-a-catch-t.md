@@ -2,13 +2,13 @@
 id: TLS-079
 team: tools
 title: `catch` answers 'NOT caught' after a catch that worked, when another battle follows at once
-status: review
+status: done
 needs_owner: no
 size: small
 seen: 11
 found_by: tools-lead
 evidence: r4 (126 games), see What and below
-tokens: 0
+tokens: 131648
 ---
 
 ## What

@@ -2,13 +2,13 @@
 id: TLS-076
 team: tools
 title: catch stops with no Ball in a third of its calls, and the player must switch or override by hand
-status: review
+status: done
 needs_owner: no
 size: normal
 seen: 126
 found_by: tools-lead
 evidence: r4 (126 games), see What and below
-tokens: 0
+tokens: 131649
 ---
 
 ## What
