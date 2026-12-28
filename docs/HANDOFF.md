@@ -47,6 +47,21 @@ done, and commit it with the work. The repository is public: no names, addresses
   exploratory run of 250 fights a cell on the 18 machines; top up to 1,000 where a verdict is not yet sure; the
   report to the owner; then the lever tests (a third ticket, not written yet). **No boss, wild list, advice or
   experience changes without the owner's yes to a named proposal.**
+- **Where the calibration stands (Dec 28, about 22:40 UTC).** BAL-027 (reports, `agents/sim/calibration/`) and BAL-026
+  (the simulator's controlled mode: `--mode controlled --delta … --advice full partial none`, 130 to 220 fights a
+  minute, every fight repeatable from its JSON) are both in `dev`, in review until the whole check set has passed.
+  Merge checks here: build, 142 of 142 Monotype unit tests, calibration tests 24 of 24, documents, sets, smoke 55 of
+  55, a 216-fight trial read by `report.py`. Found on the way: the old mode never repeated its outcomes (a random
+  draw every frame), and gave the rival and Wally one team a type: the r5b and r5t rival and Wally rates are against
+  that one team (put right in the old mode too). The first pass: 18 cloud machines, one type each
+  (`agents/sim/calibration/MACHINE.md`), 60 fights for every boss, type, advice and level step (197,640 fights,
+  about 1.5 hours), all on one pinned commit so that one `config` covers them; results come back on branches
+  `claude/ctl-TYPE` as `agents/results/sim_ctl_TYPE.csv`. Then: join, `report.py`, the report to the owner, top-ups
+  by `plan.py --by pool` on the same machines (they wait), and the lever tests (a ticket not yet written).
+- **Auras (Dec 28).** The owner picked Dark C (the smoke bank), Rock B (a second row), Bug as it was: ANI-031, in
+  `dev`. Then asked for the bank smaller, nearer to Fire's flames, said yes to the five new movements (ANI-032:
+  Flying, Poison, Rock, Water, Dark; the other 13 already moved), and asked for three new ideas for Electric
+  (ANI-033, pictures only). One coder does the three in its worktree (branches `claude/ANI-032`, `claude/ANI-033`).
 - **The fifth round runs (tag `r5b`), on the owner's word of Dec 28, 11:45 UTC** ("run the 54 explorer games now",
   to the question that named the weekly mark 0.90). 18 cloud machines, one a type, started 11:49 UTC on `master` at
   `1cb32aea80`: three starters each, the small model at high effort, explorers, branches `claude/r5b-TYPE`, holds
