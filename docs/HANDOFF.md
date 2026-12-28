@@ -24,6 +24,9 @@ done, and commit it with the work. The repository is public: no names, addresses
   of the above, to gather the levels players arrive with; (2) the simulator with those levels, its player team being
   the Pokémon the mentor advises with an advised TM (BAL-023); (3) the win rates go to the owner, who gives new
   bands; (4) only then are levels adjusted.
+  The owner (Dec 28): spread both over the 18 cloud machines, one type a machine: its three games, and later its
+  share of the simulator's fights (each machine builds the commit it is told, simulates its type and sends back the
+  CSV by message; the orchestrator joins them).
 - Lesson: three coders' emulators and the orchestrator's own checks at once crash mGBA on four cores ("mGBA
   stopped"). Run your own emulator checks when no coder runs theirs.
 
