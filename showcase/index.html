@@ -150,7 +150,7 @@ footer{background:#06130e;color:#c5d8ce;font-size:14px}footer a{color:var(--acc)
 </details>
 
 <details id="story"><summary><h3>Story</h3><small>Emerald's plot, with people who notice your type</small></summary>
-<div class="cols"><p><b>Your mentor</b> is a specialist from another region. They meet you before each rival fight, then phone when a guardian of your type appears. There are three of these trials, and they lead to your legendary.</p>
+<div class="cols"><p><b>Your mentor</b> is a specialist from another region. They meet you before each rival fight and in each Gym town, then phone when a guardian of your type appears. There are three of these trials, and they lead to your legendary.</p>
 <p><b>Hoenn notices.</b> Mom, your father, Prof. Birch and someone in every town have something to say about your type. 21 bosses do too.</p>
 <p><b>Bosses talk back.</b> Gym Leaders, your rival and the villains' leaders open on a VS screen and speak during the fight: at your first super effective hit, at their last Pokémon and before a Mega.</p>
 <p><b>Loose ends are tied.</b> Wally doesn't vanish after Mauville, the villain leaders explain what they think they are saving, and the Gym Leaders don't sit out the crisis.</p>
@@ -213,7 +213,7 @@ footer{background:#06130e;color:#c5d8ce;font-size:14px}footer a{color:var(--acc)
 <p>It replaces Rayquaza at the Sky Pillar, at Lv50, once all three trials are done and before you face Juan.</p>
 <div class="wall" id="leg"></div>
 <h3>Your mentor's gifts</h3>
-<p>An early TM of your type, your type's power item, a strong TM of your type a Badge early, two TMs that beat your rival's type, and three Full Restores at the League. In each Gym town they also have a TM for that Gym.</p>
+<p>An early TM of your type, your type's power item, a strong TM of your type a Badge early, two TMs that beat your rival's type, and three Full Restores at the League. Before each Gym they name two or three Pokémon of your type to catch and a TM for each, sold in the Mart. If you lose to a Leader and nothing you have will do, they hand you a TM for that Gym.</p>
 <h3>Petalburg's gift</h3>
 <p>Dragon, Fairy, Fire, Ice and Steel have the smallest teams at the first Gym. On those runs the aide in Petalburg's Pokémon Center gives one Pokémon of your type for nothing, once, before the first Badge.</p>
 </details>
@@ -369,7 +369,7 @@ gsel.addEventListener('change',()=>show(+gsel.value));
 const S=[
 ["Choose your type","Prof. Birch asks in his opening speech. His bag holds three starters of that type."],
 ["Catch and build","Only your type can join the party, and it turns up on every route. Each route has its own mix, so exploring pays."],
-["Beat eight Gyms","Leaders have bigger teams and pick two of their Pokémon to suit your type. Your mentor brings a TM for each."],
+["Beat eight Gyms","Leaders have bigger teams and pick two of their Pokémon to suit your type. Before each one your mentor names Pokémon to catch and TMs to buy."],
 ["Outgrow your rival","They train the type that beats yours. Wally trains your own. Both teams grow from fight to fight."],
 ["Pass three trials","Track down guardians of your type. Each one joins you, and the third opens the way to your legendary."],
 ["Take the League","Eight Badges are not enough: legendary Pokémon and Gym rematches stand before Victory Road."]];
@@ -390,9 +390,9 @@ $('evorows').innerHTML=(MT.evoItems||[]).map(([b,items])=>`<div><span>${tier(b)}
 const F=[["Can I play it now?","Yes. Download the .bps patch from the project's GitHub releases and apply it to a US Emerald ROM."],
 ["Can I catch Pokémon that aren't my type?","Yes, and they're twice as easy to catch. They go to the PC and count for the Pokédex, but they can't join your party. An aide in every Pokémon Center trades three of them for one of your type, and you choose which: once at the start and once more per Badge."],
 ["What if my Pokémon evolves out of my type?","The game warns you, and B cancels it. If you let it evolve, it goes to the PC. Your last Pokémon that can battle always stays."],
-["The next Gym beats my type. Am I stuck?","No. The Leader brings a softer pair against types that struggle, your mentor hands you a TM for that Gym, and the TM counter sells moves that cover your weak spots."],
+["The next Gym beats my type. Am I stuck?","No. The Leader brings a softer pair against types that struggle, your mentor names Pokémon of your type to catch for that Gym and a TM for each, and the TM counter sells moves that cover your weak spots."],
 ["Is it hard?","There is one difficulty and no level cap. The first three Gyms are gentle, and Leaders get tougher from there. A Leader whose type beats yours is a harder fight, and one you beat is easier. Every type can win with the team it can have by then."],
-["Do I have to grind?","Much less at the start. Until your third Badge, any Pokémon below the next Leader's level earns double experience, so new catches keep up. After that it's normal. Now and then a Leader who beats your type may send you off to train a little, and you can train as far as you like."],
+["Do I have to grind?","Not much. Experience works as it does in Emerald, and there is no level cap. Now and then a Leader who beats your type may send you off to train a little, and you can train as far as you like."],
 ["Is the story different from Emerald's?","The main line is the same. People talk about your type, Wally appears more often, the villain leaders have clearer reasons, and there is a short epilogue."],
 ["Which battle gimmicks are in?","Mega Evolution only. Tera, Z-Moves and Dynamax are off."],
 ["Does it work on hardware or other emulators?","It's built on pokeemerald-expansion, which targets real GBA hardware and common emulators. Testing so far has been on mGBA."]];

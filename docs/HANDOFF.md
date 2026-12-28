@@ -28,6 +28,13 @@ done, and commit it with the work. The repository is public: no names, addresses
   **The table went to the owner at 20:50 UTC. They give new bands next. No boss's level, team or move changes before
   them.** Every machine of the day is archived (the coder's too); its branches (`claude/r5t-*`, `claude/BAL-024`)
   hold nothing that is not in `master`.
+- **After the table (Dec 28, about 21:10 UTC).** The owner has the type-by-boss grid as a picture (18 types by 21
+  bosses, as played; made in the scratchpad from `agents/results/sim_r5t_*.csv`, not in the repository). Their word:
+  senior coders stay at medium effort (BAL-024's high was for that ticket only); "showcase wording can be updated",
+  so the page's stale lines are corrected and the showcase is updated: the mentor names Pokémon and TMs before each
+  Gym and hands a TM over only after a loss, and experience is Emerald's (no early boost). ANI-031 was never drawn
+  for them: a coder is drawing three options each for Dark, Rock and Bug on branch `claude/ANI-031` (pictures to the
+  scratchpad, nothing lands before the owner picks). Still waited for: the new bands.
 - **The fifth round runs (tag `r5b`), on the owner's word of Dec 28, 11:45 UTC** ("run the 54 explorer games now",
   to the question that named the weekly mark 0.90). 18 cloud machines, one a type, started 11:49 UTC on `master` at
   `1cb32aea80`: three starters each, the small model at high effort, explorers, branches `claude/r5b-TYPE`, holds
@@ -88,9 +95,8 @@ done, and commit it with the work. The repository is public: no names, addresses
   4's explorer levels (which still had the early boost), Gyms and League, 30 teams a cell; results in the scratchpad
   (`r5/sim_first.csv`), to be told to the owner as a first look only.
 - For the owner in the morning: the mentor's advice table with TM prices, the Next Step list and the pictures (the
-  coders wrote them to the scratchpad: put them in the report), and new wording for the showcase, which is wrong in
-  three places once this is on `master` ("earns double experience", "Your mentor brings a TM for each", "your mentor
-  hands you a TM for that Gym"): the showcase's wording is the owner's.
+  coders wrote them to the scratchpad: put them in the report). (The showcase's three wrong lines were corrected
+  later that day on the owner's word: see "After the table".)
 - The owner's decisions from their own play (Dec 28), each a ticket:
   - BAL-022: no early experience boost at all (the opening felt too easy). Scaled experience and the Exp. Share stay.
   - TXT-031: Birch introduces the mentor in the lab; the Mentor entry says who they are; the Three Trials entry is
