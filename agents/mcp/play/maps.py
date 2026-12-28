@@ -135,6 +135,9 @@ SHUT = [
     ("MtChimney", "FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY", {(x, 39) for x in range(19, 23)},
      "both teams' grunts, across the way down Jagged Pass", "Beat Maxie at the top first."),
     ("FortreeCity", "FLAG_RECEIVED_DEVON_SCOPE", {(25, 8)}, "something unseen", "Get the DEVON SCOPE from Steven on Route 120."),
+    # Maxie fills the corridor to the short way out. Off screen he was read as gone, so `go` and `heal` from beside him
+    # left the floor by the way in, came back through his tile and went round "in a loop" (68 games of 126, TLS-077).
+    ("MagmaHideout_4F", "FLAG_HIDE_MAGMA_HIDEOUT_GRUNTS", {(16, 21)}, "MAXIE", 'Beat him: go(to="MAXIE").'),
     ("LilycoveCity", "FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE",  # (the map is too big to be read live: its script's tiles)
      {(int(x), int(y)) for x, y in re.findall(r"setmetatile (\d+), (\d+), METATILE_Lilycove_Wailmer\w+, TRUE",
                                               source("data/maps/LilycoveCity/scripts.inc"))},

@@ -58,8 +58,9 @@ it walks only into a wild one of the run's type in view; where there is none, it
 
 `go` says what bars a shut road where the tools know it (`maps.SHUT`, `maps.WALLS`): a story door (New Mauville's, and
 who has its key), someone who stands
-somewhere the map's file doesn't have them, the sealed ruins and the Sealed Chamber's wall, breakable rocks and trees
-to Cut before their Badge. `look` marks the tiles `maps.SHUT` closes now with `X` and says who is there. It lists a
+somewhere the map's file doesn't have them (Maxie at the bottom of the Magma Hideout fills the short way out, so from
+beside him `heal` and `go` leave by the way that came in), the sealed ruins and the Sealed Chamber's wall, breakable rocks
+and trees to Cut before their Badge. `look` marks the tiles `maps.SHUT` closes now with `X` and says who is there. It lists a
 legendary, a trial's guardian or a totem of the map however far off it stands (other people only once the game has
 spawned them, near you). `go` tries floor switches indoors only, and not where the Gym asked for can be walked to.
 

@@ -9,7 +9,8 @@ the shop what it sells, stops and resumes. It first checks, without the emulator
 alone, how the game's text and names are read (check_reading), that Ninjask and Shedinja keep a party number
 each (check_numbers) and which fights the interviewer is told of (check_interview), then, on the
 game it saved, `use_item` with Rare Candies, `fly`, a battle with three moves and `catch` (check_bag), then, on
-saves/cable-car.sav, `go` from Mt. Chimney's cable car station (check_cable_car), `catch` when the lead faints
+saves/cable-car.sav, `go` from Mt. Chimney's cable car station (check_cable_car), `heal` from beside Maxie in the Magma
+Hideout (check_hideout), `catch` when the lead faints
 and who `battle` "auto" says fainted (check_faint), what `catch` says when it did not weaken (check_weaken) and when another battle follows a catch (check_next_battle), that no tool fights a wild Pokémon of your type you lack (check_wanted), a lost or
 drawn battle as the tools tell and count it (check_lost), choice
 boxes as the screen shows them (check_boxes), `go` where the story shuts a road, on saves/wally.sav (check_blocked),
@@ -823,6 +824,50 @@ def check_long_text() -> None:
     g.e.write(g.at["gStringVar4"], was)
     call("stop", "Stopped")
     print("ok: a long box arrives whole, from `interact` and from a trip")
+
+
+def check_hideout() -> None:
+    """Heal from beside Maxie on the hideout's lowest floor (TLS-077), on the cable car's save. He fills the corridor to
+    the short way out, so the way is the one that came in; read as gone when off screen, the plan came back through him."""
+    from play.common import TRAINER_IDS
+    from play.maps import area
+    area.cache_clear()  # the maps as the files have them: the cable car's walk left Jagged Pass with its entrance shut
+    tools, call, g = continued("check-hideout", REPO / "agents/mcp/saves/cable-car.sav")
+
+    def flag(number, value: bool = True) -> None:
+        number = FLAG_IDS["FLAG_" + number] if isinstance(number, str) else number
+        at = g.save1() + g.flags_at + number // 8
+        g.e.write(at, bytes([g.u8(at) & ~(1 << number % 8) | value << number % 8]))
+
+    flag("HAS_MATCH_CALL", False)  # no phone calls, wild Pokémon or trainers: nothing stops a walk
+    g.e.write(g.at["sWildEncountersDisabled"], b"\x01")
+    g.e.write(g.save1() + g.flags_at + g.trainer_flags // 8, b"\xff" * 100)
+    g.e.write(g.save1() + g.vars_at + 2 * 0x21, struct.pack("<H", 0x3FFF))  # VAR_REPEL_STEP_COUNT: none walk about either
+    flag(g.trainer_flags + TRAINER_IDS["MAXIE_MAGMA_HIDEOUT"], False)
+    for i in range(8):
+        flag(g.badge_flag + i, i < 7)
+    flag(0xD4)  # Team Magma's raid on Mt. Pyre is done, the guard before the hideout gone
+    flag(0x6F, False)
+    flag("HIDE_JAGGED_PASS_MAGMA_GUARD")
+    flag("HIDE_MAGMA_HIDEOUT_GRUNTS", False)  # Maxie and his grunts are there
+    for name in ("DEFEATED_EVIL_TEAM_MT_CHIMNEY", "HIDE_MT_CHIMNEY_TEAM_MAGMA", "HIDE_MT_CHIMNEY_TEAM_AQUA"):
+        flag(name)
+    g.e.write(g.save1() + g.vars_at + 2 * 0xC8, struct.pack("<H", 2))  # VAR_JAGGED_PASS_STATE: the entrance is open
+
+    def arrives(expect: str, tool: str, **arguments) -> None:
+        for _ in range(4):
+            reply = tools[tool](name="check-hideout", **arguments)
+            if "Still on the way" not in reply:
+                break
+        assert expect in reply, f"{tool} {arguments}: wanted {expect!r}, got:\n{reply}"
+
+    arrives("You can move. MagmaHideout_4F (15, 21).", "go", to="MAXIE")
+    arrives("Healed at the Pokémon Center and saved, in Lavaridge Town.", "heal")
+    flag("HIDE_MAGMA_HIDEOUT_GRUNTS")  # beaten: he is gone, and his tile is a way like any other
+    g.refresh()
+    assert not play_tools.area("MagmaHideout_4F").shut, play_tools.area("MagmaHideout_4F").shut
+    call("stop", "Stopped")
+    print("ok: from beside Maxie in the Magma Hideout, heal leaves by the way that came in")
 
 
 def check_centers() -> None:
@@ -2137,6 +2182,7 @@ asyncio.run(main())
 with tempfile.TemporaryDirectory() as folder:  # a copy of the save made at Oldale's Center above (`start` empties its folder)
     check_bag(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
 check_cable_car()
+check_hideout()
 with tempfile.TemporaryDirectory() as folder:
     check_boxes(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
 check_faint()
