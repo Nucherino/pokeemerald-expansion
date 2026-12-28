@@ -1,14 +1,23 @@
 #!/bin/sh
 # One machine of a fleet (each a cloud session on its own branch). TYPES="FIRE WATER": this machine's share.
-#   sh agents/players/fleet.sh check   story check and the short boss sim of its types -> agents/results/fleet/ (about 25 minutes)
-#   sh agents/players/fleet.sh play    its games, four at once, until STOP_AT; backups are pushed every 15 minutes without the session
+#   agents/players/fleet.sh check TYPES="FIRE WATER"   story check and the short boss sim of its types -> agents/results/fleet/ (about 25 minutes)
+#   agents/players/fleet.sh play TYPES="FIRE" TAG=r5   its games, four at once, until STOP_AT; backups are pushed every 15 minutes without the session
+# The settings are NAME=value words after the mode (or the environment, as before). A cloud session runs the play line
+# as written above, alone: `.claude/settings.json` allows exactly that form, by the owner's rule of Dec 28.
 #   TRAVEL=mixed: half the games walk past the trainers (explorers), half fly first on far trips (flyers); playthrough.py, travel()
 # INTERVIEW=1: one interviewer a machine asks the running players about bosses, party and fun (interview.py).
 # The session that started the fleet collects both: git fetch, checkout of saved_runs and results/fleet, backup.py restore, --report.
 cd "$(dirname "$0")/../.." || exit 1
+mode=$1; [ $# -gt 0 ] && shift
+for word in "$@"; do
+    case "$word" in
+    [A-Z]*=*) export "$word" ;;
+    *) echo "not NAME=value: $word"; exit 1 ;;
+    esac
+done
 [ -n "$TYPES" ] || { echo 'TYPES="FIRE WATER" is missing'; exit 1; }
 name=$(echo "$TYPES" | tr 'A-Z ' 'a-z-')
-case "$1" in
+case "$mode" in
 check)
     mkdir -p agents/results/fleet
     uv run tests/play/story_check.py -j 3 $TYPES > "agents/results/fleet/story-$name.txt" 2>&1

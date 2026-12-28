@@ -158,6 +158,9 @@ Players cost tokens: **never start one without the owner's word.**
   `TRAVEL=flyer`, `explorer` or `mixed`: a flyer's `go` flies first on far trips; an explorer's flies only where the way it
   would walk passes no trainer left to beat, and else walks past them and beats them (to a Pokémon Center either of them
   flies where that is shorter, as `heal` does); `mixed` gives half the games each, by type and starter).
+  A cloud machine starts its games with one command, alone: `agents/players/fleet.sh play TYPES="FIRE" TAG=r5 ...`
+  (the settings as `NAME=value` words). `.claude/settings.json` allows that form, so a machine does not stop to ask;
+  the owner approved that rule on Dec 28, and a round still starts only on their word.
 - One Haiku player takes about 6% of the PC's CPU: 13 at once is the cap. Two emulators and one test at a time is
   what 4 cores carry.
 

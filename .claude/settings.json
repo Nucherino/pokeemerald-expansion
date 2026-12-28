@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(agents/players/fleet.sh play *)",
+      "Bash(agents/players/fleet.sh play:*)"
+    ]
+  }
+}
