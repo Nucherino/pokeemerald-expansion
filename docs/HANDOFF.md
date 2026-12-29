@@ -4,6 +4,38 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
+**Start here (Dec 29, 03:00 UTC). The plan's week is nearly used up (it begins again Dec 31, 19:00 UTC): this block
+is what a new session needs; the Dec 28 block below is how it came about.**
+- **What the owner asked last (Dec 29):** everything of the current build to `dev` and `master`, documents and the
+  showcase updated, a new `.bps` patch handed over, ready for hand-off; then an explanation of the open question
+  below, "then we will continue". Done: the showcase is updated ("Where it stands" names what comes in the next
+  version; version 1.0 stays the released one), the patch was made from the release build of `dev`
+  (`make release`, smoke test 54 of 54 and 1 skipped on it, the players' patcher rebuilds the same ROM, SHA-1
+  `4a0194348c…`) and handed over as a file named by its date: the owner names and makes the release. The patch is
+  not in the repository (no ROMs, no patches in git: the releases page holds them).
+- **`dev` and `master`.** `dev` has it all. `master` gets `dev` when the whole check set has passed on it (the
+  simulator's switches, BAL-029, and BUG-018 change the ROM; both tickets are in review until then). The check set
+  was started on this machine at 03:00 UTC in two halves (about two hours); if this session ended first, run it again
+  (`docs/WORKFLOWS.md`, "Which checks for which change") and then `git push origin dev:master`.
+- **The open question to the owner (asked five times, not answered yet):** how strong, neutral and weak are read.
+  The bands differ by matchup, and a boss and type's matchup was read from the owner's 50-fight tables; the 290,668
+  measured fights disagree with those tables for half of the pairs. Three ways: from the new fights without advice
+  (recommended; `--matchups none`), from the new fights at every advice step (`--matchups all`), or the old tables
+  (the default until they answer). With `none`, 38,636 more fights of the old configuration would settle the
+  regrouped cells (`plan.py --by pool --limit 1000 --matchups none --matchup-fights 150`).
+- **Running now: the first lever run** on the 18 simulator machines (sent 02:20 UTC, about 6.5 hours; see the
+  bullet "The first lever run" below). The machines are cloud sessions of this account titled by their type; a new
+  session finds them with the session list and sends each a message (their brief:
+  `agents/sim/calibration/MACHINE.md`). Their results are on `claude/lev-TYPE` (lever run) and `claude/ctl-TYPE`
+  (the measured run, already in `dev` packed). When all 18 have sent their last word: fetch `claude/lev-*`, put
+  `agents/results/lever_*` into `dev` packed, `uv run agents/sim/calibration/levers.py BASE… --variant CSV… --out
+  agents/results/calibration_lev`, then write the named proposals for each boss for the owner (the brief: "Recommend
+  specific adjustments for each boss. Do not apply changes silently."). Then archive the 18 machines and add their
+  cost to `agents/results/rounds.md`.
+- **Nothing about a boss, a wild list, the advice or experience changes without the owner's yes to a named proposal.**
+- Still owed, no hurry: `showcase/look.png` retaken (the auras changed); the mentor's advice table with TM prices;
+  round 5's players' UI notes digested; old `claude/*` branches are the owner's to delete.
+
 **Now (Dec 28): after 1.0, the owner plays it and steers. Read this block first, then the Dec 27 block.**
 - **The plan's week may be used to the end** (the owner, Dec 28, 17:05 UTC: "remove the 90% weekly limit check we're
   going to 100% this week"). `playthrough.py` and `fleet.sh` no longer hold at a weekly mark (`HOLD_WEEK` defaults to
