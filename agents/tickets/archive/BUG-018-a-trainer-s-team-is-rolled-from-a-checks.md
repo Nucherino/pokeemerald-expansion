@@ -2,7 +2,7 @@
 id: BUG-018
 team: bugs
 title: A trainer's team is rolled from a checksum that holds the team's address: every build re-rolls the bosses' genders
-status: review
+status: done
 needs_owner: no
 size: small
 seen: 1

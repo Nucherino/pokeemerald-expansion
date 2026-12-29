@@ -2,14 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Review (2)
-
-| Ticket | Team | Title | Seen | Size | Owner |
-|---|---|---|---|---|---|
-| [BAL-029](BAL-029-simulator-the-five-levers-as-what-if-swi.md) | balance | Simulator: the five levers as what-if switches of a controlled fight, and named profiles | 1 | hard |  |
-| [BUG-018](BUG-018-a-trainer-s-team-is-rolled-from-a-checks.md) | bugs | A trainer's team is rolled from a checksum that holds the team's address: every build re-rolls the bosses' genders | 1 | small |  |
-
-## Done (226)
+## Done (228)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -175,6 +168,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-026](archive/BAL-026-simulator-every-boss-by-level-against-th.md) | balance | Simulator: every boss by level against the ace and by full, partial or no advice | 1 | hard |  |
 | [BAL-027](archive/BAL-027-calibration-reports-the-simulator-s-resu.md) | balance | Calibration reports: the simulator's results against the owner's bands | 1 | normal |  |
 | [BAL-028](archive/BAL-028-read-strong-neutral-and-weak-from-the-co.md) | balance | Read strong, neutral and weak from the controlled fights (--matchups none|all), not only the owner's 50-fight grid | 1 | small |  |
+| [BAL-029](archive/BAL-029-simulator-the-five-levers-as-what-if-swi.md) | balance | Simulator: the five levers as what-if switches of a controlled fight, and named profiles | 1 | hard |  |
 | [BAL-030](archive/BAL-030-calibration-reports-what-each-lever-move.md) | balance | Calibration reports: what each lever moves (sensitivity), and the levels players would arrive with | 1 | normal |  |
 | [BAL-031](archive/BAL-031-strong-neutral-and-weak-the-owner-s-choi.md) | balance | Strong, neutral and weak: the owner's choice (the measured fights without advice) saved and made the tools' default | 1 | small |  |
 | [BUG-001](archive/BUG-001-a-wild-low-key-toxtricity-becomes-amped.md) | bugs | A wild Low Key Toxtricity becomes Amped once caught | 1 | small |  |
@@ -191,6 +185,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BUG-015](archive/BUG-015-today-s-totem-stands-in-the-route-118-st.md) | bugs | Today's totem stands in the Route 118 storm cave's mouth | 1 | small |  |
 | [BUG-016](archive/BUG-016-after-a-guardian-s-fight-a-shaded-place.md) | bugs | After a guardian's fight a shaded place stays twice as dark | 1 | small |  |
 | [BUG-017](archive/BUG-017-a-battle-freezes-on-the-opposing-whiscas.md) | bugs | A battle freezes on "The opposing Whiscash used Amnesia!" (Seafloor Cavern, Shelly; Electric game 0 of round 5) | 1 | hard |  |
+| [BUG-018](archive/BUG-018-a-trainer-s-team-is-rolled-from-a-checks.md) | bugs | A trainer's team is rolled from a checksum that holds the team's address: every build re-rolls the bosses' genders | 1 | small |  |
 | [DOC-001](archive/DOC-001-the-hack-s-code-in-its-own-folder-tables.md) | docs | The hack's code in its own folder, tables apart from rules | 1 | hard |  |
 | [DOC-002](archive/DOC-002-before-the-release-remove-files-nothing.md) | docs | Before the release: remove files nothing uses (app, agents) and bring the documents in step | 1 | normal |  |
 | [REL-001](archive/REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |

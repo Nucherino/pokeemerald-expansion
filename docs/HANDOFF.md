@@ -13,10 +13,16 @@ is what a new session needs; the Dec 28 block below is how it came about.**
   (`make release`, smoke test 54 of 54 and 1 skipped on it, the players' patcher rebuilds the same ROM, SHA-1
   `4a0194348c…`) and handed over as a file named by its date: the owner names and makes the release. The patch is
   not in the repository (no ROMs, no patches in git: the releases page holds them).
-- **`dev` and `master`.** `dev` has it all. `master` gets `dev` when the whole check set has passed on it (the
-  simulator's switches, BAL-029, and BUG-018 change the ROM; both tickets are in review until then). The check set
-  was started on this machine at 03:00 UTC in two halves (about two hours); if this session ended first, run it again
-  (`docs/WORKFLOWS.md`, "Which checks for which change") and then `git push origin dev:master`.
+- **`dev` and `master` are the same (Dec 29, 05:10 UTC).** The whole check set passed on `dev` with the simulator's
+  switches (BAL-029) and BUG-018, on this machine: story check 18 of 18 types (6/6 in 1,834 s, 1,751 s, 1,791 s),
+  `make check` 5,828 passed and 0 failed of 6,266, smoke 55 of 55, the palettes, double-KO, server, harness and play
+  checks, the document check, the sets, the calibration check and its tests, the showcase's data unchanged. Both
+  tickets are done; no ticket is open.
+- **The lever run's first five profiles are in** from all 18 machines (baseline, boss_sharp, boss_plain, advice_one,
+  advice_no_tm: 284,000 fights, one configuration a profile). A first reading, told to the owner: a sharper AI moves
+  little (-2 points on average; only the rival in Rustboro, -19), a plainer AI moves much the wrong way (+19), the
+  advised TM is worth 4 points on average (14 at Roxanne, 10 at Brawly, next to nothing from Route 110 on), one
+  advised Pokémon instead of three 2. The other eleven profiles are still being fought.
 - **Answered (the owner, Dec 29, 03:20 UTC): "The new fights without advice".** Strong, neutral and weak are read
   from the measured run's fights without advice; the classes are saved in
   `agents/sim/calibration/matchups_measured.csv` (`matchup.py --save`) and are the default of `report.py`, `plan.py`
