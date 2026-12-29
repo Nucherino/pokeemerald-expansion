@@ -9,6 +9,10 @@ python3 agents/tickets/ticket.py set UI-009 status approved
 python3 agents/tickets/ticket.py board
 ```
 
+Only the orchestrator runs `ticket.py`, and only in the main checkout: every call rewrites the board and gives out
+the next number, and copies would collide. A team lead proposes its tickets in its report, in the form its role file
+gives, and the orchestrator files them. A coder gives its log line in its report.
+
 ## A ticket
 
 | Field | Meaning |
@@ -22,15 +26,17 @@ python3 agents/tickets/ticket.py board
 | `tokens` | what building it cost, written by the orchestrator when the coder reports |
 
 Below the fields: **What** (what a player sees, or what is wrong), **Proposed change** (the smallest one), **Log** (one
-line per step: who did what, which checks ran).
+line per step: who did what, which checks ran). Before it is built, the orchestrator adds
+**Accepted when** (what must be true, and which checks must pass) and **Paths** (what the coder may change): two
+tickets are built at once only when their paths do not overlap.
 
 ## Statuses
 
 | Status | Means | Who moves it on |
 |---|---|---|
 | `open` | filed, not yet decided | the orchestrator: checks it is real and new, then approves it, or asks the owner if `needs_owner` |
-| `approved` | may be built | a coder takes it |
-| `building` | a coder is on it | the coder, when its checks pass |
+| `approved` | may be built | the orchestrator, when it gives it to a coder |
+| `building` | a coder is on it | the orchestrator, when the coder reports that its checks pass |
 | `review` | built, waiting for the orchestrator | the orchestrator: reviews, runs the batch's checks, merges |
 | `done` | on `master`, documents updated | |
 | `dropped` | not a fault, a duplicate, or the owner said no. The Log says which | |

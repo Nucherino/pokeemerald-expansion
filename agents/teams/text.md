@@ -3,7 +3,7 @@
 **Goal.** Every line fits its box, reads well, and says what is true at that point of the story, for all 18 types.
 
 **Read, cheapest first**
-1. `tests/play/results/story/`: the story check writes one sheet of text boxes per type there (not in git: run it first). Give sheets to an `inspector` (overflow, a word alone on a line, a wrong name or type).
+1. `tests/play/results/story/`: the story check writes one sheet of text boxes per type there (not in git: run it first). Name the sheets and what to look for (overflow, a word alone on a line, a wrong name or type): the orchestrator starts an `inspector` and hands you its list.
 2. `docs/STORY.md`: what each scene should say, in play order.
 3. The players' reports that quote a line.
 

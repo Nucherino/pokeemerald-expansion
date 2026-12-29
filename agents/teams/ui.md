@@ -4,7 +4,7 @@
 nothing clipped, nothing overlapping.
 
 **Read, cheapest first**
-1. Sheets of every menu from a saved game: `uv run tests/play/screens.py OUT --run RUN`. Give each sheet to an `inspector`.
+1. Sheets of every menu from a saved game: `uv run tests/play/screens.py OUT --run RUN`. Name the sheets and what to look for: the orchestrator starts an `inspector` and hands you its list.
 2. The players' `ui` reports in `agents/results/agent_reports.md` (one upgrade suggested per stretch).
 3. `uv run agents/players/album.py --new`: what the players saw that no earlier sheet showed.
 

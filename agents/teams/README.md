@@ -7,7 +7,7 @@ decisions. A round starts only when the owner says so.
 | Team | Looks for | Reads first (no tokens) | May cost tokens | Brief |
 |---|---|---|---|---|
 | balance | fights too hard or too easy against the win targets | the simulator, the tables of finished games | real first tries by players | [balance.md](balance.md) |
-| bugs | things that break or block the game | test suite, smoke test, story check | players starting from saved games | [bugs.md](bugs.md) |
+| bugs | things that break or block the game | test suite, smoke test, story check | players | [bugs.md](bugs.md) |
 | ui | screens that are unclear, crowded or broken | sheets of screens from a saved game | an inspector per sheet | [ui.md](ui.md) |
 | text | typos, lines that overflow, lines that say the wrong thing | the story check's sheets of text boxes | an inspector per sheet | [text.md](text.md) |
 | animation | moves that should feel stronger | sheets of a move's frames | an inspector per sheet | [animation.md](animation.md) |
@@ -25,9 +25,9 @@ The whole setup in one picture: [`docs/team-setup.png`](../../docs/team-setup.pn
 | Role | Runs as | Does | Never |
 |---|---|---|---|
 | Owner | the person | decides what the game should be; starts rounds; says yes to balance, story, wild lists, new art, redesigns | |
-| Orchestrator | the main Claude session | starts leads and coders, reviews every change, merges, keeps the documents and the board current | builds a `needs_owner` ticket before the yes |
-| Team lead | `team-lead`: Sonnet, medium effort | runs the team's scripts, reads digests, files and updates tickets | changes the game, starts players |
-| Inspector | `inspector`: Sonnet, low effort | looks at pictures for a lead, returns a short list | files tickets itself |
+| Orchestrator | the main Claude session | starts every agent (leads, inspectors, coders), reviews every change, merges, keeps the documents and the board current | builds a `needs_owner` ticket before the yes |
+| Team lead | `team-lead`: Sonnet, medium effort | runs the team's scripts, reads digests, proposes tickets in its report (the orchestrator files them) | changes the game, starts players or other agents, runs `ticket.py` |
+| Inspector | `inspector`: Sonnet, low effort | looks at pictures for a lead (the orchestrator starts it), returns a short list | files tickets itself |
 | Coder | `coder`: Sonnet, high effort | builds one small or normal ticket and runs its checks | commits to `dev` or `master` |
 | Senior coder | `senior-coder`: Opus, medium effort | builds a hard ticket, or one a coder could not finish | |
 | Doc-keeper | `doc-keeper`: Sonnet, medium effort | fixes documents after a merge | changes the game |
@@ -35,7 +35,16 @@ The whole setup in one picture: [`docs/team-setup.png`](../../docs/team-setup.pn
 
 The roles are defined in [`.claude/agents/`](../../.claude/agents). Claude Code reads them when a session starts; in a
 session that does not list them, start a general-purpose agent with the role file's text as its brief and the role's
-model and effort.
+model and effort. Such an agent is not held by the role file's header: it is offered the tools that start cloud
+sessions and scheduled tasks, which every role file withholds
+(`python3 agents/orchestrator/check_config.py`). Only the orchestrator starts those; say so in the brief.
+
+**What an agent can really do.** An agent the orchestrator starts cannot start another agent: the orchestrator starts
+every lead, inspector, coder and reviewer itself. It can run any command on the machine, the emulator's tools
+included. The line in a role file that withholds the session tools is a setting; the sentence beside it is a rule the
+agent is asked to keep. A player is held more tightly: `playthrough.py` starts it with no tools but the game's (the
+list is in the script, and a novice gets no type chart), and the interviewer with none at all. A machine of the fleet
+may run one command unasked, `agents/players/fleet.sh play` (`.claude/settings.json`).
 
 **Why Sonnet at high effort for code.** Opus costs twice as much per token, and medium effort does not halve the
 tokens a change takes, so Sonnet at high effort is the default. Opus at medium effort is for tickets marked `hard` and
@@ -49,12 +58,12 @@ orchestrator built), and the rule changes when the numbers say so.
 2. The orchestrator starts one `team-lead` with the team's name and the round's question.
 3. The lead works through its brief, cheapest source first, and files tickets. If it needs players, it says how many and why; the orchestrator asks the owner.
 4. `python3 agents/tickets/ticket.py board`. The orchestrator checks the new tickets (real? a duplicate? already known not to be a fault?) and brings the owner those marked **Owner**.
-5. Approved tickets go to coders, one ticket each, each in its own git worktree, at most three at once (the build needs the machine's four cores).
+5. Approved tickets go to coders: one ticket to a coder, each in its own git worktree. Several coders work at once only when the paths their tickets name do not overlap, three at most on one machine (the build needs its four cores).
    `sh agents/teams/worktree.sh ID` makes the folder with the finished build in it. It refuses when that build is not of
    the commit (a change or a new file under `app/` not committed, or a file there newer than the ROM) and says what to do.
-   Coders do not run `ticket.py` there (three boards would collide): they write to their ticket's Log, and the
-   orchestrator sets the statuses.
-6. The orchestrator reviews each change, merges it into `dev`, pushes `dev` to `master` once for the batch (GitHub then runs the full checks), and starts a `doc-keeper` if documents were not updated with the change.
+   Coders do not run `ticket.py` there (three boards would collide): a coder gives its log line in its report, and the
+   orchestrator writes it into the ticket and sets the status.
+6. The orchestrator reviews each change, merges it into `dev`, runs the full checks on the batch by hand (while GitHub's checks are off: [`docs/WORKFLOWS.md`](../../docs/WORKFLOWS.md), "The checks on GitHub"), pushes `dev` to `master` once for the batch, and starts a `doc-keeper` if documents were not updated with the change.
 7. The round's cost and yield go into [`../results/rounds.md`](../results/rounds.md): tokens, tickets filed, tickets that were real.
 
 ## Rules that keep the cost down
@@ -62,8 +71,8 @@ orchestrator built), and the rule changes when the numbers say so.
 1. **Scripts before agents.** The simulator, the tests, the story check and the picture sheets cost nothing. An agent is for judgement only.
 2. **One team at a time.** No round without the owner's word.
 3. **No raw logs.** A lead reads tables and collected reports. One stretch of one game: `python3 agents/players/talk.py RUN FIRST LAST`.
-4. **Pictures go to an inspector**, a sheet at a time, and come back as a list. A lead that opens sheets itself fills its context.
-5. **Players start where the question is**: from one of the saved games in `agents/saved_runs` (`uv run agents/players/backup.py restore RUN`), not from the first step. Whole games only when the question is the whole game.
+4. **Pictures go to an inspector**, a sheet at a time, and come back as a list. A lead cannot start one: it names the sheets and what to look for, and the orchestrator starts the inspector and hands the lead its list. A lead that opens sheets itself fills its context.
+5. **Every game starts at the beginning.** The launcher cannot start a new game from a save; `--until N` ends one early, at N Badges. A finished game in `agents/saved_runs` can be restored and looked at (`uv run agents/players/backup.py restore RUN`). Starting from a save at a Badge is planned, not built.
 6. **One ticket per fault.** Search before filing; a repeat raises `seen`. A team whose round brings mostly repeats sleeps until the game changes.
 7. **Caps.** Every role has a turn limit in its definition. A lead or coder that reaches it reports what it has; it is not restarted on the same question without a narrower one.
 8. **Record it.** Tokens per ticket (`tokens` in the ticket) and per round (`rounds.md`), so the next decision has numbers.
