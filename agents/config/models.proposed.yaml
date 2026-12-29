@@ -1,0 +1,59 @@
+# NOT IN FORCE. The seats the owner proposed in the directive of Dec 29, 2026, kept here until the owner approves
+# decision D4. Nothing that runs reads this file (check_config.py fails if a script does). When D4 is approved, the
+# approved seats move into models.yaml and the role files in one ticket, and this file is deleted.
+in_force: false
+proposed_on: "2026-12-29"
+waits_for: "the owner's decision D4"
+teams:
+  balance:
+    lead: [fable, high]
+    research-lead: [fable, high]
+    simulation-analyst: [fable, medium]
+    encounter-analyst: [sonnet, high]
+    experiment-analyst: [sonnet, high]
+  player-experience:
+    lead: [fable, high]
+    research-lead: [fable, high]
+    playtest-coordinator: [sonnet, high]
+    interviewer: [haiku, medium]
+    research-analyst: [sonnet, high]
+    player: [haiku, high]
+  art:
+    lead: [fable, high]
+    art-director: [fable, high]
+    sprite-artist: [sonnet, high]
+    animation-artist: [sonnet, high]
+    environment-artist: [sonnet, high]
+    visual-qa: [sonnet, low]          # today's inspector
+  engineering:
+    lead: [fable, high]
+    architect: [fable, high]
+    gameplay-programmer: [sonnet, high]
+    infrastructure-programmer: [sonnet, high]
+    graphics-programmer: [sonnet, high]
+    senior-coder: [opus, medium]
+    code-reviewer: [sonnet, medium]
+specialists:
+  documentation-routine: [haiku, medium]
+  documentation-architectural: [sonnet, high]
+  qa-release: [sonnet, high]
+other:
+  orchestrator: [fable, session]
+  caretaker: [haiku, medium]          # the owner: pending the model decision
+# The role files these seats would use (nine are enough: one file serves several seats of the same kind).
+role_files:
+  team-lead: [balance.lead, player-experience.lead, art.lead, engineering.lead]
+  analyst: [balance.research-lead, balance.simulation-analyst, balance.encounter-analyst, balance.experiment-analyst, player-experience.research-lead, player-experience.playtest-coordinator, player-experience.research-analyst, engineering.architect]
+  artist: [art.art-director, art.sprite-artist, art.animation-artist, art.environment-artist]
+  inspector: [art.visual-qa]
+  coder: [engineering.gameplay-programmer, engineering.infrastructure-programmer, engineering.graphics-programmer]
+  senior-coder: [engineering.senior-coder]
+  code-reviewer: [engineering.code-reviewer]
+  doc-keeper: [specialists.documentation-routine, specialists.documentation-architectural]
+  qa-release: [specialists.qa-release]
+# What one role file cannot give: a file has one model and one effort, and these seats share a file but not a setting.
+# The orchestrator would give the model and effort at each start (the Agent tool takes both).
+open_questions:
+  - "team-lead today is sonnet at medium; the proposal is fable at high for all four leads"
+  - "the interviewer's model is fixed in agents/players/interview.py (sonnet, low); the proposal is haiku at medium"
+  - "playthrough.py --effort offers low, medium and high only"

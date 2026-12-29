@@ -1,0 +1,86 @@
+# The seats as they are today (Dec 29, 2026): which model and effort each agent really runs with.
+# This file is in force. It records what is; it changes nothing by itself. A role file, a launcher's default or
+# the table in agents/teams/README.md that says something else makes `python3 agents/orchestrator/check_config.py`
+# fail. The owner decides models and efforts (decision D4): until then nothing here changes, and the table the owner
+# proposed on Dec 29 is kept in models.proposed.yaml, which nothing that runs may read.
+in_force: true
+as_of: "2026-12-29"
+seats:
+  orchestrator:
+    role_file: none
+    model: session          # the main session's own model and effort; the owner chooses them when starting it
+    effort: session
+    started_by: the owner
+  team-lead:
+    role_file: .claude/agents/team-lead.md
+    model: sonnet
+    effort: medium
+    max_turns: 60
+    started_by: the orchestrator
+  inspector:
+    role_file: .claude/agents/inspector.md
+    model: sonnet
+    effort: low
+    max_turns: 30
+    started_by: the orchestrator
+  coder:
+    role_file: .claude/agents/coder.md
+    model: sonnet
+    effort: high
+    max_turns: 150
+    started_by: the orchestrator
+  senior-coder:
+    role_file: .claude/agents/senior-coder.md
+    model: opus
+    effort: medium
+    max_turns: 150
+    started_by: the orchestrator
+  doc-keeper:
+    role_file: .claude/agents/doc-keeper.md
+    model: sonnet
+    effort: medium
+    max_turns: 60
+    started_by: the orchestrator
+  code-reviewer:            # until Dec 29 a plain agent with these two settings; the role file adds only the withheld tools
+    role_file: .claude/agents/code-reviewer.md
+    model: sonnet
+    effort: medium
+    max_turns: 150
+    started_by: the orchestrator
+  qa-release:               # the same: it checks merged work it neither built nor reviewed
+    role_file: .claude/agents/qa-release.md
+    model: sonnet
+    effort: high
+    max_turns: 150
+    started_by: the orchestrator
+  player:
+    role_file: none
+    launcher: agents/players/batch.sh
+    model: haiku
+    effort: high
+    started_by: "agents/players/playthrough.py, one process a session of a game; only for a job the owner authorized"
+  interviewer:
+    role_file: none
+    launcher: agents/players/interview.py
+    model: sonnet
+    effort: low
+    started_by: "agents/players/fleet.sh play, when the job says INTERVIEW=1"
+  caretaker:
+    role_file: none         # the cloud session that looks after one machine of a fleet or of the simulator
+    model: not fixed        # whatever the orchestrator gives the session; round 5 used sonnet
+    effort: not fixed
+    started_by: the orchestrator
+# Where a script carries a model and an effort of its own. check_config.py reads each file and compares.
+launchers:
+  agents/players/batch.sh:
+    seat: player
+    model: haiku
+    effort: high
+  agents/players/playthrough.py:
+    seat: player
+    model: sonnet           # its own default when it is run by hand without --model; rounds are started through batch.sh
+    effort: low
+  agents/players/interview.py:
+    seat: interviewer
+    model: sonnet
+    effort: low

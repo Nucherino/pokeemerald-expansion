@@ -31,9 +31,16 @@ The whole setup in one picture: [`docs/team-setup.png`](../../docs/team-setup.pn
 | Coder | `coder`: Sonnet, high effort | builds one small or normal ticket and runs its checks | commits to `dev` or `master` |
 | Senior coder | `senior-coder`: Opus, medium effort | builds a hard ticket, or one a coder could not finish | |
 | Doc-keeper | `doc-keeper`: Sonnet, medium effort | fixes documents after a merge | changes the game |
+| Code reviewer | `code-reviewer`: Sonnet, medium effort | reads one change it did not build against its ticket, tries to make it fail, reports findings | changes or approves anything |
+| QA | `qa-release`: Sonnet, high effort | checks merged work it neither built nor reviewed, in a checkout of its own; runs the checks again | commits to the branch the work is on |
 | Player | Haiku, high effort, started by `agents/players/playthrough.py` | plays like a person and reports through the `bug` tool | reads the code |
 
-The roles are defined in [`.claude/agents/`](../../.claude/agents). Claude Code reads them when a session starts; in a
+The roles are defined in [`.claude/agents/`](../../.claude/agents), and
+[`agents/config/models.yaml`](../config/models.yaml) lists every seat with its model and effort as they are today,
+the players, the interviewer and the machines' sessions included (`check_config.py` fails when a role file, a
+launcher or this table says something else). The seats the owner proposed on Dec 29 are in
+`agents/config/models.proposed.yaml` and two drafted role files in `agents/config/proposed-roles/`: not in force
+until the owner decides (D4). Claude Code reads the role files when a session starts; in a
 session that does not list them, start a general-purpose agent with the role file's text as its brief and the role's
 model and effort. Such an agent is not held by the role file's header: it is offered the tools that start cloud
 sessions and scheduled tasks, which every role file withholds
