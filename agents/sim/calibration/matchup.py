@@ -9,12 +9,18 @@ The class from the owner's grid is preliminary, and it is the one the bands are 
 otherwise. With CSVs, a boss and type with 250 or more as-played fights of one configuration is read again from them:
 its rate against the mean of the 18 types' rates there (all 18 have to be measured). Both are shown.
 
-`--matchups none` or `--matchups all` (report.py, plan.py, levers.py) reads the classes from the controlled fights
+**The owner's choice (Dec 29): the classes are read from the measured run's fights without advice.** They are saved in
+`matchups_measured.csv` (`python3 agents/sim/calibration/matchup.py --save agents/results/sim_ctl_*.csv.gz`), and
+`--matchups measured`, the default of report.py, plan.py and levers.py, reads them from there, so that a small run
+(a lever run, a re-check) is read with the same classes as the measured one. `--matchups baseline` is the grid's.
+
+`--matchups none` or `--matchups all` (report.py, plan.py, levers.py) reads the classes from the controlled fights given
 instead, by the same rule: `none` from the fights without advice (the type's own standing, before the mentor helps),
 `all` from every advice step together. A type's rate is the mean of its rates at the three level steps, the line is
 the mean of the 18 types' rates. A boss is read that way only when every type has `--matchup-fights` fights or more
 (250 unless said); a boss that is not keeps the grid's classes, and the report names it.
 """
+import csv
 import sys
 from collections import Counter, defaultdict
 
@@ -64,8 +70,10 @@ def reread(fights: list, rules: targets.Targets | None = None) -> tuple[dict, in
     return dict(out), unread
 
 
-HOW = ("baseline", "none", "all")
+HOW = ("measured", "baseline", "none", "all")
 ADVICE_OF = {"none": ("none",), "all": ("full", "partial", "none")}
+MEASURED = data.HERE / "matchups_measured.csv"  # the owner's choice (Dec 29): the classes of the measured run, without advice
+SAVED_WITH = 150  # fights a boss and type: the measured run has 180 or more without advice (60 at the ace, 30 a level below)
 
 
 def from_controlled(fights: list, rules: targets.Targets, how: str, enough: int | None = None) -> tuple[dict, list]:
@@ -93,8 +101,31 @@ def from_controlled(fights: list, rules: targets.Targets, how: str, enough: int 
     return out, kept
 
 
+def save_measured(paths) -> tuple[int, list]:
+    """Writes matchups_measured.csv from a measured run: (cells written, bosses left with the grid's class)."""
+    rules = targets.load()
+    fights, _ = data.read_fights(paths, rules.level_of)
+    classes, kept = from_controlled([f for f in fights if not f.setting], rules, "none", SAVED_WITH)
+    with open(MEASURED, "w", newline="") as file:
+        writer = csv.writer(file, lineterminator="\n")
+        writer.writerow(["boss", "type", "matchup", "unsure", "from"])
+        for boss in data.STORY:
+            for t in data.TYPES:
+                kind, unsure = classes[boss, t]
+                writer.writerow([boss, t, kind, "yes" if unsure else "", "historical grid" if boss in kept else "measured, no advice"])
+    return len(classes), kept
+
+
+def from_saved() -> dict:
+    """{(boss, type): (matchup, unsure)} as matchups_measured.csv holds them."""
+    with open(MEASURED, newline="") as file:
+        return {(r["boss"], r["type"]): (r["matchup"], r["unsure"] == "yes") for r in csv.DictReader(file)}
+
+
 def choose(how: str, fights: list, rules: targets.Targets, enough: int | None = None) -> tuple[dict, str]:
     """(the classes the bands are read with, words for the report saying where they come from)."""
+    if how == "measured":
+        return from_saved(), "From the measured run's fights without advice (the owner's choice, Dec 29; `matchups_measured.csv`)"
     if how == "baseline":
         return from_baseline(), "From the historical grid (50 fights a cell)"
     classes, kept = from_controlled(fights, rules, how, enough)
@@ -106,6 +137,10 @@ def choose(how: str, fights: list, rules: targets.Targets, enough: int | None = 
 
 
 def main() -> None:
+    if sys.argv[1:2] == ["--save"]:
+        cells, kept = save_measured(sys.argv[2:])
+        print(f"{cells} classes -> {MEASURED}" + (f"; from the historical grid for want of fights: {', '.join(data.label(b) for b in kept)}" if kept else ""))
+        return
     classes = from_baseline()
     print("boss                " + " ".join(f"{t[:4]:>5}" for t in data.TYPES))
     for boss in data.STORY:

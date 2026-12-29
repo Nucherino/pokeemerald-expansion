@@ -1,7 +1,7 @@
 {"inputs": ["agents/results/sim_ctl_BUG.csv.gz", "agents/results/sim_ctl_DARK.csv.gz", "agents/results/sim_ctl_DRAGON.csv.gz", "agents/results/sim_ctl_ELECTRIC.csv.gz", "agents/results/sim_ctl_FAIRY.csv.gz", "agents/results/sim_ctl_FIGHTING.csv.gz", "agents/results/sim_ctl_FIRE.csv.gz", "agents/results/sim_ctl_FLYING.csv.gz", "agents/results/sim_ctl_GHOST.csv.gz", "agents/results/sim_ctl_GRASS.csv.gz", "agents/results/sim_ctl_GROUND.csv.gz", "agents/results/sim_ctl_ICE.csv.gz", "agents/results/sim_ctl_NORMAL.csv.gz", "agents/results/sim_ctl_POISON.csv.gz", "agents/results/sim_ctl_PSYCHIC.csv.gz", "agents/results/sim_ctl_ROCK.csv.gz", "agents/results/sim_ctl_STEEL.csv.gz", "agents/results/sim_ctl_WATER.csv.gz"],
 "config": null,
-"matchups": "none",
-"matchup_fights": 150,
+"matchups": "measured",
+"matchup_fights": null,
 "columns": ["source", "config", "boss", "type", "matchup", "unsure", "advice", "level", "deltas", "ways", "fights", "wins", "losses", "rate", "low", "high", "band_low", "band_high", "status", "distance", "types", "left_out", "note"],
 "rows": [
 ["historical","baseline_r5t","BRENDAN_ROUTE_103_MUDKIP","NORMAL","neutral","yes","as_played","arrived","","",50,42,8,84.0,71.49,91.66,"","","no band","","",0,""],

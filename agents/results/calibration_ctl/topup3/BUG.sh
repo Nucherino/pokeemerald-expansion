@@ -1,0 +1,28 @@
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses PHOEBE --types BUG --advice partial none --delta 0 -n 63 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses GLACIA --types BUG --advice full --delta 0 -n 84 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses NORMAN_1 --types BUG --advice full --delta 0 -n 91 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRENDAN_ROUTE_119_MUDKIP --types BUG --advice none --delta 0 -n 100 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRENDAN_ROUTE_110_MUDKIP --types BUG --advice none --delta 0 -n 112 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses SIDNEY --types BUG --advice full partial --delta 0 -n 112 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLACE --types BUG --advice partial --delta 0 -n 143 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRENDAN_EVER_GRANDE --types BUG --advice none --delta 0 -n 167 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses ROXANNE_1 --types BUG --advice partial --delta 0 -n 167 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRAWLY_1 --types BUG --advice full partial none --delta 0 -n 200 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLY_MAUVILLE --types BUG --advice full --delta 0 -n 200 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses JUAN_1 --types BUG --advice partial --delta -1 -2 -n 46 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRENDAN_ROUTE_119_MUDKIP --types BUG --advice none --delta -1 -2 -n 50 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses SIDNEY --types BUG --advice full partial --delta -1 -2 -n 56 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WATTSON_1 --types BUG --advice partial --delta -1 -2 -n 63 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses FLANNERY_1 --types BUG --advice full --delta -1 -2 -n 100 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLY_MAUVILLE DRAKE --types BUG --advice partial --delta -1 -2 -n 100 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRAWLY_1 --types BUG --advice none --delta -1 -2 -n 100 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses PHOEBE --types BUG --advice partial --delta -3 -4 -n 32 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses NORMAN_1 --types BUG --advice full --delta -3 -4 -n 46 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRENDAN_ROUTE_119_MUDKIP --types BUG --advice none --delta -3 -4 -n 50 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRENDAN_RUSTBORO_MUDKIP --types BUG --advice partial --delta -3 -4 -n 56 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLY_VR_1 --types BUG --advice full --delta -3 -4 -n 72 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLACE --types BUG --advice full partial --delta -3 -4 -n 72 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRENDAN_EVER_GRANDE --types BUG --advice full partial --delta -3 -4 -n 84 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses ROXANNE_1 --types BUG --advice partial --delta -3 -4 -n 84 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses FLANNERY_1 DRAKE --types BUG --advice full partial --delta -3 -4 -n 100 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLY_MAUVILLE --types BUG --advice none --delta -3 -4 -n 100 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv

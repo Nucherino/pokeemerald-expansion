@@ -17,12 +17,15 @@ is what a new session needs; the Dec 28 block below is how it came about.**
   simulator's switches, BAL-029, and BUG-018 change the ROM; both tickets are in review until then). The check set
   was started on this machine at 03:00 UTC in two halves (about two hours); if this session ended first, run it again
   (`docs/WORKFLOWS.md`, "Which checks for which change") and then `git push origin dev:master`.
-- **The open question to the owner (asked five times, not answered yet):** how strong, neutral and weak are read.
-  The bands differ by matchup, and a boss and type's matchup was read from the owner's 50-fight tables; the 290,668
-  measured fights disagree with those tables for half of the pairs. Three ways: from the new fights without advice
-  (recommended; `--matchups none`), from the new fights at every advice step (`--matchups all`), or the old tables
-  (the default until they answer). With `none`, 38,636 more fights of the old configuration would settle the
-  regrouped cells (`plan.py --by pool --limit 1000 --matchups none --matchup-fights 150`).
+- **Answered (the owner, Dec 29, 03:20 UTC): "The new fights without advice".** Strong, neutral and weak are read
+  from the measured run's fights without advice; the classes are saved in
+  `agents/sim/calibration/matchups_measured.csv` (`matchup.py --save`) and are the default of `report.py`, `plan.py`
+  and `levers.py` (`--matchups measured`). The report with them: `agents/results/calibration_ctl_measured/` (569
+  pooled cells with a band: 62 within, 135 below, 218 above, 154 too few fights). A third top-up settles the
+  regrouped cells: 38,636 fights of the old configuration, lines in `agents/results/calibration_ctl/topup3/TYPE.sh`,
+  sent to the 18 machines to run in their first checkout when their lever run has ended (log to end `ALL-DONE-4`).
+  When it is in: join as before, pack into `agents/results/sim_ctl_TYPE.csv.gz`, `matchup.py --save` once more (then
+  the classes stand), `report.py` into `calibration_ctl` and `calibration_ctl_measured`, `check.py`.
 - **Running now: the first lever run** on the 18 simulator machines (sent 02:20 UTC, about 6.5 hours; see the
   bullet "The first lever run" below). The machines are cloud sessions of this account titled by their type; a new
   session finds them with the session list and sends each a message (their brief:
@@ -109,7 +112,7 @@ is what a new session needs; the Dec 28 block below is how it came about.**
   `claude/BAL-030`. After them: lever runs on the 18 machines, then named proposals for each boss to the owner.
   **Nothing in the game changes before their yes.**
 - **The measured run is whole and in `dev` (Dec 29, 01:15 UTC):** `agents/results/sim_ctl_TYPE.csv.gz`, 290,668 rows,
-  one `config`; reports in `agents/results/calibration_ctl/`, `calibration_ctl_none/`, `calibration_ctl_pacing/`.
+  one `config`; reports in `agents/results/calibration_ctl/`, `calibration_ctl_measured/` (first made as `calibration_ctl_none`), `calibration_ctl_pacing/`.
   With the owner's tables as classes nothing more needs fights (74 pooled cells within their band, 147 below, 233
   above, 88 unsure at the limit); with `--matchups none` 148 pooled cells would need 38,636 more: sent only when the
   owner has chosen the reading. BAL-030 is in `dev` and done. BAL-029's coder found that 7 of 378 first-pass rows

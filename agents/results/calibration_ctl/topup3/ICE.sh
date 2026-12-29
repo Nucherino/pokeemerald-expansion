@@ -1,0 +1,24 @@
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses GLACIA --types ICE --advice full --delta 0 -n 91 --out agents/results/sim_ctl_ICE.csv --summary agents/results/summary_sim_ctl_ICE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRENDAN_ROUTE_119_MUDKIP --types ICE --advice none --delta 0 -n 100 --out agents/results/sim_ctl_ICE.csv --summary agents/results/summary_sim_ctl_ICE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRENDAN_ROUTE_110_MUDKIP --types ICE --advice none --delta 0 -n 112 --out agents/results/sim_ctl_ICE.csv --summary agents/results/summary_sim_ctl_ICE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses SIDNEY --types ICE --advice full partial --delta 0 -n 112 --out agents/results/sim_ctl_ICE.csv --summary agents/results/summary_sim_ctl_ICE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses FLANNERY_1 --types ICE --advice full --delta 0 -n 112 --out agents/results/sim_ctl_ICE.csv --summary agents/results/summary_sim_ctl_ICE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses ROXANNE_1 --types ICE --advice none --delta 0 -n 125 --out agents/results/sim_ctl_ICE.csv --summary agents/results/summary_sim_ctl_ICE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses PHOEBE --types ICE --advice full --delta 0 -n 143 --out agents/results/sim_ctl_ICE.csv --summary agents/results/summary_sim_ctl_ICE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRENDAN_EVER_GRANDE --types ICE --advice none --delta 0 -n 167 --out agents/results/sim_ctl_ICE.csv --summary agents/results/summary_sim_ctl_ICE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLY_VR_1 --types ICE --advice full partial --delta 0 -n 200 --out agents/results/sim_ctl_ICE.csv --summary agents/results/summary_sim_ctl_ICE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRENDAN_RUSTBORO_MUDKIP BRAWLY_1 --types ICE --advice full --delta 0 -n 200 --out agents/results/sim_ctl_ICE.csv --summary agents/results/summary_sim_ctl_ICE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses GLACIA --types ICE --advice full --delta -1 -2 -n 46 --out agents/results/sim_ctl_ICE.csv --summary agents/results/summary_sim_ctl_ICE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRENDAN_ROUTE_119_MUDKIP --types ICE --advice none --delta -1 -2 -n 50 --out agents/results/sim_ctl_ICE.csv --summary agents/results/summary_sim_ctl_ICE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses SIDNEY --types ICE --advice full partial --delta -1 -2 -n 56 --out agents/results/sim_ctl_ICE.csv --summary agents/results/summary_sim_ctl_ICE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses FLANNERY_1 --types ICE --advice full --delta -1 -2 -n 56 --out agents/results/sim_ctl_ICE.csv --summary agents/results/summary_sim_ctl_ICE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLY_MAUVILLE --types ICE --advice partial --delta -1 -2 -n 56 --out agents/results/sim_ctl_ICE.csv --summary agents/results/summary_sim_ctl_ICE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WATTSON_1 --types ICE --advice none --delta -1 -2 -n 84 --out agents/results/sim_ctl_ICE.csv --summary agents/results/summary_sim_ctl_ICE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLY_VR_1 --types ICE --advice full partial --delta -1 -2 -n 100 --out agents/results/sim_ctl_ICE.csv --summary agents/results/summary_sim_ctl_ICE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRENDAN_RUSTBORO_MUDKIP --types ICE --advice partial --delta -1 -2 -n 100 --out agents/results/sim_ctl_ICE.csv --summary agents/results/summary_sim_ctl_ICE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses NORMAN_1 JUAN_1 --types ICE --advice full --delta -3 -4 -n 46 --out agents/results/sim_ctl_ICE.csv --summary agents/results/summary_sim_ctl_ICE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRENDAN_ROUTE_119_MUDKIP --types ICE --advice none --delta -3 -4 -n 50 --out agents/results/sim_ctl_ICE.csv --summary agents/results/summary_sim_ctl_ICE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WATTSON_1 --types ICE --advice none --delta -3 -4 -n 84 --out agents/results/sim_ctl_ICE.csv --summary agents/results/summary_sim_ctl_ICE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRENDAN_EVER_GRANDE --types ICE --advice full partial --delta -3 -4 -n 84 --out agents/results/sim_ctl_ICE.csv --summary agents/results/summary_sim_ctl_ICE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLY_VR_1 --types ICE --advice partial --delta -3 -4 -n 100 --out agents/results/sim_ctl_ICE.csv --summary agents/results/summary_sim_ctl_ICE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRENDAN_LILYCOVE_MUDKIP --types ICE --advice none --delta -3 -4 -n 125 --out agents/results/sim_ctl_ICE.csv --summary agents/results/summary_sim_ctl_ICE.csv

@@ -283,7 +283,7 @@ def main(argv: list | None = None) -> None:
     parser.add_argument("--base-config", help="count only this configuration of the base")
     parser.add_argument("--few", type=int, help="fights a side under which a change is not judged (50)")
     parser.add_argument("--no-pictures", action="store_true")
-    parser.add_argument("--matchups", choices=matchup.HOW, default="baseline", help="where strong, neutral and weak are read from")
+    parser.add_argument("--matchups", choices=matchup.HOW, default="measured", help="where strong, neutral and weak are read from")
     parser.add_argument("--matchup-fights", type=int, help="fights a boss and type needs to be classed from the controlled fights")
     args = parser.parse_args(argv)
     rules = targets.load()

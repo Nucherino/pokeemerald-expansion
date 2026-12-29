@@ -234,10 +234,21 @@ def folder(path: Path) -> list[str]:
     return wrong
 
 
+def saved_matchups() -> list[str]:
+    """matchups_measured.csv is what the measured run's fights without advice give (where the run is in the checkout)."""
+    run = sorted(data.RESULTS.glob("sim_ctl_*.csv.gz"))
+    if not run:
+        return []
+    rules = targets.load()
+    fights, _ = data.read_fights(run, rules.level_of)
+    classes, _ = matchup.from_controlled([f for f in fights if not f.setting], rules, "none", matchup.SAVED_WITH)
+    return [] if classes == matchup.from_saved() else ["matchups_measured.csv is not what agents/results/sim_ctl_*.csv.gz give: matchup.py --save"]
+
+
 def main(argv: list | None = None) -> None:
     words = sys.argv[1:] if argv is None else argv
     folders = [Path(w) for w in words] or sorted(p for p in data.RESULTS.glob("calibration_*") if p.is_dir())
-    wrong = baseline()
+    wrong = baseline() + saved_matchups()
     for path in folders:
         wrong += [f"{path}: {w}" if w.startswith("no ") else f"{path.name}: {w}" for w in folder(path)]
     for line in wrong[:50]:

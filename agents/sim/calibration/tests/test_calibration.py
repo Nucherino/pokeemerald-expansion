@@ -111,6 +111,14 @@ class Rules(unittest.TestCase):
         lacking = [f for f in boss_fights(225, 250) if f.type != "ICE"]
         self.assertEqual(matchup.reread(lacking, RULES), ({}, 17))
 
+    def test_the_saved_matchups_are_the_default(self):
+        saved = matchup.from_saved()
+        self.assertEqual(set(saved), set(MATCHUPS))  # every boss and type
+        self.assertTrue(all(kind in ("strong", "neutral", "weak") for kind, _ in saved.values()))
+        self.assertEqual(matchup.choose("measured", [], RULES)[0], saved)
+        self.assertEqual(saved["BRAWLY_1", "FLYING"][0], "strong")  # the grid's 50 fights said weak
+        self.assertEqual(MATCHUPS["BRAWLY_1", "FLYING"][0], "weak")
+
     def test_matchups_from_controlled_fights(self):
         def fights(boss, wins_of):  # 300 fights a type without advice, 100 a level step
             return [data.Fight(boss, t, "none", level, i < wins_of(t), "c1", delta=0)

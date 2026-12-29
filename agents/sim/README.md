@@ -185,7 +185,8 @@ The measured run (Dec 28 to 29): `agents/results/sim_ctl_TYPE.csv.gz`, 290,668 r
 (`d2097c391be5`), fought on 18 machines: a first pass of 60 fights for every boss, type, advice and level step, then
 two top-ups by `plan.py --by pool --limit 1000` (their lines: `agents/results/calibration_ctl/topup1/`, `topup2/`).
 The JSON beside each file keeps every run's settings. Its reports: `agents/results/calibration_ctl/` (matchups from
-the owner's tables), `calibration_ctl_none/` (`--matchups none --matchup-fights 150`) and `calibration_ctl_pacing/`
+the owner's tables), `calibration_ctl_measured/` (the classes the owner chose, Dec 29: read from the run's fights
+without advice and kept in `calibration/matchups_measured.csv`; the default) and `calibration_ctl_pacing/`
 (`pacing.py`). One fight in them timed out the same way both times it was fought (Rock against Drake) and is not
 counted.
 

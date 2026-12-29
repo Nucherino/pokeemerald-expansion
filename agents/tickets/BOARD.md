@@ -9,7 +9,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-029](BAL-029-simulator-the-five-levers-as-what-if-swi.md) | balance | Simulator: the five levers as what-if switches of a controlled fight, and named profiles | 1 | hard |  |
 | [BUG-018](BUG-018-a-trainer-s-team-is-rolled-from-a-checks.md) | bugs | A trainer's team is rolled from a checksum that holds the team's address: every build re-rolls the bosses' genders | 1 | small |  |
 
-## Done (225)
+## Done (226)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -176,6 +176,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-027](archive/BAL-027-calibration-reports-the-simulator-s-resu.md) | balance | Calibration reports: the simulator's results against the owner's bands | 1 | normal |  |
 | [BAL-028](archive/BAL-028-read-strong-neutral-and-weak-from-the-co.md) | balance | Read strong, neutral and weak from the controlled fights (--matchups none|all), not only the owner's 50-fight grid | 1 | small |  |
 | [BAL-030](archive/BAL-030-calibration-reports-what-each-lever-move.md) | balance | Calibration reports: what each lever moves (sensitivity), and the levels players would arrive with | 1 | normal |  |
+| [BAL-031](archive/BAL-031-strong-neutral-and-weak-the-owner-s-choi.md) | balance | Strong, neutral and weak: the owner's choice (the measured fights without advice) saved and made the tools' default | 1 | small |  |
 | [BUG-001](archive/BUG-001-a-wild-low-key-toxtricity-becomes-amped.md) | bugs | A wild Low Key Toxtricity becomes Amped once caught | 1 | small |  |
 | [BUG-002](archive/BUG-002-raging-bull-shows-normal.md) | bugs | Raging Bull shows NORMAL | 1 | small |  |
 | [BUG-003](archive/BUG-003-raging-bull-counts-as-a-normal-attack-wh.md) | bugs | Raging Bull counts as a Normal attack where the hack asks for an attack of your type | 1 | small |  |

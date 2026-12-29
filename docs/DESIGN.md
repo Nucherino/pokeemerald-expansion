@@ -147,7 +147,11 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   for weak, no advice, 3 to 4 below. A neutral team at the level: 88 to 95 with all advice, 78 to 88 with some, 60 to
   75 with none. They are bands to land in, not numbers to hit, and only measured fights count; a boss is moved
   toward them by what the game really does (what can be caught, the advice, the boss's team, how it plays, how
-  levels come), never by a hidden thumb on the scale. No boss is changed before its cells are measured (BAL-026,
+  levels come), never by a hidden thumb on the scale. **Strong, neutral and weak are read from the measured fights
+  without advice** (the owner, Dec 29): a type's own standing against a boss, every type at the same level, before the
+  mentor helps; the classes are kept in `agents/sim/calibration/matchups_measured.csv`. The 50-fight tables had half of
+  the pairs otherwise (Flying weak and Normal strong against Brawly). The class follows the measured wins, not the type
+  chart: Water reads weak against Flannery, whose team answers it. No boss is changed before its cells are measured (BAL-026,
   BAL-027). The paragraph below is the targets before these, kept until the new measurements replace it.
 - **Win targets before Dec 28:** first tries won by real players, for a type with a good / even / bad
   matchup. Gyms 1 to 3 as they were (81 to 91%), one level up for the types the Leader beats; Gyms 4 to 6 75 / 65 / 50; Gyms 7 and 8

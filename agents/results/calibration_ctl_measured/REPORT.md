@@ -123,7 +123,7 @@ The corners the owner meant to be extreme: a rate there is no fault while it is 
 
 ## Matchups (measured)
 
-From the controlled fights without advice, 150 or more a boss and type (from the historical grid, for want of fights: Rival Route 103), the classes the bands are read with: of 378 boss × type cells 118 strong (65 unsure), 170 neutral (94 unsure), 90 weak (29 unsure). Unsure: the cell's own interval reaches across the 10-point line.
+From the measured run's fights without advice (the owner's choice, Dec 29; `matchups_measured.csv`), the classes the bands are read with: of 378 boss × type cells 118 strong (65 unsure), 170 neutral (94 unsure), 90 weak (29 unsure). Unsure: the cell's own interval reaches across the 10-point line.
 
 
 ## As players arrived, all types (no band applies)

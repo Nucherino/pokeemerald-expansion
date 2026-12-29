@@ -204,7 +204,7 @@ def main(argv: list | None = None) -> None:
     what_if = parser.add_mutually_exclusive_group()
     what_if.add_argument("--profile", help="plan a what-if run of this profile")
     what_if.add_argument("--lever", nargs="+", action="extend", metavar="NAME=VALUE", help="plan a what-if run with these switches")
-    parser.add_argument("--matchups", choices=matchup.HOW, default="baseline", help="where strong, neutral and weak are read from")
+    parser.add_argument("--matchups", choices=matchup.HOW, default="measured", help="where strong, neutral and weak are read from")
     parser.add_argument("--matchup-fights", type=int, help="fights a boss and type needs to be classed from the controlled fights")
     args = parser.parse_args(argv)
     args.bosses, args.types = [b.upper() for b in args.bosses], [t.upper() for t in args.types]
