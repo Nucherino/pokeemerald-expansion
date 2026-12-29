@@ -242,8 +242,10 @@ How to read a report (the last ones: `agents/results/calibration_ctl/`, and `cal
   A draw is not a win.
 - **Pools.** All types of a matchup, all bosses: the same number of fights of each member (`left_out` counts the rest),
   and no verdict while a member is missing. All types together has no band: bands are by matchup.
-- **Configurations.** `config` is a hash of what makes a fight (commit, ROM, shapes and levels files, mode, skill,
-  healing, seed scheme, lever overrides), the same for every machine and top-up, so those rows are added. Rows of
+- **Configurations.** `config` is a hash of what makes a fight (ROM, save file, team shapes, emulator, `sim.py` and
+  `real_teams.py`, mode, seed, skill, healing; lever overrides in a controlled run, else the levels file and the team
+  options). The git commit is not in it: the JSON beside the CSV only notes it. The hash is the same for every machine
+  and top-up, so those rows are added. Rows of
   different `config` never are: a cell fought under two is two rows. A file without the column is one configuration
   named by its file tag (`sim_r5t_FIRE.csv`: `r5t`).
 - **The same fight twice.** Rows with the same configuration, boss, type, advice, way, delta and `pair` are one fight:

@@ -2,13 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Approved (1)
-
-| Ticket | Team | Title | Seen | Size | Owner |
-|---|---|---|---|---|---|
-| [DOC-003](DOC-003-nine-places-where-a-document-or-comment.md) | docs | Nine places where a document or comment no longer says what the code does | 1 | normal |  |
-
-## Done (233)
+## Done (234)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -197,6 +191,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BUG-018](archive/BUG-018-a-trainer-s-team-is-rolled-from-a-checks.md) | bugs | A trainer's team is rolled from a checksum that holds the team's address: every build re-rolls the bosses' genders | 1 | small |  |
 | [DOC-001](archive/DOC-001-the-hack-s-code-in-its-own-folder-tables.md) | docs | The hack's code in its own folder, tables apart from rules | 1 | hard |  |
 | [DOC-002](archive/DOC-002-before-the-release-remove-files-nothing.md) | docs | Before the release: remove files nothing uses (app, agents) and bring the documents in step | 1 | normal |  |
+| [DOC-003](archive/DOC-003-nine-places-where-a-document-or-comment.md) | docs | Nine places where a document or comment no longer says what the code does | 1 | normal |  |
 | [REL-001](archive/REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
 | [SPR-001](archive/SPR-001-a-cooler-look-for-the-team-s-sprites-thr.md) | sprites | A cooler look for the team's sprites: three samples, the owner picks | 1 | normal | **yes** |
 | [SPR-002](archive/SPR-002-richer-colours-for-every-pokemon-by-one.md) | sprites | Richer colours for every Pokemon by one rule (the owner's pick B) | 1 | normal |  |

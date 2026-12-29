@@ -6,7 +6,10 @@ giving the agent anything a player doesn't have:
   - what is on screen arrives as text (state, look, the dialogue that was shown);
   - a walk is one call (walk_to finds the route, harness.lua's `path` walks it);
   - the waiting is done here (advance presses A through text and stops at every real decision).
-Everything still goes through the buttons. Nothing here writes the game's memory.
+Play goes through the buttons, but the tools also write the game's memory in a few places: the options of a
+playthrough (books.py), its clock at the start (startup.py), a trainer's Pokémon left at 1 HP after five losses to them
+(books.py), boulders that would need more than one push (travel.py), the last text before a talk (talking.py)
+and a stuck counter in ROMs built before Dec 17 (screen.py).
 
 It also keeps the books for each run, in agents/runs/NAME/:
   battles.csv   one row per battle: who, the party, the result, the game's own play time

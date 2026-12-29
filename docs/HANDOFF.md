@@ -4,8 +4,8 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 29, 17:30 UTC): the owner's new brief for how the teams work, and its audit. Nothing of the brief
-is built yet; five answers are the owner's first.**
+**Start here (Dec 29, 17:55 UTC): the owner's new brief for how the teams work, and its audit. Of the brief itself
+nothing is built yet; five answers are the owner's first. The audit's first fixes are in `dev`.**
 - **What the owner asked last (Dec 29, about 16:00 UTC):** a new way of working, given as one long brief: four teams
   (balance, player experience, art, engineering), a documentation specialist and an independent checker, one queue
   of tickets with more fields and states, the eighteen machines as one pool with a scheduler, tests chosen by what a
@@ -30,17 +30,32 @@ is built yet; five answers are the owner's first.**
   fixed copy of the emulator may be kept.
 - **Until the owner answers, the rules in `CLAUDE.md` and `agents/teams/README.md` stand as written.** Nothing that
   depends on an answer is built before it.
-- **Not waiting:** the audit's step 1b (faults that need no decision) and the script steps its section 15 names as
-  needing no decision, no machine and no player. None is built yet.
+- **Done without waiting (Dec 29, 17:55 UTC): the audit's step 1b, three tickets, in `dev`.** Each was built by a
+  coder in its own worktree, reviewed by an agent that did not build it, put right once, then read and checked by
+  the orchestrator.
+  - TLS-088: the six tuning scripts from before the 27 bands (`gym_round.py`, `gym_level.py`, `rival_shift.py`,
+    `floor.py`, `tune_loop.sh`, `overnight.sh`) write only with `--owner-yes` or `OWNER_YES=1`; without it they say
+    what they would write and end with 2.
+  - TLS-089: `check_sets.py`, `fleet.sh check`, `screens.py` and `lag_survey.py` end with a failure on a fault;
+    `story_check.py --bosses` reads a type's name as a type; `worktree.sh` refuses a build that is not of the
+    commit; new `python3 tests/tools_check.py` (16 tests, no emulator).
+  - DOC-003: nine places where a document said what the code does not do; `screens.py` defaults to a round 4 save.
+  - Run on the merged change, this build (ROM `015f9ed3b7…`, no game file changed): the calibration folder's 46
+    tests, `tools_check.py` 16 of 16, `docs_check.py`, smoke 55 of 55, `screens.py` 96 pictures, the story check for
+    Fire with `--bosses FLANNERY_1` (1 of 1 clean), `check_play.py` whole. Not run: `make check` again (no game
+    file changed), the other 17 types of the story check, `lag_survey.py`, the two shell loops with `OWNER_YES=1`.
+- **Next without waiting:** the script steps the audit's section 15 names as needing no decision, no machine and no
+  player (3.1 tickets, 3.2 locks, 3.3 the scheduler's dry run, 3.6 the collector, 4.1 the gate, 5.1, 5.2, 5.4).
 - **Found by the audit, not yet put right** (its sections 8 and 9, each with the file): documents that still say a
-  push to `master` is checked on GitHub; the old tuning scripts listed as ordinary commands although they rewrite
-  bosses without a question; `agents/teams/balance.md` on the method before the 27 bands; `keep.sh` ending every
-  machine's commits with one old session's link; a start of the emulator that deletes a run folder still in use;
-  checks that end with success on a fault; round 5's games themselves (`r5b`) in no branch, only the tables made
-  from them.
+  push to `master` is checked on GitHub (waits for the owner's word on GitHub's checks); `agents/teams/balance.md`
+  on the method before the 27 bands (it now names scripts that refuse to write); `keep.sh` ending every machine's
+  commits with one old session's link; a start of the emulator that deletes a run folder still in use (built with
+  the locks, step 3.2); round 5's games themselves (`r5b`) in no branch, only the tables made from them.
 - **Learned about the runtime today:** a subagent has no tool to start another subagent, so a lead cannot give work
   to members; it is offered the tools that start cloud sessions and scheduled tasks, and no role file forbids
-  them (the audit's T22). Every model and effort of the owner's table starts as a subagent.
+  them (the audit's T22). Every model and effort of the owner's table starts as a subagent. A worktree that the
+  session's own agent tools make for a coder starts at the commit the session began on, not at the head: name the
+  commit in the coder's brief and let it move its branch forward first (all three coders had to).
 
 **The block before (Dec 29, 15:15 UTC). The plan's week is nearly used up (it begins again Dec 31, 19:00 UTC): this
 block is what a new session needs about the game; the Dec 28 block below is how it came about.**
@@ -326,7 +341,7 @@ block is what a new session needs about the game; the Dec 28 block below is how 
   change to the game).
   Found by the round: BUG-017, a double battle that froze after a knock-out (base code: the target cursor's blink cut
   off a foe's knock-out animation and the next status move waited for it for ever). Fixed in `dev` with
-  `tests/play/check_double_ko.py`; in review until the whole check set has run (it is not in the GitHub workflow yet).
+  `tests/play/check_double_ko.py`, which is a step of the GitHub workflow (`ci.yml`); BUG-017 is done.
   Seen and left: `BtlController_HandleFaintAnimation` starts each knock-out animation twice.
   A first start at 04:35 UTC (tag `r5e`, weekly mark 0.80) played nothing: the week stood at the mark, the
   orchestrator tried to raise it to 0.90 without the owner, each machine's permission check refused, and all were
@@ -477,7 +492,8 @@ links when pasted (plain text); the owner may paste them again from the ticket's
 
 - `dev` and `master` are the lasting branches; every commit has the owner as author. No pull request unless the owner
   asks. Other branches on GitHub are the owner's to delete (a session may not: 403).
-- `agents/saved_runs` holds the last round's games only (round 4: `r4e`, `r4f`, `r4s`, without pictures and talk). Earlier rounds' games and
+- `agents/saved_runs` holds round 4's games (`r4e`, `r4f`, `r4s`: 126 games, with the pictures of their reports,
+  without the talk). Round 5's games (`r5b`) are not in it, only the tables made from them. Earlier rounds' games and
   old diaries are in git history (`ebd52c087e`, `79a0751049`).
 - The cloud environment's setup script must name the paths as they are (`agents/mcp/cloud_setup.sh` is the copy to
   compare).

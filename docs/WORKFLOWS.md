@@ -29,7 +29,7 @@ After every build on the owner's PC, look at `git status`: its faulty RAM has cu
 |---|---|
 | anything in `app/` that the game runs | `make check -j4`, then `uv run tests/play/smoke.py` (report every FAIL or WARN) |
 | dialogue, scenes, map scripts | also `uv run tests/play/story_check.py -j 4`; then update `docs/STORY.md` and the hints in `agents/mcp/play/story.py` together |
-| a screen | also a picture of it: `uv run tests/play/screens.py OUT`, and look at it |
+| a screen | also a picture of it: `uv run tests/play/screens.py OUT --run RUN` (`RUN`: a game in `agents/saved_runs/`, such as `water-average-0-r4e`), and look at it |
 | the Pokémon's colours, or a Pokémon's picture or palette | also `python3 app/dev_scripts/monotype_rich_palettes.py --check` (after `make`), and look at the sprites |
 | a move's animation | its sheet before and after: `uv run tests/play/anim_sheet.py MOVE`, and look at it (and the GIF, for the timing) |
 | the battle's turns, its menus or the knock-out animations | also `uv run tests/play/check_double_ko.py` |
@@ -63,7 +63,7 @@ before anything else.
 |---|---|---|
 | Build the ROM, once | `tests/docs_check.py`, the build, the richer colours' check, `agents/sim/check_sets.py` | 5 minutes |
 | Unit tests | `make check` | 15 minutes |
-| Smoke test, the players' tools and the release build | `smoke.py`, `check_harness.py`, `check_server.py`, `check_play.py`; then `make release` and `smoke.py` on that ROM | 17 minutes |
+| Smoke test, the players' tools and the release build | `smoke.py`, `check_harness.py`, `check_server.py`, `check_play.py`, `check_double_ko.py`; then `make release` and `smoke.py` on that ROM | 17 minutes |
 | Story check, one machine per type | `story_check.py TYPE` for all 18 types at once | 7 to 15 minutes a type |
 
 The jobs that play the ROM do not build it: the first job packs the ROM, its symbols and the headers the build wrote,
@@ -96,8 +96,8 @@ The redrawn screens come from scripts that read the original art from git, so th
 `uv run --with pillow app/dev_scripts/monotype_frame_gfx.py`, and the same for `monotype_battle_gfx.py`,
 `monotype_party_gfx.py`, `monotype_dex_gfx.py`, `monotype_font.py`, `monotype_pokenav_gfx.py`, `monotype_bag_gfx.py`,
 `monotype_summary_gfx.py`, `monotype_card_gfx.py`, `monotype_mega_tab_gfx.py`. The aura's pictures and colours (Badge 6 and up, behind the player's
-Pokémon) need no Pillow: `python3 app/dev_scripts/monotype_aura_gfx.py` (`--show` prints them). `uv run tests/play/screens.py OUT` takes pictures of the menus from
-a saved game.
+Pokémon) need no Pillow: `python3 app/dev_scripts/monotype_aura_gfx.py` (`--show` prints them). `uv run tests/play/screens.py OUT --run RUN` takes pictures of the menus from
+a saved game (`RUN` is a folder in `agents/saved_runs/`, such as `water-average-0-r4e`).
 
 The Pokémon's richer colours are one rule in `app/dev_scripts/monotype_rich_palettes.py`; `make` applies it (nothing
 to run by hand, nothing to commit). `python3 app/dev_scripts/monotype_rich_palettes.py --check` puts every palette

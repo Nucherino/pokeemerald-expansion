@@ -258,7 +258,7 @@ class KeepsBooks:
         if s["state"] == "done":
             return ("\n\nRUN OVER: the run has reached its goal. First your review of the whole game, bug(kind=\"review\"): your score out of 10 "
                     "written like 8/10 (7 is not allowed), the best and the worst of it, and whether your team felt powerful against strong "
-                    "bosses. Then a last note with `note`, call `stop`, and end with your summary.")
+                    "bosses. Then a last note with `note`, and end with your summary.")
         if s["state"] == "stuck":
-            return f"\n\nRUN OVER: this run is recorded as stuck ({s['why']}). Write a last note with `note`, call `stop`, and end with your summary."
+            return f"\n\nRUN OVER: this run is recorded as stuck ({s['why']}). Write a last note with `note`, and end with your summary."
         return ""

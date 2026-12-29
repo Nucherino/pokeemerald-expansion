@@ -40,7 +40,8 @@ model and effort.
 **Why Sonnet at high effort for code.** Opus costs twice as much per token, and medium effort does not halve the
 tokens a change takes, so Sonnet at high effort is the default. Opus at medium effort is for tickets marked `hard` and
 for second tries, where one right answer is cheaper than three wrong ones. This is a starting rule, not a measurement:
-every ticket records its tokens, and the rule changes when the numbers say so.
+a ticket gets its tokens when the coder reports them (many have none: older ones, ones built in a batch, some the
+orchestrator built), and the rule changes when the numbers say so.
 
 ## A round
 

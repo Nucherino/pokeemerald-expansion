@@ -105,7 +105,7 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   (`app/src/monotype/tm_facts.c`, shared with the Mart).
 - **Mart** (`app/src/shop.c`): a page too. The list on the left, one card on the right: a TM's type, power, accuracy,
   text and who in the party can learn it; other goods show how many are in the Bag. The card wraps every text itself (three lines at most
-  for a TM). `uv run tests/play/screens.py OUT cards` puts every card on one sheet: look at it after changing a TM or its text.
+  for a TM). `uv run tests/play/screens.py OUT cards --run RUN` puts every card on one sheet: look at it after changing a TM or its text.
 - **Exchange aides** in every Center: the player picks any line of the type from a list, legendaries
   excepted, for three off-type Pokémon. Lv5, or the evolution level if only the evolved form has the type. One
   exchange from the start and one per Badge, nine in all. Starter lines, pseudo-legendaries and the type's own
@@ -187,7 +187,7 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   matchup. Gyms 1 to 3 as they were (81 to 91%), one level up for the types the Leader beats; Gyms 4 to 6 75 / 65 / 50; Gyms 7 and 8
   70 / 55 / 40; each Elite Four fight about 80, Wallace 70 to 75 (the Champion is a little harder); the rival and Wally
   in the same band; Magma, Aqua and route trainers easier. A little grinding in particular spots is meant, not everywhere. The sim's teams
-  are shaped like real players' and it wins about as often as they do (within 5 points on average, `agents/results/sim_fit_r5b.md`; read it with the
+  are shaped like real players' and it wins about as often as they do (6 points apart on average, `agents/results/sim_fit_r5b.md`; read it with the
   advice as played); played games set each boss's level (first tries won in the last 52 played games: Route 103 72%, Roxanne 76, Brawly 75, Wattson 95, Flannery 80, Norman 75,
   the rival on Route 119 80, Winona 95, Tate & Liza 85, Juan 94, Drake 10 of 12; players reach the League at about Lv70). `agents/players/grind.py` reads what a loss costs. The owner's measure (Dec 25): about 20 minutes of training between a loss and the win is fine; the aim is slightly difficult but very fun, a player who feels powerful against enemies that are powerful too.
 - **A trial guardian always knows an attack of the player's type**: `sGuardianAttacks` in `app/src/monotype/trials.c`.
@@ -356,7 +356,7 @@ PokéNav map's full view show the places not visited yet in the FLY map's grey (
 the PC?", and No picks who goes instead, with a second question; START, or B held for a second, skips the credits to
 THE END (the Hall of Fame is saved before they start); the credits'
 Pokémon no longer sit on Emerald's coloured squares, and are shown in the form of the player's type where the species has
-one (Galarian Zapdos on a Fighting run); the narrow capital X no longer reads as an N. `uv run tests/play/screens.py OUT` takes pictures of all of these from a saved run.
+one (Galarian Zapdos on a Fighting run); the narrow capital X no longer reads as an N. `uv run tests/play/screens.py OUT --run RUN` takes pictures of all of these from a saved run (`agents/saved_runs/`).
 
 **Still in Emerald's style:** the PC's box wallpapers and data panel, the naming screen, the PokéNav's
 sub-screens, the Frontier Pass, contest and minigame screens, the city pictures in the map's zoom view, link and
@@ -366,9 +366,9 @@ multi-battle party layouts, the Safari health box.
 - `make check`: the engine's tests plus `tests/unit/monotype.c`.
 - `tests/play/smoke.py`: every type and starter through the first battle.
 - `tests/play/story_check.py`: every scene in STORY.md for the 18 types, with sheets of the text boxes.
-- `agents/sim/sim.py` and the tuning scripts: boss win rates. The sim's player has as many Pokémon
-  as the boss up to the fourth Gym and six after it, has the Pokémon the mentor advises before each Gym with their TMs
-  (`agents/sim/README.md`), and brings two or three trial guardians or legendaries to the Elite Four and the Champion.
+- `agents/sim/sim.py` and the tuning scripts: boss win rates. The sim's player is shaped like the teams real players
+  brought to each boss (how many Pokémon and which, their levels, what they hold), with as much of the mentor's advice
+  as asked for (`agents/sim/README.md`).
 - `agents/players/playthrough.py`: agent runs with the tools in `agents/mcp/play_tools.py` and `agents/mcp/play/`.
 
 ## Dropped

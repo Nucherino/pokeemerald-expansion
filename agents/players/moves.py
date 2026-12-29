@@ -1,5 +1,5 @@
 """The moves the players' own Pokémon used, counted from the talk of their sessions: what a player watches most.
-    python3 agents/players/moves.py [TAG]        (default r3x54, the last round kept; the runs must be restored: backup.py restore)
+    python3 agents/players/moves.py TAG          (the round's tag must be given; its runs, with their sessions, must be in agents/runs)
 Writes agents/results/moves_TAG.md: every move with how often it was used and in how many games, most used first.
 For the animation team: a move seen two thousand times is worth more work than one seen twice."""
 import collections, json, re, sys
@@ -11,7 +11,9 @@ ITEM = re.compile(r"(Potion|Restore|Revive|Heal|Ether|Elixir|Soda Pop|Lemonade|F
 
 
 def main() -> None:
-    tag = sys.argv[1] if len(sys.argv) > 1 else "r3x54"  # 'r4?' reads a round with several start lines as one
+    if len(sys.argv) != 2 or sys.argv[1].startswith("-"):
+        sys.exit(__doc__)
+    tag = sys.argv[1]  # 'r4?' reads a round with several start lines as one
     times, games = collections.Counter(), collections.defaultdict(set)
     for folder in sorted((ROOT / "agents" / "runs").glob(f"*-{tag}.sessions")):
         for log in folder.glob("session-*.json"):
