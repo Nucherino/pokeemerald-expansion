@@ -16,7 +16,7 @@ Made by `agents/sim/calibration/report.py` from 18 CSV files, 326,509 fights cou
 
 ### Pooled cells (boss or all bosses, matchup class, advice, level)
 
-Of 569 measured pooled cells with a band: 77 within, 142 below, 235 above, 115 too few fights to say, 0 incomplete.
+Of 569 measured pooled cells with a band: 78 within, 158 below, 215 above, 118 too few fights to say, 0 incomplete.
 
 | cell | rate | band | points |
 |---|---|---|---|
@@ -24,11 +24,7 @@ Of 569 measured pooled cells with a band: 77 within, 142 below, 235 above, 115 t
 | Phoebe · all neutral types · no advice · 3-4 below | 84 (80–87) | 20–35 | +49 |
 | Glacia · all strong types · no advice · 3-4 below | 98 (96–99) | 35–50 | +48 |
 | Glacia · all neutral types · no advice · 3-4 below | 83 (80–86) | 20–35 | +48 |
-| Rival Route 110 · all strong types · full advice · 3-4 below | 32 (27–39) | 80–90 | -48 |
-| Rival Route 110 · all neutral types · full advice · 3-4 below | 18 (15–21) | 65–80 | -47 |
-| Rival Route 119 · all neutral types · full advice · 3-4 below | 18 (15–21) | 65–80 | -47 |
 | Tate and Liza · all strong types · no advice · 3-4 below | 96 (92–98) | 35–50 | +46 |
-| Rival Route 119 · all strong types · full advice · 3-4 below | 36 (30–42) | 80–90 | -44 |
 | Phoebe · all strong types · no advice · 3-4 below | 94 (91–96) | 35–50 | +44 |
 | Tate and Liza · all neutral types · no advice · 3-4 below | 78 (75–81) | 20–35 | +43 |
 | Brawly · all neutral types · full advice · 3-4 below | 23 (19–27) | 65–80 | -42 |
@@ -36,81 +32,85 @@ Of 569 measured pooled cells with a band: 77 within, 142 below, 235 above, 115 t
 | Winona · all strong types · no advice · 3-4 below | 91 (88–94) | 35–50 | +41 |
 | Brawly · all neutral types · partial advice · 3-4 below | 9 (7–12) | 50–65 | -41 |
 | Brawly · all strong types · full advice · 3-4 below | 39 (34–45) | 80–90 | -41 |
-| Rival Route 110 · all weak types · full advice · 1-2 below | 19 (15–24) | 60–75 | -41 |
-| Rival Route 110 · all neutral types · full advice · 1-2 below | 40 (36–44) | 80–90 | -40 |
-| Wally Victory Road · all strong types · no advice · 3-4 below | 90 (87–93) | 35–50 | +40 |
 | Wallace · all strong types · no advice · 3-4 below | 89 (85–92) | 35–50 | +39 |
 | Sidney · all strong types · no advice · 3-4 below | 89 (85–91) | 35–50 | +39 |
+| Rival Route 110 · all strong types · no advice · 3-4 below | 28 (23–34) | 65–80 | -37 |
 | Tate and Liza · all weak types · no advice · 3-4 below | 47 (40–54) | 0–10 | +37 |
 | Sidney · all weak types · no advice · 3-4 below | 46 (39–53) | 0–10 | +36 |
-| Rival Route 119 · all neutral types · full advice · 1-2 below | 44 (41–48) | 80–90 | -36 |
-| Rival Route 110 · all weak types · full advice · 3-4 below | 5 (3–8) | 40–60 | -35 |
+| Rival Route 110 · all neutral types · no advice · 3-4 below | 14 (11–17) | 50–65 | -36 |
 | Drake · all neutral types · no advice · 3-4 below | 69 (64–74) | 20–35 | +34 |
 | Rival Route 110 · all strong types · partial advice · 3-4 below | 31 (25–37) | 65–80 | -34 |
 | Brawly · all strong types · partial advice · 3-4 below | 31 (26–36) | 65–80 | -34 |
-| Rival Ever Grande · all neutral types · full advice · 1-2 below | 46 (41–52) | 80–90 | -34 |
-| Rival Route 110 · all weak types · full advice · at ace level | 42 (36–47) | 75–85 | -33 |
 | Rival Route 110 · all neutral types · partial advice · 3-4 below | 17 (14–20) | 50–65 | -33 |
-| Rival Lilycove · all neutral types · full advice · 3-4 below | 32 (29–36) | 65–80 | -33 |
+| Rival Route 110 · all weak types · no advice · 1-2 below | 12 (9–17) | 45–60 | -33 |
 | Wallace · all weak types · no advice · 3-4 below | 43 (37–48) | 0–10 | +33 |
+| Rival Route 110 · all strong types · full advice · 3-4 below | 32 (27–39) | 65–80 | -32 |
 | Drake · all weak types · no advice · 3-4 below | 42 (37–48) | 0–10 | +32 |
 | Brawly · all weak types · full advice · 3-4 below | 8 (5–11) | 40–60 | -32 |
+| Rival Route 110 · all weak types · no advice · at ace level | 28 (23–33) | 60–75 | -32 |
 | Phoebe · all weak types · no advice · 3-4 below | 42 (36–48) | 0–10 | +32 |
 | Juan · all strong types · no advice · 3-4 below | 82 (77–86) | 35–50 | +32 |
+| Rival Route 110 · all neutral types · full advice · 3-4 below | 18 (15–21) | 50–65 | -32 |
 | Sidney · all neutral types · no advice · 3-4 below | 67 (63–71) | 20–35 | +32 |
-| Rival Ever Grande · all neutral types · full advice · at ace level | 56 (51–61) | 88–95 | -32 |
+| Rival Route 110 · all neutral types · no advice · 1-2 below | 36 (32–40) | 68–80 | -32 |
+| Rival Route 119 · all neutral types · full advice · 3-4 below | 18 (15–21) | 50–65 | -32 |
 | Rival Route 119 · all neutral types · partial advice · 3-4 below | 18 (16–22) | 50–65 | -32 |
+| Rival Route 119 · all weak types · no advice · 1-2 below | 14 (10–19) | 45–60 | -31 |
+| Winona · all weak types · no advice · 3-4 below | 41 (35–47) | 0–10 | +31 |
+| Rival Route 110 · all weak types · partial advice · at ace level | 29 (24–35) | 60–75 | -31 |
+| Rival Route 110 · all weak types · partial advice · 1-2 below | 14 (11–19) | 45–60 | -31 |
+| Juan · all weak types · no advice · 3-4 below | 40 (33–47) | 0–10 | +30 |
 
-337 more in `report.csv`.
+333 more in `report.csv`.
 
 ### Boss x type cells, the breakdown
 
-Of 3,265 measured boss x type cells with a band: 53 within, 671 below, 1068 above, 1473 too few fights to say, 0 incomplete.
+Of 3,265 measured boss x type cells with a band: 42 within, 765 below, 1001 above, 1457 too few fights to say, 0 incomplete.
 
 | cell | rate | band | points |
 |---|---|---|---|
-| Rival Route 103 · Fire (strong, unsure) · no advice · at ace level | 0 (0–56) | 75–85 | -75 |
-| Rival Route 110 · Fairy (neutral, unsure) · full advice · 1-2 below | 13 (7–24) | 80–90 | -67 |
+| Rival Route 103 · Fire (strong, unsure) · no advice · at ace level | 0 (0–56) | 88–95 | -88 |
+| Rival Route 103 · Fire (strong, unsure) · no advice · 1-2 below | 0 (0–66) | 80–90 | -80 |
+| Rival Route 103 · Poison (strong, unsure) · no advice · 1-2 below | 0 (0–66) | 80–90 | -80 |
+| Rival Route 103 · Fighting (neutral) · no advice · 1-2 below | 0 (0–66) | 68–80 | -68 |
 | Brawly · Fairy (strong) · full advice · 3-4 below | 15 (8–26) | 80–90 | -65 |
-| Rival Route 110 · Dragon (strong, unsure) · full advice · 3-4 below | 15 (8–26) | 80–90 | -65 |
 | Brawly · Fire (neutral, unsure) · full advice · 3-4 below | 2 (0–9) | 65–80 | -63 |
-| Rival Lilycove · Steel (weak) · full advice · at ace level | 12 (6–22) | 75–85 | -63 |
-| Rival Route 110 · Fairy (neutral, unsure) · full advice · 3-4 below | 2 (0–9) | 65–80 | -63 |
-| Rival Route 110 · Ice (neutral, unsure) · full advice · 3-4 below | 2 (0–9) | 65–80 | -63 |
 | Roxanne · Rock (neutral, unsure) · full advice · 3-4 below | 2 (0–9) | 65–80 | -63 |
-| Rival Route 110 · Bug (neutral, unsure) · full advice · 1-2 below | 17 (9–28) | 80–90 | -63 |
-| Rival Route 119 · Bug (neutral) · full advice · 1-2 below | 17 (9–28) | 80–90 | -63 |
 | Glacia · Electric (neutral, unsure) · no advice · 3-4 below | 97 (89–99) | 20–35 | +62 |
 | Brawly · Water (neutral) · full advice · 3-4 below | 3 (1–11) | 65–80 | -62 |
-| Rival Route 110 · Water (weak) · full advice · at ace level | 13 (7–24) | 75–85 | -62 |
-| Rival Route 110 · Bug (neutral, unsure) · full advice · 3-4 below | 5 (2–14) | 65–80 | -60 |
-| Rival Route 119 · Grass (weak) · full advice · at ace level | 15 (8–26) | 75–85 | -60 |
 | Glacia · Bug (weak, unsure) · no advice · 3-4 below | 70 (57–80) | 0–10 | +60 |
 | Tate and Liza · Electric (weak, unsure) · no advice · 3-4 below | 70 (57–80) | 0–10 | +60 |
 | Brawly · Fire (neutral, unsure) · full advice · 1-2 below | 22 (16–29) | 80–90 | -58 |
 | Roxanne · Fighting (neutral, unsure) · full advice · 3-4 below | 7 (3–16) | 65–80 | -58 |
 | Brawly · Bug (strong, unsure) · full advice · 3-4 below | 22 (13–34) | 80–90 | -58 |
-| Rival Ever Grande · Rock (neutral, unsure) · full advice · 1-2 below | 22 (13–34) | 80–90 | -58 |
 | Glacia · Fire (neutral) · no advice · 3-4 below | 93 (84–97) | 20–35 | +58 |
-| Rival Route 110 · Bug (neutral, unsure) · full advice · at ace level | 30 (20–43) | 88–95 | -58 |
-| Rival Ever Grande · Normal (strong) · full advice · 3-4 below | 23 (14–35) | 80–90 | -57 |
-| Rival Route 110 · Poison (strong) · full advice · 3-4 below | 23 (14–35) | 80–90 | -57 |
-| Rival Route 119 · Normal (strong) · full advice · 3-4 below | 23 (14–35) | 80–90 | -57 |
-| Rival Route 119 · Steel (neutral, unsure) · full advice · 1-2 below | 23 (14–35) | 80–90 | -57 |
 | Phoebe · Ice (neutral, unsure) · no advice · 3-4 below | 92 (82–96) | 20–35 | +57 |
-| Rival Route 110 · Water (weak) · full advice · 1-2 below | 3 (1–11) | 60–75 | -57 |
-| Rival Route 119 · Steel (neutral, unsure) · full advice · 3-4 below | 8 (4–18) | 65–80 | -57 |
 | Roxanne · Grass (neutral) · full advice · 3-4 below | 8 (4–18) | 65–80 | -57 |
-| Rival Route 110 · Fairy (neutral, unsure) · full advice · at ace level | 32 (21–44) | 88–95 | -56 |
 | Brawly · Poison (weak) · full advice · 1-2 below | 5 (2–14) | 60–75 | -55 |
-| Rival Route 110 · Ice (neutral, unsure) · full advice · 1-2 below | 25 (16–37) | 80–90 | -55 |
-| Wally Mauville · Psychic (weak) · full advice · at ace level | 20 (12–32) | 75–85 | -55 |
-| Wally Mauville · Psychic (weak) · full advice · 1-2 below | 5 (2–14) | 60–75 | -55 |
 | Brawly · Fire (neutral, unsure) · partial advice · 1-2 below | 13 (7–24) | 68–80 | -55 |
-| Rival Route 119 · Bug (neutral) · full advice · at ace level | 33 (23–46) | 88–95 | -55 |
-| Rival Route 119 · Steel (neutral, unsure) · full advice · at ace level | 33 (23–46) | 88–95 | -55 |
+| Rival Route 110 · Fairy (neutral, unsure) · full advice · 1-2 below | 13 (7–24) | 68–80 | -55 |
+| Glacia · Poison (neutral) · no advice · 3-4 below | 88 (78–94) | 20–35 | +53 |
+| Phoebe · Grass (neutral) · no advice · 3-4 below | 88 (78–94) | 20–35 | +53 |
+| Tate and Liza · Ground (neutral) · no advice · 3-4 below | 88 (78–94) | 20–35 | +53 |
+| Roxanne · Dragon (neutral) · full advice · 3-4 below | 12 (8–17) | 65–80 | -53 |
+| Roxanne · Ice (neutral) · full advice · 3-4 below | 12 (8–17) | 65–80 | -53 |
+| Brawly · Ice (weak) · full advice · 1-2 below | 8 (4–13) | 60–75 | -52 |
+| Phoebe · Water (neutral) · no advice · 3-4 below | 87 (76–93) | 20–35 | +52 |
+| Tate and Liza · Ghost (neutral, unsure) · no advice · 3-4 below | 87 (76–93) | 20–35 | +52 |
+| Tate and Liza · Rock (neutral, unsure) · no advice · 3-4 below | 87 (76–93) | 20–35 | +52 |
+| Brawly · Ground (neutral, unsure) · full advice · 3-4 below | 13 (7–24) | 65–80 | -52 |
+| Rival Route 110 · Dragon (strong, unsure) · partial advice · 3-4 below | 13 (7–24) | 65–80 | -52 |
+| Rival Route 110 · Grass (weak) · no advice · at ace level | 8 (4–16) | 60–75 | -52 |
+| Rival Route 110 · Bug (neutral, unsure) · full advice · 1-2 below | 17 (9–28) | 68–80 | -51 |
+| Rival Route 110 · Fairy (neutral, unsure) · partial advice · 1-2 below | 17 (9–28) | 68–80 | -51 |
+| Rival Route 119 · Bug (neutral) · full advice · 1-2 below | 17 (9–28) | 68–80 | -51 |
+| Rival Route 110 · Dragon (strong, unsure) · no advice · 3-4 below | 15 (10–21) | 65–80 | -50 |
+| Brawly · Fairy (strong) · partial advice · 3-4 below | 15 (8–26) | 65–80 | -50 |
+| Brawly · Fire (neutral, unsure) · partial advice · 3-4 below | 0 (0–6) | 50–65 | -50 |
+| Rival Route 110 · Dragon (strong, unsure) · full advice · 3-4 below | 15 (8–26) | 65–80 | -50 |
+| Drake · Ice (strong) · no advice · 3-4 below | 100 (94–100) | 35–50 | +50 |
 
-1699 more in `report.csv`.
+1726 more in `report.csv`.
 
 ## Intended extremes
 
@@ -118,8 +118,8 @@ The corners the owner meant to be extreme: a rate there is no fault while it is 
 
 | corner | band | all bosses | boss × type cells |
 |---|---|---|---|
-| strong · full advice · at ace level | 95–100 | 94 (93–94) **below -1** | 24 below, 70 too few fights to say, 18 within |
-| weak · no advice · 3-4 below | 0–10 | 25 (24–26) **above +15** | 56 above, 17 too few fights to say, 15 within |
+| strong · full advice · at ace level | 95–100 | 94 (93–94) **below -1** | 3 above, 15 below, 79 too few fights to say, 15 within |
+| weak · no advice · 3-4 below | 0–10 | 25 (24–26) **above +15** | 39 above, 18 below, 23 too few fights to say, 8 within |
 
 ## Matchups (measured)
 

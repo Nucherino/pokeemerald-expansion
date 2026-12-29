@@ -36,6 +36,12 @@
       "weak": {"full": [40, 60], "partial": [25, 40], "none": [0, 10]}
     }
   },
+  "one_band": {
+    "given": "the owner, Dec 29: 'One band for all three advice levels (going with your recommendation: partial-advice band).'",
+    "why": "The mentor advises for the Gyms and the League only. At a rival or Wally fight a team's advice is the last Gym's, so the three advice rows win alike and cannot sit in three bands.",
+    "advice": "partial",
+    "bosses": ["BRENDAN_ROUTE_103_MUDKIP", "BRENDAN_RUSTBORO_MUDKIP", "BRENDAN_ROUTE_110_MUDKIP", "WALLY_MAUVILLE", "BRENDAN_ROUTE_119_MUDKIP", "BRENDAN_LILYCOVE_MUDKIP", "WALLY_VR_1", "BRENDAN_EVER_GRANDE"]
+  },
   "sample_sizes": {"historical": 50, "exploratory": 250, "calibration": 1000, "validation": [2000, 5000]},
   "interval": "Wilson, 95%"
 }

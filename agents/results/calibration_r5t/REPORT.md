@@ -25,7 +25,7 @@ The corners the owner meant to be extreme: a rate there is no fault while it is 
 
 ## Matchups (preliminary)
 
-From the historical grid, the classes the bands are read with: of 378 boss × type cells 94 strong (67 unsure), 199 neutral (143 unsure), 85 weak (54 unsure). Unsure: the cell's 50-fight interval reaches across the 10-point line.
+From the historical grid (50 fights a cell), the classes the bands are read with: of 378 boss × type cells 94 strong (67 unsure), 199 neutral (143 unsure), 85 weak (54 unsure). Unsure: the cell's own interval reaches across the 10-point line.
 
 No cell has been read again: that takes 250 or more as-played fights for the boss and type, and all 18 types of the boss.
 

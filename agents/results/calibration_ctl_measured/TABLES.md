@@ -22,15 +22,15 @@ As played, as players arrived (no band): all not measured; strong not measured; 
 
 | matchup · advice | At ace level | 1-2 below | 3-4 below | As players arrived (no band) |
 |---|---|---|---|---|
-| strong · full | does not exist [95–100] | does not exist [90–97] | does not exist [80–90] | does not exist |
+| strong · full | does not exist [88–95] | does not exist [80–90] | does not exist [65–80] | does not exist |
 | strong · partial | does not exist [88–95] | does not exist [80–90] | does not exist [65–80] | does not exist |
-| strong · none | 75 (72–78) too few fights [75–85] | does not exist [60–75] | does not exist [35–50] | not measured |
-| neutral · full | does not exist [88–95] | does not exist [80–90] | does not exist [65–80] | does not exist |
+| strong · none | 75 (72–78) **below -13** [88–95] | does not exist [80–90] | does not exist [65–80] | not measured |
+| neutral · full | does not exist [78–88] | does not exist [68–80] | does not exist [50–65] | does not exist |
 | neutral · partial | does not exist [78–88] | does not exist [68–80] | does not exist [50–65] | does not exist |
-| neutral · none | 88 (83–91) **above +13** [60–75] | does not exist [45–60] | does not exist [20–35] | not measured |
-| weak · full | does not exist [75–85] | does not exist [60–75] | does not exist [40–60] | does not exist |
+| neutral · none | 88 (83–91) too few fights [78–88] | does not exist [68–80] | does not exist [50–65] | not measured |
+| weak · full | does not exist [60–75] | does not exist [45–60] | does not exist [25–40] | does not exist |
 | weak · partial | does not exist [60–75] | does not exist [45–60] | does not exist [25–40] | does not exist |
-| weak · none | does not exist [40–55] | does not exist [25–40] | does not exist [0–10] | not measured |
+| weak · none | does not exist [60–75] | does not exist [45–60] | does not exist [25–40] | not measured |
 
 As played, as players arrived (no band): all not measured; strong not measured; neutral not measured; weak not measured.
 
@@ -54,15 +54,15 @@ As played, as players arrived (no band): all not measured; strong not measured; 
 
 | matchup · advice | At ace level | 1-2 below | 3-4 below | As players arrived (no band) |
 |---|---|---|---|---|
-| strong · full | 92 (90–94) **below -3** [95–100] | 86 (83–88) **below -4** [90–97] | 65 (61–69) **below -15** [80–90] | not measured |
+| strong · full | 92 (90–94) within [88–95] | 86 (83–88) within [80–90] | 65 (61–69) too few fights [65–80] | not measured |
 | strong · partial | 94 (92–95) within [88–95] | 86 (82–88) within [80–90] | 66 (63–69) too few fights [65–80] | not measured |
-| strong · none | 93 (90–95) **above +8** [75–85] | 85 (82–88) **above +10** [60–75] | 66 (62–70) **above +16** [35–50] | not measured |
-| neutral · full | 90 (86–94) too few fights [88–95] | 79 (73–83) too few fights [80–90] | 67 (61–72) too few fights [65–80] | not measured |
+| strong · none | 93 (90–95) within [88–95] | 85 (82–88) within [80–90] | 66 (62–70) too few fights [65–80] | not measured |
+| neutral · full | 90 (86–94) too few fights [78–88] | 79 (73–83) too few fights [68–80] | 67 (61–72) too few fights [50–65] | not measured |
 | neutral · partial | 87 (83–91) too few fights [78–88] | 72 (66–77) too few fights [68–80] | 46 (40–53) too few fights [50–65] | not measured |
-| neutral · none | 86 (81–90) **above +11** [60–75] | 65 (59–70) too few fights [45–60] | 42 (36–48) **above +7** [20–35] | not measured |
-| weak · full | 88 (86–90) **above +3** [75–85] | 75 (72–77) too few fights [60–75] | 48 (45–52) within [40–60] | not measured |
+| neutral · none | 86 (81–90) too few fights [78–88] | 65 (59–70) too few fights [68–80] | 42 (36–48) **below -8** [50–65] | not measured |
+| weak · full | 88 (86–90) **above +13** [60–75] | 75 (72–77) **above +15** [45–60] | 48 (45–52) **above +8** [25–40] | not measured |
 | weak · partial | 80 (75–84) **above +5** [60–75] | 61 (58–64) too few fights [45–60] | 35 (31–38) within [25–40] | not measured |
-| weak · none | 70 (64–75) **above +15** [40–55] | 51 (46–57) **above +11** [25–40] | 26 (21–31) **above +16** [0–10] | not measured |
+| weak · none | 70 (64–75) within [60–75] | 51 (46–57) within [45–60] | 26 (21–31) too few fights [25–40] | not measured |
 
 As played, as players arrived (no band): all not measured; strong not measured; neutral not measured; weak not measured.
 
@@ -86,15 +86,15 @@ As played, as players arrived (no band): all not measured; strong not measured; 
 
 | matchup · advice | At ace level | 1-2 below | 3-4 below | As players arrived (no band) |
 |---|---|---|---|---|
-| strong · full | 78 (72–83) **below -17** [95–100] | 62 (56–68) **below -28** [90–97] | 32 (27–39) **below -48** [80–90] | not measured |
+| strong · full | 78 (72–83) **below -10** [88–95] | 62 (56–68) **below -18** [80–90] | 32 (27–39) **below -32** [65–80] | not measured |
 | strong · partial | 76 (70–81) **below -12** [88–95] | 62 (56–68) **below -18** [80–90] | 31 (25–37) **below -34** [65–80] | not measured |
-| strong · none | 78 (73–83) too few fights [75–85] | 58 (52–64) too few fights [60–75] | 28 (23–34) **below -7** [35–50] | not measured |
-| neutral · full | 59 (55–63) **below -29** [88–95] | 40 (36–44) **below -40** [80–90] | 18 (15–21) **below -47** [65–80] | not measured |
+| strong · none | 78 (73–83) **below -10** [88–95] | 58 (52–64) **below -22** [80–90] | 28 (23–34) **below -37** [65–80] | not measured |
+| neutral · full | 59 (55–63) **below -19** [78–88] | 40 (36–44) **below -28** [68–80] | 18 (15–21) **below -32** [50–65] | not measured |
 | neutral · partial | 61 (56–65) **below -17** [78–88] | 39 (35–43) **below -29** [68–80] | 17 (14–20) **below -33** [50–65] | not measured |
-| neutral · none | 59 (56–62) too few fights [60–75] | 36 (32–40) **below -9** [45–60] | 14 (11–17) **below -6** [20–35] | not measured |
-| weak · full | 42 (36–47) **below -33** [75–85] | 19 (15–24) **below -41** [60–75] | 5 (3–8) **below -35** [40–60] | not measured |
+| neutral · none | 59 (56–62) **below -19** [78–88] | 36 (32–40) **below -32** [68–80] | 14 (11–17) **below -36** [50–65] | not measured |
+| weak · full | 42 (36–47) **below -18** [60–75] | 19 (15–24) **below -26** [45–60] | 5 (3–8) **below -20** [25–40] | not measured |
 | weak · partial | 29 (24–35) **below -31** [60–75] | 14 (11–19) **below -31** [45–60] | 3 (2–6) **below -22** [25–40] | not measured |
-| weak · none | 28 (23–33) **below -12** [40–55] | 12 (9–17) **below -13** [25–40] | 3 (1–5) within [0–10] | not measured |
+| weak · none | 28 (23–33) **below -32** [60–75] | 12 (9–17) **below -33** [45–60] | 3 (1–5) **below -22** [25–40] | not measured |
 
 As played, as players arrived (no band): all not measured; strong not measured; neutral not measured; weak not measured.
 
@@ -102,15 +102,15 @@ As played, as players arrived (no band): all not measured; strong not measured; 
 
 | matchup · advice | At ace level | 1-2 below | 3-4 below | As players arrived (no band) |
 |---|---|---|---|---|
-| strong · full | 92 (90–94) **below -3** [95–100] | 82 (78–85) **below -8** [90–97] | 56 (52–61) **below -24** [80–90] | not measured |
+| strong · full | 92 (90–94) within [88–95] | 82 (78–85) too few fights [80–90] | 56 (52–61) **below -9** [65–80] | not measured |
 | strong · partial | 94 (93–96) too few fights [88–95] | 83 (80–85) within [80–90] | 56 (52–60) **below -9** [65–80] | not measured |
-| strong · none | 94 (92–96) **above +9** [75–85] | 84 (81–87) **above +9** [60–75] | 57 (52–61) **above +7** [35–50] | not measured |
-| neutral · full | 96 (94–97) too few fights [88–95] | 73 (67–79) **below -7** [80–90] | 42 (36–48) **below -23** [65–80] | not measured |
+| strong · none | 94 (92–96) too few fights [88–95] | 84 (81–87) within [80–90] | 57 (52–61) **below -8** [65–80] | not measured |
+| neutral · full | 96 (94–97) **above +8** [78–88] | 73 (67–79) too few fights [68–80] | 42 (36–48) **below -8** [50–65] | not measured |
 | neutral · partial | 91 (88–93) **above +3** [78–88] | 74 (70–77) within [68–80] | 39 (33–45) **below -11** [50–65] | not measured |
-| neutral · none | 88 (84–92) **above +13** [60–75] | 74 (68–79) **above +14** [45–60] | 38 (35–42) **above +4** [20–35] | not measured |
-| weak · full | 59 (53–64) **below -16** [75–85] | 39 (34–45) **below -21** [60–75] | 16 (12–20) **below -24** [40–60] | not measured |
+| neutral · none | 88 (84–92) too few fights [78–88] | 74 (68–79) within [68–80] | 38 (35–42) **below -12** [50–65] | not measured |
+| weak · full | 59 (53–64) too few fights [60–75] | 39 (34–45) **below -6** [45–60] | 16 (12–20) **below -9** [25–40] | not measured |
 | weak · partial | 56 (53–60) **below -4** [60–75] | 33 (28–39) **below -12** [45–60] | 12 (9–17) **below -13** [25–40] | not measured |
-| weak · none | 55 (49–61) too few fights [40–55] | 33 (28–38) within [25–40] | 11 (8–15) too few fights [0–10] | not measured |
+| weak · none | 55 (49–61) too few fights [60–75] | 33 (28–38) **below -12** [45–60] | 11 (8–15) **below -14** [25–40] | not measured |
 
 As played, as players arrived (no band): all not measured; strong not measured; neutral not measured; weak not measured.
 
@@ -166,15 +166,15 @@ As played, as players arrived (no band): all not measured; strong not measured; 
 
 | matchup · advice | At ace level | 1-2 below | 3-4 below | As players arrived (no band) |
 |---|---|---|---|---|
-| strong · full | 74 (68–79) **below -21** [95–100] | 63 (57–69) **below -27** [90–97] | 36 (30–42) **below -44** [80–90] | not measured |
+| strong · full | 74 (68–79) **below -14** [88–95] | 63 (57–69) **below -17** [80–90] | 36 (30–42) **below -29** [65–80] | not measured |
 | strong · partial | 77 (71–82) **below -11** [88–95] | 58 (52–64) **below -22** [80–90] | 36 (30–43) **below -29** [65–80] | not measured |
-| strong · none | 75 (69–80) too few fights [75–85] | 64 (58–70) too few fights [60–75] | 39 (33–45) too few fights [35–50] | not measured |
-| neutral · full | 57 (53–61) **below -31** [88–95] | 44 (41–48) **below -36** [80–90] | 18 (15–21) **below -47** [65–80] | not measured |
+| strong · none | 75 (69–80) **below -13** [88–95] | 64 (58–70) **below -16** [80–90] | 39 (33–45) **below -26** [65–80] | not measured |
+| neutral · full | 57 (53–61) **below -21** [78–88] | 44 (41–48) **below -24** [68–80] | 18 (15–21) **below -32** [50–65] | not measured |
 | neutral · partial | 59 (55–63) **below -19** [78–88] | 40 (36–43) **below -28** [68–80] | 18 (16–22) **below -32** [50–65] | not measured |
-| neutral · none | 60 (57–63) too few fights [60–75] | 42 (39–45) too few fights [45–60] | 20 (18–23) too few fights [20–35] | not measured |
-| weak · full | 59 (52–65) **below -16** [75–85] | 30 (25–36) **below -30** [60–75] | 12 (9–17) **below -28** [40–60] | not measured |
+| neutral · none | 60 (57–63) **below -18** [78–88] | 42 (39–45) **below -26** [68–80] | 20 (18–23) **below -30** [50–65] | not measured |
+| weak · full | 59 (52–65) too few fights [60–75] | 30 (25–36) **below -15** [45–60] | 12 (9–17) **below -13** [25–40] | not measured |
 | weak · partial | 48 (42–54) **below -12** [60–75] | 24 (19–30) **below -21** [45–60] | 11 (8–16) **below -14** [25–40] | not measured |
-| weak · none | 39 (33–45) too few fights [40–55] | 14 (10–19) **below -11** [25–40] | 5 (3–8) within [0–10] | not measured |
+| weak · none | 39 (33–45) **below -21** [60–75] | 14 (10–19) **below -31** [45–60] | 5 (3–8) **below -20** [25–40] | not measured |
 
 As played, as players arrived (no band): all not measured; strong not measured; neutral not measured; weak not measured.
 
@@ -198,15 +198,15 @@ As played, as players arrived (no band): all not measured; strong not measured; 
 
 | matchup · advice | At ace level | 1-2 below | 3-4 below | As players arrived (no band) |
 |---|---|---|---|---|
-| strong · full | 87 (82–91) **below -8** [95–100] | 77 (70–82) **below -13** [90–97] | 61 (54–68) **below -19** [80–90] | not measured |
+| strong · full | 87 (82–91) too few fights [88–95] | 77 (70–82) too few fights [80–90] | 61 (54–68) too few fights [65–80] | not measured |
 | strong · partial | 87 (83–91) too few fights [88–95] | 77 (72–82) too few fights [80–90] | 58 (51–63) **below -7** [65–80] | not measured |
-| strong · none | 83 (78–87) too few fights [75–85] | 68 (61–75) within [60–75] | 54 (48–60) too few fights [35–50] | not measured |
-| neutral · full | 66 (63–70) **below -22** [88–95] | 52 (49–56) **below -28** [80–90] | 32 (29–36) **below -33** [65–80] | not measured |
+| strong · none | 83 (78–87) **below -5** [88–95] | 68 (61–75) **below -12** [80–90] | 54 (48–60) **below -11** [65–80] | not measured |
+| neutral · full | 66 (63–70) **below -12** [78–88] | 52 (49–56) **below -16** [68–80] | 32 (29–36) **below -18** [50–65] | not measured |
 | neutral · partial | 62 (59–66) **below -16** [78–88] | 48 (44–52) **below -20** [68–80] | 31 (27–34) **below -19** [50–65] | not measured |
-| neutral · none | 57 (54–60) too few fights [60–75] | 42 (39–45) **below -3** [45–60] | 24 (21–28) within [20–35] | not measured |
-| weak · full | 47 (40–53) **below -28** [75–85] | 37 (31–43) **below -23** [60–75] | 17 (12–22) **below -23** [40–60] | not measured |
+| neutral · none | 57 (54–60) **below -21** [78–88] | 42 (39–45) **below -26** [68–80] | 24 (21–28) **below -26** [50–65] | not measured |
+| weak · full | 47 (40–53) **below -13** [60–75] | 37 (31–43) **below -8** [45–60] | 17 (12–22) **below -8** [25–40] | not measured |
 | weak · partial | 38 (32–45) **below -22** [60–75] | 24 (19–30) **below -21** [45–60] | 15 (11–21) **below -10** [25–40] | not measured |
-| weak · none | 35 (30–40) **below -5** [40–55] | 19 (15–23) **below -6** [25–40] | 12 (10–14) **above +2** [0–10] | not measured |
+| weak · none | 35 (30–40) **below -25** [60–75] | 19 (15–23) **below -26** [45–60] | 12 (10–14) **below -13** [25–40] | not measured |
 
 As played, as players arrived (no band): all not measured; strong not measured; neutral not measured; weak not measured.
 
@@ -246,15 +246,15 @@ As played, as players arrived (no band): all not measured; strong not measured; 
 
 | matchup · advice | At ace level | 1-2 below | 3-4 below | As players arrived (no band) |
 |---|---|---|---|---|
-| strong · full | 98 (96–99) within [95–100] | 94 (91–95) within [90–97] | 89 (87–91) too few fights [80–90] | not measured |
+| strong · full | 98 (96–99) **above +3** [88–95] | 94 (91–95) **above +4** [80–90] | 89 (87–91) **above +9** [65–80] | not measured |
 | strong · partial | 98 (96–99) **above +3** [88–95] | 94 (92–96) **above +4** [80–90] | 89 (85–91) **above +9** [65–80] | not measured |
-| strong · none | 96 (93–97) **above +11** [75–85] | 92 (89–95) **above +17** [60–75] | 90 (87–93) **above +40** [35–50] | not measured |
-| neutral · full | 89 (87–91) too few fights [88–95] | 82 (79–84) too few fights [80–90] | 74 (69–79) within [65–80] | not measured |
+| strong · none | 96 (93–97) too few fights [88–95] | 92 (89–95) too few fights [80–90] | 90 (87–93) **above +10** [65–80] | not measured |
+| neutral · full | 89 (87–91) too few fights [78–88] | 82 (79–84) too few fights [68–80] | 74 (69–79) **above +9** [50–65] | not measured |
 | neutral · partial | 86 (83–88) within [78–88] | 76 (74–79) within [68–80] | 63 (60–66) too few fights [50–65] | not measured |
-| neutral · none | 83 (79–87) **above +8** [60–75] | 74 (68–78) **above +14** [45–60] | 61 (56–67) **above +26** [20–35] | not measured |
-| weak · full | 67 (62–72) **below -8** [75–85] | 60 (57–63) too few fights [60–75] | 42 (39–45) too few fights [40–60] | not measured |
+| neutral · none | 83 (79–87) within [78–88] | 74 (68–78) within [68–80] | 61 (56–67) too few fights [50–65] | not measured |
+| weak · full | 67 (62–72) within [60–75] | 60 (57–63) too few fights [45–60] | 42 (39–45) too few fights [25–40] | not measured |
 | weak · partial | 70 (65–74) within [60–75] | 58 (55–61) too few fights [45–60] | 41 (38–44) too few fights [25–40] | not measured |
-| weak · none | 66 (61–71) **above +11** [40–55] | 51 (46–57) **above +11** [25–40] | 36 (31–41) **above +26** [0–10] | not measured |
+| weak · none | 66 (61–71) within [60–75] | 51 (46–57) within [45–60] | 36 (31–41) too few fights [25–40] | not measured |
 
 As played, as players arrived (no band): all not measured; strong not measured; neutral not measured; weak not measured.
 
@@ -262,15 +262,15 @@ As played, as players arrived (no band): all not measured; strong not measured; 
 
 | matchup · advice | At ace level | 1-2 below | 3-4 below | As players arrived (no band) |
 |---|---|---|---|---|
-| strong · full | 77 (72–81) **below -18** [95–100] | 69 (64–74) **below -21** [90–97] | 58 (53–63) **below -22** [80–90] | not measured |
+| strong · full | 77 (72–81) **below -11** [88–95] | 69 (64–74) **below -11** [80–90] | 58 (53–63) **below -7** [65–80] | not measured |
 | strong · partial | 79 (74–83) **below -9** [88–95] | 71 (66–75) **below -9** [80–90] | 56 (51–61) **below -9** [65–80] | not measured |
-| strong · none | 79 (75–82) within [75–85] | 72 (69–75) within [60–75] | 61 (55–65) **above +11** [35–50] | not measured |
-| neutral · full | 56 (51–61) **below -32** [88–95] | 46 (41–52) **below -34** [80–90] | 37 (32–42) **below -28** [65–80] | not measured |
+| strong · none | 79 (75–82) **below -9** [88–95] | 72 (69–75) **below -8** [80–90] | 61 (55–65) too few fights [65–80] | not measured |
+| neutral · full | 56 (51–61) **below -22** [78–88] | 46 (41–52) **below -22** [68–80] | 37 (32–42) **below -13** [50–65] | not measured |
 | neutral · partial | 57 (52–62) **below -21** [78–88] | 47 (42–52) **below -21** [68–80] | 40 (35–45) **below -10** [50–65] | not measured |
-| neutral · none | 62 (59–65) too few fights [60–75] | 50 (45–55) within [45–60] | 40 (35–45) **above +5** [20–35] | not measured |
-| weak · full | 57 (52–62) **below -18** [75–85] | 49 (44–54) **below -11** [60–75] | 37 (34–40) **below -3** [40–60] | not measured |
+| neutral · none | 62 (59–65) **below -16** [78–88] | 50 (45–55) **below -18** [68–80] | 40 (35–45) **below -10** [50–65] | not measured |
+| weak · full | 57 (52–62) too few fights [60–75] | 49 (44–54) too few fights [45–60] | 37 (34–40) within [25–40] | not measured |
 | weak · partial | 46 (41–52) **below -14** [60–75] | 37 (32–42) **below -8** [45–60] | 28 (25–31) within [25–40] | not measured |
-| weak · none | 45 (42–48) within [40–55] | 34 (29–39) within [25–40] | 22 (18–27) **above +12** [0–10] | not measured |
+| weak · none | 45 (42–48) **below -15** [60–75] | 34 (29–39) **below -11** [45–60] | 22 (18–27) too few fights [25–40] | not measured |
 
 As played, as players arrived (no band): all not measured; strong not measured; neutral not measured; weak not measured.
 

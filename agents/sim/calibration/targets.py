@@ -16,6 +16,7 @@ class Targets:
     labels: dict  # step -> words, the exploratory ones too
     deltas: dict  # step -> (lowest, highest) level from the ace
     bands: dict
+    one_band: dict  # the bosses judged by one advice's band whatever the team's advice: {boss: advice}
     points: int  # the matchup rule
     sample_sizes: dict
 
@@ -25,8 +26,12 @@ class Targets:
                 return step
         raise ValueError(f"no level step in targets.json holds delta {delta}")
 
-    def band(self, matchup: str, advice: str, level: str) -> tuple | None:
-        """None where the owner gave no band: levels as arrived, above the ace, as played, all types together."""
+    def band(self, matchup: str, advice: str, level: str, boss: str = "") -> tuple | None:
+        """None where the owner gave no band: levels as arrived, above the ace, as played, all types together.
+        A rival or Wally fight has one band, the partial advice's, for every advice (`one_band`): the mentor advises
+        for no such fight. "All bosses" together keeps the band of its advice."""
+        if advice in ADVICE:
+            advice = self.one_band.get(boss, advice)
         band = self.bands.get(level, {}).get(matchup, {}).get(advice)
         return tuple(band) if band else None
 
@@ -45,6 +50,7 @@ def load(path: Path = HERE / "targets.json") -> Targets:
         labels={**{k: v["label"] for k, v in every.items()}, "arrived": "As players arrived"},
         deltas={k: tuple(v["delta"]) for k, v in every.items()},
         bands=given["bands"],
+        one_band={boss: given["one_band"]["advice"] for boss in given.get("one_band", {}).get("bosses", ())},
         points=given["matchup_rule"]["points"],
         sample_sizes=given["sample_sizes"],
     )

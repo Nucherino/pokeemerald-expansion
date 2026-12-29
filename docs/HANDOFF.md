@@ -56,6 +56,13 @@ is what a new session needs; the Dec 28 block below is how it came about.**
   once more from it (11 of 378 moved) and **stand from here**: do not save them again from later fights, or the
   cells regroup with every run. Against the bands now, 569 pooled cells: 77 within, 142 below, 235 above, 115 too few
   fights. `plan.py` would still fight 30,565 for 51 cells; not sent: the picture does not hang on them.
+- **Answered (the owner, Dec 29, about 10:00 UTC): a rival or Wally fight is judged by one band, the partial
+  advice's, whatever the team's advice** (BAL-032; `one_band` in `targets.json`, read by `targets.band(…, boss)`).
+  Every report was made again with it: 569 pooled cells, 78 within, 158 below, 215 above, 118 too few fights. With
+  it the rival on Route 110, on Route 119 and in Lilycove is below the band in all 27 cells and at Ever Grande in 24
+  (neutral at his level 59 to 61 of 100, the band 78 to 88); the rival in Rustboro (17 of 27 within) and Wally on
+  Victory Road (13 within, 14 above) stand; Wally in Mauville is below under his level (15 below). The easing of
+  the four rival fights is what `combined_1` measures; it goes into the game only on the owner's yes.
 - **The 18 simulator machines** are cloud sessions of this account titled by their type; a new session finds them
   with the session list and sends each a message (their brief: `agents/sim/calibration/MACHINE.md`). Each keeps a
   first checkout (branch `claude/ctl-TYPE`, the measured run's ROM, never rebuilt) and a second one for lever runs

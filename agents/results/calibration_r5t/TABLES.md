@@ -22,15 +22,15 @@ As played, as players arrived (no band): all 78 (77–78); strong 90 (89–91); 
 
 | matchup · advice | At ace level | 1-2 below | 3-4 below | As players arrived (no band) |
 |---|---|---|---|---|
-| strong · full | does not exist [95–100] | does not exist [90–97] | does not exist [80–90] | does not exist |
+| strong · full | does not exist [88–95] | does not exist [80–90] | does not exist [65–80] | does not exist |
 | strong · partial | does not exist [88–95] | does not exist [80–90] | does not exist [65–80] | does not exist |
-| strong · none | not measured [75–85] | not measured [60–75] | not measured [35–50] | not measured |
-| neutral · full | does not exist [88–95] | does not exist [80–90] | does not exist [65–80] | does not exist |
+| strong · none | not measured [88–95] | not measured [80–90] | not measured [65–80] | not measured |
+| neutral · full | does not exist [78–88] | does not exist [68–80] | does not exist [50–65] | does not exist |
 | neutral · partial | does not exist [78–88] | does not exist [68–80] | does not exist [50–65] | does not exist |
-| neutral · none | not measured [60–75] | not measured [45–60] | not measured [20–35] | not measured |
-| weak · full | does not exist [75–85] | does not exist [60–75] | does not exist [40–60] | does not exist |
+| neutral · none | not measured [78–88] | not measured [68–80] | not measured [50–65] | not measured |
+| weak · full | does not exist [60–75] | does not exist [45–60] | does not exist [25–40] | does not exist |
 | weak · partial | does not exist [60–75] | does not exist [45–60] | does not exist [25–40] | does not exist |
-| weak · none | not measured [40–55] | not measured [25–40] | not measured [0–10] | not measured |
+| weak · none | not measured [60–75] | not measured [45–60] | not measured [25–40] | not measured |
 
 As played, as players arrived (no band): all 90 (88–91); strong 100 (99–100); neutral 89 (86–91); weak 71 (64–78).
 
@@ -54,15 +54,15 @@ As played, as players arrived (no band): all 68 (65–71); strong 86 (82–89); 
 
 | matchup · advice | At ace level | 1-2 below | 3-4 below | As players arrived (no band) |
 |---|---|---|---|---|
-| strong · full | not measured [95–100] | not measured [90–97] | not measured [80–90] | not measured |
+| strong · full | not measured [88–95] | not measured [80–90] | not measured [65–80] | not measured |
 | strong · partial | not measured [88–95] | not measured [80–90] | not measured [65–80] | not measured |
-| strong · none | not measured [75–85] | not measured [60–75] | not measured [35–50] | not measured |
-| neutral · full | not measured [88–95] | not measured [80–90] | not measured [65–80] | not measured |
+| strong · none | not measured [88–95] | not measured [80–90] | not measured [65–80] | not measured |
+| neutral · full | not measured [78–88] | not measured [68–80] | not measured [50–65] | not measured |
 | neutral · partial | not measured [78–88] | not measured [68–80] | not measured [50–65] | not measured |
-| neutral · none | not measured [60–75] | not measured [45–60] | not measured [20–35] | not measured |
-| weak · full | not measured [75–85] | not measured [60–75] | not measured [40–60] | not measured |
+| neutral · none | not measured [78–88] | not measured [68–80] | not measured [50–65] | not measured |
+| weak · full | not measured [60–75] | not measured [45–60] | not measured [25–40] | not measured |
 | weak · partial | not measured [60–75] | not measured [45–60] | not measured [25–40] | not measured |
-| weak · none | not measured [40–55] | not measured [25–40] | not measured [0–10] | not measured |
+| weak · none | not measured [60–75] | not measured [45–60] | not measured [25–40] | not measured |
 
 As played, as players arrived (no band): all 76 (73–78); strong 96 (93–97); neutral 78 (73–82); weak 48 (42–55).
 
@@ -86,15 +86,15 @@ As played, as players arrived (no band): all 54 (51–58); strong 76 (72–80); 
 
 | matchup · advice | At ace level | 1-2 below | 3-4 below | As players arrived (no band) |
 |---|---|---|---|---|
-| strong · full | not measured [95–100] | not measured [90–97] | not measured [80–90] | not measured |
+| strong · full | not measured [88–95] | not measured [80–90] | not measured [65–80] | not measured |
 | strong · partial | not measured [88–95] | not measured [80–90] | not measured [65–80] | not measured |
-| strong · none | not measured [75–85] | not measured [60–75] | not measured [35–50] | not measured |
-| neutral · full | not measured [88–95] | not measured [80–90] | not measured [65–80] | not measured |
+| strong · none | not measured [88–95] | not measured [80–90] | not measured [65–80] | not measured |
+| neutral · full | not measured [78–88] | not measured [68–80] | not measured [50–65] | not measured |
 | neutral · partial | not measured [78–88] | not measured [68–80] | not measured [50–65] | not measured |
-| neutral · none | not measured [60–75] | not measured [45–60] | not measured [20–35] | not measured |
-| weak · full | not measured [75–85] | not measured [60–75] | not measured [40–60] | not measured |
+| neutral · none | not measured [78–88] | not measured [68–80] | not measured [50–65] | not measured |
+| weak · full | not measured [60–75] | not measured [45–60] | not measured [25–40] | not measured |
 | weak · partial | not measured [60–75] | not measured [45–60] | not measured [25–40] | not measured |
-| weak · none | not measured [40–55] | not measured [25–40] | not measured [0–10] | not measured |
+| weak · none | not measured [60–75] | not measured [45–60] | not measured [25–40] | not measured |
 
 As played, as players arrived (no band): all 61 (57–64); strong 83 (79–87); neutral 59 (51–67); weak 35 (31–41).
 
@@ -102,15 +102,15 @@ As played, as players arrived (no band): all 61 (57–64); strong 83 (79–87); 
 
 | matchup · advice | At ace level | 1-2 below | 3-4 below | As players arrived (no band) |
 |---|---|---|---|---|
-| strong · full | not measured [95–100] | not measured [90–97] | not measured [80–90] | not measured |
+| strong · full | not measured [88–95] | not measured [80–90] | not measured [65–80] | not measured |
 | strong · partial | not measured [88–95] | not measured [80–90] | not measured [65–80] | not measured |
-| strong · none | not measured [75–85] | not measured [60–75] | not measured [35–50] | not measured |
-| neutral · full | not measured [88–95] | not measured [80–90] | not measured [65–80] | not measured |
+| strong · none | not measured [88–95] | not measured [80–90] | not measured [65–80] | not measured |
+| neutral · full | not measured [78–88] | not measured [68–80] | not measured [50–65] | not measured |
 | neutral · partial | not measured [78–88] | not measured [68–80] | not measured [50–65] | not measured |
-| neutral · none | not measured [60–75] | not measured [45–60] | not measured [20–35] | not measured |
-| weak · full | not measured [75–85] | not measured [60–75] | not measured [40–60] | not measured |
+| neutral · none | not measured [78–88] | not measured [68–80] | not measured [50–65] | not measured |
+| weak · full | not measured [60–75] | not measured [45–60] | not measured [25–40] | not measured |
 | weak · partial | not measured [60–75] | not measured [45–60] | not measured [25–40] | not measured |
-| weak · none | not measured [40–55] | not measured [25–40] | not measured [0–10] | not measured |
+| weak · none | not measured [60–75] | not measured [45–60] | not measured [25–40] | not measured |
 
 As played, as players arrived (no band): all 63 (59–66); strong 90 (86–92); neutral 58 (51–65); weak 29 (24–35).
 
@@ -166,15 +166,15 @@ As played, as players arrived (no band): all 72 (69–75); strong 90 (86–93); 
 
 | matchup · advice | At ace level | 1-2 below | 3-4 below | As players arrived (no band) |
 |---|---|---|---|---|
-| strong · full | no type in this class [95–100] | no type in this class [90–97] | no type in this class [80–90] | not measured |
+| strong · full | no type in this class [88–95] | no type in this class [80–90] | no type in this class [65–80] | not measured |
 | strong · partial | no type in this class [88–95] | no type in this class [80–90] | no type in this class [65–80] | not measured |
-| strong · none | no type in this class [75–85] | no type in this class [60–75] | no type in this class [35–50] | not measured |
-| neutral · full | not measured [88–95] | not measured [80–90] | not measured [65–80] | not measured |
+| strong · none | no type in this class [88–95] | no type in this class [80–90] | no type in this class [65–80] | not measured |
+| neutral · full | not measured [78–88] | not measured [68–80] | not measured [50–65] | not measured |
 | neutral · partial | not measured [78–88] | not measured [68–80] | not measured [50–65] | not measured |
-| neutral · none | not measured [60–75] | not measured [45–60] | not measured [20–35] | not measured |
-| weak · full | not measured [75–85] | not measured [60–75] | not measured [40–60] | not measured |
+| neutral · none | not measured [78–88] | not measured [68–80] | not measured [50–65] | not measured |
+| weak · full | not measured [60–75] | not measured [45–60] | not measured [25–40] | not measured |
 | weak · partial | not measured [60–75] | not measured [45–60] | not measured [25–40] | not measured |
-| weak · none | not measured [40–55] | not measured [25–40] | not measured [0–10] | not measured |
+| weak · none | not measured [60–75] | not measured [45–60] | not measured [25–40] | not measured |
 
 As played, as players arrived (no band): all 97 (95–98); strong not measured; neutral 97 (96–98); weak 84 (71–92).
 
@@ -198,15 +198,15 @@ As played, as players arrived (no band): all 71 (67–73); strong 88 (82–91); 
 
 | matchup · advice | At ace level | 1-2 below | 3-4 below | As players arrived (no band) |
 |---|---|---|---|---|
-| strong · full | not measured [95–100] | not measured [90–97] | not measured [80–90] | not measured |
+| strong · full | not measured [88–95] | not measured [80–90] | not measured [65–80] | not measured |
 | strong · partial | not measured [88–95] | not measured [80–90] | not measured [65–80] | not measured |
-| strong · none | not measured [75–85] | not measured [60–75] | not measured [35–50] | not measured |
-| neutral · full | not measured [88–95] | not measured [80–90] | not measured [65–80] | not measured |
+| strong · none | not measured [88–95] | not measured [80–90] | not measured [65–80] | not measured |
+| neutral · full | not measured [78–88] | not measured [68–80] | not measured [50–65] | not measured |
 | neutral · partial | not measured [78–88] | not measured [68–80] | not measured [50–65] | not measured |
-| neutral · none | not measured [60–75] | not measured [45–60] | not measured [20–35] | not measured |
-| weak · full | not measured [75–85] | not measured [60–75] | not measured [40–60] | not measured |
+| neutral · none | not measured [78–88] | not measured [68–80] | not measured [50–65] | not measured |
+| weak · full | not measured [60–75] | not measured [45–60] | not measured [25–40] | not measured |
 | weak · partial | not measured [60–75] | not measured [45–60] | not measured [25–40] | not measured |
-| weak · none | not measured [40–55] | not measured [25–40] | not measured [0–10] | not measured |
+| weak · none | not measured [60–75] | not measured [45–60] | not measured [25–40] | not measured |
 
 As played, as players arrived (no band): all 75 (72–77); strong 93 (87–96); neutral 78 (74–81); weak 58 (52–64).
 
@@ -246,15 +246,15 @@ As played, as players arrived (no band): all 70 (67–73); strong 88 (84–92); 
 
 | matchup · advice | At ace level | 1-2 below | 3-4 below | As players arrived (no band) |
 |---|---|---|---|---|
-| strong · full | no type in this class [95–100] | no type in this class [90–97] | no type in this class [80–90] | not measured |
+| strong · full | no type in this class [88–95] | no type in this class [80–90] | no type in this class [65–80] | not measured |
 | strong · partial | no type in this class [88–95] | no type in this class [80–90] | no type in this class [65–80] | not measured |
-| strong · none | no type in this class [75–85] | no type in this class [60–75] | no type in this class [35–50] | not measured |
-| neutral · full | not measured [88–95] | not measured [80–90] | not measured [65–80] | not measured |
+| strong · none | no type in this class [88–95] | no type in this class [80–90] | no type in this class [65–80] | not measured |
+| neutral · full | not measured [78–88] | not measured [68–80] | not measured [50–65] | not measured |
 | neutral · partial | not measured [78–88] | not measured [68–80] | not measured [50–65] | not measured |
-| neutral · none | not measured [60–75] | not measured [45–60] | not measured [20–35] | not measured |
-| weak · full | not measured [75–85] | not measured [60–75] | not measured [40–60] | not measured |
+| neutral · none | not measured [78–88] | not measured [68–80] | not measured [50–65] | not measured |
+| weak · full | not measured [60–75] | not measured [45–60] | not measured [25–40] | not measured |
 | weak · partial | not measured [60–75] | not measured [45–60] | not measured [25–40] | not measured |
-| weak · none | not measured [40–55] | not measured [25–40] | not measured [0–10] | not measured |
+| weak · none | not measured [60–75] | not measured [45–60] | not measured [25–40] | not measured |
 
 As played, as players arrived (no band): all 94 (92–95); strong not measured; neutral 96 (94–97); weak 80 (71–87).
 
@@ -262,15 +262,15 @@ As played, as players arrived (no band): all 94 (92–95); strong not measured; 
 
 | matchup · advice | At ace level | 1-2 below | 3-4 below | As players arrived (no band) |
 |---|---|---|---|---|
-| strong · full | not measured [95–100] | not measured [90–97] | not measured [80–90] | not measured |
+| strong · full | not measured [88–95] | not measured [80–90] | not measured [65–80] | not measured |
 | strong · partial | not measured [88–95] | not measured [80–90] | not measured [65–80] | not measured |
-| strong · none | not measured [75–85] | not measured [60–75] | not measured [35–50] | not measured |
-| neutral · full | not measured [88–95] | not measured [80–90] | not measured [65–80] | not measured |
+| strong · none | not measured [88–95] | not measured [80–90] | not measured [65–80] | not measured |
+| neutral · full | not measured [78–88] | not measured [68–80] | not measured [50–65] | not measured |
 | neutral · partial | not measured [78–88] | not measured [68–80] | not measured [50–65] | not measured |
-| neutral · none | not measured [60–75] | not measured [45–60] | not measured [20–35] | not measured |
-| weak · full | not measured [75–85] | not measured [60–75] | not measured [40–60] | not measured |
+| neutral · none | not measured [78–88] | not measured [68–80] | not measured [50–65] | not measured |
+| weak · full | not measured [60–75] | not measured [45–60] | not measured [25–40] | not measured |
 | weak · partial | not measured [60–75] | not measured [45–60] | not measured [25–40] | not measured |
-| weak · none | not measured [40–55] | not measured [25–40] | not measured [0–10] | not measured |
+| weak · none | not measured [60–75] | not measured [45–60] | not measured [25–40] | not measured |
 
 As played, as players arrived (no band): all 82 (80–85); strong 96 (92–98); neutral 82 (79–85); weak 69 (62–75).
 

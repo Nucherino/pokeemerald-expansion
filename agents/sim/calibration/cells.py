@@ -65,7 +65,7 @@ class Cell:
 
 def judge(cell: Cell, rules: targets.Targets, complete: bool = True) -> Cell:
     """Fill in the rate, the interval, the band and the verdict from the fights and wins."""
-    cell.band = rules.band(cell.matchup, cell.advice, cell.level)
+    cell.band = rules.band(cell.matchup, cell.advice, cell.level, cell.boss)
     if not cell.fights:
         return cell
     if cell.wins is not None:
@@ -166,7 +166,7 @@ def unmeasured(cells: list, matchups: dict, rules: targets.Targets, gone: set = 
                               else NO_TYPE if not members(boss, ALL, group, advice, matchups)
                               else NO_CELL if not members(boss, ALL, group, advice, matchups, level, gone) else stats.UNMEASURED)
                     out.append(Cell(MEASURED, "", boss, ALL, group, False, advice, level,
-                                    band=rules.band(group, advice, level), status=status))
+                                    band=rules.band(group, advice, level, boss), status=status))
     return out
 
 

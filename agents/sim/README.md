@@ -202,6 +202,9 @@ Its report, every switch against the base by matched pairs: `agents/results/cali
 first lever run found to move it toward the bands, together (the hard fights eased, the easy ones made harder). It is
 a measurement for the owner's decision, like every profile: nothing of it is in the game.
 
+A rival or Wally fight has one band for every advice, the partial advice's (the owner, Dec 29; `one_band` in
+`calibration/targets.json`): the mentor advises for no such fight, so its three advice rows win alike.
+
 How to read a report (the last ones: `agents/results/calibration_ctl/`, and `calibration_r5t/` for the owner's tables):
 
 - **Source.** `historical` is the owner's tables, `measured` the files given to the run, `predicted` is kept for a

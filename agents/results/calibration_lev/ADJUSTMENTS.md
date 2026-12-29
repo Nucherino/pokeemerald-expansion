@@ -6,35 +6,32 @@ Under a switch a cell reads "without → with, change", in points; bold where th
 
 ## Rival Route 103
 
-Measured pooled cells: 2. Outside the band: 2. Too few fights to say: 0. Boss × type cells outside: 2.
+Measured pooled cells: 2. Outside the band: 1. Too few fights to say: 1. Boss × type cells outside: 4.
 
 | cell | rate | band | points |
 |---|---|---|---|
-| strong · none · at ace level | 63 (51–74) | 75–85 | -12 |
-| neutral · none · at ace level | 91 (83–96) | 60–75 | +16 |
+| strong · none · at ace level | 63 (51–74) | 88–95 | -25 |
 
 The simulator said "impossible" (no such fight), where the game as it is has one, for some or all of this boss's fights under: boss_one_fewer, boss_soft_pair, boss_spread_far, boss_spread_near, catch_earlier.
 
 | switch | cells counted | can be told | distance (calculated) | closed (calculated) | brought in | jumped past | thrown out |
 |---|---|---|---|---|---|---|---|
-| tm_move_more | 2 | 1 | 28 → 20 | 28% | 1 | 0 | 0 |
-| boss_plain | 2 | 1 | 28 → 22 | 19% | 1 | 0 | 0 |
+| boss_plain | 2 | 1 | 28 → 18 | 37% | 0 | 0 | 0 |
+| tm_move_more | 2 | 1 | 28 → 18 | 34% | 0 | 0 | 0 |
 | boss_no_items | 2 | 0 | 28 → 28 | 0% | 0 | 0 | 0 |
 | boss_own_first_two | 2 | 0 | 28 → 28 | 0% | 0 | 0 | 0 |
 | boss_sharp | 2 | 0 | 28 → 28 | 0% | 0 | 0 | 0 |
 | catch_later | 2 | 0 | 28 → 28 | 0% | 0 | 0 | 0 |
 | tms_later | 2 | 0 | 28 → 28 | 0% | 0 | 0 | 0 |
-| boss_no_relief | 2 | 2 | 28 → 42 | -49% | 1 | 0 | 0 |
+| boss_no_relief | 2 | 2 | 28 → 65 | -133% | 0 | 1 | 0 |
 
-| cell | tm_move_more | boss_plain | boss_no_items | boss_own_first_two |
+| cell | boss_plain | tm_move_more | boss_no_items | boss_own_first_two |
 |---|---|---|---|---|
-| strong · none · at ace level | **63 → 77, +13** | **63 → 80, +17** | 63 → 63, 0 | 63 → 63, 0 |
-| neutral · none · at ace level | 91 → 95, +4 | 91 → 98, +6 | 91 → 91, 0 | 91 → 91, 0 |
+| strong · none · at ace level | **63 → 80, +17** | **63 → 77, +13** | 63 → 63, 0 | 63 → 63, 0 |
 
 | cell | boss_sharp | catch_later | tms_later | boss_no_relief |
 |---|---|---|---|---|
 | strong · none · at ace level | 63 → 63, 0 | 63 → 63, 0 | 63 → 63, 0 | **63 → 33, -30** |
-| neutral · none · at ace level | 91 → 91, 0 | 91 → 91, 0 | 91 → 91, 0 | **91 → 68, -24** |
 
 ## Roxanne
 
@@ -116,86 +113,56 @@ The simulator said "impossible" (no such fight), where the game as it is has one
 
 ## Rival Rustboro
 
-Measured pooled cells: 27. Outside the band: 9. Too few fights to say: 18. Boss × type cells outside: 30.
+Measured pooled cells: 27. Outside the band: 3. Too few fights to say: 24. Boss × type cells outside: 19.
 
 | cell | rate | band | points |
 |---|---|---|---|
-| strong · full · at ace level | 88 (83–92) | 95–100 | -7 |
-| strong · full · 1-2 below | 84 (78–89) | 90–97 | -6 |
-| strong · full · 3-4 below | 61 (53–67) | 80–90 | -19 |
-| strong · none · at ace level | 95 (91–97) | 75–85 | +10 |
-| strong · none · 1-2 below | 86 (80–90) | 60–75 | +11 |
-| strong · none · 3-4 below | 66 (58–72) | 35–50 | +16 |
-| weak · none · at ace level | 70 (60–78) | 40–55 | +15 |
-| weak · none · 1-2 below | 57 (47–66) | 25–40 | +17 |
-| weak · none · 3-4 below | 25 (18–34) | 0–10 | +15 |
+| weak · full · at ace level | 85 (77–91) | 60–75 | +10 |
+| weak · full · 1-2 below | 75 (66–82) | 45–60 | +15 |
+| weak · full · 3-4 below | 52 (42–62) | 25–40 | +12 |
 
 The simulator said "impossible" (no such fight), where the game as it is has one, for some or all of this boss's fights under: boss_soft_pair.
 
 | switch | cells counted | can be told | distance (calculated) | closed (calculated) | brought in | jumped past | thrown out |
 |---|---|---|---|---|---|---|---|
-| boss_no_relief | 27 | 0 | 155 → 145 | 6% | 0 | 0 | 0 |
-| catch_earlier | 27 | 7 | 155 → 155 | 0% | 1 | 0 | 2 |
-| boss_no_items | 27 | 0 | 155 → 155 | 0% | 0 | 0 | 0 |
-| boss_own_first_two | 27 | 0 | 155 → 155 | 0% | 0 | 0 | 0 |
-| boss_plain | 27 | 0 | 155 → 155 | 0% | 0 | 0 | 0 |
-| tms_later | 27 | 0 | 155 → 159 | -2% | 0 | 0 | 0 |
-| boss_spread_near | 27 | 18 | 155 → 171 | -10% | 3 | 1 | 5 |
-| catch_later | 27 | 5 | 155 → 191 | -23% | 2 | 0 | 1 |
-| advice_one | 18 | 4 | 53 → 76 | -43% | 0 | 0 | 2 |
-| boss_spread_far | 27 | 14 | 155 → 241 | -55% | 3 | 0 | 4 |
-| tm_move_more | 27 | 14 | 155 → 271 | -75% | 3 | 0 | 2 |
-| boss_sharp | 27 | 27 | 155 → 288 | -85% | 8 | 2 | 10 |
-| advice_no_tm | 18 | 8 | 53 → 116 | -116% | 0 | 0 | 5 |
-| boss_one_fewer | 27 | 24 | 155 → 355 | -129% | 3 | 3 | 9 |
+| advice_one | 18 | 4 | 68 → 39 | 44% | 3 | 0 | 0 |
+| advice_no_tm | 18 | 8 | 68 → 43 | 37% | 4 | 1 | 1 |
+| catch_later | 27 | 5 | 81 → 81 | 1% | 3 | 0 | 0 |
+| boss_no_items | 27 | 0 | 81 → 81 | 0% | 0 | 0 | 0 |
+| boss_own_first_two | 27 | 0 | 81 → 81 | 0% | 0 | 0 | 0 |
+| boss_plain | 27 | 0 | 81 → 81 | 0% | 0 | 0 | 0 |
+| tms_later | 27 | 0 | 81 → 86 | -6% | 0 | 0 | 0 |
+| boss_no_relief | 27 | 0 | 81 → 87 | -6% | 0 | 0 | 0 |
+| catch_earlier | 27 | 7 | 81 → 96 | -17% | 2 | 0 | 4 |
+| tm_move_more | 27 | 14 | 81 → 128 | -57% | 6 | 0 | 4 |
+| boss_spread_far | 27 | 14 | 81 → 128 | -57% | 5 | 0 | 1 |
+| boss_spread_near | 27 | 18 | 81 → 146 | -79% | 4 | 1 | 9 |
+| boss_one_fewer | 27 | 24 | 81 → 251 | -208% | 0 | 6 | 11 |
+| boss_sharp | 27 | 27 | 81 → 341 | -320% | 3 | 5 | 13 |
 
-| cell | boss_no_relief | catch_earlier | boss_no_items | boss_own_first_two |
+| cell | advice_one | advice_no_tm | catch_later | boss_no_items |
 |---|---|---|---|---|
-| strong · full · at ace level | 88 → 90, +2 | 88 → 91, +2 | 88 → 88, 0 | 88 → 88, 0 |
-| strong · full · 1-2 below | 84 → 87, +3 | 84 → 82, -2 | 84 → 84, 0 | 84 → 84, 0 |
-| strong · full · 3-4 below | 61 → 61, +1 | 61 → 58, -2 | 61 → 61, 0 | 61 → 61, 0 |
-| strong · none · at ace level | 95 → 94, -1 | **95 → 86, -9** | 95 → 95, 0 | 95 → 95, 0 |
-| strong · none · 1-2 below | 86 → 83, -2 | **86 → 73, -12** | 86 → 86, 0 | 86 → 86, 0 |
-| strong · none · 3-4 below | 66 → 68, +2 | **66 → 53, -12** | 66 → 66, 0 | 66 → 66, 0 |
-| weak · none · at ace level | 70 → 67, -3 | 70 → 74, +4 | 70 → 70, 0 | 70 → 70, 0 |
-| weak · none · 1-2 below | 57 → 54, -3 | 57 → 55, -2 | 57 → 57, 0 | 57 → 57, 0 |
-| weak · none · 3-4 below | 25 → 23, -2 | 25 → 26, +1 | 25 → 25, 0 | 25 → 25, 0 |
+| weak · full · at ace level | 85 → 85, 0 | **85 → 74, -11** | 85 → 88, +3 | 85 → 85, 0 |
+| weak · full · 1-2 below | **75 → 62, -13** | **75 → 59, -16** | 75 → 77, +2 | 75 → 75, 0 |
+| weak · full · 3-4 below | **52 → 30, -22** | **52 → 31, -21** | **52 → 62, +10** | 52 → 52, 0 |
 
-| cell | boss_plain | tms_later | boss_spread_near | catch_later |
+| cell | boss_own_first_two | boss_plain | tms_later | boss_no_relief |
 |---|---|---|---|---|
-| strong · full · at ace level | 88 → 88, 0 | 88 → 89, +1 | 88 → 89, +1 | 88 → 91, +2 |
-| strong · full · 1-2 below | 84 → 84, 0 | 84 → 84, +1 | **84 → 72, -12** | 84 → 82, -2 |
-| strong · full · 3-4 below | 61 → 61, 0 | 61 → 61, +1 | **61 → 50, -11** | **61 → 67, +6** |
-| strong · none · at ace level | 95 → 95, 0 | 95 → 95, 0 | **95 → 87, -8** | 95 → 93, -2 |
-| strong · none · 1-2 below | 86 → 86, 0 | 86 → 85, -1 | **86 → 74, -12** | 86 → 82, -3 |
-| strong · none · 3-4 below | 66 → 66, 0 | 66 → 65, -1 | **66 → 53, -13** | 66 → 68, +3 |
-| weak · none · at ace level | 70 → 70, 0 | 70 → 71, +1 | **70 → 58, -12** | 70 → 73, +3 |
-| weak · none · 1-2 below | 57 → 57, 0 | 57 → 56, -1 | **57 → 44, -13** | 57 → 61, +4 |
-| weak · none · 3-4 below | 25 → 25, 0 | 25 → 26, +1 | 25 → 20, -5 | **25 → 38, +13** |
+| weak · full · at ace level | 85 → 85, 0 | 85 → 85, 0 | 85 → 85, 0 | 85 → 88, +3 |
+| weak · full · 1-2 below | 75 → 75, 0 | 75 → 75, 0 | 75 → 75, 0 | 75 → 75, 0 |
+| weak · full · 3-4 below | 52 → 52, 0 | 52 → 52, 0 | 52 → 51, -1 | 52 → 51, -1 |
 
-| cell | advice_one | boss_spread_far | tm_move_more | boss_sharp |
+| cell | catch_earlier | tm_move_more | boss_spread_far | boss_spread_near |
 |---|---|---|---|---|
-| strong · full · at ace level | 88 → 91, +2 | **88 → 95, +7** | 88 → 92, +4 | **88 → 78, -11** |
-| strong · full · 1-2 below | 84 → 86, +2 | **84 → 89, +6** | 84 → 84, 0 | **84 → 63, -21** |
-| strong · full · 3-4 below | **61 → 67, +6** | **61 → 75, +14** | **61 → 71, +11** | **61 → 29, -32** |
-| strong · none · at ace level |  | 95 → 94, -1 | 95 → 95, 0 | **95 → 77, -18** |
-| strong · none · 1-2 below |  | 86 → 90, +4 | **86 → 91, +6** | **86 → 67, -19** |
-| strong · none · 3-4 below |  | **66 → 74, +8** | **66 → 74, +9** | **66 → 43, -22** |
-| weak · none · at ace level |  | 70 → 74, +4 | **70 → 85, +15** | **70 → 47, -23** |
-| weak · none · 1-2 below |  | 57 → 64, +7 | 57 → 66, +9 | **57 → 34, -23** |
-| weak · none · 3-4 below |  | **25 → 37, +12** | **25 → 40, +15** | **25 → 14, -11** |
+| weak · full · at ace level | 85 → 86, +1 | 85 → 90, +5 | **85 → 95, +10** | 85 → 79, -6 |
+| weak · full · 1-2 below | 75 → 77, +2 | **75 → 85, +10** | **75 → 89, +14** | 75 → 69, -6 |
+| weak · full · 3-4 below | 52 → 52, 0 | 52 → 56, +4 | **52 → 66, +14** | **52 → 34, -18** |
 
-| cell | advice_no_tm | boss_one_fewer |
+| cell | boss_one_fewer | boss_sharp |
 |---|---|---|
-| strong · full · at ace level | **88 → 92, +4** | **88 → 97, +9** |
-| strong · full · 1-2 below | **84 → 75, -9** | **84 → 94, +10** |
-| strong · full · 3-4 below | 61 → 56, -5 | **61 → 81, +20** |
-| strong · none · at ace level |  | 95 → 97, +2 |
-| strong · none · 1-2 below |  | **86 → 94, +9** |
-| strong · none · 3-4 below |  | **66 → 91, +26** |
-| weak · none · at ace level |  | **70 → 80, +10** |
-| weak · none · 1-2 below |  | **57 → 71, +14** |
-| weak · none · 3-4 below |  | **25 → 49, +24** |
+| weak · full · at ace level | **85 → 98, +13** | **85 → 67, -18** |
+| weak · full · 1-2 below | **75 → 90, +15** | **75 → 55, -20** |
+| weak · full · 3-4 below | **52 → 72, +20** | **52 → 33, -19** |
 
 ## Brawly
 
@@ -331,51 +298,56 @@ Measured pooled cells: 27. Outside the band: 19. Too few fights to say: 7. Boss 
 
 ## Rival Route 110
 
-Measured pooled cells: 27. Outside the band: 22. Too few fights to say: 4. Boss × type cells outside: 86.
+Measured pooled cells: 27. Outside the band: 27. Too few fights to say: 0. Boss × type cells outside: 105.
 
 | cell | rate | band | points |
 |---|---|---|---|
-| strong · full · at ace level | 80 (70–87) | 95–100 | -15 |
-| strong · full · 1-2 below | 62 (52–72) | 90–97 | -28 |
-| strong · full · 3-4 below | 35 (25–46) | 80–90 | -45 |
+| strong · full · at ace level | 80 (70–87) | 88–95 | -8 |
+| strong · full · 1-2 below | 62 (52–72) | 80–90 | -18 |
+| strong · full · 3-4 below | 35 (25–46) | 65–80 | -30 |
 | strong · partial · at ace level | 80 (70–87) | 88–95 | -8 |
 | strong · partial · 1-2 below | 65 (54–75) | 80–90 | -15 |
 | strong · partial · 3-4 below | 35 (25–46) | 65–80 | -30 |
-| neutral · full · at ace level | 61 (53–67) | 88–95 | -27 |
-| neutral · full · 1-2 below | 37 (30–44) | 80–90 | -43 |
-| neutral · full · 3-4 below | 14 (10–20) | 65–80 | -51 |
+| strong · none · at ace level | 79 (69–86) | 88–95 | -9 |
+| strong · none · 1-2 below | 59 (48–69) | 80–90 | -21 |
+| strong · none · 3-4 below | 32 (23–43) | 65–80 | -32 |
+| neutral · full · at ace level | 61 (53–67) | 78–88 | -17 |
+| neutral · full · 1-2 below | 37 (30–44) | 68–80 | -31 |
+| neutral · full · 3-4 below | 14 (10–20) | 50–65 | -36 |
 | neutral · partial · at ace level | 62 (55–69) | 78–88 | -16 |
 | neutral · partial · 1-2 below | 38 (31–45) | 68–80 | -30 |
 | neutral · partial · 3-4 below | 13 (9–18) | 50–65 | -37 |
-| neutral · none · 1-2 below | 35 (28–42) | 45–60 | -10 |
-| neutral · none · 3-4 below | 12 (8–17) | 20–35 | -8 |
-| weak · full · at ace level | 45 (36–55) | 75–85 | -30 |
-| weak · full · 1-2 below | 17 (11–26) | 60–75 | -43 |
-| weak · full · 3-4 below | 3 (1–8) | 40–60 | -37 |
+| neutral · none · at ace level | 58 (50–65) | 78–88 | -20 |
+| neutral · none · 1-2 below | 35 (28–42) | 68–80 | -33 |
+| neutral · none · 3-4 below | 12 (8–17) | 50–65 | -38 |
+| weak · full · at ace level | 45 (36–55) | 60–75 | -15 |
+| weak · full · 1-2 below | 17 (11–26) | 45–60 | -28 |
+| weak · full · 3-4 below | 3 (1–8) | 25–40 | -22 |
 | weak · partial · at ace level | 30 (22–40) | 60–75 | -30 |
 | weak · partial · 1-2 below | 14 (9–22) | 45–60 | -31 |
 | weak · partial · 3-4 below | 1 (0–5) | 25–40 | -24 |
-| weak · none · at ace level | 23 (16–32) | 40–55 | -17 |
-| weak · none · 1-2 below | 15 (9–23) | 25–40 | -10 |
+| weak · none · at ace level | 23 (16–32) | 60–75 | -37 |
+| weak · none · 1-2 below | 15 (9–23) | 45–60 | -30 |
+| weak · none · 3-4 below | 0 (0–4) | 25–40 | -25 |
 
 The simulator said "impossible" (no such fight), where the game as it is has one, for some or all of this boss's fights under: boss_soft_pair.
 
 | switch | cells counted | can be told | distance (calculated) | closed (calculated) | brought in | jumped past | thrown out |
 |---|---|---|---|---|---|---|---|
-| boss_plain | 27 | 27 | 591 → 148 | 75% | 9 | 7 | 2 |
-| boss_one_fewer | 27 | 23 | 591 → 296 | 50% | 7 | 0 | 0 |
-| boss_spread_far | 27 | 24 | 591 → 357 | 40% | 5 | 0 | 0 |
-| tm_move_more | 27 | 14 | 591 → 433 | 27% | 4 | 0 | 0 |
-| boss_no_items | 27 | 12 | 591 → 477 | 19% | 1 | 0 | 0 |
-| catch_later | 27 | 3 | 591 → 564 | 5% | 0 | 0 | 0 |
-| boss_own_first_two | 27 | 0 | 591 → 591 | 0% | 0 | 0 | 0 |
-| advice_one | 18 | 3 | 540 → 560 | -4% | 0 | 0 | 0 |
-| tms_later | 27 | 4 | 591 → 614 | -4% | 0 | 0 | 0 |
-| boss_sharp | 27 | 0 | 591 → 623 | -5% | 0 | 0 | 0 |
-| advice_no_tm | 18 | 2 | 540 → 599 | -11% | 0 | 0 | 0 |
-| catch_earlier | 27 | 7 | 591 → 705 | -19% | 0 | 0 | 1 |
-| boss_no_relief | 27 | 9 | 591 → 726 | -23% | 0 | 0 | 0 |
-| boss_spread_near | 27 | 22 | 591 → 910 | -54% | 0 | 0 | 1 |
+| boss_plain | 27 | 27 | 673 → 43 | 94% | 18 | 3 | 0 |
+| boss_one_fewer | 27 | 23 | 673 → 309 | 54% | 2 | 0 | 0 |
+| boss_spread_far | 27 | 24 | 673 → 395 | 41% | 1 | 0 | 0 |
+| tm_move_more | 27 | 14 | 673 → 479 | 29% | 0 | 0 | 0 |
+| boss_no_items | 27 | 12 | 673 → 539 | 20% | 0 | 0 | 0 |
+| catch_later | 27 | 3 | 673 → 633 | 6% | 0 | 0 | 0 |
+| boss_own_first_two | 27 | 0 | 673 → 673 | 0% | 0 | 0 | 0 |
+| tms_later | 27 | 4 | 673 → 698 | -4% | 0 | 0 | 0 |
+| boss_sharp | 27 | 0 | 673 → 703 | -5% | 0 | 0 | 0 |
+| advice_one | 18 | 3 | 426 → 446 | -5% | 0 | 0 | 0 |
+| advice_no_tm | 18 | 2 | 426 → 485 | -14% | 0 | 0 | 0 |
+| catch_earlier | 27 | 7 | 673 → 787 | -17% | 0 | 0 | 0 |
+| boss_no_relief | 27 | 9 | 673 → 809 | -20% | 0 | 0 | 0 |
+| boss_spread_near | 27 | 22 | 673 → 992 | -47% | 0 | 0 | 0 |
 
 | cell | boss_plain | boss_one_fewer | boss_spread_far | tm_move_more |
 |---|---|---|---|---|
@@ -385,12 +357,16 @@ The simulator said "impossible" (no such fight), where the game as it is has one
 | strong · partial · at ace level | **80 → 94, +14** | 80 → 81, +1 | **80 → 85, +5** | 80 → 84, +4 |
 | strong · partial · 1-2 below | **65 → 82, +18** | 65 → 70, +5 | 65 → 71, +6 | 65 → 68, +2 |
 | strong · partial · 3-4 below | **35 → 65, +30** | **35 → 55, +20** | **35 → 48, +12** | 35 → 42, +8 |
+| strong · none · at ace level | **79 → 91, +12** | 79 → 86, +8 | 79 → 84, +5 | 79 → 82, +4 |
+| strong · none · 1-2 below | **59 → 80, +21** | **59 → 72, +14** | **59 → 71, +12** | **59 → 70, +11** |
+| strong · none · 3-4 below | **32 → 59, +26** | **32 → 48, +15** | **32 → 46, +14** | 32 → 41, +9 |
 | neutral · full · at ace level | **61 → 88, +27** | **61 → 74, +14** | **61 → 73, +12** | 61 → 67, +6 |
 | neutral · full · 1-2 below | **37 → 76, +38** | **37 → 54, +17** | **37 → 50, +13** | 37 → 42, +4 |
 | neutral · full · 3-4 below | **14 → 47, +33** | **14 → 28, +14** | **14 → 25, +11** | 14 → 17, +3 |
 | neutral · partial · at ace level | **62 → 87, +24** | **62 → 74, +12** | **62 → 68, +6** | 62 → 64, +2 |
 | neutral · partial · 1-2 below | **38 → 72, +34** | **38 → 52, +14** | **38 → 49, +11** | **38 → 45, +7** |
 | neutral · partial · 3-4 below | **13 → 42, +29** | **13 → 26, +13** | **13 → 24, +11** | **13 → 18, +5** |
+| neutral · none · at ace level | **58 → 89, +31** | **58 → 74, +16** | **58 → 73, +15** | **58 → 64, +6** |
 | neutral · none · 1-2 below | **35 → 74, +39** | **35 → 47, +12** | **35 → 48, +13** | **35 → 41, +6** |
 | neutral · none · 3-4 below | **12 → 41, +29** | **12 → 23, +11** | **12 → 19, +7** | **12 → 16, +4** |
 | weak · full · at ace level | **45 → 77, +32** | **45 → 62, +17** | **45 → 58, +13** | 45 → 51, +6 |
@@ -401,56 +377,67 @@ The simulator said "impossible" (no such fight), where the game as it is has one
 | weak · partial · 3-4 below | **1 → 20, +19** | 1 → 5, +4 | **1 → 5, +4** | **1 → 6, +5** |
 | weak · none · at ace level | **23 → 69, +46** | **23 → 47, +24** | **23 → 40, +17** | **23 → 42, +19** |
 | weak · none · 1-2 below | **15 → 49, +34** | **15 → 29, +14** | **15 → 24, +9** | **15 → 28, +13** |
+| weak · none · 3-4 below | **0 → 19, +19** | **0 → 7, +7** | 0 → 2, +2 | **0 → 7, +7** |
 
-| cell | boss_no_items | catch_later | boss_own_first_two | advice_one |
+| cell | boss_no_items | catch_later | boss_own_first_two | tms_later |
 |---|---|---|---|---|
-| strong · full · at ace level | 80 → 82, +2 | 80 → 84, +4 | 80 → 80, 0 | 80 → 81, +1 |
-| strong · full · 1-2 below | 62 → 65, +2 | 62 → 61, -1 | 62 → 62, 0 | 62 → 68, +5 |
-| strong · full · 3-4 below | **35 → 50, +15** | 35 → 38, +2 | 35 → 35, 0 | **35 → 45, +10** |
-| strong · partial · at ace level | 80 → 79, -1 | 80 → 81, +1 | 80 → 80, 0 | 80 → 84, +4 |
-| strong · partial · 1-2 below | 65 → 66, +1 | 65 → 58, -8 | 65 → 65, 0 | 65 → 64, -1 |
+| strong · full · at ace level | 80 → 82, +2 | 80 → 84, +4 | 80 → 80, 0 | 80 → 80, 0 |
+| strong · full · 1-2 below | 62 → 65, +2 | 62 → 61, -1 | 62 → 62, 0 | 62 → 60, -2 |
+| strong · full · 3-4 below | **35 → 50, +15** | 35 → 38, +2 | 35 → 35, 0 | 35 → 36, +1 |
+| strong · partial · at ace level | 80 → 79, -1 | 80 → 81, +1 | 80 → 80, 0 | 80 → 76, -4 |
+| strong · partial · 1-2 below | 65 → 66, +1 | 65 → 58, -8 | 65 → 65, 0 | **65 → 59, -6** |
 | strong · partial · 3-4 below | 35 → 39, +4 | 35 → 34, -1 | 35 → 35, 0 | 35 → 34, -1 |
-| neutral · full · at ace level | **61 → 68, +8** | 61 → 61, +1 | 61 → 61, 0 | 61 → 62, +2 |
-| neutral · full · 1-2 below | **37 → 45, +8** | 37 → 39, +2 | 37 → 37, 0 | 37 → 37, -1 |
-| neutral · full · 3-4 below | **14 → 23, +9** | 14 → 17, +3 | 14 → 14, 0 | 14 → 13, -1 |
-| neutral · partial · at ace level | **62 → 71, +9** | 62 → 60, -2 | 62 → 62, 0 | 62 → 61, -1 |
-| neutral · partial · 1-2 below | **38 → 48, +10** | 38 → 38, 0 | 38 → 38, 0 | 38 → 36, -2 |
-| neutral · partial · 3-4 below | **13 → 19, +6** | 13 → 14, +2 | 13 → 13, 0 | 13 → 11, -2 |
-| neutral · none · 1-2 below | **35 → 42, +7** | 35 → 37, +2 | 35 → 35, 0 |  |
-| neutral · none · 3-4 below | **12 → 18, +6** | 12 → 14, +2 | 12 → 12, 0 |  |
-| weak · full · at ace level | 45 → 49, +4 | 45 → 50, +5 | 45 → 45, 0 | **45 → 27, -18** |
-| weak · full · 1-2 below | 17 → 22, +5 | 17 → 20, +3 | 17 → 17, 0 | 17 → 10, -7 |
-| weak · full · 3-4 below | 3 → 5, +2 | 3 → 2, -1 | 3 → 3, 0 | 3 → 1, -2 |
-| weak · partial · at ace level | 30 → 33, +3 | 30 → 29, -1 | 30 → 30, 0 | **30 → 25, -5** |
-| weak · partial · 1-2 below | 14 → 14, 0 | 14 → 15, +1 | 14 → 14, 0 | 14 → 14, 0 |
-| weak · partial · 3-4 below | 1 → 3, +2 | **1 → 5, +4** | 1 → 1, 0 | 1 → 0, -1 |
-| weak · none · at ace level | **23 → 34, +11** | **23 → 31, +8** | 23 → 23, 0 |  |
-| weak · none · 1-2 below | 15 → 13, -2 | 15 → 15, 0 | 15 → 15, 0 |  |
+| strong · none · at ace level | 79 → 80, +1 | 79 → 84, +5 | 79 → 79, 0 | 79 → 75, -4 |
+| strong · none · 1-2 below | 59 → 58, -1 | 59 → 56, -2 | 59 → 59, 0 | **59 → 50, -9** |
+| strong · none · 3-4 below | 32 → 39, +6 | 32 → 39, +6 | 32 → 32, 0 | **32 → 28, -5** |
+| neutral · full · at ace level | **61 → 68, +8** | 61 → 61, +1 | 61 → 61, 0 | 61 → 64, +3 |
+| neutral · full · 1-2 below | **37 → 45, +8** | 37 → 39, +2 | 37 → 37, 0 | 37 → 39, +2 |
+| neutral · full · 3-4 below | **14 → 23, +9** | 14 → 17, +3 | 14 → 14, 0 | 14 → 14, 0 |
+| neutral · partial · at ace level | **62 → 71, +9** | 62 → 60, -2 | 62 → 62, 0 | 62 → 62, 0 |
+| neutral · partial · 1-2 below | **38 → 48, +10** | 38 → 38, 0 | 38 → 38, 0 | 38 → 40, +2 |
+| neutral · partial · 3-4 below | **13 → 19, +6** | 13 → 14, +2 | 13 → 13, 0 | 13 → 14, +2 |
+| neutral · none · at ace level | **58 → 70, +12** | 58 → 58, +1 | 58 → 58, 0 | 58 → 61, +3 |
+| neutral · none · 1-2 below | **35 → 42, +7** | 35 → 37, +2 | 35 → 35, 0 | 35 → 34, -1 |
+| neutral · none · 3-4 below | **12 → 18, +6** | 12 → 14, +2 | 12 → 12, 0 | 12 → 12, 0 |
+| weak · full · at ace level | 45 → 49, +4 | 45 → 50, +5 | 45 → 45, 0 | 45 → 42, -3 |
+| weak · full · 1-2 below | 17 → 22, +5 | 17 → 20, +3 | 17 → 17, 0 | 17 → 17, 0 |
+| weak · full · 3-4 below | 3 → 5, +2 | 3 → 2, -1 | 3 → 3, 0 | 3 → 3, 0 |
+| weak · partial · at ace level | 30 → 33, +3 | 30 → 29, -1 | 30 → 30, 0 | **30 → 24, -6** |
+| weak · partial · 1-2 below | 14 → 14, 0 | 14 → 15, +1 | 14 → 14, 0 | 14 → 13, -1 |
+| weak · partial · 3-4 below | 1 → 3, +2 | **1 → 5, +4** | 1 → 1, 0 | 1 → 2, +1 |
+| weak · none · at ace level | **23 → 34, +11** | **23 → 31, +8** | 23 → 23, 0 | 23 → 23, 0 |
+| weak · none · 1-2 below | 15 → 13, -2 | 15 → 15, 0 | 15 → 15, 0 | 15 → 16, +1 |
+| weak · none · 3-4 below | **0 → 4, +4** | **0 → 4, +4** | 0 → 0, 0 | 0 → 1, +1 |
 
-| cell | tms_later | boss_sharp | advice_no_tm | catch_earlier |
+| cell | boss_sharp | advice_one | advice_no_tm | catch_earlier |
 |---|---|---|---|---|
-| strong · full · at ace level | 80 → 80, 0 | 80 → 79, -1 | 80 → 75, -5 | 80 → 72, -8 |
-| strong · full · 1-2 below | 62 → 60, -2 | 62 → 58, -5 | 62 → 59, -4 | 62 → 56, -6 |
-| strong · full · 3-4 below | 35 → 36, +1 | 35 → 40, +5 | **35 → 25, -10** | 35 → 31, -4 |
-| strong · partial · at ace level | 80 → 76, -4 | 80 → 74, -6 | 80 → 80, 0 | **80 → 70, -10** |
-| strong · partial · 1-2 below | **65 → 59, -6** | 65 → 60, -5 | 65 → 62, -2 | **65 → 45, -20** |
-| strong · partial · 3-4 below | 35 → 34, -1 | 35 → 35, 0 | 35 → 32, -2 | **35 → 21, -14** |
-| neutral · full · at ace level | 61 → 64, +3 | 61 → 60, -1 | 61 → 61, +1 | 61 → 54, -6 |
-| neutral · full · 1-2 below | 37 → 39, +2 | 37 → 41, +3 | 37 → 36, -1 | 37 → 38, +1 |
-| neutral · full · 3-4 below | 14 → 14, 0 | 14 → 12, -2 | 14 → 11, -3 | 14 → 16, +2 |
-| neutral · partial · at ace level | 62 → 62, 0 | 62 → 58, -4 | 62 → 59, -3 | 62 → 57, -6 |
-| neutral · partial · 1-2 below | 38 → 40, +2 | 38 → 37, -1 | 38 → 38, 0 | 38 → 34, -3 |
-| neutral · partial · 3-4 below | 13 → 14, +2 | 13 → 11, -2 | 13 → 12, -1 | 13 → 13, 0 |
-| neutral · none · 1-2 below | 35 → 34, -1 | 35 → 35, 0 |  | 35 → 33, -2 |
-| neutral · none · 3-4 below | 12 → 12, 0 | 12 → 8, -3 |  | **12 → 8, -4** |
-| weak · full · at ace level | 45 → 42, -3 | 45 → 39, -6 | **45 → 30, -15** | 45 → 44, -1 |
-| weak · full · 1-2 below | 17 → 17, 0 | 17 → 16, -1 | 17 → 11, -6 | 17 → 16, -1 |
-| weak · full · 3-4 below | 3 → 3, 0 | 3 → 6, +3 | 3 → 1, -2 | 3 → 6, +3 |
-| weak · partial · at ace level | **30 → 24, -6** | 30 → 28, -2 | 30 → 26, -4 | 30 → 31, +1 |
-| weak · partial · 1-2 below | 14 → 13, -1 | 14 → 12, -2 | 14 → 14, 0 | 14 → 14, 0 |
-| weak · partial · 3-4 below | 1 → 2, +1 | 1 → 2, +1 | 1 → 0, -1 | 1 → 3, +2 |
-| weak · none · at ace level | 23 → 23, 0 | 23 → 29, +6 |  | 23 → 28, +5 |
-| weak · none · 1-2 below | 15 → 16, +1 | 15 → 12, -3 |  | 15 → 12, -3 |
+| strong · full · at ace level | 80 → 79, -1 | 80 → 81, +1 | 80 → 75, -5 | 80 → 72, -8 |
+| strong · full · 1-2 below | 62 → 58, -5 | 62 → 68, +5 | 62 → 59, -4 | 62 → 56, -6 |
+| strong · full · 3-4 below | 35 → 40, +5 | **35 → 45, +10** | **35 → 25, -10** | 35 → 31, -4 |
+| strong · partial · at ace level | 80 → 74, -6 | 80 → 84, +4 | 80 → 80, 0 | **80 → 70, -10** |
+| strong · partial · 1-2 below | 65 → 60, -5 | 65 → 64, -1 | 65 → 62, -2 | **65 → 45, -20** |
+| strong · partial · 3-4 below | 35 → 35, 0 | 35 → 34, -1 | 35 → 32, -2 | **35 → 21, -14** |
+| strong · none · at ace level | 79 → 79, 0 |  |  | **79 → 66, -12** |
+| strong · none · 1-2 below | 59 → 58, -1 |  |  | **59 → 44, -15** |
+| strong · none · 3-4 below | 32 → 28, -5 |  |  | **32 → 19, -14** |
+| neutral · full · at ace level | 61 → 60, -1 | 61 → 62, +2 | 61 → 61, +1 | 61 → 54, -6 |
+| neutral · full · 1-2 below | 37 → 41, +3 | 37 → 37, -1 | 37 → 36, -1 | 37 → 38, +1 |
+| neutral · full · 3-4 below | 14 → 12, -2 | 14 → 13, -1 | 14 → 11, -3 | 14 → 16, +2 |
+| neutral · partial · at ace level | 62 → 58, -4 | 62 → 61, -1 | 62 → 59, -3 | 62 → 57, -6 |
+| neutral · partial · 1-2 below | 38 → 37, -1 | 38 → 36, -2 | 38 → 38, 0 | 38 → 34, -3 |
+| neutral · partial · 3-4 below | 13 → 11, -2 | 13 → 11, -2 | 13 → 12, -1 | 13 → 13, 0 |
+| neutral · none · at ace level | 58 → 58, 0 |  |  | 58 → 54, -3 |
+| neutral · none · 1-2 below | 35 → 35, 0 |  |  | 35 → 33, -2 |
+| neutral · none · 3-4 below | 12 → 8, -3 |  |  | **12 → 8, -4** |
+| weak · full · at ace level | 45 → 39, -6 | **45 → 27, -18** | **45 → 30, -15** | 45 → 44, -1 |
+| weak · full · 1-2 below | 17 → 16, -1 | 17 → 10, -7 | 17 → 11, -6 | 17 → 16, -1 |
+| weak · full · 3-4 below | 3 → 6, +3 | 3 → 1, -2 | 3 → 1, -2 | 3 → 6, +3 |
+| weak · partial · at ace level | 30 → 28, -2 | **30 → 25, -5** | 30 → 26, -4 | 30 → 31, +1 |
+| weak · partial · 1-2 below | 14 → 12, -2 | 14 → 14, 0 | 14 → 14, 0 | 14 → 14, 0 |
+| weak · partial · 3-4 below | 1 → 2, +1 | 1 → 0, -1 | 1 → 0, -1 | 1 → 3, +2 |
+| weak · none · at ace level | 23 → 29, +6 |  |  | 23 → 28, +5 |
+| weak · none · 1-2 below | 15 → 12, -3 |  |  | 15 → 12, -3 |
+| weak · none · 3-4 below | 0 → 1, +1 |  |  | 0 → 3, +3 |
 
 | cell | boss_no_relief | boss_spread_near |
 |---|---|---|
@@ -460,12 +447,16 @@ The simulator said "impossible" (no such fight), where the game as it is has one
 | strong · partial · at ace level | 80 → 72, -8 | **80 → 65, -15** |
 | strong · partial · 1-2 below | 65 → 61, -4 | **65 → 50, -15** |
 | strong · partial · 3-4 below | 35 → 34, -1 | **35 → 19, -16** |
+| strong · none · at ace level | 79 → 71, -8 | **79 → 62, -16** |
+| strong · none · 1-2 below | 59 → 56, -2 | **59 → 42, -16** |
+| strong · none · 3-4 below | 32 → 29, -4 | **32 → 16, -16** |
 | neutral · full · at ace level | **61 → 44, -17** | **61 → 43, -17** |
 | neutral · full · 1-2 below | **37 → 29, -8** | **37 → 21, -16** |
 | neutral · full · 3-4 below | **14 → 7, -7** | **14 → 4, -9** |
 | neutral · partial · at ace level | **62 → 46, -16** | **62 → 47, -16** |
 | neutral · partial · 1-2 below | **38 → 27, -11** | **38 → 21, -17** |
 | neutral · partial · 3-4 below | **13 → 8, -4** | **13 → 3, -9** |
+| neutral · none · at ace level | **58 → 42, -16** | **58 → 39, -18** |
 | neutral · none · 1-2 below | **35 → 21, -14** | **35 → 20, -15** |
 | neutral · none · 3-4 below | 12 → 8, -3 | **12 → 3, -9** |
 | weak · full · at ace level | 45 → 48, +3 | **45 → 23, -22** |
@@ -476,109 +467,70 @@ The simulator said "impossible" (no such fight), where the game as it is has one
 | weak · partial · 3-4 below | 1 → 3, +2 | 1 → 3, +2 |
 | weak · none · at ace level | 23 → 27, +4 | 23 → 17, -6 |
 | weak · none · 1-2 below | 15 → 11, -4 | **15 → 7, -8** |
+| weak · none · 3-4 below | 0 → 2, +2 | 0 → 3, +3 |
 
 ## Wally Mauville
 
-Measured pooled cells: 27. Outside the band: 13. Too few fights to say: 14. Boss × type cells outside: 46.
+Measured pooled cells: 27. Outside the band: 5. Too few fights to say: 22. Boss × type cells outside: 25.
 
 | cell | rate | band | points |
 |---|---|---|---|
-| strong · full · 1-2 below | 82 (75–87) | 90–97 | -8 |
-| strong · full · 3-4 below | 57 (49–64) | 80–90 | -23 |
+| strong · full · 3-4 below | 57 (49–64) | 65–80 | -8 |
 | strong · partial · 3-4 below | 58 (50–65) | 65–80 | -7 |
-| strong · none · at ace level | 97 (93–98) | 75–85 | +12 |
-| strong · none · 1-2 below | 91 (85–94) | 60–75 | +16 |
-| strong · none · 3-4 below | 63 (56–70) | 35–50 | +13 |
-| neutral · full · 3-4 below | 49 (38–60) | 65–80 | -16 |
-| neutral · none · at ace level | 86 (77–92) | 60–75 | +11 |
-| neutral · none · 1-2 below | 79 (69–86) | 45–60 | +19 |
-| weak · full · at ace level | 56 (46–65) | 75–85 | -19 |
-| weak · full · 1-2 below | 43 (34–53) | 60–75 | -17 |
-| weak · full · 3-4 below | 18 (12–27) | 40–60 | -22 |
 | weak · partial · 3-4 below | 16 (10–24) | 25–40 | -9 |
+| weak · none · 1-2 below | 34 (25–44) | 45–60 | -11 |
+| weak · none · 3-4 below | 11 (6–19) | 25–40 | -14 |
 
 The simulator said "impossible" (no such fight), where the game as it is has one, for some or all of this boss's fights under: boss_soft_pair.
 
 | switch | cells counted | can be told | distance (calculated) | closed (calculated) | brought in | jumped past | thrown out |
 |---|---|---|---|---|---|---|---|
-| catch_later | 27 | 3 | 237 → 215 | 9% | 1 | 0 | 0 |
-| advice_one | 18 | 2 | 155 → 141 | 9% | 1 | 0 | 0 |
-| tm_move_more | 27 | 6 | 237 → 224 | 6% | 2 | 0 | 1 |
-| boss_sharp | 27 | 2 | 237 → 228 | 4% | 0 | 0 | 0 |
-| boss_no_items | 27 | 4 | 237 → 228 | 4% | 1 | 0 | 0 |
-| tms_later | 27 | 1 | 237 → 230 | 3% | 1 | 0 | 0 |
-| boss_no_relief | 27 | 1 | 237 → 234 | 1% | 0 | 0 | 1 |
-| boss_own_first_two | 27 | 0 | 237 → 237 | 0% | 0 | 0 | 0 |
-| catch_earlier | 27 | 8 | 237 → 239 | -1% | 3 | 1 | 1 |
-| boss_spread_far | 27 | 20 | 237 → 253 | -7% | 4 | 2 | 3 |
-| boss_one_fewer | 27 | 24 | 237 → 256 | -8% | 6 | 1 | 4 |
-| advice_no_tm | 18 | 2 | 155 → 180 | -16% | 0 | 0 | 0 |
-| boss_spread_near | 27 | 22 | 237 → 314 | -32% | 7 | 1 | 1 |
-| boss_plain | 27 | 27 | 237 → 338 | -43% | 6 | 7 | 4 |
+| tm_move_more | 27 | 6 | 118 → 82 | 31% | 3 | 0 | 1 |
+| catch_later | 27 | 3 | 118 → 104 | 12% | 2 | 0 | 0 |
+| boss_no_items | 27 | 4 | 118 → 106 | 10% | 2 | 0 | 0 |
+| boss_no_relief | 27 | 1 | 118 → 110 | 7% | 0 | 0 | 0 |
+| tms_later | 27 | 1 | 118 → 111 | 6% | 1 | 0 | 0 |
+| boss_own_first_two | 27 | 0 | 118 → 118 | 0% | 0 | 0 | 0 |
+| boss_spread_far | 27 | 20 | 118 → 122 | -4% | 5 | 3 | 6 |
+| boss_one_fewer | 27 | 24 | 118 → 123 | -4% | 9 | 2 | 6 |
+| advice_one | 18 | 2 | 77 → 81 | -5% | 0 | 0 | 1 |
+| boss_sharp | 27 | 2 | 118 → 128 | -9% | 1 | 0 | 0 |
+| advice_no_tm | 18 | 2 | 77 → 103 | -34% | 0 | 0 | 0 |
+| catch_earlier | 27 | 8 | 118 → 187 | -59% | 0 | 3 | 3 |
+| boss_plain | 27 | 27 | 118 → 210 | -78% | 1 | 14 | 6 |
+| boss_spread_near | 27 | 22 | 118 → 324 | -175% | 2 | 3 | 5 |
 
-| cell | catch_later | advice_one | tm_move_more | boss_sharp |
+| cell | tm_move_more | catch_later | boss_no_items | boss_no_relief |
 |---|---|---|---|---|
-| strong · full · 1-2 below | 82 → 82, +1 | **82 → 87, +5** | **82 → 87, +6** | 82 → 82, 0 |
-| strong · full · 3-4 below | 57 → 58, +2 | 57 → 62, +5 | 57 → 63, +6 | 57 → 57, +1 |
-| strong · partial · 3-4 below | 58 → 54, -4 | 58 → 59, +2 | **58 → 67, +9** | 58 → 57, -1 |
-| strong · none · at ace level | 97 → 94, -2 |  | 97 → 98, +1 | **97 → 94, -2** |
-| strong · none · 1-2 below | **91 → 83, -7** |  | 91 → 91, +1 | 91 → 87, -3 |
-| strong · none · 3-4 below | 63 → 58, -6 |  | **63 → 71, +7** | 63 → 62, -1 |
-| neutral · full · 3-4 below | 49 → 55, +6 | 49 → 55, +6 | 49 → 56, +8 | 49 → 48, -1 |
-| neutral · none · at ace level | 86 → 90, +4 |  | **86 → 94, +8** | 86 → 84, -2 |
-| neutral · none · 1-2 below | 79 → 79, 0 |  | 79 → 76, -2 | 79 → 71, -8 |
-| weak · full · at ace level | 56 → 62, +6 | 56 → 52, -4 | 56 → 64, +8 | 56 → 57, +1 |
-| weak · full · 1-2 below | 43 → 42, -1 | 43 → 37, -6 | 43 → 41, -2 | 43 → 37, -6 |
-| weak · full · 3-4 below | 18 → 21, +3 | 18 → 16, -2 | 18 → 21, +3 | 18 → 18, 0 |
-| weak · partial · 3-4 below | 16 → 17, +1 | 16 → 15, -1 | 16 → 18, +2 | 16 → 13, -3 |
+| strong · full · 3-4 below | 57 → 63, +6 | 57 → 58, +2 | **57 → 66, +9** | 57 → 58, +1 |
+| strong · partial · 3-4 below | **58 → 67, +9** | 58 → 54, -4 | 58 → 58, +1 | 58 → 59, +2 |
+| weak · partial · 3-4 below | 16 → 18, +2 | 16 → 17, +1 | 16 → 16, 0 | 16 → 16, 0 |
+| weak · none · 1-2 below | **34 → 43, +9** | 34 → 37, +3 | 34 → 37, +3 | 34 → 35, +1 |
+| weak · none · 3-4 below | 11 → 16, +5 | 11 → 16, +5 | 11 → 15, +4 | 11 → 11, 0 |
 
-| cell | boss_no_items | tms_later | boss_no_relief | boss_own_first_two |
+| cell | tms_later | boss_own_first_two | boss_spread_far | boss_one_fewer |
 |---|---|---|---|---|
-| strong · full · 1-2 below | **82 → 87, +6** | 82 → 83, +1 | 82 → 82, +1 | 82 → 82, 0 |
-| strong · full · 3-4 below | **57 → 66, +9** | 57 → 57, +1 | 57 → 58, +1 | 57 → 57, 0 |
-| strong · partial · 3-4 below | 58 → 58, +1 | 58 → 59, +1 | 58 → 59, +2 | 58 → 58, 0 |
-| strong · none · at ace level | **97 → 99, +3** | 97 → 95, -2 | 97 → 97, 0 | 97 → 97, 0 |
-| strong · none · 1-2 below | 91 → 93, +2 | 91 → 90, -1 | 91 → 91, 0 | 91 → 91, 0 |
-| strong · none · 3-4 below | 63 → 66, +3 | 63 → 62, -2 | 63 → 63, -1 | 63 → 63, 0 |
-| neutral · full · 3-4 below | 49 → 55, +6 | 49 → 50, +1 | 49 → 49, 0 | 49 → 49, 0 |
-| neutral · none · at ace level | 86 → 92, +6 | 86 → 85, -1 | 86 → 86, 0 | 86 → 86, 0 |
-| neutral · none · 1-2 below | 79 → 76, -2 | 79 → 76, -2 | 79 → 79, 0 | 79 → 79, 0 |
-| weak · full · at ace level | 56 → 58, +2 | 56 → 57, +1 | 56 → 54, -2 | 56 → 56, 0 |
-| weak · full · 1-2 below | 43 → 44, +1 | 43 → 40, -3 | 43 → 43, 0 | 43 → 43, 0 |
-| weak · full · 3-4 below | 18 → 20, +2 | 18 → 16, -2 | 18 → 18, 0 | 18 → 18, 0 |
-| weak · partial · 3-4 below | 16 → 16, 0 | 16 → 17, +1 | 16 → 16, 0 | 16 → 16, 0 |
+| strong · full · 3-4 below | 57 → 57, +1 | 57 → 57, 0 | **57 → 79, +22** | **57 → 79, +22** |
+| strong · partial · 3-4 below | 58 → 59, +1 | 58 → 58, 0 | **58 → 79, +22** | **58 → 80, +22** |
+| weak · partial · 3-4 below | 16 → 17, +1 | 16 → 16, 0 | 16 → 20, +4 | 16 → 22, +6 |
+| weak · none · 1-2 below | 34 → 35, +1 | 34 → 34, 0 | **34 → 43, +9** | **34 → 45, +11** |
+| weak · none · 3-4 below | 11 → 11, 0 | 11 → 11, 0 | **11 → 18, +7** | **11 → 19, +8** |
 
-| cell | catch_earlier | boss_spread_far | boss_one_fewer | advice_no_tm |
+| cell | advice_one | boss_sharp | advice_no_tm | catch_earlier |
 |---|---|---|---|---|
-| strong · full · 1-2 below | **82 → 70, -12** | **82 → 93, +11** | **82 → 94, +13** | 82 → 83, +1 |
-| strong · full · 3-4 below | 57 → 53, -4 | **57 → 79, +22** | **57 → 79, +22** | 57 → 59, +2 |
-| strong · partial · 3-4 below | **58 → 50, -8** | **58 → 79, +22** | **58 → 80, +22** | 58 → 59, +1 |
-| strong · none · at ace level | **97 → 83, -14** | **97 → 100, +3** | **97 → 99, +2** |  |
-| strong · none · 1-2 below | **91 → 72, -19** | **91 → 96, +6** | **91 → 96, +6** |  |
-| strong · none · 3-4 below | **63 → 47, -16** | **63 → 82, +18** | **63 → 83, +20** |  |
-| neutral · full · 3-4 below | 49 → 49, 0 | **49 → 68, +19** | **49 → 69, +20** | 49 → 44, -5 |
-| neutral · none · at ace level | 86 → 91, +5 | **86 → 96, +10** | **86 → 98, +11** |  |
-| neutral · none · 1-2 below | 79 → 81, +2 | **79 → 92, +14** | **79 → 89, +10** |  |
-| weak · full · at ace level | 56 → 61, +5 | **56 → 67, +11** | **56 → 70, +14** | **56 → 48, -8** |
-| weak · full · 1-2 below | 43 → 38, -5 | 43 → 48, +5 | 43 → 45, +2 | **43 → 34, -9** |
-| weak · full · 3-4 below | 18 → 14, -4 | 18 → 21, +3 | **18 → 27, +9** | 18 → 19, +1 |
-| weak · partial · 3-4 below | 16 → 17, +1 | 16 → 20, +4 | 16 → 22, +6 | 16 → 15, -1 |
+| strong · full · 3-4 below | 57 → 62, +5 | 57 → 57, +1 | 57 → 59, +2 | 57 → 53, -4 |
+| strong · partial · 3-4 below | 58 → 59, +2 | 58 → 57, -1 | 58 → 59, +1 | **58 → 50, -8** |
+| weak · partial · 3-4 below | 16 → 15, -1 | 16 → 13, -3 | 16 → 15, -1 | 16 → 17, +1 |
+| weak · none · 1-2 below |  | 34 → 34, 0 |  | 34 → 37, +3 |
+| weak · none · 3-4 below |  | 11 → 14, +3 |  | 11 → 12, +1 |
 
-| cell | boss_spread_near | boss_plain |
+| cell | boss_plain | boss_spread_near |
 |---|---|---|
-| strong · full · 1-2 below | **82 → 70, -12** | **82 → 93, +12** |
-| strong · full · 3-4 below | **57 → 43, -13** | **57 → 83, +26** |
-| strong · partial · 3-4 below | **58 → 38, -19** | **58 → 86, +28** |
-| strong · none · at ace level | **97 → 84, -13** | **97 → 100, +3** |
-| strong · none · 1-2 below | **91 → 71, -20** | **91 → 98, +7** |
-| strong · none · 3-4 below | **63 → 44, -19** | **63 → 90, +27** |
-| neutral · full · 3-4 below | **49 → 32, -16** | **49 → 71, +22** |
-| neutral · none · at ace level | **86 → 76, -10** | **86 → 98, +11** |
-| neutral · none · 1-2 below | **79 → 60, -19** | **79 → 90, +11** |
-| weak · full · at ace level | **56 → 42, -14** | **56 → 87, +31** |
-| weak · full · 1-2 below | **43 → 29, -14** | **43 → 66, +23** |
-| weak · full · 3-4 below | 18 → 12, -6 | **18 → 42, +24** |
-| weak · partial · 3-4 below | 16 → 11, -5 | **16 → 45, +29** |
+| strong · full · 3-4 below | **57 → 83, +26** | **57 → 43, -13** |
+| strong · partial · 3-4 below | **58 → 86, +28** | **58 → 38, -19** |
+| weak · partial · 3-4 below | **16 → 45, +29** | 16 → 11, -5 |
+| weak · none · 1-2 below | **34 → 69, +35** | **34 → 28, -6** |
+| weak · none · 3-4 below | **11 → 32, +21** | 11 → 10, -1 |
 
 ## Wattson
 
@@ -813,136 +765,156 @@ Measured pooled cells: 27. Outside the band: 9. Too few fights to say: 17. Boss 
 
 ## Rival Route 119
 
-Measured pooled cells: 27. Outside the band: 19. Too few fights to say: 8. Boss × type cells outside: 69.
+Measured pooled cells: 27. Outside the band: 23. Too few fights to say: 4. Boss × type cells outside: 76.
 
 | cell | rate | band | points |
 |---|---|---|---|
-| strong · full · at ace level | 78 (67–85) | 95–100 | -18 |
-| strong · full · 1-2 below | 72 (62–81) | 90–97 | -18 |
-| strong · full · 3-4 below | 39 (29–50) | 80–90 | -41 |
+| strong · full · at ace level | 78 (67–85) | 88–95 | -10 |
+| strong · full · 3-4 below | 39 (29–50) | 65–80 | -26 |
 | strong · partial · at ace level | 80 (70–87) | 88–95 | -8 |
 | strong · partial · 3-4 below | 48 (37–58) | 65–80 | -18 |
-| neutral · full · at ace level | 58 (51–64) | 88–95 | -30 |
-| neutral · full · 1-2 below | 46 (39–53) | 80–90 | -34 |
-| neutral · full · 3-4 below | 20 (15–27) | 65–80 | -44 |
+| strong · none · at ace level | 76 (66–84) | 88–95 | -12 |
+| strong · none · 3-4 below | 52 (42–63) | 65–80 | -12 |
+| neutral · full · at ace level | 58 (51–64) | 78–88 | -20 |
+| neutral · full · 1-2 below | 46 (39–53) | 68–80 | -22 |
+| neutral · full · 3-4 below | 20 (15–27) | 50–65 | -30 |
 | neutral · partial · at ace level | 60 (53–67) | 78–88 | -18 |
 | neutral · partial · 1-2 below | 38 (32–45) | 68–80 | -30 |
 | neutral · partial · 3-4 below | 18 (14–24) | 50–65 | -32 |
-| neutral · none · 1-2 below | 37 (31–44) | 45–60 | -8 |
-| weak · full · at ace level | 54 (43–64) | 75–85 | -21 |
-| weak · full · 1-2 below | 28 (19–38) | 60–75 | -32 |
-| weak · full · 3-4 below | 15 (9–24) | 40–60 | -25 |
+| neutral · none · at ace level | 58 (51–65) | 78–88 | -20 |
+| neutral · none · 1-2 below | 37 (31–44) | 68–80 | -31 |
+| neutral · none · 3-4 below | 21 (16–27) | 50–65 | -29 |
+| weak · full · 1-2 below | 28 (19–38) | 45–60 | -18 |
+| weak · full · 3-4 below | 15 (9–24) | 25–40 | -10 |
 | weak · partial · at ace level | 39 (29–50) | 60–75 | -21 |
 | weak · partial · 1-2 below | 20 (13–30) | 45–60 | -25 |
 | weak · partial · 3-4 below | 12 (7–22) | 25–40 | -12 |
-| weak · none · 1-2 below | 15 (9–24) | 25–40 | -10 |
+| weak · none · at ace level | 30 (21–41) | 60–75 | -30 |
+| weak · none · 1-2 below | 15 (9–24) | 45–60 | -30 |
+| weak · none · 3-4 below | 6 (3–14) | 25–40 | -19 |
 
 The simulator said "impossible" (no such fight), where the game as it is has one, for some or all of this boss's fights under: boss_soft_pair.
 
 | switch | cells counted | can be told | distance (calculated) | closed (calculated) | brought in | jumped past | thrown out |
 |---|---|---|---|---|---|---|---|
-| boss_one_fewer | 27 | 26 | 468 → 180 | 62% | 7 | 2 | 2 |
-| boss_spread_far | 27 | 20 | 468 → 213 | 55% | 6 | 1 | 1 |
-| boss_plain | 27 | 27 | 468 → 248 | 47% | 9 | 12 | 3 |
-| boss_no_items | 27 | 15 | 468 → 316 | 32% | 3 | 0 | 1 |
-| tm_move_more | 27 | 10 | 468 → 346 | 26% | 2 | 0 | 1 |
-| catch_later | 27 | 2 | 468 → 447 | 4% | 0 | 0 | 0 |
-| boss_own_first_two | 27 | 0 | 468 → 468 | 0% | 0 | 0 | 0 |
-| tms_later | 27 | 2 | 468 → 469 | -0% | 0 | 0 | 0 |
-| boss_no_relief | 27 | 4 | 468 → 480 | -3% | 0 | 0 | 1 |
-| catch_earlier | 27 | 3 | 468 → 486 | -4% | 1 | 0 | 1 |
-| boss_sharp | 27 | 2 | 468 → 498 | -6% | 0 | 0 | 0 |
-| advice_one | 18 | 4 | 432 → 460 | -7% | 1 | 0 | 0 |
-| advice_no_tm | 18 | 3 | 432 → 488 | -13% | 0 | 0 | 0 |
-| boss_spread_near | 27 | 24 | 468 → 851 | -82% | 0 | 2 | 2 |
+| boss_one_fewer | 27 | 26 | 502 → 92 | 82% | 11 | 1 | 0 |
+| boss_plain | 27 | 27 | 502 → 123 | 75% | 6 | 21 | 0 |
+| boss_spread_far | 27 | 20 | 502 → 174 | 65% | 6 | 0 | 0 |
+| boss_no_items | 27 | 15 | 502 → 278 | 45% | 1 | 0 | 0 |
+| tm_move_more | 27 | 10 | 502 → 344 | 31% | 1 | 0 | 0 |
+| tms_later | 27 | 2 | 502 → 485 | 3% | 1 | 0 | 0 |
+| catch_later | 27 | 2 | 502 → 490 | 2% | 0 | 0 | 0 |
+| boss_own_first_two | 27 | 0 | 502 → 502 | 0% | 0 | 0 | 0 |
+| boss_no_relief | 27 | 4 | 502 → 538 | -7% | 0 | 0 | 0 |
+| boss_sharp | 27 | 2 | 502 → 540 | -8% | 0 | 0 | 0 |
+| catch_earlier | 27 | 3 | 502 → 546 | -9% | 0 | 0 | 0 |
+| advice_one | 18 | 4 | 318 → 346 | -9% | 1 | 0 | 0 |
+| advice_no_tm | 18 | 3 | 318 → 374 | -18% | 0 | 0 | 0 |
+| boss_spread_near | 27 | 24 | 502 → 932 | -86% | 0 | 0 | 0 |
 
-| cell | boss_one_fewer | boss_spread_far | boss_plain | boss_no_items |
+| cell | boss_one_fewer | boss_plain | boss_spread_far | boss_no_items |
 |---|---|---|---|---|
-| strong · full · at ace level | **78 → 86, +9** | 78 → 82, +5 | **78 → 96, +19** | 78 → 85, +8 |
-| strong · full · 1-2 below | **72 → 85, +12** | **72 → 82, +10** | **72 → 96, +24** | 72 → 76, +4 |
-| strong · full · 3-4 below | **39 → 71, +32** | **39 → 62, +24** | **39 → 91, +52** | **39 → 55, +16** |
-| strong · partial · at ace level | **80 → 91, +11** | 80 → 88, +8 | **80 → 98, +18** | 80 → 84, +4 |
-| strong · partial · 3-4 below | **48 → 74, +26** | **48 → 66, +19** | **48 → 84, +36** | 48 → 49, +1 |
-| neutral · full · at ace level | **58 → 73, +16** | **58 → 70, +12** | **58 → 92, +35** | **58 → 68, +10** |
-| neutral · full · 1-2 below | **46 → 60, +14** | **46 → 58, +12** | **46 → 82, +36** | **46 → 54, +8** |
-| neutral · full · 3-4 below | **20 → 38, +18** | **20 → 36, +15** | **20 → 64, +44** | **20 → 28, +7** |
-| neutral · partial · at ace level | **60 → 74, +14** | **60 → 72, +12** | **60 → 86, +26** | **60 → 72, +12** |
-| neutral · partial · 1-2 below | **38 → 62, +24** | **38 → 54, +16** | **38 → 82, +44** | **38 → 56, +18** |
-| neutral · partial · 3-4 below | **18 → 40, +21** | **18 → 29, +10** | **18 → 66, +48** | **18 → 28, +9** |
-| neutral · none · 1-2 below | **37 → 62, +25** | **37 → 56, +18** | **37 → 80, +43** | **37 → 54, +16** |
-| weak · full · at ace level | **54 → 74, +20** | **54 → 75, +21** | **54 → 85, +31** | 54 → 50, -4 |
-| weak · full · 1-2 below | **28 → 54, +26** | **28 → 51, +24** | **28 → 72, +45** | **28 → 40, +12** |
-| weak · full · 3-4 below | **15 → 26, +11** | **15 → 29, +14** | **15 → 48, +32** | 15 → 18, +2 |
-| weak · partial · at ace level | **39 → 68, +29** | **39 → 69, +30** | **39 → 85, +46** | **39 → 51, +12** |
-| weak · partial · 1-2 below | **20 → 50, +30** | **20 → 42, +22** | **20 → 69, +49** | **20 → 34, +14** |
-| weak · partial · 3-4 below | **12 → 30, +18** | 12 → 14, +1 | **12 → 40, +28** | 12 → 18, +5 |
-| weak · none · 1-2 below | **15 → 40, +25** | **15 → 29, +14** | **15 → 70, +55** | **15 → 24, +9** |
+| strong · full · at ace level | **78 → 86, +9** | **78 → 96, +19** | 78 → 82, +5 | 78 → 85, +8 |
+| strong · full · 3-4 below | **39 → 71, +32** | **39 → 91, +52** | **39 → 62, +24** | **39 → 55, +16** |
+| strong · partial · at ace level | **80 → 91, +11** | **80 → 98, +18** | 80 → 88, +8 | 80 → 84, +4 |
+| strong · partial · 3-4 below | **48 → 74, +26** | **48 → 84, +36** | **48 → 66, +19** | 48 → 49, +1 |
+| strong · none · at ace level | **76 → 86, +10** | **76 → 98, +21** | 76 → 85, +9 | **76 → 89, +12** |
+| strong · none · 3-4 below | **52 → 74, +21** | **52 → 88, +35** | 52 → 62, +10 | 52 → 62, +10 |
+| neutral · full · at ace level | **58 → 73, +16** | **58 → 92, +35** | **58 → 70, +12** | **58 → 68, +10** |
+| neutral · full · 1-2 below | **46 → 60, +14** | **46 → 82, +36** | **46 → 58, +12** | **46 → 54, +8** |
+| neutral · full · 3-4 below | **20 → 38, +18** | **20 → 64, +44** | **20 → 36, +15** | **20 → 28, +7** |
+| neutral · partial · at ace level | **60 → 74, +14** | **60 → 86, +26** | **60 → 72, +12** | **60 → 72, +12** |
+| neutral · partial · 1-2 below | **38 → 62, +24** | **38 → 82, +44** | **38 → 54, +16** | **38 → 56, +18** |
+| neutral · partial · 3-4 below | **18 → 40, +21** | **18 → 66, +48** | **18 → 29, +10** | **18 → 28, +9** |
+| neutral · none · at ace level | **58 → 74, +16** | **58 → 90, +32** | **58 → 68, +10** | **58 → 69, +11** |
+| neutral · none · 1-2 below | **37 → 62, +25** | **37 → 80, +43** | **37 → 56, +18** | **37 → 54, +16** |
+| neutral · none · 3-4 below | **21 → 33, +12** | **21 → 62, +41** | **21 → 29, +8** | 21 → 26, +5 |
+| weak · full · 1-2 below | **28 → 54, +26** | **28 → 72, +45** | **28 → 51, +24** | **28 → 40, +12** |
+| weak · full · 3-4 below | **15 → 26, +11** | **15 → 48, +32** | **15 → 29, +14** | 15 → 18, +2 |
+| weak · partial · at ace level | **39 → 68, +29** | **39 → 85, +46** | **39 → 69, +30** | **39 → 51, +12** |
+| weak · partial · 1-2 below | **20 → 50, +30** | **20 → 69, +49** | **20 → 42, +22** | **20 → 34, +14** |
+| weak · partial · 3-4 below | **12 → 30, +18** | **12 → 40, +28** | 12 → 14, +1 | 12 → 18, +5 |
+| weak · none · at ace level | **30 → 59, +29** | **30 → 79, +49** | **30 → 59, +29** | **30 → 42, +12** |
+| weak · none · 1-2 below | **15 → 40, +25** | **15 → 70, +55** | **15 → 29, +14** | **15 → 24, +9** |
+| weak · none · 3-4 below | **6 → 16, +10** | **6 → 32, +26** | **6 → 14, +8** | 6 → 10, +4 |
 
-| cell | tm_move_more | catch_later | boss_own_first_two | tms_later |
+| cell | tm_move_more | tms_later | catch_later | boss_own_first_two |
 |---|---|---|---|---|
-| strong · full · at ace level | 78 → 85, +8 | 78 → 76, -1 | 78 → 78, 0 | 78 → 80, +2 |
-| strong · full · 1-2 below | **72 → 82, +10** | 72 → 68, -5 | 72 → 72, 0 | 72 → 75, +2 |
-| strong · full · 3-4 below | 39 → 39, 0 | 39 → 39, 0 | 39 → 39, 0 | 39 → 35, -4 |
-| strong · partial · at ace level | 80 → 85, +5 | 80 → 79, -1 | 80 → 80, 0 | 80 → 82, +2 |
-| strong · partial · 3-4 below | 48 → 58, +10 | 48 → 51, +4 | 48 → 48, 0 | 48 → 48, 0 |
-| neutral · full · at ace level | **58 → 64, +6** | 58 → 61, +4 | 58 → 58, 0 | 58 → 57, 0 |
-| neutral · full · 1-2 below | 46 → 50, +4 | **46 → 40, -6** | 46 → 46, 0 | 46 → 46, 0 |
-| neutral · full · 3-4 below | **20 → 29, +8** | 20 → 22, +1 | 20 → 20, 0 | 20 → 20, 0 |
-| neutral · partial · at ace level | **60 → 66, +6** | 60 → 62, +2 | 60 → 60, 0 | 60 → 62, +2 |
-| neutral · partial · 1-2 below | **38 → 50, +12** | 38 → 36, -2 | 38 → 38, 0 | 38 → 38, 0 |
-| neutral · partial · 3-4 below | **18 → 26, +7** | 18 → 16, -2 | 18 → 18, 0 | 18 → 18, 0 |
-| neutral · none · 1-2 below | **37 → 47, +10** | 37 → 38, 0 | 37 → 37, 0 | 37 → 38, 0 |
-| weak · full · at ace level | 54 → 59, +5 | 54 → 54, 0 | 54 → 54, 0 | 54 → 52, -1 |
-| weak · full · 1-2 below | 28 → 34, +6 | 28 → 35, +8 | 28 → 28, 0 | 28 → 28, 0 |
-| weak · full · 3-4 below | 15 → 16, +1 | 15 → 14, -1 | 15 → 15, 0 | 15 → 15, 0 |
-| weak · partial · at ace level | 39 → 44, +5 | 39 → 38, -1 | 39 → 39, 0 | 39 → 40, +1 |
-| weak · partial · 1-2 below | **20 → 30, +10** | 20 → 25, +5 | 20 → 20, 0 | 20 → 21, +1 |
-| weak · partial · 3-4 below | 12 → 15, +2 | **12 → 19, +6** | 12 → 12, 0 | 12 → 14, +1 |
-| weak · none · 1-2 below | 15 → 18, +2 | 15 → 21, +6 | 15 → 15, 0 | 15 → 11, -4 |
+| strong · full · at ace level | 78 → 85, +8 | 78 → 80, +2 | 78 → 76, -1 | 78 → 78, 0 |
+| strong · full · 3-4 below | 39 → 39, 0 | 39 → 35, -4 | 39 → 39, 0 | 39 → 39, 0 |
+| strong · partial · at ace level | 80 → 85, +5 | 80 → 82, +2 | 80 → 79, -1 | 80 → 80, 0 |
+| strong · partial · 3-4 below | 48 → 58, +10 | 48 → 48, 0 | 48 → 51, +4 | 48 → 48, 0 |
+| strong · none · at ace level | **76 → 86, +10** | **76 → 82, +6** | 76 → 76, 0 | 76 → 76, 0 |
+| strong · none · 3-4 below | 52 → 54, +1 | 52 → 54, +1 | 52 → 50, -2 | 52 → 52, 0 |
+| neutral · full · at ace level | **58 → 64, +6** | 58 → 57, 0 | 58 → 61, +4 | 58 → 58, 0 |
+| neutral · full · 1-2 below | 46 → 50, +4 | 46 → 46, 0 | **46 → 40, -6** | 46 → 46, 0 |
+| neutral · full · 3-4 below | **20 → 29, +8** | 20 → 20, 0 | 20 → 22, +1 | 20 → 20, 0 |
+| neutral · partial · at ace level | **60 → 66, +6** | 60 → 62, +2 | 60 → 62, +2 | 60 → 60, 0 |
+| neutral · partial · 1-2 below | **38 → 50, +12** | 38 → 38, 0 | 38 → 36, -2 | 38 → 38, 0 |
+| neutral · partial · 3-4 below | **18 → 26, +7** | 18 → 18, 0 | 18 → 16, -2 | 18 → 18, 0 |
+| neutral · none · at ace level | **58 → 68, +10** | 58 → 58, 0 | 58 → 56, -2 | 58 → 58, 0 |
+| neutral · none · 1-2 below | **37 → 47, +10** | 37 → 38, 0 | 37 → 38, 0 | 37 → 37, 0 |
+| neutral · none · 3-4 below | 21 → 24, +2 | 21 → 22, 0 | 21 → 20, -2 | 21 → 21, 0 |
+| weak · full · 1-2 below | 28 → 34, +6 | 28 → 28, 0 | 28 → 35, +8 | 28 → 28, 0 |
+| weak · full · 3-4 below | 15 → 16, +1 | 15 → 15, 0 | 15 → 14, -1 | 15 → 15, 0 |
+| weak · partial · at ace level | 39 → 44, +5 | 39 → 40, +1 | 39 → 38, -1 | 39 → 39, 0 |
+| weak · partial · 1-2 below | **20 → 30, +10** | 20 → 21, +1 | 20 → 25, +5 | 20 → 20, 0 |
+| weak · partial · 3-4 below | 12 → 15, +2 | 12 → 14, +1 | **12 → 19, +6** | 12 → 12, 0 |
+| weak · none · at ace level | 30 → 39, +9 | 30 → 32, +2 | 30 → 38, +8 | 30 → 30, 0 |
+| weak · none · 1-2 below | 15 → 18, +2 | 15 → 11, -4 | 15 → 21, +6 | 15 → 15, 0 |
+| weak · none · 3-4 below | 6 → 10, +4 | 6 → 6, 0 | 6 → 6, 0 | 6 → 6, 0 |
 
-| cell | boss_no_relief | catch_earlier | boss_sharp | advice_one |
+| cell | boss_no_relief | boss_sharp | catch_earlier | advice_one |
 |---|---|---|---|---|
-| strong · full · at ace level | **78 → 69, -9** | 78 → 80, +2 | 78 → 75, -2 | 78 → 82, +5 |
-| strong · full · 1-2 below | 72 → 68, -5 | **72 → 60, -12** | 72 → 70, -2 | 72 → 75, +2 |
-| strong · full · 3-4 below | 39 → 35, -4 | 39 → 40, +1 | 39 → 42, +4 | 39 → 48, +9 |
-| strong · partial · at ace level | 80 → 78, -2 | 80 → 81, +1 | 80 → 78, -2 | 80 → 81, +1 |
+| strong · full · at ace level | **78 → 69, -9** | 78 → 75, -2 | 78 → 80, +2 | 78 → 82, +5 |
+| strong · full · 3-4 below | 39 → 35, -4 | 39 → 42, +4 | 39 → 40, +1 | 39 → 48, +9 |
+| strong · partial · at ace level | 80 → 78, -2 | 80 → 78, -2 | 80 → 81, +1 | 80 → 81, +1 |
 | strong · partial · 3-4 below | 48 → 46, -1 | 48 → 41, -6 | 48 → 41, -6 | 48 → 44, -4 |
-| neutral · full · at ace level | 58 → 56, -2 | 58 → 57, 0 | 58 → 56, -1 | 58 → 64, +6 |
-| neutral · full · 1-2 below | 46 → 44, -2 | 46 → 42, -4 | **46 → 37, -9** | **46 → 40, -6** |
-| neutral · full · 3-4 below | 20 → 20, 0 | 20 → 18, -3 | **20 → 15, -6** | 20 → 22, +1 |
-| neutral · partial · at ace level | 60 → 60, 0 | 60 → 60, 0 | 60 → 58, -2 | 60 → 62, +2 |
-| neutral · partial · 1-2 below | 38 → 36, -2 | 38 → 36, -2 | 38 → 38, 0 | 38 → 40, +2 |
-| neutral · partial · 3-4 below | 18 → 17, -2 | 18 → 14, -4 | 18 → 20, +1 | 18 → 19, 0 |
-| neutral · none · 1-2 below | 37 → 36, -2 | 37 → 37, 0 | 37 → 38, +2 |  |
-| weak · full · at ace level | 54 → 52, -1 | 54 → 52, -1 | 54 → 45, -9 | **54 → 31, -22** |
-| weak · full · 1-2 below | 28 → 34, +6 | 28 → 30, +2 | 28 → 29, +1 | **28 → 15, -12** |
-| weak · full · 3-4 below | 15 → 16, +1 | 15 → 16, +1 | 15 → 11, -4 | 15 → 12, -2 |
-| weak · partial · at ace level | 39 → 40, +1 | 39 → 40, +1 | 39 → 38, -1 | 39 → 32, -6 |
-| weak · partial · 1-2 below | 20 → 26, +6 | 20 → 24, +4 | 20 → 26, +6 | 20 → 18, -2 |
-| weak · partial · 3-4 below | **12 → 6, -6** | 12 → 14, +1 | 12 → 11, -1 | 12 → 9, -4 |
-| weak · none · 1-2 below | 15 → 20, +5 | 15 → 18, +2 | 15 → 12, -2 |  |
+| strong · none · at ace level | 76 → 71, -5 | 76 → 80, +4 | 76 → 75, -1 |  |
+| strong · none · 3-4 below | 52 → 46, -6 | 52 → 50, -2 | **52 → 42, -10** |  |
+| neutral · full · at ace level | 58 → 56, -2 | 58 → 56, -1 | 58 → 57, 0 | 58 → 64, +6 |
+| neutral · full · 1-2 below | 46 → 44, -2 | **46 → 37, -9** | 46 → 42, -4 | **46 → 40, -6** |
+| neutral · full · 3-4 below | 20 → 20, 0 | **20 → 15, -6** | 20 → 18, -3 | 20 → 22, +1 |
+| neutral · partial · at ace level | 60 → 60, 0 | 60 → 58, -2 | 60 → 60, 0 | 60 → 62, +2 |
+| neutral · partial · 1-2 below | 38 → 36, -2 | 38 → 38, 0 | 38 → 36, -2 | 38 → 40, +2 |
+| neutral · partial · 3-4 below | 18 → 17, -2 | 18 → 20, +1 | 18 → 14, -4 | 18 → 19, 0 |
+| neutral · none · at ace level | 58 → 60, +2 | 58 → 61, +3 | 58 → 55, -3 |  |
+| neutral · none · 1-2 below | 37 → 36, -2 | 37 → 38, +2 | 37 → 37, 0 |  |
+| neutral · none · 3-4 below | **21 → 17, -4** | 21 → 20, 0 | **21 → 16, -5** |  |
+| weak · full · 1-2 below | 28 → 34, +6 | 28 → 29, +1 | 28 → 30, +2 | **28 → 15, -12** |
+| weak · full · 3-4 below | 15 → 16, +1 | 15 → 11, -4 | 15 → 16, +1 | 15 → 12, -2 |
+| weak · partial · at ace level | 39 → 40, +1 | 39 → 38, -1 | 39 → 40, +1 | 39 → 32, -6 |
+| weak · partial · 1-2 below | 20 → 26, +6 | 20 → 26, +6 | 20 → 24, +4 | 20 → 18, -2 |
+| weak · partial · 3-4 below | **12 → 6, -6** | 12 → 11, -1 | 12 → 14, +1 | 12 → 9, -4 |
+| weak · none · at ace level | 30 → 35, +5 | 30 → 30, 0 | 30 → 31, +1 |  |
+| weak · none · 1-2 below | 15 → 20, +5 | 15 → 12, -2 | 15 → 18, +2 |  |
+| weak · none · 3-4 below | **6 → 1, -5** | 6 → 8, +1 | 6 → 5, -1 |  |
 
 | cell | advice_no_tm | boss_spread_near |
 |---|---|---|
 | strong · full · at ace level | 78 → 74, -4 | **78 → 56, -21** |
-| strong · full · 1-2 below | **72 → 61, -11** | **72 → 38, -35** |
 | strong · full · 3-4 below | 39 → 36, -2 | **39 → 24, -15** |
 | strong · partial · at ace level | 80 → 79, -1 | **80 → 61, -19** |
 | strong · partial · 3-4 below | 48 → 50, +2 | **48 → 22, -25** |
+| strong · none · at ace level |  | **76 → 59, -18** |
+| strong · none · 3-4 below |  | **52 → 25, -28** |
 | neutral · full · at ace level | 58 → 52, -5 | **58 → 42, -16** |
 | neutral · full · 1-2 below | **46 → 39, -7** | **46 → 23, -23** |
 | neutral · full · 3-4 below | 20 → 20, -1 | **20 → 8, -12** |
 | neutral · partial · at ace level | 60 → 60, 0 | **60 → 42, -18** |
 | neutral · partial · 1-2 below | 38 → 36, -2 | **38 → 20, -18** |
 | neutral · partial · 3-4 below | 18 → 20, +1 | **18 → 8, -10** |
+| neutral · none · at ace level |  | **58 → 43, -15** |
 | neutral · none · 1-2 below |  | **37 → 25, -12** |
-| weak · full · at ace level | **54 → 44, -10** | **54 → 34, -20** |
+| neutral · none · 3-4 below |  | **21 → 9, -12** |
 | weak · full · 1-2 below | 28 → 24, -4 | 28 → 24, -4 |
 | weak · full · 3-4 below | 15 → 10, -5 | **15 → 8, -8** |
 | weak · partial · at ace level | 39 → 34, -5 | **39 → 24, -15** |
 | weak · partial · 1-2 below | 20 → 20, 0 | **20 → 11, -9** |
 | weak · partial · 3-4 below | 12 → 11, -1 | 12 → 10, -2 |
+| weak · none · at ace level |  | **30 → 20, -10** |
 | weak · none · 1-2 below |  | **15 → 5, -10** |
+| weak · none · 3-4 below |  | 6 → 4, -2 |
 
 ## Winona
 
@@ -1103,106 +1075,126 @@ Measured pooled cells: 27. Outside the band: 24. Too few fights to say: 2. Boss 
 
 ## Rival Lilycove
 
-Measured pooled cells: 27. Outside the band: 13. Too few fights to say: 14. Boss × type cells outside: 61.
+Measured pooled cells: 27. Outside the band: 17. Too few fights to say: 10. Boss × type cells outside: 75.
 
 | cell | rate | band | points |
 |---|---|---|---|
-| strong · full · 1-2 below | 82 (70–89) | 90–97 | -8 |
-| strong · full · 3-4 below | 68 (56–79) | 80–90 | -12 |
-| neutral · full · at ace level | 64 (58–70) | 88–95 | -24 |
-| neutral · full · 1-2 below | 50 (43–56) | 80–90 | -30 |
-| neutral · full · 3-4 below | 30 (25–37) | 65–80 | -35 |
+| neutral · full · at ace level | 64 (58–70) | 78–88 | -14 |
+| neutral · full · 1-2 below | 50 (43–56) | 68–80 | -18 |
+| neutral · full · 3-4 below | 30 (25–37) | 50–65 | -20 |
 | neutral · partial · at ace level | 60 (54–67) | 78–88 | -18 |
 | neutral · partial · 1-2 below | 47 (41–54) | 68–80 | -21 |
 | neutral · partial · 3-4 below | 28 (22–34) | 50–65 | -22 |
-| weak · full · at ace level | 46 (36–57) | 75–85 | -29 |
-| weak · full · 1-2 below | 29 (20–39) | 60–75 | -31 |
-| weak · full · 3-4 below | 9 (4–17) | 40–60 | -31 |
+| neutral · none · at ace level | 55 (49–62) | 78–88 | -23 |
+| neutral · none · 1-2 below | 40 (34–47) | 68–80 | -28 |
+| neutral · none · 3-4 below | 22 (17–28) | 50–65 | -28 |
+| weak · full · at ace level | 46 (36–57) | 60–75 | -14 |
+| weak · full · 1-2 below | 29 (20–39) | 45–60 | -16 |
+| weak · full · 3-4 below | 9 (4–17) | 25–40 | -16 |
 | weak · partial · at ace level | 36 (27–47) | 60–75 | -24 |
 | weak · partial · 1-2 below | 21 (14–31) | 45–60 | -24 |
+| weak · none · at ace level | 35 (25–46) | 60–75 | -25 |
+| weak · none · 1-2 below | 20 (13–30) | 45–60 | -25 |
+| weak · none · 3-4 below | 8 (3–15) | 25–40 | -18 |
 
 The simulator said "impossible" (no such fight), where the game as it is has one, for some or all of this boss's fights under: boss_soft_pair.
 
 | switch | cells counted | can be told | distance (calculated) | closed (calculated) | brought in | jumped past | thrown out |
 |---|---|---|---|---|---|---|---|
-| boss_spread_far | 27 | 17 | 350 → 191 | 45% | 4 | 1 | 2 |
-| boss_one_fewer | 27 | 21 | 350 → 205 | 42% | 4 | 1 | 4 |
-| boss_no_items | 27 | 17 | 350 → 256 | 27% | 4 | 0 | 3 |
-| tm_move_more | 27 | 14 | 350 → 266 | 24% | 3 | 0 | 2 |
-| boss_plain | 27 | 27 | 350 → 329 | 6% | 7 | 13 | 6 |
-| boss_no_relief | 27 | 0 | 350 → 349 | 0% | 0 | 0 | 0 |
-| boss_own_first_two | 27 | 0 | 350 → 350 | 0% | 0 | 0 | 0 |
-| tms_later | 27 | 1 | 350 → 353 | -1% | 0 | 0 | 0 |
-| catch_later | 27 | 2 | 350 → 356 | -2% | 0 | 0 | 1 |
-| catch_earlier | 27 | 3 | 350 → 391 | -12% | 0 | 0 | 0 |
-| advice_no_tm | 18 | 5 | 321 → 361 | -12% | 0 | 0 | 0 |
-| advice_one | 18 | 2 | 321 → 376 | -17% | 0 | 0 | 0 |
-| boss_sharp | 27 | 5 | 350 → 436 | -25% | 0 | 0 | 0 |
-| boss_spread_near | 27 | 11 | 350 → 518 | -48% | 0 | 0 | 0 |
+| boss_one_fewer | 27 | 21 | 375 → 101 | 73% | 4 | 2 | 1 |
+| boss_spread_far | 27 | 17 | 375 → 116 | 69% | 3 | 2 | 0 |
+| boss_no_items | 27 | 17 | 375 → 199 | 47% | 2 | 1 | 1 |
+| tm_move_more | 27 | 14 | 375 → 204 | 45% | 1 | 0 | 0 |
+| boss_plain | 27 | 27 | 375 → 219 | 42% | 2 | 20 | 5 |
+| boss_no_relief | 27 | 0 | 375 → 373 | 0% | 0 | 0 | 0 |
+| boss_own_first_two | 27 | 0 | 375 → 375 | 0% | 0 | 0 | 0 |
+| tms_later | 27 | 1 | 375 → 375 | -0% | 0 | 0 | 0 |
+| catch_later | 27 | 2 | 375 → 393 | -5% | 0 | 0 | 0 |
+| catch_earlier | 27 | 3 | 375 → 428 | -14% | 0 | 0 | 1 |
+| advice_no_tm | 18 | 5 | 214 → 250 | -17% | 0 | 0 | 0 |
+| boss_sharp | 27 | 5 | 375 → 450 | -20% | 0 | 0 | 0 |
+| advice_one | 18 | 2 | 214 → 264 | -23% | 0 | 0 | 0 |
+| boss_spread_near | 27 | 11 | 375 → 573 | -53% | 0 | 0 | 1 |
 
-| cell | boss_spread_far | boss_one_fewer | boss_no_items | tm_move_more |
+| cell | boss_one_fewer | boss_spread_far | boss_no_items | tm_move_more |
 |---|---|---|---|---|
-| strong · full · 1-2 below | 82 → 83, +2 | 82 → 88, +7 | 82 → 90, +8 | 82 → 88, +7 |
-| strong · full · 3-4 below | 68 → 75, +7 | 68 → 75, +7 | 68 → 73, +5 | 68 → 63, -5 |
-| neutral · full · at ace level | **64 → 80, +15** | **64 → 79, +15** | **64 → 75, +10** | **64 → 72, +8** |
-| neutral · full · 1-2 below | **50 → 63, +13** | **50 → 69, +19** | **50 → 65, +15** | **50 → 58, +8** |
-| neutral · full · 3-4 below | **30 → 47, +16** | **30 → 49, +19** | **30 → 41, +11** | 30 → 34, +3 |
-| neutral · partial · at ace level | **60 → 75, +15** | **60 → 77, +16** | **60 → 70, +10** | 60 → 65, +5 |
-| neutral · partial · 1-2 below | **47 → 60, +13** | **47 → 65, +18** | **47 → 54, +7** | **47 → 55, +8** |
-| neutral · partial · 3-4 below | **28 → 44, +16** | **28 → 42, +15** | 28 → 31, +4 | **28 → 35, +7** |
-| weak · full · at ace level | 46 → 56, +10 | **46 → 62, +16** | 46 → 49, +2 | 46 → 52, +6 |
-| weak · full · 1-2 below | **29 → 45, +16** | **29 → 44, +15** | **29 → 41, +12** | **29 → 39, +10** |
-| weak · full · 3-4 below | **9 → 22, +14** | **9 → 21, +12** | **9 → 21, +12** | **9 → 21, +12** |
-| weak · partial · at ace level | **36 → 65, +29** | **36 → 56, +20** | 36 → 44, +8 | **36 → 49, +12** |
-| weak · partial · 1-2 below | **21 → 35, +14** | **21 → 38, +16** | **21 → 38, +16** | **21 → 34, +12** |
+| neutral · full · at ace level | **64 → 79, +15** | **64 → 80, +15** | **64 → 75, +10** | **64 → 72, +8** |
+| neutral · full · 1-2 below | **50 → 69, +19** | **50 → 63, +13** | **50 → 65, +15** | **50 → 58, +8** |
+| neutral · full · 3-4 below | **30 → 49, +19** | **30 → 47, +16** | **30 → 41, +11** | 30 → 34, +3 |
+| neutral · partial · at ace level | **60 → 77, +16** | **60 → 75, +15** | **60 → 70, +10** | 60 → 65, +5 |
+| neutral · partial · 1-2 below | **47 → 65, +18** | **47 → 60, +13** | **47 → 54, +7** | **47 → 55, +8** |
+| neutral · partial · 3-4 below | **28 → 42, +15** | **28 → 44, +16** | 28 → 31, +4 | **28 → 35, +7** |
+| neutral · none · at ace level | **55 → 72, +16** | **55 → 71, +15** | **55 → 67, +12** | 55 → 61, +6 |
+| neutral · none · 1-2 below | **40 → 60, +19** | **40 → 58, +17** | **40 → 53, +12** | **40 → 50, +10** |
+| neutral · none · 3-4 below | **22 → 43, +21** | **22 → 32, +10** | **22 → 29, +7** | **22 → 30, +8** |
+| weak · full · at ace level | **46 → 62, +16** | 46 → 56, +10 | 46 → 49, +2 | 46 → 52, +6 |
+| weak · full · 1-2 below | **29 → 44, +15** | **29 → 45, +16** | **29 → 41, +12** | **29 → 39, +10** |
+| weak · full · 3-4 below | **9 → 21, +12** | **9 → 22, +14** | **9 → 21, +12** | **9 → 21, +12** |
+| weak · partial · at ace level | **36 → 56, +20** | **36 → 65, +29** | 36 → 44, +8 | **36 → 49, +12** |
+| weak · partial · 1-2 below | **21 → 38, +16** | **21 → 35, +14** | **21 → 38, +16** | **21 → 34, +12** |
+| weak · none · at ace level | **35 → 55, +20** | **35 → 58, +22** | 35 → 46, +11 | **35 → 49, +14** |
+| weak · none · 1-2 below | **20 → 35, +15** | **20 → 31, +11** | **20 → 32, +12** | **20 → 36, +16** |
+| weak · none · 3-4 below | **8 → 18, +10** | 8 → 12, +5 | **8 → 19, +11** | **8 → 19, +11** |
 
 | cell | boss_plain | boss_no_relief | boss_own_first_two | tms_later |
 |---|---|---|---|---|
-| strong · full · 1-2 below | **82 → 100, +18** | 82 → 82, 0 | 82 → 82, 0 | 82 → 80, -2 |
-| strong · full · 3-4 below | **68 → 98, +30** | 68 → 68, 0 | 68 → 68, 0 | 68 → 67, -2 |
 | neutral · full · at ace level | **64 → 97, +33** | 64 → 64, 0 | 64 → 64, 0 | 64 → 65, +1 |
 | neutral · full · 1-2 below | **50 → 90, +40** | 50 → 50, 0 | 50 → 50, 0 | 50 → 47, -2 |
 | neutral · full · 3-4 below | **30 → 75, +45** | 30 → 30, 0 | 30 → 30, 0 | 30 → 30, 0 |
 | neutral · partial · at ace level | **60 → 90, +30** | 60 → 60, 0 | 60 → 60, 0 | 60 → 60, 0 |
 | neutral · partial · 1-2 below | **47 → 80, +33** | 47 → 47, 0 | 47 → 47, 0 | 47 → 48, 0 |
 | neutral · partial · 3-4 below | **28 → 68, +40** | 28 → 28, 0 | 28 → 28, 0 | **28 → 26, -2** |
+| neutral · none · at ace level | **55 → 89, +34** | 55 → 55, 0 | 55 → 55, 0 | 55 → 55, 0 |
+| neutral · none · 1-2 below | **40 → 83, +43** | 40 → 40, 0 | 40 → 40, 0 | 40 → 41, 0 |
+| neutral · none · 3-4 below | **22 → 64, +42** | 22 → 22, 0 | 22 → 22, 0 | 22 → 23, +1 |
 | weak · full · at ace level | **46 → 85, +39** | 46 → 45, -1 | 46 → 46, 0 | 46 → 46, 0 |
 | weak · full · 1-2 below | **29 → 70, +41** | 29 → 30, +1 | 29 → 29, 0 | 29 → 31, +2 |
 | weak · full · 3-4 below | **9 → 49, +40** | 9 → 9, 0 | 9 → 9, 0 | 9 → 9, 0 |
 | weak · partial · at ace level | **36 → 85, +49** | 36 → 38, +1 | 36 → 36, 0 | 36 → 38, +1 |
 | weak · partial · 1-2 below | **21 → 71, +50** | 21 → 24, +2 | 21 → 21, 0 | 21 → 24, +2 |
+| weak · none · at ace level | **35 → 90, +55** | 35 → 35, 0 | 35 → 35, 0 | 35 → 32, -2 |
+| weak · none · 1-2 below | **20 → 68, +48** | 20 → 19, -1 | 20 → 20, 0 | 20 → 22, +2 |
+| weak · none · 3-4 below | **8 → 41, +34** | 8 → 8, 0 | 8 → 8, 0 | 8 → 5, -2 |
 
-| cell | catch_later | catch_earlier | advice_no_tm | advice_one |
+| cell | catch_later | catch_earlier | advice_no_tm | boss_sharp |
 |---|---|---|---|---|
-| strong · full · 1-2 below | 82 → 80, -2 | 82 → 78, -3 | 82 → 82, 0 | 82 → 82, 0 |
-| strong · full · 3-4 below | 68 → 60, -8 | **68 → 53, -15** | 68 → 63, -5 | 68 → 62, -7 |
-| neutral · full · at ace level | 64 → 62, -2 | 64 → 62, -2 | 64 → 61, -3 | **64 → 55, -9** |
-| neutral · full · 1-2 below | 50 → 48, -1 | 50 → 49, 0 | 50 → 50, 0 | 50 → 44, -6 |
+| neutral · full · at ace level | 64 → 62, -2 | 64 → 62, -2 | 64 → 61, -3 | 64 → 59, -5 |
+| neutral · full · 1-2 below | 50 → 48, -1 | 50 → 49, 0 | 50 → 50, 0 | **50 → 41, -8** |
 | neutral · full · 3-4 below | 30 → 31, 0 | 30 → 31, 0 | 30 → 28, -2 | 30 → 27, -4 |
-| neutral · partial · at ace level | 60 → 57, -3 | 60 → 57, -4 | **60 → 56, -5** | 60 → 60, -1 |
-| neutral · partial · 1-2 below | 47 → 45, -2 | 47 → 46, -1 | **47 → 42, -5** | 47 → 45, -2 |
-| neutral · partial · 3-4 below | 28 → 26, -2 | 28 → 25, -2 | **28 → 24, -4** | 28 → 25, -3 |
-| weak · full · at ace level | 46 → 50, +4 | 46 → 48, +1 | **46 → 30, -16** | 46 → 44, -2 |
-| weak · full · 1-2 below | 29 → 30, +1 | 29 → 28, -1 | 29 → 31, +2 | 29 → 31, +2 |
-| weak · full · 3-4 below | **9 → 14, +5** | **9 → 14, +5** | 9 → 16, +8 | 9 → 10, +1 |
-| weak · partial · at ace level | 36 → 39, +2 | 36 → 39, +2 | 36 → 36, 0 | 36 → 36, 0 |
-| weak · partial · 1-2 below | 21 → 24, +2 | 21 → 22, +1 | 21 → 18, -4 | 21 → 22, +1 |
+| neutral · partial · at ace level | 60 → 57, -3 | 60 → 57, -4 | **60 → 56, -5** | **60 → 52, -8** |
+| neutral · partial · 1-2 below | 47 → 45, -2 | 47 → 46, -1 | **47 → 42, -5** | **47 → 37, -10** |
+| neutral · partial · 3-4 below | 28 → 26, -2 | 28 → 25, -2 | **28 → 24, -4** | 28 → 24, -4 |
+| neutral · none · at ace level | 55 → 56, 0 | 55 → 54, -2 |  | **55 → 49, -6** |
+| neutral · none · 1-2 below | 40 → 39, -1 | 40 → 38, -2 |  | **40 → 32, -8** |
+| neutral · none · 3-4 below | **22 → 17, -5** | 22 → 21, -1 |  | 22 → 21, -1 |
+| weak · full · at ace level | 46 → 50, +4 | 46 → 48, +1 | **46 → 30, -16** | 46 → 39, -8 |
+| weak · full · 1-2 below | 29 → 30, +1 | 29 → 28, -1 | 29 → 31, +2 | 29 → 30, +1 |
+| weak · full · 3-4 below | **9 → 14, +5** | **9 → 14, +5** | 9 → 16, +8 | 9 → 12, +4 |
+| weak · partial · at ace level | 36 → 39, +2 | 36 → 39, +2 | 36 → 36, 0 | 36 → 31, -5 |
+| weak · partial · 1-2 below | 21 → 24, +2 | 21 → 22, +1 | 21 → 18, -4 | 21 → 26, +5 |
+| weak · none · at ace level | 35 → 39, +4 | 35 → 36, +1 |  | 35 → 35, 0 |
+| weak · none · 1-2 below | 20 → 24, +4 | 20 → 16, -4 |  | 20 → 18, -2 |
+| weak · none · 3-4 below | 8 → 4, -4 | 8 → 6, -1 |  | 8 → 11, +4 |
 
-| cell | boss_sharp | boss_spread_near |
+| cell | advice_one | boss_spread_near |
 |---|---|---|
-| strong · full · 1-2 below | 82 → 78, -3 | 82 → 70, -12 |
-| strong · full · 3-4 below | 68 → 68, 0 | **68 → 45, -23** |
-| neutral · full · at ace level | 64 → 59, -5 | **64 → 53, -11** |
-| neutral · full · 1-2 below | **50 → 41, -8** | **50 → 40, -9** |
+| neutral · full · at ace level | **64 → 55, -9** | **64 → 53, -11** |
+| neutral · full · 1-2 below | 50 → 44, -6 | **50 → 40, -9** |
 | neutral · full · 3-4 below | 30 → 27, -4 | **30 → 23, -8** |
-| neutral · partial · at ace level | **60 → 52, -8** | **60 → 48, -12** |
-| neutral · partial · 1-2 below | **47 → 37, -10** | **47 → 38, -9** |
-| neutral · partial · 3-4 below | 28 → 24, -4 | **28 → 17, -10** |
-| weak · full · at ace level | 46 → 39, -8 | 46 → 40, -6 |
-| weak · full · 1-2 below | 29 → 30, +1 | 29 → 25, -4 |
-| weak · full · 3-4 below | 9 → 12, +4 | 9 → 9, 0 |
-| weak · partial · at ace level | 36 → 31, -5 | 36 → 39, +2 |
-| weak · partial · 1-2 below | 21 → 26, +5 | 21 → 21, 0 |
+| neutral · partial · at ace level | 60 → 60, -1 | **60 → 48, -12** |
+| neutral · partial · 1-2 below | 47 → 45, -2 | **47 → 38, -9** |
+| neutral · partial · 3-4 below | 28 → 25, -3 | **28 → 17, -10** |
+| neutral · none · at ace level |  | **55 → 44, -12** |
+| neutral · none · 1-2 below |  | **40 → 30, -10** |
+| neutral · none · 3-4 below |  | 22 → 17, -5 |
+| weak · full · at ace level | 46 → 44, -2 | 46 → 40, -6 |
+| weak · full · 1-2 below | 29 → 31, +2 | 29 → 25, -4 |
+| weak · full · 3-4 below | 9 → 10, +1 | 9 → 9, 0 |
+| weak · partial · at ace level | 36 → 36, 0 | 36 → 39, +2 |
+| weak · partial · 1-2 below | 21 → 22, +1 | 21 → 21, 0 |
+| weak · none · at ace level |  | **35 → 20, -15** |
+| weak · none · 1-2 below |  | 20 → 12, -8 |
+| weak · none · 3-4 below |  | 8 → 5, -2 |
 
 ## Tate and Liza
 
@@ -1435,165 +1427,133 @@ Measured pooled cells: 27. Outside the band: 11. Too few fights to say: 15. Boss
 
 ## Wally Victory Road
 
-Measured pooled cells: 27. Outside the band: 11. Too few fights to say: 16. Boss × type cells outside: 33.
+Measured pooled cells: 27. Outside the band: 3. Too few fights to say: 24. Boss × type cells outside: 11.
 
 | cell | rate | band | points |
 |---|---|---|---|
+| strong · full · 3-4 below | 89 (83–93) | 65–80 | +9 |
 | strong · partial · 3-4 below | 91 (85–94) | 65–80 | +11 |
-| strong · none · at ace level | 96 (91–98) | 75–85 | +11 |
-| strong · none · 1-2 below | 94 (88–97) | 60–75 | +19 |
-| strong · none · 3-4 below | 92 (86–96) | 35–50 | +42 |
-| neutral · none · 1-2 below | 73 (64–81) | 45–60 | +13 |
-| neutral · none · 3-4 below | 58 (48–67) | 20–35 | +23 |
-| weak · full · at ace level | 63 (54–71) | 75–85 | -12 |
-| weak · full · 3-4 below | 31 (23–40) | 40–60 | -9 |
-| weak · none · at ace level | 65 (56–73) | 40–55 | +10 |
-| weak · none · 1-2 below | 50 (41–59) | 25–40 | +10 |
-| weak · none · 3-4 below | 36 (28–45) | 0–10 | +26 |
+| strong · none · 3-4 below | 92 (86–96) | 65–80 | +12 |
 
 The simulator said "impossible" (no such fight), where the game as it is has one, for some or all of this boss's fights under: boss_soft_pair, catch_later, tms_later.
 
 | switch | cells counted | can be told | distance (calculated) | closed (calculated) | brought in | jumped past | thrown out |
 |---|---|---|---|---|---|---|---|
-| boss_spread_near | 27 | 10 | 196 → 141 | 28% | 1 | 1 | 0 |
-| advice_no_tm | 18 | 0 | 42 → 33 | 22% | 0 | 0 | 0 |
-| advice_one | 18 | 2 | 42 → 38 | 10% | 1 | 0 | 1 |
-| boss_own_first_two | 27 | 0 | 196 → 196 | 0% | 0 | 0 | 0 |
-| boss_sharp | 27 | 2 | 196 → 196 | -0% | 0 | 0 | 1 |
-| boss_no_relief | 27 | 2 | 196 → 199 | -1% | 1 | 0 | 0 |
-| catch_earlier | 27 | 1 | 196 → 206 | -5% | 0 | 0 | 0 |
-| tm_move_more | 27 | 2 | 196 → 219 | -12% | 0 | 0 | 0 |
-| boss_spread_far | 27 | 12 | 196 → 278 | -42% | 2 | 0 | 5 |
-| boss_no_items | 27 | 16 | 196 → 352 | -79% | 2 | 1 | 6 |
-| boss_one_fewer | 27 | 14 | 196 → 363 | -85% | 2 | 1 | 4 |
-| boss_plain | 27 | 25 | 196 → 610 | -211% | 0 | 3 | 10 |
+| boss_sharp | 27 | 2 | 60 → 34 | 44% | 1 | 0 | 0 |
+| boss_spread_near | 27 | 10 | 60 → 50 | 17% | 1 | 1 | 6 |
+| advice_no_tm | 18 | 0 | 42 → 36 | 13% | 0 | 0 | 0 |
+| catch_earlier | 27 | 1 | 60 → 59 | 1% | 0 | 0 | 0 |
+| boss_own_first_two | 27 | 0 | 60 → 60 | 0% | 0 | 0 | 0 |
+| advice_one | 18 | 2 | 42 → 51 | -22% | 1 | 0 | 1 |
+| tm_move_more | 27 | 2 | 60 → 83 | -39% | 0 | 0 | 1 |
+| boss_no_relief | 27 | 2 | 60 → 85 | -42% | 0 | 0 | 1 |
+| boss_spread_far | 27 | 12 | 60 → 148 | -147% | 1 | 0 | 7 |
+| boss_no_items | 27 | 16 | 60 → 245 | -308% | 0 | 1 | 13 |
+| boss_one_fewer | 27 | 14 | 60 → 260 | -333% | 0 | 1 | 11 |
+| boss_plain | 27 | 25 | 60 → 521 | -768% | 0 | 1 | 14 |
 
-| cell | boss_spread_near | advice_no_tm | advice_one | boss_own_first_two |
+| cell | boss_sharp | boss_spread_near | advice_no_tm | catch_earlier |
 |---|---|---|---|---|
-| strong · partial · 3-4 below | **91 → 84, -7** | 91 → 89, -1 | 91 → 90, -1 | 91 → 91, 0 |
-| strong · none · at ace level | 96 → 91, -4 |  |  | 96 → 96, 0 |
-| strong · none · 1-2 below | 94 → 91, -2 |  |  | 94 → 94, 0 |
-| strong · none · 3-4 below | **92 → 78, -14** |  |  | 92 → 92, 0 |
-| neutral · none · 1-2 below | **73 → 60, -13** |  |  | 73 → 73, 0 |
-| neutral · none · 3-4 below | **58 → 44, -14** |  |  | 58 → 58, 0 |
-| weak · full · at ace level | 63 → 56, -8 | 63 → 66, +2 | 63 → 71, +8 | 63 → 63, 0 |
-| weak · full · 3-4 below | 31 → 32, +1 | 31 → 38, +7 | **31 → 42, +11** | 31 → 31, 0 |
-| weak · none · at ace level | **65 → 56, -9** |  |  | 65 → 65, 0 |
-| weak · none · 1-2 below | **50 → 42, -8** |  |  | 50 → 50, 0 |
-| weak · none · 3-4 below | **36 → 23, -12** |  |  | 36 → 36, 0 |
+| strong · full · 3-4 below | 89 → 90, +1 | 89 → 85, -4 | 89 → 91, +1 | 89 → 91, +1 |
+| strong · partial · 3-4 below | 91 → 86, -4 | **91 → 84, -7** | 91 → 89, -1 | 91 → 92, +1 |
+| strong · none · 3-4 below | **92 → 84, -8** | **92 → 78, -14** |  | 92 → 91, -1 |
 
-| cell | boss_sharp | boss_no_relief | catch_earlier | tm_move_more |
+| cell | boss_own_first_two | advice_one | tm_move_more | boss_no_relief |
 |---|---|---|---|---|
-| strong · partial · 3-4 below | 91 → 86, -4 | 91 → 93, +2 | 91 → 92, +1 | 91 → 88, -3 |
-| strong · none · at ace level | 96 → 95, -1 | 96 → 96, +1 | 96 → 94, -2 | 96 → 94, -2 |
-| strong · none · 1-2 below | 94 → 89, -4 | 94 → 93, -1 | 94 → 94, +1 | 94 → 94, 0 |
-| strong · none · 3-4 below | **92 → 84, -8** | 92 → 91, -1 | 92 → 91, -1 | 92 → 91, -1 |
-| neutral · none · 1-2 below | 73 → 67, -6 | 73 → 66, -7 | 73 → 77, +4 | 73 → 75, +2 |
-| neutral · none · 3-4 below | 58 → 54, -4 | 58 → 61, +3 | 58 → 58, 0 | **58 → 69, +11** |
-| weak · full · at ace level | 63 → 58, -5 | 63 → 64, +1 | 63 → 60, -3 | 63 → 72, +8 |
-| weak · full · 3-4 below | 31 → 31, 0 | **31 → 47, +16** | 31 → 36, +5 | 31 → 38, +8 |
-| weak · none · at ace level | 65 → 59, -6 | 65 → 62, -3 | 65 → 64, -1 | 65 → 64, -1 |
-| weak · none · 1-2 below | 50 → 48, -2 | 50 → 51, +1 | 50 → 53, +3 | 50 → 58, +8 |
-| weak · none · 3-4 below | 36 → 42, +7 | 36 → 37, +1 | 36 → 35, -1 | 36 → 44, +8 |
+| strong · full · 3-4 below | 89 → 89, 0 | 89 → 94, +4 | 89 → 89, -1 | 89 → 90, +1 |
+| strong · partial · 3-4 below | 91 → 91, 0 | 91 → 90, -1 | 91 → 88, -3 | 91 → 93, +2 |
+| strong · none · 3-4 below | 92 → 92, 0 |  | 92 → 91, -1 | 92 → 91, -1 |
 
 | cell | boss_spread_far | boss_no_items | boss_one_fewer | boss_plain |
 |---|---|---|---|---|
+| strong · full · 3-4 below | 89 → 93, +4 | 89 → 91, +2 | 89 → 94, +4 | **89 → 97, +8** |
 | strong · partial · 3-4 below | 91 → 92, +1 | 91 → 91, +1 | **91 → 96, +6** | **91 → 97, +6** |
-| strong · none · at ace level | 96 → 99, +3 | 96 → 97, +1 | 96 → 99, +4 | 96 → 99, +4 |
-| strong · none · 1-2 below | 94 → 96, +3 | **94 → 98, +4** | 94 → 97, +4 | **94 → 99, +6** |
 | strong · none · 3-4 below | 92 → 91, -1 | 92 → 89, -4 | 92 → 91, -1 | **92 → 100, +8** |
-| neutral · none · 1-2 below | 73 → 80, +7 | **73 → 86, +13** | 73 → 80, +7 | **73 → 97, +24** |
-| neutral · none · 3-4 below | 58 → 63, +5 | **58 → 77, +19** | **58 → 71, +13** | **58 → 91, +33** |
-| weak · full · at ace level | 63 → 69, +6 | **63 → 82, +18** | **63 → 78, +14** | **63 → 94, +31** |
-| weak · full · 3-4 below | **31 → 48, +17** | **31 → 61, +30** | **31 → 61, +30** | **31 → 80, +49** |
-| weak · none · at ace level | **65 → 74, +9** | **65 → 80, +15** | **65 → 80, +15** | **65 → 92, +27** |
-| weak · none · 1-2 below | **50 → 62, +12** | **50 → 72, +22** | **50 → 71, +21** | **50 → 88, +38** |
-| weak · none · 3-4 below | 36 → 41, +5 | **36 → 53, +18** | **36 → 62, +27** | **36 → 82, +47** |
 
 ## Rival Ever Grande
 
-Measured pooled cells: 27. Outside the band: 13. Too few fights to say: 14. Boss × type cells outside: 40.
+Measured pooled cells: 27. Outside the band: 13. Too few fights to say: 14. Boss × type cells outside: 37.
 
 | cell | rate | band | points |
 |---|---|---|---|
-| strong · full · at ace level | 82 (74–88) | 95–100 | -13 |
-| strong · full · 1-2 below | 76 (67–83) | 90–97 | -14 |
-| strong · full · 3-4 below | 64 (55–72) | 80–90 | -16 |
+| strong · full · at ace level | 82 (74–88) | 88–95 | -6 |
 | strong · partial · at ace level | 78 (70–85) | 88–95 | -10 |
-| strong · none · 3-4 below | 62 (53–70) | 35–50 | +12 |
-| neutral · full · at ace level | 51 (42–60) | 88–95 | -37 |
-| neutral · full · 1-2 below | 51 (42–60) | 80–90 | -29 |
-| neutral · full · 3-4 below | 42 (33–51) | 65–80 | -23 |
+| strong · none · at ace level | 77 (68–83) | 88–95 | -11 |
+| neutral · full · at ace level | 51 (42–60) | 78–88 | -27 |
+| neutral · full · 1-2 below | 51 (42–60) | 68–80 | -17 |
 | neutral · partial · at ace level | 55 (46–64) | 78–88 | -23 |
 | neutral · partial · 1-2 below | 50 (41–59) | 68–80 | -18 |
-| weak · full · at ace level | 59 (50–68) | 75–85 | -16 |
+| neutral · none · at ace level | 63 (54–71) | 78–88 | -15 |
+| neutral · none · 1-2 below | 45 (36–54) | 68–80 | -23 |
+| neutral · none · 3-4 below | 37 (29–46) | 50–65 | -13 |
 | weak · partial · at ace level | 50 (41–59) | 60–75 | -10 |
-| weak · none · 3-4 below | 28 (20–36) | 0–10 | +18 |
+| weak · none · at ace level | 42 (34–51) | 60–75 | -18 |
+| weak · none · 1-2 below | 36 (28–45) | 45–60 | -9 |
 
 The simulator said "impossible" (no such fight), where the game as it is has one, for some or all of this boss's fights under: boss_soft_pair, catch_later, tms_later.
 
 | switch | cells counted | can be told | distance (calculated) | closed (calculated) | brought in | jumped past | thrown out |
 |---|---|---|---|---|---|---|---|
-| boss_no_items | 27 | 26 | 262 → 175 | 33% | 9 | 1 | 6 |
-| boss_spread_far | 27 | 13 | 262 → 197 | 25% | 3 | 0 | 3 |
-| boss_one_fewer | 27 | 25 | 262 → 210 | 20% | 6 | 3 | 7 |
-| tm_move_more | 27 | 4 | 262 → 233 | 11% | 2 | 0 | 0 |
-| advice_no_tm | 18 | 0 | 231 → 230 | 0% | 0 | 0 | 0 |
-| boss_own_first_two | 27 | 0 | 262 → 262 | 0% | 0 | 0 | 0 |
-| catch_earlier | 27 | 1 | 262 → 270 | -3% | 0 | 0 | 1 |
-| boss_no_relief | 27 | 4 | 262 → 274 | -5% | 0 | 0 | 1 |
-| advice_one | 18 | 2 | 231 → 254 | -10% | 0 | 0 | 0 |
-| boss_sharp | 27 | 3 | 262 → 365 | -39% | 0 | 0 | 1 |
-| boss_spread_near | 27 | 15 | 262 → 443 | -69% | 1 | 0 | 2 |
-| boss_plain | 27 | 27 | 262 → 459 | -75% | 3 | 14 | 7 |
+| boss_no_items | 27 | 26 | 237 → 33 | 86% | 18 | 1 | 3 |
+| boss_one_fewer | 27 | 25 | 237 → 34 | 86% | 17 | 4 | 3 |
+| boss_spread_far | 27 | 13 | 237 → 130 | 45% | 7 | 0 | 1 |
+| tm_move_more | 27 | 4 | 237 → 177 | 25% | 1 | 0 | 1 |
+| boss_own_first_two | 27 | 0 | 237 → 237 | 0% | 0 | 0 | 0 |
+| advice_no_tm | 18 | 0 | 140 → 144 | -3% | 0 | 0 | 0 |
+| advice_one | 18 | 2 | 140 → 145 | -4% | 0 | 0 | 1 |
+| boss_no_relief | 27 | 4 | 237 → 247 | -4% | 1 | 0 | 0 |
+| catch_earlier | 27 | 1 | 237 → 252 | -6% | 0 | 0 | 0 |
+| boss_sharp | 27 | 3 | 237 → 318 | -34% | 0 | 0 | 0 |
+| boss_plain | 27 | 27 | 237 → 365 | -54% | 1 | 22 | 4 |
+| boss_spread_near | 27 | 15 | 237 → 445 | -88% | 0 | 0 | 2 |
 
-| cell | boss_no_items | boss_spread_far | boss_one_fewer | tm_move_more |
+| cell | boss_no_items | boss_one_fewer | boss_spread_far | tm_move_more |
 |---|---|---|---|---|
-| strong · full · at ace level | 82 → 85, +3 | 82 → 88, +6 | 82 → 86, +4 | 82 → 85, +3 |
-| strong · full · 1-2 below | **76 → 88, +12** | **76 → 84, +8** | **76 → 87, +11** | 76 → 79, +3 |
-| strong · full · 3-4 below | **64 → 79, +15** | **64 → 76, +12** | **64 → 77, +12** | 64 → 68, +3 |
-| strong · partial · at ace level | **78 → 88, +10** | **78 → 90, +12** | **78 → 91, +12** | 78 → 82, +3 |
-| strong · none · 3-4 below | **62 → 79, +18** | **62 → 78, +17** | **62 → 78, +16** | 62 → 68, +6 |
-| neutral · full · at ace level | **51 → 79, +28** | **51 → 60, +9** | **51 → 76, +25** | **51 → 68, +17** |
-| neutral · full · 1-2 below | **51 → 72, +21** | 51 → 56, +5 | **51 → 69, +18** | 51 → 47, -4 |
-| neutral · full · 3-4 below | **42 → 55, +13** | 42 → 43, +2 | **42 → 55, +13** | 42 → 38, -3 |
-| neutral · partial · at ace level | **55 → 80, +25** | 55 → 62, +7 | **55 → 78, +23** | 55 → 56, +1 |
-| neutral · partial · 1-2 below | **50 → 74, +24** | **50 → 59, +9** | **50 → 69, +19** | 50 → 53, +3 |
-| weak · full · at ace level | **59 → 68, +9** | **59 → 68, +9** | **59 → 71, +12** | 59 → 62, +2 |
-| weak · partial · at ace level | **50 → 64, +14** | 50 → 54, +4 | **50 → 67, +17** | 50 → 55, +5 |
-| weak · none · 3-4 below | **28 → 43, +16** | 28 → 32, +4 | **28 → 41, +13** | 28 → 30, +2 |
+| strong · full · at ace level | 82 → 85, +3 | 82 → 86, +4 | 82 → 88, +6 | 82 → 85, +3 |
+| strong · partial · at ace level | **78 → 88, +10** | **78 → 91, +12** | **78 → 90, +12** | 78 → 82, +3 |
+| strong · none · at ace level | **77 → 88, +11** | **77 → 91, +14** | **77 → 88, +11** | 77 → 79, +2 |
+| neutral · full · at ace level | **51 → 79, +28** | **51 → 76, +25** | **51 → 60, +9** | **51 → 68, +17** |
+| neutral · full · 1-2 below | **51 → 72, +21** | **51 → 69, +18** | 51 → 56, +5 | 51 → 47, -4 |
+| neutral · partial · at ace level | **55 → 80, +25** | **55 → 78, +23** | 55 → 62, +7 | 55 → 56, +1 |
+| neutral · partial · 1-2 below | **50 → 74, +24** | **50 → 69, +19** | **50 → 59, +9** | 50 → 53, +3 |
+| neutral · none · at ace level | **63 → 76, +12** | **63 → 82, +19** | 63 → 67, +3 | 63 → 58, -6 |
+| neutral · none · 1-2 below | **45 → 73, +28** | **45 → 70, +25** | **45 → 61, +16** | 45 → 53, +8 |
+| neutral · none · 3-4 below | **37 → 57, +20** | **37 → 55, +18** | 37 → 40, +3 | 37 → 41, +4 |
+| weak · partial · at ace level | **50 → 64, +14** | **50 → 67, +17** | 50 → 54, +4 | 50 → 55, +5 |
+| weak · none · at ace level | **42 → 57, +14** | **42 → 63, +21** | 42 → 44, +2 | 42 → 52, +9 |
+| weak · none · 1-2 below | **36 → 52, +17** | **36 → 58, +22** | 36 → 39, +3 | 36 → 37, +1 |
 
-| cell | advice_no_tm | boss_own_first_two | catch_earlier | boss_no_relief |
+| cell | boss_own_first_two | advice_no_tm | advice_one | boss_no_relief |
 |---|---|---|---|---|
-| strong · full · at ace level | 82 → 76, -6 | 82 → 82, 0 | 82 → 78, -3 | 82 → 81, -1 |
-| strong · full · 1-2 below | 76 → 78, +2 | 76 → 76, 0 | 76 → 78, +2 | 76 → 79, +3 |
-| strong · full · 3-4 below | 64 → 62, -2 | 64 → 64, 0 | 64 → 63, -1 | **64 → 68, +3** |
-| strong · partial · at ace level | 78 → 79, +1 | 78 → 78, 0 | 78 → 75, -3 | 78 → 79, +1 |
-| strong · none · 3-4 below |  | 62 → 62, 0 | 62 → 58, -3 | 62 → 61, -1 |
-| neutral · full · at ace level | 51 → 53, +2 | 51 → 51, 0 | 51 → 53, +2 | **51 → 59, +8** |
-| neutral · full · 1-2 below | 51 → 48, -2 | 51 → 51, 0 | 51 → 52, +1 | 51 → 54, +3 |
-| neutral · full · 3-4 below | 42 → 35, -7 | 42 → 42, 0 | 42 → 42, +1 | 42 → 36, -6 |
-| neutral · partial · at ace level | 55 → 57, +2 | 55 → 55, 0 | 55 → 53, -2 | 55 → 53, -2 |
-| neutral · partial · 1-2 below | 50 → 52, +2 | 50 → 50, 0 | 50 → 51, +1 | 50 → 57, +7 |
-| weak · full · at ace level | 59 → 60, +1 | 59 → 59, 0 | 59 → 60, +1 | 59 → 58, -2 |
+| strong · full · at ace level | 82 → 82, 0 | 82 → 76, -6 | 82 → 85, +3 | 82 → 81, -1 |
+| strong · partial · at ace level | 78 → 78, 0 | 78 → 79, +1 | 78 → 82, +3 | 78 → 79, +1 |
+| strong · none · at ace level | 77 → 77, 0 |  |  | 77 → 78, +2 |
+| neutral · full · at ace level | 51 → 51, 0 | 51 → 53, +2 | 51 → 56, +5 | **51 → 59, +8** |
+| neutral · full · 1-2 below | 51 → 51, 0 | 51 → 48, -2 | 51 → 49, -2 | 51 → 54, +3 |
+| neutral · partial · at ace level | 55 → 55, 0 | 55 → 57, +2 | 55 → 60, +5 | 55 → 53, -2 |
+| neutral · partial · 1-2 below | 50 → 50, 0 | 50 → 52, +2 | 50 → 51, +1 | 50 → 57, +7 |
+| neutral · none · at ace level | 63 → 63, 0 |  |  | **63 → 53, -10** |
+| neutral · none · 1-2 below | 45 → 45, 0 |  |  | 45 → 48, +3 |
+| neutral · none · 3-4 below | 37 → 37, 0 |  |  | 37 → 38, +1 |
 | weak · partial · at ace level | 50 → 50, 0 | 50 → 50, 0 | 50 → 49, -1 | 50 → 46, -4 |
-| weak · none · 3-4 below |  | 28 → 28, 0 | 28 → 25, -2 | 28 → 31, +3 |
+| weak · none · at ace level | 42 → 42, 0 |  |  | 42 → 43, +1 |
+| weak · none · 1-2 below | 36 → 36, 0 |  |  | 36 → 32, -3 |
 
-| cell | advice_one | boss_sharp | boss_spread_near | boss_plain |
+| cell | catch_earlier | boss_sharp | boss_plain | boss_spread_near |
 |---|---|---|---|---|
-| strong · full · at ace level | 82 → 85, +3 | **82 → 73, -8** | **82 → 72, -10** | **82 → 99, +18** |
-| strong · full · 1-2 below | 76 → 72, -3 | 76 → 69, -7 | **76 → 66, -10** | **76 → 95, +19** |
-| strong · full · 3-4 below | 64 → 66, +2 | 64 → 60, -4 | **64 → 52, -12** | **64 → 94, +30** |
-| strong · partial · at ace level | 78 → 82, +3 | 78 → 80, +2 | 78 → 72, -7 | **78 → 98, +20** |
-| strong · none · 3-4 below |  | 62 → 62, +1 | 62 → 55, -7 | **62 → 92, +30** |
-| neutral · full · at ace level | 51 → 56, +5 | 51 → 59, +8 | 51 → 48, -3 | **51 → 92, +42** |
-| neutral · full · 1-2 below | 51 → 49, -2 | 51 → 42, -8 | **51 → 38, -13** | **51 → 91, +40** |
-| neutral · full · 3-4 below | 42 → 41, -1 | **42 → 30, -12** | **42 → 22, -19** | **42 → 83, +42** |
-| neutral · partial · at ace level | 55 → 60, +5 | 55 → 52, -3 | 55 → 52, -3 | **55 → 92, +37** |
-| neutral · partial · 1-2 below | 50 → 51, +1 | 50 → 48, -2 | 50 → 43, -7 | **50 → 87, +37** |
-| weak · full · at ace level | 59 → 52, -8 | 59 → 52, -8 | 59 → 52, -8 | **59 → 90, +31** |
-| weak · partial · at ace level | 50 → 49, -1 | 50 → 43, -7 | **50 → 39, -11** | **50 → 82, +32** |
-| weak · none · 3-4 below |  | 28 → 28, +1 | 28 → 26, -2 | **28 → 70, +42** |
+| strong · full · at ace level | 82 → 78, -3 | **82 → 73, -8** | **82 → 99, +18** | **82 → 72, -10** |
+| strong · partial · at ace level | 78 → 75, -3 | 78 → 80, +2 | **78 → 98, +20** | 78 → 72, -7 |
+| strong · none · at ace level | **77 → 72, -5** | 77 → 81, +4 | **77 → 94, +18** | 77 → 78, +1 |
+| neutral · full · at ace level | 51 → 53, +2 | 51 → 59, +8 | **51 → 92, +42** | 51 → 48, -3 |
+| neutral · full · 1-2 below | 51 → 52, +1 | 51 → 42, -8 | **51 → 91, +40** | **51 → 38, -13** |
+| neutral · partial · at ace level | 55 → 53, -2 | 55 → 52, -3 | **55 → 92, +37** | 55 → 52, -3 |
+| neutral · partial · 1-2 below | 50 → 51, +1 | 50 → 48, -2 | **50 → 87, +37** | 50 → 43, -7 |
+| neutral · none · at ace level | 63 → 62, -1 | **63 → 52, -11** | **63 → 96, +32** | **63 → 52, -11** |
+| neutral · none · 1-2 below | 45 → 48, +3 | 45 → 41, -4 | **45 → 93, +48** | 45 → 40, -5 |
+| neutral · none · 3-4 below | 37 → 38, +2 | 37 → 31, -6 | **37 → 81, +44** | **37 → 28, -9** |
+| weak · partial · at ace level | 50 → 49, -1 | 50 → 43, -7 | **50 → 82, +32** | **50 → 39, -11** |
+| weak · none · at ace level | 42 → 42, 0 | 42 → 34, -8 | **42 → 83, +41** | 42 → 35, -8 |
+| weak · none · 1-2 below | 36 → 36, 0 | 36 → 40, +4 | **36 → 87, +51** | **36 → 28, -8** |
 
 ## Sidney
 

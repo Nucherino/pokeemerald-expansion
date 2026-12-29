@@ -224,7 +224,7 @@ def compare(base: list, base_blocked: set, variant: Variant, matchups: dict, rul
 
         def add(rows, members, everyone, **what):
             found = sides(own_before, own_after, matches, members)
-            row = make_row(found, rules.band(what["matchup"], advice, level), found.members == len(members), few)
+            row = make_row(found, rules.band(what["matchup"], advice, level, what["boss"]), found.members == len(members), few)
             switches = sorted({f.levers for f in found.after if f.levers})
             row.update(common, **what, levers=" | ".join(switches) if switches else "",
                        types=f"{found.members}/{len(members)}" if what["type"] == C.ALL else "",

@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Done (228)
+## Done (229)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -171,6 +171,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-029](archive/BAL-029-simulator-the-five-levers-as-what-if-swi.md) | balance | Simulator: the five levers as what-if switches of a controlled fight, and named profiles | 1 | hard |  |
 | [BAL-030](archive/BAL-030-calibration-reports-what-each-lever-move.md) | balance | Calibration reports: what each lever moves (sensitivity), and the levels players would arrive with | 1 | normal |  |
 | [BAL-031](archive/BAL-031-strong-neutral-and-weak-the-owner-s-choi.md) | balance | Strong, neutral and weak: the owner's choice (the measured fights without advice) saved and made the tools' default | 1 | small |  |
+| [BAL-032](archive/BAL-032-rival-and-wally-fights-are-judged-by-one.md) | balance | Rival and Wally fights are judged by one band, the partial advice's, for every advice (the owner's choice) | 1 | small |  |
 | [BUG-001](archive/BUG-001-a-wild-low-key-toxtricity-becomes-amped.md) | bugs | A wild Low Key Toxtricity becomes Amped once caught | 1 | small |  |
 | [BUG-002](archive/BUG-002-raging-bull-shows-normal.md) | bugs | Raging Bull shows NORMAL | 1 | small |  |
 | [BUG-003](archive/BUG-003-raging-bull-counts-as-a-normal-attack-wh.md) | bugs | Raging Bull counts as a Normal attack where the hack asks for an attack of your type | 1 | small |  |

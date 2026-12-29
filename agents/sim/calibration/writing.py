@@ -200,7 +200,7 @@ def tables(out, cells: list, rules: targets.Targets):
                 row = [f"{group} · {advice}"]
                 for level in rules.steps:
                     found = now.get((boss, C.ALL, group, advice, level), [])
-                    row.append(f"{shown(found)} [{band_words(rules.band(group, advice, level))}]")
+                    row.append(f"{shown(found)} [{band_words(rules.band(group, advice, level, boss))}]")
                 row.append(shown(now.get((boss, C.ALL, group, advice, data.ARRIVED), [])) if C.exists(boss, advice) else C.NO_CELL)
                 rows.append(row)
         lines += table(["matchup · advice", *steps, "As players arrived (no band)"], rows)

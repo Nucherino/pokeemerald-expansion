@@ -151,7 +151,10 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   without advice** (the owner, Dec 29): a type's own standing against a boss, every type at the same level, before the
   mentor helps; the classes are kept in `agents/sim/calibration/matchups_measured.csv`. The 50-fight tables had half of
   the pairs otherwise (Flying weak and Normal strong against Brawly). The class follows the measured wins, not the type
-  chart: Water reads weak against Flannery, whose team answers it. No boss is changed before its cells are measured (BAL-026,
+  chart: Water reads weak against Flannery, whose team answers it. **A rival or Wally fight has one band, the partial advice's,
+  for every advice** (the owner, Dec 29): the mentor advises for the Gyms and the League only, so at such a fight a
+  team's advice is the last Gym's and all three advice rows win alike (the rival on Route 110, neutral at his level:
+  59 of 100 with full, partial or no advice). The rule is in `agents/sim/calibration/targets.json` (`one_band`). No boss is changed before its cells are measured (BAL-026,
   BAL-027). The paragraph below is the targets before these, kept until the new measurements replace it.
 - **Win targets before Dec 28:** first tries won by real players, for a type with a good / even / bad
   matchup. Gyms 1 to 3 as they were (81 to 91%), one level up for the types the Leader beats; Gyms 4 to 6 75 / 65 / 50; Gyms 7 and 8
