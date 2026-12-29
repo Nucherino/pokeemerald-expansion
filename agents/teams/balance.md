@@ -7,7 +7,7 @@ against the boss's strongest).
 **Read, cheapest first**
 1. `agents/results/gym_attempts.md` and `gym_attempts.csv`: each real game's team and level at every boss, win or loss.
 2. The measured fights against the bands. The report on the game as it is now is `agents/results/calibration_bal034/`.
-   The other `calibration_*` folders there measured the game before BAL-034: file no ticket from them (which is which:
+   The other `calibration_*` folders there measured the game before BAL-034: propose no ticket from them (which is which:
    `agents/sim/README.md`). `uv run agents/sim/calibration/report.py CSV… --out DIR` makes a report from a simulation's
    CSVs (those of past runs are in `agents/results`; `sim.csv` and `summary.csv` are not in git).
 3. A new simulation of the fights in question (no tokens, 130 to 220 battles a minute on four cores):
@@ -15,7 +15,7 @@ against the boss's strongest).
    the number of fights: `docs/WORKFLOWS.md`, "Balance". Never while a build runs.
 4. Real first tries (tokens: ask the orchestrator): one Haiku player per type, from the beginning of the game.
 
-**File a ticket when** a fight is outside its band for a type in real games, or in the simulator by more than 10
+**Propose a ticket when** a fight is outside its band for a type in real games, or in the simulator by more than 10
 points; a team has a move it cannot learn (`python3 agents/sim/check_sets.py`); a stretch needs grinding (levels
 gained on wild Pokémon before a boss, in `gym_attempts.csv`).
 

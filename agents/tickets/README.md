@@ -23,7 +23,7 @@ gives, and the orchestrator files them. A coder gives its log line in its report
 | `size` | `small` (one place), `normal`, `hard` (crosses systems: goes to the senior coder) |
 | `seen` | how many games or checks showed it. A repeat raises this; it does not get a new ticket |
 | `found_by`, `evidence` | who, and a file, line, picture or table row that shows it |
-| `tokens` | what building and reviewing it cost, as the allowance counts tokens (input 1, cache write 1.25, cache read 0.1, output 5); the orchestrator reads it from the agents' records with `agents/orchestrator/agent_cost.py`. Tickets from before Dec 29 hold a coder's own number or none |
+| `tokens` | what its agents cost (builder, reviewer, fixer; the orchestrator's own work on a ticket is not in an agent's record, so not in the number), as the allowance counts tokens (input 1, cache write 1.25, cache read 0.1, output 5); the orchestrator reads it from the agents' records with `agents/orchestrator/agent_cost.py`. Tickets from before Dec 29 hold a coder's own number or none |
 
 Below the fields: **What** (what a player sees, or what is wrong), **Proposed change** (the smallest one), **Log** (one
 line per step: who did what, which checks ran). Before it is built, the orchestrator adds
@@ -38,7 +38,7 @@ tickets are built at once only when their paths do not overlap.
 | `approved` | may be built | the orchestrator, when it gives it to a coder |
 | `building` | a coder is on it | the orchestrator, when the coder reports that its checks pass |
 | `review` | built, waiting for the orchestrator | the orchestrator: reviews, runs the batch's checks, merges |
-| `done` | on `master`, documents updated | |
+| `done` | merged into `dev`, documents updated. `dev` reaches `master` in batches; `docs/HANDOFF.md` says which tickets are not there yet | |
 | `dropped` | not a fault, a duplicate, or the owner said no. The Log says which | |
 
 `ticket.py` moves a ticket into `archive/` when it becomes `done` or `dropped`, and back out if it is reopened. Do not

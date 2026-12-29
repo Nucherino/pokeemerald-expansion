@@ -8,6 +8,6 @@
 
 **What agents are good for here.** Finding faults (misplaced, clipped, wrong palette, a wrong form's sprite) and fixes
 a script can make (a recolour, a moved anchor, a rebuilt sheet). Drawing new pixel art is not something they do well:
-file it as a wish with a reference and leave the drawing to the owner or an artist.
+propose it as a wish with a reference and leave the drawing to the owner or an artist.
 
 **A fault's fix needs no yes. New or changed art does.**

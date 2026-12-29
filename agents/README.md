@@ -30,7 +30,7 @@ app/pokeemerald.gba                    each run keeps its own copy of the ROM
 ```
 
 A player sees what a person would: a picture of each new place, the quest log's line, its own notes. It reports with
-the `bug` tool (bug, issue, idea, ui, review); `playthrough.py --report` collects the reports, and a team lead turns
-them into tickets.
+the `bug` tool (bug, issue, idea, ui, review); `playthrough.py --report` collects the reports, a team lead proposes
+tickets from them, and the orchestrator files those.
 
 Commands for all of this: [`docs/WORKFLOWS.md`](../docs/WORKFLOWS.md).

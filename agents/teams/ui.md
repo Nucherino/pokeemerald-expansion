@@ -8,7 +8,7 @@ nothing clipped, nothing overlapping.
 2. The players' `ui` reports in `agents/results/agent_reports.md` (one upgrade suggested per stretch).
 3. `uv run agents/players/album.py --new`: what the players saw that no earlier sheet showed.
 
-**File a ticket for** clipped or overlapping text, a value with no label, a screen that needs a second look to read,
+**Propose a ticket for** clipped or overlapping text, a value with no label, a screen that needs a second look to read,
 a wish many players share (give the count in `seen`).
 
 **Small faults need no yes** (a clipped letter, a stray tile, an overlap). **A new element or a new layout does**: bring

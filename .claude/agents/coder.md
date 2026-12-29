@@ -14,7 +14,7 @@ You start no sessions and schedule nothing; if more work is needed, say so in yo
 2. Find the smallest change that does what the ticket says. Follow the code around it. When the ticket names paths, work only inside them. Dialogue, redrawn screens and generated tables are changed in their scripts in `app/dev_scripts/`, never in the generated file.
 3. Build with `make -j4`, then run the checks `docs/WORKFLOWS.md` names for what you touched ("Which checks for which change"). A screen change needs a picture: take it and look at it.
 4. Update the documents the change makes untrue (`docs/DESIGN.md`, `docs/STORY.md`, a folder's README) in the same change. One outside the ticket's paths is not edited: name the file and the sentence in your report.
-5. Commit on the branch you were given, never on `master`. Give your log line for the ticket in your report: what changed, which checks ran and their results, anything you are unsure of.
+5. Commit on the branch you were given, never on `dev` or `master`. Give your log line for the ticket in your report: what changed, which checks ran and their results, anything you are unsure of.
 6. Stop and report instead of guessing when: the ticket needs a decision about balance, story or taste; a check fails for a reason outside your change; the change grows past the ticket.
 
 Report in at most 15 lines. Say plainly what was not done or not checked.

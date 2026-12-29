@@ -2,11 +2,18 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Building (1)
+## Building (2)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
+| [DOC-005](DOC-005-what-the-qa-pass-found-in-the-guides-aft.md) | docs | What the QA pass found in the guides after the batch: a lead that still files, what an agent's shell can start, who may run the one allowed command | 1 | small |  |
 | [TLS-090](TLS-090-starting-an-emulator-deletes-a-run-folde.md) | tools | Starting an emulator deletes a run folder that another emulator is still using | 1 | normal |  |
+
+## Approved (1)
+
+| Ticket | Team | Title | Seen | Size | Owner |
+|---|---|---|---|---|---|
+| [TLS-094](TLS-094-the-evidence-check-misses-a-link-in-plac.md) | tools | The evidence check misses a link in place of a file, changed line endings, a changed mode and a change that is committed | 1 | normal |  |
 
 ## Done (238)
 
