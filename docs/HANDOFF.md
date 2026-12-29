@@ -4,58 +4,104 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 29, 17:55 UTC): the owner's new brief for how the teams work, and its audit. Of the brief itself
-nothing is built yet; five answers are the owner's first. The audit's first fixes are in `dev`.**
-- **What the owner asked last (Dec 29, about 16:00 UTC):** a new way of working, given as one long brief: four teams
-  (balance, player experience, art, engineering), a documentation specialist and an independent checker, one queue
-  of tickets with more fields and states, the eighteen machines as one pool with a scheduler, tests chosen by what a
-  change touches, one folder of evidence per round, a report after every round. Its first step: an audit of
-  everything that exists, with nothing changed. **Done: `agents/results/architecture-audit.md`.** It holds the map,
-  the agents and the models they really use, what exists and what is missing, 24 places where documents and code
-  disagree and 7 where the brief and the standing rules disagree, the traps a scheduler must respect, the files to
-  create and to change, what stays, the strategy for the machines, the cost, the plan of work in the owner's eight
-  phases, and the commands that prove each piece.
-- **Nothing in the game or the tools was changed for it.** Run here on the unchanged build (`68370714`, ROM sha1
-  `015f9ed3b7…`): `make check` 5,833 passed and 0 failed of 6,271; smoke 55 of 55; the documents; the sets; the
-  calibration check (6 folders, 0 faults) and its 42 tests; and a build from clean in a second copy gave the same
-  ROM, byte for byte. Not run: the story check and the tool checks.
-- **Waiting for the owner (the audit's section 17).** Five come first: (D1) rounds and cost: four teams side by
-  side in a round, players still only on the owner's word, idle machines simulating from an approved list up to a
-  limit, a nightly test on GitHub only; (D2) who approves new art and balance changes (`CLAUDE.md`: the owner, for
-  all of them; the brief: an art director, and the owner for "major" ones); (D3) GitHub's checks, which have not
-  run since Dec 25, and protection of `master` and `dev` against forced pushes; (D4) the models as in the owner's
-  table, the senior coder kept, the machines' caretakers on Haiku; (D5) when to start, and the three small spends on
-  agents the plan of work needs. Four smaller ones: (D6) the one more command a pool machine may run unasked; (D7)
-  which list of five levers the documents use; (D8) whether the owner has a copy of round 5's games; (D9) where a
-  fixed copy of the emulator may be kept.
-- **Until the owner answers, the rules in `CLAUDE.md` and `agents/teams/README.md` stand as written.** Nothing that
-  depends on an answer is built before it.
-- **Done without waiting (Dec 29, 17:55 UTC): the audit's step 1b, three tickets, in `dev`.** Each was built by a
-  coder in its own worktree, reviewed by an agent that did not build it, put right once, then read and checked by
-  the orchestrator.
-  - TLS-088: the six tuning scripts from before the 27 bands (`gym_round.py`, `gym_level.py`, `rival_shift.py`,
-    `floor.py`, `tune_loop.sh`, `overnight.sh`) write only with `--owner-yes` or `OWNER_YES=1`; without it they say
-    what they would write and end with 2.
-  - TLS-089: `check_sets.py`, `fleet.sh check`, `screens.py` and `lag_survey.py` end with a failure on a fault;
-    `story_check.py --bosses` reads a type's name as a type; `worktree.sh` refuses a build that is not of the
-    commit; new `python3 tests/tools_check.py` (16 tests, no emulator).
-  - DOC-003: nine places where a document said what the code does not do; `screens.py` defaults to a round 4 save.
-  - Run on the merged change, this build (ROM `015f9ed3b7…`, no game file changed): the calibration folder's 46
-    tests, `tools_check.py` 16 of 16, `docs_check.py`, smoke 55 of 55, `screens.py` 96 pictures, the story check for
-    Fire with `--bosses FLANNERY_1` (1 of 1 clean), `check_play.py` whole. Not run: `make check` again (no game
-    file changed), the other 17 types of the story check, `lag_survey.py`, the two shell loops with `OWNER_YES=1`.
-- **Next without waiting:** the script steps the audit's section 15 names as needing no decision, no machine and no
-  player (3.1 tickets, 3.2 locks, 3.3 the scheduler's dry run, 3.6 the collector, 4.1 the gate, 5.1, 5.2, 5.4).
-- **Found by the audit, not yet put right** (its sections 8 and 9, each with the file): documents that still say a
-  push to `master` is checked on GitHub (waits for the owner's word on GitHub's checks); `agents/teams/balance.md`
-  on the method before the 27 bands (it now names scripts that refuse to write); `keep.sh` ending every machine's
-  commits with one old session's link; a start of the emulator that deletes a run folder still in use (built with
-  the locks, step 3.2); round 5's games themselves (`r5b`) in no branch, only the tables made from them.
-- **Learned about the runtime today:** a subagent has no tool to start another subagent, so a lead cannot give work
-  to members; it is offered the tools that start cloud sessions and scheduled tasks, and no role file forbids
-  them (the audit's T22). Every model and effort of the owner's table starts as a subagent. A worktree that the
-  session's own agent tools make for a coder starts at the commit the session began on, not at the head: name the
-  commit in the coder's brief and let it move its branch forward first (all three coders had to).
+**Start here (Dec 29, 20:10 UTC): phase 1 of the owner's directive is done. Twelve tickets are in `dev`, none on
+`master`. Seven answers are the owner's before anything of the later phases that depends on them.**
+- **What the owner asked last (Dec 29, evening):** a directive, "audit-driven implementation": treat the audit
+  (`agents/results/architecture-audit.md`) as the specification; protect the game, the simulator, the stored
+  evidence and the players' tools; verify what changed since the audit; write an audit-delta report; put the
+  immediate faults right, each with a ticket, tests and a reviewer that did not build it; start nothing paid and
+  assume no approval. Earlier the same day: the brief for four teams, a pool of machines and a scheduler, of which
+  the audit was the first step. **Both are done as far as they go without an answer:
+  `agents/results/audit-delta.md`** says what changed, which findings are put right and by which ticket, what
+  the directive changes in the audit's plan, what needs no decision, and the decisions.
+- **The state.** Commit: the head of `dev` and of the session's branch (`git log -1`); `master` is at `68370714`,
+  the audit's commit, and does not have the twelve tickets below. Worktrees: none. The session's branch: `claude/awesome-cannon-h5olo6`, the same commit as `dev`. Other branches on GitHub: one old
+  machine branch (`claude/r5e-fighting`). Cloud sessions, scheduled tasks, players: none running, none started
+  today. The 18 simulator machines of the blocks below are archived (the list of sessions at 20:00 UTC: of the 40
+  newest, back to Dec 28, only this session is alive; older ones were not all read): the lines below that tell a
+  new session to message them no longer hold. Open tickets: none
+  (`agents/tickets/BOARD.md`). The game decisions still owed to the owner from before (Phoebe, the advice table,
+  the showcase, a release) are in the block below and stand.
+- **The game is unchanged since the audit.** No file under `app/` changed (`git diff --stat 68370714 HEAD -- app`
+  shows nothing) and the ROM is the same (sha1 `015f9ed3b7…`). The simulator's hashed files, the saved games, the
+  stored results and the closed tickets' text are unchanged too, and `python3 tests/evidence_check.py` fails when
+  one of those changes (it does not watch the rest of `app/`).
+- **Done today, all in `dev`, not on `master`.** Each built by one agent in a worktree of its own (TLS-093 and
+  DOC-005 by the orchestrator), faulted by an agent that did not build it, put right, read by the orchestrator.
+  - TLS-088: the six old tuning scripts write only with `--owner-yes` or `OWNER_YES=1`.
+  - TLS-089: four checks that ended with success on a fault; `worktree.sh` refuses a stale build;
+    `python3 tests/tools_check.py`.
+  - TLS-090: a start of the emulator never takes a run folder that another job has open: the job holds a lock beside
+    the folder (`agents/runs/.NAME.lock`) until its emulator is closed, and a second start is refused and changes
+    nothing. A second simulator job in the same checkout now waits and asks again without end, where before it
+    emptied the first one's folder: still one simulator job a checkout.
+  - TLS-091: `tests/docs_check.py` also reads the commands documents give (options, `make` targets); new
+    `tests/evidence_check.py`.
+  - TLS-092: every role file withholds the tools that start cloud sessions and scheduled tasks; only the
+    orchestrator writes tickets; `python3 agents/orchestrator/check_config.py`.
+  - TLS-093: `python3 agents/orchestrator/agent_cost.py` counts tokens per agent and per ticket from the agents'
+    own records, as the allowance counts them.
+  - TLS-094: the evidence check also looks at the last commit, and finds links, changed line endings and modes.
+  - TLS-095: `fleet.sh` takes only the thirteen settings it knows (it took any `NAME=value`, `PATH` included, and
+    its play line runs without a question).
+  - TLS-096: a start of the emulator that fails ends its mGBA; tests for the four scripts DOC-003 changed.
+  - DOC-003, DOC-004, DOC-005: places where documents, briefs and role files contradicted the code or each other.
+- **The last checks, on the final tree.** Commit `e1b4cb7d18` (the code; only tickets and documents changed after
+  it), ROM sha1 `015f9ed3b7…`, Dec 29, in the main checkout. From 20:12 UTC, one after another:
+  `tests/play/check_server.py` (with its three new cases), `check_harness.py`, smoke 55 of 55, `check_double_ko.py`,
+  `check_play.py` (still running when this was written; it passed on the tree before TLS-096, 757 s). At 20:13 UTC, while those ran: `tests/docs_check.py` (33 documents, 0 missing paths, 0
+  stale commands); `tests/tools_check.py` (49 tests); `tests/evidence_check.py` (4,135 stored files and 251 closed
+  tickets, 0 changed); `agents/orchestrator/check_config.py` (5 role files, 0 faults); the tests in
+  `agents/orchestrator/tests` (39), `agents/sim/tests` (4) and `agents/sim/calibration/tests` (42);
+  `agents/sim/check_sets.py`; `agents/sim/calibration/check.py` (6 folders, 0 faults). All that had ended passed. Run by TLS-090's
+  coder in its worktree, before TLS-096, not again here: the story check for Fire (1 of 1 clean) and a simulator
+  run of 160 fights with one restart of the emulator. Not run: `make check` (no game file changed since the audit,
+  where it passed); the other 17 types of the story check; `screens.py`; the palettes check; `lag_survey.py` over
+  the maps; a real `fleet.sh check`; the two old shell loops with `OWNER_YES=1`. There are no check records yet (the
+  audit's step 4.1): this paragraph is the record.
+- **Spending.** Counted by `agent_cost.py`, weighted as the allowance counts: the day's 75 agents 30.3 million
+  tokens (Sonnet 23.1; the session's own model 6.9, in the audit's checkers, critics and probes; Haiku 0.2; Opus
+  0.1): the audit 11.45, the checkers of its draft 4.60, the first three tickets 2.91, the other nine tickets
+  8.96, the two independent checkers 2.07, probes 0.27 (`agents/results/rounds.md`). Not in an agent's record: the
+  orchestrator's own turns, about 8 million more; the 18 simulator machines of the morning, not yet totalled. The
+  session's own estimate was about $113 at 18:45 UTC (an estimate, not a bill). **The allowance is not known:**
+  the block below says the week is nearly used up; a session started here at 18:07 UTC was told 4% of the week is
+  used (new week Dec 31, 19:00 UTC). Only the plan's usage page, which the owner can open, decides. Start nothing
+  on the lower number.
+- **Waiting for the owner** (`agents/results/audit-delta.md`, section 8). D1: rounds and cost (four teams side by
+  side; players only on the owner's word; simulator time on idle machines from an approved list, **and its
+  limit**; a nightly run on GitHub). D3: GitHub's checks have not run since Dec 25 and neither `master` nor `dev`
+  is protected; both are settings only the owner can see and change. D4: the models and efforts of the directive's
+  table (today's real settings stay until the yes). D5: nothing paid without a yes: starting each seat once, a real
+  machine, the four teams' round, players. D6: what a pool machine may run unasked (and today's unasked command,
+  `fleet.sh play`, is allowed in every session of the project and passes values on unchecked). D8: does the owner
+  have a copy of round 5's games? D9: where a fixed copy of the emulator may be kept. Closed by the directive: D2
+  (the owner authorizes art and balance; teams recommend) and D7 (the five lever families of Dec 29; levels are a
+  dimension of measurement).
+- **`CLAUDE.md` has two sentences that are no longer so and two that lack something.** It is the owner's file and
+  was not changed: rule 1
+  ("that push runs every automatic check on GitHub": they are off, D3); "players start from saved games" (every
+  game starts at the beginning); "each coder gets one ticket and its own git worktree; at most three at once"
+  (lacks: only when their paths do not overlap); its table of `agents/` lacks `orchestrator/`.
+- **The first act of the next session:** start one `inspector` and ask which tools it is offered. The role files'
+  line was measured to work on a scratch project, but this session had read the role files before the change, so
+  its agents still had the session tools. If the inspector is offered a tool that starts sessions or scheduled
+  tasks, the line does not hold: say so in `agents/teams/README.md` ("What an agent can really do") and tell the
+  owner.
+- **The next safe work** (no decision, no machine, no player; the audit's steps): 2.1 a file of the seats' models
+  (`models.yaml`, in a new folder for the teams' settings beside `agents/orchestrator/`) with today's seats and its check; 3.1 the tickets' new fields and states, with the migration by script; 3.2
+  `resources.yaml`, `locks.py`, the guard in `app/Makefile`; 3.3 the scheduler's dry run; 3.6 and 5.4
+  `aggregate.py` on round 4; 4.1 the routing of tests, `pre_push.py`, check records, the local hook; 5.1, 5.2;
+  5.3 the digest on round 4's answers. Phase 7 only on the owner's word.
+- **Learned about the runtime today.** A subagent has no tool to start another subagent, so the orchestrator starts
+  every member of a team. A session reads the role files when it starts. An agent started without a role file (a
+  workflow's reviewer) is offered every tool of the session. The workflow tool's "total tokens" is not what the
+  allowance counts (the weighted number is about 2.8 times it). A worktree that the session's own agent tools make
+  starts at the commit the session began on: use `sh agents/teams/worktree.sh ID` and name the folder in the brief.
+  A reviewer told not to start an emulator may still do so to see a test fail: give emulator tickets one reviewer
+  at a time. An agent that built and reviewed nothing finds more than the reviewer did, in code and in the
+  orchestrator's own reports: both such checks today found false statements. Plan one for every batch. Run every check again on the final tree after the last merge: `tools_check.py` was red on `dev` for a
+  few hours today because a count was reported from before the last merge (put right in TLS-091).
 
 **The block before (Dec 29, 15:15 UTC). The plan's week is nearly used up (it begins again Dec 31, 19:00 UTC): this
 block is what a new session needs about the game; the Dec 28 block below is how it came about.**
