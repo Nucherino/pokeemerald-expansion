@@ -4,7 +4,7 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 29, 20:10 UTC): phase 1 of the owner's directive is done. Twelve tickets are in `dev`, none on
+**Start here (Dec 29, 20:30 UTC): phase 1 of the owner's directive is done. Twelve tickets are in `dev`, none on
 `master`. Seven answers are the owner's before anything of the later phases that depends on them.**
 - **What the owner asked last (Dec 29, evening):** a directive, "audit-driven implementation": treat the audit
   (`agents/results/architecture-audit.md`) as the specification; protect the game, the simulator, the stored
@@ -49,11 +49,11 @@ done, and commit it with the work. The repository is public: no names, addresses
 - **The last checks, on the final tree.** Commit `e1b4cb7d18` (the code; only tickets and documents changed after
   it), ROM sha1 `015f9ed3b7…`, Dec 29, in the main checkout. From 20:12 UTC, one after another:
   `tests/play/check_server.py` (with its three new cases), `check_harness.py`, smoke 55 of 55, `check_double_ko.py`,
-  `check_play.py` (still running when this was written; it passed on the tree before TLS-096, 757 s). At 20:13 UTC, while those ran: `tests/docs_check.py` (33 documents, 0 missing paths, 0
+  `check_play.py` (716 s), ended 20:27 UTC, no emulator left running. At 20:13 UTC, while those ran: `tests/docs_check.py` (33 documents, 0 missing paths, 0
   stale commands); `tests/tools_check.py` (49 tests); `tests/evidence_check.py` (4,135 stored files and 251 closed
   tickets, 0 changed); `agents/orchestrator/check_config.py` (5 role files, 0 faults); the tests in
   `agents/orchestrator/tests` (39), `agents/sim/tests` (4) and `agents/sim/calibration/tests` (42);
-  `agents/sim/check_sets.py`; `agents/sim/calibration/check.py` (6 folders, 0 faults). All that had ended passed. Run by TLS-090's
+  `agents/sim/check_sets.py`; `agents/sim/calibration/check.py` (6 folders, 0 faults). All passed. Run by TLS-090's
   coder in its worktree, before TLS-096, not again here: the story check for Fire (1 of 1 clean) and a simulator
   run of 160 fights with one restart of the emulator. Not run: `make check` (no game file changed since the audit,
   where it passed); the other 17 types of the story check; `screens.py`; the palettes check; `lag_survey.py` over
