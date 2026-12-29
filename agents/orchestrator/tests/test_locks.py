@@ -279,12 +279,14 @@ class Settings(unittest.TestCase):
         self.assertEqual([name for name, kind in s["job_kinds"].items() if kind["priority"] == "idle-simulator"], ["idle-sim"])
 
 
-@unittest.skipUnless(shutil.which("make") and Path("/proc/self/stat").exists() and (REPO / "app/Makefile").exists(), "needs make and /proc")
+@unittest.skipUnless(shutil.which("make") and shutil.which("arm-none-eabi-gcc") and Path("/proc/self/stat").exists(), "needs make, the compiler and /proc")
 class BuildGuard(unittest.TestCase):
-    """The real app/Makefile, read by make without building (-n), beside a stand-in emulator on this checkout."""
+    """The real app/Makefile, read by make without building the game (-n), beside a stand-in emulator on this
+    checkout. In a checkout that has never been built, make first builds its own tools and the generated sources
+    (it does that even under -n), which takes some minutes once; no ROM is written."""
 
     def make(self, *goals: str) -> subprocess.CompletedProcess:
-        return subprocess.run(["make", "-n", "-C", str(REPO / "app"), *goals], capture_output=True, text=True, timeout=120)
+        return subprocess.run(["make", "-n", "-C", str(REPO / "app"), *goals], capture_output=True, text=True, timeout=1800)
 
     def test_a_build_beside_an_emulator_is_refused_with_one_line(self) -> None:
         if locks.busy(REPO):
