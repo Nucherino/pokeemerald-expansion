@@ -2,9 +2,14 @@
 
 Against the audit's commit (BASE), with git only:
 - every file that was then under agents/saved_runs/, agents/results/, agents/sim/calibration/ or agents/mcp/saves/,
-  and each of FILES, is still there with the same bytes;
+  and each of FILES, is still there with the same bytes and the same mode;
 - every ticket that was then closed (agents/tickets/archive/) still has its text after the header, lines only added.
   A ticket that was reopened is read in agents/tickets/.
+It looks twice, at the working tree and at what the last commit (HEAD) holds: a committed change is found though the
+file on disk was put back. A link in place of one of these files, or of a folder above it, is a fault, whatever is
+behind it.
+Known limit: of a closed ticket only the text is compared, not the header or the mode, and lines may be added anywhere
+in it (a ticket's Log grows, and a reopened one moves), so a line put between others is not found.
 New files are fine, and are not watched: PINNED names records written since then that are kept as they are.
 ALLOWED names what may differ: add a line there, with the date and the reason, for a change that is meant to be.
 
@@ -26,15 +31,17 @@ ARCHIVE = "agents/tickets/archive"
 # "differs": anything.
 ALLOWED = {
     "agents/results/rounds.md": ("grows", "Dec 29", "each round of work adds its row"),
-    # The games and the tries of rounds 1 to 4. `playthrough.py --report` writes these tables, and with them
-    # agent_reports.md and gym_attempts.md, again from the games on one machine alone, and keep.sh commits that on the
-    # machine's branch. Brought to dev like that, the other rounds' rows would be gone: so rows may be added here, and
-    # the two digests may not change at all. A round that is meant to change them adds its line here, with its date.
+    # The games and the tries of rounds 1 to 4. Every run of agents/players/playthrough.py ends in its report(), with or
+    # without --report. That writes these tables, and with them agent_reports.md and gym_attempts.md, again from the
+    # games on one machine alone: agent_reports.md even where there is no game, the others where there are games or
+    # tries to put in them. keep.sh runs --report while a batch plays and commits the four on the machine's branch.
+    # Brought to dev like that, the other rounds' rows would be gone: so rows may be added here, and the two digests
+    # may not change at all. A round that is meant to change them adds its line here, with its date.
     "agents/results/gym_attempts.csv": ("grows", "Dec 29", "a round's collection adds its rows"),
     "agents/results/playthrough_runs.csv": ("grows", "Dec 29", "a round's collection adds its rows"),
 }
 # Records written after the audit's commit and kept as they are: path -> the id git gives its bytes
-# (`git hash-object PATH`).
+# (`git hash-object PATH`). A new one is reported missing in the last commit until it is committed.
 PINNED = {
     "agents/results/architecture-audit.md": "b8424f935f6bd10a7731fce2cf9f0dccd613f38a",  # the audit of Dec 29, as its plan stood when the fixes began
 }
@@ -44,10 +51,38 @@ def git(*args: str, **more) -> bytes:
     return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, check=True, **more).stdout
 
 
-def at_base(*paths: str) -> dict[str, str]:
-    """path -> what git held there at BASE, for every file under the paths."""
-    entries = git("ls-tree", "-r", "-z", BASE, "--", *paths).decode().split("\0")
-    return {path: meta.split()[2] for meta, path in (e.split("\t", 1) for e in entries if e)}
+LINK = "120000"  # the mode git gives a link
+
+
+def at(commit: str, *paths: str) -> dict[str, tuple[str, str]]:
+    """path -> (mode, id) of what git holds at a commit, for every file and link under the paths (none: everything)."""
+    entries = git("ls-tree", "-r", "-z", commit, "--", *paths).decode().split("\0")
+    return {path: (meta.split()[0], meta.split()[2]) for meta, path in (e.split("\t", 1) for e in entries if e)}
+
+
+def way(path: str) -> list[str]:
+    """The folders above a path, from the top, then the path."""
+    parts = path.split("/")
+    return ["/".join(parts[:i]) for i in range(1, len(parts) + 1)]
+
+
+def on_disk(paths: list[str]) -> dict[str, tuple[str, str]]:
+    """As `at`, of these paths in the working tree. A link on the way to one is listed under its own name."""
+    # core.filemode false: a disk that keeps no modes, so none is compared there
+    modes = git("config", "--type=bool", "--default=true", "core.filemode").strip() == b"true"
+    state, there = {}, []
+    for path in paths:
+        link = next((part for part in way(path) if (ROOT / part).is_symlink()), None)
+        if link:
+            state[link] = (LINK, "")
+        elif (ROOT / path).is_file():
+            there.append(path)
+    # --no-filters: the bytes on disk, which are what the simulator hashes
+    ids = git("hash-object", "--no-filters", "--stdin-paths", input="\n".join(there).encode()).decode().split()
+    for path, blob in zip(there, ids):
+        mode = "100755" if (ROOT / path).stat().st_mode & 0o100 else "100644"
+        state[path] = (mode if modes else "", blob)
+    return state
 
 
 def only_added(old: list, new: list) -> bool:
@@ -56,53 +91,68 @@ def only_added(old: list, new: list) -> bool:
     return all(line in rest for line in old)
 
 
-def changed_files(files: dict[str, str]) -> list[str]:
-    there = [path for path in files if (ROOT / path).is_file()]
-    # --no-filters: the bytes on disk, which are what the simulator hashes
-    now = dict(zip(there, git("hash-object", "--no-filters", "--stdin-paths", input="\n".join(there).encode()).decode().split()))
-    out = []
-    for path, was in files.items():
-        may = ALLOWED.get(path, ("",))[0]
-        if now.get(path) == was or may == "differs":
-            continue
-        if path not in now:
-            out.append(f"missing: {path}")
-        elif may != "grows":
-            out.append(f"changed: {path}")
-        elif not only_added(git("cat-file", "blob", was).splitlines(), (ROOT / path).read_bytes().splitlines()):
-            out.append(f"lines taken out or altered: {path}")
-    return out
+def faults(state: dict, read, files: dict, tickets: dict) -> list[str]:
+    """What is wrong in one state, the working tree's or a commit's. read(path) gives the bytes a path has there."""
+    def link_to(path: str):
+        return next((part for part in way(path) if state.get(part, ("",))[0] == LINK), None)
 
-
-def changed_pinned() -> list[str]:
-    there = [path for path in PINNED if (ROOT / path).is_file()]
-    now = dict(zip(there, git("hash-object", "--no-filters", "--stdin-paths", input="\n".join(there).encode()).decode().split()))
-    return [f"missing: {path}" if path not in now else f"changed (a record kept as it is): {path}"
-            for path, was in PINNED.items() if now.get(path) != was]
-
-
-def changed_tickets(tickets: dict[str, str]) -> list[str]:
     def text(ticket: bytes) -> list[bytes]:
         return ticket.split(b"---\n", 2)[-1].splitlines()
 
     out = []
-    for path, was in tickets.items():
+    for path, (mode, was) in files.items():
+        may = ALLOWED.get(path, ("",))[0]
+        if may == "differs":
+            continue
+        if link_to(path):
+            out.append(f"a link where a file was: {link_to(path)}")
+            continue
+        if path not in state:
+            out.append(f"missing: {path}")
+            continue
+        mode_now, now = state[path]
+        if mode_now and mode_now != mode:
+            out.append(f"mode changed ({mode} to {mode_now}): {path}")
+        if now == was:
+            continue
+        if may != "grows":
+            out.append(f"changed: {path}")
+        # with their endings: a line whose ending changed is an altered line
+        elif not only_added(git("cat-file", "blob", was).splitlines(True), read(path).splitlines(True)):
+            out.append(f"lines taken out or altered: {path}")
+    for path, was in PINNED.items():
+        if link_to(path):
+            out.append(f"a link where a file was: {link_to(path)}")
+        elif path not in state:
+            out.append(f"missing: {path}")
+        elif state[path][1] != was:
+            out.append(f"changed (a record kept as it is): {path}")
+    for path, (_, was) in tickets.items():
         if ALLOWED.get(path, ("",))[0] == "differs":
             continue
-        now = next((f for f in (ROOT / path, ROOT / "agents/tickets" / Path(path).name) if f.is_file()), None)
+        now = next((p for p in (path, f"agents/tickets/{Path(path).name}") if p in state or link_to(p)), None)
         if now is None:
             out.append(f"missing: {path}")
-        elif not only_added(text(git("cat-file", "blob", was)), text(now.read_bytes())):
+        elif link_to(now):
+            out.append(f"a link where a file was: {link_to(now)}")
+        elif state[now][1] != was and not only_added(text(git("cat-file", "blob", was)), text(read(now))):
             out.append(f"text taken out or altered: {path}")
-    return out
+    return list(dict.fromkeys(out))  # a linked folder is named once, not once for every file behind it
 
 
 def main() -> int:
     if subprocess.run(["git", "cat-file", "-e", f"{BASE}^{{commit}}"], cwd=ROOT, capture_output=True).returncode:
         print(f"not run: the audit's commit {BASE[:10]} is not in this clone (a shallow clone?). `git fetch --unshallow` brings it.")
         return 3
-    files, tickets = at_base(*FOLDERS, *FILES), at_base(ARCHIVE)
-    bad = changed_files(files) + changed_pinned() + changed_tickets(tickets)
+    files, tickets = at(BASE, *FOLDERS, *FILES), at(BASE, ARCHIVE)
+    disk = on_disk([*files, *PINNED, *tickets, *(f"agents/tickets/{Path(path).name}" for path in tickets)])
+    head = at("HEAD")
+    found = {}
+    for where, state, read in (("in the working tree", disk, lambda path: (ROOT / path).read_bytes()),
+                               ("in the last commit", head, lambda path: git("cat-file", "blob", head[path][1]))):
+        for fault in faults(state, read, files, tickets):
+            found.setdefault(fault, []).append(where)
+    bad = [f"{fault} ({' and '.join(where)})" for fault, where in found.items()]
     print(*bad, sep="\n", end="\n" if bad else "")
     print(f"{len(files)} stored files and {len(tickets)} closed tickets against {BASE[:10]}, {len(PINNED)} later records: "
           f"{len(bad)} changed or missing")

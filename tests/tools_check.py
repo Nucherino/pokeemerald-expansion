@@ -325,7 +325,7 @@ class Evidence(Folder):
     """evidence_check.py on a made-up repository whose first commit stands in for the audit's."""
     TICKET = "agents/tickets/archive/BUG-001-a.md"
     REPORTS = ["agents/results/agent_reports.md", "agents/results/gym_attempts.csv", "agents/results/gym_attempts.md",
-               "agents/results/playthrough_runs.csv"]  # what playthrough.py --report writes and keep.sh commits
+               "agents/results/playthrough_runs.csv"]  # what playthrough.py's report() writes and keep.sh commits
 
     def setUp(self) -> None:
         super().setUp()
@@ -348,10 +348,10 @@ class Evidence(Folder):
         self.assertEqual(done.stderr, "")
         return done.returncode, done.stdout
 
-    def found(self, *lines: str) -> None:
+    def found(self, *lines: str, where: str = "in the working tree") -> None:
         code, said = self.check()
         self.assertEqual(code, 1, said)
-        self.assertEqual(said.splitlines()[:-1], list(lines))
+        self.assertEqual(said.splitlines()[:-1], [f"{line} ({where})" for line in lines])
 
     def test_nothing_changed(self) -> None:
         write(self.repo / "agents/results/new.csv", "new\n")
@@ -367,10 +367,63 @@ class Evidence(Folder):
     def test_change_that_is_committed(self) -> None:
         write(self.repo / "agents/results/sim.csv", "other\n")
         commit_all(self.repo)
-        self.found("changed: agents/results/sim.csv")
+        self.found("changed: agents/results/sim.csv", where="in the working tree and in the last commit")
+
+    def test_change_that_is_committed_and_put_back_on_disk(self) -> None:
+        record, run = "agents/results/a-record.md", "agents/saved_runs/run"
+        write(self.repo / record, "as written\n")
+        blob = git(self.repo, "hash-object", record).strip()
+        write(self.script, self.script.read_text().replace("PINNED = {", f'PINNED = {{"{record}": "{blob}",'))
+        commit_all(self.repo)
+        self.assertEqual(self.check()[0], 0)
+        write(self.repo / "agents/results/sim.csv", "other\n")
+        write(self.repo / "agents/results/rounds.md", "| one |\n")
+        write(self.repo / record, "rewritten\n")
+        write(self.repo / self.TICKET, "---\nstatus: done\n---\n## What\n")
+        (self.repo / "agents/sim/sim.py").chmod(0o755)
+        shutil.move(self.repo / run, self.root / "moved")
+        (self.repo / run).symlink_to(self.root / "moved")
+        commit_all(self.repo)
+        (self.repo / run).unlink()  # the disk is put back as it was, the commit stays
+        shutil.move(self.root / "moved", self.repo / run)
+        write(self.repo / "agents/results/sim.csv", "kept\n")
+        write(self.repo / "agents/results/rounds.md", "| one |\n| two |\n")
+        write(self.repo / record, "as written\n")
+        write(self.repo / self.TICKET, "---\nstatus: done\n---\n## What\nit broke\n\n## Log\n- fixed\n")
+        (self.repo / "agents/sim/sim.py").chmod(0o644)
+        self.found("lines taken out or altered: agents/results/rounds.md", "changed: agents/results/sim.csv",
+                   f"a link where a file was: {run}", "mode changed (100644 to 100755): agents/sim/sim.py",
+                   f"changed (a record kept as it is): {record}", f"text taken out or altered: {self.TICKET}",
+                   where="in the last commit")
+
+    def test_link_in_place_of_a_file(self) -> None:
+        shutil.move(self.repo / "agents/sim/sim.py", self.root / "sim.py")  # an identical copy, outside
+        (self.repo / "agents/sim/sim.py").symlink_to(self.root / "sim.py")
+        self.found("a link where a file was: agents/sim/sim.py")
+
+    def test_link_in_place_of_a_folder(self) -> None:
+        shutil.move(self.repo / "agents/saved_runs", self.root / "moved")
+        (self.repo / "agents/saved_runs").symlink_to(self.root / "moved")
+        self.found("a link where a file was: agents/saved_runs")
+
+    def test_changed_mode(self) -> None:
+        (self.repo / "agents/sim/sim.py").chmod(0o755)
+        self.found("mode changed (100644 to 100755): agents/sim/sim.py")
+        git(self.repo, "config", "core.filemode", "false")  # a disk that keeps no modes
+        self.assertEqual(self.check()[0], 0)
+
+    def test_line_endings_in_a_file_that_may_grow(self) -> None:
+        write(self.repo / "agents/results/rounds.md", "| one |\r\n| two |\r\n| three |\r\n")
+        self.found("lines taken out or altered: agents/results/rounds.md")
+
+    def test_last_newline_cut_in_a_file_that_may_grow(self) -> None:
+        write(self.repo / "agents/results/rounds.md", "| one |\n| two |")
+        self.found("lines taken out or altered: agents/results/rounds.md")
 
     def test_allowed_to_grow(self) -> None:
         write(self.repo / "agents/results/rounds.md", "| one |\n| two |\n| three |\n")
+        self.assertEqual(self.check()[0], 0)
+        commit_all(self.repo)
         self.assertEqual(self.check()[0], 0)
         write(self.repo / "agents/results/rounds.md", "| one |\n| 2 |\n| three |\n")
         self.found("lines taken out or altered: agents/results/rounds.md")
@@ -387,12 +440,17 @@ class Evidence(Folder):
                 write(self.repo / name, "kept\nthe new round\n")
         code, said = self.check()
         self.assertEqual(code, 0, said)
+        commit_all(self.repo)
+        code, said = self.check()
+        self.assertEqual(code, 0, said)
 
     def test_a_later_record_kept_as_it_is(self) -> None:
         record = "agents/results/a-record.md"
         write(self.repo / record, "as written\n")
         blob = git(self.repo, "hash-object", record).strip()
         write(self.script, self.script.read_text().replace("PINNED = {", f'PINNED = {{"{record}": "{blob}",'))
+        self.found(f"missing: {record}", where="in the last commit")  # a new one is committed with its line
+        commit_all(self.repo)
         code, said = self.check()
         self.assertEqual(code, 0, said)
         write(self.repo / record, "as written\nand a line more\n")
