@@ -2,6 +2,12 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
+## Building (1)
+
+| Ticket | Team | Title | Seen | Size | Owner |
+|---|---|---|---|---|---|
+| [TLS-096](TLS-096-left-by-the-last-check-a-start-that-fail.md) | tools | Left by the last check: a start that fails leaves its emulator running, and DOC-003's script changes have no tests | 1 | normal |  |
+
 ## Done (242)
 
 | Ticket | Team | Title | Seen | Size | Owner |
