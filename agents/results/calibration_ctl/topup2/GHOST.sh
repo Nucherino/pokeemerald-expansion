@@ -1,0 +1,6 @@
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRENDAN_EVER_GRANDE --types GHOST --advice none --delta 0 -n 250 --out agents/results/sim_ctl_GHOST.csv --summary agents/results/summary_sim_ctl_GHOST.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses SIDNEY --types GHOST --advice none --delta 0 -n 500 --out agents/results/sim_ctl_GHOST.csv --summary agents/results/summary_sim_ctl_GHOST.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses TATE_AND_LIZA_1 --types GHOST --advice full --delta -1 -2 -n 125 --out agents/results/sim_ctl_GHOST.csv --summary agents/results/summary_sim_ctl_GHOST.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses NORMAN_1 --types GHOST --advice full partial --delta -1 -2 -n 125 --out agents/results/sim_ctl_GHOST.csv --summary agents/results/summary_sim_ctl_GHOST.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses NORMAN_1 --types GHOST --advice full --delta -3 -4 -n 125 --out agents/results/sim_ctl_GHOST.csv --summary agents/results/summary_sim_ctl_GHOST.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses SIDNEY --types GHOST --advice partial --delta -3 -4 -n 250 --out agents/results/sim_ctl_GHOST.csv --summary agents/results/summary_sim_ctl_GHOST.csv

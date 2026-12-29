@@ -1,0 +1,6 @@
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLACE --types NORMAL --advice partial --delta 0 -n 334 --out agents/results/sim_ctl_NORMAL.csv --summary agents/results/summary_sim_ctl_NORMAL.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses PHOEBE --types NORMAL --advice partial none --delta 0 -n 500 --out agents/results/sim_ctl_NORMAL.csv --summary agents/results/summary_sim_ctl_NORMAL.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLACE --types NORMAL --advice full partial --delta -1 -2 -n 167 --out agents/results/sim_ctl_NORMAL.csv --summary agents/results/summary_sim_ctl_NORMAL.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses PHOEBE --types NORMAL --advice partial --delta -1 -2 -n 250 --out agents/results/sim_ctl_NORMAL.csv --summary agents/results/summary_sim_ctl_NORMAL.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLACE --types NORMAL --advice full --delta -3 -4 -n 167 --out agents/results/sim_ctl_NORMAL.csv --summary agents/results/summary_sim_ctl_NORMAL.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses PHOEBE --types NORMAL --advice partial --delta -3 -4 -n 250 --out agents/results/sim_ctl_NORMAL.csv --summary agents/results/summary_sim_ctl_NORMAL.csv

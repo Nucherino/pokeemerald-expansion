@@ -1,0 +1,5 @@
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLY_MAUVILLE --types GRASS --advice full partial none --delta 0 -n 250 --out agents/results/sim_ctl_GRASS.csv --summary agents/results/summary_sim_ctl_GRASS.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses DRAKE --types GRASS --advice partial --delta 0 -n 250 --out agents/results/sim_ctl_GRASS.csv --summary agents/results/summary_sim_ctl_GRASS.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses TATE_AND_LIZA_1 --types GRASS --advice full --delta -1 -2 -n 125 --out agents/results/sim_ctl_GRASS.csv --summary agents/results/summary_sim_ctl_GRASS.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLY_MAUVILLE --types GRASS --advice none --delta -1 -2 -n 125 --out agents/results/sim_ctl_GRASS.csv --summary agents/results/summary_sim_ctl_GRASS.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLY_MAUVILLE --types GRASS --advice none --delta -3 -4 -n 125 --out agents/results/sim_ctl_GRASS.csv --summary agents/results/summary_sim_ctl_GRASS.csv

@@ -1,0 +1,7 @@
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLY_MAUVILLE --types DARK --advice full partial none --delta 0 -n 250 --out agents/results/sim_ctl_DARK.csv --summary agents/results/summary_sim_ctl_DARK.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses PHOEBE --types DARK --advice partial --delta 0 -n 250 --out agents/results/sim_ctl_DARK.csv --summary agents/results/summary_sim_ctl_DARK.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses TATE_AND_LIZA_1 --types DARK --advice full --delta -1 -2 -n 125 --out agents/results/sim_ctl_DARK.csv --summary agents/results/summary_sim_ctl_DARK.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLY_MAUVILLE --types DARK --advice none --delta -1 -2 -n 125 --out agents/results/sim_ctl_DARK.csv --summary agents/results/summary_sim_ctl_DARK.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses NORMAN_1 --types DARK --advice full partial --delta -1 -2 -n 125 --out agents/results/sim_ctl_DARK.csv --summary agents/results/summary_sim_ctl_DARK.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLY_MAUVILLE --types DARK --advice none --delta -3 -4 -n 125 --out agents/results/sim_ctl_DARK.csv --summary agents/results/summary_sim_ctl_DARK.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses NORMAN_1 PHOEBE --types DARK --advice full --delta -3 -4 -n 125 --out agents/results/sim_ctl_DARK.csv --summary agents/results/summary_sim_ctl_DARK.csv

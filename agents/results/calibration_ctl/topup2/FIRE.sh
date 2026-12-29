@@ -1,0 +1,5 @@
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLY_VR_1 --types FIRE --advice partial --delta 0 -n 500 --out agents/results/sim_ctl_FIRE.csv --summary agents/results/summary_sim_ctl_FIRE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses NORMAN_1 --types FIRE --advice full partial --delta -1 -2 -n 125 --out agents/results/sim_ctl_FIRE.csv --summary agents/results/summary_sim_ctl_FIRE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLY_VR_1 --types FIRE --advice partial --delta -1 -2 -n 250 --out agents/results/sim_ctl_FIRE.csv --summary agents/results/summary_sim_ctl_FIRE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses NORMAN_1 --types FIRE --advice full --delta -3 -4 -n 125 --out agents/results/sim_ctl_FIRE.csv --summary agents/results/summary_sim_ctl_FIRE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLY_VR_1 --types FIRE --advice partial --delta -3 -4 -n 250 --out agents/results/sim_ctl_FIRE.csv --summary agents/results/summary_sim_ctl_FIRE.csv

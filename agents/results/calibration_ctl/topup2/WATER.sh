@@ -1,0 +1,3 @@
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses PHOEBE DRAKE --types WATER --advice partial --delta 0 -n 250 --out agents/results/sim_ctl_WATER.csv --summary agents/results/summary_sim_ctl_WATER.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRENDAN_EVER_GRANDE --types WATER --advice partial none --delta -1 -2 -n 125 --out agents/results/sim_ctl_WATER.csv --summary agents/results/summary_sim_ctl_WATER.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRENDAN_EVER_GRANDE PHOEBE --types WATER --advice full --delta -3 -4 -n 125 --out agents/results/sim_ctl_WATER.csv --summary agents/results/summary_sim_ctl_WATER.csv

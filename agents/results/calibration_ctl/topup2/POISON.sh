@@ -1,0 +1,5 @@
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRENDAN_EVER_GRANDE --types POISON --advice none --delta 0 -n 250 --out agents/results/sim_ctl_POISON.csv --summary agents/results/summary_sim_ctl_POISON.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRENDAN_ROUTE_103_MUDKIP --types POISON --advice none --delta 0 -n 334 --out agents/results/sim_ctl_POISON.csv --summary agents/results/summary_sim_ctl_POISON.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLY_VR_1 --types POISON --advice partial --delta 0 -n 500 --out agents/results/sim_ctl_POISON.csv --summary agents/results/summary_sim_ctl_POISON.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLY_VR_1 --types POISON --advice partial --delta -1 -2 -n 250 --out agents/results/sim_ctl_POISON.csv --summary agents/results/summary_sim_ctl_POISON.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLY_VR_1 --types POISON --advice partial --delta -3 -4 -n 250 --out agents/results/sim_ctl_POISON.csv --summary agents/results/summary_sim_ctl_POISON.csv

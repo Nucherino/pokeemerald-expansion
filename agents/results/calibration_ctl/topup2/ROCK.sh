@@ -1,0 +1,6 @@
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses PHOEBE --types ROCK --advice partial --delta 0 -n 250 --out agents/results/sim_ctl_ROCK.csv --summary agents/results/summary_sim_ctl_ROCK.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses SIDNEY --types ROCK --advice full partial --delta 0 -n 1000 --out agents/results/sim_ctl_ROCK.csv --summary agents/results/summary_sim_ctl_ROCK.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRENDAN_EVER_GRANDE --types ROCK --advice partial none --delta -1 -2 -n 125 --out agents/results/sim_ctl_ROCK.csv --summary agents/results/summary_sim_ctl_ROCK.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses SIDNEY --types ROCK --advice full partial --delta -1 -2 -n 500 --out agents/results/sim_ctl_ROCK.csv --summary agents/results/summary_sim_ctl_ROCK.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRENDAN_EVER_GRANDE PHOEBE --types ROCK --advice full --delta -3 -4 -n 125 --out agents/results/sim_ctl_ROCK.csv --summary agents/results/summary_sim_ctl_ROCK.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses SIDNEY --types ROCK --advice full --delta -3 -4 -n 500 --out agents/results/sim_ctl_ROCK.csv --summary agents/results/summary_sim_ctl_ROCK.csv

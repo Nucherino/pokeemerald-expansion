@@ -1,0 +1,9 @@
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRENDAN_EVER_GRANDE --types FLYING --advice none --delta 0 -n 250 --out agents/results/sim_ctl_FLYING.csv --summary agents/results/summary_sim_ctl_FLYING.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLY_MAUVILLE --types FLYING --advice full partial none --delta 0 -n 250 --out agents/results/sim_ctl_FLYING.csv --summary agents/results/summary_sim_ctl_FLYING.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLACE --types FLYING --advice partial --delta 0 -n 334 --out agents/results/sim_ctl_FLYING.csv --summary agents/results/summary_sim_ctl_FLYING.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRENDAN_ROUTE_103_MUDKIP --types FLYING --advice none --delta 0 -n 334 --out agents/results/sim_ctl_FLYING.csv --summary agents/results/summary_sim_ctl_FLYING.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses TATE_AND_LIZA_1 --types FLYING --advice full --delta -1 -2 -n 125 --out agents/results/sim_ctl_FLYING.csv --summary agents/results/summary_sim_ctl_FLYING.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLY_MAUVILLE --types FLYING --advice none --delta -1 -2 -n 125 --out agents/results/sim_ctl_FLYING.csv --summary agents/results/summary_sim_ctl_FLYING.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLACE --types FLYING --advice full partial --delta -1 -2 -n 167 --out agents/results/sim_ctl_FLYING.csv --summary agents/results/summary_sim_ctl_FLYING.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLY_MAUVILLE --types FLYING --advice none --delta -3 -4 -n 125 --out agents/results/sim_ctl_FLYING.csv --summary agents/results/summary_sim_ctl_FLYING.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLACE --types FLYING --advice full --delta -3 -4 -n 167 --out agents/results/sim_ctl_FLYING.csv --summary agents/results/summary_sim_ctl_FLYING.csv

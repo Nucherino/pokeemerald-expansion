@@ -1,0 +1,3 @@
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLACE --types ICE --advice partial --delta 0 -n 334 --out agents/results/sim_ctl_ICE.csv --summary agents/results/summary_sim_ctl_ICE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLACE --types ICE --advice full partial --delta -1 -2 -n 167 --out agents/results/sim_ctl_ICE.csv --summary agents/results/summary_sim_ctl_ICE.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses WALLACE --types ICE --advice full --delta -3 -4 -n 167 --out agents/results/sim_ctl_ICE.csv --summary agents/results/summary_sim_ctl_ICE.csv

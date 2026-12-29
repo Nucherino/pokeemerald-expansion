@@ -1,0 +1,5 @@
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses PHOEBE --types ELECTRIC --advice partial --delta 0 -n 250 --out agents/results/sim_ctl_ELECTRIC.csv --summary agents/results/summary_sim_ctl_ELECTRIC.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRAWLY_1 --types ELECTRIC --advice full partial none --delta 0 -n 334 --out agents/results/sim_ctl_ELECTRIC.csv --summary agents/results/summary_sim_ctl_ELECTRIC.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRENDAN_EVER_GRANDE --types ELECTRIC --advice partial none --delta -1 -2 -n 125 --out agents/results/sim_ctl_ELECTRIC.csv --summary agents/results/summary_sim_ctl_ELECTRIC.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRENDAN_EVER_GRANDE PHOEBE --types ELECTRIC --advice full --delta -3 -4 -n 125 --out agents/results/sim_ctl_ELECTRIC.csv --summary agents/results/summary_sim_ctl_ELECTRIC.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRAWLY_1 --types ELECTRIC --advice none --delta -3 -4 -n 167 --out agents/results/sim_ctl_ELECTRIC.csv --summary agents/results/summary_sim_ctl_ELECTRIC.csv

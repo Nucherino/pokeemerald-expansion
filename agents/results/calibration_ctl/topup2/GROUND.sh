@@ -1,0 +1,1 @@
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses DRAKE --types GROUND --advice partial --delta 0 -n 250 --out agents/results/sim_ctl_GROUND.csv --summary agents/results/summary_sim_ctl_GROUND.csv

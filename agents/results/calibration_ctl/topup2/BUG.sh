@@ -1,0 +1,2 @@
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses DRAKE --types BUG --advice partial --delta 0 -n 250 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
+uv run agents/sim/sim.py -j 4 --mode controlled --bosses BRENDAN_ROUTE_103_MUDKIP --types BUG --advice none --delta 0 -n 334 --out agents/results/sim_ctl_BUG.csv --summary agents/results/summary_sim_ctl_BUG.csv
