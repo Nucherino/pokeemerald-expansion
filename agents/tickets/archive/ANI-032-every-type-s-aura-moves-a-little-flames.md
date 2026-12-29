@@ -2,13 +2,13 @@
 id: ANI-032
 team: animation
 title: Every type's aura moves a little: flames flicker, wings flap
-status: review
+status: done
 needs_owner: no
 size: normal
 seen: 1
 found_by: owner
 evidence: the owner, Dec 28: 'make all auras animated so it moves slightly for example the flames moving or the bugs flapping'
-tokens: 0
+tokens: 447661
 ---
 
 ## What

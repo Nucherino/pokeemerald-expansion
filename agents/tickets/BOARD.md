@@ -2,22 +2,13 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Review (4)
-
-| Ticket | Team | Title | Seen | Size | Owner |
-|---|---|---|---|---|---|
-| [ANI-031](ANI-031-aura-from-badge-6-dark-rock-and-bug-show.md) | animation | Aura from Badge 6: Dark, Rock and Bug show only a few specks beside Fire or Flying | 1 | small | **yes** |
-| [ANI-032](ANI-032-every-type-s-aura-moves-a-little-flames.md) | animation | Every type's aura moves a little: flames flicker, wings flap | 1 | normal |  |
-| [BAL-026](BAL-026-simulator-every-boss-by-level-against-th.md) | balance | Simulator: every boss by level against the ace and by full, partial or no advice | 1 | hard |  |
-| [BAL-027](BAL-027-calibration-reports-the-simulator-s-resu.md) | balance | Calibration reports: the simulator's results against the owner's bands | 1 | normal |  |
-
 ## Building (1)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [ANI-033](ANI-033-electric-s-aura-three-stronger-ideas-for.md) | animation | Electric's aura: three stronger ideas for the owner to choose from | 1 | normal |  |
 
-## Done (218)
+## Done (222)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -166,6 +157,8 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-007](archive/ANI-007-iron-head-half-the-wait-a-heavy-slam-at.md) | animation | Iron Head: half the wait, a heavy slam at the end | 1 | normal | **yes** |
 | [ANI-008](archive/ANI-008-bulldoze-looks-as-big-as-earthquake-pika.md) | animation | Bulldoze looks as big as Earthquake; Pika Papow ends in a second of fading white | 1 | small | **yes** |
 | [ANI-030](archive/ANI-030-hits-you-can-feel-music-that-turns.md) | animation | Hits you can feel, music that turns | 1 | normal | **yes** |
+| [ANI-031](archive/ANI-031-aura-from-badge-6-dark-rock-and-bug-show.md) | animation | Aura from Badge 6: Dark, Rock and Bug show only a few specks beside Fire or Flying | 1 | small | **yes** |
+| [ANI-032](archive/ANI-032-every-type-s-aura-moves-a-little-flames.md) | animation | Every type's aura moves a little: flames flicker, wings flap | 1 | normal |  |
 | [BAL-001](archive/BAL-001-real-first-tries-on-the-current-build-18.md) | balance | Real first tries on the current build: 18 average games, one per type | 1 | normal | **yes** |
 | [BAL-005](archive/BAL-005-exchange-list-keep-bloodmoon-ursaluna-an.md) | balance | Exchange list: keep Bloodmoon Ursaluna and Eternal Floette? | 1 | small | **yes** |
 | [BAL-008](archive/BAL-008-juan-and-the-league-harder-levels-and-te.md) | balance | Juan and the League harder: levels and teams, to the design's win targets | 1 | hard |  |
@@ -177,6 +170,8 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-023](archive/BAL-023-the-simulator-s-player-team-is-what-the.md) | balance | The simulator's player team is what the mentor advises: the Pokemon named for that Gym, with an advised TM, at the levels the 54 explorer games arrive with | 1 | normal |  |
 | [BAL-024](archive/BAL-024-the-simulator-s-teams-and-player-match-t.md) | balance | The simulator's teams and player match the real games, early and late | 1 | hard |  |
 | [BAL-025](archive/BAL-025-the-rival-and-wally-heal-the-team-before.md) | balance | The rival and Wally heal the team before every fight | 1 | small |  |
+| [BAL-026](archive/BAL-026-simulator-every-boss-by-level-against-th.md) | balance | Simulator: every boss by level against the ace and by full, partial or no advice | 1 | hard |  |
+| [BAL-027](archive/BAL-027-calibration-reports-the-simulator-s-resu.md) | balance | Calibration reports: the simulator's results against the owner's bands | 1 | normal |  |
 | [BUG-001](archive/BUG-001-a-wild-low-key-toxtricity-becomes-amped.md) | bugs | A wild Low Key Toxtricity becomes Amped once caught | 1 | small |  |
 | [BUG-002](archive/BUG-002-raging-bull-shows-normal.md) | bugs | Raging Bull shows NORMAL | 1 | small |  |
 | [BUG-003](archive/BUG-003-raging-bull-counts-as-a-normal-attack-wh.md) | bugs | Raging Bull counts as a Normal attack where the hack asks for an attack of your type | 1 | small |  |

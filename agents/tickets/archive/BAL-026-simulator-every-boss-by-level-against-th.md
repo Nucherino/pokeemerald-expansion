@@ -2,13 +2,13 @@
 id: BAL-026
 team: balance
 title: Simulator: every boss by level against the ace and by full, partial or no advice
-status: review
+status: done
 needs_owner: no
 size: hard
 seen: 1
 found_by: orchestrator
 evidence: the owner's calibration brief, Dec 28; agents/sim/calibration/targets.json
-tokens: 0
+tokens: 417473
 ---
 
 ## What

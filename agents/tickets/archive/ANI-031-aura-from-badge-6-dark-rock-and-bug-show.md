@@ -2,7 +2,7 @@
 id: ANI-031
 team: animation
 title: Aura from Badge 6: Dark, Rock and Bug show only a few specks beside Fire or Flying
-status: review
+status: done
 needs_owner: yes
 size: small
 seen: 1
