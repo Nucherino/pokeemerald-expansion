@@ -217,6 +217,12 @@ machines (65,880 rows, `agents/results/lever_combined_2.csv.gz`): the pooled cel
 game of that day to 264 of 542. The owner took it, with `boss_spread=2` for Drake in place of his `boss_relief=0`: it is
 the game since BAL-034, and the file is history (it says what was measured, against the game before).
 
+The confirmation run (Dec 29): `agents/results/sim_bal034.csv.gz`, 65,880 rows of one configuration
+(`af438588a9c8`), the game with BAL-034 and every switch at its default, fought on all 18 machines with the first
+lever run's baseline lines (the same pairs and seeds). Its report: `agents/results/calibration_bal034/`. 20 of the 21
+bosses are fight for fight what was measured with the switches; the rival at Ever Grande is not, as meant: the game
+never leaves his Mega Stone's holder at home, the switch of that day did (69.1 wins of 100 for 70.9).
+
 How to read a report (the last ones: `agents/results/calibration_ctl/`, and `calibration_r5t/` for the owner's tables):
 
 - **Source.** `historical` is the owner's tables, `measured` the files given to the run, `predicted` is kept for a

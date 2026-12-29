@@ -4,20 +4,50 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 29, 03:00 UTC). The plan's week is nearly used up (it begins again Dec 31, 19:00 UTC): this block
+**Start here (Dec 29, 13:35 UTC). The plan's week is nearly used up (it begins again Dec 31, 19:00 UTC): this block
 is what a new session needs; the Dec 28 block below is how it came about.**
-- **What the owner asked last (Dec 29):** everything of the current build to `dev` and `master`, documents and the
-  showcase updated, a new `.bps` patch handed over, ready for hand-off; then an explanation of the open question
-  below, "then we will continue". Done: the showcase is updated ("Where it stands" names what comes in the next
-  version; version 1.0 stays the released one), the patch was made from the release build of `dev`
-  (`make release`, smoke test 54 of 54 and 1 skipped on it, the players' patcher rebuilds the same ROM, SHA-1
-  `4a0194348c…`) and handed over as a file named by its date: the owner names and makes the release. The patch is
-  not in the repository (no ROMs, no patches in git: the releases page holds them).
-- **`dev` and `master` are the same (Dec 29, 05:10 UTC).** The whole check set passed on `dev` with the simulator's
-  switches (BAL-029) and BUG-018, on this machine: story check 18 of 18 types (6/6 in 1,834 s, 1,751 s, 1,791 s),
-  `make check` 5,828 passed and 0 failed of 6,266, smoke 55 of 55, the palettes, double-KO, server, harness and play
-  checks, the document check, the sets, the calibration check and its tests, the showcase's data unchanged. Both
-  tickets are done; no ticket is open.
+- **What the owner asked last (Dec 29, about 13:00 UTC):** "Once that is finished push everything to dev and master so
+  I can delete branches. Update the docs folder and the agents folder including the handoff." Done: see the next
+  point. The branches other than `dev` and `master` are the owner's to delete: nothing in them is missing from `dev`
+  (the machines' result files are packed in `agents/results/`).
+- **BAL-034 is built on `claude/BAL-034`, not yet in `dev` (Dec 29, 13:35 UTC): it goes there and to `master` when the story check ends clean.** The owner's "Go with your recommendation": all 17 boss
+  changes of the second combined measurement, with Drake's others 2 levels nearer his ace in place of "no relief",
+  and (the owner's "Option B") the rival at Ever Grande with one Pokémon fewer and his Mega kept, in place of
+  "holds nothing". `docs/DESIGN.md` has the table boss by boss. The 18 mentor lines and the rival's words at the
+  League's door say five Pokémon. Built by a coder on `claude/BAL-034` (328k tokens), Option B and the review by the
+  orchestrator.
+  - The whole check set on the merged build (ROM sha1 `015f9ed3b7…`): story check: the first six types clean (6/6 in 1,967 s), the other twelve still running when this was written; `make check` 5,833 passed and
+    0 failed of 6,271; smoke 55 of 55; double-KO, server, harness and play checks; palettes; documents; sets; the
+    calibration check (6 folders, 0 faults) and its 42 tests; the showcase's data as generated.
+  - **The confirmation run** (all 18 machines on that build, every switch at its default, the lever run's lines and
+    seeds): 65,880 rows, one configuration `af438588a9c8`, no failed line; packed as
+    `agents/results/sim_bal034.csv.gz` (settings in `sim_bal034.json`), its report against the bands in
+    `agents/results/calibration_bal034/`. **20 of the 21 bosses are the measurement fight for fight** (outcome,
+    turns and both sides' HP): 16 against `lever_combined_2`, Drake against `lever_boss_spread_near`, the four
+    untouched ones against `lever_baseline`. The one that differs is the rival at Ever Grande, as meant: the
+    switch `boss_size=-1` sometimes left his Mega Stone's holder at home, the game never does. He is won 69.1 of
+    100 over all types and steps (the switch: 70.9; before: 54.4); a neutral type at his level 76 (the switch 79;
+    the band 78 to 88). By type against the switch: Fairy 73 for 83, Ice 63 for 75, Rock 53 for 59, Fighting 83
+    for 87; the others within 3.
+  - Pooled cells below / in / above their band by the rate alone, of 569: the game before 175/138/256, the new game
+    98/276/195. Neutral types at the ace's level, before to now: Roxanne 86 to 83, Brawly 69 to 90, rival Route
+    110 60 to 88, Flannery 94 to 90, Norman 93 to 88, rival Route 119 58 to 84, Winona 96 to 90, rival Lilycove 60
+    to 81, Tate and Liza 96 to 89, Juan 90 to 85, Wally Victory Road 84 to 85, rival Ever Grande 56 to 76, Sidney
+    90 to 87, Phoebe 95 to 90, Glacia 96 to 88, Drake 85 to 76, Wallace 88 to 82. Untouched: rival Route 103 (91),
+    rival Rustboro (87), Wally Mauville (92), Wattson (89).
+  - **The simulator's switches count from the new game** (`agents/sim/README.md`): `combined_1` and `combined_2`
+    are history, and `--profile` with either on this build changes those bosses a second time.
+- **Owed to the owner, theirs to decide (none is built):**
+  1. Phoebe: her levels do not move her (neutral types win 84 to 90 of 100 even four under her ace, weak ones
+     about 50): she needs a team change, a proposal with a measurement.
+  2. The mentor's advice table (`app/src/monotype/data/gym_advice.h`) was not made again for the new boss teams: a
+     rerun of `monotype_gym_advice.py` changes 35 of its 144 rows (Roxanne, Flannery, Winona, Tate and Liza,
+     Juan). The measurement and the confirmation run both fought with the table as it is, so a remade table is a
+     balance change: the owner's yes and a new run.
+  3. Still furthest from their bands: Tate and Liza, Winona, Glacia (above), Wally Mauville (below under his
+     level, above at it), the rival at Ever Grande and Drake (2 under the band's floor for a neutral type at level).
+  4. The showcase is updated when the owner says so for a version; a new `.bps` when they want a release (the
+     GitHub release is theirs).
 - **The first lever run is whole and in `dev` (Dec 29, 08:45 UTC).** All 18 machines, 16 profiles: 1,008,720 rows,
   no row twice, one configuration a profile, no fight missing; packed by profile as
   `agents/results/lever_NAME.csv.gz` (NAME: a profile's name) (40 MB) with the runs' settings in `lever_NAME.json`. The report:
@@ -76,10 +106,9 @@ is what a new session needs; the Dec 28 block below is how it came about.**
     Wallace 0/6/21 to 0/17/10 (2 nearer). Untouched: rival Route 103 and Rustboro, Wally Mauville (15/6/6),
     Wattson (5/15/7). Still furthest off: Tate and Liza, Phoebe (neutral types win 84 to 90 of 100 at every level
     step, weak ones 50: her team, not her levels), Winona, Wally Mauville.
-  - **Shown to the owner boss by boss; asked which changes go into the game. Not answered.** A yes is built as a
-    balance ticket per boss (levels in `trainers.party`, AI flags, pairs and relief in `app/src/monotype/`), with
-    the simulator's switch then at its default, a test, and the measured run fought again on the new ROM.
-  - It is a measurement: nothing of it goes into the game without the owner's yes to each boss's change.
+  - **Answered (the owner, Dec 29, about 11:30 UTC): "Go with your recommendation"**, all 17 as measured with Drake's
+    swapped for the others 2 levels nearer; then "Option B" for the rival's last fight. Built as BAL-034: the top
+    of this block.
 - **Answered (the owner, Dec 29, 03:20 UTC): "The new fights without advice".** Strong, neutral and weak are read
   from the measured run's fights without advice; the classes are saved in
   `agents/sim/calibration/matchups_measured.csv` (`matchup.py --save`) and are the default of `report.py`, `plan.py`
@@ -99,7 +128,9 @@ is what a new session needs; the Dec 28 block below is how it came about.**
 - **The 18 simulator machines** are cloud sessions of this account titled by their type; a new session finds them
   with the session list and sends each a message (their brief: `agents/sim/calibration/MACHINE.md`). Each keeps a
   first checkout (branch `claude/ctl-TYPE`, the measured run's ROM, never rebuilt) and a second one for lever runs
-  (branch `claude/lev-TYPE`, built at `26d8f2c7d8`). They are archived when no more runs are wanted; their cost goes
+  (branch `claude/lev-TYPE`, built at `26d8f2c7d8`; since the confirmation run on branch `claude/new-TYPE`, built
+  with BAL-034, ROM sha1 `015f9ed3b7…`: a later run fetches `dev` there and rebuilds). The owner deletes those
+  branches from GitHub: a machine's results are packed in `agents/results/`, and its next push makes a new branch. They are archived when no more runs are wanted; their cost goes
   into `agents/results/rounds.md` then.
 - **Nothing about a boss, a wild list, the advice or experience changes without the owner's yes to a named proposal.**
 - Still owed, no hurry: `showcase/look.png` retaken (the auras changed); the mentor's advice table with TM prices;

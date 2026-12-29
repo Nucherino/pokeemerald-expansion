@@ -93,3 +93,19 @@ default. Stop and report if a boss cannot be given exactly what its switch did.
   still says the last fight has a Mega, and that the rival's lead is two levels above the rest (its level numbers are
   right). `gym_advice.h` was not made again: a rerun now changes 35 of its 144 rows (Roxanne, Flannery, Winona, Tate and
   Liza, Juan), and the measured teams followed the old ones.
+
+2026-12-29, the orchestrator, after the owner's "Option B" (the rival at Ever Grande: one Pokémon fewer, he keeps his Mega).
+- `rivals.h`: the Ever Grande row is `{8, 64, 6, 63, TRUE, .fewer = 1}`; `bare` is gone. `MonotypeDropLowestMon`
+  never takes the Mega Stone's holder (nor the ace), for the game and for the simulator's `boss_size`.
+- Text, from the scripts: the 18 mentor lines before the League and the rival's words at the door say five POKéMON
+  (`monotype_mentor_text.py`, `monotype_boss_text.py`); `showcase/index.html` and its data say five.
+- Tests: the rival's last team is five with at most one Mega Stone, and more than six types' rivals keep one; a team's
+  dropped Pokémon is never the ace nor the stone's holder.
+- Review: every C, script and document change read. Water's 3,660 fights on the coder's build were the measurement's
+  fight for fight before Option B.
+- The whole check set on the result: see `docs/HANDOFF.md`. The confirmation run on all 18 machines (65,880 rows,
+  `agents/results/sim_bal034.csv.gz`, report `agents/results/calibration_bal034/`): 20 of 21 bosses fight for fight
+  what was measured; the rival at Ever Grande 69.1 wins of 100 (the switch 70.9, before 54.4), a neutral type at his
+  level 76 (the band 78 to 88).
+- Not done, the owner's: `gym_advice.h` made again (35 of 144 rows would change); Phoebe's team.
+
