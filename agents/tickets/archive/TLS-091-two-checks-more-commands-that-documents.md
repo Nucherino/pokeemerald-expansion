@@ -2,13 +2,13 @@
 id: TLS-091
 team: tools
 title: Two checks more: commands that documents name exist; stored evidence and the simulator's hashed files are unchanged
-status: approved
+status: done
 needs_owner: no
 size: normal
 seen: 1
 found_by: orchestrator, Dec 29 (the owner's directive, immediate fixes 8 to 10)
 evidence: agents/results/architecture-audit.md, sections 11 and 12
-tokens: 0
+tokens: 1077554
 ---
 
 ## What
@@ -65,3 +65,8 @@ sentence in your report, and the orchestrator puts it right after the merge. Nev
 
 
 ## Log
+- Dec 29, coder: cause: nothing checked the commands documents name, or that stored evidence and the simulator's hashed files are unchanged, and TLS-088's test sat in the owner's calibration folder. Changed: docs_check.py also checks script options and make targets; new tests/evidence_check.py (against 68370714b7, ALLOWED table, exit 3 = not run); guard test moved to agents/sim/tests/; tools_check.py tests both, and its screens.py stand-in gets a saved game (that test failed since DOC-003). Checks: docs_check 0, evidence_check 0, tools_check 29 of 29, guard 4 of 4, calibration 42 of 42.
+- Dec 29, reviewer (an agent that did not build it): accept; 3 to fix, 3 notes. (1) The next normal players' round will turn evidence_check red. playthrough.py --report rewrites agents/results/gym_attempts.csv and .md, playthrough_runs.csv and agent_reports.md, and keep.sh commits them. All four were tracked at the audit's commit, and ALLOWED (2) False positives from ordinary text. Every line of a fenced block is read as code, comments included, so '# make sure the ROM is built' reports four missing targets (sure, the, is, built). A code span `make sure` fails too. CI runs this script in the build job, (3) More false positives: (a) `--help` on an argparse script is reported as missing because it is not written in the source; (b) options of any tool not in the NEXT_COMMAND list are blamed on the script, such as `... | grep --color`, `&& uvx ruff --fix`, or prose 
+- Dec 29, coder (the findings): (1) put right: Reproduced (appending to gym_attempts.csv gave exit 1). The four files are in ALLOWED as 'rewritten': bytes may change, a deleted one still fails. Test test_players_round. FOR THE ORCHESTRATOR TO CONFIRM: playthrough_runs.csv holds the game (2) put right: Comments (# or //) in fenced blocks are no longer read; test test_comments_in_a_fenced_block. A `make sure` code span is still reported, on purpose: backticks mark a command, the ticket says every make TARGET must be a target, and the sente (3) put right: --help passes when the script uses ArgumentParser. A command now ends at |, ||, && or ;, and a later code span that starts with a word (such as `uvx ruff --fix`) is its own command. Tests test_options_that_are_not_the_scripts and test_optio
+- Dec 29, reviewer, second look: accept. Minor, not blocking (tests/docs_check.py): COMMENT ignores quotes, so in a fenced block `python3 x.py --name "a # b" --gone` drops everything after the #, and --gone is not checked. A missed finding only, never a false red. Minor, not blocking (tests/docs_check.py): COMMAND_END also matches a spaced | or ; inside quotes, so `python3 x.py --x 'a | b' --gone` does not check --gone. It also ends at a Markdown table's cell separator, so an option alone in the next cell is no longer checked. Missed findings only.
+- Dec 29, orchestrator: read the diff. Changed after the review: the four tables of rounds 1 to 4 are not free to be written again (`playthrough.py --report` writes them from one machine's games alone, which on `dev` is the loss this check is for): rows may be added to the two tables of games, the two digests may not change, and a round that means to change them adds its line to `ALLOWED`. New `PINNED` table for records written after the audit's commit; first entry, the audit itself. `ci.yml`: the step's name. Run on the merged tree: `docs_check.py` (33 documents, 0 missing, 0 stale commands), `tools_check.py` 35 of 35, `evidence_check.py` 0 changed, the calibration folder's 42 tests, `agents/sim/tests` 4. Merged.

@@ -8,7 +8,7 @@ size: normal
 seen: 1
 found_by: orchestrator, Dec 29 (audit K10, K14-K17, K19-K22)
 evidence: agents/results/architecture-audit.md, section 8.1
-tokens: 346436
+tokens: 996857
 ---
 
 ## What
@@ -54,3 +54,4 @@ Put each right in the document or comment, in plain words, changing as little as
 - coder, Dec 29: all nine places checked against the code and put right (K10, K14 to K17, K19 to K22). K16 is wording only: the players' last message no longer tells them to call `stop`. `screens.py` now defaults to `water-average-0-r4e`, which exists, and names a missing save before it makes a folder; `bosses.py`, `moves.py` and `grind.py` ask for the tag (their old defaults named rounds that are in no branch). K15 is wider than the audit said: two more places where the tools write the game's memory are listed.
 - reviewer (an agent that did not build it), Dec 29: accepted; no test was asked for (documents, comments, small argument handling). Two notes: the 1 HP rule holds for any trainer lost to five times, not only bosses (wording put right by the orchestrator); nobody had taken pictures with the new default.
 - orchestrator, Dec 29: read every line. On the built checkout, with TLS-089 merged too: smoke 55 of 55; `screens.py` with the new default: 96 pictures, none blank, exit 0; `story_check.py -j 4 --bosses FLANNERY_1 FIRE`: 1 of 1 type clean in 430 s (before TLS-089 the same line played all 18 types); `check_play.py` whole: passed (`books.py` changed); `docs_check.py`: 0 missing. Seen and left: `agents/README.md`'s row for `results/` still calls round 4's digests the last round's. Tokens: a third of the batch's 1,039,308 (see TLS-088).
+- Dec 29, orchestrator: `tokens` corrected. The first number was a third of the batch's total as the workflow tool gave it, which is not what the allowance counts. Now: this ticket's own agents (builder, reviewer, fixer), weighted input 1, cache write 1.25, cache read 0.1, output 5, by `agents/orchestrator/agent_cost.py` (TLS-093).

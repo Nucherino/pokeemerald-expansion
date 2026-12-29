@@ -2,13 +2,13 @@
 id: TLS-093
 team: tools
 title: Tokens per agent and ticket are typed in by hand or missing: read them from the agents' own transcripts
-status: approved
+status: done
 needs_owner: no
 size: small
 seen: 1
 found_by: orchestrator, Dec 29 (the owner's directive, section 11)
 evidence: agents/results/architecture-audit.md, section 14, rule 5
-tokens: 0
+tokens: 494079
 ---
 
 ## What
@@ -22,7 +22,7 @@ session starts leaves a transcript on the machine with its model and the tokens 
 New `agents/orchestrator/agent_cost.py` (plain `python3`): reads the folder of one workflow run or of the
 session's agents, and prints one row per agent: its label, its model as the runtime recorded it, messages, input,
 cache-write, cache-read and output tokens, and the weighted sum the allowance counts (input 1, cache write 1.25,
-cache read 0.1, output 5). `--by-ticket` adds up rows whose label ends with a ticket's id. No session id, agent id
+cache read 0.1, output 5). `--by-ticket` adds up rows whose label names a ticket's id. No session id, agent id
 or path of the machine is printed: the rows are meant for tickets and `agents/results/rounds.md`. Built by the
 orchestrator, reviewed by an agent that did not build it.
 
@@ -38,3 +38,6 @@ orchestrator, reviewed by an agent that did not build it.
 
 
 ## Log
+- Dec 29, orchestrator: built it (the ticket is small and the orchestrator's own). After the first review the adding-up by ticket takes an id anywhere in a label, not only at its end: an agent started by hand is labelled in words ("Review TLS-093 cost script").
+- Dec 29, reviewer (an agent that did not build it), three looks: changes needed (a fault's message could print the machine's folder and an agent's id; three kinds of broken file ended in a traceback; the session's folder was counted only in part; 7 more), changes needed (one traceback left on the way out; 3 more), accept. Each finding has its test now: 31 tests.
+- Dec 29, orchestrator: on the first batch's real records it gives TLS-088 891,145, TLS-089 1,018,651, DOC-003 996,857 (the reviewer's own count agrees). Those three tickets now hold these numbers in place of a third of a shared total. The guides say where a ticket's tokens come from. Merged.

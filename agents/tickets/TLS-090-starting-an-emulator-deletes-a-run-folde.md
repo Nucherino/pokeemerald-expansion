@@ -2,7 +2,7 @@
 id: TLS-090
 team: tools
 title: Starting an emulator deletes a run folder that another emulator is still using
-status: approved
+status: building
 needs_owner: no
 size: normal
 seen: 1

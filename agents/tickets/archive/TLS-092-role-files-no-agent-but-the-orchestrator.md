@@ -2,13 +2,13 @@
 id: TLS-092
 team: tools
 title: Role files: no agent but the orchestrator starts sessions or scheduled tasks; who sets a ticket's status; who starts inspectors
-status: approved
+status: done
 needs_owner: no
 size: normal
 seen: 1
 found_by: orchestrator, Dec 29 (audit T22, K4, K7)
 evidence: agents/results/architecture-audit.md, T22, K4, K7
-tokens: 0
+tokens: 922610
 ---
 
 ## What
@@ -61,3 +61,8 @@ sentence in your report, and the orchestrator puts it right after the merge. Nev
 
 
 ## Log
+- Dec 29, T22, K4, K7: no role file withheld the session tools, coders were told to run ticket.py, and leads were assumed to start inspectors. All five role files now have a disallowedTools line (claude-code-remote server and the scheduling tools) and a plain sentence; coders give their log line in the report; the orchestrator starts inspectors; leads propose tickets in one fixed line. New check_config.py with 8 tests. check_config exit 0, tests OK, docs_check OK; tools_check has 1 failure that was there before (Screens.test_exit_code). The header line is not yet proven to withhold the tools: that needs each role started once, on the owner's yes.
+- Dec 29, reviewer (an agent that did not build it): accept; 3 to fix, 3 notes. (1) In the main checkout the lead still runs ticket.py new/set and also lists each ticket in its report. ticket.py rewrites BOARD.md on every new and set, while the ticket's What 2 quotes the owner's rule that only the orchestrator's central process writes tickets (2) These are outside the ticket's paths and the orchestrator has to fix them after the merge. Step 5 says coders 'write to their ticket's Log', which coder.md now forbids. The 'building' row says the coder moves the status on. The team briefs tell a lead to give  (3) Nothing runs check_config.py or agents/orchestrator/tests. A later role file without the line reaches dev and master unnoticed unless someone runs the check by hand. Both files are outside the ticket's paths, so this is a follow-up.
+- Dec 29, coder (the findings): (1) put right: Fixed in /home/user/wt/TLS-092/.claude/agents/team-lead.md: a lead runs ticket.py and edits tickets or the board in no checkout; it puts TICKET lines in its report and the orchestrator files and updates them. This closes all three gaps. It  (2) put right: Nothing changed: outside the ticket's paths. To put right: agents/teams/README.md 'Team lead ... files and updates tickets', round step 3 'and files tickets', step 5 'they write to their ticket's Log', and nothing says the orchestrator star (3) put right: Nothing changed: both files are outside the ticket's paths. A search found check_config and agents/orchestrator named only by the new files (tickets, results and app/ aside). Follow-up: a step in the build job of .github/workflows/ci.yml (c
+- Dec 29, reviewer, second look: accept. The fixes break nothing. git diff --name-only 6b9ef00004 80f7f7702f lists only the five role files, check_config.py and its test, all inside the ticket's Paths. Follow-up, not a fault of this change: DOC-004's K4 wording in /home/user/pokeemerald-expansion/agents/tickets/DOC-004-briefs-and-guides-that-still-contradict.md ('a lead that does not work in the main checkout proposes tickets') would leave a main-checkout lead free to file, which contradicts the n
+- Dec 29, orchestrator: read the diff; `check_config.py` 0 faults on 5 role files, its 8 tests pass. Added the rows for it in `docs/WORKFLOWS.md` and `agents/README.md`. Merged. Then measured what the line does. (1) An `inspector` started in this session was still offered the session tools and had the old role text: the session read the role files when it began, before this change. (2) On a scratch project, in a new headless session: a role whose header withholds a tool server and the scheduling tools is offered neither, not on its list of tools to load later and not through a search; the same role without the line is offered both. So the line works in a session that starts after it; the probe with the real server is the first act of the next session. Two holes stay and are written into the teams' guide: an agent started without a role file, and an agent with a shell.
