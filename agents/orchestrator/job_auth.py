@@ -21,8 +21,8 @@ of this holds:
   that decide what a game costs are all there (REQUIRED), and types x tempers x starters is the number of games the
   job was authorized for.
 
-By rule only the orchestrator writes that list, on the owner's word (a word of `scheduler.py` for it comes with the
-queue), and pushes it to `dev`. Whoever can push to `dev` can write a job: that is what GitHub's branch rules are
+By rule only the orchestrator writes that list, on the owner's word (`scheduler.py authorize`, which refuses
+without the recorded spending approval), and pushes it to `dev`. Whoever can push to `dev` can write a job: that is what GitHub's branch rules are
 for, and they are the owner's setting (decision D3).
 
 What this is, and is not. It keeps the approved line from starting players by mistake or outside a plan: with the

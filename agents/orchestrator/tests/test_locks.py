@@ -269,7 +269,7 @@ class Settings(unittest.TestCase):
         self.assertGreater(s["locks"]["wait_minutes"], 0)
         for name, kind in s["job_kinds"].items():
             with self.subTest(kind=name):
-                self.assertEqual(sorted(kind), ["cores", "emulators", "groups", "minutes", "needs_model", "priority", "retries"])
+                self.assertEqual(sorted(kind), ["commands", "cores", "emulators", "groups", "minutes", "needs_model", "priority", "retries"])
                 self.assertIn(kind["priority"], s["priorities"])
                 self.assertTrue(set(kind["groups"]) <= set(s["groups"]))
                 self.assertLessEqual(kind["emulators"], s["machine"]["emulators"])

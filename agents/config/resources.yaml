@@ -38,6 +38,8 @@ groups:
 # What a job of each kind takes. minutes: after this long it has failed (state timed-out). retries: how often it goes
 # back in the queue after a failure; a failure after the last one stops the job and opens a ticket.
 # needs_model: it starts model sessions that cost tokens, so it needs the owner's yes each time.
+# commands: how a job of the kind may start, word for word; a queued job whose command starts otherwise is refused,
+# and so is one with a word that is not a plain one. An empty list: the job is a session's own work, with no command.
 job_kinds:
   unit-tests:
     priority: blocking-test
@@ -47,6 +49,8 @@ job_kinds:
     minutes: 30
     retries: 1
     needs_model: false
+    commands:
+      - [make, check]
   story-check:
     priority: blocking-test
     emulators: 4
@@ -55,6 +59,10 @@ job_kinds:
     minutes: 150
     retries: 1
     needs_model: false
+    commands:
+      - [uv, run, tests/play/story_check.py]
+      - [uv, run, tests/play/check_harness.py]
+      - [uv, run, tests/play/check_double_ko.py]
   play-checks:
     priority: blocking-test
     emulators: 2
@@ -63,6 +71,9 @@ job_kinds:
     minutes: 20
     retries: 1
     needs_model: false
+    commands:
+      - [uv, run, tests/play/check_play.py]
+      - [uv, run, tests/play/check_server.py]
   smoke:
     priority: ticket-test
     emulators: 2
@@ -71,6 +82,8 @@ job_kinds:
     minutes: 10
     retries: 1
     needs_model: false
+    commands:
+      - [uv, run, tests/play/smoke.py]
   fleet-check:
     priority: blocking-test
     emulators: 4
@@ -79,6 +92,8 @@ job_kinds:
     minutes: 60
     retries: 1
     needs_model: false
+    commands:
+      - [agents/players/fleet.sh, check]
   targeted-play:
     priority: targeted-play
     emulators: 3
@@ -87,6 +102,8 @@ job_kinds:
     minutes: 120
     retries: 1
     needs_model: true
+    commands:
+      - [agents/players/fleet.sh, play]
   sim-share:
     priority: balance-experiment
     emulators: 4
@@ -95,6 +112,8 @@ job_kinds:
     minutes: 120
     retries: 1
     needs_model: false            # the fights need none; the session that looks after a cloud machine does
+    commands:
+      - [uv, run, agents/sim/sim.py]
   fleet-share:
     priority: full-fleet
     emulators: 3                  # three games at once on one machine
@@ -103,6 +122,8 @@ job_kinds:
     minutes: 300
     retries: 1
     needs_model: true
+    commands:
+      - [agents/players/fleet.sh, play]
   picture-sheets:
     priority: picture-inspection
     emulators: 1
@@ -111,6 +132,9 @@ job_kinds:
     minutes: 30
     retries: 1
     needs_model: false
+    commands:
+      - [uv, run, tests/play/screens.py]
+      - [uv, run, tests/play/anim_sheet.py]
   research:
     priority: research
     emulators: 0
@@ -119,6 +143,27 @@ job_kinds:
     minutes: 60
     retries: 0
     needs_model: true
+    commands: []
+  script-check:
+    priority: blocking-test
+    emulators: 0                  # the checks that start no emulator
+    cores: 1
+    groups: []
+    minutes: 20
+    retries: 1
+    needs_model: false
+    commands:
+      - [python3, tests/tools_check.py]
+      - [python3, tests/docs_check.py]
+      - [python3, tests/evidence_check.py]
+      - [python3, agents/orchestrator/check_config.py]
+      - [python3, agents/tickets/ticket.py, check]
+      - [python3, agents/sim/check_sets.py]
+      - [python3, agents/sim/calibration/check.py]
+      - [python3, app/dev_scripts/monotype_rich_palettes.py, "--check"]
+      - [python3, "-m", unittest, discover, "-s", agents/orchestrator/tests]
+      - [python3, "-m", unittest, discover, "-s", agents/sim/calibration/tests]
+      - [python3, "-m", unittest, discover, "-s", agents/sim/tests]
   idle-sim:
     priority: idle-simulator
     emulators: 4
@@ -127,6 +172,8 @@ job_kinds:
     minutes: 120
     retries: 0
     needs_model: false
+    commands:
+      - [uv, run, agents/sim/sim.py]
 # Tuning profiles made for an earlier game. A job that names one is refused (the owner, Dec 29).
 retired_profiles:
   - combined_1

@@ -269,6 +269,25 @@ nothing.
 - A command that runs longer than its kind's minutes is stopped, with what it started: state `timed-out`, code 76.
 - A lock whose holder is gone is taken over, and the taker says so. The locks are in `~/.cache/monotype-locks`
   (or where `MONOTYPE_LOCKS` says), outside every checkout.
+- The queue: `python3 agents/orchestrator/scheduler.py status`, `… add PLAN.json`, `… plan --dry-run`, `… plan`,
+  `… event started|heartbeat|done|failed|slot-lost --job ID`, `… replay FILE`. It decides and records; it starts
+  nothing and does not run by itself: `plan` prints orders (START on a slot, RUN HERE, HELD with the reason, WAITS,
+  LOOK, STOP, TICKET), and the orchestrator's session carries them out. No session of the orchestrator awake: no
+  plan, and nothing noticed. The order is the settings' `priorities`; simulation never takes the two test slots;
+  a job for the pool, with model sessions, or of the simulator is held without the owner's dated yes, and one that
+  costs tokens also without the recorded spending approval (today: none, so every such job is held); the same key
+  is not queued twice; a retired profile is refused; a command must start, word for word, as one of its kind's.
+  `python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json` plays a made-up day
+  with a made-up clock: a slot lost twice, a run that takes too long, a second failure that asks for a ticket.
+- A job runs on a machine through `python3 agents/orchestrator/run_job.py ID --here` (the orchestrator's machine,
+  this checkout's queue) or `… ID --slot N` (a pool machine, the queue as `dev` has it): it refuses a job that is
+  not the queue's, is held, is of another commit or another ROM, or has a command its kind may not run; then it
+  takes the locks, runs the tool unchanged and writes the job's record. A pool machine's brief is
+  `agents/orchestrator/WORKER.md`. No pool machine has run a job yet: that is the validation round's first step.
+- `python3 agents/orchestrator/scheduler.py authorize ID --branch B --date D --words "..." --expires E NAME=value ...`
+  writes a play job for `fleet.sh play JOB=ID` ("Players") into `agents/orchestrator/authorized_jobs.json`, of
+  this checkout's commit and ROM, checked as the play line will check it. It refuses without the recorded
+  spending approval. The tool cannot know the owner said the words: the orchestrator answers for that.
 - The tools themselves take no lock when run by hand; their emulators are still seen and counted, and a job
   started through `run` waits for them. Nothing here stops a person or an agent from starting a tool beside a job.
 

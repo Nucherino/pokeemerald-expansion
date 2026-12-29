@@ -14,9 +14,9 @@ found_by: the owner
 evidence: the owner's instructions after the phase 1 report (Dec 29); agents/results/architecture-audit.md, sections 11, 13, 15
 depends_on: TLS-102
 paths: `agents/orchestrator/scheduler.py`, `agents/orchestrator/run_job.py`, `agents/orchestrator/WORKER.md`, `agents/orchestrator/tests/`, `docs/WORKFLOWS.md`, `docs/ARCHITECTURE.md`, `agents/README.md`
-assignee: unknown
+assignee: orchestrator
 reviewer: unknown
-tests: unknown
+tests: agents/orchestrator/tests/test_scheduler.py (25 tests: made-up jobs, clock and checkout); scheduler.py replay agents/orchestrator/tests/lost-slot.json; tests/docs_check.py
 tokens: 0
 ---
 
@@ -41,3 +41,6 @@ The audit's steps 3.3 and 3.5 (the part that needs no machine): there is no queu
 - 2026-12-29, the orchestrator: discovered to analyzed.
 - 2026-12-29, the orchestrator: analyzed to proposed.
 - 2026-12-29, the orchestrator: proposed to approved.
+- 2026-12-29, the orchestrator: assignee set to 'orchestrator' (it was 'unknown').
+- 2026-12-29, the orchestrator: tests set to 'agents/orchestrator/tests/test_scheduler.py (25 tests: made-up jobs, clock and checkout); scheduler.py replay agents/orchestrator/tests/lost-slot.json; tests/docs_check.py' (it was 'unknown').
+- 2026-12-29, orchestrator: built on the session's branch ahead of its state: TLS-102, which it depends on, waits for the batch's independent review, so this ticket stays approved until that is complete. scheduler.py (queue, plan, dry run, events, replay with a made-up clock, authorize), run_job.py (checks the job, the commit and the ROM, runs through the locks, writes the record and the still-running file), WORKER.md. With the settings as they are every job for the pool, with model sessions, or of idle simulator work is held; nothing is started by any of it. No pool machine has run a job: that is the validation round.

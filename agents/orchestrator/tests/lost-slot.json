@@ -1,0 +1,44 @@
+{
+ "about": "A made-up day for `scheduler.py replay`: a slot is lost twice, and a job runs too long. The settings below exist only inside this replay; nothing here is approved, and nothing is started.",
+ "settings": {
+  "pool": {"slots": 6, "idle_simulator_allowed": false},
+  "spending": {"approved": true, "approved_on": "2027-01-05", "owner_words": "made up for the replay", "allowance_checked": "made up for the replay", "marks": [1000000]}
+ },
+ "steps": [
+  {"at": "2027-01-05T09:00:00Z", "add": [
+   {"id": "sim-fire", "kind": "sim-share", "where": "pool", "commit": "1111111111111111111111111111111111111111", "rom_sha1": "2222222222222222222222222222222222222222",
+    "command": ["uv", "run", "agents/sim/sim.py", "-j", "4", "--types", "FIRE"], "key": "hash-aaaa:FIRE", "owner_yes": {"date": "2027-01-05", "words": "made up for the replay"}},
+   {"id": "sim-water", "kind": "sim-share", "where": "pool", "commit": "1111111111111111111111111111111111111111", "rom_sha1": "2222222222222222222222222222222222222222",
+    "command": ["uv", "run", "agents/sim/sim.py", "-j", "4", "--types", "WATER"], "key": "hash-aaaa:WATER", "owner_yes": {"date": "2027-01-05", "words": "made up for the replay"}},
+   {"id": "story", "kind": "story-check", "where": "pool", "commit": "1111111111111111111111111111111111111111", "rom_sha1": "2222222222222222222222222222222222222222",
+    "command": ["uv", "run", "tests/play/story_check.py", "-j", "4"], "key": "story:1111111111", "owner_yes": {"date": "2027-01-05", "words": "made up for the replay"}}
+  ]},
+  {"at": "2027-01-05T09:01:00Z", "plan": true},
+  {"at": "2027-01-05T09:05:00Z", "event": {"what": "started", "job": "sim-fire", "slot": 3}},
+  {"at": "2027-01-05T09:05:00Z", "event": {"what": "started", "job": "sim-water", "slot": 4}},
+  {"at": "2027-01-05T09:05:00Z", "event": {"what": "started", "job": "story", "slot": 1}},
+  {"at": "2027-01-05T09:20:00Z", "event": {"what": "heartbeat", "job": "sim-fire"}},
+  {"at": "2027-01-05T09:20:00Z", "event": {"what": "heartbeat", "job": "sim-water"}},
+  {"at": "2027-01-05T09:20:00Z", "event": {"what": "heartbeat", "job": "story"}},
+  {"at": "2027-01-05T09:35:00Z", "event": {"what": "heartbeat", "job": "sim-water"}},
+  {"at": "2027-01-05T09:35:00Z", "event": {"what": "heartbeat", "job": "story"}},
+  {"at": "2027-01-05T09:40:00Z", "plan": true},
+  {"at": "2027-01-05T09:55:00Z", "plan": true},
+  {"at": "2027-01-05T09:56:00Z", "event": {"what": "slot-lost", "job": "sim-fire"}},
+  {"at": "2027-01-05T09:58:00Z", "event": {"what": "slot-lost", "job": "sim-fire", "session_ended": true}},
+  {"at": "2027-01-05T09:59:00Z", "add": [
+   {"id": "sim-fire-again", "kind": "sim-share", "where": "pool", "commit": "1111111111111111111111111111111111111111", "rom_sha1": "2222222222222222222222222222222222222222",
+    "command": ["uv", "run", "agents/sim/sim.py", "-j", "4", "--types", "FIRE"], "key": "hash-aaaa:FIRE", "owner_yes": {"date": "2027-01-05", "words": "made up for the replay"}}
+  ]},
+  {"at": "2027-01-05T10:00:00Z", "plan": true},
+  {"at": "2027-01-05T10:02:00Z", "event": {"what": "started", "job": "sim-fire", "slot": 3}},
+  {"at": "2027-01-05T10:10:00Z", "event": {"what": "done", "job": "sim-water"}},
+  {"at": "2027-01-05T10:40:00Z", "event": {"what": "slot-lost", "job": "sim-fire", "session_ended": true}},
+  {"at": "2027-01-05T10:41:00Z", "plan": true},
+  {"at": "2027-01-05T10:42:00Z", "plan": true},
+  {"at": "2027-01-05T11:40:00Z", "event": {"what": "heartbeat", "job": "story"}},
+  {"at": "2027-01-05T11:40:00Z", "plan": true},
+  {"at": "2027-01-05T11:41:00Z", "event": {"what": "failed", "job": "story", "reason": "timed-out"}},
+  {"at": "2027-01-05T11:42:00Z", "plan": true}
+ ]
+}
