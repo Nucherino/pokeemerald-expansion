@@ -12,7 +12,15 @@
 
 rng_value_t GeneratePartySeed(const struct Trainer *trainer)
 {
-    u32 seed = Crc32B((const u8 *)trainer, sizeof(struct Trainer)) ^ READ_OTID_FROM_SAVE;
+    // Monotype (BUG-018): the checksum leaves out where the team lies in the ROM. With that address in it, every
+    // build that moved data re-rolled each such trainer's Pokémon (their genders), and the balance simulator's fights
+    // could not be had again on a later build. Copied byte for byte: the bytes between the fields come along.
+    struct Trainer copy;
+    u32 seed;
+
+    memcpy(&copy, trainer, sizeof(copy));
+    copy.party = NULL;
+    seed = Crc32B((const u8 *)&copy, sizeof(copy)) ^ READ_OTID_FROM_SAVE;
     return LocalRandomSeed(seed);
 }
 

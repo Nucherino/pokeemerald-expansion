@@ -28,6 +28,7 @@
 #include "trainer_slide.h"
 #include "constants/battle_ai.h"
 #include "data.h"
+#include "trainer_util.h"
 #include "constants/opponents.h"
 #include "money.h"
 #include "test/overworld_script.h"
@@ -5662,3 +5663,25 @@ TEST("Monotype: a National Dex number stands for your type's form where there is
     EXPECT_EQ(GetMonotypeDexSpecies(NATIONAL_DEX_CHARIZARD), SPECIES_CHARIZARD);
 }
 
+TEST("Monotype: a trainer's team is rolled the same wherever the team lies in the ROM (BUG-018)")
+{
+    // Two trainers alike in everything but the address of their team, as one trainer is in two builds.
+    static const struct TrainerMon sHere[] = {{.species = SPECIES_WOBBUFFET, .lvl = 10}};
+    static const struct TrainerMon sThere[] = {{.species = SPECIES_WOBBUFFET, .lvl = 10}};
+    struct Trainer here, there, other;
+    rng_value_t a, b, c;
+
+    memcpy(&here, GetTrainerStructFromId(TRAINER_ROXANNE_1), sizeof(here));
+    memcpy(&there, &here, sizeof(there));
+    memcpy(&other, &here, sizeof(other));
+    here.party = sHere;
+    there.party = sThere;
+    other.party = sHere;
+    other.trainerPic++; // another trainer is still rolled another way
+    EXPECT(&sHere[0] != &sThere[0]);
+    a = GeneratePartySeed(&here);
+    b = GeneratePartySeed(&there);
+    c = GeneratePartySeed(&other);
+    EXPECT(memcmp(&a, &b, sizeof(a)) == 0);
+    EXPECT(memcmp(&a, &c, sizeof(a)) != 0);
+}

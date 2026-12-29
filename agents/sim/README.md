@@ -127,6 +127,9 @@ accuracy, a critical hit or a result. Nothing in the real game reads them.
   the team's address in the ROM. Any change that moves data gives the Leaders', admins' and League's Pokémon another personality,
   that is another gender (Attract, Rivalry); not the rival's or Wally's. With the first pass's seeds put into the build with the
   switches, all 378 rows were the first pass's in every column but `frames`. Within one build the same run twice is the same.
+  **Since BUG-018 the checksum leaves the address out**: a build that changes nothing a fight uses should fight as the
+  one before it (not yet shown on two builds; the first pass, fought before it, is not comparable row for row with any
+  later build). The rule stays: a lever against its own base on the same build.
 
 **A run has every row or says so.** A fight whose emulator dies is fought again by the next one, twice at most. If rows are
 still missing (or the memory ran short) the run ends with `MISSING: N fights` and an exit code; the same line fights them.

@@ -2,11 +2,12 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Review (1)
+## Review (2)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [BAL-029](BAL-029-simulator-the-five-levers-as-what-if-swi.md) | balance | Simulator: the five levers as what-if switches of a controlled fight, and named profiles | 1 | hard |  |
+| [BUG-018](BUG-018-a-trainer-s-team-is-rolled-from-a-checks.md) | bugs | A trainer's team is rolled from a checksum that holds the team's address: every build re-rolls the bosses' genders | 1 | small |  |
 
 ## Done (225)
 
