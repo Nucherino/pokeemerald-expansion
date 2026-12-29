@@ -407,8 +407,9 @@ Read this block first.
   on other cloud machines: three sessions each play six types of the story check from a clean build (about 25
   minutes), a fourth runs `make check`, the smoke test, the three tool checks, the palettes, the sets and the
   documents (about 30 minutes). Each is told the commit and reports by message; they change nothing.
-- A worktree made by `agents/teams/worktree.sh` copies the build folder: `make` may then skip sources that changed
-  since (a stale ROM, false test failures). Touch what changed, or build from clean, before trusting a number.
+- A worktree made by `agents/teams/worktree.sh` copies the build folder. Since TLS-089 the script refuses when that
+  build is not of the commit (a change or a new file under `app/` not committed, or a file there newer than the ROM),
+  because an older build means a stale ROM and false test failures. A file only removed since the build is not noticed.
 - Not checked by anyone: how ANI-030's tracks and the revenge fanfare sound; a link battle with the aura; Maxie,
   Archie and the League in a real fight for TXT-026 (unit tests only); the mentor's TM, aide and PC answers after a
   rival loss on screen (unit tests only); a player under Lv60 against the new rematches. `showcase/look.png` shows the

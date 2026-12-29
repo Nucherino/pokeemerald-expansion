@@ -2,13 +2,13 @@
 id: TLS-089
 team: tools
 title: Checks that end with success on a fault; --bosses swallows type names; worktree.sh copies a stale build
-status: approved
+status: done
 needs_owner: no
 size: normal
 seen: 1
 found_by: orchestrator, Dec 29 (audit T9, K11, K23, T11)
 evidence: agents/results/architecture-audit.md, T9, K11, K23, T11
-tokens: 0
+tokens: 346436
 ---
 
 ## What
@@ -47,3 +47,6 @@ Four faults in tools, all found by the audit of Dec 29.
 
 
 ## Log
+- coder, Dec 29: cause: `check_sets.py`, `fleet.sh check`, `screens.py` and `lag_survey.py` ended with 0 on a fault; `story_check.py --bosses` read type names as bosses; `worktree.sh` copied the build without checking it. Changed: each ends with a failure on a fault (a slow map is a result, not a fault); the step in `ci.yml` is named for what it checks; `--bosses` takes a type's name as a type and refuses a word that is neither; `worktree.sh` refuses with no ROM, with changes under `app/` that are not committed, or with a tracked file there newer than the ROM; new `tests/tools_check.py` (no emulator); documents updated.
+- reviewer (an agent that did not build it), Dec 29: accepted. The new tests fail without the change (10 failures, 2 errors). One gap found: a new source file under `app/` that is not committed got through `worktree.sh`. A second coder closed it (`git status` in place of `git diff`) with two tests.
+- orchestrator, Dec 29: read the change; on the built checkout `tests/tools_check.py` 16 of 16, `check_sets.py` ends with 0 and prints nothing, `worktree.sh` refused a new file under `app/` and then made a real worktree in 6 seconds with the same ROM. The emulator checks (smoke, screens, one type of the story check with `--bosses`) are in the log of DOC-003, run on both changes together. Not done: `tests/tools_check.py` is not a step of `ci.yml` (the plan's step 4.2, after the owner's word on GitHub's checks); `lag_survey.py` was not run over all maps, so whether one is always skipped is not known. Tokens: a third of the batch's 1,039,308 (see TLS-088).

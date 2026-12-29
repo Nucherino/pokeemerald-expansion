@@ -1,6 +1,7 @@
 #!/bin/sh
 # One machine of a fleet (each a cloud session on its own branch). TYPES="FIRE WATER": this machine's share.
 #   agents/players/fleet.sh check TYPES="FIRE WATER"   story check and the short boss sim of its types -> agents/results/fleet/ (about 25 minutes)
+#                                                      ends with a failure when either of the two did
 #   agents/players/fleet.sh play TYPES="FIRE" TAG=r5   its games, four at once, until STOP_AT; backups are pushed every 15 minutes without the session
 # The settings are NAME=value words after the mode (or the environment, as before). A cloud session runs the play line
 # as written above, alone: `.claude/settings.json` allows exactly that form, by the owner's rule of Dec 28.
@@ -20,10 +21,12 @@ name=$(echo "$TYPES" | tr 'A-Z ' 'a-z-')
 case "$mode" in
 check)
     mkdir -p agents/results/fleet
-    uv run tests/play/story_check.py -j 3 $TYPES > "agents/results/fleet/story-$name.txt" 2>&1
+    failed=0  # the simulator runs even when the story check failed
+    uv run tests/play/story_check.py -j 3 $TYPES > "agents/results/fleet/story-$name.txt" 2>&1 || failed=1
     uv run agents/sim/sim.py -j 4 -n 20 --offsets 0 --rerun 0 --weak 0 --types $TYPES --bosses ${BOSSES:-FLANNERY_1 NORMAN_1 TATE_AND_LIZA_1 JUAN_1 SIDNEY DRAKE BRENDAN_ROUTE_103_MUDKIP BRENDAN_ROUTE_110_MUDKIP} \
-        --out "agents/results/fleet/sim-$name.csv" --summary "agents/results/fleet/summary-$name.csv" > "agents/results/fleet/sim-$name.txt" 2>&1
-    tail -n 5 "agents/results/fleet/story-$name.txt"; wc -l "agents/results/fleet/sim-$name.csv" ;;
+        --out "agents/results/fleet/sim-$name.csv" --summary "agents/results/fleet/summary-$name.csv" > "agents/results/fleet/sim-$name.txt" 2>&1 || failed=1
+    tail -n 5 "agents/results/fleet/story-$name.txt"; wc -l "agents/results/fleet/sim-$name.csv" || failed=1
+    exit $failed ;;
 play)
     export MODEL="${MODEL:-sonnet}" EFFORT="${EFFORT:-medium}" TAG="${TAG:-sonnet}" LEVELS="${LEVELS:-average novice expert}" STARTERS="${STARTERS:-1 2}"
     export HOLD_FIVE="${HOLD_FIVE:-0.90}" HOLD_WEEK="${HOLD_WEEK:-1}" STOP_AT="${STOP_AT:-0}"

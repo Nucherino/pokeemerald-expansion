@@ -396,3 +396,4 @@ if __name__ == "__main__":
         getattr(game, screen)()
     game.emu.close()
     print("\n".join(game.problems) or f"pictures in {arguments.out}", file=sys.stderr)
+    sys.exit(1 if game.problems else 0)

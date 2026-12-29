@@ -35,6 +35,7 @@ After every build on the owner's PC, look at `git status`: its faulty RAM has cu
 | the battle's turns, its menus or the knock-out animations | also `uv run tests/play/check_double_ko.py` |
 | teams, moves, stats, levels | also `python3 agents/sim/check_sets.py`, a simulation of the fights touched, and delete `agents/results/sim.csv` |
 | `agents/mcp/harness.lua` | `uv run tests/play/check_harness.py`, then the smoke test |
+| `agents/sim/check_sets.py`, `agents/players/fleet.sh`, `agents/teams/worktree.sh`, `screens.py`, `lag_survey.py`, the story check's `--bosses` | `python3 tests/tools_check.py` |
 | `agents/mcp/play_tools.py`, `play/`, `mcp_server.py` | `uv run tests/play/check_play.py` and `uv run tests/play/check_server.py` |
 | the calibration reports' scripts (`agents/sim/calibration/`) | `python3 -m unittest discover -s agents/sim/calibration/tests`, then `report.py` (and `levers.py`, if it was touched) again and look at its pictures |
 | documents, or anything moved or renamed | `python3 tests/docs_check.py` (every path a document names must exist), `python3 agents/sim/calibration/check.py` (the committed calibration reports still say what their fights say), and the commands they name |
@@ -45,7 +46,8 @@ After every build on the owner's PC, look at `git status`: its faulty RAM has cu
 
 `story_check.py --scenes LETTERS` plays only some parts (`m` mentor, `q` quest log, `t` trials, `s` Sky Pillar, `p`
 story-pass scenes, `r` rival and Wally, `x` systems, `l` the road to the League, `d` lost fights, `b` bosses, `n` New
-Game+), and type names after it play only those types. Its sheets of text boxes go to `tests/play/results/story/` (not
+Game+), and type names after it play only those types. `--bosses NAMES` plays only those bosses; a type's name among
+them counts as a type, and any other word is refused. Its sheets of text boxes go to `tests/play/results/story/` (not
 in git).
 
 ## The checks on GitHub
@@ -161,7 +163,8 @@ move's script. The printed line and the sheet's title say from which frame the m
   `python3 agents/sim/calibration/pacing.py CSV… --out DIR` for where real players stand beside it. A DIR in
   `agents/results/` whose name begins `calibration_` is checked by `check.py`, while its input files are there.
 - `python3 agents/sim/bands.py CSV…` reads results against the bands from before; `uv run agents/sim/boss_teams.py FIRE` shows the
-  teams the game really builds; `python3 agents/sim/check_sets.py` lists boss moves a Pokémon can't learn.
+  teams the game really builds; `python3 agents/sim/check_sets.py` lists boss moves a Pokémon can't learn (the Leaders,
+  the Elite Four and the Champion, or the trainers you name) and ends with 1 when it lists one.
 - The tuning scripts from before the 27 bands change bosses. The method in use is `agents/sim/calibration/` (above).
   They write only with a switch, after the owner's yes; without it they write nothing (`agents/sim/README.md`,
   "The scripts").
@@ -196,6 +199,8 @@ Players cost tokens: **never start one without the owner's word.**
   of 10; the tool refuses a 7.
   A round with several start lines is read as one: `bosses.py r4e,r4f,r4s` writes `bosses_r4.md`, and
   `python3 agents/players/moves.py 'r4?'` writes `moves_r4.md` (the moves used, from the sessions in `agents/runs`).
+- `agents/players/fleet.sh check TYPES="FIRE WATER"` runs one machine's story check and short boss simulation, and ends
+  with a failure when either of them did.
 - Several machines: `agents/players/fleet.sh` and `batch.sh` (`TAG`, `STARTERS`, `LEVELS`, `TYPES`, `STOP_AT`;
   `TRAVEL=flyer`, `explorer` or `mixed`: a flyer's `go` flies first on far trips; an explorer's flies only where the way it
   would walk passes no trainer left to beat, and else walks past them and beats them (to a Pokémon Center either of them

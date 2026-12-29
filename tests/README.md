@@ -5,6 +5,7 @@
 | `unit/` | about 6,000 tests that run inside the game: battles, moves, abilities, items, saves. The hack's own are in `unit/monotype.c`, `unit/battle/monotype_practice.c` and `unit/battle/form_change/monotype_mega_anim.c`; the rest came with the expansion | `make check -j4` | the longest build step, then a few minutes |
 | `play/` | checks that play the built ROM in the mGBA emulator | below | |
 | `docs_check.py` | checks that every file a document names exists | `python3 tests/docs_check.py` | a second |
+| `tools_check.py` | checks some of the tools without a build or an emulator: which end with a failure on a fault, how the story check reads `--bosses`, and `agents/teams/worktree.sh`'s look at the build | `python3 tests/tools_check.py` | a few seconds |
 
 `app/test` is a link to `unit/`, because the build names its tests `test/...`.
 
@@ -18,9 +19,9 @@
 | `check_double_ko.py` | a double battle after a knock-out with nobody left to send out: the next move and target chosen at once, while the foe's knock-out animation still plays (the battle froze there, BUG-017) | after a change to the battle's turns, the target cursor or the knock-out animations | 20 seconds |
 | `check_save.py GAME.sav …` | nothing: it reads save files and names the damaged sectors (plain `python3`, no ROM) | when a game says its save is corrupted | a second |
 | `check_play.py`, `check_server.py` | the players' tools and the emulator server | after changing `agents/mcp/play_tools.py`, `play/` or `mcp_server.py` | 8 minutes, 1 minute |
-| `screens.py OUT --run RUN` | takes a picture of every menu from a saved game | after a change to a screen; then look at the pictures | 1 minute |
+| `screens.py OUT --run RUN` | takes a picture of every menu from a saved game; ends with 1 when it reports a picture it could not take | after a change to a screen; then look at the pictures | 1 minute |
 | `anim_sheet.py MOVE…` | one move per sheet and GIF, with battle animations on; `--side foe`: the other side uses it; `--step N`: every Nth frame; `--list-shared` names the moves that play another's animation | after a change to a move's animation; then look at the sheet | about 6 seconds a move |
-| `lag_survey.py` | measures slow frames on every outdoor map | after a change to the map engine | |
+| `lag_survey.py` | measures slow frames on every outdoor map; ends with 1 when a map could not be measured (a slow map is a result, not a fault) | after a change to the map engine | |
 
 All but `check_save.py` start with `uv run`, for example `uv run tests/play/smoke.py`. They need the built ROM (`make -j4`) and
 mGBA (`bash agents/mcp/setup.sh`, once). **Never rebuild the ROM while one of them runs**: the emulators load it.

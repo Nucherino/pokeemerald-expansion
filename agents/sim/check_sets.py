@@ -4,7 +4,7 @@ Checks every Pokémon of the tailored bosses in trainers.party (or of the traine
 all_learnables.json (every move the species learns in any official game), this hack's level-up, egg and
 teachable tables, and the same for its earlier evolution stages. Also checks that every move and held item in
 trainers.party has a name in the tables the simulator prints with, and fails if one has none. Prints nothing
-when every set is fair.
+when every set is fair; ends with 1 when it printed a fault.
 """
 import glob
 import json
@@ -41,6 +41,7 @@ text = open("app/src/data/trainers.party").read()
 for written, names in ((r"^- (.+?)[ \t]*$", MOVE_NAMES), (r"^[^\n:=]+ @ (.+?)[ \t]*$", ITEM_NAMES)):
     unnamed = {re.sub(r"^(MOVE|ITEM)_", "", key(re.sub("['’]", "", name))) for name in re.findall(written, text, re.M)} - set(names.values())
     assert not unnamed, f"no name to print these with: {sorted(unnamed)}"
+faults = 0
 for trainer in sys.argv[1:] or DEFAULT:
     block = re.search(r"=== TRAINER_%s ===\n(.*?)(?=\n=== |\Z)" % trainer, text, re.S).group(1)
     for mon in block.strip().split("\n\n")[1:]:
@@ -52,6 +53,9 @@ for trainer in sys.argv[1:] or DEFAULT:
             stage = before.get(stage)
         if not moves:
             print(f"{trainer}: no learnset found for {species}")
+            faults += 1
         for line in lines:
             if line.startswith("- ") and "MOVE_" + key(line[2:]) not in moves:
                 print(f"{trainer}: {lines[0]} cannot learn {line[2:]}")
+                faults += 1
+sys.exit(1 if faults else 0)

@@ -154,7 +154,7 @@ sprites. 320 fights at 8 steps and at 1 were the same in every column but `frame
 | `levels_from_games.py TAG…` | the levels the players of a round arrived with, for `sim.py --levels` |
 | `bands.py CSV…` | read results against the balance bands, one table for each way the Gyms were fought |
 | `boss_teams.py TYPE` | print the teams the game really builds against a type |
-| `check_sets.py` | list boss moves their Pokémon cannot learn, and fail on a move or item in `trainers.party` the simulator has no name for |
+| `check_sets.py` | list boss moves their Pokémon cannot learn, and fail on a move or item in `trainers.party` the simulator has no name for (ends with 1 on either) |
 | `gym_round.py ROUND.py` | before the 27 bands: apply a round of new teams and swap pairs to the Gyms |
 | `gym_level.py CSV…` | before the 27 bands: move each Gym's team a level or two toward its target |
 | `rival_shift.py CSV…` | before the 27 bands: rewrite the rival's, Wally's and the League's level shifts (once per simulation) |

@@ -1991,13 +1991,24 @@ def move_power_reader(rom: bytes, symbols: dict[str, int]):
     sys.exit("Can't find struct MoveInfo's size.")
 
 
-def main() -> None:
+def arguments(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser()
     parser.add_argument("-j", type=int, default=12, help="emulators at once")
     parser.add_argument("--scenes", default="mqtsprxldbn", help="n: New Game+ (last), m: mentor scenes, q: quest log, t: trials, s: Sky Pillar, p: people (story pass), x: systems (totem den, exchange), l: the road to the League (official, legendary spots, Maxie and Archie), r: rival and Wally, d: lost fights (the mentor, Rustboro again), b: boss lines")
     parser.add_argument("--bosses", nargs="*", default=[], help="only these bosses, e.g. FLANNERY_1")
     parser.add_argument("types", nargs="*", help="only these types")
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
+    # --bosses takes every word after it: a type's name among them is a type, anything else has to be a boss
+    unknown = [word for word in args.bosses if word not in BOSS_NAMES and word not in TRIALS]
+    if unknown:
+        parser.error(f"--bosses: neither a boss nor a type: {' '.join(unknown)}")
+    args.types += [word for word in args.bosses if word in TRIALS]
+    args.bosses = [word for word in args.bosses if word in BOSS_NAMES]
+    return args
+
+
+def main() -> None:
+    args = arguments()
     ONLY_BOSSES.extend(args.bosses)
     functions = function_names()
     move_power = move_power_reader((REPO / "pokeemerald.gba").read_bytes(), gba.load_symbols(REPO / "pokeemerald.map"))
