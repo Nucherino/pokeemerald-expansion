@@ -19,7 +19,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [DOC-006](open/DOC-006-the-five-lever-families-and-the-rule-on.md) | docs | documentation | The five lever families and the rule on who starts agents, the same in every document | normal | 1 | small |  |  |  |
-| [TLS-103](open/TLS-103-the-queue-with-its-dry-run-and-the-one-w.md) | tools | engineering | The queue with its dry run, and the one way a machine runs a job | normal | 1 | hard |  | orchestrator |  |
+| [TLS-103](open/TLS-103-the-queue-with-its-dry-run-and-the-one-w.md) | tools | engineering | The queue with its dry run, and the one way a machine runs a job | normal | 1 | hard |  | orchestrator | code-reviewer |
 | [TLS-106](open/TLS-106-the-balanced-draw-of-players-and-a-diges.md) | tools | engineering | The balanced draw of players, and a digest of interview answers proven on round 4 | normal | 1 | normal |  |  |  |
 
 ## Complete (244)
@@ -188,7 +188,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-025](archive/BAL-025-the-rival-and-wally-heal-the-team-before.md) | balance | balance | The rival and Wally heal the team before every fight |  | 1 | small |  |  |  |
 | [BAL-026](archive/BAL-026-simulator-every-boss-by-level-against-th.md) | balance | balance | Simulator: every boss by level against the ace and by full, partial or no advice |  | 1 | hard |  |  |  |
 | [BAL-027](archive/BAL-027-calibration-reports-the-simulator-s-resu.md) | balance | balance | Calibration reports: the simulator's results against the owner's bands |  | 1 | normal |  |  |  |
-| [BAL-028](archive/BAL-028-read-strong-neutral-and-weak-from-the-co.md) | balance | balance | Read strong, neutral and weak from the controlled fights (--matchups none|all), not only the owner's 50-fight grid |  | 1 | small |  |  |  |
+| [BAL-028](archive/BAL-028-read-strong-neutral-and-weak-from-the-co.md) | balance | balance | Read strong, neutral and weak from the controlled fights (--matchups none\|all), not only the owner's 50-fight grid |  | 1 | small |  |  |  |
 | [BAL-029](archive/BAL-029-simulator-the-five-levers-as-what-if-swi.md) | balance | balance | Simulator: the five levers as what-if switches of a controlled fight, and named profiles |  | 1 | hard |  |  |  |
 | [BAL-030](archive/BAL-030-calibration-reports-what-each-lever-move.md) | balance | balance | Calibration reports: what each lever moves (sensitivity), and the levels players would arrive with |  | 1 | normal |  |  |  |
 | [BAL-031](archive/BAL-031-strong-neutral-and-weak-the-owner-s-choi.md) | balance | balance | Strong, neutral and weak: the owner's choice (the measured fights without advice) saved and made the tools' default |  | 1 | small |  |  |  |

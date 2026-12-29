@@ -6,10 +6,12 @@ import copy
 import hashlib
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
 import tempfile
+import time
 import unittest
 from pathlib import Path
 
@@ -28,14 +30,23 @@ PAST_YES = {"date": "2026-12-01", "words": "yes, run it"}  # for run_job.py, whi
 SPENDING = {"approved": True, "approved_on": "2027-01-05", "owner_words": "yes, up to the first mark", "allowance_checked": "read from the account's page",
             "marks": [1000000]}
 COMMANDS = {"unit-tests": ["make", "check", "-j4"], "story-check": ["uv", "run", "tests/play/story_check.py", "-j", "4"],
-            "smoke": ["uv", "run", "tests/play/smoke.py"], "targeted-play": ["agents/players/fleet.sh", "play", "JOB=one-fire"],
+            "smoke": ["uv", "run", "tests/play/smoke.py", "-j", "4"], "targeted-play": ["agents/players/fleet.sh", "play", "JOB=one-fire"],
             "sim-share": ["uv", "run", "agents/sim/sim.py", "-j", "4"], "fleet-share": ["agents/players/fleet.sh", "play", "JOB=r6-fire"],
-            "picture-sheets": ["uv", "run", "tests/play/screens.py"], "research": [], "idle-sim": ["uv", "run", "agents/sim/sim.py", "-j", "4"],
-            "script-check": ["python3", "tests/tools_check.py"]}
+            "picture-sheets": ["uv", "run", "tests/play/screens.py", "tests/play/results/sheets"], "research": [], "idle-sim": ["uv", "run", "agents/sim/sim.py", "-j", "4"],
+            "script-check": ["python3", "tests/tools_check.py"], "build": ["make", "-j4"]}
+
+
+def own(kind: str, name: str) -> list[str]:
+    """The kind's command with a word of the job's own, so that two made-up jobs are not the same work."""
+    letters, number = re.sub("[^a-z]", "", name.lower()) or "m", str(int(hashlib.sha1(name.encode()).hexdigest(), 16) % 100000)
+    more = {"sim-share": ["--seed", number], "idle-sim": ["--seed", number], "story-check": ["--scenes", letters], "smoke": [letters.upper()],
+            "unit-tests": [f"TESTS={name}"], "targeted-play": [], "fleet-share": [], "picture-sheets": ["--run", name.lower()]}
+    command = list(COMMANDS[kind]) + more.get(kind, [])
+    return [f"JOB={name}" if word.startswith("JOB=") else word for word in command]
 
 
 def job(name: str, kind: str, where: str = "pool", yes: bool = True, **more) -> dict:
-    made = {"id": name, "kind": kind, "where": where, "commit": COMMIT, "rom_sha1": ROM, "command": list(COMMANDS[kind]), "key": name, **more}
+    made = {"id": name, "kind": kind, "where": where, "commit": COMMIT, "rom_sha1": ROM, "command": own(kind, name), "key": name, **more}
     if yes:
         made.setdefault("owner_yes", dict(YES))
     return made
@@ -72,8 +83,9 @@ class AsThingsAre(unittest.TestCase):
                          job("one-game", "targeted-play", "here"), job("sim-here", "sim-share", "here"), job("sim-no-yes", "sim-share", "here", yes=False),
                          job("tests", "unit-tests", "here", yes=False), job("thinking", "research"))
         orders = queue.plan(NOW, record=True)
-        self.assertEqual(sorted(short(orders)), sorted(["RUN HERE tests", "HELD story-pool", "HELD one-game", "HELD sim-pool", "RUN HERE sim-here",
+        self.assertEqual(sorted(short(orders)), sorted(["RUN HERE tests", "HELD story-pool", "HELD one-game", "HELD sim-pool", "WAITS sim-here",
                                                         "HELD sim-no-yes", "HELD fleet", "HELD thinking", "HELD idle"]))
+        self.assertIn("one queued job runs here at a time, and tests goes first", next(order for order in orders if order.startswith("WAITS")))
         why = {order.split()[1]: order for order in orders if order.startswith("HELD")}
         for name in ("fleet", "sim-pool", "story-pool", "one-game", "thinking"):
             self.assertIn("no spending approval is recorded in agents/config/resources.yaml", why[name])
@@ -131,7 +143,7 @@ class Order(unittest.TestCase):
         self.assertEqual(short(orders), ["START 3 sim", "START 1 sheets", "START 4 idle-0", "START 5 idle-1", "WAITS idle-2"])
         self.assertIn("idle simulator work has its 2 slots in use", orders[-1])
         queue.event("started", "idle-0", NOW)
-        queue.event("done", "idle-0", NOW)
+        queue.event("done", "idle-0", NOW, session_ended=True)
         self.assertEqual(short(queue.plan(NOW, record=True)), ["START 4 idle-2"])
         self.assertEqual(short(queue_of(approved(), *jobs[:1]).plan(NOW)), ["HELD idle-0"])  # allowed only by the setting
         tight = queue_of(approved(slots=3, idle_simulator_allowed=True), job("idle", "idle-sim"), job("sim", "sim-share"))
@@ -159,16 +171,24 @@ class Refused(unittest.TestCase):
     def test_no_fight_twice(self) -> None:
         self.refused(r"the job sim-fire already has its key \(hash-aaaa:FIRE\): the same work is not queued twice", job("again", "sim-share", key="hash-aaaa:FIRE"))
         self.queue.event("started", self.queue.plan(NOW, record=True) and "sim-fire", NOW)
-        self.queue.event("done", "sim-fire", NOW)
+        self.queue.event("done", "sim-fire", NOW, session_ended=True)
         self.refused("the same work is not queued twice", job("again", "sim-share", key="hash-aaaa:FIRE"))  # also once it is done
+        for key in ("HASH-AAAA:fire", " hash-aaaa:FIRE ", "hash-aaaa: FIRE"):  # the same key written another way
+            self.refused(r"the job sim-fire already has its key", job("again", "sim-share", key=key))
+        self.refused("the job sim-fire already has its kind, command, commit and ROM: the same work is not queued twice",
+                     job("again", "sim-share", key="another name for it", command=self.queue.job("sim-fire")["command"]))  # the same command on the same game under another key
         self.queue.add([job("again", "sim-share", key="hash-aaaa:FIRE", repeat_on_purpose=True)], NOW)
         self.refused("the queue already has a job again", job("again", "smoke"))
         self.refused("a job has a key", job("no-key", "smoke", key=" "))
+        self.refused("repeat_on_purpose is true or false", job("x", "smoke", repeat_on_purpose="yes"))
 
     def test_a_retired_profile(self) -> None:
         self.refused("it uses the tuning profile combined_1, which was made for an earlier game and is retired",
                      job("old", "sim-share", command=COMMANDS["sim-share"] + ["--levels", "agents/results/combined_1.csv"]))
         self.refused("it uses the tuning profile combined_2", job("old", "sim-share", profile="combined_2"))
+        self.refused("it uses the tuning profile combined_1", job("old", "sim-share", profile="COMBINED_1"))
+        self.refused("it uses the tuning profile combined_1", job("old", "sim-share", profile=" Combined_1 "))
+        self.refused("it uses the tuning profile combined_2", job("old", "sim-share", command=COMMANDS["sim-share"] + ["--profile", "combined_2"]))
 
     def test_a_command_its_kind_may_not_run(self) -> None:
         for command, why in ((["uv", "run", "agents/sim/other.py"], r"its command does not start as a sim-share may: uv run agents/sim/sim.py"),
@@ -181,6 +201,30 @@ class Refused(unittest.TestCase):
             with self.subTest(command=command):
                 self.refused(why, job("x", "sim-share", command=command))
         self.refused("a research job is a session's own work and has no command", job("x", "research", command=["python3", "x.py"]))
+
+    def test_no_word_rides_along_after_an_allowed_start(self) -> None:
+        sim, story, tests = COMMANDS["sim-share"][:3], COMMANDS["story-check"][:3], ["python3", "-m", "unittest", "discover", "-s"]
+        for kind, command in (("unit-tests", ["make", "check", "SHELL=agents/players/batch.sh"]), ("unit-tests", ["make", "check", "all"]),
+                              ("unit-tests", ["make", "check", "-f", "/tmp/x.mk"]), ("unit-tests", ["make", "check", "-C", "/tmp"]),
+                              ("unit-tests", ["make", "check", "-j18"]), ("unit-tests", ["make", "check", "-j4", "rom"]),
+                              ("script-check", [*tests, "agents/sim/tests", "/any/dir"]), ("script-check", [*tests, "agents/sim/tests", "-s", "/any/dir"]),
+                              ("script-check", [*tests, "/any/dir"]), ("script-check", ["python3", "tests/tools_check.py", "-v"]),
+                              ("script-check", ["python3", "agents/tickets/ticket.py", "check", "extra"]),
+                              ("story-check", [*story, "-j", "18"]), ("story-check", story), ("story-check", [*story, "-j", "4", "--out", "/tmp/x"]),
+                              ("smoke", COMMANDS["smoke"][:3]), ("smoke", [*COMMANDS["smoke"][:3], "-j", "6"]),
+                              ("sim-share", sim), ("sim-share", [*sim, "-j", "6"]), ("sim-share", [*sim, "-j", "4", "--out", "/tmp/x.csv"]),
+                              ("sim-share", [*sim, "-j", "4", "--shapes", "../../elsewhere.json"]), ("sim-share", [*sim, "-j", "4", "--unknown"]),
+                              ("fleet-share", ["agents/players/fleet.sh", "play", "JOB=r6", "MODEL=opus"]), ("fleet-share", ["agents/players/fleet.sh", "play"]),
+                              ("fleet-share", ["agents/players/fleet.sh", "play", "TYPES=FIRE"]), ("build", ["make", "-j4", "release"]),
+                              ("picture-sheets", ["uv", "run", "tests/play/screens.py", "/tmp/out"])):
+            with self.subTest(command=command):
+                self.refused("its command (may only go on as|does not start as)", job("x", kind, command=command))
+        for kind, command in (("unit-tests", ["make", "check"]), ("unit-tests", ["make", "check", "-j4", "TESTS=monotype"]),
+                              ("story-check", [*story, "-j", "3", "--bosses", "FLANNERY_1", "FIRE", "WATER"]),
+                              ("sim-share", [*sim, "-j", "4", "-n", "20", "--offsets", "0", "-1", "--types", "FIRE", "--out", "agents/results/fleet/sim-fire.csv"]),
+                              ("script-check", [*tests, "agents/sim/tests"]), ("fleet-share", ["agents/players/fleet.sh", "play", "JOB=r6-fire"])):
+            with self.subTest(allowed=command):
+                self.assertEqual(self.queue.refusal(job(f"ok-{len(command)}-{kind}", kind, command=command)), "")
         self.refused("its command does not start as a fleet-share may: agents/players/fleet.sh play", job("x", "fleet-share", command=["agents/players/batch.sh"]))
 
     def test_what_every_job_names(self) -> None:
@@ -189,6 +233,65 @@ class Refused(unittest.TestCase):
         self.refused("a job names its commit and its ROM by their full sha1", job("x", "smoke", rom_sha1=None))
         self.refused("a job says where it runs", job("x", "smoke", where="anywhere"))
         self.refused("a job has an id of small letters", job("X y", "smoke"))
+        self.refused("its round is not a round's name", job("x", "smoke", round="../../.."))
+        with self.assertRaisesRegex(scheduler.No, "a plan is a list of jobs"):
+            self.queue.add({"id": "x"}, NOW)
+        with self.assertRaisesRegex(scheduler.No, "a job has an id"):
+            self.queue.add(["x"], NOW)
+
+
+class ByHand(unittest.TestCase):
+    """A queue file is a file: someone can write into it. Every rule is checked again at each plan and each start,
+    so an entry that was changed by hand gains nothing."""
+
+    def changed(self, **fields) -> tuple[scheduler.Queue, list[str]]:
+        queue = queue_of(approved(), job("fleet", "fleet-share", yes=False), job("tests", "unit-tests", "here", yes=False))
+        queue.job("fleet").update(fields)
+        return queue, queue.plan(NOW, record=True)
+
+    def test_a_job_that_says_it_runs_somewhere_else_is_not_started(self) -> None:
+        for where in ("Pool", "cloud", "", None, "POOL", " pool", 3, ["pool"]):
+            with self.subTest(where=where):
+                queue, orders = self.changed(where=where)
+                self.assertEqual(short(orders), ["INVALID fleet", "RUN HERE tests"])
+                self.assertIn("a job says where it runs", orders[0])
+                self.assertEqual(queue.busy_slots(), {})  # and it was given no slot
+                with self.assertRaisesRegex(scheduler.No, "the queue's entry is not whole"):
+                    queue.event("started", "fleet", NOW)
+        queue, orders = self.changed()  # as it was queued: a pool job without the owner's yes
+        self.assertEqual(short(orders), ["RUN HERE tests", "HELD fleet"])
+
+    def test_whatever_else_is_written_into_an_entry(self) -> None:
+        for fields, why in (({"command": ["agents/players/batch.sh"]}, "its command does not start as a fleet-share may"),
+                            ({"command": ["agents/players/fleet.sh", "play", "JOB=r6", "MODEL=opus"]}, "its command may only go on as"),
+                            ({"command": "agents/players/fleet.sh play JOB=r6"}, "not a list of plain words"),
+                            ({"profile": "combined_1"}, "it uses the tuning profile combined_1"),
+                            ({"kind": "mining"}, "'mining' is not a kind of job"), ({"kind": None}, "is not a kind of job"), ({"kind": ["smoke"]}, "is not a kind of job"),
+                            ({"tries": -1000}, "its tries are not a number from 0 to 9"), ({"tries": "1"}, "its tries are not a number"),
+                            ({"tries": True}, "its tries are not a number"), ({"tries": 1.5}, "its tries are not a number"),
+                            ({"state": "ready"}, "'ready' is not a state of a job"), ({"state": "assigned"}, "it is assigned and has no slot"),
+                            ({"state": "running", "slot": 99}, "its slot is not one of the pool's slots"), ({"slot": "3"}, "its slot is not one"),
+                            ({"commit": "HEAD"}, "by their full sha1"), ({"round": "../../.."}, "its round is not a round's name"),
+                            ({"owner_yes": "yes"}, "its owner_yes is not a day and the owner's words"), ({"key": None}, "a job has a key"),
+                            ({"id": "../x"}, "a job has an id")):
+            with self.subTest(fields=fields):
+                queue, orders = self.changed(**fields)
+                self.assertEqual([order.split(":")[0] for order in orders], ["INVALID", "RUN HERE"])
+                self.assertIn(why, orders[0])
+                self.assertIn("INVALID", queue.status()[0])  # and the status says so instead of failing
+        queue = scheduler.Queue({"jobs": ["a word", None, 7, {"id": "half"}]}, approved())
+        self.assertEqual([order.split(":")[0] for order in queue.plan(NOW, record=True)], ["INVALID"] * 4)
+        self.assertEqual(len(queue.status()), 5)
+        with self.assertRaisesRegex(scheduler.No, "the queue is not a list of jobs"):
+            scheduler.Queue({"jobs": {"a": 1}}, approved())
+
+    def test_a_yes_written_in_by_hand_still_needs_the_spending_approval(self) -> None:
+        queue = queue_of(REAL, job("fleet", "fleet-share", yes=False))
+        queue.job("fleet")["owner_yes"] = dict(YES)
+        self.assertEqual(short(queue.plan(NOW, record=True)), ["HELD fleet"])
+        queue.job("fleet").update(state="assigned", slot=5)  # and a slot written in by hand starts nothing either
+        with self.assertRaisesRegex(scheduler.No, "fleet may not start: no spending approval is recorded"):
+            queue.event("started", "fleet", NOW, slot=5)
 
 
 class WhatHappened(unittest.TestCase):
@@ -197,7 +300,9 @@ class WhatHappened(unittest.TestCase):
         said = "\n".join(lines)
         for expected in ("09:40:00Z nothing to do",  # one 'still running' file missed: not yet
                          "09:55:00Z LOOK: sim-fire on slot 3 has sent no 'still running' file for 35 minutes",
-                         "09:56:00Z REFUSED: sim-fire: end the old session of slot 3 first",
+                         "09:56:00Z REFUSED: sim-fire: end the session of slot 3 first",
+                         "10:09:00Z REFUSED: sim-water: end the session of slot 4 first",  # done, too: the slot is free when its session has ended
+                         "10:10:00Z sim-water: done",
                          "09:58:00Z sim-fire: slot-lost (the slot was lost), try 1: back in the queue",
                          "09:59:00Z REFUSED: sim-fire-again: the job sim-fire already has its key",
                          "10:00:00Z START: slot 3 takes sim-fire",
@@ -229,8 +334,16 @@ class WhatHappened(unittest.TestCase):
         self.assertEqual(queue.event("started", "here", NOW), "started")
         with self.assertRaisesRegex(scheduler.No, "a is running: only a job that has a slot"):
             queue.event("started", "a", NOW)
-        self.assertEqual(queue.event("done", "a", "2027-01-05T10:30:00Z"), "done")
+        with self.assertRaisesRegex(scheduler.No, "here is running: only a job that has a slot, or one that runs here, is started"):
+            queue.event("started", "here", NOW)  # it runs already
+        for what, reason in (("done", ""), ("failed", "slot lost"), ("failed", "exit code 1"), ("slot-lost", "")):
+            with self.subTest(what=what), self.assertRaisesRegex(scheduler.No, "a: end the session of slot 3 first"):
+                queue.event(what, "a", "2027-01-05T10:30:00Z", reason=reason)  # however it ended: its machine may still be working
+        self.assertEqual(queue.busy_slots(), {3: "a"})
+        self.assertEqual(queue.event("done", "a", "2027-01-05T10:30:00Z", session_ended=True), "done")
         self.assertEqual(queue.busy_slots(), {})
+        with self.assertRaisesRegex(scheduler.No, "here runs here and has no slot to lose"):
+            queue.event("slot-lost", "here", NOW, session_ended=True)
         with self.assertRaisesRegex(scheduler.No, "is not a time"):
             queue.event("done", "here", "after lunch")
         self.assertEqual(queue.job("a")["history"], ["2027-01-05T09:00:00Z queued", f"{NOW} assigned to slot 3", f"{NOW} started on slot 3", "2027-01-05T10:30:00Z done"])
@@ -239,9 +352,32 @@ class WhatHappened(unittest.TestCase):
         queue = queue_of(approved(idle_simulator_allowed=True), job("idle", "idle-sim"))
         queue.plan(NOW, record=True)
         queue.event("started", "idle", NOW)
-        self.assertEqual(queue.event("failed", "idle", NOW, reason="exit code 1"), "failed (exit code 1), try 1: stopped, a ticket is asked for")
+        self.assertEqual(queue.event("failed", "idle", NOW, reason="exit code 1", session_ended=True), "failed (exit code 1), try 1: stopped, a ticket is asked for")
         self.assertEqual(short(queue.plan(NOW, record=True)), ["TICKET idle"])
         self.assertEqual(queue.plan(NOW, record=True), [])
+
+    def test_a_job_that_got_a_slot_and_never_started_is_reported(self) -> None:
+        queue = queue_of(approved(), job("a", "story-check"))
+        queue.plan(NOW, record=True)
+        self.assertEqual(queue.plan("2027-01-05T10:29:00Z"), [])
+        (order,) = queue.plan("2027-01-05T10:31:00Z")
+        self.assertIn("LOOK: a got slot 1 31 minutes ago and has not started: look at that session", order)
+        self.assertEqual(queue.event("slot-lost", "a", "2027-01-05T10:35:00Z", session_ended=True), "slot-lost (the slot was lost), try 1: back in the queue")
+
+    def test_on_this_machine_one_queued_job_at_a_time_and_tests_first(self) -> None:
+        queue = queue_of(approved(), job("sim", "sim-share", "here"), job("idle", "idle-sim", "here"), job("tests", "unit-tests", "here", yes=False),
+                         job("story", "story-check", "here", yes=False))
+        self.assertEqual(short(queue.plan(NOW, record=True)), ["RUN HERE tests", "WAITS story", "WAITS sim", "HELD idle"])
+        with self.assertRaisesRegex(scheduler.No, "idle may not start: idle simulator work is not allowed yet"):
+            queue.event("started", "idle", NOW)
+        queue.event("started", "sim", NOW)  # the simulation was started all the same
+        orders = queue.plan(NOW, record=True)
+        self.assertEqual(short(orders), ["WAITS tests", "WAITS story", "HELD idle"])
+        self.assertIn("sim runs on this machine, and one queued job runs here at a time", orders[0])
+        with self.assertRaisesRegex(scheduler.No, "tests may not start: another queued job runs on this machine"):
+            queue.event("started", "tests", NOW)
+        queue.event("done", "sim", NOW)
+        self.assertEqual(short(queue.plan(NOW, record=True)), ["RUN HERE tests", "WAITS story", "HELD idle"])
 
 
 class CommandLine(unittest.TestCase):
@@ -276,7 +412,7 @@ class CommandLine(unittest.TestCase):
     def test_the_real_queue_and_the_replay_write_nothing(self) -> None:
         listed = subprocess.run(["git", "-C", str(REPO), "status", "--porcelain", "--", "agents/orchestrator/queue.json", "agents/config"], capture_output=True, text=True).stdout
         replayed = subprocess.run([sys.executable, str(HERE.parent / "scheduler.py"), "replay", str(HERE / "lost-slot.json")], capture_output=True, text=True)
-        self.assertEqual((replayed.returncode, len(replayed.stdout.splitlines())), (0, 32))
+        self.assertEqual((replayed.returncode, len(replayed.stdout.splitlines())), (0, 35))
         dry = subprocess.run([sys.executable, str(HERE.parent / "scheduler.py"), "plan", "--dry-run"], capture_output=True, text=True)
         self.assertEqual((dry.returncode, dry.stdout.splitlines()[-1]), (0, "dry run: nothing was recorded, and nothing was started"))
         self.assertEqual(subprocess.run(["git", "-C", str(REPO), "status", "--porcelain", "--", "agents/orchestrator/queue.json", "agents/config"],
@@ -346,8 +482,11 @@ class RunJob(unittest.TestCase):
         settings = (REPO / "agents/config/resources.yaml").read_text()
         self.assertEqual(settings.count("  approved: false"), 1)
         self.write("agents/config/resources.yaml", settings)
-        self.write("tests/tools_check.py", "import pathlib, sys\npathlib.Path('agents/runs').mkdir(exist_ok=True)\npathlib.Path('agents/runs/ran.txt').write_text(' '.join(sys.argv[1:]))\n")
+        self.write("tests/tools_check.py", "import pathlib, sys\npathlib.Path('agents/runs').mkdir(exist_ok=True)\npathlib.Path('agents/runs/ran.txt').write_text('ran' + ' '.join(sys.argv[1:]))\n")
         self.write("tests/docs_check.py", "import sys\nsys.exit(5)\n")
+        self.write("tests/evidence_check.py", "import pathlib, time\npathlib.Path('agents/runs').mkdir(exist_ok=True)\npathlib.Path('agents/runs/slow.txt').write_text('started')\ntime.sleep(2)\n")
+        self.write("Makefile", "all:\n")
+        self.write("agents/tickets/ticket.py", "")
         self.write("app/main.c", "int main(void) { return 0; }\n")
         self.write(".gitignore", "app/pokeemerald.gba\nagents/runs/\n__pycache__/\n")
         self.write("app/pokeemerald.gba", "a made-up ROM")
@@ -372,7 +511,7 @@ class RunJob(unittest.TestCase):
         return self.git("rev-parse", "HEAD")
 
     def job(self, name: str = "tools", **more) -> dict:
-        made = {"id": name, "kind": "script-check", "where": "here", "commit": self.commit, "rom_sha1": self.rom, "command": ["python3", "tests/tools_check.py", "-v"],
+        made = {"id": name, "kind": "script-check", "where": "here", "commit": self.commit, "rom_sha1": self.rom, "command": ["python3", "tests/tools_check.py"],
                 "key": name, "state": "waiting", "tries": 0, "slot": None, "history": []}
         return {**made, **more}
 
@@ -393,8 +532,8 @@ class RunJob(unittest.TestCase):
         record = json.loads((self.work / "agents/runs/jobs/tools/record-try1.json").read_text())
         self.assertEqual({k: record[k] for k in ("job", "kind", "try", "slot", "commit", "rom_sha1", "command", "exit_code", "state")},
                          {"job": "tools", "kind": "script-check", "try": 1, "slot": "here", "commit": self.commit, "rom_sha1": self.rom,
-                          "command": ["python3", "tests/tools_check.py", "-v"], "exit_code": 0, "state": "done"})
-        self.assertEqual((self.work / "agents/runs/ran.txt").read_text(), "-v")  # the tool itself ran, with its words
+                          "command": ["python3", "tests/tools_check.py"], "exit_code": 0, "state": "done"})
+        self.assertEqual((self.work / "agents/runs/ran.txt").read_text(), "ran")  # the tool itself ran, with no word more
         self.assertFalse((self.work / "agents/runs/jobs/tools/still-running.json").exists())
         self.assertEqual((self.in_queue("tools")["state"], len(self.in_queue("tools")["history"])), ("done", 2))
         again = self.run_job("tools", "--here")
@@ -421,8 +560,11 @@ class RunJob(unittest.TestCase):
     def test_what_does_not_run_here(self) -> None:
         self.queue(self.job(), self.job("pool-job", where="pool"), self.job("other-commit", commit="3" * 40), self.job("other-rom", rom_sha1="4" * 40),
                    self.job("by-hand", command=["python3", "evil.py"]), self.job("shell", command=["python3", "tests/tools_check.py", "; rm -rf x"]),
-                   self.job("sim", kind="sim-share", command=["uv", "run", "agents/sim/sim.py"]), self.job("unknown", kind="mining"),
-                   self.job("thinking", kind="research", command=[], owner_yes=dict(PAST_YES)))
+                   self.job("sim", kind="sim-share", command=["uv", "run", "agents/sim/sim.py", "-j", "4"]), self.job("unknown", kind="mining"),
+                   self.job("thinking", kind="research", command=[], owner_yes=dict(PAST_YES)), self.job("one-word-more", command=["python3", "tests/tools_check.py", "-v"]),
+                   self.job("many", kind="sim-share", command=["uv", "run", "agents/sim/sim.py", "-j", "18"], owner_yes=dict(PAST_YES)),
+                   self.job("elsewhere", where="Pool"), self.job("far", round="../../.."), self.job("tried", tries=-1000),
+                   {"id": "half"})
         self.refused("the queue has no job nobody", "nobody", "--here")
         self.refused("it is not a job that waits to run here (it is waiting, for pool)", "pool-job", "--here")
         self.refused("this checkout does not have the job's commit 3333333333", "other-commit", "--here")
@@ -430,7 +572,18 @@ class RunJob(unittest.TestCase):
         self.refused("its command does not start as a script-check may", "by-hand", "--here")
         self.refused("its command is not a list of plain words", "shell", "--here")
         self.refused("no simulator work without the owner's approval", "sim", "--here")
-        self.refused("its kind 'mining' is not one of", "unknown", "--here")
+        self.refused("the queue's entry is not whole: 'mining' is not a kind of job", "unknown", "--here")
+        self.refused("its command may only go on as", "one-word-more", "--here")
+        self.refused("its command may only go on as", "many", "--here")
+        self.refused("a job says where it runs", "elsewhere", "--here")
+        self.refused("its round is not a round's name", "far", "--here")
+        self.refused("its tries are not a number", "tried", "--here")
+        self.refused("the queue's entry is not whole", "half", "--here")
+        for name in ("Makefile", "agents/tickets/ticket.py", "agents/config/resources.yaml"):  # what a job's command can run or read
+            before = (self.work / name).read_text()
+            self.write(name, before + "\n# changed\n")
+            self.refused(f"the sources here have changes that are not committed ({name})", "tools", "--here")
+            self.write(name, before)
         self.refused("no spending approval is recorded", "thinking", "--here")
         self.write("app/main.c", "int main(void) { return 1; }\n")
         self.refused("the sources here have changes that are not committed (app/main.c)", "tools", "--here")
@@ -466,6 +619,70 @@ class RunJob(unittest.TestCase):
         self.assertEqual((self.work / "agents/orchestrator/queue.json").read_bytes(), before)  # a machine does not write the queue
         again = self.run_job("tools", "--slot", "3")
         self.assertEqual((again.returncode, again.stderr), (3, "job 'tools' does not run: try 1 of it already has a record here\n"))
+
+    def test_two_runs_of_one_job_at_once_and_a_second_job_beside_it(self) -> None:
+        self.queue(self.job("slow", command=["python3", "tests/evidence_check.py"]), self.job())
+        first = subprocess.Popen([sys.executable, str(self.work / "agents/orchestrator/run_job.py"), "slow", "--here"], stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, env=self.env)
+        self.addCleanup(lambda: (first.kill(), first.wait(), first.stdout.close(), first.stderr.close()))
+        deadline = time.monotonic() + 20
+        while not (self.work / "agents/runs/slow.txt").exists():
+            self.assertLess(time.monotonic(), deadline)
+            time.sleep(0.02)
+        second = self.run_job("slow", "--here")
+        self.assertEqual((second.returncode, second.stderr), (3, "job 'slow' does not run: it is not a job that waits to run here (it is running, for here)\n"))
+        beside = self.run_job("tools", "--here")
+        self.assertEqual((beside.returncode, beside.stderr), (3, "job 'tools' does not run: tools may not start: another queued job runs on this machine, and one runs here at a time\n"))
+        self.assertEqual(first.wait(timeout=60), 0)
+        self.assertEqual((self.in_queue("slow")["state"], self.in_queue("slow")["tries"], self.in_queue("tools")["state"]), ("done", 0, "waiting"))
+        self.assertEqual(sorted(p.name for p in (self.work / "agents/runs/jobs/slow").iterdir()), ["record-try1.json"])
+        self.assertEqual(self.run_job("tools", "--here").returncode, 0)  # and now the other one
+
+    def test_the_queue_has_one_writer_at_a_time(self) -> None:
+        """While another process is between its read and its write of the queue, run_job.py waits and changes nothing."""
+        self.queue(self.job())
+        queue = self.work / "agents/orchestrator/queue.json"
+        holds = subprocess.Popen([sys.executable, "-c", f"import sys, time; sys.path.insert(0, {str(self.work / 'agents/orchestrator')!r}); import scheduler; from pathlib import Path\n"
+                                                        f"with scheduler.locked(Path({str(queue)!r})):\n    print('held', flush=True)\n    time.sleep(2.5)\n"],
+                                 stdout=subprocess.PIPE, text=True, env=self.env)
+        self.addCleanup(lambda: (holds.kill(), holds.wait(), holds.stdout.close()))
+        self.assertEqual(holds.stdout.readline(), "held\n")
+        began, before = time.monotonic(), queue.read_bytes()
+        running = subprocess.Popen([sys.executable, str(self.work / "agents/orchestrator/run_job.py"), "tools", "--here"], stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, env=self.env)
+        self.addCleanup(lambda: (running.kill(), running.wait(), running.stdout.close(), running.stderr.close()))
+        time.sleep(1.2)
+        self.assertEqual((running.poll(), queue.read_bytes(), (self.work / "agents/runs/ran.txt").exists()), (None, before, False))
+        self.assertEqual(running.wait(timeout=60), 0)
+        self.assertGreater(time.monotonic() - began, 2.0)
+        self.assertEqual(self.in_queue("tools")["state"], "done")
+        with scheduler.locked(queue, seconds=0.2):  # this process's own lock folder: free
+            pass
+
+    def test_a_players_job_is_not_over_while_its_players_run(self) -> None:
+        """The players' launcher returns at once. The job is done, its record written and its lock free only when the games have ended."""
+        settings = (self.work / "agents/config/resources.yaml").read_text().replace(
+            "  approved: false", '  approved: true\n  approved_on: "2026-12-01"\n  owner_words: "made up"\n  allowance_checked: "made up"').replace(
+            "  marks: []", "  marks: [1000000]").replace("  poll_seconds: 5\n", "  poll_seconds: 0.1\n")
+        self.write("agents/config/resources.yaml", settings)
+        self.write("agents/players/playthrough.py", "import sys, time\nopen('agents/runs/playing.txt', 'w').write('playing')\ntime.sleep(float(sys.argv[-1]))\n")
+        self.write("agents/players/fleet.sh", "#!/bin/sh\nmkdir -p agents/runs\nsetsid nohup python3 agents/players/playthrough.py --tag r6 3 > /dev/null 2>&1 < /dev/null &\necho started\n")
+        os.chmod(self.work / "agents/players/fleet.sh", 0o755)
+        self.commit = self.save("a made-up spending approval and made-up players")
+        self.queue(self.job("one-game", kind="targeted-play", command=["agents/players/fleet.sh", "play", "JOB=one-game"], owner_yes=dict(PAST_YES)))
+        began = time.monotonic()
+        running = subprocess.Popen([sys.executable, str(self.work / "agents/orchestrator/run_job.py"), "one-game", "--here"], stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, env=self.env)
+        self.addCleanup(lambda: (running.kill(), running.wait(), running.stdout.close(), running.stderr.close()))
+        while not (self.work / "agents/runs/playing.txt").exists():
+            self.assertLess(time.monotonic(), began + 20)
+            time.sleep(0.02)
+        time.sleep(1.0)  # the launcher has long returned
+        self.assertIsNone(running.poll())
+        self.assertEqual(self.in_queue("one-game")["state"], "running")
+        self.assertFalse((self.work / "agents/runs/jobs/one-game/record-try1.json").exists())
+        self.assertTrue((self.work / "agents/runs/jobs/one-game/still-running.json").exists())
+        self.assertEqual(running.wait(timeout=60), 0)
+        self.assertGreater(time.monotonic() - began, 2.5)
+        self.assertEqual(self.in_queue("one-game")["state"], "done")
+        self.assertGreater(json.loads((self.work / "agents/runs/jobs/one-game/record-try1.json").read_text())["minutes"], 0)
 
     def test_a_round_job_keeps_its_record_with_the_round(self) -> None:
         self.queue(self.job(round="r9"))

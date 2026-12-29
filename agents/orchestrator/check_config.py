@@ -59,24 +59,33 @@ def session_tools(root: Path) -> tuple[str, list[str]]:
 # How each launcher writes its own model and effort. Per launcher and setting: the pattern whose one group is the
 # value (every match must be that value), then patterns with how often each must be found, so that a second way of
 # setting it in the same file is a fault. Shell files are read without their comment lines.
+OTHER_WAYS = {  # ways a Python launcher could set them that are not the one way it does: none may be found
+    "model": {r"\bargs\.model\s*=(?!=)": 0, r"set_defaults\(": 0, r"ANTHROPIC_MODEL": 0, r"""["']-m["']""": 0, r"setattr\(\s*args": 0, r"--model=": 0},
+    "effort": {r"\bargs\.effort\s*=(?!=)": 0, r"--effort=": 0},
+}
 WRITTEN = {
     "agents/players/batch.sh": {
-        "model": (r"\$\{MODEL:-([\w.-]+)\}", {r"--model\b": 1, r'--model "?\$\{MODEL:-[\w.-]+\}': 1}),
+        "model": (r"\$\{MODEL:-([\w.-]+)\}", {r"--model\b": 1, r'--model "?\$\{MODEL:-[\w.-]+\}': 1, r"(?<![\w-])-m\b": 0}),
         "effort": (r"\$\{EFFORT:-(\w+)\}", {r"--effort\b": 1, r'--effort "?\$\{EFFORT:-\w+\}': 1})},
     "agents/players/playthrough.py": {
-        "model": (r'add_argument\("--model", default="([\w.-]+)"', {r'add_argument\(\s*"--model"': 1, r'"--model",\s*["\']': 0}),
-        "effort": (r'add_argument\("--effort", default="(\w+)"', {r'add_argument\(\s*"--effort"': 1, r'CLAUDE_CODE_EFFORT_LEVEL"\s*:\s*["\']': 0})},
+        "model": (r'add_argument\("--model", default="([\w.-]+)"', {r'add_argument\(\s*"--model"': 1, r'"--model",\s*["\']': 0, **OTHER_WAYS["model"]}),
+        "effort": (r'add_argument\("--effort", default="(\w+)"', {r'add_argument\(\s*"--effort"': 1, r'CLAUDE_CODE_EFFORT_LEVEL"\s*:\s*["\']': 0,
+                                                                 **OTHER_WAYS["effort"]})},
     "agents/players/interview.py": {
-        "model": (r'"--model", "([\w.-]+)"', {r"--model": 1}),
-        "effort": (r'"CLAUDE_CODE_EFFORT_LEVEL": "(\w+)"', {r"CLAUDE_CODE_EFFORT_LEVEL": 1})},
+        "model": (r'"--model", "([\w.-]+)"', {r"--model": 1, **OTHER_WAYS["model"]}),
+        "effort": (r'"CLAUDE_CODE_EFFORT_LEVEL": "(\w+)"', {r"CLAUDE_CODE_EFFORT_LEVEL": 1, **OTHER_WAYS["effort"]})},
 }
-ASSIGNED = r"(?:^|[\s;&|(])(?:export\s+)?(MODEL|EFFORT)=(?!\*)"  # a shell line that sets one of the two itself
+# A shell line that sets one of the two itself: MODEL=x (also after export, in quotes), ${MODEL:=x}, read MODEL, or
+# the client's own variables for them.
+ASSIGNED = (r"(?:^|[\s;&|(\"'])(?:export\s+|declare\s+(?:-\w+\s+)*|local\s+|readonly\s+)?(?:MODEL|EFFORT)\+?=(?!\*)|\$\{(?:MODEL|EFFORT):?=|"
+            r"\b(?:read|printf\s+-v|getopts\s+\S+)\s+(?:-\w+\s+)*(?:MODEL|EFFORT)\b|\bANTHROPIC_MODEL\b|\bCLAUDE_CODE_EFFORT_LEVEL=")
 PROPOSED = "models.proposed"  # no script may read the proposal
 # Where the proposal's name is looked for: every file here that is not a document. A name put together from parts
 # at run time is not found by reading files; the rule is that nothing reads the proposal, and this finds the plain case.
-SCANNED = ("agents", "tests", "app/dev_scripts", ".githooks", ".claude", "showcase")
-NOT_SCANNED = ("agents/runs/", "agents/saved_runs/", "agents/results/", "agents/config/", "agents/orchestrator/check_config.py",
-               "agents/orchestrator/tests/")
+SCANNED = ("agents", "tests", "app/dev_scripts", ".githooks", ".github", ".claude", "showcase")
+ALSO = ("Makefile", "app/Makefile", "app/*.mk", "*.sh", "*.py", "*.json", "*.toml", "*.yaml", "*.yml")  # single files, by pattern
+NOT_SCANNED = ("agents/runs/", "agents/saved_runs/", "agents/results/", "agents/config/models.yaml", "agents/config/models.proposed.yaml",
+               "agents/orchestrator/check_config.py", "agents/orchestrator/tests/")
 
 
 def code_of(file: str, text: str) -> str:
@@ -150,6 +159,8 @@ def seats(root: Path) -> tuple[str, list[str]]:
     guide = (root / "agents/teams/README.md").read_text() if (root / "agents/teams/README.md").is_file() else ""
     rows = {name: re.findall(rf"`{re.escape(name)}`: (\w+), (\w+) effort", guide) for name, seat in table.items() if seat.get("role_file") != "none"}
     rows["player"] = re.findall(r"^\| Player \| (\w+), (\w+) effort", guide, re.M)
+    for name in sorted(set(re.findall(r"`([\w-]+)`: \w+, \w+ effort", guide)) - set(table)):
+        faults.append(f"agents/teams/README.md: it gives a model and an effort for {name}, which is not a seat in models.yaml")
     for name, found in rows.items():
         wanted = (str(table.get(name, {}).get("model")).capitalize(), str(table.get(name, {}).get("effort")))
         if not found or set(found) != {wanted}:
@@ -162,8 +173,10 @@ def seats(root: Path) -> tuple[str, list[str]]:
                 faults.append("agents/config/models.proposed.yaml: it must say in_force: false")
         except (conf.ConfError, AttributeError) as error:
             faults.append(f"agents/config/models.proposed.yaml cannot be read: {error}")
-    for folder in SCANNED:
-        for path in sorted((root / folder).rglob("*")) if (root / folder).is_dir() else []:
+    files = [path for folder in SCANNED for path in (sorted((root / folder).rglob("*")) if (root / folder).is_dir() else [])]
+    files += [path for pattern in ALSO for path in sorted(root.glob(pattern))]
+    for path in files:
+        if True:
             name = path.relative_to(root).as_posix()
             if path.is_file() and path.suffix != ".md" and not name.startswith(NOT_SCANNED) and "__pycache__" not in name and path.stat().st_size < 400_000:
                 try:

@@ -15,41 +15,56 @@ orchestrator is awake, nothing is planned and nothing is noticed. The queue is a
 machine reads it as the branch `dev` has it on GitHub (run_job.py), so an order reaches a machine only once the
 orchestrator has pushed it there.
 
-What the queue keeps to (agents/config/resources.yaml has the numbers):
+What the queue keeps to (agents/config/resources.yaml has the numbers). Every rule is checked when a job is added
+AND again each time the queue is planned or a job is started, so an entry changed by hand gains nothing:
+- an entry that is not whole (its kind, where it runs, its state, its tries, its commit and ROM, its command) is
+  reported as INVALID and never planned;
 - the order of priorities, the owner's seven and then the idle simulator work; inside one priority, first come;
-- no job is taken from a slot once it has one, and simulation never takes the first `test_slots` slots;
-- a job for the pool, a job that needs model sessions and every simulator job needs the owner's dated yes, and a
-  job for the pool or with model sessions also the recorded spending approval; without them it is held, with
-  the reason, and never planned;
+- no job is taken from a slot once it has one, and simulation never takes the first `test_slots` slots; on this
+  machine one queued job runs at a time, in the same order, so a test is not ordered beside a simulation;
+- every job that does not run here, every job with model sessions and every simulator job needs the owner's dated
+  yes, and one that does not run here or has model sessions also the recorded spending approval; without them it
+  is held, with the reason, and never planned. A yes in the queue is the orchestrator's record of the owner's
+  words: the script cannot know who said them, it has no last day, and it is not tied to the job's command;
 - idle simulator work: only when `idle_simulator_allowed` is true, on at most `idle_simulator_slots` slots, after
   everything else that waits has been placed;
-- a job is queued once: the same key (for the simulator: its experiment hash and its lines) is refused unless the
-  job says it is a repeat on purpose; a retired tuning profile is refused;
-- every job names its commit and its ROM by their full sha1, and its command starts, word for word, as one of its
-  kind's commands;
-- a running job that misses two "still running" files, or runs longer than its kind's minutes, is reported, not
-  touched; a failed or lost job goes back in the queue once per retry, and after that it is stopped and the
-  plan asks for a ticket; a lost slot gives its job back only when its old session has been ended.
+- the same work is queued once: a job with the key of another (compared without case and spaces), or with the
+  kind, command, commit and ROM of another, is refused unless it says it is a repeat on purpose. The key is what
+  the planner names the work by (for a simulator share: its experiment hash and its lines, which sim.py prints);
+  the script does not compute it. A retired tuning profile is refused;
+- a command must start, word for word, as one of its kind's commands, and all its other words must match that
+  command's pattern as a whole (no other goal, option, variable or folder);
+- a pool job that misses two "still running" files, runs longer than its kind's minutes, or is not started half an
+  hour after it got its slot is reported, not touched; a failed or lost job goes back in the queue once per retry,
+  and after that it is stopped and the plan asks for a ticket; a pool job's slot is free again only when the
+  orchestrator says its session has been ended (--session-ended), whether the job was done, failed or lost.
 """
 import argparse
+import contextlib
 import copy
 import datetime
+import fcntl
 import hashlib
 import json
 import re
 import sys
+import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import conf  # noqa: E402
 import job_auth  # noqa: E402
+import locks  # noqa: E402
 
 REPO = Path(__file__).resolve().parents[2]
 QUEUE = REPO / "agents/orchestrator/queue.json"
 HEARTBEAT_MINUTES = 15  # a machine writes its "still running" file at least this often; two missed: look
 SHA = r"[0-9a-f]{40}"
+NAME = r"[a-z0-9][a-z0-9._-]{0,63}"
 WORD = r"[A-Za-z0-9_./=,:+@%-]+"  # what a word of a job's command may be made of
-OPEN = ("waiting", "assigned", "running")
+STATES = ("waiting", "assigned", "running", "done", "stopped")
+MOST_TRIES = 9
+KEPT = ("id", "kind", "where", "commit", "rom_sha1", "command", "key", "profile", "repeat_on_purpose", "pin_slot", "owner_yes", "round", "note")
 
 
 class No(Exception):
@@ -59,7 +74,7 @@ class No(Exception):
 def moment(text: str) -> datetime.datetime:
     try:
         return datetime.datetime.fromisoformat(text.replace("Z", "+00:00")).astimezone(datetime.timezone.utc)
-    except (ValueError, AttributeError):
+    except (ValueError, AttributeError, TypeError):
         raise No(f"'{text}' is not a time like 2026-12-30T10:00:00Z") from None
 
 
@@ -77,22 +92,34 @@ def minutes(later: str, earlier: str) -> float:
 
 def dated_yes(yes, today: str) -> bool:
     """A day up to today and the owner's words."""
-    return (isinstance(yes, dict) and job_auth.day(yes.get("date")) is not None and yes["date"] <= today[:10]
-            and isinstance(yes.get("words"), str) and bool(yes["words"].strip()))
+    return job_auth.dated_yes(yes, today)
 
 
 def spending_ok(settings: dict, today: str) -> str:
     """'' when the owner's spending approval is recorded in full; otherwise what is missing."""
-    s = settings.get("spending", {})
-    if s.get("approved") is not True:
-        return "no spending approval is recorded in agents/config/resources.yaml (spending.approved is not true)"
-    if not dated_yes({"date": s.get("approved_on"), "words": s.get("owner_words")}, today):
-        return "the spending approval has no day and no words of the owner (spending.approved_on, spending.owner_words)"
-    if not isinstance(s.get("allowance_checked"), str) or not s["allowance_checked"].strip():
-        return "the spending approval does not say how the allowance was checked (spending.allowance_checked)"
-    if not s.get("marks") or not all(type(mark) is int and mark > 0 for mark in s["marks"]):
-        return "the spending approval has no marks at which to stop and ask (spending.marks)"
-    return ""
+    return job_auth.spending_fault(settings, today)
+
+
+def plain(text) -> str:
+    return re.sub(r"\s+", "", str(text)).casefold()
+
+
+@contextlib.contextmanager
+def locked(path: Path, seconds: float = 30):
+    """One writer of a queue file at a time on this machine: held from the read to the write."""
+    folder = locks.folder()
+    folder.mkdir(parents=True, exist_ok=True)
+    with open(folder / f"queue-{hashlib.sha1(str(path.resolve()).encode()).hexdigest()[:12]}.lock", "w") as handle:
+        deadline = time.monotonic() + seconds
+        while True:
+            try:
+                fcntl.flock(handle, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                break
+            except BlockingIOError:
+                if time.monotonic() > deadline:
+                    raise No(f"another process has been writing the queue for {seconds:.0f} seconds") from None
+                time.sleep(0.05)
+        yield
 
 
 class Queue:
@@ -100,8 +127,9 @@ class Queue:
     from the machine's clock, so a made-up day plays the same every time."""
 
     def __init__(self, data: dict, settings: dict) -> None:
+        if not isinstance(data, dict) or not isinstance(data.setdefault("jobs", []), list):
+            raise No("the queue is not a list of jobs")
         self.data, self.settings = data, settings
-        self.data.setdefault("jobs", [])
 
     # -- reading ---------------------------------------------------------------------------------------------------
     def kind(self, job: dict) -> dict:
@@ -109,9 +137,14 @@ class Queue:
 
     def job(self, job_id: str) -> dict:
         for job in self.data["jobs"]:
-            if job["id"] == job_id:
+            if isinstance(job, dict) and job.get("id") == job_id:
                 return job
         raise No(f"the queue has no job {job_id}")
+
+    @staticmethod
+    def name(job) -> str:
+        """What to call an entry that may not even be a job."""
+        return str(job.get("id")) if isinstance(job, dict) else repr(job)[:40]
 
     def rank(self, job: dict) -> int:
         return self.settings["priorities"].index(self.kind(job)["priority"])
@@ -123,12 +156,72 @@ class Queue:
         return self.kind(job)["priority"] == "idle-simulator"
 
     def busy_slots(self) -> dict[int, str]:
-        return {job["slot"]: job["id"] for job in self.data["jobs"] if job["state"] in ("assigned", "running") and job.get("slot")}
+        """Every slot an entry in state assigned or running names, whole entry or not: a slot is never given twice."""
+        return {job["slot"]: str(job.get("id")) for job in self.data["jobs"]
+                if isinstance(job, dict) and job.get("state") in ("assigned", "running") and type(job.get("slot")) is int}
+
+    def command_fault(self, job: dict) -> str:
+        """'' when the job's command is one its kind may run: one of the kind's starts, word for word, and the words
+        after it matching that start's pattern as a whole."""
+        allowed, command = self.settings["job_kinds"][job["kind"]].get("commands"), job.get("command")
+        if not isinstance(allowed, list):
+            return f"the kind {job['kind']} has no commands in agents/config/resources.yaml"
+        if not isinstance(command, list) or not all(isinstance(word, str) and re.fullmatch(WORD, word) for word in command):
+            return "its command is not a list of plain words"
+        if not allowed:
+            return f"a {job['kind']} job is a session's own work and has no command" if command else ""
+        starts = [entry for entry in allowed if command[:len(entry["start"])] == entry["start"]]
+        if not starts:
+            return f"its command does not start as a {job['kind']} may: " + " | ".join(" ".join(entry["start"]) for entry in allowed)
+        rest = "".join(f" {word}" for word in command[len(starts[0]["start"]):])
+        if not re.fullmatch(starts[0]["rest"], rest):
+            return f"after `{' '.join(starts[0]['start'])}` its command may only go on as /{starts[0]['rest'][:80]}/, and it goes on:{rest[:80] or ' with nothing'}"
+        return ""
+
+    def fault(self, job) -> str:
+        """'' when the entry is whole: one this script could have written. Checked at every plan and every start."""
+        kinds, pool = self.settings["job_kinds"], self.settings["pool"]
+        if not isinstance(job, dict) or not isinstance(job.get("id"), str) or not re.fullmatch(NAME, job["id"]):
+            return "a job has an id of small letters, digits, dots and dashes"
+        if not isinstance(job.get("kind"), str) or job["kind"] not in kinds:
+            return f"'{job.get('kind')}' is not a kind of job in agents/config/resources.yaml"
+        if job.get("where") not in ("here", "pool"):
+            return "a job says where it runs: here (the orchestrator's machine) or pool (a cloud slot)"
+        if job.get("state") not in STATES:
+            return f"'{job.get('state')}' is not a state of a job"
+        if type(job.get("tries")) is not int or not 0 <= job["tries"] <= MOST_TRIES:
+            return f"its tries are not a number from 0 to {MOST_TRIES}"
+        slot = job.get("slot")
+        if slot is not None and (type(slot) is not int or not 1 <= slot <= pool["slots"] or job["where"] != "pool"):
+            return "its slot is not one of the pool's slots, or it has a slot and runs here"
+        if job["where"] == "pool" and job["state"] in ("assigned", "running") and slot is None:
+            return f"it is {job['state']} and has no slot"
+        if not isinstance(job.get("commit"), str) or not re.fullmatch(SHA, job["commit"]) or not isinstance(job.get("rom_sha1"), str) or not re.fullmatch(SHA, job["rom_sha1"]):
+            return "a job names its commit and its ROM by their full sha1"
+        why = self.command_fault(job)
+        if why:
+            return why
+        retired = [profile for profile in self.settings.get("retired_profiles", [])
+                   if plain(profile) == plain(job.get("profile", "")) or any(plain(profile) in plain(word) for word in job["command"])]
+        if retired:
+            return f"it uses the tuning profile {retired[0]}, which was made for an earlier game and is retired"
+        if not isinstance(job.get("key"), str) or not job["key"].strip():
+            return "a job has a key that says what it measures or checks, so that nothing is asked twice"
+        if job.get("round") is not None and (not isinstance(job["round"], str) or not re.fullmatch(r"[a-z0-9][a-z0-9._-]{0,31}", job["round"])):
+            return "its round is not a round's name (small letters, digits, dots and dashes)"
+        pin = job.get("pin_slot")
+        if pin is not None and (type(pin) is not int or not 1 <= pin <= pool["slots"] or job["where"] != "pool"):
+            return "pin_slot is the number of one of the pool's slots, for a pool job"
+        if job.get("owner_yes") is not None and not dated_yes(job["owner_yes"], "9999-12-31"):
+            return "its owner_yes is not a day and the owner's words"
+        if job.get("repeat_on_purpose") not in (None, True, False):
+            return "repeat_on_purpose is true or false"
+        return ""
 
     def held(self, job: dict, now: str) -> str:
-        """Why a waiting job may not be planned at all; '' when it may."""
+        """Why a whole entry may not be planned or started; '' when it may. Anything that does not run here costs."""
         kind, yes = self.kind(job), dated_yes(job.get("owner_yes"), now)
-        paid = job["where"] == "pool" or kind["needs_model"]
+        paid = job.get("where") != "here" or kind["needs_model"] is not False
         if self.is_idle(job) and self.settings["pool"].get("idle_simulator_allowed") is not True:
             return "idle simulator work is not allowed yet (pool.idle_simulator_allowed): the owner has approved no list of it"
         if self.is_sim(job) and not yes:
@@ -140,94 +233,91 @@ class Queue:
         return ""
 
     # -- adding ----------------------------------------------------------------------------------------------------
-    def command_fault(self, job: dict) -> str:
-        """'' when the job's command is one its kind may run: it starts as one of the kind's commands, word for word."""
-        starts, command = self.settings["job_kinds"][job["kind"]].get("commands"), job.get("command")
-        if starts is None:
-            return f"the kind {job['kind']} has no commands in agents/config/resources.yaml"
-        if not isinstance(command, list) or not all(isinstance(word, str) and re.fullmatch(WORD, word) for word in command):
-            return "its command is not a list of plain words"
-        if not starts and command:
-            return f"a {job['kind']} job is a session's own work and has no command"
-        if starts and not any(command[:len(start)] == start for start in starts):
-            return f"its command does not start as a {job['kind']} may: " + " | ".join(" ".join(start) for start in starts)
-        return ""
+    def same_work(self, job: dict) -> tuple:
+        return (job.get("kind"), tuple(job.get("command") or ()), job.get("commit"), job.get("rom_sha1"))
 
-    def refusal(self, job: dict) -> str:
+    def refusal(self, job) -> str:
         """Why a job may not be queued; '' when it may."""
-        kinds = self.settings["job_kinds"]
-        if not isinstance(job, dict) or not isinstance(job.get("id"), str) or not re.fullmatch(r"[a-z0-9][a-z0-9._-]{0,63}", job["id"]):
-            return "a job has an id of small letters, digits, dots and dashes"
-        if any(other["id"] == job["id"] for other in self.data["jobs"]):
-            return f"the queue already has a job {job['id']}"
-        if job.get("kind") not in kinds:
-            return f"'{job.get('kind')}' is not a kind of job in agents/config/resources.yaml"
-        if job.get("where") not in ("here", "pool"):
-            return "a job says where it runs: here (the orchestrator's machine) or pool (a cloud slot)"
-        if not re.fullmatch(SHA, str(job.get("commit"))) or not re.fullmatch(SHA, str(job.get("rom_sha1"))):
-            return "a job names its commit and its ROM by their full sha1"
-        why = self.command_fault(job)
+        made = {**job, "state": "waiting", "tries": 0, "slot": None} if isinstance(job, dict) else job
+        why = self.fault(made)
         if why:
             return why
-        command = job["command"]
-        retired = [profile for profile in self.settings.get("retired_profiles", []) if profile == job.get("profile") or any(profile in word for word in command)]
-        if retired:
-            return f"it uses the tuning profile {retired[0]}, which was made for an earlier game and is retired"
-        if not isinstance(job.get("key"), str) or not job["key"].strip():
-            return "a job has a key that says what it measures or checks, so that nothing is asked twice"
-        same = [other["id"] for other in self.data["jobs"] if other.get("key") == job["key"]]
-        if same and job.get("repeat_on_purpose") is not True:
-            return f"the job {same[0]} already has its key ({job['key']}): the same work is not queued twice unless the job says repeat_on_purpose"
-        slot = job.get("pin_slot")
-        if slot is not None and (type(slot) is not int or not 1 <= slot <= self.settings["pool"]["slots"] or job["where"] != "pool"):
-            return "pin_slot is the number of one of the pool's slots, for a pool job"
-        if job.get("owner_yes") is not None and not dated_yes(job["owner_yes"], "9999-12-31"):
-            return "its owner_yes is not a day and the owner's words"
+        others = [other for other in self.data["jobs"] if isinstance(other, dict)]
+        if any(other.get("id") == job["id"] for other in others):
+            return f"the queue already has a job {job['id']}"
+        if job.get("repeat_on_purpose") is not True:
+            same = [other for other in others if plain(other.get("key")) == plain(job["key"])]
+            if same:
+                return f"the job {same[0].get('id')} already has its key ({job['key']}): the same work is not queued twice unless the job says repeat_on_purpose"
+            same = [other for other in others if self.same_work(other) == self.same_work(job) and job["command"]]
+            if same:
+                return f"the job {same[0].get('id')} already has its kind, command, commit and ROM: the same work is not queued twice unless the job says repeat_on_purpose"
         return ""
 
     def add(self, jobs: list, now: str) -> None:
         """All of them or none."""
+        moment(now)
         before = copy.deepcopy(self.data["jobs"])
+        if not isinstance(jobs, list):
+            raise No("a plan is a list of jobs")
         for job in jobs:
             why = self.refusal(job)
             if why:
                 self.data["jobs"] = before
                 raise No(f"{job.get('id', 'a job') if isinstance(job, dict) else 'a job'}: {why}")
-            kept = {name: job[name] for name in ("id", "kind", "where", "commit", "rom_sha1", "command", "key", "profile", "repeat_on_purpose",
-                                                 "pin_slot", "owner_yes", "round", "note") if name in job}
+            kept = {name: job[name] for name in KEPT if name in job}
             self.data["jobs"].append({**kept, "state": "waiting", "tries": 0, "slot": None, "added": now, "history": [f"{now} queued"]})
 
     # -- planning --------------------------------------------------------------------------------------------------
     def plan(self, now: str, record: bool = False) -> list[str]:
         """The orders for this moment, most urgent first. With `record`, a job given a slot becomes `assigned`."""
+        moment(now)
         orders, pool = [], self.settings["pool"]
+        whole = []
         for job in self.data["jobs"]:
+            why = self.fault(job)
+            if why:
+                orders.append(f"INVALID: {self.name(job)}: {why}. It is not planned: put the queue's entry right.")
+            else:
+                whole.append(job)
+        for job in whole:
+            where = f"slot {job['slot']}" if job.get("slot") else "this machine"
+            if job["state"] == "assigned" and job.get("assigned") and minutes(now, job["assigned"]) > 2 * HEARTBEAT_MINUTES:
+                orders.append(f"LOOK: {job['id']} got slot {job['slot']} {round(minutes(now, job['assigned']))} minutes ago and has not started: look at that session. "
+                              f"If it is gone: end it, then `event slot-lost --job {job['id']} --session-ended`.")
             if job["state"] != "running":
                 continue
-            where = f"slot {job['slot']}" if job.get("slot") else "this machine"
-            silent, ran = minutes(now, job.get("heartbeat", job["started"])), minutes(now, job["started"])
+            silent, ran = minutes(now, job.get("heartbeat", job.get("started", now))), minutes(now, job.get("started", now))
             if job.get("slot") and silent > 2 * HEARTBEAT_MINUTES:
                 orders.append(f"LOOK: {job['id']} on {where} has sent no 'still running' file for {round(silent)} minutes (two are missed after "
                               f"{2 * HEARTBEAT_MINUTES}): look at that session. If it is gone: end it, then `event slot-lost --job {job['id']} --session-ended`.")
             if ran > self.kind(job)["minutes"]:
                 orders.append(f"STOP: {job['id']} on {where} has run {round(ran)} minutes, and a {job['kind']} may take {self.kind(job)['minutes']}: "
-                              f"stop it, then `event failed --job {job['id']} --reason timed-out`.")
-        for job in self.data["jobs"]:
+                              f"stop it, then `event failed --job {job['id']} --reason timed-out`" + (" with --session-ended once its session is ended." if job.get("slot") else "."))
+        for job in whole:
             if job["state"] == "stopped" and not job.get("ticket_asked"):
                 orders.append(f"TICKET: {job['id']} failed {job['tries']} times ({job.get('reason', 'no reason given')}) and is stopped: open a ticket for it.")
                 if record:
                     job["ticket_asked"] = True
         busy = self.busy_slots()
         free = [slot for slot in range(1, pool["slots"] + 1) if slot not in busy]
-        idle_now = sum(1 for job in self.data["jobs"] if job["state"] in ("assigned", "running") and self.is_idle(job))
-        waiting = sorted((job for job in self.data["jobs"] if job["state"] == "waiting"), key=lambda job: (self.rank(job), self.data["jobs"].index(job)))
+        idle_now = sum(1 for job in whole if job["state"] in ("assigned", "running") and self.is_idle(job))
+        here_now = [job["id"] for job in whole if job["where"] == "here" and job["state"] == "running"]
+        here_next = ""
+        waiting = sorted((job for job in whole if job["state"] == "waiting"), key=lambda job: (self.rank(job), self.data["jobs"].index(job)))
         for job in waiting:
             why = self.held(job, now)
             if why:
                 orders.append(f"HELD: {job['id']} ({job['kind']}): {why}.")
                 continue
             if job["where"] == "here":
-                orders.append(f"RUN HERE: {job['id']} ({job['kind']}): `python3 agents/orchestrator/run_job.py {job['id']} --here`.")
+                if here_now:
+                    orders.append(f"WAITS: {job['id']} ({job['kind']}): {here_now[0]} runs on this machine, and one queued job runs here at a time.")
+                elif here_next:
+                    orders.append(f"WAITS: {job['id']} ({job['kind']}): one queued job runs here at a time, and {here_next} goes first.")
+                else:
+                    here_next = job["id"]
+                    orders.append(f"RUN HERE: {job['id']} ({job['kind']}): `python3 agents/orchestrator/run_job.py {job['id']} --here`.")
                 continue
             if self.is_idle(job) and idle_now >= pool["idle_simulator_slots"]:
                 orders.append(f"WAITS: {job['id']} ({job['kind']}): idle simulator work has its {pool['idle_simulator_slots']} slots in use.")
@@ -244,7 +334,7 @@ class Queue:
                           f"agents/orchestrator/WORKER.md and the line `python3 agents/orchestrator/run_job.py {job['id']} --slot {slot}`.")
             if record:
                 job.update(state="assigned", slot=slot, assigned=now)
-                job["history"].append(f"{now} assigned to slot {slot}")
+                job.setdefault("history", []).append(f"{now} assigned to slot {slot}")
         return orders
 
     # -- what happened ---------------------------------------------------------------------------------------------
@@ -252,46 +342,59 @@ class Queue:
         """Records one thing that happened to a job. Returns what became of the job."""
         job = self.job(job_id)
         moment(at)
+        why = self.fault(job)
+        if why:
+            raise No(f"{job_id}: the queue's entry is not whole ({why}); nothing is recorded on it")
+        pool = job["where"] == "pool"
         if what == "started":
-            if job["state"] not in ("assigned", "waiting") or (job["state"] == "waiting" and job["where"] != "here"):
+            if job["state"] not in ("assigned", "waiting") or (job["state"] == "waiting" and pool):
                 raise No(f"{job_id} is {job['state']}: only a job that has a slot, or one that runs here, is started")
-            if job["state"] == "waiting" and self.held(job, at):
+            if self.held(job, at):
                 raise No(f"{job_id} may not start: {self.held(job, at)}")
             if slot is not None and job.get("slot") not in (None, slot):
                 raise No(f"{job_id} was given slot {job['slot']}, not slot {slot}")
+            if not pool and any(other is not job and isinstance(other, dict) and other.get("where") == "here" and other.get("state") == "running" for other in self.data["jobs"]):
+                raise No(f"{job_id} may not start: another queued job runs on this machine, and one runs here at a time")
             job.update(state="running", started=at, heartbeat=at)
-            said = f"started{'' if not job.get('slot') else f' on slot {job["slot"]}'}"
+            said = "started" + (f" on slot {job['slot']}" if job.get("slot") else "")
         elif what == "heartbeat":
             if job["state"] != "running":
                 raise No(f"{job_id} is {job['state']}, not running")
             job["heartbeat"] = at
             return "still running"
-        elif what == "done":
-            if job["state"] != "running":
+        elif what in ("done", "failed", "slot-lost"):
+            if what == "done" and job["state"] != "running":
                 raise No(f"{job_id} is {job['state']}, not running")
-            job.update(state="done", ended=at, slot=None)
-            said = "done"
-        elif what in ("failed", "slot-lost"):
             if job["state"] not in ("running", "assigned"):
                 raise No(f"{job_id} is {job['state']}: only a job with a slot, or one that runs, fails or loses its slot")
-            if what == "slot-lost" and not session_ended:
-                raise No(f"{job_id}: end the old session of slot {job.get('slot')} first (a failed push looks the same as a dead machine), then say --session-ended")
-            job["tries"] += 1
-            job["reason"] = reason or ("the slot was lost" if what == "slot-lost" else "no reason given")
-            again = job["tries"] <= self.kind(job)["retries"]
-            job.update(state="waiting" if again else "stopped", slot=None)
-            said = (f"{what} ({job['reason']}), try {job['tries']}: " + ("back in the queue" if again else "stopped, a ticket is asked for"))
+            if what == "slot-lost" and not pool:
+                raise No(f"{job_id} runs here and has no slot to lose")
+            if pool and not session_ended:
+                raise No(f"{job_id}: end the session of slot {job.get('slot')} first (a slot is free only when its session has been ended; a failed push looks the same as a dead "
+                         f"machine), then say --session-ended")
+            if what == "done":
+                job.update(state="done", ended=at, slot=None)
+                said = "done"
+            else:
+                job["tries"] += 1
+                job["reason"] = (reason or ("the slot was lost" if what == "slot-lost" else "no reason given"))[:200]
+                again = job["tries"] <= self.kind(job)["retries"]
+                job.update(state="waiting" if again else "stopped", slot=None)
+                said = f"{what} ({job['reason']}), try {job['tries']}: " + ("back in the queue" if again else "stopped, a ticket is asked for")
         else:
             raise No(f"'{what}' is not something that happens to a job")
-        job["history"].append(f"{at} {said}")
+        job.setdefault("history", []).append(f"{at} {said}")
         return said
 
     def status(self) -> list[str]:
         out = []
         for job in self.data["jobs"]:
+            if self.fault(job):
+                out.append(f"{self.name(job)}: INVALID: {self.fault(job)}")
+                continue
             where = "here" if job["where"] == "here" else f"slot {job['slot']}" if job.get("slot") else "pool"
             out.append(f"{job['id']}: {job['state']}, {job['kind']}, {where}, try {job['tries']}" + (f", {job['reason']}" if job.get("reason") else ""))
-        counts = ", ".join(f"{sum(job['state'] == state for job in self.data['jobs'])} {state}" for state in ("waiting", "assigned", "running", "done", "stopped"))
+        counts = ", ".join(f"{sum(isinstance(job, dict) and job.get('state') == state for job in self.data['jobs'])} {state}" for state in STATES)
         return out + [f"{len(self.data['jobs'])} jobs: {counts}"]
 
 
@@ -323,7 +426,8 @@ def replay(script: dict, settings: dict) -> list[str]:
 def authorize(job_id: str, branch: str, date: str, words: str, expires: str, pairs: list[str], settings: dict, today: str, root: Path = REPO) -> dict:
     """A play job for `fleet.sh play JOB=ID`, of this checkout's commit and ROM, checked as job_auth.py will check
     it, and written into this checkout's authorized_jobs.json. It reaches a machine only when the orchestrator
-    pushes that file to `dev`. The tool cannot know that the owner said the words: the orchestrator answers for that."""
+    pushes that file to `dev`, and it starts players there only while `dev` also records the spending approval.
+    The tool cannot know that the owner said the words: the orchestrator answers for that."""
     if spending_ok(settings, today):
         raise No(spending_ok(settings, today))
     rom = root / "app/pokeemerald.gba"
@@ -332,10 +436,10 @@ def authorize(job_id: str, branch: str, date: str, words: str, expires: str, pai
     commit = job_auth.git("rev-parse", "HEAD").stdout.strip()
     values = dict(pair.split("=", 1) for pair in pairs if "=" in pair)
     if len(values) != len(pairs):
-        raise No("a setting is given as NAME=value")
+        raise No("a setting is given as NAME=value, each name once")
     job = {"id": job_id, "kind": "play", "state": "authorized", "owner_yes": {"date": date, "words": words}, "expires": expires, "branch": branch,
            "commit": commit, "rom_sha1": hashlib.sha1(rom.read_bytes()).hexdigest(), "settings": values}
-    if not re.fullmatch(r"[a-z0-9][a-z0-9._-]{0,63}", job_id):
+    if not re.fullmatch(NAME, job_id):
         raise No("a job has an id of small letters, digits, dots and dashes")
     try:
         job["games"] = job_auth.games(values)
@@ -354,7 +458,12 @@ def authorize(job_id: str, branch: str, date: str, words: str, expires: str, pai
 
 
 def load(path: Path) -> dict:
-    return json.loads(path.read_text()) if path.exists() else {"about": "The queue of jobs. Written by agents/orchestrator/scheduler.py only.", "jobs": []}
+    if not path.exists():
+        return {"about": "The queue of jobs. Written by agents/orchestrator/scheduler.py only.", "jobs": []}
+    try:
+        return json.loads(path.read_text())
+    except (ValueError, RecursionError):
+        raise No(f"{path.name} cannot be read as a queue") from None
 
 
 def main(arguments: list[str] | None = None) -> int:
@@ -391,25 +500,30 @@ def main(arguments: list[str] | None = None) -> int:
         if args.word == "authorize":
             job = authorize(args.id, args.branch, args.date, args.words, args.expires, args.settings, settings, now[:10])
             print(f"{job['id']}: {job['games']} games on the branch {job['branch']} until {job['expires']}, written into {job_auth.FILE}. "
-                  f"It can start only once that file is on `dev`.")
+                  f"It can start only once that file is on `dev`, and only while `dev` records the spending approval.")
             return 0
-        queue = Queue(load(args.queue), settings)
-        if args.word == "status":
-            print("\n".join(queue.status()))
-            return 0
-        if args.word == "add":
-            queue.add(json.loads(args.file.read_text())["jobs"], now)
-            print("\n".join(queue.status()[-1:]))
-        elif args.word == "plan":
-            orders = queue.plan(now, record=not args.dry_run)
-            print("\n".join(orders) if orders else "nothing to do")
-            if args.dry_run:
-                print("dry run: nothing was recorded, and nothing was started")
+        if args.word == "status" or (args.word == "plan" and args.dry_run):
+            queue = Queue(load(args.queue), settings)
+            if args.word == "status":
+                print("\n".join(queue.status()))
                 return 0
-        elif args.word == "event":
-            print(f"{args.job}: {queue.event(args.what, args.job, now, args.reason, args.session_ended, args.slot)}")
-        args.queue.write_text(json.dumps(queue.data, indent=1) + "\n")
-    except (No, conf.ConfError, ValueError, KeyError, OSError) as why:
+            orders = queue.plan(now)
+            print("\n".join(orders) if orders else "nothing to do")
+            print("dry run: nothing was recorded, and nothing was started")
+            return 0
+        with locked(args.queue):
+            queue = Queue(load(args.queue), settings)
+            if args.word == "add":
+                plan = json.loads(args.file.read_text())
+                queue.add(plan.get("jobs") if isinstance(plan, dict) else None, now)
+                print("\n".join(queue.status()[-1:]))
+            elif args.word == "plan":
+                orders = queue.plan(now, record=True)
+                print("\n".join(orders) if orders else "nothing to do")
+            elif args.word == "event":
+                print(f"{args.job}: {queue.event(args.what, args.job, now, args.reason, args.session_ended, args.slot)}")
+            args.queue.write_text(json.dumps(queue.data, indent=1) + "\n")
+    except (No, conf.ConfError, ValueError, KeyError, TypeError, OSError) as why:
         print(f"refused: {why}", file=sys.stderr)
         return 1
     return 0

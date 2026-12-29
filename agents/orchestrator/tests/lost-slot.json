@@ -1,5 +1,5 @@
 {
- "about": "A made-up day for `scheduler.py replay`: a slot is lost twice, and a job runs too long. The settings below exist only inside this replay; nothing here is approved, and nothing is started.",
+ "about": "A made-up day for `scheduler.py replay`: a slot is lost twice, a job runs too long, and no slot is free again before its session has been ended. The settings below exist only inside this replay; nothing here is approved, and nothing is started.",
  "settings": {
   "pool": {"slots": 6, "idle_simulator_allowed": false},
   "spending": {"approved": true, "approved_on": "2027-01-05", "owner_words": "made up for the replay", "allowance_checked": "made up for the replay", "marks": [1000000]}
@@ -32,13 +32,17 @@
   ]},
   {"at": "2027-01-05T10:00:00Z", "plan": true},
   {"at": "2027-01-05T10:02:00Z", "event": {"what": "started", "job": "sim-fire", "slot": 3}},
-  {"at": "2027-01-05T10:10:00Z", "event": {"what": "done", "job": "sim-water"}},
+  {"at": "2027-01-05T10:05:00Z", "event": {"what": "heartbeat", "job": "story"}},
+  {"at": "2027-01-05T10:09:00Z", "event": {"what": "done", "job": "sim-water"}},
+  {"at": "2027-01-05T10:10:00Z", "event": {"what": "done", "job": "sim-water", "session_ended": true}},
+  {"at": "2027-01-05T10:35:00Z", "event": {"what": "heartbeat", "job": "story"}},
   {"at": "2027-01-05T10:40:00Z", "event": {"what": "slot-lost", "job": "sim-fire", "session_ended": true}},
   {"at": "2027-01-05T10:41:00Z", "plan": true},
   {"at": "2027-01-05T10:42:00Z", "plan": true},
+  {"at": "2027-01-05T11:05:00Z", "event": {"what": "heartbeat", "job": "story"}},
   {"at": "2027-01-05T11:40:00Z", "event": {"what": "heartbeat", "job": "story"}},
   {"at": "2027-01-05T11:40:00Z", "plan": true},
-  {"at": "2027-01-05T11:41:00Z", "event": {"what": "failed", "job": "story", "reason": "timed-out"}},
+  {"at": "2027-01-05T11:41:00Z", "event": {"what": "failed", "job": "story", "reason": "timed-out", "session_ended": true}},
   {"at": "2027-01-05T11:42:00Z", "plan": true}
  ]
 }

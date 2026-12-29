@@ -108,6 +108,15 @@ class Conf(unittest.TestCase):
         self.assertGreater(read, 80)  # the test is of both: enough is read, and plenty is refused
         self.assertGreater(refused, 200)
 
+    def test_characters_that_readers_do_not_agree_on(self) -> None:
+        """A no-break space, a line mark, a carriage return and the like: one reader ends a line or a word there and
+        another does not, so the file is not read at all, wherever the character stands."""
+        for mark in ("\xa0", "\x7f", "\u2028", "\u2029", "\x85", "\r", "\x0c", "\x00", "\x1b", "\ufeff"):
+            for text in (f"a: b{mark}c\n", f"a:{mark}b\n", f"a: b\n{mark}c: d\n", f'a: "b{mark}c"\n', f"a: b  # said{mark}\n", f"a: b{mark}\nc: d\n", f"{mark}a: b\n"):
+                with self.subTest(text=text), self.assertRaisesRegex(conf.ConfError, rf"text, line [12]: a character that is not plain text \(U\+{ord(mark):04X}\)"):
+                    conf.loads(text)
+        self.assertEqual(conf.loads('a: "the Pokémon\'s colours — and more"\n'), {"a": "the Pokémon's colours — and more"})  # letters and marks of other languages are text
+
     def test_only_its_own_error(self) -> None:
         for text in ("a: " + "9" * 5000 + "\n", "".join("  " * level + "a:\n" for level in range(3000)), "a:\n" * 3 + "- " * 2000 + "x\n"):
             with self.assertRaises(conf.ConfError):

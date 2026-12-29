@@ -190,18 +190,55 @@ class States(Made):
     def test_the_builder_is_not_the_reviewer(self) -> None:
         one = self.new()
         self.t.set_field(one, "assignee", "coder-1")
-        with self.refused("coder-1 is both its builder and its reviewer"):
-            self.t.set_field(one, "reviewer", "coder-1")
+        for spelled in ("coder-1", "Coder-1", "`coder-1`", "coder-1.", "the coder 1", "CODER_1"):  # the same one, however it is written
+            with self.subTest(spelled=spelled), self.refused("built TLS-001 at some time \\(its Log says so\\) and cannot be its reviewer"):
+                self.t.set_field(one, "reviewer", spelled)
         self.assertEqual(self.get(one)["reviewer"], "-")
         self.t.set_field(one, "reviewer", "code-reviewer")
-        with self.refused("code-reviewer is both its builder and its reviewer"):
-            self.t.set_field(one, "assignee", "code-reviewer")
+        with self.refused("Code-Reviewer. is both its builder and its reviewer"):
+            self.t.set_field(one, "assignee", "Code-Reviewer.")
         self.to(one, "review")
+        with self.refused("TLS-001 is review: its builder does not change now. Move it back to implementing first"):
+            self.t.set_field(one, "assignee", "coder-2")  # the way to make the builder the reviewer: change the builder first
+        self.t.move(one, "implementing")
+        self.t.set_field(one, "assignee", "coder-2")
+        with self.refused("coder-1 built TLS-001 at some time"):
+            self.t.set_field(one, "reviewer", "coder-1")  # it built the first version: its Log still says so
+        self.t.move(one, "testing")
+        self.t.move(one, "review")
         path, t = self.t.find(one)
-        self.t.write(path, {**t, "reviewer": "coder-1"}, self.t.body_of(path))  # written past the tool
-        self.assertEqual(self.t.faults(), [f"{path.name}: coder-1 is both its builder and its reviewer"])
+        for written in ("coder-2", "`Coder-2`."):  # written past the tool
+            self.t.write(path, {**t, "reviewer": written}, self.t.body_of(path))
+            self.assertEqual(self.t.faults(), [f"{path.name}: coder-2 is both its builder and its reviewer"])
+            with self.refused("built TLS-001 and cannot be its reviewer"):
+                self.t.move(one, "complete", why="done")
+        self.t.write(path, {**t, "reviewer": "coder-1"}, self.t.body_of(path))  # the earlier builder, written past the tool
         with self.refused("coder-1 built TLS-001 and cannot be its reviewer"):
             self.t.move(one, "complete", why="done")
+
+    def test_the_owners_yes_is_not_taken_back_with_set(self) -> None:
+        one = self.new(owner=True)
+        for value in ("no", "No", "maybe", ""):
+            with self.subTest(value=value), self.refused("needs_owner is yes or no, and a yes is not taken back here"):
+                self.t.set_field(one, "needs_owner", value)
+        self.assertEqual(self.get(one)["needs_owner"], "yes")
+        two = self.new("Another")
+        self.t.set_field(two, "needs_owner", "yes")  # the other way is always open
+
+    def test_a_value_that_looks_like_the_end_of_the_header(self) -> None:
+        one, two = self.new(), self.new("Another")
+        for value in ("---", "make check ---", "--- make check", "a: b: ---"):
+            with self.subTest(value=value):
+                self.t.set_field(one, "tests", value)
+                self.assertEqual((self.get(one)["tests"], self.get(one)["tokens"], self.t.faults()), (value, "0", []))
+                self.assertIn("## What\nWhat is wrong.", self.body(one))  # the body is still the body
+        self.t.log(two, "the other ticket is still read and written")
+        for value in ("---", "many", "1e6", "-5", "²", ""):
+            with self.subTest(tokens=value), self.refused("tokens is a number"):
+                self.t.set_field(one, "tokens", value)
+        for value in ("lots", "²", "1.5", ""):
+            with self.subTest(seen=value), self.refused("seen is a number"):
+                self.t.set_field(one, "seen", value)
 
     def test_two_tickets_with_a_path_in_common_are_not_built_at_once(self) -> None:
         one, two, three = self.new("One"), self.new("Two"), self.new("Three")
@@ -222,6 +259,28 @@ class States(Made):
             self.t.move(two, "implementing")
         self.to(one, "review")
         self.t.move(two, "implementing")  # once the first is out of the builders' hands
+
+    def test_a_path_is_written_one_way(self) -> None:
+        """Paths that name a folder another way would pass each other unseen: they are refused where they are set."""
+        one, two = self.new("One"), self.new("Two")
+        self.t.set_field(one, "paths", "app/src/")
+        self.to(one, "implementing")
+        for value in ("./app/src/x.c", "app//src/x.c", "/app/src/x.c", "docs/../app/src/x.c", "app/src/x.c;docs/", "{app,docs}/x", "app/./src", "~/app", "app\\src",
+                      ",", " , ", "`,`", "$HOME/app", "app/src/x.c docs/..", "app/src/x.c,/etc"):
+            with self.subTest(value=value), self.refused("its paths are files, folders or patterns of the repository, written from its root"):
+                self.t.set_field(two, "paths", value)
+        self.assertEqual(self.get(two)["paths"], "-")
+        self.t.set_field(two, "paths", "`app/src/x.c`, docs/*.md  .claude/agents/")  # commas, spaces and the marks around a path are fine
+        self.to(two, "approved")
+        with self.refused("TLS-002 and TLS-001, which is implementing, share a path: app/src/x.c and app/src/"):
+            self.t.move(two, "implementing")
+        path, t = self.t.find(two)
+        self.t.write(path, {**t, "paths": "./app/src/x.c"}, self.t.body_of(path))  # written past the tool
+        with self.refused("TLS-002: its paths are files, folders or patterns .* './app/src/x.c' is not one"):
+            self.t.move(two, "implementing")
+        self.t.write(path, {**t, "paths": "./app/src/x.c", "status": "implementing", "assignee": "coder-2"}, self.t.body_of(path))
+        self.assertEqual(self.t.faults(), [f"{path.name}: it is implementing, and its paths are files, folders or patterns of the repository, written from its root, "
+                                           f"with commas between them: './app/src/x.c' is not one"])
 
     def test_which_paths_overlap(self) -> None:
         for one, other, same in (("agents/tickets/", "agents/tickets/ticket.py", True), ("docs", "docs/", True), ("docs/a.md", "docs/a.md", True),
@@ -276,6 +335,11 @@ class States(Made):
             self.t.move(one, "discovered")
         self.t.move(one, "discovered", why="the fault is back in round 7")
         self.assertEqual(self.t.find(one)[0].parent.name, "open")
+        again = self.get(one)  # what belonged to the closed work does not carry over to the new work
+        self.assertEqual((again["owner_yes"], again["assignee"], again["reviewer"], again["tests"]), ("-", "-", "-", "-"))
+        self.assertIn("Set aside with the closed work: assignee was 'coder-1'; reviewer was 'code-reviewer'; tests was 'make check'.", self.body(one))
+        with self.refused("coder-1 built TLS-001 at some time"):
+            self.t.set_field(one, "reviewer", "coder-1")
         self.t.move(one, "rejected", why="a duplicate of TLS-002")
         after = iter(self.body(one).splitlines())
         self.assertTrue(all(line in after for line in before))
@@ -305,9 +369,30 @@ class Proposals(Made):
         with self.refused("needs the owner's yes"):  # a proposal is not an approval
             self.t.move("BAL-001", "approved")
 
+    def test_whatever_goes_wrong_while_they_are_written_nothing_stays(self) -> None:
+        self.new("Earlier")
+        before, real, calls = self.snapshot(), self.t.write, []
+
+        def write(path, fields, body):
+            calls.append(path.name)
+            if len(calls) == 2:
+                raise OSError("the disk is full")
+            real(path, fields, body)
+
+        self.t.write = write
+        with self.assertRaisesRegex(OSError, "the disk is full"):
+            self.t.propose(self.file(THREE))
+        self.t.write = real
+        (self.here / "proposals.md").unlink()
+        self.assertEqual((len(calls), self.snapshot()), (2, before))  # the first was written, and taken back
+
     def test_a_file_with_a_fault_files_nothing(self) -> None:
         self.new("Earlier")
-        for change, why in ((lambda text: text.replace("team: text\n", "team: text\nid: TXT-044\n"), "does not name its number or its state"),
+        for change, why in ((lambda text: text.replace("seen: 4\n", "seen: ²\n"), "has a value the tool does not know"),
+                            (lambda text: text.replace("evidence: the lead's own run\n", "evidence: the lead's own run\nseen: ٣\n"), "has a value the tool does not know"),
+                            (lambda text: text.replace("paths: app/src/monotype/data/bosses.h", "paths: ./app/src/monotype/data/bosses.h"), "its paths are files, folders or patterns"),
+                            (lambda text: text.replace("evidence: the lead's own run\n", "evidence: the lead's own run\ntests: \t\n"), "is not one of its lines"),
+                            (lambda text: text.replace("team: text\n", "team: text\nid: TXT-044\n"), "does not name its number or its state"),
                             (lambda text: text.replace("## A third proposal", "## TLS-044 A third proposal"), "a title and no number"),
                             (lambda text: text.replace("team: text\n", "team: text\nstatus: approved\n"), "does not name its number or its state"),
                             (lambda text: text.replace("team: text\n", "team: story\n"), "its team is one of"),
@@ -356,6 +441,57 @@ class Check(Made):
         stray = self.here / path.name  # a ticket beside the tool instead of in open/
         path.rename(stray)
         self.assertIn("belongs in open/", self.t.faults()[0])
+
+    def test_a_header_someone_wrote_into_by_hand(self) -> None:
+        """Whatever is in a ticket's file, `check` says so, and no command fails with anything but a refusal."""
+        one, two = self.new("One"), self.new("Two")
+        path, t = self.t.find(one)
+        text = path.read_text()
+        (self.here / "proposals").mkdir()
+        for change, why in ((lambda x: x.replace("status: discovered", "status:discovered"), "its fields are not"),
+                            (lambda x: x.replace("---\n", "", 1), "its fields are not"), (lambda x: "", "its fields are not"),
+                            (lambda x: x.replace("id: TLS-001\n", "id: TLS-001\nid: TLS-001\n"), "its fields are not"),
+                            (lambda x: x.replace("tokens: 0\n---\n", "tokens: 0\n"), "its fields are not"),
+                            (lambda x: x.replace("seen: 1", "seen: lots"), "seen is not a number"), (lambda x: x.replace("tokens: 0", "tokens: many"), "tokens is not a number"),
+                            (lambda x: x.replace("owner_yes: -", "owner_yes: 2031-01-01: yes, later"), "owner_yes is dated 2031-01-01, after today"),
+                            (lambda x: x.replace("\n## Accepted when\n", "\n").replace("\n## Log\n", "\n"), "it has no section Accepted when, Log"),
+                            (lambda x: x.replace("priority: normal", "priority: urgent"), "priority is not one of")):
+            with self.subTest(why=why):
+                path.write_text(change(text))
+                self.assertTrue(any(why in fault for fault in self.t.faults()), self.t.faults())
+                with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()) as said:
+                    self.assertEqual(self.t.main(["check"]), 1)
+                    self.assertEqual(self.t.main(["log", two, "the other ticket is still written"]), 0)  # and says what is still wrong
+                    self.assertEqual(self.t.main(["board"]), 1)
+                self.assertIn("faults that were there before", said.getvalue())
+                self.assertIn(f"[{two}]", (self.here / "BOARD.md").read_text())
+        path.write_text(text.replace("status: discovered", "status:discovered"))
+        with self.refused("its header cannot be read as a ticket's. Put it right by hand first"):
+            self.t.set_field(one, "size", "hard")
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(len(self.t.board()), 1)
+        self.assertIn("Not on the board, because their headers cannot be read: TLS-001-one.md.", (self.here / "BOARD.md").read_text())
+        three = self.t.read(self.t.new("tools", "Three"))["id"]
+        self.assertEqual(three, "TLS-003")  # the damaged ticket still has its number
+        path.write_text(text)
+        (self.here / "open/notes.md").write_text("not a ticket\n")
+        self.assertEqual(self.t.faults(), ["open/notes.md: not a ticket's file (TEAM-NUMBER-title.md). It is not read, and it does not belong there"])
+
+    def test_a_title_with_a_bar_in_it_does_not_break_the_board(self) -> None:
+        self.new("Either | or")
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(self.t.board(), [])
+        self.assertIn("| Either \\| or | normal |", (self.here / "BOARD.md").read_text())
+
+    def test_eight_tickets_made_at_once_get_eight_numbers(self) -> None:
+        """One writer at a time: without the lock two of them would read the same highest number."""
+        tool = self.here / "ticket.py"
+        shutil.copy(TOOL, tool)
+        made = [subprocess.Popen([sys.executable, str(tool), "new", "tools", f"Fault {n}"], stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True) for n in range(8)]
+        ended = [process.communicate(timeout=120) and process.returncode for process in made]
+        self.assertEqual(ended, [0] * 8)
+        self.assertEqual(sorted(t["id"] for _, t in self.t.tickets()), [f"TLS-00{n}" for n in range(1, 9)])
+        self.assertEqual(sorted(t["title"] for _, t in self.t.tickets()), [f"Fault {n}" for n in range(8)])
 
     def test_only_a_migrated_ticket_may_say_unknown(self) -> None:
         one = self.new()

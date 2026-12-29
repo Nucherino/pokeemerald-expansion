@@ -17,6 +17,7 @@ REPO = HERE.parents[2]
 sys.path.insert(0, str(HERE.parent))
 import conf  # noqa: E402
 import pre_push  # noqa: E402
+import scheduler  # noqa: E402
 
 TABLE = pre_push.routing()
 ALWAYS = ["docs", "evidence", "tickets"]
@@ -113,10 +114,10 @@ class Routing(unittest.TestCase):
         self.assertEqual([name for name in EVERY if TABLE["checks"][name].get("needs_rom")], ["palettes", "smoke", "server", "play-tools", "harness", "double-ko", "story"])
 
     def test_every_check_is_a_command_its_kind_of_job_may_run(self) -> None:
-        kinds = conf.load(REPO / "agents/config/resources.yaml")["job_kinds"]
+        queue = scheduler.Queue({"jobs": []}, conf.load(REPO / "agents/config/resources.yaml"))
         for name, check in TABLE["checks"].items():
-            with self.subTest(check=name):
-                self.assertTrue(any(check["command"][:len(start)] == start for start in kinds[check["kind"]]["commands"]), check["command"])
+            with self.subTest(check=name):  # to its last word, as the queue would read it
+                self.assertEqual(queue.command_fault({"kind": check["kind"], "command": check["command"]}), "")
                 self.assertTrue((REPO / next(word for word in check["command"] if "/" in word)).exists() if name not in ("build", "unit-tests") else True)
 
     def test_patterns(self) -> None:
@@ -169,7 +170,7 @@ class Judged(unittest.TestCase):
         self.assertEqual(self.judge("unit-tests", 0, "- Tests \x1b[34mTOTAL\x1b[0m:           0\n")[0], "failed")  # nothing ran
 
     def test_a_check_that_never_ran(self) -> None:
-        self.assertIn("lock-timeout", self.judge("docs", 75, "")[1])
+        self.assertIn("lock-timeout", self.judge("docs", 74, "")[1])
         self.assertIn("timed-out", self.judge("docs", 76, "39 documents checked, 0 missing paths, 0 stale commands\n")[1])
 
 

@@ -4,18 +4,26 @@
     python3 agents/orchestrator/run_job.py ID --here       on the orchestrator's machine: this checkout's own queue
 
 Nothing runs (exit 3, one line that says why) unless all of this holds:
-- the queue has the job; for a slot, it is assigned to that slot; here, it is a job for here that waits;
+- the queue has the job, and its entry is whole (scheduler.py, `fault`: its kind, where it runs, its state, its
+  tries, its commit and ROM, and a command that is one its kind may run, to the last word);
+- for a slot, it is assigned to that slot; here, it is a job for here that waits, and no other queued job runs here;
 - it is not held: it has the owner's dated yes where it needs one, and the spending approval is recorded where it
   costs tokens (scheduler.py, `held`);
-- its command starts, word for word, as one of its kind's commands in agents/config/resources.yaml;
 - the folders a game is made of, played with and checked with (SOURCES) are in this checkout exactly those of the
   job's commit, with nothing changed and nothing new in them, and the built ROM has the job's sha1;
 - this try of the job has no record here yet.
 
-Then the command runs through locks.py (the kind's locks, its limit on waiting and on running). Beside the record
-there is a file `still-running.json`, written again every minute while the command runs and removed when it ends.
-The record says how the command ended: its exit code and one of the states done, failed, lock-timeout, timed-out.
-An exit code of 0 says the tool ended, not that its result is good: the collection reads the tool's own files.
+Then the command runs through locks.py (the kind's locks, its limit on waiting and on running). A job whose command
+leaves programs running (the players: `detached` in its kind) lasts until those have ended; it is not recorded as
+done before. Beside the record there is a file `still-running.json`, written again every minute while the job
+lasts and removed when it ends. The record says how the job ended: its exit code and one of the states done,
+failed, lock-timeout, timed-out. An exit code of 0 says the tool ended, not that its result is good: the
+collection reads the tool's own files.
+
+A players job (`fleet.sh play JOB=ID`) is also checked by job_auth.py, against the list of authorized jobs and the
+spending approval on `dev`. None has been run through this script on a real machine: a full game lasts longer than
+the two hours a cloud session's background command may last, and how a machine keeps this script alive that long
+is not settled.
 
 Where the record goes: agents/results/rounds/ROUND/jobs/ID/ when the job names its round, else agents/runs/jobs/ID/
 (not in git). With --here the job's start and end are also written into this checkout's queue. With --slot the
@@ -37,7 +45,8 @@ import scheduler  # noqa: E402
 
 REPO = Path(__file__).resolve().parents[2]
 QUEUE = "agents/orchestrator/queue.json"
-SOURCES = ["app", "tests", "agents/mcp", "agents/players", "agents/sim", "agents/config", "agents/orchestrator",
+SOURCES = ["Makefile", "app", "tests", "agents/mcp", "agents/players", "agents/sim", "agents/config", "agents/orchestrator",
+           "agents/tickets/ticket.py",  # every folder and file a job's command can run or read as a setting
            f":(exclude){QUEUE}", f":(exclude){job_auth.FILE}"]  # the two lists change while jobs run; they are read, not run
 STILL_RUNNING_SECONDS = 60
 REFUSED = 3
@@ -88,20 +97,16 @@ def checked(queue: scheduler.Queue, job_id: str, slot: int | None, now: str) -> 
         job = queue.job(job_id)
     except scheduler.No as why:
         raise No(str(why)) from None
-    if job.get("kind") not in queue.settings["job_kinds"]:
-        raise No(f"its kind {job.get('kind')!r} is not one of agents/config/resources.yaml")
+    if queue.fault(job):
+        raise No(f"the queue's entry is not whole: {queue.fault(job)}")
     if slot is not None and (job.get("where") != "pool" or job.get("state") != "assigned" or job.get("slot") != slot):
         raise No(f"it is not assigned to slot {slot} (it is {job.get('state')}" + (f", slot {job['slot']})" if job.get("slot") else ")"))
     if slot is None and (job.get("where") != "here" or job.get("state") != "waiting"):
         raise No(f"it is not a job that waits to run here (it is {job.get('state')}, for {job.get('where')})")
-    why = queue.held(job, now) or queue.command_fault(job)
-    if why:
-        raise No(why)
+    if queue.held(job, now):
+        raise No(queue.held(job, now))
     if not job["command"]:
         raise No("it is a session's own work and has no command to run")
-    for name in ("commit", "rom_sha1"):
-        if not isinstance(job.get(name), str) or len(job[name]) != 40:
-            raise No(f"it does not name its {name} in full")
     this_checkout(job)
     return job
 
@@ -112,7 +117,7 @@ def folder_of(job: dict) -> Path:
 
 def run(job: dict, slot: int | None, clock=scheduler.now_text) -> dict:
     """Runs the checked job and returns its record, which is also written."""
-    folder, attempt = folder_of(job), job.get("tries", 0) + 1
+    folder, attempt = folder_of(job), job["tries"] + 1
     record_file, alive_file = folder / f"record-try{attempt}.json", folder / "still-running.json"
     if record_file.exists():
         raise No(f"try {attempt} of it already has a record here ({record_file.relative_to(REPO)})")
@@ -151,21 +156,27 @@ def main(arguments: list[str] | None = None) -> int:
     now, local = scheduler.now_text(), REPO / QUEUE
     try:
         settings = conf.load(REPO / "agents/config/resources.yaml")
-        queue = scheduler.Queue(scheduler.load(local) if args.here else queue_on_dev(), settings)
-        job = checked(queue, args.job, None if args.here else args.slot, now)
-        if (folder_of(job) / f"record-try{job.get('tries', 0) + 1}.json").exists():
-            raise No(f"try {job.get('tries', 0) + 1} of it already has a record here")
-        if args.here:
-            queue.event("started", job["id"], now)
-            local.write_text(json.dumps(queue.data, indent=1) + "\n")
+        if args.here:  # one writer of the queue at a time, from the read to the write: a second run of the job finds it running
+            with scheduler.locked(local):
+                queue = scheduler.Queue(scheduler.load(local), settings)
+                job = dict(checked(queue, args.job, None, now))
+                if (folder_of(job) / f"record-try{job['tries'] + 1}.json").exists():
+                    raise No(f"try {job['tries'] + 1} of it already has a record here")
+                queue.event("started", job["id"], now)
+                local.write_text(json.dumps(queue.data, indent=1) + "\n")
+        else:
+            job = checked(scheduler.Queue(queue_on_dev(), settings), args.job, args.slot, now)
+            if (folder_of(job) / f"record-try{job['tries'] + 1}.json").exists():
+                raise No(f"try {job['tries'] + 1} of it already has a record here")
         record = run(job, None if args.here else args.slot)
         if args.here:  # read again: the queue may have had other changes while the command ran
-            queue = scheduler.Queue(scheduler.load(local), settings)
-            if record["state"] == "done":
-                queue.event("done", job["id"], record["ended"])
-            else:
-                queue.event("failed", job["id"], record["ended"], reason=f"{record['state']}, exit code {record['exit_code']}")
-            local.write_text(json.dumps(queue.data, indent=1) + "\n")
+            with scheduler.locked(local):
+                queue = scheduler.Queue(scheduler.load(local), settings)
+                if record["state"] == "done":
+                    queue.event("done", job["id"], record["ended"])
+                else:
+                    queue.event("failed", job["id"], record["ended"], reason=f"{record['state']}, exit code {record['exit_code']}")
+                local.write_text(json.dumps(queue.data, indent=1) + "\n")
     except (No, scheduler.No, conf.ConfError, OSError, ValueError, KeyError, TypeError) as why:
         print(f"job {args.job!r} does not run: {why}", file=sys.stderr)
         return REFUSED

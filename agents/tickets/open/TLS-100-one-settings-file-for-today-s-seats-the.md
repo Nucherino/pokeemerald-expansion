@@ -45,3 +45,4 @@ Models and efforts are written in role files, launchers and documents (the audit
 - 2026-12-29, the orchestrator: reviewer set to 'code-reviewer' (it was 'unknown').
 - 2026-12-29, the orchestrator: tests set to 'agents/orchestrator/tests (test_conf, test_check_config); agents/orchestrator/check_config.py' (it was 'unknown').
 - 2026-12-29, the orchestrator: depends_on set to '-' (it was 'unknown').
+- 2026-12-29, the orchestrator: Second review, fixes: check_config knows more ways a launcher could set a model or an effort itself (${MODEL:=x}, a quoted MODEL=x, read MODEL, declare, ANTHROPIC_MODEL, CLAUDE_CODE_EFFORT_LEVEL=, -m, args.model =, set_defaults, --model=), a guide row for a seat that is not one, and the proposal's name in the Makefiles, .github, root scripts and agents/config. conf.py refuses the characters YAML readers disagree on (no-break space, line marks, carriage return, other controls).

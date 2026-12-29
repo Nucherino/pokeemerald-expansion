@@ -113,6 +113,7 @@ class Fleet(Folder):
         super().setUp()
         self.script = copy("agents/players/fleet.sh", self.root)
         copy("agents/orchestrator/job_auth.py", self.root)
+        copy("agents/orchestrator/conf.py", self.root)
         self.started = started = self.root / "started"
         write(self.root / "agents/players/batch.sh",
               f'echo batch >> "{started}"\nenv > given\necho "the games" >> agents/results/batch.log\n')
@@ -137,9 +138,15 @@ class Fleet(Folder):
         env.update(GIT_ENV, **environment, PATH=f"{self.root / 'bin'}:{os.environ['PATH']}", STORY_ENDS=str(story), SIM_ENDS=str(sim))
         return subprocess.run(["sh", self.script, *words], capture_output=True, text=True, env=env, timeout=60)
 
-    def authorize(self, **changes) -> dict:
-        """This folder as a checkout with a built ROM, and a GitHub stand-in whose `dev` authorizes the job "r6-fire":
-        for six games, of this commit and this ROM, until tomorrow. `changes` replace the job's own fields."""
+    SPENDING = ('spending:\n  approved: true\n  approved_on: "2026-12-01"\n  owner_words: "yes, up to the first mark"\n'
+                '  allowance_checked: "read from the account page"\n  marks: [5000000]\n')
+
+    def authorize(self, spending: str | None = SPENDING, **changes) -> dict:
+        """This folder as a checkout with a built ROM, and a GitHub stand-in whose `dev` records the spending approval
+        and authorizes the job "r6-fire": for six games, of this commit and this ROM, until tomorrow. `changes` replace
+        the job's own fields; `spending` is what `dev` has as agents/config/resources.yaml (None: no such file)."""
+        if spending is not None:
+            write(self.root / "agents/config/resources.yaml", spending)
         write(self.root / ".gitignore", "*.gba\n/given\n/started\n/bin/\n/origin.git/\n/agents/results/\n")
         write(self.root / "app/main.c", "int x;\n")
         write(self.root / "app/pokeemerald.gba", "the ROM")
@@ -246,12 +253,34 @@ class Fleet(Folder):
                 ({"settings": {**self.SETTINGS, "PATH": "/nowhere"}}, "a setting this check does not know: 'PATH'"),
                 ({"settings": {k: v for k, v in self.SETTINGS.items() if k != "MODEL"}}, "leaves open what decides the cost of its games: MODEL")):
             with self.subTest(changes=changes):
-                for left in ("origin.git", ".git", "agents/orchestrator/authorized_jobs.json"):
+                for left in ("origin.git", ".git", "agents/orchestrator/authorized_jobs.json", "agents/config/resources.yaml"):
                     path = self.root / left
                     shutil.rmtree(path) if path.is_dir() else path.unlink(missing_ok=True)
                 self.authorize(**changes)
                 self.assert_no_players(self.fleet("play", "JOB=r6-fire"), 3, why)
                 self.assertTrue(self.fleet("play", "JOB=r6-fire").stdout.startswith("no players for job 'r6-fire': "))
+
+    def test_play_without_the_spending_approval_on_dev(self) -> None:
+        """An authorized job starts no players while `dev` does not record the owner's spending approval in full."""
+        ok = self.SPENDING
+        for spending, why in ((None, "has no agents/config/resources.yaml"),
+                              ("spending:\n  approved: false\n  marks: []\n", "spending.approved is not true"),
+                              ("pool:\n  slots: 18\n", "spending.approved is not true"),
+                              (ok.replace("approved: true", 'approved: "true"'), "spending.approved is not true"),
+                              (ok.replace("2026-12-01", "2099-01-01"), "no day and no words of the owner"),
+                              (ok.replace('  owner_words: "yes, up to the first mark"\n', ""), "no day and no words of the owner"),
+                              (ok.replace('"read from the account page"', '" "'), "does not say how the allowance was checked"),
+                              (ok.replace("[5000000]", "[]"), "no marks at which to stop and ask"),
+                              (ok.replace("[5000000]", "[0]"), "no marks at which to stop and ask"),
+                              ("spending: [approved\n", "cannot be read")):
+            with self.subTest(spending=spending):
+                for left in ("origin.git", ".git", "agents/orchestrator/authorized_jobs.json", "agents/config/resources.yaml"):
+                    path = self.root / left
+                    shutil.rmtree(path) if path.is_dir() else path.unlink(missing_ok=True)
+                self.authorize(spending=spending)
+                self.assert_no_players(self.fleet("play", "JOB=r6-fire"), 3, why)
+        write(self.root / "agents/config/resources.yaml", ok)  # this checkout's own copy approves: `dev` decides, not this folder
+        self.assert_no_players(self.fleet("play", "JOB=r6-fire"), 3, "cannot be read")
 
     def test_play_from_a_checkout_that_is_not_the_jobs(self) -> None:
         self.authorize()

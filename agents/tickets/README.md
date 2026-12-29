@@ -17,8 +17,12 @@ python3 agents/tickets/ticket.py board
 Only the orchestrator runs the words that write, and only in the main checkout: the tool gives out the numbers.
 It refuses to write in a linked worktree (a coder's, a reviewer's) and holds a lock while it writes, so two calls
 cannot give out one number. `check` changes nothing and runs anywhere. The tool cannot see a second clone of the
-repository; there the rule is what holds. A team lead proposes tickets in a proposals file (below), a coder gives
-its log line in its report, and the orchestrator files both.
+repository; there the rule is what holds. A ticket is a file, and whoever can write files can write into one
+without the tool: the rules below are what the tool does when it is asked, and `check` reads every ticket again
+and says what is not as the tool would have left it (a header that cannot be read, a builder who is the
+reviewer, two tickets being built on one path, a yes dated after today, a missing section, a file in `open/` that
+is no ticket). A team lead proposes tickets in a proposals file (below), a coder gives its log line in its
+report, and the orchestrator files both.
 
 ## A ticket
 
@@ -28,13 +32,13 @@ its log line in its report, and the orchestrator files both.
 | `owner_team` | who owns it: `balance`, `player-experience`, `art`, `engineering`, or a specialist, `documentation` or `qa`. Filled from the lens (bugs and tools to engineering; ui, animation and sprites to art; text to player-experience; docs to documentation; release to qa); `set` changes it |
 | `status`, `resume` | the state (below). `resume` is the state a blocked or deferred ticket goes back to, `-` otherwise |
 | `priority` | `blocker`, `high`, `normal`, `low` |
-| `needs_owner`, `owner_yes` | `yes`: not built before the owner says so (balance, story, wild lists, new art, redesigns, anything public or that costs tokens). `owner_yes` is the day of that yes and the owner's words, written by `yes`; a ticket that needs one does not become `approved` without it |
+| `needs_owner`, `owner_yes` | `yes`: not built before the owner says so (balance, story, wild lists, new art, redesigns, anything public or that costs tokens). `set` makes it `yes` and never `no` again. `owner_yes` is the day of that yes and the owner's words, written by `yes`; a ticket that needs one does not become `approved` without it. The tool records the words; it cannot know who said them |
 | `size` | `small` (one place), `normal`, `hard` (crosses systems: goes to the senior coder) |
 | `seen` | how many games or checks showed it. A repeat raises this; it does not get a new ticket |
 | `found_by`, `evidence` | who, and a file, line, picture or table row that shows it |
 | `depends_on` | tickets that must be complete before this one is built |
-| `paths` | what the builder may change. Two tickets with a path in common are never built at once: the tool refuses the second |
-| `assignee`, `reviewer` | who builds it and who reviews it: seats, never people's names (`orchestrator`, `coder-2`, `code-reviewer`). The tool refuses one name in both. What makes it true is that the orchestrator starts two different agents |
+| `paths` | what the builder may change: files, folders or patterns written from the repository's root (`app/src/monotype/`, `docs/*.md`), with commas between them; `./x`, `/x`, `a//b`, `a/../b` and anything with other marks is refused, so that one folder has one spelling. The tool does not move a ticket to `implementing` while another that is `implementing` or `testing` has a path in common (a folder covers what is in it; a pattern is read as its start) |
+| `assignee`, `reviewer` | who builds it and who reviews it: seats, never people's names (`orchestrator`, `coder-2`, `code-reviewer`). The tool refuses one name in both, however it is spelled (case, marks, a leading "the"), refuses as reviewer anyone its Log names as an earlier builder, and does not change the builder of a ticket that is `testing` or in `review`. What makes it true is that the orchestrator starts two different agents |
 | `tests` | the checks the change needs ([`docs/WORKFLOWS.md`](../../docs/WORKFLOWS.md), "Which checks for which change") |
 | `tokens` | what its agents cost (builder, reviewer, fixer; the orchestrator's own work is not in an agent's record, so not in the number), as the allowance counts tokens (input 1, cache write 1.25, cache read 0.1, output 5); read from the agents' records with `agents/orchestrator/agent_cost.py` |
 
@@ -61,16 +65,20 @@ step: who did what, which checks ran; the tool adds a line for every move and ev
 | `rejected` | not a fault, a duplicate, or the owner said no | | from any state before `testing`, or from `review`; why |
 | `blocked`, `deferred` | set aside: something else must happen first, or not now | back to the state it was in, or `rejected` | why |
 
-Any other move is refused, and a refused call changes nothing. A closed ticket is reopened with
-`move ID discovered --why ...`; its text only ever gains lines (`tests/evidence_check.py`). The tool moves the
-files between `open/` and `archive/`: do not move them by hand. `dev` reaches `master` in batches;
+Any other move is refused, and a call that answers `refused:` has changed no ticket. A call that does its work
+while other tickets have faults says `done`, lists those faults and ends with 0; `board` alone ends with 1 then,
+after writing the board as the tickets are. A closed ticket is reopened with `move ID discovered --why ...`: its
+text only ever gains lines (`tests/evidence_check.py`), and its yes, builder, reviewer and tests, which belonged
+to the closed work, are set aside into the Log. The tool moves the files between `open/` and `archive/`: do not
+move them by hand. `dev` reaches `master` in batches;
 `docs/HANDOFF.md` says which tickets are not there yet.
 
 ## A proposals file
 
 A team lead ends its report with its proposals in this form; the orchestrator saves them under
 `agents/tickets/proposals/` and runs `ticket.py propose FILE`. Every proposal becomes a ticket in state `proposed`,
-numbered by the tool, or the whole file is refused with the reason and nothing is filed. A proposal never names a
+numbered by the tool, or none does: a fault in any proposal refuses the file before anything is written, and if
+writing fails part-way, the tickets already written are taken back. A proposal never names a
 number, a state, a builder or a reviewer. A fault that already has a ticket is not proposed again: the lead names
 the ticket and the orchestrator raises its `seen`.
 

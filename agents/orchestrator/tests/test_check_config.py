@@ -72,7 +72,7 @@ class CheckConfig(unittest.TestCase):
 class Seats(unittest.TestCase):
     """The rule `seats` on a copy of this repository's own role files, launchers, guide and settings."""
     FILES = [".claude/agents", "agents/config", "agents/players/batch.sh", "agents/players/playthrough.py",
-             "agents/players/interview.py", "agents/players/fleet.sh", "agents/teams/README.md"]
+             "agents/players/interview.py", "agents/players/fleet.sh", "agents/players/keep.sh", "agents/teams/README.md"]
 
     def setUp(self) -> None:
         folder = tempfile.TemporaryDirectory()
@@ -150,6 +150,40 @@ class Seats(unittest.TestCase):
                  "agents/teams/README.md: for the seat coder it says Opus, high and Sonnet, high, and models.yaml says Sonnet, high"),
                 ("agents/mcp/reads_it.py", add("open('agents/config/models.proposed.yaml')\n"), "agents/mcp/reads_it.py: it names models.proposed.yaml"),
                 (".claude/settings.local.json", add('{"env": {"SEATS": "agents/config/models.proposed.yaml"}}\n'), ".claude/settings.local.json: it names models.proposed.yaml")):
+            with self.subTest(file=file, said=said):
+                path = self.root / file
+                before = path.read_text() if path.exists() else None
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text(change(before or ""))
+                faults = self.faults()
+                path.write_text(before) if before is not None else path.unlink()
+                self.assertTrue(any(said in fault for fault in faults), faults)
+        self.assertEqual(self.faults(), [])
+
+    def test_what_got_past_the_second_version(self) -> None:
+        """More of the reviewer's hand-made changes, each called 0 faults until the rule knew them."""
+        add = lambda text: (lambda before: before + text)  # noqa: E731
+        sets = "a line sets MODEL or EFFORT itself"
+        for file, change, said in (
+                ("agents/players/batch.sh", add(": ${MODEL:=opus}\n"), sets), ("agents/players/batch.sh", add('export X=1 "MODEL=opus"\n'), sets),
+                ("agents/players/batch.sh", add("read MODEL < /tmp/model\n"), sets), ("agents/players/batch.sh", add("read -r EFFORT\n"), sets),
+                ("agents/players/fleet.sh", add("declare -x MODEL=opus\n"), sets), ("agents/players/fleet.sh", add("export ANTHROPIC_MODEL=opus\n"), sets),
+                ("agents/players/fleet.sh", add("CLAUDE_CODE_EFFORT_LEVEL=max claude -p hi\n"), sets), ("agents/players/keep.sh", add("MODEL+=x\n"), sets),
+                ("agents/players/batch.sh", lambda before: before.replace("--tag ${TAG:-high}", "--tag ${TAG:-high} -m opus"), "agents/players/batch.sh: its model is set in a way this check does not know"),
+                ("agents/players/playthrough.py", add('args.model = "opus"\n'), "agents/players/playthrough.py: its model is set in a way this check does not know"),
+                ("agents/players/playthrough.py", add('parser.set_defaults(model="opus")\n'), "agents/players/playthrough.py: its model is set in a way this check does not know"),
+                ("agents/players/playthrough.py", add('os.environ["ANTHROPIC_MODEL"] = "opus"\n'), "agents/players/playthrough.py: its model is set in a way this check does not know"),
+                ("agents/players/playthrough.py", add('args.effort = "max"\n'), "agents/players/playthrough.py: its effort is set in a way this check does not know"),
+                ("agents/players/playthrough.py", add('command += ["--effort=max"]\n'), "agents/players/playthrough.py: its effort is set in a way this check does not know"),
+                ("agents/players/interview.py", add('command += ["-m", "opus"]\n'), "agents/players/interview.py: its model is set in a way this check does not know"),
+                ("agents/players/interview.py", add('command += ["--model=opus"]\n'), "agents/players/interview.py: its model is set in a way this check does not know"),
+                ("agents/teams/README.md", add("| Analyst | `analyst`: Opus, high effort | | |\n"), "agents/teams/README.md: it gives a model and an effort for analyst, which is not a seat in models.yaml"),
+                ("Makefile", add("SEATS := agents/config/models.proposed.yaml\n"), "Makefile: it names models.proposed.yaml"),
+                ("app/Makefile", add("SEATS := agents/config/models.proposed.yaml\n"), "app/Makefile: it names models.proposed.yaml"),
+                (".github/workflows/ci.yml", add("      run: cat agents/config/models.proposed.yaml\n"), ".github/workflows/ci.yml: it names models.proposed.yaml"),
+                ("start.sh", add("cat agents/config/models.proposed.yaml\n"), "start.sh: it names models.proposed.yaml"),
+                ("agents/config/seats.json", add('{"read": "models.proposed.yaml"}\n'), "agents/config/seats.json: it names models.proposed.yaml"),
+                ("agents/config/resources.yaml", add("# see models.proposed.yaml\n"), "agents/config/resources.yaml: it names models.proposed.yaml")):
             with self.subTest(file=file, said=said):
                 path = self.root / file
                 before = path.read_text() if path.exists() else None

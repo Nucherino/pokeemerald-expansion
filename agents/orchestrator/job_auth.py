@@ -8,6 +8,9 @@ its words. It is a job in agents/orchestrator/authorized_jobs.json as the branch
 fetched from there each time; this checkout's own copy of the list is not read. A job starts players only when all
 of this holds:
 
+- the branch `dev` records the owner's spending approval in agents/config/resources.yaml, in full: `approved: true`,
+  its day (not after today), the owner's words, how the allowance was checked, and the marks at which to stop and
+  ask. Read from `dev` as GitHub has it, like the list; this checkout's own copy of that file is not read;
 - it is of kind `play`, in state `authorized`, with the owner's yes: its date (not after today) and its words;
 - today (UTC) is not after its `expires`, which is at most MOST_DAYS after the yes;
 - this checkout is on the job's `branch`. That ties a job to a branch's name, not to a machine: a second clone
@@ -22,8 +25,8 @@ of this holds:
   job was authorized for.
 
 By rule only the orchestrator writes that list, on the owner's word (`scheduler.py authorize`, which refuses
-without the recorded spending approval), and pushes it to `dev`. Whoever can push to `dev` can write a job: that is what GitHub's branch rules are
-for, and they are the owner's setting (decision D3).
+without the recorded spending approval), and pushes it to `dev`. Whoever can push to `dev` can write a job and the
+spending approval: that is what GitHub's branch rules are for, and they are the owner's setting (decision D3).
 
 What this is, and is not. It keeps the approved line from starting players by mistake or outside a plan: with the
 scripts as they are, nothing but an authorized job starts. It is not a lock against a session that changes the
@@ -41,11 +44,15 @@ import subprocess
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import conf  # noqa: E402
+
 REPO = Path(__file__).resolve().parents[2]
 FILE = "agents/orchestrator/authorized_jobs.json"
 BRANCH = "dev"  # fixed on purpose: not an option and not read from the environment
 REF = "refs/job-auth/dev"  # where the fetched copy is kept, apart from every branch
-SOURCES = ["app", "agents/mcp", "agents/players", "agents/sim", "agents/orchestrator/job_auth.py"]
+RESOURCES = "agents/config/resources.yaml"
+SOURCES = ["app", "agents/mcp", "agents/players", "agents/sim", "agents/orchestrator/job_auth.py", "agents/orchestrator/conf.py"]
 MOST_DAYS = 7  # a yes is good for a week at most
 TYPES = ("NORMAL FIGHTING FLYING POISON GROUND ROCK BUG GHOST STEEL FIRE WATER GRASS ELECTRIC PSYCHIC ICE DRAGON DARK "
          "FAIRY").split()
@@ -79,6 +86,39 @@ def git(*command: str, timeout: int = 120) -> subprocess.CompletedProcess:
     kept = ("GIT_SSL_CAINFO", "GIT_ASKPASS", "GIT_TERMINAL_PROMPT")
     plain = {name: value for name, value in os.environ.items() if not name.startswith("GIT_") or name in kept}
     return subprocess.run(["git", "-C", str(REPO), *command], capture_output=True, text=True, timeout=timeout, env=plain)
+
+
+def dated_yes(yes, today: str) -> bool:
+    """A day up to today and the owner's words."""
+    return (isinstance(yes, dict) and day(yes.get("date")) is not None and yes["date"] <= today[:10]
+            and isinstance(yes.get("words"), str) and bool(yes["words"].strip()))
+
+
+def spending_fault(settings, today: str) -> str:
+    """'' when the owner's spending approval is recorded in full; otherwise what is missing."""
+    s = settings.get("spending") if isinstance(settings, dict) else None
+    if not isinstance(s, dict) or s.get("approved") is not True:
+        return f"no spending approval is recorded in {RESOURCES} (spending.approved is not true)"
+    if not dated_yes({"date": s.get("approved_on"), "words": s.get("owner_words")}, today):
+        return "the spending approval has no day and no words of the owner (spending.approved_on, spending.owner_words)"
+    if not isinstance(s.get("allowance_checked"), str) or not s["allowance_checked"].strip():
+        return "the spending approval does not say how the allowance was checked (spending.allowance_checked)"
+    if not isinstance(s.get("marks"), list) or not s["marks"] or not all(type(mark) is int and mark > 0 for mark in s["marks"]):
+        return "the spending approval has no marks at which to stop and ask (spending.marks)"
+    return ""
+
+
+def spending_on_dev(today: str) -> None:
+    """No, unless `dev` (as fetched just before, by jobs_on_dev) records the spending approval in full."""
+    shown = git("show", f"{REF}:{RESOURCES}")
+    if shown.returncode:
+        raise No(f"`{BRANCH}` has no {RESOURCES}, so no spending approval is recorded")
+    try:
+        why = spending_fault(conf.loads(shown.stdout, RESOURCES), today)
+    except (ValueError, TypeError, RecursionError):
+        raise No(f"{RESOURCES} on `{BRANCH}` cannot be read, so no spending approval is recorded") from None
+    if why:
+        raise No(f"on `{BRANCH}`, {why}")
 
 
 def jobs_on_dev() -> list[dict]:
@@ -180,6 +220,7 @@ def authorized(job_id: str, today: str) -> dict:
     if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,63}", job_id):
         raise No("a job's name is letters, digits, '.', '_' and '-'")
     found = [job for job in jobs_on_dev() if job.get("id") == job_id]
+    spending_on_dev(today)
     if len(found) != 1:
         raise No(f"`{BRANCH}` has {len(found)} jobs of that name in {FILE}")
     settings = settings_of(found[0], today)
@@ -202,8 +243,16 @@ if __name__ == "__main__":
             listed = jobs_on_dev()
         except No as why:
             sys.exit(f"{why}")
+        try:
+            spending_on_dev(today)
+            spending = ""
+        except No as why:
+            spending = str(why)
+            print(f"no job could start: {spending}")
         for job in listed:
             try:
+                if spending:
+                    raise No(spending)
                 settings_of(job, today)
                 this_checkout(job)
                 state = "could start here"

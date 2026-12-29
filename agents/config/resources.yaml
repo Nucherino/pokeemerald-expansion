@@ -1,6 +1,8 @@
 # What one machine can run at once, what the cloud slots are for, and how long a job may wait or take.
-# Read by agents/orchestrator/locks.py (and by the queue, scheduler.py). A number here is a limit the scripts keep;
-# it starts nothing. The owner decides the slots, what idle machines may do and what may be spent (decision D1).
+# Read by agents/orchestrator/locks.py, scheduler.py, run_job.py and pre_push.py. The scripts keep to the slots, the
+# emulators, the minutes, the retries and the commands; `cores` is a note for whoever plans, and no script reads it.
+# An emulator count is what a kind is counted with: the commands' patterns hold a tool's -j to it. Nothing here
+# starts anything. The owner decides the slots, what idle machines may do and what may be spent (decision D1).
 as_of: "2026-12-29"
 pool:
   slots: 18                       # cloud sessions a round may use at once (the owner's number)
@@ -38,8 +40,12 @@ groups:
 # What a job of each kind takes. minutes: after this long it has failed (state timed-out). retries: how often it goes
 # back in the queue after a failure; a failure after the last one stops the job and opens a ticket.
 # needs_model: it starts model sessions that cost tokens, so it needs the owner's yes each time.
-# commands: how a job of the kind may start, word for word; a queued job whose command starts otherwise is refused,
-# and so is one with a word that is not a plain one. An empty list: the job is a session's own work, with no command.
+# commands: what a job of the kind may run. `start`: its first words, word for word. `rest`: a pattern that all the
+# words after them, each with a space before it, must match as a whole; so no other goal, option, variable or folder
+# can ride along, and a tool that takes -j takes at most the emulators its kind is counted with. A word that is not
+# a plain one is refused whatever the pattern says. An empty list: the job is a session's own work, with no command.
+# detached: programs the command leaves running when it returns. The job lasts, with its locks and its time limit,
+# until none of them runs in this checkout; at the limit they are stopped.
 job_kinds:
   unit-tests:
     priority: blocking-test
@@ -50,7 +56,8 @@ job_kinds:
     retries: 1
     needs_model: false
     commands:
-      - [make, check]
+      - start: [make, check]
+        rest: "( -j[1-4])?( TESTS=[A-Za-z0-9_/-]+([.][a-z]+)?)?"
   story-check:
     priority: blocking-test
     emulators: 4
@@ -60,9 +67,12 @@ job_kinds:
     retries: 1
     needs_model: false
     commands:
-      - [uv, run, tests/play/story_check.py]
-      - [uv, run, tests/play/check_harness.py]
-      - [uv, run, tests/play/check_double_ko.py]
+      - start: [uv, run, tests/play/story_check.py]
+        rest: " -j [1-4]( --scenes [a-z]+)?( --bosses( [A-Z0-9_]+)+)?( [A-Z]+)*"
+      - start: [uv, run, tests/play/check_harness.py]
+        rest: ""
+      - start: [uv, run, tests/play/check_double_ko.py]
+        rest: ""
   play-checks:
     priority: blocking-test
     emulators: 2
@@ -72,18 +82,21 @@ job_kinds:
     retries: 1
     needs_model: false
     commands:
-      - [uv, run, tests/play/check_play.py]
-      - [uv, run, tests/play/check_server.py]
+      - start: [uv, run, tests/play/check_play.py]
+        rest: "( --only [a-z_,]+)?"
+      - start: [uv, run, tests/play/check_server.py]
+        rest: ""
   smoke:
     priority: ticket-test
-    emulators: 2
-    cores: 2
+    emulators: 4
+    cores: 4
     groups: [smoke]
     minutes: 10
     retries: 1
     needs_model: false
     commands:
-      - [uv, run, tests/play/smoke.py]
+      - start: [uv, run, tests/play/smoke.py]
+        rest: " -j [1-4]( [A-Z]+)*"
   fleet-check:
     priority: blocking-test
     emulators: 4
@@ -93,7 +106,8 @@ job_kinds:
     retries: 1
     needs_model: false
     commands:
-      - [agents/players/fleet.sh, check]
+      - start: [agents/players/fleet.sh, check]
+        rest: "( TYPES=[A-Z]+)?"
   targeted-play:
     priority: targeted-play
     emulators: 3
@@ -102,8 +116,10 @@ job_kinds:
     minutes: 120
     retries: 1
     needs_model: true
+    detached: [agents/players/batch.sh, agents/players/playthrough.py, agents/players/interview.py, agents/players/keep.sh]
     commands:
-      - [agents/players/fleet.sh, play]
+      - start: [agents/players/fleet.sh, play]
+        rest: " JOB=[a-z0-9][a-z0-9._-]*"
   sim-share:
     priority: balance-experiment
     emulators: 4
@@ -113,7 +129,8 @@ job_kinds:
     retries: 1
     needs_model: false            # the fights need none; the session that looks after a cloud machine does
     commands:
-      - [uv, run, agents/sim/sim.py]
+      - start: [uv, run, agents/sim/sim.py]
+        rest: " -j [1-4]( (--mode (played|controlled)|--(delta|offsets)( -?[0-9]+)+|--lever( [a-z_]+=[A-Za-z0-9_.-]+)+|--profile [a-z0-9_]+|(--seed|-n|--rerun|--fights|--weak) [0-9]+|--bosses( [A-Z0-9_]+)+|--types( [A-Z]+)+|--advice( [a-z0-9_]+)+|--teams (real|sampled)|--skill [a-z]+|--after-loss|--healed|--replay|--(levels|config|shapes|out|summary) agents/(results|runs|sim)/[A-Za-z0-9_/-]+([.][a-z]+)*))*"
   fleet-share:
     priority: full-fleet
     emulators: 3                  # three games at once on one machine
@@ -122,8 +139,10 @@ job_kinds:
     minutes: 300
     retries: 1
     needs_model: true
+    detached: [agents/players/batch.sh, agents/players/playthrough.py, agents/players/interview.py, agents/players/keep.sh]
     commands:
-      - [agents/players/fleet.sh, play]
+      - start: [agents/players/fleet.sh, play]
+        rest: " JOB=[a-z0-9][a-z0-9._-]*"
   picture-sheets:
     priority: picture-inspection
     emulators: 1
@@ -133,8 +152,10 @@ job_kinds:
     retries: 1
     needs_model: false
     commands:
-      - [uv, run, tests/play/screens.py]
-      - [uv, run, tests/play/anim_sheet.py]
+      - start: [uv, run, tests/play/screens.py]
+        rest: " (tests/play/results|agents/runs)/[A-Za-z0-9_/-]+( --run [a-z0-9-]+)?( --scale [1-4])?( [a-z_]+)*"
+      - start: [uv, run, tests/play/anim_sheet.py]
+        rest: "( [A-Z0-9_]+)+( --user [A-Z_]+)?( --target [A-Z_]+)?( --side (player|foe))?( --step [0-9]+)?"
   research:
     priority: research
     emulators: 0
@@ -153,7 +174,8 @@ job_kinds:
     retries: 1
     needs_model: false
     commands:
-      - [make, "-j4"]
+      - start: [make, "-j4"]
+        rest: ""
   script-check:
     priority: blocking-test
     emulators: 0                  # the checks that start no emulator
@@ -163,17 +185,28 @@ job_kinds:
     retries: 1
     needs_model: false
     commands:
-      - [python3, tests/tools_check.py]
-      - [python3, tests/docs_check.py]
-      - [python3, tests/evidence_check.py]
-      - [python3, agents/orchestrator/check_config.py]
-      - [python3, agents/tickets/ticket.py, check]
-      - [python3, agents/sim/check_sets.py]
-      - [python3, agents/sim/calibration/check.py]
-      - [python3, app/dev_scripts/monotype_rich_palettes.py, "--check"]
-      - [python3, "-m", unittest, discover, "-s", agents/orchestrator/tests]
-      - [python3, "-m", unittest, discover, "-s", agents/sim/calibration/tests]
-      - [python3, "-m", unittest, discover, "-s", agents/sim/tests]
+      - start: [python3, tests/tools_check.py]
+        rest: ""
+      - start: [python3, tests/docs_check.py]
+        rest: ""
+      - start: [python3, tests/evidence_check.py]
+        rest: ""
+      - start: [python3, agents/orchestrator/check_config.py]
+        rest: ""
+      - start: [python3, agents/tickets/ticket.py, check]
+        rest: ""
+      - start: [python3, agents/sim/check_sets.py]
+        rest: ""
+      - start: [python3, agents/sim/calibration/check.py]
+        rest: ""
+      - start: [python3, app/dev_scripts/monotype_rich_palettes.py, "--check"]
+        rest: ""
+      - start: [python3, "-m", unittest, discover, "-s", agents/orchestrator/tests]
+        rest: ""
+      - start: [python3, "-m", unittest, discover, "-s", agents/sim/calibration/tests]
+        rest: ""
+      - start: [python3, "-m", unittest, discover, "-s", agents/sim/tests]
+        rest: ""
   idle-sim:
     priority: idle-simulator
     emulators: 4
@@ -183,7 +216,8 @@ job_kinds:
     retries: 0
     needs_model: false
     commands:
-      - [uv, run, agents/sim/sim.py]
+      - start: [uv, run, agents/sim/sim.py]
+        rest: " -j [1-4]( (--mode (played|controlled)|--(delta|offsets)( -?[0-9]+)+|--lever( [a-z_]+=[A-Za-z0-9_.-]+)+|--profile [a-z0-9_]+|(--seed|-n|--rerun|--fights|--weak) [0-9]+|--bosses( [A-Z0-9_]+)+|--types( [A-Z]+)+|--advice( [a-z0-9_]+)+|--teams (real|sampled)|--skill [a-z]+|--after-loss|--healed|--replay|--(levels|config|shapes|out|summary) agents/(results|runs|sim)/[A-Za-z0-9_/-]+([.][a-z]+)*))*"
 # Tuning profiles made for an earlier game. A job that names one is refused (the owner, Dec 29).
 retired_profiles:
   - combined_1

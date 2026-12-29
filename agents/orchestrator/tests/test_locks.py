@@ -5,6 +5,7 @@
 import json
 import os
 import shutil
+import signal
 import subprocess
 import sys
 import tempfile
@@ -19,6 +20,29 @@ import conf  # noqa: E402
 import locks  # noqa: E402
 
 SLEEPER = "import sys, time\ntime.sleep(float(sys.argv[-1]))\n"
+# a kind like the players': its command returns at once and leaves a program running
+MADE_UP_KIND = """  left-behind:
+    priority: research
+    emulators: 0
+    cores: 1
+    groups: [players]
+    minutes: MINUTES
+    retries: 0
+    needs_model: false
+    detached: [agents/players/playthrough.py]
+    commands: []
+"""
+
+
+def gone(pid: int) -> bool:
+    return locks.started(pid) is None or (Path("/proc") / str(pid) / "stat").read_text().rsplit(") ", 1)[1].split()[0] == "Z"
+
+
+def wait_until(test: unittest.TestCase, what, seconds: float = 10) -> None:
+    deadline = time.monotonic() + seconds
+    while not what():
+        test.assertLess(time.monotonic(), deadline, "it did not happen in time")
+        time.sleep(0.02)
 
 
 class Clock:
@@ -50,13 +74,19 @@ class Machine(unittest.TestCase):
         self.before = os.environ.get("MONOTYPE_LOCKS")
         os.environ["MONOTYPE_LOCKS"] = str(self.root / "locks")
         self.addCleanup(lambda: os.environ.pop("MONOTYPE_LOCKS") if self.before is None else os.environ.update(MONOTYPE_LOCKS=self.before))
-        real = locks.emulators  # a real emulator on this machine (a check that plays the ROM) is not part of the made-up one
-        locks.emulators = lambda: [found for found in real() if any(str(self.root) in word for word in found[2])]
-        self.addCleanup(setattr, locks, "emulators", real)
+        real = locks.programs  # what really runs on this machine (a check that plays the ROM, a session's tools) is not part of the made-up one
+        locks.programs = lambda: [found for found in real() if any(str(self.root) in word for word in found[2]) or self.inside(found[0])]
+        self.addCleanup(setattr, locks, "programs", real)
         self.clock = Clock()
         self.said: list[str] = []
         self.started: list[subprocess.Popen] = []
         self.addCleanup(self.end_all)
+
+    def inside(self, pid: int) -> bool:
+        try:
+            return os.readlink(f"/proc/{pid}/cwd").startswith(str(self.root))
+        except OSError:
+            return False
 
     def end_all(self) -> None:
         for process in self.started:
@@ -67,11 +97,12 @@ class Machine(unittest.TestCase):
     def locks(self, checkout: Path | None = None) -> locks.Locks:
         return locks.Locks(checkout or self.one, clock=self.clock.time, sleep=self.clock.sleep)
 
-    def process(self, *words: str, name: str = "job.py", session: bool = False) -> subprocess.Popen:
-        """A live process that sleeps: a job's holder, or (named mgba-qt) an emulator."""
-        script = self.root / name
-        script.write_text(SLEEPER)
-        process = subprocess.Popen([sys.executable, str(script), *words, "60"], start_new_session=session)
+    def process(self, *words: str, name: str = "job.py", session: bool = False, cwd: Path | None = None, script: str = "") -> subprocess.Popen:
+        """A live process that sleeps: a job's holder, or (named mgba-qt) an emulator. `script`: how its command line
+        names the file it runs, when that is not the full path of the stand-in `name`."""
+        (self.root / name).parent.mkdir(parents=True, exist_ok=True)
+        (self.root / name).write_text(SLEEPER)
+        process = subprocess.Popen([sys.executable, script or str(self.root / name), *words, "60"], start_new_session=session, cwd=cwd)
         self.started.append(process)
         deadline = time.monotonic() + 5
         while locks.started(process.pid) is None or not (Path("/proc") / str(process.pid) / "cmdline").read_bytes():
@@ -102,20 +133,20 @@ class Taking(Machine):
         self.assertEqual([h["job"] for h in self.locks().read()], ["r6-story-fire"])  # the holder was not touched
 
     def test_the_same_group_in_another_checkout_is_another_lock(self) -> None:
-        self.take("smoke-a", "smoke", self.one)
-        self.take("smoke-b", "smoke", self.two)  # a worktree has run folders of its own; 2 + 2 emulators fit
-        with self.assertRaisesRegex(locks.LockTimeout, "holds the run folders of smoke in this checkout"):
-            self.take("smoke-c", "smoke", self.two)
+        self.take("play-a", "play-checks", self.one)
+        self.take("play-b", "play-checks", self.two)  # a worktree has run folders of its own; 2 + 2 emulators fit
+        with self.assertRaisesRegex(locks.LockTimeout, "the job play-b .* holds the run folders of play-checks in this checkout"):
+            self.take("play-c", "play-checks", self.two)
 
     def test_a_job_that_would_be_one_emulator_too_many_waits(self) -> None:
-        self.take("smoke-a", "smoke", self.one)
         self.take("play-a", "play-checks", self.one)
-        with self.assertRaisesRegex(locks.LockTimeout, r"4 of this machine's 4 emulators are in use \(smoke-a 2, play-a 2\), and this job needs 1"):
+        self.take("play-b", "play-checks", self.two)
+        with self.assertRaisesRegex(locks.LockTimeout, r"4 of this machine's 4 emulators are in use \(play-a 2, play-b 2\), and this job needs 1"):
             self.take("sheets", "picture-sheets", self.two, wait=30)  # counted for the machine: another checkout does not help
         self.assertEqual(self.clock.sleeps, 6)
-        self.locks().release("play-a")
+        self.locks().release("play-b")
         self.take("sheets", "picture-sheets", self.two)
-        self.assertEqual(sorted(h["job"] for h in self.locks().read()), ["sheets", "smoke-a"])
+        self.assertEqual(sorted(h["job"] for h in self.locks().read()), ["play-a", "sheets"])
 
     def test_it_gets_the_lock_when_the_holder_ends_while_it_waits(self) -> None:
         self.take("first", "sim-share")
@@ -172,12 +203,67 @@ class Taking(Machine):
         with self.assertRaisesRegex(KeyError, "'mining' is not a kind of job"):
             self.take("x", "mining")
 
-    def test_a_damaged_holders_file_is_read_as_empty_and_written_whole(self) -> None:
+    def test_a_holders_file_that_cannot_be_read_stops_every_job_and_is_not_overwritten(self) -> None:
         (self.root / "locks").mkdir()
-        (self.root / "locks/holders.json").write_text('[{"job": "half"')
+        for damaged in ('[{"job": "half"', '{"job": "a"}', '[{"job": "a", "kind": "smoke", "pid": "1"}]', "[7]"):
+            with self.subTest(damaged=damaged):
+                (self.root / "locks/holders.json").write_text(damaged)
+                with self.assertRaisesRegex(locks.LocksDamaged, "holders.json cannot be read as the list of what holds the locks"):
+                    self.take("a", "smoke")
+                with self.assertRaises(locks.LocksDamaged):
+                    self.locks().release("a")
+                self.assertEqual((self.root / "locks/holders.json").read_text(), damaged)  # what was there is still there to look at
+        (self.root / "locks/holders.json").unlink()  # no file: nothing is held
         self.take("a", "smoke")
         self.assertEqual([h["job"] for h in json.loads((self.root / "locks/holders.json").read_text())], ["a"])
         self.assertEqual(list((self.root / "locks").glob("*.tmp")), [])
+
+    def test_a_process_number_that_was_given_out_again_is_not_the_holder(self) -> None:
+        holder = self.process()
+        self.take("old", "sim-share", holder=holder)
+        held = json.loads((self.root / "locks/holders.json").read_text())
+        held[0]["started"] = str(int(held[0]["started"]) - 1)  # the same number, a process that started at another time
+        (self.root / "locks/holders.json").write_text(json.dumps(held))
+        self.take("new", "sim-share")
+        self.assertIn("took over from the job old", self.said[0])
+
+    def test_many_processes_taking_locks_at_once_lose_none(self) -> None:
+        """Six processes add fifteen holders each at the same time. Without the guard around read-and-write, some are lost."""
+        worker = (f"import sys; sys.path.insert(0, {str(HERE.parent)!r}); import locks; from pathlib import Path\n"
+                  f"for k in range(15): locks.Locks(Path({str(self.one)!r})).acquire(f'job-{{sys.argv[1]}}-{{k}}', 'research', Path({str(self.one)!r}), 0, pid={os.getpid()}, say=lambda line: None)\n")
+        workers = [subprocess.Popen([sys.executable, "-c", worker, str(n)]) for n in range(6)]
+        self.assertEqual([w.wait(timeout=120) for w in workers], [0] * 6)
+        self.assertEqual(len(self.locks().read()), 90)
+
+    def test_the_guard_is_not_waited_for_without_end(self) -> None:
+        (self.root / "locks").mkdir()
+        holds = subprocess.Popen([sys.executable, "-c", f"import fcntl, time; f = open({str(self.root / 'locks/guard.lock')!r}, 'a'); fcntl.flock(f, fcntl.LOCK_EX); print('held', flush=True); time.sleep(60)"],
+                                 stdout=subprocess.PIPE, text=True)
+        self.started.append(holds)
+        self.assertEqual(holds.stdout.readline(), "held\n")
+        before, locks.GUARD_SECONDS = locks.GUARD_SECONDS, 0.3
+        self.addCleanup(setattr, locks, "GUARD_SECONDS", before)
+        began = time.monotonic()
+        with self.assertRaisesRegex(locks.LocksDamaged, r"the guard of the locks \(.*guard.lock\) was not free for 0.3 s"):
+            self.take("a", "research")
+        self.assertLess(time.monotonic() - began, 5)
+        holds.stdout.close()
+
+    def test_what_a_killed_run_left_behind_is_stopped_after_its_limit_by_the_next_job(self) -> None:
+        wrapper, command = self.process(), self.process(session=True)
+        self.take("sim-a", "sim-share", holder=wrapper)
+        self.locks().bind("sim-a", command.pid, self.clock.time() + 600)  # it may run ten more minutes
+        wrapper.kill()
+        wrapper.wait()
+        with self.assertRaisesRegex(locks.LockTimeout, "the job sim-a .* holds the run folders of sim"):
+            self.take("sim-b", "sim-share", wait=300)  # five minutes later: still inside its limit, not touched
+        self.assertIsNone(command.poll())
+        self.clock.now += 301
+        self.take("sim-b", "sim-share")
+        self.assertRegex(self.said[0], rf"stopped what was left of the job sim-a \(sim-share\): its `run` is gone and its command still runs \(process {command.pid}\), and its limit was ")
+        self.assertIn("took over from the job sim-a", self.said[1])
+        self.assertIsNotNone(command.wait(timeout=10))
+        self.assertEqual([f["state"] for f in self.failures()], ["lock-timeout", "timed-out"])
 
 
 @unittest.skipUnless(Path("/proc/self/stat").exists(), "needs /proc")
@@ -188,6 +274,41 @@ class Busy(Machine):
         self.assertEqual(locks.busy(self.one), f"no build now: an emulator (process {emulator.pid}) plays {self.one}/agents/runs/sim-0/game.gba. "
                                                f"A rebuild would change the game under it. Wait for its job, or stop that job.")
         self.assertEqual(locks.busy(self.two), "")  # another checkout's build is its own
+
+    def test_however_the_emulator_names_the_game(self) -> None:
+        (self.one / "app").mkdir()
+        (self.one / "agents/runs/sim-0").mkdir()
+        link = self.root / "link-to-one"
+        link.symlink_to(self.one)
+        cases = {"the built ROM itself": dict(words=[str(self.one / "app/pokeemerald.gba")]),
+                 "a path from the checkout": dict(words=["agents/runs/sim-0/game.gba"], cwd=self.one),
+                 "a path from the run folder": dict(words=["-l", "0", "game.gba"], cwd=self.one / "agents/runs/sim-0"),
+                 "through a link to the checkout": dict(words=[str(link / "agents/runs/sim-0/game.gba")])}
+        for case, how in cases.items():
+            with self.subTest(case=case):
+                emulator = self.process(*how["words"], name="mgba-qt", cwd=how.get("cwd"))
+                self.assertIn(f"no build now: an emulator (process {emulator.pid}) plays {self.one}/", locks.busy(self.one))
+                self.assertIn(f"(process {emulator.pid})", locks.busy(link))  # asked through the link, too
+                self.assertEqual(locks.busy(self.two), "")
+                emulator.kill()
+                emulator.wait()
+        self.assertEqual(locks.busy(self.one), "")
+        elsewhere = self.process(str(self.root / "elsewhere/app/pokeemerald.gba"), "game.gba", name="mgba-qt", cwd=self.root)
+        self.assertEqual(locks.busy(self.one), "")  # another folder's ROM
+        elsewhere.kill()
+
+    def test_a_tool_run_by_hand_between_two_of_its_emulators(self) -> None:
+        for tool in ("agents/sim/sim.py", "tests/play/story_check.py", "agents/players/playthrough.py"):
+            with self.subTest(tool=tool):
+                running = self.process("-j", "4", name=f"one/{tool}", cwd=self.one, script=tool)
+                self.assertEqual(locks.busy(self.one), f"no build now: {tool} runs in this checkout (process {running.pid}) and plays its ROM, also between two of its "
+                                                       f"emulators. Wait for it, or stop it.")
+                self.assertEqual(locks.busy(self.two), "")
+                running.kill()
+                running.wait()
+        other = self.process(name="one/agents/orchestrator/aggregate.py", cwd=self.one, script="agents/orchestrator/aggregate.py")  # not a tool that plays
+        self.assertEqual(locks.busy(self.one), "")
+        other.kill()
 
     def test_a_job_between_two_of_its_emulators(self) -> None:
         self.take("sim-a", "sim-share", self.one)
@@ -204,21 +325,47 @@ class Busy(Machine):
         self.process(str(self.one / "agents/runs/story-fire/game.gba"), name="mgba-qt")
         found = subprocess.run([*tool, str(self.one)], capture_output=True, text=True)
         self.assertEqual((found.returncode, found.stdout.count("\n"), found.stdout[:13]), (1, 1, "no build now:"))
-        (self.root / "locks/guard.lock").unlink()
-        (self.root / "locks/guard.lock").mkdir()  # the locks cannot be read: /proc is still looked at, and nothing else stops a build
-        self.assertEqual(subprocess.run([*tool, str(self.two)], capture_output=True, text=True).stdout, "")
+        (self.root / "locks/holders.json").write_text("[half")  # the locks cannot be read: the programs are still looked at, the build is
+        unread = subprocess.run([*tool, str(self.two)], capture_output=True, text=True)  # not stopped, and it is said
+        self.assertEqual((unread.returncode, unread.stdout), (0, ""))
+        self.assertIn("locks.py busy: the locks could not be read (", unread.stderr)
+        self.assertEqual(subprocess.run([*tool, str(self.one)], capture_output=True, text=True).returncode, 1)
 
 
 @unittest.skipUnless(Path("/proc/self/stat").exists(), "needs /proc")
 class Run(Machine):
-    def run_job(self, *words: str, checkout: Path | None = None) -> subprocess.CompletedProcess:
-        root = checkout or self.one
-        tool = root / "agents/orchestrator/locks.py"
+    def tool(self, checkout: Path | None = None) -> Path:
+        tool = (checkout or self.one) / "agents/orchestrator/locks.py"
         if not tool.exists():
             tool.parent.mkdir(parents=True, exist_ok=True)
             for name in ("locks.py", "conf.py"):
                 shutil.copy(HERE.parent / name, tool.parent / name)
-        return subprocess.run([sys.executable, str(tool), "run", *words], capture_output=True, text=True, timeout=60)
+        return tool
+
+    def run_job(self, *words: str, checkout: Path | None = None) -> subprocess.CompletedProcess:
+        return subprocess.run([sys.executable, str(self.tool(checkout)), "run", *words], capture_output=True, text=True, timeout=60)
+
+    def start_job(self, *words: str) -> subprocess.Popen:
+        job = subprocess.Popen([sys.executable, str(self.tool()), "run", *words], stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+        self.started.append(job)
+        self.addCleanup(lambda: (job.stdout.close(), job.stderr.close()))
+        return job
+
+    def pid_in(self, file: Path) -> int:
+        wait_until(self, lambda: file.exists() and file.read_text().strip().isdigit())
+        return int(file.read_text())
+
+    def settings(self, old: str, new: str) -> None:
+        file = self.one / "agents/config/resources.yaml"
+        self.assertEqual(file.read_text().count(old), 1)
+        file.write_text(file.read_text().replace(old, new))
+
+    def launcher(self, seconds: float) -> list[str]:
+        """Like the players' launcher: starts a program of this checkout in a session of its own and returns at once."""
+        player = self.one / "agents/players/playthrough.py"
+        player.parent.mkdir(parents=True, exist_ok=True)
+        player.write_text("import os, sys, time\nopen('player.pid', 'w').write(str(os.getpid()))\ntime.sleep(float(sys.argv[-1]))\n")
+        return [sys.executable, "-c", f"import subprocess, sys; subprocess.Popen([sys.executable, 'agents/players/playthrough.py', '--tag', 'r6', '{seconds}'], start_new_session=True)"]
 
     def test_the_commands_exit_code_and_the_lock_while_it_runs(self) -> None:
         seen = self.one / "seen.txt"
@@ -240,18 +387,86 @@ class Run(Machine):
         settings = self.one / "agents/config/resources.yaml"
         text = settings.read_text()
         self.assertEqual(text.count("    groups: []\n    minutes: 60\n"), 1)  # the kind research, which takes no emulator
-        settings.write_text(text.replace("    groups: []\n    minutes: 60\n", "    groups: []\n    minutes: 0\n"))
+        settings.write_text(text.replace("    groups: []\n    minutes: 60\n", "    groups: []\n    minutes: 0.03\n"))
         child = self.one / "child.pid"
         spawn = (f"import subprocess, sys, time; p = subprocess.Popen([sys.executable, '-c', 'import time; time.sleep(60)']); "
                  f"open({str(child)!r}, 'w').write(str(p.pid)); time.sleep(60)")
         script = self.one / "long.py"
         script.write_text(f"import time\nexec({spawn!r})\n")
         done = self.run_job("--job", "sheets", "--kind", "research", "--", sys.executable, "-c",
-                            f"import subprocess, sys, time\nsubprocess.Popen([sys.executable, {str(script)!r}])\ntime.sleep(1.5)\ntime.sleep(60)")
+                            f"import os, subprocess, sys, time\nsubprocess.Popen([sys.executable, {str(script)!r}])\nopen('command.pid', 'w').write(str(os.getpid()))\ntime.sleep(60)")
         self.assertEqual(done.returncode, locks.TIMED_OUT)
-        self.assertIn("timed-out: the job sheets ran longer than the 0 minutes a research may take; it is stopped", done.stderr)
+        self.assertIn("timed-out: the job sheets ran longer than the 0.03 minutes a research may take; it is stopped", done.stderr)
         self.assertEqual(self.locks().read(), [])
         self.assertEqual([f["state"] for f in self.failures()], ["timed-out"])
+        self.assertTrue(gone(self.pid_in(self.one / "command.pid")))  # the command, and
+        if child.exists():                                            # what it had started by then
+            wait_until(self, lambda: gone(int(child.read_text())))
+
+    def test_a_run_that_is_asked_to_stop_stops_its_command_and_frees_its_locks(self) -> None:
+        for sign in (signal.SIGTERM, signal.SIGHUP, signal.SIGINT):
+            with self.subTest(signal=sign.name):
+                (self.one / "command.pid").unlink(missing_ok=True)
+                job = self.start_job("--job", "long", "--kind", "script-check", "--", sys.executable, "-c",
+                                     "import os, time\nopen('command.pid', 'w').write(str(os.getpid()))\ntime.sleep(60)")
+                command = self.pid_in(self.one / "command.pid")
+                self.assertEqual([h["job"] for h in self.locks().read()], ["long"])
+                job.send_signal(sign)
+                self.assertEqual(job.wait(timeout=20), 128 + sign)
+                self.assertIn(f"stopped: the job long was asked to stop ({sign.name}); its command is stopped with it", job.stderr.read())
+                self.assertTrue(gone(command))
+                self.assertEqual(self.locks().read(), [])
+
+    def test_a_run_that_is_killed_leaves_its_lock_held_while_its_command_runs(self) -> None:
+        """SIGKILL cannot be answered. The command goes on; its lock is held, with the time by which it must end."""
+        job = self.start_job("--job", "long", "--kind", "build", "--", sys.executable, "-c",
+                             "import os, time\nopen('command.pid', 'w').write(str(os.getpid()))\ntime.sleep(60)")
+        command = self.pid_in(self.one / "command.pid")
+        job.kill()
+        job.wait()
+        (holder,) = self.locks().read()
+        self.assertEqual(holder["session"], command)  # `run` wrote down what it started: without that the lock would look free now
+        self.assertAlmostEqual(holder["until"], time.time() + 30 * 60, delta=60)  # a build may take thirty minutes; it takes no emulator, so real ones do not matter here
+        self.assertIn(f"its `run` is gone and its command still runs (process {command})", self.locks().status()[0])
+        late = self.run_job("--job", "next", "--kind", "build", "--wait", "0.01", "--", "true")
+        self.assertEqual(late.returncode, locks.LOCK_TIMEOUT)
+        os.kill(command, signal.SIGKILL)
+        wait_until(self, lambda: gone(command))
+        self.assertEqual(self.run_job("--job", "next", "--kind", "build", "--", "true").returncode, 0)
+
+    def test_a_job_whose_command_leaves_a_program_running_lasts_until_that_program_ends(self) -> None:
+        self.settings("retired_profiles:", MADE_UP_KIND.replace("MINUTES", "1") + "retired_profiles:")
+        self.settings("  poll_seconds: 5\n", "  poll_seconds: 0.1\n")
+        job = self.start_job("--job", "r6-fire", "--kind", "left-behind", "--", *self.launcher(2.5))
+        player = self.pid_in(self.one / "player.pid")
+        time.sleep(1.0)  # the launcher returned long ago; the game goes on
+        self.assertIsNone(job.poll())
+        self.assertEqual([h["job"] for h in self.locks().read()], ["r6-fire"])
+        late = self.run_job("--job", "second", "--kind", "left-behind", "--wait", "0.005", "--", "true")
+        self.assertEqual(late.returncode, locks.LOCK_TIMEOUT)
+        self.assertEqual(job.wait(timeout=20), 0)
+        self.assertTrue(gone(player))  # it ended by itself, and only then was the job over
+        self.assertEqual(self.locks().read(), [])
+
+    def test_a_program_left_running_past_the_limit_is_stopped(self) -> None:
+        self.settings("retired_profiles:", MADE_UP_KIND.replace("MINUTES", "0.03") + "retired_profiles:")
+        self.settings("  poll_seconds: 5\n", "  poll_seconds: 0.1\n")
+        job = self.start_job("--job", "r6-fire", "--kind", "left-behind", "--", *self.launcher(60))
+        self.assertEqual(job.wait(timeout=30), locks.TIMED_OUT)
+        self.assertTrue(gone(self.pid_in(self.one / "player.pid")))
+        self.assertEqual(self.locks().read(), [])
+
+    def test_a_killed_run_of_such_a_job_holds_its_lock_while_the_program_runs(self) -> None:
+        self.settings("retired_profiles:", MADE_UP_KIND.replace("MINUTES", "1") + "retired_profiles:")
+        self.settings("  poll_seconds: 5\n", "  poll_seconds: 0.1\n")
+        job = self.start_job("--job", "r6-fire", "--kind", "left-behind", "--", *self.launcher(60))
+        player = self.pid_in(self.one / "player.pid")
+        time.sleep(0.5)
+        job.kill()
+        job.wait()
+        self.assertIn(f"its `run` is gone and what its command left behind still runs (process {player})", self.locks().status()[0])
+        self.assertEqual(self.run_job("--job", "second", "--kind", "left-behind", "--wait", "0.005", "--", "true").returncode, locks.LOCK_TIMEOUT)
+        os.kill(player, signal.SIGKILL)
 
     def test_no_command_and_an_unknown_kind(self) -> None:
         self.assertEqual(self.run_job("--job", "x", "--kind", "mining", "--", "true").returncode, 2)
@@ -272,7 +487,11 @@ class Settings(unittest.TestCase):
         self.assertGreater(s["locks"]["wait_minutes"], 0)
         for name, kind in s["job_kinds"].items():
             with self.subTest(kind=name):
-                self.assertEqual(sorted(kind), ["commands", "cores", "emulators", "groups", "minutes", "needs_model", "priority", "retries"])
+                self.assertEqual(sorted(set(kind) - {"detached"}), ["commands", "cores", "emulators", "groups", "minutes", "needs_model", "priority", "retries"])
+                for entry in kind["commands"]:
+                    self.assertEqual(sorted(entry), ["rest", "start"])
+                for program in kind.get("detached", []):
+                    self.assertTrue((REPO / program).is_file(), program)
                 self.assertIn(kind["priority"], s["priorities"])
                 self.assertTrue(set(kind["groups"]) <= set(s["groups"]))
                 self.assertLessEqual(kind["emulators"], s["machine"]["emulators"])
@@ -280,6 +499,10 @@ class Settings(unittest.TestCase):
                 self.assertIs(type(kind["needs_model"]), bool)
                 self.assertIn(kind["retries"], (0, 1))  # a second failure stops a job
         self.assertEqual([name for name, kind in s["job_kinds"].items() if kind["priority"] == "idle-simulator"], ["idle-sim"])
+        players = ["agents/players/batch.sh", "agents/players/interview.py", "agents/players/keep.sh", "agents/players/playthrough.py"]
+        for name, kind in s["job_kinds"].items():  # every kind that starts players lasts until all that a play line starts has ended
+            if any(entry["start"][:1] == ["agents/players/fleet.sh"] and entry["start"][1:] == ["play"] for entry in kind["commands"]):
+                self.assertEqual(sorted(kind.get("detached", [])), players, name)
 
 
 @unittest.skipUnless(shutil.which("make") and shutil.which("arm-none-eabi-gcc") and Path("/proc/self/stat").exists(), "needs make, the compiler and /proc")

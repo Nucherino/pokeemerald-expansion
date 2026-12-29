@@ -13,7 +13,8 @@ README.md in this folder says what the fields and states mean, which moves are l
 
 Only the orchestrator runs the words that write, and only in the main checkout: this tool gives out the numbers. It
 refuses to write in a linked worktree and holds a lock while it writes. It cannot see a second clone of the
-repository: there, the rule is what holds.
+repository: there, the rule is what holds. A ticket is a file: whoever can write files can write into one without
+this tool. `check` reads every ticket again and says what is not as the tool would have left it.
 """
 import argparse
 import datetime
@@ -22,6 +23,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -65,6 +67,11 @@ SECTIONS = ["What", "Expected outcome", "Proposed change", "Accepted when", "Dec
 PROPOSAL_KEYS = ["team", "owner_team", "priority", "size", "seen", "needs_owner", "evidence", "paths", "depends_on", "tests"]
 PROPOSAL_SECTIONS = ["What", "Expected outcome", "Proposed change", "Accepted when"]
 YES = r"(\d{4}-\d{2}-\d{2}): \S.*"
+HEAD = re.compile(r"---\n(.*?\n)---\n", re.S)  # the header: from the first line to the next line that is only ---
+FILE = r"[A-Z]+-[0-9]+-.*\.md"  # a ticket's file
+NUMBER = r"[0-9]+"
+PATH = r"[A-Za-z0-9_.][A-Za-z0-9_.*?\[\]/-]*"  # a file, a folder or a pattern, written from the repository's root
+LOCK_SECONDS = 30
 
 
 class No(Exception):
@@ -87,12 +94,27 @@ def folders() -> tuple[Path, Path]:
 
 
 def read(path: Path) -> dict:
-    head = path.read_text().split("---\n")[1]
-    return dict(line.split(": ", 1) for line in head.strip().split("\n"))
+    """A ticket's fields as its header has them. A header that cannot be read comes back as far as it can be, with
+    `?` names for what is not a `name: value` line: `whole` is then false, and `check` and `find` say so."""
+    try:
+        found = HEAD.match(path.read_text())
+    except (OSError, UnicodeDecodeError):
+        found = None
+    fields = {}
+    for number, line in enumerate(found.group(1).split("\n")[:-1] if found else ["?"]):
+        name, mark, value = line.partition(": ")
+        fields[name if mark and name not in fields else f"?{number}"] = value
+    return fields
+
+
+def whole(fields: dict) -> bool:
+    return list(fields) == FIELDS
 
 
 def body_of(path: Path) -> str:
-    return path.read_text().split("---\n", 2)[2]
+    text = path.read_text()
+    found = HEAD.match(text)
+    return text[found.end():] if found else ""
 
 
 def write(path: Path, fields: dict, body: str) -> None:
@@ -117,7 +139,9 @@ def migrated() -> dict[str, tuple[str, str]]:
 
 def find(ticket_id: str) -> tuple[Path, dict]:
     for path, t in tickets():
-        if t["id"] == ticket_id:
+        if t.get("id") == ticket_id or (not whole(t) and path.name.startswith(ticket_id + "-")):
+            if not whole(t):
+                raise No(f"{path.name}: its header cannot be read as a ticket's. Put it right by hand first (`check` says what is wrong)")
             return path, t
     raise No(f"there is no ticket {ticket_id}")
 
@@ -143,6 +167,31 @@ def add_to(body: str, name: str, text: str) -> str:
 def names(value: str) -> list[str]:
     """The words of a list field (paths, depends_on): split at commas and spaces, without the marks around them."""
     return [] if value in (NONE, UNKNOWN) else [word.strip("`") for word in re.split(r"[,\s]+", value) if word.strip("`")]
+
+
+def plain_path(word: str) -> bool:
+    """A path as the overlap check can read it: from the repository's root, no `.`, `..` or empty part, no other marks."""
+    return bool(re.fullmatch(PATH, word)) and not any(part in ("", ".", "..") for part in word.rstrip("/").split("/"))
+
+
+def paths_fault(value: str) -> str:
+    """'' when a ticket's paths can be built on: at least one, each a plain path."""
+    words = names(value)
+    odd = [word for word in words if not plain_path(word)]
+    if not words or odd:
+        return ("its paths are files, folders or patterns of the repository, written from its root, with commas between them"
+                + (f": '{odd[0]}' is not one" if odd else ", and it names none"))
+    return ""
+
+
+def person(name: str) -> str:
+    """A builder's or reviewer's name without what does not make it another one: case, marks, a leading `the`."""
+    return re.sub(r"^the(?=.)", "", re.sub(r"[^a-z0-9]+", "", name.lower()))
+
+
+def earlier_builders(body: str) -> list[str]:
+    """Everyone the ticket's Log names as its builder at some time."""
+    return re.findall(r"assignee set to '([^']*)'", section(body, "Log"))
 
 
 def reach(spec: str) -> tuple[str, bool]:
@@ -171,9 +220,13 @@ def faults(rows: list[tuple[Path, dict]] | None = None) -> list[str]:
     old, out = migrated(), []
     open_folder, archive = folders()
     ids = [t.get("id", "") for _, t in rows]
+    for folder in (open_folder, archive):
+        for stray in sorted(folder.iterdir()) if folder.is_dir() else []:
+            if not re.fullmatch(FILE, stray.name):
+                out.append(f"{folder.name}/{stray.name}: not a ticket's file (TEAM-NUMBER-title.md). It is not read, and it does not belong there")
     for path, t in rows:
         name, no = path.name, out.append
-        if list(t) != FIELDS:
+        if not whole(t):
             no(f"{name}: its fields are not {', '.join(FIELDS)}")
             continue
         was_old = t["id"] in old
@@ -191,17 +244,28 @@ def faults(rows: list[tuple[Path, dict]] | None = None) -> list[str]:
             no(f"{name}: a ticket that is {t['status']} belongs in {'archive' if t['status'] in CLOSED else 'open'}/")
         if (t["status"] in HELD) != (t["resume"] in ORDER):
             no(f"{name}: resume names a state exactly while a ticket is blocked or deferred")
-        if t["assignee"] == t["reviewer"] and t["assignee"] not in (NONE, UNKNOWN):
+        if person(t["assignee"]) == person(t["reviewer"]) and t["assignee"] not in (NONE, UNKNOWN):
             no(f"{name}: {t['assignee']} is both its builder and its reviewer")
+        for field in ("seen", "tokens"):
+            if not re.fullmatch(NUMBER, t[field]) and not (was_old and t[field] == UNKNOWN):
+                no(f"{name}: {field} is not a number")
+        if not was_old and path.is_file():
+            missing = [heading for heading in SECTIONS if not re.search(rf"^## {re.escape(heading)}\n", body_of(path), re.M)]
+            if missing:
+                no(f"{name}: it has no section {', '.join(missing)}")
         state = t["resume"] if t["status"] in HELD and t["resume"] in ORDER else t["status"]
         past = ORDER.index(state) if state in ORDER else -1
         yes = re.fullmatch(YES, t["owner_yes"])
         if t["owner_yes"] not in (NONE, UNKNOWN) and not (yes and day(yes.group(1))):
             no(f"{name}: owner_yes is not a day and the owner's words")
+        elif yes and yes.group(1) > today():
+            no(f"{name}: owner_yes is dated {yes.group(1)}, after today")
         if t["needs_owner"] == "yes" and past >= ORDER.index("approved") and t["owner_yes"] == NONE:
             no(f"{name}: it needs the owner's yes and is {t['status']} without one")
         if past >= ORDER.index("implementing") and NONE in (t["assignee"], t["paths"]):
             no(f"{name}: it is {t['status']} without a builder or without its paths")
+        elif state in ("implementing", "testing") and paths_fault(t["paths"]):
+            no(f"{name}: it is {t['status']}, and {paths_fault(t['paths'])}")
         if past >= ORDER.index("testing") and t["tests"] == NONE:
             no(f"{name}: it is {t['status']} without its tests")
         if past >= ORDER.index("review") and t["reviewer"] == NONE:
@@ -209,7 +273,7 @@ def faults(rows: list[tuple[Path, dict]] | None = None) -> list[str]:
         for other in names(t["depends_on"]):
             if other not in ids:
                 no(f"{name}: it depends on {other}, which is not a ticket")
-    building = [(p, t) for p, t in rows if list(t) == FIELDS and t["status"] in ("implementing", "testing")]
+    building = [(p, t) for p, t in rows if whole(t) and t["status"] in ("implementing", "testing")]
     for index, (path, t) in enumerate(building):
         for _, other in building[index + 1:]:
             if in_common(t, other):
@@ -222,8 +286,8 @@ def file_all() -> None:
     """Moves each ticket to where its state says it lives: archive/ once complete or rejected, open/ otherwise."""
     open_folder, archive = folders()
     for path, t in tickets():
-        home = archive if t["status"] in CLOSED else open_folder
-        if path.parent != home:
+        home = archive if t.get("status") in CLOSED else open_folder
+        if whole(t) and t["status"] in STATES and path.parent != home:
             home.mkdir(exist_ok=True)
             path.rename(home / path.name)
 
@@ -238,7 +302,8 @@ def new(team: str, title: str, seen: int = 1, owner: bool = False, size: str = "
     if team not in TEAMS:
         raise No(f"'{team}' is not one of the teams: {', '.join(TEAMS)}")
     prefix = TEAMS[team]
-    number = 1 + max([int(t["id"].split("-")[1]) for _, t in tickets() if t["team"] == team], default=0)
+    taken = [re.match(rf"{prefix}-([0-9]+)-", path.name) for path, _ in tickets()]  # by the files' names: a damaged header hides no number
+    number = 1 + max([int(found.group(1)) for found in taken if found], default=0)
     slug = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:40].rstrip("-")
     open_folder, _ = folders()
     open_folder.mkdir(exist_ok=True)
@@ -268,11 +333,22 @@ def set_field(ticket_id: str, field: str, value: str, by: str = "the orchestrato
     path, t = find(ticket_id)
     if t["status"] in CLOSED and field != "tokens":
         raise No(f"{ticket_id} is {t['status']}: reopen it first (`move {ticket_id} discovered --why ...`)")
-    if field == "seen" and not value.strip().isdigit():
+    value, body = value.strip(), body_of(path)
+    if field == "seen" and not re.fullmatch(NUMBER, value):
         raise No("seen is a number: how many games or checks showed it")
-    was, t[field] = t[field], value.strip() or NONE
+    if field == "tokens" and not re.fullmatch(NUMBER, value):
+        raise No("tokens is a number: the weighted tokens the ticket's agents used")
+    if field == "paths" and paths_fault(value):
+        raise No(f"{ticket_id}: {paths_fault(value)}")
+    if field == "needs_owner" and (value not in ("yes", "no") or (t["needs_owner"] == "yes" and value == "no")):
+        raise No("needs_owner is yes or no, and a yes is not taken back here: the owner's word settles it (`yes ID DATE \"WORDS\"`)")
+    state = t["resume"] if t["status"] in HELD else t["status"]
+    if field == "assignee" and state in ("testing", "review"):
+        raise No(f"{ticket_id} is {t['status']}: its builder does not change now. Move it back to implementing first")
+    if field == "reviewer" and person(value) in {person(name) for name in earlier_builders(body)}:
+        raise No(f"{value} built {ticket_id} at some time (its Log says so) and cannot be its reviewer")
+    was, t[field] = t[field], value or NONE
     refuse_new_faults(ticket_id, t, path)
-    body = body_of(path)
     write(path, t, body if field in QUIET else add_to(body, "Log", log_line(by, f"{field} set to '{t[field]}' (it was '{was}').")))
 
 
@@ -316,6 +392,8 @@ def move(ticket_id: str, state: str, by: str = "the orchestrator", why: str = ""
     if state == "implementing":
         if NONE in (t["assignee"], t["paths"]) or UNKNOWN in (t["assignee"], t["paths"]):
             raise No(f"{ticket_id} has no builder or no paths (`set {ticket_id} assignee NAME`, `set {ticket_id} paths ...`)")
+        if paths_fault(t["paths"]):
+            raise No(f"{ticket_id}: {paths_fault(t['paths'])} (`set {ticket_id} paths ...`)")
         states = {u["id"]: u["status"] for _, u in rows}
         waits = [other for other in names(t["depends_on"]) if states.get(other) != "complete"]
         if waits:
@@ -328,9 +406,13 @@ def move(ticket_id: str, state: str, by: str = "the orchestrator", why: str = ""
     if state in ("review", "complete"):
         if t["reviewer"] in (NONE, UNKNOWN):
             raise No(f"{ticket_id} has no reviewer (`set {ticket_id} reviewer NAME`)")
-        if t["reviewer"] == t["assignee"]:
+        if person(t["reviewer"]) in {person(name) for name in [t["assignee"], *earlier_builders(body)]}:
             raise No(f"{t['reviewer']} built {ticket_id} and cannot be its reviewer")
     t["status"], t["resume"] = state, (was if state in HELD else NONE)
+    if was in CLOSED:  # opened again: the yes, the builder, the reviewer and the tests were those of the work that was closed
+        aside = "; ".join(f"{name} was '{t[name]}'" for name in ("owner_yes", "assignee", "reviewer", "tests") if t[name] != NONE)
+        why += f" Set aside with the closed work: {aside}." if aside else ""
+        t.update(owner_yes=NONE, assignee=NONE, reviewer=NONE, tests=NONE)
     refuse_new_faults(ticket_id, t, (folders()[1] if state in CLOSED else folders()[0]) / path.name)
     if state in CLOSED:
         body = add_to(body, "Decided", f"{today()}: {state}. {why}")
@@ -375,8 +457,10 @@ def proposals(path: Path) -> list[dict]:
             raise No(f"{where}: it has no {', '.join(missing)}")
         if (fields.get("owner_team", "art") not in OWNER_TEAMS or fields.get("priority", "normal") not in PRIORITIES
                 or fields.get("size", "small") not in SIZES or fields.get("needs_owner", "no") not in ("yes", "no")
-                or not fields.get("seen", "1").isdigit()):
+                or not re.fullmatch(NUMBER, fields.get("seen", "1"))):
             raise No(f"{where}: owner_team, priority, size, needs_owner or seen has a value the tool does not know")
+        if "paths" in fields and paths_fault(fields["paths"]):
+            raise No(f"{where}: {paths_fault(fields['paths'])}")
         out.append({"title": title, "fields": fields, "sections": sections, "by": who[0].strip()})
     if not out:
         raise No(f"{path.name} has no proposal: each one starts with a line `## Its title`")
@@ -384,55 +468,65 @@ def proposals(path: Path) -> list[dict]:
 
 
 def propose(path: Path) -> list[Path]:
-    """Files every proposal of one file, or none of them: a faulty or repeated proposal refuses the whole file."""
+    """Files every proposal of one file, or none of them: a faulty or repeated proposal refuses the whole file, and
+    whatever goes wrong while they are written takes back those already written."""
     wanted = proposals(path)
-    titles = {t["title"].strip().lower(): t["id"] for _, t in tickets()}
+    titles = {t["title"].strip().lower(): t["id"] for _, t in tickets() if whole(t)}
     seen_here = set()
     for proposal in wanted:
         key = proposal["title"].lower()
         if key in titles or key in seen_here:
             raise No(f"the proposal '{proposal['title']}' is already a ticket ({titles.get(key, 'earlier in this file')}): raise its `seen` instead")
         seen_here.add(key)
-    made = []
-    for proposal in wanted:
-        fields, sections = proposal["fields"], proposal["sections"]
-        more = {name: fields[name] for name in ("owner_team", "paths", "depends_on", "tests") if name in fields}
-        made.append(new(fields["team"], proposal["title"], int(fields.get("seen", 1)), fields.get("needs_owner") == "yes",
-                        fields.get("size", "small"), proposal["by"], fields["evidence"],
-                        priority=fields.get("priority", "normal"), state="proposed", more=more, sections=sections,
-                        log=log_line("the orchestrator", f"filed as proposed from {path.name}.") + "\n"))
-    wrong = faults()
-    if wrong:  # a proposal that depends on a ticket that is not there, and the like: take the batch back
+    made, before = [], faults()
+    try:
+        for proposal in wanted:
+            fields, sections = proposal["fields"], proposal["sections"]
+            more = {name: fields[name] for name in ("owner_team", "paths", "depends_on", "tests") if name in fields}
+            made.append(new(fields["team"], proposal["title"], int(fields.get("seen", 1)), fields.get("needs_owner") == "yes",
+                            fields.get("size", "small"), proposal["by"], fields["evidence"],
+                            priority=fields.get("priority", "normal"), state="proposed", more=more, sections=sections,
+                            log=log_line("the orchestrator", f"filed as proposed from {path.name}.") + "\n"))
+        wrong = [fault for fault in faults() if fault not in before]
+        if wrong:  # a proposal that depends on a ticket that is not there, and the like
+            raise No(wrong[0])
+    except BaseException:  # all of them or none: take back what was written
         for made_path in made:
-            made_path.unlink()
-        raise No(wrong[0])
+            made_path.unlink(missing_ok=True)
+        raise
     return made
 
 
-def board() -> None:
+def board() -> list[str]:
+    """Writes BOARD.md from the tickets as they are and returns what is wrong with them. A ticket whose header cannot
+    be read is named above the tables and is in none of them."""
     file_all()
     wrong = faults()
-    if wrong:
-        raise No("\n".join(wrong))
-    rows = tickets()
+    rows = [(p, t) for p, t in tickets() if whole(t) and t["status"] in STATES]
+    damaged = [p.name for p, t in tickets() if not (whole(t) and t["status"] in STATES)]
     rank = {name: index for index, name in enumerate([*PRIORITIES, UNKNOWN])}
+    cell = lambda text: text.replace("|", "\\|")  # noqa: E731
+    order = lambda row: (rank.get(row[1]["priority"], len(rank)), -int(row[1]["seen"]) if re.fullmatch(NUMBER, row[1]["seen"]) else 0, row[1]["id"])  # noqa: E731
     out = ["# Board", "", "Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the "
            "owner's yes; a day beside it says the yes is recorded.", ""]
+    if damaged:
+        out += [f"**Not on the board, because their headers cannot be read: {', '.join(damaged)}.** `python3 agents/tickets/ticket.py check` says what is wrong.", ""]
     for state in BOARD:
         mine = [(p, t) for p, t in rows if t["status"] == state]
         if not mine:
             continue
         out += [f"## {state.capitalize()} ({len(mine)})", "", "| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |",
                 "|---|---|---|---|---|---|---|---|---|---|"]
-        for path, t in sorted(mine, key=lambda row: (rank[row[1]["priority"]], -int(row[1]["seen"]), row[1]["id"])):
+        for path, t in sorted(mine, key=order):
             yes = re.fullmatch(YES, t["owner_yes"])
             owner = ("**yes**" + (f" {yes.group(1)}" if yes else "")) if t["needs_owner"] == "yes" else ""
-            who = lambda name: "" if t[name] in (NONE, UNKNOWN) else t[name]  # noqa: E731
-            out.append(f"| [{t['id']}]({path.relative_to(HERE).as_posix()}) | {t['team']} | {t['owner_team']} | {t['title']} | "
+            who = lambda name: "" if t[name] in (NONE, UNKNOWN) else cell(t[name])  # noqa: E731
+            out.append(f"| [{t['id']}]({path.relative_to(HERE).as_posix()}) | {t['team']} | {t['owner_team']} | {cell(t['title'])} | "
                        f"{'' if t['priority'] == UNKNOWN else t['priority']} | {t['seen']} | {t['size']} | {owner} | {who('assignee')} | {who('reviewer')} |")
         out.append("")
     (HERE / "BOARD.md").write_text("\n".join(out))
     print(f"{len(rows)} tickets: " + ", ".join(f"{sum(t['status'] == s for _, t in rows)} {s}" for s in BOARD))
+    return wrong
 
 
 def main_checkout() -> bool:
@@ -477,6 +571,7 @@ def main(arguments: list[str] | None = None) -> int:
     commands.add_parser("check")
     commands.add_parser("board")
     a = parser.parse_args(arguments)
+    lock = None
     try:
         if a.command == "check":
             wrong = faults()
@@ -484,8 +579,15 @@ def main(arguments: list[str] | None = None) -> int:
             return 1 if wrong else 0
         if not main_checkout():
             raise No("this is a linked worktree: tickets are written in the main checkout only, by the orchestrator")
-        lock = os.open(HERE, os.O_RDONLY)
-        fcntl.flock(lock, fcntl.LOCK_EX)  # one writer at a time: two would give out one number
+        lock, deadline = os.open(HERE, os.O_RDONLY), time.monotonic() + LOCK_SECONDS
+        while True:  # one writer at a time: two would give out one number
+            try:
+                fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                break
+            except BlockingIOError:
+                if time.monotonic() > deadline:
+                    raise No(f"another ticket command has been writing for {LOCK_SECONDS} seconds") from None
+                time.sleep(0.05)
         if a.command == "new":
             print(new(a.team, a.title, a.seen, a.owner, a.size, a.by, a.evidence, priority=a.priority).relative_to(HERE.parent.parent))
         elif a.command == "propose":
@@ -499,10 +601,18 @@ def main(arguments: list[str] | None = None) -> int:
             move(a.id, a.state, a.by, a.why)
         elif a.command == "log":
             log(a.id, a.text, a.by)
-        board()
+        wrong = board()
+        if wrong and a.command == "board":
+            print("\n".join(wrong), file=sys.stderr)
+            return 1
+        if wrong:  # the change did not add them (it would have been refused): they were there before
+            print(f"done. The tickets have {len(wrong)} faults that were there before:\n" + "\n".join(wrong), file=sys.stderr)
     except No as why:
         print(f"refused: {why}", file=sys.stderr)
         return 1
+    finally:
+        if lock is not None:
+            os.close(lock)
     return 0
 
 

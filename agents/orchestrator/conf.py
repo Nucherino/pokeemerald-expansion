@@ -22,6 +22,9 @@ KEY = re.compile(r"""("(?:[^"\\]|\\.)*"|'(?:[^']|'')*'|[A-Za-z0-9_./*-][^:#'"]*?
 PLAIN = re.compile(r"(?:[A-Za-z]|[./]+[A-Za-z])[A-Za-z0-9_./ *-]*")  # a text or a key that needs no quotes
 OTHER_MEANING = re.compile(r"(?i)(yes|no|on|off|y|n|true|false|null|\.inf|\.nan)$")  # what YAML readers turn into something else
 DEPTH = 40  # levels of indentation; nothing real comes near
+# Control characters (a tab has its own message), the no-break space and the line and paragraph marks: readers of YAML
+# do not agree on which of these end a line or count as a space, so a file with one is not read at all.
+ODD = re.compile("[\x00-\x08\x0b-\x1f\x7f-\xa0\u2028\u2029\ufeff]")
 
 
 class ConfError(ValueError):
@@ -139,6 +142,8 @@ def loads(text: str, name: str = "text"):
 
 
 def read_all(text: str, name: str):
+    if odd := ODD.search(text):  # what one reader takes for a line's end or a space and another does not
+        raise ConfError(f"{name}, line {text.count(chr(10), 0, odd.start()) + 1}: a character that is not plain text (U+{ord(odd[0]):04X})")
     lines = lines_of(text, name)
     if not lines:
         return {}

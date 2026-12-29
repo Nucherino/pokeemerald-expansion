@@ -90,7 +90,7 @@ checks:
   smoke:
     tier: play
     kind: smoke
-    command: [uv, run, tests/play/smoke.py]
+    command: [uv, run, tests/play/smoke.py, "-j", "4"]
     pass: "[0-9]+/[0-9]+ passed"
     equal: "([0-9]+)/([0-9]+) passed"
     fail: "FAIL"

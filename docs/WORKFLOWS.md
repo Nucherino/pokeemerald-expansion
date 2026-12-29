@@ -269,43 +269,66 @@ Players cost tokens: **never start one without the owner's word.**
 What one machine may run at once, what the eighteen cloud slots are for, and how long a job may wait or take is in
 `agents/config/resources.yaml`: 18 slots, two of them never taken by simulation, at most two for approved idle
 simulator work (not allowed yet: no list of such work and no spending are approved), four emulators a machine,
-and for each kind of job its emulators, its groups of run folders, its minutes and its retries. The file starts
-nothing.
+and for each kind of job its emulators, its groups of run folders, its minutes, its retries and the commands it
+may run. The scripts keep to all of those but `cores`, which is a note for whoever plans. The file starts nothing.
 
 | Command | What it does |
 |---|---|
 | `python3 agents/orchestrator/locks.py status` | what holds what on this machine, and emulators that no lock accounts for |
 | `python3 agents/orchestrator/locks.py run --job ID --kind KIND -- COMMAND ...` | takes the kind's locks, runs the command, frees them |
-| `python3 agents/orchestrator/locks.py busy` | one line if an emulator plays this checkout's ROM (the build asks this) |
+| `python3 agents/orchestrator/locks.py busy` | one line if something plays this checkout's ROM (the build asks this) |
 
 - Two jobs of one group of run folders never run at once in one checkout (the story check, the harness check and
   the double-KO check share `story-TYPE`; the simulator has `sim-N`). Emulators are counted for the whole machine,
-  worktrees included.
+  worktrees included: each job with the number its kind says, not with what its command really starts.
 - A job that cannot have its locks waits ten minutes (`locks.wait_minutes`, or `--wait`), then fails with the
-  state `lock-timeout` and exit code 75; one line in `failures.jsonl` beside the locks says what held them. It is
+  state `lock-timeout` and exit code 74; one line in `failures.jsonl` beside the locks says what held them. It is
   not tried again by itself.
-- A command that runs longer than its kind's minutes is stopped, with what it started: state `timed-out`, code 76.
-- A lock whose holder is gone is taken over, and the taker says so. The locks are in `~/.cache/monotype-locks`
-  (or where `MONOTYPE_LOCKS` says), outside every checkout.
+- A job that lasts longer than its kind's minutes is stopped: state `timed-out`, code 76. Stopped are the
+  command's own session and the programs its kind names as `detached`; a program the command started in yet
+  another session, which the settings do not name, is not seen.
+- A players job is not over when its command returns: the launcher returns at once and the games go on. The job
+  keeps its locks, its slot and its limit until none of the kind's `detached` programs (the launcher, the players,
+  the interviews, the keeper) runs in the checkout.
+- `run` asked to stop (SIGTERM, SIGHUP, Ctrl-C) stops its command and frees its locks. `run` killed outright
+  leaves the command running and the lock held; once the job's limit is past, the next job that asks for locks
+  stops what is left and says so. A lock whose holder is gone altogether is taken over, and the taker says so.
+- The locks are in `~/.cache/monotype-locks` (or where `MONOTYPE_LOCKS` says), outside every checkout. A holders
+  file that cannot be read stops every job until it is put right; a deleted one reads as "nothing is held".
 - The queue: `python3 agents/orchestrator/scheduler.py status`, `… add PLAN.json`, `… plan --dry-run`, `… plan`,
   `… event started|heartbeat|done|failed|slot-lost --job ID`, `… replay FILE`. It decides and records; it starts
   nothing and does not run by itself: `plan` prints orders (START on a slot, RUN HERE, HELD with the reason, WAITS,
-  LOOK, STOP, TICKET), and the orchestrator's session carries them out. No session of the orchestrator awake: no
-  plan, and nothing noticed. The order is the settings' `priorities`; simulation never takes the two test slots;
-  a job for the pool, with model sessions, or of the simulator is held without the owner's dated yes, and one that
-  costs tokens also without the recorded spending approval (today: none, so every such job is held); the same key
-  is not queued twice; a retired profile is refused; a command must start, word for word, as one of its kind's.
+  LOOK, STOP, TICKET, INVALID), and the orchestrator's session carries them out. No session of the orchestrator
+  awake: no plan, and nothing noticed. What it keeps to, checked when a job is added and again at every plan and
+  every start, so that an entry changed by hand gains nothing:
+  - the order is the settings' `priorities`; simulation never takes the two test slots; on this machine one queued
+    job runs at a time, in that order;
+  - a job that does not run here, has model sessions, or is of the simulator is held without the owner's dated
+    yes, and one that does not run here or has model sessions also without the recorded spending approval (today:
+    none, so every such job is held). A yes in the queue is the orchestrator's record of the owner's words; the
+    script cannot know who said them;
+  - the same work is not queued twice (the same key, or the same kind, command, commit and ROM) unless the job
+    says it is a repeat on purpose; a retired profile is refused. The key is the planner's name for the work
+    (a simulator share: its experiment hash and lines, as `sim.py` prints them); the script does not compute it;
+  - a command must start, word for word, as one of its kind's, and every word after that must fit that command's
+    pattern: no other goal, option, variable or folder, and no more emulators (`-j`) than its kind is counted with;
+  - a pool job's slot is free again only when the orchestrator says its session has been ended, however the job
+    ended; an entry that is not whole is reported as INVALID and never planned.
+
   `python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json` plays a made-up day
   with a made-up clock: a slot lost twice, a run that takes too long, a second failure that asks for a ticket.
 - A job runs on a machine through `python3 agents/orchestrator/run_job.py ID --here` (the orchestrator's machine,
   this checkout's queue) or `… ID --slot N` (a pool machine, the queue as `dev` has it): it refuses a job that is
-  not the queue's, is held, is of another commit or another ROM, or has a command its kind may not run; then it
-  takes the locks, runs the tool unchanged and writes the job's record. A pool machine's brief is
-  `agents/orchestrator/WORKER.md`. No pool machine has run a job yet: that is the validation round's first step.
+  not the queue's, is not whole, is held, is of another commit or another ROM; then it takes the locks, runs the
+  tool unchanged and writes the job's record. A pool machine's brief is `agents/orchestrator/WORKER.md`. No pool
+  machine has run a job yet, and no players job has been run this way: a full game lasts longer than the two
+  hours a cloud session's background command may last, and how a machine keeps `run_job.py` alive that long is
+  not settled. That is the validation round's first step.
 - `python3 agents/orchestrator/scheduler.py authorize ID --branch B --date D --words "..." --expires E NAME=value ...`
   writes a play job for `fleet.sh play JOB=ID` ("Players") into `agents/orchestrator/authorized_jobs.json`, of
   this checkout's commit and ROM, checked as the play line will check it. It refuses without the recorded
-  spending approval. The tool cannot know the owner said the words: the orchestrator answers for that.
+  spending approval, and so does the play line itself, which reads that approval from `dev` on GitHub. The tool
+  cannot know the owner said the words: the orchestrator answers for that.
 - The tools themselves take no lock when run by hand; their emulators are still seen and counted, and a job
   started through `run` waits for them. Nothing here stops a person or an agent from starting a tool beside a job.
 
