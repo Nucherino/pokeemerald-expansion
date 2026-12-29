@@ -3,7 +3,7 @@ id: TLS-104
 team: tools
 owner_team: engineering
 title: Which checks a change needs, run before a push, with a record per check
-status: approved
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -14,9 +14,9 @@ found_by: the owner
 evidence: the owner's instructions after the phase 1 report (Dec 29); agents/results/architecture-audit.md, sections 11, 13, 15
 depends_on: -
 paths: `agents/config/test-routing.yaml`, `agents/orchestrator/pre_push.py`, `agents/orchestrator/tests/`, `.githooks/`, `agents/results/checks/`, `tests/evidence_check.py` (the new folder may grow), `docs/WORKFLOWS.md`, `tests/README.md`
-assignee: unknown
-reviewer: unknown
-tests: unknown
+assignee: orchestrator
+reviewer: code-reviewer
+tests: agents/orchestrator/tests/test_pre_push.py (18 tests: the real routing table on fifteen made-up changes, the judging of output, and a made-up repository with the real script, the real hook and a made-up origin); pre_push.py --list on this phase's change; tests/docs_check.py
 tokens: 0
 ---
 
@@ -40,3 +40,10 @@ The audit's step 4.1: the table of checks by path is prose; nothing runs the che
 - 2026-12-29, the orchestrator: discovered to analyzed.
 - 2026-12-29, the orchestrator: analyzed to proposed.
 - 2026-12-29, the orchestrator: proposed to approved.
+- 2026-12-29, the orchestrator: assignee set to 'orchestrator' (it was 'unknown').
+- 2026-12-29, the orchestrator: approved to implementing.
+- 2026-12-29, the orchestrator: tests set to 'agents/orchestrator/tests/test_pre_push.py (18 tests: the real routing table on fifteen made-up changes, the judging of output, and a made-up repository with the real script, the real hook and a made-up origin); pre_push.py --list on this phase's change; tests/docs_check.py' (it was 'unknown').
+- 2026-12-29, the orchestrator: implementing to testing.
+- 2026-12-29, the orchestrator: reviewer set to 'code-reviewer' (it was 'unknown').
+- 2026-12-29, orchestrator: built it: agents/config/test-routing.yaml (19 checks in three tiers, 21 rules, three checks for every change, every check for a path no rule names, master closed to pushes until the owner opens it); agents/orchestrator/pre_push.py (--list, run with one record per check, --skip by a second party, --gate); .githooks/pre-push (dev and master: a fast-forward, a passing record for every needed check in the pushed commit; no push to master, no deletion). A kind of job for the build that holds every group of run folders. Installed in the orchestrator's checkout. Said in the documents: this is a hook on the pushing machine, not GitHub's protection; --no-verify, a checkout without the hook or a record written by hand get past it.
+- 2026-12-29, the orchestrator: testing to review.

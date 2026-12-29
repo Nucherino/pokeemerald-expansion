@@ -1,0 +1,217 @@
+# Which checks a change needs, by the paths it touches. Read by agents/orchestrator/pre_push.py, which lists them
+# (--list), runs them, and writes one record per check under agents/results/checks/COMMIT/.
+# Every rule whose paths match a changed path adds its checks. A changed path that no rule names gets every check:
+# an unknown path never gets fewer tests. The prose of this table is docs/WORKFLOWS.md, "Which checks for which change".
+as_of: "2026-12-29"
+master:
+  pushes_allowed: false
+  why: "the owner, Dec 29: no push to master before GitHub Actions and the branch protections are verified"
+# Who may decide that one check is left out for one commit (pre_push.py --skip): never the one who built the change.
+second_parties: [owner, code-reviewer, qa-release]
+# The order checks run in. A tier with a failure stops the run: the tiers after it are not run and have no record.
+tiers: [quick, build, play]
+# kind: the kind of job in agents/config/resources.yaml whose locks and time limit the check runs under.
+# pass: a line a passing run prints; without it a run that ends with exit code 0 is still a failure.
+# fail: a line no passing run prints. equal: two numbers in one line that must be the same (12/12 passed).
+# needs_rom: it plays or reads the built ROM, so the ROM is built from this commit first (the check named build).
+checks:
+  docs:
+    tier: quick
+    kind: script-check
+    command: [python3, tests/docs_check.py]
+    pass: "[0-9]+ documents checked, 0 missing paths, 0 stale commands"
+  evidence:
+    tier: quick
+    kind: script-check
+    command: [python3, tests/evidence_check.py]
+    pass: ": 0 changed or missing"
+  tickets:
+    tier: quick
+    kind: script-check
+    command: [python3, agents/tickets/ticket.py, check]
+    pass: "[0-9]+ tickets, 0 faults"
+  config:
+    tier: quick
+    kind: script-check
+    command: [python3, agents/orchestrator/check_config.py]
+    pass: "against the role files, the launchers and agents/teams/README.md: 0 faults"
+    fail: ": [1-9][0-9]* faults"
+  orchestrator-tests:
+    tier: quick
+    kind: script-check
+    command: [python3, "-m", unittest, discover, "-s", agents/orchestrator/tests]
+    pass: "^OK( [(]skipped=[0-9]+[)])?$"
+    fail: "^FAILED [(]"
+  tools:
+    tier: quick
+    kind: script-check
+    command: [python3, tests/tools_check.py]
+    pass: "^OK( [(]skipped=[0-9]+[)])?$"
+    fail: "^FAILED [(]"
+  sets:
+    tier: quick
+    kind: script-check
+    command: [python3, agents/sim/check_sets.py]
+    pass: "guard rails: 0 failures"
+  sim-tests:
+    tier: quick
+    kind: script-check
+    command: [python3, "-m", unittest, discover, "-s", agents/sim/tests]
+    pass: "^OK( [(]skipped=[0-9]+[)])?$"
+    fail: "^FAILED [(]"
+  calibration-tests:
+    tier: quick
+    kind: script-check
+    command: [python3, "-m", unittest, discover, "-s", agents/sim/calibration/tests]
+    pass: "^OK( [(]skipped=[0-9]+[)])?$"
+    fail: "^FAILED [(]"
+  calibration-check:
+    tier: quick
+    kind: script-check
+    command: [python3, agents/sim/calibration/check.py]
+    pass: "[0-9]+ report folders checked, 0 faults"
+  build:
+    tier: build
+    kind: build
+    command: [make, "-j4"]
+    pass: "gbafix pokeemerald.gba|Nothing to be done|is up to date"
+  unit-tests:
+    tier: build
+    kind: unit-tests
+    command: [make, check, "-j4"]
+    pass: "^- Tests PASSED: +[1-9][0-9]*"
+    fail: "^- Tests FAILED: +[1-9]|EXPECTED_FAIL_PASSING"
+  palettes:
+    tier: build
+    kind: script-check
+    command: [python3, app/dev_scripts/monotype_rich_palettes.py, "--check"]
+    pass: "[0-9]+ built palettes compared"
+    needs_rom: true
+  smoke:
+    tier: play
+    kind: smoke
+    command: [uv, run, tests/play/smoke.py]
+    pass: "[0-9]+/[0-9]+ passed"
+    equal: "([0-9]+)/([0-9]+) passed"
+    fail: "FAIL"
+    needs_rom: true
+  server:
+    tier: play
+    kind: play-checks
+    command: [uv, run, tests/play/check_server.py]
+    pass: "^all checks passed$"
+    needs_rom: true
+  play-tools:
+    tier: play
+    kind: play-checks
+    command: [uv, run, tests/play/check_play.py]
+    pass: "^ok: "
+    fail: "^FAIL"
+    needs_rom: true
+  harness:
+    tier: play
+    kind: story-check
+    command: [uv, run, tests/play/check_harness.py]
+    pass: "^ok: path, untilany, watch"
+    needs_rom: true
+  double-ko:
+    tier: play
+    kind: story-check
+    command: [uv, run, tests/play/check_double_ko.py]
+    pass: "^ok: the battle went on after the knock-out"
+    fail: "^FAIL"
+    needs_rom: true
+  story:
+    tier: play
+    kind: story-check
+    command: [uv, run, tests/play/story_check.py, "-j", "4"]
+    pass: "[0-9]+/[0-9]+ types clean"
+    equal: "([0-9]+)/([0-9]+) types clean"
+    fail: "FAIL"
+    needs_rom: true
+# Run for every change, whatever it touches: they take seconds and read the whole repository.
+always: [docs, evidence, tickets]
+rules:
+  - paths: ["app/**", Makefile]
+    except: ["app/**/*.md"]
+    checks: [unit-tests, smoke]
+    why: "what the game is built from"
+  - paths: ["app/data/**", "app/src/monotype/**", "app/include/monotype*", "app/dev_scripts/**"]
+    checks: [story]
+    why: "dialogue, scenes and map scripts, and the scripts that write them"
+  - paths: ["app/src/battle*", "app/src/monotype/**", "app/data/battle_*", "app/include/battle*"]
+    checks: [double-ko]
+    why: "the battle's turns, its menus and the knock-out animations"
+  - paths: ["app/src/data/**", "app/src/monotype/data/**", "app/include/constants/**", "app/include/config/**"]
+    checks: [sets]
+    why: "teams, moves, stats and levels"
+  - paths: ["app/graphics/**", "app/dev_scripts/monotype_rich_palettes.py", "app/src/data/graphics/**", "app/src/data/pokemon_graphics/**"]
+    checks: [palettes]
+    why: "the Pokémon's colours, pictures and palettes"
+  - paths: ["agents/mcp/**"]
+    checks: [play-tools, server, tools, smoke]
+    why: "the emulator server and the players' tools"
+  - paths: [agents/mcp/harness.lua]
+    checks: [harness]
+    why: "the script inside the emulator"
+  - paths:
+      - "agents/players/**"
+      - "agents/teams/**"
+      - agents/sim/check_sets.py
+      - tests/tools_check.py
+      - tests/docs_check.py
+      - tests/evidence_check.py
+      - tests/play/screens.py
+      - tests/play/lag_survey.py
+      - tests/play/anim_sheet.py
+      - tests/play/story_check.py
+    checks: [tools]
+    why: "tools that have their tests in tests/tools_check.py"
+  - paths:
+      - ".claude/**"
+      - "agents/config/**"
+      - "agents/orchestrator/**"
+      - "agents/tickets/**"
+      - agents/teams/README.md
+      - agents/players/batch.sh
+      - agents/players/playthrough.py
+      - agents/players/interview.py
+      - ".githooks/**"
+    checks: [config, orchestrator-tests]
+    why: "roles, seats, settings, tickets and the orchestrator's scripts"
+  - paths: ["agents/sim/**"]
+    checks: [sim-tests, sets, tools, calibration-tests, calibration-check]
+    why: "the simulator and the scripts that read its results"
+  - paths: ["agents/results/calibration*/**"]
+    checks: [calibration-check]
+    why: "the committed calibration reports"
+  - paths: ["tests/unit/**"]
+    checks: [unit-tests]
+    why: "the tests inside the game"
+  - paths: [tests/play/smoke.py]
+    checks: [smoke]
+    why: "the check itself"
+  - paths: [tests/play/story_check.py]
+    checks: [story]
+    why: "the check itself"
+  - paths: [tests/play/check_play.py]
+    checks: [play-tools]
+    why: "the check itself"
+  - paths: [tests/play/check_server.py]
+    checks: [server]
+    why: "the check itself"
+  - paths: [tests/play/check_harness.py]
+    checks: [harness]
+    why: "the check itself"
+  - paths: [tests/play/check_double_ko.py]
+    checks: [double-ko]
+    why: "the check itself"
+  - paths: ["docs/**", "**/*.md", "*.md", "agents/results/**", "agents/saved_runs/**", ".gitignore", ".gitattributes"]
+    checks: []
+    why: "documents and stored results: the checks run for every change read them"
+  - paths: [".github/**"]
+    checks: []
+    why: "the workflow runs on GitHub's machines; no check here can run it, so a change to it is proven only by a run there"
+  - paths: ["showcase/**"]
+    checks: []
+    why: "the showcase's page has no check of its own; it is looked at before it is updated"

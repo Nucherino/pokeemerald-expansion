@@ -8,6 +8,7 @@ Run everything from the repository's root. Machines differ: the cloud container 
 - Cloud sessions: the environment's setup script installs the compiler, Xvfb and mGBA and builds the ROM
   (`agents/mcp/cloud_setup.sh` is a copy of it). No screen is needed: the emulator server starts a hidden display.
 - If the ROM or `agents/mcp/mgba/` is missing: `make -j4`, then `bash agents/mcp/setup.sh`.
+- The push hook, once per checkout: `git config core.hooksPath .githooks` ("Which checks for which change").
 - A new machine has no players' games: `uv run agents/players/backup.py restore`.
 - The base project's install guide: `docs/expansion/INSTALL.md`.
 
@@ -29,6 +30,23 @@ After every build on the owner's PC, look at `git status`: its faulty RAM has cu
 (`app/src/data/heal_locations.json`, once). `git checkout` the file and build again.
 
 ## Which checks for which change
+
+The table below as a file a script reads: `agents/config/test-routing.yaml`. `python3 agents/orchestrator/pre_push.py --list`
+names the checks the change from `origin/dev` to here needs and the path that asked for each; without `--list` it
+runs them, in the order quick, build, play (the ROM is built first when a check plays it; a tier with a failure
+stops the run), each under its kind's locks ("Jobs and locks"), and writes one record per check into
+`agents/results/checks/<commit>/`. The tree must be committed first; the records are committed after, and pushed
+with the change. A changed path that no rule names gets every check. A check has passed only with exit code 0, the
+line a passing run prints, and none of the lines a fault prints; a check that did not run has no record, and no
+record is never a pass. `--skip NAME --by WHO --why "..."` leaves one check out for one commit, and counts only
+with the name of a second party (the owner, the reviewer, QA), never the one who built the change; the script
+cannot know who typed the name.
+
+Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same script (`--gate`): the push must be
+a fast-forward, every needed check must have a passing record in the pushed commit, and `master` takes no push
+while `master.pushes_allowed` in the routing file is false (it is: the owner, Dec 29). Install it once per
+checkout: `git config core.hooksPath .githooks`. This is a hook on the machine that pushes. It is not GitHub's
+branch protection: `git push --no-verify`, a checkout without the hook, or a record written by hand get past it.
 
 | Changed | Run |
 |---|---|

@@ -144,6 +144,16 @@ job_kinds:
     retries: 0
     needs_model: true
     commands: []
+  build:
+    priority: blocking-test
+    emulators: 0
+    cores: 4
+    groups: [story, sim, smoke, play-checks, players, pictures]   # no job that plays this checkout's ROM beside a build
+    minutes: 30
+    retries: 1
+    needs_model: false
+    commands:
+      - [make, "-j4"]
   script-check:
     priority: blocking-test
     emulators: 0                  # the checks that start no emulator

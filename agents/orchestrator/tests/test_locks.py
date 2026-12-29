@@ -50,6 +50,9 @@ class Machine(unittest.TestCase):
         self.before = os.environ.get("MONOTYPE_LOCKS")
         os.environ["MONOTYPE_LOCKS"] = str(self.root / "locks")
         self.addCleanup(lambda: os.environ.pop("MONOTYPE_LOCKS") if self.before is None else os.environ.update(MONOTYPE_LOCKS=self.before))
+        real = locks.emulators  # a real emulator on this machine (a check that plays the ROM) is not part of the made-up one
+        locks.emulators = lambda: [found for found in real() if any(str(self.root) in word for word in found[2])]
+        self.addCleanup(setattr, locks, "emulators", real)
         self.clock = Clock()
         self.said: list[str] = []
         self.started: list[subprocess.Popen] = []
@@ -220,9 +223,9 @@ class Run(Machine):
     def test_the_commands_exit_code_and_the_lock_while_it_runs(self) -> None:
         seen = self.one / "seen.txt"
         look = f"import subprocess, sys; open({str(seen)!r}, 'w').write(subprocess.run([sys.executable, 'agents/orchestrator/locks.py', 'status'], capture_output=True, text=True).stdout); sys.exit(7)"
-        done = self.run_job("--job", "r6-sim-fire", "--kind", "sim-share", "--", sys.executable, "-c", look)
+        done = self.run_job("--job", "r6-tools", "--kind", "script-check", "--", sys.executable, "-c", look)  # a kind without emulators: real ones do not matter
         self.assertEqual((done.returncode, done.stderr), (7, ""))
-        self.assertRegex(seen.read_text(), r"r6-sim-fire \(sim-share\): the run folders of sim, 4 emulators, in .*/one, since .*: running\n1 jobs hold locks; 4 of 4 emulators in use")
+        self.assertRegex(seen.read_text(), r"r6-tools \(script-check\): .*, in .*/one, since .*: running\n1 jobs hold locks; ")
         self.assertEqual(self.locks().read(), [])  # freed when the command ended
 
     def test_a_job_that_cannot_have_its_locks_ends_with_the_named_state(self) -> None:
@@ -236,17 +239,17 @@ class Run(Machine):
     def test_a_command_that_runs_too_long_is_stopped_with_what_it_started(self) -> None:
         settings = self.one / "agents/config/resources.yaml"
         text = settings.read_text()
-        self.assertEqual(text.count("    groups: [pictures]\n    minutes: 30\n"), 1)
-        settings.write_text(text.replace("    groups: [pictures]\n    minutes: 30\n", "    groups: [pictures]\n    minutes: 0\n"))
+        self.assertEqual(text.count("    groups: []\n    minutes: 60\n"), 1)  # the kind research, which takes no emulator
+        settings.write_text(text.replace("    groups: []\n    minutes: 60\n", "    groups: []\n    minutes: 0\n"))
         child = self.one / "child.pid"
         spawn = (f"import subprocess, sys, time; p = subprocess.Popen([sys.executable, '-c', 'import time; time.sleep(60)']); "
                  f"open({str(child)!r}, 'w').write(str(p.pid)); time.sleep(60)")
         script = self.one / "long.py"
         script.write_text(f"import time\nexec({spawn!r})\n")
-        done = self.run_job("--job", "sheets", "--kind", "picture-sheets", "--", sys.executable, "-c",
+        done = self.run_job("--job", "sheets", "--kind", "research", "--", sys.executable, "-c",
                             f"import subprocess, sys, time\nsubprocess.Popen([sys.executable, {str(script)!r}])\ntime.sleep(1.5)\ntime.sleep(60)")
         self.assertEqual(done.returncode, locks.TIMED_OUT)
-        self.assertIn("timed-out: the job sheets ran longer than the 0 minutes a picture-sheets may take; it is stopped", done.stderr)
+        self.assertIn("timed-out: the job sheets ran longer than the 0 minutes a research may take; it is stopped", done.stderr)
         self.assertEqual(self.locks().read(), [])
         self.assertEqual([f["state"] for f in self.failures()], ["timed-out"])
 

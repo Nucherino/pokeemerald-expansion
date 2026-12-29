@@ -27,4 +27,8 @@
 All but `check_save.py` start with `uv run`, for example `uv run tests/play/smoke.py`. They need the built ROM (`make -j4`) and
 mGBA (`bash agents/mcp/setup.sh`, once). **Never rebuild the ROM while one of them runs**: the emulators load it.
 
-Which checks a change needs: [`docs/WORKFLOWS.md`](../docs/WORKFLOWS.md), "Which checks for which change".
+Which checks a change needs: [`docs/WORKFLOWS.md`](../docs/WORKFLOWS.md), "Which checks for which change". As a file a
+script reads: `agents/config/test-routing.yaml`; `python3 agents/orchestrator/pre_push.py --list` names the checks for
+the change at hand, and without `--list` it runs them and keeps a record of each in `agents/results/checks/<commit>/`.
+The orchestrator's own scripts have their tests in `agents/orchestrator/tests/`
+(`python3 -m unittest discover -s agents/orchestrator/tests`).

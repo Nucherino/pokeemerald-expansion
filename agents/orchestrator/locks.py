@@ -241,9 +241,10 @@ def busy(checkout: Path = REPO) -> str:
     return ""
 
 
-def run(job: str, kind_name: str, command: list[str], wait_minutes: float | None = None, root: Path = REPO) -> int:
+def run(job: str, kind_name: str, command: list[str], wait_minutes: float | None = None, root: Path = REPO, output=None) -> int:
     """Takes the locks, runs the command in a session of its own, frees the locks. The command's exit code, or
-    LOCK_TIMEOUT, or TIMED_OUT when it ran longer than its kind allows (it is stopped, with all it started)."""
+    LOCK_TIMEOUT, or TIMED_OUT when it ran longer than its kind allows (it is stopped, with all it started).
+    `output`: an open file that gets what the command prints, instead of this process's own output."""
     locks = Locks(root)
     try:
         locks.acquire(job, kind_name, root, None if wait_minutes is None else wait_minutes * 60, say=lambda line: print(line, file=sys.stderr))
@@ -256,7 +257,7 @@ def run(job: str, kind_name: str, command: list[str], wait_minutes: float | None
     limit = locks.settings["job_kinds"][kind_name]["minutes"] * 60
     child = None
     try:
-        child = subprocess.Popen(command, cwd=root, start_new_session=True)
+        child = subprocess.Popen(command, cwd=root, start_new_session=True, stdout=output, stderr=subprocess.STDOUT if output else None)
         locks.bind(job, child.pid)
         try:
             return child.wait(timeout=limit)
