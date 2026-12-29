@@ -2,6 +2,16 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
+## Approved (5)
+
+| Ticket | Team | Title | Seen | Size | Owner |
+|---|---|---|---|---|---|
+| [DOC-004](DOC-004-briefs-and-guides-that-still-contradict.md) | docs | Briefs and guides that still contradict the code or each other (K1, K3, K4, K7, K8, K13) | 1 | normal |  |
+| [TLS-090](TLS-090-starting-an-emulator-deletes-a-run-folde.md) | tools | Starting an emulator deletes a run folder that another emulator is still using | 1 | normal |  |
+| [TLS-091](TLS-091-two-checks-more-commands-that-documents.md) | tools | Two checks more: commands that documents name exist; stored evidence and the simulator's hashed files are unchanged | 1 | normal |  |
+| [TLS-092](TLS-092-role-files-no-agent-but-the-orchestrator.md) | tools | Role files: no agent but the orchestrator starts sessions or scheduled tasks; who sets a ticket's status; who starts inspectors | 1 | normal |  |
+| [TLS-093](TLS-093-tokens-per-agent-and-ticket-are-typed-in.md) | tools | Tokens per agent and ticket are typed in by hand or missing: read them from the agents' own transcripts | 1 | small |  |
+
 ## Done (234)
 
 | Ticket | Team | Title | Seen | Size | Owner |
