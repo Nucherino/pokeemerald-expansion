@@ -196,11 +196,13 @@ The first lever run (Dec 29): `agents/results/lever_NAME.csv.gz` (NAME: a profil
 profile; the lines: `agents/results/lever_lines/first/`), fought on 18 machines on one build
 (`26d8f2c7d8`, base configuration `12abda0099dc`). `lever_NAME.json` holds the runs' settings of all 18 machines.
 Its report, every switch against the base by matched pairs: `agents/results/calibration_lev/`
-(`levers.py agents/results/lever_baseline.csv.gz --variant` the other fifteen).
+(`levers.py agents/results/lever_baseline.csv.gz --variant` the other sixteen).
 
 `calibration/profiles/combined_1.json` (Dec 29) is the first profile with `per_boss`: for every boss the switches the
 first lever run found to move it toward the bands, together (the hard fights eased, the easy ones made harder). It is
-a measurement for the owner's decision, like every profile: nothing of it is in the game.
+a measurement for the owner's decision, like every profile: nothing of it is in the game. Fought on all 18 machines
+(65,880 rows, `agents/results/lever_combined_1.csv.gz`) and read as a variant of `agents/results/calibration_lev/`:
+the pooled cells in their band went from 127 to 193 of 542.
 
 A rival or Wally fight has one band for every advice, the partial advice's (the owner, Dec 29; `one_band` in
 `calibration/targets.json`): the mentor advises for no such fight, so its three advice rows win alike.

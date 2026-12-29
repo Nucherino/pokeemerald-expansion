@@ -41,12 +41,26 @@ is what a new session needs; the Dec 28 block below is how it came about.**
     Lv 60), so early bosses fall below the bands under the ace and late ones stay above; (3) from Winona on a team
     without advice at the ace's level wins 86 to 95 against a Leader or the League, where the bands ask 60 to 75, and one step of a switch moves 5
     to 11.
-  - **Being fought now (sent 09:15 UTC, about 20 minutes a machine): `combined_1`**, the first profile with
-    `per_boss` (`agents/sim/calibration/profiles/combined_1.json`): each boss with the switches that moved it toward
-    the bands, together. Results come as `lever_combined_1_TYPE.csv` on `claude/lev-TYPE`, one message a machine.
-    When all 18 are in: pack it by profile like the other sixteen, add it as a variant to the `levers.py`
-    call of `calibration_lev`, and show the owner the rates boss by boss beside today's. It is a measurement: nothing
-    of it goes into the game without their yes to each boss's change.
+  - **`combined_1` is in (Dec 29, 09:25 UTC)**: the first profile with `per_boss`
+    (`agents/sim/calibration/profiles/combined_1.json`), each boss with the switches that moved it toward the bands,
+    together. 65,880 rows from all 18 machines, one configuration, packed as `agents/results/lever_combined_1.csv.gz`
+    and read as the sixteenth variant of `agents/results/calibration_lev/`. Of 542 pooled cells with a band and
+    fights, by the rate alone: 127 in the band before, 193 with it (below 171 to 174, above 244 to 175). By boss
+    (cells below/in/above, before to with it): Brawly 23/4/0 to 11/10/6; rival Route 110 27/0/0 to 18/9/0; rival
+    Route 119 27/0/0 to 5/16/6; rival Lilycove 22/5/0 to 15/8/4; rival Ever Grande 23/4/0 to 0/11/16 (too much);
+    Roxanne 8/12/7 to 4/16/7; Norman 2/9/16 to 10/11/6; Winona 0/1/26 to 3/6/18; Tate and Liza 0/1/26 to 0/10/17;
+    Juan 0/6/21 to 12/9/6; Wally Victory Road 1/14/12 to 9/14/4; Sidney 4/9/14 to 16/3/8 (too much); Drake 2/6/19
+    to 16/6/5 and Wallace 1/6/20 to 17/7/3 (too much: without the relief a fully advised team at the ace's level
+    wins 54 and 74 of 100).
+  - **What it shows, for the owner's next decision:** the mentor's advice is worth 23 to 27 points at Roxanne and
+    Brawly, 14 at Wattson, 6 to 9 from Flannery to Juan and 0 to 4 in the League (neutral types at the ace's level,
+    the measured run), where the bands ask about 24 between full and no advice at every boss. So from Flannery on
+    no change to a boss puts both rows in their bands: harder brings "no advice" in and pushes "full advice" under.
+    Either the advice is made to count for more late (stronger suggested Pokémon and TMs, a design change), or the
+    late bosses get bands nearer each other. Asked; not answered.
+  - It is a measurement: nothing of it goes into the game without the owner's yes to each boss's change. Next: a
+    second combined profile from these readings (rival Ever Grande, Sidney, Drake and Wallace less far; rival Route
+    110 and Lilycove further), on the owner's word.
 - **Answered (the owner, Dec 29, 03:20 UTC): "The new fights without advice".** Strong, neutral and weak are read
   from the measured run's fights without advice; the classes are saved in
   `agents/sim/calibration/matchups_measured.csv` (`matchup.py --save`) and are the default of `report.py`, `plan.py`

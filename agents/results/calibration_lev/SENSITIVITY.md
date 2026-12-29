@@ -1,13 +1,13 @@
 # What each switch moved
 
-Made by `agents/sim/calibration/levers.py`: 15 what-if runs beside the game as it is (configuration `12abda0099dc`). Matchup classes: from the measured run's fights without advice (the owner's choice, Dec 29; `matchups_measured.csv`). Rates are first-try wins in percent; a change is the rate with the switch minus without, in points.
+Made by `agents/sim/calibration/levers.py`: 16 what-if runs beside the game as it is (configuration `12abda0099dc`). Matchup classes: from the measured run's fights without advice (the owner's choice, Dec 29; `matchups_measured.csv`). Rates are first-try wins in percent; a change is the rate with the switch minus without, in points.
 
 - Every rate and change is measured. **Calculated**: a mean (of the changes of the cells counted), the distance to the bands (the sum, over those cells, of how many points each measured rate is outside its band) and the share of it closed.
 - Counted: each boss's pooled cells (boss × matchup class × advice × level step) fought on both sides with 50 fights or more and every type. "All bosses" cells are in `levers.csv` only.
 - "In the band" is the measured rate; `before_status` and `after_status` in `levers.csv` say whether its interval settles that. A change can be told when its 95% interval leaves out 0.
 - Two switches may have been fought on different cells: compare the counts before the shares.
 - 930 rows left out: base: a level no team can stand at (impossible).
-- 83,901 rows left out: variants: a level no team can stand at (impossible).
+- 84,831 rows left out: variants: a level no team can stand at (impossible).
 - 5 rows left out: variants: no result (a timeout or a fault).
 
 ## The runs
@@ -27,6 +27,7 @@ Made by `agents/sim/calibration/levers.py`: 15 what-if runs beside the game as i
 | boss_spread_near | `boss_spread=2` | `ea492d50acec` | 64,798 | 3,807 | 0 |
 | catch_earlier | `catch=-1` | `6d2b92635ad3` | 61,559 | 3,618 | 0 |
 | catch_later | `catch=1` | `fd0495d83506` | 42,270 | 2,493 | 0 |
+| combined_1 | `boss_ai=sharp boss_pair=0 boss_spread=4 | boss_ai=sharp boss_spread=4 | boss_pair=0 | boss_pair=0 boss_spread=4 | boss_relief=0 boss_spread=4 | boss_size=-1 | boss_size=-1 boss_spread=-2 | boss_spread=-2 | boss_spread=2 | boss_spread=4` | `ae65333a2a16` | 64,950 | 3,816 | 0 |
 | tm_move_more | `tm_moves=1` | `39b3283ae6fb` | 64,948 | 3,816 | 0 |
 | tms_later | `tms=1` | `7600f869e56f` | 42,270 | 2,493 | 0 |
 
@@ -47,6 +48,7 @@ Made by `agents/sim/calibration/levers.py`: 15 what-if runs beside the game as i
 | boss_spread_near | 540 | 297 | -9 | -35 | 42 | 13 | 50 | 5807 → 7111 | -22% |
 | catch_earlier | 513 | 46 | -1 | -20 | 2 | 3 | 12 | 5666 → 5997 | -6% |
 | catch_later | 353 | 34 | +1 | +18 | 6 | 0 | 4 | 3869 → 3847 | 1% |
+| combined_1 | 542 | 335 | -2 | -45 | 103 | 61 | 44 | 5832 → 2907 | 50% |
 | tm_move_more | 542 | 136 | +4 | +28 | 24 | 0 | 25 | 5832 → 5489 | 6% |
 | tms_later | 353 | 16 | 0 | +10 | 2 | 0 | 2 | 3869 → 3903 | -1% |
 
@@ -1684,6 +1686,201 @@ None.
 | Flannery · weak types · no advice · 1-2 below | 38 (28–48) | 52 (42–63) | +15 (+4 to +27) | 25–40 |
 | Wattson · weak types · no advice · 3-4 below | 4 (1–10) | 15 (9–24) | +11 (+6 to +20) | 0–10 |
 
+## combined_1
+
+Picture: [PNG](lever_combined_1.png), [SVG](lever_combined_1.svg)
+
+### By boss
+
+| boss | cells | can be told | mean change (calculated) | most | where |
+|---|---|---|---|---|---|
+| Rival Route 103 | 2 | 0 | 0 | 0 | Rival Route 103 · strong types · no advice · at ace level |
+| Roxanne | 27 | 9 | +4 | +20 | Roxanne · neutral types · full advice · 1-2 below |
+| Rival Rustboro | 27 | 0 | 0 | 0 | Rival Rustboro · strong types · full advice · at ace level |
+| Brawly | 27 | 27 | +16 | +29 | Brawly · neutral types · no advice · at ace level |
+| Rival Route 110 | 27 | 27 | +20 | +31 | Rival Route 110 · weak types · no advice · at ace level |
+| Wally Mauville | 27 | 0 | 0 | 0 | Wally Mauville · strong types · full advice · at ace level |
+| Wattson | 27 | 0 | 0 | 0 | Wattson · strong types · full advice · at ace level |
+| Flannery | 27 | 11 | -6 | -18 | Flannery · weak types · full advice · 3-4 below |
+| Norman | 27 | 17 | -11 | -22 | Norman · neutral types · no advice · 3-4 below |
+| Rival Route 119 | 27 | 27 | +27 | +42 | Rival Route 119 · weak types · full advice · 1-2 below |
+| Winona | 27 | 19 | -14 | -38 | Winona · weak types · no advice · 1-2 below |
+| Rival Lilycove | 27 | 21 | +15 | +25 | Rival Lilycove · strong types · partial advice · 3-4 below |
+| Tate and Liza | 27 | 18 | -9 | -25 | Tate and Liza · weak types · no advice · 3-4 below |
+| Juan | 27 | 19 | -18 | -37 | Juan · weak types · no advice · at ace level |
+| Wally Victory Road | 27 | 10 | -7 | -19 | Wally Victory Road · weak types · full advice · 1-2 below |
+| Rival Ever Grande | 27 | 27 | +22 | +36 | Rival Ever Grande · neutral types · no advice · 1-2 below |
+| Sidney | 27 | 18 | -13 | -26 | Sidney · neutral types · no advice · 1-2 below |
+| Phoebe | 27 | 15 | -6 | -12 | Phoebe · weak types · partial advice · 1-2 below |
+| Glacia | 27 | 17 | -9 | -23 | Glacia · weak types · partial advice · 1-2 below |
+| Drake | 27 | 27 | -24 | -41 | Drake · neutral types · partial advice · 3-4 below |
+| Wallace | 27 | 26 | -21 | -45 | Wallace · neutral types · no advice · 1-2 below |
+
+### By advice
+
+| advice | cells | can be told | mean change (calculated) | most | where |
+|---|---|---|---|---|---|
+| full advice | 180 | 100 | 0 | +42 | Rival Route 119 · weak types · full advice · 1-2 below |
+| partial advice | 180 | 110 | -2 | +41 | Rival Route 119 · weak types · partial advice · at ace level |
+| no advice | 182 | 125 | -3 | -45 | Wallace · neutral types · no advice · 1-2 below |
+
+### By level step
+
+| level step | cells | can be told | mean change (calculated) | most | where |
+|---|---|---|---|---|---|
+| At ace level | 182 | 98 | -1 | +41 | Rival Route 119 · weak types · partial advice · at ace level |
+| 1-2 below | 180 | 116 | -2 | -45 | Wallace · neutral types · no advice · 1-2 below |
+| 3-4 below | 180 | 121 | -3 | -41 | Drake · neutral types · partial advice · 3-4 below |
+
+### By matchup class
+
+| matchup class | cells | can be told | mean change (calculated) | most | where |
+|---|---|---|---|---|---|
+| strong | 181 | 96 | 0 | +39 | Rival Route 119 · strong types · full advice · 3-4 below |
+| neutral | 181 | 132 | -2 | -45 | Wallace · neutral types · no advice · 1-2 below |
+| weak | 180 | 107 | -3 | +42 | Rival Route 119 · weak types · full advice · 1-2 below |
+
+### Out-of-band cells brought into the band
+
+| cell | before | after | change (95%) | band |
+|---|---|---|---|---|
+| Rival Route 119 · weak types · no advice · at ace level | 30 (21–41) | 70 (59–79) | +40 (+28 to +52) | 60–75 |
+| Rival Route 119 · strong types · full advice · 3-4 below | 39 (29–50) | 78 (67–85) | +39 (+26 to +51) | 65–80 |
+| Winona · weak types · no advice · 1-2 below | 68 (57–77) | 30 (21–41) | -38 (-49 to -25) | 25–40 |
+| Rival Route 119 · weak types · partial advice · 1-2 below | 20 (13–30) | 55 (44–65) | +35 (+23 to +47) | 45–60 |
+| Juan · weak types · partial advice · 3-4 below | 60 (47–71) | 25 (16–37) | -35 (-50 to -19) | 25–40 |
+| Winona · weak types · no advice · at ace level | 76 (66–84) | 42 (32–53) | -34 (-46 to -22) | 40–55 |
+| Rival Route 119 · weak types · no advice · 1-2 below | 15 (9–24) | 48 (37–58) | +32 (+23 to +43) | 45–60 |
+| Juan · neutral types · no advice · 1-2 below | 83 (78–88) | 51 (44–57) | -32 (-40 to -25) | 45–60 |
+| Juan · weak types · no advice · 3-4 below | 42 (30–54) | 10 (5–20) | -32 (-45 to -18) | 0–10 |
+| Rival Ever Grande · neutral types · full advice · at ace level | 51 (42–60) | 82 (75–88) | +32 (+23 to +41) | 78–88 |
+| Rival Route 119 · strong types · partial advice · 3-4 below | 48 (37–58) | 79 (69–86) | +31 (+20 to +43) | 65–80 |
+| Drake · weak types · no advice · 1-2 below | 63 (54–71) | 32 (25–41) | -31 (-41 to -21) | 25–40 |
+| Rival Route 119 · neutral types · full advice · 3-4 below | 20 (15–27) | 50 (44–57) | +30 (+23 to +37) | 50–65 |
+| Winona · weak types · full advice · 3-4 below | 74 (63–82) | 44 (33–55) | -30 (-42 to -17) | 40–60 |
+| Wallace · neutral types · no advice · 3-4 below | 64 (55–71) | 34 (26–42) | -30 (-40 to -20) | 20–35 |
+| Wallace · weak types · no advice · at ace level | 76 (67–83) | 46 (37–56) | -30 (-41 to -18) | 40–55 |
+| Rival Route 119 · neutral types · no advice · at ace level | 58 (51–65) | 88 (82–91) | +30 (+23 to +36) | 78–88 |
+| Drake · neutral types · no advice · 1-2 below | 80 (71–87) | 51 (41–61) | -29 (-41 to -16) | 45–60 |
+| Winona · weak types · partial advice · 1-2 below | 75 (65–83) | 46 (36–57) | -29 (-40 to -18) | 45–60 |
+| Rival Route 110 · weak types · full advice · 1-2 below | 17 (11–26) | 45 (36–55) | +28 (+19 to +38) | 45–60 |
+| Rival Ever Grande · weak types · no advice · at ace level | 42 (34–51) | 70 (61–77) | +28 (+18 to +37) | 60–75 |
+| Juan · weak types · full advice · 3-4 below | 70 (57–80) | 43 (32–56) | -27 (-41 to -12) | 40–60 |
+| Drake · weak types · no advice · at ace level | 71 (62–78) | 44 (36–53) | -27 (-36 to -17) | 40–55 |
+| Rival Route 119 · weak types · partial advice · 3-4 below | 12 (7–22) | 39 (29–50) | +26 (+17 to +37) | 25–40 |
+| Brawly · weak types · partial advice · at ace level | 43 (34–53) | 69 (59–77) | +26 (+18 to +36) | 60–75 |
+| Rival Ever Grande · neutral types · partial advice · 1-2 below | 50 (41–59) | 76 (67–83) | +26 (+16 to +36) | 68–80 |
+| Winona · weak types · partial advice · 3-4 below | 55 (44–65) | 30 (21–41) | -25 (-36 to -15) | 25–40 |
+| Drake · strong types · partial advice · 3-4 below | 91 (86–95) | 67 (59–74) | -24 (-33 to -15) | 65–80 |
+| Rival Route 110 · weak types · full advice · at ace level | 45 (36–55) | 69 (59–77) | +24 (+14 to +34) | 60–75 |
+| Wallace · weak types · partial advice · 1-2 below | 69 (59–77) | 45 (36–55) | -24 (-34 to -14) | 45–60 |
+| Rival Route 110 · strong types · full advice · 1-2 below | 62 (52–72) | 86 (77–92) | +24 (+14 to +35) | 80–90 |
+| Juan · neutral types · no advice · 3-4 below | 58 (51–64) | 34 (28–41) | -24 (-31 to -16) | 20–35 |
+| Rival Route 119 · neutral types · full advice · at ace level | 58 (51–64) | 81 (75–86) | +24 (+17 to +30) | 78–88 |
+| Rival Ever Grande · neutral types · partial advice · at ace level | 55 (46–64) | 78 (70–85) | +23 (+14 to +33) | 78–88 |
+| Glacia · weak types · partial advice · 1-2 below | 73 (61–83) | 50 (38–62) | -23 (-38 to -9) | 45–60 |
+| Brawly · strong types · no advice · 3-4 below | 22 (15–31) | 45 (36–55) | +23 (+13 to +34) | 35–50 |
+| Rival Route 119 · neutral types · partial advice · at ace level | 60 (53–67) | 83 (77–88) | +23 (+17 to +30) | 78–88 |
+| Rival Route 119 · weak types · no advice · 3-4 below | 6 (3–14) | 29 (20–39) | +22 (+15 to +33) | 25–40 |
+| Brawly · strong types · partial advice · 1-2 below | 63 (53–72) | 85 (77–91) | +22 (+13 to +32) | 80–90 |
+| Rival Route 110 · neutral types · no advice · at ace level | 58 (50–65) | 79 (73–85) | +22 (+15 to +29) | 78–88 |
+
+63 more in `levers.csv`.
+
+### Cells that jumped past their band
+
+| cell | before | after | change (95%) | band |
+|---|---|---|---|---|
+| Wallace · neutral types · no advice · 1-2 below | 86 (79–91) | 41 (33–49) | -45 (-53 to -37) | 45–60 |
+| Rival Route 119 · weak types · full advice · 1-2 below | 28 (19–38) | 70 (59–79) | +42 (+32 to +53) | 45–60 |
+| Rival Route 119 · weak types · partial advice · at ace level | 39 (29–50) | 80 (70–87) | +41 (+31 to +52) | 60–75 |
+| Drake · neutral types · partial advice · 3-4 below | 76 (67–83) | 35 (26–45) | -41 (-52 to -29) | 50–65 |
+| Juan · weak types · no advice · at ace level | 72 (59–81) | 35 (24–48) | -37 (-51 to -20) | 40–55 |
+| Rival Ever Grande · neutral types · no advice · 1-2 below | 45 (36–54) | 81 (73–87) | +36 (+26 to +45) | 68–80 |
+| Winona · weak types · partial advice · at ace level | 89 (80–94) | 55 (44–65) | -34 (-45 to -24) | 60–75 |
+| Juan · weak types · no advice · 1-2 below | 57 (44–68) | 23 (14–35) | -33 (-47 to -18) | 25–40 |
+| Drake · neutral types · no advice · at ace level | 91 (84–95) | 58 (48–67) | -33 (-43 to -23) | 60–75 |
+| Juan · weak types · partial advice · at ace level | 83 (72–91) | 52 (39–64) | -32 (-46 to -16) | 60–75 |
+| Juan · weak types · partial advice · 1-2 below | 67 (54–77) | 35 (24–48) | -32 (-46 to -17) | 45–60 |
+| Wallace · neutral types · partial advice · 1-2 below | 85 (78–90) | 54 (45–62) | -31 (-40 to -23) | 68–80 |
+| Rival Route 119 · weak types · full advice · at ace level | 54 (43–64) | 85 (76–91) | +31 (+20 to +43) | 60–75 |
+| Winona · weak types · full advice · at ace level | 98 (91–99) | 66 (55–76) | -31 (-42 to -22) | 75–85 |
+| Rival Route 119 · strong types · no advice · 3-4 below | 52 (42–63) | 82 (73–89) | +30 (+21 to +41) | 65–80 |
+| Rival Ever Grande · neutral types · no advice · 3-4 below | 37 (29–46) | 67 (58–74) | +30 (+19 to +40) | 50–65 |
+| Drake · weak types · partial advice · 1-2 below | 73 (65–80) | 43 (35–52) | -30 (-40 to -21) | 45–60 |
+| Wallace · neutral types · no advice · at ace level | 89 (82–93) | 59 (50–66) | -30 (-38 to -22) | 60–75 |
+| Brawly · neutral types · no advice · at ace level | 52 (44–59) | 81 (74–87) | +29 (+22 to +37) | 60–75 |
+| Wallace · strong types · partial advice · 3-4 below | 92 (86–96) | 63 (54–71) | -29 (-38 to -20) | 65–80 |
+| Wallace · weak types · partial advice · 3-4 below | 52 (42–62) | 23 (16–32) | -29 (-39 to -19) | 25–40 |
+| Rival Route 119 · weak types · full advice · 3-4 below | 15 (9–24) | 44 (33–55) | +29 (+18 to +40) | 25–40 |
+| Winona · weak types · full advice · 1-2 below | 81 (71–88) | 54 (43–64) | -28 (-39 to -17) | 60–75 |
+| Rival Ever Grande · strong types · partial advice · 3-4 below | 62 (53–70) | 89 (82–94) | +28 (+20 to +36) | 65–80 |
+| Rival Ever Grande · weak types · no advice · 1-2 below | 36 (28–45) | 63 (54–71) | +28 (+18 to +37) | 45–60 |
+| Juan · neutral types · partial advice · 3-4 below | 66 (60–72) | 39 (33–46) | -27 (-35 to -19) | 50–65 |
+| Wallace · neutral types · partial advice · 3-4 below | 75 (67–81) | 48 (40–56) | -27 (-36 to -19) | 50–65 |
+| Rival Lilycove · strong types · partial advice · 3-4 below | 63 (51–74) | 88 (78–94) | +25 (+12 to +38) | 65–80 |
+| Rival Ever Grande · strong types · no advice · 3-4 below | 62 (53–70) | 87 (79–92) | +25 (+16 to +34) | 65–80 |
+| Drake · weak types · full advice · 3-4 below | 64 (55–72) | 39 (31–48) | -25 (-35 to -15) | 40–60 |
+| Juan · weak types · full advice · at ace level | 90 (80–95) | 67 (54–77) | -23 (-37 to -10) | 75–85 |
+| Rival Ever Grande · weak types · partial advice · 1-2 below | 42 (34–51) | 66 (57–74) | +23 (+15 to +32) | 45–60 |
+| Drake · weak types · partial advice · at ace level | 77 (68–83) | 53 (44–62) | -23 (-33 to -15) | 60–75 |
+| Juan · neutral types · full advice · 1-2 below | 92 (88–95) | 69 (63–75) | -23 (-30 to -17) | 80–90 |
+| Wallace · neutral types · partial advice · at ace level | 89 (83–93) | 66 (58–74) | -23 (-32 to -14) | 78–88 |
+| Sidney · strong types · partial advice · 3-4 below | 87 (79–92) | 64 (55–72) | -22 (-33 to -12) | 65–80 |
+| Norman · neutral types · no advice · 3-4 below | 40 (33–46) | 18 (13–23) | -22 (-28 to -16) | 20–35 |
+| Juan · neutral types · partial advice · at ace level | 89 (84–93) | 67 (61–73) | -22 (-28 to -16) | 78–88 |
+| Rival Lilycove · strong types · no advice · 1-2 below | 73 (61–83) | 95 (86–98) | +22 (+11 to +34) | 80–90 |
+| Rival Ever Grande · strong types · full advice · 3-4 below | 64 (55–72) | 86 (78–91) | +22 (+15 to +30) | 65–80 |
+
+21 more in `levers.csv`.
+
+### In-band cells thrown out
+
+| cell | before | after | change (95%) | band |
+|---|---|---|---|---|
+| Drake · neutral types · full advice · 3-4 below | 67 (57–75) | 29 (21–39) | -38 (-49 to -26) | 65–80 |
+| Drake · neutral types · partial advice · 1-2 below | 80 (71–87) | 53 (43–62) | -27 (-39 to -15) | 68–80 |
+| Drake · neutral types · partial advice · at ace level | 83 (74–89) | 57 (47–66) | -26 (-37 to -15) | 78–88 |
+| Rival Ever Grande · weak types · partial advice · 3-4 below | 28 (20–36) | 53 (44–62) | +26 (+18 to +35) | 25–40 |
+| Juan · neutral types · full advice · 3-4 below | 80 (74–84) | 55 (48–61) | -25 (-32 to -18) | 65–80 |
+| Rival Ever Grande · weak types · full advice · 3-4 below | 38 (29–46) | 62 (53–70) | +24 (+17 to +33) | 25–40 |
+| Rival Ever Grande · weak types · no advice · 3-4 below | 28 (20–36) | 50 (41–59) | +22 (+14 to +32) | 25–40 |
+| Drake · weak types · full advice · at ace level | 78 (70–85) | 56 (47–64) | -22 (-33 to -12) | 75–85 |
+| Sidney · neutral types · full advice · 3-4 below | 76 (69–82) | 54 (47–62) | -22 (-30 to -13) | 65–80 |
+| Wally Victory Road · weak types · full advice · 1-2 below | 56 (47–64) | 37 (29–46) | -19 (-28 to -10) | 45–60 |
+| Norman · strong types · full advice · 3-4 below | 88 (78–93) | 69 (58–78) | -19 (-30 to -8) | 80–90 |
+| Rival Ever Grande · weak types · full advice · 1-2 below | 55 (46–64) | 73 (65–80) | +18 (+9 to +28) | 45–60 |
+| Wallace · weak types · partial advice · at ace level | 75 (66–82) | 57 (47–66) | -18 (-29 to -7) | 60–75 |
+| Roxanne · strong types · no advice · 3-4 below | 44 (33–55) | 61 (50–71) | +18 (+5 to +30) | 35–50 |
+| Sidney · strong types · full advice · 3-4 below | 83 (76–89) | 66 (57–74) | -18 (-27 to -8) | 80–90 |
+| Norman · weak types · full advice · 3-4 below | 47 (35–59) | 30 (20–43) | -17 (-31 to -2) | 40–60 |
+| Juan · weak types · full advice · 1-2 below | 73 (61–83) | 57 (44–68) | -17 (-30 to -3) | 60–75 |
+| Norman · neutral types · partial advice · 1-2 below | 77 (71–82) | 62 (55–68) | -15 (-22 to -9) | 68–80 |
+| Brawly · strong types · no advice · 1-2 below | 66 (56–75) | 81 (72–87) | +15 (+7 to +24) | 60–75 |
+| Brawly · weak types · full advice · at ace level | 76 (67–83) | 91 (84–95) | +15 (+9 to +23) | 75–85 |
+| Sidney · weak types · partial advice · 1-2 below | 57 (44–68) | 42 (30–54) | -15 (-29 to -2) | 45–60 |
+| Drake · weak types · full advice · 1-2 below | 72 (63–79) | 57 (48–65) | -15 (-25 to -5) | 60–75 |
+| Wallace · neutral types · full advice · 1-2 below | 87 (81–92) | 72 (64–79) | -15 (-23 to -7) | 80–90 |
+| Wallace · neutral types · full advice · 3-4 below | 78 (70–84) | 63 (55–70) | -15 (-24 to -6) | 65–80 |
+| Sidney · strong types · partial advice · 1-2 below | 87 (79–92) | 72 (64–80) | -14 (-24 to -4) | 80–90 |
+| Wallace · strong types · full advice · 1-2 below | 97 (92–99) | 82 (75–88) | -14 (-22 to -8) | 90–97 |
+| Wally Victory Road · neutral types · no advice · 3-4 below | 58 (48–67) | 44 (35–54) | -14 (-25 to -3) | 50–65 |
+| Flannery · neutral types · partial advice · 3-4 below | 62 (55–69) | 49 (42–56) | -13 (-20 to -7) | 50–65 |
+| Rival Lilycove · strong types · partial advice · 1-2 below | 85 (74–92) | 98 (91–100) | +13 (+4 to +25) | 80–90 |
+| Wally Victory Road · neutral types · no advice · 1-2 below | 73 (64–81) | 60 (50–69) | -13 (-24 to -3) | 68–80 |
+| Norman · strong types · partial advice · 3-4 below | 71 (61–80) | 59 (48–69) | -12 (-23 to -2) | 65–80 |
+| Wally Victory Road · weak types · no advice · 3-4 below | 36 (28–45) | 23 (17–32) | -12 (-22 to -3) | 25–40 |
+| Phoebe · weak types · partial advice · 1-2 below | 45 (35–56) | 32 (23–43) | -12 (-24 to -1) | 45–60 |
+| Wallace · strong types · full advice · at ace level | 100 (97–100) | 88 (80–92) | -12 (-20 to -8) | 95–100 |
+| Norman · neutral types · full advice · 1-2 below | 81 (76–86) | 70 (63–75) | -12 (-18 to -6) | 80–90 |
+| Sidney · neutral types · full advice · at ace level | 92 (87–95) | 81 (74–86) | -11 (-18 to -5) | 88–95 |
+| Sidney · neutral types · full advice · 1-2 below | 82 (76–87) | 71 (64–77) | -11 (-19 to -4) | 80–90 |
+| Brawly · strong types · no advice · at ace level | 80 (71–87) | 91 (84–95) | +11 (+5 to +19) | 75–85 |
+| Wallace · strong types · partial advice · at ace level | 95 (90–98) | 84 (77–90) | -11 (-19 to -4) | 88–95 |
+| Phoebe · strong types · full advice · 3-4 below | 89 (82–93) | 79 (72–85) | -9 (-17 to -2) | 80–90 |
+
+4 more in `levers.csv`.
+
 ## tm_move_more
 
 Picture: [PNG](lever_tm_move_more.png), [SVG](lever_tm_move_more.svg)
@@ -1878,6 +2075,7 @@ None.
 | boss_own_first_two | 2 | 28 → 28 | 0% |
 | boss_sharp | 2 | 28 → 28 | 0% |
 | catch_later | 2 | 28 → 28 | 0% |
+| combined_1 | 2 | 28 → 28 | 0% |
 | tms_later | 2 | 28 → 28 | 0% |
 | boss_no_relief | 2 | 28 → 65 | -133% |
 
@@ -1886,6 +2084,7 @@ None.
 | switch | cells | distance (calculated) | closed (calculated) |
 |---|---|---|---|
 | boss_own_first_two | 27 | 139 → 100 | 28% |
+| combined_1 | 27 | 139 → 100 | 28% |
 | catch_later | 27 | 139 → 124 | 11% |
 | boss_no_relief | 27 | 139 → 134 | 4% |
 | boss_no_items | 27 | 139 → 139 | 0% |
@@ -1910,6 +2109,7 @@ None.
 | boss_no_items | 27 | 81 → 81 | 0% |
 | boss_own_first_two | 27 | 81 → 81 | 0% |
 | boss_plain | 27 | 81 → 81 | 0% |
+| combined_1 | 27 | 81 → 81 | 0% |
 | tms_later | 27 | 81 → 86 | -6% |
 | boss_no_relief | 27 | 81 → 87 | -6% |
 | catch_earlier | 27 | 81 → 96 | -17% |
@@ -1926,6 +2126,7 @@ None.
 | boss_plain | 27 | 443 → 102 | 77% |
 | boss_soft_pair | 27 | 443 → 129 | 71% |
 | boss_spread_far | 27 | 443 → 166 | 63% |
+| combined_1 | 27 | 443 → 166 | 63% |
 | boss_one_fewer | 27 | 443 → 234 | 47% |
 | boss_own_first_two | 27 | 443 → 275 | 38% |
 | tm_move_more | 27 | 443 → 290 | 35% |
@@ -1944,6 +2145,7 @@ None.
 | switch | cells | distance (calculated) | closed (calculated) |
 |---|---|---|---|
 | boss_plain | 27 | 673 → 43 | 94% |
+| combined_1 | 27 | 673 → 152 | 77% |
 | boss_one_fewer | 27 | 673 → 309 | 54% |
 | boss_spread_far | 27 | 673 → 395 | 41% |
 | tm_move_more | 27 | 673 → 479 | 29% |
@@ -1968,6 +2170,7 @@ None.
 | boss_no_relief | 27 | 118 → 110 | 7% |
 | tms_later | 27 | 118 → 111 | 6% |
 | boss_own_first_two | 27 | 118 → 118 | 0% |
+| combined_1 | 27 | 118 → 118 | 0% |
 | boss_spread_far | 27 | 118 → 122 | -4% |
 | boss_one_fewer | 27 | 118 → 123 | -4% |
 | advice_one | 18 | 77 → 81 | -5% |
@@ -1982,6 +2185,7 @@ None.
 | switch | cells | distance (calculated) | closed (calculated) |
 |---|---|---|---|
 | boss_own_first_two | 27 | 61 → 53 | 13% |
+| combined_1 | 27 | 61 → 61 | 0% |
 | tms_later | 27 | 61 → 64 | -5% |
 | boss_one_fewer | 27 | 61 → 78 | -28% |
 | catch_earlier | 27 | 61 → 81 | -32% |
@@ -2003,6 +2207,7 @@ None.
 |---|---|---|---|
 | advice_one | 18 | 62 → 25 | 59% |
 | boss_spread_near | 27 | 204 → 112 | 45% |
+| combined_1 | 27 | 204 → 112 | 45% |
 | advice_no_tm | 18 | 62 → 39 | 37% |
 | boss_own_first_two | 27 | 204 → 169 | 17% |
 | boss_sharp | 27 | 204 → 192 | 6% |
@@ -2022,6 +2227,7 @@ None.
 | switch | cells | distance (calculated) | closed (calculated) |
 |---|---|---|---|
 | boss_spread_near | 27 | 160 → 140 | 13% |
+| combined_1 | 27 | 160 → 140 | 13% |
 | catch_earlier | 27 | 160 → 149 | 7% |
 | boss_sharp | 27 | 160 → 151 | 6% |
 | boss_no_relief | 27 | 160 → 161 | -1% |
@@ -2041,6 +2247,7 @@ None.
 
 | switch | cells | distance (calculated) | closed (calculated) |
 |---|---|---|---|
+| combined_1 | 27 | 502 → 44 | 91% |
 | boss_one_fewer | 27 | 502 → 92 | 82% |
 | boss_plain | 27 | 502 → 123 | 75% |
 | boss_spread_far | 27 | 502 → 174 | 65% |
@@ -2060,6 +2267,7 @@ None.
 
 | switch | cells | distance (calculated) | closed (calculated) |
 |---|---|---|---|
+| combined_1 | 27 | 394 → 151 | 62% |
 | advice_no_tm | 18 | 170 → 85 | 50% |
 | boss_spread_near | 27 | 394 → 250 | 37% |
 | boss_own_first_two | 27 | 394 → 276 | 30% |
@@ -2081,6 +2289,7 @@ None.
 | switch | cells | distance (calculated) | closed (calculated) |
 |---|---|---|---|
 | boss_one_fewer | 27 | 375 → 101 | 73% |
+| combined_1 | 27 | 375 → 101 | 73% |
 | boss_spread_far | 27 | 375 → 116 | 69% |
 | boss_no_items | 27 | 375 → 199 | 47% |
 | tm_move_more | 27 | 375 → 204 | 45% |
@@ -2099,6 +2308,7 @@ None.
 
 | switch | cells | distance (calculated) | closed (calculated) |
 |---|---|---|---|
+| combined_1 | 27 | 451 → 225 | 50% |
 | boss_spread_near | 27 | 451 → 330 | 27% |
 | advice_no_tm | 18 | 207 → 159 | 23% |
 | advice_one | 18 | 207 → 171 | 17% |
@@ -2122,6 +2332,7 @@ None.
 | advice_one | 18 | 66 → 16 | 77% |
 | advice_no_tm | 18 | 66 → 26 | 61% |
 | boss_spread_near | 27 | 239 → 113 | 53% |
+| combined_1 | 27 | 239 → 131 | 45% |
 | boss_own_first_two | 27 | 239 → 151 | 37% |
 | boss_sharp | 27 | 239 → 152 | 37% |
 | catch_later | 27 | 239 → 237 | 1% |
@@ -2141,6 +2352,7 @@ None.
 |---|---|---|---|
 | boss_sharp | 27 | 60 → 34 | 44% |
 | boss_spread_near | 27 | 60 → 50 | 17% |
+| combined_1 | 27 | 60 → 50 | 17% |
 | advice_no_tm | 18 | 42 → 36 | 13% |
 | catch_earlier | 27 | 60 → 59 | 1% |
 | boss_own_first_two | 27 | 60 → 60 | 0% |
@@ -2158,6 +2370,7 @@ None.
 |---|---|---|---|
 | boss_no_items | 27 | 237 → 33 | 86% |
 | boss_one_fewer | 27 | 237 → 34 | 86% |
+| combined_1 | 27 | 237 → 105 | 56% |
 | boss_spread_far | 27 | 237 → 130 | 45% |
 | tm_move_more | 27 | 237 → 177 | 25% |
 | boss_own_first_two | 27 | 237 → 237 | 0% |
@@ -2175,6 +2388,7 @@ None.
 |---|---|---|---|
 | boss_spread_near | 27 | 266 → 181 | 32% |
 | boss_sharp | 27 | 266 → 219 | 18% |
+| combined_1 | 27 | 266 → 221 | 17% |
 | advice_one | 18 | 51 → 46 | 11% |
 | boss_no_relief | 27 | 266 → 256 | 4% |
 | catch_earlier | 27 | 266 → 258 | 3% |
@@ -2192,6 +2406,7 @@ None.
 | switch | cells | distance (calculated) | closed (calculated) |
 |---|---|---|---|
 | advice_one | 18 | 147 → 103 | 30% |
+| combined_1 | 27 | 376 → 303 | 19% |
 | boss_soft_pair | 27 | 376 → 331 | 12% |
 | boss_spread_near | 27 | 376 → 335 | 11% |
 | boss_sharp | 27 | 376 → 337 | 10% |
@@ -2209,6 +2424,7 @@ None.
 
 | switch | cells | distance (calculated) | closed (calculated) |
 |---|---|---|---|
+| combined_1 | 27 | 419 → 252 | 40% |
 | boss_spread_near | 27 | 419 → 314 | 25% |
 | advice_no_tm | 18 | 146 → 111 | 24% |
 | advice_one | 18 | 146 → 121 | 17% |
@@ -2229,6 +2445,7 @@ None.
 |---|---|---|---|
 | advice_one | 18 | 90 → 53 | 41% |
 | boss_no_relief | 27 | 324 → 230 | 29% |
+| combined_1 | 27 | 324 → 248 | 23% |
 | boss_spread_near | 27 | 326 → 257 | 21% |
 | tm_move_more | 27 | 324 → 283 | 13% |
 | boss_own_first_two | 27 | 324 → 292 | 10% |
@@ -2246,6 +2463,7 @@ None.
 | switch | cells | distance (calculated) | closed (calculated) |
 |---|---|---|---|
 | boss_no_relief | 27 | 282 → 114 | 59% |
+| combined_1 | 27 | 282 → 115 | 59% |
 | boss_spread_near | 27 | 282 → 133 | 53% |
 | advice_no_tm | 18 | 71 → 36 | 49% |
 | advice_one | 18 | 71 → 51 | 28% |
