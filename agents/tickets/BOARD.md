@@ -2,6 +2,12 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
+## Approved (1)
+
+| Ticket | Team | Title | Seen | Size | Owner |
+|---|---|---|---|---|---|
+| [BAL-034](BAL-034-put-the-second-combined-measurement-into.md) | balance | Put the second combined measurement into the game: 17 bosses, each its measured change | 1 | normal | **yes** |
+
 ## Done (230)
 
 | Ticket | Team | Title | Seen | Size | Owner |

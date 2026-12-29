@@ -1,0 +1,76 @@
+---
+id: BAL-034
+team: balance
+title: Put the second combined measurement into the game: 17 bosses, each its measured change
+status: approved
+needs_owner: yes
+size: normal
+seen: 1
+found_by: orchestrator
+evidence: the owner, Dec 29: 'Go with your recommendation' (all 17 of combined_2 as measured, Drake's swapped for the others 2 levels nearer his ace)
+tokens: 0
+---
+
+## What
+
+The owner chose one band for the rival, for Wally and for every boss from Flannery on (BAL-032, BAL-033), saw the
+second combined measurement (`agents/sim/calibration/profiles/combined_2.json`, 65,880 fights,
+`agents/results/lever_combined_2.csv.gz`) boss by boss and said yes to all of it, with Drake's change swapped for a
+gentler one. Today these are simulator switches only (`agents/sim/README.md`, "The switches"; the code is
+`app/src/monotype/sim.c`, `MonotypeSim_GetLevelSpread`, `MonotypeSim_ChangeFoes`, `MonotypeSim_ChangeAiFlags`). This
+ticket makes them the game: with every switch at its default the new ROM must fight exactly what `combined_2`
+fought (Drake: what `boss_spread=2` fought).
+
+## Proposed change
+
+Each boss's first fight gets what its switch did, **exactly as the switch code does it** (read the three functions
+first; the orchestrator checks the result by fighting the same seeds on the new ROM and comparing fight by fight):
+
+| Boss (first fight) | Switch measured | In the game |
+|---|---|---|
+| Roxanne, Winona, Tate and Liza | `boss_pair=0` | their own first two Pokémon against every type: no type faces a pair |
+| Brawly; the rival on Route 110 (all his trainer ids) | `boss_ai=plain` | AI flags = (today's & (Ace Pokemon, Double Ace Pokemon)) + Check Bad Move |
+| Wally on Victory Road (first fight), Sidney, Glacia | `boss_ai=sharp` | today's AI flags + Basic Trainer, Smart Switching, PP Stall Prevention, Weigh Ability Prediction |
+| Flannery 2, Norman 1, Juan 2, Wallace 2, **Drake 2**, Winona 4, Tate and Liza 4, Phoebe 4, Glacia 4 | `boss_spread=N` | every Pokémon but the ace N levels nearer the ace, never above it |
+| The rival on Route 119 (all ids) | `boss_size=-1 boss_spread=-2` | without his lowest Pokémon (of two alike the later one, never the ace); the others but the ace 2 levels down |
+| The rival in Lilycove (all ids) | `boss_size=-1 boss_spread=-1` | the same, 1 level down |
+| The rival at Ever Grande (all ids) | `boss_items=0` | his Pokémon hold nothing (no Mega Stone either) |
+
+Not touched: the rival on Route 103 and in Rustboro, Wally in Mauville, Wattson, Maxie and Archie, the level shifts
+by type (`sGymLevelShifts`, `sLeagueLevelShifts`, `sRivalLevelShifts`), the swaps (`sMonotypeSwaps`), Drake's and
+everyone's level relief. Drake gets `boss_spread=2` and **not** `boss_relief=0` (that is what `combined_2.json` holds
+for him; the owner took the gentler one).
+
+Things to get right:
+
+- The spread counts on the team a type really faces: the pairs and spares a boss lists after its own team in
+  `trainers.party` must move with it (a Pokémon below the ace's level goes up by N, to the ace's level at most; the
+  ace is the last of the highest). Order of the switch code: the spread is applied to the levels in
+  `trainers.party` before the level shift by type; "one fewer" takes the lowest of the finished team.
+- The rival has several trainer ids a fight (Brendan and May, three starters) and his team may be built in code
+  (`app/src/monotype/teams.c`, `data/rivals.h`): find where his fight's team comes from and change it there. If
+  "the lowest Pokémon" is not the same Pokémon for every type of player, do in the game what the switch does (drop
+  the lowest of the finished team) and say so in the Log.
+- A Gym Leader's rematch team shares its pairs with the first fight (`rematchId` in `sMonotypeBosses`). The
+  rematches were not measured: keep them as they are today (their pairs, their levels, their AI). If the table
+  cannot hold that without a change of its shape, give it the smallest one (a flag or a second row) and say so.
+- Generated files are changed in their script (CLAUDE.md, rule 3): `agents/sim/gym_round.py` rewrites pair types,
+  `floor.py` and `rival_shift.py` the shifts, `showcase/showcase_data.py` reads the bosses. Look at what writes
+  `trainers.party`'s boss levels before editing by hand.
+- The simulator's switches stay and now count from the new game (`boss_spread=0` is the new team). The profiles
+  `combined_1` and `combined_2` are history: say so in their `about` and in `agents/sim/README.md`.
+
+Tests (rule 5): in `tests/unit/monotype.c`, tests that fail without the change, at least: a Leader's others stand
+N nearer (one Gym, one League), Roxanne leads with her own first two against a type that faced a pair, Brawly's AI
+flags are the plain set and Sidney's hold the four sharp ones, the rival on Route 119 has one Pokémon fewer and at
+Ever Grande holds nothing. Then `make -j4`, `make check -j4`, `uv run tests/play/smoke.py`,
+`python3 agents/sim/check_sets.py`, `python3 tests/docs_check.py`, the showcase data
+(`uv run showcase/showcase_data.py > showcase/data.js` if the bosses' levels are in it).
+
+Documents in the same commit: `docs/DESIGN.md` (the bosses' levels, pairs and AI where it names them, and that the
+changes are the owner's of Dec 29 with the measurement's name), `agents/sim/README.md`.
+
+Do not run the story check (the orchestrator does) and do not run simulations beyond a few fights to see a switch's
+default. Stop and report if a boss cannot be given exactly what its switch did.
+
+## Log
