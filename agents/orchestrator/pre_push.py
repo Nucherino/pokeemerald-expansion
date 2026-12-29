@@ -3,20 +3,34 @@
     python3 agents/orchestrator/pre_push.py --list [--base REF]        the checks this change needs, and which path asked for each
     python3 agents/orchestrator/pre_push.py [--base REF] [--only NAME] runs them (the tree must be committed); one record per check
     python3 agents/orchestrator/pre_push.py --skip NAME --by WHO --why "..."   a second party leaves one check out for this commit
-    python3 agents/orchestrator/pre_push.py --gate BASE TIP --ref REF  what .githooks/pre-push asks: may TIP go to REF? (exit 1: no)
+    python3 agents/orchestrator/pre_push.py --gate BASE TIP --ref REF [--remote NAME]   what .githooks/pre-push asks: may TIP go to REF? (exit 1: no)
 
 Which checks: agents/config/test-routing.yaml. Every rule that names a changed path adds its checks; a changed path
 no rule names gets every check; a change whose start is not known gets every check.
 
+A commit is not judged by its own table alone. The gate takes the table the branch holds now (BASE's) as well as
+the pushed one: a check either asks for is needed, a check the branch's table asks for must have run as that table
+defines it (the same command, judged by its lines), and the second parties are the branch's. So a push cannot
+empty the table, redefine a check or name its own second party for itself; changing what a check runs takes a
+second party's word for that commit (--skip). A branch that holds no table yet gets every check.
+
 A check has passed only when its command ended with exit code 0 AND its output has the line a pass prints AND none
 of the lines a fault prints. Its record is agents/results/checks/COMMIT/NAME.json: the commit it ran on, the
 command, the times, the exit code, the state (passed, failed, skipped) with the reason, the ROM's sha1 when one is
-built, and the last lines it printed. A check that did not run has no record, and no record is never a pass.
+built, the lines it was judged on and the last lines it printed. A check that did not run has no record, and no
+record is never a pass. The gate judges a record again from what it holds: a record that says `passed` beside
+another command, another exit code or lines that do not pass is refused. A check that plays the ROM counts only
+with the sha1 of the ROM the build's record names; `--only` runs such a check only after that build.
 
 The gate reads the records from the commit that is pushed, not from the folder on disk. They may be for the pushed
 commit itself or for an ancestor from which the pushed commit differs only by files under agents/results/checks/
-(so the records can be committed after the checks ran). A check left out counts only with the name of a second
-party (the routing file lists them) and a reason. The tool cannot know who typed that name.
+(so the records can be committed after the checks ran; a later run or `--skip` writes for that same commit). The
+records are for one commit: a merge commit is another commit and needs its own run, so bring work to `dev` by
+fast-forward. A check left out counts only with the name of a second party and a reason. The tool cannot know who
+typed that name.
+
+`master` takes a push only while the routing file allows it AND the pushed commit is already in the remote's `dev`
+as this checkout last saw it: what opens `master` has been through `dev`'s gate first, in an earlier push.
 
 What this is, and is not: a hook on this machine that keeps an unchecked change from being pushed by mistake. It
 is not GitHub's branch protection: `git push --no-verify`, a checkout without the hook installed
@@ -39,6 +53,8 @@ import locks  # noqa: E402
 
 REPO = Path(__file__).resolve().parents[2]
 ROUTING = "agents/config/test-routing.yaml"
+RESOURCES = "agents/config/resources.yaml"
+DEFINES = ("command", "kind", "tier", "pass", "fail", "equal", "needs_rom")  # what a check is
 RECORDS = "agents/results/checks"
 ZEROS = "0" * 40
 KEPT_LINES = 20
@@ -54,8 +70,25 @@ def git(*words: str, root: Path = REPO) -> subprocess.CompletedProcess:
 
 def routing(root: Path = REPO) -> dict:
     """The routing file, or No with its first fault. Nothing is routed by a table that is not whole."""
-    table = conf.load(root / ROUTING)
-    kinds = conf.load(root / "agents/config/resources.yaml")["job_kinds"]
+    return whole(conf.load(root / ROUTING), conf.load(root / RESOURCES).get("job_kinds"))
+
+
+def table_at(commit: str | None, root: Path = REPO) -> dict | None:
+    """The routing table as a commit holds it. None: the commit is not known, or holds none that can be used."""
+    if not commit or commit == ZEROS:
+        return None
+    table, kinds = git("show", f"{commit}:{ROUTING}", root=root), git("show", f"{commit}:{RESOURCES}", root=root)
+    if table.returncode or kinds.returncode:
+        return None
+    try:
+        return whole(conf.loads(table.stdout, ROUTING), conf.loads(kinds.stdout, RESOURCES).get("job_kinds"))
+    except (No, conf.ConfError, AttributeError, TypeError):
+        return None
+
+
+def whole(table, kinds) -> dict:
+    if not isinstance(table, dict) or not isinstance(kinds, dict):
+        raise No(f"{ROUTING} or {RESOURCES} is not a table")
     checks = table.get("checks")
     if not isinstance(checks, dict) or not checks:
         raise No(f"{ROUTING} names no checks")
@@ -161,6 +194,37 @@ def judge(check: dict, exit_code: int, output: str) -> tuple[str, str]:
     return "passed", ""
 
 
+def judged_on(check: dict, text: str) -> list[str]:
+    """The lines a pass was read from (the pass line, the line with the two numbers): they may stand above the last lines kept."""
+    lines = []
+    for key in ("pass", "equal"):
+        found = re.search(check[key], text, re.M) if check.get(key) else None
+        if found:
+            line = text[text.rfind("\n", 0, found.start()) + 1:].split("\n", 1)[0][:300]
+            lines += [line] if line not in lines else []
+    return lines
+
+
+def rom_sha1(root: Path = REPO) -> str:
+    rom = root / "app/pokeemerald.gba"
+    return hashlib.sha1(rom.read_bytes()).hexdigest() if rom.is_file() else "no ROM built"
+
+
+def vouches(record: dict, check: dict) -> str:
+    """'' when a record that says `passed` is one of this check as it is defined; else what does not fit."""
+    if record.get("command") != check["command"] or record.get("kind") != check["kind"]:
+        return "its record is of another command than the table defines for it"
+    if record.get("exit_code") != 0 or type(record.get("exit_code")) is not int:
+        return f"its record says passed with exit code {record.get('exit_code')}"
+    lines = [line for line in [*(record.get("judged_on") or []), *(record.get("last_lines") or [])] if isinstance(line, str)]
+    state, why = judge(check, 0, "\n".join(lines))
+    if state != "passed":
+        return f"its record says passed, and the lines it holds do not: {why}"
+    if record.get("tree_clean") is not True:
+        return "it ran on a tree with changes that were not committed"
+    return ""
+
+
 def head(root: Path = REPO) -> str:
     return git("rev-parse", "HEAD", root=root).stdout.strip()
 
@@ -190,11 +254,10 @@ def run_check(name: str, check: dict, commit: str, root: Path = REPO) -> dict:
         out.seek(0)
         output = out.read()
     state, why = judge(check, code, output)
-    rom = root / "app/pokeemerald.gba"
     plain = re.sub(r"\x1b\[[0-9;]*[A-Za-z]", "", output)
     record = {"check": name, "commit": commit, "state": state, "why": why, "command": check["command"], "kind": check["kind"], "exit_code": code,
               "started": started, "ended": stamp(), "seconds": round(time.monotonic() - clock, 1), "tree_clean": not dirty(root),
-              "rom_sha1": hashlib.sha1(rom.read_bytes()).hexdigest() if rom.is_file() else "no ROM built",
+              "rom_sha1": rom_sha1(root), "judged_on": judged_on(check, plain),
               "last_lines": [line[:300] for line in plain.splitlines() if line.strip()][-KEPT_LINES:]}
     write_record(root, commit, name, record)
     return record
@@ -204,11 +267,20 @@ def run(base: str, only: str | None, root: Path = REPO) -> int:
     table = routing(root)
     if dirty(root):
         raise No(f"commit first: a record is for a commit, and this tree has changes ({dirty(root)[0]})")
-    commit = head(root)
-    checks, unknown = needed(changed(base, commit, root), table)
+    commit = covered(head(root), root)  # after the records were committed, a later run is still for the commit they are for
+    checks, unknown = both(changed(base, commit, root), table, table_at(base, root))
+    checks = {name: reasons for name, reasons in checks.items() if name in table["checks"]}  # one the pushed table lost cannot run: the gate asks a second party
     if only:
         if only not in checks:
             raise No(f"{only} is not a check this change needs ({', '.join(checks)})")
+        if table["checks"][only].get("needs_rom") and only != "build":
+            built = root / RECORDS / commit / "build.json"
+            try:
+                record = json.loads(built.read_text())
+            except (OSError, ValueError):
+                record = {}
+            if not isinstance(record, dict) or record.get("state") != "passed" or record.get("commit") != commit or record.get("rom_sha1") != rom_sha1(root):
+                raise No(f"{only} plays the ROM: run the build for this commit first (--only build); its record must name the ROM that is here now")
         checks = {only: checks[only]}
     failed, stopped_at = [], None
     for name in checks:
@@ -227,19 +299,35 @@ def run(base: str, only: str | None, root: Path = REPO) -> int:
 
 
 def covered(tip: str, root: Path = REPO) -> str:
-    """The commit the records must be for: tip, or the nearest ancestor that tip differs from only by check records."""
+    """The commit the records must be for: tip, or the nearest ancestor that tip differs from only by check records.
+    Only a commit with one parent is walked past: a merge is a commit of its own."""
     commit = tip
     while True:
-        parent = git("rev-parse", "--verify", "--quiet", f"{commit}^", root=root)
-        if parent.returncode:
+        parents = git("rev-list", "--parents", "-n", "1", commit, root=root).stdout.split()[1:]
+        if len(parents) != 1:
             return commit
-        files = git("diff", "--name-only", "--no-renames", parent.stdout.strip(), commit, root=root).stdout.splitlines()
+        files = git("diff", "--name-only", "--no-renames", parents[0], commit, root=root).stdout.splitlines()
         if not files or not all(path.startswith(f"{RECORDS}/") for path in files):
             return commit
-        commit = parent.stdout.strip()
+        commit = parents[0]
 
 
-def gate(base: str, tip: str, ref: str, root: Path = REPO) -> list[str]:
+def both(paths: list[str] | None, table: dict, older: dict | None) -> tuple[dict[str, list[str]], list[str]]:
+    """The checks the pushed table asks for and those the branch's own table asks for, in the order they run.
+    `older` None: the branch holds no table, so every check of the pushed one."""
+    checks, unknown = needed(paths, table)
+    if older is None:
+        for name in table["checks"]:
+            checks.setdefault(name, []).append("the branch holds no table of its own yet: every check")
+    else:
+        for name, reasons in needed(paths, older)[0].items():
+            checks.setdefault(name, []).append("the table the branch holds now asks for it" + (f" ({reasons[0]})" if reasons else ""))
+    known = list(table["checks"])
+    place = lambda name: ((table["tiers"].index(table["checks"][name]["tier"]), name != "build", known.index(name)) if name in known else (len(table["tiers"]), True, 0))  # noqa: E731
+    return {name: checks[name] for name in sorted(checks, key=place)}, unknown
+
+
+def gate(base: str, tip: str, ref: str, root: Path = REPO, remote: str | None = None) -> list[str]:
     """Why tip may not go to ref; an empty list when it may."""
     if tip == ZEROS:
         return [f"{ref} is not deleted from here"]
@@ -253,12 +341,20 @@ def gate(base: str, tip: str, ref: str, root: Path = REPO) -> list[str]:
     except (No, conf.ConfError, OSError) as why:
         return [str(why)]
     problems = []
-    if ref.endswith("/master") and table.get("master", {}).get("pushes_allowed") is not True:
-        problems.append(f"no push to master: {table.get('master', {}).get('why', 'it is not allowed in ' + ROUTING)}")
+    if ref.endswith("/master"):
+        if table.get("master", {}).get("pushes_allowed") is not True:
+            problems.append(f"no push to master: {table.get('master', {}).get('why', 'it is not allowed in ' + ROUTING)}")
+        seen = f"refs/remotes/{remote}/dev" if remote and re.fullmatch(r"[A-Za-z0-9._-]+", remote) else None
+        if not seen or git("merge-base", "--is-ancestor", tip, seen, root=root).returncode:
+            problems.append("master takes only what the remote's dev already holds (as this checkout last saw it): push to dev first, in a push of its own")
     if base != ZEROS and git("merge-base", "--is-ancestor", base, tip, root=root).returncode:
         return problems + [f"not a fast-forward: {ref} has commits this push would drop"]
-    checks, _ = needed(changed(base, tip, root), table)
+    older = table_at(base, root)
+    checks, _ = both(changed(base, tip, root), table, older)
+    asked_before = set(needed(changed(base, tip, root), older)[0]) if older else set()
+    second_parties = (older or table).get("second_parties", [])  # a push does not name its own second party
     commit = covered(tip, root)
+    records = {}
     for name in checks:
         shown = git("show", f"{tip}:{RECORDS}/{commit}/{name}.json", root=root)
         if shown.returncode:
@@ -270,15 +366,27 @@ def gate(base: str, tip: str, ref: str, root: Path = REPO) -> list[str]:
         except (ValueError, AssertionError):
             problems.append(f"{name}: its record cannot be read")
             continue
+        records[name] = record
         if record.get("commit") != commit or record.get("check") != name:
             problems.append(f"{name}: its record is for another commit or another check")
         elif record.get("state") == "skipped":
-            if record.get("by") not in table.get("second_parties", []) or not str(record.get("why", "")).strip():
-                problems.append(f"{name}: left out without the name of a second party ({', '.join(table.get('second_parties', []))}) and a reason")
+            if record.get("by") not in second_parties or not str(record.get("why", "")).strip():
+                problems.append(f"{name}: left out without the name of a second party ({', '.join(second_parties)}) and a reason")
         elif record.get("state") != "passed":
             problems.append(f"{name}: {record.get('state')}: {record.get('why')}")
-        elif record.get("tree_clean") is not True:
-            problems.append(f"{name}: it ran on a tree with changes that were not committed")
+        else:
+            defined = [table["checks"].get(name)] + ([older["checks"].get(name)] if name in asked_before else [])
+            if None in defined or any({key: one.get(key) for key in DEFINES} != {key: defined[0].get(key) for key in DEFINES} for one in defined):
+                problems.append(f"{name}: this push takes it out of the table or changes what it runs, and the branch's table asks for it: "
+                                f"a second party leaves it out for this commit (--skip), or the table changes in a push that does not need it")
+            elif fault := vouches(record, defined[0]):
+                problems.append(f"{name}: {fault}")
+    built = records.get("build", {})
+    for name, record in records.items():
+        if name != "build" and record.get("state") == "passed" and (table["checks"].get(name) or {}).get("needs_rom"):
+            if built.get("state") != "passed" or built.get("rom_sha1") != record.get("rom_sha1") or not re.fullmatch(r"[0-9a-f]{40}", str(record.get("rom_sha1"))):
+                problems.append(f"{name}: it played a ROM ({str(record.get('rom_sha1'))[:10]}) that the build's record for this commit does not name "
+                                f"({str(built.get('rom_sha1', 'no passing build'))[:10]})")
     return problems
 
 
@@ -292,26 +400,30 @@ def main(arguments: list[str] | None = None) -> int:
     parser.add_argument("--why")
     parser.add_argument("--gate", nargs=2, metavar=("BASE", "TIP"))
     parser.add_argument("--ref", default="refs/heads/dev")
+    parser.add_argument("--remote", help="the remote's name, as the hook gets it (a push to master is read against its dev)")
     args = parser.parse_args(arguments)
     try:
         if args.gate:
-            problems = gate(args.gate[0], args.gate[1], args.ref)
+            problems = gate(args.gate[0], args.gate[1], args.ref, remote=args.remote)
             for problem in problems:
                 print(f"no push to {args.ref}: {problem}", file=sys.stderr)
             return 1 if problems else 0
         table = routing()
         base = git("rev-parse", "--verify", "--quiet", f"{args.base}^{{commit}}").stdout.strip() or None
+        older = table_at(base)
         if args.skip:
-            if args.skip not in table["checks"] or args.by not in table.get("second_parties", []) or not (args.why or "").strip():
-                raise No(f"a check is left out with its name, --by one of {', '.join(table.get('second_parties', []))} and --why with the reason")
-            path = write_record(REPO, head(), args.skip, {"check": args.skip, "commit": head(), "state": "skipped", "by": args.by, "why": args.why.strip(),
+            parties = (older or table).get("second_parties", [])
+            if args.skip not in {**table["checks"], **(older or {}).get("checks", {})} or args.by not in parties or not (args.why or "").strip():
+                raise No(f"a check is left out with its name, --by one of {', '.join(parties)} and --why with the reason")
+            commit = covered(head())
+            path = write_record(REPO, commit, args.skip, {"check": args.skip, "commit": commit, "state": "skipped", "by": args.by, "why": args.why.strip(),
                                                           "recorded": stamp()})
-            print(f"{args.skip}: left out for {head()[:10]} by {args.by}; the record is {path.relative_to(REPO)}")
+            print(f"{args.skip}: left out for {commit[:10]} by {args.by}; the record is {path.relative_to(REPO)}")
             return 0
         if args.list:
-            checks, unknown = needed(changed(base, "HEAD"), table)
+            checks, unknown = both(changed(base, "HEAD"), table, older)
             for name, reasons in checks.items():
-                check = table["checks"][name]
+                check = table["checks"].get(name) or older["checks"][name]
                 print(f"{name} ({check['tier']}): {' '.join(check['command'])}\n    " + "\n    ".join(reasons[:4]) + (f"\n    and {len(reasons) - 4} more" if len(reasons) > 4 else ""))
             hook = git("config", "--get", "core.hooksPath").stdout.strip()
             print(f"{len(checks)} of {len(table['checks'])} checks for the change from {args.base if base else 'an unknown start'} to HEAD"

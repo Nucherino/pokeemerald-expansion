@@ -70,6 +70,7 @@ WRITTEN = {
     "agents/players/playthrough.py": {
         "model": (r'add_argument\("--model", default="([\w.-]+)"', {r'add_argument\(\s*"--model"': 1, r'"--model",\s*["\']': 0, **OTHER_WAYS["model"]}),
         "effort": (r'add_argument\("--effort", default="(\w+)"', {r'add_argument\(\s*"--effort"': 1, r'CLAUDE_CODE_EFFORT_LEVEL"\s*:\s*["\']': 0,
+                                                                 r"CLAUDE_CODE_EFFORT_LEVEL": 1,  # named once: where the session's environment gets args.effort
                                                                  **OTHER_WAYS["effort"]})},
     "agents/players/interview.py": {
         "model": (r'"--model", "([\w.-]+)"', {r"--model": 1, **OTHER_WAYS["model"]}),
@@ -161,6 +162,10 @@ def seats(root: Path) -> tuple[str, list[str]]:
     rows["player"] = re.findall(r"^\| Player \| (\w+), (\w+) effort", guide, re.M)
     for name in sorted(set(re.findall(r"`([\w-]+)`: \w+, \w+ effort", guide)) - set(table)):
         faults.append(f"agents/teams/README.md: it gives a model and an effort for {name}, which is not a seat in models.yaml")
+    for name, found in rows.items():  # a second line about a seat, worded another way, would say something this cannot read
+        about = len(re.findall(r"^\| Player \|", guide, re.M) if name == "player" else re.findall(rf"`{re.escape(name)}`:", guide))
+        if about > len(found):
+            faults.append(f"agents/teams/README.md: {about - len(found)} of its lines about the seat {name} do not give its model and effort as `Model, effort effort`")
     for name, found in rows.items():
         wanted = (str(table.get(name, {}).get("model")).capitalize(), str(table.get(name, {}).get("effort")))
         if not found or set(found) != {wanted}:

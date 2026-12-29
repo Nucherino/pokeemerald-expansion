@@ -14,11 +14,15 @@ file, in a folder outside every checkout: ~/.cache/monotype-locks, or the folder
 A job that cannot have its locks waits, and not without end: after locks.wait_minutes (or --wait) it fails with
 the state `lock-timeout`, exit code 74, and one line in failures.jsonl beside the locks that says what held them.
 A command that runs longer than its kind's `minutes` is stopped with the state `timed-out`, exit code 76: the
-command's own session is ended, and so is the session of every program its kind names as `detached` that runs in
-this checkout. A program the command started in yet another session, which the settings do not name, is not seen.
+command's own session is ended, and so is the session of every program its kind names as `detached` that this job
+started. A program the command started in yet another session, which the settings do not name, is not seen.
 
 A kind with `detached` programs (the players: their launcher returns at once and the games go on): the job lasts,
-with its locks and its limit, until none of those programs runs in this checkout.
+with its locks and its limit, until none of those programs that it started still runs. "It started" is read from
+the mark `run` puts in its command's environment (MONOTYPE_JOB, the job's id), which every program the command
+starts inherits; and only an interpreter (python, uv, a shell) with the program among its first words counts. So a
+players line started by hand, an editor or a `tail` on one of those files is neither waited for nor stopped; and a
+program that empties its environment before it starts another would not be seen (none of the players' tools does).
 
 A holder is the `run` process, the command it started and the kind's detached programs. When all are gone the lock
 is taken over, and the taker says so. When the `run` process is gone (killed) and the rest still runs, the lock
@@ -28,7 +32,8 @@ A `run` that is asked to stop (SIGTERM, SIGHUP, Ctrl-C) stops its command and fr
 Emulators that no lock accounts for (a script started by hand, a player) are counted too, from /proc, so a job
 waits for them as well; the tools themselves are not changed and take no lock when run by hand. That is the limit of
 this file: it keeps jobs started through `run` apart from each other and from what it can see running; it does not
-stop a person or an agent from starting a tool beside them. A holders file that cannot be read stops every `run`
+stop a person or an agent from starting a tool beside them. `busy` errs on the side of no build: any script of
+agents/sim, tests/play or agents/players that runs in the checkout counts, also one that plays no ROM. A holders file that cannot be read stops every `run`
 until it is put right; one that was deleted reads as "nothing is held".
 """
 import argparse
@@ -53,6 +58,7 @@ LOCK_TIMEOUT, TIMED_OUT = 74, 76  # exit codes of `run`: the locks were not had 
 GUARD_SECONDS = 30  # how long anything waits for the guard of the holders file
 PROC = Path("/proc")
 RUNS_A_SCRIPT = re.compile(r"python[0-9.]*|uv|sh|bash|dash")
+MARK = "MONOTYPE_JOB"  # in the environment of a job's command, and so of all it starts: the job's id
 TOOLS = ("agents/sim", "tests/play", "agents/players")  # a script from here, run in a checkout, plays that checkout's ROM
 
 
@@ -138,12 +144,24 @@ def path_of(word: str, pid: int) -> Path | None:
         return None
 
 
-def detached(checkout: Path, entries: list[str]) -> list[int]:
-    """The processes that run one of these programs of this checkout (a kind's `detached` list)."""
+def job_of(pid: int) -> str | None:
+    """The job a process was started for: the mark in its environment. None: no mark, or its environment is not ours to read."""
+    try:
+        for entry in (PROC / str(pid) / "environ").read_bytes().split(b"\0"):
+            if entry.startswith(MARK.encode() + b"="):
+                return entry[len(MARK) + 1:].decode(errors="replace")
+    except OSError:
+        pass
+    return None
+
+
+def detached(checkout: Path, entries: list[str], job: str) -> list[int]:
+    """The processes this job started that run one of these programs of this checkout (a kind's `detached` list): an
+    interpreter with the program among its first words, and the job's mark in its environment."""
     wanted = {Path(os.path.realpath(checkout / entry)) for entry in entries}
     names = {path.name for path in wanted}
-    return [pid for pid, _, words in (programs() if wanted else []) if pid != os.getpid()
-            and any(Path(word).name in names and path_of(word, pid) in wanted for word in words)]
+    return [pid for pid, _, words in (programs() if wanted else []) if pid != os.getpid() and RUNS_A_SCRIPT.fullmatch(Path(words[0]).name)
+            and any(Path(word).name in names and path_of(word, pid) in wanted for word in words[1:6]) and job_of(pid) == job]
 
 
 def alive(holder: dict) -> str:
@@ -153,7 +171,7 @@ def alive(holder: dict) -> str:
     rest = session_alive(holder["session"]) if holder.get("session") else []
     if rest:
         return f"its `run` is gone and its command still runs (process {', '.join(map(str, rest))})"
-    left = detached(Path(holder["checkout"]), holder.get("detached") or [])
+    left = detached(Path(holder["checkout"]), holder.get("detached") or [], holder["job"])
     return f"its `run` is gone and what its command left behind still runs (process {', '.join(map(str, left))})" if left else ""
 
 
@@ -162,7 +180,8 @@ def whole(holder) -> bool:
             and type(holder.get("pid")) is int and isinstance(holder.get("started"), (str, type(None)))
             and isinstance(holder.get("groups"), list) and all(isinstance(group, str) for group in holder["groups"])
             and type(holder.get("emulators")) is int and isinstance(holder.get("session"), (int, type(None)))
-            and isinstance(holder.get("until"), (int, float, type(None))) and isinstance(holder.get("detached", []), list))
+            and isinstance(holder.get("until"), (int, float, type(None))) and type(holder.get("until")) is not bool
+            and isinstance(holder.get("detached", []), list) and all(isinstance(entry, str) for entry in holder.get("detached", [])))
 
 
 class Locks:
@@ -215,7 +234,7 @@ class Locks:
                 self.failure(h["job"], h["kind"], "timed-out", self.clock() - h["until"], [alive(h)])
                 if h.get("session"):
                     stop(h["session"])
-                stop_detached(Path(h["checkout"]), h.get("detached") or [])
+                stop_detached(Path(h["checkout"]), h.get("detached") or [], h["job"])
         gone = [h for h in holders if not alive(h)]
         return [h for h in holders if h not in gone], gone
 
@@ -342,8 +361,10 @@ def busy(checkout: Path = REPO) -> str:
     return ""
 
 
-def stop_detached(checkout: Path, entries: list[str]) -> None:
-    for session in {session_of(pid) for pid in detached(checkout, entries)} - {None, os.getsid(0)}:
+def stop_detached(checkout: Path, entries: list[str], job: str) -> None:
+    """Ends the sessions of what this job left running. Each was started under the job's command (the mark says so), in
+    a session the command or one of its programs opened: nothing that was there before the job is in one of them."""
+    for session in {session_of(pid) for pid in detached(checkout, entries, job)} - {None, os.getsid(0)}:
         stop(session)
 
 
@@ -374,11 +395,11 @@ def run(job: str, kind_name: str, command: list[str], wait_minutes: float | None
     if threading.current_thread() is threading.main_thread():
         handlers = {number: signal.signal(number, asked_to_stop) for number in (signal.SIGTERM, signal.SIGHUP, signal.SIGINT)}
     try:
-        child = subprocess.Popen(command, cwd=root, start_new_session=True, stdout=output, stderr=subprocess.STDOUT if output else None)
+        child = subprocess.Popen(command, cwd=root, start_new_session=True, stdout=output, stderr=subprocess.STDOUT if output else None, env={**os.environ, MARK: job})
         locks.bind(job, child.pid, time.time() + limit)
         try:
             code = child.wait(timeout=limit)
-            while detached(root, leaves):  # the players' launcher has returned and the games go on: the job is not over
+            while detached(root, leaves, job):  # the players' launcher has returned and the games go on: the job is not over
                 if time.monotonic() - began > limit:
                     raise subprocess.TimeoutExpired(command, limit)
                 time.sleep(poll)
@@ -398,7 +419,7 @@ def run(job: str, kind_name: str, command: list[str], wait_minutes: float | None
             signal.signal(number, signal.SIG_IGN)
         if child is not None and session_alive(child.pid):
             stop(child.pid)
-        stop_detached(root, leaves)  # none is left after a job that ended by itself
+        stop_detached(root, leaves, job)  # none is left after a job that ended by itself
         try:
             locks.release(job)
         except LocksDamaged as damaged:

@@ -48,3 +48,4 @@ The documents outside the simulator's hashed files name the five families the sa
 - 2026-12-29, the orchestrator: reviewer set to 'code-reviewer' (it was 'unknown').
 - 2026-12-29, the orchestrator: Built: the five families are stated in agents/sim/README.md, The switches, with each family's switches and the older words (the Dec 28 brief, BAL-029, calibration/pacing.py's lever 5) explained and left as written; the balance brief, the commands document and the handoff point there. agents/teams/README.md has the owner's rule on how many agents a kind of work may start, and step 6 of a round names the reviewer, the checks before dev and QA. No file of the experiment hash and nothing under agents/sim/calibration/ changed.
 - 2026-12-29, the orchestrator: testing to review.
+- 2026-12-29, orchestrator: Review: accept. One sentence corrected after it: the first line of calibration/pacing.py says lever 5 and does not count four.

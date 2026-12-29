@@ -468,6 +468,37 @@ class Run(Machine):
         self.assertEqual(self.run_job("--job", "second", "--kind", "left-behind", "--wait", "0.005", "--", "true").returncode, locks.LOCK_TIMEOUT)
         os.kill(player, signal.SIGKILL)
 
+    def test_what_the_job_did_not_start_is_neither_waited_for_nor_stopped(self) -> None:
+        """What got past the second version: a `tail` on the players' file, or a players line started by hand, held the job to its limit and was then killed."""
+        self.settings("retired_profiles:", MADE_UP_KIND.replace("MINUTES", "0.03") + "retired_profiles:")
+        self.settings("  poll_seconds: 5\n", "  poll_seconds: 0.1\n")
+        self.launcher(0)  # writes the stand-in players' program
+        by_hand = [subprocess.Popen(words, cwd=self.one, start_new_session=True, env=env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL) for words, env in (
+            (["tail", "-f", "agents/players/playthrough.py"], None),                                              # names the file, runs nothing of it
+            ([sys.executable, "agents/players/playthrough.py", "60"], None),                                       # the program itself, started by a person
+            ([sys.executable, "agents/players/playthrough.py", "60"], {**os.environ, "MONOTYPE_JOB": "another"}),  # another job's
+            (["tail", "-f", "agents/players/playthrough.py"], {**os.environ, "MONOTYPE_JOB": "r6-fire"}))]         # this job's mark, and no interpreter of it
+        self.started += by_hand
+        wait_until(self, lambda: len(locks.detached(self.one, ["agents/players/playthrough.py"], "another")) == 1)
+        began = time.monotonic()
+        done = self.run_job("--job", "r6-fire", "--kind", "left-behind", "--", "sh", "-c", "exit 3")
+        self.assertEqual((done.returncode, done.stderr), (3, ""))  # its own exit code, and at once: not the limit's
+        self.assertLess(time.monotonic() - began, 1.5)
+        self.assertEqual([process.poll() for process in by_hand], [None] * 4)  # all four still run
+        self.assertEqual(self.locks().read(), [])
+        self.assertEqual((locks.job_of(by_hand[2].pid), locks.job_of(by_hand[0].pid), locks.job_of(2 ** 22 + 7)), ("another", None, None))
+
+    def test_a_holder_with_odd_entries_is_a_damaged_file(self) -> None:
+        self.take("sim-a", "sim-share", holder=self.process())
+        file = self.locks().where / "holders.json"
+        good = json.loads(file.read_text())
+        for odd in ({"detached": [1]}, {"detached": "x"}, {"until": True}, {"emulators": "1"}):
+            with self.subTest(odd=odd):
+                file.write_text(json.dumps([{**good[0], **odd}]))
+                with self.assertRaises(locks.LocksDamaged):
+                    self.locks().read()
+                self.assertEqual(self.run_job("--job", "x", "--kind", "sim-share", "--", "true").returncode, 2)
+
     def test_no_command_and_an_unknown_kind(self) -> None:
         self.assertEqual(self.run_job("--job", "x", "--kind", "mining", "--", "true").returncode, 2)
         self.assertEqual(self.run_job("--job", "x", "--kind", "smoke").returncode, 2)

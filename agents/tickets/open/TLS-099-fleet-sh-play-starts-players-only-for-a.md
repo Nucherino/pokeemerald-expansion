@@ -48,3 +48,4 @@ tokens: 0
 - 2026-12-29, the orchestrator: tests set to 'tests/tools_check.py (Fleet, Batch); the real play line run, starting nothing' (it was 'unknown').
 - 2026-12-29, the orchestrator: depends_on set to '-' (it was 'unknown').
 - 2026-12-29, the orchestrator: Second review, fix: a job starts only if dev's own agents/config/resources.yaml records the owner's spending approval (approved, a day up to today, the owner's words, the allowance check, marks); this checkout's copy does not count. tools_check has the ten ways it can be missing.
+- 2026-12-29, orchestrator: Second review (code-reviewer, a second pass on the fixes): accept. The play line reads the spending approval; taking that line out fails 11 tests.

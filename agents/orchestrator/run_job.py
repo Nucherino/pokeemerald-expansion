@@ -10,7 +10,8 @@ Nothing runs (exit 3, one line that says why) unless all of this holds:
 - it is not held: it has the owner's dated yes where it needs one, and the spending approval is recorded where it
   costs tokens (scheduler.py, `held`);
 - the folders a game is made of, played with and checked with (SOURCES) are in this checkout exactly those of the
-  job's commit, with nothing changed and nothing new in them, and the built ROM has the job's sha1;
+  job's commit, with nothing changed and nothing new in them, and the built ROM has the job's sha1; a file of the
+  stored results that the command names (a simulator job's levels, shapes or options) is the commit's as well;
 - this try of the job has no record here yet.
 
 Then the command runs through locks.py (the kind's locks, its limit on waiting and on running). A job whose command
@@ -84,6 +85,11 @@ def this_checkout(job: dict) -> None:
     if changed.returncode or changed.stdout.strip():
         first = changed.stdout.splitlines()[0][3:] if changed.stdout.strip() else "git status failed"
         raise No(f"the sources here have changes that are not committed ({first})")
+    own = f"agents/results/rounds/{job.get('round')}/jobs/{job['id']}/"
+    for word in job.get("command") or []:  # what the command reads from the stored results (levels, shapes, options) is the commit's too
+        if word.startswith("agents/results/") and not word.startswith(own) and (
+                job_auth.git("ls-files", "--error-unmatch", "--", word).returncode or job_auth.git("diff", "--quiet", commit, "--", word).returncode):
+            raise No(f"its command reads {word}, which is not here as the job's commit {commit[:10]} has it")
     rom = REPO / "app/pokeemerald.gba"
     if not rom.is_file():
         raise No("there is no built ROM here")

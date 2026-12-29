@@ -69,7 +69,9 @@ PROPOSAL_SECTIONS = ["What", "Expected outcome", "Proposed change", "Accepted wh
 YES = r"(\d{4}-\d{2}-\d{2}): \S.*"
 HEAD = re.compile(r"---\n(.*?\n)---\n", re.S)  # the header: from the first line to the next line that is only ---
 FILE = r"[A-Z]+-[0-9]+-.*\.md"  # a ticket's file
-NUMBER = r"[0-9]+"
+NUMBER = r"[0-9]{1,15}"
+WHO = r"[A-Za-z0-9][A-Za-z0-9 ._-]*"  # a builder's or a reviewer's name: nothing in it that could end the Log's quoting of it
+ALWAYS = ["What", "Proposed change", "Log"]  # the sections every ticket has, also one migrated from the old form
 PATH = r"[A-Za-z0-9_.][A-Za-z0-9_.*?\[\]/-]*"  # a file, a folder or a pattern, written from the repository's root
 LOCK_SECONDS = 30
 
@@ -133,7 +135,9 @@ def tickets() -> list[tuple[Path, dict]]:
 def migrated() -> dict[str, tuple[str, str]]:
     """id: (the status it had in the old form, the state it was given), for every ticket migrated on Dec 29, 2026."""
     table = HERE / "migration.tsv"
-    rows = [line.split("\t") for line in table.read_text().splitlines()[1:]] if table.exists() else []
+    rows = [line.split("\t") for line in table.read_text().splitlines()[1:] if line.strip()] if table.exists() else []
+    if any(len(row) < 3 for row in rows):
+        raise No("migration.tsv cannot be read: each of its lines is a ticket's id, its old status and its new state, with tabs between them")
     return {row[0]: (row[1], row[2]) for row in rows}
 
 
@@ -185,8 +189,9 @@ def paths_fault(value: str) -> str:
 
 
 def person(name: str) -> str:
-    """A builder's or reviewer's name without what does not make it another one: case, marks, a leading `the`."""
-    return re.sub(r"^the(?=.)", "", re.sub(r"[^a-z0-9]+", "", name.lower()))
+    """A builder's or reviewer's name without what does not make it another one: case, marks, the word `the` before
+    it. Two names that differ in a letter or a digit are two (coder-1, coder-01)."""
+    return re.sub(r"[^a-z0-9]+", "", re.sub(r"^[^a-z0-9]*the[^a-z0-9]+", "", name.lower()))
 
 
 def earlier_builders(body: str) -> list[str]:
@@ -249,8 +254,8 @@ def faults(rows: list[tuple[Path, dict]] | None = None) -> list[str]:
         for field in ("seen", "tokens"):
             if not re.fullmatch(NUMBER, t[field]) and not (was_old and t[field] == UNKNOWN):
                 no(f"{name}: {field} is not a number")
-        if not was_old and path.is_file():
-            missing = [heading for heading in SECTIONS if not re.search(rf"^## {re.escape(heading)}\n", body_of(path), re.M)]
+        if path.is_file():
+            missing = [heading for heading in (ALWAYS if was_old else SECTIONS) if not re.search(rf"^## {re.escape(heading)}\n", body_of(path), re.M)]
             if missing:
                 no(f"{name}: it has no section {', '.join(missing)}")
         state = t["resume"] if t["status"] in HELD and t["resume"] in ORDER else t["status"]
@@ -347,6 +352,8 @@ def set_field(ticket_id: str, field: str, value: str, by: str = "the orchestrato
         raise No(f"{ticket_id} is {t['status']}: its builder does not change now. Move it back to implementing first")
     if field == "reviewer" and person(value) in {person(name) for name in earlier_builders(body)}:
         raise No(f"{value} built {ticket_id} at some time (its Log says so) and cannot be its reviewer")
+    if field in ("assignee", "reviewer") and value and not re.fullmatch(WHO, value):
+        raise No("a builder's or a reviewer's name is letters, digits, spaces, dots and dashes")
     was, t[field] = t[field], value or NONE
     refuse_new_faults(ticket_id, t, path)
     write(path, t, body if field in QUIET else add_to(body, "Log", log_line(by, f"{field} set to '{t[field]}' (it was '{was}').")))
@@ -607,7 +614,7 @@ def main(arguments: list[str] | None = None) -> int:
             return 1
         if wrong:  # the change did not add them (it would have been refused): they were there before
             print(f"done. The tickets have {len(wrong)} faults that were there before:\n" + "\n".join(wrong), file=sys.stderr)
-    except No as why:
+    except (No, OSError, UnicodeError) as why:
         print(f"refused: {why}", file=sys.stderr)
         return 1
     finally:

@@ -7,7 +7,7 @@ as_of: "2026-12-29"
 pool:
   slots: 18                       # cloud sessions a round may use at once (the owner's number)
   orchestrator_counts: unknown    # whether the orchestrator's own session is one of the sessions an account runs at once: not recorded
-  test_slots: 2                   # slots that simulation never takes, so that tests never wait for it
+  test_slots: 2                   # pool slots that simulation never takes. On this machine a queued test still waits for a queued simulation that runs
   idle_simulator_slots: 2         # at most this many slots for approved idle simulator work (the owner, Dec 29)
   idle_simulator_allowed: false   # none starts before the owner approves a list of such work and what it may spend
 spending:
@@ -42,10 +42,13 @@ groups:
 # needs_model: it starts model sessions that cost tokens, so it needs the owner's yes each time.
 # commands: what a job of the kind may run. `start`: its first words, word for word. `rest`: a pattern that all the
 # words after them, each with a space before it, must match as a whole; so no other goal, option, variable or folder
-# can ride along, and a tool that takes -j takes at most the emulators its kind is counted with. A word that is not
-# a plain one is refused whatever the pattern says. An empty list: the job is a session's own work, with no command.
+# can ride along unless the pattern names it, and a tool that takes -j takes at most the emulators its kind is counted
+# with. A word that is not a plain one is refused whatever the pattern says. A simulator job must name its two result
+# files, and the queue holds them to the job's own folder of its round (scheduler.py); what it reads (levels, shapes,
+# an earlier run's options) is a CSV or JSON file under agents/results or agents/sim, never one in agents/runs.
+# An empty list: the job is a session's own work, with no command.
 # detached: programs the command leaves running when it returns. The job lasts, with its locks and its time limit,
-# until none of them runs in this checkout; at the limit they are stopped.
+# until none of them that the job started still runs; at the limit those are stopped (locks.py says how it knows).
 job_kinds:
   unit-tests:
     priority: blocking-test
@@ -130,7 +133,7 @@ job_kinds:
     needs_model: false            # the fights need none; the session that looks after a cloud machine does
     commands:
       - start: [uv, run, agents/sim/sim.py]
-        rest: " -j [1-4]( (--mode (played|controlled)|--(delta|offsets)( -?[0-9]+)+|--lever( [a-z_]+=[A-Za-z0-9_.-]+)+|--profile [a-z0-9_]+|(--seed|-n|--rerun|--fights|--weak) [0-9]+|--bosses( [A-Z0-9_]+)+|--types( [A-Z]+)+|--advice( [a-z0-9_]+)+|--teams (real|sampled)|--skill [a-z]+|--after-loss|--healed|--replay|--(levels|config|shapes|out|summary) agents/(results|runs|sim)/[A-Za-z0-9_/-]+([.][a-z]+)*))*"
+        rest: " -j [1-4] --out agents/results/rounds/[a-z0-9][a-z0-9._-]*/jobs/[a-z0-9][a-z0-9._-]*/[a-z0-9_-]+[.]csv --summary agents/results/rounds/[a-z0-9][a-z0-9._-]*/jobs/[a-z0-9][a-z0-9._-]*/[a-z0-9_-]+[.]csv( (--mode (played|controlled)|--(delta|offsets)( -?[0-9]+)+|--lever( [a-z_]+=[A-Za-z0-9_.-]+)+|--profile [a-z0-9_]+|(--seed|-n|--rerun|--fights|--weak) [0-9]+|--bosses( [A-Z0-9_]+)+|--types( [A-Z]+)+|--advice( [a-z0-9_]+)+|--teams (real|sampled)|--skill [a-z]+|--after-loss|--healed|--replay|--(levels|shapes) agents/(results|sim)/[A-Za-z0-9_/-]+[.]csv|--config agents/results/[A-Za-z0-9_/-]+[.]json))*"
   fleet-share:
     priority: full-fleet
     emulators: 3                  # three games at once on one machine
@@ -217,7 +220,7 @@ job_kinds:
     needs_model: false
     commands:
       - start: [uv, run, agents/sim/sim.py]
-        rest: " -j [1-4]( (--mode (played|controlled)|--(delta|offsets)( -?[0-9]+)+|--lever( [a-z_]+=[A-Za-z0-9_.-]+)+|--profile [a-z0-9_]+|(--seed|-n|--rerun|--fights|--weak) [0-9]+|--bosses( [A-Z0-9_]+)+|--types( [A-Z]+)+|--advice( [a-z0-9_]+)+|--teams (real|sampled)|--skill [a-z]+|--after-loss|--healed|--replay|--(levels|config|shapes|out|summary) agents/(results|runs|sim)/[A-Za-z0-9_/-]+([.][a-z]+)*))*"
+        rest: " -j [1-4] --out agents/results/rounds/[a-z0-9][a-z0-9._-]*/jobs/[a-z0-9][a-z0-9._-]*/[a-z0-9_-]+[.]csv --summary agents/results/rounds/[a-z0-9][a-z0-9._-]*/jobs/[a-z0-9][a-z0-9._-]*/[a-z0-9_-]+[.]csv( (--mode (played|controlled)|--(delta|offsets)( -?[0-9]+)+|--lever( [a-z_]+=[A-Za-z0-9_.-]+)+|--profile [a-z0-9_]+|(--seed|-n|--rerun|--fights|--weak) [0-9]+|--bosses( [A-Z0-9_]+)+|--types( [A-Z]+)+|--advice( [a-z0-9_]+)+|--teams (real|sampled)|--skill [a-z]+|--after-loss|--healed|--replay|--(levels|shapes) agents/(results|sim)/[A-Za-z0-9_/-]+[.]csv|--config agents/results/[A-Za-z0-9_/-]+[.]json))*"
 # Tuning profiles made for an earlier game. A job that names one is refused (the owner, Dec 29).
 retired_profiles:
   - combined_1

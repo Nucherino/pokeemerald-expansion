@@ -76,9 +76,9 @@ class MadeUp(unittest.TestCase):
         path.write_text(json.dumps({"job": job, "kind": "sim-share", "try": attempt, "slot": 3, "commit": COMMIT, "rom_sha1": ROM, "state": state,
                                     "exit_code": 0 if state == "done" else 1, "started": "2027-01-05T09:00:00Z", "ended": "2027-01-05T10:00:00Z", "minutes": 60, **more}))
 
-    def game(self, name: str, state: str = "done", without: tuple = (), **status) -> None:
+    def game(self, name: str, state: str = "done", without: tuple = (), again: bool = False, **status) -> None:
         folder = self.root / "agents/saved_runs" / name
-        folder.mkdir(parents=True)
+        folder.mkdir(parents=True, exist_ok=again)
         for file in aggregate.NEEDED:
             if file not in without:
                 (folder / file).write_text(json.dumps({"state": state, "badges": 8, "type": name.split("-")[0].upper(), "travel": "flyer", **status}) if file == "status.json" else "x")
@@ -96,7 +96,7 @@ class MadeUp(unittest.TestCase):
         self.assertEqual((m["counts"]["jobs_planned"], m["counts"]["jobs_missing"], m["counts"]["jobs_failed"]), (4, 1, 1))
         said = aggregate.summary(m)
         self.assertIn("MISSING job: sim-ice has no record", said)
-        self.assertIn("FAILED job: sim-grass: timed-out at try 1", said)
+        self.assertIn("FAILED job: sim-grass: timed-out with exit code 1 at try 1", said)
         self.record("sim-grass", 2, "done")
         self.record("sim-ice", 1, "done")
         whole = aggregate.collect("r9", self.root)
@@ -123,6 +123,64 @@ class MadeUp(unittest.TestCase):
         self.assertEqual(aggregate.collect("r9", self.root)["comparable"], "yes")
         self.describe(games={}, jobs=["sim-fire", "sim-water", "sim-grass", "sim-ice"], recorded={"commit": "4" * 40, "rom_sha1": ROM})
         self.assertEqual(aggregate.collect("r9", self.root)["comparable"], "no")  # one commit, and not the round's
+        self.describe(games={}, jobs=["sim-fire", "sim-water", "sim-grass", "sim-ice"], recorded={"commit": COMMIT, "rom_sha1": "9" * 40})
+        other_rom = aggregate.collect("r9", self.root)
+        self.assertEqual(other_rom["comparable"], "no")  # one ROM, and not the round's
+        self.assertIn("not comparable: 1 commits and 1 ROMs among the round's games and jobs; none is the ROM the round records (9999999999)", other_rom["gaps"])
+        self.describe(games={}, jobs=["sim-fire", "sim-water", "sim-grass", "sim-ice"], recorded={"commit": "unknown", "rom_sha1": "unknown"})
+        self.assertEqual(aggregate.collect("r9", self.root)["comparable"], "yes")  # shown by the records themselves
+
+    def test_a_job_is_done_only_with_exit_code_0(self) -> None:
+        for job in ("sim-fire", "sim-water", "sim-grass"):
+            self.record(job, 1, "done")
+        for code in (1, "0", None, True, "unknown"):
+            with self.subTest(code=code):
+                self.record("sim-ice", 1, "done", exit_code=code)
+                m = aggregate.collect("r9", self.root)
+                self.assertEqual((m["complete"], m["failed"]["jobs"]), ("no", ["sim-ice"]))
+        self.record("sim-ice", 1, "done", exit_code=0)
+        self.assertEqual(aggregate.collect("r9", self.root)["complete"], "yes")
+
+    def test_a_game_that_is_not_done_is_not_done(self) -> None:
+        """What got past the first version: games still playing, parked or new, with empty files, counted as a complete round."""
+        names = [f"{kind}-average-0-r9a" for kind in ("fire", "water", "grass", "ice", "dark", "bug", "rock")]
+        self.describe(games={"r9a": names}, jobs=[])
+        for name, state in zip(names, ("done", "playing", "parked", "new", "running", "unknown", "failed")):
+            self.game(name, state=state)
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["complete"], m["counts"]["games_failed"], m["failed"]["games"]), ("no", 6, sorted(names[1:])))
+        self.assertIn("FAILED game: water-average-0-r9a: its state is playing, not done", aggregate.summary(m))
+        for name in names[1:]:
+            self.game(name, again=True)
+        self.assertEqual(aggregate.collect("r9", self.root)["complete"], "yes")
+        (self.root / "agents/saved_runs" / names[0] / "game.sav").write_text("")
+        cut = aggregate.collect("r9", self.root)
+        self.assertEqual((cut["complete"], cut["failed"]["games"], cut["games"][2]["files"]["missing"]), ("no", [names[0]], ["game.sav (empty)"]))
+        self.assertIn("FAILED game: fire-average-0-r9a: without game.sav (empty)", aggregate.summary(cut))
+
+    def test_a_games_own_facts_are_read_and_nothing_else_is_filled_in(self) -> None:
+        names = ["fire-average-0-r9a", "water-average-0-r9a"]
+        self.describe(games={"r9a": names}, jobs=[])
+        self.game(names[0], commit=COMMIT, rom_sha1=ROM, model="haiku", effort="high", temper="story", slot=4, started="2027-01-05T09:00:00Z")
+        self.game(names[1], commit=COMMIT, rom_sha1=ROM, model="", effort=None, temper=["story"])
+        m = aggregate.collect("r9", self.root)
+        fire, water = (next(g for g in m["games"] if g["name"] == name) for name in names)
+        self.assertEqual({fact: fire[fact] for fact in aggregate.PER_GAME}, {"commit": COMMIT, "rom_sha1": ROM, "model": "haiku", "effort": "high", "temper": "story", "slot": 4,
+                                                                             "session_title": "unknown", "started": "2027-01-05T09:00:00Z", "ended": "unknown"})
+        self.assertEqual((water["model"], water["effort"], water["temper"]), ("unknown", "unknown", "unknown"))  # an empty or odd value is not a fact
+        self.assertEqual((m["complete"], m["comparable"]), ("yes", "yes"))  # both games name the round's commit and ROM
+        self.assertIn("no game of the round records its session_title, ended: each is unknown", m["gaps"])
+        self.game(names[1], again=True, commit=COMMIT, rom_sha1="8" * 40)
+        self.assertEqual(aggregate.collect("r9", self.root)["comparable"], "no")
+
+    def test_a_game_in_another_types_folder_and_a_round_that_plans_nothing(self) -> None:
+        self.describe(games={"r9a": ["fire-average-0-r9a"]}, jobs=[])
+        self.game("fire-average-0-r9a", type="WATER")
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["complete"], m["faults"]), ("no", ["fire-average-0-r9a: its status.json says type WATER, and its folder's name says FIRE"]))
+        self.describe(games={}, jobs=[])
+        empty = aggregate.collect("r9", self.root)
+        self.assertEqual((empty["complete"], empty["faults"]), ("no", ["the round plans no game and no job: there is nothing to be complete"]))
 
     def test_games_missing_cut_short_and_not_planned(self) -> None:
         self.describe(games={"r9a": ["fire-average-0-r9a", "water-average-1-r9a", "grass-average-2-r9a", "ice-average-0-r9a"], "r9s": "one game a type"}, jobs=[])

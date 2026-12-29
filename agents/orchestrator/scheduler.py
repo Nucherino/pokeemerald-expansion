@@ -16,9 +16,12 @@ machine reads it as the branch `dev` has it on GitHub (run_job.py), so an order 
 orchestrator has pushed it there.
 
 What the queue keeps to (agents/config/resources.yaml has the numbers). Every rule is checked when a job is added
-AND again each time the queue is planned or a job is started, so an entry changed by hand gains nothing:
-- an entry that is not whole (its kind, where it runs, its state, its tries, its commit and ROM, its command) is
-  reported as INVALID and never planned;
+AND again each time the queue is planned or a job is started. An entry changed by hand is judged like a new one;
+what the script cannot see is a hand that sets a running job's state to done:
+- an entry that is not whole (its kind, where it runs, its state, its tries, its commit and ROM, its command), two
+  entries with one id, and two entries that hold one slot are reported as INVALID and never planned; and while
+  such an entry says it is assigned or running, or its state cannot be read, it may hold a slot or this machine,
+  so nothing else is given one until it is put right;
 - the order of priorities, the owner's seven and then the idle simulator work; inside one priority, first come;
 - no job is taken from a slot once it has one, and simulation never takes the first `test_slots` slots; on this
   machine one queued job runs at a time, in the same order, so a test is not ordered beside a simulation;
@@ -33,7 +36,10 @@ AND again each time the queue is planned or a job is started, so an entry change
   the planner names the work by (for a simulator share: its experiment hash and its lines, which sim.py prints);
   the script does not compute it. A retired tuning profile is refused;
 - a command must start, word for word, as one of its kind's commands, and all its other words must match that
-  command's pattern as a whole (no other goal, option, variable or folder);
+  command's pattern as a whole: a goal, an option or a path the pattern does not name is refused. What the pattern
+  does name is allowed, so a pattern is as safe as it is narrow. A simulator job writes its two result files into
+  its own folder of its round (agents/results/rounds/ROUND/jobs/ID/) and nowhere else, and reads levels, shapes
+  and an earlier run's options only from CSV and JSON files under agents/results and agents/sim;
 - a pool job that misses two "still running" files, runs longer than its kind's minutes, or is not started half an
   hour after it got its slot is reported, not touched; a failed or lost job goes back in the queue once per retry,
   and after that it is stopped and the plan asks for a ticket; a pool job's slot is free again only when the
@@ -59,11 +65,14 @@ import locks  # noqa: E402
 REPO = Path(__file__).resolve().parents[2]
 QUEUE = REPO / "agents/orchestrator/queue.json"
 HEARTBEAT_MINUTES = 15  # a machine writes its "still running" file at least this often; two missed: look
+ROUNDS = "agents/results/rounds"
+WRITES = ("--out", "--summary")  # the options of a job's command that name a file it writes
 SHA = r"[0-9a-f]{40}"
 NAME = r"[a-z0-9][a-z0-9._-]{0,63}"
 WORD = r"[A-Za-z0-9_./=,:+@%-]+"  # what a word of a job's command may be made of
 STATES = ("waiting", "assigned", "running", "done", "stopped")
 MOST_TRIES = 9
+LOCK_SECONDS = 30  # how long a command waits for another that is writing the queue
 KEPT = ("id", "kind", "where", "commit", "rom_sha1", "command", "key", "profile", "repeat_on_purpose", "pin_slot", "owner_yes", "round", "note")
 
 
@@ -105,8 +114,9 @@ def plain(text) -> str:
 
 
 @contextlib.contextmanager
-def locked(path: Path, seconds: float = 30):
+def locked(path: Path, seconds: float | None = None):
     """One writer of a queue file at a time on this machine: held from the read to the write."""
+    seconds = LOCK_SECONDS if seconds is None else seconds
     folder = locks.folder()
     folder.mkdir(parents=True, exist_ok=True)
     with open(folder / f"queue-{hashlib.sha1(str(path.resolve()).encode()).hexdigest()[:12]}.lock", "w") as handle:
@@ -122,6 +132,33 @@ def locked(path: Path, seconds: float = 30):
         yield
 
 
+def settings_fault(settings) -> str:
+    """'' when agents/config/resources.yaml has what this script reads from it, in the shape it reads it."""
+    where = "agents/config/resources.yaml"
+    if not isinstance(settings, dict):
+        return f"{where} is not a list of settings"
+    pool, priorities, kinds = settings.get("pool"), settings.get("priorities"), settings.get("job_kinds")
+    if not isinstance(priorities, list) or not priorities or not all(isinstance(name, str) for name in priorities):
+        return f"{where}: priorities is not a list of names"
+    if not isinstance(pool, dict) or any(type(pool.get(name)) is not int or pool[name] < 0 for name in ("slots", "test_slots", "idle_simulator_slots")):
+        return f"{where}: pool does not have its slots, test_slots and idle_simulator_slots as numbers"
+    if not isinstance(kinds, dict) or not kinds:
+        return f"{where}: job_kinds is not a list of kinds"
+    for name, kind in kinds.items():
+        if not isinstance(kind, dict) or kind.get("priority") not in priorities or not isinstance(kind.get("groups"), list) \
+                or type(kind.get("minutes")) not in (int, float) or type(kind.get("needs_model")) is not bool:
+            return f"{where}: the kind {name} does not have its priority (one of the priorities), groups, minutes and needs_model"
+        for entry in kind.get("commands") if isinstance(kind.get("commands"), list) else [None]:
+            if not isinstance(entry, dict) or not isinstance(entry.get("start"), list) or not entry["start"] or not all(isinstance(word, str) for word in entry["start"]) \
+                    or not isinstance(entry.get("rest"), str):
+                return f"{where}: the kind {name} has commands that are not each a start (a list of words) and a rest (a pattern)"
+            try:
+                re.compile(entry["rest"])
+            except (re.error, RecursionError, OverflowError):
+                return f"{where}: the kind {name} has a rest that is not a pattern: {entry['rest'][:60]}"
+    return ""
+
+
 class Queue:
     """The queue as a dict ({"jobs": [...]}) with the settings it is judged by. Every time is given, never taken
     from the machine's clock, so a made-up day plays the same every time."""
@@ -129,6 +166,8 @@ class Queue:
     def __init__(self, data: dict, settings: dict) -> None:
         if not isinstance(data, dict) or not isinstance(data.setdefault("jobs", []), list):
             raise No("the queue is not a list of jobs")
+        if settings_fault(settings):
+            raise No(settings_fault(settings))
         self.data, self.settings = data, settings
 
     # -- reading ---------------------------------------------------------------------------------------------------
@@ -176,7 +215,26 @@ class Queue:
         rest = "".join(f" {word}" for word in command[len(starts[0]["start"]):])
         if not re.fullmatch(starts[0]["rest"], rest):
             return f"after `{' '.join(starts[0]['start'])}` its command may only go on as /{starts[0]['rest'][:80]}/, and it goes on:{rest[:80] or ' with nothing'}"
+        own = f"{ROUNDS}/{job.get('round')}/jobs/{job.get('id')}/"
+        for option, word in zip(command, command[1:]):
+            if option in WRITES and not (isinstance(job.get("round"), str) and word.startswith(own) and "/" not in word[len(own):]):
+                return (f"{option} {word}: a job writes its results into its own folder of its round and nowhere else"
+                        + (f" ({own})" if isinstance(job.get("round"), str) else ", and this job names no round"))
         return ""
+
+    def not_alone(self) -> dict[int, str]:
+        """The entries that are whole one by one and not together: an id two entries have, a slot two entries hold.
+        By the entry's place in the queue."""
+        out, jobs = {}, self.data["jobs"]
+        for place, job in enumerate(jobs):
+            if not isinstance(job, dict):
+                continue
+            if sum(1 for other in jobs if isinstance(other, dict) and other.get("id") == job.get("id")) > 1:
+                out[place] = "the queue has more than one entry with its id"
+            elif job.get("state") in ("assigned", "running") and type(job.get("slot")) is int and any(
+                    other is not job and isinstance(other, dict) and other.get("state") in ("assigned", "running") and other.get("slot") == job["slot"] for other in jobs):
+                out[place] = f"another entry holds its slot {job['slot']} too"
+        return out
 
     def fault(self, job) -> str:
         """'' when the entry is whole: one this script could have written. Checked at every plan and every start."""
@@ -234,7 +292,10 @@ class Queue:
 
     # -- adding ----------------------------------------------------------------------------------------------------
     def same_work(self, job: dict) -> tuple:
-        return (job.get("kind"), tuple(job.get("command") or ()), job.get("commit"), job.get("rom_sha1"))
+        """What a job does, without where it writes its results: two jobs that differ only in that are the same work."""
+        command = list(job.get("command") or ())
+        named = {place + 1 for place, word in enumerate(command) if word in WRITES}
+        return (job.get("kind"), tuple(word for place, word in enumerate(command) if place not in named), job.get("commit"), job.get("rom_sha1"))
 
     def refusal(self, job) -> str:
         """Why a job may not be queued; '' when it may."""
@@ -273,11 +334,13 @@ class Queue:
         """The orders for this moment, most urgent first. With `record`, a job given a slot becomes `assigned`."""
         moment(now)
         orders, pool = [], self.settings["pool"]
-        whole = []
-        for job in self.data["jobs"]:
-            why = self.fault(job)
+        whole, unread, together = [], [], self.not_alone()
+        for place, job in enumerate(self.data["jobs"]):
+            why = self.fault(job) or together.get(place, "")
             if why:
                 orders.append(f"INVALID: {self.name(job)}: {why}. It is not planned: put the queue's entry right.")
+                if not isinstance(job, dict) or job.get("state") not in ("waiting", "done", "stopped"):
+                    unread.append(self.name(job))  # by its own word it may be running, on a slot or here, and what it holds cannot be counted
             else:
                 whole.append(job)
         for job in whole:
@@ -309,6 +372,9 @@ class Queue:
             why = self.held(job, now)
             if why:
                 orders.append(f"HELD: {job['id']} ({job['kind']}): {why}.")
+                continue
+            if unread:
+                orders.append(f"WAITS: {job['id']} ({job['kind']}): the queue's entry {unread[0]} cannot be read and may be running: nothing starts until it is put right.")
                 continue
             if job["where"] == "here":
                 if here_now:

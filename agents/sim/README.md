@@ -110,9 +110,9 @@ A family is tested alone before families are combined, and the whole spread of o
 measured along (the level step of the controlled mode; `calibration/pacing.py` shows where real players stood). No
 switch touches the dice: accuracy, critical hits, damage rolls and results are never changed to reach a target.
 
-Older words, kept as they were written: the owner's brief of Dec 28, ticket BAL-029 and the first line of
-`calibration/pacing.py` count four levers by number (catches, advice with the TMs, the boss's team, how it plays)
-and call "how levels come" lever 5. The calibration folder and its results are not rewritten for the new names;
+Older words, kept as they were written: the owner's brief of Dec 28 and ticket BAL-029 count four levers by number
+(catches, advice with the TMs, the boss's team, how it plays) and call "how levels come" lever 5; the first line of
+`calibration/pacing.py` says "lever 5, how levels come" too. The calibration folder and its results are not rewritten for the new names;
 read "lever 5" there as the level dimension, and the TM switches as family 3.
 
 | Switch | As it is | What it does |

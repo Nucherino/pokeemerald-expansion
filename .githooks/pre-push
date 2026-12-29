@@ -6,7 +6,7 @@ status=0
 while read -r local_ref local_sha remote_ref remote_sha; do
     case "$remote_ref" in
         refs/heads/dev|refs/heads/master)
-            python3 "$(git rev-parse --show-toplevel)/agents/orchestrator/pre_push.py" --gate "$remote_sha" "$local_sha" --ref "$remote_ref" || status=1
+            python3 "$(git rev-parse --show-toplevel)/agents/orchestrator/pre_push.py" --gate "$remote_sha" "$local_sha" --ref "$remote_ref" --remote "$1" || status=1
             ;;
     esac
 done

@@ -47,3 +47,4 @@ The refusal itself gets the limit, in `agents/mcp/mcp_server.py`, which is not h
 - 2026-12-29, the orchestrator: reviewer set to 'code-reviewer' (it was 'unknown').
 - 2026-12-29, the orchestrator: tests set to 'tests/tools_check.py (RefusedStart); tests/play/check_server.py with a real emulator' (it was 'unknown').
 - 2026-12-29, the orchestrator: depends_on set to '-' (it was 'unknown').
+- 2026-12-29, orchestrator: Second review of the batch: the test of eight refusals at once caught a missing guard only 3 times in 5. It now holds each job up between its read and its write of the count, and fails every time without the guard (5 of 5, tried with the guard taken away in memory).

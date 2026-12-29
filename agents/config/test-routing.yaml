@@ -1,7 +1,8 @@
 # Which checks a change needs, by the paths it touches. Read by agents/orchestrator/pre_push.py, which lists them
 # (--list), runs them, and writes one record per check under agents/results/checks/COMMIT/.
 # Every rule whose paths match a changed path adds its checks. A changed path that no rule names gets every check:
-# an unknown path never gets fewer tests. The prose of this table is docs/WORKFLOWS.md, "Which checks for which change".
+# an unknown path never gets fewer tests. The prose of this table is docs/WORKFLOWS.md, "Which checks for which change":
+# that table also has what a person looks at (a picture, a sheet, a report's pictures), which no rule here stands for.
 as_of: "2026-12-29"
 master:
   pushes_allowed: false
@@ -13,7 +14,8 @@ tiers: [quick, build, play]
 # kind: the kind of job in agents/config/resources.yaml whose locks and time limit the check runs under.
 # pass: a line a passing run prints; without it a run that ends with exit code 0 is still a failure.
 # fail: a line no passing run prints. equal: two numbers in one line that must be the same (12/12 passed).
-# needs_rom: it plays or reads the built ROM, so the ROM is built from this commit first (the check named build).
+# needs_rom: it plays or reads the built ROM. The check named build runs before it, and its record counts only when it
+# names the same ROM as the build's record for the commit.
 checks:
   docs:
     tier: quick
@@ -182,9 +184,9 @@ rules:
   - paths: ["agents/sim/**"]
     checks: [sim-tests, sets, tools, calibration-tests, calibration-check]
     why: "the simulator and the scripts that read its results"
-  - paths: ["agents/results/calibration*/**"]
+  - paths: ["agents/results/calibration*/**", "agents/results/sim_*"]
     checks: [calibration-check]
-    why: "the committed calibration reports"
+    why: "the committed calibration reports and the fights they are made from"
   - paths: ["tests/unit/**"]
     checks: [unit-tests]
     why: "the tests inside the game"

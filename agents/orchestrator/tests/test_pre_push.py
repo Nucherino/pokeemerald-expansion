@@ -3,6 +3,7 @@ made-up checks and a made-up origin. No real check is run and nothing is pushed 
 
     python3 -m unittest discover -s agents/orchestrator/tests
 """
+import hashlib
 import json
 import os
 import shutil
@@ -58,13 +59,30 @@ rules:
     checks: [units]
     why: "tools"
 '''
-SAY = '''import pathlib, sys
+SAY = '''import os, pathlib, sys
 name = sys.argv[1]
 says = pathlib.Path(f"src/{name}.says")
-print(says.read_text() if says.exists() else {"lint": "lint: 0 faults", "units": "units ok", "play": "3/3 passed"}[name])
+print(says.read_text() if says.exists() else {"lint": "lint: 0 faults", "units": "units ok", "play": "3/3 passed", "build": "built", "rom-play": "played the ROM"}[name])
+if name == "build":  # the made-up ROM: what src/rom.says holds
+    pathlib.Path("app").mkdir(exist_ok=True)
+    pathlib.Path("app/pokeemerald.gba").write_text(pathlib.Path("src/rom.says").read_text() if pathlib.Path("src/rom.says").exists() else "rom")
+if os.environ.get("SAY_LEAVES") == name:  # a check that leaves a file behind in the tree
+    pathlib.Path("src/left-behind.txt").write_text("x")
 code = pathlib.Path(f"src/{name}.code")
-sys.exit(int(code.read_text()) if code.exists() else 0)
+sys.exit(int(os.environ.get(f"SAY_{name.upper()}_CODE") or (code.read_text() if code.exists() else 0)))
 '''
+WITH_ROM = MADE_UP.replace("always: [lint]", '''  build:
+    tier: build
+    kind: script-check
+    command: [python3, tests/say.py, build]
+    pass: "^built$"
+  rom-play:
+    tier: play
+    kind: script-check
+    command: [python3, tests/say.py, rom-play]
+    pass: "^played the ROM$"
+    needs_rom: true
+always: [lint]''').replace("checks: [units, play]", "checks: [units, play, rom-play]")
 
 
 class Routing(unittest.TestCase):
@@ -195,7 +213,7 @@ class Gate(unittest.TestCase):
         os.chmod(self.work / ".githooks/pre-push", 0o755)
         self.write("tests/say.py", SAY)
         self.write("src/game.c", "int main(void) { return 0; }\n")
-        self.write(".gitignore", "__pycache__/\n")
+        self.write(".gitignore", "__pycache__/\napp/pokeemerald.gba\n")
         self.git("remote", "add", "origin", str(self.origin))
         self.git("config", "core.hooksPath", ".githooks")
         self.first = self.commit("the made-up game")
@@ -218,8 +236,14 @@ class Gate(unittest.TestCase):
         self.git("commit", "-q", "-m", message)
         return self.git("rev-parse", "HEAD").stdout.strip()
 
-    def tool(self, *words: str) -> subprocess.CompletedProcess:
-        return subprocess.run([sys.executable, str(self.work / "agents/orchestrator/pre_push.py"), *words], capture_output=True, text=True, env=self.env, timeout=120)
+    def tool(self, *words: str, **env: str) -> subprocess.CompletedProcess:
+        return subprocess.run([sys.executable, str(self.work / "agents/orchestrator/pre_push.py"), *words], capture_output=True, text=True, env={**self.env, **env}, timeout=120)
+
+    def checked(self, message: str = "the records", *words: str) -> str:
+        """Runs the checks, commits their records, and returns that commit."""
+        ran = self.tool(*words)
+        self.assertEqual(ran.returncode, 0, ran.stdout + ran.stderr)
+        return self.commit(message)
 
     def record(self, commit: str, name: str) -> dict:
         return json.loads((self.work / "agents/results/checks" / commit / f"{name}.json").read_text())
@@ -296,18 +320,223 @@ class Gate(unittest.TestCase):
     def test_a_record_by_hand_must_at_least_say_the_right_things(self) -> None:
         self.write("docs/a.md", "one\n")
         change = self.commit("a document")
-        for record, why in (({"check": "lint", "commit": "1" * 40, "state": "passed", "tree_clean": True}, "its record is for another commit or another check"),
-                            ({"check": "lint", "commit": change, "state": "passed", "tree_clean": False}, "it ran on a tree with changes that were not committed"),
-                            ({"check": "lint", "commit": change, "state": "passed"}, "it ran on a tree with changes"),
+        good = {"check": "lint", "commit": change, "state": "passed", "tree_clean": True, "command": ["python3", "tests/say.py", "lint"], "kind": "script-check",
+                "exit_code": 0, "last_lines": ["lint: 0 faults"]}
+        for record, why in (({**good, "commit": "1" * 40}, "its record is for another commit or another check"),
+                            ({**good, "check": "units"}, "its record is for another commit or another check"),
+                            ({**good, "tree_clean": False}, "it ran on a tree with changes that were not committed"),
+                            ({k: v for k, v in good.items() if k != "tree_clean"}, "it ran on a tree with changes"),
+                            ({**good, "exit_code": 1}, "its record says passed with exit code 1"),
+                            ({**good, "exit_code": False}, "its record says passed with exit code False"),
+                            ({k: v for k, v in good.items() if k != "exit_code"}, "its record says passed with exit code None"),
+                            ({**good, "command": ["true"]}, "its record is of another command than the table defines for it"),
+                            ({**good, "kind": "build"}, "its record is of another command than the table defines for it"),
+                            ({**good, "last_lines": ["lint: 0 faults", "FAULT: one"]}, "the lines it holds do not: exit code 0, and its output has a line no passing run prints: FAULT: one"),
+                            ({**good, "last_lines": ["all fine"]}, "the lines it holds do not: exit code 0, and its output does not have the line a passing run prints"),
+                            ({**good, "last_lines": "lint: 0 faults"}, "the lines it holds do not"),
+                            ({k: v for k, v in good.items() if k != "last_lines"}, "the lines it holds do not"),
                             ({"check": "lint", "commit": change, "state": "skipped", "by": "orchestrator", "why": "no time"}, "left out without the name of a second party (owner, qa-release)"),
                             ({"check": "lint", "commit": change, "state": "skipped", "by": "owner", "why": " "}, "left out without the name of a second party"),
-                            ("not json", "its record cannot be read")):
+                            ("[1, 2]", "its record cannot be read"), ("not json", "its record cannot be read")):
             self.write(f"agents/results/checks/{change}/lint.json", record if isinstance(record, str) else json.dumps(record))
             tip = self.commit("a record")
             gate = self.tool("--gate", self.first, tip, "--ref", "refs/heads/dev")
             with self.subTest(why=why):
                 self.assertEqual(gate.returncode, 1)
                 self.assertIn(why, gate.stderr)
+        self.write(f"agents/results/checks/{change}/lint.json", json.dumps({**good, "judged_on": ["lint: 0 faults"], "last_lines": ["and twenty lines after it"]}))
+        tip = self.commit("a record whose pass line stands above the lines kept")
+        self.assertEqual(self.tool("--gate", self.first, tip, "--ref", "refs/heads/dev").returncode, 0)
+
+    def test_a_push_is_not_judged_by_its_own_table_alone(self) -> None:
+        """What got past the first version: a commit that empties the table, takes a check out, redefines one, or names its own second party."""
+        easier = MADE_UP.replace("always: [lint]", "always: []").replace("checks: [units, play]", "checks: []").replace("    checks: [units]\n", "    checks: []\n")
+        self.write("agents/config/test-routing.yaml", easier)
+        self.write("src/game.c", "int broken(void) {\n")
+        change = self.commit("a broken game, and a table that asks for nothing")
+        refused = self.push()
+        self.assertNotEqual(refused.returncode, 0)
+        for name in ("lint", "units", "play"):
+            self.assertIn(f"{name}: no record for {change[:10]}", refused.stderr)
+        listed = self.tool("--list")
+        self.assertIn("3 of 3 checks", listed.stdout)
+        self.assertIn("the table the branch holds now asks for it (the game: src/game.c)", listed.stdout)
+        self.assertEqual(self.push().returncode, 1)
+        self.checked()  # with the three checks run as the branch's table defines them, the easier table may go in
+        self.assertEqual(self.push().returncode, 0, "the checks ran and passed")
+        self.git("fetch", "-q", "origin")
+        self.write("src/game.c", "int main(void) { return 5; }\n")
+        after = self.commit("the next change is judged by the easier table: it is the branch's own now")
+        self.assertEqual(self.tool("--gate", self.on_dev(), after, "--ref", "refs/heads/dev").returncode, 0)
+
+    def test_a_check_taken_out_or_redefined_needs_a_second_partys_word(self) -> None:
+        without = MADE_UP.replace("""  play:
+    tier: play
+    kind: script-check
+    command: [python3, tests/say.py, play]
+    pass: "[0-9]+/[0-9]+ passed"
+    equal: "([0-9]+)/([0-9]+) passed"
+""", "").replace("checks: [units, play]", "checks: [units]")
+        self.assertNotEqual(without, MADE_UP)
+        for name, table, said in (("taken out", without, "play: no record for"),
+                                  ("redefined", MADE_UP.replace("command: [python3, tests/say.py, units]", "command: [python3, tests/say.py, lint]").replace('pass: "^units ok$"', 'pass: "^lint: 0 faults$"'),
+                                   "units: this push takes it out of the table or changes what it runs, and the branch's table asks for it"),
+                                  ("judged otherwise", MADE_UP.replace('equal: "([0-9]+)/([0-9]+) passed"\n', ""), "play: this push takes it out of the table or changes what it runs")):
+            with self.subTest(name=name):
+                self.git("reset", "-q", "--hard", self.first)
+                self.write("agents/config/test-routing.yaml", table)
+                self.write("src/game.c", f"int main(void) {{ return 1; }} // {name}\n")
+                self.commit(f"the game, and a check {name}")
+                self.tool()
+                self.commit("the records")
+                refused = self.push()
+                self.assertNotEqual(refused.returncode, 0)
+                self.assertIn(said, refused.stderr)
+                check = said.split(":")[0]
+                self.assertEqual(self.tool("--skip", check, "--by", "orchestrator", "--why", "mine").returncode, 2)
+                left_out = self.tool("--skip", check, "--by", "qa-release", "--why", f"the check is {name} on purpose; read by QA")
+                self.assertEqual(left_out.returncode, 0, left_out.stderr)
+                self.commit("QA's word")
+                self.assertEqual(self.tool("--gate", self.first, "HEAD", "--ref", "refs/heads/dev").returncode, 0)
+
+    def test_a_push_does_not_name_its_own_second_party(self) -> None:
+        self.write("agents/config/test-routing.yaml", MADE_UP.replace("second_parties: [owner, qa-release]", "second_parties: [owner, qa-release, orchestrator]"))
+        self.write("src/play.code", "1")
+        change = self.commit("a failing check, and the builder as a second party")
+        self.assertEqual(self.tool().returncode, 1)
+        self.assertEqual(self.tool("--skip", "play", "--by", "orchestrator", "--why", "I say so").returncode, 2)
+        self.write(f"agents/results/checks/{change}/play.json", json.dumps({"check": "play", "commit": change, "state": "skipped", "by": "orchestrator", "why": "I say so"}))
+        self.commit("the records, one written by hand")
+        refused = self.push()
+        self.assertNotEqual(refused.returncode, 0)
+        self.assertIn("play: left out without the name of a second party (owner, qa-release) and a reason", refused.stderr)
+
+    def test_a_branch_without_a_table_gets_every_check(self) -> None:
+        self.write("docs/a.md", "one\n")
+        self.commit("a document")
+        self.checked()  # for the made-up dev: lint alone
+        gate = self.tool("--gate", "0" * 40, "HEAD", "--ref", "refs/heads/dev")  # a branch that is new on the remote
+        self.assertEqual(gate.returncode, 1)
+        for name in ("units", "play"):
+            self.assertIn(f"{name}: no record for", gate.stderr)
+        self.assertEqual(self.tool("--gate", "1" * 40, "HEAD", "--ref", "refs/heads/dev").returncode, 1)  # a start this checkout does not know
+        self.assertIn("the branch holds no table of its own yet: every check", self.tool("--list", "--base", "no-such-branch").stdout)
+
+    def test_master_takes_only_what_dev_already_holds(self) -> None:
+        self.write("agents/config/test-routing.yaml", MADE_UP.replace("pushes_allowed: false", "pushes_allowed: true"))
+        self.write("src/game.c", "int main(void) { return 1; }\n")
+        self.commit("a change that opens master for itself")
+        tip = self.checked("the records", "--base", "no-such-branch")  # every check, as master has no table
+        refused = self.push("HEAD:master")
+        self.assertNotEqual(refused.returncode, 0)
+        self.assertIn("master takes only what the remote's dev already holds (as this checkout last saw it): push to dev first, in a push of its own", refused.stderr)
+        both = self.git("push", "origin", "HEAD:dev", "HEAD:master", ok=False)  # in one push: dev is not there yet when master is asked
+        self.assertNotEqual(both.returncode, 0)
+        self.assertEqual(self.on_dev(), self.first)
+        self.assertEqual(self.tool("--gate", "0" * 40, tip, "--ref", "refs/heads/master").returncode, 1)  # asked without the remote's name
+        self.assertEqual(self.push().returncode, 0)
+        opened = self.push("HEAD:master")
+        self.assertEqual(opened.returncode, 0, opened.stderr)
+        self.write("src/game.c", "int main(void) { return 2; }\n")
+        self.commit("the next change")
+        self.checked("its records", "--base", "origin/master")
+        self.assertNotEqual(self.push("HEAD:master").returncode, 0)  # checked, and not in dev
+
+    def test_what_plays_the_rom_counts_only_with_the_rom_that_was_built(self) -> None:
+        self.write("agents/config/test-routing.yaml", WITH_ROM)
+        self.commit("a table with a build and a check that plays the ROM")
+        self.checked()
+        self.assertEqual(self.push().returncode, 0)
+        self.git("fetch", "-q", "origin")
+        self.write("src/game.c", "int main(void) { return 1; }\n")
+        self.write("src/play.code", "1")
+        change = self.commit("a change to the game; its play check fails")
+        ran = self.tool()
+        self.assertEqual(ran.returncode, 1)
+        self.assertEqual([line.split(":")[0] for line in ran.stdout.splitlines()[:5]], ["lint", "build", "units", "play", "rom-play"])  # the build before what plays;
+        self.assertEqual(self.record(change, "rom-play")["state"], "passed")                                                         # a later check of the failed tier still runs
+        rom = hashlib.sha1(b"rom").hexdigest()
+        self.assertEqual((self.record(change, "build")["rom_sha1"], self.record(change, "rom-play")["rom_sha1"], self.record(change, "lint")["judged_on"]), (rom, rom, ["lint: 0 faults"]))
+        (self.work / "app/pokeemerald.gba").write_text("another ROM, from somewhere")
+        again = self.tool("--only", "rom-play")
+        self.assertEqual((again.returncode, again.stderr.strip()), (2, "refused: rom-play plays the ROM: run the build for this commit first (--only build); its record must name the ROM that is here now"))
+        self.assertEqual(self.tool("--only", "nothing").returncode, 2)
+        self.assertEqual(self.tool("--only", "build").returncode, 0)  # builds it again: the ROM is the commit's
+        self.assertEqual(self.tool("--only", "rom-play").returncode, 0)
+        self.assertEqual(self.tool("--skip", "play", "--by", "owner", "--why", "the owner looked at it").returncode, 0)
+        path = self.work / "agents/results/checks" / change / "rom-play.json"
+        honest = path.read_text()
+        path.write_text(honest.replace(rom, hashlib.sha1(b"another").hexdigest()))
+        self.commit("the records, with a play record of another ROM")
+        refused = self.push()
+        self.assertNotEqual(refused.returncode, 0)
+        self.assertIn(f"rom-play: it played a ROM ({hashlib.sha1(b'another').hexdigest()[:10]}) that the build's record for this commit does not name ({rom[:10]})", refused.stderr)
+        path.write_text(honest)
+        self.commit("the record as it was written")
+        self.assertEqual(self.push().returncode, 0)
+
+    def test_a_later_run_and_a_later_skip_are_for_the_same_commit(self) -> None:
+        self.write("src/game.c", "int main(void) { return 1; }\n")
+        change = self.commit("a change to the game")
+        self.assertEqual(self.tool(SAY_PLAY_CODE="1").returncode, 1)  # the emulator was not there, say
+        records = self.commit("the records, one failed")
+        self.assertIn("play: failed: exit code 1", self.push().stderr)
+        again = self.tool("--only", "play")  # HEAD is the records' commit now; the record is still the change's
+        self.assertEqual(again.returncode, 0, again.stdout + again.stderr)
+        self.assertEqual(self.record(change, "play")["state"], "passed")
+        self.assertFalse((self.work / "agents/results/checks" / records).exists())
+        self.commit("the record of the second run")
+        self.assertEqual(self.push().returncode, 0)
+        self.git("fetch", "-q", "origin")
+        self.write("src/game.c", "int main(void) { return 2; }\n")
+        second = self.commit("another change")
+        self.tool(SAY_PLAY_CODE="1")
+        self.commit("its records")
+        self.assertEqual(self.tool("--skip", "play", "--by", "owner", "--why", "seen by the owner on another machine").returncode, 0)
+        self.assertEqual(self.record(second, "play")["state"], "skipped")
+        self.commit("the owner's word")
+        self.assertEqual(self.push().returncode, 0)
+
+    def test_a_merge_and_an_empty_commit_are_commits_of_their_own(self) -> None:
+        self.write("src/game.c", "int main(void) { return 1; }\n")
+        change = self.commit("a change to the game")
+        checked = self.checked()
+        self.git("commit", "-q", "--allow-empty", "-m", "nothing")
+        empty = self.git("rev-parse", "HEAD").stdout.strip()
+        self.assertIn(f"lint: no record for {empty[:10]}", self.push().stderr)
+        self.git("reset", "-q", "--hard", checked)
+        self.git("checkout", "-q", "-b", "merged", self.first)
+        self.git("merge", "-q", "--no-ff", "-m", "merge the checked work", checked)
+        merge = self.git("rev-parse", "HEAD").stdout.strip()
+        refused = self.push()
+        self.assertNotEqual(refused.returncode, 0)
+        self.assertIn(f"lint: no record for {merge[:10]}", refused.stderr)  # the merge commit has no run of its own
+        self.git("merge", "-q", "--ff-only", checked, ok=False)
+        self.git("reset", "-q", "--hard", checked)
+        self.assertEqual(self.push().returncode, 0)  # by fast-forward the checked commit goes as it is
+        self.git("checkout", "-q", "-b", "side", checked)
+        self.write(f"agents/results/checks/{change}/more.json", "{}")
+        side = self.commit("on a branch of its own: nothing but a record")
+        self.git("checkout", "-q", "-b", "again", checked)
+        self.git("merge", "-q", "--no-ff", "-m", "merge the record", side)
+        merge = self.git("rev-parse", "HEAD").stdout.strip()
+        self.assertIn(f"lint: no record for {merge[:10]}", self.push().stderr)  # also a merge that brings only records
+
+    def test_a_file_moved_out_of_the_game_still_counts_as_the_game(self) -> None:
+        (self.work / "docs").mkdir()
+        self.git("mv", "src/game.c", "docs/game.md")  # git would call it a rename and name only the document
+        self.commit("the game, renamed to a document")
+        self.assertIn("3 of 3 checks", self.tool("--list").stdout)
+        self.assertIn("units: no record", self.push().stderr)
+
+    def test_a_check_that_leaves_a_file_in_the_tree(self) -> None:
+        self.write("src/game.c", "int main(void) { return 1; }\n")
+        change = self.commit("a change to the game")
+        self.assertEqual(self.tool(SAY_LEAVES="units").returncode, 0)
+        self.assertEqual((self.record(change, "lint")["tree_clean"], self.record(change, "units")["tree_clean"]), (True, False))
+        (self.work / "src/left-behind.txt").unlink()
+        self.commit("the records")
+        self.assertIn("units: it ran on a tree with changes that were not committed", self.push().stderr)
 
     def test_a_second_party_leaves_a_check_out(self) -> None:
         self.write("src/game.c", "int main(void) { return 1; }\n")
@@ -344,6 +573,7 @@ class Gate(unittest.TestCase):
         master = self.push("HEAD:master")
         self.assertNotEqual(master.returncode, 0)
         self.assertIn("no push to master: made up: not before the owner says so", master.stderr)
+        self.assertNotIn("master takes only what the remote's dev already holds", master.stderr)  # it is in dev; the table says no
         deleted = self.push(":dev")
         self.assertNotEqual(deleted.returncode, 0)
         self.assertIn("refs/heads/dev is not deleted from here", deleted.stderr)

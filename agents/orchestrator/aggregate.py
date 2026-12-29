@@ -15,10 +15,16 @@ What a round is, is in agents/results/rounds/ROUND/round.json, written by the or
   is recorded, or the word unknown.
 
 The manifest never guesses. A fact that no file records is the word "unknown", for a game as for a round, and the
-manifest's `gaps` say which facts those are. A planned game or job that is not there is listed as missing; one that
-failed is listed as failed; neither is left out, and neither is counted as done. A round is complete when nothing
-is missing or failed. It is comparable only when its games and jobs are shown to share one commit and one ROM: where
-that was never recorded, the manifest says "unknown", and --check does not pass.
+manifest's `gaps` say which facts those are. A planned game or job that is not there is listed as missing. A game
+counts as done only when its status says `done` and its four files are there and not empty; a job only when its
+newest record says `done` with exit code 0. Anything else (still playing, parked, stuck, cut short, a record that
+cannot be read) is listed as failed with its state; none is left out, and none is counted as done. A round is
+complete when it plans something and nothing is missing or failed. It is comparable only when its games and jobs
+are shown to share one commit and one ROM, and those are the round's own where it records them: where that was
+never recorded, the manifest says "unknown", and --check does not pass.
+
+A game's own facts (commit, ROM, model, effort, temper, slot, session, start, end) are read from its status.json
+when it holds them under those names. No launcher writes them yet, so for every game so far they are unknown.
 """
 import argparse
 import csv
@@ -58,7 +64,7 @@ def game(folder: Path, name: str, report: dict[str, dict]) -> dict:
     found = re.fullmatch(r"([a-z]+)-([a-z]+)-([0-2])-([a-z0-9_]+)", name)
     entry = {"name": name, "type": found.group(1).upper() if found else UNKNOWN, "skill": found.group(2) if found else UNKNOWN,
              "starter": int(found.group(3)) if found else UNKNOWN, "tag": found.group(4) if found else UNKNOWN}
-    missing = [file for file in NEEDED if not (folder / file).is_file()]
+    missing = [file if not (folder / file).is_file() else f"{file} (empty)" for file in NEEDED if not (folder / file).is_file() or not (folder / file).stat().st_size]
     status = {}
     try:
         status = json.loads((folder / "status.json").read_text())
@@ -70,7 +76,8 @@ def game(folder: Path, name: str, report: dict[str, dict]) -> dict:
     entry.update(state=status.get("state", UNKNOWN), why=status.get("why", ""), badges=status.get("badges", UNKNOWN), travel=status.get("travel", UNKNOWN))
     if status.get("type") not in (None, entry["type"]):
         entry["type_in_status"] = status["type"]  # said, not put right
-    entry.update({fact: UNKNOWN for fact in PER_GAME})
+    said = lambda fact: status.get(fact) if type(status.get(fact)) in (str, int) and status.get(fact) != "" else UNKNOWN  # noqa: E731
+    entry.update({fact: said(fact) for fact in PER_GAME})  # the game's own word, where it has one; nothing is filled in for it
     row = report.get(name)
     entry["report"] = {key: row[key] for key in FROM_REPORT if key in row} if row else UNKNOWN
     entry["files"] = {"missing": missing, "also": [file for file in ALSO if (folder / file).is_file()],
@@ -128,7 +135,7 @@ def jobs_of(description: dict, folder: Path) -> tuple[list[dict], list[str], lis
             jobs.append({"id": job_id, "state": "missing", "tries": []})
             continue
         newest = tries[-1]
-        if newest["state"] != "done":
+        if newest["state"] != "done" or newest["exit_code"] != 0 or type(newest["exit_code"]) is not int:
             failed.append(job_id)
         jobs.append({"id": job_id, "state": newest["state"], "tries": tries})
     extra = sorted(p.name for p in (folder / "jobs").iterdir() if p.is_dir() and p.name not in planned) if (folder / "jobs").is_dir() else []
@@ -144,7 +151,10 @@ def collect(round_id: str, root: Path = REPO) -> dict:
         raise No(f"{ROUNDS}/{round_id}/round.json is missing or does not describe the round {round_id}") from None
     games, missing_games, faults = games_of(description, root)
     jobs, missing_jobs, failed_jobs = jobs_of(description, folder)
-    failed_games = [g["name"] for g in games if g["files"]["missing"] or g["state"] in (UNKNOWN, "stuck", "failed")]
+    failed_games = [g["name"] for g in games if g["files"]["missing"] or g["state"] != "done"]  # playing, parked, new, stuck: none of them is a finished game
+    faults += [f"{g['name']}: its status.json says type {g['type_in_status']}, and its folder's name says {g['type']}" for g in games if "type_in_status" in g]
+    if not games and not missing_games and not description.get("jobs"):
+        faults.append("the round plans no game and no job: there is nothing to be complete")
     recorded = {key: description.get("recorded", {}).get(key, UNKNOWN) for key in ("commit", "rom_sha1", "build", "simulator", "models", "dates", "machines")}
     gaps = []
     never = [fact for fact in PER_GAME if games and all(g[fact] == UNKNOWN for g in games)]
@@ -161,9 +171,11 @@ def collect(round_id: str, root: Path = REPO) -> dict:
     elif UNKNOWN in commits or UNKNOWN in roms:
         comparable = UNKNOWN
     else:
-        comparable = "yes" if len(commits) == 1 and len(roms) == 1 and recorded["commit"] in (UNKNOWN, *commits) else "no"
+        comparable = "yes" if len(commits) == 1 and len(roms) == 1 and recorded["commit"] in (UNKNOWN, *commits) and recorded["rom_sha1"] in (UNKNOWN, *roms) else "no"
     if comparable == "no":
-        gaps.append(f"not comparable: {len(commits)} commits and {len(roms)} ROMs among the round's games and jobs")
+        gaps.append(f"not comparable: {len(commits)} commits and {len(roms)} ROMs among the round's games and jobs"
+                    + ("" if recorded["commit"] in (UNKNOWN, *commits) else f"; none is the commit the round records ({str(recorded['commit'])[:10]})")
+                    + ("" if recorded["rom_sha1"] in (UNKNOWN, *roms) else f"; none is the ROM the round records ({str(recorded['rom_sha1'])[:10]})"))
     elif comparable == UNKNOWN:
         gaps.append("not shown comparable: whether every game and job ran on one commit and one ROM is not recorded")
     return {"round": round_id, "about": description.get("about", ""), "written_by": "agents/orchestrator/aggregate.py, from the stored files; nothing here is a guess",
@@ -209,8 +221,10 @@ def summary(manifest: dict) -> list[str]:
              f"; {counts['answers']} interview answers, {counts['pictures']} pictures",
              f"jobs: {counts['jobs_planned']} planned, {counts['jobs_missing']} missing, {counts['jobs_failed']} failed"]
     lines += [f"MISSING game: {name}" for name in manifest["missing"]["games"]] + [f"MISSING job: {name} has no record" for name in manifest["missing"]["jobs"]]
-    lines += [f"FAILED game: {name}" for name in manifest["failed"]["games"]]
-    lines += [f"FAILED job: {job['id']}: {job['state']} at try {job['tries'][-1]['try']}" for job in manifest["jobs"] if job["id"] in manifest["failed"]["jobs"]]
+    lines += [f"FAILED game: {g['name']}: " + (f"without {', '.join(g['files']['missing'])}" if g["files"]["missing"] else f"its state is {g['state']}, not done")
+              for g in manifest["games"] if g["name"] in manifest["failed"]["games"]]
+    lines += [f"FAILED job: {job['id']}: {job['state']} with exit code {job['tries'][-1]['exit_code']} at try {job['tries'][-1]['try']}"
+              for job in manifest["jobs"] if job["id"] in manifest["failed"]["jobs"]]
     lines += [f"FAULT: {fault}" for fault in manifest["faults"]] + [f"GAP: {gap}" for gap in manifest["gaps"]]
     return lines
 

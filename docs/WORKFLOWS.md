@@ -31,22 +31,34 @@ After every build on the owner's PC, look at `git status`: its faulty RAM has cu
 
 ## Which checks for which change
 
-The table below as a file a script reads: `agents/config/test-routing.yaml`. `python3 agents/orchestrator/pre_push.py --list`
-names the checks the change from `origin/dev` to here needs and the path that asked for each; without `--list` it
-runs them, in the order quick, build, play (the ROM is built first when a check plays it; a tier with a failure
-stops the run), each under its kind's locks ("Jobs and locks"), and writes one record per check into
-`agents/results/checks/<commit>/`. The tree must be committed first; the records are committed after, and pushed
-with the change. A changed path that no rule names gets every check. A check has passed only with exit code 0, the
-line a passing run prints, and none of the lines a fault prints; a check that did not run has no record, and no
-record is never a pass. `--skip NAME --by WHO --why "..."` leaves one check out for one commit, and counts only
-with the name of a second party (the owner, the reviewer, QA), never the one who built the change; the script
-cannot know who typed the name.
+What a script can judge of the table below is in `agents/config/test-routing.yaml`; what a person looks at (a
+picture of a screen, an animation's sheet, the sprites, a simulation of the fights touched, a report's pictures,
+`docs/STORY.md` with the hints) is in the table only, and no record stands for it. `python3
+agents/orchestrator/pre_push.py --list` names the checks the change from `origin/dev` to here needs and the path
+that asked for each; without `--list` it runs them, in the order quick, build, play (the build before anything that
+plays the ROM; a tier with a failure stops the run), each under its kind's locks ("Jobs and locks"), and writes one
+record per check into `agents/results/checks/<commit>/`. The tree must be committed first; the records are
+committed after, and pushed with the change: a commit that adds only records still counts as the commit before it.
+A changed path that no rule names gets every check. A check has passed only with exit code 0, the line a passing
+run prints, and none of the lines a fault prints; a check that did not run has no record, and no record is never a
+pass. `--skip NAME --by WHO --why "..."` leaves one check out for one commit, and counts only with the name of a
+second party (the owner, the reviewer, QA), never the one who built the change; the script cannot know who typed
+the name.
 
-Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same script (`--gate`): the push must be
-a fast-forward, every needed check must have a passing record in the pushed commit, and `master` takes no push
-while `master.pushes_allowed` in the routing file is false (it is: the owner, Dec 29). Install it once per
-checkout: `git config core.hooksPath .githooks`. This is a hook on the machine that pushes. It is not GitHub's
-branch protection: `git push --no-verify`, a checkout without the hook, or a record written by hand get past it.
+Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same script (`--gate`):
+- the push must be a fast-forward, and every needed check must have a passing record in the pushed commit;
+- a change is judged by two tables, the one it brings and the one the branch already has: a commit cannot empty
+  the rules for itself. A check it takes out of the table or changes (its command, its kind, its pass or fail
+  lines) needs a second party's `--skip` for that commit. A branch that has no table yet gets every check;
+- a record must be of the table's command with exit code 0, hold the passing line, and say the tree was clean; a
+  check that plays the ROM counts only when it names the ROM the build's record names;
+- a merge commit is a commit of its own: merge by fast-forward, or run the checks again for the merge commit;
+- `master` takes no push while `master.pushes_allowed` in the routing file is false (it is: the owner, Dec 29),
+  and then only commits the remote's `dev` already holds, in a push of their own.
+
+Install it once per checkout: `git config core.hooksPath .githooks`. This is a hook on the machine that pushes. It
+is not GitHub's branch protection: `git push --no-verify`, a checkout without the hook, or records written by hand
+to say all the right things get past it.
 
 | Changed | Run |
 |---|---|
@@ -64,7 +76,8 @@ branch protection: `git push --no-verify`, a checkout without the hook, or a rec
 | the calibration reports' scripts (`agents/sim/calibration/`) | `python3 -m unittest discover -s agents/sim/calibration/tests`, then `report.py` (and `levers.py`, if it was touched) again and look at its pictures |
 | the tuning scripts from before the 27 bands ("Balance") and `agents/sim/owner_yes.py` | `python3 -m unittest discover -s agents/sim/tests` |
 | anything in `agents/`, `app/src/monotype/sim.c` or `app/include/monotype_sim.h`; and before `dev` goes to `master` | `python3 tests/evidence_check.py` (stored games and results, the calibration method, the simulator's hashed files and closed tickets are as at the audit's commit, but for new rows in `rounds.md` and in the two tables of games, and the audit itself is as it was written; a change that is meant goes into its `ALLOWED` table, with its date and reason; "not run", exit code 3, is not a pass) |
-| documents, anything moved or renamed, or a script's options or a `make` target | `python3 tests/docs_check.py` (every path a document names must exist, and its commands' options and `make` targets), `python3 agents/sim/calibration/check.py` (the committed calibration reports still say what their fights say), and the commands they name |
+| documents, anything moved or renamed, or a script's options or a `make` target | `python3 tests/docs_check.py` (every path a document names must exist, and its commands' options and `make` targets), and the commands they name |
+| the committed calibration reports or the fights they are made from (`agents/results/calibration_*`, `agents/results/sim_*`), or anything in `agents/sim/` | `python3 agents/sim/calibration/check.py` (the reports still say what their fights say; about a minute) |
 
 **Never rebuild the ROM while a simulation, a story check or a player runs**: the emulators load it.
 
@@ -289,11 +302,13 @@ may run. The scripts keep to all of those but `cores`, which is a note for whoev
   state `lock-timeout` and exit code 74; one line in `failures.jsonl` beside the locks says what held them. It is
   not tried again by itself.
 - A job that lasts longer than its kind's minutes is stopped: state `timed-out`, code 76. Stopped are the
-  command's own session and the programs its kind names as `detached`; a program the command started in yet
-  another session, which the settings do not name, is not seen.
+  command's own session and the programs its kind names as `detached` that the job started; a program the command
+  started in yet another session, which the settings do not name, is not seen.
 - A players job is not over when its command returns: the launcher returns at once and the games go on. The job
   keeps its locks, its slot and its limit until none of the kind's `detached` programs (the launcher, the players,
-  the interviews, the keeper) runs in the checkout.
+  the interviews, the keeper) that it started still runs. `run` knows its own by a mark in their environment
+  (`MONOTYPE_JOB`); a players line someone started by hand, or an editor open on one of those files, is neither
+  waited for nor stopped.
 - `run` asked to stop (SIGTERM, SIGHUP, Ctrl-C) stops its command and frees its locks. `run` killed outright
   leaves the command running and the lock held; once the job's limit is past, the next job that asks for locks
   stops what is left and says so. A lock whose holder is gone altogether is taken over, and the taker says so.
@@ -304,9 +319,10 @@ may run. The scripts keep to all of those but `cores`, which is a note for whoev
   nothing and does not run by itself: `plan` prints orders (START on a slot, RUN HERE, HELD with the reason, WAITS,
   LOOK, STOP, TICKET, INVALID), and the orchestrator's session carries them out. No session of the orchestrator
   awake: no plan, and nothing noticed. What it keeps to, checked when a job is added and again at every plan and
-  every start, so that an entry changed by hand gains nothing:
-  - the order is the settings' `priorities`; simulation never takes the two test slots; on this machine one queued
-    job runs at a time, in that order;
+  every start, so that an entry changed by hand is judged like a new one (what it cannot see: a hand that sets a
+  running job to done):
+  - the order is the settings' `priorities`; simulation never takes the two test slots of the pool; on this
+    machine one queued job runs at a time, in that order, so here a test waits for a simulation that already runs;
   - a job that does not run here, has model sessions, or is of the simulator is held without the owner's dated
     yes, and one that does not run here or has model sessions also without the recorded spending approval (today:
     none, so every such job is held). A yes in the queue is the orchestrator's record of the owner's words; the
@@ -315,9 +331,14 @@ may run. The scripts keep to all of those but `cores`, which is a note for whoev
     says it is a repeat on purpose; a retired profile is refused. The key is the planner's name for the work
     (a simulator share: its experiment hash and lines, as `sim.py` prints them); the script does not compute it;
   - a command must start, word for word, as one of its kind's, and every word after that must fit that command's
-    pattern: no other goal, option, variable or folder, and no more emulators (`-j`) than its kind is counted with;
+    pattern: what the pattern does not name is refused, and no more emulators (`-j`) than its kind is counted
+    with. A simulator job names its two result files, in its own folder of its round
+    (`agents/results/rounds/ROUND/jobs/ID/`) and nowhere else; what it reads (levels, shapes, an earlier run's
+    options) is a CSV or JSON file under `agents/results` or `agents/sim`;
   - a pool job's slot is free again only when the orchestrator says its session has been ended, however the job
-    ended; an entry that is not whole is reported as INVALID and never planned.
+    ended; an entry that is not whole, an id two entries have and a slot two entries hold are reported as INVALID
+    and never planned, and while such an entry says it is assigned or running (or its state cannot be read)
+    nothing else starts.
 
   `python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json` plays a made-up day
   with a made-up clock: a slot lost twice, a run that takes too long, a second failure that asks for a ticket.
@@ -342,27 +363,33 @@ One folder per round: `agents/results/rounds/ROUND/`. Its `round.json` (written 
 planned: which games by tag, which jobs, and what is recorded about the round as a whole. `python3
 agents/orchestrator/aggregate.py ROUND` reads the games where they lie (`agents/saved_runs/`, with their rows of
 `agents/results/playthrough_runs.csv`) and the jobs' records (`jobs/ID/record-tryN.json`, as `run_job.py` writes
-them), and writes `manifest.json`: every game and job, each planned one that is missing as missing, each failed one
-as failed, and every fact that no file records as the word `unknown`. It moves and changes no stored file.
-`… ROUND --check` writes nothing and passes only for a round that is complete and shown to share one commit and one
-ROM. `… ROUND --from-branch REF` first copies the round's job records out of a machine's branch, never over a
+them), and writes `manifest.json`: every game and job, each planned one that is missing as missing, and every fact
+that no file records as the word `unknown`. A game is done only when its status says `done` and its four files are
+there and not empty; a job only when its newest record says `done` with exit code 0; anything else (still playing,
+parked, stuck, cut short) is listed as failed with its state. It moves and changes no stored file.
+`… ROUND --check` writes nothing and passes only for a round that plans something, is complete, and is shown to
+share one commit and one ROM (the round's own, where `round.json` records them). `… ROUND --from-branch REF` first copies the round's job records out of a machine's branch, never over a
 record that is here already.
 
 Round 4 (`r4`) is described there after the fact: 126 of 126 games with their files, 959 interview answers, 2,186
 pictures; no game recorded its commit, ROM, model, effort, temper, machine, start or end, so each is `unknown` and
-the round is not shown comparable. Round 5's games are in no branch and have no folder. A game's launcher does not
-write those facts yet: until it does, a new round's manifest has the same gaps.
+the round is not shown comparable. Round 5's games are in no branch and have no folder. The manifest reads those
+facts from a game's `status.json` when it holds them under those names (`commit`, `rom_sha1`, `model`, `effort`,
+`temper`, `slot`, `session_title`, `started`, `ended`); no launcher writes them yet, so until one does a new
+round's manifest has the same gaps.
 
 **The interview answers.** `python3 agents/orchestrator/digest.py ROUND` counts the answers stored with the round's
 games and writes `interviews.json` beside the manifest: how many by Badge, by type and by theme, and how many of
 each theme at each Badge. A theme is given by the words of the question, not by understanding it; a question can
 carry several themes or none, and both numbers are printed. A lead reads the counts to find the answers, then reads
-those. Round 4: 959 answers, the manifest's number, none left unread; 139 of the 194 answers about how a fight
-looked say the player did not see it (a session remembers only itself). Twelve questions with a scale are written
+those. Round 4: 959 answers, the manifest's number, none left unread; at least 139 of the 194 answers about how a
+fight looked say the player did not see it (a session remembers only itself; the count is of answers with one of
+a few such phrases, so it is a floor). Twelve questions with a scale are written
 down as a proposal in `agents/config/questions.proposed.yaml`; no script reads it and no player has been asked.
 
-**Who plays what in a fleet.** Today a game's temper and way of travel follow from its type and starter, so a
-starter meets only two of the six tempers and a temper only one way of travel. `python3 agents/orchestrator/draw.py
+**Who plays what in a fleet.** Today a game's temper follows from its type and starter, so a starter meets only
+two of the six tempers; every game travels as a flyer unless the round is started with `TRAVEL=mixed`, and then
+travel follows from type and starter too, so a temper meets only one way of travel. `python3 agents/orchestrator/draw.py
 ROUND` draws them instead for the 54 games of a fleet, from a seed (the round's name): each temper nine times, each
 starter with each temper three times, each type with three different tempers, travel 27 and 27 with four and five
 inside every temper. The same seed gives the same draw anywhere; `… --check FILE` says what is not balanced in a

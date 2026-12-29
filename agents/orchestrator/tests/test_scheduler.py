@@ -36,10 +36,15 @@ COMMANDS = {"unit-tests": ["make", "check", "-j4"], "story-check": ["uv", "run",
             "script-check": ["python3", "tests/tools_check.py"], "build": ["make", "-j4"]}
 
 
+def results(name: str, round_id: str = "r6") -> list[str]:
+    """Where a made-up simulator job writes: its own folder of its round."""
+    return ["--out", f"agents/results/rounds/{round_id}/jobs/{name}/sim.csv", "--summary", f"agents/results/rounds/{round_id}/jobs/{name}/summary.csv"]
+
+
 def own(kind: str, name: str) -> list[str]:
     """The kind's command with a word of the job's own, so that two made-up jobs are not the same work."""
     letters, number = re.sub("[^a-z]", "", name.lower()) or "m", str(int(hashlib.sha1(name.encode()).hexdigest(), 16) % 100000)
-    more = {"sim-share": ["--seed", number], "idle-sim": ["--seed", number], "story-check": ["--scenes", letters], "smoke": [letters.upper()],
+    more = {"sim-share": [*results(name), "--seed", number], "idle-sim": [*results(name), "--seed", number], "story-check": ["--scenes", letters], "smoke": [letters.upper()],
             "unit-tests": [f"TESTS={name}"], "targeted-play": [], "fleet-share": [], "picture-sheets": ["--run", name.lower()]}
     command = list(COMMANDS[kind]) + more.get(kind, [])
     return [f"JOB={name}" if word.startswith("JOB=") else word for word in command]
@@ -47,6 +52,8 @@ def own(kind: str, name: str) -> list[str]:
 
 def job(name: str, kind: str, where: str = "pool", yes: bool = True, **more) -> dict:
     made = {"id": name, "kind": kind, "where": where, "commit": COMMIT, "rom_sha1": ROM, "command": own(kind, name), "key": name, **more}
+    if kind in ("sim-share", "idle-sim"):
+        made.setdefault("round", "r6")
     if yes:
         made.setdefault("owner_yes", dict(YES))
     return made
@@ -176,7 +183,7 @@ class Refused(unittest.TestCase):
         for key in ("HASH-AAAA:fire", " hash-aaaa:FIRE ", "hash-aaaa: FIRE"):  # the same key written another way
             self.refused(r"the job sim-fire already has its key", job("again", "sim-share", key=key))
         self.refused("the job sim-fire already has its kind, command, commit and ROM: the same work is not queued twice",
-                     job("again", "sim-share", key="another name for it", command=self.queue.job("sim-fire")["command"]))  # the same command on the same game under another key
+                     job("again", "sim-share", key="another name for it", command=[word.replace("/sim-fire/", "/again/") for word in self.queue.job("sim-fire")["command"]]))  # the same command on the same game under another key
         self.queue.add([job("again", "sim-share", key="hash-aaaa:FIRE", repeat_on_purpose=True)], NOW)
         self.refused("the queue already has a job again", job("again", "smoke"))
         self.refused("a job has a key", job("no-key", "smoke", key=" "))
@@ -184,11 +191,11 @@ class Refused(unittest.TestCase):
 
     def test_a_retired_profile(self) -> None:
         self.refused("it uses the tuning profile combined_1, which was made for an earlier game and is retired",
-                     job("old", "sim-share", command=COMMANDS["sim-share"] + ["--levels", "agents/results/combined_1.csv"]))
+                     job("old", "sim-share", command=COMMANDS["sim-share"] + results("old") + ["--levels", "agents/results/combined_1.csv"]))
         self.refused("it uses the tuning profile combined_2", job("old", "sim-share", profile="combined_2"))
         self.refused("it uses the tuning profile combined_1", job("old", "sim-share", profile="COMBINED_1"))
         self.refused("it uses the tuning profile combined_1", job("old", "sim-share", profile=" Combined_1 "))
-        self.refused("it uses the tuning profile combined_2", job("old", "sim-share", command=COMMANDS["sim-share"] + ["--profile", "combined_2"]))
+        self.refused("it uses the tuning profile combined_2", job("old", "sim-share", command=COMMANDS["sim-share"] + results("old") + ["--profile", "combined_2"]))
 
     def test_a_command_its_kind_may_not_run(self) -> None:
         for command, why in ((["uv", "run", "agents/sim/other.py"], r"its command does not start as a sim-share may: uv run agents/sim/sim.py"),
@@ -212,8 +219,15 @@ class Refused(unittest.TestCase):
                               ("script-check", ["python3", "agents/tickets/ticket.py", "check", "extra"]),
                               ("story-check", [*story, "-j", "18"]), ("story-check", story), ("story-check", [*story, "-j", "4", "--out", "/tmp/x"]),
                               ("smoke", COMMANDS["smoke"][:3]), ("smoke", [*COMMANDS["smoke"][:3], "-j", "6"]),
-                              ("sim-share", sim), ("sim-share", [*sim, "-j", "6"]), ("sim-share", [*sim, "-j", "4", "--out", "/tmp/x.csv"]),
-                              ("sim-share", [*sim, "-j", "4", "--shapes", "../../elsewhere.json"]), ("sim-share", [*sim, "-j", "4", "--unknown"]),
+                              ("sim-share", sim), ("sim-share", [*sim, "-j", "6", *results("x")]), ("sim-share", [*sim, "-j", "4", "--out", "/tmp/x.csv"]),
+                              ("sim-share", [*sim, "-j", "4"]), ("sim-share", [*sim, "-j", "4", *results("x")[:2]]),  # no results named, or one of the two
+                              ("sim-share", [*sim, "-j", "4", *results("x"), "--shapes", "../../elsewhere.json"]), ("sim-share", [*sim, "-j", "4", *results("x"), "--unknown"]),
+                              ("sim-share", [*sim, "-j", "4", "--out", "agents/sim/sim.py", "--summary", "agents/sim/real_teams.py"]),  # a result over a source
+                              ("sim-share", [*sim, "-j", "4", "--out", "agents/results/rounds.md", "--summary", "agents/results/sim_bal034.json"]),
+                              ("sim-share", [*sim, "-j", "4", *results("x"), "--out", "agents/sim/sim.py"]), ("sim-share", [*sim, "-j", "4", *results("x"), "--summary", "agents/x.csv"]),
+                              ("sim-share", [*sim, "-j", "4", *results("x"), "--config", "agents/runs/x.json"]),  # options from a file git does not hold
+                              ("sim-share", [*sim, "-j", "4", *results("x"), "--levels", "agents/runs/levels.csv"]),
+                              ("sim-share", [*sim, "-j", "4", *results("x"), "--levels", "agents/sim/sim.py"]),
                               ("fleet-share", ["agents/players/fleet.sh", "play", "JOB=r6", "MODEL=opus"]), ("fleet-share", ["agents/players/fleet.sh", "play"]),
                               ("fleet-share", ["agents/players/fleet.sh", "play", "TYPES=FIRE"]), ("build", ["make", "-j4", "release"]),
                               ("picture-sheets", ["uv", "run", "tests/play/screens.py", "/tmp/out"])):
@@ -221,11 +235,27 @@ class Refused(unittest.TestCase):
                 self.refused("its command (may only go on as|does not start as)", job("x", kind, command=command))
         for kind, command in (("unit-tests", ["make", "check"]), ("unit-tests", ["make", "check", "-j4", "TESTS=monotype"]),
                               ("story-check", [*story, "-j", "3", "--bosses", "FLANNERY_1", "FIRE", "WATER"]),
-                              ("sim-share", [*sim, "-j", "4", "-n", "20", "--offsets", "0", "-1", "--types", "FIRE", "--out", "agents/results/fleet/sim-fire.csv"]),
+                              ("sim-share", [*sim, "-j", "4", *results("ok-20-sim-share"), "-n", "20", "--offsets", "0", "-1", "--types", "FIRE", "--levels", "agents/results/levels.csv",
+                                             "--config", "agents/results/sim_bal034.json"]),
                               ("script-check", [*tests, "agents/sim/tests"]), ("fleet-share", ["agents/players/fleet.sh", "play", "JOB=r6-fire"])):
             with self.subTest(allowed=command):
                 self.assertEqual(self.queue.refusal(job(f"ok-{len(command)}-{kind}", kind, command=command)), "")
         self.refused("its command does not start as a fleet-share may: agents/players/fleet.sh play", job("x", "fleet-share", command=["agents/players/batch.sh"]))
+
+    def test_a_simulator_job_writes_into_its_own_folder_and_nowhere_else(self) -> None:
+        """What got past the second version: --summary agents/sim/real_teams.py, and a result written over another job's or another round's."""
+        sim = COMMANDS["sim-share"]
+        for name, command, round_id, why in (
+                ("mine", [*sim, *results("other")], "r6", "--out agents/results/rounds/r6/jobs/other/sim.csv: a job writes its results into its own folder of its round and nowhere else (agents/results/rounds/r6/jobs/mine/)"),
+                ("mine", [*sim, *results("mine", "r4")], "r6", "--out agents/results/rounds/r4/jobs/mine/sim.csv: a job writes its results into its own folder"),
+                ("mine", [*sim, *results("mine")[:2], "--summary", "agents/results/rounds/r6/jobs/other/summary.csv"], "r6", "--summary agents/results/rounds/r6/jobs/other/summary.csv: a job writes"),
+                ("mine", [*sim, *results("mine")], None, "a job writes its results into its own folder of its round and nowhere else, and this job names no round")):
+            with self.subTest(why=why):
+                self.refused(re.escape(why), {key: value for key, value in job(name, "sim-share", command=command, round=round_id).items() if value is not None})
+        self.assertEqual(self.queue.refusal(job("mine", "sim-share", command=[*sim, *results("mine")])), "")
+        self.queue.add([job("first", "sim-share", command=[*sim, *results("first"), "--types", "FIRE"])], NOW)
+        self.refused("the job first already has its kind, command, commit and ROM",  # where the results go is not what the work is
+                     job("second", "sim-share", command=[*sim, *results("second"), "--types", "FIRE"]))
 
     def test_what_every_job_names(self) -> None:
         self.refused("'mining' is not a kind of job", {**job("x", "smoke"), "kind": "mining"})
@@ -242,7 +272,7 @@ class Refused(unittest.TestCase):
 
 class ByHand(unittest.TestCase):
     """A queue file is a file: someone can write into it. Every rule is checked again at each plan and each start,
-    so an entry that was changed by hand gains nothing."""
+    so an entry that was changed by hand is judged like a new one; and one that may be running holds everything up."""
 
     def changed(self, **fields) -> tuple[scheduler.Queue, list[str]]:
         queue = queue_of(approved(), job("fleet", "fleet-share", yes=False), job("tests", "unit-tests", "here", yes=False))
@@ -276,14 +306,68 @@ class ByHand(unittest.TestCase):
                             ({"id": "../x"}, "a job has an id")):
             with self.subTest(fields=fields):
                 queue, orders = self.changed(**fields)
-                self.assertEqual([order.split(":")[0] for order in orders], ["INVALID", "RUN HERE"])
+                may_run = fields.get("state") in ("ready", "assigned", "running")  # by its own word it may hold a slot or this machine
+                self.assertEqual([order.split(":")[0] for order in orders], ["INVALID", "WAITS" if may_run else "RUN HERE"])
                 self.assertIn(why, orders[0])
+                if may_run:
+                    self.assertIn("tests (unit-tests): the queue's entry fleet cannot be read and may be running: nothing starts until it is put right", orders[1])
                 self.assertIn("INVALID", queue.status()[0])  # and the status says so instead of failing
         queue = scheduler.Queue({"jobs": ["a word", None, 7, {"id": "half"}]}, approved())
         self.assertEqual([order.split(":")[0] for order in queue.plan(NOW, record=True)], ["INVALID"] * 4)
         self.assertEqual(len(queue.status()), 5)
         with self.assertRaisesRegex(scheduler.No, "the queue is not a list of jobs"):
             scheduler.Queue({"jobs": {"a": 1}}, approved())
+
+    def test_a_running_entry_that_was_damaged_still_holds_what_it_held(self) -> None:
+        """What got past the second version: a running job with slot "3" stopped counting, and a second job got slot 3."""
+        def day(**fields) -> tuple[scheduler.Queue, list[str]]:
+            queue = queue_of(approved(), job("first", "story-check"), job("here-1", "unit-tests", "here", yes=False))
+            queue.plan(NOW, record=True)
+            queue.event("started", "first", NOW, slot=1)
+            queue.event("started", "here-1", NOW)
+            queue.add([job("second", "story-check"), job("here-2", "unit-tests", "here", yes=False)], NOW)
+            queue.job(fields.pop("of", "first")).update(fields)
+            return queue, queue.plan(NOW, record=True)
+
+        self.assertEqual(short(day()[1]), ["START 2 second", "WAITS here-2"])  # as it should be: slot 1 and this machine are taken
+        for fields in ({"slot": "1"}, {"slot": None}, {"slot": 99}, {"where": "Pool"}, {"state": "Running"}, {"state": None}, {"kind": "mining"}, {"commit": "HEAD"},
+                       {"of": "here-1", "where": "Here"}, {"of": "here-1", "tries": "0"}, {"of": "here-1", "state": "RUNNING"}):
+            with self.subTest(fields=dict(fields)):
+                name = fields.get("of", "first")
+                queue, orders = day(**fields)
+                self.assertEqual(short(orders), [f"INVALID {name}", "WAITS second", "WAITS here-2"])
+                self.assertIn(f"the queue's entry {name} cannot be read and may be running: nothing starts until it is put right", orders[-1])
+                self.assertEqual((queue.job("second")["state"], queue.job("here-2")["state"]), ("waiting", "waiting"))
+
+    def test_one_id_twice_and_one_slot_twice(self) -> None:
+        queue = queue_of(approved(), job("first", "story-check"), job("second", "story-check"), job("third", "story-check"))
+        queue.plan(NOW, record=True)
+        queue.job("second")["slot"] = 1  # two entries hold slot 1
+        orders = queue.plan(NOW, record=True)
+        self.assertEqual(short(orders), ["INVALID first", "INVALID second"])
+        self.assertIn("another entry holds its slot 1 too", orders[0])
+        twice = queue_of(approved(), job("first", "story-check"), job("second", "story-check"))
+        twice.data["jobs"].append(copy.deepcopy(twice.job("first")))
+        orders = twice.plan(NOW, record=True)
+        self.assertEqual(short(orders), ["INVALID first", "INVALID first", "START 1 second"])  # neither says it runs: the rest goes on
+        self.assertIn("the queue has more than one entry with its id", orders[0])
+        twice.data["jobs"][0]["state"] = "running"
+        twice.data["jobs"][0]["slot"] = 3
+        twice.add([job("fourth", "story-check")], NOW)
+        self.assertEqual(short(twice.plan(NOW, record=True))[-1], "WAITS fourth")
+
+    def test_settings_that_cannot_be_read_are_refused_in_one_line(self) -> None:
+        for change, why in ((lambda s: s.update(priorities=None), "priorities is not a list of names"), (lambda s: s.update(priorities=[]), "priorities is not a list of names"),
+                            (lambda s: s["pool"].update(slots="18"), "pool does not have its slots"), (lambda s: s.update(job_kinds=[]), "job_kinds is not a list of kinds"),
+                            (lambda s: s["job_kinds"]["smoke"]["commands"][0].update(rest="("), "the kind smoke has a rest that is not a pattern: ("),
+                            (lambda s: s["job_kinds"]["smoke"].update(commands="x"), "the kind smoke has commands that are not each a start"),
+                            (lambda s: s["job_kinds"]["smoke"].update(priority="first"), "the kind smoke does not have its priority"),
+                            (lambda s: s["job_kinds"]["smoke"].pop("minutes"), "the kind smoke does not have its priority")):
+            settings = approved()
+            change(settings)
+            with self.subTest(why=why), self.assertRaisesRegex(scheduler.No, re.escape(why)):
+                scheduler.Queue({"jobs": []}, settings)
+        self.assertEqual(scheduler.settings_fault(REAL), "")
 
     def test_a_yes_written_in_by_hand_still_needs_the_spending_approval(self) -> None:
         queue = queue_of(REAL, job("fleet", "fleet-share", yes=False))
@@ -408,6 +492,28 @@ class CommandLine(unittest.TestCase):
         self.assertEqual(self.tool("event", "done", "--job", "tests", "--at", "2027-01-05T10:20:00Z").stdout, "tests: done\n")
         self.assertEqual(self.tool("event", "started", "--job", "fleet", "--at", NOW).returncode, 1)
         self.assertEqual(self.tool("status").stdout.splitlines()[-1], "3 jobs: 2 waiting, 0 assigned, 0 running, 1 done, 0 stopped")
+
+    def test_a_command_that_writes_waits_for_the_one_that_is_writing_and_not_without_end(self) -> None:
+        """The lock of the command line itself: without it two plans would each give out the same slot."""
+        self.queue.write_text(json.dumps({"jobs": [{**job("tests", "unit-tests", "here", yes=False), "state": "waiting", "tries": 0, "slot": None}]}))
+        before = self.queue.read_text()
+        holder = ("import sys, time; sys.path.insert(0, sys.argv[1]); import scheduler; from pathlib import Path\n"
+                  "with scheduler.locked(Path(sys.argv[2])):\n    print('held', flush=True)\n    time.sleep(60)\n")
+        runner = ("import sys; sys.path.insert(0, sys.argv[1]); import scheduler\nscheduler.LOCK_SECONDS = 0.3\nsys.exit(scheduler.main(sys.argv[2:]))\n")
+        run = lambda *words: subprocess.run([sys.executable, "-c", runner, str(HERE.parent), "--queue", str(self.queue), *words], capture_output=True, text=True, timeout=60)  # noqa: E731
+        holds = subprocess.Popen([sys.executable, "-c", holder, str(HERE.parent), str(self.queue)], stdout=subprocess.PIPE, text=True)
+        self.addCleanup(lambda: (holds.kill(), holds.wait(), holds.stdout.close()))
+        self.assertEqual(holds.stdout.readline(), "held\n")
+        for words in (("plan", "--now", NOW), ("event", "started", "--job", "tests", "--at", NOW)):
+            refused = run(*words)
+            self.assertEqual((refused.returncode, refused.stderr.strip()), (1, "refused: another process has been writing the queue for 0 seconds"), words)
+            self.assertEqual(self.queue.read_text(), before)
+        looked = run("plan", "--dry-run", "--now", NOW)  # reading does not wait
+        self.assertEqual((looked.returncode, looked.stdout.splitlines()[0][:15]), (0, "RUN HERE: tests"))
+        holds.kill()
+        holds.wait()
+        self.assertEqual(run("plan", "--now", NOW).returncode, 0)
+        self.assertNotEqual(self.queue.read_text(), before)  # written again, by the tool
 
     def test_the_real_queue_and_the_replay_write_nothing(self) -> None:
         listed = subprocess.run(["git", "-C", str(REPO), "status", "--porcelain", "--", "agents/orchestrator/queue.json", "agents/config"], capture_output=True, text=True).stdout
@@ -560,7 +666,7 @@ class RunJob(unittest.TestCase):
     def test_what_does_not_run_here(self) -> None:
         self.queue(self.job(), self.job("pool-job", where="pool"), self.job("other-commit", commit="3" * 40), self.job("other-rom", rom_sha1="4" * 40),
                    self.job("by-hand", command=["python3", "evil.py"]), self.job("shell", command=["python3", "tests/tools_check.py", "; rm -rf x"]),
-                   self.job("sim", kind="sim-share", command=["uv", "run", "agents/sim/sim.py", "-j", "4"]), self.job("unknown", kind="mining"),
+                   self.job("sim", kind="sim-share", command=["uv", "run", "agents/sim/sim.py", "-j", "4", *results("sim")], round="r6"), self.job("unknown", kind="mining"),
                    self.job("thinking", kind="research", command=[], owner_yes=dict(PAST_YES)), self.job("one-word-more", command=["python3", "tests/tools_check.py", "-v"]),
                    self.job("many", kind="sim-share", command=["uv", "run", "agents/sim/sim.py", "-j", "18"], owner_yes=dict(PAST_YES)),
                    self.job("elsewhere", where="Pool"), self.job("far", round="../../.."), self.job("tried", tries=-1000),
@@ -683,6 +789,28 @@ class RunJob(unittest.TestCase):
         self.assertGreater(time.monotonic() - began, 2.5)
         self.assertEqual(self.in_queue("one-game")["state"], "done")
         self.assertGreater(json.loads((self.work / "agents/runs/jobs/one-game/record-try1.json").read_text())["minutes"], 0)
+
+    def test_what_a_simulator_job_reads_is_its_commits_and_what_it_writes_is_its_own(self) -> None:
+        (self.root / "bin").mkdir()
+        (self.root / "bin/uv").write_text('#!/bin/sh\nshift\nexec python3 "$@"\n')  # a stand-in for `uv run`
+        os.chmod(self.root / "bin/uv", 0o755)
+        self.env["PATH"] = f"{self.root / 'bin'}:{self.env['PATH']}"
+        self.write("agents/sim/sim.py", "import pathlib, sys\nword = lambda name: sys.argv[sys.argv.index(name) + 1]\npathlib.Path(word('--out')).write_text(pathlib.Path(word('--levels')).read_text())\n")
+        self.write("agents/results/levels.csv", "boss,type,level\n")
+        commit = self.save("a stand-in simulator and the levels it reads")
+        sim = lambda name, levels: self.job(name, kind="sim-share", round="r9", commit=commit, owner_yes=dict(PAST_YES), command=[  # noqa: E731
+            "uv", "run", "agents/sim/sim.py", "-j", "4", *results(name, "r9"), "--levels", levels])
+        self.write("agents/results/new.csv", "boss,type,level\nROXANNE_1,FIRE,99\n")  # a file git does not hold
+        self.queue(sim("sim-a", "agents/results/levels.csv"), sim("sim-b", "agents/results/new.csv"), sim("sim-c", "agents/results/none.csv"))
+        self.refused(f"its command reads agents/results/new.csv, which is not here as the job's commit {commit[:10]} has it", "sim-b", "--here")
+        self.refused("its command reads agents/results/none.csv, which is not here as the job's commit", "sim-c", "--here")
+        self.write("agents/results/levels.csv", "boss,type,level\nROXANNE_1,FIRE,99\n")  # changed and not committed
+        self.refused("its command reads agents/results/levels.csv, which is not here as the job's commit", "sim-a", "--here")
+        self.git("checkout", "-q", "--", "agents/results/levels.csv")
+        done = self.run_job("sim-a", "--here")
+        self.assertEqual(done.returncode, 0, done.stderr)
+        self.assertEqual((self.work / "agents/results/rounds/r9/jobs/sim-a/sim.csv").read_text(), "boss,type,level\n")  # in its own folder, beside its record
+        self.assertEqual(json.loads((self.work / "agents/results/rounds/r9/jobs/sim-a/record-try1.json").read_text())["state"], "done")
 
     def test_a_round_job_keeps_its_record_with_the_round(self) -> None:
         self.queue(self.job(round="r9"))

@@ -5,6 +5,7 @@
 import contextlib
 import importlib.util
 import io
+import os
 import shutil
 import subprocess
 import sys
@@ -215,6 +216,77 @@ class States(Made):
         self.t.write(path, {**t, "reviewer": "coder-1"}, self.t.body_of(path))  # the earlier builder, written past the tool
         with self.refused("coder-1 built TLS-001 and cannot be its reviewer"):
             self.t.move(one, "complete", why="done")
+
+    def test_a_name_is_written_so_that_the_log_can_be_read_again(self) -> None:
+        """What got past the second version: a builder named o'neil was not found in the Log again, and reviewed its own work."""
+        one = self.new()
+        for name in ("o'neil", "a|b", "x\ny", "`coder`", "-"):
+            with self.subTest(name=name), self.refused("a builder's or a reviewer's name is letters, digits, spaces, dots and dashes"):
+                self.t.set_field(one, "assignee", name)
+        self.assertEqual(self.get(one)["assignee"], "-")
+        self.t.set_field(one, "assignee", "theo")
+        self.t.set_field(one, "reviewer", "o")  # two people: `the` is taken off only as a word of its own
+        self.assertEqual((self.t.person("theo"), self.t.person("the orchestrator"), self.t.person("The-Orchestrator."), self.t.person("coder-01") == self.t.person("coder-1")),
+                         ("theo", "orchestrator", "orchestrator", False))
+
+    def test_what_is_too_odd_to_read_is_refused_in_one_line(self) -> None:
+        tool = self.here / "ticket.py"
+        shutil.copy(TOOL, tool)
+        run = lambda *words: subprocess.run([sys.executable, str(tool), *words], capture_output=True, text=True)  # noqa: E731
+        self.assertEqual(run("new", "tools", "A fault").returncode, 0)
+        for words, why in ((("propose", "/nonexistent/file.md"), "refused: [Errno 2] No such file or directory"), (("propose", str(self.here)), "refused: [Errno 21] Is a directory"),
+                           (("set", "TLS-001", "seen", "9" * 5000), "refused: seen is a number"), (("set", "TLS-001", "tokens", "1" * 16), "refused: tokens is a number")):
+            done = run(*words)
+            with self.subTest(words=words[:2]):
+                self.assertEqual((done.returncode, done.stderr.strip()[:len(why)]), (1, why), done.stderr[-300:])
+                self.assertNotIn("Traceback", done.stderr)
+        path = self.here / "open/TLS-001-a-fault.md"
+        path.write_text(path.read_text().replace("seen: 1\n", f"seen: {'9' * 5000}\n"))
+        checked = run("check")
+        self.assertEqual((checked.returncode, checked.stdout.splitlines()[0][:60]), (1, "TLS-001-a-fault.md: seen is not a number"))
+        board = run("board")
+        self.assertEqual(board.returncode, 1)
+        self.assertNotIn("Traceback", board.stderr)
+        path.write_text(path.read_text().replace(f"seen: {'9' * 5000}\n", "seen: 1\n"))
+        (self.here / "migration.tsv").write_text("id\told status\tnew state\njunk\n")
+        for word in ("check", "board"):
+            done = run(word)
+            self.assertEqual((done.returncode, done.stderr.strip()), (1, "refused: migration.tsv cannot be read: each of its lines is a ticket's id, its old status and its new state, with tabs between them"))
+        (self.here / "migration.tsv").unlink()
+        (self.here / "BOARD.md").unlink()
+        (self.here / "BOARD.md").mkdir()
+        done = run("log", "TLS-001", "a line")
+        self.assertEqual((done.returncode, done.stderr.strip()[:29]), (1, "refused: [Errno 21] Is a dire"))
+
+    def test_one_writer_at_a_time_and_not_without_end(self) -> None:
+        """The lock itself: while another writer holds it, a command waits its limit and is refused, and nothing is written."""
+        import fcntl
+        one = self.new()
+        self.t.main_checkout = lambda: True
+        self.t.LOCK_SECONDS = 0.3
+        before = self.snapshot()
+        other = os.open(self.here, os.O_RDONLY)  # another command, in the middle of its writing
+        self.addCleanup(lambda: os.close(other) if other is not None else None)
+        fcntl.flock(other, fcntl.LOCK_EX)
+        errors = io.StringIO()
+        with contextlib.redirect_stderr(errors), contextlib.redirect_stdout(io.StringIO()):
+            code = self.t.main(["log", one, "a line"])
+        self.assertEqual((code, errors.getvalue().strip()), (1, "refused: another ticket command has been writing for 0.3 seconds"))
+        self.assertEqual(self.snapshot(), before)
+        fcntl.flock(other, fcntl.LOCK_UN)
+        with contextlib.redirect_stderr(io.StringIO()), contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(self.t.main(["log", one, "a line"]), 0)
+        self.assertIn("a line", self.body(one))
+
+    def test_a_migrated_ticket_keeps_its_three_sections(self) -> None:
+        one = self.new()
+        path, t = self.t.find(one)
+        (self.here / "migration.tsv").write_text(f"id\told status\tnew state\n{one}\topen\tdiscovered\n")
+        self.assertEqual(self.t.faults(), [])
+        self.t.write(path, t, "\n## What\nSomething.\n")
+        self.assertEqual(self.t.faults(), [f"{path.name}: it has no section Proposed change, Log"])
+        self.t.write(path, t, "")
+        self.assertEqual(self.t.faults(), [f"{path.name}: it has no section What, Proposed change, Log"])
 
     def test_the_owners_yes_is_not_taken_back_with_set(self) -> None:
         one = self.new(owner=True)

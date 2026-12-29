@@ -2,8 +2,9 @@
 """Who plays what in a fleet of 54 games: python3 agents/orchestrator/draw.py ROUND [--seed TEXT] [--out FILE]
                                          python3 agents/orchestrator/draw.py --check FILE
 
-A fleet is every type with every starter: 18 x 3 games. Today a game's temper and its way of travel follow from its
-type and its starter (playthrough.py), so a starter only ever meets two tempers and a temper only one way of travel.
+A fleet is every type with every starter: 18 x 3 games. Today a game's temper follows from its type and its starter
+(playthrough.py), so a starter only ever meets two tempers; every game travels as a flyer unless the round is started
+with TRAVEL=mixed, and then travel follows from type and starter too, so a temper meets only one way of travel.
 This draws them instead, balanced, from a seed:
 
 - each of the six tempers nine times;
@@ -62,6 +63,10 @@ class Dice:
 
 def draw(round_id: str, seed: str | None = None) -> dict:
     seed = round_id if seed is None else seed
+    try:
+        f"{round_id}{seed}".encode()
+    except UnicodeError:
+        raise No("the round's name and the seed are text that can be written down (UTF-8)") from None
     dice = Dice(seed)
     columns = []  # per starter: the temper of each type
     for _ in STARTERS:
@@ -145,7 +150,7 @@ def main(arguments: list[str] | None = None) -> int:
         text = json.dumps(draw(a.round, a.seed), indent=1) + "\n"
         if a.out:
             Path(a.out).write_text(text)
-            print(f"wrote {a.out}: 54 games, seed {a.seed or a.round!r}")
+            print(f"wrote {a.out}: 54 games, seed {(a.round if a.seed is None else a.seed)!r}")
         else:
             sys.stdout.write(text)
     except No as why:

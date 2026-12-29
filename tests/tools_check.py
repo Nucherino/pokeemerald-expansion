@@ -628,7 +628,15 @@ class RefusedStart(Folder):
 
     def test_eight_jobs_refused_at_the_same_moment_count_one_by_one(self) -> None:
         self.gba.CLAIM_TRIES, self.gba.CLAIM_WAIT = 8, 0
-        ends = []
+        ends, read = [], self.gba.counted
+
+        def read_and_pause(record):  # each job reads the count and is held up before it writes: without the guard all eight read the same number
+            state = read(record)
+            time.sleep(0.05)
+            return state
+
+        self.gba.counted = read_and_pause
+        self.addCleanup(setattr, self.gba, "counted", read)
 
         def ask() -> None:
             try:

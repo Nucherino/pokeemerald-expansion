@@ -20,8 +20,8 @@ cannot give out one number. `check` changes nothing and runs anywhere. The tool 
 repository; there the rule is what holds. A ticket is a file, and whoever can write files can write into one
 without the tool: the rules below are what the tool does when it is asked, and `check` reads every ticket again
 and says what is not as the tool would have left it (a header that cannot be read, a builder who is the
-reviewer, two tickets being built on one path, a yes dated after today, a missing section, a file in `open/` that
-is no ticket). A team lead proposes tickets in a proposals file (below), a coder gives its log line in its
+reviewer, two tickets being built on one path, a yes dated after today, a missing section (What, Proposed change
+and Log for a ticket from the old form; all six for a new one), a file in `open/` that is no ticket). A team lead proposes tickets in a proposals file (below), a coder gives its log line in its
 report, and the orchestrator files both.
 
 ## A ticket
@@ -38,7 +38,7 @@ report, and the orchestrator files both.
 | `found_by`, `evidence` | who, and a file, line, picture or table row that shows it |
 | `depends_on` | tickets that must be complete before this one is built |
 | `paths` | what the builder may change: files, folders or patterns written from the repository's root (`app/src/monotype/`, `docs/*.md`), with commas between them; `./x`, `/x`, `a//b`, `a/../b` and anything with other marks is refused, so that one folder has one spelling. The tool does not move a ticket to `implementing` while another that is `implementing` or `testing` has a path in common (a folder covers what is in it; a pattern is read as its start) |
-| `assignee`, `reviewer` | who builds it and who reviews it: seats, never people's names (`orchestrator`, `coder-2`, `code-reviewer`). The tool refuses one name in both, however it is spelled (case, marks, a leading "the"), refuses as reviewer anyone its Log names as an earlier builder, and does not change the builder of a ticket that is `testing` or in `review`. What makes it true is that the orchestrator starts two different agents |
+| `assignee`, `reviewer` | who builds it and who reviews it: seats, never people's names (`orchestrator`, `coder-2`, `code-reviewer`). A name is letters, digits, spaces, dots and dashes. The tool refuses one name in both, however it is spelled (case, marks, the word "the" before it; `coder-1` and `coder-01` are two), refuses as reviewer anyone its Log names as an earlier builder, and does not change the builder of a ticket that is `testing` or in `review`. What makes it true is that the orchestrator starts two different agents |
 | `tests` | the checks the change needs ([`docs/WORKFLOWS.md`](../../docs/WORKFLOWS.md), "Which checks for which change") |
 | `tokens` | what its agents cost (builder, reviewer, fixer; the orchestrator's own work is not in an agent's record, so not in the number), as the allowance counts tokens (input 1, cache write 1.25, cache read 0.1, output 5); read from the agents' records with `agents/orchestrator/agent_cost.py` |
 

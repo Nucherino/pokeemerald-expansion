@@ -7,6 +7,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -76,6 +77,18 @@ class Draw(unittest.TestCase):
                 self.assertIn("1 games have a type, starter, level, temper or way of travel that is not one", changed(lambda games: games[5].update({field: value})))
         for other in ({}, [], {"games": "all"}, {"games": [1, 2]}, None):
             self.assertEqual(draw.faults(other), ["it has no list of games"])
+        fourth = changed(lambda games: games.append(dict(games[0])))  # one type four times, still three different tempers
+        self.assertIn(f"NORMAL is played by {', '.join(g['temper'] for g in made['games'][:3])}, {made['games'][0]['temper']}, not by three different tempers", fourth)
+
+    def test_a_draw_that_is_not_balanced_is_never_given_out(self) -> None:
+        with mock.patch.object(draw, "faults", lambda made: ["one thing", "another"]), self.assertRaisesRegex(draw.No, "the draw is not balanced: one thing; another"):
+            draw.draw("r6")
+        with mock.patch.object(draw, "MOST_TRIES", 0), self.assertRaisesRegex(draw.No, "no balanced draw found in 0 tries"):
+            draw.draw("r6")
+        with self.assertRaisesRegex(draw.No, "text that can be written down"):
+            draw.draw("r6", "\udcff")  # what a seed that is not UTF-8 becomes on a command line
+        self.assertEqual(draw.draw("r6", "")["seed"], "")  # an empty seed is a seed, and not the round's name
+        self.assertNotEqual(draw.draw("r6", "")["games"], draw.draw("r6")["games"])
 
     def test_the_names_are_the_launchers(self) -> None:
         source = (REPO / "agents/players/playthrough.py").read_text()
@@ -88,6 +101,8 @@ class Draw(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             out = Path(folder) / "draw.json"
             self.assertEqual(run("r6", "--out", str(out)).stdout.strip(), f"wrote {out}: 54 games, seed 'r6'")
+            self.assertEqual(run("r6", "--seed", "", "--out", str(out)).stdout.strip(), f"wrote {out}: 54 games, seed ''")
+            self.assertEqual(run("r6", "--out", str(out)).returncode, 0)
             self.assertEqual(json.loads(out.read_text()), draw.draw("r6"))
             self.assertEqual(json.loads(run("r6").stdout), draw.draw("r6"))
             self.assertEqual((run("--check", str(out)).returncode, run("--check", str(out)).stdout.strip()), (0, f"{out}: 0 faults"))

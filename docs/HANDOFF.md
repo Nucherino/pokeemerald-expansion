@@ -4,7 +4,30 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 29, 20:30 UTC): phase 1 of the owner's directive is done. Twelve tickets are in `dev`, none on
+**Start here (Dec 30, 00:00 UTC): phases 2 to 5 of the owner's directive are built as scripts, on the session's
+branch `claude/awesome-cannon-h5olo6`. `dev` does not have them yet, `master` is untouched, and nothing paid was
+started.**
+- **What the owner asked last (Dec 29, late evening):** go on with phases 2 to 5 wherever that needs no paid
+  agent, cloud session, player or model: the ticket system, the resource settings, the locks, the queue with its
+  dry run, the collection of a round's evidence, the routing of checks and the gate before a push; test all of it
+  with made-up jobs and round 4's stored games; every change read by a reviewer that did not build it, the
+  orchestrator's own included; show the diff of `CLAUDE.md` before committing it; `dev` not to `master`; no paid
+  validation (phase 7) before the owner's word; few agents, by a written rule; `fleet.sh play` not a free way to
+  start players.
+- **The state.** `master`: `68370714` (the audit's commit). `dev`: `2df2e20ca3` (phase 1). The session's branch
+  is ahead of `dev` by tickets TLS-098 to TLS-106 and DOC-006 (`git log origin/dev..HEAD`), all in `review` on
+  the board (TLS-103 `approved`: built, and waits for TLS-102 to be complete). Worktrees: none kept. Cloud
+  sessions, scheduled tasks, players, simulator jobs: none running, none started. There is no queue file and no
+  list of authorized play jobs yet: both read as empty. `spending.approved` is false and its marks are empty
+  (`agents/config/resources.yaml`). `CLAUDE.md` is unchanged: its diff waits for the owner.
+- **Why `dev` has not moved yet.** The gate before a push (`agents/orchestrator/pre_push.py`, the hook
+  `.githooks/pre-push`) gives a branch that has no routing table every check, and `dev` has none: 19 checks,
+  the story check for all 18 types among them. They are run once the reviewers' second look is in, on the
+  final commit; their records go to `agents/results/checks/<commit>/`. Until then there is no check record.
+- **Next safe task:** `python3 agents/orchestrator/pre_push.py --list`, then the same without `--list` (nothing
+  else may build or use the emulator meanwhile), commit the records, `git push origin HEAD:dev`. Never `master`.
+
+**Before that (Dec 29, 20:30 UTC): phase 1 of the owner's directive is done. Twelve tickets are in `dev`, none on
 `master`. Seven answers are the owner's before anything of the later phases that depends on them.**
 - **What the owner asked last (Dec 29, evening):** a directive, "audit-driven implementation": treat the audit
   (`agents/results/architecture-audit.md`) as the specification; protect the game, the simulator, the stored
