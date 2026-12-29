@@ -174,17 +174,20 @@ def main(argv: list | None = None) -> None:
     parser.add_argument("--types", nargs="*", default=list(data.TYPES))
     parser.add_argument("--config", help="count only this configuration's fights")
     parser.add_argument("--out", default=OUT, metavar="PATTERN", help="the lines' CSVs, with {machine} and {type}")
+    parser.add_argument("--matchups", choices=matchup.HOW, default="baseline", help="where strong, neutral and weak are read from")
+    parser.add_argument("--matchup-fights", type=int, help="fights a boss and type needs to be classed from the controlled fights")
     args = parser.parse_args(argv)
     if unknown := [b for b in args.bosses if b not in data.STORY] + [t for t in args.types if t not in data.TYPES]:
         sys.exit(f"no band for: {' '.join(unknown)}")
     if args.machines < 1 or (args.first is not None and args.first < 1):
         sys.exit("--machines and --first: at least 1")
-    rules, matchups = targets.load(), matchup.from_baseline()
+    rules = targets.load()
     try:
         impossible = set()
         fights, left_out = data.read_fights(args.csv, rules.level_of, impossible) if args.csv else ([], {})
         if args.config:
             fights = [f for f in fights if f.config == args.config]
+        matchups, _ = matchup.choose(args.matchups, fights, rules, args.matchup_fights)
         if args.first:
             units = first_pass(rules, args.first, args.bosses, args.types, impossible)
             head = f"a flat first pass of {args.first} fights a cell: {len(units):,} boss x type cells"

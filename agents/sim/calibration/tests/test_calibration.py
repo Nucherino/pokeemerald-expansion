@@ -107,6 +107,28 @@ class Rules(unittest.TestCase):
         lacking = [f for f in boss_fights(225, 250) if f.type != "ICE"]
         self.assertEqual(matchup.reread(lacking, RULES), ({}, 17))
 
+    def test_matchups_from_controlled_fights(self):
+        def fights(boss, wins_of):  # 300 fights a type without advice, 100 a level step
+            return [data.Fight(boss, t, "none", level, i < wins_of(t), "c1", delta=0)
+                    for t in data.TYPES for level in RULES.steps for i in range(100)]
+        # Fire wins 90 of 100, Water 10, the other sixteen 50: the line is 50, so Fire is strong and Water weak
+        found = fights("ROXANNE_1", lambda t: {"FIRE": 90, "WATER": 10}.get(t, 50))
+        classes, kept = matchup.from_controlled(found, RULES, "none")
+        self.assertEqual(classes["ROXANNE_1", "FIRE"], ("strong", False))
+        self.assertEqual(classes["ROXANNE_1", "WATER"], ("weak", False))
+        self.assertEqual(classes["ROXANNE_1", "GRASS"][0], "neutral")
+        self.assertNotIn("ROXANNE_1", kept)
+        self.assertIn("BRAWLY_1", kept)  # not fought: the grid's class stays
+        self.assertEqual(classes["BRAWLY_1", "FIRE"], MATCHUPS["BRAWLY_1", "FIRE"])
+        # advice is another question: fights with advice do not count for "none", and too few fights class nothing
+        with_advice = [data.Fight(f.boss, f.type, "full", f.level, f.won, f.config, delta=0) for f in found]
+        self.assertIn("ROXANNE_1", matchup.from_controlled(with_advice, RULES, "none")[1])
+        self.assertNotIn("ROXANNE_1", matchup.from_controlled(with_advice, RULES, "all")[1])
+        self.assertIn("ROXANNE_1", matchup.from_controlled(found, RULES, "none", enough=301)[1])
+        self.assertEqual(matchup.choose("baseline", found, RULES)[0], MATCHUPS)
+        with self.assertRaises(ValueError):  # two configurations are never added
+            matchup.from_controlled(found + [data.Fight("ROXANNE_1", "FIRE", "none", RULES.steps[0], True, "c2", delta=0)], RULES, "none")
+
     def test_the_owners_tables(self):
         self.assertEqual(check.baseline(), [])
 

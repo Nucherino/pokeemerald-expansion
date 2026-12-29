@@ -149,3 +149,9 @@ How to read a report (the last one: `agents/results/calibration_r5t/`):
 - **Matchup.** The class from the owner's grid is preliminary and is the one the bands are read with. A boss and type
   with 250 or more as-played fights (all 18 types of that boss fought) is read again beside it (`matchups.csv`), and
   never replaces it. **Unsure** (`?`): the owner's 50-fight interval reaches across the 10-point line.
+  `report.py` and `plan.py` take `--matchups none` or `--matchups all` to read the classes from the controlled fights
+  instead, by the same 10-point rule: `none` from the fights without advice (the type's own standing before the mentor
+  helps), `all` from every advice step; a boss whose 18 types do not all have `--matchup-fights` fights (250 unless
+  said) keeps the grid's classes, and the report names it. The first pass showed why: of 376 classes read from its
+  no-advice fights 192 are the grid's, and 20 swap strong and weak. A report folder keeps the choice in `report.json`,
+  and `check.py` makes it again the same way.

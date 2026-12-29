@@ -112,6 +112,8 @@ def main(argv: list | None = None) -> None:
     parser.add_argument("--out", required=True)
     parser.add_argument("--config", help="count only this configuration's fights")
     parser.add_argument("--no-pictures", action="store_true")
+    parser.add_argument("--matchups", choices=matchup.HOW, default="baseline", help="where strong, neutral and weak are read from")
+    parser.add_argument("--matchup-fights", type=int, help="fights a boss and type needs to be classed from the controlled fights")
     args = parser.parse_args(argv)
     rules = targets.load()
     try:
@@ -124,7 +126,10 @@ def main(argv: list | None = None) -> None:
         fights = [f for f in fights if f.config == args.config]
     if not fights:
         sys.exit("no fight to count in these files")
-    matchups = matchup.from_baseline()
+    try:
+        matchups, matchups_from = matchup.choose(args.matchups, fights, rules, args.matchup_fights)
+    except ValueError as error:
+        sys.exit(str(error))
     cells = C.build(fights, rules, matchups, impossible)
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
@@ -133,9 +138,10 @@ def main(argv: list | None = None) -> None:
     reread, unread = matchup.reread(fights, rules)
     facts = {"inputs": [relative(p) for p in inputs], "fights": len(fights), "left_out": dict(left_out),
              "configs": sorted({f.config for f in fights}), "same_as_baseline": same_as_baseline(cells),
-             "matchups": matchups, "reread": reread, "unread": unread}
+             "matchups": matchups, "reread": reread, "unread": unread, "matchups_from": matchups_from,
+             "matchups_how": args.matchups, "matchup_fights": args.matchup_fights}
     pictures = [] if args.no_pictures else draw(out, cells, rules)
-    writing.long_tables(out, cells, facts["inputs"], args.config)
+    writing.long_tables(out, cells, facts["inputs"], args.config, args.matchups, args.matchup_fights)
     writing.dashboard(out, cells, rules)
     writing.tables(out, cells, rules)
     writing.matchups_table(out, matchups, reread)

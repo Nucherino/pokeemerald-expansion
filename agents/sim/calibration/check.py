@@ -95,7 +95,8 @@ def folder(path: Path) -> list[str]:
     fights, _ = data.read_fights(inputs, rules.level_of, impossible)
     if saved.get("config"):
         fights = [f for f in fights if f.config == saved["config"]]
-    again = [[str(v) for v in writing.record(c)] for c in C.build(fights, rules, matchup.from_baseline(), impossible)]
+    classes, _ = matchup.choose(saved.get("matchups", "baseline"), fights, rules, saved.get("matchup_fights"))
+    again = [[str(v) for v in writing.record(c)] for c in C.build(fights, rules, classes, impossible)]
     if again != [[row[k] for k in writing.COLUMNS] for row in rows]:
         wrong.append("report.csv is not what its input files give now: run report.py again")
     if [[str(v) for v in r] for r in saved["rows"]] != again:

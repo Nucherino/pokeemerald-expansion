@@ -5,9 +5,15 @@ boss's rate over all types is strong, 10 or more below is weak, the rest is neut
 Wilson 95% interval reaches to both sides of one of the two lines: fifty other fights could class it differently. The
 rate over all types (900 fights) is taken as the line it is.
 
-The class from the owner's grid is preliminary, and it is the one the bands are read with. With CSVs, a boss and type
-with 250 or more as-played fights of one configuration is read again from them: its rate against the mean of the 18
-types' rates there (all 18 have to be measured). Both are shown; neither replaces the other.
+The class from the owner's grid is preliminary, and it is the one the bands are read with unless `--matchups` says
+otherwise. With CSVs, a boss and type with 250 or more as-played fights of one configuration is read again from them:
+its rate against the mean of the 18 types' rates there (all 18 have to be measured). Both are shown.
+
+`--matchups none` or `--matchups all` (report.py, plan.py, compare.py) reads the classes from the controlled fights
+instead, by the same rule: `none` from the fights without advice (the type's own standing, before the mentor helps),
+`all` from every advice step together. A type's rate is the mean of its rates at the three level steps, the line is
+the mean of the 18 types' rates. A boss is read that way only when every type has `--matchup-fights` fights or more
+(250 unless said); a boss that is not keeps the grid's classes, and the report names it.
 """
 import sys
 from collections import Counter, defaultdict
@@ -54,6 +60,47 @@ def reread(fights: list, rules: targets.Targets | None = None) -> tuple[dict, in
                 kind, unsure = classify(rate, len(won), over_all, rules.points)
                 out[boss, type_name].append(dict(config=config, fights=len(won), rate=rate, over_all=over_all, matchup=kind, unsure=unsure))
     return dict(out), unread
+
+
+HOW = ("baseline", "none", "all")
+ADVICE_OF = {"none": ("none",), "all": ("full", "partial", "none")}
+
+
+def from_controlled(fights: list, rules: targets.Targets, how: str, enough: int | None = None) -> tuple[dict, list]:
+    """({(boss, type): (matchup, unsure)} with the grid's class for a boss the controlled fights cannot class,
+    [those bosses])."""
+    enough = rules.sample_sizes["exploratory"] if enough is None else enough
+    found = defaultdict(lambda: defaultdict(lambda: defaultdict(list)))  # boss -> type -> level -> wins
+    configs = set()
+    for f in fights:
+        if f.delta is not None and f.advice in ADVICE_OF[how]:
+            found[f.boss][f.type][f.level].append(f.won)
+            configs.add(f.config)
+    if len(configs) > 1:
+        raise ValueError(f"matchups cannot be read from fights of {len(configs)} configurations: give --config")
+    out, kept = from_baseline(), []
+    for boss in data.STORY:
+        types = found.get(boss, {})
+        if len(types) < len(data.TYPES) or any(sum(map(len, levels.values())) < enough for levels in types.values()):
+            kept.append(boss)
+            continue
+        rates = {t: sum(stats.rate(sum(won), len(won)) for won in levels.values()) / len(levels) for t, levels in types.items()}
+        over_all = sum(rates.values()) / len(rates)
+        for t, rate in rates.items():
+            out[boss, t] = classify(rate, sum(map(len, types[t].values())), over_all, rules.points)
+    return out, kept
+
+
+def choose(how: str, fights: list, rules: targets.Targets, enough: int | None = None) -> tuple[dict, str]:
+    """(the classes the bands are read with, words for the report saying where they come from)."""
+    if how == "baseline":
+        return from_baseline(), "From the historical grid (50 fights a cell)"
+    classes, kept = from_controlled(fights, rules, how, enough)
+    words = ("From the controlled fights without advice" if how == "none" else "From the controlled fights at every advice step")
+    words += f", {enough or rules.sample_sizes['exploratory']} or more a boss and type"
+    if kept:
+        words += f" (from the historical grid, for want of fights: {', '.join(data.label(b) for b in kept)})"
+    return classes, words
 
 
 def main() -> None:

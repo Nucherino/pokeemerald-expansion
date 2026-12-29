@@ -24,14 +24,15 @@ def record(cell: C.Cell) -> list:
     return [values[name] for name in COLUMNS]
 
 
-def long_tables(out, cells: list, inputs: list, config: str | None):
+def long_tables(out, cells: list, inputs: list, config: str | None, matchups: str = "baseline", matchup_fights: int | None = None):
     records = [record(c) for c in cells]
     with open(out / "report.csv", "w", newline="") as file:
         writer = csv.writer(file, lineterminator="\n")
         writer.writerows([COLUMNS, *records])
     lines = ",\n".join(json.dumps(r, separators=(",", ":")) for r in records)
-    (out / "report.json").write_text('{"inputs": %s,\n"config": %s,\n"columns": %s,\n"rows": [\n%s\n]}\n'
-                                     % (json.dumps(inputs), json.dumps(config), json.dumps(COLUMNS), lines))
+    (out / "report.json").write_text('{"inputs": %s,\n"config": %s,\n"matchups": %s,\n"matchup_fights": %s,\n"columns": %s,\n"rows": [\n%s\n]}\n'
+                                     % (json.dumps(inputs), json.dumps(config), json.dumps(matchups), json.dumps(matchup_fights),
+                                        json.dumps(COLUMNS), lines))
 
 
 # -- words for a cell --
@@ -117,7 +118,7 @@ def dashboard(out, cells: list, rules: targets.Targets):
         writer.writerows([header, *rows])
 
 
-# -- matchups.csv: the preliminary class beside the one read again --
+# -- matchups.csv: the class the bands are read with ("preliminary": the grid's, unless --matchups) beside the one read again --
 
 def matchups_table(out, matchups: dict, reread: dict):
     header = ["boss", "type", "preliminary", "preliminary_unsure", "config", "as_played_fights", "rate", "all_types_rate",
@@ -133,12 +134,15 @@ def matchups_table(out, matchups: dict, reread: dict):
         writer.writerows([header, *rows])
 
 
-def matchup_lines(matchups: dict, reread: dict, unread: int, points: int) -> list:
+def matchup_lines(matchups: dict, reread: dict, unread: int, points: int, where: str = "From the historical grid (50 fights a cell)",
+                  how: str = "baseline") -> list:
     count, unsure = Counter(k for k, _ in matchups.values()), Counter(k for k, u in matchups.values() if u)
-    out = ["", "## Matchups (preliminary)", "",
-           f"From the historical grid, the classes the bands are read with: of {len(matchups)} boss × type cells " + ", ".join(
+    out = ["", "## Matchups (preliminary)" if how == "baseline" else "## Matchups (measured)", "",
+           f"{where}, the classes the bands are read with: of {len(matchups)} boss × type cells " + ", ".join(
                f"{count[g]} {g} ({unsure[g]} unsure)" for g in targets.MATCHUPS) +
-           f". Unsure: the cell's 50-fight interval reaches across the {points}-point line.", ""]
+           f". Unsure: the cell's own interval reaches across the {points}-point line.", ""]
+    if how != "baseline":
+        return out
     changed = [[f"{data.label(boss)} · {type_name.capitalize()}", matchups[boss, type_name][0],
                 r["matchup"] + (" (unsure)" if r["unsure"] else ""), f"{whole(r['rate'])} of {r['fights']}", whole(r["over_all"])]
                for (boss, type_name), readings in reread.items() for r in readings if r["matchup"] != matchups[boss, type_name][0]]
@@ -254,7 +258,8 @@ def report(out, cells: list, rules: targets.Targets, facts: dict, pictures: list
                      shown(pooled), ", ".join(f"{n} {s}" for s, n in sorted(count.items())) or stats.UNMEASURED])
     lines += table(["corner", "band", "all bosses", "boss × type cells"], rows)
 
-    lines += matchup_lines(facts["matchups"], facts["reread"], facts["unread"], rules.points)
+    lines += matchup_lines(facts["matchups"], facts["reread"], facts["unread"], rules.points,
+                           facts.get("matchups_from", "From the historical grid (50 fights a cell)"), facts.get("matchups_how", "baseline"))
     lines += ["", "## As players arrived, all types (no band applies)", "",
               "Real: the players' first tries. Then: the historical tables. Now, full and none: measured. "
               "No partial advice has been fought at these levels unless a number stands there.", ""]
