@@ -3,7 +3,7 @@ id: DOC-006
 team: docs
 owner_team: documentation
 title: The five lever families and the rule on who starts agents, the same in every document
-status: approved
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -13,10 +13,10 @@ seen: 1
 found_by: the owner
 evidence: the owner's instructions after the phase 1 report (Dec 29); agents/results/architecture-audit.md, sections 11, 13, 15
 depends_on: -
-paths: `docs/`, `agents/teams/`, `agents/README.md`, `agents/sim/README.md`
-assignee: unknown
-reviewer: unknown
-tests: unknown
+paths: agents/sim/README.md, agents/teams/README.md, agents/teams/balance.md, docs/WORKFLOWS.md, docs/HANDOFF.md
+assignee: orchestrator
+reviewer: code-reviewer
+tests: python3 tests/docs_check.py; python3 tests/evidence_check.py; sha1 of agents/sim/sim.py and agents/sim/real_teams.py unchanged
 tokens: 0
 ---
 
@@ -40,3 +40,11 @@ The documents outside the simulator's hashed files name the five families the sa
 - 2026-12-29, the orchestrator: discovered to analyzed.
 - 2026-12-29, the orchestrator: analyzed to proposed.
 - 2026-12-29, the orchestrator: proposed to approved.
+- 2026-12-29, the orchestrator: paths set to 'agents/sim/README.md, agents/teams/README.md, agents/teams/balance.md, docs/WORKFLOWS.md, docs/HANDOFF.md' (it was '`docs/`, `agents/teams/`, `agents/README.md`, `agents/sim/README.md`').
+- 2026-12-29, the orchestrator: assignee set to 'orchestrator' (it was 'unknown').
+- 2026-12-29, the orchestrator: approved to implementing.
+- 2026-12-29, the orchestrator: tests set to 'python3 tests/docs_check.py; python3 tests/evidence_check.py; sha1 of agents/sim/sim.py and agents/sim/real_teams.py unchanged' (it was 'unknown').
+- 2026-12-29, the orchestrator: implementing to testing.
+- 2026-12-29, the orchestrator: reviewer set to 'code-reviewer' (it was 'unknown').
+- 2026-12-29, the orchestrator: Built: the five families are stated in agents/sim/README.md, The switches, with each family's switches and the older words (the Dec 28 brief, BAL-029, calibration/pacing.py's lever 5) explained and left as written; the balance brief, the commands document and the handoff point there. agents/teams/README.md has the owner's rule on how many agents a kind of work may start, and step 6 of a round names the reviewer, the checks before dev and QA. No file of the experiment hash and nothing under agents/sim/calibration/ changed.
+- 2026-12-29, the orchestrator: testing to review.

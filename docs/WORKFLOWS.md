@@ -78,7 +78,10 @@ in git).
 
 ## The checks on GitHub
 
-While Actions is switched off for the repository (`docs/HANDOFF.md`), these checks are run by hand instead.
+While Actions is switched off for the repository (`docs/HANDOFF.md`), these checks are run by hand instead. **`dev`
+does not go to `master` until GitHub's checks have been seen to run and the protection of the two branches is
+verified** (the owner, Dec 29): until then the hook refuses every push to `master` ("Which checks for which
+change"), and what follows describes how it is meant to work afterwards.
 
 Work lands on `dev`, checked on the machine that made it (the table above). When a batch is ready, `dev` is merged
 into `master` (`git push origin dev:master`, a fast-forward), and that push starts `.github/workflows/ci.yml` on
@@ -156,7 +159,8 @@ move's script. The printed line and the sheet's title say from which frame the m
   the steps and columns mean: `agents/sim/README.md`, "The controlled mode".
 - What if the boss or the catches were another: the same line with `--profile NAME` (`agents/sim/calibration/profiles/`: `ls` lists them)
   or `--lever boss_size=-1 tms=1`, and an `--out` of its own. Fight the base, `--profile baseline`, on the same
-  build and emulator first: a lever is never read against fights of another ROM. The switches: `agents/sim/README.md`, "The switches".
+  build and emulator first: a lever is never read against fights of another ROM. The switches and the five lever
+  families they belong to (levels are measured, not a lever): `agents/sim/README.md`, "The switches".
 - Rows go to `agents/results/sim.csv`, the weak, average and strong table to `agents/results/summary.csv`. Delete
   `sim.csv` after a rebuild that changes teams, moves or stats.
 - The mentor's advice (the Gyms' first fights; who is on the team: `agents/sim/README.md`): `--advice on` (default),

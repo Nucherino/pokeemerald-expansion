@@ -88,12 +88,22 @@ before Dec 29 have a coder's own number or none), and the rule changes when the 
    Coders do not run `ticket.py` there (it refuses to write in a worktree): a coder gives its log line in its report,
    and the orchestrator writes it into the ticket and moves it on. A ticket names its builder, its reviewer and its
    paths before it is built; the tool refuses one name as both and a second ticket on a path that is being built.
-6. The orchestrator reviews each change, merges it into `dev`, runs the full checks on the batch by hand (while GitHub's checks are off: [`docs/WORKFLOWS.md`](../../docs/WORKFLOWS.md), "The checks on GitHub"), pushes `dev` to `master` once for the batch, and starts a `doc-keeper` if documents were not updated with the change.
+6. A `code-reviewer` that did not build the change reads it against its ticket and tries to make it fail; the orchestrator decides on its findings and has them fixed (its own work gets the same review). Before the change goes to `dev`, `python3 agents/orchestrator/pre_push.py` runs the checks its paths need and keeps their records, and the hook asks for them ([`docs/WORKFLOWS.md`](../../docs/WORKFLOWS.md), "Which checks for which change"). `qa-release` checks a merged batch in a checkout of its own. `dev` goes to `master` once for a batch, and not before GitHub's checks and the branches' protection are verified ("The checks on GitHub"). A `doc-keeper` is started if documents were not updated with the change.
 7. The round's cost and yield go into [`../results/rounds.md`](../results/rounds.md): tokens, tickets filed, tickets that were real.
 
 ## Rules that keep the cost down
 
 1. **Scripts before agents.** The simulator, the tests, the story check and the picture sheets cost nothing. An agent is for judgement only.
+   **How many agents a kind of work may start** (the owner, Dec 29, after an audit and its follow-up used 75 agents and about 42.8 million weighted tokens):
+
+   | Kind of work | Agents |
+   |---|---|
+   | Routine script work (tools, tests, documents) | none, unless one is needed; the orchestrator writes it, and one reviewer reads a batch |
+   | A normal development round | one lead for each team the round concerns, and only the specialists it needs |
+   | A full review | the leads of all four of the owner's teams (engineering, balance, player experience, art: `owner_team` in a ticket), each given summaries prepared by scripts, not raw material |
+   | The whole fleet of specialists | major play-test rounds only |
+
+   Not every seat is started for every ticket. Whichever kind: only the orchestrator starts agents, cloud sessions and scheduled tasks; no lead, coder, reviewer or other agent does.
 2. **One team at a time.** No round without the owner's word.
 3. **No raw logs.** A lead reads tables and collected reports. One stretch of one game: `python3 agents/players/talk.py RUN FIRST LAST`.
 4. **Pictures go to an inspector**, a sheet at a time, and come back as a list. A lead cannot start one: it names the sheets and what to look for, and the orchestrator starts the inspector and hands the lead its list. A lead that opens sheets itself fills its context.

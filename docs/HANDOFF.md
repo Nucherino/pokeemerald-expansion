@@ -277,7 +277,8 @@ block is what a new session needs about the game; the Dec 28 block below is how 
 - **The owner's new bands came (Dec 28, about 21:40 UTC)** as a long brief: 27 bands (matchup by advice by level
   against the ace), fights measured in the game's engine at 250 and then 1,000 a cell, Wilson intervals, saved and
   repeatable runs, five levers to test one at a time (what can be caught, the advice, the boss's team, how it plays,
-  how levels come), reports and heatmaps, and "do not apply changes silently". Saved as given in
+  how levels come; replaced on Dec 29 by the five lever families of `agents/sim/README.md`, "The switches", where
+  levels are measured and not a lever), reports and heatmaps, and "do not apply changes silently". Saved as given in
   `agents/sim/calibration/` (`targets.json`, `baseline_r5t_grid.csv`, `baseline_r5t_bosses.csv`; the grid's All
   Types column equals As Played on all 21 bosses) and in `docs/DESIGN.md`, "Win targets". Two tickets, each on its
   own cloud machine: **BAL-026** (senior coder, medium effort: the simulator places a team at a level against the

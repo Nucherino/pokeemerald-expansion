@@ -19,8 +19,11 @@ against the boss's strongest).
 points; a team has a move it cannot learn (`python3 agents/sim/check_sets.py`); a stretch needs grinding (levels
 gained on wild Pokémon before a boss, in `gym_attempts.csv`).
 
-**Every balance change needs the owner's yes.** Propose the smallest lever: a level, one Pokémon, one move. Say what
-the simulator gives for the proposal.
+**Every balance change needs the owner's yes.** Propose the smallest change, inside one of the five lever families
+(availability; mentor guidance; move and TM progression; boss construction and progression; boss AI strategy:
+`agents/sim/README.md`, "The switches", states them): one Pokémon, one move, one boss's level. A family is tested
+alone before two are combined. The player's levels are measured, not a lever, and the dice are never touched. Say
+what the simulator gives for the proposal. You recommend; the owner decides.
 
 **Tools.** The calibration method, `agents/sim/calibration/` (its part of `agents/sim/README.md` says how to read it):
 `targets.json` holds the bands, `plan.py` says which fights are still needed, `report.py` what is in and out of the

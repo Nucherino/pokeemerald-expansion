@@ -95,19 +95,39 @@ boss by boss): `boss_spread=0` is now the nearer team, `boss_size=0` the rival's
 new play, and `boss_pair=as_is` no pair for Roxanne, Winona, and Tate & Liza. So `combined_1` and `combined_2` are history:
 they were read against the game before, and `--profile` with either on this build changes those bosses a second time.
 
+**The five lever families** (the owner, Dec 29). This is the one place that states them; other documents point here.
+
+| Family | Its switches |
+|---|---|
+| 1. Availability: what a type can catch, and when | `catch` |
+| 2. Mentor guidance: what the mentor advises | `advised`, `advised_tm` |
+| 3. Move and TM progression: which moves a team has, and when | `tms`, `tm_moves` |
+| 4. Boss construction and progression: the boss's team, its levels, items and pair | `boss_spread`, `boss_size`, `boss_items`, `boss_relief`, `boss_pair` |
+| 5. Boss AI strategy: how the boss plays | `boss_ai` |
+
+A family is tested alone before families are combined, and the whole spread of outcomes is judged, not one cell.
+**Levels are not a sixth lever.** How the player's levels stand against the boss's is a dimension every fight is
+measured along (the level step of the controlled mode; `calibration/pacing.py` shows where real players stood). No
+switch touches the dice: accuracy, critical hits, damage rolls and results are never changed to reach a target.
+
+Older words, kept as they were written: the owner's brief of Dec 28, ticket BAL-029 and the first line of
+`calibration/pacing.py` count four levers by number (catches, advice with the TMs, the boss's team, how it plays)
+and call "how levels come" lever 5. The calibration folder and its results are not rewritten for the new names;
+read "lever 5" there as the level dimension, and the TM switches as family 3.
+
 | Switch | As it is | What it does |
 |---|---|---|
-| `catch=N` | 0 | Lever 1. The player's own catches come from what the type can have N Badges later (+) or earlier (−). A place keeps its Pokémon unless that one is not to be had, or a newcomer is drawn before it. Starter, guardians and legendaries stay |
-| `advised=N` | 3 | Lever 2. The mentor names only the first N Pokémon of his list (it has two or three). So `full` and the partial ways `mons` and `tms` hold N at most; `one` is one already and keeps its pick |
-| `advised_tm=0` | 1 | The mentor names no TM: the advised Pokémon come without theirs. So the partial way `tms` has nothing to take and is the team of `none` |
-| `tms=N` | 0 | The TMs the player taught are picked from those on sale N Badges later or earlier. How many moves are from TMs stays as in the real games |
-| `tm_moves=N` | 0 | The player taught each Pokémon N TMs more (or fewer) than the real one had. Added because real teams had under 0.6 TM moves a Pokémon, so `tms` alone can hardly show. A TM still goes only where it is clearly better than a move |
-| `boss_spread=N` | 0 | Lever 3. The boss's other Pokémon stand N levels nearer to its ace (never above it) or, below zero, further down. The ace, the last of its highest, keeps its level, so the level step keeps its meaning |
+| `catch=N` | 0 | Family 1. The player's own catches come from what the type can have N Badges later (+) or earlier (−). A place keeps its Pokémon unless that one is not to be had, or a newcomer is drawn before it. Starter, guardians and legendaries stay |
+| `advised=N` | 3 | Family 2. The mentor names only the first N Pokémon of his list (it has two or three). So `full` and the partial ways `mons` and `tms` hold N at most; `one` is one already and keeps its pick |
+| `advised_tm=0` | 1 | Family 2. The mentor names no TM: the advised Pokémon come without theirs. So the partial way `tms` has nothing to take and is the team of `none` |
+| `tms=N` | 0 | Family 3. The TMs the player taught are picked from those on sale N Badges later or earlier. How many moves are from TMs stays as in the real games |
+| `tm_moves=N` | 0 | Family 3. The player taught each Pokémon N TMs more (or fewer) than the real one had. Added because real teams had under 0.6 TM moves a Pokémon, so `tms` alone can hardly show. A TM still goes only where it is clearly better than a move |
+| `boss_spread=N` | 0 | Family 4 (as are the four below). The boss's other Pokémon stand N levels nearer to its ace (never above it) or, below zero, further down. The ace, the last of its highest, keeps its level, so the level step keeps its meaning |
 | `boss_size=-N` | 0 | The boss comes without its N lowest Pokémon (of two alike the later one), never without the ace or (since BAL-034) the holder of its Mega Stone |
 | `boss_items=0` | 1 | Its Pokémon hold nothing, no Mega Stone either. The Potions it uses are not held and stay |
 | `boss_relief=0` | 1 | It eases for no type: no level below its own, no `sMonotypeSwaps` (`bosses.h`), and on Route 103 the rival keeps his super effective attacks. A level above its own stays. The pairs are `boss_pair`'s: this leaves them alone |
 | `boss_pair=N` | `as_is` | 0: the boss's own first two Pokémon; 1 to 4: its 1st, 2nd … pair in `trainers.party` (by convention 1 is the harder, 2 the softer), against every type |
-| `boss_ai=NAME` | `as_is` | Lever 4. `plain`: as most trainers on the routes (`Check Bad Move`: no useless move, else any). `sharp`: today's flags and Basic Trainer, Smart Switching, PP Stall Prevention (notices when you switch into an immunity) and Weigh Ability Prediction (counts on the likeliest ability) |
+| `boss_ai=NAME` | `as_is` | Family 5. `plain`: as most trainers on the routes (`Check Bad Move`: no useless move, else any). `sharp`: today's flags and Basic Trainer, Smart Switching, PP Stall Prevention (notices when you switch into an immunity) and Weigh Ability Prediction (counts on the likeliest ability) |
 
 - **How the bosses play today:** Basic Trainer (`Check Bad Move`, `Try To Faint`, `Check Viability`) all of them, but the
   rival in Rustboro with `Check Bad Move` alone. On top, Winona is Risky; Tate & Liza and Wallace have Smart Switching;
