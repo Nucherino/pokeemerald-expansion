@@ -63,8 +63,8 @@ done, and commit it with the work. The repository is public: no names, addresses
   tokens (Sonnet 23.1; the session's own model 6.9, in the audit's checkers, critics and probes; Haiku 0.2; Opus
   0.1): the audit 11.45, the checkers of its draft 4.60, the first three tickets 2.91, the other nine tickets
   8.96, the two independent checkers 2.07, probes 0.27 (`agents/results/rounds.md`). Not in an agent's record: the
-  orchestrator's own turns, about 8 million more; the 18 simulator machines of the morning, not yet totalled. The
-  session's own estimate was about $113 at 18:45 UTC (an estimate, not a bill). **The allowance is not known:**
+  orchestrator's own turns, about 12.5 million more (the session's totals at 20:28 UTC: 42.8 million in all); the 18 simulator machines of the morning, not yet totalled. The
+  session's own estimate was about $139 at 20:28 UTC (an estimate, not a bill). **The allowance is not known:**
   the block below says the week is nearly used up; a session started here at 18:07 UTC was told 4% of the week is
   used (new week Dec 31, 19:00 UTC). Only the plan's usage page, which the owner can open, decides. Start nothing
   on the lower number.

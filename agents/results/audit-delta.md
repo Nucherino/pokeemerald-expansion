@@ -171,7 +171,7 @@ The audit recommended; the directive decides. Where they differ, the directive h
    agents 11.45 million, its review 4.60 million, the first fixes 2.91 million. `agents/results/rounds.md` has the
    corrected row, and `agents/orchestrator/agent_cost.py` (TLS-093) now does the counting. The second batch's
    agents: 11.21 million, of which the two independent checkers 2.07. The orchestrator's own turns are in none of
-   these numbers (about 8 million for the day). The three tickets of the
+   these numbers: about 12.5 million for the day (the session's totals at 20:28 UTC give 42.8 million in all). The three tickets of the
    first batch had a third of the wrong total each; they now hold their own numbers.
 2. **A check that was red on `dev`.** I reported `tests/tools_check.py` as 16 of 16 on the merged first fixes. That
    was true before the last of the three merges. After it, one test failed (the stand-in for `screens.py` had no
