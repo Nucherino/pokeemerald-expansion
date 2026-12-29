@@ -678,22 +678,22 @@ where a step spends tokens beyond scripts and briefs; those wait for the owner's
 | Step | What | Needs | Costs | Done when |
 |---|---|---|---|---|
 | **1** | **The audit** | | | this file |
-| **1b** | **Faults that need no decision**: the guard on the old tuning scripts (K2); checks that end with a failure on a fault (T9, K11); the refusal to delete a run folder in use (T1); `worktree.sh`'s commit check (T11); the document faults K1, K4, K7, K10, K14 to K17, K19 to K23 | | | each with its test or its `docs_check.py` run; reviewed by an agent that did not build it |
+| **1b** | **Faults that need no decision**, as three tickets: the guard on the old tuning scripts (K2: TLS-088); checks that end with a failure on a fault, the story check's `--bosses`, `worktree.sh`'s commit check (T9, K11, K23, T11: TLS-089); the document faults K10, K14 to K17, K19 to K22 (DOC-003) | | | each with its test or its `docs_check.py` run; reviewed by an agent that did not build it |
 | **2 Agent architecture** | | | | |
 | 2.1 | `models.yaml`, `check_config.py`; the session tools left out of every role (T22) | D4 | | the check passes; it fails when one role file is changed by hand |
-| 2.2 | the four new role files; the five old ones brought up to date | 2.1 | starts each seat once: small | `check_seats.py`: every seat's run record names its model |
+| 2.2 | the four new role files; the five old ones brought up to date (K4, K7) | 2.1 | starts each seat once: small | `check_seats.py`: every seat's run record names its model |
 | 2.3 | the four team briefs and two specialist briefs; `balance.md` on the calibration method (K3) | D1, D2, D7 | | `docs_check.py` passes; the orchestrator has run every command a brief names |
 | 2.4 | `CLAUDE.md`, the team rules and the folder guides say the same as 2.1 to 2.3 | D1, D2, D4 | | no conflict of section 8 about roles is left |
 | **3 Orchestration** | | | | |
 | 3.1 | tickets: fields, states, order, the `open/` folder, filing from a proposals file, the migration | | | `ticket.py check` passes on all 251; the same name as builder and reviewer is refused |
-| 3.2 | `resources.yaml`, `locks.py`, the guard in `app/Makefile` | 1b | | two jobs of one group: the second waits; a rebuild beside a live emulator is refused; a fourth emulator job on one machine waits |
+| 3.2 | `resources.yaml`, `locks.py`, the refusal to delete a run folder in use (T1), the guard in `app/Makefile` | | | two jobs of one group: the second waits; a rebuild beside a live emulator is refused; a fourth emulator job on one machine waits |
 | 3.3 | `scheduler.py` with its dry run | 3.2 | | its tests: priorities, the filler class, a lost slot, a timeout, a retry, no fight twice, a retired profile refused |
 | 3.4 | one fixed emulator build (T3) | D9 | | one stored simulator share fought again here gives the same rows under the same hash |
 | 3.5 | `run_job.py`, `WORKER.md`, the "still running" file, `keep.sh` (K6, T12) | 3.2, 3.4, D6 | a machine: small | written and tested on this machine; then one real machine runs one simulator share and one check share |
 | 3.6 | `aggregate.py` | 3.2 | | round 4 goes through it with exactly the expected gaps listed (T5); a made-up round of three small branches is collected with one job left out, and that job is reported missing |
 | **4 Automated testing** | | | | |
 | 4.1 | `test-routing.yaml`, `pre_push.py`, the hook, the check records | 3.2 | | for 12 made-up changes it names the checks the table names; an unknown path gets the whole set; a failed check stops the push; a skip needs a second party's recorded reason |
-| 4.2 | GitHub's workflow brought up to date; the nightly run on `dev` | D3 | | a green run on `dev`'s head |
+| 4.2 | GitHub's workflow brought up to date; the nightly run on `dev`; the documents say what is true of GitHub's checks (K1) | D3 | | a green run on `dev`'s head |
 | 4.3 | Badge saves with notes; "start from a save" | | a few games: small | written with its unit test; proven in phase 7 or the next fleet |
 | **5 Feedback** | | | | |
 | 5.1 | each game writes its facts; the backup keeps them | | | a stub game on this machine (no model) writes every field; a real game proves it in phase 7 |

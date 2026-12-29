@@ -2,6 +2,14 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
+## Approved (3)
+
+| Ticket | Team | Title | Seen | Size | Owner |
+|---|---|---|---|---|---|
+| [DOC-003](DOC-003-nine-places-where-a-document-or-comment.md) | docs | Nine places where a document or comment no longer says what the code does | 1 | normal |  |
+| [TLS-088](TLS-088-the-old-tuning-scripts-change-bosses-wit.md) | tools | The old tuning scripts change bosses with no question asked: they write only with an explicit yes | 1 | normal |  |
+| [TLS-089](TLS-089-checks-that-end-with-success-on-a-fault.md) | tools | Checks that end with success on a fault; --bosses swallows type names; worktree.sh copies a stale build | 1 | normal |  |
+
 ## Done (231)
 
 | Ticket | Team | Title | Seen | Size | Owner |
