@@ -20,6 +20,11 @@ Run everything from the repository's root. Machines differ: the cloud container 
 | `make check -j4 TESTS="test/monotype.c"` | only one file of tests (here the hack's own) |
 | `make release -j4` | `app/pokeemerald-release.gba` (optimised, no debug menu) |
 
+A build is refused, with one line that names the process, while an emulator plays this checkout's ROM or a job
+holds emulators for it (`app/Makefile` asks `python3 agents/orchestrator/locks.py busy`): a rebuild would change the
+game under it. `make check` and `make generated` do not write the ROM and are let through. It keeps a build from
+happening by mistake; someone who runs the linker by hand is not stopped.
+
 After every build on the owner's PC, look at `git status`: its faulty RAM has cut tracked files short during `make`
 (`app/src/data/heal_locations.json`, once). `git checkout` the file and build again.
 
@@ -240,6 +245,32 @@ Players cost tokens: **never start one without the owner's word.**
   mode and by who may start sessions, not by this check.
 - One Haiku player takes about 6% of the PC's CPU: 13 at once is the cap. Two emulators and one test at a time is
   what 4 cores carry.
+
+## Jobs and locks
+
+What one machine may run at once, what the eighteen cloud slots are for, and how long a job may wait or take is in
+`agents/config/resources.yaml`: 18 slots, two of them never taken by simulation, at most two for approved idle
+simulator work (not allowed yet: no list of such work and no spending are approved), four emulators a machine,
+and for each kind of job its emulators, its groups of run folders, its minutes and its retries. The file starts
+nothing.
+
+| Command | What it does |
+|---|---|
+| `python3 agents/orchestrator/locks.py status` | what holds what on this machine, and emulators that no lock accounts for |
+| `python3 agents/orchestrator/locks.py run --job ID --kind KIND -- COMMAND ...` | takes the kind's locks, runs the command, frees them |
+| `python3 agents/orchestrator/locks.py busy` | one line if an emulator plays this checkout's ROM (the build asks this) |
+
+- Two jobs of one group of run folders never run at once in one checkout (the story check, the harness check and
+  the double-KO check share `story-TYPE`; the simulator has `sim-N`). Emulators are counted for the whole machine,
+  worktrees included.
+- A job that cannot have its locks waits ten minutes (`locks.wait_minutes`, or `--wait`), then fails with the
+  state `lock-timeout` and exit code 75; one line in `failures.jsonl` beside the locks says what held them. It is
+  not tried again by itself.
+- A command that runs longer than its kind's minutes is stopped, with what it started: state `timed-out`, code 76.
+- A lock whose holder is gone is taken over, and the taker says so. The locks are in `~/.cache/monotype-locks`
+  (or where `MONOTYPE_LOCKS` says), outside every checkout.
+- The tools themselves take no lock when run by hand; their emulators are still seen and counted, and a job
+  started through `run` waits for them. Nothing here stops a person or an agent from starting a tool beside a job.
 
 ## Tickets
 

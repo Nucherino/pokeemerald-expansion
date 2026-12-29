@@ -1,0 +1,321 @@
+"""The locks of one machine: no two jobs on one group of run folders, no more emulators than the machine carries.
+
+    python3 agents/orchestrator/locks.py status                       what holds what on this machine
+    python3 agents/orchestrator/locks.py busy                         one line if an emulator plays this checkout's ROM (app/Makefile asks)
+    python3 agents/orchestrator/locks.py run --job ID --kind KIND [--wait MINUTES] -- COMMAND ...
+                                                                      takes the kind's locks, runs the command, frees them
+
+What a kind takes is in agents/config/resources.yaml: its groups of run folders (held per checkout, since every
+checkout has its own agents/runs/) and its emulators (counted for the whole machine, every checkout and worktree
+together, against machine.emulators). The locks are one file, in a folder outside every checkout: ~/.cache/monotype-locks,
+or the folder MONOTYPE_LOCKS names.
+
+A job that cannot have its locks waits, and not without end: after locks.wait_minutes (or --wait) it fails with
+the state `lock-timeout`, exit code 75, and one line in failures.jsonl beside the locks that says what held them.
+A command that runs longer than its kind's `minutes` is stopped with the state `timed-out`, exit code 76.
+
+A holder is the `run` process and the command it started. When both are gone the lock is taken over, and the
+taker says so. When only the `run` process is gone and its command still runs, the lock stays held.
+
+Emulators that no lock accounts for (a script started by hand, a player) are counted too, from /proc, so a job
+waits for them as well; the tools themselves are not changed and take no lock when run by hand. That is the limit of
+this file: it keeps jobs started through `run` apart from each other and from what it can see running; it does not
+stop a person or an agent from starting a tool beside them.
+"""
+import argparse
+import datetime
+import fcntl
+import hashlib
+import json
+import os
+import signal
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import conf  # noqa: E402
+
+REPO = Path(__file__).resolve().parents[2]
+LOCK_TIMEOUT, TIMED_OUT = 75, 76  # exit codes of `run`: the locks were not had in time; the command ran too long
+PROC = Path("/proc")
+
+
+class LockTimeout(Exception):
+    """The locks were not had within the limit. `held_by` says what was in the way."""
+
+    def __init__(self, message: str, held_by: list[str]) -> None:
+        super().__init__(message)
+        self.held_by = held_by
+
+
+def folder() -> Path:
+    return Path(os.environ.get("MONOTYPE_LOCKS") or Path.home() / ".cache/monotype-locks")
+
+
+def resources(root: Path = REPO) -> dict:
+    return conf.load(root / "agents/config/resources.yaml")
+
+
+def checkout_id(checkout: Path) -> str:
+    return hashlib.sha1(str(checkout.resolve()).encode()).hexdigest()[:10]
+
+
+def stamp(seconds: float) -> str:
+    return datetime.datetime.fromtimestamp(seconds, datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def started(pid: int) -> str | None:
+    """When a process started, as /proc counts it: a pid that was given out again has another value. None: gone."""
+    try:
+        return (PROC / str(pid) / "stat").read_text().rsplit(") ", 1)[1].split()[19]
+    except (OSError, IndexError):
+        return None
+
+
+def session_alive(session: int) -> list[int]:
+    """The processes still in a session: the command a `run` started, and whatever that started."""
+    found = []
+    for stat in PROC.glob("[0-9]*/stat"):
+        try:
+            fields = stat.read_text().rsplit(") ", 1)[1].split()
+            if int(fields[3]) == session and fields[0] != "Z":
+                found.append(int(stat.parent.name))
+        except (OSError, IndexError, ValueError):
+            pass
+    return found
+
+
+def emulators() -> list[tuple[int, int, list[str]]]:
+    """(pid, session, command line) of every live emulator on this machine: a program named mgba* (the game's
+    emulator and the unit tests' headless one; not the program that only hands tests out to those)."""
+    found = []
+    for path in PROC.glob("[0-9]*/cmdline"):
+        try:
+            words = [word.decode(errors="replace") for word in path.read_bytes().split(b"\0") if word]
+            fields = (path.parent / "stat").read_text().rsplit(") ", 1)[1].split()
+        except (OSError, IndexError):
+            continue
+        if words and fields[0] != "Z" and any(Path(word).name.startswith("mgba") and "hydra" not in Path(word).name for word in words[:2]):
+            found.append((int(path.parent.name), int(fields[3]), words))
+    return found
+
+
+def alive(holder: dict) -> str:
+    """'' when a holder is gone; otherwise what is left of it."""
+    if started(holder["pid"]) == holder["started"]:
+        return "running"
+    rest = session_alive(holder["session"]) if holder.get("session") else []
+    return f"its `run` is gone and its command still runs (process {', '.join(map(str, rest))})" if rest else ""
+
+
+class Locks:
+    """The holders file, read and written under one guard. `clock` and `sleep` can be stand-ins in a test."""
+
+    def __init__(self, root: Path = REPO, clock=time.time, sleep=time.sleep) -> None:
+        self.root, self.clock, self.sleep = root, clock, sleep
+        self.settings = resources(root)
+        self.where = folder()
+
+    def guarded(self):
+        self.where.mkdir(parents=True, exist_ok=True)
+        guard = open(self.where / "guard.lock", "a")
+        fcntl.flock(guard, fcntl.LOCK_EX)
+        return guard
+
+    def read(self) -> list[dict]:
+        try:
+            holders = json.loads((self.where / "holders.json").read_text())
+            return [h for h in holders if isinstance(h, dict) and {"job", "kind", "pid", "started", "checkout", "groups", "emulators"} <= set(h)]
+        except (OSError, ValueError, TypeError):
+            return []
+
+    def write(self, holders: list[dict]) -> None:
+        scratch = self.where / f"holders.json.{os.getpid()}.tmp"
+        scratch.write_text(json.dumps(holders, indent=1))
+        os.replace(scratch, self.where / "holders.json")
+
+    def living(self, holders: list[dict]) -> tuple[list[dict], list[dict]]:
+        gone = [h for h in holders if not alive(h)]
+        return [h for h in holders if h not in gone], gone
+
+    def in_the_way(self, holders: list[dict], kind: dict, checkout: str) -> list[str]:
+        """Why a job of this kind cannot start in this checkout now; empty when it can."""
+        out = []
+        for h in holders:
+            shared = sorted(set(h["groups"]) & set(kind["groups"]))
+            if h["checkout"] == checkout and shared:
+                out.append(f"the job {h['job']} ({h['kind']}, process {h['pid']}, since {h['since']}) holds the run folders of {', '.join(shared)} in this checkout")
+        sessions = {h.get("session") for h in holders} | {os.getsid(h["pid"]) for h in holders if started(h["pid"]) == h["started"]}
+        loose = [pid for pid, session, _ in emulators() if session not in sessions]
+        used = sum(h["emulators"] for h in holders) + len(loose)
+        cap = self.settings["machine"]["emulators"]
+        if kind["emulators"] and used + kind["emulators"] > cap:
+            held = ", ".join(f"{h['job']} {h['emulators']}" for h in holders if h["emulators"]) or "no job"
+            out.append(f"{used} of this machine's {cap} emulators are in use ({held}" + (f"; {len(loose)} started outside the locks: process {', '.join(map(str, loose))}" if loose else "")
+                       + f"), and this job needs {kind['emulators']}")
+        return out
+
+    def acquire(self, job: str, kind_name: str, checkout: Path | None = None, wait_seconds: float | None = None, pid: int | None = None,
+                session: int | None = None, say=print) -> dict:
+        """Takes the kind's locks for `job`, waiting up to the limit. Returns the holder; raises LockTimeout."""
+        kinds = self.settings["job_kinds"]
+        if kind_name not in kinds:
+            raise KeyError(f"'{kind_name}' is not a kind of job in agents/config/resources.yaml: {', '.join(kinds)}")
+        kind, checkout = kinds[kind_name], str((checkout or self.root).resolve())
+        limit = self.settings["locks"]["wait_minutes"] * 60 if wait_seconds is None else wait_seconds
+        began, pid = self.clock(), pid or os.getpid()
+        while True:
+            with self.guarded():
+                holders, gone = self.living(self.read())
+                for h in gone:
+                    say(f"took over from the job {h['job']} ({h['kind']}), whose holder (process {h['pid']}, since {h['since']}) is gone")
+                if any(h["job"] == job for h in holders):
+                    raise LockTimeout(f"the job {job} already holds locks on this machine: a job runs once", [job])
+                blocked = self.in_the_way(holders, kind, checkout)
+                if not blocked:
+                    holder = {"job": job, "kind": kind_name, "pid": pid, "started": started(pid), "session": session, "checkout": checkout,
+                              "groups": list(kind["groups"]), "emulators": kind["emulators"], "since": stamp(self.clock())}
+                    self.write([*holders, holder])
+                    return holder
+                if gone:
+                    self.write(holders)
+            waited = self.clock() - began
+            if waited >= limit:
+                self.failure(job, kind_name, "lock-timeout", waited, blocked)
+                raise LockTimeout(f"the job {job} waited {round(waited)} s for its locks (the limit is {round(limit)} s) and gives up: " + "; ".join(blocked), blocked)
+            self.sleep(min(self.settings["locks"]["poll_seconds"], max(limit - waited, 0.01)))
+
+    def bind(self, job: str, session: int) -> None:
+        """Records the session of the command a holder started, so the lock outlives a `run` that was killed."""
+        with self.guarded():
+            holders = self.read()
+            for h in holders:
+                if h["job"] == job:
+                    h["session"] = session
+            self.write(holders)
+
+    def release(self, job: str) -> None:
+        with self.guarded():
+            self.write([h for h in self.read() if h["job"] != job])
+
+    def failure(self, job: str, kind: str, state: str, seconds: float, held_by: list[str]) -> None:
+        self.where.mkdir(parents=True, exist_ok=True)
+        with open(self.where / "failures.jsonl", "a") as log:
+            log.write(json.dumps({"job": job, "kind": kind, "state": state, "seconds": round(seconds), "held_by": held_by, "at": stamp(self.clock())}) + "\n")
+
+    def status(self) -> list[str]:
+        with self.guarded():
+            holders = self.read()
+        out = []
+        for h in holders:
+            what = ", ".join(filter(None, [f"the run folders of {', '.join(h['groups'])}" if h["groups"] else "", f"{h['emulators']} emulators" if h["emulators"] else ""]))
+            out.append(f"{h['job']} ({h['kind']}): {what or 'nothing'}, in {h['checkout']}, since {h['since']}, process {h['pid']}: {alive(h) or 'gone (the next job takes over)'}")
+        sessions = {h.get("session") for h in holders}
+        for pid, session, words in emulators():
+            if session not in sessions:
+                out.append(f"an emulator outside the locks: process {pid}, {' '.join(words)[:160]}")
+        cap = self.settings["machine"]["emulators"]
+        used = sum(h["emulators"] for h in holders if alive(h)) + sum(session not in sessions for _, session, _ in emulators())
+        return out + [f"{len(holders)} jobs hold locks; {used} of {cap} emulators in use; the locks are in {self.where}"]
+
+
+def busy(checkout: Path = REPO) -> str:
+    """One line when an emulator plays a ROM of this checkout, or a job holds emulators for it; '' otherwise."""
+    runs = str(checkout.resolve() / "agents/runs") + os.sep
+    for pid, _, words in emulators():
+        game = next((word for word in words if word.startswith(runs)), None)
+        if game:
+            return f"no build now: an emulator (process {pid}) plays {game}. A rebuild would change the game under it. Wait for its job, or stop that job."
+    try:
+        locks = Locks(checkout if (checkout / "agents/config/resources.yaml").is_file() else REPO)
+        with locks.guarded():
+            holders = locks.read()
+    except (OSError, conf.ConfError, KeyError):
+        return ""  # no locks can be read: what /proc shows is what is known
+    for h in holders:
+        if h["checkout"] == str(checkout.resolve()) and h["emulators"] and alive(h):
+            return (f"no build now: the job {h['job']} ({h['kind']}, process {h['pid']}, since {h['since']}) plays this checkout's ROM, "
+                    f"also between two of its emulators. Wait for it, or stop it.")
+    return ""
+
+
+def run(job: str, kind_name: str, command: list[str], wait_minutes: float | None = None, root: Path = REPO) -> int:
+    """Takes the locks, runs the command in a session of its own, frees the locks. The command's exit code, or
+    LOCK_TIMEOUT, or TIMED_OUT when it ran longer than its kind allows (it is stopped, with all it started)."""
+    locks = Locks(root)
+    try:
+        locks.acquire(job, kind_name, root, None if wait_minutes is None else wait_minutes * 60, say=lambda line: print(line, file=sys.stderr))
+    except LockTimeout as gave_up:
+        print(f"lock-timeout: {gave_up}", file=sys.stderr)
+        return LOCK_TIMEOUT
+    except KeyError as unknown:
+        print(unknown.args[0], file=sys.stderr)
+        return 2
+    limit = locks.settings["job_kinds"][kind_name]["minutes"] * 60
+    child = None
+    try:
+        child = subprocess.Popen(command, cwd=root, start_new_session=True)
+        locks.bind(job, child.pid)
+        try:
+            return child.wait(timeout=limit)
+        except subprocess.TimeoutExpired:
+            print(f"timed-out: the job {job} ran longer than the {limit // 60} minutes a {kind_name} may take; it is stopped", file=sys.stderr)
+            locks.failure(job, kind_name, "timed-out", limit, [])
+            return TIMED_OUT
+    except OSError as error:
+        print(f"the command could not be started: {error}", file=sys.stderr)
+        return 127
+    finally:
+        if child is not None and session_alive(child.pid):
+            stop(child.pid)
+        locks.release(job)
+
+
+def stop(session: int) -> None:
+    """Ends a command and everything it started: asked first, then made to."""
+    for sign, pause in ((signal.SIGTERM, 5.0), (signal.SIGKILL, 2.0)):
+        try:
+            os.killpg(session, sign)
+        except (ProcessLookupError, PermissionError):
+            return
+        until = time.monotonic() + pause
+        while session_alive(session) and time.monotonic() < until:
+            time.sleep(0.1)
+        if not session_alive(session):
+            return
+
+
+def main(arguments: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    words = parser.add_subparsers(dest="word", required=True)
+    words.add_parser("status")
+    b = words.add_parser("busy")
+    b.add_argument("--checkout", type=Path, default=REPO)
+    r = words.add_parser("run")
+    r.add_argument("--job", required=True)
+    r.add_argument("--kind", required=True)
+    r.add_argument("--wait", type=float, help="minutes to wait for the locks (default: locks.wait_minutes)")
+    r.add_argument("command", nargs=argparse.REMAINDER)
+    a = parser.parse_args(arguments)
+    if a.word == "status":
+        print("\n".join(Locks().status()))
+        return 0
+    if a.word == "busy":
+        try:
+            line = busy(a.checkout)
+        except Exception as error:  # the build's guard must not stop every build because of a fault of its own
+            print(f"locks.py busy could not look ({type(error).__name__}: {error}); nothing is refused", file=sys.stderr)
+            return 0
+        if line:
+            print(line)
+        return 1 if line else 0
+    command = a.command[1:] if a.command[:1] == ["--"] else a.command
+    if not command:
+        parser.error("run needs a command after --")
+    return run(a.job, a.kind, command, a.wait)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

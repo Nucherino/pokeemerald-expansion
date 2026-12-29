@@ -65,6 +65,18 @@ include config.mk
 # Default make rule
 all: rom
 
+# Monotype: no build while an emulator plays this checkout's ROM (CLAUDE.md, rule 2). The simulator copies the ROM
+# again every 150 fights, so a rebuild in the middle puts new fights under the old hash. Asked when make reads this
+# file, for every goal but two that do not write the ROM: `check` (the test ROM only) and `generated` (the sources
+# this file makes by calling itself, further down). What is looked at is in agents/orchestrator/locks.py. It keeps
+# a build from happening by mistake; it is not a lock on the linker.
+ifeq (,$(filter check generated,$(if $(word 2,$(MAKECMDGOALS)),,$(MAKECMDGOALS))))
+  MONOTYPE_BUSY := $(shell [ -f ../agents/orchestrator/locks.py ] && command -v python3 >/dev/null && python3 ../agents/orchestrator/locks.py busy)
+  ifneq (,$(MONOTYPE_BUSY))
+    $(error $(MONOTYPE_BUSY))
+  endif
+endif
+
 # Toolchain selection
 TOOLCHAIN := $(DEVKITARM)
 # don't use dkP's base_tools anymore

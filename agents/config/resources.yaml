@@ -1,0 +1,133 @@
+# What one machine can run at once, what the cloud slots are for, and how long a job may wait or take.
+# Read by agents/orchestrator/locks.py (and by the queue, scheduler.py). A number here is a limit the scripts keep;
+# it starts nothing. The owner decides the slots, what idle machines may do and what may be spent (decision D1).
+as_of: "2026-12-29"
+pool:
+  slots: 18                       # cloud sessions a round may use at once (the owner's number)
+  orchestrator_counts: unknown    # whether the orchestrator's own session is one of the sessions an account runs at once: not recorded
+  test_slots: 2                   # slots that simulation never takes, so that tests never wait for it
+  idle_simulator_slots: 2         # at most this many slots for approved idle simulator work (the owner, Dec 29)
+  idle_simulator_allowed: false   # none starts before the owner approves a list of such work and what it may spend
+spending:
+  approved: false                 # no spending approval is recorded: no job that costs tokens may be planned as started
+  marks: []                       # weighted tokens at which the orchestrator stops and asks; empty until the owner names them
+machine:
+  cores: 4
+  emulators: 4                    # at once on one machine, every checkout and worktree counted together
+locks:
+  wait_minutes: 10                # how long a job waits for a lock before it fails with the state lock-timeout
+  poll_seconds: 5
+# The order in which waiting jobs get a free slot: the owner's seven, then what only fills slots nothing else wants.
+priorities:
+  - blocking-test
+  - ticket-test
+  - targeted-play
+  - balance-experiment
+  - full-fleet
+  - picture-inspection
+  - research
+  - idle-simulator
+# One checkout's run folders have fixed names, so two jobs of one group in one checkout would destroy each other.
+groups:
+  story: "the story check, check_harness.py, check_double_ko.py, the lag survey: the run folders story-TYPE"
+  sim: "the simulator: the run folders sim-N"
+  smoke: "the smoke test: the run folders smoke-TYPE-N"
+  play-checks: "check_play.py and check_server.py: the run folders check-play, check-a, check-b"
+  players: "games played by players: the run folders TYPE-TEMPER-STARTER-TAG"
+  pictures: "the screen, animation and boss-team sheets: the run folders screens, anim-SIDE, boss-teams"
+# What a job of each kind takes. minutes: after this long it has failed (state timed-out). retries: how often it goes
+# back in the queue after a failure; a failure after the last one stops the job and opens a ticket.
+# needs_model: it starts model sessions that cost tokens, so it needs the owner's yes each time.
+job_kinds:
+  unit-tests:
+    priority: blocking-test
+    emulators: 4                  # make check -j4 runs four headless test emulators: the machine is full while it runs
+    cores: 4
+    groups: []
+    minutes: 30
+    retries: 1
+    needs_model: false
+  story-check:
+    priority: blocking-test
+    emulators: 4
+    cores: 4
+    groups: [story]
+    minutes: 150
+    retries: 1
+    needs_model: false
+  play-checks:
+    priority: blocking-test
+    emulators: 2
+    cores: 2
+    groups: [play-checks]
+    minutes: 20
+    retries: 1
+    needs_model: false
+  smoke:
+    priority: ticket-test
+    emulators: 2
+    cores: 2
+    groups: [smoke]
+    minutes: 10
+    retries: 1
+    needs_model: false
+  fleet-check:
+    priority: blocking-test
+    emulators: 4
+    cores: 4
+    groups: [story, sim]          # fleet.sh check runs the story check and then the simulator
+    minutes: 60
+    retries: 1
+    needs_model: false
+  targeted-play:
+    priority: targeted-play
+    emulators: 3
+    cores: 4
+    groups: [players]
+    minutes: 120
+    retries: 1
+    needs_model: true
+  sim-share:
+    priority: balance-experiment
+    emulators: 4
+    cores: 4
+    groups: [sim]
+    minutes: 120
+    retries: 1
+    needs_model: false            # the fights need none; the session that looks after a cloud machine does
+  fleet-share:
+    priority: full-fleet
+    emulators: 3                  # three games at once on one machine
+    cores: 4
+    groups: [players]
+    minutes: 300
+    retries: 1
+    needs_model: true
+  picture-sheets:
+    priority: picture-inspection
+    emulators: 1
+    cores: 1
+    groups: [pictures]
+    minutes: 30
+    retries: 1
+    needs_model: false
+  research:
+    priority: research
+    emulators: 0
+    cores: 1
+    groups: []
+    minutes: 60
+    retries: 0
+    needs_model: true
+  idle-sim:
+    priority: idle-simulator
+    emulators: 4
+    cores: 4
+    groups: [sim]
+    minutes: 120
+    retries: 0
+    needs_model: false
+# Tuning profiles made for an earlier game. A job that names one is refused (the owner, Dec 29).
+retired_profiles:
+  - combined_1
+  - combined_2

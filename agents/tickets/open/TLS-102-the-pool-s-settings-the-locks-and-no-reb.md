@@ -3,7 +3,7 @@ id: TLS-102
 team: tools
 owner_team: engineering
 title: The pool's settings, the locks, and no rebuild beside a live emulator
-status: approved
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -14,9 +14,9 @@ found_by: the owner
 evidence: the owner's instructions after the phase 1 report (Dec 29); agents/results/architecture-audit.md, sections 11, 13, 15
 depends_on: -
 paths: `agents/config/resources.yaml`, `agents/orchestrator/locks.py`, `agents/orchestrator/tests/`, `app/Makefile`, `tests/tools_check.py`, `docs/WORKFLOWS.md`, `docs/ARCHITECTURE.md`
-assignee: unknown
-reviewer: unknown
-tests: unknown
+assignee: orchestrator
+reviewer: code-reviewer
+tests: agents/orchestrator/tests/test_locks.py (18 tests, stand-ins for emulators); a real make -j4 with the ROM's sha1 compared; tests/docs_check.py
 tokens: 0
 ---
 
@@ -42,3 +42,10 @@ The audit's step 3.2: nothing says how many emulators a machine may run, which j
 - 2026-12-29, the orchestrator: discovered to analyzed.
 - 2026-12-29, the orchestrator: analyzed to proposed.
 - 2026-12-29, the orchestrator: proposed to approved.
+- 2026-12-29, the orchestrator: assignee set to 'orchestrator' (it was 'unknown').
+- 2026-12-29, the orchestrator: approved to implementing.
+- 2026-12-29, the orchestrator: tests set to 'agents/orchestrator/tests/test_locks.py (18 tests, stand-ins for emulators); a real make -j4 with the ROM's sha1 compared; tests/docs_check.py' (it was 'unknown').
+- 2026-12-29, the orchestrator: implementing to testing.
+- 2026-12-29, the orchestrator: reviewer set to 'code-reviewer' (it was 'unknown').
+- 2026-12-29, orchestrator: built it: agents/config/resources.yaml (18 slots, two never for simulation, at most two for approved idle simulator work and none allowed yet, spending not approved and its marks empty, four emulators a machine, eleven kinds of job with emulators, groups, minutes and retries, the two retired profiles); agents/orchestrator/locks.py (status, busy, run: group locks per checkout, emulators counted for the machine with those started outside the locks, a wait limit with the state lock-timeout and exit code 75, a run limit with timed-out and 76, a dead holder taken over and said so); app/Makefile refuses a build beside a live emulator of the checkout with one line and lets check and generated through. 18 tests without an emulator. A real make -j4 with the guard: the ROM's sha1 is 015f9ed3b7 as before. Not held, and said in the documents: tools run by hand take no lock, and the guard does not stop the linker run by hand.
+- 2026-12-29, the orchestrator: testing to review.

@@ -8,6 +8,7 @@ tests/    the checks          unit/  tests inside the game (make check)
                               play/  scripts that play the built ROM in an emulator
 agents/   the AI teams        mcp/ players/ sim/   how agents play and measure
                               teams/ tickets/      who looks for what, and what they found
+                              orchestrator/ config/  the scripts and settings that keep jobs apart and checked
 docs/     the documents       design, story, this file, the commands, the base project's docs
 showcase/ the page that presents the hack (its data is read from app/ by a script)
 ```
