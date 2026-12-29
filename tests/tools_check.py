@@ -230,6 +230,8 @@ class Fleet(Folder):
                 ({"expires": "2099-01-01"}, "and a yes is good for 7"),
                 ({"branch": "claude/r6-water"}, "it is for the machine on the branch claude/r6-water, and this checkout is on claude/r6-fire"),
                 ({"branch": None}, "does not name the branch"),
+                ({"games": 6.0}, "it was authorized for 6.0 games"),
+                ({"games": True}, "it was authorized for True games"),
                 ({"settings": {**self.SETTINGS, "TYPES": "FIRE FIRE"}}, "its TYPES names one of them twice"),
                 ({"settings": {**self.SETTINGS, "STARTERS": "0 0 0", "TYPES": "FIRE"}, "games": 3}, "its STARTERS names one of them twice"),
                 ({"commit": "0" * 40}, "does not have its commit 0000000000"),
@@ -574,24 +576,68 @@ class RefusedStart(Folder):
         for _ in range(2):
             with self.assertRaises(self.gba.ToolError):
                 self.gba.claim_folder(self.folder)
-        self.assertTrue(self.record.exists())
+        self.assertEqual(json.loads(self.record.read_text())["askers"], [os.getpid()])
         self.held.close()
-        other = self.gba.claim_folder(self.folder)  # as another job would: this process is also the holder of before,
-        other.close()                               # so the count is kept (the next test) until it is forgotten
-        self.assertTrue(self.record.exists())
-        self.record.write_text(json.dumps({**json.loads(self.record.read_text()), "holder_pid": os.getpid() + 1}))
-        self.gba.claim_folder(self.folder).close()  # a job that is not the holder gets the folder: the count is over
+        self.gba.claim_folder(self.folder).close()  # the only job that was refused was the holder itself: the count is over
         self.assertFalse(self.record.exists())
 
     def test_the_holders_own_next_start_does_not_end_the_others_count(self) -> None:
         self.gba.CLAIM_SECONDS = 0
         with self.assertRaises(self.gba.RunFolderGivenUp), self.quiet:
             self.gba.claim_folder(self.folder)
+        state = json.loads(self.record.read_text())
+        self.record.write_text(json.dumps({**state, "askers": [os.getpid() + 1]}))  # as if another job had been the one refused
         self.held.close()  # the holder closes its game and starts the next (the simulator, every 150 fights)
         self.held = self.gba.claim_folder(self.folder)
         with self.assertRaises(self.gba.RunFolderGivenUp), self.quiet:  # still given up, and at once
             self.gba.claim_folder(self.folder)
         self.assertEqual(len(self.failures()), 1)
+        self.record.write_text(json.dumps({**state, "askers": [os.getpid() + 1], "holder_pid": os.getpid() + 2}))
+        self.held.close()
+        self.held = self.gba.claim_folder(self.folder)  # a job that is not that holder gets the folder: the count is over
+        self.assertFalse(self.record.exists())
+
+    def test_eight_jobs_refused_at_the_same_moment_count_one_by_one(self) -> None:
+        self.gba.CLAIM_TRIES, self.gba.CLAIM_WAIT = 8, 0
+        ends = []
+
+        def ask() -> None:
+            try:
+                self.gba.claim_folder(self.folder)
+            except self.gba.ToolError:
+                ends.append("refused")
+            except SystemExit:
+                ends.append("given up")
+
+        threads = [threading.Thread(target=ask) for _ in range(8)]
+        with self.quiet:
+            for thread in threads:
+                thread.start()
+            for thread in threads:
+                thread.join(20)
+        state = json.loads(self.record.read_text())
+        self.assertEqual((state["tries"], state["given_up"]), (8, True))
+        self.assertEqual(sorted(ends), ["given up"] + ["refused"] * 7)
+        self.assertEqual(len(self.failures()), 1)
+        self.assertEqual(list(self.gba.RUNS.glob("*.tmp")), [])
+
+    def test_a_count_that_is_damaged_or_cannot_be_written(self) -> None:
+        for damage in ('{"tries": "x"}', "[1]", '{"tries": 2, "first": 1, "last": null, "given_up": false, "askers": []}', "{"):
+            self.record.write_text(damage)
+            with self.subTest(damage=damage), self.assertRaises(self.gba.ToolError):  # read as a new count, not an error
+                self.gba.claim_folder(self.folder)
+            self.assertEqual(json.loads(self.record.read_text())["tries"], 1)
+        self.record.unlink()
+        self.record.mkdir()  # nothing can be written in its place
+        tries = 0
+        with self.assertRaisesRegex(self.gba.RunFolderGivenUp, "could not be written .*so this is the only try"), self.quiet:
+            while tries < 50:  # the simulator's loop: an OSError here would send it round without end
+                tries += 1
+                try:
+                    self.gba.claim_folder(self.folder)
+                except (self.gba.ToolError, OSError):
+                    pass
+        self.assertEqual(tries, 1)
 
     def test_a_loop_that_starts_again_on_every_error_ends(self) -> None:
         """The simulator's worker, whose file cannot change: `except (ToolError, OSError): start again`."""

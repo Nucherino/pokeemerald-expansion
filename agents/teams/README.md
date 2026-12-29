@@ -37,8 +37,9 @@ The whole setup in one picture: [`docs/team-setup.png`](../../docs/team-setup.pn
 
 The roles are defined in [`.claude/agents/`](../../.claude/agents), and
 [`agents/config/models.yaml`](../config/models.yaml) lists every seat with its model and effort as they are today,
-the players, the interviewer and the machines' sessions included (`check_config.py` fails when a role file, a
-launcher or this table says something else). The seats the owner proposed on Dec 29 are in
+the players, the interviewer and the machines' sessions included. `check_config.py` fails when a role file, a
+launcher's own default, the file's two entries for one seat or this table disagree, or when a launcher sets a model
+in a second way; it reads files, so it does not see a model given on a command line or by a job. The seats the owner proposed on Dec 29 are in
 `agents/config/models.proposed.yaml` and two drafted role files in `agents/config/proposed-roles/`: not in force
 until the owner decides (D4). Claude Code reads the role files when a session starts; in a
 session that does not list them, start a general-purpose agent with the role file's text as its brief and the role's

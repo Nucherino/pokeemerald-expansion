@@ -56,70 +56,116 @@ def session_tools(root: Path) -> tuple[str, list[str]]:
     return checked, faults
 
 
-# How each launcher writes its own model and effort: the one group of each pattern is the value.
+# How each launcher writes its own model and effort. Per launcher and setting: the pattern whose one group is the
+# value (every match must be that value), then patterns with how often each must be found, so that a second way of
+# setting it in the same file is a fault. Shell files are read without their comment lines.
 WRITTEN = {
-    "agents/players/batch.sh": (r'--model "?\$\{MODEL:-([\w.-]+)\}', r'--effort "?\$\{EFFORT:-(\w+)\}'),
-    "agents/players/playthrough.py": (r'add_argument\("--model", default="([\w.-]+)"', r'add_argument\("--effort", default="(\w+)"'),
-    "agents/players/interview.py": (r'"--model", "([\w.-]+)"', r'"CLAUDE_CODE_EFFORT_LEVEL": "(\w+)"'),
+    "agents/players/batch.sh": {
+        "model": (r"\$\{MODEL:-([\w.-]+)\}", {r"--model\b": 1, r'--model "?\$\{MODEL:-[\w.-]+\}': 1}),
+        "effort": (r"\$\{EFFORT:-(\w+)\}", {r"--effort\b": 1, r'--effort "?\$\{EFFORT:-\w+\}': 1})},
+    "agents/players/playthrough.py": {
+        "model": (r'add_argument\("--model", default="([\w.-]+)"', {r'add_argument\(\s*"--model"': 1, r'"--model",\s*["\']': 0}),
+        "effort": (r'add_argument\("--effort", default="(\w+)"', {r'add_argument\(\s*"--effort"': 1, r'CLAUDE_CODE_EFFORT_LEVEL"\s*:\s*["\']': 0})},
+    "agents/players/interview.py": {
+        "model": (r'"--model", "([\w.-]+)"', {r"--model": 1}),
+        "effort": (r'"CLAUDE_CODE_EFFORT_LEVEL": "(\w+)"', {r"CLAUDE_CODE_EFFORT_LEVEL": 1})},
 }
+ASSIGNED = r"(?:^|[\s;&|(])(?:export\s+)?(MODEL|EFFORT)=(?!\*)"  # a shell line that sets one of the two itself
 PROPOSED = "models.proposed"  # no script may read the proposal
+# Where the proposal's name is looked for: every file here that is not a document. A name put together from parts
+# at run time is not found by reading files; the rule is that nothing reads the proposal, and this finds the plain case.
+SCANNED = ("agents", "tests", "app/dev_scripts", ".githooks", ".claude", "showcase")
+NOT_SCANNED = ("agents/runs/", "agents/saved_runs/", "agents/results/", "agents/config/", "agents/orchestrator/check_config.py",
+               "agents/orchestrator/tests/")
+
+
+def code_of(file: str, text: str) -> str:
+    return "\n".join(line for line in text.split("\n") if not line.lstrip().startswith("#")) if file.endswith(".sh") else text
 
 
 def seats(root: Path) -> tuple[str, list[str]]:
-    """Role files, launchers and the guide's table say what agents/config/models.yaml says."""
+    """Role files, launchers and the guide's table say what agents/config/models.yaml says, and say it once."""
     checked = "agents/config/models.yaml against the role files, the launchers and agents/teams/README.md"
     try:
         settings = conf.load(root / "agents/config/models.yaml")
         table, launchers = settings["seats"], settings["launchers"]
         assert settings.get("in_force") is True, "agents/config/models.yaml: in_force is not true"
-    except (OSError, KeyError, TypeError, AssertionError, conf.ConfError) as error:
+        assert all(isinstance(entry, dict) for entry in [*table.values(), *launchers.values()]), "a seat or a launcher is not a mapping"
+    except (OSError, KeyError, TypeError, AttributeError, AssertionError, conf.ConfError) as error:
         return checked, [f"agents/config/models.yaml cannot be used: {error}"]
     faults = []
-    by_file = {seat.get("role_file"): (name, seat) for name, seat in table.items()}
+    by_file = {}
+    for name, seat in table.items():
+        file = seat.get("role_file")
+        if file != "none" and file in by_file:
+            faults.append(f"models.yaml: the seats {by_file[file][0]} and {name} name one role file: {file}")
+        by_file.setdefault(file, (name, seat))
     for path in sorted((root / ".claude/agents").rglob("*.md")):
-        name, fields = path.relative_to(root).as_posix(), {k: v.strip() for k, v in header(path.read_text()).items()}
+        name, text = path.relative_to(root).as_posix(), path.read_text()
+        fields = {k: v.strip() for k, v in header(text).items()}
         if name not in by_file:
             faults.append(f"{name}: no seat in models.yaml names this role file")
             continue
         seat_name, seat = by_file[name]
+        head = text.split("---\n")[1] if text.count("---\n") >= 2 else ""
         for field, key in (("name", None), ("model", "model"), ("effort", "effort"), ("maxTurns", "max_turns")):
             wanted = seat_name if key is None else seat.get(key)
             if fields.get(field) != str(wanted):
                 faults.append(f"{name}: {field} is {fields.get(field)!r}, and models.yaml says {wanted!r} for the seat {seat_name}")
+            if len(re.findall(rf"^{field}\s*:", head, re.M)) != 1:
+                faults.append(f"{name}: its header says {field} {len(re.findall(rf'^{field}[ ]*:', head, re.M))} times, not once")
     for name, seat in table.items():
         if seat.get("role_file") != "none" and not (root / str(seat.get("role_file"))).is_file():
             faults.append(f"models.yaml: the seat {name} names a role file that is not there: {seat.get('role_file')}")
+        if "launcher" in seat:  # a seat that a script starts runs with what that script writes
+            said = launchers.get(seat["launcher"])
+            if not said or said.get("seat") != name:
+                faults.append(f"models.yaml: the seat {name} names the launcher {seat['launcher']}, which is not listed for it")
+            elif (said.get("model"), said.get("effort")) != (seat.get("model"), seat.get("effort")):
+                faults.append(f"models.yaml: the seat {name} says {seat.get('model')}, {seat.get('effort')}, and its launcher "
+                              f"{seat['launcher']} is listed with {said.get('model')}, {said.get('effort')}")
     for file, said in launchers.items():
+        if said.get("seat") not in table:
+            faults.append(f"models.yaml: the launcher {file} is for the seat {said.get('seat')!r}, which is not a seat")
         if file not in WRITTEN or not (root / file).is_file():
             faults.append(f"models.yaml: the launcher {file} is not a file this check can read")
             continue
-        text = (root / file).read_text()
-        for what, pattern in zip(("model", "effort"), WRITTEN[file]):
-            found = re.search(pattern, text)
-            if not found or found[1] != said.get(what):
-                faults.append(f"{file}: its own {what} is {found[1] if found else 'not found'!r}, and models.yaml says {said.get(what)!r}")
+        code = code_of(file, (root / file).read_text())
+        for what, (value, counts) in WRITTEN[file].items():
+            found = re.findall(value, code)
+            if not found or set(found) != {str(said.get(what))}:
+                faults.append(f"{file}: its own {what} is {' and '.join(sorted(set(found))) or 'not found'!r}, and models.yaml says {said.get(what)!r}")
+            for pattern, times in counts.items():
+                if len(re.findall(pattern, code)) != times:
+                    faults.append(f"{file}: its {what} is set in a way this check does not know "
+                                  f"({len(re.findall(pattern, code))} of /{pattern}/, where {times} is right)")
     for file in sorted(set(WRITTEN) - set(launchers)):
         if (root / file).is_file():
             faults.append(f"models.yaml: the launcher {file} carries a model of its own and is not listed")
+    for path in sorted((root / "agents/players").glob("*.sh")) if (root / "agents/players").is_dir() else []:
+        name = path.relative_to(root).as_posix()
+        for line in code_of(name, path.read_text()).split("\n"):
+            if re.search(ASSIGNED, line):
+                faults.append(f"{name}: a line sets MODEL or EFFORT itself: {line.strip()[:80]}")
     guide = (root / "agents/teams/README.md").read_text() if (root / "agents/teams/README.md").is_file() else ""
-    for name, seat in table.items():
-        if seat.get("role_file") != "none" and f"`{name}`: {str(seat['model']).capitalize()}, {seat['effort']} effort" not in guide:
-            faults.append(f"agents/teams/README.md: no row says `{name}`: {str(seat['model']).capitalize()}, {seat['effort']} effort")
-    player = table.get("player", {})
-    if f"{str(player.get('model')).capitalize()}, {player.get('effort')} effort" not in guide:
-        faults.append("agents/teams/README.md: the player's row does not say what models.yaml says")
+    rows = {name: re.findall(rf"`{re.escape(name)}`: (\w+), (\w+) effort", guide) for name, seat in table.items() if seat.get("role_file") != "none"}
+    rows["player"] = re.findall(r"^\| Player \| (\w+), (\w+) effort", guide, re.M)
+    for name, found in rows.items():
+        wanted = (str(table.get(name, {}).get("model")).capitalize(), str(table.get(name, {}).get("effort")))
+        if not found or set(found) != {wanted}:
+            said = " and ".join(sorted({", ".join(row) for row in found})) or "nothing"
+            faults.append(f"agents/teams/README.md: for the seat {name} it says {said}, and models.yaml says {', '.join(wanted)}")
     proposal = root / "agents/config/models.proposed.yaml"
     if proposal.is_file():
         try:
             if conf.load(proposal).get("in_force") is not False:
                 faults.append("agents/config/models.proposed.yaml: it must say in_force: false")
-        except conf.ConfError as error:
+        except (conf.ConfError, AttributeError) as error:
             faults.append(f"agents/config/models.proposed.yaml cannot be read: {error}")
-    for folder in ("agents", "tests", "app/dev_scripts", ".githooks", ".claude"):
+    for folder in SCANNED:
         for path in sorted((root / folder).rglob("*")) if (root / folder).is_dir() else []:
             name = path.relative_to(root).as_posix()
-            if (path.suffix in (".py", ".sh", ".lua", "") and path.is_file() and "/tests/" not in name and name.split("/")[1] not in ("runs", "saved_runs", "results", "mcp")
-                    and name != "agents/orchestrator/check_config.py" and path.stat().st_size < 400_000):
+            if path.is_file() and path.suffix != ".md" and not name.startswith(NOT_SCANNED) and "__pycache__" not in name and path.stat().st_size < 400_000:
                 try:
                     if PROPOSED in path.read_text():
                         faults.append(f"{name}: it names {PROPOSED}.yaml, which nothing that runs may read")

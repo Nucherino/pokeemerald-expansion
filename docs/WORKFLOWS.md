@@ -197,11 +197,12 @@ Players cost tokens: **never start one without the owner's word.**
   given up: every later start of it, by any process, is refused at once while the folder is in use, and one line in
   `agents/runs/refused.jsonl` says which run, who held it, since when, and when it was given up. The count is kept
   beside the folder, so a job that is started again does not get three new tries; it ends when another job gets the
-  folder, or ten minutes after the last refusal. A script that starts an emulator itself ends there with exit code
-  75. A simulator worker ends there; the simulator's other workers fight its share, and only when every worker is
+  folder, or ten minutes after the last refusal. Before that point a refusal is an error a script can catch; from it
+  on, a script that starts an emulator itself ends with exit code 75. A simulator worker ends there; the simulator's other workers fight its share, and only when every worker is
   refused does the run end with its fights reported missing (it then still writes its summary from the rows there
-  are). A player's server answers the player and goes on. The numbers are above `claim_folder()` in
-  `agents/mcp/mcp_server.py`. Not limited: how often someone starts a process that asks once and ends.
+  are). A player's server answers the player and goes on. A count that cannot be written is given up at the first
+  refusal. The numbers are above `claim_folder()` in `agents/mcp/mcp_server.py`. Not limited: how often someone
+  starts a process that asks once and ends.
 - `python3 agents/players/talk.py RUN` reads what a player did; `agents/players/lab.py` tries a tool on a copy of a
   run; `uv run agents/players/album.py [RUN…]` puts everything the runs saw on sheets in `agents/results/album/`
   (`--new`: only what no earlier sheet showed).
@@ -224,9 +225,11 @@ Players cost tokens: **never start one without the owner's word.**
   its settings from the environment: they are those of the job as the branch `dev` has it on GitHub in
   `agents/orchestrator/authorized_jobs.json` (this checkout's own copy of the list is not read). A job starts players
   only with the owner's dated yes and its words, until the end of its last day (UTC, a week after the yes at most),
-  on the one branch it names (a job is one machine's), on the job's commit and ROM, with every setting named and of
-  a known form. Started again on its machine, a job resumes its games by their names and starts no others; after a
-  change of the sources or after its last day it starts nothing, and the machine reports that instead.
+  on the one branch it names, on the job's commit and ROM, with every setting named and of a known form. The branch
+  ties a job to a name, not to a machine: a second clone on a branch of that name starts it too. Started again where
+  its games are, a job resumes them by their names; a machine that was replaced must put its games back first
+  (`backup.py restore`), or it plays them a second time. After a change of the sources or after its last day a job
+  starts nothing, and the machine reports that instead.
   `python3 agents/orchestrator/job_auth.py list` says which jobs could start here and why not. The list is empty:
   nothing can start. By rule only the orchestrator writes it; whoever can push to `dev` can, which is what GitHub's
   branch rules are for (the owner's setting). `fleet.sh check` takes its settings as `NAME=value` words, the

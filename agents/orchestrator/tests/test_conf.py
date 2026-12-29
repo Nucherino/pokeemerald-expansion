@@ -1,5 +1,6 @@
 """conf.py, the reader of the settings files: python3 -m unittest discover -s agents/orchestrator/tests"""
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -80,6 +81,41 @@ class Conf(unittest.TestCase):
         for path in files:
             with self.subTest(file=path.name):
                 self.assertEqual(conf.load(path), yaml.safe_load(path.read_text()))
+
+    AWKWARD = ["x 'y # z'", "- a", "-", "- - a", "1_000", "+1", "1.", "-012", "0b11", "0o17", "0x1F", "1e5", "1.5e3", ".5", "-.5", "+.5",
+               "true", "True", "TRUE", "false", "null", "Null", "~", "yes", "Yes", "on", "OFF", "y", "N", ".inf", "-.inf", ".NaN",
+               "2026-12-29", "2026-12-29 10:00:00", "12:30", "1:2:3", "]", "[", "=", "<<", "!x", "&a", "*a", "|", ">", "%x", "@x", "`x`",
+               "a*b", "app/**", "*.py", "a *b", "a b", "a  b", "a-b", "a - b", "a/b.c", ".claude/agents/x.md", "/x", "./x", "...x", "x#y", "x #y", "x: y", "x:", ":x",
+               "a,b", "a, b", "(x)", "x?", "?x", "? x", "x's", '"x" y', "'x' y", "{}", "{a}", "[]", "[a]", "[a, b]", "[a,, b]", "[- a]",
+               "0", "-0", "7", "-7", "0.0", "3.14", "00", "1 2", "1x", "x1", "é", "x\\n", "''", '""', "'a''b'", '"a\\"b"', "' x '",
+               "123456789012345678901234567890", "0." + "1" * 30]
+
+    @unittest.skipUnless(yaml, "PyYAML is not installed here")
+    def test_awkward_lines_are_refused_or_read_as_the_other_reader_reads_them(self) -> None:
+        """Each awkward word as a value, a list item, an item in brackets and a key. Refusing is always right;
+        reading it differently from PyYAML never is."""
+        read = refused = 0
+        for word in self.AWKWARD:
+            for text in (f"a: {word}\n", f"- {word}\n", f"a: [{word}, x]\n", f"{word}: 1\n", f"a:\n  {word}: 1\n", f"a:\n  - {word}\n"):
+                with self.subTest(text=text):
+                    try:
+                        mine = conf.loads(text)
+                    except conf.ConfError:
+                        refused += 1
+                        continue
+                    read += 1
+                    self.assertEqual(mine, yaml.safe_load(text))
+        self.assertGreater(read, 80)  # the test is of both: enough is read, and plenty is refused
+        self.assertGreater(refused, 200)
+
+    def test_only_its_own_error(self) -> None:
+        for text in ("a: " + "9" * 5000 + "\n", "".join("  " * level + "a:\n" for level in range(3000)), "a:\n" * 3 + "- " * 2000 + "x\n"):
+            with self.assertRaises(conf.ConfError):
+                conf.loads(text)
+        with tempfile.TemporaryDirectory() as folder:
+            (Path(folder) / "latin.yaml").write_bytes(b"a: caf\xe9\n")
+            with self.assertRaisesRegex(conf.ConfError, "not text in UTF-8"):
+                conf.load(Path(folder) / "latin.yaml")
 
     def test_every_settings_file_can_be_read(self) -> None:
         for path in sorted((HERE.parents[1] / "config").glob("*.yaml")):

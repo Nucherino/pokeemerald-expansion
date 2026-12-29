@@ -10,8 +10,10 @@ of this holds:
 
 - it is of kind `play`, in state `authorized`, with the owner's yes: its date (not after today) and its words;
 - today (UTC) is not after its `expires`, which is at most MOST_DAYS after the yes;
-- this checkout is on the job's `branch`: a job is one machine's, and another machine's branch cannot start it.
-  Started again on its machine it resumes its games by their names; it starts no others;
+- this checkout is on the job's `branch`. That ties a job to a branch's name, not to a machine: a second clone
+  on a branch of that name starts it too. Started again where its games are, it resumes them by their names; on a
+  machine that was replaced and has not put its games back first (`backup.py restore`), it plays them from the
+  start, a second time;
 - the folders a game is made of and played with, and this file (SOURCES), are in this checkout exactly those of
   the job's commit, as git sees it, with nothing changed and nothing new in them;
 - the built ROM has the job's sha1;
@@ -148,7 +150,7 @@ def settings_of(job: dict, today: str) -> dict:
     missing = [name for name in REQUIRED if name not in settings]
     if missing:
         raise No(f"it leaves open what decides the cost of its games: {' '.join(missing)}")
-    if job.get("games") != games(settings):
+    if type(job.get("games")) is not int or job["games"] != games(settings):
         raise No(f"it was authorized for {job.get('games')!r} games, and its settings start {games(settings)}")
     return settings
 

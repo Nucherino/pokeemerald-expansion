@@ -4,11 +4,14 @@
     python3 agents/orchestrator/conf.py FILE     prints the file as JSON, or the line that cannot be read
 
 What a settings file may hold: mappings and lists by indentation (two spaces a level), `- ` items, `key: value`,
-`[a, b]` lists of plain values, numbers, true and false, null, strings (plain, 'single' or "double" quoted), and
-`#` comments. Anything else is refused with its line number: tabs, anchors, `{}` mappings, text over several lines,
-a key twice. A plain value that another YAML reader would take for something else (yes, no, on, off, a date, a
-number that starts with 0) must be quoted, so every reader reads the same. tests/test_conf.py reads each file in
-agents/config/ with PyYAML too, where that is installed, and the two must agree.
+`[a, b]` lists of plain values, whole numbers and decimals written plainly (12, -3, 0.85), true and false, null,
+texts ('single' or "double" quoted, or plain), and `#` comments. A plain text or key starts with a letter (or with
+`.` or `/` and then a letter) and holds only letters, digits, spaces and `_ . / * -`; anything else goes in quotes.
+Everything else is refused with its line number, so that no other YAML reader reads a file differently: tabs,
+anchors, `{}` mappings, a list inside a list item, text over several lines, a key twice, and every plain value
+another reader could take for something else (yes, no, on, off, True, a date, 1_000, +1, 0b11, a bare `-`).
+tests/test_conf.py reads each file in agents/config/, and a list of awkward lines, with PyYAML too where that is
+installed: this reader must refuse or agree.
 """
 import json
 import re
@@ -16,7 +19,9 @@ import sys
 from pathlib import Path
 
 KEY = re.compile(r"""("(?:[^"\\]|\\.)*"|'(?:[^']|'')*'|[A-Za-z0-9_./*-][^:#'"]*?):(?:\s+(.*))?$""")
-AMBIGUOUS = re.compile(r"(?i)(yes|no|on|off|y|n|\d{4}-\d\d-\d\d.*|0\d+|[-+]?\.\d+|\d+:\d+.*|0x[0-9a-f]+|[-+]?\.(inf|nan))$")
+PLAIN = re.compile(r"(?:[A-Za-z]|[./]+[A-Za-z])[A-Za-z0-9_./ *-]*")  # a text or a key that needs no quotes
+OTHER_MEANING = re.compile(r"(?i)(yes|no|on|off|y|n|true|false|null|\.inf|\.nan)$")  # what YAML readers turn into something else
+DEPTH = 40  # levels of indentation; nothing real comes near
 
 
 class ConfError(ValueError):
@@ -48,11 +53,11 @@ def scalar(text: str, where: str):
         return text == "true"
     if text in ("null", "~"):
         return None
-    if re.fullmatch(r"-?(0|[1-9]\d*)", text):
+    if re.fullmatch(r"-?(0|[1-9]\d{0,14})", text):
         return int(text)
-    if re.fullmatch(r"-?(0|[1-9]\d*)\.\d+", text):
+    if re.fullmatch(r"-?(0|[1-9]\d{0,14})\.\d{1,15}", text):
         return float(text)
-    if text[0] in "{&*!|>%@`" or AMBIGUOUS.match(text) or ": " in text or text.endswith(":") or text.lower() in ("true", "false", "null"):
+    if not PLAIN.fullmatch(text) or OTHER_MEANING.match(text):
         raise ConfError(f"{where}: put this value in quotes, or it is not read the same everywhere: {text}")
     return text
 
@@ -71,8 +76,8 @@ def lines_of(text: str, name: str) -> list[tuple[int, str, str]]:
         if not said.strip():
             continue
         indent = len(said) - len(said.lstrip(" "))
-        if indent % 2:
-            raise ConfError(f"{where}: indented by {indent} spaces, not by twos")
+        if indent % 2 or indent > 2 * DEPTH:
+            raise ConfError(f"{where}: indented by {indent} spaces, not by twos" if indent % 2 else f"{where}: more than {DEPTH} levels deep")
         out.append((indent, said.strip(), where))
     return out
 
@@ -110,6 +115,8 @@ def block(lines: list, at: int, indent: int):
         if not found or said.startswith("- ") or said == "-":
             raise ConfError(f"{where}: neither `key: value` nor `- item`: {said}")
         key = scalar(found[1], where) if found[1][0] in "'\"" else found[1].strip()
+        if found[1][0] not in "'\"" and (not PLAIN.fullmatch(key) or OTHER_MEANING.match(key)):
+            raise ConfError(f"{where}: put this key in quotes, or it is not read the same everywhere: {key}")
         if key in mapping:
             raise ConfError(f"{where}: the key {key!r} twice")
         at += 1
@@ -125,6 +132,13 @@ def block(lines: list, at: int, indent: int):
 
 
 def loads(text: str, name: str = "text"):
+    try:
+        return read_all(text, name)
+    except RecursionError:
+        raise ConfError(f"{name}: too deep to read") from None
+
+
+def read_all(text: str, name: str):
     lines = lines_of(text, name)
     if not lines:
         return {}
@@ -138,7 +152,10 @@ def loads(text: str, name: str = "text"):
 
 def load(path) -> dict | list:
     path = Path(path)
-    return loads(path.read_text(), path.name)
+    try:
+        return loads(path.read_text(encoding="utf-8"), path.name)
+    except UnicodeDecodeError:
+        raise ConfError(f"{path.name}: not text in UTF-8") from None
 
 
 if __name__ == "__main__":

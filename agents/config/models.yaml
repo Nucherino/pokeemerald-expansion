@@ -41,7 +41,7 @@ seats:
     effort: medium
     max_turns: 60
     started_by: the orchestrator
-  code-reviewer:            # until Dec 29 a plain agent with these two settings; the role file adds only the withheld tools
+  code-reviewer:            # until Dec 29 a plain agent with this model and effort; the role file adds the withheld tools, a brief and a limit of turns
     role_file: .claude/agents/code-reviewer.md
     model: sonnet
     effort: medium
@@ -58,7 +58,7 @@ seats:
     launcher: agents/players/batch.sh
     model: haiku
     effort: high
-    started_by: "agents/players/playthrough.py, one process a session of a game; only for a job the owner authorized"
+    started_by: "agents/players/playthrough.py, one process a session of a game. By rule only for a job the owner authorized; the script itself starts for whoever runs it"
   interviewer:
     role_file: none
     launcher: agents/players/interview.py

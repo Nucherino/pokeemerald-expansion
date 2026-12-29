@@ -312,35 +312,62 @@ def read_json(path: Path) -> dict:
         return {}
 
 
+def counted(record: Path) -> dict:
+    """The count of refusals as its record has it; a new count when the record is missing, damaged or forgotten."""
+    state, now = read_json(record), time.time()
+    whole = (type(state.get("tries")) is int and type(state.get("given_up")) is bool and isinstance(state.get("askers"), list)
+             and all(type(state.get(key)) in (int, float) for key in ("first", "last")))
+    return state if whole and now - state["last"] <= CLAIM_FORGET else {"tries": 0, "first": now, "last": now, "given_up": False, "askers": []}
+
+
+def count_guard(folder: Path) -> TextIO:
+    """Held while a folder's count is read and written, so that jobs refused at the same moment count one by one."""
+    guard = open(folder.parent / f".{folder.name}.refused.lock", "a")
+    fcntl.flock(guard, fcntl.LOCK_EX)
+    return guard
+
+
 def refuse(folder: Path, running: list[int]) -> None:
     """Count one refused start of this name, in runs/.NAME.refused.json, so a job that is started again goes on
     counting. Past the limit the name is given up: one line in runs/refused.jsonl, the reason on stderr, and
-    RunFolderGivenUp, now and for every later start while the folder is in use."""
+    RunFolderGivenUp, now and for every later start while the folder is in use and the count is not forgotten.
+    A count that cannot be written is given up at once: no error here may send a caller round its loop again."""
     record, now = folder.parent / f".{folder.name}.refused.json", time.time()
-    state, holder = read_json(record), read_json(folder.parent / f".{folder.name}.lock")
-    if not state or now - state.get("last", 0) > CLAIM_FORGET:
-        state = {"tries": 0, "first": now, "given_up": False}
+    holder = read_json(folder.parent / f".{folder.name}.lock")
     pids = ", ".join(map(str, running))
     who = (f"process {pids} is still playing in {folder}" if running else
-           f"another job has {folder} open" + (f" (process {holder['pid']}, since {holder['since']})" if "pid" in holder else ""))
+           f"another job has {folder} open" + (f" (process {holder['pid']}, since {holder['since']})" if "pid" in holder and "since" in holder else ""))
     kill = f" If no job owns it any more: kill {pids}" if running else ""
-    first_time = not state["given_up"]
-    state.update(tries=state["tries"] + 1, last=now, held_by=who, holder_pid=None if running else holder.get("pid"))
+    unkept = ""
+    try:
+        with count_guard(folder):
+            state, now = counted(record), time.time()  # in this order: a new count starts before `now`
+            first_time = not state["given_up"]
+            state.update(tries=state["tries"] + 1, last=now, held_by=who, holder_pid=None if running else holder.get("pid"),
+                         askers=sorted({*state["askers"][-50:], os.getpid()}, key=str))
+            state["given_up"] = state["given_up"] or state["tries"] >= CLAIM_TRIES or now - state["first"] >= CLAIM_SECONDS
+            scratch = record.parent / f"{record.name}.{os.getpid()}.tmp"
+            scratch.write_text(json.dumps(state))
+            os.replace(scratch, record)  # whole or not at all: another job never reads half a count
+    except OSError as error:
+        state, first_time = {"tries": 1, "first": now, "given_up": True}, True
+        unkept = f" The count of refusals could not be written ({type(error).__name__}), so this is the only try."
     waited = round(now - state["first"])
-    state["given_up"] = state["given_up"] or state["tries"] >= CLAIM_TRIES or waited >= CLAIM_SECONDS
-    record.write_text(json.dumps(state))
     in_use = f"The run {folder.name!r} is in use: {who}, so nothing there was changed."
     if not state["given_up"]:
         raise ToolError(f"{in_use} Stop it in the job that started it, wait for that job to end, or use another name.{kill}")
     message = (f"{in_use} Given up after {state['tries']} refused starts in {waited} s (the limit is {CLAIM_TRIES} starts or "
-               f"{CLAIM_SECONDS} s): do not ask for it again. End the job that holds it, or use another name where the job "
+               f"{CLAIM_SECONDS} s): do not ask for it again.{unkept} End the job that holds it, or use another name where the job "
                f"may; a session that plays only this run stops here and reports.{kill}")
     if first_time:  # one line for the failure, not one for every start asked after it
-        with open(folder.parent / "refused.jsonl", "a") as log:
-            stamp = lambda seconds: time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(seconds))  # noqa: E731
-            log.write(json.dumps({"run": folder.name, "state": "given up", "tries": state["tries"], "seconds": waited,
-                                  "first_refused": stamp(state["first"]), "given_up": stamp(now), "held_by": who,
-                                  "held_since": holder.get("since") if not running else None, "asked_by": os.getpid()}) + "\n")
+        stamp = lambda seconds: time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(seconds))  # noqa: E731
+        try:
+            with open(folder.parent / "refused.jsonl", "a") as log:
+                log.write(json.dumps({"run": folder.name, "state": "given up", "tries": state["tries"], "seconds": waited,
+                                      "first_refused": stamp(state["first"]), "given_up": stamp(now), "held_by": who,
+                                      "held_since": holder.get("since") if not running else None, "asked_by": os.getpid()}) + "\n")
+        except OSError:
+            pass  # the reason still goes to stderr and to the caller
     print(message, file=sys.stderr, flush=True)
     raise RunFolderGivenUp(message)
 
@@ -352,15 +379,13 @@ def claim_folder(folder: Path) -> TextIO:
     150 fights, the story check's second try) the folder is nobody's. /proc also shows an emulator that outlived its
     job. A folder that is just being given up gets CLAIM_WAIT seconds; then the start is refused (a ToolError). After
     CLAIM_TRIES refusals in a row, or CLAIM_SECONDS, the name is given up (refuse() says how): every later start of
-    it, by any process, is refused at once while the folder is in use. The count ends when a job other than the
-    holder gets the folder, or CLAIM_FORGET seconds after the last refusal. Returns the lock: closing it frees the
-    folder."""
+    it, by any process, is refused at once while the folder is in use. The count ends when a job gets the folder
+    (but not when the holder that other jobs were refused by starts its own next game), or CLAIM_FORGET seconds
+    after the last refusal. Returns the lock: closing it frees the folder."""
     folder.parent.mkdir(parents=True, exist_ok=True)
     lock = open(folder.parent / f".{folder.name}.lock", "a")  # beside the folder: a fresh start empties that one
     record = folder.parent / f".{folder.name}.refused.json"
-    state = read_json(record)
-    given_up = state.get("given_up") and time.time() - state.get("last", 0) <= CLAIM_FORGET
-    deadline = time.monotonic() + (0 if given_up else CLAIM_WAIT)
+    deadline = time.monotonic() + (0 if counted(record)["given_up"] else CLAIM_WAIT)
     while True:
         try:
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
@@ -369,8 +394,14 @@ def claim_folder(folder: Path) -> TextIO:
             locked = False
         running = emulators_on(folder / "game.gba")
         if locked and not running:
-            if state.get("holder_pid") != os.getpid():  # the holder's own next start does not end the others' count
-                record.unlink(missing_ok=True)
+            try:
+                with count_guard(folder):
+                    state = counted(record)
+                    others = [pid for pid in state["askers"] if pid != os.getpid()]
+                    if not (state.get("holder_pid") == os.getpid() and others):  # see the docstring's "but not when"
+                        record.unlink(missing_ok=True)
+            except OSError:
+                pass
             lock.truncate(0)
             lock.write(json.dumps({"pid": os.getpid(), "since": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}))
             lock.flush()
