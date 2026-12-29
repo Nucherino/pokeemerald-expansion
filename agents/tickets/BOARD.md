@@ -2,20 +2,19 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Building (2)
+## Building (1)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
-| [DOC-005](DOC-005-what-the-qa-pass-found-in-the-guides-aft.md) | docs | What the QA pass found in the guides after the batch: a lead that still files, what an agent's shell can start, who may run the one allowed command | 1 | small |  |
 | [TLS-090](TLS-090-starting-an-emulator-deletes-a-run-folde.md) | tools | Starting an emulator deletes a run folder that another emulator is still using | 1 | normal |  |
 
 ## Approved (1)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
-| [TLS-094](TLS-094-the-evidence-check-misses-a-link-in-plac.md) | tools | The evidence check misses a link in place of a file, changed line endings, a changed mode and a change that is committed | 1 | normal |  |
+| [TLS-095](TLS-095-the-one-command-a-session-may-run-unaske.md) | tools | The one command a session may run unasked takes any NAME=value and exports it, PATH included | 1 | small |  |
 
-## Done (238)
+## Done (240)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -206,6 +205,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [DOC-002](archive/DOC-002-before-the-release-remove-files-nothing.md) | docs | Before the release: remove files nothing uses (app, agents) and bring the documents in step | 1 | normal |  |
 | [DOC-003](archive/DOC-003-nine-places-where-a-document-or-comment.md) | docs | Nine places where a document or comment no longer says what the code does | 1 | normal |  |
 | [DOC-004](archive/DOC-004-briefs-and-guides-that-still-contradict.md) | docs | Briefs and guides that still contradict the code or each other (K1, K3, K4, K7, K8, K13) | 1 | normal |  |
+| [DOC-005](archive/DOC-005-what-the-qa-pass-found-in-the-guides-aft.md) | docs | What the QA pass found in the guides after the batch: a lead that still files, what an agent's shell can start, who may run the one allowed command | 1 | small |  |
 | [REL-001](archive/REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
 | [SPR-001](archive/SPR-001-a-cooler-look-for-the-team-s-sprites-thr.md) | sprites | A cooler look for the team's sprites: three samples, the owner picks | 1 | normal | **yes** |
 | [SPR-002](archive/SPR-002-richer-colours-for-every-pokemon-by-one.md) | sprites | Richer colours for every Pokemon by one rule (the owner's pick B) | 1 | normal |  |
@@ -240,6 +240,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-091](archive/TLS-091-two-checks-more-commands-that-documents.md) | tools | Two checks more: commands that documents name exist; stored evidence and the simulator's hashed files are unchanged | 1 | normal |  |
 | [TLS-092](archive/TLS-092-role-files-no-agent-but-the-orchestrator.md) | tools | Role files: no agent but the orchestrator starts sessions or scheduled tasks; who sets a ticket's status; who starts inspectors | 1 | normal |  |
 | [TLS-093](archive/TLS-093-tokens-per-agent-and-ticket-are-typed-in.md) | tools | Tokens per agent and ticket are typed in by hand or missing: read them from the agents' own transcripts | 1 | small |  |
+| [TLS-094](archive/TLS-094-the-evidence-check-misses-a-link-in-plac.md) | tools | The evidence check misses a link in place of a file, changed line endings, a changed mode and a change that is committed | 1 | normal |  |
 | [TXT-002](archive/TXT-002-27-kinds-in-one-place-25-kinds-in-anothe.md) | text | "27 kinds" in one place, "25 kinds" in another | 1 | small |  |
 | [TXT-013](archive/TXT-013-next-step-does-not-say-what-to-do-inside.md) | text | Next Step does not say what to do inside the Magma Hideout | 1 | small |  |
 | [TXT-026](archive/TXT-026-the-one-that-beat-you-a-lost-boss-fight.md) | text | The one that beat you: a lost boss fight leaves nothing behind on the next try | 1 | normal | **yes** |

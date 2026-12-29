@@ -2,13 +2,13 @@
 id: DOC-005
 team: docs
 title: What the QA pass found in the guides after the batch: a lead that still files, what an agent's shell can start, who may run the one allowed command
-status: building
+status: done
 needs_owner: no
 size: small
 seen: 1
 found_by: QA pass, Dec 29 (an agent that built and reviewed none of the batch)
 evidence: agents/teams/README.md lines 3, 41 to 47, 60, 79; agents/teams/bugs.md:10; agents/tickets/README.md:40
-tokens: 0
+tokens: 353086
 ---
 
 ## What
@@ -30,7 +30,7 @@ the role files and the code. Still wrong:
 5. `agents/teams/bugs.md` tells the lead to write the failing case as a test in `tests/unit/monotype.c`; the role
    file says a lead never edits `tests/unit/`.
 6. `agents/tickets/README.md`: `done` means "on `master`". The tickets of Dec 29 are merged into `dev` and
-   closed; `master` is still at the audit's commit, and moves only on the owner's word.
+   closed; `master` is still at the audit's commit: this session pushes its own branch and `dev`.
 7. The coder's role files say "never on `master`"; the guide says a coder never commits to `dev` or `master`.
 8. `agents/tickets/README.md`, `tokens`: "what building and reviewing it cost". A ticket the orchestrator builds
    itself (TLS-093) holds only its reviewer's tokens: the orchestrator's own work is not in an agent's record.
@@ -55,8 +55,11 @@ Built by the orchestrator; read by an agent that did not write it.
   each of the eight points above is put right or named as left, with the reason.
 
 ## Paths
-`agents/teams/` (the guide and the briefs), `agents/tickets/README.md`, `agents/README.md`, `.claude/agents/coder.md`,
-`.claude/agents/senior-coder.md`.
+`agents/teams/` (the guide and the briefs), `agents/tickets/README.md`, `agents/README.md`, `docs/README.md` (one
+sentence), `.claude/agents/coder.md`, `.claude/agents/senior-coder.md`.
 
 
 ## Log
+- Dec 29, orchestrator: built it (the eight points).
+- Dec 29, reader (an agent that did not write it): changes needed; 3 must fix, 5 should fix, 4 notes. Must: "no tool that starts another agent" was said of every agent, though one started without a role file is offered the tools that start cloud sessions; two more sentences where a team "files" (`agents/teams/README.md`, `docs/README.md`); the handoff does not yet name the tickets that are not on `master`. Should: the players' column is `ktok` in the printed report; interviewers and the machines' own sessions are counted elsewhere or nowhere; name the withheld tools; two briefs told the reader to edit scripts under `app/`; the coder's description still said `master` only.
+- Dec 29, orchestrator: all put right; the handoff names the tickets in the same push. "What an agent can really do" is now three measured points and a conclusion. Left, named here: the picture `docs/team-setup.html` still says leads file tickets (it is dated as round 4 ran, and is redrawn with the four teams); a round's step 6 says `dev` is pushed to `master` once for a batch, which is the owner's rule in `CLAUDE.md`, while this session pushes only its own branch and `dev`. The reader's note on `fleet.sh` is TLS-095. `docs_check.py` and `check_config.py` pass.

@@ -1,6 +1,6 @@
 ---
 name: coder
-description: Builds one approved ticket (give it the ticket's id). Use for tickets of size small or normal. It changes the code, runs the checks the change needs and reports; it does not commit to master.
+description: Builds one approved ticket (give it the ticket's id). Use for tickets of size small or normal. It changes the code, runs the checks the change needs and reports; it does not commit to dev or master.
 model: sonnet
 effort: high
 maxTurns: 150

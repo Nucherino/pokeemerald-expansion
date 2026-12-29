@@ -2,13 +2,13 @@
 id: TLS-094
 team: tools
 title: The evidence check misses a link in place of a file, changed line endings, a changed mode and a change that is committed
-status: approved
+status: done
 needs_owner: no
 size: normal
 seen: 1
 found_by: QA pass, Dec 29 (an agent that built and reviewed none of the batch)
 evidence: tests/evidence_check.py; each case tried on a scratch clone: 0 changed, exit 0
-tokens: 0
+tokens: 483085
 ---
 
 ## What
@@ -59,3 +59,6 @@ report. Never touch `agents/sim/sim.py`, `agents/sim/real_teams.py`, `agents/sim
 
 
 ## Log
+- Dec 29, coder: cause: the check read only the disk, followed links, compared growing files without their line endings and ignored modes. Now the same rules run on the working tree and on the last commit, and the output says which differs; a link on the way to a protected path is a fault; grown files keep old lines byte for byte; modes are compared (on disk only where git keeps them). The comment on what writes the tables of games is corrected. `evidence_check.py` 0 changed, `tools_check.py` 41 tests pass, `docs_check.py` clean; seven of the tests fail on the old script.
+- Dec 29, reviewer (an agent that did not build it): accept; nothing to fix, 4 notes. Tried on scratch clones: links inside and outside the repository, a link for a folder above, changed endings, a cut newline, a mode change, a committed change with the file put back, a file turned into a folder, reordered lines, odd characters in a path: all found. No false alarm with other umasks, an untracked link, changed file times; a shallow clone ends with 3; as fast as before. Notes, left as known limits: a mode change of a pinned record is not found; a file name that is not UTF-8 anywhere in the last commit ends the script with a traceback and 1; a change that is only staged is found when it is committed; a checkout with `core.autocrlf` on reports 218 files, as the old script did.
+- Dec 29, orchestrator: read the diff; on the merged tree `evidence_check.py` 0 changed, `tools_check.py` 41 of 41, `docs_check.py` clean. Merged.

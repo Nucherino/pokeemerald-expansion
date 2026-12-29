@@ -8,8 +8,8 @@
 3. The players' reports that quote a line.
 
 **Where the words live.** The mentor: `app/dev_scripts/monotype_mentor_text.py`. Bosses, the rival, Wally, people's type
-lines, the villains' scenes: `app/dev_scripts/monotype_boss_text.py`. Edit there and run the script; never edit the
-generated header or `scripts.inc`.
+lines, the villains' scenes: `app/dev_scripts/monotype_boss_text.py`. A coder edits there and runs the script (on a ticket; a
+lead changes nothing under `app/`); nobody edits the generated header or `scripts.inc`.
 
 **Typos, overflow and wrong facts need no yes. A changed scene or a new line of story does.**
 

@@ -15,5 +15,5 @@ a wish many players share (give the count in `seen`).
 the owner three options as pictures, as for the TM shop.
 
 **How screens are changed.** The redrawn art comes from scripts in `app/dev_scripts/monotype_*_gfx.py` that read the
-original art from git: change the script and run it, never the picture. A change is done when a new picture of the
+original art from git: a coder changes the script and runs it (on a ticket), never the picture. A change is done when a new picture of the
 screen has been looked at, with the longest text that can appear there.

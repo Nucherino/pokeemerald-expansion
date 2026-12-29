@@ -16,7 +16,7 @@ decisions. A round starts only when the owner says so.
 | tools | faults of the players' own tools, so they are not taken for game bugs | the tools' checks, hint and stuck logs | a coder per fix | [tools.md](tools.md) |
 | release | a patch people can play | release build, smoke test on it, showcase | none | [release.md](release.md) |
 
-There is no team of coders: any approved ticket goes to a `coder`, whichever team filed it.
+There is no team of coders: any approved ticket goes to a `coder`, whichever team proposed it.
 
 The whole setup in one picture: [`docs/team-setup.png`](../../docs/team-setup.png).
 
@@ -39,15 +39,23 @@ model and effort. Such an agent is not held by the role file's header: it is off
 sessions and scheduled tasks, which every role file withholds
 (`python3 agents/orchestrator/check_config.py`). Only the orchestrator starts those; say so in the brief.
 
-**What an agent can really do.** An agent the orchestrator starts has no tool that starts another agent: the
-orchestrator starts every lead, inspector, coder and reviewer itself. But it has a shell, and a shell can run any
-command on the machine: the emulator, the `claude` program itself, and the players' launcher, which starts paid
-sessions. One command needs no question in any session of this project, the orchestrator's and its agents' included:
-`agents/players/fleet.sh play` (`.claude/settings.json`; allowed on Dec 28 for the fleet's machines), and it starts
-paid players. So what keeps an agent from starting sessions is a setting (the role file's line, which withholds the
-session's own tools), and a rule (the sentence beside it, and "players only on the owner's word"): not a lock. A
-player is held more tightly: `playthrough.py` starts it with no tools but the game's (the list is in the script, and
-a novice gets no type chart), and the interviewer with none at all.
+**What an agent can really do.** Three things, each measured on Dec 29.
+- No agent the orchestrator starts has the tool that starts another agent of the session, so the orchestrator starts
+  every lead, inspector, coder and reviewer itself.
+- The tools that start cloud sessions and scheduled tasks: an agent started from a role file is not offered them, in
+  a session that began after the role files got their line (measured on a scratch project; the first act of the next
+  session is one probe with the real tools). An agent started without a role file, such as a reviewer in a workflow
+  or the general-purpose agent above, is offered them.
+- Every agent has a shell, and a shell can run any command on the machine: the emulator, the `claude` program
+  itself, and the players' launcher, which starts paid sessions. The project's settings (`.claude/settings.json`, of
+  Dec 28, for the fleet's machines) let every session of this project, the orchestrator's and its agents' included,
+  run `agents/players/fleet.sh play` without a question, and that command starts paid players. Whether another
+  command asks first depends on the session's permission mode.
+
+So what keeps an agent from starting sessions is a setting where it has a role file, and for the rest a rule (the
+sentence in its role file or brief, and "players only on the owner's word"): not a lock. A player is held more
+tightly: `playthrough.py` starts it with no tools but the game's (the list is in the script, and a novice gets no
+type chart), and the interviewer with none at all.
 
 **Why Sonnet at high effort for code.** Opus costs twice as much per token, and medium effort does not halve the
 tokens a change takes, so Sonnet at high effort is the default. Opus at medium effort is for tickets marked `hard` and
@@ -79,4 +87,4 @@ before Dec 29 have a coder's own number or none), and the rule changes when the 
 5. **Every game starts at the beginning.** The launcher cannot start a new game from a save; `--until N` ends one early, at N Badges. A finished game in `agents/saved_runs` can be restored and looked at (`uv run agents/players/backup.py restore RUN`). Starting from a save at a Badge is planned, not built.
 6. **One ticket per fault.** Search before proposing; a repeat raises `seen`. A team whose round brings mostly repeats sleeps until the game changes.
 7. **Caps.** Every role has a turn limit in its definition. A lead or coder that reaches it reports what it has; it is not restarted on the same question without a narrower one.
-8. **Record it.** Tokens per ticket (`tokens` in the ticket) and per round (`rounds.md`), so the next decision has numbers. The session's own agents (leads, coders, reviewers) are counted by `agents/orchestrator/agent_cost.py`; a round's players are separate sessions, most of a round's cost, and `playthrough.py` counts them itself (the `ktokens` column of its report and of `agents/results/playthrough_runs.csv`). Both weight tokens as the allowance does.
+8. **Record it.** Tokens per ticket (`tokens` in the ticket) and per round (`rounds.md`), so the next decision has numbers. The session's own agents (leads, coders, reviewers) are counted by `agents/orchestrator/agent_cost.py`; a round's players are separate sessions, most of a round's cost, and `playthrough.py` counts them itself (`ktok` in the report it prints, `ktokens` in `agents/results/playthrough_runs.csv`, which holds only the games on the machine that wrote it). The interviewers add theirs to a file `interview_cost.csv` in the results folder of the machine that asked (`interview.py`). The fleet machines' own sessions are counted by no script: `rounds.md` gives them as an estimate. All weight tokens as the allowance does.
