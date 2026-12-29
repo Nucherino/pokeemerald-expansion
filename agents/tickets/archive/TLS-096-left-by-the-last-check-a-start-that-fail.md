@@ -2,13 +2,13 @@
 id: TLS-096
 team: tools
 title: Left by the last check: a start that fails leaves its emulator running, and DOC-003's script changes have no tests
-status: building
+status: done
 needs_owner: no
 size: normal
 seen: 1
 found_by: the checker of the phase's report, Dec 29 (an agent that built and reviewed none of it)
 evidence: agents/mcp/mcp_server.py open_emulator(); tests/tools_check.py has no case for bosses.py, moves.py, grind.py without a tag or screens.py without its saved game
-tokens: 0
+tokens: 843536
 ---
 
 ## What
@@ -58,3 +58,6 @@ Never touch `agents/players/`, `tests/play/screens.py`, `agents/sim/`, `agents/m
 
 
 ## Log
+- Dec 29, coder: cause: `open_emulator()` did not end mGBA when a start failed after it was up. It now kills it and waits before the lock is given up, and `claim_folder()`'s text says what the lock covers. `tools_check.py` gained a failed-start test (a stand-in for mGBA: a dropped reply, an error reply, a failed layout check) and tests for `bosses.py`, `moves.py`, `grind.py` and `screens.py`; all fail on the old code, and each of the four would have failed before DOC-003. `tools_check.py` 49 tests, `docs_check.py`, `evidence_check.py` and `check_server.py` pass. Not run: `check_play.py`; no real hung mGBA was tried.
+- Dec 29, reviewer (an agent that did not build it): accept; 2 to put right outside the ticket's paths, 1 note. The checks table in `docs/WORKFLOWS.md` does not name what `tools_check.py` now covers; `check_play.py` is asked for after a change to `mcp_server.py` and was not run. Tried with its own stand-ins: an emulator that never opens its socket, one that connects and stays silent, a wrong reply, a failed layout check, one that dies at once: each time no process left, the process ended before the lock was given up, the first error unchanged, the next start of the name at once. Note: the new test would still pass if the wait after the kill were removed, and has no case for a socket that never opens.
+- Dec 29, orchestrator: read the diff: `open_emulator()` and one text only. Added the row's words in `docs/WORKFLOWS.md` and corrected a comment in `check_server.py` that said the folder stays a job's between a close and a start. On the merged tree: `tools_check.py` 49 of 49 and the whole no-emulator set; `check_server.py`, `check_harness.py`, smoke, `check_double_ko.py` and `check_play.py` are in the handoff. Merged.

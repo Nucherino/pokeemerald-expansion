@@ -14,14 +14,17 @@ without a decision. Like the audit it is a dated record: what happens after it i
   results and the 251 closed tickets are unchanged, and a check now fails when one of them changes.
 - **Nobody else changed the repository.** Every commit on `dev` after `68370714` is this session's. `master` is still
   at `68370714`.
-- **Of the audit's 24 conflicts** (K1 to K24): 19 are put right, 1 is settled by the directive but not yet written
-  into every document (K12), 3 wait (K5 for the models, K6 for the machines' brief, K9 for a new measurement), and 1
-  is left on purpose (K24, a comment inside a hashed file).
+- **Of the audit's 24 conflicts** (K1 to K24): 19 are put right in the code and the guides (for three of them, K1,
+  K8 and K13, `CLAUDE.md` still holds the old sentence: it is the owner's file and was not changed), 1 is settled by
+  the directive but not yet written into every document (K12), 3 wait (K5 for the models, K6 for the machines'
+  brief, K9 for a new measurement), and 1 is left on purpose (K24, a comment inside a hashed file).
 - **Of its 22 traps** (T1 to T22): 3 are put right (T1, T9, T11), T22 has its setting and its check but is not yet
   proven in a session with the real tools, and the rest are the work of phases 3 to 5 or are facts to be respected.
-- **All ten immediate fixes of the directive are done** (section 4). Eleven tickets, each built by one agent and
-  faulted by another that did not build it. Then a third agent, which had built and reviewed nothing, checked the
-  merged result and found more (section 7); three of the eleven tickets are what it and a later reader found.
+- **All ten immediate fixes of the directive are done** (section 4). Twelve tickets, each built by one agent and
+  faulted by another that did not build it. Two more agents, which had built and reviewed nothing, then checked
+  merged work: one checked four of the tickets, the other this report, the handoff and the last edits. Both found
+  faults (section 7), and four of the twelve tickets are what they and a reader found. The other tickets had their
+  builder and their reviewer, and no third check.
 - **Three things in my earlier reports were wrong** and are corrected in section 7: the token counts (the real,
   weighted numbers are about 2.8 times what I gave), "16 of 16" for a check that failed on `dev` after the last
   merge, and how much of the week's allowance is used (what this machine is told does not agree with the handoff).
@@ -41,12 +44,13 @@ without a decision. Like the audit it is a dated record: what happens after it i
 | The week's allowance | a session started on this machine was told, at 18:07 and 18:15 UTC: 4% of the week used (7% for a second scope), new week Dec 31, 19:00 UTC. The handoff's block of 15:15 UTC says the week is nearly used up. Section 7 |
 
 Of the files the audit lists "to create" (its section 11), none existed when the directive arrived. Two exist now:
-`agents/orchestrator/check_config.py` (its first rule) and `agents/orchestrator/tests/`. Two more are new and were
-not on its list: `agents/orchestrator/agent_cost.py` and `tests/evidence_check.py`.
+`agents/orchestrator/check_config.py` (its first rule) and `agents/orchestrator/tests/`. Five more are new and were
+not on its list: `agents/orchestrator/agent_cost.py`, `tests/evidence_check.py`, `tests/tools_check.py`,
+`agents/sim/owner_yes.py` and `agents/sim/tests/test_tuning_guard.py`.
 
 The tickets of the day, all closed: TLS-088, TLS-089, DOC-003 (the first batch); TLS-090 to TLS-093 and DOC-004 (the
-rest of the immediate fixes); TLS-094, DOC-005 and TLS-095 (what the checkers of the merged result found). None is
-on `master`.
+rest of the immediate fixes); TLS-094, DOC-005, TLS-095 and TLS-096 (what the checkers of the merged result found).
+None is on `master`.
 
 ## 3. The audit's findings, one by one
 
@@ -77,15 +81,15 @@ on `master`.
 
 | # | Now | What is left |
 |---|---|---|
-| T1 | closed within one checkout: the job with an emulator on a run folder holds a lock beside it until the emulator is closed, in the moment of a restart too, and a second start is refused and changes nothing (TLS-090) | a second simulator job in the same checkout now waits and asks again without end, where before it emptied the folder: one group of jobs at a time, and a clear stop, is the locks' work (step 3.2) |
+| T1 | closed within one checkout: the job with an emulator on a run folder holds a lock beside it, from before the folder is touched until the emulator is closed, and a second start is refused and changes nothing (TLS-090). A job that closes its emulator and starts it again gives the folder up in between | a second simulator job in the same checkout now waits and asks again without end, where before it emptied the folder: one group of jobs at a time, and a clear stop, is the locks' work (step 3.2) |
 | T2 | open | the guard in `app/Makefile` (step 3.2) |
 | T3 | open; now watched | a change to `sim.py`, `real_teams.py`, the save or the harness fails `tests/evidence_check.py`, on disk or committed (TLS-091, TLS-094). The emulator build itself waits for D9 |
 | T4, T13, T19 | facts | reports and manifests respect them |
 | T5 to T7 | open | steps 5.1, 5.2, 3.6 |
-| T8 | open | step 3.1. Until then only the orchestrator, in one checkout, files tickets (now also the rule in every role file) |
+| T8 | open | step 3.1. Until then only the orchestrator, in one checkout, files tickets (now also the rule in the lead's and the coders' role files; the inspector's and the doc-keeper's do not speak of tickets) |
 | T9 | put right (TLS-089) | |
 | T10 | open | check records, step 4.1 |
-| T11 | put right (TLS-089) | |
+| T11 | put right for a changed or new file (TLS-089) | a commit that only deletes a source under `app/` leaves no newer file, so `worktree.sh` would still copy the old ROM (read in the script by the last checker, not tried) |
 | T12 | open | step 3.5 |
 | T14 | open | a new measurement of the classes: the owner's word |
 | T15 | open | D8 |
@@ -99,15 +103,15 @@ on `master`.
 | # | The directive | Done by | Proof |
 |---|---|---|---|
 | 1 | guard the old tuning scripts | TLS-088 | 4 tests in `agents/sim/tests/` |
-| 2 | no run folder deleted while in use | TLS-090 | three cases in `tests/play/check_server.py` with two server processes |
+| 2 | no run folder deleted while in use | TLS-090, TLS-096 | three cases in `tests/play/check_server.py` with two server processes; a failed start with a stand-in emulator in `tests/tools_check.py` |
 | 3 | false-success exit codes | TLS-089 | `tests/tools_check.py` |
 | 4 | the stale `worktree.sh` | TLS-089 | `tests/tools_check.py` |
 | 5 | documentation contradictions | DOC-003, DOC-004 | `tests/docs_check.py`; section 3 |
-| 6 | who owns a ticket's state and the board | TLS-092, DOC-004 | role files and both guides say the same |
+| 6 | who owns a ticket's state and the board | TLS-092, DOC-004, DOC-005 | the lead's and the coders' role files and both guides say the same |
 | 7 | player saves, memory writes, real tool permissions | DOC-003, DOC-004 ("What an agent can really do" in the teams' guide), TLS-092 | the measurement in T22 |
 | 8 | missing or outdated test commands | TLS-091 | `tests/docs_check.py` now reads commands: every option written after a script, every `make` target |
 | 9 | preserve historical evidence | TLS-091, TLS-094 | `tests/evidence_check.py`: the working tree and the last commit, links, line endings, modes |
-| 10 | a regression test for each fix | each ticket | `tests/tools_check.py` (44 tests), `agents/orchestrator/tests/` (39), `agents/sim/tests/` (4), the cases in `tests/play/check_server.py` |
+| 10 | a regression test for each fix | each ticket that changes code; the three document tickets have the documents check only | `tests/tools_check.py` (49 tests), `agents/orchestrator/tests/` (39), `agents/sim/tests/` (4), the cases in `tests/play/check_server.py`. DOC-003 changed four scripts without a test; those tests came with TLS-096 |
 
 ## 5. Where the directive changes the audit's plan
 
@@ -119,7 +123,7 @@ The audit recommended; the directive decides. Where they differ, the directive h
 | The five levers (D7) | asked | settled: availability, mentor guidance, move and TM progression, boss construction and progression, boss AI strategy; levels are a dimension of measurement, not a sixth lever |
 | Who approves art and balance (D2) | asked | the standing rule stays until the owner changes it: teams recommend and validate, the owner authorizes |
 | The run folder deleted in use (T1) | with the locks, step 3.2 | an immediate fix: done |
-| Sessions and scheduled tasks | "a line in every role file" | a rule: only the orchestrator starts them; checks for it; no claim that a prompt line is a lock; real tools validated (T22 above) |
+| Sessions and scheduled tasks | "a line in every role file" | a rule: only the orchestrator starts them; checks for it; no claim that a prompt line is a lock; the real tools to be validated. Done as far as this session could (T22 above): the probe with the real tools is the next session's first act |
 | Team leads | cannot start members | the same, as the way of working: the orchestrator starts every member, hands findings to the lead, receives its recommendation |
 | QA | a reviewer and QA check every change | QA works in a separate checkout and never commits to the implementation branch; builder, reviewer and QA are three different identities, also for the orchestrator's own code |
 | Tickets | fields and states of its section 10 | more fields (authorized paths, reviewer, tests required, dated owner approval, final disposition) and the states discovered, analyzed, proposed, approved, implementing, testing, review, complete, rejected, blocked, deferred; proposals come as a file that a central script files |
@@ -166,7 +170,8 @@ The audit recommended; the directive decides. Where they differ, the directive h
    `agents/players/playthrough.py` weights a game (input 1, cache write 1.25, cache read 0.1, output 5): the audit's
    agents 11.45 million, its review 4.60 million, the first fixes 2.91 million. `agents/results/rounds.md` has the
    corrected row, and `agents/orchestrator/agent_cost.py` (TLS-093) now does the counting. The second batch's
-   agents: 9.10 million. The orchestrator's own turns are in none of these numbers (about 8 million for the day). The three tickets of the
+   agents: 11.21 million, of which the two independent checkers 2.07. The orchestrator's own turns are in none of
+   these numbers (about 8 million for the day). The three tickets of the
    first batch had a third of the wrong total each; they now hold their own numbers.
 2. **A check that was red on `dev`.** I reported `tests/tools_check.py` as 16 of 16 on the merged first fixes. That
    was true before the last of the three merges. After it, one test failed (the stand-in for `screens.py` had no
@@ -175,17 +180,27 @@ The audit recommended; the directive decides. Where they differ, the directive h
 3. **The allowance.** The handoff says the week is nearly used up. A session started on this machine today was
    told 4% of the week is used. Both cannot describe the same thing; the plan's own usage page, which only the owner
    can open, decides. Until then nothing is started on the strength of the lower number.
-4. **In the audit itself** the coder who checked K1, K3, K4, K7, K8 and K13 against the code found none of them
-   wrong. Its list of files to create lacks the two scripts named in section 2.
-5. **What the check of the merged result found.** An agent that had built and reviewed none of it went through the
-   four tickets of the second batch with my own edits on top. Three passed. TLS-092 failed one of its own lines: the
+4. **In the audit itself.** DOC-004's coder was asked to check K1, K3, K4, K7, K8 and K13 against the code first
+   and to say where the audit is wrong; it reported no such place. The audit's list of files to create lacks the
+   five named in section 2.
+5. **What the check of the merged result found.** An agent that had built and reviewed none of it went through
+   four of the second batch's five tickets (TLS-091, TLS-092, TLS-093, DOC-004; TLS-090 was still being built) with
+   my own edits on top. Three passed. TLS-092 failed one of its own lines: the
    teams' guide still said in one place that a lead files tickets. It also found: the evidence check let a link in
    place of a file, changed line endings, a changed mode and a committed change pass (now TLS-094); the guide said
    an agent "cannot start another agent" without saying that its shell can (DOC-005); log lines in three tickets
    were cut short and named folders of this machine (rewritten); tickets were marked done though `done` meant "on
    `master`" (the tickets' guide now says: merged into `dev`). A reader of DOC-005 then found that the one command
    the project runs without a question took any setting, `PATH` included (TLS-095).
-6. **Left open by these checks, on purpose.** The picture `docs/team-setup.html` still shows leads filing tickets
+6. **What the check of this report found.** A second agent that had built and reviewed nothing read this report, the
+   handoff and the last edits against the code. Seven statements were false or too wide and are corrected above:
+   that every ticket had a third check (four had); that every fix has a test (the document tickets have none, and
+   DOC-003's script changes had none until TLS-096); that the rule on tickets is in every role file (it is in
+   three of five); the number of coders and probes and 0.1 million tokens counted to the wrong batch; that the
+   evidence check watches all of `app/` (it watches the simulator's two files there); the times of the last checks;
+   which agents ran on the session's own model. In the code it found one fault: a start that fails once mGBA is up
+   left that mGBA running, which could keep a run's name refused (TLS-096).
+7. **Left open by these checks, on purpose.** The picture `docs/team-setup.html` still shows leads filing tickets
    (it is dated as round 4 ran). The evidence check does not see a change that is only staged, nor a mode change of
    the audit itself. The fleet's line still passes a setting's value on unchecked, so a value can add an option to
    the players' launcher. Nothing runs the new checks by itself: that is the gate of step 4.1, and GitHub's (D3).
