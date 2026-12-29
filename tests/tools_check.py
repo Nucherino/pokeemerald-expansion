@@ -24,6 +24,7 @@ import signal
 import subprocess
 import sys
 import tempfile
+import threading
 import time
 import types
 import unittest
@@ -142,11 +143,11 @@ class Fleet(Folder):
         write(self.root / ".gitignore", "*.gba\n/given\n/started\n/bin/\n/origin.git/\n/agents/results/\n")
         write(self.root / "app/main.c", "int x;\n")
         write(self.root / "app/pokeemerald.gba", "the ROM")
-        git(self.root, "init", "-q")
+        git(self.root, "init", "-q", "-b", "claude/r6-fire")
         commit = commit_all(self.root)
         day = lambda days: (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(days=days)).strftime("%Y-%m-%d")  # noqa: E731
         job = {"id": "r6-fire", "kind": "play", "state": "authorized", "owner_yes": {"date": day(0), "words": "yes, six games"},
-               "expires": day(1), "commit": commit, "rom_sha1": hashlib.sha1(b"the ROM").hexdigest(), "games": 6,
+               "expires": day(1), "branch": "claude/r6-fire", "commit": commit, "rom_sha1": hashlib.sha1(b"the ROM").hexdigest(), "games": 6,
                "settings": dict(self.SETTINGS)}
         job.update(changes)
         write(self.root / "agents/orchestrator/authorized_jobs.json", json.dumps({"jobs": [job]}))
@@ -200,8 +201,11 @@ class Fleet(Folder):
 
     def test_play_an_authorized_job(self) -> None:
         self.authorize()
-        done = self.fleet("play", "JOB=r6-fire", MODEL="opus", STOP_AT="77", BOSSES="x", PYTHONSTARTUP="/nowhere")
+        write(self.root / "agents/orchestrator/datetime.py", "raise SystemExit('a module of this folder was loaded')\n")
+        done = self.fleet("play", "JOB=r6-fire", MODEL="opus", STOP_AT="77", BOSSES="x", EVERY="0.001", PYTHONPATH=str(self.root / "bin"),
+                          GIT_CONFIG_COUNT="1", GIT_CONFIG_KEY_0="url./nowhere/.insteadOf", GIT_CONFIG_VALUE_0=str(self.root / "origin.git"))
         self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+        self.assertNotIn("EVERY=", (self.root / "given").read_text())
         self.assertIn("the games", done.stdout)  # the log's last lines: the script's own end
         given = dict(line.split("=", 1) for line in (self.root / "given").read_text().splitlines() if "=" in line)
         self.assertEqual({name: given.get(name) for name in self.NAMES}, {**self.SETTINGS, "STOP_AT": "0", "BOSSES": None})
@@ -216,8 +220,18 @@ class Fleet(Folder):
                 ({"state": "proposed"}, "its state is 'proposed'"),
                 ({"owner_yes": {"date": "", "words": "yes"}}, "no dated yes of the owner"),
                 ({"owner_yes": {"date": tomorrow, "words": " "}}, "no dated yes of the owner"),
+                ({"owner_yes": {"date": tomorrow, "words": "yes"}}, f"its yes is dated {tomorrow}"),
+                ({"owner_yes": {"date": "2026-12-29", "words": None}}, "no dated yes of the owner"),
+                ({"owner_yes": {"date": "2026-12-29", "words": False}}, "no dated yes of the owner"),
+                ({"owner_yes": {"date": "2026-99-99", "words": "yes"}}, "no dated yes of the owner"),
                 ({"expires": "2026-01-01"}, "it could start until 2026-01-01"),
                 ({"expires": None}, "no date after which it may not start"),
+                ({"expires": "2099-99-99"}, "no date after which it may not start"),
+                ({"expires": "2099-01-01"}, "and a yes is good for 7"),
+                ({"branch": "claude/r6-water"}, "it is for the machine on the branch claude/r6-water, and this checkout is on claude/r6-fire"),
+                ({"branch": None}, "does not name the branch"),
+                ({"settings": {**self.SETTINGS, "TYPES": "FIRE FIRE"}}, "its TYPES names one of them twice"),
+                ({"settings": {**self.SETTINGS, "STARTERS": "0 0 0", "TYPES": "FIRE"}, "games": 3}, "its STARTERS names one of them twice"),
                 ({"commit": "0" * 40}, "does not have its commit 0000000000"),
                 ({"commit": "HEAD"}, "by their full sha1"),
                 ({"rom_sha1": "0" * 40}, "is not the job's ROM"),
@@ -239,7 +253,10 @@ class Fleet(Folder):
 
     def test_play_from_a_checkout_that_is_not_the_jobs(self) -> None:
         self.authorize()
-        cases = {"a changed source": lambda: write(self.root / "app/main.c", "int y;\n"),
+        cases = {"another machine's branch": lambda: git(self.root, "checkout", "-q", "-b", "claude/other"),
+                 "no branch": lambda: git(self.root, "checkout", "-q", "--detach"),
+                 "a changed check": lambda: write(self.root / "agents/orchestrator/job_auth.py", "print('TYPES=FIRE')\n"),
+                 "a changed source": lambda: write(self.root / "app/main.c", "int y;\n"),
                  "a new source": lambda: write(self.root / "agents/sim/new.py", "\n"),
                  "a later commit of a source": lambda: (write(self.root / "agents/mcp/x.lua", "\n"), commit_all(self.root)),
                  "another ROM": lambda: write(self.root / "app/pokeemerald.gba", "another ROM"),
@@ -247,18 +264,25 @@ class Fleet(Folder):
                  "its own copy of the list, with other settings": lambda: write(
                      self.root / "agents/orchestrator/authorized_jobs.json", '{"jobs": []}'),
                  "no way to GitHub": lambda: shutil.rmtree(self.root / "origin.git")}
-        whys = ("have changes that are not committed (app/main.c)", "have changes that are not committed (agents/sim/)",
+        whys = ("this checkout is on claude/other", "this checkout is on no branch", "ITS OWN",
+                "have changes that are not committed (app/main.c)", "have changes that are not committed (agents/sim/)",
                 "are not those of its commit", "is not the job's ROM", "no built ROM here", None, "could not be fetched")
         for (case, change), why in zip(cases.items(), whys):
             with self.subTest(case=case):
                 change()
                 done = self.fleet("play", "JOB=r6-fire")
+                git(self.root, "checkout", "-q", "-f", "claude/r6-fire")
                 git(self.root, "reset", "-q", "--hard", "HEAD")
                 git(self.root, "clean", "-qfd")
                 if case == "a later commit of a source":
                     git(self.root, "reset", "-q", "--hard", "HEAD~1")
                 write(self.root / "app/pokeemerald.gba", "the ROM")
-                if why is None:  # dev's copy decides, not this folder's: the job still starts, with dev's settings
+                if why == "ITS OWN":  # NOT HELD, and job_auth.py says so: the approved line runs the checkout's own scripts, so
+                    self.assertEqual(done.returncode, 0, done.stdout + done.stderr)  # a session that changes the check gets
+                    self.assertTrue(self.started.exists())                           # its players. Kept here so that it is known.
+                    self.started.unlink()
+                    shutil.rmtree(self.root / "agents/results")
+                elif why is None:  # dev's copy decides, not this folder's: the job still starts, with dev's settings
                     self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
                     self.started.unlink()
                     shutil.rmtree(self.root / "agents/results")
@@ -472,20 +496,20 @@ class FailedStart(Folder):
 
 
 class RefusedStart(Folder):
-    """mcp_server.py's limit for a run folder that stays in use: a count, a span of time, one failure line."""
+    """mcp_server.py's limit for a run folder that stays in use: a count kept on disk, a span of time, one failure line."""
 
     def setUp(self) -> None:
         super().setUp()
         self.gba = mcp_server()
         self.gba.RUNS, self.gba.MGBA = self.root / "runs", self.root / "mgba"
         write(self.gba.MGBA, "")
-        self.gba.CLAIM_WAIT, self.gba.CLAIM_TRIES, self.gba.CLAIM_SECONDS = 0.3, 3, 60
-        self.gba.refused.clear()
+        self.gba.CLAIM_WAIT, self.gba.CLAIM_TRIES, self.gba.CLAIM_SECONDS, self.gba.CLAIM_FORGET = 0.3, 3, 60, 600
         self.folder = self.gba.RUNS / "run"
+        self.record = self.gba.RUNS / ".run.refused.json"
         self.gba.RUNS.mkdir()
-        self.held = open(self.gba.RUNS / ".run.lock", "a")  # another job's lock on the folder
-        fcntl.flock(self.held, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        self.held = self.gba.claim_folder(self.folder)  # another job's lock on the folder (the lock is the file's, not the process's)
         self.addCleanup(self.held.close)
+        self.quiet = contextlib.redirect_stderr(io.StringIO())
 
     def failures(self) -> list[dict]:
         log = self.gba.RUNS / "refused.jsonl"
@@ -493,17 +517,23 @@ class RefusedStart(Folder):
 
     def test_three_refusals_then_given_up(self) -> None:
         for _ in range(2):
-            with self.assertRaisesRegex(self.gba.ToolError, "is in use: another job has"):
+            with self.assertRaisesRegex(self.gba.ToolError, rf"is in use: another job has .* open \(process {os.getpid()}, since 20"):
                 self.gba.claim_folder(self.folder)
         self.assertEqual(self.failures(), [])
-        with self.assertRaisesRegex(self.gba.RunFolderGivenUp, "Given up after 3 refused starts"):
+        said = io.StringIO()
+        with self.assertRaisesRegex(self.gba.RunFolderGivenUp, "Given up after 3 refused starts") as given_up, contextlib.redirect_stderr(said):
             self.gba.claim_folder(self.folder)
+        self.assertEqual(given_up.exception.code, 75)  # a script that is ended by it ends with this
+        self.assertIsInstance(given_up.exception, SystemExit)
+        self.assertIn("Given up after 3 refused starts", said.getvalue())  # a thread that ends says why
         (failure,) = self.failures()
         self.assertEqual((failure["run"], failure["state"], failure["tries"], failure["asked_by"]),
                          ("run", "given up", 3, os.getpid()))
-        self.assertRegex(failure["first_refused"], r"^20\d\d-\d\d-\d\dT\d\d:\d\d:\d\dZ$")
+        for field in ("first_refused", "given_up", "held_since"):
+            self.assertRegex(failure[field], r"^20\d\d-\d\d-\d\dT\d\d:\d\d:\d\dZ$")
+        self.assertIn(f"process {os.getpid()}", failure["held_by"])
         started = time.monotonic()
-        with self.assertRaises(self.gba.RunFolderGivenUp):  # asked again: refused at once, and no second line
+        with self.assertRaises(self.gba.RunFolderGivenUp), self.quiet:  # asked again: refused at once, and no second line
             self.gba.claim_folder(self.folder)
         self.assertLess(time.monotonic() - started, 0.25)
         self.assertEqual(len(self.failures()), 1)
@@ -511,37 +541,63 @@ class RefusedStart(Folder):
             with open(self.gba.RUNS / ".run.lock", "a") as third:
                 fcntl.flock(third, fcntl.LOCK_EX | fcntl.LOCK_NB)
 
-    def test_the_span_of_time(self) -> None:
-        self.gba.CLAIM_SECONDS = 0  # the first refusal is already past it
-        with self.assertRaisesRegex(self.gba.RunFolderGivenUp, "Given up after 1 refused starts"):
-            self.gba.claim_folder(self.folder)
-        self.assertEqual(len(self.failures()), 1)
-
-    def test_a_start_that_succeeds_clears_the_count(self) -> None:
+    def test_a_job_started_again_goes_on_counting(self) -> None:
+        """The count is on disk: a new process (here: the module loaded anew) does not get three new tries."""
         for _ in range(2):
             with self.assertRaises(self.gba.ToolError):
                 self.gba.claim_folder(self.folder)
-        fcntl.flock(self.held, fcntl.LOCK_UN)
-        self.gba.claim_folder(self.folder).close()
-        self.assertEqual(self.gba.refused, {})
-        fcntl.flock(self.held, fcntl.LOCK_EX | fcntl.LOCK_NB)
-        with self.assertRaises(self.gba.ToolError):  # the count starts again: refused, not given up
+        again = mcp_server()
+        again.RUNS, again.CLAIM_WAIT = self.gba.RUNS, 0.3
+        with self.assertRaisesRegex(again.RunFolderGivenUp, "Given up after 3 refused starts"), self.quiet:
+            again.claim_folder(self.folder)
+        once_more = mcp_server()
+        once_more.RUNS, started = self.gba.RUNS, time.monotonic()
+        with self.assertRaises(once_more.RunFolderGivenUp), self.quiet:  # with the real wait of 10 s it would not be at once
+            once_more.claim_folder(self.folder)
+        self.assertLess(time.monotonic() - started, 0.25)
+        self.assertEqual(len(self.failures()), 1)
+
+    def test_the_span_of_time(self) -> None:
+        self.gba.CLAIM_SECONDS = 0  # the first refusal is already past it
+        with self.assertRaisesRegex(self.gba.RunFolderGivenUp, "Given up after 1 refused starts"), self.quiet:
             self.gba.claim_folder(self.folder)
+        self.assertEqual(len(self.failures()), 1)
+
+    def test_an_old_refusal_is_forgotten(self) -> None:
+        self.gba.CLAIM_FORGET = 0  # every refusal is older than that when the next one comes
+        for _ in range(4):
+            with self.assertRaises(self.gba.ToolError):
+                self.gba.claim_folder(self.folder)
         self.assertEqual(self.failures(), [])
 
-    def test_a_given_up_name_is_free_again_when_its_holder_ends(self) -> None:
+    def test_a_start_that_succeeds_ends_the_count(self) -> None:
+        for _ in range(2):
+            with self.assertRaises(self.gba.ToolError):
+                self.gba.claim_folder(self.folder)
+        self.assertTrue(self.record.exists())
+        self.held.close()
+        other = self.gba.claim_folder(self.folder)  # as another job would: this process is also the holder of before,
+        other.close()                               # so the count is kept (the next test) until it is forgotten
+        self.assertTrue(self.record.exists())
+        self.record.write_text(json.dumps({**json.loads(self.record.read_text()), "holder_pid": os.getpid() + 1}))
+        self.gba.claim_folder(self.folder).close()  # a job that is not the holder gets the folder: the count is over
+        self.assertFalse(self.record.exists())
+
+    def test_the_holders_own_next_start_does_not_end_the_others_count(self) -> None:
         self.gba.CLAIM_SECONDS = 0
-        with self.assertRaises(self.gba.RunFolderGivenUp):
+        with self.assertRaises(self.gba.RunFolderGivenUp), self.quiet:
             self.gba.claim_folder(self.folder)
-        fcntl.flock(self.held, fcntl.LOCK_UN)
-        self.gba.claim_folder(self.folder).close()
-        self.assertEqual(self.gba.refused, {})
+        self.held.close()  # the holder closes its game and starts the next (the simulator, every 150 fights)
+        self.held = self.gba.claim_folder(self.folder)
+        with self.assertRaises(self.gba.RunFolderGivenUp), self.quiet:  # still given up, and at once
+            self.gba.claim_folder(self.folder)
+        self.assertEqual(len(self.failures()), 1)
 
     def test_a_loop_that_starts_again_on_every_error_ends(self) -> None:
         """The simulator's worker, whose file cannot change: `except (ToolError, OSError): start again`."""
         self.assertFalse(issubclass(self.gba.RunFolderGivenUp, Exception))
         tries = 0
-        with self.assertRaises(self.gba.RunFolderGivenUp):
+        with self.assertRaises(self.gba.RunFolderGivenUp), self.quiet:
             while tries < 50:
                 tries += 1
                 try:
@@ -550,6 +606,35 @@ class RefusedStart(Folder):
                     pass
         self.assertEqual(tries, 3)
         self.assertEqual(self.gba.emulators_on(self.folder / "game.gba"), [])
+
+    def test_four_workers_two_of_them_refused(self) -> None:
+        """As the simulator's threads: sim-0 and sim-1 are another job's, sim-2 and sim-3 are free."""
+        self.gba.CLAIM_WAIT = 0.05
+        held = [self.gba.claim_folder(self.gba.RUNS / f"sim-{index}") for index in (0, 1)]
+        ended: dict[int, str] = {}
+
+        def worker(index: int) -> None:
+            for _ in range(50):
+                try:
+                    self.gba.claim_folder(self.gba.RUNS / f"sim-{index}").close()
+                    ended[index] = "got it"
+                    return
+                except (self.gba.ToolError, OSError):
+                    pass
+                except SystemExit as error:  # what ends a real thread; kept here to be looked at
+                    ended[index] = f"given up, {error.code}"
+                    return
+
+        threads = [threading.Thread(target=worker, args=(index,)) for index in range(4)]
+        with self.quiet:
+            for thread in threads:
+                thread.start()
+            for thread in threads:
+                thread.join(20)
+        for lock in held:
+            lock.close()
+        self.assertEqual(ended, {0: "given up, 75", 1: "given up, 75", 2: "got it", 3: "got it"})
+        self.assertEqual(sorted(failure["run"] for failure in self.failures()), ["sim-0", "sim-1"])
 
 
 def story_check_arguments():
@@ -663,13 +748,29 @@ class Worktree(Folder):
         self.build(60)
         self.source.unlink()
         self.commit_later(120)
-        self.assert_refused("still holds app/main.c")
+        self.assert_refused("still holds app/main.c, which a commit made after it took away")
 
     def test_move_committed_after_the_build(self) -> None:
         self.build(60)
         git(self.main, "mv", "app/main.c", "app/moved.c")  # the moved file keeps its time: nothing is newer than the ROM
         self.commit_later(120)
-        self.assert_refused("still holds app/main.c")
+        self.assert_refused("still holds app/main.c, which a commit made after it took away")
+
+    def test_file_added_and_deleted_again_after_the_build(self) -> None:
+        write(self.main / "app/extra.c", "int e;\n")  # built into the ROM before it was committed
+        self.build(60)
+        self.commit_later(120)
+        (self.main / "app/extra.c").unlink()
+        self.commit_later(180)
+        self.assert_refused("still holds app/extra.c")
+
+    def test_commits_after_the_build_that_take_nothing_away(self) -> None:
+        self.build(60)
+        write(self.main / "docs/a.md", "a\n")
+        self.commit_later(120)
+        write(self.main / "docs/b.md", "b\n")
+        self.commit_later(180)
+        self.assertEqual(self.make_worktree().returncode, 0)
 
     def test_deletion_committed_before_the_build(self) -> None:
         write(self.main / "app/other.c", "int o;\n")

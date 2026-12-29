@@ -13,8 +13,10 @@ tools/list, tools/call), through the official SDK's ClientSession.
 """
 
 import asyncio
+import json
 import os
 import sys
+import time
 from pathlib import Path
 
 from mcp import ClientSession, StdioServerParameters
@@ -91,6 +93,7 @@ async def main() -> None:
         first_files = [folder / "marker", folder / "game.gba", folder / "game.map", folder / "states" / "intro.ss"]
         stamps = lambda: [(p.stat().st_ino, p.stat().st_mtime_ns) for p in first_files]
         before = stamps()
+        began = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
         async with stdio_client(server) as (read_b, write_b), ClientSession(read_b, write_b) as second:
             await second.initialize()
             for resume in (False, True):
@@ -99,6 +102,19 @@ async def main() -> None:
                 assert refused.is_error and "'check-a' is in use: process " in said, said
                 assert all(p.exists() for p in first_files) and stamps() == before, "the first game's files changed"
             print("a second start of a run in use:", said)
+            # The third refusal in a row is the limit (TLS-098): the name is given up, a player gets an answer it can
+            # read, and its server goes on. Asked once more, it is refused at once.
+            given_up = await second.call_tool("start", {"name": "check-a", "resume": True})
+            said = given_up.content[0].text
+            assert given_up.is_error and "Given up after 3 refused starts" in said and "do not ask for it again" in said, said
+            asked = time.monotonic()
+            again = await second.call_tool("start", {"name": "check-a", "resume": True})
+            assert again.is_error and "Given up after 4 refused starts" in again.content[0].text, again.content[0].text
+            assert time.monotonic() - asked < 5, "a name that is given up was waited for again"
+            failures = [json.loads(line) for line in (folder.parent / "refused.jsonl").read_text().splitlines()]
+            assert [f["run"] for f in failures if f["run"] == "check-a" and f["first_refused"] >= began] == ["check-a"], failures
+            assert all(p.exists() for p in first_files) and stamps() == before, "the first game's files changed"
+            print("the third refusal gives the name up, once, and the server goes on: ok")
             await call(session, "screenshot", name="check-a")  # the first game plays on
             await call(session, "stop", name="check-a")
             await call(second, "start", name="check-a")

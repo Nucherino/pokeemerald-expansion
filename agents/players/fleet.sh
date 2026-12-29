@@ -4,9 +4,10 @@
 #                                                      ends with a failure when either of the two did
 #   agents/players/fleet.sh play JOB=ID                the games of one authorized job, until STOP_AT; backups are pushed every 15 minutes without the session
 # play starts paid players, and a cloud session runs that line without a question (`.claude/settings.json`, the owner's
-# rule of Dec 28). So it takes one word, JOB=ID, and nothing from the environment: the settings are the job's, as the
-# branch dev has them in agents/orchestrator/authorized_jobs.json, and agents/orchestrator/job_auth.py says when a job
-# may start (the owner's dated yes, this commit, this ROM, every value checked). Without such a job it starts nothing.
+# rule of Dec 28). So it takes one word, JOB=ID, and none of its settings from the environment: they are the job's, as
+# the branch dev has them in agents/orchestrator/authorized_jobs.json, and agents/orchestrator/job_auth.py says when a
+# job may start (the owner's dated yes, this machine's branch, this commit, this ROM, every value checked) and what
+# that check cannot hold. Without such a job it starts nothing.
 # check takes its settings as NAME=value words after the mode (or the environment), these names only: TYPES TAG MODEL
 # EFFORT LEVELS STARTERS J STOP_AT HOLD_FIVE HOLD_WEEK TRAVEL INTERVIEW BOSSES. Any other ends it with 2.
 #   TRAVEL=mixed: half the games walk past the trainers (explorers), half fly first on far trips (flyers); playthrough.py, travel()
@@ -16,8 +17,9 @@ cd "$(dirname "$0")/../.." || exit 1
 mode=$1; [ $# -gt 0 ] && shift
 if [ "$mode" = play ]; then
     case "$#$1" in 1JOB=?*) ;; *) echo "no players: the play line is 'agents/players/fleet.sh play JOB=ID' and nothing else"; exit 2 ;; esac
-    unset TYPES TAG MODEL EFFORT LEVELS STARTERS J STOP_AT HOLD_FIVE HOLD_WEEK TRAVEL INTERVIEW BOSSES
-    settings=$(python3 agents/orchestrator/job_auth.py play "${1#JOB=}") || { printf '%s\n' "${settings:-no players: job_auth.py failed}"; exit 3; }
+    unset TYPES TAG MODEL EFFORT LEVELS STARTERS J STOP_AT HOLD_FIVE HOLD_WEEK TRAVEL INTERVIEW BOSSES EVERY  # EVERY: interview.py's
+    # -I: Python loads no module from this folder or the environment
+    settings=$(python3 -I agents/orchestrator/job_auth.py play "${1#JOB=}") || { printf '%s\n' "${settings:-no players: job_auth.py failed}"; exit 3; }
     while IFS= read -r word; do export "$word"; done <<SETTINGS
 $settings
 SETTINGS

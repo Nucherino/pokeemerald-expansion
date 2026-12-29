@@ -193,11 +193,15 @@ Players cost tokens: **never start one without the owner's word.**
 - `agents/runs/` is not in git. `uv run agents/players/backup.py save` copies the runs to `agents/saved_runs/` (the
   launcher does it after every session); then commit and push.
 - One game a run folder. A start on a folder another job holds, or on which an emulator still runs, waits 10
-  seconds and is refused; nothing in the folder is changed. A job that is refused three times in a row, or for 60
-  seconds, has failed for that name: it gets no further try, and one line in `agents/runs/refused.jsonl` says which
-  run, who held it and since when. A simulator worker stops there and its run ends with its fights reported
-  missing; the same line started again fights them once the folder is free. The numbers are at the top of
-  `claim_folder()` in `agents/mcp/mcp_server.py`.
+  seconds and is refused; nothing in the folder is changed. After three refusals in a row, or 60 seconds, the name is
+  given up: every later start of it, by any process, is refused at once while the folder is in use, and one line in
+  `agents/runs/refused.jsonl` says which run, who held it, since when, and when it was given up. The count is kept
+  beside the folder, so a job that is started again does not get three new tries; it ends when another job gets the
+  folder, or ten minutes after the last refusal. A script that starts an emulator itself ends there with exit code
+  75. A simulator worker ends there; the simulator's other workers fight its share, and only when every worker is
+  refused does the run end with its fights reported missing (it then still writes its summary from the rows there
+  are). A player's server answers the player and goes on. The numbers are above `claim_folder()` in
+  `agents/mcp/mcp_server.py`. Not limited: how often someone starts a process that asks once and ends.
 - `python3 agents/players/talk.py RUN` reads what a player did; `agents/players/lab.py` tries a tool on a copy of a
   run; `uv run agents/players/album.py [RUN…]` puts everything the runs saw on sheets in `agents/results/album/`
   (`--new`: only what no earlier sheet showed).
@@ -216,15 +220,21 @@ Players cost tokens: **never start one without the owner's word.**
   flies where that is shorter, as `heal` does); `mixed` gives half the games each, by type and starter).
   A cloud machine starts its games with one command, alone: `agents/players/fleet.sh play JOB=ID`.
   `.claude/settings.json` allows that form, so a machine does not stop to ask; the owner approved that rule on Dec
-  28, and a round still starts only on their word. Because the line runs unasked, it takes that one word and nothing
-  from the environment: the settings are those of the job as the branch `dev` has it on GitHub in
-  `agents/orchestrator/authorized_jobs.json` (this checkout's own copy is not read). A job starts players only with
-  the owner's dated yes and its words, before its last day, on the job's commit and ROM, with every setting named
-  and of a known form, and for the number of games it was authorized for; `python3 agents/orchestrator/job_auth.py
-  list` says which jobs could start here and why not. The list is empty: nothing can start. Only the orchestrator
-  writes it. `fleet.sh check` takes its settings as `NAME=value` words, the thirteen names its header lists only.
-  This closes the unasked line, not the machine: `batch.sh` and `playthrough.py` still start players for whoever
-  runs them, and those commands ask first in a session that does not run everything unasked.
+  28, and a round still starts only on their word. Because the line runs unasked, it takes that one word and none of
+  its settings from the environment: they are those of the job as the branch `dev` has it on GitHub in
+  `agents/orchestrator/authorized_jobs.json` (this checkout's own copy of the list is not read). A job starts players
+  only with the owner's dated yes and its words, until the end of its last day (UTC, a week after the yes at most),
+  on the one branch it names (a job is one machine's), on the job's commit and ROM, with every setting named and of
+  a known form. Started again on its machine, a job resumes its games by their names and starts no others; after a
+  change of the sources or after its last day it starts nothing, and the machine reports that instead.
+  `python3 agents/orchestrator/job_auth.py list` says which jobs could start here and why not. The list is empty:
+  nothing can start. By rule only the orchestrator writes it; whoever can push to `dev` can, which is what GitHub's
+  branch rules are for (the owner's setting). `fleet.sh check` takes its settings as `NAME=value` words, the
+  thirteen names its header lists only.
+  What this does not hold, said in `job_auth.py` too: the approved line runs whatever `fleet.sh` the checkout has,
+  so a session that may change files without a question can change the script or the check; and `batch.sh` and
+  `playthrough.py` still start players for whoever runs them by hand. Those are held by the session's permission
+  mode and by who may start sessions, not by this check.
 - One Haiku player takes about 6% of the PC's CPU: 13 at once is the cap. Two emulators and one test at a time is
   what 4 cores carry.
 

@@ -19,7 +19,8 @@ or the tools, and does not open a pull request. Players cost tokens: a fleet sta
    it ends or times out, look at `tail -n 5 agents/results/batch.log` and whether the keeper runs (`pgrep -f keep.sh`),
    then wait again. Keeper gone while games run:
    `ROUNDS=100 setsid nohup sh agents/players/keep.sh > agents/results/keep.log 2>&1 < /dev/null &`. Launcher dead
-   with games unfinished: the starting line again (it resumes the games). A log line saying a game waits for the
+   with games unfinished: the starting line again (it resumes the games; when it answers `no players`, because the
+   sources changed or the job's last day is over, report that line and wait for the orchestrator). A log line saying a game waits for the
    plan's window is normal: leave it. Where the orchestrator's line says `INTERVIEW=1`, one interviewer a machine
    runs beside the keeper (`interview.py`; its log is `interview.log` beside `batch.log`): it asks the players questions and ends
    with the games. Never run `make` or anything else that rebuilds the ROM once games run. Keep

@@ -5,25 +5,35 @@
 
 The play line starts paid players and runs without a question (`.claude/settings.json`), so what it starts is not in
 its words. It is a job in agents/orchestrator/authorized_jobs.json as the branch `dev` has it on GitHub. The file is
-fetched from there each time; this checkout's own copy is never read, so a changed file in a checkout authorizes
-nothing. A job starts players only when all of this holds:
+fetched from there each time; this checkout's own copy of the list is not read. A job starts players only when all
+of this holds:
 
-- it is of kind `play`, in state `authorized`, with the owner's dated yes and the words of that yes;
-- today is not after its `expires`;
-- the folders a game is made of and played with (SOURCES) are, in this checkout, exactly those of the job's commit,
-  with nothing changed and nothing new in them;
+- it is of kind `play`, in state `authorized`, with the owner's yes: its date (not after today) and its words;
+- today (UTC) is not after its `expires`, which is at most MOST_DAYS after the yes;
+- this checkout is on the job's `branch`: a job is one machine's, and another machine's branch cannot start it.
+  Started again on its machine it resumes its games by their names; it starts no others;
+- the folders a game is made of and played with, and this file (SOURCES), are in this checkout exactly those of
+  the job's commit, as git sees it, with nothing changed and nothing new in them;
 - the built ROM has the job's sha1;
-- every setting has a name and a value this file knows (RULES), the settings that decide what a game costs are all
-  there (REQUIRED), and types x tempers x starters is the number of games the job was authorized for.
+- every setting has a name and a value this file knows (RULES), with no type, temper or starter twice, the settings
+  that decide what a game costs are all there (REQUIRED), and types x tempers x starters is the number of games the
+  job was authorized for.
 
-Only the orchestrator writes that file (`scheduler.py authorize`, on the owner's word) and pushes it to `dev`.
+By rule only the orchestrator writes that list, on the owner's word (a word of `scheduler.py` for it comes with the
+queue), and pushes it to `dev`. Whoever can push to `dev` can write a job: that is what GitHub's branch rules are
+for, and they are the owner's setting (decision D3).
 
-What this is not: a lock. A session with a shell can still start `playthrough.py` by hand, or point `origin` at a
-repository of its own. Those need commands that are not allowed unasked. This check closes the line that is.
+What this is, and is not. It keeps the approved line from starting players by mistake or outside a plan: with the
+scripts as they are, nothing but an authorized job starts. It is not a lock against a session that changes the
+checkout. The approved line runs whatever `fleet.sh` the checkout holds, so a session that may write files without
+a question can change that script or this one, hide a change from git, or point `origin` elsewhere. And
+`playthrough.py` and `batch.sh` still start players for whoever runs them by hand. What holds those is the
+session's permission mode and who may start sessions at all, not this file.
 """
 import datetime
 import hashlib
 import json
+import os
 import re
 import subprocess
 import sys
@@ -33,7 +43,8 @@ REPO = Path(__file__).resolve().parents[2]
 FILE = "agents/orchestrator/authorized_jobs.json"
 BRANCH = "dev"  # fixed on purpose: not an option and not read from the environment
 REF = "refs/job-auth/dev"  # where the fetched copy is kept, apart from every branch
-SOURCES = ["app", "agents/mcp", "agents/players", "agents/sim"]
+SOURCES = ["app", "agents/mcp", "agents/players", "agents/sim", "agents/orchestrator/job_auth.py"]
+MOST_DAYS = 7  # a yes is good for a week at most
 TYPES = ("NORMAL FIGHTING FLYING POISON GROUND ROCK BUG GHOST STEEL FIRE WATER GRASS ELECTRIC PSYCHIC ICE DRAGON DARK "
          "FAIRY").split()
 # The settings of a play line, in the order they are printed, each with what its value may be. No value can hold a
@@ -62,7 +73,10 @@ class No(Exception):
 
 
 def git(*command: str, timeout: int = 120) -> subprocess.CompletedProcess:
-    return subprocess.run(["git", "-C", str(REPO), *command], capture_output=True, text=True, timeout=timeout)
+    # git's settings from the environment could send the fetch elsewhere or show another index: only these are kept
+    kept = ("GIT_SSL_CAINFO", "GIT_ASKPASS", "GIT_TERMINAL_PROMPT")
+    plain = {name: value for name, value in os.environ.items() if not name.startswith("GIT_") or name in kept}
+    return subprocess.run(["git", "-C", str(REPO), *command], capture_output=True, text=True, timeout=timeout, env=plain)
 
 
 def jobs_on_dev() -> list[dict]:
@@ -79,13 +93,21 @@ def jobs_on_dev() -> list[dict]:
     try:
         jobs = json.loads(shown.stdout)["jobs"]
         assert isinstance(jobs, list) and all(isinstance(job, dict) for job in jobs)
-    except (ValueError, KeyError, TypeError, AssertionError):
+    except (ValueError, KeyError, TypeError, AssertionError, RecursionError):
         raise No(f"{FILE} on `{BRANCH}` cannot be read as a list of jobs") from None
     return jobs
 
 
 def games(settings: dict) -> int:
     return len(settings["TYPES"].split()) * len(settings["LEVELS"].split()) * len(settings["STARTERS"].split())
+
+
+def day(text) -> datetime.date | None:
+    """The date a text like 2026-12-30 names, or None."""
+    try:
+        return datetime.date.fromisoformat(text) if isinstance(text, str) and re.fullmatch(DATE, text) else None
+    except ValueError:
+        return None
 
 
 def settings_of(job: dict, today: str) -> dict:
@@ -96,12 +118,19 @@ def settings_of(job: dict, today: str) -> dict:
     if job.get("state") != "authorized":
         raise No(f"its state is {job.get('state')!r}, not 'authorized'")
     yes = job.get("owner_yes") if isinstance(job.get("owner_yes"), dict) else {}
-    if not re.fullmatch(DATE, str(yes.get("date", ""))) or not str(yes.get("words", "")).strip():
+    said, last = day(yes.get("date")), day(job.get("expires"))
+    if not said or not isinstance(yes.get("words"), str) or not yes["words"].strip():
         raise No("it has no dated yes of the owner with the words of that yes")
-    if not re.fullmatch(DATE, text("expires")):
+    if said > day(today):
+        raise No(f"its yes is dated {said}, and today is {today}")
+    if not last:
         raise No("it has no date after which it may not start")
-    if today > text("expires"):
-        raise No(f"it could start until {text('expires')}, and today is {today}")
+    if day(today) > last:
+        raise No(f"it could start until {last}, and today is {today}")
+    if (last - said).days > MOST_DAYS:
+        raise No(f"it runs {(last - said).days} days from its yes, and a yes is good for {MOST_DAYS}")
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9/_.-]{0,99}", text("branch")):
+        raise No("it does not name the branch of the machine it is for")
     if not re.fullmatch(SHA, text("commit")) or not re.fullmatch(SHA, text("rom_sha1")):
         raise No("it does not name its commit and its ROM by their full sha1")
     settings = job.get("settings")
@@ -112,6 +141,10 @@ def settings_of(job: dict, today: str) -> dict:
             raise No(f"it has a setting this check does not know: {name!r}")
         if not isinstance(value, str) or not re.fullmatch(RULES[name], value):
             raise No(f"its {name} is not a value {name} can have: {value!r}")
+    for name in ("TYPES", "LEVELS", "STARTERS"):
+        words = settings.get(name, "").split()
+        if len(set(words)) != len(words):
+            raise No(f"its {name} names one of them twice: {settings[name]!r}")
     missing = [name for name in REQUIRED if name not in settings]
     if missing:
         raise No(f"it leaves open what decides the cost of its games: {' '.join(missing)}")
@@ -123,10 +156,13 @@ def settings_of(job: dict, today: str) -> dict:
 def this_checkout(job: dict) -> None:
     """No, unless this checkout's sources and ROM are the job's."""
     commit = job["commit"]
+    branch = git("symbolic-ref", "--quiet", "--short", "HEAD").stdout.strip()
+    if branch != job["branch"]:
+        raise No(f"it is for the machine on the branch {job['branch']}, and this checkout is on {branch or 'no branch'}")
     if git("cat-file", "-e", f"{commit}^{{commit}}").returncode:
         raise No(f"this checkout does not have its commit {commit[:10]}")
     if git("diff", "--quiet", commit, "HEAD", "--", *SOURCES).returncode:
-        raise No(f"the sources here ({', '.join(SOURCES)}) are not those of its commit {commit[:10]}")
+        raise No(f"the sources here ({', '.join(SOURCES[:4])} and this check) are not those of its commit {commit[:10]}")
     changed = git("status", "--porcelain", "--untracked-files=normal", "--", *SOURCES)
     if changed.returncode or changed.stdout.strip():
         first = changed.stdout.splitlines()[0][3:] if changed.stdout.strip() else "git status failed"

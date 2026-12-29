@@ -484,7 +484,8 @@ all with 8 Badges. Only about 19 cloud sessions run at one time (the 20th start 
 played its type's seven games: each starter by Haiku at high effort as an explorer (tag `r4e`) and as a flyer (tag
 `r4f`), and one game by Sonnet at low effort (tag `r4s`; starter = the type's place in the menu modulo 3, explorer
 on even places, flyer on odd). Branches `claude/r4e-TYPE-0`, games `TYPE-average-N-TAG`. A machine's three lines
-(`fleet_machine.md`, "A machine with several start lines"):
+(`fleet_machine.md`, "A machine with several start lines"; these are the lines of that day, and they start nothing
+any more: since Dec 29 the play line is `fleet.sh play JOB=ID`, `docs/WORKFLOWS.md`, "Players"):
 `TYPES="TYPE" MODEL=haiku EFFORT=high TAG=r4e LEVELS=average STARTERS="0 1 2" J=3 TRAVEL=explorer HOLD_FIVE=0.85 HOLD_WEEK=0.80 sh agents/players/fleet.sh play`,
 the same with `TAG=r4f TRAVEL=flyer`, and
 `TYPES="TYPE" MODEL=sonnet EFFORT=low TAG=r4s LEVELS=average STARTERS="N" J=1 TRAVEL=explorer` (or `flyer`) with the same holds.
@@ -498,7 +499,8 @@ effort; their rows are in `agents/results/rounds.md`.
 
 - One cloud session a type, titled `TAG TYPE: three starters`, on its own branch `claude/TAG-TYPE` (type in lower
   case). Each follows `agents/players/fleet_machine.md` with this line (`TRAVEL=mixed` gives explorers and flyers; the
-  difficulty figure is the mean of the two):
+  difficulty figure is the mean of the two; the line of that day, which starts nothing since Dec 29: a play line is
+  now `fleet.sh play JOB=ID`):
   `TYPES="TYPE" MODEL=haiku EFFORT=high TAG=TAG LEVELS=average STARTERS="0 1 2" J=3 HOLD_FIVE=0.85 HOLD_WEEK=0.80 TRAVEL=mixed sh agents/players/fleet.sh play`
 - Its keeper pushes saved games and report files every 15 minutes, and it sends one message when its three games have
   ended (about three hours). Games wait by themselves when the plan's five-hour window is 85% used or the week 80%. A
