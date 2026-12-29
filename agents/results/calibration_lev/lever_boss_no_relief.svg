@@ -876,21 +876,21 @@
 <rect x="404" y="1218" width="34" height="22" fill="#db6769" stroke="#191919"/>
 <text x="421" y="1233.46" font-size="11" fill="#191919" text-anchor="middle">-16</text>
 <text x="100" y="1256.78" font-size="10.5" fill="#191919" text-anchor="end">All bosses</text>
-<rect x="106" y="1242" width="34" height="22" fill="#f0e4e0" stroke="#191919"/>
+<rect x="106" y="1242" width="34" height="22" fill="#f0e3e0" stroke="#191919"/>
 <text x="123" y="1257.46" font-size="11" fill="#191919" text-anchor="middle">-2</text>
 <rect x="142" y="1242" width="34" height="22" fill="#f0e8e5" stroke="#191919"/>
 <text x="159" y="1257.46" font-size="11" fill="#191919" text-anchor="middle">-1</text>
 <rect x="178" y="1242" width="34" height="22" fill="#f0e5e1" stroke="#191919"/>
 <text x="195" y="1257.46" font-size="11" fill="#191919" text-anchor="middle">-1</text>
-<rect x="219" y="1242" width="34" height="22" fill="#f0e2df" stroke="#191919"/>
+<rect x="219" y="1242" width="34" height="22" fill="#f0e2de" stroke="#191919"/>
 <text x="236" y="1257.46" font-size="11" fill="#191919" text-anchor="middle">-2</text>
-<rect x="255" y="1242" width="34" height="22" fill="#f0e1dd" stroke="#191919"/>
+<rect x="255" y="1242" width="34" height="22" fill="#f0e0dc" stroke="#191919"/>
 <text x="272" y="1257.46" font-size="11" fill="#191919" text-anchor="middle">-2</text>
-<rect x="291" y="1242" width="34" height="22" fill="#f0e4e0" stroke="#191919"/>
+<rect x="291" y="1242" width="34" height="22" fill="#f0e3e0" stroke="#191919"/>
 <text x="308" y="1257.46" font-size="11" fill="#191919" text-anchor="middle">-2</text>
 <rect x="332" y="1242" width="34" height="22" fill="#efdcd7" stroke="#191919"/>
 <text x="349" y="1257.46" font-size="11" fill="#191919" text-anchor="middle">-3</text>
-<rect x="368" y="1242" width="34" height="22" fill="#f0ded9" stroke="#191919"/>
+<rect x="368" y="1242" width="34" height="22" fill="#f0ddd9" stroke="#191919"/>
 <text x="385" y="1257.46" font-size="11" fill="#191919" text-anchor="middle">-2</text>
 <rect x="404" y="1242" width="34" height="22" fill="#f0e7e3" stroke="#191919"/>
 <text x="421" y="1257.46" font-size="11" fill="#191919" text-anchor="middle">-1</text>
@@ -1003,21 +1003,21 @@
 <rect x="404" y="1416" width="34" height="22" fill="#e1e7ec"/>
 <text x="421" y="1431.46" font-size="11" fill="#191919" text-anchor="middle">+2</text>
 <text x="100" y="1454.78" font-size="10.5" fill="#191919" text-anchor="end">Wally Mauville</text>
-<rect x="106" y="1440" width="34" height="22" fill="#f0dcd8"/>
+<rect x="106" y="1440" width="34" height="22" fill="#f0e0dc"/>
 <text x="123" y="1455.46" font-size="11" fill="#191919" text-anchor="middle">-2</text>
 <rect x="142" y="1440" width="34" height="22" fill="#f0efec"/>
 <text x="159" y="1455.46" font-size="11" fill="#191919" text-anchor="middle">0</text>
 <rect x="178" y="1440" width="34" height="22" fill="#f0efec"/>
 <text x="195" y="1455.46" font-size="11" fill="#191919" text-anchor="middle">0</text>
-<rect x="219" y="1440" width="34" height="22" fill="#dee5ec"/>
+<rect x="219" y="1440" width="34" height="22" fill="#e1e7ec"/>
 <text x="236" y="1455.46" font-size="11" fill="#191919" text-anchor="middle">+2</text>
-<rect x="255" y="1440" width="34" height="22" fill="#e7eaec"/>
+<rect x="255" y="1440" width="34" height="22" fill="#e9ebec"/>
 <text x="272" y="1455.46" font-size="11" fill="#191919" text-anchor="middle">+1</text>
 <rect x="291" y="1440" width="34" height="22" fill="#f0efec"/>
 <text x="308" y="1455.46" font-size="11" fill="#191919" text-anchor="middle">0</text>
-<rect x="332" y="1440" width="34" height="22" fill="#ccdaed" stroke="#191919"/>
-<text x="349" y="1455.46" font-size="11" fill="#191919" text-anchor="middle">+5</text>
-<rect x="368" y="1440" width="34" height="22" fill="#e7eaec"/>
+<rect x="332" y="1440" width="34" height="22" fill="#d3dfed" stroke="#191919"/>
+<text x="349" y="1455.46" font-size="11" fill="#191919" text-anchor="middle">+4</text>
+<rect x="368" y="1440" width="34" height="22" fill="#e9ebec"/>
 <text x="385" y="1455.46" font-size="11" fill="#191919" text-anchor="middle">+1</text>
 <rect x="404" y="1440" width="34" height="22" fill="#f0efec"/>
 <text x="421" y="1455.46" font-size="11" fill="#191919" text-anchor="middle">0</text>
@@ -1323,6 +1323,6 @@
 <text x="349" y="1839.46" font-size="11" fill="#191919" text-anchor="middle">0</text>
 <rect x="368" y="1824" width="34" height="22" fill="#ebecec"/>
 <text x="385" y="1839.46" font-size="11" fill="#191919" text-anchor="middle">+1</text>
-<rect x="404" y="1824" width="34" height="22" fill="#f0ebe7"/>
+<rect x="404" y="1824" width="34" height="22" fill="#f0ebe8"/>
 <text x="421" y="1839.46" font-size="11" fill="#191919" text-anchor="middle">-1</text>
 </svg>

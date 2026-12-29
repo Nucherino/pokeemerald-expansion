@@ -102,11 +102,11 @@
 <rect x="266" y="116" width="30" height="22" fill="#0a2f66"/>
 <text x="281" y="131.64" font-size="11.5" fill="#ffffff" text-anchor="middle">7</text>
 <circle cx="292.5" cy="119.5" r="1.5" fill="#ffffff"/>
-<rect x="298" y="116" width="30" height="22" fill="#0e3d7e"/>
+<rect x="298" y="116" width="30" height="22" fill="#0e3d7d"/>
 <text x="313" y="131.64" font-size="11.5" fill="#ffffff" text-anchor="middle">20</text>
 <circle cx="324.5" cy="119.5" r="1.5" fill="#ffffff"/>
-<rect x="330" y="116" width="30" height="22" fill="#0c3672"/>
-<text x="345" y="131.64" font-size="11.5" fill="#ffffff" text-anchor="middle">13</text>
+<rect x="330" y="116" width="30" height="22" fill="#0b346e"/>
+<text x="345" y="131.64" font-size="11.5" fill="#ffffff" text-anchor="middle">11</text>
 <circle cx="356.5" cy="119.5" r="1.5" fill="#ffffff"/>
 <rect x="362" y="116" width="30" height="22" fill="#519ced"/>
 <text x="377" y="131.64" font-size="11.5" fill="#191919" text-anchor="middle">60</text>
@@ -120,8 +120,8 @@
 <rect x="458" y="116" width="30" height="22" fill="#0a2f66"/>
 <text x="473" y="131.64" font-size="11.5" fill="#ffffff" text-anchor="middle">7</text>
 <circle cx="484.5" cy="119.5" r="1.5" fill="#ffffff"/>
-<rect x="490" y="116" width="30" height="22" fill="#0a2f66"/>
-<text x="505" y="131.64" font-size="11.5" fill="#ffffff" text-anchor="middle">7</text>
+<rect x="490" y="116" width="30" height="22" fill="#0a3169"/>
+<text x="505" y="131.64" font-size="11.5" fill="#ffffff" text-anchor="middle">8</text>
 <circle cx="516.5" cy="119.5" r="1.5" fill="#ffffff"/>
 <rect x="522" y="116" width="30" height="22" fill="#144e9d"/>
 <text x="537" y="131.64" font-size="11.5" fill="#ffffff" text-anchor="middle">30</text>
@@ -132,8 +132,8 @@
 <rect x="586" y="116" width="30" height="22" fill="#0b3169"/>
 <text x="601" y="131.64" font-size="11.5" fill="#ffffff" text-anchor="middle">8</text>
 <circle cx="612.5" cy="119.5" r="1.5" fill="#ffffff"/>
-<rect x="618" y="116" width="30" height="22" fill="#226dc9"/>
-<text x="633" y="131.64" font-size="11.5" fill="#ffffff" text-anchor="middle">48</text>
+<rect x="618" y="116" width="30" height="22" fill="#1e65bf"/>
+<text x="633" y="131.64" font-size="11.5" fill="#ffffff" text-anchor="middle">43</text>
 <circle cx="644.5" cy="119.5" r="1.5" fill="#ffffff"/>
 <rect x="650" y="116" width="30" height="22" fill="#1d63bb"/>
 <text x="665" y="131.64" font-size="11.5" fill="#ffffff" text-anchor="middle">42</text>
@@ -141,8 +141,8 @@
 <rect x="686" y="116" width="30" height="22" fill="#134a96"/>
 <text x="701" y="131.64" font-size="11.5" fill="#ffffff" text-anchor="middle">28</text>
 <text x="100" y="154.78" font-size="10.5" fill="#191919" text-anchor="end">Rival Rustboro</text>
-<rect x="106" y="140" width="30" height="22" fill="#73aff1"/>
-<text x="121" y="155.64" font-size="11.5" fill="#191919" text-anchor="middle">67</text>
+<rect x="106" y="140" width="30" height="22" fill="#67a8f0"/>
+<text x="121" y="155.64" font-size="11.5" fill="#191919" text-anchor="middle">64</text>
 <circle cx="132.5" cy="143.5" r="1.5" fill="#191919"/>
 <rect x="138" y="140" width="30" height="22" fill="#4995e8"/>
 <text x="153" y="155.64" font-size="11.5" fill="#191919" text-anchor="middle">58</text>
@@ -150,8 +150,8 @@
 <rect x="170" y="140" width="30" height="22" fill="#569fee"/>
 <text x="185" y="155.64" font-size="11.5" fill="#191919" text-anchor="middle">61</text>
 <circle cx="196.5" cy="143.5" r="1.5" fill="#191919"/>
-<rect x="202" y="140" width="30" height="22" fill="#519ced"/>
-<text x="217" y="155.64" font-size="11.5" fill="#191919" text-anchor="middle">60</text>
+<rect x="202" y="140" width="30" height="22" fill="#6babf0"/>
+<text x="217" y="155.64" font-size="11.5" fill="#191919" text-anchor="middle">65</text>
 <circle cx="228.5" cy="143.5" r="1.5" fill="#191919"/>
 <rect x="234" y="140" width="30" height="22" fill="#81b7f3"/>
 <text x="249" y="155.64" font-size="11.5" fill="#191919" text-anchor="middle">69</text>
@@ -159,11 +159,11 @@
 <rect x="266" y="140" width="30" height="22" fill="#9ac5f5"/>
 <text x="281" y="155.64" font-size="11.5" fill="#191919" text-anchor="middle">74</text>
 <circle cx="292.5" cy="143.5" r="1.5" fill="#191919"/>
-<rect x="298" y="140" width="30" height="22" fill="#2b77d2"/>
-<text x="313" y="155.64" font-size="11.5" fill="#ffffff" text-anchor="middle">52</text>
-<circle cx="324.5" cy="143.5" r="1.5" fill="#ffffff"/>
-<rect x="330" y="140" width="30" height="22" fill="#1757ac"/>
-<text x="345" y="155.64" font-size="11.5" fill="#ffffff" text-anchor="middle">35</text>
+<rect x="298" y="140" width="30" height="22" fill="#62a6ef"/>
+<text x="313" y="155.64" font-size="11.5" fill="#191919" text-anchor="middle">63</text>
+<circle cx="324.5" cy="143.5" r="1.5" fill="#191919"/>
+<rect x="330" y="140" width="30" height="22" fill="#1859ae"/>
+<text x="345" y="155.64" font-size="11.5" fill="#ffffff" text-anchor="middle">36</text>
 <circle cx="356.5" cy="143.5" r="1.5" fill="#ffffff"/>
 <rect x="362" y="140" width="30" height="22" fill="#85b9f3"/>
 <text x="377" y="155.64" font-size="11.5" fill="#191919" text-anchor="middle">70</text>
@@ -177,11 +177,11 @@
 <rect x="458" y="140" width="30" height="22" fill="#0e3e81"/>
 <text x="473" y="155.64" font-size="11.5" fill="#ffffff" text-anchor="middle">21</text>
 <circle cx="484.5" cy="143.5" r="1.5" fill="#ffffff"/>
-<rect x="490" y="140" width="30" height="22" fill="#1551a2"/>
-<text x="505" y="155.64" font-size="11.5" fill="#ffffff" text-anchor="middle">32</text>
+<rect x="490" y="140" width="30" height="22" fill="#144e9c"/>
+<text x="505" y="155.64" font-size="11.5" fill="#ffffff" text-anchor="middle">30</text>
 <circle cx="516.5" cy="143.5" r="1.5" fill="#ffffff"/>
-<rect x="522" y="140" width="30" height="22" fill="#73aff1"/>
-<text x="537" y="155.64" font-size="11.5" fill="#191919" text-anchor="middle">67</text>
+<rect x="522" y="140" width="30" height="22" fill="#5ea3ee"/>
+<text x="537" y="155.64" font-size="11.5" fill="#191919" text-anchor="middle">62</text>
 <circle cx="548.5" cy="143.5" r="1.5" fill="#191919"/>
 <rect x="554" y="140" width="30" height="22" fill="#144e9d"/>
 <text x="569" y="155.64" font-size="11.5" fill="#ffffff" text-anchor="middle">30</text>
@@ -195,8 +195,8 @@
 <rect x="650" y="140" width="30" height="22" fill="#1c62ba"/>
 <text x="665" y="155.64" font-size="11.5" fill="#ffffff" text-anchor="middle">42</text>
 <circle cx="676.5" cy="143.5" r="1.5" fill="#ffffff"/>
-<rect x="686" y="140" width="30" height="22" fill="#3481d9"/>
-<text x="701" y="155.64" font-size="11.5" fill="#191919" text-anchor="middle">54</text>
+<rect x="686" y="140" width="30" height="22" fill="#327fd8"/>
+<text x="701" y="155.64" font-size="11.5" fill="#191919" text-anchor="middle">53</text>
 <text x="100" y="178.78" font-size="10.5" fill="#191919" text-anchor="end">Brawly</text>
 <rect x="106" y="164" width="30" height="22" fill="#092c60"/>
 <text x="121" y="179.64" font-size="11.5" fill="#ffffff" text-anchor="middle">3</text>
@@ -402,7 +402,7 @@
 <rect x="426" y="236" width="30" height="22" fill="#226eca"/>
 <text x="441" y="251.64" font-size="11.5" fill="#ffffff" text-anchor="middle">48</text>
 <circle cx="452.5" cy="239.5" r="1.5" fill="#ffffff"/>
-<rect x="458" y="236" width="30" height="22" fill="#0a2d63"/>
+<rect x="458" y="236" width="30" height="22" fill="#092d62"/>
 <text x="473" y="251.64" font-size="11.5" fill="#ffffff" text-anchor="middle">5</text>
 <circle cx="484.5" cy="239.5" r="1.5" fill="#ffffff"/>
 <rect x="490" y="236" width="30" height="22" fill="#438fe3"/>
@@ -414,11 +414,11 @@
 <rect x="554" y="236" width="30" height="22" fill="#1e65be"/>
 <text x="569" y="251.64" font-size="11.5" fill="#ffffff" text-anchor="middle">43</text>
 <circle cx="580.5" cy="239.5" r="1.5" fill="#ffffff"/>
-<rect x="586" y="236" width="30" height="22" fill="#0b326c"/>
-<text x="601" y="251.64" font-size="11.5" fill="#ffffff" text-anchor="middle">10</text>
+<rect x="586" y="236" width="30" height="22" fill="#0b336e"/>
+<text x="601" y="251.64" font-size="11.5" fill="#ffffff" text-anchor="middle">11</text>
 <circle cx="612.5" cy="239.5" r="1.5" fill="#ffffff"/>
-<rect x="618" y="236" width="30" height="22" fill="#519ced"/>
-<text x="633" y="251.64" font-size="11.5" fill="#191919" text-anchor="middle">60</text>
+<rect x="618" y="236" width="30" height="22" fill="#579fee"/>
+<text x="633" y="251.64" font-size="11.5" fill="#191919" text-anchor="middle">61</text>
 <circle cx="644.5" cy="239.5" r="1.5" fill="#191919"/>
 <rect x="650" y="236" width="30" height="22" fill="#144f9e"/>
 <text x="665" y="251.64" font-size="11.5" fill="#ffffff" text-anchor="middle">30</text>
@@ -426,17 +426,17 @@
 <rect x="686" y="236" width="30" height="22" fill="#216cc8"/>
 <text x="701" y="251.64" font-size="11.5" fill="#ffffff" text-anchor="middle">48</text>
 <text x="100" y="274.78" font-size="10.5" fill="#191919" text-anchor="end">Flannery</text>
-<rect x="106" y="260" width="30" height="22" fill="#cee3fa"/>
-<text x="121" y="275.64" font-size="11.5" fill="#191919" text-anchor="middle">83</text>
+<rect x="106" y="260" width="30" height="22" fill="#d7e8fb"/>
+<text x="121" y="275.64" font-size="11.5" fill="#191919" text-anchor="middle">84</text>
 <circle cx="132.5" cy="263.5" r="1.5" fill="#191919"/>
 <rect x="138" y="260" width="30" height="22" fill="#aed0f7"/>
 <text x="153" y="275.64" font-size="11.5" fill="#191919" text-anchor="middle">78</text>
 <circle cx="164.5" cy="263.5" r="1.5" fill="#191919"/>
-<rect x="170" y="260" width="30" height="22" fill="#9dc7f6"/>
-<text x="185" y="275.64" font-size="11.5" fill="#191919" text-anchor="middle">75</text>
+<rect x="170" y="260" width="30" height="22" fill="#89bcf4"/>
+<text x="185" y="275.64" font-size="11.5" fill="#191919" text-anchor="middle">71</text>
 <circle cx="196.5" cy="263.5" r="1.5" fill="#191919"/>
-<rect x="202" y="260" width="30" height="22" fill="#0d3a78"/>
-<text x="217" y="275.64" font-size="11.5" fill="#ffffff" text-anchor="middle">17</text>
+<rect x="202" y="260" width="30" height="22" fill="#0e3c7c"/>
+<text x="217" y="275.64" font-size="11.5" fill="#ffffff" text-anchor="middle">19</text>
 <circle cx="228.5" cy="263.5" r="1.5" fill="#ffffff"/>
 <rect x="234" y="260" width="30" height="22" fill="#e9f2fd" stroke="#dcdcdc"/>
 <text x="249" y="275.64" font-size="11.5" fill="#191919" text-anchor="middle">87</text>
@@ -444,8 +444,8 @@
 <rect x="266" y="260" width="30" height="22" fill="#2e7bd5"/>
 <text x="281" y="275.64" font-size="11.5" fill="#ffffff" text-anchor="middle">52</text>
 <circle cx="292.5" cy="263.5" r="1.5" fill="#ffffff"/>
-<rect x="298" y="260" width="30" height="22" fill="#c2dcf9"/>
-<text x="313" y="275.64" font-size="11.5" fill="#191919" text-anchor="middle">82</text>
+<rect x="298" y="260" width="30" height="22" fill="#accff7"/>
+<text x="313" y="275.64" font-size="11.5" fill="#191919" text-anchor="middle">78</text>
 <circle cx="324.5" cy="263.5" r="1.5" fill="#191919"/>
 <rect x="330" y="260" width="30" height="22" fill="#daeafc" stroke="#dcdcdc"/>
 <text x="345" y="275.64" font-size="11.5" fill="#191919" text-anchor="middle">85</text>
@@ -459,8 +459,8 @@
 <rect x="426" y="260" width="30" height="22" fill="#4893e7"/>
 <text x="441" y="275.64" font-size="11.5" fill="#191919" text-anchor="middle">58</text>
 <circle cx="452.5" cy="263.5" r="1.5" fill="#191919"/>
-<rect x="458" y="260" width="30" height="22" fill="#134b98"/>
-<text x="473" y="275.64" font-size="11.5" fill="#ffffff" text-anchor="middle">28</text>
+<rect x="458" y="260" width="30" height="22" fill="#124892"/>
+<text x="473" y="275.64" font-size="11.5" fill="#ffffff" text-anchor="middle">27</text>
 <circle cx="484.5" cy="263.5" r="1.5" fill="#ffffff"/>
 <rect x="490" y="260" width="30" height="22" fill="#68a9f0"/>
 <text x="505" y="275.64" font-size="11.5" fill="#191919" text-anchor="middle">64</text>
@@ -477,8 +477,8 @@
 <rect x="618" y="260" width="30" height="22" fill="#59a1ee"/>
 <text x="633" y="275.64" font-size="11.5" fill="#191919" text-anchor="middle">62</text>
 <circle cx="644.5" cy="263.5" r="1.5" fill="#191919"/>
-<rect x="650" y="260" width="30" height="22" fill="#1e65be"/>
-<text x="665" y="275.64" font-size="11.5" fill="#ffffff" text-anchor="middle">43</text>
+<rect x="650" y="260" width="30" height="22" fill="#1e66bf"/>
+<text x="665" y="275.64" font-size="11.5" fill="#ffffff" text-anchor="middle">44</text>
 <circle cx="676.5" cy="263.5" r="1.5" fill="#ffffff"/>
 <rect x="686" y="260" width="30" height="22" fill="#529ded"/>
 <text x="701" y="275.64" font-size="11.5" fill="#191919" text-anchor="middle">60</text>
@@ -487,31 +487,27 @@
 <text x="121" y="299.64" font-size="11.5" fill="#ffffff" text-anchor="middle">45</text>
 <circle cx="132.5" cy="287.5" r="1.5" fill="#ffffff"/>
 <rect x="138" y="284" width="30" height="22" fill="#ffffff" stroke="#dcdcdc"/>
-<text x="153" y="299.64" font-size="11.5" fill="#191919" text-anchor="middle">90</text>
-<circle cx="164.5" cy="287.5" r="1.5" fill="#191919"/>
+<text x="153" y="299.64" font-size="11.5" fill="#191919" text-anchor="middle">91</text>
 <rect x="170" y="284" width="30" height="22" fill="#67a8f0"/>
 <text x="185" y="299.64" font-size="11.5" fill="#191919" text-anchor="middle">64</text>
 <circle cx="196.5" cy="287.5" r="1.5" fill="#191919"/>
 <rect x="202" y="284" width="30" height="22" fill="#1e66bf"/>
 <text x="217" y="299.64" font-size="11.5" fill="#ffffff" text-anchor="middle">44</text>
 <circle cx="228.5" cy="287.5" r="1.5" fill="#ffffff"/>
-<rect x="234" y="284" width="30" height="22" fill="#6dacf0"/>
-<text x="249" y="299.64" font-size="11.5" fill="#191919" text-anchor="middle">66</text>
-<circle cx="260.5" cy="287.5" r="1.5" fill="#191919"/>
-<rect x="266" y="284" width="30" height="22" fill="#98c4f5"/>
+<rect x="234" y="284" width="30" height="22" fill="#6cabf0"/>
+<text x="249" y="299.64" font-size="11.5" fill="#191919" text-anchor="middle">65</text>
+<rect x="266" y="284" width="30" height="22" fill="#96c3f5"/>
 <text x="281" y="299.64" font-size="11.5" fill="#191919" text-anchor="middle">74</text>
-<circle cx="292.5" cy="287.5" r="1.5" fill="#191919"/>
 <rect x="298" y="284" width="30" height="22" fill="#226eca"/>
 <text x="313" y="299.64" font-size="11.5" fill="#ffffff" text-anchor="middle">48</text>
 <circle cx="324.5" cy="287.5" r="1.5" fill="#ffffff"/>
-<rect x="330" y="284" width="30" height="22" fill="#0e3d7e"/>
-<text x="345" y="299.64" font-size="11.5" fill="#ffffff" text-anchor="middle">20</text>
+<rect x="330" y="284" width="30" height="22" fill="#0f3f82"/>
+<text x="345" y="299.64" font-size="11.5" fill="#ffffff" text-anchor="middle">21</text>
 <circle cx="356.5" cy="287.5" r="1.5" fill="#ffffff"/>
-<rect x="362" y="284" width="30" height="22" fill="#edf4fd" stroke="#dcdcdc"/>
-<text x="377" y="299.64" font-size="11.5" fill="#191919" text-anchor="middle">88</text>
-<circle cx="388.5" cy="287.5" r="1.5" fill="#191919"/>
-<rect x="394" y="284" width="30" height="22" fill="#104388"/>
-<text x="409" y="299.64" font-size="11.5" fill="#ffffff" text-anchor="middle">23</text>
+<rect x="362" y="284" width="30" height="22" fill="#ebf3fd" stroke="#dcdcdc"/>
+<text x="377" y="299.64" font-size="11.5" fill="#191919" text-anchor="middle">87</text>
+<rect x="394" y="284" width="30" height="22" fill="#10448a"/>
+<text x="409" y="299.64" font-size="11.5" fill="#ffffff" text-anchor="middle">24</text>
 <circle cx="420.5" cy="287.5" r="1.5" fill="#ffffff"/>
 <rect x="426" y="284" width="30" height="22" fill="#2f7cd6"/>
 <text x="441" y="299.64" font-size="11.5" fill="#ffffff" text-anchor="middle">53</text>
@@ -653,8 +649,8 @@
 <rect x="686" y="332" width="30" height="22" fill="#c3dcf9"/>
 <text x="701" y="347.64" font-size="11.5" fill="#191919" text-anchor="middle">82</text>
 <text x="100" y="370.78" font-size="10.5" fill="#191919" text-anchor="end">Rival Lilycove</text>
-<rect x="106" y="356" width="30" height="22" fill="#226dc9"/>
-<text x="121" y="371.64" font-size="11.5" fill="#ffffff" text-anchor="middle">48</text>
+<rect x="106" y="356" width="30" height="22" fill="#1d64bd"/>
+<text x="121" y="371.64" font-size="11.5" fill="#ffffff" text-anchor="middle">43</text>
 <circle cx="132.5" cy="359.5" r="1.5" fill="#ffffff"/>
 <rect x="138" y="356" width="30" height="22" fill="#185ab0"/>
 <text x="153" y="371.64" font-size="11.5" fill="#ffffff" text-anchor="middle">37</text>
@@ -662,8 +658,8 @@
 <rect x="170" y="356" width="30" height="22" fill="#1551a2"/>
 <text x="185" y="371.64" font-size="11.5" fill="#ffffff" text-anchor="middle">32</text>
 <circle cx="196.5" cy="359.5" r="1.5" fill="#ffffff"/>
-<rect x="202" y="356" width="30" height="22" fill="#62a6ef"/>
-<text x="217" y="371.64" font-size="11.5" fill="#191919" text-anchor="middle">63</text>
+<rect x="202" y="356" width="30" height="22" fill="#5ba2ee"/>
+<text x="217" y="371.64" font-size="11.5" fill="#191919" text-anchor="middle">62</text>
 <circle cx="228.5" cy="359.5" r="1.5" fill="#191919"/>
 <rect x="234" y="356" width="30" height="22" fill="#1551a2"/>
 <text x="249" y="371.64" font-size="11.5" fill="#ffffff" text-anchor="middle">32</text>
@@ -692,7 +688,7 @@
 <rect x="490" y="356" width="30" height="22" fill="#11478f"/>
 <text x="505" y="371.64" font-size="11.5" fill="#ffffff" text-anchor="middle">26</text>
 <circle cx="516.5" cy="359.5" r="1.5" fill="#ffffff"/>
-<rect x="522" y="356" width="30" height="22" fill="#7bb4f2"/>
+<rect x="522" y="356" width="30" height="22" fill="#79b3f2"/>
 <text x="537" y="371.64" font-size="11.5" fill="#191919" text-anchor="middle">68</text>
 <circle cx="548.5" cy="359.5" r="1.5" fill="#191919"/>
 <rect x="554" y="356" width="30" height="22" fill="#0f3f81"/>
@@ -824,8 +820,8 @@
 <rect x="686" y="404" width="30" height="22" fill="#89bcf4"/>
 <text x="701" y="419.64" font-size="11.5" fill="#191919" text-anchor="middle">71</text>
 <text x="100" y="442.78" font-size="10.5" fill="#191919" text-anchor="end">Wally Victory Road</text>
-<rect x="106" y="428" width="30" height="22" fill="#4995e8"/>
-<text x="121" y="443.64" font-size="11.5" fill="#191919" text-anchor="middle">58</text>
+<rect x="106" y="428" width="30" height="22" fill="#3f8ae0"/>
+<text x="121" y="443.64" font-size="11.5" fill="#191919" text-anchor="middle">56</text>
 <circle cx="132.5" cy="431.5" r="1.5" fill="#191919"/>
 <rect x="138" y="428" width="30" height="22" fill="#ffffff" stroke="#dcdcdc"/>
 <text x="153" y="443.64" font-size="11.5" fill="#191919" text-anchor="middle">93</text>
@@ -838,8 +834,8 @@
 <rect x="234" y="428" width="30" height="22" fill="#b6d5f8"/>
 <text x="249" y="443.64" font-size="11.5" fill="#191919" text-anchor="middle">80</text>
 <circle cx="260.5" cy="431.5" r="1.5" fill="#191919"/>
-<rect x="266" y="428" width="30" height="22" fill="#cee3fa"/>
-<text x="281" y="443.64" font-size="11.5" fill="#191919" text-anchor="middle">83</text>
+<rect x="266" y="428" width="30" height="22" fill="#86baf3"/>
+<text x="281" y="443.64" font-size="11.5" fill="#191919" text-anchor="middle">70</text>
 <circle cx="292.5" cy="431.5" r="1.5" fill="#191919"/>
 <rect x="298" y="428" width="30" height="22" fill="#ffffff" stroke="#dcdcdc"/>
 <text x="313" y="443.64" font-size="11.5" fill="#191919" text-anchor="middle">93</text>
@@ -847,24 +843,24 @@
 <rect x="330" y="428" width="30" height="22" fill="#ffffff" stroke="#dcdcdc"/>
 <text x="345" y="443.64" font-size="11.5" fill="#191919" text-anchor="middle">90</text>
 <circle cx="356.5" cy="431.5" r="1.5" fill="#191919"/>
-<rect x="362" y="428" width="30" height="22" fill="#134b98"/>
-<text x="377" y="443.64" font-size="11.5" fill="#ffffff" text-anchor="middle">28</text>
+<rect x="362" y="428" width="30" height="22" fill="#1757ac"/>
+<text x="377" y="443.64" font-size="11.5" fill="#ffffff" text-anchor="middle">35</text>
 <circle cx="388.5" cy="431.5" r="1.5" fill="#ffffff"/>
 <rect x="394" y="428" width="30" height="22" fill="#1859af"/>
 <text x="409" y="443.64" font-size="11.5" fill="#ffffff" text-anchor="middle">36</text>
-<rect x="426" y="428" width="30" height="22" fill="#59a1ee"/>
-<text x="441" y="443.64" font-size="11.5" fill="#191919" text-anchor="middle">62</text>
+<rect x="426" y="428" width="30" height="22" fill="#3c88df"/>
+<text x="441" y="443.64" font-size="11.5" fill="#191919" text-anchor="middle">56</text>
 <circle cx="452.5" cy="431.5" r="1.5" fill="#191919"/>
-<rect x="458" y="428" width="30" height="22" fill="#104388"/>
-<text x="473" y="443.64" font-size="11.5" fill="#ffffff" text-anchor="middle">23</text>
+<rect x="458" y="428" width="30" height="22" fill="#1655a9"/>
+<text x="473" y="443.64" font-size="11.5" fill="#ffffff" text-anchor="middle">34</text>
 <circle cx="484.5" cy="431.5" r="1.5" fill="#ffffff"/>
-<rect x="490" y="428" width="30" height="22" fill="#1551a2"/>
-<text x="505" y="443.64" font-size="11.5" fill="#ffffff" text-anchor="middle">32</text>
+<rect x="490" y="428" width="30" height="22" fill="#1e65bf"/>
+<text x="505" y="443.64" font-size="11.5" fill="#ffffff" text-anchor="middle">43</text>
 <circle cx="516.5" cy="431.5" r="1.5" fill="#ffffff"/>
-<rect x="522" y="428" width="30" height="22" fill="#59a1ee"/>
-<text x="537" y="443.64" font-size="11.5" fill="#191919" text-anchor="middle">62</text>
-<circle cx="548.5" cy="431.5" r="1.5" fill="#191919"/>
-<rect x="554" y="428" width="30" height="22" fill="#8cbef4"/>
+<rect x="522" y="428" width="30" height="22" fill="#2673cf"/>
+<text x="537" y="443.64" font-size="11.5" fill="#ffffff" text-anchor="middle">51</text>
+<circle cx="548.5" cy="431.5" r="1.5" fill="#ffffff"/>
+<rect x="554" y="428" width="30" height="22" fill="#8cbdf4"/>
 <text x="569" y="443.64" font-size="11.5" fill="#191919" text-anchor="middle">72</text>
 <circle cx="580.5" cy="431.5" r="1.5" fill="#191919"/>
 <rect x="586" y="428" width="30" height="22" fill="#ffffff" stroke="#dcdcdc"/>
@@ -873,9 +869,9 @@
 <rect x="618" y="428" width="30" height="22" fill="#aed0f7"/>
 <text x="633" y="443.64" font-size="11.5" fill="#191919" text-anchor="middle">78</text>
 <circle cx="644.5" cy="431.5" r="1.5" fill="#191919"/>
-<rect x="650" y="428" width="30" height="22" fill="#2370cd"/>
-<text x="665" y="443.64" font-size="11.5" fill="#ffffff" text-anchor="middle">50</text>
-<circle cx="676.5" cy="431.5" r="1.5" fill="#ffffff"/>
+<rect x="650" y="428" width="30" height="22" fill="#63a6ef"/>
+<text x="665" y="443.64" font-size="11.5" fill="#191919" text-anchor="middle">64</text>
+<circle cx="676.5" cy="431.5" r="1.5" fill="#191919"/>
 <rect x="686" y="428" width="30" height="22" fill="#6aaaf0"/>
 <text x="701" y="443.64" font-size="11.5" fill="#191919" text-anchor="middle">65</text>
 <text x="100" y="466.78" font-size="10.5" fill="#191919" text-anchor="end">Rival Ever Grande</text>
@@ -897,32 +893,32 @@
 <rect x="266" y="452" width="30" height="22" fill="#144e9d"/>
 <text x="281" y="467.64" font-size="11.5" fill="#ffffff" text-anchor="middle">30</text>
 <circle cx="292.5" cy="455.5" r="1.5" fill="#ffffff"/>
-<rect x="298" y="452" width="30" height="22" fill="#1757ac"/>
-<text x="313" y="467.64" font-size="11.5" fill="#ffffff" text-anchor="middle">35</text>
+<rect x="298" y="452" width="30" height="22" fill="#2069c4"/>
+<text x="313" y="467.64" font-size="11.5" fill="#ffffff" text-anchor="middle">46</text>
 <circle cx="324.5" cy="455.5" r="1.5" fill="#ffffff"/>
 <rect x="330" y="452" width="30" height="22" fill="#1f68c2"/>
 <text x="345" y="467.64" font-size="11.5" fill="#ffffff" text-anchor="middle">45</text>
 <circle cx="356.5" cy="455.5" r="1.5" fill="#ffffff"/>
-<rect x="362" y="452" width="30" height="22" fill="#0e3b7b"/>
-<text x="377" y="467.64" font-size="11.5" fill="#ffffff" text-anchor="middle">18</text>
+<rect x="362" y="452" width="30" height="22" fill="#0f4184"/>
+<text x="377" y="467.64" font-size="11.5" fill="#ffffff" text-anchor="middle">22</text>
 <circle cx="388.5" cy="455.5" r="1.5" fill="#ffffff"/>
 <rect x="394" y="452" width="30" height="22" fill="#144e9d"/>
 <text x="409" y="467.64" font-size="11.5" fill="#ffffff" text-anchor="middle">30</text>
 <circle cx="420.5" cy="455.5" r="1.5" fill="#ffffff"/>
-<rect x="426" y="452" width="30" height="22" fill="#0f4083"/>
-<text x="441" y="467.64" font-size="11.5" fill="#ffffff" text-anchor="middle">22</text>
+<rect x="426" y="452" width="30" height="22" fill="#0f3f82"/>
+<text x="441" y="467.64" font-size="11.5" fill="#ffffff" text-anchor="middle">21</text>
 <circle cx="452.5" cy="455.5" r="1.5" fill="#ffffff"/>
-<rect x="458" y="452" width="30" height="22" fill="#0c3672"/>
-<text x="473" y="467.64" font-size="11.5" fill="#ffffff" text-anchor="middle">13</text>
+<rect x="458" y="452" width="30" height="22" fill="#0e3b7b"/>
+<text x="473" y="467.64" font-size="11.5" fill="#ffffff" text-anchor="middle">18</text>
 <circle cx="484.5" cy="455.5" r="1.5" fill="#ffffff"/>
-<rect x="490" y="452" width="30" height="22" fill="#134b98"/>
-<text x="505" y="467.64" font-size="11.5" fill="#ffffff" text-anchor="middle">28</text>
+<rect x="490" y="452" width="30" height="22" fill="#0f4184"/>
+<text x="505" y="467.64" font-size="11.5" fill="#ffffff" text-anchor="middle">22</text>
 <circle cx="516.5" cy="455.5" r="1.5" fill="#ffffff"/>
 <rect x="522" y="452" width="30" height="22" fill="#1f68c2"/>
 <text x="537" y="467.64" font-size="11.5" fill="#ffffff" text-anchor="middle">45</text>
 <circle cx="548.5" cy="455.5" r="1.5" fill="#ffffff"/>
-<rect x="554" y="452" width="30" height="22" fill="#134b98"/>
-<text x="569" y="467.64" font-size="11.5" fill="#ffffff" text-anchor="middle">28</text>
+<rect x="554" y="452" width="30" height="22" fill="#1859af"/>
+<text x="569" y="467.64" font-size="11.5" fill="#ffffff" text-anchor="middle">36</text>
 <circle cx="580.5" cy="455.5" r="1.5" fill="#ffffff"/>
 <rect x="586" y="452" width="30" height="22" fill="#59a1ee"/>
 <text x="601" y="467.64" font-size="11.5" fill="#191919" text-anchor="middle">62</text>
@@ -939,11 +935,11 @@
 <rect x="106" y="476" width="30" height="22" fill="#b6d5f8"/>
 <text x="121" y="491.64" font-size="11.5" fill="#191919" text-anchor="middle">80</text>
 <circle cx="132.5" cy="479.5" r="1.5" fill="#191919"/>
-<rect x="138" y="476" width="30" height="22" fill="#e7f1fd" stroke="#dcdcdc"/>
-<text x="153" y="491.64" font-size="11.5" fill="#191919" text-anchor="middle">87</text>
+<rect x="138" y="476" width="30" height="22" fill="#f1f7fe" stroke="#dcdcdc"/>
+<text x="153" y="491.64" font-size="11.5" fill="#191919" text-anchor="middle">88</text>
 <circle cx="164.5" cy="479.5" r="1.5" fill="#191919"/>
-<rect x="170" y="476" width="30" height="22" fill="#e7f1fd" stroke="#dcdcdc"/>
-<text x="185" y="491.64" font-size="11.5" fill="#191919" text-anchor="middle">87</text>
+<rect x="170" y="476" width="30" height="22" fill="#f5fafe" stroke="#dcdcdc"/>
+<text x="185" y="491.64" font-size="11.5" fill="#191919" text-anchor="middle">89</text>
 <circle cx="196.5" cy="479.5" r="1.5" fill="#191919"/>
 <rect x="202" y="476" width="30" height="22" fill="#8cbef4"/>
 <text x="217" y="491.64" font-size="11.5" fill="#191919" text-anchor="middle">72</text>
@@ -958,8 +954,8 @@
 <circle cx="324.5" cy="479.5" r="1.5" fill="#191919"/>
 <rect x="330" y="476" width="30" height="22" fill="#1550a0"/>
 <text x="345" y="491.64" font-size="11.5" fill="#ffffff" text-anchor="middle">31</text>
-<rect x="362" y="476" width="30" height="22" fill="#9dc7f6"/>
-<text x="377" y="491.64" font-size="11.5" fill="#191919" text-anchor="middle">75</text>
+<rect x="362" y="476" width="30" height="22" fill="#afd1f7"/>
+<text x="377" y="491.64" font-size="11.5" fill="#191919" text-anchor="middle">79</text>
 <circle cx="388.5" cy="479.5" r="1.5" fill="#191919"/>
 <rect x="394" y="476" width="30" height="22" fill="#aed0f7"/>
 <text x="409" y="491.64" font-size="11.5" fill="#191919" text-anchor="middle">78</text>
@@ -978,14 +974,14 @@
 <rect x="554" y="476" width="30" height="22" fill="#73aff1"/>
 <text x="569" y="491.64" font-size="11.5" fill="#191919" text-anchor="middle">67</text>
 <circle cx="580.5" cy="479.5" r="1.5" fill="#191919"/>
-<rect x="586" y="476" width="30" height="22" fill="#daeafc" stroke="#dcdcdc"/>
-<text x="601" y="491.64" font-size="11.5" fill="#191919" text-anchor="middle">85</text>
+<rect x="586" y="476" width="30" height="22" fill="#e8f2fd" stroke="#dcdcdc"/>
+<text x="601" y="491.64" font-size="11.5" fill="#191919" text-anchor="middle">87</text>
 <circle cx="612.5" cy="479.5" r="1.5" fill="#191919"/>
 <rect x="618" y="476" width="30" height="22" fill="#73aff1"/>
 <text x="633" y="491.64" font-size="11.5" fill="#191919" text-anchor="middle">67</text>
 <circle cx="644.5" cy="479.5" r="1.5" fill="#191919"/>
-<rect x="650" y="476" width="30" height="22" fill="#95c2f5"/>
-<text x="665" y="491.64" font-size="11.5" fill="#191919" text-anchor="middle">73</text>
+<rect x="650" y="476" width="30" height="22" fill="#82b8f3"/>
+<text x="665" y="491.64" font-size="11.5" fill="#191919" text-anchor="middle">70</text>
 <circle cx="676.5" cy="479.5" r="1.5" fill="#191919"/>
 <rect x="686" y="476" width="30" height="22" fill="#81b7f3"/>
 <text x="701" y="491.64" font-size="11.5" fill="#191919" text-anchor="middle">69</text>
@@ -1006,8 +1002,8 @@
 <rect x="266" y="500" width="30" height="22" fill="#ffffff" stroke="#dcdcdc"/>
 <text x="281" y="515.64" font-size="11.5" fill="#191919" text-anchor="middle">97</text>
 <circle cx="292.5" cy="503.5" r="1.5" fill="#191919"/>
-<rect x="298" y="500" width="30" height="22" fill="#59a1ee"/>
-<text x="313" y="515.64" font-size="11.5" fill="#191919" text-anchor="middle">62</text>
+<rect x="298" y="500" width="30" height="22" fill="#4792e6"/>
+<text x="313" y="515.64" font-size="11.5" fill="#191919" text-anchor="middle">58</text>
 <circle cx="324.5" cy="503.5" r="1.5" fill="#191919"/>
 <rect x="330" y="500" width="30" height="22" fill="#ffffff" stroke="#dcdcdc"/>
 <text x="345" y="515.64" font-size="11.5" fill="#191919" text-anchor="middle">93</text>
@@ -1027,8 +1023,8 @@
 <rect x="490" y="500" width="30" height="22" fill="#ffffff" stroke="#dcdcdc"/>
 <text x="505" y="515.64" font-size="11.5" fill="#191919" text-anchor="middle">90</text>
 <circle cx="516.5" cy="503.5" r="1.5" fill="#191919"/>
-<rect x="522" y="500" width="30" height="22" fill="#1551a2"/>
-<text x="537" y="515.64" font-size="11.5" fill="#ffffff" text-anchor="middle">32</text>
+<rect x="522" y="500" width="30" height="22" fill="#144e9c"/>
+<text x="537" y="515.64" font-size="11.5" fill="#ffffff" text-anchor="middle">30</text>
 <circle cx="548.5" cy="503.5" r="1.5" fill="#ffffff"/>
 <rect x="554" y="500" width="30" height="22" fill="#ffffff" stroke="#dcdcdc"/>
 <text x="569" y="515.64" font-size="11.5" fill="#191919" text-anchor="middle">97</text>
@@ -1102,8 +1098,8 @@
 <rect x="686" y="524" width="30" height="22" fill="#e1eefc" stroke="#dcdcdc"/>
 <text x="701" y="539.64" font-size="11.5" fill="#191919" text-anchor="middle">86</text>
 <text x="100" y="562.78" font-size="10.5" fill="#191919" text-anchor="end">Drake</text>
-<rect x="106" y="548" width="30" height="22" fill="#c6defa"/>
-<text x="121" y="563.64" font-size="11.5" fill="#191919" text-anchor="middle">82</text>
+<rect x="106" y="548" width="30" height="22" fill="#e9f2fd" stroke="#dcdcdc"/>
+<text x="121" y="563.64" font-size="11.5" fill="#191919" text-anchor="middle">87</text>
 <circle cx="132.5" cy="551.5" r="1.5" fill="#191919"/>
 <rect x="138" y="548" width="30" height="22" fill="#70aef1"/>
 <text x="153" y="563.64" font-size="11.5" fill="#191919" text-anchor="middle">66</text>
@@ -1114,14 +1110,14 @@
 <rect x="202" y="548" width="30" height="22" fill="#0e3c7c"/>
 <text x="217" y="563.64" font-size="11.5" fill="#ffffff" text-anchor="middle">19</text>
 <circle cx="228.5" cy="551.5" r="1.5" fill="#ffffff"/>
-<rect x="234" y="548" width="30" height="22" fill="#62a6ef"/>
-<text x="249" y="563.64" font-size="11.5" fill="#191919" text-anchor="middle">63</text>
+<rect x="234" y="548" width="30" height="22" fill="#65a8ef"/>
+<text x="249" y="563.64" font-size="11.5" fill="#191919" text-anchor="middle">64</text>
 <circle cx="260.5" cy="551.5" r="1.5" fill="#191919"/>
 <rect x="266" y="548" width="30" height="22" fill="#ffffff" stroke="#dcdcdc"/>
 <text x="281" y="563.64" font-size="11.5" fill="#191919" text-anchor="middle">100</text>
 <circle cx="292.5" cy="551.5" r="1.5" fill="#191919"/>
-<rect x="298" y="548" width="30" height="22" fill="#59a1ee"/>
-<text x="313" y="563.64" font-size="11.5" fill="#191919" text-anchor="middle">62</text>
+<rect x="298" y="548" width="30" height="22" fill="#6dacf0"/>
+<text x="313" y="563.64" font-size="11.5" fill="#191919" text-anchor="middle">66</text>
 <circle cx="324.5" cy="551.5" r="1.5" fill="#191919"/>
 <rect x="330" y="548" width="30" height="22" fill="#f3f8fe" stroke="#dcdcdc"/>
 <text x="345" y="563.64" font-size="11.5" fill="#191919" text-anchor="middle">88</text>
@@ -1129,8 +1125,8 @@
 <rect x="362" y="548" width="30" height="22" fill="#ffffff" stroke="#dcdcdc"/>
 <text x="377" y="563.64" font-size="11.5" fill="#191919" text-anchor="middle">100</text>
 <circle cx="388.5" cy="551.5" r="1.5" fill="#191919"/>
-<rect x="394" y="548" width="30" height="22" fill="#2774d0"/>
-<text x="409" y="563.64" font-size="11.5" fill="#ffffff" text-anchor="middle">51</text>
+<rect x="394" y="548" width="30" height="22" fill="#2c79d3"/>
+<text x="409" y="563.64" font-size="11.5" fill="#ffffff" text-anchor="middle">52</text>
 <circle cx="420.5" cy="551.5" r="1.5" fill="#ffffff"/>
 <rect x="426" y="548" width="30" height="22" fill="#4995e8"/>
 <text x="441" y="563.64" font-size="11.5" fill="#191919" text-anchor="middle">58</text>
@@ -1141,7 +1137,7 @@
 <rect x="490" y="548" width="30" height="22" fill="#1e66bf"/>
 <text x="505" y="563.64" font-size="11.5" fill="#ffffff" text-anchor="middle">44</text>
 <circle cx="516.5" cy="551.5" r="1.5" fill="#ffffff"/>
-<rect x="522" y="548" width="30" height="22" fill="#408ce1"/>
+<rect x="522" y="548" width="30" height="22" fill="#3f8ae0"/>
 <text x="537" y="563.64" font-size="11.5" fill="#191919" text-anchor="middle">56</text>
 <circle cx="548.5" cy="551.5" r="1.5" fill="#191919"/>
 <rect x="554" y="548" width="30" height="22" fill="#ffffff" stroke="#dcdcdc"/>
@@ -1174,20 +1170,20 @@
 <rect x="234" y="572" width="30" height="22" fill="#73aff1"/>
 <text x="249" y="587.64" font-size="11.5" fill="#191919" text-anchor="middle">67</text>
 <circle cx="260.5" cy="575.5" r="1.5" fill="#191919"/>
-<rect x="266" y="572" width="30" height="22" fill="#1e65be"/>
-<text x="281" y="587.64" font-size="11.5" fill="#ffffff" text-anchor="middle">43</text>
-<circle cx="292.5" cy="575.5" r="1.5" fill="#ffffff"/>
-<rect x="298" y="572" width="30" height="22" fill="#f3f8fe" stroke="#dcdcdc"/>
-<text x="313" y="587.64" font-size="11.5" fill="#191919" text-anchor="middle">88</text>
+<rect x="266" y="572" width="30" height="22" fill="#3d88df"/>
+<text x="281" y="587.64" font-size="11.5" fill="#191919" text-anchor="middle">56</text>
+<circle cx="292.5" cy="575.5" r="1.5" fill="#191919"/>
+<rect x="298" y="572" width="30" height="22" fill="#bfdaf9"/>
+<text x="313" y="587.64" font-size="11.5" fill="#191919" text-anchor="middle">81</text>
 <circle cx="324.5" cy="575.5" r="1.5" fill="#191919"/>
-<rect x="330" y="572" width="30" height="22" fill="#59a1ee"/>
-<text x="345" y="587.64" font-size="11.5" fill="#191919" text-anchor="middle">62</text>
+<rect x="330" y="572" width="30" height="22" fill="#6fadf1"/>
+<text x="345" y="587.64" font-size="11.5" fill="#191919" text-anchor="middle">66</text>
 <circle cx="356.5" cy="575.5" r="1.5" fill="#191919"/>
-<rect x="362" y="572" width="30" height="22" fill="#daeafc" stroke="#dcdcdc"/>
-<text x="377" y="587.64" font-size="11.5" fill="#191919" text-anchor="middle">85</text>
+<rect x="362" y="572" width="30" height="22" fill="#ffffff" stroke="#dcdcdc"/>
+<text x="377" y="587.64" font-size="11.5" fill="#191919" text-anchor="middle">91</text>
 <circle cx="388.5" cy="575.5" r="1.5" fill="#191919"/>
-<rect x="394" y="572" width="30" height="22" fill="#519ced"/>
-<text x="409" y="587.64" font-size="11.5" fill="#191919" text-anchor="middle">60</text>
+<rect x="394" y="572" width="30" height="22" fill="#68a9f0"/>
+<text x="409" y="587.64" font-size="11.5" fill="#191919" text-anchor="middle">65</text>
 <circle cx="420.5" cy="575.5" r="1.5" fill="#191919"/>
 <rect x="426" y="572" width="30" height="22" fill="#1551a2"/>
 <text x="441" y="587.64" font-size="11.5" fill="#ffffff" text-anchor="middle">32</text>
@@ -1207,11 +1203,11 @@
 <rect x="586" y="572" width="30" height="22" fill="#59a1ee"/>
 <text x="601" y="587.64" font-size="11.5" fill="#191919" text-anchor="middle">62</text>
 <circle cx="612.5" cy="575.5" r="1.5" fill="#191919"/>
-<rect x="618" y="572" width="30" height="22" fill="#a5ccf6"/>
-<text x="633" y="587.64" font-size="11.5" fill="#191919" text-anchor="middle">77</text>
+<rect x="618" y="572" width="30" height="22" fill="#c4ddf9"/>
+<text x="633" y="587.64" font-size="11.5" fill="#191919" text-anchor="middle">82</text>
 <circle cx="644.5" cy="575.5" r="1.5" fill="#191919"/>
-<rect x="650" y="572" width="30" height="22" fill="#73aff1"/>
-<text x="665" y="587.64" font-size="11.5" fill="#191919" text-anchor="middle">67</text>
+<rect x="650" y="572" width="30" height="22" fill="#9dc7f6"/>
+<text x="665" y="587.64" font-size="11.5" fill="#191919" text-anchor="middle">75</text>
 <circle cx="676.5" cy="575.5" r="1.5" fill="#191919"/>
 <rect x="686" y="572" width="30" height="22" fill="#8abdf4"/>
 <text x="701" y="587.64" font-size="11.5" fill="#191919" text-anchor="middle">71</text>

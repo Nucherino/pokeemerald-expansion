@@ -1,6 +1,6 @@
 # Calibration: the simulator against the owner's bands
 
-Made by `agents/sim/calibration/report.py` from 18 CSV files, 287,873 fights counted. Bands given by the owner, Dec 28 (`targets.json`). Rates are first-try wins in percent, brackets the 95% interval.
+Made by `agents/sim/calibration/report.py` from 18 CSV files, 326,509 fights counted. Bands given by the owner, Dec 28 (`targets.json`). Rates are first-try wins in percent, brackets the 95% interval.
 
 ## What these numbers are
 
@@ -16,7 +16,7 @@ Made by `agents/sim/calibration/report.py` from 18 CSV files, 287,873 fights cou
 
 ### Pooled cells (boss or all bosses, matchup class, advice, level)
 
-Of 542 measured pooled cells with a band: 74 within, 147 below, 233 above, 88 too few fights to say, 0 incomplete.
+Of 542 measured pooled cells with a band: 72 within, 146 below, 234 above, 90 too few fights to say, 0 incomplete.
 
 | cell | rate | band | points |
 |---|---|---|---|
@@ -65,7 +65,7 @@ Of 542 measured pooled cells with a band: 74 within, 147 below, 233 above, 88 to
 
 ### Boss x type cells, the breakdown
 
-Of 3,265 measured boss x type cells with a band: 42 within, 726 below, 1148 above, 1349 too few fights to say, 0 incomplete.
+Of 3,265 measured boss x type cells with a band: 43 within, 732 below, 1182 above, 1308 too few fights to say, 0 incomplete.
 
 | cell | rate | band | points |
 |---|---|---|---|
@@ -110,7 +110,7 @@ Of 3,265 measured boss x type cells with a band: 42 within, 726 below, 1148 abov
 | Brawly · Rock (strong, unsure) · full advice · 3-4 below | 18 (11–30) | 80–90 | -62 |
 | Rival Ever Grande · Steel (neutral, unsure) · full advice · 1-2 below | 18 (11–30) | 80–90 | -62 |
 
-1834 more in `report.csv`.
+1874 more in `report.csv`.
 
 ## Intended extremes
 
@@ -118,7 +118,7 @@ The corners the owner meant to be extreme: a rate there is no fault while it is 
 
 | corner | band | all bosses | boss × type cells |
 |---|---|---|---|
-| strong · full advice · at ace level | 95–100 | 91 (90–91) **below -4** | 21 below, 54 too few fights to say, 13 within |
+| strong · full advice · at ace level | 95–100 | 91 (90–91) **below -4** | 21 below, 53 too few fights to say, 14 within |
 | weak · no advice · 3-4 below | 0–10 | 32 (31–33) **above +22** | 58 above, 12 too few fights to say, 12 within |
 
 ## Matchups (preliminary)

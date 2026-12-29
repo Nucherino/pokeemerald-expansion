@@ -17,8 +17,8 @@ Roxanne,At ace level,all,d2097c391be5,66.67,68.22,,,,,94.63,1080,93.12,95.82,,no
 Roxanne,At ace level,strong,d2097c391be5,,86.0,,,,,92.0,1000,90.15,93.53,-3.0,below,82.08,480,78.4,85.26,-5.92,below,70.42,480,66.18,74.32,-4.58,below
 Roxanne,At ace level,neutral,d2097c391be5,,69.2,,,,,95.7,1000,94.26,96.79,0.7,too few fights to say,84.0,300,79.43,87.71,0.0,within,59.6,1000,56.53,62.6,-0.4,too few fights to say
 Roxanne,At ace level,weak,d2097c391be5,,38.8,,,,,95.33,300,92.32,97.2,10.33,above,83.0,300,78.34,86.83,8.0,above,63.67,300,58.08,68.9,8.67,above
-Roxanne,1-2 below,all,d2097c391be5,66.67,68.22,,,,,79.81,1080,77.32,82.1,,no band,62.5,1080,59.57,65.34,,no band,43.15,1080,40.22,46.12,,no band
-Roxanne,1-2 below,strong,d2097c391be5,,86.0,,,,,80.0,480,76.19,83.33,-10.0,below,66.25,480,61.91,70.34,-13.75,below,48.33,480,43.89,52.8,-11.67,below
+Roxanne,1-2 below,all,d2097c391be5,66.67,68.22,,,,,79.81,1080,77.32,82.1,,no band,62.5,1080,59.57,65.34,,no band,43.49,1152,40.65,46.37,,no band
+Roxanne,1-2 below,strong,d2097c391be5,,86.0,,,,,80.0,480,76.19,83.33,-10.0,below,66.25,480,61.91,70.34,-13.75,below,49.41,512,45.1,53.73,-10.59,below
 Roxanne,1-2 below,neutral,d2097c391be5,,69.2,,,,,81.1,1000,78.56,83.41,0.0,too few fights to say,60.33,300,54.7,65.7,-7.67,below,38.2,1000,35.24,41.25,-6.8,below
 Roxanne,1-2 below,weak,d2097c391be5,,38.8,,,,,76.5,1000,73.77,79.02,1.5,too few fights to say,55.5,1000,52.4,58.55,0.0,within,34.3,1000,31.42,37.3,0.0,within
 Roxanne,3-4 below,all,d2097c391be5,66.67,68.22,,,,,48.61,1080,45.64,51.59,,no band,27.78,1080,25.19,30.52,,no band,17.04,1080,14.91,19.4,,no band
@@ -29,20 +29,20 @@ Rival Rustboro,As players arrived,all,,64.0,75.56,,,,,,,,,,not measured,,,,,,not
 Rival Rustboro,At ace level,all,d2097c391be5,64.0,75.56,,,,,90.74,1080,88.86,92.33,,no band,88.89,1080,86.88,90.63,,no band,84.81,1080,82.55,86.83,,no band
 Rival Rustboro,At ace level,strong,d2097c391be5,,95.67,,,,,88.61,360,84.91,91.49,-6.39,below,86.93,1002,84.7,88.87,-1.07,too few fights to say,89.12,1002,87.04,90.9,4.12,above
 Rival Rustboro,At ace level,neutral,d2097c391be5,,77.71,,,,,93.81,1001,92.14,95.14,0.0,too few fights to say,89.81,1001,87.78,91.53,1.81,too few fights to say,87.62,420,84.12,90.43,12.62,above
-Rival Rustboro,At ace level,weak,d2097c391be5,,48.4,,,,,90.0,300,86.08,92.91,5.0,above,87.67,300,83.46,90.92,12.67,above,78.0,300,72.97,82.32,23.0,above
+Rival Rustboro,At ace level,weak,d2097c391be5,,48.4,,,,,90.16,315,86.37,92.98,5.16,above,87.67,300,83.46,90.92,12.67,above,78.0,300,72.97,82.32,23.0,above
 Rival Rustboro,1-2 below,all,d2097c391be5,64.0,75.56,,,,,80.09,1080,77.61,82.37,,no band,74.35,1080,71.66,76.87,,no band,71.48,1080,68.72,74.09,,no band
 Rival Rustboro,1-2 below,strong,d2097c391be5,,95.67,,,,,76.94,360,72.32,81.0,-13.06,below,72.22,360,67.38,76.6,-7.78,below,78.57,1008,75.93,80.99,3.57,above
 Rival Rustboro,1-2 below,neutral,d2097c391be5,,77.71,,,,,84.05,420,80.24,87.24,0.0,within,80.75,1008,78.21,83.07,0.75,too few fights to say,76.67,420,72.39,80.46,16.67,above
-Rival Rustboro,1-2 below,weak,d2097c391be5,,48.4,,,,,80.4,1000,77.83,82.74,5.4,above,67.0,300,61.49,72.08,7.0,above,61.0,300,55.37,66.35,21.0,above
-Rival Rustboro,3-4 below,all,d2097c391be5,64.0,75.56,,,,,61.02,1080,58.08,63.88,,no band,53.8,1080,50.81,56.75,,no band,49.72,1080,46.75,52.7,,no band
-Rival Rustboro,3-4 below,strong,d2097c391be5,,95.67,,,,,53.89,360,48.73,58.97,-26.11,below,51.94,360,46.79,57.06,-13.06,below,60.02,1008,56.96,63.0,10.02,above
+Rival Rustboro,1-2 below,weak,d2097c391be5,,48.4,,,,,80.4,1000,77.83,82.74,5.4,above,67.81,320,62.51,72.69,7.81,above,61.0,300,55.37,66.35,21.0,above
+Rival Rustboro,3-4 below,all,d2097c391be5,64.0,75.56,,,,,61.02,1080,58.08,63.88,,no band,53.3,1152,50.41,56.16,,no band,49.72,1080,46.75,52.7,,no band
+Rival Rustboro,3-4 below,strong,d2097c391be5,,95.67,,,,,53.89,360,48.73,58.97,-26.11,below,51.82,384,46.83,56.78,-13.18,below,60.02,1008,56.96,63.0,10.02,above
 Rival Rustboro,3-4 below,neutral,d2097c391be5,,77.71,,,,,67.36,1008,64.41,70.19,0.0,too few fights to say,60.52,1008,57.46,63.49,0.0,within,56.43,420,51.65,61.09,21.43,above
 Rival Rustboro,3-4 below,weak,d2097c391be5,,48.4,,,,,60.9,1000,57.84,63.88,0.9,too few fights to say,44.0,1000,40.95,47.09,4.0,above,34.33,300,29.19,39.87,24.33,above
 Brawly,As players arrived,all,,66.67,54.33,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
-Brawly,At ace level,all,d2097c391be5,66.67,54.33,,,,,85.83,1080,83.63,87.79,,no band,69.81,1080,67.01,72.48,,no band,55.19,1080,52.21,58.13,,no band
-Brawly,At ace level,strong,d2097c391be5,,76.0,,,,,87.92,480,84.7,90.54,-7.08,below,67.5,480,63.19,71.54,-20.5,below,49.58,480,45.13,54.04,-25.42,below
+Brawly,At ace level,all,d2097c391be5,66.67,54.33,,,,,86.53,2250,85.06,87.88,,no band,69.81,1080,67.01,72.48,,no band,55.19,1080,52.21,58.13,,no band
+Brawly,At ace level,strong,d2097c391be5,,76.0,,,,,87.7,1000,85.52,89.59,-7.3,below,67.5,480,63.19,71.54,-20.5,below,49.58,480,45.13,54.04,-25.42,below
 Brawly,At ace level,neutral,d2097c391be5,,58.0,,,,,93.91,1002,92.26,95.23,0.0,too few fights to say,83.83,1002,81.42,85.98,0.0,within,75.65,1002,72.9,78.2,0.65,too few fights to say
-Brawly,At ace level,weak,d2097c391be5,,28.0,,,,,80.71,420,76.67,84.2,0.0,within,65.71,420,61.05,70.09,0.0,within,53.95,1001,50.85,57.01,0.0,too few fights to say
+Brawly,At ace level,weak,d2097c391be5,,28.0,,,,,82.17,875,79.5,84.57,0.0,within,65.71,420,61.05,70.09,0.0,within,53.95,1001,50.85,57.01,0.0,too few fights to say
 Brawly,1-2 below,all,d2097c391be5,66.67,54.33,,,,,63.7,1080,60.79,66.52,,no band,40.28,1080,37.39,43.23,,no band,30.19,1080,27.52,32.99,,no band
 Brawly,1-2 below,strong,d2097c391be5,,76.0,,,,,65.83,480,61.48,69.94,-24.17,below,36.46,480,32.28,40.86,-43.54,below,25.83,480,22.12,29.93,-34.17,below
 Brawly,1-2 below,neutral,d2097c391be5,,58.0,,,,,72.62,252,66.8,77.75,-7.38,below,61.11,180,53.83,67.93,-6.89,below,52.78,180,45.5,59.94,0.0,within
@@ -82,14 +82,14 @@ Wattson,At ace level,all,d2097c391be5,74.07,72.22,,,,,94.44,1080,92.91,95.66,,no
 Wattson,At ace level,strong,d2097c391be5,,89.14,,,,,98.81,420,97.24,99.49,0.0,within,96.4,1001,95.06,97.39,1.4,above,91.19,420,88.09,93.54,6.19,above
 Wattson,At ace level,neutral,d2097c391be5,,74.0,,,,,95.5,1000,94.03,96.62,0.5,too few fights to say,89.6,1000,87.55,91.34,1.6,too few fights to say,82.33,300,77.62,86.23,7.33,above
 Wattson,At ace level,weak,d2097c391be5,,51.0,,,,,89.12,1002,87.04,90.9,4.12,above,76.45,1002,73.72,78.97,1.45,too few fights to say,66.67,360,61.64,71.34,11.67,above
-Wattson,1-2 below,all,d2097c391be5,74.07,72.22,,,,,86.38,2592,85.01,87.65,,no band,74.44,1080,71.76,76.96,,no band,64.07,1080,61.17,66.88,,no band
-Wattson,1-2 below,strong,d2097c391be5,,89.14,,,,,95.24,1008,93.74,96.39,0.0,within,86.9,420,83.34,89.8,0.0,within,79.07,1008,76.45,81.47,4.07,above
+Wattson,1-2 below,all,d2097c391be5,74.07,72.22,,,,,86.38,2592,85.01,87.65,,no band,74.57,1152,71.97,77.0,,no band,64.07,1080,61.17,66.88,,no band
+Wattson,1-2 below,strong,d2097c391be5,,89.14,,,,,95.24,1008,93.74,96.39,0.0,within,87.28,448,83.87,90.05,0.0,too few fights to say,79.07,1008,76.45,81.47,4.07,above
 Wattson,1-2 below,neutral,d2097c391be5,,74.0,,,,,87.9,1000,85.73,89.78,0.0,within,73.7,1000,70.88,76.33,0.0,within,60.8,1000,57.74,63.78,0.8,too few fights to say
 Wattson,1-2 below,weak,d2097c391be5,,51.0,,,,,75.4,1008,72.64,77.96,0.4,too few fights to say,61.81,1008,58.77,64.75,1.81,too few fights to say,48.89,360,43.76,54.04,8.89,above
-Wattson,3-4 below,all,d2097c391be5,74.07,72.22,,,,,61.02,1080,58.08,63.88,,no band,47.78,1080,44.81,50.76,,no band,37.22,1080,34.39,40.15,,no band
+Wattson,3-4 below,all,d2097c391be5,74.07,72.22,,,,,61.02,1080,58.08,63.88,,no band,47.78,1080,44.81,50.76,,no band,36.89,1152,34.15,39.72,,no band
 Wattson,3-4 below,strong,d2097c391be5,,89.14,,,,,75.48,420,71.14,79.35,-4.52,below,64.68,1008,61.68,67.57,-0.32,too few fights to say,50.2,1008,47.12,53.28,0.2,too few fights to say
 Wattson,3-4 below,neutral,d2097c391be5,,74.0,,,,,55.0,300,49.34,60.53,-10.0,below,42.8,1000,39.77,45.89,-7.2,below,31.0,1000,28.21,33.93,0.0,within
-Wattson,3-4 below,weak,d2097c391be5,,51.0,,,,,49.17,360,44.04,54.31,0.0,within,30.83,360,26.29,35.79,0.0,within,27.5,360,23.14,32.33,17.5,above
+Wattson,3-4 below,weak,d2097c391be5,,51.0,,,,,49.17,360,44.04,54.31,0.0,within,30.83,360,26.29,35.79,0.0,within,27.08,384,22.88,31.74,17.08,above
 Flannery,As players arrived,all,,53.7,56.0,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
 Flannery,At ace level,all,d2097c391be5,53.7,56.0,,,,,96.48,1080,95.21,97.43,,no band,94.07,1080,92.5,95.33,,no band,90.46,1080,88.57,92.07,,no band
 Flannery,At ace level,strong,d2097c391be5,,74.0,,,,,93.5,1000,91.8,94.87,-1.5,below,94.8,1000,93.24,96.01,0.0,too few fights to say,92.67,300,89.15,95.11,7.67,above
@@ -112,14 +112,14 @@ Norman,1-2 below,all,d2097c391be5,61.11,72.44,,,,,85.37,1080,83.14,87.35,,no ban
 Norman,1-2 below,strong,d2097c391be5,,90.0,,,,,93.67,300,90.32,95.91,0.0,within,89.7,1000,87.66,91.43,0.0,too few fights to say,87.33,300,83.09,90.63,12.33,above
 Norman,1-2 below,neutral,d2097c391be5,,72.0,,,,,85.62,1008,83.31,87.65,0.0,within,77.58,1008,74.9,80.05,0.0,too few fights to say,68.7,540,64.67,72.47,8.7,above
 Norman,1-2 below,weak,d2097c391be5,,51.5,,,,,81.5,1000,78.97,83.78,6.5,above,67.4,1000,64.43,70.23,7.4,above,64.17,240,57.92,69.97,24.17,above
-Norman,3-4 below,all,d2097c391be5,61.11,72.44,,,,,63.33,1080,60.42,66.16,,no band,48.24,1080,45.27,51.22,,no band,43.7,1080,40.77,46.68,,no band
-Norman,3-4 below,strong,d2097c391be5,,90.0,,,,,74.67,300,69.45,79.26,-5.33,below,67.7,1000,64.74,70.53,0.0,too few fights to say,60.33,300,54.7,65.7,10.33,above
-Norman,3-4 below,neutral,d2097c391be5,,72.0,,,,,59.63,540,55.44,63.69,-5.37,below,47.52,1008,44.45,50.61,-2.48,too few fights to say,40.0,540,35.95,44.19,5.0,above
+Norman,3-4 below,all,d2097c391be5,61.11,72.44,,,,,64.24,1152,61.43,66.95,,no band,48.24,1080,45.27,51.22,,no band,43.7,1080,40.77,46.68,,no band
+Norman,3-4 below,strong,d2097c391be5,,90.0,,,,,76.25,320,71.29,80.58,-3.75,too few fights to say,67.7,1000,64.74,70.53,0.0,too few fights to say,60.33,300,54.7,65.7,10.33,above
+Norman,3-4 below,neutral,d2097c391be5,,72.0,,,,,60.24,576,56.19,64.16,-4.76,below,47.52,1008,44.45,50.61,-2.48,too few fights to say,40.0,540,35.95,44.19,5.0,above
 Norman,3-4 below,weak,d2097c391be5,,51.5,,,,,59.7,1000,56.63,62.7,0.0,too few fights to say,30.83,240,25.33,36.94,0.0,within,31.25,240,25.72,37.37,21.25,above
 Rival Route 119,As players arrived,all,,98.15,96.67,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
-Rival Route 119,At ace level,all,d2097c391be5,98.15,96.67,,,,,61.2,1080,58.26,64.07,,no band,60.37,1080,57.42,63.25,,no band,58.15,1080,55.18,61.06,,no band
+Rival Route 119,At ace level,all,d2097c391be5,98.15,96.67,,,,,61.2,1080,58.26,64.07,,no band,60.37,1080,57.42,63.25,,no band,58.55,1134,55.66,61.39,,no band
 Rival Route 119,At ace level,strong,,,,,,,,,,,,,no type in this class,,,,,,no type in this class,,,,,,no type in this class
-Rival Route 119,At ace level,neutral,d2097c391be5,,97.41,,,,,60.39,1020,57.36,63.35,-27.61,below,59.8,1020,56.76,62.77,-18.2,below,57.75,1020,54.69,60.74,-2.25,too few fights to say
+Rival Route 119,At ace level,neutral,d2097c391be5,,97.41,,,,,60.39,1020,57.36,63.35,-27.61,below,59.8,1020,56.76,62.77,-18.2,below,58.17,1071,55.19,61.09,-1.83,too few fights to say
 Rival Route 119,At ace level,weak,d2097c391be5,,84.0,,,,,65.6,250,59.52,71.21,-9.4,below,61.0,1000,57.94,63.98,0.0,too few fights to say,56.2,1000,53.11,59.25,1.2,too few fights to say
 Rival Route 119,1-2 below,all,d2097c391be5,98.15,96.67,,,,,45.46,1080,42.51,48.44,,no band,40.19,1080,37.3,43.14,,no band,40.65,1080,37.76,43.61,,no band
 Rival Route 119,1-2 below,strong,,,,,,,,,,,,,no type in this class,,,,,,no type in this class,,,,,,no type in this class
@@ -128,7 +128,7 @@ Rival Route 119,1-2 below,weak,d2097c391be5,,84.0,,,,,48.3,1000,45.22,51.4,-11.7
 Rival Route 119,3-4 below,all,d2097c391be5,98.15,96.67,,,,,20.74,1080,18.43,23.26,,no band,20.83,1080,18.52,23.36,,no band,21.85,1080,19.49,24.41,,no band
 Rival Route 119,3-4 below,strong,,,,,,,,,,,,,no type in this class,,,,,,no type in this class,,,,,,no type in this class
 Rival Route 119,3-4 below,neutral,d2097c391be5,,97.41,,,,,20.39,1020,18.03,22.97,-44.61,below,20.88,1020,18.5,23.48,-29.12,below,21.76,1020,19.34,24.4,0.0,too few fights to say
-Rival Route 119,3-4 below,weak,d2097c391be5,,84.0,,,,,26.67,60,17.13,39.01,-13.33,below,24.7,1000,22.13,27.47,-0.3,too few fights to say,23.33,60,14.44,35.44,13.33,above
+Rival Route 119,3-4 below,weak,d2097c391be5,,84.0,,,,,26.67,60,17.13,39.01,-13.33,below,24.7,1000,22.13,27.47,-0.3,too few fights to say,30.0,100,21.89,39.58,20.0,above
 Winona,As players arrived,all,,77.78,70.56,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
 Winona,At ace level,all,d2097c391be5,77.78,70.56,,,,,99.35,1080,98.67,99.69,,no band,95.09,1080,93.64,96.23,,no band,91.85,1080,90.07,93.34,,no band
 Winona,At ace level,strong,d2097c391be5,,87.5,,,,,100.0,240,98.42,100.0,0.0,within,100.0,240,98.42,100.0,5.0,above,98.75,240,96.39,99.57,13.75,above
@@ -143,8 +143,8 @@ Winona,3-4 below,strong,d2097c391be5,,87.5,,,,,97.5,240,94.65,98.85,7.5,above,92
 Winona,3-4 below,neutral,d2097c391be5,,73.0,,,,,92.83,600,90.49,94.64,12.83,above,83.33,600,80.14,86.1,18.33,above,73.33,600,69.65,76.72,38.33,above
 Winona,3-4 below,weak,d2097c391be5,,47.5,,,,,83.33,240,78.1,87.52,23.33,above,66.67,240,60.48,72.33,26.67,above,44.58,240,38.43,50.91,34.58,above
 Rival Lilycove,As players arrived,all,,62.5,74.67,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
-Rival Lilycove,At ace level,all,d2097c391be5,62.5,74.67,,,,,65.46,1080,62.58,68.24,,no band,61.02,1080,58.08,63.88,,no band,56.2,1080,53.23,59.14,,no band
-Rival Lilycove,At ace level,strong,d2097c391be5,,92.67,,,,,75.56,180,68.79,81.26,-19.44,below,71.67,180,64.68,77.74,-16.33,below,66.67,180,59.5,73.14,-8.33,below
+Rival Lilycove,At ace level,all,d2097c391be5,62.5,74.67,,,,,65.46,1080,62.58,68.24,,no band,61.02,1080,58.08,63.88,,no band,56.22,1512,53.7,58.7,,no band
+Rival Lilycove,At ace level,strong,d2097c391be5,,92.67,,,,,75.56,180,68.79,81.26,-19.44,below,71.67,180,64.68,77.74,-16.33,below,66.67,252,60.63,72.2,-8.33,below
 Rival Lilycove,At ace level,neutral,d2097c391be5,,77.6,,,,,66.67,600,62.8,70.32,-21.33,below,64.5,600,60.59,68.23,-13.5,below,63.2,1000,60.17,66.13,0.0,within
 Rival Lilycove,At ace level,weak,d2097c391be5,,58.0,,,,,57.0,300,51.34,62.48,-18.0,below,47.67,300,42.08,53.31,-12.33,below,38.1,1000,35.14,41.15,-1.9,too few fights to say
 Rival Lilycove,1-2 below,all,d2097c391be5,62.5,74.67,,,,,52.96,1080,49.98,55.92,,no band,47.59,1080,44.63,50.57,,no band,41.02,1080,38.12,43.98,,no band
@@ -169,36 +169,36 @@ Tate and Liza,3-4 below,strong,d2097c391be5,,95.0,,,,,96.25,240,93.03,98.01,6.25
 Tate and Liza,3-4 below,neutral,d2097c391be5,,83.6,,,,,87.5,600,84.61,89.91,7.5,above,82.17,600,78.9,85.02,17.17,above,74.83,600,71.21,78.14,39.83,above
 Tate and Liza,3-4 below,weak,d2097c391be5,,60.0,,,,,85.83,240,80.86,89.68,25.83,above,76.67,240,70.92,81.57,36.67,above,63.33,240,57.07,69.18,53.33,above
 Juan,As players arrived,all,,75.47,70.11,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
-Juan,At ace level,all,d2097c391be5,75.47,70.11,,,,,95.28,1080,93.84,96.39,,no band,91.02,1080,89.16,92.58,,no band,85.93,1080,83.72,87.87,,no band
+Juan,At ace level,all,d2097c391be5,75.47,70.11,,,,,95.24,1512,94.05,96.2,,no band,91.02,1080,89.16,92.58,,no band,85.93,1080,83.72,87.87,,no band
 Juan,At ace level,strong,d2097c391be5,,88.4,,,,,96.2,1000,94.83,97.22,0.0,too few fights to say,93.4,1000,91.69,94.78,0.0,within,92.0,300,88.37,94.57,7.0,above
 Juan,At ace level,neutral,d2097c391be5,,69.33,,,,,95.93,1008,94.53,96.99,0.93,too few fights to say,91.11,540,88.41,93.23,3.11,above,84.63,540,81.34,87.43,9.63,above
-Juan,At ace level,weak,d2097c391be5,,49.0,,,,,93.33,240,89.45,95.86,8.33,above,86.67,240,81.78,90.39,11.67,above,81.25,240,75.83,85.68,26.25,above
+Juan,At ace level,weak,d2097c391be5,,49.0,,,,,93.45,336,90.29,95.64,8.45,above,86.67,240,81.78,90.39,11.67,above,81.25,240,75.83,85.68,26.25,above
 Juan,1-2 below,all,d2097c391be5,75.47,70.11,,,,,90.65,1080,88.76,92.24,,no band,82.87,1080,80.51,85.0,,no band,76.3,1080,73.67,78.74,,no band
 Juan,1-2 below,strong,d2097c391be5,,88.4,,,,,94.33,300,91.11,96.43,0.0,within,87.5,1000,85.31,89.41,0.0,within,81.33,300,76.54,85.34,6.33,above
 Juan,1-2 below,neutral,d2097c391be5,,69.33,,,,,90.08,1008,88.08,91.78,0.08,too few fights to say,86.3,540,83.14,88.94,6.3,above,79.44,540,75.83,82.64,19.44,above
 Juan,1-2 below,weak,d2097c391be5,,49.0,,,,,84.17,240,79.01,88.24,9.17,above,73.33,240,67.4,78.53,13.33,above,62.92,240,56.65,68.78,22.92,above
-Juan,3-4 below,all,d2097c391be5,75.47,70.11,,,,,80.65,1080,78.19,82.89,,no band,71.02,1080,68.24,73.65,,no band,62.78,1080,59.85,65.61,,no band
-Juan,3-4 below,strong,d2097c391be5,,88.4,,,,,84.67,300,80.15,88.3,0.0,within,73.33,300,68.06,78.02,0.0,within,69.33,300,63.9,74.28,19.33,above
+Juan,3-4 below,all,d2097c391be5,75.47,70.11,,,,,80.9,1152,78.53,83.07,,no band,71.02,1080,68.24,73.65,,no band,62.78,1080,59.85,65.61,,no band
+Juan,3-4 below,strong,d2097c391be5,,88.4,,,,,85.0,320,80.67,88.5,0.0,within,73.33,300,68.06,78.02,0.0,within,69.33,300,63.9,74.28,19.33,above
 Juan,3-4 below,neutral,d2097c391be5,,69.33,,,,,78.47,1008,75.83,80.9,0.0,too few fights to say,76.67,540,72.92,80.04,11.67,above,65.74,540,61.64,69.62,30.74,above
-Juan,3-4 below,weak,d2097c391be5,,49.0,,,,,78.75,240,73.14,83.45,18.75,above,55.42,240,49.09,61.57,15.42,above,47.92,240,41.68,54.22,37.92,above
+Juan,3-4 below,weak,d2097c391be5,,49.0,,,,,75.0,336,70.11,79.33,15.0,above,55.42,240,49.09,61.57,15.42,above,47.92,240,41.68,54.22,37.92,above
 Wally Victory Road,As players arrived,all,,92.45,93.78,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
 Wally Victory Road,At ace level,all,d2097c391be5,92.45,93.78,,,,,85.28,1080,83.04,87.27,,no band,85.71,1134,83.56,87.63,,no band,82.31,1080,79.93,84.47,,no band
 Wally Victory Road,At ace level,strong,,,,,,,,,,,,,no type in this class,,,,,,no type in this class,,,,,,no type in this class
 Wally Victory Road,At ace level,neutral,d2097c391be5,,95.5,,,,,89.48,1008,87.44,91.23,0.0,too few fights to say,88.59,1008,86.48,90.41,0.59,too few fights to say,83.44,960,80.95,85.65,8.44,above
 Wally Victory Road,At ace level,weak,d2097c391be5,,80.0,,,,,51.67,120,42.81,60.42,-23.33,below,66.1,1000,63.11,68.97,0.0,within,73.33,120,64.79,80.43,18.33,above
-Wally Victory Road,1-2 below,all,d2097c391be5,92.45,93.78,,,,,78.43,1080,75.87,80.78,,no band,77.08,1152,74.57,79.42,,no band,73.52,1080,70.81,76.06,,no band
+Wally Victory Road,1-2 below,all,d2097c391be5,92.45,93.78,,,,,78.21,1152,75.74,80.5,,no band,77.08,1152,74.57,79.42,,no band,73.52,1080,70.81,76.06,,no band
 Wally Victory Road,1-2 below,strong,,,,,,,,,,,,,no type in this class,,,,,,no type in this class,,,,,,no type in this class
 Wally Victory Road,1-2 below,neutral,d2097c391be5,,95.5,,,,,82.13,1024,79.66,84.35,0.0,too few fights to say,79.88,1024,77.32,82.22,0.0,too few fights to say,75.52,960,72.7,78.14,15.52,above
-Wally Victory Road,1-2 below,weak,d2097c391be5,,80.0,,,,,47.5,120,38.78,56.37,-12.5,below,56.7,1000,53.61,59.74,0.0,within,57.5,120,48.56,65.98,17.5,above
+Wally Victory Road,1-2 below,weak,d2097c391be5,,80.0,,,,,47.92,336,42.63,53.25,-12.08,below,56.7,1000,53.61,59.74,0.0,within,57.5,120,48.56,65.98,17.5,above
 Wally Victory Road,3-4 below,all,d2097c391be5,92.45,93.78,,,,,68.43,1080,65.59,71.13,,no band,64.91,1080,62.01,67.7,,no band,63.98,1080,61.07,66.79,,no band
 Wally Victory Road,3-4 below,strong,,,,,,,,,,,,,no type in this class,,,,,,no type in this class,,,,,,no type in this class
 Wally Victory Road,3-4 below,neutral,d2097c391be5,,95.5,,,,,73.44,960,70.55,76.13,0.0,within,68.12,960,65.11,71.0,3.12,above,66.98,960,63.94,69.88,31.98,above
-Wally Victory Road,3-4 below,weak,d2097c391be5,,80.0,,,,,28.33,120,21.04,36.97,-11.67,below,42.1,1000,39.08,45.18,2.1,too few fights to say,40.0,120,31.68,48.94,30.0,above
+Wally Victory Road,3-4 below,weak,d2097c391be5,,80.0,,,,,30.95,336,26.25,36.09,-9.05,below,42.1,1000,39.08,45.18,2.1,too few fights to say,40.0,120,31.68,48.94,30.0,above
 Rival Ever Grande,As players arrived,all,,92.45,82.22,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
-Rival Ever Grande,At ace level,all,d2097c391be5,92.45,82.22,,,,,63.24,1080,60.32,66.06,,no band,60.65,1080,57.7,63.52,,no band,61.29,1134,58.42,64.08,,no band
+Rival Ever Grande,At ace level,all,d2097c391be5,92.45,82.22,,,,,63.24,1080,60.32,66.06,,no band,60.65,1080,57.7,63.52,,no band,61.44,1800,59.17,63.67,,no band
 Rival Ever Grande,At ace level,strong,d2097c391be5,,95.5,,,,,69.17,240,63.06,74.67,-25.83,below,70.83,240,64.79,76.22,-17.17,below,72.3,1000,69.44,74.98,-2.7,below
 Rival Ever Grande,At ace level,neutral,d2097c391be5,,82.2,,,,,64.17,600,60.25,67.9,-23.83,below,61.33,600,57.38,65.15,-16.67,below,60.8,1000,57.74,63.78,0.0,too few fights to say
-Rival Ever Grande,At ace level,weak,d2097c391be5,,69.0,,,,,55.0,240,48.68,61.17,-20.0,below,48.75,240,42.5,55.04,-11.25,below,48.81,252,42.7,54.95,0.0,within
+Rival Ever Grande,At ace level,weak,d2097c391be5,,69.0,,,,,55.0,240,48.68,61.17,-20.0,below,48.75,240,42.5,55.04,-11.25,below,51.65,668,47.86,55.42,0.0,too few fights to say
 Rival Ever Grande,1-2 below,all,d2097c391be5,92.45,82.22,,,,,54.91,1080,51.93,57.85,,no band,51.57,1080,48.59,54.54,,no band,51.67,1080,48.69,54.64,,no band
 Rival Ever Grande,1-2 below,strong,d2097c391be5,,95.5,,,,,62.08,240,55.8,67.99,-27.92,below,62.5,240,56.22,68.38,-17.5,below,67.5,240,61.34,73.11,0.0,within
 Rival Ever Grande,1-2 below,neutral,d2097c391be5,,82.2,,,,,55.33,600,51.33,59.26,-24.67,below,51.17,600,47.17,55.15,-16.83,below,50.5,600,46.51,54.48,0.0,within
@@ -208,18 +208,18 @@ Rival Ever Grande,3-4 below,strong,d2097c391be5,,95.5,,,,,53.75,240,47.43,59.95,
 Rival Ever Grande,3-4 below,neutral,d2097c391be5,,82.2,,,,,42.0,600,38.11,45.99,-23.0,below,36.83,600,33.07,40.77,-13.17,below,39.17,600,35.34,43.13,4.17,above
 Rival Ever Grande,3-4 below,weak,d2097c391be5,,69.0,,,,,39.4,1000,36.42,42.46,-0.6,too few fights to say,32.5,240,26.89,38.66,0.0,within,29.17,240,23.78,35.21,19.17,above
 Sidney,As players arrived,all,,83.02,89.44,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
-Sidney,At ace level,all,d2097c391be5,83.02,89.44,,,,,84.35,1080,82.06,86.4,,no band,85.28,1080,83.04,87.27,,no band,86.39,1080,84.21,88.31,,no band
+Sidney,At ace level,all,d2097c391be5,83.02,89.44,,,,,84.35,1080,82.06,86.4,,no band,85.57,1206,83.48,87.44,,no band,86.39,1080,84.21,88.31,,no band
 Sidney,At ace level,strong,d2097c391be5,,100.0,,,,,94.5,1000,92.91,95.75,-0.5,too few fights to say,94.2,1000,92.58,95.49,0.0,too few fights to say,95.0,60,86.3,98.29,10.0,above
 Sidney,At ace level,neutral,d2097c391be5,,90.67,,,,,88.96,1005,86.87,90.75,0.0,too few fights to say,90.15,1005,88.15,91.84,2.15,above,90.67,900,88.59,92.4,15.67,above
-Sidney,At ace level,weak,d2097c391be5,,75.0,,,,,40.83,120,32.46,49.78,-34.17,below,45.0,120,36.39,53.92,-15.0,below,50.0,1000,46.91,53.09,0.0,within
-Sidney,1-2 below,all,d2097c391be5,83.02,89.44,,,,,79.63,1080,77.12,81.92,,no band,79.17,1080,76.64,81.48,,no band,80.83,1080,78.38,83.07,,no band
+Sidney,At ace level,weak,d2097c391be5,,75.0,,,,,40.83,120,32.46,49.78,-34.17,below,48.21,168,40.78,55.73,-11.79,below,50.0,1000,46.91,53.09,0.0,within
+Sidney,1-2 below,all,d2097c391be5,83.02,89.44,,,,,79.63,1080,77.12,81.92,,no band,79.37,1512,77.25,81.33,,no band,80.83,1080,78.38,83.07,,no band
 Sidney,1-2 below,strong,d2097c391be5,,100.0,,,,,88.9,1000,86.8,90.7,-1.1,too few fights to say,89.8,1000,87.77,91.53,0.0,too few fights to say,95.0,60,86.3,98.29,20.0,above
-Sidney,1-2 below,neutral,d2097c391be5,,90.67,,,,,84.89,900,82.4,87.08,0.0,within,83.56,900,80.99,85.83,3.56,above,83.56,900,80.99,85.83,23.56,above
+Sidney,1-2 below,neutral,d2097c391be5,,90.67,,,,,84.89,900,82.4,87.08,0.0,within,83.49,1260,81.34,85.44,3.49,above,83.56,900,80.99,85.83,23.56,above
 Sidney,1-2 below,weak,d2097c391be5,,75.0,,,,,36.67,120,28.58,45.58,-23.33,below,38.1,252,32.32,44.23,-6.9,below,53.33,120,44.44,62.02,13.33,above
 Sidney,3-4 below,all,d2097c391be5,83.02,89.44,,,,,69.54,1080,66.73,72.21,,no band,69.35,1080,66.54,72.03,,no band,70.74,1080,67.96,73.38,,no band
 Sidney,3-4 below,strong,d2097c391be5,,100.0,,,,,81.5,1000,78.97,83.78,0.0,too few fights to say,86.4,250,81.6,90.1,6.4,above,90.0,60,79.85,95.34,40.0,above
 Sidney,3-4 below,neutral,d2097c391be5,,90.67,,,,,74.78,900,71.84,77.51,0.0,within,73.56,900,70.58,76.33,8.56,above,73.56,900,70.58,76.33,38.56,above
-Sidney,3-4 below,weak,d2097c391be5,,75.0,,,,,25.0,120,18.11,33.44,-15.0,below,31.7,1000,28.89,34.65,0.0,within,40.0,120,31.68,48.94,30.0,above
+Sidney,3-4 below,weak,d2097c391be5,,75.0,,,,,23.81,168,18.0,30.79,-16.19,below,31.7,1000,28.89,34.65,0.0,within,40.0,120,31.68,48.94,30.0,above
 Phoebe,As players arrived,all,,94.34,90.44,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
 Phoebe,At ace level,all,d2097c391be5,94.34,90.44,,,,,88.24,1080,86.18,90.03,,no band,88.24,1080,86.18,90.03,,no band,88.43,1080,86.38,90.2,,no band
 Phoebe,At ace level,strong,d2097c391be5,,100.0,,,,,98.75,240,96.39,99.57,0.0,within,98.5,1000,97.54,99.09,3.5,above,99.17,240,97.01,99.77,14.17,above
@@ -234,13 +234,13 @@ Phoebe,3-4 below,strong,d2097c391be5,,100.0,,,,,92.0,1000,90.15,93.53,2.0,above,
 Phoebe,3-4 below,neutral,d2097c391be5,,93.83,,,,,79.07,1008,76.45,81.47,0.0,too few fights to say,81.53,720,78.53,84.19,16.53,above,79.72,720,76.63,82.5,44.72,above
 Phoebe,3-4 below,weak,d2097c391be5,,51.0,,,,,50.0,252,43.87,56.13,0.0,within,37.4,1000,34.45,40.44,0.0,too few fights to say,42.5,120,34.02,51.44,32.5,above
 Glacia,As players arrived,all,,96.23,91.56,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
-Glacia,At ace level,all,d2097c391be5,96.23,91.56,,,,,94.35,1080,92.81,95.58,,no band,94.63,1080,93.12,95.82,,no band,93.52,1080,91.89,94.84,,no band
+Glacia,At ace level,all,d2097c391be5,96.23,91.56,,,,,94.44,1134,92.96,95.63,,no band,94.63,1080,93.12,95.82,,no band,93.52,1080,91.89,94.84,,no band
 Glacia,At ace level,strong,,,,,,,,,,,,,no type in this class,,,,,,no type in this class,,,,,,no type in this class
 Glacia,At ace level,neutral,d2097c391be5,,93.62,,,,,94.44,1008,92.85,95.7,0.0,too few fights to say,95.62,960,94.14,96.75,7.62,above,94.69,960,93.08,95.94,19.69,above
-Glacia,At ace level,weak,d2097c391be5,,75.0,,,,,94.17,120,88.45,97.15,9.17,above,86.67,120,79.44,91.62,11.67,above,84.17,120,76.59,89.62,29.17,above
-Glacia,1-2 below,all,d2097c391be5,96.23,91.56,,,,,90.71,1152,88.9,92.26,,no band,91.48,1080,89.67,93.0,,no band,87.69,1080,85.59,89.51,,no band
+Glacia,At ace level,weak,d2097c391be5,,75.0,,,,,94.05,168,89.39,96.73,9.05,above,86.67,120,79.44,91.62,11.67,above,84.17,120,76.59,89.62,29.17,above
+Glacia,1-2 below,all,d2097c391be5,96.23,91.56,,,,,91.6,1512,90.09,92.9,,no band,91.48,1080,89.67,93.0,,no band,87.69,1080,85.59,89.51,,no band
 Glacia,1-2 below,strong,,,,,,,,,,,,,no type in this class,,,,,,no type in this class,,,,,,no type in this class
-Glacia,1-2 below,neutral,d2097c391be5,,93.62,,,,,91.8,1024,89.96,93.33,1.8,too few fights to say,92.4,960,90.54,93.91,12.4,above,89.9,960,87.83,91.65,29.9,above
+Glacia,1-2 below,neutral,d2097c391be5,,93.62,,,,,92.34,1344,90.79,93.64,2.34,above,92.4,960,90.54,93.91,12.4,above,89.9,960,87.83,91.65,29.9,above
 Glacia,1-2 below,weak,d2097c391be5,,75.0,,,,,85.71,252,80.86,89.5,10.71,above,84.17,120,76.59,89.62,24.17,above,70.0,120,61.28,77.47,30.0,above
 Glacia,3-4 below,all,d2097c391be5,96.23,91.56,,,,,86.2,1080,84.02,88.13,,no band,85.93,1080,83.72,87.87,,no band,82.59,1080,80.22,84.74,,no band
 Glacia,3-4 below,strong,,,,,,,,,,,,,no type in this class,,,,,,no type in this class,,,,,,no type in this class
@@ -255,15 +255,15 @@ Drake,1-2 below,all,d2097c391be5,88.68,89.22,,,,,81.48,1080,79.05,83.69,,no band
 Drake,1-2 below,strong,d2097c391be5,,100.0,,,,,95.0,1000,93.47,96.19,0.0,within,97.63,295,95.18,98.85,7.63,above,97.0,300,94.4,98.41,22.0,above
 Drake,1-2 below,neutral,d2097c391be5,,90.67,,,,,72.78,540,68.87,76.36,-7.22,below,73.71,1008,70.91,76.33,0.0,within,73.52,540,69.64,77.06,13.52,above
 Drake,1-2 below,weak,d2097c391be5,,72.5,,,,,81.25,240,75.83,85.68,6.25,above,70.42,240,64.36,75.83,10.42,above,69.58,240,63.49,75.06,29.58,above
-Drake,3-4 below,all,d2097c391be5,88.68,89.22,,,,,72.04,1080,69.29,74.63,,no band,71.39,1080,68.62,74.0,,no band,69.07,1080,66.25,71.76,,no band
+Drake,3-4 below,all,d2097c391be5,88.68,89.22,,,,,73.15,2592,71.41,74.82,,no band,71.39,1080,68.62,74.0,,no band,69.07,1080,66.25,71.76,,no band
 Drake,3-4 below,strong,d2097c391be5,,100.0,,,,,89.7,1000,87.66,91.43,0.0,too few fights to say,93.33,300,89.93,95.64,13.33,above,91.67,300,87.99,94.29,41.67,above
-Drake,3-4 below,neutral,d2097c391be5,,90.67,,,,,62.1,1008,59.07,65.05,-2.9,too few fights to say,61.31,1008,58.27,64.27,0.0,within,62.41,540,58.25,66.39,27.41,above
-Drake,3-4 below,weak,d2097c391be5,,72.5,,,,,71.67,240,65.66,76.99,11.67,above,60.0,240,53.69,65.99,20.0,above,55.83,240,49.51,61.97,45.83,above
+Drake,3-4 below,neutral,d2097c391be5,,90.67,,,,,62.96,1296,60.3,65.55,-2.04,too few fights to say,61.31,1008,58.27,64.27,0.0,within,62.41,540,58.25,66.39,27.41,above
+Drake,3-4 below,weak,d2097c391be5,,72.5,,,,,73.07,672,69.59,76.28,13.07,above,60.0,240,53.69,65.99,20.0,above,55.83,240,49.51,61.97,45.83,above
 Wallace,As players arrived,all,,90.57,88.44,,,,,,,,,,not measured,,,,,,not measured,,,,,,not measured
-Wallace,At ace level,all,d2097c391be5,90.57,88.44,,,,,92.13,1080,90.37,93.59,,no band,88.98,1080,86.97,90.71,,no band,86.2,1080,84.02,88.13,,no band
+Wallace,At ace level,all,d2097c391be5,90.57,88.44,,,,,92.13,1080,90.37,93.59,,no band,88.73,2574,87.45,89.9,,no band,86.2,1080,84.02,88.13,,no band
 Wallace,At ace level,strong,d2097c391be5,,100.0,,,,,99.44,180,96.92,99.9,0.0,within,95.91,1002,94.5,96.97,0.91,too few fights to say,93.89,180,89.39,96.55,8.89,above
-Wallace,At ace level,neutral,d2097c391be5,,90.36,,,,,91.06,660,88.64,93.01,0.0,within,88.01,1001,85.85,89.88,0.01,too few fights to say,86.36,660,83.53,88.77,11.36,above
-Wallace,At ace level,weak,d2097c391be5,,74.5,,,,,89.58,240,85.08,92.84,4.58,above,85.42,240,80.39,89.32,10.42,above,80.0,240,74.48,84.57,25.0,above
+Wallace,At ace level,neutral,d2097c391be5,,90.36,,,,,91.06,660,88.64,93.01,0.0,within,87.6,1573,85.88,89.14,0.0,too few fights to say,86.36,660,83.53,88.77,11.36,above
+Wallace,At ace level,weak,d2097c391be5,,74.5,,,,,89.58,240,85.08,92.84,4.58,above,86.71,572,83.69,89.25,11.71,above,80.0,240,74.48,84.57,25.0,above
 Wallace,1-2 below,all,d2097c391be5,90.57,88.44,,,,,88.8,1080,86.78,90.54,,no band,83.52,1080,81.19,85.61,,no band,79.35,1080,76.84,81.66,,no band
 Wallace,1-2 below,strong,d2097c391be5,,100.0,,,,,97.21,1002,95.99,98.06,0.21,too few fights to say,92.02,1002,90.17,93.54,2.02,above,95.0,180,90.77,97.35,20.0,above
 Wallace,1-2 below,neutral,d2097c391be5,,90.36,,,,,88.24,1012,86.11,90.08,0.0,too few fights to say,83.64,660,80.62,86.26,3.64,above,77.73,660,74.4,80.74,17.73,above

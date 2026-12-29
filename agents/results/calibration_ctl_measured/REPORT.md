@@ -1,6 +1,6 @@
 # Calibration: the simulator against the owner's bands
 
-Made by `agents/sim/calibration/report.py` from 18 CSV files, 287,873 fights counted. Bands given by the owner, Dec 28 (`targets.json`). Rates are first-try wins in percent, brackets the 95% interval.
+Made by `agents/sim/calibration/report.py` from 18 CSV files, 326,509 fights counted. Bands given by the owner, Dec 28 (`targets.json`). Rates are first-try wins in percent, brackets the 95% interval.
 
 ## What these numbers are
 
@@ -16,7 +16,7 @@ Made by `agents/sim/calibration/report.py` from 18 CSV files, 287,873 fights cou
 
 ### Pooled cells (boss or all bosses, matchup class, advice, level)
 
-Of 569 measured pooled cells with a band: 62 within, 135 below, 218 above, 154 too few fights to say, 0 incomplete.
+Of 569 measured pooled cells with a band: 77 within, 142 below, 235 above, 115 too few fights to say, 0 incomplete.
 
 | cell | rate | band | points |
 |---|---|---|---|
@@ -61,11 +61,11 @@ Of 569 measured pooled cells with a band: 62 within, 135 below, 218 above, 154 t
 | Rival Ever Grande · all neutral types · full advice · at ace level | 56 (51–61) | 88–95 | -32 |
 | Rival Route 119 · all neutral types · partial advice · 3-4 below | 18 (16–22) | 50–65 | -32 |
 
-313 more in `report.csv`.
+337 more in `report.csv`.
 
 ### Boss x type cells, the breakdown
 
-Of 3,265 measured boss x type cells with a band: 49 within, 668 below, 1028 above, 1520 too few fights to say, 0 incomplete.
+Of 3,265 measured boss x type cells with a band: 53 within, 671 below, 1068 above, 1473 too few fights to say, 0 incomplete.
 
 | cell | rate | band | points |
 |---|---|---|---|
@@ -79,7 +79,7 @@ Of 3,265 measured boss x type cells with a band: 49 within, 668 below, 1028 abov
 | Rival Route 110 · Ice (neutral, unsure) · full advice · 3-4 below | 2 (0–9) | 65–80 | -63 |
 | Roxanne · Rock (neutral, unsure) · full advice · 3-4 below | 2 (0–9) | 65–80 | -63 |
 | Rival Route 110 · Bug (neutral, unsure) · full advice · 1-2 below | 17 (9–28) | 80–90 | -63 |
-| Rival Route 119 · Bug (neutral, unsure) · full advice · 1-2 below | 17 (9–28) | 80–90 | -63 |
+| Rival Route 119 · Bug (neutral) · full advice · 1-2 below | 17 (9–28) | 80–90 | -63 |
 | Glacia · Electric (neutral, unsure) · no advice · 3-4 below | 97 (89–99) | 20–35 | +62 |
 | Brawly · Water (neutral) · full advice · 3-4 below | 3 (1–11) | 65–80 | -62 |
 | Rival Route 110 · Water (weak) · full advice · at ace level | 13 (7–24) | 75–85 | -62 |
@@ -93,7 +93,7 @@ Of 3,265 measured boss x type cells with a band: 49 within, 668 below, 1028 abov
 | Rival Ever Grande · Rock (neutral, unsure) · full advice · 1-2 below | 22 (13–34) | 80–90 | -58 |
 | Glacia · Fire (neutral) · no advice · 3-4 below | 93 (84–97) | 20–35 | +58 |
 | Rival Route 110 · Bug (neutral, unsure) · full advice · at ace level | 30 (20–43) | 88–95 | -58 |
-| Rival Ever Grande · Normal (strong, unsure) · full advice · 3-4 below | 23 (14–35) | 80–90 | -57 |
+| Rival Ever Grande · Normal (strong) · full advice · 3-4 below | 23 (14–35) | 80–90 | -57 |
 | Rival Route 110 · Poison (strong) · full advice · 3-4 below | 23 (14–35) | 80–90 | -57 |
 | Rival Route 119 · Normal (strong) · full advice · 3-4 below | 23 (14–35) | 80–90 | -57 |
 | Rival Route 119 · Steel (neutral, unsure) · full advice · 1-2 below | 23 (14–35) | 80–90 | -57 |
@@ -107,10 +107,10 @@ Of 3,265 measured boss x type cells with a band: 49 within, 668 below, 1028 abov
 | Wally Mauville · Psychic (weak) · full advice · at ace level | 20 (12–32) | 75–85 | -55 |
 | Wally Mauville · Psychic (weak) · full advice · 1-2 below | 5 (2–14) | 60–75 | -55 |
 | Brawly · Fire (neutral, unsure) · partial advice · 1-2 below | 13 (7–24) | 68–80 | -55 |
-| Rival Route 119 · Bug (neutral, unsure) · full advice · at ace level | 33 (23–46) | 88–95 | -55 |
+| Rival Route 119 · Bug (neutral) · full advice · at ace level | 33 (23–46) | 88–95 | -55 |
 | Rival Route 119 · Steel (neutral, unsure) · full advice · at ace level | 33 (23–46) | 88–95 | -55 |
 
-1656 more in `report.csv`.
+1699 more in `report.csv`.
 
 ## Intended extremes
 
@@ -118,12 +118,12 @@ The corners the owner meant to be extreme: a rate there is no fault while it is 
 
 | corner | band | all bosses | boss × type cells |
 |---|---|---|---|
-| strong · full advice · at ace level | 95–100 | 94 (93–94) **below -1** | 24 below, 71 too few fights to say, 17 within |
-| weak · no advice · 3-4 below | 0–10 | 25 (24–26) **above +15** | 54 above, 18 too few fights to say, 15 within |
+| strong · full advice · at ace level | 95–100 | 94 (93–94) **below -1** | 24 below, 70 too few fights to say, 18 within |
+| weak · no advice · 3-4 below | 0–10 | 25 (24–26) **above +15** | 56 above, 17 too few fights to say, 15 within |
 
 ## Matchups (measured)
 
-From the measured run's fights without advice (the owner's choice, Dec 29; `matchups_measured.csv`), the classes the bands are read with: of 378 boss × type cells 118 strong (65 unsure), 170 neutral (94 unsure), 90 weak (29 unsure). Unsure: the cell's own interval reaches across the 10-point line.
+From the measured run's fights without advice (the owner's choice, Dec 29; `matchups_measured.csv`), the classes the bands are read with: of 378 boss × type cells 118 strong (64 unsure), 169 neutral (87 unsure), 91 weak (29 unsure). Unsure: the cell's own interval reaches across the 10-point line.
 
 
 ## As players arrived, all types (no band applies)

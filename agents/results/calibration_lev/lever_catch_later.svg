@@ -439,24 +439,24 @@
 <rect x="404" y="666" width="34" height="22" fill="#e0e6ec"/>
 <text x="421" y="681.46" font-size="11" fill="#191919" text-anchor="middle">+2</text>
 <text x="100" y="704.78" font-size="10.5" fill="#191919" text-anchor="end">Wally Mauville</text>
-<rect x="106" y="690" width="34" height="22" fill="#dae3ed"/>
-<text x="123" y="705.46" font-size="11" fill="#191919" text-anchor="middle">+3</text>
-<rect x="142" y="690" width="34" height="22" fill="#e1e7ec"/>
-<text x="159" y="705.46" font-size="11" fill="#191919" text-anchor="middle">+2</text>
-<rect x="178" y="690" width="34" height="22" fill="#c4d6ed"/>
+<rect x="106" y="690" width="34" height="22" fill="#dee5ec"/>
+<text x="123" y="705.46" font-size="11" fill="#191919" text-anchor="middle">+2</text>
+<rect x="142" y="690" width="34" height="22" fill="#f0efec"/>
+<text x="159" y="705.46" font-size="11" fill="#191919" text-anchor="middle">0</text>
+<rect x="178" y="690" width="34" height="22" fill="#c2d5ed"/>
 <text x="195" y="705.46" font-size="11" fill="#191919" text-anchor="middle">+6</text>
-<rect x="219" y="690" width="34" height="22" fill="#f0e0dc"/>
-<text x="236" y="705.46" font-size="11" fill="#191919" text-anchor="middle">-2</text>
-<rect x="255" y="690" width="34" height="22" fill="#f0e8e4"/>
-<text x="272" y="705.46" font-size="11" fill="#191919" text-anchor="middle">-1</text>
-<rect x="291" y="690" width="34" height="22" fill="#bdd2ed" stroke="#191919"/>
-<text x="308" y="705.46" font-size="11" fill="#191919" text-anchor="middle">+7</text>
-<rect x="332" y="690" width="34" height="22" fill="#e1e7ec"/>
-<text x="349" y="705.46" font-size="11" fill="#191919" text-anchor="middle">+2</text>
+<rect x="219" y="690" width="34" height="22" fill="#f0e6e2"/>
+<text x="236" y="705.46" font-size="11" fill="#191919" text-anchor="middle">-1</text>
+<rect x="255" y="690" width="34" height="22" fill="#f0efec"/>
+<text x="272" y="705.46" font-size="11" fill="#191919" text-anchor="middle">0</text>
+<rect x="291" y="690" width="34" height="22" fill="#b0cbee" stroke="#191919"/>
+<text x="308" y="705.46" font-size="11" fill="#191919" text-anchor="middle">+9</text>
+<rect x="332" y="690" width="34" height="22" fill="#d5e0ed"/>
+<text x="349" y="705.46" font-size="11" fill="#191919" text-anchor="middle">+4</text>
 <rect x="368" y="690" width="34" height="22" fill="#f0efec"/>
 <text x="385" y="705.46" font-size="11" fill="#191919" text-anchor="middle">0</text>
-<rect x="404" y="690" width="34" height="22" fill="#e9ebec"/>
-<text x="421" y="705.46" font-size="11" fill="#191919" text-anchor="middle">+1</text>
+<rect x="404" y="690" width="34" height="22" fill="#f0efec"/>
+<text x="421" y="705.46" font-size="11" fill="#191919" text-anchor="middle">0</text>
 <text x="100" y="728.78" font-size="10.5" fill="#191919" text-anchor="end">Wattson</text>
 <rect x="106" y="714" width="34" height="22" fill="#f0efec"/>
 <text x="123" y="729.46" font-size="11" fill="#191919" text-anchor="middle">0</text>
@@ -610,11 +610,11 @@
 <rect x="404" y="882" width="34" height="22" fill="#f0ece8"/>
 <text x="421" y="897.46" font-size="11" fill="#191919" text-anchor="middle">0</text>
 <text x="100" y="920.78" font-size="10.5" fill="#191919" text-anchor="end">All bosses</text>
-<rect x="106" y="906" width="34" height="22" fill="#ededec"/>
+<rect x="106" y="906" width="34" height="22" fill="#edeeec"/>
 <text x="123" y="921.46" font-size="11" fill="#191919" text-anchor="middle">0</text>
-<rect x="142" y="906" width="34" height="22" fill="#f0efec"/>
+<rect x="142" y="906" width="34" height="22" fill="#f0eeeb"/>
 <text x="159" y="921.46" font-size="11" fill="#191919" text-anchor="middle">0</text>
-<rect x="178" y="906" width="34" height="22" fill="#e9ebec"/>
+<rect x="178" y="906" width="34" height="22" fill="#eaebec"/>
 <text x="195" y="921.46" font-size="11" fill="#191919" text-anchor="middle">+1</text>
 <rect x="219" y="906" width="34" height="22" fill="#f0ece9"/>
 <text x="236" y="921.46" font-size="11" fill="#191919" text-anchor="middle">0</text>
@@ -737,23 +737,23 @@
 <rect x="404" y="1080" width="34" height="22" fill="#d3dfed" stroke="#191919"/>
 <text x="421" y="1095.46" font-size="11" fill="#191919" text-anchor="middle">+4</text>
 <text x="100" y="1118.78" font-size="10.5" fill="#191919" text-anchor="end">Wally Mauville</text>
-<rect x="106" y="1104" width="34" height="22" fill="#c2d5ed"/>
+<rect x="106" y="1104" width="34" height="22" fill="#c4d6ed"/>
 <text x="123" y="1119.46" font-size="11" fill="#191919" text-anchor="middle">+6</text>
-<rect x="142" y="1104" width="34" height="22" fill="#efd3ce"/>
-<text x="159" y="1119.46" font-size="11" fill="#191919" text-anchor="middle">-4</text>
-<rect x="178" y="1104" width="34" height="22" fill="#dee5ec"/>
-<text x="195" y="1119.46" font-size="11" fill="#191919" text-anchor="middle">+2</text>
-<rect x="219" y="1104" width="34" height="22" fill="#f0dcd8"/>
-<text x="236" y="1119.46" font-size="11" fill="#191919" text-anchor="middle">-2</text>
-<rect x="255" y="1104" width="34" height="22" fill="#ccdaed"/>
-<text x="272" y="1119.46" font-size="11" fill="#191919" text-anchor="middle">+5</text>
-<rect x="291" y="1104" width="34" height="22" fill="#e7eaec"/>
+<rect x="142" y="1104" width="34" height="22" fill="#f0e8e4"/>
+<text x="159" y="1119.46" font-size="11" fill="#191919" text-anchor="middle">-1</text>
+<rect x="178" y="1104" width="34" height="22" fill="#dae3ed"/>
+<text x="195" y="1119.46" font-size="11" fill="#191919" text-anchor="middle">+3</text>
+<rect x="219" y="1104" width="34" height="22" fill="#efd9d4"/>
+<text x="236" y="1119.46" font-size="11" fill="#191919" text-anchor="middle">-3</text>
+<rect x="255" y="1104" width="34" height="22" fill="#dae3ed"/>
+<text x="272" y="1119.46" font-size="11" fill="#191919" text-anchor="middle">+3</text>
+<rect x="291" y="1104" width="34" height="22" fill="#e9ebec"/>
 <text x="308" y="1119.46" font-size="11" fill="#191919" text-anchor="middle">+1</text>
-<rect x="332" y="1104" width="34" height="22" fill="#d5e0ed"/>
-<text x="349" y="1119.46" font-size="11" fill="#191919" text-anchor="middle">+4</text>
-<rect x="368" y="1104" width="34" height="22" fill="#d5e0ed"/>
-<text x="385" y="1119.46" font-size="11" fill="#191919" text-anchor="middle">+4</text>
-<rect x="404" y="1104" width="34" height="22" fill="#ccdaed" stroke="#191919"/>
+<rect x="332" y="1104" width="34" height="22" fill="#e1e7ec"/>
+<text x="349" y="1119.46" font-size="11" fill="#191919" text-anchor="middle">+2</text>
+<rect x="368" y="1104" width="34" height="22" fill="#dae3ed"/>
+<text x="385" y="1119.46" font-size="11" fill="#191919" text-anchor="middle">+3</text>
+<rect x="404" y="1104" width="34" height="22" fill="#ccdaed"/>
 <text x="421" y="1119.46" font-size="11" fill="#191919" text-anchor="middle">+5</text>
 <text x="100" y="1142.78" font-size="10.5" fill="#191919" text-anchor="end">Wattson</text>
 <rect x="106" y="1128" width="34" height="22" fill="#f0efec"/>
@@ -908,22 +908,22 @@
 <rect x="404" y="1296" width="34" height="22" fill="#efbeb7"/>
 <text x="421" y="1311.46" font-size="11" fill="#191919" text-anchor="middle">-7</text>
 <text x="100" y="1334.78" font-size="10.5" fill="#191919" text-anchor="end">All bosses</text>
-<rect x="106" y="1320" width="34" height="22" fill="#e3e8ec"/>
+<rect x="106" y="1320" width="34" height="22" fill="#e3e8ec" stroke="#191919"/>
 <text x="123" y="1335.46" font-size="11" fill="#191919" text-anchor="middle">+2</text>
-<rect x="142" y="1320" width="34" height="22" fill="#dde4ed" stroke="#191919"/>
+<rect x="142" y="1320" width="34" height="22" fill="#dce4ed" stroke="#191919"/>
 <text x="159" y="1335.46" font-size="11" fill="#191919" text-anchor="middle">+3</text>
-<rect x="178" y="1320" width="34" height="22" fill="#e5e9ec"/>
+<rect x="178" y="1320" width="34" height="22" fill="#e4e8ec"/>
 <text x="195" y="1335.46" font-size="11" fill="#191919" text-anchor="middle">+2</text>
 <rect x="219" y="1320" width="34" height="22" fill="#e9ebec"/>
 <text x="236" y="1335.46" font-size="11" fill="#191919" text-anchor="middle">+1</text>
-<rect x="255" y="1320" width="34" height="22" fill="#d6e1ed" stroke="#191919"/>
-<text x="272" y="1335.46" font-size="11" fill="#191919" text-anchor="middle">+4</text>
+<rect x="255" y="1320" width="34" height="22" fill="#d7e1ed" stroke="#191919"/>
+<text x="272" y="1335.46" font-size="11" fill="#191919" text-anchor="middle">+3</text>
 <rect x="291" y="1320" width="34" height="22" fill="#e6e9ec"/>
 <text x="308" y="1335.46" font-size="11" fill="#191919" text-anchor="middle">+1</text>
-<rect x="332" y="1320" width="34" height="22" fill="#cfdced" stroke="#191919"/>
-<text x="349" y="1335.46" font-size="11" fill="#191919" text-anchor="middle">+5</text>
-<rect x="368" y="1320" width="34" height="22" fill="#cedced" stroke="#191919"/>
+<rect x="332" y="1320" width="34" height="22" fill="#d0dded" stroke="#191919"/>
+<text x="349" y="1335.46" font-size="11" fill="#191919" text-anchor="middle">+4</text>
+<rect x="368" y="1320" width="34" height="22" fill="#cfdced" stroke="#191919"/>
 <text x="385" y="1335.46" font-size="11" fill="#191919" text-anchor="middle">+5</text>
-<rect x="404" y="1320" width="34" height="22" fill="#d8e1ed" stroke="#191919"/>
+<rect x="404" y="1320" width="34" height="22" fill="#d7e1ed" stroke="#191919"/>
 <text x="421" y="1335.46" font-size="11" fill="#191919" text-anchor="middle">+3</text>
 </svg>

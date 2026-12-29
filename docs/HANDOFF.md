@@ -51,11 +51,11 @@ is what a new session needs; the Dec 28 block below is how it came about.**
   from the measured run's fights without advice; the classes are saved in
   `agents/sim/calibration/matchups_measured.csv` (`matchup.py --save`) and are the default of `report.py`, `plan.py`
   and `levers.py` (`--matchups measured`). The report with them: `agents/results/calibration_ctl_measured/` (569
-  pooled cells with a band: 62 within, 135 below, 218 above, 154 too few fights). A third top-up settles the
-  regrouped cells: 38,636 fights of the old configuration, lines in `agents/results/calibration_ctl/topup3/TYPE.sh`,
-  sent to the 18 machines to run in their first checkout when their lever run has ended (log to end `ALL-DONE-4`).
-  When it is in: join as before, pack into `agents/results/sim_ctl_TYPE.csv.gz`, `matchup.py --save` once more (then
-  the classes stand), `report.py` into `calibration_ctl` and `calibration_ctl_measured`, `check.py`.
+  pooled cells with a band: 62 within, 135 below, 218 above, 154 too few fights). The third top-up is in (Dec 29, 09:00 UTC): 38,636 fights
+  more, all 18 machines, one configuration; the measured run is 329,304 rows (326,509 fights). The classes were saved
+  once more from it (11 of 378 moved) and **stand from here**: do not save them again from later fights, or the
+  cells regroup with every run. Against the bands now, 569 pooled cells: 77 within, 142 below, 235 above, 115 too few
+  fights. `plan.py` would still fight 30,565 for 51 cells; not sent: the picture does not hang on them.
 - **The 18 simulator machines** are cloud sessions of this account titled by their type; a new session finds them
   with the session list and sends each a message (their brief: `agents/sim/calibration/MACHINE.md`). Each keeps a
   first checkout (branch `claude/ctl-TYPE`, the measured run's ROM, never rebuilt) and a second one for lever runs

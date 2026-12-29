@@ -34,21 +34,21 @@ Made by `agents/sim/calibration/levers.py`: 15 what-if runs beside the game as i
 
 | switch | cells | can be told | mean change (calculated) | most | brought in | jumped past | thrown out | distance to the bands (calculated) | closed (calculated) |
 |---|---|---|---|---|---|---|---|---|---|
-| advice_no_tm | 360 | 90 | -4 | -31 | 11 | 4 | 20 | 3391 → 3811 | -12% |
-| advice_one | 360 | 63 | -2 | -22 | 19 | 1 | 6 | 3391 → 3411 | -1% |
-| boss_no_items | 542 | 209 | +6 | +32 | 27 | 5 | 41 | 6085 → 7002 | -15% |
-| boss_no_relief | 542 | 79 | -1 | -30 | 14 | 2 | 14 | 6085 → 6072 | 0% |
-| boss_one_fewer | 540 | 298 | +9 | +34 | 50 | 12 | 65 | 6057 → 6661 | -10% |
-| boss_own_first_two | 542 | 89 | 0 | -27 | 28 | 0 | 11 | 6085 → 5587 | 8% |
-| boss_plain | 542 | 438 | +19 | +55 | 56 | 75 | 103 | 6085 → 9438 | -55% |
-| boss_sharp | 542 | 73 | -2 | -32 | 14 | 2 | 15 | 6085 → 6291 | -3% |
+| advice_no_tm | 360 | 90 | -4 | -31 | 11 | 4 | 20 | 3344 → 3753 | -12% |
+| advice_one | 360 | 63 | -2 | -22 | 19 | 1 | 6 | 3344 → 3362 | -1% |
+| boss_no_items | 542 | 209 | +6 | +32 | 28 | 5 | 40 | 6046 → 6967 | -15% |
+| boss_no_relief | 542 | 79 | -1 | -30 | 14 | 2 | 15 | 6046 → 6036 | 0% |
+| boss_one_fewer | 540 | 297 | +9 | +34 | 50 | 13 | 65 | 6018 → 6661 | -11% |
+| boss_own_first_two | 542 | 89 | 0 | -27 | 28 | 0 | 11 | 6046 → 5549 | 8% |
+| boss_plain | 542 | 438 | +19 | +55 | 54 | 79 | 102 | 6046 → 9462 | -56% |
+| boss_sharp | 542 | 73 | -2 | -32 | 14 | 2 | 15 | 6046 → 6249 | -3% |
 | boss_soft_pair | 351 | 162 | +8 | +44 | 14 | 17 | 44 | 3759 → 4925 | -31% |
-| boss_spread_far | 540 | 265 | +8 | +30 | 45 | 9 | 50 | 6057 → 6381 | -5% |
-| boss_spread_near | 540 | 297 | -9 | -35 | 48 | 13 | 40 | 6060 → 7044 | -16% |
-| catch_earlier | 513 | 49 | -1 | -20 | 6 | 1 | 11 | 5918 → 6122 | -3% |
-| catch_later | 353 | 35 | +1 | +18 | 4 | 0 | 7 | 3961 → 3952 | 0% |
-| tm_move_more | 542 | 137 | +4 | +28 | 30 | 0 | 24 | 6085 → 6019 | 1% |
-| tms_later | 353 | 16 | 0 | +10 | 0 | 0 | 2 | 3961 → 4019 | -1% |
+| boss_spread_far | 540 | 266 | +8 | +30 | 45 | 10 | 51 | 6018 → 6363 | -6% |
+| boss_spread_near | 540 | 297 | -9 | -35 | 47 | 13 | 38 | 6021 → 6995 | -16% |
+| catch_earlier | 513 | 46 | -1 | -20 | 5 | 1 | 10 | 5880 → 6095 | -4% |
+| catch_later | 353 | 34 | +1 | +18 | 4 | 0 | 6 | 3922 → 3921 | 0% |
+| tm_move_more | 542 | 136 | +4 | +28 | 29 | 0 | 24 | 6047 → 5986 | 1% |
+| tms_later | 353 | 16 | 0 | +10 | 1 | 0 | 2 | 3922 → 3973 | -1% |
 
 ## advice_no_tm
 
@@ -62,7 +62,7 @@ Picture: [PNG](lever_advice_no_tm.png), [SVG](lever_advice_no_tm.svg)
 | Rival Rustboro | 18 | 8 | -7 | -21 | Rival Rustboro · weak types · full advice · 3-4 below |
 | Brawly | 18 | 13 | -10 | -26 | Brawly · weak types · full advice · 1-2 below |
 | Rival Route 110 | 18 | 2 | -3 | -15 | Rival Route 110 · weak types · full advice · at ace level |
-| Wally Mauville | 18 | 2 | -2 | -14 | Wally Mauville · weak types · full advice · 1-2 below |
+| Wally Mauville | 18 | 2 | -1 | -9 | Wally Mauville · weak types · full advice · 1-2 below |
 | Wattson | 18 | 5 | -6 | -14 | Wattson · neutral types · full advice · 3-4 below |
 | Flannery | 18 | 2 | -2 | -14 | Flannery · weak types · full advice · 1-2 below |
 | Norman | 18 | 8 | -6 | -17 | Norman · neutral types · full advice · 3-4 below |
@@ -99,7 +99,7 @@ Picture: [PNG](lever_advice_no_tm.png), [SVG](lever_advice_no_tm.svg)
 | matchup class | cells | can be told | mean change (calculated) | most | where |
 |---|---|---|---|---|---|
 | strong | 120 | 19 | -2 | -31 | Roxanne · strong types · full advice · 3-4 below |
-| neutral | 120 | 35 | -3 | -26 | Brawly · neutral types · full advice · 1-2 below |
+| neutral | 120 | 35 | -4 | -26 | Brawly · neutral types · full advice · 1-2 below |
 | weak | 120 | 36 | -5 | -28 | Roxanne · weak types · full advice · 1-2 below |
 
 ### Out-of-band cells brought into the band
@@ -164,7 +164,7 @@ Picture: [PNG](lever_advice_one.png), [SVG](lever_advice_one.svg)
 | Rival Rustboro | 18 | 4 | -3 | -22 | Rival Rustboro · weak types · full advice · 3-4 below |
 | Brawly | 18 | 6 | -6 | -19 | Brawly · weak types · full advice · 1-2 below |
 | Rival Route 110 | 18 | 3 | -1 | -18 | Rival Route 110 · weak types · full advice · at ace level |
-| Wally Mauville | 18 | 2 | +1 | +8 | Wally Mauville · neutral types · full advice · 1-2 below |
+| Wally Mauville | 18 | 2 | +1 | +10 | Wally Mauville · neutral types · full advice · 1-2 below |
 | Wattson | 18 | 2 | -4 | -11 | Wattson · weak types · full advice · at ace level |
 | Flannery | 18 | 3 | -3 | -21 | Flannery · weak types · full advice · 1-2 below |
 | Norman | 18 | 3 | -4 | -19 | Norman · neutral types · full advice · 3-4 below |
@@ -215,11 +215,11 @@ Picture: [PNG](lever_advice_one.png), [SVG](lever_advice_one.svg)
 | Wattson · weak types · full advice · at ace level | 88 (78–93) | 76 (66–84) | -11 (-22 to -1) | 75–85 |
 | Flannery · weak types · full advice · at ace level | 96 (90–99) | 85 (76–91) | -11 (-21 to -4) | 75–85 |
 | Wally Victory Road · weak types · full advice · 3-4 below | 31 (23–40) | 42 (33–51) | +11 (+1 to +21) | 40–60 |
+| Wally Mauville · neutral types · full advice · 1-2 below | 79 (69–86) | 89 (80–94) | +10 (+2 to +20) | 80–90 |
 | Roxanne · weak types · full advice · 1-2 below | 78 (69–84) | 68 (60–76) | -9 (-18 to -1) | 60–75 |
 | Juan · neutral types · full advice · 1-2 below | 92 (88–95) | 83 (78–88) | -9 (-15 to -3) | 80–90 |
 | Roxanne · neutral types · partial advice · at ace level | 90 (84–94) | 81 (74–87) | -9 (-14 to -5) | 78–88 |
 | Rival Route 119 · strong types · partial advice · 1-2 below | 76 (66–84) | 85 (76–91) | +9 (+1 to +18) | 80–90 |
-| Wally Mauville · neutral types · full advice · 1-2 below | 77 (68–84) | 85 (77–91) | +8 (0 to +17) | 80–90 |
 | Roxanne · weak types · full advice · at ace level | 92 (86–96) | 85 (78–90) | -8 (-14 to -2) | 75–85 |
 | Sidney · strong types · full advice · at ace level | 90 (83–94) | 98 (93–99) | +8 (+4 to +14) | 95–100 |
 | Drake · weak types · partial advice · at ace level | 77 (68–83) | 70 (61–77) | -7 (-14 to 0) | 60–75 |
@@ -258,7 +258,7 @@ Picture: [PNG](lever_boss_no_items.png), [SVG](lever_boss_no_items.svg)
 | Rival Rustboro | 27 | 0 | 0 | 0 | Rival Rustboro · strong types · full advice · at ace level |
 | Brawly | 27 | 1 | +2 | +6 | Brawly · weak types · partial advice · at ace level |
 | Rival Route 110 | 27 | 12 | +5 | +15 | Rival Route 110 · strong types · full advice · 3-4 below |
-| Wally Mauville | 27 | 4 | +2 | +9 | Wally Mauville · strong types · full advice · 3-4 below |
+| Wally Mauville | 27 | 4 | +3 | +10 | Wally Mauville · neutral types · partial advice · 3-4 below |
 | Wattson | 27 | 3 | +2 | +12 | Wattson · weak types · no advice · 1-2 below |
 | Flannery | 27 | 11 | +4 | +21 | Flannery · weak types · no advice · 1-2 below |
 | Norman | 27 | 4 | +3 | +12 | Norman · neutral types · partial advice · 3-4 below |
@@ -280,8 +280,8 @@ Picture: [PNG](lever_boss_no_items.png), [SVG](lever_boss_no_items.svg)
 | advice | cells | can be told | mean change (calculated) | most | where |
 |---|---|---|---|---|---|
 | full advice | 180 | 69 | +6 | +32 | Phoebe · weak types · full advice · 1-2 below |
-| partial advice | 180 | 65 | +6 | +26 | Phoebe · weak types · partial advice · at ace level |
-| no advice | 182 | 75 | +6 | +28 | Rival Ever Grande · neutral types · no advice · 1-2 below |
+| partial advice | 180 | 66 | +6 | +26 | Phoebe · weak types · partial advice · at ace level |
+| no advice | 182 | 74 | +6 | +28 | Rival Ever Grande · neutral types · no advice · 1-2 below |
 
 ### By level step
 
@@ -296,8 +296,8 @@ Picture: [PNG](lever_boss_no_items.png), [SVG](lever_boss_no_items.svg)
 | matchup class | cells | can be told | mean change (calculated) | most | where |
 |---|---|---|---|---|---|
 | strong | 181 | 38 | +3 | +21 | Rival Ever Grande · strong types · partial advice · 3-4 below |
-| neutral | 181 | 85 | +6 | +28 | Rival Ever Grande · neutral types · full advice · at ace level |
-| weak | 180 | 86 | +9 | +32 | Phoebe · weak types · full advice · 1-2 below |
+| neutral | 181 | 86 | +6 | +28 | Rival Ever Grande · neutral types · full advice · at ace level |
+| weak | 180 | 85 | +9 | +32 | Phoebe · weak types · full advice · 1-2 below |
 
 ### Out-of-band cells brought into the band
 
@@ -323,6 +323,7 @@ Picture: [PNG](lever_boss_no_items.png), [SVG](lever_boss_no_items.svg)
 | Rival Route 110 · neutral types · no advice · at ace level | 58 (50–65) | 70 (63–76) | +12 (+6 to +19) | 60–75 |
 | Rival Lilycove · neutral types · no advice · at ace level | 55 (49–62) | 67 (61–73) | +12 (+6 to +18) | 60–75 |
 | Rival Route 119 · neutral types · no advice · at ace level | 58 (51–65) | 69 (62–75) | +11 (+5 to +17) | 60–75 |
+| Wally Mauville · neutral types · partial advice · 3-4 below | 45 (35–56) | 55 (44–65) | +10 (+2 to +20) | 50–65 |
 | Rival Lilycove · strong types · partial advice · 3-4 below | 63 (51–74) | 73 (61–83) | +10 (+1 to +21) | 65–80 |
 | Rival Ever Grande · strong types · partial advice · at ace level | 78 (70–85) | 88 (81–93) | +10 (+3 to +18) | 88–95 |
 | Rival Ever Grande · weak types · full advice · 1-2 below | 55 (46–64) | 65 (56–73) | +10 (+1 to +19) | 60–75 |
@@ -383,10 +384,8 @@ Picture: [PNG](lever_boss_no_items.png), [SVG](lever_boss_no_items.svg)
 | Wally Victory Road · neutral types · partial advice · at ace level | 87 (79–92) | 95 (89–98) | +8 (+1 to +16) | 78–88 |
 | Flannery · neutral types · partial advice · 3-4 below | 62 (55–69) | 69 (62–76) | +7 (+4 to +12) | 50–65 |
 | Wallace · neutral types · full advice · 1-2 below | 87 (81–92) | 94 (89–97) | +7 (+1 to +14) | 80–90 |
-| Wally Mauville · weak types · no advice · 3-4 below | 6 (3–14) | 12 (7–22) | +6 (+1 to +14) | 0–10 |
 | Wallace · strong types · partial advice · at ace level | 95 (90–98) | 99 (95–100) | +4 (+1 to +9) | 88–95 |
-
-1 more in `levers.csv`.
+| Wallace · strong types · full advice · 1-2 below | 97 (92–99) | 100 (97–100) | +3 (0 to +8) | 90–97 |
 
 ## boss_no_relief
 
@@ -401,7 +400,7 @@ Picture: [PNG](lever_boss_no_relief.png), [SVG](lever_boss_no_relief.svg)
 | Rival Rustboro | 27 | 0 | 0 | +3 | Rival Rustboro · strong types · full advice · 1-2 below |
 | Brawly | 27 | 3 | +1 | +10 | Brawly · weak types · full advice · at ace level |
 | Rival Route 110 | 27 | 9 | -5 | -17 | Rival Route 110 · neutral types · full advice · at ace level |
-| Wally Mauville | 27 | 1 | 0 | +5 | Wally Mauville · weak types · no advice · at ace level |
+| Wally Mauville | 27 | 1 | 0 | +4 | Wally Mauville · weak types · no advice · at ace level |
 | Wattson | 27 | 11 | +5 | +26 | Wattson · weak types · no advice · 1-2 below |
 | Flannery | 27 | 1 | 0 | +11 | Flannery · weak types · no advice · 1-2 below |
 | Norman | 27 | 1 | 0 | -2 | Norman · neutral types · partial advice · 1-2 below |
@@ -485,6 +484,7 @@ Picture: [PNG](lever_boss_no_relief.png), [SVG](lever_boss_no_relief.svg)
 | Wattson · weak types · no advice · 3-4 below | 4 (1–10) | 14 (8–23) | +10 (+3 to +19) | 0–10 |
 | Rival Ever Grande · neutral types · no advice · at ace level | 63 (54–71) | 53 (44–62) | -10 (-18 to -3) | 60–75 |
 | Drake · strong types · full advice · at ace level | 97 (93–99) | 91 (85–94) | -6 (-12 to -2) | 95–100 |
+| Wally Mauville · weak types · no advice · at ace level | 53 (43–62) | 57 (47–66) | +4 (0 to +10) | 40–55 |
 | Rival Route 119 · neutral types · no advice · 3-4 below | 21 (16–27) | 17 (12–23) | -4 (-8 to 0) | 20–35 |
 
 ## boss_one_fewer
@@ -499,7 +499,7 @@ Picture: [PNG](lever_boss_one_fewer.png), [SVG](lever_boss_one_fewer.svg)
 | Rival Rustboro | 27 | 24 | +14 | +26 | Rival Rustboro · strong types · no advice · 3-4 below |
 | Brawly | 27 | 19 | +9 | +21 | Brawly · strong types · full advice · 3-4 below |
 | Rival Route 110 | 27 | 23 | +14 | +24 | Rival Route 110 · weak types · no advice · at ace level |
-| Wally Mauville | 27 | 25 | +11 | +22 | Wally Mauville · strong types · full advice · 3-4 below |
+| Wally Mauville | 27 | 24 | +11 | +22 | Wally Mauville · strong types · full advice · 3-4 below |
 | Wattson | 27 | 4 | +5 | +12 | Wattson · strong types · no advice · 3-4 below |
 | Flannery | 27 | 5 | +3 | +19 | Flannery · weak types · no advice · 1-2 below |
 | Norman | 27 | 10 | +7 | +19 | Norman · neutral types · partial advice · 3-4 below |
@@ -521,7 +521,7 @@ Picture: [PNG](lever_boss_one_fewer.png), [SVG](lever_boss_one_fewer.svg)
 | advice | cells | can be told | mean change (calculated) | most | where |
 |---|---|---|---|---|---|
 | full advice | 180 | 97 | +9 | +32 | Rival Route 119 · strong types · full advice · 3-4 below |
-| partial advice | 180 | 94 | +9 | +30 | Rival Route 119 · weak types · partial advice · 1-2 below |
+| partial advice | 180 | 93 | +9 | +30 | Rival Route 119 · weak types · partial advice · 1-2 below |
 | no advice | 180 | 107 | +10 | +34 | Roxanne · weak types · no advice · at ace level |
 
 ### By level step
@@ -530,7 +530,7 @@ Picture: [PNG](lever_boss_one_fewer.png), [SVG](lever_boss_one_fewer.svg)
 |---|---|---|---|---|---|
 | At ace level | 180 | 80 | +7 | +34 | Roxanne · weak types · no advice · at ace level |
 | 1-2 below | 180 | 100 | +10 | +32 | Roxanne · neutral types · no advice · 1-2 below |
-| 3-4 below | 180 | 118 | +11 | +32 | Rival Route 119 · strong types · full advice · 3-4 below |
+| 3-4 below | 180 | 117 | +11 | +32 | Rival Route 119 · strong types · full advice · 3-4 below |
 
 ### By matchup class
 
@@ -538,7 +538,7 @@ Picture: [PNG](lever_boss_one_fewer.png), [SVG](lever_boss_one_fewer.svg)
 |---|---|---|---|---|---|
 | strong | 180 | 72 | +6 | +32 | Rival Route 119 · strong types · full advice · 3-4 below |
 | neutral | 180 | 113 | +10 | +32 | Roxanne · neutral types · no advice · 1-2 below |
-| weak | 180 | 113 | +12 | +34 | Roxanne · weak types · no advice · at ace level |
+| weak | 180 | 112 | +12 | +34 | Roxanne · weak types · no advice · at ace level |
 
 ### Out-of-band cells brought into the band
 
@@ -554,12 +554,12 @@ Picture: [PNG](lever_boss_one_fewer.png), [SVG](lever_boss_one_fewer.svg)
 | Rival Ever Grande · neutral types · partial advice · at ace level | 55 (46–64) | 78 (70–85) | +23 (+15 to +33) | 78–88 |
 | Wally Mauville · strong types · partial advice · 3-4 below | 58 (50–65) | 80 (74–85) | +22 (+15 to +30) | 65–80 |
 | Rival Rustboro · strong types · full advice · 3-4 below | 61 (53–67) | 81 (74–86) | +20 (+14 to +27) | 80–90 |
+| Wally Mauville · neutral types · full advice · 3-4 below | 49 (38–60) | 69 (58–78) | +20 (+9 to +31) | 65–80 |
 | Rival Lilycove · weak types · no advice · at ace level | 35 (25–46) | 55 (44–65) | +20 (+9 to +32) | 40–55 |
 | Rival Ever Grande · neutral types · partial advice · 1-2 below | 50 (41–59) | 69 (60–77) | +19 (+11 to +28) | 68–80 |
 | Rival Lilycove · neutral types · no advice · 1-2 below | 40 (34–47) | 60 (53–66) | +19 (+14 to +25) | 45–60 |
 | Brawly · weak types · partial advice · at ace level | 43 (34–53) | 62 (52–71) | +19 (+10 to +29) | 60–75 |
 | Norman · neutral types · partial advice · 3-4 below | 40 (34–47) | 59 (52–65) | +19 (+11 to +26) | 50–65 |
-| Wally Mauville · neutral types · full advice · 3-4 below | 48 (38–58) | 66 (56–75) | +18 (+9 to +28) | 65–80 |
 | Drake · neutral types · full advice · 1-2 below | 68 (58–76) | 86 (78–91) | +18 (+8 to +28) | 80–90 |
 | Roxanne · neutral types · partial advice · 1-2 below | 60 (52–67) | 78 (70–83) | +18 (+10 to +25) | 68–80 |
 | Rival Route 119 · weak types · partial advice · 3-4 below | 12 (7–22) | 30 (21–41) | +18 (+9 to +28) | 25–40 |
@@ -570,6 +570,7 @@ Picture: [PNG](lever_boss_one_fewer.png), [SVG](lever_boss_one_fewer.svg)
 | Sidney · weak types · full advice · 1-2 below | 55 (42–67) | 72 (59–81) | +17 (+1 to +32) | 60–75 |
 | Rival Route 119 · neutral types · no advice · at ace level | 58 (51–65) | 74 (68–80) | +16 (+10 to +23) | 60–75 |
 | Rival Lilycove · neutral types · no advice · at ace level | 55 (49–62) | 72 (66–77) | +16 (+11 to +22) | 60–75 |
+| Wally Mauville · neutral types · partial advice · 3-4 below | 45 (35–56) | 61 (50–71) | +16 (+6 to +27) | 50–65 |
 | Rival Route 110 · neutral types · no advice · at ace level | 58 (50–65) | 74 (67–80) | +16 (+10 to +23) | 60–75 |
 | Rival Route 110 · strong types · no advice · 3-4 below | 32 (23–43) | 48 (37–58) | +15 (+5 to +26) | 35–50 |
 | Rival Lilycove · weak types · no advice · 1-2 below | 20 (13–30) | 35 (25–46) | +15 (+3 to +27) | 25–40 |
@@ -579,7 +580,6 @@ Picture: [PNG](lever_boss_one_fewer.png), [SVG](lever_boss_one_fewer.svg)
 | Rival Route 110 · weak types · no advice · 1-2 below | 15 (9–23) | 29 (21–39) | +14 (+5 to +24) | 25–40 |
 | Rival Route 110 · strong types · no advice · 1-2 below | 59 (48–69) | 72 (62–81) | +14 (+8 to +23) | 60–75 |
 | Phoebe · weak types · full advice · 3-4 below | 34 (24–45) | 48 (37–58) | +14 (+3 to +25) | 40–60 |
-| Wally Mauville · neutral types · full advice · 1-2 below | 77 (68–84) | 90 (83–94) | +13 (+5 to +22) | 80–90 |
 | Wally Mauville · strong types · full advice · 1-2 below | 82 (75–87) | 94 (90–97) | +13 (+8 to +19) | 90–97 |
 | Rival Ever Grande · strong types · partial advice · at ace level | 78 (70–85) | 91 (84–95) | +12 (+5 to +21) | 88–95 |
 | Rival Route 110 · neutral types · no advice · 1-2 below | 35 (28–42) | 47 (40–54) | +12 (+6 to +19) | 45–60 |
@@ -603,6 +603,7 @@ Picture: [PNG](lever_boss_one_fewer.png), [SVG](lever_boss_one_fewer.svg)
 | Rival Rustboro · neutral types · partial advice · 3-4 below | 46 (36–57) | 66 (55–76) | +20 (+9 to +31) | 50–65 |
 | Rival Ever Grande · neutral types · partial advice · 3-4 below | 47 (38–56) | 66 (57–74) | +19 (+10 to +28) | 50–65 |
 | Rival Ever Grande · strong types · partial advice · 1-2 below | 75 (67–82) | 92 (86–96) | +18 (+10 to +26) | 80–90 |
+| Wally Mauville · neutral types · full advice · 1-2 below | 79 (69–86) | 95 (88–98) | +16 (+8 to +26) | 80–90 |
 
 ### In-band cells thrown out
 
@@ -771,7 +772,7 @@ Picture: [PNG](lever_boss_plain.png), [SVG](lever_boss_plain.svg)
 | Rival Rustboro | 27 | 0 | 0 | 0 | Rival Rustboro · strong types · full advice · at ace level |
 | Brawly | 27 | 27 | +22 | +37 | Brawly · strong types · no advice · 3-4 below |
 | Rival Route 110 | 27 | 27 | +29 | +46 | Rival Route 110 · weak types · no advice · at ace level |
-| Wally Mauville | 27 | 27 | +20 | +38 | Wally Mauville · weak types · full advice · at ace level |
+| Wally Mauville | 27 | 27 | +19 | +36 | Wally Mauville · neutral types · partial advice · 3-4 below |
 | Wattson | 27 | 24 | +18 | +35 | Wattson · weak types · no advice · 1-2 below |
 | Flannery | 27 | 21 | +17 | +51 | Flannery · weak types · no advice · 3-4 below |
 | Norman | 27 | 22 | +18 | +40 | Norman · weak types · partial advice · 1-2 below |
@@ -824,7 +825,6 @@ Picture: [PNG](lever_boss_plain.png), [SVG](lever_boss_plain.svg)
 | Rival Lilycove · weak types · full advice · 3-4 below | 9 (4–17) | 49 (38–60) | +40 (+30 to +51) | 40–60 |
 | Rival Lilycove · weak types · full advice · at ace level | 46 (36–57) | 85 (76–91) | +39 (+28 to +50) | 75–85 |
 | Rival Route 110 · weak types · partial advice · at ace level | 30 (22–40) | 68 (58–76) | +38 (+27 to +49) | 60–75 |
-| Wally Mauville · weak types · full advice · at ace level | 46 (36–57) | 84 (74–90) | +38 (+28 to +48) | 75–85 |
 | Brawly · neutral types · no advice · 1-2 below | 21 (15–28) | 56 (49–64) | +36 (+28 to +44) | 45–60 |
 | Rival Route 119 · neutral types · full advice · 1-2 below | 46 (39–53) | 82 (76–86) | +36 (+29 to +42) | 80–90 |
 | Brawly · neutral types · partial advice · 1-2 below | 35 (28–43) | 70 (62–77) | +35 (+27 to +43) | 68–80 |
@@ -838,17 +838,16 @@ Picture: [PNG](lever_boss_plain.png), [SVG](lever_boss_plain.svg)
 | Rival Route 110 · weak types · full advice · at ace level | 45 (36–55) | 77 (68–84) | +32 (+22 to +42) | 75–85 |
 | Rival Route 119 · weak types · full advice · at ace level | 54 (43–64) | 85 (76–91) | +31 (+21 to +42) | 75–85 |
 | Rival Route 110 · strong types · partial advice · 3-4 below | 35 (25–46) | 65 (54–75) | +30 (+21 to +41) | 65–80 |
-| Wally Mauville · weak types · partial advice · at ace level | 45 (35–56) | 75 (65–83) | +30 (+20 to +41) | 60–75 |
-| Wally Mauville · weak types · partial advice · 1-2 below | 28 (19–38) | 58 (47–68) | +30 (+21 to +41) | 45–60 |
-| Wally Mauville · weak types · partial advice · 3-4 below | 9 (4–17) | 36 (27–47) | +28 (+18 to +39) | 25–40 |
 | Rival Route 119 · weak types · partial advice · 3-4 below | 12 (7–22) | 40 (30–51) | +28 (+18 to +39) | 25–40 |
-| Wally Mauville · neutral types · full advice · 3-4 below | 48 (38–58) | 75 (66–82) | +27 (+18 to +37) | 65–80 |
 | Rival Route 119 · neutral types · partial advice · at ace level | 60 (53–67) | 86 (81–91) | +26 (+20 to +33) | 78–88 |
 | Wally Mauville · strong types · full advice · 3-4 below | 57 (49–64) | 83 (77–88) | +26 (+20 to +33) | 80–90 |
 | Roxanne · strong types · partial advice · 3-4 below | 44 (33–55) | 69 (58–78) | +25 (+15 to +36) | 65–80 |
 | Rival Route 110 · neutral types · partial advice · at ace level | 62 (55–69) | 87 (81–91) | +24 (+18 to +32) | 78–88 |
+| Wally Mauville · weak types · full advice · 3-4 below | 18 (12–27) | 42 (33–52) | +24 (+16 to +34) | 40–60 |
 | Roxanne · neutral types · full advice · 1-2 below | 66 (58–73) | 89 (84–93) | +24 (+18 to +31) | 80–90 |
 | Rival Route 119 · strong types · full advice · 1-2 below | 72 (62–81) | 96 (90–99) | +24 (+16 to +34) | 90–97 |
+| Wally Mauville · weak types · full advice · 1-2 below | 43 (34–53) | 66 (56–75) | +23 (+15 to +32) | 60–75 |
+| Wally Mauville · neutral types · full advice · 3-4 below | 49 (38–60) | 71 (61–80) | +22 (+13 to +33) | 65–80 |
 | Brawly · strong types · full advice · 1-2 below | 76 (67–83) | 96 (90–98) | +20 (+12 to +29) | 90–97 |
 | Brawly · neutral types · full advice · 1-2 below | 64 (57–71) | 84 (77–89) | +19 (+13 to +27) | 80–90 |
 | Rival Ever Grande · strong types · full advice · 1-2 below | 76 (67–83) | 95 (90–98) | +19 (+12 to +27) | 90–97 |
@@ -856,8 +855,10 @@ Picture: [PNG](lever_boss_plain.png), [SVG](lever_boss_plain.svg)
 | Brawly · neutral types · no advice · 3-4 below | 2 (1–6) | 21 (16–28) | +19 (+13 to +26) | 20–35 |
 | Rival Route 119 · strong types · full advice · at ace level | 78 (67–85) | 96 (90–99) | +19 (+10 to +29) | 95–100 |
 | Wattson · neutral types · full advice · 3-4 below | 57 (48–65) | 75 (67–82) | +18 (+9 to +28) | 65–80 |
+| Brawly · strong types · partial advice · 1-2 below | 63 (53–72) | 81 (72–87) | +18 (+10 to +27) | 80–90 |
+| Rival Route 110 · strong types · full advice · at ace level | 80 (70–87) | 98 (91–99) | +18 (+11 to +27) | 95–100 |
 
-16 more in `levers.csv`.
+14 more in `levers.csv`.
 
 ### Cells that jumped past their band
 
@@ -893,8 +894,8 @@ Picture: [PNG](lever_boss_plain.png), [SVG](lever_boss_plain.svg)
 | Rival Ever Grande · neutral types · partial advice · at ace level | 55 (46–64) | 92 (85–95) | +37 (+29 to +46) | 78–88 |
 | Rival Ever Grande · neutral types · partial advice · 1-2 below | 50 (41–59) | 87 (79–92) | +37 (+27 to +46) | 68–80 |
 | Rival Ever Grande · neutral types · partial advice · 3-4 below | 47 (38–56) | 83 (76–89) | +37 (+27 to +46) | 50–65 |
+| Wally Mauville · neutral types · partial advice · 3-4 below | 45 (35–56) | 81 (71–88) | +36 (+25 to +48) | 50–65 |
 | Rival Route 119 · strong types · partial advice · 3-4 below | 48 (37–58) | 84 (74–90) | +36 (+25 to +48) | 65–80 |
-| Wally Mauville · neutral types · partial advice · 3-4 below | 45 (36–55) | 81 (72–87) | +36 (+26 to +46) | 50–65 |
 | Roxanne · neutral types · no advice · 1-2 below | 39 (32–47) | 75 (68–81) | +36 (+28 to +43) | 45–60 |
 | Brawly · weak types · partial advice · at ace level | 43 (34–53) | 78 (69–85) | +35 (+26 to +45) | 60–75 |
 | Rival Ever Grande · weak types · partial advice · 1-2 below | 42 (34–51) | 78 (69–84) | +35 (+26 to +44) | 45–60 |
@@ -904,7 +905,7 @@ Picture: [PNG](lever_boss_plain.png), [SVG](lever_boss_plain.svg)
 | Rival Lilycove · strong types · partial advice · 3-4 below | 63 (51–74) | 97 (89–99) | +33 (+23 to +46) | 65–80 |
 | Wally Victory Road · weak types · full advice · 1-2 below | 56 (47–64) | 89 (82–94) | +33 (+24 to +43) | 60–75 |
 
-35 more in `levers.csv`.
+39 more in `levers.csv`.
 
 ### In-band cells thrown out
 
@@ -922,7 +923,7 @@ Picture: [PNG](lever_boss_plain.png), [SVG](lever_boss_plain.svg)
 | Rival Ever Grande · weak types · no advice · at ace level | 42 (34–51) | 83 (76–89) | +41 (+31 to +50) | 40–55 |
 | Norman · weak types · partial advice · 1-2 below | 47 (35–59) | 87 (76–93) | +40 (+29 to +53) | 45–60 |
 | Sidney · weak types · partial advice · 1-2 below | 57 (44–68) | 97 (89–99) | +40 (+29 to +53) | 45–60 |
-| Wally Mauville · weak types · no advice · 1-2 below | 26 (18–37) | 62 (52–72) | +36 (+25 to +48) | 25–40 |
+| Wally Mauville · weak types · no advice · 1-2 below | 34 (25–44) | 69 (59–77) | +35 (+26 to +45) | 25–40 |
 | Wattson · weak types · no advice · 1-2 below | 25 (17–35) | 60 (49–70) | +35 (+23 to +47) | 25–40 |
 | Norman · weak types · partial advice · 3-4 below | 25 (16–37) | 60 (47–71) | +35 (+22 to +48) | 25–40 |
 | Wattson · weak types · full advice · 3-4 below | 41 (31–52) | 75 (65–83) | +34 (+23 to +45) | 40–60 |
@@ -934,10 +935,10 @@ Picture: [PNG](lever_boss_plain.png), [SVG](lever_boss_plain.svg)
 | Rival Ever Grande · neutral types · no advice · at ace level | 63 (54–71) | 96 (91–98) | +32 (+25 to +41) | 60–75 |
 | Flannery · weak types · full advice · 3-4 below | 60 (49–70) | 91 (83–96) | +31 (+21 to +42) | 40–60 |
 | Phoebe · weak types · partial advice · 1-2 below | 45 (35–56) | 76 (66–84) | +31 (+18 to +44) | 45–60 |
-| Wally Mauville · weak types · no advice · at ace level | 46 (36–57) | 76 (66–84) | +30 (+19 to +41) | 40–55 |
 | Wally Victory Road · weak types · partial advice · at ace level | 67 (58–74) | 97 (92–99) | +30 (+23 to +39) | 60–75 |
 | Sidney · weak types · partial advice · at ace level | 65 (52–76) | 95 (86–98) | +30 (+16 to +44) | 60–75 |
 | Norman · weak types · full advice · 1-2 below | 65 (52–76) | 93 (84–97) | +28 (+19 to +41) | 60–75 |
+| Wally Mauville · weak types · no advice · at ace level | 53 (43–62) | 81 (72–87) | +28 (+19 to +38) | 40–55 |
 | Wally Victory Road · neutral types · partial advice · 3-4 below | 62 (52–71) | 90 (83–94) | +28 (+19 to +38) | 50–65 |
 | Flannery · neutral types · partial advice · 3-4 below | 62 (55–69) | 90 (85–94) | +28 (+20 to +35) | 50–65 |
 | Roxanne · weak types · no advice · 1-2 below | 25 (18–33) | 52 (44–61) | +28 (+20 to +36) | 25–40 |
@@ -951,7 +952,7 @@ Picture: [PNG](lever_boss_plain.png), [SVG](lever_boss_plain.svg)
 | Wattson · weak types · full advice · 1-2 below | 70 (59–79) | 95 (88–98) | +25 (+17 to +35) | 60–75 |
 | Wallace · weak types · partial advice · at ace level | 75 (66–82) | 99 (95–100) | +24 (+17 to +33) | 60–75 |
 
-63 more in `levers.csv`.
+62 more in `levers.csv`.
 
 ## boss_sharp
 
@@ -966,7 +967,7 @@ Picture: [PNG](lever_boss_sharp.png), [SVG](lever_boss_sharp.svg)
 | Rival Rustboro | 27 | 27 | -19 | -32 | Rival Rustboro · strong types · full advice · 3-4 below |
 | Brawly | 27 | 1 | 0 | -10 | Brawly · weak types · full advice · 1-2 below |
 | Rival Route 110 | 27 | 0 | -1 | -6 | Rival Route 110 · strong types · partial advice · at ace level |
-| Wally Mauville | 27 | 2 | -1 | -7 | Wally Mauville · neutral types · no advice · 1-2 below |
+| Wally Mauville | 27 | 2 | -1 | -8 | Wally Mauville · neutral types · no advice · 1-2 below |
 | Wattson | 27 | 3 | -1 | -21 | Wattson · neutral types · full advice · 3-4 below |
 | Flannery | 27 | 4 | -1 | +14 | Flannery · weak types · no advice · 1-2 below |
 | Norman | 27 | 1 | +1 | +12 | Norman · weak types · full advice · 1-2 below |
@@ -1199,7 +1200,7 @@ Picture: [PNG](lever_boss_spread_far.png), [SVG](lever_boss_spread_far.svg)
 | Rival Rustboro | 27 | 14 | +7 | +18 | Rival Rustboro · neutral types · no advice · 1-2 below |
 | Brawly | 27 | 27 | +16 | +29 | Brawly · neutral types · no advice · at ace level |
 | Rival Route 110 | 27 | 24 | +10 | +17 | Rival Route 110 · weak types · no advice · at ace level |
-| Wally Mauville | 27 | 19 | +9 | +22 | Wally Mauville · strong types · full advice · 3-4 below |
+| Wally Mauville | 27 | 20 | +10 | +24 | Wally Mauville · neutral types · partial advice · 3-4 below |
 | Wattson | 27 | 11 | +7 | +16 | Wattson · strong types · no advice · 3-4 below |
 | Flannery | 27 | 11 | +7 | +26 | Flannery · weak types · no advice · 1-2 below |
 | Norman | 27 | 13 | +8 | +23 | Norman · weak types · partial advice · 1-2 below |
@@ -1222,13 +1223,13 @@ Picture: [PNG](lever_boss_spread_far.png), [SVG](lever_boss_spread_far.svg)
 |---|---|---|---|---|---|
 | full advice | 180 | 85 | +7 | +24 | Brawly · strong types · full advice · 3-4 below |
 | partial advice | 180 | 85 | +8 | +30 | Rival Route 119 · weak types · partial advice · at ace level |
-| no advice | 180 | 95 | +9 | +29 | Brawly · neutral types · no advice · at ace level |
+| no advice | 180 | 96 | +9 | +29 | Brawly · neutral types · no advice · at ace level |
 
 ### By level step
 
 | level step | cells | can be told | mean change (calculated) | most | where |
 |---|---|---|---|---|---|
-| At ace level | 180 | 72 | +6 | +30 | Rival Route 119 · weak types · partial advice · at ace level |
+| At ace level | 180 | 73 | +6 | +30 | Rival Route 119 · weak types · partial advice · at ace level |
 | 1-2 below | 180 | 97 | +8 | +27 | Roxanne · neutral types · no advice · 1-2 below |
 | 3-4 below | 180 | 96 | +9 | +24 | Brawly · strong types · full advice · 3-4 below |
 
@@ -1238,7 +1239,7 @@ Picture: [PNG](lever_boss_spread_far.png), [SVG](lever_boss_spread_far.svg)
 |---|---|---|---|---|---|
 | strong | 180 | 68 | +6 | +24 | Brawly · strong types · full advice · 3-4 below |
 | neutral | 180 | 103 | +8 | +29 | Brawly · neutral types · no advice · at ace level |
-| weak | 180 | 94 | +10 | +30 | Rival Route 119 · weak types · partial advice · at ace level |
+| weak | 180 | 95 | +10 | +30 | Rival Route 119 · weak types · partial advice · at ace level |
 
 ### Out-of-band cells brought into the band
 
@@ -1257,8 +1258,8 @@ Picture: [PNG](lever_boss_spread_far.png), [SVG](lever_boss_spread_far.svg)
 | Rival Route 119 · weak types · full advice · at ace level | 54 (43–64) | 75 (65–83) | +21 (+10 to +33) | 75–85 |
 | Roxanne · strong types · full advice · 3-4 below | 70 (59–79) | 90 (81–95) | +20 (+11 to +30) | 80–90 |
 | Roxanne · neutral types · no advice · 3-4 below | 12 (8–18) | 32 (25–39) | +20 (+13 to +28) | 20–35 |
-| Wally Mauville · neutral types · partial advice · 3-4 below | 45 (36–55) | 64 (54–73) | +19 (+11 to +28) | 50–65 |
 | Brawly · neutral types · partial advice · at ace level | 68 (60–74) | 86 (80–91) | +19 (+12 to +26) | 78–88 |
+| Wally Mauville · neutral types · full advice · 3-4 below | 49 (38–60) | 68 (57–77) | +19 (+10 to +29) | 65–80 |
 | Rival Route 119 · strong types · partial advice · 3-4 below | 48 (37–58) | 66 (55–76) | +19 (+9 to +29) | 65–80 |
 | Rival Route 119 · neutral types · no advice · 1-2 below | 37 (31–44) | 56 (49–62) | +18 (+12 to +25) | 45–60 |
 | Rival Lilycove · neutral types · no advice · 1-2 below | 40 (34–47) | 58 (51–64) | +17 (+12 to +23) | 45–60 |
@@ -1294,10 +1295,11 @@ Picture: [PNG](lever_boss_spread_far.png), [SVG](lever_boss_spread_far.svg)
 | Brawly · neutral types · no advice · at ace level | 52 (44–59) | 81 (74–87) | +29 (+22 to +37) | 60–75 |
 | Rival Route 119 · weak types · no advice · at ace level | 30 (21–41) | 59 (48–69) | +29 (+16 to +41) | 40–55 |
 | Roxanne · neutral types · no advice · 1-2 below | 39 (32–47) | 66 (59–73) | +27 (+19 to +35) | 45–60 |
+| Wally Mauville · neutral types · partial advice · 3-4 below | 45 (35–56) | 69 (58–78) | +24 (+16 to +34) | 50–65 |
 | Roxanne · neutral types · partial advice · 1-2 below | 60 (52–67) | 82 (76–88) | +22 (+16 to +30) | 68–80 |
 | Rival Lilycove · weak types · no advice · at ace level | 35 (25–46) | 58 (47–68) | +22 (+11 to +34) | 40–55 |
 | Brawly · strong types · partial advice · at ace level | 81 (72–87) | 97 (92–99) | +16 (+10 to +24) | 88–95 |
-| Wally Mauville · neutral types · full advice · 1-2 below | 77 (68–84) | 91 (84–95) | +14 (+6 to +23) | 80–90 |
+| Wally Mauville · neutral types · full advice · 1-2 below | 79 (69–86) | 92 (85–97) | +14 (+5 to +24) | 80–90 |
 | Brawly · neutral types · full advice · at ace level | 86 (80–91) | 96 (91–98) | +9 (+5 to +15) | 88–95 |
 | Wallace · neutral types · full advice · at ace level | 87 (81–92) | 96 (92–98) | +9 (+4 to +16) | 88–95 |
 
@@ -1339,14 +1341,14 @@ Picture: [PNG](lever_boss_spread_far.png), [SVG](lever_boss_spread_far.svg)
 | Rival Rustboro · weak types · partial advice · 3-4 below | 36 (27–46) | 46 (37–56) | +10 (+1 to +20) | 25–40 |
 | Wattson · weak types · no advice · 3-4 below | 4 (1–10) | 14 (8–23) | +10 (+3 to +19) | 0–10 |
 | Wattson · neutral types · no advice · 3-4 below | 35 (27–44) | 44 (36–53) | +9 (+1 to +18) | 20–35 |
-| Wally Mauville · weak types · no advice · 3-4 below | 6 (3–14) | 15 (9–24) | +9 (+4 to +17) | 0–10 |
+| Wally Mauville · weak types · no advice · at ace level | 53 (43–62) | 62 (52–71) | +9 (+2 to +17) | 40–55 |
+| Wally Mauville · weak types · no advice · 1-2 below | 34 (25–44) | 43 (34–53) | +9 (+2 to +17) | 25–40 |
 | Juan · strong types · partial advice · 1-2 below | 89 (80–94) | 98 (91–99) | +9 (+2 to +18) | 80–90 |
 | Phoebe · strong types · full advice · 3-4 below | 89 (82–93) | 97 (93–99) | +9 (+3 to +15) | 80–90 |
 | Wally Victory Road · weak types · partial advice · 1-2 below | 60 (51–68) | 68 (60–76) | +8 (0 to +17) | 45–60 |
 | Rival Ever Grande · strong types · no advice · 1-2 below | 75 (67–82) | 83 (76–89) | +8 (+1 to +16) | 60–75 |
-| Rival Route 119 · weak types · no advice · 3-4 below | 6 (3–14) | 14 (8–23) | +8 (+1 to +16) | 0–10 |
 
-10 more in `levers.csv`.
+11 more in `levers.csv`.
 
 ## boss_spread_near
 
@@ -1360,7 +1362,7 @@ Picture: [PNG](lever_boss_spread_near.png), [SVG](lever_boss_spread_near.svg)
 | Rival Rustboro | 27 | 18 | -9 | -18 | Rival Rustboro · weak types · full advice · 3-4 below |
 | Brawly | 27 | 24 | -17 | -29 | Brawly · neutral types · partial advice · at ace level |
 | Rival Route 110 | 27 | 22 | -12 | -22 | Rival Route 110 · weak types · full advice · at ace level |
-| Wally Mauville | 27 | 22 | -11 | -20 | Wally Mauville · strong types · no advice · 1-2 below |
+| Wally Mauville | 27 | 22 | -12 | -20 | Wally Mauville · strong types · no advice · 1-2 below |
 | Wattson | 27 | 13 | -8 | -26 | Wattson · neutral types · full advice · 3-4 below |
 | Flannery | 27 | 11 | -6 | -18 | Flannery · weak types · full advice · 3-4 below |
 | Norman | 27 | 17 | -11 | -22 | Norman · neutral types · no advice · 3-4 below |
@@ -1412,12 +1414,12 @@ Picture: [PNG](lever_boss_spread_near.png), [SVG](lever_boss_spread_near.svg)
 | Wally Mauville · strong types · no advice · 3-4 below | 63 (56–70) | 44 (37–51) | -19 (-27 to -13) | 35–50 |
 | Sidney · strong types · partial advice · 3-4 below | 87 (79–92) | 68 (59–75) | -19 (-29 to -10) | 65–80 |
 | Drake · neutral types · partial advice · 3-4 below | 76 (67–83) | 57 (47–66) | -19 (-30 to -7) | 50–65 |
+| Wally Mauville · neutral types · no advice · 1-2 below | 79 (69–86) | 60 (49–70) | -19 (-29 to -10) | 45–60 |
 | Norman · neutral types · no advice · 1-2 below | 67 (60–73) | 48 (42–55) | -19 (-26 to -12) | 45–60 |
 | Juan · weak types · no advice · at ace level | 72 (59–81) | 53 (41–65) | -18 (-32 to -5) | 40–55 |
 | Glacia · weak types · partial advice · 1-2 below | 73 (61–83) | 55 (42–67) | -18 (-33 to -4) | 45–60 |
 | Drake · weak types · partial advice · 1-2 below | 73 (65–80) | 56 (47–64) | -18 (-27 to -8) | 45–60 |
 | Winona · neutral types · partial advice · 3-4 below | 80 (73–86) | 63 (55–70) | -17 (-25 to -10) | 50–65 |
-| Wally Mauville · neutral types · no advice · 1-2 below | 76 (67–83) | 59 (49–68) | -17 (-26 to -10) | 45–60 |
 | Wattson · neutral types · no advice · at ace level | 82 (74–88) | 66 (57–74) | -16 (-25 to -7) | 60–75 |
 | Rival Rustboro · weak types · partial advice · at ace level | 83 (74–89) | 68 (58–76) | -15 (-25 to -6) | 60–75 |
 | Norman · strong types · no advice · 1-2 below | 89 (80–94) | 74 (63–82) | -15 (-25 to -7) | 60–75 |
@@ -1430,23 +1432,23 @@ Picture: [PNG](lever_boss_spread_near.png), [SVG](lever_boss_spread_near.svg)
 | Wally Victory Road · neutral types · no advice · 1-2 below | 73 (64–81) | 60 (50–69) | -13 (-24 to -3) | 45–60 |
 | Wally Mauville · strong types · no advice · at ace level | 97 (93–98) | 84 (78–89) | -13 (-19 to -8) | 75–85 |
 | Wattson · neutral types · no advice · 1-2 below | 62 (53–70) | 49 (40–58) | -12 (-24 to -1) | 45–60 |
-| Wally Mauville · neutral types · no advice · at ace level | 85 (77–91) | 73 (64–81) | -12 (-21 to -5) | 60–75 |
 | Wallace · weak types · full advice · at ace level | 88 (80–93) | 76 (67–83) | -12 (-21 to -4) | 75–85 |
 | Rival Rustboro · strong types · no advice · 1-2 below | 86 (80–90) | 74 (67–80) | -12 (-18 to -6) | 60–75 |
 | Sidney · neutral types · partial advice · at ace level | 91 (85–94) | 79 (72–84) | -12 (-18 to -5) | 78–88 |
 | Norman · neutral types · partial advice · at ace level | 92 (87–95) | 80 (75–85) | -11 (-17 to -7) | 78–88 |
-| Wally Mauville · neutral types · partial advice · at ace level | 93 (86–97) | 82 (73–88) | -11 (-19 to -4) | 78–88 |
-| Wally Mauville · neutral types · partial advice · 1-2 below | 82 (73–88) | 71 (61–79) | -11 (-20 to -3) | 68–80 |
-| Wally Mauville · neutral types · no advice · 3-4 below | 42 (33–52) | 31 (23–41) | -11 (-20 to -3) | 20–35 |
 | Flannery · strong types · partial advice · 3-4 below | 85 (77–91) | 74 (65–82) | -11 (-19 to -4) | 65–80 |
 | Rival Rustboro · neutral types · no advice · at ace level | 84 (74–90) | 74 (63–82) | -10 (-20 to -1) | 60–75 |
+| Wally Mauville · neutral types · partial advice · 1-2 below | 85 (76–91) | 75 (65–83) | -10 (-20 to -1) | 68–80 |
+| Wally Mauville · neutral types · no advice · 3-4 below | 45 (35–56) | 35 (25–46) | -10 (-20 to 0) | 20–35 |
 | Wallace · neutral types · partial advice · 1-2 below | 85 (78–90) | 75 (67–81) | -10 (-18 to -2) | 68–80 |
 | Wallace · neutral types · partial advice · 3-4 below | 75 (67–81) | 65 (57–72) | -10 (-18 to -2) | 50–65 |
 | Wallace · weak types · partial advice · 1-2 below | 69 (59–77) | 59 (49–68) | -10 (-20 to 0) | 45–60 |
 | Rival Ever Grande · neutral types · no advice · 3-4 below | 37 (29–46) | 28 (20–36) | -9 (-18 to 0) | 20–35 |
 | Wallace · weak types · full advice · 1-2 below | 83 (74–89) | 74 (65–82) | -9 (-18 to 0) | 60–75 |
+| Wally Mauville · neutral types · partial advice · at ace level | 94 (86–97) | 85 (76–91) | -9 (-18 to -1) | 78–88 |
+| Norman · strong types · full advice · 1-2 below | 100 (95–100) | 91 (83–96) | -9 (-17 to -4) | 90–97 |
 
-8 more in `levers.csv`.
+7 more in `levers.csv`.
 
 ### Cells that jumped past their band
 
@@ -1504,11 +1506,9 @@ Picture: [PNG](lever_boss_spread_near.png), [SVG](lever_boss_spread_near.svg)
 | Norman · neutral types · full advice · 1-2 below | 81 (76–86) | 70 (63–75) | -12 (-18 to -6) | 80–90 |
 | Drake · neutral types · partial advice · at ace level | 83 (74–89) | 72 (63–80) | -11 (-20 to -2) | 78–88 |
 | Rival Ever Grande · neutral types · no advice · at ace level | 63 (54–71) | 52 (44–61) | -11 (-19 to -3) | 60–75 |
-| Wally Mauville · weak types · no advice · at ace level | 46 (36–57) | 36 (27–47) | -10 (-20 to -2) | 40–55 |
 | Rival Ever Grande · weak types · partial advice · 3-4 below | 28 (20–36) | 18 (12–25) | -10 (-17 to -4) | 25–40 |
 | Rival Rustboro · strong types · partial advice · at ace level | 95 (91–97) | 86 (80–90) | -9 (-15 to -4) | 88–95 |
 | Rival Rustboro · neutral types · full advice · 1-2 below | 84 (74–90) | 76 (66–84) | -8 (-16 to -1) | 80–90 |
-| Wally Mauville · weak types · no advice · 1-2 below | 26 (18–37) | 21 (14–31) | -5 (-12 to 0) | 25–40 |
 | Sidney · neutral types · full advice · at ace level | 92 (87–95) | 87 (81–91) | -5 (-10 to 0) | 88–95 |
 
 ## catch_earlier
@@ -1522,7 +1522,7 @@ Picture: [PNG](lever_catch_earlier.png), [SVG](lever_catch_earlier.svg)
 | Rival Rustboro | 27 | 7 | -3 | -12 | Rival Rustboro · strong types · no advice · 1-2 below |
 | Brawly | 27 | 2 | 0 | -12 | Brawly · strong types · no advice · 1-2 below |
 | Rival Route 110 | 27 | 7 | -4 | -20 | Rival Route 110 · strong types · partial advice · 1-2 below |
-| Wally Mauville | 27 | 11 | -3 | -19 | Wally Mauville · strong types · no advice · 1-2 below |
+| Wally Mauville | 27 | 8 | -3 | -19 | Wally Mauville · strong types · no advice · 1-2 below |
 | Wattson | 27 | 3 | 0 | +12 | Wattson · weak types · no advice · 1-2 below |
 | Flannery | 27 | 3 | 0 | +14 | Flannery · weak types · no advice · 1-2 below |
 | Norman | 27 | 1 | -1 | +5 | Norman · weak types · no advice · 1-2 below |
@@ -1543,25 +1543,25 @@ Picture: [PNG](lever_catch_earlier.png), [SVG](lever_catch_earlier.svg)
 
 | advice | cells | can be told | mean change (calculated) | most | where |
 |---|---|---|---|---|---|
-| full advice | 171 | 10 | -1 | -15 | Rival Lilycove · strong types · full advice · 3-4 below |
+| full advice | 171 | 9 | -1 | -15 | Rival Lilycove · strong types · full advice · 3-4 below |
 | partial advice | 171 | 14 | -1 | -20 | Rival Route 110 · strong types · partial advice · 1-2 below |
-| no advice | 171 | 25 | -1 | -19 | Wally Mauville · strong types · no advice · 1-2 below |
+| no advice | 171 | 23 | -1 | -19 | Wally Mauville · strong types · no advice · 1-2 below |
 
 ### By level step
 
 | level step | cells | can be told | mean change (calculated) | most | where |
 |---|---|---|---|---|---|
 | At ace level | 171 | 11 | -1 | -14 | Wally Mauville · strong types · no advice · at ace level |
-| 1-2 below | 171 | 17 | -1 | -20 | Rival Route 110 · strong types · partial advice · 1-2 below |
-| 3-4 below | 171 | 21 | -1 | -16 | Wally Mauville · strong types · no advice · 3-4 below |
+| 1-2 below | 171 | 16 | -1 | -20 | Rival Route 110 · strong types · partial advice · 1-2 below |
+| 3-4 below | 171 | 19 | -1 | -16 | Wally Mauville · strong types · no advice · 3-4 below |
 
 ### By matchup class
 
 | matchup class | cells | can be told | mean change (calculated) | most | where |
 |---|---|---|---|---|---|
 | strong | 171 | 27 | -2 | -20 | Rival Route 110 · strong types · partial advice · 1-2 below |
-| neutral | 171 | 14 | -1 | +11 | Winona · neutral types · no advice · 3-4 below |
-| weak | 171 | 8 | 0 | +14 | Flannery · weak types · no advice · 1-2 below |
+| neutral | 171 | 13 | -1 | +11 | Winona · neutral types · no advice · 3-4 below |
+| weak | 171 | 6 | 0 | +14 | Flannery · weak types · no advice · 1-2 below |
 
 ### Out-of-band cells brought into the band
 
@@ -1571,7 +1571,6 @@ Picture: [PNG](lever_catch_earlier.png), [SVG](lever_catch_earlier.svg)
 | Wally Mauville · strong types · no advice · 3-4 below | 63 (56–70) | 47 (40–54) | -16 (-24 to -9) | 35–50 |
 | Wally Mauville · strong types · no advice · at ace level | 97 (93–98) | 83 (77–88) | -14 (-20 to -8) | 75–85 |
 | Rival Rustboro · strong types · no advice · 1-2 below | 86 (80–90) | 73 (66–79) | -12 (-19 to -6) | 60–75 |
-| Wally Mauville · neutral types · no advice · 3-4 below | 42 (33–52) | 32 (24–42) | -10 (-19 to -1) | 20–35 |
 | Rival Route 119 · strong types · no advice · 3-4 below | 52 (42–63) | 42 (32–53) | -10 (-20 to -1) | 35–50 |
 
 ### Cells that jumped past their band
@@ -1592,7 +1591,6 @@ Picture: [PNG](lever_catch_earlier.png), [SVG](lever_catch_earlier.svg)
 | Wattson · strong types · partial advice · 1-2 below | 85 (79–90) | 94 (90–97) | +9 (+4 to +16) | 80–90 |
 | Rival Rustboro · neutral types · full advice · 1-2 below | 84 (74–90) | 76 (66–84) | -8 (-16 to -1) | 80–90 |
 | Rival Rustboro · strong types · partial advice · 1-2 below | 80 (74–85) | 75 (68–81) | -5 (-10 to 0) | 80–90 |
-| Wally Mauville · weak types · no advice · 3-4 below | 6 (3–14) | 11 (6–20) | +5 (0 to +12) | 0–10 |
 | Rival Route 119 · neutral types · no advice · 3-4 below | 21 (16–27) | 16 (12–22) | -5 (-10 to 0) | 20–35 |
 | Rival Ever Grande · strong types · no advice · at ace level | 77 (68–83) | 72 (63–79) | -5 (-11 to 0) | 75–85 |
 
@@ -1609,7 +1607,7 @@ Picture: [PNG](lever_catch_later.png), [SVG](lever_catch_later.svg)
 | Rival Rustboro | 27 | 5 | +3 | +14 | Rival Rustboro · neutral types · partial advice · 1-2 below |
 | Brawly | 27 | 4 | +2 | +9 | Brawly · strong types · no advice · 3-4 below |
 | Rival Route 110 | 27 | 3 | +1 | +8 | Rival Route 110 · weak types · no advice · at ace level |
-| Wally Mauville | 27 | 4 | +1 | -7 | Wally Mauville · strong types · no advice · 1-2 below |
+| Wally Mauville | 27 | 3 | +1 | +9 | Wally Mauville · neutral types · partial advice · 3-4 below |
 | Wattson | 27 | 3 | +4 | +16 | Wattson · weak types · no advice · 1-2 below |
 | Flannery | 27 | 3 | +1 | +15 | Flannery · weak types · no advice · 1-2 below |
 | Norman | 27 | 3 | +3 | +18 | Norman · weak types · partial advice · 1-2 below |
@@ -1625,7 +1623,7 @@ Picture: [PNG](lever_catch_later.png), [SVG](lever_catch_later.svg)
 |---|---|---|---|---|---|
 | full advice | 117 | 7 | +1 | +10 | Rival Rustboro · weak types · full advice · 3-4 below |
 | partial advice | 117 | 10 | +1 | +18 | Norman · weak types · partial advice · 1-2 below |
-| no advice | 119 | 18 | +2 | +16 | Wattson · weak types · no advice · 1-2 below |
+| no advice | 119 | 17 | +2 | +16 | Wattson · weak types · no advice · 1-2 below |
 
 ### By level step
 
@@ -1633,7 +1631,7 @@ Picture: [PNG](lever_catch_later.png), [SVG](lever_catch_later.svg)
 |---|---|---|---|---|---|
 | At ace level | 119 | 5 | +1 | +11 | Wattson · weak types · no advice · at ace level |
 | 1-2 below | 117 | 13 | +2 | +18 | Norman · weak types · partial advice · 1-2 below |
-| 3-4 below | 117 | 17 | +1 | +13 | Rival Rustboro · weak types · no advice · 3-4 below |
+| 3-4 below | 117 | 16 | +1 | +13 | Rival Rustboro · weak types · no advice · 3-4 below |
 
 ### By matchup class
 
@@ -1641,7 +1639,7 @@ Picture: [PNG](lever_catch_later.png), [SVG](lever_catch_later.svg)
 |---|---|---|---|---|---|
 | strong | 118 | 9 | 0 | +9 | Brawly · strong types · no advice · 3-4 below |
 | neutral | 118 | 8 | +1 | +14 | Rival Rustboro · neutral types · partial advice · 1-2 below |
-| weak | 117 | 18 | +3 | +18 | Norman · weak types · partial advice · 1-2 below |
+| weak | 117 | 17 | +3 | +18 | Norman · weak types · partial advice · 1-2 below |
 
 ### Out-of-band cells brought into the band
 
@@ -1649,7 +1647,7 @@ Picture: [PNG](lever_catch_later.png), [SVG](lever_catch_later.svg)
 |---|---|---|---|---|
 | Rival Rustboro · neutral types · partial advice · 1-2 below | 64 (53–73) | 78 (67–85) | +14 (+4 to +24) | 68–80 |
 | Rival Rustboro · neutral types · partial advice · 3-4 below | 46 (36–57) | 58 (47–68) | +11 (+1 to +22) | 50–65 |
-| Wally Mauville · neutral types · partial advice · 3-4 below | 45 (36–55) | 52 (42–62) | +7 (+1 to +15) | 50–65 |
+| Wally Mauville · neutral types · partial advice · 3-4 below | 45 (35–56) | 54 (43–64) | +9 (+2 to +18) | 50–65 |
 | Roxanne · strong types · full advice · 1-2 below | 98 (91–99) | 92 (85–97) | -5 (-12 to 0) | 90–97 |
 
 ### Cells that jumped past their band
@@ -1665,7 +1663,6 @@ None.
 | Flannery · weak types · no advice · 1-2 below | 38 (28–48) | 52 (42–63) | +15 (+4 to +27) | 25–40 |
 | Wattson · weak types · no advice · 3-4 below | 4 (1–10) | 15 (9–24) | +11 (+6 to +20) | 0–10 |
 | Rival Rustboro · weak types · full advice · 3-4 below | 52 (42–62) | 62 (52–71) | +10 (+4 to +18) | 40–60 |
-| Wally Mauville · weak types · no advice · 3-4 below | 6 (3–14) | 11 (6–20) | +5 (0 to +12) | 0–10 |
 | Rival Lilycove · neutral types · no advice · 3-4 below | 22 (17–28) | 17 (13–23) | -5 (-9 to -1) | 20–35 |
 
 ## tm_move_more
@@ -1681,7 +1678,7 @@ Picture: [PNG](lever_tm_move_more.png), [SVG](lever_tm_move_more.svg)
 | Rival Rustboro | 27 | 14 | +8 | +20 | Rival Rustboro · neutral types · no advice · 3-4 below |
 | Brawly | 27 | 15 | +7 | +18 | Brawly · weak types · partial advice · at ace level |
 | Rival Route 110 | 27 | 14 | +7 | +19 | Rival Route 110 · weak types · no advice · at ace level |
-| Wally Mauville | 27 | 7 | +4 | +11 | Wally Mauville · weak types · no advice · 1-2 below |
+| Wally Mauville | 27 | 6 | +4 | +14 | Wally Mauville · neutral types · partial advice · 3-4 below |
 | Wattson | 27 | 6 | +5 | +16 | Wattson · weak types · no advice · at ace level |
 | Flannery | 27 | 7 | +4 | +22 | Flannery · weak types · no advice · 1-2 below |
 | Norman | 27 | 6 | +4 | +22 | Norman · weak types · partial advice · 1-2 below |
@@ -1702,7 +1699,7 @@ Picture: [PNG](lever_tm_move_more.png), [SVG](lever_tm_move_more.svg)
 
 | advice | cells | can be told | mean change (calculated) | most | where |
 |---|---|---|---|---|---|
-| full advice | 180 | 30 | +3 | +20 | Roxanne · neutral types · full advice · 1-2 below |
+| full advice | 180 | 29 | +3 | +20 | Roxanne · neutral types · full advice · 1-2 below |
 | partial advice | 180 | 49 | +4 | +22 | Norman · weak types · partial advice · 1-2 below |
 | no advice | 182 | 58 | +5 | +28 | Roxanne · weak types · no advice · at ace level |
 
@@ -1710,9 +1707,9 @@ Picture: [PNG](lever_tm_move_more.png), [SVG](lever_tm_move_more.svg)
 
 | level step | cells | can be told | mean change (calculated) | most | where |
 |---|---|---|---|---|---|
-| At ace level | 182 | 32 | +3 | +28 | Roxanne · weak types · no advice · at ace level |
-| 1-2 below | 180 | 54 | +4 | +22 | Flannery · weak types · no advice · 1-2 below |
-| 3-4 below | 180 | 51 | +4 | +20 | Rival Rustboro · neutral types · no advice · 3-4 below |
+| At ace level | 182 | 33 | +3 | +28 | Roxanne · weak types · no advice · at ace level |
+| 1-2 below | 180 | 53 | +4 | +22 | Flannery · weak types · no advice · 1-2 below |
+| 3-4 below | 180 | 50 | +4 | +20 | Rival Rustboro · neutral types · no advice · 3-4 below |
 
 ### By matchup class
 
@@ -1720,7 +1717,7 @@ Picture: [PNG](lever_tm_move_more.png), [SVG](lever_tm_move_more.svg)
 |---|---|---|---|---|---|
 | strong | 181 | 29 | +2 | +17 | Rival Lilycove · strong types · no advice · 1-2 below |
 | neutral | 181 | 57 | +4 | +20 | Roxanne · neutral types · full advice · 1-2 below |
-| weak | 180 | 51 | +6 | +28 | Roxanne · weak types · no advice · at ace level |
+| weak | 180 | 50 | +6 | +28 | Roxanne · weak types · no advice · at ace level |
 
 ### Out-of-band cells brought into the band
 
@@ -1736,12 +1733,12 @@ Picture: [PNG](lever_tm_move_more.png), [SVG](lever_tm_move_more.svg)
 | Rival Rustboro · strong types · partial advice · 3-4 below | 61 (53–67) | 77 (70–82) | +16 (+9 to +23) | 65–80 |
 | Roxanne · neutral types · partial advice · 1-2 below | 60 (52–67) | 74 (67–81) | +14 (+6 to +23) | 68–80 |
 | Brawly · neutral types · no advice · at ace level | 52 (44–59) | 66 (58–73) | +14 (+6 to +22) | 60–75 |
+| Wally Mauville · neutral types · partial advice · 3-4 below | 45 (35–56) | 59 (48–69) | +14 (+3 to +25) | 50–65 |
 | Rival Lilycove · weak types · no advice · at ace level | 35 (25–46) | 49 (38–60) | +14 (+2 to +26) | 40–55 |
 | Rival Route 103 · strong types · no advice · at ace level | 63 (51–74) | 77 (65–86) | +13 (+7 to +24) | 75–85 |
 | Rival Route 110 · weak types · no advice · 1-2 below | 15 (9–23) | 28 (20–37) | +13 (+6 to +22) | 25–40 |
 | Drake · neutral types · partial advice · 3-4 below | 76 (67–83) | 63 (53–72) | -13 (-24 to -2) | 50–65 |
 | Rival Route 110 · strong types · no advice · 1-2 below | 59 (48–69) | 70 (59–79) | +11 (+6 to +20) | 60–75 |
-| Wally Mauville · neutral types · partial advice · 3-4 below | 45 (36–55) | 56 (46–65) | +11 (+2 to +21) | 50–65 |
 | Wattson · neutral types · partial advice · 3-4 below | 40 (32–49) | 51 (42–60) | +11 (+2 to +20) | 50–65 |
 | Brawly · strong types · partial advice · at ace level | 81 (72–87) | 91 (84–95) | +10 (+2 to +19) | 88–95 |
 | Rival Route 119 · neutral types · no advice · 1-2 below | 37 (31–44) | 47 (40–54) | +10 (+3 to +17) | 45–60 |
@@ -1752,7 +1749,6 @@ Picture: [PNG](lever_tm_move_more.png), [SVG](lever_tm_move_more.svg)
 | Wallace · weak types · full advice · 1-2 below | 83 (74–89) | 74 (65–82) | -9 (-18 to 0) | 60–75 |
 | Wally Mauville · strong types · partial advice · 3-4 below | 58 (50–65) | 67 (59–73) | +9 (+1 to +17) | 65–80 |
 | Roxanne · neutral types · no advice · 3-4 below | 12 (8–18) | 21 (15–28) | +9 (+2 to +16) | 20–35 |
-| Wally Mauville · neutral types · full advice · 1-2 below | 77 (68–84) | 85 (77–91) | +8 (0 to +17) | 80–90 |
 | Rival Ever Grande · strong types · partial advice · 1-2 below | 75 (67–82) | 82 (74–88) | +7 (0 to +14) | 80–90 |
 | Sidney · strong types · partial advice · 3-4 below | 87 (79–92) | 80 (72–86) | -7 (-14 to -1) | 65–80 |
 | Rival Route 110 · neutral types · no advice · at ace level | 58 (50–65) | 64 (57–71) | +6 (+1 to +12) | 60–75 |
@@ -1784,11 +1780,11 @@ None.
 | Rival Rustboro · weak types · full advice · 1-2 below | 75 (66–82) | 85 (77–91) | +10 (+1 to +20) | 60–75 |
 | Rival Route 119 · strong types · no advice · at ace level | 76 (66–84) | 86 (77–92) | +10 (+3 to +19) | 75–85 |
 | Sidney · strong types · full advice · 3-4 below | 83 (76–89) | 74 (66–81) | -9 (-17 to -1) | 80–90 |
+| Wally Mauville · weak types · no advice · 1-2 below | 34 (25–44) | 43 (34–53) | +9 (+2 to +17) | 25–40 |
 | Roxanne · strong types · partial advice · 1-2 below | 84 (74–90) | 92 (85–97) | +9 (+1 to +18) | 80–90 |
 | Flannery · neutral types · partial advice · 3-4 below | 62 (55–69) | 71 (64–77) | +8 (+1 to +16) | 50–65 |
 | Roxanne · weak types · no advice · 3-4 below | 5 (2–10) | 12 (8–20) | +8 (+2 to +14) | 0–10 |
 | Roxanne · neutral types · full advice · at ace level | 92 (87–95) | 98 (94–99) | +6 (+1 to +11) | 88–95 |
-| Wally Mauville · weak types · no advice · 3-4 below | 6 (3–14) | 11 (6–20) | +5 (0 to +12) | 0–10 |
 
 ## tms_later
 
@@ -1803,7 +1799,7 @@ Picture: [PNG](lever_tms_later.png), [SVG](lever_tms_later.svg)
 | Rival Rustboro | 27 | 0 | 0 | -2 | Rival Rustboro · neutral types · partial advice · 1-2 below |
 | Brawly | 27 | 0 | 0 | -2 | Brawly · strong types · partial advice · at ace level |
 | Rival Route 110 | 27 | 4 | -1 | -9 | Rival Route 110 · strong types · no advice · 1-2 below |
-| Wally Mauville | 27 | 1 | 0 | +4 | Wally Mauville · neutral types · partial advice · 3-4 below |
+| Wally Mauville | 27 | 1 | 0 | +5 | Wally Mauville · neutral types · partial advice · 3-4 below |
 | Wattson | 27 | 0 | 0 | -4 | Wattson · weak types · full advice · at ace level |
 | Flannery | 27 | 2 | +1 | +6 | Flannery · weak types · no advice · 1-2 below |
 | Norman | 27 | 4 | +1 | +10 | Norman · strong types · partial advice · 3-4 below |
@@ -1834,12 +1830,14 @@ Picture: [PNG](lever_tms_later.png), [SVG](lever_tms_later.svg)
 | matchup class | cells | can be told | mean change (calculated) | most | where |
 |---|---|---|---|---|---|
 | strong | 118 | 7 | 0 | +10 | Norman · strong types · partial advice · 3-4 below |
-| neutral | 118 | 3 | 0 | +4 | Wally Mauville · neutral types · partial advice · 3-4 below |
+| neutral | 118 | 3 | 0 | +5 | Wally Mauville · neutral types · partial advice · 3-4 below |
 | weak | 117 | 6 | 0 | +8 | Norman · weak types · partial advice · 1-2 below |
 
 ### Out-of-band cells brought into the band
 
-None.
+| cell | before | after | change (95%) | band |
+|---|---|---|---|---|
+| Wally Mauville · neutral types · partial advice · 3-4 below | 45 (35–56) | 50 (39–61) | +5 (0 to +12) | 50–65 |
 
 ### Cells that jumped past their band
 
@@ -1948,20 +1946,20 @@ None.
 
 | switch | cells | distance (calculated) | closed (calculated) |
 |---|---|---|---|
-| catch_later | 27 | 276 → 246 | 11% |
-| boss_one_fewer | 27 | 276 → 256 | 7% |
-| tm_move_more | 27 | 276 → 257 | 7% |
-| advice_one | 18 | 202 → 190 | 6% |
-| boss_no_items | 27 | 276 → 263 | 4% |
-| catch_earlier | 27 | 276 → 266 | 3% |
-| boss_sharp | 27 | 276 → 270 | 2% |
-| boss_spread_far | 27 | 276 → 270 | 2% |
-| boss_no_relief | 27 | 276 → 270 | 2% |
-| tms_later | 27 | 276 → 275 | 0% |
-| boss_own_first_two | 27 | 276 → 276 | 0% |
-| boss_plain | 27 | 276 → 315 | -14% |
-| advice_no_tm | 18 | 202 → 237 | -18% |
-| boss_spread_near | 27 | 276 → 362 | -31% |
+| catch_later | 27 | 237 → 215 | 9% |
+| advice_one | 18 | 155 → 141 | 9% |
+| tm_move_more | 27 | 237 → 224 | 6% |
+| boss_sharp | 27 | 237 → 228 | 4% |
+| boss_no_items | 27 | 237 → 228 | 4% |
+| tms_later | 27 | 237 → 230 | 3% |
+| boss_no_relief | 27 | 237 → 234 | 1% |
+| boss_own_first_two | 27 | 237 → 237 | 0% |
+| catch_earlier | 27 | 237 → 239 | -1% |
+| boss_spread_far | 27 | 237 → 253 | -7% |
+| boss_one_fewer | 27 | 237 → 256 | -8% |
+| advice_no_tm | 18 | 155 → 180 | -16% |
+| boss_spread_near | 27 | 237 → 314 | -32% |
+| boss_plain | 27 | 237 → 338 | -43% |
 
 ### Wattson
 
