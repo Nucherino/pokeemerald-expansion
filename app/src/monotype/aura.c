@@ -586,44 +586,154 @@ HOT static void DrawGhost(const struct Aura *aura, s32 down, u32 size, u32 time,
     }
 }
 
-static void DrawElectric(const struct Aura *aura, s32 down, u32 size, u32 time)
+// Electric: lightning strikes the Pokémon (ANI-033, the owner's pick).
+
+struct Place
 {
-    typeof(&sSparks[0]) spark = &sSparks[(time / 10) % SPARK_FRAMES];
-    s32 lastX = 0, lastY = 0, x, y, i, j;
+    s32 x, y; // on the canvas, in 16ths of a pixel
+};
 
-    for (i = 0; i < SPARK_POINTS; i++)
+// The same jumble every time for the same number: the bolts are crooked, and the tests can count on them.
+static inline u32 Noise(u32 n)
+{
+    n = (n + 1) * 0x9E3779B1u;
+    n ^= n >> 15;
+    n *= 0x2C1B3C6Du;
+    return n >> 16;
+}
+
+// `out` from the outline at the `k`th of its points, inside the canvas.
+static struct Place PlaceAt(const struct Aura *aura, u32 k, s32 down, s32 out)
+{
+    const struct AuraPoint *point = &aura->points[k];
+    struct Place place = {PX(CANVAS_LEFT + point->x) + (point->nx * out >> 7), PX(down + point->y) + (point->ny * out >> 7)};
+
+    place.x = min(max(place.x, PX(3)), PX(CANVAS_WIDTH - 4));
+    place.y = max(place.y, PX(2));
+    return place;
+}
+
+// A white line in a yellow one three pixels thick, in one pass: five lines would take five times as long.
+HOT static void PutThick(struct Place from, struct Place to)
+{
+    s32 steps = max(max(abs(to.x - from.x), abs(to.y - from.y)) / PX(1), 1);
+    s32 dx = (to.x - from.x) * 16 / steps, dy = (to.y - from.y) * 16 / steps, i;
+    s32 x = from.x * 16 + 128, y = from.y * 16 + 128;
+
+    for (i = 0; i <= steps; i++, x += dx, y += dy)
     {
-        const struct AuraPoint *point = &aura->points[i * 3];
-        s32 out = i % 2 ? Scale(spark->corners[i], 128 + size / 2) : spark->corners[i];
+        s32 atX = x >> 8, atY = y >> 8;
 
-        x = PX(CANVAS_LEFT + point->x) + (point->nx * out >> 7);
-        y = max(PX(down + point->y) + (point->ny * out >> 7), PX(1));
-        if (i != 0 && (x - lastX) * (x - lastX) + (y - lastY) * (y - lastY) < PX(18) * PX(18))
-        {
-            PutLine(lastX, lastY, x, y, INK_MIDDLE);
-            PutLine(lastX, lastY + PX(1), x, y + PX(1), INK_MIDDLE);
-        }
-        lastX = x;
-        lastY = y;
+        PutSpan(atX - 1, 3, atY, INK_MIDDLE);
+        Put(atX, atY - 1, INK_MIDDLE);
+        Put(atX, atY + 1, INK_MIDDLE);
+        Put(atX, atY, INK_LIGHT);
     }
-    for (i = 0; i < SPARK_ARCS; i++)
+}
+
+// A crooked line from a to b in `pieces`, of which the first `shown` are drawn; `jag`: how far to the side it goes.
+HOT static void PutBolt(struct Place a, struct Place b, s32 jag, u32 seed, u32 pieces, u32 shown, bool32 thick)
+{
+    s32 dx = b.x - a.x, dy = b.y - a.y, length = max(Sqrt(dx * dx + dy * dy), 1);
+    struct Place last = a;
+    u32 k;
+
+    for (k = 1; k <= shown; k++)
     {
-        const struct AuraPoint *point = &aura->points[spark->places[i]];
-        s32 length = Scale(spark->lengths[i], size);
+        s32 t = k * 256 / pieces;
+        s32 side = k == pieces ? 0 : (k % 2 ? jag : -jag) / 2 + jag * ((s32)(Noise(seed + k) & 7) - 3) / 4;
+        struct Place next = {a.x + (dx * t >> 8) - dy * side / length, max(a.y + (dy * t >> 8) + dx * side / length, PX(1))};
 
-        lastX = PX(CANVAS_LEFT + point->x) + (point->nx * PX(3) >> 7);
-        lastY = PX(down + point->y) + (point->ny * PX(3) >> 7);
-        for (j = 1; j < 4; j++)
+        if (thick)
+            PutThick(last, next);
+        else
+            PutLine(last.x, last.y, next.x, next.y, INK_MIDDLE);
+        last = next;
+    }
+}
+
+// A star of light: straight rays and, shorter, slanting ones.
+static void PutStar(struct Place p, s32 ray)
+{
+    s32 slant = ray * 5 / 8;
+
+    PutLine(p.x - slant, p.y - slant, p.x + slant, p.y + slant, INK_MIDDLE);
+    PutLine(p.x - slant, p.y + slant, p.x + slant, p.y - slant, INK_MIDDLE);
+    PutLine(p.x - ray, p.y, p.x + ray, p.y, INK_LIGHT);
+    PutLine(p.x, p.y - ray, p.x, p.y + ray, INK_LIGHT);
+}
+
+#define STRIKE_FRAMES 40 // one and a half bolts a second
+
+// A forked bolt comes down on the outline; where it lands a burst, and the charge runs off along the outline both ways.
+// Static rises all the while. In two frames, half in each, as Ghost's: the bolt, then everything else.
+HOT static void DrawElectric(const struct Aura *aura, s32 down, u32 size, u32 time, bool32 secondHalf)
+{
+    static const u8 sTargets[] = {9, 37, 18, 44, 3, 29}; // of the AURA_POINTS, in turn: left, right, over the top
+    u32 p = time % STRIKE_FRAMES, n = time / STRIKE_FRAMES % ARRAY_COUNT(sTargets), target = sTargets[n], k;
+    struct Place hit = PlaceAt(aura, target, down, PX(4));
+    struct Place from = {hit.x + (aura->points[target].nx * PX(22) >> 7) + ((s32)(Noise(n) % 13) - 6) * PX(1), PX(1)};
+
+    from.x = min(max(from.x, PX(5)), PX(CANVAS_WIDTH - 7));
+    if (!secondHalf)
+    {
+        u32 seed = n * 64 + (p < 12 ? 1 : p / 6); // it lands, holds, then writhes
+
+        if (p < 6) // the leader feels its way down
         {
-            s32 side = Scale(j % 2 ? PX(4) : -PX(2), size), out = PX(3) + length * j / 3;
+            PutBolt(from, hit, PX(6), n * 64 + 1, 5, 3, FALSE);
+        }
+        else if (p < 24)
+        {
+            PutBolt(from, hit, PX(6), seed, 5, 5, TRUE);
+            if (p < 18) // twice side by side: a broad white core
+                PutBolt((struct Place){from.x + PX(1), from.y}, (struct Place){hit.x + PX(1), hit.y}, PX(6), seed, 5, 5, TRUE);
+        }
+        return;
+    }
+    if (p >= 6 && p < 24)
+    {
+        struct Place fork = {(from.x + hit.x) / 2, (from.y + hit.y) / 2};
+        struct Place end = {fork.x + (aura->points[target].nx < 0 ? -PX(15) : PX(15)), fork.y + PX(9)};
+        s32 burst = Scale(p < 12 ? PX(12) : PX(8), 128 + size / 2);
 
-            x = PX(CANVAS_LEFT + point->x) + ((point->nx * out - point->ny * side) >> 7);
-            y = max(PX(down + point->y) + ((point->ny * out + point->nx * side) >> 7), PX(1));
-            PutLine(lastX, lastY, x, y, j < 3 ? INK_LIGHT : INK_MIDDLE);
-            if (j == 1)
-                PutLine(lastX + PX(1), lastY, x + PX(1), y, INK_LIGHT);
-            lastX = x;
-            lastY = y;
+        PutBolt(fork, end, PX(4), n * 64 + 33, 4, 4, p < 18);
+        PutStar(hit, burst);
+        PutDisc(hit.x >> 4, hit.y >> 4, p < 12 ? 22 : 13, INK_MIDDLE);
+        PutDisc(hit.x >> 4, hit.y >> 4, p < 12 ? 14 : 8, INK_LIGHT);
+    }
+    if (p >= 12 && p < 34) // the charge runs off both ways
+    {
+        s32 run = (p - 12) / 2 + 2, way;
+
+        for (way = -1; way <= 1; way += 2)
+        {
+            s32 head = target + way * run, tail = head - way * (p < 24 ? 5 : 3);
+
+            if (head >= 0 && head < AURA_POINTS && tail >= 0 && tail < AURA_POINTS)
+            {
+                struct Place front = PlaceAt(aura, head, down, PX(3)), middle = PlaceAt(aura, (head + tail) / 2, down, PX(2));
+
+                PutThick(PlaceAt(aura, tail, down, PX(2)), middle);
+                PutThick(middle, front);
+                PutStar(front, PX(3));
+            }
+        }
+    }
+    for (k = 0; k < 7; k++) // static rising
+    {
+        u32 q = (time + k * 17) % STRIKE_FRAMES;
+        struct Place s = PlaceAt(aura, 3 + k * 7, down, PX(4));
+
+        s.y = max(s.y - (s32)q * 6, PX(2));
+        if (q < 8 || q > 30)
+        {
+            PutDisc(s.x >> 4, s.y >> 4, 3, INK_MIDDLE);
+        }
+        else
+        {
+            PutLine(s.x - PX(2), s.y, s.x + PX(2), s.y, INK_MIDDLE);
+            PutLine(s.x, s.y - PX(2), s.x, s.y + PX(2), INK_LIGHT);
         }
     }
     PutEdge(FALSE);
@@ -1064,7 +1174,8 @@ static void DrawAura(struct Aura *aura, enum BattlerId battler)
         sHalfDrawn = !sHalfDrawn;
         break;
     case MONOTYPE_AURA_SPARKS:
-        DrawElectric(aura, down, size, sClock);
+        DrawElectric(aura, down, size, sDrawTime, sHalfDrawn);
+        sHalfDrawn = !sHalfDrawn;
         break;
     case MONOTYPE_AURA_SMOKE:
         DrawSmoke(aura, down, aura->growth, full, sClock);
@@ -1096,7 +1207,7 @@ static u32 GetDrawInterval(u32 type)
     case MONOTYPE_AURA_VEIL:
         return 8;
     case MONOTYPE_AURA_SPARKS:
-        return 10;
+        return 6;
     case MONOTYPE_AURA_SMOKE:
         return 8;
     case MONOTYPE_AURA_BITS:

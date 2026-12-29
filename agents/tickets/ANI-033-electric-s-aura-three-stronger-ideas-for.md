@@ -2,13 +2,13 @@
 id: ANI-033
 team: animation
 title: Electric's aura: three stronger ideas for the owner to choose from
-status: building
+status: review
 needs_owner: no
 size: normal
 seen: 1
 found_by: owner
 evidence: the owner, Dec 28: 'Draw up 3 new ideas for the electric aura it can be way cooler than what it is now'
-tokens: 0
+tokens: 388236
 ---
 
 ## What

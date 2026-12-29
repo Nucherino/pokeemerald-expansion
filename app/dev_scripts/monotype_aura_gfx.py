@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Monotype (UI-027): the art of the aura behind the player's own Pokemon from Badge 6 on (src/monotype/aura.c).
-Writes src/monotype/data/aura_gfx.h: the small pictures, the three colours of each type, and the number tables of the
-three auras that follow the outline (Fire, Ghost, Electric). Dark's smoke (ANI-031) rises with the little clouds here.
+Writes src/monotype/data/aura_gfx.h: the small pictures, the three colours of each type, and the number tables of
+Fire's flames and Ghost's discs. Electric's lightning (ANI-033) is drawn in aura.c alone; Dark's smoke (ANI-031) rises
+with the little clouds here.
 The look was the owner's pick, from drawings.
 Run from the repo root: python3 app/dev_scripts/monotype_aura_gfx.py     (no packages needed)
 --show prints every picture as text and writes nothing.
@@ -9,7 +10,6 @@ Run from the repo root: python3 app/dev_scripts/monotype_aura_gfx.py     (no pac
 A picture is at most 16 pixels wide. '.' is transparent, a the light colour, b the middle one, c the dark one."""
 import math
 import os
-import random
 import sys
 
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))  # paths are from app/
@@ -29,7 +29,7 @@ COLORS = {
     "FIRE":     ((31, 28, 4), (31, 19, 2), (31, 7, 0)),
     "WATER":    ((28, 31, 31), (7, 21, 31), (1, 9, 22)),
     "GRASS":    ((24, 31, 8), (12, 24, 3), (3, 13, 2)),
-    "ELECTRIC": ((31, 31, 27), (31, 28, 0), (14, 8, 0)),
+    "ELECTRIC": ((31, 31, 27), (31, 28, 0), (5, 12, 30)),  # ANI-033: its edge is blue
     "PSYCHIC":  ((31, 27, 29), (31, 11, 20), (18, 3, 11)),
     "ICE":      ((31, 31, 31), (11, 28, 31), (2, 13, 23)),
     "DRAGON":   ((31, 26, 6), (15, 11, 31), (6, 3, 18)),
@@ -113,7 +113,6 @@ PICTURES = {
 FLAME_PERIOD = 40    # pixels after which the tongues of flame repeat: tall ones every 8, short ones every 5
 FLAME_LONGEST = 19   # pixels
 RADII = 32           # of the discs, in quarters of a pixel
-SPARK_FRAMES, SPARK_POINTS, SPARK_ARCS = 5, 16, 4
 
 
 def rows(text):
@@ -148,15 +147,6 @@ def half_widths(radius):
         yield int(math.sqrt(left)) if left >= 0 else -1
 
 
-def spark(frame):
-    """One picture of the crackling outline: how far out each corner lies (16ths of a pixel), where the arcs leave the
-    outline (one of 48 places) and how long they are (16ths)."""
-    draw = random.Random(71 + frame)
-    corners = [round(16 * (1.5 + draw.random() if i % 2 == 0 else 3.5 + 2.5 * draw.random())) for i in range(SPARK_POINTS)]
-    places = draw.sample(range(2, 46, 5), SPARK_ARCS)
-    return corners, places, [round(16 * (9 + 6 * draw.random())) for _ in places]
-
-
 def main():
     if "--show" in sys.argv:
         for name, text in PICTURES.items():
@@ -183,12 +173,6 @@ def main():
     out += ["};", "", "// Ghost. Discs by radius, in quarters of a pixel: from the middle row down, the pixels to each side; -1: no row.",
             f"#define RADII {RADII}", "static const s8 sDiscs[RADII][8] =", "{"]
     out += [f"    {{{table(list(half_widths(r / 4)))}}}," for r in range(RADII)]
-    out += ["};", "", "// Electric: the pictures of the crackling outline. Distances in 16ths of a pixel.",
-            f"#define SPARK_FRAMES {SPARK_FRAMES}", f"#define SPARK_POINTS {SPARK_POINTS}", f"#define SPARK_ARCS   {SPARK_ARCS}",
-            "static const struct", "{", "    u8 corners[SPARK_POINTS];", "    u8 places[SPARK_ARCS];", "    u8 lengths[SPARK_ARCS];",
-            "} sSparks[SPARK_FRAMES] =", "{"]
-    for frame in range(SPARK_FRAMES):
-        out.append("    {" + ", ".join("{" + table(part) + "}" for part in spark(frame)) + "},")
     out.append("};")
     with open(OUT, "w", encoding="utf-8") as file:
         file.write("\n".join(out) + "\n")

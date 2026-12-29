@@ -4906,19 +4906,26 @@ static u32 AuraTilesSum(u32 tag)
 }
 
 // How many pixels of the aura's tiles are drawn, those behind the Pokemon too.
+static u32 CountAuraPixels(void)
+{
+    u32 i, count = 0, start = GetSpriteTileStartByTag(MONOTYPE_AURA_TAG);
+    const u32 *tiles = (const u32 *)(OBJ_VRAM0 + start * TILE_SIZE_4BPP);
+
+    for (i = 0; start != TAG_NONE && i < 96 * TILE_SIZE_4BPP * 2; i++)
+        count += (tiles[i / 8] >> (i % 8 * 4)) % 16 != 0;
+    return count;
+}
+
+// The same for a type's aura behind a Pokemon, once it stands whole.
 static u32 AuraPixels(u32 type, enum Species species)
 {
-    u32 i, count = 0, start;
-    const u32 *tiles;
+    u32 count;
 
     VarSet(VAR_MONOTYPE, type);
     ResetSpriteData();
     PutAuraMon(B_BATTLER_0, species);
     RunAura(80);
-    start = GetSpriteTileStartByTag(MONOTYPE_AURA_TAG);
-    tiles = (const u32 *)(OBJ_VRAM0 + start * TILE_SIZE_4BPP);
-    for (i = 0; start != TAG_NONE && i < 96 * TILE_SIZE_4BPP * 2; i++)
-        count += (tiles[i / 8] >> (i % 8 * 4)) % 16 != 0;
+    count = CountAuraPixels();
     MonotypeAuraLetGo();
     return count;
 }
@@ -5098,6 +5105,31 @@ TEST("Monotype: Dark's aura is a bank of smoke and Rock's has a second row of st
     EndAuraTest();
     EXPECT_GE(dark, 900);
     EXPECT_GE(rock, 320);
+}
+
+// ANI-033, the owner's pick: lightning strikes an Electric Pokemon. A bolt and its burst draw far more than the static
+// that is left between two of them; the crackling outline there was before drew about the same at every moment.
+TEST("Monotype: Electric's aura is struck by bolts, with only static between them")
+{
+    u32 frame, drawn, least = 0xFFFFFFFF, most = 0;
+
+    StartAuraTest();
+    SetBadges(6);
+    VarSet(VAR_MONOTYPE, TYPE_ELECTRIC);
+    ResetSpriteData();
+    PutAuraMon(B_BATTLER_0, SPECIES_PIKACHU);
+    RunAura(80);
+    for (frame = 0; frame < 240; frame += 6) // six bolts
+    {
+        drawn = CountAuraPixels();
+        least = min(least, drawn);
+        most = max(most, drawn);
+        RunAura(6);
+    }
+    MonotypeAuraLetGo();
+    EndAuraTest();
+    EXPECT_NE(least, 0);
+    EXPECT_GE(most, least * 2);
 }
 
 // ANI-032: the pieces that only drifted change shape as they go. How many different pictures one turn of every movement

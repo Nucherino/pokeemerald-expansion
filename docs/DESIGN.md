@@ -247,16 +247,18 @@ name stands on the player's own Trainer Card, to the right of the Badge count:
 | 6 to 8 | <Type> Master | and the type's effect moves behind the Pokémon |
 
 The effects: an aura along the whole outline for Fire (standing flames), Ghost (a veil with curling tails and two little
-faces), Electric (a crackling line with arcs) and Dark (a band of black smoke about as deep as Fire's flames are tall,
-with little clouds rising off it). Loose bits round the upper outline for the others: Normal orbs, Fighting heat lines,
-Flying wind streaks, Poison stingers, Ground dust, Rock stones (and as many again down both sides), Bug butterflies,
-Steel nuts, Water drops, Grass leaves, Psychic rings, Ice crystals, Dragon scales, Fairy stars and hearts. In a double
-battle they are lower and sparser.
+faces) and Dark (a band of black smoke about as deep as Fire's flames are tall, with little clouds rising off it).
+Electric is struck by lightning instead: one and a half times a second a forked bolt comes down on the Pokémon, bursts
+where it lands and sends the charge running off along the outline, with static rising all the while, edged in blue.
+Loose bits round the upper outline for the others: Normal orbs, Fighting heat lines, Flying wind streaks, Poison
+stingers, Ground dust, Rock stones (and as many again down both sides), Bug butterflies, Steel nuts, Water drops, Grass
+leaves, Psychic rings, Ice crystals, Dragon scales, Fairy stars and hearts. In a double battle they are lower and
+sparser; Electric's bolts are as long there.
 
-Every effect moves all the time, slowly: flames flicker, butterflies flap, stones bob and tumble, wind streaks ripple,
-water drops wobble, venom drips from the stingers, Dark's clouds curl as they rise. The effect goes away while a move or
-any other battle animation plays and grows back after it, so an animation has every sprite, tile and palette it had
-before; it costs one sprite and 96 tiles for each own Pokémon and one palette for both.
+Every effect moves all the time: flames flicker, butterflies flap, stones bob and tumble, wind streaks ripple, water
+drops wobble, venom drips from the stingers, Dark's clouds curl as they rise, the lightning strikes. The effect goes away
+while a move or any other battle animation plays and grows back after it, so an animation has every sprite, tile and
+palette it had before; it costs one sprite and 96 tiles for each own Pokémon and one palette for both.
 
 **Hits you can feel, music that turns** (`app/src/monotype/feel.c`; the owner's pick). With BATTLE SCENE off there is
 none of it, so the simulator's battles have none either, and nothing waits for it.

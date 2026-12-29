@@ -15,7 +15,7 @@ static const u16 sAuraColors[NUMBER_OF_MON_TYPES][3] =
     [TYPE_FIRE] = {RGB(31, 28, 4), RGB(31, 19, 2), RGB(31, 7, 0)},
     [TYPE_WATER] = {RGB(28, 31, 31), RGB(7, 21, 31), RGB(1, 9, 22)},
     [TYPE_GRASS] = {RGB(24, 31, 8), RGB(12, 24, 3), RGB(3, 13, 2)},
-    [TYPE_ELECTRIC] = {RGB(31, 31, 27), RGB(31, 28, 0), RGB(14, 8, 0)},
+    [TYPE_ELECTRIC] = {RGB(31, 31, 27), RGB(31, 28, 0), RGB(5, 12, 30)},
     [TYPE_PSYCHIC] = {RGB(31, 27, 29), RGB(31, 11, 20), RGB(18, 3, 11)},
     [TYPE_ICE] = {RGB(31, 31, 31), RGB(11, 28, 31), RGB(2, 13, 23)},
     [TYPE_DRAGON] = {RGB(31, 26, 6), RGB(15, 11, 31), RGB(6, 3, 18)},
@@ -199,22 +199,4 @@ static const s8 sDiscs[RADII][8] =
     {7, 7, 6, 6, 6, 5, 4, 1},
     {7, 7, 7, 6, 6, 5, 4, 2},
     {7, 7, 7, 7, 6, 5, 4, 3},
-};
-
-// Electric: the pictures of the crackling outline. Distances in 16ths of a pixel.
-#define SPARK_FRAMES 5
-#define SPARK_POINTS 16
-#define SPARK_ARCS   4
-static const struct
-{
-    u8 corners[SPARK_POINTS];
-    u8 places[SPARK_ARCS];
-    u8 lengths[SPARK_ARCS];
-} sSparks[SPARK_FRAMES] =
-{
-    {{29, 81, 24, 95, 37, 96, 28, 64, 25, 64, 24, 84, 30, 89, 36, 70}, {12, 2, 42, 22}, {147, 206, 162, 158}},
-    {{25, 80, 40, 70, 33, 71, 36, 83, 34, 95, 35, 70, 30, 81, 35, 65}, {2, 37, 42, 12}, {153, 174, 146, 184}},
-    {{28, 76, 33, 74, 33, 75, 32, 64, 26, 66, 36, 57, 30, 73, 33, 73}, {2, 22, 37, 32}, {163, 228, 226, 189}},
-    {{38, 77, 26, 61, 29, 91, 39, 70, 31, 74, 39, 74, 29, 76, 24, 77}, {12, 17, 37, 7}, {236, 184, 170, 240}},
-    {{31, 73, 25, 87, 35, 83, 32, 83, 38, 84, 30, 92, 29, 59, 28, 76}, {27, 37, 12, 17}, {147, 238, 199, 188}},
 };
