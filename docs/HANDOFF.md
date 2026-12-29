@@ -33,9 +33,20 @@ is what a new session needs; the Dec 28 block below is how it came about.**
     Roxanne 8/12/7, rival Rustboro 6/10/11, Wally Mauville 13/5/9, Wattson 5/15/7; too easy: Flannery 0/8/19, Norman
     2/9/16, Winona 0/1/26, Tate and Liza 0/1/26, Juan 0/6/21, Wally Victory Road 3/11/13, Sidney 4/9/14, Phoebe
     4/5/18, Glacia 0/3/24, Drake 2/6/19, Wallace 1/6/20.
-  - No single switch closes the distance over all bosses (each is too hard somewhere and too easy elsewhere): the
-    proposals are by boss. Next: the proposals to the owner, by name; on their yes, a second lever run of the
-    combined settings before anything changes in the game.
+  - No single switch closes the distance over all bosses (each is too hard somewhere and too easy elsewhere), and
+    three things no switch can mend, told to the owner (Dec 29, 09:15 UTC), theirs to decide: (1) the mentor advises
+    for Gyms and the League only, so at a rival or Wally fight a team's "advice" is the last Gym's and all three
+    advice rows win alike (rival Route 110, neutral at the ace: 59 / 61 / 58), where the bands ask 88-95 / 78-88 /
+    60-75; (2) the same level step weighs far more early than late (3-4 below Brawly at Lv 17 against Wallace at
+    Lv 60), so early bosses fall below the bands under the ace and late ones stay above; (3) from Winona on a team
+    without advice at the ace's level wins 87 to 95 where the bands ask 60 to 75, and one step of a switch moves 5
+    to 11.
+  - **Being fought now (sent 09:15 UTC, about 20 minutes a machine): `combined_1`**, the first profile with
+    `per_boss` (`agents/sim/calibration/profiles/combined_1.json`): each boss with the switches that moved it toward
+    the bands, together. Results come as `lever_combined_1_TYPE.csv` on `claude/lev-TYPE`, one message a machine.
+    When all 18 are in: pack as `agents/results/lever_combined_1.csv.gz`, add it as a variant to the `levers.py`
+    call of `calibration_lev`, and show the owner the rates boss by boss beside today's. It is a measurement: nothing
+    of it goes into the game without their yes to each boss's change.
 - **Answered (the owner, Dec 29, 03:20 UTC): "The new fights without advice".** Strong, neutral and weak are read
   from the measured run's fights without advice; the classes are saved in
   `agents/sim/calibration/matchups_measured.csv` (`matchup.py --save`) and are the default of `report.py`, `plan.py`
