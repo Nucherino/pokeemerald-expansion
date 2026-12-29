@@ -2,13 +2,13 @@
 id: TLS-095
 team: tools
 title: The one command a session may run unasked takes any NAME=value and exports it, PATH included
-status: approved
+status: done
 needs_owner: no
 size: small
 seen: 1
 found_by: the reader of DOC-005, Dec 29 (read in the code, not tried)
 evidence: agents/players/fleet.sh lines 13 to 17; .claude/settings.json
-tokens: 0
+tokens: 510766
 ---
 
 ## What
@@ -47,3 +47,6 @@ Never run `fleet.sh play` for real: it starts paid players. Never touch `agents/
 
 
 ## Log
+- Dec 29, coder: cause: `fleet.sh` exported any NAME=value word, and its play line runs without a question. It now takes only TYPES, TAG, MODEL, EFFORT, LEVELS, STARTERS, J, STOP_AT, HOLD_FIVE, HOLD_WEEK, TRAVEL, INTERVIEW and BOSSES; any other name ends it with 2 before anything starts. The environment works as before; `docs/WORKFLOWS.md` lists the names. `tools_check.py` 44 tests (the refusal test fails on the old script), `docs_check.py`, `evidence_check.py` and `sh -n` pass. No real run of `fleet.sh`; no build, no emulator.
+- Dec 29, reviewer (an agent that did not build it): accept; nothing to fix, 3 notes. Refused with 2 and nothing started, on stand-ins: PATH, LD_PRELOAD, BASH_ENV, ENV, IFS, PYTHONPATH, lower-case names, names with a space or a newline, `NAME+=value`, an empty name. A value with `$(...)`, backticks or a semicolon is exported as it is and never run. Every name a fleet line has used is in the list. Notes: values are not checked, and `batch.sh` passes TYPES, LEVELS, STARTERS, MODEL, EFFORT and TAG on unquoted, so a value with spaces can add an option to `playthrough.py` (read in the code, not run; no option of it runs another program); EVERY (`interview.py`) works from the environment only; two of the three new tests guard what must stay and pass on the old script too.
+- Dec 29, orchestrator: read the diff: the header and the word loop only. On the merged tree `tools_check.py` 44 of 44, `docs_check.py` and `evidence_check.py` clean. Merged. The note on unchecked values goes to the owner with the question of what a pool machine may run unasked (D6).

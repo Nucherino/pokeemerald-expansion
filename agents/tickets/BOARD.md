@@ -8,13 +8,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 |---|---|---|---|---|---|
 | [TLS-090](TLS-090-starting-an-emulator-deletes-a-run-folde.md) | tools | Starting an emulator deletes a run folder that another emulator is still using | 1 | normal |  |
 
-## Approved (1)
-
-| Ticket | Team | Title | Seen | Size | Owner |
-|---|---|---|---|---|---|
-| [TLS-095](TLS-095-the-one-command-a-session-may-run-unaske.md) | tools | The one command a session may run unasked takes any NAME=value and exports it, PATH included | 1 | small |  |
-
-## Done (240)
+## Done (241)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -241,6 +235,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-092](archive/TLS-092-role-files-no-agent-but-the-orchestrator.md) | tools | Role files: no agent but the orchestrator starts sessions or scheduled tasks; who sets a ticket's status; who starts inspectors | 1 | normal |  |
 | [TLS-093](archive/TLS-093-tokens-per-agent-and-ticket-are-typed-in.md) | tools | Tokens per agent and ticket are typed in by hand or missing: read them from the agents' own transcripts | 1 | small |  |
 | [TLS-094](archive/TLS-094-the-evidence-check-misses-a-link-in-plac.md) | tools | The evidence check misses a link in place of a file, changed line endings, a changed mode and a change that is committed | 1 | normal |  |
+| [TLS-095](archive/TLS-095-the-one-command-a-session-may-run-unaske.md) | tools | The one command a session may run unasked takes any NAME=value and exports it, PATH included | 1 | small |  |
 | [TXT-002](archive/TXT-002-27-kinds-in-one-place-25-kinds-in-anothe.md) | text | "27 kinds" in one place, "25 kinds" in another | 1 | small |  |
 | [TXT-013](archive/TXT-013-next-step-does-not-say-what-to-do-inside.md) | text | Next Step does not say what to do inside the Magma Hideout | 1 | small |  |
 | [TXT-026](archive/TXT-026-the-one-that-beat-you-a-lost-boss-fight.md) | text | The one that beat you: a lost boss fight leaves nothing behind on the next try | 1 | normal | **yes** |
