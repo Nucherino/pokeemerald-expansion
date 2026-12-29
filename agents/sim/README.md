@@ -207,7 +207,9 @@ the pooled cells in their band went from 127 to 193 of 542.
 A rival or Wally fight has one band for every advice, the partial advice's (the owner, Dec 29; `one_band` in
 `calibration/targets.json`): the mentor advises for no such fight, so its three advice rows win alike. Every boss from
 Flannery on has the same one band (the owner, Dec 29): there the advice is worth 0 to 9 points, where three bands ask 24.
-`calibration/profiles/combined_2.json` is the second combined measurement, tuned to those bands.
+`calibration/profiles/combined_2.json` is the second combined measurement, tuned to those bands. Fought on all 18
+machines (65,880 rows, `agents/results/lever_combined_2.csv.gz`): the pooled cells in their band go from 127 today
+to 264 of 542.
 
 How to read a report (the last ones: `agents/results/calibration_ctl/`, and `calibration_r5t/` for the owner's tables):
 

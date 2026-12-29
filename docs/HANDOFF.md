@@ -61,15 +61,24 @@ is what a new session needs; the Dec 28 block below is how it came about.**
     **Answered (the owner, Dec 29, about 10:40 UTC): "Go with option 1, one band from Flannery on, 78-88% for a
     neutral type at the bosses level"** (BAL-033; the second group of `one_band` in `targets.json`). Every report
     was made again: the measured run, 569 pooled cells: 62 within, 151 below, 204 above, 152 too few fights.
-  - **Being fought now (sent about 10:50 UTC, about 20 minutes a machine): `combined_2`**
-    (`agents/sim/calibration/profiles/combined_2.json`), tuned to those bands from the first lever run and
-    `combined_1`: Roxanne her own first two; Brawly and the rival on Route 110 a plainer battle AI; Flannery the
-    others 2 levels nearer her ace, Norman 1, Juan 2, Wallace 2, Winona, Tate and Liza, Phoebe and Glacia 4; the
-    rival on Route 119 one fewer and 2 further down, in Lilycove one fewer and 1 further down, at Ever Grande no
-    held items; Wally on Victory Road, Sidney and Glacia a sharper AI; Drake no level relief. Untouched: the rival
-    on Route 103 and in Rustboro, Wally in Mauville, Wattson. Results come as `lever_combined_2_TYPE.csv` on
-    `claude/lev-TYPE`, one message a machine ("TYPE combined_2 done"). When all 18 are in: pack it like
-    `combined_1`, add it as a variant of `calibration_lev`, show the owner each boss beside today's.
+  - **`combined_2` is in (Dec 29, 10:10 UTC)**: `agents/sim/calibration/profiles/combined_2.json`, tuned to the one
+    band; 65,880 rows from all 18 machines, one configuration (Steel fought one line twice after an emulator
+    window error; no row twice), packed as `agents/results/lever_combined_2.csv.gz`, the seventeenth variant of
+    `agents/results/calibration_lev/`. Of 542 pooled cells with a band and fights, by the rate alone (below / in /
+    above): today 168/127/247, `combined_1` 182/209/151, **`combined_2` 100/264/178**. By boss, today to
+    `combined_2` (the switch in brackets): Roxanne 8/12/7 to 4/16/7 (her own first two); Brawly 23/4/0 to 5/14/8
+    (plain AI); rival Route 110 27/0/0 to 6/18/3 (plain AI); Flannery 1/6/20 to 5/8/14 (others 2 nearer); Norman
+    3/10/14 to 9/13/5 (1 nearer); rival Route 119 27/0/0 to 5/16/6 (one fewer, 2 further); Winona 0/2/25 to 5/9/13
+    (4 nearer, own first two); rival Lilycove 22/5/0 to 7/12/8 (one fewer, 1 further); Tate and Liza 0/2/25 to
+    2/8/17 (4 nearer, own first two); Juan 0/8/19 to 3/13/11 (2 nearer); Wally Victory Road 1/14/12 to 3/17/7
+    (sharp AI); rival Ever Grande 23/4/0 to 4/19/4 (no held items); Sidney 2/7/18 to 0/22/5 (sharp AI); Phoebe
+    4/5/18 to 7/8/12 (4 nearer); Glacia 0/2/25 to 0/9/18 (4 nearer, sharp AI); Drake 0/6/21 to 8/11/8 (no relief);
+    Wallace 0/6/21 to 0/17/10 (2 nearer). Untouched: rival Route 103 and Rustboro, Wally Mauville (15/6/6),
+    Wattson (5/15/7). Still furthest off: Tate and Liza, Phoebe (neutral types win 84 to 90 of 100 at every level
+    step, weak ones 50: her team, not her levels), Winona, Wally Mauville.
+  - **Shown to the owner boss by boss; asked which changes go into the game. Not answered.** A yes is built as a
+    balance ticket per boss (levels in `trainers.party`, AI flags, pairs and relief in `app/src/monotype/`), with
+    the simulator's switch then at its default, a test, and the measured run fought again on the new ROM.
   - It is a measurement: nothing of it goes into the game without the owner's yes to each boss's change.
 - **Answered (the owner, Dec 29, 03:20 UTC): "The new fights without advice".** Strong, neutral and weak are read
   from the measured run's fights without advice; the classes are saved in

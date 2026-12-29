@@ -17,6 +17,7 @@
   "agents/results/lever_catch_earlier.csv.gz",
   "agents/results/lever_catch_later.csv.gz",
   "agents/results/lever_combined_1.csv.gz",
+  "agents/results/lever_combined_2.csv.gz",
   "agents/results/lever_tm_move_more.csv.gz",
   "agents/results/lever_tms_later.csv.gz"
  ],
