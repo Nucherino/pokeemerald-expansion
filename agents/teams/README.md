@@ -49,8 +49,10 @@ sessions and scheduled tasks, which every role file withholds
 - Every agent has a shell, and a shell can run any command on the machine: the emulator, the `claude` program
   itself, and the players' launcher, which starts paid sessions. The project's settings (`.claude/settings.json`, of
   Dec 28, for the fleet's machines) let every session of this project, the orchestrator's and its agents' included,
-  run `agents/players/fleet.sh play` without a question, and that command starts paid players. Whether another
-  command asks first depends on the session's permission mode.
+  run `agents/players/fleet.sh play` without a question. Since TLS-099 that line starts players only for a job the
+  orchestrator has authorized on `dev` with the owner's dated yes ([`docs/WORKFLOWS.md`](../../docs/WORKFLOWS.md),
+  "Players"); the list is empty. The launchers behind it (`batch.sh`, `playthrough.py`) still start players for
+  whoever runs them. Whether such a command asks first depends on the session's permission mode.
 
 So what keeps an agent from starting sessions is a setting where it has a role file, and for the rest a rule (the
 sentence in its role file or brief, and "players only on the owner's word"): not a lock. A player is held more

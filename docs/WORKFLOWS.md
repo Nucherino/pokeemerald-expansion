@@ -214,11 +214,17 @@ Players cost tokens: **never start one without the owner's word.**
   `TRAVEL=flyer`, `explorer` or `mixed`: a flyer's `go` flies first on far trips; an explorer's flies only where the way it
   would walk passes no trainer left to beat, and else walks past them and beats them (to a Pokémon Center either of them
   flies where that is shorter, as `heal` does); `mixed` gives half the games each, by type and starter).
-  A cloud machine starts its games with one command, alone: `agents/players/fleet.sh play TYPES="FIRE" TAG=r5 ...`
-  (the settings as `NAME=value` words). `.claude/settings.json` allows that form, so a machine does not stop to ask;
-  the owner approved that rule on Dec 28, and a round still starts only on their word. So `fleet.sh` takes as words
-  only `TYPES`, `TAG`, `MODEL`, `EFFORT`, `LEVELS`, `STARTERS`, `J`, `STOP_AT`, `HOLD_FIVE`, `HOLD_WEEK`, `TRAVEL`,
-  `INTERVIEW` and `BOSSES`: any other name ends it with 2 before it starts anything.
+  A cloud machine starts its games with one command, alone: `agents/players/fleet.sh play JOB=ID`.
+  `.claude/settings.json` allows that form, so a machine does not stop to ask; the owner approved that rule on Dec
+  28, and a round still starts only on their word. Because the line runs unasked, it takes that one word and nothing
+  from the environment: the settings are those of the job as the branch `dev` has it on GitHub in
+  `agents/orchestrator/authorized_jobs.json` (this checkout's own copy is not read). A job starts players only with
+  the owner's dated yes and its words, before its last day, on the job's commit and ROM, with every setting named
+  and of a known form, and for the number of games it was authorized for; `python3 agents/orchestrator/job_auth.py
+  list` says which jobs could start here and why not. The list is empty: nothing can start. Only the orchestrator
+  writes it. `fleet.sh check` takes its settings as `NAME=value` words, the thirteen names its header lists only.
+  This closes the unasked line, not the machine: `batch.sh` and `playthrough.py` still start players for whoever
+  runs them, and those commands ask first in a session that does not run everything unasked.
 - One Haiku player takes about 6% of the PC's CPU: 13 at once is the cap. Two emulators and one test at a time is
   what 4 cores carry.
 

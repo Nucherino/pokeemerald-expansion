@@ -7,9 +7,11 @@ or the tools, and does not open a pull request. Players cost tokens: a fleet sta
 1. **Check the machine.** `git log --oneline -1` is the commit the orchestrator named, or a later one of `master`.
    Finish the build with `make -j4` (the machine's setup may have cut it short) and run `bash agents/mcp/setup.sh` if
    `agents/mcp/mgba/` is missing. Then `uv run tests/play/smoke.py TYPES` must pass for every starter.
-2. **Start the games** with the line the orchestrator gave (`agents/players/fleet.sh play NAME=value ...`). Run it
-   exactly as written and alone: one command, nothing before it, nothing chained after it. The repository's
-   `.claude/settings.json` allows that form (the owner's rule), and a changed or chained line is not that form. It
+2. **Start the games** with the line the orchestrator gave: `agents/players/fleet.sh play JOB=ID`, one word and
+   nothing else. Run it exactly as written and alone: one command, nothing before it, nothing chained after it. The
+   repository's `.claude/settings.json` allows that form (the owner's rule), and a changed or chained line is not
+   that form. The line starts players only for a job the orchestrator has authorized on `dev`, of this commit and
+   this ROM; when it answers `no players`, report that line and stop: do not start the games any other way. It
    starts the games and a keeper that commits and pushes a backup to this session's branch every 15 minutes. In a
    second command, `tail agents/results/batch.log` should show the sessions starting.
 3. **Keep the machine awake until the games end.** Wait in a background command on the games

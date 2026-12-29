@@ -9,7 +9,9 @@ stood in for."""
 import argparse
 import ast
 import contextlib
+import datetime
 import fcntl
+import hashlib
 import importlib.util
 import inspect
 import io
@@ -100,19 +102,24 @@ class CheckSets(Folder):
 class Fleet(Folder):
     NAMES = ("TYPES", "TAG", "MODEL", "EFFORT", "LEVELS", "STARTERS", "J", "STOP_AT", "HOLD_FIVE", "HOLD_WEEK",
              "TRAVEL", "INTERVIEW", "BOSSES")  # the settings a fleet line may set, as `fleet.sh` lists them
+    SETTINGS = {"TYPES": "FIRE WATER", "TAG": "r6", "MODEL": "haiku", "EFFORT": "high", "LEVELS": "average",
+                "STARTERS": "0 1 2", "J": "3", "HOLD_FIVE": "0.85", "HOLD_WEEK": "0.80", "TRAVEL": "mixed", "INTERVIEW": "1"}
 
-    def fleet(self, *words: str, story: int = 0, sim: int = 0, **environment: str) -> subprocess.CompletedProcess:
+    def setUp(self) -> None:
         """A copy of `fleet.sh` with a stand-in for all it starts, each of which adds a line to `started`. `uv` ends as
-        told and writes the simulator's rows; `batch.sh` keeps the environment it was given in `given`."""
-        script = copy("agents/players/fleet.sh", self.root)
-        started = self.root / "started"
+        told, keeps the environment of a check in `given` and writes the simulator's rows; `batch.sh` keeps the
+        environment of a play line in `given`."""
+        super().setUp()
+        self.script = copy("agents/players/fleet.sh", self.root)
+        copy("agents/orchestrator/job_auth.py", self.root)
+        self.started = started = self.root / "started"
         write(self.root / "agents/players/batch.sh",
               f'echo batch >> "{started}"\nenv > given\necho "the games" >> agents/results/batch.log\n')
         stand_ins = {
-            "uv": f'echo uv >> "{started}"\necho "output of $2"\n'
-                  f'case "$2" in *story_check.py) exit {story} ;; esac\n'
+            "uv": f'echo uv >> "{started}"\necho "output of $2"\nenv > given\n'
+                  'case "$2" in *story_check.py) exit $STORY_ENDS ;; esac\n'
                   'while [ $# -gt 0 ]; do [ "$1" = --out ] && echo row > "$2"; shift; done\n'
-                  f"exit {sim}\n",
+                  "exit $SIM_ENDS\n",
             "setsid": f'echo "$*" >> "{started}"\n',
             "pgrep": "exit 1\n",  # nothing runs yet
             # no wait, but the last one lets the stand-ins for what runs beside the script write their lines
@@ -123,9 +130,38 @@ class Fleet(Folder):
         for name, text in stand_ins.items():
             write(self.root / "bin" / name, "#!/bin/sh\n" + text)
             (self.root / "bin" / name).chmod(0o755)
+
+    def fleet(self, *words: str, story: int = 0, sim: int = 0, **environment: str) -> subprocess.CompletedProcess:
         env = {name: value for name, value in os.environ.items() if name not in self.NAMES}
-        env.update(environment, PATH=f"{self.root / 'bin'}:{os.environ['PATH']}")
-        return subprocess.run(["sh", script, *words], capture_output=True, text=True, env=env, timeout=60)
+        env.update(GIT_ENV, **environment, PATH=f"{self.root / 'bin'}:{os.environ['PATH']}", STORY_ENDS=str(story), SIM_ENDS=str(sim))
+        return subprocess.run(["sh", self.script, *words], capture_output=True, text=True, env=env, timeout=60)
+
+    def authorize(self, **changes) -> dict:
+        """This folder as a checkout with a built ROM, and a GitHub stand-in whose `dev` authorizes the job "r6-fire":
+        for six games, of this commit and this ROM, until tomorrow. `changes` replace the job's own fields."""
+        write(self.root / ".gitignore", "*.gba\n/given\n/started\n/bin/\n/origin.git/\n/agents/results/\n")
+        write(self.root / "app/main.c", "int x;\n")
+        write(self.root / "app/pokeemerald.gba", "the ROM")
+        git(self.root, "init", "-q")
+        commit = commit_all(self.root)
+        day = lambda days: (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(days=days)).strftime("%Y-%m-%d")  # noqa: E731
+        job = {"id": "r6-fire", "kind": "play", "state": "authorized", "owner_yes": {"date": day(0), "words": "yes, six games"},
+               "expires": day(1), "commit": commit, "rom_sha1": hashlib.sha1(b"the ROM").hexdigest(), "games": 6,
+               "settings": dict(self.SETTINGS)}
+        job.update(changes)
+        write(self.root / "agents/orchestrator/authorized_jobs.json", json.dumps({"jobs": [job]}))
+        commit_all(self.root)
+        git(self.root, "init", "-q", "--bare", "origin.git")
+        git(self.root, "remote", "add", "origin", str(self.root / "origin.git"))
+        git(self.root, "push", "-q", "origin", "HEAD:refs/heads/dev")
+        return job
+
+    def assert_no_players(self, done: subprocess.CompletedProcess, code: int, why: str) -> None:
+        self.assertEqual(done.returncode, code, done.stdout + done.stderr)
+        self.assertIn(why, done.stdout)
+        self.assertEqual(len(done.stdout.splitlines()), 1, done.stdout)
+        self.assertFalse(self.started.exists())
+        self.assertFalse((self.root / "agents/results").exists())
 
     def test_exit_code(self) -> None:
         for story, sim, expected in ((0, 0, 0), (1, 0, 1), (0, 1, 1)):
@@ -136,42 +172,131 @@ class Fleet(Folder):
                 self.assertIn("sim-fire.csv", done.stdout)    # the simulator ran and its rows are counted
 
     def test_unknown_name(self) -> None:
-        for mode, unknown, words in (("check", "PATH=/nowhere", ("PATH=/nowhere", "TYPES=FIRE")),
-                                     ("play", "LD_PRELOAD=x", ("LD_PRELOAD=x", "TYPES=FIRE")),
-                                     ("play", "BASH_ENV=x", ("TYPES=FIRE", "BASH_ENV=x")),
-                                     ("play", "PYTHONPATH=.", ("TYPES=FIRE", "PYTHONPATH=.")),
-                                     ("play", "TYPES TAG=x", ("TYPES=FIRE", "TYPES TAG=x"))):
+        for unknown, words in (("PATH=/nowhere", ("PATH=/nowhere", "TYPES=FIRE")), ("LD_PRELOAD=x", ("LD_PRELOAD=x", "TYPES=FIRE")),
+                               ("BASH_ENV=x", ("TYPES=FIRE", "BASH_ENV=x")), ("PYTHONPATH=.", ("TYPES=FIRE", "PYTHONPATH=.")),
+                               ("TYPES TAG=x", ("TYPES=FIRE", "TYPES TAG=x")), ("JOB=r6-fire", ("TYPES=FIRE", "JOB=r6-fire"))):
             with self.subTest(word=unknown):
-                done = self.fleet(mode, *words)
-                self.assertEqual(done.returncode, 2, done.stdout + done.stderr)
-                self.assertIn(f"unknown name in {unknown}. It takes: {' '.join(self.NAMES)}\n", done.stdout)
-                self.assertFalse((self.root / "started").exists())
-                self.assertFalse((self.root / "agents/results").exists())
+                done = self.fleet("check", *words)
+                self.assert_no_players(done, 2, f"unknown name in {unknown}. It takes: {' '.join(self.NAMES)}")
 
     def test_every_known_name(self) -> None:
         values = {name: f"my {name}" for name in self.NAMES}
-        values.update(INTERVIEW="1", BOSSES="$(touch ran) *")  # a value is taken as it is
-        done = self.fleet("play", *(f"{name}={value}" for name, value in values.items()))
+        values.update(TYPES="FIRE", BOSSES="$(touch ran) *")  # a value is taken as it is
+        done = self.fleet("check", *(f"{name}={value}" for name, value in values.items()))
         self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
         given = (self.root / "given").read_text().splitlines()
         for name, value in values.items():
             self.assertIn(f"{name}={value}", given)
         self.assertFalse((self.root / "ran").exists())
-        self.assertIn("nohup uv run agents/players/interview.py", (self.root / "started").read_text())
 
-    def test_play_line(self) -> None:
-        """The header's line, and the same settings from the environment."""
-        for words, environment in ((("TYPES=FIRE", "TAG=r5"), {}), ((), {"TYPES": "FIRE", "TAG": "r5"})):
-            with self.subTest(words=words):
-                (self.root / "started").unlink(missing_ok=True)
-                done = self.fleet("play", *words, **environment)
-                self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
-                self.assertIn("the games", done.stdout)  # the log's last lines: the script's own end
-                given = (self.root / "given").read_text().splitlines()
-                for line in ("TYPES=FIRE", "TAG=r5", "MODEL=sonnet", "STARTERS=1 2"):
-                    self.assertIn(line, given)
-                self.assertEqual((self.root / "started").read_text().splitlines(), ["batch", "nohup sh agents/players/keep.sh"])
+    def test_play_without_a_job(self) -> None:
+        """The play line runs unasked: without one authorized job in its words it starts nothing, whatever else is said."""
+        self.authorize()
+        for words, environment in (((), {}), (("TYPES=FIRE", "TAG=r5"), {}), ((), {"TYPES": "FIRE", "TAG": "r5", "JOB": "r6-fire"}),
+                                   (("JOB=r6-fire", "MODEL=opus"), {}), (("MODEL=opus", "JOB=r6-fire"), {}), (("JOB=",), {}),
+                                   (("r6-fire",), {})):
+            with self.subTest(words=words, environment=environment):
+                self.assert_no_players(self.fleet("play", *words, **environment), 2, "the play line is 'agents/players/fleet.sh play JOB=ID'")
 
+    def test_play_an_authorized_job(self) -> None:
+        self.authorize()
+        done = self.fleet("play", "JOB=r6-fire", MODEL="opus", STOP_AT="77", BOSSES="x", PYTHONSTARTUP="/nowhere")
+        self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+        self.assertIn("the games", done.stdout)  # the log's last lines: the script's own end
+        given = dict(line.split("=", 1) for line in (self.root / "given").read_text().splitlines() if "=" in line)
+        self.assertEqual({name: given.get(name) for name in self.NAMES}, {**self.SETTINGS, "STOP_AT": "0", "BOSSES": None})
+        self.assertEqual(sorted(self.started.read_text().splitlines()),
+                         ["batch", "nohup sh agents/players/keep.sh", "nohup uv run agents/players/interview.py"])
+
+    def test_play_a_job_that_may_not_start(self) -> None:
+        tomorrow = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(days=1)).strftime("%Y-%m-%d")
+        for changes, why in (
+                ({"id": "other"}, "`dev` has 0 jobs of that name"),
+                ({"kind": "sim"}, "not a play job"),
+                ({"state": "proposed"}, "its state is 'proposed'"),
+                ({"owner_yes": {"date": "", "words": "yes"}}, "no dated yes of the owner"),
+                ({"owner_yes": {"date": tomorrow, "words": " "}}, "no dated yes of the owner"),
+                ({"expires": "2026-01-01"}, "it could start until 2026-01-01"),
+                ({"expires": None}, "no date after which it may not start"),
+                ({"commit": "0" * 40}, "does not have its commit 0000000000"),
+                ({"commit": "HEAD"}, "by their full sha1"),
+                ({"rom_sha1": "0" * 40}, "is not the job's ROM"),
+                ({"games": 54}, "authorized for 54 games, and its settings start 6"),
+                ({"settings": {**self.SETTINGS, "MODEL": "haiku --turns 9999"}}, "its MODEL is not a value MODEL can have"),
+                ({"settings": {**self.SETTINGS, "TAG": "-x"}}, "its TAG is not a value"),
+                ({"settings": {**self.SETTINGS, "TYPES": "FIRE WATER\nPATH=/x"}}, "its TYPES is not a value"),
+                ({"settings": {**self.SETTINGS, "TYPES": "FIRE WATER'"}}, "its TYPES is not a value"),
+                ({"settings": {**self.SETTINGS, "EFFORT": "max"}}, "its EFFORT is not a value"),
+                ({"settings": {**self.SETTINGS, "PATH": "/nowhere"}}, "a setting this check does not know: 'PATH'"),
+                ({"settings": {k: v for k, v in self.SETTINGS.items() if k != "MODEL"}}, "leaves open what decides the cost of its games: MODEL")):
+            with self.subTest(changes=changes):
+                for left in ("origin.git", ".git", "agents/orchestrator/authorized_jobs.json"):
+                    path = self.root / left
+                    shutil.rmtree(path) if path.is_dir() else path.unlink(missing_ok=True)
+                self.authorize(**changes)
+                self.assert_no_players(self.fleet("play", "JOB=r6-fire"), 3, why)
+                self.assertTrue(self.fleet("play", "JOB=r6-fire").stdout.startswith("no players for job 'r6-fire': "))
+
+    def test_play_from_a_checkout_that_is_not_the_jobs(self) -> None:
+        self.authorize()
+        cases = {"a changed source": lambda: write(self.root / "app/main.c", "int y;\n"),
+                 "a new source": lambda: write(self.root / "agents/sim/new.py", "\n"),
+                 "a later commit of a source": lambda: (write(self.root / "agents/mcp/x.lua", "\n"), commit_all(self.root)),
+                 "another ROM": lambda: write(self.root / "app/pokeemerald.gba", "another ROM"),
+                 "no ROM": (self.root / "app/pokeemerald.gba").unlink,
+                 "its own copy of the list, with other settings": lambda: write(
+                     self.root / "agents/orchestrator/authorized_jobs.json", '{"jobs": []}'),
+                 "no way to GitHub": lambda: shutil.rmtree(self.root / "origin.git")}
+        whys = ("have changes that are not committed (app/main.c)", "have changes that are not committed (agents/sim/)",
+                "are not those of its commit", "is not the job's ROM", "no built ROM here", None, "could not be fetched")
+        for (case, change), why in zip(cases.items(), whys):
+            with self.subTest(case=case):
+                change()
+                done = self.fleet("play", "JOB=r6-fire")
+                git(self.root, "reset", "-q", "--hard", "HEAD")
+                git(self.root, "clean", "-qfd")
+                if case == "a later commit of a source":
+                    git(self.root, "reset", "-q", "--hard", "HEAD~1")
+                write(self.root / "app/pokeemerald.gba", "the ROM")
+                if why is None:  # dev's copy decides, not this folder's: the job still starts, with dev's settings
+                    self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+                    self.started.unlink()
+                    shutil.rmtree(self.root / "agents/results")
+                else:
+                    self.assert_no_players(done, 3, why)
+
+    def test_the_real_list_authorizes_nothing_yet(self) -> None:
+        jobs = json.loads((REPO / "agents/orchestrator/authorized_jobs.json").read_text())
+        self.assertEqual(jobs["jobs"], [])
+
+
+class Batch(Folder):
+    def test_a_setting_brings_no_option(self) -> None:
+        script = copy("agents/players/batch.sh", self.root)
+        write(self.root / "bin/setsid", f'#!/bin/sh\necho "$*" > "{self.root}/started"\n')
+        write(self.root / "bin/pgrep", "#!/bin/sh\nexit 1\n")
+        for name in ("setsid", "pgrep"):
+            (self.root / "bin" / name).chmod(0o755)
+        (self.root / "agents/results").mkdir(parents=True)
+        run = lambda **settings: subprocess.run(  # noqa: E731
+            ["sh", script], capture_output=True, text=True, timeout=30,
+            env={**os.environ, **settings, "PATH": f"{self.root / 'bin'}:{os.environ['PATH']}"})
+        for name, value in (("MODEL", "haiku --turns 9999"), ("TAG", "-x"), ("TYPES", "FIRE --report"), ("LEVELS", "average;x"),
+                            ("EFFORT", "$(touch ran)"), ("STARTERS", "*"), ("J", "4 --budget 0")):
+            with self.subTest(name=name):
+                done = run(**{name: value})
+                self.assertEqual(done.returncode, 2, done.stdout + done.stderr)
+                self.assertIn("not a plain word in a setting", done.stdout)
+                self.assertFalse((self.root / "started").exists())
+        done = run(TYPES="FIRE WATER", MODEL="claude-haiku-5-5", TAG="r6", LEVELS="average", STARTERS="0 1 2", J="3", EFFORT="high")
+        self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+        for _ in range(200):  # the launcher's stand-in runs beside the script
+            if (self.root / "started").exists():
+                break
+            time.sleep(0.01)
+        self.assertEqual((self.root / "started").read_text().strip(),
+                         "nohup uv run agents/players/playthrough.py FIRE WATER --levels average --starters 0 1 2 -j 3 "
+                         "--model claude-haiku-5-5 --effort high --tag r6")
 
 class LagSurvey(unittest.TestCase):
     def survey(self, name: str) -> int:

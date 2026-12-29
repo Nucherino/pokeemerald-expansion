@@ -1,0 +1,4 @@
+{
+ "about": "Jobs that may start paid players. `agents/players/fleet.sh play JOB=ID` starts one only as the branch dev has it here (agents/orchestrator/job_auth.py says what is checked). Written only by the orchestrator, on the owner's dated yes. An empty list: nothing may start.",
+ "jobs": []
+}
