@@ -35,11 +35,13 @@ After every build on the owner's PC, look at `git status`: its faulty RAM has cu
 | the battle's turns, its menus or the knock-out animations | also `uv run tests/play/check_double_ko.py` |
 | teams, moves, stats, levels | also `python3 agents/sim/check_sets.py`, a simulation of the fights touched, and delete `agents/results/sim.csv` |
 | `agents/mcp/harness.lua` | `uv run tests/play/check_harness.py`, then the smoke test |
-| `agents/sim/check_sets.py`, `agents/players/fleet.sh`, `agents/teams/worktree.sh`, `screens.py`, `lag_survey.py`, the story check's `--bosses` | `python3 tests/tools_check.py` |
+| `agents/sim/check_sets.py`, `agents/players/fleet.sh`, `agents/teams/worktree.sh`, `screens.py`, `lag_survey.py`, the story check's `--bosses`, `tests/docs_check.py`, `tests/evidence_check.py` | `python3 tests/tools_check.py` |
 | `agents/mcp/play_tools.py`, `play/`, `mcp_server.py` | `uv run tests/play/check_play.py` and `uv run tests/play/check_server.py` |
 | a role file in `.claude/agents/`, or a script in `agents/orchestrator/` | `python3 agents/orchestrator/check_config.py` (every role file withholds the tools that start cloud sessions and scheduled tasks: only the orchestrator starts those) and `python3 -m unittest discover -s agents/orchestrator/tests` |
 | the calibration reports' scripts (`agents/sim/calibration/`) | `python3 -m unittest discover -s agents/sim/calibration/tests`, then `report.py` (and `levers.py`, if it was touched) again and look at its pictures |
-| documents, or anything moved or renamed | `python3 tests/docs_check.py` (every path a document names must exist), `python3 agents/sim/calibration/check.py` (the committed calibration reports still say what their fights say), and the commands they name |
+| the tuning scripts from before the 27 bands ("Balance") and `agents/sim/owner_yes.py` | `python3 -m unittest discover -s agents/sim/tests` |
+| anything in `agents/`, `app/src/monotype/sim.c` or `app/include/monotype_sim.h`; and before `dev` goes to `master` | `python3 tests/evidence_check.py` (stored games and results, the calibration method, the simulator's hashed files and closed tickets are as at the audit's commit, but for new rows in `rounds.md` and in the two tables of games, and the audit itself is as it was written; a change that is meant goes into its `ALLOWED` table, with its date and reason; "not run", exit code 3, is not a pass) |
+| documents, anything moved or renamed, or a script's options or a `make` target | `python3 tests/docs_check.py` (every path a document names must exist, and its commands' options and `make` targets), `python3 agents/sim/calibration/check.py` (the committed calibration reports still say what their fights say), and the commands they name |
 
 **Never rebuild the ROM while a simulation, a story check or a player runs**: the emulators load it.
 

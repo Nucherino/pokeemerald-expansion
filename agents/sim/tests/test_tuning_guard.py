@@ -1,5 +1,5 @@
 """The tuning scripts from before the 27 bands write only with the owner's yes (agents/sim/owner_yes.py):
-python3 -m unittest discover -s agents/sim/calibration/tests -p test_tuning_guard.py
+python3 -m unittest discover -s agents/sim/tests -p test_tuning_guard.py
 
 Each test works in a temporary copy of what the scripts read, so a guard that fails changes nothing here. Without the
 switch the copy holds the repository's boss data and committed results; with it, data made up here (MADE_UP), so that
@@ -15,7 +15,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[4]
+ROOT = Path(__file__).resolve().parents[3]
 RESULTS = ["agents/results/sim_r5b_FIRE.csv", "agents/results/sim_r5b_WATER.csv"]
 PARTY = "app/src/data/trainers.party"
 BOSSES, RIVALS = "app/src/monotype/data/bosses.h", "app/src/monotype/data/rivals.h"

@@ -165,7 +165,7 @@ The last five rows are the tuning scripts from before the 27 bands: the method i
 change bosses, so they write only with a switch, **after the owner's yes**: `--owner-yes` for the four Python scripts,
 `OWNER_YES=1` for the two shell scripts. Without it a Python script says what it would write, writes nothing and ends
 with exit code 2, and a shell script starts nothing. The test of this, without a ROM or an emulator:
-`python3 -m unittest discover -s agents/sim/calibration/tests -p test_tuning_guard.py`.
+`python3 -m unittest discover -s agents/sim/tests -p test_tuning_guard.py`.
 
 Never while the ROM is being rebuilt. The targets are in `docs/DESIGN.md`, "Win targets"; the commands in
 `docs/WORKFLOWS.md`, "Balance".

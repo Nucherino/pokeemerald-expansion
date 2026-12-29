@@ -4,8 +4,9 @@
 |---|---|---|---|
 | `unit/` | about 6,000 tests that run inside the game: battles, moves, abilities, items, saves. The hack's own are in `unit/monotype.c`, `unit/battle/monotype_practice.c` and `unit/battle/form_change/monotype_mega_anim.c`; the rest came with the expansion | `make check -j4` | the longest build step, then a few minutes |
 | `play/` | checks that play the built ROM in the mGBA emulator | below | |
-| `docs_check.py` | checks that every file a document names exists | `python3 tests/docs_check.py` | a second |
-| `tools_check.py` | checks some of the tools without a build or an emulator: which end with a failure on a fault, how the story check reads `--bosses`, and `agents/teams/worktree.sh`'s look at the build | `python3 tests/tools_check.py` | a few seconds |
+| `docs_check.py` | checks that every file a document names exists, and that its commands can run: each `--option` after `python3`, `uv run`, `sh` or `bash` and a script is in that script, and each `make` target in code is in a Makefile | `python3 tests/docs_check.py` | a second |
+| `evidence_check.py` | checks against the audit's commit (git only) that the stored games and results, the calibration method, the simulator's hashed files and the closed tickets' text are unchanged; its `ALLOWED` table names what may differ (new rows in `rounds.md` and in the two tables of games; `playthrough.py --report` writes those tables again from one machine's games alone, which the check reports), and its `PINNED` table names later records kept as they are (the audit of Dec 29). Exit code 3 means "not run" (a shallow clone), which is not a pass | `python3 tests/evidence_check.py` | a second |
+| `tools_check.py` | checks some of the tools without a build or an emulator: which end with a failure on a fault, how the story check reads `--bosses`, `agents/teams/worktree.sh`'s look at the build, and the two checks above, `docs_check.py`'s commands and `evidence_check.py` | `python3 tests/tools_check.py` | a few seconds |
 
 `app/test` is a link to `unit/`, because the build names its tests `test/...`.
 

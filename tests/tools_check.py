@@ -2,7 +2,8 @@
 """Checks of the tools that need no build and no emulator: python3 tests/tools_check.py
 
 The exit codes a script can trust (check_sets.py, fleet.sh check, screens.py, lag_survey.py), how the story check reads
-`--bosses`, and worktree.sh's look at the build. What would need the ROM or an emulator is stood in for."""
+`--bosses`, worktree.sh's look at the build, what docs_check.py says of a document's commands, and what evidence_check.py
+says of changed evidence. What would need the ROM or an emulator is stood in for."""
 import argparse
 import ast
 import contextlib
@@ -40,6 +41,21 @@ class Folder(unittest.TestCase):
         folder = tempfile.TemporaryDirectory()
         self.addCleanup(folder.cleanup)
         self.root = Path(folder.name)
+
+
+# git with nobody's own settings
+GIT_ENV = dict(os.environ, GIT_CONFIG_GLOBAL=os.devnull, GIT_CONFIG_NOSYSTEM="1",
+               GIT_AUTHOR_NAME="t", GIT_AUTHOR_EMAIL="t@t", GIT_COMMITTER_NAME="t", GIT_COMMITTER_EMAIL="t@t")
+
+
+def git(folder: Path, *command: str) -> str:
+    return subprocess.run(["git", *command], cwd=folder, env=GIT_ENV, check=True, capture_output=True, text=True).stdout
+
+
+def commit_all(folder: Path) -> str:
+    for command in (["add", "-A"], ["commit", "-qm", "one"]):
+        git(folder, *command)
+    return git(folder, "rev-parse", "HEAD").strip()
 
 
 class CheckSets(Folder):
@@ -132,6 +148,7 @@ class Screens(Folder):
         emu.symbols, emu.rom = {"gMonotypeHarnessInfo": 0, "gBagPosition": 0}, bytes(18)
         story_check = types.SimpleNamespace(Run=Run, function_names=dict, gba=gba, WARP_DESTINATION=0, MENU_CURSOR=0)
         stands_in = {"story_check": story_check, "PIL": mock.MagicMock(), "play": mock.MagicMock(), "play.common": mock.MagicMock()}
+        write(self.root / "saved_runs/water-average-0-r4e/game.sav", "")  # the save it asks for by default
         with mock.patch.dict(sys.modules, stands_in), \
                 mock.patch.object(sys, "argv", ["screens.py", str(self.root / "out"), "learn"]), \
                 contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit) as end:
@@ -186,14 +203,12 @@ class Worktree(Folder):
     def setUp(self) -> None:
         super().setUp()
         self.main = self.root / "main"
-        self.env = dict(os.environ, GIT_CONFIG_GLOBAL=os.devnull, GIT_CONFIG_NOSYSTEM="1",
-                        GIT_AUTHOR_NAME="t", GIT_AUTHOR_EMAIL="t@t", GIT_COMMITTER_NAME="t", GIT_COMMITTER_EMAIL="t@t")
         self.script = copy("agents/teams/worktree.sh", self.main)
         write(self.main / "app/.gitignore", "*.gba\n")
         self.source = self.main / "app/main.c"
         write(self.source, "int x;\n")
-        for command in (["init", "-q"], ["add", "-A"], ["commit", "-qm", "one"]):
-            subprocess.run(["git", *command], cwd=self.main, env=self.env, check=True)
+        git(self.main, "init", "-q")
+        commit_all(self.main)
 
     def build(self, seconds_from_now: int) -> None:
         rom = self.main / "app/pokeemerald.gba"
@@ -202,7 +217,7 @@ class Worktree(Folder):
         os.utime(rom, (when, when))
 
     def make_worktree(self) -> subprocess.CompletedProcess:
-        return subprocess.run(["sh", self.script, "T-1"], env=self.env, capture_output=True, text=True)
+        return subprocess.run(["sh", self.script, "T-1"], env=GIT_ENV, capture_output=True, text=True)
 
     def assert_refused(self, why: str) -> None:
         done = self.make_worktree()
@@ -229,7 +244,7 @@ class Worktree(Folder):
         self.assert_refused("not committed (app/new.c)")
 
     def test_new_file_that_git_is_set_to_hide(self) -> None:
-        subprocess.run(["git", "config", "status.showUntrackedFiles", "no"], cwd=self.main, env=self.env, check=True)
+        git(self.main, "config", "status.showUntrackedFiles", "no")
         self.test_new_file_not_committed()
 
     def test_build_of_this_commit(self) -> None:
@@ -237,6 +252,185 @@ class Worktree(Folder):
         done = self.make_worktree()
         self.assertEqual(done.returncode, 0, done.stderr)
         self.assertTrue((self.root / "wt/T-1/app/pokeemerald.gba").exists())
+
+
+class DocumentCommands(Folder):
+    """docs_check.py on a made-up repository with one script, two Makefiles and one document."""
+
+    def check(self, document: str) -> tuple[int, str]:
+        copy("tests/docs_check.py", self.root)
+        write(self.root / "tests/run.py", 'parser = argparse.ArgumentParser()\nparser.add_argument("--types")\n')
+        write(self.root / "tests/plain.sh", "echo \"$1\"\n")
+        write(self.root / "Makefile", "all: FORCE\n%: FORCE\n")
+        write(self.root / "app/Makefile", "include tools.mk\nrom check: deps\n")
+        write(self.root / "app/tools.mk", "tools:\n")
+        write(self.root / "README.md", document)
+        git(self.root, "init", "-q")
+        done = subprocess.run([sys.executable, "tests/docs_check.py"], cwd=self.root, env=GIT_ENV,
+                              capture_output=True, text=True)
+        self.assertEqual(done.stderr, "")
+        return done.returncode, done.stdout
+
+    def test_commands_that_can_run(self) -> None:
+        code, said = self.check(
+            "Run `python3 tests/run.py --types FIRE OUT --TYPE`, then `git status --porcelain`.\n"
+            "`uv run --with pillow tests/run.py` or `uv sync --script tests/run.py`, to make it quick.\n"
+            '`make -j 4 check TESTS="a b"`, `make -C app tools`, `make TARGET=cli`, `make TARGET`, `make -j$(nproc)`.\n'
+            "```\nmake rom    # a comment about --nothing\n```\n")
+        self.assertEqual(code, 0, said)
+
+    def test_comments_in_a_fenced_block(self) -> None:
+        code, said = self.check("```sh\n# make sure the ROM is built\npython3 tests/run.py  # not --gone\n"
+                                "make rom  # to make it quick\n```\n```c\n// make sure\n```\n")
+        self.assertEqual(code, 0, said)
+
+    def test_options_that_are_not_the_scripts(self) -> None:
+        code, said = self.check(
+            "`python3 tests/run.py --help`\n"
+            "`python3 tests/run.py | grep --color x`, `python3 tests/run.py && uvx ruff --fix`\n"
+            "`python3 tests/run.py || tail --lines 1`, `python3 tests/run.py; ls --all`\n"
+            "Run `python3 tests/run.py`, then `uvx ruff --fix`.\n"
+            "```sh\npython3 tests/run.py | grep --color x; ls --all\n```\n")
+        self.assertEqual(code, 0, said)
+
+    def test_options_that_still_count(self) -> None:
+        code, said = self.check("`sh tests/plain.sh --help`\n`python3 tests/run.py --types A|B --gone`\n"
+                                "`python3 tests/run.py` (add `[--lost]`)\n")
+        self.assertEqual(code, 1, said)
+        self.assertIn("README.md:1: tests/plain.sh has no option --help\n", said)
+        self.assertIn("README.md:2: tests/run.py has no option --gone\n", said)
+        self.assertIn("README.md:3: tests/run.py has no option --lost\n", said)
+
+    def test_stale_option(self) -> None:
+        code, said = self.check("Title\n\n`uv run tests/run.py --types FIRE --gone 1`\n")
+        self.assertEqual(code, 1, said)
+        self.assertIn("README.md:3: tests/run.py has no option --gone\n", said)
+        self.assertNotIn("--types", said)
+
+    def test_option_on_the_next_line_of_the_command(self) -> None:
+        code, said = self.check("- `python3 tests/run.py\n  --type FIRE`, or with\n  `sh tests/run.py` and `--gone`\n")
+        self.assertEqual(code, 1, said)
+        self.assertIn("README.md:2: tests/run.py has no option --type\n", said)  # a part of --types is not it
+        self.assertIn("README.md:3: tests/run.py has no option --gone\n", said)
+
+    def test_missing_target(self) -> None:
+        code, said = self.check("`make rom`, then `make -j4 shine`.\n\n```sh\nmake rom && make polish\n```\n")
+        self.assertEqual(code, 1, said)
+        self.assertIn("README.md:1: no make target shine\n", said)
+        self.assertIn("README.md:4: no make target polish\n", said)
+        self.assertIn(" 2 stale commands", said)
+
+
+class Evidence(Folder):
+    """evidence_check.py on a made-up repository whose first commit stands in for the audit's."""
+    TICKET = "agents/tickets/archive/BUG-001-a.md"
+    REPORTS = ["agents/results/agent_reports.md", "agents/results/gym_attempts.csv", "agents/results/gym_attempts.md",
+               "agents/results/playthrough_runs.csv"]  # what playthrough.py --report writes and keep.sh commits
+
+    def setUp(self) -> None:
+        super().setUp()
+        self.repo = self.root / "repo"
+        self.script = copy("tests/evidence_check.py", self.repo)
+        for name in ("agents/saved_runs/run/game.sav", "agents/results/sim.csv", "agents/sim/sim.py", *self.REPORTS):
+            write(self.repo / name, "kept\n")
+        write(self.repo / "agents/results/rounds.md", "| one |\n| two |\n")
+        write(self.repo / self.TICKET, "---\nstatus: done\n---\n## What\nit broke\n\n## Log\n- fixed\n")
+        git(self.repo, "init", "-q")
+        self.base = commit_all(self.repo)
+        real = re.search(r'^BASE = "([0-9a-f]{40})"', self.script.read_text(), re.M)[1]
+        self.real_script = self.script.read_text()
+        # the made-up repository has its own first commit, and none of the real later records
+        write(self.script, re.sub(r"(?s)^PINNED = \{.*?^\}", "PINNED = {\n}", self.real_script.replace(real, self.base), flags=re.M))
+
+    def check(self, folder: Path = None) -> tuple[int, str]:
+        done = subprocess.run([sys.executable, "tests/evidence_check.py"], cwd=folder or self.repo, env=GIT_ENV,
+                              capture_output=True, text=True)
+        self.assertEqual(done.stderr, "")
+        return done.returncode, done.stdout
+
+    def found(self, *lines: str) -> None:
+        code, said = self.check()
+        self.assertEqual(code, 1, said)
+        self.assertEqual(said.splitlines()[:-1], list(lines))
+
+    def test_nothing_changed(self) -> None:
+        write(self.repo / "agents/results/new.csv", "new\n")
+        code, said = self.check()
+        self.assertEqual(code, 0, said)
+        self.assertIn("8 stored files and 1 closed tickets", said)
+
+    def test_changed_and_deleted_files(self) -> None:
+        write(self.repo / "agents/sim/sim.py", "kept\r\n")  # the simulator hashes the bytes
+        (self.repo / "agents/saved_runs/run/game.sav").unlink()
+        self.found("missing: agents/saved_runs/run/game.sav", "changed: agents/sim/sim.py")
+
+    def test_change_that_is_committed(self) -> None:
+        write(self.repo / "agents/results/sim.csv", "other\n")
+        commit_all(self.repo)
+        self.found("changed: agents/results/sim.csv")
+
+    def test_allowed_to_grow(self) -> None:
+        write(self.repo / "agents/results/rounds.md", "| one |\n| two |\n| three |\n")
+        self.assertEqual(self.check()[0], 0)
+        write(self.repo / "agents/results/rounds.md", "| one |\n| 2 |\n| three |\n")
+        self.found("lines taken out or altered: agents/results/rounds.md")
+
+    def test_tables_written_again_from_one_machines_games(self) -> None:
+        for name in self.REPORTS:  # as playthrough.py --report does: the other rounds' rows are gone
+            write(self.repo / name, "the new round\n")
+        self.found("changed: agents/results/agent_reports.md", "lines taken out or altered: agents/results/gym_attempts.csv",
+                   "changed: agents/results/gym_attempts.md", "lines taken out or altered: agents/results/playthrough_runs.csv")
+
+    def test_rows_added_to_the_tables_of_games(self) -> None:
+        for name in self.REPORTS:
+            if name.endswith(".csv"):
+                write(self.repo / name, "kept\nthe new round\n")
+        code, said = self.check()
+        self.assertEqual(code, 0, said)
+
+    def test_a_later_record_kept_as_it_is(self) -> None:
+        record = "agents/results/a-record.md"
+        write(self.repo / record, "as written\n")
+        blob = git(self.repo, "hash-object", record).strip()
+        write(self.script, self.script.read_text().replace("PINNED = {", f'PINNED = {{"{record}": "{blob}",'))
+        code, said = self.check()
+        self.assertEqual(code, 0, said)
+        write(self.repo / record, "as written\nand a line more\n")
+        self.found(f"changed (a record kept as it is): {record}")
+        (self.repo / record).unlink()
+        self.found(f"missing: {record}")
+
+    def test_allowed_to_differ(self) -> None:
+        write(self.script, self.script.read_text().replace(
+            "ALLOWED = {", 'ALLOWED = {"agents/sim/sim.py": ("differs", "Dec 29", "a test"),'))
+        write(self.repo / "agents/sim/sim.py", "other\n")
+        code, said = self.check()
+        self.assertEqual(code, 0, said)
+
+    def test_ticket_with_lines_added(self) -> None:
+        (self.repo / self.TICKET).unlink()  # reopened: it moves out of archive/
+        write(self.repo / self.TICKET.replace("archive/", ""),
+              "---\nstatus: open\n---\n## What\nit broke\nagain\n\n## Log\n- fixed\n- reopened\n")
+        code, said = self.check()
+        self.assertEqual(code, 0, said)
+
+    def test_shortened_ticket(self) -> None:
+        write(self.repo / self.TICKET, "---\nstatus: done\n---\n## What\nit broke\n\n## Log\n")
+        self.found(f"text taken out or altered: {self.TICKET}")
+
+    def test_deleted_ticket(self) -> None:
+        (self.repo / self.TICKET).unlink()
+        self.found(f"missing: {self.TICKET}")
+
+    def test_shallow_clone(self) -> None:
+        write(self.repo / "later", "later\n")
+        write(self.script, self.script.read_text())
+        commit_all(self.repo)
+        clone = self.root / "clone"
+        git(self.root, "clone", "-q", "--depth", "1", self.repo.as_uri(), str(clone))
+        code, said = self.check(clone)
+        self.assertEqual(code, 3, said)
+        self.assertIn("not run", said)
 
 
 if __name__ == "__main__":
