@@ -624,9 +624,7 @@ class Run:
             self.problems.append(f"trial {stage + 1}: {species} did not join: {party}")
         self.next_step(f"trial {stage + 1}")
         if area.json["weather"] == "WEATHER_SHADE":  # a plain fadescreen put the shade on twice (BUG-016)
-            after = self.map_colours()
-            self.warp(map_name, spot)
-            if self.map_colours() != after:
+            if not self.back_in_same_colours(lambda: self.warp(map_name, spot)):
                 self.problems.append(f"trial {stage + 1} ({species} at {map_name}): the place was left in other colours (its shade, put on twice)")
 
     def practice(self, label: str, species: str, advance: str) -> None:
@@ -1451,6 +1449,33 @@ class Run:
         """The palettes of the map's tiles as they are shown (twelve)."""
         return self.emu.read(self.emu.symbols["gPlttBufferFaded"], 12 * 32)
 
+    def tint(self) -> bytes:
+        """The time of day's tint on an outdoor map (gTimeBlend: where from, where to, how far)."""
+        return self.emu.read(self.emu.symbols["gTimeBlend"], 12)
+
+    def back_in_same_colours(self, come_back) -> bool:
+        """Whether a shaded place looks the same on coming back as it was left; a plain fadescreen put the shade on
+        twice (BUG-016). The time of day tints the place too: steady by day and by night, a step every minute in the
+        morning and at dusk. A step between the two looks was once read as the fault (Dark, Dec 29). So where the tint
+        is moving, the first look waits for its next step, which leaves a minute for both; and where it moved all the
+        same, the run says that the looks were not compared instead of reporting a fault."""
+        tint = self.tint()
+        if tint[0:4] != tint[4:8]:  # between two times of day
+            for _ in range(140):
+                if self.tint() != tint:
+                    break
+                self.emu.command("wait 300")
+                time.sleep(0.5)
+            self.emu.command("wait 60")
+        left, tint = self.map_colours(), self.tint()
+        come_back()
+        if self.map_colours() == left:
+            return True
+        if self.tint() != tint:
+            print(f"{self.type} colours not compared: the time of day's tint moved between the two looks", flush=True)
+            return True
+        return False
+
     def den_doors(self) -> None:
         """Through the gap in Route 118's trees into the totem den, and out again."""
         gap = next(w for w in json.loads(source("data/maps/Route118/map.json"))["warp_events"] if w["dest_map"] == "MAP_TOTEM_DEN")
@@ -1524,12 +1549,12 @@ class Run:
         self.read_text("den", 6)
         self.finish_scene("totem den")
         self.shot("den-09-room")
-        after = self.map_colours()
         if not self.flag(PEOPLE["FLAG_DAILY_TOTEM_DEN"]):
             self.problems.append("totem den: beating the totem did not close the den for the day")
-        self.warp("TOTEM_DEN", (totem["x"], totem["y"] + 1))  # come back the same day: the ring is empty
+        # come back the same day: the ring is empty
+        same = self.back_in_same_colours(lambda: self.warp("TOTEM_DEN", (totem["x"], totem["y"] + 1)))
         self.shot("den-10-gone")
-        if self.map_colours() != after:
+        if not same:
             self.problems.append("totem den: after the win the den was left in other colours (its shade, put on twice)")
         self.press("UP", hold=16, release=10)
         if self.position() != (totem["x"], totem["y"]):

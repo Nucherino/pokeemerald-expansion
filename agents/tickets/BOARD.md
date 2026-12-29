@@ -2,13 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Review (1)
-
-| Ticket | Team | Title | Seen | Size | Owner |
-|---|---|---|---|---|---|
-| [BAL-034](BAL-034-put-the-second-combined-measurement-into.md) | balance | Put the second combined measurement into the game: 17 bosses, each its measured change | 1 | normal | **yes** |
-
-## Done (230)
+## Done (231)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -179,6 +173,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-031](archive/BAL-031-strong-neutral-and-weak-the-owner-s-choi.md) | balance | Strong, neutral and weak: the owner's choice (the measured fights without advice) saved and made the tools' default | 1 | small |  |
 | [BAL-032](archive/BAL-032-rival-and-wally-fights-are-judged-by-one.md) | balance | Rival and Wally fights are judged by one band, the partial advice's, for every advice (the owner's choice) | 1 | small |  |
 | [BAL-033](archive/BAL-033-every-boss-from-flannery-on-is-judged-by.md) | balance | Every boss from Flannery on is judged by one band, the partial advice's (the owner's choice) | 1 | small |  |
+| [BAL-034](archive/BAL-034-put-the-second-combined-measurement-into.md) | balance | Put the second combined measurement into the game: 17 bosses, each its measured change | 1 | normal | **yes** |
 | [BUG-001](archive/BUG-001-a-wild-low-key-toxtricity-becomes-amped.md) | bugs | A wild Low Key Toxtricity becomes Amped once caught | 1 | small |  |
 | [BUG-002](archive/BUG-002-raging-bull-shows-normal.md) | bugs | Raging Bull shows NORMAL | 1 | small |  |
 | [BUG-003](archive/BUG-003-raging-bull-counts-as-a-normal-attack-wh.md) | bugs | Raging Bull counts as a Normal attack where the hack asks for an attack of your type | 1 | small |  |

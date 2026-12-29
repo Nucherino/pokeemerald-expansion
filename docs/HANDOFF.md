@@ -4,21 +4,29 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 29, 13:35 UTC). The plan's week is nearly used up (it begins again Dec 31, 19:00 UTC): this block
+**Start here (Dec 29, 15:15 UTC). The plan's week is nearly used up (it begins again Dec 31, 19:00 UTC): this block
 is what a new session needs; the Dec 28 block below is how it came about.**
 - **What the owner asked last (Dec 29, about 13:00 UTC):** "Once that is finished push everything to dev and master so
   I can delete branches. Update the docs folder and the agents folder including the handoff." Done: see the next
   point. The branches other than `dev` and `master` are the owner's to delete: nothing in them is missing from `dev`
   (the machines' result files are packed in `agents/results/`).
-- **BAL-034 is built on `claude/BAL-034`, not yet in `dev` (Dec 29, 13:35 UTC): it goes there and to `master` when the story check ends clean.** The owner's "Go with your recommendation": all 17 boss
+- **BAL-034 is in `dev` and `master` (Dec 29, 15:15 UTC).** The owner's "Go with your recommendation": all 17 boss
   changes of the second combined measurement, with Drake's others 2 levels nearer his ace in place of "no relief",
   and (the owner's "Option B") the rival at Ever Grande with one Pokémon fewer and his Mega kept, in place of
   "holds nothing". `docs/DESIGN.md` has the table boss by boss. The 18 mentor lines and the rival's words at the
   League's door say five Pokémon. Built by a coder on `claude/BAL-034` (328k tokens), Option B and the review by the
   orchestrator.
-  - The whole check set on the merged build (ROM sha1 `015f9ed3b7…`): story check: the first six types clean (6/6 in 1,967 s), the other twelve still running when this was written; `make check` 5,833 passed and
+  - The whole check set on the merged build (ROM sha1 `015f9ed3b7…`): story check: 18 of 18 types clean (three groups of six: 1,967 s,
+    1,908 s, 1,982 s; Dark on its second run, see the next point); `make check` 5,833 passed and
     0 failed of 6,271; smoke 55 of 55; double-KO, server, harness and play checks; palettes; documents; sets; the
     calibration check (6 folders, 0 faults) and its 42 tests; the showcase's data as generated.
+  - **A fault of the story check, put right (Dec 29):** Dark's first run reported "totem den: after the win the den
+    was left in other colours (its shade, put on twice)". The game was not at fault: the game's clock is the
+    machine's, and in the morning and at dusk the time of day's tint on an outdoor map steps every minute; a step
+    fell between the check's two looks. Dark alone was clean on the same build (676 s). The check
+    (`back_in_same_colours` in `tests/play/story_check.py`) now waits for the tint's next step before its first
+    look where the tint is moving, and says "colours not compared" where it moved all the same; tried on four types
+    while the tint was moving (trials and den scenes, 4 of 4 clean).
   - **The confirmation run** (all 18 machines on that build, every switch at its default, the lever run's lines and
     seeds): 65,880 rows, one configuration `af438588a9c8`, no failed line; packed as
     `agents/results/sim_bal034.csv.gz` (settings in `sim_bal034.json`), its report against the bands in

@@ -2,13 +2,13 @@
 id: BAL-034
 team: balance
 title: Put the second combined measurement into the game: 17 bosses, each its measured change
-status: review
+status: done
 needs_owner: yes
 size: normal
 seen: 1
 found_by: orchestrator
 evidence: the owner, Dec 29: 'Go with your recommendation' (all 17 of combined_2 as measured, Drake's swapped for the others 2 levels nearer his ace)
-tokens: 0
+tokens: 328428
 ---
 
 ## What
@@ -109,3 +109,6 @@ default. Stop and report if a boss cannot be given exactly what its switch did.
   level 76 (the band 78 to 88).
 - Not done, the owner's: `gym_advice.h` made again (35 of 144 rows would change); Phoebe's team.
 
+- Dec 29, 15:15 UTC: story check 18 of 18 types clean on the build (Dark on its second run: the first reported the
+  den "left in other colours", a fault of the check, which read the time of day's tint stepping between its two
+  looks; the check now waits for the step, `back_in_same_colours`). Into `dev` and `master`. Done.
