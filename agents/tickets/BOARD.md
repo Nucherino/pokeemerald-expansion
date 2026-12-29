@@ -2,19 +2,13 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Review (1)
-
-| Ticket | Team | Title | Seen | Size | Owner |
-|---|---|---|---|---|---|
-| [ANI-033](ANI-033-electric-s-aura-three-stronger-ideas-for.md) | animation | Electric's aura: three stronger ideas for the owner to choose from | 1 | normal |  |
-
 ## Building (1)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [BAL-029](BAL-029-simulator-the-five-levers-as-what-if-swi.md) | balance | Simulator: the five levers as what-if switches of a controlled fight, and named profiles | 1 | hard |  |
 
-## Done (224)
+## Done (225)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -165,6 +159,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-030](archive/ANI-030-hits-you-can-feel-music-that-turns.md) | animation | Hits you can feel, music that turns | 1 | normal | **yes** |
 | [ANI-031](archive/ANI-031-aura-from-badge-6-dark-rock-and-bug-show.md) | animation | Aura from Badge 6: Dark, Rock and Bug show only a few specks beside Fire or Flying | 1 | small | **yes** |
 | [ANI-032](archive/ANI-032-every-type-s-aura-moves-a-little-flames.md) | animation | Every type's aura moves a little: flames flicker, wings flap | 1 | normal |  |
+| [ANI-033](archive/ANI-033-electric-s-aura-three-stronger-ideas-for.md) | animation | Electric's aura: three stronger ideas for the owner to choose from | 1 | normal |  |
 | [BAL-001](archive/BAL-001-real-first-tries-on-the-current-build-18.md) | balance | Real first tries on the current build: 18 average games, one per type | 1 | normal | **yes** |
 | [BAL-005](archive/BAL-005-exchange-list-keep-bloodmoon-ursaluna-an.md) | balance | Exchange list: keep Bloodmoon Ursaluna and Eternal Floette? | 1 | small | **yes** |
 | [BAL-008](archive/BAL-008-juan-and-the-league-harder-levels-and-te.md) | balance | Juan and the League harder: levels and teams, to the design's win targets | 1 | hard |  |

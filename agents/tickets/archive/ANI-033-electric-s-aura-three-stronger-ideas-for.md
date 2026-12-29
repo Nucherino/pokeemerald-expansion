@@ -2,7 +2,7 @@
 id: ANI-033
 team: animation
 title: Electric's aura: three stronger ideas for the owner to choose from
-status: review
+status: done
 needs_owner: no
 size: normal
 seen: 1

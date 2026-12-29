@@ -84,8 +84,12 @@ done, and commit it with the work. The repository is public: no names, addresses
   fight differently on today's `dev` on this machine (teams and seeds the same; one outcome changed): either the ROM
   (aura code only) or this machine's emulator build (sha1 `8e9de1f3…` here, `531515e2…` on the 18 machines). It tests
   which; whatever the cause, a lever is read against a base fought on the same build and emulator.
-- **Electric's aura (ANI-033, Dec 29).** The owner picked option C (thunder strikes); it is in `dev`
-  (`5ce5aaf405`), not in `master`: the whole check set runs on `dev` at `e9ee685991` on three idle simulator
+- **Electric's aura (ANI-033, Dec 29): in `master`.** The whole check set passed on `e9ee685991` (01:15 UTC: story
+  check 18 of 18 types clean, unit tests 5,820 passed and 18 known failing of 6,258, smoke 55 of 55, the double-battle
+  check, the three tool checks, palettes; here: documents, sets, the calibration check and its 40 tests, showcase data
+  unchanged), nothing the game runs changed after it, and `dev` went to `master`. A second checkout on a machine
+  needs `agents/mcp/mgba` linked from the first (it is not in git). How it was run: the owner picked option C
+  (thunder strikes); it was in `dev` (`5ce5aaf405`), not in `master`: the whole check set runs on `dev` at `e9ee685991` on three idle simulator
   machines, each in a second checkout so its simulator ROM stays the same (Dragon: six types of the story check and
   `make check`; Steel: six types and the play checks; Ground: six types). `master` is `ac02b6c183` (the calibration
   tools, Dark and Rock, the five movements).
