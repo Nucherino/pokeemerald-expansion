@@ -23,7 +23,7 @@ gives, and the orchestrator files them. A coder gives its log line in its report
 | `size` | `small` (one place), `normal`, `hard` (crosses systems: goes to the senior coder) |
 | `seen` | how many games or checks showed it. A repeat raises this; it does not get a new ticket |
 | `found_by`, `evidence` | who, and a file, line, picture or table row that shows it |
-| `tokens` | what building it cost, written by the orchestrator when the coder reports |
+| `tokens` | what building and reviewing it cost, as the allowance counts tokens (input 1, cache write 1.25, cache read 0.1, output 5); the orchestrator reads it from the agents' records with `agents/orchestrator/agent_cost.py`. Tickets from before Dec 29 hold a coder's own number or none |
 
 Below the fields: **What** (what a player sees, or what is wrong), **Proposed change** (the smallest one), **Log** (one
 line per step: who did what, which checks ran). Before it is built, the orchestrator adds

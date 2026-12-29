@@ -219,6 +219,12 @@ Players cost tokens: **never start one without the owner's word.**
 `python3 agents/tickets/ticket.py new TEAM "Title"`, `… set ID status approved`, `… board`. The fields and who may move
 a ticket where: `agents/tickets/README.md`.
 
+What a ticket cost: `python3 agents/orchestrator/agent_cost.py FOLDER --by-ticket` adds up, for each ticket, the agents
+whose label names it (`build:TLS-088`, `review:TLS-088`). `FOLDER` is where the session keeps its agents' records: the
+folder of one workflow run, or the session's folder of agents with the runs below it. Without `--by-ticket`: one row
+per agent, with the model the runtime recorded. `--json` gives the rows to a script. It prints no ids and no folders
+of the machine; count a run after it has ended.
+
 ## Showcase
 
 The page's source is in `showcase/`. Part 1 stays spoiler-free; teams, places and levels go in Part 2. It shows no win

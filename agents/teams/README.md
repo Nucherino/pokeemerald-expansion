@@ -49,8 +49,9 @@ may run one command unasked, `agents/players/fleet.sh play` (`.claude/settings.j
 **Why Sonnet at high effort for code.** Opus costs twice as much per token, and medium effort does not halve the
 tokens a change takes, so Sonnet at high effort is the default. Opus at medium effort is for tickets marked `hard` and
 for second tries, where one right answer is cheaper than three wrong ones. This is a starting rule, not a measurement:
-a ticket gets its tokens when the coder reports them (many have none: older ones, ones built in a batch, some the
-orchestrator built), and the rule changes when the numbers say so.
+the orchestrator reads each ticket's tokens from its agents' own records with
+`python3 agents/orchestrator/agent_cost.py FOLDER --by-ticket` (builder, reviewer and fixer together; tickets from
+before Dec 29 have a coder's own number or none), and the rule changes when the numbers say so.
 
 ## A round
 
@@ -75,4 +76,4 @@ orchestrator built), and the rule changes when the numbers say so.
 5. **Every game starts at the beginning.** The launcher cannot start a new game from a save; `--until N` ends one early, at N Badges. A finished game in `agents/saved_runs` can be restored and looked at (`uv run agents/players/backup.py restore RUN`). Starting from a save at a Badge is planned, not built.
 6. **One ticket per fault.** Search before filing; a repeat raises `seen`. A team whose round brings mostly repeats sleeps until the game changes.
 7. **Caps.** Every role has a turn limit in its definition. A lead or coder that reaches it reports what it has; it is not restarted on the same question without a narrower one.
-8. **Record it.** Tokens per ticket (`tokens` in the ticket) and per round (`rounds.md`), so the next decision has numbers.
+8. **Record it.** Tokens per ticket (`tokens` in the ticket) and per round (`rounds.md`), counted by `agents/orchestrator/agent_cost.py` as the allowance counts them, so the next decision has numbers.
