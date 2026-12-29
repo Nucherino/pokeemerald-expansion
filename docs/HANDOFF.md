@@ -88,7 +88,7 @@ done, and commit it with the work. The repository is public: no names, addresses
   what-if switches, 16 profiles in `agents/sim/calibration/profiles/`) and BUG-018 (a trainer's team is rolled
   without the team's address: that was why 7 of 378 first-pass fights went otherwise on a later build) are in `dev`,
   in review until the whole check set has passed; `master` does not have them. Each machine works in a second
-  checkout (`.claude/worktrees/lever`, branch `claude/lev-TYPE`, commit `26d8f2c7d8`, the emulator linked from its
+  checkout (a git worktree named `lever` under its `.claude` folder, branch `claude/lev-TYPE`, commit `26d8f2c7d8`, the emulator linked from its
   first checkout) so its first-pass ROM stays for top-ups; its lines are `agents/results/lever_lines/first/TYPE.sh`
   (`baseline` first: every switch is read against a base fought on the same build), results
   `agents/results/lever_PROFILE_TYPE.csv`. Each sends word after the first five profiles and at the end. Then:
