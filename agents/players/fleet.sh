@@ -5,6 +5,9 @@
 #   agents/players/fleet.sh play TYPES="FIRE" TAG=r5   its games, four at once, until STOP_AT; backups are pushed every 15 minutes without the session
 # The settings are NAME=value words after the mode (or the environment, as before). A cloud session runs the play line
 # as written above, alone: `.claude/settings.json` allows exactly that form, by the owner's rule of Dec 28.
+# As words it takes these names only: TYPES TAG MODEL EFFORT LEVELS STARTERS J STOP_AT HOLD_FIVE HOLD_WEEK TRAVEL
+# INTERVIEW BOSSES. Any other ends it with 2 before it starts anything: that line is run unasked, so it must not set
+# PATH and the like.
 #   TRAVEL=mixed: half the games walk past the trainers (explorers), half fly first on far trips (flyers); playthrough.py, travel()
 # INTERVIEW=1: one interviewer a machine asks the running players about bosses, party and fun (interview.py).
 # The session that started the fleet collects both: git fetch, checkout of saved_runs and results/fleet, backup.py restore, --report.
@@ -12,10 +15,12 @@ cd "$(dirname "$0")/../.." || exit 1
 mode=$1; [ $# -gt 0 ] && shift
 for word in "$@"; do
     case "$word" in
-    [A-Z]*=*) export "$word" ;;
+    TYPES=*|TAG=*|MODEL=*|EFFORT=*|LEVELS=*|STARTERS=*|J=*|STOP_AT=*|HOLD_FIVE=*|HOLD_WEEK=*|TRAVEL=*|INTERVIEW=*|BOSSES=*) ;;
+    *=*) echo "unknown name in $word. It takes: TYPES TAG MODEL EFFORT LEVELS STARTERS J STOP_AT HOLD_FIVE HOLD_WEEK TRAVEL INTERVIEW BOSSES"; exit 2 ;;
     *) echo "not NAME=value: $word"; exit 1 ;;
     esac
 done
+for word in "$@"; do export "$word"; done
 [ -n "$TYPES" ] || { echo 'TYPES="FIRE WATER" is missing'; exit 1; }
 name=$(echo "$TYPES" | tr 'A-Z ' 'a-z-')
 case "$mode" in

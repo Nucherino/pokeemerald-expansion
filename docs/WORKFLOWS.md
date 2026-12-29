@@ -210,7 +210,9 @@ Players cost tokens: **never start one without the owner's word.**
   flies where that is shorter, as `heal` does); `mixed` gives half the games each, by type and starter).
   A cloud machine starts its games with one command, alone: `agents/players/fleet.sh play TYPES="FIRE" TAG=r5 ...`
   (the settings as `NAME=value` words). `.claude/settings.json` allows that form, so a machine does not stop to ask;
-  the owner approved that rule on Dec 28, and a round still starts only on their word.
+  the owner approved that rule on Dec 28, and a round still starts only on their word. So `fleet.sh` takes as words
+  only `TYPES`, `TAG`, `MODEL`, `EFFORT`, `LEVELS`, `STARTERS`, `J`, `STOP_AT`, `HOLD_FIVE`, `HOLD_WEEK`, `TRAVEL`,
+  `INTERVIEW` and `BOSSES`: any other name ends it with 2 before it starts anything.
 - One Haiku player takes about 6% of the PC's CPU: 13 at once is the cap. Two emulators and one test at a time is
   what 4 cores carry.
 

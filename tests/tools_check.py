@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Checks of the tools that need no build and no emulator: python3 tests/tools_check.py
 
-The exit codes a script can trust (check_sets.py, fleet.sh check, screens.py, lag_survey.py), how the story check reads
-`--bosses`, worktree.sh's look at the build, what docs_check.py says of a document's commands, and what evidence_check.py
-says of changed evidence. What would need the ROM or an emulator is stood in for."""
+The exit codes a script can trust (check_sets.py, fleet.sh check, screens.py, lag_survey.py), the names fleet.sh takes,
+how the story check reads `--bosses`, worktree.sh's look at the build, what docs_check.py says of a document's commands,
+and what evidence_check.py says of changed evidence. What would need the ROM or an emulator is stood in for."""
 import argparse
 import ast
 import contextlib
@@ -90,25 +90,79 @@ class CheckSets(Folder):
 
 
 class Fleet(Folder):
-    def check(self, story: int, sim: int) -> subprocess.CompletedProcess:
-        """`fleet.sh check` with a stand-in `uv`, which ends as told and writes the simulator's rows."""
+    NAMES = ("TYPES", "TAG", "MODEL", "EFFORT", "LEVELS", "STARTERS", "J", "STOP_AT", "HOLD_FIVE", "HOLD_WEEK",
+             "TRAVEL", "INTERVIEW", "BOSSES")  # the settings a fleet line may set, as `fleet.sh` lists them
+
+    def fleet(self, *words: str, story: int = 0, sim: int = 0, **environment: str) -> subprocess.CompletedProcess:
+        """A copy of `fleet.sh` with a stand-in for all it starts, each of which adds a line to `started`. `uv` ends as
+        told and writes the simulator's rows; `batch.sh` keeps the environment it was given in `given`."""
         script = copy("agents/players/fleet.sh", self.root)
-        uv = self.root / "bin/uv"
-        write(uv, '#!/bin/sh\necho "output of $2"\n'
+        started = self.root / "started"
+        write(self.root / "agents/players/batch.sh",
+              f'echo batch >> "{started}"\nenv > given\necho "the games" >> agents/results/batch.log\n')
+        stand_ins = {
+            "uv": f'echo uv >> "{started}"\necho "output of $2"\n'
                   f'case "$2" in *story_check.py) exit {story} ;; esac\n'
                   'while [ $# -gt 0 ]; do [ "$1" = --out ] && echo row > "$2"; shift; done\n'
-                  f"exit {sim}\n")
-        uv.chmod(0o755)
-        return subprocess.run(["sh", script, "check", "TYPES=FIRE"], capture_output=True, text=True,
-                              env=dict(os.environ, PATH=f"{uv.parent}:{os.environ['PATH']}"))
+                  f"exit {sim}\n",
+            "setsid": f'echo "$*" >> "{started}"\n',
+            "pgrep": "exit 1\n",  # nothing runs yet
+            # no wait, but the last one lets the stand-ins for what runs beside the script write their lines
+            "sleep": '[ "$1" = 60 ] || exit 0\nn=0\n'
+                     f'until grep -q keep.sh "{started}" && {{ [ "$INTERVIEW" != 1 ] || grep -q interview.py "{started}"; }}\n'
+                     'do [ $n -lt 500 ] || exit 0; /bin/sleep 0.01; n=$((n + 1)); done\n',
+        }
+        for name, text in stand_ins.items():
+            write(self.root / "bin" / name, "#!/bin/sh\n" + text)
+            (self.root / "bin" / name).chmod(0o755)
+        env = {name: value for name, value in os.environ.items() if name not in self.NAMES}
+        env.update(environment, PATH=f"{self.root / 'bin'}:{os.environ['PATH']}")
+        return subprocess.run(["sh", script, *words], capture_output=True, text=True, env=env, timeout=60)
 
     def test_exit_code(self) -> None:
         for story, sim, expected in ((0, 0, 0), (1, 0, 1), (0, 1, 1)):
             with self.subTest(story=story, sim=sim):
-                done = self.check(story, sim)
+                done = self.fleet("check", "TYPES=FIRE", story=story, sim=sim)
                 self.assertEqual(done.returncode, expected, done.stderr)
                 self.assertIn("story_check.py", done.stdout)  # the last lines, printed either way
                 self.assertIn("sim-fire.csv", done.stdout)    # the simulator ran and its rows are counted
+
+    def test_unknown_name(self) -> None:
+        for mode, unknown, words in (("check", "PATH=/nowhere", ("PATH=/nowhere", "TYPES=FIRE")),
+                                     ("play", "LD_PRELOAD=x", ("LD_PRELOAD=x", "TYPES=FIRE")),
+                                     ("play", "BASH_ENV=x", ("TYPES=FIRE", "BASH_ENV=x")),
+                                     ("play", "PYTHONPATH=.", ("TYPES=FIRE", "PYTHONPATH=.")),
+                                     ("play", "TYPES TAG=x", ("TYPES=FIRE", "TYPES TAG=x"))):
+            with self.subTest(word=unknown):
+                done = self.fleet(mode, *words)
+                self.assertEqual(done.returncode, 2, done.stdout + done.stderr)
+                self.assertIn(f"unknown name in {unknown}. It takes: {' '.join(self.NAMES)}\n", done.stdout)
+                self.assertFalse((self.root / "started").exists())
+                self.assertFalse((self.root / "agents/results").exists())
+
+    def test_every_known_name(self) -> None:
+        values = {name: f"my {name}" for name in self.NAMES}
+        values.update(INTERVIEW="1", BOSSES="$(touch ran) *")  # a value is taken as it is
+        done = self.fleet("play", *(f"{name}={value}" for name, value in values.items()))
+        self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+        given = (self.root / "given").read_text().splitlines()
+        for name, value in values.items():
+            self.assertIn(f"{name}={value}", given)
+        self.assertFalse((self.root / "ran").exists())
+        self.assertIn("nohup uv run agents/players/interview.py", (self.root / "started").read_text())
+
+    def test_play_line(self) -> None:
+        """The header's line, and the same settings from the environment."""
+        for words, environment in ((("TYPES=FIRE", "TAG=r5"), {}), ((), {"TYPES": "FIRE", "TAG": "r5"})):
+            with self.subTest(words=words):
+                (self.root / "started").unlink(missing_ok=True)
+                done = self.fleet("play", *words, **environment)
+                self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+                self.assertIn("the games", done.stdout)  # the log's last lines: the script's own end
+                given = (self.root / "given").read_text().splitlines()
+                for line in ("TYPES=FIRE", "TAG=r5", "MODEL=sonnet", "STARTERS=1 2"):
+                    self.assertIn(line, given)
+                self.assertEqual((self.root / "started").read_text().splitlines(), ["batch", "nohup sh agents/players/keep.sh"])
 
 
 class LagSurvey(unittest.TestCase):
