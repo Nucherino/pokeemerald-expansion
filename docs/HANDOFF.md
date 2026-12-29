@@ -39,12 +39,12 @@ is what a new session needs; the Dec 28 block below is how it came about.**
     advice rows win alike (rival Route 110, neutral at the ace: 59 / 61 / 58), where the bands ask 88-95 / 78-88 /
     60-75; (2) the same level step weighs far more early than late (3-4 below Brawly at Lv 17 against Wallace at
     Lv 60), so early bosses fall below the bands under the ace and late ones stay above; (3) from Winona on a team
-    without advice at the ace's level wins 87 to 95 where the bands ask 60 to 75, and one step of a switch moves 5
+    without advice at the ace's level wins 86 to 95 against a Leader or the League, where the bands ask 60 to 75, and one step of a switch moves 5
     to 11.
   - **Being fought now (sent 09:15 UTC, about 20 minutes a machine): `combined_1`**, the first profile with
     `per_boss` (`agents/sim/calibration/profiles/combined_1.json`): each boss with the switches that moved it toward
     the bands, together. Results come as `lever_combined_1_TYPE.csv` on `claude/lev-TYPE`, one message a machine.
-    When all 18 are in: pack as `agents/results/lever_combined_1.csv.gz`, add it as a variant to the `levers.py`
+    When all 18 are in: pack it by profile like the other sixteen, add it as a variant to the `levers.py`
     call of `calibration_lev`, and show the owner the rates boss by boss beside today's. It is a measurement: nothing
     of it goes into the game without their yes to each boss's change.
 - **Answered (the owner, Dec 29, 03:20 UTC): "The new fights without advice".** Strong, neutral and weak are read
