@@ -282,9 +282,10 @@ def emulators_on(game: Path) -> list[int]:
 
 def claim_folder(folder: Path) -> TextIO:
     """Run folders have fixed names, so a second job of one kind would empty the folder under the first one's game.
-    The job with an emulator on a folder holds a lock on runs/.NAME.lock until close(). It holds it in the moments of
-    a restart too, when no emulator is running yet. /proc also shows an emulator that outlived its job. A folder that
-    is just being given up gets a few seconds. Returns the lock: closing it frees the folder."""
+    A job holds a lock on runs/.NAME.lock from before its mGBA starts until close(), or until the start fails. Between
+    a close() and the job's next start (the simulator every 150 fights, the story check's second try) the folder is
+    nobody's. /proc also shows an emulator that outlived its job. A folder that is just being given up gets a few
+    seconds. Returns the lock: closing it frees the folder."""
     folder.parent.mkdir(parents=True, exist_ok=True)
     lock = open(folder.parent / f".{folder.name}.lock", "a")  # beside the folder: a fresh start empties that one
     deadline = time.monotonic() + 10
@@ -360,26 +361,30 @@ def open_emulator(name: str, save: str | None, keep: bool, unseen: bool) -> Emul
              str(folder / "game.gba")],
             env=env, stdin=subprocess.DEVNULL, stdout=log, stderr=subprocess.STDOUT)
 
-    # harness.lua opens its port a moment after mGBA starts, so retry until it answers.
-    deadline = time.monotonic() + 30
-    while True:
-        if process.poll() is not None:
-            raise ToolError(f"mGBA exited while starting; see {folder / 'mgba.log'}")
-        try:
-            connection = socket.create_connection(("127.0.0.1", port), timeout=1)
-            break
-        except OSError:
-            if time.monotonic() > deadline:
-                process.kill()
-                raise ToolError(f"harness.lua never answered; see {folder / 'mgba.log'}")
-            time.sleep(0.2)
-    connection.settimeout(600)  # a long wait can take a while, but a hang shouldn't block forever
-    emulator = Emulator(name, folder, process, connection)
-    emulator.command("ping")
-    emulator.check_layout()
-    if unseen:
-        hide_windows()
-    return emulator
+    try:
+        # harness.lua opens its port a moment after mGBA starts, so retry until it answers.
+        deadline = time.monotonic() + 30
+        while True:
+            if process.poll() is not None:
+                raise ToolError(f"mGBA exited while starting; see {folder / 'mgba.log'}")
+            try:
+                connection = socket.create_connection(("127.0.0.1", port), timeout=1)
+                break
+            except OSError:
+                if time.monotonic() > deadline:
+                    raise ToolError(f"harness.lua never answered; see {folder / 'mgba.log'}")
+                time.sleep(0.2)
+        connection.settimeout(600)  # a long wait can take a while, but a hang shouldn't block forever
+        emulator = Emulator(name, folder, process, connection)
+        emulator.command("ping")
+        emulator.check_layout()
+        if unseen:
+            hide_windows()
+        return emulator
+    except BaseException:  # no start, no emulator: one left running would keep the folder in use
+        process.kill()
+        process.wait()  # gone before launch() gives the folder up
+        raise
 
 
 # ---------------------------------------------------------------------------

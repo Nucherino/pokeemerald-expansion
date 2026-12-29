@@ -106,9 +106,10 @@ async def main() -> None:
             await call(second, "stop", name="check-a")
             print("the same name starts once the first game is closed: ok")
 
-            # A job that restarts its run under the same name (the simulator, every 150 fights) has no emulator running
-            # for a moment. The folder is still its own. This process is that job, as sim.py is, and the second server
-            # asks for the name in the middle of the start: after the folder is made, before mGBA runs.
+            # While a job starts a run, there is a moment with the folder made and no emulator running yet. The folder
+            # is already its own then (between a close and the next start it is nobody's). This process is that job,
+            # and the second server asks for the name in the middle of the start: after the folder is made, before
+            # mGBA runs.
             loop, free_port, asked = asyncio.get_running_loop(), gba.free_port, []
 
             def ask_during_the_start() -> int:

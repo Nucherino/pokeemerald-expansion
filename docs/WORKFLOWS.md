@@ -35,7 +35,7 @@ After every build on the owner's PC, look at `git status`: its faulty RAM has cu
 | the battle's turns, its menus or the knock-out animations | also `uv run tests/play/check_double_ko.py` |
 | teams, moves, stats, levels | also `python3 agents/sim/check_sets.py`, a simulation of the fights touched, and delete `agents/results/sim.csv` |
 | `agents/mcp/harness.lua` | `uv run tests/play/check_harness.py`, then the smoke test |
-| `agents/sim/check_sets.py`, `agents/players/fleet.sh`, `agents/teams/worktree.sh`, `screens.py`, `lag_survey.py`, the story check's `--bosses`, `tests/docs_check.py`, `tests/evidence_check.py` | `python3 tests/tools_check.py` |
+| `agents/sim/check_sets.py`, `agents/players/fleet.sh`, `agents/players/bosses.py`, `agents/players/moves.py`, `agents/players/grind.py`, `agents/teams/worktree.sh`, `screens.py`, `lag_survey.py`, the story check's `--bosses`, `tests/docs_check.py`, `tests/evidence_check.py`, a start of the emulator that fails (`agents/mcp/mcp_server.py`, with the two checks of its own row) | `python3 tests/tools_check.py` |
 | `agents/mcp/play_tools.py`, `play/`, `mcp_server.py` | `uv run tests/play/check_play.py` and `uv run tests/play/check_server.py` |
 | a role file in `.claude/agents/`, or a script in `agents/orchestrator/` | `python3 agents/orchestrator/check_config.py` (every role file withholds the tools that start cloud sessions and scheduled tasks: only the orchestrator starts those) and `python3 -m unittest discover -s agents/orchestrator/tests` |
 | the calibration reports' scripts (`agents/sim/calibration/`) | `python3 -m unittest discover -s agents/sim/calibration/tests`, then `report.py` (and `levers.py`, if it was touched) again and look at its pictures |

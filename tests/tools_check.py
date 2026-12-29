@@ -2,22 +2,28 @@
 """Checks of the tools that need no build and no emulator: python3 tests/tools_check.py
 
 The exit codes a script can trust (check_sets.py, fleet.sh check, screens.py, lag_survey.py), the names fleet.sh takes,
-how the story check reads `--bosses`, worktree.sh's look at the build, what docs_check.py says of a document's commands,
-and what evidence_check.py says of changed evidence. What would need the ROM or an emulator is stood in for."""
+that a start of the emulator that fails leaves none running, that the players' scripts and screens.py stop when not told
+what to read, how the story check reads `--bosses`, worktree.sh's look at the build, what docs_check.py says of a
+document's commands, and what evidence_check.py says of changed evidence. What would need the ROM or an emulator is
+stood in for."""
 import argparse
 import ast
 import contextlib
+import importlib.util
+import inspect
 import io
 import os
 import re
 import runpy
 import shutil
+import signal
 import subprocess
 import sys
 import tempfile
 import time
 import types
 import unittest
+import warnings
 from pathlib import Path
 from unittest import mock
 
@@ -191,8 +197,9 @@ class LagSurvey(unittest.TestCase):
 
 
 class Screens(Folder):
-    def pictures(self, tm_taught: bool) -> int:
-        """screens.py's picture of a Pokémon learning a move, on a stand-in game: with no TM to teach it is a problem."""
+    def screens(self, *words: str, tm_taught: bool = True) -> tuple[int, str, mock.MagicMock]:
+        """screens.py's picture of a Pokémon learning a move, on a stand-in game: with no TM to teach it is a problem.
+        Returns its exit code, what it said on stderr and the stand-in for the emulator server."""
         class Run:
             def screen(self): return "MainCB2" if tm_taught else "CB2_Overworld"  # MainCB2: the move to forget
             def press(self, *args, **more): pass
@@ -203,15 +210,138 @@ class Screens(Folder):
         story_check = types.SimpleNamespace(Run=Run, function_names=dict, gba=gba, WARP_DESTINATION=0, MENU_CURSOR=0)
         stands_in = {"story_check": story_check, "PIL": mock.MagicMock(), "play": mock.MagicMock(), "play.common": mock.MagicMock()}
         write(self.root / "saved_runs/water-average-0-r4e/game.sav", "")  # the save it asks for by default
+        said = io.StringIO()
         with mock.patch.dict(sys.modules, stands_in), \
-                mock.patch.object(sys, "argv", ["screens.py", str(self.root / "out"), "learn"]), \
-                contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit) as end:
+                mock.patch.object(sys, "argv", ["screens.py", str(self.root / "out"), "learn", *words]), \
+                contextlib.redirect_stderr(said), self.assertRaises(SystemExit) as end:
             runpy.run_path(str(REPO / "tests/play/screens.py"), run_name="__main__")
-        return end.exception.code
+        return end.exception.code, said.getvalue(), gba
 
     def test_exit_code(self) -> None:
-        self.assertEqual(self.pictures(tm_taught=True), 0)
-        self.assertEqual(self.pictures(tm_taught=False), 1)
+        self.assertEqual(self.screens(tm_taught=True)[0], 0)
+        self.assertEqual(self.screens(tm_taught=False)[0], 1)
+
+    def test_no_saved_game(self) -> None:
+        code, said, gba = self.screens("--run", "no-such-run")
+        self.assertEqual(code, 2, said)
+        self.assertIn("no saved game no-such-run", said)
+        gba.launch.assert_not_called()
+        self.assertFalse((self.root / "out").exists())
+
+
+class PlayerScripts(Folder):
+    """The scripts that read one round of the players' games, run without its tag: a made-up copy of the repository that
+    holds a game of an old round, and a stand-in for git that notes that it was asked."""
+
+    def assert_usage(self, script: str, *words: str, tag: str = None) -> None:
+        target = copy(f"agents/players/{script}", self.root)
+        for tags in ("r3x54", "night1"):  # the rounds that were read when none was named
+            write(self.root / f"agents/runs/fire-average-0-{tags}.sessions/session-1.json",
+                  '{"message": {"content": [{"type": "tool_result", "content": "\\"Aaa used Ember!\\""}]}}\n')
+        (self.root / "agents/results").mkdir(parents=True, exist_ok=True)
+        write(self.root / "bin/git", f'#!/bin/sh\necho "$*" >> "{self.root / "git-asked"}"\n')
+        (self.root / "bin/git").chmod(0o755)
+        env = {name: value for name, value in os.environ.items() if name != "TAG"}
+        env["PATH"] = f"{self.root / 'bin'}:{os.environ['PATH']}"
+        if tag:
+            env["TAG"] = tag
+        done = subprocess.run([sys.executable, target, *words], cwd=self.root, env=env, capture_output=True, text=True,
+                              timeout=60)
+        usage = ast.get_docstring(ast.parse(target.read_text()))  # cleandoc: Python 3.13 takes a docstring's indent off
+        self.assertEqual((done.returncode, done.stdout, inspect.cleandoc(done.stderr)), (1, "", usage))
+        self.assertFalse((self.root / "git-asked").exists())
+        self.assertEqual(list((self.root / "agents/results").iterdir()), [])
+
+    def test_bosses(self) -> None:
+        for words in ((), ("--no-fetch",)):
+            with self.subTest(words=words):
+                self.assert_usage("bosses.py", *words)
+
+    def test_moves(self) -> None:
+        for words in ((), ("--help",)):
+            with self.subTest(words=words):
+                self.assert_usage("moves.py", *words)
+
+    def test_grind(self) -> None:
+        for words, tag in (((), None), (("average",), None), (("--help",), "r4e")):
+            with self.subTest(words=words, tag=tag):
+                self.assert_usage("grind.py", *words, tag=tag)
+
+
+# In place of mGBA: it opens the harness's port, answers each line with what the file `answers` holds (with "nothing",
+# it closes its side without a word) and, like a hung mGBA, goes on running when its job has given it up.
+STAND_IN = """#!{python}
+import os, socket, sys, time
+connection = socket.create_server(("127.0.0.1", int(os.environ["HARNESS_PORT"]))).accept()[0]
+answers = open({answers!r}).read()
+if answers == "nothing":
+    connection.shutdown(socket.SHUT_WR)
+else:
+    for line in connection.makefile("rb"):
+        connection.sendall(answers.encode() + b"\\n")
+        if line.startswith(b"quit"):
+            sys.exit()
+time.sleep(60)
+"""
+
+
+def mcp_server():
+    """agents/mcp/mcp_server.py, with stand-ins for the packages `uv` would give it and for the players' tools."""
+    exceptions = types.SimpleNamespace(ToolError=type("ToolError", (Exception,), {}))
+    stands_in = {name: mock.MagicMock() for name in ("mcp", "mcp.server", "mcp.server.mcpserver", "PIL", "play_tools")}
+    stands_in["mcp.server.mcpserver.exceptions"] = exceptions
+    spec = importlib.util.spec_from_file_location("mcp_server_checked", REPO / "agents/mcp/mcp_server.py")
+    module = importlib.util.module_from_spec(spec)
+    with mock.patch.dict(sys.modules, stands_in):
+        sys.modules[spec.name] = module  # it hands itself to play_tools by name
+        spec.loader.exec_module(module)
+    return module
+
+
+class FailedStart(Folder):
+    """mcp_server.py's launch() on a made-up run folder, with a stand-in program in place of mGBA."""
+    SPECIES_AT = 0x08000000  # where the made-up ROM's species table has Bulbasaur's two types
+
+    def setUp(self) -> None:
+        super().setUp()
+        self.gba = mcp_server()
+        self.gba.RUNS, self.gba.MGBA = self.root / "runs", self.root / "mgba"
+        self.gba.ensure_display = lambda: None
+        write(self.gba.MGBA, STAND_IN.format(python=sys.executable, answers=str(self.root / "answers")))
+        self.gba.MGBA.chmod(0o755)
+        self.folder = self.gba.RUNS / "run"
+        self.addCleanup(self.end_what_is_left)
+
+    def end_what_is_left(self) -> None:
+        for process in self.gba.emulators_on(self.folder / "game.gba"):  # only the stand-ins of this test name it
+            os.kill(process, signal.SIGKILL)
+
+    def start(self, answers: str, species_at: int = SPECIES_AT):
+        """launch() of the run "run" as it is (keep): the stand-in answers `answers`, the map says `species_at`."""
+        rom = bytearray(0x400)
+        at = self.gba.SPECIES_INFO_SIZE + self.gba.SPECIES_INFO_TYPES
+        numbers = {name: number for number, name in self.gba.TYPE_NAMES.items()}
+        rom[at:at + 2] = numbers["GRASS"], numbers["POISON"]
+        self.folder.mkdir(parents=True, exist_ok=True)
+        (self.folder / "game.gba").write_bytes(rom)
+        write(self.folder / "game.map", f"                0x{species_at:08x}                gSpeciesInfo\n")
+        write(self.root / "answers", answers)
+        return self.gba.launch("run", None, keep=True)
+
+    def test_no_emulator_is_left_and_the_name_is_free(self) -> None:
+        with warnings.catch_warnings():
+            warnings.simplefilter("ignore", ResourceWarning)  # the server leaves its sockets to Python to close
+            for answers, species_at, said in (("nothing", self.SPECIES_AT, "mGBA stopped"),
+                                              ("err not now", self.SPECIES_AT, "err not now"),
+                                              ("ok", self.SPECIES_AT + 0x200, "layout changed")):
+                with self.subTest(answers=answers):
+                    with self.assertRaisesRegex(self.gba.ToolError, said):
+                        self.start(answers, species_at)
+                    self.assertEqual(self.gba.emulators_on(self.folder / "game.gba"), [])
+                    emulator = self.start("ok")  # the same name, at once
+                    self.assertEqual(len(self.gba.emulators_on(self.folder / "game.gba")), 1)
+                    emulator.close()
+                    del emulator
 
 
 def story_check_arguments():
