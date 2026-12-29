@@ -1,0 +1,2399 @@
+{
+ "runs": [
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "seed": 0,
+    "n": 60,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "bb14ed4e6a3ebae88894c301daa4b0845965fc51",
+   "uncommitted": false,
+   "fights": 60,
+   "seeds": "f1e6c2c921e1",
+   "run": "1ec95de9c037"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "seed": 0,
+    "n": 60,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "bb14ed4e6a3ebae88894c301daa4b0845965fc51",
+   "uncommitted": false,
+   "fights": 3600,
+   "seeds": "9c8b5afb88dc",
+   "run": "0c0017285b9d"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "seed": 0,
+    "n": 30,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "bb14ed4e6a3ebae88894c301daa4b0845965fc51",
+   "uncommitted": false,
+   "fights": 60,
+   "seeds": "6feb54876d72",
+   "run": "38ff80a588d2"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "seed": 0,
+    "n": 30,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "bb14ed4e6a3ebae88894c301daa4b0845965fc51",
+   "uncommitted": false,
+   "fights": 3600,
+   "seeds": "45ce6257e46d",
+   "run": "aea559a435bd"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "seed": 0,
+    "n": 30,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "bb14ed4e6a3ebae88894c301daa4b0845965fc51",
+   "uncommitted": false,
+   "fights": 60,
+   "seeds": "6feb54876d72",
+   "run": "0bcbcfea350e"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "seed": 0,
+    "n": 30,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "bb14ed4e6a3ebae88894c301daa4b0845965fc51",
+   "uncommitted": false,
+   "fights": 3600,
+   "seeds": "45ce6257e46d",
+   "run": "2968a99c2fc3"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "seed": 0,
+    "n": 63,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "GLACIA"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 63,
+   "seeds": "d603a85a3a3c",
+   "run": "bb56a9a02112"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "seed": 0,
+    "n": 63,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "WALLY_VR_1"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 126,
+   "seeds": "387c0ea7c547",
+   "run": "3fa552f78fab"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "seed": 0,
+    "n": 67,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "SIDNEY"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 134,
+   "seeds": "a08b1747b6d1",
+   "run": "870ad93cae03"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "seed": 0,
+    "n": 84,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "WALLACE"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "partial"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 84,
+   "seeds": "b728451c20c8",
+   "run": "abc2b9e5f302"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "seed": 0,
+    "n": 100,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "BRENDAN_EVER_GRANDE"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 200,
+   "seeds": "27025f096061",
+   "run": "023d500ce351"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "seed": 0,
+    "n": 112,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "DRAKE"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "partial"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 112,
+   "seeds": "55ba6076288a",
+   "run": "9f83f28895cb"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "seed": 0,
+    "n": 112,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "FLANNERY_1",
+     "JUAN_1"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 224,
+   "seeds": "01f7b263b6d3",
+   "run": "3be9ebea3300"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "seed": 0,
+    "n": 112,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "NORMAN_1"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 224,
+   "seeds": "ecae2f0b36f2",
+   "run": "1e0b9340d8f3"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "seed": 0,
+    "n": 125,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "PHOEBE"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 250,
+   "seeds": "d8c7bf88e127",
+   "run": "a4d1161fa262"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "seed": 0,
+    "n": 125,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 125,
+   "seeds": "4038132a2feb",
+   "run": "67af4f25df32"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "seed": 0,
+    "n": 143,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "WATTSON_1"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "partial"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 143,
+   "seeds": "69c3c945f2a7",
+   "run": "a605aa639e9e"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "seed": 0,
+    "n": 167,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_RUSTBORO_MUDKIP"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 334,
+   "seeds": "091cf7af8596",
+   "run": "e54ccab83a8f"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "seed": 0,
+    "n": 167,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "WALLY_MAUVILLE"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "partial"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 167,
+   "seeds": "131f7f157493",
+   "run": "1e2f5e3d02e8"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "seed": 0,
+    "n": 32,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "GLACIA"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 64,
+   "seeds": "987c5d5b7280",
+   "run": "264ed7691d69"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "seed": 0,
+    "n": 32,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "WALLY_VR_1"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 128,
+   "seeds": "4ba3f932d5ae",
+   "run": "8faba53767f9"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "seed": 0,
+    "n": 42,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "WALLACE"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 168,
+   "seeds": "fe3357c3aed3",
+   "run": "ec798d46709a"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "seed": 0,
+    "n": 50,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_LILYCOVE_MUDKIP"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 100,
+   "seeds": "1669ee7ac2bf",
+   "run": "5b1aff485b13"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "seed": 0,
+    "n": 56,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "DRAKE"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "partial"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 112,
+   "seeds": "441be52368b8",
+   "run": "6dd94900dc40"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "seed": 0,
+    "n": 56,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "FLANNERY_1",
+     "JUAN_1"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 224,
+   "seeds": "a5a4973e6a55",
+   "run": "eac0e5326996"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "seed": 0,
+    "n": 56,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "NORMAN_1"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 224,
+   "seeds": "422089a98043",
+   "run": "17000d59ae06"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "seed": 0,
+    "n": 63,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "PHOEBE"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "partial"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 126,
+   "seeds": "f66ec50e0212",
+   "run": "a2f6cc64b89c"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "seed": 0,
+    "n": 72,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "WATTSON_1"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 288,
+   "seeds": "2730f3d9c10c",
+   "run": "b521470779e6"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "seed": 0,
+    "n": 84,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_RUSTBORO_MUDKIP"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 168,
+   "seeds": "6679b4d3861c",
+   "run": "4d5779eafa78"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "seed": 0,
+    "n": 42,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "WALLACE"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 84,
+   "seeds": "e79f39259f91",
+   "run": "e360e3db2989"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "seed": 0,
+    "n": 50,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_LILYCOVE_MUDKIP"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 100,
+   "seeds": "1669ee7ac2bf",
+   "run": "dda4d951f22b"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "seed": 0,
+    "n": 56,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "DRAKE"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 224,
+   "seeds": "4ddd19f4b62f",
+   "run": "d3c8534ac5be"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "seed": 0,
+    "n": 56,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "JUAN_1"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 112,
+   "seeds": "2792cd1dcd7c",
+   "run": "b54dd6d440ff"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "seed": 0,
+    "n": 56,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "NORMAN_1"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "partial"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 112,
+   "seeds": "678e66fd4322",
+   "run": "8dce9a022040"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "seed": 0,
+    "n": 63,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "PHOEBE"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 252,
+   "seeds": "485887db1c57",
+   "run": "ac199f75e1eb"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "seed": 0,
+    "n": 72,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "WATTSON_1"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 288,
+   "seeds": "2730f3d9c10c",
+   "run": "74e71840cccb"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "seed": 0,
+    "n": 84,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_RUSTBORO_MUDKIP"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 168,
+   "seeds": "6679b4d3861c",
+   "run": "8fc74c317e30"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "seed": 0,
+    "n": 84,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "WALLY_MAUVILLE"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "partial"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "b80b39de169e98a4e2545009ab66b720c4b7948c",
+   "uncommitted": true,
+   "fights": 168,
+   "seeds": "029e7b83c003",
+   "run": "cc962c56209d"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "seed": 0,
+    "n": 334,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "WALLACE"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "partial"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "a9ba18701bb9383973eb686cf88dba9a01f43148",
+   "uncommitted": true,
+   "fights": 334,
+   "seeds": "5d087659a3f7",
+   "run": "ab729d82b0c1"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "seed": 0,
+    "n": 500,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "PHOEBE"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "a9ba18701bb9383973eb686cf88dba9a01f43148",
+   "uncommitted": true,
+   "fights": 1000,
+   "seeds": "45da841efe80",
+   "run": "d16914453d50"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "seed": 0,
+    "n": 167,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "WALLACE"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "a9ba18701bb9383973eb686cf88dba9a01f43148",
+   "uncommitted": true,
+   "fights": 668,
+   "seeds": "c48c4d631c88",
+   "run": "6c5c9d7c0ab1"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "seed": 0,
+    "n": 250,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "PHOEBE"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "partial"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "a9ba18701bb9383973eb686cf88dba9a01f43148",
+   "uncommitted": true,
+   "fights": 500,
+   "seeds": "b2288e50008e",
+   "run": "d2273bcc0141"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "seed": 0,
+    "n": 167,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "WALLACE"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "a9ba18701bb9383973eb686cf88dba9a01f43148",
+   "uncommitted": true,
+   "fights": 334,
+   "seeds": "9aab3e8c0865",
+   "run": "191543365244"
+  },
+  {
+   "config": "d2097c391be5",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "rom": "e2fa54f22fdde27b23df5b5576e817e5ebd3ed11",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "06f7b54ebbba34e66b9f6b49cae3915a92cf66a4",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "seed": 0,
+    "n": 250,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "PHOEBE"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "partial"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3
+   },
+   "commit": "a9ba18701bb9383973eb686cf88dba9a01f43148",
+   "uncommitted": true,
+   "fights": 500,
+   "seeds": "b2288e50008e",
+   "run": "08571df23808"
+  }
+ ]
+}

@@ -130,7 +130,15 @@ reads the targets from before.
 `effects.py` writes what `levers.py` found, `pictures.py` draws, `writing.py` writes. Tests:
 `python3 -m unittest discover -s agents/sim/calibration/tests`.
 
-How to read a report (the last one: `agents/results/calibration_r5t/`):
+The measured run (Dec 28 to 29): `agents/results/sim_ctl_TYPE.csv.gz`, 290,668 rows of one configuration
+(`d2097c391be5`), fought on 18 machines: a first pass of 60 fights for every boss, type, advice and level step, then
+two top-ups by `plan.py --by pool --limit 1000` (their lines: `agents/results/calibration_ctl/topup1/`, `topup2/`).
+The JSON beside each file keeps every run's settings. Its reports: `agents/results/calibration_ctl/` (matchups from
+the owner's tables), `calibration_ctl_none/` (`--matchups none --matchup-fights 150`) and `calibration_ctl_pacing/`
+(`pacing.py`). One fight in them timed out the same way both times it was fought (Rock against Drake) and is not
+counted.
+
+How to read a report (the last ones: `agents/results/calibration_ctl/`, and `calibration_r5t/` for the owner's tables):
 
 - **Source.** `historical` is the owner's tables, `measured` the files given to the run, `predicted` is kept for a
   model and nothing makes it. The files of the `r5t` run are the ones the owner's tables were made from, so there

@@ -147,7 +147,8 @@ move's script. The printed line and the sheet's title say from which frame the m
   Every boss but the rematches is about 10,400 battles a type with `both`; the bands alone read from
   `-n 60 --rerun 0 --weak 0`, about 2,400.
 - Against the owner's bands (what each script says: `agents/sim/README.md`, "`calibration/`"):
-  `uv run agents/sim/calibration/report.py agents/results/sim_r5t_*.csv --out agents/results/calibration_r5t`, then
+  `uv run agents/sim/calibration/report.py agents/results/sim_ctl_*.csv.gz --out agents/results/calibration_ctl`
+  (the measured run; `sim_r5t_*.csv` and `calibration_r5t` for the owner's tables), then
   `python3 agents/sim/calibration/plan.py CSV… --machines 18` for what still needs fights,
   `python3 agents/sim/calibration/compare.py BEFORE AFTER` after a change, and
   `python3 agents/sim/calibration/real_levels.py` for how often real players meet each cell.

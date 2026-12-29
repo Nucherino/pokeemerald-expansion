@@ -76,6 +76,14 @@ done, and commit it with the work. The repository is public: no names, addresses
   (coder: `levers.py`, sensitivity, `pacing.py`), each in its own worktree on branches `claude/BAL-029` and
   `claude/BAL-030`. After them: lever runs on the 18 machines, then named proposals for each boss to the owner.
   **Nothing in the game changes before their yes.**
+- **The measured run is whole and in `dev` (Dec 29, 01:15 UTC):** `agents/results/sim_ctl_TYPE.csv.gz`, 290,668 rows,
+  one `config`; reports in `agents/results/calibration_ctl/`, `calibration_ctl_none/`, `calibration_ctl_pacing/`.
+  With the owner's tables as classes nothing more needs fights (74 pooled cells within their band, 147 below, 233
+  above, 88 unsure at the limit); with `--matchups none` 148 pooled cells would need 38,636 more: sent only when the
+  owner has chosen the reading. BAL-030 is in `dev` and done. BAL-029's coder found that 7 of 378 first-pass rows
+  fight differently on today's `dev` on this machine (teams and seeds the same; one outcome changed): either the ROM
+  (aura code only) or this machine's emulator build (sha1 `8e9de1f3…` here, `531515e2…` on the 18 machines). It tests
+  which; whatever the cause, a lever is read against a base fought on the same build and emulator.
 - **Electric's aura (ANI-033, Dec 29).** The owner picked option C (thunder strikes); it is in `dev`
   (`5ce5aaf405`), not in `master`: the whole check set runs on `dev` at `e9ee685991` on three idle simulator
   machines, each in a second checkout so its simulator ROM stays the same (Dragon: six types of the story check and

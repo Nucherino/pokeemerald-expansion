@@ -1,0 +1,23 @@
+{
+ "inputs": [
+  "agents/results/sim_ctl_BUG.csv.gz",
+  "agents/results/sim_ctl_DARK.csv.gz",
+  "agents/results/sim_ctl_DRAGON.csv.gz",
+  "agents/results/sim_ctl_ELECTRIC.csv.gz",
+  "agents/results/sim_ctl_FAIRY.csv.gz",
+  "agents/results/sim_ctl_FIGHTING.csv.gz",
+  "agents/results/sim_ctl_FIRE.csv.gz",
+  "agents/results/sim_ctl_FLYING.csv.gz",
+  "agents/results/sim_ctl_GHOST.csv.gz",
+  "agents/results/sim_ctl_GRASS.csv.gz",
+  "agents/results/sim_ctl_GROUND.csv.gz",
+  "agents/results/sim_ctl_ICE.csv.gz",
+  "agents/results/sim_ctl_NORMAL.csv.gz",
+  "agents/results/sim_ctl_POISON.csv.gz",
+  "agents/results/sim_ctl_PSYCHIC.csv.gz",
+  "agents/results/sim_ctl_ROCK.csv.gz",
+  "agents/results/sim_ctl_STEEL.csv.gz",
+  "agents/results/sim_ctl_WATER.csv.gz"
+ ],
+ "real": "agents/results/calibration_r5t/real_levels.csv"
+}
