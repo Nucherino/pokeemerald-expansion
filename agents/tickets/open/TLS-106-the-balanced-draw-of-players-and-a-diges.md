@@ -3,7 +3,7 @@ id: TLS-106
 team: tools
 owner_team: engineering
 title: The balanced draw of players, and a digest of interview answers proven on round 4
-status: approved
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -13,10 +13,10 @@ seen: 1
 found_by: the owner
 evidence: the owner's instructions after the phase 1 report (Dec 29); agents/results/architecture-audit.md, sections 11, 13, 15
 depends_on: -
-paths: `agents/orchestrator/draw.py`, `agents/orchestrator/digest.py`, `agents/orchestrator/tests/`, `agents/results/rounds/`, `docs/WORKFLOWS.md`
-assignee: unknown
-reviewer: unknown
-tests: unknown
+paths: agents/orchestrator/draw.py, agents/orchestrator/digest.py, agents/orchestrator/tests/test_draw.py, agents/orchestrator/tests/test_digest.py, agents/config/questions.proposed.yaml, agents/results/rounds/r4/interviews.json, docs/WORKFLOWS.md, agents/README.md
+assignee: orchestrator
+reviewer: code-reviewer
+tests: python3 -m unittest discover -s agents/orchestrator/tests (test_draw.py: 7 tests, test_digest.py: 5 tests); python3 agents/orchestrator/digest.py r4 --check; python3 tests/docs_check.py; python3 tests/evidence_check.py
 tokens: 0
 ---
 
@@ -41,3 +41,11 @@ The audit's steps 5.2 and 5.3 (the part without a model): a game's temper follow
 - 2026-12-29, the orchestrator: discovered to analyzed.
 - 2026-12-29, the orchestrator: analyzed to proposed.
 - 2026-12-29, the orchestrator: proposed to approved.
+- 2026-12-29, the orchestrator: paths set to 'agents/orchestrator/draw.py, agents/orchestrator/digest.py, agents/orchestrator/tests/test_draw.py, agents/orchestrator/tests/test_digest.py, agents/config/questions.proposed.yaml, agents/results/rounds/r4/interviews.json, docs/WORKFLOWS.md, agents/README.md' (it was '`agents/orchestrator/draw.py`, `agents/orchestrator/digest.py`, `agents/orchestrator/tests/`, `agents/results/rounds/`, `docs/WORKFLOWS.md`').
+- 2026-12-29, the orchestrator: assignee set to 'orchestrator' (it was 'unknown').
+- 2026-12-29, the orchestrator: approved to implementing.
+- 2026-12-29, the orchestrator: tests set to 'python3 -m unittest discover -s agents/orchestrator/tests (test_draw.py: 7 tests, test_digest.py: 5 tests); python3 agents/orchestrator/digest.py r4 --check; python3 tests/docs_check.py; python3 tests/evidence_check.py' (it was 'unknown').
+- 2026-12-29, the orchestrator: implementing to testing.
+- 2026-12-29, the orchestrator: reviewer set to 'code-reviewer' (it was 'unknown').
+- 2026-12-29, the orchestrator: Built: draw.py (seeded, balanced; forty seeds tested against every count; today's rule fails its check with 24 faults), digest.py (round 4: 959 answers, the manifest's number, none unread; 139 of 194 answers about how a fight looked are second-hand), the twelve scaled questions as a proposal no script reads. The launcher does not read a draw yet. Nothing for novice or expert players.
+- 2026-12-29, the orchestrator: testing to review.

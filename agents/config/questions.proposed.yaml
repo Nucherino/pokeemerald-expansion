@@ -1,0 +1,61 @@
+# A proposal for the owner, written Dec 29, 2026. NOT in force: no script reads this file and no player has been
+# asked any of it. Today the interviewer asks one free question at a time (agents/players/interview.py), and
+# agents/orchestrator/digest.py counts the stored answers by Badge, type and theme.
+#
+# The proposal: beside the free question, ask each player the same twelve short questions with a scale of 1 to 5, once
+# after the fourth Badge and once at the end, so that rounds and types can be compared by numbers. It costs tokens
+# (twelve more answers twice a game, and the interviewer's turns), it changes interview.py, and it belongs to the
+# owner's decision on the seats (D4) and on player experience. Nothing is built until the owner says so.
+in_force: false
+as_of: "2026-12-29"
+scale: "1 to 5, a whole number, and one sentence saying why"
+asked: "twice a game: after the fourth Badge and at the end (proposed)"
+questions:
+  - tracks: enjoyment
+    asks: "How much did you enjoy the game since the last time you were asked?"
+    one: "not at all"
+    five: "very much"
+  - tracks: difficulty
+    asks: "How hard were the boss fights for the team you had?"
+    one: "far too easy"
+    five: "far too hard (3 is about right)"
+  - tracks: fairness
+    asks: "When you lost, how fair did the loss seem?"
+    one: "nothing I could have done"
+    five: "always my own doing (say so if you never lost)"
+  - tracks: frustration
+    asks: "How often were you frustrated?"
+    one: "never"
+    five: "most of the time"
+  - tracks: satisfaction
+    asks: "How satisfying was it to win the fights you won?"
+    one: "not at all"
+    five: "very"
+  - tracks: freedom to build a team
+    asks: "How free were you to build the team you wanted from your type?"
+    one: "one team was forced on me"
+    five: "many good teams were open to me"
+  - tracks: variety
+    asks: "How varied were the Pokemon you met and could use?"
+    one: "the same few everywhere"
+    five: "something new all the time"
+  - tracks: pacing
+    asks: "How did the pace of the game feel?"
+    one: "it dragged"
+    five: "it never dragged"
+  - tracks: grinding
+    asks: "How much training did you have to do that you did not want to do?"
+    one: "none"
+    five: "a great deal"
+  - tracks: clarity
+    asks: "How clear was it where to go and what to do next?"
+    one: "I was often lost"
+    five: "always clear"
+  - tracks: engagement
+    asks: "How much did the story, your mentor and your rival hold your interest?"
+    one: "not at all"
+    five: "very much"
+  - tracks: wish to replay
+    asks: "How much would you like to play again with another type?"
+    one: "not at all"
+    five: "very much"

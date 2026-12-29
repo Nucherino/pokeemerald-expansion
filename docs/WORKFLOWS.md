@@ -349,6 +349,22 @@ pictures; no game recorded its commit, ROM, model, effort, temper, machine, star
 the round is not shown comparable. Round 5's games are in no branch and have no folder. A game's launcher does not
 write those facts yet: until it does, a new round's manifest has the same gaps.
 
+**The interview answers.** `python3 agents/orchestrator/digest.py ROUND` counts the answers stored with the round's
+games and writes `interviews.json` beside the manifest: how many by Badge, by type and by theme, and how many of
+each theme at each Badge. A theme is given by the words of the question, not by understanding it; a question can
+carry several themes or none, and both numbers are printed. A lead reads the counts to find the answers, then reads
+those. Round 4: 959 answers, the manifest's number, none left unread; 139 of the 194 answers about how a fight
+looked say the player did not see it (a session remembers only itself). Twelve questions with a scale are written
+down as a proposal in `agents/config/questions.proposed.yaml`; no script reads it and no player has been asked.
+
+**Who plays what in a fleet.** Today a game's temper and way of travel follow from its type and starter, so a
+starter meets only two of the six tempers and a temper only one way of travel. `python3 agents/orchestrator/draw.py
+ROUND` draws them instead for the 54 games of a fleet, from a seed (the round's name): each temper nine times, each
+starter with each temper three times, each type with three different tempers, travel 27 and 27 with four and five
+inside every temper. The same seed gives the same draw anywhere; `… --check FILE` says what is not balanced in a
+draw. Every game is of the `average` level. **The launcher does not read a draw yet**: until `playthrough.py` does,
+a draw is a plan on paper.
+
 ## Tickets
 
 `python3 agents/tickets/ticket.py new TEAM "Title"`, `… propose FILE`, `… set ID FIELD VALUE`, `… yes ID DATE "WORDS"`,

@@ -1,0 +1,105 @@
+{
+ "round": "r4",
+ "written_by": "agents/orchestrator/digest.py",
+ "how": "a theme is given by the words of the question; a question can carry several or none. Second-hand: the answer says the player did not see it; a floor.",
+ "answers": 959,
+ "answers_in_manifest": 959,
+ "games": 126,
+ "games_without_an_answer": [],
+ "lines_not_read": [],
+ "questions_with_several_themes": 176,
+ "by_badge": {
+  "2": 8,
+  "3": 85,
+  "4": 54,
+  "5": 156,
+  "6": 238,
+  "7": 167,
+  "8": 251
+ },
+ "by_type": {
+  "BUG": 49,
+  "DARK": 47,
+  "DRAGON": 56,
+  "ELECTRIC": 65,
+  "FAIRY": 46,
+  "FIGHTING": 53,
+  "FIRE": 59,
+  "FLYING": 48,
+  "GHOST": 48,
+  "GRASS": 62,
+  "GROUND": 62,
+  "ICE": 51,
+  "NORMAL": 51,
+  "POISON": 51,
+  "PSYCHIC": 59,
+  "ROCK": 50,
+  "STEEL": 47,
+  "WATER": 55
+ },
+ "by_theme": {
+  "boss fight": 551,
+  "look and feel": 194,
+  "choice of Pokemon": 121,
+  "training": 190,
+  "pace and reward": 99,
+  "none of them": 1
+ },
+ "theme_by_badge": {
+  "boss fight": {
+   "2": 5,
+   "3": 44,
+   "4": 23,
+   "5": 80,
+   "6": 138,
+   "7": 82,
+   "8": 179
+  },
+  "look and feel": {
+   "2": 1,
+   "3": 15,
+   "4": 19,
+   "5": 34,
+   "6": 43,
+   "7": 36,
+   "8": 46
+  },
+  "choice of Pokemon": {
+   "2": 2,
+   "3": 19,
+   "4": 11,
+   "5": 22,
+   "6": 25,
+   "7": 23,
+   "8": 19
+  },
+  "training": {
+   "2": 2,
+   "3": 21,
+   "4": 8,
+   "5": 39,
+   "6": 45,
+   "7": 29,
+   "8": 46
+  },
+  "pace and reward": {
+   "2": 1,
+   "3": 9,
+   "4": 4,
+   "5": 12,
+   "6": 22,
+   "7": 24,
+   "8": 27
+  },
+  "none of them": {
+   "5": 1
+  }
+ },
+ "second_hand_by_theme": {
+  "boss fight": 131,
+  "look and feel": 139,
+  "choice of Pokemon": 6,
+  "training": 37,
+  "pace and reward": 8
+ }
+}

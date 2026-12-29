@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (7)
+## Review (8)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -13,14 +13,14 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-102](open/TLS-102-the-pool-s-settings-the-locks-and-no-reb.md) | tools | engineering | The pool's settings, the locks, and no rebuild beside a live emulator | normal | 1 | normal |  | orchestrator | code-reviewer |
 | [TLS-104](open/TLS-104-which-checks-a-change-needs-run-before-a.md) | tools | engineering | Which checks a change needs, run before a push, with a record per check | normal | 1 | hard |  | orchestrator | code-reviewer |
 | [TLS-105](open/TLS-105-one-folder-per-round-with-a-manifest-pro.md) | tools | engineering | One folder per round with a manifest, proven on round 4 | normal | 1 | hard |  | orchestrator | code-reviewer |
+| [TLS-106](open/TLS-106-the-balanced-draw-of-players-and-a-diges.md) | tools | engineering | The balanced draw of players, and a digest of interview answers proven on round 4 | normal | 1 | normal |  | orchestrator | code-reviewer |
 
-## Approved (3)
+## Approved (2)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [DOC-006](open/DOC-006-the-five-lever-families-and-the-rule-on.md) | docs | documentation | The five lever families and the rule on who starts agents, the same in every document | normal | 1 | small |  |  |  |
 | [TLS-103](open/TLS-103-the-queue-with-its-dry-run-and-the-one-w.md) | tools | engineering | The queue with its dry run, and the one way a machine runs a job | normal | 1 | hard |  | orchestrator | code-reviewer |
-| [TLS-106](open/TLS-106-the-balanced-draw-of-players-and-a-diges.md) | tools | engineering | The balanced draw of players, and a digest of interview answers proven on round 4 | normal | 1 | normal |  |  |  |
 
 ## Complete (244)
 
