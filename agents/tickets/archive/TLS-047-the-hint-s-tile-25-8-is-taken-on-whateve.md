@@ -1,13 +1,22 @@
 ---
 id: TLS-047
 team: tools
+owner_team: engineering
 title: The hint's tile "25,8" is taken on whatever map you are in
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 10
 found_by: tools lead
 evidence: "No way to (25, 8)" 11 times in 10 runs, 9 runs from FortreeCity_DecorationShop (stops.log); agents/mcp/play/story.py STORY_STEPS_5, flag 0x3C9
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

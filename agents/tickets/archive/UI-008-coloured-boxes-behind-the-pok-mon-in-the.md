@@ -1,13 +1,22 @@
 ---
 id: UI-008
 team: ui
+owner_team: art
 title: Coloured boxes behind the Pokémon in the credits
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 5
 found_by: players, third look
 evidence: the players' reports of Dec 24 (agents/results/agent_reports.md)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 107838
 ---
 

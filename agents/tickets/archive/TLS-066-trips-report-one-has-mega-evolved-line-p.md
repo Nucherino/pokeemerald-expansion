@@ -1,13 +1,22 @@
 ---
 id: TLS-066
 team: tools
+owner_team: engineering
 title: Trips report one 'has Mega Evolved' line per fight with no fight beside it, and players report a looping message
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 33
 found_by: tools-lead
 evidence: r3x54: 258 replies with 2 or more such lines, 33 games; dark-average-2 session 16: 14 trainers listed, 11 lines at the end; several 'repeats over and over' reports in Bugs
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

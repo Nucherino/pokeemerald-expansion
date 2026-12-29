@@ -1,13 +1,22 @@
 ---
 id: ANI-030
 team: animation
+owner_team: art
 title: Hits you can feel, music that turns
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 1
 found_by: the ideas pass after round 3
 evidence: the three-round report, Ideas
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 332125
 ---
 

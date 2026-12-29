@@ -1,13 +1,22 @@
 ---
 id: TLS-039
 team: tools
+owner_team: engineering
 title: `go` by name picks someone who is not there: the Marine Cave Archie, Wattson's empty spot
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 40
 found_by: tools lead
 evidence: "No way to ARCHIE_MARINE_CAVE" 86 times in 40 runs (69 asked "ARCHIE"); bug-average-0 talk lines 1553-1557; agents/mcp/play/travel.py find(), the "a trainer somewhere else" loop
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

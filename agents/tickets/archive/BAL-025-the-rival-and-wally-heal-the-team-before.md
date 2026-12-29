@@ -1,13 +1,22 @@
 ---
 id: BAL-025
 team: balance
+owner_team: balance
 title: The rival and Wally heal the team before every fight
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 1
 found_by: owner
 evidence: The owner, Dec 28 18:35 UTC, after round 5's players met the Route 110 rival at 79% HP (6% fainted) and won 31% of first tries
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

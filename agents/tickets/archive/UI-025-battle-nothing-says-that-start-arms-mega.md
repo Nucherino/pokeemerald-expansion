@@ -1,13 +1,22 @@
 ---
 id: UI-025
 team: ui
+owner_team: art
 title: Battle: nothing says that START arms Mega Evolution, and the trigger has no label
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: small
 seen: 1
 found_by: ui-lead
 evidence: screens of grass-average-0-r3x54 (move menu with Venusaurite held); app/data/scripts/monotype_trials.inc Common_Text_TrialDone2
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 245644
 ---
 

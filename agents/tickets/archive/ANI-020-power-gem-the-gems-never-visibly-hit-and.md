@@ -1,13 +1,22 @@
 ---
 id: ANI-020
 team: animation
+owner_team: art
 title: Power Gem: the gems never visibly hit, and the target does not react
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 21
 found_by: animation-lead
 evidence: moves_all54.md: Power Gem 65 in 6 games; moves_r2x54.md: 72 in 7; sheet: uv run tests/play/anim_sheet.py "Power Gem"
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 25135
 ---
 

@@ -1,13 +1,22 @@
 ---
 id: UI-029
 team: ui
+owner_team: art
 title: Summary INFO page: stray stat names drawn across the page header (seen once)
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 1
 found_by: ui lead
 evidence: agents/runs/ghost-average-1-r4f/shots/bug-12.png
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 226675
 ---
 

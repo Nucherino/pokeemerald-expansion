@@ -1,13 +1,22 @@
 ---
 id: BAL-020
 team: balance
+owner_team: balance
 title: Glacia two levels higher
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: small
 seen: 1
 found_by: orchestrator, round 4
 evidence: agents/results/bosses_r4.md: Glacia 120/126 (95%) first try, the other Elite Four 80-87%
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 60913
 ---
 

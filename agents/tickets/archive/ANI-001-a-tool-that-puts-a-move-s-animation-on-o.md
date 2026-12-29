@@ -1,13 +1,22 @@
 ---
 id: ANI-001
 team: animation
+owner_team: art
 title: A tool that puts a move's animation on one sheet
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 1
 found_by: the orchestrator
 evidence: none
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 287374
 ---
 

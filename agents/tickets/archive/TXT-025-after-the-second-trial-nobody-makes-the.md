@@ -1,13 +1,22 @@
 ---
 id: TXT-025
 team: text
+owner_team: player-experience
 title: After the second trial nobody makes the player try their Mega: 17 of 50 players never Mega Evolved
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 17
 found_by: the ideas pass after round 3
 evidence: the three-round report, Ideas
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 202030
 ---
 

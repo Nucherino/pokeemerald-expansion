@@ -1,13 +1,22 @@
 ---
 id: TLS-042
 team: tools
+owner_team: engineering
 title: `go(to="NORMAN")` stops halfway through Petalburg Gym
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 44
 found_by: tools lead
 evidence: "No way to Norman" after beating MARY and RANDALL in 44 runs (54 replies; 52 in stops.log); about 12 calls (median) from there to the fight, 601 in all; fire-average-0 talk lines 1040-1051; travel.py, the PetalburgCity_Gym branch
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

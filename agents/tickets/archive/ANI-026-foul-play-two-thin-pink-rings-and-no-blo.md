@@ -1,13 +1,22 @@
 ---
 id: ANI-026
 team: animation
+owner_team: art
 title: Foul Play: two thin pink rings and no blow
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 15
 found_by: animation-lead
 evidence: uv run tests/play/anim_sheet.py "Foul Play" (pictures kept outside the repository)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

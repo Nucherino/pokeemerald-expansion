@@ -1,13 +1,22 @@
 ---
 id: TLS-045
 team: tools
+owner_team: engineering
 title: `buy` away from a counter only says "There is no shop clerk here"
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 50
 found_by: tools lead
 evidence: "There is no shop clerk here" 153 times in 50 runs; fairy-average-0 talk lines 109-116; agents/mcp/play/services.py buy
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 141799
 ---
 

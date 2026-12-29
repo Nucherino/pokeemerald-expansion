@@ -1,13 +1,22 @@
 ---
 id: UI-017
 team: ui
+owner_team: art
 title: Summary, moves pages: the '(START) RELEARN' hint is washed out
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 2
 found_by: ui lead
 evidence: agents/results/agent_reports.md 'Screens and menus' (grass-average-0, rock-average-2); tests/play/screens.py summary-3.png
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

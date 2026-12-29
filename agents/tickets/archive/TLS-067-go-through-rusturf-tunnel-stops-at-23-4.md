@@ -1,13 +1,22 @@
 ---
 id: TLS-067
 team: tools
+owner_team: engineering
 title: `go` through Rusturf Tunnel stops at (23, 4) by the breakable rocks again and again, or gives up after 60 legs
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 7
 found_by: tools-lead
 evidence: r3x54: 97 calls in 7 games ending at RusturfTunnel (23,4) after 8 Badges (psychic-average-2 session 24: 30 calls); r2x54 86 calls in 6 games; sessions 2-4: 'Gave up on the way to Verdanturf/Dewford after 60 legs'
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

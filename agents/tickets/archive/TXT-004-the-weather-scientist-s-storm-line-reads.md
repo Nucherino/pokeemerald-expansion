@@ -1,13 +1,22 @@
 ---
 id: TXT-004
 team: text
+owner_team: player-experience
 title: The weather scientist's storm line reads as cut off
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: small
 seen: 8
 found_by: players, night 1 (18 fresh games), second half
 evidence: app/data/maps/Route119_WeatherInstitute_2F/scripts.inc:309-320; notes of normal, poison, ground, dragon, ghost, fairy
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 68722
 ---
 

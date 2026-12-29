@@ -1,13 +1,22 @@
 ---
 id: TXT-020
 team: text
+owner_team: player-experience
 title: After a rematch, 'take that to your mentor at the TOTEM DEN' does not say where it is
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 8
 found_by: text lead
 evidence: 5 games asked where the TOTEM DEN is (2 in round 1), more in Issues; app/data/scripts/monotype_trials.inc Common_Text_GymRematchTomorrow
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 32520
 ---
 

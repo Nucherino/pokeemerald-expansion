@@ -1,13 +1,22 @@
 ---
 id: ANI-011
 team: animation
+owner_team: art
 title: Take Down: a 90-power tackle that is one small star
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 34
 found_by: animation lead
 evidence: moves_all54.md: 94 uses in 13 games; sheet: uv run tests/play/anim_sheet.py "Take Down"
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 315971
 ---
 

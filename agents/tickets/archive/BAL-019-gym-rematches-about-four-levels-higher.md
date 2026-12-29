@@ -1,13 +1,22 @@
 ---
 id: BAL-019
 team: balance
+owner_team: balance
 title: Gym rematches about four levels higher
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: small
 seen: 1
 found_by: orchestrator, round 4
 evidence: agents/results/bosses_r4.md: rematches won first try 79-94%, players at 60-68 against 56-58; a third of the interviews call them a victory lap
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 80000
 ---
 

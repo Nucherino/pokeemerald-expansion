@@ -1,13 +1,22 @@
 ---
 id: TLS-058
 team: tools
+owner_team: engineering
 title: `go` does not know the TOTEM DEN, which the game's own text names (TLS-046 left over)
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 5
 found_by: tools lead
 evidence: "Nothing is called TOTEM DEN" 6 replies in 5 r2x54 games; bug-average-2 and dragon-average-1 after a rematch (the Leader says to take the Bottle Cap to your mentor there); two reports say no such place exists
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 28752
 ---
 

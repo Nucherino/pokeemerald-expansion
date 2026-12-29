@@ -1,13 +1,22 @@
 ---
 id: TLS-025
 team: tools
+owner_team: engineering
 title: Long messages are cut at 217 characters in every tool reply
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 7
 found_by: players, round all54 (first pass)
 evidence: agents/mcp/play/replies.py:38; fairy-average-1, poison-average-1, psychic-average-2, water-average-2, electric-average-2, flying-average-2 (Weather scientist and League official)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 147494
 ---
 

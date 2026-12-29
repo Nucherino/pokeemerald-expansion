@@ -1,13 +1,22 @@
 ---
 id: TLS-100
 team: tools
+owner_team: engineering
 title: One settings file for today's seats, the proposed seats kept apart
 status: review
+resume: -
+priority: high
 needs_owner: no
+owner_yes: 2026-12-29: Keep the current model configuration until I approve D4. Store the proposed configuration separately.
 size: normal
 seen: 1
 found_by: the owner
 evidence: the owner's instructions after the phase 1 report (Dec 29); agents/results/architecture-audit.md, sections 11, 13, 15
+depends_on: -
+paths: `agents/config/`, `agents/orchestrator/check_config.py`, `agents/orchestrator/tests/`, `agents/teams/drafts/`, `agents/teams/README.md`, `docs/WORKFLOWS.md`, `docs/README.md`
+assignee: orchestrator
+reviewer: code-reviewer
+tests: agents/orchestrator/tests (test_conf, test_check_config); agents/orchestrator/check_config.py
 tokens: 0
 ---
 
@@ -30,3 +39,9 @@ Models and efforts are written in role files, launchers and documents (the audit
 - Dec 29, orchestrator (built it): `agents/orchestrator/conf.py` reads a strict part of YAML with nothing installed; `agents/config/models.yaml` holds today's seats and `models.proposed.yaml` the owner's table, not in force; `check_config.py` has a second rule, `seats`; two role files for the reviewer and QA seats with the model and effort those seats already had. No seat's model or effort changed.
 - Dec 29, reviewer (an agent that did not build it): accept with fixes. No existing seat changed. Must fix: the acceptance line on a settings file changed by hand was not met: the player's or the interviewer's seat set to another model gave 0 faults, as did the launcher and its entry changed together. Should fix, also 0 faults: a second `--model` in a launcher, a shell line that sets MODEL, `model:` twice in a role file, two seats for one role file, a second row in the guide; the scan for the proposal's name left out `agents/mcp/` and `.claude/*.json`; two sentences in `models.yaml` said more than is true; `conf.py` read eleven kinds of line differently from PyYAML without refusing, and raised three errors that are not its own.
 - Dec 29, orchestrator: fixed: a seat is compared with its launcher's entry; each launcher's patterns are counted, so a second way of setting a model is a fault; shell lines that set MODEL or EFFORT, a field twice in a role file's header, two seats on one role file and a contradicting row are faults; the scan reads every file that is not a document. Each of the reviewer's changes is now a test (14 cases). `conf.py` refuses every plain value or key that is not a plain word, a whole number or a decimal; a test puts 100 awkward words in six positions each and requires that the reader refuses or agrees with PyYAML; its errors are its own. The two sentences are corrected. Not seen by a check that reads files, and said so: a model given on a command line or by a job, and a file name put together at run time.
+- 2026-12-29, the orchestrator: the owner's yes of 2026-12-29 recorded: "Keep the current model configuration until I approve D4. Store the proposed configuration separately."
+- 2026-12-29, the orchestrator: priority set to 'high' (it was 'unknown').
+- 2026-12-29, the orchestrator: assignee set to 'orchestrator' (it was 'unknown').
+- 2026-12-29, the orchestrator: reviewer set to 'code-reviewer' (it was 'unknown').
+- 2026-12-29, the orchestrator: tests set to 'agents/orchestrator/tests (test_conf, test_check_config); agents/orchestrator/check_config.py' (it was 'unknown').
+- 2026-12-29, the orchestrator: depends_on set to '-' (it was 'unknown').

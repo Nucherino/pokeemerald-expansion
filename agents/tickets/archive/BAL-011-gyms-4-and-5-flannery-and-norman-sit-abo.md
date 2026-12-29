@@ -1,13 +1,22 @@
 ---
 id: BAL-011
 team: balance
+owner_team: balance
 title: Gyms 4 and 5: Flannery and Norman sit above or below target by matchup
-status: dropped
+status: rejected
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 190
 found_by: balance lead
 evidence: agents/results/balance_all54.md, agents/results/bosses_all54.csv, agents/results/balance_r3x54.md
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

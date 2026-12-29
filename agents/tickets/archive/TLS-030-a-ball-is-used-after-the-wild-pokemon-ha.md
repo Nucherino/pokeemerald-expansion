@@ -1,13 +1,22 @@
 ---
 id: TLS-030
 team: tools
+owner_team: engineering
 title: A Ball is used after the wild Pokemon has fainted ('Aaa used the Ultra Ball')
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 4
 found_by: players, round all54 (first pass)
 evidence: poison-average-1, rock-average-2, ground-average-2, dark-average-2 reports; agents/mcp/play/wild.py, battles.py
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 170131
 ---
 

@@ -1,13 +1,22 @@
 ---
 id: BUG-011
 team: bugs
+owner_team: engineering
 title: Suspected: a wild battle shows Spiritomb's picture and box while its text and data are Rotom
-status: dropped
+status: rejected
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 1
 found_by: bugs-lead
 evidence: ghost-average-1-r3x54, Route 121, 8:02 (its bugs.md and session talk); not reproduced; no picture of the battle kept
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 236252
 ---
 

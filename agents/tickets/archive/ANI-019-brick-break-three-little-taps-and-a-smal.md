@@ -1,13 +1,22 @@
 ---
 id: ANI-019
 team: animation
+owner_team: art
 title: Brick Break: three little taps and a small grey fist in a long dim
-status: dropped
+status: rejected
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 33
 found_by: animation-lead
 evidence: moves_all54.md: Brick Break 62 in 11 games; moves_r2x54.md: 78 in 11; sheet: uv run tests/play/anim_sheet.py "Brick Break"
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 25135
 ---
 

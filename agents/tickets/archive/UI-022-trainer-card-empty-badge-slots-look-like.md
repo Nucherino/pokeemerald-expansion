@@ -1,13 +1,22 @@
 ---
 id: UI-022
 team: ui
+owner_team: art
 title: Trainer Card: empty badge slots look like stray numbers, progress is not stated
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 14
 found_by: ui lead
 evidence: agents/results/agent_reports.md 'Screens and menus' (fire-1, flying-1, ground-1, ice-1, ice-2); screens.py card with Badges 3 to 8 cleared
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

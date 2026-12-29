@@ -1,13 +1,22 @@
 ---
 id: TLS-089
 team: tools
+owner_team: engineering
 title: Checks that end with success on a fault; --bosses swallows type names; worktree.sh copies a stale build
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 1
 found_by: orchestrator, Dec 29 (audit T9, K11, K23, T11)
 evidence: agents/results/architecture-audit.md, T9, K11, K23, T11
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 1018651
 ---
 

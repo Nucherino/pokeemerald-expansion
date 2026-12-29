@@ -1,13 +1,22 @@
 ---
 id: SPR-011
 team: sprites
+owner_team: art
 title: Alternatives for the looks of Duskull, Cubchoo, Swellow, Perrserker
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 9
 found_by: sprites-lead
 evidence: agents/results/album_r3: GHOST/back-01 #1, ICE/back-01 #2, FLYING/back-01 #15, STEEL/back-01 #6
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 212767
 ---
 

@@ -1,13 +1,22 @@
 ---
 id: TXT-026
 team: text
+owner_team: player-experience
 title: The one that beat you: a lost boss fight leaves nothing behind on the next try
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 1
 found_by: the ideas pass after round 3
 evidence: the three-round report, Ideas
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 344091
 ---
 

@@ -1,13 +1,22 @@
 ---
 id: TLS-053
 team: tools
+owner_team: engineering
 title: go(to="ARCHIE") says "not out now" in the Seafloor Cavern (TLS-039 did not hold)
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 42
 found_by: tools lead
 evidence: "Archie is not out now" 152 replies in 42 r2x54 games, most in SeafloorCavern rooms; calls from reaching the cavern to beating Archie: median 23.5 in all54, 77 in r2x54 (2625 -> 5272 calls); travel.py villain(); MossdeepCity_SpaceCenter_2F/scripts.inc:328; mentor.c:584
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 211168
 ---
 

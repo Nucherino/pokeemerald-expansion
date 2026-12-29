@@ -1,13 +1,22 @@
 ---
 id: BAL-001
 team: balance
+owner_team: balance
 title: Real first tries on the current build: 18 average games, one per type
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 1
 found_by: the owner (Dec 24)
 evidence: none
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 99011000
 ---
 

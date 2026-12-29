@@ -1,13 +1,22 @@
 ---
 id: TLS-065
 team: tools
+owner_team: engineering
 title: The Mega hint is said once: a stone whose Pokémon joins later is never given, and nothing speaks of it at a boss
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 17
 found_by: tools-lead
 evidence: r3x54 mega table: 33 of 50 games with a Mega Ring Mega Evolved, 17 never; replies.py mega_hint sets status mega_told; dark-average-1 and steel-average-1 had the species in the team after the hint
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 30000
 ---
 

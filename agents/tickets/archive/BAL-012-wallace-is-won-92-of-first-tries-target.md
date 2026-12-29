@@ -1,13 +1,22 @@
 ---
 id: BAL-012
 team: balance
+owner_team: balance
 title: Wallace is won 92% of first tries, target 70 to 75
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 118
 found_by: balance lead
 evidence: agents/results/balance_all54.md, agents/results/bosses_all54.csv, agents/results/balance_r3x54.md
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 36637
 ---
 

@@ -1,13 +1,22 @@
 ---
 id: UI-011
 team: ui
+owner_team: art
 title: Party type chips touch each other and POI reads as a status
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: small
 seen: 2
 found_by: players, night 1 (18 fresh games)
 evidence: picture: party screen of an Ice game ('GRA' and 'ICE' run together, over the HP bar column); app/dev_scripts/monotype_type_chips.py; notes of ice (ui) and poison (bug-6)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 57051
 ---
 

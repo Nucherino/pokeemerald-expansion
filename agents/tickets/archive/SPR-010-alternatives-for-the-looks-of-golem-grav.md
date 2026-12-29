@@ -1,13 +1,22 @@
 ---
 id: SPR-010
 team: sprites
+owner_team: art
 title: Alternatives for the looks of Golem, Graveler, Noibat, Shuppet
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 12
 found_by: sprites-lead
 evidence: agents/results/album_r3: GROUND/back-02 #5, GROUND/back-01 #20, DRAGON/back-01 #1, GHOST/back-01 #2
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 160376
 ---
 

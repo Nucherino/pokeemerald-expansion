@@ -1,13 +1,22 @@
 ---
 id: TXT-029
 team: text
+owner_team: player-experience
 title: Quest log counts the legends two ways (2 of 3, and 2 of 6)
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 1
 found_by: orchestrator, round 4
 evidence: app/src/monotype/mentor.c:668 and :839; fighting-average-0-r4f
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 60000
 ---
 

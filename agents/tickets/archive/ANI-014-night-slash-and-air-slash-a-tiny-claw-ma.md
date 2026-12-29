@@ -1,13 +1,22 @@
 ---
 id: ANI-014
 team: animation
+owner_team: art
 title: Night Slash and Air Slash: a tiny claw mark in a long fade
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 42
 found_by: animation lead
 evidence: moves_all54.md: Night Slash 86 uses in 4 games, Air Slash 81 in 16; sheet: uv run tests/play/anim_sheet.py "Night Slash" "Air Slash"
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

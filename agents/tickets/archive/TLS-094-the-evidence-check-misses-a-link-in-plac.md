@@ -1,13 +1,22 @@
 ---
 id: TLS-094
 team: tools
+owner_team: engineering
 title: The evidence check misses a link in place of a file, changed line endings, a changed mode and a change that is committed
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 1
 found_by: QA pass, Dec 29 (an agent that built and reviewed none of the batch)
 evidence: tests/evidence_check.py; each case tried on a scratch clone: 0 changed, exit 0
+depends_on: unknown
+paths: `tests/evidence_check.py`, `tests/tools_check.py`, `tests/README.md`. A file outside these paths that your change makes untrue is not edited: name the file and the sentence in your report. Never touch `agents/sim/sim.py`, `agents/sim/real_teams.py`, `agents/sim/calibration/`, `agents/saved_runs/`, `agents/results/`, `agents/mcp/`, `app/`, `CLAUDE.md`, `docs/HANDOFF.md`, the tickets or the board.
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 483085
 ---
 

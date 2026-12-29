@@ -1,13 +1,22 @@
 ---
 id: TLS-059
 team: tools
+owner_team: engineering
 title: `go(to="TerraCave_End")` still loops from Route 118 (TLS-044 did not hold)
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 4
 found_by: tools lead
 evidence: 13 "round in a loop" replies for TerraCave in 4 r2x54 games, 11 after the tool batches arrived; bug-average-0-r2x54 session 19 (play time 8:13), from Route118 (9, 7); stops.log
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 28752
 ---
 

@@ -1,13 +1,22 @@
 ---
 id: UI-024
 team: ui
+owner_team: art
 title: Town map: no key to its marks, and only the place under the cursor is named
-status: dropped
+status: rejected
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 11
 found_by: ui-lead
 evidence: reports of r2x54, 'Screens and menus' (dragon-2, electric-0, fairy-1, flying-2, ghost-1, grass-0, grass-1, ground-0)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 168518
 ---
 

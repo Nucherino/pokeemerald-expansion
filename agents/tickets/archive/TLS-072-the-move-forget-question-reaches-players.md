@@ -1,13 +1,22 @@
 ---
 id: TLS-072
 team: tools
+owner_team: engineering
 title: The move-forget question reaches players as text only, with no way to see which move goes
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 23
 found_by: tools-lead
 evidence: passed on by another lead in round 3 (23 games); not checked by the tools lead; dragon or water players' 'no clear confirm step' reports
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 31584
 ---
 

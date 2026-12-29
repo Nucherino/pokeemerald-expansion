@@ -1,13 +1,22 @@
 ---
 id: SPR-001
 team: sprites
+owner_team: art
 title: A cooler look for the team's sprites: three samples, the owner picks
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 1
 found_by: the orchestrator
 evidence: the morning report's sheet of the three looks
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 462905
 ---
 

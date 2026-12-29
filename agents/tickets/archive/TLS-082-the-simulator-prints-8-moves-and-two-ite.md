@@ -1,13 +1,22 @@
 ---
 id: TLS-082
 team: tools
+owner_team: engineering
 title: The simulator prints 8 moves and two items as numbers: its name maps miss constants given by another's name
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 1
 found_by: coder, Dec 27 (TLS-075)
 evidence: agents/sim/sim.py and boss_teams.py read names without aliases, as the players' tools did before TLS-075
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 38607
 ---
 

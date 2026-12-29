@@ -1,13 +1,22 @@
 ---
 id: TLS-077
 team: tools
+owner_team: engineering
 title: Beside Maxie in the Magma Hideout, `heal` and `go` to a Pokemon Center say Maxie blocks the way
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 68
 found_by: tools-lead
 evidence: r4 (126 games), see What and below
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 158949
 ---
 

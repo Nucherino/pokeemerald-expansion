@@ -1,13 +1,22 @@
 ---
 id: TLS-020
 team: tools
+owner_team: engineering
 title: Boulders: go says Strength is needed when the player has it
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 6
 found_by: players, night 1 (18 fresh games), second half
 evidence: agents/mcp/play/walking.py:351; travel.py:405-437; notes of poison, bug, ice, fairy (Victory Road B1F), normal (Seafloor Cavern)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 110238
 ---
 

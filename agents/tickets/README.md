@@ -1,52 +1,116 @@
 # Tickets
 
-What the teams found, one small file each. This folder holds the tickets still to do; those done or dropped are in
-`archive/`. [`BOARD.md`](BOARD.md) lists them all by status.
+What the teams found, one small file each. Tickets still to do are in `open/`; those complete or rejected are in
+`archive/`. [`BOARD.md`](BOARD.md) lists them all by state.
 
 ```
-python3 agents/tickets/ticket.py new ui "The clock overlaps the money" --seen 3
-python3 agents/tickets/ticket.py set UI-009 status approved
+python3 agents/tickets/ticket.py new ui "The clock overlaps the money" --seen 3 --priority high
+python3 agents/tickets/ticket.py propose agents/tickets/proposals/r6-balance.md
+python3 agents/tickets/ticket.py set UI-009 paths "app/src/monotype/ui/"
+python3 agents/tickets/ticket.py yes BAL-041 2026-12-30 "Yes, lower Nosepass by two levels."
+python3 agents/tickets/ticket.py move UI-009 approved
+python3 agents/tickets/ticket.py log UI-009 "built: the clock moved two tiles left; make check passes" --by coder-1
+python3 agents/tickets/ticket.py check
 python3 agents/tickets/ticket.py board
 ```
 
-Only the orchestrator runs `ticket.py`, and only in the main checkout: every call rewrites the board and gives out
-the next number, and copies would collide. A team lead proposes its tickets in its report, in the form its role file
-gives, and the orchestrator files them. A coder gives its log line in its report.
+Only the orchestrator runs the words that write, and only in the main checkout: the tool gives out the numbers.
+It refuses to write in a linked worktree (a coder's, a reviewer's) and holds a lock while it writes, so two calls
+cannot give out one number. `check` changes nothing and runs anywhere. The tool cannot see a second clone of the
+repository; there the rule is what holds. A team lead proposes tickets in a proposals file (below), a coder gives
+its log line in its report, and the orchestrator files both.
 
 ## A ticket
 
 | Field | Meaning |
 |---|---|
-| `id`, `team` | `BAL` balance, `BUG` bugs, `UI`, `TXT` text, `ANI` animation, `SPR` sprites, `DOC` docs, `TLS` tools, `REL` release |
-| `status` | see below |
-| `needs_owner` | `yes`: not built before the owner says so (balance, story, wild lists, new art, redesigns, anything public or that costs tokens) |
+| `id`, `team` | the lens that found it and the id's prefix: `BAL` balance, `BUG` bugs, `UI`, `TXT` text, `ANI` animation, `SPR` sprites, `DOC` docs, `TLS` tools, `REL` release |
+| `owner_team` | who owns it: `balance`, `player-experience`, `art`, `engineering`, or a specialist, `documentation` or `qa`. Filled from the lens (bugs and tools to engineering; ui, animation and sprites to art; text to player-experience; docs to documentation; release to qa); `set` changes it |
+| `status`, `resume` | the state (below). `resume` is the state a blocked or deferred ticket goes back to, `-` otherwise |
+| `priority` | `blocker`, `high`, `normal`, `low` |
+| `needs_owner`, `owner_yes` | `yes`: not built before the owner says so (balance, story, wild lists, new art, redesigns, anything public or that costs tokens). `owner_yes` is the day of that yes and the owner's words, written by `yes`; a ticket that needs one does not become `approved` without it |
 | `size` | `small` (one place), `normal`, `hard` (crosses systems: goes to the senior coder) |
 | `seen` | how many games or checks showed it. A repeat raises this; it does not get a new ticket |
 | `found_by`, `evidence` | who, and a file, line, picture or table row that shows it |
-| `tokens` | what its agents cost (builder, reviewer, fixer; the orchestrator's own work on a ticket is not in an agent's record, so not in the number), as the allowance counts tokens (input 1, cache write 1.25, cache read 0.1, output 5); the orchestrator reads it from the agents' records with `agents/orchestrator/agent_cost.py`. Tickets from before Dec 29 hold a coder's own number or none |
+| `depends_on` | tickets that must be complete before this one is built |
+| `paths` | what the builder may change. Two tickets with a path in common are never built at once: the tool refuses the second |
+| `assignee`, `reviewer` | who builds it and who reviews it: seats, never people's names (`orchestrator`, `coder-2`, `code-reviewer`). The tool refuses one name in both. What makes it true is that the orchestrator starts two different agents |
+| `tests` | the checks the change needs ([`docs/WORKFLOWS.md`](../../docs/WORKFLOWS.md), "Which checks for which change") |
+| `tokens` | what its agents cost (builder, reviewer, fixer; the orchestrator's own work is not in an agent's record, so not in the number), as the allowance counts tokens (input 1, cache write 1.25, cache read 0.1, output 5); read from the agents' records with `agents/orchestrator/agent_cost.py` |
 
-Below the fields: **What** (what a player sees, or what is wrong), **Proposed change** (the smallest one), **Log** (one
-line per step: who did what, which checks ran). Before it is built, the orchestrator adds
-**Accepted when** (what must be true, and which checks must pass) and **Paths** (what the coder may change): two
-tickets are built at once only when their paths do not overlap.
+`-` in a field means nothing yet. `unknown` means it was never recorded: only a ticket carried over from the old
+form may say so (below), and `unknown` never satisfies a move.
 
-## Statuses
+Below the fields: **What** (what a player sees, or what is wrong), **Expected outcome** (what should be true
+instead), **Proposed change** (the smallest one), **Accepted when** (what must be true, and which checks must
+pass), **Decided** (what became of it and why: the tool writes it when a ticket is closed), **Log** (one line a
+step: who did what, which checks ran; the tool adds a line for every move and every field it sets).
 
-| Status | Means | Who moves it on |
-|---|---|---|
-| `open` | filed, not yet decided | the orchestrator: checks it is real and new, then approves it, or asks the owner if `needs_owner` |
-| `approved` | may be built | the orchestrator, when it gives it to a coder |
-| `building` | a coder is on it | the orchestrator, when the coder reports that its checks pass |
-| `review` | built, waiting for the orchestrator | the orchestrator: reviews, runs the batch's checks, merges |
-| `done` | merged into `dev`, documents updated. `dev` reaches `master` in batches; `docs/HANDOFF.md` says which tickets are not there yet | |
-| `dropped` | not a fault, a duplicate, or the owner said no. The Log says which | |
+## States
 
-`ticket.py` moves a ticket into `archive/` when it becomes `done` or `dropped`, and back out if it is reopened. Do not
-move the files by hand.
+| State | Means | Moves on to | What that move needs |
+|---|---|---|---|
+| `discovered` | filed, not yet looked at | `analyzed` | |
+| `analyzed` | real, new, and understood | `proposed` | something under What |
+| `proposed` | a change is proposed | `approved` | something under Accepted when; the owner's dated yes if `needs_owner` |
+| `approved` | may be built | `implementing` | a builder and paths; what it depends on is complete; no ticket being built shares a path |
+| `implementing` | one builder is on it | `testing`, or back to `approved` | its tests named |
+| `testing` | built; its checks are run | `review`, or back to `implementing` | a reviewer who is not the builder |
+| `review` | waits for the reviewer and the orchestrator | `complete`, or back to `implementing` | the reviewer named, not the builder; why (`--why`) |
+| `complete` | merged into `dev`, documents updated | | |
+| `rejected` | not a fault, a duplicate, or the owner said no | | from any state before `testing`, or from `review`; why |
+| `blocked`, `deferred` | set aside: something else must happen first, or not now | back to the state it was in, or `rejected` | why |
+
+Any other move is refused, and a refused call changes nothing. A closed ticket is reopened with
+`move ID discovered --why ...`; its text only ever gains lines (`tests/evidence_check.py`). The tool moves the
+files between `open/` and `archive/`: do not move them by hand. `dev` reaches `master` in batches;
+`docs/HANDOFF.md` says which tickets are not there yet.
+
+## A proposals file
+
+A team lead ends its report with its proposals in this form; the orchestrator saves them under
+`agents/tickets/proposals/` and runs `ticket.py propose FILE`. Every proposal becomes a ticket in state `proposed`,
+numbered by the tool, or the whole file is refused with the reason and nothing is filed. A proposal never names a
+number, a state, a builder or a reviewer. A fault that already has a ticket is not proposed again: the lead names
+the ticket and the orchestrator raises its `seen`.
+
+```
+# The balance lead, round 6
+
+## Roxanne's Nosepass walls a Fire team for twelve turns
+team: balance
+priority: high
+size: normal
+seen: 4
+needs_owner: yes
+evidence: agents/results/rounds/6/digest.md, table 2
+paths: app/src/monotype/data/bosses.h
+
+### What
+Four of six Fire games needed more than twelve turns against Nosepass.
+
+### Expected outcome
+The fight is decided within eight turns either way.
+
+### Accepted when
+The simulator's table for the fight moves into the band, and the unit tests pass.
+```
+
+`team`, `evidence`, **What** and **Expected outcome** are required. The other lines (`owner_team`, `priority`,
+`size`, `seen`, `needs_owner`, `paths`, `depends_on`, `tests`) and the sections **Proposed change** and **Accepted
+when** may be left out.
+
+## The tickets from before Dec 29, 2026
+
+Until then a ticket had ten fields and six states. [`migrate.py`](migrate.py) carried all 274 over and says how;
+[`migration.tsv`](migration.tsv) lists each with its old status and its new state (open to discovered, building to
+implementing, done to complete, dropped to rejected). Their text was not touched and no value was guessed: what the
+old form never recorded (priority, dependencies, builder, reviewer, tests, the day of the owner's yes) reads
+`unknown`. A ticket's Log often says what the field does not.
 
 ## Rules
 
-1. Search before filing, `archive/` too: a dropped ticket says why it was dropped. One fault, one ticket.
+1. Search before filing, `archive/` too: a rejected ticket says why. One fault, one ticket.
 2. A ticket must be clear to someone who has not played today: say where, what was expected and what happened.
 3. No names, addresses, ids or raw logs in a ticket: the repository is public.
 4. Things that are the base game's own go in [`../teams/known_not_faults.md`](../teams/known_not_faults.md), not on the board.

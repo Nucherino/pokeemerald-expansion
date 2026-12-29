@@ -1,13 +1,22 @@
 ---
 id: ANI-029
 team: animation
+owner_team: art
 title: Spark: a tackle that is one tiny star
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: small
 seen: 18
 found_by: animation-lead
 evidence: uv run tests/play/anim_sheet.py "Spark" (pictures kept outside the repository)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

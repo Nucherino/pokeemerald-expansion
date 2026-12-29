@@ -1,13 +1,22 @@
 ---
 id: TLS-085
 team: tools
+owner_team: engineering
 title: go says 'No way' from Jagged Pass to the Magma Hideout (21 games of round 4)
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 1
 found_by: coder, Dec 28 (TLS-077)
 evidence: r4 replies: 'No way' from Jagged Pass to the hideout in 21 games; stale cached entrance tiles are one possible cause (an earlier part of check_play left Jagged Pass tiles cached and broke check_hideout until the check was fixed); not examined
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 258282
 ---
 

@@ -1,13 +1,22 @@
 ---
 id: TXT-016
 team: text
+owner_team: player-experience
 title: Next Step does not say where the HARBOR is
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 12
 found_by: text lead
 evidence: 9 games asked at Badge 6 (5 in round 1); mentor.c, !FLAG_MET_TEAM_AQUA_HARBOR; app/data/maps/SlateportCity/map.json warps to SLATEPORT_CITY_HARBOR (28,12), (40,7)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 32520
 ---
 

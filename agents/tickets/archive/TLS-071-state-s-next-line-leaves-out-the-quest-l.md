@@ -1,13 +1,22 @@
 ---
 id: TLS-071
 team: tools
+owner_team: engineering
 title: `state`'s Next line leaves out the quest log's where-it-stands and 'WATTSON has the key' sentences
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 14
 found_by: tools-lead
 evidence: passed on by another lead in round 3 (14 games); story.py next_step; not checked by the tools lead
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 196232
 ---
 

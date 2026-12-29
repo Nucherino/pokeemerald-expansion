@@ -1,13 +1,22 @@
 ---
 id: TLS-098
 team: tools
+owner_team: engineering
 title: A refused run folder has a time limit and a failure state; no job retries without end
 status: review
+resume: -
+priority: high
 needs_owner: no
+owner_yes: 2026-12-29: Make sure the run-folder lock system has a defined timeout and failure state. A conflicting job must not retry indefinitely.
 size: normal
 seen: 1
 found_by: the owner
 evidence: the owner's instructions after the phase 1 report (Dec 29); agents/results/architecture-audit.md, sections 11, 13, 15
+depends_on: -
+paths: `agents/mcp/mcp_server.py`, `tests/tools_check.py`, `tests/play/check_server.py`, `docs/WORKFLOWS.md`, `agents/README.md`
+assignee: orchestrator
+reviewer: code-reviewer
+tests: tests/tools_check.py (RefusedStart); tests/play/check_server.py with a real emulator
 tokens: 0
 ---
 
@@ -32,3 +41,9 @@ The refusal itself gets the limit, in `agents/mcp/mcp_server.py`, which is not h
 - Dec 29, orchestrator: fixed: the count is kept beside the folder (a job started again goes on counting; a name that is given up is refused at once to every process while the folder is in use); the lock file names its holder and since when, and the failure line carries both; `RunFolderGivenUp` is a `SystemExit` with code 75, so a script ends with it and a worker's thread ends with the reason on stderr; a refusal older than ten minutes is forgotten; the holder's own next start does not end the others' count. The documents now say what the simulator does (one refused worker ends, the others fight its share; MISSING only when all are refused; the summary is still written). Nine tests in `tests/tools_check.py`, one with four threads; `tests/play/check_server.py` has a new case with a real emulator and two servers (the third refusal gives up, the fourth is at once, one failure line, the server goes on) and passes. Not limited, and said so: how often someone starts a process that asks once. The commit message of the first version says more than is true about the simulator; this log corrects it.
 - Dec 29, reviewer (second look): accept with fixes. Closed: the false sentence, the exit code, the holder and since when, the count on disk, forgetting. Should fix: eight jobs refused at the same moment lost count (the record was read and written without a lock, tried four times: it ended at one try each time); the documents said a script ends with code 75 where that holds only once the name is given up; a count that cannot be written raised an error the simulator's loop would catch without end; when the only job refused was the holder itself its count outlived its own next start; a damaged record raised an error.
 - Dec 29, orchestrator: fixed: the count is read and written under a lock of its own and replaced whole; a damaged or missing record is a new count; a count that cannot be written is given up at the first refusal; the count ends on a successful start unless the starter is the holder that other jobs were refused by; the document says when code 75 comes. Four more tests (eleven in all; eight threads refused at once count to eight with one failure line). `tests/play/check_server.py` passes with a real emulator.
+- 2026-12-29, the orchestrator: the owner's yes of 2026-12-29 recorded: "Make sure the run-folder lock system has a defined timeout and failure state. A conflicting job must not retry indefinitely."
+- 2026-12-29, the orchestrator: priority set to 'high' (it was 'unknown').
+- 2026-12-29, the orchestrator: assignee set to 'orchestrator' (it was 'unknown').
+- 2026-12-29, the orchestrator: reviewer set to 'code-reviewer' (it was 'unknown').
+- 2026-12-29, the orchestrator: tests set to 'tests/tools_check.py (RefusedStart); tests/play/check_server.py with a real emulator' (it was 'unknown').
+- 2026-12-29, the orchestrator: depends_on set to '-' (it was 'unknown').

@@ -1,13 +1,22 @@
 ---
 id: TLS-057
 team: tools
+owner_team: engineering
 title: `catch` throws Balls at a wild Pokémon still over half HP instead of stopping first
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 48
 found_by: tools lead
 evidence: 366 catch calls in r2x54 ended with "Not weakened" and no catch, 785 Balls thrown, all 48 games (19% of 1914 catch calls); wild.py catch; TLS-029 Log "Open"
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 28752
 ---
 

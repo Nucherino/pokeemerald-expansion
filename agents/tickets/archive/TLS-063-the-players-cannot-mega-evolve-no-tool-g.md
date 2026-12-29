@@ -1,13 +1,22 @@
 ---
 id: TLS-063
 team: tools
+owner_team: engineering
 title: The players cannot Mega Evolve: no tool gives a Mega Stone to hold or picks Mega in battle
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 51
 found_by: orchestrator
 evidence: agents/mcp/play/battles.py (no Mega among battle's actions), agents/mcp/play/team.py (use_item does not give an item to hold), journals of the r2x54 games (37 name the Mega Ring, none a Mega of their own)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 327419
 ---
 

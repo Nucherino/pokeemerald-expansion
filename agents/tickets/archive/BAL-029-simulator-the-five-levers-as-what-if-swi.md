@@ -1,13 +1,22 @@
 ---
 id: BAL-029
 team: balance
+owner_team: balance
 title: Simulator: the five levers as what-if switches of a controlled fight, and named profiles
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: hard
 seen: 1
 found_by: orchestrator
 evidence: the owner's calibration brief, Dec 28 (levers, sensitivity, profiles); first controlled pass: advice moves a neutral team 5 points where the bands ask for 25
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 417363
 ---
 

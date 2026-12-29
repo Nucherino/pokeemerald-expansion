@@ -1,13 +1,22 @@
 ---
 id: TLS-054
 team: tools
+owner_team: engineering
 title: `go` to the three sealed ruins says "going round in a loop" instead of that they are shut
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 42
 found_by: tools lead
 evidence: "round in a loop" for Desert Ruins, Island Cave or Ancient Tomb: 231 replies in r2x54 (none tried in all54); 135 of 345 help requests, 42 games; about 2975 calls and 8.8 million weighted tokens in 44 games around them; no game got in; maps.py SHUT; fighting-average-2-r2x54 session 22
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 28752
 ---
 

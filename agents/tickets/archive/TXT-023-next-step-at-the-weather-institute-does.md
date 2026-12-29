@@ -1,13 +1,22 @@
 ---
 id: TXT-023
 team: text
+owner_team: player-experience
 title: Next Step at the Weather Institute does not say Team Aqua's boss is upstairs
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 3
 found_by: text-lead
 evidence: r3x54: 3 games asked (flying-average-2, ground-average-1, ground-average-2); app/src/monotype/mentor.c 'TEAM AQUA has taken over the WEATHER INSTITUTE'
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

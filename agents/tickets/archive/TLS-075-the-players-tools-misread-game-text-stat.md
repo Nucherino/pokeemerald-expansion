@@ -1,13 +1,22 @@
 ---
 id: TLS-075
 team: tools
+owner_team: engineering
 title: The players' tools misread game text: stat padding, POKéBLOCK, ORANGE MAIL
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 11
 found_by: the orchestrator
 evidence: none
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 110000
 ---
 

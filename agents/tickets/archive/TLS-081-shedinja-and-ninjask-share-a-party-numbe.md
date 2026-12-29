@@ -1,13 +1,22 @@
 ---
 id: TLS-081
 team: tools
+owner_team: engineering
 title: Shedinja and Ninjask share a party number, so switching and the PC pick the wrong Pokemon
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 1
 found_by: tools-lead
 evidence: r4 (126 games), see What and below
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 80000
 ---
 

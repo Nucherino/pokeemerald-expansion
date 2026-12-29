@@ -1,13 +1,22 @@
 ---
 id: TXT-024
 team: text
+owner_team: player-experience
 title: Bosses speak in the fight, and every Leader, the rival and the villains' bosses get the VS screen
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: hard
 seen: 17
 found_by: the ideas pass after round 3
 evidence: the three-round report, Ideas
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 197875
 ---
 

@@ -1,13 +1,22 @@
 ---
 id: TLS-014
 team: tools
+owner_team: engineering
 title: The PC's choice box is reported as '1. EXIT' only
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 1
 found_by: players, night 1 (18 fresh games)
 evidence: agents/mcp/play/pokemon.py:183-200 (choices); app/src/script_menu.c:751 (CreatePCMultichoice draws its own lines); note of fairy (bug-10)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 217721
 ---
 

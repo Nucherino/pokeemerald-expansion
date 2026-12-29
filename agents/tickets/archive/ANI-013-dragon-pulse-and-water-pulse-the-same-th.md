@@ -1,13 +1,22 @@
 ---
 id: ANI-013
 team: animation
+owner_team: art
 title: Dragon Pulse and Water Pulse: the same thin rings, no hit at the end
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 40
 found_by: animation lead
 evidence: moves_all54.md: Dragon Pulse 94 uses in 9 games, Water Pulse 95 in 12; sheet: uv run tests/play/anim_sheet.py "Dragon Pulse" "Water Pulse"
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 362470
 ---
 

@@ -1,13 +1,22 @@
 ---
 id: TLS-046
 team: tools
+owner_team: engineering
 title: Names the tools print or point to are unknown to `go`, and `todo` is named but hidden
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 47
 found_by: tools lead
 evidence: "Nothing is called ..." 140 times in 47 runs (Team Aqua 14, WALLY_VR_1 12, MagmaHideout_B1F 11, Team Magma 8, mentor 7, Captain Stern 7, SkyPillar_6F 6, Lavaridge City 10, MAY_EVER_GRANDE 4); 41 calls to the hidden `todo` in 29 runs; travel.py find() error text; playthrough.py HIDDEN
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

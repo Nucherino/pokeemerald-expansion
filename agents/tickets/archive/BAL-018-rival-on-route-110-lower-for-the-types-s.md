@@ -1,13 +1,22 @@
 ---
 id: BAL-018
 team: balance
+owner_team: balance
 title: Rival on Route 110: lower for the types she walls (Normal, Fighting, Ghost, Grass)
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: small
 seen: 1
 found_by: orchestrator, round 4
 evidence: agents/results/bosses_r4.csv: first tries Normal 0/7, Fighting 1/7, Ghost 2/6, Grass 2/7
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 120000
 ---
 

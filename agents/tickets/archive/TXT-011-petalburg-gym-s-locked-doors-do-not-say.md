@@ -1,13 +1,22 @@
 ---
 id: TXT-011
 team: text
+owner_team: player-experience
 title: Petalburg Gym's locked doors do not say what opens them
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 18
 found_by: text lead
 evidence: 18 games; PetalburgCity_Gym/scripts.inc:770-773 and 1520-1522
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

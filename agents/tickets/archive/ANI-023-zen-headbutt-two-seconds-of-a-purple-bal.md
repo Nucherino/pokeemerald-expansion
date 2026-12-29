@@ -1,13 +1,22 @@
 ---
 id: ANI-023
 team: animation
+owner_team: art
 title: Zen Headbutt: two seconds of a purple ball sitting on the user
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 19
 found_by: animation-lead
 evidence: moves_all54.md: Zen Headbutt 49 in 6 games; moves_r2x54.md: 57 in 7; sheet: uv run tests/play/anim_sheet.py "Zen Headbutt"
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 25135
 ---
 

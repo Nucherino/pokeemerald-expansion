@@ -1,13 +1,22 @@
 ---
 id: TLS-010
 team: tools
+owner_team: engineering
 title: go loops at the Mt. Chimney cable car station
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 3
 found_by: players, night 1 (18 fresh games)
 evidence: agents/mcp/play/maps.py:64-66 (RIDES); notes of normal, fighting, dragon (steel also found the ride confusing)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 215206
 ---
 

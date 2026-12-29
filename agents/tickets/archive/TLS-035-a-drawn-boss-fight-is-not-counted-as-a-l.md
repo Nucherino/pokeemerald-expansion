@@ -1,13 +1,22 @@
 ---
 id: TLS-035
 team: tools
+owner_team: engineering
 title: A drawn boss fight is not counted as a loss in the run's books
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 1
 found_by: coder of TLS-026
 evidence: agents/mcp/play/books.py (losses, journal, five-loss rule); catch says 'NOT caught, drew'
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 155741
 ---
 

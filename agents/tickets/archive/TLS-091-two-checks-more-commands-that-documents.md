@@ -1,13 +1,22 @@
 ---
 id: TLS-091
 team: tools
+owner_team: engineering
 title: Two checks more: commands that documents name exist; stored evidence and the simulator's hashed files are unchanged
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 1
 found_by: orchestrator, Dec 29 (the owner's directive, immediate fixes 8 to 10)
 evidence: agents/results/architecture-audit.md, sections 11 and 12
+depends_on: unknown
+paths: `tests/docs_check.py`, `tests/evidence_check.py`, `tests/tools_check.py`, `tests/README.md`, `docs/WORKFLOWS.md`, `docs/README.md`, `docs/DESIGN.md`, `docs/STORY.md`, `agents/sim/README.md`, `agents/sim/tests/`, `agents/sim/calibration/tests/test_tuning_guard.py` (the move only), `agents/players/README.md`, `app/README.md`. If your change makes a sentence untrue in a file outside these paths, do not edit that file: name the file and the sentence in your report, and the orchestrator puts it right after the merge. Never touch `agents/sim/sim.py`, `agents/sim/real_teams.py`, anything under `agents/sim/calibration/` but the one move TLS-091 names, `agents/saved_runs/`, `agents/results/`, `agents/mcp/harness.lua`, `agents/mcp/saves/`, `app/`, `CLAUDE.md`, `docs/HANDOFF.md`, the tickets or the board.
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 1077554
 ---
 

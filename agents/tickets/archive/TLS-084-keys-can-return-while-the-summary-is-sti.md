@@ -1,13 +1,22 @@
 ---
 id: TLS-084
 team: tools
+owner_team: engineering
 title: keys can return while the summary is still fading in, so the next press is lost
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 1
 found_by: coder, Dec 28 (UI-029)
 evidence: ghost-average-1-r4f: the tester's RIGHT after opening the summary was lost, which is why its picture shows the INFO page
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 158949
 ---
 

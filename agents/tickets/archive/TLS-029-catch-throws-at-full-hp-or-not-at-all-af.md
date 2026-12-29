@@ -1,13 +1,22 @@
 ---
 id: TLS-029
 team: tools
+owner_team: engineering
 title: `catch` throws at full HP, or not at all after a knock-out, without saying why it did not weaken
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 8
 found_by: players, round all54 (first pass)
 evidence: agents/mcp/play/wild.py catch (the `safe` and `me['level'] < foe['level'] + 12` conditions); ground-average-2, grass-average-1, water-average-1, ghost-average-2, fairy-average-2, psychic-average-1, electric-average-1, dark-average-2
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 179484
 ---
 

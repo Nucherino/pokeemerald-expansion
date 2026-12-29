@@ -1,13 +1,22 @@
 ---
 id: TXT-018
 team: text
+owner_team: player-experience
 title: Seafloor Cavern: Next Step does not say to surface by the sunken submarine
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 29
 found_by: text lead
 evidence: 10 games asked in the underwater pocket and 6 in the rooms at Badge 7; mentor.c, !FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 32520
 ---
 

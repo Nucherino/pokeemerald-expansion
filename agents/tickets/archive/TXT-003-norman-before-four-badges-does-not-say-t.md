@@ -1,13 +1,22 @@
 ---
 id: TXT-003
 team: text
+owner_team: player-experience
 title: Norman before four Badges does not say to come back with four
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: small
 seen: 4
 found_by: players, night 1 (18 fresh games)
 evidence: app/data/maps/PetalburgCity_Gym/scripts.inc:306-316 and 1260-1264; app/src/monotype/data/boss_text.h:237 (LINE_NORMAN_WAIT); notes of grass, psychic, rock, fighting
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 68722
 ---
 

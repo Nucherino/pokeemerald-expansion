@@ -1,13 +1,22 @@
 ---
 id: TLS-079
 team: tools
+owner_team: engineering
 title: `catch` answers 'NOT caught' after a catch that worked, when another battle follows at once
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 11
 found_by: tools-lead
 evidence: r4 (126 games), see What and below
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 131648
 ---
 

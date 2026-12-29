@@ -1,13 +1,22 @@
 ---
 id: ANI-016
 team: animation
+owner_team: art
 title: Moonblast: the screen is blank pale blue for 40 frames over the hit
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 10
 found_by: animation lead
 evidence: moves_all54.md: 65 uses in 10 games; sheet frames 236-272; sheet: uv run tests/play/anim_sheet.py Moonblast
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 150648
 ---
 

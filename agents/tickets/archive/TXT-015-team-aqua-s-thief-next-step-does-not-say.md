@@ -1,13 +1,22 @@
 ---
 id: TXT-015
 team: text
+owner_team: player-experience
 title: TEAM AQUA's thief: Next Step does not say he is inside Rusturf Tunnel
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 15
 found_by: text lead
 evidence: 12 games asked at Badge 1 (6 in round 1); app/src/monotype/mentor.c, badges == 1 && FLAG_DEVON_GOODS_STOLEN
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 32520
 ---
 

@@ -1058,6 +1058,15 @@ class Evidence(Folder):
         code, said = self.check()
         self.assertEqual(code, 0, said)
 
+    def test_reopened_ticket_in_the_open_folder(self) -> None:
+        (self.repo / self.TICKET).unlink()  # since the migration of Dec 29 a reopened ticket is in open/
+        reopened = self.repo / self.TICKET.replace("archive/", "open/")
+        write(reopened, "---\nstatus: discovered\n---\n## What\nit broke\n\n## Decided\nreopened\n\n## Log\n- fixed\n- reopened\n")
+        code, said = self.check()
+        self.assertEqual(code, 0, said)
+        write(reopened, "---\nstatus: discovered\n---\n## What\nit broke\n\n## Log\n- reopened\n")
+        self.found(f"text taken out or altered: {self.TICKET}")
+
     def test_shortened_ticket(self) -> None:
         write(self.repo / self.TICKET, "---\nstatus: done\n---\n## What\nit broke\n\n## Log\n")
         self.found(f"text taken out or altered: {self.TICKET}")

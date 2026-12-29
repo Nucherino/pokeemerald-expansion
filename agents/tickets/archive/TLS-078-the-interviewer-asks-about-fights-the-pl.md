@@ -1,13 +1,22 @@
 ---
 id: TLS-078
 team: tools
+owner_team: engineering
 title: The interviewer asks about fights the player never saw: a quarter of the answers are 'I cannot say'
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 121
 found_by: tools-lead
 evidence: r4 (126 games), see What and below
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 102000
 ---
 

@@ -1,13 +1,22 @@
 ---
 id: SPR-005
 team: sprites
+owner_team: art
 title: Alternatives for the looks of Abomasnow, Cyclizar, Goodra, Granbull
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 3
 found_by: sprites lead
 evidence: album54/ice/back-01 #6, dragon/back-01 #2, dragon/back-01 #6, fairy/back-01 #5
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

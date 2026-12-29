@@ -1,13 +1,22 @@
 ---
 id: SPR-002
 team: sprites
+owner_team: art
 title: Richer colours for every Pokemon by one rule (the owner's pick B)
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 1
 found_by: owner
 evidence: the owner picked looks A and B of SPR-001 in the night report
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 572851
 ---
 

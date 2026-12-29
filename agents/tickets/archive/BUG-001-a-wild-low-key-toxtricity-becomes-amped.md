@@ -1,13 +1,22 @@
 ---
 id: BUG-001
 team: bugs
+owner_team: engineering
 title: A wild Low Key Toxtricity becomes Amped once caught
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 1
 found_by: players, third fleet
 evidence: the players' reports of Dec 24 (agents/results/agent_reports.md)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 116088
 ---
 

@@ -1,13 +1,22 @@
 ---
 id: TXT-027
 team: text
+owner_team: player-experience
 title: Maxie's 'An error.' battle line reads like an error message
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: small
 seen: 3
 found_by: the orchestrator
 evidence: none
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 20000
 ---
 

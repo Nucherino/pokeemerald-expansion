@@ -1,13 +1,22 @@
 ---
 id: TLS-009
 team: tools
+owner_team: engineering
 title: go: a blocked road does not say who or what is in the way
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 9
 found_by: players, night 1 (18 fresh games)
 evidence: agents/mcp/play/travel.py:193-204 (the loop message); notes of normal, psychic, ghost, fairy, flying, rock
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 299115
 ---
 

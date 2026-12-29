@@ -1,13 +1,22 @@
 ---
 id: BAL-026
 team: balance
+owner_team: balance
 title: Simulator: every boss by level against the ace and by full, partial or no advice
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: hard
 seen: 1
 found_by: orchestrator
 evidence: the owner's calibration brief, Dec 28; agents/sim/calibration/targets.json
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 417473
 ---
 

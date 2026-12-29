@@ -1,13 +1,22 @@
 ---
 id: TLS-033
 team: tools
+owner_team: engineering
 title: `go`/`interact` cannot reach a trainer who walks a route (Magma Hideout)
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 1
 found_by: players, round all54 (first pass)
 evidence: grass-average-2 report; MagmaHideout_2F_1R/map.json Grunt5 (MOVEMENT_TYPE_WALK_SEQUENCE_DOWN_RIGHT_UP_LEFT, sight 3)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

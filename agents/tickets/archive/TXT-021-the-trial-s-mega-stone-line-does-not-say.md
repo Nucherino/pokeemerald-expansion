@@ -1,13 +1,22 @@
 ---
 id: TXT-021
 team: text
+owner_team: player-experience
 title: The trial's Mega Stone line does not say to hold the stone or how to Mega Evolve
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 17
 found_by: text-lead
 evidence: r3x54: 17 of the 50 games that got the Mega Ring never Mega Evolved; app/data/scripts/monotype_trials.inc Common_Text_TrialDone2
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 284606
 ---
 

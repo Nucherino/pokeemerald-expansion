@@ -1,13 +1,22 @@
 ---
 id: SPR-012
 team: sprites
+owner_team: art
 title: Alolan Dugtrio (Steel's) back picture is still two smooth yellow lumps
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: small
 seen: 5
 found_by: sprite-lead
 evidence: "round 4 album: steel/front-09.png #10, steel/front-12.png #1 (player's side); app/graphics/pokemon/dugtrio/alola/back.png; seen = 4 Steel and 1 Ground games whose Gym tables field DUGTRIO_ALOLA"
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 165000
 ---
 

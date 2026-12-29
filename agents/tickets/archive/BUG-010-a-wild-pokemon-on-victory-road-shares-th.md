@@ -1,13 +1,22 @@
 ---
 id: BUG-010
 team: bugs
+owner_team: engineering
 title: A wild Pokemon on Victory Road shares the player's tile and no battle starts
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 1
 found_by: bugs-lead
 evidence: grass-average-1-r2x54, VictoryRoad_B2F (35,18), play time 11:58; app/src/wild_encounter_ow.c:640 (TryTriggerOverworldWildEncounter)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 484281
 ---
 

@@ -1,13 +1,22 @@
 ---
 id: ANI-028
 team: animation
+owner_team: art
 title: Bug Buzz: the sound waves stay on the user and never reach the target
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 24
 found_by: animation-lead
 evidence: uv run tests/play/anim_sheet.py "Bug Buzz" (pictures kept outside the repository)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

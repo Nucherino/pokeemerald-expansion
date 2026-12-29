@@ -1,13 +1,22 @@
 ---
 id: TLS-018
 team: tools
+owner_team: engineering
 title: Switching in a double battle can loop on the party screen
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 4
 found_by: players, night 1 (18 fresh games), second half
 evidence: agents/mcp/play/battles.py:66-75 (no check that the Pokemon is already out); notes of fire (Cave of Origin), ghost (Victory Road), poison, steel (Space Center)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 328328
 ---
 

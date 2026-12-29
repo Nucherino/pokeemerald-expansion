@@ -1,13 +1,22 @@
 ---
 id: TXT-006
 team: text
+owner_team: player-experience
 title: The quest log does not say Magma shuts the road to Lavaridge
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 52
 found_by: text lead
 evidence: 52 games; Route 112 before Badge 4; app/src/monotype/mentor.c, badges == 3
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

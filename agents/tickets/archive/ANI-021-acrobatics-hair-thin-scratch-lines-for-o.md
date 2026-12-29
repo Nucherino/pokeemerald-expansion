@@ -1,13 +1,22 @@
 ---
 id: ANI-021
 team: animation
+owner_team: art
 title: Acrobatics: hair-thin scratch lines for over a second
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 20
 found_by: animation-lead
 evidence: moves_all54.md: Acrobatics 11 in 3 games; moves_r2x54.md: 105 in 11; sheet: uv run tests/play/anim_sheet.py "Acrobatics"
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 25135
 ---
 

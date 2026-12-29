@@ -1,13 +1,22 @@
 ---
 id: UI-014
 team: ui
+owner_team: art
 title: Pokedex list: the type counter does not say what it counts
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: small
 seen: 3
 found_by: players, night 1 (18 fresh games), second half
 evidence: notes of water, ghost, flying ('Water 12/155', 'Ghost 14/67' in the header)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 68722
 ---
 

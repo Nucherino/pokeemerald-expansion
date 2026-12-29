@@ -1,13 +1,22 @@
 ---
 id: ANI-024
 team: animation
+owner_team: art
 title: Mega Evolution: make your Mega a moment
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: hard
 seen: 34
 found_by: animation-lead
 evidence: sheets of Mega Venusaur and Mega Gardevoir, made with a scratch script, pictures kept outside the repository (a Mega Stone held, the Ring in the bag, START on the move list); seen = r3x54 games with a player's Mega
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 778782
 ---
 

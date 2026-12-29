@@ -1,13 +1,22 @@
 ---
 id: BAL-006
 team: balance
+owner_team: balance
 title: Roxanne and Brawly one level lower
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: small
 seen: 77
 found_by: the look after 18 finished games (Dec 24)
 evidence: agents/results/balance_all54.md, agents/results/bosses_all54.csv, agents/results/balance_r3x54.md
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 36637
 ---
 

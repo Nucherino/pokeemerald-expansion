@@ -1,13 +1,22 @@
 ---
 id: UI-018
 team: ui
+owner_team: art
 title: Bag: the other pockets are only tiny unlabelled icons
-status: dropped
+status: rejected
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 53
 found_by: ui lead
 evidence: agents/results/agent_reports.md 'Screens and menus' (bug-1, dragon-2, fighting-0, fire-0, ground-2, poison-2, psychic-1); screens.py bag-1.png to bag-5.png
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

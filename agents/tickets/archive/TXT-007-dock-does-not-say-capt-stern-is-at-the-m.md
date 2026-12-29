@@ -1,13 +1,22 @@
 ---
 id: TXT-007
 team: text
+owner_team: player-experience
 title: Dock does not say Capt. Stern is at the Museum
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 34
 found_by: text lead
 evidence: 34 games; Slateport; SlateportCity_SternsShipyard_1F/scripts.inc:73-91, mentor.c badges == 2
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

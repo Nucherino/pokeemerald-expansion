@@ -1,13 +1,22 @@
 ---
 id: BUG-009
 team: bugs
+owner_team: engineering
 title: After the Hall of Fame one save slot was damaged: 'The save file is corrupted'
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: hard
 seen: 1
 found_by: players, round all54 (first pass)
 evidence: fighting-average-0 (branch claude/all54-fighting): game.sav and states/bug-11.sav, flash sector 4 has sector 20's footer (id 5, counter 71) over old data; 1 of 4 finished games
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 196468
 ---
 

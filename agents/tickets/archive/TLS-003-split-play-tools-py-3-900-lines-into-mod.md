@@ -1,13 +1,22 @@
 ---
 id: TLS-003
 team: tools
+owner_team: engineering
 title: Split play_tools.py (3,900 lines) into modules by job
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: hard
 seen: 1
 found_by: the owner (Dec 24)
 evidence: agents/mcp/play_tools.py
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 307359
 ---
 

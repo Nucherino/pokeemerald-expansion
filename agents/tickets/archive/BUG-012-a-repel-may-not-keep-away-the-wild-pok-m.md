@@ -1,13 +1,22 @@
 ---
 id: BUG-012
 team: bugs
+owner_team: engineering
 title: A Repel may not keep away the wild Pokémon that walk about, when their level was raised to the team's
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 2
 found_by: the orchestrator, from the tools check
 evidence: tests/play/check_play.py check_long_text: with the Repel's steps set, a walking Lv35 Tyrunt met a Lv35 lead on Route 119 (twice on Dec 26)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 200000
 ---
 

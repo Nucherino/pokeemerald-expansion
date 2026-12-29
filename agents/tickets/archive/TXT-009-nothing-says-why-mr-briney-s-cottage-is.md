@@ -1,13 +1,22 @@
 ---
 id: TXT-009
 team: text
+owner_team: player-experience
 title: Nothing says why Mr. Briney's cottage is empty
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 20
 found_by: text lead
 evidence: 20 games; Route 104 before Badge 2; mentor.c badges == 1; RustboroCity/events.inc:40-44
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

@@ -1,13 +1,22 @@
 ---
 id: TLS-050
 team: tools
+owner_team: engineering
 title: Capt. Stern shows as "scientist 1: trainer GRUNT_MUSEUM_1" and the delivery scene's lines are dropped
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 15
 found_by: tools lead
 evidence: 15 runs saw the label (bug-0 1:38, dark-1 2:28, fairy-1 1:31); agents/mcp/play/maps.py Area.trainers takes the first trainerbattle in a script, and CaptStern's script fights the two grunts; agents/mcp/play/battles.py tell() keeps the last 3 quoted lines
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

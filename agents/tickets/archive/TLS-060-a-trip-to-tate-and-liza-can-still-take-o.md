@@ -1,13 +1,22 @@
 ---
 id: TLS-060
 team: tools
+owner_team: engineering
 title: A trip to Tate and Liza can still take over two minutes (TLS-038 left over)
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 13
 found_by: tools lead
 evidence: 32 go calls to TATE, TATE_AND_LIZA or LIZA passed 120 s after the 90 s deadline was in, 13 r2x54 games; all in MossdeepCity_Gym; travel.py, mossdeep() and the switch search
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 28752
 ---
 

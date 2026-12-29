@@ -1,13 +1,22 @@
 ---
 id: TLS-095
 team: tools
+owner_team: engineering
 title: The one command a session may run unasked takes any NAME=value and exports it, PATH included
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 1
 found_by: the reader of DOC-005, Dec 29 (read in the code, not tried)
 evidence: agents/players/fleet.sh lines 13 to 17; .claude/settings.json
+depends_on: unknown
+paths: `agents/players/fleet.sh`, `tests/tools_check.py`, `docs/WORKFLOWS.md` (only where it lists the fleet's settings). Never run `fleet.sh play` for real: it starts paid players. Never touch `agents/players/playthrough.py`, `keep.sh`, `interview.py`, `agents/sim/`, `agents/mcp/`, `agents/saved_runs/`, `agents/results/`, `app/`, `.claude/`, `CLAUDE.md`, `docs/HANDOFF.md`, the tickets or the board.
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 510766
 ---
 

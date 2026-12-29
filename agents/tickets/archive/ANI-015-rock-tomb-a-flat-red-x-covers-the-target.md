@@ -1,13 +1,22 @@
 ---
 id: ANI-015
 team: animation
+owner_team: art
 title: Rock Tomb: a flat red X covers the target for most of a second
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 69
 found_by: animation lead
 evidence: moves_all54.md: 103 uses in 22 games; sheet: uv run tests/play/anim_sheet.py "Rock Tomb"
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

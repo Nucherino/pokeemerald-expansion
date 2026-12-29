@@ -1,13 +1,22 @@
 ---
 id: TLS-019
 team: tools
+owner_team: engineering
 title: catch says 'No Balls left' when the bag holds Master Balls
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 2
 found_by: players, night 1 (18 fresh games), second half
 evidence: agents/mcp/play/wild.py:86 and 111; notes of fire (9:27) and rock (11:55, 11:08)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 110238
 ---
 

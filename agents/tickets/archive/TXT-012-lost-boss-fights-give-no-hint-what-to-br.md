@@ -1,13 +1,22 @@
 ---
 id: TXT-012
 team: text
+owner_team: player-experience
 title: Lost boss fights give no hint what to bring
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 61
 found_by: text lead
 evidence: 24 games; Gyms and rival; the 54 games' reviews ('repeated losses... no hint')
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 79000
 ---
 

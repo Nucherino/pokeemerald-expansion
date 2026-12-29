@@ -1,13 +1,22 @@
 ---
 id: UI-021
 team: ui
+owner_team: art
 title: Town map: nothing shows where to go next, and your own spot is easy to miss
-status: dropped
+status: rejected
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 15
 found_by: ui lead
 evidence: agents/results/agent_reports.md 'Screens and menus' (bug-1, dark-2, fairy-1, fighting-2, ice-1, normal-2); screens.py navmap (PokeNav full view)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

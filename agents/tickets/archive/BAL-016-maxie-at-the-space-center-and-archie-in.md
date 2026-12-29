@@ -1,13 +1,22 @@
 ---
 id: BAL-016
 team: balance
+owner_team: balance
 title: Maxie at the Space Center and Archie in the Seafloor Cavern are beaten every time by players 8 to 11 levels above them
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 50
 found_by: the ideas pass after round 3
 evidence: the three-round report, Ideas
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 36635
 ---
 

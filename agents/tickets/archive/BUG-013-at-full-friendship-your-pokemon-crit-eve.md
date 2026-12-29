@@ -1,13 +1,22 @@
 ---
 id: BUG-013
 team: bugs
+owner_team: engineering
 title: At full friendship your Pokemon crit every other hit, dodge and hang on at 1 HP
-status: dropped
+status: rejected
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: small
 seen: 2
 found_by: bug team lead, round 4
 evidence: agents/saved_runs/fairy-average-2-r4s/states/bug-11.sav (Clefable L47, friendship 255, Badge 6)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

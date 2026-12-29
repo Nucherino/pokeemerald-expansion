@@ -1,13 +1,22 @@
 ---
 id: TLS-015
 team: tools
+owner_team: engineering
 title: go cannot climb a muddy slope, so one storm cave is out of its reach
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 2
 found_by: players, night 1 (18 fresh games), second half
 evidence: agents/mcp/play/maps.py:202 (no step up MB_MUDDY_SLOPE); agents/mcp/play/story.py:127-129 and travel.py:55,182 (storm hints); notes of dragon (stuck 11:50-13:58) and of an earlier normal game
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 312258
 ---
 

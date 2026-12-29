@@ -1,13 +1,22 @@
 ---
 id: BAL-005
 team: balance
+owner_team: balance
 title: Exchange list: keep Bloodmoon Ursaluna and Eternal Floette?
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: small
 seen: 1
 found_by: the orchestrator
 evidence: docs/HANDOFF.md
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

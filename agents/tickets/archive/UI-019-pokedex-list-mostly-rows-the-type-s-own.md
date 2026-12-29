@@ -1,13 +1,22 @@
 ---
 id: UI-019
 team: ui
+owner_team: art
 title: Pokedex list: mostly '----------' rows, the type's own kinds are hard to find
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 20
 found_by: ui lead
 evidence: agents/results/agent_reports.md 'Screens and menus' (fairy-0, fairy-1, fighting-2, flying-0, steel-1); screens.py dex-list-1.png
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 362662
 ---
 

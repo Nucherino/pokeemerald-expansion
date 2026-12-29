@@ -1,13 +1,22 @@
 ---
 id: TLS-036
 team: tools
+owner_team: engineering
 title: heal names the last Center it tried, not the one it chose, when the way fails
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 21
 found_by: coder of TLS-028
 evidence: agents/mcp/play/services.py heal's fallback; ice-average-1 bug-15
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

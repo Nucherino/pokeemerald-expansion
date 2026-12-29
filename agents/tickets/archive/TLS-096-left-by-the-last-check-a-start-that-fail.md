@@ -1,13 +1,22 @@
 ---
 id: TLS-096
 team: tools
+owner_team: engineering
 title: Left by the last check: a start that fails leaves its emulator running, and DOC-003's script changes have no tests
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 1
 found_by: the checker of the phase's report, Dec 29 (an agent that built and reviewed none of it)
 evidence: agents/mcp/mcp_server.py open_emulator(); tests/tools_check.py has no case for bosses.py, moves.py, grind.py without a tag or screens.py without its saved game
+depends_on: unknown
+paths: `agents/mcp/mcp_server.py` (`launch()`, `open_emulator()`, `claim_folder()` only), `tests/tools_check.py`, `tests/play/check_server.py` (only if the test of (a) must live there), `tests/README.md`. Never touch `agents/players/`, `tests/play/screens.py`, `agents/sim/`, `agents/mcp/harness.lua`, `agents/mcp/saves/`, `agents/saved_runs/`, `agents/results/`, `app/`, `.claude/`, `CLAUDE.md`, `docs/HANDOFF.md`, the tickets or the board.
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 843536
 ---
 

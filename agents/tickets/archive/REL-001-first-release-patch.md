@@ -1,13 +1,22 @@
 ---
 id: REL-001
 team: release
+owner_team: qa
 title: First release patch
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 1
 found_by: the orchestrator
 evidence: docs/WORKFLOWS.md
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

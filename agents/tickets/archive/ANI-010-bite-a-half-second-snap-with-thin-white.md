@@ -1,13 +1,22 @@
 ---
 id: ANI-010
 team: animation
+owner_team: art
 title: Bite: a half-second snap with thin white teeth
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 66
 found_by: animation lead
 evidence: moves_all54.md: 155 uses in 23 games; sheet: uv run tests/play/anim_sheet.py Bite
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

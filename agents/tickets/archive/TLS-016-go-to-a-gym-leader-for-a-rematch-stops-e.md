@@ -1,13 +1,22 @@
 ---
 id: TLS-016
 team: tools
+owner_team: engineering
 title: go to a Gym Leader for a rematch stops early with 'WINONA_1 is beaten'
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 1
 found_by: players, night 1 (18 fresh games), second half
 evidence: agents/mcp/play/travel.py:290-292; note of electric (Route 110 and Route 105)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 122907
 ---
 

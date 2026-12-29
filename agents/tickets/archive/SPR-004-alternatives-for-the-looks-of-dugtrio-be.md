@@ -1,13 +1,22 @@
 ---
 id: SPR-004
 team: sprites
+owner_team: art
 title: Alternatives for the looks of Dugtrio, Beartic, Dusclops, Mightyena
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 3
 found_by: sprites lead
 evidence: album54/ground/back-01 #3, ice/back-01 #4, ghost/back-01 #7, dark/back-01 #4
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 262556
 ---
 

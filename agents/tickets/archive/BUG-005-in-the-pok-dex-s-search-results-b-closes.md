@@ -1,13 +1,22 @@
 ---
 id: BUG-005
 team: bugs
+owner_team: engineering
 title: In the Pokédex's search results, B closes the whole Pokédex
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 1
 found_by: the coder of BUG-004
 evidence: app/src/pokedex_plus_hgss.c: the search results run the main list's input handler
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 146974
 ---
 

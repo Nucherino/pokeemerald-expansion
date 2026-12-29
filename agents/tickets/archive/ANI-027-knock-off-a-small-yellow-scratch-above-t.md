@@ -1,13 +1,22 @@
 ---
 id: ANI-027
 team: animation
+owner_team: art
 title: Knock Off: a small yellow scratch above the target's head
-status: dropped
+status: rejected
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: small
 seen: 29
 found_by: animation-lead
 evidence: uv run tests/play/anim_sheet.py "Knock Off" (pictures kept outside the repository)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

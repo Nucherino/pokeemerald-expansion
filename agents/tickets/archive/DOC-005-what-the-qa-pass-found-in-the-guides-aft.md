@@ -1,13 +1,22 @@
 ---
 id: DOC-005
 team: docs
+owner_team: documentation
 title: What the QA pass found in the guides after the batch: a lead that still files, what an agent's shell can start, who may run the one allowed command
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 1
 found_by: QA pass, Dec 29 (an agent that built and reviewed none of the batch)
 evidence: agents/teams/README.md lines 3, 41 to 47, 60, 79; agents/teams/bugs.md:10; agents/tickets/README.md:40
+depends_on: unknown
+paths: `agents/teams/` (the guide and the briefs), `agents/tickets/README.md`, `agents/README.md`, `docs/README.md` (one sentence), `.claude/agents/coder.md`, `.claude/agents/senior-coder.md`.
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 353086
 ---
 

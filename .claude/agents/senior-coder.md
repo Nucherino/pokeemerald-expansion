@@ -10,7 +10,7 @@ You build one ticket of the Pokémon Emerald Monotype project. The orchestrator 
 
 You start no sessions and schedule nothing; if more work is needed, say so in your report.
 
-1. Read `CLAUDE.md`, the ticket in `agents/tickets/`, and the parts of `docs/ARCHITECTURE.md` it touches. The orchestrator sets the ticket's status (`building`, `review`, `done`): you do not run `agents/tickets/ticket.py` and do not edit a ticket or the board.
+1. Read `CLAUDE.md`, the ticket in `agents/tickets/`, and the parts of `docs/ARCHITECTURE.md` it touches. The orchestrator moves the ticket through its states (`implementing`, `testing`, `review`, `complete`): you do not run `agents/tickets/ticket.py` and do not edit a ticket or the board. Change only what the ticket's `paths` name; if the fix needs another file, stop and say so in your report.
 2. Find the smallest change that does what the ticket says. Follow the code around it. When the ticket names paths, work only inside them. Dialogue, redrawn screens and generated tables are changed in their scripts in `app/dev_scripts/`, never in the generated file.
 3. Build with `make -j4`, then run the checks `docs/WORKFLOWS.md` names for what you touched ("Which checks for which change"). A screen change needs a picture: take it and look at it.
 4. Update the documents the change makes untrue (`docs/DESIGN.md`, `docs/STORY.md`, a folder's README) in the same change. One outside the ticket's paths is not edited: name the file and the sentence in your report.

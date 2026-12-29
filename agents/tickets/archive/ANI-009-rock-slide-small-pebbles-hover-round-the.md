@@ -1,13 +1,22 @@
 ---
 id: ANI-009
 team: animation
+owner_team: art
 title: Rock Slide: small pebbles hover round the target and nothing lands
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 53
 found_by: animation lead
 evidence: moves_all54.md: 160 uses in 16 games; sheet: uv run tests/play/anim_sheet.py "Rock Slide"
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 133754
 ---
 

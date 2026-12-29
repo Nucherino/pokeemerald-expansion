@@ -1,13 +1,22 @@
 ---
 id: TXT-014
 team: text
+owner_team: player-experience
 title: The LEGENDS entry does not say how the sealed ruins open
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 60
 found_by: text lead
 evidence: 44 of 48 games asked about the ruin doors or the Route 134 dive (4 of 48 in round 1); no r2x54 battles.csv has a Regi; app/src/monotype/mentor.c:807-818
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 284031
 ---
 

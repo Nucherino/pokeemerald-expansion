@@ -1,13 +1,22 @@
 ---
 id: TLS-069
 team: tools
+owner_team: engineering
 title: `catch` still throws its Balls at a wild Pokémon over half HP after a weakening hit failed (TLS-057 left over)
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 38
 found_by: tools-lead
 evidence: r3x54 after the fix arrived: 80 `catch` replies ending 'Not weakened' with Balls thrown, 156 Balls, 38 games; wild.py catch: the stop needs `not swings`
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 20000
 ---
 

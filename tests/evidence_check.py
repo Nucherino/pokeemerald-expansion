@@ -4,7 +4,7 @@ Against the audit's commit (BASE), with git only:
 - every file that was then under agents/saved_runs/, agents/results/, agents/sim/calibration/ or agents/mcp/saves/,
   and each of FILES, is still there with the same bytes and the same mode;
 - every ticket that was then closed (agents/tickets/archive/) still has its text after the header, lines only added.
-  A ticket that was reopened is read in agents/tickets/.
+  A ticket that was reopened is read in agents/tickets/open/ (before the migration of Dec 29: agents/tickets/).
 It looks twice, at the working tree and at what the last commit (HEAD) holds: a committed change is found though the
 file on disk was put back. A link in place of one of these files, or of a folder above it, is a fault, whatever is
 behind it.
@@ -85,6 +85,12 @@ def on_disk(paths: list[str]) -> dict[str, tuple[str, str]]:
     return state
 
 
+def reopened(path: str) -> list[str]:
+    """Where a ticket that was closed is read once it is reopened: open/ since the migration of Dec 29, the folder
+    itself before it."""
+    return [f"agents/tickets/open/{Path(path).name}", f"agents/tickets/{Path(path).name}"]
+
+
 def only_added(old: list, new: list) -> bool:
     """Every old line is still there, in its order."""
     rest = iter(new)
@@ -130,7 +136,7 @@ def faults(state: dict, read, files: dict, tickets: dict) -> list[str]:
     for path, (_, was) in tickets.items():
         if ALLOWED.get(path, ("",))[0] == "differs":
             continue
-        now = next((p for p in (path, f"agents/tickets/{Path(path).name}") if p in state or link_to(p)), None)
+        now = next((p for p in (path, *reopened(path)) if p in state or link_to(p)), None)
         if now is None:
             out.append(f"missing: {path}")
         elif link_to(now):
@@ -145,7 +151,7 @@ def main() -> int:
         print(f"not run: the audit's commit {BASE[:10]} is not in this clone (a shallow clone?). `git fetch --unshallow` brings it.")
         return 3
     files, tickets = at(BASE, *FOLDERS, *FILES), at(BASE, ARCHIVE)
-    disk = on_disk([*files, *PINNED, *tickets, *(f"agents/tickets/{Path(path).name}" for path in tickets)])
+    disk = on_disk([*files, *PINNED, *tickets, *(place for path in tickets for place in reopened(path))])
     head = at("HEAD")
     found = {}
     for where, state, read in (("in the working tree", disk, lambda path: (ROOT / path).read_bytes()),

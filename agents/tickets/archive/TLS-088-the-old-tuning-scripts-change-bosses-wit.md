@@ -1,13 +1,22 @@
 ---
 id: TLS-088
 team: tools
+owner_team: engineering
 title: The old tuning scripts change bosses with no question asked: they write only with an explicit yes
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 1
 found_by: orchestrator, Dec 29 (audit K2)
 evidence: agents/results/architecture-audit.md, K2
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 891145
 ---
 

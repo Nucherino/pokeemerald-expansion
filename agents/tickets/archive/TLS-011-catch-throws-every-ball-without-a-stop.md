@@ -1,13 +1,22 @@
 ---
 id: TLS-011
 team: tools
+owner_team: engineering
 title: catch throws every Ball without a stop
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 3
 found_by: players, night 1 (18 fresh games)
 evidence: agents/mcp/play/wild.py:87-118 (stops only at 15 throws); notes of fighting (10 Balls), flying (4), rock (7 and 15)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 303578
 ---
 

@@ -1,13 +1,22 @@
 ---
 id: UI-020
 team: ui
+owner_team: art
 title: Battle: how well a move works shows only as a small arrow for the chosen move
-status: dropped
+status: rejected
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 47
 found_by: ui lead
 evidence: agents/results/agent_reports.md 'Screens and menus' (dark-2, fairy-0, ice-0, steel-2, water-1); screens.py battle-2.png; app/include/config/battle.h:450
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

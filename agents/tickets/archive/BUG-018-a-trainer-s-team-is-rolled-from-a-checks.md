@@ -1,13 +1,22 @@
 ---
 id: BUG-018
 team: bugs
+owner_team: engineering
 title: A trainer's team is rolled from a checksum that holds the team's address: every build re-rolls the bosses' genders
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 1
 found_by: coder
 evidence: BAL-029: 7 of 378 first-pass fights went otherwise on a later build; with the old checksums put in, all 378 the same
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

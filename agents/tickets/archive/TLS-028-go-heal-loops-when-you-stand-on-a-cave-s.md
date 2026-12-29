@@ -1,13 +1,22 @@
 ---
 id: TLS-028
 team: tools
+owner_team: engineering
 title: go/heal loops when you stand on a cave's exit door tile (Shoal Cave)
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 3
 found_by: players, round all54 (first pass)
 evidence: ShoalCave_LowTideEntranceRoom/map.json warp (20,30); fairy-average-2, rock-average-1, ice-average-1 reports
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 193466
 ---
 

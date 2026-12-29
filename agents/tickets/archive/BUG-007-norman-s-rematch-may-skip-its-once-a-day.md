@@ -1,13 +1,22 @@
 ---
 id: BUG-007
 team: bugs
+owner_team: engineering
 title: Norman's rematch may skip its once-a-day flag (read in the script, not played)
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 1
 found_by: coder
 evidence: app/data/maps/PetalburgCity_Gym/scripts.inc: with VAR_PETALBURG_GYM_STATE at 8, case 8 goes straight to the rematch; seen while building TLS-016, not reproduced
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 162375
 ---
 

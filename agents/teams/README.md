@@ -78,15 +78,16 @@ before Dec 29 have a coder's own number or none), and the rule changes when the 
 
 1. The owner names the team (and the budget, if any).
 2. The orchestrator starts one `team-lead` with the team's name and the round's question.
-3. The lead works through its brief, cheapest source first, and proposes tickets in its report; the orchestrator files them. If it needs players, it says how many and why; the orchestrator asks the owner.
-4. `python3 agents/tickets/ticket.py board`. The orchestrator checks the new tickets (real? a duplicate? already known not to be a fault?) and brings the owner those marked **Owner**.
+3. The lead works through its brief, cheapest source first, and ends its report with a proposals file (`agents/tickets/README.md`); the orchestrator saves it and files it with `ticket.py propose`, which numbers the tickets. If it needs players, it says how many and why; the orchestrator asks the owner.
+4. The orchestrator checks the proposed tickets (real? a duplicate? already known not to be a fault?), brings the owner those marked **Owner** and records each yes with its day and words (`ticket.py yes`); a ticket that needs one does not become `approved` without it.
 5. Approved tickets go to coders: one ticket to a coder, each in its own git worktree. Several coders work at once only when the paths their tickets name do not overlap, three at most on one machine (the build needs its four cores).
    `sh agents/teams/worktree.sh ID` makes the folder with the finished build in it. It refuses when that build is not of
    the commit (a change or a new file under `app/` not committed, a file there newer than the ROM, a file taken out
    of `app/` by a commit made after the ROM was written, or a ROM older than the folder's own log of commits) and says
    what to do. It goes by the files' times and git's log, so it does not see a ROM whose time was set by hand.
-   Coders do not run `ticket.py` there (three boards would collide): a coder gives its log line in its report, and the
-   orchestrator writes it into the ticket and sets the status.
+   Coders do not run `ticket.py` there (it refuses to write in a worktree): a coder gives its log line in its report,
+   and the orchestrator writes it into the ticket and moves it on. A ticket names its builder, its reviewer and its
+   paths before it is built; the tool refuses one name as both and a second ticket on a path that is being built.
 6. The orchestrator reviews each change, merges it into `dev`, runs the full checks on the batch by hand (while GitHub's checks are off: [`docs/WORKFLOWS.md`](../../docs/WORKFLOWS.md), "The checks on GitHub"), pushes `dev` to `master` once for the batch, and starts a `doc-keeper` if documents were not updated with the change.
 7. The round's cost and yield go into [`../results/rounds.md`](../results/rounds.md): tokens, tickets filed, tickets that were real.
 

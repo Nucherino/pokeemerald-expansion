@@ -1,13 +1,22 @@
 ---
 id: UI-023
 team: ui
+owner_team: art
 title: Quest log: the header reads 'Done 0' after Badges and the Hall of Fame
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: small
 seen: 15
 found_by: ui-lead
 evidence: reports of r2x54, 'Screens and menus' (electric-2, fairy-1, fighting-1, fighting-2, fire-1, ghost-2, ice-0, poison-2, psychic-1, psychic-2, rock-2); app/src/monotype/quest_log.c DrawHeader; screens.py quests-1.png from water-average-2-r2x54
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 168518
 ---
 

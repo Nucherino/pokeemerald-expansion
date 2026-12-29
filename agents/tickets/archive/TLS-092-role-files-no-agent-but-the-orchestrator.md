@@ -1,13 +1,22 @@
 ---
 id: TLS-092
 team: tools
+owner_team: engineering
 title: Role files: no agent but the orchestrator starts sessions or scheduled tasks; who sets a ticket's status; who starts inspectors
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 1
 found_by: orchestrator, Dec 29 (audit T22, K4, K7)
 evidence: agents/results/architecture-audit.md, T22, K4, K7
+depends_on: unknown
+paths: `.claude/agents/`, `agents/orchestrator/check_config.py`, `agents/orchestrator/tests/test_check_config.py`. If your change makes a sentence untrue in a file outside these paths, do not edit that file: name the file and the sentence in your report, and the orchestrator puts it right after the merge. Never touch `agents/sim/sim.py`, `agents/sim/real_teams.py`, anything under `agents/sim/calibration/` but the one move TLS-091 names, `agents/saved_runs/`, `agents/results/`, `agents/mcp/harness.lua`, `agents/mcp/saves/`, `app/`, `CLAUDE.md`, `docs/HANDOFF.md`, the tickets or the board.
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 922610
 ---
 

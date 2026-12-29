@@ -1,13 +1,22 @@
 ---
 id: SPR-008
 team: sprites
+owner_team: art
 title: Alternatives for the looks of Nidorina, Liepard, Grumpig, Machamp
-status: dropped
+status: rejected
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 3
 found_by: sprites lead
 evidence: album_r2/poison/back-01 #3, dark/back-01 #6, psychic/back-01 #6, fighting/back-01 #6 (folders are upper case)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 46770
 ---
 

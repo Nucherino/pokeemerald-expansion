@@ -1,13 +1,22 @@
 ---
 id: TLS-090
 team: tools
+owner_team: engineering
 title: Starting an emulator deletes a run folder that another emulator is still using
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 1
 found_by: orchestrator, Dec 29 (audit T1)
 evidence: agents/results/architecture-audit.md, T1; agents/mcp/mcp_server.py launch()
+depends_on: unknown
+paths: `agents/mcp/mcp_server.py`, `tests/play/check_server.py`. If your change makes a sentence untrue in a file outside these paths, do not edit that file: name the file and the sentence in your report, and the orchestrator puts it right after the merge. Never touch `agents/sim/sim.py`, `agents/sim/real_teams.py`, anything under `agents/sim/calibration/` but the one move TLS-091 names, `agents/saved_runs/`, `agents/results/`, `agents/mcp/harness.lua`, `agents/mcp/saves/`, `app/`, `CLAUDE.md`, `docs/HANDOFF.md`, the tickets or the board.
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 2978743
 ---
 

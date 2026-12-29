@@ -1,13 +1,22 @@
 ---
 id: ANI-018
 team: animation
+owner_team: art
 title: Psybeam: thin yellow hoops and no hit at the end
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 35
 found_by: animation-lead
 evidence: moves_all54.md: Psybeam 85 in 13 games; moves_r2x54.md: 137 in 11; sheet: uv run tests/play/anim_sheet.py "Psybeam"
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 25135
 ---
 

@@ -1,13 +1,22 @@
 ---
 id: UI-013
 team: ui
+owner_team: art
 title: Town map: only the spot under the cursor has a name
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 3
 found_by: players, night 1 (18 fresh games), second half
 evidence: notes of grass, fairy, psychic (PokeNav HOENN MAP)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 68722
 ---
 

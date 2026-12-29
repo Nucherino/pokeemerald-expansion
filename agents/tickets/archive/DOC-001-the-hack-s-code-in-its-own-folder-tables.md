@@ -1,13 +1,22 @@
 ---
 id: DOC-001
 team: docs
+owner_team: documentation
 title: The hack's code in its own folder, tables apart from rules
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: hard
 seen: 1
 found_by: the owner (Dec 24)
 evidence: app/src/monotype.c
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 342425
 ---
 

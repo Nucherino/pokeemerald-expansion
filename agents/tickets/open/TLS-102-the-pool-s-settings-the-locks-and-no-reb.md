@@ -1,13 +1,22 @@
 ---
 id: TLS-102
 team: tools
+owner_team: engineering
 title: The pool's settings, the locks, and no rebuild beside a live emulator
-status: open
+status: approved
+resume: -
+priority: normal
 needs_owner: no
+owner_yes: 2026-12-29: Build the centralized ticket system, resource configuration, locks, scheduler dry-run, collection system, testing routing, pre-push gate and evidence aggregation.
 size: normal
 seen: 1
 found_by: the owner
 evidence: the owner's instructions after the phase 1 report (Dec 29); agents/results/architecture-audit.md, sections 11, 13, 15
+depends_on: -
+paths: `agents/config/resources.yaml`, `agents/orchestrator/locks.py`, `agents/orchestrator/tests/`, `app/Makefile`, `tests/tools_check.py`, `docs/WORKFLOWS.md`, `docs/ARCHITECTURE.md`
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 
@@ -27,3 +36,9 @@ The audit's step 3.2: nothing says how many emulators a machine may run, which j
 `agents/config/resources.yaml`, `agents/orchestrator/locks.py`, `agents/orchestrator/tests/`, `app/Makefile`, `tests/tools_check.py`, `docs/WORKFLOWS.md`, `docs/ARCHITECTURE.md`
 
 ## Log
+- 2026-12-29, the orchestrator: the owner's yes of 2026-12-29 recorded: "Build the centralized ticket system, resource configuration, locks, scheduler dry-run, collection system, testing routing, pre-push gate and evidence aggregation."
+- 2026-12-29, the orchestrator: depends_on set to '-' (it was 'unknown').
+- 2026-12-29, the orchestrator: priority set to 'normal' (it was 'unknown').
+- 2026-12-29, the orchestrator: discovered to analyzed.
+- 2026-12-29, the orchestrator: analyzed to proposed.
+- 2026-12-29, the orchestrator: proposed to approved.

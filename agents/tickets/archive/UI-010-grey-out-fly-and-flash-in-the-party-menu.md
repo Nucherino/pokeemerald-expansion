@@ -1,13 +1,22 @@
 ---
 id: UI-010
 team: ui
+owner_team: art
 title: Grey out Fly and Flash in the party menu where they can't be used
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: small
 seen: 5
 found_by: the look after 18 finished games (Dec 24)
 evidence: git history: IDEAS.md at e6375810e8
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 168518
 ---
 

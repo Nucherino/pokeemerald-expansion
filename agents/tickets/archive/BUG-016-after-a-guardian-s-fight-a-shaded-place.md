@@ -1,13 +1,22 @@
 ---
 id: BUG-016
 team: bugs
+owner_team: engineering
 title: After a guardian's fight a shaded place stays twice as dark
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 1
 found_by: senior coder, UI-031
 evidence: app/data/scripts/monotype_trials.inc:70-73,173-184 use a plain fadescreen; the den's same fault was seen and fixed in UI-031; trial places with shade: Petalburg Woods, Abandoned Ship rooms
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 151822
 ---
 

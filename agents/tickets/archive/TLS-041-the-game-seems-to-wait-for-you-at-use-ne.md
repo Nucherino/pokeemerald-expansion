@@ -1,13 +1,22 @@
 ---
 id: TLS-041
 team: tools
+owner_team: engineering
 title: "The game seems to wait for you" at "Use next Pokemon?" and during story scenes
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 52
 found_by: tools lead
 evidence: "Use next Pokemon?" left unanswered 183 times in 46 runs (bug-average-1 talk lines 1770-1780); about 108 more after interact with Maxie and Steven in 52 runs; agents/mcp/play/battles.py prompt() is used only by auto; replies.py "waiting"
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

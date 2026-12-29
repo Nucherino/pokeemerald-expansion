@@ -1,13 +1,22 @@
 ---
 id: DOC-002
 team: docs
+owner_team: documentation
 title: Before the release: remove files nothing uses (app, agents) and bring the documents in step
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 1
 found_by: the owner, Dec 27
 evidence: the owner: 'cleanup the agents folder in the repo, update the docs folder and cleanup any unnecessary files in app folder'
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 310576
 ---
 

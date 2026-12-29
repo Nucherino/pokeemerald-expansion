@@ -1,13 +1,22 @@
 ---
 id: ANI-025
 team: animation
+owner_team: art
 title: Moonblast: the orb arrives and nothing happens
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 30
 found_by: animation-lead
 evidence: uv run tests/play/anim_sheet.py "Moonblast" (pictures kept outside the repository)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 349884
 ---
 

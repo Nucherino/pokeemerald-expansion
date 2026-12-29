@@ -1,13 +1,22 @@
 ---
 id: TXT-022
 team: text
+owner_team: player-experience
 title: 'The awakened ... set off' does not say where the legendary went
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 11
 found_by: text-lead
 evidence: r3x54: 11 games reported it as a vanished legendary or a lost battle; app/data/maps/SkyPillar_Top/scripts.inc SkyPillar_Top_Text_RayquazaFlewOff
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 218635
 ---
 

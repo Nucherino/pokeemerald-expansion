@@ -1,13 +1,22 @@
 ---
 id: SPR-006
 team: sprites
+owner_team: art
 title: Alternatives for the looks of Roggenrola, Arbok, Poliwhirl, Dubwool
-status: dropped
+status: rejected
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 3
 found_by: sprites lead
 evidence: album54/rock/back-01 #2, poison/back-01 #4, app/graphics/pokemon/poliwhirl/back.png, normal/back-01 #6
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

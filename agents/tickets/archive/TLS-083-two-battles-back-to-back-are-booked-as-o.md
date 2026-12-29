@@ -1,13 +1,22 @@
 ---
 id: TLS-083
 team: tools
+owner_team: engineering
 title: Two battles back to back are booked as one: the first one's end is missed, so a loss to the second may be booked wrongly
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 1
 found_by: coder, Dec 27 (TLS-079)
 evidence: books.poll misses the end of the first of two back-to-back battles; battles.csv merges them (seen while testing a catch followed by a battle)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 38608
 ---
 

@@ -1,13 +1,22 @@
 ---
 id: TLS-013
 team: tools
+owner_team: engineering
 title: Lines said after a battle are dropped: a guardian's joining was never shown
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 2
 found_by: players, night 1 (18 fresh games)
 evidence: agents/mcp/play/battles.py:302 (keeps lines of 24+ characters) and tell() at battles.py:285-294 (keeps the last 3 spoken lines); notes of grass (bug-7) and steel (bug-7)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 233108
 ---
 

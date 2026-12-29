@@ -1,13 +1,22 @@
 ---
 id: UI-027
 team: ui
+owner_team: art
 title: Your aura grows with your Badges
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: hard
 seen: 1
 found_by: the ideas pass after round 3
 evidence: the three-round report, Ideas
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 860771
 ---
 

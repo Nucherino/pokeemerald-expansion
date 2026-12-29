@@ -1,13 +1,22 @@
 ---
 id: TLS-034
 team: tools
+owner_team: engineering
 title: `go(to="MAY")` sailed to May's house instead of the rival who had just beaten the player
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 1
 found_by: players, round all54 (first pass)
 evidence: ghost-average-2 report (from Slateport's Center to LittlerootTown_MaysHouse_1F by boat)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

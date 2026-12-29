@@ -1,13 +1,22 @@
 ---
 id: SPR-003
 team: sprites
+owner_team: art
 title: Busted Mimikyu seems to keep its disguised picture in battle
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 1
 found_by: sprites lead
 evidence: album54/ghost/back-01.png cell 11 (HP 129/147, one bust taken); front-10.png cells 2 and 16
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

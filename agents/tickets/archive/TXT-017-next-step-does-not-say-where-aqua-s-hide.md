@@ -1,13 +1,22 @@
 ---
 id: TXT-017
 team: text
+owner_team: player-experience
 title: Next Step does not say where Aqua's hideout is, or that the WAILMER leaves by itself
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 15
 found_by: text lead
 evidence: 12 games asked about the WAILMER or the hideout at Badge 6 (14 in round 1); mentor.c, !FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE; LilycoveCity warp to AQUA_HIDEOUT_1F at (70,5)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 32520
 ---
 

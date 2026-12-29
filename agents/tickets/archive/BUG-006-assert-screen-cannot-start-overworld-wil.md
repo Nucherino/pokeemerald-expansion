@@ -1,13 +1,22 @@
 ---
 id: BUG-006
 team: bugs
+owner_team: engineering
 title: Assert screen 'cannot start overworld wild encounter' while surfing on Victory Road
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 1
 found_by: players, night 1 (18 fresh games), second half
 evidence: app/src/wild_encounter_ow.c:376; app/data/scripts/wild_encounter.inc; note of fairy (VictoryRoad_B2F (27,8), 12:40)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 162375
 ---
 

@@ -1,13 +1,22 @@
 ---
 id: ANI-005
 team: animation
+owner_team: art
 title: Flamethrower: the fire ends in a burst, the screen glows
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 1
 found_by: the animation lead
 evidence: tests/play/results/anim/flamethrower.png
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 284202
 ---
 

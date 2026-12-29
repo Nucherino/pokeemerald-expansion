@@ -1,13 +1,22 @@
 ---
 id: BAL-008
 team: balance
+owner_team: balance
 title: Juan and the League harder: levels and teams, to the design's win targets
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: hard
 seen: 1
 found_by: owner
 evidence: 18 night games: Juan won first try by 17 of 18 (target 70/55/40), every Elite Four fight by 18 of 18, Wallace by 16 of 18 (target 86% a fight)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 620494
 ---
 

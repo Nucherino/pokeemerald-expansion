@@ -1,13 +1,22 @@
 ---
 id: BAL-009
 team: balance
+owner_team: balance
 title: Gym 7, Tate & Liza, is much easier than its target
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 111
 found_by: balance lead
 evidence: agents/results/balance_all54.md, agents/results/bosses_all54.csv, agents/results/balance_r3x54.md
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 36637
 ---
 

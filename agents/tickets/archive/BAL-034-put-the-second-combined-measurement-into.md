@@ -1,13 +1,22 @@
 ---
 id: BAL-034
 team: balance
+owner_team: balance
 title: Put the second combined measurement into the game: 17 bosses, each its measured change
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 1
 found_by: orchestrator
 evidence: the owner, Dec 29: 'Go with your recommendation' (all 17 of combined_2 as measured, Drake's swapped for the others 2 levels nearer his ace)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 328428
 ---
 

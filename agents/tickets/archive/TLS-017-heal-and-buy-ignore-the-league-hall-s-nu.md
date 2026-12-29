@@ -1,13 +1,22 @@
 ---
 id: TLS-017
 team: tools
+owner_team: engineering
 title: heal and buy ignore the League hall's nurse and shop
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 2
 found_by: players, night 1 (18 fresh games), second half
 evidence: agents/mcp/play/maps.py:438 (only maps ending PokemonCenter_1F count); notes of poison (13:16) and steel
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 110238
 ---
 

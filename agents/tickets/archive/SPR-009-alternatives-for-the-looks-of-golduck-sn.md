@@ -1,13 +1,22 @@
 ---
 id: SPR-009
 team: sprites
+owner_team: art
 title: Alternatives for the looks of Golduck, Snover, Coalossal, Avalugg
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 3
 found_by: sprites lead
 evidence: album_r2/WATER/front-05 #7, ICE/back-01 #2 and #15, album54/rock/back-01 #5
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 46770
 ---
 

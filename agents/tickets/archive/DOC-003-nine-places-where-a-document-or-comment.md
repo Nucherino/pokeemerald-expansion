@@ -1,13 +1,22 @@
 ---
 id: DOC-003
 team: docs
+owner_team: documentation
 title: Nine places where a document or comment no longer says what the code does
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 1
 found_by: orchestrator, Dec 29 (audit K10, K14-K17, K19-K22)
 evidence: agents/results/architecture-audit.md, section 8.1
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 996857
 ---
 

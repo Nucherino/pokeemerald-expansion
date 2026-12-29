@@ -1,13 +1,22 @@
 ---
 id: TLS-051
 team: tools
+owner_team: engineering
 title: A refused switch gives no reason: the battle reply never says your Pokemon is trapped
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 1
 found_by: tools lead
 evidence: dragon-2 6:17, wild Gabite: "(Not switched ...: Cyclizar can't be switched out!)" and a bug report; agents/mcp/play/pokemon.py battle_text
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

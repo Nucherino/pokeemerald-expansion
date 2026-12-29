@@ -1,13 +1,22 @@
 ---
 id: TLS-007
 team: tools
+owner_team: engineering
 title: battle: 'fight 2' and 'fight 3' both chose the same move
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 1
 found_by: a player (steel, night1)
 evidence: agents/saved_runs/steel-average-0-night1/bugs.md, first line (branch claude/night1-m5)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 116941
 ---
 

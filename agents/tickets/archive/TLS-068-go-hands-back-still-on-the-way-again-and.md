@@ -1,13 +1,22 @@
 ---
 id: TLS-068
 team: tools
+owner_team: engineering
 title: `go` hands back 'Still on the way' again and again with no sign of where it is (TLS-060 left over)
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 92
 found_by: tools-lead
 evidence: r3x54: bare handbacks 277 (170 TATE_AND_LIZA in 51 games, 63 WATTSON in 6); 17 chains of 3 or more in 9 games, 101 calls; fairy-average-1 sessions 22-23: 10 then 17 in a row from Route118 (43,11), position unchanged
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 345037
 ---
 

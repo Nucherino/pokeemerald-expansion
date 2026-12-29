@@ -1,13 +1,22 @@
 ---
 id: TLS-043
 team: tools
+owner_team: engineering
 title: A shut Gym or cave door in Sootopolis is reported as "going round in a loop"
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 35
 found_by: tools lead
 evidence: go to Gym/JUAN in Sootopolis before HM Waterfall: "going round in a loop" 53 times in 35 runs, none after it; "No way to Cave of Origin" 50 times in 39 runs; dark-average-0 talk lines 2076-2086
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

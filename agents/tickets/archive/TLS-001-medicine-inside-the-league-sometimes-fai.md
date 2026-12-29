@@ -1,13 +1,22 @@
 ---
 id: TLS-001
 team: tools
+owner_team: engineering
 title: Medicine inside the League sometimes fails for the players' tool
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 1
 found_by: the orchestrator
 evidence: docs/HANDOFF.md
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 218088
 ---
 

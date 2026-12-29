@@ -1,13 +1,22 @@
 ---
 id: TLS-026
 team: tools
+owner_team: engineering
 title: `train` says nothing when the team is lost: whiteout, money gone
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 2
 found_by: players, round all54 (first pass)
 evidence: agents/mcp/play/wild.py (train: `_, last = auto_battle(name, g)`); fire-average-1 battles.csv: wild SIZZLIPEDE at 10066 'lost'; water-average-2 report on WINONA_1 'Drew'
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 179550
 ---
 

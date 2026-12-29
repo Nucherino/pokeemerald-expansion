@@ -1,13 +1,22 @@
 ---
 id: TLS-056
 team: tools
+owner_team: engineering
 title: Sootopolis after the calm: `go` to Juan says "going round in a loop" while Wallace bars the Gym (TLS-043 did not hold)
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 11
 found_by: tools lead
 evidence: 20 loop replies in 11 r2x54 games for Gym, JUAN or SootopolisCity_Gym_1F; fire-average-2-r2x54 sessions 28 (play time 9:00) and fairy-average-0 26; travel.py, maps.py SHUT
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 28752
 ---
 

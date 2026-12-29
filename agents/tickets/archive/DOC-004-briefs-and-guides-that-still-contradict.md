@@ -1,13 +1,22 @@
 ---
 id: DOC-004
 team: docs
+owner_team: documentation
 title: Briefs and guides that still contradict the code or each other (K1, K3, K4, K7, K8, K13)
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 1
 found_by: orchestrator, Dec 29 (audit section 8.1)
 evidence: agents/results/architecture-audit.md, K1, K3, K4, K7, K8, K13
+depends_on: unknown
+paths: `agents/teams/` (all briefs and its README), `agents/tickets/README.md`, `docs/ARCHITECTURE.md`, `agents/README.md`. If your change makes a sentence untrue in a file outside these paths, do not edit that file: name the file and the sentence in your report, and the orchestrator puts it right after the merge. Never touch `agents/sim/sim.py`, `agents/sim/real_teams.py`, anything under `agents/sim/calibration/` but the one move TLS-091 names, `agents/saved_runs/`, `agents/results/`, `agents/mcp/harness.lua`, `agents/mcp/saves/`, `app/`, `CLAUDE.md`, `docs/HANDOFF.md`, the tickets or the board.
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 1308548
 ---
 

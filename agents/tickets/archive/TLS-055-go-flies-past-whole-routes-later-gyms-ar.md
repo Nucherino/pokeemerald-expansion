@@ -1,13 +1,22 @@
 ---
 id: TLS-055
 team: tools
+owner_team: engineering
 title: `go` flies past whole routes: later Gyms are reached with 30 fewer trainers beaten and 2 levels lower
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 45
 found_by: tools lead
 evidence: r2x54 against all54, same 48 players: trips that flew 126 -> 1639; trainers beaten per game 404 -> 364 (lower in 45); Route123 trainers 9.8 -> 0.5 a game; at Tate & Liza 187 -> 158 trainers, team average 49.5 -> 47.4; Juan 56.1 -> 54.3; losses at Gyms 3 to 8 91 -> 163; maps.py FLY_SAVES = 100
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 28752
 ---
 

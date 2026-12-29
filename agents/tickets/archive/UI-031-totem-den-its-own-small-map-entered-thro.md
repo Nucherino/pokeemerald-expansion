@@ -1,13 +1,22 @@
 ---
 id: UI-031
 team: ui
+owner_team: art
 title: Totem Den: its own small map, entered through a gap in the trees on Route 118
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: hard
 seen: 1
 found_by: the orchestrator
 evidence: none
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 343178
 ---
 

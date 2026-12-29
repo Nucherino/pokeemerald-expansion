@@ -1,13 +1,22 @@
 ---
 id: TLS-044
 team: tools
+owner_team: engineering
 title: `go(to="TerraCave_End")` loops from Route 118 while the storm is on another route
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 30
 found_by: tools lead
 evidence: "going round in a loop" for TerraCave_End or TerraCave_Entrance 68 times in 30 runs; 101 of the 109 stops.log entries are from Route118; bug-average-0 talk lines 2749-2755; travel.py, find() "storm"
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

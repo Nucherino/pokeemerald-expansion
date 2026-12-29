@@ -1,13 +1,22 @@
 ---
 id: BAL-021
 team: balance
+owner_team: balance
 title: The rival heals the player's team before her ambush on Route 119
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 1
 found_by: orchestrator, round 4
 evidence: agents/results/bosses_r4.md: MAY_ROUTE_119 84/126 (66%) first try; interviews: 'Her ambush right after... was the harsh part'; app/data/maps/Route119/scripts.inc has no heal
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 120000
 ---
 

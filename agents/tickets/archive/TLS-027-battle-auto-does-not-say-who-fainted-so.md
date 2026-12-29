@@ -1,13 +1,22 @@
 ---
 id: TLS-027
 team: tools
+owner_team: engineering
 title: `battle` auto does not say who fainted, so a won fight reads as a display bug
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 5
 found_by: players, round all54 (first pass)
 evidence: agents/mcp/play/battles.py auto_battle (returns 'Beat X (...) in N turns.'); psychic-average-2, electric-average-0, electric-average-1, rock-average-1, grass-average-0
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 131483
 ---
 

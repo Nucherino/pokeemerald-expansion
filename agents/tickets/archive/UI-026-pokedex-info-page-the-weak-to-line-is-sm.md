@@ -1,13 +1,22 @@
 ---
 id: UI-026
 team: ui
+owner_team: art
 title: Pokedex info page: the 'Weak to' line is small and crowded into the lower left
-status: dropped
+status: rejected
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 5
 found_by: ui-lead
 evidence: reports of r3x54, 'Screens and menus' (electric-0, electric-2, ghost-0, water-0, water-1); app/src/pokedex_plus_hgss.c PrintMonWeaknesses
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 240670
 ---
 

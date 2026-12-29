@@ -1,13 +1,22 @@
 ---
 id: TLS-093
 team: tools
+owner_team: engineering
 title: Tokens per agent and ticket are typed in by hand or missing: read them from the agents' own transcripts
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 1
 found_by: orchestrator, Dec 29 (the owner's directive, section 11)
 evidence: agents/results/architecture-audit.md, section 14, rule 5
+depends_on: unknown
+paths: `agents/orchestrator/agent_cost.py`, `agents/orchestrator/tests/test_agent_cost.py`.
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 494079
 ---
 

@@ -1,13 +1,22 @@
 ---
 id: TLS-064
 team: tools
+owner_team: engineering
 title: `look` does not list the legendary in the Cave of Origin until the player is near it
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 47
 found_by: tools-lead
 evidence: r3x54: 64 looks from the cave's mouth (radius covering y=13) listed nobody at (9,13), 45+ games; 16 'legend in the Cave of Origin' help requests in 16 games; looking.py look() lists g.objects() (spawned) only
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 304810
 ---
 

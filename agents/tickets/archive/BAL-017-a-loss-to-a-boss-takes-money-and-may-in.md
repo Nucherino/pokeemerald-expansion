@@ -1,13 +1,22 @@
 ---
 id: BAL-017
 team: balance
+owner_team: balance
 title: A loss to a boss takes money, and May in Rustboro cannot be fought again
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: small
 seen: 6
 found_by: the ideas pass after round 3
 evidence: the three-round report, Ideas
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 39767
 ---
 

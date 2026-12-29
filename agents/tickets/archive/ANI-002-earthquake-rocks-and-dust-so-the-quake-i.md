@@ -1,13 +1,22 @@
 ---
 id: ANI-002
 team: animation
+owner_team: art
 title: Earthquake: rocks and dust, so the quake is seen
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 1
 found_by: the animation lead
 evidence: tests/play/results/anim/earthquake.png
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 376991
 ---
 

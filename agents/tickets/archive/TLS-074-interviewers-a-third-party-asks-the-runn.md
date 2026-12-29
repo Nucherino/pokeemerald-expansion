@@ -1,13 +1,22 @@
 ---
 id: TLS-074
 team: tools
+owner_team: engineering
 title: Interviewers: a third party asks the running players about bosses, party and fun
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 1
 found_by: owner
 evidence: none
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 162520
 ---
 

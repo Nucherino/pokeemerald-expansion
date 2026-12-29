@@ -1,13 +1,22 @@
 ---
 id: TXT-019
 team: text
+owner_team: player-experience
 title: Next Step does not say STEVEN takes you to WALLACE
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 27
 found_by: text lead
 evidence: 15 games asked at Badge 7 (19 in round 1); mentor.c, !FLAG_WALLACE_GOES_TO_SKY_PILLAR; SootopolisCity/scripts.inc SootopolisCity_EventScript_StevenLeadPlayerCaveOfOrigin
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 32520
 ---
 

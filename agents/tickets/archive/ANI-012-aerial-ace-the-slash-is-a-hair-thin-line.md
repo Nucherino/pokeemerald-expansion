@@ -1,13 +1,22 @@
 ---
 id: ANI-012
 team: animation
+owner_team: art
 title: Aerial Ace: the slash is a hair-thin line, then a second of nothing
-status: dropped
+status: rejected
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 41
 found_by: animation lead
 evidence: moves_all54.md: 103 uses in 14 games; sheet: uv run tests/play/anim_sheet.py "Aerial Ace"
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

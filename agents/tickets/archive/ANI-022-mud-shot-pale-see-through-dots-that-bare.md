@@ -1,13 +1,22 @@
 ---
 id: ANI-022
 team: animation
+owner_team: art
 title: Mud Shot: pale see-through dots that barely show
-status: dropped
+status: rejected
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 33
 found_by: animation-lead
 evidence: moves_all54.md: Mud Shot 68 in 12 games; moves_r2x54.md: 50 in 12; sheet: uv run tests/play/anim_sheet.py "Mud Shot"
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 25135
 ---
 

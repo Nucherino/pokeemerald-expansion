@@ -1,13 +1,22 @@
 ---
 id: SPR-007
 team: sprites
+owner_team: art
 title: Alternatives for the looks of Noctowl, Azumarill, Banette, Emolga
-status: dropped
+status: rejected
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 3
 found_by: sprites lead
 evidence: album_r2/ghost/back-01 #6 and #7, water/back-01 #5, electric/back-01 #3 (folders are upper case)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 241904
 ---
 

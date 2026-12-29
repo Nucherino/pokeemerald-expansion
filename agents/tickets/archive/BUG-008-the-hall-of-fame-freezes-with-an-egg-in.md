@@ -1,13 +1,22 @@
 ---
 id: BUG-008
 team: bugs
+owner_team: engineering
 title: The Hall of Fame freezes with an Egg in the party
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 1
 found_by: story check
 evidence: All 18 types: 'credits: never started (CB2_HallOfFame)' in the full story check on the build of BAL-008
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

@@ -1,13 +1,22 @@
 ---
 id: BUG-003
 team: bugs
+owner_team: engineering
 title: Raging Bull counts as a Normal attack where the hack asks for an attack of your type
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 1
 found_by: the coder of BUG-002
 evidence: app/src/monotype/trials.c, app/src/monotype/mentor.c
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 86046
 ---
 

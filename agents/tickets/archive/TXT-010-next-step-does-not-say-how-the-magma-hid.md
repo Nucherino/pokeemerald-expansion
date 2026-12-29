@@ -1,13 +1,22 @@
 ---
 id: TXT-010
 team: text
+owner_team: player-experience
 title: Next Step does not say how the Magma hideout on Jagged Pass opens
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 19
 found_by: text lead
 evidence: 19 games; Jagged Pass after Mt. Pyre; mentor.c badges == 6; JaggedPass/scripts.inc:39-63
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

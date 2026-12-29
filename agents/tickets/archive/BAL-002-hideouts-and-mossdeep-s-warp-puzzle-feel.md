@@ -1,13 +1,22 @@
 ---
 id: BAL-002
 team: balance
+owner_team: balance
 title: Hideouts and Mossdeep's warp puzzle feel long
-status: dropped
+status: rejected
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 18
 found_by: players, fourth look
 evidence: the players' reports of Dec 24 (agents/results/agent_reports.md)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

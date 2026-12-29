@@ -1,13 +1,22 @@
 ---
 id: TLS-070
 team: tools
+owner_team: engineering
 title: An explorer walks across Hoenn to the rematches: should it fly when no unbeaten trainer is on the way?
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: small
 seen: 9
 found_by: tools-lead
 evidence: r3x54: 'time is up' replies per game 14.5 explorer against 6.2 flyer; all 9 WATTSON chains are explorers; travel.py far_town
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 40000
 ---
 

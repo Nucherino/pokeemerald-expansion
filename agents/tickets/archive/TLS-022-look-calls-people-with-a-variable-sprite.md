@@ -1,13 +1,22 @@
 ---
 id: TLS-022
 team: tools
+owner_team: engineering
 title: look calls people with a variable sprite 'var 1', 'var 5'
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 3
 found_by: players, night 1 (18 fresh games), second half
 evidence: agents/mcp/play/looking.py:79; notes of grass and ice (Sky Pillar top), ghost (Shoal Cave guardian)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 242132
 ---
 

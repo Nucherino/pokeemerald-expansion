@@ -1,13 +1,22 @@
 ---
 id: TLS-008
 team: tools
+owner_team: engineering
 title: buy: say who can learn a TM, and do not promise Poké Balls that the Mart does not sell yet
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 1
 found_by: players (normal, psychic, bug, ghost, rock, steel; night1)
 evidence: bugs.md of normal-, psychic-, bug-, ghost-, rock- and steel-average-0-night1 (branches claude/night1-m1, m3, m4, m5)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 155105
 ---
 

@@ -1,13 +1,22 @@
 ---
 id: TLS-006
 team: tools
+owner_team: engineering
 title: anim_sheet.py --side foe leaves the foe targeting itself
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 1
 found_by: the coder of ANI-004
 evidence: tests/play/anim_sheet.py
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 151178
 ---
 

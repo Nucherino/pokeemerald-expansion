@@ -1,13 +1,22 @@
 ---
 id: BAL-030
 team: balance
+owner_team: balance
 title: Calibration reports: what each lever moves (sensitivity), and the levels players would arrive with
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 1
 found_by: orchestrator
 evidence: the owner's calibration brief, Dec 28 (phases 5 to 7, outputs D and E)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 301588
 ---
 

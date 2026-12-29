@@ -1,13 +1,22 @@
 ---
 id: TLS-037
 team: tools
+owner_team: engineering
 title: `go` stops at the pool above the Seafloor Cavern and calls it arrived
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 50
 found_by: tools lead
 evidence: go(to="Seafloor Cavern") answered "You are on Underwater_SeafloorCavern" 70 times in 50 runs (e.g. grass-average-1 talk lines 2067-2092); agents/mcp/play/travel.py find(); app/data/maps/Underwater_SeafloorCavern/map.json
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 350581
 ---
 

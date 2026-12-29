@@ -1,13 +1,22 @@
 ---
 id: BUG-004
 team: bugs
+owner_team: engineering
 title: The Pokédex list says 'R DEXNAV' where R does nothing
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 1
 found_by: a player (flying, night1)
 evidence: agents/saved_runs/flying-average-0-night1/bugs.md, bug-2.png (branch claude/night1-m3); app/src/pokedex.c near line 1591
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 156895
 ---
 

@@ -1,13 +1,22 @@
 ---
 id: TLS-049
 team: tools
+owner_team: engineering
 title: `heal` in the Champion's room after the win plays the ending scene on inside its refusal
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 3
 found_by: tools lead
 evidence: normal-2 13:11, ghost-1 14:02, water-2 12:41: the reply to `heal` is "there is no Pokemon Center between rooms", then WALLACE's closing lines and the Hall of Fame screen; agents/mcp/play/services.py heal (`report(g, *g.advance())`)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

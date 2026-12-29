@@ -1,13 +1,22 @@
 ---
 id: TXT-005
 team: text
+owner_team: player-experience
 title: The quest log points to LEGENDS, which is off the screen
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 52
 found_by: text lead
 evidence: 52 games; Victory Road gate; app/src/monotype/mentor.c (QUEST_STORY, QUEST_LEGENDS), quest_log.c ListEntries
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 307593
 ---
 

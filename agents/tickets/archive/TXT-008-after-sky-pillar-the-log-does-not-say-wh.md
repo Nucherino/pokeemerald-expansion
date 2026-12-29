@@ -1,13 +1,22 @@
 ---
 id: TXT-008
 team: text
+owner_team: player-experience
 title: After Sky Pillar the log does not say where to go or stand
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 27
 found_by: text lead
 evidence: 27 games; Sootopolis; mentor.c badges == 7; SkyPillar_Top/scripts.inc:138
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

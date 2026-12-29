@@ -1,13 +1,22 @@
 ---
 id: TLS-021
 team: tools
+owner_team: engineering
 title: state says 'Next: Next:' at the League and keeps 'ELITE FOUR 0 of 4' after the credits
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 5
 found_by: players, night 1 (18 fresh games), second half
 evidence: agents/mcp/play/looking.py:35 with story.py:204; notes of bug, ice, electric, steel
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 122906
 ---
 

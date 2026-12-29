@@ -1,13 +1,22 @@
 ---
 id: TXT-028
 team: text
+owner_team: player-experience
 title: The mentor speaks after a loss to the rival, as after a Gym
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 1
 found_by: orchestrator, round 4
 evidence: three researchers on 959 interview answers: about 106 of 126 games name a boss they could not answer, about 50 add 'with no warning'; app/src/monotype/loss.c
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 228869
 ---
 

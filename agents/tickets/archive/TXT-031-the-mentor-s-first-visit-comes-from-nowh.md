@@ -1,13 +1,22 @@
 ---
 id: TXT-031
 team: text
+owner_team: player-experience
 title: The mentor's first visit comes from nowhere, and the quest log lists the mentor and the Three Trials before anyone has spoken of them
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 1
 found_by: the owner, playing 1.0, Dec 28
 evidence: Owner: 'When the mentor shows up doesn't make sense, and doesn't actually reflect well in the quest log.' Right after the lab the log shows 'Mentor BLAINE: BLAINE is waiting for you. POKeMON CENTER, OLDALE TOWN.' and 'Three Trials: Your next trial opens after BADGE number 3.'; nobody has named a mentor or a trial yet. Birch says nothing of the mentor in the lab; the mentor stands in Oldale's Center and opens with 'PROF. BIRCH wrote to me about you.' The Next Step entry does carry the Route 103 line then (pictured Dec 28).
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 150969
 ---
 

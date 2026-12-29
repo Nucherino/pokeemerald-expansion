@@ -1,13 +1,22 @@
 ---
 id: TLS-040
 team: tools
+owner_team: engineering
 title: `go(to="Pokemon League")` loops in Ever Grande: the rival at the League door is never met
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 49
 found_by: tools lead
 evidence: "going round in a loop" for a League target 106 times in 49 runs, 103 of them "Pokemon League"; bug-average-0 talk lines 3060-3073; agents/mcp/play/travel.py, `far` is "" when the target has two maps (PokemonLeague_1F and 2F)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

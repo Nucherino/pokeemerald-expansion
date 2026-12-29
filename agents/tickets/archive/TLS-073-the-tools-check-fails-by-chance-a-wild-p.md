@@ -1,13 +1,22 @@
 ---
 id: TLS-073
 team: tools
+owner_team: engineering
 title: The tools check fails by chance: a wild Pokémon walks into a trip that is meant to be undisturbed, or a wild fight ends early
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 4
 found_by: the orchestrator
 evidence: tests/play/check_play.py: check_long_text (Route 119, twice), check_replies' Sand Tomb part (once), check_mega's repeat=3 PP count (once), Dec 26
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 105434
 ---
 

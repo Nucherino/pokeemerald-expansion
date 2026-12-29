@@ -1,13 +1,22 @@
 ---
 id: TLS-031
 team: tools
+owner_team: engineering
 title: `buy` answers 'Bought 0 TMxx for 0' when you already own the TM
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 11
 found_by: players, round all54 (first pass)
 evidence: agents/mcp/play/services.py buy (the `Bought {got}` line); fire-average-0, ice-average-1 (two reports)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 0
 ---
 

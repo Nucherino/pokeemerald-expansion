@@ -1,13 +1,22 @@
 ---
 id: BUG-014
 team: bugs
+owner_team: engineering
 title: The credits parade shows the base form, not your regional form
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: small
 seen: 1
 found_by: bug team lead, round 4
 evidence: fighting-average-0-r4s bug-17 note; app/src/credits.c DeterminePokemonToShow
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 81231
 ---
 

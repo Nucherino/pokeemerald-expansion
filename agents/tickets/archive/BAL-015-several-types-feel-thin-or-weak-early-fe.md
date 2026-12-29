@@ -1,13 +1,22 @@
 ---
 id: BAL-015
 team: balance
+owner_team: balance
 title: Several types feel thin or weak early: few catches and few moves of their type
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: hard
 seen: 76
 found_by: balance lead
 evidence: agents/results/balance_all54.md, agents/results/bosses_all54.csv, agents/results/balance_r3x54.md
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 757838
 ---
 

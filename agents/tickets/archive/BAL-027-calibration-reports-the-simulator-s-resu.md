@@ -1,13 +1,22 @@
 ---
 id: BAL-027
 team: balance
+owner_team: balance
 title: Calibration reports: the simulator's results against the owner's bands
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 1
 found_by: orchestrator
 evidence: the owner's calibration brief, Dec 28; agents/sim/calibration/targets.json
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 467748
 ---
 

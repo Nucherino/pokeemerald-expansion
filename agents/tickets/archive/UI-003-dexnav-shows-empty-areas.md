@@ -1,13 +1,22 @@
 ---
 id: UI-003
 team: ui
+owner_team: art
 title: DexNav shows empty areas
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: small
 seen: 10
 found_by: players, fourth look
 evidence: the players' reports of Dec 24 (agents/results/agent_reports.md)
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 146669
 ---
 

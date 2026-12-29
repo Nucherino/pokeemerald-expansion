@@ -1,13 +1,22 @@
 ---
 id: TLS-038
 team: tools
+owner_team: engineering
 title: Tool calls longer than 2 minutes go to the background, and the next calls hang behind them
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: no
+owner_yes: -
 size: normal
 seen: 52
 found_by: tools lead
 evidence: 631 replies "still running after 120s. It was moved to the background" in 52 runs (490 go, 96 state, 23 heal); ghost-average-1 talk lines 1524-1526; agents/mcp/play/common.py CALL_SECONDS = 240; agents/players/playthrough.py MCP_TOOL_TIMEOUT
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 289352
 ---
 

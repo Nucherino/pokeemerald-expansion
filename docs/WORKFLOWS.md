@@ -243,8 +243,9 @@ Players cost tokens: **never start one without the owner's word.**
 
 ## Tickets
 
-`python3 agents/tickets/ticket.py new TEAM "Title"`, `… set ID status approved`, `… board`. The fields and who may move
-a ticket where: `agents/tickets/README.md`.
+`python3 agents/tickets/ticket.py new TEAM "Title"`, `… propose FILE`, `… set ID FIELD VALUE`, `… yes ID DATE "WORDS"`,
+`… move ID STATE`, `… check`, `… board`. The fields, the states, which moves are legal and what each needs:
+`agents/tickets/README.md`.
 
 What a ticket cost: `python3 agents/orchestrator/agent_cost.py FOLDER --by-ticket` adds up, for each ticket, the agents
 whose label names it (`build:TLS-088`, `review:TLS-088`). `FOLDER` is where the session keeps its agents' records: the

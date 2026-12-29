@@ -1,13 +1,22 @@
 ---
 id: ANI-017
 team: animation
+owner_team: art
 title: Psychic: a 90-power move where nothing strikes the target
-status: done
+status: complete
+resume: -
+priority: unknown
 needs_owner: yes
+owner_yes: unknown
 size: normal
 seen: 46
 found_by: animation-lead
 evidence: moves_all54.md: Psychic 119 in 13 games; moves_r2x54.md: 177 in 20; sheet: uv run tests/play/anim_sheet.py "Psychic"
+depends_on: unknown
+paths: unknown
+assignee: unknown
+reviewer: unknown
+tests: unknown
 tokens: 25135
 ---
 
