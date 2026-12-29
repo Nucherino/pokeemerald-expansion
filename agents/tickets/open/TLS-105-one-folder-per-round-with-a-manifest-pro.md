@@ -3,7 +3,7 @@ id: TLS-105
 team: tools
 owner_team: engineering
 title: One folder per round with a manifest, proven on round 4
-status: approved
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -14,9 +14,9 @@ found_by: the owner
 evidence: the owner's instructions after the phase 1 report (Dec 29); agents/results/architecture-audit.md, sections 11, 13, 15
 depends_on: -
 paths: `agents/orchestrator/aggregate.py`, `agents/orchestrator/tests/`, `agents/results/rounds/`, `tests/evidence_check.py` (the new folder may grow), `docs/WORKFLOWS.md`, `docs/README.md`
-assignee: unknown
-reviewer: unknown
-tests: unknown
+assignee: orchestrator
+reviewer: code-reviewer
+tests: agents/orchestrator/tests/test_aggregate.py (10 tests: round 4's stored games read where they lie, and a made-up round with three machines' branches, a job left out and a failed one); aggregate.py r4 --check; tests/evidence_check.py
 tokens: 0
 ---
 
@@ -41,3 +41,10 @@ The audit's steps 3.6 and 5.4: a round's results are spread over two folders and
 - 2026-12-29, the orchestrator: discovered to analyzed.
 - 2026-12-29, the orchestrator: analyzed to proposed.
 - 2026-12-29, the orchestrator: proposed to approved.
+- 2026-12-29, the orchestrator: assignee set to 'orchestrator' (it was 'unknown').
+- 2026-12-29, the orchestrator: approved to implementing.
+- 2026-12-29, the orchestrator: tests set to 'agents/orchestrator/tests/test_aggregate.py (10 tests: round 4's stored games read where they lie, and a made-up round with three machines' branches, a job left out and a failed one); aggregate.py r4 --check; tests/evidence_check.py' (it was 'unknown').
+- 2026-12-29, the orchestrator: implementing to testing.
+- 2026-12-29, the orchestrator: reviewer set to 'code-reviewer' (it was 'unknown').
+- 2026-12-29, orchestrator: built it: agents/orchestrator/aggregate.py and agents/results/rounds/r4/ (round.json written after the fact, manifest.json). Round 4: 126 of 126 planned games found with their files, 959 interview answers, 2,186 pictures, all done with 8 Badges; commit, ROM, model, effort, temper, machine, start and end are unknown for every game and are written as unknown; the round is complete and not shown comparable, and --check does not pass it. No stored file changed (evidence_check: 0 changed or missing). Not built: a game's launcher still writes none of those facts (that touches the players' scripts and waits for the owner's word), and run_round.py (the report's draft) is a later step.
+- 2026-12-29, the orchestrator: testing to review.

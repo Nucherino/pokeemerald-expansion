@@ -309,6 +309,23 @@ nothing.
 - The tools themselves take no lock when run by hand; their emulators are still seen and counted, and a job
   started through `run` waits for them. Nothing here stops a person or an agent from starting a tool beside a job.
 
+## A round's evidence
+
+One folder per round: `agents/results/rounds/ROUND/`. Its `round.json` (written by the orchestrator) says what was
+planned: which games by tag, which jobs, and what is recorded about the round as a whole. `python3
+agents/orchestrator/aggregate.py ROUND` reads the games where they lie (`agents/saved_runs/`, with their rows of
+`agents/results/playthrough_runs.csv`) and the jobs' records (`jobs/ID/record-tryN.json`, as `run_job.py` writes
+them), and writes `manifest.json`: every game and job, each planned one that is missing as missing, each failed one
+as failed, and every fact that no file records as the word `unknown`. It moves and changes no stored file.
+`… ROUND --check` writes nothing and passes only for a round that is complete and shown to share one commit and one
+ROM. `… ROUND --from-branch REF` first copies the round's job records out of a machine's branch, never over a
+record that is here already.
+
+Round 4 (`r4`) is described there after the fact: 126 of 126 games with their files, 959 interview answers, 2,186
+pictures; no game recorded its commit, ROM, model, effort, temper, machine, start or end, so each is `unknown` and
+the round is not shown comparable. Round 5's games are in no branch and have no folder. A game's launcher does not
+write those facts yet: until it does, a new round's manifest has the same gaps.
+
 ## Tickets
 
 `python3 agents/tickets/ticket.py new TEAM "Title"`, `… propose FILE`, `… set ID FIELD VALUE`, `… yes ID DATE "WORDS"`,

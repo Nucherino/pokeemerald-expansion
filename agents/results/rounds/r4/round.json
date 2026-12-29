@@ -1,0 +1,15 @@
+{
+ "round": "r4",
+ "about": "Round 4 (Dec 27): the last look before the release. This description was written afterwards, on Dec 29, from what the repository holds; the round itself recorded none of it.",
+ "games": {"r4e": "every type with every starter", "r4f": "every type with every starter", "r4s": "one game a type"},
+ "jobs": [],
+ "recorded": {
+  "commit": "unknown",
+  "rom_sha1": "unknown",
+  "build": "unknown",
+  "simulator": "unknown",
+  "models": "unknown for each game; agents/results/rounds.md (Dec 27) says of the round as a whole: 108 Haiku at high effort, 18 Sonnet at low",
+  "dates": "agents/results/rounds.md: Dec 27; no game records its start or its end",
+  "machines": "agents/results/rounds.md: 126 players on 18 machines; which game ran on which machine is not recorded"
+ }
+}
