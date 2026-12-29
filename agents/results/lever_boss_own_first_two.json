@@ -1,0 +1,8122 @@
+{
+ "runs": [
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "b05140d37c11c9c193fdea3e23cdda882ce0b803",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "bd693b0c916c",
+   "run": "1d834218e317"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "b05140d37c11c9c193fdea3e23cdda882ce0b803",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "66e1928ef242",
+   "run": "c507347035ca"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "b05140d37c11c9c193fdea3e23cdda882ce0b803",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "02227115a8ea",
+   "run": "4dc95d278d68"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "b05140d37c11c9c193fdea3e23cdda882ce0b803",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "4408cd71bcdb",
+   "run": "ffa3faba79cc"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "b05140d37c11c9c193fdea3e23cdda882ce0b803",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "02227115a8ea",
+   "run": "a829e6e55fed"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "NORMAL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "b05140d37c11c9c193fdea3e23cdda882ce0b803",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "4408cd71bcdb",
+   "run": "43d905f4f9a9"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "FIGHTING"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "cf41dc9a6397f9798d5084512dde8329f7608f7b",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "2776f855c2d4",
+   "run": "eb1f48b5c2e9"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "FIGHTING"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "cf41dc9a6397f9798d5084512dde8329f7608f7b",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "88b765b9b6ce",
+   "run": "b007a7f9052f"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "FIGHTING"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "cf41dc9a6397f9798d5084512dde8329f7608f7b",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "7eaf0c81459b",
+   "run": "560f63000bd2"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "FIGHTING"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "cf41dc9a6397f9798d5084512dde8329f7608f7b",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "1a3f97bbfb34",
+   "run": "b04b394d27d3"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "FIGHTING"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "cf41dc9a6397f9798d5084512dde8329f7608f7b",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "7eaf0c81459b",
+   "run": "2b61bf44d8df"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "FIGHTING"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "cf41dc9a6397f9798d5084512dde8329f7608f7b",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "1a3f97bbfb34",
+   "run": "c54317737348"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "FLYING"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "86b5eecb13683d33e457bc3a3f2112e8c331e264",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "cd056b0926c6",
+   "run": "d1ae4b8b0ee6"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "FLYING"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "86b5eecb13683d33e457bc3a3f2112e8c331e264",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "3629bb36382b",
+   "run": "1c73f3b10e3a"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "FLYING"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "86b5eecb13683d33e457bc3a3f2112e8c331e264",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "2c92c27d89ef",
+   "run": "18c9e396ffa8"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "FLYING"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "86b5eecb13683d33e457bc3a3f2112e8c331e264",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "af9ea93b8d8d",
+   "run": "5e4a9647b37b"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "FLYING"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "86b5eecb13683d33e457bc3a3f2112e8c331e264",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "2c92c27d89ef",
+   "run": "49ea19fb99f1"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "FLYING"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "86b5eecb13683d33e457bc3a3f2112e8c331e264",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "af9ea93b8d8d",
+   "run": "2993af4bf12d"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "POISON"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "a4b16de4a4740758b3d966fc03fc2a97aaa8a4e8",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "4f2abf9a2e53",
+   "run": "4f046d9209e2"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "POISON"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "a4b16de4a4740758b3d966fc03fc2a97aaa8a4e8",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "16c6dff75327",
+   "run": "fed1ceec8753"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "POISON"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "a4b16de4a4740758b3d966fc03fc2a97aaa8a4e8",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "c18e491baca9",
+   "run": "786eb7c89d4b"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "POISON"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "a4b16de4a4740758b3d966fc03fc2a97aaa8a4e8",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "50fa8642bc34",
+   "run": "e142a4675360"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "POISON"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "a4b16de4a4740758b3d966fc03fc2a97aaa8a4e8",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "c18e491baca9",
+   "run": "31106407aca4"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "POISON"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "a4b16de4a4740758b3d966fc03fc2a97aaa8a4e8",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "50fa8642bc34",
+   "run": "dd8a81d990e4"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "GROUND"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "469f9612b95b01a295e1905c92b3850505a4a793",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "084901aefcb7",
+   "run": "6167af0f1de8"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "GROUND"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "469f9612b95b01a295e1905c92b3850505a4a793",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "a7336b7cb405",
+   "run": "51858962c58b"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "GROUND"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "469f9612b95b01a295e1905c92b3850505a4a793",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "97620250da7c",
+   "run": "31cd0818b6af"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "GROUND"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "469f9612b95b01a295e1905c92b3850505a4a793",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "4ffd8e2b3658",
+   "run": "9b3ad5b4f9ad"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "GROUND"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "469f9612b95b01a295e1905c92b3850505a4a793",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "97620250da7c",
+   "run": "06d426e3b66e"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "GROUND"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "469f9612b95b01a295e1905c92b3850505a4a793",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "4ffd8e2b3658",
+   "run": "c821f0d2e086"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "ROCK"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "4397937ce322f12c51155a34636d06859d904b24",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "b97974423c2b",
+   "run": "62276d76cf07"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "ROCK"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "4397937ce322f12c51155a34636d06859d904b24",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "1579cbc80771",
+   "run": "e9fc7b18f7bc"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "ROCK"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "4397937ce322f12c51155a34636d06859d904b24",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "d17170772a7b",
+   "run": "682584e93478"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "ROCK"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "4397937ce322f12c51155a34636d06859d904b24",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "37aa6e6798d1",
+   "run": "ed84b4c1adc9"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "ROCK"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "4397937ce322f12c51155a34636d06859d904b24",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "d17170772a7b",
+   "run": "b33c3134390c"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "ROCK"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "4397937ce322f12c51155a34636d06859d904b24",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "37aa6e6798d1",
+   "run": "5fb56f8dca09"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "BUG"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "59036ce75d84f05b2d4589fc995a88d664c1ef36",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "d2923eb3c56a",
+   "run": "b047ec4b9497"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "BUG"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "59036ce75d84f05b2d4589fc995a88d664c1ef36",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "2aa2318ebe5d",
+   "run": "33066a33c398"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "BUG"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "59036ce75d84f05b2d4589fc995a88d664c1ef36",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "f9fa0d306134",
+   "run": "e37bf239123b"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "BUG"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "59036ce75d84f05b2d4589fc995a88d664c1ef36",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "2a8827cc2a8c",
+   "run": "30f38d6baf61"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "BUG"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "59036ce75d84f05b2d4589fc995a88d664c1ef36",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "f9fa0d306134",
+   "run": "2759547c4043"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "BUG"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "59036ce75d84f05b2d4589fc995a88d664c1ef36",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "2a8827cc2a8c",
+   "run": "6b7d1e89aee9"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "GHOST"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "4a2f86962d5c94b3e382883fc46ff6110503fa4f",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "dc7485c61701",
+   "run": "95a050cbf049"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "GHOST"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "4a2f86962d5c94b3e382883fc46ff6110503fa4f",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "7fec70af7e88",
+   "run": "89611e13174f"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "GHOST"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "4a2f86962d5c94b3e382883fc46ff6110503fa4f",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "e097a8ff184d",
+   "run": "f4538ab748f8"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "GHOST"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "4a2f86962d5c94b3e382883fc46ff6110503fa4f",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "c1a7def591d3",
+   "run": "80f5b1e5ce87"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "GHOST"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "4a2f86962d5c94b3e382883fc46ff6110503fa4f",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "e097a8ff184d",
+   "run": "3c07b54372fa"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "GHOST"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "4a2f86962d5c94b3e382883fc46ff6110503fa4f",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "c1a7def591d3",
+   "run": "45046b129801"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "STEEL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "2260de6e7ac76d6f37a47973b2b86c8702893711",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "9658bde7af15",
+   "run": "46e31a6e3b67"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "STEEL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "2260de6e7ac76d6f37a47973b2b86c8702893711",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "3aca09d917d1",
+   "run": "3b6154dd1bc3"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "STEEL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "2260de6e7ac76d6f37a47973b2b86c8702893711",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "2ee11fe06e2d",
+   "run": "5c698e35973e"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "STEEL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "2260de6e7ac76d6f37a47973b2b86c8702893711",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "fa7d3b55af93",
+   "run": "ae500d37927f"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "STEEL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "2260de6e7ac76d6f37a47973b2b86c8702893711",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "2ee11fe06e2d",
+   "run": "00865a0131e1"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "STEEL"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "2260de6e7ac76d6f37a47973b2b86c8702893711",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "fa7d3b55af93",
+   "run": "a084aee8a9ad"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "FIRE"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "586af11614f993a360f826b8c55ba83b1b6f1156",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "b22ee6bd9a30",
+   "run": "f8d66798e590"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "FIRE"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "586af11614f993a360f826b8c55ba83b1b6f1156",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "52a11d9a77ff",
+   "run": "eeed0c334e79"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "FIRE"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "586af11614f993a360f826b8c55ba83b1b6f1156",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "171a391f327d",
+   "run": "90f748fa28a2"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "FIRE"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "586af11614f993a360f826b8c55ba83b1b6f1156",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "6621481cc75d",
+   "run": "84c761cc4648"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "FIRE"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "586af11614f993a360f826b8c55ba83b1b6f1156",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "171a391f327d",
+   "run": "22f819ab4647"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "FIRE"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "586af11614f993a360f826b8c55ba83b1b6f1156",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "6621481cc75d",
+   "run": "1b0c2478f378"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "WATER"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "06c809ec8c536a647d920f726c01c8742040c08f",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "40a030697097",
+   "run": "516e629aafa0"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "WATER"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "06c809ec8c536a647d920f726c01c8742040c08f",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "83e8c3a1dd9a",
+   "run": "e549c38ff129"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "WATER"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "06c809ec8c536a647d920f726c01c8742040c08f",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "449718cce84a",
+   "run": "04a388e0f4a7"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "WATER"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "06c809ec8c536a647d920f726c01c8742040c08f",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "18a102b71894",
+   "run": "1d29da43fb7f"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "WATER"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "06c809ec8c536a647d920f726c01c8742040c08f",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "449718cce84a",
+   "run": "0c345e626c5e"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "WATER"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "06c809ec8c536a647d920f726c01c8742040c08f",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "18a102b71894",
+   "run": "77ede5da3d93"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "GRASS"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "3aed9d0f22515f7ced6c326173e23492f71e3e9a",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "bfc45e427099",
+   "run": "63654cef5c76"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "GRASS"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "3aed9d0f22515f7ced6c326173e23492f71e3e9a",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "64334c93edd0",
+   "run": "716f0a13cf42"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "GRASS"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "3aed9d0f22515f7ced6c326173e23492f71e3e9a",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "7fa860cbdc5e",
+   "run": "f5a5a5d42ad9"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "GRASS"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "3aed9d0f22515f7ced6c326173e23492f71e3e9a",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "ff8aaa29db12",
+   "run": "3e60783425b2"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "GRASS"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "3aed9d0f22515f7ced6c326173e23492f71e3e9a",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "7fa860cbdc5e",
+   "run": "5ac44ee74a16"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "GRASS"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "3aed9d0f22515f7ced6c326173e23492f71e3e9a",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "ff8aaa29db12",
+   "run": "c2254c4caccf"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "ELECTRIC"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "39168ec29265663440b13fc35d5ffae3543f042c",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "3a08a82ca052",
+   "run": "ce0d04072c76"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "ELECTRIC"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "39168ec29265663440b13fc35d5ffae3543f042c",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "0150b3263f30",
+   "run": "7e67dfbadcf6"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "ELECTRIC"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "39168ec29265663440b13fc35d5ffae3543f042c",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "9b830220f3fc",
+   "run": "c48ef6c3aa61"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "ELECTRIC"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "39168ec29265663440b13fc35d5ffae3543f042c",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "853c029a52cf",
+   "run": "275dae885c5b"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "ELECTRIC"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "39168ec29265663440b13fc35d5ffae3543f042c",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "9b830220f3fc",
+   "run": "4a886a6823d1"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "ELECTRIC"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "39168ec29265663440b13fc35d5ffae3543f042c",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "853c029a52cf",
+   "run": "ba4e520e6dfc"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "PSYCHIC"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "165c18dc071deb7831ac248eb2be927cf787cc6a",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "81e55337a941",
+   "run": "2e3ab8629743"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "PSYCHIC"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "165c18dc071deb7831ac248eb2be927cf787cc6a",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "711c159fe3c2",
+   "run": "492ac1386cb8"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "PSYCHIC"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "165c18dc071deb7831ac248eb2be927cf787cc6a",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "86fa67462e4e",
+   "run": "0b8202d3e689"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "PSYCHIC"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "165c18dc071deb7831ac248eb2be927cf787cc6a",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "d914b4253c54",
+   "run": "5747351ca9a8"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "PSYCHIC"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "165c18dc071deb7831ac248eb2be927cf787cc6a",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "86fa67462e4e",
+   "run": "e78e188e3415"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "PSYCHIC"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "165c18dc071deb7831ac248eb2be927cf787cc6a",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "d914b4253c54",
+   "run": "913b9ebdfc28"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "ICE"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "cb42b5f3f1f8784cce2a6392eda8cb1c4be284b6",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "9be1f8d8fdfa",
+   "run": "b5eaea736b5a"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "ICE"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "cb42b5f3f1f8784cce2a6392eda8cb1c4be284b6",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "dd3552cf7d43",
+   "run": "64b2707f5e1d"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "ICE"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "cb42b5f3f1f8784cce2a6392eda8cb1c4be284b6",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "089692cc94ce",
+   "run": "72f3801e165e"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "ICE"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "cb42b5f3f1f8784cce2a6392eda8cb1c4be284b6",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "a28175e2c5f5",
+   "run": "4cb4cca87604"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "ICE"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "cb42b5f3f1f8784cce2a6392eda8cb1c4be284b6",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "089692cc94ce",
+   "run": "3e4127f0dbfa"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "ICE"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "cb42b5f3f1f8784cce2a6392eda8cb1c4be284b6",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "a28175e2c5f5",
+   "run": "c6e3fb094995"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "DRAGON"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "fa211595c3bcd0a7895b3d76850172fc8a2f4f04",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "a9ca608b003e",
+   "run": "345224d2870d"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "DRAGON"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "fa211595c3bcd0a7895b3d76850172fc8a2f4f04",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "05b0a9b264af",
+   "run": "32ac23fe93c5"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "DRAGON"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "fa211595c3bcd0a7895b3d76850172fc8a2f4f04",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "8139fb2d2b35",
+   "run": "e83ee2872086"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "DRAGON"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "fa211595c3bcd0a7895b3d76850172fc8a2f4f04",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "9e8ee476ae8f",
+   "run": "52eae527c001"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "DRAGON"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "fa211595c3bcd0a7895b3d76850172fc8a2f4f04",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "8139fb2d2b35",
+   "run": "a2f96afcd518"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "DRAGON"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "fa211595c3bcd0a7895b3d76850172fc8a2f4f04",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "9e8ee476ae8f",
+   "run": "6aac814dd839"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "DARK"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "171c98e58555b321859a370cc8656e4506d64713",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "8e2efcea12b0",
+   "run": "f9e159131758"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "DARK"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "171c98e58555b321859a370cc8656e4506d64713",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "b69c02d0c9e7",
+   "run": "8a5fef4f6113"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "DARK"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "171c98e58555b321859a370cc8656e4506d64713",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "c2392b596014",
+   "run": "5d4e020e21bb"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "DARK"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "171c98e58555b321859a370cc8656e4506d64713",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "619207583f05",
+   "run": "ee075d9146a1"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "DARK"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "171c98e58555b321859a370cc8656e4506d64713",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "c2392b596014",
+   "run": "a5b4d7c9167b"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "DARK"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "171c98e58555b321859a370cc8656e4506d64713",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "619207583f05",
+   "run": "28f355618e8f"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "FAIRY"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "82fea7dd702622eb9f0f5f0d7c1dcc7c764e12b2",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "ddd0e8908261",
+   "run": "31cf2b084148"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "FAIRY"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "82fea7dd702622eb9f0f5f0d7c1dcc7c764e12b2",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "4becce3fad78",
+   "run": "3a4ac993a447"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "FAIRY"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "82fea7dd702622eb9f0f5f0d7c1dcc7c764e12b2",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "225db79d318a",
+   "run": "43c55c7c4563"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -1,
+     -2
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "FAIRY"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "82fea7dd702622eb9f0f5f0d7c1dcc7c764e12b2",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "086470028f32",
+   "run": "dbe9175a6414"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "BRENDAN_ROUTE_103_MUDKIP"
+    ],
+    "types": [
+     "FAIRY"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "82fea7dd702622eb9f0f5f0d7c1dcc7c764e12b2",
+   "uncommitted": true,
+   "fights": 20,
+   "seeds": "225db79d318a",
+   "run": "4bb42df506f7"
+  },
+  {
+   "config": "27e17eed0f54",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     }
+    },
+    "rom": "18da590237acaad4658556364b0ceb2705436a89",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "531515e238a6540905b6379fe06d33b03e08d487",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     -3,
+     -4
+    ],
+    "profile": "boss_own_first_two",
+    "seed": 0,
+    "n": 10,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1",
+     "BRENDAN_RUSTBORO_MUDKIP",
+     "BRAWLY_1",
+     "BRENDAN_ROUTE_110_MUDKIP",
+     "WALLY_MAUVILLE",
+     "WATTSON_1",
+     "FLANNERY_1",
+     "NORMAN_1",
+     "BRENDAN_ROUTE_119_MUDKIP",
+     "WINONA_1",
+     "BRENDAN_LILYCOVE_MUDKIP",
+     "TATE_AND_LIZA_1",
+     "JUAN_1",
+     "WALLY_VR_1",
+     "BRENDAN_EVER_GRANDE",
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "FAIRY"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {
+      "boss_pair": 0
+     },
+     "per_boss": {}
+    }
+   },
+   "commit": "82fea7dd702622eb9f0f5f0d7c1dcc7c764e12b2",
+   "uncommitted": true,
+   "fights": 1200,
+   "seeds": "086470028f32",
+   "run": "0a69183e78c9"
+  }
+ ]
+}

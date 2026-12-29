@@ -18,11 +18,24 @@ is what a new session needs; the Dec 28 block below is how it came about.**
   `make check` 5,828 passed and 0 failed of 6,266, smoke 55 of 55, the palettes, double-KO, server, harness and play
   checks, the document check, the sets, the calibration check and its tests, the showcase's data unchanged. Both
   tickets are done; no ticket is open.
-- **The lever run's first five profiles are in** from all 18 machines (baseline, boss_sharp, boss_plain, advice_one,
-  advice_no_tm: 284,000 fights, one configuration a profile). A first reading, told to the owner: a sharper AI moves
-  little (-2 points on average; only the rival in Rustboro, -19), a plainer AI moves much the wrong way (+19), the
-  advised TM is worth 4 points on average (14 at Roxanne, 10 at Brawly, next to nothing from Route 110 on), one
-  advised Pokémon instead of three 2. The other eleven profiles are still being fought.
+- **The first lever run is whole and in `dev` (Dec 29, 08:45 UTC).** All 18 machines, 16 profiles: 1,008,720 rows,
+  no row twice, one configuration a profile, no fight missing; packed by profile as
+  `agents/results/lever_PROFILE.csv.gz` (40 MB) with the runs' settings in `lever_PROFILE.json`. The report:
+  `agents/results/calibration_lev/` (`SENSITIVITY.md`, `ADJUSTMENTS.md` by boss, `levers.csv`, a picture a switch).
+  Every machine's ROM had the same bytes as this one's (sha1 `18da5902…`): after BUG-018 the configuration of the
+  base is one, `12abda0099dc`, on all 18.
+  - What a switch moved over all bosses, mean change in points: plain AI +19, one Pokémon fewer +9, levels spread
+    farther +8, softer pair +8 (where a boss has one), no items +6, a TM move more +4, catch later +1, own first two
+    0, TMs later 0, no relief -1, catch earlier -1, sharp AI -2, one advised Pokémon -2, no advised TM -4, levels
+    spread nearer -9.
+  - Where the bosses stand (pooled cells below / in / above the bands, the game as it is): far too hard: Brawly
+    23/4/0, rival Route 110 25/2/0, rival Route 119 22/3/2, rival Lilycove 20/6/1, rival Ever Grande 17/7/3; mixed:
+    Roxanne 8/12/7, rival Rustboro 6/10/11, Wally Mauville 13/5/9, Wattson 5/15/7; too easy: Flannery 0/8/19, Norman
+    2/9/16, Winona 0/1/26, Tate and Liza 0/1/26, Juan 0/6/21, Wally Victory Road 3/11/13, Sidney 4/9/14, Phoebe
+    4/5/18, Glacia 0/3/24, Drake 2/6/19, Wallace 1/6/20.
+  - No single switch closes the distance over all bosses (each is too hard somewhere and too easy elsewhere): the
+    proposals are by boss. Next: the proposals to the owner, by name; on their yes, a second lever run of the
+    combined settings before anything changes in the game.
 - **Answered (the owner, Dec 29, 03:20 UTC): "The new fights without advice".** Strong, neutral and weak are read
   from the measured run's fights without advice; the classes are saved in
   `agents/sim/calibration/matchups_measured.csv` (`matchup.py --save`) and are the default of `report.py`, `plan.py`
@@ -32,15 +45,11 @@ is what a new session needs; the Dec 28 block below is how it came about.**
   sent to the 18 machines to run in their first checkout when their lever run has ended (log to end `ALL-DONE-4`).
   When it is in: join as before, pack into `agents/results/sim_ctl_TYPE.csv.gz`, `matchup.py --save` once more (then
   the classes stand), `report.py` into `calibration_ctl` and `calibration_ctl_measured`, `check.py`.
-- **Running now: the first lever run** on the 18 simulator machines (sent 02:20 UTC, about 6.5 hours; see the
-  bullet "The first lever run" below). The machines are cloud sessions of this account titled by their type; a new
-  session finds them with the session list and sends each a message (their brief:
-  `agents/sim/calibration/MACHINE.md`). Their results are on `claude/lev-TYPE` (lever run) and `claude/ctl-TYPE`
-  (the measured run, already in `dev` packed). When all 18 have sent their last word: fetch `claude/lev-*`, put
-  `agents/results/lever_*` into `dev` packed, `uv run agents/sim/calibration/levers.py BASE… --variant CSV… --out
-  agents/results/calibration_lev`, then write the named proposals for each boss for the owner (the brief: "Recommend
-  specific adjustments for each boss. Do not apply changes silently."). Then archive the 18 machines and add their
-  cost to `agents/results/rounds.md`.
+- **The 18 simulator machines** are cloud sessions of this account titled by their type; a new session finds them
+  with the session list and sends each a message (their brief: `agents/sim/calibration/MACHINE.md`). Each keeps a
+  first checkout (branch `claude/ctl-TYPE`, the measured run's ROM, never rebuilt) and a second one for lever runs
+  (branch `claude/lev-TYPE`, built at `26d8f2c7d8`). They are archived when no more runs are wanted; their cost goes
+  into `agents/results/rounds.md` then.
 - **Nothing about a boss, a wild list, the advice or experience changes without the owner's yes to a named proposal.**
 - Still owed, no hurry: `showcase/look.png` retaken (the auras changed); the mentor's advice table with TM prices;
   round 5's players' UI notes digested; old `claude/*` branches are the owner's to delete.

@@ -1,0 +1,27 @@
+{
+ "base": [
+  "agents/results/lever_baseline.csv.gz"
+ ],
+ "variants": [
+  "agents/results/lever_advice_no_tm.csv.gz",
+  "agents/results/lever_advice_one.csv.gz",
+  "agents/results/lever_boss_no_items.csv.gz",
+  "agents/results/lever_boss_no_relief.csv.gz",
+  "agents/results/lever_boss_one_fewer.csv.gz",
+  "agents/results/lever_boss_own_first_two.csv.gz",
+  "agents/results/lever_boss_plain.csv.gz",
+  "agents/results/lever_boss_sharp.csv.gz",
+  "agents/results/lever_boss_soft_pair.csv.gz",
+  "agents/results/lever_boss_spread_far.csv.gz",
+  "agents/results/lever_boss_spread_near.csv.gz",
+  "agents/results/lever_catch_earlier.csv.gz",
+  "agents/results/lever_catch_later.csv.gz",
+  "agents/results/lever_tm_move_more.csv.gz",
+  "agents/results/lever_tms_later.csv.gz"
+ ],
+ "base_config": null,
+ "matchups": "measured",
+ "matchup_fights": null,
+ "few": 50,
+ "pictures": true
+}
