@@ -2,7 +2,7 @@
 id: BAL-034
 team: balance
 title: Put the second combined measurement into the game: 17 bosses, each its measured change
-status: approved
+status: review
 needs_owner: yes
 size: normal
 seen: 1
@@ -74,3 +74,22 @@ Do not run the story check (the orchestrator does) and do not run simulations be
 default. Stop and report if a boss cannot be given exactly what its switch did.
 
 ## Log
+
+2026-12-29, built on `claude/BAL-034`.
+- Changed: levels in `trainers.party` (nine bosses, pairs and spares too); `.rematchPairsOnly` for Roxanne, Winona, Tate
+  and Liza (`bosses.h`; `PickMonotypeBossParty` takes a `rematch` argument); `sMonotypeBossAis` applied in `GetAiFlags`
+  (not in `trainers.party`: AI flags are in the checksum that draws a trainer's genders); `spread`, `fewer`, `bare` in
+  `TeamStage` (`rivals.h`). The switches and the game share `MonotypeApplyBossAi` and `MonotypeDropLowestMon`.
+- The rival's dropped Pokémon is the same place for every type of player (the others are all one level, so the later
+  one): on Route 119 it is one he had on Route 110, and it is back in Lilycove, where the Route 119 catch is out.
+- The same seeds: 102 fights (the 17 bosses; Fighting, Electric, Dark; full advice; delta -1; 2 each) on `45a7651c55`
+  with the switches (Drake `boss_spread=2`) and on this build with none: every column alike but `levers`, `profile`,
+  `config`, and `frames` in 5 rows. The rival was fought as Brendan with Mudkip only.
+- Checks: `make -j4`; `make check -j4` 6270 total, 5832 passed, none failed (then a blank line removed, and the Monotype
+  tests again: 156 of 156); `smoke.py` 55/55; `check_sets.py` silent; `docs_check.py` 0 missing; calibration `check.py`
+  0 faults and its 42 tests; showcase data made again and equal. Story check not run. Showcase page not looked at.
+- Not done, for the owner: 18 mentor lines and the rival's words at the League's door still say he has a MEGA STONE
+  (`monotype_mentor_text.py`, `monotype_boss_text.py`; his Mega line in battle can no longer play). `showcase/index.html`
+  still says the last fight has a Mega, and that the rival's lead is two levels above the rest (its level numbers are
+  right). `gym_advice.h` was not made again: a rerun now changes 35 of its 144 rows (Roxanne, Flannery, Winona, Tate and
+  Liza, Juan), and the measured teams followed the old ones.

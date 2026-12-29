@@ -24,6 +24,7 @@
 #include "recorded_battle.h"
 #include "util.h"
 #include "script.h"
+#include "monotype.h"
 #include "monotype_sim.h"
 #include "constants/abilities.h"
 #include "constants/battle_ai.h"
@@ -284,7 +285,7 @@ u64 GetAiFlags(u16 trainerId, enum BattlerId battler)
         else if (HasAnyBattleFlags(BATTLE_TYPE_FRONTIER | BATTLE_TYPE_EREADER_TRAINER | BATTLE_TYPE_TRAINER_HILL | BATTLE_TYPE_SECRET_BASE))
             flags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_CHECK_VIABILITY | AI_FLAG_TRY_TO_FAINT;
         else
-            flags = GetTrainerAIFlagsFromId(trainerId);
+            flags = GetMonotypeBossAiFlags(trainerId, GetTrainerAIFlagsFromId(trainerId)); // Monotype: some bosses play another way
         if (!IsOnPlayerSide(battler)) // the balance simulator's what-if: a boss that plays another way
             flags = MonotypeSim_ChangeAiFlags(flags);
     }

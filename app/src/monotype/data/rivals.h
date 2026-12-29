@@ -37,6 +37,10 @@ struct TeamStage
     u8 size;
     u8 simLevel;
     bool8 mega; // one Pokémon holds its Mega Stone, if any of them has a Mega
+    // The owner, Dec 29 (BAL-034): what this one fight changes. The earlier fights' picks are made as before.
+    s8 spread;  // the others this many levels nearer the lead (below 0: further under it)
+    u8 fewer;   // comes without so many of its lowest Pokémon (of two alike the later one)
+    bool8 bare; // its Pokémon hold nothing
 };
 
 static const struct TeamStage sRivalStages[] =
@@ -44,9 +48,9 @@ static const struct TeamStage sRivalStages[] =
     {0, 5, 1, 8},   // Route 103: you have a starter at Lv5-7. The one Pokémon there is at this level itself (no lead's two on top)
     {1, 13, 2, 15}, // Rustboro (14 until real players won 56% of it; simLevel stays: they arrive the same)
     {2, 18, 3, 20}, // Route 110
-    {5, 30, 4, 31}, // Route 119
-    {6, 40, 5, 45},   // Lilycove: the lead is 42 (players arrive at 48)
-    {8, 64, 6, 63, TRUE}, // Ever Grande, before the League, the lead 66 (real players won 92% at 62): after the legendary spots and the rematches
+    {5, 30, 4, 31, .spread = -2, .fewer = 1}, // Route 119: three fight, the others 28, the lead 32
+    {6, 40, 5, 45, .spread = -1, .fewer = 1}, // Lilycove: four fight, the others 39, the lead 42 (players arrive at 48)
+    {8, 64, 6, 63, .bare = TRUE}, // Ever Grande, before the League, the lead 66 (real players won 92% at 62): after the legendary spots and the rematches
 };
 
 static const struct TeamStage sWallyStages[] =

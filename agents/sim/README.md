@@ -90,6 +90,11 @@ a ROM for the idea; `--profile NAME` takes them from `calibration/profiles/NAME.
 `per_boss`, which overrides them for a boss). They stand for things the game could openly do. None touches a stat, an
 accuracy, a critical hit or a result. Nothing in the real game reads them.
 
+**The switches count from the game as it is.** `combined_2` went into the game on Dec 29 (BAL-034; `docs/DESIGN.md` says
+boss by boss): `boss_spread=0` is now the nearer team, `boss_size=0` the rival's smaller one, `boss_ai=as_is` the boss's
+new play, and `boss_pair=as_is` no pair for Roxanne, Winona, and Tate & Liza. So `combined_1` and `combined_2` are history:
+they were read against the game before, and `--profile` with either on this build changes those bosses a second time.
+
 | Switch | As it is | What it does |
 |---|---|---|
 | `catch=N` | 0 | Lever 1. The player's own catches come from what the type can have N Badges later (+) or earlier (−). A place keeps its Pokémon unless that one is not to be had, or a newcomer is drawn before it. Starter, guardians and legendaries stay |
@@ -200,7 +205,7 @@ Its report, every switch against the base by matched pairs: `agents/results/cali
 
 `calibration/profiles/combined_1.json` (Dec 29) is the first profile with `per_boss`: for every boss the switches the
 first lever run found to move it toward the bands, together (the hard fights eased, the easy ones made harder). It is
-a measurement for the owner's decision, like every profile: nothing of it is in the game. Fought on all 18 machines
+a measurement for the owner's decision, and it was not taken as it is. Fought on all 18 machines
 (65,880 rows, `agents/results/lever_combined_1.csv.gz`) and read as a variant of `agents/results/calibration_lev/`:
 the pooled cells in their band went from 127 to 193 of 542.
 
@@ -208,8 +213,9 @@ A rival or Wally fight has one band for every advice, the partial advice's (the 
 `calibration/targets.json`): the mentor advises for no such fight, so its three advice rows win alike. Every boss from
 Flannery on has the same one band (the owner, Dec 29): there the advice is worth 0 to 9 points, where three bands ask 24.
 `calibration/profiles/combined_2.json` is the second combined measurement, tuned to those bands. Fought on all 18
-machines (65,880 rows, `agents/results/lever_combined_2.csv.gz`): the pooled cells in their band go from 127 today
-to 264 of 542.
+machines (65,880 rows, `agents/results/lever_combined_2.csv.gz`): the pooled cells in their band go from 127 on the
+game of that day to 264 of 542. The owner took it, with `boss_spread=2` for Drake in place of his `boss_relief=0`: it is
+the game since BAL-034, and the file is history (it says what was measured, against the game before).
 
 How to read a report (the last ones: `agents/results/calibration_ctl/`, and `calibration_r5t/` for the owner's tables):
 

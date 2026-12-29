@@ -137,9 +137,30 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   rival at 79% HP and won 31% of first tries. The simulator starts those fights at full HP.
 - **Gyms** keep their type; team sizes 3/4/4/5/5/6/6/6. Three spare pairs per Gym; the player's type decides
   which pair fills the first two slots (`sMonotypeBosses`). Some whole teams are a level higher against types
-  that won over 90%.
+  that won over 90%. **Roxanne, Winona and Tate & Liza send their own first two against every type** in the first fight
+  (the owner, Dec 29; see below): their pairs are the rematches'.
 - **The rival and Wally** are built from the tables a player of their type catches from
   (`app/src/monotype/teams.c`), with per-type level shifts. **The League** has pairs and per-type level shifts too.
+- **The second combined measurement is in the game** (the owner, Dec 29, BAL-034): the simulator profile
+  `agents/sim/calibration/profiles/combined_2.json` (65,880 fights, `agents/results/lever_combined_2.csv.gz`), boss by
+  boss, with one change: Drake's others stand 2 levels nearer his ace, as `boss_spread=2`, and he keeps easing against
+  the types he eased for. First fights only; the rematches are as before.
+
+  | Boss | What changed |
+  |---|---|
+  | Roxanne, Winona, Tate & Liza | their own first two against every type, no pair |
+  | Flannery, Juan, Wallace, Drake | every Pokémon but the ace 2 levels nearer it, never above it (pairs and spares too) |
+  | Norman | the same, 1 level |
+  | Winona, Tate & Liza, Phoebe, Glacia | the same, 4 levels |
+  | Brawly; the rival on Route 110 | plain AI: `Check Bad Move`, and the ace still comes out last |
+  | Wally on Victory Road, Sidney, Glacia | sharp AI: also `Smart Switching`, `PP Stall Prevention`, `Weigh Ability Prediction` (`sMonotypeBossAis`) |
+  | The rival on Route 119 | without his lowest Pokémon (three fight), the others 2 levels down: 4 under the lead |
+  | The rival in Lilycove | without his lowest Pokémon (four fight), the others 1 level down: 3 under the lead |
+  | The rival at Ever Grande | his Pokémon hold nothing, so he has no Mega Evolution |
+
+  The level shifts by type, `sMonotypeSwaps` and everyone's level relief are as they were.
+  The mentor's advice before a Gym (`app/src/monotype/data/gym_advice.h`) was not made again: it is what the measured
+  teams followed. A rerun of `app/dev_scripts/monotype_gym_advice.py` now would read the new teams and change some of it.
 - **Win targets (the owner, Dec 28): a band for each of 27 cells**, in `agents/sim/calibration/targets.json`: the
   matchup (strong, neutral, weak: a type 10 points or more above, within 9 of, or 10 or more below that boss's rate
   over all types) by the mentor's advice (all of it, some, none) by the party's median level against the boss's
@@ -200,7 +221,8 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   Lower again on Route 110 (the owner, Dec 27) for the four types whose players lost it most (first tries: Normal 0 of 7,
   Fighting 1 of 7, Ghost 2 of 6, Grass 2 of 7): Normal two levels (lead 19, a Riolu, as against Dark), Fighting, Ghost and
   Grass one (leads 18, 19, 17). Simulated wins: Normal 6 to 90%, Fighting 40 to 54%, Ghost 46 to 56%, Grass 52 to 69%.
-- **Tate & Liza and Wallace switch out of bad matchups** (`Smart Switching`); Juan does not. `Deep Partner Thinking` was tried on the
+- **Tate & Liza, Wallace, Sidney, Glacia and Wally on Victory Road switch out of bad matchups** (`Smart Switching`);
+  Juan does not. `Deep Partner Thinking` was tried on the
   twins: no gain in the simulator, and it can freeze a double battle in this version of the base project (BAL-009).
 - **The trainers inside the Gyms** (about 890 played fights, none lost) stand two to five levels under their Leader's ace instead of
   five to sixteen, evolved where the level says so: 8 or 9, 13 or 14, 21, 27 to 29, 30, 34 to 37, 44 or 45, 47 to 50. No trainer was taken out.
@@ -211,7 +233,7 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   - Sidney: Mightyena, Shiftry, Cacturne, Crawdaunt (Life Orb), **Houndoom** (Life Orb), Mega Absol.
     Against Psychic, Liepard and Skuntank stand in for Crawdaunt and Houndoom.
   - Phoebe: Dusclops, Sableye, Drifblim, Mismagius, **Dusknoir** (Leftovers), Mega Banette.
-  - Glacia: Dewgong, Froslass, Cloyster, Walrein, **Lapras**, Mega Glalie. Her own five are as they were; only the Mega holds an item.
+  - Glacia: Dewgong, Froslass, Cloyster, Walrein, **Lapras**, Mega Glalie. Her own five have the sets they had; only the Mega holds an item.
   - Drake: Shelgon, Altaria, Flygon, Druddigon, **Dragonite**, Mega Salamence.
   - Wallace: Wailord, Tentacruel, Ludicolo (Life Orb), Whiscash, Milotic, Mega Gyarados, the same six a level higher, every one with an item.
     Wailord brings a Choice Scarf with Water Spout, Surf, Ice Beam and Earthquake; Seaking, who stands in for Whiscash against ten types,

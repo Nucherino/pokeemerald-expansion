@@ -17,15 +17,17 @@ static const struct
     u16 rematchId; // a Gym Leader's rematch team after the League: its pairs face the same types
     u32 pairTypes[4]; // the types that face the 1st, 2nd, 3rd and 4th pair
     u32 levelUpTypes; // the types its whole team is a level higher against (first fight; user, Dec 17: over 90%)
+    bool8 rematchPairsOnly; // the first fight sends its own first two against every type (the owner, Dec 29); the
+                            // pairs it lists are then the rematch's types' and the simulator's boss_pair's
 } sMonotypeBosses[] =
 {
-    {TRAINER_ROXANNE_1, TRAINER_ROXANNE_5, {T(FIGHTING) | T(STEEL) | T(ROCK) | T(GRASS) | T(ICE), T(FLYING) | T(NORMAL), T(WATER) | T(GROUND) | T(DRAGON)}, T(ICE) | T(STEEL) | T(POISON)},
+    {TRAINER_ROXANNE_1, TRAINER_ROXANNE_5, {T(FIGHTING) | T(STEEL) | T(ROCK) | T(GRASS) | T(ICE), T(FLYING) | T(NORMAL), T(WATER) | T(GROUND) | T(DRAGON)}, T(ICE) | T(STEEL) | T(POISON), .rematchPairsOnly = TRUE},
     {TRAINER_BRAWLY_1, TRAINER_BRAWLY_5, {T(FLYING) | T(FAIRY) | T(BUG) | T(STEEL) | T(GRASS) | T(WATER), T(ROCK), T(POISON) | T(FIRE)}, T(FLYING) | T(FAIRY) | T(BUG) | T(PSYCHIC)},
     {TRAINER_WATTSON_1, TRAINER_WATTSON_5, {T(GRASS) | T(DRAGON) | T(ELECTRIC) | T(POISON) | T(BUG) | T(FIGHTING), T(FLYING) | T(WATER), T(GROUND)}},
     {TRAINER_FLANNERY_1, TRAINER_FLANNERY_5, {T(WATER) | T(DRAGON) | T(FAIRY), T(STEEL) | T(ICE) | T(BUG) | T(GRASS), T(ROCK)}},
     {TRAINER_NORMAN_1, TRAINER_NORMAN_5, {T(ROCK) | T(FIGHTING) | T(STEEL), T(PSYCHIC) | T(GROUND) | T(POISON), 0}},
-    {TRAINER_WINONA_1, TRAINER_WINONA_5, {T(ELECTRIC) | T(ROCK) | T(STEEL) | T(ICE), T(GHOST) | T(PSYCHIC) | T(POISON) | T(FIGHTING), T(GRASS)}},
-    {TRAINER_TATE_AND_LIZA_1, TRAINER_TATE_AND_LIZA_5, {T(DARK) | T(GHOST) | T(BUG), T(FIGHTING) | T(POISON) | T(DRAGON) | T(ROCK) | T(GROUND), 0}},
+    {TRAINER_WINONA_1, TRAINER_WINONA_5, {T(ELECTRIC) | T(ROCK) | T(STEEL) | T(ICE), T(GHOST) | T(PSYCHIC) | T(POISON) | T(FIGHTING), T(GRASS)}, .rematchPairsOnly = TRUE},
+    {TRAINER_TATE_AND_LIZA_1, TRAINER_TATE_AND_LIZA_5, {T(DARK) | T(GHOST) | T(BUG), T(FIGHTING) | T(POISON) | T(DRAGON) | T(ROCK) | T(GROUND), 0}, .rematchPairsOnly = TRUE},
     {TRAINER_JUAN_1, TRAINER_JUAN_5, {T(GRASS) | T(WATER) | T(ICE) | T(BUG) | T(FIGHTING), T(ROCK) | T(FIRE) | T(GROUND), T(FAIRY), T(DRAGON)}},
     {TRAINER_SIDNEY, TRAINER_NONE, {T(FAIRY) | T(FIGHTING) | T(DRAGON) | T(BUG) | T(ICE), T(GHOST) | T(PSYCHIC) | T(GRASS), 0}},
     {TRAINER_PHOEBE, TRAINER_NONE, {0, T(PSYCHIC) | T(FIGHTING), 0}},
@@ -64,6 +66,24 @@ static const struct
     {TRAINER_ARCHIE_MARINE_CAVE, 5, 0, T(GHOST) | T(PSYCHIC) | T(FIRE) | T(FLYING) | T(GRASS) | T(DARK) | T(GROUND)}, // Sharpedo without Waterfall, Crunch and Ice Fang
 };
 #undef T
+
+// How some first fights are played in place of what trainers.party says (the owner, Dec 29; MonotypeApplyBossAi).
+// The rematches stay. Not written into trainers.party: a trainer's genders are drawn from a checksum of its entry
+// there, AI flags included (GeneratePartySeed), so the teams that were measured would change.
+static const struct
+{
+    u16 trainerId;
+    u8 ai; // MONOTYPE_SIM_AI_*
+} sMonotypeBossAis[] =
+{
+    {TRAINER_BRAWLY_1, MONOTYPE_SIM_AI_PLAIN},
+    {TRAINER_BRENDAN_ROUTE_110_MUDKIP, MONOTYPE_SIM_AI_PLAIN}, {TRAINER_BRENDAN_ROUTE_110_TREECKO, MONOTYPE_SIM_AI_PLAIN},
+    {TRAINER_BRENDAN_ROUTE_110_TORCHIC, MONOTYPE_SIM_AI_PLAIN}, {TRAINER_MAY_ROUTE_110_MUDKIP, MONOTYPE_SIM_AI_PLAIN},
+    {TRAINER_MAY_ROUTE_110_TREECKO, MONOTYPE_SIM_AI_PLAIN}, {TRAINER_MAY_ROUTE_110_TORCHIC, MONOTYPE_SIM_AI_PLAIN},
+    {TRAINER_WALLY_VR_1, MONOTYPE_SIM_AI_SHARP},
+    {TRAINER_SIDNEY, MONOTYPE_SIM_AI_SHARP},
+    {TRAINER_GLACIA, MONOTYPE_SIM_AI_SHARP},
+};
 
 // The Gyms' levels against the types that won too few of their fights (every type wins 65% or more
 // against every boss, read with the sim's rules of that day: the boss's party size, the mentor's TM; and no boss

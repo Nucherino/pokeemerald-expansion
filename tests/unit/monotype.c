@@ -26,6 +26,7 @@
 #include "battle_setup.h"
 #include "battle_transition.h"
 #include "trainer_slide.h"
+#include "battle_ai_main.h"
 #include "constants/battle_ai.h"
 #include "data.h"
 #include "trainer_util.h"
@@ -1431,7 +1432,7 @@ static enum Species BaseForm(enum Species species)
     return species;
 }
 
-TEST("Monotype: the rival's team beats your type and only grows; Wally's is your type, led by his Petalburg catch")
+TEST("Monotype: the rival's team beats your type and keeps its early catches; Wally's is your type, led by his Petalburg catch")
 {
     struct Pokemon *party = gParties[B_TRAINER_OPPONENT_A];
     u32 megaStones, megaTeams = 0, strongAttacks;
@@ -1467,43 +1468,45 @@ TEST("Monotype: the rival's team beats your type and only grows; Wally's is your
         EXPECT_EQ(MonotypeBuildGeneratedBoss(party, GetTrainerStructFromId(TRAINER_BRENDAN_ROUTE_110_MUDKIP)), 3);
         for (u32 i = 0; i < 3; i++)
             earlier[i] = BaseForm(GetMonData(&party[i], MON_DATA_SPECIES));
-        EXPECT_EQ(MonotypeBuildGeneratedBoss(party, GetTrainerStructFromId(TRAINER_MAY_LILYCOVE_TORCHIC)), 5);
-        EXPECT_EQ(BaseForm(GetMonData(&party[4], MON_DATA_SPECIES)), earlier[2]); // the starter is still the ace
-        EXPECT_GT(GetMonData(&party[4], MON_DATA_LEVEL), GetMonData(&party[0], MON_DATA_LEVEL));
-        for (u32 i = 0; i < 5; i++)
+        EXPECT_EQ(MonotypeBuildGeneratedBoss(party, GetTrainerStructFromId(TRAINER_MAY_LILYCOVE_TORCHIC)), 4);
+        EXPECT_EQ(BaseForm(GetMonData(&party[3], MON_DATA_SPECIES)), earlier[2]); // the starter is still the ace
+        EXPECT_GT(GetMonData(&party[3], MON_DATA_LEVEL), GetMonData(&party[0], MON_DATA_LEVEL));
+        for (u32 i = 0; i < 4; i++)
         {
             enum Species species = GetMonData(&party[i], MON_DATA_SPECIES);
             EXPECT(GetTypeModifier(GetSpeciesType(species, 0), type) > UQ_4_12(1.0)
                 || GetTypeModifier(GetSpeciesType(species, 1), type) > UQ_4_12(1.0));
         }
-        for (u32 i = 0; i < 4; i++)
+        for (u32 i = 0; i < 3; i++)
             EXPECT_NE(BaseForm(GetMonData(&party[i], MON_DATA_SPECIES)), earlier[2]); // and there is only one of it
         for (u32 i = 0; i < 2; i++) // the two caught before Route 110 are still there
         {
             bool32 kept = FALSE;
-            for (u32 j = 0; j < 5; j++)
+            for (u32 j = 0; j < 4; j++)
                 kept |= BaseForm(GetMonData(&party[j], MON_DATA_SPECIES)) == earlier[i];
             EXPECT(kept);
         }
 
         EXPECT_EQ(MonotypeBuildGeneratedBoss(party, GetTrainerStructFromId(TRAINER_WALLY_VR_1)), 6);
         EXPECT_EQ(BaseForm(GetMonData(&party[5], MON_DATA_SPECIES)), BaseForm(GetMonotypeWallyMon()));
-        for (u32 i = 0; i < 6; i++)
-            EXPECT(HasType(GetMonData(&party[i], MON_DATA_SPECIES), type));
-
-        // The last rival fight: a full team, and no more than one Mega Stone.
-        EXPECT_EQ(MonotypeBuildGeneratedBoss(party, GetTrainerStructFromId(TRAINER_MAY_EVER_GRANDE)), 6);
-        megaStones = 0;
+        megaStones = 0; // and no more than one Mega Stone
         for (u32 i = 0; i < 6; i++)
         {
+            EXPECT(HasType(GetMonData(&party[i], MON_DATA_SPECIES), type));
             megaStones += GetItemHoldEffect(GetMonData(&party[i], MON_DATA_HELD_ITEM)) == HOLD_EFFECT_MEGA_STONE;
-            EXPECT_EQ(GetMonData(&party[i], MON_DATA_DYNAMAX_LEVEL), BLOCK_AI_DYNAMAX); // or the AI would Dynamax it
-            EXPECT_EQ(GetMonData(&party[i], MON_DATA_TERA_TYPE), TYPE_MYSTERY);
         }
         EXPECT_LE(megaStones, 1);
         megaTeams += megaStones;
+
+        // The last rival fight: a full team.
+        EXPECT_EQ(MonotypeBuildGeneratedBoss(party, GetTrainerStructFromId(TRAINER_MAY_EVER_GRANDE)), 6);
+        for (u32 i = 0; i < 6; i++)
+        {
+            EXPECT_EQ(GetMonData(&party[i], MON_DATA_DYNAMAX_LEVEL), BLOCK_AI_DYNAMAX); // or the AI would Dynamax it
+            EXPECT_EQ(GetMonData(&party[i], MON_DATA_TERA_TYPE), TYPE_MYSTERY);
+        }
     }
-    EXPECT_GT(megaTeams, 6); // most rival types have a Pokémon that can Mega Evolve
+    EXPECT_GT(megaTeams, 6); // most types have a Pokémon that can Mega Evolve
 }
 
 // The rival's lead on Route 110 is Lv20 plus the shift (the owner, Dec 27). Against Normal it is still a Riolu.
@@ -3291,13 +3294,13 @@ TEST("Monotype sim levers: boss_pair fields the pair it names, boss_relief=0 no 
         const struct Trainer *trainer = &sGameTrainers[DIFFICULTY_NORMAL][sRows[r].trainer];
 
         EXPECT_EQ(CountMonotypeBossPairs(sRows[r].row, trainer), sRows[r].pairs);
-        PickMonotypeBossParty(sRows[r].row, trainer, TYPE_GROUND, plain, trainer->partySize);
+        PickMonotypeBossParty(sRows[r].row, trainer, FALSE, TYPE_GROUND, plain, trainer->partySize);
         for (u32 pair = 1; pair <= sRows[r].pairs + 1; pair++)
         {
             u32 first = pair == 1 ? 0 : trainer->partySize + 2 * (pair - 2);
 
             levers->bossPair = pair;
-            PickMonotypeBossParty(sRows[r].row, trainer, TYPE_GROUND, picks, trainer->partySize);
+            PickMonotypeBossParty(sRows[r].row, trainer, FALSE, TYPE_GROUND, picks, trainer->partySize);
             if (sRows[r].pairs != 0)
             {
                 EXPECT_EQ(picks[0], first);
@@ -3308,14 +3311,14 @@ TEST("Monotype sim levers: boss_pair fields the pair it names, boss_relief=0 no 
         }
         levers->bossPair = 0;
         levers->bossNoRelief = TRUE;
-        PickMonotypeBossParty(sRows[r].row, trainer, TYPE_GROUND, picks, trainer->partySize);
+        PickMonotypeBossParty(sRows[r].row, trainer, FALSE, TYPE_GROUND, picks, trainer->partySize);
         if (sRows[r].pairs != 0)
             EXPECT(picks[0] == plain[0] && picks[1] == plain[1]); // nor the pair relief's
         for (u32 i = 2; i < trainer->partySize; i++)
             EXPECT_EQ(picks[i], i);
         levers->bossNoRelief = FALSE;
     }
-    PickMonotypeBossParty(2, &sGameTrainers[DIFFICULTY_NORMAL][TRAINER_WATTSON_1], TYPE_GROUND, plain, 4);
+    PickMonotypeBossParty(2, &sGameTrainers[DIFFICULTY_NORMAL][TRAINER_WATTSON_1], FALSE, TYPE_GROUND, plain, 4);
     EXPECT(plain[0] == 8 && plain[2] == 11 && plain[3] == 10); // as the game has it
     EXPECT(HasMonotypeBossPair(GetTrainerStructFromId(TRAINER_BRENDAN_LILYCOVE_MUDKIP), 1)); // the rival's own first two
     EXPECT(!HasMonotypeBossPair(GetTrainerStructFromId(TRAINER_BRENDAN_LILYCOVE_MUDKIP), 2)); // and no other pair
@@ -3341,6 +3344,107 @@ TEST("Monotype sim levers: boss_ai changes how a boss plays, and no set reads wh
     EXPECT(!(flags & unseen));
     EXPECT(MonotypeSim_ChangeAiFlags(AI_FLAG_CHECK_BAD_MOVE) & AI_FLAG_CHECK_VIABILITY); // the rival in Rustboro
     EndLevers();
+}
+
+// The second combined measurement, put into the game (the owner, Dec 29; BAL-034).
+TEST("Monotype: the others of nine bosses stand nearer their ace, in the pairs and spares too")
+{
+    static const struct { u16 trainer; u8 own[PARTY_SIZE], size, listed[2]; } bosses[] = // listed: the first pair's levels
+    {
+        {TRAINER_FLANNERY_1, {33, 33, 31, 31, 33}, 5, {33, 33}},
+        {TRAINER_NORMAN_1, {31, 31, 32, 33, 34}, 5, {32, 32}},
+        {TRAINER_WINONA_1, {42, 42, 42, 42, 42, 42}, 6, {42, 42}},
+        {TRAINER_TATE_AND_LIZA_1, {50, 50, 50, 50, 50, 50}, 6, {50, 50}},
+        {TRAINER_JUAN_1, {59, 59, 58, 58, 59, 59}, 6, {58, 58}},
+        {TRAINER_PHOEBE, {67, 67, 68, 68, 68, 68}, 6, {68, 68}},
+        {TRAINER_GLACIA, {70, 70, 71, 71, 71, 71}, 6, {71, 71}},
+        {TRAINER_DRAKE, {67, 67, 68, 69, 69, 70}, 6, {69, 69}},
+        {TRAINER_WALLACE, {68, 68, 69, 70, 71, 72}, 6, {71, 71}},
+    };
+
+    for (u32 i = 0; i < ARRAY_COUNT(bosses); i++)
+    {
+        const struct Trainer *trainer = &sGameTrainers[DIFFICULTY_NORMAL][bosses[i].trainer];
+
+        EXPECT(trainer->partySize == bosses[i].size);
+        for (u32 j = 0; j < bosses[i].size; j++)
+            EXPECT_EQ(trainer->party[j].lvl, bosses[i].own[j]);
+        for (u32 j = 0; j < 2; j++)
+            EXPECT_EQ(trainer->party[bosses[i].size + j].lvl, bosses[i].listed[j]);
+    }
+}
+
+TEST("Monotype: Roxanne, Winona and Tate & Liza send their own first two against every type, their rematches their pairs")
+{
+    static const struct { u8 row; u16 first, rematch; u8 type; } gyms[] = // type: one that faced the first pair
+    {
+        {0, TRAINER_ROXANNE_1, TRAINER_ROXANNE_5, TYPE_FIGHTING},
+        {5, TRAINER_WINONA_1, TRAINER_WINONA_5, TYPE_ELECTRIC},
+        {6, TRAINER_TATE_AND_LIZA_1, TRAINER_TATE_AND_LIZA_5, TYPE_DARK},
+    };
+    u32 picks[PARTY_SIZE];
+
+    for (u32 i = 0; i < ARRAY_COUNT(gyms); i++)
+    {
+        const struct Trainer *first = &sGameTrainers[DIFFICULTY_NORMAL][gyms[i].first];
+        const struct Trainer *rematch = &sGameTrainers[DIFFICULTY_NORMAL][gyms[i].rematch];
+
+        for (u32 type = TYPE_NONE + 1; type < NUMBER_OF_MON_TYPES; type++)
+        {
+            PickMonotypeBossParty(gyms[i].row, first, FALSE, type, picks, first->partySize);
+            for (u32 j = 0; j < first->partySize; j++)
+                EXPECT_EQ(picks[j], j);
+        }
+        PickMonotypeBossParty(gyms[i].row, rematch, TRUE, gyms[i].type, picks, rematch->partySize);
+        EXPECT_EQ(picks[0], rematch->partySize);
+        EXPECT_EQ(picks[1], rematch->partySize + 1);
+    }
+}
+
+TEST("Monotype: Brawly and the rival on Route 110 play plainly, Wally on Victory Road, Sidney and Glacia sharply")
+{
+    static const u16 plain[] = {TRAINER_BRAWLY_1, TRAINER_BRENDAN_ROUTE_110_MUDKIP, TRAINER_BRENDAN_ROUTE_110_TREECKO, TRAINER_BRENDAN_ROUTE_110_TORCHIC,
+                                TRAINER_MAY_ROUTE_110_MUDKIP, TRAINER_MAY_ROUTE_110_TREECKO, TRAINER_MAY_ROUTE_110_TORCHIC};
+    static const u16 sharp[] = {TRAINER_WALLY_VR_1, TRAINER_SIDNEY, TRAINER_GLACIA};
+    static const u16 asListed[] = {TRAINER_BRAWLY_5, TRAINER_WALLY_VR_2, TRAINER_WALLY_MAUVILLE, TRAINER_BRENDAN_ROUTE_119_MUDKIP, TRAINER_PHOEBE};
+    const u64 more = AI_FLAG_BASIC_TRAINER | AI_FLAG_SMART_SWITCHING | AI_FLAG_PP_STALL_PREVENTION | AI_FLAG_WEIGH_ABILITY_PREDICTION;
+    const u64 listed = AI_FLAG_BASIC_TRAINER | AI_FLAG_ACE_POKEMON;
+
+    for (u32 i = 0; i < ARRAY_COUNT(plain); i++)
+        EXPECT(GetMonotypeBossAiFlags(plain[i], listed) == (AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_ACE_POKEMON));
+    for (u32 i = 0; i < ARRAY_COUNT(sharp); i++)
+        EXPECT(GetMonotypeBossAiFlags(sharp[i], listed) == (listed | more));
+    for (u32 i = 0; i < ARRAY_COUNT(asListed); i++)
+        EXPECT(GetMonotypeBossAiFlags(asListed[i], listed) == listed);
+    // and the battle's AI asks for them
+    gBattleTypeFlags = BATTLE_TYPE_TRAINER;
+    gBattlerPositions[B_BATTLER_1] = B_POSITION_OPPONENT_LEFT;
+    EXPECT((GetAiFlags(TRAINER_SIDNEY, B_BATTLER_1) & more) == more);
+    EXPECT(!(GetAiFlags(TRAINER_BRAWLY_1, B_BATTLER_1) & (AI_FLAG_CHECK_VIABILITY | AI_FLAG_TRY_TO_FAINT)));
+}
+
+TEST("Monotype: the rival on Route 119 and in Lilycove comes with one Pokémon fewer, and at Ever Grande holds nothing")
+{
+    static const struct { u16 trainer; u8 size, below; } fights[] = // below: the others, under the lead
+    {
+        {TRAINER_BRENDAN_ROUTE_119_MUDKIP, 3, 4},
+        {TRAINER_MAY_LILYCOVE_TORCHIC, 4, 3},
+    };
+    struct Pokemon *party = gParties[B_TRAINER_OPPONENT_A];
+
+    VarSet(VAR_MONOTYPE, TYPE_WATER);
+    for (u32 i = 0; i < ARRAY_COUNT(fights); i++)
+    {
+        EXPECT_EQ(MonotypeBuildGeneratedBoss(party, GetTrainerStructFromId(fights[i].trainer)), fights[i].size);
+        for (u32 j = 0; j + 1 < fights[i].size; j++)
+            EXPECT_EQ(GetMonData(&party[j], MON_DATA_LEVEL), GetMonData(&party[fights[i].size - 1], MON_DATA_LEVEL) - fights[i].below);
+        for (u32 j = fights[i].size; j < PARTY_SIZE; j++)
+            EXPECT_EQ(GetMonData(&party[j], MON_DATA_SPECIES), SPECIES_NONE);
+    }
+    EXPECT_EQ(MonotypeBuildGeneratedBoss(party, GetTrainerStructFromId(TRAINER_BRENDAN_EVER_GRANDE)), PARTY_SIZE);
+    for (u32 j = 0; j < PARTY_SIZE; j++)
+        EXPECT_EQ(GetMonData(&party[j], MON_DATA_HELD_ITEM), ITEM_NONE);
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
 }
 
 TEST("Monotype sim levers: the badge switches are impossible outside of 0 to 8 Badges")

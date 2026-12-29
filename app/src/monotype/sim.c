@@ -216,7 +216,7 @@ s32 MonotypeSim_GetLevelSpread(const struct Trainer *trainer, const u32 *monIndi
     return min(max(level + spread, lowest), trainer->party[monIndices[ace]].lvl) - level;
 }
 
-// Of a finished team: without its lowest Pokémon (of two alike the later one), and without held items. Never without the
+// Of a finished team: without its lowest Pokémon (MonotypeDropLowestMon), and without held items. Never without the
 // ace, and two are left for a double battle: FALSE if the team is too small for what the switches ask.
 bool32 MonotypeSim_ChangeFoes(struct Pokemon *party)
 {
@@ -229,44 +229,16 @@ bool32 MonotypeSim_ChangeFoes(struct Pokemon *party)
     if ((levers->bossSpread != 0 && count < 2) || (levers->bossFewer != 0 && count < least + levers->bossFewer))
         return FALSE;
     for (u32 n = 0; n < levers->bossFewer; n++)
-    {
-        u32 ace = 0, lowest = PARTY_SIZE;
-
-        for (u32 i = 1; i < count; i++)
-        {
-            if (GetMonData(&party[i], MON_DATA_LEVEL) >= GetMonData(&party[ace], MON_DATA_LEVEL))
-                ace = i;
-        }
-        for (u32 i = 0; i < count; i++)
-        {
-            if (i != ace && (lowest == PARTY_SIZE || GetMonData(&party[i], MON_DATA_LEVEL) <= GetMonData(&party[lowest], MON_DATA_LEVEL)))
-                lowest = i;
-        }
-        for (count--; lowest < count; lowest++)
-            party[lowest] = party[lowest + 1];
-        ZeroMonData(&party[count]);
-    }
+        count = MonotypeDropLowestMon(party, count);
     for (u32 i = 0; i < count && levers->bossNoItems; i++)
         SetMonData(&party[i], MON_DATA_HELD_ITEM, &item);
     return TRUE;
 }
 
-// How the boss plays. Only what a boss of this game has today or can see for itself: nothing here reads the player's
-// moves, items or party before they were shown (AI_FLAG_OMNISCIENT and the like do).
+// How the boss plays, on top of what the game gives it (GetMonotypeBossAiFlags).
 u64 MonotypeSim_ChangeAiFlags(u64 flags)
 {
-    static const struct { u64 keeps, adds; } sBossAis[MONOTYPE_SIM_AIS] =
-    {
-        [MONOTYPE_SIM_AI_AS_IS] = {~(u64)0, 0},
-        // as most trainers on the routes: no move that does nothing, else any of its moves. Who comes out last stays.
-        [MONOTYPE_SIM_AI_PLAIN] = {AI_FLAG_ACE_POKEMON | AI_FLAG_DOUBLE_ACE_POKEMON, AI_FLAG_CHECK_BAD_MOVE},
-        // as Wallace: the best move, and it switches out of a bad matchup; and it notices when you switch into an
-        // immunity, and reckons with the ability your Pokémon's species most likely has.
-        [MONOTYPE_SIM_AI_SHARP] = {~(u64)0, AI_FLAG_BASIC_TRAINER | AI_FLAG_SMART_SWITCHING | AI_FLAG_PP_STALL_PREVENTION | AI_FLAG_WEIGH_ABILITY_PREDICTION},
-    };
-    u32 ai = min(MonotypeSim_GetLevers()->bossAi, MONOTYPE_SIM_AIS - 1);
-
-    return (flags & sBossAis[ai].keeps) | sBossAis[ai].adds;
+    return MonotypeApplyBossAi(flags, MonotypeSim_GetLevers()->bossAi);
 }
 
 // Is there a game with this many Badges more or fewer, and does the boss list the pair asked for?

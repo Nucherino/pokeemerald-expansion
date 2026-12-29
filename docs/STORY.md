@@ -17,7 +17,7 @@ all of it for the 18 types (scene letters in brackets below).
   Palkia, because Groudon and Kyogre are the ones fighting).
 - **People talk about the type**: every boss before the fight (three lines by matchup; the Champion, the rival in
   Rustboro and Wally on Victory Road one per type), the bosses during the fight (first super effective hit, last
-  Pokémon, Mega Evolution; not Wally and not Maxie's or Archie's other fights), Mom, Birch, Norman, Scott, Wally, Wallace, the first Nurse
+  Pokémon, Mega Evolution; not Wally and not Maxie's or Archie's other fights; the rival has no Mega since Dec 29), Mom, Birch, Norman, Scott, Wally, Wallace, the first Nurse
   and one person in each town.
 
 ## Next Step, the thread through the story
@@ -161,7 +161,7 @@ flag either, so Birch's line and the mentor's goodbye speak of it.
     four rematches, and then says to stock up on REVIVES and potions in the lobby's shop. [l]
 32. **Victory Road.** Trainers Lv54 to 57; Wally Lv62 with a Mega, a shift per type. [r]
 33. **Ever Grande.** Mentor scene 6 (a send-off). The rival stands at the League's door and
-    fights with six Pokémon and a Mega (Lv64, lead 66, a shift per type). [m r]
+    fights with six Pokémon (Lv64, lead 66, a shift per type), none holding anything: no Mega (the owner, Dec 29). [m r]
 34. **The League.** Six Pokémon each, the last a Mega: Elite Four aces Lv67, 68, 71, 70, Wallace Lv72. The party is healed after each
     of the Elite Four's rooms. [b]
 

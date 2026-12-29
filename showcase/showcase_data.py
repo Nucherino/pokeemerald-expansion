@@ -82,6 +82,7 @@ spots = table("sSpotLegendaries")  # six a type: Terra Cave, Marine Cave, Desert
 bosses = re.findall(r"\{TRAINER_(\w+?)(?:_1)?, (?:TRAINER_\w+, )?\{(.*?)\}(?:, ([^{}]*?))?\},", source)
 pairs = {gym: [re.findall(r"T\((\w+)\)", group) for group in lists.split(", ")] for gym, lists, _ in bosses}
 level_up = {gym: [t.capitalize() for t in re.findall(r"T\((\w+)\)", up)] for gym, _, up in bosses}  # a level higher
+own_pair = {gym for gym, _, rest in bosses if "rematchPairsOnly" in rest}
 rematches = dict(re.findall(r"\{TRAINER_(\w+?)_1, TRAINER_(\w+), \{", source))  # after the League, with the same pairs
 teams_source = open("app/src/monotype/data/rivals.h").read()
 
@@ -93,9 +94,11 @@ def shifts(text: str, name: str) -> list:
 
 
 def stages(name: str) -> list:
-    """(level, size) of each fight in sRivalStages or sWallyStages."""
+    """(level, size, badges, how far the others stand from `level`) of each fight in sRivalStages or sWallyStages."""
     body = re.search(r"%s\[\] =\n\{\n(.*?)\n\};" % name, teams_source, re.S).group(1)
-    return [(int(level), int(size), int(badges)) for badges, level, size in re.findall(r"\{(\d+), (\d+), (\d+), \d+", body)]
+    field = lambda rest, name: int(found[1]) if (found := re.search(r"\.%s = (-?\d+)" % name, rest)) else 0
+    return [(int(level), int(size) - field(rest, "fewer"), int(badges), field(rest, "spread"))
+            for badges, level, size, rest in re.findall(r"\{(\d+), (\d+), (\d+), \d+(.*?)\}", body)]
 
 party_text = open("app/src/data/trainers.party").read()
 
@@ -170,6 +173,8 @@ def singles(trainer: str, spares: list) -> list:
 for (key, name, gym_type), shift in zip(GYMS, shifts(source, "GYM")):
     own, swaps = team(key + "_1")
     again, again_swaps = team(rematches[key])
+    if key in own_pair:  # its first fight trades no pair: the pairs are the rematch's
+        swaps = []
     out["gyms"].append({"name": name, "type": gym_type, "team": own, "swaps": swaps, "rematch": again, "rematchSwaps": again_swaps,
                         "pairs": [[t.capitalize() for t in group] for group in pairs[key]], "singles": singles(key + "_1", swaps),
                         "shift": {t.capitalize(): v for t in TYPES if (v := shift.get(t.capitalize(), 0) + (t.capitalize() in level_up[key]))}})
@@ -184,7 +189,8 @@ levels = {"Rival": stages("sRivalStages"), "Wally": stages("sWallyStages")}
 shift_rows = {"Rival": shifts(teams_source, "RIVAL"), "Wally": shifts(teams_source, "WALLY")}
 for key, who, where, group, row in FIGHTS:  # the lead is 2 levels above `level`
     out["fights"].append({"who": who, "where": where, "level": levels[group][row][0], "size": levels[group][row][1],
-                          "badges": levels[group][row][2], "shift": shift_rows[group][row]})
+                          "badges": levels[group][row][2], "shift": shift_rows[group][row]}
+                         | ({"rest": levels[group][row][3]} if levels[group][row][3] else {}))
 for key, who, where in VILLAINS:
     own, _ = team(key)
     out["villains"] = out.get("villains", []) + [{"who": who, "where": where, "team": own}]

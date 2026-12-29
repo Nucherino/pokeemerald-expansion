@@ -178,9 +178,9 @@ def team(gym: int, kind: str) -> list:
                       "moves": [re.sub(r"\W+", "_", m.strip().upper()) for m in re.findall(r"^- (.*)$", mon, re.M)]})
     size = int(re.search(r"Party Size: (\d+)", head)[1])
     picked = list(range(size))
-    row = re.search(r"\{TRAINER_%s_1, \w+, \{(.*?)\}" % leader, SOURCE["bosses"])[1]
+    row, rest = re.search(r"\{TRAINER_%s_1, \w+, \{(.*?)\}(.*)" % leader, SOURCE["bosses"]).groups()
     for pair, types in enumerate(row.split(",")):
-        if f"T({kind})" in types:
+        if f"T({kind})" in types and "rematchPairsOnly" not in rest:
             picked[0], picked[1] = size + 2 * pair, size + 2 * pair + 1
             break
     for slot, spare, types in re.findall(r"\{TRAINER_%s_1, (\d), (\d), (T.*?)\}" % leader, SOURCE["bosses"]):

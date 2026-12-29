@@ -1063,6 +1063,28 @@ static const struct TeamStage *GetStage(const struct Trainer *trainer, bool32 *w
     return fight >= 0 ? &sWallyStages[fight] : NULL;
 }
 
+// Takes the lowest Pokémon out of a finished team of two or more (of two alike the later one), never the ace, which is
+// the last of the highest. Returns the new size.
+u32 MonotypeDropLowestMon(struct Pokemon *party, u32 count)
+{
+    u32 ace = 0, lowest = PARTY_SIZE;
+
+    for (u32 i = 1; i < count; i++)
+    {
+        if (GetMonData(&party[i], MON_DATA_LEVEL) >= GetMonData(&party[ace], MON_DATA_LEVEL))
+            ace = i;
+    }
+    for (u32 i = 0; i < count; i++)
+    {
+        if (i != ace && (lowest == PARTY_SIZE || GetMonData(&party[i], MON_DATA_LEVEL) <= GetMonData(&party[lowest], MON_DATA_LEVEL)))
+            lowest = i;
+    }
+    for (count--; lowest < count; lowest++)
+        party[lowest] = party[lowest + 1];
+    ZeroMonData(&party[count]);
+    return count;
+}
+
 // The Gym Leaders' rematch teams list no moves in trainers.party: each Pokémon gets the generator's strongest
 // attack of four different types, with every TM on sale.
 // shortcut: no status moves or EVs and no sim run; write real sets if the rematches prove too easy.
@@ -1106,11 +1128,13 @@ u32 MonotypeBuildGeneratedBoss(struct Pokemon *party, const struct Trainer *trai
                         .level = max(fight->level + shift, 2),
                         // The fights before the second badge are lessons: no TM moves and no held items.
                         .style = fight->badges >= 2 ? MONOTYPE_SIM_STYLE_MIXED : MONOTYPE_SIM_STYLE_LEVEL_UP,
-                        .items = fight->badges >= 2,
+                        .items = fight->badges >= 2 && !fight->bare,
                         .lead = wally ? GetMonotypeWallyMon() : PickStarter(sRivalTypes[type], seed), .aceLevels = fight->badges == 0 ? 0 : 2};
 
-    if (levers->bossSpread != 0)
-        team.restLevel = max(min(team.level + levers->bossSpread, team.level + team.aceLevels), 2);
+    s32 spread = fight->spread + levers->bossSpread;
+
+    if (spread != 0)
+        team.restLevel = max(min(team.level + spread, team.level + team.aceLevels), 2);
     ZeroPartyMons(party);
     for (const struct TeamStage *stage = wally ? sWallyStages : sRivalStages; stage <= fight; stage++)
         count = AddMons(&team, count, stage->badges, stage->level, stage->size);
@@ -1128,5 +1152,7 @@ u32 MonotypeBuildGeneratedBoss(struct Pokemon *party, const struct Trainer *trai
         data = TYPE_MYSTERY;
         SetMonData(&party[i], MON_DATA_TERA_TYPE, &data);
     }
+    for (u32 n = 0; n < fight->fewer && count > 1; n++) // last: the earlier fights' picks are all made as before
+        count = MonotypeDropLowestMon(party, count);
     return count;
 }

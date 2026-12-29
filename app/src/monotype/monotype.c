@@ -15,6 +15,7 @@
 #include "list_menu.h"
 #include "malloc.h"
 #include "script_menu.h"
+#include "constants/battle_ai.h"
 #include "constants/opponents.h"
 #include "pokemon_storage_system.h"
 #include "pokedex.h"
@@ -655,6 +656,35 @@ bool32 IsMonotypeGymRematch(const struct Trainer *trainer)
     return FALSE;
 }
 
+// Another way to play. Only what a boss of this game has today or can see for itself: nothing here reads the player's
+// moves, items or party before they were shown (AI_FLAG_OMNISCIENT and the like do).
+u64 MonotypeApplyBossAi(u64 flags, u32 ai)
+{
+    static const struct { u64 keeps, adds; } sBossAis[MONOTYPE_SIM_AIS] =
+    {
+        [MONOTYPE_SIM_AI_AS_IS] = {~(u64)0, 0},
+        // as most trainers on the routes: no move that does nothing, else any of its moves. Who comes out last stays.
+        [MONOTYPE_SIM_AI_PLAIN] = {AI_FLAG_ACE_POKEMON | AI_FLAG_DOUBLE_ACE_POKEMON, AI_FLAG_CHECK_BAD_MOVE},
+        // as Wallace: the best move, and it switches out of a bad matchup; and it notices when you switch into an
+        // immunity, and reckons with the ability your Pokémon's species most likely has.
+        [MONOTYPE_SIM_AI_SHARP] = {~(u64)0, AI_FLAG_BASIC_TRAINER | AI_FLAG_SMART_SWITCHING | AI_FLAG_PP_STALL_PREVENTION | AI_FLAG_WEIGH_ABILITY_PREDICTION},
+    };
+
+    ai = min(ai, MONOTYPE_SIM_AIS - 1);
+    return (flags & sBossAis[ai].keeps) | sBossAis[ai].adds;
+}
+
+// The AI flags of this trainer, given the ones trainers.party lists.
+u64 GetMonotypeBossAiFlags(u32 trainerId, u64 flags)
+{
+    for (u32 i = 0; i < ARRAY_COUNT(sMonotypeBossAis); i++)
+    {
+        if (sMonotypeBossAis[i].trainerId == trainerId)
+            return MonotypeApplyBossAi(flags, sMonotypeBossAis[i].ai);
+    }
+    return flags;
+}
+
 // How many pairs the boss of row `row` lists behind its own team; the spares of sMonotypeSwaps stand after them.
 u32 CountMonotypeBossPairs(u32 row, const struct Trainer *trainer)
 {
@@ -669,9 +699,11 @@ u32 CountMonotypeBossPairs(u32 row, const struct Trainer *trainer)
 }
 
 // Which of a boss's listed Pokémon (row `row` of sMonotypeBosses) it sends against `type`.
-void PickMonotypeBossParty(u32 row, const struct Trainer *trainer, u32 type, u32 *monIndices, u32 monsCount)
+// `rematch`: `trainer` is the row's rematch team, not its first fight.
+void PickMonotypeBossParty(u32 row, const struct Trainer *trainer, bool32 rematch, u32 type, u32 *monIndices, u32 monsCount)
 {
     const struct MonotypeSimLevers *levers = MonotypeSim_GetLevers(); // what if it had another pair, or no swaps? (none in the game)
+    bool32 ownPair = sMonotypeBosses[row].rematchPairsOnly && !rematch;
 
     for (u32 slot = 0; slot < monsCount; slot++)
         monIndices[slot] = slot;
@@ -679,7 +711,7 @@ void PickMonotypeBossParty(u32 row, const struct Trainer *trainer, u32 type, u32
     {
         u32 first = trainer->partySize + 2 * pair;
 
-        if ((levers->bossPair != 0 ? levers->bossPair == pair + 2 : (sMonotypeBosses[row].pairTypes[pair] & (1 << type)) != 0) && first + 1 < trainer->poolSize && monsCount >= 2)
+        if ((levers->bossPair != 0 ? levers->bossPair == pair + 2 : !ownPair && (sMonotypeBosses[row].pairTypes[pair] & (1 << type)) != 0) && first + 1 < trainer->poolSize && monsCount >= 2)
         {
             monIndices[0] = first;
             monIndices[1] = first + 1;
@@ -722,7 +754,7 @@ bool32 GetMonotypeBossParty(const struct Trainer *trainer, u32 *monIndices, u32 
 
     if (row < 0)
         return FALSE;
-    PickMonotypeBossParty(row, trainer, GetMonotype(), monIndices, monsCount);
+    PickMonotypeBossParty(row, trainer, trainer == GetTrainerStructFromId(sMonotypeBosses[row].rematchId), GetMonotype(), monIndices, monsCount);
     return TRUE;
 }
 
@@ -750,7 +782,7 @@ u32 GetMonotypeGymAceLevel(u32 gym, const struct Trainer *trainer, enum Species 
     u32 count = min(trainer->partySize, PARTY_SIZE);
     s32 shift = type < NUMBER_OF_MON_TYPES ? ((sMonotypeBosses[gym].levelUpTypes >> type) & 1) + sGymLevelShifts[gym][type] : 0;
 
-    PickMonotypeBossParty(gym, trainer, type, monIndices, count);
+    PickMonotypeBossParty(gym, trainer, FALSE, type, monIndices, count);
     for (u32 i = 0; i < count; i++)
     {
         if (trainer->party[monIndices[i]].lvl >= level)

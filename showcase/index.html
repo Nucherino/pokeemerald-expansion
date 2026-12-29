@@ -350,7 +350,7 @@ function show(i){const t=T[i],n=t[0],d=MT.types[n]||{starters:[],early:[],badges
  $('rivalhead').textContent=`Your rival (${d.rival||'?'}) and Wally (${n})`;
  $('fights').innerHTML=(MT.fights||[]).map(f=>{const l=f.level+(f.shift[n]||0),r=rate(f.rates,n),ty=f.who=='Wally'?n:d.rival||n,o=MT.types[ty]||{early:[],badges:[],rares:[],starters:[]};
   const pool=[...(f.who=='Wally'?[]:o.starters),...o.early,...o.badges.slice(0,f.badges).flat(),...(f.badges>=5?o.rares:[])].filter((x,j,a)=>a.indexOf(x)==j);
-  return `<article class="gym" style="${on(col[ty])}"><h3>${f.who} <span>· ${f.where}</span></h3><p>${pill(ty)} ${f.size} Pokémon · ${f.size>1?`Lv${l}, lead Lv${l+2}`:`Lv${l+2}`}${r!=null?` · ${n} wins <b>${r}%</b>`:''}</p><div class="pool">${pool.map(x=>`<span class="mini">${sp(x,32)}${x.replace(/^~/,"")}</span>`).join('')}</div></article>`}).join('');
+  return `<article class="gym" style="${on(col[ty])}"><h3>${f.who} <span>· ${f.where}</span></h3><p>${pill(ty)} ${f.size} Pokémon · ${f.size>1?`Lv${l+(f.rest||0)}, lead Lv${l+2}`:`Lv${l+2}`}${r!=null?` · ${n} wins <b>${r}%</b>`:''}</p><div class="pool">${pool.map(x=>`<span class="mini">${sp(x,32)}${x.replace(/^~/,"")}</span>`).join('')}</div></article>`}).join('');
  $('villaingrid').innerHTML=(MT.villains||[]).map(v=>{const r=rate(v.rates,n);
   return `<article class="gym" style="${on(/Maxie|Tabitha/.test(v.who)?"#c0392b":"#2e6fd1")}"><h3>${v.who}</h3><p>${v.where}${r!=null?` · ${n} wins <b>${r}%</b>`:''}</p><ol>${v.team.map(m=>mon(m,0)).join('')}</ol></article>`}).join('');
  $('leaguehead').textContent=`The Elite Four and the Champion against ${n}`;
