@@ -197,6 +197,10 @@ profile; the lines: `agents/results/lever_lines/first/`), fought on 18 machines 
 Its report, every switch against the base by matched pairs: `agents/results/calibration_lev/`
 (`levers.py agents/results/lever_baseline.csv.gz --variant` the other fifteen).
 
+`calibration/profiles/combined_1.json` (Dec 29) is the first profile with `per_boss`: for every boss the switches the
+first lever run found to move it toward the bands, together (the hard fights eased, the easy ones made harder). It is
+a measurement for the owner's decision, like every profile: nothing of it is in the game.
+
 How to read a report (the last ones: `agents/results/calibration_ctl/`, and `calibration_r5t/` for the owner's tables):
 
 - **Source.** `historical` is the owner's tables, `measured` the files given to the run, `predicted` is kept for a

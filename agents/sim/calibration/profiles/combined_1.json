@@ -1,0 +1,67 @@
+{
+ "name": "combined_1",
+ "about": "The first combined proposal (Dec 29), boss by boss, from what the first lever run measured: the hard fights eased (Brawly, the rival from Route 110 on), the easy ones from Flannery on made harder with every open switch that moved them. Not in the game: a measurement for the owner.",
+ "levers": {},
+ "per_boss": {
+  "ROXANNE_1": {
+   "boss_pair": 0
+  },
+  "BRAWLY_1": {
+   "boss_spread": -2
+  },
+  "BRENDAN_ROUTE_110_MUDKIP": {
+   "boss_size": -1,
+   "boss_spread": -2
+  },
+  "BRENDAN_ROUTE_119_MUDKIP": {
+   "boss_size": -1,
+   "boss_spread": -2
+  },
+  "BRENDAN_LILYCOVE_MUDKIP": {
+   "boss_size": -1
+  },
+  "BRENDAN_EVER_GRANDE": {
+   "boss_size": -1,
+   "boss_spread": -2
+  },
+  "FLANNERY_1": {
+   "boss_spread": 2
+  },
+  "NORMAN_1": {
+   "boss_spread": 2
+  },
+  "WINONA_1": {
+   "boss_spread": 4,
+   "boss_pair": 0
+  },
+  "TATE_AND_LIZA_1": {
+   "boss_spread": 4
+  },
+  "JUAN_1": {
+   "boss_spread": 4,
+   "boss_pair": 0,
+   "boss_ai": "sharp"
+  },
+  "WALLY_VR_1": {
+   "boss_spread": 2
+  },
+  "SIDNEY": {
+   "boss_spread": 4,
+   "boss_ai": "sharp"
+  },
+  "PHOEBE": {
+   "boss_spread": 4
+  },
+  "GLACIA": {
+   "boss_spread": 4
+  },
+  "DRAKE": {
+   "boss_spread": 4,
+   "boss_relief": 0
+  },
+  "WALLACE": {
+   "boss_spread": 4,
+   "boss_relief": 0
+  }
+ }
+}
