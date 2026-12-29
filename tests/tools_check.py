@@ -9,9 +9,11 @@ stood in for."""
 import argparse
 import ast
 import contextlib
+import fcntl
 import importlib.util
 import inspect
 import io
+import json
 import os
 import re
 import runpy
@@ -342,6 +344,87 @@ class FailedStart(Folder):
                     self.assertEqual(len(self.gba.emulators_on(self.folder / "game.gba")), 1)
                     emulator.close()
                     del emulator
+
+
+class RefusedStart(Folder):
+    """mcp_server.py's limit for a run folder that stays in use: a count, a span of time, one failure line."""
+
+    def setUp(self) -> None:
+        super().setUp()
+        self.gba = mcp_server()
+        self.gba.RUNS, self.gba.MGBA = self.root / "runs", self.root / "mgba"
+        write(self.gba.MGBA, "")
+        self.gba.CLAIM_WAIT, self.gba.CLAIM_TRIES, self.gba.CLAIM_SECONDS = 0.3, 3, 60
+        self.gba.refused.clear()
+        self.folder = self.gba.RUNS / "run"
+        self.gba.RUNS.mkdir()
+        self.held = open(self.gba.RUNS / ".run.lock", "a")  # another job's lock on the folder
+        fcntl.flock(self.held, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        self.addCleanup(self.held.close)
+
+    def failures(self) -> list[dict]:
+        log = self.gba.RUNS / "refused.jsonl"
+        return [json.loads(line) for line in log.read_text().splitlines()] if log.exists() else []
+
+    def test_three_refusals_then_given_up(self) -> None:
+        for _ in range(2):
+            with self.assertRaisesRegex(self.gba.ToolError, "is in use: another job has"):
+                self.gba.claim_folder(self.folder)
+        self.assertEqual(self.failures(), [])
+        with self.assertRaisesRegex(self.gba.RunFolderGivenUp, "Given up after 3 refused starts"):
+            self.gba.claim_folder(self.folder)
+        (failure,) = self.failures()
+        self.assertEqual((failure["run"], failure["state"], failure["tries"], failure["asked_by"]),
+                         ("run", "given up", 3, os.getpid()))
+        self.assertRegex(failure["first_refused"], r"^20\d\d-\d\d-\d\dT\d\d:\d\d:\d\dZ$")
+        started = time.monotonic()
+        with self.assertRaises(self.gba.RunFolderGivenUp):  # asked again: refused at once, and no second line
+            self.gba.claim_folder(self.folder)
+        self.assertLess(time.monotonic() - started, 0.25)
+        self.assertEqual(len(self.failures()), 1)
+        with self.assertRaises(BlockingIOError):  # the holder was never touched
+            with open(self.gba.RUNS / ".run.lock", "a") as third:
+                fcntl.flock(third, fcntl.LOCK_EX | fcntl.LOCK_NB)
+
+    def test_the_span_of_time(self) -> None:
+        self.gba.CLAIM_SECONDS = 0  # the first refusal is already past it
+        with self.assertRaisesRegex(self.gba.RunFolderGivenUp, "Given up after 1 refused starts"):
+            self.gba.claim_folder(self.folder)
+        self.assertEqual(len(self.failures()), 1)
+
+    def test_a_start_that_succeeds_clears_the_count(self) -> None:
+        for _ in range(2):
+            with self.assertRaises(self.gba.ToolError):
+                self.gba.claim_folder(self.folder)
+        fcntl.flock(self.held, fcntl.LOCK_UN)
+        self.gba.claim_folder(self.folder).close()
+        self.assertEqual(self.gba.refused, {})
+        fcntl.flock(self.held, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        with self.assertRaises(self.gba.ToolError):  # the count starts again: refused, not given up
+            self.gba.claim_folder(self.folder)
+        self.assertEqual(self.failures(), [])
+
+    def test_a_given_up_name_is_free_again_when_its_holder_ends(self) -> None:
+        self.gba.CLAIM_SECONDS = 0
+        with self.assertRaises(self.gba.RunFolderGivenUp):
+            self.gba.claim_folder(self.folder)
+        fcntl.flock(self.held, fcntl.LOCK_UN)
+        self.gba.claim_folder(self.folder).close()
+        self.assertEqual(self.gba.refused, {})
+
+    def test_a_loop_that_starts_again_on_every_error_ends(self) -> None:
+        """The simulator's worker, whose file cannot change: `except (ToolError, OSError): start again`."""
+        self.assertFalse(issubclass(self.gba.RunFolderGivenUp, Exception))
+        tries = 0
+        with self.assertRaises(self.gba.RunFolderGivenUp):
+            while tries < 50:
+                tries += 1
+                try:
+                    self.gba.launch("run", None, keep=True)
+                except (self.gba.ToolError, OSError):
+                    pass
+        self.assertEqual(tries, 3)
+        self.assertEqual(self.gba.emulators_on(self.folder / "game.gba"), [])
 
 
 def story_check_arguments():

@@ -42,6 +42,7 @@ import atexit
 import ctypes
 import fcntl
 import io
+import json
 import os
 import re
 import shutil
@@ -280,15 +281,50 @@ def emulators_on(game: Path) -> list[int]:
     return found
 
 
+CLAIM_WAIT = 10  # seconds one start waits for a folder that is just being given up
+CLAIM_TRIES = 3  # refused starts of one name, one after another, before this process is told to stop asking
+CLAIM_SECONDS = 60  # or this long since the first of them, whichever comes first
+refused: dict[str, dict] = {}  # run name -> its refused starts in a row: tries, first (monotonic), since (UTC), given_up
+
+
+class RunFolderGivenUp(BaseException):
+    """A run folder stayed in use past the limit: this process stops asking for it. Not a ToolError on purpose. The
+    simulator's worker starts again on every ToolError and OSError, with no limit, and its file is part of the
+    experiment hash, so the limit is here: this ends that worker (the run then ends with its fights MISSING and a
+    failure) instead of asking for ever. The start tool turns it into a ToolError for a player."""
+
+
+def refuse(folder: Path, who: str, kill: str) -> None:
+    """Count one refused start. Past the limit: write the failure to runs/refused.jsonl and raise RunFolderGivenUp."""
+    state = refused.setdefault(folder.name, {"tries": 0, "first": time.monotonic(), "given_up": False,
+                                             "since": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})
+    state["tries"] += 1
+    tries, waited = state["tries"], round(time.monotonic() - state["first"])
+    in_use = f"The run {folder.name!r} is in use: {who}, so nothing there was changed."
+    if tries < CLAIM_TRIES and waited < CLAIM_SECONDS and not state["given_up"]:
+        raise ToolError(f"{in_use} Stop it in the job that started it, wait for that job to end, or use another name.{kill}")
+    if not state["given_up"]:  # one line for the failure, not one for every start asked after it
+        state["given_up"] = True
+        with open(folder.parent / "refused.jsonl", "a") as log:
+            log.write(json.dumps({"run": folder.name, "state": "given up", "tries": tries, "seconds": waited,
+                                  "first_refused": state["since"], "held_by": who, "asked_by": os.getpid()}) + "\n")
+    raise RunFolderGivenUp(f"{in_use} Given up after {tries} refused starts in {waited} s (the limit is {CLAIM_TRIES} starts or "
+                           f"{CLAIM_SECONDS} s): this job must not ask for it again. Use another name, or end the job that "
+                           f"holds it.{kill}")
+
+
 def claim_folder(folder: Path) -> TextIO:
     """Run folders have fixed names, so a second job of one kind would empty the folder under the first one's game.
     A job holds a lock on runs/.NAME.lock from before its mGBA starts until close(), or until the start fails. Between
     a close() and the job's next start (the simulator every 150 fights, the story check's second try) the folder is
-    nobody's. /proc also shows an emulator that outlived its job. A folder that is just being given up gets a few
-    seconds. Returns the lock: closing it frees the folder."""
+    nobody's. /proc also shows an emulator that outlived its job. A folder that is just being given up gets
+    CLAIM_WAIT seconds; then the start is refused (a ToolError). A process that is refused CLAIM_TRIES times in a
+    row, or for CLAIM_SECONDS, has failed for that name: RunFolderGivenUp, with a line in runs/refused.jsonl, and
+    every later start of it is refused at once while the folder is in use. Returns the lock: closing it frees the
+    folder."""
     folder.parent.mkdir(parents=True, exist_ok=True)
     lock = open(folder.parent / f".{folder.name}.lock", "a")  # beside the folder: a fresh start empties that one
-    deadline = time.monotonic() + 10
+    deadline = time.monotonic() + (0 if refused.get(folder.name, {}).get("given_up") else CLAIM_WAIT)
     while True:
         try:
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
@@ -297,14 +333,13 @@ def claim_folder(folder: Path) -> TextIO:
             locked = False
         running = emulators_on(folder / "game.gba")
         if locked and not running:
+            refused.pop(folder.name, None)
             return lock
-        if time.monotonic() > deadline:
+        if time.monotonic() >= deadline:
             lock.close()
             pids = ", ".join(map(str, running))
             who = f"process {pids} is still playing in {folder}" if running else f"another job has {folder} open"
-            kill = f" If no job owns it any more: kill {pids}" if running else ""
-            raise ToolError(f"The run {folder.name!r} is in use: {who}, so nothing there was changed. Stop it in the job "
-                            f"that started it, wait for that job to end, or use another name.{kill}")
+            refuse(folder, who, f" If no job owns it any more: kill {pids}" if running else "")
         time.sleep(0.2)
 
 
@@ -444,7 +479,10 @@ def start(name: str, save: str | None = None, resume: bool = False) -> str:
         if name in emulators:
             raise ToolError(f"{name!r} is already running.")
         existed = resume and (RUNS / name / "game.gba").exists()
-        emulators[name] = emulator = launch(name, save, keep=resume)
+        try:
+            emulators[name] = emulator = launch(name, save, keep=resume)
+        except RunFolderGivenUp as given_up:  # a player gets an answer it can read; the server itself goes on
+            raise ToolError(str(given_up)) from None
     states = emulator.folder / "states" / "auto.ss"
     loaded = ""
     if existed:

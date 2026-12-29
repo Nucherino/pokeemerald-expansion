@@ -2,7 +2,7 @@
 id: TLS-098
 team: tools
 title: A refused run folder has a time limit and a failure state; no job retries without end
-status: open
+status: review
 needs_owner: no
 size: normal
 seen: 1
@@ -27,3 +27,4 @@ The refusal itself gets the limit, in `agents/mcp/mcp_server.py`, which is not h
 `agents/mcp/mcp_server.py`, `tests/tools_check.py`, `tests/play/check_server.py`, `docs/WORKFLOWS.md`, `agents/README.md`
 
 ## Log
+- Dec 29, orchestrator (built it): the limit is in `agents/mcp/mcp_server.py`, which is not part of the experiment hash: a start waits 10 s and is refused; the third refusal in a row, or one 60 s after the first, raises `RunFolderGivenUp`, writes one line to `agents/runs/refused.jsonl` and refuses every later start of that name at once while the folder is in use. It is not a `ToolError` on purpose: the simulator's worker starts again on every `ToolError` and `OSError`, so only another kind of error ends it; the simulator then ends with its fights reported missing and a failure. The start tool turns it into a `ToolError` so that a player's server goes on. A start that succeeds clears the count. Five tests in `tests/tools_check.py`, one of them the simulator's own loop: all fail on the old server. `tests/play/check_server.py` passes. Checked in place of the ticket's line on recomputing a stored hash (a stored round's hash holds the emulator binary of its machine, which cannot be had here): `sim.py`, `real_teams.py` and everything under `app/` are unchanged since the audit's commit, and the evidence check passes. Not tried: a real second simulator on this machine. Waits for the reviewer of the batch.

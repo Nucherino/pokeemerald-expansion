@@ -192,6 +192,12 @@ Players cost tokens: **never start one without the owner's word.**
   `sh agents/players/move_run.sh NAME` moves it to the current one (only while nobody plays the run).
 - `agents/runs/` is not in git. `uv run agents/players/backup.py save` copies the runs to `agents/saved_runs/` (the
   launcher does it after every session); then commit and push.
+- One game a run folder. A start on a folder another job holds, or on which an emulator still runs, waits 10
+  seconds and is refused; nothing in the folder is changed. A job that is refused three times in a row, or for 60
+  seconds, has failed for that name: it gets no further try, and one line in `agents/runs/refused.jsonl` says which
+  run, who held it and since when. A simulator worker stops there and its run ends with its fights reported
+  missing; the same line started again fights them once the folder is free. The numbers are at the top of
+  `claim_folder()` in `agents/mcp/mcp_server.py`.
 - `python3 agents/players/talk.py RUN` reads what a player did; `agents/players/lab.py` tries a tool on a copy of a
   run; `uv run agents/players/album.py [RUN…]` puts everything the runs saw on sheets in `agents/results/album/`
   (`--new`: only what no earlier sheet showed).
