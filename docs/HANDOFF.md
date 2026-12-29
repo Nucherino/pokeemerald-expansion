@@ -84,6 +84,17 @@ done, and commit it with the work. The repository is public: no names, addresses
   fight differently on today's `dev` on this machine (teams and seeds the same; one outcome changed): either the ROM
   (aura code only) or this machine's emulator build (sha1 `8e9de1f3…` here, `531515e2…` on the 18 machines). It tests
   which; whatever the cause, a lever is read against a base fought on the same build and emulator.
+- **The first lever run is on the 18 machines (Dec 29, sent 02:20 UTC, about 6.5 hours).** BAL-029 (the simulator's
+  what-if switches, 16 profiles in `agents/sim/calibration/profiles/`) and BUG-018 (a trainer's team is rolled
+  without the team's address: that was why 7 of 378 first-pass fights went otherwise on a later build) are in `dev`,
+  in review until the whole check set has passed; `master` does not have them. Each machine works in a second
+  checkout (`.claude/worktrees/lever`, branch `claude/lev-TYPE`, commit `26d8f2c7d8`, the emulator linked from its
+  first checkout) so its first-pass ROM stays for top-ups; its lines are `agents/results/lever_lines/first/TYPE.sh`
+  (`baseline` first: every switch is read against a base fought on the same build), results
+  `agents/results/lever_PROFILE_TYPE.csv`. Each sends word after the first five profiles and at the end. Then:
+  fetch `claude/lev-*`, `uv run agents/sim/calibration/levers.py BASE… --variant CSV… --out
+  agents/results/calibration_lev`, and named proposals for each boss to the owner. A trial of three profiles here
+  (648 fights each) was read by `levers.py` by matched pairs without a fault.
 - **Electric's aura (ANI-033, Dec 29): in `master`.** The whole check set passed on `e9ee685991` (01:15 UTC: story
   check 18 of 18 types clean, unit tests 5,820 passed and 18 known failing of 6,258, smoke 55 of 55, the double-battle
   check, the three tool checks, palettes; here: documents, sets, the calibration check and its 40 tests, showcase data
