@@ -39,8 +39,7 @@ struct TeamStage
     bool8 mega; // one Pokémon holds its Mega Stone, if any of them has a Mega
     // The owner, Dec 29 (BAL-034): what this one fight changes. The earlier fights' picks are made as before.
     s8 spread;  // the others this many levels nearer the lead (below 0: further under it)
-    u8 fewer;   // comes without so many of its lowest Pokémon (of two alike the later one)
-    bool8 bare; // its Pokémon hold nothing
+    u8 fewer;   // comes without so many of its lowest Pokémon (of two alike the later one; never the Mega Stone's holder)
 };
 
 static const struct TeamStage sRivalStages[] =
@@ -50,7 +49,7 @@ static const struct TeamStage sRivalStages[] =
     {2, 18, 3, 20}, // Route 110
     {5, 30, 4, 31, .spread = -2, .fewer = 1}, // Route 119: three fight, the others 28, the lead 32
     {6, 40, 5, 45, .spread = -1, .fewer = 1}, // Lilycove: four fight, the others 39, the lead 42 (players arrive at 48)
-    {8, 64, 6, 63, .bare = TRUE}, // Ever Grande, before the League, the lead 66 (real players won 92% at 62): after the legendary spots and the rematches
+    {8, 64, 6, 63, TRUE, .fewer = 1}, // Ever Grande, before the League: five fight, one with its Mega Stone, the lead 66 (real players won 92% of six at 62)
 };
 
 static const struct TeamStage sWallyStages[] =

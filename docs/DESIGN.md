@@ -143,8 +143,10 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   (`app/src/monotype/teams.c`), with per-type level shifts. **The League** has pairs and per-type level shifts too.
 - **The second combined measurement is in the game** (the owner, Dec 29, BAL-034): the simulator profile
   `agents/sim/calibration/profiles/combined_2.json` (65,880 fights, `agents/results/lever_combined_2.csv.gz`), boss by
-  boss, with one change: Drake's others stand 2 levels nearer his ace, as `boss_spread=2`, and he keeps easing against
-  the types he eased for. First fights only; the rematches are as before.
+  boss, with two changes: Drake's others stand 2 levels nearer his ace, as `boss_spread=2`, and he keeps easing against
+  the types he eased for; and the rival at Ever Grande comes with one Pokémon fewer (`boss_size=-1`, measured in the
+  first lever run) in place of holding nothing, which would have cost him his Mega Evolution. The one that goes is
+  never the Mega Stone's holder (the switch did not know that rule: this fight is measured again on the new game). First fights only; the rematches are as before.
 
   | Boss | What changed |
   |---|---|
@@ -156,7 +158,7 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   | Wally on Victory Road, Sidney, Glacia | sharp AI: also `Smart Switching`, `PP Stall Prevention`, `Weigh Ability Prediction` (`sMonotypeBossAis`) |
   | The rival on Route 119 | without his lowest Pokémon (three fight), the others 2 levels down: 4 under the lead |
   | The rival in Lilycove | without his lowest Pokémon (four fight), the others 1 level down: 3 under the lead |
-  | The rival at Ever Grande | his Pokémon hold nothing, so he has no Mega Evolution |
+  | The rival at Ever Grande | without his lowest Pokémon (five fight); he keeps his items and his Mega |
 
   The level shifts by type, `sMonotypeSwaps` and everyone's level relief are as they were.
   The mentor's advice before a Gym (`app/src/monotype/data/gym_advice.h`) was not made again: it is what the measured

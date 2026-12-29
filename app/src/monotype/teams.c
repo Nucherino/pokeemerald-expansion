@@ -1064,7 +1064,8 @@ static const struct TeamStage *GetStage(const struct Trainer *trainer, bool32 *w
 }
 
 // Takes the lowest Pokémon out of a finished team of two or more (of two alike the later one), never the ace, which is
-// the last of the highest. Returns the new size.
+// the last of the highest, and never the one that holds the Mega Stone (the owner, Dec 29: the rival comes to his
+// last fight with one fewer and keeps his Mega). Returns the new size.
 u32 MonotypeDropLowestMon(struct Pokemon *party, u32 count)
 {
     u32 ace = 0, lowest = PARTY_SIZE;
@@ -1076,9 +1077,12 @@ u32 MonotypeDropLowestMon(struct Pokemon *party, u32 count)
     }
     for (u32 i = 0; i < count; i++)
     {
-        if (i != ace && (lowest == PARTY_SIZE || GetMonData(&party[i], MON_DATA_LEVEL) <= GetMonData(&party[lowest], MON_DATA_LEVEL)))
+        if (i != ace && GetItemHoldEffect(GetMonData(&party[i], MON_DATA_HELD_ITEM)) != HOLD_EFFECT_MEGA_STONE
+         && (lowest == PARTY_SIZE || GetMonData(&party[i], MON_DATA_LEVEL) <= GetMonData(&party[lowest], MON_DATA_LEVEL)))
             lowest = i;
     }
+    if (lowest == PARTY_SIZE) // nobody may go
+        return count;
     for (count--; lowest < count; lowest++)
         party[lowest] = party[lowest + 1];
     ZeroMonData(&party[count]);
@@ -1128,7 +1132,7 @@ u32 MonotypeBuildGeneratedBoss(struct Pokemon *party, const struct Trainer *trai
                         .level = max(fight->level + shift, 2),
                         // The fights before the second badge are lessons: no TM moves and no held items.
                         .style = fight->badges >= 2 ? MONOTYPE_SIM_STYLE_MIXED : MONOTYPE_SIM_STYLE_LEVEL_UP,
-                        .items = fight->badges >= 2 && !fight->bare,
+                        .items = fight->badges >= 2,
                         .lead = wally ? GetMonotypeWallyMon() : PickStarter(sRivalTypes[type], seed), .aceLevels = fight->badges == 0 ? 0 : 2};
 
     s32 spread = fight->spread + levers->bossSpread;

@@ -1435,7 +1435,7 @@ static enum Species BaseForm(enum Species species)
 TEST("Monotype: the rival's team beats your type and keeps its early catches; Wally's is your type, led by his Petalburg catch")
 {
     struct Pokemon *party = gParties[B_TRAINER_OPPONENT_A];
-    u32 megaStones, megaTeams = 0, strongAttacks;
+    u32 megaStones, megaTeams = 0, rivalMegaTeams = 0, strongAttacks;
 
     VarSet(VAR_MONOTYPE, TYPE_NONE);
     EXPECT_EQ(MonotypeBuildGeneratedBoss(party, GetTrainerStructFromId(TRAINER_MAY_LILYCOVE_TORCHIC)), 0);
@@ -1498,15 +1498,21 @@ TEST("Monotype: the rival's team beats your type and keeps its early catches; Wa
         EXPECT_LE(megaStones, 1);
         megaTeams += megaStones;
 
-        // The last rival fight: a full team.
-        EXPECT_EQ(MonotypeBuildGeneratedBoss(party, GetTrainerStructFromId(TRAINER_MAY_EVER_GRANDE)), 6);
-        for (u32 i = 0; i < 6; i++)
+        // The last rival fight: five of the six (the owner, Dec 29), and no more than one Mega Stone.
+        EXPECT_EQ(MonotypeBuildGeneratedBoss(party, GetTrainerStructFromId(TRAINER_MAY_EVER_GRANDE)), 5);
+        EXPECT_EQ(GetMonData(&party[5], MON_DATA_SPECIES), SPECIES_NONE);
+        megaStones = 0;
+        for (u32 i = 0; i < 5; i++)
         {
             EXPECT_EQ(GetMonData(&party[i], MON_DATA_DYNAMAX_LEVEL), BLOCK_AI_DYNAMAX); // or the AI would Dynamax it
             EXPECT_EQ(GetMonData(&party[i], MON_DATA_TERA_TYPE), TYPE_MYSTERY);
+            megaStones += GetItemHoldEffect(GetMonData(&party[i], MON_DATA_HELD_ITEM)) == HOLD_EFFECT_MEGA_STONE;
         }
+        EXPECT_LE(megaStones, 1);
+        rivalMegaTeams += megaStones;
     }
     EXPECT_GT(megaTeams, 6); // most types have a Pokémon that can Mega Evolve
+    EXPECT_GT(rivalMegaTeams, 6); // and the rival's last team too: the one that goes is never the Mega Stone's holder
 }
 
 // The rival's lead on Route 110 is Lv20 plus the shift (the owner, Dec 27). Against Normal it is still a Riolu.
@@ -3423,12 +3429,13 @@ TEST("Monotype: Brawly and the rival on Route 110 play plainly, Wally on Victory
     EXPECT(!(GetAiFlags(TRAINER_BRAWLY_1, B_BATTLER_1) & (AI_FLAG_CHECK_VIABILITY | AI_FLAG_TRY_TO_FAINT)));
 }
 
-TEST("Monotype: the rival on Route 119 and in Lilycove comes with one Pokémon fewer, and at Ever Grande holds nothing")
+TEST("Monotype: the rival on Route 119, in Lilycove and at Ever Grande comes with one Pokémon fewer")
 {
     static const struct { u16 trainer; u8 size, below; } fights[] = // below: the others, under the lead
     {
         {TRAINER_BRENDAN_ROUTE_119_MUDKIP, 3, 4},
         {TRAINER_MAY_LILYCOVE_TORCHIC, 4, 3},
+        {TRAINER_BRENDAN_EVER_GRANDE, 5, 2},
     };
     struct Pokemon *party = gParties[B_TRAINER_OPPONENT_A];
 
@@ -3441,10 +3448,29 @@ TEST("Monotype: the rival on Route 119 and in Lilycove comes with one Pokémon f
         for (u32 j = fights[i].size; j < PARTY_SIZE; j++)
             EXPECT_EQ(GetMonData(&party[j], MON_DATA_SPECIES), SPECIES_NONE);
     }
-    EXPECT_EQ(MonotypeBuildGeneratedBoss(party, GetTrainerStructFromId(TRAINER_BRENDAN_EVER_GRANDE)), PARTY_SIZE);
-    for (u32 j = 0; j < PARTY_SIZE; j++)
-        EXPECT_EQ(GetMonData(&party[j], MON_DATA_HELD_ITEM), ITEM_NONE);
     VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
+// The owner, Dec 29: the rival's last team is one fewer and keeps its Mega. The lowest goes, of two alike the later one,
+// but not the last of the highest (the ace) and not the holder of the Mega Stone.
+TEST("Monotype: the Pokémon a team comes without is never the ace nor the Mega Stone's holder")
+{
+    struct Pokemon *party = gParties[B_TRAINER_OPPONENT_A];
+    u16 stone = ITEM_SCEPTILITE;
+
+    ZeroEnemyPartyMons();
+    CreateMon(&party[0], SPECIES_ZIGZAGOON, 40, 0, OTID_STRUCT_PLAYER_ID);
+    CreateMon(&party[1], SPECIES_SCEPTILE, 40, 0, OTID_STRUCT_PLAYER_ID);
+    CreateMon(&party[2], SPECIES_SWAMPERT, 42, 0, OTID_STRUCT_PLAYER_ID);
+    EXPECT_EQ(GetItemHoldEffect(stone), HOLD_EFFECT_MEGA_STONE);
+    SetMonData(&party[1], MON_DATA_HELD_ITEM, &stone);
+    EXPECT_EQ(MonotypeDropLowestMon(party, 3), 2); // without the stone the later of the two at 40, Sceptile, would go
+    EXPECT_EQ(GetMonData(&party[0], MON_DATA_SPECIES), SPECIES_SCEPTILE);
+    EXPECT_EQ(GetMonData(&party[0], MON_DATA_HELD_ITEM), ITEM_SCEPTILITE);
+    EXPECT_EQ(GetMonData(&party[1], MON_DATA_SPECIES), SPECIES_SWAMPERT);
+    EXPECT_EQ(GetMonData(&party[2], MON_DATA_SPECIES), SPECIES_NONE);
+    EXPECT_EQ(MonotypeDropLowestMon(party, 2), 2); // the stone's holder and the ace: nobody may go
+    ZeroEnemyPartyMons();
 }
 
 TEST("Monotype sim levers: the badge switches are impossible outside of 0 to 8 Badges")

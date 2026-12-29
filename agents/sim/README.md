@@ -103,7 +103,7 @@ they were read against the game before, and `--profile` with either on this buil
 | `tms=N` | 0 | The TMs the player taught are picked from those on sale N Badges later or earlier. How many moves are from TMs stays as in the real games |
 | `tm_moves=N` | 0 | The player taught each Pokémon N TMs more (or fewer) than the real one had. Added because real teams had under 0.6 TM moves a Pokémon, so `tms` alone can hardly show. A TM still goes only where it is clearly better than a move |
 | `boss_spread=N` | 0 | Lever 3. The boss's other Pokémon stand N levels nearer to its ace (never above it) or, below zero, further down. The ace, the last of its highest, keeps its level, so the level step keeps its meaning |
-| `boss_size=-N` | 0 | The boss comes without its N lowest Pokémon (of two alike the later one), never without the ace |
+| `boss_size=-N` | 0 | The boss comes without its N lowest Pokémon (of two alike the later one), never without the ace or (since BAL-034) the holder of its Mega Stone |
 | `boss_items=0` | 1 | Its Pokémon hold nothing, no Mega Stone either. The Potions it uses are not held and stay |
 | `boss_relief=0` | 1 | It eases for no type: no level below its own, no `sMonotypeSwaps` (`bosses.h`), and on Route 103 the rival keeps his super effective attacks. A level above its own stays. The pairs are `boss_pair`'s: this leaves them alone |
 | `boss_pair=N` | `as_is` | 0: the boss's own first two Pokémon; 1 to 4: its 1st, 2nd … pair in `trainers.party` (by convention 1 is the harder, 2 the softer), against every type |

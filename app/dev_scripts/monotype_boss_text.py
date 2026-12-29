@@ -395,7 +395,7 @@ RIVAL = {
   "YouGoingToBattleFrontier": "{PLAYER}. Off to the BATTLE FRONTIER, CHAMPION?|Enjoy the title while you have it. I'm still coming for it. See you!",
  },
  "EverGrandeCity": {
-  "Intro": "{RIVAL}: {PLAYER}. You made it through VICTORY ROAD.|Good. I'd have been furious if somebody else had knocked you out.|I've waited at this door for you. Six POKéMON, a MEGA STONE, and every one of them raised to beat your type.|The CHAMPION's seat is mine.|But I'm not beating a worn-out team. Hold still.",
+  "Intro": "{RIVAL}: {PLAYER}. You made it through VICTORY ROAD.|Good. I'd have been furious if somebody else had knocked you out.|I've waited at this door for you. Five POKéMON, a MEGA STONE, and every one of them raised to beat your type.|The CHAMPION's seat is mine.|But I'm not beating a worn-out team. Hold still.",
   "LetsGo": "{RIVAL}: There. Full strength. No excuses, for either of us.|This is the one that counts!",
   "Defeat": "Everything I had…\nAnd it still wasn't enough.",
   "PostBattle": "{RIVAL}: … … …|I've lost count of how many times that makes.|Fine. Go in there and take the title, {PLAYER}.|Then keep it warm, because I'm coming to take it from you.|…Go on. I'll be watching.",
