@@ -4,8 +4,46 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 29, 15:15 UTC). The plan's week is nearly used up (it begins again Dec 31, 19:00 UTC): this block
-is what a new session needs; the Dec 28 block below is how it came about.**
+**Start here (Dec 29, 17:30 UTC): the owner's new brief for how the teams work, and its audit. Nothing of the brief
+is built yet; five answers are the owner's first.**
+- **What the owner asked last (Dec 29, about 16:00 UTC):** a new way of working, given as one long brief: four teams
+  (balance, player experience, art, engineering), a documentation specialist and an independent checker, one queue
+  of tickets with more fields and states, the eighteen machines as one pool with a scheduler, tests chosen by what a
+  change touches, one folder of evidence per round, a report after every round. Its first step: an audit of
+  everything that exists, with nothing changed. **Done: `agents/results/architecture-audit.md`.** It holds the map,
+  the agents and the models they really use, what exists and what is missing, 24 places where documents and code
+  disagree and 7 where the brief and the standing rules disagree, the traps a scheduler must respect, the files to
+  create and to change, what stays, the strategy for the machines, the cost, the plan of work in the owner's eight
+  phases, and the commands that prove each piece.
+- **Nothing in the game or the tools was changed for it.** Run here on the unchanged build (`68370714`, ROM sha1
+  `015f9ed3b7…`): `make check` 5,833 passed and 0 failed of 6,271; smoke 55 of 55; the documents; the sets; the
+  calibration check (6 folders, 0 faults) and its 42 tests; and a build from clean in a second copy gave the same
+  ROM, byte for byte. Not run: the story check and the tool checks.
+- **Waiting for the owner (the audit's section 17).** Five come first: (D1) rounds and cost: four teams side by
+  side in a round, players still only on the owner's word, idle machines simulating from an approved list up to a
+  limit, a nightly test on GitHub only; (D2) who approves new art and balance changes (`CLAUDE.md`: the owner, for
+  all of them; the brief: an art director, and the owner for "major" ones); (D3) GitHub's checks, which have not
+  run since Dec 25, and protection of `master` and `dev` against forced pushes; (D4) the models as in the owner's
+  table, the senior coder kept, the machines' caretakers on Haiku; (D5) when to start, and the three small spends on
+  agents the plan of work needs. Four smaller ones: (D6) the one more command a pool machine may run unasked; (D7)
+  which list of five levers the documents use; (D8) whether the owner has a copy of round 5's games; (D9) where a
+  fixed copy of the emulator may be kept.
+- **Until the owner answers, the rules in `CLAUDE.md` and `agents/teams/README.md` stand as written.** Nothing that
+  depends on an answer is built before it.
+- **Not waiting:** the audit's step 1b (faults that need no decision) and the script steps its section 15 names as
+  needing no decision, no machine and no player. None is built yet.
+- **Found by the audit, not yet put right** (its sections 8 and 9, each with the file): documents that still say a
+  push to `master` is checked on GitHub; the old tuning scripts listed as ordinary commands although they rewrite
+  bosses without a question; `agents/teams/balance.md` on the method before the 27 bands; `keep.sh` ending every
+  machine's commits with one old session's link; a start of the emulator that deletes a run folder still in use;
+  checks that end with success on a fault; round 5's games themselves (`r5b`) in no branch, only the tables made
+  from them.
+- **Learned about the runtime today:** a subagent has no tool to start another subagent, so a lead cannot give work
+  to members; it is offered the tools that start cloud sessions and scheduled tasks, and no role file forbids
+  them (the audit's T22). Every model and effort of the owner's table starts as a subagent.
+
+**The block before (Dec 29, 15:15 UTC). The plan's week is nearly used up (it begins again Dec 31, 19:00 UTC): this
+block is what a new session needs about the game; the Dec 28 block below is how it came about.**
 - **What the owner asked last (Dec 29, about 13:00 UTC):** "Once that is finished push everything to dev and master so
   I can delete branches. Update the docs folder and the agents folder including the handoff." Done: see the next
   point. The branches other than `dev` and `master` are the owner's to delete: nothing in them is missing from `dev`
@@ -363,7 +401,8 @@ Read this block first.
   the replies have no row (8,248 of them one-turn), and four boss wins are missing (the rival on Route 110 twice and
   at Ever Grande, Shelly at the Seafloor Cavern). The bosses' first-try rates stand within that; the counts of
   trainers and wild Pokémon fought before a boss, and `teams_r4`'s counts, read low.
-- Not built, open on the board: bigger auras for Dark, Rock and Bug (ANI-031). (UI-029 and the tools: see Dec 28.)
+- No ticket is open on the board: the bigger auras (ANI-031) are done, see "Auras (Dec 28)" above. (UI-029 and the
+  tools: see Dec 28.)
 - The whole check set runs before `dev` goes to `master`, by hand (GitHub's automatic checks are off). It is quickest
   on other cloud machines: three sessions each play six types of the story check from a clean build (about 25
   minutes), a fourth runs `make check`, the smoke test, the three tool checks, the palettes, the sets and the

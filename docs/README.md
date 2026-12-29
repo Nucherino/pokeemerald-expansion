@@ -25,6 +25,7 @@ A fact lives in one document; the others point to it.
 | [`DESIGN.md`](DESIGN.md) | what the game does and why, with the win targets | the game's rules, numbers or systems change |
 | [`STORY.md`](STORY.md) | every story change against Emerald, in play order (spoilers) | a scene or a line changes |
 | [`HANDOFF.md`](HANDOFF.md) | the work in progress, for the next session | every working session |
+| [`../agents/results/architecture-audit.md`](../agents/results/architecture-audit.md) | the audit of Dec 29 for the owner's new way of working (four teams, a pool of machines, tests by change, evidence per round): what exists, what is missing, where documents and code disagree, the plan of work | never (a dated record; the plan's progress is in `HANDOFF.md`) |
 | [`expansion/`](expansion/README.md) | the base project's install guide, credits and style guide | never (the base is frozen at 1.18.1) |
 
 Each top folder has a README of its own: [`app`](../app/README.md), [`tests`](../tests/README.md),
