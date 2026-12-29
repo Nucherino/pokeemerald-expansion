@@ -37,6 +37,7 @@ After every build on the owner's PC, look at `git status`: its faulty RAM has cu
 | `agents/mcp/harness.lua` | `uv run tests/play/check_harness.py`, then the smoke test |
 | `agents/sim/check_sets.py`, `agents/players/fleet.sh`, `agents/teams/worktree.sh`, `screens.py`, `lag_survey.py`, the story check's `--bosses` | `python3 tests/tools_check.py` |
 | `agents/mcp/play_tools.py`, `play/`, `mcp_server.py` | `uv run tests/play/check_play.py` and `uv run tests/play/check_server.py` |
+| a role file in `.claude/agents/`, or a script in `agents/orchestrator/` | `python3 agents/orchestrator/check_config.py` (every role file withholds the tools that start cloud sessions and scheduled tasks: only the orchestrator starts those) and `python3 -m unittest discover -s agents/orchestrator/tests` |
 | the calibration reports' scripts (`agents/sim/calibration/`) | `python3 -m unittest discover -s agents/sim/calibration/tests`, then `report.py` (and `levers.py`, if it was touched) again and look at its pictures |
 | documents, or anything moved or renamed | `python3 tests/docs_check.py` (every path a document names must exist), `python3 agents/sim/calibration/check.py` (the committed calibration reports still say what their fights say), and the commands they name |
 
