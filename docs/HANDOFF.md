@@ -58,6 +58,29 @@ done, and commit it with the work. The repository is public: no names, addresses
   about 1.5 hours), all on one pinned commit so that one `config` covers them; results come back on branches
   `claude/ctl-TYPE` as `agents/results/sim_ctl_TYPE.csv`. Then: join, `report.py`, the report to the owner, top-ups
   by `plan.py --by pool` on the same machines (they wait), and the lever tests (a ticket not yet written).
+- **Where the calibration stands (Dec 29, about 01:30 UTC).** The first pass is in (197,640 fights, one `config`,
+  `d2097c391be5`) and so is a first top-up by `plan.py --by pool --limit 1000` (257,000 rows in all); a second,
+  smaller top-up (about 34,000 fights, `agents/results/calibration_ctl/topup2/`) is running on 16 machines. The 18
+  simulator machines stay alive and wait (each on `claude/ctl-TYPE`, its results in `agents/results/sim_ctl_TYPE.*`;
+  nothing of the run is in `dev` yet: the joined files are 96 MB plain, so they go in packed, `.csv.gz`, which the
+  readers open). Told to the owner with a picture: over all bosses the game is easier than the bands at the bottom
+  and a little harder at the top; **advice is worth too little** (a neutral team at the ace's level: 5 points
+  between all of it and none, the bands ask for about 25); the rival from Route 110 on is far harder than the bands
+  (58 to 65% at the level with all advice); Winona to Wallace forgive low levels; Roxanne and Brawly punish them; in
+  the League advice changes nothing. **Open question to the owner:** which reading of strong, neutral and weak the
+  bands use from here. The 50-fight tables do not hold (192 of 376 classes the same when read from the new no-advice
+  fights, 20 swap strong and weak), so `report.py --matchups none|all` (BAL-028) reads them from the controlled
+  fights; recommended: `none`. Until they answer, the default stays the owner's tables.
+  **The lever tests are being built:** BAL-029 (senior coder: what-if switches of a controlled fight for levers 1 to
+  4, named profiles; its first duty is to show that the new build fights the first pass's rows the same) and BAL-030
+  (coder: `levers.py`, sensitivity, `pacing.py`), each in its own worktree on branches `claude/BAL-029` and
+  `claude/BAL-030`. After them: lever runs on the 18 machines, then named proposals for each boss to the owner.
+  **Nothing in the game changes before their yes.**
+- **Electric's aura (ANI-033, Dec 29).** The owner picked option C (thunder strikes); it is in `dev`
+  (`5ce5aaf405`), not in `master`: the whole check set runs on `dev` at `e9ee685991` on three idle simulator
+  machines, each in a second checkout so its simulator ROM stays the same (Dragon: six types of the story check and
+  `make check`; Steel: six types and the play checks; Ground: six types). `master` is `ac02b6c183` (the calibration
+  tools, Dark and Rock, the five movements).
 - **Auras (Dec 28).** The owner picked Dark C (the smoke bank), Rock B (a second row), Bug as it was: ANI-031, in
   `dev`. Then asked for the bank smaller, nearer to Fire's flames, said yes to the five new movements (ANI-032:
   Flying, Poison, Rock, Water, Dark; the other 13 already moved), and asked for three new ideas for Electric
