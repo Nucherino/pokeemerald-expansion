@@ -190,10 +190,10 @@ without advice and kept in `calibration/matchups_measured.csv`; the default) and
 (`pacing.py`). One fight in them timed out the same way both times it was fought (Rock against Drake) and is not
 counted.
 
-The first lever run (Dec 29): `agents/results/lever_PROFILE.csv.gz`, 1,008,720 rows, the 16 profiles of
+The first lever run (Dec 29): `agents/results/lever_NAME.csv.gz` (NAME: a profile's name), 1,008,720 rows, the 16 profiles of
 `calibration/profiles/` on every type, boss, advice and level step (20 fights each, the same pairs under every
 profile; the lines: `agents/results/lever_lines/first/`), fought on 18 machines on one build
-(`26d8f2c7d8`, base configuration `12abda0099dc`). `lever_PROFILE.json` holds the runs' settings of all 18 machines.
+(`26d8f2c7d8`, base configuration `12abda0099dc`). `lever_NAME.json` holds the runs' settings of all 18 machines.
 Its report, every switch against the base by matched pairs: `agents/results/calibration_lev/`
 (`levers.py agents/results/lever_baseline.csv.gz --variant` the other fifteen).
 

@@ -20,7 +20,7 @@ is what a new session needs; the Dec 28 block below is how it came about.**
   tickets are done; no ticket is open.
 - **The first lever run is whole and in `dev` (Dec 29, 08:45 UTC).** All 18 machines, 16 profiles: 1,008,720 rows,
   no row twice, one configuration a profile, no fight missing; packed by profile as
-  `agents/results/lever_PROFILE.csv.gz` (40 MB) with the runs' settings in `lever_PROFILE.json`. The report:
+  `agents/results/lever_NAME.csv.gz` (NAME: a profile's name) (40 MB) with the runs' settings in `lever_NAME.json`. The report:
   `agents/results/calibration_lev/` (`SENSITIVITY.md`, `ADJUSTMENTS.md` by boss, `levers.csv`, a picture a switch).
   Every machine's ROM had the same bytes as this one's (sha1 `18da5902…`): after BUG-018 the configuration of the
   base is one, `12abda0099dc`, on all 18.
