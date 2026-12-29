@@ -4,6 +4,11 @@ from math import sqrt
 Z = 1.959963984540054  # 95%
 
 BELOW, WITHIN, ABOVE, UNSURE, UNMEASURED = "below", "within", "above", "too few fights to say", "not measured"
+# what a change did to a cell (levers.py says when each is given)
+INTO, TOWARD, AWAY, PAST, INSIDE = "into the band", "toward it", "away from it", "past it", "moved inside the band"
+UP, DOWN, UNTOLD = "up", "down", "no change that can be told"
+FEW, ONE_SIDE, INCOMPLETE = "too few fights", "not fought on both sides", "incomplete"
+JUDGED = (INTO, TOWARD, AWAY, PAST, INSIDE, UP, DOWN, UNTOLD)  # the change was looked at
 
 
 def rate(wins: int, fights: int) -> float | None:
@@ -37,6 +42,33 @@ def status(low: float, high: float, band) -> str:
 def distance(value: float, band) -> float:
     """Points from the band to a rate: negative below it, positive above, 0 inside."""
     return value - band[0] if value < band[0] else value - band[1] if value > band[1] else 0.0
+
+
+def paired(only_old: int, only_new: int, pairs: int) -> tuple[float, float, float]:
+    """(new - old in points, and its 95% interval) where the same teams and dice were fought both times. Only the pairs
+    that differ move it: won only before, won only after. The interval is Tango's score interval for a difference of
+    paired proportions (1998): the differences whose score test does not reject at 95%. No pairs: anything."""
+    if not pairs:
+        return 0.0, -100.0, 100.0
+    if min(only_old, only_new) < 0 or only_old + only_new > pairs:
+        raise ValueError(f"{only_old} and {only_new} of {pairs} pairs differ")
+    found = (only_new - only_old) / pairs
+
+    def score(d: float) -> float:  # how far the pairs are from a true difference of d, in standard errors
+        a, b, c = 2 * pairs, -only_new - only_old + (2 * pairs - only_new + only_old) * d, -only_old * d * (1 - d)
+        share = (sqrt(max(b * b - 4 * a * c, 0.0)) - b) / (2 * a)  # the likeliest share of "won only before" under d
+        variance = pairs * (2 * share + d * (1 - d))
+        over = only_new - only_old - pairs * d
+        return over / sqrt(variance) if variance > 1e-12 else 0.0 if abs(over) < 1e-9 else over * 1e12
+
+    def edge(far: float) -> float:  # the difference between `found` and `far` where the score reaches the line
+        near = found
+        for _ in range(60):
+            middle = (near + far) / 2
+            near, far = (middle, far) if abs(score(middle)) <= Z else (near, middle)
+        return near
+
+    return 100 * found, 100 * (-1.0 if only_old == pairs else edge(-1.0)), 100 * (1.0 if only_new == pairs else edge(1.0))
 
 
 def difference(wins: int, fights: int, new_wins: int, new_fights: int) -> tuple[float, float, float]:

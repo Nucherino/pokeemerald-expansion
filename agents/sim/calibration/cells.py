@@ -1,8 +1,8 @@
 """Cells: fights counted by boss, type (or a pool of types), advice and level step, and set against the bands.
 
 Three rules hold here and nowhere else:
-- a cell has one source (historical or measured; "predicted" is kept for a model, and nothing makes one yet) and one
-  configuration: cells of two configurations are two cells, never a sum;
+- a cell has one source (historical or measured; "predicted" is kept for a model, and nothing makes one yet), one
+  configuration and one lever setting: cells of two are two cells, never a sum;
 - a pool of types or bosses counts the same number of fights of each member (the first ones, as many as the member
   with fewest has), so that a cell topped up to 1,000 fights does not outweigh the others. `left_out` says how many
   were set aside;
@@ -19,7 +19,7 @@ MEASURED, HISTORICAL, PREDICTED = "measured", "historical", "predicted"
 SOURCES = (HISTORICAL, MEASURED, PREDICTED)
 BASELINE = "baseline_r5t"  # the config of the owner's own tables
 ALL = "all"
-NO_BAND, INCOMPLETE, NO_CELL, NO_TYPE = "no band", "incomplete", "does not exist", "no type in this class"
+NO_BAND, INCOMPLETE, NO_CELL, NO_TYPE = "no band", stats.INCOMPLETE, "does not exist", "no type in this class"
 
 
 @dataclass
@@ -45,10 +45,17 @@ class Cell:
     types: str = ""  # a pool: members measured / members there are
     left_out: int = 0
     note: str = ""
+    setting: str = ""  # a what-if run's profile or switches; "": the game as it is
+    levers: str = ""  # the switches of its fights (a profile may have others for some boss: joined by " | ")
+    profile: str = ""
 
     @property
     def losses(self):
         return None if self.wins is None else self.fights - self.wins
+
+    @property
+    def run(self) -> tuple:
+        return self.config, self.setting
 
     @property
     def key(self) -> tuple:
@@ -97,26 +104,28 @@ def members(boss: str, type_name: str, group: str, advice: str, matchups: dict, 
 
 
 def count(fights: list) -> dict:
-    """deltas and ways of a cell's fights."""
+    """deltas, ways and lever settings of a cell's fights."""
     deltas = sorted({f.delta for f in fights if f.delta is not None}, reverse=True)
     ways = defaultdict(int)
     for f in fights:
         if f.way:
             ways[f.way] += 1
-    return {"deltas": " ".join(map(str, deltas)), "ways": " ".join(f"{w}:{n}" for w, n in sorted(ways.items()))}
+    return {"deltas": " ".join(map(str, deltas)), "ways": " ".join(f"{w}:{n}" for w, n in sorted(ways.items())),
+            "levers": " | ".join(sorted({f.levers for f in fights if f.levers})),
+            "profile": " | ".join(sorted({f.profile for f in fights if f.profile}))}
 
 
 def measured(fights: list, matchups: dict, rules: targets.Targets, gone: set = frozenset()) -> list[Cell]:
-    """Every type's cell and every pool, for each configuration."""
-    groups = defaultdict(list)  # (config, advice, level) -> {(boss, type): fights}
+    """Every type's cell and every pool, for each configuration and lever setting."""
+    groups = defaultdict(list)  # (config, setting, advice, level) -> fights
     for f in fights:
-        groups[f.config, f.advice, f.level].append(f)
+        groups[*f.run, f.advice, f.level].append(f)
     out = []
-    for (config, advice, level), own in sorted(groups.items()):
+    for (config, setting, advice, level), own in sorted(groups.items()):
         by_member = defaultdict(list)
         for f in own:
             by_member[f.boss, f.type].append(f)
-        common = dict(source=MEASURED, config=config, advice=advice, level=level)
+        common = dict(source=MEASURED, config=config, setting=setting, advice=advice, level=level)
         for (boss, type_name), found in by_member.items():
             kind, unsure = matchups.get((boss, type_name), ("", False))
             cell = Cell(boss=boss, type=type_name, matchup=kind, unsure=unsure, fights=len(found),
@@ -207,7 +216,7 @@ def historical(matchups: dict, rules: targets.Targets) -> list[Cell]:
 
 
 def index(cells: list, source: str) -> dict:
-    """{key: [cells of this source, one a configuration]}."""
+    """{key: [cells of this source, one a configuration and lever setting]}."""
     out = defaultdict(list)
     for c in cells:
         if c.source == source:

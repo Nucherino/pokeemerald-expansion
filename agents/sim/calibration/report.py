@@ -21,10 +21,12 @@ import targets
 import writing
 
 
+ROOT = data.HERE.parents[2]
+
+
 def relative(path: Path) -> str:
-    root = data.HERE.parents[2]
     resolved = path.resolve()
-    return str(resolved.relative_to(root)) if resolved.is_relative_to(root) else path.name
+    return str(resolved.relative_to(ROOT)) if resolved.is_relative_to(ROOT) else path.name
 
 
 def same_as_baseline(found: list) -> int:
@@ -137,7 +139,8 @@ def main(argv: list | None = None) -> None:
         old.unlink()
     reread, unread = matchup.reread(fights, rules)
     facts = {"inputs": [relative(p) for p in inputs], "fights": len(fights), "left_out": dict(left_out),
-             "configs": sorted({f.config for f in fights}), "same_as_baseline": same_as_baseline(cells),
+             "configs": sorted({f.config for f in fights}), "settings": sorted({f.setting for f in fights if f.setting}),
+             "same_as_baseline": same_as_baseline(cells),
              "matchups": matchups, "reread": reread, "unread": unread, "matchups_from": matchups_from,
              "matchups_how": args.matchups, "matchup_fights": args.matchup_fights}
     pictures = [] if args.no_pictures else draw(out, cells, rules)

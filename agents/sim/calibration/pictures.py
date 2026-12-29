@@ -1,4 +1,5 @@
-"""The pictures: heatmaps (bosses down, types across) and the bosses in story order as a difficulty curve.
+"""The pictures: heatmaps (bosses down, types across), the bosses in story order as a difficulty curve, and what a
+what-if switch changes (bosses down, advice and level step across).
 
 A picture is a list of shapes drawn twice from the same numbers: as SVG text and, with Pillow, as PNG at two pixels
 a unit. It draws what it is given; which cell goes where is report.py's business.
@@ -17,15 +18,20 @@ SERIES = {"real": (INK, "diamond"), "as_played": ("#257de0", "circle"), "full": 
           "partial": ("#6a4ce2", "circle"), "none": ("#f47230", "circle")}
 
 
-def shade(value: float) -> str:
-    low = RAMP[0]
-    for high in RAMP:
+# A change in points: red fewer wins, blue more, a neutral grey in the middle. TOO_FEW is darker than any of those.
+CHANGE = ((-40, "#8c1d24"), (-20, "#d0454c"), (-10, "#eea59d"), (0, "#f0efec"), (10, "#a7c6ee"), (20, "#4a87d3"), (40, "#144a93"))
+TOO_FEW = "#bdbcb8"
+
+
+def shade(value: float, ramp: tuple = RAMP) -> str:
+    low = ramp[0]
+    for high in ramp:
         if value <= high[0]:
             share = 0 if high[0] == low[0] else (value - low[0]) / (high[0] - low[0])
             a, b = (tuple(int(c[i:i + 2], 16) for i in (1, 3, 5)) for c in (low[1], high[1]))
             return "#" + "".join(f"{round(x + (y - x) * share):02x}" for x, y in zip(a, b))
         low = high
-    return RAMP[-1][1]
+    return ramp[-1][1]
 
 
 def luminance(colour: str) -> float:
@@ -40,6 +46,8 @@ def ink_on(colour: str) -> str:
 
 
 class Picture:
+    colours = 96  # of the PNG's palette, which keeps it small; 0: no palette (a colour few cells have is not lost)
+
     def __init__(self, width: int, height: int):
         self.width, self.height, self.shapes = width, height, []
 
@@ -102,7 +110,10 @@ class Picture:
                 font = fonts.setdefault(size, ImageFont.load_default(size=size * big))  # the font Pillow carries: the same everywhere
                 draw.text((x * big, y * big), words, fill=colour, font=font, anchor={"start": "l", "middle": "m", "end": "r"}[anchor] + "m")
         out = BytesIO()
-        image.resize((self.width * 2, self.height * 2), Image.BOX).quantize(96, dither=Image.Dither.NONE).save(out, "PNG", optimize=True)
+        image = image.resize((self.width * 2, self.height * 2), Image.BOX)
+        if self.colours:
+            image = image.quantize(self.colours, dither=Image.Dither.NONE)
+        image.save(out, "PNG", optimize=True)
         return out.getvalue()
 
     def save(self, stem: Path):
@@ -114,7 +125,7 @@ class Picture:
 class Square:
     """One cell of a heatmap. value None: nothing to show, `word` says why in a letter or two."""
     value: float | None = None
-    marked: bool = False  # few fights
+    marked: bool = False  # few fights; in a picture of changes: the change can be told
     word: str = "-"
 
 
@@ -167,6 +178,77 @@ def heatmap(title: str, subtitle: str, rows: list, columns: list, squares: dict,
             if square.marked:
                 picture.dot(x + CELL_W - 3.5, y + 3.5, 1.5, ink_on(fill))
     picture.text(8, picture.height - 12, "Rows run in story order, top to bottom.", 10, GREY, "start")
+    return picture
+
+
+CHANGE_W, ADVICE_GAP = 34, 5
+
+
+def changes(title: str, subtitle: str, rows: list, advice: list, levels: list, blocks: list, few: int) -> Picture:
+    """What a switch changes. blocks: [(heading, {(row, column): Square})], one under another, a column being
+    (advice's index, level's index); a Square's value is the change in points, `marked` that it can be told."""
+    step_x, step_y = CHANGE_W + GAP, CELL_H + GAP
+    wide = step_x * len(levels)
+    width = max(LEFT + (wide + ADVICE_GAP) * len(advice) + 8, 470)
+    head, between = 40, 14
+    top = 116
+    picture = Picture(width, top + len(blocks) * (head + step_y * len(rows) + between) + 8)
+    picture.colours = 0  # reds or blues that only a few cells have would be merged into grey
+    picture.text(8, 16, title, 15, INK, "start")
+    picture.text(8, 34, subtitle, 11, GREY, "start")
+    # The key: the ramp on one line, what the marks mean on the next.
+    x, y = 8, 56
+    picture.text(x, y, "fewer wins", 10.5, GREY, "start")
+    x += 58
+    for value, fill in CHANGE:
+        picture.rect(x, y - 8, 32, 16, fill, LINE)
+        picture.text(x + 16, y, f"{value:+d}" if value else "0", 9, ink_on(fill))
+        x += 33
+    picture.text(x + 6, y, "more wins", 10.5, GREY, "start")
+    y = 80
+    picture.rect(8, y - 8, 16, 16, CHANGE[3][1], INK)
+    picture.text(29, y, "outlined: the change can be told (95%)", 10.5, GREY, "start")
+    picture.rect(232, y - 8, 26, 16, TOO_FEW)
+    picture.text(245, y, "few", 9, INK)
+    picture.text(263, y, f"under {few} fights a side", 10.5, GREY, "start")
+    y = 100
+    picture.rect(8, y - 8, 26, 16, TOO_FEW)
+    picture.text(21, y, "part", 9, INK)
+    picture.text(39, y, "a type is missing", 10.5, GREY, "start")
+    picture.rect(150, y - 8, 16, 16, WHITE, LINE)
+    picture.text(158, y, "-", 11, GREY)
+    picture.text(171, y, "not fought on both sides", 10.5, GREY, "start")
+    picture.rect(320, y - 8, 26, 16, WHITE, LINE)
+    picture.text(333, y, "n/a", 9, GREY)
+    picture.text(351, y, "no such cell", 10.5, GREY, "start")
+
+    def at(a: int, b: int) -> float:
+        return LEFT + (wide + ADVICE_GAP) * a + step_x * b
+
+    y = top
+    for heading, squares in blocks:
+        picture.text(8, y + 12, heading, 12.5, INK, "start")
+        for a, name in enumerate(advice):
+            picture.text(at(a, 0) + (wide - GAP) / 2, y + 16, name, 10.5, INK)
+            for b, level in enumerate(levels):
+                picture.text(at(a, b) + CHANGE_W / 2, y + 31, level, 9, GREY)
+        y += head
+        for row in rows:
+            picture.text(LEFT - 6, y + CELL_H / 2, row, 10.5, INK, "end")
+            for a in range(len(advice)):
+                for b in range(len(levels)):
+                    square, x = squares.get((row, (a, b)), Square()), at(a, b)
+                    if square.value is None:
+                        grey = square.word in ("few", "part")
+                        picture.rect(x, y, CHANGE_W, CELL_H, TOO_FEW if grey else WHITE, None if grey else LINE)
+                        picture.text(x + CHANGE_W / 2, y + CELL_H / 2, square.word, 9.5, INK if grey else GREY)
+                        continue
+                    fill = shade(square.value, CHANGE)
+                    picture.rect(x, y, CHANGE_W, CELL_H, fill, INK if square.marked else None)
+                    number = round(square.value)
+                    picture.text(x + CHANGE_W / 2, y + CELL_H / 2 + 0.5, f"{number:+d}" if number else "0", 11, ink_on(fill))
+            y += step_y
+        y += between
     return picture
 
 

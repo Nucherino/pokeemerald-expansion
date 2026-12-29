@@ -10,29 +10,46 @@ import targets
 
 COLUMNS = ("source", "config", "boss", "type", "matchup", "unsure", "advice", "level", "deltas", "ways", "fights", "wins", "losses",
            "rate", "low", "high", "band_low", "band_high", "status", "distance", "types", "left_out", "note")
+LEVER_COLUMNS = ("levers", "profile")  # only where a what-if run is among the fights: a report without one is as it was
 ADVICE_WORDS = {"full": "full advice", "partial": "partial advice", "none": "no advice", "as_played": "as played", "real": "real players"}
 WORST = 40  # out-of-band cells REPORT.md lists; the CSV has all
 
 
-def record(cell: C.Cell) -> list:
+def columns(cells: list) -> tuple:
+    return COLUMNS + LEVER_COLUMNS if any(c.setting for c in cells) else COLUMNS
+
+
+def record(cell: C.Cell, names: tuple = COLUMNS) -> list:
     short = lambda v: "" if v is None else round(v, 2)
-    values = {name: getattr(cell, name) for name in COLUMNS if name not in ("unsure", "band_low", "band_high")}
+    values = {name: getattr(cell, name) for name in names if name not in ("unsure", "band_low", "band_high")}
     values.update(unsure="yes" if cell.unsure else "", band_low=cell.band[0] if cell.band else "", band_high=cell.band[1] if cell.band else "",
                   fights="" if cell.fights is None else cell.fights, wins="" if cell.wins is None else cell.wins,
                   losses="" if cell.losses is None else cell.losses, rate=short(cell.rate), low=short(cell.low), high=short(cell.high),
                   distance=short(cell.distance))
-    return [values[name] for name in COLUMNS]
+    return [values[name] for name in names]
 
 
 def long_tables(out, cells: list, inputs: list, config: str | None, matchups: str = "baseline", matchup_fights: int | None = None):
-    records = [record(c) for c in cells]
+    names = columns(cells)
+    records = [record(c, names) for c in cells]
     with open(out / "report.csv", "w", newline="") as file:
         writer = csv.writer(file, lineterminator="\n")
-        writer.writerows([COLUMNS, *records])
+        writer.writerows([names, *records])
     lines = ",\n".join(json.dumps(r, separators=(",", ":")) for r in records)
     (out / "report.json").write_text('{"inputs": %s,\n"config": %s,\n"matchups": %s,\n"matchup_fights": %s,\n"columns": %s,\n"rows": [\n%s\n]}\n'
                                      % (json.dumps(inputs), json.dumps(config), json.dumps(matchups), json.dumps(matchup_fights),
-                                        json.dumps(COLUMNS), lines))
+                                        json.dumps(names), lines))
+
+
+def cell_text(value) -> str:
+    """A value as a table's CSV writes it: nothing stays blank, two decimals."""
+    if value is None:
+        return ""
+    if isinstance(value, bool):
+        return "yes" if value else ""
+    if isinstance(value, float):
+        return str(round(value, 2) + 0.0)
+    return str(value)
 
 
 # -- words for a cell --
@@ -88,13 +105,16 @@ def dashboard(out, cells: list, rules: targets.Targets):
         header += [f"{advice}{end}" for end in ("", "_fights", "_low", "_high", "_distance", "_status")]
     rows = []
     two = lambda v: "" if v is None else round(v, 2)
+    levers = any(c.setting for c in cells)
+    if levers:
+        header.append("levers")
     for boss in (*data.STORY, C.ALL):
         for level in (data.ARRIVED, *rules.steps):
             for group in (C.ALL, *targets.MATCHUPS):
                 key = lambda advice, at=level: (boss, C.ALL, group, advice, at)
-                configs = sorted({c.config for advice in (*DASHBOARD_ADVICE, "as_played") for c in now.get(key(advice), []) if c.config})
-                for config in configs or [""]:
-                    mine = {advice: next((c for c in now.get(key(advice), []) if c.config == config), None)
+                runs = sorted({c.run for advice in (*DASHBOARD_ADVICE, "as_played") for c in now.get(key(advice), []) if c.config})
+                for config, setting in runs or [("", "")]:
+                    mine = {advice: next((c for c in now.get(key(advice), []) if c.run == (config, setting)), None)
                             for advice in (*DASHBOARD_ADVICE, "as_played")}
                     if level == data.ARRIVED and not any(mine.values()) and group != C.ALL:
                         continue
@@ -112,7 +132,7 @@ def dashboard(out, cells: list, rules: targets.Targets):
                             row += ["", "", "", "", "", none]
                         else:
                             row += [two(cell.rate), cell.fights, two(cell.low), two(cell.high), two(cell.distance), cell.status]
-                    rows.append(row)
+                    rows.append(row + [setting] * levers)
     with open(out / "dashboard.csv", "w", newline="") as file:
         writer = csv.writer(file, lineterminator="\n")
         writer.writerows([header, *rows])
@@ -234,6 +254,9 @@ def report(out, cells: list, rules: targets.Targets, facts: dict, pictures: list
         lines.append(f"- **These files are the run the owner's tables were made from**: all {facts['same_as_baseline']} as-played cells are "
                      "equal. So \"now\" is the same measurement as \"then\", not a second one.")
     lines.append(f"- Configurations: {', '.join(f'`{c}`' for c in facts['configs']) or 'none'}. Cells of two are never added.")
+    if facts.get("settings"):
+        lines.append(f"- What-if runs, with the simulator's switches: {', '.join(f'`{s}`' for s in facts['settings'])}. Their cells are "
+                     "never added to the game as it is, nor to each other's; `levers.py` sets them beside it.")
     if any(c.level != data.ARRIVED for c in found):
         lines.append("- Away from the Gyms the advice is carried: the one followed at the last Gym before the fight.")
     for why, n in sorted(facts["left_out"].items()):

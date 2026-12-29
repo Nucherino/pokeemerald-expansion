@@ -9,7 +9,7 @@ The class from the owner's grid is preliminary, and it is the one the bands are 
 otherwise. With CSVs, a boss and type with 250 or more as-played fights of one configuration is read again from them:
 its rate against the mean of the 18 types' rates there (all 18 have to be measured). Both are shown.
 
-`--matchups none` or `--matchups all` (report.py, plan.py, compare.py) reads the classes from the controlled fights
+`--matchups none` or `--matchups all` (report.py, plan.py, levers.py) reads the classes from the controlled fights
 instead, by the same rule: `none` from the fights without advice (the type's own standing, before the mentor helps),
 `all` from every advice step together. A type's rate is the mean of its rates at the three level steps, the line is
 the mean of the 18 types' rates. A boss is read that way only when every type has `--matchup-fights` fights or more
@@ -44,12 +44,14 @@ def reread(fights: list, rules: targets.Targets | None = None) -> tuple[dict, in
     read because not every type of their boss was fought as played)."""
     rules = rules or targets.load()
     enough = rules.sample_sizes["exploratory"]
-    found = defaultdict(lambda: defaultdict(list))  # (config, boss) -> type -> wins
+    found = defaultdict(lambda: defaultdict(list))  # (config, setting, boss) -> type -> wins
     for f in fights:
         if f.advice == "as_played" and f.level == data.ARRIVED:
-            found[f.config, f.boss][f.type].append(f.won)
+            found[*f.run, f.boss][f.type].append(f.won)
     out, unread = defaultdict(list), 0
-    for (config, boss), types in sorted(found.items()):
+    for (config, setting, boss), types in sorted(found.items()):
+        if setting:
+            config = f"{config} ({setting})"
         if len(types) < len(data.TYPES):
             unread += sum(len(won) >= enough for won in types.values())
             continue
@@ -71,13 +73,13 @@ def from_controlled(fights: list, rules: targets.Targets, how: str, enough: int 
     [those bosses])."""
     enough = rules.sample_sizes["exploratory"] if enough is None else enough
     found = defaultdict(lambda: defaultdict(lambda: defaultdict(list)))  # boss -> type -> level -> wins
-    configs = set()
+    runs = set()
     for f in fights:
         if f.delta is not None and f.advice in ADVICE_OF[how]:
             found[f.boss][f.type][f.level].append(f.won)
-            configs.add(f.config)
-    if len(configs) > 1:
-        raise ValueError(f"matchups cannot be read from fights of {len(configs)} configurations: give --config")
+            runs.add(f.run)
+    if len(runs) > 1:
+        raise ValueError(f"matchups cannot be read from fights of {len(runs)} configurations or lever settings: give --config")
     out, kept = from_baseline(), []
     for boss in data.STORY:
         types = found.get(boss, {})

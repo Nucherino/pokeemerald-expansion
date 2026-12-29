@@ -36,7 +36,7 @@ After every build on the owner's PC, look at `git status`: its faulty RAM has cu
 | teams, moves, stats, levels | also `python3 agents/sim/check_sets.py`, a simulation of the fights touched, and delete `agents/results/sim.csv` |
 | `agents/mcp/harness.lua` | `uv run tests/play/check_harness.py`, then the smoke test |
 | `agents/mcp/play_tools.py`, `play/`, `mcp_server.py` | `uv run tests/play/check_play.py` and `uv run tests/play/check_server.py` |
-| the calibration reports' scripts (`agents/sim/calibration/`) | `python3 -m unittest discover -s agents/sim/calibration/tests`, then `report.py` again and look at its pictures |
+| the calibration reports' scripts (`agents/sim/calibration/`) | `python3 -m unittest discover -s agents/sim/calibration/tests`, then `report.py` (and `levers.py`, if it was touched) again and look at its pictures |
 | documents, or anything moved or renamed | `python3 tests/docs_check.py` (every path a document names must exist), `python3 agents/sim/calibration/check.py` (the committed calibration reports still say what their fights say), and the commands they name |
 
 **Never rebuild the ROM while a simulation, a story check or a player runs**: the emulators load it.
@@ -151,6 +151,11 @@ move's script. The printed line and the sheet's title say from which frame the m
   `python3 agents/sim/calibration/plan.py CSV… --machines 18` for what still needs fights,
   `python3 agents/sim/calibration/compare.py BEFORE AFTER` after a change, and
   `python3 agents/sim/calibration/real_levels.py` for how often real players meet each cell.
+- What-if runs (the simulator's switches): `python3 agents/sim/calibration/plan.py --lever catch=1 --first N` writes their
+  lines (the first pass's N and seed: the fights then pair up with its own), then
+  `uv run agents/sim/calibration/levers.py BASE… --variant CSV… --out DIR` for what each moves, and
+  `python3 agents/sim/calibration/pacing.py CSV… --out DIR` for where real players stand beside it. A DIR in
+  `agents/results/` whose name begins `calibration_` is checked by `check.py`, while its input files are there.
 - `python3 agents/sim/bands.py CSV…` reads results against the bands from before; `uv run agents/sim/boss_teams.py FIRE` shows the
   teams the game really builds; `python3 agents/sim/check_sets.py` lists boss moves a Pokémon can't learn.
 - A tuning round: `python3 agents/sim/gym_round.py ROUND.py` applies teams and swap pairs;

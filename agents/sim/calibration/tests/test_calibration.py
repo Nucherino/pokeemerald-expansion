@@ -12,6 +12,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
@@ -20,7 +21,10 @@ import cells as C  # noqa: E402
 import check  # noqa: E402
 import compare  # noqa: E402
 import data  # noqa: E402
+import effects  # noqa: E402
+import levers  # noqa: E402
 import matchup  # noqa: E402
+import pacing  # noqa: E402
 import plan  # noqa: E402
 import report  # noqa: E402
 import stats  # noqa: E402
@@ -343,6 +347,294 @@ class Scripts(unittest.TestCase):
         self.assertEqual(cell["verdict"], "better")
         self.assertEqual(next(r for r in compare.compare(after, before) if r["old"].type == "FIRE" and r["old"].boss == "ROXANNE_1")["verdict"], "worse")
         self.assertEqual((cell["old"].fights, cell["new"].fights), (1000, 1000))
+
+
+# -- what-if runs: made-up fights in the columns BAL-029's runs have (no measurement) --
+
+HEAD = "phase,type,boss,advice,advice_way,mode,delta,level_offset,level,config,pair,seed,battle_seed,shape,outcome,levers,profile"
+
+
+def line(type_name, i, won, advice="none", delta=0, boss="ROXANNE_1", config="base", levers="", profile="", seed=None):
+    seed = i if seed is None else seed
+    outcome = won if isinstance(won, str) else "won" if won else "lost"
+    return (f"controlled,{type_name},{boss},{advice},,controlled,{delta},0,0,{config},{type_name}-{boss}-{i},{seed},{seed},x,{outcome},"
+            f"{levers},{profile}")
+
+
+def write_csv(path, lines):
+    path.write_text("\n".join([HEAD, *lines]) + "\n")
+    return path
+
+
+def made(wins, fights=60, boss="ROXANNE_1", types=data.TYPES, **what):
+    """Every type's pairs 0 to `fights`, the first wins(type) of them won."""
+    return [line(t, i, i < wins(t), boss=boss, **what) for t in types for i in range(fights)]
+
+
+class Levers(unittest.TestCase):
+    def setUp(self):
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.folder = Path(folder.name).resolve()
+
+    def read(self, name, lines, **more):
+        return data.read_fights([write_csv(self.folder / name, lines)], RULES.level_of, **more)
+
+    def variant(self, lines, name="variant.csv"):
+        found, _ = levers.read_variants([write_csv(self.folder / name, lines)], RULES)
+        return found
+
+    def rows(self, base, lines, few=50):
+        fights, blocked, _ = levers.read_base([write_csv(self.folder / "base.csv", base)], None, RULES)
+        (variant,) = self.variant(lines)
+        return levers.compare(fights, blocked, variant, MATCHUPS, RULES, few)
+
+    def one(self, rows, **want):
+        found = [r for r in rows if all(r[k] == v for k, v in want.items())]
+        self.assertEqual(len(found), 1, want)
+        return found[0]
+
+    def test_a_variant_is_kept_apart(self):
+        # the same pair, seed and configuration: only the switch tells them apart, and it is not the same fight twice
+        both = [line("FIRE", 0, True), line("FIRE", 0, False, levers="catch=1"), line("FIRE", 0, True, levers="catch=-1"),
+                line("FIRE", 0, True, profile="baseline", seed=9), line("FIRE", 1, True, profile="easier", levers="catch=1"),
+                line("FIRE", 2, True, profile="easier", boss="BRAWLY_1"), line("FIRE", 3, True, profile="easier", levers="catch=1")]
+        found, left_out = self.read("mixed.csv", both)
+        self.assertEqual([f.setting for f in found], ["", "catch=1", "catch=-1", "easier", "easier", "easier"])
+        # "baseline" is the game: its pair 0 is the first row's fight again, and no other row is
+        self.assertEqual((left_out[data.TWICE], left_out[data.DISAGREED]), (1, 0))
+        cells = C.measured(found, MATCHUPS, RULES)
+        roxanne = [c for c in cells if c.boss == "ROXANNE_1" and c.type == "FIRE"]
+        self.assertEqual(sorted((c.setting, c.fights, c.wins) for c in roxanne),
+                         [("", 1, 1), ("catch=-1", 1, 1), ("catch=1", 1, 0), ("easier", 2, 2)])
+        with self.assertRaises(ValueError):
+            self.read("two.csv", [line("FIRE", 0, True, profile="p", levers="catch=1"), line("FIRE", 1, True, profile="p", levers="catch=2")])
+        with self.assertRaises(ValueError):  # matchups are never read across settings
+            matchup.from_controlled(found, RULES, "none")
+
+    def test_a_report_keeps_the_settings_apart(self):
+        out = self.folder / "report"
+        write_csv(self.folder / "mixed.csv", made(lambda t: 30) + made(lambda t: 45, levers="catch=1", config="other"))
+        with mock.patch.object(report, "ROOT", self.folder), contextlib.redirect_stdout(io.StringIO()):
+            report.main([str(self.folder / "mixed.csv"), "--out", str(out), "--no-pictures"])
+            self.assertEqual(check.folder(out), [])
+        with open(out / "report.csv", newline="") as file:
+            rows = [r for r in csv.DictReader(file) if r["source"] == "measured" and r["boss"] == "ROXANNE_1" and r["type"] == "FIRE" and r["fights"]]
+        self.assertEqual(sorted((r["levers"], r["wins"]) for r in rows), [("", "30"), ("catch=1", "45")])
+        self.assertIn("catch=1", (out / "REPORT.md").read_text())
+        self.assertNotIn("levers", writing.columns([C.Cell(C.MEASURED, "a", "ROXANNE_1", "FIRE", "weak", False, "none", "at")]))
+
+    def test_the_paired_interval(self):
+        zz = stats.Z ** 2
+        change, low, high = stats.paired(0, 0, 250)  # nothing differs: Tango's interval is then z*z / (pairs + z*z)
+        self.assertEqual(change, 0)
+        self.assertAlmostEqual(high, 100 * zz / (250 + zz), 6)
+        self.assertAlmostEqual(low, -high, 6)
+        for before, after in ((5, 30), (30, 5), (3, 12), (40, 62), (0, 4), (0, 3)):
+            change, low, high = stats.paired(before, after, 200)
+            self.assertAlmostEqual(change, (after - before) / 2)
+            self.assertTrue(low < change < high)
+            # leaves out 0 exactly where McNemar's test does
+            self.assertEqual(low > 0 or high < 0, abs(after - before) / math.sqrt(after + before) > stats.Z, (before, after))
+            mirrored = stats.paired(after, before, 200)
+            self.assertAlmostEqual(mirrored[1], -high, 6)
+        self.assertEqual(stats.paired(0, 8, 8)[2], 100)
+        self.assertRaises(ValueError, stats.paired, 5, 6, 10)
+
+    def test_matched_pairs(self):
+        # base: pairs 0-29 won; variant: 0-44 won, but for pair 0, lost. Pairs 60-69 are only the variant's.
+        base = made(lambda t: 30)
+        with_switch = [line(t, i, 0 < i < 45, levers="catch=1", config="v") for t in data.TYPES for i in range(70)]
+        rows = self.rows(base, with_switch)
+        cell = self.one(rows, boss="ROXANNE_1", type="FIRE", advice="none", level="at")
+        self.assertEqual((cell["read"], cell["pairs"], cell["won_both"], cell["lost_both"], cell["only_before"], cell["only_after"]),
+                         ("pairs", 60, 29, 15, 1, 15))
+        self.assertEqual((cell["before_fights"], cell["after_fights"], cell["left_out_after"]), (60, 60, 10))
+        self.assertAlmostEqual(cell["change"], 100 * 14 / 60)
+        self.assertEqual((cell["change"], cell["change_low"], cell["change_high"]), stats.paired(1, 15, 60))
+        weak = [t for t in data.TYPES if MATCHUPS["ROXANNE_1", t][0] == "weak"]
+        pool = self.one(rows, boss="ROXANNE_1", type=C.ALL, matchup="weak", advice="none", level="at")
+        self.assertEqual((pool["pairs"], pool["only_after"], pool["types"]), (60 * len(weak), 15 * len(weak), f"{len(weak)}/{len(weak)}"))
+        self.assertEqual((pool["config"], pool["base_config"], pool["levers"]), ("v", "base", "catch=1"))
+        every = self.one(rows, boss=C.ALL, matchup="weak", advice="none", level="at")  # only Roxanne was fought
+        self.assertEqual(every["verdict"], stats.INCOMPLETE)
+
+    def test_other_seeds_are_two_samples(self):
+        base = made(lambda t: 30, types=("FIRE",))
+        other = [line("FIRE", i, i < 45, levers="catch=1", config="v", seed=1000 + i) for i in range(60)]
+        cell = self.one(self.rows(base, other), type="FIRE")
+        self.assertEqual((cell["read"], cell["pairs"], cell["only_after"]), ("two samples", None, None))
+        self.assertEqual((cell["change"], cell["change_low"], cell["change_high"]), stats.difference(30, 60, 45, 60))
+        # a few pairs in common among many that are not: still two samples
+        some = [line("FIRE", i, i < 45, levers="catch=1", config="v", seed=i if i < 10 else 1000 + i) for i in range(60)]
+        self.assertEqual(self.one(self.rows(base, some), type="FIRE")["read"], "two samples")
+
+    def test_one_side_and_too_few(self):
+        base = made(lambda t: 30, types=("FIRE",))
+        cell = self.one(self.rows(base, [line("WATER", i, True, levers="catch=1", config="v") for i in range(60)]), type="WATER")
+        self.assertEqual((cell["before_fights"], cell["before_rate"], cell["change"], cell["verdict"]), (None, None, None, stats.ONE_SIDE))
+        few = [line("FIRE", i, True, levers="catch=1", config="v") for i in range(20)]
+        base = made(lambda t: 0, types=("FIRE",))
+        self.assertEqual(self.one(self.rows(base, few), type="FIRE")["verdict"], stats.FEW)
+        self.assertEqual(self.one(self.rows(base, few, few=10), type="FIRE")["verdict"], stats.PAST)  # from below the band to above it
+
+    def test_verdicts(self):
+        def judged(before, after, fights=1000, band=(40, 55)):
+            sides = levers.Sides(levers.SAMPLES, *([data.Fight("ROXANNE_1", "FIRE", "none", "at", n < wins, "c")
+                                                    for n in range(fights)] for wins in (before, after)), 1)
+            return levers.make_row(sides, band, True, 50)["verdict"]
+        self.assertEqual(judged(100, 480), stats.INTO)
+        self.assertEqual(judged(100, 300), stats.TOWARD)
+        self.assertEqual(judged(300, 100), stats.AWAY)
+        self.assertEqual(judged(480, 700), stats.AWAY)  # thrown out of its band
+        self.assertEqual(judged(100, 900), stats.PAST)
+        self.assertEqual(judged(420, 540), stats.INSIDE)
+        self.assertEqual(judged(100, 110), stats.UNTOLD)
+        self.assertEqual(judged(400, 390), stats.UNTOLD)  # out of the band by the rate, but no change that can be told
+        self.assertEqual(judged(3, 40, fights=40), stats.FEW)
+        self.assertEqual(judged(100, 300, band=None), stats.UP)
+        self.assertEqual(judged(300, 100, band=None), stats.DOWN)
+
+    def test_what_a_switch_takes_away_is_left_out_of_both_sides(self):
+        weak = [t for t in data.TYPES if MATCHUPS["ROXANNE_1", t][0] == "weak"]
+        gone, others = weak[0], weak[1:]
+        base = made(lambda t: 30 if t != gone else 60, types=weak)
+        with_switch = made(lambda t: 30, types=others, levers="boss_pair=1", config="v")
+        with_switch += [line(gone, i, "impossible", levers="boss_pair=1", config="v") for i in range(60)]
+        pool = self.one(self.rows(base, with_switch), boss="ROXANNE_1", type=C.ALL, matchup="weak", level="at")
+        self.assertEqual((pool["types"], pool["do_not_exist"], pool["before_rate"]), (f"{len(others)}/{len(others)}", 1, 50))
+        self.assertEqual(pool["verdict"], stats.UNTOLD)
+
+    def test_the_reports_and_their_check(self):
+        base = made(lambda t: 5) + made(lambda t: 5, advice="full")
+        write_csv(self.folder / "base.csv", base)
+        write_csv(self.folder / "catch.csv", made(lambda t: 30, levers="catch=1", config="v1")
+                  + made(lambda t: 30, advice="full", levers="catch=1", config="v1"))
+        write_csv(self.folder / "items.csv", made(lambda t: 2, levers="boss_items=0", config="v2"))
+        out = self.folder / "levers"
+        with mock.patch.object(report, "ROOT", self.folder), contextlib.redirect_stdout(io.StringIO()):
+            levers.main([str(self.folder / "base.csv"), "--variant", str(self.folder / "catch.csv"), str(self.folder / "items.csv"),
+                         "--out", str(out), "--no-pictures"])
+            self.assertEqual(check.folder(out), [])
+            with open(out / "sensitivity.csv", newline="") as file:
+                sums = {(r["variant"], r["by"], r["which"]): r for r in csv.DictReader(file)}
+            every = sums["catch=1", "all", ""]
+            self.assertEqual((every["cells"], float(every["mean_change_calculated"])), ("6", 41.67))  # 8% to 50%: 3 classes, 2 advices
+            self.assertEqual(sums["catch=1", "advice", "full"]["cells"], "3")
+            self.assertEqual(every["brought_in"], "1")  # only weak types without advice have a band around 50%
+            self.assertGreater(float(every["closed_calculated"]), 0)
+            self.assertLess(float(sums["boss_items=0", "all", ""]["closed_calculated"]), 0)
+            text = (out / "ADJUSTMENTS.md").read_text()
+            roxanne = text[text.index("## Roxanne"):]
+            self.assertLess(roxanne.index("| catch=1 |"), roxanne.index("| boss_items=0 |"))  # best first
+            self.assertNotIn("should", text + (out / "SENSITIVITY.md").read_text())
+
+            with open(out / "levers.csv", newline="") as file:
+                rows = list(csv.DictReader(file))
+            row = next(r for r in rows if r["read"] == "pairs" and r["variant"] == "catch=1")
+            self.assertEqual(check.lever_faults(rows), [])
+            row["change"] = "1"
+            self.assertTrue(any("change 1 is not after less before" in w for w in check.lever_faults(rows)))
+            (out / "SENSITIVITY.md").write_text("by hand")
+            self.assertTrue(any("SENSITIVITY.md is not what" in w for w in check.folder(out)))
+
+    def test_the_base_is_the_game_as_it_is(self):
+        write_csv(self.folder / "base.csv", [line("FIRE", 0, True), line("FIRE", 0, True, levers="catch=1", config="v")])
+        fights, _, left_out = levers.read_base([self.folder / "base.csv"], None, RULES)
+        self.assertEqual((len(fights), sum(left_out.values())), (1, 1))
+        with self.assertRaises(ValueError):  # no switch in a variant's file
+            self.variant([line("FIRE", 0, True)])
+        write_csv(self.folder / "two.csv", [line("FIRE", 0, True), line("FIRE", 1, True, config="new")])
+        with self.assertRaises(ValueError):
+            levers.read_base([self.folder / "two.csv"], None, RULES)
+        names = [v.name for v in self.variant([line("FIRE", 0, True, levers="catch=1", config=c) for c in ("v1", "v2")])]
+        self.assertEqual(names, ["catch=1 [v1]", "catch=1 [v2]"])
+
+    @unittest.skipUnless(importlib.util.find_spec("PIL"), "the pictures need Pillow")
+    def test_lever_pictures(self):
+        write_csv(self.folder / "base.csv", made(lambda t: 5))
+        write_csv(self.folder / "one.csv", made(lambda t: 30, levers="catch=1", config="v1"))
+        write_csv(self.folder / "other.csv", made(lambda t: 30, levers="catch=-1", config="v2"))
+        out = self.folder / "levers"
+        with contextlib.redirect_stdout(io.StringIO()):
+            levers.main([str(self.folder / "base.csv"), "--variant", str(self.folder / "one.csv"), "--variant",
+                         str(self.folder / "other.csv"), "--out", str(out)])
+        self.assertEqual({p.name for p in out.glob("lever_*")},
+                         {f"lever_{n}.{e}" for n in ("catch_1", "catch_minus1") for e in ("png", "svg")})
+
+    def test_compare_reads_a_variant_after(self):
+        write_csv(self.folder / "base.csv", made(lambda t: 5))
+        write_csv(self.folder / "with.csv", made(lambda t: 30, levers="catch=1", config="v1"))
+        with contextlib.redirect_stdout(io.StringIO()) as printed:
+            compare.main([str(self.folder / "base.csv"), str(self.folder / "with.csv")])
+        self.assertIn("`base`, the game as it is", printed.getvalue())
+        self.assertIn("with `catch=1`", printed.getvalue())
+        write_csv(self.folder / "mixed.csv", [line("FIRE", 0, True), line("FIRE", 0, True, levers="catch=1")])
+        with self.assertRaises(SystemExit):
+            compare.main([str(self.folder / "base.csv"), str(self.folder / "mixed.csv")])
+
+    def test_plan_for_a_variant(self):
+        write_csv(self.folder / "base.csv", made(lambda t: 30, types=("FIRE",)))
+        write_csv(self.folder / "with.csv", [line("FIRE", i, i < 5, levers="catch=1", config="v") for i in range(1000)])
+
+        def printed(*args):
+            with contextlib.redirect_stdout(io.StringIO()) as out:
+                plan.main([*args, "--bosses", "roxanne_1", "--types", "fire", "--by", "type"])
+            return out.getvalue()
+
+        lines = printed("--lever", "catch=1", "--lever", "advised_tm=0")  # by name, whatever the order they were given in
+        self.assertIn("--mode controlled --lever advised_tm=0 catch=1 --bosses ROXANNE_1 --types FIRE", lines)
+        self.assertIn("--out agents/results/lever_advised_tm_0_catch_1_m1.csv", lines)
+        # only the run's own fights count: the base's 60 do not, and the variant's 1,000 do
+        fought = [str(self.folder / "base.csv"), str(self.folder / "with.csv")]
+        self.assertIn("-n 250", printed(*fought, "--lever", "catch=2"))
+        self.assertNotIn("--advice none --delta 0 ", printed(*fought, "--lever", "catch=1"))
+        self.assertIn("--advice full partial none --delta 0 -n 250", printed(str(self.folder / "with.csv")))
+        self.assertIn("--profile easier --bosses", printed("--profile", "easier"))
+        self.assertIn("lever_easier_m1.csv", printed("--profile", "easier"))
+        self.assertNotIn("--profile", printed("--profile", "baseline"))
+        with self.assertRaises(SystemExit):
+            printed("--lever", "catch")
+
+
+class Pacing(unittest.TestCase):
+    def test_where_players_stand(self):
+        with tempfile.TemporaryDirectory() as folder, mock.patch.object(report, "ROOT", Path(folder).resolve()), \
+                contextlib.redirect_stdout(io.StringIO()):
+            folder = Path(folder).resolve()
+            (folder / "real.csv").write_text(
+                "boss,type,matchup,advice,level,delta,advised,advised_of,advised_tm,games,won\n"
+                "ROXANNE_1,FIRE,weak,partial,over,2,1,2,0,2,2\nROXANNE_1,FIRE,weak,partial,at,0,1,2,0,2,1\n"
+                "ROXANNE_1,WATER,strong,none,below_1_2,-2,0,2,0,5,1\nROXANNE_1,BUG,weak,none,far_below,-6,0,2,0,1,0\n"
+                "SIDNEY,BUG,weak,,at,0,0,0,0,4,4\n")
+            write_csv(folder / "controlled.csv", made(lambda t: 30) + made(lambda t: 15, delta=-1)
+                      + made(lambda t: 60, levers="catch=1", config="v"))
+            (folder / "offsets.csv").write_text("phase,type,boss,advice,outcome,level,level_offset,seed\n" + "".join(
+                f"sample,{t},ROXANNE_1,played,{'won' if offset else 'lost'},{14 + offset},{offset},{seed}\n"
+                for t in data.TYPES for seed, offset in enumerate((0, -2))))
+            out = folder / "pacing"
+            pacing.main([str(folder / "controlled.csv"), str(folder / "offsets.csv"), "--real", str(folder / "real.csv"),
+                         "--out", str(out)])
+            self.assertEqual(check.folder(out), [])
+            with open(out / "pacing.csv", newline="") as file:
+                rows = list(csv.DictReader(file))
+            text = (out / "PACING.md").read_text()
+
+        def row(**want):
+            found = [r for r in rows if all(r[k] == v for k, v in want.items())]
+            self.assertEqual(len(found), 1, want)
+            return found[0]
+        real = dict(boss="ROXANNE_1", source="real")
+        self.assertEqual(row(**real, step="", advice="")["median_delta"], "-2.0")  # ten games: -6, five -2, two 0, two 2
+        self.assertEqual((row(**real, step="below_1_2")["share"], row(**real, step="far_below")["share"]), ("50.0", "10.0"))
+        self.assertEqual((row(**real, step="", advice="partial")["share"], row(**real, step="", advice="full")["share"]), ("40.0", "0.0"))
+        self.assertFalse([r for r in rows if r["boss"] == "SIDNEY" and r["advice"]])  # not known away from the Gyms
+        at = row(boss="ROXANNE_1", source="controlled", step="at", advice="none")
+        self.assertEqual((at["fights"], at["wins"], at["types"]), (str(18 * 60), str(18 * 30), "18/18"))  # the switch is left out
+        self.assertEqual((row(source="offset", step="-2")["rate"], row(source="offset", step="+0")["rate"]), ("100.0", "0.0"))
+        self.assertIn("Not fought by the controlled run, at any boss: above the ace, 3-4 below, 5 or more below.", text)
+        self.assertIn("| Roxanne | above the ace | 20% | 2/2 |  |  |  |", text)
+        self.assertIn("with switches", text)
 
 
 if __name__ == "__main__":

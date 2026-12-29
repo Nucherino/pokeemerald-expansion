@@ -119,13 +119,16 @@ reads the targets from before.
 |---|---|
 | `report.py CSV… --out DIR` | every cell (`report.csv`, `report.json`), `dashboard.csv`, the 27-cell tables for each boss (`TABLES.md`), what is out of band (`REPORT.md`), heatmaps and the difficulty curve (PNG, SVG). `uv run`; `--config HASH`, `--no-pictures` |
 | `matchup.py [CSV…]` | strong, neutral or weak for each boss and type, from the owner's grid; `?` marks the unsure ones. With CSVs, what 250 or more new as-played fights a cell say |
-| `plan.py [CSV…] --machines M` | the fights still needed, as `sim.py` lines for M machines. `--by pool` (default): each boss's 27 cells to a verdict, shared evenly by the types in them; `--by type`: each type's own; `--first N`: a flat first pass of N a cell; `--limit 1000`; `--out` names the CSVs, and a top-up must write where the earlier fights are |
-| `compare.py BEFORE AFTER` | two runs cell by cell: rates, intervals, the change, better or worse; `--out DIR` |
-| `real_levels.py` | how often round 5's real players stood in each level step and held the mentor's Pokémon |
-| `check.py` | rates are wins over fights, intervals are Wilson's, no cell mixes configurations, the blanks are blank |
+| `plan.py [CSV…] --machines M` | the fights still needed, as `sim.py` lines for M machines. `--by pool` (default): each boss's 27 cells to a verdict, shared evenly by the types in them; `--by type`: each type's own; `--first N`: a flat first pass of N a cell; `--limit 1000`; `--out` names the CSVs, and a top-up must write where the earlier fights are. `--profile NAME` or `--lever NAME=VALUE`: the lines of a what-if run, into CSVs of its own (`lever_…_m{machine}.csv`); only that run's fights count as fought |
+| `compare.py BEFORE AFTER` | two runs cell by cell: rates, intervals, the change, better or worse; `--out DIR`. AFTER may be a what-if run |
+| `levers.py BASE… --variant CSV… --out DIR` | what each switch moves: every what-if run beside the game as it is (`levers.csv`, `levers.json`), how far each moves the cells and the bosses ranked by the distance to the bands each closes (`SENSITIVITY.md`, `sensitivity.csv`), each boss's cells outside the bands and what was measured against them (`ADJUSTMENTS.md`), a picture a variant (`lever_….png`, `.svg`). `uv run`; `--matchups` as `report.py`, `--few 50`, `--base-config`, `--no-pictures` |
+| `pacing.py [CSV…]` | where round 5's real players stood at each boss (level step, median, the mentor's advice), beside the measured rate of each step from a controlled run, and of each `--offsets` step from a run at the levels players arrived with; `--out DIR`, else it prints |
+| `real_levels.py` | how often round 5's real players stood in each level step and held the mentor's Pokémon (`real_levels.csv`, which `pacing.py` reads) |
+| `check.py` | rates are wins over fights, intervals are Wilson's, a change is what its two sides give, no cell mixes configurations or lever settings, the blanks are blank |
 
-`data.py` reads, `targets.py` holds the bands, `stats.py` the Wilson interval and the verdicts, `cells.py` counts,
-`pictures.py` draws, `writing.py` writes. Tests: `python3 -m unittest discover -s agents/sim/calibration/tests`.
+`data.py` reads, `targets.py` holds the bands, `stats.py` the intervals and the verdicts, `cells.py` counts,
+`effects.py` writes what `levers.py` found, `pictures.py` draws, `writing.py` writes. Tests:
+`python3 -m unittest discover -s agents/sim/calibration/tests`.
 
 How to read a report (the last one: `agents/results/calibration_r5t/`):
 
@@ -155,3 +158,24 @@ How to read a report (the last one: `agents/results/calibration_r5t/`):
   said) keeps the grid's classes, and the report names it. The first pass showed why: of 376 classes read from its
   no-advice fights 192 are the grid's, and 20 swap strong and weak. A report folder keeps the choice in `report.json`,
   and `check.py` makes it again the same way.
+
+How to read the lever reports (`levers.py`):
+
+- **What-if runs.** A row with `levers` (the simulator's switches, `name=value` by name) or a `profile` is another
+  game: every script keeps it apart from the game as it is and from other switches, like another `config`. A profile is
+  one setting even where it differs by boss. The classes (strong, neutral, weak) are always read from the base.
+- **Pairs.** Where the base and the run fought the same `pair` (same boss, type, advice, way, delta, seeds and shape),
+  for at least half of the smaller side of every type in the cell, the row counts those pairs only (`read` is `pairs`):
+  won both, lost both, won only without, won only with. The 95% interval of the change is Tango's score interval for
+  paired proportions, which only the differing pairs move. Else the two sides are two samples (`two samples`), with
+  Newcombe's interval. A pool keeps the same number of each type, and a type a switch cannot have ("impossible") is left
+  out of both sides (`do_not_exist`).
+- **Verdict.** "into the band", "toward it", "away from it", "past it" (from one side of the band to the other) or
+  "moved inside the band", by the measured rate and only where the change's interval leaves out 0; else "no change that
+  can be told". Under 50 fights a side (`--few`): "too few fights". A pool lacking a type: "incomplete". "In the band"
+  here is the rate; `before_status` and `after_status` say whether its interval settles it.
+- **Calculated numbers.** Only the mean change, the distance to the bands (the sum of how far the measured rates of a
+  boss's pooled cells are outside) and the share of it closed are calculated, and are marked so. A rank by that share is
+  no recommendation, and two switches fought on different cells are not like for like (the counts stand beside it).
+- **Comparing.** `compare.py` reads any two runs as two samples; `levers.py` reads pairs, so its intervals are narrower
+  and it can tell a change that `compare.py` cannot.

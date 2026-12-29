@@ -2,6 +2,7 @@
 
     python3 agents/sim/calibration/plan.py [CSV…] [--machines M] [--by pool|type | --first N] [--limit 1000]
                                            [--bosses …] [--types …] [--config HASH] [--out PATTERN]
+                                           [--profile NAME | --lever NAME=VALUE …]
 
 --by pool (the default): the cell the bands are for is a boss, a matchup class, an advice and a level step. It is
 brought to 250 fights (the exploratory size) and then, while its interval still crosses a band edge, to --limit (1,000:
@@ -15,11 +16,17 @@ They are sim.py's controlled mode (BAL-026): -n is the teams for each boss, type
 again with a larger -n into the same --out fights only the new ones. A level no team can stand at (a row "impossible")
 is not asked for again.
 
+--profile and --lever write the lines of a what-if run (sim.py's switches), into CSVs of its own. Only that run's
+fights in the files given count as fought: the game as it is does not, nor does another switch. A run's fight `pair`
+is matched to the same pair of the game as it is, so --first with the first pass's N (and its --seed) is what
+levers.py reads pair by pair.
+
 --out names the lines' CSVs, with {machine} and {type}. sim.py skips only what its own --out already holds, so a top-up
 has to write into the file that has the cell's earlier fights: for a second pass, name the files by type in both passes
 (--out 'agents/results/calibration_{type}.csv') and have the first one's files in place.
 """
 import argparse
+import re
 import sys
 from collections import defaultdict
 from math import ceil
@@ -33,6 +40,7 @@ import targets
 
 PER_SECOND = 2.5  # battles a second on one machine of four cores in the controlled mode (BAL-026: 130 to 220 a minute)
 OUT = "agents/results/calibration_m{machine}.csv"
+VARIANT_OUT = "agents/results/lever_%s_m{machine}.csv"
 
 
 def wanted(cell: C.Cell | None, limit: int, first: int, calibration: int) -> int:
@@ -136,14 +144,33 @@ def split(units: list, machines: int) -> list[list]:
     return out
 
 
-def command(deltas: tuple, teams: int, types: list, advice: list, bosses: list, out: str) -> str:
+def switches(profile: str | None, levers: list | None) -> tuple[str, str]:
+    """(the setting as data.py names it, "" for the game as it is, and sim.py's flags for it)."""
+    if profile and profile not in data.AS_IS:
+        return profile, f" --profile {profile}"
+    if not levers:  # the game as it is, also under the name "baseline"
+        return "", ""
+    if wrong := [w for w in levers if not re.fullmatch(r"[a-z_]+=[-+A-Za-z0-9_]+", w)]:
+        raise ValueError(f"--lever takes NAME=VALUE, not {' '.join(wrong)}")
+    if len({w.split("=")[0] for w in levers}) < len(levers):
+        raise ValueError("--lever: a switch is named twice")
+    setting = " ".join(sorted(levers, key=lambda w: w.split("=")[0]))
+    return setting, f" --lever {setting}"
+
+
+def slug(setting: str) -> str:
+    """A lever setting as part of a file name; "=-1" and "=1" stay apart."""
+    return re.sub(r"[^A-Za-z0-9_]+", "_", setting.replace("=-", "_minus").replace("=", "_")).strip("_")
+
+
+def command(deltas: tuple, teams: int, types: list, advice: list, bosses: list, out: str, flags: str = "") -> str:
     """One sim.py line. The only place that knows its flags."""
     summary = Path(out).with_name("summary_" + Path(out).name)
-    return (f"uv run agents/sim/sim.py -j 4 --mode controlled --bosses {' '.join(bosses)} --types {' '.join(types)} "
+    return (f"uv run agents/sim/sim.py -j 4 --mode controlled{flags} --bosses {' '.join(bosses)} --types {' '.join(types)} "
             f"--advice {' '.join(advice)} --delta {' '.join(map(str, deltas))} -n {teams} --out {out} --summary {summary.as_posix()}")
 
 
-def commands(rules: targets.Targets, units: list, number: int, out: str = OUT) -> list[str]:
+def commands(rules: targets.Targets, units: list, number: int, out: str = OUT, flags: str = "") -> list[str]:
     """A machine's cells as few lines as sim.py's "every boss x every type x every advice" allows."""
     groups = defaultdict(set)  # (step, teams, deltas, type, boss) -> advice
     for type_name, boss, step, advice, teams, deltas, _ in units:
@@ -158,7 +185,7 @@ def commands(rules: targets.Targets, units: list, number: int, out: str = OUT) -
     lines = []
     for (step, teams, deltas, advice, bosses), types in sorted(by_types.items(), key=order):
         for own in ([t] for t in types) if "{type}" in out else (types,):  # a file a type: a line a type
-            lines.append(command(deltas, teams, own, list(advice), list(bosses), out.format(machine=number, type=own[0])))
+            lines.append(command(deltas, teams, own, list(advice), list(bosses), out.format(machine=number, type=own[0]), flags))
     return lines
 
 
@@ -173,21 +200,30 @@ def main(argv: list | None = None) -> None:
     parser.add_argument("--bosses", nargs="*", default=list(data.STORY))
     parser.add_argument("--types", nargs="*", default=list(data.TYPES))
     parser.add_argument("--config", help="count only this configuration's fights")
-    parser.add_argument("--out", default=OUT, metavar="PATTERN", help="the lines' CSVs, with {machine} and {type}")
+    parser.add_argument("--out", metavar="PATTERN", help="the lines' CSVs, with {machine} and {type}")
+    what_if = parser.add_mutually_exclusive_group()
+    what_if.add_argument("--profile", help="plan a what-if run of this profile")
+    what_if.add_argument("--lever", nargs="+", action="extend", metavar="NAME=VALUE", help="plan a what-if run with these switches")
     parser.add_argument("--matchups", choices=matchup.HOW, default="baseline", help="where strong, neutral and weak are read from")
     parser.add_argument("--matchup-fights", type=int, help="fights a boss and type needs to be classed from the controlled fights")
     args = parser.parse_args(argv)
+    args.bosses, args.types = [b.upper() for b in args.bosses], [t.upper() for t in args.types]
     if unknown := [b for b in args.bosses if b not in data.STORY] + [t for t in args.types if t not in data.TYPES]:
         sys.exit(f"no band for: {' '.join(unknown)}")
     if args.machines < 1 or (args.first is not None and args.first < 1):
         sys.exit("--machines and --first: at least 1")
     rules = targets.load()
     try:
-        impossible = set()
-        fights, left_out = data.read_fights(args.csv, rules.level_of, impossible) if args.csv else ([], {})
+        setting, flags = switches(args.profile, args.lever)
+        out = args.out or (VARIANT_OUT % slug(setting) if setting else OUT)
+        blocked = {}
+        fights, left_out = data.read_fights(args.csv, rules.level_of, by_run=blocked) if args.csv else ([], {})
         if args.config:
             fights = [f for f in fights if f.config == args.config]
-        matchups, _ = matchup.choose(args.matchups, fights, rules, args.matchup_fights)
+        # the classes are the game's as it is; what counts as fought is this run's own
+        matchups, _ = matchup.choose(args.matchups, [f for f in fights if not f.setting], rules, args.matchup_fights)
+        fights = [f for f in fights if f.setting == setting]
+        impossible = set().union(*(found for (_, own), found in blocked.items() if own == setting))
         if args.first:
             units = first_pass(rules, args.first, args.bosses, args.types, impossible)
             head = f"a flat first pass of {args.first} fights a cell: {len(units):,} boss x type cells"
@@ -216,7 +252,7 @@ def main(argv: list | None = None) -> None:
             continue
         fights_here = sum(u[-1] for u in own)
         print(f"\n# machine {number}: {len(own):,} boss x type cells, {fights_here:,} fights, about {hours(fights_here):.1f} hours")
-        print("\n".join(commands(rules, own, number, args.out)))
+        print("\n".join(commands(rules, own, number, out, flags)))
 
 
 if __name__ == "__main__":

@@ -2,13 +2,13 @@
 id: BAL-030
 team: balance
 title: Calibration reports: what each lever moves (sensitivity), and the levels players would arrive with
-status: building
+status: done
 needs_owner: no
 size: normal
 seen: 1
 found_by: orchestrator
 evidence: the owner's calibration brief, Dec 28 (phases 5 to 7, outputs D and E)
-tokens: 0
+tokens: 301588
 ---
 
 ## What
@@ -59,3 +59,20 @@ All in `agents/sim/calibration/` (python only; no ROM, no game code).
 Real lever CSVs come when BAL-029 is built; until then make them up in the tests in the form above.
 
 ## Log
+
+**Built (coder, Dec 29), branch `claude/BAL-030`.** New in `agents/sim/calibration/`: `levers.py`, `effects.py`,
+`pacing.py`; `levers` and `profile` are read by `data.py` and kept apart everywhere; `plan.py` takes small letters and
+`--profile`/`--lever`; `check.py` checks the lever and pacing folders. How to read them: `agents/sim/README.md`,
+"`calibration/`". No ROM, game code, `sim.py`, target or baseline touched.
+
+- Checks: `python3 -m unittest discover -s tests` 40 passed (26 before); `check.py` 2 folders, 1 fault (the known one:
+  `calibration_ctl` has no `report.csv` and `report.json` yet); `tests/docs_check.py` 33 documents, 0 missing paths;
+  two lever pictures looked at. No ROM build (Python only).
+- Tried on the first pass's real base fights with two **made-up** variants (copies of base rows with outcomes flipped):
+  all 6,264 rows were read by pairs, `levers.py` takes about 10 s, `check.py` found no fault in its folder. No real
+  what-if CSV has been read, and no `plan.py --lever` line has been run.
+- Matched pairs: Tango's score interval. Two samples: Newcombe's.
+- Choices to confirm: under 50 fights a side is "too few" for a change (`--few`); a row is read by pairs when at least
+  half of the smaller side of every type is the same pairs, and then counts those only; a told change that stays inside
+  the band is "moved inside the band" (a verdict the ticket did not list); "into the band" and "thrown out" go by the
+  measured rate, not by the interval settling it.
