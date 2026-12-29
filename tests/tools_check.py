@@ -437,6 +437,53 @@ class Worktree(Folder):
         self.assertEqual(done.returncode, 0, done.stderr)
         self.assertTrue((self.root / "wt/T-1/app/pokeemerald.gba").exists())
 
+    def commit_later(self, seconds_from_now: int) -> None:
+        """A commit that HEAD's log dates at the given time (the log takes the committer's date)."""
+        when = f"@{int(time.time()) + seconds_from_now} +0000"
+        for command in (["add", "-A"], ["commit", "-qm", "later"]):
+            subprocess.run(["git", *command], cwd=self.main, env=dict(GIT_ENV, GIT_COMMITTER_DATE=when), check=True,
+                           capture_output=True)
+
+    def test_deletion_not_committed(self) -> None:
+        self.source.unlink()
+        self.build(60)
+        self.assert_refused("not committed (app/main.c)")
+
+    def test_deletion_committed_after_the_build(self) -> None:
+        write(self.main / "app/other.c", "int o;\n")
+        commit_all(self.main)
+        self.build(60)
+        self.source.unlink()
+        self.commit_later(120)
+        self.assert_refused("still holds app/main.c")
+
+    def test_move_committed_after_the_build(self) -> None:
+        self.build(60)
+        git(self.main, "mv", "app/main.c", "app/moved.c")  # the moved file keeps its time: nothing is newer than the ROM
+        self.commit_later(120)
+        self.assert_refused("still holds app/main.c")
+
+    def test_deletion_committed_before_the_build(self) -> None:
+        write(self.main / "app/other.c", "int o;\n")
+        commit_all(self.main)
+        self.source.unlink()
+        commit_all(self.main)
+        self.build(60)
+        self.assertEqual(self.make_worktree().returncode, 0)
+
+    def test_deletion_outside_app(self) -> None:
+        write(self.main / "docs/a.md", "a\n")
+        commit_all(self.main)
+        self.build(60)
+        (self.main / "docs/a.md").unlink()
+        self.commit_later(120)
+        self.assertEqual(self.make_worktree().returncode, 0)
+
+    def test_build_older_than_the_log(self) -> None:
+        self.build(60)
+        git(self.main, "reflog", "expire", "--expire=all", "--all")
+        self.assert_refused("nothing says which commit")
+
 
 class DocumentCommands(Folder):
     """docs_check.py on a made-up repository with one script, two Makefiles and one document."""

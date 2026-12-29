@@ -2,7 +2,8 @@
 # A folder for one coder and one ticket:  sh agents/teams/worktree.sh UI-002  ->  ../wt/UI-002 on branch t/UI-002.
 # It starts with this folder's finished build (same time on every built file, newer than the checkout), so the coder's
 # first `make` takes seconds, not ten minutes. Build this folder at the same commit first: it refuses when app/ has
-# changes or new files that are not committed, or a tracked file there is newer than the ROM.
+# changes or new files that are not committed, a tracked file there is newer than the ROM, or a commit made after the
+# ROM was written took a file out of app/.
 # When the branch is merged:  git worktree remove --force ../wt/UI-002 && git branch -d t/UI-002
 set -e
 ID=$1
@@ -19,6 +20,16 @@ CHANGED=$(echo "$CHANGED" | head -n 1)
 NEWER=$(cd "$MAIN" && git ls-files -z -- app | xargs -0 sh -c 'find "$@" -maxdepth 0 -newer app/pokeemerald.gba' sh | head -n 1)
 # (a plain make leaves the ROM alone when the newer file is not one it is built from, hence the rm)
 [ -z "$NEWER" ] || no "the build is older than $NEWER: run 'rm app/pokeemerald.gba && make -j4' here, then again"
+# A commit that only deletes or moves a source leaves no file newer than the ROM, and the ROM still holds it. HEAD's
+# own log says which commit this folder held when the ROM was written: app/ must not have lost a file since. (The log
+# takes its times from the committer's date, so a commit made with a set date can hide here; a ROM older than the
+# log, as after a new clone with a copied build, is refused because nothing says what it was built from.)
+ROM_TIME=$(stat -c %Y "$MAIN/app/pokeemerald.gba")
+BUILT=$(git -C "$MAIN" reflog show --date=unix --format='%H %gd' HEAD |
+    awk -v rom="$ROM_TIME" '{ t = $2; gsub(/^.*@[{]|[}]$/, "", t); if (t + 0 <= rom + 0) { print $1; exit } }')
+[ -n "$BUILT" ] || no "nothing says which commit the build is of (it is older than this folder's log): run 'rm app/pokeemerald.gba && make -j4' here, then again"
+GONE=$(git -C "$MAIN" diff --no-renames --diff-filter=D --name-only "$BUILT" HEAD -- app | head -n 1)
+[ -z "$GONE" ] || no "the build still holds $GONE, which this commit no longer has: run 'rm app/pokeemerald.gba && make -j4' here, then again"
 mkdir -p "$(dirname "$W")"
 git -C "$MAIN" worktree add -q -b "t/$ID" "$W" HEAD
 cd "$MAIN" && git ls-files -o -i --exclude-standard -z -- app | tar --null -T - -cf - | tar -xf - -C "$W"

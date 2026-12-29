@@ -2,7 +2,7 @@
 id: TLS-097
 team: tools
 title: worktree.sh refuses a ROM that still holds a deleted source
-status: open
+status: review
 needs_owner: no
 size: small
 seen: 1
@@ -27,3 +27,4 @@ A commit that only deletes or moves a source under `app/` leaves no file newer t
 `agents/teams/worktree.sh`, `tests/tools_check.py`, `docs/WORKFLOWS.md`, `agents/teams/README.md`
 
 ## Log
+- Dec 29, orchestrator (built it; the owner's rule for script work: no coder agent): `worktree.sh` reads from HEAD's own log which commit the folder held when the ROM was written and refuses when `app/` has lost a file since, or when the log does not reach back to the ROM. Six new tests in `tests/tools_check.py`; three of them fail on the old script (a deletion and a move committed after the build, a ROM older than the log). Tried on this repository: a worktree of the present build is made in 7 s. Known limit, said in the script: the log takes its times from the committer's date, so a commit made with a set date can hide. Waits for the reviewer of the batch.

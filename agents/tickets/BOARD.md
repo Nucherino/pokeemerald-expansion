@@ -2,12 +2,17 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Open (11)
+## Review (1)
+
+| Ticket | Team | Title | Seen | Size | Owner |
+|---|---|---|---|---|---|
+| [TLS-097](TLS-097-worktree-sh-refuses-a-rom-that-still-hol.md) | tools | worktree.sh refuses a ROM that still holds a deleted source | 1 | small |  |
+
+## Open (10)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [DOC-006](DOC-006-the-five-lever-families-and-the-rule-on.md) | docs | The five lever families and the rule on who starts agents, the same in every document | 1 | small |  |
-| [TLS-097](TLS-097-worktree-sh-refuses-a-rom-that-still-hol.md) | tools | worktree.sh refuses a ROM that still holds a deleted source | 1 | small |  |
 | [TLS-098](TLS-098-a-refused-run-folder-has-a-time-limit-an.md) | tools | A refused run folder has a time limit and a failure state; no job retries without end | 1 | normal |  |
 | [TLS-099](TLS-099-fleet-sh-play-starts-players-only-for-a.md) | tools | fleet.sh play starts players only for a validated, authorized job | 1 | normal |  |
 | [TLS-100](TLS-100-one-settings-file-for-today-s-seats-the.md) | tools | One settings file for today's seats, the proposed seats kept apart | 1 | normal |  |

@@ -72,7 +72,8 @@ before Dec 29 have a coder's own number or none), and the rule changes when the 
 4. `python3 agents/tickets/ticket.py board`. The orchestrator checks the new tickets (real? a duplicate? already known not to be a fault?) and brings the owner those marked **Owner**.
 5. Approved tickets go to coders: one ticket to a coder, each in its own git worktree. Several coders work at once only when the paths their tickets name do not overlap, three at most on one machine (the build needs its four cores).
    `sh agents/teams/worktree.sh ID` makes the folder with the finished build in it. It refuses when that build is not of
-   the commit (a change or a new file under `app/` not committed, or a file there newer than the ROM) and says what to do.
+   the commit (a change or a new file under `app/` not committed, a file there newer than the ROM, or a file taken out
+   of `app/` by a commit made after the ROM was written) and says what to do.
    Coders do not run `ticket.py` there (three boards would collide): a coder gives its log line in its report, and the
    orchestrator writes it into the ticket and sets the status.
 6. The orchestrator reviews each change, merges it into `dev`, runs the full checks on the batch by hand (while GitHub's checks are off: [`docs/WORKFLOWS.md`](../../docs/WORKFLOWS.md), "The checks on GitHub"), pushes `dev` to `master` once for the batch, and starts a `doc-keeper` if documents were not updated with the change.
