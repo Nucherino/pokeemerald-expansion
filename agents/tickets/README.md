@@ -9,7 +9,7 @@ python3 agents/tickets/ticket.py propose agents/tickets/proposals/r6-balance.md
 python3 agents/tickets/ticket.py set UI-009 paths "app/src/monotype/ui/"
 python3 agents/tickets/ticket.py yes BAL-041 2026-12-30 "Yes, lower Nosepass by two levels."
 python3 agents/tickets/ticket.py move UI-009 approved
-python3 agents/tickets/ticket.py log UI-009 "built: the clock moved two tiles left; make check passes" --by coder-1
+python3 agents/tickets/ticket.py log UI-009 "built: the clock moved two tiles left, the unit tests pass" --by coder-1
 python3 agents/tickets/ticket.py check
 python3 agents/tickets/ticket.py board
 ```
