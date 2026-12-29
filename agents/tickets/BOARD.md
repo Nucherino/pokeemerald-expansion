@@ -8,6 +8,13 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 |---|---|---|---|---|---|
 | [ANI-033](ANI-033-electric-s-aura-three-stronger-ideas-for.md) | animation | Electric's aura: three stronger ideas for the owner to choose from | 1 | normal |  |
 
+## Open (2)
+
+| Ticket | Team | Title | Seen | Size | Owner |
+|---|---|---|---|---|---|
+| [BAL-029](BAL-029-simulator-the-five-levers-as-what-if-swi.md) | balance | Simulator: the five levers as what-if switches of a controlled fight, and named profiles | 1 | hard |  |
+| [BAL-030](BAL-030-calibration-reports-what-each-lever-move.md) | balance | Calibration reports: what each lever moves (sensitivity), and the levels players would arrive with | 1 | normal |  |
+
 ## Done (223)
 
 | Ticket | Team | Title | Seen | Size | Owner |
