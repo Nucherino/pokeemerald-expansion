@@ -2,7 +2,7 @@
 id: BAL-029
 team: balance
 title: Simulator: the five levers as what-if switches of a controlled fight, and named profiles
-status: open
+status: building
 needs_owner: no
 size: hard
 seen: 1

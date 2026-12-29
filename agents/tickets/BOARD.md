@@ -8,7 +8,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 |---|---|---|---|---|---|
 | [ANI-033](ANI-033-electric-s-aura-three-stronger-ideas-for.md) | animation | Electric's aura: three stronger ideas for the owner to choose from | 1 | normal |  |
 
-## Open (2)
+## Building (2)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|

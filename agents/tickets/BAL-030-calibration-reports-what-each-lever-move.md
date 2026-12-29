@@ -2,7 +2,7 @@
 id: BAL-030
 team: balance
 title: Calibration reports: what each lever moves (sensitivity), and the levels players would arrive with
-status: open
+status: building
 needs_owner: no
 size: normal
 seen: 1
