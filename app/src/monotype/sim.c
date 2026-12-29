@@ -195,9 +195,94 @@ void MonotypeSim_BuildTeam(const struct MonotypeSim *sim, u32 level, u32 trainer
         MonotypeSim_TeachGymTm(sim->type, sim->badges);
 }
 
-// The trainers' parties, as the game builds them against this type.
-static void BuildFoes(const struct MonotypeSim *sim, const struct Trainer *trainer)
+// --- The switches (BAL-029): what a controlled fight changes of the boss, and what the game cannot give. ---
+
+// The level a boss's Pokémon gains toward its ace, or loses. The ace is the last of its highest (it comes out last).
+s32 MonotypeSim_GetLevelSpread(const struct Trainer *trainer, const u32 *monIndices, u32 count, u32 slot)
 {
+    s32 spread = MonotypeSim_GetLevers()->bossSpread, level = trainer->party[monIndices[slot]].lvl, lowest;
+    u32 ace = 0;
+
+    if (spread == 0)
+        return 0;
+    for (u32 i = 1; i < count; i++)
+    {
+        if (trainer->party[monIndices[i]].lvl >= trainer->party[monIndices[ace]].lvl)
+            ace = i;
+    }
+    if (slot == ace)
+        return 0;
+    lowest = 2 - GetMonotypeBossLevelShift(trainer); // (which is added to it)
+    return min(max(level + spread, lowest), trainer->party[monIndices[ace]].lvl) - level;
+}
+
+// Of a finished team: without its lowest Pokémon (of two alike the later one), and without held items. Never without the
+// ace, and two are left for a double battle: FALSE if the team is too small for what the switches ask.
+bool32 MonotypeSim_ChangeFoes(struct Pokemon *party)
+{
+    const struct MonotypeSimLevers *levers = MonotypeSim_GetLevers();
+    u32 count = 0, least = HasAnyBattleFlags(BATTLE_TYPE_DOUBLE) && !HasAnyBattleFlags(BATTLE_TYPE_TWO_OPPONENTS) ? 2 : 1;
+    u16 item = ITEM_NONE;
+
+    while (count < PARTY_SIZE && GetMonData(&party[count], MON_DATA_SPECIES) != SPECIES_NONE)
+        count++;
+    if ((levers->bossSpread != 0 && count < 2) || (levers->bossFewer != 0 && count < least + levers->bossFewer))
+        return FALSE;
+    for (u32 n = 0; n < levers->bossFewer; n++)
+    {
+        u32 ace = 0, lowest = PARTY_SIZE;
+
+        for (u32 i = 1; i < count; i++)
+        {
+            if (GetMonData(&party[i], MON_DATA_LEVEL) >= GetMonData(&party[ace], MON_DATA_LEVEL))
+                ace = i;
+        }
+        for (u32 i = 0; i < count; i++)
+        {
+            if (i != ace && (lowest == PARTY_SIZE || GetMonData(&party[i], MON_DATA_LEVEL) <= GetMonData(&party[lowest], MON_DATA_LEVEL)))
+                lowest = i;
+        }
+        for (count--; lowest < count; lowest++)
+            party[lowest] = party[lowest + 1];
+        ZeroMonData(&party[count]);
+    }
+    for (u32 i = 0; i < count && levers->bossNoItems; i++)
+        SetMonData(&party[i], MON_DATA_HELD_ITEM, &item);
+    return TRUE;
+}
+
+// How the boss plays. Only what a boss of this game has today or can see for itself: nothing here reads the player's
+// moves, items or party before they were shown (AI_FLAG_OMNISCIENT and the like do).
+u64 MonotypeSim_ChangeAiFlags(u64 flags)
+{
+    static const struct { u64 keeps, adds; } sBossAis[MONOTYPE_SIM_AIS] =
+    {
+        [MONOTYPE_SIM_AI_AS_IS] = {~(u64)0, 0},
+        // as most trainers on the routes: no move that does nothing, else any of its moves. Who comes out last stays.
+        [MONOTYPE_SIM_AI_PLAIN] = {AI_FLAG_ACE_POKEMON | AI_FLAG_DOUBLE_ACE_POKEMON, AI_FLAG_CHECK_BAD_MOVE},
+        // as Wallace: the best move, and it switches out of a bad matchup; and it notices when you switch into an
+        // immunity, and reckons with the ability your Pokémon's species most likely has.
+        [MONOTYPE_SIM_AI_SHARP] = {~(u64)0, AI_FLAG_BASIC_TRAINER | AI_FLAG_SMART_SWITCHING | AI_FLAG_PP_STALL_PREVENTION | AI_FLAG_WEIGH_ABILITY_PREDICTION},
+    };
+    u32 ai = min(MonotypeSim_GetLevers()->bossAi, MONOTYPE_SIM_AIS - 1);
+
+    return (flags & sBossAis[ai].keeps) | sBossAis[ai].adds;
+}
+
+// Is there a game with this many Badges more or fewer, and does the boss list the pair asked for?
+bool32 MonotypeSim_GameHasLevers(const struct MonotypeSim *sim, const struct Trainer *trainer)
+{
+    s32 catches = sim->badges + sim->levers.catchBadges, tms = sim->badges + sim->levers.tmBadges;
+
+    return catches >= 0 && catches <= NUM_BADGES && tms >= 0 && tms <= NUM_BADGES
+        && HasMonotypeBossPair(trainer, sim->levers.bossPair);
+}
+
+// The trainers' parties, as the game builds them against this type. FALSE: too small for what the switches ask.
+static bool32 BuildFoes(const struct MonotypeSim *sim, const struct Trainer *trainer)
+{
+    bool32 changed = TRUE;
+
     gBattleTypeFlags = BATTLE_TYPE_TRAINER;
     if (GetTrainerBattleType(sim->trainerId) == TRAINER_BATTLE_TYPE_DOUBLES)
         gBattleTypeFlags |= BATTLE_TYPE_DOUBLE;
@@ -208,22 +293,25 @@ static void BuildFoes(const struct MonotypeSim *sim, const struct Trainer *train
         TRAINER_BATTLE_PARAM.opponentB = TRAINER_TABITHA_MOSSDEEP;
         gBattleTypeFlags |= BATTLE_TYPE_DOUBLE | BATTLE_TYPE_TWO_OPPONENTS | BATTLE_TYPE_MULTI | BATTLE_TYPE_INGAME_PARTNER;
         CreateNPCTrainerPartyFromTrainer(gParties[B_TRAINER_OPPONENT_B], GetTrainerStructFromId(TRAINER_TABITHA_MOSSDEEP));
+        changed = MonotypeSim_ChangeFoes(gParties[B_TRAINER_OPPONENT_B]);
         for (u32 i = 0; i < PARTY_SIZE / 2; i++)
             gSelectedOrderFromParty[i] = i + 1;
         FillPartnerParty(gPartnerTrainerId);
     }
     CreateNPCTrainerPartyFromTrainer(gParties[B_TRAINER_OPPONENT_A], trainer);
+    changed &= MonotypeSim_ChangeFoes(gParties[B_TRAINER_OPPONENT_A]);
     CalculateEnemyPartyCount();
+    return changed;
 }
 
 // The level of a controlled fight's team: the strongest foe's (it differs by type), and `delta`. The team is built
 // twice, now to be read and later, with the same dice, to be fought.
-static s32 GetControlledLevel(struct MonotypeSim *sim, const struct Trainer *trainer)
+static s32 GetControlledLevel(struct MonotypeSim *sim, const struct Trainer *trainer, bool32 *possible)
 {
     gPartnerTrainerId = TRAINER_PARTNER(PARTNER_STEVEN);
     SeedRng(sim->battleSeed);
     SeedRng2(sim->battleSeed);
-    BuildFoes(sim, trainer);
+    *possible = BuildFoes(sim, trainer) && MonotypeSim_GameHasLevers(sim, trainer);
     sim->aceLevel = GetAceLevel();
     return sim->aceLevel + sim->delta;
 }
@@ -258,6 +346,7 @@ bool32 MonotypeSim_TryStart(void)
     struct MonotypeSim *sim = &gMonotypeSim;
     const struct Trainer *trainer = GetTrainerStructFromId(sim->trainerId);
     s32 level = 1;
+    bool32 possible = TRUE;
 
     if (sim->state != MONOTYPE_SIM_REQUEST)
         return FALSE;
@@ -283,7 +372,7 @@ bool32 MonotypeSim_TryStart(void)
         level = sim->level; // from played games
     level = min(max(level + sim->levelOffset, 2), MAX_LEVEL);
     if (sim->controlled)
-        level = GetControlledLevel(sim, trainer);
+        level = GetControlledLevel(sim, trainer, &possible);
     MonotypeSim_BuildTeam(sim, level, trainer->trainerClass);
     if (sim->badges >= GetMonotypeTrialBadges(1) && !CheckBagHasItem(ITEM_MEGA_RING, 1))
         AddBagItem(ITEM_MEGA_RING, 1); // the second trial gives it with the Mega Stone
@@ -300,7 +389,7 @@ bool32 MonotypeSim_TryStart(void)
             sim->party[i].moves[j] = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_MOVE1 + j);
     }
     MonotypeCountAdvice(gParties[B_TRAINER_PLAYER], GetSimAdvice(sim, trainer->trainerClass), &sim->advisedMons, &sim->advisedTms);
-    if (sim->controlled && !IsMedianLevel(level))
+    if (sim->controlled && (!possible || !IsMedianLevel(level)))
     {
         sim->outcome = MONOTYPE_SIM_NO_SUCH_STEP;
         sim->state = MONOTYPE_SIM_DONE;

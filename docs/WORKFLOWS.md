@@ -126,6 +126,9 @@ move's script. The printed line and the sheet's title say from which frame the m
   (every boss but the rematches; `--bosses` for some). It goes on where it stopped with the same line, and a higher `-n` adds
   fights. The JSON beside the CSV holds the settings: `--config FILE.json --out OTHER.csv` fights the same run again. What
   the steps and columns mean: `agents/sim/README.md`, "The controlled mode".
+- What if the boss or the catches were another: the same line with `--profile NAME` (`agents/sim/calibration/profiles/`: `ls` lists them)
+  or `--lever boss_size=-1 tms=1`, and an `--out` of its own. Fight the base, `--profile baseline`, on the same
+  build and emulator first: a lever is never read against fights of another ROM. The switches: `agents/sim/README.md`, "The switches".
 - Rows go to `agents/results/sim.csv`, the weak, average and strong table to `agents/results/summary.csv`. Delete
   `sim.csv` after a rebuild that changes teams, moves or stats.
 - The mentor's advice (the Gyms' first fights; who is on the team: `agents/sim/README.md`): `--advice on` (default),

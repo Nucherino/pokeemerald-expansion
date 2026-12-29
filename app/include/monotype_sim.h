@@ -74,6 +74,26 @@ struct MonotypeSimMon
     u16 item;
 };
 
+// The what-if switches of a controlled fight (BAL-029; sim.py --lever, agents/sim/README.md says what each stands for).
+// All zero is the game as it is. Each changes who fights, with what, or how the boss chooses: never a stat, a chance
+// or a result.
+struct MonotypeSimLevers
+{
+    s8 catchBadges;   // the player's own catches: what the type can have with this many badges more or fewer
+    u8 advisedMost;   // the mentor names only the first so many Pokémon of his list (0: all)
+    bool8 noAdvisedTm; // he names no TM for them
+    s8 tmBadges;      // the TMs on sale: those of this many badges more or fewer
+    s8 tmMoves;       // each of the player's Pokémon was taught this many TMs more or fewer than the real one
+    s8 bossSpread;    // the boss's Pokémon but its ace: this many levels nearer to it (above 0) or further below
+    u8 bossFewer;     // the boss comes without so many of its lowest Pokémon
+    bool8 bossNoItems; // its Pokémon hold nothing
+    bool8 bossNoRelief; // it eases for no type: no level below its own, no sMonotypeSwaps, no attack left out on Route 103
+    u8 bossPair;      // 1: its own first two; 2 and up: its 1st pair, 2nd pair ... (0: the one for the type)
+    u8 bossAi;        // MONOTYPE_SIM_AI_*
+    u8 unused;
+};
+enum { MONOTYPE_SIM_AI_AS_IS, MONOTYPE_SIM_AI_PLAIN, MONOTYPE_SIM_AI_SHARP, MONOTYPE_SIM_AIS };
+
 struct MonotypeSim
 {
     u8 state;
@@ -112,12 +132,14 @@ struct MonotypeSim
     u8 aceLevel;      // the highest level among the foes that were fought
     u8 advisedMons;   // how many of the team are of a line the mentor named
     u8 advisedTms;    // how many of the team's moves are an advised TM's
+    struct MonotypeSimLevers levers; // (the request again) of a controlled fight
 };
-#define MONOTYPE_SIM_NO_SUCH_STEP 255 // `outcome`: no such team can stand at this level (a starter below Lv5); nothing was fought
+#define MONOTYPE_SIM_NO_SUCH_STEP 255 // `outcome`: no such team can stand at this level (a starter below Lv5), or the game has not what a switch asks for; nothing was fought
 #define MONOTYPE_SIM_STARTER_LEVEL 5  // a starter is given at this level
 
 enum { MONOTYPE_SIM_SKILL_WEAK, MONOTYPE_SIM_SKILL_AVERAGE, MONOTYPE_SIM_SKILL_STRONG };
 
+struct Trainer;
 extern struct MonotypeSim gMonotypeSim;
 extern u16 gMonotypeSimBag[4]; // the simulated player's healing items for this battle (MAX_TRAINER_ITEMS)
 
@@ -127,11 +149,22 @@ static inline bool32 MonotypeSim_IsControlledFight(void)
     return gMonotypeSim.state == MONOTYPE_SIM_RUNNING && gMonotypeSim.controlled;
 }
 
+// The switches of the fight that is on: none in the real game.
+static inline const struct MonotypeSimLevers *MonotypeSim_GetLevers(void)
+{
+    static const struct MonotypeSimLevers sNone = {0};
+    return MonotypeSim_IsControlledFight() ? &gMonotypeSim.levers : &sNone;
+}
+
 bool32 MonotypeSim_TryStart(void);
 void MonotypeSim_BuildTeam(const struct MonotypeSim *sim, u32 level, u32 trainerClass);
 void MonotypeSim_FinishMon(struct Pokemon *mon, const struct MonotypeSimSlot *slot);
 s32 MonotypeSim_TwiceMedian(s32 *levels, u32 count);
 u32 MonotypeSim_TeachGymTm(u32 type, u32 gym);
 void MonotypeSim_RecordFoeHp(void);
+s32 MonotypeSim_GetLevelSpread(const struct Trainer *trainer, const u32 *monIndices, u32 count, u32 slot);
+bool32 MonotypeSim_ChangeFoes(struct Pokemon *party);
+u64 MonotypeSim_ChangeAiFlags(u64 flags);
+bool32 MonotypeSim_GameHasLevers(const struct MonotypeSim *sim, const struct Trainer *trainer);
 
 #endif // GUARD_MONOTYPE_SIM_H

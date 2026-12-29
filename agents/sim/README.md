@@ -70,7 +70,7 @@ every number is a fight in the game's engine.
   is the same for the whole pair.
 - **HP** at the start is the shape's, as above (`--healed`: full).
 - **Columns:** `mode`, `ace_level` (of the team that was fought), `delta`, `median_level`, `mean_level`, `max_level`,
-  `min_level`, `size`, the advice columns, `pair`, `config`. `level` and `level_offset` mean nothing here (0). The usual
+  `min_level`, `size`, the advice columns, `pair`, `levers`, `profile` (both below), `config`. `level` and `level_offset` mean nothing here (0). The usual
   mode fills the level columns too; its `delta` is what came out (it can be a half).
 
 **Settings and repeating.** Beside each CSV a JSON of the same name lists its runs: every option, the commit, sha1 of the
@@ -82,6 +82,54 @@ a script is another. `--seed 1` gives other teams and dice.
 A controlled fight is exact. Its dice are drawn by the battle alone, not every frame (the game does the same in a recorded
 battle), so it goes the same way whatever the speed. Each emulator starts the game with fixed dice, takes a snapshot on the
 map and loads it before every fight; the fight starts without the field's transition and always at noon.
+
+### The switches: what if the game were another
+
+`--lever NAME=VALUE …` fights the same pairs with one or more things of the game changed (BAL-029), without a branch or
+a ROM for the idea; `--profile NAME` takes them from `calibration/profiles/NAME.json` (`name`, `about`, `levers`, and
+`per_boss`, which overrides them for a boss). They stand for things the game could openly do. None touches a stat, an
+accuracy, a critical hit or a result. Nothing in the real game reads them.
+
+| Switch | As it is | What it does |
+|---|---|---|
+| `catch=N` | 0 | Lever 1. The player's own catches come from what the type can have N Badges later (+) or earlier (−). A place keeps its Pokémon unless that one is not to be had, or a newcomer is drawn before it. Starter, guardians and legendaries stay |
+| `advised=N` | 3 | Lever 2. The mentor names only the first N Pokémon of his list (it has two or three). So `full` and the partial ways `mons` and `tms` hold N at most; `one` is one already and keeps its pick |
+| `advised_tm=0` | 1 | The mentor names no TM: the advised Pokémon come without theirs. So the partial way `tms` has nothing to take and is the team of `none` |
+| `tms=N` | 0 | The TMs the player taught are picked from those on sale N Badges later or earlier. How many moves are from TMs stays as in the real games |
+| `tm_moves=N` | 0 | The player taught each Pokémon N TMs more (or fewer) than the real one had. Added because real teams had under 0.6 TM moves a Pokémon, so `tms` alone can hardly show. A TM still goes only where it is clearly better than a move |
+| `boss_spread=N` | 0 | Lever 3. The boss's other Pokémon stand N levels nearer to its ace (never above it) or, below zero, further down. The ace, the last of its highest, keeps its level, so the level step keeps its meaning |
+| `boss_size=-N` | 0 | The boss comes without its N lowest Pokémon (of two alike the later one), never without the ace |
+| `boss_items=0` | 1 | Its Pokémon hold nothing, no Mega Stone either. The Potions it uses are not held and stay |
+| `boss_relief=0` | 1 | It eases for no type: no level below its own, no `sMonotypeSwaps` (`bosses.h`), and on Route 103 the rival keeps his super effective attacks. A level above its own stays. The pairs are `boss_pair`'s: this leaves them alone |
+| `boss_pair=N` | `as_is` | 0: the boss's own first two Pokémon; 1 to 4: its 1st, 2nd … pair in `trainers.party` (by convention 1 is the harder, 2 the softer), against every type |
+| `boss_ai=NAME` | `as_is` | Lever 4. `plain`: as most trainers on the routes (`Check Bad Move`: no useless move, else any). `sharp`: today's flags and Basic Trainer, Smart Switching, PP Stall Prevention (notices when you switch into an immunity) and Weigh Ability Prediction (counts on the likeliest ability) |
+
+- **How the bosses play today:** Basic Trainer (`Check Bad Move`, `Try To Faint`, `Check Viability`) all of them, but the
+  rival in Rustboro with `Check Bad Move` alone. On top, Winona is Risky; Tate & Liza and Wallace have Smart Switching;
+  Sidney sets up on the first turn; the League, the rival at Ever Grande and most Magma and Aqua heads keep an ace for
+  last. `plain` keeps the ace for last and drops the rest. `sharp` reads nothing it could not see: none of the flags
+  that know the player's moves, items, abilities or party. Tate & Liza and Wallace switch already and gain least.
+- **`impossible`** is the row's outcome, and nothing is fought, where the game has no such thing: `catch` and `tms`
+  outside of 0 to 8 Badges (so nothing later for the League), `boss_spread` with one Pokémon, `boss_size` that would take
+  the ace or leave one in a double battle, a `boss_pair` the boss does not list (the rival has none; `0` he has). Where a switch
+  takes away what is not there (`boss_items=0` on Route 103), the fight is simply the same.
+- **Matched.** A pair has the same shape, seeds and dice under a switch. The level step is still counted from the ace:
+  `boss_relief=0` can raise the ace, and the player's team goes up with it.
+- **Columns.** `levers`: the switches of the fight, `name=value` by name, empty for the game as it is; `profile`: its
+  name or empty. The switches are in `config`, the profile's name is not. A variant needs its own `--out`, and
+  `calibration/report.py` its own call: given a base and a variant together it counts them as one (or name one with `--config`). The JSON
+  keeps the switches themselves, so `--config` fights the run again even if the profile has changed since.
+- **The base is fought on the same build. Always.** Read a lever against the same line without switches (or `--profile
+  baseline`) on the **same ROM and emulator**, never against an older pass. Every build of the ROM moves a few fights: the
+  first pass's rows, fought again on `dev` with only aura pictures changed, had another result in 7 of 378 (one another winner), and in 8
+  of 378 on the build with the switches. The teams, levels and seeds were the same in all. The cause: the game seeds a
+  trainer's Pokémon with a checksum of `struct Trainer` (`GeneratePartySeed`, `app/src/trainer_util.c`), which holds
+  the team's address in the ROM. Any change that moves data gives the Leaders', admins' and League's Pokémon another personality,
+  that is another gender (Attract, Rivalry); not the rival's or Wally's. With the first pass's seeds put into the build with the
+  switches, all 378 rows were the first pass's in every column but `frames`. Within one build the same run twice is the same.
+
+**A run has every row or says so.** A fight whose emulator dies is fought again by the next one, twice at most. If rows are
+still missing (or the memory ran short) the run ends with `MISSING: N fights` and an exit code; the same line fights them.
 
 **Speed** (four cores): 30 fights a minute before BAL-026; now about 60 in the usual mode and 130 to 220 here, 150 over all bosses
 for one type. Over half the processor had gone into painting windows on a display nobody sees: they are taken off it. A

@@ -1,0 +1,8 @@
+{
+ "name": "boss_spread_near",
+ "about": "Lever 3: the boss's other Pokémon stand two levels nearer to its ace.",
+ "levers": {
+  "boss_spread": 2
+ },
+ "per_boss": {}
+}

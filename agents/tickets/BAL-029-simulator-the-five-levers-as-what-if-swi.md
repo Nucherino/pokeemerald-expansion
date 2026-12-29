@@ -2,13 +2,13 @@
 id: BAL-029
 team: balance
 title: Simulator: the five levers as what-if switches of a controlled fight, and named profiles
-status: building
+status: review
 needs_owner: no
 size: hard
 seen: 1
 found_by: orchestrator
 evidence: the owner's calibration brief, Dec 28 (levers, sensitivity, profiles); first controlled pass: advice moves a neutral team 5 points where the bands ask for 25
-tokens: 0
+tokens: 417363
 ---
 
 ## What
@@ -70,3 +70,28 @@ recommendation, any change to the game. Speed: the first pass ran 140 to 160 fig
 must not cost a rebuild or a restart for each fight.
 
 ## Log
+- Dec 29: stopped at point 4, before any build with the switches. On plain `dev` (ee808a88cd, ROM `5ddf70e38102`) 378
+  rows of the first pass were fought again, one for each of 21 bosses and 18 types (364 fights, 14 `impossible`), advice
+  and step at random: the teams, levels and seeds are the same in all; outcome, turns or HP differ in 7. Example:
+  ELECTRIC-WINONA_1-2, `none`, step 0: won in 21 turns with 9% left, now lost in 16 with 85% of the foe's left. The other
+  six won both times with other turns or HP. The new ROM gives the same 7 results in three runs, and the rows fought
+  again at 1 step a frame agree too: not chance, not frame timing. Not separated: the ROM or the emulator, whose
+  sha1 is another here (`8e9de1f3`, first pass `531515e2`). To tell: build bb14ed4e6a and fight the 7 rows on this emulator.
+- The switches' game code is on `claude/BAL-029` as a draft: never compiled, no test, nothing of it in `sim.py` yet.
+- Dec 29, later: the cause is the ROM, not the emulator. The old ROM (bb14ed4e6a), built here, has the first pass's sha1 and fights 8 of 8 rows
+  as it did, on this emulator. The game seeds a trainer's Pokémon with a checksum of `struct Trainer` (`GeneratePartySeed`,
+  `app/src/trainer_util.c`), which holds the team's address: any build that moves data gives the Leaders, admins and the League
+  other personalities, so other genders. Proof: the switch build with the old build's checksums put in (never committed) fights all
+  378 rows as the first pass did, every column but `frames`. Base code, so not changed; the real game has it too (a boss's genders can change
+  from release to release). A fix would be a checksum without the pointer; it re-rolls every such trainer once.
+- Point 4 as the orchestrator changed it: a lever is read against its own base on the same build and emulator. Switch build
+  (ROM `855c0001fbd9`) without a switch, 378 rows: teams, levels and seeds the same in all; results moved in 8 against the first pass
+  (one other winner), in 6 against plain `dev` (none). The same run twice: the same rows. All 16 profiles twice, 108 fights each: the same.
+- Built: 11 switches (`tm_moves` is an extra: real teams have few TM moves, so `tms` moves little), 16 profiles, the two
+  columns, 7 tests. 19 breaks of the code, one at a time, each failed a test. The call in `battle_ai_main.c` is covered only by real fights.
+- Also: a fight whose emulator died was missing from the CSV with no loud word. It is fought again now, and a run short of rows ends with an error
+  (tried by killing one emulator: 720 of 720, the same rows as undisturbed).
+- Checks: Monotype tests 151 of 151; `make check` 5827 passed, none failed (18 known failing, 18 assumptions, 393 to do, 9 expected);
+  smoke 55 of 55; docs_check, check_sets and the calibration tests (26) clean. Speed 134 to 178 fights a minute with a
+  switch, base 145 to 149. Not run: the story check.
+- For BAL-030: `report.py` counts a base and a variant given together as one set of fights; it does not look at `levers`.

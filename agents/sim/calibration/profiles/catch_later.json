@@ -1,0 +1,8 @@
+{
+ "name": "catch_later",
+ "about": "Lever 1: the type can catch now what it has a Badge later.",
+ "levers": {
+  "catch": 1
+ },
+ "per_boss": {}
+}

@@ -1,0 +1,8 @@
+{
+ "name": "tm_move_more",
+ "about": "Lever 2: the player taught each Pokémon one TM more.",
+ "levers": {
+  "tm_moves": 1
+ },
+ "per_boss": {}
+}

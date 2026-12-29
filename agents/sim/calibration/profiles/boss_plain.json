@@ -1,0 +1,8 @@
+{
+ "name": "boss_plain",
+ "about": "Lever 4: the boss plays as a trainer on a route.",
+ "levers": {
+  "boss_ai": "plain"
+ },
+ "per_boss": {}
+}

@@ -52,6 +52,11 @@ of the boss met nearest to it, and the level built in (sLeagueLevels in sim.c, e
                  ("tms"), or one Pokémon with its TM ("one"); nothing of it. Away from the Gyms: the last Gym's advice.
   One `pair` is one shape, one seed for the draws and one for the battle's dice, under every advice and level step.
   A controlled fight starts from a snapshot of the game: the same request always gives the same fight.
+  --lever NAME=VALUE ...  a what-if (BAL-029): the same fights with one thing of the game changed, such as catch=1 or
+                 boss_items=0. The list is LEVERS below; agents/sim/README.md says what each stands for. A fight the game
+                 has no such thing for gets a row "impossible".
+  --profile NAME  the switches of agents/sim/calibration/profiles/NAME.json. Read a variant against the same line without
+                 switches on the same ROM and emulator, never against fights of another build.
 
 Beside the CSV a JSON of the same name keeps the settings of each run into it; --config FILE.json fights those runs again.
 
@@ -92,7 +97,25 @@ SHAPED = struct.Struct("<BBBx4H")
 PLACE = struct.Struct("<BbBBBBHB3x")
 CONTROLLED = struct.Struct("<BbBBBBBx")
 STEPS_A_FRAME = 8  # of a controlled battle: at 2 (what the game's own FAST option does) it took a third longer, at 16 no less than at 8
-SIZE = HEADER.size + 6 * SLOT.size + SHAPED.size + 6 * PLACE.size + CONTROLLED.size
+SWITCHES = struct.Struct("<bBBbbbBBBBBx")  # struct MonotypeSimLevers
+RESULTS_AT = HEADER.size + 6 * SLOT.size + SHAPED.size + 6 * PLACE.size  # CONTROLLED, whose last three are results
+SIZE = RESULTS_AT + CONTROLLED.size + SWITCHES.size
+# The what-if switches in the order of SWITCHES: the game as it is, the other values, and the byte the game wants for one.
+AI_SETS = ("as_is", "plain", "sharp")  # MONOTYPE_SIM_AI_*
+LEVERS = {
+    "catch": (0, range(-8, 9), int),
+    "advised": (3, range(1, 4), lambda most: most % 3),  # MONOTYPE_ADVICE_PICKS: all he names
+    "advised_tm": (1, (0, 1), lambda told: 1 - told),
+    "tms": (0, range(-8, 9), int),
+    "tm_moves": (0, range(-4, 5), int),
+    "boss_spread": (0, range(-20, 21), int),
+    "boss_size": (0, range(-5, 1), abs),
+    "boss_items": (1, (0, 1), lambda held: 1 - held),
+    "boss_relief": (1, (0, 1), lambda eased: 1 - eased),
+    "boss_pair": ("as_is", ("as_is", 0, 1, 2, 3, 4), lambda pair: 0 if pair == "as_is" else pair + 1),
+    "boss_ai": ("as_is", AI_SETS, AI_SETS.index),
+}
+PROFILES = gba.AGENTS / "sim" / "calibration" / "profiles"
 TEAMS = {"sampled": 0, "real": 1, "replay": 2}  # MONOTYPE_SIM_TEAM_*
 # The game heals the party before these fights (the League after each member of it; the rival and Wally on the owner's
 # word, Dec 28), whatever the measured games began them with.
@@ -154,6 +177,8 @@ FIELDS = ["phase", "type", "boss", "advice", "badges", "level", "level_offset", 
 OLD_FIELDS = list(FIELDS)  # before BAL-026: a file that begins with these goes on with them
 FIELDS += ["mode", "advice_way", "advice_gym", "advised_mons", "advised_tms", "ace_level", "delta", "median_level", "mean_level", "max_level",
            "min_level", "pair", "config"]
+BAL026_FIELDS = list(FIELDS)  # before BAL-029: the same for a file of the usual mode
+FIELDS[-1:] = ["levers", "profile", "config"]
 CONTROLLED_KEY = ("mode", "config", "type", "boss", "pair", "advice", "advice_way", "delta", "skill", "shape", "seed", "battle_seed")
 
 
@@ -167,6 +192,36 @@ def key_of(row: dict) -> tuple:
 def advice_gym(boss: str) -> str:
     """The Gym whose advice a player has when they meet this boss: its own, else the last one before; "" before Roxanne."""
     return boss if boss in GYMS else GYMS[BOSSES[boss] - 1] if BOSSES[boss] else ""
+
+
+def read_levers(asked: dict, where: str) -> dict:
+    """{switch: value} with the values as LEVERS has them. Stops on a name or value that is not there."""
+    out = {}
+    for name, value in asked.items():
+        value = int(value) if str(value).lstrip("+-").isdigit() else value
+        if name not in LEVERS or value not in LEVERS[name][1]:
+            known = LEVERS[name][1] if name in LEVERS else LEVERS
+            sys.exit(f"{where}: no switch {name}={value} (there is: {' '.join(map(str, known))})")
+        out[name] = value
+    return out
+
+
+def levers_of(levers: dict, boss: str) -> dict:
+    """The switches of a fight against this boss, without those that leave the game as it is."""
+    asked = {**levers.get("all", {}), **levers.get("per_boss", {}).get(boss, {})}
+    return {name: asked[name] for name in sorted(asked) if asked[name] != LEVERS[name][0]}
+
+
+def read_profile(name: str) -> dict:
+    path = PROFILES / f"{name}.json"
+    if not path.exists():
+        sys.exit(f"no profile {name}; there is: {' '.join(sorted(p.stem for p in PROFILES.glob('*.json')))}")
+    profile = json.load(open(path))
+    if set(profile) - {"per_boss"} != {"name", "about", "levers"} or profile["name"] != name:
+        sys.exit(f"{path}: it takes the name {name}, about, levers and per_boss")
+    if unknown := set(profile.get("per_boss", {})) - set(BOSSES):
+        sys.exit(f"{path}: no such boss: {' '.join(sorted(unknown))}")
+    return {"all": read_levers(profile["levers"], str(path)), "per_boss": {boss: read_levers(own, str(path)) for boss, own in profile.get("per_boss", {}).items()}}
 
 
 def number(value: float) -> str:
@@ -188,7 +243,7 @@ def worker(index: int, jobs: queue.Queue, rows: list, lock: threading.Lock, writ
         try:
             if not one_emulator(index, jobs, rows, lock, writer, file):
                 break
-        except gba.ToolError as error:  # mGBA died (this PC's RAM): a fresh emulator goes on; the lost battle is fought on the next start
+        except (gba.ToolError, OSError) as error:  # mGBA died (this PC's RAM, a full disk): a fresh emulator goes on, and fights the lost battle
             print(f"sim-{index}: {error}; starting again", flush=True)
             time.sleep(5)
         except AssertionError as error:  # a row would not say what was fought: nobody goes on
@@ -206,7 +261,8 @@ def request_of(job: dict) -> bytes:
     return (HEADER.pack(REQUEST, TYPE_IDS[job["type"]], BOSSES[job["boss"]], job["level_offset"], job["size"], STYLES.index(job["style"]) if job["style"] in STYLES else 0,
                         TRAINER_IDS[job["boss"]], job["seed"], job["battle_seed"], job["items"], 0, 0, 0, 0, SKILLS.index(job["skill"]), 0, mentor, job["level"])
             + job["party"].ljust(6 * SLOT.size, b"\0") + SHAPED.pack(TEAMS[job["team"]], *job["evolved"], *job["bag"]) + job["places"].ljust(6 * PLACE.size, b"\0")
-            + CONTROLLED.pack(controlled, job["delta"] if controlled else 0, STEPS_A_FRAME, gym, 0, 0, 0))
+            + CONTROLLED.pack(controlled, job["delta"] if controlled else 0, STEPS_A_FRAME, gym, 0, 0, 0)
+            + SWITCHES.pack(*(byte(job["levers"].get(name, neutral)) for name, (neutral, _, byte) in LEVERS.items())))
 
 
 def one_emulator(index: int, jobs: queue.Queue, rows: list, lock: threading.Lock, writer, file) -> bool:
@@ -219,6 +275,7 @@ def one_emulator(index: int, jobs: queue.Queue, rows: list, lock: threading.Lock
     def screen() -> int:
         return struct.unpack("<I", emu.read(main, 4))[0] & ~1
 
+    fighting = None  # the fight that is on and has no row yet
     controlled = any(job["mode"] == "controlled" for job in list(jobs.queue)[:1])
     try:
         if controlled:  # from here every frame is ours, and so are the dice: every emulator's snapshot is the same game
@@ -239,7 +296,7 @@ def one_emulator(index: int, jobs: queue.Queue, rows: list, lock: threading.Lock
                 job = jobs.get_nowait()
             except queue.Empty:
                 return False
-            type_name, boss, advice = job["type"], job["boss"], job["advice"]
+            fighting, type_name, boss, advice = job, job["type"], job["boss"], job["advice"]
             if controlled:
                 emu.command(f"loadstate {start_state}")
             start = int(emu.command("frame"))
@@ -251,7 +308,7 @@ def one_emulator(index: int, jobs: queue.Queue, rows: list, lock: threading.Lock
             state, *_, outcome, turns, player_hp, foe_hp, _, _, _, _ = HEADER.unpack_from(data)
             if state == DONE and outcome not in OUTCOMES:
                 emu.command(f"screenshot {emu.folder / 'shots' / f'outcome-{job["seed"]}.png'}")
-            *_, ace, advised_mons, advised_tms = CONTROLLED.unpack_from(data, SIZE - CONTROLLED.size)
+            *_, ace, advised_mons, advised_tms = CONTROLLED.unpack_from(data, RESULTS_AT)
             team, levels, able = [], [], []
             for i in range(6):
                 species, *moves, level, hp, item = SLOT.unpack_from(data, HEADER.size + i * SLOT.size)
@@ -270,11 +327,13 @@ def one_emulator(index: int, jobs: queue.Queue, rows: list, lock: threading.Lock
                        advised_mons=advised_mons if advised else "", advised_tms=advised_tms if advised else "", ace_level=ace,
                        delta=job["delta"] if controlled else number(median - ace), median_level=number(median), mean_level=number(statistics.mean(levels)),
                        max_level=max(levels), min_level=min(levels),
-                       outcome=OUTCOMES.get(outcome, f"outcome {outcome}") if state == DONE else "timeout")
+                       outcome=OUTCOMES.get(outcome, f"outcome {outcome}") if state == DONE else "timeout",
+                       levers=" ".join(f"{k}={v}" for k, v in job["levers"].items()), profile=job["profile"])
             with lock:
                 rows.append(row)
                 writer.writerow(row)  # as it happens, so a long run can be watched and loses nothing if stopped
                 file.flush()
+            fighting = None
             if controlled:
                 if state != DONE:
                     emu.command(f"screenshot {emu.folder / 'shots' / 'timeout.png'}")
@@ -284,6 +343,11 @@ def one_emulator(index: int, jobs: queue.Queue, rows: list, lock: threading.Lock
                 return True
             emu.command("wait 30")  # back on the map, ready for the next request
         return True
+    except (gba.ToolError, OSError):  # the emulator died in the middle of a fight: another one fights it, or it would be missing from the run
+        if fighting and fighting.setdefault("tries", 0) < 2:
+            fighting["tries"] += 1
+            jobs.put(fighting)
+        raise
     finally:
         emu.close()
 
@@ -402,6 +466,10 @@ def settings_of(args) -> dict:
     settings = {k: getattr(args, k) for k in ("mode", "seed", "skill", "healed")}
     if args.mode != "controlled":
         settings.update({k: getattr(args, k) for k in ("teams", "replay", "after_loss")}, levels=sha1(args.levels) if args.levels else "")
+    else:  # what the switches come to, by boss where it is another than for all: a profile's name decides nothing
+        levers = getattr(args, "levers", {})
+        plain = levers_of(levers, "")
+        settings["levers"] = {"all": plain, **{boss: own for boss in levers.get("per_boss", {}) if (own := levers_of(levers, boss)) != plain}}
     settings.update(rom=sha1(gba.APP / "pokeemerald.gba"), save=sha1(SAVE), shapes=sha1(args.shapes) if args.teams == "real" else "", emulator=sha1(gba.MGBA.resolve()),
                     scripts=[sha1(os.path.join(HERE, name)) for name in ("sim.py", "real_teams.py")])
     return settings
@@ -444,7 +512,7 @@ def controlled_jobs(args, shapes: dict, config: str) -> list:
         for i in range(args.n):
             seed, shape = rng.getrandbits(32), rng.choice(shapes[near])
             pair = dict(type=type_name, boss=boss, level=0, level_offset=0, size=0, style="real", items=1, party=b"", phase="controlled", team="real", seed=seed,
-                        battle_seed=seed, skill=args.skill, shape=shape["run"], mode="controlled", config=config, pair=f"{type_name}-{boss}-{i}",
+                        battle_seed=seed, skill=args.skill, shape=shape["run"], mode="controlled", config=config, levers=levers_of(args.levers, boss), profile=args.profile, pair=f"{type_name}-{boss}-{i}",
                         advice_gym=gym, **{k: shape[k] for k in ("places", "bag", "evolved")})
             jobs += [dict(pair, advice=step, advice_way=PARTIAL[i % 3] if step == "partial" else "", delta=delta) for step in steps for delta in args.delta]
     return jobs
@@ -498,7 +566,7 @@ def played_jobs(args, shapes: dict, levels: dict, config: str) -> tuple[list, li
     for boss, type_name in itertools.product(args.bosses, args.types):
         rng = random.Random(cell_seed(args, type_name, boss))
         cell = dict(type=type_name, boss=boss, level=level_of(levels, boss, type_name), size=0, style="real", items=1, party=b"", evolved=(0, 0), bag=[0] * 4, places=b"",
-                    mode="played", advice_way="", advice_gym=boss if boss in GYMS and not args.replay else "", pair="", config=config)
+                    mode="played", advice_way="", advice_gym=boss if boss in GYMS and not args.replay else "", pair="", config=config, levers={}, profile="")
         if args.teams == "sampled":
             for i in range(args.n):
                 seed = rng.getrandbits(32)
@@ -528,6 +596,8 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--mode", choices=("played", "controlled"), default="played", help="teams at the levels players had, or at a chosen level against the ace")
     parser.add_argument("--delta", nargs="+", type=int, help="controlled: the team's median level against the ace's (0 -1 -2 -3 -4)")
+    parser.add_argument("--lever", nargs="+", metavar="NAME=VALUE", default=[], help=f"controlled: what if ({', '.join(LEVERS)}); agents/sim/README.md")
+    parser.add_argument("--profile", default="", help="controlled: the switches of agents/sim/calibration/profiles/NAME.json")
     parser.add_argument("--seed", type=int, default=0, help="another number: other teams and dice")
     parser.add_argument("--config", help="the JSON beside a CSV: fight its runs again (with another --out)")
     parser.add_argument("-j", type=int, default=6, help="emulators at once")
@@ -549,6 +619,12 @@ def main() -> None:
     parser.add_argument("--out", default=str(RESULTS / "sim.csv"))
     parser.add_argument("--summary", default=str(RESULTS / "summary.csv"))
     args = parser.parse_args()
+    if (args.lever or args.profile) and (args.mode != "controlled" or args.lever and args.profile) and not args.config:
+        parser.error("--lever or --profile, one of them, with --mode controlled")
+    if wrong_words := [word for word in args.lever if "=" not in word]:
+        parser.error(f"--lever takes NAME=VALUE: {' '.join(wrong_words)}")
+    args.levers = read_profile(args.profile) if args.profile else {"all": read_levers(dict(word.split("=", 1) for word in args.lever), "--lever"), "per_boss": {}}
+    del args.lever  # (in `levers` now: a saved run keeps the switches themselves, whatever becomes of the profile)
     if args.config:
         runs = json.load(open(args.config))["runs"]
         if os.path.abspath(args.config) == os.path.abspath(os.path.splitext(args.out)[0] + ".json"):
@@ -587,8 +663,8 @@ def fight(args) -> None:
     done, fields = {}, FIELDS
     if not new_file:
         reader = csv.DictReader(open(args.out, newline=""))
-        if reader.fieldnames == OLD_FIELDS and args.mode == "played":
-            fields = OLD_FIELDS
+        if args.mode == "played" and reader.fieldnames in (OLD_FIELDS, BAL026_FIELDS):
+            fields = reader.fieldnames
         elif reader.fieldnames != FIELDS:
             sys.exit(f"{args.out} has other columns (an older sim.py): delete it or name another --out")
         for row in reader:
@@ -665,6 +741,8 @@ def finish(args, rows: list, jobs: list, done: dict, start: float) -> None:
             print("CHECK", row["phase"], row["type"], row["boss"], row["seed"], row["battle_seed"], row["outcome"])
     print(f"\n{len(rows)}/{len(jobs)} battles ({len(rows) - new} from earlier runs) in {seconds:.0f}s, {60 * new / max(1, seconds):.0f} a minute; "
           f"rows added to {args.out}, summary in {args.summary}")
+    if len(rows) < len(jobs):
+        sys.exit(f"MISSING: {len(jobs) - len(rows)} fights have no row (see above why). The same line again fights them")
 
 
 main()

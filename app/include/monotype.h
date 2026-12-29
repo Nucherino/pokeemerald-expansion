@@ -238,6 +238,9 @@ struct MonotypeGymAdvice;
 u32 MonotypeBuildPlayerTeam(struct Pokemon *party, u32 type, u32 badges, u32 level, u32 partySize, u32 style, bool32 items, u32 seed, bool32 carry, u32 sure,
                             const struct MonotypeGymAdvice *advice);
 struct MonotypeSim;
+u32 CountMonotypeBossPairs(u32 row, const struct Trainer *trainer);
+void PickMonotypeBossParty(u32 row, const struct Trainer *trainer, u32 type, u32 *monIndices, u32 monsCount);
+bool32 HasMonotypeBossPair(const struct Trainer *trainer, u32 bossPair);
 void MonotypeCountAdvice(struct Pokemon *party, const struct MonotypeGymAdvice *advice, u8 *mons, u8 *tms);
 u32 MonotypeBuildShapedTeam(struct Pokemon *party, const struct MonotypeSim *sim, u32 level, const struct MonotypeGymAdvice *advice);
 u32 MonotypeBuildGeneratedBoss(struct Pokemon *party, const struct Trainer *trainer);

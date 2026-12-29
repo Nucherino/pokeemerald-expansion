@@ -1,0 +1,8 @@
+{
+ "name": "boss_sharp",
+ "about": "Lever 4: the boss switches out of a bad matchup and counts on the likely ability.",
+ "levers": {
+  "boss_ai": "sharp"
+ },
+ "per_boss": {}
+}

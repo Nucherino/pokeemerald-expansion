@@ -1,0 +1,8 @@
+{
+ "name": "boss_own_first_two",
+ "about": "Lever 3: the boss fields its own first two, whatever pair it has for the type.",
+ "levers": {
+  "boss_pair": 0
+ },
+ "per_boss": {}
+}

@@ -10,6 +10,7 @@
 #include "main_menu.h"
 #include "data.h"
 #include "monotype.h"
+#include "monotype_sim.h" // the what-if switches of its bosses
 #include "item.h"
 #include "list_menu.h"
 #include "malloc.h"
@@ -622,16 +623,24 @@ bool32 TryCreateMonotypeWildMon(u32 area, u32 level)
 s32 GetMonotypeBossLevelShift(const struct Trainer *trainer)
 {
     u32 type = GetMonotype();
+    bool32 eases = !MonotypeSim_GetLevers()->bossNoRelief; // (the simulator's switch: a boss that eases for nobody)
+    s32 shift = 0;
 
     for (u32 i = 0; i < ARRAY_COUNT(sLeagueTrainers) && type < NUMBER_OF_MON_TYPES; i++)
     {
         if (trainer == GetTrainerStructFromId(sLeagueTrainers[i]))
-            return sLeagueLevelShifts[i][type];
+        {
+            shift = sLeagueLevelShifts[i][type];
+            return eases ? shift : max(shift, 0);
+        }
     }
     for (u32 i = 0; i < ARRAY_COUNT(sMonotypeBosses) && type < NUMBER_OF_MON_TYPES; i++)
     {
         if (trainer == GetTrainerStructFromId(sMonotypeBosses[i].trainerId))
-            return ((sMonotypeBosses[i].levelUpTypes >> type) & 1) + (i < NUM_BADGES ? sGymLevelShifts[i][type] : 0);
+        {
+            shift = ((sMonotypeBosses[i].levelUpTypes >> type) & 1) + (i < NUM_BADGES ? sGymLevelShifts[i][type] : 0);
+            return eases ? shift : max(shift, 0);
+        }
     }
     return 0;
 }
@@ -646,23 +655,38 @@ bool32 IsMonotypeGymRematch(const struct Trainer *trainer)
     return FALSE;
 }
 
-// Which of a boss's listed Pokémon (row `row` of sMonotypeBosses) it sends against `type`.
-static void PickBossParty(u32 row, const struct Trainer *trainer, u32 type, u32 *monIndices, u32 monsCount)
+// How many pairs the boss of row `row` lists behind its own team; the spares of sMonotypeSwaps stand after them.
+u32 CountMonotypeBossPairs(u32 row, const struct Trainer *trainer)
 {
+    u32 spares = 0;
+
+    for (u32 j = 0; j < ARRAY_COUNT(sMonotypeSwaps); j++)
+    {
+        if (sMonotypeSwaps[j].trainerId == sMonotypeBosses[row].trainerId && trainer->poolSize > trainer->partySize)
+            spares = max(spares, sMonotypeSwaps[j].spare + 1);
+    }
+    return trainer->poolSize > trainer->partySize + spares ? (trainer->poolSize - trainer->partySize - spares) / 2 : 0;
+}
+
+// Which of a boss's listed Pokémon (row `row` of sMonotypeBosses) it sends against `type`.
+void PickMonotypeBossParty(u32 row, const struct Trainer *trainer, u32 type, u32 *monIndices, u32 monsCount)
+{
+    const struct MonotypeSimLevers *levers = MonotypeSim_GetLevers(); // what if it had another pair, or no swaps? (none in the game)
+
     for (u32 slot = 0; slot < monsCount; slot++)
         monIndices[slot] = slot;
     for (u32 pair = 0; pair < ARRAY_COUNT(sMonotypeBosses[row].pairTypes); pair++)
     {
         u32 first = trainer->partySize + 2 * pair;
 
-        if ((sMonotypeBosses[row].pairTypes[pair] & (1 << type)) && first + 1 < trainer->poolSize && monsCount >= 2)
+        if ((levers->bossPair != 0 ? levers->bossPair == pair + 2 : (sMonotypeBosses[row].pairTypes[pair] & (1 << type)) != 0) && first + 1 < trainer->poolSize && monsCount >= 2)
         {
             monIndices[0] = first;
             monIndices[1] = first + 1;
             break;
         }
     }
-    for (u32 j = 0; j < ARRAY_COUNT(sMonotypeSwaps); j++)
+    for (u32 j = 0; j < ARRAY_COUNT(sMonotypeSwaps) && !levers->bossNoRelief; j++)
     {
         if (sMonotypeSwaps[j].trainerId == sMonotypeBosses[row].trainerId && (sMonotypeSwaps[j].types & (1 << type))
          && sMonotypeSwaps[j].slot < monsCount && trainer->poolSize > trainer->partySize + sMonotypeSwaps[j].spare) // (the test build lists no spares)
@@ -670,19 +694,36 @@ static void PickBossParty(u32 row, const struct Trainer *trainer, u32 type, u32 
     }
 }
 
+// The row of sMonotypeBosses this trainer is in, or -1.
+static s32 GetBossRow(const struct Trainer *trainer)
+{
+    for (u32 i = 0; i < ARRAY_COUNT(sMonotypeBosses); i++)
+    {
+        if (trainer == GetTrainerStructFromId(sMonotypeBosses[i].trainerId)
+         || (sMonotypeBosses[i].rematchId != TRAINER_NONE && trainer == GetTrainerStructFromId(sMonotypeBosses[i].rematchId)))
+            return i;
+    }
+    return -1;
+}
+
+// Has this trainer a pair for the switch `bossPair` (1: its own first two, which everyone has)?
+bool32 HasMonotypeBossPair(const struct Trainer *trainer, u32 bossPair)
+{
+    s32 row = GetBossRow(trainer);
+
+    return bossPair <= 1 || (row >= 0 && bossPair <= 1 + CountMonotypeBossPairs(row, trainer));
+}
+
 // For a tailored boss, fills in which of its listed Pokémon it sends against your type and returns TRUE.
 // These bosses never use expansion's random trainer pools: the extra Pokémon in their lists are the pairs.
 bool32 GetMonotypeBossParty(const struct Trainer *trainer, u32 *monIndices, u32 monsCount)
 {
-    for (u32 i = 0; i < ARRAY_COUNT(sMonotypeBosses); i++)
-    {
-        if (trainer != GetTrainerStructFromId(sMonotypeBosses[i].trainerId)
-         && (sMonotypeBosses[i].rematchId == TRAINER_NONE || trainer != GetTrainerStructFromId(sMonotypeBosses[i].rematchId)))
-            continue;
-        PickBossParty(i, trainer, GetMonotype(), monIndices, monsCount);
-        return TRUE;
-    }
-    return FALSE;
+    s32 row = GetBossRow(trainer);
+
+    if (row < 0)
+        return FALSE;
+    PickMonotypeBossParty(row, trainer, GetMonotype(), monIndices, monsCount);
+    return TRUE;
 }
 
 // The Gym (0 to 7) whose Leader's first fight this trainer is, or -1: not for a rematch or anyone else.
@@ -709,7 +750,7 @@ u32 GetMonotypeGymAceLevel(u32 gym, const struct Trainer *trainer, enum Species 
     u32 count = min(trainer->partySize, PARTY_SIZE);
     s32 shift = type < NUMBER_OF_MON_TYPES ? ((sMonotypeBosses[gym].levelUpTypes >> type) & 1) + sGymLevelShifts[gym][type] : 0;
 
-    PickBossParty(gym, trainer, type, monIndices, count);
+    PickMonotypeBossParty(gym, trainer, type, monIndices, count);
     for (u32 i = 0; i < count; i++)
     {
         if (trainer->party[monIndices[i]].lvl >= level)

@@ -1,0 +1,8 @@
+{
+ "name": "boss_soft_pair",
+ "about": "Lever 3: the boss fields its 2nd pair, the softer one, against every type. Only who lists one.",
+ "levers": {
+  "boss_pair": 2
+ },
+ "per_boss": {}
+}

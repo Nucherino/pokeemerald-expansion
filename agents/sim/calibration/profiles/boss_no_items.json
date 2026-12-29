@@ -1,0 +1,8 @@
+{
+ "name": "boss_no_items",
+ "about": "Lever 3: the boss's Pokémon hold nothing, no Mega Stone either.",
+ "levers": {
+  "boss_items": 0
+ },
+ "per_boss": {}
+}

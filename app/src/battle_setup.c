@@ -1,6 +1,7 @@
 #include "global.h"
 #include "data.h"
 #include "monotype.h"
+#include "monotype_sim.h"
 #include "main.h"
 #include "battle.h"
 #include "battle_frontier.h"
@@ -2290,6 +2291,7 @@ void CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Traine
         struct TrainerMon mon = trainer->party[monIndices[i]];
 
         mon.lvl += GetMonotypeBossLevelShift(trainer); // the League's levels follow the player's type
+        mon.lvl += MonotypeSim_GetLevelSpread(trainer, monIndices, monsCount, i); // 0 but for a what-if of the balance simulator
         GenerateMonFromTrainerMon(&party[i], &mon, trainerGen);
     }
     GiveMonotypeRematchMoves(party, trainer, monsCount);

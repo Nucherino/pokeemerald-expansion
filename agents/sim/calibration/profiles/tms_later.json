@@ -1,0 +1,8 @@
+{
+ "name": "tms_later",
+ "about": "Lever 2: the TMs of a Badge later are on sale now.",
+ "levers": {
+  "tms": 1
+ },
+ "per_boss": {}
+}

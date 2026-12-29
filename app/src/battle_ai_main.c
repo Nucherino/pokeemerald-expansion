@@ -285,6 +285,8 @@ u64 GetAiFlags(u16 trainerId, enum BattlerId battler)
             flags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_CHECK_VIABILITY | AI_FLAG_TRY_TO_FAINT;
         else
             flags = GetTrainerAIFlagsFromId(trainerId);
+        if (!IsOnPlayerSide(battler)) // the balance simulator's what-if: a boss that plays another way
+            flags = MonotypeSim_ChangeAiFlags(flags);
     }
 
     if (IsDoubleBattle() && flags != 0)

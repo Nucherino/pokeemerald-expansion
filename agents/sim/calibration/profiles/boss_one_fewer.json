@@ -1,0 +1,8 @@
+{
+ "name": "boss_one_fewer",
+ "about": "Lever 3: the boss comes without its lowest Pokémon.",
+ "levers": {
+  "boss_size": -1
+ },
+ "per_boss": {}
+}

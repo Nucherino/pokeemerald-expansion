@@ -1,0 +1,8 @@
+{
+ "name": "advice_one",
+ "about": "Lever 2: the mentor names one Pokémon, the first of his list.",
+ "levers": {
+  "advised": 1
+ },
+ "per_boss": {}
+}

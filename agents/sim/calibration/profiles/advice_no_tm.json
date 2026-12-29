@@ -1,0 +1,8 @@
+{
+ "name": "advice_no_tm",
+ "about": "Lever 2: the mentor names Pokémon and no TM for them.",
+ "levers": {
+  "advised_tm": 0
+ },
+ "per_boss": {}
+}

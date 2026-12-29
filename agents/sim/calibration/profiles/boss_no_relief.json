@@ -1,0 +1,8 @@
+{
+ "name": "boss_no_relief",
+ "about": "Lever 3: the boss eases for no type.",
+ "levers": {
+  "boss_relief": 0
+ },
+ "per_boss": {}
+}
