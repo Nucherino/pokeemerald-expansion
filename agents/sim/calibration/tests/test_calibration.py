@@ -121,6 +121,18 @@ class Reading(unittest.TestCase):
         self.assertEqual(C.no_step(impossible, RULES), {("ROXANNE_1", "GHOST", "none", "below_3_4")})
         self.assertEqual({f.level for f in found}, {"at", "below_1_2", "below_3_4", "over"})
 
+    def test_a_packed_file_reads_the_same(self):
+        import gzip
+        with tempfile.TemporaryDirectory() as folder:
+            packed = Path(folder) / "sim_made_up_controlled.csv.gz"
+            with gzip.open(packed, "wb") as file:
+                file.write(FIXTURE.read_bytes())
+            plain, _ = data.read_fights([FIXTURE], RULES.level_of)
+            found, _ = data.read_fights([packed], RULES.level_of)
+        self.assertEqual(len(found), len(plain))
+        self.assertEqual(sorted(f.won for f in found), sorted(f.won for f in plain))
+        self.assertGreater(len(found), 0)
+
     def test_played_files(self):
         with tempfile.TemporaryDirectory() as folder:
             one = Path(folder) / "one.csv"

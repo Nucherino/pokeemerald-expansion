@@ -7,6 +7,7 @@ unknown, never given a value.
 """
 import csv
 import glob
+import gzip
 import re
 from collections import Counter
 from dataclasses import dataclass
@@ -107,12 +108,12 @@ class Fight:
 
 
 def expand(paths) -> list[Path]:
-    """Files, folders (their *.csv) and quoted globs -> files, each once."""
+    """Files, folders (their *.csv and *.csv.gz) and quoted globs -> files, each once."""
     out = []
     for word in paths:
         path = Path(word)
         if path.is_dir():
-            found = sorted(path.glob("*.csv"))
+            found = sorted(path.glob("*.csv")) + sorted(path.glob("*.csv.gz"))
         elif path.exists():
             found = [path]
         else:
@@ -129,6 +130,13 @@ def file_tag(path: Path) -> str:
     return found[1] if found else "_".join(path.stem.split())
 
 
+def open_rows(path):
+    """A simulator CSV as text, packed (`.csv.gz`, how a large run is kept in the repository) or not."""
+    if str(path).endswith(".gz"):
+        return gzip.open(path, "rt", newline="")
+    return open(path, newline="")
+
+
 def read_fights(paths, level_of=None, impossible: set | None = None) -> tuple[list[Fight], Counter]:
     """(the fights the reports count, {why a row was left out: how many}).
 
@@ -141,7 +149,7 @@ def read_fights(paths, level_of=None, impossible: set | None = None) -> tuple[li
         level_of = targets.load().level_of
     fights, left_out, seen = [], Counter(), {}  # seen: what makes a fight the same one -> its outcome
     for path in expand(paths):
-        with open(path, newline="") as file:
+        with open_rows(path) as file:
             reader = csv.DictReader(file)
             needed = {"phase", "type", "boss", "advice", "outcome"}
             if not needed <= set(reader.fieldnames or ()):
