@@ -28,8 +28,9 @@ class Targets:
 
     def band(self, matchup: str, advice: str, level: str, boss: str = "") -> tuple | None:
         """None where the owner gave no band: levels as arrived, above the ace, as played, all types together.
-        A rival or Wally fight has one band, the partial advice's, for every advice (`one_band`): the mentor advises
-        for no such fight. "All bosses" together keeps the band of its advice."""
+        A rival or Wally fight, and every boss from Flannery on, has one band, the partial advice's, for every advice
+        (`one_band`): the advice does not move those fights as far as three bands ask. Roxanne, Brawly and Wattson keep
+        the three, and so does "all bosses" together."""
         if advice in ADVICE:
             advice = self.one_band.get(boss, advice)
         band = self.bands.get(level, {}).get(matchup, {}).get(advice)
@@ -50,7 +51,8 @@ def load(path: Path = HERE / "targets.json") -> Targets:
         labels={**{k: v["label"] for k, v in every.items()}, "arrived": "As players arrived"},
         deltas={k: tuple(v["delta"]) for k, v in every.items()},
         bands=given["bands"],
-        one_band={boss: given["one_band"]["advice"] for boss in given.get("one_band", {}).get("bosses", ())},
+        one_band={boss: given["one_band"]["advice"] for group in given.get("one_band", {}).get("groups", ())
+                  for boss in group["bosses"]},
         points=given["matchup_rule"]["points"],
         sample_sizes=given["sample_sizes"],
     )

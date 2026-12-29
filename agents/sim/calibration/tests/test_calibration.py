@@ -111,13 +111,16 @@ class Rules(unittest.TestCase):
         lacking = [f for f in boss_fights(225, 250) if f.type != "ICE"]
         self.assertEqual(matchup.reread(lacking, RULES), ({}, 17))
 
-    def test_a_rival_or_wally_fight_has_one_band(self):
+    def test_rival_wally_and_late_bosses_have_one_band(self):
         partial = RULES.band("neutral", "partial", "at")
         for advice in ("full", "partial", "none"):  # the owner, Dec 29: the mentor advises for no such fight
             self.assertEqual(RULES.band("neutral", advice, "at", "BRENDAN_ROUTE_110_MUDKIP"), partial)
             self.assertEqual(RULES.band("neutral", advice, "at", "WALLY_VR_1"), partial)
-        self.assertNotEqual(RULES.band("neutral", "full", "at", "WINONA_1"), partial)  # a Leader keeps the three
-        self.assertEqual(RULES.band("neutral", "full", "at", "WINONA_1"), RULES.band("neutral", "full", "at"))
+            self.assertEqual(RULES.band("neutral", advice, "at", "FLANNERY_1"), partial)  # from Flannery on, too
+            self.assertEqual(RULES.band("neutral", advice, "at", "WALLACE"), partial)
+        self.assertEqual(partial, (78, 88))
+        self.assertNotEqual(RULES.band("neutral", "full", "at", "WATTSON_1"), partial)  # the first three keep the three
+        self.assertEqual(RULES.band("neutral", "full", "at", "WATTSON_1"), RULES.band("neutral", "full", "at"))
         self.assertEqual(RULES.band("neutral", "none", "at", "all"), RULES.band("neutral", "none", "at"))
         self.assertIsNone(RULES.band("neutral", "as_played", "at", "WALLY_VR_1"))
 

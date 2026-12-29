@@ -37,10 +37,20 @@
     }
   },
   "one_band": {
-    "given": "the owner, Dec 29: 'One band for all three advice levels (going with your recommendation: partial-advice band).'",
-    "why": "The mentor advises for the Gyms and the League only. At a rival or Wally fight a team's advice is the last Gym's, so the three advice rows win alike and cannot sit in three bands.",
     "advice": "partial",
-    "bosses": ["BRENDAN_ROUTE_103_MUDKIP", "BRENDAN_RUSTBORO_MUDKIP", "BRENDAN_ROUTE_110_MUDKIP", "WALLY_MAUVILLE", "BRENDAN_ROUTE_119_MUDKIP", "BRENDAN_LILYCOVE_MUDKIP", "WALLY_VR_1", "BRENDAN_EVER_GRANDE"]
+    "why": "A boss here is judged by the partial advice's band whatever the team's advice, because the advice does not move its fights as far as three bands ask.",
+    "groups": [
+      {
+        "given": "the owner, Dec 29: 'One band for all three advice levels (going with your recommendation: partial-advice band).'",
+        "why": "The mentor advises for the Gyms and the League only. At a rival or Wally fight a team's advice is the last Gym's, so the three advice rows win alike.",
+        "bosses": ["BRENDAN_ROUTE_103_MUDKIP", "BRENDAN_RUSTBORO_MUDKIP", "BRENDAN_ROUTE_110_MUDKIP", "WALLY_MAUVILLE", "BRENDAN_ROUTE_119_MUDKIP", "BRENDAN_LILYCOVE_MUDKIP", "WALLY_VR_1", "BRENDAN_EVER_GRANDE"]
+      },
+      {
+        "given": "the owner, Dec 29: 'Go with option 1, one band from Flannery on, 78-88% for a neutral type at the bosses level'",
+        "why": "Full advice against none is worth 23 to 27 points at Roxanne and Brawly and 14 at Wattson, but 6 to 9 from Flannery to Juan and 0 to 4 in the League (neutral types at the ace's level, the measured run): no change to a boss puts both rows in bands 24 points apart.",
+        "bosses": ["FLANNERY_1", "NORMAN_1", "WINONA_1", "TATE_AND_LIZA_1", "JUAN_1", "SIDNEY", "PHOEBE", "GLACIA", "DRAKE", "WALLACE"]
+      }
+    ]
   },
   "sample_sizes": {"historical": 50, "exploratory": 250, "calibration": 1000, "validation": [2000, 5000]},
   "interval": "Wilson, 95%"

@@ -154,7 +154,11 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   chart: Water reads weak against Flannery, whose team answers it. **A rival or Wally fight has one band, the partial advice's,
   for every advice** (the owner, Dec 29): the mentor advises for the Gyms and the League only, so at such a fight a
   team's advice is the last Gym's and all three advice rows win alike (the rival on Route 110, neutral at his level:
-  59 of 100 with full, partial or no advice). The rule is in `agents/sim/calibration/targets.json` (`one_band`). No boss is changed before its cells are measured (BAL-026,
+  59 of 100 with full, partial or no advice). **Every boss from Flannery on has the same one band** (the owner, Dec 29: "one band from Flannery on, 78-88% for a
+  neutral type at the bosses level"): full advice against none is worth 23 to 27 points at Roxanne and Brawly and 14
+  at Wattson, but 6 to 9 from Flannery to Juan and 0 to 4 in the League, so no change to a boss puts both rows in
+  bands 24 points apart. Roxanne, Brawly and Wattson keep the three bands. The rule is in
+  `agents/sim/calibration/targets.json` (`one_band`). No boss is changed before its cells are measured (BAL-026,
   BAL-027). The paragraph below is the targets before these, kept until the new measurements replace it.
 - **Win targets before Dec 28:** first tries won by real players, for a type with a good / even / bad
   matchup. Gyms 1 to 3 as they were (81 to 91%), one level up for the types the Leader beats; Gyms 4 to 6 75 / 65 / 50; Gyms 7 and 8

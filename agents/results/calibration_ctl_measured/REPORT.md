@@ -16,56 +16,56 @@ Made by `agents/sim/calibration/report.py` from 18 CSV files, 326,509 fights cou
 
 ### Pooled cells (boss or all bosses, matchup class, advice, level)
 
-Of 569 measured pooled cells with a band: 78 within, 158 below, 215 above, 118 too few fights to say, 0 incomplete.
+Of 569 measured pooled cells with a band: 62 within, 151 below, 204 above, 152 too few fights to say, 0 incomplete.
 
 | cell | rate | band | points |
 |---|---|---|---|
-| Glacia · all weak types · no advice · 3-4 below | 61 (53–67) | 0–10 | +51 |
-| Phoebe · all neutral types · no advice · 3-4 below | 84 (80–87) | 20–35 | +49 |
-| Glacia · all strong types · no advice · 3-4 below | 98 (96–99) | 35–50 | +48 |
-| Glacia · all neutral types · no advice · 3-4 below | 83 (80–86) | 20–35 | +48 |
-| Tate and Liza · all strong types · no advice · 3-4 below | 96 (92–98) | 35–50 | +46 |
-| Phoebe · all strong types · no advice · 3-4 below | 94 (91–96) | 35–50 | +44 |
-| Tate and Liza · all neutral types · no advice · 3-4 below | 78 (75–81) | 20–35 | +43 |
+| Tate and Liza · all weak types · full advice · 3-4 below | 84 (78–89) | 25–40 | +44 |
 | Brawly · all neutral types · full advice · 3-4 below | 23 (19–27) | 65–80 | -42 |
-| Drake · all strong types · no advice · 3-4 below | 92 (89–94) | 35–50 | +42 |
-| Winona · all strong types · no advice · 3-4 below | 91 (88–94) | 35–50 | +41 |
 | Brawly · all neutral types · partial advice · 3-4 below | 9 (7–12) | 50–65 | -41 |
 | Brawly · all strong types · full advice · 3-4 below | 39 (34–45) | 80–90 | -41 |
-| Wallace · all strong types · no advice · 3-4 below | 89 (85–92) | 35–50 | +39 |
-| Sidney · all strong types · no advice · 3-4 below | 89 (85–91) | 35–50 | +39 |
+| Winona · all weak types · full advice · 3-4 below | 77 (71–82) | 25–40 | +37 |
 | Rival Route 110 · all strong types · no advice · 3-4 below | 28 (23–34) | 65–80 | -37 |
-| Tate and Liza · all weak types · no advice · 3-4 below | 47 (40–54) | 0–10 | +37 |
-| Sidney · all weak types · no advice · 3-4 below | 46 (39–53) | 0–10 | +36 |
+| Tate and Liza · all weak types · full advice · 1-2 below | 96 (92–98) | 45–60 | +36 |
 | Rival Route 110 · all neutral types · no advice · 3-4 below | 14 (11–17) | 50–65 | -36 |
-| Drake · all neutral types · no advice · 3-4 below | 69 (64–74) | 20–35 | +34 |
 | Rival Route 110 · all strong types · partial advice · 3-4 below | 31 (25–37) | 65–80 | -34 |
 | Brawly · all strong types · partial advice · 3-4 below | 31 (26–36) | 65–80 | -34 |
 | Rival Route 110 · all neutral types · partial advice · 3-4 below | 17 (14–20) | 50–65 | -33 |
 | Rival Route 110 · all weak types · no advice · 1-2 below | 12 (9–17) | 45–60 | -33 |
-| Wallace · all weak types · no advice · 3-4 below | 43 (37–48) | 0–10 | +33 |
 | Rival Route 110 · all strong types · full advice · 3-4 below | 32 (27–39) | 65–80 | -32 |
-| Drake · all weak types · no advice · 3-4 below | 42 (37–48) | 0–10 | +32 |
 | Brawly · all weak types · full advice · 3-4 below | 8 (5–11) | 40–60 | -32 |
 | Rival Route 110 · all weak types · no advice · at ace level | 28 (23–33) | 60–75 | -32 |
-| Phoebe · all weak types · no advice · 3-4 below | 42 (36–48) | 0–10 | +32 |
-| Juan · all strong types · no advice · 3-4 below | 82 (77–86) | 35–50 | +32 |
 | Rival Route 110 · all neutral types · full advice · 3-4 below | 18 (15–21) | 50–65 | -32 |
-| Sidney · all neutral types · no advice · 3-4 below | 67 (63–71) | 20–35 | +32 |
 | Rival Route 110 · all neutral types · no advice · 1-2 below | 36 (32–40) | 68–80 | -32 |
 | Rival Route 119 · all neutral types · full advice · 3-4 below | 18 (15–21) | 50–65 | -32 |
+| Glacia · all weak types · full advice · 3-4 below | 72 (65–78) | 25–40 | +32 |
 | Rival Route 119 · all neutral types · partial advice · 3-4 below | 18 (16–22) | 50–65 | -32 |
 | Rival Route 119 · all weak types · no advice · 1-2 below | 14 (10–19) | 45–60 | -31 |
-| Winona · all weak types · no advice · 3-4 below | 41 (35–47) | 0–10 | +31 |
 | Rival Route 110 · all weak types · partial advice · at ace level | 29 (24–35) | 60–75 | -31 |
 | Rival Route 110 · all weak types · partial advice · 1-2 below | 14 (11–19) | 45–60 | -31 |
-| Juan · all weak types · no advice · 3-4 below | 40 (33–47) | 0–10 | +30 |
+| Tate and Liza · all weak types · partial advice · 3-4 below | 70 (63–76) | 25–40 | +30 |
+| Rival Route 119 · all neutral types · no advice · 3-4 below | 20 (18–23) | 50–65 | -30 |
+| Rival Route 119 · all strong types · full advice · 3-4 below | 36 (30–42) | 65–80 | -29 |
+| Rival Route 110 · all neutral types · partial advice · 1-2 below | 39 (35–43) | 68–80 | -29 |
+| Brawly · all weak types · partial advice · 1-2 below | 16 (12–21) | 45–60 | -29 |
+| Rival Route 119 · all strong types · partial advice · 3-4 below | 36 (30–43) | 65–80 | -29 |
+| Roxanne · all neutral types · partial advice · 3-4 below | 21 (18–25) | 50–65 | -29 |
+| Rival Route 119 · all neutral types · partial advice · 1-2 below | 40 (36–43) | 68–80 | -28 |
+| Rival Route 110 · all neutral types · full advice · 1-2 below | 40 (36–44) | 68–80 | -28 |
+| Winona · all weak types · full advice · 1-2 below | 88 (84–92) | 45–60 | +28 |
+| Roxanne · all neutral types · full advice · 3-4 below | 37 (33–41) | 65–80 | -28 |
+| Winona · all neutral types · full advice · 3-4 below | 93 (90–95) | 50–65 | +28 |
+| Glacia · all weak types · partial advice · 3-4 below | 67 (60–74) | 25–40 | +27 |
+| Wallace · all weak types · full advice · 3-4 below | 67 (61–72) | 25–40 | +27 |
+| Brawly · all neutral types · partial advice · 1-2 below | 41 (37–45) | 68–80 | -27 |
+| Rival Lilycove · all neutral types · no advice · 1-2 below | 42 (39–45) | 68–80 | -26 |
+| Rival Lilycove · all weak types · no advice · 1-2 below | 19 (15–23) | 45–60 | -26 |
 
-333 more in `report.csv`.
+315 more in `report.csv`.
 
 ### Boss x type cells, the breakdown
 
-Of 3,265 measured boss x type cells with a band: 42 within, 765 below, 1001 above, 1457 too few fights to say, 0 incomplete.
+Of 3,265 measured boss x type cells with a band: 28 within, 740 below, 838 above, 1659 too few fights to say, 0 incomplete.
 
 | cell | rate | band | points |
 |---|---|---|---|
@@ -76,28 +76,19 @@ Of 3,265 measured boss x type cells with a band: 42 within, 765 below, 1001 abov
 | Brawly · Fairy (strong) · full advice · 3-4 below | 15 (8–26) | 80–90 | -65 |
 | Brawly · Fire (neutral, unsure) · full advice · 3-4 below | 2 (0–9) | 65–80 | -63 |
 | Roxanne · Rock (neutral, unsure) · full advice · 3-4 below | 2 (0–9) | 65–80 | -63 |
-| Glacia · Electric (neutral, unsure) · no advice · 3-4 below | 97 (89–99) | 20–35 | +62 |
 | Brawly · Water (neutral) · full advice · 3-4 below | 3 (1–11) | 65–80 | -62 |
-| Glacia · Bug (weak, unsure) · no advice · 3-4 below | 70 (57–80) | 0–10 | +60 |
-| Tate and Liza · Electric (weak, unsure) · no advice · 3-4 below | 70 (57–80) | 0–10 | +60 |
 | Brawly · Fire (neutral, unsure) · full advice · 1-2 below | 22 (16–29) | 80–90 | -58 |
 | Roxanne · Fighting (neutral, unsure) · full advice · 3-4 below | 7 (3–16) | 65–80 | -58 |
 | Brawly · Bug (strong, unsure) · full advice · 3-4 below | 22 (13–34) | 80–90 | -58 |
-| Glacia · Fire (neutral) · no advice · 3-4 below | 93 (84–97) | 20–35 | +58 |
-| Phoebe · Ice (neutral, unsure) · no advice · 3-4 below | 92 (82–96) | 20–35 | +57 |
+| Tate and Liza · Fighting (weak) · full advice · 3-4 below | 97 (89–99) | 25–40 | +57 |
+| Winona · Ghost (weak, unsure) · full advice · 3-4 below | 97 (89–99) | 25–40 | +57 |
 | Roxanne · Grass (neutral) · full advice · 3-4 below | 8 (4–18) | 65–80 | -57 |
 | Brawly · Poison (weak) · full advice · 1-2 below | 5 (2–14) | 60–75 | -55 |
 | Brawly · Fire (neutral, unsure) · partial advice · 1-2 below | 13 (7–24) | 68–80 | -55 |
 | Rival Route 110 · Fairy (neutral, unsure) · full advice · 1-2 below | 13 (7–24) | 68–80 | -55 |
-| Glacia · Poison (neutral) · no advice · 3-4 below | 88 (78–94) | 20–35 | +53 |
-| Phoebe · Grass (neutral) · no advice · 3-4 below | 88 (78–94) | 20–35 | +53 |
-| Tate and Liza · Ground (neutral) · no advice · 3-4 below | 88 (78–94) | 20–35 | +53 |
 | Roxanne · Dragon (neutral) · full advice · 3-4 below | 12 (8–17) | 65–80 | -53 |
 | Roxanne · Ice (neutral) · full advice · 3-4 below | 12 (8–17) | 65–80 | -53 |
 | Brawly · Ice (weak) · full advice · 1-2 below | 8 (4–13) | 60–75 | -52 |
-| Phoebe · Water (neutral) · no advice · 3-4 below | 87 (76–93) | 20–35 | +52 |
-| Tate and Liza · Ghost (neutral, unsure) · no advice · 3-4 below | 87 (76–93) | 20–35 | +52 |
-| Tate and Liza · Rock (neutral, unsure) · no advice · 3-4 below | 87 (76–93) | 20–35 | +52 |
 | Brawly · Ground (neutral, unsure) · full advice · 3-4 below | 13 (7–24) | 65–80 | -52 |
 | Rival Route 110 · Dragon (strong, unsure) · partial advice · 3-4 below | 13 (7–24) | 65–80 | -52 |
 | Rival Route 110 · Grass (weak) · no advice · at ace level | 8 (4–16) | 60–75 | -52 |
@@ -108,9 +99,18 @@ Of 3,265 measured boss x type cells with a band: 42 within, 765 below, 1001 abov
 | Brawly · Fairy (strong) · partial advice · 3-4 below | 15 (8–26) | 65–80 | -50 |
 | Brawly · Fire (neutral, unsure) · partial advice · 3-4 below | 0 (0–6) | 50–65 | -50 |
 | Rival Route 110 · Dragon (strong, unsure) · full advice · 3-4 below | 15 (8–26) | 65–80 | -50 |
-| Drake · Ice (strong) · no advice · 3-4 below | 100 (94–100) | 35–50 | +50 |
+| Rival Rustboro · Flying (weak, unsure) · full advice · 3-4 below | 90 (84–93) | 25–40 | +50 |
+| Brawly · Water (neutral) · partial advice · 3-4 below | 2 (0–9) | 50–65 | -48 |
+| Rival Lilycove · Steel (weak) · full advice · at ace level | 12 (6–22) | 60–75 | -48 |
+| Rival Route 110 · Fairy (neutral, unsure) · full advice · 3-4 below | 2 (0–9) | 50–65 | -48 |
+| Rival Route 110 · Ice (neutral, unsure) · full advice · 3-4 below | 2 (0–9) | 50–65 | -48 |
+| Brawly · Bug (strong, unsure) · partial advice · 3-4 below | 17 (9–28) | 65–80 | -48 |
+| Brawly · Fighting (neutral, unsure) · full advice · 3-4 below | 17 (9–28) | 65–80 | -48 |
+| Rival Route 110 · Bug (neutral, unsure) · full advice · at ace level | 30 (20–43) | 78–88 | -48 |
+| Rival Route 119 · Bug (neutral) · partial advice · 1-2 below | 20 (12–32) | 68–80 | -48 |
+| Brawly · Rock (neutral) · full advice · 3-4 below | 18 (11–30) | 65–80 | -47 |
 
-1726 more in `report.csv`.
+1538 more in `report.csv`.
 
 ## Intended extremes
 
@@ -118,8 +118,8 @@ The corners the owner meant to be extreme: a rate there is no fault while it is 
 
 | corner | band | all bosses | boss × type cells |
 |---|---|---|---|
-| strong · full advice · at ace level | 95–100 | 94 (93–94) **below -1** | 3 above, 15 below, 79 too few fights to say, 15 within |
-| weak · no advice · 3-4 below | 0–10 | 25 (24–26) **above +15** | 39 above, 18 below, 23 too few fights to say, 8 within |
+| strong · full advice · at ace level | 95–100 | 94 (93–94) **below -1** | 15 above, 13 below, 81 too few fights to say, 3 within |
+| weak · no advice · 3-4 below | 0–10 | 25 (24–26) **above +15** | 8 above, 19 below, 53 too few fights to say, 8 within |
 
 ## Matchups (measured)
 

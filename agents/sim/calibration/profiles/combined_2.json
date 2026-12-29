@@ -1,0 +1,63 @@
+{
+ "name": "combined_2",
+ "about": "The second combined measurement (Dec 29), after the owner gave one band (the partial advice's) to the rival, to Wally and to every boss from Flannery on: for each boss the switch or switches that brought it nearest those bands in the first lever run and in combined_1. Less far than combined_1 where that overshot (the rival at Ever Grande, Norman, Juan, Sidney, Drake, Wallace); a plainer battle AI where the level switches could not lift an early fight (Brawly, the rival on Route 110). A measurement for the owner's decision: nothing of it is in the game.",
+ "levers": {},
+ "per_boss": {
+  "ROXANNE_1": {
+   "boss_pair": 0
+  },
+  "BRAWLY_1": {
+   "boss_ai": "plain"
+  },
+  "BRENDAN_ROUTE_110_MUDKIP": {
+   "boss_ai": "plain"
+  },
+  "FLANNERY_1": {
+   "boss_spread": 2
+  },
+  "NORMAN_1": {
+   "boss_spread": 1
+  },
+  "BRENDAN_ROUTE_119_MUDKIP": {
+   "boss_size": -1,
+   "boss_spread": -2
+  },
+  "WINONA_1": {
+   "boss_spread": 4,
+   "boss_pair": 0
+  },
+  "BRENDAN_LILYCOVE_MUDKIP": {
+   "boss_size": -1,
+   "boss_spread": -1
+  },
+  "TATE_AND_LIZA_1": {
+   "boss_spread": 4,
+   "boss_pair": 0
+  },
+  "JUAN_1": {
+   "boss_spread": 2
+  },
+  "WALLY_VR_1": {
+   "boss_ai": "sharp"
+  },
+  "BRENDAN_EVER_GRANDE": {
+   "boss_items": 0
+  },
+  "SIDNEY": {
+   "boss_ai": "sharp"
+  },
+  "PHOEBE": {
+   "boss_spread": 4
+  },
+  "GLACIA": {
+   "boss_spread": 4,
+   "boss_ai": "sharp"
+  },
+  "DRAKE": {
+   "boss_relief": 0
+  },
+  "WALLACE": {
+   "boss_spread": 2
+  }
+ }
+}

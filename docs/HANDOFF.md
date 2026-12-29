@@ -57,10 +57,20 @@ is what a new session needs; the Dec 28 block below is how it came about.**
     the measured run), where the bands ask about 24 between full and no advice at every boss. So from Flannery on
     no change to a boss puts both rows in their bands: harder brings "no advice" in and pushes "full advice" under.
     Either the advice is made to count for more late (stronger suggested Pokémon and TMs, a design change), or the
-    late bosses get bands nearer each other. Asked; not answered.
-  - It is a measurement: nothing of it goes into the game without the owner's yes to each boss's change. Next: a
-    second combined profile from these readings (rival Ever Grande, Sidney, Drake and Wallace less far; rival Route
-    110 and Lilycove further), on the owner's word.
+    late bosses get bands nearer each other.
+    **Answered (the owner, Dec 29, about 10:40 UTC): "Go with option 1, one band from Flannery on, 78-88% for a
+    neutral type at the bosses level"** (BAL-033; the second group of `one_band` in `targets.json`). Every report
+    was made again: the measured run, 569 pooled cells: 62 within, 151 below, 204 above, 152 too few fights.
+  - **Being fought now (sent about 10:50 UTC, about 20 minutes a machine): `combined_2`**
+    (`agents/sim/calibration/profiles/combined_2.json`), tuned to those bands from the first lever run and
+    `combined_1`: Roxanne her own first two; Brawly and the rival on Route 110 a plainer battle AI; Flannery the
+    others 2 levels nearer her ace, Norman 1, Juan 2, Wallace 2, Winona, Tate and Liza, Phoebe and Glacia 4; the
+    rival on Route 119 one fewer and 2 further down, in Lilycove one fewer and 1 further down, at Ever Grande no
+    held items; Wally on Victory Road, Sidney and Glacia a sharper AI; Drake no level relief. Untouched: the rival
+    on Route 103 and in Rustboro, Wally in Mauville, Wattson. Results come as `lever_combined_2_TYPE.csv` on
+    `claude/lev-TYPE`, one message a machine ("TYPE combined_2 done"). When all 18 are in: pack it like
+    `combined_1`, add it as a variant of `calibration_lev`, show the owner each boss beside today's.
+  - It is a measurement: nothing of it goes into the game without the owner's yes to each boss's change.
 - **Answered (the owner, Dec 29, 03:20 UTC): "The new fights without advice".** Strong, neutral and weak are read
   from the measured run's fights without advice; the classes are saved in
   `agents/sim/calibration/matchups_measured.csv` (`matchup.py --save`) and are the default of `report.py`, `plan.py`
