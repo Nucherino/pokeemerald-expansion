@@ -2,7 +2,7 @@
 
 This game is built by one person and teams of AI agents. The person (the **owner**) decides what the game should be.
 One AI session (the **orchestrator**) runs the project: it starts teams of other agents that play the game, measure
-it, look at its screens and file what they find as tickets; it hands approved tickets to coding agents, reviews what
+it, look at its screens and propose tickets for what they find; it files those, hands approved tickets to coding agents, reviews what
 they build, and keeps these documents true.
 
 ## If you are curious how that works, read in this order
@@ -26,6 +26,7 @@ A fact lives in one document; the others point to it.
 | [`STORY.md`](STORY.md) | every story change against Emerald, in play order (spoilers) | a scene or a line changes |
 | [`HANDOFF.md`](HANDOFF.md) | the work in progress, for the next session | every working session |
 | [`../agents/results/architecture-audit.md`](../agents/results/architecture-audit.md) | the audit of Dec 29 for the owner's new way of working (four teams, a pool of machines, tests by change, evidence per round): what exists, what is missing, where documents and code disagree, the plan of work | never (a dated record; the plan's progress is in `HANDOFF.md`) |
+| [`../agents/results/audit-delta.md`](../agents/results/audit-delta.md) | what changed since that audit (Dec 29, evening): which of its findings are put right and by which ticket, what the owner's directive changes in its plan, what can be built without a decision, the decisions still open | never (a dated record; the plan's progress is in HANDOFF.md) |
 | [`expansion/`](expansion/README.md) | the base project's install guide, credits and style guide | never (the base is frozen at 1.18.1) |
 
 Each top folder has a README of its own: [`app`](../app/README.md), [`tests`](../tests/README.md),

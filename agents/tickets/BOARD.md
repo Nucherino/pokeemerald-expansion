@@ -2,13 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Building (1)
-
-| Ticket | Team | Title | Seen | Size | Owner |
-|---|---|---|---|---|---|
-| [TLS-090](TLS-090-starting-an-emulator-deletes-a-run-folde.md) | tools | Starting an emulator deletes a run folder that another emulator is still using | 1 | normal |  |
-
-## Done (241)
+## Done (242)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -231,6 +225,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-087](archive/TLS-087-story-check-the-credits-step-fails-by-ch.md) | tools | Story check: the credits step fails by chance when the game's clock passes midnight | 1 | small |  |
 | [TLS-088](archive/TLS-088-the-old-tuning-scripts-change-bosses-wit.md) | tools | The old tuning scripts change bosses with no question asked: they write only with an explicit yes | 1 | normal |  |
 | [TLS-089](archive/TLS-089-checks-that-end-with-success-on-a-fault.md) | tools | Checks that end with success on a fault; --bosses swallows type names; worktree.sh copies a stale build | 1 | normal |  |
+| [TLS-090](archive/TLS-090-starting-an-emulator-deletes-a-run-folde.md) | tools | Starting an emulator deletes a run folder that another emulator is still using | 1 | normal |  |
 | [TLS-091](archive/TLS-091-two-checks-more-commands-that-documents.md) | tools | Two checks more: commands that documents name exist; stored evidence and the simulator's hashed files are unchanged | 1 | normal |  |
 | [TLS-092](archive/TLS-092-role-files-no-agent-but-the-orchestrator.md) | tools | Role files: no agent but the orchestrator starts sessions or scheduled tasks; who sets a ticket's status; who starts inspectors | 1 | normal |  |
 | [TLS-093](archive/TLS-093-tokens-per-agent-and-ticket-are-typed-in.md) | tools | Tokens per agent and ticket are typed in by hand or missing: read them from the agents' own transcripts | 1 | small |  |

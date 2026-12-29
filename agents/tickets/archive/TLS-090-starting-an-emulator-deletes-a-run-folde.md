@@ -2,13 +2,13 @@
 id: TLS-090
 team: tools
 title: Starting an emulator deletes a run folder that another emulator is still using
-status: building
+status: done
 needs_owner: no
 size: normal
 seen: 1
 found_by: orchestrator, Dec 29 (audit T1)
 evidence: agents/results/architecture-audit.md, T1; agents/mcp/mcp_server.py launch()
-tokens: 0
+tokens: 2978743
 ---
 
 ## What
@@ -52,3 +52,8 @@ sentence in your report, and the orchestrator puts it right after the merge. Nev
 
 
 ## Log
+- Dec 29, coder: cause: `launch()` deleted `runs/NAME` without looking for an emulator still playing in it. Now it looks in `/proc` for a living process that names the folder's `game.gba`, waits up to 10 s, then refuses with the run, the process and what to do, fresh and resume alike. New case in `check_server.py` with two server processes, which fails without the change. Passed, one after another: `check_server.py`, `check_harness.py`, smoke 55 of 55, `check_double_ko.py`, `check_play.py` (664 s), the story check for Fire (653 s), a simulator run of 160 fights on one worker (the emulator restarts at 150). Limit: two starts in the same moment can still both get through.
+- Dec 29, reviewer (an agent that did not build it): accept; 1 to fix, 4 notes. To fix: the limit is much likelier than "the same moment": a second job waits and looks every 0.2 s, and when the first restarts under the same name (the simulator every 150 fights, the story check's retry, a player's next session) there is no emulator for about a third of a second; reproduced 3 of 3 with a stand-in. Notes: a second simulator job in one checkout now loops on the refusal without end (`sim.py` is not to be changed); only an exact path of the game file is matched; the wait holds the server's other starts and stops; the handoff's sentence. The reviewer ran `check_server.py` in its own folder, against its brief (no other emulator job ran then).
+- Dec 29, coder (the finding): put right: the job with an emulator on a folder holds a lock beside it (`runs/.NAME.lock`) from before the folder is touched until the emulator is closed; the look into `/proc` stays for an emulator that outlived its job. The same case with the stand-in: the second job refused 3 of 3. New case in `check_server.py` (a run that is being restarted), red on the first commit. All seven emulator checks run again and pass (`check_play.py` 734 s, the story check for Fire 661 s, 160 fights with one restart).
+- Dec 29, reviewer, second look: accept. Checked with a stand-in: back-to-back restarts with a waiting job, never two emulators; an emulator without a job is still refused with the line on how to end it; a job that is killed frees the name; a start that fails frees it. A change to know: a job whose emulator crashed keeps the name until it calls stop or ends (every caller in the repository closes before it starts again).
+- Dec 29, orchestrator: read the diff and every caller of `launch()`. A player's server that is killed leaves no emulator behind (the harness quits when the connection drops), and the 10 s cover that. The simulator's hash does not read `mcp_server.py`. One line changed after the review: the start tool's own text now says it is also refused while another job has the folder open. In the main checkout on the merged tree: `check_server.py` passes (all three new cases); the other emulator checks and the whole no-emulator set are in the handoff. Merged.
