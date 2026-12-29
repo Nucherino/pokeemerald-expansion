@@ -1,11 +1,11 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["mcp>=2.3,<3"]
+# dependencies = ["mcp>=2.3,<3", "pillow"]
 # ///
 """Check that the gba MCP server works, the way Claude Code will use it.
 
 Run from the repo root:  uv run tests/play/check_server.py
-Two mGBA windows open for a few seconds.
+Two mGBA windows at a time, for under a minute.
 
 This is the *client* side of MCP: it starts mcp_server.py as a child process,
 then sends it the same JSON-RPC messages Claude Code sends (initialize,
@@ -22,6 +22,8 @@ from mcp.client.stdio import stdio_client
 
 REPO = Path(__file__).resolve().parents[2]
 sys.path.append(str(REPO / "agents" / "players"))
+sys.path.append(str(REPO / "agents" / "mcp"))
+import mcp_server as gba
 import playthrough
 EXPECTED_TOOLS = {"start", "press", "wait", "screenshot", "party", "status", "read_memory",
                   "save_state", "load_state", "stop", "list_emulators",
@@ -82,7 +84,49 @@ async def main() -> None:
         await call(session, "load_state", name="check-a", label="intro")
         print("save and load state: ok")
 
-        await asyncio.gather(call(session, "stop", name="check-a"), call(session, "stop", name="check-b"))
+        # Another job with the same run name, in its own server process, must not empty the folder of a game that is
+        # still being played (TLS-090). With resume it must not start a second game in it either.
+        folder = REPO / "agents" / "runs" / "check-a"
+        (folder / "marker").write_text("the first game's")
+        first_files = [folder / "marker", folder / "game.gba", folder / "game.map", folder / "states" / "intro.ss"]
+        stamps = lambda: [(p.stat().st_ino, p.stat().st_mtime_ns) for p in first_files]
+        before = stamps()
+        async with stdio_client(server) as (read_b, write_b), ClientSession(read_b, write_b) as second:
+            await second.initialize()
+            for resume in (False, True):
+                refused = await second.call_tool("start", {"name": "check-a", "resume": resume})
+                said = refused.content[0].text
+                assert refused.is_error and "'check-a' is in use: process " in said, said
+                assert all(p.exists() for p in first_files) and stamps() == before, "the first game's files changed"
+            print("a second start of a run in use:", said)
+            await call(session, "screenshot", name="check-a")  # the first game plays on
+            await call(session, "stop", name="check-a")
+            await call(second, "start", name="check-a")
+            assert not (folder / "marker").exists(), "the folder of the closed game was not started fresh"
+            await call(second, "stop", name="check-a")
+            print("the same name starts once the first game is closed: ok")
+
+            # A job that restarts its run under the same name (the simulator, every 150 fights) has no emulator running
+            # for a moment. The folder is still its own. This process is that job, as sim.py is, and the second server
+            # asks for the name in the middle of the start: after the folder is made, before mGBA runs.
+            loop, free_port, asked = asyncio.get_running_loop(), gba.free_port, []
+
+            def ask_during_the_start() -> int:
+                asked.append(asyncio.run_coroutine_threadsafe(second.call_tool("start", {"name": "check-a"}), loop).result())
+                return free_port()
+
+            gba.free_port = ask_during_the_start
+            restarted = await asyncio.to_thread(gba.launch, "check-a", None)
+            gba.free_port = free_port
+            said = asked[0].content[0].text
+            assert asked[0].is_error and "'check-a' is in use: " in said, f"a start in the middle of a restart: {said}"
+            assert len(gba.emulators_on(folder / "game.gba")) == 1, "not one emulator on the folder"
+            restarted.close()
+            await call(second, "start", name="check-a")  # close() gave the folder up
+            await call(second, "stop", name="check-a")
+            print("a run that is being restarted is refused too: ok")
+
+        await call(session, "stop", name="check-b")
         print("all checks passed")
 
 

@@ -35,10 +35,12 @@ FILES
       game.sav              the in-game save; copy it to keep a save
       shots/, states/       screenshots and save states
       mgba.log              mGBA's output, including harness.lua's messages
+  agents/runs/.NAME.lock    held by the job that has an emulator open on runs/NAME/
 """
 
 import atexit
 import ctypes
+import fcntl
 import io
 import os
 import re
@@ -49,6 +51,7 @@ import subprocess
 import threading
 import time
 from pathlib import Path
+from typing import TextIO
 
 from mcp.server.mcpserver import Image, MCPServer
 # ToolError is an error meant for Claude: its message goes back as the tool's
@@ -142,6 +145,7 @@ class Emulator:
         self.replies = connection.makefile("r", encoding="ascii")  # read the socket line by line
         self.lock = threading.Lock()  # one command at a time, even if two agents share this emulator
         self.shots = 0
+        self.claim: TextIO | None = None  # claim_folder's lock, set by launch() and given up by close()
         self.rom = (folder / "game.gba").read_bytes()
         self.symbols = load_symbols(folder / "game.map")
         self.functions = {address: symbol for symbol, address in self.symbols.items()}
@@ -194,6 +198,8 @@ class Emulator:
         if self.process.poll() is None:
             self.process.kill()
             self.process.wait()
+        if self.claim:
+            self.claim.close()  # only now, with mGBA gone, is the folder free for another job
 
 
 def free_port() -> int:
@@ -261,12 +267,64 @@ def hide_windows() -> None:
     x11.XCloseDisplay(display)
 
 
+def emulators_on(game: Path) -> list[int]:
+    """The processes whose command line names this game file: the emulators started on a run folder, by this program or
+    any other. Read from /proc (Linux, WSL); without it, none are found."""
+    wanted, found = os.fsencode(game), []
+    for cmdline in Path("/proc").glob("[0-9]*/cmdline"):
+        try:
+            if wanted in cmdline.read_bytes().split(b"\0"):
+                found.append(int(cmdline.parent.name))
+        except OSError:
+            pass  # it ended while we were looking
+    return found
+
+
+def claim_folder(folder: Path) -> TextIO:
+    """Run folders have fixed names, so a second job of one kind would empty the folder under the first one's game.
+    The job with an emulator on a folder holds a lock on runs/.NAME.lock until close(). It holds it in the moments of
+    a restart too, when no emulator is running yet. /proc also shows an emulator that outlived its job. A folder that
+    is just being given up gets a few seconds. Returns the lock: closing it frees the folder."""
+    folder.parent.mkdir(parents=True, exist_ok=True)
+    lock = open(folder.parent / f".{folder.name}.lock", "a")  # beside the folder: a fresh start empties that one
+    deadline = time.monotonic() + 10
+    while True:
+        try:
+            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            locked = True
+        except BlockingIOError:
+            locked = False
+        running = emulators_on(folder / "game.gba")
+        if locked and not running:
+            return lock
+        if time.monotonic() > deadline:
+            lock.close()
+            pids = ", ".join(map(str, running))
+            who = f"process {pids} is still playing in {folder}" if running else f"another job has {folder} open"
+            kill = f" If no job owns it any more: kill {pids}" if running else ""
+            raise ToolError(f"The run {folder.name!r} is in use: {who}, so nothing there was changed. Stop it in the job "
+                            f"that started it, wait for that job to end, or use another name.{kill}")
+        time.sleep(0.2)
+
+
 def launch(name: str, save: str | None, keep: bool = False, unseen: bool = False) -> Emulator:
     """Copy the current build into runs/NAME/, start mGBA with harness.lua, and connect to it.
     With keep, runs/NAME/ is used as it is: its own copy of the ROM, its game.sav and its snapshots.
     unseen: draw nothing (the simulator: nobody looks, and it plays twice as fast). A screenshot shows an old frame."""
     if not MGBA.exists():
         raise ToolError(f"No emulator at {MGBA}. Run agents/mcp/setup.sh first.")
+    claim = claim_folder(RUNS / name)  # before anything in it is deleted or written over, and with keep: one game a folder
+    try:
+        emulator = open_emulator(name, save, keep, unseen)
+    except BaseException:
+        claim.close()
+        raise
+    emulator.claim = claim
+    return emulator
+
+
+def open_emulator(name: str, save: str | None, keep: bool, unseen: bool) -> Emulator:
+    """launch()'s work, once the run folder is this job's."""
     folder = RUNS / name
     if not (keep and (folder / "game.gba").exists()):
         if folder.exists():
@@ -364,6 +422,7 @@ def start(name: str, save: str | None = None, resume: bool = False) -> str:
 
     name: a short label you choose, like "fire-run" (letters, digits, - and _). Pass it
           to every other tool. Starting replaces agents/runs/<name>/ if it exists, unless resume is True.
+          It is refused, resume or not, while another job has that folder open or an emulator still runs on it.
     save: optional path to an in-game save (.sav), e.g. from a bug report, to continue from.
     resume: continue the run in agents/runs/<name>/ after a crash or a new session. The game goes
           back to its last snapshot (taken about every 30 seconds of play). If no snapshot loads, you
