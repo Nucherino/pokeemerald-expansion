@@ -1,0 +1,29 @@
+---
+id: TLS-097
+team: tools
+title: worktree.sh refuses a ROM that still holds a deleted source
+status: open
+needs_owner: no
+size: small
+seen: 1
+found_by: the owner
+evidence: the owner's instructions after the phase 1 report (Dec 29); agents/results/architecture-audit.md, sections 11, 13, 15
+tokens: 0
+---
+
+## What
+A commit that only deletes or moves a source under `app/` leaves no file newer than the ROM, so `worktree.sh` copies a ROM that is not of the commit (the audit's T11, left open by TLS-089). The owner asked for this to be closed.
+
+## Proposed change
+`worktree.sh` reads from HEAD's own log which commit this folder held when the ROM was written, and refuses when `app/` has lost a file since. It also refuses when that log does not reach back to the ROM.
+
+## Accepted when
+- A deletion or a move under `app/`, committed after the build, is refused with one line that names the file and the cure. A deletion that is not committed is refused as before.
+- A ROM older than HEAD's log is refused.
+- A build of the present commit still gets its worktree.
+- Tests in `tests/tools_check.py` fail without the change.
+
+## Paths
+`agents/teams/worktree.sh`, `tests/tools_check.py`, `docs/WORKFLOWS.md`, `agents/teams/README.md`
+
+## Log

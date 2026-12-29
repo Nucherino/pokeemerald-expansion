@@ -1,0 +1,28 @@
+---
+id: TLS-103
+team: tools
+title: The queue with its dry run, and the one way a machine runs a job
+status: open
+needs_owner: no
+size: hard
+seen: 1
+found_by: the owner
+evidence: the owner's instructions after the phase 1 report (Dec 29); agents/results/architecture-audit.md, sections 11, 13, 15
+tokens: 0
+---
+
+## What
+The audit's steps 3.3 and 3.5 (the part that needs no machine): there is no queue; machines are started by hand from briefs.
+
+## Proposed change
+`agents/orchestrator/scheduler.py`: a queue in one file; priorities in the owner's order; the filler class of approved idle simulator work on at most two slots, and only with a recorded spending approval; heartbeats, time limits, retries, a lost slot; no fight twice; a retired profile refused; a dry run with a made-up clock that starts nothing. `agents/orchestrator/run_job.py`: checks that the job is the queue's, authorized, of this commit and this ROM, takes the locks, starts the existing tool unchanged, writes the job's record. `agents/orchestrator/WORKER.md`: the one brief for a pool machine.
+
+## Accepted when
+- The dry run's tests: priorities, tests never starve, the filler class and its two slots, no simulator job without approval, a lost slot, a timeout, a retry and the second failure, no fight twice, a retired profile refused.
+- `run_job.py` refuses a job that is not in the queue, not authorized, of another commit or another ROM, and runs a made-up job to its record.
+- The scheduler starts nothing by itself, and the documents say so.
+
+## Paths
+`agents/orchestrator/scheduler.py`, `agents/orchestrator/run_job.py`, `agents/orchestrator/WORKER.md`, `agents/orchestrator/tests/`, `docs/WORKFLOWS.md`, `docs/ARCHITECTURE.md`, `agents/README.md`
+
+## Log

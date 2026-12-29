@@ -2,6 +2,22 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
+## Open (11)
+
+| Ticket | Team | Title | Seen | Size | Owner |
+|---|---|---|---|---|---|
+| [DOC-006](DOC-006-the-five-lever-families-and-the-rule-on.md) | docs | The five lever families and the rule on who starts agents, the same in every document | 1 | small |  |
+| [TLS-097](TLS-097-worktree-sh-refuses-a-rom-that-still-hol.md) | tools | worktree.sh refuses a ROM that still holds a deleted source | 1 | small |  |
+| [TLS-098](TLS-098-a-refused-run-folder-has-a-time-limit-an.md) | tools | A refused run folder has a time limit and a failure state; no job retries without end | 1 | normal |  |
+| [TLS-099](TLS-099-fleet-sh-play-starts-players-only-for-a.md) | tools | fleet.sh play starts players only for a validated, authorized job | 1 | normal |  |
+| [TLS-100](TLS-100-one-settings-file-for-today-s-seats-the.md) | tools | One settings file for today's seats, the proposed seats kept apart | 1 | normal |  |
+| [TLS-101](TLS-101-tickets-the-new-fields-and-states-legal.md) | tools | Tickets: the new fields and states, legal moves, an open folder, proposals filed by one script | 1 | hard |  |
+| [TLS-102](TLS-102-the-pool-s-settings-the-locks-and-no-reb.md) | tools | The pool's settings, the locks, and no rebuild beside a live emulator | 1 | normal |  |
+| [TLS-103](TLS-103-the-queue-with-its-dry-run-and-the-one-w.md) | tools | The queue with its dry run, and the one way a machine runs a job | 1 | hard |  |
+| [TLS-104](TLS-104-which-checks-a-change-needs-run-before-a.md) | tools | Which checks a change needs, run before a push, with a record per check | 1 | hard |  |
+| [TLS-105](TLS-105-one-folder-per-round-with-a-manifest-pro.md) | tools | One folder per round with a manifest, proven on round 4 | 1 | hard |  |
+| [TLS-106](TLS-106-the-balanced-draw-of-players-and-a-diges.md) | tools | The balanced draw of players, and a digest of interview answers proven on round 4 | 1 | normal |  |
+
 ## Done (243)
 
 | Ticket | Team | Title | Seen | Size | Owner |

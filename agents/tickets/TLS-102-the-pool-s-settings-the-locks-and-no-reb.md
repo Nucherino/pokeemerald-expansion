@@ -1,0 +1,29 @@
+---
+id: TLS-102
+team: tools
+title: The pool's settings, the locks, and no rebuild beside a live emulator
+status: open
+needs_owner: no
+size: normal
+seen: 1
+found_by: the owner
+evidence: the owner's instructions after the phase 1 report (Dec 29); agents/results/architecture-audit.md, sections 11, 13, 15
+tokens: 0
+---
+
+## What
+The audit's step 3.2: nothing says how many emulators a machine may run, which jobs exclude each other, or how long a job may take; a rebuild beside a running emulator is only forbidden by a rule (T2, T16).
+
+## Proposed change
+`agents/config/resources.yaml`: 18 slots, cores, emulators per job kind, exclusions, time limits, retries, priorities, at most two slots for approved idle simulator work, the spending marks (empty until the owner names them), the profiles a job may not use. `agents/orchestrator/locks.py`: locks in one folder per machine outside the checkouts (a checkout's build, a run-name group, a count of emulators against the cores), each with a time limit and a named failure. A small commented guard in `app/Makefile`: the ROM is not rebuilt while an emulator of this checkout is alive.
+
+## Accepted when
+- Two jobs of one group: the second waits and fails with the named state at its limit. A fourth emulator job on a four-core machine waits. A lock whose holder died is taken over, and said so.
+- `make` beside a live emulator of the checkout is refused with one line; without one it builds as before (the ROM's sha1 unchanged).
+- `locks.py status` says what holds what.
+- Tests without an emulator.
+
+## Paths
+`agents/config/resources.yaml`, `agents/orchestrator/locks.py`, `agents/orchestrator/tests/`, `app/Makefile`, `tests/tools_check.py`, `docs/WORKFLOWS.md`, `docs/ARCHITECTURE.md`
+
+## Log
