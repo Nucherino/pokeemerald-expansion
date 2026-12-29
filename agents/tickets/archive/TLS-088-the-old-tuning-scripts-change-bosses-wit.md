@@ -2,13 +2,13 @@
 id: TLS-088
 team: tools
 title: The old tuning scripts change bosses with no question asked: they write only with an explicit yes
-status: approved
+status: done
 needs_owner: no
 size: normal
 seen: 1
 found_by: orchestrator, Dec 29 (audit K2)
 evidence: agents/results/architecture-audit.md, K2
-tokens: 0
+tokens: 346436
 ---
 
 ## What
@@ -37,3 +37,6 @@ documents could change the game by running one line.
 
 
 ## Log
+- coder, Dec 29: cause: the six tuning scripts from before the 27 bands wrote boss data as soon as they were run. Changed: the four Python scripts write only with `--owner-yes` (the shared part is `agents/sim/owner_yes.py`; without it they say what they would write, write nothing and end with 2); `tune_loop.sh` and `overnight.sh` start nothing without `OWNER_YES=1` and pass the switch on; new test `agents/sim/calibration/tests/test_tuning_guard.py`; `agents/sim/README.md` and `docs/WORKFLOWS.md` say so. With the switch each script gave the same output and files as before (old against new on scratch copies).
+- reviewer (an agent that did not build it), Dec 29: accepted. The new test fails without the change (12 failures). One weakness found: the test's with-the-switch half read the live boss data and would fail after an approved balance change. A second coder made it read made-up data; it fails when the guard is broken on purpose.
+- orchestrator, Dec 29: read the change; on the built checkout the folder's 46 tests pass, each Python script without the switch ends with 2 and leaves `git status` clean, both shell scripts refuse. Not run: the two shell loops with `OWNER_YES=1` (they simulate and rebuild; the reviewer ran them against stand-ins). `agents/teams/balance.md` still names the scripts without the switch: it is rewritten in the plan's step 2.3. Tokens: a third of the 1,039,308 that the three tickets of this batch used together (eight agents; not recorded per agent).

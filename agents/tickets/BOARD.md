@@ -2,15 +2,14 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Approved (3)
+## Approved (2)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [DOC-003](DOC-003-nine-places-where-a-document-or-comment.md) | docs | Nine places where a document or comment no longer says what the code does | 1 | normal |  |
-| [TLS-088](TLS-088-the-old-tuning-scripts-change-bosses-wit.md) | tools | The old tuning scripts change bosses with no question asked: they write only with an explicit yes | 1 | normal |  |
 | [TLS-089](TLS-089-checks-that-end-with-success-on-a-fault.md) | tools | Checks that end with success on a fault; --bosses swallows type names; worktree.sh copies a stale build | 1 | normal |  |
 
-## Done (231)
+## Done (232)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -228,6 +227,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-085](archive/TLS-085-go-says-no-way-from-jagged-pass-to-the-m.md) | tools | go says 'No way' from Jagged Pass to the Magma Hideout (21 games of round 4) | 1 | normal |  |
 | [TLS-086](archive/TLS-086-check-play-fails-on-dev-with-all-of-dec.md) | tools | check_play fails on dev with all of Dec 28's tool fixes together: three runs, three failures, each after a loaded state | 1 | hard |  |
 | [TLS-087](archive/TLS-087-story-check-the-credits-step-fails-by-ch.md) | tools | Story check: the credits step fails by chance when the game's clock passes midnight | 1 | small |  |
+| [TLS-088](archive/TLS-088-the-old-tuning-scripts-change-bosses-wit.md) | tools | The old tuning scripts change bosses with no question asked: they write only with an explicit yes | 1 | normal |  |
 | [TXT-002](archive/TXT-002-27-kinds-in-one-place-25-kinds-in-anothe.md) | text | "27 kinds" in one place, "25 kinds" in another | 1 | small |  |
 | [TXT-013](archive/TXT-013-next-step-does-not-say-what-to-do-inside.md) | text | Next Step does not say what to do inside the Magma Hideout | 1 | small |  |
 | [TXT-026](archive/TXT-026-the-one-that-beat-you-a-lost-boss-fight.md) | text | The one that beat you: a lost boss fight leaves nothing behind on the next try | 1 | normal | **yes** |

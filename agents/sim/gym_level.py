@@ -1,5 +1,7 @@
 """Move each Gym's whole team (its own Pokémon and its swap pairs) a level or two toward its target win rate:
-python3 agents/sim/gym_level.py CSV [CSV...]   (user, Dec 16: "Raise team, pin player")
+python3 agents/sim/gym_level.py CSV [CSV...] [--owner-yes]   (user, Dec 16: "Raise team, pin player")
+It writes only with --owner-yes, after the owner's yes (agents/sim/owner_yes.py). It is from before the 27 bands: the
+method in use is agents/sim/calibration/.
 
 Reads the all-type average at level as agents/sim/bands.py does (later files replace earlier cells). A Gym more than
 10 points from its target moves by (win rate - target) / 7 levels, 2 a round at most, and stays within 4 levels over
@@ -14,6 +16,9 @@ import re
 import sys
 from collections import defaultdict
 
+import owner_yes
+
+yes = owner_yes.given()
 TARGETS = {"ROXANNE_1": 75, "BRAWLY_1": 72, "WATTSON_1": 70, "FLANNERY_1": 67, "NORMAN_1": 65, "WINONA_1": 63,
            "TATE_AND_LIZA_1": 61, "JUAN_1": 59}  # as in agents/sim/bands.py
 TOLERANCE, PER_LEVEL, STEP, OVER, UNDER = 10, 7, 2, 4, 3  # user, Dec 17: within 10 of the target is good
@@ -59,5 +64,6 @@ for boss, target in TARGETS.items():
         parts = [parts[0]] + [re.sub(r"^Level: (\d+)", lambda m: f"Level: {int(m.group(1)) + move}", part, flags=re.M)
                               if not half or i % 2 else part for i, part in enumerate(parts[1:])]
         party = party[:block.start()] + "\n\n".join(parts) + party[block.end():]
-open(party_path, "w").write(party)
-json.dump(last, open(LAST, "w"))
+owner_yes.save(party_path, party, yes)
+owner_yes.save(LAST, json.dumps(last), yes)
+owner_yes.done(yes)

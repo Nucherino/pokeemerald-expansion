@@ -1,7 +1,10 @@
 """Hold every type at 65% or more against every Gym, Elite Four member and the Champion, and at 60% or more
 against the rival and Wally (user, Dec 19).
 
-    python3 agents/sim/floor.py CSV [CSV...] [--out NEXT.csv]
+    python3 agents/sim/floor.py CSV [CSV...] [--out NEXT.csv] [--owner-yes]
+
+It writes only with --owner-yes, after the owner's yes (agents/sim/owner_yes.py). It is from before the 27 bands: the
+method in use is agents/sim/calibration/.
 
 Reads sim results (later files replace earlier ones cell by cell: list the newest reading of a cell last). For
 every type x boss under FLOOR the boss's level shift against that type goes down by (AIM - win rate) / slope
@@ -16,6 +19,8 @@ import math
 import re
 import sys
 from collections import defaultdict
+
+import owner_yes
 
 AIM = 5  # aim this far past the floor: at 180 battles one standard error is 3.5 points
 GYMS = ["ROXANNE_1", "BRAWLY_1", "WATTSON_1", "FLANNERY_1", "NORMAN_1", "WINONA_1", "TATE_AND_LIZA_1", "JUAN_1"]
@@ -47,6 +52,7 @@ def cells(paths: list) -> dict:
 
 
 def main() -> None:
+    yes = owner_yes.given()
     args = [a for a in sys.argv[1:] if a != "--out"]
     out = "agents/results/floor.csv"
     if "--out" in sys.argv:
@@ -54,8 +60,9 @@ def main() -> None:
         args.remove(out)
     rates = cells(args)
     again, stuck = defaultdict(list), []
+    texts = {}  # two tables share a file: the second is worked into what the first left
     for table, (source, bosses, slope, floor, lowest) in TABLES.items():
-        text = open(source).read()
+        text = texts.get(source) or open(source).read()
         start = text.index(f"// {table} SHIFTS BEGIN\n") + len(f"// {table} SHIFTS BEGIN\n")
         end = text.index(f"    // {table} SHIFTS END")
         rows = [dict((t, int(v)) for t, v in re.findall(r"\[TYPE_(\w+)\] = (-?\d+)", line)) for line in text[start:end].rstrip("\n").split("\n")]
@@ -75,8 +82,11 @@ def main() -> None:
                 print(f"{boss:16} {type_name:9} {rate:3.0f}% (n={battles})  {old:+d} > {new:+d}")
         lines = ["    {" + ", ".join(f"[TYPE_{t}] = {row[t]}" for t in TYPES if row.get(t, 0)) + "}," for row in rows]
         lines = [line.replace("{},", "{0},") for line in lines]
-        open(source, "w").write(text[:start] + "\n".join(lines) + "\n" + text[end:])
+        texts[source] = text[:start] + "\n".join(lines) + "\n" + text[end:]
     print("\n".join(stuck))
+    for source, text in texts.items():
+        owner_yes.save(source, text, yes)
+    owner_yes.done(yes)
     for boss, types in again.items():
         print(f"nice -n 10 uv run agents/sim/sim.py -j 13 -n 180 --rerun 0 --weak 0 --offsets -1 0 1 --bosses {boss} --types {' '.join(types)}"
               f" --out {out} --summary agents/results/floor-summary.csv | tail -n 1")

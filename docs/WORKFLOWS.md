@@ -162,12 +162,15 @@ move's script. The printed line and the sheet's title say from which frame the m
   `agents/results/` whose name begins `calibration_` is checked by `check.py`, while its input files are there.
 - `python3 agents/sim/bands.py CSV…` reads results against the bands from before; `uv run agents/sim/boss_teams.py FIRE` shows the
   teams the game really builds; `python3 agents/sim/check_sets.py` lists boss moves a Pokémon can't learn.
-- A tuning round: `python3 agents/sim/gym_round.py ROUND.py` applies teams and swap pairs;
-  `python3 agents/sim/gym_level.py CSV…` moves each Gym's team a level or two toward its target;
-  `python3 agents/sim/rival_shift.py CSV…` rewrites the rival's, Wally's and the League's level shifts (once per
-  simulation: a second run adds the same change again).
-- Unattended: `sh agents/sim/tune_loop.sh 3 t` (simulate, shift, rebuild, three rounds);
-  `sh agents/sim/overnight.sh` (every boss at level, about 31,000 battles, then four rounds).
+- The tuning scripts from before the 27 bands change bosses. The method in use is `agents/sim/calibration/` (above).
+  They write only with a switch, after the owner's yes; without it they write nothing (`agents/sim/README.md`,
+  "The scripts").
+- A tuning round: `python3 agents/sim/gym_round.py ROUND.py --owner-yes` applies teams and swap pairs;
+  `python3 agents/sim/gym_level.py CSV… --owner-yes` moves each Gym's team a level or two toward its target;
+  `python3 agents/sim/rival_shift.py CSV… --owner-yes` rewrites the rival's, Wally's and the League's level shifts (once
+  per simulation: a second run adds the same change again).
+- Unattended: `OWNER_YES=1 sh agents/sim/tune_loop.sh 3 t` (simulate, shift, rebuild, three rounds);
+  `OWNER_YES=1 sh agents/sim/overnight.sh` (every boss at level, about 31,000 battles, then four rounds).
 
 ## Players
 

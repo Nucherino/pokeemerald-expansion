@@ -155,11 +155,17 @@ sprites. 320 fights at 8 steps and at 1 were the same in every column but `frame
 | `bands.py CSV…` | read results against the balance bands, one table for each way the Gyms were fought |
 | `boss_teams.py TYPE` | print the teams the game really builds against a type |
 | `check_sets.py` | list boss moves their Pokémon cannot learn, and fail on a move or item in `trainers.party` the simulator has no name for |
-| `gym_round.py ROUND.py` | apply a round of new teams and swap pairs to the Gyms |
-| `gym_level.py CSV…` | move each Gym's team a level or two toward its target |
-| `rival_shift.py CSV…` | rewrite the rival's, Wally's and the League's level shifts (once per simulation) |
-| `floor.py CSV…` | raise the cells that are below the floor |
-| `tune_loop.sh`, `overnight.sh` | simulate, shift and rebuild, unattended |
+| `gym_round.py ROUND.py` | before the 27 bands: apply a round of new teams and swap pairs to the Gyms |
+| `gym_level.py CSV…` | before the 27 bands: move each Gym's team a level or two toward its target |
+| `rival_shift.py CSV…` | before the 27 bands: rewrite the rival's, Wally's and the League's level shifts (once per simulation) |
+| `floor.py CSV…` | before the 27 bands: raise the cells that are below the floor |
+| `tune_loop.sh`, `overnight.sh` | before the 27 bands: simulate, shift and rebuild, unattended |
+
+The last five rows are the tuning scripts from before the 27 bands: the method in use is `calibration/` (below). They
+change bosses, so they write only with a switch, **after the owner's yes**: `--owner-yes` for the four Python scripts,
+`OWNER_YES=1` for the two shell scripts. Without it a Python script says what it would write, writes nothing and ends
+with exit code 2, and a shell script starts nothing. The test of this, without a ROM or an emulator:
+`python3 -m unittest discover -s agents/sim/calibration/tests -p test_tuning_guard.py`.
 
 Never while the ROM is being rebuilt. The targets are in `docs/DESIGN.md`, "Win targets"; the commands in
 `docs/WORKFLOWS.md`, "Balance".

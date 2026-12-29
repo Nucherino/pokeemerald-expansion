@@ -1,5 +1,8 @@
 """Set the rival's, Wally's and the League's level shifts from sim results: python3 agents/sim/rival_shift.py CSV [CSV...]
 
+It writes only with --owner-yes, after the owner's yes (agents/sim/owner_yes.py). It is from before the 27 bands: the
+method in use is agents/sim/calibration/.
+
 The CSVs must come from the shifts now in the source (app/src/monotype/data/rivals.h, and data/bosses.h for the League),
 so run it once per sim. For every type x fight further from its target than the fight's tolerance, the shift moves
 by (win rate - target) / points-per-level, a few levels a round at most, and the tables are rewritten. One rule for all
@@ -7,11 +10,15 @@ by (win rate - target) / points-per-level, a few levels a round at most, and the
 stops beside an evolution-level cliff instead of bouncing across it. Rebuild and sim again afterwards.
 """
 import csv
+import io
 import os
 import re
 import sys
 from collections import defaultdict
 
+import owner_yes
+
+yes = owner_yes.given()
 SOURCES = {"RIVAL": "app/src/monotype/data/rivals.h", "WALLY": "app/src/monotype/data/rivals.h",
            "LEAGUE": "app/src/monotype/data/bosses.h"}
 # Fight -> (table, row, target win rate, win-rate points one level is worth, how far under and over the target a
@@ -89,5 +96,8 @@ for table, rows in shifts.items():
     texts[SOURCES[table]] = re.sub(rf"(// {table} SHIFTS BEGIN\n).*?\s*(// {table} SHIFTS END)",
                                    lambda m: m[1] + "\n".join(lines) + "\n    " + m[2], texts[SOURCES[table]], flags=re.S)
 for path, text in texts.items():
-    open(path, "w").write(text)
-csv.writer(open(HISTORY, "w", newline="")).writerows((*cell, shift, f"{rate:.0f}") for cell, rounds in seen.items() for shift, rate in rounds.items())
+    owner_yes.save(path, text, yes)
+history = io.StringIO()
+csv.writer(history).writerows((*cell, shift, f"{rate:.0f}") for cell, rounds in seen.items() for shift, rate in rounds.items())
+owner_yes.save(HISTORY, history.getvalue(), yes, newline="")
+owner_yes.done(yes)
