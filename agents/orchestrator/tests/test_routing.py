@@ -15,6 +15,7 @@ ones found by reading the scripts: the list is not proven complete, and a new on
 import ast
 import functools
 import itertools
+import posixpath
 import re
 import subprocess
 import sys
@@ -226,14 +227,38 @@ def settings_check_reads(files: list[str] = FILES) -> set[str]:
             or any(re.search(read, name) for read in (check_config.SECOND, check_config.ROLE_FILE, check_config.HEADS))}
 
 
+# The guards as they were at 824bdf6b (before TLS-215): no tracked file asks for fewer guards than under these. A change
+# that means to take a file from a guard changes this copy too and says why.
+GUARD_FLOOR = r'''
+guards:
+  - name: gate
+    paths: [agents/orchestrator/pre_push.py, agents/orchestrator/conf.py, agents/orchestrator/locks.py, ".githooks/**", agents/config/test-routing.yaml]
+  - name: gate-inputs
+    paths: [GNUmakefile, makefile, Makefile, app/GNUmakefile, app/makefile, app/Makefile, agents/config/resources.yaml, "app/*.mk", "app/libagbsyscall/**/GNUmakefile", "app/libagbsyscall/**/makefile", "app/libagbsyscall/**/Makefile", "app/tools/**/GNUmakefile", "app/tools/**/makefile", "app/tools/**/Makefile"]
+  - name: approvals
+    paths: [agents/orchestrator/job_auth.py, agents/orchestrator/scheduler.py, agents/orchestrator/run_job.py, agents/config/resources.yaml, agents/orchestrator/authorized_jobs.json, .claude/settings.json, agents/players/fleet.sh, agents/players/batch.sh, agents/players/playthrough.py, agents/players/interview.py]
+  - name: check-scripts
+    paths: [tests/docs_check.py, tests/evidence_check.py, tests/tools_check.py, agents/tickets/ticket.py, agents/orchestrator/check_config.py, agents/sim/check_sets.py, agents/sim/calibration/check.py, app/dev_scripts/monotype_rich_palettes.py, tests/play/smoke.py, tests/play/check_server.py, tests/play/check_play.py, tests/play/check_harness.py, tests/play/check_double_ko.py, tests/play/story_check.py]
+  - name: test-folders
+    paths: ["agents/orchestrator/tests/**", "agents/sim/tests/**", "agents/sim/calibration/tests/**"]
+  - name: unit-tests
+    paths: ["tests/unit/**"]
+'''
+
+
 def needs(path: str, table: dict = TABLE) -> set[str]:
     return set(pre_push.needed([path], table)[0])
 
 
+def guarded_files(paths: list[str], table: dict = TABLE) -> dict[str, set[str]]:
+    """Each guard with those of `paths` it covers, as the gate asks for a push that changes them (git's listing is given)."""
+    with mock.patch.object(pre_push, "file_names", return_value=paths):
+        return {name: set(covered) for name, (covered, _) in pre_push.guarded("HEAD", "HEAD", table, table).items()}
+
+
 def guards(path: str) -> set[str]:
-    """The guards a push that changes this path alone needs a word for, as the gate asks (git's listing is given)."""
-    with mock.patch.object(pre_push, "file_names", return_value=[path]):
-        return set(pre_push.guarded("HEAD", "HEAD", TABLE, TABLE))
+    """The guards a push that changes this path alone needs a word for."""
+    return set(guarded_files([path]))
 
 
 def imports(file: str) -> set[str]:
@@ -303,6 +328,53 @@ def build_make_files() -> dict[str, set[str]]:
     run = {next((f"app/{folder}/{name}" for name in MAKE_NAMES if f"app/{folder}/{name}" in FILES), f"app/{folder}/Makefile")
            for folder in folders}
     return {"include": included, "-f": {f"app/{word}" for word in after("-f")}, "-C": run}
+
+
+SCRIPT_ENDINGS = (".py", ".sh", ".bash", ".pl", ".rb", ".js")
+MAKE_WORD = r"(?:\$[({][\w.-]+[)}]|[\w./+-])+"  # a path as a make file writes it, with its variables
+
+
+def build_scripts(makes: dict[str, str], files: list[str]) -> tuple[set[str], list[str]]:
+    """The scripts that these make files ({path: text}) name, in a recipe, a $(shell ...) or a variable, each taken from
+    the folder of its make file; and what cannot be followed: a word that ends like a script and is no file of `files`,
+    and a line that starts Python with no script found on it. A script has such an ending or starts with `#!`. A variable
+    is read from every make file of the folder, with each one-word value it is given in any of them."""
+    tracked = set(files)
+    lines = [(str(PurePosixPath(name).parent), re.sub(r"(^|\s)#.*", "", line))
+             for name, text in makes.items() for line in text.replace("\\\n", " ").splitlines()]
+    values: dict[tuple[str, str], set[str]] = {}
+    for folder, line in lines:
+        if match := re.match(rf"[ \t]*(?:(?:override|export)[ \t]+)*([\w.-]+)[ \t]*[:+?]*=[ \t]*({MAKE_WORD})[ \t]*$", line):
+            values.setdefault((folder, match[1]), set()).add(match[2])
+
+    def spelled(folder: str, word: str, depth: int = 0) -> set[str]:
+        for match in re.finditer(r"\$[({]([\w.-]+)[)}]", word):
+            if depth < 8 and (folder, match[1]) in values:
+                return set().union(*(spelled(folder, word[:match.start()] + value + word[match.end():], depth + 1)
+                                     for value in values[folder, match[1]]))
+        return {word}
+
+    def is_script(name: str) -> bool:
+        if name.endswith(SCRIPT_ENDINGS):
+            return True
+        if name not in tracked or not (REPO / name).is_file():
+            return False
+        with (REPO / name).open("rb") as file:
+            return file.read(2) == b"#!"
+
+    scripts, lost = set(), []
+    for folder, line in lines:
+        found = set()
+        for word in re.findall(MAKE_WORD, line):
+            for path in spelled(folder, word):
+                name = posixpath.normpath(posixpath.join(folder, path))
+                if is_script(name):
+                    found.add(name)
+        scripts |= found & tracked
+        lost += [f"{folder}: {name}" for name in sorted(found - tracked)]
+        if not found and re.search(r"(?<![\w./-])python[0-9.]*(?![\w/-])", line):
+            lost.append(f"{folder}: {line.strip()}")
+    return scripts, lost
 
 
 class Routing(unittest.TestCase):
@@ -459,6 +531,62 @@ class Routing(unittest.TestCase):
             with self.subTest(beside=path):
                 self.assertIn(path, FILES)
                 self.assertNotIn("gate-inputs", guards(path))
+
+    def test_every_script_the_build_runs_is_under_a_guard(self) -> None:
+        makes = {name: (REPO / name).read_text(encoding="utf-8") for name in FILES
+                 if (name.endswith(".mk") or PurePosixPath(name).name in MAKE_NAMES) and "gate-inputs" in guards(name)}
+        scripts, lost = build_scripts(makes, FILES)
+        self.assertEqual(lost, [], "a make file of the build runs what this test cannot find")
+        # one for each way a script is named today, so that a reading that finds less cannot pass
+        for name in ("app/check_history.sh", "agents/orchestrator/locks.py", "app/dev_scripts/monotype_rich_palettes.py",
+                     "app/tools/learnset_helpers/make_teachables.py", "app/tools/misc/make_scr_cmd_constants.py"):
+            self.assertIn(name, scripts)
+        todo = list(scripts)
+        while todo:  # and each module a script imports from its own folder, which is run with it
+            name = todo.pop()
+            if name in PYTHON:
+                beside = {module for module in imports(name) if module.startswith(f"{PurePosixPath(name).parent}/")}
+                todo += beside - scripts
+                scripts |= beside
+        for name in sorted(scripts):
+            with self.subTest(script=name):
+                self.assertTrue(guards(name), "the build runs it and it is under no guard")
+        # a line added later is found, and no guard holds its script until the table names it (none of these exists)
+        later = {"app/Makefile": "TOOLS_DIR := tools\nNEW_DIR := $(TOOLS_DIR)/newtool\n",
+                 "app/x.mk": "x.h: x.json\n\tpython3 $(NEW_DIR)/gen.py  # not old.py\n\t@$(SHELL) ./new.sh\n"
+                             "Y := $(shell python3 -m gen)\n\tpython3 $(NO_DIR)/lost.py\n"}
+        found, lost = build_scripts(later, ["app/tools/newtool/gen.py", "app/new.sh"])
+        self.assertEqual(found, {"app/tools/newtool/gen.py", "app/new.sh"})
+        self.assertEqual(lost, ["app: Y := $(shell python3 -m gen)", "app: app/$(NO_DIR)/lost.py"])
+        self.assertEqual(guarded_files(sorted(found)), {})
+
+    def test_a_module_beside_a_build_script_is_guarded_and_a_script_run_by_hand_is_not(self) -> None:
+        for path in ("app/tools/learnset_helpers/x.py", "app/tools/mining_minigame/x/y.py", "app/tools/misc/re.py",
+                     "app/tools/wild_encounters/json.py"):  # none of these exists
+            with self.subTest(path=path):
+                self.assertIn("gate-inputs", guards(path))
+        for path in ("app/tools/find_func/find_func.py", "app/tools/wav2agb/test_fast_compress.sh", "app/dev_scripts/make_bps.py",
+                     "app/tools/learnset_helpers/porymoves_files/sv.json"):
+            with self.subTest(beside=path):
+                self.assertIn(path, FILES)
+                self.assertNotIn("gate-inputs", guards(path))
+
+    # The owner, Dec 30: the guard names the scripts the build runs, not the list of music. The build makes rules of that
+    # list, but it changes whenever a song is added, and ordinary game work asks no second party's word. The limit is
+    # written where the guard is described: in its `why`, which the gate prints and the reference page shows.
+    def test_the_list_of_music_is_under_no_guard_and_the_guard_says_so(self) -> None:
+        music = "app/sound/songs/midi/midi.cfg"
+        self.assertIn(music, FILES)
+        self.assertEqual(guards(music), set())
+        self.assertIn(music, next(guard["why"] for guard in TABLE["guards"] if guard["name"] == "gate-inputs"))
+
+    def test_no_file_asks_for_fewer_guards_than_before(self) -> None:
+        before = guarded_files(FILES, dict(TABLE, guards=[dict(guard, why="before") for guard in conf.loads(GUARD_FLOOR, "GUARD_FLOOR")["guards"]]))
+        now = guarded_files(FILES)
+        for guard, files in before.items():
+            with self.subTest(guard=guard):
+                self.assertEqual(sorted(files - now.get(guard, set()))[:10], [], "no longer guarded")
+        self.assertIn("app/check_history.sh", now["gate-inputs"] - before["gate-inputs"])  # the copy is of the table before
 
     def test_each_file_a_checks_script_imports_asks_for_that_check(self) -> None:
         missing = []

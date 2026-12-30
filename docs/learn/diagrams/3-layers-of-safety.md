@@ -61,11 +61,11 @@ change, so that nobody excuses their own work. It is the owner, the reviewer (an
 did not build) or QA (quality assurance: another one, which checks merged work once more).
 
 The gate asks one more thing when a push changes a **guarded** file (the gate's own files, the scripts and test
-folders of the checks, the files that say how the game is built and what each job may use, the files that decide
-whether a job that costs money may start, and the scripts that start the AI programs such a job pays for): a
-second party's recorded word for those files, which the picture calls "vouched for".
-Without it the push is refused, also when every check passed. When this page was written (Dec 30) the guards were
-on a working branch and not yet on `dev`.
+folders of the checks, the files that say what each job may use, the files that say how the game is built and the
+scripts these run, the files that decide whether a job that costs money may start, and the scripts that start the
+AI programs such a job pays for): a second party's recorded word for those files, which the picture calls "vouched
+for". Without it the push is refused, also when every check passed. When this page was written (Dec 30) the guards
+were on a working branch and not yet on `dev`.
 
 The gate also refuses a push that is not a **fast-forward** (one that only adds commits on top). It judges pushes
 to `dev` and `master` only. The hook lives on the machine that pushes, and each **clone** (a copy of the repository

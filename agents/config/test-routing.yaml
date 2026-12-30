@@ -164,7 +164,19 @@ guards:
       - "app/tools/**/GNUmakefile"
       - "app/tools/**/makefile"
       - "app/tools/**/Makefile"
-    why: "what the gate and the build run from: the locks of each kind of job, and the Makefiles behind build and unit-tests"
+      # The scripts the build runs (TLS-215, the owner's choice of Dec 30: the scripts, not the list of music): each
+      # Python and shell script of the repository that a make file above runs, in a recipe or a $(shell ...). Two stand
+      # under other guards: agents/orchestrator/locks.py under `gate`, app/dev_scripts/monotype_rich_palettes.py under
+      # `check-scripts`. A tool's folder is taken for all its Python: a module put beside a script is run with it.
+      # The limit: what the build reads is not under it. app/sound/songs/midi/midi.cfg becomes make rules, but it
+      # changes whenever a song is added, and a guard would ask a second party's word for ordinary game work. Nor are
+      # the sources of the tools the build compiles and runs, or the ready-made programs in app/tools/mgba/.
+      - app/check_history.sh
+      - "app/tools/learnset_helpers/**/*.py"
+      - "app/tools/mining_minigame/**/*.py"
+      - "app/tools/misc/**/*.py"
+      - "app/tools/wild_encounters/**/*.py"
+    why: "what the gate and the build run from: the locks of each kind of job, the Makefiles behind build and unit-tests and the scripts they run; not the sources of the tools they compile, nor the data they read, such as the list of music (app/sound/songs/midi/midi.cfg), which changes with every new song"
   - name: approvals
     paths:
       - agents/orchestrator/job_auth.py
