@@ -10,6 +10,8 @@ A held state also moves back to the state in its `resume` field, and to `rejecte
 
 Once a ticket's Log holds a verdict line, a move to `review` or `complete` names a commit (`--commit`) and is refused unless the newest verdict of the reviewer, and for `complete` also that of `qa-release` where there is one, is `accept` or `ready` for that commit, or for one with the same files under the ticket's paths; a verdict logged before `set ID paths` was last run counts only for the commit it names. A move to `complete` is also refused unless the newest verdict of `qa-release` is `ready`, except for a ticket whose paths are all documents or records: a file ending `.md`, or anything under `docs/`, `agents/results/` or `agents/tickets/proposals/`. Nothing in a `.claude/` folder is either, whatever its ending or letter case, and nor is a pattern that stops inside that name.
 
+A move to `complete` that asks for QA's `ready` is also refused where the QA seat (`qa-release`, with or without a number) is the ticket's builder or reviewer, or was its builder as a line of its Log says.
+
 | State | Kind | May move to | A move to it needs `--why` |
 | --- | --- | --- | --- |
 | `discovered` | step 1 | `analyzed`, `rejected`, `blocked`, `deferred` | yes |
@@ -27,6 +29,8 @@ Once a ticket's Log holds a verdict line, a move to `review` or `complete` names
 ## Fields
 
 Under a recorded yes of the owner, `set` refuses `title` and `tests`, and takes `paths` only where every entry of the new list is an entry of the old one and the list is not empty; `unyes ID --why TEXT` takes the yes back.
+
+`set` refuses the QA seat's name, with or without a number, as `assignee` or `reviewer`, and `check` names a ticket that is not closed and has that seat there, or had it as builder. The tool knows names, not agents: it cannot prove that QA was a third agent.
 
 | Field | Changed with `ticket.py set` |
 | --- | --- |

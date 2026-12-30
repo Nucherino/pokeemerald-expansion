@@ -1243,6 +1243,88 @@ class ClosingAsksForQa(History):
                 self.assertFalse(self.t.documents_only(paths))
 
 
+class TheQaSeat(History):
+    """TLS-217, the owner's choice of Dec 30, 2026: a ticket's builder or reviewer may not be the QA seat."""
+    SEATS = ("qa-release", "qa-release-3", "qa-release2", "QA-release", " qa-release ", "Qa Release 12", "qa_release.2", "the qa-release")
+    OTHERS = ("qa-release-notes", "qa-releaser", "qa-release-2-notes", "coder-qa-release", "qa", "release-2")
+
+    def past_the_tool(self, ticket_id: str, **fields: str) -> None:
+        path, t = self.t.find(ticket_id)
+        self.t.write(path, {**t, **fields}, self.t.body_of(path))
+
+    def named_builder(self, ticket_id: str, name: str) -> None:
+        """The Log line `set ID assignee NAME` wrote before the seat's name was refused."""
+        path, t = self.t.find(ticket_id)
+        line = f"- 2026-12-29, the orchestrator: assignee set to '{name}' (it was '-')."
+        self.t.write(path, t, self.t.add_to(self.t.body_of(path), "Log", line))
+
+    def in_review(self, title: str, paths: str = "agents/x.py") -> str:
+        one = self.reviewed(paths, title)
+        self.t.move(one, "review")
+        return one
+
+    def accepted_and_ready(self, ticket_id: str, commit: str, reviewer: str = "code-reviewer") -> tuple[str, ...]:
+        """Both verdicts a ticket of code closes on, and the move."""
+        self.verdict(ticket_id, "accept", commit, by=reviewer)
+        self.verdict(ticket_id, "ready", commit, by="qa-release")
+        return ("move", ticket_id, "complete", "--why", "done", "--commit", commit)
+
+    def test_set_refuses_the_seats_name_and_takes_one_that_only_begins_alike(self) -> None:
+        one = self.new()
+        for field in ("assignee", "reviewer"):
+            for name in self.SEATS:
+                with self.subTest(field=field, name=name):
+                    self.refuses(f"{name.strip()} is the QA seat's name: .*never its builder or reviewer \\(the tool knows names, not agents\\)",
+                                 "set", one, field, name)
+        for field in ("assignee", "reviewer"):
+            other = self.new(f"As {field}")  # one of its own: a name that was its builder is refused as its reviewer
+            for name in self.OTHERS:
+                with self.subTest(field=field, name=name):
+                    self.assertEqual(self.command("set", other, field, name)[::2], (0, ""))
+                    self.assertEqual(self.get(other)[field], name)
+
+    def test_a_ticket_with_the_seat_as_reviewer_or_builder_does_not_close_on_a_ready(self) -> None:
+        commit = self.commit(**{"agents/x.py": "one"})
+        reviewer = self.in_review("The reviewer")
+        self.past_the_tool(reviewer, reviewer="qa-release")
+        self.refuses(f"{reviewer}: qa-release is the QA seat and its reviewer, so the ticket does not close on QA's word "
+                     f"\\(name another reviewer: `set {reviewer} reviewer NAME`\\)$", *self.accepted_and_ready(reviewer, commit, "qa-release"))
+        self.assertEqual(self.command("set", reviewer, "reviewer", "code-reviewer-2")[::2], (0, ""))  # the way the line names
+        self.assertEqual(self.command(*self.accepted_and_ready(reviewer, commit, "code-reviewer-2"))[0], 0)
+        builder = self.in_review("The builder")
+        self.past_the_tool(builder, assignee="qa-release-2")
+        self.refuses(f"qa-release-2 is the QA seat and its builder, .*`move {builder} rejected --why ...`",
+                     *self.accepted_and_ready(builder, commit))
+        earlier = self.in_review("An earlier builder")
+        self.named_builder(earlier, "qa-release")
+        self.past_the_tool(earlier, assignee="coder-2")
+        self.refuses("qa-release is the QA seat and a builder of it at some time \\(its Log says so\\)",
+                     *self.accepted_and_ready(earlier, commit))
+        self.assertEqual(self.command("move", earlier, "rejected", "--why", "filed anew")[0], 0)
+        document = self.in_review("A document", "docs/")  # QA's word is not asked: it closes on the reviewer's, as before
+        self.past_the_tool(document, reviewer="qa-release")
+        self.assertEqual(self.command("move", document, "complete", "--why", "done")[0], 0)
+
+    def test_check_names_an_open_ticket_with_the_seat_and_not_a_closed_one(self) -> None:
+        self.commit("start")
+        closed, reviewer, earlier = (self.new(title) for title in ("Closed", "The reviewer", "An earlier builder"))
+        for one in (closed, reviewer):
+            self.past_the_tool(one, reviewer="qa-release")
+        self.named_builder(closed, "qa-release-2")
+        self.named_builder(earlier, "qa-release-3")
+        self.t.move(closed, "rejected", why="not wanted")
+        self.assertEqual(self.command("board")[0], 0)
+        why = "that seat is never a ticket's builder or reviewer"
+        faults = [f"{self.t.find(reviewer)[0].name}: qa-release is the QA seat and its reviewer: {why}",
+                  f"{self.t.find(earlier)[0].name}: qa-release-3 is the QA seat and a builder of it at some time (its Log says so): {why}"]
+        code, said, _ = self.command("check", "--base", "HEAD")
+        self.assertEqual((code, said.splitlines()), (1, [*faults, "3 tickets, 2 faults"]))
+        # A closed one is judged once it is opened again, and opening it is not refused: it was not before.
+        self.assertEqual(self.command("move", closed, "discovered", "--why", "again")[0], 0)
+        self.assertEqual(self.command("check", "--base", "HEAD")[1].splitlines()[-1], "3 tickets, 3 faults")
+        self.assertEqual(self.command("set", earlier, "assignee", "coder-1")[0], 0)  # nor is another builder
+
+
 class ChangedSinceClosed(History):
     def closed(self, title: str, paths: str) -> str:
         one = self.new(title)

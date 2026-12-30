@@ -17,7 +17,9 @@
     python3 agents/tickets/ticket.py board                 (check, then BOARD.md and CLOSED.md again)
 
 README.md in this folder says what the fields and states mean, which moves are legal and what each one needs. A move
-to complete asks for QA's verdict `ready` unless every path of the ticket is a document or a record.
+to complete asks for QA's verdict `ready` unless every path of the ticket is a document or a record. The QA seat
+(`qa-release`, with or without a number) is never a ticket's builder or reviewer. This tool knows names, not agents:
+it cannot prove that QA was a third agent, which the orchestrator's records do.
 
 Only the orchestrator runs the words that write, and only in the main checkout: this tool gives out the numbers. It
 refuses to write in a linked worktree and holds a lock while it writes. It cannot see a second clone of the
@@ -269,6 +271,19 @@ def person(name: str) -> str:
 def earlier_builders(body: str) -> list[str]:
     """Everyone the ticket's Log names as its builder at some time."""
     return re.findall(rf"^- \d{{4}}-\d{{2}}-\d{{2}}, [^:\n]+: {BUILDER}$", section(body, "Log"), re.M)
+
+
+def qa_seat(name: str) -> bool:
+    """Is it the QA seat's name, alone or with a number after it, however it is written (`person`)?"""
+    return bool(re.fullmatch(person(QA) + r"[0-9]*", person(name)))
+
+
+def seated_qa(t: dict, body: str) -> tuple[str, str] | None:
+    """(name, what it is to the ticket) where the QA seat is its builder or reviewer, or was its builder as the Log
+    says. The owner's choice of Dec 30, 2026 (TLS-217): who built or reviewed a change does not give QA's word on it."""
+    seats = [(t["assignee"], "its builder"), *((name, "a builder of it at some time (its Log says so)") for name in earlier_builders(body)),
+             (t["reviewer"], "its reviewer")]
+    return next(((name, role) for name, role in seats if qa_seat(name)), None)
 
 
 def git(*words: str) -> subprocess.CompletedProcess:
@@ -580,6 +595,9 @@ def set_field(ticket_id: str, field: str, value: str, by: str = "the orchestrato
         raise No(f"{value} built {ticket_id} at some time (its Log says so) and cannot be its reviewer")
     if field in ("assignee", "reviewer") and value and not re.fullmatch(WHO, value):
         raise No("a builder's or a reviewer's name is letters, digits, spaces, dots, dashes and underscores")
+    if field in ("assignee", "reviewer") and qa_seat(value):
+        raise No(f"{value} is the QA seat's name: QA's word closes a ticket, so that seat is never its builder or reviewer "
+                 "(the tool knows names, not agents)")
     was, t[field] = t[field], value or NONE
     refuse_new_faults(ticket_id, t, path)
     write(path, t, body if field in QUIET else add_to(body, "Log", log_line(by, f"{field} set to '{t[field]}' (it was '{was}').")))
@@ -721,6 +739,10 @@ def move(ticket_id: str, state: str, by: str = "the orchestrator", why: str = ""
             raise No(f"{ticket_id} has no reviewer (`set {ticket_id} reviewer NAME`)")
         if person(t["reviewer"]) in {person(name) for name in [t["assignee"], *earlier_builders(body)]}:
             raise No(f"{t['reviewer']} built {ticket_id} and cannot be its reviewer")
+        if state == "complete" and not documents_only(t["paths"]) and (found := seated_qa(t, body)):
+            way = (f"name another reviewer: `set {ticket_id} reviewer NAME`" if found[1] == "its reviewer"
+                   else f"`move {ticket_id} rejected --why ...`, and file the work as a new ticket")
+            raise No(f"{ticket_id}: {found[0]} is the QA seat and {found[1]}, so the ticket does not close on QA's word ({way})")
         named, given = named_commit(commit) if commit else "", verdicts(body)
         if given:  # from the first verdict line on, the move says which commit it is about and rests on the verdicts
             if not named:
@@ -920,6 +942,12 @@ def unread_builders() -> list[str]:
     return out
 
 
+def open_with_qa() -> list[str]:
+    """One fault for each ticket that is not closed and has the QA seat where `seated_qa` looks. A closed one is history."""
+    return [f"{path.name}: {found[0]} is the QA seat and {found[1]}: that seat is never a ticket's builder or reviewer"
+            for path, t in tickets() if whole(t) and t["status"] not in CLOSED and (found := seated_qa(t, body_of(path)))]
+
+
 def main_checkout() -> bool:
     """False in a linked worktree (a coder's or a checker's): there the tool reads and never writes."""
     asked = subprocess.run(["git", "-C", str(HERE), "rev-parse", "--path-format=absolute", "--git-dir", "--git-common-dir"],
@@ -977,7 +1005,7 @@ def main(arguments: list[str] | None = None) -> int:
     WRITTEN.clear()
     try:
         if a.command == "check":
-            wrong = faults(checking=True) + unread_builders() + stale_pages()
+            wrong = faults(checking=True) + unread_builders() + open_with_qa() + stale_pages()
             print("".join(f"{fault}\n" for fault in wrong), end="", flush=True)
             # On stderr, and before the count: the count is the last line also for a reader that joins the two streams.
             print("".join(f"{note}\n" for note in changed_since_closed(a.base)), end="", file=sys.stderr, flush=True)

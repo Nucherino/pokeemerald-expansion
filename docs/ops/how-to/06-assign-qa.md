@@ -8,6 +8,8 @@
   merged. QA checks merged work.
 - The QA seat neither built nor reviewed the change
   ([the teams guide](../../../agents/teams/README.md), "Who does what"). One run can cover a merged batch.
+  The tool refuses `qa-release`, with or without a number, as a ticket's builder or reviewer. It knows names, not
+  agents, so that QA is a third agent is yours to see to.
 - A ticket has no QA field. QA is a line in its Log.
 
 ## Command or action
@@ -51,13 +53,13 @@ The reviewer's verdict has to count for this commit too. Where the merge changed
 **The tool asks for QA's `ready` on some tickets, and never checks that anything was merged.** The move asks for
 `review` as the state it starts from, a reviewer who is not a builder, and `--why`. Unless every path of the ticket
 is a document or a record, the newest verdict of `qa-release` must also be `ready` (what counts as one:
-[the tickets guide](../../../agents/tickets/README.md), "When QA is asked"). Once the Log holds a verdict line,
-QA's included, the move asks for `--commit` and for the reviewer's `accept` or `ready` for that commit. Where one
-of the verdict lines is `qa-release`'s, its newest must be `accept` or `ready` for that commit too: a `not-ready`,
-or a verdict for other files, refuses the move. So a ticket of documents and records with no QA verdict line closes
-without QA, and such a ticket with no verdict line at all moves as before. `log` writes `ready` and `not-ready`
-only under `--by qa-release`. That name is text: whoever runs the command can write it. Read the Log before you
-close.
+[the tickets guide](../../../agents/tickets/README.md), "When QA is asked"), and the QA seat must be neither its
+reviewer nor, now or earlier, its builder. Once the Log holds a verdict line, QA's included, the move asks for
+`--commit` and for the reviewer's `accept` or `ready` for that commit. Where one of the verdict lines is
+`qa-release`'s, its newest must be `accept` or `ready` for that commit too: a `not-ready`, or a verdict for other
+files, refuses the move. So a ticket of documents and records with no QA verdict line closes without QA, and such a
+ticket with no verdict line at all moves as before. `log` writes `ready` and `not-ready` only under
+`--by qa-release`. That name is text: whoever runs the command can write it. Read the Log before you close.
 
 ## Expected result
 
@@ -78,6 +80,7 @@ Tests in [test_tickets.py](../../../agents/orchestrator/tests/test_tickets.py):
 - `test_a_closed_ticket_is_reopened_and_only_gains_lines`: a `qa-release` line on a closed ticket; reopening.
 - `test_a_ticket_goes_through_every_state`: a ticket of documents becomes `complete` with no QA line and no merge.
 - The class `ClosingAsksForQa`: which tickets close only with QA's `ready`, and what does not count as one.
+- The class `TheQaSeat`: the seat's name as a ticket's builder or reviewer.
 - `test_what_a_move_needs`: a move asks for what its state needs.
 - `test_a_verdict_that_says_no_refuses_the_move` and `test_whose_verdict_a_move_rests_on`: which verdicts a move
   to `complete` reads.
@@ -95,6 +98,11 @@ Tests in [test_tickets.py](../../../agents/orchestrator/tests/test_tickets.py):
 - `refused: <WHO> built <ID> and cannot be its reviewer`
 - ``refused: <ID>: its paths are not all documents or records, so it closes only with QA's `ready` ...``
   Record QA's verdict, as above. If QA gave none, start QA. Do not change `paths` to get round the rule.
+- `refused: <ID>: <WHO> is the QA seat and its reviewer, so the ticket does not close on QA's word ...`
+  Name another reviewer ([guide 05](05-assign-a-reviewer.md)). That reviewer reads the commit, and its verdict is
+  logged. Where the line says builder instead (`its builder`, or `a builder of it at some time`), do as it says:
+  move the ticket to `rejected` and file the work as a new ticket. Another builder's name does not clear a Log that
+  names the seat.
 - A refusal about a verdict or a commit: [guide 03](03-move-a-ticket.md), "If it fails".
 - `not finished: ...`: the ticket is written; the board, and the move to `archive/`, may not be done
   ([guide 03](03-move-a-ticket.md), "If it fails").

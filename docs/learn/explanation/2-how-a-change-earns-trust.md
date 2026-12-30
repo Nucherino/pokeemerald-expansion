@@ -121,7 +121,7 @@ what each result file held, and a file that holds something else is a fault. A r
 names none of this, and the script says that such files are not shown to be the ones the job wrote. A **round** is
 one piece of work by one team.
 
-**What enforces it.** One rule of a script. A ticket has no field for QA. QA's verdict is a line in the ticket's
+**What enforces it.** Two rules of a script. A ticket has no field for QA. QA's verdict is a line in the ticket's
 Log, written by the orchestrator. Since December 30, 2026, `agents/tickets/ticket.py` moves a ticket to `complete`
 only if QA's newest verdict line says `ready` (its word for yes) for the commit the move names, or for one in which
 the ticket's files are the same. It asks for no such line where all of those files are documents (texts to read) or
@@ -133,14 +133,21 @@ before this rule, with QA's word in a line of free words. A script also gives QA
 in [`test-routing.yaml`](../../../agents/config/test-routing.yaml): QA is one who may speak for a change in the
 rule below.
 
+The second rule keeps QA's name apart. The script's word `set` does not take `qa-release`, alone or with a number
+after it, as a ticket's builder or reviewer. Where the move to `complete` asks for QA's `ready`, it also refuses a
+ticket that has the name in one of those two places already, or whose Log shows it as an earlier builder. `check`
+reports such a ticket while it is not closed. The tests in the class `TheQaSeat`, in
+`agents/orchestrator/tests/test_tickets.py`, show it.
+
 **What only words or a person hold.** That QA did run: the script reads a line, and the name in it is typed text.
 That QA is a third agent, and that it changes nothing. The orchestrator starts it and decides what happens with
 what it finds.
 
 **Limits.** A ticket of documents and records can be `complete` with no QA line. So can one closed before this
 rule, or closed by hand in its file: `check` does not look for QA's word. The list of a ticket's files can be
-changed until the ticket is closed, and the script asks by the list as it is then (the Log shows the change). QA
-too can miss a fault.
+changed until the ticket is closed, and the script asks by the list as it is then (the Log shows the change). The
+second rule compares names, not agents: it cannot prove that QA was a third agent, and a name that only begins
+like QA's, such as `qa-release-v2`, passes. QA too can miss a fault.
 
 ## A check cannot approve a change to its own script
 

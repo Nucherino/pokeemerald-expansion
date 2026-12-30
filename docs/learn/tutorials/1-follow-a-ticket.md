@@ -189,6 +189,10 @@ sed -n '/^    if state == "testing"/,/^        named, given/p' agents/tickets/ti
             raise No(f"{ticket_id} has no reviewer (`set {ticket_id} reviewer NAME`)")
         if person(t["reviewer"]) in {person(name) for name in [t["assignee"], *earlier_builders(body)]}:
             raise No(f"{t['reviewer']} built {ticket_id} and cannot be its reviewer")
+        if state == "complete" and not documents_only(t["paths"]) and (found := seated_qa(t, body)):
+            way = (f"name another reviewer: `set {ticket_id} reviewer NAME`" if found[1] == "its reviewer"
+                   else f"`move {ticket_id} rejected --why ...`, and file the work as a new ticket")
+            raise No(f"{ticket_id}: {found[0]} is the QA seat and {found[1]}, so the ticket does not close on 
         named, given = named_commit(commit) if commit else "", verdicts(body)
 ```
 
@@ -201,8 +205,14 @@ writes, that say what a reviewer or QA found about one commit. TLS-107 has none.
 to `review` or `complete` also names a commit, and the tool refuses it unless the newest verdicts accept that
 commit's files. A move to `complete` also asks for QA's verdict `ready` (its word for yes), unless every one of the
 ticket's `paths` is a document (a text to read) or a record (such as a stored result): the README's section "When
-QA is asked". TLS-107 was closed before that rule, with QA's word in a line of free words (step 4). The other
-conditions are in the README's section "States".
+QA is asked". TLS-107 was closed before that rule, with QA's word in a line of free words (step 4).
+
+The condition that starts with `if state == "complete"` keeps QA apart from the builder and the reviewer. A
+ticket has no field for QA: QA's verdict is a line of the Log under the name `qa-release`. The tool calls that
+name, with or without a number after it, the **QA seat**. Where a move to `complete` asks for QA's `ready`, it
+refuses a ticket whose `assignee` or `reviewer` is that seat, or whose Log says that the seat built it earlier.
+So one name cannot build or judge a change and also give QA's word on it. The command `set`, which fills in
+those two fields, refuses the name as well. The other conditions are in the README's section "States".
 
 ## Step 7: let the tool check every ticket
 

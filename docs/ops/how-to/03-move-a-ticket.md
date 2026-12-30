@@ -141,6 +141,10 @@ For QA's `ready` at `complete`: the class `ClosingAsksForQa`.
   and for `qa-release` [guide 06](06-assign-qa.md). Do not log a verdict that no reviewer or QA gave.
 - ``refused: <ID>: its paths are not all documents or records, so it closes only with QA's `ready` ...``
   QA's `ready` is missing. [Guide 06](06-assign-qa.md).
+- ``refused: <ID>: <WHO> is the QA seat and its reviewer, so the ticket does not close on QA's word (name another
+  reviewer: `set <ID> reviewer NAME`)`` (at the move to `complete`)
+  Do what the line says. Where it names a builder instead (`its builder`, or `a builder of it at some time`), it
+  says to reject the ticket and file the work as a new one. [Guide 06](06-assign-qa.md), "If it fails".
 - `refused: '<SHA>' is not the id of a commit this repository has`
   Give the commit's id, not a branch's name or `HEAD`.
 - `refused: --commit goes with a move to review or to complete`

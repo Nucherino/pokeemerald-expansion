@@ -84,6 +84,9 @@ build the change.
 - A refusal about a verdict or a commit: [guide 03](03-move-a-ticket.md), "If it fails".
 - `` refused: <ID> has no reviewer (`set <ID> reviewer NAME`) ``
 - `refused: a builder's or a reviewer's name is letters, digits, spaces, dots, dashes and underscores`
+- `refused: <WHO> is the QA seat's name: QA's word closes a ticket, so that seat is never its builder or reviewer
+  (the tool knows names, not agents)`
+  Name the reviewer's own seat, such as `code-reviewer`: never `qa-release`, with or without a number.
 - `` refused: <ID> is <state>: reopen it first (`move <ID> discovered --why ...`) ``
 
 Lines of `check` (the ticket was written without the tool):

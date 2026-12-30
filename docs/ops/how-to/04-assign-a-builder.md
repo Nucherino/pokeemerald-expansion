@@ -89,6 +89,9 @@ The tool (`refused:`, nothing changed):
   emptied). ...`
   Keep to the entries the ticket has, or take the yes back ("Escalation").
 - `refused: a builder's or a reviewer's name is letters, digits, spaces, dots, dashes and underscores`
+- `refused: <WHO> is the QA seat's name: QA's word closes a ticket, so that seat is never its builder or reviewer
+  (the tool knows names, not agents)`
+  Name the builder's own seat: never `qa-release`, with or without a number.
 - `refused: <ID> is <state>: its builder does not change now. Move it back to implementing first`
 - `refused: <ID> depends on <ID>, which is not complete`
 - `refused: <ID> and <ID>, which is <state>, share a path: <path> and <path>`

@@ -326,9 +326,9 @@ def ticket_tables(text: str) -> dict:
 
 
 # What the page says of move(): the column "A move to it needs `--why`" and the sentences under "## States".
-MOVE_SHA256 = "0de9847f832155b0bef1fa74dc73167a003b9aeb6a7b0ffe33452288fe92ddf9"
+MOVE_SHA256 = "fce192a5a7039142adf73ee8b2e1c9d8a6fc1ad552bee0e6e7531be833f65c49"
 # What the page says of set_field(): the column "Changed with `ticket.py set`" and the sentence under "## Fields".
-SET_FIELD_SHA256 = "578e68d4dbcf8019eac312a96ceab1a41cf3af653d83b41c243d9df59b480fe1"
+SET_FIELD_SHA256 = "368fcd9fc1b8e1c168d24d43168dbcad4b5b7493cbbebae2e27f8c1b897859c6"
 
 
 def ticket_states(root: Path) -> str:
@@ -354,10 +354,15 @@ def ticket_states(root: Path) -> str:
         "or records: a file ending `.md`, or anything under `docs/`, `agents/results/` or `agents/tickets/proposals/`. "
         "Nothing in a `.claude/` folder is either, whatever its ending or letter case, and nor is a pattern that stops "
         "inside that name.",
+        "A move to `complete` that asks for QA's `ready` is also refused where the QA seat (`qa-release`, with or without "
+        "a number) is the ticket's builder or reviewer, or was its builder as a line of its Log says.",
         states,
         "## Fields",
         "Under a recorded yes of the owner, `set` refuses `title` and `tests`, and takes `paths` only where every entry "
         "of the new list is an entry of the old one and the list is not empty; `unyes ID --why TEXT` takes the yes back.",
+        "`set` refuses the QA seat's name, with or without a number, as `assignee` or `reviewer`, and `check` names a "
+        "ticket that is not closed and has that seat there, or had it as builder. The tool knows names, not agents: it "
+        "cannot prove that QA was a third agent.",
         table(["Field", "Changed with `ticket.py set`"], [[code(f), cell(f in t["SETTABLE"])] for f in t["FIELDS"]]),
         "## Sizes and priorities", table(["Field", "Values"], [[code("size"), codes(t["SIZES"])], [code("priority"), codes(t["PRIORITIES"])]]),
         "## Teams", table(["Team that finds it", "Id prefix"], [[code(team), code(prefix)] for team, prefix in t["TEAMS"].items()]),

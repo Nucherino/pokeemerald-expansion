@@ -38,6 +38,8 @@ board and the closed list again and says what is not as the tool would have left
   far as it can be read. Nothing is written from the table: `set`, `move`, `section`, `propose` and `board` are
   refused, and `new`, `log`, `yes` and `unyes` write their ticket and then answer `not finished:`;
 - a reviewer who is the builder, or whom the Log names as an earlier builder;
+- a ticket that is not closed whose builder or reviewer is the QA seat, or whose Log names that seat as an earlier
+  builder ("When QA is asked"). Only `check` lists this one: `board` and the other words that write do not;
 - two tickets being built on one path, or two files with one id;
 - a ticket from `implementing` on whose dependency is not complete (one set aside as `blocked` or `deferred` is not
   being built; a `complete` one stays right when a dependency that was complete is reopened), and dependencies in a
@@ -94,7 +96,7 @@ quotes the words names nobody. `log` refuses a text that is that line and nothin
 | `found_by`, `evidence` | who, and a file, line, picture or table row that shows it |
 | `depends_on` | tickets that must be complete before this one is built |
 | `paths` | what the builder may change: files, folders or patterns written from the repository's root (`app/src/monotype/`, `docs/*.md`), with commas between them; `./x`, `/x`, `a//b`, `a/../b` and anything with other marks is refused, so that one folder has one spelling. The tool does not move a ticket to `implementing` while another that is `implementing` or `testing` has a path in common (a folder covers what is in it; a pattern is read as its start) |
-| `assignee`, `reviewer` | who builds it and who reviews it: seats, never people's names (`orchestrator`, `coder-2`, `code-reviewer`). A name is letters, digits, spaces, dots, dashes and underscores. The tool refuses one name in both, however it is spelled (case, marks, the word "the" before it; `coder-1` and `coder-01` are two), refuses as reviewer anyone its Log names as an earlier builder, and does not change the builder of a ticket that is `testing` or in `review`. What makes it true is that the orchestrator starts two different agents |
+| `assignee`, `reviewer` | who builds it and who reviews it: seats, never people's names (`orchestrator`, `coder-2`, `code-reviewer`). A name is letters, digits, spaces, dots, dashes and underscores. The tool refuses one name in both, however it is spelled (case, marks, the word "the" before it; `coder-1` and `coder-01` are two), refuses as reviewer anyone its Log names as an earlier builder, and does not change the builder of a ticket that is `testing` or in `review`. In both it refuses the name of the QA seat ("When QA is asked"). What makes it true is that the orchestrator starts two different agents |
 | `tests` | the checks the change needs ([`docs/WORKFLOWS.md`](../../docs/WORKFLOWS.md), "Which checks for which change") |
 | `tokens` | what its agents cost (builder, reviewer, fixer; the orchestrator's own work is not in an agent's record, so not in the number), as the allowance counts tokens (input 1, cache write 1.25, cache read 0.1, output 5); read from the agents' records with `agents/orchestrator/agent_cost.py` |
 
@@ -151,8 +153,8 @@ Only a whole line in this form is a verdict: any other line is a free line, what
 free text that would be one.
 
 `ready` and `not-ready` are QA's words: `log` refuses them under any other `--by` than `qa-release`, written
-exactly so. A reviewer's are `accept`, `fix` and `reject`. A line that is in a Log already is not a fault, whoever
-it names.
+exactly so. A reviewer's are `accept`, `fix` and `reject`. A verdict line that is in a Log already is not a fault,
+whoever it names.
 
 Once a ticket's Log holds a verdict line, `move ID review` and `move ID complete` need `--commit SHA`, the commit the
 move is about. A move to `review` looks at the newest verdict of the ticket's `reviewer`; a move to `complete` at that
@@ -176,10 +178,16 @@ document or a record: a file ending `.md` (in small letters), or anything under 
 in whatever letter case (the role, command and skill files there steer the agents and are read by the settings check),
 and nor is a pattern that stops inside that name (`.cl*.md`). Everything else asks for QA: a script, a settings file, a
 test, a file of the game, a folder or pattern that can hold one, and paths that are `-`, `unknown` or cannot be read. QA's
-line is a verdict, so the reviewer's is then asked too. The refusal names the words that record it. The tool does not
-compare QA's name with the builder's or the reviewer's: that they are three is the orchestrator's doing. `check` does
-not look for this: tickets closed before the rule stay as they are, and a ticket moved to `archive/` by hand without
-QA's word is not reported.
+line is a verdict, so the reviewer's is then asked too. The refusal names the words that record it.
+
+The QA seat is never a ticket's builder or reviewer. Its name is `qa-release`, alone or with a number after it;
+capitals, marks, spaces and a "the" before it change nothing. `set` refuses the name. `move ID complete`, where it
+asks for QA, refuses a ticket whose builder, earlier builder (by its Log) or reviewer is that seat. `check` names
+such a ticket while it is not closed. The tool knows names, not agents: it cannot prove that QA was a third agent;
+the orchestrator's records do.
+
+`check` does not look for QA's missing word: tickets closed before the rule stay as they are, and a ticket moved to
+`archive/` by hand without QA's word is not reported.
 
 ## Closed tickets whose files changed
 
