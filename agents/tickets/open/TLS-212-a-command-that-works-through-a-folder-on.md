@@ -3,7 +3,7 @@ id: TLS-212
 team: tools
 owner_team: engineering
 title: A command that works through a folder: one rule in the teams' guide and in every role file
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: from an accident on the orchest
 evidence: the ledger of the audit, section 10, 18:38:53 to 18:39:20 UTC (Dec 30): a coder's probe script failed on a relative path and its later lines ran `chmod -R u+rwX`, as root, in the parents of its scratch folder up to the machine's root; by the entries' change times the command went through nearly all of the main checkout, 838,004 entries of the worktrees' folder, /root, /tmp and most of /usr; no tracked file changed (every worktree's `git status` was empty) and the evidence check was clean; TLS-195's Log (the builder's own report and the orchestrator's note)
 depends_on: -
 paths: agents/teams/README.md, .claude/agents/coder.md, .claude/agents/senior-coder.md, .claude/agents/code-reviewer.md, .claude/agents/qa-release.md, .claude/agents/doc-keeper.md, .claude/agents/team-lead.md, .claude/agents/analyst.md, .claude/agents/artist.md, .claude/agents/inspector.md, agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py
-assignee: -
+assignee: coder-173
 reviewer: -
 tests: python3 agents/orchestrator/check_config.py; cd agents/orchestrator/tests && python3 -m unittest test_check_config; python3 tests/docs_check.py
 tokens: 0
@@ -56,3 +56,5 @@ It changes what every seat is told and adds a rule to the settings check: the ow
 - 2026-12-30, orchestrator: Filed after the accident of Dec 30, 18:38:53 to 18:39:20 UTC (the ledger's log; TLS-195's Log). The owner's yes is needed (it changes what every seat is told and adds a rule to the settings check). Until then the rule stands in every launch text and in the 21 prepared notes files (since 18:58 UTC), which only the orchestrator's own launches carry. It goes to the owner with two other ways (the audit's questions, page 3): builders on machines of their own, which costs tokens beyond this session; or the launch texts alone, as now.
 - 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Best for us: rule in role files. The rule goes into every role file and the teams' guide, and the settings check faults a role file without it (ticket TLS-212, built now with reviewer and QA). [The option the owner chose, as it was put to them on Dec 30; answered at 19:29 UTC.]"
 - 2026-12-30, orchestrator: proposed to approved.
+- 2026-12-30, orchestrator: assignee set to 'coder-173' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
