@@ -1,0 +1,87 @@
+# Who must say yes
+
+Find the action in the table before you do it. "The owner" means the owner's own dated word, given for this
+action. What does not count as a yes:
+[guide 14, escalate owner-gated work](../how-to/14-escalate-owner-gated-work.md), "Preconditions". The list of
+what stays closed without a yes is in [the ledger](../../../agents/results/audit-dec30/ledger.md), section 4,
+"What stays closed without the owner's approval". It wins over "built without asking" below. If in doubt, ask
+the orchestrator.
+
+## The table
+
+| Action | Who must say yes | Where the yes is recorded | What checks it: file, place |
+|---|---|---|---|
+| Bug fix, visual or text fault, tool fix, document | nobody, unless the closed list names it | - | [`CLAUDE.md`](../../../CLAUDE.md), "Who decides" (a rule, no script) |
+| Balance, story, wild lists, new art | owner | ticket, `owner_yes` | `agents/tickets/ticket.py`, `move`: no `approved` when `needs_owner: yes` has no yes |
+| A redesigned screen (three options as pictures) | owner | ticket, `owner_yes` | the same |
+| Anything public: release, showcase wording, repository settings | owner | ticket, `owner_yes` | the same, only if the ticket says `needs_owner: yes` |
+| A round of a team | owner | no field of its own | no script; [`agents/teams/README.md`](../../../agents/teams/README.md), "A round" |
+| Other tokens beyond the session: a cloud session or agents outside the queue (such as the seat probe) | owner, each on its own exact request | ledger, section 4 (O10, O12, O18) | no script checks for a yes |
+| Record what may be spent | owner | `agents/config/resources.yaml`, `spending` | `agents/orchestrator/job_auth.py`, `spending_fault`: whole and covering |
+| A queue job on a cloud slot, or with model sessions | owner, each job; spending approval too | the job's `owner_yes` in the queue | `agents/orchestrator/scheduler.py`, `held` |
+| A simulator job in the queue | owner, each job | the job's `owner_yes` in the queue | `scheduler.py`, `held` |
+| Idle simulator work | owner, a list of such work | `resources.yaml`, `pool.idle_simulator_allowed` | `scheduler.py`, `held` |
+| Players through `fleet.sh play` | owner, each job; spending approval too | `agents/orchestrator/authorized_jobs.json` on `dev` | `agents/orchestrator/job_auth.py`, `authorized` |
+| Players by hand (`batch.sh`, `playthrough.py`) | owner | nowhere | no script ([the unsafe paths](unsafe-paths.md), path 2) |
+| Change a seat's model or effort | owner | `agents/config/models.yaml` | `check_config.py` checks that files agree, not the yes |
+| Change `.claude/settings.json` | owner | ledger, section 4 (O21, which replaces O4) | `agents/orchestrator/check_config.py`, rule `unasked`: it fails for any content but an empty `allow`; it does not check the yes |
+| Give `fleet.sh play` a rule in `.claude/settings.json` | owner | none: O21 added none | `check_config.py`, rule `unasked`: a rule there is a fault |
+| Change a frozen surface | owner | ledger, section 4 (O14: one kind of fix) | no script checks the yes; [Frozen surfaces](frozen-surfaces.md) |
+| Turn GitHub's checks on, change branch protection | owner | ledger, section 4 (O3, O20) | no script |
+| Change `CLAUDE.md`, in the audit of Dec 30 | owner sees each diff | ledger, section 4 (O11, O17) | no script |
+| A pull request | owner asks for it | nowhere | no script |
+| A ticket's change is reviewed | a reviewer who is not the builder | ticket, `reviewer` | `ticket.py` refuses one name as both |
+| Leave one check out of the push gate | second party: owner, `code-reviewer` or `qa-release` | `agents/results/checks/COMMIT/NAME.json`, `skipped` | `agents/orchestrator/pre_push.py`, `gate` |
+| Push a change to a guarded file | second party, as above | `agents/results/checks/COMMIT/guard-NAME.json` | `pre_push.py`, `unapproved` |
+| Push to `master` | no yes of its own; O1 does not cover a skipped check | `test-routing.yaml`, `master.pushes_allowed` | `pre_push.py`, `gate` |
+
+- A second party is never the one who built the change. Only that second party gives the word.
+- No script can tell who typed a name or the owner's words. `ticket.py` and `scheduler.py` record what they get.
+- By rule only the orchestrator writes a ticket, queues a job and lists a players' job.
+- The guarded files: [the push gate's checks](push-gate-checks.md), "Guards".
+- Each approval the owner gave, with what it does not cover: the ledger, section 4.
+
+## What is in force today
+
+Run these at the repository's root. They only read. Lines 1, 2 and 5 read your checkout; lines 3, 4 and 6 read
+`dev` as last fetched.
+
+```
+grep -e "^  approved:" -e "^  approved_on:" agents/config/resources.yaml
+grep -e "^    kinds:" -e "^    machines:" -e "^    until:" agents/config/resources.yaml
+git show origin/dev:agents/config/resources.yaml | grep -e "^  approved:" -e "^  marks:"
+git show origin/dev:agents/orchestrator/authorized_jobs.json | grep '"jobs"'
+python3 agents/orchestrator/check_config.py | grep "settings.json"
+git show origin/dev:.claude/settings.json | sha1sum
+```
+
+On Dec 30, with `dev` at d5928b57 (lines 3, 4, 6) and the audit's branch checked out (lines 1, 2, 5), they printed
+(comments cut at `...`):
+
+```
+  approved: true
+  approved_on: "2026-12-30"
+    kinds: [script-check, build, unit-tests, smoke, play-checks, story-check, gate-part]   # ...
+    machines: 5                   # pool slots at once
+    until: "2026-12-31T19:00:00Z"
+  approved: false                 # no spending approval is recorded: ...
+  marks: []                       # weighted tokens at which the orchestrator stops and asks; ...
+ "jobs": []
+checked .claude/settings.json for an empty permissions.allow and nothing else: 0 faults
+fd792a1a3613a64c48c6dc647adef19f0662d2d9  -
+```
+
+| Fact | What it means |
+|---|---|
+| Spending approval, your checkout (lines 1, 2) | `approved: true`: recorded; script-only checks, no players, no simulator; ends at `until` |
+| Spending approval, `dev` (line 3) | `approved: true`: `dev` records it; `approved: false`: it does not (Dec 30: `false`) |
+| Players' jobs, `dev` (line 4) | `"jobs": []`: none is authorized; the list is read from `dev` each time the play line asks |
+| The play line (line 5) | the settings allow no command: the check's line says `0 faults`. The play line's own check of an authorized job (`job_auth.py`) is the gate |
+| The settings on `dev` (line 6) | `fd79...`: `dev` holds the file with the two `fleet.sh play` rules (Dec 30). `b5cd...`: the file without them (TLS-115, the value of `sha1sum .claude/settings.json` in a checkout of the audit's branch). The line shows `b5cd...` once that branch is on `dev` |
+
+What the settings file does not cover: a session's own mode, a user's own settings and the product's behaviour are
+not read by any script here ([UNVERIFIED]). A session whose mode does not ask can still run a command.
+
+Branch protection: the ruleset was read back on Dec 30
+([the stored answer](../../../agents/results/audit-dec30/evidence/branch-ruleset.json)). Whether it stands
+today is [UNVERIFIED]: only GitHub shows it.

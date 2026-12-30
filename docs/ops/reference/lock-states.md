@@ -1,0 +1,108 @@
+# Lock and job states
+
+Two things have states: a job that holds a machine's locks (`agents/orchestrator/locks.py`), and a job in the
+queue (`agents/orchestrator/scheduler.py`). To handle a failure:
+[guide 11, triage a failed lock](../how-to/11-triage-a-failed-lock.md). The limits of each kind of job:
+[the queue and the locks](queue-and-locks.md). How both behave: [`WORKFLOWS.md`](../../WORKFLOWS.md), "Jobs and
+locks".
+
+## Look
+
+Run at the repository's root. Neither command takes or frees a lock, or changes the queue. `locks.py status` can
+make the locks' folder and its guard file, outside the checkout.
+
+```
+python3 agents/orchestrator/locks.py status
+python3 agents/orchestrator/scheduler.py status
+```
+
+With nothing held and nothing queued (`...` is the home folder, cut):
+
+```
+0 jobs hold locks; 0 of 4 emulators in use; the locks are in .../.cache/monotype-locks
+0 jobs: 0 waiting, 0 assigned, 0 running, 0 done, 0 stopped
+```
+
+## A holder's line in `locks.py status`
+
+One line for each job that holds locks. A job that still waits has no line. Tests are in
+`agents/orchestrator/tests/test_locks.py`.
+
+| The line ends with | Means | What ends it | Shown by |
+|---|---|---|---|
+| `running` | its `run` process is alive | the command and its detached programs end, or the time limit | `test_the_commands_exit_code_and_the_lock_while_it_runs` |
+| "its `run` is gone and its command still runs (process N)" | `run` was killed | the command ends; past the limit, the next job that asks stops it | `test_a_job_whose_run_was_killed_holds_on_while_its_command_runs` |
+| "its `run` is gone and what its command left behind still runs (process N)" | `run` was killed; detached programs go on | the same | `test_a_killed_run_of_such_a_job_holds_its_lock_while_the_program_runs` |
+| `gone (the next job takes over)` | nothing of the holder is left | the next job that asks takes over and says so | `test_a_lock_whose_holder_died_is_taken_over_and_said_so` |
+
+A line that starts `an emulator outside the locks:` is not a holder: an emulator that no lock accounts for. It is
+counted (`test_an_emulator_started_outside_the_locks_is_counted`).
+
+## How `locks.py run` ends
+
+| Exit code | State | When | Written beside the locks | Shown by |
+|---|---|---|---|---|
+| the command's own | - | the command and its detached programs ended | - | `test_the_commands_exit_code_and_the_lock_while_it_runs` |
+| 74 | `lock-timeout` | no locks within the wait; the command did not start | a line in `failures.jsonl` | `test_a_job_that_cannot_have_its_locks_ends_with_the_named_state` |
+| 74 | `lock-timeout` | the same job id already holds locks | nothing | `test_a_job_runs_once_and_an_unknown_kind_is_an_error` |
+| 76 | `timed-out` | longer than the kind's minutes; stopped | a line in `failures.jsonl` | `test_a_command_that_runs_too_long_is_stopped_with_what_it_started` |
+| 128 + N | - | `run` got SIGTERM, SIGHUP or Ctrl-C; command stopped, locks freed | - | `test_a_run_that_is_asked_to_stop_stops_its_command_and_frees_its_locks` |
+| 127 | - | the command could not be started | - | `locks.py`, `run` |
+| 2 | - | unknown kind, or the locks' files cannot be used | - | `test_no_command_and_an_unknown_kind` |
+| none | - | `run` was killed (SIGKILL): the command goes on, the lock stays held | - | `test_a_run_that_is_killed_leaves_its_lock_held_while_its_command_runs` |
+
+`python3 agents/orchestrator/locks.py busy` ends with 1 and a `no build now:` line when something plays this
+checkout's ROM, else with 0.
+
+The locks' folder is `~/.cache/monotype-locks`, or the folder `MONOTYPE_LOCKS` names. It holds `holders.json`
+(who holds what), `guard.lock` and `failures.jsonl`. Do not delete a file there to free a lock: guide 11 says what
+is and is not defined.
+
+## A job in the queue
+
+States: `waiting`, `assigned`, `running`, `done`, `stopped`. By rule only the orchestrator queues a job and
+records what happens to it; these words write the queue. Tests are in
+`agents/orchestrator/tests/test_scheduler.py`.
+
+| From | What happens | To | Condition | Shown by |
+|---|---|---|---|---|
+| - | `add` | `waiting` | every job of the plan passes, else none is added | `test_add_a_dry_run_a_plan_and_what_happened` |
+| `waiting` (pool) | `plan`, without `--dry-run` | `assigned` | a free slot; the job is not held | `test_first_come_inside_one_priority_and_a_job_keeps_its_slot` |
+| `assigned` | `event started` | `running` | still not held | `test_what_may_follow_what` |
+| `waiting` (here) | `event started`, or `run_job.py ID --here` | `running` | not held; no unreadable entry may be running; no other queued job runs here | `test_on_this_machine_one_queued_job_at_a_time_and_tests_first`, `test_a_running_entry_that_was_damaged_still_holds_what_it_held` |
+| `running` | `event heartbeat` | `running` | - | `test_a_lost_slot_a_long_run_and_the_second_failure` |
+| `running` | `event done` | `done` | pool: with `--session-ended` or `--record` | `test_done_frees_the_slot_and_the_next_plan_gives_it_again` |
+| `assigned`, `running` | `event failed` | `waiting` | a retry is left; pool: with `--session-ended` or `--record` | `test_failed_puts_the_job_back_and_then_stops_it` |
+| `assigned`, `running` | `event slot-lost --session-ended` | `waiting` | pool only; a retry is left | `test_a_job_that_got_a_slot_and_never_started_is_reported`, `test_what_may_follow_what` |
+| `assigned`, `running` | `event failed` or `event slot-lost` | `stopped` | no retry is left; pool: `failed` with `--session-ended` or `--record`, `slot-lost` (pool only) with `--session-ended` | `test_a_kind_without_a_retry_stops_at_its_first_failure` |
+
+No event moves a `done` or a `stopped` job.
+
+What `plan` prints and that moves no state:
+
+| Order | Means |
+|---|---|
+| `HELD` | the job lacks a yes or an approval that covers it, or a limit is reached |
+| `WAITS` | no slot, or another job runs here, or an entry of the queue cannot be read |
+| `RUN HERE` | the command to run it on this machine |
+| `LOOK` | a slot's job has not started, or sends no "still running" file, for over 30 minutes |
+| `STOP` | the job has run longer than its kind's minutes |
+| `TICKET` | a job is `stopped`: open a ticket |
+| `INVALID` | the queue's entry is not whole; it is never planned |
+
+## `run_job.py`: what it returns and writes
+
+Only a job of the queue is run with it ([`WORKFLOWS.md`](../../WORKFLOWS.md), "Jobs and locks"). The tests
+are in `agents/orchestrator/tests/test_scheduler.py`.
+
+| Exit code | Means | Shown by |
+|---|---|---|
+| 0 | ran; record state `done` | `test_a_made_up_job_runs_here_to_its_record` |
+| 1 | ran, and not `done`; or the queue did not take its end | `test_a_failure_goes_back_once_and_then_stops` |
+| 3 | does not run; one line says why | `test_two_runs_of_one_job_at_once_and_a_second_job_beside_it` |
+
+| Written | Where | When |
+|---|---|---|
+| the job's record, `record-tryN.json`: state `done`, `failed`, `lock-timeout` or `timed-out` | `agents/results/rounds/ROUND/jobs/ID/` if the job names a round, else `agents/runs/jobs/ID/` | the try ends |
+| `still-running.json` | beside the record | every minute, removed at the end |
+| the job's state, tries, slot, reason and history | `queue.json` in `agents/orchestrator/` | by `scheduler.py`; by `run_job.py` only with `--here` |
