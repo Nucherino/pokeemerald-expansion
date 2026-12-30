@@ -203,11 +203,16 @@ commit behind its named base (10:12). Each was put right in the record, and none
 **26. Tickets the orchestrator approved itself.** Your answer O22 was read as the 23 tickets that stood
 approved (the question said 22). Six more were approved outside the set you saw for O27, as tool or document
 fixes under `CLAUDE.md` ("you build without asking"): TLS-177, TLS-178, TLS-179, TLS-182, DOC-023, and since
-10:38 UTC DOC-026 (a gap QA found in the list of pages a change touches).
-- A (usual practice): you confirm or strike each of the six by name.
-- B (best fit): you confirm the six together; from now on a follow-up found in review is filed as approved
-  only when it changes no rule.
-- C: they go back to proposed; DOC-023, which is built, is taken out again.
+10:38 UTC DOC-026 (a gap QA found in the list of pages a change touches). A seventh since 11:08 UTC: TLS-183
+(edges of the evidence check that two reviewers left open; it adds no rule). Two more follow-ups were filed and
+are NOT approved, because each changes what every later push is asked: TLS-184 (a tracked Python file named
+like a standard module becomes a fault of the settings check) and TLS-185 (a change to one of the three
+scripts that start players needs a second party's word). They wait for this answer.
+- A (usual practice): you confirm or strike each of the seven by name, and say yes or no to TLS-184 and to
+  TLS-185.
+- B (best fit): you confirm the seven together; from now on a follow-up found in review is filed as approved
+  only when it changes no rule; TLS-184 and TLS-185 are built on your yes to each.
+- C: all go back to proposed; DOC-023, which is built, is taken out again.
 
 **27. How many build at once.** `CLAUDE.md` says at most three coders at once. At times three coders worked
 beside one to three writers of documents, each in its own worktree on files no other touched.

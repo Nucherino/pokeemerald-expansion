@@ -1,0 +1,60 @@
+---
+id: TLS-183
+team: tools
+owner_team: engineering
+title: The evidence check: the edges its reviewers left open
+status: approved
+resume: -
+priority: low
+needs_owner: no
+owner_yes: -
+size: small
+seen: 2
+found_by: The orchestrator, the audit of Dec 30: follow-ups from the reviews of TLS-165, TLS-141 and TLS-182
+evidence: the two reviews of TLS-165 (its Log, Dec 30, commits 53da69d6 and 6cd4320f): each case tried by a reviewer in a made-up clone, on the old script and on the new one
+depends_on: TLS-165
+paths: tests/evidence_check.py, tests/tools_check.py, tests/README.md
+assignee: -
+reviewer: -
+tests: python3 tests/tools_check.py; python3 tests/evidence_check.py
+tokens: 0
+---
+
+## What
+TLS-165 made the evidence check say "not run" for a `dev` it cannot read. Its reviewers tried more damaged
+clones than the ticket named and left these as they are:
+- A file of `dev` that the check has to read and whose blob is missing ends in a traceback with exit code 1.
+  It fails closed, but it is no line a person can act on.
+- A named pipe where the ref's file should be makes the check hang, before the change as after it.
+- A loose branch `origin/dev/x`, which leaves a folder in the ref's place, gets "not run" with the advice
+  `Delete the ref`; the same branch in `packed-refs` passes. The advice does not fit a folder.
+- The advice of the "not run" line, `git fetch origin`, creates no `origin/dev` in a clone made with one branch
+  only. `git fetch origin dev:refs/remotes/origin/dev` does, in such a clone and in an ordinary one (tried by
+  the orchestrator in made-up repositories, git 2.43).
+- A line of `packed-refs` damaged into another valid name still reads as no `origin/dev`. No rule can tell that
+  line from another branch's; the script's comment says so and its opening text and the README row do not.
+
+## Expected outcome
+Every damaged clone a reviewer made ends in one line and an exit code a person can act on, within seconds, and
+the advice in that line works in the clone it is given in. What the check cannot see is said where a person reads
+what the check does.
+
+## Proposed change
+- A missing blob of `dev` is "not run" (exit code 3) with a line that names the file.
+- What stands in the ref's place is looked at without being opened, so a named pipe, a socket or a device is one
+  more thing that "cannot be read as a commit".
+- The advice names the command that creates the ref in every clone, and for a folder says what to remove.
+- The opening text and the README row name the damage that is not detected.
+- Nothing that fails today passes afterwards, and nothing that says "not run" today passes.
+
+## Accepted when
+- A test in a made-up clone for each of the first four points, failing without the change (the pipe's test has a
+  time limit of its own); the existing tests pass unchanged.
+- `python3 tests/evidence_check.py` prints on the repository what it prints today.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-u.md.
+- 2026-12-30, orchestrator: proposed to approved. a fix of the evidence check's own edges and of the advice in its lines, found by the two reviewers of TLS-165 and tried by them in made-up clones; it adds no rule and loosens none (nothing that fails or says 'not run' today may pass afterwards); no decision about the game, the story or paid work; approved under CLAUDE.md (bug fixes and tool fixes are built without asking) and told to the owner in the questions page, point 26; its paths name no frozen surface; it waits for TLS-165 and for the other tickets of tests/tools_check.py, one after the other
