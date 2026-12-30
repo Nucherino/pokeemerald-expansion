@@ -2374,6 +2374,94 @@ class AnimSheet(Folder):
         self.assertEqual(self.files(self.kept)["flamethrower-before.png"], before["flamethrower-before.png"])
         self.assertEqual(self.asked, [])
 
+    def test_a_before_that_cannot_be_read_is_refused_before_the_emulator(self) -> None:
+        self.done("--before", str(self.kept))
+        whole, written = self.files(self.kept), self.files(self.out)
+        self.asked.clear()
+        notes = json.loads(whole["flamethrower-before.json"])
+        for kind in ("png", "gif", "json"):
+            name = f"flamethrower-before.{kind}"
+            damaged = [None, b"", whole[name][:len(whole[name]) // 2], b"some text"]  # None: the file is gone
+            if kind == "json":
+                damaged += [json.dumps(held).encode() for held in (
+                    [1], {**notes, "frames": "11"}, {key: value for key, value in notes.items() if key != "step"})]
+            for content in damaged:
+                with self.subTest(kind, content=content and content[:20]):
+                    (self.kept / name).unlink() if content is None else (self.kept / name).write_bytes(content)
+                    try:
+                        code, said, complained = self.run_it("--before", str(self.kept), game="new")
+                    finally:
+                        (self.kept / name).write_bytes(whole[name])
+                    self.assertEqual((code, said), (2, ""))
+                    error = complained.splitlines()[-1]
+                    self.assertIn(str(self.kept / name), error)
+                    self.assertIn("--replace-before", error)
+        self.assertEqual((self.asked, self.files(self.out)), ([], written))
+        (self.kept / "flamethrower-before.png").write_bytes(b"")  # and the word it gives does keep a new one
+        self.assertIn("before kept", self.done("--before", str(self.kept), "--replace-before"))
+        self.assertEqual(self.files(self.kept), whole)
+
+    @unittest.skipUnless(importlib.util.find_spec("PIL"), "Pillow is not installed")
+    def test_no_picture_that_is_cut_short_passes_with_the_real_pillow(self) -> None:
+        from PIL import Image
+
+        kept = self.root / "flamethrower-before"
+        sheet, gif = kept.with_suffix(".png"), kept.with_suffix(".gif")
+        pictures = [Image.new("RGB", (48, 32), (60 * i, 9, 9)) for i in range(4)]
+        pictures[0].save(sheet)
+        pictures[0].save(gif, save_all=True, append_images=pictures[1:], duration=30)
+        write(kept.with_suffix(".json"), json.dumps({"step": 4, "frames": 7, "title": "t"}))
+        self.assertEqual(self.script.unfit_before(kept, {"step": 4}), "")
+        for path, cuts in ((sheet, lambda data: (len(data) // 2,)),
+                           # the second: cut between two frames, which Pillow reads as a shorter GIF
+                           (gif, lambda data: (len(data) // 2, data.rindex(b"\x21\xf9\x04")))):
+            data = path.read_bytes()
+            for cut in cuts(data):
+                with self.subTest(path.suffix, cut=cut):
+                    path.write_bytes(data[:cut])
+                    self.assertIn(f"{path} is missing or cannot be read", self.script.unfit_before(kept, {"step": 4}))
+            path.write_bytes(data)
+
+    def test_the_comparison_draws_no_column_twice(self) -> None:
+        def columns(*frames):
+            return [(f"{word} {frame}", f"{game} {frame}") for frame in frames
+                    for word, game in (("before", "old"), ("after", "new"))]
+
+        def last(then, now):
+            return [(f"before {then} (last)", f"old {then}"), (f"after {now} (last)", f"new {now}")]
+
+        # every run's last frame is one that the step shows anyway
+        for then, now, expected in ((9, 9, columns(0, 4) + last(8, 8)),
+                                    (9, 13, columns(0, 4, 8) + last(8, 12)),
+                                    (13, 9, columns(0, 4, 8) + last(12, 8))):
+            with self.subTest(before=then, after=now):
+                self.done("--before", str(self.kept), "--replace-before", frames=then)
+                self.done("--before", str(self.kept), frames=now, game="new")
+                self.assertEqual(self.pictures(self.out / "flamethrower-compare.png"), expected)
+
+    def test_a_move_named_twice_is_played_once_with_before(self) -> None:
+        # the second name stands after the options here, so the parser is told to read it as it reads two names in a row
+        with mock.patch.object(argparse.ArgumentParser, "parse_args", argparse.ArgumentParser.parse_intermixed_args):
+            said = self.done("--before", str(self.kept), "FLAMETHROWER")
+            self.assertEqual(self.asked, ["launch", "FLAMETHROWER"])
+            self.assertEqual((said.count("\n"), said.count("before kept")), (1, 1), said)
+            self.assertNotIn("flamethrower-compare.png", self.files(self.out))  # not a run beside itself
+            self.asked.clear()
+            self.done("FLAMETHROWER")  # without --before, as ever
+            self.assertEqual(self.asked, ["launch", "FLAMETHROWER", "FLAMETHROWER"])
+
+    def test_a_before_that_names_no_folder_is_refused_in_one_line(self) -> None:
+        self.addCleanup(os.chdir, os.getcwd())
+        os.chdir(self.root)  # an empty name is the current folder: not the repository's, should one be taken
+        write(self.root / "a-file", "")
+        for folder, why in (("", "the folder's name is empty"), (" ", "the folder's name is empty"),
+                            (str(self.root / "a-file/before"), "cannot be made (Not a directory)")):
+            with self.subTest(folder=folder):
+                code, said, complained = self.run_it("--before", folder)
+                self.assertEqual((code, said), (2, ""))
+                self.assertIn(why, complained.splitlines()[-1])
+        self.assertEqual((self.asked, sorted(path.name for path in self.root.iterdir())), ([], ["a-file"]))
+
 
 if __name__ == "__main__":
     unittest.main()

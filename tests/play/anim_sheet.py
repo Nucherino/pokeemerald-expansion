@@ -22,7 +22,8 @@ that finds one leaves it as it is, writes its own MOVE.png and MOVE.gif as ever 
 MOVE-compare.png: the pictures of the same frame number one above the other, "before" over "after", time from left
 to right; a picture past the end of the shorter one stays empty, and the last column holds each one's last frame.
 Its path is in the move's line. --step, --user and --target must be what the "before" was made with (--side foe has
-a "before" of its own). --replace-before keeps this run as the "before" instead. DIR: not in agents/results/.
+a "before" of its own). --replace-before keeps this run as the "before" instead. A move named twice is played once.
+A "before" that cannot be read (a file cut short) is refused before the emulator starts. DIR: not in agents/results/.
 
 The battle: the game's first one. From saves/route101-bag.sav a starter is chosen, and while the screen fades
 both Pokémon are overwritten in memory with the user and the target (both Lv50, so no trainer and no items).
@@ -337,6 +338,8 @@ def write_compare(path: Path, then: dict, then_sheet: Path, title: str, shots: l
     counts = (then["frames"], len(shots))
     places = {frame: i for i, frame in enumerate(sheet_frames(counts[0], step))}  # on the sheet from before
     pairs = [(frame, frame) for frame in range(0, max(counts), step)]
+    if all(frame >= count or frame == count - 1 for frame, count in zip(pairs[-1], counts)):
+        pairs.pop()  # as on a plain sheet: it holds nothing that the column of the last frames does not
     pairs.append((counts[0] - 1, counts[1] - 1))  # each one's last
     top, row = TOP + 20, HEIGHT + LABEL + GAP  # a title line for each
     block = 2 * row + 12  # room between one pair of rows and the next
@@ -366,21 +369,44 @@ def write_compare(path: Path, then: dict, then_sheet: Path, title: str, shots: l
     sheet.save(path)
 
 
+def can_be_read(path: Path) -> bool:
+    """Whether the whole of a picture or a GIF can be read, every frame and not only its head. Nothing is drawn."""
+    from PIL import Image
+
+    try:
+        data = path.read_bytes()
+        if data.startswith(b"GIF8") and not data.endswith(b";"):  # Pillow takes a GIF cut between two frames
+            return False
+        with Image.open(path) as picture:
+            for frame in range(getattr(picture, "n_frames", 1)):
+                if frame:
+                    picture.seek(frame)
+                picture.convert("RGB")  # the size alone is in the head, which a file cut short still has
+    except Exception:  # whatever Pillow raises for a broken file: OSError, ValueError, IndexError, zlib.error...
+        return False
+    return True
+
+
 def unfit_before(kept: Path, made_with: dict) -> str:
-    """Why this run cannot be compared with the "before" at `kept` (a path without its suffix); "" if it can, or if
-    there is none."""
-    sheet, notes = kept.with_suffix(".png"), kept.with_suffix(".json")
+    """Why this run cannot be compared with the "before" at `kept` (a path without its suffix) and what to do; "" if it
+    can, or if there is none."""
+    sheet, gif, notes = (kept.with_suffix(suffix) for suffix in (".png", ".gif", ".json"))
     if not sheet.exists() and not notes.exists():
         return ""
+    keep_new = "--replace-before keeps this run as the new \"before\""
+    for picture in (sheet, gif):
+        if not can_be_read(picture):
+            return f"{picture} is missing or cannot be read: {keep_new}"
     try:
         then = json.loads(notes.read_text())
-        whole = sheet.is_file() and then["frames"] > 0 and isinstance(then["title"], str)
+        whole = (isinstance(then["frames"], int) and then["frames"] > 0 and isinstance(then["title"], str)
+                 and all(key in then for key in made_with))
     except (OSError, ValueError, KeyError, TypeError):
         whole = False
     if not whole:
-        return f"{sheet} and its .json are not both whole"
-    other = [f"--{key} {then.get(key)}" for key, value in made_with.items() if then.get(key) != value]
-    return f"{sheet} was made with {' '.join(other)}" if other else ""
+        return f"{notes} is missing or cannot be read, so the picture and its .json are not both whole: {keep_new}"
+    other = [f"--{key} {then[key]}" for key, value in made_with.items() if then[key] != value]
+    return f"{sheet} was made with {' '.join(other)}: run as then, or --replace-before" if other else ""
 
 
 def keep_or_compare(kept: Path, stem: Path, shots: list[Path | None], title: str, made_with: dict, replace: bool) -> str:
@@ -413,6 +439,13 @@ def write_gif(path: Path, shots: list[Path | None]) -> None:
     pictures[0].save(path, save_all=True, append_images=pictures[1:], duration=times, loop=0)
 
 
+def folder(text: str) -> Path:
+    """A folder an option names. An empty one (a shell variable that is not set) would be the current folder."""
+    if not text.strip():
+        raise argparse.ArgumentTypeError("the folder's name is empty")
+    return Path(text)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("moves", nargs="*", metavar="MOVE", help='"Close Combat" or CLOSE_COMBAT')
@@ -421,7 +454,7 @@ def main() -> None:
     parser.add_argument("--side", choices=("player", "foe"), default="player", help="whose the user is")
     parser.add_argument("--step", type=int, default=SHEET_STEP, help="the sheet shows every Nth frame (default %(default)s)")
     parser.add_argument("--out", type=Path, default=REPO / "tests/play/results/anim")
-    parser.add_argument("--before", type=Path, metavar="DIR", help="keep the sheets from before a change there, or compare with them")
+    parser.add_argument("--before", type=folder, metavar="DIR", help="keep the sheets from before a change there, or compare with them")
     parser.add_argument("--replace-before", action="store_true", help="keep this run as the \"before\", in place of the one there")
     parser.add_argument("--list-shared", action="store_true", help="moves that share an animation script")
     arguments = parser.parse_args()
@@ -454,13 +487,17 @@ def main() -> None:
     if before:  # said now, not after the moves have been played
         if before.is_relative_to((REPO / "agents/results").resolve()):
             parser.error("--before: agents/results/ holds stored evidence, name another folder")
-        if before.exists() and not before.is_dir():
+        try:
+            before.mkdir(parents=True, exist_ok=True)
+        except FileExistsError:
             parser.error(f"--before: {before} is not a folder")
+        except OSError as error:
+            parser.error(f"--before: the folder {before} cannot be made ({error.strerror})")
+        constants = list(dict.fromkeys(constants))  # a second play, of the same frames, would be compared with the first
         for constant in constants:
             why = "" if arguments.replace_before else unfit_before(before / f"{constant.lower()}{suffix}-before", made_with)
             if why:
-                parser.error(f"{why}: run as then, or --replace-before")
-        before.mkdir(parents=True, exist_ok=True)
+                parser.error(why)
 
     out = arguments.out.resolve()
     out.mkdir(parents=True, exist_ok=True)

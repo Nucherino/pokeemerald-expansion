@@ -410,8 +410,9 @@ move's script. The printed line and the sheet's title say from which frame the m
 `--before DIR` compares a change. A run that finds no "before" of a move in `DIR` keeps its sheet and GIF there
 (`MOVE-before.png`, `.gif` and `.json`). A later run leaves them and also writes `MOVE-compare.png` next to its
 own sheet, "before" over "after". It takes the same `--step`, `--user` and `--target`: with others it stops before
-the emulator starts. `--side foe` has a "before" of its own. `--replace-before` keeps the run as the new "before".
-`DIR` cannot be in `agents/results/`.
+the emulator starts, and so it does when one of the three files is missing or cannot be read (cut short).
+`--side foe` has a "before" of its own. `--replace-before` keeps the run as the new "before", whatever is there.
+With `--before`, a move named twice is played once. `DIR` cannot be empty or in `agents/results/`.
 
 ## Balance
 
