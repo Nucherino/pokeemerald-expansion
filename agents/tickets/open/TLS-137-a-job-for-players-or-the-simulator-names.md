@@ -3,7 +3,7 @@ id: TLS-137
 team: tools
 owner_team: engineering
 title: A job for players or the simulator names a commit that dev holds
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what eight auditors found and f
 evidence: agents/results/audit-dec30/audit/engineering.json, unsafe item 7 (confirmed)
 depends_on: TLS-121
 paths: agents/orchestrator/run_job.py, agents/orchestrator/tests/test_run_job.py, agents/config/resources.yaml
-assignee: -
+assignee: coder-59
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests
 tokens: 0
@@ -44,3 +44,5 @@ refuses a job whose commit is not in `dev`'s history when its kind says `on dev`
 - 2026-12-30, orchestrator: paths set to 'agents/orchestrator/run_job.py, agents/orchestrator/tests/test_run_job.py, agents/config/resources.yaml' (it was 'agents/orchestrator/run_job.py, agents/orchestrator/tests/test_run_job.py').
 - 2026-12-30, orchestrator: The Proposed change puts a setting for each kind into `agents/config/resources.yaml`, which the paths did not name: added before the approval. That file also holds the owner's approval of what may run; this ticket changes no line of it outside the kinds, and the push that brings it needs a second party's word once TLS-140's guard `gate-inputs` is on `dev`.
 - 2026-12-30, orchestrator: proposed to approved. the owner's answer O27 of Dec 30 (the proposed tool fixes and documents that need no yes); its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json).
+- 2026-12-30, orchestrator: assignee set to 'coder-59' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

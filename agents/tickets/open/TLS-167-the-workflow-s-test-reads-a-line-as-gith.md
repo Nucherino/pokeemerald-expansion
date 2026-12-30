@@ -3,7 +3,7 @@ id: TLS-167
 team: tools
 owner_team: engineering
 title: The workflow's test reads a line as GitHub would, whatever spaces it starts with
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what QA left for follow-up tick
 evidence: the Log of TLS-119, QA's second look of Dec 30 (one should-fix and two notes)
 depends_on: TLS-119
 paths: agents/orchestrator/tests/test_ci.py
-assignee: -
+assignee: coder-57
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_ci.py
 tokens: 0
@@ -49,3 +49,5 @@ The test judges the workflow's lines the same with and without the YAML package,
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-k.md.
 - 2026-12-30, orchestrator: proposed to approved. a tool fix that a verified finding of the audit of Dec 30 asks for; no decision about the game, the story or paid work
 - 2026-12-30, the orchestrator: depends_on set to 'TLS-119' (it was '-').
+- 2026-12-30, orchestrator: assignee set to 'coder-57' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
