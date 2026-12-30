@@ -3,7 +3,7 @@ id: TLS-143
 team: tools
 owner_team: engineering
 title: A result file that is not the machine's is a fault of the round
-status: implementing
+status: testing
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: TLS-111's Log (the reviewer's note and QA's finding of Dec 30: with a 
 depends_on: TLS-113, TLS-121
 paths: agents/orchestrator/aggregate.py, agents/orchestrator/tests/test_aggregate.py, agents/orchestrator/run_job.py, agents/orchestrator/tests/test_run_job.py
 assignee: coder-136
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/evidence_check.py; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -76,3 +76,5 @@ the manifest's `faults` every time the round is collected, with or without `--fr
 - 2026-12-30, doc-keeper-127: Both findings fixed in docs/WORKFLOWS.md, "A round's evidence", in one commit for TLS-143. 1 (must-fix): fixed. The section now says a run without `--check` changes none of the files it reads but writes `manifest.json` over the old one, to look at a stored round with `--check`, and that audit-dec30-sim's stored manifest lacks the gap line a run now prints. Checked by calling collect() without writing: the only difference from the stored file is that one gap; r4 is equal. `audit-dec30-sim --check` exits 0. 2 (should-fix): fixed. The two-branches sentence is kept once, with the `x+y`/`x_y` example merged in; the copy under "Limits" is removed. The `x/y`/`x__y` example went, as `a/b`/`a__b` shows the same case. No made-up repository was built; the file-name behaviour was read from token_file() and tokens_from_branch(). No scratch folder was made. Nothing pushed.
 - 2026-12-30, code-reviewer: verdict accept for commit 2ab569c36a2c555c0f073557835f4ded4a8a8ab2: Second look at the documents of TLS-143 at 2ab569c36a2c555c0f073557835f4ded4a8a8ab2: accept. Both review findings are fixed and agree with the code; the document diff since 1c2050fd touches no code; docs_check, reference --check and ticket.py check pass.
 - 2026-12-30, orchestrator: The four lines above are the agents' own: the writer of this ticket's documents on the integration branch t/docs-j7 (the ticket's code as reviewed at c3786953, then the documents), a reviewer that wrote none of it (fix: one sentence beside the changed text still said that a run of the collector without `--check` changes no stored file, which is untrue for the stored round audit-dec30-sim since this change; one doubled sentence), a second writer that put both right, and the second look: accept at 2ab569c3 (4 agents, 377,725 tokens). What the writer added beyond the builders' proposals: one sentence in the check machine's brief (CHECKER.md, step 6: a line that says the job did not run its command) and one in the pool machine's brief (WORKER.md, step 5); both briefs are read by cloud machines, so QA reads them again. The reviewer's note that the collector's own opening text says 'what --check says' where 'its exit code' would be exact is outside the writer's reach and is kept for a follow-up. Merged as ONE commit (code and documents) once the fourth landing's commit is cut, so that the landing holds only what QA has read.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing. merged as 651f44ef (code as reviewed at c3786953, documents as reviewed at 2ab569c3); its tests run on the merged state
