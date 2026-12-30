@@ -701,22 +701,39 @@ anything but true or false (whether the search was made may also be empty: no se
 
 A seat passes when exactly one agent names it, its role file, model family and effort are the planned ones, the
 runtime's own list holds every withheld name, no withheld tool is loadable, returned by the tool search or named in
-its answer, and it called the tool search once, as asked, and no other tool; the runtime's own call that hands the
-answer back is allowed beside that one search. The search's result has to be in the transcript, without the error
-flag, and be a list of tool names and nothing else: an error fails the seat, and so does an empty or plain-text
-result. The transcript has to hold the list of the tools that can be loaded later. Names are compared by their
-letters and digits alone, without regard to case and without a leading `functions`, so a withheld name is found
-whatever spaces, dots, hyphens or underscores it is spelled with; `SendMessage`, a tool every seat has, is let
-through although it reads like the withheld server's `send_message`. Every answer the seat handed back counts, not
-only the last. The answer has to be the one JSON object the question asks for, with no words and no code fence
-around it. As asked means `select:` and every name of the query that `plan` prints, separated by commas: the
-withheld names and two harmless control tools, NotebookEdit and WebSearch. Their order and the spaces around the
-commas do not matter. A seat that made no search, or asked anything else, does not pass, and its fault says that
-the search was not made as asked. The controls are there because a result alone shows little: a seat that could
-load a control does not pass unless one it could load came back. A seat that could load neither is judged without
-them, and the table says so; its search still has to answer with names and without an error. Where the runtime
-wrote an error in the model's place, the seat fails and what only follows from the error is not listed beside it.
-Exit code 1 means a seat is missing or does not pass.
+its answer, no second answer is found, and it called the tool search once, as asked, and no other tool; the
+runtime's own call that hands the answer back is allowed beside that one search. The search's result has to be in
+the transcript, without the error flag, and be a list of tool names and nothing else: an error fails the seat, and
+so does an empty or plain-text result. The transcript has to hold the list of the tools that can be loaded later.
+
+Names are compared by their letters and digits alone, without regard to case and without a leading `functions`, so
+a withheld name that is a whole entry is found whatever spaces, dots, hyphens or underscores it is spelled with. An
+entry that is one tool name of another server is not looked into. Inside a longer entry, the withheld server's name
+is found however it is spelled, but another withheld name only as a word of its own, spelled as the script spells
+it (the underscore of `send_message` may be left out): `CronCreateTool` and `the Cron Create tool` pass.
+`SendMessage`, a tool every seat has, is let through by that exact spelling only, although it reads like the
+withheld server's `send_message`: `functions.SendMessage`, or a space after it, fails the seat.
+
+Every answer the seat handed back counts, not only the last. The answer has to be the one JSON object the question
+asks for, with no words and no code fence around it. A message of words with no call ends the seat's turn, so it is
+an answer too, and one before the answer that stands fails the seat (before a hand-back, only one that is not the
+object). Two hand-backs are not counted as a second answer (each has to be the object, and the names of both are
+judged), and nor are words after a hand-back. Of an answer that is not accepted, `DIR/seats.json` holds under
+`refused` the tool names it said, stored by the same rules as the other names: every list entry of a JSON object in
+it, and of plain words only what is known to name a tool.
+
+As asked means `select:` and every name of the query that `plan` prints, separated by commas: the withheld names
+and two harmless control tools, NotebookEdit and WebSearch. Their order and the spaces around the commas do not
+matter. A seat that made no search, or asked anything else, does not pass, and its fault says that the search was
+not made as asked. The controls are there because a result alone shows little: a seat that could load a control
+does not pass unless one it could load came back. A seat that could load neither is judged without them, and the
+table says so; its search still has to answer with names and without an error. Where the runtime wrote an error in
+the model's place, the seat fails and what only follows from the error is not listed beside it.
+
+Exit code 1 means a seat is missing or does not pass, or that an agent that names no planned seat gave the
+question's answer. Such an agent's answer is seen only when it is the object as a seat has to give it: with words
+or a fence around it, it raises nothing.
+
 What the probe cannot show: what a seat is offered in another kind of session, or after the runtime changes; the
 result is of the day it was taken.
 

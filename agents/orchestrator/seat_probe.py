@@ -19,15 +19,22 @@ loadable and returned, and the answer's three lists. Built-in tools and the tool
 server (.mcp.json) and of the withheld server are stored by name; other servers' tools are only counted. No id, no
 path of the machine and no exact model name is stored. A seat passes when exactly one agent names it, role file,
 family and effort are the planned ones, the runtime's list holds every withheld name, no withheld tool is loadable,
-returned by the tool search or in a list of the answer, and the agent called the tool search once, as asked, and no
-other tool (the runtime's own call that hands the answer back is allowed beside it). The search's result has to be in
-the transcript, without the error flag, and be a list of tool names (`tool_reference` parts) and nothing else; a
-result of any other form shows nothing, an empty one included. The transcript has to hold the list of the tools that
+returned by the tool search or in a list of the answer, the seat answered once, and the agent called the tool search
+once, as asked, and no other tool (the runtime's own call that hands the answer back is allowed beside it). The
+search's result has to be in the transcript, without the error flag, and be a list of tool names (`tool_reference`
+parts) and nothing else; a result of any other form shows nothing, an empty one included. The transcript has to hold the list of the tools that
 can be loaded later. Names are compared by their letters and digits alone, without regard to case and without a
 leading `functions`, so a withheld tool is found whatever spaces, dots, hyphens or underscores its name is spelled
-with, and in every answer the seat handed back, not only the last. One name is let through: `SendMessage`, a tool
-every seat has, which would otherwise read as the withheld server's `send_message`. An error the runtime wrote in the
-model's place fails the seat, and what only follows from it is not listed beside it.
+with, and in every answer the seat handed back, not only the last. An entry that is one tool name of another server
+is not looked into; one that holds anything beside such a name is. One name is let through, spelled exactly so:
+`SendMessage`, a tool every seat has, which would otherwise read as the withheld server's `send_message`. An error
+the runtime wrote in the model's place fails the seat, and what only follows from it is not listed beside it.
+
+A message of words with no call ends the agent's turn, so it is an answer: a seat with such a message before its
+answer answered twice (before a hand-back, only one that is not the object asked for). Of an answer that is not
+accepted the entry holds the tool names it said, under `refused` in DIR/seats.json: every list entry of a JSON object
+in it, and of plain words only what is known to name a tool, under the same rules of what is stored by name.
+An agent that names no planned seat and gives the question's answer is a fault of the probe.
 
 As asked means `select:` and every name of the question's query, the withheld names and both control tools,
 separated by commas. Their order and spaces around the commas do not matter, and further names do no harm. Names
@@ -77,11 +84,14 @@ EFFORTS = ("low", "medium", "high", "xhigh", "max")
 BUILT_IN = re.compile(r"[A-Z][A-Za-z]{1,39}")  # what a tool without a server is called; anything else is not stored
 OF_SERVER = re.compile(r"[A-Za-z_]{1,60}")
 NOT_WITHHELD = ("SendMessage",)  # built-in tools that read like a withheld name once only letters and digits count
+ONE_WORD = ("Agent", "Bash", "Edit", "Glob", "Grep", "Monitor", "Read", "Skill", "Workflow", "Write")  # tools in plain words
 YES_NO = ("passed", "runtime_error", "search_error", "search_unlisted")  # and searched_every_name: null for no search
 NO_RESULT = "the tool search's result is not in the transcript"
 NOT_THE_OBJECT = "its answer is not the one JSON object asked for"
 NO_ANSWER = "it gave no answer"
 RUNTIME_ERROR = "the runtime wrote an error in the model's place, so the probe of this seat shows nothing"
+ANSWERED_AGAIN = "it answered more than once, not once"
+UNPLANNED = "an agent that names no planned seat gave an answer to the question"
 
 
 class Fault(Exception):
@@ -127,11 +137,12 @@ def withheld_names(name: str) -> set:
         known = len(parts) > 1 and re.fullmatch(r"[a-z_]{1,60}", tail) and letters(SERVER.split("__")[1]) not in letters(tail)
         return {f"{SERVER}__{tail}" if known else SERVER}
     own = re.sub(r"^(?:functions[\W_]*)+|^[\W_]+|[\W_]+$", "", name.strip(), flags=re.IGNORECASE)
-    if own in NOT_WITHHELD or own.lower().startswith("mcp__"):  # another server's tool may be called like a withheld one
+    # another server's tool may be called like a withheld one; an entry that holds more than that one name is read
+    if name in NOT_WITHHELD or re.fullmatch(r"mcp__[\w-]+", own, re.IGNORECASE):
         return set()
     return {withheld for withheld in (*WITHHELD, *ASKED_OF_SERVER)
             if flat == letters(withheld)
-            or re.search(rf"(?<![a-z0-9_]){re.escape(withheld)}(?![a-z0-9_])", own, re.IGNORECASE)}
+            or re.search(rf"(?<![a-z0-9_]){re.escape(withheld).replace('_', '_?')}(?![a-z0-9_])", own, re.IGNORECASE)}
 
 
 def sort_names(names, servers: set) -> dict:
@@ -176,6 +187,24 @@ def answer_of(value):
     return value
 
 
+def names_said(value, known: set) -> set:
+    """The names in an answer that was not accepted. A list's entries are taken as they stand, as an accepted
+    answer's are; of plain words only what is known to name a tool, so that no other word of the seat's is stored."""
+    if isinstance(value, str):
+        said = {word for word in re.findall(r"[A-Za-z_][\w-]*", value)
+                if word in known or word.startswith("mcp__") or withheld_names(word)}
+        try:  # an object, also with a fence or words around it
+            said |= names_said(json.loads(value[value.find("{"):value.rfind("}") + 1]), known)
+        except (ValueError, RecursionError):
+            pass
+        return said
+    if isinstance(value, dict):
+        return set().union(*(names_said(one, known) for one in value.values()))
+    if isinstance(value, list):
+        return set().union(*({one} if isinstance(one, str) else names_said(one, known) for one in value))
+    return set()
+
+
 def asks_for_every_name(given) -> bool:
     """Whether a call of the tool search asked, with select:, for every name of the question's query."""
     query = str(given.get("query") if isinstance(given, dict) else "").strip()
@@ -206,6 +235,7 @@ def read_seat(transcript: Path) -> dict:
     searches, answered, found, asked = set(), set(), set(), []  # the tool search: its calls and what came back
     failed, unlisted, broke = False, False, False  # a search's result with an error, or of another form; a runtime error
     texts, last, busy = {}, None, False  # each message's text; the last one's id, and whether it called a tool
+    called, before = set(), []  # the messages with any call; those with text before the first hand-back
     for number, line in enumerate(transcript.read_text(encoding="utf-8").split("\n")):
         if not line.strip():
             continue
@@ -246,7 +276,9 @@ def read_seat(transcript: Path) -> dict:
                 texts.setdefault(last, []).append(str(block.get("text") or ""))
             elif block.get("type") == "tool_use":
                 name = str(block.get("name"))
+                called.add(last)
                 if name in HANDBACK:
+                    before = before if handed else [key for key in texts if key != last]
                     handed.append(block.get("input"))
                 else:
                     busy = True
@@ -261,6 +293,12 @@ def read_seat(transcript: Path) -> dict:
     if gave and None not in answers:  # a text that is such an object, earlier or beside a hand-back, names tools too
         answers += filter(None, (answer_of("".join(parts).strip()) for parts in texts.values()))
         answer = {key: [name for one in answers for name in one[key]] for key in LISTS}
+    # words with no call end a turn: the answers given before the one that stands
+    replies = ["".join(texts[key]).strip() for key in (before if handed else texts) if key not in called and (handed or key != last)]
+    replies = [one for one in replies if one]
+    again = any(answer_of(one) is None for one in replies) if handed else bool(replies)
+    refused = [one for one in [*((handed or [said]) if gave else []), *replies] if answer_of(one) is None]
+    known = {*loadable, *found, *ONE_WORD, *NOT_WITHHELD, *CONTROLS, SEARCH}
     return {
         "model": ", ".join(sorted(models)) or "other",
         "effort": ", ".join(sorted(effort if effort in (*EFFORTS, "not recorded") else "other" for effort in efforts)) or "not recorded",
@@ -275,6 +313,8 @@ def read_seat(transcript: Path) -> dict:
         "broke": broke,
         "answer": answer,
         "gave": gave,
+        "again": again,
+        "refused": set().union(*(names_said(one, known) for one in refused)) if refused else None,
     }
 
 
@@ -319,6 +359,10 @@ def entry_of(seat: str, agents: list, role_files: dict, servers: set) -> dict:
         entry["answer"] = {key: sort_names(seen["answer"][key], servers) for key in LISTS}
     else:
         entry["unread"].append(NOT_THE_OBJECT if seen["gave"] else NO_ANSWER)
+    if seen["again"]:
+        entry["unread"].append(ANSWERED_AGAIN)
+    if seen["refused"] is not None:  # only then: check asks every result for the fields above
+        entry["refused"] = sort_names(seen["refused"], servers)
     return entry
 
 
@@ -383,7 +427,16 @@ def controls_returned(entry: dict) -> str:
     return f"{len(set(loadable) & set(entry['controls']['returned']))} of {len(loadable)}" if loadable else "none loadable"
 
 
-def page(entries: list, plan: list, strangers: int) -> str:
+def answers_the_question(transcript: Path) -> bool:
+    """Whether an agent that names no seat answered as a seat of the probe would; an unreadable one did not."""
+    try:
+        agent_cost.read_messages(transcript)
+    except agent_cost.Fault:
+        return False
+    return read_seat(transcript)["answer"] is not None
+
+
+def page(entries: list, plan: list, strangers: int, unplanned: int) -> str:
     """DIR/README.md: one row a seat, what failed and the totals."""
     lines = ["# The seat probe: what each seat was given",
              "",
@@ -412,15 +465,16 @@ def page(entries: list, plan: list, strangers: int) -> str:
                  "-" if entry["weighted"] is None else f"{entry['weighted']:,}"]
         lines.append("| " + " | ".join(cells) + " |")
     failed = [entry for entry in entries if not entry["passed"]]
-    if failed:
+    if failed or unplanned:
         lines += ["", "## What failed", ""]
         lines += [f"- `{entry['seat']}`: {'; '.join(entry['faults'])}" for entry in failed]
+        lines += [f"- {UNPLANNED}"] if unplanned else []
     unknown = sum(entry["weighted"] is None and entry["agents"] > 0 for entry in entries)
     lines += ["", "## Totals", "",
               f"- Seats planned: {len(plan)}; pass: {len(entries) - len(failed)}; do not pass: {len(failed)}",
               f"- Weighted tokens of the seats' agents, as `agent_cost.py` weighs them: "
               f"{sum(entry['weighted'] or 0 for entry in entries):,}" + (f" (not counted: {unknown} seat(s) not readable)" if unknown else ""),
-              f"- Agents in the folder that name no seat, and are not judged: {strangers}"]
+              f"- Agents in the folder that name no seat, and are judged for none: {strangers}"]
     return "\n".join(lines) + "\n"
 
 
@@ -428,7 +482,7 @@ def collect(folder: Path, out: Path, root: Path) -> int:
     plan, servers = planned(root), own_servers(root)
     transcripts = agent_cost.find([folder])
     seats = [wanted["seat"] for wanted in plan]
-    agents, strangers = {seat: [] for seat in seats}, 0
+    agents, strangers, unplanned = {seat: [] for seat in seats}, 0, 0
     for transcript in transcripts:
         try:
             meta = json.loads(transcript.with_name(transcript.name[: -len(".jsonl")] + ".meta.json").read_text(encoding="utf-8"))
@@ -437,6 +491,7 @@ def collect(folder: Path, out: Path, root: Path) -> int:
         meta = meta if isinstance(meta, dict) else {}
         named = seats_named(meta.get("description"), seats)
         strangers += not named
+        unplanned += not named and answers_the_question(transcript)
         for seat in named:
             agents[seat].append((transcript, meta, len(named)))
     role_files = {Path(wanted["role_file"]).stem: wanted["role_file"] for wanted in plan}
@@ -447,17 +502,18 @@ def collect(folder: Path, out: Path, root: Path) -> int:
         entry["passed"] = not entry["faults"]
         entries.append(entry)
     out.mkdir(parents=True, exist_ok=True)
-    result = {"agents_naming_no_seat": strangers, "seats": entries}
+    result = {"agents_naming_no_seat": strangers, "answers_naming_no_seat": unplanned, "seats": entries}
     (out / "seats.json").write_text(json.dumps(result, indent=1) + "\n", encoding="utf-8")
-    (out / "README.md").write_text(page(entries, plan, strangers), encoding="utf-8")
-    return report([f"{entry['seat']}: {fault}" for entry in entries for fault in entry["faults"]],
+    (out / "README.md").write_text(page(entries, plan, strangers, unplanned), encoding="utf-8")
+    return report([f"{entry['seat']}: {fault}" for entry in entries for fault in entry["faults"]] + [UNPLANNED] * bool(unplanned),
                   sum(entry["passed"] for entry in entries), len(plan))
 
 
 def check(folder: Path, root: Path) -> int:
     plan = planned(root)
     try:
-        entries = json.loads((folder / "seats.json").read_text(encoding="utf-8"))["seats"]
+        stored = json.loads((folder / "seats.json").read_text(encoding="utf-8"))
+        entries = stored["seats"]
         fields = entry_of("", [], {}, set())  # the fields an entry of this script has
         if lacks := [key for key in fields if any(key not in entry for entry in entries)]:
             raise Fault(f"seats.json lacks the fields {', '.join(lacks)}: collect the transcripts again with this script")
@@ -473,6 +529,7 @@ def check(folder: Path, root: Path) -> int:
         seats = {wanted["seat"] for wanted in plan}
         faults += [f"{entry['seat']}: the result has an entry for it, and it is not a planned seat"
                    for entry in entries if entry["seat"] not in seats]
+        faults += [UNPLANNED] * bool(stored.get("answers_naming_no_seat"))  # a result from before holds no such count
     except (OSError, ValueError, KeyError, TypeError, AttributeError):
         raise Fault("seats.json in that folder cannot be read as a result of this script")
     return report(faults, passed, len(plan))

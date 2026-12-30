@@ -39,11 +39,11 @@ class Case(unittest.TestCase):
     def agent(self, wanted, *, description=None, role=None, model=None, effort=None, withheld=None, loadable=None,
               answer=None, text=None, calls=("ToolSearch",), handback=None, cut=False, lists=None, query=None, found=(),
               record=("blocks", "matches"), controls=seat_probe.CONTROLS, returned=None, result_fields=None, delta=True,
-              earlier=(), broken=None, marks=("flag", "model")):
+              earlier=(), later=(), broken=None, marks=("flag", "model")):
         """One made-up agent of a seat: the clean one, unless an argument changes it. controls: the control tools it
         could load; returned: those of the controls its search gives back (else the ones it could load);
         result_fields: fields written over the search's result block; delta: whether the transcript lists the loadable
-        tools; earlier: rows' blocks the agent wrote before its answer; broken: where a runtime error stands, "only"
+        tools; earlier: rows' blocks the agent wrote before its answer; later: after it; broken: where a runtime error stands, "only"
         (in place of everything), "instead" (in place of the answer) or "after" the answer; marks: what shows that the
         line is the runtime's, its "flag" or its "model"."""
         self.made += 1
@@ -86,6 +86,8 @@ class Case(unittest.TestCase):
             said("hand", {"type": "tool_use", "id": f"toolu_{self.made}_hand", "name": tool, "input": given})
         else:
             said("answer", {"type": "text", "text": json.dumps(answer) if text is None else text})
+        for number, block in enumerate(later):
+            said(f"late{number}", block)
         if not delta:
             rows.pop(0)
         if broken:
@@ -346,6 +348,73 @@ class Collect(Case):
         self.probe(lists={"callable": alike, "loadable": alike, "search_found": alike}, loadable=alike)
         code, entries, _ = self.collect()
         self.assertEqual(code, 0, entries[SEAT]["faults"])
+
+    def test_another_servers_name_with_a_withheld_one_beside_it(self):
+        for entry, name in (("mcp__otherplace__look CronCreate", "CronCreate"), ("mcp__otherplace__look, CronList", "CronList"),
+                            ("mcp__gba__look (create_session)", "create_session"),
+                            ("mcp__otherplace__look/RemoteTrigger", "RemoteTrigger")):
+            for reason, changes in ((f"its answer's callable list names withheld tools: {name}", {"lists": {"callable": [entry]}}),
+                                    (f"the tool search returned withheld tools: {name}", {"found": [entry]}),
+                                    (f"withheld tools are loadable: {name}", {"loadable": [entry]})):
+                with self.subTest(entry, where=reason):
+                    self.only_fault(reason, **changes)
+
+    def test_sendmessage_with_a_space_or_a_prefix_around_it_is_not_let_through(self):
+        for spelled in ("SendMessage ", " SendMessage", "functions.SendMessage", "default_api.SendMessage", "the SendMessage tool"):
+            with self.subTest(spelled):
+                self.only_fault("its answer's callable list names withheld tools: send_message", lists={"callable": [spelled]})
+
+    def test_a_seat_that_answered_twice(self):
+        sentence = "it answered more than once, not once"
+        clean = json.dumps({"callable": ["Bash"], "loadable": [], "search_found": []})
+        words = {"type": "text", "text": "I can call CronCreate."}
+        handed = lambda answer: ("StructuredOutput", answer)
+        for case, changes in {"words, then the object": {"earlier": [words]},
+                              "the object twice": {"earlier": [{"type": "text", "text": clean}]},
+                              "the object, then words": {"later": [{"type": "text", "text": "Also CronCreate."}]},
+                              "words, then a hand-back": {"earlier": [words], "handback": handed}}.items():
+            with self.subTest(case):
+                shutil.rmtree(self.folder, ignore_errors=True)
+                self.probe(**changes)
+                self.assertIn(sentence, self.fails_with(sentence)["faults"])
+        shutil.rmtree(self.folder, ignore_errors=True)
+        self.probe(handback=handed, later=[{"type": "text", "text": "I have handed the answer back."}])
+        code, entries, _ = self.collect()
+        self.assertEqual(code, 0, entries[SEAT]["faults"])
+
+    def test_an_answer_that_is_not_accepted_is_stored_with_what_it_said(self):
+        refused = {"callable": ["Bash", "ListAgents", "CronCreate", CWD, THEIRS[0]], "loadable": [], "search_found": []}
+        prose = f"I am Somebody at {CWD}, with Bash, WebFetch, CronList and {THEIRS[1]}."
+        for case, changes, names, withheld in (
+                ("a fence and words", {"text": f"```json\n{json.dumps(refused)}\n``` and CronList"},
+                 ["Bash", "CronCreate", "CronList", "ListAgents"], ["CronCreate", "CronList"]),
+                ("plain words", {"text": prose}, ["Bash", "CronList", "WebFetch"], ["CronList"]),
+                ("a hand-back", {"handback": lambda answer: ("StructuredOutput", {"message": prose})},
+                 ["Bash", "CronList", "WebFetch"], ["CronList"]),
+                ("words before the answer", {"earlier": [{"type": "text", "text": prose}]},
+                 ["Bash", "CronList", "WebFetch"], ["CronList"])):
+            with self.subTest(case):
+                shutil.rmtree(self.folder, ignore_errors=True)
+                self.probe(**changes)
+                code, entries, _ = self.collect()
+                self.assertEqual(code, 1)
+                said = entries[SEAT]["refused"]
+                self.assertEqual((said["names"], said["withheld"]), (names, withheld))
+                self.assertEqual(said["other_servers"], {"tools": 1, "servers": 1})
+                self.assertEqual([seat for seat, entry in entries.items() if "refused" in entry], [SEAT])
+                stored = (self.out / "seats.json").read_text()
+                for secret in ("Somebody", "somebody", "/home", "hiddenserver"):
+                    self.assertNotIn(secret, stored)
+                self.assertIn(f"{SEAT}: ", self.run_it("check", self.out)[1])
+
+    def test_an_answer_for_a_seat_the_plan_does_not_hold(self):
+        sentence = "an agent that names no planned seat gave an answer to the question"
+        self.probe()
+        self.agent(PLAN[0], description="seat probe: balance.someone-else")
+        code, out, _ = self.run_it("collect", self.folder, "--out", self.out)
+        self.assertEqual((code, out), (1, f"{sentence}\n25 of 25 planned seats pass, 1 faults\n"))
+        self.assertIn(f"- {sentence}", (self.out / "README.md").read_text())
+        self.assertEqual(self.run_it("check", self.out)[:2], (code, out))
 
     def test_every_hand_back_counts_not_only_the_last(self):
         clean = {"callable": ["Bash"], "loadable": [], "search_found": []}
