@@ -3,7 +3,7 @@ id: TLS-113
 team: tools
 owner_team: engineering
 title: A pool job's own record frees its slot, so one session can serve a slot's next job
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/ledger.md, section 4, O15; agents/orchestra
 depends_on: TLS-108
 paths: agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, agents/orchestrator/WORKER.md
 assignee: coder-15
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json
 tokens: 0
 ---
@@ -54,3 +54,8 @@ ended. A job nobody has a record of still needs `--session-ended`.
 - 2026-12-30, orchestrator: proposed to approved.
 - 2026-12-30, the orchestrator: assignee set to 'coder-15' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, code-reviewer: review of d32675cf: ACCEPT. Only the ticket's three paths changed, no frozen file, no line of an existing test removed. Every 'Accepted when' line is met by a test that fails without the change: dropping the try comparison gave 38 failures, the exit-code check 8, letting slot-lost take a record 2, the end check 1; the base scheduler.py gave 8 failures and 59 errors. No record wrongly frees a slot among another job, try, commit, ROM or command, a missing end, a wrong state or exit code, an unreadable file or one that is no object. The replay of lost-slot.json is byte for byte as at 2e7cc913. Notes: the record's slot and its times are not compared (a try number is not reused on another slot with today's commands; TLS-122 keeps it so or compares the slot); the refusal without a record and the STOP order still name only --session-ended; WORKER.md does not say how a kept session pushes after its second job (for the validation round).
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, orchestrator: merged as a79ebc4b with the text of docs/WORKFLOWS.md, 'Jobs and locks' (the two ways a slot comes free). After the merge: test_scheduler.py 53 tests OK, the replay prints 35 lines, docs_check and check_config 0 faults.

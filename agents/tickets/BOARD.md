@@ -2,11 +2,16 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Implementing (12)
+## Review (1)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
-| [TLS-113](open/TLS-113-a-pool-job-s-own-record-frees-its-slot-s.md) | tools | engineering | A pool job's own record frees its slot, so one session can serve a slot's next job | high | 1 | normal | **yes** 2026-12-30 | coder-15 |  |
+| [TLS-113](open/TLS-113-a-pool-job-s-own-record-frees-its-slot-s.md) | tools | engineering | A pool job's own record frees its slot, so one session can serve a slot's next job | high | 1 | normal | **yes** 2026-12-30 | coder-15 | code-reviewer |
+
+## Implementing (11)
+
+| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
+|---|---|---|---|---|---|---|---|---|---|
 | [TLS-121](open/TLS-121-a-pool-machine-takes-the-approval-and-th.md) | tools | engineering | A pool machine takes the approval and the kinds from dev, and a refused second run writes no record | high | 1 | normal |  | coder-16 |  |
 | [TLS-142](open/TLS-142-the-seat-probe-is-a-script-and-the-probe.md) | tools | engineering | The seat probe is a script, and the probe the owner approved is run with it | normal | 2 | normal | **yes** 2026-12-30 | coder-9 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
