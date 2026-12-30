@@ -3,7 +3,7 @@ id: TLS-185
 team: tools
 owner_team: engineering
 title: The guard over what approves a paid job also names the scripts that start players
-status: proposed
+status: approved
 resume: -
 priority: low
 needs_owner: no
@@ -49,3 +49,4 @@ changes what approves the job.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-u.md.
 - 2026-12-30, orchestrator: Not approved by the orchestrator: this ticket widens a guard (a push that changes one of three more scripts needs a second party's word), so it changes what every later push is asked. The questions page, point 26, asks the owner whether a follow-up found in a review may be filed as approved only when it changes no rule; until that answer this ticket stays proposed. Nothing is built for it.
+- 2026-12-30, the orchestrator: proposed to approved. The owner's answer of Dec 30, 16:25 UTC (O30, "2) B": "B (best fit): build all four now, with reviewer and QA as always.", of TLS-184, TLS-185, TLS-193 and TLS-199).

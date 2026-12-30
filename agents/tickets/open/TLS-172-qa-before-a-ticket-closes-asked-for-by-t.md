@@ -3,11 +3,11 @@ id: TLS-172
 team: tools
 owner_team: engineering
 title: QA before a ticket closes: asked for by the tool, or left to the orchestrator
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2026-12-30: B (best fit): it refuses for tickets that touch the game, a check or the push gate; documents close on the reviewer's word. (The owner's "5) B" of Dec 30, 16:25 UTC, to the orchestrator's question of 16:21 UTC, "QA before a ticket closes"; the audit's ledger, section 4, O33.)
 size: small
 seen: 1
 found_by: The orchestrator, the audit of Dec 30: follow-up tickets from the four group audits, the seat probe, and the reviews of the gate's and the check machines' tickets
@@ -45,3 +45,6 @@ Built only after the owner's choice, as the chosen form.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-l.md.
 - 2026-12-30, orchestrator: depends_on set to 'TLS-171' (it was '-').
+- 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "B (best fit): it refuses for tickets that touch the game, a check or the push gate; documents close on the reviewer's word. (The owner's "5) B" of Dec 30, 16:25 UTC, to the orchestrator's question of 16:21 UTC, "QA before a ticket closes"; the audit's ledger, section 4, O33.)"
+- 2026-12-30, the orchestrator: proposed to approved. The owner chose the form on Dec 30 (O33): the tool refuses to close a ticket whose paths touch the game, a check or the push gate without QA's verdict for its last commit; documents and records close on the reviewer's word.
+- 2026-12-30, orchestrator: What is built, by the owner's choice: the middle form of 'Proposed change'. The other two forms are not built. In the audit of Dec 30 every change, documents too, still gets QA before it closes (the brief of that day asks it of the audit's own work); the tool's rule asks less of a document and forbids nothing.

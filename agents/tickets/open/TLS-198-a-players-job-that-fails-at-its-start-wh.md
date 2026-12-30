@@ -3,11 +3,11 @@ id: TLS-198
 team: tools
 owner_team: engineering
 title: A players job that fails at its start: whether the queue tries once more, and what the second try may meet
-status: proposed
+status: approved
 resume: -
 priority: high
 needs_owner: yes
-owner_yes: -
+owner_yes: 2026-12-30: A (heavily recommended): no automatic second try for paid jobs; a failed start comes back to me. (The owner's "6) A" of Dec 30, 16:25 UTC, to the orchestrator's question of 16:21 UTC, "A paid player job that fails at its start"; the audit's ledger, section 4, O34.)
 size: normal
 seen: 2
 found_by: The orchestrator, the audit of Dec 30: found by QA of nine merged tool fixes and by the reviewers of TLS-154 and TLS-129
@@ -56,3 +56,6 @@ One of these, on the owner's word:
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-ab.md.
 - 2026-12-30, orchestrator: Stays `proposed`: it needs the owner's word (a rule on whether a paid job may be started a second time without a person looking). Put to the owner in the questions page with three options. No players job can start today.
 - 2026-12-30, orchestrator: From the documents' review of TLS-129 (Dec 30, at `f2b81bdc`): the machine's brief (`agents/players/fleet_machine.md`, step 3) told a worker to run the start line again after a launcher dies, which can start a second session on a game whose session still runs; the same doubt as the queue's second try. The brief gets a warning in TLS-129's documents (look first, report instead of starting again while one runs); the queue's rule is this ticket and waits for the owner.
+- 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "A (heavily recommended): no automatic second try for paid jobs; a failed start comes back to me. (The owner's "6) A" of Dec 30, 16:25 UTC, to the orchestrator's question of 16:21 UTC, "A paid player job that fails at its start"; the audit's ledger, section 4, O34.)"
+- 2026-12-30, the orchestrator: proposed to approved. The owner chose the form on Dec 30 (O34): the two players kinds get retries: 0; a failed start comes back to the orchestrator.
+- 2026-12-30, orchestrator: What is built, by the owner's choice: the first form of 'Proposed change' (retries: 0 for the two players kinds; a failed players job stops and comes back to the orchestrator). The start line's own refusal (the second form) is not built. No players job may start: nothing is started to show it; the queue's rule is shown in a made-up queue with the real settings.

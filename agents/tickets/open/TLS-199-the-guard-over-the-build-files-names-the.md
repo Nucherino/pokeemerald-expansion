@@ -3,7 +3,7 @@ id: TLS-199
 team: tools
 owner_team: engineering
 title: The guard over the build files names the make files the build includes and runs in other folders
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: no
@@ -56,3 +56,4 @@ does. No check is asked for fewer files and no guard is narrowed.
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-ac.md.
+- 2026-12-30, the orchestrator: proposed to approved. The owner's answer of Dec 30, 16:25 UTC (O30, "2) B": "B (best fit): build all four now, with reviewer and QA as always.", of TLS-184, TLS-185, TLS-193 and TLS-199).

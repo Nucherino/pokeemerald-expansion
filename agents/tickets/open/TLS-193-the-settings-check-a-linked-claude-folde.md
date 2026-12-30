@@ -3,11 +3,11 @@ id: TLS-193
 team: tools
 owner_team: engineering
 title: The settings check: a linked `.claude` folder, hooks in a role file's head, and a key written another way
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2026-12-30: B (best fit): build all four now, with reviewer and QA as always. (The owner's "2) B" of Dec 30, 16:25 UTC, to the orchestrator's question of 16:21 UTC, "Four follow-ups that make a check stricter (TLS-184, 185, 193, 199 — not approved, not built)"; the audit's ledger, section 4, O30.)
 size: normal
 seen: 2
 found_by: The orchestrator, the audit of Dec 30: found by the reviewers of TLS-183, TLS-175 and TLS-182, and by the second landing
@@ -58,3 +58,5 @@ the four ways above.
 - 2026-12-30, orchestrator: Measured by TLS-188's builder and its reviewer on Dec 30 (at `0e2f6078`, made-up repositories), more exact than the line above: behind a link in place of the root's `.claude` or `.claude/agents` a permission mode in a role file IS found (1 fault); behind a link at `app/.claude`, `app/.claude/agents` or a sub-folder of role files it is not (0 faults); a second settings file behind a linked `.claude` is not found. Also for this ticket's list: in a launcher, an unquoted `--model` or `--effort` inside a command string can take the place of the usage line's count with 0 faults.
 - 2026-12-30, orchestrator: From the fix round of TLS-188 and its second look (Dec 30, at `d8d5e4b1`), two more for this ticket's list, both in a launcher's command string: an unquoted `-m opus` is not seen while the usage line is kept (only a quoted `-m` is counted; neither agent checked whether the `claude` program takes `-m`); and a flag whose value is joined on from a second string (`"... --model " + name`) takes the usage line's place unseen.
 - 2026-12-30, orchestrator: From QA of TLS-188 (batch G, Dec 30), tried on made-up copies: `x = "claude -p hi -m opus"` and `x = ["--mo" "del", "opus"]` appended to `playthrough.py` or `interview.py` give 0 faults with the old check and the new. Both are on this ticket's list already; when it is built, the check's opening text (lines 26 to 29) and the teams guide name what is still not seen, so that neither reads as a whole list.
+- 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "B (best fit): build all four now, with reviewer and QA as always. (The owner's "2) B" of Dec 30, 16:25 UTC, to the orchestrator's question of 16:21 UTC, "Four follow-ups that make a check stricter (TLS-184, 185, 193, 199 — not approved, not built)"; the audit's ledger, section 4, O30.)"
+- 2026-12-30, the orchestrator: proposed to approved. The owner's yes of Dec 30 (O30): the four follow-ups that make a check stricter are built now, with reviewer and QA.
