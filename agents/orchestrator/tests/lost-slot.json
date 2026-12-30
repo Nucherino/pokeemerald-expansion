@@ -1,5 +1,5 @@
 {
- "about": "A made-up day for `scheduler.py replay`: a slot is lost twice, a job runs too long, and no slot is free again before its session has been ended (a done or failed job's own record, given with --record, would free its slot too; this day gives none). The settings below exist only inside this replay; nothing here is approved, and nothing is started.",
+ "about": "A made-up day for `scheduler.py replay`: a slot is lost and its simulator job stops at that first failure (no second try: what the day asks of that job later is refused), a job runs too long, and no slot is free again before its session has been ended (a done or failed job's own record, given with --record, would free its slot too; this day gives none). The settings below exist only inside this replay; nothing here is approved, and nothing is started.",
  "settings": {
   "pool": {"slots": 6, "idle_simulator_allowed": false},
   "spending": {"approved": true, "approved_on": "2027-01-05", "owner_words": "made up for the replay", "allowance_checked": "made up for the replay", "marks": [1000000], "covers": {"kinds": ["sim-share", "story-check"], "machines": 6, "until": "2027-01-06T00:00:00Z"}}
@@ -7,9 +7,9 @@
  "steps": [
   {"at": "2027-01-05T09:00:00Z", "add": [
    {"id": "sim-fire", "kind": "sim-share", "where": "pool", "round": "r9", "commit": "1111111111111111111111111111111111111111", "rom_sha1": "2222222222222222222222222222222222222222",
-    "command": ["uv", "run", "agents/sim/sim.py", "-j", "4", "--out", "agents/results/rounds/r9/jobs/sim-fire/sim.csv", "--summary", "agents/results/rounds/r9/jobs/sim-fire/summary.csv", "--types", "FIRE"], "key": "hash-aaaa:FIRE", "owner_yes": {"date": "2027-01-05", "words": "made up for the replay"}},
+    "command": ["uv", "run", "agents/sim/sim.py", "-j", "4", "--out", "agents/results/rounds/r9/jobs/sim-fire/sim.csv", "--summary", "agents/results/rounds/r9/jobs/sim-fire/summary.csv", "--types", "FIRE"], "key": "hash-aaaa:FIRE", "owner_yes": {"date": "2027-01-05", "words": "made up for the replay", "until": "2027-01-06"}},
    {"id": "sim-water", "kind": "sim-share", "where": "pool", "round": "r9", "commit": "1111111111111111111111111111111111111111", "rom_sha1": "2222222222222222222222222222222222222222",
-    "command": ["uv", "run", "agents/sim/sim.py", "-j", "4", "--out", "agents/results/rounds/r9/jobs/sim-water/sim.csv", "--summary", "agents/results/rounds/r9/jobs/sim-water/summary.csv", "--types", "WATER"], "key": "hash-aaaa:WATER", "owner_yes": {"date": "2027-01-05", "words": "made up for the replay"}},
+    "command": ["uv", "run", "agents/sim/sim.py", "-j", "4", "--out", "agents/results/rounds/r9/jobs/sim-water/sim.csv", "--summary", "agents/results/rounds/r9/jobs/sim-water/summary.csv", "--types", "WATER"], "key": "hash-aaaa:WATER", "owner_yes": {"date": "2027-01-05", "words": "made up for the replay", "until": "2027-01-06"}},
    {"id": "story", "kind": "story-check", "where": "pool", "commit": "1111111111111111111111111111111111111111", "rom_sha1": "2222222222222222222222222222222222222222",
     "command": ["uv", "run", "tests/play/story_check.py", "-j", "4"], "key": "story:1111111111", "owner_yes": {"date": "2027-01-05", "words": "made up for the replay"}}
   ]},
@@ -28,7 +28,7 @@
   {"at": "2027-01-05T09:58:00Z", "event": {"what": "slot-lost", "job": "sim-fire", "session_ended": true}},
   {"at": "2027-01-05T09:59:00Z", "add": [
    {"id": "sim-fire-again", "kind": "sim-share", "where": "pool", "round": "r9", "commit": "1111111111111111111111111111111111111111", "rom_sha1": "2222222222222222222222222222222222222222",
-    "command": ["uv", "run", "agents/sim/sim.py", "-j", "4", "--out", "agents/results/rounds/r9/jobs/sim-fire-again/sim.csv", "--summary", "agents/results/rounds/r9/jobs/sim-fire-again/summary.csv", "--types", "FIRE"], "key": "hash-aaaa:FIRE", "owner_yes": {"date": "2027-01-05", "words": "made up for the replay"}}
+    "command": ["uv", "run", "agents/sim/sim.py", "-j", "4", "--out", "agents/results/rounds/r9/jobs/sim-fire-again/sim.csv", "--summary", "agents/results/rounds/r9/jobs/sim-fire-again/summary.csv", "--types", "FIRE"], "key": "hash-aaaa:FIRE", "owner_yes": {"date": "2027-01-05", "words": "made up for the replay", "until": "2027-01-06"}}
   ]},
   {"at": "2027-01-05T10:00:00Z", "plan": true},
   {"at": "2027-01-05T10:02:00Z", "event": {"what": "started", "job": "sim-fire", "slot": 3}},

@@ -60,13 +60,13 @@ python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-s
 ...
 2027-01-05T09:55:00Z LOOK: sim-fire on slot 3 has sent no 'still running' file for 35 minutes (two are ...
 2027-01-05T09:56:00Z REFUSED: sim-fire: end the session of slot 3 first (a slot is free only when its ...
-2027-01-05T09:58:00Z sim-fire: slot-lost (the slot was lost), try 1: back in the queue
+2027-01-05T09:58:00Z sim-fire: slot-lost (the slot was lost), try 1: stopped, a ticket is asked for
 ...
-2027-01-05T10:41:00Z TICKET: sim-fire failed 2 times (the slot was lost) and is stopped: open a ticket for it.
+2027-01-05T10:00:00Z TICKET: sim-fire failed 1 times (the slot was lost) and is stopped: open a ticket for it.
 ...
 2027-01-05T11:40:00Z STOP: story on slot 1 has run 155 minutes, and a story-check may take 150: stop it, ...
 ...
-end: sim-fire: stopped, sim-share, pool, try 2, the slot was lost
+end: sim-fire: stopped, sim-share, pool, try 1, the slot was lost
 end: sim-water: done, sim-share, pool, try 0
 end: story: assigned, story-check, slot 1, try 1, timed-out
 end: 3 jobs: 0 waiting, 1 assigned, 0 running, 1 done, 1 stopped
@@ -94,7 +94,7 @@ A plan's lines are orders for the orchestrator's session. Do not run a command t
 | `WAITS:` | a slot or the machine is taken, or an entry that may be running cannot be read | as the line says |
 | `LOOK:` | a job is silent, or got a slot and never started | the orchestrator looks at that session |
 | `STOP:` | a job has run longer than its kind may | the orchestrator stops it |
-| `TICKET:` | a job failed after its last retry | the orchestrator opens a ticket |
+| `TICKET:` | a job failed and has no retry left | the orchestrator opens a ticket |
 | `INVALID:` | an entry of the queue is not whole | the orchestrator puts it right |
 
 A held job's line, as `test_add_a_dry_run_a_plan_and_what_happened` expects it:

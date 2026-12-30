@@ -516,8 +516,10 @@ With `--before`, a move named twice is played once. `DIR` cannot be empty or in 
   again. `--rate`, the fights a second of one machine, has no default: no stored run says
   how long it took (`plan.py` reckons with 2.5). The script takes the ROM's sha1 from this checkout's build (or
   `--built FOLDER`) and does not check that the ROM was built from `--commit`. The owner's dated yes is given with
-  `--yes-date` and `--yes-words`, or left out, and then the queue holds the jobs ("Jobs and locks": what else
-  holds a job).
+  `--yes-date`, `--yes-words` and `--yes-until` (the last day it is good for, UTC): all three or none. With none
+  the queue holds the jobs. The script fills in no day of its own. It writes no plan file for one or two of the
+  three, for a yes the queue would not take or for one whose last day is over ("Jobs and locks": a yes, and what
+  else holds a job).
 - `python3 agents/sim/bands.py CSV…` reads results against the bands from before; `uv run agents/sim/boss_teams.py FIRE` shows the
   teams the game really builds; `python3 agents/sim/check_sets.py` lists boss moves a Pokémon can't learn (the Leaders,
   the Elite Four and the Champion, or the trainers you name) and ends with 1 when it lists one.
@@ -813,7 +815,8 @@ plans. The file starts nothing.
     the entry right, set its state, or take it out.
 
   `python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json` plays a made-up day
-  with a made-up clock: a slot lost twice, a run that takes too long, a second failure that asks for a ticket.
+  with a made-up clock: a slot lost, so that its simulator job stops at that first failure and a ticket is asked
+  for, and a run that takes too long.
 - A job runs on a machine through `python3 agents/orchestrator/run_job.py ID --here` (the orchestrator's machine,
   this checkout's queue) or `… ID --slot N` (a pool machine, the queue as `dev` has it): it refuses a job that is
   not the queue's, is not whole, is held, is of another commit or another ROM, and, with `--slot`, one whose commit

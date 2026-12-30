@@ -103,7 +103,7 @@ game.
 
 ## Step 4: play a made-up day
 
-The queue is empty, so to see it work you use `replay`. It reads a file with invented jobs, events and times, and
+To watch a whole day of orders, you use `replay`. It reads a file with invented jobs, events and times, and
 prints every decision. It writes nothing and starts nothing. The times are taken from the file, not from your
 clock, so you get the same lines on any day.
 
@@ -148,7 +148,7 @@ is cut.
 2027-01-05T09:40:00Z nothing to do
 2027-01-05T09:55:00Z LOOK: sim-fire on slot 3 has sent no 'still running' file for 35 minutes ...
 2027-01-05T09:56:00Z REFUSED: sim-fire: end the session of slot 3 first ...
-2027-01-05T09:58:00Z sim-fire: slot-lost (the slot was lost), try 1: back in the queue
+2027-01-05T09:58:00Z sim-fire: slot-lost (the slot was lost), try 1: stopped, a ticket is asked for
 ```
 
 - At 09:40 one note is missing, which is not enough: `nothing to do`.
@@ -156,37 +156,37 @@ is cut.
 - `REFUSED`: the job was reported lost while its session may still be alive. A note that does not arrive looks
   the same as a dead machine. If the slot were given away now, two machines could do one job. (The cut part
   says "a failed push": to **push** is to send saved work to the shared copy, which is how the notes arrive.)
-- After the session was ended, the loss is recorded. This kind allows one retry, so the job waits again.
+- After the session was ended, the loss is recorded. A simulator job gets no second try (`retries: 0`): it stops
+  at its first failure, and a **ticket** (a small file that holds one finding) is asked for.
 
 ### The same work is not queued twice
 
 ```
 2027-01-05T09:59:00Z REFUSED: sim-fire-again: the job sim-fire already has its key (hash-aaaa:FIRE): ...
-2027-01-05T10:00:00Z START: slot 3 takes sim-fire (sim-share) at commit 1111111111: a session with ...
-2027-01-05T10:02:00Z sim-fire: started on slot 3
+2027-01-05T10:00:00Z TICKET: sim-fire failed 1 times (the slot was lost) and is stopped: open a ticket for it.
+2027-01-05T10:02:00Z REFUSED: sim-fire is stopped: only a job that has a slot, or one that runs here, is started
 2027-01-05T10:05:00Z story: still running
 ```
 
 A job's **key** is a short name for what it measures. A second job with the same key would pay for the same
-answer again, so it is refused, unless it says that it is a repeat on purpose. The first one gets a slot for its
-second try.
+answer again, so it is refused, unless it says that it is a repeat on purpose. `TICKET` asks the orchestrator
+to write the fault down as a ticket, and it asks once. A stopped job is not started again.
 
-### A second failure
+### A job that is done, and one that is stopped
 
 ```
 2027-01-05T10:09:00Z REFUSED: sim-water: end the session of slot 4 first ...
 2027-01-05T10:10:00Z sim-water: done
 2027-01-05T10:35:00Z story: still running
-2027-01-05T10:40:00Z sim-fire: slot-lost (the slot was lost), try 2: stopped, a ticket is asked for
-2027-01-05T10:41:00Z TICKET: sim-fire failed 2 times (the slot was lost) and is stopped: open a ticket for it.
+2027-01-05T10:40:00Z REFUSED: sim-fire is stopped: only a job with a slot, or one that runs, fails or ...
+2027-01-05T10:41:00Z nothing to do
 2027-01-05T10:42:00Z nothing to do
 ```
 
 The refusal at 10:09 shows that `done` alone does not free a slot. The orchestrator says that the session has
 been ended, as the made-up day does at 10:10, or it gives the job's own **record** (a small file that says how
-the job ended) and keeps the session. A job that fails past its retries stops. `TICKET` asks the orchestrator
-to write the fault down as a **ticket** (a small file that holds one finding), and it asks once: the next plan
-has nothing to add.
+the job ended) and keeps the session. At 10:40 the made-up day reports the lost job once more. A stopped job
+cannot fail a second time, so the report is refused, and the next plans have nothing to add.
 
 ### A job takes too long
 
@@ -204,7 +204,7 @@ orchestrator. The job fails as `timed-out` and gets its one retry.
 ### The end of the day
 
 ```
-end: sim-fire: stopped, sim-share, pool, try 2, the slot was lost
+end: sim-fire: stopped, sim-share, pool, try 1, the slot was lost
 end: sim-water: done, sim-share, pool, try 0
 end: story: assigned, story-check, slot 1, try 1, timed-out
 end: 3 jobs: 0 waiting, 1 assigned, 0 running, 1 done, 1 stopped

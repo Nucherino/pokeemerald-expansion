@@ -2,8 +2,8 @@
 
     python3 agents/sim/calibration/plan.py … | python3 agents/orchestrator/sim_jobs.py - --round ROUND --commit SHA --rate N
     python3 agents/orchestrator/sim_jobs.py FILE… --round ROUND --commit SHA --rate N [--minutes M] [--where pool|here]
-                                            [--built FOLDER] [--yes-date DAY --yes-words "..."] [--out FILE] [--queue FILE]
-                                            [--builds-on RESULT…]
+                                            [--built FOLDER] [--yes-date DAY --yes-words "..." --yes-until DAY]
+                                            [--out FILE] [--queue FILE] [--builds-on RESULT…]
 
 It writes the plan's file for `scheduler.py add` and nothing else: it starts no fight, no machine and no session,
 and it reads the queue without writing it. FILE holds the lines agents/sim/calibration/plan.py prints (`-`: they
@@ -32,8 +32,10 @@ own fights, each once. -n cannot be cut: sim.py counts the teams from the first.
 reckons with 2.5 (BAL-026: 130 to 220 a minute on four cores). A part is cut to --minutes (default: the kind's) at
 that rate, the emulators' start included, so give a slower rate or fewer minutes than the kind's to leave room.
 
-A simulator job needs the owner's dated yes. The script writes the one it is given (it cannot know who said it) and
-none otherwise; the queue then holds the job. It refuses what the queue of this checkout would not take.
+A simulator job needs the owner's dated yes, and a yes names its last day. The script writes the one it is given (it
+cannot know who said it): --yes-date, --yes-words and --yes-until, all three or none, and no day of its own. Without
+them it writes no yes, and the queue then holds the job. It refuses what the queue of this checkout would not take,
+and a yes the queue would hold a job for (its last day over). `scheduler.py add` ties the yes to the job it stands in.
 """
 import argparse
 import hashlib
@@ -160,11 +162,12 @@ def plan(args) -> int:
     if not 0 < minutes <= limit:
         raise No(f"--minutes is above 0 and at most the {limit} a {KIND} job may take")
     now = scheduler.now_text()
-    yes = None
-    if args.yes_date is not None or args.yes_words is not None:
-        yes = {"date": args.yes_date, "words": args.yes_words}
-        if not scheduler.dated_yes(yes, now):
-            raise No("the owner's yes is a day up to today (like 2026-12-30) and the owner's words: both, or neither")
+    yes, given = None, (args.yes_date, args.yes_words, args.yes_until)
+    if any(word is not None for word in given):
+        yes = {"date": args.yes_date, "words": args.yes_words, "until": args.yes_until}
+        if None in given or not scheduler.dated_yes(yes, now):
+            raise No("the owner's yes is a day up to today (like 2026-12-30), the owner's words and the last day it is good for "
+                     "(--yes-date, --yes-words, --yes-until): all three, or none")
     commit = gate_parts.commit_of(args.commit)
     rom_file = args.built / "app/pokeemerald.gba"
     if not rom_file.is_file():
@@ -183,6 +186,11 @@ def plan(args) -> int:
     jobs = [job(part, args.round, args.where, commit, rom, args.rate, yes, earlier.get(file_name(part["--out"][0]), []))
             for own in parts for part in own]
     queue.add(jobs, now)  # in memory: what the queue would refuse is refused here
+    added = queue.data["jobs"][-len(jobs):]  # the entries as `add` will write them, each yes naming its job
+    # the yes is asked about by itself: held() gives one reason, and one about the spending approval would hide it
+    for one in added:
+        if why := queue.yes_fault(one, now):
+            raise No(f"{one['id']}: {why}")
 
     text = json.dumps({"jobs": jobs}, indent=1) + "\n"
     out = args.out or REPO / f"agents/runs/sim-jobs/{args.round}-{hashlib.sha1(text.encode()).hexdigest()[:8]}.json"
@@ -201,7 +209,7 @@ def plan(args) -> int:
               "they lack (of the same game, simulator and switches). Any other job fights all of its line. The fights and times above are of the whole lines.")
     else:
         print("Each job writes into a folder of its own, so it fights all of its line: a top-up's earlier fights are fought again, unless it names their files (--builds-on).")
-    for why, count in Counter(filter(None, (queue.held(one, now) for one in jobs))).items():
+    for why, count in Counter(filter(None, (queue.held(one, now) for one in added))).items():
         print(f"the queue would hold {count:,} of them now: {why}")
     print(f"Written to {out}. Nothing is queued: python3 agents/orchestrator/scheduler.py add {shlex.quote(str(out))}")
     return 0
@@ -218,8 +226,9 @@ def main(arguments: list[str] | None = None) -> int:
     parser.add_argument("--builds-on", type=Path, nargs="+", action="extend", default=[], metavar="RESULT",
                         help="a top-up's earlier result files of the round (.csv, .csv.gz): each goes to the lines that write into a file of its name")
     parser.add_argument("--built", type=Path, default=REPO, help="the checkout the commit was built in (default: this one)")
-    parser.add_argument("--yes-date", help="the day of the owner's yes, with --yes-words")
+    parser.add_argument("--yes-date", help="the day of the owner's yes, with --yes-words and --yes-until")
     parser.add_argument("--yes-words", help="the owner's words")
+    parser.add_argument("--yes-until", metavar="DAY", help="the last day (UTC) the yes is good for, as the owner gave it; there is no default")
     parser.add_argument("--out", type=Path, help="the plan's file (default: in agents/runs/sim-jobs/, which is not in git)")
     parser.add_argument("--queue", type=Path, default=REPO / run_job.QUEUE, help="the queue the jobs are judged against; only read")
     args = parser.parse_args(arguments)

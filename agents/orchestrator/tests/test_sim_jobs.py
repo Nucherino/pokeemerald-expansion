@@ -29,11 +29,18 @@ import sim_jobs  # noqa: E402
 
 REAL = conf.load(REPO / "agents/config/resources.yaml")
 NOW = "2027-01-05T10:00:00Z"
-YES = {"date": "2026-12-01", "words": "yes, run it"}
+# good on every made-up day used here, from AT to NOW: seven days, the most a yes may run
+YES = {"date": "2026-12-30", "words": "yes, run it", "until": "2027-01-06"}
+AT = "2026-12-30T12:00:00Z"  # inside the real spending approval, which ends before NOW
 # an approval that covers every kind of job at NOW, after the real one's last moment: here only the owner's yes can hold a job
 COVERED = {**REAL, "spending": {"approved": True, "approved_on": "2027-01-05", "owner_words": "yes, up to the first mark", "allowance_checked": "read from the account's page",
                                 "marks": [1000000], "covers": {"kinds": list(REAL["job_kinds"]), "machines": 18, "until": "2027-02-01T00:00:00Z"}}}
 LEVERS = sorted(REPO.glob("agents/results/lever_lines/first/*.sh"))
+
+
+def said_yes(yes: dict) -> tuple:
+    """The yes as the command line takes it."""
+    return ("--yes-date", yes["date"], "--yes-words", yes["words"], "--yes-until", yes["until"])
 
 
 def planner_words(lines: str) -> list[list[str]]:
@@ -84,6 +91,11 @@ class Folder(unittest.TestCase):
             except SystemExit as stop:
                 code = stop.code
         return code, said.getvalue()
+
+    def run_at(self, now: str, *files, **given) -> tuple[int, str]:
+        """run_script at a made-up moment: a yes has a last day, so the machine's own day must not decide."""
+        with mock.patch.object(scheduler, "now_text", return_value=now):
+            return self.run_script(*files, **given)
 
     def lines(self, text: str) -> Path:
         path = self.root / "lines.txt"
@@ -141,7 +153,8 @@ class Stored(Folder):
         self.assertEqual(queue.busy_slots(), {})
         # the same queue with a yes: nothing but the yes held them
         for job in data["jobs"]:
-            job["owner_yes"] = YES
+            job["owner_yes"] = dict(YES)
+            job["owner_yes"]["digest"] = scheduler.digest_of(job)  # as `add` writes it: the yes names its job
         queue = scheduler.Queue(data, COVERED)
         queue.plan(NOW, record=True)
         self.assertEqual(len(queue.busy_slots()), REAL["pool"]["slots"] - REAL["pool"]["test_slots"])
@@ -155,7 +168,7 @@ class Stored(Folder):
         self.assertTrue(orders and all(order.startswith("HELD: ") for order in orders), orders[:3])
 
     def test_the_yes_is_the_callers_and_is_written_as_given(self) -> None:
-        code, said = self.run_script(LEVERS[0], more=("--yes-date", YES["date"], "--yes-words", YES["words"]))
+        code, said = self.run_at(AT, LEVERS[0], more=said_yes(YES))
         self.assertEqual(code, 0, said[-2000:])
         self.assertEqual([job["owner_yes"] for job in self.jobs()], [YES] * len(self.jobs()))
         # the real approval covers sim-share on a cloud machine until its last moment (the owner, Dec 30, 16:25 UTC: "it needs
@@ -163,17 +176,74 @@ class Stored(Folder):
         # dated yes the queue holds none of these jobs up to then, and all of them after it. The script is handed the time.
         for name, now, late in (("last", "2026-12-31T19:00:00Z", False), ("after", "2026-12-31T19:00:01Z", True)):
             out = self.root / f"{name}.json"
-            with mock.patch.object(scheduler, "now_text", return_value=now):
-                code, said = self.run_script(LEVERS[0], more=("--yes-date", YES["date"], "--yes-words", YES["words"]), out=out)
+            code, said = self.run_at(now, LEVERS[0], more=said_yes(YES), out=out)
             self.assertEqual(code, 0, said[-2000:])
             why = f"the spending approval covers jobs until 2026-12-31T19:00:00Z, and it is {now} (spending.covers.until)"
             self.assertEqual([line for line in said.splitlines() if line.startswith("the queue would hold")],
                              [f"the queue would hold {len(self.jobs(out)):,} of them now: {why}"] if late else [])
-        for more in (("--yes-date", YES["date"]), ("--yes-words", YES["words"]), ("--yes-date", "2999-01-01", "--yes-words", "yes"),
-                     ("--yes-date", YES["date"], "--yes-words", "  ")):
-            code, said = self.run_script(LEVERS[0], more=more, out=self.root / "refused.json")
+        for more in (("--yes-date", YES["date"]), ("--yes-words", YES["words"]), said_yes({"date": "2999-01-01", "words": "yes", "until": "2999-01-02"}),
+                     said_yes({**YES, "words": "  "})):
+            code, said = self.run_at(AT, LEVERS[0], more=more, out=self.root / "refused.json")
             self.assertEqual(code, 2, said)
         self.assertFalse((self.root / "refused.json").exists())
+
+
+class LastDay(Folder):
+    """--yes-until, the last day of the owner's yes: the queue's own rule, asked before the plan is written."""
+
+    LINE = ("uv run agents/sim/sim.py -j 4 --mode controlled --bosses SIDNEY --types FIRE --advice full --delta 0 -n 63 "
+            "--out agents/results/sim_ctl_FIRE.csv --summary agents/results/summary_sim_ctl_FIRE.csv")
+
+    def test_the_yes_is_given_whole_or_not_at_all(self) -> None:
+        words = [("--yes-date", YES["date"]), ("--yes-words", YES["words"]), ("--yes-until", YES["until"])]
+        parts = [part for size in (1, 2) for part in itertools.combinations(words, size)]
+        self.assertEqual(len(parts), 6)
+        for part in parts:
+            with self.subTest(given=[option for option, _ in part]):
+                code, said = self.run_at(AT, self.lines(self.LINE), more=tuple(itertools.chain(*part)))
+                self.assertEqual((code, len(said.splitlines())), (2, 1), said)
+                self.assertIn("(--yes-date, --yes-words, --yes-until): all three, or none", said)
+                self.assertFalse(self.out.exists())
+
+    def test_a_yes_the_queue_would_not_take_or_would_hold_writes_no_file(self) -> None:
+        # NOW is after the real spending approval's last moment too: that reason must not hide the yes's own
+        for date, until, why in (("2026-12-30", "2027-01-04", "was good until 2027-01-04 (UTC), and that day is over"),
+                                 ("2027-01-01", "2027-01-09", "runs 8 days, until 2027-01-09, and a yes is good for 7 at most"),
+                                 ("2027-01-05", "2027-01-04", "2027-01-04, is before the day of the yes"),
+                                 ("2027-01-05", "soon", "is not a day like 2026-12-31: 'soon'"),
+                                 ("2027-01-05", "", "is not a day like 2026-12-31: ''")):
+            with self.subTest(until=until):
+                more = said_yes({"date": date, "words": "yes, run it", "until": until})
+                code, said = self.run_at(NOW, self.lines(self.LINE), more=more)
+                self.assertEqual((code, len(said.splitlines())), (2, 1), said)
+                self.assertIn(why, said)
+                self.assertFalse(self.out.exists())
+                older = self.root / "older.json"
+                older.write_text("an older plan")
+                code, said = self.run_at(NOW, self.lines(self.LINE), more=more, out=older)
+                self.assertEqual(code, 2, said)
+                self.assertIn(why, said)
+                self.assertEqual(older.read_text(), "an older plan")
+        self.assertFalse(self.queue.exists())  # the planner writes no queue
+        for name, date, until in (("today", "2027-01-05", "2027-01-05"), ("a week", "2027-01-01", "2027-01-08")):
+            with self.subTest(written=name):
+                yes = {"date": date, "words": "yes, run it", "until": until}
+                out = self.root / f"{name}.json"
+                code, said = self.run_at(NOW, self.lines(self.LINE), more=said_yes(yes), out=out)
+                self.assertEqual(code, 0, said)
+                self.assertEqual([job["owner_yes"] for job in self.jobs(out)], [yes])  # as given, and no digest: `add` writes it
+
+    def test_an_added_plan_runs_and_an_entry_changed_by_hand_is_held(self) -> None:
+        code, said = self.run_at(NOW, self.lines(self.LINE), more=said_yes(YES))
+        self.assertEqual(code, 0, said)
+        self.add()
+        data = json.loads(self.queue.read_text())
+        (order,) = scheduler.Queue(copy.deepcopy(data), COVERED).plan(NOW)
+        self.assertTrue(order.startswith("START: "), order)
+        command = data["jobs"][0]["command"]
+        command[command.index("-n") + 1] = "64"
+        (order,) = scheduler.Queue(data, COVERED).plan(NOW)
+        self.assertTrue(order.startswith("HELD: ") and "the owner's yes was given for another job than this entry now is" in order, order)
 
 
 class Cut(Folder):
