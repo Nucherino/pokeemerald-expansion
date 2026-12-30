@@ -85,8 +85,13 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
 - a merge commit is a commit of its own: merge by fast-forward, or run the checks again for the merge commit;
 - `master` takes no push while `master.pushes_allowed` in the routing file is false (it is true since Dec 30, on
   the owner's word; the branches' protection was verified later that day, GitHub's checks were not), and then only commits the remote's `dev` already holds, in a push of their own. `master`'s own table judges
-  everything since `master`: a batch of several pushes to `dev` needs its checks run once more for the whole of
-  it (`python3 agents/orchestrator/pre_push.py --base origin/master`) and those records pushed to `dev` first;
+  everything since `master`: a batch of several pushes to `dev` needs, for its last commit, a record of every
+  check the whole batch asks for (`python3 agents/orchestrator/pre_push.py --list --base origin/master` names
+  them) and those records pushed to `dev` first;
+- a check's record that `dev` already holds is a stored result: the evidence check reports it as changed when a
+  second run writes the file again, and the push is refused. So a check is not run again for a commit whose
+  record `dev` holds: run only what is missing, each with `--base ... --only NAME` (the gate does not leave such
+  a record alone by itself yet: TLS-147);
 - a build that was left out (`--skip`) leaves no ROM to tie a play check to: the play checks need a second
   party's word then as well.
 
@@ -110,7 +115,7 @@ of the checkout that pushes, so a changed script can stop asking for the guards 
 | a role file in `.claude/agents/`, a file in `agents/config/`, a model or effort in `agents/players/batch.sh`, `playthrough.py` or `interview.py`, the role table in `agents/teams/README.md`, or a script in `agents/orchestrator/` | `python3 agents/orchestrator/check_config.py` (every role file withholds the tools that start cloud sessions and scheduled tasks: only the orchestrator starts those; role files, launchers and the teams guide's two tables say what `agents/config/models.yaml` says; and no script or document names the retired proposed table) and `python3 -m unittest discover -s agents/orchestrator/tests` |
 | the calibration reports' scripts (`agents/sim/calibration/`) | `python3 -m unittest discover -s agents/sim/calibration/tests`, then `report.py` (and `levers.py`, if it was touched) again and look at its pictures |
 | the tuning scripts from before the 27 bands ("Balance") and `agents/sim/owner_yes.py` | `python3 -m unittest discover -s agents/sim/tests` |
-| anything in `agents/`, `app/src/monotype/sim.c` or `app/include/monotype_sim.h`; and before `dev` goes to `master` | `python3 tests/evidence_check.py` (stored games and results, the calibration method, the simulator's hashed files and closed tickets are as at the audit's commit, but for new rows in `rounds.md` and in the two tables of games, and the audit itself is as it was written; a change that is meant goes into its `ALLOWED` table, with its date and reason; "not run", exit code 3, is not a pass) |
+| anything in `agents/`, `app/src/monotype/sim.c` or `app/include/monotype_sim.h`; and before `dev` goes to `master` | `python3 tests/evidence_check.py` (stored games and results, the calibration method, the simulator's hashed files and closed tickets are as at the audit's commit and as `origin/dev`, as this machine last fetched it, holds them, but for new rows in `rounds.md` and in the two tables of games and for the documents of the audit of Dec 30; the audit of Dec 29 is as it was written; the first line names the commits used, and a branch behind the fetched `origin/dev` takes it in first; a change that is meant goes into its `ALLOWED` table, with its date and reason; "not run", exit code 3, is not a pass: the audit's commit is not in the clone, or `origin/dev` is there and cannot be read as a commit) |
 | documents, anything moved or renamed, or a script's options or a `make` target | `python3 tests/docs_check.py` (every path a document names must exist, and its commands' options and `make` targets), and the commands they name |
 | the committed calibration reports or the fights they are made from (`agents/results/calibration_*`, `agents/results/sim_*`), or anything in `agents/sim/` | `python3 agents/sim/calibration/check.py` (the reports still say what their fights say; about a minute) |
 

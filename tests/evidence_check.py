@@ -1,20 +1,29 @@
 """Check that stored evidence and the simulator's hashed files are unchanged: python3 tests/evidence_check.py
 
-Against the audit's commit (BASE), with git only:
-- every file that was then under agents/saved_runs/, agents/results/, agents/sim/calibration/ or agents/mcp/saves/,
-  and each of FILES, is still there with the same bytes and the same mode;
-- every ticket that was then closed (agents/tickets/archive/) still has its text after the header, lines only added.
-  A ticket that was reopened is read in agents/tickets/open/ (before the migration of Dec 29: agents/tickets/).
+Against two commits, with git only: the audit's commit (BASE), and origin/dev as this machine last fetched it (DEV),
+when the clone has it. What dev already holds is as fixed as what the audit's commit holds. The first line of the
+output says which were used; without origin/dev it is the audit's commit alone, and what was stored after it is not
+watched. A clone that has the ref but cannot read it as a commit is not checked (exit code 3).
+Watched, of each of the two commits:
+- every file it holds under agents/saved_runs/, agents/results/, agents/sim/calibration/ or agents/mcp/saves/, and
+  each of FILES: it is still there with the same bytes and the same mode;
+- every ticket that is closed in it (agents/tickets/archive/): it still has its text after the header, lines only
+  added. A ticket that was reopened is read in agents/tickets/open/ (before the migration of Dec 29: agents/tickets/).
 It looks twice, at the working tree and at what the last commit (HEAD) holds: a committed change is found though the
 file on disk was put back. A link in place of one of these files, or of a folder above it, is a fault, whatever is
 behind it.
+Not watched: a file that neither commit holds (a new one, also once it is committed here, until a fetched origin/dev
+holds it) but for those PINNED names; and everything outside those places, so the rest of app/ and the open tickets.
+A branch that is behind the fetched origin/dev lacks what dev gained since: that is reported as missing or altered
+until the branch takes dev in.
 Known limit: of a closed ticket only the text is compared, not the header or the mode, and lines may be added anywhere
 in it (a ticket's Log grows, and a reopened one moves), so a line put between others is not found.
-New files are fine, and are not watched: PINNED names records written since then that are kept as they are.
-ALLOWED names what may differ: add a line there, with the date and the reason, for a change that is meant to be.
+PINNED names records written since the audit's commit that are kept as they are, also where origin/dev is missing.
+ALLOWED names what may differ from either commit: add a line there, with the date and the reason, for a change that
+is meant to be.
 
 Exit code 0: nothing changed. 1: each changed or missing path is printed. 3: not run, BASE is not in this clone (a
-shallow clone). Not run is not a pass.
+shallow clone), or DEV is there and cannot be read as a commit. Not run is not a pass.
 """
 import subprocess
 import sys
@@ -22,6 +31,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE = "68370714b716c6b235dfa4ff12cc7248724be942"  # the audit's commit
+DEV = "refs/remotes/origin/dev"  # dev as last fetched; the full name, so that no branch or tag `origin/dev` is taken
 FOLDERS = ["agents/saved_runs", "agents/results", "agents/sim/calibration", "agents/mcp/saves"]
 # The simulator: what makes its hash (with agents/mcp/saves/route101-bag.sav), its harness and its part of the game.
 FILES = ["agents/sim/sim.py", "agents/sim/real_teams.py", "agents/mcp/harness.lua", "app/src/monotype/sim.c",
@@ -39,6 +49,9 @@ ALLOWED = {
     # may not change at all. A round that is meant to change them adds its line here, with its date.
     "agents/results/gym_attempts.csv": ("grows", "Dec 29", "a round's collection adds its rows"),
     "agents/results/playthrough_runs.csv": ("grows", "Dec 29", "a round's collection adds its rows"),
+    # The documents of the audit of Dec 30, rewritten as it goes. These lines go when that audit ends.
+    **{f"agents/results/audit-dec30/{name}": ("differs", "Dec 30", "the audit of Dec 30 is still writing it")
+       for name in ("ledger.md", "plan.md", "registry.md", "risks.md", "baseline/tests.md")},
 }
 # Records written after the audit's commit and kept as they are: path -> the id git gives its bytes
 # (`git hash-object PATH`). A new one is reported missing in the last commit until it is committed.
@@ -58,6 +71,28 @@ def at(commit: str, *paths: str) -> dict[str, tuple[str, str]]:
     """path -> (mode, id) of what git holds at a commit, for every file and link under the paths (none: everything)."""
     entries = git("ls-tree", "-r", "-z", commit, "--", *paths).decode().split("\0")
     return {path: (meta.split()[0], meta.split()[2]) for meta, path in (e.split("\t", 1) for e in entries if e)}
+
+
+def fetched_dev() -> tuple[str, str]:
+    """(the commit DEV names, "") in this clone, ("", "") where it has no such ref, ("", why) where it has the ref and
+    it cannot be read as a commit."""
+    def ask(*args: str):
+        return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True)
+
+    commit = ask("rev-parse", "--verify", "--quiet", f"{DEV}^{{commit}}")
+    if commit.returncode == 0:
+        return commit.stdout.strip(), ""
+    named = ask("rev-parse", "--verify", "--quiet", DEV)  # the id the ref holds, whether the object is there or not
+    # no such ref is git's exit 1 without a word about it: of a broken or dangling one it warns, and names it
+    if named.returncode == 1 and DEV not in named.stderr:
+        return "", ""
+    if named.returncode:
+        return "", "git cannot read the ref: it is broken, or points to nothing"
+    name = named.stdout.strip()
+    kind = ask("cat-file", "-t", name).stdout.strip()
+    if kind not in ("", "commit"):
+        return "", f"it names a {kind}, {name[:10]}"
+    return "", f"the object it names, {name[:10]}, is not in this clone or is damaged"
 
 
 def way(path: str) -> list[str]:
@@ -150,18 +185,31 @@ def main() -> int:
     if subprocess.run(["git", "cat-file", "-e", f"{BASE}^{{commit}}"], cwd=ROOT, capture_output=True).returncode:
         print(f"not run: the audit's commit {BASE[:10]} is not in this clone (a shallow clone?). `git fetch --unshallow` brings it.")
         return 3
-    files, tickets = at(BASE, *FOLDERS, *FILES), at(BASE, ARCHIVE)
-    disk = on_disk([*files, *PINNED, *tickets, *(place for path in tickets for place in reopened(path))])
+    dev, unreadable = fetched_dev()
+    if unreadable:  # to go on would leave out what dev holds, and pass
+        print(f"not run: {DEV} is there but cannot be read as a commit ({unreadable}). Delete the ref, then `git fetch origin`.")
+        return 3
+    print(f"compared with the audit's commit {BASE[:10]} and with origin/dev as last fetched, {dev[:10]}" if dev else
+          f"no origin/dev in this clone: compared with the audit's commit {BASE[:10]} only")
+    # name -> (its stored files, its closed tickets)
+    held = {name: (at(commit, *FOLDERS, *FILES), at(commit, ARCHIVE))
+            for name, commit in ((BASE[:10], BASE), (f"origin/dev {dev[:10]}", dev)) if commit}
+    paths = list(PINNED)
+    for files, tickets in held.values():
+        paths += [*files, *tickets, *(place for path in tickets for place in reopened(path))]
+    disk = on_disk(list(dict.fromkeys(paths)))
     head = at("HEAD")
     found = {}
     for where, state, read in (("in the working tree", disk, lambda path: (ROOT / path).read_bytes()),
                                ("in the last commit", head, lambda path: git("cat-file", "blob", head[path][1]))):
-        for fault in faults(state, read, files, tickets):
+        # a fault that both comparisons find is one fault
+        for fault in dict.fromkeys(f for files, tickets in held.values() for f in faults(state, read, files, tickets)):
             found.setdefault(fault, []).append(where)
     bad = [f"{fault} ({' and '.join(where)})" for fault, where in found.items()]
     print(*bad, sep="\n", end="\n" if bad else "")
-    print(f"{len(files)} stored files and {len(tickets)} closed tickets against {BASE[:10]}, {len(PINNED)} later records: "
-          f"{len(bad)} changed or missing")
+    counted = ", ".join(f"{len(files)} stored files and {len(tickets)} closed tickets against {name}"
+                        for name, (files, tickets) in held.items())
+    print(f"{counted}, {len(PINNED)} later records: {len(bad)} changed or missing")
     return 1 if bad else 0
 
 

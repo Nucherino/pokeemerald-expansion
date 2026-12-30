@@ -1244,10 +1244,16 @@ class Evidence(Folder):
         self.assertEqual(done.stderr, "")
         return done.returncode, done.stdout
 
-    def found(self, *lines: str, where: str = "in the working tree") -> None:
+    def first_line(self, dev: str = "") -> str:
+        """What the check says it compares with: `dev` is the made-up origin/dev's commit, or "" where there is none."""
+        if dev:
+            return f"compared with the audit's commit {self.base[:10]} and with origin/dev as last fetched, {dev[:10]}"
+        return f"no origin/dev in this clone: compared with the audit's commit {self.base[:10]} only"
+
+    def found(self, *lines: str, where: str = "in the working tree", dev: str = "") -> None:
         code, said = self.check()
         self.assertEqual(code, 1, said)
-        self.assertEqual(said.splitlines()[:-1], [f"{line} ({where})" for line in lines])
+        self.assertEqual(said.splitlines()[:-1], [self.first_line(dev), *(f"{line} ({where})" for line in lines)])
 
     def test_nothing_changed(self) -> None:
         write(self.repo / "agents/results/new.csv", "new\n")
@@ -1395,6 +1401,149 @@ class Evidence(Folder):
         self.assertEqual(code, 3, said)
         self.assertIn("not run", said)
 
+    MANIFEST = "agents/results/rounds/r9/manifest.json"  # stored after the audit's commit
+    LATER = "agents/tickets/archive/BUG-002-b.md"  # closed after the audit's commit
+    LATER_TEXT = "---\nstatus: done\n---\n## What\nit broke too\n\n## Log\n- fixed\n"
+
+    def fetch_dev(self) -> str:
+        """Commits what the made-up repository holds now and makes it the fetched origin/dev."""
+        commit = commit_all(self.repo)
+        git(self.repo, "update-ref", "refs/remotes/origin/dev", commit)
+        return commit
+
+    def made_up_dev(self) -> str:
+        """A dev that holds more than the audit's commit: a later file, a later ticket and a row more in rounds.md."""
+        write(self.repo / self.MANIFEST, '{"round": 9}\n')
+        write(self.repo / self.LATER, self.LATER_TEXT)
+        write(self.repo / "agents/results/rounds.md", "| one |\n| two |\n| three |\n")
+        return self.fetch_dev()
+
+    def passes(self, dev: str = "") -> str:
+        code, said = self.check()
+        self.assertEqual(code, 0, said)
+        self.assertEqual(said.splitlines()[0], self.first_line(dev))
+        return said.splitlines()[-1]
+
+    def test_dev_as_it_is(self) -> None:
+        dev = self.made_up_dev()
+        self.assertEqual(self.passes(dev),
+                         f"8 stored files and 1 closed tickets against {self.base[:10]}, 9 stored files and 2 closed "
+                         f"tickets against origin/dev {dev[:10]}, 0 later records: 0 changed or missing")
+
+    def test_a_file_only_dev_holds_is_changed(self) -> None:
+        dev = self.made_up_dev()
+        write(self.repo / self.MANIFEST, '{"round": 10}\n')
+        self.found(f"changed: {self.MANIFEST}", dev=dev)
+        commit_all(self.repo)
+        self.found(f"changed: {self.MANIFEST}", where="in the working tree and in the last commit", dev=dev)
+        write(self.repo / self.MANIFEST, '{"round": 9}\n')  # put back on disk, the commit stays
+        self.found(f"changed: {self.MANIFEST}", where="in the last commit", dev=dev)
+
+    def test_a_file_only_dev_holds_is_deleted(self) -> None:
+        dev = self.made_up_dev()
+        (self.repo / self.MANIFEST).unlink()
+        self.found(f"missing: {self.MANIFEST}", dev=dev)
+        commit_all(self.repo)
+        self.found(f"missing: {self.MANIFEST}", where="in the working tree and in the last commit", dev=dev)
+
+    def test_a_link_and_a_mode_of_a_file_only_dev_holds(self) -> None:
+        dev = self.made_up_dev()
+        (self.repo / self.MANIFEST).chmod(0o755)
+        self.found(f"mode changed (100644 to 100755): {self.MANIFEST}", dev=dev)
+        shutil.move(self.repo / "agents/results/rounds", self.root / "moved")
+        (self.repo / "agents/results/rounds").symlink_to(self.root / "moved")
+        self.found("a link where a file was: agents/results/rounds", dev=dev)
+
+    def test_a_ticket_closed_after_the_audit_loses_a_line(self) -> None:
+        dev = self.made_up_dev()
+        write(self.repo / self.LATER, self.LATER_TEXT.replace("- fixed\n", ""))
+        self.found(f"text taken out or altered: {self.LATER}", dev=dev)
+        (self.repo / self.LATER).unlink()
+        self.found(f"missing: {self.LATER}", dev=dev)
+
+    def test_dev_s_lines_stay_in_what_may_grow(self) -> None:
+        write(self.repo / self.TICKET, "---\nstatus: done\n---\n## What\nit broke\n\n## Log\n- fixed\n- seen again\n")
+        dev = self.made_up_dev()
+        # every line of the audit's commit is there, the ones dev added since are not
+        write(self.repo / self.TICKET, "---\nstatus: done\n---\n## What\nit broke\n\n## Log\n- fixed\n")
+        write(self.repo / "agents/results/rounds.md", "| one |\n| two |\n")
+        self.found("lines taken out or altered: agents/results/rounds.md", f"text taken out or altered: {self.TICKET}",
+                   dev=dev)
+
+    def test_new_grown_and_allowed_files_pass_beside_dev(self) -> None:
+        documents = [f"agents/results/audit-dec30/{name}"
+                     for name in ("ledger.md", "plan.md", "registry.md", "risks.md", "baseline/tests.md")]
+        other = "agents/results/audit-dec30/audit/engineering.json"
+        for name in (*documents, other):
+            write(self.repo / name, "as dev has it\n")
+        dev = self.made_up_dev()
+        write(self.repo / "agents/results/rounds/r10/manifest.json", "new\n")
+        write(self.repo / "agents/tickets/archive/BUG-003-c.md", self.LATER_TEXT)
+        write(self.repo / self.LATER, self.LATER_TEXT + "- seen again\n")
+        write(self.repo / "agents/results/rounds.md", "| one |\n| two |\n| three |\n| four |\n")
+        for name in documents:
+            write(self.repo / name, "written on\n")
+        self.passes(dev)
+        commit_all(self.repo)
+        self.passes(dev)
+        write(self.repo / other, "rewritten\n")  # beside the documents, and not one of them
+        self.found(f"changed: {other}", dev=dev)
+
+    def test_dev_does_not_excuse_a_change_from_the_audit_s_commit(self) -> None:
+        write(self.repo / "agents/results/sim.csv", "other\n")
+        (self.repo / "agents/saved_runs/run/game.sav").unlink()
+        write(self.repo / self.TICKET, "---\nstatus: done\n---\n## What\n")
+        dev = self.made_up_dev()  # dev holds the faults too
+        self.found("changed: agents/results/sim.csv", "missing: agents/saved_runs/run/game.sav",
+                   f"text taken out or altered: {self.TICKET}", where="in the working tree and in the last commit", dev=dev)
+
+    def test_without_origin_dev(self) -> None:
+        self.made_up_dev()
+        git(self.repo, "update-ref", "-d", "refs/remotes/origin/dev")
+        git(self.repo, "tag", "origin/dev")  # a name like it is not the fetched dev
+        write(self.repo / self.MANIFEST, '{"round": 10}\n')  # not in the audit's commit: not watched here
+        self.assertEqual(self.passes(), f"8 stored files and 1 closed tickets against {self.base[:10]}, 0 later records: "
+                                        "0 changed or missing")
+        write(self.repo / "agents/results/sim.csv", "other\n")
+        self.found("changed: agents/results/sim.csv")
+
+    def not_run(self, why: str) -> None:
+        code, said = self.check()
+        self.assertEqual(code, 3, said)
+        self.assertEqual(said.splitlines(), [f"not run: refs/remotes/origin/dev is there but cannot be read as a commit "
+                                             f"({why}). Delete the ref, then `git fetch origin`."])
+        self.assertNotIn(": 0 changed or missing", said)  # the line the push gate reads a pass from
+
+    def ref_to_spoil(self) -> Path:
+        """A made-up dev with a file only it holds deleted. Returns the ref's file, to be written by hand, as a damaged
+        or half-fetched clone has it: git update-ref writes none of these."""
+        self.made_up_dev()
+        (self.repo / self.MANIFEST).unlink()
+        return self.repo / ".git/refs/remotes/origin/dev"
+
+    def test_origin_dev_names_an_object_the_clone_lacks(self) -> None:
+        ref = self.ref_to_spoil()
+        for name in ("1" * 40, "0" * 40):
+            with self.subTest(name=name):
+                ref.write_text(f"{name}\n")
+                self.not_run(f"the object it names, {name[:10]}, is not in this clone or is damaged")
+
+    def test_origin_dev_names_what_is_not_a_commit(self) -> None:
+        ref = self.ref_to_spoil()
+        for kind, path in (("blob", "agents/results/sim.csv"), ("tree", "agents/results")):
+            with self.subTest(kind=kind):
+                name = git(self.repo, "rev-parse", f"HEAD:{path}").strip()
+                ref.write_text(f"{name}\n")
+                self.not_run(f"it names a {kind}, {name[:10]}")
+
+    def test_origin_dev_is_a_ref_git_cannot_read(self) -> None:
+        ref = self.ref_to_spoil()
+        for held in ("", "garbage\n", "ref: refs/remotes/origin/gone\n"):  # cut short, spoilt, dangling
+            with self.subTest(held=held):
+                ref.write_text(held)
+                self.not_run("git cannot read the ref: it is broken, or points to nothing")
+        ref.unlink()  # no ref at all: that alone goes on, and compares with the audit's commit
+        self.passes()
 
 if __name__ == "__main__":
     unittest.main()
