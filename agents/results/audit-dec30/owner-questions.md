@@ -201,10 +201,11 @@ commit behind its named base (10:12). Each was put right in the record, and none
 - C: nothing more; the ledger lists each slip.
 
 **26. Tickets the orchestrator approved itself.** Your answer O22 was read as the 23 tickets that stood
-approved (the question said 22). Five more were approved outside the set you saw for O27, as tool or document
-fixes under `CLAUDE.md` ("you build without asking"): TLS-177, TLS-178, TLS-179, TLS-182, DOC-023.
-- A (usual practice): you confirm or strike each of the five by name.
-- B (best fit): you confirm the five together; from now on a follow-up found in review is filed as approved
+approved (the question said 22). Six more were approved outside the set you saw for O27, as tool or document
+fixes under `CLAUDE.md` ("you build without asking"): TLS-177, TLS-178, TLS-179, TLS-182, DOC-023, and since
+10:38 UTC DOC-026 (a gap QA found in the list of pages a change touches).
+- A (usual practice): you confirm or strike each of the six by name.
+- B (best fit): you confirm the six together; from now on a follow-up found in review is filed as approved
   only when it changes no rule.
 - C: they go back to proposed; DOC-023, which is built, is taken out again.
 

@@ -2,15 +2,11 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (5)
+## Review (1)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
-| [DOC-021](open/DOC-021-a-page-is-listed-when-a-file-it-names-ch.md) | docs | engineering | A page is listed when a file it names changed after it | normal | 2 | normal |  | coder-53 | code-reviewer |
-| [TLS-134](open/TLS-134-a-round-s-collection-does-not-call-junk.md) | tools | engineering | A round's collection does not call junk comparable | normal | 1 | small |  | coder-51 | code-reviewer |
-| [DOC-023](open/DOC-023-the-teams-guide-and-the-lead-s-role-file.md) | docs | balance | The teams' guide and the lead's role file say that a lead starts no simulator run | low | 2 | small |  | doc-keeper-35 | code-reviewer |
 | [DOC-022](open/DOC-022-the-pool-machine-s-brief-says-how-to-get.md) | docs | engineering | The pool machine's brief says how to get the commit, and the fleet's brief has the numbers the queue has | low | 1 | small |  | doc-keeper-39 | code-reviewer |
-| [TLS-170](open/TLS-170-the-seat-probe-s-check-refuses-four-made.md) | tools | engineering | The seat probe's check refuses four made-up answers that pass today | low | 1 | small |  | coder-52 | code-reviewer |
 
 ## Implementing (7)
 
@@ -24,7 +20,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-165](open/TLS-165-the-evidence-check-says-not-run-for-a-de.md) | tools | engineering | The evidence check says "not run" for a dev commit whose tree is missing, and reads only a real branch as dev | low | 1 | small |  | coder-67 |  |
 | [TLS-167](open/TLS-167-the-workflow-s-test-reads-a-line-as-gith.md) | tools | engineering | The workflow's test reads a line as GitHub would, whatever spaces it starts with | low | 1 | small |  | coder-57 |  |
 
-## Approved (25)
+## Approved (26)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -46,6 +42,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-177](open/TLS-177-the-check-machines-script-sorts-the-gate.md) | tools | engineering | The check machines' script sorts the gate's reasons without reading their wording | low | 2 | normal |  |  |  |
 | [TLS-178](open/TLS-178-the-seat-probe-counts-a-message-once-and.md) | tools | engineering | The seat probe counts a message once, and the cost script's opening text says what a row is | low | 2 | small |  |  |  |
 | [TLS-179](open/TLS-179-the-ticket-tool-refuses-a-yes-that-would.md) | tools | engineering | The ticket tool refuses a yes that would leave a ticket stuck | low | 2 | small |  |  |  |
+| [DOC-026](open/DOC-026-the-list-of-pages-a-change-touches-takes.md) | docs | documentation | The list of pages a change touches takes a path written from inside `app/` | low | 1 | small |  |  |  |
 | [TLS-138](open/TLS-138-a-ticket-or-queue-change-asks-for-second.md) | tools | engineering | A ticket or queue change asks for seconds of checks, not a minute | low | 1 | small |  |  |  |
 | [TLS-146](open/TLS-146-the-players-launcher-refuses-an-empty-dr.md) | tools | player-experience | The players' launcher refuses an empty draw and names the file it could not read | low | 1 | small |  |  |  |
 | [TLS-148](open/TLS-148-the-queue-s-words-name-both-ways-a-slot.md) | tools | engineering | The queue's words name both ways a slot comes free, and a record names its slot | low | 1 | small |  |  |  |
@@ -77,5 +74,5 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 
 ## Closed
 
-- Complete: 296, in [CLOSED.md](CLOSED.md)
+- Complete: 300, in [CLOSED.md](CLOSED.md)
 - Rejected: 20, in [CLOSED.md](CLOSED.md)

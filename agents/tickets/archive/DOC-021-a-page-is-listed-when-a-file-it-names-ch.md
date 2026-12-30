@@ -3,7 +3,7 @@ id: DOC-021
 team: docs
 owner_team: engineering
 title: A page is listed when a file it names changed after it
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -47,6 +47,7 @@ writer of the change and the docs team read those pages and no others.
 - The plain run of `python3 tests/docs_check.py` prints what it prints today.
 
 ## Decided
+2026-12-30: complete. built by coder-53 (`7d47d967`), put right by coder-56 (`0fe6ca40`), read by two reviewers that built none of it; its documents by doc-keeper-40, accepted by another reviewer; merged on the audit's branch as `bf392aae`; QA in a checkout of its own: READY, the plain run of the documents check is the same as its parent's, the 9 new tests fail on the old script. One gap QA found is a proposed ticket of its own (a path written from inside `app/` is not taken). Not yet on `dev`. A clean run of the whole test folder is owed with the second landing (TLS-127).
 
 
 ## Log
@@ -70,3 +71,6 @@ writer of the change and the docs team read those pages and no others.
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA of DOC-021 at bf392aae: READY; plain run identical to the parent's, the 9 new tests fail on the old script, how-to 07, 08, 09 listed; should-fix: paths written from inside app/ (docs/DESIGN.md:324, :330) are not taken.
+- 2026-12-30, orchestrator: The line above is QA's own. QA read the four in a checkout of its own at `7432f6ae` (the audit's branch after the four merges) and ran the whole folder of the orchestrator's tests once there: 471 tests, `FAILED (failures=2, errors=1)`, the three tests known to fail while another run's four emulators play (TLS-127); QA did not run it again on a quiet machine. A clean run of the whole folder is still owed: it comes with the checks of the second landing, which must pass before `dev` takes any of this. QA's point to fix is real and is not put right in this ticket: a page that names a file by its path inside `app/` (`docs/DESIGN.md` names `src/monotype/party_grid.c`) is not listed when that file changes. It becomes a ticket of its own, filed as proposed (the proposals file audit-dec30-t.md); until it is built the docs team's brief does not warn of it, and DOC-018's Log holds that. QA's two notes (the list cut short by `head` ends in a traceback; `.githooks/` named alone counts as a name) go to the same new ticket.
+- 2026-12-30, orchestrator: review to complete. built by coder-53 (`7d47d967`), put right by coder-56 (`0fe6ca40`), read by two reviewers that built none of it; its documents by doc-keeper-40, accepted by another reviewer; merged on the audit's branch as `bf392aae`; QA in a checkout of its own: READY, the plain run of the documents check is the same as its parent's, the 9 new tests fail on the old script. One gap QA found is a proposed ticket of its own (a path written from inside `app/` is not taken). Not yet on `dev`. A clean run of the whole test folder is owed with the second landing (TLS-127).

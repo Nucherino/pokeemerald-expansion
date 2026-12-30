@@ -3,7 +3,7 @@ id: TLS-134
 team: tools
 owner_team: engineering
 title: A round's collection does not call junk comparable
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -39,6 +39,7 @@ named twice is a fault, and a count that differs fails the check.
 - A test for each that fails on today's scripts; the stored round r4 still collects to the stored manifest.
 
 ## Decided
+2026-12-30: complete. built by coder-51 (`b84435a2`), accepted by a reviewer that did not build it; its documents written by doc-keeper-40 and accepted by another reviewer; merged on the audit's branch as `a1c7ef4b`; QA in a checkout of its own: READY, the 4 new tests fail on the old scripts and the stored round r4 collects to the stored manifest unchanged. Not yet on `dev`: the second landing brings it. A clean run of the whole test folder is owed with that landing (three load failures outside this change, TLS-127). Follow-ups in TLS-152.
 
 
 ## Log
@@ -57,3 +58,6 @@ named twice is a fault, and a count that differs fails the check.
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA of TLS-134 at a1c7ef4b: READY; the 4 new tests fail on the old scripts, 27 pass, r4 unchanged, no made-up round newly passes; note: the script's opening text says "unknown" where differing commits give "no".
+- 2026-12-30, orchestrator: The line above is QA's own. QA read the four in a checkout of its own at `7432f6ae` (the audit's branch after the four merges) and ran the whole folder of the orchestrator's tests once there: 471 tests, `FAILED (failures=2, errors=1)`, the three tests known to fail while another run's four emulators play (TLS-127); QA did not run it again on a quiet machine. A clean run of the whole folder is still owed: it comes with the checks of the second landing, which must pass before `dev` takes any of this. QA's two notes are not put right here and go to TLS-152's Log, the next ticket on this script: its opening text says that a missing game or job makes a round's comparability "unknown", where two differing commits make it "no"; and the manifest page's row on `faults` does not say that the hex letters must be small. The stored round r4 collects to the stored manifest with the old script and the new (QA compared all three).
+- 2026-12-30, orchestrator: review to complete. built by coder-51 (`b84435a2`), accepted by a reviewer that did not build it; its documents written by doc-keeper-40 and accepted by another reviewer; merged on the audit's branch as `a1c7ef4b`; QA in a checkout of its own: READY, the 4 new tests fail on the old scripts and the stored round r4 collects to the stored manifest unchanged. Not yet on `dev`: the second landing brings it. A clean run of the whole test folder is owed with that landing (three load failures outside this change, TLS-127). Follow-ups in TLS-152.

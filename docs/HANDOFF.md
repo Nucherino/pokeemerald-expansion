@@ -17,7 +17,7 @@ started.**
   (what eight auditors found and four verifiers confirmed), `audit/leads.json` (the balance, player-experience and
   art leads' audits) and `audit/groups.json` (documentation, QA and release, the orchestrator itself and the
   caretakers), each with its verifiers' verdicts, and `probe/` (the seat probe's result). Its tickets are TLS-107
-  to TLS-182 and DOC-007 to DOC-025 (`agents/tickets/BOARD.md`; the closed ones are in
+  to TLS-182 and DOC-007 to DOC-026 (`agents/tickets/BOARD.md`; the closed ones are in
   `agents/tickets/CLOSED.md`). What waits for the owner is in `owner-questions.md` there: thirty points, each with
   three options.
 - **What is true now that was not.** GitHub refuses the deletion of `master` and `dev` and every push to them that
@@ -49,7 +49,7 @@ started.**
   command names a script, and a second party's word is asked for the Makefiles and the settings the gate runs
   from (TLS-140); the queue can withdraw a job that is not whole or no longer wanted (TLS-122); and a planned
   simulation can be turned into jobs of the queue by a script that starts nothing (TLS-150; none has been queued,
-  and a simulator job needs the owner's dated yes). Forty-two of the audit's 95 tickets are closed.
+  and a simulator job needs the owner's dated yes). Forty-six of the audit's 96 tickets are closed.
   Each was built by one party, read by a
   reviewer that did not build it and found ready by QA that did neither, with one exception: the branch rules
   (TLS-118) were set by the owner by hand and read back by the orchestrator. One is closed with a line of its
@@ -74,7 +74,7 @@ started.**
   of three parties (O27): 17 of the set the owner saw are approved since, and two of it stay proposed with the
   reason in their Logs (TLS-163 is about the game's own tests, which are frozen in this audit; TLS-133 depends on a
   ticket that needs a yes). Five more were filed after that answer and approved by the orchestrator as tool fixes
-  or corrections of documents, outside the set the owner saw: TLS-177, TLS-178, TLS-179, TLS-182 and DOC-023.
+  or corrections of documents, outside the set the owner saw: TLS-177, TLS-178, TLS-179, TLS-182, DOC-023 and DOC-026.
   The stop at 40% of the week is lifted since about 08:27 UTC: the whole week may be used
   (O25), with no pause at the marks, a report at each, and the end planned at 90% of the orchestrator's estimate
   (O28). That is the budget only. Not approved: a simulator job (its exact request comes later), players, a

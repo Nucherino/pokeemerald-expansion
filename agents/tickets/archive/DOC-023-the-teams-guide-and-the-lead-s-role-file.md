@@ -3,7 +3,7 @@ id: DOC-023
 team: docs
 owner_team: balance
 title: The teams' guide and the lead's role file say that a lead starts no simulator run
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -42,6 +42,7 @@ The three texts a lead works by say the same: a lead starts no simulator run.
   the role file against the guide's table).
 
 ## Decided
+2026-12-30: complete. written by doc-keeper-35 (`c9bcdf95`), accepted by a reviewer that did not write it; one sentence brought to the brief's words by doc-keeper-40 and accepted by another reviewer; merged on the audit's branch as `da6af679`; QA in a checkout of its own: READY, both texts say what the balance team's brief says, and the role file's header is unchanged. Not yet on `dev`.
 
 
 ## Log
@@ -58,3 +59,6 @@ The three texts a lead works by say the same: a lead starts no simulator run.
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA of DOC-023 at da6af679: READY; both texts match balance.md step 3, role-file header unchanged, docs_check and check_config 0 faults.
+- 2026-12-30, orchestrator: The line above is QA's own. QA read the four in a checkout of its own at `7432f6ae` (the audit's branch after the four merges) and ran the whole folder of the orchestrator's tests once there: 471 tests, `FAILED (failures=2, errors=1)`, the three tests known to fail while another run's four emulators play (TLS-127); QA did not run it again on a quiet machine. A clean run of the whole folder is still owed: it comes with the checks of the second landing, which must pass before `dev` takes any of this. QA found no other brief or role file that lets a lead start a simulator run; `docs/WORKFLOWS.md`, "Balance", was not counted, and who may start one by hand is the owner's question (DOC-024).
+- 2026-12-30, orchestrator: review to complete. written by doc-keeper-35 (`c9bcdf95`), accepted by a reviewer that did not write it; one sentence brought to the brief's words by doc-keeper-40 and accepted by another reviewer; merged on the audit's branch as `da6af679`; QA in a checkout of its own: READY, both texts say what the balance team's brief says, and the role file's header is unchanged. Not yet on `dev`.

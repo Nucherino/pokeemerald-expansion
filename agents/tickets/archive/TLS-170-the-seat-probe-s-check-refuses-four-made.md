@@ -3,7 +3,7 @@ id: TLS-170
 team: tools
 owner_team: engineering
 title: The seat probe's check refuses four made-up answers that pass today
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -42,6 +42,7 @@ Each of the four ends as a fault with the seat's name, and the stored result of 
   planned seats pass, 0 faults; the existing tests pass unchanged.
 
 ## Decided
+2026-12-30: complete. built by coder-52 (`86b039ea`), accepted by a reviewer that did not build it; its documents written by doc-keeper-40 and accepted by another reviewer; merged on the audit's branch as `5eaf2eb0`; QA in a checkout of its own: READY, 49 tests pass, the 5 new ones fail on the old script, the stored probe reads 25 of 25. No seat was started again. Not yet on `dev`. A clean run of the whole test folder is owed with the second landing (TLS-127). Follow-ups in TLS-178.
 
 
 ## Log
@@ -58,3 +59,6 @@ Each of the four ends as a fault with the seat's name, and the stored result of 
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA of TLS-170 at 5eaf2eb0: READY; 49 tests pass, the 5 new fail on the old script, stored probe 25 of 25; for TLS-178: prose beside the search call passes, and two contrived transcripts stop `collect` with no result.
+- 2026-12-30, orchestrator: The line above is QA's own. QA read the four in a checkout of its own at `7432f6ae` (the audit's branch after the four merges) and ran the whole folder of the orchestrator's tests once there: 471 tests, `FAILED (failures=2, errors=1)`, the three tests known to fail while another run's four emulators play (TLS-127); QA did not run it again on a quiet machine. A clean run of the whole folder is still owed: it comes with the checks of the second landing, which must pass before `dev` takes any of this. QA's four notes go to TLS-178's Log, the next ticket on this script. The stored probe still reads 25 of 25; QA's note says what that does not show: `check` reads only `seats.json`, so the transcripts of Dec 30 were never judged by the new rules. No seat was started again.
+- 2026-12-30, orchestrator: review to complete. built by coder-52 (`86b039ea`), accepted by a reviewer that did not build it; its documents written by doc-keeper-40 and accepted by another reviewer; merged on the audit's branch as `5eaf2eb0`; QA in a checkout of its own: READY, 49 tests pass, the 5 new ones fail on the old script, the stored probe reads 25 of 25. No seat was started again. Not yet on `dev`. A clean run of the whole test folder is owed with the second landing (TLS-127). Follow-ups in TLS-178.
