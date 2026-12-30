@@ -10,22 +10,23 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-166](open/TLS-166-the-reference-pages-say-where-each-unsaf.md) | tools | engineering | The reference pages say where each unsafe path stands today, and the script sees a table changed by another way | normal | 1 | normal |  | coder-104 | code-reviewer |
 | [TLS-196](open/TLS-196-the-ticket-check-names-an-archived-ticke.md) | tools | engineering | The ticket check names an archived ticket it cannot read, and goes on | normal | 1 | small |  | coder-110 | code-reviewer |
 
-## Implementing (4)
+## Implementing (6)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
+| [TLS-174](open/TLS-174-a-change-to-a-file-the-settings-check-sc.md) | tools | engineering | A change to a file the settings check scans asks for the settings check | normal | 2 | small |  | coder-118 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 | [TLS-188](open/TLS-188-the-settings-check-sees-a-model-in-a-com.md) | tools | engineering | The settings check sees a model in a command or a skill file, and a second effort in a launcher | normal | 1 | small |  | coder-109 |  |
+| [TLS-179](open/TLS-179-the-ticket-tool-refuses-a-yes-that-would.md) | tools | engineering | The ticket tool refuses a yes that would leave a ticket stuck | low | 2 | small |  | coder-120 |  |
 | [TLS-146](open/TLS-146-the-players-launcher-refuses-an-empty-dr.md) | tools | player-experience | The players' launcher refuses an empty draw and names the file it could not read | low | 1 | small |  | coder-115 |  |
 | [TLS-149](open/TLS-149-the-job-runner-says-what-happened-when-s.md) | tools | engineering | The job runner says what happened when starts collide or a record cannot be written | low | 1 | small |  | coder-114 |  |
 
-## Approved (17)
+## Approved (15)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-127](open/TLS-127-the-locks-do-not-take-a-stranger-for-a-j.md) | tools | engineering | The locks do not take a stranger for a job's program, and end every program of a job | high | 1 | hard |  |  |  |
 | [TLS-143](open/TLS-143-a-result-file-that-is-not-the-machine-s.md) | tools | engineering | A result file that is not the machine's is a fault of the round | normal | 2 | small |  |  |  |
-| [TLS-174](open/TLS-174-a-change-to-a-file-the-settings-check-sc.md) | tools | engineering | A change to a file the settings check scans asks for the settings check | normal | 2 | small |  |  |  |
 | [TLS-195](open/TLS-195-the-evidence-check-a-stored-file-on-disk.md) | tools | engineering | The evidence check: a stored file on disk that cannot be read, and the guides' line for an unreadable packed-refs | normal | 2 | small |  |  |  |
 | [DOC-018](open/DOC-018-the-two-sets-start-pages-the-links-betwe.md) | docs | documentation | The two sets' start pages, the links between the pages of one set, and their rows in the index of documents | normal | 1 | small |  |  |  |
 | [DOC-030](open/DOC-030-the-check-machine-s-brief-and-the-landin.md) | docs | documentation | The check machine's brief and the landing's steps, after the first run on real machines | normal | 1 | small |  |  |  |
@@ -34,7 +35,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-161](open/TLS-161-a-check-redraws-each-generated-screen-an.md) | tools | art | A check redraws each generated screen and compares it with the file in the game | normal | 1 | normal |  |  |  |
 | [TLS-153](open/TLS-153-the-check-of-the-sets-says-that-the-buil.md) | tools | balance | The check of the sets says that the build is missing | low | 2 | small |  |  |  |
 | [TLS-177](open/TLS-177-the-check-machines-script-sorts-the-gate.md) | tools | engineering | The check machines' script sorts the gate's reasons without reading their wording | low | 2 | normal |  |  |  |
-| [TLS-179](open/TLS-179-the-ticket-tool-refuses-a-yes-that-would.md) | tools | engineering | The ticket tool refuses a yes that would leave a ticket stuck | low | 2 | small |  |  |  |
 | [TLS-194](open/TLS-194-the-queue-s-script-four-edges-of-entries.md) | tools | engineering | The queue's script: four edges of entries written by hand | low | 2 | small |  |  |  |
 | [TLS-197](open/TLS-197-the-interviewers-cost-rows-record-the-ti.md) | tools | engineering | The interviewers' cost rows record the time in UTC | low | 2 | small |  |  |  |
 | [DOC-026](open/DOC-026-the-list-of-pages-a-change-touches-takes.md) | docs | documentation | The list of pages a change touches takes a path written from inside `app/` | low | 1 | small |  |  |  |

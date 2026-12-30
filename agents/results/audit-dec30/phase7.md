@@ -86,6 +86,9 @@ reach the round's collection from a machine's branch, are WORKER.md's own and ar
   spending approval does not bind it; its own dated yes does.
 - A pool slot runs a `sim-share` job only at a commit that `dev` holds (TLS-137; on `dev` with the third
   landing).
+- The queue itself gives such a job no slot before that: `scheduler.py plan` holds a `sim-share` job for the
+  pool until `dev`, as the queue's own checkout last fetched it, holds the job's commit (TLS-190; on `dev` with
+  the third landing). A job for the orchestrator's own machine is not asked this.
 - The planner and the script that turns its lines into jobs start nothing. Tried on Dec 30:
   `python3 agents/sim/calibration/plan.py --first 20 --types FIRE --bosses ROXANNE_1` printed 3 lines, 180
   fights; `python3 agents/orchestrator/sim_jobs.py` on those lines printed "3 lines, 180 fights: 3 jobs" and
