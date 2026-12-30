@@ -37,7 +37,8 @@ COMMANDS = {"unit-tests": ["make", "check", "-j4"], "story-check": ["uv", "run",
             "sim-share": ["uv", "run", "agents/sim/sim.py", "-j", "4"], "fleet-share": ["agents/players/fleet.sh", "play", "JOB=r6-fire"],
             "picture-sheets": ["uv", "run", "tests/play/screens.py", "tests/play/results/sheets"], "research": [], "idle-sim": ["uv", "run", "agents/sim/sim.py", "-j", "4"],
             "script-check": ["python3", "tests/tools_check.py"], "build": ["make", "-j4"],
-            "play-checks": ["uv", "run", "tests/play/check_play.py"], "fleet-check": ["agents/players/fleet.sh", "check"]}
+            "play-checks": ["uv", "run", "tests/play/check_play.py"], "fleet-check": ["agents/players/fleet.sh", "check"],
+            "gate-part": ["python3", "agents/orchestrator/pre_push.py", "--base", COMMIT, "--only", "story", "--part", "1/5"]}
 
 
 def results(name: str, round_id: str = "r6") -> list[str]:
@@ -137,7 +138,7 @@ class AsRecorded(unittest.TestCase):
     """The owner's approval as agents/config/resources.yaml has it: script-only checks, five machines, until Dec 31
     19:00 UTC. A new approval changes these."""
     AT, LAST, AFTER = "2026-12-30T12:00:00Z", "2026-12-31T19:00:00Z", "2026-12-31T19:00:01Z"
-    COVERED = ("script-check", "build", "unit-tests", "smoke", "play-checks", "story-check")
+    COVERED = ("script-check", "build", "unit-tests", "smoke", "play-checks", "story-check", "gate-part")
 
     def job(self, name: str, kind: str, where: str = "pool") -> dict:
         return job(name, kind, where, owner_yes={"date": "2026-12-30", "words": "yes, run it"})
@@ -695,7 +696,7 @@ class CommandLine(unittest.TestCase):
         before = self.queue.read_bytes()
         dry = self.tool("plan", "--dry-run", "--now", NOW)
         self.assertIn("HELD: fleet (fleet-share): the spending approval does not cover fleet-share jobs: it covers script-check, build, unit-tests, smoke, play-checks, "
-                      "story-check (spending.covers.kinds).", dry.stdout.splitlines())
+                      "story-check, gate-part (spending.covers.kinds).", dry.stdout.splitlines())
         self.assertEqual(len(dry.stdout.splitlines()), 4)
         self.assertEqual(dry.stdout.splitlines()[-1], "dry run: nothing was recorded, and nothing was started")
         self.assertIn("RUN HERE: tests (unit-tests): `python3 agents/orchestrator/run_job.py tests --here`.", dry.stdout)

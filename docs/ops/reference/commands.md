@@ -49,6 +49,17 @@ Who plays what in a fleet of 54 games: python3 agents/orchestrator/draw.py ROUND
 
 Options: `--seed`, `--out`, `--check`.
 
+## `agents/orchestrator/gate_parts.py`
+
+```text
+python3 agents/orchestrator/gate_parts.py plan NAME N --commit SHA --base SHA --yes-date DAY --yes-words "..."
+                                  [--first-slot S] [--built FOLDER] [--out FILE]     a plan of N jobs for scheduler.py add
+python3 agents/orchestrator/gate_parts.py publish --branch claude/check-slot-N [--job ID] [--remote NAME]     on a check machine, after its job
+python3 agents/orchestrator/gate_parts.py collect NAME --from REF ... [--base REF] [--parts N] [--round ROUND]     on the orchestrator's machine
+```
+
+Options: `--commit`, `--base`, `--yes-date`, `--yes-words`, `--first-slot`, `--built`, `--out`, `--branch`, `--job`, `--remote`, `--from`, `--parts`, `--round`.
+
 ## `agents/orchestrator/job_auth.py`
 
 ```text

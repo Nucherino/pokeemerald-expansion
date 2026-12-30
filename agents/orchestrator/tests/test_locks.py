@@ -514,7 +514,7 @@ class Settings(unittest.TestCase):
         self.assertEqual((s["pool"]["slots"], s["pool"]["idle_simulator_slots"], s["pool"]["idle_simulator_allowed"]), (18, 2, False))
         covers = s["spending"]["covers"]  # the owner's approval of Dec 30: script-only checks, and nothing else
         self.assertEqual((s["spending"]["approved"], s["spending"]["marks"]), (True, [150000000, 300000000, 450000000]))
-        self.assertEqual(sorted(covers["kinds"]), ["build", "play-checks", "script-check", "smoke", "story-check", "unit-tests"])
+        self.assertEqual(sorted(covers["kinds"]), ["build", "gate-part", "play-checks", "script-check", "smoke", "story-check", "unit-tests"])
         self.assertEqual(set(covers["kinds"]) & {"targeted-play", "fleet-share", "fleet-check", "sim-share", "idle-sim"}, set())  # no players, no simulator
         self.assertEqual((covers["machines"], covers["until"]), (5, "2026-12-31T19:00:00Z"))
         self.assertEqual(s["priorities"], ["blocking-test", "ticket-test", "targeted-play", "balance-experiment", "full-fleet", "picture-inspection",

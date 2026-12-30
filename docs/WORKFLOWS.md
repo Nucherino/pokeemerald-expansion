@@ -56,6 +56,50 @@ records of several machines reach the branch as files in one plain commit (copy 
 machines' branches is a commit of its own, and no record counts for it. No part has been run on a second machine
 yet (Dec 30).
 
+The parts of one check on several machines, in this order (`agents/orchestrator/gate_parts.py`; BASE is the full
+id of `dev`'s commit before step 2, the same one in every command):
+1. The candidate commit is on its own branch and built here: `python3 agents/orchestrator/pre_push.py --base BASE
+   --only build`, and its record is committed.
+2. In a checkout of `dev`: `python3 agents/orchestrator/gate_parts.py plan story N --commit COMMIT --base BASE
+   --built FOLDER --yes-date DAY --yes-words "..."` writes a plan of N jobs of the kind `gate-part` (COMMIT: the
+   candidate; FOLDER: the checkout it was built in; the yes is the owner's, copied). It refuses a ROM that is not
+   the one the build's record names. Then `python3 agents/orchestrator/scheduler.py add PLAN.json` and `python3
+   agents/orchestrator/scheduler.py plan`; the queue's commit goes to `dev` with its own checks. The kind and the
+   approval that covers it must be on `dev` too, because a machine reads them there.
+3. `dev` is merged into the candidate and that branch is pushed. The merge commit is the one that is checked:
+   nothing but records may be committed on it until the push.
+4. Each machine follows `agents/orchestrator/CHECKER.md` for the merge commit: it builds, compares the ROM and
+   runs `python3 agents/orchestrator/run_job.py ID --slot N`. Here, meanwhile: `python3
+   agents/orchestrator/pre_push.py --base BASE --without story`. It must have ended before step 6: a part counts
+   only on the ROM that the build's record here names.
+5. Each machine runs `python3 agents/orchestrator/gate_parts.py publish --branch claude/check-slot-N --job ID`:
+   one commit with the part's record and the job's, on its own branch; its checkout stays as it is. Any other
+   branch, and the branch of another slot than the job ran on, is refused. The branches are used again for the
+   next run; an earlier run's records stay in the branch's history and leave its tip.
+6. Here, with those branches fetched: `python3 agents/orchestrator/gate_parts.py collect story --from REF ...
+   --base BASE` asks the gate about each part record alone and copies in those that can count, names the missing
+   parts and says whether the gate would count the set (exit code 0: yes). A record of another commit, ROM,
+   command or share is not copied, and a line says which and why. When the branches hold records of more than one
+   N for the commit, say which with `--parts N`. Commit the records and push to `dev`.
+7. After the push: the same `collect`, with the same `--base BASE` and with `--round ROUND`, stores the jobs'
+   records in the round's folder and prints the queue's `event` commands, only for the jobs of this commit.
+   (Without `--base` it starts from `origin/dev`, which holds the change by then: it ends with 1 and says which
+   commit to give.) Run them and commit the result; before the push that commit would make the records count for
+   nothing.
+
+When a part fails, its record is copied like any other: it is a true result, and the gate says no. `collect` never
+deletes a file and never writes over one that differs. A failed part is not run again on a check machine for the
+same merge commit. The orchestrator does one of two things:
+- it runs that one part on its own machine for the same commit, with no change of the queue: it takes the failed
+  record that `collect` copied, `agents/results/checks/COMMIT/NAME.part-K-of-N.json` (the output names it), out by
+  hand, then runs `python3 agents/orchestrator/pre_push.py --base BASE --only NAME --part K/N`;
+- when the failure is a real fault of the candidate, it fixes the candidate: a new commit, a new plan, new jobs.
+
+A retry through the queue on a check machine means a new merge commit and every check again.
+
+This order is tested with made-up repositories only, and without the second try; no real machine has run it yet
+(Dec 30).
+
 Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same script (`--gate`):
 - the push must be a fast-forward, and every needed check must have a passing record in the pushed commit;
 - a change is judged by two tables, the one it brings and the one the branch already has: a commit cannot empty
@@ -393,12 +437,12 @@ may run. The scripts keep to all of those but `cores`, which is a note for whoev
   - a job that does not run here, has model sessions, or is of the simulator is held without the owner's dated
     yes, and one that does not run here or has model sessions also unless the recorded spending approval covers
     it. The approval covers only what `spending.covers` names: kinds of job, a number of pool slots at once and a
-    last moment (the approval of Dec 30: `script-check`, `build`, `unit-tests`, `smoke`, `play-checks` and
-    `story-check`, five slots, until Dec 31 19:00 UTC). A job of another kind, one slot more, or a job planned or
-    started after that moment is held, with the limit named. An approval without `covers` covers nothing, and a
-    job that already runs is not stopped. The slots are counted within one queue file: what a second queue file
-    holds is not seen. A yes in the queue is the orchestrator's record of the owner's words; the script cannot
-    know who said them;
+    last moment (the approval of Dec 30: `script-check`, `build`, `unit-tests`, `smoke`, `play-checks`,
+    `story-check` and `gate-part` (one part of a check, through `pre_push.py`), five slots, until Dec 31 19:00
+    UTC). A job of another kind, one slot more, or a job planned or started after that moment is held, with the
+    limit named. An approval without `covers` covers nothing, and a job that already runs is not stopped. The
+    slots are counted within one queue file: what a second queue file holds is not seen. A yes in the queue is the
+    orchestrator's record of the owner's words; the script cannot know who said them;
   - the same work is not queued twice (the same key, or the same kind, command, commit and ROM) unless the job
     says it is a repeat on purpose; a retired profile is refused. The key is the planner's name for the work
     (a simulator share: its experiment hash and lines, as `sim.py` prints them); the script does not compute it;
@@ -432,10 +476,11 @@ may run. The scripts keep to all of those but `cores`, which is a note for whoev
   without `retired_profiles` retires nothing, and one where it is anything but a list of names runs nothing);
   `priorities`, the machine's own sections, and the locks with the job's time limit are the checkout's. With
   `--here` all of it is this checkout's. A second run of a job that already runs on the machine is refused and
-  writes nothing. A pool machine's brief is `agents/orchestrator/WORKER.md`. No pool
-  machine has run a job yet, and no players job has been run this way: a full game lasts longer than the two
-  hours a cloud session's background command may last, and how a machine keeps `run_job.py` alive that long is
-  not settled. That is the validation round's first step.
+  writes nothing. A pool machine's brief is `agents/orchestrator/WORKER.md`. The brief of a check machine that is
+  kept for several parts of a check is `agents/orchestrator/CHECKER.md`; the order of events is in "Which checks
+  for which change". No pool machine has run a job yet, and no players job has been run this way: a full game
+  lasts longer than the two hours a cloud session's background command may last, and how a machine keeps
+  `run_job.py` alive that long is not settled. That is the validation round's first step.
 - `python3 agents/orchestrator/scheduler.py authorize ID --branch B --date D --words "..." --expires E NAME=value ...`
   writes a play job for `fleet.sh play JOB=ID` ("Players") into `agents/orchestrator/authorized_jobs.json`, of
   this checkout's commit and ROM, checked as the play line will check it. It refuses unless the recorded

@@ -22,6 +22,7 @@ As of 2026-12-30.
 | `research` | `research` | 0 | 1 | - | 60 | 0 | yes | - | - |
 | `build` | `blocking-test` | 0 | 4 | `story`, `sim`, `smoke`, `play-checks`, `players`, `pictures` | 30 | 1 | no | - | `make -j4` |
 | `script-check` | `blocking-test` | 0 | 1 | - | 20 | 1 | no | - | `python3 tests/tools_check.py`; `python3 tests/docs_check.py`; `python3 tests/evidence_check.py`; `python3 agents/orchestrator/check_config.py`; `python3 agents/tickets/ticket.py check`; `python3 agents/sim/check_sets.py`; `python3 agents/sim/calibration/check.py`; `python3 app/dev_scripts/monotype_rich_palettes.py --check`; `python3 -m unittest discover -s agents/orchestrator/tests`; `python3 -m unittest discover -s agents/sim/calibration/tests`; `python3 -m unittest discover -s agents/sim/tests` |
+| `gate-part` | `blocking-test` | 0 | 4 | - | 150 | 1 | no | - | `python3 agents/orchestrator/pre_push.py --base` |
 | `idle-sim` | `idle-simulator` | 4 | 4 | `sim` | 120 | 0 | no | - | `uv run agents/sim/sim.py` |
 
 ## Groups
@@ -80,7 +81,7 @@ One checkout holds a group for one job at a time.
 | --- | --- |
 | Approved | yes |
 | Since | 2026-12-30 |
-| Kinds of job it covers | `script-check`, `build`, `unit-tests`, `smoke`, `play-checks`, `story-check` |
+| Kinds of job it covers | `script-check`, `build`, `unit-tests`, `smoke`, `play-checks`, `story-check`, `gate-part` |
 | Pool slots at once | 5 |
 | Until | 2026-12-31T19:00:00Z |
 | Marks, in weighted tokens | 150,000,000; 300,000,000; 450,000,000 |

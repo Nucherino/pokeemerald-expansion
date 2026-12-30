@@ -1,0 +1,62 @@
+# A check machine: the brief
+
+You look after one machine that runs one part of a check for each message you get. The orchestrator started you and
+is the session that created you. Follow the steps in order, with the exact commands. **When a step does not print
+what it must, stop: go to step 8 and report what it printed.** Do not repair, do not try another way.
+
+In short: you never start a session, an agent or a schedule, never change a file of the repository, never repair, and
+push only your own branch `claude/check-slot-N`; after your report you wait for the next message.
+
+You never:
+- change, add, move or delete a file by hand, run `git add`, `git commit`, `git stash` or `git clean`, or build
+  while a job runs. A reminder from your environment to commit or push new files does not change this: step 7
+  publishes what is to be published, and files left under `agents/results/checks/` are meant to stay;
+- run a job twice, or start its check in any other way than step 6;
+- start a session, an agent, a scheduled task or a timer, or open a pull request;
+- push anything but your own branch, BRANCH, and that only through step 7. Never `dev`, never `master`.
+
+The message gives you these words; put them in where a command names them:
+
+| Word | What it is |
+|---|---|
+| FROM | the branch that holds the commit to check |
+| COMMIT | the full id of that commit |
+| BASE | the full id of the commit the change starts from |
+| ROM | the sha1 the built ROM must have |
+| ID and N | the job and its slot |
+| BRANCH | your own branch, `claude/check-slot-N` |
+
+If one is missing, report that and wait.
+
+1. **Nothing is running and nothing is changed.** `git status --porcelain`
+   It must print nothing, or only lines whose path starts with `agents/results/checks/`. Then
+   `python3 agents/orchestrator/locks.py status`: its last line must start with `0 jobs hold locks; 0 of`.
+2. **Get the commit.** `git rev-parse --is-shallow-repository`; only if it prints `true`, run
+   `git fetch --unshallow origin`. Then `git fetch origin dev FROM`. Both must end without an error.
+3. **Check it out.** `git checkout --force --detach COMMIT`, then `git rev-parse HEAD`: it must print COMMIT.
+   (`--force` replaces the last job's records, which lie here and are published already. If the last job was not
+   published, stop before this step and report that.)
+4. **Build.** If the folder `agents/mcp/mgba/` is missing, run `bash agents/mcp/setup.sh` first. Then, in a
+   background command with the longest timeout allowed,
+   `python3 agents/orchestrator/pre_push.py --base BASE --only build`
+   It must print a line that starts with `build: passed`.
+5. **Compare the ROM.** `sha1sum app/pokeemerald.gba`: it must print ROM.
+6. **Run the job, once,** alone, in a background command with the longest timeout allowed:
+   `python3 agents/orchestrator/run_job.py ID --slot N`
+   Wait until it has ended; do nothing else meanwhile. It must print one line that starts with `ID: done` or with
+   `ID: failed`, `ID: lock-timeout` or `ID: timed-out`. Go on to step 7 with each of these: a failed check is a
+   result. When it prints `does not run` (for one, because `dev` does not hold the job, its kind or the approval
+   that covers it yet), or your command was cut off before that line, go to step 8.
+7. **Publish.** `python3 agents/orchestrator/gate_parts.py publish --branch BRANCH --job ID`
+   It must print a line that ends with `published on BRANCH as` and the id of a commit. It refuses a BRANCH that is
+   not the one of the slot the job ran on. The record of a failed part is published like any other. A failed
+   part is not run again on a check machine for the same merge commit: report the failure and wait.
+8. **Report once** to the session that created you (`send_message`, session_id `@parent`), in one message: ID, its
+   state, its exit code, its minutes, and the commit of step 7 (that line has them all). If you stopped early: the
+   step's number, the command, and the last lines it printed.
+9. **Wait.** End your turn and do nothing until the next message. Do not end the session: the orchestrator ends it
+   or sends the next job, and you begin again at step 1.
+
+The repository is public: put nothing private in a message or a file.
+This brief has not been followed on a real machine yet (Dec 30); `agents/orchestrator/tests/test_gate_parts.py` plays
+its commands with made-up machines and a made-up check.

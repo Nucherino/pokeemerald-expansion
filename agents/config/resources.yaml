@@ -11,7 +11,8 @@ pool:
   idle_simulator_slots: 2         # at most this many slots for approved idle simulator work (the owner, Dec 29)
   idle_simulator_allowed: false   # none starts before the owner approves a list of such work and what it may spend
 # The owner's spending approval (O2 and O16 in agents/results/audit-dec30/ledger.md). It covers what `covers` names and
-# nothing else: the scripts hold a job of any other kind or after `until`, and without `covers` it covers nothing.
+# nothing else: the scripts hold a job that costs tokens when its kind is another one or `until` is past, and without
+# `covers` it covers nothing. (A simulator job that runs here without model sessions is held by its own dated yes.)
 # `machines` is counted by the queue alone, within one queue file; the play line's check (job_auth.py) counts none.
 # No job starts by it alone: each still needs its own dated yes in the queue.
 spending:
@@ -21,7 +22,9 @@ spending:
   allowance_checked: "not read by the session: the owner reads /usage at each mark; the session reports only that the weekly window is allowed and resets Dec 31 19:00 UTC"
   marks: [150000000, 300000000, 450000000]   # weighted tokens at which the orchestrator stops and asks
   covers:
-    kinds: [script-check, build, unit-tests, smoke, play-checks, story-check]   # script-only checks: no players, no simulator
+    # gate-part is a script-only check as well: it runs one part of a check of the routing table (test-routing.yaml)
+    # through the gate's own script, pre_push.py, and nothing else.
+    kinds: [script-check, build, unit-tests, smoke, play-checks, story-check, gate-part]   # script-only checks: no players, no simulator
     machines: 5                   # pool slots at once
     until: "2026-12-31T19:00:00Z"
 machine:
@@ -221,6 +224,17 @@ job_kinds:
         rest: ""
       - start: [python3, "-m", unittest, discover, "-s", agents/sim/tests]
         rest: ""
+  gate-part:
+    priority: blocking-test
+    emulators: 0                  # none and no groups of its own: the check it runs takes its own kind's locks, and none is taken twice
+    cores: 4
+    groups: []
+    minutes: 150
+    retries: 1
+    needs_model: false
+    commands:
+      - start: [python3, agents/orchestrator/pre_push.py, "--base"]
+        rest: " [0-9a-f]{40} --only [a-z][a-z0-9-]* --part [1-9][0-9]?/[1-9][0-9]?"
   idle-sim:
     priority: idle-simulator
     emulators: 4
