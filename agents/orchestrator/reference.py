@@ -326,7 +326,7 @@ def ticket_tables(text: str) -> dict:
 
 
 # What the page says of move(): the column "A move to it needs `--why`" and the sentences under "## States".
-MOVE_SHA256 = "8983b9431b0a095ce29bb5076fe28d11ca764167640613ea0cf65758891ae055"
+MOVE_SHA256 = "0de9847f832155b0bef1fa74dc73167a003b9aeb6a7b0ffe33452288fe92ddf9"
 # What the page says of set_field(): the column "Changed with `ticket.py set`".
 SET_FIELD_SHA256 = "fc4a2cd4b8e52bf60a62f16d14cb0cc32817a5fe349eefc2ad418d29723a76df"
 
@@ -349,7 +349,11 @@ def ticket_states(root: Path) -> str:
         "Once a ticket's Log holds a verdict line, a move to `review` or `complete` names a commit (`--commit`) and is "
         "refused unless the newest verdict of the reviewer, and for `complete` also that of `qa-release` where there is "
         "one, is `accept` or `ready` for that commit, or for one with the same files under the ticket's paths; a verdict "
-        "logged before `set ID paths` was last run counts only for the commit it names.",
+        "logged before `set ID paths` was last run counts only for the commit it names. A move to `complete` is also "
+        "refused unless the newest verdict of `qa-release` is `ready`, except for a ticket whose paths are all documents "
+        "or records: a file ending `.md`, or anything under `docs/`, `agents/results/` or `agents/tickets/proposals/`. "
+        "Nothing in a `.claude/` folder is either, whatever its ending or letter case, and nor is a pattern that stops "
+        "inside that name.",
         states,
         "## Fields", table(["Field", "Changed with `ticket.py set`"], [[code(f), cell(f in t["SETTABLE"])] for f in t["FIELDS"]]),
         "## Sizes and priorities", table(["Field", "Values"], [[code("size"), codes(t["SIZES"])], [code("priority"), codes(t["PRIORITIES"])]]),

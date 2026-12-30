@@ -199,7 +199,10 @@ different is that the orchestrator starts two different agents.
 The last line shown is where the tool starts to read **verdict lines**: lines of the Log, in a form the tool
 writes, that say what a reviewer or QA found about one commit. TLS-107 has none. On a ticket that has one, a move
 to `review` or `complete` also names a commit, and the tool refuses it unless the newest verdicts accept that
-commit's files. The other conditions are in the README's section "States".
+commit's files. A move to `complete` also asks for QA's verdict `ready` (its word for yes), unless every one of the
+ticket's `paths` is a document (a text to read) or a record (such as a stored result): the README's section "When
+QA is asked". TLS-107 was closed before that rule, with QA's word in a line of free words (step 4). The other
+conditions are in the README's section "States".
 
 ## Step 7: let the tool check every ticket
 

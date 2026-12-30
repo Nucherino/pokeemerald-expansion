@@ -53,6 +53,7 @@ python3 agents/tickets/ticket.py set <ID> tests "<the checks the change needs>"
 python3 agents/tickets/ticket.py move <ID> testing
 # set reviewer: guide 05
 python3 agents/tickets/ticket.py move <ID> review --commit <SHA>
+# QA's verdict: guide 06 (a `ready` is needed unless every path is a document or a record)
 python3 agents/tickets/ticket.py move <ID> complete --why "<what was built, reviewed, checked, merged>" \
     --commit <SHA>
 ```
@@ -96,6 +97,7 @@ Tests in [test_tickets.py](../../../agents/orchestrator/tests/test_tickets.py):
 `test_a_closed_ticket_is_reopened_and_only_gains_lines`. For the `section` lines:
 `test_section_writes_a_ticket_that_is_not_yet_approved` (it replaces a section's text, is refused from
 `approved` on, and only adds after a closing and reopening) and `test_section_is_refused_under_a_recorded_yes`.
+For QA's `ready` at `complete`: the class `ClosingAsksForQa`.
 
 ## If it fails
 
@@ -131,6 +133,8 @@ Tests in [test_tickets.py](../../../agents/orchestrator/tests/test_tickets.py):
 - `refused: <ID>: the newest verdict of <WHO> is <verdict> for commit <commit>, ...`
   Each line goes on to say what is missing or why the verdict does not count. [Guide 05](05-assign-a-reviewer.md),
   and for `qa-release` [guide 06](06-assign-qa.md). Do not log a verdict that no reviewer or QA gave.
+- ``refused: <ID>: its paths are not all documents or records, so it closes only with QA's `ready` ...``
+  QA's `ready` is missing. [Guide 06](06-assign-qa.md).
 - `refused: '<SHA>' is not the id of a commit this repository has`
   Give the commit's id, not a branch's name or `HEAD`.
 - `refused: --commit goes with a move to review or to complete`

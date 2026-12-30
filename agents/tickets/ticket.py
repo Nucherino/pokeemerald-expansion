@@ -13,7 +13,8 @@
     python3 agents/tickets/ticket.py check [--base COMMIT]   (tickets against the rules, board and closed list; changes nothing)
     python3 agents/tickets/ticket.py board                 (check, then BOARD.md and CLOSED.md again)
 
-README.md in this folder says what the fields and states mean, which moves are legal and what each one needs.
+README.md in this folder says what the fields and states mean, which moves are legal and what each one needs. A move
+to complete asks for QA's verdict `ready` unless every path of the ticket is a document or a record.
 
 Only the orchestrator runs the words that write, and only in the main checkout: this tool gives out the numbers. It
 refuses to write in a linked worktree and holds a lock while it writes. It cannot see a second clone of the
@@ -83,8 +84,15 @@ BUILDER = r"assignee set to '([^'\n]*)' \(it was '[^)\n]*'\)\."
 VERDICTS = ["accept", "fix", "reject", "ready", "not-ready"]
 PASSING = ["accept", "ready"]  # the verdicts that let a move through
 VERDICT = rf"verdict ({'|'.join(VERDICTS)}) for commit ([0-9a-f]{{40}}): [^\n]*"
-QA = "qa-release"  # whose verdict also counts for a move to complete, where the Log has one
+QA = "qa-release"  # whose verdict also counts for a move to complete
 QA_VERDICTS = ["ready", "not-ready"]  # QA's own words: `log` writes them under no other name
+# The owner's choice of Dec 30, 2026 (TLS-172): a ticket that touches the game, a check or the push gate closes only with
+# QA's `ready`; documents and records close on the reviewer's word. These are the documents and records, and nothing else.
+DOCUMENT = ".md"  # a file whose name ends so
+RECORDS = ("docs/", "agents/results/", "agents/tickets/proposals/")  # and anything under these folders
+# Never one of them, whatever its ending and in whatever letter case: what is in a folder of this name steers the agents
+# (the role, command and skill files: model, effort, permission mode) and is read by the settings check.
+STEERING = ".claude"
 # What `set ID paths ...` says after its Log line's day and `by`. A verdict logged before such a line was given for
 # other paths: it counts only for the commit it names.
 PATHS_SET = r"paths set to '[^\n]*' \(it was '[^\n]*'\)\."
@@ -230,6 +238,20 @@ def paths_fault(value: str) -> str:
         return ("its paths are files, folders or patterns of the repository, written from its root, with commas between them"
                 + (f": '{odd[0]}' is not one" if odd else ", and it names none"))
     return ""
+
+
+def documents_only(paths: str) -> bool:
+    """Is every one of a ticket's paths a document or a record? Not where the paths cannot be read or name nothing: then
+    the stricter answer counts. A pattern is under a folder where its fixed start is; a folder is no `.md` file. A path
+    in a STEERING folder is neither, and nor is a pattern whose fixed start stops inside that name (`.cl*`)."""
+    def document(word: str) -> bool:
+        start, pattern = reach(word)
+        parts = start.lower().split("/")
+        if STEERING in parts or (pattern and parts[-1].startswith(".") and STEERING.startswith(parts[-1])):
+            return False
+        return (word.endswith(DOCUMENT) and not (HERE.parent.parent / word).is_dir()
+                or (start if pattern else start + "/").startswith(RECORDS))
+    return not paths_fault(paths) and all(document(word) for word in names(paths))
 
 
 def person(name: str) -> str:
@@ -685,6 +707,11 @@ def move(ticket_id: str, state: str, by: str = "the orchestrator", why: str = ""
                              "so it counts only for the commit it names")
                 if at != named and not same_files(t["paths"], at, named):
                     raise No(f"{said}, not for {named[:10]}: the files under the ticket's paths are not the same in both")
+        # A verdict of QA that is there has passed above. A ticket of more than documents also has to have one: `ready`.
+        newest = [verdict for who, verdict, _ in given if person(who) == person(QA)][-1:]
+        if state == "complete" and newest != ["ready"] and not documents_only(t["paths"]):
+            raise No(f"{ticket_id}: its paths are not all documents or records, so it closes only with QA's `ready` as the "
+                     f"newest verdict of {QA}, which its Log lacks (`log {ticket_id} \"...\" --by {QA} --verdict ready --commit SHA`)")
     t["status"], t["resume"] = state, (was if state in HELD else NONE)
     if was in CLOSED:  # opened again: the yes, the builder, the reviewer and the tests were those of the work that was closed
         aside = "; ".join(f"{name} was '{t[name]}'" for name in ("owner_yes", "assignee", "reviewer", "tests") if t[name] != NONE)

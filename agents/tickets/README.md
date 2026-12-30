@@ -12,6 +12,7 @@ python3 agents/tickets/ticket.py yes BAL-041 2026-12-30 "Yes, lower Nosepass by 
 python3 agents/tickets/ticket.py move UI-009 approved
 python3 agents/tickets/ticket.py log UI-009 "built: the clock moved two tiles left, the unit tests pass" --by coder-1
 python3 agents/tickets/ticket.py log UI-009 "the picture is right" --by code-reviewer --verdict accept --commit 1a2b3c4d5e
+python3 agents/tickets/ticket.py log UI-009 "checked again in a checkout of its own" --by qa-release --verdict ready --commit 1a2b3c4d5e
 python3 agents/tickets/ticket.py move UI-009 complete --why "merged" --commit 1a2b3c4d5e
 python3 agents/tickets/ticket.py section UI-009 "Accepted when" "A picture shows the clock clear of the money."
 python3 agents/tickets/ticket.py check
@@ -106,7 +107,7 @@ writes).
 | `approved` | may be built | `implementing` | a builder and paths; what it depends on is complete; no ticket being built shares a path |
 | `implementing` | one builder is on it | `testing`, or back to `approved` | its tests named |
 | `testing` | built; its checks are run | `review`, or back to `implementing` | a reviewer who is not the builder; once the Log holds a verdict, the reviewer's for `--commit` |
-| `review` | waits for the reviewer and the orchestrator | `complete`, or back to `implementing` | the reviewer named, not the builder; why (`--why`); once the Log holds a verdict, the reviewer's and QA's for `--commit` |
+| `review` | waits for the reviewer and the orchestrator | `complete`, or back to `implementing` | the reviewer named, not the builder; why (`--why`); once the Log holds a verdict, the reviewer's and QA's for `--commit`; QA's `ready`, unless every path is a document or a record ("When QA is asked") |
 | `complete` | merged into `dev`, documents updated | | |
 | `rejected` | not a fault, a duplicate, or the owner said no | | from any state before `testing`, or from `review` (held from one of these too); why |
 | `blocked`, `deferred` | set aside: something else must happen first, or not now | back to the state it was in, or `rejected` if that state could be | why |
@@ -152,8 +153,23 @@ as no file under the paths differs, the generated ones too. Paths are read as gi
 is in it, and in a pattern `*` also goes through folders. Where `paths` is `-` or cannot be read, or names no file of
 either commit, only the same commit counts. A verdict logged before the ticket's paths were last set (the Log line
 `paths set to ...` that `set ID paths` writes, also where the value stayed the same) counts only for the commit it
-names. A ticket whose Log holds no verdict line moves without `--commit`, as before; a ticket's older free lines
-stay as they are.
+names. A ticket whose Log holds no verdict line moves without `--commit`, as before (to `complete` only where QA is not
+asked, below); a ticket's older free lines stay as they are.
+
+## When QA is asked
+
+The owner's choice of Dec 30, 2026: a ticket that touches the game, a check or the push gate closes only on QA's word;
+documents and records close on the reviewer's. `move ID complete` is refused unless the newest verdict of
+`qa-release` is `ready` and counts for the move's commit (above), except where every one of the ticket's `paths` is a
+document or a record: a file ending `.md` (in small letters), or anything under `docs/`, `agents/results/` or
+`agents/tickets/proposals/`, a script kept there too. Nothing in a `.claude/` folder is either, whatever its ending and
+in whatever letter case (the role, command and skill files there steer the agents and are read by the settings check),
+and nor is a pattern that stops inside that name (`.cl*.md`). Everything else asks for QA: a script, a settings file, a
+test, a file of the game, a folder or pattern that can hold one, and paths that are `-`, `unknown` or cannot be read. QA's
+line is a verdict, so the reviewer's is then asked too. The refusal names the words that record it. The tool does not
+compare QA's name with the builder's or the reviewer's: that they are three is the orchestrator's doing. `check` does
+not look for this: tickets closed before the rule stay as they are, and a ticket moved to `archive/` by hand without
+QA's word is not reported.
 
 ## Closed tickets whose files changed
 

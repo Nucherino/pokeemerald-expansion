@@ -80,22 +80,24 @@ must be the one that the last review names.
 ### 4. See what the tool asks
 
 ```sh
-grep -n -A5 'if state in ("review", "complete"):' agents/tickets/ticket.py
+grep -A5 'if state in ("review", "complete"):' agents/tickets/ticket.py
 ```
 
 ```text
-652:    if state in ("review", "complete"):
-653-        if t["reviewer"] in (NONE, UNKNOWN):
-654-            raise No(f"{ticket_id} has no reviewer (`set {ticket_id} reviewer NAME`)")
-655-        if person(t["reviewer"]) in {person(name) for name in [t["assignee"], *earlier_builders(body)]}:
-656-            raise No(f"{t['reviewer']} built {ticket_id} and cannot be its reviewer")
-657-        named, given = named_commit(commit) if commit else "", verdicts(body)
+    if state in ("review", "complete"):
+        if t["reviewer"] in (NONE, UNKNOWN):
+            raise No(f"{ticket_id} has no reviewer (`set {ticket_id} reviewer NAME`)")
+        if person(t["reviewer"]) in {person(name) for name in [t["assignee"], *earlier_builders(body)]}:
+            raise No(f"{t['reviewer']} built {ticket_id} and cannot be its reviewer")
+        named, given = named_commit(commit) if commit else "", verdicts(body)
 ```
 
 That is what the two moves ask about who built and who reviews. Names are compared, not agents. The lines after
 these read the **verdict lines**, the Log lines that `log --verdict` writes. Once the Log holds one, the move needs
-`--commit`, and the reviewer's newest verdict (for `complete` also QA's, where there is one) must be `accept` or
-`ready` and count for that commit ([guide 05](05-assign-a-reviewer.md)).
+`--commit`, and the reviewer's newest verdict must be `accept` or `ready` and count for that commit
+([guide 05](05-assign-a-reviewer.md)). For `complete`, QA's newest must be `ready` and count for it too. Only where
+every path is a document or a record may QA's be missing, and one that is there must still accept
+([guide 06](06-assign-qa.md)).
 
 | Rule | What holds it |
 |---|---|
@@ -105,7 +107,8 @@ these read the **verdict lines**, the Log lines that `log --verdict` writes. Onc
 | a review took place | no tool |
 | the reviewer saw the last commit | no tool: the move looks at the commit it is given |
 | the Log line is the reviewer's or QA's own | no tool: `--by` is text |
-| QA happened, and by a third agent | no tool: neither the ticket tool nor the push gate requires QA |
+| QA's `ready` is in the Log at `complete`, unless every path is a document or a record | `ticket.py move` |
+| QA happened, and by a third agent | no tool: `--by` is text; the push gate asks for no QA |
 | the change is merged before `complete` | no tool |
 | each needed check has a passing record | the push gate |
 | a changed guarded file, or a check left out, has a second party's word | the push gate |
@@ -137,8 +140,8 @@ An `accept` approves no merge, and a QA "ready" is a recommendation. Neither is 
 - The ticket's Log and its `reviewer` field.
 - The check records in `agents/results/checks/` ([status](01-check-branch-and-gate-status.md)).
 - [`test_tickets.py`](../../../agents/orchestrator/tests/test_tickets.py): `test_the_builder_is_not_the_reviewer`,
-  `test_what_a_move_needs`, and `test_a_ticket_goes_through_every_state` (a ticket becomes `complete` with no QA
-  line and no merge).
+  `test_what_a_move_needs`, `test_a_ticket_goes_through_every_state` (a ticket of documents becomes `complete` with
+  no QA line and no merge) and the class `ClosingAsksForQa`.
 
 ## If it fails
 

@@ -87,8 +87,8 @@ ruleset is the same today, or other settings exist: [UNVERIFIED], only GitHub sh
 ## Where one failure is enough
 
 With layer 2 off and layer 3 asking for no check, layer 1 is the only automatic layer that looks at what a change
-does. A reviewer and QA look too, but by practice: the push gate asks for neither. So each of these is enough on
-its own:
+does. A reviewer and QA look too, but no layer asks for them: the push gate asks for neither. So each of these is
+enough on its own:
 
 1. **No hook.** A clone where it was never installed, or `git push --no-verify`, which skips hooks. This is not a
    way to use: it removes the only check of the change.

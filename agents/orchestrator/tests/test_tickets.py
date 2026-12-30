@@ -119,11 +119,12 @@ class Made(unittest.TestCase):
         return self.t.body_of(self.t.find(ticket_id)[0])
 
     def to(self, ticket_id: str, state: str) -> None:
-        """Along the legal way to `state`, giving each step what it needs."""
+        """Along the legal way to `state`, giving each step what it needs. A ticket it closes gets a document's paths: it
+        closes on the reviewer's word, and no QA verdict can be logged where there is no repository."""
         path, t = self.t.find(ticket_id)
         if not self.t.section(self.t.body_of(path), "Accepted when"):
             self.t.write(path, t, self.t.add_to(self.t.body_of(path), "Accepted when", "- the check passes"))
-        for name, value in (("assignee", "coder-1"), ("paths", f"app/{ticket_id}/"), ("tests", "make check"), ("reviewer", "code-reviewer")):
+        for name, value in (("assignee", "coder-1"), ("paths", f"{'docs' if state == 'complete' else 'app'}/{ticket_id}/"), ("tests", "make check"), ("reviewer", "code-reviewer")):
             if self.get(ticket_id)[name] == "-":
                 self.t.set_field(ticket_id, name, value)
         for step in self.t.ORDER[self.t.ORDER.index(self.get(ticket_id)["status"]) + 1:self.t.ORDER.index(state) + 1]:
@@ -1051,6 +1052,7 @@ class Verdicts(History):
         self.refuses(f"is accept for commit {first[:10]}, not for {second[:10]}", "move", one, "complete", "--why", "done", "--commit", second)
         self.refuses("a move to complete names the commit", "move", one, "complete", "--why", "done")
         self.verdict(one, "accept", second)
+        self.verdict(one, "ready", second, by="qa-release")
         self.assertEqual(self.command("move", one, "complete", "--why", "done", "--commit", second)[0], 0)
         self.assertEqual(self.t.faults(), [])
 
@@ -1106,6 +1108,7 @@ class Verdicts(History):
         self.verdict(one, "accept", base)
         self.assertEqual(self.command("move", one, "review", "--commit", same)[0], 0)
         self.refuses(f"is accept for commit {base[:10]}, not for {added[:10]}", "move", one, "complete", "--why", "done", "--commit", added)
+        self.verdict(one, "ready", base, by="qa-release")
         self.assertEqual(self.command("move", one, "complete", "--why", "done", "--commit", same)[0], 0)
 
     def test_a_commit_git_does_not_know(self) -> None:
@@ -1124,7 +1127,7 @@ class Verdicts(History):
 
     def test_a_free_text_is_no_verdict(self) -> None:
         commit = self.commit(app__x="one")
-        one = self.reviewed()
+        one = self.reviewed("docs/")  # documents: they close with no verdict
         line = f"verdict accept for commit {commit}: read it"
         for text in (line, f"  verdict fix for commit {commit}:\n more  "):
             with self.subTest(text=text):
@@ -1139,11 +1142,116 @@ class Verdicts(History):
         self.t.move(one, "complete", why="done")
 
 
+class ClosingAsksForQa(History):
+    """TLS-172, the owner's choice of Dec 30, 2026: a ticket that is not documents and records alone closes only with
+    QA's `ready`."""
+    NEEDED = ("its paths are not all documents or records, so it closes only with QA's `ready` as the newest verdict of "
+              "qa-release, which its Log lacks \\(`log {} \"...\" --by qa-release --verdict ready --commit SHA`\\)$")
+
+    def in_review(self, paths: str = "agents/x.py", title: str = "A fault") -> str:
+        one = self.reviewed(paths, title)
+        self.t.move(one, "review")
+        return one
+
+    def complete(self, ticket_id: str, commit: str = "") -> tuple[str, ...]:
+        return ("move", ticket_id, "complete", "--why", "done", *(("--commit", commit) if commit else ()))
+
+    def test_a_scripts_ticket_does_not_close_without_qas_word(self) -> None:
+        commit = self.commit(**{"agents/x.py": "one"})
+        one = self.in_review()
+        self.refuses(self.NEEDED.format(one), *self.complete(one))  # no verdict in its Log at all
+        self.refuses(self.NEEDED.format(one), *self.complete(one, commit))
+        self.verdict(one, "accept", commit)  # the reviewer's word is not QA's
+        self.refuses(self.NEEDED.format(one), *self.complete(one, commit))
+        self.verdict(one, "accept", commit, by="qa-release")  # nor is a reviewer's word under QA's name
+        self.refuses(self.NEEDED.format(one), *self.complete(one, commit))
+
+    def test_qas_ready_for_the_commit_closes_it(self) -> None:
+        commit = self.commit(**{"agents/x.py": "one"})
+        same = self.commit(other="two")  # nothing under the paths differs
+        one = self.in_review()
+        self.verdict(one, "accept", commit)
+        self.refuses(self.NEEDED.format(one), *self.complete(one, same))
+        self.verdict(one, "ready", commit, by="qa-release")
+        self.assertEqual(self.command(*self.complete(one, same))[::2], (0, ""))
+        self.assertEqual((self.get(one)["status"], self.t.faults()), ("complete", []))
+
+    def test_qas_ready_for_other_files_or_an_older_ready_does_not_close_it(self) -> None:
+        old = self.commit(**{"agents/x.py": "one"})
+        new = self.commit(**{"agents/x.py": "two"})
+        one = self.in_review()
+        self.verdict(one, "accept", new)
+        self.refuses(self.NEEDED.format(one), *self.complete(one, new))
+        self.verdict(one, "ready", old, by="qa-release")
+        self.refuses(f"verdict of qa-release is ready for commit {old[:10]}, not for {new[:10]}", *self.complete(one, new))
+        self.verdict(one, "accept", new, by="qa-release")  # the newest is what has to be `ready`, not an earlier one
+        self.refuses(self.NEEDED.format(one), *self.complete(one, new))
+        self.verdict(one, "ready", new, by="qa-release")
+        self.verdict(one, "not-ready", new, by="qa-release")
+        self.refuses(f"newest verdict of qa-release is not-ready for commit {new[:10]}", *self.complete(one, new))
+
+    def test_documents_close_on_the_reviewers_word_and_one_script_among_them_does_not(self) -> None:
+        commit = self.commit(**{"docs/a.md": "one"})
+        documents = "docs/learn/, agents/results/x/, agents/tickets/proposals/, agents/teams/README.md, app/*.md"
+        mixed = self.in_review(f"{documents}, agents/x.py", "Mixed")
+        self.refuses(self.NEEDED.format(mixed), *self.complete(mixed))
+        self.assertEqual(self.command("move", mixed, "rejected", "--why", "not wanted")[::2], (0, ""))  # other moves as before
+        silent = self.in_review(documents, "No verdict")
+        self.assertEqual(self.command(*self.complete(silent))[::2], (0, ""))
+        read_by_one = self.in_review(documents, "The reviewer's")
+        self.verdict(read_by_one, "accept", commit)
+        self.assertEqual(self.command(*self.complete(read_by_one, commit))[::2], (0, ""))
+        self.assertEqual(self.t.faults(), [])
+
+    def test_nothing_under_dot_claude_is_a_document(self) -> None:
+        self.commit("start")
+        for paths in (".claude/agents/coder.md", "docs/a.md, .claude/agents/coder.md"):
+            with self.subTest(paths=paths):
+                one = self.in_review(paths, f"Role {len(self.t.tickets())}")
+                self.refuses(self.NEEDED.format(one), *self.complete(one))
+        note = self.in_review("docs/.claude-notes.md", "A note")
+        self.assertEqual(self.command(*self.complete(note))[::2], (0, ""))
+        for paths in (".claude", ".claude/", ".claude/**", "`.claude/commands/a.md`", ".claude/skills/a/SKILL.md",
+                      ".Claude/agents/x.md", ".CLAUDE/", "docs/.claude/x.md", "docs/.claude", "agents/.claude/x.md",
+                      "agents/results/.claude/x.md", ".claude*.md", ".cl*.md", ".*.md", "docs/.c*.md", "./.claude/agents/x.md"):
+            with self.subTest(paths=paths):
+                self.assertFalse(self.t.documents_only(paths))
+        for paths in ("docs/.claude-notes.md", "docs/.claude-*.md", "docs/claude/x.md", ".github/x.md"):
+            with self.subTest(paths=paths):
+                self.assertTrue(self.t.documents_only(paths))
+
+    def test_a_ticket_whose_paths_cannot_be_read_needs_qa(self) -> None:
+        self.commit("start")
+        for written in ("-", "unknown", "../docs/a.md"):
+            with self.subTest(paths=written):
+                one = self.in_review("docs/", f"Paths {len(self.t.tickets())}")
+                path, t = self.t.find(one)
+                (self.here / "migration.tsv").write_text(f"id\told status\tnew state\n{one}\treview\treview\n")
+                self.t.write(path, {**t, "paths": written}, self.t.body_of(path))
+                self.refuses(self.NEEDED.format(one), *self.complete(one))
+
+    def test_which_paths_are_documents_and_records(self) -> None:
+        self.commit(**{"agents/folder.md/run.py": "x"})
+        for paths in ("README.md", "`app/src/monotype/README.md`", "Docs/x.md", "docs", "docs/", "docs/team-setup.html", "docs/a/*.png",
+                      "agents/results", "agents/results/x.py", "agents/tickets/proposals/r6.md, docs/*", "agents/*.md", "agents/**/*.md"):
+            with self.subTest(paths=paths):
+                self.assertTrue(self.t.documents_only(paths))
+        for paths in ("-", "unknown", "", " , ", "agents/tickets/ticket.py", ".claude/settings.json", "tests/README.md.py", "x.MD",
+                      "Docs/x.py", "docs*", "docsx/", "agents/", "agents/tickets/", "agents/results*", "app/*", "a.md/", "agents/folder.md",
+                      "/docs/a.md", "docs/../x.md", "*.md", "docs/a.md, x.py", "docs/a.md x.py", "my file.md"):
+            with self.subTest(paths=paths):
+                self.assertFalse(self.t.documents_only(paths))
+
+
 class ChangedSinceClosed(History):
     def closed(self, title: str, paths: str) -> str:
         one = self.new(title)
         self.t.set_field(one, "paths", paths)
-        self.to(one, "complete")
+        self.to(one, "review")
+        commit = self.git("rev-parse", "HEAD")
+        self.verdict(one, "accept", commit)
+        self.verdict(one, "ready", commit, by="qa-release")
+        self.t.move(one, "complete", why="it is done", commit=commit)
         return one
 
     def test_check_lists_a_closed_ticket_with_a_later_commit_on_its_paths(self) -> None:

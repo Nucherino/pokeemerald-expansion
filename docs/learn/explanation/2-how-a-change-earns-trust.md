@@ -118,19 +118,26 @@ round's folder differs from the one of the machine that ran the work, the script
 fault. QA then showed what follows: with that as the only problem, the round is still marked complete (ticket
 TLS-143, not built). A **round** is one piece of work by one team.
 
-**What enforces it.** Little in a script. A ticket has no field for QA. QA's verdict is a line in the ticket's
-Log, written by the orchestrator, as in
-[ticket TLS-107](../../../agents/tickets/archive/TLS-107-a-change-to-a-check-s-own-script-needs-a.md).
-`agents/tickets/ticket.py` does not ask for such a line. Where QA's is a verdict line, the script does read it: it
-moves the ticket to `complete` only if QA's newest one accepts the files of the commit the move names. A script
-also gives QA a say in the list `second_parties` in
-[`test-routing.yaml`](../../../agents/config/test-routing.yaml): QA is one who may speak for a change in the rule
-below.
+**What enforces it.** One rule of a script. A ticket has no field for QA. QA's verdict is a line in the ticket's
+Log, written by the orchestrator. Since December 30, 2026, `agents/tickets/ticket.py` moves a ticket to `complete`
+only if QA's newest verdict line says `ready` (its word for yes) for the commit the move names, or for one in which
+the ticket's files are the same. It asks for no such line where all of those files are documents (texts to read) or
+records (such as stored results). The role files of the agents are texts too, but count as neither; the
+[tickets' guide](../../../agents/tickets/README.md), "When QA is asked", says which files count. A verdict line of
+QA that is there must accept in every case.
+[Ticket TLS-107](../../../agents/tickets/archive/TLS-107-a-change-to-a-check-s-own-script-needs-a.md) was closed
+before this rule, with QA's word in a line of free words. A script also gives QA a say in the list `second_parties`
+in [`test-routing.yaml`](../../../agents/config/test-routing.yaml): QA is one who may speak for a change in the
+rule below.
 
-**What only words or a person hold.** That QA runs at all, that it is a third agent, and that it changes nothing.
-The orchestrator starts it and decides what happens with what it finds.
+**What only words or a person hold.** That QA did run: the script reads a line, and the name in it is typed text.
+That QA is a third agent, and that it changes nothing. The orchestrator starts it and decides what happens with
+what it finds.
 
-**Limits.** A ticket can be `complete` with no QA line, and the script says nothing. QA too can miss a fault.
+**Limits.** A ticket of documents and records can be `complete` with no QA line. So can one closed before this
+rule, or closed by hand in its file: `check` does not look for QA's word. The list of a ticket's files can be
+changed until the ticket is closed, and the script asks by the list as it is then (the Log shows the change). QA
+too can miss a fault.
 
 ## A check cannot approve a change to its own script
 

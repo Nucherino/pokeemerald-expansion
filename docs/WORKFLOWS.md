@@ -994,8 +994,10 @@ writes no page and says so in one line.
 `check` finds: `agents/tickets/README.md`.
 
 A reviewer's or QA's verdict is logged with the commit it is about. Once a ticket's Log holds such a line, a move
-to `review` or `complete` names its commit (`--commit`) and rests on those verdicts. `check` also notes, not as a
-fault, each ticket closed since `origin/dev` (as last fetched) whose files have a later commit.
+to `review` or `complete` names its commit (`--commit`) and rests on those verdicts. A move to `complete` is
+refused without QA's `ready` unless every path of the ticket is a document or a record (`agents/tickets/README.md`,
+"When QA is asked"). `check` also notes, not as a fault, each ticket closed since `origin/dev` (as last fetched)
+whose files have a later commit.
 
 What a ticket cost: `python3 agents/orchestrator/agent_cost.py FOLDER --by-ticket` adds up, for each ticket, the agents
 whose label names it (`build:TLS-088`, `review:TLS-088`). `FOLDER` is where the session keeps its agents' records: the

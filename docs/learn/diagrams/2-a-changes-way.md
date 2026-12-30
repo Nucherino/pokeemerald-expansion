@@ -23,7 +23,7 @@ flowchart TD
         end
         IM --> TE(["testing<br/>checks run"])
         TE -->|"a check<br/>fails"| IM
-        TE --> RE(["review<br/>reviewer, then<br/>QA by practice"])
+        TE --> RE(["review<br/>reviewer,<br/>then QA"])
         RE -->|"a fault<br/>is found"| IM
     end
 
@@ -59,7 +59,10 @@ disturb each other). The **reviewer** is an agent that did not build it. It trie
 a builder tends to test only what it had in mind. **QA** (quality assurance) is a third agent that built and
 reviewed none of it and runs the checks again in a **checkout** (a copy of the files on disk) of its own.
 
-QA has no state in the tool. Neither the tool nor the push gate asks for it: that QA comes before a change reaches
+QA has no state in the tool, and the push gate does not ask for it. The tool asks for it at one move: it closes a
+ticket only with QA's `ready` (its word for yes), unless every file of the ticket is a document (a text to read) or
+a record (such as a stored result). Which files count is in
+[the tickets' guide](../../../agents/tickets/README.md), "When QA is asked". That QA comes before a change reaches
 `dev` is practice (the audit's plan, [`plan.md`](../../../agents/results/audit-dec30/plan.md), "Landing"). In the
 audit of December 30, QA read work already **merged** (brought in) into the branch where a **batch** (several
 changes that move on together) was gathered, which was not yet `dev`. The diagram draws QA in `review`, where a
@@ -114,7 +117,7 @@ out the ticket numbers. A builder or reviewer reports its line, and the orchestr
 | review | implementing | the review finds a fault | `MOVES` |
 | open states (frame) | blocked or deferred | set aside for now | `MOVES`, every state from `discovered` to `review` lists `HELD` |
 | blocked or deferred | open states (frame) | back to the state in `resume` | `move()`, `legal`; the guide's "States" |
-| review | complete | closed; the reviewer rule again, and a reason (`--why`) | `MOVES`; `NEEDS_WHY`; `.claude/agents/qa-release.md`; `agents/results/audit-dec30/plan.md`, section 1 |
+| review | complete | closed; the reviewer rule again, a reason (`--why`), and QA's `ready` unless every file is a document or a record | `MOVES`; `NEEDS_WHY`; `move()`; `documents_only()`; `.claude/agents/qa-release.md`; `agents/results/audit-dec30/plan.md`, section 1 |
 | before testing (frame) | rejected | not a fault, a duplicate, or a no | `MOVES`, `discovered` to `implementing` |
 | review | rejected | the same, after review | `MOVES` |
 | blocked or deferred | rejected | only if `resume` could be rejected | `MOVES` and `move()` |
