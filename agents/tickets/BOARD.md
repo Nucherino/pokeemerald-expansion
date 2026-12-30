@@ -21,13 +21,14 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [DOC-034](open/DOC-034-the-players-machine-brief-sends-no-messa.md) | docs | engineering | The players' machine brief sends no message, and the pool brief says what to do when a push is refused | low | 1 | small |  | doc-keeper-136 |  |
 | [TLS-224](open/TLS-224-a-result-file-that-was-swapped-or-delete.md) | tools | engineering | A result file that was swapped or deleted is named in the round's faults, and a branch given twice is read once | low | 1 | small |  | coder-185 |  |
 
-## Approved (33)
+## Approved (34)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-232](open/TLS-232-after-a-lost-fight-the-play-tools-show-0.md) | tools | engineering | After a lost fight the play tools show 0 Badges and money far above the cap: find out why | high | 7 | normal |  |  |  |
 | [TLS-156](open/TLS-156-a-game-can-start-from-a-saved-game-at-a.md) | tools | player-experience | A game can start from a saved game at a Badge | high | 1 | hard | **yes** 2026-12-30 |  |  |
 | [TLS-216](open/TLS-216-the-spending-approval-says-what-the-owne.md) | tools | engineering | The spending approval says what the owner decided: checks in parts with no end day, a paid round by its own entry | high | 1 | hard | **yes** 2026-12-30 |  |  |
+| [TLS-234](open/TLS-234-the-simulator-s-planner-names-the-last-d.md) | tools | engineering | The simulator's planner names the last day of the owner's yes, and the stored replay follows | high | 1 | small |  |  |  |
 | [DOC-024](open/DOC-024-who-may-start-a-simulation-by-hand-the-c.md) | docs | balance | Who may start a simulation by hand: the commands document says one thing and the queue another | normal | 2 | small | **yes** 2026-12-30 |  |  |
 | [DOC-018](open/DOC-018-the-two-sets-start-pages-the-links-betwe.md) | docs | documentation | The two sets' start pages, the links between the pages of one set, and their rows in the index of documents | normal | 1 | small |  |  |  |
 | [DOC-025](open/DOC-025-who-builds-an-animation-proposal-before.md) | docs | art | Who builds an animation proposal before the owner picks, and where | normal | 1 | small | **yes** 2026-12-30 |  |  |
