@@ -1,0 +1,52 @@
+---
+id: TLS-222
+team: tools
+owner_team: engineering
+title: The lock script's last small points: a full disk at the first write, a record without a session, a shell of another checkout
+status: approved
+resume: -
+priority: normal
+needs_owner: no
+owner_yes: -
+size: normal
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: follow-ups from the reviews, QA and the fourth landing's guard readers (Dec 30, 20:40 to 21:20 UTC)
+evidence: the two code reviews of TLS-127 (accepted at `4b06b6ca`, Dec 30) and the review of its documents at `d756d139`: `agents/orchestrator/locks.py`, `run()` (its `finally` with `leave()`; the first write of the holders file in `acquire()` is not caught; the line that begins "no locks:" adds "and what it left running was stopped" also when programs are alive), `starting()` (matches a shell, `setsid` or `nohup` by the job's id alone, whatever its checkout), `alive()` (a survivor in a detached program's session that is not itself in the kind's list is not counted), the opening text of the file
+depends_on: TLS-127
+paths: agents/orchestrator/locks.py, agents/orchestrator/tests/test_locks.py
+assignee: -
+reviewer: -
+tests: cd agents/orchestrator/tests && python3 -m unittest test_locks test_scheduler test_run_job
+tokens: 0
+---
+
+## What
+Five points that the reviews of TLS-127 read from the code and none of which that ticket had to solve. (1) A
+full disk at the first write of the holders file ends `run` in a traceback, not in one true line. (2) When
+`bind` failed and the command also cannot be stopped, the record that `leave()` keeps has no session, so the
+holder reads as gone while the command runs: two rare faults at once. (3) `starting()` knows a starting shell
+by the job's id alone and stops its whole session, whatever checkout it belongs to. (4) The line "no locks:"
+says that what was left running was stopped also when something is still alive. (5) A program that survives in
+a detached program's session but is not in the kind's list is not counted, so the next job takes the holder
+over. The opening text of the file says the locks stay held in cases (2) and (5), where they are not.
+
+## Expected outcome
+Each of the five either holds the lock or says in one true line what it left, and the file's opening text says
+what the code does.
+
+## Proposed change
+Catch the first write like the later ones. Keep the command's process id in the record when `bind` fails, so
+that `alive()` can still see it. Let `starting()` also ask for this checkout's lock folder in the shell's
+environment before it counts it. Word the "no locks:" line from what `stop` returned. Count every live program
+of a session that a detached program of the job leads. Then correct the opening text.
+
+## Accepted when
+- A test for each point in made-up lock folders that fails on the script before.
+- The tests of TLS-127 pass unchanged; old script against new: no holder that was held is free now.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-ar.md.
+- 2026-12-30, orchestrator: proposed to approved. a follow-up that changes no rule (the owner's O29: the orchestrator approves such a ticket itself; it is built with a builder, a reviewer and QA, and listed for the owner in the final report)

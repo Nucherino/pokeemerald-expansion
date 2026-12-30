@@ -19,7 +19,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 | [TLS-215](open/TLS-215-the-guard-over-the-build-s-files-the-dat.md) | tools | engineering | The guard over the build's files: the data file and the scripts that the build turns into rules or runs | low | 1 | small | **yes** 2026-12-30 | coder-175 |  |
 
-## Approved (29)
+## Approved (35)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -45,23 +45,32 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-214](open/TLS-214-the-page-of-the-ticket-states-also-follo.md) | tools | engineering | The page of the ticket states also follows the rule that says what a document is | normal | 1 | small |  |  |  |
 | [TLS-217](open/TLS-217-a-ticket-s-builder-or-reviewer-may-not-b.md) | tools | engineering | A ticket's builder or reviewer may not be the QA seat | normal | 1 | small | **yes** 2026-12-30 |  |  |
 | [TLS-218](open/TLS-218-the-guard-over-what-may-start-paid-work.md) | tools | engineering | The guard over what may start paid work also names what the players' starters load, and the queue's file | normal | 1 | small | **yes** 2026-12-30 |  |  |
+| [TLS-222](open/TLS-222-the-lock-script-s-last-small-points-a-fu.md) | tools | engineering | The lock script's last small points: a full disk at the first write, a record without a session, a shell of another checkout | normal | 1 | normal |  |  |  |
 | [TLS-153](open/TLS-153-the-check-of-the-sets-says-that-the-buil.md) | tools | balance | The check of the sets says that the build is missing | low | 2 | small |  |  |  |
 | [TLS-194](open/TLS-194-the-queue-s-script-four-edges-of-entries.md) | tools | engineering | The queue's script: four edges of entries written by hand | low | 2 | small |  |  |  |
 | [TLS-197](open/TLS-197-the-interviewers-cost-rows-record-the-ti.md) | tools | engineering | The interviewers' cost rows record the time in UTC | low | 2 | small |  |  |  |
+| [TLS-223](open/TLS-223-tests-that-make-a-queue-leave-no-lock-fi.md) | tools | engineering | Tests that make a queue leave no lock file in the machine's real lock folder | low | 2 | small |  |  |  |
 | [DOC-034](open/DOC-034-the-players-machine-brief-sends-no-messa.md) | docs | engineering | The players' machine brief sends no message, and the pool brief says what to do when a push is refused | low | 1 | small |  |  |  |
+| [DOC-037](open/DOC-037-two-sentences-of-the-commands-document-s.md) | docs | documentation | Two sentences of the commands document say more than the scripts do | low | 1 | small |  |  |  |
 | [TLS-136](open/TLS-136-the-simulator-s-worker-gives-up-after-fa.md) | tools | engineering | The simulator's worker gives up after failures in a row | low | 1 | small | **yes** 2026-12-30 |  |  |
 | [TLS-158](open/TLS-158-the-interviewer-asks-a-player-that-reads.md) | tools | player-experience | The interviewer asks a player that reads the game as text nothing about looks | low | 1 | small | **yes** 2026-12-30 |  |  |
 | [TLS-219](open/TLS-219-the-old-brief-of-the-simulator-s-first-c.md) | tools | engineering | The old brief of the simulator's first cloud pass no longer asks a machine for a message | low | 1 | small | **yes** 2026-12-30 |  |  |
+| [TLS-221](open/TLS-221-the-settings-check-a-binary-tag-written.md) | tools | engineering | The settings check: a binary tag written with a percent escape, and ways to hide the folder rule's paragraph | low | 1 | small |  |  |  |
+| [TLS-224](open/TLS-224-a-result-file-that-was-swapped-or-delete.md) | tools | engineering | A result file that was swapped or deleted is named in the round's faults, and a branch given twice is read once | low | 1 | small |  |  |  |
+| [TLS-225](open/TLS-225-at-add-the-files-a-simulator-job-builds.md) | tools | engineering | At `add`, the files a simulator job builds on are looked at | low | 1 | small |  |  |  |
 
-## Proposed (5)
+## Proposed (8)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-159](open/TLS-159-a-fleet-job-plays-with-haiku-unless-the.md) | tools | player-experience | A fleet job plays with Haiku unless the owner's yes names another model and why | normal | 1 | small | **yes** |  |  |
+| [TLS-226](open/TLS-226-a-game-s-carried-total-survives-a-cut-sh.md) | tools | player-experience | A game's carried total survives a cut-short state file and a restore without a save, and a held game keeps its row | normal | 1 | normal | **yes** |  |  |
 | [TLS-208](open/TLS-208-two-broken-draw-files-are-refused-withou.md) | tools | engineering | Two broken draw files are refused without the file's name | low | 1 | small |  |  |  |
 | [TLS-210](open/TLS-210-a-check-record-that-is-not-utf-8-ends-th.md) | tools | engineering | A check record that is not UTF-8 ends the gate with a traceback and not with a reason | low | 1 | small |  |  |  |
 | [TLS-211](open/TLS-211-a-part-s-record-committed-as-executable.md) | tools | engineering | A part's record committed as executable is skipped by collect without a line | low | 1 | small |  |  |  |
 | [TLS-220](open/TLS-220-the-gate-asks-for-the-settings-check-whe.md) | tools | engineering | The gate asks for the settings check when a link named like a settings folder changes | low | 1 | small | **yes** |  |  |
+| [TLS-227](open/TLS-227-which-files-under-the-stored-results-cou.md) | tools | engineering | Which files under the stored results count as records when a ticket closes | low | 1 | small | **yes** |  |  |
+| [TLS-228](open/TLS-228-the-script-that-writes-the-reference-pag.md) | tools | engineering | The script that writes the reference pages is under a guard of the push gate | low | 1 | small | **yes** |  |  |
 
 ## Closed
 

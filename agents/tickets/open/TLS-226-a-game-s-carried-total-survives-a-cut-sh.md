@@ -1,0 +1,48 @@
+---
+id: TLS-226
+team: tools
+owner_team: player-experience
+title: A game's carried total survives a cut-short state file and a restore without a save, and a held game keeps its row
+status: proposed
+resume: -
+priority: normal
+needs_owner: yes
+owner_yes: -
+size: normal
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: follow-ups from the reviews, QA and the fourth landing's guard readers (Dec 30, 20:40 to 21:20 UTC)
+evidence: the code review of TLS-132 at `cc4f3af6` (Dec 30), its notes: `agents/players/playthrough.py`, `used_before()` (a cut-short `status.json` leaves only this machine's logs to count), `report()` (a launcher that skips a held game and plays another rewrites `agents/results/playthrough_runs.csv` without the held game's row), `WRITTEN_DOWN` (the launcher needs Linux's `/proc` and no line of the file's head says so); `agents/players/backup.py`, `restore()` (a game without `game.sav` is not restored and then counts from 0 although its saved `status.json` holds the total)
+depends_on: TLS-133
+paths: agents/players/playthrough.py, agents/players/backup.py, tests/tools_check.py
+assignee: -
+reviewer: -
+tests: python3 tests/tools_check.py; cd agents/orchestrator/tests && python3 -m unittest test_scheduler
+tokens: 0
+---
+
+## What
+The bound for one game (TLS-132) rests on a total that is kept in the game's `status.json`. Three ways are
+left in which a game can begin its bound again or lose its line in the table: a state file cut short, a game
+that is restored on another machine without a saved game, and a second launcher that rewrites the table while
+another holds the game. The file's head does not say that the launcher needs Linux.
+
+## Expected outcome
+A game's total is never lower after a restart, a restore or a cut-short file than what its sessions used, and
+the table keeps a row for every game that has one.
+
+## Proposed change
+Write the total through a temporary file and a rename, and keep the last good value beside it. Let `restore()`
+bring back the saved `status.json` total also for a game it starts anew. Let `report()` keep the rows of games
+it did not play. Say in the file's head what the launcher needs.
+It changes the players' launcher and the script that saves and restores games: the owner's yes for those two
+scripts, as for TLS-133. Tests use stand-in files; no real saved game is read or written.
+
+## Accepted when
+- Tests with stand-ins for each of the three ways that fail before.
+- No test reads or writes a file under `agents/saved_runs/` or `agents/mcp/saves/`.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-ar.md.
