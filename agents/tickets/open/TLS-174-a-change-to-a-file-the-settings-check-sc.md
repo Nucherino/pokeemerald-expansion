@@ -1,0 +1,54 @@
+---
+id: TLS-174
+team: tools
+owner_team: engineering
+title: A change to a file the settings check scans asks for the settings check
+status: proposed
+resume: -
+priority: normal
+needs_owner: no
+owner_yes: -
+size: small
+seen: 2
+found_by: The orchestrator, the audit of Dec 30: a follow-up from the reviews of the routing table's ticket
+evidence: the two reviews of TLS-120 (the ticket's Log, Dec 30): `check_config.py` scans scripts and documents at run time (session tools that may not be named, retired names), and most of them, `agents/mcp/mcp_server.py` among them, do not ask for the check `config`; `app/*.mk` asks for neither `config` nor `orchestrator-tests` although `test_locks.py` reads it through `make -n`
+depends_on: TLS-120
+paths: agents/config/test-routing.yaml, agents/orchestrator/tests/test_routing.py, agents/orchestrator/tests/test_pre_push.py, docs/WORKFLOWS.md
+assignee: -
+reviewer: -
+tests: python3 -m unittest agents/orchestrator/tests/test_routing.py agents/orchestrator/tests/test_pre_push.py; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py
+tokens: 0
+---
+
+## What
+TLS-120 made every check run that imports a changed file, or that loads it by path in the case of the tools
+check. The settings check is left: `agents/orchestrator/check_config.py` reads role files, launchers, briefs and
+scripts when it runs, and a change to most of them does not ask for it. So a change can still reach `dev` without
+the one check that reads the changed file. The same holds for `app/*.mk`, which a lock test reads through
+`make -n`.
+
+## Expected outcome
+Every file that `check_config.py` opens when it runs asks for `config`, and `app/*.mk` asks for the
+orchestrator's tests; the test of the table names how it knows.
+
+## Proposed change
+- List what `check_config.py` opens (as TLS-120 did for `tests/tools_check.py`: by reading the code, with an
+  audit hook on its own process as a second look), and add rules for those paths.
+- A rule for `app/*.mk`.
+- `test_routing.py` names the files in a test of its own; the expected lists of `test_pre_push.py` that change
+  are corrected in the same commit, and only by additions.
+- The table of `docs/WORKFLOWS.md`, "Which checks for which change", and the generated reference page follow.
+
+## Accepted when
+- The new test fails on the table as it is before the change, for each file it names.
+- No path asks for fewer checks than before (TLS-120's test of that passes unchanged).
+- Only `rules` differs in the table: no check's command, kind, tier, pass or fail line, parts, guard or second
+  party changes.
+- The number of checks a change to a document alone asks for is stated in the ticket's Log before and after: if
+  it grows for every document, say so and stop for the orchestrator's word.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-m.md.
